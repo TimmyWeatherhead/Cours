@@ -22,7 +22,22 @@ Jusqu'ici, une fonction avait **une** entrée : la distance d'arrêt dépendait 
 - la masse volumique mesurée dépend de la masse, du diamètre **et** de la longueur ;
 - la température d'une plaque chauffée dépend de la position du point, donc de **deux** coordonnées $x$ et $y$.
 
+<!-- zone-niveau definition-plusieurs-variables : Terminale → BAC+2 -->
+::: niveau Terminale
+Au lycée, une fonction $f$ associe à un nombre réel $x$ un seul nombre $f(x)$. Ici, on associe un nombre à un **couple** de nombres $(x \,; y)$, ou à un triplet $(x \,; y \,; z)$.
+
+On écrit $f(x, y)$ : c'est une fonction de **plusieurs variables**, une notion du supérieur. Par exemple, l'aire d'un rectangle de côtés $x$ et $y$ est $f(x, y) = xy$.
+:::
+
+::: niveau BAC+1
+Une fonction de **plusieurs variables** associe un nombre réel à chaque couple $(x \,; y)$, ou à chaque triplet $(x \,; y \,; z)$, de son domaine. On la note $f(x, y)$ ou $f(x, y, z)$.
+
+Par exemple, l'aire d'un rectangle de côtés $x$ et $y$ est $f(x, y) = xy$ : elle change si l'un des deux côtés change.
+:::
+
+::: niveau BAC+2
 On écrit $f(x, y)$, ou $f(x, y, z)$ : une fonction de **plusieurs variables**. Elle associe un nombre à chaque combinaison des entrées.
+:::
 
 ::: facile
 Le volume d'un arbre dépend de 2 choses.
@@ -49,12 +64,33 @@ Lignes serrées : la valeur change vite.
 
 Sur une courbe, la dérivée donnait **la** pente. Sur une carte, la pente dépend de la direction dans laquelle on marche : vers l'est, on peut monter fort ; vers le nord, rester à plat.
 
+<!-- zone-niveau definition-derivee-partielle : Terminale → BAC+2 -->
+::: niveau Terminale
+L'idée est de ne bouger **qu'une seule variable**, en gardant l'autre fixe. Avec $f(x, y) = x^2 y + 3y^2$ et $y$ fixé à 2, on obtient une fonction de $x$ seul :
+
+$$g(x) = f(x, 2) = 2x^2 + 12 \qquad g'(x) = 4x$$
+
+Cette dérivée, calculée en gardant $y$ fixe, s'appelle une **dérivée partielle** (notion du supérieur). On la note avec le symbole $\partial$, un « d rond ». C'est comme sur un banc d'essai : on change un seul réglage à la fois.
+
+:::
+
+::: niveau BAC+1
+On ne bouge **qu'une seule variable à la fois**, les autres restant fixes. On obtient une fonction d'une seule variable, qu'on dérive avec les règles connues : c'est une **dérivée partielle**. On la note avec le symbole $\partial$, un « d rond » :
+
+$$\frac{\partial f}{\partial x} \text{ : } y \text{ fixe} \qquad \frac{\partial f}{\partial y} \text{ : } x \text{ fixe}$$
+
+Avec $f(x, y) = x^2 y + 3y^2$ et $y$ fixé, on dérive $x^2 y$ comme $x^2$ multiplié par une constante : on trouve $2xy$. C'est comme sur un banc d'essai : on change un seul réglage à la fois.
+
+:::
+
+::: niveau BAC+2
 L'idée la plus simple est de ne bouger **qu'une seule variable à la fois**, en gardant les autres fixes. On obtient une fonction d'une seule variable, qu'on sait dériver. Cette dérivée s'appelle une **dérivée partielle** :
 
 - $\dfrac{\partial f}{\partial x}$ : la pente quand on se déplace selon $x$, $y$ restant fixe ;
 - $\dfrac{\partial f}{\partial y}$ : la pente quand on se déplace selon $y$, $x$ restant fixe.
 
 Le symbole $\partial$ (un « d rond ») rappelle qu'on ne dérive que **partiellement**, par rapport à une seule variable. C'est exactement ce qu'on fait sur un banc d'essai : on change un seul réglage à la fois pour voir son effet.
+:::
 
 ::: facile
 Sur une carte, la pente dépend de la direction.
@@ -70,7 +106,22 @@ On range les dérivées partielles dans un vecteur, le **gradient** :
 
 $$\overrightarrow{\mathrm{grad}}\,f = \begin{pmatrix} \partial f / \partial x \\ \partial f / \partial y \end{pmatrix}$$
 
+<!-- zone-niveau sens-gradient : Terminale → BAC+2 -->
+::: niveau Terminale
+Ce vecteur, le **gradient** (notion du supérieur), a pour coordonnées les deux pentes : celle selon $x$ et celle selon $y$. Il indique la direction dans laquelle $f$ **augmente le plus vite**.
+
+Il coupe les lignes de niveau **à angle droit** (dessin 2). Sur la plaque chauffée, il pointe vers le coin chaud ; la chaleur, elle, va dans l'autre sens, du chaud vers le froid.
+:::
+
+::: niveau BAC+1
+Le gradient a pour coordonnées les dérivées partielles. Il pointe dans la direction où $f$ **augmente le plus vite**, et il est **orthogonal aux lignes de niveau** (dessin 2).
+
+Sur la plaque chauffée, au point M, il pointe vers la source de chaleur ; la chaleur, elle, s'écoule dans le sens opposé, du chaud vers le froid.
+:::
+
+::: niveau BAC+2
 Ce vecteur a un sens physique fort : il pointe dans la direction où $f$ **augmente le plus vite**, et il est **perpendiculaire aux lignes de niveau** (dessin 2). Sur la plaque chauffée, il pointe vers la source de chaleur ; la chaleur, elle, s'écoule dans le sens opposé, du chaud vers le froid.
+:::
 
 ![1. Une plaque chauffée dans un coin : les isothermes à 80, 60, 40 et 30 °C forment des arcs autour de la source, et le point M est sur l'isotherme 40 °C. 2. Au point M : la flèche ∂T/∂x, la flèche ∂T/∂y, et leur somme, le gradient, qui pointe vers le coin chaud, perpendiculaire à l'isotherme](img/plusieurs-variables-carte.svg)
 
@@ -83,9 +134,34 @@ Il coupe les lignes de niveau à angle droit.
 
 ## Petites variations : la différentielle totale
 
+<!-- zone-niveau idee-differentielle : Terminale → BAC+2 -->
+::: niveau Terminale
+Au lycée, près de $a$, la courbe se confond avec sa tangente : pour un petit $h$, $f(a + h) \approx f(a) + f'(a)\,h$. Avec deux entrées qui bougent un peu, on additionne l'effet de chacune, au rythme de sa pente.
+
+Pour un rectangle de 20 mm sur 40 mm, l'aire vaut $xy$. Si chaque côté grandit de 0,1 mm :
+
+$$\Delta A \approx 40 \times 0{,}1 + 20 \times 0{,}1 = 6 \text{ mm}^2$$
+
+Le calcul exact donne $20{,}1 \times 40{,}1 - 800 = 6{,}01$ mm² : l'écart est minuscule. Cette somme s'appelle la **différentielle totale** (notion du supérieur).
+
+:::
+
+::: niveau BAC+1
+Si toutes les entrées bougent un peu, chacune agit **comme si elle était seule**, au rythme de sa dérivée partielle, et les effets **s'additionnent**. C'est l'idée de la tangente du cours [dérivées et différentielles](derivees-differentielles.md) : de près, la fonction se comporte comme une fonction affine.
+
+Pour l'aire $xy$ d'un rectangle de 20 mm sur 40 mm, si chaque côté grandit de 0,1 mm :
+
+$$\Delta A \approx 40 \times 0{,}1 + 20 \times 0{,}1 = 6 \text{ mm}^2$$
+
+La valeur exacte est 6,01 mm².
+
+:::
+
+::: niveau BAC+2
 Si toutes les entrées bougent un peu en même temps, de combien bouge la sortie ? Près d'un point, chaque variable agit **comme si elle était seule**, au rythme de sa dérivée partielle, et les effets **s'additionnent**.
 
 C'est la même idée que la tangente du cours [dérivées et différentielles](derivees-differentielles.md) : de près, toute fonction lisse se comporte comme une fonction affine, et une fonction affine de plusieurs variables additionne les contributions.
+:::
 
 C'est l'outil de base de la **métrologie** : chaque mesure a son incertitude, et la différentielle totale dit combien chacune pèse dans le résultat final.
 
@@ -276,7 +352,7 @@ $$I_{\text{plat}} = \frac{40 \times 20^3}{12} \approx 26\,667 \text{ mm}^4$$
 
 **Étape 6, interpréter.** Même poutre, même quantité d'acier, et pourtant un moment quadratique **quatre fois plus grand** sur chant :
 
-$$\frac{I_{\text{chant}}}{I_{\text{plat}}} = \frac{106\,667}{26\,667} = 4$$
+$$\frac{I_{\text{chant}}}{I_{\text{plat}}} = \frac{20 \times 40^3}{40 \times 20^3} = \frac{40^2}{20^2} = 4$$
 
 La flèche d'une poutre est inversement proportionnelle à $I$ : posée sur chant, elle fléchit quatre fois moins.
 
@@ -330,9 +406,9 @@ Soit $f(x, y) = x^2 y + 3y^2$.
 
    **Calcul exact.** $f(1, 2) = 2 + 12 = 14$ et
 
-   $$f(1{,}1 \,; 1{,}95) = 1{,}21 \times 1{,}95 + 3 \times 1{,}95^2 \approx 2{,}360 + 11{,}408 = 13{,}767$$
+   $$f(1{,}1 \,; 1{,}95) = 1{,}21 \times 1{,}95 + 3 \times 1{,}95^2 = 2{,}3595 + 11{,}4075 = 13{,}767$$
 
-   La variation exacte vaut $13{,}767 - 14 \approx -0{,}233$, très proche de l'estimation $-0{,}25$. L'écart vient des termes du second ordre, négligés par la différentielle : il diminue quand les variations sont plus petites.
+   La variation exacte vaut $13{,}767 - 14 = -0{,}233$, très proche de l'estimation $-0{,}25$. L'écart vient des termes du second ordre, négligés par la différentielle : il diminue quand les variations sont plus petites.
 
 ::: demonstration
 
@@ -359,10 +435,28 @@ $$\mathrm{d}f = \frac{\partial f}{\partial x}\,\mathrm{d}x + \frac{\partial f}{\
 :::
 
 ```python run
-f = lambda x, y: x**2 * y + 3 * y**2
-e = 1e-6
-print("∂f/∂x ≈", round((f(1 + e, 2) - f(1 - e, 2)) / (2 * e), 4), " ∂f/∂y ≈", round((f(1, 2 + e) - f(1, 2 - e)) / (2 * e), 4))
-print("df =", 4 * 0.1 + 13 * (-0.05), " exact :", round(f(1.1, 1.95) - f(1, 2), 4))
+def f(x, y):
+    return x**2 * y + 3 * y**2
+
+
+def partial_x(x, y):
+    return 2 * x * y
+
+
+def partial_y(x, y):
+    return x**2 + 6 * y
+
+
+X0, Y0 = 1, 2
+DX, DY = 0.1, -0.05
+
+gradient = (partial_x(X0, Y0), partial_y(X0, Y0))
+estimated_change = gradient[0] * DX + gradient[1] * DY
+exact_change = f(X0 + DX, Y0 + DY) - f(X0, Y0)
+
+print("grad f(1, 2) =", gradient)
+print("df estimée =", round(estimated_change, 2))
+print("variation exacte =", round(exact_change, 3))
 ```
 
 
@@ -429,11 +523,25 @@ $$\iint_D y\,\mathrm{d}A = \int_0^{90} 60\left(y - \frac{y^2}{90}\right)\mathrm{
 :::
 
 ```python run
-n = 200_000; dy = 90 / n
-ys = [(i + 0.5) * dy for i in range(n)]
-l = lambda y: 60 * (1 - y / 90)
-A = sum(l(y) * dy for y in ys); M = sum(y * l(y) * dy for y in ys)
-print(f"A ≈ {A:.1f} mm², moment ≈ {M:.0f} mm³, yG ≈ {M / A:.3f} mm")
+BASE = 60  # mm
+HEIGHT = 90  # mm
+STRIP_COUNT = 200_000
+
+
+def width(y):
+    return BASE * (1 - y / HEIGHT)
+
+
+dy = HEIGHT / STRIP_COUNT
+middles = [(i + 0.5) * dy for i in range(STRIP_COUNT)]
+
+area = sum(width(y) * dy for y in middles)
+static_moment = sum(y * width(y) * dy for y in middles)
+y_g = static_moment / area
+
+print(f"A ≈ {area:.0f} mm²")
+print(f"moment statique ≈ {static_moment:.0f} mm³")
+print(f"yG ≈ {y_g:.0f} mm")
 ```
 
 
@@ -445,7 +553,7 @@ print(f"A ≈ {A:.1f} mm², moment ≈ {M:.0f} mm³, yG ≈ {M / A:.3f} mm")
 - diamètre au micromètre : $D = 40{,}00 \pm 0{,}01$ mm ;
 - longueur au pied à coulisse : $L = 120{,}0 \pm 0{,}1$ mm.
 
-![1. L'éprouvette cylindrique avec son diamètre D = 40,00 ± 0,01 mm et sa longueur L = 120,0 ± 0,1 mm, et la balance qui affiche 1 185,0 g ± 0,5 g. 2. Les parts de chaque mesure dans l'incertitude sur la masse volumique : longueur 62 %, diamètre 22 %, masse 16 %](img/plusieurs-variables-masse-volumique.svg)
+![1. L'éprouvette cylindrique avec son diamètre D = 40,00 ± 0,01 mm et sa longueur L = 120,0 ± 0,1 mm, et la balance qui affiche 1 185,0 g ± 0,5 g. 2. Les parts de chaque mesure dans l'incertitude sur la masse volumique : longueur ≈ 62 %, diamètre ≈ 22 %, masse ≈ 16 %](img/plusieurs-variables-masse-volumique.svg)
 
 1. Calculer $\rho$ en g/cm³.
 2. Écrire les dérivées partielles de $\rho$ et la contribution de chaque mesure à l'incertitude.
@@ -482,7 +590,7 @@ print(f"A ≈ {A:.1f} mm², moment ≈ {M:.0f} mm³, yG ≈ {M / A:.3f} mm")
 
    $$u_\rho = \sqrt{0{,}0033^2 + 0{,}0039^2 + 0{,}0065^2} \approx 0{,}008 \text{ g/cm}^3$$
 
-   Résultat : $\rho = 7{,}858 \pm 0{,}008$ g/cm³ (incertitude type). Les parts de chaque mesure dans $u_\rho^2$ sont de 62 % pour la longueur, 22 % pour le diamètre et 16 % pour la masse (dessin 2).
+   Résultat : $\rho = 7{,}858 \pm 0{,}008$ g/cm³ (incertitude type). Les parts de chaque mesure dans $u_\rho^2$ sont d'environ 62 % pour la longueur, 22 % pour le diamètre et 16 % pour la masse (dessin 2).
 
    La surprise est là : le diamètre compte **double** à cause du carré, mais c'est la **longueur** qui domine, parce qu'elle est mesurée au pied à coulisse, dix fois moins finement que le diamètre au micromètre.
 
@@ -490,16 +598,16 @@ print(f"A ≈ {A:.1f} mm², moment ≈ {M:.0f} mm³, yG ≈ {M / A:.3f} mm")
 
    - **Lecture.** Chaque graphe trace $\rho$ en fonction d'une seule mesure, les deux autres gardant leur valeur, à la **même échelle verticale**.
    - **Bandes.** La bande verticale est l'incertitude de l'instrument ; la courbe la transforme en bande horizontale (orange) sur $\rho$, de demi-hauteur $|\partial \rho / \partial x|\,u_x$.
-   - **Valeurs.** Masse $\pm 0{,}0033$, diamètre $\pm 0{,}0039$, longueur $\pm 0{,}0065$ g/cm³.
+   - **Valeurs.** Demi-hauteurs $\approx 0{,}0033$ (masse), $\approx 0{,}0039$ (diamètre) et $\approx 0{,}0065$ g/cm³ (longueur).
    - **Interprétation.** La bande de la longueur est la plus haute : c'est elle qu'il faut réduire.
 
-   ![ρ en fonction de la masse (droite croissante), du diamètre (courbe en 1/D²) et de la longueur (courbe en 1/L), à la même échelle verticale ; les bandes orange, effets des incertitudes, valent ±0,0033, ±0,0039 et ±0,0065 g/cm³](img/plusieurs-variables-graphe-ex3.svg)
+   ![ρ en fonction de la masse (droite croissante), du diamètre (courbe en 1/D²) et de la longueur (courbe en 1/L), à la même échelle verticale ; les bandes orange, effets des incertitudes, valent ± ≈ 0,0033, ± ≈ 0,0039 et ± ≈ 0,0065 g/cm³](img/plusieurs-variables-graphe-ex3.svg)
 
 4. **Améliorer le bon instrument.** C'est la longueur qu'il faut mesurer mieux, par exemple au micromètre ou sur une colonne de mesure. Avec $u_L = 0{,}02$ mm, sa contribution tombe à $7{,}858 \times 0{,}02 / 120 \approx 0{,}0013$ g/cm³ :
 
    $$u_\rho = \sqrt{0{,}0033^2 + 0{,}0039^2 + 0{,}0013^2} \approx 0{,}005 \text{ g/cm}^3$$
 
-   L'incertitude baisse d'un tiers. À l'inverse, une balance dix fois plus précise n'aurait presque rien changé : sa part n'était que de 16 %. **Le budget d'incertitude dit où investir** : c'est la démarche de tout plan de contrôle en métrologie.
+   L'incertitude baisse d'un tiers. À l'inverse, une balance dix fois plus précise n'aurait presque rien changé : sa part n'était que d'environ 16 %. **Le budget d'incertitude dit où investir** : c'est la démarche de tout plan de contrôle en métrologie.
 
 ::: demonstration
 
@@ -529,22 +637,43 @@ et la longueur en pèse la plus grande part :
 
 $$\frac{0{,}0065^2}{u_\rho^2} \approx 62\,\%$$
 
-**Étape 4.** Avec $u_L = 0{,}002$ cm, la contribution de $L$ tombe à $0{,}0013$ et $u_\rho \approx 0{,}005$.
+**Étape 4.** Avec $u_L = 0{,}002$ cm, la contribution de $L$ tombe à $\approx 0{,}0013$ et $u_\rho \approx 0{,}005$.
 
-**Conclusion.** $\rho = 7{,}858 \pm 0{,}008$ g/cm³ (incertitude type) ; la longueur domine le budget (62 %), et la mesurer à ±0,02 mm abaisse l'incertitude à 0,005 g/cm³.
+**Conclusion.** $\rho = 7{,}858 \pm 0{,}008$ g/cm³ (incertitude type) ; la longueur domine le budget (≈ 62 %), et la mesurer à ±0,02 mm abaisse l'incertitude à ≈ 0,005 g/cm³.
 
 :::
 
 ```python run
 from math import pi, sqrt
-m, D, L = 1185.0, 4.0, 12.0
-rho = 4 * m / (pi * D**2 * L)
-c = [rho / m * 0.5, 2 * rho / D * 0.001, rho / L * 0.01]
-u = sqrt(sum(x * x for x in c))
-print(f"ρ = {rho:.4f} g/cm³ ; contributions {[round(x, 4) for x in c]}")
-print(f"pire des cas {sum(c):.4f} ; quadratique {u:.4f} ; parts {[round(100 * x * x / u**2) for x in c]} %")
-c[2] = rho / L * 0.002
-print(f"avec uL = 0,02 mm : uρ = {sqrt(sum(x * x for x in c)):.4f}")
+
+MASS = 1185.0  # g
+DIAMETER = 4.0  # cm
+LENGTH = 12.0  # cm
+U_MASS = 0.5  # g
+U_DIAMETER = 0.001  # cm
+U_LENGTH = 0.01  # cm
+U_LENGTH_BETTER = 0.002  # cm
+
+volume = pi * DIAMETER**2 * LENGTH / 4
+density = MASS / volume
+
+mass_part = density / MASS * U_MASS
+diameter_part = 2 * density / DIAMETER * U_DIAMETER
+length_part = density / LENGTH * U_LENGTH
+contributions = [mass_part, diameter_part, length_part]
+
+worst_case = sum(contributions)
+standard_u = sqrt(sum(part**2 for part in contributions))
+shares = [round(100 * part**2 / standard_u**2) for part in contributions]
+
+better_length_part = density / LENGTH * U_LENGTH_BETTER
+better_u = sqrt(mass_part**2 + diameter_part**2 + better_length_part**2)
+
+print(f"V ≈ {volume:.2f} cm³ ; ρ ≈ {density:.3f} g/cm³")
+print("contributions (m, D, L) :", [round(part, 4) for part in contributions])
+print(f"pire des cas ≈ {worst_case:.3f} ; quadratique ≈ {standard_u:.3f}")
+print("parts (m, D, L) en % :", shares)
+print(f"avec uL = 0,02 mm : uρ ≈ {better_u:.3f}")
 ```
 
 

@@ -10869,6 +10869,115 @@
         "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
         "fingerprint": "63ae791bd3eb",
         "invariants": "3faad273fc31"
+      },
+      {
+        "agent": "prof",
+        "pass": 22,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 4 zones Terminale → BAC+2 ajoutées dans « Ce que la notion représente » : definition-plusieurs-variables, definition-derivee-partielle, sens-gradient, idee-differentielle. Variante BAC+2 = texte d'origine. Terminale : fonction de deux variables, dérivée partielle, gradient et différentielle totale annoncés comme notions du supérieur ; exemple f(x, y) = x²y + 3y² repris de « Les formules » (f(x, 2) = 2x² + 12, dérivée 4x = 2xy pour y = 2) ; approximation affine f(a+h) ≈ f(a) + f'(a)h ; rectangle 20 × 40 mm (même section que l'exemple travaillé), côtés +0,1 mm : ΔA ≈ 6 mm², exact 6,01 mm² (vérifié en Python). Paragraphes de 60 mots max., ligne vide avant ::: après 15554. Reste du cours inchangé.",
+        "fingerprint": "4cef052753ab",
+        "invariants": "605801007a69"
+      },
+      {
+        "agent": "sources",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 : 4 zones niveau relues. Terminale : fonctions de deux variables, dérivées partielles, gradient et différentielle totale annoncés comme notions du supérieur (hors programme de spécialité 2019, annonce correcte) ; approximation par la tangente conforme (tangente au programme de première). BAC+1 : contenu conforme au chapitre « Fonctions de deux variables » de MPSI/MP2I (BO spécial n° 1 du 11 février 2021, annexe 1 relue : dérivées partielles, DL d'ordre 1, gradient orthogonal aux lignes de niveau) ; contenu des fiches R1.03/R2.04 du BUT GMP 2022 toujours non lu (point ouvert du registre). BAC+2 et ligne Programme officiel (BUT GMP 2022 R3.04, MP/MPI 2021, RNCP40113) cohérentes avec le registre, textes en vigueur. Aucune correction du cours ; registre cpge-1re-annee-2021 complété.",
+        "fingerprint": "4cef052753ab",
+        "invariants": "605801007a69"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 exécution : 3 blocs python run extraits et exécutés isolés (python3 -I -W error) deux fois, sorties identiques, check_python.py sans erreur ; seul module math (disponible dans Pyodide), aucun appel interdit, 200 000 bandes en mémoire sans souci.",
+        "fingerprint": "663ef24eee66",
+        "invariants": "82b8510055ca"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 concordance : sorties comparées au texte, aux démonstrations et aux zones niveau (f(x,2)=2x²+12, g'=4x ; rectangle 20×40, ΔA≈6, exact 6,01 vérifiés à la main) ; anciens blocs affichaient 7.8583, 0.0138, 0.0083, 0.0053, 2700.0, 30.000 : arrondis réalignés sur le texte (7,858 ; 0,014 ; 0,008 ; 0,005 ; 2 700 ; 30). Aucune valeur du texte fausse, texte non modifié.",
+        "fingerprint": "663ef24eee66",
+        "invariants": "82b8510055ca"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 22,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 lecture du code : 3 blocs réécrits (lambdas et noms d'une lettre remplacés par des fonctions et noms anglais clairs, constantes nommées avec unités, une étape par ligne dans l'ordre des démonstrations, dérivées partielles analytiques au lieu de différences finies, plus de ; ni d'instructions multiples par ligne) ; pas de numpy, pas de division par zéro ni de boucle non bornée.",
+        "fingerprint": "663ef24eee66",
+        "invariants": "82b8510055ca"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 20,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1 calcul littéral : 4 variantes niveau (g(x)=2x²+12, g'=4x ; ΔA≈6, exact 6,01), ∂f, df=-0,25, exact -0,233 (Fraction), I=bh³/12, 320000/3 et 80000/3, A=2700, moment 81000, yG=30, V=48π≈150,80, ρ≈7,858, contributions, Δρ≈0,014, uρ≈0,008, parts 62/22/16 %, uρ≈0,005 recalculés ; 3 blocs Python exécutés, sorties = texte. Corrigé (texte) : Ex1 2,360+11,408 donnait 13,768 → valeurs exactes 2,3595+11,4075=13,767 ; ≈ remplacé par = (variation exacte -0,233).",
+        "fingerprint": "bf380aecb9f5",
+        "invariants": "f1e5e3bdfe64"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 21,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2 démonstrations : 3 blocs demonstration (directe nommée, données, étapes justifiées par dérivation partielle, différentielle totale, Thalès, Fubini, dérivée logarithmique, conclusion répondant à la question). Corrigé (texte) : rapport Ichant/Iplat écrit 106667/26667 = 4 (faux, 3,99996) → 20×40³/(40×20³)=40²/20²=4. Reste signalé : les formules du cours (différentielle totale, propagation quadratique, Fubini) n'ont pas de démonstration dépliable sourcée.",
+        "fingerprint": "bf380aecb9f5",
+        "invariants": "f1e5e3bdfe64"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 22,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3 contre-calcul : I par ratio h²/b² (=4), yG=h/3, A=base×hauteur/2, df vs différence exacte (écart second ordre 0,017), max(a,b)≤uρ≤a+b, uρ sans masse ≈0,0076 (balance peu utile), homogénéité g/cm³. Corrigé (texte et alt) : ≈ ajouté devant les valeurs arrondies : parts 62/22/16 % (alt masse-volumique, texte, conclusion démo), ±0,0033/0,0039/0,0065 (alt graphe-ex3 et puce Valeurs), 0,0013 et 0,005 (démo Ex3), 16 %. Aucun bloc Python modifié.",
+        "fingerprint": "bf380aecb9f5",
+        "invariants": "f1e5e3bdfe64"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 23,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : les 3 blocs python run extraits et passés à tools/check_python.py (isolé, deux exécutions, avertissements = erreurs) : 0 erreur, sortie stable ; aucun bloc modifié depuis les passes 20-22. Rien à corriger.",
+        "fingerprint": "bf380aecb9f5",
+        "invariants": "f1e5e3bdfe64"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 24,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : ex. 1 grad (4, 13), df -0,25, variation exacte -0,233 (2,3595 + 11,4075 = 13,767 recalculé) ; ex. 2 A 2700 mm², moment 81000 mm³, yG 30 mm ; ex. 3 V 150,80 cm³, rho 7,858, contributions 0,0033/0,0039/0,0065, pire 0,014, quadratique 0,008, parts 16/22/62 %, 0,005 : sorties = texte, démonstrations et dessins, arrondis et unités cohérents ; 20×40³/(40×20³) = 4 vérifié. Rien à corriger.",
+        "fingerprint": "bf380aecb9f5",
+        "invariants": "f1e5e3bdfe64"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 25,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : blocs inchangés, relus : noms anglais clairs, PEP 8, constantes nommées avec unités, une étape par ligne dans l'ordre des démonstrations, pas de numpy, pas de division par zéro ni de boucle. Rien à corriger.",
+        "fingerprint": "bf380aecb9f5",
+        "invariants": "f1e5e3bdfe64"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 11 dessins rendue (Chrome headless) et lue dessin par dessin, comparée au texte, aux 4 zones niveau, aux textes alternatifs et aux calculs. Vérifiés justes : gradient perpendiculaire à l'isotherme 40 °C et dirigé vers le coin chaud ; exercice 1 (M(1;2;14), pentes 4 et 13, triangles 0,5/+2 et 0,5/+6,5, échelles régulières, point d'arrivée (1,1;1,95) cohérent avec 13,767) ; poutre (106 667 / 26 667 mm4, pics 8 000 et 4 000, rapport 4) ; exercice 2 (2 700, 1 350 en y=45, 81 000, G à 30) ; exercice 3 (rho = 7,858, contributions 0,0033/0,0039/0,0065 et bandes à l'échelle, parts 62/22/16 %). Corrigé dans plusieurs-variables-integrales.svg : l'étiquette 'épaisseur dy' masquait l'étiquette d'axe x (panneau 3), déplacée à droite des tranches avec un trait de rappel ; l'étiquette d'axe y, cachée sous la tranche orange, passée au premier plan. Aucun texte du cours modifié.",
+        "fingerprint": "bf380aecb9f5",
+        "invariants": "f1e5e3bdfe64",
+        "drawings": "cbd4482199b4"
       }
     ],
     "mathematiques/fil-1-linearite/equations-differentielles.md": [
