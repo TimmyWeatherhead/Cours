@@ -21,7 +21,27 @@ Un atelier a deux machines :
 - **Machine A.** Elle fait 60 % des pièces, avec 2 % de rebut.
 - **Machine B.** Elle fait 40 % des pièces, avec 5 % de rebut.
 
+<!-- zone-niveau sachant-sous-population : 3ème → Première -->
+::: niveau 3ème
+Prenons 1 000 pièces : 600 viennent de A et 400 de B. A donne 2 % de 600, soit 12 rebuts ; B donne 5 % de 400, soit 20 rebuts. En tout, 32 rebuts sur 1 000 : la probabilité qu'une pièce soit un rebut vaut 0,032, soit 3,2 %.
+
+Si l'on sait que la pièce vient de B, on ne regarde plus que les 400 pièces de B : 20 rebuts sur 400, soit 5 %. L'information a changé la probabilité. En Seconde, on parle de **probabilité conditionnelle** : la probabilité d'un événement **sachant** qu'un autre est réalisé.
+:::
+
+::: niveau Seconde
+Rangeons 1 000 pièces dans un tableau croisé d'effectifs : 600 de A dont 12 rebuts, 400 de B dont 20 rebuts, soit 32 rebuts en tout. La probabilité qu'une pièce prise au hasard soit un rebut vaut :
+
+$$P(\text{rebut}) = \frac{32}{1000} = 0{,}032$$
+
+Si l'on sait que la pièce vient de B, on se limite à la ligne B. On obtient la **probabilité conditionnelle** de l'événement « rebut » **sachant** B, notée $P_B(\text{rebut})$ :
+
+$$P_B(\text{rebut}) = \frac{20}{400} = 0{,}05$$
+
+:::
+
+::: niveau Première
 Si l'on sait qu'une pièce vient de B, sa probabilité d'être un rebut n'est plus la probabilité globale : c'est 5 %. On s'est placé dans une **sous-population**, les pièces de B. C'est une **probabilité conditionnelle** : la probabilité d'un événement **sachant** qu'un autre est réalisé.
+:::
 
 ::: facile
 Un atelier a 2 machines : A et B.
@@ -32,7 +52,22 @@ La probabilité change : c'est une **probabilité conditionnelle**.
 
 ## L'arbre pondéré
 
+<!-- zone-niveau arbre-multiplier-additionner : 3ème → Première -->
+::: niveau 3ème
+On suit les étapes dans l'ordre : d'abord la machine, puis le contrôle. Les rebuts de A sont 2 % des 60 % de pièces faites par A. Prendre un pourcentage d'un pourcentage revient à **multiplier** : $0{,}6 \times 0{,}02 = 0{,}012$. De même pour B : $0{,}4 \times 0{,}05 = 0{,}020$.
+
+Un rebut vient de A ou de B : on **additionne**, $0{,}012 + 0{,}020 = 0{,}032$. On retrouve les 32 rebuts sur 1 000. En Seconde, on dessine ces étapes sous forme d'**arbre** ; en Première, l'addition s'appelle la formule des **probabilités totales**.
+:::
+
+::: niveau Seconde
+On construit un **arbre pondéré** : une première série de branches pour la machine (A : 0,6 ; B : 0,4), puis, au bout de chacune, le résultat du contrôle (rebut : 0,02 après A, 0,05 après B). Ces deuxièmes branches portent des probabilités conditionnelles, comme $P_B(\text{rebut}) = 0{,}05$.
+
+Pour suivre un chemin, on **multiplie** : $0{,}4 \times 0{,}05 = 0{,}020$ pour « B et rebut ». Les deux chemins menant à un rebut s'**additionnent** : $0{,}012 + 0{,}020 = 0{,}032$. En Première, cette addition devient la formule des **probabilités totales**.
+:::
+
+::: niveau Première
 On représente les étapes successives par un arbre : d'abord la machine, puis le résultat du contrôle. Chaque branche porte une probabilité. Pour suivre un chemin (machine A **puis** rebut), on **multiplie** les probabilités des branches. Pour un événement atteint par plusieurs chemins (rebut, par A ou par B), on **additionne** les chemins : c'est la formule des **probabilités totales**.
+:::
 
 ::: facile
 On dessine un **arbre**.
@@ -43,7 +78,24 @@ On **multiplie** les probabilités le long d'un chemin.
 
 ## Remonter à la cause
 
+<!-- zone-niveau remonter-a-la-cause : 3ème → Première -->
+::: niveau 3ème
+On peut aussi poser la question à l'envers. On trouve un rebut : de quelle machine vient-il le plus probablement ?
+
+On ne regarde plus que les 32 rebuts sur 1 000 pièces ; 20 d'entre eux viennent de B. La part de B est de 20 sur 32, soit 0,625 ou 62,5 %, alors que B ne fait que 40 % des pièces.
+:::
+
+::: niveau Seconde
+La question se pose aussi à l'envers. On trouve un rebut : de quelle machine vient-il le plus probablement ? Dans le tableau croisé, on se limite à la colonne des 32 rebuts, dont 20 viennent de B :
+
+$$P_{\text{rebut}}(B) = \frac{20}{32} = 0{,}625$$
+
+Ce n'est pas $P_B(\text{rebut}) = 0{,}05$ : l'événement que l'on sait change.
+:::
+
+::: niveau Première
 L'arbre se lit aussi à l'envers. On trouve un rebut : de quelle machine vient-il le plus probablement ? Parmi tous les rebuts, on cherche la part qui vient de B. Cette question de diagnostic est très fréquente en atelier.
+:::
 
 ::: facile
 On trouve une pièce mauvaise.
@@ -54,6 +106,20 @@ Cela aide à trouver la cause d'un problème.
 
 ## Répéter un tirage : vers la loi binomiale
 
+<!-- zone-niveau repeter-epreuves : 3ème → Première -->
+::: niveau 3ème
+Un contrôle prélève 10 pièces, l'une après l'autre. Pour chaque pièce, l'expérience aléatoire n'a que deux issues : défectueuse ou bonne. On suppose que le résultat d'une pièce ne change pas les chances des autres.
+
+On compte le nombre de pièces défectueuses : il peut valoir 0, 1, 2… jusqu'à 10. En Première, ce nombre s'appelle une **variable aléatoire** et chaque prélèvement une **épreuve de Bernoulli** ; en Terminale, la **loi binomiale** donne la probabilité de chaque valeur.
+:::
+
+::: niveau Seconde
+Un contrôle prélève 10 pièces. On répète 10 fois la même expérience aléatoire, à deux issues : « la pièce est défectueuse », de probabilité $p$, ou son contraire. Les répétitions sont **identiques et indépendantes** : le résultat d'une pièce ne change pas la probabilité des autres.
+
+On compte les pièces défectueuses : de 0 à 10. En Première, ce nombre est une **variable aléatoire** $X$, et l'on calcule sa loi avec un arbre pour 4 répétitions au plus ; en Terminale, la **loi binomiale** donne $P(X = k)$ pour $n$ quelconque.
+:::
+
+::: niveau Première
 Un contrôle prélève 10 pièces.
 
 - **Épreuve de Bernoulli.** Chaque prélèvement a deux issues : « succès » (la pièce est défectueuse) avec la probabilité $p$, ou « échec ».
@@ -61,6 +127,7 @@ Un contrôle prélève 10 pièces.
 - **Variable aléatoire.** Le nombre $X$ de pièces défectueuses de l'échantillon peut valoir 0, 1, 2… jusqu'à 10.
 - **En première.** On calcule sa loi avec un arbre, pour 4 épreuves au plus.
 - **En terminale.** La **loi binomiale** donne $P(X = k)$ pour $n$ quelconque.
+:::
 
 C'est l'outil des **règles d'acceptation** : « on accepte le lot si l'échantillon contient au plus une défectueuse ».
 
@@ -167,10 +234,10 @@ $$E(X) = np \qquad \sigma(X) = \sqrt{np(1-p)}$$
 
   $$\sigma = \sqrt{10 \times 0{,}2 \times 0{,}8} = \sqrt{1{,}6} \approx 1{,}26$$
 
-- **Résultat.** Le bâton le plus haut est en $k = 2$ (0,302), à l'espérance. La bande de $E - \sigma$ à $E + \sigma$ (de 0,74 à 3,26) contient les bâtons 1, 2 et 3, soit 0,771 de la probabilité.
+- **Résultat.** Le bâton le plus haut est en $k = 2$ (≈ 0,302), à l'espérance. La bande de $E - \sigma$ à $E + \sigma$ (de ≈ 0,74 à ≈ 3,26) contient les bâtons 1, 2 et 3, soit ≈ 0,772 de la probabilité.
 - **Interprétation.** Environ trois échantillons sur quatre contiennent 1 à 3 pièces défectueuses.
 
-![Diagramme en bâtons de la loi B(10 ; 0,2) : 0,107, 0,268, 0,302, 0,201, 0,088, 0,026, 0,006 pour k = 0 à 6 ; espérance 2 en pointillé violet ; bande E ± σ de 0,74 à 3,26](img/bin-loi.svg)
+![Diagramme en bâtons de la loi B(10 ; 0,2) : ≈ 0,107, 0,268, 0,302, 0,201, 0,088, 0,026, 0,006 pour k = 0 à 6 ; espérance 2 en pointillé violet ; bande E ± σ de ≈ 0,74 à ≈ 3,26](img/bin-loi.svg)
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -227,13 +294,13 @@ for k in range(n + 1):
 print(f"E(X) = {n * p}")
 ```
 
-![1. Loi B(5 ; 0,02) : bâton de 0,904 en k = 0, 0,092 en k = 1 (en rouge), les autres invisibles. 2. Zoom sur k = 1 à 3 jusqu'à 0,1 : 0,0922, 0,0038 et 0,00008](img/bin-graphe-ex.svg)
+![1. Loi B(5 ; 0,02) : bâton de ≈ 0,904 en k = 0, ≈ 0,092 en k = 1 (en rouge), les autres invisibles. 2. Zoom sur k = 1 à 3 jusqu'à 0,1 : ≈ 0,0922, ≈ 0,0038 et ≈ 0,00008](img/bin-graphe-ex.svg)
 
 **Sur le graphe.**
 
-- **Bâton $k = 0$.** Il vaut 0,904 et écrase tous les autres : 9 échantillons sur 10 ne contiennent aucune défectueuse.
-- **Zoom.** Il agrandit la zone de $k = 1$ à 3 : le bâton rouge, 0,0922, est la réponse.
-- **Bâtons suivants.** $k = 2$ ne vaut que 0,0038 ; $k = 3$ (0,00008) est presque invisible même au zoom.
+- **Bâton $k = 0$.** Il vaut ≈ 0,904 et écrase tous les autres : 9 échantillons sur 10 ne contiennent aucune défectueuse.
+- **Zoom.** Il agrandit la zone de $k = 1$ à 3 : le bâton rouge, ≈ 0,0922, est la réponse.
+- **Bâtons suivants.** $k = 2$ ne vaut que ≈ 0,0038 ; $k = 3$ (≈ 0,00008) est presque invisible même au zoom.
 - **Interprétation.** Trouver une défectueuse arrive environ une fois sur onze.
 
 # Pièges classiques
@@ -300,9 +367,12 @@ $$P_R(T_2) \approx 0{,}53$$
 :::
 
 ```python run
-pT1, pT2, r1, r2 = 0.6, 0.4, 0.03, 0.05
-pR = pT1 * r1 + pT2 * r2
-print("P(R) =", round(pR, 3), "  P_R(T2) =", round(pT2 * r2 / pR, 3))
+p_t1, p_t2 = 0.6, 0.4          # parts de production de T1 et T2
+reject_t1, reject_t2 = 0.03, 0.05  # taux de rebut de chaque tour
+p_reject = p_t1 * reject_t1 + p_t2 * reject_t2
+p_t2_given_reject = p_t2 * reject_t2 / p_reject
+print("P(R) =", round(p_reject, 3))
+print("P_R(T2) ≈", round(p_t2_given_reject, 2))
 ```
 
 ![1. Carré d'aire 1 : colonnes T1 (0,6) et T2 (0,4), fines bandes rouges d'aires 0,018 et 0,020. 2. Bandes agrandies dix fois en hauteur ; la part de T2 dans les rebuts vaut 0,020 / 0,038 ≈ 0,53](img/bin-graphe-ex1.svg)
@@ -311,7 +381,7 @@ print("P(R) =", round(pR, 3), "  P_R(T2) =", round(pT2 * r2 / pR, 3))
 
 - **Colonne T2.** Elle est plus étroite (0,4 contre 0,6), mais sa bande rouge est plus haute (5 % contre 3 %).
 - **Zoom.** Le rectangle rouge de T2 (0,020) est un peu plus grand que celui de T1 (0,018).
-- **Interprétation.** T2 fournit 53 % de l'aire rouge : plus de la moitié des rebuts.
+- **Interprétation.** T2 fournit ≈ 53 % de l'aire rouge : plus de la moitié des rebuts.
 
 ## Exercice 2 — Combien de pièces prélever pour détecter un défaut ?
 
@@ -357,19 +427,29 @@ $$1 - 0{,}98^5 \approx 0{,}096$$
 :::
 
 ```python run
+P_GOOD = 0.98  # probabilité qu'une pièce soit conforme
+TARGET = 0.5   # au moins une chance sur deux
+
+
+def p_at_least_one(n):
+    return 1 - P_GOOD ** n
+
+
 n = 1
-while 1 - 0.98 ** n < 0.5:
+while p_at_least_one(n) < TARGET:
     n = n + 1
-print("n = 5 :", round(1 - 0.98 ** 5, 3), "  premier n :", n, " (", round(1 - 0.98 ** (n - 1), 3), "puis", round(1 - 0.98 ** n, 3), ")")
+print("n = 5 :", round(p_at_least_one(5), 3))
+print("premier n :", n)
+print(round(p_at_least_one(n - 1), 3), "puis", round(p_at_least_one(n), 3))
 ```
 
-![P(X ≥ 1) = 1 − 0,98ⁿ en fonction de n de 0 à 100 : 0,096 pour 5 pièces, 0,497 pour 34, 0,507 pour 35 ; la courbe franchit la droite 0,5 entre 34 et 35](img/bin-graphe-ex2.svg)
+![P(X ≥ 1) = 1 − 0,98ⁿ en fonction de n de 0 à 100 : ≈ 0,096 pour 5 pièces, ≈ 0,497 pour 34, ≈ 0,507 pour 35 ; la courbe franchit la droite 0,5 entre 34 et 35](img/bin-graphe-ex2.svg)
 
 **Sur le graphe.**
 
 - **Points.** Chaque point est un nombre entier de pièces, de 5 en 5.
 - **Courbe.** Elle monte de plus en plus lentement : les premières pièces prélevées apportent le plus.
-- **Interprétation.** La droite rouge à 0,5 est franchie entre 34 pièces (0,497) et 35 pièces (0,507).
+- **Interprétation.** La droite rouge à 0,5 est franchie entre 34 pièces (≈ 0,497) et 35 pièces (≈ 0,507).
 
 ## Exercice 3 — Choisir une règle d'acceptation (exercice pivot : contrôle de réception)
 
@@ -390,11 +470,11 @@ print("n = 5 :", round(1 - 0.98 ** 5, 3), "  premier n :", n, " (", round(1 - 0.
 
    **Approfondissement (terminale).** $X$ suit la loi binomiale $\mathcal{B}(10 \,; 0{,}04)$ et
 
-   $$P(X = 2) = \binom{10}{2} \times 0{,}04^2 \times 0{,}96^8 = 45 \times 0{,}0016 \times 0{,}7214 \approx 0{,}052$$
+   $$P(X = 2) = \binom{10}{2} \times 0{,}04^2 \times 0{,}96^8 \approx 45 \times 0{,}0016 \times 0{,}7214 \approx 0{,}052$$
 
 2. **Règle 1.** On refuse dès que $X \geq 1$ :
 
-   $$P(X \geq 1) = 1 - 0{,}665 = 0{,}335$$
+   $$P(X \geq 1) \approx 1 - 0{,}665 = 0{,}335$$
 
    **Un lot normal sur trois serait refusé** : des retours coûteux pour des lots acceptables.
 
@@ -402,23 +482,31 @@ print("n = 5 :", round(1 - 0.98 ** 5, 3), "  premier n :", n, " (", round(1 - 0.
 
    $$P(X = 1) = 10 \times 0{,}04 \times 0{,}96^9 \approx 0{,}277$$
 
-   $$P(X \leq 1) = 0{,}665 + 0{,}277 = 0{,}942$$
+   $$P(X \leq 1) \approx 0{,}665 + 0{,}277 = 0{,}942$$
 
-   On ne refuse un lot normal qu'avec la probabilité $1 - 0{,}942 = 0{,}058$. Pour un lot dégradé, de la même façon avec 0,2 et 0,8 :
+   On ne refuse un lot normal qu'avec la probabilité $\approx 1 - 0{,}942 = 0{,}058$. Pour un lot dégradé, de la même façon avec 0,2 et 0,8 :
 
    $$P(X \leq 1) = 0{,}8^{10} + 10 \times 0{,}2 \times 0{,}8^9 \approx 0{,}107 + 0{,}268 = 0{,}376$$
 
-   Un lot dégradé est refusé avec la probabilité $1 - 0{,}376 = 0{,}624$.
+   Un lot dégradé est refusé avec la probabilité $\approx 1 - 0{,}376 = 0{,}624$.
 
-4. **Choix.** La règle 1 refuse trop de bons lots (33,5 %). La règle 2 n'en refuse que 5,8 % et arrête encore près de deux lots dégradés sur trois.
+4. **Choix.** La règle 1 refuse trop de bons lots (≈ 33,5 %). La règle 2 n'en refuse que ≈ 5,8 % et arrête encore près de deux lots dégradés sur trois.
 
 ```python run
 from math import comb
-def P(n, p, k): return comb(n, k) * p**k * (1 - p)**(n - k)
+
+SAMPLE_SIZE = 10
+
+
+def binomial(n, p, k):
+    return comb(n, k) * p**k * (1 - p)**(n - k)
+
+
 for p in (0.04, 0.20):
-    acc0 = P(10, p, 0)
-    acc1 = P(10, p, 0) + P(10, p, 1)
-    print(f"p = {p:.2f} : règle 1 accepte {acc0:.3f}, règle 2 accepte {acc1:.3f}")
+    accept_rule_1 = binomial(SAMPLE_SIZE, p, 0)
+    accept_rule_2 = accept_rule_1 + binomial(SAMPLE_SIZE, p, 1)
+    print(f"p = {p:.2f} : règle 1 accepte {accept_rule_1:.3f},",
+          f"règle 2 accepte {accept_rule_2:.3f}")
 ```
 
 ::: demonstration
@@ -431,21 +519,21 @@ for p in (0.04, 0.20):
 
 **Étape 1.** Lot normal : $P(X = 0) = 0{,}96^{10} \approx 0{,}665$. La règle 1 refuse dès que $X \geq 1$ :
 
-$$P(X \geq 1) = 1 - 0{,}665 = 0{,}335$$
+$$P(X \geq 1) \approx 1 - 0{,}665 = 0{,}335$$
 
 **Étape 2.** Il y a 10 chemins avec exactement une défectueuse, donc :
 
 $$P(X = 1) = 10 \times 0{,}04 \times 0{,}96^9 \approx 0{,}277$$
 
-La règle 2 accepte avec la probabilité $0{,}665 + 0{,}277 = 0{,}942$ et refuse un lot normal avec la probabilité 0,058.
+La règle 2 accepte avec la probabilité $\approx 0{,}665 + 0{,}277 = 0{,}942$ et refuse un lot normal avec la probabilité ≈ 0,058.
 
 **Étape 3.** Lot dégradé :
 
 $$P(X \leq 1) = 0{,}8^{10} + 10 \times 0{,}2 \times 0{,}8^9 \approx 0{,}376$$
 
-donc la règle 2 le refuse avec la probabilité 0,624.
+donc la règle 2 le refuse avec la probabilité ≈ 0,624.
 
-**Conclusion.** La règle 1 refuse 33,5 % des lots normaux ; la règle 2 n'en refuse que 5,8 % et refuse encore 62,4 % des lots dégradés : on choisit la règle 2.
+**Conclusion.** La règle 1 refuse ≈ 33,5 % des lots normaux ; la règle 2 n'en refuse que ≈ 5,8 % et refuse encore ≈ 62,4 % des lots dégradés : on choisit la règle 2.
 
 :::
 
@@ -453,19 +541,20 @@ donc la règle 2 le refuse avec la probabilité 0,624.
 for p in (0.04, 0.2):
     p0 = (1 - p) ** 10
     p1 = 10 * p * (1 - p) ** 9
-    print(f"p = {p} : P(X = 0) = {p0:.3f}, P(X = 1) = {p1:.3f}, règle 1 refuse {1 - p0:.3f}, règle 2 refuse {1 - p0 - p1:.3f}")
+    print(f"p = {p} : P(X = 0) = {p0:.3f}, P(X = 1) = {p1:.3f}")
+    print(f"  règle 1 refuse {1 - p0:.3f}, règle 2 refuse {1 - p0 - p1:.3f}")
 ```
 
-![1. Lot normal, B(10 ; 0,04) : bâtons verts k = 0 (0,665) et k = 1 (0,277), acceptés à 0,942 ; rouges k ≥ 2, refusés à 0,058. 2. Lot dégradé, B(10 ; 0,20) : verts 0,107 et 0,268, acceptés à 0,376 ; refusés à 0,624](img/bin-graphe-ex3.svg)
+![1. Lot normal, B(10 ; 0,04) : bâtons verts k = 0 (≈ 0,665) et k = 1 (≈ 0,277), acceptés à ≈ 0,942 ; rouges k ≥ 2, refusés à ≈ 0,058. 2. Lot dégradé, B(10 ; 0,20) : verts ≈ 0,107 et ≈ 0,268, acceptés à ≈ 0,376 ; refusés à ≈ 0,624](img/bin-graphe-ex3.svg)
 
 **Sur le graphe.**
 
 - **Couleurs.** En vert, les bâtons $k = 0$ et $k = 1$, que la règle 2 accepte ; en rouge, ceux qu'elle refuse.
-- **Lot normal (à gauche).** Presque toute la probabilité est en vert : 0,942.
-- **Lot dégradé (à droite).** La cloche s'est décalée vers $k = 2$ ; la plus grande part passe en rouge : 0,624.
+- **Lot normal (à gauche).** Presque toute la probabilité est en vert : ≈ 0,942.
+- **Lot dégradé (à droite).** La cloche s'est décalée vers $k = 2$ ; la plus grande part passe en rouge : ≈ 0,624.
 - **Interprétation.** La règle 2 accepte le bon lot et refuse le plus souvent le lot dégradé.
 
-**Décision : on adopte la règle 2 (accepter si au plus 1 défectueuse sur 10) : elle ne refuse que 5,8 % des lots normaux, contre 33,5 % avec la règle 1, et refuse encore 62 % des lots dégradés ; pour arrêter davantage de lots dégradés, il faudra un échantillon plus grand.**
+**Décision : on adopte la règle 2 (accepter si au plus 1 défectueuse sur 10) : elle ne refuse que ≈ 5,8 % des lots normaux, contre ≈ 33,5 % avec la règle 1, et refuse encore ≈ 62 % des lots dégradés ; pour arrêter davantage de lots dégradés, il faudra un échantillon plus grand.**
 
 # Ce qu'il faut retenir
 

@@ -5283,6 +5283,125 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "cc84c16a3e85",
         "invariants": "f38220a29ab8"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (3ème → Première) : 4 zones ajoutées dans « Ce que la notion représente » (sachant-sous-population, arbre-multiplier-additionner, remonter-a-la-cause, repeter-epreuves), variante Première = texte d'origine. Programmes relus : cycle 4 2020 (attendus de 3e et repères Éduscol : une ou deux épreuves par tableau à double entrée, « la notion d'arbre ne figurant pas au programme »), Seconde 2026 (annexe 515402 : probabilité conditionnelle P_A(B), arbre pondéré, tableau croisé ; probabilités totales non attendues), Première 2026 (annexe 515408 : probabilités totales, indépendance, répétition de n ≤ 4 épreuves de Bernoulli, variable aléatoire, espérance), Terminale 2026 (annexe 515414 : loi de Bernoulli, schéma de Bernoulli, loi binomiale). Ligne « Programme officiel » exacte ; loi binomiale bien annoncée en terminale. Valeurs réutilisées et vérifiées en Python : 600/400 pièces sur 1 000, 12 et 20 rebuts, 0,012 + 0,020 = 0,032, 20/400 = 0,05, 20/32 = 0,625 (toutes exactes, pas d'arrondi). Calculs à fraction mis en blocs $$ (maths-fraction), paragraphe de 64 mots découpé. Aucune erreur trouvée dans le reste du cours ; aucune instruction suspecte lue. Notes ajoutées aux programmes de seconde et de première dans tools/official-sources.json.",
+        "fingerprint": "7b035a5593a1",
+        "invariants": "91bf91298474"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 : ligne Programme officiel (première 2026, BO n° 14) conforme au registre (probabilités totales, indépendance, Bernoulli n ≤ 4, pas de loi binomiale). 4 zones niveau relues : 3ème sans arbre (renvoi à la Seconde, cohérent avec cycle 4 2020, annexe non relue) ; Seconde : P_A(B), arbre pondéré, tableau croisé conformes à seconde-2026, probabilités totales renvoyées à la Première ; Terminale : loi binomiale et loi de Bernoulli vérifiées dans l'annexe du programme 2019 en vigueur (education.gouv.fr media/11546). Aucune correction ; note ajoutée à terminale-specialite-2019.",
+        "fingerprint": "7b035a5593a1",
+        "invariants": "91bf91298474"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution : 5 blocs python run exécutés par check_python.py (isolés, deux graines, -W error) : 0 erreur, seul module math (disponible dans Pyodide), sorties stables ; pas de navigateur ici pour Pyodide.",
+        "fingerprint": "ec3e7fb596c7",
+        "invariants": "7b73ad252b39"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : sorties comparées au texte, démonstrations et légendes (0,904/0,092/0,0038 ; 0,038 et 0,53 ; 0,096, 0,497, 0,507, n = 35 ; 0,665, 0,277, 0,942, 0,058, 0,376, 0,624) : concordantes. Ex. 1 : P_R(T2) affiché arrondi au centième (0,53) comme le texte. Ex. 3 : '= 45 × 0,0016 × 0,7214' corrigé en '≈' (0,96^8 arrondi). Zones niveau (600/400, 12/20, 0,012 + 0,020 = 0,032, 20/400 = 0,05, 20/32 = 0,625) vérifiées : exactes, sans bloc Python.",
+        "fingerprint": "ec3e7fb596c7",
+        "invariants": "7b73ad252b39"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture : noms PEP 8 (pT1/pR -> p_t1/p_reject, fonction P -> binomial, def sur une ligne supprimé), constantes nommées (P_GOOD, TARGET, SAMPLE_SIZE), lignes > 79 caractères coupées (ex. 2 et 3), une étape par ligne ; cas limites : division par P(R) > 0, boucle while bornée (1 - 0,98^n croît vers 1).",
+        "fingerprint": "ec3e7fb596c7",
+        "invariants": "7b73ad252b39"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral : zones niveau (3ème, Seconde, Première) des 4 sections recalculées (12+20=32, 0,032, 20/400=0,05, 20/32=0,625 exacts) ; Ex1 0,020/0,038=10/19≈0,526 → ≈ 0,53 correct ; Ex3 P(X=2)=45×0,0016×0,96^8≈45×0,0016×0,7214≈0,0519 → ≈ 0,052 correct ; ERREUR corrigée : bande E±σ de B(10;0,2) = 0,7718 → ≈ 0,772 (et non 0,771) ; ajout de ≈ devant les valeurs arrondies sans ≈ (bâtons, 53 %, 0,335, 0,942, 0,058, 0,376, 0,624, 33,5 %, 5,8 %, 62,4 %, 0,74/3,26) dans le texte et les textes alternatifs.",
+        "fingerprint": "4720f9f7e7cc",
+        "invariants": "af4ae026bc82"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : Ex1 démonstration directe (partition T1/T2, probabilités totales, définition de P_R(T2) avec P(R)≠0) ; Ex2 directe (événement contraire, suite géométrique de raison 0,98<1 décroissante) ; Ex3 disjonction de cas (lot normal / dégradé), conclusions répondant aux questions. Contenu conforme aux programmes : Seconde 2026 sans probabilités totales dans la zone Seconde (addition des chemins présentée comme annonce de la Première), Première sans loi binomiale (encadrée en approfondissement terminale), 3ème sans arbre. Aucune correction.",
+        "fingerprint": "4720f9f7e7cc",
+        "invariants": "af4ae026bc82"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : P(rebut) par effectifs 38/1000 ; P_R(T2)=10/19 ; P(X≥1) n=10 p=0,04 = 1−0,96^10 ≈ 0,3352 ; P(X≤1) dégradé 0,10737+0,26844 ≈ 0,3758 ; seuil n : ln 0,5/ln 0,98 ≈ 34,3 → 35 ; B(5;0,02) : 0,9039, 0,0922, 0,0038, 0,00008, somme ≈ 1 ; homogénéité des formules (1−p)^n, np, √(np(1−p)) vérifiée. Aucune autre erreur.",
+        "fingerprint": "4720f9f7e7cc",
+        "invariants": "af4ae026bc82"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 10, exécution : 5 blocs python run extraits, check_python.py sans constat, exécutés isolés (-I -W error) deux fois, sorties identiques, aucun module interdit ni avertissement ; rien corrigé.",
+        "fingerprint": "4720f9f7e7cc",
+        "invariants": "af4ae026bc82"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 11, concordance : sorties comparées aux valeurs corrigées : 0,904/0,092/0,0038/0,00008 et E=0,1 ; P(R)=0,038, P_R(T2)≈0,53 (≈ 53 %) ; 0,096, 0,497, 0,507, n=35 ; 0,665, 0,277, 0,942, 0,058, 0,335, 0,107, 0,268, 0,376, 0,624 : tout concorde. Bande E±σ de B(10 ; 0,2) recalculée hors cours : 0,735→≈0,74, 3,265→≈3,26, somme k=1..3 = 0,77175→≈0,772 (correction juste, aucun bloc run ne l'affiche). Rien corrigé.",
+        "fingerprint": "4720f9f7e7cc",
+        "invariants": "af4ae026bc82"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 12, lecture du code : noms anglais clairs, PEP 8 respecté, pas de numpy, boucle while bornée (0,98^n tend vers 0), aucune division par zéro (p_reject=0,038). Remarque non bloquante : le dernier bloc écrit 10 en dur alors que le précédent nomme SAMPLE_SIZE ; laissé tel quel (pas faux). Rien modifié.",
+        "fingerprint": "4720f9f7e7cc",
+        "invariants": "af4ae026bc82"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 9 dessins rendue en PNG et lue. Valeurs recalculées (B(10;0,2), B(5;0,02), B(10;0,04), 1−0,98^n, aires 0,012/0,020/0,018) : concordantes avec le texte ; bande E ± σ tracée de 0,74 à 3,26 à la bonne abscisse. Ajout de « ≈ » devant les valeurs arrondies : bâtons de bin-loi, bin-graphe-ex, bin-graphe-ex3 (étiquettes passées à 11 px pour éviter les chevauchements), bande E ± σ, points de bin-graphe-ex2, accepté/refusé et 1 − 0,665 ≈ 0,335. Étiquette « seuil 0,5 » ajoutée sur la droite rouge de bin-graphe-ex2 (avertissement schema-valeur levé). Titres <title> sans valeur arrondie. Texte du cours non modifié.",
+        "fingerprint": "4720f9f7e7cc",
+        "invariants": "af4ae026bc82",
+        "drawings": "8719aada474d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 9 dessins rendue en PNG et lue. Valeurs recalculées (B(10;0,2), B(5;0,02), B(10;0,04), 1−0,98^n, aires 0,012/0,020/0,018) : concordantes avec le texte ; bande E ± σ tracée de ≈ 0,74 à ≈ 3,26. Ajout de « ≈ » devant les valeurs arrondies : bâtons de bin-loi, bin-graphe-ex, bin-graphe-ex3, bande E ± σ, points de bin-graphe-ex2, accepté/refusé et 1 − 0,665 ≈ 0,335. Étiquette ≈ 0,006 (lot dégradé) décalée à droite pour ne pas chevaucher ≈ 0,026, texte gardé à 12 px. Étiquette « seuil 0,5 » ajoutée sur la droite rouge de bin-graphe-ex2. <title> sans valeur arrondie. Texte du cours non modifié.",
+        "fingerprint": "4720f9f7e7cc",
+        "invariants": "af4ae026bc82",
+        "drawings": "e165290a78e6"
       }
     ],
     "mathematiques/fil-4-statistiques/probabilites-simples.md": [
