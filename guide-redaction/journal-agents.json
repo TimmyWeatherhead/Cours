@@ -2345,6 +2345,152 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "87508e1ae14b",
         "invariants": "3eaed1fb2318"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (3ème → Seconde) : 4 zones ajoutées dans « Ce que la notion représente » (essayer-quand-formule-bloque, trois-briques, variable-affectation, organigramme-fleche-remonte) ; variantes Seconde = texte d'origine inchangé ; variantes 3ème en vocabulaire Scratch du cycle 4 (blocs « répéter … fois », « répéter jusqu'à », « si … alors … sinon », « mettre … à », « ajouter … à », d'après les repères annuels Éduscol du cycle 4), avec l'équivalence « répéter jusqu'à x³ ≥ 20 » = « tant que x³ < 20 » et l'exemple t = t + 15 sans solution. Valeurs reprises et refaites en Python : 2³ = 8, 3³ = 27, 40 tours de 15 s = 600 s ; recalcul du reste : 172 tours et 2,72 (pas 0,01), 317 tours et 3,17, 2,71³ ≈ 19,90, 2,72³ ≈ 20,12, ∛20 ≈ 2,714, √10 ≈ 3,162, moyenne 25,015 mm : aucune erreur. Ligne Programme officiel conforme à l'aménagement du programme de seconde (boucle bornée for, non bornée while, affectation, instruction conditionnelle). Aucune instruction adressée à un agent dans le cours.",
+        "fingerprint": "7ba3f282ccd8",
+        "invariants": "45736efa898a"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 sources (13/12/2026) : ligne Programme officiel (seconde-2026, BO n° 14 du 2 avril 2026, NOR MENE2602914A) conforme au registre, en vigueur depuis la rentrée 2026 ; capacités citées (variables et affectation, instruction conditionnelle, boucle bornée, boucle non bornée) présentes dans l'annexe selon le registre. Zones 3ème (4) : Scratch, répéter n fois, répéter jusqu'à, si alors sinon, variables : conformes au cycle 4 de 2020 (BO n° 31 du 30/07/2020), applicable en 3e jusqu'au 31/08/2028 (art. 3 de l'arrêté du 18 février 2026, BO n° 10 du 5 mars 2026, relu sur education.gouv.fr : 3e à la rentrée 2028-2029) ; mentions de la Seconde et de Python présentées comme passerelle. Zones Seconde (4) : rien hors programme. Aucune correction du texte. Registre à corriger (signalé, non modifié) : cycle4-2026 applies_from 2026-09-01 au lieu de 2028-09-01 pour la 3e ; cycle4-2020 marqué remplacé alors qu'il s'applique encore en 3e.",
+        "fingerprint": "7ba3f282ccd8",
+        "invariants": "45736efa898a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution : 5 blocs python run extraits et passés un à un dans tools/check_python.py (isolé, deux exécutions) et avec -W error : 0 erreur, 0 avertissement, sorties stables, aucune importation, boucles while qui terminent (7 tours).",
+        "fingerprint": "1caa0e43d587",
+        "invariants": "5f92ed6a658d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : 600 s et 10 min, s = 10 (0,1,3,6,10), x = 3,5 en 7 tours, racine de 10 = 3,162, 8 conformes / 2 rebuts, 80 % et 60 %, moyenne 25,015 mm, lot refusé : conformes au texte, aux démonstrations et légendes. Valeurs des zones 3ème/Seconde et variantes recalculées en Python : 2,71^3 = 19,90 ; 2,72^3 = 20,12 ; pas 0,01 depuis 1 : 172 tours, arrêt à 2,72 ; pas 0,01 depuis 0 pour x^2 < 10 : 317 tours, arrêt à 3,17 ; racine cubique de 20 = 2,714 ; 40 x 15 = 600 ; 0 -> 15 -> 30 ; boucle != 20 jamais égale à 20 (400 pas testés). Rien à corriger.",
+        "fingerprint": "1caa0e43d587",
+        "invariants": "5f92ed6a658d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : PEP 8, exemple travaillé : un seul espace avant le commentaire en ligne de temps = temps + 12 + 3, corrigé (deux espaces, commentaires réalignés). Pas de numpy, pas de division par zéro (len(cotes) = 10), boucles bornées ou qui terminent. Noms de variables en français (temps, cotes, conformes, rebuts, tours) gardés : ils sont cités dans le texte et les zones de niveau ; signalé, non modifié. Constantes 12, 3, 24.8, 25.2 laissées en clair : niveau Seconde, valeurs de l'énoncé lisibles dans le code.",
+        "fingerprint": "1caa0e43d587",
+        "invariants": "5f92ed6a658d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image des 7 dessins (rendus PNG par Chrome headless) comparés au texte, aux variantes 3ème/Seconde et aux calculs. Échelles et positions vérifiées : essais x³ et x², 2,714 et 3,162 à l'abscisse exacte, T = 15n (300 s, 600 s), barres s = 0, 1, 3, 6, 10, cotes du lot (pas de 35 px pour 0,1 mm). Corrigé : boucles-while.svg, étiquette 2,714 devenue ≈ 2,714 et remontée près du point d'intersection (elle chevauchait le pointillé de x = 2,5), graduation 30 sans étiquette complétée, titre « ≈ 2,714 » ; boucles-graphe-ex2.svg, titre « ≈ 3,162 » ; boucles-graphe-ex1.svg, ajout de +0 au tour 1 (légende : ce que le tour ajoute, c'est i) ; boucles-controle.svg, texte vide supprimé, cote « Ø 25 ± 0,2 mm » avec son unité. Texte alternatif de boucles-while.svg : « solution exacte 2,714 » devenu « solution exacte, ≈ 2,714 ». Signalé sans corriger : piège classique, 19,90 et 20,12 sont des valeurs arrondies sans ≈.",
+        "fingerprint": "9a4fac4c623e",
+        "invariants": "5f92ed6a658d",
+        "drawings": "5e197606012d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution, relancée après que l'agent schémas a modifié la légende de boucles-while.svg : 5 blocs python run inchangés, 0 erreur dans check_python.py, sorties stables.",
+        "fingerprint": "9a4fac4c623e",
+        "invariants": "5f92ed6a658d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance, relancée : légende modifiée « la solution exacte, ≈ 2,714 » conforme à 20**(1/3) = 2,7144 ; autres valeurs inchangées et concordantes.",
+        "fingerprint": "9a4fac4c623e",
+        "invariants": "5f92ed6a658d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code, relancée : rien de nouveau ; correction PEP 8 des commentaires en ligne de l'exemple travaillé toujours en place.",
+        "fingerprint": "9a4fac4c623e",
+        "invariants": "5f92ed6a658d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral (variantes 3ème et Seconde comprises) : recalculé en Python et en fractions exactes 1,5³ = 3,375 ; 2,5³ = 15,625 ; ∛20 ≈ 2,7144 ; √10 ≈ 3,1623 ; pas 0,01 : 172 tours, arrêt à 2,72 (x³), 317 tours, arrêt à 3,17 (x²) ; 2,71³ = 19,902511 et 2,72³ = 20,123648 ; 40 × 15 = 600 s = 10 min, T(20) = 300 s, 3/15 = 20 % ; somme 0+…+4 = 10 ; 7 tours, x = 3,5, 3,5² = 12,25 ; taux 8/10 = 80 %, 6/10 = 60 %, moyenne 25,015 mm exacte. Corrigé ligne 237 (piège classique) : « de 19,90 à 20,12 » devient « de ≈ 19,90 à ≈ 20,12 » (valeurs arrondies). Aucune autre valeur arrondie sans ≈ (2,714 et 3,162 ont déjà ≈ ; 2,72 et 3,17 sont des valeurs atteintes par la boucle).",
+        "fingerprint": "9616e556e3cc",
+        "invariants": "03238cf4a430"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : exercice 1 démonstration directe (déroulement de la boucle bornée, 5 tours, somme de gauche à droite) ; exercice 2 démonstration directe (x = 0,5k après k tours, test à k = 6 et k = 7, croissance de la fonction carré sur [0 ; +∞[ pour l'encadrement 3 < √10 < 3,5, écart 3,5 − √10 ≈ 0,34 ≤ 0,5) ; exercice 3 disjonction de cas (bornes comprises / exclues) puis comparaison au seuil de 90 % ; hypothèses posées, connecteurs et conclusions qui répondent aux questions. Vocabulaire conforme au programme de Seconde 2026 (BO n° 14 du 2 avril 2026) : boucle bornée, non bornée, instruction conditionnelle, affectation ; la zone 3ème reste dans le cycle 4 (Scratch, répéter, répéter jusqu'à). Aucune correction.",
+        "fingerprint": "9616e556e3cc",
+        "invariants": "03238cf4a430"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : 172 tours retrouvé par (2,72 − 1)/0,01 = 172 et 317 par 3,17/0,01 ; 600 s retrouvé par 15 × 40 et par la droite T = 15n au point n = 40 ; s = 10 par la formule 4 × 5 / 2 ; 7 tours par 3,5/0,5 ; moyenne 25,015 = 250,15/10 ; cohérence entre texte, démonstrations, blocs python run (sorties 600, 10.0, 10, 3.5 et 7, 80 %, 60 %, 25.015) et descriptions des dessins (2,714, 3,162, 300 s, 600 s). Aucune instruction adressée à un agent dans le cours. Seule modification de toute la passe : ≈ ajoutés ligne 237.",
+        "fingerprint": "9616e556e3cc",
+        "invariants": "03238cf4a430"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après la retouche du piège classique (« passe de ≈ 19,90 à ≈ 20,12 », juste : 2,71³ = 19,9025 et 2,72³ = 20,1236). J'ai rendu la planche des 7 dessins en PNG et relu boucles-while.svg à part : essais 1 ; 1,5 ; 2 ; 2,5 (cubes 1 ; 3,375 ; 8 ; 15,625), arrêt à 3 (27 ≥ 20), cible 20, racine cubique ≈ 2,714 (20^(1/3) = 2,7144) placée à la bonne abscisse. Tout concorde avec le texte, le code et le texte alternatif. Aucun chevauchement ni débordement, check_figures sans alerte. Rien n'a été modifié.",
+        "fingerprint": "9616e556e3cc",
+        "invariants": "03238cf4a430",
+        "drawings": "5176f0491325"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (contrôle), exécution : les 5 blocs python run extraits et passés un par un dans tools/check_python.py (isolé, deux graines, avertissements = erreurs) : 0 erreur ; sorties relues (600 s / 10.0 min ; s = 0,1,3,6,10 ; x final 3.5 en 7 tours, racine de 10 3.162 ; 8 conformes, 2 rebuts, 80.0 % ; 80.0 % / 60.0 % / moyenne 25.015 mm / lot refusé). Aucune correction.",
+        "fingerprint": "9616e556e3cc",
+        "invariants": "03238cf4a430"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (contrôle), concordance : la ligne ajoutée au piège classique (x^3 passe de ≈ 19,90 à ≈ 20,12 avec un pas de 0,01) vérifiée en Python : en partant de x = 1, 2,71^3 = 19,9025… et 2,72^3 = 20,1236… (flottants accumulés : 19,902510999… et 20,123647999…), atteint en 172 tours, comme à la ligne 158 (« 172 tours et s'arrêterait à 2,72 »). Arrondis à deux décimales corrects. Aucune correction.",
+        "fingerprint": "9616e556e3cc",
+        "invariants": "03238cf4a430"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (contrôle), lecture du code : aucun bloc python modifié depuis la passe complète précédente ; la seule modification (texte du piège classique) ne touche pas au code et recommande bien while x**3 < 20 plutôt que != (boucle sans fin avec les flottants). Aucune correction.",
+        "fingerprint": "9616e556e3cc",
+        "invariants": "03238cf4a430"
       }
     ],
     "mathematiques/fil-5-algorithmique/dichotomie.md": [
@@ -2572,6 +2718,170 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "cc4607f788de",
         "invariants": "53c6577d4293"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (Seconde → Terminale), 3 zones dans « Ce que la notion représente » : boucle-pas-fixe, couper-en-deux, solution-encadree ; variante Terminale = texte d'origine. Programmes relus : Seconde 2026 (annexe 515402 : fonctions, signe, intervalles, boucle non bornée while, balayage, dichotomie pour un extrémum ; ni continuité ni valeurs intermédiaires), Première 2026 (annexe 515408 : suites arithmétiques et géométriques, seuil, dérivée et sens de variation ; ni dichotomie ni continuité), Terminale 2019 (annexe Éduscol spe246 : continuité, TVI, cas strictement monotone, méthode de dichotomie). Ligne Programme officiel exacte. Valeurs recalculées en Python : 172 tours (2,71³ = 19,902511 ; 2,72³ = 20,123648), 17 145 tours au pas 0,0001 (≈ 100 fois plus), f(2) = −12, f(3) = 7, f(2,5) = −4,375, 0,5^5 = 0,03125, 0,5^6 = 0,015625, 0,5^7 = 0,0078125. Aucune erreur dans le reste du cours ; 0 erreur de format sur ce cours (hors rappels [agents]).",
+        "fingerprint": "d4f4e2f88a63",
+        "invariants": "8a5b07ba20e3"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1, sources officielles : ligne Programme officiel conforme au registre (terminale-specialite-2019, BO spécial n° 8 du 25 juillet 2019, applicable aux terminales jusqu'au 31/08/2027 ; contenus cités : TVI et cas des fonctions continues strictement monotones, méthode de dichotomie, logarithme népérien). Zones de niveau relues contre les annexes notées au registre le 13/12/2026 : Seconde 2026 (boucle non bornée while, balayage, dichotomie pour un extrémum ; continuité et TVI seulement annoncés pour la Terminale, argument graphique « sans lever le crayon ») ; Première 2026 (suites arithmétiques et géométriques, algorithme de seuil, signe de la dérivée et variations ; continuité et TVI annoncés pour la Terminale) ; Terminale 2019 conforme. Corrigé : « 100 fois plus » en « environ 100 fois plus » dans la variante Terminale (17 145 / 172 ≈ 99,7). Aucun lien vers un texte officiel dans le cours. Registre non modifié (consigne).",
+        "fingerprint": "68644254dad7",
+        "invariants": "8a5b07ba20e3"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle sur la zone solution-encadree (Seconde, Première, Terminale), suite au signalement de l'agent sources. Seconde et Première : le « sans lever le crayon » et la courbe qui saute restent un argument graphique intuitif. Ni définition ni usage de la continuité comme notion enseignée ; le mot « continue » et le TVI y sont seulement annoncés pour la Terminale. Une seule correction en Seconde : « cette propriété des courbes sans saut s'appelle le TVI » mêlait la continuité et le théorème. Remplacé par « ce résultat sur les courbes tracées sans lever le crayon s'appellera le TVI : il garantit… ». Ligne 37 (« environ 100 fois plus », agent sources) relue : juste (17 145/172 ≈ 99,7). Rien d'autre modifié.",
+        "fingerprint": "d368503f6a41",
+        "invariants": "8a5b07ba20e3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 5 blocs python run passés par tools/check_python.py (isolé, deux fois, avertissements = erreurs) et relancés avec python3 -I -W error : 0 erreur, sorties stables, seul module math (chargé par Pyodide), aucun appel interdit. Aucune correction.",
+        "fingerprint": "f9aee5655b31",
+        "invariants": "8a5b07ba20e3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : valeurs des 3 zones de niveau (Seconde, Première, Terminale) recalculées en fractions exactes et en flottants : 172 tours au pas 0,01 et 17 145 au pas 0,0001 depuis x = 1 (rapport 99,7, « environ 100 fois plus »), 2,71³ = 19,902511, 2,72³ = 20,123648, x_171 = 2,71, f(2) = −12, f(3) = 7, f(2,5) = −4,375, 0,5^5 = 0,03125, 0,5^6 = 0,015625, 0,5^7 = 0,0078125, seuil n = 7, ∛20 ≈ 2,7144. Tableaux de l'exemple (f(m) des 7 tours) et de l'exercice 3 (9 tours), 72 tests réels du pas fixe depuis 2, log2 100 ≈ 6,64, log2 500 ≈ 8,97, log2 10 000 ≈ 13,29, V(0,5) ≈ 0,785, V(1) ≈ 1,571, 607,4 à 608,4 mm : tout concorde avec les sorties. Corrigé : « ≈ » ajouté devant 2,714 dans le texte de remplacement du dessin dicho-intervalles (valeur arrondie).",
+        "fingerprint": "f9aee5655b31",
+        "invariants": "8a5b07ba20e3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : pas de numpy, boucles while arrêtées sur la largeur (pas de test f(m) == 0), pas de division par zéro ni de racine d'un négatif sur [0,5 ; 1]. Non corrigé (consigne : ne modifier que le faux, code juste) mais signalé : noms français dans le code (tours, pas_fixe, dicho, tour) contraires à la règle « noms en anglais », valeurs 20, 0.01, 0.001 non nommées, lignes de plus de 79 caractères (PEP 8) dans les blocs des exercices 1 à 3.",
+        "fingerprint": "f9aee5655b31",
+        "invariants": "8a5b07ba20e3"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 7 dessins rendue (Chrome headless) et lue dessin par dessin, zones Seconde/Première/Terminale comprises ; positions recalculées (barres, milieux 2,5…2,71875 et f(m), 1/2^n, marches ceil(log2(1/ε)), cuve h = 608 mm à l'échelle, V(0,5), V(1), h ≈ 0,608). Corrigé : dicho-tvi panneau 2, le saut partait de −1,7 et non de −2 (morceau gauche abaissé, point plein à −2) ; dicho-intervalles, colonne largeur avec valeurs décimales 1/2 = 0,5 … 1/32 = 0,03125 et « solution ≈ 2,714 » ; dicho-graphe-ex, « ≈ 2,714 » et graduation 2 à l'origine de l'axe des x (l'axe vertical est en x = 2) ; dicho-graphe-ex3, graduations « ≈ 0,785 » et « ≈ 1,571 » ; titres SVG avec ≈. Texte alternatif de dicho-graphe-ex : « autour de la solution ≈ 2,714 ». Avertissement schema-valeur restant (2,625, 2,6875, 2,71875 sur dicho-graphe-ex) : valeurs lues par les points numérotés 3, 4, 5, non graduées pour ne pas surcharger l'axe.",
+        "fingerprint": "f9aee5655b31",
+        "invariants": "8a5b07ba20e3",
+        "drawings": "e332c8c89ef0"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral (variantes Seconde, Première, Terminale comprises) : tout recalculé en Python, en fractions exactes pour l'exemple : 2,71³ = 19,902511, 2,72³ = 20,123648, 172 et 17 145 tours, f(2) = −12, f(3) = 7, f(2,5) = −4,375, ℓ_5 = 0,03125, ℓ_6 = 0,015625, ℓ_7 = 0,0078125 ; tableau des 7 tours (f(m) = −4,375 ; 0,796875 ; −1,912 ; −0,589 ; 0,0959 ; −0,2486 ; −0,0768) ; log2 100 ≈ 6,64, log2 1000 ≈ 9,97, log2 10^6 ≈ 19,93, log2 10^4 ≈ 13,29, log2 500 ≈ 8,97 ; V(0,5) ≈ 0,785, V(1) ≈ 1,571, 9 tours de la cuve (solution ≈ 0,60815 m), 72 tests du pas fixe à partir de 2, 1/1,571 ≈ 0,64. Corrigé : exemple, étape 3, « entre 2,711 et 2,719 » (faux, la borne exacte est 2,7109375) remplacé par les bornes exactes « entre 2,7109375 et 2,71875 » ; exercice 3, « entre 607,4 et 608,4 mm » remplacé par « entre ≈ 607,4 et ≈ 608,4 mm (valeurs exactes : 607,421875 et 608,3984375 mm) » ; démonstration de l'exercice 3, étape 4 : intervalle exact [0,607421875 ; 0,6083984375] écrit avant sa valeur arrondie ; une phrase sous chaque tableau dit que les valeurs sont arrondies (f(m) au millième dans l'exemple ; milieux et bornes au millionième dans l'exercice 3, où 0,601563 > 0,6015625).",
+        "fingerprint": "b5bd2fb6523e",
+        "invariants": "b9057f416646"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : exercices 1, 2 et 3 en démonstration directe nommée ; hypothèses posées (largeur 1, continuité et stricte croissance de V admises par l'énoncé) ; étapes justifiées (stricte croissance de ln, ln 2 > 0, théorème des valeurs intermédiaires et cas strictement monotone du programme de Terminale 2019) ; plus petit entier tiré de n ≥ 9,97, 19,93, 6,64, 13,29, 8,97 ; conclusions qui répondent aux questions. Variantes Seconde et Première : aucune continuité ni TVI enseignés, seulement annoncés pour la Terminale (argument graphique « sans lever le crayon », dérivée positive en Première) : conforme. Remarque sans correction (rien de faux) : la formule de la largeur (b − a)/2^n n'a pas de bloc de démonstration dépliable sourcé ; le TVI est admis au programme. Aucune correction dans cette passe.",
+        "fingerprint": "b5bd2fb6523e",
+        "invariants": "b9057f416646"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : exemple refait par encadrement direct (2,7109375³ ≈ 19,923 < 20 < 2,71875³ ≈ 20,096) et par la racine cubique ≈ 2,71442 contenue dans l'intervalle final ; nombre de tours contrôlé par les puissances de 2 (2^7 = 128 ≥ 100 > 64, 2^9 = 512 ≥ 500 > 256, 2^10 = 1024, 2^14 = 16 384 ≥ 10 000 > 8 192, 2^20 = 1 048 576) ; cuve contrôlée par cas particuliers (h = 0,5 : demi-volume π R² L/2 ; h = 1 : π R² L) et homogénéité (L × R² en m³) ; largeur finale 0,5/512 ≈ 0,00098 m < 0,001 m ; ordre de grandeur 17 145/172 ≈ 99,7. Aucune autre valeur arrondie sans ≈ ni mention d'arrondi (les sorties des blocs Python sont des affichages de programme). check_format : seules restent sur ce cours les erreurs [agents] de repasse.",
+        "fingerprint": "b5bd2fb6523e",
+        "invariants": "b9057f416646"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 (contrôle), sources officielles : ligne Programme officiel inchangée et conforme (terminale-specialite-2019, BO spécial n° 8 du 25 juillet 2019, applicable aux terminales jusqu'à la rentrée 2027). Phrase reformulée de la variante Seconde (« En Terminale, ce résultat … s'appellera le théorème des valeurs intermédiaires ») exacte : Seconde 2026 (annexe 515402, registre) sans continuité ni TVI, argument graphique seul ; TVI au programme de terminale 2019 et aussi de terminale 2026 (annexe 515414 relue le 13/12/2026 : « Théorème des valeurs intermédiaires. Cas des fonctions continues strictement monotones », algorithme « Méthode de dichotomie »), donc l'annonce vaut aussi pour les élèves de seconde 2026. Mention « dichotomie pour approcher le maximum » (Seconde 2026 : dichotomie pour un extrémum) et variante Première 2026 (suites géométriques, seuil, dérivée ; TVI annoncé en Terminale) conformes. Valeurs précisées par le vérificateur (exemple travaillé, exercice 3) sans incidence sur les mentions de programme. Aucune modification du cours ; registre non modifié (consigne).",
+        "fingerprint": "b5bd2fb6523e",
+        "invariants": "b9057f416646"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Contrôle passe 1 (calcul littéral), après la passe de contrôle de sources : valeurs recalculées en Python. Variantes : f(2,5)=-4,375 ; l5=0,03125, l6=0,015625, l7=0,0078125. Exemple travaillé : 7 tours, f(m) recalculés, intervalle final [2,7109375 ; 2,71875], racine cubique de 20 ≈ 2,7144, 2,71^3≈19,90, 72 tests à pas fixe. Exercice 3 : V(0,5)≈0,785, V(1)≈1,571, log2 500≈8,97, 9 tours, tableau (m et f(m)) juste, [607,421875 ; 608,3984375] mm, repère à 608 mm. Aucune modification.",
+        "fingerprint": "b5bd2fb6523e",
+        "invariants": "b9057f416646"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Contrôle passe 2 (démonstrations) : exercices 1, 2 et 3, démonstration directe nommée, hypothèses (continuité, monotonie stricte, ln croissante, ln 2 > 0) posées, étapes justifiées, conclusions qui répondent à la question. Aucune modification.",
+        "fingerprint": "b5bd2fb6523e",
+        "invariants": "b9057f416646"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contrôle passe 3 (contre-calcul) : log2 par ln/ln 2 et par puissances (2^7=128, 2^9=512, 2^10=1024, 2^20=1048576) ; V(0,5)=pi R^2 L/2 et V(1)=pi R^2 L par l'aire du disque ; cohérence entre les tableaux, les blocs Python et les légendes des images. Rien de faux, aucune modification.",
+        "fingerprint": "b5bd2fb6523e",
+        "invariants": "b9057f416646"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle 1, lecture par image : dicho-graphe-ex, dicho-graphe-ex3, dicho-cuve, dicho-tvi rendus avec Chrome headless et relus. Les nouvelles bornes du texte (2,7109375 à 2,71875 ; 607,4 à 608,4 mm) et la phrase reformulée de la variante Seconde ne contredisent aucun dessin : la racine ≈ 2,714, les milieux 1 à 5 (2,5 ; 2,75 ; 2,625 ; 2,6875 ; 2,71875), h ≈ 0,608 m, V(0,5) ≈ 0,785, V(1) ≈ 1,571, R = 0,5 m, L = 2 m et le saut de −2 à +1 concordent. Aucune modification. Il reste l'avertissement schema-valeur (2,625 ; 2,6875 ; 2,71875 donnés par le texte alternatif, représentés sur le dessin par les points numérotés 3 à 5) : accepté.",
+        "fingerprint": "b5bd2fb6523e",
+        "invariants": "b9057f416646",
+        "drawings": "99d382c19afd"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution (contrôle) : les 5 blocs python run extraits et passés un par un à tools/check_python.py (isolé, deux exécutions, avertissements = erreurs) : 0 erreur, 0 avertissement. Sorties stables : 7 tours 2.711 ≤ x ≤ 2.719 ; 10 et 20 tours (9.97, 19.93) ; 100/7, 10000/14, 72 tests ; h entre 607.4 et 608.4 mm ; tableau des 9 tours. Aucune correction.",
+        "fingerprint": "b5bd2fb6523e",
+        "invariants": "b9057f416646"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance (contrôle des ajouts) : bornes exactes après 7 tours a=2,7109375, b=2,71875 identiques au code, x≈2,71 et racine cubique de 20 ≈ 2,7144 (texte alternatif ≈ 2,714) dans l'intervalle ; f(m) du tableau recalculés au millième (−4,375 exacte). Exercice 3 : bornes exactes 0,607421875 et 0,6083984375 m = 607,421875 et 608,3984375 mm, arrondies 607,4 et 608,4 comme le code ; V(0,5)≈0,785, V(1)≈1,571. Phrases sur les arrondis exactes. Remarque non corrigée : tour 6, 0,6015625 est écrit 0,601563 (arrondi au millionième correct) alors que round() de Python affiche 0.601562 (cas d'égalité) ; pas faux. Aucune correction.",
+        "fingerprint": "b5bd2fb6523e",
+        "invariants": "b9057f416646"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code (contrôle) : code inchangé depuis la passe précédente ; boucles bornées par la largeur (pas de test f(m)==0), pas de numpy, pas de division par zéro ni de racine d'un négatif sur [0,5 ; 1]. Aucune correction.",
+        "fingerprint": "b5bd2fb6523e",
+        "invariants": "b9057f416646"
       }
     ],
     "mathematiques/fil-5-algorithmique/equations-calcul-litteral.md": [
@@ -3314,6 +3624,143 @@
         "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes d'interpolation et d'ajustement » ajouté ; reste du cours inchangé, relu.",
         "fingerprint": "06191efeca18",
         "invariants": "a6aa41329864"
+      },
+      {
+        "agent": "prof",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (Première → BAC+1) : 3 zones dans « Ce que la notion représente » (mesures-presque-alignees, residu, pourquoi-le-carre), variantes Première et Terminale écrites, variante BAC+1 = texte d'origine inchangé. Programmes relus : première spécialité 2026 (annexe 515408) sans série à deux variables ni ajustement ; première technologique 2026 (annexe 515411) : nuage de points, point moyen, ajustement affine, moindres carrés présentés sans théorie ; terminale spécialité 2019 : moindres carrés seulement en repère historique (Gauss). Valeurs vérifiées en Python : accroissements 1,52/1,53/1,51 V ; droite y = 2,5x − 1,2 : résidus 0,7 ; 0,3 ; −0,4 ; −0,6, somme nulle, somme des carrés 1,1 ; droite y = 2,04x − 0,05 : 0,042 ; carrés 0,09 et 0,36. Exemple travaillé et exercices recalculés : aucune erreur. Ligne Programme officiel conforme au registre (but-gmp-2022, R1.03, R1.07). Aucune instruction suspecte lue.",
+        "fingerprint": "88cd287ebaa6",
+        "invariants": "7d1a86071b5e"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne Programme officiel confrontée au registre : but-gmp-2022 (BO spécial n° 4 du 26 mai 2022) en vigueur, R1.03 et R1.07 conformes à la table de l'annexe 10 (contenu des fiches toujours illisible : PDF tronqué, cache.media refusé). Repère F115 corrigé : le PPN du DUT GMP 2010 relu ce jour (enseignementsup-recherche.gouv.fr) donne F115 « Mathématiques : probabilités / statistiques » (statistique descriptive et probabilités, lois binomiale et normale, échantillonnage, estimation, tests) sans ajustement affine, moindres carrés ni coefficient de détermination ; la parenthèse fausse est remplacée. Zones de niveau : variante Première (programme 2026, spécialité sans nuage ni ajustement) : le nuage de points est présenté comme une construction concrète (points placés dans un repère comme pour un tableau de valeurs) ; résidus et carrés restent des calculs numériques. Variante Terminale (spécialité 2019 jusqu'au 31/08/2027, sans nuage ni ajustement) : « les points du nuage » remplacé par les points placés dans un repère ; optimisation et variance d'une série restent dans les acquis. Variante BAC+1 conforme. Aucun lien vers un texte officiel dans le cours. Aucune instruction suspecte rencontrée.",
+        "fingerprint": "5dba4e1d816f",
+        "invariants": "7d1a86071b5e"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Relecture après découpage du premier paragraphe de la variante Première (contrôle paragraphe-long) : contenu inchangé, mêmes constats que la passe précédente (F115 corrigé, nuage présenté comme construction concrète en Première, « nuage » retiré de la variante Terminale, ligne Programme officiel conforme à but-gmp-2022).",
+        "fingerprint": "e68d7a1e9404",
+        "invariants": "7d1a86071b5e"
+      },
+      {
+        "agent": "prof",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle après l'agent sources. Relu la ligne Programme officiel (BUT GMP 2022, R1.03 et R1.07, fiche F115 du DUT 2010 « probabilités / statistiques », ajustement affine non nommé) : juste et claire. Variante Première de mesures-presque-alignees : nuage de points construit concrètement puis défini, accroissements 1,52 / 1,53 / 1,51 V recalculés (Python), raisonnement proportionnalité → paliers égaux juste, niveau Première 2026 respecté. Variante Terminale : sans le mot nuage, U = aF, points alignés en théorie, compromis : juste et explicite. Aucune modification du texte. À signaler : bloc facile de « Pourquoi le carré », ligne « Les écarts ont donc tous le même signe » inexacte (ce sont les carrés qui sont positifs), non modifiée car hors du périmètre demandé.",
+        "fingerprint": "e68d7a1e9404",
+        "invariants": "7d1a86071b5e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 exécution : 4 blocs python run exécutés par tools/check_python.py (isolés, deux fois, -W error) : aucune erreur ni avertissement, modules standard, sorties identiques d'une exécution à l'autre. Bloc exercice 2 : la somme des résidus s'affichait « -0.0 » ; affichée maintenant en mV, entier : « somme (mV) : 0 ».",
+        "fingerprint": "8d90adcea907",
+        "invariants": "0045abe9e48a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 concordance : recalculé paliers 1,52/1,53/1,51 V ; y = 2,5x − 1,2 : résidus 0,7 ; 0,3 ; −0,4 ; −0,6, somme nulle, carrés 1,1 ; y = 2,04x − 0,05 : résidus 0,01 ; 0,07 ; −0,17 ; 0,09, S = 0,042 ; S(2) = 0,05 ; S(2,5) = 1,1 ; exemple 0,01521 / 0,001 / ≈ 157,7 N / r² ≈ 0,999994 ; ex. 3 0,008016 / 0,019 / ≈ 384,4 N / ≈ 2,4 N / ≈ 2,12 N / ≈ 0,28 % : tout concorde avec le code et les démonstrations. Ajout de ≈ devant des valeurs arrondies (7,7 N, r² ≈ 0,99999 du piège 2, 2,4 N et 0,28 % de la fiche, de l'étape 4 et de la conclusion de l'ex. 3). Bloc facile « Pourquoi le carré » : « Les écarts ont donc tous le même signe » (faux) remplacé par « Les carrés ne se compensent donc pas », et « positif » par « positif ou nul ».",
+        "fingerprint": "8d90adcea907",
+        "invariants": "0045abe9e48a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 lecture du code : pas de numpy, pas de division par zéro possible (abscisses distinctes), pas de boucle. Remarques laissées en l'état à la demande (rien de faux) : noms courts (mF, mU, sxy, res, r2, e), F et U en majuscules (PEP 8), effectif 4 et valeurs 750, 3.10, 2.40, 0.01521 écrits en dur au lieu de constantes nommées, deux affectations par ligne (mF, mU = ...).",
+        "fingerprint": "8d90adcea907",
+        "invariants": "0045abe9e48a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image de la planche (8 dessins), variantes Première/Terminale/BAC+1 comprises : valeurs recalculées (résidus 0,7/0,3/−0,4/−0,6 et somme 1,1 ; 0,042 exact ; produits 4,575/0,475/0,425/4,725 ; S(a) ; capteur a = 0,01521, b = 0,001, F ≈ 157,725 ; cellule a = 0,008016, b = 0,019, F ≈ 384,36, résidus +1/+7/−17/+9 mV), positions des points et flèches vérifiées au pixel. Corrigé : mc-parabole (étiquettes a = 2 et sommet qui chevauchaient la courbe déplacées avec repères pointillés, graduations vides à 2,04 et 1,1 retirées, graduations 1,4 et 2,7 ajoutées, S(2,5) = 1,1 exact au lieu de ≈) ; mc-centre (graduation 6 manquante ajoutée) ; mc-graphe-ex (axe U (V) du zoom sans nom, graduation 2,28 remplacée par 2,2825, ≈ 157,7 sur la graduation et la légende, flèche de lecture à l'abscisse exacte 157,725, étiquette du point moyen coupée par la flèche orange mise sur deux lignes) ; mc-graphe-ex1 (pente ≈ 2,07) ; mc-graphe-ex3 (équation U = 0,008016 F + 0,019 ajoutée, ≈ 384,4 N, ≈ 2,4 N, étiquette du décalage écartée de la droite). Textes alternatifs du .md : ≈ ajouté devant 2,07 (ex. 1) et 384,4 N (ex. 3).",
+        "fingerprint": "2ecc6806074f",
+        "invariants": "0045abe9e48a",
+        "drawings": "af4f67dc003b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1 calcul littéral : toutes les valeurs recalculées en fractions exactes (Python) : exemple (moyennes, produits, a = 0,01521, b = 0,001, résidus, r² ≈ 0,999994, F ≈ 157,7251 N, b/a ≈ 0,0657 N), parabole S(a) = 20,85 − 20,4a + 5a² = 0,042 + 5(a − 2,04)², exercices 1 à 3 (a = 501/62500, b = 0,019, F ≈ 384,356 N, décalage ≈ 2,370 N, linéarité ≈ 2,1208 N soit ≈ 0,2828 %). Corrigé : S(2,5) = 1,1 exact (ligne Résultat et texte alternatif mc-parabole.svg, « ≈ » remplacé par « = »). Déjà corrects : ≈ 7,7 N, ≈ 2,4 N / 0,28 % / 384,4 N, ≈ 0,99999 du piège n° 2.",
+        "fingerprint": "f3bfe062d895",
+        "invariants": "0a7ee7c5c09e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2 démonstrations : blocs demonstration des exercices 1 à 3 relus (démonstration directe nommée, données, étapes justifiées par le point moyen et les formules de a et b, conclusions qui répondent aux questions). Corrigé : exercice 1, « à 1,5 % près » remplacé par l'écart réel ≈ 1,3 % (6,2/3 ≈ 2,0667 contre 2,04). Constat non corrigé (consigne : ne rien changer d'autre) : les formules de a, b et r² n'ont pas de démonstration dépliable sourcée.",
+        "fingerprint": "f3bfe062d895",
+        "invariants": "0a7ee7c5c09e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3 contre-calcul : a vérifié par la formule n·Σxy − ΣxΣy, résidus de somme nulle, droite mal placée qui passe par le point moyen (2,5·2,5 − 1,2 = 5,05) donc S(2,5) = 0,042 + 5·0,46² = 1,1 = somme directe 0,49 + 0,09 + 0,16 + 0,36 ; ordres de grandeur (8 mV/N × 375 N ≈ 3 V), homogénéité (V/(V/N) = N). Cohérence texte, Python, SVG vérifiée. Aucune autre erreur.",
+        "fingerprint": "f3bfe062d895",
+        "invariants": "0a7ee7c5c09e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 exécution (contrôle) : les 4 blocs python run relancés avec tools/check_python.py, chacun isolé, et avec python3 -I -W error : 0 erreur, 0 avertissement, sortie identique d'une exécution à l'autre. Aucune modification.",
+        "fingerprint": "f3bfe062d895",
+        "invariants": "0a7ee7c5c09e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 concordance (contrôle des valeurs modifiées) : pente à vue 6,2/3 = 2,07 (bloc ex. 1, texte alternatif mc-graphe-ex1) ; écart 2,0667/2,04 − 1 = 1,31 %, donc environ 1,3 % ; S(2,5) = 0,042 + 5×0,46² = 1,1, recalculé aussi directement pour y = 2,5x − 1,2 (1,1000) ; S(2) = 0,05 ; ex. 3 lecture 3,10 V = 384,4 N (bloc). Texte, ligne Résultat et textes alternatifs concordent. Aucune modification.",
+        "fingerprint": "f3bfe062d895",
+        "invariants": "0a7ee7c5c09e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 lecture du code (contrôle) : code inchangé depuis la passe complète précédente ; pas de numpy, pas de division par zéro possible (sxx > 0, a ≠ 0), pas de boucle ouverte. Aucune modification.",
+        "fingerprint": "f3bfe062d895",
+        "invariants": "0a7ee7c5c09e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les retouches du vérificateur-python et du vérificateur : 8 dessins relus en PNG (Chrome headless). mc-residus : sommes 1,1 et 0,042 conformes au texte. mc-parabole : sommet (2,04 ; 0,042), S(2) = 0,05, S(2,5) = 1,1 placé à la bonne ordonnée, conforme au texte « S(2,5) = 1,1 ». mc-graphe-ex : point moyen (150 ; 2,2825) sur la droite, lecture 2,40 V -> ≈ 157,7 N à l'abscisse exacte. mc-graphe-ex1 : pente à vue ≈ 2,07, droite y = 2,04x − 0,05, résidus +0,01 ; +0,07 ; −0,17 ; +0,09 conformes. mc-graphe-ex3 : décalage 0,019 V (≈ 2,4 N), lecture 3,10 V -> ≈ 384,4 N à l'abscisse exacte, résidus +1, +7, −17, +9 mV. Bloc facile « Pourquoi le carré » sans dessin associé, rien de contradictoire. check_figures : aucun constat. Aucune modification.",
+        "fingerprint": "f3bfe062d895",
+        "invariants": "0a7ee7c5c09e",
+        "drawings": "7485cc5882ca"
       }
     ],
     "mathematiques/fil-4-statistiques/estimation-tests-hypothese.md": [
@@ -39123,6 +39570,188 @@
         "findings": "Seul changement : lien vers le nouveau cours polynomes-formes-quadratiques-elements-finis ajouté dans l'en-tête ; contenu inchangé.",
         "fingerprint": "9ca6a32e47e1",
         "invariants": "66c92a17d027"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, texte adapté au niveau : 3 zones dans « Ce que la notion représente » (pourquoi-un-polynome, interpoler-ajuster, conditions-coefficients), plage Première → BAC+1, variante BAC+1 = texte d'origine inchangé. Variantes Première (second degré, forme a x(x − 2), (x^n)' = n x^(n−1), primitives renvoyées à la terminale) et Terminale (primitive, intégrale et valeur moyenne, système 3 × 3 par substitution, unicité par le nombre de solutions d'une équation polynomiale des maths expertes). Ligne Programme officiel conforme au registre (but-gmp-2022, cpge-2021) ; paragraphe g) Lagrange confirmé sur le programme MPSI (version 2013, texte de 2021 non relu).",
+        "fingerprint": "1660672a1480",
+        "invariants": "e1e81de49139"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : valeurs des variantes recalculées en Python (fractions et numpy) : P(0) = 1, P(1) = 3, P(2) = 2, P(1,5) = 2,875, P'(1) = 0,5, intégrale de 0 à 2 = 5, valeur moyenne 2,5 ; résidus −0,1 ; 0,2 ; 0 ; −0,2 ; 0,1 et somme des carrés 0,1 ; polyfit = (1 ; 0,1 ; 0,5) ; a x(x − 2) par (1 ; 3) donne a = −3 (= 3·L₁ du dessin) ; système de Vandermonde (1 ; 3,5 ; −1,5). Aucune valeur arrondie, donc pas de ≈. Dessins non modifiés.",
+        "fingerprint": "1660672a1480",
+        "invariants": "e1e81de49139"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : Première sans primitive ni système à 3 inconnues (résidu défini dans la phrase, aire renvoyée à la terminale) ; Terminale : maths expertes nommées pour l'unicité ; paragraphes ≤ 60 mots. Signalé sans changer : la propriété « au plus n racines » (section Existence et unicité) ne cite que Bibm@th, site pédagogique, à doubler d'une source officielle (programme MPSI) ou universitaire.",
+        "fingerprint": "1660672a1480",
+        "invariants": "e1e81de49139"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1, sources officielles (13/12/2026). Ligne Programme officiel confrontée au registre : but-gmp-2022 (en vigueur), dut-gmp-2010 (remplacé, cité comme repère historique), cpge-1re-annee-2021 (en vigueur), licence-mathematiques-rncp40113 (en vigueur jusqu'au 31/12/2029). Annexe 1 du BO spécial n° 1 du 11 février 2021 (texte 2021, MPSI et MP2I) relue : chapitre « Polynômes et fractions rationnelles » (premier semestre), sous-partie c) « Fonctions polynomiales et racines » : « Le nombre de racines d'un polynôme non nul est majoré par son degré » ; sous-partie g) « Formule d'interpolation de Lagrange » : existence et unicité de P dans K_{n-1}[X], expression de P : citation du cours exacte. Corrigé : la propriété « au plus n racines » (section Existence et unicité) ne citait que Bibm@th ; elle cite maintenant le programme officiel (citation exacte, lien BO), Bibm@th gardé en complément ; paragraphe découpé (paragraphe-long). Zones de niveau : Première (programme 2026) : dérivée de x^n en première, primitives renvoyées à la terminale, forme a x(x-2) conforme ; résidus et ajustement présentés comme vocabulaire du cours, sans théorie, comme dans moindres-carres.md. Terminale (spécialité 2019, applicable jusqu'au 31/08/2027) : primitive, intégrale et valeur moyenne au programme ; unicité fondée sur la démonstration de maths expertes 2019 « Le nombre de solutions d'une équation polynomiale est inférieur ou égal à son degré », mention (maths expertes) explicite. Aucune instruction suspecte dans le texte lu.",
+        "fingerprint": "0f47467a2840",
+        "invariants": "36fb6825b7fc"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe de contrôle après l'agent sources, section « Existence et unicité » : passage relu (paragraphe coupé en deux : propriété « au plus n racines » puis citation du programme MPSI/MP2I 2021, sous-partie c)), juste, clair, bien enchaîné avec l'étape 2 (unicité) ; citation conforme à la note du registre (annexe 1 spe779 relue par l'agent sources). Corrigé : le bloc ::: demonstration prend le titre « Existence et unicité du polynôme d'interpolation de Lagrange » et une ligne **Source.** en dernier (BO spécial n° 1 du 11 février 2021, chapitre « Polynômes et fractions rationnelles », sous-partie g) « Formule d'interpolation de Lagrange »), comme le demande le guide § 4 quinquies. Zones de niveau (pourquoi-un-polynome, interpoler-ajuster, conditions-coefficients) relues : calculs refaits (P(1,5) = 2,875 ; intégrale 5 ; résidus et somme des carrés 0,1 ; a2 = -1,5, a1 = 3,5), variantes explicites et adaptées ; rien d'autre modifié.",
+        "fingerprint": "ef4f8cf22f1b",
+        "invariants": "1655bc6258b5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 6 blocs python run exécutés isolés (python -I, -W error) par check_format/check_python, deux fois, sortie identique, aucune erreur, aucun module hors bibliothèque standard (math seul), pas d'appel interdit. Aucune erreur à corriger.",
+        "fingerprint": "f02c93e6af33",
+        "invariants": "c04f7298edea"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties comparées au texte, aux variantes niveau Première/Terminale/BAC+1 et aux démonstrations : P(x) = 1 + 3,5x − 1,5x², P(1,5) = 2,875, P'(1) = 0,5, intégrale 0..2 = 5, moyenne 2,5, résidus −0,1 ; 0,2 ; 0 ; −0,2 ; 0,1, somme des carrés 0,1, a = −3, came (3,5 ; 7,5 ; 21,8° ; 213,3 mm²), exercices 1-3 (−0,125 ; 14,09 ; 10,03 ; 26,3 min ; 0,0155 ; 0,28 mm) : tout concorde. Runge recalculé : écart max P4 = 0,438, P10(0,94) = 1,959, f(0,94) = 0,0433. Ajout de ≈ devant les valeurs arrondies : 0,44 (texte et alt Runge), 1,96 et 0,04 (alt), 0,04 (piège 1), « à ≈ 4 mm » (ex. 2), 21,8° et 213,3 mm² (alt came et graphe), « environ trois fois » (ex. 3, rapport 3,1) ; sorties Python : angle ≈, aire ≈, T ≈, vitesse ≈.",
+        "fingerprint": "f02c93e6af33",
+        "invariants": "c04f7298edea"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : pas de numpy, noms anglais globalement clairs, PEP 8 respectée (deux lignes vides entre fonctions), pivot de Gauss avec pivot partiel (pas de division par zéro pour abscisses distinctes), boucles bornées, racine d'un nombre positif (6025). Remarques non corrigées (pas fausses, consigne de ne changer que l'erroné) : affectation multiple n, s2, s4 sur une ligne (ex. 2), noms courts s, t, us, littéraux 0,17/0,055/25/1350 non nommés (ex. 3).",
+        "fingerprint": "f02c93e6af33",
+        "invariants": "c04f7298edea"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image des 11 dessins (planche rendue en PNG avec Chrome headless) comparés au texte, aux trois variantes de niveau et aux calculs (Runge recalculé : écart max P4 ≈ 0,438, P10(0,94) ≈ 1,959, f(0,94) ≈ 0,043 ; came à l'échelle vérifiée, galet tangent en B ; résidus et poids refaits ; 3·L1 = −3x(x − 2) concorde avec la variante Première). Corrections : ≈ devant les valeurs arrondies (runge 0,44, 1,96, 0,04 ; came 21,8° ; graphe-ex aire 213,3 mm²) dans dessins et titres SVG ; P4/P10 écrits P₄/P₁₀ ; ajout de « où f ≈ 0,04 » (runge), de l'équation ajustée (graphe-ex2), de l'équation de la parabole et du résidu +0,015 (graphe-ex3) ; étiquettes de graduation passées au-dessus des courbes (lagrange, runge) ; étiquettes déplacées pour ne plus chevaucher courbe ou point (lagrange 1 et x, idee −0,1, ajustement résidus, graphe-ex2 nominal) ; traits de rappel vers les faces de coupe et de dépouille (usure) ; titres SVG L0 → L₀. Textes alternatifs du .md déjà conformes (≈ ajoutés par un autre agent), non modifiés.",
+        "fingerprint": "f02c93e6af33",
+        "invariants": "c04f7298edea",
+        "drawings": "e9f07427312f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : relu chaque calcul, y compris les variantes Première, Terminale et BAC+1 des 3 zones de niveau. Valeurs recalculées en Python, en fractions exactes quand c'est possible : P(1,5) = 23/8, intégrale sur [0 ; 2] = 5, base de Lagrange et Vandermonde (det V = 2), équations normales 5/10/30 (c = 0,5 ; b = 0,1 ; a = 1 ; résidus et S = 0,1 ; S(0,4) = 3,64), Runge (P4 : écart max ≈ 0,438 ; P10(0,94) ≈ 1,959 ; f(0,94) ≈ 0,0433), came (P = 0,4x − 0,005x² ; cotes 3,5 et 7,5 ; arctan 0,4 ≈ 21,8° ; aire 640/3), exercices 1, 2 et 3 (poids, P4(3) = 14,09 ; sommes 1,19, 1,54 et 5,18 ; T = (−25 + √6025)/2 ≈ 26,31 ; VB'(T) ≈ 0,01552 ; VB(25) = 0,28). Tout est juste. Corrigé : ligne 882, « à 26,3 min » devient « à ≈ 26,3 min » ; ligne 594, « 213,3 × 12 ≈ 2560 », qui utilisait une valeur arrondie sans ≈, devient « (640/3) × 12 = 2560 », valeur exacte.",
+        "fingerprint": "69ac5e9fd1a0",
+        "invariants": "877486281184"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : Lagrange (titre et Source BO MPSI/MP2I sous-partie g)) : existence par démonstration directe, unicité par l'absurde, hypothèse des abscisses distinctes utilisée pour les dénominateurs, propriété « au plus n racines » citée avec le BO ; c'est correct. Équations normales : démonstration directe par le sommet de la parabole, A = N > 0 et Σx_i² > 0 justifiés, unicité admise et annoncée comme admise ; c'est correct. Démonstrations des exercices 1, 2 et 3 : étapes et connecteurs corrects, conclusions qui répondent aux questions. Variante Terminale : unicité par le nombre de racines (maths expertes), un peu elliptique (la différence est nulle de façon implicite) mais pas fausse ; non modifiée. À noter : la formule det V = Π(x_j − x_i) est donnée sans démonstration dépliable (elle n'est utilisée que pour un exemple 3 × 3, recalculé) ; non modifiée, puisqu'elle n'est pas fausse. Aucune correction.",
+        "fingerprint": "69ac5e9fd1a0",
+        "invariants": "877486281184"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : Lagrange contrôlé par Vandermonde et inversement ; somme des poids égale à 1 (exercices 1 et 2) ; S(c) contrôlée par Σe_i·x_i² = 0 ; parabole de l'usure contrôlée par ses résidus (±0,01 ou 0) et par la droite (a = 0,17 = moyenne, b = 1,54/28) ; T vérifié en remplaçant dans VB(t) ; rapport des vitesses 0,01552/0,005 ≈ 3,1 (« environ trois fois ») ; volume exact 2560 mm³ ; homogénéité (mm, mm/min, mm², mm³). Relu toutes les valeurs arrondies : elles portent toutes ≈ ou « environ » après les 2 corrections de la passe 1. Aucune instruction suspecte dans le texte.",
+        "fingerprint": "69ac5e9fd1a0",
+        "invariants": "877486281184"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe de contrôle : ligne Source de la démonstration « Existence et unicité du polynôme d'interpolation de Lagrange » vérifiée sur l'annexe 1 du BO spécial n° 1 du 11 février 2021 (spe779_annexe_1373648.pdf, lien depuis la page BO ESRS2035779A) : chapitre « Polynômes et fractions rationnelles », sous-partie g) « Formule d'interpolation de Lagrange » (existence et unicité de P ∈ K_{n−1}[X], expression de P) : intitulé exact. Citation de la sous-partie c) inchangée et exacte. Liens vers education.gouv.fr seulement. Aucune modification.",
+        "fingerprint": "69ac5e9fd1a0",
+        "invariants": "877486281184"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (contrôle après sources), calcul littéral : relu variantes Première/Terminale/BAC+1 (P(1,5)=2,875, P'(1)=0,5, intégrale 5), base de Lagrange 0,1,2, Vandermonde (det V=2), équations normales 5 points (a=1, b=0,1, c=0,5, résidus, S=0,1, S(0,4)=3,64), came (P=0,4x-0,005x², P(10)=3,5, P(30)=7,5, arctan 0,4≈21,8°, aire 640/3, volume 2560), exercices 1 à 3 : tout recalculé en fractions exactes, conforme. Aucune modification.",
+        "fingerprint": "69ac5e9fd1a0",
+        "invariants": "877486281184"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 (contrôle), démonstrations : existence (directe) et unicité (par l'absurde, au plus n racines, BO spécial n°1 2021 cité) de Lagrange ; équations normales par le sommet de la parabole ; démonstrations des exercices 1 à 3 avec type de raisonnement, hypothèses, étapes justifiées et conclusion. Rien à corriger.",
+        "fingerprint": "69ac5e9fd1a0",
+        "invariants": "877486281184"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contrôle), contre-calcul : Lagrange exact vs forme développée (P(3)=-2, P(1,5)=-1/8 ex. 1, P4(3)=14,09 ex. 2), Runge refait par numpy (P10(0,94)≈1,96, écart max P4≈0,44, f(0,94)≈0,043), piège 2 (P(5)=8,5), somme t^4=1421875, ex. 3 (sommes 1,19/1,54/5,18, résidus droite et parabole, T≈26,3 min, VB'≈0,0155, VB(25)=0,28). Aucune erreur, fichier non modifié.",
+        "fingerprint": "69ac5e9fd1a0",
+        "invariants": "877486281184"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (contrôle), exécution : les 6 blocs python run extraits et passés un à un dans tools/check_python.py (isolé, deux fois, avertissements = erreurs) : 0 erreur, 0 avertissement ; relancés aussi avec python3 -I -W error : sorties identiques. Aucune correction.",
+        "fingerprint": "69ac5e9fd1a0",
+        "invariants": "877486281184"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (contrôle), concordance : exercice 3 question 4, 'à ≈ 26,3 min' concorde avec la sortie 'durée de vie T ≈ 26,3 min' et 0,005 + 0,0004 × 26,3 = 0,01552 ≈ 0,0155 mm/min (sortie identique) ; VB(25) = 0,28 mm concorde. Exemple travaillé, étape 7 : aire 640/3 ≈ 213,3 mm² (sortie du bloc came ≈ 213,3 mm²), d'où (640/3) × 12 = 2560 mm³, valeur exacte. Légende du graphe ex3 (T ≈ 26,3 min) concorde. Aucune correction.",
+        "fingerprint": "69ac5e9fd1a0",
+        "invariants": "877486281184"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (contrôle), lecture du code : code des blocs inchangé depuis la passe complète précédente ; noms anglais clairs, PEP 8, constantes nommées, pas de numpy, pas de division par zéro ni de boucle sans fin. Aucune correction : le fichier n'a pas été modifié.",
+        "fingerprint": "69ac5e9fd1a0",
+        "invariants": "877486281184"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les retouches du vérificateur (« à ≈ 26,3 min », « (640/3) × 12 = 2560 mm³ », ≈ dans les textes alternatifs). polyi-came.svg : A(0;0), B(20;6), C(40;8), pente 0,4, angle ≈ 21,8° (arctan 0,4) conformes. polyi-graphe-ex.svg : P(10) = 3,5, P(30) = 7,5, tangentes, aire ≈ 213,3 mm² = 640/3 conformes au texte et au volume 2560 mm³. polyi-graphe-ex3.svg : repère T placé en x = 401,3 px soit t = 26,31 min à l'échelle de l'axe (25 → 385,9 px, 30 → 444,7 px) et sur la ligne VB = 0,3 ; libellé T ≈ 26,3 min conforme. polyi-runge.svg : ≈ 0,44, ≈ 1,96 en x = ±0,94, f ≈ 0,04 conformes au texte alternatif. Aucune modification.",
+        "fingerprint": "69ac5e9fd1a0",
+        "invariants": "877486281184",
+        "drawings": "3c10806d7cf7"
       }
     ],
     "mathematiques/fil-1-linearite/polynomes-formes-quadratiques-elements-finis.md": [

@@ -88,7 +88,7 @@
 <circle cx="768.0" cy="183.2" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
 <line x1="836.0" y1="74.0" x2="836.0" y2="76.8" stroke="#ea580c" stroke-width="3"/>
 <circle cx="836.0" cy="74.0" r="5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="573.0" y="317.4" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">−0,1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="573.0" y="331.0" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">−0,1</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="641.0" y="296.4" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">0,2</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="777.0" y="184.4" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">−0,2</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="845.0" y="79.4" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">0,1</text>

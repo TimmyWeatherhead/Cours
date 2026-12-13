@@ -56,8 +56,8 @@
 <circle cx="401.3" cy="145.7" r="5.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="395.3" y="133.7" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">T ≈ 26,3 min</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="103.5" y="139.7" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">VB = 0,3 mm</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="103.5" y="77.9" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">parabole (bleu)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="103.5" y="99.3" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">droite (gris)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="103.5" y="77.9" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">parabole VB = 0,03 + 0,005t + 0,0002t² (bleu)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="103.5" y="99.3" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">droite des moindres carrés (gris)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="32.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">2. Résidus (mm)</text>
 <clipPath id="clip16"><rect x="558" y="58" width="324" height="304"/></clipPath>
 <line x1="569.4" y1="60.0" x2="569.4" y2="360.0" stroke="#e5e7eb" stroke-width="1"/>
@@ -104,6 +104,7 @@
 <circle cx="804.7" cy="247.5" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="851.8" cy="172.5" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="855.8" y="68.7" font-size="12" fill="#6b7280" text-anchor="end" font-weight="bold">+0,035</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="578.0" y="146.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">+0,015</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="757.6" y="323.7" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">−0,025</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="75.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">droite : résidus en arc</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="345.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">parabole : ±0,01 sans tendance</text>

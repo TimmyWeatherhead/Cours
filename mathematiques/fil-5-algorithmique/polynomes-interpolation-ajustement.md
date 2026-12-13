@@ -20,11 +20,30 @@ resume: Par n + 1 points d'abscisses distinctes passe un seul polynôme de degr�
 
 Entre deux valeurs, on ne sait rien. Pour calculer une valeur intermédiaire, une pente ou une aire, il faut une **formule** qui passe par ces valeurs, ou tout près.
 
+<!-- zone-niveau pourquoi-un-polynome : Première → BAC+1 -->
+::: niveau Première
+On choisit le plus souvent une fonction **polynôme**, comme la fonction du second degré $P(x) = 1 + 3{,}5x - 1{,}5x^2$ qui passe par les trois points de la came $(0 \,;\, 1)$, $(1 \,;\, 3)$ et $(2 \,;\, 2)$.
+
+- **Calculer une valeur.** Il suffit d'additions et de multiplications : $P(1{,}5) = 1 + 5{,}25 - 3{,}375 = 2{,}875$.
+- **Calculer une pente.** Avec la règle $(x^n)' = n\,x^{n-1}$ vue en première, $P'(x) = 3{,}5 - 3x$ : la pente de la courbe en $x = 1$ vaut $P'(1) = 0{,}5$.
+- **Calculer une aire.** L'aire sous la courbe se calcule aussi exactement, avec les primitives étudiées en terminale.
+:::
+
+::: niveau Terminale
+On choisit le plus souvent une fonction **polynôme**, comme $P(x) = 1 + 3{,}5x - 1{,}5x^2$, qui passe par les trois points de la came $(0 \,;\, 1)$, $(1 \,;\, 3)$ et $(2 \,;\, 2)$.
+
+- **Évaluer.** Additions et multiplications suffisent : $P(1{,}5) = 2{,}875$.
+- **Dériver.** $(x^n)' = n\,x^{n-1}$ donne $P'(x) = 3{,}5 - 3x$, donc une pente $P'(1) = 0{,}5$ en $x = 1$.
+- **Intégrer.** Une primitive de $P$ est $x + 1{,}75x^2 - 0{,}5x^3$, d'où $\int_0^2 P(x)\,\mathrm{d}x = 2 + 7 - 4 = 5$ : la valeur moyenne de $P$ sur $[0 \,;\, 2]$ vaut $5 \div 2 = 2{,}5$.
+:::
+
+::: niveau BAC+1
 On choisit presque toujours un **polynôme** $P(x) = a_0 + a_1 x + a_2 x^2 + \dots + a_n x^n$, pour trois raisons :
 
 - **Évaluer.** $P(x)$ ne demande que des additions et des multiplications : un tableur ou une commande numérique le calcule directement.
 - **Dériver.** La règle $(x^k)' = k\,x^{k-1}$ donne tout de suite une pente ou une vitesse.
 - **Intégrer.** Une primitive de $x^k$ est $\dfrac{x^{k+1}}{k+1}$ : une aire ou une valeur moyenne se calcule exactement.
+:::
 
 ::: facile
 On connaît une grandeur en quelques points seulement.
@@ -38,7 +57,22 @@ Il se dérive et il s'intègre facilement.
 
 Il y a deux façons de faire passer une courbe par des points.
 
+<!-- zone-niveau interpoler-ajuster : Première → BAC+1 -->
+::: niveau Première
+**Interpoler**, c'est tracer une courbe qui passe **exactement** par chaque point. Exemple : la parabole $P(x) = 1 + 3{,}5x - 1{,}5x^2$ passe par les trois points imposés par le plan, $(0 \,;\, 1)$, $(1 \,;\, 3)$ et $(2 \,;\, 2)$ : on vérifie $P(1) = 1 + 3{,}5 - 1{,}5 = 3$.
+
+**Ajuster**, c'est passer **au plus près** de mesures un peu imprécises. Pour cinq mesures, de $(0 \,;\, 0{,}9)$ à $(4 \,;\, 9{,}5)$, la parabole $y = 1 + 0{,}1x + 0{,}5x^2$ ne touche qu'un point. Les écarts entre mesure et courbe, appelés **résidus**, valent $-0{,}1$ ; $0{,}2$ ; $0$ ; $-0{,}2$ ; $0{,}1$.
+:::
+
+::: niveau Terminale
+**Interpoler**, c'est passer **exactement** par chaque point, quand les points sont sûrs : la parabole $P(x) = 1 + 3{,}5x - 1{,}5x^2$ passe par les trois cotes du plan $(0 \,;\, 1)$, $(1 \,;\, 3)$ et $(2 \,;\, 2)$.
+
+**Ajuster**, c'est passer **au plus près** de mesures entachées d'erreur. Pour cinq mesures, de $(0 \,;\, 0{,}9)$ à $(4 \,;\, 9{,}5)$, la parabole $y = 1 + 0{,}1x + 0{,}5x^2$ laisse les résidus $-0{,}1$ ; $0{,}2$ ; $0$ ; $-0{,}2$ ; $0{,}1$. Elle rend la plus petite possible la somme de leurs carrés, ici $0{,}1$.
+:::
+
+::: niveau BAC+1
 **Interpoler**, c'est passer **exactement** par chaque point. On le fait quand les points sont imposés (une cote du plan) ou très précis. **Ajuster**, c'est passer **au plus près** des points, sans forcément en toucher aucun. On le fait quand les points sont des mesures, avec leur petite erreur.
+:::
 
 **Ce que cela représente.**
 
@@ -58,9 +92,28 @@ On ajuste des mesures un peu fausses.
 
 ## Autant de conditions que de coefficients
 
+<!-- zone-niveau conditions-coefficients : Première → BAC+1 -->
+::: niveau Première
+Deux points fixent une droite $y = mx + p$ : deux nombres à trouver, deux conditions. Une fonction du second degré $ax^2 + bx + c$ a trois coefficients : il faut trois points.
+
+Exemple : les fonctions du second degré qui s'annulent en 0 et en 2 s'écrivent $a\,x(x - 2)$. Un troisième point fixe $a$ : pour passer par $(1 \,;\, 3)$, il faut $a \times 1 \times (-1) = 3$, donc $a = -3$. Avec plus de points que de coefficients, on ne peut qu'ajuster.
+:::
+
+::: niveau Terminale
+Deux points fixent une droite, trois points fixent une parabole $y = a_0 + a_1 x + a_2 x^2$ : trois coefficients, trois conditions. Pour $(0 \,;\, 1)$, $(1 \,;\, 3)$ et $(2 \,;\, 2)$ :
+
+$$a_0 = 1 \qquad a_0 + a_1 + a_2 = 3 \qquad a_0 + 2a_1 + 4a_2 = 2$$
+
+Avec $a_0 = 1$, il reste $a_1 + a_2 = 2$ et $2a_1 + 4a_2 = 1$, d'où $2a_2 = 1 - 4$ : $a_2 = -1{,}5$ et $a_1 = 3{,}5$.
+
+Cette parabole est la seule. La différence de deux solutions serait de degré au plus 2 et s'annulerait en 0, 1 et 2 ; or une équation polynomiale a au plus autant de solutions que son degré (maths expertes). Avec plus de points que de coefficients, on ajuste.
+:::
+
+::: niveau BAC+1
 Deux points fixent une droite, trois points fixent une parabole. Un polynôme de degré au plus $n$ a $n + 1$ coefficients $a_0, a_1, \dots, a_n$. Chaque point impose une égalité $P(x_i) = y_i$.
 
 Avec $n + 1$ points, on a autant d'équations que d'inconnues : on peut interpoler. Avec plus de points que de coefficients, on a trop d'équations : on ajuste.
+:::
 
 ```mermaid
 flowchart TB
@@ -141,9 +194,11 @@ Exemple avec les trois points $(0 \,;\, 1)$, $(1 \,;\, 3)$, $(2 \,;\, 2)$.
 
 **Théorème.** Soit $n + 1$ réels $x_0, \dots, x_n$ deux à deux distincts et $n + 1$ réels $y_0, \dots, y_n$. Il existe un **unique** polynôme $P$ de degré au plus $n$ tel que $P(x_i) = y_i$ pour tout $i$.
 
-La preuve utilise une propriété des polynômes vue en début de prépa. Un polynôme non nul de degré au plus $n$ a **au plus $n$ racines** ([résumé de cours de Bibm@th](https://www.bibmath.net/ressources/index.php?action=affiche&quoi=mathsup%2Fcours%2Fpolynome.html)).
+La preuve utilise une propriété des polynômes vue en début de prépa. Un polynôme non nul de degré au plus $n$ a **au plus $n$ racines**.
 
-::: demonstration
+Le programme de MPSI et MP2I l'énonce ainsi : « Le nombre de racines d'un polynôme non nul est majoré par son degré » ([BO spécial n° 1 du 11 février 2021, chapitre « Polynômes et fractions rationnelles », sous-partie c)](https://www.education.gouv.fr/bo/21/Special1/ESRS2035779A.htm) ; en complément, [Bibm@th](https://www.bibmath.net/ressources/index.php?action=affiche&quoi=mathsup%2Fcours%2Fpolynome.html)).
+
+::: demonstration Existence et unicité du polynôme d'interpolation de Lagrange
 
 **Données.** $n + 1$ abscisses $x_0, \dots, x_n$ deux à deux distinctes et $n + 1$ valeurs $y_0, \dots, y_n$.
 
@@ -180,6 +235,8 @@ $$D(x_j) = P(x_j) - Q(x_j) = y_j - y_j = 0$$
 Les $n + 1$ abscisses distinctes sont donc $n + 1$ racines de $D$. Or un polynôme non nul de degré au plus $n$ a au plus $n$ racines. Cela contredit $n + 1 > n$. La supposition est fausse, donc $Q = P$.
 
 **Conclusion.** Pour $n + 1$ abscisses distinctes, il existe un et un seul polynôme de degré au plus $n$ qui prend les valeurs $y_0, \dots, y_n$ : c'est $P(x) = \sum_{i=0}^{n} y_i\,L_i(x)$.
+
+**Source.** [Programme de mathématiques MPSI et MP2I, BO spécial n° 1 du 11 février 2021, chapitre « Polynômes et fractions rationnelles », sous-partie g) « Formule d'interpolation de Lagrange »](https://www.education.gouv.fr/bo/21/Special1/ESRS2035779A.htm)
 
 :::
 
@@ -273,10 +330,10 @@ sur $[-1 \,;\, 1]$, interpolée en des points équidistants. Plus le degré mont
 
   $$f(0{,}94) = \frac{1}{1 + 25 \times 0{,}8836} \approx 0{,}043$$
 
-- **Résultat.** $P_{10}(0{,}94) \approx 1{,}96$, alors que $f(0{,}94) \approx 0{,}04$. Avec 5 points, l'écart maximal n'était que de $0{,}44$.
+- **Résultat.** $P_{10}(0{,}94) \approx 1{,}96$, alors que $f(0{,}94) \approx 0{,}04$. Avec 5 points, l'écart maximal n'était que de $\approx 0{,}44$.
 - **Interprétation.** Monter le degré a multiplié l'erreur par plus de quatre. On interpole donc avec un **petit degré**, ou on choisit d'autres abscisses ([interpolation de Tchebychev](https://www.bibmath.net/dico/index.php?action=affiche&quoi=.%2Fi%2Finterpolationtchebychev.html)).
 
-![Phénomène de Runge pour f(x) = 1/(1 + 25x²) sur [−1 ; 1]. 1. Avec 5 points équidistants, P₄ s'écarte de f d'au plus 0,44. 2. Avec 11 points équidistants, P₁₀ monte à 1,96 près de x = ±0,94, où f vaut 0,04](img/polyi-runge.svg)
+![Phénomène de Runge pour f(x) = 1/(1 + 25x²) sur [−1 ; 1]. 1. Avec 5 points équidistants, P₄ s'écarte de f d'au plus ≈ 0,44. 2. Avec 11 points équidistants, P₁₀ monte à ≈ 1,96 près de x = ±0,94, où f vaut ≈ 0,04](img/polyi-runge.svg)
 
 ## L'ajustement par un polynôme de degré 2
 
@@ -463,7 +520,7 @@ Les équations de Vandermonde et les équations normales sont des systèmes lin�
 
 On cherche le profil polynomial de degré 2, puis deux cotes de contrôle, la pente aux deux extrémités et l'aire de la partie en relief.
 
-![1. Came plate à translation dessinée à l'échelle : la rampe va de A(0 ; 0) à C(40 ; 8) en passant par B(20 ; 6), puis un palier à 8 mm ; le galet du poussoir roule sur la rampe. 2. Les trois points imposés, la pente à l'entrée P′(0) = 0,4 et l'angle de pression 21,8°, inférieur à 30°](img/polyi-came.svg)
+![1. Came plate à translation dessinée à l'échelle : la rampe va de A(0 ; 0) à C(40 ; 8) en passant par B(20 ; 6), puis un palier à 8 mm ; le galet du poussoir roule sur la rampe. 2. Les trois points imposés, la pente à l'entrée P′(0) = 0,4 et l'angle de pression ≈ 21,8°, inférieur à 30°](img/polyi-came.svg)
 
 **Étape 1, poser le problème.** Trois abscisses distinctes 0, 20 et 40 : d'après le théorème, un seul polynôme $P$ de degré au plus 2 passe par $A$, $B$ et $C$.
 
@@ -519,12 +576,12 @@ for x, y in [(0, 0), (20, 6), (40, 8)]:
     print(f"P({x}) = {fr(profile(x))} mm (imposé : {y} mm)")
 print(f"cotes de contrôle : P(10) = {fr(profile(10))} mm, P(30) = {fr(profile(30))} mm")
 angle = math.degrees(math.atan(slope(0)))
-print(f"pente à l'entrée {fr(slope(0))}, angle {fr(angle)}° ; pente en C {fr(slope(40))}")
+print(f"pente à l'entrée {fr(slope(0))}, angle ≈ {fr(angle)}° ; pente en C {fr(slope(40))}")
 area = 0.2 * 40**2 - 0.005 * 40**3 / 3
-print(f"aire sous la rampe : {fr(area)} mm²")
+print(f"aire sous la rampe : ≈ {fr(area)} mm²")
 ```
 
-![Graphe de P(x) = 0,4x − 0,005x² sur [0 ; 40] : la courbe passe par A(0 ; 0), B(20 ; 6), C(40 ; 8) ; tangente de pente 0,4 en A et tangente horizontale en C ; cotes de contrôle P(10) = 3,5 et P(30) = 7,5 ; aire sous la courbe 213,3 mm²](img/polyi-graphe-ex.svg)
+![Graphe de P(x) = 0,4x − 0,005x² sur [0 ; 40] : la courbe passe par A(0 ; 0), B(20 ; 6), C(40 ; 8) ; tangente de pente 0,4 en A et tangente horizontale en C ; cotes de contrôle P(10) = 3,5 et P(30) = 7,5 ; aire sous la courbe ≈ 213,3 mm²](img/polyi-graphe-ex.svg)
 
 **Sur le graphe.**
 
@@ -534,11 +591,11 @@ print(f"aire sous la rampe : {fr(area)} mm²")
 - **Aire verte.** $\int_0^{40} P(x)\,\mathrm{d}x = 640/3 \approx 213{,}3$ mm².
 - **Interprétation.** Un seul polynôme a servi à évaluer, à dériver et à intégrer.
 
-**Étape 7, interpréter.** Le profil $y = 0{,}4x - 0{,}005x^2$ tient les trois cotes du plan. Son raccord horizontal en $C$ vient du choix des points : le sommet de la parabole tombe en $x = 40$. Pour une came de 12 mm d'épaisseur, le relief a un volume de $213{,}3 \times 12 \approx 2560$ mm³.
+**Étape 7, interpréter.** Le profil $y = 0{,}4x - 0{,}005x^2$ tient les trois cotes du plan. Son raccord horizontal en $C$ vient du choix des points : le sommet de la parabole tombe en $x = 40$. Pour une came de 12 mm d'épaisseur, le relief a un volume de $(640/3) \times 12 = 2560$ mm³.
 
 # Pièges classiques
 
-> **Piège classique** : monter le degré pour « coller mieux ». Avec 11 points équidistants, le polynôme d'interpolation de $f(x) = \frac{1}{1 + 25x^2}$ vaut environ 1,96 en $x = 0{,}94$, où $f$ vaut 0,04 : c'est le phénomène de Runge. On interpole avec peu de points, ou par morceaux de petit degré.
+> **Piège classique** : monter le degré pour « coller mieux ». Avec 11 points équidistants, le polynôme d'interpolation de $f(x) = \frac{1}{1 + 25x^2}$ vaut environ 1,96 en $x = 0{,}94$, où $f$ vaut $\approx 0{,}04$ : c'est le phénomène de Runge. On interpole avec peu de points, ou par morceaux de petit degré.
 
 > **Piège n°2** : interpoler des mesures bruitées. Les mesures $(0 \,;\, 0)$, $(1 \,;\, 1{,}1)$, $(2 \,;\, 1{,}9)$, $(3 \,;\, 3)$ suivent $y = x$ à 0,1 près. Leur polynôme d'interpolation $1{,}45x - 0{,}45x^2 + 0{,}1x^3$ recopie le bruit et donne $P(5) = 8{,}5$ au lieu d'environ 5. Des mesures s'ajustent, elles ne s'interpolent pas.
 
@@ -690,7 +747,7 @@ On veut prolonger le profil jusqu'à $x = 3$ mm, où la cote nominale vaut $1 + 
 
    $$1 + 0{,}01 \times 3 + 3^2 = 10{,}03$$
 
-3. **Choix.** L'ajustement donne 10,03 mm, à 0,03 mm de la cote nominale ; l'interpolation donne 14,09 mm, à 4 mm. On retient l'**ajustement**.
+3. **Choix.** L'ajustement donne 10,03 mm, à 0,03 mm de la cote nominale ; l'interpolation donne 14,09 mm, à ≈ 4 mm. On retient l'**ajustement**.
 
    Les poids de Lagrange en 3 vont jusqu'à 10 en valeur absolue. L'erreur de 0,18 mm au point central devient à elle seule $10 \times 0{,}18 = 1{,}8$ mm.
 
@@ -822,7 +879,7 @@ On pose $u = \dfrac{t - 15}{5}$, qui vaut $-3, -2, \dots, 3$.
 
    L'équation $VB(T) = 0{,}3$ devient $T^2 + 25T - 1350 = 0$, de racine positive $T \approx 26{,}3$ min.
 
-4. **Vitesse d'usure et décision.** $VB'(t) = 0{,}005 + 0{,}0004t$ vaut 0,005 mm/min au début et environ 0,0155 mm/min à 26,3 min : l'usure va trois fois plus vite en fin de vie. On change la plaquette toutes les **25 minutes** : $VB(25) = 0{,}03 + 0{,}125 + 0{,}125 = 0{,}28$ mm, sous le critère.
+4. **Vitesse d'usure et décision.** $VB'(t) = 0{,}005 + 0{,}0004t$ vaut 0,005 mm/min au début et environ 0,0155 mm/min à ≈ 26,3 min : l'usure va environ trois fois plus vite en fin de vie. On change la plaquette toutes les **25 minutes** : $VB(25) = 0{,}03 + 0{,}125 + 0{,}125 = 0{,}28$ mm, sous le critère.
 
 ::: demonstration
 
@@ -932,8 +989,8 @@ a, b, c = solve([[s[0], s[1], s[2]], [s[1], s[2], s[3]], [s[2], s[3], s[4]]], rh
 print(f"VB = {fr(a)} + {fr(b)} u + {fr(c)} u²")
 print("résidus de la parabole :", " ; ".join(fr(w - (a + b * u + c * u**2), 3) for u, w in zip(us, wear)))
 life = (-25 + math.sqrt(25**2 + 4 * 1350)) / 2
-print(f"durée de vie T = {fr(life, 1)} min")
-print(f"vitesse d'usure : {fr(0.005)} puis {fr(0.005 + 0.0004 * life)} mm/min")
+print(f"durée de vie T ≈ {fr(life, 1)} min")
+print(f"vitesse d'usure : {fr(0.005)} puis ≈ {fr(0.005 + 0.0004 * life)} mm/min")
 print(f"VB(25) = {fr(0.03 + 0.005 * 25 + 0.0002 * 25**2, 2)} mm")
 ```
 

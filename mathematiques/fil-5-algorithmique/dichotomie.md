@@ -16,10 +16,27 @@ resume: Quand une équation ne se résout pas à la main, la dichotomie encadre 
 
 ## La boucle à petits pas coûte cher
 
+<!-- zone-niveau boucle-pas-fixe : Seconde → Terminale -->
+::: niveau Seconde
+Au cours sur les [boucles](algorithmique-boucles.md), on cherchait l'arête d'un cube de 20 dm³, c'est-à-dire le nombre $x$ tel que $x^3 = 20$. Une boucle non bornée (`while`) partait de $x = 1$ et ajoutait 0,01 tant que $x^3 < 20$ : c'est un **balayage**.
+
+- **Coût.** Elle s'arrête à $x = 2{,}72$ après 172 tours, car $2{,}71^3 = 19{,}902511 < 20$ et $2{,}72^3 = 20{,}123648$. Avec un pas de 0,0001, il en faudrait 17 145, environ 100 fois plus.
+- **Défaut.** Le balayage avance **à l'aveugle** : il ne profite pas de ce qu'il a appris à chaque essai.
+:::
+
+::: niveau Première
+Au cours sur les [boucles](algorithmique-boucles.md), on cherchait l'arête d'un cube de 20 dm³, la solution de $x^3 = 20$. Les valeurs essayées forment la suite arithmétique de premier terme 1 et de raison 0,01 : $x_n = 1 + 0{,}01n$. La boucle `while` est un **algorithme de seuil** : elle cherche le premier $n$ tel que $x_n^3 \geq 20$.
+
+- **Coût.** Ce seuil est $n = 172$, car $x_{171}^3 = 2{,}71^3 = 19{,}902511 < 20$ et $x_{172}^3 = 2{,}72^3 = 20{,}123648$. Avec une raison de 0,0001, il faudrait 17 145 tours, environ 100 fois plus.
+- **Défaut.** La boucle à pas fixe avance **à l'aveugle** : elle ne profite pas de ce qu'elle a appris à chaque essai.
+:::
+
+::: niveau Terminale
 Au cours sur les [boucles](algorithmique-boucles.md), on cherchait l'arête d'un cube de 20 dm³, la solution de $x^3 = 20$, en avançant de 0,01 en 0,01 à partir de 1 :
 
-- **Coût.** Il a fallu 172 tours ; pour une précision de 0,0001, il en faudrait 100 fois plus.
+- **Coût.** Il a fallu 172 tours ; pour une précision de 0,0001, il en faudrait environ 100 fois plus.
 - **Défaut.** La boucle à pas fixe avance **à l'aveugle** : elle ne profite pas de ce qu'elle a appris à chaque essai.
+:::
 
 ::: facile
 On cherche une solution à petits pas.
@@ -29,11 +46,34 @@ La boucle avance sans utiliser ce qu'elle apprend.
 
 ## Couper en deux, garder la bonne moitié
 
+<!-- zone-niveau couper-en-deux : Seconde → Terminale -->
+::: niveau Seconde
+La dichotomie fait comme quand on cherche un mot dans le dictionnaire : on ouvre **au milieu**, on regarde si le mot est avant ou après, et on jette la moitié inutile. Puis on recommence sur la moitié qui reste.
+
+Exemple avec $f(x) = x^3 - 20$. On a $f(2) = -12$, négatif, et $f(3) = 7$, positif : la solution de $f(x) = 0$ est dans l'intervalle $[2 ; 3]$. Au milieu, $f(2{,}5) = 15{,}625 - 20 = -4{,}375$ est négatif, comme $f(2)$ : la solution est dans $[2{,}5 ; 3]$.
+
+On garde cette moitié et on recommence. À chaque tour, l'intervalle est **deux fois plus court** : sa longueur passe de 1 à 0,5, puis 0,25, 0,125… Le programme de Seconde utilise déjà cette idée pour approcher le maximum d'une fonction.
+:::
+
+::: niveau Première
+La dichotomie fait comme quand on cherche un mot dans le dictionnaire : on ouvre **au milieu**, on regarde si le mot est avant ou après, et on jette la moitié inutile. Puis on recommence sur la moitié qui reste.
+
+Pour une équation $f(x) = 0$, on part d'un intervalle $[a ; b]$ où l'on sait que la solution se trouve. On calcule $f$ au milieu $m$. Selon le **signe** de $f(m)$, la solution est dans $[a ; m]$ ou dans $[m ; b]$ : on garde cette moitié.
+
+Les longueurs successives forment une **suite géométrique** de premier terme 1 (sur $[2 ; 3]$) et de raison 0,5 : la longueur après $n$ tours vaut
+
+$$\ell_n = 0{,}5^n$$
+
+Après 5 tours, $\ell_5 = 0{,}5^5 = 0{,}03125$. Le seuil pour une précision de 0,01 est $n = 7$ : $\ell_6 = 0{,}015625$ est encore trop grand, et $\ell_7 = 0{,}0078125$ convient.
+:::
+
+::: niveau Terminale
 La dichotomie fait comme quand on cherche un mot dans le dictionnaire : on ouvre **au milieu**, on regarde si le mot est avant ou après, et on jette la moitié inutile. Puis on recommence sur la moitié qui reste.
 
 Pour une équation $f(x) = 0$, on part d'un intervalle $[a ; b]$ où l'on sait que la solution se trouve. On calcule $f$ au milieu $m$. Selon le **signe** de $f(m)$, la solution est dans $[a ; m]$ ou dans $[m ; b]$ : on garde cette moitié. À chaque tour, l'intervalle est **deux fois plus court**.
+:::
 
-![Cinq tours de dichotomie sur [2 ; 3] pour x³ − 20 = 0 : l'intervalle garde la solution 2,714 et sa largeur passe de 1 à 0,5 ; 0,25 ; 0,125 ; 0,0625 ; 0,03125](img/dicho-intervalles.svg)
+![Cinq tours de dichotomie sur [2 ; 3] pour x³ − 20 = 0 : l'intervalle garde la solution ≈ 2,714 et sa largeur passe de 1 à 0,5 ; 0,25 ; 0,125 ; 0,0625 ; 0,03125](img/dicho-intervalles.svg)
 
 ::: facile
 On cherche un mot dans un dictionnaire.
@@ -45,7 +85,22 @@ Cette méthode s'appelle la **dichotomie**.
 
 ## Pourquoi la solution ne peut pas s'échapper
 
+<!-- zone-niveau solution-encadree : Seconde → Terminale -->
+::: niveau Seconde
+Sur la courbe de $f(x) = x^3 - 20$, le point $(2 ; -12)$ est sous l'axe des abscisses et le point $(3 ; 7)$ au-dessus. Cette courbe se trace **sans lever le crayon** : pour passer de l'un à l'autre, elle coupe forcément l'axe entre 2 et 3. Là, $f(x) = 0$.
+
+Une courbe qui « saute », par exemple de $-2$ à $+1$, peut changer de signe sans couper l'axe. En Terminale, ce résultat sur les courbes tracées sans lever le crayon s'appellera le **théorème des valeurs intermédiaires** : il garantit que la solution reste dans la moitié que l'on garde.
+:::
+
+::: niveau Première
+Si $f(a)$ est négatif et $f(b)$ positif, et si la courbe de $f$ se trace **sans lever le crayon**, alors elle traverse forcément l'axe des abscisses entre $a$ et $b$. En Terminale, on dira que $f$ est **continue** : c'est le **théorème des valeurs intermédiaires**. Il garantit une solution dans la moitié que l'on garde.
+
+La dérivée dit en plus s'il n'y en a qu'une. Pour $f(x) = x^3 - 20$, $f'(x) = 3x^2 > 0$ sur $[2 ; 3]$ : $f$ est strictement croissante, elle ne coupe l'axe qu'une fois. Comme $f(2) = -12$ et $f(3) = 7$, la solution unique est entre 2 et 3.
+:::
+
+::: niveau Terminale
 Si $f(a)$ est négatif et $f(b)$ positif, et si la courbe de $f$ se trace **sans lever le crayon** (la fonction est continue), alors la courbe traverse forcément l'axe horizontal quelque part entre $a$ et $b$. C'est le **théorème des valeurs intermédiaires**. Il garantit qu'il y a une solution dans l'intervalle, et donc dans la moitié que l'on garde.
+:::
 
 ```mermaid
 flowchart TB
@@ -168,7 +223,9 @@ Il faut donc **7 tours**.
 | 6 | 2,6875 | 2,71875 | 2,703125 | −0,249 | $[2{,}703125 ; 2{,}71875]$ |
 | 7 | 2,703125 | 2,71875 | 2,7109375 | −0,077 | $[2{,}7109375 ; 2{,}71875]$ |
 
-Après 7 tours, la largeur vaut $\frac{1}{128} \approx 0{,}0078 < 0{,}01$ : la solution est entre 2,711 et 2,719, soit $x \approx 2{,}71$.
+Les valeurs de $f(m)$ sont arrondies au millième (sauf $-4{,}375$, exacte).
+
+Après 7 tours, la largeur vaut $\frac{1}{128} \approx 0{,}0078 < 0{,}01$ : la solution est entre 2,7109375 et 2,71875, soit $x \approx 2{,}71$.
 
 **Étape 4, vérifier.** $\sqrt[3]{20} \approx 2{,}7144$ est bien dans l'intervalle final ✓. Et $2{,}71^3 \approx 19{,}90$, proche de 20.
 
@@ -188,7 +245,7 @@ while b - a > 0.01:
 print(tours, "tours :", round(a, 3), "≤ x ≤", round(b, 3))
 ```
 
-![La courbe f(x) = x³ − 20 sur [2 ; 3] et les milieux essayés : 2,5 (f négatif), 2,75 (positif), 2,625, 2,6875 (négatifs), 2,71875 (positif) ; ils se resserrent autour de 2,714, où la courbe coupe l'axe](img/dicho-graphe-ex.svg)
+![La courbe f(x) = x³ − 20 sur [2 ; 3] et les milieux essayés : 2,5 (f négatif), 2,75 (positif), 2,625, 2,6875 (négatifs), 2,71875 (positif) ; ils se resserrent autour de la solution ≈ 2,714, où la courbe coupe l'axe](img/dicho-graphe-ex.svg)
 
 **Sur le graphe.**
 
@@ -395,7 +452,9 @@ Ici, $\arccos u$ désigne l'angle, en radians, compris entre 0 et $\pi$, dont le
    | 8 | 0,607422 | −0,001 | $[0{,}607422 ; 0{,}609375]$ |
    | 9 | 0,608398 | +0,0005 | $[0{,}607422 ; 0{,}608398]$ |
 
-   La hauteur est entre 607,4 et 608,4 mm. **Décision** : le repère 1000 L se place à **608 mm** du fond.
+   Dans ce tableau, les milieux et les bornes sont arrondis au millionième, et les valeurs de $f(m)$ arrondies.
+
+   La hauteur est entre ≈ 607,4 et ≈ 608,4 mm (valeurs exactes : 607,421875 et 608,3984375 mm). **Décision** : le repère 1000 L se place à **608 mm** du fond.
 
    ```python run
    import math
@@ -438,7 +497,7 @@ $$n \geq \frac{\ln 500}{\ln 2} \approx 8{,}97$$
 
 soit $n = 9$ tours.
 
-**Étape 4.** Les 9 tours (tableau) laissent l'intervalle $[0{,}607422 ; 0{,}608398]$, de largeur inférieure à 0,001.
+**Étape 4.** Les 9 tours (tableau) laissent l'intervalle $[0{,}607421875 ; 0{,}6083984375]$, soit environ $[0{,}607422 ; 0{,}608398]$, de largeur inférieure à 0,001.
 
 **Conclusion.** La hauteur cherchée vaut environ 0,608 m : le repère 1000 L se place à 608 mm du fond.
 

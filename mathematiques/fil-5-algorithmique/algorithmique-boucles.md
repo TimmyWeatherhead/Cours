@@ -16,9 +16,20 @@ resume: Quand une formule ne se remonte plus à la main, on fait essayer la mach
 
 ## Quand la formule ne se remonte plus
 
+<!-- zone-niveau essayer-quand-formule-bloque : 3ème → Seconde -->
+::: niveau 3ème
+Au cours précédent, on remontait une formule en défaisant ses opérations. Ça ne marche pas toujours. Un réservoir cubique doit contenir 20 litres, soit 20 dm³ : quelle arête lui donner ? Il faut un nombre $x$ tel que $x \times x \times x = 20$, et aucune opération apprise en 3ème ne défait « mettre au cube ».
+
+On peut pourtant **essayer** : $2 \times 2 \times 2 = 8$, trop petit ; $3 \times 3 \times 3 = 27$, trop grand ; l'arête est entre 2 et 3 dm. On essaie 2,5, puis 2,7… À la main, c'est long.
+
+Dans Scratch, le bloc « répéter jusqu'à » fait ces essais à notre place, très vite, à condition de lui dire exactement **quoi répéter** (ajouter un petit pas à $x$) et **quand s'arrêter** (quand le cube atteint 20). Une telle liste d'instructions s'appelle un **algorithme**.
+:::
+
+::: niveau Seconde
 Au cours précédent, on remontait une formule en défaisant ses opérations. Ça ne marche pas toujours. Un réservoir cubique doit contenir 20 litres, soit 20 dm³ : quelle arête lui donner ? Il faut un nombre $x$ tel que $x^3 = 20$, et aucune opération apprise en 3ème ne défait « mettre au cube ».
 
 On peut pourtant s'en sortir en **essayant** : $2^3 = 8$, trop petit ; $3^3 = 27$, trop grand ; la réponse est entre 2 et 3. On essaie 2,5, puis 2,7… C'est long à la main, mais une machine fait ça très vite, à condition de lui dire exactement **quoi répéter** et **quand s'arrêter**. C'est ce qu'on appelle un **algorithme**.
+:::
 
 ::: facile
 Parfois, la formule est trop difficile à défaire.
@@ -30,15 +41,39 @@ Un ordinateur le fait très vite.
 
 ## Trois briques suffisent
 
+<!-- zone-niveau trois-briques : 3ème → Seconde -->
+::: niveau 3ème
+Tout algorithme, du petit script Scratch au programme d'une machine-outil, est fait de trois briques déjà rencontrées sous forme de blocs :
+
+- la **séquence** : des blocs empilés, exécutés dans l'ordre, de haut en bas ;
+- l'**instruction conditionnelle** : le bloc « si … alors … sinon », pour choisir entre deux chemins ;
+- la **boucle** : le bloc « répéter 40 fois », quand on connaît le nombre de tours (en Seconde : **boucle bornée**), ou le bloc « répéter jusqu'à … », quand on s'arrête sur une condition (**boucle non bornée**).
+
+Attention au sens : « répéter jusqu'à $x^3 \geq 20$ » revient à « répéter **tant que** $x^3 < 20$ ». Python n'a que la seconde forme, `while`.
+:::
+
+::: niveau Seconde
 Tout algorithme, du plus simple au programme d'une commande numérique, est fait de trois briques :
 
 - la **séquence** : des instructions exécutées dans l'ordre, l'une après l'autre ;
 - l'**instruction conditionnelle** : « si… alors… sinon… », pour choisir entre deux chemins ;
 - la **boucle** : répéter un bloc d'instructions, un nombre de fois fixé à l'avance (**boucle bornée**) ou tant qu'une condition est vraie (**boucle non bornée**).
+:::
 
+<!-- zone-niveau variable-affectation : 3ème → Seconde -->
+::: niveau 3ème
+Les valeurs que l'algorithme manipule sont rangées dans des **variables**, comme dans Scratch : une boîte qui porte un nom (`temps`, `x`, `conformes`) et dont le contenu peut changer à chaque tour.
+
+Le bloc « mettre temps à 0 » range 0 dans la boîte ; le bloc « ajouter 15 à temps » la fait passer de 0 à 15, puis de 15 à 30. Ranger une valeur dans une variable s'appelle une **affectation**.
+
+En Python, « ajouter 15 à temps » s'écrit `temps = temps + 15` et se lit « temps prend la valeur temps + 15 ». Ce n'est pas une équation : aucun nombre $t$ ne vérifie $t = t + 15$.
+:::
+
+::: niveau Seconde
 Les valeurs que l'algorithme manipule sont rangées dans des **variables** : une boîte qui porte un nom (`temps`, `x`, `conformes`) et dont le contenu peut changer à chaque tour.
 
 Donner une valeur à une variable s'appelle une **affectation**. En Python, `s = s + i` se lit « $s$ prend la valeur $s + i$ » : ce n'est pas une équation.
+:::
 
 ::: facile
 Un **algorithme** est une suite d'instructions.
@@ -51,7 +86,16 @@ Une **variable** est une boîte avec un nom. Son contenu peut changer.
 
 ## Un organigramme pour voir le chemin
 
+<!-- zone-niveau organigramme-fleche-remonte : 3ème → Seconde -->
+::: niveau 3ème
+Avant d'écrire le programme, on dessine souvent son **organigramme** : des cases pour les actions, des losanges pour les questions, des flèches pour le chemin. Dans Scratch, une boucle est un bloc qui en entoure d'autres ; dans l'organigramme, c'est une flèche qui **remonte** vers la question.
+
+Pour percer $n = 40$ trous : le compteur part de 0 ; tant que la réponse à « compteur < 40 ? » est oui, on perce un trou et on ajoute 1 au compteur. Après le 40e trou, le compteur vaut 40, la réponse devient non : fin. C'est « répéter 40 fois », dessiné à plat.
+:::
+
+::: niveau Seconde
 Avant d'écrire le programme, on dessine souvent son **organigramme** : des cases pour les actions, des losanges pour les décisions, des flèches pour le chemin. La boucle se voit tout de suite : c'est une flèche qui **remonte**.
+:::
 
 ```mermaid
 flowchart TB
@@ -113,7 +157,7 @@ print(x)              # premier x tel que x³ ≥ 20
 - **Résultat.** Au cinquième essai, $3^3 = 27 \geq 20$ : la condition est fausse, la boucle s'arrête avec $x = 3$.
 - **Interprétation.** La **racine cubique** $\sqrt[3]{20} \approx 2{,}714$ est entre les deux derniers essais. Avec un pas de 0,01, la boucle ferait 172 tours et s'arrêterait à 2,72.
 
-![La courbe y = x³ et la ligne y = 20 ; les essais de la boucle à x = 1 ; 1,5 ; 2 ; 2,5 (cube inférieur à 20, on continue) et x = 3 (cube 27, on s'arrête) ; la solution exacte 2,714 est entre 2,5 et 3](img/boucles-while.svg)
+![La courbe y = x³ et la ligne y = 20 ; les essais de la boucle à x = 1 ; 1,5 ; 2 ; 2,5 (cube inférieur à 20, on continue) et x = 3 (cube 27, on s'arrête) ; la solution exacte, ≈ 2,714, est entre 2,5 et 3](img/boucles-while.svg)
 
 ## L'instruction conditionnelle : choisir un chemin
 
@@ -159,10 +203,10 @@ La suite rend la boucle plus maligne. La [dichotomie](dichotomie.md) garde la m�
 **Étape 2, initialiser avant, cumuler dedans, lire après.**
 
 ```python run
-temps = 0                  # avant la boucle : on part de zéro
-for i in range(40):        # 40 tours, i = 0 à 39
-    temps = temps + 12 + 3 # dans la boucle : perçage + déplacement
-print(temps, "s")          # après la boucle : on lit le résultat
+temps = 0                   # avant la boucle : on part de zéro
+for i in range(40):         # 40 tours, i = 0 à 39
+    temps = temps + 12 + 3  # dans la boucle : perçage + déplacement
+print(temps, "s")           # après la boucle : on lit le résultat
 print(temps / 60, "min")
 ```
 
@@ -190,7 +234,7 @@ du cycle. Optimiser l'ordre de perçage pour raccourcir les déplacements est un
 
 > **Piège classique** : la boucle infinie. Dans un `while`, si rien ne change la condition, la boucle ne s'arrête jamais.
 >
-> Autre cas : attendre une égalité exacte. Avec `while x**3 != 20:` et un pas de 0,01, $x^3$ passe de 19,90 à 20,12 sans jamais valoir 20 exactement : la boucle tourne sans fin. On écrit plutôt `while x**3 < 20:`.
+> Autre cas : attendre une égalité exacte. Avec `while x**3 != 20:` et un pas de 0,01, $x^3$ passe de $\approx 19{,}90$ à $\approx 20{,}12$ sans jamais valoir 20 exactement : la boucle tourne sans fin. On écrit plutôt `while x**3 < 20:`.
 
 > **Piège n°2** : le décalage d'un tour. `for i in range(40)` fait **40** tours, avec `i` de 0 à 39. Croire qu'il en fait 39 ou 41 fausse le compte. Pour vérifier, on fait tourner l'algorithme à la main avec `range(2)` ou `range(3)`.
 
