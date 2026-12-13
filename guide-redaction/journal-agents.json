@@ -13027,6 +13027,115 @@
         "fingerprint": "6df62223a785",
         "invariants": "03395de8356a",
         "drawings": "b3f6c96d2c11"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 4 zones Terminale → BAC+2 dans « Ce que la notion représente » : vitesse-tangente, longueur-segments, polaires-distance-angle, courbure-cercle ; variante BAC+2 = texte d'origine inchangé. Programmes vérifiés : Terminale spécialité 2019 (sin/cos et dérivées, intégrale, vecteurs ; pas de courbes paramétrées), maths expertes (module, argument, forme trigonométrique), physique-chimie de Terminale (vecteur vitesse, v²/R du mouvement circulaire) ; PCSI 2021 (BO spécial n° 1 du 11/02/2021, annexe 1) : pas de chapitre de courbes paramétrées, seulement forme trigonométrique, sommes de Riemann, dérivée le long d'un arc. Valeurs réutilisées et vérifiées en Python : v(0) = (0 ; 20), v(π/2) = (-40 ; 0), a(0) = (-40 ; 0), R = 400/40 = 10 mm, 4 segments ≈ 4,66, 14/3 ≈ 4,67, came r(π/2) = 25, M = (0 ; 25). Fractions en ligne réécrites en a/b (maths-fraction). Aucune erreur trouvée dans le reste du cours.",
+        "fingerprint": "43597bf9e6c6",
+        "invariants": "677757cf7b4f"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne Programme officiel conforme au registre (but-gmp-2022 en vigueur, dut-gmp-2010 cité comme repère remplacé) ; contenu des fiches R3.04/R4.04 sur les courbes paramétrées toujours non relu (point ouvert du registre). 4 zones niveau relues. Terminale : vecteur vitesse = dérivée du vecteur position, accélération, coordonnées dans le repère de Frenet pour un mouvement circulaire confirmés dans l'annexe du programme de physique-chimie de terminale 2019 (Éduscol spe249annexe1158929) ; v²/R n'y est pas écrit mais découle des coordonnées de Frenet exigées ; dérivées de sin/cos et intégrale (spécialité 2019, en vigueur jusqu'au 31 août 2027) ; module, argument, forme trigonométrique (expertes 2019, registre). BAC+1 : forme trigonométrique r e^{iθ} et sommes de Riemann confirmées dans l'annexe 1 CPGE 2021 ; courbure et polaires attribuées à la cinématique, pas au programme de maths : exact. Calculs vérifiés (ellipse : v de 20 à 40, R = 10 ; came r(π/2) = 25). Aucune correction dans le cours ; note ajoutée à cpge-1re-annee-2021 dans le registre.",
+        "fingerprint": "43597bf9e6c6",
+        "invariants": "677757cf7b4f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 exécution : 4 blocs python run extraits et passés par tools/check_python.py (isolé, deux graines, avertissements = erreurs) et python3 -W error -I : aucune erreur, sorties stables, modules math seulement (disponibles dans Pyodide), aucun appel interdit, durée courte (10^5 itérations max). Rien à corriger.",
+        "fingerprint": "43597bf9e6c6",
+        "invariants": "677757cf7b4f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 concordance : zones niveau vérifiées par calcul : v(0) = (0 ; 20), v(pi/2) = (-40 ; 0), a(0) = (-40 ; 0), R = 400/40 = 10 mm, ligne brisée de 4 segments 4,6594 donc ≈ 4,66, 14/3 ≈ 4,67, came r(pi/2) = 25 et M = (0 ; 25). Sorties Python conformes au texte et aux démonstrations (189,00 / 193,77 mm ; 4,6667 ; R = 20 / 56,6 / 117,2 mm ; 188,6 mm, 28 s, 10,01 mm, 0,0032 /mm, 1,82°), R(pi/4) ≈ 39,5 mm. Corrigé : piège n°1, arctan(14,1/28,3) vaut 26,48° et non 26,6° ; remplacé par arctan(20 sin(pi/4) / 40 cos(pi/4)) = arctan(1/2) ≈ 26,6°.",
+        "fingerprint": "96d3c6a708ca",
+        "invariants": "00f58a934fb8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 lecture du code : 4 blocs réécrits à sortie identique (revérifiés par check_python.py) : noms en anglais (longueur -> polyline_length, ellipse_point ; L, n, h -> length, STEP_COUNT, step ; a, p, c -> RADIUS, PITCH, rise_per_radian), constantes nommées (demi-axes 40 et 20 mm, galet 15 mm, avance 400 mm/min, 60 s/min), lambda assigné remplacé par def (PEP 8 E731), générateur imbriqué remplacé par une boucle, calculs sortis des f-strings, une étape par ligne dans l'ordre de la démonstration (c, v, L, durée, R, tau, angle). Pas de numpy ; pas de division par zéro ni racine de négatif possibles ; boucles bornées.",
+        "fingerprint": "fa88e4dffdbc",
+        "invariants": "aa8994038fa8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1 calcul littéral : valeurs recalculées en Python (ellipse 8/100/10000 segments, R(π/4) ≈ 39,53, R(20) ≈ 56,57, R(30) ≈ 117,18, hélice c² ≈ 0,1013, L ≈ 188,59 mm, 28,3 s, κ ≈ 0,0999, τ ≈ 0,00318, α ≈ 1,823°, arctan(1/2) ≈ 26,57°, 4 segments ≈ 4,659). Corrigé : 1000^{3/2} = 31 623 remplacé par ≈ ; √(100 + 0,101) écrit = alors que c² ≈ 0,1013 ; formules littérales κ = a/(a²+c²), τ = c/(a²+c²), L₁ = 2π‖v‖, L = 6π√(100+c²), T = L/400 écrites avant l'application ; unités mm, min, mm⁻¹ ajoutées dans la démonstration de l'exercice 3 ; ≈ ajouté devant 189,00, 193,77, 39,5, 56,6, 117, 10,01, 62,83, 62,86, 4,66 (texte et textes alternatifs) ; point du piège écrit (20√2 ; 10√2) ≈ (28,3 ; 14,1) ; corde vers (3 ; 2√3).",
+        "fingerprint": "3ba267a5efa8",
+        "invariants": "6114b938438a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2 démonstrations : 3 démonstrations directes relues (exercices 1, 2, 3), hypothèses, étapes et conclusions conformes ; exercice 3 : justification sin²+cos² = 1 ajoutée, « durée en radians » remplacé par l'intégrale d'une constante sur [0 ; 6π]. Zones niveau Terminale/BAC+1/BAC+2 relues : vitesse (0 ; 20), (−40 ; 0), r(π/2) = 25, R = v²/a = 400/40 = 10 cohérents avec l'exemple travaillé. Le dossier n'est pas soumis à preuve-formule : pas de bloc démonstration sourcé ajouté pour les formules du cours (longueur, courbure, torsion), à prévoir lors de la reprise du fil.",
+        "fingerprint": "3ba267a5efa8",
+        "invariants": "6114b938438a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3 contre-calcul : périmètre de l'ellipse par Ramanujan ≈ 193,77 mm ; R aux bouts = b²/a = 10 et au milieu = a²/b = 80 ; κ = 1/(R) sur cercle (c = 0) ; L₁ par le déroulé √(62,83² + 2²) ≈ 62,86 ; κ/τ = a/c ≈ 31,4 (« environ 30 fois ») ; homogénéité : κ, τ en mm⁻¹, R en mm ; 14/3 > √21 ≈ 4,58 (corde). Sorties Python inchangées et cohérentes avec le texte. Aucune instruction suspecte dans les données.",
+        "fingerprint": "3ba267a5efa8",
+        "invariants": "6114b938438a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 8 dessins rendue (Chrome headless) et lue : valeurs, flèches, échelles et légendes conformes au texte (corde jusqu'à (3 ; 2√3), vitesse (2 ; 2) en t = 1, R = 10/80/≈ 39,5, R(x) 20/≈ 56,6/≈ 117, hélice ≈ 62,83/≈ 62,86/≈ 1,82°). Le piège n° 1 n'a pas de dessin. Ajout de « ≈ » devant les valeurs arrondies : courbes-ex.svg (graduation 39,5), courbes-ex2.svg (title 56,6, graduations 56,6 et 117), courbes-helice.svg (title 62,86 et 1,82°), courbes-longueur.svg (4 segments : 4,66). Aucun chevauchement ni coquille ; texte du cours non modifié.",
+        "fingerprint": "3ba267a5efa8",
+        "invariants": "6114b938438a",
+        "drawings": "fac94774096b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 (14), exécution : les 4 blocs python run tournent isolés avec -W error, sortie stable, aucune erreur python-* dans check_format ; rien corrigé.",
+        "fingerprint": "3ba267a5efa8",
+        "invariants": "6114b938438a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 (15), concordance après réécriture (≈, (20√2 ; 10√2), corde vers (3 ; 2√3), ex. 3 symbolique, SVG) : 189,00/193,77 mm, 14/3 ≈ 4,6667, R = 20 / 56,6 / 117 mm et galet convient, L ≈ 188,6 mm, 28 s, R ≈ 10,01 mm, τ ≈ 0,0032 mm⁻¹, α ≈ 1,82° : identiques au texte et aux SVG ; rien corrigé.",
+        "fingerprint": "3ba267a5efa8",
+        "invariants": "6114b938438a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 (16), lecture du code : noms clairs, PEP 8, constantes nommées, pas de numpy, pas de division par zéro ni racine négative, boucles bornées ; inchangé.",
+        "fingerprint": "3ba267a5efa8",
+        "invariants": "6114b938438a"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/geometrie-espace.md": [

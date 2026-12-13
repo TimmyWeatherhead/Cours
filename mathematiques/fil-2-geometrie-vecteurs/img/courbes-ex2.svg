@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">1. Le profil de came y = x²/40 pour x de −30 à 30 mm, son cercle osculateur de rayon 20 au sommet et celui de rayon 56,6 en x = 20, et un galet de rayon 15 au fond. 2. Le rayon de courbure R(x) = 20 (1 + x²/400)^(3/2) : minimum 20 en x = 0</title>
+<title id="t">1. Le profil de came y = x²/40 pour x de −30 à 30 mm, son cercle osculateur de rayon 20 au sommet et celui de rayon ≈ 56,6 en x = 20, et un galet de rayon 15 au fond. 2. Le rayon de courbure R(x) = 20 (1 + x²/400)^(3/2) : minimum 20 en x = 0</title>
 <rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Le profil et ses cercles osculateurs</text>
@@ -35,9 +35,9 @@
 <line x1="537.0" y1="305.0" x2="543.0" y2="305.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="534.0" y="309.0" font-size="12" fill="#374151" text-anchor="end">20</text>
 <line x1="537.0" y1="222.7" x2="543.0" y2="222.7" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="534.0" y="226.7175" font-size="12" fill="#374151" text-anchor="end">56,6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="534.0" y="226.7175" font-size="12" fill="#374151" text-anchor="end">≈ 56,6</text>
 <line x1="537.0" y1="86.3" x2="543.0" y2="86.3" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="534.0" y="90.30000000000001" font-size="12" fill="#374151" text-anchor="end">117</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="534.0" y="90.30000000000001" font-size="12" fill="#374151" text-anchor="end">≈ 117</text>
 <circle cx="700.0" cy="305.0" r="6" fill="#ea580c"/>
 <circle cx="806.7" cy="222.7" r="6" fill="#7c3aed"/>
 <circle cx="860.0" cy="86.3" r="5" fill="#2563eb"/>
