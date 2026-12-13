@@ -16,9 +16,28 @@ resume: Près d'un point, toute courbe ressemble à sa tangente. La différentie
 
 ## Zoomer sur une courbe : elle devient droite
 
+<!-- zone-niveau linearisation-tangente : Première → BAC+1 -->
+::: niveau Première
+Zoomons sur le point $A(a \,; f(a))$ de la courbe d'une fonction $f$ dérivable en $a$. À chaque zoom, la courbe paraît plus droite ; au bout de quelques zooms, elle se confond avec la **tangente** en $A$, la droite de coefficient directeur $f'(a)$ :
+
+$$y = f(a) + f'(a)\,(x - a)$$
+
+Près de $a$, on remplace $f$ par cette fonction affine : c'est l'**approximation affine** de $f$ en $a$.
+:::
+
+::: niveau Terminale
+Zoomons sur le point d'abscisse $a$ de la courbe d'une fonction $f$ dérivable : elle paraît de moins en moins courbée et finit par se confondre avec sa **tangente** $y = f(a) + f'(a)\,(x - a)$. Avec $x = a + h$ et $h$ proche de 0 :
+
+$$f(a + h) \approx f(a) + f'(a)\,h$$
+
+Près d'un point, une fonction dérivable se comporte comme une fonction affine : on la **linéarise**.
+:::
+
+::: niveau BAC+1
 Prenez n'importe quelle courbe lisse et zoomez sur un de ses points, comme avec une loupe de plus en plus forte. À chaque grossissement, la courbe paraît moins courbée ; au bout de quelques zooms, on ne la distingue plus de sa **tangente**.
 
 C'est l'idée centrale de la fiche F111 : **près d'un point, toute fonction dérivable se comporte comme une fonction affine**. On dit qu'on la **linéarise**.
+:::
 
 C'est ce que fait sans le dire tout métrologue : un comparateur, une jauge de contrainte, un capteur inductif donnent une sortie proportionnelle à un petit déplacement, parce que, sur une petite plage, leur loi physique est presque droite.
 
@@ -32,11 +51,31 @@ Près du point, on remplace la courbe par la tangente.
 
 ## La différentielle : petite cause, petit effet
 
+<!-- zone-niveau differentielle-incertitude : Première → BAC+1 -->
+::: niveau Première
+Un rayon est mesuré à $R = 25{,}0$ mm, à $0{,}1$ mm près. De combien cette erreur fausse-t-elle l'aire $A(R) = \pi R^2$ ? Avec l'approximation affine, $A'(R) = 2\pi R$ et $h = 0{,}1$ :
+
+$$A(25{,}1) - A(25) \approx A'(25) \times 0{,}1 = 5\pi \approx 15{,}7 \text{ mm}^2$$
+
+Le calcul exact donne environ 15,74 mm². **Plus le nombre dérivé est grand, plus l'erreur est amplifiée.** En BAC+1, le produit $f'(x)\,\mathrm{d}x$ s'appelle la **différentielle**.
+:::
+
+::: niveau Terminale
+Si $x$ est connu à $\mathrm{d}x$ près, l'erreur sur $y = f(x)$ se lit sur la tangente : une avance de $\mathrm{d}x$ la fait monter de
+
+$$\mathrm{d}y = f'(x)\,\mathrm{d}x$$
+
+C'est la **différentielle** (programme du supérieur). Elle diffère un peu de la variation réelle $\Delta y$ : pour l'aire $A = \pi R^2$, avec $R = 25$ mm et $\mathrm{d}R = 0{,}1$ mm, $\mathrm{d}A \approx 15{,}71$ mm² et $\Delta A \approx 15{,}74$ mm². **Plus la pente est forte, plus l'incertitude est amplifiée.**
+:::
+
+::: niveau BAC+1
 Si une grandeur $x$ est connue à $\mathrm{d}x$ près (l'incertitude du micromètre), de combien est faussée une grandeur calculée $y = f(x)$ ? Sur la tangente, une avance de $\mathrm{d}x$ fait monter de
 
 $$\mathrm{d}y = f'(x)\,\mathrm{d}x$$
 
 C'est la **différentielle**. Elle n'est pas exactement la variation réelle $\Delta y$ de la courbe, mais l'écart est minuscule quand $\mathrm{d}x$ est petit, ce qui est toujours le cas d'une incertitude de mesure. **Plus la pente est forte, plus l'incertitude est amplifiée.**
+
+:::
 
 ::: facile
 On mesure une longueur $x$ avec une petite erreur $\mathrm{d}x$.
@@ -48,7 +87,26 @@ Si la pente est forte, l'erreur grandit beaucoup.
 
 ## Aller plus loin que la tangente : le développement limité
 
+<!-- zone-niveau developpement-limite : Première → BAC+1 -->
+::: niveau Première
+Parfois, une approximation affine ne suffit pas. Pour un réel $x$ proche de 0 (en radians), le cosinus de $x$ est proche de 1, mais remplacer $\cos x$ par 1 (une fonction affine, ici constante) reste grossier. Une expression du second degré fait beaucoup mieux :
+
+$$\cos x \approx 1 - \frac{x^2}{2}$$
+
+En $x = 0{,}5$, la calculatrice donne $\cos 0{,}5 \approx 0{,}8776$, contre $0{,}875$ pour $1 - \frac{x^2}{2}$ et $1$ pour l'approximation grossière : l'écart passe d'environ $0{,}12$ à environ $0{,}003$. En BAC+1, ce polynôme s'appelle un **développement limité**.
+:::
+
+::: niveau Terminale
+Quand la tangente ne suffit plus, on tient compte de la **convexité**. Près de 0, la fonction cosinus est concave : sa courbe passe sous sa tangente $y = 1$. Cette parabole, concave elle aussi, épouse la **courbure** :
+
+$$y = 1 - \frac{x^2}{2}$$
+
+En $x = 0{,}5$, elle vaut $0{,}875$, pour $\cos 0{,}5 \approx 0{,}8776$. Remplacer une fonction par un polynôme près d'un point, c'est le **développement limité** (programme du supérieur).
+:::
+
+::: niveau BAC+1
 Quand la tangente ne suffit plus (un angle qui n'est pas si petit, une précision exigeante), on ajoute un terme qui épouse la **courbure** : on remplace la courbe par une parabole qui la colle encore mieux. C'est le **développement limité** : une fonction compliquée remplacée, près d'un point, par un polynôme simple.
+:::
 
 ::: facile
 Parfois, la tangente est trop simple.
@@ -144,7 +202,7 @@ $$\sqrt{1 + h} \approx 1 + \frac{h}{2} - \frac{h^2}{8} \qquad \ln(1 + h) \approx
 
 $\arcsin x$ est l'angle de $\left[-\frac{\pi}{2} \,; \frac{\pi}{2}\right]$ dont le sinus vaut $x$ ; $\arctan x$ est l'angle de $\left]-\frac{\pi}{2} \,; \frac{\pi}{2}\right[$ dont la tangente vaut $x$.
 
-$$(\arcsin x)' = \frac{1}{\sqrt{1 - x^2}} \qquad (\arctan x)' = \frac{1}{1 + x^2}$$
+$$(\arcsin x)' = \frac{1}{\sqrt{1 - x^2}} \quad (-1 < x < 1) \qquad (\arctan x)' = \frac{1}{1 + x^2}$$
 
 Les fonctions hyperboliques sont construites avec l'exponentielle :
 
@@ -210,7 +268,7 @@ $$\Delta A = \pi\,(25{,}1^2 - 25{,}0^2) = \pi \times 5{,}01 \approx 15{,}74 \tex
 
 La différentielle (15,71) ne se trompe que de $\pi \times 0{,}1^2 \approx 0{,}03$ mm², le petit coin $(\mathrm{d}R)^2$ négligé.
 
-![1. L'aire A(R) = πR² autour de R = 25 mm et sa tangente de pente 2π × 25 ≈ 157 mm²/mm. 2. De R = 25 à 25,1 : une seule flèche, en R = 25,1, monte de 15,7 mm² ; à cette échelle, courbe et tangente se confondent. 3. Zoom en R = 25,1 : la tangente est à 1979,20 (dA = 15,71), la courbe à 1979,23 (ΔA = 15,74) ; l'écart est de 0,03 mm²](img/diff-graphe-ex.svg)
+![1. L'aire A(R) = πR² autour de R = 25 mm et sa tangente de pente 2π × 25 ≈ 157 mm²/mm. 2. De R = 25 à 25,1 : une seule flèche, en R = 25,1, monte de 15,7 mm² ; à cette échelle, courbe et tangente se confondent. 3. Zoom en R = 25,1 : la tangente est à 1979,20 (dA ≈ 15,71), la courbe à 1979,23 (ΔA ≈ 15,74) ; l'écart est de 0,03 mm²](img/diff-graphe-ex.svg)
 
 **Sur le graphe.**
 
@@ -247,7 +305,7 @@ Dériver $f(x) = \arcsin(2x)$, $g(x) = \cosh(3x)$ et $h(x) = \ln(\cosh x)$. Donn
 
 2. **Tangente en 1.** $h(1) = \ln(\cosh 1) \approx 0{,}434$ et $h'(1) = \tanh 1 \approx 0{,}762$ :
 
-   $$y = 0{,}762\,(x - 1) + 0{,}434$$
+   $$y \approx 0{,}762\,(x - 1) + 0{,}434$$
 
 ::: demonstration
 
@@ -272,10 +330,32 @@ $$h'(x) = \frac{\sinh x}{\cosh x} = \tanh x$$
 :::
 
 ```python run
-from math import asin, cosh, log, tanh, sqrt
-d = lambda F, x, e=1e-6: (F(x + e) - F(x - e)) / (2 * e)
-print("f'(0,2) :", round(d(lambda x: asin(2 * x), 0.2), 5), "formule", round(2 / sqrt(1 - 4 * 0.04), 5))
-print("h(1) =", round(log(cosh(1)), 3), " h'(1) ≈", round(d(lambda x: log(cosh(x)), 1), 5), " tanh 1 =", round(tanh(1), 5))
+from math import asin, cosh, log, sqrt, tanh
+
+STEP = 1e-6  # step of the central difference
+X_F = 0.2  # point where f' is checked
+X_H = 1  # abscissa of the tangent to h
+
+
+def derivative(function, x):
+    return (function(x + STEP) - function(x - STEP)) / (2 * STEP)
+
+
+def f(x):
+    return asin(2 * x)
+
+
+def h(x):
+    return log(cosh(x))
+
+
+numeric_f = derivative(f, X_F)
+formula_f = 2 / sqrt(1 - 4 * X_F**2)
+print(f"f'(0,2) : dérivée numérique {numeric_f:.3f}, formule {formula_f:.3f}")
+height = h(X_H)
+slope = derivative(h, X_H)
+print(f"h(1) ≈ {height:.3f} ; h'(1) ≈ {slope:.3f} ; tanh 1 ≈ {tanh(X_H):.3f}")
+print(f"tangente : y ≈ {slope:.3f} (x - 1) + {height:.3f}")
 ```
 
 ![1. La courbe h(x) = ln(cosh x) entre −3 et 3, en forme de U arrondi, et sa tangente en x = 1 de pente 0,762. 2. Sa dérivée tanh x, qui passe de −1 à 1 et vaut 0,762 en x = 1](img/diff-graphe-ex1.svg)
@@ -310,7 +390,7 @@ Une règle sinus de longueur $L = 100$ mm, posée sur une cale de hauteur $H$, s
 
    $$100 \times \frac{0{,}08727^3}{6} \approx 0{,}0111\text{ mm}$$
 
-   ✓, le développement prévoit exactement l'erreur.
+   ✓, le développement prévoit l'erreur au dix-millième de millimètre près.
 
 3. **Seuil de 0,01 mm.**
 
@@ -355,11 +435,22 @@ On convertit en degrés en multipliant par $180/\pi$ : environ 4,8°.
 :::
 
 ```python run
-from math import sin, radians, degrees
-L, t = 100, radians(5)
-print(f"H = {L * sin(t):.4f} ; Lθ = {L * t:.4f} ; erreur = {L * t - L * sin(t):.4f} ; Lθ³/6 = {L * t**3 / 6:.4f}")
-tmax = (6 * 0.01 / L) ** (1 / 3)
-print(f"θmax = {tmax:.4f} rad = {degrees(tmax):.2f}° ; erreur exacte à θmax : {L * (tmax - sin(tmax)):.5f} mm")
+from math import degrees, radians, sin
+
+LENGTH = 100  # mm
+ANGLE = radians(5)  # rad
+TOLERANCE = 0.01  # mm
+
+exact_height = LENGTH * sin(ANGLE)
+approx_height = LENGTH * ANGLE
+error = approx_height - exact_height
+predicted_error = LENGTH * ANGLE**3 / 6
+print(f"H ≈ {exact_height:.4f} mm ; Lθ ≈ {approx_height:.4f} mm")
+print(f"erreur ≈ {error:.4f} mm ; Lθ³/6 ≈ {predicted_error:.4f} mm")
+max_angle = (6 * TOLERANCE / LENGTH) ** (1 / 3)
+error_at_max = LENGTH * (max_angle - sin(max_angle))
+print(f"θmax ≈ {max_angle:.4f} rad ≈ {degrees(max_angle):.1f}°")
+print(f"erreur exacte à θmax ≈ {error_at_max:.4f} mm")
 ```
 
 ![1. H = 100 sin θ (exact) et 100 θ (approché) pour θ de 0 à 12° : les deux courbes se séparent peu à peu. 2. L'erreur 100 θ − 100 sin θ, qui croît comme θ³ : 0,0007 mm à 2°, 0,011 mm à 5°, 0,088 mm à 10° ; elle passe la ligne des 0,01 mm à 4,8°](img/diff-graphe-ex2.svg)
@@ -402,7 +493,7 @@ Le bureau d'études exige une incertitude sur $V$ d'au plus **0,25 %**.
 
    L'exigence de 0,25 %, soit $0{,}0025 \times 150\,796 \approx 377$ mm³, **n'est pas tenue**. En relatif, on retrouve la règle des puissances :
 
-   $$\frac{\mathrm{d}V}{V} = 2\,\frac{\mathrm{d}D}{D} + \frac{\mathrm{d}L}{L} = 2 \times 0{,}125\,\% + 0{,}167\,\%$$
+   $$\frac{\mathrm{d}V}{V} = 2\,\frac{\mathrm{d}D}{D} + \frac{\mathrm{d}L}{L} \approx 2 \times 0{,}125\,\% + 0{,}167\,\% \approx 0{,}42\,\%$$
 
    Le diamètre compte double, à cause du carré.
 
@@ -421,11 +512,26 @@ Le bureau d'études exige une incertitude sur $V$ d'au plus **0,25 %**.
 
 ```python run
 from math import pi
-D, L = 40.0, 120.0
-V = pi * D**2 / 4 * L
-for nom, dD, dL in [("pied à coulisse", 0.05, 0.2), ("micromètre sur D", 0.005, 0.2), ("banc sur L", 0.05, 0.02)]:
-    dV = pi * D * L / 2 * dD + pi * D**2 / 4 * dL
-    print(f"{nom:18s} : dV = {dV:5.0f} mm³, soit {100 * dV / V:.2f} %  -> {'tenu' if dV / V <= 0.0025 else 'non tenu'}")
+
+DIAMETER = 40.0  # mm
+LENGTH = 120.0  # mm
+REQUIREMENT = 0.0025  # 0,25 %
+PLANS = [  # (plan, dD in mm, dL in mm)
+    ("pied à coulisse", 0.05, 0.2),
+    ("micromètre sur D", 0.005, 0.2),
+    ("banc sur L", 0.05, 0.02),
+]
+
+volume = pi * DIAMETER**2 / 4 * LENGTH
+print(f"V ≈ {volume:.0f} mm³")
+for plan, d_diameter, d_length in PLANS:
+    diameter_part = pi * DIAMETER * LENGTH / 2 * d_diameter
+    length_part = pi * DIAMETER**2 / 4 * d_length
+    d_volume = diameter_part + length_part
+    relative = d_volume / volume
+    verdict = "tenu" if relative <= REQUIREMENT else "non tenu"
+    print(f"{plan} : dV ≈ {diameter_part:.0f} + {length_part:.0f} = {d_volume:.0f} mm³, "
+          f"soit {100 * relative:.2f} % -> {verdict}")
 ```
 
 ::: demonstration
@@ -448,7 +554,7 @@ $$\Delta V = \frac{\pi \times 40 \times 120}{2} \times 0{,}05 + \frac{\pi \times
 
 $$\frac{\Delta V}{V} = 2\,\frac{\Delta D}{D} + \frac{\Delta L}{L} = 2 \times \frac{0{,}05}{40} + \frac{0{,}2}{120} \approx 0{,}42\,\%$$
 
-**Étape 4.** Avec $\Delta D = 0{,}005$ : $\dfrac{\Delta V}{V} = 0{,}025\,\% + 0{,}167\,\% \approx 0{,}19\,\%$. Avec $\Delta L = 0{,}02$ : $\dfrac{\Delta V}{V} = 0{,}25\,\% + 0{,}017\,\% \approx 0{,}27\,\%$.
+**Étape 4.** Avec $\Delta D = 0{,}005$ : $\dfrac{\Delta V}{V} \approx 0{,}025\,\% + 0{,}167\,\% \approx 0{,}19\,\%$. Avec $\Delta L = 0{,}02$ : $\dfrac{\Delta V}{V} \approx 0{,}25\,\% + 0{,}017\,\% \approx 0{,}27\,\%$.
 
 **Conclusion.** $V \approx 150\,796$ mm³ à 628 mm³ près (0,42 %) : l'exigence n'est pas tenue ; il faut mesurer le diamètre au micromètre (0,19 %), car améliorer la longueur ne suffit pas (0,27 %).
 
@@ -456,12 +562,23 @@ $$\frac{\Delta V}{V} = 2\,\frac{\Delta D}{D} + \frac{\Delta L}{L} = 2 \times \fr
 
 ```python run
 from math import pi
-D, L = 40.0, 120.0
-V = pi * D**2 / 4 * L
-for nom, dD, dL in [("pied à coulisse", 0.05, 0.2), ("micromètre sur D", 0.005, 0.2), ("banc sur L", 0.05, 0.02)]:
-    rel = 2 * dD / D + dL / L
-    print(f"{nom:18s} : ΔV/V = {100 * rel:.3f} %, ΔV = {rel * V:.0f} mm³")
-print(f"V = {V:.0f} mm³")
+
+DIAMETER = 40.0  # mm
+LENGTH = 120.0  # mm
+PLANS = [  # (plan, dD in mm, dL in mm)
+    ("pied à coulisse", 0.05, 0.2),
+    ("micromètre sur D", 0.005, 0.2),
+    ("banc sur L", 0.05, 0.02),
+]
+
+volume = pi * DIAMETER**2 / 4 * LENGTH
+print(f"V ≈ {volume:.0f} mm³")
+for plan, d_diameter, d_length in PLANS:
+    diameter_term = 2 * d_diameter / DIAMETER
+    length_term = d_length / LENGTH
+    relative = diameter_term + length_term
+    print(f"{plan} : ΔV/V ≈ {100 * diameter_term:.3f} % + {100 * length_term:.3f} % "
+          f"≈ {100 * relative:.2f} %, ΔV ≈ {relative * volume:.0f} mm³")
 ```
 
 ![Barres empilées de l'incertitude sur V pour trois plans de mesure : pied à coulisse 377 (D) + 251 (L) = 628 mm³ ; micromètre sur D 38 + 251 = 289 mm³ ; banc sur L 377 + 25 = 402 mm³ ; ligne de l'exigence à 377 mm³ (0,25 %)](img/diff-graphe-ex3.svg)
