@@ -10,15 +10,32 @@ resume: Une matrice est une machine qui transforme les vecteurs ; ses colonnes s
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [repères et vecteurs](reperes-vecteurs.md) · [géométrie dans l'espace](geometrie-espace.md) · [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md) (fil 3) · **Sert à** : [changement de base](changement-de-base-complexes.md), [algèbre linéaire](algebre-lineaire.md) (F212), [torseurs et statique](torseurs-statique.md)
 
-> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · matrices et graphes : calcul matriciel (produit, matrice inverse), matrices carrées d'ordre 2 ou 3, exemples de transformations géométriques (rotations, symétries) ; le déterminant d'une matrice 2 × 2 sert ici d'approfondissement
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · partie « Graphes et matrices » : calcul matriciel (produit, inverse et puissances de matrices carrées d'ordre 2 ou 3), représentation matricielle de transformations géométriques du plan (rotations et symétries en exemples) ; le déterminant d'une matrice 2 × 2, absent de ce programme, sert ici d'approfondissement
 
 # Ce que la notion représente
 
 ## Une machine à transformer les flèches
 
+<!-- zone-niveau machine-matrice : Seconde → Terminale -->
+::: niveau Seconde
+Une règle de calcul peut changer chaque vecteur $(x \,; y)$ en un nouveau vecteur. Prenons la règle « nouvelle abscisse $2x + y$, nouvelle ordonnée $y$ ». Le vecteur $(1 \,; 1)$ devient :
+
+$$(2 \times 1 + 1 \,; 1) = (3 \,; 1)$$
+
+On range les nombres 2, 1, 0 et 1 de cette règle dans un tableau : c'est une **matrice**. Les matrices sont étudiées en Terminale, dans l'option mathématiques expertes.
+:::
+
+::: niveau Première
+Une **matrice** est un tableau de nombres qui agit comme une machine : on lui donne un vecteur, elle rend un autre vecteur. Avec la règle « nouvelle abscisse $2x + y$, nouvelle ordonnée $y$ », le vecteur $(1 \,; 1)$ devient $(3 \,; 1)$.
+
+Selon ses nombres, la machine peut tourner le vecteur sans changer sa norme, l'allonger ou le renvoyer dans un miroir. Ce calcul est étudié en Terminale, dans l'option mathématiques expertes.
+:::
+
+::: niveau Terminale
 Une **matrice** est un tableau de nombres qui agit comme une machine : on lui donne un vecteur, elle rend un autre vecteur. Selon ses nombres, elle peut tourner le vecteur, l'allonger, l'écraser ou le renvoyer dans un miroir.
 
 En commande numérique, c'est ainsi qu'on passe des cotes du dessin de la pièce aux cotes de la machine quand la pièce est posée de travers.
+:::
 
 ::: facile
 Une **matrice** est un tableau de nombres.
@@ -29,9 +46,29 @@ Elle peut tourner, allonger ou retourner le vecteur.
 
 ## Lire une matrice dans ses colonnes
 
+<!-- zone-niveau colonnes-matrice : Seconde → Terminale -->
+::: niveau Seconde
+Dans une base orthonormée $(\vec{e}_1, \vec{e}_2)$, le vecteur $(1 \,; 1)$ s'écrit $\vec{e}_1 + \vec{e}_2$. Avec la règle du paragraphe précédent, $\vec{e}_1$ devient $(2 \,; 0)$ et $\vec{e}_2$ devient $(1 \,; 1)$. L'image de $(1 \,; 1)$ est la somme de ces deux vecteurs :
+
+$$(2 \,; 0) + (1 \,; 1) = (3 \,; 1)$$
+
+Le carré de côté 1 devient un parallélogramme de base 2 et de hauteur 1, donc d'aire 2. Le déterminant de deux vecteurs, vu en Seconde, donne aussi 2 :
+
+$$\det\big((2 \,; 0), (1 \,; 1)\big) = 2 \times 1 - 0 \times 1 = 2$$
+
+:::
+
+::: niveau Première
+Pour savoir ce que fait une matrice, on regarde où vont les deux vecteurs de base $\vec{e}_1 = (1 \,; 0)$ et $\vec{e}_2 = (0 \,; 1)$ : leurs images sont ses deux **colonnes**. Ici $\vec{e}_1$ va en $(2 \,; 0)$ et $\vec{e}_2$ en $(1 \,; 1)$.
+
+Le vecteur $(x \,; y)$ vaut $x\,\vec{e}_1 + y\,\vec{e}_2$ : son image est $x$ fois la première colonne plus $y$ fois la seconde. Pour $(1 \,; 1)$, on obtient $(2 \,; 0) + (1 \,; 1) = (3 \,; 1)$. Le carré unité devient un parallélogramme d'aire 2.
+:::
+
+::: niveau Terminale
 Pour savoir ce que fait une matrice $2 \times 2$, il suffit de regarder ses deux colonnes : la première est l'image du vecteur $\vec{e}_1 = (1 \,; 0)$, la seconde l'image de $\vec{e}_2 = (0 \,; 1)$.
 
 Tout le reste s'en déduit : le vecteur $(x \,; y)$, qui vaut $x\,\vec{e}_1 + y\,\vec{e}_2$, a pour image $x$ fois la première colonne plus $y$ fois la seconde. Le carré unité devient un parallélogramme construit sur les deux colonnes.
+:::
 
 ::: facile
 Une matrice a des **colonnes**.
@@ -42,7 +79,29 @@ Avec ces 2 colonnes, on connaît toute la matrice.
 
 ## Tourner sans déformer
 
+<!-- zone-niveau rotation-sans-deformer : Seconde → Terminale -->
+::: niveau Seconde
+Faisons tourner $\vec{e}_1$, de longueur 1, d'un angle de 30°. Sa flèche devient l'hypoténuse d'un triangle rectangle posé sur l'axe des abscisses. Le côté adjacent vaut $\cos 30° \approx 0{,}866$ et le côté opposé vaut $\sin 30° = 0{,}5$. Donc $\vec{e}_1$ arrive en $(\cos 30° \,; \sin 30°) \approx (0{,}866 \,; 0{,}5)$.
+
+Une rotation ne change pas les longueurs. Le vecteur $(2 \,; 1)$, de norme $\sqrt{5}$, arrive en $\approx (1{,}232 \,; 1{,}866)$ :
+
+$$\sqrt{1{,}232^2 + 1{,}866^2} \approx 2{,}236 \approx \sqrt{5}$$
+
+:::
+
+::: niveau Première
+Une **rotation** d'angle $\theta$ envoie $\vec{e}_1$ sur le point $(\cos\theta \,; \sin\theta)$ du [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md), et $\vec{e}_2$ sur $(-\sin\theta \,; \cos\theta)$. Pour $\theta = 30°$, on obtient $\approx (0{,}866 \,; 0{,}5)$ et $\approx (-0{,}5 \,; 0{,}866)$.
+
+Ces deux vecteurs ont pour norme 1, car $\cos^2\theta + \sin^2\theta = 1$. Leur produit scalaire est nul : ils restent perpendiculaires.
+
+$$\cos\theta \times (-\sin\theta) + \sin\theta \times \cos\theta = 0$$
+
+La rotation ne change donc ni les longueurs ni les angles.
+:::
+
+::: niveau Terminale
 Une **rotation** d'angle $\theta$ envoie $\vec{e}_1$ sur $(\cos\theta \,; \sin\theta)$ et $\vec{e}_2$ sur $(-\sin\theta \,; \cos\theta)$ : ce sont les points du [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md). Ces deux colonnes forment la matrice de rotation. Une rotation ne change ni les longueurs ni les aires ; son **déterminant**, qui mesure le facteur de changement des aires, vaut 1.
+:::
 
 ::: facile
 Une **rotation** fait tourner les flèches d'un angle $\theta$.
@@ -109,15 +168,15 @@ $$R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2) \qquad R(-\theta) = R(\theta
 
 **Ce que cela représente.**
 
-- **Données.** Sur le dessin, $\theta = 30°$ : $\vec{e}_1$ arrive en $(0{,}866 \,; 0{,}5)$ et $\vec{e}_2$ en $(-0{,}5 \,; 0{,}866)$, deux points du cercle de rayon 1.
+- **Données.** Sur le dessin, $\theta = 30°$ : $\vec{e}_1$ arrive en $\approx (0{,}866 \,; 0{,}5)$ et $\vec{e}_2$ en $\approx (-0{,}5 \,; 0{,}866)$, deux points du cercle de rayon 1.
 - **Méthode.** On fait tourner le vecteur $(2 \,; 1)$ :
 
-  $$R(30°)\begin{pmatrix} 2 \\ 1 \end{pmatrix} = \begin{pmatrix} 2 \times 0{,}866 - 0{,}5 \\ 2 \times 0{,}5 + 0{,}866 \end{pmatrix} \approx \begin{pmatrix} 1{,}232 \\ 1{,}866 \end{pmatrix}$$
+  $$R(30°)\begin{pmatrix} 2 \\ 1 \end{pmatrix} \approx \begin{pmatrix} 2 \times 0{,}866 - 0{,}5 \\ 2 \times 0{,}5 + 0{,}866 \end{pmatrix} = \begin{pmatrix} 1{,}232 \\ 1{,}866 \end{pmatrix}$$
 
 - **Résultat.** La longueur reste $\sqrt{1{,}232^2 + 1{,}866^2} \approx \sqrt{5} \approx 2{,}236$.
 - **Interprétation.** La rotation ne déforme pas.
 
-![Rotation de 30° : e₁ et e₂ et leurs images sur le cercle unité ; le vecteur (2 ; 1) et son image (1,232 ; 1,866), de même longueur √5](img/mat-rotation.svg)
+![Rotation de 30° : e₁ et e₂ et leurs images sur le cercle unité ; le vecteur (2 ; 1) et son image ≈ (1,232 ; 1,866), de même longueur √5](img/mat-rotation.svg)
 
 ## Enchaîner deux transformations
 
@@ -240,10 +299,39 @@ $$\begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix} \begin{pmatrix} 3 \\ 1 \end{pmat
 
 ```python run
 from math import cos, sin, radians
-R = lambda d: [[round(cos(radians(d))), -round(sin(radians(d)))], [round(sin(radians(d))), round(cos(radians(d)))]]
-mul = lambda A, v: [A[0][0] * v[0] + A[0][1] * v[1], A[1][0] * v[0] + A[1][1] * v[1]]
-v = [3, 1]
-print("pas à pas :", mul(R(180), mul(R(90), v)), "; R(270°) :", mul(R(270), v))
+
+
+def rotation_matrix(angle_degrees):
+    """Rotation matrix, exact for a multiple of 90° (cos and sin are rounded)."""
+    angle = radians(angle_degrees)
+    cosine = round(cos(angle))
+    sine = round(sin(angle))
+    return [[cosine, -sine], [sine, cosine]]
+
+
+def apply(matrix, vector):
+    """Image of the vector: (a x + b y ; c x + d y)."""
+    x, y = vector
+    return [matrix[0][0] * x + matrix[0][1] * y,
+            matrix[1][0] * x + matrix[1][1] * y]
+
+
+def multiply(left, right):
+    """Product left × right: right acts first."""
+    return [[sum(left[row][k] * right[k][column] for k in range(2))
+             for column in range(2)]
+            for row in range(2)]
+
+
+vector = [3, 1]
+after_90 = apply(rotation_matrix(90), vector)
+after_180 = apply(rotation_matrix(180), after_90)
+product = multiply(rotation_matrix(180), rotation_matrix(90))
+direct = apply(product, vector)
+print("après R(90°) :", after_90)
+print("puis R(180°) :", after_180)
+print("R(180°) × R(90°) =", product, "; R(270°) =", rotation_matrix(270))
+print("produit appliqué à v :", direct)
 ```
 
 ![Le vecteur (3 ; 1), son image (−1 ; 3) après 90°, puis (1 ; −3) après 180° de plus ; la flèche directe de 270° arrive au même point ; tous sur le cercle de rayon √10](img/mat-graphe-ex1.svg)
@@ -292,10 +380,29 @@ Les colonnes de $C$ mesurent 2 et 0,5 : elles ne sont pas de longueur 1.
 
 ```python run
 from math import hypot
-det = lambda M: M[0][0] * M[1][1] - M[0][1] * M[1][0]
-cols = lambda M: (hypot(M[0][0], M[1][0]), hypot(M[0][1], M[1][1]))
-for nom, M in {"A": [[0, -1], [1, 0]], "B": [[1, 0], [0, -1]], "C": [[2, 0], [0, 0.5]]}.items():
-    print(f"{nom} : det = {det(M)} ; colonnes de longueur {cols(M)}")
+
+
+def determinant(matrix):
+    """Determinant a d - b c."""
+    (a, b), (c, d) = matrix
+    return a * d - b * c
+
+
+def column_lengths(matrix):
+    """Lengths of the two columns."""
+    (a, b), (c, d) = matrix
+    return hypot(a, c), hypot(b, d)
+
+
+matrices = {
+    "A": [[0, -1], [1, 0]],
+    "B": [[1, 0], [0, -1]],
+    "C": [[2, 0], [0, 0.5]],
+}
+for name, matrix in matrices.items():
+    first_length, second_length = column_lengths(matrix)
+    print(f"{name} : det = {determinant(matrix):g} ; "
+          f"colonnes de longueur {first_length:g} et {second_length:g}")
 ```
 
 ![Le carré unité marqué d'un drapeau, et ses images par A (tourné d'un quart de tour), par B (retourné en miroir, le drapeau change de sens) et par C (étiré en rectangle 2 × 0,5, de même aire)](img/mat-graphe-ex2.svg)
@@ -321,11 +428,11 @@ for nom, M in {"A": [[0, -1], [1, 0]], "B": [[1, 0], [0, -1]], "C": [[2, 0], [0,
 
 1. **Rotation, puis translation.** Avec $\cos 30° \approx 0{,}866$ et $\sin 30° = 0{,}5$ :
 
-   $$R_z(30°)\begin{pmatrix} 20 \\ 0 \\ 0 \end{pmatrix} = \begin{pmatrix} 17{,}32 \\ 10 \\ 0 \end{pmatrix} \qquad \vec{p}\,' = \begin{pmatrix} 117{,}32 \\ 10 \\ 0 \end{pmatrix} \text{ mm}$$
+   $$R_z(30°)\begin{pmatrix} 20 \\ 0 \\ 0 \end{pmatrix} \approx \begin{pmatrix} 17{,}32 \\ 10 \\ 0 \end{pmatrix} \qquad \vec{p}\,' \approx \begin{pmatrix} 117{,}32 \\ 10 \\ 0 \end{pmatrix} \text{ mm}$$
 
 2. **Mauvais ordre.** $\vec{p} + \vec{t} = (120 \,; 0 \,; 0)$, puis rotation :
 
-   $$R_z(30°)\begin{pmatrix} 120 \\ 0 \\ 0 \end{pmatrix} = \begin{pmatrix} 103{,}92 \\ 60 \\ 0 \end{pmatrix}$$
+   $$R_z(30°)\begin{pmatrix} 120 \\ 0 \\ 0 \end{pmatrix} \approx \begin{pmatrix} 103{,}92 \\ 60 \\ 0 \end{pmatrix}$$
 
    Écart entre les deux points :
 
@@ -335,7 +442,7 @@ for nom, M in {"A": [[0, -1], [1, 0]], "B": [[1, 0], [0, -1]], "C": [[2, 0], [0,
 
 3. **Défaire dans l'ordre inverse.** On retire d'abord la translation, puis on tourne de $-30°$ :
 
-   $$\vec{p}\,' - \vec{t} = \begin{pmatrix} 17{,}32 \\ 10 \\ 0 \end{pmatrix} \qquad R_z(-30°)\begin{pmatrix} 17{,}32 \\ 10 \\ 0 \end{pmatrix} = \begin{pmatrix} 17{,}32 \times 0{,}866 + 10 \times 0{,}5 \\ -17{,}32 \times 0{,}5 + 10 \times 0{,}866 \\ 0 \end{pmatrix} = \begin{pmatrix} 20 \\ 0 \\ 0 \end{pmatrix}$$
+   $$\vec{p}\,' - \vec{t} = \begin{pmatrix} 17{,}32 \\ 10 \\ 0 \end{pmatrix} \qquad R_z(-30°)\begin{pmatrix} 17{,}32 \\ 10 \\ 0 \end{pmatrix} \approx \begin{pmatrix} 17{,}32 \times 0{,}866 + 10 \times 0{,}5 \\ -17{,}32 \times 0{,}5 + 10 \times 0{,}866 \\ 0 \end{pmatrix} \approx \begin{pmatrix} 20 \\ 0 \\ 0 \end{pmatrix}$$
 
 ::: demonstration
 
@@ -345,15 +452,15 @@ for nom, M in {"A": [[0, -1], [1, 0]], "B": [[1, 0], [0, -1]], "C": [[2, 0], [0,
 
 On tourne la pointe de 30° autour de Z :
 
-$$R_z(30°)\,\vec{p} = (20 \times 0{,}866 \,; 20 \times 0{,}5 \,; 0) = (17{,}32 \,; 10 \,; 0)$$
+$$R_z(30°)\,\vec{p} \approx (20 \times 0{,}866 \,; 20 \times 0{,}5 \,; 0) = (17{,}32 \,; 10 \,; 0)$$
 
 On ajoute la translation :
 
-$$\vec{p}\,' = (17{,}32 + 100 \,; 10 \,; 0) = (117{,}32 \,; 10 \,; 0)$$
+$$\vec{p}\,' \approx (17{,}32 + 100 \,; 10 \,; 0) = (117{,}32 \,; 10 \,; 0)$$
 
 Dans le mauvais ordre, on translate d'abord, puis on tourne le point $(120 \,; 0 \,; 0)$ :
 
-$$R_z(30°)\,(\vec{p} + \vec{t}) = (120 \times 0{,}866 \,; 120 \times 0{,}5 \,; 0) = (103{,}92 \,; 60 \,; 0)$$
+$$R_z(30°)\,(\vec{p} + \vec{t}) \approx (120 \times 0{,}866 \,; 120 \times 0{,}5 \,; 0) = (103{,}92 \,; 60 \,; 0)$$
 
 L'écart entre les deux points est la norme de leur différence :
 
@@ -361,36 +468,61 @@ $$\sqrt{(117{,}32 - 103{,}92)^2 + (10 - 60)^2} = \sqrt{13{,}40^2 + 50^2} \approx
 
 Pour défaire, on retire la translation, puis on tourne de $-30°$ :
 
-$$R_z(-30°)\,(17{,}32 \,; 10 \,; 0) = (17{,}32 \times 0{,}866 + 10 \times 0{,}5 \,; -17{,}32 \times 0{,}5 + 10 \times 0{,}866 \,; 0) = (20 \,; 0 \,; 0)$$
+$$R_z(-30°)\,(17{,}32 \,; 10 \,; 0) \approx (17{,}32 \times 0{,}866 + 10 \times 0{,}5 \,; -17{,}32 \times 0{,}5 + 10 \times 0{,}866 \,; 0) \approx (20 \,; 0 \,; 0)$$
 
-**Conclusion.** $\vec{p}\,' = (117{,}32 \,; 10 \,; 0)$ ; le mauvais ordre donne $(103{,}92 \,; 60 \,; 0)$, à 51,8 mm ; on retrouve bien $\vec{p} = (20 \,; 0 \,; 0)$.
+**Conclusion.** $\vec{p}\,' \approx (117{,}32 \,; 10 \,; 0)$ ; le mauvais ordre donne $\approx (103{,}92 \,; 60 \,; 0)$, à $\approx 51{,}8$ mm ; on retrouve bien $\vec{p} = (20 \,; 0 \,; 0)$.
 
 :::
 
 ```python run
 from math import cos, sin, radians, hypot
-def Rz(deg, v):
-    c, s = cos(radians(deg)), sin(radians(deg))
-    return (c*v[0] - s*v[1], s*v[0] + c*v[1], v[2])
-p, t = (20, 0, 0), (100, 0, 0)
-bon = tuple(a + b for a, b in zip(Rz(30, p), t))
-faux = Rz(30, tuple(a + b for a, b in zip(p, t)))
-print("bon ordre  :", [round(c, 2) for c in bon])
-print("mauvais    :", [round(c, 2) for c in faux])
-print(f"écart : {hypot(bon[0] - faux[0], bon[1] - faux[1]):.1f} mm")
-retour = Rz(-30, tuple(a - b for a, b in zip(bon, t)))
-print("retour     :", [round(c, 2) for c in retour])
+
+ANGLE_DEGREES = 30
+TIP = (20, 0, 0)  # mm, in the frame of the gripper
+TRANSLATION = (100, 0, 0)  # mm
+
+
+def rotate_z(angle_degrees, point):
+    """Rotation about the Z axis."""
+    angle = radians(angle_degrees)
+    x, y, z = point
+    return (cos(angle) * x - sin(angle) * y,
+            sin(angle) * x + cos(angle) * y,
+            z)
+
+
+def add(u, v):
+    return tuple(a + b for a, b in zip(u, v))
+
+
+def subtract(u, v):
+    return tuple(a - b for a, b in zip(u, v))
+
+
+def shown(point):
+    """Coordinates rounded to 0.01 mm (adding 0.0 turns -0.0 into 0.0)."""
+    return " ; ".join(f"{round(c, 2) + 0.0:g}" for c in point)
+
+
+right_order = add(rotate_z(ANGLE_DEGREES, TIP), TRANSLATION)
+wrong_order = rotate_z(ANGLE_DEGREES, add(TIP, TRANSLATION))
+gap = hypot(right_order[0] - wrong_order[0], right_order[1] - wrong_order[1])
+recovered = rotate_z(-ANGLE_DEGREES, subtract(right_order, TRANSLATION))
+print(f"bon ordre : ({shown(right_order)}) mm")
+print(f"mauvais ordre : ({shown(wrong_order)}) mm")
+print(f"écart : {gap:.1f} mm")
+print(f"retour : ({shown(recovered)}) mm")
 ```
 
-![Vue de dessus exacte : le point p = (20 ; 0), son image tournée (17,32 ; 10), puis translatée en (117,32 ; 10) ; le mauvais calcul donne (103,92 ; 60) ; écart de 51,8 mm](img/mat-graphe-ex3.svg)
+![Vue de dessus exacte : le point p = (20 ; 0), son image tournée ≈ (17,32 ; 10), puis translatée en ≈ (117,32 ; 10) ; le mauvais calcul donne ≈ (103,92 ; 60) ; écart ≈ 51,8 mm](img/mat-graphe-ex3.svg)
 
 **Sur le graphe.**
 
 - **Bon ordre (vert).** La pointe tourne de 30° autour de l'origine (petit arc de rayon 20), puis glisse de 100 mm vers la droite.
 - **Mauvais ordre (rouge).** La pointe glisse d'abord jusqu'à 120 mm, puis tourne de 30° sur un grand arc de rayon 120 : elle monte jusqu'à $y = 60$.
-- **Interprétation.** L'écart entre les deux points d'arrivée mesure 51,8 mm.
+- **Interprétation.** L'écart entre les deux points d'arrivée mesure $\approx 51{,}8$ mm.
 
-**Décision : on code la transformation dans l'ordre rotation puis translation, $\vec{p}\,' = R_z(30°)\,\vec{p} + \vec{t}$, et on la valide sur un point test avant de lancer le robot : une inversion de l'ordre décale la pince de 52 mm, assez pour une collision.**
+**Décision : on code la transformation dans l'ordre rotation puis translation, $\vec{p}\,' = R_z(30°)\,\vec{p} + \vec{t}$, et on la valide sur un point test avant de lancer le robot : une inversion de l'ordre décale la pince de $\approx 52$ mm, assez pour une collision.**
 
 # Ce qu'il faut retenir
 
