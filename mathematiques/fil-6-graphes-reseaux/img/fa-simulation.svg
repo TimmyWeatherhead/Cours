@@ -63,6 +63,6 @@
 <rect x="759.3" y="340" width="7.7" height="22" fill="#7c3aed"/>
 <rect x="767.0" y="340" width="44.6" height="22" fill="#7c3aed"/>
 <rect x="832.8" y="340" width="7.2" height="22" fill="#7c3aed"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840.0" y="386" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">occupé 79 % du temps sur ce tirage</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840.0" y="386" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">occupé ≈ 79 % du temps sur ce tirage</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="386" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">33 pièces arrivées en 4 h</text>
 </svg>

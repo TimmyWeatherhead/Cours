@@ -16,13 +16,61 @@ resume: Quel poste placer au centre, quelle machine protéger en priorité, quel
 
 ## Tous les sommets ne se valent pas
 
-Dans un réseau, certains sommets comptent plus que d'autres. Une machine en panne peut bloquer tout l'atelier, ou ne gêner personne. Une page web peut être lue par des millions de lecteurs, ou par aucun.
+<!-- zone-niveau reseau-atelier : Seconde → Terminale -->
+::: niveau Seconde
+On dessine l'atelier comme un plan : chaque poste (M, A, B, C, D, E, K) est un point, et chaque allée qui relie deux postes est un trait. Il y a 8 allées : M–A, M–B, A–C, B–C, B–D, C–E, D–E et E–K.
 
+Certains postes comptent plus que d'autres : une machine en panne peut bloquer tout l'atelier, ou ne gêner personne. Une page web peut être lue par des millions de lecteurs, ou par aucun.
+
+Ce plan fait de points et de traits n'est pas au programme de Seconde. Il s'appellera un **graphe** en Terminale, dans l'option mathématiques expertes : les postes y seront des **sommets**.
+:::
+
+::: niveau Première
+On dessine l'atelier comme un plan : chaque poste (M, A, B, C, D, E, K) est un point, et chacune des 8 allées qui relient deux postes est un trait. Certains postes comptent plus que d'autres : une machine en panne peut bloquer tout l'atelier, ou ne gêner personne.
+
+Ce plan de points et de traits n'est pas au programme de Première : on l'étudie en Terminale, dans l'option mathématiques expertes, sous le nom de **graphe**. Les postes y sont des **sommets**, et un réseau de pages web liées en est un autre exemple.
+:::
+
+::: niveau Terminale
+Dans un réseau, certains sommets comptent plus que d'autres. Une machine en panne peut bloquer tout l'atelier, ou ne gêner personne. Une page web peut être lue par des millions de lecteurs, ou par aucun.
+:::
+
+<!-- zone-niveau trois-centralites : Seconde → Terminale -->
+::: niveau Seconde
+Mesurer cette importance s'appelle la **centralité**. « Important » peut vouloir dire trois choses, et chacune se compte sur le plan :
+
+- **Nombre de voisins.** On compte les allées qui partent du poste. B, C et E en ont 3 ; K n'en a qu'une.
+- **Proximité.** La distance entre deux postes est le plus petit nombre d'allées à suivre. Depuis C, on atteint A, B et E en 1 allée, puis M, D et K en 2 allées : 9 allées en tout pour 6 postes.
+- **Passage obligé.** On regarde si le poste est sur le trajet le plus court des autres. Pour aller de K vers M, A, B, C ou D, on passe toujours par E.
+
+En moyenne, C est donc à 1,5 allée de chaque poste, le plus proche de tous :
+
+$$\frac{9}{6} = 1{,}5$$
+
+En comptant toutes les paires de postes, E est le plus souvent traversé (score ≈ 5,83), juste devant C (5,5). En Terminale (maths expertes), le nombre de voisins s'appellera le **degré** et le passage obligé l'**intermédiarité**.
+:::
+
+::: niveau Première
+Mesurer cette importance s'appelle la **centralité**. Il n'y a pas une seule mesure, car « important » peut vouloir dire trois choses :
+
+- **Nombre de voisins.** B, C et E sont reliés directement à 3 postes ; K à un seul.
+- **Proximité.** La distance de deux postes est le plus petit nombre d'allées qui les relie. Les distances de C aux 6 autres postes sont 1, 1, 1, 2, 2 et 2 ; leur somme vaut 9.
+- **Passage obligé.** On compte les trajets les plus courts entre deux autres postes qui passent par le poste. Les 5 trajets de K vers M, A, B, C et D passent tous par E.
+
+La distance moyenne de C aux autres postes est la plus petite de l'atelier : C est le plus proche de tous.
+
+$$\bar{d} = \frac{9}{6} = 1{,}5$$
+
+Avec toutes les paires, E obtient un score de passage ≈ 5,83, juste devant C (5,5). En Terminale (maths expertes), le nombre de voisins s'appelle le **degré** et le passage obligé l'**intermédiarité**.
+:::
+
+::: niveau Terminale
 Mesurer cette importance s'appelle la **centralité**. Il n'y a pas une seule mesure, car « important » peut vouloir dire trois choses :
 
 - **Degré.** Le sommet a beaucoup de voisins directs.
 - **Proximité.** Le sommet est proche de tous les autres.
 - **Intermédiarité.** Le sommet est sur le chemin des autres : il sert de passage.
+:::
 
 ```mermaid
 flowchart TB
@@ -32,7 +80,7 @@ flowchart TB
     R --> PR["PageRank :<br/>lecteur au hasard"]
 ```
 
-![Trois regards sur l'atelier : 1. degré, B, C et E ont 3 voisins ; 2. proximité, C est le plus proche de tous (somme des distances 9) ; 3. intermédiarité, E est sur le plus de plus courts chemins des autres (5,83), devant C (5,5)](img/cen-idee.svg)
+![Trois regards sur l'atelier : 1. degré, B, C et E ont 3 voisins ; 2. proximité, C est le plus proche de tous (somme des distances 9) ; 3. intermédiarité, E est sur le plus de plus courts chemins des autres (≈ 5,83), devant C (5,5)](img/cen-idee.svg)
 
 **Sur le schéma.**
 
@@ -51,9 +99,44 @@ L'**intermédiarité** regarde si le sommet est un passage.
 
 ## Le lecteur au hasard : l'idée du PageRank
 
+<!-- zone-niveau lecteur-au-hasard : Seconde → Terminale -->
+::: niveau Seconde
+Les moteurs de recherche ont rendu célèbre une quatrième mesure, pour des pages reliées par des liens à sens unique. Un lecteur arrive sur une page, puis clique au hasard sur un des liens de cette page, et ainsi de suite. Au bout d'un long moment, la part du temps passée sur chaque page est son **PageRank**.
+
+Exemple avec les trois fiches de l'exercice 2 : F1 renvoie vers F2 et F3, F2 vers F3, F3 vers F1. Un lecteur sur F1 choisit F2 ou F3 avec la même chance : la probabilité d'aller sur F2 sachant qu'il est sur F1 vaut $P_{F1}(F2) = \frac{1}{2}$. Sur F2 ou F3, il suit l'unique lien.
+
+Imaginons 1 000 lecteurs : 400 sur F1, 200 sur F2 et 400 sur F3. Chacun clique une fois :
+
+- **Vers F1.** Les 400 lecteurs de F3 arrivent : 400 lecteurs.
+- **Vers F2.** La moitié des 400 lecteurs de F1 arrive : 200 lecteurs.
+- **Vers F3.** L'autre moitié de F1 et les 200 lecteurs de F2 arrivent : $200 + 200 = 400$ lecteurs.
+
+La répartition 400 ; 200 ; 400 ne change pas d'un clic à l'autre : les parts 0,4 ; 0,2 ; 0,4 sont le PageRank des trois fiches. F2, qui ne reçoit que la moitié des lecteurs de F1, est deux fois moins lue.
+
+En Terminale, dans l'option mathématiques expertes, on rangera ces probabilités dans un tableau de nombres, une **matrice**. La répartition qui ne bouge plus s'appellera la **distribution invariante**.
+:::
+
+::: niveau Première
+Les moteurs de recherche ont rendu célèbre une quatrième mesure, pour des pages reliées par des liens à sens unique. Un lecteur arrive sur une page, puis clique au hasard sur un des liens de cette page, et ainsi de suite. Au bout d'un long moment, la part du temps passée sur chaque page est son **PageRank**.
+
+Exemple avec les trois fiches de l'exercice 2 : F1 renvoie vers F2 et F3, F2 vers F3, F3 vers F1. Chaque clic est une épreuve, décrite par un arbre pondéré : $P_{F1}(F2) = P_{F1}(F3) = \frac{1}{2}$, $P_{F2}(F3) = 1$ et $P_{F3}(F1) = 1$.
+
+Le lecteur part d'une fiche choisie au hasard, chacune avec la probabilité $\frac{1}{3}$. Après un clic, la formule des probabilités totales donne pour F3 :
+
+$$P(F3) = \frac{1}{3} \times \frac{1}{2} + \frac{1}{3} \times 1 = \frac{1}{2}$$
+
+De même, $P(F2) = \frac{1}{6}$ et $P(F1) = \frac{1}{3}$. On recommence clic après clic : les probabilités se rapprochent de 0,4 ; 0,2 ; 0,4. Cette répartition ne bouge plus : avec 0,4 sur F1 et 0,2 sur F2, F3 reçoit encore 0,4.
+
+$$0{,}4 \times \frac{1}{2} + 0{,}2 \times 1 = 0{,}4$$
+
+Ces parts sont le PageRank des trois fiches. En Terminale, dans l'option mathématiques expertes, ces calculs deviendront un produit par une **matrice de transition**, et la répartition stable s'appellera la **distribution invariante**.
+:::
+
+::: niveau Terminale
 Les moteurs de recherche ont rendu célèbre une quatrième mesure, pour les graphes orientés. Un lecteur arrive sur une page, puis clique au hasard sur un des liens de cette page, et ainsi de suite.
 
 Au bout d'un long moment, on regarde la part du temps qu'il a passée sur chaque page. Une page vers laquelle pointent beaucoup de pages, elles-mêmes souvent visitées, reçoit une grande part. Cette part est le **PageRank** de la page.
+:::
 
 Les articles de Smals Research cités en ressources rappellent que ces mesures servent bien au-delà du web. On les utilise en logistique, pour la détection de fraude, en biologie ou pour recommander des documents.
 
@@ -419,7 +502,7 @@ for _ in range(100):
 print("avec amortissement :", [round(x, 2) for x in pr])
 ```
 
-Avec l'amortissement $d = 0{,}85$, le programme donne $(0{,}39 \,;\, 0{,}21 \,;\, 0{,}40)$ : le classement ne change presque pas.
+Avec l'amortissement $d = 0{,}85$, le programme donne $\pi \approx (0{,}39 \,;\, 0{,}21 \,;\, 0{,}40)$ : le classement ne change presque pas.
 
 ![Exercice 2 : parts de F1 (bleu), F2 (violet) et F3 (orange) de l'étape 0 à l'étape 8 en partant de 1/3 partout ; elles oscillent puis se rapprochent de 0,4 ; 0,2 ; 0,4 (pointillés)](img/cen-graphe-ex2.svg)
 
@@ -514,12 +597,12 @@ print("avant :", intermediarites(convoyeurs))
 print("avec A3-B2 :", intermediarites(convoyeurs + [("A3", "B2")]))
 ```
 
-![Exercice 3 : 1. Intermédiarité de chaque machine : X vaut 12, car les 4 × 3 = 12 trajets entre îlots passent tous par X ; A2 vaut 6,5. 2. Avec un convoyeur direct A3-B2 (violet), X tombe à 5,17, à égalité avec A3](img/cen-graphe-ex3.svg)
+![Exercice 3 : 1. Intermédiarité de chaque machine : X vaut 12, car les 4 × 3 = 12 trajets entre îlots passent tous par X ; A2 vaut 6,5. 2. Avec un convoyeur direct A3-B2 (violet), X tombe à environ 5,17, à égalité avec A3](img/cen-graphe-ex3.svg)
 
 **Sur le graphe.**
 
 - **Dessin 1.** X, en orange, porte 12 : le plus grand nombre du réseau.
-- **Dessin 2.** Le convoyeur violet A3–B2 fait passer X à 5,17, autant que A3.
+- **Dessin 2.** Le convoyeur violet A3–B2 fait passer l'intermédiarité de X à environ 5,17, autant que A3.
 - **Interprétation.** Doubler un passage obligé divise le risque : c'est l'autre réponse possible, à côté de la maintenance préventive de X.
 
 # Ce qu'il faut retenir

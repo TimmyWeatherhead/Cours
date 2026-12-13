@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Au minimum Q* = 300, la tangente à la courbe du coût total est horizontale : la dérivée s'annule ; le fond est plat : un lot de 250 coûte 732 € et un lot de 350 coûte 729 €, moins de 2 % de plus que 720 €</title>
+<title id="t">Au minimum Q* = 300, la tangente à la courbe du coût total est horizontale : la dérivée s'annule ; le fond est plat : un lot de 250 coûte 732 € et un lot de 350 coûte ≈ 729 €, moins de 2 % de plus que 720 €</title>
 <rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Au minimum, la dérivée est nulle et le fond est plat</text>
@@ -33,13 +33,13 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="237.3" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">732 €</text>
 <line x1="220.0" y1="360.0" x2="220.0" y2="249.3" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
 <circle cx="480.0" cy="258.3" r="5" fill="#1f2937"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="246.3" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">729 €</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="246.3" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 729 €</text>
 <line x1="480.0" y1="360.0" x2="480.0" y2="258.3" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350.0" y="400.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Q* = 300</text>
 <rect x="660" y="100" width="240" height="220" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="132" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Q = 250 : 732 €</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="160" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Q = 350 : 729 €</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="200" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">±17 % sur le lot</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="160" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Q = 350 : ≈ 729 €</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="200" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">≈ ±17 % sur le lot</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="228" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">moins de 2 % sur le coût</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780" y="274" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">arrondir Q* coûte peu</text>
 </svg>

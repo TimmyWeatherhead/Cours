@@ -26,14 +26,14 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="485.0" y="242.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">transfert</text>
 <line x1="152.0" y1="160.0" x2="238.0" y2="160.0" stroke="#6b7280" stroke-width="4"/>
 <line x1="143.4" y1="185.5" x2="246.6" y2="264.5" stroke="#6b7280" stroke-width="4"/>
-<line x1="280.0" y1="202.0" x2="280.0" y2="248.0" stroke="#6b7280" stroke-width="4"/>
-<line x1="110.0" y1="202.0" x2="110.0" y2="248.0" stroke="#6b7280" stroke-width="4"/>
+<line x1="280.0" y1="188.0" x2="280.0" y2="262.0" stroke="#6b7280" stroke-width="4"/>
+<line x1="110.0" y1="188.0" x2="110.0" y2="262.0" stroke="#6b7280" stroke-width="4"/>
 <line x1="246.6" y1="185.5" x2="143.4" y2="264.5" stroke="#6b7280" stroke-width="4"/>
 <line x1="320.0" y1="172.7" x2="445.0" y2="212.3" stroke="#6b7280" stroke-width="4"/>
 <line x1="320.0" y1="277.3" x2="445.0" y2="237.7" stroke="#6b7280" stroke-width="4"/>
 <line x1="524.8" y1="211.7" x2="640.2" y2="173.3" stroke="#6b7280" stroke-width="4"/>
 <line x1="524.8" y1="238.3" x2="640.2" y2="276.7" stroke="#6b7280" stroke-width="4"/>
-<line x1="680.0" y1="202.0" x2="680.0" y2="248.0" stroke="#6b7280" stroke-width="4"/>
+<line x1="680.0" y1="188.0" x2="680.0" y2="262.0" stroke="#6b7280" stroke-width="4"/>
 <line x1="718.1" y1="177.7" x2="781.9" y2="207.3" stroke="#6b7280" stroke-width="4"/>
 <line x1="718.1" y1="272.3" x2="781.9" y2="242.7" stroke="#6b7280" stroke-width="4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="380.0" font-size="13" fill="#1f2937" text-anchor="middle">traits gris : convoyeurs (12 liaisons)</text>

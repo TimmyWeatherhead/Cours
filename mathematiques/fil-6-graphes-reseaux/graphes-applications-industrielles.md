@@ -10,7 +10,7 @@ resume: Trois questions d'usine, trois outils de graphes. Relier tous les postes
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [ordonnancement, PERT](graphes-ordonnancement-pert.md) · [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md) · **Sert à** : [programmation linéaire](programmation-lineaire.md) (BUT), conception de réseaux d'atelier, planification des ressources, affectation
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.09 « Organisation et pilotage industriel » (implantation d'atelier, planification et affectation des ressources) · les arbres couvrants, la coloration et les couplages viennent de la recherche opérationnelle : ils outillent cette ressource et sont traités ici en approfondissement
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (semestres 3 et 4, 2e année), à la suite de R2.09 (semestre 2) ; situations professionnelles : implantation d'une ligne de production, planification et ordonnancement · les arbres couvrants, la coloration et les couplages viennent de la recherche opérationnelle : ils outillent cette ressource et sont traités ici en approfondissement
 
 # Ce que la notion représente
 
@@ -41,9 +41,42 @@ Un graphe aide à répondre à chaque question.
 
 ## Un arbre : relier sans rien payer deux fois
 
+<!-- zone-niveau arbre-couvrant : Terminale → BAC+2 -->
+::: niveau Terminale
+Dans l'exemple travaillé, cinq postes A, B, C, D, E peuvent être reliés par sept liaisons, chacune avec son coût en k€ : A–B = 4, A–C = 3, B–C = 2, B–D = 5, C–D = 6, C–E = 4, D–E = 3.
+
+On représente la situation par un graphe : un sommet par poste, une arête par liaison possible, et le coût écrit sur l'arête, appelé son **poids** (comme dans le cours sur [Dijkstra](graphes-pondere-dijkstra.md)).
+
+Au programme de mathématiques expertes, un graphe est **connexe** quand deux sommets quelconques sont reliés par une chaîne. Le réseau construit doit être connexe : sinon un poste reste sans courant.
+
+Une chaîne qui revient à son point de départ sans reprendre deux fois la même arête, comme A → B → C → A, s'appelle un **cycle**. Ce mot n'est pas au programme de mathématiques expertes ; il est employé en NSI de Terminale.
+
+Un cycle signale une liaison payée pour rien : A et B sont déjà reliés par A–C–B, construire aussi A–B (4 k€) n'alimente aucun poste de plus.
+
+Un **arbre** est un graphe connexe sans cycle. Attention : en NSI, un arbre a une racine et des feuilles ; ici, aucun sommet n'a de rôle particulier.
+
+Un **arbre couvrant** est un arbre qui touche tous les postes en n'utilisant que des liaisons possibles. L'**arbre couvrant minimal** est celui dont la somme des poids est la plus petite : ici $2 + 3 + 3 + 4 = 12$ k€, alors que construire les sept liaisons coûterait 27 k€.
+
+Les arbres couvrants ne sont au programme d'aucun enseignement de Terminale : ce cours les présente en 2e année de BUT GMP.
+:::
+
+::: niveau BAC+1
+On représente le réseau par un graphe : un sommet par poste, une arête par liaison possible, et le coût de la liaison écrit sur l'arête, son **poids**. Dans l'exemple travaillé, il y a 5 postes A, B, C, D, E et 7 liaisons possibles, de 2 à 6 k€.
+
+Le réseau retenu doit être **connexe** : depuis chaque poste, on atteint tous les autres en suivant des liaisons. Il doit aussi être **sans cycle**.
+
+Un cycle est une chaîne fermée qui ne reprend pas deux fois la même arête, comme A → B → C → A : sur ce cycle, A et B sont reliés deux fois (directement, et en passant par C), donc une liaison est payée pour rien.
+
+Un **arbre** est un graphe connexe sans cycle. Un **arbre couvrant** d'un graphe est un arbre qui passe par tous ses sommets en n'utilisant que ses arêtes. Ce petit réseau en a déjà 21, qui coûtent de 12 à 19 k€ ; l'**arbre couvrant minimal** est celui dont la somme des poids est la plus petite, ici 12 k€.
+
+Le programme du BUT GMP cite, parmi les situations professionnelles, « définir l'implantation d'une ligne de production » : relier les postes au moindre coût en fait partie. La méthode qui trouve l'arbre minimal sans essayer les 21 (Kruskal) est vue dans ce cours, en 2e année.
+:::
+
+::: niveau BAC+2
 Un **arbre** est un graphe connexe sans cycle. Connexe, parce que tous les postes doivent être reliés ; sans cycle, parce qu'un cycle relie deux postes par deux chemins : une des liaisons est en trop.
 
 Un **arbre couvrant** d'un graphe est un arbre qui passe par tous ses sommets en n'utilisant que ses arêtes. Parmi tous les arbres couvrants, on cherche celui dont la somme des poids est la plus petite : l'**arbre couvrant minimal**.
+:::
 
 ::: facile
 Un **arbre** relie tous les sommets.
@@ -54,9 +87,32 @@ On cherche l'arbre le moins cher : l'**arbre couvrant minimal**.
 
 ## Colorer : séparer ce qui ne va pas ensemble
 
+<!-- zone-niveau coloration : Terminale → BAC+2 -->
+::: niveau Terminale
+Dans l'exercice 1, cinq essais E1 à E5 doivent passer sur des bancs, et certains ne peuvent pas avoir lieu en même temps : E1 et E2, E1 et E3, E2 et E3, E3 et E4, E4 et E5.
+
+On dessine un sommet par essai et une arête entre deux essais incompatibles : le graphe est d'ordre 5 et a 5 arêtes.
+
+**Colorer** ce graphe, c'est donner une couleur à chaque sommet de façon que deux sommets adjacents n'aient jamais la même couleur. Une couleur est un créneau : les essais d'une même couleur passent ensemble. Par exemple, E3 et E5 ne sont pas adjacents : ils peuvent partager un créneau.
+
+E1, E2 et E3 sont adjacents deux à deux : ils forment un graphe complet à 3 sommets, et il leur faut 3 couleurs différentes. Trois couleurs suffisent : {E3, E5}, {E1, E4}, {E2}. Le plus petit nombre de couleurs possible s'appelle le **nombre chromatique**, noté $\chi(G)$ (la lettre grecque « khi ») : ici $\chi(G) = 3$.
+
+Au programme de mathématiques expertes, on trouve le graphe, ses sommets adjacents, le degré, l'ordre et le graphe complet, mais pas la coloration : ce cours la présente en 2e année de BUT GMP.
+:::
+
+::: niveau BAC+1
+On dessine un sommet par essai et une arête entre deux essais incompatibles (même banc, même opérateur). **Colorer** le graphe, c'est donner une couleur à chaque sommet de façon que deux sommets reliés n'aient jamais la même couleur. Une couleur est un créneau : tous les essais d'une même couleur peuvent avoir lieu ensemble.
+
+Dans l'exercice 1, les essais E1, E2 et E3 sont incompatibles deux à deux : il faut au moins 3 créneaux. Trois suffisent : {E3, E5}, {E1, E4} et {E2}. Le plus petit nombre de couleurs possible s'appelle le **nombre chromatique** $\chi(G)$ (la lettre grecque « khi ») : ici $\chi(G) = 3$.
+
+Le programme du BUT GMP cite, parmi les situations professionnelles, « gérer une ligne de production (planification et ordonnancement) ». La coloration est un outil de recherche opérationnelle pour cette planification ; ce cours la présente en 2e année.
+:::
+
+::: niveau BAC+2
 On dessine un sommet par essai et une arête entre deux essais incompatibles. **Colorer** le graphe, c'est donner une couleur à chaque sommet de façon que deux sommets reliés n'aient jamais la même couleur.
 
 Une couleur est un créneau : tous les essais d'une même couleur peuvent avoir lieu ensemble. Le plus petit nombre de couleurs possible s'appelle le **nombre chromatique** $\chi(G)$ (la lettre grecque « khi »).
+:::
 
 ::: facile
 Chaque essai est un sommet.
@@ -68,7 +124,32 @@ Une couleur correspond à un créneau.
 
 ## Coupler : chacun sa machine
 
+<!-- zone-niveau couplage : Terminale → BAC+2 -->
+::: niveau Terminale
+Dans l'exercice 3, trois opérateurs O1, O2, O3 se partagent trois machines F, T, M. On dessine les opérateurs d'un côté, les machines de l'autre, et une arête quand un opérateur sait conduire une machine : O1–F, O1–M, O2–T, O2–M, O3–F, O3–T. Chaque opérateur a le degré 2.
+
+Affecter, c'est choisir des arêtes qui n'ont aucun sommet en commun : un opérateur n'a qu'une machine, une machine n'a qu'un opérateur. Un tel choix d'arêtes s'appelle un **couplage** ; on cherche celui qui a le plus d'arêtes, le **couplage maximum**.
+
+Ici, O1–M, O2–T, O3–F a 3 arêtes : tout le monde travaille. Parmi les $3! = 6$ façons de répartir les 3 opérateurs sur les 3 machines, 2 seulement respectent ce que chacun sait conduire : O1–F, O2–M, O3–T et O1–M, O2–T, O3–F.
+
+Donner à chacun la première machine libre peut bloquer : O1 sur F, puis O2 sur T, laisse O3 sans machine. Les élèves de NSI y reconnaîtront un algorithme glouton (vu en Première) qui ne donne pas ici le meilleur résultat.
+
+Les couplages ne sont au programme d'aucun enseignement de Terminale : ce cours les présente en 2e année de BUT GMP.
+:::
+
+::: niveau BAC+1
+On dessine les opérateurs d'un côté, les machines de l'autre, et une arête quand un opérateur sait conduire une machine ; chaque arête va donc d'un groupe à l'autre (on dit que le graphe est **biparti**).
+
+Un **couplage** est un choix d'arêtes qui n'ont aucun sommet en commun : chaque opérateur a au plus une machine, chaque machine au plus un opérateur. On cherche le **couplage maximum**, celui qui a le plus d'arêtes.
+
+Dans l'îlot de l'exercice 3, O1 sait conduire F et M, O2 sait conduire T et M, O3 sait conduire F et T. Le couplage O1–M, O2–T, O3–F a 3 arêtes : il est maximum, puisqu'il n'y a que 3 machines.
+
+L'affectation « au premier venu » (O1 sur F, puis O2 sur T) n'a que 2 arêtes et laisse O3 sans machine ; la suite du cours montre comment la débloquer avec une chaîne alternée.
+:::
+
+::: niveau BAC+2
 On dessine les opérateurs d'un côté, les machines de l'autre, et une arête quand un opérateur sait conduire une machine. Un **couplage** est un choix d'arêtes qui n'ont aucun sommet en commun : chaque opérateur a au plus une machine, chaque machine au plus un opérateur. On cherche le **couplage maximum**, celui qui a le plus d'arêtes.
+:::
 
 | Terme | Définition | À l'atelier |
 |---|---|---|
@@ -97,7 +178,7 @@ $$\text{arêtes d'un arbre} = n - 1$$
 
 ::: demonstration Pourquoi un arbre à n sommets a n − 1 arêtes
 
-**Données.** $n$ postes, que l'on relie un à un par des arêtes qui ne créent pas de cycle.
+**Données.** Un arbre à $n$ sommets ; on pose ses arêtes une à une sur les $n$ postes. Aucune ne crée de cycle, puisque l'arbre n'en a pas.
 
 **Raisonnement.** Démonstration directe : chaque arête sans cycle réunit deux morceaux, jusqu'à n'en laisser qu'un.
 
@@ -105,7 +186,7 @@ Au départ, les $n$ postes sont isolés. Le nombre de morceaux vaut :
 
 $$N_0 = n$$
 
-Une arête qui ne crée pas de cycle relie deux morceaux différents. Chaque arête retire donc 1 morceau :
+Une arête qui ne crée pas de cycle relie deux morceaux différents : si ses deux bouts étaient dans le même morceau, une chaîne les relierait déjà et l'arête fermerait un cycle. Chaque arête retire donc 1 morceau ; après $a$ arêtes, il en reste :
 
 $$N_a = n - a$$
 
@@ -322,7 +403,7 @@ E1, E2 et E3 sont reliés deux à deux : c'est une clique de taille 3. L'encadre
 
 $$3 \le \chi(G) \le 3 + 1 = 4$$
 
-Welsh-Powell donne les classes {E3, E5}, {E1, E4} et {E2}. Aucune classe ne contient deux essais reliés, et il y a 3 classes :
+Welsh-Powell donne les classes {E3, E5}, {E1, E4} et {E2}. Aucune classe ne contient deux essais reliés : c'est une coloration à 3 couleurs, donc $\chi(G) \le 3$. Avec $\chi(G) \ge 3$ :
 
 $$\chi(G) = 3$$
 
@@ -331,20 +412,31 @@ $$\chi(G) = 3$$
 :::
 
 ```python run
-aretes = [("E1", "E2"), ("E1", "E3"), ("E2", "E3"), ("E3", "E4"), ("E4", "E5")]
-essais = ["E1", "E2", "E3", "E4", "E5"]
-degre = {e: sum(e in a for a in aretes) for e in essais}
-ordre = sorted(essais, key=lambda e: -degre[e])
-couleur = {}
-c = 0
-while len(couleur) < len(essais):
-    c += 1
-    for e in ordre:
-        voisins = {x for a in aretes if e in a for x in a if x != e}
-        if e not in couleur and all(couleur.get(v) != c for v in voisins):
-            couleur[e] = c
-print("ordre :", ordre)
-print("créneaux :", {k: [e for e in essais if couleur[e] == k] for k in range(1, c + 1)})
+conflicts = [("E1", "E2"), ("E1", "E3"), ("E2", "E3"),
+             ("E3", "E4"), ("E4", "E5")]
+tests = ["E1", "E2", "E3", "E4", "E5"]
+neighbours = {test: set() for test in tests}
+for first, second in conflicts:
+    neighbours[first].add(second)
+    neighbours[second].add(first)
+degree = {test: len(neighbours[test]) for test in tests}
+order = sorted(tests, key=lambda test: degree[test], reverse=True)
+
+colour_of = {}
+colour = 0
+while len(colour_of) < len(tests):
+    colour += 1
+    for test in order:
+        if test in colour_of:
+            continue
+        taken_colours = {colour_of.get(other) for other in neighbours[test]}
+        if colour not in taken_colours:
+            colour_of[test] = colour
+
+slots = {slot: [test for test in tests if colour_of[test] == slot]
+         for slot in range(1, colour + 1)}
+print("ordre :", order)
+print("créneaux :", slots)
 ```
 
 ![1. Graphe des incompatibilités : E1, E2, E3 en triangle, E3-E4, E4-E5 ; E3 et E5 en bleu, E1 et E4 en orange, E2 en vert. 2. Les créneaux : créneau 1 E3 et E5, créneau 2 E1 et E4, créneau 3 E2](img/arb-graphe-ex1.svg)
@@ -393,27 +485,34 @@ $$13 - 12 = 1$$
 :::
 
 ```python run
-def kruskal(sommets, liaisons):
-    morceau = {s: s for s in sommets}
+def kruskal(vertices, links):
+    parent = {vertex: vertex for vertex in vertices}
 
-    def chef(s):
-        while morceau[s] != s:
-            s = morceau[s]
-        return s
+    def root(vertex):
+        while parent[vertex] != vertex:
+            vertex = parent[vertex]
+        return vertex
 
-    gardees = []
-    for cout, a, b in sorted(liaisons):
-        if chef(a) != chef(b):
-            morceau[chef(a)] = chef(b)
-            gardees.append((a, b, cout))
-    return gardees
+    kept = []
+    for cost, start, end in sorted(links):
+        start_root = root(start)
+        end_root = root(end)
+        if start_root != end_root:
+            parent[start_root] = end_root
+            kept.append((start, end, cost))
+    return kept
 
 
-liaisons = [(4, "A", "B"), (3, "A", "C"), (2, "B", "C"), (5, "B", "D"),
-            (6, "C", "D"), (4, "C", "E"), (3, "D", "E")]
-for nom, liste in (("avec C–E", liaisons), ("sans C–E", [l for l in liaisons if l[1:] != ("C", "E")])):
-    arbre = kruskal("ABCDE", liste)
-    print(nom, ":", arbre, "->", sum(c for _, _, c in arbre), "k€")
+links = [(4, "A", "B"), (3, "A", "C"), (2, "B", "C"), (5, "B", "D"),
+         (6, "C", "D"), (4, "C", "E"), (3, "D", "E")]
+FORBIDDEN = ("C", "E")
+links_without_ce = [link for link in links if link[1:] != FORBIDDEN]
+
+networks = (("avec C–E", links), ("sans C–E", links_without_ce))
+for label, network in networks:
+    tree = kruskal("ABCDE", network)
+    total_cost = sum(cost for _, _, cost in tree)
+    print(label, ":", tree, "->", total_cost, "k€")
 ```
 
 ![1. Réseau sans C-E (rouge pointillé, interdite) : B-C 2, A-C 3, D-E 3, B-D 5 en vert ; A-B refusée. 2. 12 k€ sans contrainte, 13 k€ avec : la zone coûte 1 k€](img/arb-graphe-ex2.svg)
@@ -473,24 +572,28 @@ $$|C'| \le 3$$
 :::
 
 ```python run
-sait = {"O1": ["F", "M"], "O2": ["T", "M"], "O3": ["F", "T"]}
-affecte = {}
+can_drive = {"O1": ["F", "M"], "O2": ["T", "M"], "O3": ["F", "T"]}
+operator_of = {}
 
 
-def placer(op, vues):
-    for m in sait[op]:
-        if m not in vues:
-            vues.add(m)
-            if m not in affecte or placer(affecte[m], vues):
-                affecte[m] = op
+def assign(operator, visited):
+    """Give a machine to operator, moving others along an alternating chain."""
+    for machine in can_drive[operator]:
+        if machine not in visited:
+            visited.add(machine)
+            is_free = machine not in operator_of
+            if is_free or assign(operator_of[machine], visited):
+                operator_of[machine] = operator
                 return True
     return False
 
 
-for op in ("O1", "O2", "O3"):
-    placer(op, set())
-print({op: m for m, op in sorted(affecte.items(), key=lambda x: x[1])})
-print("affectations :", len(affecte))
+for operator in ("O1", "O2", "O3"):
+    assign(operator, set())
+
+machine_of = {operator: machine for machine, operator in operator_of.items()}
+print(dict(sorted(machine_of.items())))
+print("affectations :", len(operator_of))
 ```
 
 ![1. Couplage glouton : O1-F et O2-T en orange, O3 bloqué en rouge ; chaîne alternée O3, F, O1, M en bleu pointillé. 2. Après inversion : O1-M, O2-T, O3-F en orange, trois affectations](img/arb-graphe-ex3.svg)

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 3 : 1. Intermédiarité de chaque machine : X vaut 12, car les 4 × 3 = 12 trajets entre îlots passent tous par X ; A2 vaut 6,5. 2. Avec un convoyeur direct A3-B2 (violet), X tombe à 5,17, à égalité avec A3</title>
+<title id="t">Exercice 3 : 1. Intermédiarité de chaque machine : X vaut 12, car les 4 × 3 = 12 trajets entre îlots passent tous par X ; A2 vaut 6,5. 2. Avec un convoyeur direct A3-B2 (violet), X tombe à ≈ 5,17, à égalité avec A3</title>
 <rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Intermédiarités : X = 12</text>
@@ -39,25 +39,25 @@
 <line x1="340.0" y1="170.0" x2="340.0" y2="270.0" stroke="#6b7280" stroke-width="2"/>
 <line x1="355.8" y1="162.3" x2="414.2" y2="207.7" stroke="#6b7280" stroke-width="2"/>
 <line x1="355.8" y1="277.7" x2="414.2" y2="232.3" stroke="#6b7280" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Avec le convoyeur A3–B2 : X = 5,17</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Avec le convoyeur A3–B2 : X ≈ 5,17</text>
 <circle cx="490.0" cy="150.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="155.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A1</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="122.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">1,08</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="122.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">≈ 1,08</text>
 <circle cx="600.0" cy="150.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="155.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A2</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="122.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">4,75</text>
 <circle cx="600.0" cy="290.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A3</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="328.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">5,17</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="328.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">≈ 5,17</text>
 <circle cx="490.0" cy="290.0" r="20" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A4</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="328.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">0</text>
 <circle cx="700.0" cy="220.0" r="20" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="225.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">X</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="258.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">5,17</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="258.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">≈ 5,17</text>
 <circle cx="800.0" cy="150.0" r="20" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800.0" y="155.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B1</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800.0" y="122.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">1,08</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800.0" y="122.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">≈ 1,08</text>
 <circle cx="800.0" cy="290.0" r="20" fill="#d1fae5" stroke="#059669" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800.0" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B2</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800.0" y="328.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">4,75</text>

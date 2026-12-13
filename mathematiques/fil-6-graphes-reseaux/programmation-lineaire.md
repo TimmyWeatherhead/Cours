@@ -10,7 +10,7 @@ resume: Combien produire de chaque pièce quand les heures machine et la matièr
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [arbres couvrants, coloration, couplages](graphes-applications-industrielles.md) · [algèbre linéaire, systèmes (F212)](../fil-2-geometrie-vecteurs/algebre-lineaire.md) (fil 2) · [second degré, sommet d'une parabole](../fil-1-linearite/fonctions-reference-second-degre.md) (fil 1) · **Sert à** : [gestion des stocks, quantité de Wilson](gestion-stocks-wilson.md), plan de production, chargement des machines, affectation des ressources
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources de mathématiques (systèmes linéaires, inéquations) au service de la ressource R2.09 « Organisation et pilotage industriel » (plan de production, charge des machines) · les inéquations du premier degré et les systèmes de deux équations sont vus en seconde (BO n° 14 du 2 avril 2026) ; l'optimisation linéaire est un approfondissement
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · 2e année ; ce cours prépare les ressources R3.08 et R4.07 « Organisation et pilotage industriel » (semestres 3 et 4), qui suivent R2.09 (semestre 2), et s'appuie sur les ressources de mathématiques R1.03 et R2.04 (semestres 1 et 2) ; le programme range parmi les situations professionnelles la gestion d'une ligne de production « (planification et ordonnancement) » ; le contenu détaillé de ces fiches n'a pas été relu : la place de l'optimisation linéaire dans ces ressources reste à confirmer · les inéquations du premier degré à une inconnue sont vues en seconde (BO n° 14 du 2 avril 2026), qui ne cite les « parties du plan décrites par des inégalités sur les coordonnées » qu'en approfondissement possible ; les systèmes d'équations linéaires sont résolus « dans des cas simples » en terminale (spécialité 2019) ; l'optimisation linéaire est un approfondissement
 
 # Ce que la notion représente
 
@@ -36,9 +36,53 @@ On cherche le choix qui rapporte le plus.
 
 ## Chaque limite coupe le plan en deux
 
-Le plan $(x \,;\, y)$ consomme $2x + y$ heures de tour. Il est possible seulement si $2x + y \leq 100$. Dans un repère, la droite $2x + y = 100$ sépare les plans qui tiennent dans les 100 heures (d'un côté) de ceux qui les dépassent (de l'autre). Une **inéquation** à deux inconnues dessine donc un **demi-plan**.
+<!-- zone-niveau demi-plan : Terminale → BAC+2 -->
+::: niveau Terminale
+Le plan $(x \,;\, y)$ consomme $2x + y$ heures de tour : il est possible seulement si $2x + y \leq 100$. C'est une **inéquation à deux inconnues**, une inégalité où $x$ et $y$ varient tous les deux. Ce n'est pas au programme de Terminale, qui résout des inéquations à une seule inconnue ; on la lit ici point par point.
 
+- **Un plan possible.** $(30 \,;\, 30)$ demande $2 \times 30 + 30 = 90$ heures, et $90 \leq 100$ : il tient dans la semaine.
+- **Un plan impossible.** $(55 \,;\, 0)$ demande $2 \times 55 + 0 = 110$ heures, et $110 > 100$ : il dépasse.
+- **La limite.** Les plans qui utilisent exactement les 100 heures vérifient $2x + y = 100$ : c'est l'équation cartésienne d'une droite, vue en Seconde, qui passe par $(0 \,;\, 100)$ et $(50 \,;\, 0)$.
+
+Dans un repère, cette droite coupe le plan en deux parties : d'un côté tous les plans qui tiennent dans les 100 heures, comme $(30 \,;\, 30)$, de l'autre tous ceux qui les dépassent, comme $(55 \,;\, 0)$.
+
+La partie gardée, droite comprise, s'appelle un **demi-plan** ; ce mot ne figure pas dans les programmes du lycée, on l'introduit ici.
+:::
+
+::: niveau BAC+1
+Le plan $(x \,;\, y)$ consomme $2x + y$ heures de tour : il est possible seulement si $2x + y \leq 100$. C'est une **inéquation** linéaire à deux inconnues ; elle ressemble à une ligne de système linéaire, mais avec $\leq$ à la place de $=$.
+
+Dans un repère, la **frontière** $2x + y = 100$, droite qui passe par $(0 \,;\, 100)$ et $(50 \,;\, 0)$, sépare les plans qui tiennent dans les 100 heures de ceux qui les dépassent. Le plan $(30 \,;\, 30)$ demande 90 h : il est du bon côté ; le plan $(55 \,;\, 0)$ demande 110 h : il est de l'autre.
+
+Une inéquation à deux inconnues dessine donc un **demi-plan**, frontière comprise.
+:::
+
+::: niveau BAC+2
+Le plan $(x \,;\, y)$ consomme $2x + y$ heures de tour. Il est possible seulement si $2x + y \leq 100$. Dans un repère, la droite $2x + y = 100$ sépare les plans qui tiennent dans les 100 heures (d'un côté) de ceux qui les dépassent (de l'autre). Une **inéquation** à deux inconnues dessine donc un **demi-plan**.
+:::
+
+<!-- zone-niveau region-des-possibles : Terminale → BAC+2 -->
+::: niveau Terminale
+La matière donne une deuxième limite, $x + y \leq 60$, et l'on ne fabrique pas de pièces en nombre négatif : $x \geq 0$ et $y \geq 0$. Un plan est **réalisable** s'il respecte les quatre conditions à la fois. Par exemple, $(10 \,;\, 55)$ ne demande que 75 heures de tour, mais 65 kg de matière : il est refusé.
+
+Les plans réalisables forment une zone du repère, la **région des possibles**. Elle est limitée par des morceaux de droites : c'est un **polygone**, ici le quadrilatère de sommets $(0 \,;\, 0)$, $(0 \,;\, 60)$, $(40 \,;\, 20)$ et $(50 \,;\, 0)$.
+
+Cette zone n'a pas de creux : entre deux plans réalisables, tous les points du segment qui les joint le sont aussi.
+
+Le milieu de $(0 \,;\, 60)$ et de $(50 \,;\, 0)$ est $(25 \,;\, 30)$ : il demande $2 \times 25 + 30 = 80$ heures et $25 + 30 = 55$ kg, il est réalisable. Dans le supérieur, on dit que la région est **convexe** (en Terminale, le mot « convexe » ne s'applique qu'aux fonctions).
+:::
+
+::: niveau BAC+1
+En prenant à la fois les demi-plans du tour ($2x + y \leq 100$), de la matière ($x + y \leq 60$) et des quantités positives ($x \geq 0$, $y \geq 0$), il reste leur intersection : la **région des possibles**. Tous les plans réalisables y sont, et seulement eux ; $(10 \,;\, 55)$, qui demande 65 kg de matière, n'y est pas.
+
+Les contraintes sont linéaires (sans carré ni produit $xy$) : les bords sont des morceaux de droites et la région est un **polygone**.
+
+Ce polygone est **convexe** : le segment qui joint deux plans réalisables reste dans la région. Le milieu $(25 \,;\, 30)$ de $(0 \,;\, 60)$ et de $(50 \,;\, 0)$ demande 80 h de tour et 55 kg de matière : il est bien réalisable.
+:::
+
+::: niveau BAC+2
 En superposant les demi-plans de toutes les contraintes, il reste une zone : la **région des possibles**. Tous les plans de production réalisables y sont, et seulement eux. Avec des contraintes linéaires (sans carré ni produit $xy$), cette région est un **polygone** convexe : ses bords sont des morceaux de droites.
+:::
 
 ```mermaid
 flowchart TB
@@ -60,9 +104,37 @@ Il reste une zone : la **région des possibles**.
 
 ## Le meilleur plan est sur un sommet
 
-Le profit $Z = 30x + 20y$ est lui aussi **linéaire**. Tous les plans qui rapportent la même somme, par exemple 1 200 €, sont sur une droite $30x + 20y = 1\,200$. Quand on demande plus, la droite se déplace parallèlement à elle-même, vers le haut et la droite.
+<!-- zone-niveau droite-de-profit : Terminale → BAC+2 -->
+::: niveau Terminale
+Le profit $Z = 30x + 20y$ dépend des deux nombres $x$ et $y$. Tous les plans qui rapportent la même somme sont sur une droite. Pour 1 200 €, c'est la droite d'équation $30x + 20y = 1\,200$, d'équation réduite $y = -1{,}5x + 60$ ; elle passe par $(0 \,;\, 60)$ et $(40 \,;\, 0)$.
 
+Pour une somme $k$, l'équation réduite devient $y = -1{,}5x + \dfrac{k}{20}$. Le coefficient directeur reste $-1{,}5$ : toutes ces droites sont **parallèles**. Seule l'ordonnée à l'origine change : 60 pour 1 200 €, 80 pour 1 600 €. Quand on demande plus, la droite monte, parallèlement à elle-même.
+:::
+
+::: niveau BAC+1
+Le profit $Z = 30x + 20y$ est lui aussi **linéaire** en $x$ et $y$. Tous les plans qui rapportent la même somme $k$ sont sur la droite $30x + 20y = k$ ; pour 1 200 €, elle passe par $(0 \,;\, 60)$ et $(40 \,;\, 0)$. Ces droites ont toutes la pente $-30/20 = -1{,}5$ : quand $k$ augmente, la droite se déplace parallèlement à elle-même, vers le haut et la droite.
+:::
+
+::: niveau BAC+2
+Le profit $Z = 30x + 20y$ est lui aussi **linéaire**. Tous les plans qui rapportent la même somme, par exemple 1 200 €, sont sur une droite $30x + 20y = 1\,200$. Quand on demande plus, la droite se déplace parallèlement à elle-même, vers le haut et la droite.
+:::
+
+<!-- zone-niveau meilleur-sommet : Terminale → BAC+2 -->
+::: niveau Terminale
+On fait monter la droite de profit tant qu'elle touche encore la région des possibles. Le meilleur plan est le **dernier point** touché : c'est un **coin** du polygone, appelé **sommet**, ou tout un côté si la droite est parallèle à ce côté.
+
+Ici, ce dernier point est $(40 \,;\, 20)$, où se coupent la droite du tour et celle de la matière. On le trouve en résolvant le système $2x + y = 100$ et $x + y = 60$ ; en soustrayant les deux équations, $x = 40$, puis $y = 60 - 40 = 20$. Le profit y vaut $30 \times 40 + 20 \times 20 = 1\,600$ €.
+:::
+
+::: niveau BAC+1
+Le meilleur plan est le **dernier point** de la région que la droite de profit touche encore avant de la quitter. C'est toujours un **sommet** du polygone, ou toute une arête si la droite est parallèle à cette arête.
+
+Un sommet est la solution d'un système de deux équations : celles de deux frontières. Pour le tour et la matière, $2x + y = 100$ et $x + y = 60$ ; le déterminant $2 \times 1 - 1 \times 1 = 1$ n'est pas nul, le système a une seule solution, $(40 \,;\, 20)$, où $Z = 1\,600$ €.
+:::
+
+::: niveau BAC+2
 Le meilleur plan est le **dernier point** de la région que la droite touche encore avant de la quitter. C'est toujours un **sommet** du polygone, ou toute une arête si la droite est parallèle à cette arête.
+:::
 
 Il suffit donc de calculer le profit aux sommets, quelques points seulement, au lieu de tester tous les plans possibles.
 
@@ -175,7 +247,7 @@ $$\text{prix dual du tour} = \frac{1\,700 - 1\,600}{110 - 100} = 10 \text{ € p
 
 - **Données.** La droite du tour recule de 100 h à 110 h (pointillés bleus).
 - **Méthode.** Le sommet glisse le long de la frontière de la matière, de $S$ à $S'$ : $\Delta Z = 1\,700 - 1\,600 = 100$ pour $\Delta b = 10$.
-- **Résultat.** Prix dual du tour : $100 / 10 = 10$ € par heure.
+- **Résultat.** Prix dual du tour : $\Delta Z / \Delta b = 100 / 10 = 10$ € par heure.
 - **Interprétation.** Payer une heure de sous-traitance plus de 10 € ferait perdre de l'argent.
 
 ![Prix d'une heure de tour : avec 110 h au lieu de 100, la droite du tour recule et le sommet passe de S (40 ; 20), Z = 1 600 €, à S' (50 ; 10), Z = 1 700 € ; 10 heures rapportent 100 €, soit 10 € par heure](img/lp-dual.svg)
@@ -241,27 +313,45 @@ Le calcul peut se vérifier en Python : on énumère les croisements de frontiè
 ```python run
 from itertools import combinations
 
-# chaque contrainte a·x + b·y <= c ; les deux dernières disent x >= 0 et y >= 0
-contraintes = [(2, 1, 100), (1, 1, 60), (-1, 0, 0), (0, -1, 0)]
+PROFIT_A = 30                        # € par pièce A
+PROFIT_B = 20                        # € par pièce B
+TOLERANCE = 1e-9                     # marge pour les arrondis des flottants
 
-def croisement(c1, c2):
-    a1, b1, d1 = c1
-    a2, b2, d2 = c2
-    det = a1 * b2 - a2 * b1
-    if det == 0:
-        return None                      # frontières parallèles
-    return ((d1 * b2 - d2 * b1) / det, (a1 * d2 - a2 * d1) / det)
+# contrainte a·x + b·y <= c ; les deux dernières : x >= 0 et y >= 0
+constraints = [(2, 1, 100), (1, 1, 60), (-1, 0, 0), (0, -1, 0)]
 
-sommets = []
-for c1, c2 in combinations(contraintes, 2):
-    p = croisement(c1, c2)
-    if p and all(a * p[0] + b * p[1] <= c + 1e-9 for a, b, c in contraintes):
-        sommets.append((p[0] + 0.0, p[1] + 0.0))   # + 0.0 : écrit 0 et non -0
 
-for x, y in sommets:
-    print(f"({x:g} ; {y:g}) : Z = {30 * x + 20 * y:g} €")
-meilleur = max(sommets, key=lambda p: 30 * p[0] + 20 * p[1])
-print(f"meilleur plan : {meilleur[0]:g} pièces A et {meilleur[1]:g} pièces B")
+def intersection(first, second):
+    a1, b1, c1 = first
+    a2, b2, c2 = second
+    determinant = a1 * b2 - a2 * b1
+    if determinant == 0:
+        return None                  # frontières parallèles
+    x = (c1 * b2 - c2 * b1) / determinant
+    y = (a1 * c2 - a2 * c1) / determinant
+    return x + 0.0, y + 0.0          # + 0.0 : écrit 0 et non -0
+
+
+def is_feasible(point):
+    x, y = point
+    return all(a * x + b * y <= c + TOLERANCE for a, b, c in constraints)
+
+
+def profit(point):
+    x, y = point
+    return PROFIT_A * x + PROFIT_B * y
+
+
+vertices = []
+for first, second in combinations(constraints, 2):
+    point = intersection(first, second)
+    if point is not None and is_feasible(point):
+        vertices.append(point)
+
+for vertex in vertices:
+    print(f"({vertex[0]:g} ; {vertex[1]:g}) : Z = {profit(vertex):g} €")
+best = max(vertices, key=profit)
+print(f"meilleur plan : {best[0]:g} pièces A et {best[1]:g} pièces B")
 ```
 
 ![Exemple : les quatre sommets et leur profit, O 0 €, P 1 200 €, S 1 600 €, Q 1 500 € ; la droite Z = 1 600 passe par S, 40 pièces A et 20 pièces B](img/lp-graphe-ex.svg)
@@ -346,9 +436,11 @@ On calcule l'objectif au sommet trouvé et aux sommets des axes :
 
 $$Z(20 \,;\, 30) = 2 \times 20 + 3 \times 30 = 130$$
 
-Les autres sommets donnent $Z(0 \,;\, 40) = 120$ et $Z(30 \,;\, 0) = 60$, plus petits :
+Les autres sommets donnent $Z(0 \,;\, 40) = 120$, $Z(30 \,;\, 0) = 60$ et $Z(0 \,;\, 0) = 0$, plus petits :
 
-$$130 > 120 > 60$$
+$$130 > 120 > 60 > 0$$
+
+Le maximum d'un objectif linéaire sur un polygone est atteint en un sommet (section « Le meilleur plan est sur un sommet ») : comparer les quatre sommets suffit.
 
 **Conclusion.** Les sommets sont $(0 \,;\, 0)$, $(0 \,;\, 40)$, $(20 \,;\, 30)$ et $(30 \,;\, 0)$ ; le maximum de $Z$ vaut 130, en $(20 \,;\, 30)$.
 
@@ -358,21 +450,36 @@ $$130 > 120 > 60$$
 from fractions import Fraction
 from itertools import combinations
 
-contraintes = [(1, 2, 80), (3, 1, 90), (-1, 0, 0), (0, -1, 0)]
+PROFIT_X = 2
+PROFIT_Y = 3
+
+constraints = [(1, 2, 80), (3, 1, 90), (-1, 0, 0), (0, -1, 0)]
 
 
-def croisement(c1, c2):
-    (a1, b1, d1), (a2, b2, d2) = c1, c2
-    det = a1 * b2 - a2 * b1
-    if det == 0:
-        return None
-    return (Fraction(d1 * b2 - d2 * b1, det), Fraction(a1 * d2 - a2 * d1, det))
+def intersection(first, second):
+    a1, b1, c1 = first
+    a2, b2, c2 = second
+    determinant = a1 * b2 - a2 * b1
+    if determinant == 0:
+        return None                  # frontières parallèles
+    x = Fraction(c1 * b2 - c2 * b1, determinant)
+    y = Fraction(a1 * c2 - a2 * c1, determinant)
+    return x, y
 
 
-sommets = {p for c1, c2 in combinations(contraintes, 2)
-           if (p := croisement(c1, c2)) and all(a * p[0] + b * p[1] <= d for a, b, d in contraintes)}
-for x, y in sorted(sommets):
-    print(f"({x} ; {y}) : Z = {2 * x + 3 * y}")
+def is_feasible(point):
+    x, y = point
+    return all(a * x + b * y <= c for a, b, c in constraints)
+
+
+vertices = set()
+for first, second in combinations(constraints, 2):
+    point = intersection(first, second)
+    if point is not None and is_feasible(point):
+        vertices.add(point)
+
+for x, y in sorted(vertices):
+    print(f"({x} ; {y}) : Z = {PROFIT_X * x + PROFIT_Y * y}")
 ```
 
 ![Exercice 1 : région x + 2y ≤ 80, 3x + y ≤ 90 ; sommets (0 ; 0), (0 ; 40), (20 ; 30), (30 ; 0) ; Z = 2x + 3y vaut 0, 120, 130 et 60 ; maximum 130 en (20 ; 30)](img/lp-graphe-ex1.svg)
@@ -437,6 +544,8 @@ Le plan reste possible tant que $y \geq 0$ :
 
 $$20 - h \geq 0, \quad \text{soit} \quad h \leq 20$$
 
+Les pentes ne dépendent pas de $h$ : celle du profit, $-1{,}5$, reste entre celle de la matière, $-1$, et celle du tour, $-2$. Tant qu'il existe, ce croisement reste donc le sommet optimal.
+
 Le bilan d'une heure achetée vaut :
 
 $$10 - 12 = -2$$
@@ -446,11 +555,20 @@ $$10 - 12 = -2$$
 :::
 
 ```python run
-for h in (0, 10, 20, 30):
-    h_utile = min(h, 20)              # au-delà de 20 h, y deviendrait négatif
-    x, y = 40 + h_utile, 20 - h_utile
-    z = 30 * x + 20 * y
-    print(f"h = {h:2} : plan ({x} ; {y}), Z = {z} €, bilan à 12 €/h = {z - 1600 - 12 * h} €")
+PROFIT_A = 30                        # € par pièce A
+PROFIT_B = 20                        # € par pièce B
+BEST_PROFIT = 1600                   # € au plan optimal (40 ; 20)
+HOUR_PRICE = 12                      # € par heure achetée
+MAX_USEFUL_HOURS = 20                # au-delà de 20 h, y deviendrait négatif
+
+for extra_hours in (0, 10, 20, 30):
+    useful_hours = min(extra_hours, MAX_USEFUL_HOURS)
+    x = 40 + useful_hours
+    y = 20 - useful_hours
+    profit = PROFIT_A * x + PROFIT_B * y
+    balance = profit - BEST_PROFIT - HOUR_PRICE * extra_hours
+    print(f"h = {extra_hours:2} : plan ({x} ; {y}), Z = {profit} €, "
+          f"bilan à {HOUR_PRICE} €/h = {balance} €")
 ```
 
 ![Exercice 2 : chaque heure de tour achetée rapporte 10 € tant qu'il y en a au plus 20 ; le profit passe de 1 600 € à 1 800 € puis plafonne ; au prix de 12 € l'heure, le coût dépasse le gain dès la première heure](img/lp-graphe-ex2.svg)
@@ -540,7 +658,7 @@ On calcule le profit en ce sommet :
 
 $$Z(60 \,;\, 30) = 4 \times 60 + 5 \times 30 = 390$$
 
-Les autres sommets donnent 0, 250, 330 et 320, tous plus petits que 390. Au plan optimal, le marché garde du jeu :
+Les autres sommets donnent 0, 250, 330 et 320, tous plus petits que 390 ; le maximum d'un objectif linéaire sur un polygone étant atteint en un sommet, 390 est le maximum. Au plan optimal, le marché garde du jeu :
 
 $$30 < 50$$
 
@@ -551,26 +669,50 @@ $$30 < 50$$
 ```python run
 from itertools import combinations
 
-contraintes = [(3, 2, 240), (2, 4, 240), (0, 1, 50), (-1, 0, 0), (0, -1, 0)]
+PROFIT_SUPPORT = 4                   # € par support
+PROFIT_BRACKET = 5                   # € par équerre
+TOLERANCE = 1e-9                     # marge pour les arrondis des flottants
+
+# laser, pliage, puis x >= 0 et y >= 0 ; le marché (y <= m) s'ajoute à part
+machine_constraints = [(3, 2, 240), (2, 4, 240), (-1, 0, 0), (0, -1, 0)]
 
 
-def croisement(c1, c2):
-    (a1, b1, d1), (a2, b2, d2) = c1, c2
-    det = a1 * b2 - a2 * b1
-    if det == 0:
-        return None
-    return ((d1 * b2 - d2 * b1) / det + 0.0, (a1 * d2 - a2 * d1) / det + 0.0)
+def intersection(first, second):
+    a1, b1, c1 = first
+    a2, b2, c2 = second
+    determinant = a1 * b2 - a2 * b1
+    if determinant == 0:
+        return None                  # frontières parallèles
+    x = (c1 * b2 - c2 * b1) / determinant
+    y = (a1 * c2 - a2 * c1) / determinant
+    return x + 0.0, y + 0.0          # + 0.0 : écrit 0 et non -0
 
 
-sommets = sorted({p for c1, c2 in combinations(contraintes, 2)
-                  if (p := croisement(c1, c2)) and all(a * p[0] + b * p[1] <= d + 1e-9 for a, b, d in contraintes)})
-for x, y in sommets:
-    print(f"({x:g} ; {y:g}) : Z = {4 * x + 5 * y:g} €")
-for nom, marche in (("marché 50", 50), ("marché 70", 70)):
-    contraintes[2] = (0, 1, marche)
-    s = [p for c1, c2 in combinations(contraintes, 2)
-         if (p := croisement(c1, c2)) and all(a * p[0] + b * p[1] <= d + 1e-9 for a, b, d in contraintes)]
-    print(nom, ": Z max =", max(4 * x + 5 * y for x, y in s), "€")
+def vertices(constraints):
+    found = set()
+    for first, second in combinations(constraints, 2):
+        point = intersection(first, second)
+        if point is None:
+            continue
+        x, y = point
+        if all(a * x + b * y <= c + TOLERANCE for a, b, c in constraints):
+            found.add(point)
+    return sorted(found)
+
+
+def profit(point):
+    x, y = point
+    return PROFIT_SUPPORT * x + PROFIT_BRACKET * y
+
+
+market_50 = machine_constraints + [(0, 1, 50)]
+for vertex in vertices(market_50):
+    print(f"({vertex[0]:g} ; {vertex[1]:g}) : Z = {profit(vertex):g} €")
+
+for market in (50, 70):
+    constraints = machine_constraints + [(0, 1, market)]
+    best_profit = max(profit(vertex) for vertex in vertices(constraints))
+    print(f"marché {market} : Z max = {best_profit:g} €")
 ```
 
 ![Exercice 3 : région de la tôlerie, sommets (0 ; 0), (0 ; 50), (20 ; 50), (60 ; 30), (80 ; 0) ; Z = 4x + 5y vaut 0, 250, 330, 390, 320 ; maximum 390 € en (60 ; 30), 60 supports et 30 équerres](img/lp-graphe-ex3.svg)

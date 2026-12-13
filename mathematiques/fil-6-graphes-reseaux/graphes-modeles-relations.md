@@ -10,7 +10,7 @@ resume: Un graphe remplace de longues phrases par des points et des traits. En c
 
 > **Fil rouge 6 (graphes & réseaux)** · **Point de départ du fil** · voisin de [algorithmique et boucles](../fil-5-algorithmique/algorithmique-boucles.md) (fil 5) · **Sert à** : [chaînes, cycles et parcours eulériens](graphes-chaines-cycles-euler.md) (Tle), [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md) (Tle), [ordonnancement, PERT](graphes-ordonnancement-pert.md) (BUT)
 
-> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : graphe non orienté, sommet, arête, sommets adjacents, degré, ordre d'un graphe, graphe complet, graphe orienté, graphe pondéré ; modéliser une situation par un graphe · les graphes ne figurent pas au programme de seconde (BO n° 14 du 2 avril 2026) : ce cours ouvre donc le fil en terminale
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : graphe, sommets, arêtes, exemple du graphe complet ; sommets adjacents, degré, ordre d'un graphe ; matrice d'adjacence d'un graphe ; graphe orienté pondéré (chaînes de Markov) ; modéliser une situation par un graphe · arcs et graphes orientés : vocabulaire du programme de NSI de terminale (BO spécial n° 8 du 25 juillet 2019) · les graphes ne figurent pas aux programmes de seconde et de première (BO n° 14 du 2 avril 2026) : ce cours ouvre donc le fil en terminale
 
 # Ce que la notion représente
 
@@ -18,7 +18,26 @@ resume: Un graphe remplace de longues phrases par des points et des traits. En c
 
 « Le poste 1 envoie des pièces au poste 2 et au poste 3, le poste 2 échange avec le poste 3, le poste 3 alimente le magasin, le poste 5 travaille seul. » Cette phrase est exacte, mais il faut la relire trois fois pour voir qui dépend de qui.
 
+<!-- zone-niveau definition-graphe : Seconde → Terminale -->
+::: niveau Seconde
+Les graphes ne sont pas au programme de Seconde : on les étudie en Terminale, dans l'option mathématiques expertes. L'idée se comprend pourtant tout de suite.
+
+On dessine un **point** par poste : P1, P2, P3, le magasin M et P5, soit 5 points. Puis on trace un **trait** entre deux postes chaque fois qu'ils échangent des pièces : P1–P2, P1–P3, P2–P3 et P3–M, soit 4 traits. P5 reste seul, sans trait.
+
+Ce dessin s'appelle un **graphe**. Chaque point s'appelle un **sommet**, chaque trait une **arête**. Il remplace la phrase de départ : d'un coup d'œil, on voit que P3 touche trois postes et que P5 n'est relié à personne.
+:::
+
+::: niveau Première
+Les graphes ne sont pas au programme de Première : ils arrivent en Terminale, dans l'option mathématiques expertes. Le principe est simple.
+
+On se donne un ensemble d'**objets**, ici les 5 postes P1, P2, P3, M et P5. Chaque objet est représenté par un point, appelé **sommet**. Chaque **relation** entre deux objets, ici « échanger des pièces », est représentée par un trait entre leurs deux points, appelé **arête**.
+
+On obtient 5 sommets et 4 arêtes : P1–P2, P1–P3, P2–P3 et P3–M. Ce dessin s'appelle un **graphe**. Une arête relie toujours **deux** sommets, et l'ordre ne compte pas : P1–P2 et P2–P1 désignent la même arête. D'un coup d'œil, on voit qui est relié à qui, qui est central et qui est isolé.
+:::
+
+::: niveau Terminale
 Un **graphe** dit la même chose en un dessin. Chaque **objet** devient un **point**, qu'on appelle un **sommet**. Chaque **relation** entre deux objets devient un **trait** qui les relie, qu'on appelle une **arête**. D'un coup d'œil, on voit qui est relié à qui, qui est central et qui est isolé.
+:::
 
 ```mermaid
 flowchart TB
@@ -53,9 +72,31 @@ C'est comme un plan de métro.
 
 ## Le degré : combien de liaisons touchent un sommet
 
+<!-- zone-niveau degre-sommet : Seconde → Terminale -->
+::: niveau Seconde
+Pour chaque point du dessin 2, on compte les traits qui partent de lui. Ce nombre s'appelle le **degré** du sommet (un mot du programme de Terminale, option mathématiques expertes ; rien à voir avec le degré d'une équation ou d'un angle).
+
+- **P3.** Trois traits, vers P1, P2 et M : degré 3.
+- **P1 et P2.** Deux traits chacun : degré 2.
+- **M.** Un seul trait, vers P3 : degré 1.
+- **P5.** Aucun trait : degré 0. On dit que P5 est un **sommet isolé**.
+
+Le degré dit l'importance d'un poste. P3, de degré 3, échange avec trois postes : s'il s'arrête, trois flux s'arrêtent avec lui. M, de degré 1, ne tient au reste que par un seul trait : si ce lien casse, le magasin est coupé de tout.
+:::
+
+::: niveau Première
+Le **degré** d'un sommet est le nombre d'arêtes qui le touchent (notion de Terminale, option mathématiques expertes). Dans le dessin 2, P3 a le degré 3 (P1, P2, M), P1 et P2 ont le degré 2, M le degré 1, et P5 le degré 0 : c'est un **sommet isolé**.
+
+Dans un graphe à 5 sommets, un sommet a au plus 4 voisins, donc un degré compris entre 0 et 4.
+
+Plus le degré est grand, plus le sommet compte : si P3 s'arrête, 3 des 4 arêtes du graphe disparaissent avec lui. À l'inverse, M, de degré 1, ne tient au reste que par la seule arête P3–M : ce lien est fragile.
+:::
+
+::: niveau Terminale
 Le **degré** d'un sommet est le nombre d'arêtes qui le touchent. Dans le dessin 2, P3 a le degré 3 (P1, P2, M), P1 et P2 ont le degré 2, M le degré 1, et P5 le degré 0 : c'est un **sommet isolé**.
 
 Le degré mesure l'importance d'un sommet dans le système. Un poste de degré élevé échange avec beaucoup d'autres : s'il s'arrête, beaucoup de flux s'arrêtent avec lui. Un sommet de degré 1 ne tient au reste que par un seul lien : ce lien est fragile.
+:::
 
 ::: facile
 On compte les arêtes qui touchent un sommet.
@@ -68,11 +109,51 @@ S'il s'arrête, beaucoup de liens s'arrêtent aussi.
 
 Dans un atelier, deux postes voisins échangent souvent dans les deux sens. Ailleurs, une relation a un sens. Un site web peut renvoyer vers un autre sans que l'autre le cite en retour. Un convoyeur ne transporte les pièces que du poste 1 vers le poste 2.
 
-On dessine alors une flèche, qu'on appelle un **arc**. Un graphe dont les liaisons sont des arcs est un **graphe orienté**. Un graphe dont les liaisons portent un nombre est un **graphe pondéré** : ce nombre, le **poids**, peut être une distance, une durée, un coût ou un débit.
+<!-- zone-niveau graphe-oriente-pondere : Seconde → Terminale -->
+::: niveau Seconde
+On remplace alors le trait par une **flèche**, de P1 vers P2 pour le convoyeur : la flèche montre le seul sens possible. En Terminale, cette flèche s'appellera un **arc** (mot de la spécialité NSI), et un graphe fait de flèches un **graphe orienté** (spécialité NSI, et option mathématiques expertes pour les chaînes de Markov).
+
+On peut aussi écrire un nombre sur chaque trait, comme on écrit une probabilité sur chaque branche d'un **arbre pondéré** en Seconde. Ici, le nombre n'est pas une probabilité : c'est une distance, une durée, un coût ou un débit. On l'appelle le **poids** de la liaison, et le graphe est un **graphe pondéré**.
+:::
+
+::: niveau Première
+On dessine alors une flèche, qu'on appelle un **arc** : l'arc P1 → P2 du convoyeur n'est pas l'arc P2 → P1, l'ordre des deux sommets compte, comme dans un couple $(P_1 ; P_2)$. Un graphe dont les liaisons sont des arcs est un **graphe orienté**.
+
+Ces deux mots sont du vocabulaire de Terminale : « arc » et « graphe orienté » en spécialité NSI, « graphe orienté » aussi en option mathématiques expertes, pour les chaînes de Markov.
+
+Un graphe dont les liaisons portent un nombre est un **graphe pondéré**, comme un arbre pondéré porte une probabilité sur chaque branche. Ici, le nombre, appelé **poids**, n'est pas une probabilité : il peut être une distance, une durée, un coût ou un débit.
+:::
+
+::: niveau Terminale
+On dessine alors une flèche, qu'on appelle un **arc** (mot du programme de NSI ; le programme de mathématiques expertes parle de graphe orienté pour les chaînes de Markov). Un graphe dont les liaisons sont des arcs est un **graphe orienté**.
+
+Un graphe dont les liaisons portent un nombre est un **graphe pondéré** : ce nombre, le **poids**, peut être une distance, une durée, un coût ou un débit.
+:::
 
 Les réseaux qu'étudient les entreprises sont souvent les deux à la fois. Dans un réseau de transport, chaque arc a un sens et une durée. Dans un réseau social, un abonnement a un sens et un nombre de messages échangés. Le [cours sur Dijkstra](graphes-pondere-dijkstra.md) cherche le plus court chemin dans un graphe pondéré.
 
-Un très grand réseau compte des millions de sommets, mais chaque sommet n'a que quelques voisins. Son tableau d'adjacence est donc presque entièrement rempli de zéros. Les logiciels ne gardent alors que la liste des liaisons qui existent : on parle de **matrice creuse**.
+<!-- zone-niveau matrice-creuse : Seconde → Terminale -->
+::: niveau Seconde
+Un logiciel ne voit pas le dessin : il range le graphe dans un tableau à double entrée, un peu comme un tableau croisé d'effectifs. Pour l'atelier, on met les 5 postes en lignes et les mêmes 5 postes en colonnes, soit $5 \times 5 = 25$ cases.
+
+On écrit 1 dans une case quand les deux postes sont reliés, 0 sinon. Chacune des 4 liaisons est écrite deux fois (ligne P1 et colonne P2, puis ligne P2 et colonne P1) : il y a 8 cases à 1 et 17 cases à 0.
+
+Un très grand réseau compte des millions de postes, mais chacun n'a que quelques voisins : son tableau est presque entièrement rempli de 0. Les logiciels ne gardent alors que la liste des liaisons qui existent. En Terminale (option mathématiques expertes), ce tableau s'appellera une **matrice** ; les informaticiens appellent **matrice creuse** une matrice presque pleine de zéros.
+:::
+
+::: niveau Première
+Un logiciel range le graphe dans un tableau carré, le **tableau d'adjacence** : une ligne et une colonne par sommet, et dans la case (ligne $i$, colonne $j$), 1 si les sommets $i$ et $j$ sont reliés, 0 sinon.
+
+Pour l'atelier, $5 \times 5 = 25$ cases ; chacune des 4 arêtes donne deux cases à 1, symétriques par rapport à la diagonale, soit 8 cases à 1 et 17 cases à 0, c'est-à-dire 68 % de zéros.
+
+Un très grand réseau compte des millions de sommets, mais chaque sommet n'a que quelques voisins : la part de zéros s'approche alors de 100 %. Les logiciels ne gardent que la liste des liaisons qui existent. En Terminale (option mathématiques expertes), ce tableau s'appelle la **matrice d'adjacence** ; les informaticiens appellent **matrice creuse** une matrice presque pleine de zéros.
+:::
+
+::: niveau Terminale
+Un très grand réseau compte des millions de sommets, mais chaque sommet n'a que quelques voisins. Sa **matrice d'adjacence** (une ligne et une colonne par sommet, 1 à la ligne $i$ et à la colonne $j$ si les sommets $i$ et $j$ sont reliés, 0 sinon) est donc presque entièrement remplie de zéros.
+
+Les logiciels ne gardent alors que la liste des liaisons qui existent : on parle de **matrice creuse**.
+:::
 
 ::: facile
 Parfois, un lien va dans 1 seul sens.
@@ -402,7 +483,7 @@ Un ensemble se monte à partir de cinq pièces : le carter S1, l'arbre S2, les r
 
 **Données.** Pièces S1 à S5 ; contacts S1–S3, S3–S2, S2–S4, S1–S5, S5–S2, donc $a = 5$ arêtes.
 
-**Raisonnement.** Démonstration directe : on compte les degrés, on contrôle par la formule des degrés, puis le degré 1 de $S_4$ désigne la pièce pivot.
+**Raisonnement.** Démonstration directe : on compte les degrés, on contrôle par la formule des degrés, puis le degré maximal 3 désigne la pièce pivot $S_2$, et le degré 1 de $S_4$ montre que $S_4$ est isolée si on retire $S_2$.
 
 On compte les degrés sommet par sommet :
 

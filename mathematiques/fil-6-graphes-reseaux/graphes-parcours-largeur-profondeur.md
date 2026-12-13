@@ -16,6 +16,46 @@ resume: Pour explorer un réseau sans rien oublier, on suit une règle simple. E
 
 ## Explorer un réseau sans rien oublier
 
+<!-- zone-niveau explorer-reseau : Seconde → Terminale -->
+::: niveau Seconde
+Un technicien veut savoir quelles machines il peut atteindre depuis le magasin M. L'atelier compte 7 postes (M, A, B, C, D, E, K) reliés par 8 allées.
+
+On dessine chaque poste par un point et chaque allée par un trait : ce dessin s'appelle un **graphe**, les points sont ses **sommets** et les traits ses **arêtes**.
+
+Ce vocabulaire n'est pas au programme de Seconde : il sera défini en Terminale (option mathématiques expertes), et les parcours de ce cours sont étudiés en Terminale en NSI.
+
+Sur un petit dessin, l'œil suffit. Sur un réseau de mille machines, il faut une méthode qui n'oublie aucun poste et n'en visite aucun deux fois. On tient une **liste d'attente** écrite sur une feuille, et on applique trois règles :
+
+- **Départ.** On coche M comme **vu** et on l'écrit sur la liste d'attente.
+- **Boucle.** On prend un poste en attente et on l'efface ; on écrit à sa place les postes reliés à lui qui ne sont pas encore cochés, et on les coche.
+- **Fin.** Quand la liste d'attente est vide, tous les postes atteignables sont cochés.
+
+C'est une **boucle non bornée**, comme celles du programme de Seconde : en Python, une boucle `while` répète la règle « Boucle » tant que la liste d'attente n'est pas vide (ranger cette liste dans une liste Python est une notion de Première).
+
+On ne sait pas d'avance combien de tours elle fera ; elle s'arrête parce que chaque poste n'est écrit qu'une fois. Sur l'atelier, elle fait 7 tours, un par poste.
+
+Tout dépend de l'ordre dans lequel on reprend les postes en attente. Il y a deux choix classiques, et ils donnent deux parcours très différents.
+:::
+
+::: niveau Première
+Un technicien veut savoir quelles machines il peut atteindre depuis le magasin M. L'atelier compte 7 postes (M, A, B, C, D, E, K) reliés par 8 allées.
+
+Ce réseau se dessine par des points (les postes) reliés par des traits (les allées) : c'est un **graphe**, dont les points sont les **sommets** et les traits les **arêtes**.
+
+Les graphes ne sont pas au programme de Première : ils seront définis en Terminale (option mathématiques expertes), et leurs parcours sont étudiés en Terminale en NSI.
+
+Sur un réseau de mille machines, il faut une méthode qui n'oublie aucun sommet et n'en visite aucun deux fois. On range les sommets en attente dans une **liste** Python, la notion nouvelle de l'algorithmique de Première :
+
+- **Départ.** On marque M comme **vu**, et la liste d'attente vaut `["M"]`.
+- **Boucle.** On supprime un sommet de la liste, et on y ajoute ses voisins pas encore vus, en les marquant vus.
+- **Fin.** Quand la liste est vide, tous les sommets atteignables ont été vus.
+
+La règle « Boucle » se répète dans une boucle `while len(attente) > 0:`, qui tourne tant que la liste n'est pas vide. Chaque sommet entre une seule fois dans la liste : sur l'atelier, la boucle fait 7 tours.
+
+Tout dépend de l'élément qu'on supprime de la liste : le premier ou le dernier. Ces deux choix donnent deux parcours très différents.
+:::
+
+::: niveau Terminale
 Un technicien veut savoir quelles machines il peut atteindre depuis le magasin. Sur un petit dessin, l'œil suffit. Sur un réseau de mille machines, il faut une méthode qui n'oublie aucun sommet et n'en visite aucun deux fois.
 
 La méthode tient en trois règles :
@@ -25,6 +65,7 @@ La méthode tient en trois règles :
 - **Fin.** Quand plus rien n'attend, tous les sommets atteignables ont été vus.
 
 Tout dépend de l'ordre dans lequel on reprend les sommets en attente. Il y a deux choix classiques, et ils donnent deux parcours très différents.
+:::
 
 ```mermaid
 flowchart TB
@@ -44,9 +85,32 @@ On s'arrête quand la liste d'attente est vide.
 
 ## En largeur : couche par couche
 
+<!-- zone-niveau couche-par-couche : Seconde → Terminale -->
+::: niveau Seconde
+Dans le **parcours en largeur**, on reprend toujours le poste en attente **le plus ancien**, celui qui a été écrit le premier sur la liste d'attente. On visite d'abord les postes reliés au départ, puis les postes reliés à ceux-là, et ainsi de suite.
+
+Le parcours avance comme une onde autour d'un caillou jeté dans l'eau.
+
+Ici, la **distance** n'est pas une longueur en mètres, comme la distance entre deux points d'un repère : c'est le plus petit **nombre d'allées** à suivre pour aller du départ à un poste.
+
+Sur l'atelier, A et B sont reliés directement à M : distance 1. C et D demandent 2 allées, E en demande 3 et K en demande 4, par M → A → C → E → K.
+
+Le parcours en largeur rencontre les postes dans cet ordre : d'abord la distance 0 (M), puis 1 (A, B), puis 2 (C, D), puis 3 (E), puis 4 (K).
+:::
+
+::: niveau Première
+Dans le **parcours en largeur**, on supprime toujours le **premier** élément de la liste d'attente, le sommet en attente le plus ancien. On visite d'abord les voisins du départ, puis les voisins de ces voisins, et ainsi de suite.
+
+Le parcours avance comme une onde autour d'un caillou jeté dans l'eau. La **distance** d'un sommet au départ n'est pas une longueur en mètres : c'est le plus petit nombre de liaisons à suivre pour l'atteindre. Quand on découvre un sommet $v$ depuis un sommet $u$, on note $d(v) = d(u) + 1$. Sur l'atelier, on obtient $d(M) = 0$, $d(A) = d(B) = 1$, $d(C) = d(D) = 2$, $d(E) = 3$ et $d(K) = 4$.
+
+Le parcours en largeur rencontre les sommets par distance croissante : la liste des distances dans l'ordre de visite, `[0, 1, 1, 2, 2, 3, 4]`, ne diminue jamais.
+:::
+
+::: niveau Terminale
 Dans le **parcours en largeur**, on reprend toujours le sommet en attente **le plus ancien**. On visite d'abord les voisins du départ, puis les voisins de ces voisins, et ainsi de suite.
 
 Le parcours avance comme une onde autour d'un caillou jeté dans l'eau. La **distance** d'un sommet au départ est le plus petit nombre de liaisons à suivre pour l'atteindre. Le parcours en largeur rencontre les sommets par distance croissante.
+:::
 
 ::: facile
 Dans le **parcours en largeur**, on visite d'abord les voisins proches.
@@ -57,9 +121,40 @@ Ce parcours donne la **distance** de chaque sommet au départ.
 
 ## En profondeur : jusqu'au bout
 
+<!-- zone-niveau jusqu-au-bout : Seconde → Terminale -->
+::: niveau Seconde
+Dans le **parcours en profondeur**, on reprend toujours le poste en attente **le plus récent**, le dernier écrit sur la liste d'attente. On s'enfonce le long d'un chemin aussi loin que possible. Bloqué, on revient au dernier carrefour qui offre une route nouvelle.
+
+C'est la méthode de celui qui sort d'un labyrinthe en suivant un mur.
+
+Depuis M, on va toujours vers le premier poste relié pas encore visité, dans l'ordre alphabétique, et on revient en arrière quand on est bloqué : on visite M, A, C, B, D, E, K.
+
+Pour obtenir cet ordre avec la liste d'attente, on ne coche un poste qu'au moment où on le reprend, et on écrit les postes reliés à lui du dernier au premier dans l'ordre alphabétique ; un poste déjà coché qu'on reprend est simplement effacé.
+
+Ce parcours ne donne pas les distances : B, relié directement à M, n'est visité qu'en 4e position.
+
+En revanche, il repère les **boucles fermées** du réseau, qu'on appellera des **cycles** en Terminale. Arrivé en B, on trouve l'allée B–M qui ramène à M, déjà coché, alors qu'on venait de C : les allées M–A, A–C, C–B et B–M forment un tour qui revient à son point de départ.
+:::
+
+::: niveau Première
+Dans le **parcours en profondeur**, on supprime toujours le **dernier** élément de la liste d'attente, le sommet en attente le plus récent. On s'enfonce le long d'un chemin aussi loin que possible. Bloqué, on revient au dernier carrefour qui offre une route nouvelle.
+
+C'est la méthode de celui qui sort d'un labyrinthe en suivant un mur.
+
+Depuis M, on va toujours vers le premier voisin pas encore visité, dans l'ordre alphabétique, et on revient en arrière quand on est bloqué : l'ordre de visite est M, A, C, B, D, E, K (c'est l'exercice 1).
+
+Pour retrouver cet ordre avec la liste, on ne marque un sommet vu qu'au moment où on le supprime, et on ajoute ses voisins dans l'ordre alphabétique inverse ; un sommet déjà vu qu'on supprime est ignoré.
+
+Ce parcours ne donne pas les distances : B est visité en 4e position alors que $d(B) = 1$.
+
+Il repère bien les **cycles**, c'est-à-dire les chemins fermés qui reviennent à leur départ sans repasser par la même liaison (notion étudiée en Terminale, en NSI). En B, venu de C, la liaison B–M ramène vers M, déjà vu : elle ferme le cycle M, A, C, B.
+:::
+
+::: niveau Terminale
 Dans le **parcours en profondeur**, on reprend toujours le sommet en attente **le plus récent**. On s'enfonce le long d'un chemin aussi loin que possible. Bloqué, on revient au dernier carrefour qui offre une route nouvelle.
 
 C'est la méthode de celui qui sort d'un labyrinthe en suivant un mur. Elle ne donne pas les distances, mais elle repère bien les **cycles** : une liaison qui ramène vers un sommet déjà vu ferme une boucle.
+:::
 
 ![1. En largeur depuis M : M à distance 0, A et B à 1, C et D à 2, E à 3, K à 4, explorés couche par couche. 2. En profondeur depuis M : ordre de visite M, A, C, B, D, E, K, on va au bout d'un chemin avant de revenir en arrière](img/par-idee.svg)
 
@@ -78,10 +173,39 @@ Ce parcours trouve les **cycles**.
 
 ## La file et la pile
 
-Les sommets en attente sont rangés dans une structure de l'[algorithmique du fil 5](../fil-5-algorithmique/algorithmique-boucles.md) :
+<!-- zone-niveau file-pile : Seconde → Terminale -->
+::: niveau Seconde
+Les postes en attente sont écrits les uns après les autres, comme dans l'[algorithmique du fil 5](../fil-5-algorithmique/algorithmique-boucles.md). Il y a deux façons de les reprendre :
+
+- **File.** On écrit les nouveaux à la fin et on reprend celui du début, comme à un guichet : le premier arrivé est le premier servi. Si B, C, D attendent dans cet ordre, B sort le premier.
+- **Pile.** On pose les nouveaux sur le dessus et on reprend celui du dessus, comme une pile d'assiettes : le dernier arrivé est le premier servi. Si B, E, K ont été posés dans cet ordre, K sort le premier.
+
+Les mots « file » et « pile » sont ceux du programme de NSI de Terminale.
+:::
+
+::: niveau Première
+Les sommets en attente sont rangés dans une liste Python, comme dans l'[algorithmique du fil 5](../fil-5-algorithmique/algorithmique-boucles.md). On ajoute toujours à la fin, avec `attente.append(v)`, et la seule différence est l'élément qu'on supprime :
+
+- **File.** On supprime le premier élément, avec `attente.pop(0)`, comme à un guichet : le premier arrivé est le premier servi. Avec `attente = ["B", "C", "D"]`, c'est B qui sort.
+- **Pile.** On supprime le dernier élément, avec `attente.pop()`, comme une pile d'assiettes : le dernier arrivé est le premier servi. Avec `attente = ["B", "E", "K"]`, c'est K qui sort.
+
+Les mots « file » et « pile » désignent des structures de données du programme de NSI de Terminale.
+:::
+
+::: niveau Terminale
+Les sommets en attente sont rangés dans une **file** ou une **pile**, deux structures de données linéaires du programme de NSI de Terminale (partie « Structures de données ») :
 
 - **File.** On ajoute à la fin et on retire au début, comme à un guichet : le premier arrivé est le premier servi.
 - **Pile.** On ajoute et on retire au sommet, comme une pile d'assiettes : le dernier arrivé est le premier servi.
+
+Le fil 5 n'étudie ni file ni pile : il apporte la boucle `while` de l'[algorithmique du fil 5](../fil-5-algorithmique/algorithmique-boucles.md), qui répète la règle « Boucle » tant que la file ou la pile n'est pas vide.
+
+Attention à l'ordre de visite donné par la pile :
+
+- **Avec les trois règles du début.** On marque un sommet vu dès qu'on l'empile, et on empile les voisins dans l'ordre alphabétique. La pile visite alors l'atelier dans l'ordre M, B, D, E, K, C, A : c'est bien un parcours en profondeur.
+- **Ordre du schéma.** L'ordre M, A, C, B, D, E, K du schéma et de l'exercice 1 est celui de la version récursive, qui s'enfonce toujours dans le premier voisin jamais vu.
+- **Pour le retrouver avec une pile.** On ne marque un sommet vu qu'au moment où on le retire, on empile ses voisins dans l'ordre alphabétique inverse, et on ignore un sommet déjà vu qu'on retire.
+:::
 
 ![1. Une file : on ajoute à la fin et on retire au début, le premier arrivé est le premier servi (parcours en largeur). 2. Une pile : on ajoute et on retire au sommet, le dernier arrivé est le premier servi (parcours en profondeur)](img/par-file-pile.svg)
 
@@ -195,7 +319,7 @@ $$N_{\text{vus}} = n$$
 ```mermaid
 flowchart TB
     C["Chaînes, connexité<br/>(Tle)"] --> P["Parcours en largeur<br/>et en profondeur (Tle)"]
-    B["Fil 5 : boucles,<br/>listes (2nde)"] --> P
+    B["Fil 5 : boucles (2nde),<br/>listes (1re)"] --> P
     P --> D["Dijkstra : poids<br/>sur les liaisons (Tle)"]
     P --> R["Centralités,<br/>PageRank (Tle)"]
 ```
@@ -450,7 +574,7 @@ Le chariot part de la case S, en bas à gauche, et doit livrer la case T, en hau
 
 **Solution**
 
-1. Chaque case libre est un sommet, chaque passage entre deux cases voisines une liaison. Le parcours en largeur depuis S écrit la distance de chaque case. Il trouve 14 déplacements jusqu'à T, soit 28 m. À vol d'oiseau, en ligne et en colonne, il en faudrait 8 : les machines imposent un détour de 6 déplacements.
+1. Chaque case libre est un sommet, chaque passage entre deux cases voisines une liaison. Le parcours en largeur depuis S écrit la distance de chaque case. Il trouve 14 déplacements jusqu'à T, soit 28 m. Sans obstacle, en ligne et en colonne, il en faudrait 8 : les machines imposent un détour de 6 déplacements.
 
 2. Avec la palette, la colonne 3 est entièrement bouchée. Le parcours depuis S ne voit que les 8 cases des colonnes 1 et 2 : T n'est jamais atteinte. Le chariot doit signaler qu'aucun trajet n'existe, au lieu de chercher sans fin.
 

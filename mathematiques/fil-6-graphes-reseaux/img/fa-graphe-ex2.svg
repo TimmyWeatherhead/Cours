@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 2 : coût horaire de l'attente, 25 € par pièce en file et par heure, selon la cadence d'arrivée ; sans formation (10 pièces par heure) 80 € à 8 par heure et 451 € à 9,5 ; avec formation (12 par heure) 33 € à 8 et 75 € à 9,5</title>
+<title id="t">Exercice 2 : coût horaire de l'attente, 25 € par pièce en file et par heure, selon la cadence d'arrivée ; sans formation (10 pièces par heure) 80 € à 8 par heure et ≈ 451 € à 9,5 ; avec formation (12 par heure) ≈ 33 € à 8 et ≈ 75 € à 9,5</title>
 <rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 2 : ce que coûte l'attente, avec ou sans formation</text>
@@ -40,17 +40,17 @@
 <circle cx="370.0" cy="313.6" r="6" fill="#dc2626"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="309.6" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">80 €</text>
 <circle cx="510.0" cy="98.3" r="6" fill="#dc2626"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="94.3" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">451 €</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="94.3" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">≈ 451 €</text>
 <circle cx="370.0" cy="340.7" r="6" fill="#059669"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="356.7" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">33 €</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="356.7" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">≈ 33 €</text>
 <circle cx="510.0" cy="316.4" r="6" fill="#059669"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="332.4" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">75 €</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="332.4" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">≈ 75 €</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="481.3" y="168.6" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">sans formation (μ = 10)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="201.8" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">avec (μ = 12)</text>
 <rect x="690" y="100" width="210" height="220" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="132" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">coût = 25 € × Lq</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="172" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">à 8 / h :</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="196" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">80 − 33 = 47 € / h</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="196" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">80 − ≈ 33 ≈ 47 € / h</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="236" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">à 9,5 / h :</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="260" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">451 − 75 = 376 € / h</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="260" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">≈ 451 − ≈ 75 ≈ 376 € / h</text>
 </svg>

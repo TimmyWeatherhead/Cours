@@ -10,7 +10,7 @@ resume: Quand certaines tâches doivent finir avant que d'autres commencent, le 
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md) · [chaînes et cycles](graphes-chaines-cycles-euler.md) · **Sert à** : [arbres couvrants, coloration, affectation](graphes-applications-industrielles.md), [cycle en cascade et chemin critique](../../management-de-projet/fil-1-predictif/waterfall-chemin-critique.md) (management de projet), planification d'atelier
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · 2e et 3e années au BO spécial n° 4 du 26 mai 2022 ; ressource R2.09 « Organisation et pilotage industriel » (planification, ordonnancement, diagramme de Gantt) ; repère : fiche F233 « Conduite et gestion de projet » du PPN du DUT GMP (2010)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · 2e année ; ressources R3.08 et R4.07 « Organisation et pilotage industriel » (semestres 3 et 4), à la suite de R2.09 (semestre 2) ; situation professionnelle « gérer une ligne de production (planification et ordonnancement) » ; repère : fiche F233 « Conduite et gestion de projet » du PPN du DUT GMP (2010)
 
 # Ce que la notion représente
 
@@ -18,9 +18,28 @@ resume: Quand certaines tâches doivent finir avant que d'autres commencent, le 
 
 Pour livrer un réducteur, il faut usiner le carter, le traiter thermiquement, usiner l'arbre, recevoir les roulements, assembler, puis faire les essais.
 
+<!-- zone-niveau fleches-ordre : Terminale → BAC+2 -->
+::: niveau Terminale
+On ne peut pas assembler avant d'avoir le carter traité, ni traiter le carter avant de l'avoir usiné. Ces contraintes « finir avant de commencer » vont **dans un seul sens** : on les dessine par des flèches.
+
+- **En maths expertes.** Un graphe est formé de sommets reliés par des arêtes, qui n'ont pas de sens. Des flèches n'y apparaissent que pour les chaînes de Markov, où la flèche d'un état vers un autre porte une probabilité.
+- **Ici.** Chaque sommet est une tâche avec sa durée : la case B porte 6 jours, la case D porte 2 jours. La flèche de B vers D se lit « B doit être finie pour que D commence » ; une flèche de D vers B dirait le contraire, et serait fausse.
+- **Le mot juste.** En NSI de Terminale, un graphe dont les liaisons ont un sens s'appelle un **graphe orienté**, et ses flèches des **arcs** : c'est le vocabulaire de ce cours, repris en BUT.
+:::
+
+::: niveau BAC+1
+On ne peut pas assembler avant d'avoir le carter traité, ni traiter le carter avant de l'avoir usiné. Ces contraintes « finir avant de commencer » ont un **sens** : on les dessine par des flèches.
+
+On modélise le projet par un **graphe orienté** : les sommets sont les tâches, et chaque liaison orientée, appelée **arc**, va d'une tâche vers une tâche qui doit attendre sa fin.
+
+L'arc B → D, de l'usinage du carter (6 jours) vers le traitement thermique (2 jours), traduit une **contrainte d'antériorité** : D ne commence qu'une fois B finie. La liste de ces contraintes est le tableau des antériorités du projet : D après B ; E après A, C et D ; F après E.
+:::
+
+::: niveau BAC+2
 On ne peut pas assembler avant d'avoir le carter traité, ni traiter le carter avant de l'avoir usiné. Ces contraintes « finir avant de commencer » ont un **sens** : on les dessine par des flèches.
 
 Un graphe dont les arêtes ont un sens s'appelle un **graphe orienté** ; ses arêtes s'appellent des **arcs**. Ici, chaque case est une tâche avec sa durée, et chaque arc dit « la tâche de départ doit être finie pour que celle d'arrivée commence ».
+:::
 
 ![Réseau des tâches du réducteur : A réception 1 j, B usinage carter 6 j, C usinage arbre 4 j partent du début ; D traitement 2 j après B ; E assemblage 3 j après A, C et D ; F essais 1 j après E ; puis la fin](img/pert-reseau.svg)
 
@@ -35,11 +54,30 @@ On obtient un **réseau** de tâches.
 
 ## Ce que le réseau calcule
 
+<!-- zone-niveau trois-questions : Terminale → BAC+2 -->
+::: niveau Terminale
+Le réseau répond à trois questions, avec seulement des additions et des comparaisons :
+
+- **Quand le projet peut-il finir au plus tôt ?** L'assemblage E attend trois tâches : A finit au jour 1, C au jour 4 et D au jour 6 + 2 = 8. E ne commence qu'au jour 8, le plus grand des trois nombres, et le projet finit au jour 8 + 3 + 1 = 12.
+- **Quelle tâche peut prendre du retard ?** C finit au jour 4 alors que E n'en a besoin qu'au jour 8 : elle a 8 − 4 = 4 jours de **jeu**. Ce jeu s'appelle une **marge** ; ce mot de la planification n'est pas au programme de Terminale, on le retrouve en BUT GMP.
+- **Où faut-il surveiller ?** B, D, E et F n'ont aucun jeu : elles s'enchaînent sans pause du jour 0 au jour 12. Cette suite s'appelle le **chemin critique** (encore un mot de la planification, absent du programme de Terminale) : un jour de retard sur l'une d'elles retarde d'un jour la livraison.
+:::
+
+::: niveau BAC+1
+Le réseau répond à trois questions :
+
+- **Date au plus tôt.** Une tâche commence quand toutes celles qui la précèdent sont finies : E attend A (fin au jour 1), C (fin au jour 4) et D (fin au jour 8), elle débute donc au jour 8. En propageant ces dates de gauche à droite, on obtient la durée minimale du projet, 12 jours.
+- **Marge.** Une tâche qui finit avant que la suite en ait besoin dispose d'une **marge** : C finit au jour 4 et E ne commence qu'au jour 8, d'où 4 jours de marge ; A en a 8 − 1 = 7.
+- **Chemin critique.** Les tâches sans marge, B, D, E et F, forment un chemin du début à la fin : le **chemin critique**. Tout retard sur l'une d'elles retarde la livraison.
+:::
+
+::: niveau BAC+2
 Le réseau répond à trois questions :
 
 - **Quand le projet peut-il finir au plus tôt ?** L'assemblage E attend trois tâches ; il ne commence qu'à la fin de la plus tardive. En propageant ces attentes de gauche à droite, on obtient la date de fin.
 - **Quelle tâche peut prendre du retard ?** Certaines tâches finissent bien avant que la suite en ait besoin : elles ont du **jeu**, une **marge**.
 - **Où faut-il surveiller ?** Les tâches sans marge forment une chaîne du début à la fin : le **chemin critique**. Le moindre retard sur une de ces tâches retarde la livraison.
+:::
 
 ```mermaid
 flowchart TB
@@ -60,9 +98,31 @@ Un retard sur ce chemin retarde tout le projet.
 
 ## Le chemin le plus long
 
+<!-- zone-niveau chemin-le-plus-long : Terminale → BAC+2 -->
+::: niveau Terminale
+Le cours du fil sur l'algorithme de [Dijkstra](graphes-pondere-dijkstra.md) cherchait le chemin **le plus court** ; cet algorithme n'est pas au programme de Terminale. Ici, c'est l'inverse : la date de fin est fixée par la suite de tâches dont la **somme des durées** est la plus grande.
+
+- **Les trois suites.** A → E → F dure 1 + 3 + 1 = 5 jours, C → E → F dure 4 + 3 + 1 = 8 jours et B → D → E → F dure 6 + 2 + 3 + 1 = 12 jours.
+- **Le plus long.** Le projet ne peut pas finir avant 12 jours : le chemin critique est le chemin **le plus long**.
+- **Attention.** En maths expertes, la longueur d'une chaîne est son nombre d'arêtes ; ici, on additionne des durées, pas des flèches.
+- **Sans boucle.** Aucune suite de flèches ne doit revenir à son point de départ : si D attendait E et E attendait D, aucune des deux ne pourrait commencer. Une telle boucle s'appelle un **cycle** en NSI de Terminale.
+:::
+
+::: niveau BAC+1
+L'algorithme de [Dijkstra](graphes-pondere-dijkstra.md) cherche le chemin **le plus court** dans un graphe pondéré. Ici, le poids d'un chemin est la somme des durées de ses tâches, et la date de fin est fixée par le chemin de poids **maximal**.
+
+B → D → E → F dure 6 + 2 + 3 + 1 = 12 jours, contre 8 jours pour C → E → F et 5 jours pour A → E → F.
+
+Ce chemin de durée maximale est le chemin critique. Le problème n'a de sens que si le graphe orienté est **sans circuit** (sans cycle orienté) : une tâche ne peut pas attendre sa propre fin.
+
+On peut alors ranger les tâches dans un ordre compatible avec tous les arcs, par exemple A, B, C, D, E, F, et calculer les dates dans cet ordre.
+:::
+
+::: niveau BAC+2
 Avec Dijkstra, on cherchait le chemin **le plus court**. Ici, la date de fin est fixée par la chaîne de tâches dont la durée totale est **la plus longue** : tant qu'elle n'est pas finie, le projet ne l'est pas.
 
 Le chemin critique est donc le plus long chemin du début à la fin. Pour qu'il ait un sens, le graphe ne doit pas avoir de cycle : une tâche ne peut pas attendre sa propre fin.
+:::
 
 ::: facile
 Le projet finit avec la chaîne de tâches la plus longue.
@@ -180,23 +240,27 @@ Quand peut-on livrer, et quelles tâches surveiller ?
 
 **Étape 1, les dates au plus tôt.** A, B et C n'ont pas de prédécesseur : elles commencent à 0. Puis, dans l'ordre des flèches :
 
-$$t_{\text{tôt}}(D) = 0 + 6 = 6$$
+$$t_{\text{tôt}}(D) = t_{\text{tôt}}(B) + d(B) = 0 + 6 = 6$$
 
-$$t_{\text{tôt}}(E) = \max(0 + 1 \,;\, 0 + 4 \,;\, 6 + 2) = 8$$
+$$t_{\text{tôt}}(E) = \max\big(t_{\text{tôt}}(A) + d(A) \,;\, t_{\text{tôt}}(C) + d(C) \,;\, t_{\text{tôt}}(D) + d(D)\big) = \max(0 + 1 \,;\, 0 + 4 \,;\, 6 + 2) = 8$$
 
-$$t_{\text{tôt}}(F) = 8 + 3 = 11$$
+$$t_{\text{tôt}}(F) = t_{\text{tôt}}(E) + d(E) = 8 + 3 = 11$$
 
 Le projet finit au plus tôt à :
 
-$$11 + 1 = 12 \text{ jours}$$
+$$t_{\text{tôt}}(F) + d(F) = 11 + 1 = 12 \text{ jours}$$
 
 **Étape 2, les dates au plus tard.** On recule depuis 12. F n'a pas de suivante : $t_{\text{tard}}(F) = 12 - 1 = 11$. Puis :
 
-$$t_{\text{tard}}(E) = 11 - 3 = 8$$
+$$t_{\text{tard}}(E) = t_{\text{tard}}(F) - d(E) = 11 - 3 = 8$$
 
-$$t_{\text{tard}}(D) = 8 - 2 = 6 \qquad t_{\text{tard}}(C) = 8 - 4 = 4 \qquad t_{\text{tard}}(A) = 8 - 1 = 7$$
+$$t_{\text{tard}}(D) = t_{\text{tard}}(E) - d(D) = 8 - 2 = 6$$
 
-$$t_{\text{tard}}(B) = 6 - 6 = 0$$
+$$t_{\text{tard}}(C) = t_{\text{tard}}(E) - d(C) = 8 - 4 = 4$$
+
+$$t_{\text{tard}}(A) = t_{\text{tard}}(E) - d(A) = 8 - 1 = 7$$
+
+$$t_{\text{tard}}(B) = t_{\text{tard}}(D) - d(B) = 6 - 6 = 0$$
 
 **Étape 3, les marges.** On soustrait les deux dates de chaque tâche :
 
@@ -253,7 +317,7 @@ Deux tâches arrivent à l'assemblage : M dure 10 jours et commence au jour 0 ; 
 
 2. M fixe la date : elle est critique. N pourrait finir au jour 10 au lieu de 9 sans rien changer : sa marge est de 1 jour.
 
-   $$m(N) = (10 - 3) - 6 = 1$$
+   $$m(N) = \big(t_{\text{tôt}}(\text{assemblage}) - d(N)\big) - t_{\text{tôt}}(N) = (10 - 3) - 6 = 1$$
 
 ::: demonstration
 
@@ -337,9 +401,9 @@ On ajoute les durées de E et de F :
 
 $$8 + 3 + 1 = 12$$
 
-Le retard de C consomme une partie de sa marge :
+Le retard de C, de $7 - 4 = 3$ jours, consomme une partie de sa marge $m(C) = 4$ :
 
-$$4 - (7 - 4) = 1$$
+$$m'(C) = m(C) - (7 - 4) = 4 - 3 = 1$$
 
 **Conclusion.** Un jour de retard sur B, critique, retarde la livraison à 13 jours ; trois jours de retard sur C sont absorbés et la livraison reste à 12 jours.
 
@@ -393,7 +457,7 @@ Le client veut son réducteur en 10 jours. Le bureau des méthodes peut sous-tra
 
 3. Un second jour sur B (800 €) donne B + D = 5 jours et une fin à 9 jours, pour 2 000 € au total. C dure 4 jours : sa marge n'est plus que de 1 jour.
 
-   Gagner un jour de plus demanderait aussi d'accélérer C : le chemin critique se déplace quand on le comprime, et chaque jour gagné coûte de plus en plus cher.
+   Gagner un jour de plus (8 jours) demanderait de raccourcir encore la branche du carter, ce que les deux options ne permettent plus : C deviendrait alors critique, à égalité avec le carter, et descendre plus bas demanderait d'accélérer aussi C. Le chemin critique se déplace quand on le comprime, et chaque jour gagné coûte de plus en plus cher.
 
 ::: demonstration
 
@@ -403,7 +467,9 @@ Le client veut son réducteur en 10 jours. Le bureau des méthodes peut sous-tra
 
 La durée du projet est celle de la plus longue branche avant E, plus E et F :
 
-$$T = \max(A \,;\, C \,;\, B + D) + E + F$$
+$$T = \max\big(d(A) \,;\, d(C) \,;\, d(B) + d(D)\big) + d(E) + d(F)$$
+
+Pour gagner 2 jours, il faut que $d(B) + d(D)$ passe de 8 à 6 jours, puisque A (1 jour) et C (4 jours) restent en dessous. D ne peut gagner qu'un jour : il n'y a que deux plans, D et un jour sur B, ou deux jours sur B.
 
 Avec D réduit à 1 jour et B réduit à 5 jours :
 
@@ -413,7 +479,15 @@ Le coût de ce plan est :
 
 $$400 + 800 = 1\,200 \text{ €}$$
 
-Avec B réduit à 4 jours, le maximum vaut toujours la branche du carter :
+Avec B réduit à 4 jours et D gardé à 2 jours, on obtient aussi 10 jours :
+
+$$T = \max(1 \,;\, 4 \,;\, 4 + 2) + 3 + 1 = 10$$
+
+mais pour un coût plus élevé :
+
+$$2 \times 800 = 1\,600 \text{ €} > 1\,200 \text{ €}$$
+
+Pour 9 jours, il faut $d(B) + d(D) = 5$ : seul le plan qui pousse les deux options au maximum y arrive. Avec B réduit à 4 jours et D à 1 jour, le maximum vaut toujours la branche du carter :
 
 $$T = \max(1 \,;\, 4 \,;\, 4 + 1) + 3 + 1 = 9$$
 
@@ -423,7 +497,7 @@ $$400 + 2 \times 800 = 2\,000 \text{ €}$$
 
 La marge de C devient l'écart entre les deux branches :
 
-$$(4 + 1) - 4 = 1$$
+$$m(C) = \big(d(B) + d(D)\big) - d(C) = (4 + 1) - 4 = 1$$
 
 **Conclusion.** Le plan le moins cher pour 10 jours coûte 1 200 € (D puis un jour sur B) ; 9 jours coûtent 2 000 €, et C n'a plus qu'1 jour de marge.
 
