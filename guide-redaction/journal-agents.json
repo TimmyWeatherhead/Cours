@@ -12168,6 +12168,197 @@
         "findings": "Seule la ligne « Programme officiel » a changé (filières prépa et licence ajoutées) ; texte, calculs, code et dessins inchangés, relus.",
         "fingerprint": "d7fffb037e00",
         "invariants": "628094729ee8"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 4 zones Première → BAC+1 dans « Ce que la notion représente » (matrice-lineaire, systeme-envers, determinant-retour, directions-propres) ; variante BAC+1 = texte d'origine. Programmes en vigueur : déterminant de deux vecteurs et colinéarité (Seconde), matrices, produit, inverse, puissances, AX = B (Terminale maths expertes) ; application linéaire, déterminant général, vecteurs et valeurs propres annoncés après le bac. Valeurs reprises de la matrice A = (2 1 ; 1 2) du cours, vérifiées en Python : A e1 = (2 ; 1), A e2 = (1 ; 2), A(1 ; 1) = (3 ; 3), A(1 ; -1) = (1 ; -1), det A = 3, solution de AX = (3 ; 3) : (1 ; 1) ; exemple aplati (1 ; 2), (2 ; 4), déterminant 0. Paragraphes de 60 mots maximum, ligne vide avant ::: après 10959. Reste du cours inchangé.",
+        "fingerprint": "864fa1d3ac09",
+        "invariants": "4d73da723149"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1, sources officielles : ligne Programme officiel confrontée au registre (but-gmp-2022, dut-gmp-2010 en repère, cpge-1re-annee-2021, licence RNCP40113 : tous présents et applicables) ; titres de chapitres MPSI/MP2I relus dans l'annexe 1 du BO spécial n° 1 du 11 février 2021 : conformes. Zones de niveau matrice-lineaire, systeme-envers, determinant-retour, directions-propres : variantes Première (déterminant et colinéarité vus en seconde : conforme à l'annexe seconde 2026 ; matrices en maths expertes de terminale : conforme), Terminale (produit, inverse, puissances, AX = B en maths expertes 2019 : conforme à l'annexe ; déterminant général, application linéaire, vecteurs et valeurs propres annoncés après le bac : conforme), BAC+1 : rien de faux, aucune modification du cours. Sommaire du BO n° 14 du 2 avril 2026 relu : pas de nouveau programme de maths expertes. Registre : notes ajoutées à terminale-expertes-2019 et cpge-1re-annee-2021. Aucune instruction suspecte rencontrée.",
+        "fingerprint": "864fa1d3ac09",
+        "invariants": "4d73da723149"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 exécution : les 3 blocs python run (inverse 2x2, A^5, contraintes principales) passent tools/check_python.py (isolé, deux exécutions, aucun avertissement) et tournent sans erreur ; modules permis (math). Aucun bloc dans les 4 nouvelles zones niveau. Rien à corriger.",
+        "fingerprint": "bc99952658df",
+        "invariants": "7903ea5d3447"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 concordance : det = 1, (x ; y) = (3 ; 1), A^5 = (122 121 ; 121 122), sigma1 = 90 MPa, sigma2 = -10 MPa, theta = 18,4° conformes au texte et aux démonstrations. Corrigé : coefficient de sécurité affiché 1.33 alors que le texte dit environ 1,3 -> arrondi à une décimale. Variantes des zones niveau recalculées à la main : A(1;0) = (2;1), A(0;1) = (1;2), A(1;1) = (3;3), A(1;-1) = (1;-1), (2;0) -> (4;2), det A = 3, solution de AX = (3;3) : (1;1), det((1;2),(2;4)) = 0, det((1;0),(2;1)) = 1, D = diag(3;1) : tout est juste.",
+        "fingerprint": "bc99952658df",
+        "invariants": "7903ea5d3447"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 lecture du code : pas de numpy, pas de boucle infinie (range(4)), division par det non nul (det = 1), racine d'un nombre positif ; noms courts (A, b, sx, t) conformes aux notations du texte, aucun changement nécessaire hors arrondi déjà corrigé.",
+        "fingerprint": "bc99952658df",
+        "invariants": "7903ea5d3447"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1 calcul littéral : 4 zones niveau (matrice-lineaire, systeme-envers, determinant-retour, directions-propres) relues en Première/Terminale/BAC+1 ; images (2;0)->(4;2), (1;-1)->(1;-1), (1;1)->(3;3), det 3, det 0 (x+2y, 2x+4y), det((1;0),(2;1)) = 1 recalculés ; exemple plaque (det 5, 288/324/288 N, droites 540-180x et -180+360x), ex. 1 (3;1), ex. 2 A^5 = (122 121;121 122), ex. 3 (90, -10, 18,4°, 36,9°, ≈ 1,3, ≈ 11 %) recalculés en Python : justes. Correction : zone systeme-envers Terminale, la vérification « 2×1+1×1 = 3 pour les deux lignes » remplacée par les deux lignes réelles (2×1+1×1 = 3 et 1×1+2×1 = 3).",
+        "fingerprint": "d6c8b40e3c69",
+        "invariants": "d2ab4020b2cc"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2 démonstrations : démonstrations des ex. 1 à 3 (démonstration directe nommée, hypothèse det ≠ 0, étapes justifiées, conclusion qui répond) conformes ; niveaux des zones vérifiés contre les programmes en vigueur : déterminant de deux vecteurs en Seconde 2026 (BO n° 14 du 2 avril 2026), matrices et inverse en maths expertes (Terminale 2019), mots linéaire, déterminant général, vecteur/valeur propre renvoyés après le bac : conforme. Rien à corriger.",
+        "fingerprint": "d6c8b40e3c69",
+        "invariants": "d2ab4020b2cc"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3 contre-calcul : plaque par numpy.linalg.solve et par la droite y = 1 (bornes x = 0,5 milieu de AC et x = 3 sommet B) ; A^5 par quatre produits successifs ; valeurs propres de σ par trace 80 et déterminant -900, et par cercle de Mohr (centre 40, rayon 50) ; tan 2θ = 0,75 cohérent avec tan θ = 1/3 ; valeurs arrondies précédées de ≈ ou « environ ». Rien de plus à corriger.",
+        "fingerprint": "d6c8b40e3c69",
+        "invariants": "d2ab4020b2cc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Repasse 1, exécution : les 3 blocs python run (exercices 1, 2, 3) relancés isolés avec check_python.py et python -I -W error, sans erreur ni avertissement, sortie stable. Aucune correction.",
+        "fingerprint": "d6c8b40e3c69",
+        "invariants": "d2ab4020b2cc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Repasse 2, concordance : det = 1, x = 3, y = 1 ; A^5 = [[122, 121], [121, 122]] ; sigma1 = 90 MPa, sigma2 = -10 MPa, theta = 18,4°, sécurité 1,3 : identiques au texte, aux démonstrations et aux graphes. Phrase corrigée de la variante Terminale (systeme-envers) vérifiée : 2x1+1x1 = 3 et 1x1+2x1 = 3, juste. Aucune correction.",
+        "fingerprint": "d6c8b40e3c69",
+        "invariants": "d2ab4020b2cc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Repasse 3, lecture du code : pas de numpy, pas de division par zéro (det = 1 non nul), pas de racine de négatif, boucles bornées ; code inchangé depuis la passe précédente. Aucune correction.",
+        "fingerprint": "d6c8b40e3c69",
+        "invariants": "d2ab4020b2cc"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1 (lecture par image, 7 dessins) : algebre-lineaire-formules.svg relu par rapport aux 4 zones niveau (matrice-lineaire, systeme-envers, determinant-retour, directions-propres) : A=(2 1 ; 1 2), images (2;1) et (1;2), det 3, (1;1)->(3;3), (1;-1) inchangé, e1 tourne, valeurs exactes, conforme, rien à changer. graphe-ex2 : ellipse (demi-axes 3 et 1), (1;0)->(2;1), A^5 x243 justes. Corrigé : valeurs arrondies sans ≈ dans les dessins, contraintes.svg « tourné d'environ 18,4° » (et titre SVG), graphe-ex3.svg « 2θ ≈ 36,9° ». Texte du cours non modifié.",
+        "fingerprint": "d6c8b40e3c69",
+        "invariants": "d2ab4020b2cc",
+        "drawings": "d68f462015ce"
+      },
+      {
+        "agent": "prof",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Relecture ciblée : variante Terminale systeme-envers (X=(1;1), vérification des deux lignes 2+1=3 et 1+2=3 juste) ; coefficient de sécurité 120/90≈1,33 affiché 1,3 (Python .1f cohérent avec le texte) ; « environ »/« ≈ » devant 18,4° et 36,9° (arctan(1/3)=18,43°, arctan(0,75)=36,87°) cohérents lignes 439, 461, 493, 525, 537, 544 ; écart 10/90≈11 % juste. Aucune correction nécessaire.",
+        "fingerprint": "9307e2367d00",
+        "invariants": "701f8ee83c7d"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe de contrôle après corrections de calcul (variante Terminale, arrondi Python, environ devant 18,4° et 36,9°) : citations officielles inchangées (PPN BUT GMP BO spécial n° 4 du 26/05/2022, CPGE BO spécial n° 1 du 11/02/2021, RNCP40113), conformes au registre ; aucune modification.",
+        "fingerprint": "9307e2367d00",
+        "invariants": "701f8ee83c7d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 exécution : 3 blocs python run inchangés depuis passes 17-19, check_format (check_python) sans erreur python, exécution déterministe ; rien à corriger.",
+        "fingerprint": "9307e2367d00",
+        "invariants": "701f8ee83c7d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 concordance : seuls « environ / ≈ » ajoutés devant 18,4° et 36,9° ; sortie θ = 18.4°, σ1 = 90 MPa, σ2 = -10 MPa, sécurité 1.3 concordent avec texte, démonstration et dessins (2θ ≈ 36,9°) ; rien à corriger.",
+        "fingerprint": "9307e2367d00",
+        "invariants": "701f8ee83c7d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 22,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 lecture du code : code inchangé, pas de numpy, pas de division par zéro (det = 1, s1 = 90), pas de boucle infinie ; rien à corriger.",
+        "fingerprint": "9307e2367d00",
+        "invariants": "701f8ee83c7d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 17, calcul littéral : relu les ajouts « environ / ≈ » devant 18,4° et 36,9° (légendes des dessins, étape 2, conclusion, cercle de Mohr) ; theta = arctan(1/3) = 18,43° et 2theta = arctan(0,75) = 36,87° recalculés en Python, arrondis au dixième justes ; aucune correction.",
+        "fingerprint": "9307e2367d00",
+        "invariants": "701f8ee83c7d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 18, démonstrations : le symbole ≈ marque bien des valeurs approchées, l'égalité exacte reste tan(2theta) = 3/4 et theta = arctan(1/3) ; raisonnement et conclusion inchangés ; aucune correction.",
+        "fingerprint": "9307e2367d00",
+        "invariants": "701f8ee83c7d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 19, contre-calcul : 36,87°/2 = 18,43°, ce qui confirme « le double de theta ≈ 18,4° » ; tan(2·18,43°) = 0,75 ; 120/90 ≈ 1,3 ; aucune correction.",
+        "fingerprint": "9307e2367d00",
+        "invariants": "701f8ee83c7d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1 de contrôle : concordance dessins/texte sur 18,4° et 36,9° (alt l.439 et l.537, l.461, 493, 544, contraintes.svg, graphe-ex3.svg) ; valeurs justes (arctan 0,75 = 36,87°, moitié 18,43°). Seule correction : <title> de graphe-ex3.svg « 2θ = 36,9° » remplacé par « 2θ ≈ 36,9° », pour concorder avec le texte. Texte non modifié.",
+        "fingerprint": "9307e2367d00",
+        "invariants": "701f8ee83c7d",
+        "drawings": "9e155cdc98ad"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/changement-de-base-complexes.md": [
