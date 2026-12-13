@@ -35,7 +35,32 @@ Ce cours donne 1 outil pour chaque cas.
 
 ## Par parties : la règle du produit, à l'envers
 
+<!-- zone-niveau par-parties : Première → BAC+1 -->
+::: niveau Première
+On sait dériver un produit : $(u\,v)' = u'\,v + u\,v'$. Prenons $u(t) = t$ et $v(t) = -10\,e^{-t/10}$, donc $u'(t) = 1$ et $v'(t) = e^{-t/10}$. On cherche une fonction $F$ dont la dérivée est $t\,e^{-t/10}$ :
+
+$$F(t) = -10\,t\,e^{-t/10} - 100\,e^{-t/10}$$
+
+$$F'(t) = -10\,e^{-t/10} + t\,e^{-t/10} + 10\,e^{-t/10} = t\,e^{-t/10}$$
+
+La règle du produit, lue **à l'envers**, a donné $F$. En terminale, $F$ s'appelle une **primitive** et cette méthode l'**intégration par parties**.
+:::
+
+::: niveau Terminale
+La règle $(u\,v)' = u'\,v + u\,v'$, intégrée de $a$ à $b$, donne l'**intégration par parties** :
+
+$$\int_a^b u\,v' = \big[u\,v\big]_a^b - \int_a^b u'\,v$$
+
+Pour $t\,e^{-t/10}$, on dérive le facteur qui se **simplifie** et on intègre l'autre :
+
+$$u = t \;\to\; u' = 1 \qquad v' = e^{-t/10} \;\to\; v = -10\,e^{-t/10}$$
+
+L'intégrale qui reste, celle de $-10\,e^{-t/10}$, se calcule avec une primitive usuelle.
+:::
+
+::: niveau BAC+1
 On sait dériver un produit : $(u\,v)' = u'\,v + u\,v'$. En intégrant cette égalité, on obtient une façon d'intégrer un produit $u\,v'$ : on **échange** l'intégrale difficile contre une autre, $\int u'\,v$, qu'on espère plus simple. Le bon choix consiste à dériver le facteur qui se **simplifie** en dérivant ($t$ devient 1) et à intégrer celui qui se laisse intégrer sans grossir ($e^{-t/10}$).
+:::
 
 ::: facile
 On sait dériver un produit de 2 fonctions.
@@ -46,7 +71,30 @@ Cette méthode s'appelle l'**intégration par parties**.
 
 ## Changement de variable : regraduer l'axe
 
+<!-- zone-niveau changement-variable : Première → BAC+1 -->
+::: niveau Première
+Dans $x\,e^{x^2}$, l'exponentielle contient $x^2$. On change de graduation sur l'axe horizontal : on pose $u = x^2$. Les bornes changent aussi :
+
+$$x = 0 \;\to\; u = 0 \qquad x = 2 \;\to\; u = 4$$
+
+L'aire sous la courbe de $x\,e^{x^2}$ entre 0 et 2 est égale à l'aire sous la courbe de la fonction plus simple
+
+$$u \mapsto \frac{1}{2}\,e^u$$
+
+entre 0 et 4 : environ 26,8 (dessin plus bas). La même aire est seulement découpée autrement.
+:::
+
+::: niveau Terminale
+Dans $x\,e^{x^2}$, le facteur $x$ est, à 2 près, la dérivée de $x^2$. Avec la primitive usuelle de $u'\,e^u$ :
+
+$$x\,e^{x^2} = \frac{1}{2} \times 2x\,e^{x^2} \qquad \text{donc} \qquad \int_0^2 x\,e^{x^2}\,\mathrm{d}x = \left[\frac{1}{2}\,e^{x^2}\right]_0^2 = \frac{e^4 - 1}{2}$$
+
+Le **changement de variable** fait la même chose en posant $u = x^2$ : on regradue l'axe, et la borne $x = 2$ devient $u = 4$. L'aire ne change pas.
+:::
+
+::: niveau BAC+1
 Dans $x\,e^{x^2}$, le facteur $x$ est (à 2 près) la dérivée de $x^2$. Si on pose $u = x^2$, l'intégrale devient celle de $\frac{1}{2}e^u$, immédiate. Géométriquement, on **regradue l'axe horizontal** : l'aire ne change pas, seule la façon de la découper change. Les bornes changent avec la graduation.
+:::
 
 ::: facile
 On change de variable : on pose par exemple $u = x^2$.
@@ -57,7 +105,30 @@ Attention : il faut aussi changer les **bornes**.
 
 ## Jusqu'à l'infini : additionner sans fin, et rester fini
 
+<!-- zone-niveau integrale-impropre : Première → BAC+1 -->
+::: niveau Première
+Une aire qui s'étend jusqu'à l'infini peut avoir une valeur **finie**. Sous la courbe de la fonction inverse du carré, de 1 jusqu'à $N$, l'aire vaut (calcul vu en terminale) :
+
+$$t \mapsto \frac{1}{t^2} \qquad \text{aire} = 1 - \frac{1}{N}$$
+
+$$N = 10 \to 0{,}9 \qquad N = 100 \to 0{,}99 \qquad N = 1\,000 \to 0{,}999$$
+
+Comme une suite, ces aires ont pour limite **1**. Sous la courbe de la fonction inverse, pour les mêmes $N$, elles valent environ 2,3 ; 4,6 ; 6,9 et grandissent sans fin.
+:::
+
+::: niveau Terminale
+On intègre de 1 jusqu'à une borne $N$, puis on cherche la limite quand $N \to +\infty$ :
+
+$$\int_1^N \frac{\mathrm{d}t}{t^2} = \left[-\frac{1}{t}\right]_1^N = 1 - \frac{1}{N} \xrightarrow[N \to +\infty]{} 1$$
+
+$$\int_1^N \frac{\mathrm{d}t}{t} = \ln N \xrightarrow[N \to +\infty]{} +\infty$$
+
+Si la limite est finie, l'aire jusqu'à l'infini est finie. Après le bac, on parle d'**intégrale impropre** qui **converge** (ici pour $1/t^2$) ou **diverge** (pour $1/t$).
+:::
+
+::: niveau BAC+1
 Une aire qui s'étend jusqu'à l'infini peut être **finie**, si la courbe redescend vers 0 assez vite. On intègre jusqu'à une borne $N$, puis on regarde si le résultat se stabilise quand $N$ grandit : c'est une **intégrale impropre**. Si elle se stabilise, elle **converge** ; sinon, elle **diverge**.
+:::
 
 ```mermaid
 flowchart TB
@@ -183,16 +254,35 @@ $$P(10) = 4\,000\,e^{-1} \approx 1\,472 \text{ W}$$
 
 $$\int_0^{+\infty} 400\,t\,e^{-t/10}\,\mathrm{d}t = 400 \times 100 = 40\,000 \text{ J}$$
 
-car $t\,e^{-t/10} \to 0$ : les 30 premières secondes en contiennent déjà 80 %.
+car, sur $[0 \,; N]$, la même intégration par parties donne $\int_0^N t\,e^{-t/10}\,\mathrm{d}t = 100 - (10\,N + 100)\,e^{-N/10}$, et $N\,e^{-N/10} \to 0$ (croissances comparées) : la limite vaut 100. Les 30 premières secondes en contiennent déjà environ 80 %.
 
 ```python run
 from math import exp
-P = lambda t: 400 * t * exp(-t / 10)
-n = 30000
-h = 30 / n
-W = h * sum(P((i + 0.5) * h) for i in range(n))
-print(f"énergie sur 30 s (rectangles) : {W:.0f} J")
-print(f"énergie sur 30 s (par parties) : {400 * (100 - 400 * exp(-3)):.0f} J")
+
+POWER_FACTOR = 400  # W/s : P(t) = 400 t e^(-t/10)
+TIME_CONSTANT = 10  # s
+DURATION = 30  # s
+STEP_COUNT = 30_000
+
+
+def power(t):
+    return POWER_FACTOR * t * exp(-t / TIME_CONSTANT)
+
+
+def antiderivative(t):
+    """F(t) = -10 t e^(-t/10) - 100 e^(-t/10), primitive de t e^(-t/10)."""
+    decay = exp(-t / TIME_CONSTANT)
+    return -TIME_CONSTANT * t * decay - TIME_CONSTANT**2 * decay
+
+
+step = DURATION / STEP_COUNT
+energy_rectangles = step * sum(power((i + 0.5) * step) for i in range(STEP_COUNT))
+integral_by_parts = antiderivative(DURATION) - antiderivative(0)
+energy_by_parts = POWER_FACTOR * integral_by_parts
+print(f"F(30) − F(0) = 100 − 400 e^(−3) ≈ {integral_by_parts:.2f}")
+print(f"énergie sur 30 s (rectangles) : {round(energy_rectangles, -1):.0f} J")
+print(f"énergie sur 30 s (par parties) : {round(energy_by_parts, -1):.0f} J ≈ {energy_by_parts / 1000:.0f} kJ")
+print(f"pic de puissance P(10) ≈ {power(TIME_CONSTANT):.0f} W")
 ```
 
 ![1. La puissance P(t) = 400 t e^(−t/10) sur 0 à 60 s : pic de 1 472 W à 10 s, aire de 32 kJ entre 0 et 30 s. 2. L'énergie cumulée E(t), qui vaut 32 kJ à 30 s et se rapproche de 40 kJ](img/calc-graphe-ex.svg)
@@ -253,11 +343,29 @@ $$J = \frac{1}{2}\int_0^4 e^u\,\mathrm{d}u = \frac{e^4 - 1}{2}$$
 
 ```python run
 from math import exp
-def rect(f, a, b, n=200_000):
-    h = (b - a) / n
-    return h * sum(f(a + (i + 0.5) * h) for i in range(n))
-print("I ≈", round(rect(lambda x: x * exp(2 * x), 0, 1), 4), " formule", round((exp(2) + 1) / 4, 4))
-print("J ≈", round(rect(lambda x: x * exp(x * x), 0, 2), 4), " formule", round((exp(4) - 1) / 2, 4))
+
+STEP_COUNT = 200_000
+
+
+def midpoint_integral(function, start, end, step_count=STEP_COUNT):
+    step = (end - start) / step_count
+    return step * sum(function(start + (i + 0.5) * step) for i in range(step_count))
+
+
+def integrand_i(x):
+    return x * exp(2 * x)
+
+
+def integrand_j(x):
+    return x * exp(x**2)
+
+
+i_rectangles = midpoint_integral(integrand_i, 0, 1)
+i_formula = (exp(2) + 1) / 4
+j_rectangles = midpoint_integral(integrand_j, 0, 2)
+j_formula = (exp(4) - 1) / 2
+print(f"I ≈ {i_rectangles:.2f} (rectangles) ; (e² + 1)/4 ≈ {i_formula:.2f}")
+print(f"J ≈ {j_rectangles:.1f} (rectangles) ; (e⁴ − 1)/2 ≈ {j_formula:.1f}")
 ```
 
 ![1. L'aire sous x e^(2x) de 0 à 1, qui vaut (e² + 1)/4 ≈ 2,10. 2. L'aire sous x e^(x²) de 0 à 2, qui vaut (e⁴ − 1)/2 ≈ 26,8 ; la courbe atteint 2e⁴ ≈ 109 en x = 2](img/calc-graphe-ex1.svg)
@@ -318,10 +426,23 @@ $$\frac{I_{\text{chant}}}{I_{\text{plat}}} = \frac{20 \times 60^3}{60 \times 20^
 :::
 
 ```python run
-def I(b, h, n=100_000):
-    dy = h / n
-    return sum(b * (-h / 2 + (i + 0.5) * dy)**2 * dy for i in range(n))
-print("sur chant ≈", round(I(20, 60)), "mm⁴ ; à plat ≈", round(I(60, 20)), "mm⁴ ; rapport", round(I(20, 60) / I(60, 20), 3))
+STRIP_COUNT = 100_000
+
+
+def second_moment(width, height, strip_count=STRIP_COUNT):
+    """Somme des bandes b y² dy de -h/2 à h/2 (point milieu de chaque bande)."""
+    dy = height / strip_count
+    total = 0.0
+    for i in range(strip_count):
+        y = -height / 2 + (i + 0.5) * dy
+        total += width * y**2 * dy
+    return total
+
+
+on_edge = second_moment(20, 60)  # b = 20 mm, h = 60 mm
+flat = second_moment(60, 20)  # b = 60 mm, h = 20 mm
+print(f"sur chant ≈ {on_edge:.0f} mm⁴ ; à plat ≈ {flat:.0f} mm⁴")
+print(f"rapport ≈ {on_edge / flat:.0f}")
 ```
 
 ![1. La section 20 × 60 sur chant, découpée en bandes horizontales de largeur b ; les bandes éloignées de l'axe comptent plus (poids y²). 2. La fonction b y² sur [−30 ; 30] pour la barre sur chant : l'aire sous la courbe vaut 360 000 mm⁴ ; à plat, sur [−10 ; 10] avec b = 60 : 40 000 mm⁴](img/calc-graphe-ex2.svg)
@@ -359,7 +480,7 @@ $$\text{MTBF} = \int_0^{+\infty} R(t)\,\mathrm{d}t$$
 
    $$\int_0^{N} \frac{\mathrm{d}t}{1 + t/1000} = 1000\,\ln\!\left(1 + \frac{N}{1000}\right) \xrightarrow[N \to +\infty]{} +\infty$$
 
-   La queue décroît comme $\frac{1}{t}$ ($p = 1$) : l'intégrale **diverge**. Ce modèle n'a pas de MTBF : il prévoit qu'une partie des capteurs ne tombera « jamais » en panne, ce qui est irréaliste.
+   La queue décroît comme $\frac{1}{t}$ ($p = 1$) : l'intégrale **diverge**. Ce modèle n'a pas de MTBF : $R_2(t)$ tend bien vers 0, mais trop lentement : la part de capteurs qui durent des millions d'heures reste si grande que la durée de vie moyenne est infinie, ce qui est irréaliste.
 
    **Fournisseur 3 : converge** ($p = 2 > 1$).
 
@@ -371,11 +492,16 @@ $$\text{MTBF} = \int_0^{+\infty} R(t)\,\mathrm{d}t$$
 
 ```python run
 from math import exp, log
-for N in [1e4, 1e5, 1e6, 1e7, 1e8]:
-    A1 = 8000 * (1 - exp(-N / 8000))
-    A2 = 1000 * log(1 + N / 1000)
-    A3 = 1000 * (1 - 1 / (1 + N / 1000))
-    print(f"N = {N:>11,.0f} h : aire R1 = {A1:6.0f}   R2 = {A2:6.0f}   R3 = {A3:5.0f}")
+
+MTBF_1 = 8000  # h
+SCALE = 1000  # h
+
+for upper_bound in [10**4, 10**5, 10**6, 10**7, 10**8]:
+    area_1 = MTBF_1 * (1 - exp(-upper_bound / MTBF_1))
+    area_2 = SCALE * log(1 + upper_bound / SCALE)
+    area_3 = SCALE * (1 - 1 / (1 + upper_bound / SCALE))
+    bound_text = f"{upper_bound:>11,}".replace(",", " ")
+    print(f"N = {bound_text} h : aire R1 = {area_1:6.0f}   R2 = {area_2:6.0f}   R3 = {area_3:5.0f}")
 ```
 
 ::: demonstration
@@ -406,10 +532,30 @@ $$R_1(8000) = e^{-1} \approx 0{,}37 \qquad R_2(8000) = \frac{1}{9} \approx 0{,}1
 
 ```python run
 from math import exp, log
-R = {1: lambda t: exp(-t / 8000), 2: lambda t: 1 / (1 + t / 1000), 3: lambda t: 1 / (1 + t / 1000)**2}
-for k, f in R.items():
-    print(f"R{k}(8000) = {f(8000):.4f}")
-print("primitive 2 en N = 1e6 et 1e9 :", round(1000 * log(1 + 1e3)), round(1000 * log(1 + 1e6)), "(croît sans borne)")
+
+MTBF_1 = 8000  # h
+SCALE = 1000  # h
+CHECK_TIME = 8000  # h
+
+
+def survival_1(t):
+    return exp(-t / MTBF_1)
+
+
+def survival_2(t):
+    return 1 / (1 + t / SCALE)
+
+
+def survival_3(t):
+    return 1 / (1 + t / SCALE)**2
+
+
+for name, survival in [("R1", survival_1), ("R2", survival_2), ("R3", survival_3)]:
+    share = survival(CHECK_TIME)
+    print(f"{name}(8000) ≈ {share:.2g}, soit {100 * share:.2g} %")
+area_2_million = SCALE * log(1 + 10**6 / SCALE)
+area_2_billion = SCALE * log(1 + 10**9 / SCALE)
+print(f"aire sous R2 : {area_2_million:.0f} h pour N = 10⁶ h, {area_2_billion:.0f} h pour N = 10⁹ h (croît sans borne)")
 ```
 
 ![1. Les trois courbes de survie R₁, R₂, R₃ de 0 à 20 000 h ; à 8 000 h : 37 %, 11 %, 1,2 %. 2. L'aire sous chaque courbe de 0 à N, avec N de 10² à 10⁸ h en échelle logarithmique : R₁ se stabilise à 8 000 h, R₃ à 1 000 h, R₂ grandit sans fin et dépasse 8 000 vers N ≈ 3 millions d'heures](img/calc-graphe-ex3.svg)
