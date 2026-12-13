@@ -29,10 +29,10 @@
 <path d="M653.8,113.9 L645.1,118.9 L650.1,127.6" fill="none" stroke="#1f2937" stroke-width="1.5"/>
 <circle cx="658.8" cy="122.6" r="4" fill="#2563eb"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="664.75" y="114.57214207425064" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">H</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="564.375" y="161.2860710371253" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">d = 0,217 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="564.375" y="161.2860710371253" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">d ≈ 0,217 m</text>
 <line x1="715.0" y1="220.0" x2="785.0" y2="220.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
 <path d="M759.0,220.0 A44,44 0 0,1 737.0,258.1" fill="none" stroke="#6b7280" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765.0" y="250" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">60°</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="384" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">d = 0,25 × sin 60° ≈ 0,217 m</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="410" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">M = 0,217 × 80 ≈ 17,3 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="410" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">M ≈ 0,217 × 80 ≈ 17,3 N·m</text>
 </svg>
