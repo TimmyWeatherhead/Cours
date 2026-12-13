@@ -6630,6 +6630,115 @@
         "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
         "fingerprint": "149349d5400a",
         "invariants": "909417f34d81"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 3 zones Seconde → Terminale dans « Ce que la notion représente » : definition-suite, suite-geometrique, limite-suite ; variante Terminale = texte d'origine. Seconde sans le mot suite au sens du programme de première : liste numérotée, coefficient multiplicateur des évolutions en pourcentage, termes calculés pour n grand ; Première : définition sur N, modes explicite et par récurrence, suite géométrique u_n = u_0 q^n et sens de variation, approche intuitive de la limite ; définitions des limites renvoyées à la terminale. Valeurs vérifiées en Python avec des fractions exactes : 120×1,08 = 129,6 ; 129,6×1,08 = 139,968 ; hausses 9,6 et 10,368 ; 100 000×0,88 = 88 000 ; ×0,88 = 77 440 ; baisses 12 000 et 10 560 ; V_5 ≈ 52 773, V_10 ≈ 27 850, V_37 ≈ 883 < 1 000 (cohérent avec le dessin suites-graphe-ex2 : passage sous 1 000 € à 37 ans). Calculs avec fraction mis en bloc $$ (maths-fraction). Reste du cours inchangé.",
+        "fingerprint": "d59ef686618d",
+        "invariants": "b9fb97b1b10a"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 (zones niveau Seconde/Première/Terminale) : affirmations vérifiées, aucune correction. Suites arithmétiques et géométriques (terme général, sommes 1+2+…+n et 1+q+…+q^n) au programme de spécialité de première 2026 (premiere-specialite-2026, BO n° 14 du 2 avril 2026 ; contenu lu dans le projet d'aménagement de juin 2025, education.gouv.fr) ; limites en première : introduction intuitive, finie ou infinie ou absence de limite, sur des exemples, sans formalisation : conforme. Définitions par intervalle ouvert / [A;+inf[, convergence, q^n, opérations, comparaison, récurrence, algorithme de seuil en terminale : conforme à l'annexe du programme de 2019 (terminale-specialite-2019, applicable jusqu'au 31 août 2027, donc en vigueur pour les terminales de 2026-2027). Seconde 2026 : pas de chapitre sur les suites (seulement des fonctions définies sur N, notation u(n)) : la zone Seconde reste intuitive, compatible. Ligne Programme officiel exacte. Limite : pages du BO 2026 en HTTP 403, annexes relues via les projets publiés sur education.gouv.fr.",
+        "fingerprint": "d59ef686618d",
+        "invariants": "b9fb97b1b10a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral, 3 zones niveau comprises : 300/315/330, q = 1,08 (129,6 ; 139,968 ; hausses 9,6 et 10,368 exactes), q = 0,88 (88 000 ; 77 440 ; baisses 12 000 et 10 560 exactes), V5 ≈ 52 773, V10 ≈ 27 850, V12 ≈ 21 567, V36 ≈ 1 003, V37 ≈ 883, S ≈ 704, gains 9,6/20,0/31,2/43,3, 2 025, ℓ = 375, u40 ≈ 399,4, seuils 36,02 et 39,43 recalculés en Python (fractions exactes). Corrigé (texte) : exemple travaillé, S = 120 × (1 − 1,4693)/(−0,08) devenu S ≈ … (égalité avec valeur arrondie). Blocs Python justes, rien changé.",
+        "fingerprint": "744db7c6167c",
+        "invariants": "e8682dab97d4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : types de raisonnement nommés, définitions de convergence/divergence (niveau Terminale) conformes au programme, suite auxiliaire v = u − ℓ vérifiée. Corrigé (texte) : exercice 3 étape 4, disjonction de cas incomplète (cas ℓ > 500, b > 20, ajouté : u_n ≥ 500 > 400) ; étape 3, conclusion « n entier, premier n = 40 » ajoutée. Les formules du cours (u0 + nr, sommes, limites de qⁿ) n'ont pas de bloc démonstration sourcé : signalé, non ajouté (hors demande).",
+        "fingerprint": "744db7c6167c",
+        "invariants": "e8682dab97d4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : S par somme directe des 5 termes (703,99) et par 600 + gains ; 2 025 par addition terme à terme et par 6 × 337,5 ; V37 par boucle et par ln(0,01)/ln(0,88) ; u40 par récurrence et par 375 + 125 × 0,96ⁿ ; ℓ par point fixe ℓ = 0,96ℓ + 15 ; homogénéité (L, €, pièces/h) et cohérence variantes Seconde/Première/Terminale ↔ exercices 2 et 3 ↔ dessins : aucune autre erreur.",
+        "fingerprint": "744db7c6167c",
+        "invariants": "e8682dab97d4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution : 6 blocs python run exécutés par tools/check_python.py (isolé, deux exécutions, avertissements = erreurs) avant et après réécriture : 0 erreur, 0 avertissement, sortie identique d'une exécution à l'autre ; modules math seulement (disponible dans Pyodide), aucun appel interdit, sorties courtes.",
+        "fingerprint": "029f5932af4d",
+        "invariants": "f73c298e3ce3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : sorties comparées au texte, aux démonstrations et aux 3 zones niveau : u0..u4 = 120 ; 129,6 ; 140,0 ; 151,2 ; 163,3, S ≈ 704 contre 600 (gain 104) ; ex. 1 u5 = 375, somme 2 025 ; ex. 2 V5 ≈ 52 773, V10 ≈ 27 850, V12 ≈ 21 567, seuil 36,02 donc n = 37 (V36 ≈ 1 003, V37 ≈ 883) ; ex. 3 u1 = 495, u2 = 490,2, seuil 39,43 donc semaine 40 (u40 ≈ 399,4), limites 375/400/450 L ; variantes : 139,968, 10,368, 77 440, 10 560 vérifiés. Aucune valeur fausse, texte inchangé.",
+        "fingerprint": "029f5932af4d",
+        "invariants": "f73c298e3ce3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : 6 blocs réécrits, sorties identiques octet pour octet : constantes nommées (FIRST_RATE, GROWTH_FACTOR, KEPT_FRACTION, THRESHOLD, PUMP_MINIMUM, LOSS_RATE...), lambda assignés remplacés par des fonctions def documentées (PEP 8 E731), variable V en majuscule renommée value, noms clairs (rate, years, week, top_up), lignes <= 79 caractères, seuil n = 37 calculé (floor + 1) au lieu d'être écrit en dur, ratio 0,2 calculé depuis 400, 375 et 500. Cas limites : boucles while finies (0 < q < 1, limite 375 < 400), pas de division par zéro (ln q ≠ 0, 500 − ℓ ≠ 0), pas de numpy.",
+        "fingerprint": "029f5932af4d",
+        "invariants": "f73c298e3ce3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 (calcul littéral) : 6 blocs python run réécrits exécutés ; sorties conformes aux formules littérales et AN du texte (S = 120(1-1,08^5)/(1-1,08) ≈ 704, u5 = 375, S = 2025, V5 ≈ 52773, V10 ≈ 27850, V12 ≈ 21567, seuil ln(0,01)/ln(0,88) ≈ 36,02 donc n = 37, u1 = 495, u2 = 490,2, rapport (400-375)/(500-375) = 0,2 calculé, ln(0,2)/ln(0,96) ≈ 39,43 donc n = 40). Aucune correction.",
+        "fingerprint": "029f5932af4d",
+        "invariants": "f73c298e3ce3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 (démonstrations) : les blocs suivent les démonstrations dépliables (somme arithmétique nombre de termes × moyenne ; forme explicite géométrique ; inversion du sens par ln(q) < 0 codée floor(bound)+1 ; suite auxiliaire v_n = u_n - 375 codée level + (u0 - level) q^n ; disjonction de cas sur b, 16 L limite 400, 18 L limite 450). Boucles while commentées sur leur terminaison. Aucune correction.",
+        "fingerprint": "029f5932af4d",
+        "invariants": "f73c298e3ce3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 (contre-calcul) : recalcul exact en fractions : S = 703,99, V36 = 1003,17 > 1000 > V37 = 882,79, u39 = 400,44 > 400 > u40 = 399,42, 0,96^39 = 0,2035 > 0,2 > 0,96^40 = 0,1954 ; somme des gains 0 + 9,6 + 20,0 + 31,2 + 43,3 ≈ 104 cohérente avec 704 - 600. Texte, blocs et dessins concordent. Aucune modification du cours.",
+        "fingerprint": "029f5932af4d",
+        "invariants": "f73c298e3ce3"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 9 dessins rendue (Chrome headless) et lue dessin par dessin, coordonnées SVG recalculées. Conformes au texte, aux 3 zones niveau et aux calculs : 300 + 15n (300 à 375, axe coupé à 280) ; 120 × 1,08ⁿ (+9,6, +16,5) et 100 000 × 0,88ⁿ (−12 000, −3 800) ; escaliers 2..6, somme 20 ; limites (120 × 1,08⁴⁰ ≈ 2 607 placé juste, 0,96 u + 15 vers 375 depuis 500 et 200) ; cadences 120 / 129,6 / 140,0 / 151,2 / 163,3, cumul 704 = 600 + 104 ; 300..375, moyenne 337,5, cumul 2 025 ; V5 = 52 773, V10 = 27 850, V12 = 21 567, V37 ≈ 883 < 1 000 aux bonnes abscisses (5, 10, 12, 37) ; cuve 500 L, −4 %, +15 L, 400 L mini ; cuve 15/16/18 L vers 375/400/450, u40 ≈ 399,4 L à la semaine 40. Avertissements schema-valeur 1,08 et 0,88 : paramètres de formule, lisibles par le texte et les valeurs tracées, gardés. Aucune correction (dessins ni texte).",
+        "fingerprint": "029f5932af4d",
+        "invariants": "f73c298e3ce3",
+        "drawings": "2fa9407061d3"
       }
     ],
     "mathematiques/fil-1-linearite/exponentielle-logarithme.md": [
