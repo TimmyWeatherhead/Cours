@@ -36,19 +36,19 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="64.0" y="124.0" font-size="12" fill="#374151" text-anchor="end">0,75</text>
 <line x1="67.0" y1="50.0" x2="73.0" y2="50.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="64.0" y="54.0" font-size="12" fill="#374151" text-anchor="end">1,00</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.83870967741936" y="70.90217689600001" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">0,904</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.90322580645164" y="298.17369152" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">0,092</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.83870967741936" y="70.90217689600001" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 0,904</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.90322580645164" y="298.17369152" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">≈ 0,092</text>
 <rect x="136.8" y="296.4" width="168.4" height="37.6" fill="none" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="4 3"/>
 <line x1="530.0" y1="260.0" x2="850.0" y2="260.0" stroke="#eef0f3" stroke-width="1"/>
 <line x1="530.0" y1="190.0" x2="850.0" y2="190.0" stroke="#eef0f3" stroke-width="1"/>
 <line x1="530.0" y1="120.0" x2="850.0" y2="120.0" stroke="#eef0f3" stroke-width="1"/>
 <line x1="530.0" y1="50.0" x2="850.0" y2="50.0" stroke="#eef0f3" stroke-width="1"/>
 <rect x="560.0" y="71.7" width="60.0" height="258.3" fill="#dc2626" fill-opacity="0.55" stroke="#dc2626" stroke-width="1.6"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="65.7369152" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">0,0922</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="65.7369152" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">≈ 0,0922</text>
 <rect x="660.0" y="319.5" width="60.0" height="10.5" fill="#2563eb" fill-opacity="0.55" stroke="#2563eb" stroke-width="1.6"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="313.4586496" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">0,0038</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="313.4586496" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 0,0038</text>
 <rect x="760.0" y="329.8" width="60.0" height="0.5" fill="#2563eb" fill-opacity="0.55" stroke="#2563eb" stroke-width="1.6"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="323.7848704" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">0,00008</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="323.7848704" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 0,00008</text>
 <line x1="526.0" y1="330.0" x2="864.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="530.0" y1="334.0" x2="530.0" y2="38.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="866" y="335.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold" font-style="italic">k</text>

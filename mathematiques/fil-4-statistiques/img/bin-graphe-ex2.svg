@@ -50,13 +50,14 @@
 <circle cx="612.0" cy="92.5" r="3" fill="#2563eb"/>
 <circle cx="640.0" cy="88.5" r="3" fill="#2563eb"/>
 <line x1="80.0" y1="195.0" x2="640.0" y2="195.0" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="212.0" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold">seuil 0,5</text>
 <circle cx="108.0" cy="312.1" r="6" fill="#7c3aed"/>
 <line x1="108.0" y1="340.0" x2="108.0" y2="312.1" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="3 3"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="116.0" y="330.13703107199996" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">5 pièces : 0,096</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="116.0" y="330.13703107199996" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">5 pièces : ≈ 0,096</text>
 <circle cx="276.0" cy="193.0" r="6" fill="#7c3aed"/>
 <line x1="276.0" y1="340.0" x2="276.0" y2="193.0" stroke="#1f2937" stroke-width="1.2" stroke-dasharray="3 3"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="284.0" y="210.99163997924265" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">35 pièces : 0,507</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="284.0" y="210.99163997924265" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">35 pièces : ≈ 0,507</text>
 <circle cx="270.4" cy="195.9" r="4" fill="#6b7280"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="262.4" y="185.90983671351287" font-size="12" fill="#374151" text-anchor="end" font-weight="bold">34 : 0,497</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="262.4" y="185.90983671351287" font-size="12" fill="#374151" text-anchor="end" font-weight="bold">34 : ≈ 0,497</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="76.45967120947836" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">P(X ≥ 1) = 1 − 0,98ⁿ</text>
 </svg>
