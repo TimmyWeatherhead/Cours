@@ -700,7 +700,7 @@
     ]
   },
   "python_check": {
-    "$comment": "Contrôle des blocs ```python run (tools/check_python.py, agent verificateur-python) : chaque bloc tourne dans le navigateur du visiteur (Pyodide). Le vérificateur l'exécute deux fois, isolé (python -I, avertissements = erreurs, dossier vide, mémoire et durée limitées), avec deux graines de hachage différentes.",
+    "$comment": "Contrôle des blocs ```python run (tools/check_python.py, agent verificateur-python) : chaque bloc tourne dans le navigateur du visiteur (Pyodide). Le vérificateur l'exécute deux fois, isolé (python -I, avertissements = erreurs, dossier vide, mémoire et durée limitées), avec deux graines de hachage différentes. Avant de l'exécuter, il refuse les détours qui sortiraient de la garde du site (2026-12-13, demande de Timmy) : noms de « forbidden_names », attributs de « forbidden_attributes » (accès à l'intérieur de Python : sous-classes, globales, cadres d'exécution) et appels de « attribute_calls » dont le nom n'est pas une chaîne écrite telle quelle ou est un nom spécial __…__.",
     "marker": "```python run",
     "allowed_modules": [
       "math",
@@ -733,7 +733,49 @@
       "__import__",
       "breakpoint",
       "exit",
-      "quit"
+      "quit",
+      "globals",
+      "locals",
+      "vars"
+    ],
+    "forbidden_names": [
+      "__builtins__",
+      "__loader__",
+      "__spec__",
+      "__import__"
+    ],
+    "forbidden_attributes": [
+      "__subclasses__",
+      "__globals__",
+      "__builtins__",
+      "__code__",
+      "__closure__",
+      "__base__",
+      "__bases__",
+      "__self__",
+      "__func__",
+      "__getattribute__",
+      "__reduce__",
+      "__reduce_ex__",
+      "__loader__",
+      "__spec__",
+      "__traceback__",
+      "tb_frame",
+      "tb_next",
+      "f_globals",
+      "f_locals",
+      "f_builtins",
+      "f_back",
+      "f_code",
+      "gi_frame",
+      "gi_code",
+      "cr_frame",
+      "ag_frame"
+    ],
+    "attribute_calls": [
+      "getattr",
+      "setattr",
+      "delattr"
     ],
     "random_module": "random",
     "hash_seeds": [
