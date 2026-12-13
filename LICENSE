@@ -1,5 +1,23 @@
 ## Licence
 
-Ces cours sont publiés sous licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr).
-© Timmy Weatherhead. Vous pouvez les partager et les adapter en me citant,
-à condition de les redistribuer sous la même licence.
+Ces cours sont publiés sous licence
+[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr)
+(attribution, pas d'utilisation commerciale, pas de modification),
+depuis le 13 décembre 2026. © Marklhor.
+
+Vous pouvez les partager tels quels, sans usage commercial, en citant
+Marklhor, l'adresse du cours et cette licence. Vous ne pouvez pas diffuser
+une version modifiée. Le texte juridique complet :
+https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.fr
+
+Les versions publiées avant le 13 décembre 2026 restaient sous licence
+CC BY-SA 4.0.
+
+## Fouille de textes et de données
+
+Conformément à l'article L122-5-3 du Code de la propriété intellectuelle et
+à l'article 4 de la directive (UE) 2019/790, l'auteur s'oppose à toute
+fouille de textes et de données de ces cours, en particulier pour entraîner
+des systèmes d'intelligence artificielle. Cette opposition est aussi indiquée
+aux machines par les balises `tdm-reservation` et `noai` de chaque page du
+site et par son fichier `robots.txt`.
