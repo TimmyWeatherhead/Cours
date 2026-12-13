@@ -705,6 +705,196 @@
         "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
         "fingerprint": "c001398bada4",
         "invariants": "890ffba1d15d"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (Seconde → Terminale) : 4 zones ajoutées dans « Ce que la notion représente » (nombre-point-plan, i-quart-de-tour, multiplier-allonger-tourner, mecanicien-vibrations) ; variante Terminale = texte d'origine inchangé ; Seconde en coordonnées, vecteurs, degrés, hypoténuse ; Première en cercle trigonométrique, radians (J image de pi/2, 15° = pi/12, 40° = 2pi/9, 55° = 11pi/36), complexes annoncés pour la Terminale (maths expertes). Valeurs reprises et vérifiées en Python : |3+4i| = 5, 2 × 1,5 = 3 et 15° + 40° = 55°, puissances de i, 3 + 4e^(-i pi/2) de module 5. Erreur corrigée : ligne Programme officiel confrontée à l'annexe de maths expertes 2019 (l'équation du second degré relève de « Équations polynomiales », la forme exponentielle de « Nombres complexes et trigonométrie ») et au programme STI2D (complexes dès la première, forme exponentielle en terminale). Paragraphes et phrases découpés (≤ 60 et ≤ 30 mots).",
+        "fingerprint": "5f30d435d3d4",
+        "invariants": "0d9b67077d41"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne Programme officiel confrontée aux annexes : maths expertes 2019 (second degré dans Équations polynomiales, forme exponentielle dans Nombres complexes et trigonométrie), 1re STI2D 2019 (annexe 2 : forme algébrique, module, argument, forme trigonométrique ; exponentielle en terminale), Tle STI2D 2019 (exponentielle complexe, r e^{iθ}) : conforme. Zones niveau : annexes Seconde 2026 (515402) et Première spécialité 2026 (515408) sans nombres complexes ; Première cite cercle trigonométrique et image d'un réel, conforme. Aucune correction du cours ; registre mis à jour (5 notes, verified 2026-12-13).",
+        "fingerprint": "5f30d435d3d4",
+        "invariants": "0d9b67077d41"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passe 1, tics : 4 zones niveau relues (variantes Seconde et Première surtout) ; humanizer.py : 0 tic, 0 remarque ; rien à retirer, lignes zone-niveau intactes.",
+        "fingerprint": "778b61e83b77",
+        "invariants": "0d9b67077d41"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passe 2, rythme : Seconde i-quart-de-tour, Seconde et Première mecanicien-vibrations : phrases à deux-points coupées en deux ; Seconde multiplier-allonger-tourner : ouverture renvoyant au dessin 3 et phrase du produit scindée.",
+        "fingerprint": "778b61e83b77",
+        "invariants": "0d9b67077d41"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecture à voix haute et fidélité : variantes relues au niveau Seconde/Première ; humanizer.py --compare : invariants identiques (empreinte 0d9b67077d41), formules et nombres inchangés.",
+        "fingerprint": "778b61e83b77",
+        "invariants": "0d9b67077d41"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passe 1, orthographe et usage : 4 zones niveau relues (Seconde, Première, Terminale). Aucune faute d'accord ni d'usage ; « piégeux » (familier, absent du TLFi) remplacé par « pleins de pièges » dans la variante Terminale de la zone mecanicien-vibrations. check_french : 0 remarque.",
+        "fingerprint": "3de4f9ada0a9",
+        "invariants": "0d9b67077d41"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passe 2, typographie et sigles : espaces avant : et ;, séparateur décimal 1{,}5, unités µm et degrés, capitales accentuées vérifiés dans les 4 zones ; aucun sigle nouveau. Lignes zone-niveau non touchées. Rien à corriger.",
+        "fingerprint": "3de4f9ada0a9",
+        "invariants": "0d9b67077d41"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passe 3, lecteur : variantes relues pour leur niveau (prérequis Seconde et Première explicites, renvoi au dessin 3 cohérent) ; blocs facile inchangés et conformes ; humanizer --compare : invariants identiques.",
+        "fingerprint": "3de4f9ada0a9",
+        "invariants": "0d9b67077d41"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 3 blocs python run (second degré, forme exponentielle, vibrations) extraits et passés à tools/check_python.py et à python3 -I -W error : 0 erreur, 0 avertissement, sortie identique d'une exécution à l'autre, modules cmath/math présents dans Pyodide. Rien à corriger.",
+        "fingerprint": "3de4f9ada0a9",
+        "invariants": "0d9b67077d41"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties comparées au texte et à la démonstration : Δ = −16, z = −1 ± 2i ; |z| = 2,8284 = 2√2, arg 135°, z³ = 16 + 16i ; X = 3 − 4i, R = 5 µm, φ ≈ −53,1°. Zones niveau vérifiées : |3 + 4i| = 5, θ ≈ 53,1° (atan 4/3 = 53,13°), 2 × 1,5 = 3, 15° + 40° = 55° = π/12 + 2π/9 = 11π/36, i⁰…i⁴ = 1, i, −1, −i, 1, 3 + 4e^(−iπ/2) = 3 − 4i. Corrigé : « ≈ » ajouté devant les valeurs arrondies (−10,3° et 116,6° du produit et du quotient, x(t) ≈ 5cos(ωt − 53,1°) dans la solution et la conclusion, ωt ≈ 53,1° sur le graphe, retard d'environ 53,1°).",
+        "fingerprint": "328bd5fdfedf",
+        "invariants": "b8700f54cfef"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : blocs 1 et 2 conformes (a, b, c noms usuels des coefficients, cmath.sqrt sans risque pour Δ < 0, a ≠ 0). Bloc 3 réécrit : X et R en majuscules contraires à PEP 8, valeurs 3 et 4 non nommées, somme sur une ligne ; désormais constantes AMPLITUDE_1, AMPLITUDE_2, PHASE_2 commentées (µm), une flèche par ligne puis la somme puis module et argument, dans l'ordre de la démonstration, « φ ≈ » dans l'affichage. Sortie inchangée : X = 3.000 -4.000 i ; R = 5.00 µm ; φ ≈ -53.1°. Pas de numpy, pas de boucle ni de division.",
+        "fingerprint": "c9699cf19acb",
+        "invariants": "b920e19ecccd"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral : toutes les valeurs recalculées en Python (args 53,13°, −63,43°, −10,30°, 116,57°, −53,13° ; 5√5 ≈ 11,18 ; √5 ≈ 2,24 ; (−2+2i)³ = 16+16i ; 11π/36 = 55° ; max de 3cos+4sin = 5 en ≈ 53,13°) : justes. Ajout de « ≈ » dans les textes alternatifs (md et title/desc/étiquettes SVG) : 53,1°, −10,3°, 116,6°, −53,1°, x ≈ 5cos(ωt − 53,1°), ωt ≈ 53,1°.",
+        "fingerprint": "051aa24a99f6",
+        "invariants": "9a7f8207fca8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : 3 démonstrations directes, hypothèses et conclusions correctes ; ex. 3 étape 2 justifiée (linéarité de Re : Re(X1 e^{iωt}) + Re(X2 e^{iωt}) = Re((X1+X2) e^{iωt})). Zone niveau Première : retiré A cos(ωt), 3cos(ωt), 4sin(ωt) (pas de fonctions cos/sin en Première 2026), remplacé par amplitudes 3 et 4 µm décalées de π/2, amplitude √(3²+4²) = 5. Seconde : degrés seuls, conforme. Reste à signaler : Moivre ne renvoie qu'à demonstrations-mathematiques.com (complément seulement), pas de ligne Source universitaire.",
+        "fingerprint": "051aa24a99f6",
+        "invariants": "9a7f8207fca8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : produit vérifié par modules (|11−2i| = √125 = 5√5) et arguments, quotient par z2·(−1+2i) = z1, racines par somme −2 et produit 5 (Viète), z³ par calcul direct et Moivre, vibration par maximum numérique de 3cos+4sin ; cas Seconde/Première (15°+40°, π/12+2π/9 = 11π/36) cohérents avec le dessin 3. Aucune autre erreur.",
+        "fingerprint": "051aa24a99f6",
+        "invariants": "9a7f8207fca8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution (contrôle après ajouts ≈ dans alt/SVG, variante Première de la zone mecanicien-vibrations, justification étape 2 de l'exercice 3) : 3 blocs python run extraits, check_python.py sans constat, exécutés isolés deux fois (python3 -I -W error, PYTHONHASHSEED 0 et 1), sorties identiques, aucun avertissement, modules cmath et math seulement (disponibles dans Pyodide).",
+        "fingerprint": "af108f75f2de",
+        "invariants": "ec91f979eb39"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : bloc 1 Δ = -16, z1 = -1+2i, z2 = -1-2i, contrôle 0 (= démonstration étapes 1-3) ; bloc 2 |z| = 2.8284 = 2√2 ≈ 2,83, arg 135° = 3π/4, z³ = 16+16i (= texte et démonstration étapes 1-4) ; bloc 3 X = 3 - 4i, R = 5.00 µm, φ ≈ -53.1° (= solution, démonstration, alt du dessin vibrations et graphe-ex3, zone mecanicien-vibrations Seconde/Première √(3²+4²) = 5 µm). Aucune divergence.",
+        "fingerprint": "af108f75f2de",
+        "invariants": "ec91f979eb39"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : bloc 2, import pi inutilisé supprimé (from math import degrees). Blocs 1 et 3 : noms clairs, PEP 8, constantes nommées avec unités (AMPLITUDE_1, AMPLITUDE_2, PHASE_2), une étape par ligne dans l'ordre de la démonstration, pas de numpy ; cas limites : a = 1 non nul, cmath.sqrt gère Δ < 0, pas de boucle.",
+        "fingerprint": "af108f75f2de",
+        "invariants": "ec91f979eb39"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 10 (calcul littéral, contrôle) : exercice 2 relu après retrait de pi dans le bloc Python ; bloc exécuté (|z| = 2,8284, arg 135°, z³ = 16+16i), cohérent avec la solution et le graphe ; aucune correction.",
+        "fingerprint": "af108f75f2de",
+        "invariants": "ec91f979eb39"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 11 (démonstrations, contrôle) : démonstration de l'exercice 2 inchangée (directe, module, argument, Moivre, forme algébrique, conclusion) ; aucune correction.",
+        "fingerprint": "af108f75f2de",
+        "invariants": "ec91f979eb39"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 12 (contre-calcul, contrôle) : z³ recalculé par le calcul direct (z² = -8i, z³ = 16+16i) et par Python ; seul import inutile retiré, sans effet sur les valeurs ; aucune correction.",
+        "fingerprint": "af108f75f2de",
+        "invariants": "ec91f979eb39"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image des 7 dessins (rendus PNG via Chrome, zooms x2,5) : valeurs, échelles, angles et « ≈ » (53,1°, −10,3°, 116,6°, −53,1°, 5cos(ωt − 53,1°)) conformes au texte. Chevauchements corrigés : vibrations (≈ −53,1° touchait la flèche x₂, 3 − 4i touchait l'axe : étiquettes déplacées), graphe-ex (graduations 5 et 10 barrées par la flèche z₁z₂ : passées au-dessus de l'axe), graphe-ex3 (graduation 3 collée au point vert), formules (graduation 3 barrée par le pointillé). Texte du cours inchangé.",
+        "fingerprint": "af108f75f2de",
+        "invariants": "ec91f979eb39",
+        "drawings": "863e45395c0b"
       }
     ],
     "mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md": [

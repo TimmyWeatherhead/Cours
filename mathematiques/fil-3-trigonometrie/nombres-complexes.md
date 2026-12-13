@@ -10,13 +10,28 @@ resume: La forme algébrique a + ib, le module et l'argument, la forme exponenti
 
 > **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [formules d'addition](formules-addition.md) · [radians et cercle trigonométrique](radians-cercle-trigo.md) · [second degré](../fil-1-linearite/polynomes-second-degre.md) (fil 1) · **Sert à** : [polynômes et racines complexes](polynomes-racines-complexes.md) · [changement de base : multiplier par eⁱᶿ](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) (fil 2) → [transmissions et vibrations](transmissions-engrenages-vibrations.md) (BUT)
 
-> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · nombres complexes : point de vue algébrique (forme algébrique, conjugué, équation du second degré à coefficients réels) et point de vue géométrique (module, argument, forme exponentielle) ; aussi en terminale STI2D
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · nombres complexes : point de vue algébrique (forme algébrique, conjugué), point de vue géométrique (module, argument, forme trigonométrique), nombres complexes et trigonométrie (forme exponentielle) ; équations polynomiales (équation du second degré à coefficients réels) ; aussi en STI2D (forme algébrique dès la première, forme exponentielle en terminale)
 
 # Ce que la notion représente
 
 ## Un nombre qui est aussi un point
 
+<!-- zone-niveau nombre-point-plan : Seconde → Terminale -->
+::: niveau Seconde
+Dans un repère orthonormé d'origine $O$, un point $M$ est repéré par ses deux coordonnées : $M(a \,; b)$, avec $a$ l'abscisse et $b$ l'ordonnée. On le voit aussi comme le vecteur $\overrightarrow{OM}$, une flèche partant de l'origine.
+
+En Terminale, option mathématiques expertes, ce couple devient un seul nombre, $z = a + ib$ : un **nombre complexe**.
+:::
+
+::: niveau Première
+Jusqu'ici, un nombre réel se plaçait sur une **droite** graduée, et un point du plan avait deux coordonnées $(a \,; b)$. En Terminale, option mathématiques expertes, on réunit ces deux réels en un seul nombre, $z = a + ib$ : un **nombre complexe**.
+
+Il est représenté par le point $M(a \,; b)$ d'un repère orthonormé, ou par le vecteur $\overrightarrow{OM}$.
+:::
+
+::: niveau Terminale
 Jusqu'ici, un nombre se plaçait sur une **droite**. Un nombre complexe, lui, se place dans un **plan**. Le nombre $z = a + ib$, avec $a$ et $b$ réels, est représenté par le point $M(a \,; b)$, ou par le vecteur $\overrightarrow{OM}$, dessiné comme une flèche.
+:::
 
 - **Affixe.** $z$ est l'affixe du point $M$ et du vecteur $\overrightarrow{OM}$ ; $M$ est le **point image** de $z$.
 - **Partie réelle.** $\mathrm{Re}(z) = a$, lue sur l'axe horizontal.
@@ -37,7 +52,22 @@ Le produit allonge la flèche et la fait tourner.
 
 ## Le nombre i : un quart de tour
 
+<!-- zone-niveau i-quart-de-tour : Seconde → Terminale -->
+::: niveau Seconde
+Faisons tourner le vecteur $\overrightarrow{OA}$, avec $A(1 \,; 0)$, d'un quart de tour (90°) autour de $O$, dans le sens inverse des aiguilles d'une montre. Il arrive sur le point $(0 \,; 1)$. Recommençons : on passe par $(-1 \,; 0)$, puis $(0 \,; -1)$, et on revient en $(1 \,; 0)$.
+
+En Terminale, le point $(0 \,; 1)$ devient le nombre $i$ : **multiplier par $i$ fait ce quart de tour**.
+:::
+
+::: niveau Première
+Sur le cercle trigonométrique, le point $J(0 \,; 1)$ est l'image du réel $\frac{\pi}{2}$ : un quart de tour dans le sens direct depuis $I(1 \,; 0)$.
+
+En Terminale, $J$ devient le nombre $i$, et l'on décide que **multiplier par $i$ fait tourner d'un quart de tour**. En partant de 1, on fait le tour : $1 \to i \to -1 \to -i \to 1$, images des réels $0$, $\frac{\pi}{2}$, $\pi$, $\frac{3\pi}{2}$ et $2\pi$.
+:::
+
+::: niveau Terminale
 Le nombre $i$ est le point $(0 \,; 1)$, un cran au-dessus de l'origine. On décide que **multiplier par $i$ fait tourner d'un quart de tour** dans le sens direct. En partant de 1 et en multipliant plusieurs fois par $i$, on fait le tour : $1 \to i \to -1 \to -i \to 1$.
+:::
 
 Multiplier deux fois par $i$, c'est faire un demi-tour, et un demi-tour envoie 1 sur $-1$. D'où la règle qui surprend au début :
 
@@ -65,7 +95,22 @@ Le vecteur $\overrightarrow{OM}$ peut aussi se décrire par sa **longueur** et s
 
 ## Multiplier, c'est allonger et tourner
 
+<!-- zone-niveau multiplier-allonger-tourner : Seconde → Terminale -->
+::: niveau Seconde
+Regardez le dessin 3 : deux vecteurs partent de l'origine. Le premier a pour longueur 2 et fait un angle de 15° avec l'axe horizontal ; le second a pour longueur 1,5 et un angle de 40°.
+
+En Terminale, on définit leur produit avec les complexes. C'est le vecteur de longueur $2 \times 1{,}5 = 3$ et d'angle $15° + 40° = 55°$ : on **multiplie les longueurs** et on **additionne les angles**.
+:::
+
+::: niveau Première
+Voici la propriété centrale, vue en Terminale : pour multiplier deux complexes, on **multiplie leurs longueurs** et on **additionne leurs angles** (dessin 3). Prenons une flèche de longueur 2 et d'angle $\frac{\pi}{12}$ (15°), et une flèche de longueur 1,5 et d'angle $\frac{2\pi}{9}$ (40°). Leur produit est une flèche de longueur 3 et d'angle $\frac{11\pi}{36}$ (55°).
+
+Multiplier par $i$ (longueur 1, angle $\frac{\pi}{2}$) ne change pas la longueur et ajoute $\frac{\pi}{2}$ : c'est bien le quart de tour.
+:::
+
+::: niveau Terminale
 Voici la propriété centrale : pour multiplier deux complexes, on **multiplie leurs longueurs** et on **additionne leurs angles** (dessin 3). Multiplier par $i$ (longueur 1, angle 90°) ne change pas la longueur et ajoute 90° : c'est bien le quart de tour.
+:::
 
 Pour écrire cela simplement, on note $e^{i\theta}$ la flèche de longueur 1 et d'angle $\theta$. La règle « les angles s'additionnent quand on multiplie » devient $e^{ia} \cdot e^{ib} = e^{i(a + b)}$, la même règle que pour les puissances ordinaires. Tout complexe s'écrit alors $z = r\,e^{i\theta}$ : une longueur $r$ fois une direction $e^{i\theta}$.
 
@@ -87,7 +132,22 @@ Multiplier par $i$ ajoute 90° : c'est 1 quart de tour.
 
 ## Pourquoi un mécanicien s'en sert
 
-Tout ce qui tourne ou vibre se décrit par une longueur et un angle : un bras de robot, une manivelle, une vibration (amplitude et phase). Avec les complexes, faire tourner devient multiplier, et additionner deux vibrations devient additionner deux flèches. Les calculs de trigonométrie, longs et piégeux, se réduisent à de l'algèbre.
+<!-- zone-niveau mecanicien-vibrations : Seconde → Terminale -->
+::: niveau Seconde
+Tout ce qui tourne ou vibre se décrit par une longueur et un angle : un bras de robot, une manivelle, une vibration.
+
+Deux vibrations de 3 µm et 4 µm, décalées d'un quart de tour, s'ajoutent comme deux vecteurs perpendiculaires. L'amplitude totale est donc l'hypoténuse : $\sqrt{3^2 + 4^2} = 5$ µm, et non 7 µm. Les complexes de Terminale ramènent ces calculs à de l'algèbre.
+:::
+
+::: niveau Première
+Tout ce qui tourne ou vibre se décrit par une longueur et un angle : un bras de robot, une manivelle, une vibration d'amplitude $A$.
+
+Deux vibrations de même fréquence, d'amplitudes 3 µm et 4 µm et décalées d'un quart de tour ($\frac{\pi}{2}$), s'ajoutent comme deux flèches perpendiculaires. L'amplitude totale est donc l'hypoténuse, $\sqrt{3^2 + 4^2} = 5$ µm, et non 7 µm. Avec les complexes de Terminale, faire tourner devient multiplier, et la trigonométrie devient de l'algèbre.
+:::
+
+::: niveau Terminale
+Tout ce qui tourne ou vibre se décrit par une longueur et un angle : un bras de robot, une manivelle, une vibration (amplitude et phase). Avec les complexes, faire tourner devient multiplier, et additionner deux vibrations devient additionner deux flèches. Les calculs de trigonométrie, longs et pleins de pièges, se réduisent à de l'algèbre.
+:::
 
 > **À retenir** : un complexe a deux écritures. La forme **algébrique** $a + ib$ sert à additionner ; la forme **exponentielle** $r e^{i\theta}$ sert à multiplier et à tourner.
 
@@ -111,7 +171,7 @@ Le **conjugué** de $z = a + ib$ est son symétrique par rapport à l'axe horizo
 
 $$z\,\bar{z} = (a + ib)(a - ib) = a^2 - i^2 b^2 = a^2 + b^2$$
 
-![1. z = 3 + 4i et son conjugué 3 − 4i, symétriques par rapport à l'axe réel ; z·z̄ = 9 + 16 = 25 = |z|². 2. Module 5 et argument 53,1° de z : cos θ = 3/5, sin θ = 4/5. 3. z² − 2z + 5 = 0 a Δ = −16 et deux racines conjuguées 1 + 2i et 1 − 2i, au-dessus et au-dessous de l'abscisse 1 du sommet de la parabole x² − 2x + 5](img/nombres-complexes-formules.svg)
+![1. z = 3 + 4i et son conjugué 3 − 4i, symétriques par rapport à l'axe réel ; z·z̄ = 9 + 16 = 25 = |z|². 2. Module 5 et argument ≈ 53,1° de z : cos θ = 3/5, sin θ = 4/5. 3. z² − 2z + 5 = 0 a Δ = −16 et deux racines conjuguées 1 + 2i et 1 − 2i, au-dessus et au-dessous de l'abscisse 1 du sommet de la parabole x² − 2x + 5](img/nombres-complexes-formules.svg)
 
 **Ce que cela représente.**
 
@@ -236,7 +296,7 @@ $$|z_1 z_2| = |11 - 2i| = \sqrt{121 + 4} = \sqrt{125} = 5\sqrt{5} \;✓$$
 
 Les modules se sont bien multipliés, comme les longueurs des flèches.
 
-![1. Les flèches z₁ = 3 + 4i et z₂ = 1 − 2i, et leur somme 4 + 2i, diagonale du parallélogramme. 2. Le produit 11 − 2i, de longueur 5√5 et d'angle −10,3°, et le quotient −1 + 2i, de longueur √5 et d'angle 116,6°](img/nombres-complexes-graphe-ex.svg)
+![1. Les flèches z₁ = 3 + 4i et z₂ = 1 − 2i, et leur somme 4 + 2i, diagonale du parallélogramme. 2. Le produit 11 − 2i, de longueur 5√5 et d'angle ≈ −10,3°, et le quotient −1 + 2i, de longueur √5 et d'angle ≈ 116,6°](img/nombres-complexes-graphe-ex.svg)
 
 **Sur le graphe.**
 
@@ -249,8 +309,8 @@ Les modules se sont bien multipliés, comme les longueurs des flèches.
 
   $$\cos(\arg z_2) = \frac{1}{\sqrt{5}} \text{ et } \sin(\arg z_2) = \frac{-2}{\sqrt{5}} \quad \text{donc} \quad \arg z_2 \approx -63{,}4°$$
 
-- **Produit.** Angle $53{,}1° + (-63{,}4°) = -10{,}3°$, longueur $5 \times \sqrt{5} \approx 11{,}2$ : la flèche de $11 - 2i$ pointe un peu sous l'axe.
-- **Quotient.** Angle $53{,}1° - (-63{,}4°) = 116{,}6°$, longueur $5/\sqrt{5} = \sqrt{5} \approx 2{,}2$ : la flèche de $-1 + 2i$ est en haut à gauche.
+- **Produit.** Angle $53{,}1° + (-63{,}4°) \approx -10{,}3°$, longueur $5 \times \sqrt{5} \approx 11{,}2$ : la flèche de $11 - 2i$ pointe un peu sous l'axe.
+- **Quotient.** Angle $53{,}1° - (-63{,}4°) \approx 116{,}6°$, longueur $5/\sqrt{5} = \sqrt{5} \approx 2{,}2$ : la flèche de $-1 + 2i$ est en haut à gauche.
 - **Interprétation.** Le panneau 2, à une échelle deux fois plus petite, montre que multiplier ajoute les angles et diviser les soustrait.
 
 # Pièges classiques
@@ -421,7 +481,7 @@ $$z^3 = 16\sqrt{2}\left(\cos\frac{\pi}{4} + i\sin\frac{\pi}{4}\right) = 16\sqrt{
 
 ```python run
 import cmath
-from math import pi, degrees
+from math import degrees
 
 z = complex(-2, 2)
 r, theta = cmath.polar(z)
@@ -446,7 +506,7 @@ print(f"z³ = {z**3}")
 
 Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'une flèche de longueur $R$ qui tourne à la vitesse $\omega$ (dessin 1). Comme toutes les flèches tournent ensemble, on peut les figer à l'instant $t = 0$ : on représente la vibration par la flèche complexe $R\,e^{i\varphi}$, son **amplitude complexe**.
 
-![1. Une flèche de longueur R tourne à la vitesse ω ; sa projection sur l'axe réel est la vibration x(t) = R cos(ωt + φ). 2. Les flèches des deux vibrations, 3 sur l'axe réel et −4i vers le bas, s'ajoutent en une flèche 3 − 4i de longueur 5 et d'angle −53,1°](img/nombres-complexes-vibrations.svg)
+![1. Une flèche de longueur R tourne à la vitesse ω ; sa projection sur l'axe réel est la vibration x(t) = R cos(ωt + φ). 2. Les flèches des deux vibrations, 3 sur l'axe réel et −4i vers le bas, s'ajoutent en une flèche 3 − 4i de longueur 5 et d'angle ≈ −53,1°](img/nombres-complexes-vibrations.svg)
 
 1. Donner l'amplitude complexe de $x_1$, puis celle de $x_2$ (on écrira $\sin(\omega t) = \cos(\omega t - 90°)$).
 2. Additionner les deux flèches et en déduire l'amplitude et la phase de la vibration totale.
@@ -470,7 +530,7 @@ Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'un
 
    Son angle donne la phase : $\cos\varphi = 0{,}6$ et $\sin\varphi = -0{,}8$, flèche vers le bas à droite, donc $\varphi \approx -53{,}1°$.
 
-   $$x(t) = 5\cos(\omega t - 53{,}1°)$$
+   $$x(t) \approx 5\cos(\omega t - 53{,}1°)$$
 
    Amplitude **5 µm**, comme avec les formules d'addition.
 
@@ -495,7 +555,7 @@ Pour $x_2$, la phase vaut $-\dfrac{\pi}{2}$ ; on développe avec $e^{-i\theta} =
 
 $$\underline{X_2} = 4\,e^{-i\frac{\pi}{2}} = 4\left(\cos\frac{\pi}{2} - i\sin\frac{\pi}{2}\right) = -4i$$
 
-**Étape 2, la somme.** Les vibrations ont la même pulsation, donc l'amplitude complexe de la somme est la somme des amplitudes complexes :
+**Étape 2, la somme.** Les vibrations ont la même pulsation : $x_1(t) + x_2(t) = \mathrm{Re}\big(\underline{X_1}\,e^{i\omega t}\big) + \mathrm{Re}\big(\underline{X_2}\,e^{i\omega t}\big) = \mathrm{Re}\big((\underline{X_1} + \underline{X_2})\,e^{i\omega t}\big)$, car la partie réelle d'une somme est la somme des parties réelles. L'amplitude complexe de la somme est donc la somme des amplitudes complexes :
 
 $$\underline{X} = 3 - 4i$$
 
@@ -509,28 +569,34 @@ $$\cos\varphi = \frac{3}{5} \qquad \sin\varphi = -\frac{4}{5}$$
 
 La calculatrice donne $\varphi \approx -53{,}1°$.
 
-**Conclusion.** $x(t) = 5\cos(\omega t - 53{,}1°)$ : amplitude 5 µm, comme avec les formules d'addition.
+**Conclusion.** $x(t) \approx 5\cos(\omega t - 53{,}1°)$ : amplitude 5 µm, comme avec les formules d'addition.
 
 :::
 
 ```python run
 import cmath
-from math import degrees
+from math import degrees, pi
 
-X = 3 + 4 * cmath.exp(-1j * cmath.pi / 2)  # somme des amplitudes complexes
-R, phi = cmath.polar(X)
-print(f"X = {X.real:.3f} {X.imag:+.3f} i ; R = {R:.2f} µm ; φ = {degrees(phi):.1f}°")
+AMPLITUDE_1 = 3  # µm, balourd : 3 cos(ωt)
+AMPLITUDE_2 = 4  # µm, moteur : 4 sin(ωt)
+PHASE_2 = -pi / 2  # sin(ωt) = cos(ωt − π/2)
+
+arrow_1 = AMPLITUDE_1 * cmath.exp(0j)
+arrow_2 = AMPLITUDE_2 * cmath.exp(1j * PHASE_2)
+total = arrow_1 + arrow_2
+amplitude, phase = cmath.polar(total)
+print(f"X = {total.real:.3f} {total.imag:+.3f} i ; R = {amplitude:.2f} µm ; φ ≈ {degrees(phase):.1f}°")
 ```
 
-![Les vibrations x₁ = 3 cos ωt (bleu), x₂ = 4 sin ωt (orange) et leur somme x = 5 cos(ωt − 53,1°) (vert), qui vaut 3 en ωt = 0 et culmine à 5 en ωt = 53,1°](img/nombres-complexes-graphe-ex3.svg)
+![Les vibrations x₁ = 3 cos ωt (bleu), x₂ = 4 sin ωt (orange) et leur somme x ≈ 5 cos(ωt − 53,1°) (vert), qui vaut 3 en ωt = 0 et culmine à 5 en ωt ≈ 53,1°](img/nombres-complexes-graphe-ex3.svg)
 
 **Sur le graphe.**
 
 - **Lien.** La vibration est la partie réelle de la flèche qui tourne : $x(t) = \mathrm{Re}\big((3 - 4i)\,e^{i\omega t}\big)$.
 - **En $\omega t = 0$.** La flèche est figée sur $3 - 4i$ : la courbe verte part de $\mathrm{Re}(3 - 4i) = 3$.
-- **En $\omega t = 53{,}1°$.** La flèche est couchée sur l'axe réel : la courbe atteint son maximum, $|3 - 4i| = 5$.
+- **En $\omega t \approx 53{,}1°$.** La flèche est couchée sur l'axe réel : la courbe atteint son maximum, $|3 - 4i| = 5$.
 - **Pointillés.** Les courbes $x_1$ et $x_2$, dont la somme point par point donne la courbe verte.
-- **Interprétation.** Le plan complexe et le graphe dans le temps disent la même chose : amplitude 5, retard 53,1°.
+- **Interprétation.** Le plan complexe et le graphe dans le temps disent la même chose : amplitude 5, retard d'environ 53,1°.
 
 # Ce qu'il faut retenir
 
