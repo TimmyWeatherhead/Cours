@@ -104,6 +104,11 @@ class TestTics(unittest.TestCase):
         thrice = twice + 'En effet, encore 5.\n'
         self.assertEqual(codes(self.review(thrice), hz.WARNING), ['tic-ia-frequent'])
 
+    def test_hidden_comment_lines_are_not_prose(self):
+        """Humaniseur : le « ! » des repères cachés `<!-- zone-niveau … -->` n'est pas compté comme un point d'exclamation."""
+        markers = ''.join(f'<!-- zone-niveau z{i} : Seconde → Terminale -->\n\nLe module vaut 5.\n\n' for i in range(4))
+        self.assertEqual(self.review(markers), [])
+
     def test_phrase_with_lookalike_is_not_a_tic(self):
         """Humaniseur : « de plus en plus », « en somme de deux termes » ne sont pas des connecteurs creux."""
         self.assertEqual(self.review('Le signal tourne de plus en plus vite. On prend la somme de deux termes.\n'), [])
