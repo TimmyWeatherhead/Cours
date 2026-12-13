@@ -823,6 +823,142 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "15d18e5d18cd",
         "invariants": "322b61ff08f0"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1 (réécriture, 13/12/2026) : texte adapté au niveau ajouté dans « Ce que la notion représente », 3 zones 3ème → Première (triangle-limite-90, angle-longueur-arc, point-image-cos-sin) ; variante Première = texte d'origine inchangé. Programmes relus : cycle 4 2020 (cos, sin, tan dans le triangle rectangle), annexe Seconde 2026 (ni radian, ni enroulement, ni cercle trigonométrique : variantes Seconde annoncent ces notions pour la Première), annexe Première 2026 partie Trigonométrie.",
+        "fingerprint": "cd3b308cffb4",
+        "invariants": "776e459179b4"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2 (exactitude) : valeurs refaites en Python : 180/π ≈ 57,30 ; cos(2π/3) = −0,5 ; sin(2π/3) ≈ 0,866 ; cos 60° = 0,5 ; sin 60° ≈ 0,87 ; 3000 tr/min = 50 tr/s ; 2π ≈ 6,28. « ≈ » devant chaque arrondi. Erreur avérée corrigée : la ligne Programme officiel citait « fonctions cosinus et sinus », absentes de l'annexe Première 2026 (BO n° 14) ; remplacé par « valeurs remarquables », qui y figure. Signalé, non modifié : la sous-partie « Quand le point tourne sans arrêt… fonctions » (courbes, périodicité) est hors programme de Première 2026.",
+        "fingerprint": "cd3b308cffb4",
+        "invariants": "776e459179b4"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3 (lecture de l'élève) : variantes 3ème sans radian ni « réel » (périmètre 2πr, proportionnalité, repère, Pythagore/trigonométrie du triangle rectangle) ; variantes Seconde avec repère orthonormé et lignes trigonométriques ; paragraphes ≤ 60 mots (deux paragraphes découpés) ; aucune consigne suspecte dans les textes lus. check_format : plus d'erreur hors passes à refaire des autres agents.",
+        "fingerprint": "cd3b308cffb4",
+        "invariants": "776e459179b4"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Correction ciblée hors programme : sous-partie fonctions cos/sin renommée « Ouverture : ... deviendront des fonctions en Terminale » + phrase « Ce prolongement est étudié en Terminale » (vérifié : annexe spécialité terminale 2019, BO spécial n°8 du 25/07/2019, section « Fonctions sinus et cosinus »), tag « fonctions cosinus et sinus » remplacé par « cosinus et sinus d'un réel » (programme Première 2026), résumé ajusté. Rien d'autre changé.",
+        "fingerprint": "73b2b20fe542",
+        "invariants": "66aba8fb8630"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 : ligne Programme officiel conforme à l'annexe Première 2026 (BO n° 14, MENE2602917A : cercle trigonométrique, longueur d'arc, radian, enroulement, cos/sin d'un réel, valeurs remarquables ; pas de fonctions cos/sin). Zones niveau : 3ème conforme au cycle 4 2020 (triangle rectangle, radian renvoyé à la Première) ; Seconde conforme à l'annexe Seconde 2026 (ni radian ni cercle trigonométrique, renvoyés à la Première). Ouverture Terminale : intitulé « Fonctions sinus et cosinus » du BO spécial n° 8 de 2019 exact ; période 2π non écrite dans ce programme mais vraie et cohérente avec les courbes représentatives. Aucune correction du cours ; registre complété (seconde-2026, premiere-specialite-2026, terminale-specialite-2019).",
+        "fingerprint": "73b2b20fe542",
+        "invariants": "66aba8fb8630"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 4 blocs python run extraits et passés à tools/check_python.py puis exécutés isolés (-I -W error) deux fois : aucune erreur, sortie stable, modules math seuls (Pyodide OK). Les nouvelles zones niveau (triangle-limite-90, angle-longueur-arc, point-image-cos-sin) n'ont pas de bloc Python.",
+        "fingerprint": "9d4bfbc4bac0",
+        "invariants": "9772336fa272"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : 314,2 rad/s, 3,14 m/s, 188,5 m/min, 20 ms ; 1,571 / 150° / 4,712 rad ; trous (±20 ; ±34,64) ; 151,8 rad/s, 6,07 m/s, 580 tr/min, 0,4, 114,8 m/min, 54,9 à 76,8 mm : identiques au texte, aux démonstrations et aux dessins. Valeurs des zones vérifiées : 180/π ≈ 57,30 ; cos(2π/3) = −0,5 ; sin(2π/3) ≈ 0,866 ; 3000 tr/min = 50 tr/s ; 2π ≈ 6,28. Corrigé : ≈ devant 3,14 mm et 1,57 mm (arcs), ≈ 1,57 m/s, 3,14 × 60 (= 188,4) remplacé par 3,1416 × 60 ≈ 188,5, « environ » dans la conclusion de l'exercice 3.",
+        "fingerprint": "9d4bfbc4bac0",
+        "invariants": "9772336fa272"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : blocs 1 et 4 réécrits (noms anglais explicites, constantes SECONDS_PER_MINUTE, MM_PER_M, MS_PER_S, bornes de Vc nommées au lieu de 100_000/140_000, plus d'affectation multiple sur une ligne, une étape par ligne dans l'ordre de la démonstration), lignes de print coupées sous 79 caractères (PEP 8) dans les blocs 3 et 4 ; sortie inchangée. Pas de numpy, pas de division par zéro ni de boucle non bornée.",
+        "fingerprint": "9d4bfbc4bac0",
+        "invariants": "9772336fa272"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral : toutes les valeurs recalculées en Python (180/π ≈ 57,3 ; π/2 ≈ 1,571 ; 100π ≈ 314,2 ; v = 0,010 × 100π = π ≈ 3,14 m/s ; π × 60 ≈ 188,5 m/min ; cos(30 rad) ≈ 0,154 ; 151,8 rad/s, 6,07 m/s, 580 tr/min, 114,8 m/min, 54,9 et 76,8 mm ; 20√3 ≈ 34,64), toutes justes. Corrigé : étape 2 de l'exemple écrite v = 0,010 × 100π = π pour justifier le 3,1416 de l'étape 3 ; « ≈ » ajouté devant les valeurs arrondies (coordonnées de π/6 et reflets, avec la valeur exacte (√3/2 ; 1/2), tableau des trous ±34,64, 314 rad/s, 314,2 rad par seconde, 188,5 m/min).",
+        "fingerprint": "1feb26032c4a",
+        "invariants": "76a08a54c44a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : trois démonstrations directes (exercices 1 à 3) avec type nommé, données, étapes justifiées, conclusion qui répond ; zones niveau 3ème/Seconde/Première conformes (radian et cercle trigonométrique annoncés comme notions de Première, cos/sin d'un réel définis par l'enroulement en Première). Corrigé : la parité des fonctions cosinus et sinus, hors programme de Première 2026, est renvoyée à la Terminale. Reste à faire (non bloquant) : les formules du cours (π rad = 180°, ℓ = rθ, cos²+sin² = 1, angles associés) sont justifiées en ligne mais sans bloc demonstration sourcé ; aucune source officielle de Première 2026 vérifiée n'a été ajoutée.",
+        "fingerprint": "1feb26032c4a",
+        "invariants": "76a08a54c44a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : exemple refait par Vc = πDN/1000 = 60π ≈ 188,5 ; durée d'un tour 60/3000 s = 20 ms = 2π/(100π) ; exercice 3 par le rapport des diamètres (1450 × 80/200 = 580 tr/min exactement) ; bornes de diamètre par 100/114,8 × 63 ≈ 54,9 ; Pythagore sur le trou 1 (400 + 1200 = 1600) ; angles associés vérifiés sur π/6 et 2π/3 ; homogénéité de v = rω (m × rad/s = m/s). Aucune autre erreur.",
+        "fingerprint": "1feb26032c4a",
+        "invariants": "76a08a54c44a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution (contrôle après réécriture de l'exemple travaillé) : les 4 blocs python run tournent sans erreur ni avertissement, isolés, sortie identique d'une exécution à l'autre (check_format.py, contrôle python sans constat). Aucune correction.",
+        "fingerprint": "1feb26032c4a",
+        "invariants": "76a08a54c44a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : exemple travaillé omega 314.2 rad/s = 100π ≈ 314,2, v 3.14 m/s = π ≈ 3,14, 188.5 m/min = π × 60 ≈ 188,5, tour 20 ms (panneau 2) ; ex. 1 1,571 / 150° / 4,712 ; ex. 2 ±34,64 (≈ du tableau et 20√3) ; ex. 3 151,8 ; 6,07 ; 580 ; 0,40 ; 114,8 ; 54,9 à 76,8 : tout concorde avec texte, démonstrations et légendes. Aucune correction.",
+        "fingerprint": "1feb26032c4a",
+        "invariants": "76a08a54c44a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : noms anglais clairs, constantes nommées (SECONDS_PER_MINUTE, MM_PER_M, MS_PER_S), une étape par ligne dans l'ordre des étapes 1 à 4, PEP 8, pas de numpy, pas de division par zéro ni boucle ouverte. Aucune correction.",
+        "fingerprint": "1feb26032c4a",
+        "invariants": "76a08a54c44a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1 : 10 dessins rendus en PNG (Chrome headless) et lus un à un ; valeurs, angles (1 rad, 18°, 60°, 2π/3), échelles et lectures concordent avec le texte et les calculs (54,9 / 76,8 / 114,8, 6,07, 580, 34,64). Ajout de « ≈ » devant les valeurs arrondies des étiquettes et des <title> : radians-graphe-ex (≈ 1,57 / ≈ 3,14 m/s, ω ≈ 314,2), radians-graphe-ex1 (≈ 1,571 / 2,618 / 4,712), radians-graphe-ex2 (≈ ±34,64), radians-graphe-ex3 (≈ 54,9 / 76,8 / 114,8), radians-poulies (v ≈ 6,07 m/s, ≈ 580 tr/min), radians-symetries (≈ (±0,87 ; ±0,5)), radians-vitesse (≈ 0,314 rad, ≈ 3,14 / 1,57 mm et m/s). Aucun chevauchement ni débordement après ajout. Texte du cours non modifié.",
+        "fingerprint": "1feb26032c4a",
+        "invariants": "76a08a54c44a",
+        "drawings": "85dbba8878bc"
       }
     ],
     "mathematiques/fil-3-trigonometrie/transmissions-engrenages-vibrations.md": [

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Vc = π D × 580 / 1000 en fonction du diamètre D de 0 à 100 mm ; bande 100 à 140 m/min ; 63 mm donne 114,8 m/min ; diamètres admis de 54,9 à 76,8 mm</title>
+<title id="t">Vc = π D × 580 / 1000 en fonction du diamètre D de 0 à 100 mm ; bande 100 à 140 m/min ; 63 mm donne ≈ 114,8 m/min ; diamètres admis de ≈ 54,9 à ≈ 76,8 mm</title>
 <rect x="1" y="1" width="818" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <rect x="100.0" y="144.0" width="620" height="56.0" fill="#059669" fill-opacity="0.15"/>
@@ -32,13 +32,13 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="112.4" y="136.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">plage conseillée : 100 à 140 m/min</text>
 <line x1="440.3" y1="340.0" x2="440.3" y2="200.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="4 3"/>
 <circle cx="440.3" cy="200.0" r="5" fill="#059669"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.25600000000003" y="374.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">54,9</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.25600000000003" y="374.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">≈ 54,9</text>
 <line x1="576.3" y1="340.0" x2="576.3" y2="144.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="4 3"/>
 <circle cx="576.3" cy="144.0" r="5" fill="#059669"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576.346" y="374.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">76,8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576.346" y="374.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">≈ 76,8</text>
 <line x1="490.6" y1="340.0" x2="490.6" y2="179.3" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
 <circle cx="490.6" cy="179.3" r="7" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.6" y="167.28868621296056" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">Ø 63 : 114,8 m/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.6" y="167.28868621296056" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">Ø 63 : ≈ 114,8 m/min</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="633.2" y="88.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">Vc = π D × 580 / 1000</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="404" font-size="14" fill="#374151" text-anchor="middle">À 580 tr/min, la vitesse de coupe est proportionnelle au diamètre.</text>
 </svg>
