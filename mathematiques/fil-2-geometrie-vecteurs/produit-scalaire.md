@@ -16,6 +16,32 @@ resume: Le produit scalaire mesure combien d'un vecteur agit dans la direction d
 
 ## L'ombre d'un vecteur sur un autre
 
+<!-- zone-niveau ombre-produit-scalaire : 3ème → Première -->
+::: niveau 3ème
+Un vérin pousse un chariot de biais par rapport au rail. On dessine sa force par une flèche qui avance de 3 le long du rail et monte de 4. Si on l'éclaire perpendiculairement au rail, son **ombre** sur le rail mesure 3 : c'est la partie de la poussée qui fait avancer le chariot.
+
+Par Pythagore, la flèche mesure :
+
+$$\sqrt{3^2 + 4^2} = \sqrt{25} = 5$$
+
+On pose sur le rail une flèche de longueur 5. On multiplie la longueur de l'ombre par la longueur de cette flèche :
+
+$$3 \times 5 = 15$$
+
+Ce **nombre** sera appelé en Première le **produit scalaire** des deux flèches. Il est nul si les flèches sont perpendiculaires : l'ombre n'est plus qu'un point.
+:::
+
+::: niveau Seconde
+Un vérin pousse un chariot de biais : sa force est le vecteur $\vec{u}(3 \,; 4)$, le rail suit le vecteur $\vec{v}(5 \,; 0)$. Éclairée perpendiculairement au rail, la flèche de $\vec{u}$ laisse sur le rail une **ombre** de longueur 3 : c'est la partie utile de la poussée.
+
+On multiplie la longueur de l'ombre par la norme de $\vec{v}$ :
+
+$$3 \times \lVert\vec{v}\rVert = 3 \times 5 = 15$$
+
+Ce **nombre** (pas un vecteur) s'appelle le **produit scalaire** $\vec{u} \cdot \vec{v}$ ; il est étudié en Première. Il est positif quand les vecteurs vont dans le même sens, nul quand ils sont perpendiculaires, négatif quand ils vont plutôt en sens contraire.
+:::
+
+::: niveau Première
 Un vérin pousse un chariot, mais pas tout à fait dans la direction du rail. Quelle part de sa poussée fait réellement avancer le chariot ? On éclaire la flèche de la force perpendiculairement au rail : son **ombre** sur le rail est la partie utile. Cette ombre s'appelle la **projection orthogonale** de la force sur la direction du rail.
 
 Le **produit scalaire** $\vec{u} \cdot \vec{v}$ est la longueur de l'ombre de $\vec{u}$ sur $\vec{v}$, multipliée par la longueur de $\vec{v}$. C'est un **nombre**, pas une flèche :
@@ -23,6 +49,7 @@ Le **produit scalaire** $\vec{u} \cdot \vec{v}$ est la longueur de l'ombre de $\
 - il est grand quand les deux vecteurs vont dans le même sens ;
 - il est nul quand ils sont perpendiculaires (l'ombre se réduit à un point) ;
 - il est négatif quand ils vont plutôt en sens contraire (l'ombre tombe derrière).
+:::
 
 ::: facile
 Un vérin pousse un chariot de biais.
@@ -34,9 +61,36 @@ Le résultat est un **nombre**.
 
 ## Deux façons de le calculer
 
+<!-- zone-niveau deux-calculs : 3ème → Première -->
+::: niveau 3ème
+Reprenons la flèche de longueur 5 penchée d'un angle $\theta$ sur le rail. L'ombre est le côté adjacent à l'angle $\theta$ dans un triangle rectangle d'hypoténuse 5 : elle vaut $5 \cos\theta$. Ici l'ombre mesure 3, donc :
+
+$$\cos\theta = \frac{3}{5} = 0{,}6$$
+
+La calculatrice donne $\theta \approx 53{,}1°$.
+
+Autre calcul, avec les écarts : on multiplie les écarts en X entre eux, ceux en Y entre eux, et on additionne.
+
+$$3 \times 5 + 4 \times 0 = 15$$
+
+On retrouve $3 \times 5 = 15$ : les deux calculs donnent le même nombre.
+:::
+
+::: niveau Seconde
+La norme de $\vec{u}(3 \,; 4)$ vaut $\lVert\vec{u}\rVert = \sqrt{3^2 + 4^2} = 5$. Si $\theta$ est l'angle entre $\vec{u}$ et $\vec{v}$, l'ombre est le côté adjacent du triangle rectangle d'hypoténuse $\lVert\vec{u}\rVert$ : elle vaut $\lVert\vec{u}\rVert\cos\theta$, ici 3.
+
+Avec les coordonnées dans une base orthonormée, on multiplie les abscisses entre elles, les ordonnées entre elles, et on additionne :
+
+$$3 \times 5 + 4 \times 0 = 15$$
+
+On retrouve le même nombre. En Première, cette égalité sert à **trouver un angle** à partir de coordonnées.
+:::
+
+::: niveau Première
 Avec l'angle $\theta$ entre les deux vecteurs, la longueur de l'ombre vaut $\lVert\vec{u}\rVert\cos\theta$ : c'est le côté adjacent du triangle rectangle, vu au [fil 3](../fil-3-trigonometrie/trigonometrie-triangle.md).
 
 Avec les coordonnées dans une base orthonormée, le calcul est encore plus simple : on multiplie les abscisses entre elles, les ordonnées entre elles, et on additionne. Les deux calculs donnent le même nombre. C'est cette égalité qui permet de **trouver un angle** à partir de coordonnées.
+:::
 
 ::: facile
 On calcule le produit scalaire de 2 façons.
@@ -47,7 +101,26 @@ Les 2 façons donnent le même nombre.
 
 ## Perpendiculaires : produit nul
 
+<!-- zone-niveau orthogonalite-produit-nul : 3ème → Première -->
+::: niveau 3ème
+Faisons tourner la flèche jusqu'à la verticale : elle monte de 5 sans avancer, elle est perpendiculaire au rail. Son ombre sur le rail se réduit à un point, de longueur 0. Avec les écarts, le calcul le confirme :
+
+$$0 \times 5 + 5 \times 0 = 0$$
+
+En Première, on démontre l'inverse : si ce calcul donne 0 (avec des flèches de longueur non nulle), les deux flèches forment un **angle droit**.
+:::
+
+::: niveau Seconde
+Si $\vec{u}$ et $\vec{v}$ sont perpendiculaires, l'ombre est réduite à un point. Avec $\vec{u}(0 \,; 5)$ et $\vec{v}(5 \,; 0)$ :
+
+$$0 \times 5 + 5 \times 0 = 0$$
+
+En Première, on démontre la réciproque : un produit scalaire nul entre vecteurs non nuls prouve un **angle droit**. C'est un test aussi rapide que celui de colinéarité vu en Seconde, $x\,y' - y\,x' = 0$.
+:::
+
+::: niveau Première
 Si $\vec{u}$ et $\vec{v}$ sont perpendiculaires, l'ombre est nulle : $\vec{u} \cdot \vec{v} = 0$. Réciproquement, un produit scalaire nul (entre vecteurs non nuls) prouve un angle droit. C'est le test d'orthogonalité le plus rapide qui soit : deux multiplications et une addition.
+:::
 
 ::: facile
 2 vecteurs forment un angle droit.
@@ -58,7 +131,26 @@ Ce calcul prouve un **angle droit**.
 
 ## Al-Kashi : Pythagore pour tous les triangles
 
-Dans un triangle quelconque, la **loi d'Al-Kashi** dit de combien le carré du troisième côté s'écarte de la somme des deux autres carrés. L'écart est un produit scalaire. Quand l'angle est droit, l'écart est nul : on retrouve [Pythagore](pythagore-controle-equerre.md).
+<!-- zone-niveau al-kashi-ecart-pythagore : 3ème → Première -->
+::: niveau 3ème
+Dans le triangle de côtés $AB = 6$, $AC = 7$ et $BC = 10$, on compare comme avec [Pythagore](pythagore-controle-equerre.md) :
+
+$$6^2 + 7^2 = 36 + 49 = 85 \qquad 10^2 = 100$$
+
+Comme $100 \neq 85$, l'angle en $A$ n'est pas droit ; ici il est plus grand qu'un angle droit. L'écart vaut $100 - 85 = 15$. En Première, la **loi d'Al-Kashi** calcule cet écart pour tous les triangles et en tire l'angle.
+:::
+
+::: niveau Seconde
+Dans un triangle quelconque, le carré du troisième côté n'est plus égal à la somme des deux autres carrés. Pour le triangle $AB = 6$, $AC = 7$, $BC = 10$ :
+
+$$BC^2 - (AB^2 + AC^2) = 100 - 85 = 15$$
+
+La **loi d'Al-Kashi**, vue en Première, donne cet écart pour tous les triangles à partir des longueurs $AB$, $AC$ et de l'angle en $A$ ; il est positif ici car l'angle en $A$ est obtus. Quand l'angle est droit, l'écart est nul : on retrouve [Pythagore](pythagore-controle-equerre.md).
+:::
+
+::: niveau Première
+Dans un triangle quelconque, la **loi d'Al-Kashi** dit de combien le carré du troisième côté s'écarte de la somme des deux autres carrés. L'écart vaut $-2$ fois le produit scalaire $\overrightarrow{AB} \cdot \overrightarrow{AC}$ : pour le triangle 6-7-10, $BC^2 - (AB^2 + AC^2) = 15 = -2 \times (-7{,}5)$. Quand l'angle est droit, l'écart est nul : on retrouve [Pythagore](pythagore-controle-equerre.md).
+:::
 
 ```mermaid
 flowchart TB
@@ -101,7 +193,7 @@ $$\cos\theta = \frac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert \, \lVert\vec{v}
 
 - **Interprétation.** Les deux calculs donnent le même nombre : c'est ce qui permet de trouver l'angle.
 
-![Le vecteur u = (3 ; 4) et le vecteur v = (5 ; 0) ; l'ombre de u sur v mesure 3 ; l'angle entre eux vaut 53,1° ; u · v = 3 × 5 = 15](img/ps-projection.svg)
+![Le vecteur u = (3 ; 4) et le vecteur v = (5 ; 0) ; l'ombre de u sur v mesure 3 ; l'angle entre eux vaut ≈ 53,1° ; u · v = 3 × 5 = 15](img/ps-projection.svg)
 
 ## Le signe du produit scalaire
 
@@ -111,10 +203,10 @@ $$\vec{u} \perp \vec{v} \iff \vec{u} \cdot \vec{v} = 0$$
 
 - **Données.** Le dessin garde $\vec{v} = (5 \,; 0)$ et fait tourner $\vec{u}$, de longueur 5.
 - **Méthode.** On lit l'ombre de $\vec{u}$ et on la multiplie par 5 : $\vec{u} \cdot \vec{v} = 5 \times \text{ombre}$.
-- **Résultat.** À 53,1°, ombre 3 et produit $+15$ ; à 90°, $\vec{u} = (0 \,; 5)$ et produit $0$ ; à 126,9°, $\vec{u} = (-3 \,; 4)$ et produit $-15$.
+- **Résultat.** À $\theta \approx 53{,}1°$, ombre 3 et produit $+15$ ; à 90°, $\vec{u} = (0 \,; 5)$ et produit $0$ ; à $\theta \approx 126{,}9°$, $\vec{u} = (-3 \,; 4)$ et produit $-15$.
 - **Interprétation.** Le signe dit si l'angle est aigu, droit ou obtus.
 
-![Trois positions de u (longueur 5) face à v = (5 ; 0) : angle 53,1°, ombre +3, produit +15 ; angle 90°, ombre nulle, produit 0 ; angle 126,9°, ombre −3, produit −15](img/ps-signe.svg)
+![Trois positions de u (longueur 5) face à v = (5 ; 0) : angle ≈ 53,1°, ombre +3, produit +15 ; angle 90°, ombre nulle, produit 0 ; angle ≈ 126,9°, ombre −3, produit −15](img/ps-signe.svg)
 
 ## La loi d'Al-Kashi
 
@@ -132,7 +224,7 @@ $$BC^2 = AB^2 + AC^2 - 2\,AB \times AC \cos\widehat{A}$$
 
 - **Interprétation.** Le cosinus est négatif : l'angle est obtus. C'est l'angle annoncé dans le chapitre [Pythagore](pythagore-controle-equerre.md) pour le triangle 6-7-10.
 
-![Le triangle 6-7-10 : angle en A de 100,3° ; à côté, les aires 36 + 49 = 85 et le carré de 100 ; l'écart de 15 est le terme de correction d'Al-Kashi](img/ps-alkashi.svg)
+![Le triangle 6-7-10 : angle en A ≈ 100,3° ; à côté, les aires 36 + 49 = 85 et le carré de 100 ; l'écart de 15 est le terme de correction d'Al-Kashi](img/ps-alkashi.svg)
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -173,7 +265,7 @@ $$\cos\theta = \frac{600}{500 \times 1{,}5} = 0{,}8 \qquad \theta \approx 36{,}9
 
 Le vérin n'utilise que 80 % de sa poussée pour faire avancer le plateau.
 
-![La force F = (400 ; 300) N inclinée de 36,9° sur le rail ; sa projection de 400 N le long du déplacement d = 1,5 m ; la composante de 300 N perpendiculaire au rail](img/ps-graphe-ex.svg)
+![La force F = (400 ; 300) N inclinée de ≈ 36,9° sur le rail ; sa projection de 400 N le long du déplacement d = 1,5 m ; la composante de 300 N perpendiculaire au rail](img/ps-graphe-ex.svg)
 
 **Sur le graphe.**
 
@@ -247,18 +339,31 @@ $$\vec{a} \cdot \vec{b} = 2 \times 5 + 5 \times (-2) = 10 - 10 = 0$$
 :::
 
 ```python run
-from math import sqrt, acos, degrees
-u, v, a, b = (1, 2), (3, 1), (2, 5), (5, -2)
-dot = lambda p, q: p[0] * q[0] + p[1] * q[1]
-cos_t = dot(u, v) / (sqrt(dot(u, u)) * sqrt(dot(v, v)))
-print(f"cos θ = {cos_t:.3f} ; θ = {degrees(acos(cos_t)):.0f}° ; a · b = {dot(a, b)}")
+from math import acos, degrees, sqrt
+
+
+def dot(first, second):
+    """Dot product from coordinates: x x' + y y'."""
+    return first[0] * second[0] + first[1] * second[1]
+
+
+u, v = (1, 2), (3, 1)
+a, b = (2, 5), (5, -2)
+
+dot_uv = dot(u, v)
+norm_u = sqrt(dot(u, u))
+norm_v = sqrt(dot(v, v))
+cos_theta = dot_uv / (norm_u * norm_v)
+theta_degrees = degrees(acos(cos_theta))
+
+print(f"cos θ = {cos_theta:.3f} ; θ = {theta_degrees:.0f}° ; a · b = {dot(a, b)}")
 ```
 
 ![1. Les vecteurs u = (1 ; 2) et v = (3 ; 1), séparés de 45°. 2. Les vecteurs a = (2 ; 5) et b = (5 ; −2), à angle droit](img/ps-graphe-ex1.svg)
 
 **Sur le graphe.**
 
-- **Panneau 1.** $\vec{u}$ fait environ 63,4° avec l'horizontale, $\vec{v}$ environ 18,4° : l'écart vaut bien 45°.
+- **Panneau 1.** $\vec{u}$ fait $\approx 63{,}4°$ avec l'horizontale, $\vec{v}$ $\approx 18{,}4°$ : l'écart vaut bien 45°.
 - **Panneau 2.** $\vec{b}$ est $\vec{a}$ tourné d'un quart de tour : on échange les coordonnées et on change un signe.
 - **Interprétation.** D'où l'angle droit, et le produit scalaire nul.
 
@@ -314,25 +419,31 @@ $$BC = \sqrt{36 + 49} = \sqrt{85} \approx 9{,}22$$
 :::
 
 ```python run
-from math import sqrt, acos, degrees
-AB, AC, BC = 6, 7, 10
-cos_A = (AB**2 + AC**2 - BC**2) / (2 * AB * AC)
-print(f"cos A = {cos_A:.3f} ; A = {degrees(acos(cos_A)):.1f}° ; BC pour 90° : {sqrt(AB**2 + AC**2):.2f} dm")
+from math import acos, degrees, sqrt
+
+side_ab, side_ac, side_bc = 6, 7, 10  # dm
+
+cos_a = (side_ab**2 + side_ac**2 - side_bc**2) / (2 * side_ab * side_ac)
+angle_a = degrees(acos(cos_a))
+right_angle_bc = sqrt(side_ab**2 + side_ac**2)
+
+print(f"cos A = {cos_a:.3f} ; A = {angle_a:.1f}°")
+print(f"BC pour 90° : {right_angle_bc:.2f} dm")
 ```
 
-![L'écartement BC en fonction de l'angle A de l'articulation, de 0° à 180° : BC = √(85 − 84 cos A) ; à 90°, BC = 9,22 dm ; BC = 10 dm correspond à 100,3°](img/ps-graphe-ex2.svg)
+![L'écartement BC en fonction de l'angle A de l'articulation, de 0° à 180° : BC = √(85 − 84 cos A) ; à 90°, BC ≈ 9,22 dm ; BC = 10 dm correspond à A ≈ 100,3°](img/ps-graphe-ex2.svg)
 
 **Sur le graphe.**
 
 - **Courbe.** Elle part de $BC = 1$ dm (barres repliées, $7 - 6$) et monte jusqu'à $BC = 13$ dm (barres alignées, $6 + 7$).
-- **Lectures.** À 90°, $BC = 9{,}22$ dm ; la lecture 10 dm correspond à 100,3°.
+- **Lectures.** À 90°, $BC \approx 9{,}22$ dm ; la lecture 10 dm correspond à $\widehat{A} \approx 100{,}3°$.
 - **Interprétation.** Plus l'articulation s'ouvre, plus l'écartement grandit.
 
 ## Exercice 3 — Effort d'avance et effort d'écartement en contournage (exercice pivot : usinage)
 
-**Énoncé.** En contournage, la fraise avance selon la direction $\vec{e} = (0{,}8 \,; 0{,}6)$, un vecteur de longueur 1 (inclinaison de 36,9°). La pièce subit l'effort de coupe $\vec{F} = (300 \,; -100)$ N.
+**Énoncé.** En contournage, la fraise avance selon la direction $\vec{e} = (0{,}8 \,; 0{,}6)$, un vecteur de longueur 1 (inclinaison $\approx 36{,}9°$). La pièce subit l'effort de coupe $\vec{F} = (300 \,; -100)$ N.
 
-![Une pièce bridée, la fraise qui avance selon la direction e inclinée de 36,9°, et l'effort de coupe F sur la pièce](img/ps-usinage.svg)
+![Une pièce bridée, la fraise qui avance selon la direction e inclinée de ≈ 36,9°, et l'effort de coupe F sur la pièce](img/ps-usinage.svg)
 
 1. Calculer la composante de $\vec{F}$ dans la direction de l'avance.
 2. Calculer la composante perpendiculaire à l'avance. Que représente-t-elle ?
@@ -394,12 +505,22 @@ $$F_b = 2 \times 260 = 520$$
 :::
 
 ```python run
-from math import hypot
-F, e = (300, -100), (0.8, 0.6)
-Fa = F[0]*e[0] + F[1]*e[1]
-Fp = (hypot(*F)**2 - Fa**2) ** 0.5
-print(f"composante d'avance : {Fa:.0f} N ; écartement : {Fp:.0f} N")
-print(f"puissance d'avance : {(Fa + 120) * 0.2:.0f} W ; bridage : {2 * Fp:.0f} N")
+from math import sqrt
+
+force = (300, -100)  # N
+feed_direction = (0.8, 0.6)  # unit vector
+FRICTION = 120  # N
+FEED_SPEED = 0.2  # m/s
+SAFETY_FACTOR = 2
+
+feed_force = force[0] * feed_direction[0] + force[1] * feed_direction[1]
+force_norm_squared = force[0]**2 + force[1]**2
+side_force = sqrt(force_norm_squared - feed_force**2)
+feed_power = (feed_force + FRICTION) * FEED_SPEED
+clamping_force = SAFETY_FACTOR * side_force
+
+print(f"composante d'avance : {feed_force:.0f} N ; écartement : {side_force:.0f} N")
+print(f"puissance d'avance : {feed_power:.0f} W ; bridage : {clamping_force:.0f} N")
 ```
 
 ![L'effort F = (300 ; −100) N décomposé selon la direction d'avance e : composante d'avance 180 N, composante d'écartement 260 N, à angle droit](img/ps-graphe-ex3.svg)

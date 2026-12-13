@@ -13297,6 +13297,115 @@
         "findings": "Lecture du code : inchangé depuis la vérification du fil.",
         "fingerprint": "e74699d70262",
         "invariants": "90a14b4b5315"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 4 zones ajoutées dans « Ce que la notion représente », de 3ème à Première : ombre-produit-scalaire, deux-calculs, orthogonalite-produit-nul, al-kashi-ecart-pythagore ; variante Première = texte d'origine. 3ème : flèches et écarts, Pythagore, cosinus d'un angle aigu, pas de vecteur ; Seconde : vecteurs, norme, coordonnées, colinéarité par x y' - y x' (projet d'aménagement du programme de seconde 2025, education.gouv.fr : pas de produit scalaire, annoncé en Première). Valeurs reprises du cours et vérifiées en Python : u(3 ; 4), v(5 ; 0), norme 5, ombre 3, produit 15, cos 0,6, angle ≈ 53,1° ; u(0 ; 5) produit 0 ; triangle 6-7-10 : 85, 100, écart 15. Paragraphes de 60 mots au plus, fractions en blocs $$, ligne vide avant ::: après $$. Reste du cours inchangé.",
+        "fingerprint": "309060a5b378",
+        "invariants": "e9d879f9625a"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 : zones niveau 3ème/Seconde/Première et ligne Programme officiel confrontées aux annexes. 3e (cycle4-2020) : Pythagore et cosinus du triangle rectangle, pas de vecteur, conforme (ressource Éduscol, annexe 3 non lisible en entier). Seconde 2026 (annexe 515402) : vecteurs, norme, base orthonormée, coordonnées, colinéarité par déterminant, cosinus du triangle rectangle ; ni produit scalaire ni Al-Kashi, conforme. Première 2026 (annexe 515408) : projection orthogonale, cosinus, base orthonormée, orthogonalité, Al-Kashi, angles et longueurs, ligne Programme officiel exacte. Aucun texte modifié ; registre mis à jour (verified, notes). Signalé : cycle4-2026 dit 3e à la rentrée 2026 alors que cycle4-2020 garde la 3e jusqu'en 2027-2028.",
+        "fingerprint": "309060a5b378",
+        "invariants": "e9d879f9625a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 3 blocs python run (exercices 1, 2, 3) exécutés isolés deux fois par tools/check_python.py et python3 -I -W error : aucune erreur ni avertissement, sorties identiques d'une exécution à l'autre ; modules math seulement (disponibles dans Pyodide), aucun appel interdit. Les 4 zones niveau n'ont pas de bloc Python.",
+        "fingerprint": "487f539d3019",
+        "invariants": "e6eb21667e33"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : ex. 1 cos θ = 0,707 (√2/2), θ = 45°, a·b = 0 ; ex. 2 cos A = -0,179, A = 100,3°, BC = 9,22 dm ; ex. 3 180 N, 260 N, 60 W, 520 N : identiques au texte, aux démonstrations et aux légendes des dessins, mêmes arrondis et unités. Valeurs des zones niveau vérifiées à la main (norme 5, ombre 3, produit 15, cos θ = 0,6, θ ≈ 53,1°, produit nul, 85/100/écart 15) : justes. Texte non modifié.",
+        "fingerprint": "487f539d3019",
+        "invariants": "e6eb21667e33"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : les 3 blocs réécrits sans changer la sortie : lambda remplacée par une fonction dot documentée, noms explicites (cos_theta, side_ab, feed_force, side_force…), une étape par ligne dans l'ordre de la démonstration, constantes nommées FRICTION, FEED_SPEED, SAFETY_FACTOR, ex. 3 calcule la norme au carré comme la démonstration (plus de hypot()**2), lignes courtes, PEP 8. Cas limites : pas de division par zéro (normes non nulles), racine de 67 600 > 0, aucune boucle.",
+        "fingerprint": "487f539d3019",
+        "invariants": "e6eb21667e33"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral : recalcul Python de toutes les valeurs (3²+4²=25, 15, cos=0,6 -> 53,13°, 126,87°, cos A=-15/84≈-0,179 -> 100,29°, √85≈9,22, 600 J, 36,87°, 45°, 63,43°/18,43°, 180 N, 260 N, 60 W, 25 %, 520 N) ; les 3 blocs python run donnent les valeurs du texte ; variantes 3ème/Seconde/Première des 4 zones niveau cohérentes. Corrigé : ≈ ajouté devant les valeurs arrondies (53,1°, 126,9°, 100,3°, 36,9°, 63,4°, 18,4°, 9,22 dm, 316,2 N) dans le texte, les textes alternatifs et les étiquettes des SVG ps-projection, ps-signe, ps-alkashi, ps-graphe-ex, ps-graphe-ex2, ps-graphe-ex3 (100 000 ≈ 316,2²), ps-usinage.",
+        "fingerprint": "d98ec93c6e09",
+        "invariants": "fe8f865a95b6"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : démonstrations directes nommées (ex. 1 à 3), données posées, étapes justifiées (produit scalaire en base orthonormée, normes, Al-Kashi isolé pour cos A, Pythagore), conclusions qui répondent. Corrigé : zone al-kashi-ecart-pythagore, variante Seconde, l'écart 15 était dit « un produit scalaire » (faux : il vaut -2 AB·AC, et le produit scalaire n'est pas au programme de Seconde) -> reformulé sans produit scalaire ; variante Première, même phrase inexacte -> « l'écart vaut -2 fois AB·AC : 15 = -2 × (-7,5) ». Reste à signaler : les formules du cours (cos/coordonnées, Al-Kashi) n'ont pas de bloc demonstration sourcé.",
+        "fingerprint": "d98ec93c6e09",
+        "invariants": "fe8f865a95b6"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : AB·AC = 6×7×cos A = 42×(-15/84) = -7,5 et ½(AB²+AC²-BC²) = -7,5 ; Al-Kashi 85 - 84 cos A = 100 ; courbe BC=√(85-84 cos A) de 1 à 13 dm ; ex. 3 : 180²+260² = 100 000 = ‖F‖² ; cos θ = 400/500 = 0,8 ; homogénéité N·m = J, N·m/s = W. Aucune autre erreur.",
+        "fingerprint": "d98ec93c6e09",
+        "invariants": "fe8f865a95b6"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1 : 8 dessins rendus en PNG (Chrome headless) et lus un par un, avec zooms. Valeurs, angles, échelles (même échelle sur x et y), ombres et barres d'aires recalculés : tout est conforme au texte, aux textes alternatifs et aux 4 zones niveau (u(3;4), ombre 3, 15, ≈ 53,1° ; u(0;5) ; triangle 6-7-10, écart 15 ; F(300;−100) = 180 e + écartement 260). Les étiquettes avec ≈ ne dépassent pas et ne se recouvrent pas. Corrigé : ps-graphe-ex2, l'étiquette 1 (= 7 − 6) passe sous la courbe (son halo la coupait) ; ps-graphe-ex1, les graduations 1 à 5 de la figure 2 passent au-dessus de l'axe (le 1 était barré par la flèche b), et -2 devient −2 ; ps-graphe-ex3, -100 et -200 deviennent −100 et −200 ; ps-signe, l'étiquette ≈ 53,1° est réduite et déplacée (elle coupait le pointillé de projection). Texte du cours : rien de faux, pas modifié.",
+        "fingerprint": "d98ec93c6e09",
+        "invariants": "fe8f865a95b6",
+        "drawings": "c50a3b90fc0a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution : 3 blocs python run (lignes 341, 421, 507) extraits, check_python.py 0 erreur chacun, exécutés isolés (-I -W error) deux fois, sorties identiques ; blocs inchangés depuis les passes 7-9 ; aucune correction.",
+        "fingerprint": "d98ec93c6e09",
+        "invariants": "fe8f865a95b6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : cos θ 0.707 / 45° / a·b = 0 ; cos A -0.179 / 100,3° / 9,22 dm ; 180 N, 260 N, 60 W, 520 N concordent avec texte, démonstrations, alt des SVG ps-graphe-ex1/ex2/ex3 et ps-alkashi ; zone Al-Kashi revue : AB·AC = 42 × (−15/84) = −7,5, écart −2 × (−7,5) = 15 = 100 − 85 exact ; « ≈ » cohérents ; aucune correction.",
+        "fingerprint": "d98ec93c6e09",
+        "invariants": "fe8f865a95b6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : blocs inchangés ; noms anglais clairs, PEP 8, constantes nommées (FRICTION, FEED_SPEED, SAFETY_FACTOR), une étape par ligne dans l'ordre des démonstrations, pas de numpy ; cas limites sans risque (normes non nulles, acos dans [−1 ; 1], racine de 67 600 positive, pas de boucle) ; aucune correction.",
+        "fingerprint": "d98ec93c6e09",
+        "invariants": "fe8f865a95b6"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/pythagore-controle-equerre.md": [
