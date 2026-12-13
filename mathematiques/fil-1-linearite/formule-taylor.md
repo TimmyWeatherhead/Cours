@@ -30,6 +30,30 @@ La **formule de Taylor** donne ce polynôme.
 
 ## Copier une fonction en un point, dérivée par dérivée
 
+<!-- zone-niveau copie-derivees : Première → BAC+1 -->
+::: niveau Première
+Dans le cours [dérivées et différentielles](derivees-differentielles.md), on a remplacé une courbe par sa **tangente** : la droite qui a, en $a$, la même valeur et le même nombre dérivé que la courbe. Pour $f(x) = e^x$ en 0, $f(0) = 1$ et $f'(0) = 1$, d'où la tangente $y = 1 + x$.
+
+Une fonction du second degré fait mieux :
+
+$$P_2(x) = 1 + x + \frac{x^2}{2}$$
+
+On a $P_2(0) = 1$ et $P_2'(x) = 1 + x$, donc $P_2'(0) = 1$, comme pour $e^x$. En plus, la dérivée $1 + x$ a pour nombre dérivé 1 en 0, comme la dérivée $e^x$ : la parabole suit aussi le virage de la courbe.
+
+**Plus le polynôme recopie de dérivées, plus il colle longtemps à la courbe quand on s'éloigne du point.**
+:::
+
+::: niveau Terminale
+Dans le cours [dérivées et différentielles](derivees-differentielles.md), la **tangente** en $a$ a la même valeur et la même dérivée que la courbe : c'est un polynôme de degré 1. Une parabole peut avoir en plus la même **dérivée seconde**, celle qui mesure la convexité, donc le virage de la courbe.
+
+Pour $e^x$ en 0, toutes les dérivées valent 1, et cette parabole est
+
+$$P_2(x) = 1 + x + \frac{x^2}{2}$$
+
+Un polynôme de degré 3 recopie en plus la dérivée troisième, et ainsi de suite. **Plus le polynôme recopie de dérivées, plus il colle longtemps à la courbe quand on s'éloigne du point.**
+:::
+
+::: niveau BAC+1
 Dans le cours [dérivées et différentielles](derivees-differentielles.md), on a remplacé une courbe par sa **tangente** : une droite qui a, au point $a$, la même valeur et la même pente que la courbe. C'est un polynôme de degré 1.
 
 On peut aller plus loin :
@@ -38,6 +62,7 @@ On peut aller plus loin :
 - **Degré 3 et plus.** Un polynôme de degré 3 recopie en plus la dérivée troisième, et ainsi de suite.
 
 **Plus le polynôme recopie de dérivées, plus il colle longtemps à la courbe quand on s'éloigne du point.**
+:::
 
 Le dessin montre $e^x$ et ses copies successives en 0 : $P_0 = 1$ ne recopie que la valeur, $P_1 = 1 + x$ ajoute la pente, $P_2$ la courbure, $P_3$ la dérivée troisième. À chaque ordre, la zone où le polynôme se confond avec $e^x$ s'élargit.
 
@@ -56,7 +81,24 @@ Prenons le terme $\dfrac{x^3}{6}$ de $P_3$. Si on le dérive trois fois, on obti
 
 $$\frac{x^3}{6} \;\to\; \frac{3x^2}{6} \;\to\; \frac{6x}{6} \;\to\; \frac{6}{6} = 1$$
 
+<!-- zone-niveau factorielles : Première → BAC+1 -->
+::: niveau Première
+Dériver trois fois $x^3$ fait sortir le produit $3 \times 2 \times 1 = 6$ : $(x^3)' = 3x^2$, puis $(3x^2)' = 6x$, puis $(6x)' = 6$. En divisant $x^3$ par 6, on retrouve exactement 1 après trois dérivations.
+
+Les dénominateurs 1, 2, 6, 24 sont les produits $1$, $2 \times 1$, $3 \times 2 \times 1$ et $4 \times 3 \times 2 \times 1$, appelés **factorielles** et notés $1!$, $2!$, $3!$, $4!$. **Ils sont là pour que chaque terme recopie une dérivée, et une seule.**
+:::
+
+::: niveau Terminale
+Dériver $n$ fois $x^n$ fait sortir le produit $n \times (n-1) \times \dots \times 1 = n!$, la **factorielle** vue en dénombrement. Diviser par $n!$ annule ce facteur : dérivé $n$ fois, le terme
+
+$$\frac{f^{(n)}(a)}{n!}\,(x-a)^n$$
+
+vaut $f^{(n)}(a)$ en $a$, comme la fonction. **La factorielle est là pour que chaque terme recopie une dérivée, et une seule.**
+:::
+
+::: niveau BAC+1
 Dériver $x^n$ $n$ fois fait sortir $n \times (n-1) \times \dots \times 1 = n!$ (« factorielle $n$ »). Diviser par $n!$ annule exactement ce facteur : le terme $\dfrac{f^{(n)}(a)}{n!}\,(x-a)^n$ a pour dérivée $n$-ième en $a$ la valeur $f^{(n)}(a)$, celle de la fonction. **La factorielle est là pour que chaque terme recopie une dérivée, et une seule.**
+:::
 
 ::: facile
 La **factorielle** de 3 s'écrit $3!$.
@@ -68,9 +110,28 @@ Les factorielles servent à copier chaque dérivée juste.
 
 ## Le reste : l'erreur qu'on commet
 
+<!-- zone-niveau reste-erreur : Première → BAC+1 -->
+::: niveau Première
+Un polynôme n'est presque jamais exactement la fonction : l'écart entre les deux s'appelle le **reste**. En $x = 0{,}5$, la tangente à $e^x$ en 0 donne $1{,}5$, alors que $e^{0{,}5} \approx 1{,}6487$ : le reste vaut environ $0{,}15$. Avec la parabole $P_2$, qui donne $1{,}625$, il tombe à environ $0{,}024$.
+
+La formule de Taylor donne une **borne** du reste : on sait de combien, au plus, le calcul est faux, sans connaître la vraie valeur.
+:::
+
+::: niveau Terminale
+Un polynôme n'est jamais exactement la fonction (sauf si elle est elle-même un polynôme) : l'écart $R = f(x) - P(x)$ s'appelle le **reste**.
+
+Le reste de Lagrange, un résultat du supérieur admis ici (il n'est pas au programme de terminale), écrit ce reste comme le premier terme oublié, avec une dérivée prise en un point $c$ entre $a$ et $x$. Pour la tangente $1 + x$ à $e^x$ en 0, en $x = 0{,}5$ :
+
+$$R = e^{c} \times \frac{0{,}5^2}{2} \quad \text{avec } 0 < c < 0{,}5$$
+
+La fonction exponentielle est croissante, donc $1 < e^c < e^{0{,}5} < 2$ et $0{,}125 < R < 0{,}25$. C'est un **encadrement** de l'erreur, obtenu sans connaître la vraie valeur ; le calcul direct $e^{0{,}5} - 1{,}5 \approx 0{,}149$ tombe bien dedans.
+:::
+
+::: niveau BAC+1
 Un polynôme n'est jamais exactement la fonction (sauf si la fonction est elle-même un polynôme). L'écart s'appelle le **reste**.
 
 La formule de Taylor avec reste de Lagrange dit que ce reste ressemble au **premier terme qu'on a oublié**, avec une dérivée prise quelque part entre $a$ et $x$. En pratique, cela donne une **borne** : on sait de combien, au plus, le calcul est faux, sans connaître la vraie valeur.
+:::
 
 C'est ce qui permet à un bureau d'études d'écrire « approximation valable à 0,001 mm près ».
 
@@ -146,7 +207,7 @@ Le dernier contient $\sqrt{1+x}$ ($\alpha = \frac{1}{2}$) et $\frac{1}{1+x}$ ($\
 - **Résultat.** $|P_7(\pi) - \sin \pi| \approx 0{,}08$, alors que $P_1(\pi) = \pi \approx 3{,}14$.
 - **Interprétation.** Chaque ordre recopie une ondulation de plus, mais aucun polynôme ne suit $\sin x$ partout : il finit par partir vers l'infini. **Taylor est une approximation locale.**
 
-![sin x et ses polynômes de Taylor en 0 d'ordre 1 (x), 3, 5 et 7 ; chacun suit la courbe un peu plus loin avant de s'en écarter ; à l'ordre 7, l'écart en x = π est de 0,08](img/tay-sin.svg)
+![sin x et ses polynômes de Taylor en 0 d'ordre 1 (x), 3, 5 et 7 ; chacun suit la courbe un peu plus loin avant de s'en écarter ; à l'ordre 7, l'écart en x = π est d'environ 0,08](img/tay-sin.svg)
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -177,7 +238,7 @@ Elle sert ensuite partout où une fonction gêne :
 
   $$\int_0^1 e^{-x^2}\,\mathrm{d}x \approx 1 - \frac{1}{3} + \frac{1}{10} - \frac{1}{42} + \frac{1}{216} - \frac{1}{1320} + \frac{1}{9360} \approx 0{,}74684$$
 
-  pour une valeur exacte de 0,74682.
+  pour une valeur exacte $\approx 0{,}74682$.
 - **Linéariser une équation.** Dans les [équations différentielles](equations-differentielles.md), $\sin\theta \approx \theta$ rend linéaire l'équation d'un pendule ; Taylor dit jusqu'à quel angle c'est permis.
 - **Plusieurs variables.** La différentielle totale du cours [F311](fonctions-plusieurs-variables.md) est l'ordre 1 de Taylor pour une fonction de deux variables.
 - **Géométrie des parcours d'outil.** Remplacer un arc par des segments, c'est l'exercice pivot ; les [courbes paramétrées](../fil-2-geometrie-vecteurs/courbes-parametrees.md) en sont la suite.
@@ -206,7 +267,7 @@ $$|R_2| \le 1{,}25 \times \frac{0{,}2^3}{6} \approx 0{,}001\,67$$
 
 $$|R_3| \le 1{,}25 \times \frac{0{,}2^4}{24} \approx 0{,}000\,083$$
 
-**Étape 4, comparer avec la vraie valeur.** $e^{0{,}2} = 1{,}221\,403$. Les erreurs réelles sont 0,0214 ; 0,0014 et 0,000 069 : **chacune est sous sa borne**. À l'ordre 3, on garantit 4 décimales justes avec trois multiplications.
+**Étape 4, comparer avec la vraie valeur.** $e^{0{,}2} \approx 1{,}221\,403$. Les erreurs réelles valent $\approx 0{,}0214$ ; $\approx 0{,}0014$ et $\approx 0{,}000\,069$ : **chacune est sous sa borne**. À l'ordre 3, on garantit 4 décimales justes avec trois multiplications.
 
 ![1. eˣ, P₁ = 1 + x et P₂ = 1 + x + x²/2 entre −0,6 et 1, lecture en x = 0,2. 2. En échelle logarithmique, pour les ordres 1, 2 et 3 : borne de Lagrange 0,025 ; 0,0017 ; 0,00008 et erreur réelle 0,0214 ; 0,0014 ; 0,00007](img/tay-graphe-ex.svg)
 
@@ -261,7 +322,7 @@ On veut $\sqrt{102}$ avec 5 décimales, en développant $f(x) = \sqrt{x}$ en $a 
 
    $$|R_2| \le 0{,}000\,003\,75 \times \frac{2^3}{3!} = 0{,}000\,005$$
 
-   L'erreur est d'au plus 0,000 005 : $\sqrt{102} \approx 10{,}0995$ à $5 \times 10^{-6}$ près. Les **5 décimales** sont garanties à une unité près sur la dernière. (Valeur exacte : 10,099 505, erreur réelle 0,000 004 9, juste sous la borne.)
+   L'erreur est d'au plus 0,000 005 : $\sqrt{102} \approx 10{,}0995$ à $5 \times 10^{-6}$ près. Les **5 décimales** sont garanties à une unité près sur la dernière. (Valeur exacte : $\sqrt{102} \approx 10{,}099\,505$, erreur réelle $\approx 0{,}000\,004\,9$, juste sous la borne.)
 
 ::: demonstration
 
@@ -286,13 +347,24 @@ $$0 < f(102) - P_2(102) \le 3{,}75 \times 10^{-6} \times \frac{8}{6} = 5 \times 
 :::
 
 ```python run
-from math import sqrt
-P2 = 10 + 2 / 20 - (1 / 4000) * 4 / 2
-print("P1 =", 10 + 2 / 20, " P2 =", round(P2, 4), " √102 =", round(sqrt(102), 6))
-print("erreur réelle =", f"{sqrt(102) - P2:.2e}", " borne =", f"{3 / (8 * 100**2.5) * 8 / 6:.2e}")
+from math import sqrt, factorial
+
+A = 100
+STEP = 2
+value_at_a = sqrt(A)
+first_derivative = 1 / (2 * sqrt(A))
+second_derivative = -1 / (4 * A**1.5)
+third_derivative_max = 3 / (8 * A**2.5)
+p1 = value_at_a + first_derivative * STEP
+p2 = p1 + second_derivative * STEP**2 / factorial(2)
+error_bound = third_derivative_max * STEP**3 / factorial(3)
+exact_value = sqrt(A + STEP)
+real_error = exact_value - p2
+print("P1 =", round(p1, 4), " P2 =", round(p2, 4), " √102 =", round(exact_value, 6))
+print(f"erreur réelle = {real_error:.1e}  borne = {error_bound:.1e}")
 ```
 
-![1. √x entre 60 et 140 avec sa tangente P₁ et sa parabole P₂ en 100, confondues sur tout le tracé. 2. Zoom en x = 102 : P₁ = 10,1 est 0,0005 au-dessus ; P₂ = 10,0995 et √102 = 10,099505 sont séparés de 0,000005, invisible à cette échelle](img/tay-graphe-ex1.svg)
+![1. √x entre 60 et 140 avec sa tangente P₁ et sa parabole P₂ en 100, confondues sur tout le tracé. 2. Zoom en x = 102 : P₁ = 10,1 est 0,0005 au-dessus ; P₂ = 10,0995 et √102 ≈ 10,099505 sont séparés de 0,000005, invisible à cette échelle](img/tay-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -332,11 +404,14 @@ On exige une erreur inférieure à $10^{-9}$.
 
 ```python run
 from math import cos, pi, factorial
-x = pi / 4
+
+X_MAX = pi / 4
 for m in range(1, 6):
-    P = sum((-1)**k * x**(2*k) / factorial(2*k) for k in range(m + 1))
-    borne = x**(2*m + 2) / factorial(2*m + 2)
-    print(f"jusqu'à x^{2*m:<2} : erreur réelle {abs(cos(x) - P):.1e}, borne {borne:.1e}")
+    degree = 2 * m
+    taylor_value = sum((-1)**k * X_MAX**(2 * k) / factorial(2 * k) for k in range(m + 1))
+    real_error = abs(cos(X_MAX) - taylor_value)
+    error_bound = X_MAX**(degree + 2) / factorial(degree + 2)
+    print(f"jusqu'à x^{degree:<2} : erreur réelle {real_error:.1e}, borne {error_bound:.1e}")
 ```
 
 ::: demonstration
@@ -361,10 +436,13 @@ $$|\cos x - P_{2m}(x)| \le \frac{x^{2m+2}}{(2m+2)!} \le \frac{(\pi/4)^{2m+2}}{(2
 
 ```python run
 from math import pi, factorial
-x = pi / 4
-for m in range(1, 6):
-    b = x**(2 * m + 2) / factorial(2 * m + 2)
-    print(f"2m = {2 * m:2d} : borne {b:.2e} {'< 1e-9' if b < 1e-9 else ''}")
+
+X_MAX = pi / 4
+TOLERANCE = 1e-9
+for degree in range(2, 12, 2):
+    error_bound = X_MAX**(degree + 2) / factorial(degree + 2)
+    verdict = "< 1e-9" if error_bound < TOLERANCE else ""
+    print(f"2m = {degree:2d} : borne {error_bound:.1e} {verdict}")
 ```
 
 ![1. cos x, P₂ = 1 − x²/2 et P₄ entre 0 et π ; dans la zone utile [0 ; π/4], les trois courbes sont confondues. 2. Borne de l'erreur sur [0 ; π/4] en échelle log : 0,016 ; 3,3·10⁻⁴ ; 3,6·10⁻⁶ ; 2,5·10⁻⁸ ; 1,2·10⁻¹⁰ ; seule la dernière passe sous 10⁻⁹](img/tay-graphe-ex2.svg)
@@ -381,7 +459,7 @@ for m in range(1, 6):
 
 Sur un congé en quart de cercle de rayon $R = 50$ mm, chaque segment est une **corde** de longueur $L$ ; entre la corde et l'arc, la matière laissée ou enlevée en trop est la **flèche** $e$. Le bureau des méthodes fixe une **tolérance de corde** $e \le 0{,}01$ mm.
 
-![1. Quart de cercle de rayon R = 50 remplacé par 4 cordes (dessin à l'échelle : L = 19,5 et e = 0,96). 2. Agrandissement d'une corde : triangle rectangle O, H, A avec OA = R, AH = L/2, OH = R − e ; la flèche e sépare le milieu H de la corde du milieu M de l'arc](img/tay-corde.svg)
+![1. Quart de cercle de rayon R = 50 remplacé par 4 cordes (dessin à l'échelle : L ≈ 19,5 et e ≈ 0,96). 2. Agrandissement d'une corde : triangle rectangle O, H, A avec OA = R, AH = L/2, OH = R − e ; la flèche e sépare le milieu H de la corde du milieu M de l'arc](img/tay-corde.svg)
 
 1. Avec le théorème de Pythagore dans le triangle $OHA$, montrer que $e = R - \sqrt{R^2 - \frac{L^2}{4}}$.
 2. Avec le développement de $\sqrt{1 - u}$ en 0, montrer que $e \approx \dfrac{L^2}{8R}$, et chiffrer le terme suivant.
@@ -417,18 +495,22 @@ Sur un congé en quart de cercle de rayon $R = 50$ mm, chaque segment est une **
 
    Pour $e \le 0{,}001$ mm : $L \le \sqrt{8 \times 50 \times 0{,}001} \approx 0{,}632$ mm, et :
 
-   $$\frac{78{,}54}{0{,}632} \approx 124{,}2$$
+   $$\frac{78{,}54}{\sqrt{0{,}4}} \approx 124{,}2$$
 
    soit **125 segments**. Diviser la tolérance par 10 ne divise $L$ que par $\sqrt{10} \approx 3{,}16$ : le programme est 3 fois plus long, pas 10 fois.
 
 ```python run
 from math import sqrt, pi, asin, ceil
-R = 50.0
-for e in (0.01, 0.001):
-    L = sqrt(8 * R * e)
-    exacte = R - sqrt(R**2 - L**2 / 4)
-    arc = 2 * R * asin(L / (2 * R))
-    print(f"e = {e} mm : L = {L:.3f} mm, flèche exacte {exacte:.6f} mm, {ceil(pi * R / 2 / arc)} segments")
+
+RADIUS = 50.0
+quarter_arc = pi * RADIUS / 2
+for tolerance in (0.01, 0.001):
+    chord = sqrt(8 * RADIUS * tolerance)
+    exact_sagitta = RADIUS - sqrt(RADIUS**2 - chord**2 / 4)
+    arc = 2 * RADIUS * asin(chord / (2 * RADIUS))
+    segments = ceil(quarter_arc / arc)
+    print(f"e = {tolerance} mm : L = {chord:.3f} mm,",
+          f"flèche exacte {exact_sagitta:.6f} mm, {segments} segments")
 ```
 
 ::: demonstration
@@ -477,7 +559,7 @@ $$2R\arcsin\frac{L}{2R} \approx 2{,}0001 \text{ mm}$$
 
 d'où $78{,}54 / 2{,}0001 \approx 39{,}3$, arrondi à 40 segments.
 
-**Étape 4.** Pour $e = 0{,}001$ : $L \le \sqrt{0{,}4} \approx 0{,}632$ mm et $78{,}54 \div 0{,}632 \approx 124{,}2$, soit 125 segments.
+**Étape 4.** Pour $e = 0{,}001$ : $L \le \sqrt{0{,}4} \approx 0{,}632$ mm et $78{,}54 \div \sqrt{0{,}4} \approx 124{,}2$, soit 125 segments.
 
 **Conclusion.** $e = R - \sqrt{R^2 - L^2/4} \approx \dfrac{L^2}{8R}$ ; avec une tolérance de 0,01 mm, les cordes font au plus 2 mm et le quart de cercle demande 40 segments ; avec 0,001 mm, 125 segments.
 
@@ -485,18 +567,24 @@ d'où $78{,}54 / 2{,}0001 \approx 39{,}3$, arrondi à 40 segments.
 
 ```python run
 from math import sqrt, pi, asin, ceil
-R = 50.0
-for e in (0.01, 0.001):
-    L = sqrt(8 * R * e)
-    arc = 2 * R * asin(L / (2 * R))
-    print(f"e = {e} : L = {L:.4f} mm, flèche exacte {R - sqrt(R**2 - L**2 / 4):.6f}, terme 2 = {L**4 / (128 * R**3):.1e}, n = {pi * R / 2 / arc:.1f} → {ceil(pi * R / 2 / arc)}")
+
+RADIUS = 50.0
+quarter_arc = pi * RADIUS / 2
+print(f"quart de cercle = {quarter_arc:.2f} mm")
+for tolerance in (0.01, 0.001):
+    chord = sqrt(8 * RADIUS * tolerance)
+    second_term = chord**4 / (128 * RADIUS**3)
+    arc = 2 * RADIUS * asin(chord / (2 * RADIUS))
+    ratio = quarter_arc / arc
+    print(f"e = {tolerance} mm : L = {chord:.3f} mm,",
+          f"terme 2 = {second_term:.1e} mm, n = {ratio:.1f} → {ceil(ratio)}")
 ```
 
-![1. Flèche e en fonction de la corde L pour R = 50 mm : courbe exacte et approximation L²/(8R), confondues jusqu'à 20 mm (4,17 contre 4,00 à 40 mm). 2. Zoom de 0 à 3 mm : les deux courbes sont superposées et coupent la ligne e = 0,01 mm en L = 2,00 mm](img/tay-graphe-pivot.svg)
+![1. Flèche e en fonction de la corde L pour R = 50 mm : courbe exacte et approximation L²/(8R), confondues jusqu'à 20 mm (≈ 4,17 contre 4,00 à 40 mm). 2. Zoom de 0 à 3 mm : les deux courbes sont superposées et coupent la ligne e = 0,01 mm en L = 2,00 mm](img/tay-graphe-pivot.svg)
 
 **Sur le graphe.**
 
-- **Panneau 1.** La flèche exacte (noir) et l'approximation $L^2/(8R)$ (orange pointillé) restent confondues tant que la corde est petite devant le rayon ; à 40 mm : $40^2/400 = 4{,}00$ contre $4{,}17$.
+- **Panneau 1.** La flèche exacte (noir) et l'approximation $L^2/(8R)$ (orange pointillé) restent confondues tant que la corde est petite devant le rayon ; à 40 mm : $40^2/400 = 4{,}00$ contre $\approx 4{,}17$.
 - **Panneau 2.** Dans la zone utile, les deux courbes sont superposées ; elles coupent la ligne de tolérance de 0,01 mm en $L = \sqrt{8 \times 50 \times 0{,}01} = 2{,}00$ mm.
 - **Interprétation.** Pour des cordes courtes devant le rayon, la formule de Taylor suffit pour régler la FAO.
 
