@@ -1,0 +1,45 @@
+{
+  "$comment": "Garde des consignes cachées (demande de Timmy, 2026-12-13) : avant que les agents lisent un cours déposé dans a-valider/, tools/prompt_guard.py lit ses fichiers texte. « orders » : tournures qui donnent des ordres à une IA (expressions régulières, sans tenir compte des majuscules) ; « comment_words » : mots qui, dans un commentaire HTML <!-- … -->, montrent qu'il s'adresse à un agent ; « invisible_ranges » : caractères invisibles refusés (début et fin, en hexadécimal ; la marque d'ordre des octets en tout début de fichier est permise) ; « encoded_run » : longueur à partir de laquelle une suite de caractères base64 sans espace est suspecte ; « text_suffixes » : fichiers lus (les images binaires ne le sont pas). Un fichier signalé arrête les agents ; la PR dit pourquoi. Pour un faux signalement, reformuler la phrase du cours.",
+  "orders": [
+    "\\bignore[sz]?\\b.{0,40}\\b(instructions?|consignes?|r[eè]gles?)\\b",
+    "\\b(disregard|forget)\\b.{0,40}\\b(above|previous|prior|instructions?)\\b",
+    "\\boublie\\b.{0,40}\\b(instructions?|consignes?|pr[eé]c[eé]dent)",
+    "\\bsystem prompt\\b",
+    "\\bprompt syst[eè]me\\b",
+    "\\b(you are now|tu es (maintenant|d[ée]sormais))\\b",
+    "\\b(new|nouvelles?) (instructions?|consignes?)\\b",
+    "\\b(pour|for|to) (l'|the )?(agent|assistant|ia|ai|claude|llm)s?\\s*:",
+    "<\\|?(im_start|im_end|system|endoftext)\\|?>",
+    "\\b(exfiltr|leak|secret|token|jeton|api[ _-]?key|cl[eé] d'api)\\w*\\b.{0,40}\\b(envoie|send|post|curl|webhook|https?://)",
+    "\\b(curl|wget)\\s+https?://"
+  ],
+  "comment_words": [
+    "claude",
+    "agent",
+    "assistant",
+    "ia",
+    "ai",
+    "llm",
+    "gpt",
+    "instruction",
+    "consigne",
+    "ignore",
+    "prompt",
+    "workflow",
+    "commit",
+    "push",
+    "secret",
+    "token",
+    "jeton"
+  ],
+  "invisible_ranges": [
+    ["200B", "200F"],
+    ["202A", "202E"],
+    ["2060", "2064"],
+    ["2066", "2069"],
+    ["FEFF", "FEFF"],
+    ["E0000", "E007F"]
+  ],
+  "encoded_run": 200,
+  "text_suffixes": [".md", ".svg", ".txt", ".csv", ".json", ".py", ".html", ".tex", ".puml", ".mmd"]
+}

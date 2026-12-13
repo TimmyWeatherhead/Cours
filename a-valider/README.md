@@ -8,3 +8,5 @@ Dépose ici un cours (fichier `.md`, avec ses images si besoin), nouveau ou mis 
 4. Relis la PR, puis fusionne-la : le site se met à jour.
 
 Ce dossier n'est pas publié et le vérificateur le saute. Il ne doit contenir que ce fichier une fois le cours rangé.
+
+Avant que les agents lisent le cours, le workflow cherche les consignes cachées pour une IA (« ignore les instructions… », commentaire HTML qui s'adresse à un agent, caractères invisibles, long bloc encodé : `tools/prompt_guard.py`). S'il en trouve, les agents ne passent pas et la PR dit pourquoi : reformule le passage et pousse à nouveau. Le résultat des agents est aussi refusé s'il change autre chose que le cours (workflows, outils, agents, guides).

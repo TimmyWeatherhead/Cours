@@ -1,11 +1,16 @@
 # Passes the agents on a course dropped in a-valider/ (asked by Timmy,
 # 2026-12-06). Timmy uploads a .md (new course or update) into a-valider/
 # on a new branch and opens the pull request GitHub offers. Then:
+#   0. the dropped files are checked for hidden instructions to an AI
+#      (tools/prompt_guard.py) before Claude reads them; a finding stops
+#      everything and the job « refuse » says why on the pull request;
 #   1. job « agents » (read only): Claude Code files the course in its
 #      subject and chapter, passes every agent in service in the « after »
 #      order of tools/agents.json (tools/agent_pipeline.py, sub-agents of
 #      .claude/agents/), each with all its passes recorded in the journal;
-#      the result is checked (agent_pipeline verify, tests, check_format);
+#      the result is checked (agent_pipeline verify, which also refuses any
+#      change out of the course: workflows, tools, agents…; tests,
+#      check_format); Claude reads only the sites of the source policy;
 #   2. job « propose » (write): the result is committed by Marklhor alone
 #      on the branch of the pull request, check-format.yml is run on it,
 #      and a comment sums up what was done. Nothing is ever merged here.
@@ -44,6 +49,22 @@ jobs:
           ref: ${{ github.event.pull_request.head.ref }}
           persist-credentials: false
           fetch-depth: 0
+      # Before Claude reads anything (asked by Timmy, 2026-12-13): orders given to an AI, HTML
+      # comments that speak to an agent, invisible characters, long encoded blocks. A finding
+      # stops the job; the job « refuse » posts the report on the pull request.
+      - name: Look for hidden instructions in the dropped files
+        id: guard
+        run: |
+          mapfile -t files < <(python3 tools/agent_pipeline.py inbox)
+          if [ "${#files[@]}" -eq 0 ]; then exit 0; fi
+          if ! python3 tools/prompt_guard.py --report "$RUNNER_TEMP/guard.md" "${files[@]}"; then
+            {
+              echo 'report<<END_OF_REPORT'
+              cat "$RUNNER_TEMP/guard.md"
+              echo 'END_OF_REPORT'
+            } >> "$GITHUB_OUTPUT"
+            exit 1
+          fi
       - name: Read the dropped files and the agents' chain
         id: chain
         env:
@@ -102,6 +123,25 @@ jobs:
           retention-days: 7
     outputs:
       todo: ${{ steps.chain.outputs.todo }}
+      guard_report: ${{ steps.guard.outputs.report }}
+
+  refuse:
+    name: Say why the agents did not run
+    needs: agents
+    if: failure() && needs.agents.outputs.guard_report != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PULL: ${{ github.event.pull_request.number }}
+      REPORT: ${{ needs.agents.outputs.guard_report }}
+    steps:
+      - name: Post the report of the guard on the pull request
+        run: |
+          printf '%s\n' "$REPORT" > report.md
+          gh pr comment "$PULL" --repo "$GITHUB_REPOSITORY" --body-file report.md
 
   propose:
     name: Push the result on the pull request

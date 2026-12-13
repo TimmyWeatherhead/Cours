@@ -1,5 +1,5 @@
 {
-  "$comment": "Réglages des agents dans Claude Code et dans GitHub (demande de Timmy, 2026-12-06). « agents_dir » : dossier des fichiers d'agents générés par tools/agent_definitions.py depuis tools/agents.json. « inbox » : dossier où Timmy dépose un cours nouveau ou mis à jour ; le workflow agents-new-course.yml passe alors les agents en service, dans l'ordre « after » du registre, range le cours et pousse le résultat sur la branche de la PR (tools/agent_pipeline.py). « kept_in_inbox » : fichiers du dossier qui ne sont pas des cours à traiter. « commit » : seul auteur des commits (règle de Timmy). « max_turns » : tours de Claude au plus pour un dépôt. « allowed_bash » : commandes que Claude peut lancer dans GitHub ; « subagent_tools » : outils de chaque agent. Les commandes permises sont en lecture seule, sauf les outils du dépôt (python3 tools/…) et git mv ; le job qui fait tourner Claude n'a qu'un jeton GitHub en lecture.",
+  "$comment": "Réglages des agents dans Claude Code et dans GitHub (demande de Timmy, 2026-12-06). « agents_dir » : dossier des fichiers d'agents générés par tools/agent_definitions.py depuis tools/agents.json. « inbox » : dossier où Timmy dépose un cours nouveau ou mis à jour ; le workflow agents-new-course.yml passe alors les agents en service, dans l'ordre « after » du registre, range le cours et pousse le résultat sur la branche de la PR (tools/agent_pipeline.py). « kept_in_inbox » : fichiers du dossier qui ne sont pas des cours à traiter. « commit » : seul auteur des commits (règle de Timmy). « max_turns » : tours de Claude au plus pour un dépôt. « allowed_bash » : commandes que Claude peut lancer dans GitHub ; « subagent_tools » : outils de chaque agent. Les commandes permises sont en lecture seule, sauf les outils du dépôt (python3 tools/…) et git mv ; le job qui fait tourner Claude n'a qu'un jeton GitHub en lecture. « main_tools » ne contient pas WebFetch : le workflow ajoute une règle WebFetch(domain:…) par site de tools/source-quality.json, des autorités de tools/official-sources.json et des sources web du registre (demande de Timmy, 2026-12-13). « protected_paths » : ce que le résultat des agents ne doit jamais changer (un dossier finit par « / »), sauf « editable_exceptions » ; vider a-valider/ reste permis. tools/agent_pipeline.py verify refuse sinon le résultat.",
   "agents_dir": ".claude/agents",
   "inbox": "a-valider",
   "kept_in_inbox": [
@@ -29,7 +29,6 @@
     "Write",
     "Glob",
     "Grep",
-    "WebFetch",
     "WebSearch",
     "Agent"
   ],
@@ -50,5 +49,21 @@
     "diff *",
     "sha256sum *",
     "find *"
+  ],
+  "protected_paths": [
+    ".github/",
+    ".claude/",
+    "tools/",
+    "tests/",
+    "guide-redaction/",
+    "a-valider/",
+    "README.md",
+    "LICENSE",
+    "prompts.md",
+    ".gitignore"
+  ],
+  "editable_exceptions": [
+    "guide-redaction/journal-agents.json",
+    "tools/official-sources.json"
   ]
 }

@@ -5,8 +5,9 @@ Usage (from the workflow agents-new-course.yml):
     python3 tools/agent_pipeline.py plan              agents in order, with their passes
     python3 tools/agent_pipeline.py inbox             files waiting in a-valider/
     python3 tools/agent_pipeline.py prompt <base>     the prompt given to Claude
-    python3 tools/agent_pipeline.py claude-args       the arguments of the Claude CLI
-    python3 tools/agent_pipeline.py verify <base>     checks the result; exits with 1 on a problem
+    python3 tools/agent_pipeline.py claude-args       the arguments of the Claude CLI (sites it may read included)
+    python3 tools/agent_pipeline.py verify <base>     checks the result (nothing changed out of the course);
+                                                      exits with 1 on a problem
     python3 tools/agent_pipeline.py commit-message <base>
 
 Command line over the service ai_agents.pipeline; settings in
@@ -21,6 +22,7 @@ from pathlib import Path
 import check_format as cf
 from ai_agents import pipeline, repository
 from ai_agents.domain import PipelineSettings, chain, commit_header
+from source_quality.repository import load_policy
 
 
 def placed(root: Path, base: str, settings: PipelineSettings) -> list[str]:
@@ -40,13 +42,13 @@ def main(arguments: list[str]) -> int:
     elif command == 'prompt' and len(arguments) == 2:
         print(pipeline.prompt(repository.inbox_files(root, settings), chain(agents), settings, arguments[1], agents))
     elif command == 'claude-args':
-        print(pipeline.claude_arguments(agents, settings))
+        print(pipeline.claude_arguments(agents, settings, repository.web_domains(root, agents, load_policy(root))))
     elif command == 'verify' and len(arguments) == 2:
         courses = placed(root, arguments[1], settings)
         journals = [repository.load_journal(root, cf.JOURNAL_FILE, c) for c in courses]
         fingerprints = {c: cf.fingerprint(root / c) for c in courses}
         problems = pipeline.verify(repository.inbox_files(root, settings), journals, fingerprints,
-                                   chain(agents), settings)
+                                   chain(agents), settings, repository.touched_files(root, arguments[1]))
         print('Cours rangés : ' + (', '.join(courses) or 'aucun'))
         for problem in problems:
             print(problem, file=sys.stderr)
