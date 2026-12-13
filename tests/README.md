@@ -853,7 +853,7 @@ Chaque bloc ```python run est exécuté pour de vrai, deux fois, dans un Python 
 
 # 1 septies. Dépôt Cours : la bibliothèque des prompts (17)
 
-`tests/test_prompt_library.py` : paquet `tools/prompt_library/` (conception par le domaine) et fichier `prompts.md`, lu par la page « Prompts » du site. Tests unitaires sur des textes écrits dans le test, puis le vérificateur sur un dossier temporaire et sur le vrai dépôt.
+`tests/test_prompt_library.py` : paquet `tools/prompt_library/` (conception par le domaine) et fichier `prompts.md`, registre interne des prompts (il n'est plus publié sur le site). Tests unitaires sur des textes écrits dans le test, puis le vérificateur sur un dossier temporaire et sur le vrai dépôt.
 
 | Test |
 |---|

@@ -1,26 +1,20 @@
 # Prompts
 
-Ce fichier sert à la page **Prompts** du site : elle rassemble tous les prompts qui ont servi à créer le site et ses cours, pour que chacun puisse les lire, les copier et les donner à une IA.
+Ce fichier est le registre interne des prompts du dépôt : les agents et les guides dont ont besoin le vérificateur et l'action GitHub des agents. Il n'est plus publié sur le site (choix de Timmy, 13 décembre 2026) ; les autres prompts sont rangés hors ligne.
 
 Un groupe par titre `## Nom`, puis une ligne par clé :
 
 - `description` : une phrase qui présente le groupe ;
 - `en-tête` : `garder` pour copier le fichier avec son en-tête `--- … ---` (les agents de Claude Code en ont besoin), `retirer` sinon (par défaut) ;
-- `prompt` : un lien vers un fichier du dépôt, un par ligne ; le site prend le résumé dans son en-tête (`resume` ou `description`), sinon dans son premier paragraphe.
+- `prompt` : un lien vers un fichier du dépôt, un par ligne.
 
 Le vérificateur (`tools/check_format.py`) contrôle ce format, que chaque fichier existe et qu'aucun prompt du dépôt n'est oublié (motifs `patterns` de la section `prompts` de `tools/format-rules.json`) : un nouvel agent ou un nouveau prompt de parcours doit être ajouté ici.
 
-## Recréer le site
-
-- description : Le prompt qui recrée ce site et son dépôt de cours en une seule requête, à remplir avec tes propres dépôts.
-- prompt : [Créer un site de cours en une seule requête](informatique/prompt/site-cours-en-une-requete.md)
-
 ## Écrire un cours
 
-- description : Les prompts à donner à une IA pour écrire un nouveau cours d'une matière, avec toutes ses règles de mise en page, et le gabarit du fichier à produire.
+- description : Le guide de l'agent rédacteur pour écrire un cours de maths, avec toutes ses règles de mise en page, et le gabarit du fichier à produire.
 - prompt : [Prompt de rédaction des cours de maths](mathematiques/parcours/prompt-redaction-cours.md)
 - prompt : [Gabarit de chapitre de maths](mathematiques/parcours/modele-chapitre.md)
-- prompt : [Prompt de rédaction des cours de management de projet](management-de-projet/parcours/prompt-redaction-cours.md)
 
 ## Agents IA
 
