@@ -34,9 +34,9 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="384.0" y="79.99999999999994" font-size="12" fill="#374151" text-anchor="end">1</text>
 <line x1="387.0" y1="316.0" x2="393.0" y2="316.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="384.0" y="320.0" font-size="12" fill="#374151" text-anchor="end">−1</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="466.0" y="112.39999999999998" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">0,8776 et 0,875</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="64" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">0,8776 et 0,875</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="122.72727272727273" y="65.99999999999994" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">ordre 1 : y = 1</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="186.36363636363637" y="286.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">ordre 2 : 1 − x²/2</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="638.1818181818182" y="226.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">cos x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="286.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">ordre 2 : 1 − x²/2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="638.1818181818182" y="231.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">cos x</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="385" font-size="13" fill="#374151" text-anchor="middle">La parabole épouse la courbure : elle reste collée à cos x jusqu'à environ ±0,8.</text>
 </svg>

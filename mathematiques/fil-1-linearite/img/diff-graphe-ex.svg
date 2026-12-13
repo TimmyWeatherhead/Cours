@@ -87,5 +87,5 @@
 <circle cx="720.0" cy="102.7" r="9" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="3 2"/>
 <path d="M 730.0 100.7 Q 770.0 52.7 840.0 150" fill="none" stroke="#6b7280" stroke-width="1.8" marker-end="url(#ag2)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="766.0000000000016" y="58.67978186784026" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">zoom</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550" y="402" font-size="13" fill="#374151" text-anchor="middle">Même départ, même pente : en R = 25,1, la courbe (ΔA = 15,74) ne dépasse la tangente (dA = 15,71) que de π × dR² ≈ 0,03 mm².</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550" y="402" font-size="13" fill="#374151" text-anchor="middle">Même départ, même pente : en R = 25,1, la courbe (ΔA ≈ 15,74) ne dépasse la tangente (dA ≈ 15,71) que de π × dR² ≈ 0,03 mm².</text>
 </svg>

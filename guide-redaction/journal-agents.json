@@ -8462,6 +8462,133 @@
         "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
         "fingerprint": "35669a71bf14",
         "invariants": "f11f495a8c24"
+      },
+      {
+        "agent": "prof",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 3 zones dans « Ce que la notion représente », variantes Première, Terminale, BAC+1 (texte d'origine) : linearisation-tangente (Première : tangente et approximation affine ; Terminale : f(a+h) ≈ f(a)+f'(a)h), differentielle-incertitude (Première : approximation affine sur A = πR², R = 25 mm, h = 0,1, 5π ≈ 15,7 mm² contre 15,74 exact ; Terminale : dy = f'(x)dx présentée comme notion du supérieur, dA ≈ 15,71 / ΔA ≈ 15,74), developpement-limite (Première : cos x ≈ 1 − x²/2, valeurs 0,8776 / 0,875 / 1 ; Terminale : convexité, cos concave près de 0, sous sa tangente y = 1). Valeurs vérifiées en Python (2π·25·0,1 = 15,708 ; π(25,1²−25²) = 15,739 ; cos 0,5 = 0,87758), cohérentes avec l'exemple travaillé et le dessin diff-dl. Paragraphes ≤ 52 mots, fractions en blocs $$. Reste du cours inchangé.",
+        "fingerprint": "ee7835b03c54",
+        "invariants": "62a88cd3998c"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne Programme officiel conforme au registre (BUT GMP 2022, CPGE 2021, RNCP40113 en vigueur ; DUT 2010 cité comme repère remplacé). Zones niveau : annexe du programme de première spécialité 2026 (BO n° 14, PDF 515408) relue : tangente, approximation linéaire, valeur approchée de f(a+h) au programme ; cosinus et sinus d'un réel seulement, ni fonction cosinus, ni courbe, ni dérivée, ni convexité. Variante Première de la zone developpement-limite corrigée (plus de tangente à la courbe de la fonction cosinus ; cos x d'un réel comparé à 1 et à 1 - x^2/2). Annexe terminale 2019 (Éduscol spe246) relue : convexité, position par rapport aux tangentes, dérivées de sinus et cosinus au programme : variante Terminale conforme. Différentielle et DL bien annoncés pour le supérieur.",
+        "fingerprint": "40dad5c1a452",
+        "invariants": "fe9d5e2df48f"
+      },
+      {
+        "agent": "prof",
+        "pass": 20,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 20 (relecture professeur de Première, zone developpement-limite) : variante Première relue après correction de l'agent sources ; cosinus d'un réel seulement, sans fonction cosinus ni courbe ; valeurs recalculées en Python (cos 0,5 ≈ 0,8776 ; 1 − 0,5²/2 = 0,875 ; écarts 0,122 et 0,0026). Retouches : « 1 (une fonction affine, ici constante) » pour relier la première phrase à l'approximation par 1, cohérente avec la tangente y = 1 de la variante Terminale ; ajout des écarts 0,12 et 0,003. Cohérente avec Terminale et BAC+1.",
+        "fingerprint": "c46cf4f5f912",
+        "invariants": "80b3d7ac4b55"
+      },
+      {
+        "agent": "sources",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 (reprise après retouche du prof) : variante Première de la zone developpement-limite confrontée à l'annexe du programme de première 2026 (BO n° 14 du 2 avril 2026, PDF 515408) : cosinus d'un réel en radians, fonction affine constante, polynôme du second degré et approximation de f(a+h) sont au programme ; ni fonction cosinus ni courbe dans la variante. Valeurs vérifiées : cos 0,5 ≈ 0,8776, écarts ≈ 0,12 et ≈ 0,003. Aucune correction du cours ; note du registre complétée (partie Trigonométrie).",
+        "fingerprint": "c46cf4f5f912",
+        "invariants": "80b3d7ac4b55"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 exécution : 4 blocs python run (ex. 1, 2, 3 x2) exécutés isolés deux fois (python3 -I -W error) et par check_python : 0 erreur, sortie identique d'une exécution à l'autre, module math seul (Pyodide). Les 3 zones niveau n'ont pas de bloc ; leurs valeurs recalculées : 2π·25·0,1 ≈ 15,708, π(25,1²−25²) ≈ 15,739, cos 0,5 ≈ 0,87758, écarts 0,1224 et 0,0026 : justes.",
+        "fingerprint": "c80c647ebd33",
+        "invariants": "a1df0880db7b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 concordance : f'(0,2) = 2,182 (formule), h(1) ≈ 0,434, h'(1) = tanh 1 ≈ 0,762 ; H ≈ 8,7156, Lθ ≈ 8,7266, erreur 0,0111 = Lθ³/6, θmax ≈ 0,0843 rad ≈ 4,8° ; V ≈ 150 796 mm³, 377 + 251 = 628 (0,42 %), 38 + 251 = 289 (0,19 %), 377 + 25 = 402 (0,27 %), termes 0,250/0,167, 0,025/0,167, 0,250/0,017 % : conformes au texte, aux démonstrations et au dessin ex. 3. Sorties trop précises (5 décimales pour 0,762, 4,83° pour 4,8°) arrondies comme le texte, unités ajoutées. Texte non modifié.",
+        "fingerprint": "c80c647ebd33",
+        "invariants": "a1df0880db7b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 lecture du code : les 4 blocs réécrits : lambda assignée et noms d'une lettre (d, e, t, L) remplacés par une fonction derivative et des noms anglais clairs, constantes nommées avec unité (STEP, LENGTH, TOLERANCE, DIAMETER, REQUIREMENT, PLANS), une étape du calcul par ligne dans l'ordre de la démonstration (parts de D et de L séparées), lignes ≤ 100 caractères, pas de numpy ; cas limites : racine 1 − 4x² > 0 en x = 0,2, pas de division par zéro ni de boucle ouverte.",
+        "fingerprint": "c80c647ebd33",
+        "invariants": "a1df0880db7b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1 calcul littéral : recalcul Python de toutes les valeurs (3 variantes des 3 zones niveau, exemple, exercices 1-3, 4 blocs python run exécutés, sorties conformes au texte). Corrigé dans le texte : tangente ex. 1 y = 0,762(x-1)+0,434 -> y ≈ ; ex. 3 'dV/V = 2x0,125 % + 0,167 %' -> ≈ ... ≈ 0,42 % ; démo ex. 3 étape 4 '= 0,025 % + 0,167 %' et '= 0,25 % + 0,017 %' -> ≈ ; texte alternatif de diff-graphe-ex.svg dA = 15,71 / ΔA = 15,74 -> ≈. Blocs Python : rien à corriger.",
+        "fingerprint": "7b1b3c8f0243",
+        "invariants": "c333b26171d9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2 démonstrations : 3 démonstrations d'exercice relues (raisonnement nommé, hypothèses, justifications, sens des inégalités, conclusions). Corrigé : domaine de (arcsin x)' ajouté (-1 < x < 1). Reste à faire (non corrigé, hors formula_proofs.folders) : les formules de la section 'Les formules' (composée, dy/y = n dx/x, DL usuels, arcsin', arctan', cosh') n'ont pas de démonstration repliée avec ligne Source.",
+        "fingerprint": "7b1b3c8f0243",
+        "invariants": "c333b26171d9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3 contre-calcul : dA = 5π exact (≈ 15,71), ΔA = π x 5,01 (≈ 15,74), écart π(dR)² ; dV = 200π, V = 48000π, dV/V = 1/240 ≈ 0,42 % ; options 92π (0,19 %) et 128π (0,27 %) ; exigence 0,25 % = 120π = part de D ; sin θ ≈ θ : erreur relative θ²/6 (0,02/0,13/0,51 %) ; θmax = cbrt(0,0006) ≈ 0,0843 rad ≈ 4,83°, erreur exacte 0,009996 mm ; cos 0,5 - 0,875 ≈ 0,0026. Corrigé : 'le développement prévoit exactement l'erreur' -> 'au dix-millième de millimètre près' (écart d'ordre θ⁵).",
+        "fingerprint": "7b1b3c8f0243",
+        "invariants": "c333b26171d9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 exécution : 4 blocs python run extraits, check_python.py sans erreur sur chacun, deux exécutions isolées (-I -W error) identiques, aucun avertissement ; aucun bloc modifié depuis les passes 17-19. Rien corrigé.",
+        "fingerprint": "7b1b3c8f0243",
+        "invariants": "c333b26171d9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 concordance : ex. 1 (2,182 ; 0,434 ; 0,762 ; tangente), ex. 2 (8,7156 ; 8,7266 ; 0,0111 ; 0,0843 rad ; 4,8°), ex. 3 (150 796 ; 377 + 251 = 628 ; 289 ; 402 ; 0,42/0,19/0,27 %) identiques au texte, à la démonstration et aux légendes. Les ≈ ajoutés sont justes ; « au dix-millième de mm près » juste (écart Lθ⁵/120 ≈ 4e-6 mm) ; domaine −1 < x < 1 cohérent avec |2x| < 1. Rien corrigé.",
+        "fingerprint": "7b1b3c8f0243",
+        "invariants": "c333b26171d9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 22,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 lecture du code : code inchangé, noms clairs, PEP 8, constantes nommées, pas de numpy ; cas limites : X_F = 0,2 dans ]-1/2 ; 1/2[, pas de division par zéro ni de boucle infinie. Rien corrigé.",
+        "fingerprint": "7b1b3c8f0243",
+        "invariants": "c333b26171d9"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 9 dessins rendue en PNG (Chrome headless) et lue dessin par dessin, comparée au texte et aux 3 zones niveau (Première/Terminale/BAC+1). Valeurs recalculées justes : A(25)=1963,5 ; dA=15,71 ; tangente 1979,20 ; A(25,1)=1979,23 ; ΔA=15,74 ; écart π·0,01≈0,03 ; cos 0,5≈0,8776 / 0,875 / 1 ; ln cosh 1≈0,434, tanh 1≈0,762 ; erreurs 0,0007/0,011/0,088 mm et 4,8° ; 377+251=628, 38+251=289, 377+25=402 mm³. diff-graphe-ex.svg : légende alignée sur le texte (ΔA ≈ 15,74, dA ≈ 15,71 au lieu de =). diff-dl.svg : étiquette 0,8776 et 0,875 déplacée au-dessus de y = 1 (elle était barrée par les deux courbes), étiquette ordre 2 décalée hors de la parabole, cos x descendu sous la graduation 2. Texte du cours juste, non modifié. Avertissements restants acceptés : 0,0007 (point à 2° sans étiquette) et 0,25 % (donné par diff-arbre).",
+        "fingerprint": "7b1b3c8f0243",
+        "invariants": "c333b26171d9",
+        "drawings": "01186eacad2c"
       }
     ],
     "mathematiques/fil-1-linearite/formule-taylor.md": [
