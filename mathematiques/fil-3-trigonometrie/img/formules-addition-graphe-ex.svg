@@ -42,9 +42,9 @@
 <circle cx="630.0" cy="122.7" r="5" fill="#ea580c"/>
 <line x1="685.0" y1="276.7" x2="685.0" y2="151.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
 <circle cx="685.0" cy="151.0" r="5" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="581.0" y="94.94651977083231" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">0,966</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="638.0" y="116.70659488276647" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">0,866</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="693.0" y="144.9587944557249" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">0,707</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="581.0" y="94.94651977083231" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">≈ 0,966</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="638.0" y="116.70659488276647" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">≈ 0,866</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="693.0" y="144.9587944557249" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">≈ 0,707</text>
 <rect x="710.7" y="276.7" width="10" height="28.3" fill="#6b7280"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="715.6666666666666" y="322.93333333333334" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">cos 45° − cos 30° ≈ −0,159 : faux</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="384" font-size="14" fill="#374151" text-anchor="middle">Le point à 15° est presque sur l'axe :</text>
