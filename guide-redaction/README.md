@@ -259,12 +259,17 @@ Règle de Timmy (6 décembre 2026, 21 h 59) : « toute la démonstration des fon
 
 Demande de Timmy (6 décembre 2026, précisée à 21 h 58) : le texte **s'adapte tout seul** au niveau de lecture. Quand le lecteur choisit sa classe dans « Lire au niveau », les passages écrits pour plusieurs classes changent aussitôt ; une page imprimée ou un PDF indique en tête le niveau choisi.
 
-Un passage s'écrit une fois par classe, en blocs qui se suivent (séparés seulement par des lignes vides). Chaque bloc nomme la **première** classe pour laquelle il est écrit :
+Un passage s'écrit une fois par classe, en blocs qui se suivent (séparés seulement par des lignes vides). Chaque bloc nomme la **première** classe pour laquelle il est écrit. Juste avant le premier bloc, un **repère caché** nomme la zone et donne sa plage de classes (choix A de Timmy, 13 décembre 2026) :
 
 ~~~markdown
+<!-- zone-niveau definition-trinome : 3ème → Première -->
 ::: niveau 3ème
 Une fonction de degré 2 dessine une courbe en forme d'arche : la parabole.
 Elle monte, atteint un sommet, puis redescend (ou l'inverse).
+:::
+
+::: niveau Seconde
+Une fonction du second degré s'écrit $f(x) = ax^2 + bx + c$, avec $a \neq 0$ ; sa courbe est une parabole.
 :::
 
 ::: niveau Première
@@ -273,11 +278,13 @@ Sa courbe est une parabole tournée vers le haut si $a > 0$, vers le bas si $a <
 :::
 ~~~
 
+- **Repère caché** : `<!-- zone-niveau <nom> : <première classe> → <dernière classe> -->`, sur sa propre ligne, juste avant la zone (une ligne vide permise). Le nom est en minuscules, sans espace (mots séparés par des tirets), unique dans le cours : c'est lui que le prompt de rédaction et les agents citent pour désigner la zone (« réécris la zone `definition-trinome` »). La plage est celle des variantes écrites. Le site retire la ligne : le lecteur ne la voit pas.
+- **Plage des classes** (Timmy, 13 décembre 2026) : de **N-2 à N**, N étant la classe du cours (champ `classe`). Un cours de première a des variantes de 3ème à Première, un cours de BAC+1 de Première à BAC+1. Jamais au-dessus de la classe du cours ; la variante de la classe du cours est toujours écrite, en dernier.
 - Le site montre la variante écrite pour la classe du lecteur, ou la dernière écrite avant elle ; un lecteur plus jeune que toutes les variantes lit la plus simple. Sans choix, on lit la variante de la classe du cours.
-- Les classes viennent de l'échelle `classes` de `index.md`, rangées de la plus jeune à la plus avancée, une fois chacune ; au moins deux variantes ; une variante pour la classe du cours ou une classe avant.
+- Les classes viennent de l'échelle `classes` de `index.md`, rangées de la plus jeune à la plus avancée, une fois chacune ; au moins deux variantes.
 - Chaque variante se lit seule : mêmes notions, mêmes nombres, mots et notations de sa classe (§ 3). Les démonstrations, formules de référence et codes Python restent hors de ces blocs, en notation mathématique : ils ne changent pas avec le niveau.
 - Ce n'est ni le texte facile à lire (`::: facile`, pour les lecteurs reconnus par la MDPH), ni le détail des calculs (`:::: calcul`).
-- Contrôlé par le vérificateur dans tous les cours (codes `niveau-classe`, `niveau-ordre`, `niveau-seul`, `niveau-cours`, `niveau-bloc` ; section `level_text` de `tools/format-rules.json`).
+- Contrôlé par le vérificateur dans tous les cours (codes `niveau-classe`, `niveau-ordre`, `niveau-seul`, `niveau-cours`, `niveau-bloc`, `niveau-plage`, `niveau-repere`, `niveau-repere-double`, `niveau-repere-plage` ; section `level_text` de `tools/format-rules.json`).
 
 ## 4 quinquies. La démonstration des formules et la qualité des sources
 

@@ -49,20 +49,17 @@ Après la racine, le signe est celui de $a$.
 
 ## Une même fonction, trois écritures
 
+<!-- zone-niveau definition-trinome : 3ème → Première -->
 ::: niveau 3ème
 Une fonction du second degré calcule une image avec un carré, par exemple $f(x) = x^2 - 2x - 3$. Sa courbe n'est pas une droite : c'est une courbe en forme d'arche, la **parabole**. Elle descend jusqu'à un point bas, le sommet, puis remonte.
 :::
 
 ::: niveau Seconde
-Une fonction du second degré s'écrit $f(x) = ax^2 + bx + c$, avec $a \neq 0$. Sa courbe est une **parabole**, comme celle de la fonction carré $x \mapsto x^2$ vue en seconde. Le signe de $a$ dit si elle est tournée vers le haut ($a > 0$) ou vers le bas ($a < 0$).
+Une fonction du second degré s'écrit $f(x) = ax^2 + bx + c$, avec $a \neq 0$. Sa courbe est une **parabole**, comme celle de la fonction carré $x \mapsto x^2$, fonction de référence de seconde. Le signe de $a$ dit si elle est tournée vers le haut ($a > 0$) ou vers le bas ($a < 0$).
 :::
 
 ::: niveau Première
-Une **fonction polynôme du second degré** (on dit aussi un trinôme) est une fonction $f(x) = ax^2 + bx + c$, avec $a \neq 0$. Sa courbe est une **parabole**, déjà rencontrée en seconde.
-:::
-
-::: niveau BAC+1
-Une **fonction polynôme du second degré** est une fonction $f : \mathbb{R} \to \mathbb{R}$, $x \mapsto ax^2 + bx + c$, avec $(a, b, c) \in \mathbb{R}^3$ et $a \neq 0$. Elle est associée au polynôme $aX^2 + bX + c$ de degré 2 de $\mathbb{R}[X]$. Sa courbe est une **parabole** d'axe vertical.
+Une **fonction polynôme du second degré** (on dit aussi un trinôme) est une fonction $f(x) = ax^2 + bx + c$, avec $a \neq 0$. Sa courbe est une **parabole**, déjà rencontrée en seconde, tournée vers le haut si $a > 0$, vers le bas si $a < 0$.
 :::
 
 La même fonction peut s'écrire de trois façons. Par exemple, pour tout réel $x$ :
@@ -98,6 +95,7 @@ flowchart TB
     DL --> F
 ```
 
+<!-- zone-niveau outils-forme-canonique : Seconde → Première -->
 ::: niveau Seconde
 Souvent, on ne connaît que la forme développée. On peut alors faire apparaître un carré, comme dans une identité remarquable : c'est la **forme canonique**. Elle donne le sommet. Un nombre, le **discriminant** $\Delta = b^2 - 4ac$, dit ensuite si la courbe coupe l'axe des abscisses.
 :::

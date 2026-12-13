@@ -1964,24 +1964,32 @@ class TestLevelText(BaseTest):
         return self.check(self.replace_in_model("On découpe l'aire en rectangles fins.", "On découpe l'aire en rectangles fins.\n\n" + block))
 
     def test_passage_for_two_years(self):
-        """Texte par niveau : un passage écrit pour la 3e et pour le BAC+1 dans un cours de BAC+1 ne déclenche rien."""
-        self.assertOnly(self.chapter('::: niveau 3ème\nOn coupe l\'aire en bandes.\n:::\n\n::: niveau BAC+1\nOn subdivise l\'intervalle.\n:::\n'))
+        """Texte par niveau : une zone repérée, écrite pour la première et pour le BAC+1 dans un cours de BAC+1, ne déclenche rien."""
+        self.assertOnly(self.chapter("<!-- zone-niveau aire : Première → BAC+1 -->\n::: niveau Première\nOn coupe l\'aire en bandes.\n:::\n\n::: niveau BAC+1\nOn subdivise l\'intervalle.\n:::\n"))
+
+    def test_zone_without_marker(self):
+        """Texte par niveau : une zone sans repère caché « <!-- zone-niveau … --> » est une erreur « niveau-repere »."""
+        self.assertOnly(self.chapter('::: niveau Première\nOn coupe.\n:::\n\n::: niveau BAC+1\nOn subdivise.\n:::\n'), 'niveau-repere')
+
+    def test_variant_too_young(self):
+        """Texte par niveau : une variante plus de deux classes avant celle du cours (3e dans un cours de BAC+1) est une erreur « niveau-plage »."""
+        self.assertOnly(self.chapter('<!-- zone-niveau aire : 3ème → BAC+1 -->\n::: niveau 3ème\nOn coupe.\n:::\n\n::: niveau BAC+1\nOn subdivise.\n:::\n'), 'niveau-plage')
 
     def test_passage_for_one_year(self):
         """Texte par niveau : un passage écrit pour une seule classe est une erreur « niveau-seul »."""
-        self.assertOnly(self.chapter('::: niveau 3ème\nOn coupe l\'aire en bandes.\n:::\n'), 'niveau-seul')
+        self.assertOnly(self.chapter('<!-- zone-niveau aire : BAC+1 → BAC+1 -->\n::: niveau BAC+1\nOn coupe l\'aire en bandes.\n:::\n'), 'niveau-seul')
 
     def test_unknown_year(self):
         """Texte par niveau : une classe absente de l'échelle de index.md est une erreur « niveau-classe »."""
-        self.assertOnly(self.chapter('::: niveau 3ème\nOn coupe.\n:::\n\n::: niveau BTS\nOn subdivise.\n:::\n'), 'niveau-classe')
+        self.assertOnly(self.chapter('<!-- zone-niveau aire : Première → BTS -->\n::: niveau Première\nOn coupe.\n:::\n\n::: niveau BTS\nOn subdivise.\n:::\n'), 'niveau-classe', 'niveau-cours')
 
     def test_no_variant_for_the_course_year(self):
-        """Texte par niveau : sans variante pour la classe du cours ou avant, erreur « niveau-cours »."""
-        self.assertOnly(self.chapter('::: niveau BAC+2\nOn coupe.\n:::\n\n::: niveau BAC+3\nOn subdivise.\n:::\n'), 'niveau-cours')
+        """Texte par niveau : sans variante pour la classe du cours, erreur « niveau-cours »."""
+        self.assertOnly(self.chapter('<!-- zone-niveau aire : Première → Terminale -->\n::: niveau Première\nOn coupe.\n:::\n\n::: niveau Terminale\nOn subdivise.\n:::\n'), 'niveau-cours')
 
     def test_unclosed_block(self):
         """Texte par niveau : un bloc « ::: niveau » jamais refermé est une erreur « niveau-bloc »."""
-        self.assertReports(self.chapter('::: niveau 3ème\nOn coupe.\n'), 'niveau-bloc')
+        self.assertReports(self.chapter('<!-- zone-niveau aire : Première → BAC+1 -->\n::: niveau Première\nOn coupe.\n'), 'niveau-bloc')
 
 
 class TestReport(BaseTest):

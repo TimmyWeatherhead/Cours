@@ -35086,6 +35086,88 @@
         "findings": "Passe 3 : texte par niveau ajouté (::: niveau) sur la définition du trinôme (3ème, Seconde, Première, BAC+1) et l'annonce de la forme canonique et du discriminant (Seconde, Première) ; mêmes nombres et même exemple x² − 2x − 3 que le cours, vocabulaire de chaque classe vérifié (fonction carré en seconde, R[X] en BAC+1) ; reste du cours inchangé.",
         "fingerprint": "4b44c463bea4",
         "invariants": "e1967d73180b"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe ciblée sur les zones niveau : repères zone-niveau definition-trinome (3ème → Première) et outils-forme-canonique (Seconde → Première) relus, plages conformes à N-2..N (§ 4 quater). Sans la variante BAC+1, la zone definition-trinome se lit bien de la 3ème à la Première, la Première reste en dernier ; texte suivant (trois écritures, exemple x^2-2x-3 = (x-1)^2-4 = (x+1)(x-3), f(0)=-3, S(1;-4)) recalculé en Python, juste. Vocabulaire : 3ème (image, carré, parabole décrite) et Seconde conformes. Corrigé : variante Seconde, « vue en seconde » remplacé par « fonction de référence de seconde » (lecteur de seconde) ; variante Première complétée par l'orientation selon le signe de a, pour garder les mêmes notions que la variante Seconde.",
+        "fingerprint": "3e0db8fe0404",
+        "invariants": "4199efca7725"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources après le diff (repères zone-niveau, variante BAC+1 retirée, deux phrases Seconde/Première retouchées) : la ligne Programme officiel cite exactement l'entrée premiere-specialite du registre (BO n° 14 du 2 avril 2026, en vigueur depuis le 1er septembre 2026, sans remplaçant, vérifiée le 13 décembre 2026) ; les extraits cités couvrent les notions du cours. Les phrases retouchées (fonction carré, fonction de référence de seconde ; sens de la parabole selon le signe de a) restent conformes aux programmes de seconde et de première. La variante BAC+1 retirée ne citait aucun texte officiel. Aucun autre lien vers un texte officiel dans le cours. Registre inchangé, texte du cours inchangé.",
+        "fingerprint": "3e0db8fe0404",
+        "invariants": "4199efca7725"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 9 dessins rendue en PNG et relue. Dessins inchangés depuis la dernière passe ; ils restent conformes au texte retouché : la parabole x² − 2x − 3 (dessin 2) descend jusqu'au sommet S(1 ; −4) puis remonte, comme le dit la variante 3ème ; le dessin 3 montre les paraboles tournées vers le haut pour a > 0 et vers le bas pour a < 0, comme les variantes Seconde et Première. Le retrait de la variante BAC+1 ne laisse aucun dessin orphelin. check_figures : aucune erreur. Aucune correction.",
+        "fingerprint": "3e0db8fe0404",
+        "invariants": "4199efca7725",
+        "drawings": "932971a7752b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral après les retouches de l'agent prof : relu les zones « zone-niveau » definition-trinome et outils-forme-canonique ; x^2 - 2x - 3 = (x - 1)^2 - 4 = (x + 1)(x - 3) recalculé en fractions exactes sur 21 valeurs, f(0) = -3, S(1 ; -4), racines -1 et 3, racines affines 3 et 4 : justes. Aucune correction.",
+        "fingerprint": "3e0db8fe0404",
+        "invariants": "4199efca7725"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : phrases retouchées « fonction de référence de seconde » (programme de seconde : fonction carré) et « tournée vers le haut si a > 0, vers le bas si a < 0 » conformes à la propriété du signe de a (forme canonique a(x - alpha)^2 + beta, minimum si a > 0, maximum si a < 0) ; la variante BAC+1 retirée ne portait aucune formule utilisée ailleurs, démonstrations dépliables et sources inchangées. Aucune correction.",
+        "fingerprint": "3e0db8fe0404",
+        "invariants": "4199efca7725"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : orientation de la parabole recontrôlée par f(alpha + h) + f(alpha - h) - 2 f(alpha) = 2 a h^2, du signe de a (a = 1 : 2, a = -1 : -2) ; Delta = b^2 - 4ac = 4 + 12 = 16 pour l'exemple, racines (2 ± 4)/2 = -1 et 3, cohérentes avec la forme factorisée et le dessin. Aucune correction.",
+        "fingerprint": "3e0db8fe0404",
+        "invariants": "4199efca7725"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 4 blocs python run (l. 231, 520, 641, 794) extraits et passés à tools/check_python.py (0 constat), exécutés isolés deux fois avec -W error : sortie identique, aucun avertissement. Seuls changements depuis la dernière passe : repères zone-niveau, variante BAC+1 retirée, deux phrases retouchées ; aucun bloc Python touché. Rien à corriger.",
+        "fingerprint": "3e0db8fe0404",
+        "invariants": "4199efca7725"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties comparées au texte et aux dessins : delta 16/0/-4 et racines -1, 3, 1 ; f>0 sur ]3;4[, maximum 0,5 en 3,5, somme 7, produit 12 ; g(1)=0, autre racine 2,5, delta 9 et -8, g<=0 sur [1;2,5], minimum de h 2 ; f(40)=32 mm, f(10)=f(70)=14 mm, f>=24 sur [20;60] (40 mm), hauteur 21,875 mm. Tout concorde, arrondis et unités identiques. Rien à corriger.",
+        "fingerprint": "3e0db8fe0404",
+        "invariants": "4199efca7725"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : noms clairs en anglais, PEP 8 respecté, pas de numpy, pas de division par zéro (a non nul dans les exemples), racine seulement si delta >= 0, boucles bornées. Code inchangé depuis la dernière relecture ; rien à corriger.",
+        "fingerprint": "3e0db8fe0404",
+        "invariants": "4199efca7725"
       }
     ],
     "mathematiques/fil-3-trigonometrie/polynomes-racines-complexes.md": [
