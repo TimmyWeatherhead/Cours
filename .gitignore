@@ -10,3 +10,7 @@ verif-agents.md
 agents-maintenance-prompt.md
 .claude/settings.local.json
 agents-pr-body.md
+
+# Verrou du journal des agents (tools/agent_pass.py)
+guide-redaction/journal-agents.json.lock
+guide-redaction/journal-agents.json.*.tmp
