@@ -36,6 +36,6 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="64.0" y="85.11111111111111" font-size="12" fill="#374151" text-anchor="end">40</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="234.99999999999022" y="169.440438077001" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">μ = 20,00</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="592.5000000000049" y="243.41127380789646" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">μ = 20,04</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="375" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">Réglé à 20,00 : fausse alerte 0,135 % (aire bleue foncée, invisible à cette échelle)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="400" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">Décalé à 20,04 : alerte dans 84,1 % des échantillons (aire violette)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="375" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">Réglé à 20,00 : fausse alerte ≈ 0,135 % (aire bleue foncée, invisible à cette échelle)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="400" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">Décalé à 20,04 : alerte dans ≈ 84,1 % des échantillons (aire violette)</text>
 </svg>
