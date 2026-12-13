@@ -15,7 +15,7 @@
 <circle cx="119.0" cy="307.5" r="4" fill="#ea580c"/>
 <circle cx="167.8" cy="254.0" r="4" fill="#ea580c"/>
 <circle cx="236.0" cy="149.9" r="4" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="308.8" y="267.6" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">4 segments : 4,66</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="308.8" y="267.6" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">4 segments : ≈ 4,66</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="308.8" y="298.8" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">courbe : 14/3 ≈ 4,67</text>
 <rect x="132.9" y="248.1" width="44" height="44" fill="none" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4 3"/>
 <path d="M 178.9 244.1 C 244.9 120.1, 500 90, 583 168" fill="none" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#av)"/>

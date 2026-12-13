@@ -38,7 +38,22 @@ Si on dérive chaque coordonnée, on obtient le **vecteur vitesse** :
 
 $$\vec{v}(t) = \big(x'(t) \,;\, y'(t)\big)$$
 
+<!-- zone-niveau vitesse-tangente : Terminale → BAC+2 -->
+::: niveau Terminale
+C'est le vecteur vitesse de la physique-chimie de Terminale : la dérivée du vecteur position. Il est **tangent** à la trajectoire et pointe dans le sens du mouvement (dessin 1). Sur l'ellipse, $x'(t) = -40\sin t$ et $y'(t) = 20\cos t$ : en $t = 0$, $\vec{v} = (0 \,; 20)$, vertical, tangent au bout droit.
+
+Sa norme $\|\vec{v}\| = \sqrt{x'(t)^2 + y'(t)^2}$ est la vitesse au sens courant, celle que la machine appelle l'**avance** : elle vaut 20 en $t = 0$.
+:::
+
+::: niveau BAC+1
+Il est **tangent** à la trajectoire et pointe dans le sens du mouvement (dessin 1), comme la vitesse instantanée de la cinématique. Sur l'ellipse, $\vec{v}(0) = (0 \,; 20)$ et $\vec{v}(\pi/2) = (-40 \,; 0)$ : le point va deux fois plus vite au milieu du grand côté qu'au bout.
+
+Sa norme $\|\vec{v}\|$ est la vitesse au sens courant, celle que la machine appelle l'**avance** ; sur l'ellipse, elle varie de 20 à 40.
+:::
+
+::: niveau BAC+2
 Il est **tangent** à la trajectoire et pointe dans le sens du mouvement (dessin 1). Sa longueur $\|\vec{v}\|$ est la vitesse au sens courant, celle que la machine appelle l'**avance**.
+:::
 
 ![1. Un point M(t) parcourt une ellipse x = 40 cos t, y = 20 sin t ; ses positions à t = 0 ; 0,5 ; 1 ; 1,5 ; 2 et 2,5, et à chaque fois la flèche vitesse, tangente à la courbe. 2. Les deux fonctions x(t) = 40 cos t et y(t) = 20 sin t tracées en fonction de t](img/courbes-trajectoire.svg)
 
@@ -59,11 +74,30 @@ Sa longueur est la vitesse de l'outil.
 
 ## La longueur : additionner des petits segments
 
+<!-- zone-niveau longueur-segments : Terminale → BAC+2 -->
+::: niveau Terminale
+Pour mesurer la longueur d'une trajectoire, on la remplace par une ligne brisée de petits segments. Pendant une petite durée $h$, le point avance d'environ $x'(t)\,h$ en abscisse et $y'(t)\,h$ en ordonnée. D'après le théorème de Pythagore, le petit segment mesure environ :
+
+$$\sqrt{x'(t)^2 + y'(t)^2}\; h$$
+
+Additionner ces longueurs ressemble à additionner les aires de rectangles sous une courbe : on obtient une **intégrale**, celle de la norme de la vitesse. Sur l'arc de l'exercice 1, 4 segments donnent $\approx 4{,}66$ et l'intégrale vaut $14/3 \approx 4{,}67$.
+:::
+
+::: niveau BAC+1
+Pour mesurer la longueur d'une trajectoire, on l'approche par une ligne brisée posée sur une subdivision $a = t_0 < t_1 < \dots < t_n = b$. Sur chaque petit intervalle, la dérivée de chaque coordonnée est presque constante, et le segment de $M(t_k)$ à $M(t_{k+1})$ mesure environ, par Pythagore :
+
+$$\sqrt{x'(t_k)^2 + y'(t_k)^2}\;(t_{k+1} - t_k)$$
+
+Leur somme est une somme de Riemann de la fonction $\|\vec{v}\|$ ; quand le pas tend vers 0, elle tend vers son intégrale. Sur l'arc de l'exercice 1, 4 segments donnent $\approx 4{,}66$ et la limite vaut $14/3 \approx 4{,}67$.
+:::
+
+::: niveau BAC+2
 Pour mesurer la longueur d'une trajectoire, on la remplace par des segments. Sur un petit intervalle de temps $\mathrm{d}t$, le point avance de $\mathrm{d}x = x'(t)\,\mathrm{d}t$ et monte de $\mathrm{d}y = y'(t)\,\mathrm{d}t$. Le petit segment parcouru est l'hypoténuse d'un triangle rectangle (Pythagore) :
 
 $$\mathrm{d}s = \sqrt{\mathrm{d}x^2 + \mathrm{d}y^2} = \sqrt{x'(t)^2 + y'(t)^2}\;\mathrm{d}t$$
 
 La longueur est la somme de tous ces petits segments : une intégrale.
+:::
 
 ::: facile
 On coupe la courbe en tout petits segments.
@@ -74,7 +108,22 @@ On obtient la **longueur** de la courbe.
 
 ## Les coordonnées polaires : distance et angle
 
+<!-- zone-niveau polaires-distance-angle : Terminale → BAC+2 -->
+::: niveau Terminale
+Pour une came, un engrenage ou un perçage en couronne, on repère plutôt un point par sa **distance** $r$ au centre et son **angle** $\theta$ : ce sont les **coordonnées polaires**. En mathématiques expertes, ce sont le module et un argument du nombre complexe $z = x + \mathrm{i}y$, avec $z = r(\cos\theta + \mathrm{i}\sin\theta)$.
+
+Pour la came du cours, $r = 20 + \frac{10}{\pi}\,\theta$ : en $\theta = \frac{\pi}{2}$, $r = 25$, donc le point est $(0 \,; 25)$, d'affixe $25\,\mathrm{i}$. Donner $r$ en fonction de $\theta$, c'est décrire la courbe par un angle qui avance.
+:::
+
+::: niveau BAC+1
+Pour une came, un engrenage ou un perçage en couronne, on repère plutôt un point par sa **distance** $r$ au centre et son **angle** $\theta$ : ce sont les **coordonnées polaires**, celles de la base polaire de la cinématique. On écrit $\overrightarrow{OM} = r\,\vec{u}_r$, comme la forme trigonométrique $r\,\mathrm{e}^{\mathrm{i}\theta}$ d'un nombre complexe.
+
+Une courbe polaire donne $r = r(\theta)$ : c'est la courbe paramétrée par l'angle $M(\theta) = \big(r(\theta)\cos\theta \,;\, r(\theta)\sin\theta\big)$. Pour la came du cours, $r(\pi/2) = 25$ et $M = (0 \,; 25)$.
+:::
+
+::: niveau BAC+2
 Pour une came, un engrenage ou un perçage en couronne, il est plus naturel de repérer un point par sa **distance** $r$ au centre et son **angle** $\theta$. Ce sont les **coordonnées polaires**. Une courbe polaire donne la distance en fonction de l'angle, $r = r(\theta)$ : c'est une courbe paramétrée dont le paramètre est l'angle.
+:::
 
 ::: facile
 On repère un point par 2 nombres.
@@ -86,9 +135,24 @@ Elles servent pour les cames et les engrenages.
 
 ## La courbure : à quel point la courbe tourne
 
+<!-- zone-niveau courbure-cercle : Terminale → BAC+2 -->
+::: niveau Terminale
+Sur une droite, la direction ne change pas ; sur un petit cercle, elle change vite ; sur un grand cercle, lentement. En chaque point d'une courbe, on cherche le cercle qui l'**épouse** le mieux. Son rayon $R$ s'appelle, après le bac, le **rayon de courbure**.
+
+En physique-chimie, un point qui tourne sur un cercle de rayon $R$ à la vitesse $v$ a une accélération vers le centre de $\frac{v^2}{R}$. On admet qu'elle donne aussi le cercle qui épouse l'ellipse : au bout, $v = 20$ et l'accélération vaut 40, donc $R = 400/40 = 10$ mm. Une fraise plus grosse n'y entre pas.
+:::
+
+::: niveau BAC+1
+Sur une droite, la direction ne change pas ; sur un petit cercle, elle change vite ; sur un grand cercle, lentement. En chaque point d'une courbe, on cherche le cercle qui l'**épouse** le mieux, le **cercle osculateur**. Son rayon $R$ est le **rayon de courbure**, et la **courbure** est $\kappa = 1/R$.
+
+En cinématique, un mouvement circulaire de rayon $R$ à la vitesse $v$ a une accélération normale $\frac{v^2}{R}$. Au bout de l'ellipse, $\vec{v} = (0 \,; 20)$ et $\vec{a} = (-40 \,; 0)$, perpendiculaire : $R = 400/40 = 10$ mm, comme dans l'exemple travaillé. Une fraise de rayon plus grand que $R$ n'entre pas dans ce creux.
+:::
+
+::: niveau BAC+2
 Sur une droite, la direction ne change pas. Sur un petit cercle, elle change vite ; sur un grand cercle, lentement. En chaque point d'une courbe, on cherche le cercle qui l'**épouse** le mieux, le **cercle osculateur**. Son rayon $R$ est le **rayon de courbure**, et la **courbure** est $\kappa = 1/R$.
 
 C'est la grandeur clé de la FAO : une fraise de rayon $r$ ne peut pas entrer dans un creux dont le rayon de courbure est plus petit que $r$. La courbure dit où la forme est **la plus serrée**.
+:::
 
 ::: facile
 Une courbe tourne plus ou moins fort.
@@ -140,7 +204,7 @@ $$L = \int_a^b \sqrt{1 + f'(x)^2}\;\mathrm{d}x$$
 - **Résultat.** Avec 4 segments, $L \approx 4{,}66$, un peu moins que $14/3 \approx 4{,}67$ : un segment coupe toujours au plus court.
 - **Interprétation.** L'intégrale additionne ces hypoténuses, comme l'intégrale du lycée additionnait des rectangles.
 
-![1. L'arc x = t², y = (2/3)t³ pour t de 0 à √3, et une ligne brisée de 4 segments qui l'approche : 4,66 au lieu de 14/3 ≈ 4,67. 2. Zoom sur un petit morceau : le segment ds est l'hypoténuse du triangle de côtés dx = x′(t) dt et dy = y′(t) dt](img/courbes-longueur.svg)
+![1. L'arc x = t², y = (2/3)t³ pour t de 0 à √3, et une ligne brisée de 4 segments qui l'approche : ≈ 4,66 au lieu de 14/3 ≈ 4,67. 2. Zoom sur un petit morceau : le segment ds est l'hypoténuse du triangle de côtés dx = x′(t) dt et dy = y′(t) dt](img/courbes-longueur.svg)
 
 Il y a une deuxième lecture, très utile : $\|\vec{v}(t)\|$ est une vitesse, et la distance parcourue est l'**aire sous la courbe de la vitesse**, exactement comme en physique. L'exercice 1 le montre sur un graphe.
 
@@ -262,19 +326,19 @@ $$R = \frac{1\,600^{3/2}}{800} = \frac{64\,000}{800} = 80 \text{ mm}$$
 
 Entre les deux, en $t = \frac{\pi}{4}$, $\sin^2 t = \cos^2 t = \frac{1}{2}$ :
 
-$$R = \frac{(800 + 200)^{3/2}}{800} = \frac{31\,623}{800} \approx 39{,}5 \text{ mm}$$
+$$R = \frac{(800 + 200)^{3/2}}{800} = \frac{1\,000^{3/2}}{800} \approx \frac{31\,623}{800} \approx 39{,}5 \text{ mm}$$
 
 **Étape 4, conclure pour la fraise.** Le plus petit rayon de courbure vaut 10 mm, aux deux bouts. Une fraise de rayon 10 mm (diamètre 20) y touche juste le contour ; une fraise plus grosse laisserait de la matière dans les bouts.
 
 On choisit en pratique un diamètre un peu plus petit, par exemple 16 mm, pour ne pas usiner au rayon limite.
 
-![1. La poche elliptique 80 × 40 mm avec une fraise de rayon 10 mm au bout et le cercle osculateur de rayon 80 au milieu du grand côté. 2. Le rayon de courbure R(t) de 0 à 2π : minimum 10 en t = 0, π et 2π, maximum 80 en t = π/2 et 3π/2, 39,5 en t = π/4](img/courbes-ex.svg)
+![1. La poche elliptique 80 × 40 mm avec une fraise de rayon 10 mm au bout et le cercle osculateur de rayon 80 au milieu du grand côté. 2. Le rayon de courbure R(t) de 0 à 2π : minimum 10 en t = 0, π et 2π, maximum 80 en t = π/2 et 3π/2, ≈ 39,5 en t = π/4](img/courbes-ex.svg)
 
 **Sur le graphe.**
 
 - **Fraise.** À gauche, la fraise de rayon 10 mm, au bout de la poche, se confond avec l'ellipse sur une petite longueur : c'est le cercle osculateur.
 - **Grand cercle.** En pointillés, de rayon 80, il épouse le milieu du grand côté, presque droit.
-- **Courbe $R(t)$.** À droite, elle descend à 10 aux bouts ($t = 0$, $\pi$, $2\pi$), monte à 80 au milieu des grands côtés et passe par 39,5 en $t = \pi/4$.
+- **Courbe $R(t)$.** À droite, elle descend à 10 aux bouts ($t = 0$, $\pi$, $2\pi$), monte à 80 au milieu des grands côtés et passe par $\approx 39{,}5$ en $t = \pi/4$.
 - **Interprétation.** Le plus gros rayon de fraise se lit au **minimum** de cette courbe, la ligne orange.
 
 **Étape 5, la longueur du contour.** La formule donne
@@ -286,27 +350,37 @@ Cette intégrale n'a pas de primitive simple : c'est un cas courant, et on la ca
 ```python run
 from math import cos, sin, pi, hypot
 
-def longueur(n):
-    """Somme des longueurs de n segments posés sur l'ellipse."""
+SEMI_MAJOR_AXIS = 40  # mm
+SEMI_MINOR_AXIS = 20  # mm
+
+
+def ellipse_point(t):
+    """Point of the pocket contour at parameter t."""
+    return SEMI_MAJOR_AXIS * cos(t), SEMI_MINOR_AXIS * sin(t)
+
+
+def polyline_length(segment_count):
+    """Sum of the lengths of segment_count chords laid on the ellipse."""
     total = 0.0
-    for k in range(n):
-        t1, t2 = 2*pi*k/n, 2*pi*(k+1)/n
-        dx = 40*cos(t2) - 40*cos(t1)
-        dy = 20*sin(t2) - 20*sin(t1)
-        total += hypot(dx, dy)
+    for k in range(segment_count):
+        x_start, y_start = ellipse_point(2 * pi * k / segment_count)
+        x_end, y_end = ellipse_point(2 * pi * (k + 1) / segment_count)
+        total += hypot(x_end - x_start, y_end - y_start)
     return total
 
-for n in (8, 100, 10000):
-    print(f"{n:>6} segments : L ≈ {longueur(n):.2f} mm")
+
+for segment_count in (8, 100, 10000):
+    length = polyline_length(segment_count)
+    print(f"{segment_count:>6} segments : L ≈ {length:.2f} mm")
 ```
 
-Avec 8 segments, on trouve 189,00 mm ; avec 10 000, 193,77 mm. Le contour mesure environ **193,8 mm**. À une avance de 600 mm/min, un tour de contour prend $193{,}8 / 600 \approx 0{,}32$ min, soit environ 19 s.
+Avec 8 segments, on trouve $\approx 189{,}00$ mm ; avec 10 000, $\approx 193{,}77$ mm. Le contour mesure environ **193,8 mm**. À une avance de 600 mm/min, un tour de contour prend $193{,}8 / 600 \approx 0{,}32$ min, soit environ 19 s.
 
 # Pièges classiques
 
-> **Piège classique** : prendre le paramètre $t$ pour l'angle polaire. Sur l'ellipse $x = 40\cos t$, $y = 20\sin t$, le point de paramètre $t = \frac{\pi}{4}$ est $(28{,}3 \,; 14{,}1)$, dont l'angle vu du centre vaut
+> **Piège classique** : prendre le paramètre $t$ pour l'angle polaire. Sur l'ellipse $x = 40\cos t$, $y = 20\sin t$, le point de paramètre $t = \frac{\pi}{4}$ est $(20\sqrt{2} \,; 10\sqrt{2}) \approx (28{,}3 \,; 14{,}1)$, dont l'angle vu du centre vaut
 >
-> $$\arctan\frac{14{,}1}{28{,}3} \approx 26{,}6°$$
+> $$\arctan\frac{20\sin(\pi/4)}{40\cos(\pi/4)} = \arctan\frac{1}{2} \approx 26{,}6°$$
 >
 > pas 45°. Sur un cercle les deux coïncident ; sur une ellipse, non.
 
@@ -343,7 +417,7 @@ On considère la courbe $x = t^2$, $y = \frac{2}{3}t^3$, pour $t$ de 0 à $\sqrt
 
    $$L = \frac{2}{3}(8 - 1) = \frac{14}{3} \approx 4{,}67$$
 
-   Contrôle de bon sens : la corde, en ligne droite de $(0 \,; 0)$ à $(3 \,; 3{,}46)$, mesure $\sqrt{9 + 12} = \sqrt{21} \approx 4{,}58$. L'arc est un peu plus long, ce qui est logique : la ligne droite est le plus court chemin.
+   Contrôle de bon sens : la corde, en ligne droite de $(0 \,; 0)$ à $(3 \,; 2\sqrt{3})$, mesure $\sqrt{9 + 12} = \sqrt{21} \approx 4{,}58$. L'arc est un peu plus long, ce qui est logique : la ligne droite est le plus court chemin.
 
 ::: demonstration
 
@@ -377,10 +451,22 @@ $$L = \frac{2}{3}\left(4^{3/2} - 1^{3/2}\right) = \frac{2}{3}(8 - 1) = \frac{14}
 
 ```python run
 from math import sqrt
-n, a, b = 100000, 0, sqrt(3)
-h = (b - a) / n
-L = sum(2 * t * sqrt(1 + t * t) * h for t in (a + (k + 0.5) * h for k in range(n)))
-print(f"L ≈ {L:.4f} ; 14/3 = {14 / 3:.4f}")
+
+STEP_COUNT = 100000
+START, END = 0, sqrt(3)
+
+
+def speed(t):
+    """Norm of the velocity: 2t sqrt(1 + t^2)."""
+    return 2 * t * sqrt(1 + t * t)
+
+
+step = (END - START) / STEP_COUNT
+length = 0.0
+for k in range(STEP_COUNT):
+    midpoint = START + (k + 0.5) * step
+    length += speed(midpoint) * step
+print(f"L ≈ {length:.4f} ; 14/3 = {14 / 3:.4f}")
 ```
 
 ![1. L'arc de (0 ; 0) à (3 ; 2√3), le point de paramètre t = 1 en (1 ; 2/3) et sa vitesse (2 ; 2). 2. La courbe de la vitesse v(t) = 2t √(1 + t²) : elle vaut 2√2 en t = 1 et 4√3 en t = √3 ; l'aire dessous, de 0 à √3, vaut 14/3](img/courbes-ex1.svg)
@@ -449,22 +535,33 @@ Le galet touche le fond si son rayon est au plus ce minimum :
 
 $$15 \le 20$$
 
-**Conclusion.** $R = 20$ mm au fond, $56{,}6$ mm en $x = 20$, $117$ mm en $x = 30$ ; un galet de rayon 15 mm convient.
+**Conclusion.** $R = 20$ mm au fond, $R \approx 56{,}6$ mm en $x = 20$, $R \approx 117$ mm en $x = 30$ ; un galet de rayon 15 mm convient.
 
 :::
 
 ```python run
-R = lambda x: 20 * (1 + x**2 / 400) ** 1.5
+BOTTOM_RADIUS = 20  # mm, equal to 1 / f''(x)
+ROLLER_RADIUS = 15  # mm
+
+
+def curvature_radius(x):
+    """Radius of curvature of y = x^2 / 40 at abscissa x (mm)."""
+    return BOTTOM_RADIUS * (1 + x**2 / 400) ** 1.5
+
+
 for x in (0, 20, 30):
-    print(f"R({x}) = {R(x):.1f} mm")
-print("galet de 15 mm :", "convient" if 15 <= min(R(x / 10) for x in range(-300, 301)) else "trop gros")
+    print(f"R({x}) = {curvature_radius(x):.1f} mm")
+
+smallest_radius = min(curvature_radius(tenth / 10) for tenth in range(-300, 301))
+verdict = "convient" if ROLLER_RADIUS <= smallest_radius else "trop gros"
+print(f"galet de {ROLLER_RADIUS} mm :", verdict)
 ```
 
-![1. Le profil y = x²/40, le cercle osculateur de rayon 20 au fond, celui de rayon 56,6 en x = 20, et un galet de rayon 15 posé au fond. 2. La courbe R(x) = 20 (1 + x²/400)^(3/2) : minimum 20 en x = 0, 56,6 en x = ±20, 117 en x = 30, et la ligne du galet à 15](img/courbes-ex2.svg)
+![1. Le profil y = x²/40, le cercle osculateur de rayon 20 au fond, celui de rayon ≈ 56,6 en x = 20, et un galet de rayon 15 posé au fond. 2. La courbe R(x) = 20 (1 + x²/400)^(3/2) : minimum 20 en x = 0, ≈ 56,6 en x = ±20, ≈ 117 en x = 30, et la ligne du galet à 15](img/courbes-ex2.svg)
 
 **Sur le graphe.**
 
-- **Cercles.** À gauche, le cercle orange de rayon 20, centré en $(0 \,; 20)$, épouse le fond ; le violet, de rayon 56,6, épouse la courbe en $x = 20$.
+- **Cercles.** À gauche, le cercle orange de rayon 20, centré en $(0 \,; 20)$, épouse le fond ; le violet, de rayon $\approx 56{,}6$, épouse la courbe en $x = 20$.
 - **Galet.** Le galet vert de rayon 15 tient dans le fond.
 - **Courbe $R(x)$.** À droite, symétrique, elle est la plus basse en $x = 0$ (20 mm) et monte vite sur les côtés.
 - **Interprétation.** Le galet convient tant que son rayon reste sous le minimum de cette courbe : la ligne verte, à 15, est bien en dessous.
@@ -473,7 +570,7 @@ print("galet de 15 mm :", "convient" if 15 <= min(R(x / 10) for x in range(-300,
 
 **Énoncé.** Pour fileter un alésage à la fraise, la commande numérique fait suivre au centre de l'outil une **hélice** : un cercle de rayon 10 mm autour de l'axe de l'alésage, en montant de 2 mm (le pas du filetage) à chaque tour. On fait 3 tours, avec une avance de 400 mm/min.
 
-![1. Le centre de la fraise suit une hélice de rayon 10 mm et de pas 2 mm autour de l'axe z, sur 3 tours, à partir du point de départ. 2. Un tour déroulé à plat : un triangle rectangle de base 62,83 mm et de hauteur 2 mm, d'hypoténuse 62,86 mm, avec l'angle d'hélice α ≈ 1,82°](img/courbes-helice.svg)
+![1. Le centre de la fraise suit une hélice de rayon 10 mm et de pas 2 mm autour de l'axe z, sur 3 tours, à partir du point de départ. 2. Un tour déroulé à plat : un triangle rectangle de base ≈ 62,83 mm et de hauteur 2 mm, d'hypoténuse ≈ 62,86 mm, avec l'angle d'hélice α ≈ 1,82°](img/courbes-helice.svg)
 
 1. Écrire les équations paramétriques de l'hélice.
 2. Calculer la longueur d'un tour, puis de la trajectoire, et la durée de l'usinage.
@@ -492,11 +589,11 @@ print("galet de 15 mm :", "convient" if 15 <= min(R(x / 10) for x in range(-300,
 
 2. **Longueur et durée.** La vitesse vaut $\vec{v} = (-10\sin t \,;\; 10\cos t \,;\; c)$, de norme constante :
 
-   $$\|\vec{v}\| = \sqrt{100\sin^2 t + 100\cos^2 t + c^2} = \sqrt{100 + 0{,}101} \approx 10{,}005$$
+   $$\|\vec{v}\| = \sqrt{100\sin^2 t + 100\cos^2 t + c^2} = \sqrt{100 + c^2} \approx \sqrt{100{,}101} \approx 10{,}005$$
 
    Un tour ($t$ de 0 à $2\pi$) mesure donc
 
-   $$L_1 = 2\pi \times 10{,}005 \approx 62{,}86 \text{ mm}$$
+   $$L_1 = 2\pi\,\|\vec{v}\| \approx 2\pi \times 10{,}005 \approx 62{,}86 \text{ mm}$$
 
    Les 3 tours mesurent $3 \times 62{,}86 \approx 188{,}6$ mm. À 400 mm/min, l'usinage dure
 
@@ -504,11 +601,11 @@ print("galet de 15 mm :", "convient" if 15 <= min(R(x / 10) for x in range(-300,
 
 3. **Courbure et torsion.** Avec $a = 10$ et $c = \frac{1}{\pi}$, on a $a^2 + c^2 \approx 100{,}101$ :
 
-   $$\kappa = \frac{10}{100{,}101} \approx 0{,}0999 \text{ mm}^{-1} \qquad R = \frac{1}{\kappa} \approx 10{,}01 \text{ mm}$$
+   $$\kappa = \frac{a}{a^2 + c^2} \approx \frac{10}{100{,}101} \approx 0{,}0999 \text{ mm}^{-1} \qquad R = \frac{1}{\kappa} = \frac{a^2 + c^2}{a} \approx 10{,}01 \text{ mm}$$
 
-   $$\tau = \frac{0{,}318}{100{,}101} \approx 0{,}0032 \text{ mm}^{-1}$$
+   $$\tau = \frac{c}{a^2 + c^2} \approx \frac{0{,}318}{100{,}101} \approx 0{,}0032 \text{ mm}^{-1}$$
 
-   Le rayon de courbure, 10,01 mm, est presque celui du cercle de base (10 mm) : vue de près, l'hélice tourne presque comme un cercle.
+   Le rayon de courbure, $\approx 10{,}01$ mm, est presque celui du cercle de base (10 mm) : vue de près, l'hélice tourne presque comme un cercle.
 
       La torsion est faible, environ 30 fois plus petite que la courbure : l'hélice sort lentement de son plan, puisqu'elle ne monte que de 2 mm pendant qu'elle parcourt 63 mm.
 
@@ -537,34 +634,44 @@ Pour monter de $p$ en un tour de $2\pi$, la montée par radian vaut :
 
 $$c = \frac{p}{2\pi} = \frac{1}{\pi} \approx 0{,}318$$
 
-On dérive $M(t) = (10\cos t \,; 10\sin t \,; c\,t)$ et on calcule la norme de la vitesse :
+On dérive $M(t) = (10\cos t \,; 10\sin t \,; c\,t)$ et on calcule la norme de la vitesse, avec $\sin^2 t + \cos^2 t = 1$ :
 
 $$\|\vec{v}\| = \sqrt{100\sin^2 t + 100\cos^2 t + c^2} = \sqrt{100 + c^2} \approx 10{,}005$$
 
-La norme est constante ; la longueur des 3 tours est cette norme fois la durée en radians :
+La norme est constante ; la longueur des 3 tours ($t$ de 0 à $6\pi$) est l'intégrale d'une constante, cette norme fois $6\pi$ :
 
-$$L = 6\pi \times 10{,}005 \approx 188{,}6$$
+$$L = 6\pi\sqrt{100 + c^2} \approx 6\pi \times 10{,}005 \approx 188{,}6 \text{ mm}$$
 
 On divise par l'avance :
 
-$$T = \frac{188{,}6}{400} \approx 0{,}47$$
+$$T = \frac{L}{400} \approx \frac{188{,}6}{400} \approx 0{,}47 \text{ min}$$
 
 Avec $a^2 + c^2 \approx 100{,}101$, les formules de l'hélice donnent :
 
-$$\kappa = \frac{10}{100{,}101} \approx 0{,}0999 \qquad \tau = \frac{0{,}318}{100{,}101} \approx 0{,}0032$$
+$$\kappa = \frac{a}{a^2 + c^2} \approx \frac{10}{100{,}101} \approx 0{,}0999 \text{ mm}^{-1} \qquad \tau = \frac{c}{a^2 + c^2} \approx \frac{0{,}318}{100{,}101} \approx 0{,}0032 \text{ mm}^{-1}$$
 
-**Conclusion.** Trajectoire de 188,6 mm en environ 0,47 min (28 s) ; $R = 1/\kappa \approx 10{,}01$ mm et $\tau \approx 0{,}0032$ mm⁻¹.
+**Conclusion.** Trajectoire d'environ 188,6 mm en environ 0,47 min (28 s) ; $R = 1/\kappa \approx 10{,}01$ mm et $\tau \approx 0{,}0032$ mm⁻¹.
 
 :::
 
 ```python run
 from math import pi, sqrt, atan, degrees
-a, p, tours, avance = 10, 2, 3, 400
-c = p / (2 * pi)
-v = sqrt(a**2 + c**2)
-L = 2 * pi * tours * v
-print(f"L = {L:.1f} mm ; durée = {L / avance * 60:.0f} s ; R = {(a**2 + c**2) / a:.2f} mm")
-print(f"τ = {c / (a**2 + c**2):.4f} /mm ; angle d'hélice = {degrees(atan(p / (2 * pi * a))):.2f}°")
+
+RADIUS = 10  # mm
+PITCH = 2  # mm per turn
+TURNS = 3
+FEED_RATE = 400  # mm/min
+SECONDS_PER_MINUTE = 60
+
+rise_per_radian = PITCH / (2 * pi)
+speed = sqrt(RADIUS**2 + rise_per_radian**2)
+length = 2 * pi * TURNS * speed
+duration = length / FEED_RATE * SECONDS_PER_MINUTE
+curvature_radius = (RADIUS**2 + rise_per_radian**2) / RADIUS
+torsion = rise_per_radian / (RADIUS**2 + rise_per_radian**2)
+helix_angle = degrees(atan(PITCH / (2 * pi * RADIUS)))
+print(f"L = {length:.1f} mm ; durée = {duration:.0f} s ; R = {curvature_radius:.2f} mm")
+print(f"τ = {torsion:.4f} /mm ; angle d'hélice = {helix_angle:.2f}°")
 ```
 
 
