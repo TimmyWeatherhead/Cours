@@ -44,7 +44,7 @@
 <line x1="126.1" y1="312.6" x2="422.4" y2="312.6" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
 <line x1="126.1" y1="312.6" x2="303.9" y2="75.6" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
 <path d="M172.1,312.6 A46,46 0 0,0 153.7,275.8" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="176.1111111111111" y="290.5925925925926" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">53,1°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="176.1111111111111" y="290.5925925925926" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">≈ 53,1°</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="313.8888888888889" y="75.55555555555554" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">u = (3 ; 4)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="422.4074074074074" y="298.5925925925926" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">v = (5 ; 0)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="214.99999999999997" y="356.5925925925926" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">ombre de u : 3</text>
