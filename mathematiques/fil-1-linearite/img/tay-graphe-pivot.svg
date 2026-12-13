@@ -35,8 +35,8 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="167.91304347826087" font-size="12" fill="#374151" text-anchor="end">3</text>
 <line x1="77.0" y1="105.2" x2="83.0" y2="105.2" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="74.0" y="109.21739130434781" font-size="12" fill="#374151" text-anchor="end">4</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="424.38095238095235" y="84.99008182190585" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">exacte 4,17</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="424.38095238095235" y="125.21739130434781" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">L²/(8R) : 4,00</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="424.38095238095235" y="84.99008182190585" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">exacte ≈ 4,17</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="414" y="125.21739130434781" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">L²/(8R) : 4,00</text>
 <rect x="80.0" y="319.5" width="35.2" height="20.5" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4 3"/>
 <path d="M 119.2 322.4 Q 540 330 600 250" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530" y="305" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">zoom</text>

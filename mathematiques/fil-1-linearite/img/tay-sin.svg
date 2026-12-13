@@ -47,5 +47,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="754" y="200" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">ordre 7 : − x⁷/5040</text>
 <line x1="720.0" y1="240.0" x2="748.0" y2="240.0" stroke="#1f2937" stroke-width="4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="754" y="245" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">sin x</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="402" font-size="13" fill="#374151" text-anchor="middle">Plus l'ordre est élevé, plus loin le polynôme suit sin x ; à l'ordre 7, l'écart en x = π n'est que de 0,08.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450" y="402" font-size="13" fill="#374151" text-anchor="middle">Plus l'ordre est élevé, plus loin le polynôme suit sin x ; à l'ordre 7, l'écart en x = π n'est que d'environ 0,08.</text>
 </svg>

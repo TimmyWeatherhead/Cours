@@ -9204,6 +9204,196 @@
         "findings": "Seul l'ordre dans le chapitre a changé (nouveau cours inséré en 3e position) ; texte, calculs, code et dessins inchangés.",
         "fingerprint": "2e6f5ce9df32",
         "invariants": "57a355e8fd03"
+      },
+      {
+        "agent": "prof",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 3 zones Première → BAC+1 dans « Ce que la notion représente » : copie-derivees (tangente puis parabole P2 = 1 + x + x²/2 de e^x en 0 ; Première sans dérivée seconde, Terminale avec dérivée seconde et convexité), factorielles (Première : 3 × 2 × 1 = 6 détaillé par dérivations successives ; Terminale : n! vue en dénombrement), reste-erreur (Première : restes en 0,5 ≈ 0,15 pour la tangente et ≈ 0,024 pour P2 ; Terminale : reste de Lagrange e^c × 0,5²/2, encadré 0,125 < R < 0,25, R ≈ 0,149). Variantes BAC+1 = texte d'origine. Valeurs refaites en Python (e^0,5 ≈ 1,6487). Fractions en blocs $$, paragraphes de moins de 60 mots. Reste du cours inchangé.",
+        "fingerprint": "d0731566e701",
+        "invariants": "7f8ffa8af66e"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 sources (zones niveau Première/Terminale/BAC+1) : ligne Programme officiel conforme au registre (but-gmp-2022, dut-gmp-2010 remplacé par le BUT, cpge-1re-annee-2021, RNCP40113, tous vérifiés le 2026-12-13). Première : tangente et exponentielle au programme, pas de dérivée seconde ni de convexité (la variante l'évite par le nombre dérivé de la dérivée), factorielle seulement en exemple d'algorithme (Suites) donc la nommer avec ses produits explicites est acceptable ; e^0,5 calculé à la calculatrice : correct. Terminale 2019 (annexe Éduscol relue) : dérivée seconde, fonction convexe, définition de n! (combinatoire) et dérivée n-ième (approfondissement) présents ; ni accroissements finis, ni Taylor, ni Lagrange. Correction : le reste de Lagrange est désormais présenté comme un résultat du supérieur admis (hors programme de terminale) ; calcul 0,125 < R < 0,25, R ≈ 0,149 juste. Note : le PDF Première lu (education.gouv.fr 248133) n'est pas daté, à rapprocher de l'annexe 2026 (515408).",
+        "fingerprint": "8912f39a04fe",
+        "invariants": "7f8ffa8af66e"
+      },
+      {
+        "agent": "sources",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 sources (suite) : paragraphe du reste (zone Terminale) coupé en deux après l'ajout de « admis ici », pour respecter la limite de 60 mots ; aucun autre changement.",
+        "fingerprint": "098c687c678a",
+        "invariants": "7f8ffa8af66e"
+      },
+      {
+        "agent": "prof",
+        "pass": 20,
+        "date": "2026-12-13",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Relecture Terminale de la zone reste-erreur après l'agent sources : Lagrange reste présenté comme résultat du supérieur admis, hors programme de terminale (non réintroduit comme notion de Terminale). Corrigé : reste défini par R = f(x) - P(x) ; « ressemble au » remplacé par « écrit ce reste comme » ; « borne... : R ≈ 0,149 » ambigu remplacé par « encadrement », valeur directe e^0,5 - 1,5 ≈ 0,149 vérifiée dans ]0,125 ; 0,25[ (Python).",
+        "fingerprint": "48b54ed1a405",
+        "invariants": "4ada0762ed76"
+      },
+      {
+        "agent": "sources",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 (relecture ciblée) : variante Terminale de la zone reste-erreur reformulée par le prof, confrontée au programme de spécialité de terminale 2019 (terminale-specialite-2019, en vigueur jusqu'à la rentrée 2027) : la formule de Taylor-Lagrange n'y figure pas, elle est bien présentée comme résultat du supérieur admis ; le reste utilise seulement la croissance de l'exponentielle (programme de première 2019) ; R = f(x) - P(x), formule R = e^c x 0,5^2/2, encadrement 0,125 < R < 0,25 et valeur 0,149 justes. Aucune correction, registre inchangé (vérifié le 13 décembre 2026).",
+        "fingerprint": "48b54ed1a405",
+        "invariants": "4ada0762ed76"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : 5 blocs python run extraits et passés à tools/check_python.py (python -I, avertissements = erreurs, graines de hachage 0 et 1) puis relancés deux fois avec -W error : aucune erreur, aucun avertissement, sorties identiques d'une exécution à l'autre ; seul le module math est importé (disponible dans Pyodide), aucun appel interdit. Les 3 zones niveau ajoutées par le prof ne contiennent pas de code ; leurs valeurs recalculées (e^0,5 = 1,64872 ; 1,64872 - 1,5 = 0,149 ; 1,64872 - 1,625 = 0,024 ; 0,125 < R < 0,25) sont justes. Rien corrigé.",
+        "fingerprint": "48b54ed1a405",
+        "invariants": "4ada0762ed76"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : sorties comparées au texte, aux démonstrations, au tableau et aux légendes des dessins. Ex. 1 : P1 = 10,1, P2 = 10,0995, √102 = 10,099505, erreur 4,9e-6, borne 5e-6 : conformes ; arrondi de l'erreur et de la borne passé de .2e à .1e (texte : 0,000 004 9 et 5 × 10^-6). Ex. 2 : bornes 0,016 ; 3,3e-4 ; 3,6e-6 ; 2,5e-8 ; 1,2e-10, seule la dernière < 1e-9, 6 termes : conformes ; second bloc passé de .2e à .1e pour arrondir comme le tableau. Ex. 3 : L = 2,00 mm et 0,632 mm, terme 2 = 1e-6 mm, n = 39,3 -> 40 et 124,2 -> 125 : conformes ; L passé de .4f (0,6325) à .3f (0,632, comme le texte) et unités mm ajoutées. Texte non modifié : aucune valeur fausse.",
+        "fingerprint": "c137802a8bd0",
+        "invariants": "8d4d4ab00a2c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : les 5 blocs réécrits (noms anglais clairs, une étape par ligne dans l'ordre de la démonstration, constantes nommées, lignes < 100 caractères). Ex. 1 : 3/(8*100**2.5)*8/6 et 10 + 2/20 - (1/4000)*4/2 remplacés par A, STEP, value_at_a, first/second_derivative, third_derivative_max, p1, p2, error_bound = f'''(100) h^3/3!, real_error. Ex. 2 : X_MAX, degree, taylor_value, real_error, error_bound, TOLERANCE nommée au lieu du 1e-9 en dur. Ex. 3 : RADIUS, quarter_arc, chord, exact_sagitta, second_term, arc, ratio ; le second bloc affiche aussi le quart de cercle 78,54 mm de la démonstration. Cas limites : pas de division par zéro (arc > 0), asin(L/2R) avec L/2R <= 0,02, boucles bornées. Pas de numpy, module math seul. Sorties inchangées (mêmes valeurs et arrondis que le texte), revérifiées par check_python.py ; texte non modifié.",
+        "fingerprint": "5e77412cb29e",
+        "invariants": "00e697834842"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1 calcul littéral : relu tout le cours, dont les 3 variantes Première/Terminale/BAC+1 des zones copie-derivees, factorielles, reste-erreur (P2 de e^x, 3! = 6, e^0,5 ≈ 1,6487, restes ≈ 0,15 et ≈ 0,024, encadrement 0,125 < R < 0,25) ; recalcul Python de toutes les valeurs (exemple e^0,2, ex. 1 √102, ex. 2 bornes cos, ex. 3 flèche, intégrale de e^-x² ≈ 0,74684, P7(π)) : toutes justes. Les 5 blocs Python concordent avec le texte. Corrigé dans le texte : ≈ ajouté devant 0,74682, e^0,2 ≈ 1,221 403 et les erreurs réelles, √102 ≈ 10,099 505 et l'erreur ≈ 0,000 004 9, ≈ 4,17 (graphe pivot).",
+        "fingerprint": "4e39b2db7e6e",
+        "invariants": "2825c521134f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2 démonstrations : 3 démonstrations directes (ex. 1, 2, 3) : hypothèses, étapes justifiées (Taylor-Lagrange, monotonie de f''' et de la racine, Pythagore), conclusions conformes. Variante Terminale : reste de Lagrange signalé comme admis (hors programme), raisonnement par croissance de exp correct. Rien de faux. Constat non corrigé : la formule de Taylor-Lagrange de la section Les formules n'a pas de démonstration dépliable avec une source universitaire, et la seule source de démonstration (Pythagore) est demonstrations-mathematiques.com, à compléter par l'agent sources.",
+        "fingerprint": "4e39b2db7e6e",
+        "invariants": "2825c521134f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3 contre-calcul : ex. 3 refait par l'angle (corde 2R sin(π/16) ≈ 19,5, flèche R(1-cos π/16) ≈ 0,96, conforme au dessin) ; homogénéité L²/(8R) et L⁴/(128R³) en mm ; ex. 1 contrôlé par 10,1 - √102 ≈ 0,000 495 ; rapports 15, 20 et 200 vérifiés. Corrigé dans le texte (ex. 3 et sa démonstration) : 78,54/0,632 donnait ≈ 124,3, pas 124,2 ; remplacé par 78,54/√0,4 ≈ 124,2 (valeur du bloc Python 5). Aucun bloc Python modifié.",
+        "fingerprint": "4e39b2db7e6e",
+        "invariants": "2825c521134f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : 5 blocs python run inchangés extraits et passés à check_code (0 constat), puis exécutés deux fois isolés avec -W error : sorties identiques, aucun avertissement ; modules math seulement (chargés dans Pyodide). Aucune correction.",
+        "fingerprint": "4e39b2db7e6e",
+        "invariants": "2825c521134f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : sorties comparées au texte modifié par le vérificateur : P1 = 10,1, P2 = 10,0995, √102 ≈ 10,099505, erreur 4,9e-6 < borne 5e-6 ; bornes cos 0,016 / 3,3e-4 / 3,6e-6 / 2,5e-8 / 1,2e-10 ; quart de cercle 78,54 mm, L = 2,000 et 0,632 mm, terme 2 = 1e-6 mm, n ≈ 39,3 → 40 et 78,54 / √0,4 ≈ 124,2 → 125 : tout concorde (texte, démonstration, légendes). Aucune correction.",
+        "fingerprint": "4e39b2db7e6e",
+        "invariants": "2825c521134f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 22,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : blocs inchangés depuis les passes 17-19 ; noms anglais clairs, constante RADIUS nommée, une étape par ligne dans l'ordre de la démonstration, PEP 8, pas de numpy, pas de division par zéro ni racine d'un négatif (chord < 2R), boucles bornées. Aucune correction.",
+        "fingerprint": "4e39b2db7e6e",
+        "invariants": "2825c521134f"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 7 dessins rendue (Chrome headless) et lue dessin par dessin ; valeurs recalculées (P0..P3 de e^x, sin d'ordre 7 en pi = -0,075, bornes et erreurs en x = 0,2, sqrt(102), bornes du cos sur [0 ; pi/4], cordes R = 50 : L = 19,509, e = 0,9607, e(40) = 4,174) : toutes justes et conformes aux zones niveau (tangente 1 + x, P2, reste 0,149 / 0,024, encadrement 0,125 < R < 0,25). Valeurs arrondies marquées : textes d'images (environ 0,08 ; L ≈ 19,5, e ≈ 0,96 ; ≈ 4,17 ; √102 ≈ 10,099505) et étiquettes des dessins tay-sin, tay-corde (e, L/2, R − e), tay-graphe-pivot, tay-graphe-ex1. Chevauchements corrigés : « R − e » barré par OB (tay-corde), « L²/(8R) : 4,00 » sur la courbe (tay-graphe-pivot). Avertissement 0,6 de tay-graphe-ex sans objet (tracé de −0,6 à 1 vérifié, graduation à −0,5).",
+        "fingerprint": "3ac90956ace0",
+        "invariants": "2825c521134f",
+        "drawings": "287ff0eb4174"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 20,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1 (calcul littéral) : relu les 4 textes alternatifs et SVG modifiés par schémas ; recalcul Python : P7(π) = π − π³/6 + π⁵/120 − π⁷/5040 ≈ −0,0752 (écart ≈ 0,08), √102 = 10,0995049, L = 2R sin(π/16) = 19,509, e = R(1 − cos(π/16)) = 0,9607, L/2 = 9,754, R − e = 49,039, e(40) = 50 − √2100 = 4,174 contre 40²/400 = 4,00. Tout juste, aucune correction.",
+        "fingerprint": "3ac90956ace0",
+        "invariants": "2825c521134f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 21,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2 (démonstrations) : les ajouts « ≈ » / « environ » ne touchent aucune démonstration ; arrondis cohérents avec le texte, les blocs Python et les sources citées. Aucune correction.",
+        "fingerprint": "3ac90956ace0",
+        "invariants": "2825c521134f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 22,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3 (contre-calcul) : autre chemin — majorant de Lagrange π⁹/9! ≈ 0,082 ≥ 0,075 ; e par série L²/(8R) + L⁴/(128R³) = 0,9606 ; seuil e = 0,01 : L = 2√(2Re − e²) = 1,9999 ≈ 2,00 ; écarts P₁ − √102 = 0,000495 et √102 − P₂ = 0,0000049. Valeurs confirmées, rien modifié.",
+        "fingerprint": "3ac90956ace0",
+        "invariants": "2825c521134f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 23,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1 exécution : 5 blocs python run exécutés isolés deux fois avec -W error, sorties identiques, check_python sans constat ; aucun bloc modifié depuis les passes 20-22 ; rien corrigé.",
+        "fingerprint": "3ac90956ace0",
+        "invariants": "2825c521134f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 24,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2 concordance : sorties conformes au texte (10,0995 ; 4,9e-6 < 5e-6 ; bornes 0,016 à 1,2e-10 ; L = 2 et 0,632 mm ; 39,3 et 124,2 donc 40 et 125 segments ; 78,54 mm). Les 4 textes alternatifs modifiés recalculés : écart P7(pi) 0,075 soit environ 0,08 ; L 19,51 et e 0,961 ; 4,174 contre 4,00 ; 0,000495 et 4,9e-6. Tout juste, rien corrigé.",
+        "fingerprint": "3ac90956ace0",
+        "invariants": "2825c521134f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 25,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3 lecture du code : code inchangé, déjà relu aux passes précédentes (noms anglais clairs, PEP 8, constantes nommées, sans numpy, pas de division par zéro ni racine négative) ; rien corrigé.",
+        "fingerprint": "3ac90956ace0",
+        "invariants": "2825c521134f"
       }
     ],
     "mathematiques/fil-1-linearite/calcul-integral.md": [
