@@ -1773,6 +1773,124 @@
         "findings": "Ligne fil rouge : lien vers le nouveau cours « Polynômes et racines complexes » ajouté (ordre décalé pour les vibrations) ; reste du cours inchangé, relu.",
         "fingerprint": "61c0af3faf26",
         "invariants": "65c09551f307"
+      },
+      {
+        "agent": "prof",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (Terminale → BAC+2) : 4 zones ajoutées dans « Ce que la notion représente » (engrenage-poulie-dentee, etages-se-multiplient, ce-qui-tourne-vibre, bezier-points-controle) ; variante BAC+2 = texte d'origine. Programmes vérifiés dans les annexes : Terminale STI2D 2019 (relation vitesse linéaire / vitesse angulaire, moment d'un couple, fréquence d'un signal périodique, équations y' = ay + b seulement, engrenages absents), PCSI 2021 maths (équation différentielle linéaire du second ordre à coefficients constants), BUT GMP 1re année 2021 (principes de transmission de puissance), PPN DUT GMP 2010 (F321 engrenages, F314 vibrations, F411 courbes) : ligne Programme officiel cohérente. Valeurs recalculées en Python : 960/3 = 320, 960/9 ≈ 106,7, T = 0,01 s, ω = 200π ≈ 628 rad/s, x'' + ω²x = 0 vérifiée, B(0,5) = (25 ; 22,5) et maximum de y = 22,5. Paragraphes ≤ 60 mots ; fraction en ligne retirée (maths-fraction). Aucune erreur trouvée dans le reste du cours.",
+        "fingerprint": "14275894a094",
+        "invariants": "bf6ab1de46dd"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-13",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne Programme officiel conforme au registre : BUT GMP 2022 (en vigueur) en tête, PPN DUT GMP 2010 cité comme repère remplacé par le BUT (dut-gmp-2010, remplacé, rentrée 2021). Zones de niveau (engrenage-poulie-dentee, etages-se-multiplient, ce-qui-tourne-vibre, bezier-points-controle) : annexe Tle STI2D 2019 relue sur Éduscol (physique : Mouvement de rotation, relation vitesse linéaire / vitesse angulaire, fréquence d'un signal périodique ; maths : a cos(ωt) + b sin(ωt), équations y' = ay + b, pas de second ordre) : variantes Terminale conformes ; x'' + ω²x = 0 réservé à BAC+1 (CPGE 2021, BUT GMP R2.04), cohérent. Physique PCSI : annexe 2 consultée, contenus détaillés non lisibles (tronqués). Aucune correction du cours ; registre complété (terminale-sti2d-2019, cpge-1re-annee-2021).",
+        "fingerprint": "14275894a094",
+        "invariants": "bf6ab1de46dd"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1, exécution : 3 blocs python run extraits et passés à check_python.py (isolé, deux graines, avertissements = erreurs) et python3 -I -W error : aucune erreur, sorties stables, stdlib seule (math), compatibles Pyodide.",
+        "fingerprint": "7ed0b39b7d73",
+        "invariants": "c4ac2df5fd2b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2, concordance : sorties comparées au texte, aux démonstrations et aux légendes (i = 4, Ns = 362,5 tr/min, Cs = 15,2 N·m, Pe ≈ 607 W, Ps ≈ 577 W, v ≈ 3,80 m/s, 6,04/24,2/410,8 Hz ; B(0,5) = (21,25 ; 15), B(0,25) ≈ (12,03 ; 4,69) ; 100/3000/500 Hz). Zones niveau vérifiées : 960/3 = 320, 960/9 ≈ 106,7 tr/min ; T = 0,01 s = 10 ms, ω = 200π ≈ 628 rad/s ; arche B(0,5) = (25 ; 22,5). Corrigé : 24,17 × 17 ≈ 410,8 (faux, donne 410,9) remplacé par 1450 × 17/60 ≈ 410,8 ; 33,3 × 90 = 3000 (faux, 2997) remplacé par 100/3 × 90 = 3000.",
+        "fingerprint": "7ed0b39b7d73",
+        "invariants": "c4ac2df5fd2b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3, lecture du code : noms en notation physique du cours (N_e, Z_s, eta, f_rot), étapes dans l'ordre des démonstrations, pas de numpy, aucune division par une variable nulle, pas de boucle infinie. Corrigé : valeur magique 500 de l'exercice 3 nommée f_pic.",
+        "fingerprint": "7ed0b39b7d73",
+        "invariants": "c4ac2df5fd2b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 3 (suite) : le contrôle 100/3 × 90 = 3000 Hz mis dans un bloc display (règle maths-fraction).",
+        "fingerprint": "43a857986fa1",
+        "invariants": "ed02ab70331d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-13",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1, calcul littéral : zones niveau (engrenage-poulie-dentee, etages-se-multiplient, ce-qui-tourne-vibre, bezier-points-controle) et formules relues ; toutes les valeurs recalculées en Python (960/9, omega 100,53 et 11,17 rad/s, P 503 W, 45 x 0,97^2 = 42,34, ex. 1 : 151,84 / 37,96 rad/s, 607 / 577 W, v = 3,796 m/s, f_eng = 410,83 Hz des deux côtés ; Bézier 25 ; 22,5, 21,25 ; 15, 770/64, 300/64 ; ex. 3 : 3000 Hz des deux côtés). Ajout de « ≈ » devant 106,7 (texte alternatif du train, du graphe, piège 2), 6,04 / 24,2 / 410,8 (conclusion ex. 1 et texte alternatif du spectre), 12,03 ; 4,69 (texte alternatif ex. 2), et « 2π ≈ 6,28 » au piège 3.",
+        "fingerprint": "2cbfb797295d",
+        "invariants": "ee1caa74009f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-13",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2, démonstrations : trois démonstrations directes (ex. 1, 2, 3) relues, données, étapes justifiées (roulement sans glissement, conservation de la puissance avec rendement, définition de Bézier et dérivée aux extrémités), conclusions qui répondent aux questions. Variantes conformes aux programmes : x'' + ω²x = 0 seulement en BAC+1 (CPGE 2021 / BUT), rien au-delà de y' = ay + b en Terminale. Corrigé : « reste dans le polygone de contrôle » était faux pour l'ex. 2 (la courbe coupe x = 20 à y ≈ 13,48 hors du polygone croisé), remplacé par « enveloppe convexe des quatre points de contrôle ». Reste à faire (pas d'erreur) : les formules du cours (i = Zs/Ze, somme des poids de Bézier) n'ont pas de démonstration dépliable sourcée.",
+        "fingerprint": "2cbfb797295d",
+        "invariants": "ee1caa74009f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-13",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3, contre-calcul : rapport par les vitesses périphériques (r_e ω_e = r_s ω_s avec d = mZ), train contrôlé par P = Cω constante (502,65 W en entrée et en sortie), couple ex. 1 par η i C_e et par P_s/ω_s, f_eng contrôlée côté roue (362,5 x 68/60 et 100/3 x 90), Bézier contrôlé par la somme des poids (27+27+9+1)/64 = 1 et par la symétrie de l'arche (y = 90 t(1-t), maximum 22,5 en t = 0,5), homogénéité (tr/min / 60 en Hz, d en m pour v en m/s). Aucun autre écart.",
+        "fingerprint": "2cbfb797295d",
+        "invariants": "ee1caa74009f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-13",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 1, exécution : les 3 blocs python run (ex. 1, 2, 3) relancés isolés avec -W error et contrôlés par check_python.py : aucune erreur ni avertissement, sortie identique d'une exécution à l'autre. Aucune correction.",
+        "fingerprint": "2cbfb797295d",
+        "invariants": "ee1caa74009f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-13",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 2, concordance : sorties comparées aux ajouts du vérificateur : 6,04 / 24,2 / 410,8 Hz, 3,80 m/s, 15,2 N·m (ex. 1) ; B(0,25) = (12,03 ; 4,69), B(0,5) = (21,25 ; 15) (ex. 2) ; 100 / 3000 / 500 Hz (ex. 3). Les ≈ sont justes (valeurs arrondies), 960/9 ≈ 106,7 tr/min juste, 2π ≈ 6,28 fois juste (période 2π/f au lieu de 1/f), enveloppe convexe des points de contrôle juste (propriété des courbes de Bézier). Aucune correction.",
+        "fingerprint": "2cbfb797295d",
+        "invariants": "ee1caa74009f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-13",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 3, lecture du code : blocs déjà relus lors des passes précédentes, inchangés ; pas de numpy, pas de division par zéro ni de boucle infinie. Rien de faux, aucune modification (consigne : ne changer que ce qui est faux).",
+        "fingerprint": "2cbfb797295d",
+        "invariants": "ee1caa74009f"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-13",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 9 dessins rendue (Chrome headless) et lue. Ajout de ≈ devant les valeurs arrondies (texte et <title>) : train (≈ 106,7 tr/min), graphe-ex (≈ 106,7, bilan de puissance), graphe-ex1 (≈ 6,04 / ≈ 24,2 / ≈ 410,8 Hz), graphe-ex2 (≈ 12,03 ; ≈ 4,69). Graphe-ex2 : étiquette t = 0,25 déplacée hors du pointillé x = 20 avec un trait de rappel ; le dessin ne parle pas de polygone, la courbe coupe bien le côté P1P2 vers y ≈ 13,5, même échelle en x et y. Autres dessins conformes au texte (320 tr/min, T = 10 ms, 1/8-3/8, 45 N·m, 100/500/3000 Hz). Texte du cours non modifié.",
+        "fingerprint": "2cbfb797295d",
+        "invariants": "ee1caa74009f",
+        "drawings": "094d25554321"
       }
     ],
     "mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md": [
