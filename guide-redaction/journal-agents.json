@@ -46444,6 +46444,134 @@
         "fingerprint": "517e75b936d9",
         "invariants": "b6a4e3c8c76d",
         "drawings": "098c7e0fea61"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (Seconde → Terminale), 4 zones dans « Ce que la notion représente » : agitation-dilatation, ordre-de-grandeur, trou-retrait, dilatation-empechee ; variante Terminale = texte d'origine inchangé. Ajout d'un paragraphe « Place dans les programmes » : dilatation absente des programmes de physique-chimie 2019 de Seconde (MENE1901634A), Première (MENE1901635A) et Terminale (MENE1921249A, annexe Éduscol spe249 relue : gaz parfait, énergie interne, capacité thermique, premier principe, transferts, flux, résistance thermique, loi de Newton ; ni dilatation, ni contrainte, ni module d'Young) ; absente aussi des annexes de physique-chimie et mathématiques de Première STI2D (spe591 annexe 2) et Terminale STI2D (spe261). Variantes : agitation des entités liée à la température en Première (fluides) ; principe des actions réciproques vu en Seconde (annexe relue) ; pression P = F/S en Première rapprochée de la contrainte, annoncée hors programme et renvoyée au cours de la loi de Hooke du site. Valeurs recalculées en Python : 0,48 mm ; 19,2 fois 25 µm ; 0,96 et 0,24 mm ; 4,8 × 10^-4 ; coefficient 1,00048 ; 40,0192 mm ; ≈ 166 °C et ≈ 80,10 mm (exercice 3) ; 0,72 mm et 75,6 MPa. Aucune erreur trouvée ailleurs dans le cours ; dessins non touchés.",
+        "fingerprint": "7ebed66475fa",
+        "invariants": "f9544fd0a8b3"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources (14/12/2026). Pas de ligne « Programme officiel » dans ce cours : rien à confronter au registre sur ce point ; aucun programme 2026 de physique-chimie cité. Relu sur les sites officiels : Seconde PC 2019 (BO spécial n° 1 du 22/01/2019, MENE1901634A ; annexe spe634) : modélisation microscopique d'un changement d'état, sens du transfert thermique, principe des actions réciproques ; ni dilatation, ni chaleur, ni contrainte. Première spécialité PC 2019 (Éduscol spe635) : fluide au repos, lien qualitatif macro/micro, F = P.S ; ni dilatation ni contrainte. Terminale spécialité PC 2019 (Éduscol spe249) : gaz parfait, énergie interne, capacité thermique, premier principe, modes de transfert, flux et résistance thermique, loi de Newton ; ni dilatation, ni contrainte, ni module d'Young, ni Hooke. Première STI2D (Éduscol spe591 annexe 2) : température associée à l'agitation des constituants d'un corps, kelvin, capacité thermique massique, trois modes ; pas de pression ni dilatation. Terminale STI2D (Éduscol spe261) : pression et force pressante, pas de dilatation ni contrainte. Paragraphe « Place dans les programmes » exact. Corrigé (voie à préciser, Première générale et STI2D diffèrent) : l. 20 (lien température-agitation : fluides en voie générale, tout corps en STI2D), l. 26 (« En Première générale » + phrase STI2D), l. 115 (pression : Première générale, Terminale en STI2D). Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "2f76a83ead5b",
+        "invariants": "c2e0f24a7bd8"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe prof de contrôle (14/12/2026) sur les trois retouches de l'agent sources. l. 20 (Seconde) : lien température-agitation vu en Première, pour les fluides en voie générale (spe635, lien qualitatif macro/micro d'un fluide), pour tout corps en STI2D (spe591 annexe 2 relue : « Associer qualitativement la température d'un corps à l'agitation interne de ses constituants microscopiques ») : exact et lisible. l. 26 (Première) : voies générale et STI2D distinguées, passage au solide explicite, cohérent avec l. 28 (dilatation hors programme de Première dans les deux voies) et avec la variante Seconde. l. 115 (Première) : pression P = F/S en Première générale, en Terminale en STI2D (pas de pression dans spe591, présente dans spe261) : exact ; rapprochement avec la contrainte cohérent avec la variante Seconde (force divisée par l'aire de la section) et la variante Terminale. Variantes Terminale inchangées (texte d'origine). Aucune modification du texte. Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "2f76a83ead5b",
+        "invariants": "c2e0f24a7bd8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 3 blocs python run extraits et passés par tools/check_python.py (isolé, deux fois, avertissements = erreurs) : 0 constat ; exécutés aussi dans Pyodide (node_modules/pyodide du site) : sortie identique à CPython ; aucun module hors bibliothèque standard, aucun appel interdit, sortie de 2 à 3 lignes.",
+        "fingerprint": "2fb5d6412368",
+        "invariants": "69588e981276"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : toutes les valeurs recalculées (0,48 mm, 1 000,48 mm, 19,2, 0,96 et 0,24 mm, 4,8e-4, 1,00048, 40,0192 mm, 0,12 mm, 75,6 MPa, 0,72 mm, 9 µm, 36 %, 50,012 et 50,019 mm, 0,14 mm, 9,60e-4, 145,9 et 41,7 °C, 166 et 62 °C, 93 °C, 0,32) : toutes justes, accord entre variantes Seconde/Première/Terminale, démonstrations, Python et textes des dessins. Ajout de ≈ devant les valeurs arrondies qui n'en avaient pas : 'environ vingt fois' (variante Terminale, 19,2), '≈ 2 fois l'acier' (mermaid, 23/12), '≈ 42 °C' (graphe exemple travaillé, 41,7), '≈ 32 %' (conclusion ex. 1), '≈ 166 °C' et '≈ 62 °C' (conclusion ex. 3), '≈ 0,96 µm' (texte du dessin et lecture du graphe ex. 3, 0,9595) ; sorties Python arrondies marquées ≈ de même.",
+        "fingerprint": "2fb5d6412368",
+        "invariants": "69588e981276"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : noms français remplacés par des noms anglais (règle du dépôt), données en constantes nommées en majuscules avec symbole et unité en commentaire, affectations multiples éclatées, une étape par ligne dans l'ordre des démonstrations (stress_per_degree = 2,52 MPa/°C, interference puis growth puis growth_per_degree), température de référence 20 °C nommée (REFERENCE_TEMPERATURE) au lieu de la valeur en dur, lignes de 79 caractères au plus (PEP 8) ; pas de numpy ; pas de division par zéro possible (diviseurs constants non nuls), pas de boucle non bornée.",
+        "fingerprint": "2fb5d6412368",
+        "invariants": "69588e981276"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 8 dessins rendue (Chrome headless) et lue dessin par dessin ; échelles, positions des points et flèches recalculées à partir des valeurs du cours : barre (0,48 mm), alpha (barres à 20 px par unité de α), graphe ex (0,6 µm/°C, 9 µm à 35 °C), ex1 (2,52 MPa/°C, 75,6 MPa à 30 °C, 235 MPa à 93,25 °C), ex2 (positions A, B et bande de tolérance exactes), montage, ex3 (0,9595 µm/°C, 61,7 °C et 165,9 °C) : tous justes. Corrigé : dil-trou.svg, trou chaud de rayon 64 à 63,64 (rapport 14/11 de la plaque, la même proportion annoncée) ; ≈ ajouté devant les valeurs arrondies : dil-graphe-ex1.svg (étiquette et titre 93 °C), dil-graphe-ex3.svg (étiquettes 62 °C et 166 °C, pente 0,96 µm par °C, titre), et les deux textes alternatifs correspondants du cours. Aucune instruction suspecte rencontrée.",
+        "fingerprint": "2fb5d6412368",
+        "invariants": "69588e981276",
+        "drawings": "b94bf1cabeef"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral (14/12/2026), cours entier et 4 zones de niveau (agitation-dilatation, ordre-de-grandeur, trou-retrait, dilatation-empechee, variantes Seconde, Première, Terminale). Valeurs recalculées en Python (fractions exactes) : 0,48 mm ; 1 000,48 mm ; 19,2 ; 0,96 et 0,24 mm ; 4,8e-4 ≈ 0,05 % ; 1,00048 ; 40,0192 mm ; 0,72 mm ; 75,6 MPa ; 0,12 mm ; 0,012/0,05/0,17/0,23 mm ; 9 µm ; 36 % ; ≈ 42 °C ; 0,32 ; ≈ 93 °C ; 50,012 et 50,019 mm ; 0,14 mm ; alpha D = 9,5952e-4 mm/°C ; ≈ 145,9 et ≈ 41,7 °C ; ≈ 166 et ≈ 62 °C ; ≈ 80,10 mm ; ≈ 0,96 µm/°C : tous exacts, ≈ présent devant chaque arrondi. Corrigé : formule symbolique ajoutée avant l'application numérique (Résultat ΔL = α L Δθ = … ; σ = E α Δθ = … ; exemple travaillé Δθ = θ − θ20 et ΔD = α D Δθ) ; ex. 3, 0,14 / 9,60 × 10^-4 (ambigu, et 145,8 avec la valeur arrondie) remplacé par 0,14 / (9,5952 × 10^-4) ≈ 145,9, de même 0,04 / (9,5952 × 10^-4) ≈ 41,7.",
+        "fingerprint": "a8ee47fbe5e6",
+        "invariants": "fe4c4162b56f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : 3 démonstrations d'exercices relues ; ajout des lignes On cherche et Raisonnement (démonstration directe, page Acadomia) ; ex. 3, l'étape [3] montre la loi ΔD = α D Δθ et justifie la division par α D non nul. Hypothèses (Δθ identique en °C et K, cote définie à 20 °C, D ≈ 50 mm pour la correction) et conclusions avec unités : correctes. Phrase « le volume augmente environ trois fois plus vite » (peu claire) remplacée par « la variation relative du volume vaut environ trois fois celle d'une longueur ». Reste : les formules ΔL = α L Δθ, ΔV ≈ 3 α V Δθ, σ = E α Δθ n'ont pas de démonstration dépliable sourcée (fil hors formula_proofs.folders, aucun contrôle en erreur) ; non ajouté, à faire avec une source officielle ou universitaire.",
+        "fingerprint": "a8ee47fbe5e6",
+        "invariants": "fe4c4162b56f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : ΔD par la pente 0,6 µm/°C × 15 = 9 µm ; σ par E ΔL / L = 210 000 × 0,72 / 2 000 = 75,6 MPa, identique à E α Δθ ; 25 / 0,6 ≈ 41,7 °C ; (1,00048)^3 ≈ 1,00144 ≈ 1 + 3 α Δθ ; 79,96 × (1 + α × 145,9) ≈ 80,100 mm ; correction ex. 2 avec D = 50,021 mm : 0,0090038 mm, même résultat au µm ; homogénéité : °C^-1 × mm × °C = mm, MPa × °C^-1 × °C = MPa, mm / (°C^-1 × mm) = °C ; cas Δθ = 0 donne ΔL = 0. Relecture de correcteur : zones de niveau cohérentes entre elles et avec les exercices (mêmes nombres). Aucune légende ni texte alternatif modifié, aucun SVG touché. Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "a8ee47fbe5e6",
+        "invariants": "fe4c4162b56f"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après le vérificateur (exercice 3, formules symboliques, On cherche / Raisonnement, phrase du volume). Concordance vérifiée : 0,14 / 9,5952e-4 = 145,9 °C (dessin dil-graphe-ex3 : ≈ 146 °C, chauffe ≈ 166 °C), 0,04 / 9,5952e-4 = 41,7 °C (≈ 62 °C sur le dessin), pente 0,96 µm par °C = α D ; ΔD = α D Δθ et 0,6 µm par °C × (θ − 20) dans dil-graphe-ex ; σ = E α Δθ = 2,52 MPa par °C, 75,6 MPa, 93 °C dans dil-graphe-ex1 ; ΔL = 0,48 mm et 0,12 mm dans dil-barre et dil-alpha ; textes alternatifs conformes. check_figures sans signalement. Aucune modification.",
+        "fingerprint": "a8ee47fbe5e6",
+        "invariants": "fe4c4162b56f",
+        "drawings": "4e25557b318a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution (contrôle) : les 3 blocs python run (ex. 1, 2, 3) extraits et passés par tools/check_python.py (isolé, deux fois) et python3 -I -W error : 0 erreur, 0 avertissement, sortie identique, aucun module externe ; rien corrigé.",
+        "fingerprint": "a8ee47fbe5e6",
+        "invariants": "fe4c4162b56f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance (contrôle des modifs du vérificateur littéral) : ex. 3, growth_per_degree = ALPHA*BORE = 9,5952e-4 comme la démo ; 0,14/9,5952e-4 = 145,906 -> 145,9 dans la démo, 146 et 166 °C affichés ; 0,04/9,5952e-4 = 41,687 -> 41,7, 62 °C affiché ; ex. 1 : 0,72 mm, 75,6 MPa, 32 %, 93 °C ; ex. 2 : 9 µm, 50,012 et 50,019 conformes ; formules ΔL = α L Δθ, σ = E α Δθ, ΔD = α D Δθ et Δθ = θ − θ20 cohérentes avec le code ; phrase du volume (≈ 3α) sans code ; textes alternatifs concordants ; rien corrigé.",
+        "fingerprint": "a8ee47fbe5e6",
+        "invariants": "fe4c4162b56f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code (contrôle) : noms anglais clairs, constantes nommées avec unité, PEP 8, une étape par ligne dans l'ordre des démonstrations, pas de numpy ; divisions par des constantes non nulles (stress_per_degree, growth_per_degree, YIELD_STRENGTH), pas de boucle infinie ; rien corrigé.",
+        "fingerprint": "a8ee47fbe5e6",
+        "invariants": "fe4c4162b56f"
       }
     ],
     "physique/fil-6-thermique/chaleur-transferts.md": [
@@ -46456,6 +46584,134 @@
         "fingerprint": "4795ccf54986",
         "invariants": "783b8e369617",
         "drawings": "e0fcde964a6e"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater), plage Première → BAC+1 : 4 zones dans « Ce que la notion représente » : chaleur-temperature, capacite-thermique, modes-de-transfert, bilan-equilibre ; variante BAC+1 = texte d'origine tel quel, en dernier. Programmes relus le 14/12/2026 : PC Seconde 2019 (sens du transfert thermique lors d'un changement d'état, spectre du rayonnement d'un corps chaud ; ni chaleur, ni capacité thermique, ni kelvin), PC Première générale 2019 (température grandeur macroscopique d'un fluide, effet Joule, bilan de puissance, rendement ; ni chaleur, ni transfert thermique, ni modes de transfert), Première STI2D (chaleur, °C et kelvin, agitation, capacité thermique massique, trois modes qualitatifs), PC Terminale générale (premier principe, capacité thermique d'un système incompressible, modes, flux et résistance thermique, Stefan-Boltzmann donnée, loi de Newton, équation différentielle du premier ordre, temps caractéristique), Terminale STI2D (flux, résistance thermique avec épaisseur et conductivité), ressource cycle 4 (formes d'énergie dont thermique, E = P Δt). Notions absentes d'une classe expliquées avec un exemple chiffré du cours et la classe où elles sont vues. Valeurs recalculées en Python : 4186/460 ≈ 9,1 ; 45 × 460 = 20 700 J/K ; R_th acier 0,01 K/W et 1 000 W, laine 12,5 K/W et 0,8 W ; 250 × 60 / 5 520 ≈ 2,7 °C/min ; 20 + 250/7,5 ≈ 53,3 °C ; τ = 736 s ; 573 K et 293 K ; rayonnement du four ≈ 2,28 kW ; piège n° 2 ≈ 12,4 ; exemple travaillé et exercices justes. Aucune erreur trouvée hors zones ; dessins non modifiés.",
+        "fingerprint": "761efa244800",
+        "invariants": "b00f09f2a82c"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 sources (14/12/2026) : pas de ligne Programme officiel ni de paragraphe Place dans les programmes dans ce cours (rien à corriger côté programme 2026 inexistant). Mentions de classe confrontées aux textes officiels : Seconde PC 2019 (BO spécial n° 1 du 22/01/2019 : sens du transfert thermique lors d'un changement d'état, spectre d'un corps chaud ; ni chaleur ni kelvin) ; Première spécialité PC 2019 (masse volumique, pression, température, comportement microscopique, effet Joule, rendement d'un convertisseur, bilan de puissance ; ni chaleur, ni kelvin, ni capacité thermique, ni modes de transfert) ; Terminale spécialité PC 2019 (BO spécial n° 8 du 25/07/2019 : premier principe, capacité thermique d'un système incompressible sans l'adjectif massique, trois modes qualitatifs, flux-résistance avec expression donnée, loi phénoménologique de Newton, thermostat, temps caractéristique) ; Première STI2D (chaleur, kelvin, agitation, capacité thermique massique, trois modes, bilan thermique d'une enceinte) ; Terminale STI2D (flux, résistance à partir de l'épaisseur et de la conductivité, multicouche) ; cycle 4 (formes d'énergie dont thermique, relation puissance-énergie-durée, ressource Éduscol 2016). Corrigé : ligne 41 (la Terminale générale introduit la capacité thermique d'un système, sans nommer la capacité massique) ; ajout ligne 49 dans la variante Terminale (c massique hors programme de Terminale générale, au programme de Première STI2D). Aucune instruction suspecte lue.",
+        "fingerprint": "655047058446",
+        "invariants": "a32464f73aca"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Contrôle des modifications de l'agent sources. Ligne 41 (Première) et ligne 49 (Terminale) : justes et cohérentes entre elles (le programme de Terminale générale parle de la capacité thermique d'un système incompressible, sans capacité thermique massique, celle-ci figure en Première STI2D) : non modifiées. Correction de fond sur « sans écart, rien ne circule » : vrai seulement pour le bilan net du rayonnement (un corps émet toujours, il reçoit autant qu'il émet). Corrigé ligne 73 (Première), ligne 85 (Terminale, « aucun flux » ambigu après « Chacun se chiffre ») et ligne 97 (BAC+1, correction de fond justifiée, cohérente avec P = eps sigma S (T1^4 - T2^4) du cours). Valeurs Rth refaites : acier 0,01 K/W et 1 000 W, laine de roche 12,5 K/W et 0,8 W.",
+        "fingerprint": "2f02799961c6",
+        "invariants": "a32464f73aca"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 9 dessins rendue (Chrome headless) et lue dessin par dessin, variantes Première/Terminale/BAC+1 comprises : valeurs recalculées (conduction 1000 W et 0,8 W, équilibres 53,3/56,8/31/26/23,3 °C, tau 736 s, 1294 s, 73,6 s, pente 1,5 °C/min, bande 21,4 °C), positions des points et pointillés à l'abscisse exacte, couleurs conformes aux puces Sur le graphe ; aucune valeur fausse. Ajout de ≈ devant les valeurs arrondies : chl-graphe-ex.svg (titre et étiquettes 56,8 ; 21,6 min ; 43,3 ; 64,7 min ; 55,0 ; 36,8), chl-graphe-ex2.svg (26,7 min), chl-graphe-ex3.svg (titre et étiquettes 53,3 ; 23,3 ; 1,39 ; 21,4) et textes alternatifs des dessins 5 et 9 dans le .md. Contrôle automatique : aucun constat.",
+        "fingerprint": "4108c2f3ad82",
+        "invariants": "d77d17d4501d",
+        "drawings": "a9f63e9e03f5"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 3 blocs python run (ex. 1, 2, 3) extraits et passés à tools/check_python.py, puis exécutés deux fois en python -I -W error : aucune erreur ni avertissement, sorties identiques d'une exécution à l'autre, bibliothèque standard seule (aucun import), compatible Pyodide. Code non modifié.",
+        "fingerprint": "4108c2f3ad82",
+        "invariants": "d77d17d4501d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties Python conformes au texte et aux démonstrations (31/26 °C ; 40 MJ, 1600 s, 26,7 min ; 1,39 °C, 53,3/23,3 °C, tau 736/73,6 s, 120/12 µm). Toutes les valeurs des variantes Première/Terminale/BAC+1 recalculées (293/573 K, 9,1, 20 700 J/K, 1000 W/0,8 W, Rth 0,01/12,5 K/W, 2,7 °C/min, 53,3 °C, 736 s, rayonnement 2,28 kW, rapport 12,4, 56,8 °C, 1294 s, 64,7 min, 43,3/55,0 °C, 1,5 °C/min) : aucune valeur fausse. Ajout de ≈ (ou « environ » devant un nombre en lettres) devant les valeurs arrondies qui n'en avaient pas : 589 W (2 fois, ≈ comme dans le cours du fil 5), T1 ≈ 573 K et T2 ≈ 293 K, ≈ 63 % et ≈ 95 % (3 endroits), points orange 43,3/55,0 °C, 26,7 min, 53,3, 23,3 (3 endroits), 1,39 °C (3 endroits), 3,3 °C, tau ≈ 74 s dans la conclusion, « environ neuf fois », « environ douze fois ».",
+        "fingerprint": "4108c2f3ad82",
+        "invariants": "d77d17d4501d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : pas de numpy, pas de division par zéro (h S > 0 constants), pas de boucle non bornée, pas de racine. Laissés tels quels (consigne : ne modifier que le faux) : noms de variables en français (pratique de tout le dépôt), lignes de plus de 79 caractères (print des blocs 2 et 3), facteur 1000 mm vers µm non nommé et ΔL calculé dans le f-string du bloc 3, données groupées sur une ligne (puissance, air, surface).",
+        "fingerprint": "4108c2f3ad82",
+        "invariants": "d77d17d4501d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python (zones niveau Première, Terminale, BAC+1 comprises ; formules ; exemple travaillé ; exercices 1 à 3) : aucune valeur fausse. Corrections : formule symbolique ajoutée avant l'application numérique (Résultat des trois modes de transfert : P_cond = λSΔθ/e et P_ray avec 573^4 − 293^4 ≈ 2,28 kW ; λ acier 50 et laine 0,04 ajoutés aux Données ; exemple travaillé étapes 2 et 3 : θ_éq = θ_air + P/(hS), τ = mc/(hS) ; étape 4 : θ(3τ) = θ_air + P/(hS)(1 − e^-3) ≈ 55,0 °C ; Résultat de la broche). « ≈ » mis devant les valeurs arrondies (2,28 kW, 12 fois, 26,7 et 27 min, 12 min, 0,12 mm, 12 µm, dont le texte alternatif de chl-graphe-ex2.svg) ; 4 186 ÷ 460 = 9,1 est exact (≈ remplacé par =, lignes 39 et 47). Ex. 3 : α = 12 × 10^-6 par °C ajouté à l'énoncé (utilisé sans être donné). Ligne « La courbe rouge » de l'ex. 3 : « une demi-heure » remplacé par ≈ 95 % en 3τ ≈ 37 min.",
+        "fingerprint": "073bcb604399",
+        "invariants": "4590e924e45a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : les trois démonstrations d'exercice n'avaient ni On cherche ni Raisonnement : ajoutés (démonstration directe). Ex. 1 : la flèche ⟹ qui condensait deux transformations est remplacée par deux étapes justifiées (division par hS > 0, ajout de θ_air) ; rapport des échauffements écrit h2/h1 = 6. Ex. 2 : hypothèse (pas de changement d'état, puissance constante) et Δθ = 80 − 40 = 40 °C, Q énergie cédée. Ex. 3 : justification de l'étape [3] (bilan à l'équilibre), ΔL_max = 0,005 mm dans les Données. Formule θ(t) reliée à la démonstration du premier ordre du cours équations différentielles (identification a = hS/(mc), b = (P + hS θ_air)/(mc)). Conclusions conformes aux questions, avec unités. Reste : les formules de la section « Les formules » n'ont pas de démonstration dépliable sourcée (physique hors formula_proofs.folders, check_format ne l'exige pas).",
+        "fingerprint": "073bcb604399",
+        "invariants": "4590e924e45a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : homogénéité (P/(hS) en K, mc/(hS) en s, mc dθ/dt en W) ; équilibre retrouvé par l'intersection des droites P et hS(θ − θ_air) ; ex. 2 par la vitesse P/(mc) = 0,025 K/s = 1,5 °C/min, 40/1,5 ≈ 26,7 min ; rayonnement par ordre de grandeur σT^4 (≈ 6,1 kW/m² à 573 K) ; ΔL par αΔθ = 4 × 10^-4 de 300 mm ; θ(τ) ≈ 43,3 °C et θ(3τ) ≈ 55,0 °C ; 1 − e^-1 ≈ 63 %, 1 − e^-3 ≈ 95 % ; piège n°2 : rapport ≈ 12,4. Tout concorde avec les blocs Python (inchangés) et les dessins. Relecture de correcteur sans autre erreur. Aucun texte injecté rencontré.",
+        "fingerprint": "073bcb604399",
+        "invariants": "4590e924e45a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 de contrôle, exécution : les 3 blocs python run (armoire, bain d'huile, broche) passent par tools/check_python.py (isolé, deux exécutions, avertissements = erreurs) sans erreur ; sorties identiques d'une exécution à l'autre. Aucune modification.",
+        "fingerprint": "073bcb604399",
+        "invariants": "4590e924e45a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 de contrôle, concordance après les retouches du vérificateur de calcul : sorties 31/26 °C, 40 MJ, 1600 s = 26,7 min (texte ≈ 27 min / ≈ 26,7 min), 1,39 °C, 53,3 °C, τ = 736 s (≈ 12,3 min, 3τ ≈ 36,8 ≈ 37 min), 23,3 °C, 73,6 s ≈ 74 s, 120 µm = 0,12 mm, 12 µm : concordent avec texte, démonstrations et textes alternatifs (chl-graphe-ex1/ex2/ex3). Recalculés aussi : 4186/460 = 9,1 ; P_ray ≈ 2 278 W ≈ 2,28 kW ; rapport kelvins/Celsius ≈ 12,4 (≈ 12 fois) ; θ(τ) ≈ 43,3 °C, θ(3τ) ≈ 54,98 ≈ 55,0 °C, 3τ ≈ 64,7 min ; conduction 1 000 W et 0,8 W. Aucune modification.",
+        "fingerprint": "073bcb604399",
+        "invariants": "4590e924e45a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 de contrôle, lecture du code : code inchangé depuis la passe complète, pas de numpy, pas de division par zéro ni boucle infinie, unités en commentaire. Noms de variables en français (règle : noms en anglais) laissés tels quels, déjà acceptés à la passe complète et hors périmètre de ce contrôle. Aucune modification.",
+        "fingerprint": "073bcb604399",
+        "invariants": "4590e924e45a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les modifications du vérificateur : planche des 9 dessins rendue en PNG (Chrome headless) et relue dessin par dessin. Concordent avec le texte et les calculs : chl-isolant (1 000 W, 0,8 W, λ = 50 et 0,04 W/(m·K), e = 10 mm, 0,02 m², 10 °C) ; chl-bilan (250 W, 7,5 × (θ − 20), θ éq ≈ 53,3 °C) ; chl-graphe-ex (36,8 ; τ ≈ 21,6 min ≈ 1 294 s ; 43,3 °C ; 3τ ≈ 64,7 min, 55,0 °C ; 56,8 °C) ; chl-graphe-ex1 (31 °C, 26 °C) ; chl-graphe-ex2 (40 MJ, 1 600 s, point à ≈ 26,7 min, texte alternatif ≈ 27 min cohérent) ; chl-graphe-ex3 (τ = 736 s ≈ 12,3 min, 73,6 s, 53,3 et 23,3 °C, 1,39 °C, 21,4 °C ; courbe rouge à ≈ 51,6 °C vers 37 min = 95 % de l'échauffement, conforme à la puce). Recalculs : 9,1 ; 2,28 kW ; facteur ≈ 12,4 du piège n°2 ; 0,12 mm ; 12 µm. check_figures : aucun constat. Aucune correction : ni dessin ni texte modifié.",
+        "fingerprint": "073bcb604399",
+        "invariants": "4590e924e45a",
+        "drawings": "3b8058ead6ce"
       }
     ],
     "physique/fil-6-thermique/incertitude-thermique-mesure.md": [
@@ -46468,6 +46724,135 @@
         "fingerprint": "77a53d8c006a",
         "invariants": "1ec079374cb3",
         "drawings": "a324555661ff"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (Terminale → BAC+2) : 3 zones écrites dans « Ce que la notion représente » : cote-a-20-degres, difference-piece-etalon, corriger-puis-compter ; variante BAC+2 = texte d'origine tel quel. Paragraphe « Place dans les programmes » ajouté (voie générale 2019 : incertitude-type type A en Seconde, type B en Première, incertitudes-types composées par formule fournie et loi phénoménologique de Newton en Terminale ; ni dilatation, ni loi rectangulaire, ni incertitude élargie : programme de Terminale relu sur Éduscol, spe249, et de Première générale relu). Valeurs recalculées en Python : 1,8 µm ; 0,75 µm ; 1,05 µm ; 0,35 µm/°C ; u_theta ≈ 1,15 °C ; u_delta ≈ 0,29 °C ; 0,40 et 0,07 µm ; u_therm ≈ 0,41 µm ; u_c ≈ 0,76 µm ; U ≈ 1,52 µm ; 0,13 µm pour delta = 0,5 °C ; exercices 1 à 3 recalculés (0,17 / 0,41 / 0,66 µm ; tau = 3 680 s, 170 min ; 19,2 et 1,2 µm ; intervalles − 25,07 à − 22,03, − 24,02 à − 20,98, − 24,88 à − 22,32 µm) : tous exacts, aucune erreur hors zones. Point signalé : dilatation absente du programme de physique-chimie de Terminale générale alors que dilatation-thermique.md est rangé en Terminale.",
+        "fingerprint": "b4bbb9d36b4b",
+        "invariants": "cca3b38e2cd1"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources du 14/12/2026 (zones de niveau Terminale → BAC+2 comprises). Pas de ligne « Programme officiel » dans ce cours : rien à corriger, aucun programme 2026 de physique-chimie cité. Relu sur education.gouv.fr (BO) et Éduscol : Seconde PC 2019 (MENE1901634A, annexe spe634) : incertitude-type évaluée par une approche statistique, écart-type, sans le mot « type A » ; « Identifier des sources d'erreur » dans la compétence Valider ; ni chaleur, ni capacité thermique, ni kelvin, ni dilatation. Première PC 2019 (MENE1901635A, annexe spe635) : type A et type B nommés, composées renvoyées à la Terminale ; ni chaleur, ni capacité thermique, ni dilatation. Terminale PC 2019 (BO spécial n° 8, annexe spe249) : incertitude-type composée avec formule fournie, énergie interne, premier principe, capacité thermique, flux et résistance thermique, loi phénoménologique de Newton, temps caractéristique ; ni dilatation, ni incertitude élargie, ni loi rectangulaire. Première STI2D (annexe 2 spe591) : type A, incertitude-type sur une mesure unique, sans le mot « type B » ni composées ; Terminale STI2D (spe261) : incertitude-type composée avec relation fournie, flux et résistance thermique, pas de dilatation. Éduscol (page programmes PC voie GT) : programmes 2019 toujours en vigueur, aucun nouveau programme annoncé. Paragraphe « Place dans les programmes » et variantes Terminale et BAC+1 exacts : dilatation, loi rectangulaire et budget d'incertitude signalés hors programme de Terminale ; type B « dès la Première » exact ; aucune affirmation sur le contenu des fiches du BUT GMP. Texte du cours non modifié. Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "b4bbb9d36b4b",
+        "invariants": "cca3b38e2cd1"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 8 dessins rendue (Chrome headless) et lue dessin par dessin, variantes de niveau comprises. Échelles et positions recalculées : flèche ± u (± 1,15 °C autour de 23 °C), barres du budget (500 px/µm) et de l'exercice 1, droite de correction (0,35 µm/°C, point 23 °C à 1,05 µm, bornes 0,35 et 1,75), courbe 20 + 8 e^(−t/τ) (point τ à 22,94 °C, 20,5 °C à 170 min), intervalles et bande g6 de l'exercice 3 : tous justes. Corrigé : « ≈ » ajouté devant les valeurs arrondies dans les dessins (± u ≈ ± 1,15 °C ; ≈ 2 / 1,732 ; budget ≈ 0,40, ≈ 0,07, ≈ 0,76 ; exercice 1 ≈ 0,17, ≈ 0,41, ≈ 0,66 ; exercice 2 ≈ 170 min ; exercice 3 U ≈ 1,52 / U ≈ 1,28 et bornes ≈ − 25,07 … ≈ − 22,32) et dans les titres SVG et textes alternatifs correspondants (inc-budget, inc-graphe-ex1, inc-graphe-ex2, inc-graphe-ex3). Aucun chevauchement ni étiquette hors cadre ; contrôle automatique sans constat.",
+        "fingerprint": "6a07dea88b72",
+        "invariants": "cca3b38e2cd1",
+        "drawings": "f7057b9ee86a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution (14/12/2026) : les 3 blocs python run (ex. 1 choix de l'étalon, ex. 2 refroidissement, ex. 3 décision de conformité) extraits en .py et passés à tools/check_python.py (isolé, deux graines, avertissements = erreurs) : 0 constat, avant et après réécriture ; relancés en python3 -I -W error : sorties identiques d'une exécution à l'autre ; exécutés aussi dans Pyodide (node_modules/pyodide du site, sous Node) : mêmes sorties. Seul module : math. Correction : import inutilisé exp retiré du bloc de l'exercice 2. Aucune instruction suspecte lue.",
+        "fingerprint": "79c277cd13d6",
+        "invariants": "e8728756b4f2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : toutes les valeurs du texte, des 3 zones de niveau (Terminale, BAC+1, BAC+2), des formules, de l'exemple travaillé, des démonstrations et des légendes recalculées (1,8 ; 0,75 ; 1,05 ; 0,125 ≈ 0,13 ; u_θ ≈ 1,1547 ; u_δ ≈ 0,2887 ; 0,404 ; 0,072 ; u_therm ≈ 0,4105 ; u_c ≈ 0,7606 ; U ≈ 1,5212 ; 0,17/0,41/0,66 ; rapport ≈ 2,37 ; τ = 3 680 s ≈ 61 min ; 1 − 1/e ≈ 63,2 % ; t ≈ 10 203 s ≈ 170 min ; 19,2 et 1,2 µm ; salle : 0,0429 ; 0,642 ; 1,283 ; intervalles − 25,07/− 22,03, − 24,02/− 20,98, − 24,88/− 22,32) et confrontées aux sorties Python (arrondies comme le texte, avec unités). Corrigé : étape 4 de l'exemple travaillé (0,35 × 1,15 donnait 0,4025, pas 0,404 : facteurs 1,155 et 0,289, signes ≈) ; piège classique 70 % → ≈ 71 % (12/7 − 1 ≈ 0,714) ; ≈ ajouté devant les valeurs arrondies écrites sans marque (u_θ des Données, tableau des symboles, 63 %, 170 min, 0,17/0,41/0,66, facteur 2,4, u_therm et u_c écrits avec = sur des valeurs arrondies, bornes des intervalles de l'exercice 3, alignées sur les légendes). Légendes des dessins et SVG non touchés (agent schémas).",
+        "fingerprint": "79c277cd13d6",
+        "invariants": "e8728756b4f2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : les 3 blocs réécrits en anglais (longueur, couples, nom, masse, capacite, depart, cible, decision, mesure, elargie, bas, haut → LENGTH, PAIRS, name, MASS, SPECIFIC_HEAT, START_TEMPERATURE, TARGET_TEMPERATURE, decide, corrected, expanded, low, high), textes affichés en français ; données en constantes nommées (coefficients STEEL/CARBIDE/ALUMINIUM, bornes, REFERENCE_TEMPERATURE = 20, COVERAGE_FACTOR = 2, SECONDS_PER_MINUTE, MICROMETRES_PER_MM au lieu des 20, 2, 60, 1000 en dur) ; une étape par ligne dans l'ordre de la démonstration (u_θ et u_δ séparés, terme de température puis terme d'écart, correction puis mesure corrigée, u_c puis U) ; lignes ≤ 79 caractères, deux lignes vides avant et après la fonction (PEP 8) ; cas limite : le verdict ne disait que conforme ou indécidable, ajout de non conforme quand l'intervalle est entièrement hors tolérance (ISO 14253-1) ; pas de division par zéro (√3, h S = 2,5, écart cible 0,5), pas de boucle non bornée, pas de numpy. Sorties identiques à l'ancien code.",
+        "fingerprint": "79c277cd13d6",
+        "invariants": "e8728756b4f2"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite sur l'état final du cours (le vérificateur-python a modifié le texte entre-temps) : textes alternatifs des 8 dessins relus, toujours conformes aux dessins ; mêmes constats que la passe précédente : « ≈ » ajouté devant les valeurs arrondies des dessins inc-rectangulaire, inc-budget, inc-graphe-ex1, inc-graphe-ex2, inc-graphe-ex3 et de leurs titres et textes alternatifs ; échelles, flèches et positions justes ; aucun constat automatique.",
+        "fingerprint": "79c277cd13d6",
+        "invariants": "e8728756b4f2",
+        "drawings": "baf5fd5c2f5d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python (zones niveau Terminale, BAC+1, BAC+2 comprises) : 1,8 µm ; 0,75 µm ; 1,05 µm ; L alpha_e delta = 0,125 ≈ 0,13 µm ; u_theta ≈ 1,155 °C ; u_delta ≈ 0,289 °C ; u_therm ≈ 0,4105 µm ; u_c ≈ 0,7606 µm ; U ≈ 1,521 µm ; intervalles ≈ −25,07/−22,03, ≈ −24,02/−20,98, salle ≈ −24,88/−22,32 ; tau = 3 680 s ≈ 61,3 min ; t = tau ln 16 ≈ 10 203 s ≈ 170 min ; 1 − e^−1 ≈ 63,2 % ; rapport 0,4105/0,1732 ≈ 2,37 (≈ 2,4 juste) ; surestimation 5/7 ≈ 71 %. Corrigé : ≈ devant les valeurs arrondies (« environ 61 min », « environ 170 min » devenus « ≈ » ; t ≈ 3 680 × 2,773 au lieu de « = » ; conclusion de l'exercice 3 avec U ≈ 1,52 µm et U ≈ 1,28 µm) ; « écart-type » corrigé en « écart type ». Aucune légende ni texte d'image modifié.",
+        "fingerprint": "ed6bde51c561",
+        "invariants": "0b79e12d0220"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : ajout des lignes On cherche et Raisonnement (démonstration directe) aux trois démonstrations ; exercice 2 : hypothèses posées (loi phénoménologique de Newton, h S et température de l'air constantes) ; calcul de la durée d'attente réécrit sans flèche ⟹ : division par 8, logarithme népérien de membres strictement positifs, ln(1/16) = −ln 16, multiplication par −tau, application numérique ; exercice 1 : conclusion limitée aux trois couples étudiés (le terme en delta dépend aussi de alpha_e). Reste : les formules de la partie « Les formules » (écart thermique, loi rectangulaire, composition) n'ont pas de démonstration dépliable sourcée ; le fil 6 n'est pas dans formula_proofs.folders.",
+        "fingerprint": "ed6bde51c561",
+        "invariants": "0b79e12d0220"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : écart thermique redéveloppé (L[alpha_p(theta−20) − alpha_e(theta−delta−20)] = L Delta_alpha (theta−20) + L alpha_e delta) ; coefficients de sensibilité retrouvés par dérivée partielle (L Delta_alpha, L alpha_e) ; homogénéité µm/°C × °C = µm ; u_therm recalculé en exact sqrt((0,49 + 0,015625)/3) ≈ 0,4105 µm ; cas particulier Delta_alpha = 0 ; ordre de grandeur 1,05/16 ≈ 6,6 % de la tolérance IT6 ; tau par ln : e^(−1) au point tau ; tolérance g6 de Ø 50 (−9/−25 µm) et IT6 = 16 µm cohérentes ; textes alternatifs des images concordants avec le texte. Aucune correction supplémentaire.",
+        "fingerprint": "ed6bde51c561",
+        "invariants": "0b79e12d0220"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après le vérificateur (calcul littéral) : relu les passages modifiés (≈ 61 min et ≈ 170 min, écart type en Terminale, durée d'attente de l'exercice 2 détaillée e^{−t/τ} = 1/16, t = τ ln 16 ≈ 10 200 s ≈ 170 min, On cherche / Raisonnement des exercices 1 à 3, conclusions U ≈ 1,52 µm et U ≈ 1,28 µm). Tout concorde avec les dessins inc-graphe-ex2.svg (τ ≈ 61 min, t = τ ln 16 ≈ 170 min, 19,2 et 1,2 µm), inc-graphe-ex3.svg (U ≈ 1,52 et ≈ 1,28, bornes ≈ −25,07/−22,03, −24,02/−20,98, −24,88/−22,32), inc-budget.svg (u_c ≈ 0,76, U ≈ 1,52), inc-graphe-ex1.svg (0,17 ; 0,41 ; 0,66 µm) et leurs textes alternatifs ; 3680 ln 16 = 10 203 s = 170,05 min vérifié. Aucune modification des SVG ni du .md.",
+        "fingerprint": "ed6bde51c561",
+        "invariants": "0b79e12d0220",
+        "drawings": "09ebfe0d83b9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (contrôle), exécution : les 3 blocs python run passés par tools/check_python.py (isolé, deux fois, avertissements = erreurs) : 0 erreur, 0 avertissement ; exécution python3 -I -W error identique. Les modifications du vérificateur (≈, zone Terminale, durée d'attente étape par étape, On cherche / Raisonnement, conclusions ex. 1 et 3) ne touchent aucun bloc de code. Aucune correction.",
+        "fingerprint": "ed6bde51c561",
+        "invariants": "0b79e12d0220"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (contrôle), concordance : ex. 1 sortie 0.17 / 0.41 / 0.66 µm = solution, calcul et conclusion ; ex. 2 τ = 3680 s = 61 min et attente 170 min = « ≈ 61 min », « ≈ 170 min » ; t = τ ln 16 = 3680 × 2,7726 ≈ 10 203 s ≈ 10 200 s, e^{−t/τ} = 0,5/8 = 1/16 exact ; ΔL 19,2 et 1,2 µm ; ex. 3 −23,55 ± 1,52 µm (−25,07 à −22,03, indécidable), −22,50 ± 1,52 (−24,02 à −20,98, conforme à tort), −23,60 ± 1,28 (−24,88 à −22,32, conforme) = conclusions reformulées U ≈ 1,52 µm et U ≈ 1,28 µm ; 61 min en BAC+1 et 63 % (1 − e^{−1}) cohérents ; textes alternatifs des SVG cohérents avec ces valeurs. Aucune correction.",
+        "fingerprint": "ed6bde51c561",
+        "invariants": "0b79e12d0220"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (contrôle), lecture du code : code inchangé depuis la dernière passe complète ; noms anglais clairs, constantes nommées avec unité, PEP 8, pas de numpy ; ex. 2 calcule t = τ ln(Δθ0/Δθ) = τ ln 16, même relation que la démonstration réécrite ; pas de division par zéro (target_gap = 0,5, sqrt(3)), pas de boucle infinie. Aucune correction. check_format.py : 0 erreur sur ce cours.",
+        "fingerprint": "ed6bde51c561",
+        "invariants": "0b79e12d0220"
       }
     ],
     "physique/fil-7-fluides/pression-statique-fluides.md": [

@@ -9,8 +9,8 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="182.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="296" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">plaque froide</text>
 <rect x="500.0" y="78.0" width="280" height="224.0" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
-<circle cx="640" cy="190" r="64" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
-<line x1="576.0" y1="190.0" x2="704.0" y2="190.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<circle cx="640" cy="190" r="63.64" fill="#ffffff" stroke="#dc2626" stroke-width="2.5"/>
+<line x1="576.36" y1="190.0" x2="703.64" y2="190.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="182.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="320.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">plaque chaude</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="182" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 40</text>

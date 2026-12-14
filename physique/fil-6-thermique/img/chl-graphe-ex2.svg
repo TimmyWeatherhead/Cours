@@ -43,7 +43,7 @@
 <circle cx="496.2" cy="232.9" r="7" fill="#2563eb"/>
 <line x1="496.2" y1="232.9" x2="496.2" y2="310.0" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="4 4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="112.0" y="70.57142857142858" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">80 °C</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="506.1954285714286" y="220.85714285714286" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">40 °C à 26,7 min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="506.1954285714286" y="220.85714285714286" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">40 °C à ≈ 26,7 min</text>
 <rect x="680" y="100" width="220" height="170" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="134" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Q = m c Δθ</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="160" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">= 500 × 2 000 × 40</text>
