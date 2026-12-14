@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Débitmètre à Venturi sur la conduite d'eau de refroidissement : Ø 50 mm, col de Ø 25 mm, différence de pression mesurée Δp = 12 kPa, soit 1,22 m d'eau entre les deux tubes : au col, v₂ = 5,06 m/s ; en amont, v₁ = 1,26 m/s ; débit Q = 2,48 L/s, soit 149 L/min</title>
+<title id="t">Débitmètre à Venturi sur la conduite d'eau de refroidissement : Ø 50 mm, col de Ø 25 mm, différence de pression mesurée Δp = 12 kPa, soit ≈ 1,22 m d'eau entre les deux tubes : au col, v₂ ≈ 5,06 m/s ; en amont, v₁ ≈ 1,26 m/s ; débit Q ≈ 2,48 L/s, soit ≈ 149 L/min</title>
 <rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
@@ -15,16 +15,16 @@
 <line x1="160.0" y1="100.0" x2="430.0" y2="100.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
 <line x1="420.0" y1="200.0" x2="420.0" y2="100.0" stroke="#dc2626" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="142.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="428" y="155.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">Δp = 12 kPa (1,22 m)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="428" y="155.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">Δp = 12 kPa (≈ 1,22 m)</text>
 <line x1="80.0" y1="330.0" x2="130.0" y2="330.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="105" y="384" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">v₁ = 1,26 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="105" y="384" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">v₁ ≈ 1,26 m/s</text>
 <line x1="410.0" y1="314.0" x2="470.0" y2="314.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390" y="356" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">v₂ = 5,06 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390" y="356" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">v₂ ≈ 5,06 m/s</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="205" y="384" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 50 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390" y="376" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 25 mm</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="390" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">Q = 2,48 L/s = 149 L/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="390" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">Q ≈ 2,48 L/s ≈ 149 L/min</text>
 <rect x="660" y="60" width="230" height="120" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="92" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">m = (25 / 50)² = 0,25</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="122" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">v₂ = √(2 × 12 000 / 937,5)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="152" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">= 5,06 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="152" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">≈ 5,06 m/s</text>
 </svg>

@@ -7,8 +7,8 @@
 <rect x="60" y="340" width="760" height="10" fill="url(#hatch)" opacity="0.7"/>
 <line x1="60.0" y1="300.0" x2="820.0" y2="300.0" stroke="#1f2937" stroke-width="3"/>
 <line x1="60.0" y1="340.0" x2="820.0" y2="340.0" stroke="#1f2937" stroke-width="3"/>
-<path d="M60.0,60.0 L260.0,100.0 L260.0,130.0 L520.0,175.0 L520.0,205.0 L820.0,255.0" fill="none" stroke="#dc2626" stroke-width="3"/>
-<path d="M60.0,90.0 L260.0,130.0 L260.0,160.0 L520.0,205.0 L520.0,235.0 L820.0,285.0" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M60.0,60.0 L260.0,96.0 L260.0,126.0 L520.0,172.8 L520.0,202.8 L820.0,256.8" fill="none" stroke="#dc2626" stroke-width="3"/>
+<path d="M60.0,90.0 L260.0,126.0 L260.0,156.0 L520.0,202.8 L520.0,232.8 L820.0,286.8" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
 <rect x="250" y="292" width="20" height="56" fill="#ffedd5" stroke="#1f2937" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260" y="372" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">coude</text>
 <polygon points="510,292 530,320 510,348" fill="#ffedd5" stroke="#1f2937" stroke-width="2"/><polygon points="530,292 510,320 530,348" fill="#ffedd5" stroke="#1f2937" stroke-width="2"/>
@@ -20,7 +20,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180" y="64" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">perte régulière</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="268" y="120" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">perte singulière</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="528" y="195" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">perte singulière</text>
-<line x1="840.0" y1="255.0" x2="840.0" y2="285.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
+<line x1="840.0" y1="256.8" x2="840.0" y2="286.8" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840.0" y="262.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="848" y="275" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">v² / (2 g)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="848" y="277" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">v² / (2 g)</text>
 </svg>

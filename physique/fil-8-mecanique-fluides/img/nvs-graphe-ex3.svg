@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Dérive de la presse en fonction du jeu radial, à 120 bar et 40 °C : la fuite, Q = π D h³ Δp / (12 μ L), varie comme le cube du jeu ; à 20 µm, elle vaut 0,126 L/min et la presse descend de 16,0 mm/min, en dissipant 25 W ; pour rester sous 5 mm/min, il faut un jeu de 13,6 µm au plus ; à 10 °C, l'huile 8,7 fois plus visqueuse ramène la dérive à 1,84 mm/min</title>
+<title id="t">Dérive de la presse en fonction du jeu radial, à 120 bar et 40 °C : la fuite, Q = π D h³ Δp / (12 μ L), varie comme le cube du jeu ; à 20 µm, elle vaut ≈ 0,126 L/min et la presse descend de 16,0 mm/min, en dissipant ≈ 25 W ; pour rester sous 5 mm/min, il faut un jeu de 13,5 µm au plus (la limite coupe la courbe à ≈ 13,57 µm) ; à 10 °C, l'huile 8,7 fois plus visqueuse ramène la dérive à ≈ 1,84 mm/min</title>
 <rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <line x1="86.0" y1="340.0" x2="584.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
@@ -42,17 +42,18 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="250.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">20 µm : 16,0 mm/min</text>
 <circle cx="307.1" cy="315.0" r="6" fill="#059669"/>
 <line x1="307.1" y1="340.0" x2="307.1" y2="315.0" stroke="#059669" stroke-width="1.5" stroke-dasharray="4 4"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315.12" y="335.0" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">13,6 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315.12" y="335.0" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">≈ 13,57 µm</text>
 <circle cx="410.0" cy="330.8" r="6" fill="#2563eb"/>
-<line x1="410.0" y1="330.8" x2="458.0" y2="295.0" stroke="#2563eb" stroke-width="1" stroke-dasharray="2 2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="462.0" y="291.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">10 °C, μ × 8,7 : 1,84 mm/min</text>
+<line x1="410.0" y1="330.8" x2="444.0" y2="295.0" stroke="#2563eb" stroke-width="1" stroke-dasharray="2 2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="448.0" y="291.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">10 °C, μ × 8,7 : ≈ 1,84 mm/min</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="554.0" y="88.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">40 °C</text>
 <rect x="630" y="70" width="260" height="250" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="104" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">Q = π D h³ Δp / (12 μ L)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="140" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">h = 20 µm :</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="164" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Q = 0,126 L/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="164" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Q ≈ 0,126 L/min</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="188" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">dérive 16,0 mm/min</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="212" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">P = Δp Q = 25 W</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="252" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">h max = 13,6 µm</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="288" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">Re dans le jeu = 0,29</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="212" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">P = Δp Q ≈ 25 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="244" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">limite : h ≈ 13,57 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="266" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">prescrit : h ≤ 13,5 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="288" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">Re dans le jeu ≈ 0,29</text>
 </svg>

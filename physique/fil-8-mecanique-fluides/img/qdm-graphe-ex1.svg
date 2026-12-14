@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Force d'un jet de buse de Ø 4 mm sur une pièce plane, en fonction de la vitesse du jet : F = ρ S v², une parabole ; à 12 m/s, une buse débite 9,05 L/min et pousse la pièce de 1,81 N ; sur une poche creuse qui renvoie le jet, 3,62 N ; les 8 jets ensemble donnent 14,5 N sur une pièce plane</title>
+<title id="t">Force d'un jet de buse de Ø 4 mm sur une pièce plane, en fonction de la vitesse du jet : F = ρ S v², une parabole ; à 12 m/s, une buse débite ≈ 9,05 L/min et pousse la pièce de ≈ 1,81 N ; sur une poche creuse qui renvoie le jet, ≈ 3,62 N ; les 8 jets ensemble donnent ≈ 14,5 N sur une pièce plane</title>
 <rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <line x1="86.0" y1="330.0" x2="604.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
@@ -31,14 +31,14 @@
 <circle cx="465.0" cy="198.8" r="7" fill="#dc2626"/>
 <circle cx="465.0" cy="67.6" r="6" fill="#7c3aed"/>
 <line x1="465.0" y1="330.0" x2="465.0" y2="67.6" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="475.0" y="216.775" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">1,81 N</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455.0" y="59.55000000000001" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">3,62 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="475.0" y="216.775" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">≈ 1,81 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455.0" y="59.55000000000001" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">≈ 3,62 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="574.375" y="99.11738584276517" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">plaque plane</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350.75" y="187.2357282574894" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">poche creuse : 2 ρ S v²</text>
 <rect x="640" y="80" width="250" height="210" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="114" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">buse Ø 4 mm, v = 12 m/s</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="144" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Q = 9,05 L/min</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="180" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">F = ρ S v² = 1,81 N</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="214" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">renvoyé : 3,62 N</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="252" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">8 jets : 14,5 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="144" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Q ≈ 9,05 L/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="180" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">F = ρ S v² ≈ 1,81 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="214" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">renvoyé : ≈ 3,62 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765" y="252" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">8 jets : ≈ 14,5 N</text>
 </svg>

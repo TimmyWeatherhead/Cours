@@ -10,12 +10,12 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="92" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">volume de contrôle</text>
 <line x1="130.0" y1="220.0" x2="130.0" y2="280.0" stroke="#2563eb" stroke-width="2.5"/>
 <line x1="370.0" y1="70.0" x2="430.0" y2="70.0" stroke="#2563eb" stroke-width="2.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130" y="304" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">section 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130" y="318" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">section 1</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476" y="76" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">section 2</text>
 <line x1="60.0" y1="250.0" x2="112.0" y2="250.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="64" y="238" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">v₁</text>
-<line x1="400.0" y1="110.0" x2="400.0" y2="50.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440" y="118" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">v₂</text>
+<line x1="400.0" y1="64.0" x2="400.0" y2="14.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="412" y="34" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">v₂</text>
 <line x1="150.0" y1="250.0" x2="200.0" y2="250.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
 <circle cx="150.0" cy="250.0" r="4.5" fill="#ea580c"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225" y="236" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">p₁ S₁</text>
