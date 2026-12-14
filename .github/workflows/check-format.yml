@@ -32,6 +32,8 @@ jobs:
         run: python3 tools/upcoming_courses.py . --check
       - name: Vérifier que le document sur l'ordre et la structure d'un cours est à jour
         run: python3 tools/course_structure_guide.py .
+      - name: Vérifier que le gestionnaire des prompts de cours suit le registre des agents
+        run: python3 tools/prompt_manager.py . --check
       - name: Tester le vérificateur
         run: python3 -m unittest discover -s tests -v
       - name: Vérifier les cours
