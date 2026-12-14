@@ -10,7 +10,7 @@ resume: Un jeu fonctionnel dépend de plusieurs cotes qui s'enchaînent. En pire
 
 > **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [cotes limites et tolérances](tolerances-cotes-limites.md) (2nde) · [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) (fil 4) · [Pythagore](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md) (fil 2) · **Sert à** : [incertitude de mesure, budget GUM](incertitude-gum-budget.md) (BUT), [capabilité](../fil-4-statistiques/msp-capabilite.md) (fil 4)
 
-> **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · somme de deux variables aléatoires, linéarité de l'espérance, variance d'une somme de variables aléatoires indépendantes V(X + Y) = V(X) + V(Y), écart type ; simulation d'un échantillon (algorithmique) · la loi normale et la règle T = 6σ sont un approfondissement (BUT, BAC+1)
+> **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · somme de deux variables aléatoires, linéarité de l'espérance, variance d'une somme de variables aléatoires indépendantes V(X + Y) = V(X) + V(Y), écart type ; simulation d'un échantillon (algorithmique) · la loi normale et la règle T = 6σ sont un approfondissement, hors programme de terminale générale (ni en spécialité ni en mathématiques complémentaires)
 
 # Ce que la notion représente
 
@@ -20,11 +20,30 @@ Dans un carter, un arbre est appuyé par son épaulement contre la paroi gauche.
 
 Ce jeu n'est coté sur aucune pièce. Il résulte de deux cotes portées par deux pièces différentes : la longueur $A$ du logement, sur le carter, et la longueur $B$ de l'arbre.
 
+<!-- zone-niveau equation-chaine : Seconde → Terminale -->
+::: niveau Seconde
+Les cotes se suivent comme les maillons d'une chaîne. Sur le dessin, la longueur $A$ du logement est faite de deux morceaux mis bout à bout : la longueur $B$ de l'arbre, puis le jeu $L$. On a donc $A = B + L$. Avec les valeurs du dessin, $80 = 76 + L$, d'où $L = 80 - 76 = 4$ mm : c'est la **valeur nominale** du jeu.
+
+Pour que le calcul marche avec n'importe quelles valeurs de $A$ et de $B$, on isole $L$ en retranchant $B$ aux deux membres de $A = B + L$. On obtient l'équation de la cote fonctionnelle :
+:::
+
+::: niveau Première
+Les cotes se suivent comme les maillons d'une chaîne. On part de la paroi gauche et l'on compte **positivement** une cote parcourue vers la droite, **négativement** une cote parcourue en retour.
+
+- **Le parcours.** On avance de $A$, on revient de $L$, puis de $B$, et l'on retombe sur la paroi de départ.
+- **L'équation.** Le déplacement total est donc nul : $A - L - B = 0$.
+- **La valeur nominale.** Avec les valeurs du dessin, $80 - L - 76 = 0$, d'où $L = 4$ mm.
+
+En isolant $L$, on obtient l'équation de la cote fonctionnelle :
+:::
+
+::: niveau Terminale
 Les cotes se suivent comme les maillons d'une chaîne : on part d'une surface, on avance de $A$, on revient de $L$, puis de $B$, et l'on retombe sur la surface de départ. Cette boucle donne l'équation de la cote fonctionnelle :
+:::
 
 $$L = A - B$$
 
-![Le jeu de fond : le logement du carter mesure A = 80 ± 0,1 mm, l'arbre entre épaulements B = 76 ± 0,15 mm ; le jeu L entre le bout de l'arbre et le fond du logement vaut L = A − B = 4 mm ; en bas, la chaîne : A vers la droite, B en retour, L ferme la boucle](img/chc-chaine.svg)
+![Le jeu de fond : le logement du carter mesure A = 80 ± 0,1 mm, l'arbre, de l'épaulement au bout, B = 76 ± 0,15 mm ; le jeu L entre le bout de l'arbre et le fond du logement vaut L = A − B = 4 mm ; en bas, la chaîne : A vers la droite, B en retour, L ferme la boucle](img/chc-chaine.svg)
 
 ::: facile
 Un arbre est dans un carter.
@@ -38,8 +57,56 @@ On obtient une équation : $L = A - B$.
 
 Si $A$ et $B$ ont chacune leur tolérance, quelle est celle de $L$ ? Il y a deux façons de répondre.
 
+<!-- zone-niveau pire-cas : Seconde → Terminale -->
+::: niveau Seconde
+**Première réponse, le pire cas.** On suppose que toutes les cotes tombent ensemble au bout le plus défavorable de leur intervalle. La cote $A = 80 \pm 0{,}1$ veut dire que $A$ est dans l'intervalle $[79{,}9\,;\,80{,}1]$, et la cote $B = 76 \pm 0{,}15$ que $B$ est dans $[75{,}85\,;\,76{,}15]$.
+
+- **Le jeu le plus grand.** Le logement est le plus long et l'arbre le plus court : $L = 80{,}1 - 75{,}85 = 4{,}25$ mm.
+- **Le jeu le plus petit.** Le logement est le plus court et l'arbre le plus long : $L = 79{,}9 - 76{,}15 = 3{,}75$ mm.
+
+Le jeu est donc dans l'intervalle $[3{,}75\,;\,4{,}25]$ : c'est garanti à 100 %, quelles que soient les pièces. Mais c'est pessimiste, car il faut que les deux pièces soient au pire en même temps.
+:::
+
+::: niveau Première
+**Première réponse, le pire cas.** On suppose que toutes les cotes tombent ensemble au bout le plus défavorable de leur intervalle. Les cotes donnent deux encadrements : $79{,}9 \leq A \leq 80{,}1$ et $75{,}85 \leq B \leq 76{,}15$.
+
+- **Encadrer $-B$.** Multiplier par $-1$ change le sens des inégalités : $-76{,}15 \leq -B \leq -75{,}85$.
+- **Ajouter membre à membre.** $79{,}9 - 76{,}15 \leq A - B \leq 80{,}1 - 75{,}85$, soit $3{,}75 \leq L \leq 4{,}25$.
+
+Ce résultat est garanti à 100 %, mais il est pessimiste : les bornes ne sont atteintes que si les deux pièces sont au pire en même temps.
+:::
+
+::: niveau Terminale
 - Le **pire cas** suppose que toutes les cotes tombent ensemble au bout le plus défavorable de leur intervalle. Le résultat est garanti à 100 %, mais il est pessimiste.
+:::
+
+<!-- zone-niveau methode-rss : Seconde → Terminale -->
+::: niveau Seconde
+**Deuxième réponse, la méthode statistique RSS** (*root sum square*, « racine de la somme des carrés »).
+
+Le carter et l'arbre sont faits sur deux machines différentes : l'erreur de l'un n'a rien à voir avec l'erreur de l'autre. On dit que ces erreurs sont **indépendantes**. Il est alors très rare qu'un carter de 79,9 mm tombe justement sur un arbre de 76,15 mm.
+
+- **Le calcul.** Au lieu d'ajouter les écarts 0,1 et 0,15 (ce qui donne 0,25), on ajoute leurs carrés, puis on prend la racine carrée : $\sqrt{0{,}1^2 + 0{,}15^2} = \sqrt{0{,}0325} \approx 0{,}18$. C'est le calcul de l'hypoténuse d'un triangle rectangle de côtés 0,1 et 0,15, avec le théorème de Pythagore.
+- **Le résultat.** Le jeu reste entre $4 - 0{,}18 \approx 3{,}82$ mm et $4 + 0{,}18 \approx 4{,}18$ mm pour 99,7 % des montages : l'intervalle est plus étroit que $[3{,}75\,;\,4{,}25]$.
+- **D'où cela vient.** L'écart type d'une série, vu en Seconde, mesure la dispersion des valeurs autour de la moyenne. En Terminale, on verra (propriété admise) que, pour des erreurs indépendantes, ce sont les **carrés** des écarts types qui s'ajoutent, et non les écarts types eux-mêmes.
+- **Le lien avec les tolérances.** Si chaque écart toléré (ici 0,1 et 0,15) vaut le même nombre de fois l'écart type de sa cote, les carrés de ces écarts s'ajoutent de la même façon : c'est le calcul ci-dessus. La proportion de 99,7 % vient de la loi normale, hors programme du lycée général.
+:::
+
+::: niveau Première
+**Deuxième réponse, la méthode statistique RSS** (*root sum square*, « racine de la somme des carrés »).
+
+On regarde la cote d'une pièce prise au hasard dans la production comme une **variable aléatoire** ; sa dispersion se mesure par sa variance et son écart type, vus en Première.
+
+Le carter et l'arbre viennent de deux machines différentes : leurs erreurs sont **indépendantes**, et il est très rare qu'elles soient toutes les deux au pire en même temps.
+
+- **La propriété.** En Terminale, on verra (propriété admise) que, pour deux variables aléatoires indépendantes, la variance de $A - B$ est la somme $V(A) + V(B)$ : ce sont les carrés des écarts types qui s'ajoutent, pas les écarts types.
+- **Le calcul.** Si chaque tolérance vaut le même nombre de fois l'écart type de sa cote, les carrés des tolérances s'ajoutent de la même façon. La tolérance du jeu vaut donc $\sqrt{0{,}2^2 + 0{,}3^2} = \sqrt{0{,}13} \approx 0{,}36$ mm au lieu de $0{,}2 + 0{,}3 = 0{,}5$ mm. Centrée sur 4 mm, elle donne $L \approx 4 \pm 0{,}18$, soit un jeu entre $\approx 3{,}82$ et $\approx 4{,}18$ mm.
+- **La promesse.** Cet intervalle plus étroit est garanti pour 99,7 % des montages ; cette proportion vient de la loi normale, hors programme du lycée général.
+:::
+
+::: niveau Terminale
 - La **méthode statistique RSS** (*root sum square*, racine de la somme des carrés) suppose que les erreurs des cotes sont indépendantes : il est très rare qu'elles soient toutes au pire en même temps. Le résultat est un intervalle plus étroit, garanti pour 99,7 % des montages.
+:::
 
 ```mermaid
 flowchart TB
@@ -68,7 +135,7 @@ Cette méthode donne une tolérance plus large.
 | cote fonctionnelle | cote utile au fonctionnement, résultat de la chaîne | jeu de fond $L$ |
 | équation de la chaîne | $L$ écrite avec les cotes de la chaîne et leurs signes | $L = A - B$ |
 | pire cas | toutes les cotes à leur limite défavorable | $L$ de 3,75 à 4,25 mm |
-| RSS | tolérances combinées par la racine de la somme des carrés | $L$ de 3,82 à 4,18 mm |
+| RSS | tolérances combinées par la racine de la somme des carrés | $L$ de ≈ 3,82 à ≈ 4,18 mm |
 | indépendance | les erreurs des cotes ont des causes différentes | carter et arbre faits sur deux machines |
 
 > **À retenir** : on écrit d'abord l'équation de la chaîne. En pire cas, les tolérances s'additionnent, même quand une cote est soustraite. Avec la méthode RSS, on additionne leurs carrés puis on prend la racine : le résultat est plus étroit, mais il suppose des cotes indépendantes et centrées.
@@ -114,11 +181,11 @@ $$V(L) = V(A) + V(B), \text{ soit } \sigma_L^2 = \sigma_A^2 + \sigma_B^2$$
 
 **Raisonnement.** Démonstration directe à partir des propriétés de la variance vues en terminale.
 
-On écrit $L$ comme une somme de deux variables indépendantes :
+On écrit $L$ comme une somme de deux variables indépendantes (si $A$ et $B$ sont indépendantes, $A$ et $-B$ le sont aussi) :
 
 $$L = A + (-1) \times B$$
 
-La variance d'une somme de variables indépendantes est la somme des variances :
+La variance d'une somme de variables indépendantes est la somme des variances (propriété admise en terminale) :
 
 $$V(L) = V(A) + V(-B)$$
 
@@ -127,6 +194,8 @@ Multiplier une variable par $a$ multiplie sa variance par $a^2$, ici $(-1)^2 = 1
 $$V(-B) = (-1)^2 \, V(B) = V(B)$$
 
 **Conclusion.** $V(A - B) = V(A) + V(B)$ : même pour une différence, les variances s'additionnent.
+
+**Source.** [Programme de spécialité mathématiques de terminale, Éduscol, sommes de variables aléatoires : V(X + Y) = V(X) + V(Y) pour X et Y indépendantes (admise), V(aX) = a²V(X)](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
 
 :::
 
@@ -166,26 +235,26 @@ $$T_L = \sqrt{\sum_{i=1}^{n} T_i^2}$$
 - **Résultat.** $T_L \approx 0{,}36$ mm au lieu de 0,5.
 - **Interprétation.** En pire cas, les deux écarts sont deux pas dans la même direction. Indépendants, ils sont comme deux pas à angle droit : on n'avance que de l'hypoténuse.
 
-![Les écarts indépendants se combinent comme les côtés d'un triangle rectangle : à gauche, pire cas, les deux pas 0,2 et 0,3 sont dans le même sens, total 0,5 ; à droite, RSS, les pas sont à angle droit, l'hypoténuse vaut la racine de 0,2² + 0,3², soit 0,36](img/chc-rss.svg)
+![Les écarts indépendants se combinent comme les côtés d'un triangle rectangle : à gauche, pire cas, les deux pas 0,2 et 0,3 sont dans le même sens, total 0,5 ; à droite, RSS, les pas sont à angle droit, l'hypoténuse vaut la racine de 0,2² + 0,3², soit ≈ 0,36](img/chc-rss.svg)
 
 ## Ce que promet la RSS
 
 Avec $T_L = 6\sigma_L$, l'écart type du jeu vaut :
 
-$$\sigma_L = \frac{0{,}36}{6} = 0{,}06 \text{ mm}$$
+$$\sigma_L \approx \frac{0{,}36}{6} = 0{,}06 \text{ mm}$$
 
 En approfondissement, le jeu suit une [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) centrée sur 4 mm, et 99,7 % des montages ont un jeu entre :
 
-$$4 - 0{,}18 = 3{,}82 \text{ mm} \quad \text{et} \quad 4 + 0{,}18 = 4{,}18 \text{ mm}$$
+$$4 - 3\sigma_L \approx 4 - 0{,}18 = 3{,}82 \text{ mm} \quad \text{et} \quad 4 + 3\sigma_L \approx 4 + 0{,}18 = 4{,}18 \text{ mm}$$
 
 **Ce que cela représente.**
 
 - **Données.** $T_L \approx 0{,}36$ mm, jeu centré sur 4 mm.
 - **Méthode.** $\sigma_L = T_L / 6$, puis l'intervalle $4 \pm 3\sigma_L$.
-- **Résultat.** $\sigma_L = 0{,}06$ mm et 99,7 % des jeux entre 3,82 et 4,18 mm.
+- **Résultat.** $\sigma_L \approx 0{,}06$ mm et 99,7 % des jeux entre ≈ 3,82 et ≈ 4,18 mm.
 - **Interprétation.** Les jeux de 3,75 ou de 4,25 mm ne sont pas impossibles, mais il faudrait que les deux pièces soient au pire en même temps : cela n'arrive presque jamais.
 
-![Si chaque cote suit une loi normale centrée dont la tolérance couvre ± 3 écarts types, le jeu L suit une loi normale d'écart type 0,06 mm : 99,7 % des jeux sont entre 3,82 et 4,18 ; le pire cas, de 3,75 à 4,25, n'arrive presque jamais](img/chc-cloche.svg)
+![Si chaque cote suit une loi normale centrée dont la tolérance couvre ± 3 écarts types, le jeu L suit une loi normale d'écart type ≈ 0,06 mm : 99,7 % des jeux sont entre ≈ 3,82 et ≈ 4,18 ; le pire cas, de 3,75 à 4,25, n'arrive presque jamais](img/chc-cloche.svg)
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -193,8 +262,8 @@ $$4 - 0{,}18 = 3{,}82 \text{ mm} \quad \text{et} \quad 4 + 0{,}18 = 4{,}18 \text
 | $L$ | cote fonctionnelle, résultat de la chaîne | jeu de fond, 4 mm |
 | $T_i$ | tolérance de la cote $i$ (largeur totale) | 0,2 et 0,3 mm |
 | $\sum T_i$ | tolérance de $L$ en pire cas | 0,5 mm |
-| $\sqrt{\sum T_i^2}$ | tolérance de $L$ avec la méthode RSS | 0,36 mm |
-| $\sigma_L$ | écart type du jeu, si $T = 6\sigma$ | 0,06 mm |
+| $\sqrt{\sum T_i^2}$ | tolérance de $L$ avec la méthode RSS | ≈ 0,36 mm |
+| $\sigma_L$ | écart type du jeu, si $T = 6\sigma$ | ≈ 0,06 mm |
 
 # Le lien dans le fil rouge
 
@@ -235,17 +304,17 @@ $$L = 4 \pm 0{,}25, \text{ soit de } 3{,}75 \text{ à } 4{,}25 \text{ mm}$$
 
 $$T_L = \sqrt{0{,}2^2 + 0{,}3^2} \approx 0{,}36 \text{ mm}$$
 
-$$L \approx 4 \pm 0{,}18, \text{ soit de } 3{,}82 \text{ à } 4{,}18 \text{ mm}$$
+$$L \approx 4 \pm 0{,}18, \text{ soit de } \approx 3{,}82 \text{ à } \approx 4{,}18 \text{ mm}$$
 
-**Étape 5, décider.** En pire cas, $L$ peut atteindre 4,25 mm, plus que 4,2 : le dessin est refusé. Avec la RSS, $L$ reste sous 4,18 mm dans 99,7 % des cas : le dessin est accepté, à condition que les pièces soient fabriquées centrées sur leur nominale.
+**Étape 5, décider.** En pire cas, $L$ peut atteindre 4,25 mm, plus que 4,2 : le dessin est refusé. Avec la RSS, $L$ reste sous ≈ 4,18 mm dans 99,7 % des cas : le dessin est accepté, à condition que les pièces soient fabriquées centrées sur leur nominale.
 
-![Exemple : sur l'axe du jeu L, le pire cas garantit de 3,75 à 4,25 mm (largeur 0,5) ; la méthode RSS donne de 3,82 à 4,18 mm (largeur 0,36) ; si le jeu doit rester sous 4,2, le pire cas refuse le dessin, la RSS l'accepte](img/chc-graphe-ex.svg)
+![Exemple : sur l'axe du jeu L, le pire cas garantit de 3,75 à 4,25 mm (largeur 0,5) ; la méthode RSS donne de ≈ 3,82 à ≈ 4,18 mm (largeur ≈ 0,36) ; si le jeu doit rester sous 4,2, le pire cas refuse le dessin, la RSS l'accepte](img/chc-graphe-ex.svg)
 
 **Sur le graphe.**
 
 - **Barre rouge.** Le pire cas, de 3,75 à 4,25 mm, déborde à droite du trait vert de 4,2 mm.
-- **Barre violette.** La RSS s'arrête juste avant, à 4,18 mm.
-- **Interprétation.** Les deux barres sont centrées sur 4 mm, mais la violette est plus courte de $0{,}5 - 0{,}36 = 0{,}14$ mm : c'est assez pour accepter le dessin.
+- **Barre violette.** La RSS s'arrête juste avant, à ≈ 4,18 mm.
+- **Interprétation.** Les deux barres sont centrées sur 4 mm, mais la violette est plus courte de $0{,}5 - 0{,}36 \approx 0{,}14$ mm : c'est assez pour accepter le dessin.
 
 # Pièges classiques
 
@@ -301,6 +370,8 @@ On prend la racine carrée positive :
 
 $$T_d = \sqrt{0{,}24} \approx 0{,}49 \text{ mm}$$
 
+Une tolérance $T$ centrée correspond à $\pm T/2$ : $0{,}8 / 2 = 0{,}4$ et $\sqrt{0{,}24} / 2 \approx 0{,}245$.
+
 **Conclusion.** $d = 35 \pm 0{,}4$ mm en pire cas et $d \approx 35 \pm 0{,}245$ mm avec la méthode RSS.
 
 :::
@@ -308,13 +379,20 @@ $$T_d = \sqrt{0{,}24} \approx 0{,}49 \text{ mm}$$
 ```python run
 from math import sqrt
 
-tolerances = {"L": 0.4, "a": 0.2, "b": 0.2}
-d = 100 - 25 - 40
-pire = sum(tolerances.values())
-rss = sqrt(sum(t ** 2 for t in tolerances.values()))
-print(f"d nominale : {d} mm")
-print(f"pire cas : T = {pire:.1f} mm, soit d = {d} ± {pire / 2:.1f}")
-print(f"RSS : T = {rss:.2f} mm, soit d = {d} ± {rss / 2:.3f}")
+PLATE_WIDTH = 100  # mm, nominal L
+LEFT_HOLE_OFFSET = 25  # mm, nominal a
+RIGHT_HOLE_OFFSET = 40  # mm, nominal b
+TOLERANCES = {"L": 0.4, "a": 0.2, "b": 0.2}  # mm, T = 2e
+
+distance = PLATE_WIDTH - LEFT_HOLE_OFFSET - RIGHT_HOLE_OFFSET
+worst_case_tolerance = sum(TOLERANCES.values())
+sum_of_squares = sum(tolerance ** 2 for tolerance in TOLERANCES.values())
+rss_tolerance = sqrt(sum_of_squares)
+print(f"d nominale : {distance} mm")
+print(f"pire cas : T = {worst_case_tolerance:.1f} mm, "
+      f"soit d = {distance} ± {worst_case_tolerance / 2:.1f}")
+print(f"RSS : T = {rss_tolerance:.2f} mm, "
+      f"soit d = {distance} ± {rss_tolerance / 2:.3f}")
 ```
 
 **Sur le graphe.**
@@ -330,7 +408,7 @@ On suppose maintenant que chaque cote tombe **au hasard, uniformément**, n'impo
 
 **Solution**
 
-Le programme affiche un minimum de 3,750, un maximum de 4,249, une moyenne de 4,000 et un écart type de 0,104 mm, et 8,3 % des jeux sortent de $4 \pm 0{,}18$, au lieu de 0,3 %.
+Le programme affiche un minimum de ≈ 3,75, un maximum de ≈ 4,249, une moyenne de ≈ 4,0 et un écart type de ≈ 0,104 mm, et ≈ 8,3 % des jeux sortent de $4 \pm 0{,}18$, au lieu de 0,3 %.
 
 La règle RSS suppose des cotes en cloche, centrées et resserrées ($T = 6\sigma$). Des cotes étalées dans tout leur intervalle la mettent en défaut. Cette méthode de simulation, dite de **Monte-Carlo**, permet de tester n'importe quelle hypothèse de répartition.
 
@@ -356,7 +434,7 @@ On compare à l'écart type que suppose la RSS :
 
 $$\frac{0{,}104}{0{,}06} \approx 1{,}7$$
 
-**Conclusion.** Avec des cotes uniformes, $\sigma_L \approx 0{,}104$ mm, environ 1,7 fois l'écart type de 0,06 mm promis par la RSS : la simulation est confirmée.
+**Conclusion.** Avec des cotes uniformes, $\sigma_L \approx 0{,}104$ mm, environ 1,7 fois l'écart type de ≈ 0,06 mm promis par la RSS : la simulation est confirmée.
 
 :::
 
@@ -364,27 +442,41 @@ $$\frac{0{,}104}{0{,}06} \approx 1{,}7$$
 import random
 import statistics
 
-rng = random.Random(1)
-L = []
-for _ in range(100_000):
-    A = 80 + rng.uniform(-0.1, 0.1)     # longueur du logement
-    B = 76 + rng.uniform(-0.15, 0.15)   # longueur de l'arbre
-    L.append(A - B)
+SEED = 1
+ASSEMBLY_COUNT = 100_000
+HOUSING_NOMINAL = 80  # mm, A
+HOUSING_DEVIATION = 0.1  # mm, A = 80 ± 0.1
+SHAFT_NOMINAL = 76  # mm, B
+SHAFT_DEVIATION = 0.15  # mm, B = 76 ± 0.15
+RSS_LOWER = 3.82  # mm, 4 - 0.18
+RSS_UPPER = 4.18  # mm, 4 + 0.18
+PERCENT = 100
 
-print("min :", round(min(L), 3), " max :", round(max(L), 3))
-print("moyenne :", round(statistics.mean(L), 3),
-      " écart type :", round(statistics.stdev(L), 3))
-dehors = sum(1 for x in L if not 3.82 <= x <= 4.18) / len(L)
-print("hors de 4 ± 0,18 :", round(100 * dehors, 1), "%")
+rng = random.Random(SEED)
+clearances = []
+for _ in range(ASSEMBLY_COUNT):
+    housing_error = rng.uniform(-HOUSING_DEVIATION, HOUSING_DEVIATION)
+    shaft_error = rng.uniform(-SHAFT_DEVIATION, SHAFT_DEVIATION)
+    housing = HOUSING_NOMINAL + housing_error
+    shaft = SHAFT_NOMINAL + shaft_error
+    clearances.append(housing - shaft)
+
+print("min :", round(min(clearances), 3), " max :", round(max(clearances), 3))
+print("moyenne :", round(statistics.mean(clearances), 3),
+      " écart type :", round(statistics.stdev(clearances), 3))
+outside_count = sum(1 for clearance in clearances
+                    if not RSS_LOWER <= clearance <= RSS_UPPER)
+outside_share = outside_count / len(clearances)
+print("hors de 4 ± 0,18 :", round(PERCENT * outside_share, 1), "%")
 ```
 
-![Exercice 2 : histogramme de 100 000 jeux simulés avec des cotes réparties uniformément dans leurs tolérances : un trapèze de 3,75 à 4,25 mm, écart type 0,104 mm ; 8,3 % des jeux sortent de 4 ± 0,18, l'intervalle RSS qui supposait des lois normales](img/chc-graphe-ex2.svg)
+![Exercice 2 : histogramme de 100 000 jeux simulés avec des cotes réparties uniformément dans leurs tolérances : un trapèze de 3,75 à 4,25 mm, écart type ≈ 0,104 mm ; ≈ 8,3 % des jeux sortent de 4 ± 0,18, l'intervalle RSS qui supposait des lois normales](img/chc-graphe-ex2.svg)
 
 **Sur le graphe.**
 
 - **Forme.** L'histogramme n'est pas une cloche mais un trapèze, plat au milieu et en pente sur les bords.
 - **Pentes rouges.** Elles débordent des traits violets de l'intervalle RSS.
-- **Interprétation.** Ce sont les 8,3 % de jeux hors de $4 \pm 0{,}18$ : la promesse de la RSS ne tient pas.
+- **Interprétation.** Ce sont les ≈ 8,3 % de jeux hors de $4 \pm 0{,}18$ : la promesse de la RSS ne tient pas.
 
 ## Exercice 3 — Resserrer l'arbre (exercice pivot : cotation fonctionnelle)
 
@@ -394,13 +486,13 @@ Le client exige maintenant un jeu de fond d'au plus 4,15 mm, en visant toujours 
 2. Quelle tolérance donner à l'arbre en pire cas ?
 3. Et avec la méthode RSS ?
 
-![Exercice 3 : 1. le carter, l'arbre et le jeu de fond L = A − B. 2. Pour garder le jeu sous 4,15 mm en visant 4, la tolérance de l'arbre B passe de ± 0,15 à ± 0,05 en pire cas, mais seulement à ± 0,11 avec la méthode RSS](img/chc-graphe-ex3.svg)
+![Exercice 3 : 1. le carter, l'arbre et le jeu de fond L = A − B. 2. Pour garder le jeu sous 4,15 mm en visant 4, la tolérance de l'arbre B passe de ± 0,15 à ± 0,05 en pire cas, mais seulement à ≈ ± 0,11 avec la méthode RSS](img/chc-graphe-ex3.svg)
 
 **Solution**
 
 1. $T_L = 0{,}3$ mm.
 2. En pire cas, $B = 76 \pm 0{,}05$.
-3. Avec la RSS, $B = 76 \pm 0{,}11$.
+3. Avec la RSS, $B \approx 76 \pm 0{,}11$.
 
 La RSS laisse à l'arbre une tolérance plus de deux fois plus large qu'en pire cas : il coûte moins cher à tourner. En contrepartie, il faut vérifier que les arbres sortent bien centrés et resserrés, sans quoi l'exercice 2 montre que la promesse ne tient plus.
 
@@ -434,27 +526,35 @@ La fonction racine carrée est croissante sur $[0\,;\,+\infty[$, donc :
 
 $$T_B \leq \sqrt{0{,}05} \approx 0{,}22 \text{ mm}$$
 
-**Conclusion.** $T_L = 0{,}3$ mm ; l'arbre doit être coté $76 \pm 0{,}05$ en pire cas, et peut l'être $76 \pm 0{,}11$ avec la RSS.
+Une tolérance $T_B$ centrée correspond à $\pm T_B/2$ : $0{,}1 / 2 = 0{,}05$ en pire cas et $\sqrt{0{,}05} / 2 \approx 0{,}11$ avec la RSS.
+
+**Conclusion.** $T_L = 0{,}3$ mm ; l'arbre doit être coté $76 \pm 0{,}05$ en pire cas, et peut l'être $\approx 76 \pm 0{,}11$ avec la RSS.
 
 :::
 
 ```python run
 from math import sqrt
 
-T_A = 0.2
-T_L = 2 * 0.15
-T_B_pire = T_L - T_A
-T_B_rss = sqrt(T_L ** 2 - T_A ** 2)
-print(f"T_L = {T_L:.1f} mm")
-print(f"pire cas : T_B = {T_B_pire:.1f} mm, soit B = 76 ± {T_B_pire / 2:.2f}")
-print(f"RSS : T_B = {T_B_rss:.2f} mm, soit B = 76 ± {T_B_rss / 2:.2f}")
+HOUSING_TOLERANCE = 0.2  # mm, T_A
+MAX_CLEARANCE_DEVIATION = 0.15  # mm, 4.15 - 4
+SHAFT_NOMINAL = 76  # mm
+
+clearance_tolerance = 2 * MAX_CLEARANCE_DEVIATION
+worst_case_shaft_tolerance = clearance_tolerance - HOUSING_TOLERANCE
+shaft_tolerance_squared = clearance_tolerance ** 2 - HOUSING_TOLERANCE ** 2
+rss_shaft_tolerance = sqrt(shaft_tolerance_squared)
+print(f"T_L = {clearance_tolerance:.1f} mm")
+print(f"pire cas : T_B = {worst_case_shaft_tolerance:.1f} mm, "
+      f"soit B = {SHAFT_NOMINAL} ± {worst_case_shaft_tolerance / 2:.2f}")
+print(f"RSS : T_B = {rss_shaft_tolerance:.2f} mm, "
+      f"soit B = {SHAFT_NOMINAL} ± {rss_shaft_tolerance / 2:.2f}")
 ```
 
 **Sur le graphe.**
 
 - **Barre grise.** La tolérance actuelle de l'arbre, ± 0,15 mm.
 - **Barre rouge.** Trois fois plus courte : ± 0,05 mm, imposée par le pire cas.
-- **Barre verte.** Plus de deux fois plus longue que la rouge : ± 0,11 mm, permise par la RSS.
+- **Barre verte.** Plus de deux fois plus longue que la rouge : ≈ ± 0,11 mm, permise par la RSS.
 - **Interprétation.** Le choix de la règle décide du prix de l'arbre.
 
 # Ce qu'il faut retenir

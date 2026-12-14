@@ -10,18 +10,56 @@ resume: Sur la machine à mesurer, un cadre ISO 1101 devient un programme en qua
 
 > **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [tolérancement géométrique ISO 1101](tolerancement-geometrique-iso-1101.md) (Tle) · [incertitude sur MMT](mmt-incertitude-mesure.md) · [décision de conformité](decision-conformite-capabilite-mesure.md) · [état de surface](etat-surface-rugosite.md) (BUT) · [moindres carrés](../fil-5-algorithmique/moindres-carres.md) (fil 5) · **Sert à** : la réception complète d'une pièce ; ce cours ferme le fil 7
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.07 et R2.08 « Métrologie » (contrôle des spécifications géométriques sur machine à mesurer tridimensionnelle) et R2.04 « Mathématiques appliquées et outils scientifiques » (ajustement par moindres carrés)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.07 et R2.08 « Métrologie » et R2.04 « Mathématiques appliquées et outils scientifiques » (codes et intitulés relus dans la table des matières de l'annexe 10 ; le contenu des fiches, dont la place du contrôle sur machine à mesurer tridimensionnelle et de l'ajustement par moindres carrés, n'a pas pu être relu)
 
 # Ce que la notion représente
 
 ## Un cadre devient un programme
 
-Sur le plan, ◎ │ Ø 0,08 │ B est une phrase : « l'axe de l'alésage 2 reste dans un cylindre de diamètre 0,08 mm autour de l'axe B ». Sur la [MMT](mmt-incertitude-mesure.md), cette phrase devient un programme en quatre actes :
+<!-- zone-niveau cadre-phrase : Terminale → BAC+2 -->
+::: niveau Terminale
+Sur le plan, le cadre ◎ │ Ø 0,08 │ B se lit comme une phrase : « l'axe de l'alésage 2 reste dans un cylindre de diamètre 0,08 mm autour de l'axe B ».
 
+En géométrie dans l'espace, un point $M$ est dans ce cylindre quand sa distance à la droite B ne dépasse pas le rayon, 0,04 mm. Cette distance est la longueur $MH$, où $H$ est le projeté orthogonal de $M$ sur la droite B.
+
+La [machine à mesurer tridimensionnelle](mmt-incertitude-mesure.md) (MMT) transforme cette phrase en un programme en quatre actes :
+:::
+
+::: niveau BAC+1
+Sur le plan, le cadre ◎ │ Ø 0,08 │ B signifie : « l'axe de l'alésage 2 reste dans un cylindre de diamètre $t = 0{,}08$ mm dont l'axe est la droite B ».
+
+Un point est dans ce cylindre quand sa distance à la droite B est au plus $t/2 = 0{,}04$ mm. Sur la [MMT](mmt-incertitude-mesure.md), la phrase devient un programme en quatre actes :
+:::
+
+::: niveau BAC+2
+Sur le plan, ◎ │ Ø 0,08 │ B est une phrase : « l'axe de l'alésage 2 reste dans un cylindre de diamètre 0,08 mm autour de l'axe B ». Sur la [MMT](mmt-incertitude-mesure.md), cette phrase devient un programme en quatre actes :
+:::
+
+<!-- zone-niveau quatre-actes : Terminale → BAC+2 -->
+::: niveau Terminale
+1. **Palper la référence.** La bille de la machine touche l'alésage 1 en quelques points (on dit **palper**) ; on en déduit une droite parfaite, l'axe B.
+2. **Ajuster l'élément contrôlé.** Dans chaque coupe de l'alésage 2, les 8 points palpés ne sont jamais exactement sur un cercle. On choisit le cercle « le plus proche » : celui qui rend la plus petite possible la somme des carrés des écarts entre chaque point et le cercle. C'est la méthode des **moindres carrés**.
+3. **Calculer l'écart.** On mesure la distance de chaque centre de l'alésage 2 à l'axe B. Sur le carter, le plus éloigné est à 0,041 mm, juste au-delà du rayon 0,04 mm.
+4. **Décider.** On tient compte de l'incertitude de mesure. Sur le carter, elle vaut $U = 3$ µm : avec un résultat aussi proche de la limite, la pièce n'est prouvée ni bonne, ni mauvaise.
+
+Deux notions sont nouvelles. L'option mathématiques complémentaires de terminale applique les moindres carrés à une droite, la droite des moindres carrés d'un nuage de points ; l'ajustement d'un cercle ou d'un cylindre est hors programme du lycée : il relève du supérieur.
+
+En physique-chimie, une mesure s'accompagne de son incertitude-type $u$. Le contrôle industriel prend une marge plus large, l'**incertitude élargie** $U$, le plus souvent égale au double de $u$ : c'est une notion du supérieur, absente des programmes du lycée, vue au cours sur l'[incertitude sur MMT](mmt-incertitude-mesure.md). Ici $U = 3$ µm correspond à $u ≈ 1{,}5$ µm.
+:::
+
+::: niveau BAC+1
+1. Palper la référence (l'alésage 1) et construire son **élément associé**, la droite parfaite B, ajustée sur les centres des sections.
+2. Palper l'élément contrôlé (l'alésage 2) et ajuster dans chaque section le cercle qui minimise la somme des carrés des écarts radiaux : la méthode des [moindres carrés](../fil-5-algorithmique/moindres-carres.md), appliquée à un cercle dont le centre et le rayon sont les trois inconnues.
+3. Calculer l'écart $e_k$ de chaque centre à l'axe B et garder le plus grand : $e_{\max} = 0{,}041$ mm sur le carter.
+4. Décider avec la [règle de décision](decision-conformite-capabilite-mesure.md) de l'ISO 14253-1 et l'incertitude élargie $U = k\,u_c$, avec $k = 2$ (GUM) ; ici $U = 3$ µm.
+:::
+
+::: niveau BAC+2
 1. palper la référence et construire son élément parfait, ici l'axe B ;
 2. palper l'élément contrôlé et ajuster sa forme parfaite, ici un cylindre, par [moindres carrés](../fil-5-algorithmique/moindres-carres.md) ;
 3. calculer l'écart de cet élément à la zone de tolérance ;
 4. décider, avec la [règle de décision](decision-conformite-capabilite-mesure.md) et l'incertitude $U$.
+:::
 
 ```mermaid
 flowchart TB
@@ -44,7 +82,27 @@ On décide si la pièce est bonne.
 
 ## Rejouer le montage
 
+<!-- zone-niveau rejouer-montage : Terminale → BAC+2 -->
+::: niveau Terminale
+La machine repère chaque point palpé par ses trois coordonnées dans un repère orthonormé de l'espace. Ce repère n'est pas pris au hasard : il est construit sur les références du plan, comme si la pièce était posée dans son montage réel. Par exemple, l'axe B de l'alésage 1 donne la direction d'un des axes du repère.
+
+Une référence mal palpée fait donc pencher le repère, et toutes les distances mesurées ensuite sont faussées. Sur le carter, les centres des deux sections extrêmes de l'alésage 1 sont distants de 40 mm. S'ils sont faux de 1 µm, l'un vers le haut et l'autre vers le bas, l'axe B penche de 2 µm sur 40 mm.
+
+L'axe penché croise l'axe vrai au milieu de l'alésage 1. Par proportionnalité (Thalès), à $L = 440$ mm de ce milieu, au niveau de l'alésage 2, l'axe B est décalé de :
+
+$$d = L \times \frac{2}{40} = 440 \times \frac{2}{40} = 22 \text{ µm}$$
+
+:::
+
+::: niveau BAC+1
+Le programme pose la pièce comme dans son montage réel : les références du plan servent à construire le repère de la pièce, dans lequel la machine exprime ensuite tous les points palpés.
+
+Une référence mal palpée fausse tout ce qui en dépend : une erreur d'angle sur l'axe B est multipliée par la distance à l'élément contrôlé. Sur le carter, 2 µm de pente sur 40 mm donnent 22 µm de décalage à 440 mm.
+:::
+
+::: niveau BAC+2
 Le programme pose la pièce comme dans son montage réel : les références du plan deviennent les appuis du contrôle. Une référence mal palpée fausse tout ce qui en dépend, car c'est elle qui fixe le repère de la mesure.
+:::
 
 ::: facile
 Le programme place la pièce comme dans la machine réelle.
@@ -115,11 +173,11 @@ L'axe extrait est dans la zone quand chacun de ses points y est :
 
 $$e_k \leq \frac{t}{2} \quad \text{pour tout } k$$
 
-Il suffit que le plus grand écart vérifie la condition :
+Tous les écarts sont inférieurs ou égaux à $\frac{t}{2}$ si et seulement si le plus grand l'est, car $e_k \leq e_{\max}$ pour tout $k$ :
 
 $$e_{\max} \leq \frac{t}{2}$$
 
-On multiplie les deux membres par 2, un nombre positif :
+On multiplie les deux membres par 2, un nombre strictement positif, ce qui conserve l'inégalité et donne une condition équivalente :
 
 $$2\,e_{\max} \leq t$$
 
@@ -240,17 +298,17 @@ Avec 0,041 mm, la conformité est prouvée : même majoré de son incertitude, l
 
 **Raisonnement.** Raisonnement par disjonction de cas : on applique la règle de décision à une seule limite haute.
 
-Cas de 0,041 mm : le résultat majoré reste sous la limite.
+Cas $x = 0{,}041$ mm : le résultat majoré reste sous la limite.
 
-$$0{,}041 + 0{,}002 = 0{,}043 \leq 0{,}05$$
+$$x + U = 0{,}041 + 0{,}002 = 0{,}043 \leq 0{,}05$$
 
-Cas de 0,049 mm : le résultat majoré dépasse la limite.
+Cas $x = 0{,}049$ mm : le résultat majoré dépasse la limite.
 
-$$0{,}049 + 0{,}002 = 0{,}051 > 0{,}05$$
+$$x + U = 0{,}049 + 0{,}002 = 0{,}051 > 0{,}05$$
 
 Le résultat minoré, lui, reste sous la limite.
 
-$$0{,}049 - 0{,}002 = 0{,}047 \leq 0{,}05$$
+$$x - U = 0{,}049 - 0{,}002 = 0{,}047 \leq 0{,}05$$
 
 **Conclusion.** 0,041 mm : conformité prouvée ; 0,049 mm : zone d'incertitude, rien n'est prouvé.
 
@@ -284,7 +342,7 @@ Un alésage de rayon moyen 25 mm présente trois lobes de ± 5 µm. On le palpe 
 
 Avec 3 points à 120°, la machine voit toujours un cercle parfait, et son diamètre peut être faux de 10 µm dans un sens ou dans l'autre : +10 µm en partant de 0°, −10 µm en partant de 60°, juste en partant de 30°.
 
-Avec 12 points, le diamètre est juste et le défaut de forme apparaît : 10 µm en partant de 0°, 8,7 µm en partant de 10°.
+Avec 12 points, le diamètre est juste et le défaut de forme apparaît : 10 µm en partant de 0°, ≈ 8,7 µm en partant de 10°.
 
 Remède : plus de points, une répartition qui n'est pas un multiple du nombre de lobes, et des angles de départ décalés entre sections.
 
@@ -308,11 +366,11 @@ $$\Delta D = 2a\cos(3\theta_0)$$
 
 Pour $\theta_0 = 0°$, $\cos 0 = 1$ :
 
-$$\Delta D = 2 \times 5 = +10 \text{ µm}$$
+$$\Delta D = 2 \times 5 \times 1 = +10 \text{ µm}$$
 
 Pour $\theta_0 = 60°$, $\cos 180° = -1$ :
 
-$$\Delta D = -10 \text{ µm}$$
+$$\Delta D = 2 \times 5 \times (-1) = -10 \text{ µm}$$
 
 **Conclusion.** Avec 3 points à 120° sur 3 lobes, la machine voit un cercle parfait dont le diamètre est faux de $2a\cos(3\theta_0)$, jusqu'à ± 10 µm.
 
@@ -324,26 +382,29 @@ import math
 R, a = 25000.0, 5.0            # rayon moyen et amplitude des lobes, en µm
 
 
-def rayon(t):
-    return R + a * math.cos(3 * t)
+def radius(theta):
+    return R + a * math.cos(3 * theta)
 
 
-def mesure(n, depart):
-    pts = []
+def measure(n, start_deg):
+    points = []
     for k in range(n):
-        t = math.radians(depart) + 2 * math.pi * k / n
-        r = rayon(t)
-        pts.append((r * math.cos(t), r * math.sin(t)))
-    cx = sum(p[0] for p in pts) / n     # centre (exact ici, par symétrie)
-    cy = sum(p[1] for p in pts) / n
-    d = [math.hypot(x - cx, y - cy) for x, y in pts]
-    return 2 * sum(d) / n - 2 * R, max(d) - min(d)
+        theta = math.radians(start_deg) + 2 * math.pi * k / n
+        r = radius(theta)
+        points.append((r * math.cos(theta), r * math.sin(theta)))
+    cx = sum(p[0] for p in points) / n     # centre (exact ici, par symétrie)
+    cy = sum(p[1] for p in points) / n
+    distances = [math.hypot(x - cx, y - cy) for x, y in points]
+    diameter_error = 2 * sum(distances) / n - 2 * R
+    form_error = max(distances) - min(distances)
+    return diameter_error, form_error
 
 
-for n, depart in ((3, 0), (3, 60), (3, 30), (12, 0), (12, 10)):
-    ecart, forme = mesure(n, depart)
-    print(f"{n:2d} points, départ {depart:2d}° : écart sur le Ø {ecart:+.1f} µm,"
-          f" défaut de forme vu {forme:.1f} µm")
+for n, start_deg in ((3, 0), (3, 60), (3, 30), (12, 0), (12, 10)):
+    diameter_error, form_error = measure(n, start_deg)
+    print(f"{n:2d} points, départ {start_deg:2d}° :"
+          f" écart sur le Ø {diameter_error:+.1f} µm,"
+          f" défaut de forme vu {form_error:.1f} µm")
 ```
 
 ![Exercice 2 : alésage à trois lobes de ± 5 µm, très exagérés ; 1. 3 points sur les bosses : cercle parfait, Ø trop grand de 10 µm ; 2. 3 points dans les creux : cercle parfait, Ø trop petit de 10 µm ; 3. 12 points répartis : Ø juste, défaut de forme de 10 µm visible ; cercle calculé en orange](img/cgm-graphe-ex2.svg)
@@ -367,7 +428,7 @@ Le programme de contrôle du carter palpe la face A en 16 points, l'alésage 1 (
 
 **Solution**
 
-1. Au pire, l'axe B se décale de 22 µm au niveau de l'alésage 2 : plus de la moitié du rayon de la zone de coaxialité, 40 µm. Une erreur de 1 µm sur la référence pèse 22 µm sur le verdict.
+1. Au pire, l'axe B se décale de 22 µm au niveau de l'alésage 2 : plus de la moitié du rayon de la zone de coaxialité, 40 µm. Une erreur de 1 µm sur chaque centre de la référence pèse 22 µm sur le verdict.
 2. La perpendicularité est prouvée conforme. La coaxialité est dans la zone d'incertitude, comme dans l'exemple : on mesure plusieurs fois avant de trancher.
 3. On répartit les sections de l'alésage 1 sur toute sa longueur et l'on palpe plus de points par section, ce qui resserre les centres. Mieux encore, le bureau d'études peut prendre pour référence l'axe commun des deux alésages (noté A-B sur le plan) : l'arbre s'appuie sur les deux, et l'effet de levier disparaît.
 
@@ -377,43 +438,49 @@ Le programme de contrôle du carter palpe la face A en 16 points, l'alésage 1 (
 
 **Raisonnement.** Démonstration directe : un agrandissement de Thalès pour l'effet de levier, puis la règle de décision.
 
-Au pire, un centre est trop haut de 1 µm et l'autre trop bas de 1 µm. L'axe B penche de :
+On note $\delta = 1$ µm l'erreur sur un centre, $\ell = 40$ mm l'écart entre les deux centres et $L = 440$ mm la distance du milieu de l'alésage 1 à l'alésage 2.
 
-$$1 + 1 = 2 \text{ µm sur } 40 \text{ mm}$$
+Au pire, un centre est trop haut de $\delta$ et l'autre trop bas de $\delta$. Sur la longueur $\ell$, l'axe B penche de :
+
+$$\delta + \delta = 2\delta = 2 \text{ µm sur } 40 \text{ mm}$$
 
 Par [Thalès](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md), les décalages sont proportionnels aux distances au milieu de l'alésage 1, où l'axe mesuré croise l'axe vrai :
 
-$$\frac{d}{440} = \frac{2}{40}$$
+$$\frac{d}{L} = \frac{2\delta}{\ell}$$
 
-On isole $d$ en multipliant par 440 :
+On isole $d$ en multipliant les deux membres par $L$ :
 
-$$d = 440 \times \frac{2}{40} = 22 \text{ µm}$$
+$$d = \frac{2\delta L}{\ell} = \frac{2 \times 1 \times 440}{40} = 22 \text{ µm}$$
 
-Pour la perpendicularité, le résultat majoré reste sous la limite :
+Pour la perpendicularité ($x = 0{,}031$ mm, $t = 0{,}05$ mm), le résultat majoré reste sous la limite :
 
-$$0{,}031 + 0{,}003 = 0{,}034 \leq 0{,}05$$
+$$x + U = 0{,}031 + 0{,}003 = 0{,}034 \leq 0{,}05$$
 
-Pour la coaxialité, le résultat minoré est sous la limite, le résultat majoré au-dessus :
+Pour la coaxialité ($x = 0{,}082$ mm, $t = 0{,}08$ mm), le résultat minoré est sous la limite, le résultat majoré au-dessus :
 
-$$0{,}082 - 0{,}003 = 0{,}079 \leq 0{,}08 < 0{,}085 = 0{,}082 + 0{,}003$$
+$$x - U = 0{,}079 \leq t = 0{,}08 < 0{,}085 = x + U$$
 
 **Conclusion.** L'axe B peut se décaler de 22 µm au niveau de l'alésage 2 ; la perpendicularité est prouvée conforme, la coaxialité est dans la zone d'incertitude.
 
 :::
 
 ```python run
-pente = (1 + 1) / 40                 # µm par mm
-decalage = 440 * pente
-print(f"décalage de l'axe B à 440 mm : {decalage:.0f} µm")
+delta = 1                            # erreur sur un centre, en µm
+ell = 40                             # écart entre les deux centres, en mm
+L = 440                              # du milieu de l'alésage 1, en mm
+tilt = 2 * delta / ell               # pente de l'axe B, en µm par mm
+offset = tilt * L
+print(f"décalage de l'axe B à 440 mm : {offset:.0f} µm")
 U = 0.003
-for nom, x, t in (("perpendicularité", 0.031, 0.05), ("coaxialité", 0.082, 0.08)):
+features = (("perpendicularité", 0.031, 0.05), ("coaxialité", 0.082, 0.08))
+for name, x, t in features:
     if x + U <= t:
         verdict = "conformité prouvée"
     elif x - U > t:
         verdict = "non-conformité prouvée"
     else:
         verdict = "zone d'incertitude"
-    print(f"{nom} : {x:.3f} ± {U} pour {t} -> {verdict}")
+    print(f"{name} : {x:.3f} ± {U} pour {t} -> {verdict}")
 ```
 
 ![Exercice 3 : effet de levier, écarts très agrandis ; les centres des sections extrêmes de l'alésage 1, distantes de 40 mm, sont connus à ± 1 µm ; au pire, l'axe B penche de 2 µm sur 40 mm ; prolongé à 440 mm, il se décale de 22 µm, plus de la moitié du rayon de zone 40 µm](img/cgm-graphe-ex3.svg)

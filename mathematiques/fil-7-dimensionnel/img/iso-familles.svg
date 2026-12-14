@@ -11,7 +11,7 @@
 <rect x="40" y="150" width="230" height="50" fill="#d1fae5" stroke="#059669" stroke-width="2" stroke-dasharray="7 4"/>
 <polyline points="40,175.0 45,178.6 50,181.9 55,184.9 60,187.3 65,189.0 70,190.0 75,190.2 80,189.7 85,188.5 90,186.8 95,184.6 100,182.3 105,180.0 110,177.9 115,176.0 120,174.6 125,173.8 130,173.5 135,173.8 140,174.6 145,175.7 150,177.1 155,178.5 160,179.9 165,181.0 170,181.6 175,181.7 180,181.3 185,180.1 190,178.4 195,176.1 200,173.4 205,170.4 210,167.3 215,164.3 220,161.7 225,159.5 230,158.0 235,157.2 240,157.2 245,158.1 250,159.7 255,162.0 260,164.8 265,168.0 270,171.3" fill="none" stroke="#2563eb" stroke-width="3"/>
 <line x1="282.0" y1="150.0" x2="282.0" y2="200.0" stroke="#059669" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="282.0" y="167.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="294.0" y="180.0" font-size="15" fill="#059669" text-anchor="start" font-weight="bold">t</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="155" y="236" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">la surface tient entre</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="155" y="256" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">deux plans distants de t</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="155" y="300" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">les deux plans peuvent</text>

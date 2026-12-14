@@ -5,12 +5,12 @@ classe: BAC+2
 filiere: [BUT]
 tags: [but-gmp, métrologie, GUM, incertitude-type, budget d'incertitude, loi rectangulaire, JCGM 100]
 ordre: 3
-resume: Aucune mesure n'est exacte. Le GUM transforme chaque source d'erreur en une incertitude-type, les combine par la racine de la somme des carrés, puis élargit le résultat pour couvrir 95 % : on énonce une valeur avec son incertitude, et le budget montre où progresser.
+resume: Aucune mesure n'est exacte. Le GUM transforme chaque source d'erreur en une incertitude-type, les combine par la racine de la somme des carrés, puis élargit le résultat pour couvrir environ 95 % : on énonce une valeur avec son incertitude, et le budget montre où progresser.
 ---
 
 > **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [chaînes de cotes, méthode RSS](chaine-de-cotes-extremes-rss.md) (Tle) · [écart type](../fil-4-statistiques/statistiques-descriptives.md) et [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) (fil 4) · [fonctions de plusieurs variables](../fil-1-linearite/fonctions-plusieurs-variables.md) (fil 1) · **Sert à** : [incertitude sur MMT](mmt-incertitude-mesure.md), [décision de conformité](decision-conformite-capabilite-mesure.md) (BUT)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.07 et R2.08 « Métrologie » (incertitude de mesure, choix d'un instrument) et R1.03 « Mathématiques appliquées et outils scientifiques » (statistiques : écart type, loi normale)
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.07 et R2.08 « Métrologie » et R1.03 « Mathématiques appliquées et outils scientifiques » (codes et intitulés relus dans la table des matières de l'annexe 10 ; le contenu des fiches, dont la place de l'incertitude de mesure, du budget d'incertitude et de la loi normale, n'a pas pu être relu)
 
 # Ce que la notion représente
 
@@ -23,9 +23,37 @@ Le palmer affiche 49,984 mm. Est-ce le vrai diamètre de l'arbre ? Pas exactemen
 - la pièce est un peu plus chaude que 20 °C et s'est dilatée ;
 - deux mesures de suite ne donnent pas la même valeur.
 
+<!-- zone-niveau flou-mesure : Terminale → BAC+2 -->
+::: niveau Terminale
 Chaque cause ajoute un peu de **flou** autour de la valeur affichée.
 
-Le **GUM** (*Guide pour l'expression de l'incertitude de mesure*, document JCGM 100 du Bureau international des poids et mesures) fixe une méthode commune à tous les laboratoires : lister les sources, chiffrer chacune par une **incertitude-type** $u_i$, les combiner, puis énoncer le résultat comme un intervalle.
+En physique-chimie de Terminale, ce flou se chiffre par une **incertitude-type** $u$. C'est un écart type : la même notion que l'écart type d'une série de mesures, ou d'une variable aléatoire en mathématiques.
+
+Exemple : les cinq mesures du palmer vont de 49,9826 à 49,9858 mm et ont un écart type $s = 1{,}2$ µm. Une mesure isolée s'écarte donc typiquement de l'ordre de 1,2 µm de la moyenne.
+
+Le programme de physique-chimie donne déjà deux façons d'obtenir une incertitude-type :
+
+- **par les statistiques** sur des mesures répétées, comme les cinq mesures du palmer ;
+- **par une autre information**, comme la notice ou le certificat de l'instrument (ici, palmer garanti à ± 1 µm).
+
+Le **GUM** (*Guide pour l'expression de l'incertitude de mesure*, document JCGM 100 du Comité commun pour les guides en métrologie, diffusé par le Bureau international des poids et mesures) en fait une méthode commune à tous les laboratoires : lister les sources, chiffrer chacune par une incertitude-type $u_i$, les combiner, puis énoncer le résultat comme un intervalle.
+
+Ce budget complet n'est pas au programme du lycée : il est traité après le bac, dans la version BAC+1 de ce cours.
+:::
+
+::: niveau BAC+1
+Chaque cause ajoute un peu de **flou** autour de la valeur affichée.
+
+Ce flou se chiffre par une **incertitude-type** $u_i$, qui est un écart type. On l'obtient de deux façons : par les statistiques sur des mesures répétées (type A ; pour les cinq mesures du palmer, $s = 1{,}2$ µm), ou par une autre information, comme le certificat d'étalonnage (type B ; ici ± 1 µm).
+
+Le **GUM** (*Guide pour l'expression de l'incertitude de mesure*, document JCGM 100 du Comité commun pour les guides en métrologie, diffusé par le Bureau international des poids et mesures) fixe une méthode commune à tous les laboratoires : lister les sources, chiffrer chacune par une incertitude-type $u_i$, les combiner, puis énoncer le résultat comme un intervalle.
+:::
+
+::: niveau BAC+2
+Chaque cause ajoute un peu de **flou** autour de la valeur affichée.
+
+Le **GUM** (*Guide pour l'expression de l'incertitude de mesure*, document JCGM 100 du Comité commun pour les guides en métrologie, diffusé par le Bureau international des poids et mesures) fixe une méthode commune à tous les laboratoires : lister les sources, chiffrer chacune par une **incertitude-type** $u_i$, les combiner, puis énoncer le résultat comme un intervalle.
+:::
 
 ![Mesurer le diamètre d'un arbre au palmer : quatre sources d'incertitude ; la résolution de l'affichage (1 µm), l'étalonnage du palmer (± 1 µm), la température de la pièce (± 1 °C), la répétabilité (5 mesures qui diffèrent un peu)](img/gum-sources.svg)
 
@@ -38,11 +66,40 @@ Un guide officiel donne une méthode pour calculer ce flou.
 
 ## Erreur et incertitude
 
+<!-- zone-niveau erreur-incertitude : Terminale → BAC+2 -->
+::: niveau Terminale
+L'**erreur** est l'écart entre la valeur mesurée et la vraie valeur : on ne la connaît jamais, sinon on la corrigerait. L'**incertitude** dit jusqu'où la vraie valeur peut se trouver autour de la mesure : elle, on peut l'estimer.
+
+Pour le palmer, l'erreur totale a un écart type $u_c \approx 0{,}90$ µm. En mécanique, on annonce un intervalle de deux écarts types de chaque côté, $U = 2 u_c \approx 1{,}8$ µm, soit 0,0018 mm :
+
+$$\varnothing = 49{,}9840 \text{ mm} \pm 0{,}0018 \text{ mm} \quad (k = 2)$$
+
+Il se lit : la vraie valeur a environ 95 % de chances d'être entre 49,9822 et 49,9858 mm.
+
+D'où vient ce « 95 % » ? L'inégalité de Bienaymé-Tchebychev, au programme de mathématiques de Terminale, donne, pour $\delta = 2\sigma$ :
+
+$$P(|X - E(X)| \geq 2\sigma) \leq \frac{\sigma^2}{(2\sigma)^2} = 0{,}25$$
+
+- **Toute loi.** Au moins 75 % des erreurs restent donc dans $\pm 2\sigma$.
+- **Courbe en cloche.** Quand l'erreur suit la **loi normale**, la part monte à $\approx 95{,}4$ % : c'est le « environ 95 % ».
+- **Programme.** Ni l'incertitude élargie $U$ ni la loi normale ne sont au programme du lycée : en physique-chimie de Terminale, on compare l'écart à la valeur de référence à l'incertitude-type $u$ elle-même. Elles seront vues après le bac (BAC+1).
+:::
+
+::: niveau BAC+1
+L'**erreur** est l'écart entre la valeur mesurée et la vraie valeur : on ne la connaît jamais, sinon on la corrigerait. L'**incertitude** est la largeur de l'intervalle où la vraie valeur se trouve très probablement : elle, on peut l'estimer. Un résultat de mesure complet s'écrit donc :
+
+$$\varnothing = 49{,}9840 \text{ mm} \pm 0{,}0018 \text{ mm} \quad (k = 2)$$
+
+Il se lit : la vraie valeur a environ 95 % de chances d'être entre 49,9822 et 49,9858 mm. Ce « 95 % » vient de la [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) : pour $X$ normale d'écart type $\sigma$, $P(|X - \mu| \leq 2\sigma) \approx 0{,}954$, et ici $\sigma = u_c \approx 0{,}90$ µm, donc $2\sigma \approx 1{,}8$ µm.
+:::
+
+::: niveau BAC+2
 L'**erreur** est l'écart entre la valeur mesurée et la vraie valeur : on ne la connaît jamais, sinon on la corrigerait. L'**incertitude** est la largeur de l'intervalle où la vraie valeur se trouve très probablement : elle, on peut l'estimer. Un résultat de mesure complet s'écrit donc :
 
 $$\varnothing = 49{,}9840 \text{ mm} \pm 0{,}0018 \text{ mm} \quad (k = 2)$$
 
 Il se lit : la vraie valeur a environ 95 % de chances d'être entre 49,9822 et 49,9858 mm.
+:::
 
 ```mermaid
 flowchart TB
@@ -56,20 +113,47 @@ flowchart TB
 L'**erreur** est l'écart avec la vraie valeur.
 On ignore toujours la vraie valeur.
 L'**incertitude** donne un intervalle autour de la mesure.
-La vraie valeur est dans cet intervalle 95 fois sur 100.
+La vraie valeur est dans cet intervalle environ 95 fois sur 100.
 :::
 
 ## Le vocabulaire
 
+<!-- zone-niveau vocabulaire : Terminale → BAC+2 -->
+::: niveau Terminale
+| Terme | Ce qu'il veut dire en Terminale | Exemple au palmer |
+|---|---|---|
+| incertitude-type $u_i$ | écart type de l'erreur due à une source (physique-chimie) | étalonnage : $\approx 0{,}58$ µm |
+| évaluation statistique (type A) | $u_i$ tirée de mesures répétées, comme en physique-chimie | 5 mesures : $\approx 0{,}54$ µm |
+| autre évaluation (type B) | $u_i$ tirée d'une autre information : notice, certificat, bornes | résolution : $\approx 0{,}29$ µm |
+| incertitude composée $u_c$ | écart type de l'erreur totale ; les variances de sources indépendantes s'additionnent (mathématiques : variance d'une somme de variables indépendantes) | $\sqrt{0{,}29^2 + 0{,}58^2 + 0{,}33^2 + 0{,}54^2} \approx 0{,}90$ µm, et non la somme des $u_i$, $\approx 1{,}73$ µm |
+| facteur d'élargissement $k$ | nombre d'écarts types annoncés de chaque côté ; sa probabilité vient de la loi normale (hors programme du lycée, vue à BAC+1) | $k = 2$, environ 95 % |
+| incertitude élargie $U$ | demi-largeur de l'intervalle annoncé, $U = k\,u_c$ (hors programme du lycée) | $\approx 1{,}8$ µm |
+| budget d'incertitude | tableau de toutes les sources et de leur part dans $u_c^2$ | 4 lignes, part de chacune |
+:::
+
+::: niveau BAC+1
 | Terme | Signification | Exemple au palmer |
 |---|---|---|
-| incertitude-type $u_i$ | écart type attribué à une source | étalonnage : 0,58 µm |
-| type A | $u_i$ tirée de mesures répétées | 5 mesures : 0,54 µm |
-| type B | $u_i$ tirée d'une autre information (certificat, notice, bornes) | résolution : 0,29 µm |
-| incertitude composée $u_c$ | combinaison de toutes les $u_i$ | 0,90 µm |
-| facteur d'élargissement $k$ | multiplicateur qui fixe la probabilité couverte | $k = 2$, environ 95 % |
-| incertitude élargie $U$ | demi-largeur de l'intervalle annoncé | 1,8 µm |
+| incertitude-type $u_i$ | écart type de l'erreur due à une source | étalonnage : $\approx 0{,}58$ µm |
+| type A | $u_i = s / \sqrt{n}$, tirée de mesures répétées | 5 mesures : $\approx 0{,}54$ µm |
+| type B | $u_i$ tirée d'une autre information (certificat, notice, bornes) | résolution : $\approx 0{,}29$ µm |
+| incertitude composée $u_c$ | $u_c^2 = \sum u_i^2$ : les variances de sources indépendantes s'additionnent | $\approx 0{,}90$ µm |
+| facteur d'élargissement $k$ | nombre d'écarts types annoncés ; $k = 2$ couvre $\approx 95$ % d'une loi normale | $k = 2$, environ 95 % |
+| incertitude élargie $U$ | demi-largeur de l'intervalle annoncé, $U = k\,u_c$ | $\approx 1{,}8$ µm |
 | budget d'incertitude | tableau de toutes les sources et de leur poids | 4 lignes, part de chacune |
+:::
+
+::: niveau BAC+2
+| Terme | Signification | Exemple au palmer |
+|---|---|---|
+| incertitude-type $u_i$ | écart type attribué à une source | étalonnage : $\approx 0{,}58$ µm |
+| type A | $u_i$ tirée de mesures répétées | 5 mesures : $\approx 0{,}54$ µm |
+| type B | $u_i$ tirée d'une autre information (certificat, notice, bornes) | résolution : $\approx 0{,}29$ µm |
+| incertitude composée $u_c$ | combinaison de toutes les $u_i$ | $\approx 0{,}90$ µm |
+| facteur d'élargissement $k$ | multiplicateur qui fixe la probabilité couverte | $k = 2$, environ 95 % |
+| incertitude élargie $U$ | demi-largeur de l'intervalle annoncé | $\approx 1{,}8$ µm |
+| budget d'incertitude | tableau de toutes les sources et de leur poids | 4 lignes, part de chacune |
+:::
 
 > **À retenir** : une mesure s'énonce toujours avec son incertitude. Chaque source devient une incertitude-type ; on les combine par la racine de la somme des carrés, comme les tolérances de la méthode RSS ; on multiplie par $k = 2$ pour couvrir environ 95 %.
 
@@ -94,7 +178,7 @@ $$u_{\text{rés}} = \frac{r}{2\sqrt{3}} = \frac{1}{2\sqrt{3}} \approx 0{,}29 \te
 - **Données.** Une erreur comprise entre $-a$ et $+a$, toutes les valeurs également probables.
 - **Méthode.** L'écart type d'une loi uniforme sur $[-a\,;\,a]$ vaut $u = a / \sqrt{3}$.
 - **Résultat.** $u \approx 0{,}58\,a$, soit $u_{\text{étal}} \approx 0{,}58$ µm pour $a = 1$ µm.
-- **Interprétation.** Le rectangle orange va de $-a$ à $+a$ ; les traits violets, à $\pm 0{,}58\,a$, sont plus proches du centre, car les petites erreurs sont aussi fréquentes que les grandes.
+- **Interprétation.** Le rectangle orange va de $-a$ à $+a$ ; les traits violets, à $\approx \pm 0{,}58\,a$, sont plus proches du centre, car les petites erreurs sont aussi fréquentes que les grandes.
 
 ::: demonstration L'écart type d'une loi rectangulaire
 
@@ -126,7 +210,7 @@ $$u = \sqrt{\frac{a^2}{3}} = \frac{a}{\sqrt{3}}$$
 
 :::
 
-![Évaluation de type B : une erreur dont on sait seulement qu'elle est entre −a et +a suit une loi rectangulaire ; son écart type vaut a / √3, soit 0,58 a ; pour l'étalonnage ± 1 µm du palmer, u = 0,58 µm](img/gum-rect.svg)
+![Évaluation de type B : une erreur dont on sait seulement qu'elle est entre −a et +a suit une loi rectangulaire ; son écart type vaut a / √3, soit ≈ 0,58 a ; pour l'étalonnage ± 1 µm du palmer, u ≈ 0,58 µm](img/gum-rect.svg)
 
 ## Type A : des mesures répétées
 
@@ -147,7 +231,7 @@ $$u_{\text{rép}} = \frac{1{,}2}{\sqrt{5}} \approx 0{,}54 \text{ µm}$$
 - **Résultat.** $u = 1{,}2 / \sqrt{5} \approx 0{,}54$ µm.
 - **Interprétation.** La barre claire montre $\pm s$, la dispersion d'une mesure isolée ; la barre foncée, plus courte, celle de la moyenne. C'est le $\sigma / \sqrt{n}$ de l'[échantillonnage](../fil-4-statistiques/loi-normale-echantillonnage.md).
 
-![Évaluation de type A : cinq mesures du même diamètre, 49,9826 à 49,9858 mm ; moyenne 49,9840 mm ; écart type s = 1,2 µm ; l'incertitude de la moyenne vaut s / √5 = 0,54 µm, plus petite que s](img/gum-typea.svg)
+![Évaluation de type A : cinq mesures du même diamètre, 49,9826 à 49,9858 mm ; moyenne 49,9840 mm ; écart type s = 1,2 µm ; l'incertitude de la moyenne vaut s / √5 ≈ 0,54 µm, plus petite que s](img/gum-typea.svg)
 
 ## Combiner et élargir
 
@@ -165,21 +249,21 @@ $$U = k \, u_c \qquad k = 2$$
 
 **Ce que cela représente.**
 
-- **Données.** Une cloche centrée sur la mesure, d'écart type $u_c = 0{,}90$ µm.
+- **Données.** Une cloche centrée sur la mesure, d'écart type $u_c \approx 0{,}90$ µm.
 - **Méthode.** On multiplie par le facteur d'élargissement : $U = k \, u_c$ avec $k = 2$.
 - **Résultat.** $U = 2 \times 0{,}90 \approx 1{,}8$ µm.
-- **Interprétation.** La bande violette, à $\pm u_c$, ne couvre que 68 % des cas ; la bande orange, à $\pm U$, en couvre 95 %. C'est $U$ qu'on écrit à côté du résultat.
+- **Interprétation.** La bande violette, à $\pm u_c$, ne couvre que $\approx 68$ % des cas ; la bande orange, à $\pm U$, en couvre $\approx 95$ %. C'est $U$ qu'on écrit à côté du résultat.
 
-![Incertitude élargie : la valeur vraie suit une cloche centrée sur la mesure 49,9840 mm, d'écart type u_c = 0,90 µm ; à ± u_c on couvre 68 %, à ± 2 u_c = ± 1,8 µm on couvre 95 % : c'est l'incertitude élargie U avec k = 2](img/gum-elargi.svg)
+![Incertitude élargie : la valeur vraie suit une cloche centrée sur la mesure 49,9840 mm, d'écart type u_c ≈ 0,90 µm ; à ± u_c on couvre ≈ 68 %, à ± 2 u_c ≈ ± 1,8 µm on couvre ≈ 95 % : c'est l'incertitude élargie U avec k = 2](img/gum-elargi.svg)
 
 | Symbole | Signification | Exemple au palmer |
 |---|---|---|
 | $a$ | demi-largeur d'une erreur bornée | ± 1 µm (étalonnage) |
-| $a / \sqrt{3}$ | incertitude-type de type B, loi rectangulaire | 0,58 µm |
-| $r / (2\sqrt{3})$ | incertitude-type due à la résolution $r$ | 0,29 µm |
-| $s / \sqrt{n}$ | incertitude-type de type A, moyenne de $n$ mesures | 0,54 µm |
-| $u_c = \sqrt{\sum u_i^2}$ | incertitude composée | 0,90 µm |
-| $U = k \, u_c$ | incertitude élargie, $k = 2$ | 1,8 µm |
+| $a / \sqrt{3}$ | incertitude-type de type B, loi rectangulaire | $\approx 0{,}58$ µm |
+| $r / (2\sqrt{3})$ | incertitude-type due à la résolution $r$ | $\approx 0{,}29$ µm |
+| $s / \sqrt{n}$ | incertitude-type de type A, moyenne de $n$ mesures | $\approx 0{,}54$ µm |
+| $u_c = \sqrt{\sum u_i^2}$ | incertitude composée | $\approx 0{,}90$ µm |
+| $U = k \, u_c$ | incertitude élargie, $k = 2$ | $\approx 1{,}8$ µm |
 
 # Le lien dans le fil rouge
 
@@ -208,13 +292,13 @@ $$u_1 = \frac{1}{2\sqrt{3}} \approx 0{,}29 \text{ µm}$$
 
 $$u_2 = \frac{1}{\sqrt{3}} \approx 0{,}58 \text{ µm}$$
 
-**Étape 3, la température.** Pour 1 °C d'écart, un diamètre de 50 mm, soit 50 000 µm, varie de :
+**Étape 3, la température.** Un diamètre $D$ qui s'échauffe de $\Delta\theta$ varie de $\Delta D = D\,\alpha\,\Delta\theta$. Pour 1 °C d'écart, un diamètre de 50 mm, soit 50 000 µm, varie de :
 
-$$50\,000 \times 11{,}5 \times 10^{-6} \times 1 = 0{,}575 \text{ µm}$$
+$$\Delta D = 50\,000 \times 11{,}5 \times 10^{-6} \times 1 = 0{,}575 \text{ µm}$$
 
 L'écart de température est borné à ± 1 °C, loi rectangulaire :
 
-$$u_3 = \frac{0{,}575}{\sqrt{3}} \approx 0{,}33 \text{ µm}$$
+$$u_3 = \frac{\Delta D}{\sqrt{3}} = \frac{0{,}575}{\sqrt{3}} \approx 0{,}33 \text{ µm}$$
 
 **Étape 4, la répétabilité.**
 
@@ -227,9 +311,9 @@ $$u_4 = \frac{1{,}2}{\sqrt{5}} \approx 0{,}54 \text{ µm}$$
 
   $$u_c^2 = u_1^2 + u_2^2 + u_3^2 + u_4^2$$
 
-- [4] On calcule chaque carré, en µm² :
+- [4] On calcule chaque carré avec les valeurs non arrondies, en µm² :
 
-  $$0{,}29^2 \approx 0{,}083 \qquad 0{,}58^2 \approx 0{,}333 \qquad 0{,}33^2 \approx 0{,}110 \qquad 0{,}54^2 \approx 0{,}288$$
+  $$u_1^2 \approx 0{,}083 \qquad u_2^2 \approx 0{,}333 \qquad u_3^2 \approx 0{,}110 \qquad u_4^2 \approx 0{,}288$$
 
 - [2] On additionne :
 
@@ -238,25 +322,25 @@ $$u_4 = \frac{1{,}2}{\sqrt{5}} \approx 0{,}54 \text{ µm}$$
 - [4] Une incertitude est positive : on prend la racine carrée positive.
 - [1] Résultat :
 
-  $$u_c = \sqrt{0{,}81} \approx 0{,}90 \text{ µm}$$
+  $$u_c \approx \sqrt{0{,}81} \approx 0{,}90 \text{ µm}$$
 
 ::::
 
 **Étape 6, élargir et énoncer.**
 
-$$U = 2 \times 0{,}90 \approx 1{,}8 \text{ µm}$$
+$$U = k\,u_c = 2 \times 0{,}90 \approx 1{,}8 \text{ µm}$$
 
 $$\varnothing = 49{,}9840 \text{ mm} \pm 0{,}0018 \text{ mm} \quad (k = 2)$$
 
 On écrit la valeur avec autant de décimales que l'incertitude : écrire 49,98402 mm ferait croire à une précision qui n'existe pas.
 
-![Exemple : budget d'incertitude du palmer ; incertitudes-types : résolution 0,29 µm, étalonnage 0,58 µm, température 0,33 µm, répétabilité 0,54 µm ; part dans u_c² : 10 %, 41 %, 14 %, 35 % ; u_c = 0,90 µm, U = 1,8 µm](img/gum-graphe-ex.svg)
+![Exemple : budget d'incertitude du palmer ; incertitudes-types : résolution ≈ 0,29 µm, étalonnage ≈ 0,58 µm, température ≈ 0,33 µm, répétabilité ≈ 0,54 µm ; part dans u_c² : ≈ 10 %, ≈ 41 %, ≈ 14 %, ≈ 35 % ; u_c ≈ 0,90 µm, U ≈ 1,8 µm](img/gum-graphe-ex.svg)
 
 **Sur le graphe.**
 
 - **Barres les plus longues.** L'étalonnage, en orange, et la répétabilité, en violet.
-- **Colonne de droite.** Elles pèsent à elles deux $41 + 35 = 76$ % de $u_c^2$.
-- **Barre bleue.** La résolution ne pèse que 10 %.
+- **Colonne de droite.** Elles pèsent à elles deux $\approx 41 + 35 = 76$ % de $u_c^2$.
+- **Barre bleue.** La résolution ne pèse que $\approx 10$ %.
 - **Interprétation.** Pour réduire l'incertitude, il faut un palmer mieux étalonné ou plus de mesures ; un affichage plus fin ne gagnerait presque rien.
 
 # Pièges classiques
@@ -265,7 +349,7 @@ On écrit la valeur avec autant de décimales que l'incertitude : écrire 49,984
 
 > **Piège n°2** : prendre la demi-résolution comme incertitude-type. Pour une résolution de 1 µm, $u$ vaut $1/(2\sqrt{3}) \approx 0{,}29$ µm, pas 0,5 µm. Une erreur bornée se divise toujours par $\sqrt{3}$.
 
-> **Piège n°3** : donner $U$ sans dire $k$. « ± 1,8 µm » seul est ambigu : est-ce $k = 1$ (68 %) ou $k = 2$ (95 %) ? Le GUM impose d'écrire le facteur d'élargissement avec le résultat ; en mécanique, on utilise $k = 2$.
+> **Piège n°3** : donner $U$ sans dire $k$. « ± 1,8 µm » seul est ambigu : est-ce $k = 1$ ($\approx 68$ %) ou $k = 2$ ($\approx 95$ %) ? Le GUM demande d'écrire le facteur d'élargissement avec le résultat ; en mécanique, on utilise $k = 2$.
 
 # Exercices corrigés
 
@@ -277,7 +361,7 @@ Un comparateur est étalonné à ± 2 µm et sa résolution est de 1 µm. Calcul
 
 **Solution**
 
-L'étalonnage donne 1,15 µm, la résolution 0,29 µm, et leur combinaison 1,19 µm. Sans la résolution, on aurait 1,15 µm : elle n'ajoute que 3 %. Avec la somme des carrés, une source quatre fois plus petite qu'une autre compte à peine.
+L'étalonnage donne $\approx 1{,}15$ µm, la résolution $\approx 0{,}29$ µm, et leur combinaison $\approx 1{,}19$ µm. Sans la résolution, on aurait $\approx 1{,}15$ µm : elle n'ajoute que $\approx 3$ %. Avec la somme des carrés, une source quatre fois plus petite qu'une autre compte à peine.
 
 ::: demonstration
 
@@ -295,15 +379,17 @@ $$u_{\text{rés}} = \frac{1}{2\sqrt{3}} \approx 0{,}29 \text{ µm}$$
 
 On additionne les carrés :
 
-$$u_c^2 = 1{,}15^2 + 0{,}29^2 \approx 1{,}42$$
+$$u_c^2 = u_{\text{étal}}^2 + u_{\text{rés}}^2 = \frac{4}{3} + \frac{1}{12} = \frac{17}{12} \approx 1{,}42$$
 
 On prend la racine carrée positive :
 
 $$u_c \approx 1{,}19 \text{ µm}$$
 
-La résolution augmente l'incertitude de :
+La résolution multiplie l'incertitude par :
 
-$$\frac{1{,}19 - 1{,}15}{1{,}15} \approx 3 \text{ \%}$$
+$$\frac{u_c}{u_{\text{étal}}} = \sqrt{\frac{17/12}{4/3}} = \sqrt{\frac{17}{16}} \approx 1{,}03$$
+
+Elle l'augmente donc d'environ 3 %.
 
 **Conclusion.** $u_{\text{étal}} \approx 1{,}15$ µm, $u_{\text{rés}} \approx 0{,}29$ µm et $u_c \approx 1{,}19$ µm : la résolution n'ajoute qu'environ 3 %.
 
@@ -312,21 +398,25 @@ $$\frac{1{,}19 - 1{,}15}{1{,}15} \approx 3 \text{ \%}$$
 ```python run
 from math import sqrt
 
-u_etal = 2 / sqrt(3)
-u_res = 1 / (2 * sqrt(3))
-u_c = sqrt(u_etal ** 2 + u_res ** 2)
-print(f"étalonnage : {u_etal:.2f} µm")
-print(f"résolution : {u_res:.2f} µm")
-print(f"combinée : {u_c:.2f} µm (+{100 * (u_c / u_etal - 1):.0f} %)")
+CALIBRATION_HALF_WIDTH = 2  # µm, comparator calibrated to ± 2 µm
+RESOLUTION = 1  # µm, display step
+
+u_calibration = CALIBRATION_HALF_WIDTH / sqrt(3)
+u_resolution = RESOLUTION / (2 * sqrt(3))
+u_combined = sqrt(u_calibration ** 2 + u_resolution ** 2)
+increase_percent = 100 * (u_combined / u_calibration - 1)
+print(f"étalonnage : {u_calibration:.2f} µm")
+print(f"résolution : {u_resolution:.2f} µm")
+print(f"combinée : {u_combined:.2f} µm (+{increase_percent:.0f} %)")
 ```
 
-![Exercice 1 : comparateur ; étalonnage u = 1,15 µm, résolution u = 0,29 µm ; combinées à angle droit, elles donnent 1,19 µm : la résolution n'ajoute presque rien](img/gum-graphe-ex1.svg)
+![Exercice 1 : comparateur ; étalonnage u ≈ 1,15 µm, résolution u ≈ 0,29 µm ; combinées à angle droit, elles donnent ≈ 1,19 µm : la résolution n'ajoute presque rien](img/gum-graphe-ex1.svg)
 
 **Sur le graphe.**
 
-- **Pas orange.** L'étalonnage, 1,15 µm.
-- **Petit pas bleu.** La résolution, 0,29 µm, à angle droit.
-- **Flèche violette.** Leur combinaison, 1,19 µm.
+- **Pas orange.** L'étalonnage, $\approx 1{,}15$ µm.
+- **Petit pas bleu.** La résolution, $\approx 0{,}29$ µm, à angle droit.
+- **Flèche violette.** Leur combinaison, $\approx 1{,}19$ µm.
 - **Interprétation.** L'hypoténuse est presque aussi longue que le grand côté seul.
 
 ## Exercice 2 — Vérifier le budget par simulation
@@ -335,7 +425,7 @@ Reprendre le budget du palmer. Tirer chaque source au hasard selon sa loi (recta
 
 **Solution**
 
-La simulation donne un écart type de 0,90 µm, comme le calcul, et un intervalle à 95 % de −1,75 à +1,75 µm, très proche de $\pm U = \pm 1{,}8$ µm.
+La simulation donne un écart type de $\approx 0{,}90$ µm, comme le calcul, et un intervalle à 95 % de $\approx -1{,}75$ à $\approx +1{,}75$ µm, très proche de $\pm U \approx \pm 1{,}8$ µm.
 
 Cette méthode, dite de **Monte-Carlo**, est décrite dans le document JCGM 101, compagnon du GUM. Elle ne suppose ni que le modèle est linéaire ni que le résultat suit une loi normale. On s'en sert pour contrôler un budget, ou quand le calcul par les dérivées devient douteux.
 
@@ -351,13 +441,13 @@ $$V = \frac{0{,}5^2}{3} + \frac{1^2}{3} + \frac{0{,}575^2}{3} + \frac{1{,}2^2}{5
 
 On calcule chaque terme, en µm² :
 
-$$V \approx 0{,}083 + 0{,}333 + 0{,}110 + 0{,}288 = 0{,}815$$
+$$V \approx 0{,}0833 + 0{,}3333 + 0{,}1102 + 0{,}2880 \approx 0{,}815$$
 
 L'écart type de la somme est la racine carrée :
 
-$$\sigma = \sqrt{0{,}815} \approx 0{,}90 \text{ µm}$$
+$$\sigma \approx \sqrt{0{,}815} \approx 0{,}90 \text{ µm}$$
 
-**Conclusion.** La simulation doit retrouver un écart type d'environ 0,90 µm, égal à $u_c$ ; son intervalle à 95 % se compare à $\pm U = \pm 1{,}8$ µm.
+**Conclusion.** La simulation doit retrouver un écart type d'environ 0,90 µm, égal à $u_c$ ; son intervalle à 95 % se compare à $\pm U \approx \pm 1{,}8$ µm.
 
 :::
 
@@ -365,26 +455,43 @@ $$\sigma = \sqrt{0{,}815} \approx 0{,}90 \text{ µm}$$
 import random
 import statistics
 
-rng = random.Random(1)
-x = []
-for _ in range(100_000):
-    resolution = rng.uniform(-0.5, 0.5)          # µm, demi-résolution
-    etalonnage = rng.uniform(-1.0, 1.0)          # µm
-    temperature = rng.uniform(-0.575, 0.575)     # µm, 50 mm × 11,5e-6 × 1 °C
-    repetabilite = rng.gauss(0, 1.2 / 5 ** 0.5)  # µm, s / racine de n
-    x.append(resolution + etalonnage + temperature + repetabilite)
+DRAW_COUNT = 100_000
+RESOLUTION_HALF_WIDTH = 0.5  # µm, half of the 1 µm display step
+CALIBRATION_HALF_WIDTH = 1.0  # µm, calibrated to ± 1 µm
+DIAMETER = 50_000  # µm
+EXPANSION_COEFFICIENT = 11.5e-6  # per °C, steel
+TEMPERATURE_HALF_WIDTH = 1  # °C
+STANDARD_DEVIATION = 1.2  # µm, s of the repeated measurements
+MEASUREMENT_COUNT = 5
 
-x.sort()
-print("u_c simulée :", round(statistics.stdev(x), 2), "µm")
-print("intervalle à 95 % :", round(x[2_500], 2), "à", round(x[97_500], 2), "µm")
+expansion_per_degree = DIAMETER * EXPANSION_COEFFICIENT  # µm per °C
+temperature_half_width = expansion_per_degree * TEMPERATURE_HALF_WIDTH
+u_repeatability = STANDARD_DEVIATION / MEASUREMENT_COUNT ** 0.5
+
+rng = random.Random(1)
+errors = []
+for _ in range(DRAW_COUNT):
+    resolution = rng.uniform(-RESOLUTION_HALF_WIDTH, RESOLUTION_HALF_WIDTH)
+    calibration = rng.uniform(-CALIBRATION_HALF_WIDTH, CALIBRATION_HALF_WIDTH)
+    temperature = rng.uniform(-temperature_half_width, temperature_half_width)
+    repeatability = rng.gauss(0, u_repeatability)
+    errors.append(resolution + calibration + temperature + repeatability)
+
+errors.sort()
+lower_index = DRAW_COUNT // 40  # 2.5 % of the draws in each tail
+upper_index = DRAW_COUNT - lower_index
+u_simulated = statistics.stdev(errors)
+print("u_c simulée :", round(u_simulated, 2), "µm")
+print("intervalle à 95 % :", round(errors[lower_index], 2), "à",
+      round(errors[upper_index], 2), "µm")
 ```
 
-![Exercice 2 : histogramme de 100 000 erreurs simulées en tirant les quatre sources au hasard ; il épouse la cloche d'écart type 0,90 µm du calcul GUM ; 95 % des valeurs sont entre −1,75 et +1,75 µm](img/gum-graphe-ex2.svg)
+![Exercice 2 : histogramme de 100 000 erreurs simulées en tirant les quatre sources au hasard ; il épouse la cloche d'écart type ≈ 0,90 µm du calcul GUM ; 95 % des valeurs sont entre ≈ −1,75 et ≈ +1,75 µm](img/gum-graphe-ex2.svg)
 
 **Sur le graphe.**
 
 - **Histogramme violet.** Il suit de près la cloche orange du calcul GUM.
-- **Barres grises des bords.** Ce sont les 5 % qui sortent de $\pm 1{,}75$ µm.
+- **Barres grises des bords.** Ce sont les 5 % qui sortent de $\approx \pm 1{,}75$ µm.
 - **Interprétation.** La somme de quatre sources, dont trois rectangulaires, ressemble déjà à une loi normale.
 
 ## Exercice 3 — Le bon instrument (exercice pivot : contrôle de réception)
@@ -395,7 +502,7 @@ On voudrait contrôler l'arbre Ø 50 g6 (tolérance 16 µm) avec un pied à coul
 
 **Solution**
 
-Le budget donne $u_c \approx 10{,}2$ µm et $U \approx 20$ µm. L'intervalle $\pm U$ fait 41 µm de large, plus que toute la tolérance de 16 µm : le pied à coulisse ne peut pas dire si un arbre g6 est bon. Il faut le palmer de l'exemple ($U = 1{,}8$ µm) ou une machine à mesurer.
+Le budget donne $u_c \approx 10{,}2$ µm et $U \approx 20$ µm. L'intervalle $\pm U$ fait $\approx 41$ µm de large, plus que toute la tolérance de 16 µm : le pied à coulisse ne peut pas dire si un arbre g6 est bon. Il faut le palmer de l'exemple ($U \approx 1{,}8$ µm) ou une machine à mesurer.
 
 ::: demonstration
 
@@ -411,9 +518,9 @@ L'étalonnage à ± 15 µm donne :
 
 $$u_2 = \frac{15}{\sqrt{3}} \approx 8{,}7 \text{ µm}$$
 
-La dilatation de 25 000 µm pour 2 °C est bornée ; on la divise par $\sqrt{3}$ :
+La dilatation $\Delta L = L\,\alpha\,\Delta\theta$ de 25 000 µm pour 2 °C est bornée ; on la divise par $\sqrt{3}$ :
 
-$$u_3 = \frac{25\,000 \times 11{,}5 \times 10^{-6} \times 2}{\sqrt{3}} \approx 0{,}33 \text{ µm}$$
+$$u_3 = \frac{\Delta L}{\sqrt{3}} = \frac{25\,000 \times 11{,}5 \times 10^{-6} \times 2}{\sqrt{3}} \approx 0{,}33 \text{ µm}$$
 
 La répétabilité sur 3 mesures donne :
 
@@ -421,11 +528,11 @@ $$u_4 = \frac{8}{\sqrt{3}} \approx 4{,}6 \text{ µm}$$
 
 On additionne les carrés :
 
-$$u_c^2 = 2{,}9^2 + 8{,}7^2 + 0{,}33^2 + 4{,}6^2 \approx 104{,}8$$
+$$u_c^2 = u_1^2 + u_2^2 + u_3^2 + u_4^2 = \frac{100}{12} + 75 + \frac{0{,}575^2}{3} + \frac{64}{3} \approx 8{,}33 + 75 + 0{,}11 + 21{,}33 \approx 104{,}8$$
 
 On prend la racine carrée, puis on élargit avec $k = 2$ :
 
-$$u_c \approx 10{,}2 \text{ µm} \qquad U = 2 \times 10{,}2 \approx 20 \text{ µm}$$
+$$u_c \approx 10{,}2 \text{ µm} \qquad U = k\,u_c \approx 2 \times 10{,}2 \approx 20 \text{ µm}$$
 
 La largeur de l'intervalle annoncé dépasse la tolérance :
 
@@ -438,25 +545,43 @@ $$2U \approx 41 \text{ µm} > 16 \text{ µm}$$
 ```python run
 from math import sqrt
 
-u = {
-    "résolution": 10 / (2 * sqrt(3)),
-    "étalonnage": 15 / sqrt(3),
-    "température": 25_000 * 11.5e-6 * 2 / sqrt(3),
-    "répétabilité": 8 / sqrt(3),
+RESOLUTION = 10  # µm, 0.01 mm
+CALIBRATION_HALF_WIDTH = 15  # µm, ± 0.015 mm
+GAUGE_LENGTH = 25_000  # µm, 25 mm gauge block
+EXPANSION_COEFFICIENT = 11.5e-6  # per °C, steel
+TEMPERATURE_HALF_WIDTH = 2  # °C
+STANDARD_DEVIATION = 8  # µm
+MEASUREMENT_COUNT = 3
+COVERAGE_FACTOR = 2
+TOLERANCE = 16  # µm, shaft Ø 50 g6
+
+expansion_per_degree = GAUGE_LENGTH * EXPANSION_COEFFICIENT  # µm per °C
+thermal_half_width = expansion_per_degree * TEMPERATURE_HALF_WIDTH
+uncertainties = {
+    "résolution": RESOLUTION / (2 * sqrt(3)),
+    "étalonnage": CALIBRATION_HALF_WIDTH / sqrt(3),
+    "température": thermal_half_width / sqrt(3),
+    "répétabilité": STANDARD_DEVIATION / sqrt(MEASUREMENT_COUNT),
 }
-for source, valeur in u.items():
-    print(f"{source} : {valeur:.2f} µm")
-u_c = sqrt(sum(v ** 2 for v in u.values()))
-U = 2 * u_c
-print(f"u_c = {u_c:.1f} µm, U = {U:.0f} µm, 2U = {2 * U:.0f} µm")
-print("2U dépasse la tolérance de 16 µm" if 2 * U > 16 else "2U tient dans la tolérance")
+for source, value in uncertainties.items():
+    print(f"{source} : {value:.2f} µm")
+sum_of_squares = sum(value ** 2 for value in uncertainties.values())
+u_combined = sqrt(sum_of_squares)
+expanded = COVERAGE_FACTOR * u_combined
+interval_width = 2 * expanded
+print(f"u_c = {u_combined:.1f} µm, U = {expanded:.0f} µm, "
+      f"2U = {interval_width:.0f} µm")
+if interval_width > TOLERANCE:
+    print(f"2U dépasse la tolérance de {TOLERANCE} µm")
+else:
+    print("2U tient dans la tolérance")
 ```
 
 **Sur le graphe.**
 
 - **Barre verte.** La tolérance de l'arbre, 16 µm.
 - **Barre rouge.** Le pied à coulisse, $2U \approx 41$ µm : plus de deux fois plus large que la tolérance.
-- **Petite barre violette.** Le palmer, $2U = 3{,}6$ µm : elle tient plus de quatre fois dans la tolérance.
+- **Petite barre violette.** Le palmer, $2U \approx 3{,}6$ µm : elle tient plus de quatre fois dans la tolérance.
 - **Interprétation.** Un instrument se choisit en comparant son $2U$ à la tolérance à contrôler.
 
 # Ce qu'il faut retenir

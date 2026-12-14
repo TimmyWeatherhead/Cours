@@ -16,9 +16,44 @@ resume: Une cote ne dit pas tout. Une pièce aux cotes justes peut être inutili
 
 ## Des cotes justes, une pièce inutilisable
 
-Un carter de réducteur porte deux alésages Ø 50 H7 dans lesquels tourne un arbre. Les deux alésages peuvent avoir le bon diamètre et pourtant ne pas être alignés. L'arbre, forcé de passer dans les deux, fléchit, et les roulements s'usent en quelques heures.
+<!-- zone-niveau alignement-alesages : Seconde → Terminale -->
+::: niveau Seconde
+Un carter de réducteur est la boîte qui porte un arbre en rotation. Il est percé de deux trous cylindriques, les **alésages**, de diamètre Ø 50 H7, dans lesquels tourne l'arbre. Chaque alésage a un **axe** : la droite qui passe par les centres de ses sections rondes.
 
+Sur le dessin en coupe du carter, une vue plane, les deux axes doivent être **une seule et même droite** :
+
+- un vecteur directeur $\vec{u}$ du premier axe et un vecteur directeur $\vec{w}$ du second sont colinéaires (leur déterminant est nul) ;
+- les deux axes ont un point commun.
+
+Les deux alésages peuvent avoir le bon diamètre et pourtant des axes qui ne sont pas alignés. L'arbre, forcé de passer dans les deux, fléchit, et les roulements s'usent en quelques heures.
+:::
+
+::: niveau Première
+Un carter de réducteur porte deux alésages Ø 50 H7, des trous cylindriques dans lesquels tourne un arbre. Chaque alésage a un **axe**, la droite qui passe par les centres de ses sections.
+
+Sur le dessin en coupe, une vue plane, les deux axes doivent être confondus : leurs vecteurs directeurs $\vec{u}$ et $\vec{w}$ sont colinéaires, $\det(\vec{u}, \vec{w}) = 0$, et un point du premier axe vérifie l'équation cartésienne du second.
+
+Les deux alésages peuvent avoir le bon diamètre et pourtant ne pas être alignés. L'arbre, forcé de passer dans les deux, fléchit, et les roulements s'usent en quelques heures.
+:::
+
+::: niveau Terminale
+Un carter de réducteur porte deux alésages Ø 50 H7 dans lesquels tourne un arbre. Les deux alésages peuvent avoir le bon diamètre et pourtant ne pas être alignés. L'arbre, forcé de passer dans les deux, fléchit, et les roulements s'usent en quelques heures.
+:::
+
+<!-- zone-niveau cote-taille : Seconde → Terminale -->
+::: niveau Seconde
+La [cote](tolerances-cotes-limites.md) Ø 50 H7 contrôle la **taille**. D'après la norme ISO 286, vue dans le cours sur les tolérances, le diamètre $d$ de l'alésage, en mm, doit appartenir à l'intervalle $[50 ; 50{,}025]$. Cet intervalle a pour centre 50,0125 et pour rayon 0,0125 : la condition s'écrit aussi $|d - 50{,}0125| \leq 0{,}0125$.
+
+Cette condition porte sur **un seul nombre**, le diamètre. Elle ne dit rien de l'**orientation** de l'axe (penche-t-il ?), de sa **position** (est-il au bon endroit ?) ni de la **forme** du trou (est-il bien rond ?).
+:::
+
+::: niveau Première
+La [cote](tolerances-cotes-limites.md) Ø 50 H7 contrôle la **taille** : le diamètre $d$ de l'alésage, en mm, appartient à l'intervalle $[50 ; 50{,}025]$, soit $|d - 50{,}0125| \leq 0{,}0125$. Cette condition sur un seul nombre ne dit rien de l'**orientation** de l'axe (la direction de son vecteur directeur), de sa **position** ou de la **forme** du trou.
+:::
+
+::: niveau Terminale
 La [cote](tolerances-cotes-limites.md) contrôle la **taille** ; elle ne dit rien de l'**orientation**, de la **position** ou de la **forme**.
+:::
 
 ::: facile
 Un carter a 2 trous pour un arbre.
@@ -30,9 +65,61 @@ Les diamètres seuls suffisent donc rarement.
 
 ## Une zone, pas un chiffre
 
-La norme ISO 1101 ajoute au plan des **tolérances géométriques**. Chacune définit une **zone de tolérance** : un volume réel, comme un cylindre de diamètre 0,05 mm ou l'espace entre deux plans distants de 0,05 mm. L'élément réel (un axe, une surface) doit rester tout entier dans cette zone.
+<!-- zone-niveau zone-tolerance : Seconde → Terminale -->
+::: niveau Seconde
+La norme ISO 1101 ajoute au plan des **tolérances géométriques**. Chacune définit une **zone de tolérance** : un volume réel dans lequel l'élément réel (un axe, une surface) doit rester tout entier. Deux formes reviennent souvent :
 
+- **un cylindre**, par exemple de diamètre 0,05 mm, donc de rayon 0,025 mm. Vu de dessus, c'est un **disque** : l'ensemble des points dont la distance au centre est inférieure ou égale au rayon ;
+- **une tranche** entre deux plans parallèles distants de 0,05 mm, comme une feuille de 0,05 mm d'épaisseur.
+
+Exemple, le perçage de l'exercice 1, dans un repère orthonormé gradué en mm :
+
+- **Zone.** Diamètre 0,1 mm, donc rayon 0,05 mm, centrée sur le point théorique $P(30 ; 20)$.
+- **Mesure.** Le trou est en $M(30{,}03 ; 19{,}98)$ ; la distance entre deux points donne $PM = \sqrt{(x_M - x_P)^2 + (y_M - y_P)^2} = \sqrt{0{,}03^2 + (-0{,}02)^2} = \sqrt{0{,}0013} \approx 0{,}036$ mm.
+- **Verdict.** Comme $0{,}036 \leq 0{,}05$, le trou est dans la zone.
+
+Un intervalle borne un nombre sur une droite ; le disque borne un point dans le plan.
+:::
+
+::: niveau Première
+La norme ISO 1101 ajoute au plan des **tolérances géométriques**. Chacune définit une **zone de tolérance** : un volume réel, comme un cylindre de diamètre 0,05 mm (de rayon 0,025 mm) ou la tranche d'espace entre deux plans parallèles distants de 0,05 mm. L'élément réel (un axe, une surface) doit rester tout entier dans cette zone.
+
+Vu de dessus, le cylindre est un disque de centre $P$ : un point $M$ y est quand la norme du vecteur $\overrightarrow{PM}$ est au plus égale au rayon. Pour le perçage de l'exercice 1, en mm, dans une base orthonormée :
+
+- **Points.** $P(30 ; 20)$ et $M(30{,}03 ; 19{,}98)$, donc $\overrightarrow{PM}(0{,}03 ; -0{,}02)$.
+- **Norme.** Pour un vecteur de coordonnées $(X ; Y)$ dans une base orthonormée, la norme vaut $\sqrt{X^2 + Y^2}$, donc $PM = \sqrt{0{,}03^2 + (-0{,}02)^2} = \sqrt{0{,}0013} \approx 0{,}036$ mm, sous le rayon 0,05 mm de la zone de Ø 0,1.
+
+La distance d'un point à un plan, utile pour la tranche, sera vue en Terminale, en géométrie dans l'espace.
+:::
+
+::: niveau Terminale
+La norme ISO 1101 ajoute au plan des **tolérances géométriques**. Chacune définit une **zone de tolérance** : un volume réel, comme un cylindre de diamètre 0,05 mm ou l'espace entre deux plans distants de 0,05 mm. L'élément réel (un axe, une surface) doit rester tout entier dans cette zone.
+:::
+
+<!-- zone-niveau references : Seconde → Terminale -->
+::: niveau Seconde
+La zone est placée par rapport à des **références**, les surfaces qui tiennent la pièce au montage, désignées par des lettres A, B, C. Elles jouent le rôle des axes d'un repère : la position théorique d'un perçage, $(30 ; 20)$ en mm, se mesure depuis les faces A et B, comme les coordonnées d'un point se lisent sur les axes.
+
+Le cadre ⊥ │ Ø 0,05 │ A demande que l'axe de l'alésage soit **perpendiculaire** à la face d'appui A : sur la vue en coupe, l'axe et le trait de la face A forment un angle droit.
+
+La zone de diamètre $t = 0{,}05$ mm laisse l'axe pencher très peu. Sur un alésage de longueur $L = 40$ mm, la tangente dans le triangle rectangle donne l'angle $\theta$ permis (calcul détaillé plus bas) :
+
+$$\tan \theta = \frac{t}{L} = \frac{0{,}05}{40} = 0{,}00125$$
+
+La calculatrice, en mode degrés, donne $\theta \approx 0{,}07°$.
+:::
+
+::: niveau Première
+La zone est placée par rapport à des **références**, les surfaces qui tiennent la pièce au montage, désignées par des lettres A, B, C.
+
+Le cadre ⊥ │ Ø 0,05 │ A demande que l'axe de l'alésage soit perpendiculaire à la face d'appui A.
+
+Sur la vue en coupe, la face A est une droite : un vecteur directeur $\vec{u}$ de l'axe et un vecteur directeur $\vec{v}$ de cette droite sont orthogonaux, $\vec{u} \cdot \vec{v} = 0$ ; autrement dit, $\vec{u}$ est un vecteur normal à la droite A. L'orthogonalité d'une droite et d'un plan, dans l'espace, sera vue en Terminale.
+:::
+
+::: niveau Terminale
 La zone est placée par rapport à des **références**, les surfaces qui tiennent la pièce au montage.
+:::
 
 ```mermaid
 flowchart TB
@@ -142,9 +229,9 @@ $$\tan \theta = \frac{t}{L}$$
 |---|---|---|
 | $t$ | valeur de la zone (diamètre si Ø, sinon largeur) | 0,05 mm |
 | $L$ | longueur de l'élément tolérancé | alésage de 40 mm |
-| $\theta$ | inclinaison maximale permise | 0,07° |
+| $\theta$ | inclinaison maximale permise | ≈ 0,07° |
 | $(x_0 \,; y_0)$ | position théorique | perçage à (30 ; 20) |
-| $r$ | écart du point réel au point théorique | 0,036 mm |
+| $r$ | écart du point réel au point théorique | ≈ 0,036 mm |
 | A, B, C | références primaire, secondaire, tertiaire | face d'appui, axe, méplat |
 
 # Le lien dans le fil rouge
@@ -226,12 +313,12 @@ Une bride porte un perçage avec le cadre ⌖ │ Ø 0,1 │ A │ B. Sa positio
 **Solution**
 
 1. L'axe réel du perçage doit rester dans un cylindre de diamètre 0,1 mm, centré sur le point $(30 \,; 20)$ et perpendiculaire à A. Vu de dessus, c'est un disque de rayon 0,05 mm.
-2. Le trou 1 est à 0,036 mm du point théorique : il est conforme.
-3. Le trou 2 est à 0,064 mm : il n'est pas conforme. Une tolérance carrée de ± 0,05 sur chaque cote l'accepterait, mais la zone ronde le refuse : seule la distance au point théorique compte, et elle est la même dans toutes les directions.
+2. Le trou 1 est à $r_1 \approx 0{,}036$ mm du point théorique : il est conforme.
+3. Le trou 2 est à $r_2 \approx 0{,}064$ mm : il n'est pas conforme. Une tolérance carrée de ± 0,05 sur chaque cote l'accepterait, mais la zone ronde le refuse : seule la distance au point théorique compte, avec la même limite, le rayon 0,05 mm, dans toutes les directions.
 
 ::: demonstration
 
-**Données.** Zone de Ø 0,1 centrée en $(30 \,; 20)$ ; trous mesurés en $(30{,}03 \,; 19{,}98)$ et $(30{,}045 \,; 20{,}045)$.
+**Données.** Repère orthonormé gradué en mm ; zone de Ø 0,1 centrée en $(x_0 \,; y_0) = (30 \,; 20)$ ; trous mesurés en $(x_1 \,; y_1) = (30{,}03 \,; 19{,}98)$ et $(x_2 \,; y_2) = (30{,}045 \,; 20{,}045)$.
 
 **Raisonnement.** Raisonnement par disjonction de cas : pour chaque trou, on calcule la distance au centre et on la compare au rayon.
 
@@ -239,39 +326,43 @@ Le rayon de la zone est la moitié de son diamètre :
 
 $$\frac{t}{2} = \frac{0{,}1}{2} = 0{,}05 \text{ mm}$$
 
-Cas du trou 1 : les écarts sont 0,03 et −0,02, d'où la distance :
+Cas du trou 1 : les écarts sont $x_1 - x_0 = 0{,}03$ et $y_1 - y_0 = -0{,}02$ ; la formule de la distance entre deux points dans un repère orthonormé donne :
 
-$$r_1 = \sqrt{0{,}03^2 + (-0{,}02)^2} = \sqrt{0{,}0013}$$
+$$r_1 = \sqrt{(x_1 - x_0)^2 + (y_1 - y_0)^2} = \sqrt{0{,}03^2 + (-0{,}02)^2} = \sqrt{0{,}0013}$$
 
 La calculatrice donne la valeur approchée :
 
 $$r_1 \approx 0{,}036 \text{ mm} < 0{,}05$$
 
-Cas du trou 2 : les deux écarts valent 0,045, d'où :
+Cas du trou 2 : les deux écarts valent 0,045, d'où, par la même formule :
 
-$$r_2 = \sqrt{0{,}045^2 + 0{,}045^2} = 0{,}045\sqrt{2}$$
+$$r_2 = \sqrt{(x_2 - x_0)^2 + (y_2 - y_0)^2} = \sqrt{0{,}045^2 + 0{,}045^2} = 0{,}045\sqrt{2}$$
 
 On compare au rayon :
 
 $$r_2 \approx 0{,}064 \text{ mm} > 0{,}05$$
 
-**Conclusion.** Le trou 1, à 0,036 mm du centre, est dans la zone ; le trou 2, à 0,064 mm, est dehors.
+**Conclusion.** Le trou 1, à $r_1 \approx 0{,}036$ mm du centre, est dans la zone ; le trou 2, à $r_2 \approx 0{,}064$ mm, est dehors.
 
 :::
 
 ```python run
 from math import hypot
 
-centre = (30.0, 20.0)
-rayon = 0.1 / 2
-trous = {"trou 1": (30.03, 19.98), "trou 2": (30.045, 20.045)}
-for nom, (x, y) in trous.items():
-    r = hypot(x - centre[0], y - centre[1])
-    verdict = "conforme" if r <= rayon else "non conforme"
-    print(f"{nom} : r = {r:.3f} mm -> {verdict}")
+ZONE_DIAMETER = 0.1  # t, mm
+TARGET = (30.0, 20.0)  # theoretical position, mm
+HOLES = {"trou 1": (30.03, 19.98), "trou 2": (30.045, 20.045)}
+
+zone_radius = ZONE_DIAMETER / 2
+for name, (x, y) in HOLES.items():
+    dx = x - TARGET[0]
+    dy = y - TARGET[1]
+    distance = hypot(dx, dy)
+    verdict = "conforme" if distance <= zone_radius else "non conforme"
+    print(f"{name} : r ≈ {distance:.3f} mm -> {verdict}")
 ```
 
-![Exercice 1 : zone de position d'un perçage en vue de dessus, très agrandie ; position théorique (30 ; 20) ; zone ronde de Ø 0,1 ; le trou mesuré en (30,03 ; 19,98) est à 0,036 mm du centre : dedans ; le trou en (30,045 ; 20,045) est dans le carré ± 0,05 mais à 0,064 mm du centre : hors de la zone ronde](img/iso-graphe-ex1.svg)
+![Exercice 1 : zone de position d'un perçage en vue de dessus, très agrandie ; position théorique (30 ; 20) ; zone ronde de Ø 0,1 ; le trou mesuré en (30,03 ; 19,98) est à ≈ 0,036 mm du centre : dedans ; le trou en (30,045 ; 20,045) est dans le carré ± 0,05 mais à ≈ 0,064 mm du centre : hors de la zone ronde](img/iso-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -290,7 +381,7 @@ L'axe d'un alésage de longueur 60 mm doit rester dans une zone de perpendicular
 **Solution**
 
 1. L'inclinaison maximale vaut environ 0,038°.
-2. Avec $\vec{u}$ unitaire porté par l'axe réel et $\vec{v}$ unitaire du plan A, la pièce est conforme si $|\vec{u} \cdot \vec{v}| \leq \sin \theta \approx 6{,}7 \times 10^{-4}$. Pour un angle aussi petit, le sinus et la tangente sont égaux à $10^{-7}$ près.
+2. Avec $\vec{u}$ unitaire porté par l'axe réel et $\vec{v}$ unitaire du plan A, dirigé dans le sens de la largeur de la zone, la pièce est conforme si $|\vec{u} \cdot \vec{v}| \leq \sin \theta \approx 6{,}7 \times 10^{-4}$. Pour un angle aussi petit, le sinus et la tangente sont égaux à $10^{-7}$ près.
 
 ::: demonstration
 
@@ -306,13 +397,15 @@ La calculatrice, en mode degrés, donne :
 
 $$\theta \approx 0{,}038°$$
 
-L'angle entre l'axe réel et le plan vaut $90° - \theta$. Le produit scalaire de deux vecteurs unitaires est le cosinus de leur angle :
+On prend $\vec{v}$ unitaire dans le plan A, dirigé dans le sens de la largeur de la zone. Pour l'axe le plus incliné, l'angle entre $\vec{u}$ et $\vec{v}$ vaut $90° - \theta$. Le produit scalaire de deux vecteurs unitaires est le cosinus de leur angle :
 
 $$\vec{u} \cdot \vec{v} = \cos(90° - \theta)$$
 
 Le cosinus de $90° - \theta$ est le sinus de $\theta$ :
 
 $$\vec{u} \cdot \vec{v} = \sin \theta$$
+
+Un axe moins incliné donne un produit scalaire plus petit en valeur absolue, car le sinus est croissant entre 0° et 90°.
 
 **Conclusion.** $\theta \approx 0{,}038°$, et la pièce est conforme si $|\vec{u} \cdot \vec{v}| \leq \sin(0{,}038°) \approx 6{,}7 \times 10^{-4}$.
 
@@ -321,12 +414,16 @@ $$\vec{u} \cdot \vec{v} = \sin \theta$$
 ```python run
 from math import atan, degrees, sin, tan
 
-t, L = 0.04, 60
-theta = atan(t / L)
-print(f"tan θ = {t / L:.2e}")
-print(f"θ = {degrees(theta):.3f}°")
-print(f"sin θ = {sin(theta):.2e}")
-print(f"tan θ − sin θ = {tan(theta) - sin(theta):.1e}")
+ZONE_WIDTH = 0.04  # t, mm
+BORE_LENGTH = 60  # L, mm
+
+tan_theta = ZONE_WIDTH / BORE_LENGTH
+theta = atan(tan_theta)
+gap = tan(theta) - sin(theta)
+print(f"tan θ ≈ {tan_theta:.2e}")
+print(f"θ ≈ {degrees(theta):.3f}°")
+print(f"sin θ ≈ {sin(theta):.2e}")
+print(f"tan θ − sin θ ≈ {gap:.1e}")
 ```
 
 ![Exercice 2 : alésage de longueur 60 mm, bande de perpendicularité de largeur 0,04 mm à la face A, très agrandie ; l'axe le plus incliné possible va d'un coin bas de la bande au coin haut opposé : tan θ = 0,04 / 60, θ ≈ 0,038°](img/iso-graphe-ex2.svg)
@@ -351,7 +448,7 @@ On contrôle le carter de l'exemple avant d'y monter l'arbre. Les mesures donnen
 
 **Solution**
 
-1. L'alésage 1 est conforme : son axe, incliné de 0,043°, tient dans la zone de perpendicularité. L'alésage 2 n'est pas conforme : son axe est à 0,06 mm de B, plus que le rayon 0,04 mm. Lire 0,06 ≤ 0,08 serait l'erreur du piège n°3.
+1. L'alésage 1 est conforme : son axe, incliné de $\theta \approx 0{,}043°$, tient dans la zone de perpendicularité. L'alésage 2 n'est pas conforme : son axe est à 0,06 mm de B, plus que le rayon 0,04 mm. Lire 0,06 ≤ 0,08 serait l'erreur du piège n°3.
 2. On peut reprendre l'alésage 2 à l'aléseuse en s'alignant sur l'alésage 1. On peut aussi usiner les deux alésages dans la même prise de pièce, avec le même outil, pour qu'ils soient alignés par construction. On ne relâche la tolérance que si l'étude des roulements montre qu'ils acceptent ce décalage.
 
 ::: demonstration
@@ -364,9 +461,9 @@ Cas de la perpendicularité. La zone peut glisser parallèlement à A ; on la ce
 
 $$0{,}03 \leq 0{,}05$$
 
-L'angle correspondant vient de la tangente :
+L'angle correspondant vient de la tangente, avec l'écart $e = 0{,}03$ mm sur la longueur $L = 40$ mm :
 
-$$\tan \theta = \frac{0{,}03}{40} = 0{,}00075$$
+$$\tan \theta = \frac{e}{L} = \frac{0{,}03}{40} = 0{,}00075$$
 
 La calculatrice donne :
 
@@ -374,28 +471,38 @@ $$\theta \approx 0{,}043°$$
 
 Cas de la coaxialité. La zone est fixée sur B et ne glisse pas. L'axe réel doit rester à moins du rayon :
 
-$$\frac{0{,}08}{2} = 0{,}04 \text{ mm}$$
+$$\frac{t}{2} = \frac{0{,}08}{2} = 0{,}04 \text{ mm}$$
 
 L'écart mesuré dépasse ce rayon :
 
 $$0{,}06 > 0{,}04$$
 
-**Conclusion.** L'alésage 1 est conforme, incliné de 0,043° ; l'alésage 2 ne l'est pas, à 0,06 mm de B pour un rayon de 0,04 mm.
+**Conclusion.** L'alésage 1 est conforme, incliné de $\theta \approx 0{,}043°$ ; l'alésage 2 ne l'est pas, à 0,06 mm de B pour un rayon de 0,04 mm.
 
 :::
 
 ```python run
 from math import atan, degrees
 
-L1, ecart1, t_perp = 40, 0.03, 0.05
-ecart2, t_coax = 0.06, 0.08
-theta = degrees(atan(ecart1 / L1))
-print(f"alésage 1 : {ecart1} ≤ {t_perp} ->",
-      "conforme" if ecart1 <= t_perp else "non conforme",
-      f"(θ = {theta:.3f}°)")
-rayon = t_coax / 2
-print(f"alésage 2 : {ecart2} mm pour un rayon de {rayon:.2f} mm ->",
-      "conforme" if ecart2 <= rayon else "non conforme")
+BORE_LENGTH = 40  # L, mm
+PERPENDICULARITY_ZONE = 0.05  # diameter, mm
+COAXIALITY_ZONE = 0.08  # diameter, mm
+deviation_1 = 0.03  # bore 1, mm
+deviation_2 = 0.06  # bore 2, from axis B, mm
+
+# Bore 1: the zone slides, the whole deviation must fit in its diameter.
+fits_1 = deviation_1 <= PERPENDICULARITY_ZONE
+verdict_1 = "conforme" if fits_1 else "non conforme"
+theta = degrees(atan(deviation_1 / BORE_LENGTH))
+print(f"alésage 1 : {deviation_1} ≤ {PERPENDICULARITY_ZONE} -> {verdict_1}",
+      f"(θ ≈ {theta:.3f}°)")
+
+# Bore 2: the zone is fixed on B, the deviation must stay under its radius.
+coaxiality_radius = COAXIALITY_ZONE / 2
+fits_2 = deviation_2 <= coaxiality_radius
+verdict_2 = "conforme" if fits_2 else "non conforme"
+print(f"alésage 2 : {deviation_2} mm pour un rayon de",
+      f"{coaxiality_radius:.2f} mm -> {verdict_2}")
 ```
 
 ![Exercice 3 : vues de bout très agrandies ; 1. perpendicularité de l'alésage 1 : l'axe dévie de 0,03 mm sur sa longueur, et la zone de Ø 0,05 peut se placer au mieux : il tient dedans ; 2. coaxialité de l'alésage 2 : la zone de Ø 0,08 est centrée sur l'axe B, rayon 0,04 ; l'axe réel est à 0,06 de B : hors de la zone](img/iso-graphe-ex3.svg)

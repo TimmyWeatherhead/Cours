@@ -10,15 +10,38 @@ resume: Une mesure n'est jamais seule, elle vient avec son incertitude U. La nor
 
 > **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [incertitude sur MMT](mmt-incertitude-mesure.md) (BUT) · [tolérances et cotes limites](tolerances-cotes-limites.md) (Seconde) · [capabilité du procédé](../fil-4-statistiques/msp-capabilite.md) (fil 4) · **Sert à** : la réception des pièces, le litige avec un fournisseur, le choix du moyen de mesure ; [contrôle géométrique sur MMT](controle-geometrique-mmt.md) (BUT)
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.07 et R2.08 « Métrologie » (déclaration de conformité, aptitude d'un moyen de mesure) et compétence « Exploiter » (qualité) ; repère : fiche F334 (qualité, maintenance : maîtrise statistique des procédés, cartes de contrôle, capabilité) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.07 (semestre 1) et R2.08 (semestre 2) « Métrologie » (codes et intitulés relus dans la table des matières de l'annexe 10 ; le contenu des fiches, dont la place de la décision de conformité et de la capabilité du moyen de mesure, n'a pas pu être relu) et compétence « Exploiter », niveau 2 (2e année) : « Utiliser les outils permettant d'évaluer les performances » ; repère : fiche F334 « Qualité - Maintenance » (semestre 3, intitulé seul relu) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
 
 # Ce que la notion représente
 
 ## Une mesure près d'une limite
 
+<!-- zone-niveau mesure-pres-limite : Terminale → BAC+2 -->
+::: niveau Terminale
+Dans le cours sur les [tolérances](tolerances-cotes-limites.md), l'arbre A mesurait 49,989 mm. Le dessin permet toute cote comprise entre les cotes limites 49,975 mm et 49,991 mm. Si l'on oublie que la mesure n'est pas exacte, la réponse est simple : $49{,}975 \leq 49{,}989 \leq 49{,}991$, l'arbre est dans la tolérance.
+
+- **Incertitude-type.** En physique-chimie, on a vu qu'une mesure refaite plusieurs fois varie, et qu'on accompagne le résultat d'une incertitude-type $u$. Pour la [MMT](mmt-incertitude-mesure.md), $u \approx 1{,}59$ µm.
+- **Incertitude élargie.** En métrologie industrielle, on annonce plutôt $U = 2u = 2 \times 1{,}59 = 3{,}18$ µm, arrondi à $U = 3{,}2$ µm, soit 0,0032 mm, valeur gardée dans tout le cours : l'intervalle $[x - U \,; x + U]$ contient alors la vraie valeur avec une très forte probabilité (≈ 95 %).
+- **Hors programme.** L'incertitude élargie n'est pas au programme du lycée : elle est vue en BUT, au cours sur le [budget d'incertitude](incertitude-gum-budget.md).
+
+La vraie valeur de l'arbre est donc dans l'intervalle $[49{,}989 - 0{,}0032 \,; 49{,}989 + 0{,}0032]$, c'est-à-dire $[49{,}9858 \,; 49{,}9922]$.
+
+Cet intervalle n'est pas inclus dans $[49{,}975 \,; 49{,}991]$, car $49{,}9922 > 49{,}991$ ; il n'est pas non plus entièrement en dehors. On ne peut plus dire que l'arbre est bon, ni qu'il est mauvais.
+:::
+
+::: niveau BAC+1
+Dans le cours sur les [tolérances](tolerances-cotes-limites.md), l'arbre A mesurait 49,989 mm pour une tolérance de 49,975 à 49,991 mm. Sans incertitude, la réponse est simple : il est dedans.
+
+Mais la [MMT](mmt-incertitude-mesure.md) annonce une incertitude élargie $U = k\,u_c$, avec l'incertitude-type composée $u_c \approx 1{,}59$ µm et le facteur d'élargissement $k = 2$, soit $U \approx 3{,}2$ µm.
+
+Si l'erreur de mesure suit une [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md), l'intervalle $[x - U \,; x + U]$ contient la vraie valeur avec une probabilité d'environ 95 %. Ici, il va de 49,9858 à 49,9922 mm, et 49,9922 dépasse la limite 49,991. On ne peut plus dire que l'arbre est bon, ni qu'il est mauvais.
+:::
+
+::: niveau BAC+2
 Dans le cours sur les [tolérances](tolerances-cotes-limites.md), l'arbre A mesurait 49,989 mm pour une tolérance de 49,975 à 49,991 mm. Sans incertitude, la réponse est simple : il est dedans.
 
 Mais la [MMT](mmt-incertitude-mesure.md) annonce $U = 3{,}2$ µm. La vraie valeur peut donc aller de 49,9858 à 49,9922 mm, et 49,9922 dépasse la limite. On ne peut plus dire que l'arbre est bon, ni qu'il est mauvais.
+:::
 
 ::: facile
 Une pièce mesure presque la limite permise.
@@ -29,7 +52,30 @@ Il faut une **règle** pour décider.
 
 ## La règle de la norme ISO 14253-1
 
+<!-- zone-niveau regle-iso-14253 : Terminale → BAC+2 -->
+::: niveau Terminale
+Pour trancher, l'industrie suit une norme, l'ISO 14253-1 : c'est une règle de métier, pas une notion du programme de mathématiques ou de physique-chimie. Elle dit qu'une conformité doit être **prouvée**, en tenant compte de l'incertitude.
+
+On compare l'intervalle $[x - U \,; x + U]$ de la mesure à la tolérance $[49{,}975 \,; 49{,}991]$, avec $U = 0{,}0032$ mm :
+
+- **Intervalle inclus dans la tolérance.** La conformité est prouvée. Un arbre mesuré 49,9840 mm donne $[49{,}9808 \,; 49{,}9872]$, tout entier entre 49,975 et 49,991.
+- **Intervalle entièrement en dehors.** La non-conformité est prouvée. Un arbre mesuré 49,9700 mm donne $[49{,}9668 \,; 49{,}9732]$, tout entier sous 49,975.
+- **Intervalle à cheval sur une limite.** Personne ne peut rien prouver. Ces mesures forment, autour de chaque limite, une bande de largeur $2U = 6{,}4$ µm, la **zone d'incertitude** : de 49,9718 à 49,9782 mm autour de 49,975.
+
+La preuve revient à celui qui affirme. Le fournisseur qui livre doit prouver que ses pièces sont conformes ; le client qui refuse doit prouver qu'elles ne le sont pas.
+:::
+
+::: niveau BAC+1
+La norme ISO 14253-1 tranche : une conformité doit être **prouvée**, en tenant compte de l'incertitude. On compare deux intervalles, $[x - U \,; x + U]$ et la tolérance $[L_{\min} \,; L_{\max}]$. Si le premier est inclus dans le second, la conformité est prouvée ; s'il est tout entier en dehors, la non-conformité est prouvée.
+
+La preuve revient à celui qui affirme : le fournisseur qui livre doit prouver que ses pièces sont conformes ; le client qui refuse doit prouver qu'elles ne le sont pas.
+
+Autour de chaque limite apparaît une **zone d'incertitude** de largeur $2U$ où personne ne peut rien prouver : pour l'arbre, de 49,9718 à 49,9782 mm autour de $L_{\min} = 49{,}975$ mm.
+:::
+
+::: niveau BAC+2
 La norme ISO 14253-1 tranche : une conformité doit être **prouvée**, en tenant compte de l'incertitude. La preuve revient à celui qui affirme. Le fournisseur qui livre doit prouver que ses pièces sont conformes ; le client qui refuse doit prouver qu'elles ne le sont pas. Autour de chaque limite apparaît une **zone d'incertitude** où personne ne peut rien prouver.
+:::
 
 ```mermaid
 flowchart TB
@@ -49,11 +95,35 @@ Celui qui affirme doit apporter la preuve.
 
 ## Qualifier le moyen de mesure
 
+<!-- zone-niveau qualifier-moyen : Terminale → BAC+2 -->
+::: niveau Terminale
+Avant de décider, il faut un moyen de mesure assez fin. Trois outils de l'industrie répondent à cette question. Ils ne sont pas au programme du lycée et sont vus en BUT GMP, mais ils n'utilisent que des quotients, une moyenne et un écart type.
+
+- **La règle du 4:1.** La tolérance $T = L_{\max} - L_{\min}$ doit valoir au moins 4 fois l'incertitude élargie $U$. Pour l'arbre, $T = 49{,}991 - 49{,}975 = 0{,}016$ mm, soit 16 µm, et $T/U = 16/3{,}2 = 5 \geq 4$ : la MMT convient.
+- **L'étalon.** Pour juger le moyen, on mesure 25 fois un étalon, une pièce dont la cote est connue. Comme pour une série de mesures en physique-chimie, on calcule la moyenne et l'écart type des 25 valeurs : $s_g = 0{,}4$ µm.
+- **La mesure, variable aléatoire.** On voit une mesure comme une variable aléatoire $X$ d'espérance $\mu$ et d'écart type $s_g$. En spécialité mathématiques, une variable aléatoire ne prend qu'un nombre fini de valeurs : c'est le cas ici, car l'appareil affiche la mesure arrondie à sa résolution (par exemple au dixième de micromètre), sur une plage limitée.
+- **Bienaymé-Tchebychev.** L'inégalité de Bienaymé-Tchebychev, vue en terminale, donne $P(|X - \mu| \geq 3 s_g) \leq 1/9$ : $X$ tombe avec une probabilité d'au moins $8/9$ (≈ 0,89) dans $[\mu - 3 s_g \,; \mu + 3 s_g]$, de largeur $6 s_g = 2{,}4$ µm.
+- **Presque toutes les mesures.** En pratique, presque toutes les mesures tombent dans cette bande. On le justifie avec la loi normale, qui n'est pas au programme de la spécialité de terminale : elle est vue après le bac, au cours sur la [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md).
+- **L'indice $C_g$ : le moyen répète-t-il bien ses mesures ?** On réserve au moyen 20 % de la tolérance, $0{,}2 \times 16 = 3{,}2$ µm, et l'on divise par la largeur de la bande : $C_g = 3{,}2/2{,}4 \approx 1{,}33$. Le seuil usuel 1,33 est atteint.
+- **Le biais.** C'est l'écart entre la moyenne des 25 mesures et la cote connue de l'étalon, ici 0,3 µm : c'est la comparaison à une valeur de référence faite en physique-chimie.
+- **L'indice $C_{gk}$ : le moyen est-il juste ?** Le biais rapproche la bande du bord de la zone réservée : la zone réservée s'étend de $3{,}2/2 = 1{,}6$ µm de part et d'autre de la cote de l'étalon, et il reste $1{,}6 - 0{,}3 = 1{,}3$ µm de marge d'un côté, pour une demi-bande de $3 s_g = 1{,}2$ µm. D'où $C_{gk} = 1{,}3/1{,}2 \approx 1{,}08$, sous 1,33.
+:::
+
+::: niveau BAC+1
+Avant de décider, il faut un moyen de mesure assez fin. Trois outils répondent à cette question :
+
+- la **règle du 4:1** compare la tolérance $T$ à l'incertitude élargie $U$ : pour l'arbre, $T/U = 16/3{,}2 = 5 \geq 4$ ;
+- l'indice $C_g$ vérifie que le moyen **répète** bien ses mesures. On mesure 25 fois un étalon ; si les mesures suivent une [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) d'écart type $s_g$, la largeur $6 s_g$ en contient ≈ 99,73 %. On la compare aux 20 % de la tolérance réservés au moyen ;
+- l'indice $C_{gk}$ vérifie en plus que son **biais**, l'écart $\bar{x} - x_{\text{réf}}$ entre la moyenne des mesures et la valeur de l'étalon, reste petit.
+:::
+
+::: niveau BAC+2
 Avant de décider, il faut un moyen de mesure assez fin. Trois outils répondent à cette question :
 
 - la **règle du 4:1** compare la tolérance $T$ à l'incertitude $U$ ;
 - l'indice $C_g$ vérifie que le moyen **répète** bien ses mesures ;
 - l'indice $C_{gk}$ vérifie en plus que son **biais** reste petit.
+:::
 
 ::: facile
 On vérifie d'abord l'appareil de mesure.
@@ -72,7 +142,7 @@ Il doit aussi être juste.
 | non-conformité prouvée | $x \pm U$ reste hors de la tolérance | 49,9700 ± 3,2 µm |
 | rapport $T/U$ | tolérance divisée par l'incertitude | 16 / 3,2 = 5 |
 | $s_g$ | écart type de mesures répétées sur un étalon | 0,4 µm |
-| $C_g$, $C_{gk}$ | capabilité du moyen de mesure, sans et avec le biais | 1,33 et 1,08 |
+| $C_g$, $C_{gk}$ | capabilité du moyen de mesure, sans et avec le biais | ≈ 1,33 et ≈ 1,08 |
 | étude R&R | part de la tolérance prise par la répétabilité et la reproductibilité | moins de 10 % : bon |
 
 > **À retenir** : autour de chaque limite de tolérance, une bande de largeur $2U$ empêche toute décision prouvée. Dans cette bande, on ne tranche pas au jugé : on mesure mieux, ou l'on applique une règle écrite d'avance dans le contrat.
@@ -95,7 +165,7 @@ Dans tous les autres cas, $x$ est dans la zone d'incertitude.
 
 - **Données.** Arbre Ø 50 g6, tolérance $[49{,}975\,;\,49{,}991]$, mesuré avec $U = 3{,}2$ µm.
 - **Méthode.** On retire $U$ de chaque côté : $L_{\min} + U \leq x \leq L_{\max} - U$.
-- **Résultat.** Conformité prouvée de 49,9782 à 49,9878 mm, soit $16 - 2 \times 3{,}2 = 9{,}6$ µm.
+- **Résultat.** Conformité prouvée de 49,9782 à 49,9878 mm, soit $T - 2U = 16 - 2 \times 3{,}2 = 9{,}6$ µm.
 - **Interprétation.** Autour de chaque limite, une bande orange de $2U = 6{,}4$ µm ne permet aucune décision. Au-delà, en rouge, la non-conformité est prouvée.
 
 ![Règle de décision ISO 14253-1 pour l'arbre Ø 50 g6 (49,975 à 49,991 mm) mesuré avec U = 3,2 µm : conformité prouvée entre 49,9782 et 49,9878 ; zones d'incertitude de 6,4 µm autour de chaque limite, où l'on ne peut rien prouver ; non-conformité prouvée sous 49,9718 et au-dessus de 49,9942](img/dec-zones.svg)
@@ -111,7 +181,7 @@ $$\frac{T}{U} \geq 4$$
 - **Données.** Une tolérance $T$ et une incertitude $U$.
 - **Méthode.** Les deux bandes mangent chacune $U$ à l'intérieur : la part utile vaut $\dfrac{T - 2U}{T} = 1 - \dfrac{2U}{T}$.
 - **Résultat.** $T/U = 10$ laisse 80 % ; $T/U = 4$, 50 % ; $T/U = 2$, 0 %.
-- **Interprétation.** Sous le 4:1, la moitié de la tolérance devient inutilisable ; à 2:1, aucune pièce ne peut être prouvée conforme.
+- **Interprétation.** À 4:1, la moitié de la tolérance est déjà perdue dans les deux zones d'incertitude ; sous le 4:1, on en perd plus de la moitié ; à 2:1, aucune pièce ne peut être prouvée conforme.
 
 ![Règle du 4:1 : plus le rapport T/U est grand, plus la part de la tolérance où l'on peut prouver la conformité est large ; T/U = 10 laisse 80 % de T, T/U = 5 (l'arbre g6 sur MMT) laisse 60 %, T/U = 4 laisse 50 %, T/U = 2 ne laisse plus rien](img/dec-tur.svg)
 
@@ -134,7 +204,7 @@ Le seuil usuel est 1,33 pour les deux indices.
 - **Résultat.** $C_g \approx 1{,}33$ et $C_{gk} \approx 1{,}08$.
 - **Interprétation.** La cloche tient dans la bande verte, mais, décalée de 0,3 µm, elle s'approche trop du bord droit.
 
-![Capabilité du moyen de mesure : 25 mesures d'un étalon forment une cloche d'écart type s_g = 0,4 µm, décalée du biais 0,3 µm ; la bande permise vaut 20 % de la tolérance, soit ± 1,6 µm ; Cg = 3,2 / 2,4 = 1,33 compare la bande à 6 s_g, Cgk = 1,3 / 1,2 = 1,08 compare la distance de la moyenne au bord le plus proche à 3 s_g](img/dec-cg.svg)
+![Capabilité du moyen de mesure : 25 mesures d'un étalon forment une cloche d'écart type s_g = 0,4 µm, décalée du biais 0,3 µm ; la bande permise vaut 20 % de la tolérance, soit ± 1,6 µm ; Cg = 3,2 / 2,4 ≈ 1,33 compare la bande à 6 s_g, Cgk = 1,3 / 1,2 ≈ 1,08 compare la distance de la moyenne au bord le plus proche à 3 s_g](img/dec-cg.svg)
 
 | Symbole | Signification | Exemple sur l'arbre Ø 50 g6 |
 |---|---|---|
@@ -144,7 +214,7 @@ Le seuil usuel est 1,33 pour les deux indices.
 | $T/U$ | rapport de la règle du 4:1 | 5 |
 | $s_g$ | écart type des mesures répétées sur un étalon | 0,4 µm |
 | $\bar{x} - x_{\text{réf}}$ | biais du moyen de mesure | 0,3 µm |
-| $C_g$, $C_{gk}$ | capabilité du moyen, seuil 1,33 | 1,33 et 1,08 |
+| $C_g$, $C_{gk}$ | capabilité du moyen, seuil 1,33 | ≈ 1,33 et ≈ 1,08 |
 
 # Le lien dans le fil rouge
 
@@ -184,7 +254,7 @@ Un arbre est prouvé conforme si sa mesure est entre 49,9782 et 49,9878 mm.
 
 **Étape 4, le deuxième arbre.** 49,9890 est dans la tolérance, mais au-dessus de 49,9878 : il est dans la zone d'incertitude. On le mesure 4 fois et l'on garde la moyenne, 49,9890 mm. Le cours sur la MMT a montré qu'alors $U \approx 1{,}8$ µm :
 
-$$L_{\max} - U = 49{,}991 - 0{,}0018 = 49{,}9892 \text{ mm}$$
+$$L_{\max} - U \approx 49{,}991 - 0{,}0018 = 49{,}9892 \text{ mm}$$
 
 49,9890 est sous 49,9892 : la conformité est maintenant prouvée.
 
@@ -221,7 +291,7 @@ $C_g$ atteint juste le seuil, mais $C_{gk}$ est en dessous : le biais mange trop
 
 Cet étalon est une bague lisse mesurée par un programme simple : $s_g$ juge la machine seule, alors que le $U$ de 3,2 µm compte aussi le programme de série et la forme de l'arbre.
 
-![Exemple : trois arbres Ø 50 g6 mesurés sur la MMT, U = 3,2 µm ; 49,9840 ± 3,2 µm tient dans la tolérance : conformité prouvée ; 49,9890 ± 3,2 µm déborde 49,991 : zone d'incertitude ; moyenne de 4 mesures, 49,9890 ± 1,8 µm, tient dedans : conformité prouvée ; 49,9700 ± 3,2 µm reste sous 49,975 : non-conformité prouvée](img/dec-graphe-ex.svg)
+![Exemple : trois arbres Ø 50 g6 mesurés sur la MMT, U = 3,2 µm ; 49,9840 ± 3,2 µm tient dans la tolérance : conformité prouvée ; 49,9890 ± 3,2 µm déborde 49,991 : zone d'incertitude ; moyenne de 4 mesures, 49,9890 ± U avec U ≈ 1,8 µm, tient dedans : conformité prouvée ; 49,9700 ± 3,2 µm reste sous 49,975 : non-conformité prouvée](img/dec-graphe-ex.svg)
 
 **Sur le graphe.**
 
@@ -286,16 +356,18 @@ $$50{,}028 - 0{,}002 = 50{,}026 > 50{,}025$$
 :::
 
 ```python run
-L_MIN, L_MAX, U = 50.000, 50.025, 0.002
+L_MIN, L_MAX = 50.000, 50.025  # mm
+U = 0.002  # mm
+MEASUREMENTS = (50.001, 50.012, 50.024, 50.028)  # mm
 
-for x in (50.001, 50.012, 50.024, 50.028):
-    if L_MIN + U <= x <= L_MAX - U:
+for value in MEASUREMENTS:
+    if L_MIN + U <= value <= L_MAX - U:
         verdict = "conformité prouvée"
-    elif x + U < L_MIN or x - U > L_MAX:
+    elif value + U < L_MIN or value - U > L_MAX:
         verdict = "non-conformité prouvée"
     else:
         verdict = "zone d'incertitude"
-    print(f"{x:.3f} : {verdict}")
+    print(f"{value:.3f} : {verdict}")
 ```
 
 ![Exercice 1 : alésage Ø 50 H7 (50,000 à 50,025 mm) contrôlé avec U = 2 µm ; zone de conformité prouvée de 50,002 à 50,023 ; 50,012 ± 2 : conforme prouvé ; 50,001 ± 2 et 50,024 ± 2 : zone d'incertitude ; 50,028 ± 2 reste au-dessus de 50,025 : non-conformité prouvée](img/dec-graphe-ex1.svg)
@@ -317,7 +389,7 @@ On contrôle un épaulement de $80 \pm 0{,}1$ mm au pied à coulisse. Le [budget
 **Solution**
 
 1. $T/U = 10$ : le moyen convient pour cette cote large.
-2. $C_g \approx 1{,}11$, sous 1,33 : la répétabilité est insuffisante pour une qualification formelle. Pour atteindre 1,33, il faudrait $s_g \leq 5$ µm.
+2. $C_g \approx 1{,}11$, sous 1,33 : la répétabilité est insuffisante pour une qualification formelle. Pour atteindre 1,33, il faudrait $s_g \leq 40/(6 \times 1{,}33) \approx 5{,}0$ µm.
 
 On peut former les opérateurs, fixer un protocole (trois mesures et leur moyenne) ou réserver le pied à coulisse aux cotes plus larges. Un même instrument peut convenir pour une cote et pas pour une autre : on le qualifie cote par cote.
 
@@ -337,25 +409,42 @@ $$\frac{T}{U} = \frac{200}{20} = 10 \geq 4$$
 
 On calcule l'indice de répétabilité :
 
-$$C_g = \frac{0{,}2 \times 200}{6 \times 6} = \frac{40}{36} \approx 1{,}11$$
+$$C_g = \frac{0{,}2\,T}{6\,s_g} = \frac{0{,}2 \times 200}{6 \times 6} = \frac{40}{36} \approx 1{,}11$$
 
 Pour atteindre le seuil, on résout $C_g \geq 1{,}33$ en isolant $s_g$ :
 
+$$\frac{0{,}2\,T}{6\,s_g} \geq 1{,}33$$
+
+Comme $s_g > 0$, on multiplie les deux membres par $s_g$, puis on les divise par $6 \times 1{,}33 > 0$ : le sens de l'inégalité ne change pas.
+
+$$s_g \leq \frac{0{,}2\,T}{6 \times 1{,}33}$$
+
+On remplace $0{,}2\,T$ par 40 µm :
+
 $$s_g \leq \frac{40}{6 \times 1{,}33} \approx 5{,}0 \text{ µm}$$
 
-**Conclusion.** $T/U = 10$ : le moyen convient ; mais $C_g \approx 1{,}11 < 1{,}33$, et il faudrait $s_g \leq 5$ µm.
+**Conclusion.** $T/U = 10$ : le moyen convient ; mais $C_g \approx 1{,}11 < 1{,}33$, et il faudrait $s_g \leq 40/(6 \times 1{,}33) \approx 5{,}0$ µm.
 
 :::
 
 ```python run
-T, U, s_g = 200, 20, 6
-print(f"T/U = {T / U:.0f}")
-C_g = 0.2 * T / (6 * s_g)
-print(f"Cg = {C_g:.2f}")
-print(f"s_g maximal pour Cg = 1,33 : {0.2 * T / (6 * 1.33):.1f} µm")
+TOLERANCE = 200  # µm
+EXPANDED_UNCERTAINTY = 20  # µm
+GAUGE_STD_DEV = 6  # µm, s_g
+GAUGE_SHARE = 0.2  # part de la tolérance réservée au moyen
+SPREAD_WIDTH = 6  # largeur 6 s_g
+CG_THRESHOLD = 1.33
+
+ratio = TOLERANCE / EXPANDED_UNCERTAINTY
+print(f"T/U = {ratio:.0f}")
+gauge_band = GAUGE_SHARE * TOLERANCE
+c_g = gauge_band / (SPREAD_WIDTH * GAUGE_STD_DEV)
+print(f"Cg = {c_g:.2f}")
+max_std_dev = gauge_band / (SPREAD_WIDTH * CG_THRESHOLD)
+print(f"s_g maximal pour Cg = 1,33 : {max_std_dev:.1f} µm")
 ```
 
-![Exercice 2 : épaulement 80 ± 0,1 contrôlé au pied à coulisse ; 1. T = 200 µm et U = 20 µm : T/U = 10, 80 % de la tolérance reste utile ; 2. la bande de 20 % de T vaut 40 µm, la cloche des mesures 6 s_g = 36 µm : Cg = 1,11, sous 1,33](img/dec-graphe-ex2.svg)
+![Exercice 2 : épaulement 80 ± 0,1 contrôlé au pied à coulisse ; 1. T = 200 µm et U = 20 µm : T/U = 10, 80 % de la tolérance reste utile ; 2. la bande de 20 % de T vaut 40 µm, la cloche des mesures 6 s_g = 36 µm : Cg ≈ 1,11, sous 1,33](img/dec-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -376,8 +465,8 @@ Votre MMT, avec $U = 3{,}2$ µm, mesure un arbre Ø 50 g6 à 49,9710 mm, et vous
 **Solution**
 
 1. Votre non-conformité est prouvée. Le fournisseur ne prouve pas la conformité : sa propre valeur, 49,9742, est même sous la limite, et son intervalle est à cheval sur elle. Son incertitude plus grande joue contre lui.
-2. Les deux mesures diffèrent de 3,2 µm, moins que les 5,1 µm de l'incertitude de leur différence : elles sont compatibles et ne se contredisent pas. Votre refus tient.
-3. Si les deux mesures avaient été dans la zone d'incertitude, on aurait fait une mesure d'arbitrage avec un moyen plus précis, étalonné et raccordé, ou l'on aurait appliqué une règle écrite d'avance dans le contrat (ISO 14253-2 et ISO 14253-6). Connaître son incertitude, c'est savoir ce que l'on peut prouver.
+2. Les deux mesures diffèrent de 3,2 µm, moins que les ≈ 5,1 µm de l'incertitude de leur différence : elles sont compatibles et ne se contredisent pas. Votre refus tient.
+3. Si les deux mesures avaient été dans la zone d'incertitude, on aurait fait une mesure d'arbitrage avec un moyen plus précis, étalonné et raccordé, ou l'on aurait appliqué une règle écrite d'avance dans le contrat (ISO 14253-3 et ISO/TR 14253-6). Connaître son incertitude, c'est savoir ce que l'on peut prouver.
 
 ::: demonstration
 
@@ -403,24 +492,38 @@ $$\sqrt{U_1^2 + U_2^2} = \sqrt{3{,}2^2 + 4^2} = \sqrt{26{,}24} \approx 5{,}1 \te
 
 L'écart entre les deux mesures est plus petit :
 
-$$49{,}9742 - 49{,}9710 = 0{,}0032 \text{ mm} = 3{,}2 \text{ µm} < 5{,}1 \text{ µm}$$
+$$49{,}9742 - 49{,}9710 = 0{,}0032 \text{ mm} = 3{,}2 \text{ µm} < \sqrt{26{,}24} \text{ µm} \approx 5{,}1 \text{ µm}$$
 
-**Conclusion.** Votre non-conformité est prouvée, le fournisseur ne prouve rien, et les deux mesures, à 3,2 µm l'une de l'autre pour 5,1 µm d'incertitude, sont compatibles.
+**Conclusion.** Votre non-conformité est prouvée, le fournisseur ne prouve rien, et les deux mesures, à 3,2 µm l'une de l'autre pour ≈ 5,1 µm d'incertitude, sont compatibles.
 
 :::
 
 ```python run
 from math import sqrt
 
-L_MIN = 49.975
-x1, U1 = 49.9710, 0.0032
-x2, U2 = 49.9742, 0.004
-print("vous : non-conformité prouvée" if x1 + U1 < L_MIN else "vous : rien de prouvé")
-print("fournisseur : conformité prouvée" if x2 - U2 >= L_MIN else "fournisseur : rien de prouvé")
-ecart = abs(x2 - x1) * 1000
-U_diff = sqrt(U1 ** 2 + U2 ** 2) * 1000
-print(f"écart {ecart:.1f} µm pour {U_diff:.1f} µm ->",
-      "compatibles" if ecart <= U_diff else "incompatibles")
+L_MIN = 49.975  # mm
+MM_TO_UM = 1000
+our_value, our_uncertainty = 49.9710, 0.0032  # mm
+supplier_value, supplier_uncertainty = 49.9742, 0.004  # mm
+
+if our_value + our_uncertainty < L_MIN:
+    print("vous : non-conformité prouvée")
+else:
+    print("vous : rien de prouvé")
+
+if supplier_value - supplier_uncertainty >= L_MIN:
+    print("fournisseur : conformité prouvée")
+else:
+    print("fournisseur : rien de prouvé")
+
+gap = abs(supplier_value - our_value) * MM_TO_UM
+combined_uncertainty = sqrt(our_uncertainty ** 2 + supplier_uncertainty ** 2)
+combined_uncertainty_um = combined_uncertainty * MM_TO_UM
+if gap <= combined_uncertainty_um:
+    verdict = "compatibles"
+else:
+    verdict = "incompatibles"
+print(f"écart {gap:.1f} µm pour {combined_uncertainty_um:.1f} µm -> {verdict}")
 ```
 
 ![Exercice 3 : limite basse 49,975 ; votre MMT mesure 49,9710 avec U = 3,2 µm : l'intervalle s'arrête à 49,9742, sous la limite : non-conformité prouvée ; le fournisseur mesure 49,9742 avec U = 4 µm : son intervalle va de 49,9702 à 49,9782 et traverse la limite : il ne prouve rien](img/dec-graphe-ex3.svg)
