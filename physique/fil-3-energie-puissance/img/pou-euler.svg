@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Rapport des tensions T₁ / T₂ = exp(f θ) en fonction de l'angle d'enroulement θ, pour f = 0,2, 0,3 et 0,5 : à θ = 167° et f = 0,3, le brin tendu peut tirer 2,40 fois le brin mou avant de glisser ; à 180°, 2,57 ; à 360°, 6,59 ; le rapport croît comme une exponentielle</title>
+<title id="t">Rapport des tensions T₁ / T₂ = exp(f θ) en fonction de l'angle d'enroulement θ, pour f = 0,2, 0,3 et 0,5 : à θ ≈ 167° et f = 0,3, le brin tendu peut tirer ≈ 2,40 fois le brin mou avant de glisser ; à 180°, ≈ 2,57 ; à 360°, ≈ 6,59 ; le rapport croît comme une exponentielle</title>
 <rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <line x1="96.0" y1="330.0" x2="634.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
@@ -38,13 +38,14 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="438.1915362381365" y="38.00000000000006" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">f = 0,5</text>
 <circle cx="341.4" cy="243.0" r="7" fill="#dc2626"/>
 <line x1="341.4" y1="243.0" x2="341.4" y2="330.0" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="329.3666666666667" y="231.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">167° : 2,40</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="329.3666666666667" y="231.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">≈ 2,40</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="347" y="322" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">θ ≈ 167°</text>
 <rect x="690" y="100" width="210" height="186" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="136" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">à la limite</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="158" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">du glissement :</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="196" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">T₁ / T₂ = exp(f θ)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="236" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">θ en radians</text>
 <circle cx="620.0" cy="91.1" r="5" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="81.11250000000001" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">360° : 6,59</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="262" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">f = 0,3 et 180° : 2,57</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="81.11250000000001" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">360° : ≈ 6,59</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="262" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">f = 0,3 et 180° : ≈ 2,57</text>
 </svg>

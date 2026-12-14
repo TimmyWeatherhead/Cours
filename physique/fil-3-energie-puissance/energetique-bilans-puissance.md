@@ -13,11 +13,39 @@ resume: Le bilan de puissance part du besoin de l'outil et remonte la chaîne en
 
 ## Un bilan qui se lit dans les deux sens
 
+<!-- zone-niveau bilan-dimensionner : Terminale → BAC+2 -->
+::: niveau Terminale
+En Première, on a défini le **rendement** d'un convertisseur : c'est le quotient de la puissance utile qu'il fournit par la puissance qu'il reçoit, $\eta = \dfrac{P_{\text{utile}}}{P_{\text{reçue}}}$. Il est toujours inférieur à 1, car une partie de la puissance reçue est dissipée, surtout en chaleur. Le cours de Terminale [puissance et rendement](puissance-rendement.md) a ajouté que, dans une chaîne de convertisseurs, la puissance utile d'un bloc est la puissance reçue par le suivant.
+
+Sur une fraiseuse, la chaîne compte trois blocs : le **variateur**, boîtier électronique qui alimente le moteur depuis le réseau et règle sa vitesse ; le **moteur** électrique ; la **transmission** (courroie, engrenages), qui entraîne la **broche**, l'arbre qui porte l'outil. Au bout de la chaîne, on connaît la puissance que l'outil dépense pour couper la matière : la **puissance de coupe** $P_c$, 0,8 kW dans l'exemple du cours. On cherche ce que chaque bloc doit recevoir. Puisque $P_{\text{utile}} = \eta \times P_{\text{reçue}}$, on a $P_{\text{reçue}} = P_{\text{utile}} \div \eta$ : on **divise** par le rendement, en remontant de la broche vers le réseau.
+
+Exemple du cours : la transmission, de rendement 0,95, doit recevoir $0{,}8 \div 0{,}95 \approx 0{,}842$ kW, la puissance que le moteur fournit sur son arbre ; le moteur, de rendement 0,90, reçoit $0{,}842 \div 0{,}90 \approx 0{,}936$ kW ; le variateur, de rendement 0,97, appelle au réseau $0{,}936 \div 0{,}97 \approx 0{,}965$ kW. Partir de ce calcul pour choisir le moteur s'appelle **dimensionner** la chaîne. Cette démarche de conception n'est pas au programme de physique-chimie de Terminale générale ; en Terminale STI2D, l'enseignement spécifique « énergies et environnement » de 2I2D fait définir les choix de constituants d'une chaîne d'énergie. Appliquée au choix du moteur d'une machine-outil, elle s'apprend après le bac, en BUT GMP : c'est l'objet de ce cours de 2e année.
+:::
+
+::: niveau BAC+1
+Depuis le cours de Terminale [puissance et rendement](puissance-rendement.md), on sait suivre la puissance dans une chaîne, de l'entrée vers la sortie : chaque bloc rend une fraction $\eta$ de ce qu'il reçoit, et le rendement global est le produit des rendements. En 1re année, le cours [poulies, palans et courroies](poulies-palans-courroies.md) l'a appliqué à un palan, où chaque poulie rend une fraction $\eta$ de la tension qu'elle reçoit. Ici, la chaîne de la broche compte un variateur (0,97), un moteur (0,90) et une transmission (0,95) ; son rendement global vaut $0{,}97 \times 0{,}90 \times 0{,}95 \approx 0{,}829$.
+
+En 2e année, la même chaîne devient un **outil de conception** : on la parcourt à contre-courant. Le technicien qui doit motoriser une broche connaît d'abord le besoin de l'outil, la puissance de coupe $P_c = 0{,}8$ kW. Il **divise** par le rendement de chaque bloc, de la broche vers le réseau : la transmission demande au moteur $0{,}8 \div 0{,}95 \approx 0{,}842$ kW sur son arbre, le moteur reçoit $\approx 0{,}936$ kW et le réseau délivre $\approx 0{,}965$ kW. La puissance mécanique du moteur, $\approx 0{,}842$ kW, sert à le choisir dans la gamme normalisée.
+:::
+
+::: niveau BAC+2
 Au BUT, la chaîne de puissance devient un **outil de conception**. Le technicien qui doit motoriser une broche connaît d'abord le besoin de l'outil : la puissance de coupe $P_c$. Il remonte la chaîne à contre-courant, de la broche vers le réseau, en **divisant** par le rendement de chaque bloc : transmission, moteur, variateur. Il obtient la puissance que le moteur doit fournir, puis celle que le réseau doit délivrer.
+:::
 
 ![Chaîne réseau, variateur (0,97), moteur (0,90), transmission (0,95), broche : pour dimensionner, on part de Pc et on divise ; pour auditer, on part du réseau et on multiplie](img/bil-bilan.svg)
 
-Le même schéma se lit aussi dans le sens du courant, pour **auditer** une machine existante : on part de la puissance appelée au réseau, on multiplie par chaque rendement, et on chiffre ce que chaque bloc transforme en chaleur. C'est l'objet de la fiche F314 du programme du BUT GMP.
+<!-- zone-niveau bilan-auditer : Terminale → BAC+2 -->
+::: niveau Terminale
+Le même schéma se lit aussi dans l'autre sens, du réseau vers l'outil, comme dans le cours de Terminale [puissance et rendement](puissance-rendement.md) : chaque bloc fournit la puissance qu'il reçoit multipliée par son rendement, et la différence entre les deux est la **puissance dissipée**, perdue surtout en chaleur. Exemple du cours : la machine appelle ≈ 964,6 W au réseau ; le variateur en fournit ≈ 935,7 W au moteur et en dissipe ≈ 28,9 W ; le moteur fournit ≈ 842,1 W sur son arbre et en dissipe ≈ 93,6 W ; la transmission livre 800 W à l'outil et en dissipe ≈ 42,1 W. C'est un bilan de puissance, comme celui d'un circuit électrique vu en Première : la puissance reçue est égale à la somme de la puissance utile et des puissances dissipées. Mener ce bilan sur une machine existante pour savoir où part l'énergie s'appelle un **audit** ; cette démarche est enseignée en BUT GMP, dans ce cours de 2e année.
+:::
+
+::: niveau BAC+1
+Le même schéma se lit aussi dans le sens du courant, comme dans le cours de Terminale [puissance et rendement](puissance-rendement.md) : on part de la puissance appelée au réseau, ≈ 964,6 W, on multiplie par chaque rendement, et on chiffre ce que chaque bloc transforme en chaleur : ≈ 28,9 W dans le variateur, ≈ 93,6 W dans le moteur, ≈ 42,1 W dans la transmission, pour 800 W à l'outil. Appliqué à une machine existante, ce calcul s'appelle un **audit** : il dit quel bloc améliorer en premier, ici le moteur.
+:::
+
+::: niveau BAC+2
+Le même schéma se lit aussi dans le sens du courant, pour **auditer** une machine existante : on part de la puissance appelée au réseau, on multiplie par chaque rendement, et on chiffre ce que chaque bloc transforme en chaleur. Le code F314 vient de l'ancien programme du DUT GMP (2010), dont la fiche « Énergétique » visait à évaluer le travail et la puissance.
+:::
 
 ::: facile
 On part de ce dont l'outil a besoin.
@@ -28,7 +56,20 @@ On obtient la puissance du moteur à choisir.
 
 ## La puissance de coupe, point de départ
 
+<!-- zone-niveau puissance-coupe : Terminale → BAC+2 -->
+::: niveau Terminale
+Le **fraisage** est un usinage : une fraise, outil qui tourne sur lui-même, avance dans la pièce et enlève la matière en copeaux. À chaque minute, elle découpe un pavé de matière dont les trois dimensions sont la **profondeur de passe** $a_p$ (l'épaisseur enlevée), l'**engagement radial** $a_e$ (la largeur attaquée par la fraise) et la **vitesse d'avance** $v_f$ (la longueur parcourue en une minute). Le volume enlevé par minute est celui d'un pavé : $Q = a_p \times a_e \times v_f$. Exemple du cours (exercice 1) : avec $a_p = 3$ mm, $a_e = 20$ mm et $v_f = 400$ mm/min, $Q = 3 \times 20 \times 400 = 24\,000$ mm³ par minute, soit $24\,000 \div 60 = 400$ mm³ par seconde.
+
+Couper la matière demande de l'énergie : environ 2 J pour chaque millimètre cube d'un acier courant, 0,7 J pour un alliage d'aluminium, plus tendre. Ce nombre, en joules par millimètre cube, s'appelle l'**énergie spécifique de coupe** $k_c$. La puissance étant l'énergie transférée par seconde, l'outil dépense $400 \times 2 = 800$ J par seconde, soit 800 W. Le vocabulaire de l'usinage et l'énergie spécifique de coupe ne sont pas au programme de Terminale : ils sont enseignés en BUT GMP, et ce cours de 2e année les emploie.
+:::
+
+::: niveau BAC+1
+En fraisage, la fraise enlève à chaque minute un pavé de matière de volume $Q = a_p \times a_e \times v_f$ : la profondeur de passe $a_p$, multipliée par l'engagement radial $a_e$ et par la vitesse d'avance $v_f$. Exemple du cours (exercice 1) : $Q = 3 \times 20 \times 400 = 24\,000$ mm³/min, soit 400 mm³/s. Chaque millimètre cube enlevé demande une énergie $k_c$, l'**énergie spécifique de coupe**, qui dépend de la matière : environ 2 J/mm³ pour un acier courant, 0,7 J/mm³ pour un alliage d'aluminium. Pour l'acier, la coupe dépense donc $400 \times 2 = 800$ J chaque seconde : $P_c = 800$ W. Ce calcul, qui part d'un réglage d'usinage pour aboutir à une puissance, est celui du dimensionnement étudié en 2e année.
+:::
+
+::: niveau BAC+2
 En fraisage, la fraise enlève à chaque minute un volume de matière $Q = a_p \times a_e \times v_f$ : la profondeur de passe $a_p$, multipliée par l'engagement radial $a_e$ et par la vitesse d'avance $v_f$. Chaque millimètre cube enlevé demande une énergie $k_c$, l'**énergie spécifique de coupe**, qui dépend de la matière : environ 2 J/mm³ pour un acier courant, 0,7 J/mm³ pour un alliage d'aluminium.
+:::
 
 ![Fraisage d'une embase : profondeur de passe ap, engagement radial ae, vitesse d'avance vf ; volume enlevé par minute Q = ap × ae × vf](img/bil-coupe.svg)
 
@@ -42,7 +83,20 @@ L'acier demande plus d'énergie que l'aluminium.
 
 ## Quand la puissance varie : l'intégrale
 
+<!-- zone-niveau integrale-puissance : Terminale → BAC+2 -->
+::: niveau Terminale
+Sur un cycle d'usinage, la puissance ne reste pas constante : l'axe accélère, avance à vitesse constante, puis freine. Pendant une phase à puissance constante, l'énergie transférée vaut $E = P \times \Delta t$, comme en Première. Sur le graphique de $P$ en fonction du temps, ce produit est l'aire d'un rectangle de hauteur $P$ et de largeur $\Delta t$ : dans l'exercice 2, le palier à 200 W pendant 2 s transfère $200 \times 2 = 400$ J.
+
+Quand la puissance varie, on découpe la durée en petits intervalles sur lesquels elle change peu, et l'on additionne les petits rectangles : l'énergie est l'**aire sous la courbe** $P(t)$. En mathématiques, le programme de Terminale appelle cette aire l'[intégrale](../../mathematiques/fil-1-linearite/integrales.md) de la fonction $P$, continue et positive, sur l'intervalle de temps, et la calcule avec une primitive. Exemple du cours (exercice 2) : pendant l'accélération, la puissance monte régulièrement de 0 à 200 W en 2 s ; l'aire sous la courbe est celle d'un triangle de base 2 s et de hauteur 200 W, soit $2 \times 200 \div 2 = 200$ J. Calculer en physique un travail comme l'intégrale de la puissance n'est pas au programme de physique-chimie de Terminale : c'est une méthode du BUT GMP, employée dans ce cours de 2e année.
+:::
+
+::: niveau BAC+1
+Sur un cycle d'usinage, la puissance ne reste pas constante : l'axe accélère, avance à vitesse constante, puis freine. Pour une phase à puissance constante, l'énergie vaut $P \times \Delta t$ ; dans l'exercice 2, le palier transfère $200 \times 2 = 400$ J. Quand la puissance varie, on additionne une infinité de petits produits $P(t) \, \mathrm{d}t$ : c'est l'[intégrale](../../mathematiques/fil-1-linearite/integrales.md) de la puissance, vue en Terminale comme l'**aire sous la courbe**. Pendant l'accélération de l'exercice 2, $P(t) = 100 \, t$ en watts, et l'intégrale de 0 à 2 s, calculée avec la primitive $50 \, t^2$, vaut 200 J.
+:::
+
+::: niveau BAC+2
 Sur un cycle d'usinage, la puissance ne reste pas constante : l'axe accélère, avance à vitesse constante, puis freine. Pour une phase à puissance constante, l'énergie vaut $P \times \Delta t$. Quand la puissance varie, on additionne une infinité de petits produits $P(t) \, \mathrm{d}t$ : c'est l'[intégrale](../../mathematiques/fil-1-linearite/integrales.md) de la puissance, l'**aire sous la courbe** $P(t)$.
+:::
 
 ![Puissance d'un axe sur un cycle : montée, palier, freinage ; le travail est l'aire sous la courbe P(t)](img/bil-integrale.svg)
 
@@ -81,10 +135,10 @@ $$P_{\text{amont}} = \frac{P_{\text{aval}}}{\eta} \qquad P_{\text{réseau}} = \f
 
 - **Données.** $P_c = 0{,}8$ kW ; transmission 0,95 ; moteur 0,90 ; variateur 0,97.
 - **Méthode.** On divise successivement : $P_{\text{réseau}} = \dfrac{0{,}8}{0{,}95 \times 0{,}90 \times 0{,}97}$.
-- **Résultat.** $P_{\text{réseau}} \approx 0{,}965$ kW : le réseau fournit 164,6 W de plus que la coupe.
-- **Interprétation.** Le moteur se choisit sur la puissance **mécanique** qu'il doit fournir, ici 0,842 kW, en prenant la puissance normalisée immédiatement supérieure.
+- **Résultat.** $P_{\text{réseau}} \approx 0{,}965$ kW : le réseau fournit ≈ 164,6 W de plus que la coupe.
+- **Interprétation.** Le moteur se choisit sur la puissance **mécanique** qu'il doit fournir, ici ≈ 0,842 kW, en prenant la puissance normalisée immédiatement supérieure.
 
-![Flux de puissance de la broche : 964,6 W appelés, 28,9 W perdus par le variateur, 93,6 W par le moteur, 42,1 W par la transmission, 800 W à la coupe](img/bil-graphe-ex.svg)
+![Flux de puissance de la broche : ≈ 964,6 W appelés, ≈ 28,9 W perdus par le variateur, ≈ 93,6 W par le moteur, ≈ 42,1 W par la transmission, 800 W à la coupe](img/bil-graphe-ex.svg)
 
 ## Travail et énergie sur un cycle variable
 
@@ -117,7 +171,7 @@ flowchart TB
     click D href "../fil-2-mouvement/dynamique-solide.md"
 ```
 
-Le fil 3 se referme ici. La 3ème nommait les conversions, la Première chiffrait le travail et l'énergie mécanique, la Terminale introduisait la [puissance et le rendement](puissance-rendement.md). Le BUT en fait une **méthode de dimensionnement** : partir du besoin, remonter la chaîne, choisir le moteur, chiffrer l'énergie.
+Le fil 3 se referme ici. La 3ème nommait les conversions, la Première chiffrait le travail, l'énergie mécanique et le rendement d'un convertisseur, la Terminale suivait la [puissance et le rendement](puissance-rendement.md) le long d'une chaîne. Le BUT en fait une **méthode de dimensionnement** : partir du besoin, remonter la chaîne, choisir le moteur, chiffrer l'énergie.
 
 Les [intégrales](../../mathematiques/fil-1-linearite/integrales.md) traitent les cycles où la puissance varie, et la [dynamique du solide](../fil-2-mouvement/dynamique-solide.md) donne le couple nécessaire pendant les accélérations, qui fixe souvent la taille du moteur plus que la coupe elle-même.
 
@@ -139,14 +193,14 @@ $$P_{\text{réseau}} = \frac{0{,}936}{0{,}97} \approx 0{,}965 \text{ kW}$$
 
 **Étape 4, pertes.** $0{,}965 - 0{,}8 = 0{,}165$ kW, soit environ 17 % de la puissance appelée : $0{,}165 / 0{,}965 \approx 0{,}171$.
 
-**Étape 5, choix du moteur.** Le moteur doit fournir 0,842 kW sur son arbre. Un moteur de 0,75 kW serait trop faible ; on retient la taille immédiatement supérieure, **1,1 kW**. On ne prend pas deux tailles au-dessus : un moteur très peu chargé fonctionne loin de son meilleur rendement.
+**Étape 5, choix du moteur.** Le moteur doit fournir ≈ 0,842 kW sur son arbre. Un moteur de 0,75 kW serait trop faible ; on retient la taille immédiatement supérieure, **1,1 kW**. On ne prend pas deux tailles au-dessus : un moteur très peu chargé fonctionne loin de son meilleur rendement.
 
-![Flux de puissance de la broche : 964,6 W appelés au réseau, 800 W à la coupe, pertes 164,6 W](img/bil-graphe-ex.svg)
+![Flux de puissance de la broche : ≈ 964,6 W appelés au réseau, 800 W à la coupe, pertes ≈ 164,6 W](img/bil-graphe-ex.svg)
 
 **Sur le schéma.**
 
-- **Les trois flèches rouges.** Le variateur perd 28,9 W, le moteur 93,6 W, la transmission 42,1 W : le moteur reste la première source de chaleur.
-- **La bande d'arrivée.** Elle représente 800 W sur 964,6 W, soit un rendement global de 0,829.
+- **Les trois flèches rouges.** Le variateur perd ≈ 28,9 W, le moteur ≈ 93,6 W, la transmission ≈ 42,1 W : le moteur reste la première source de chaleur.
+- **La bande d'arrivée.** Elle représente 800 W sur ≈ 964,6 W, soit un rendement global de ≈ 0,829.
 - **Interprétation.** Pour réduire la facture, on choisit d'abord un moteur de meilleur rendement ; c'est l'objet de l'exercice 3.
 
 # Pièges classiques
@@ -238,7 +292,7 @@ $$P_m = \frac{P_c}{\eta} = \frac{0{,}8}{0{,}85} \approx 0{,}941 \text{ kW}$$
 
 ::::
 
-**Conclusion.** $P_c = 0{,}8$ kW ; le moteur fournit 0,941 kW, on choisit 1,1 kW ; $C \approx 6{,}20$ N·m ; l'avance peut monter à 467,5 mm/min.
+**Conclusion.** $P_c = 0{,}8$ kW ; le moteur fournit ≈ 0,941 kW, on choisit 1,1 kW ; $C \approx 6{,}20$ N·m ; l'avance peut monter à 467,5 mm/min.
 
 :::
 
@@ -258,7 +312,7 @@ print(f"Pc = {Pc:.3f} kW ; Pm = {Pm:.3f} kW ; C = {C:.2f} N·m")
 print(f"avance maximale avec 1,1 kW : {vf_max:.1f} mm/min")
 ```
 
-![Pc et Pc / 0,85 en fonction de la vitesse d'avance : 0,8 kW et 0,94 kW à 400 mm/min ; la limite de 1,1 kW est atteinte à 467,5 mm/min](img/bil-graphe-ex1.svg)
+![Pc et Pc / 0,85 en fonction de la vitesse d'avance : 0,8 kW et ≈ 0,94 kW à 400 mm/min ; la limite de 1,1 kW est atteinte à 467,5 mm/min](img/bil-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -280,7 +334,7 @@ Un axe de commande numérique pousse une table contre une force résistante cons
 
 **Solution**
 
-1. La force motrice compense la force résistante et a le sens du déplacement : $P(t) = 400 \times v(t)$.
+1. Contre la force résistante, l'axe exerce une force de même intensité, 400 N, dans le sens du déplacement : $P(t) = 400 \times v(t)$.
 
 2. Le travail est l'intégrale de la puissance : 200 J pendant l'accélération, 400 J pendant le palier, 100 J pendant le freinage, soit **700 J** sur le cycle.
 
@@ -354,7 +408,7 @@ print(f"W = {W:.1f} J ; P max = {P_max:.0f} W ; P moyenne = {W / 5:.0f} W")
 
 La fraiseuse de l'exemple travaillé usine des embases. Par pièce, la coupe dure 2,0 min et appelle 964,6 W au réseau ; la manutention dure ensuite 0,5 min et appelle 150 W. La machine produit 8 h par jour, 220 jours par an. Le kilowattheure coûte 0,25 €.
 
-![Cycle d'une pièce : 964,6 W pendant 2,0 min de coupe, 150 W pendant 0,5 min de manutention ; 42 240 pièces par an](img/bil-montage.svg)
+![Cycle d'une pièce : ≈ 964,6 W pendant 2,0 min de coupe, 150 W pendant 0,5 min de manutention ; 42 240 pièces par an](img/bil-montage.svg)
 
 1. Combien de pièces la machine produit-elle par an ?
 2. Calculer l'énergie appelée par pièce, puis par an, et son coût annuel.
@@ -371,9 +425,9 @@ La fraiseuse de l'exemple travaillé usine des embases. Par pièce, la coupe dur
 
    Par an : environ **1 411 kWh**, soit environ **352,74 €**.
 
-3. Pendant la coupe, les pertes valent $0{,}9646 - 0{,}8 = 0{,}1646$ kW. Sur un an : environ 231,8 kWh, soit 57,94 €.
+3. Pendant la coupe, les pertes valent $0{,}9646 - 0{,}8 = 0{,}1646$ kW. Sur un an : environ 231,8 kWh, soit ≈ 57,94 €.
 
-4. Avec le nouveau moteur, la machine appelle 933,5 W pendant la coupe : on économise 43,8 kWh, soit environ 10,95 € par machine et par an, et environ 328,59 € pour 30 machines.
+4. Avec le nouveau moteur, la machine appelle ≈ 933,5 W pendant la coupe : on économise ≈ 43,8 kWh, soit environ 10,95 € par machine et par an, et environ 328,59 € pour 30 machines.
 
 ::: demonstration
 
@@ -389,7 +443,11 @@ $$E_{\text{pièce}} = P_1 \times \frac{2{,}0}{60} + P_2 \times \frac{0{,}5}{60} 
 
 **Énergie et coût annuels.**
 
-$$E_{\text{an}} = 0{,}03340 \times 42\,240 \approx 1\,411 \text{ kWh} \qquad 1\,411 \times 0{,}25 \approx 352{,}74 \text{ €}$$
+$$E_{\text{an}} = 0{,}03340 \times 42\,240 \approx 1\,411 \text{ kWh}$$
+
+Le coût se calcule avec l'énergie non arrondie, $E_{\text{an}} = E_{\text{pièce}} \times n \approx 1\,410{,}96$ kWh :
+
+$$1\,410{,}96 \times 0{,}25 \approx 352{,}74 \text{ €}$$
 
 **Pertes de la chaîne pendant la coupe.**
 
@@ -417,9 +475,9 @@ $$E_{\text{pertes}} = (0{,}9646 - 0{,}8) \times \frac{2{,}0}{60} \times 42\,240 
 
 ::::
 
-**Parc de 30 machines.** On multiplie l'énergie économisée par 30 avant d'appliquer le prix : $30 \times 43{,}81 \times 0{,}25 \approx 328{,}59$ € par an.
+**Parc de 30 machines.** On multiplie l'énergie économisée par 30 avant d'appliquer le prix, en gardant toutes les décimales des puissances, comme le bloc Python : $\Delta E \approx 43{,}812$ kWh, et $30 \times 43{,}812 \times 0{,}25 \approx 328{,}59$ € par an.
 
-**Conclusion.** La fraiseuse appelle environ 1 411 kWh par an, soit 352,74 € ; un moteur de rendement 0,93 économise environ 10,95 € par an et par machine.
+**Conclusion.** La fraiseuse appelle environ 1 411 kWh par an, soit ≈ 352,74 € ; un moteur de rendement 0,93 économise environ 10,95 € par an et par machine.
 
 :::
 
@@ -445,12 +503,12 @@ print(f"pertes de la chaîne en coupe : {pertes:.1f} kWh, soit {pertes * prix:.2
 print(f"moteur 0,93 : économie {E - E_neuf:.1f} kWh, {(E - E_neuf) * prix:.2f} € ; 30 machines : {30 * (E - E_neuf) * prix:.2f} €")
 ```
 
-![Énergie annuelle : 1 411 kWh, dont 1 126,4 kWh de coupe, 231,8 kWh de pertes et 52,8 kWh de manutention ; un moteur de rendement 0,93 économise 43,8 kWh](img/bil-graphe-ex3.svg)
+![Énergie annuelle : ≈ 1 411 kWh, dont 1 126,4 kWh de coupe, ≈ 231,8 kWh de pertes et 52,8 kWh de manutention ; un moteur de rendement 0,93 économise ≈ 43,8 kWh](img/bil-graphe-ex3.svg)
 
 **Sur le schéma.**
 
 - **La partie bleue.** 1 126,4 kWh vont réellement à la coupe : c'est l'énergie utile.
-- **La partie rouge.** 231,8 kWh partent en chaleur dans la chaîne pendant la coupe.
+- **La partie rouge.** ≈ 231,8 kWh partent en chaleur dans la chaîne pendant la coupe.
 - **Interprétation.** Un gain de 3 points de rendement paraît modeste sur une machine ; sur un parc, il se compte en centaines d'euros par an, et il s'ajoute à chaque année de service du moteur.
 
 # Ce qu'il faut retenir

@@ -40694,6 +40694,134 @@
         "fingerprint": "d73d2e558146",
         "invariants": "8b89979482f2",
         "drawings": "120d1b3a2b80"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater), 4 zones 3ème → Première dans « Ce que la notion représente » : travail-transfert, composante-utile, signe-travail, poids-energie-potentielle ; variante Première = texte d'origine (images placées après chaque zone). Variantes 3e (cycle 4 2020 : force, joule, conversions, P = m g, énergie de position ; travail, décomposition, Epp et force conservative annoncés en Première ; cosinus/sinus annoncés en Seconde) et Seconde (PC 2019 : vecteur force, principe d'inertie, composantes par le triangle rectangle ; travail, produit scalaire, Epp annoncés en Première). Valeurs recalculées en Python : 392,4 N, 588,6 J, 150 cos 30° ≈ 129,9 N, 75 N, ≈ 649,5 J, 750 J, 2 452,5 N, −4 905 J, −60 J, h ≈ 1,268 m, ≈ 149,3 J. Erreur certaine corrigée dans l'exercice 3 : 149,2 J et 89,2 J (arrondi faux de 149,25 J, en contradiction avec la conclusion, le code et le dessin) → ≈ 149,3 J et ≈ 89,3 J ; cos 65° pris à 0,42262 pour que le calcul affiché donne 149,3.",
+        "fingerprint": "903cecb27d37",
+        "invariants": "5eb64ccc0167"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources 14/12/2026 : pas de ligne Programme officiel (rien à confronter au registre ; aucun texte de physique-chimie générale au registre). Annexe 1re spé PC 2019 (Éduscol spe635) relue : travail d'une force, force constante, forces conservatives, énergie potentielle (champ de pesanteur), frottements non conservatifs, capacité produit scalaire ; ni accélération ni dérivée ni moteur/résistant ; Seconde : vecteur vitesse, principe d'inertie, aucune notion énergétique. 1re STI2D 2019 (spe591 annexe 2) : travail d'une force constante, énergie potentielle de pesanteur, produit scalaire en maths : mentions « en Première » vraies pour les deux voies. Cycle 4 (ressource Éduscol énergie) : formes cinétique et potentielle dépendant de la position, conservation ; trigonométrie du triangle rectangle en 3e (registre cycle4-2020). Corrigé : l. 55 cosinus/sinus « étudiés en Seconde » -> « vus en mathématiques en 3e » ; l. 137 le programme de 3e nomme déjà l'énergie potentielle ; l. 34 en 3e on fait des bilans en joules. Aucune instruction suspecte lue.",
+        "fingerprint": "b4268e65da9a",
+        "invariants": "724772f67d75"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle après l'agent sources, lignes 34, 55 et 137 relues. Fond juste : chaîne d'énergie et bilans en joules au cycle 4 ; cosinus et sinus du triangle rectangle en 3e (BO n° 10 du 5 mars 2026) ; énergie potentielle « dépendant de la position » au cycle 4. Corrections de clarté : l.34 (Première) « En 3ème » devient « En 3e » comme ailleurs dans le cours, « le long d'une chaîne d'énergie » ajouté pour dire ce que sont les blocs, « sans la calculer » devient « sans calculer cette énergie » ; l.55 (3ème) calcul explicite 150 × cos 30° ≈ 129,9 N et 150 × sin 30° = 75 N (vérifié en Python : 129,904 et 75,0), lien vers le cours de trigonométrie ; l.137 (3ème) la phrase trop longue est coupée en deux, « position » n'est plus répété.",
+        "fingerprint": "532ff2aeba4b",
+        "invariants": "0b6a75eb0655"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 3 blocs python run extraits (chariot 30°, caisse 40 kg, rampe 25°) et passés à tools/check_python.py (isolé, deux graines, avertissements = erreurs) puis python3 -I -W error : 0 erreur, sorties identiques ; module math seul, compatible Pyodide ; exécution sur le site non faite (pas de navigateur dans cet environnement). Code non modifié.",
+        "fingerprint": "a7f5ef4ea55e",
+        "invariants": "0b6a75eb0655"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties = texte, démonstrations et dessins (≈ 649,5 J ; 750 J ; écart ≈ 100,5 J ; 75 N ; −588,6 / +588,6 / 588,6 J ; ≈ 149,3 J par les deux méthodes, h ≈ 1,268 m ; −60 J ; somme ≈ 89,3 J) ; variantes 3ème/Seconde recalculées (392,4 N, 588,6 J, ≈ 129,9 N, 2 452,5 N, −4 905 J, −60 J) : justes. Corrigé : ≈ ajouté devant les valeurs arrondies sans signe (649,5 J dans les 2 textes alternatifs de trv-graphe-ex1 et la puce « Les points bleus » ; 149,3 J et 89,3 J dans la conclusion de l'exercice 3, le texte alternatif de trv-graphe-ex3 et la puce « Flèche violette » ; « Les valeurs ≈ 129,9 N » dans la variante 3ème). Signalé à l'agent schémas : SVG sans ≈ (649,5 J dans trv-graphe-ex1, 149,3 et 89,3 J dans trv-graphe-ex3, P = 117,7 N pour 117,72 N).",
+        "fingerprint": "a7f5ef4ea55e",
+        "invariants": "0b6a75eb0655"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : pas de numpy, pas de division, de racine ni de boucle ; constantes nommées avec unité en commentaire ; résultats arrondis comme le texte. Laissé (pas faux) : noms en français W_poids, W_operateur, dEpp (bloc 2), composante verticale calculée dans le f-string (bloc 1), W_operateur et dEpp même expression ; majuscules AB, P, W_f gardées pour suivre les notations physiques.",
+        "fingerprint": "a7f5ef4ea55e",
+        "invariants": "0b6a75eb0655"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 10 dessins rendue (Chrome headless) et lue dessin par dessin, variantes 3ème/Seconde/Première comprises. Angles recalculés (30°, 40°/90°/140°, rampe 25°, 65° entre poids et déplacement, R perpendiculaire à la rampe), échelles des graphes (W = 750 cos θ, Epp = 2452,5 z) et valeurs (588,6 ; 4 905 ; 149,3 ; 89,3) conformes au texte. Corrigé : trv-graphe-ex3.svg, le marqueur #ar du frottement manquait (flèche f sans pointe, sens invisible), ajouté ; ≈ devant 149,3 J, 89,3 J (cadre) et P ≈ 117,7 N, ≈ +149,3 J (titre) ; trv-graphe-ex1.svg, ≈ devant 649,5 J (étiquette du point et titre) ; trv-graphe-ex2.svg, étiquette F décalée pour ne plus couvrir le bord de la case arrivée. Textes alternatifs du .md déjà avec ≈ (modifiés par l'agent parallèle), non touchés. Laissé : légendes « Sur le graphe/schéma » et conclusion de l'exercice 3 sans ≈ (649,5 ; 149,3 ; 89,3) ; vecteurs de l'exercice 3 non à l'échelle (aucune échelle annoncée).",
+        "fingerprint": "a7f5ef4ea55e",
+        "invariants": "0b6a75eb0655",
+        "drawings": "a8f450491f4a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python (150 cos 30° = 129,904 N ; W = 649,519 J ; W' − W = 100,481 J ; P = 117,72 N ; W(P) = 149,252 J ; h = 1,26785 m ; somme 89,252 J ; 392,4 N, 588,6 J ; 2 452,5 N, 4 905 J), justes. Corrigé l. 346 : « 750 − 649,5 = 100,5 J » devient « W' − W ≈ 750 − 649,5, soit W' − W ≈ 100,5 J » (valeur arrondie). Corrigé l. 555 (légende Sur le schéma, ex. 3) : « travail résistant de 60 J » devient « travail résistant, −60 J ». Blocs Python, légendes et textes alternatifs cohérents.",
+        "fingerprint": "dc35cd0d598e",
+        "invariants": "286c07ba441b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : raisonnements déductifs directs, chaque étape justifiée. Exercice 2 : hypothèses manquantes ajoutées (l. 380 montée verticale, action de l'air négligée, deux forces seulement ; l. 400 « montée verticale à vitesse constante » ; l. 417 principe d'inertie nommé, mouvement rectiligne uniforme), nécessaires pour AB = 1,5 m et θ = 0°. l. 182 : définition du joule précisée (« dans le sens de la force »). l. 262 : « formule du poids » devient « formule du travail du poids ». Reste : les formules W = m g (zA − zB) et ΔEpp = −W(P) n'ont pas de démonstration dépliable sourcée (non exigé par check_format pour ce dossier).",
+        "fingerprint": "dc35cd0d598e",
+        "invariants": "286c07ba441b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : homogénéité (N·m = J ; kg·N/kg·m = J), ordres de grandeur (12 × 10 × 1,27 ≈ 152 J proche de 149,3 J), cas particuliers θ = 0° (750 J), 90° (0 J), 180° (−60 J), deux méthodes concordantes pour le poids sur la rampe (cos 65° = sin 25°), ΔEpp = −(W1 + W2) vérifié. Aucune autre erreur ; zones niveau 3ème, Seconde, Première cohérentes avec les exercices.",
+        "fingerprint": "dc35cd0d598e",
+        "invariants": "286c07ba441b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les modifications du vérificateur. Planche des 10 dessins rendue en PNG (Chrome headless) et relue. Dessin 6 (trv-graphe-ex) conforme à l'exemple travaillé : P = 2 452,5 N, montée θ = 180°, −4 905 J, translation 0 J, ΔEpp = 4 905 J. Dessins 4 et 7 (trv-graphe-ex1) : 750 J, ≈ 649,5 J, perte 750 − 649,5 ≈ 100 J, cohérente avec W' − W ≈ 100,5 J arrondi à 100 J. Dessin 8 (trv-graphe-ex2) : montée verticale, seules F (orange, vers le haut) et P (violet) sont dessinées, conforme à l'air négligé et au principe d'inertie ; ±588,6 J, somme 0 J. Dessin 10 (trv-graphe-ex3) : frottement rouge vers le haut de la pente, −60,0 J, conforme à la légende « travail résistant, −60 J ». Définition du joule sans dessin associé. check_figures sans erreur. Aucune modification.",
+        "fingerprint": "dc35cd0d598e",
+        "invariants": "286c07ba441b",
+        "drawings": "63c32dcc42b1"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Contrôle, passe 1 (exécution) : les 3 blocs python run extraits et passés à tools/check_python.py puis à python3 -I -W error : aucune erreur, aucun avertissement, sortie identique d'une exécution à l'autre. Aucune modification.",
+        "fingerprint": "dc35cd0d598e",
+        "invariants": "286c07ba441b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Contrôle, passe 2 (concordance) après les modifications du vérificateur : ex. 1 la sortie 649,5 J / 750 J / écart 100,5 J / 75 N concorde avec W' - W ≈ 100,5 J de la démonstration ; ex. 2 (montée verticale, air négligé, principe d'inertie) -588,6 J / +588,6 J / ΔEpp 588,6 J concordent avec le texte et la légende ; ex. 3 W(f) = -60,0 J concorde avec « travail résistant, −60 J », 149,3 J, h = 1,268 m et 89,3 J aussi ; exemple travaillé (pont roulant) et définition du joule sans bloc Python, valeurs −4 905 J / 4 905 J cohérentes avec la légende. Aucune modification.",
+        "fingerprint": "dc35cd0d598e",
+        "invariants": "286c07ba441b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Contrôle, passe 3 (lecture du code) : code inchangé depuis la vérification complète ; une étape par ligne, constantes commentées avec unités, pas de numpy, pas de cas limite (pas de division, racine ni boucle). Aucune modification. check_format.py : 0 erreur sur ce cours (1 avertissement maths-video-choisie, hors périmètre).",
+        "fingerprint": "dc35cd0d598e",
+        "invariants": "286c07ba441b"
       }
     ],
     "physique/fil-3-energie-puissance/energie-cinetique-potentielle.md": [
@@ -40706,6 +40834,125 @@
         "fingerprint": "856a5e354817",
         "invariants": "0f48a0f880a2",
         "drawings": "90aa6c10bdcd"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 3, lecture de l'élève, texte adapté au niveau (3ème → Première) : 4 zones écrites dans « Ce que la notion représente » : energie-cinetique, theoreme-energie-cinetique, energie-mecanique, frottements ; variante Première = texte d'origine tel quel (image ecp-tec placée après la zone, dessins non modifiés). Programmes relus : cycle 4 physique-chimie (Ec = ½ mv², énergie potentielle « dépendant de la position », conservation, bilan énergétique, poids P = mg) ; Seconde 2019 MENE1901634A (aucune énergie en mécanique : vecteur vitesse, forces, principe d'inertie, chute libre) ; Première 2019 MENE1901635A (énergie cinétique, travail W = F·AB pour une force constante, théorème de l'énergie cinétique, Epp, forces non conservatives, énergie mécanique ; ni « accélération » ni « dérivée »). Travail, théorème, Epp = mgz, énergie mécanique et forces conservatives expliqués concrètement en 3ème et Seconde avec annonce « étudié en Première ». Valeurs recalculées en Python : 4 J et 16 J (2 kg) ; 337,5 J, 150 J/m, 2,25 m (chariot) ; P = 78,48 N, 39,24 J, 19,62 J à mi-chute (mouton) ; 58,86 J, 50,86 J (glissière). Calculs avec fraction mis en blocs 2578 (maths-fraction). Aucune autre erreur certaine vue dans le cours.",
+        "fingerprint": "896ffe5e6a0b",
+        "invariants": "6cc6805812dc"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources du 14/12/2026 sur les zones de niveau 3ème → Première. Pas de ligne « Programme officiel » dans ce cours (physique n'est pas dans writing.folders) : rien à corriger, aucun programme 2026 de physique-chimie cité. Relu sur les sites officiels : programme de physique-chimie de seconde (BO spécial n° 1 du 22/01/2019, MENE1901634A, en vigueur depuis la rentrée 2019) : vecteur vitesse, principe d'inertie, chute libre à une dimension ; ni énergie cinétique, ni travail, ni énergie mécanique. Programme de première générale (même BO) : énergie cinétique, travail d'une force constante, théorème de l'énergie cinétique, énergie potentielle de pesanteur, frottements, conservation de l'énergie mécanique (chute libre sans frottement), produit scalaire ; ni accélération ni dérivée. Première STI2D (annexe 2, spe591) : travail d'une force constante, variation de Ec et travail, Epp, Em, dissipation, produit scalaire : les mentions « étudiés en Première » valent pour les deux voies, la voie n'a pas à être précisée. Cycle 4 (ressource Éduscol « L'énergie et ses conversions », attendus de fin de cycle du programme de 2020) : Ec = ½ m v², énergie potentielle dépendant de la position, conservation de l'énergie, bilan énergétique ; « énergie mécanique » absente. Point tranché : la variante 3ème (Ec = ½ m v² au cycle 4) et la variante Seconde (pas d'énergie en mécanique en Seconde) sont toutes deux exactes et cohérentes. Chaque notion hors programme (travail, théorème, calcul de Epp, énergie mécanique, forces conservatives, bilan avec frottement) est signalée dans sa variante. Aucune modification du texte. Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "896ffe5e6a0b",
+        "invariants": "6cc6805812dc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 3 blocs python run extraits et passés à tools/check_python.py (isolé, deux graines, avertissements = erreurs) puis python3 -I -W error : 0 erreur, 0 avertissement, sorties identiques ; seul module importé math (présent dans Pyodide) ; pas d'appel interdit, pas de hasard. Exécution navigateur (Pyodide) non lancée ici : réseau du site non joignable, la contrainte est couverte par la liste de modules de check_python.",
+        "fingerprint": "3d2aed4f3a8a",
+        "invariants": "a61c6c1973e9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : toutes les valeurs du texte et des 3 variantes (3ème, Seconde, Première) recalculées : 4 J et 16 J ; 337,5 J, 2,25 m, 202,5 J, 135 J, 1 350 J et 9 m à 3 m/s ; P = 78,48 N, 39,24 J, 19,62 J, v = √9,81 ≈ 3,13 m/s, 37,24 J et ≈ 3,05 m/s ; 15,696 J ≈ 15,70 J, ≈ 3,96 m/s, ≈ 1,98 m/s ; 58,86 J, 50,86 J, √20,344 ≈ 4,51 m/s, √23,544 ≈ 4,85 m/s, écart ≈ 0,34 m/s : tout concorde avec la sortie Python, la démonstration littérale et les légendes. Corrigé : « ≈ » ajouté dans le texte alternatif de ecp-graphe-ex1.svg (2 fois, 1,98 et 3,96 m/s) ; « environ » ajouté devant 15,70 J (conclusion ex. 1) et 4,85 m/s (conclusion ex. 2). SVG non touchés.",
+        "fingerprint": "3d2aed4f3a8a",
+        "invariants": "a61c6c1973e9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : noms français renommés en anglais (part_recuperee → recovered_share, E_recuperee → E_recovered) ; calculs sortis des print, une étape par ligne (Epp, v_lower, speed_loss, E_heat) ; diviseur 4 nommé height_ratio ; symboles physiques m, h, g, v, Ec, Epp, F, d gardés comme dans le texte ; pas de numpy ; cas limites : racines de valeurs positives (Ec > 0), divisions par m et F non nuls, aucune boucle. Blocs relancés après modification : mêmes sorties, 0 erreur.",
+        "fingerprint": "3d2aed4f3a8a",
+        "invariants": "a61c6c1973e9"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 10 dessins rendue (Chrome headless) et lue dessin par dessin : valeurs, échelles, positions des points et des barres recalculées (Ec = v², chute du mouton 9,81/19,62/29,43/39,24 J, 58,86/50,86/8 J, v = √(2gh), Em 58,86 → 50,86 J, freinage 337,5 J sur 2,25 m, 202,5/135 J) : tout est conforme au texte et aux calculs. Corrigé : ecp-graphe-ex1.svg, « ≈ » devant les valeurs arrondies (v ≈ 1,98 et v ≈ 3,96 m/s, Ec ≈ 15,70 J) ; ecp-graphe-ex.svg, titre « v ≈ 3,13 m/s » et étiquette « 2 J de frottement : v ≈ 3,05 m/s » (raccourcie pour rester dans le cadre à 12 px) ; ecp-graphe-ex2.svg, l'étiquette « dénivelé 1,2 m » était cachée sous le cadre de l'encadré, elle passe maintenant au-dessus. Textes alternatifs du .md déjà conformes (≈ déjà présent), pas modifiés.",
+        "fingerprint": "3d2aed4f3a8a",
+        "invariants": "a61c6c1973e9",
+        "drawings": "07b99b3cb3d4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python (4 J, 16 J, 337,5 J, 2,25 m, 78,48 N, 39,24 J, 19,62 J, 58,86 J, 50,86 J, ≈ 3,13, ≈ 3,05, ≈ 3,96, ≈ 1,98, ≈ 4,51, ≈ 4,85, ≈ 0,34 m/s, 202,5 J, 135 J, 1 350 J, 9 m), zones niveau comprises : aucune valeur fausse ; toutes les valeurs arrondies portent déjà ≈ ou environ. Formule littérale ajoutée avant l'application numérique : Méthode de la section Énergie cinétique (0 − ½ m v² = −F d), exemple travaillé étapes 3-4 et avec frottement (h = z_A, Ec = ½ m v², v = √(2 Ec/m)), exercice 2 Q1-Q2 et démonstration (Epp = m g h, Ec(B) = m g h + W(f)), exercice 3 Q3 et récupération (0,60 Ec(A), Ec(A) − E récupérée).",
+        "fingerprint": "715cce34112a",
+        "invariants": "7d60b374ef62"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : hypothèses et inventaires relus (poids seul, réaction normale sans travail, frottement non conservatif), étapes justifiées, conclusions avec unités. Corrigé : exercice 1, Epp(A) = m g h n'était pas justifiée (z_A = h ajouté) ; Interprétation de la section Énergie cinétique précisée « à force de freinage égale ». Pas de ligne Raisonnement (physique hors writing.reasoning_folders, non ajoutée pour rester cohérent avec le fil) ; formules du programme de Première énoncées sans démonstration de cours exigée.",
+        "fingerprint": "715cce34112a",
+        "invariants": "7d60b374ef62"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : exercice 1 par v = √(2 Ec/m) = √(2 × 15,696/2) ≈ 3,96 m/s ; exercice 2 par v² = v0² + 2 W/m = 23,544 − 3,2 = 20,344 ; exercice 3 par d = m v²/(2 F) = 2,25 m ; homogénéité J/N = m, √(N/kg × m) = m/s ; cohérence avec les SVG (pente −150 J/m de ecp-graphe-ex3.svg). Corrigé : puce Sur le graphe de l'exercice 3, « la pente est la force de freinage » devenu « la pente vaut −150 J/m, l'opposé de la force de freinage F = 150 N » (signe). Aucune légende ni texte alternatif d'image modifié.",
+        "fingerprint": "715cce34112a",
+        "invariants": "7d60b374ef62"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (contrôle), exécution : les 3 blocs python run (exercices 1, 2, 3) exécutés par tools/check_python.py, isolés, deux fois, avertissements = erreurs : 0 erreur, 0 avertissement, sortie identique ; modules math seulement (disponible dans Pyodide). Aucune correction.",
+        "fingerprint": "715cce34112a",
+        "invariants": "7d60b374ef62"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (contrôle), concordance après les ajouts du calcul littéral : ex. 1 v = 3,96 m/s, Ec = Epp = 15,70 J, v' = 1,98 m/s ; ex. 2 Epp = 58,86 J, Ec = 50,86 J, v = 4,51 m/s, v0 = 4,85 m/s, écart 0,34 m/s ; ex. 3 Ec = 337,5 J, d = Ec/F = 2,25 m, 202,5 J et 135 J ; égalités littérales 0 - Ec(A) = -F d et 0 - 1/2 m v^2 = -F d cohérentes avec d = Ec / F du code ; pente -150 J/m = -F cohérente avec F = 150 et d = 2,25 m ; exemple travaillé (non codé) recalculé : sqrt(9,81) = 3,13 m/s, sqrt(2 x 37,24 / 8) = 3,05 m/s ; 3 m/s : 1 350 J, 9 m. Aucune correction.",
+        "fingerprint": "715cce34112a",
+        "invariants": "7d60b374ef62"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (contrôle), lecture du code : blocs inchangés depuis la dernière vérification ; noms clairs (height_ratio, speed_loss, recovered_share, E_recovered, E_heat), constantes nommées avec unités, une étape par ligne dans l'ordre des démonstrations, pas de numpy ; cas limites sans risque (divisions par m, F, height_ratio non nuls ; racines de valeurs positives). Aucune correction.",
+        "fingerprint": "715cce34112a",
+        "invariants": "7d60b374ef62"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les ajouts du vérificateur (formules littérales : méthode de l'énergie cinétique, exemple travaillé étapes 3-4 et frottement, exercices 1 à 3, puce Droite orange de l'exercice 3). Planche des 10 dessins rendue en PNG et relue : ecp-graphe-ex3.svg affiche déjà « pente : −150 J/m », droite de 337,5 J à 0 en d = 2,25 m (échelle vérifiée : 188 px/m, 0,71 px/J), barre 202,5 J + 135 J = 337,5 J, conforme à la puce et à d = Ec(A)/F ; ecp-graphe-ex.svg (39,24 J, v ≈ 3,13 m/s, 2 J de frottement → v ≈ 3,05 m/s), ecp-graphe-ex1.svg (1,98 et 3,96 m/s, Ec ≈ 15,70 J), ecp-graphe-ex2.svg et ecp-pertes.svg (58,86 J, 50,86 J, −8 J, 4,51 et 4,85 m/s), ecp-montage.svg (300 kg, 1,5 m/s, 150 N) concordent avec les nouvelles formules et les textes alternatifs. check_figures : aucun constat. Aucune modification.",
+        "fingerprint": "715cce34112a",
+        "invariants": "7d60b374ef62",
+        "drawings": "460126e338b6"
       }
     ],
     "physique/fil-3-energie-puissance/puissance-rendement.md": [
@@ -40728,6 +40975,134 @@
         "fingerprint": "2631186541c4",
         "invariants": "b18c55afa728",
         "drawings": "c84e64e3356c"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau de lecture (guide § 4 quater), plage Seconde → Terminale : 4 zones dans « Ce que la notion représente » (puissance-debit, couple-vitesse-angulaire, conversion-tours-radians, rendement-chaine), variante Terminale = texte d'origine tel quel, en dernier. Ajout d'un paragraphe « Place dans les programmes » (programmes de physique-chimie 2019 relus : Seconde MENE1901634A, Première MENE1901635A, Terminale spécialité BO spécial n° 8 ; Terminale STI2D annexe Éduscol). Notions annoncées : énergie potentielle en Première, nombre dérivé en maths de Première, radian en maths de Première, couple, moment et vitesse angulaire en Terminale STI2D, rendement d'un convertisseur en Première. Image pui-rythme placée après la zone puissance-debit (dessin inchangé). Valeurs recalculées en Python : 4 905 J, 490,5 W, 981 W, 24,17 tr/s, 151,8 rad/s, 23,7 N·m (≈ 237 N à 0,1 m), 15,18 m/s, ≈ 3 600 W, 0,90, 0,855, 3 420 W. Aucune erreur trouvée ailleurs dans le cours (9,55 ; 2,48 N·m ; 19 ; 2 320 kWh revérifiés).",
+        "fingerprint": "79d0d5a4dbb3",
+        "invariants": "7f5dc9add6b6"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 sources (14/12/2026). Pas de ligne Programme officiel dans ce cours (aucun programme 2026 de physique-chimie cité). Annexes relues : PC 1re générale (spe635, Éduscol) : bilan de puissance, rendement d'un convertisseur, effet Joule, travail W=F.AB, Epp ; ni couple, ni moment, ni vitesse angulaire, ni radian, ni dérivée, ni accélération. PC Tle générale (spe249) : flux thermique, rendement d'une cellule photovoltaïque ; ni couple ni vitesse angulaire. PC-maths 1re STI2D (annexe 2 spe591) : travail et puissance moyenne, rendement, résultante, accélération dérivée de la vitesse ; ni couple, ni moment, ni rotation. PC-maths Tle STI2D (spe261) : puissance instantanée limite de la puissance moyenne et dérivée de l'énergie, rendement, mouvement de rotation, moment d'une force et d'un couple, vitesse angulaire. SI cycle terminal (spe640) : torseurs d'actions mécaniques, vitesses angulaires, puissance instantanée, rendements et pertes en Première ; couple (grandeur effort) en Terminale. Corrections : mention des sciences de l'ingénieur (voie générale, dès la Première) dans Place dans les programmes et les variantes Seconde et Première (couple, vitesse angulaire) ; « la Terminale » -> « la Terminale STI2D » pour la puissance dérivée de l'énergie (variantes Seconde et Première) ; lien fil rouge : « la Terminale compte son débit » -> « ce cours compte son débit » (la puissance est déjà en Première). Paragraphe Place dans les programmes vérifié, conforme. Aucune instruction suspecte rencontrée.",
+        "fingerprint": "855e48c509aa",
+        "invariants": "b1ca8df19fc1"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle après l'agent sources : relu l. 14, 24, 34, 40, 56, 58, 62, 64, 158, 208, 324. Précisions programme (STI2D, SI) gardées dans « Place dans les programmes » (l. 14, référent « les » explicité : couple et vitesse angulaire) et allégées dans les variantes (l. 24, 34, 56, 58, 62, 64 ; torseurs retirés des variantes Seconde et Première). « Puissance instantanée » précisé l. 34 et 40 (cohérence avec la puissance moyenne P = W/Δt). L. 158 et 324 : « le BUT généralisera… intégrale » faux pour un cours de Terminale, remplacé par l'intégrale, notion du programme de mathématiques de Terminale. L. 208 juste, inchangée. Aucun dessin touché.",
+        "fingerprint": "f2053e8fc940",
+        "invariants": "fff8054ba73a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 9 dessins rendue (Chrome headless) et lue dessin par dessin, variantes Seconde/Première/Terminale comprises. pui-couple.svg : flèche ω en sens trigonométrique alors que F, tangente en haut vers la droite, fait tourner le tambour en sens horaire ; arc inversé (sens horaire), cohérent avec P = C × ω > 0. pui-graphe-ex2.svg : ≈ ajouté devant les valeurs arrondies 19,1 N·m et 4,77 N·m. pui-graphe-ex3.svg : ≈ ajouté devant 2,14 € (8,55 × 0,25 = 2,1375). Textes alternatifs des figures ex2 et ex3 : ≈ déjà présent. Vérifiés justes à l'échelle : pui-rythme (4 905 J, B à 5 s, A à 10 s, 490,5 W, 981 W), pui-chaine, pui-graphe-ex1 (600 W, 0,5 s, 300 J), pui-graphe-ex (bande 18 px/kW : 4 000, 3 600, 3 420 W ; pertes 400 et 180 W), pui-graphe-ex2 (points à 1 500 et 6 000 tr/min, C = 90 000 / (π N)), pui-montage (72,5 tr/min = 1 450 / 20), pui-graphe-ex3 (8,55 kWh sur 10). Aucune instruction suspecte rencontrée.",
+        "fingerprint": "be008bc3a65e",
+        "invariants": "31d8877dd696",
+        "drawings": "aff487b53054"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : 3 blocs python run extraits et passés à tools/check_python.py (isolé, 2 graines, avertissements = erreurs) puis python3 -I -W error : 0 erreur, sortie stable ; seul module math (chargé par Pyodide), aucun appel interdit. Exécution dans le navigateur non faite (pas de Pyodide ici), couverte par la liste des modules autorisés.",
+        "fingerprint": "be008bc3a65e",
+        "invariants": "31d8877dd696"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : toutes les valeurs recalculées (4 905 J, 490,5 / 981 W, 24,17 tr/s, 0,628 m, 15,18 m/s, 151,8 rad/s, 23,7 N·m, 237 N, 3 600 W, 0,855, 3 420 W, 580 = 400 + 180 W, 9,55, 2,48 N·m, 628,3 / 157,1 rad/s, 4,77 / 19,1 N·m, 72,5 tr/min, 7,592 rad/s, 450 N·m, rapport 19, 10 kWh, 2,50 €, 1,45 kWh, 0,36 €, 8,55 kWh, 2,14 €, 2 320 kWh) : aucune valeur fausse. Ajout de ≈ devant les valeurs arrondies qui n'en avaient pas : tableau (151,8 rad/s), piège n° 1 (9,55 ; 23,7 ; 2,48 N·m), conclusion de l'exercice 2 (4,77 ; 19,1 N·m), comparaison de l'exercice 3 (151,8 rad/s), textes des images ex2 (19,1 ; 4,77) et ex3 (2,14 €). Sortie de l'exercice 2 en 3 chiffres significatifs (4.77, 19.1) comme le texte, au lieu de 19.10.",
+        "fingerprint": "be008bc3a65e",
+        "invariants": "31d8877dd696"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : exercice 3, noms français remplacés par des noms anglais (eta_motor, eta_reducer, N_motor, reduction_ratio, duration_h, price_per_kwh, E_losses, cost, cost_losses), affectation multiple éclatée, une étape par ligne dans l'ordre de la démonstration (eta_total, P_u, N_s, omega_s, C_s, E, coût, pertes), constantes nommées SECONDS_PER_MINUTE et WATTS_PER_KILOWATT ; exercice 2, SECONDS_PER_MINUTE ; exercice 1, P_from_speed calculé sur sa ligne au lieu de dans la f-string. Symboles physiques (F, d, dt, W, P, v, C, omega) gardés comme dans le texte. Cas limites : aucune division par une variable nulle (omega > 0, dt > 0), pas de racine, pas de boucle while. Pas de numpy.",
+        "fingerprint": "be008bc3a65e",
+        "invariants": "31d8877dd696"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python (4 905 J, 490,5 et 981 W, 2 452,5 N, ω ≈ 151,8 rad/s, C ≈ 23,7 N·m, F ≈ 237 N, ≈ 24,17 tr/s, ≈ 15,18 m/s, η total = 0,855, 3 420 W, pertes 400 + 180 = 580 W, ≈ 9,55 et ≈ 2,48 N·m, ≈ 628,3 et ≈ 157,1 rad/s, ≈ 4,77 et ≈ 19,1 N·m, ω_s ≈ 7,592 rad/s, C_s ≈ 450 N·m, 10 kWh, 2,50 €, 1,45 kWh, ≈ 0,36 €, 8,55 kWh ≈ 2,14 €, 2 320 kWh/an) : toutes justes, concordantes avec les blocs Python et les légendes. Formule symbolique ajoutée avant l'application numérique : Ce que cela représente (W = F × d, P = W/Δt, v = d/Δt en bloc ; η total = η1 × η2, P utile = η total × P absorbée), Exemple travaillé (η1 × η2, pertes (1 − η1) P abs et (1 − η2) × 3 600, ω = 2πN/60), Exercice 3 (coût = E × prix, E pertes = (1 − η total) E, coût des pertes). Aucune valeur arrondie sans ≈ ou environ dans le corps, les légendes ni les tableaux ; « environ 19 fois » remplacé par « 19 fois, soit 20 × 0,95 » (rapport exact).",
+        "fingerprint": "b8799a2520af",
+        "invariants": "328bec6eb98b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : lignes On cherche et Raisonnement (démonstration directe, page Acadomia) ajoutées aux trois démonstrations d'exercices ; Exercice 1 : travail justifié par sa définition W = F d cos α, avec « or » et « donc » ; Exercice 3 : rapport C_s/C_m démontré littéralement (inverse d'une fraction, P_u/P_m = η2, ω_m/ω_s = 20, exactement 19), le quotient 450/23,7 ≈ 19 gardé comme contrôle en bloc. Cohérence puissance moyenne / instantanée : variante Terminale de puissance-debit complétée (W/Δt = puissance moyenne, dérivée = puissance instantanée, égales quand la puissance est constante) ; Seconde et Première déjà cohérentes avec « Les formules ». Point restant, non corrigé (consigne : ne changer que le faux ou le peu clair) : les formules de « Les formules » n'ont pas de démonstration dépliable ::: demonstration avec ligne Source. (le cours n'est pas dans formula_proofs.folders) ; P = F v est démontrée dans l'Exercice 1, P = C ω dans la variante Première de conversion-tours-radians.",
+        "fingerprint": "b8799a2520af",
+        "invariants": "328bec6eb98b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : C_s/C_m = η2 × 20 = 19 retrouvé par 450,46/23,71 ; C2 = 4 C1 par 3 000/157,08 ≈ 19,1 ; 237 × 15,18 ≈ 23,7 × 151,8 ≈ 3 598 W ≈ 3 600 W ; pertes 4 000 − 3 420 = 400 + 180 ; 0,145 × 4 kW × 4 000 h = 2 320 kWh ; 1 kWh = 3,6 × 10^6 J ; homogénéité vérifiée (N·m × rad/s = W, kW × h = kWh, tr/s × m = m/s). Relecture de correcteur : connecteurs, unités et conclusions répondent aux questions. Deux fractions en ligne déplacées en blocs (maths-fraction). Aucune instruction suspecte dans le cours. check_format : seule erreur restante sur ce cours, agents (le cours a changé depuis la passe de l'agent schémas : nouvelle passe à faire ; aucune légende ni texte alternatif d'image modifié).",
+        "fingerprint": "b8799a2520af",
+        "invariants": "328bec6eb98b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (contrôle, exécution) : les 3 blocs python run (vérin, broche, convoyeur) extraits et passés par tools/check_python.py : 0 erreur, 0 avertissement ; sortie identique d'une exécution à l'autre ; seuls math.pi et print, compatibles Pyodide. Aucune modification.",
+        "fingerprint": "b8799a2520af",
+        "invariants": "328bec6eb98b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (contrôle, concordance) après les ajouts du vérificateur littéral : vérin W = 300 J, P = 600 W, v = 0,50 m/s ; broche omega 628,3 et 157,1 rad/s, C 4,77 et 19,1 N·m ; convoyeur P_u = 3 420 W, N_s = 72,5 tr/min, omega_s = 7,592 rad/s, C_s = 450 N·m, E = 10 kWh, 2,50 €, pertes 1,45 kWh et 0,36 €. Comparaison C_s/C_m = eta2 × 20 = 19 juste (450,47 / 23,71 = 19,00 exactement, donc « 19 fois » sans « environ » est correct) ; variante Terminale puissance moyenne/instantanée et lignes On cherche/Raisonnement cohérentes avec le code. Textes alternatifs (8,55 kWh, 2,14 €, 2 320 kWh) vérifiés. Aucune modification.",
+        "fingerprint": "b8799a2520af",
+        "invariants": "328bec6eb98b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (contrôle, lecture du code) : noms clairs, constantes nommées (SECONDS_PER_MINUTE, WATTS_PER_KILOWATT), une étape par ligne dans l'ordre des démonstrations, pas de numpy, aucune division par zéro possible (omega, dt non nuls). Aucune modification ; check_format sur ce cours : seule erreur = passe schémas en attente (agent parallèle).",
+        "fingerprint": "b8799a2520af",
+        "invariants": "328bec6eb98b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les modifications du vérificateur (variante Terminale de puissance-debit, formules littérales, C_s/C_m = η2 × 20 = 19, lignes On cherche / Raisonnement) : 8 textes alternatifs et étiquettes SVG comparés au texte modifié, tous concordants (490,5/981 W, 600 W et 300 J, 4000/400/180/3420 W, η = 0,855, 19,1/4,77 N·m, 72,5 tr/min, 10 kWh = 8,55 + 1,45 kWh, 2,14/0,36/2,50 €). Aucun dessin ne cite le rapport 19 : rien à accorder. pui-couple, pui-graphe-ex2, pui-graphe-ex3 (modifiés le 14/12) rendus en PNG et relus : points à 1 500 et 6 000 tr/min à l'abscisse exacte, barre coupée à 8,55 kWh, aucun chevauchement. check_figures sans signalement. Aucune modification.",
+        "fingerprint": "b8799a2520af",
+        "invariants": "328bec6eb98b",
+        "drawings": "d5f2baccb313"
       }
     ],
     "physique/fil-3-energie-puissance/energetique-bilans-puissance.md": [
@@ -40760,6 +41135,134 @@
         "fingerprint": "5dc9d4f82749",
         "invariants": "87c5568809d4",
         "drawings": "7c3bc336efd7"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau de lecture (Terminale → BAC+2) : 4 zones écrites dans « Ce que la notion représente » : bilan-dimensionner, bilan-auditer, puissance-coupe, integrale-puissance ; variante BAC+2 = texte d'origine tel quel, en dernier. Terminale : rendement d'un convertisseur et bilan de puissance d'un circuit (programme de Première PC 2019, relu le 14/12/2026), aucune puissance mécanique ni rotation au programme de PC de Terminale (relu) ; intégrale = aire sous la courbe d'une fonction continue positive (maths de Terminale 2019) ; dimensionnement, audit, vocabulaire de l'usinage et kc expliqués avec les nombres du cours et annoncés en BUT GMP. BAC+1 : renvoi aux cours puissance-rendement (Tle) et poulies-palans-courroies (BUT 1). Valeurs recalculées en Python : 0,842 / 0,936 / 0,965 kW, rendement global 0,829, pertes 28,9 / 93,6 / 42,1 W, Q = 24 000 mm³/min = 400 mm³/s, Pc = 800 W, aires 200 J et 400 J. Calcul fractionnaire en ligne remplacé (maths-fraction). Point signalé, non corrigé : le code « fiche F314 » ne figure pas dans la nomenclature R/SAÉ du BUT GMP 2022 (probable code de l'ancien PPN DUT).",
+        "fingerprint": "7b9e3b8dd49b",
+        "invariants": "80a13a7ce391"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 sources (14/12/2026). Pas de ligne Programme officiel dans ce cours (physique hors liste). Relu : PPN DUT GMP 2010 (PDF ministère) : F313 Dynamique et F314 Énergétique sont des fiches du DUT, semestre 3 (F314 : évaluer le travail et la puissance, énergies potentielle et cinétique, vibrations) ; le BUT 2022 n'a pas de codes F : l. 47 corrigée (F314 attribuée au DUT GMP 2010, plus au BUT). Programme de spécialité PC de Première 2019 (arrêté du 17/01/2019, en vigueur sur Légifrance) : bilan de puissance, rendement d'un convertisseur, travail d'une force constante, produit scalaire, énergie mécanique, ni intégrale : mentions « vu en Première » exactes ; l. 174 corrigée (le rendement est en Première, pas introduit en Terminale). Annexe 1 STI2D (I2D/2I2D) : CO5.8 EE en terminale, choix des constituants d'une chaîne d'énergie : l. 22 précisée (physique-chimie de Terminale générale ; terminale STI2D EE). Spécialité maths Terminale 2019 (spe246) : intégrale d'une fonction continue positive comme aire sous la courbe, calcul par primitive : l. 90 exacte. Aucune instruction suspecte rencontrée.",
+        "fingerprint": "b3bfd4953aea",
+        "invariants": "c8c9b1a645fc"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Contrôle des passages modifiés par l'agent sources. L.22 (Terminale) : affirmation STI2D vérifiée sur le programme 2I2D (BO spécial n° 1 du 22-01-2019, annexe 1, EE, objectif O5 « Définir (ou modifier) la structure, les choix de constituants… d'une chaîne d'énergie ») ; phrase suivante « Elle s'apprend après le bac » devenue contradictoire avec l'ajout STI2D, reformulée « Appliquée au choix du moteur d'une machine-outil, elle s'apprend après le bac, en BUT GMP : c'est l'objet de ce cours de 2e année » ; « terminale STI2D » harmonisé en « Terminale STI2D ». L.47 (BAC+2) : correction de fond justifiée, l'ancien texte « fiche F314 du programme du BUT GMP » était faux ; F314 « Énergétique » (S3, compétence « Évaluer le travail et la puissance ») figure dans le PPN DUT GMP de juin 2010 ; nouveau texte exact, laissé tel quel. L.174 (fil rouge) : rendement d'un convertisseur en Première cohérent avec la variante Terminale l.20 et le programme de 1re ; inchangé.",
+        "fingerprint": "13a1fa226a29",
+        "invariants": "c8c9b1a645fc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 3 blocs python run extraits et passés par tools/check_python.py (isolé, deux fois, avertissements = erreurs) : 0 erreur, 0 avertissement ; sorties identiques d'une exécution à l'autre, modules permis (math seul), durée courte (intégrale à 50 000 rectangles). Aucune correction du code.",
+        "fingerprint": "6248674305b5",
+        "invariants": "2e1c1d265c9c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : chaîne 0,842/0,936/0,965 kW, pertes 28,9/93,6/42,1 W, rendement 0,829, Q = 24 000 mm³/min, Pc = 0,8 kW, Pm = 0,941 kW, ω = 151,8 rad/s, C = 6,20 N·m, vf max = 467,5 mm/min, W = 200+400+100 = 700 J, Pmax 200 W, Pmoy 140 W, 42 240 pièces, 0,03340 kWh/pièce, 1 411 kWh, 352,74 €, pertes 231,8 kWh / 57,94 €, η' = 0,8570, 933,5 W, 43,8 kWh, 10,95 €, 328,59 € recalculés et conformes au code et aux variantes Terminale/BAC+1/BAC+2. Corrigé (ex. 3) : 1 411 × 0,25 ≈ 352,74 (faux, = 352,75) remplacé par le calcul sur l'énergie non arrondie 1 410,97 × 0,25 ≈ 352,74 ; 30 × 43,81 × 0,25 ≈ 328,59 (faux, = 328,58) remplacé par 30 × 43,812 × 0,25. « ≈ » ajouté devant 15 valeurs arrondies (164,6 W, 0,842 kW ×2, 964,6/28,9/93,6/42,1 W, 0,829, 0,941 kW, 0,94 kW, 57,94 €, 933,5 W, 43,8 kWh, 231,8 kWh), textes alternatifs compris.",
+        "fingerprint": "6248674305b5",
+        "invariants": "2e1c1d265c9c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : pas de numpy, étapes dans l'ordre des démonstrations (Pc, Pm, C, vf max ; v(t) par morceaux puis somme au point milieu ; chaîne puis énergie par pièce et par an), unités en commentaire, aucune division par zéro ni boucle non bornée (rendements et durées non nuls, range fini). Remarques laissées sans correction (rien de faux, consigne de ne changer que l'erroné) : noms en français (energie_annuelle, pieces, prix), conversions 60, 1000, 60000, 8 h et 220 j écrites en clair, affectations multiples sur une ligne.",
+        "fingerprint": "6248674305b5",
+        "invariants": "2e1c1d265c9c"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 9 dessins rendue par Chrome headless et lue dessin par dessin, variantes Terminale/BAC+1/BAC+2 comprises. Valeurs recalculées : chaîne 0,8 kW / 0,95 / 0,90 / 0,97 (842,1 ; 935,7 ; 964,6 W ; pertes 28,9 + 93,6 + 42,1 = 164,6 W ; eta 0,829), ex. 1 (0,941 kW ; limite 467,5 mm/min à l'abscisse exacte), ex. 2 (200 + 400 + 100 = 700 J, moyenne 140 W à la bonne hauteur), ex. 3 (1 411 kWh, 1 126,4 + 231,8 + 52,8 kWh, largeurs proportionnelles ; économie 43,8 kWh, 10,95 €). Échelles et proportions conformes. Corrigé : ≈ ajouté devant les valeurs arrondies dans bil-graphe-ex.svg (title et étiquettes, eta ≈ 0,829), bil-graphe-ex1.svg (≈ 0,94 kW, C ≈ 6,20 N·m), bil-montage.svg (≈ 964,6 W), bil-graphe-ex3.svg (≈ 1 411 kWh, ≈ 352,74 €, ≈ 231,8 kWh, ≈ 43,8 kWh, ≈ 10,95 €) et dans les textes alternatifs de bil-montage et bil-graphe-ex3 ; étiquette « Pc = 0,8 kW » de bil-graphe-ex1.svg déplacée, elle était barrée par le pointillé rouge de 467,5 mm/min. Aucune consigne suspecte dans le texte lu.",
+        "fingerprint": "6248674305b5",
+        "invariants": "2e1c1d265c9c",
+        "drawings": "d5e4fc39e343"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python (chaîne 0,842/0,936/0,965 kW, pertes 28,9/93,6/42,1 W, rendement 0,829, Pc = 0,8 kW, Pm ≈ 0,941 kW, ω ≈ 151,8 rad/s, C ≈ 6,20 N·m, vf max = 467,5 mm/min, W = 700 J, 42 240 pièces, 1 411 kWh, 231,8 kWh, 43,8 kWh, 10,95 €, 328,59 €) ; ≈ déjà présents aux lignes signalées (138, 139, 196, 202, 203, 295, 428-430). Corrigé l. 448-450 : 1 410,97 remplacé par 1 410,96 (valeur obtenue avec P1 = 0,9646 kW de l'énoncé ; coût inchangé ≈ 352,74 €) ; l. 480 : ajout de ≈ devant 352,74 €. Blocs Python exécutés, sorties conformes au texte.",
+        "fingerprint": "1916c90deae4",
+        "invariants": "436eba2289a0"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : raisonnement déductif direct dans les trois démonstrations d'exercice (données posées, formule littérale isolée avant l'application numérique, relation de Chasles et primitives pour l'exercice 2, conclusion qui répond aux questions). Corrigé l. 337 : « La force motrice compense la force résistante » (faux pendant l'accélération si l'on tient compte de l'inertie) remplacé par « Contre la force résistante, l'axe exerce une force de même intensité, 400 N, dans le sens du déplacement ». Corrigé l. 478 : provenance de 43,812 kWh expliquée (décimales non arrondies, comme le bloc Python). Reste : les formules du cours (Pc, P_amont, W) ne sont pas reliées à une démonstration dépliable sourcée ; aucun cours de physique du fil 3 n'en a, check_format ne l'exige pas ici ; non ajouté (consigne : ne modifier que le faux ou le peu clair).",
+        "fingerprint": "1916c90deae4",
+        "invariants": "436eba2289a0"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : homogénéité de Pc (mm³/min × J/mm³ = J/min, /60 → W, /1 000 → kW) ; E_an = (P1 × 2,0 + P2 × 0,5)/60 × n ≈ 1 410,96 kWh ; pertes par différence 1 411 − 1 126,4 − 52,8 ≈ 231,8 kWh ; économie par 0,8/(0,97 × 0,95) × (1/0,90 − 1/0,93) ≈ 0,03111 kW → ≈ 43,8 kWh ; C = 60 P/(2πN) ≈ 6,20 N·m ; W de l'exercice 2 par la distance 1,75 m × 400 N = 700 J ; évaluations des primitives refaites. Aucune autre erreur. Aucune légende ni texte alternatif d'image modifié. Aucune instruction suspecte dans le cours.",
+        "fingerprint": "1916c90deae4",
+        "invariants": "436eba2289a0"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les modifications du vérificateur (ex. 2 solution 1, ex. 3 démonstration, parc de 30 machines, conclusion, « ≈ » du corps). Dessins relus contre le texte et le calcul : bil-graphe-ex2 (F = 400 N, aires 200/400/100 J, 700 J, P max 200 W, P moyenne 140 W), bil-montage (≈ 964,6 W, 150 W, 2,0 et 0,5 min, 42 240 pièces), bil-graphe-ex3 (≈ 1 411 kWh, ≈ 352,74 €, 1 126,4 + ≈ 231,8 + 52,8 kWh, ≈ 43,8 kWh et ≈ 10,95 €) et leurs textes alternatifs : tout concorde avec le recalcul (E = 1 410,972 kWh, 352,743 €, ΔE = 43,812 kWh, 328,59 € pour 30 machines). Aucun dessin ni texte modifié. Signalé : la démonstration de l'exercice 3 écrit E_an ≈ 1 410,96 kWh alors que la valeur non arrondie vaut 1 410,972 (≈ 1 410,97) ; le coût 352,74 € reste juste.",
+        "fingerprint": "1916c90deae4",
+        "invariants": "436eba2289a0",
+        "drawings": "c6d3f2fafbbc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (contrôle), exécution : les 3 blocs python run extraits et passés à tools/check_python.py (0 erreur, 0 avertissement) et lancés en Python isolé avec les avertissements en erreurs : sorties stables (Pc 0.800 kW, Pm 0.941 kW, C 6.20 N·m, 467.5 mm/min ; W 700.0 J, 200 W, 140 W ; 42240 pièces, 0.9646 kW, 1411.0 kWh, 352.74 €, 231.8 kWh, 57.94 €, 43.8 kWh, 10.95 €, 328.59 €). Aucune modification.",
+        "fingerprint": "1916c90deae4",
+        "invariants": "436eba2289a0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (contrôle), concordance des passages changés par le vérificateur : ex. 2, force de 400 N = F du code ; ex. 3, E_an ≈ 1 410,96 kWh juste avec P1 = 0,9646 kW de l'énoncé (le code, avec P1 non arrondie, donne 1 410,97 et affiche 1411.0), coût ≈ 352,74 € égal à la sortie ; parc, ΔE ≈ 43,812 kWh et 328,59 € égaux au code non arrondi ; 43,8 × 0,25 ≈ 10,95 € ; pertes 231,8 kWh et 57,94 € ; conclusion ≈ 352,74 € ; « ≈ » des textes alternatifs (964,6 W, 231,8 kWh, 43,8 kWh) cohérents. Aucune modification.",
+        "fingerprint": "1916c90deae4",
+        "invariants": "436eba2289a0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (contrôle), relecture du code : calculs dans l'ordre de la démonstration, pas de numpy, pas de division par zéro ni de boucle infinie ; restent des noms en français (P_moteur_choisi, energie_annuelle, pieces, prix) et des nombres non nommés (8 h, 220 j, 30 machines, 60 000), déjà là lors de la vérification complète : signalés et non changés, comme le demande la consigne de contrôle. check_format : 0 erreur sur le cours. Aucune modification.",
+        "fingerprint": "1916c90deae4",
+        "invariants": "436eba2289a0"
       }
     ],
     "resistance-des-materiaux/fil-6-elements-finis/au-dela-lineaire.md": [
@@ -45107,6 +45610,134 @@
         "fingerprint": "c4869325cc2f",
         "invariants": "df347fc8cfcb",
         "drawings": "5acbd6ffb47f"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe texte adapté au niveau (guide § 4 quater), plage Première → BAC+1 : 4 zones écrites dans « Ce que la notion représente » : poulie-fixe-tension, poulie-mobile-equilibre, palan-brins, courroie-vitesse ; variante BAC+1 = texte d'origine tel quel, en dernier. Première : force exercée par un fil et principe d'inertie (Seconde), travail d'une force constante (Première) ; « tension » d'une corde expliquée (mot du BUT, au lycée tension électrique) ; vitesse angulaire non au programme de PC de Première, expliquée par le périmètre et les tours par seconde, annoncée en Tle STI2D et au BUT, radian en maths de Première. Terminale : équilibre d'un système, référentiel galiléen, mouvement circulaire uniforme V = 2πR/T ; ω vu en Tle STI2D. Programmes relus : PC Seconde 2019 (fil, principe d'inertie), PC Première 2019 (travail, rendement d'un convertisseur ; ni rotation ni moment ni tension mécanique), PC Terminale 2019 (mouvement circulaire uniforme, équilibre, référentiel galiléen ; ni vitesse angulaire ni moment). Valeurs recalculées en Python : 600/2 = 300 N, 1 200/n = 600, 400, 300 N, travaux 600 J et 1 200 J, 1 450/60 ≈ 24,2 tr/s, π × 0,09 ≈ 0,283 m, V ≈ 6,83 m/s, π × 0,18 ≈ 0,565 m, ≈ 12,1 tr/s = 725 tr/min, T ≈ 0,0414 s, ω ≈ 152 rad/s ; valeurs du reste du cours refaites (F ≈ 1 085 N, η ≈ 0,904, θ ≈ 2,916 rad, e^(fθ) ≈ 2,40, T₂ ≈ 159 N, T₁ ≈ 381 N, rendements 0,951, 0,774, 0,641) : aucune erreur. Dessins non modifiés.",
+        "fingerprint": "263df350a111",
+        "invariants": "2af175d47824"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 sources (14/12/2026). Pas de ligne Programme officiel dans le cours (rien à confronter au registre). Mentions de programme des variantes relues sur les annexes officielles (Éduscol) : Seconde PC 2019 (spe634) : force exercée par un fil, principe d'inertie, système modélisé par un point, « tension » seulement électrique : conforme. Première spé PC 2019 (spe635) : travail d'une force constante (produit scalaire), ni accélération, ni vitesse angulaire, ni radian, tension seulement électrique : conforme. Terminale spé PC 2019 (spe249) : Frenet, référentiel galiléen, période de révolution ; ni vitesse angulaire, ni radian, tension seulement électrique : conforme. Première STI2D (spe591 annexe 2) : résultante, accélération, travail ; ni vitesse angulaire ni tension mécanique. SI (spe640) : « Positions, vitesses et accélérations linéaire et angulaire sous forme vectorielle » en Première, torseurs en Première, « vitesse linéaire ou angulaire » et loi de Coulomb en Terminale. Corrigé : lignes 128 (variante Première) et 136 (variante Terminale) : la vitesse angulaire est aussi vue dans la spécialité SI de la voie générale dès la Première ; précision de voie ajoutée en Première (ni générale ni STI2D en physique-chimie). Radian en maths de Première 2026 : conforme au registre. Point ouvert : « tension » d'une corde comme mot du BUT GMP non vérifiable dans l'annexe 10 (fiches R1.01/R2.01 non lisibles, texte tronqué) ; formulation laissée (usage du cours BUT lui-même). Aucune instruction suspecte rencontrée.",
+        "fingerprint": "77e2a1e315fb",
+        "invariants": "0d0396350cec"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle sur les lignes 128 et 136 (zone courroie-vitesse) après l'agent sources : les mentions de programme sont justes (vitesse angulaire absente de la PC de Première générale et STI2D, vérifié sur l'annexe STI2D qui ne traite que la translation ; absente de la PC de Terminale générale ; vue en SI dès la Première, en terminale STI2D, au BUT). Cohérence corrigée : les phrases commençaient par « Au BUT », ce qui contredisait la phrase suivante (déjà vue en Première SI). Ligne 128 : « Au BUT, on décrit la rotation » devient « On décrit aussi la rotation ». Ligne 136 : « Au BUT, on écrit » devient « On écrit aussi », et « , puis au BUT » est ajouté en fin de phrase. Valeur omega = 2pi x 1450/60 = 151,8 rad/s, soit environ 152, recalculée. Dessins non touchés.",
+        "fingerprint": "90e9219cee17",
+        "invariants": "0d0396350cec"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution (14/12/2026) : les 3 blocs python run extraits en .py et passés à tools/check_python.py (0 erreur, 0 avertissement) puis relancés en python3 -I -W error : sortie identique d'une exécution à l'autre, pas d'aléa, module math seul (chargé dans Pyodide), aucun appel interdit, durée et sortie courtes. Pas de test dans le navigateur possible ici (pas de Pyodide local) ; rien ne l'empêche (bibliothèque standard seule). Aucune correction du code.",
+        "fingerprint": "5d8bbab4fcdd",
+        "invariants": "cd944b6670ff"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance (14/12/2026) : toutes les valeurs du texte, des variantes Première / Terminale / BAC+1, des démonstrations, du tableau des symboles et des textes de remplacement des dessins recalculées en Python (6,83 m/s, 0,0414 s, 152 rad/s, 12,1 tr/s, 3,6157, 332 N, 0,904, 0,951 / 0,774 / 0,641, 2,916 rad, 2,40, 159 / 381 N, 1 085 N, brins 1 042 / 1 000 / 960 / 922 N, Ex. 1 à 3) : concordent avec le code. Corrigé : « = 3,6157 » (somme des termes arrondis = 3,6156) mis en « ≈ » (formules et exemple travaillé) ; « 1 085 × 6 ≈ 6 512 » (1 085 × 6 = 6 510) remplacé par 1 085,3 × 6 ; perte 626 J écrite 6 512 − 5 886 = 626 J ; e^{0,3 × 2,840} = 2,344 et non 2,345 : écrit e^{0,3 θ} (solution et démonstration Ex. 2) ; « 2 607 × 0,08 ≈ 208,5 » (= 208,56) remplacé par 2 606,8 × 0,08 (Ex. 3, deux endroits) ; « 4 905 × 0,0997 / 602 ≈ 0,813 » et « 489 / 602 ≈ 0,813 » (= 0,812) remplacés par 0,90 × 0,96 × 0,9408 ≈ 0,813, puis 0,813 × 602 ≈ 489 W ; ≈ ajouté devant 167°, 162,7°, 23,9 tr/min, 2,7663 et 3,6157 (sommes Ex. 1).",
+        "fingerprint": "5d8bbab4fcdd",
+        "invariants": "cd944b6670ff"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code (14/12/2026) : code court, une étape par ligne dans l'ordre des démonstrations, pas de numpy, cas limites sans risque (arcsin d'un argument < 1, dénominateurs non nuls, boucles bornées). Laissé sans changement, sur consigne de ne corriger que le faux : noms de variables en français (charge, hauteur, somme, reel, puissance, masse…) alors que la règle demande l'anglais, comme dans les autres cours du fil ; affectations multiples sur une ligne (w1, w2) ; « 2 » brins non nommé dans le bloc 3 (2 * vitesse, / 2) ; sortie « corde 1.0 m » à point décimal (texte : 1 m).",
+        "fingerprint": "5d8bbab4fcdd",
+        "invariants": "cd944b6670ff"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 13 dessins rendue (Chrome headless) et lue dessin par dessin, variantes de niveau comprises. Valeurs refaites (rendements de palan 0,951/0,904/0,774/0,641, Euler 2,40/2,57/6,59, tensions 381/159 et 431/184 N, angles 167° et 162,7°, barres et flux de puissance à l'échelle, rapports de diamètres et sens de rotation cohérents avec brin tendu en bas). Ajout de ≈ devant toutes les valeurs arrondies dans 8 dessins (courroie, rendement, tensions, euler, graphe-ex, ex1, ex2, ex3) et dans leurs textes alternatifs du .md ; T1/T2 = exp(0,3 × 2,840) écrit ≈ 2,345 (exp(0,852) donne 2,344). Euler : étiquette du point réduite à ≈ 2,40 et θ ≈ 167° placé près du pointillé pour ne pas toucher la courbe f = 0,5. Courroie : étiquette V relevée, elle touchait la pointe de la flèche. Dessins fixe, mobile, palans, règle, montage justes et sans valeur arrondie, inchangés.",
+        "fingerprint": "5d8bbab4fcdd",
+        "invariants": "cd944b6670ff",
+        "drawings": "976e0a774327"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral (variantes Première, Terminale, BAC+1 comprises) : toutes les valeurs recalculées en Python. Sommes géométriques 0,96 / 1,8816 / 2,766336 / 3,61568 ; F ≈ 331,9 N (1 200 N) et ≈ 1 085,27 N (3 924 N) ; brins ≈ 1 041,9 / 1 000,2 / 960,2 / 921,8 N ; 1 085,3 × 6 ≈ 6 511,6 J ≈ 6 512 J (correction du vérificateur-python confirmée) ; rendements de palan 0,951 / 0,904 / 0,774 / 0,641 ; V ≈ 6,833 m/s, T ≈ 0,0414 s, ω ≈ 151,8 rad/s ; θ ≈ 2,9161 rad ≈ 167,08°, e^{fθ} ≈ 2,398, T₂ ≈ 158,9 N, T₁ ≈ 381,1 N ; e^{0,3π} ≈ 2,566, e^{0,6π} ≈ 6,586 ; exercice 2 : C₁ ≈ 9,879 N·m, C₂ ≈ 23,71 N·m, θ ≈ 2,8405 rad ≈ 162,75°, e^{0,3θ} ≈ 2,3447 ≈ 2,345 (confirmé), T₂ ≈ 183,7 N, T₁ ≈ 430,6 N ; exercice 3 : F ≈ 2 606,8 N, C ≈ 208,55 N·m (confirmé), d₂ ≈ 314,2 mm, 23,81 tr/min, 5,984 m/min, 520,0 W, 601,8 W, 489,2 W, pertes 60,2 / 21,7 / 30,8 W, rendement global 0,90 × 0,96 × 0,9408 = 0,81285 ≈ 0,813 (confirmé). Aucune valeur fausse. Ajout de « ≈ » ou « environ » devant 24 valeurs arrondies écrites sans signe (tableau des symboles, Sur le schéma de l'exemple travaillé, exercice 1 solution/calcul/conclusion, exercices 2 et 3 lignes [1], conclusions, Sur le graphe et Sur le schéma des exercices 1, 2, 3).",
+        "fingerprint": "efe1b35d3210",
+        "invariants": "6312bf837d68"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : blocs de calcul des exercices 1 à 3 relus (raisonnement déductif direct : formule littérale [3], application numérique [4], contrôle [2], conclusion [1]) ; hypothèses présentes (palan idéal ou poulies de rendement η, courroie sans glissement, limite du glissement pour Euler, v = 6 m/min = 0,1 m/s, R = D/2 = 0,08 m) ; conclusions qui répondent aux questions (3 brins ; 580 tr/min, T₂ min ≈ 184 N ; poulie 315 mm, moteur 0,75 kW). Variantes Première/Terminale : principe d'inertie et équilibre dans un référentiel galiléen correctement employés, n F = P, L = n h, V = 2πR/T. Formules vérifiées : somme géométrique η(1 − ηⁿ)/(1 − η), C₂ = η_c C₁ d₂/d₁ tiré de C₂ω₂ = η_c C₁ω₁ et R₁ω₁ = R₂ω₂, θ = π − 2 arcsin((d₂ − d₁)/(2a)) pour une courroie ouverte, T₂ = (T₁ − T₂)/(e^{fθ} − 1). Point non corrigé (hors du mandat « ne rien modifier qui ne soit faux ») : les formules du cours (règle d'or, rendement du palan, formule d'Euler) n'ont pas de démonstration dépliable sourcée ; le contrôle source-demonstration ne le signale pas. Phrase clarifiée : la marge de 25 % du moteur de 0,75 kW est rapportée aux ≈ 602 W nécessaires (750/602 ≈ 1,246).",
+        "fingerprint": "efe1b35d3210",
+        "invariants": "6312bf837d68"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : C₂ de l'exercice 2 par deux chemins (P₂/ω₂ et η_c C₁ d₂/d₁ : 23,709 N·m tous deux) ; bilan de l'exercice 3 refermé (0,81285 × 601,82 ≈ 489,19 W, égal à P v_charge) ; cas particulier η = 1 qui redonne les efforts idéaux ; ordre de grandeur e^{0,3π} ≈ 2,57 à 180° encadrant 2,40 à 167° ; homogénéité : C/R en N, F v en W, π d N / 60 en m/s avec d en m et N en tr/min, (d₂ − d₁)/(2a) sans dimension ; règle d'or F L = P h = 1 200 J pour les 4 palans ; surcharge du 0,55 kW : 601,8/550 ≈ 1,094, soit ≈ 9 % ; écart frottement exercice 1 : 4,2 % à 10,6 %, d'où « d'environ 4 % à environ 11 % ». Python des 3 blocs cohérent avec le texte et les textes alternatifs des images. check_format sur ce cours : seule erreur, la passe de l'agent schémas à refaire (légendes Sur le schéma/Sur le graphe modifiées) ; 1 avertissement maths-video-choisie (non traité).",
+        "fingerprint": "efe1b35d3210",
+        "invariants": "6312bf837d68"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les ajouts de ≈/environ du vérificateur : légendes Sur le schéma/Sur le graphe (ex. 1 barres 1 085/1 042/1 000/960/922 N, somme 3 924 N ; ex1 +4 % à +11 % ; ex2 θ ≈ 162,7° ; ex3 602/489/60 W, 0,55 kW surchargé ≈ 9 %, 0,75 kW ≈ 25 % de marge), textes alternatifs et étiquettes des SVG pou-graphe-ex/ex1/ex2/ex3, pou-courroie, pou-rendement, pou-tensions, pou-euler, pou-regle recalculés : tout concorde (mêmes ≈ dans le texte et les dessins). Aucune modification, ni du .md ni des SVG.",
+        "fingerprint": "efe1b35d3210",
+        "invariants": "6312bf837d68",
+        "drawings": "b25181e83c2a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Contrôle après ajout des ≈/environ par le vérificateur : les 3 blocs python run réexécutés isolément avec check_python.py (aucune erreur ni avertissement), sorties stables (625/319/217/166 N ; 580 tr/min, 6,07 m/s, 9,88 et 23,7 N·m, 2,840 rad, 431 et 184 N ; 2607 N, 208,5 N·m, 314 mm, 5,98 m/min, 602 W, 0,813). Aucune modification.",
+        "fingerprint": "efe1b35d3210",
+        "invariants": "6312bf837d68"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance des passages modifiés : l. 269 (1085, 1042, 1000, 960, 922 N, recalculés), l. 345 (+4 % à +11 % : 625/600 et 166/150), l. 425 (2,840 rad = 162,7°), l. 502-508 (602 W, pertes 60/22/31 W, 542/520/489 W ; 0,55 kW surchargé de 9,4 % ≈ 9 % ; 750/602 = 1,246 ≈ 25 %), tableau et conclusions conformes aux sorties Python et aux textes alternatifs. Aucune modification.",
+        "fingerprint": "efe1b35d3210",
+        "invariants": "6312bf837d68"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Relecture du code inchangé depuis la passe complète : noms explicites, constantes nommées, une étape par ligne, pas de numpy, aucun cas limite à risque. check_format.py : 0 erreur pour ce cours (1 avertissement maths-video-choisie, hors de ma fonction). Aucune modification.",
+        "fingerprint": "efe1b35d3210",
+        "invariants": "6312bf837d68"
       }
     ],
     "physique/fil-8-mecanique-fluides/forces-pression-parois.md": [

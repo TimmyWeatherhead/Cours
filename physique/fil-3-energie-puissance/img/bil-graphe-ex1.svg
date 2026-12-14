@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Puissance de coupe Pc et puissance mécanique du moteur Pc / 0,85 en fonction de la vitesse d'avance : à 400 mm/min, Pc = 0,8 kW et le moteur fournit 0,94 kW ; un moteur de 1,1 kW permet d'avancer jusqu'à 467,5 mm/min</title>
+<title id="t">Puissance de coupe Pc et puissance mécanique du moteur Pc / 0,85 en fonction de la vitesse d'avance : à 400 mm/min, Pc = 0,8 kW et le moteur fournit ≈ 0,94 kW ; un moteur de 1,1 kW permet d'avancer jusqu'à 467,5 mm/min</title>
 <rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <line x1="86.0" y1="320.0" x2="624.0" y2="320.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
@@ -47,8 +47,8 @@
 <circle cx="387.1" cy="185.0" r="6" fill="#ea580c"/>
 <circle cx="387.1" cy="161.2" r="6" fill="#2563eb"/>
 <line x1="387.1" y1="320.0" x2="387.1" y2="161.4" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="397.1428571428571" y="203.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">Pc = 0,8 kW</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="377.1428571428571" y="151.37500000000003" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">0,94 kW</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="447" y="203.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">Pc = 0,8 kW</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="377.1428571428571" y="151.37500000000003" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">≈ 0,94 kW</text>
 <circle cx="437.3" cy="134.4" r="6" fill="#dc2626"/>
 <line x1="437.3" y1="320.0" x2="437.3" y2="134.4" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="5 4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="445.2857142857143" y="310.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">467,5</text>
@@ -57,6 +57,6 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="146" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">kc = 2 J/mm³</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="182" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Pc</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="212" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">moteur : Pc / 0,85</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="252" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C = 6,20 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="252" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C ≈ 6,20 N·m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="274" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">à 1 450 tr/min</text>
 </svg>

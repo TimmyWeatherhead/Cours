@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Palan à 4 brins qui lève un moule de 400 kg, poids 3 924 N, avec des poulies de rendement 0,96 : on tire F = 1 085 N au lieu de 981 N ; les quatre brins portent 1 042 N, 1 000 N, 960 N et 922 N, dont la somme vaut 3 924 N ; pour monter de 1,5 m on tire 6 m de corde ; travail fourni 6 512 J, travail utile 5 886 J, rendement 0,904</title>
+<title id="t">Palan à 4 brins qui lève un moule de 400 kg, poids 3 924 N, avec des poulies de rendement 0,96 : on tire F ≈ 1 085 N au lieu de 981 N ; les quatre brins portent ≈ 1 042 N, ≈ 1 000 N, ≈ 960 N et ≈ 922 N, dont la somme vaut 3 924 N ; pour monter de 1,5 m on tire 6 m de corde ; travail fourni ≈ 6 512 J, travail utile 5 886 J, rendement ≈ 0,904</title>
 <rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
@@ -21,7 +21,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="162.5" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">1</text>
 <line x1="260.0" y1="68.0" x2="260.0" y2="192.0" stroke="#92400e" stroke-width="3"/>
 <line x1="260.0" y1="192.0" x2="260.0" y2="234.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ar)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="252.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">F = 1 085 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="252.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">F ≈ 1 085 N</text>
 <rect x="85.0" y="268" width="150.0" height="22" rx="6" fill="#dbeafe" stroke="#1f2937" stroke-width="2.5"/>
 <line x1="160.0" y1="290.0" x2="160.0" y2="304.0" stroke="#1f2937" stroke-width="3"/>
 <rect x="115.0" y="304" width="90" height="44" rx="4" fill="#f3f4f6" stroke="#6b7280" stroke-width="2.5"/>
@@ -41,24 +41,24 @@
 <line x1="417.0" y1="50.0" x2="423.0" y2="50.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="414.0" y="54.0" font-size="12" fill="#374151" text-anchor="end">1 200</text>
 <rect x="464.0" y="74.0" width="58.7" height="226.0" fill="#dc2626" fill-opacity="0.35" stroke="#dc2626" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="493.3333333333333" y="117.95833333333334" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">1 085</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="493.3333333333333" y="117.95833333333334" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 1 085</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="493.3333333333333" y="320.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">F</text>
 <rect x="537.3" y="82.9" width="58.7" height="217.1" fill="#92400e" fill-opacity="0.35" stroke="#92400e" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="566.6666666666666" y="126.91666666666669" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">1 042</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="566.6666666666666" y="126.91666666666669" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 1 042</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="566.6666666666666" y="320.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">brin 1</text>
 <rect x="610.7" y="91.7" width="58.7" height="208.3" fill="#92400e" fill-opacity="0.35" stroke="#92400e" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="135.66666666666666" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">1 000</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="135.66666666666666" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 1 000</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="320.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">brin 2</text>
 <rect x="684.0" y="100.0" width="58.7" height="200.0" fill="#92400e" fill-opacity="0.35" stroke="#92400e" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="713.3333333333333" y="144.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">960</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="713.3333333333333" y="144.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 960</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="713.3333333333333" y="320.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">brin 3</text>
 <rect x="757.3" y="107.9" width="58.7" height="192.1" fill="#92400e" fill-opacity="0.35" stroke="#92400e" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="786.6666666666667" y="151.91666666666669" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">922</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="786.6666666666667" y="151.91666666666669" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 922</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="786.6666666666667" y="320.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">brin 4</text>
 <line x1="420.0" y1="95.6" x2="830.7" y2="95.6" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="834.6666666666666" y="100.625" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">idéal : 981</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="360" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">somme des 4 brins : 3 924 N = P</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="388" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">poulies à 0,96 : chaque poulie retire 4 %</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160" y="400" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">montée 1,5 m, corde tirée 6 m</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="418" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">η = 5 886 J / 6 512 J = 0,904</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640" y="418" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">η ≈ 5 886 J / 6 512 J ≈ 0,904</text>
 </svg>

@@ -19,7 +19,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="802" y="252" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">h = 1,5 m</text>
 <line x1="312.0" y1="175.0" x2="312.0" y2="113.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
 <circle cx="312.0" cy="175.0" r="4.5" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="302" y="139" font-size="16" fill="#ea580c" text-anchor="end" font-weight="bold">F</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="296" y="139" font-size="16" fill="#ea580c" text-anchor="end" font-weight="bold">F</text>
 <line x1="378.0" y1="222.0" x2="378.0" y2="284.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
 <circle cx="378.0" cy="222.0" r="4.5" fill="#7c3aed"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="388" y="280" font-size="16" fill="#7c3aed" text-anchor="start" font-weight="bold">P</text>
