@@ -12,6 +12,7 @@ longer used and which « already written » course does not exist.
 
 from __future__ import annotations
 
+import posixpath
 import re
 import unicodedata
 from dataclasses import dataclass
@@ -19,9 +20,12 @@ from dataclasses import dataclass
 UNCLASSIFIED = 'a-venir-non-classe'
 UNUSED = 'a-venir-classement-inutile'
 MISSING_WRITTEN = 'a-venir-ecrit-introuvable'
+STILL_UPCOMING = 'a-venir-deja-ecrit'
 
 _SECTION_TITLE = re.compile(r'^##[ \t]+(.+?)[ \t]*$')
-_KEY_LINE = re.compile(r'^[-*][ \t]+([^:`]+?)[ \t]*:[ \t]*(.+?)[ \t]*$')
+_KEY_LINE = re.compile(r'^([-*])[ \t]+([^:`]+?)[ \t]*:[ \t]*(.+?)[ \t]*$')
+_LINK_TARGET = re.compile(r'\]\(([^)\s]+)\)')
+_TITLE_SEPARATOR = ' : '
 
 
 @dataclass(frozen=True)
@@ -29,6 +33,7 @@ class UpcomingRules:
     """The marker of the lines, the generated file and its French labels (format-rules.json, « upcoming_courses »)."""
 
     key: str
+    course_key: str
     output: str
     classifications: str
     labels: dict[str, str]
@@ -85,8 +90,8 @@ def read_mentions(text: str, file: str, rules: UpcomingRules) -> tuple[Mention, 
             section = title.group(1)
             continue
         entry = _KEY_LINE.match(line)
-        if entry and plain(entry.group(1)) == marker:
-            mentions.append(Mention(entry.group(2), file, number, section))
+        if entry and plain(entry.group(2)) == marker:
+            mentions.append(Mention(entry.group(3), file, number, section))
     return tuple(mentions)
 
 
@@ -120,6 +125,73 @@ def gather(
 
 def _course_order(course: UpcomingCourse) -> tuple[bool, str, str]:
     return (course.subject == '', plain(course.subject), plain(course.name))
+
+
+Link = tuple[str, str]
+"""A written course: its short title and its path from the root of the repository."""
+
+
+def short_title(title: str) -> str:
+    """The name of a course: its title before « : » (« Loi d'Ohm : tension et courant » → « Loi d'Ohm »)."""
+    return title.split(_TITLE_SEPARATOR, 1)[0].strip()
+
+
+def review_written(
+    courses: tuple[UpcomingCourse, ...],
+    published: dict[str, str],
+) -> tuple[dict[str, tuple[Link, ...]], tuple[Finding, ...]]:
+    """Upcoming courses that are written now: by the classification, or a published course of the same name.
+
+    « published » maps the path of each course of the site to its title. The
+    result gives, per upcoming course, the links that must replace its
+    « à venir » lines, and one finding each: the course must be linked.
+    """
+    by_name: dict[str, list[str]] = {}
+    for path, title in sorted(published.items()):
+        by_name.setdefault(plain(short_title(title)), []).append(path)
+    links: dict[str, tuple[Link, ...]] = {}
+    findings: list[Finding] = []
+    for course in courses:
+        paths = [path for path in course.written if path in published]
+        paths += [path for path in by_name.get(plain(course.name), []) if path not in paths]
+        if not paths:
+            continue
+        links[course.name] = tuple((short_title(published[path]), path) for path in paths)
+        findings.append(Finding(STILL_UPCOMING, f'« {course.name} » est écrit ({", ".join(paths)}) mais encore annoncé « à venir » : lancer python3 tools/upcoming_courses.py --link'))
+    return links, tuple(findings)
+
+
+def link_written(text: str, file: str, links: dict[str, tuple[Link, ...]], rules: UpcomingRules) -> str:
+    """Replaces each « - à venir : Nom » line of a written course by one « - cours : [titre](chemin) » line per course.
+
+    Paths are written from the folder of the file (from the root for
+    metiers.md); a link already in the same « ## » section is not doubled.
+    """
+    marker = plain(rules.key)
+    wanted = {plain(name): value for name, value in links.items()}
+    folder = posixpath.dirname(file)
+    lines = text.split('\n')
+    section = 0
+    present: dict[int, set[str]] = {}
+    for line in lines:
+        if _SECTION_TITLE.match(line):
+            section += 1
+        present.setdefault(section, set()).update(_LINK_TARGET.findall(line))
+    section = 0
+    result: list[str] = []
+    for line in lines:
+        if _SECTION_TITLE.match(line):
+            section += 1
+        entry = _KEY_LINE.match(line)
+        if not (entry and plain(entry.group(2)) == marker and plain(entry.group(3)) in wanted):
+            result.append(line)
+            continue
+        for title, path in wanted[plain(entry.group(3))]:
+            target = posixpath.relpath(path, folder) if folder else path
+            if target not in present[section]:
+                result.append(f'{entry.group(1)} {rules.course_key} : [{title}]({target})')
+                present[section].add(target)
+    return '\n'.join(result)
 
 
 def render(courses: tuple[UpcomingCourse, ...], rules: UpcomingRules) -> str:
