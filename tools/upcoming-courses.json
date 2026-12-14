@@ -1,7 +1,6 @@
 {
   "$comment": "Classement des cours annoncés « - à venir : Nom » (tools/upcoming_courses.py) : matière (nom d'un index.md), classe (une des classes de index.md) et, s'il y en a, les cours du dépôt qui semblent déjà les traiter. Matières et classes proposées le 2026-12-14, à valider par Timmy.",
   "courses": [
-    {"name": "Électricité, lois de base", "subject": "Physique", "grade": "Seconde", "written": ["physique/fil-5-electricite-signaux/circuits-electriques-simples.md", "physique/fil-5-electricite-signaux/tension-courant-ohm.md"]},
     {"name": "Sécurité des machines et marquage CE", "subject": "Conception industrielle", "grade": "BAC+2"},
     {"name": "AMDEC procédé et machine", "subject": "Conception industrielle", "grade": "BAC+2"},
     {"name": "Rentabilité d'un investissement (coût global, temps de retour, VAN)", "subject": "Management de projet", "grade": "BAC+2"},
