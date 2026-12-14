@@ -11,7 +11,7 @@
 <line x1="234.0" y1="349.0" x2="234.0" y2="199.0" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
 <circle cx="234.0" cy="199" r="4.5" fill="#ea580c"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="244.0" y="343.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">F = 7500 N (vérin)</text>
-<line x1="630.0" y1="190.0" x2="630.0" y2="239.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<line x1="630.0" y1="190.0" x2="630.0" y2="230.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
 <circle cx="630.0" cy="190.0" r="4.5" fill="#7c3aed"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="635.0" y="292" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">charge 2000 N</text>
 <line x1="90.0" y1="190.0" x2="90.0" y2="300.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>

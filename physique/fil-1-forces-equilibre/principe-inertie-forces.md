@@ -15,11 +15,33 @@ resume: Dans le référentiel terrestre, un système soumis à des forces qui se
 
 Décrire un mouvement suppose d'abord de préciser **ce que l'on étudie** et **par rapport à quoi**.
 
+<!-- zone-niveau systeme-referentiel : 3ème → Seconde -->
+::: niveau 3ème
+Le **système** est l'objet que l'on étudie, comme en 3ème avec le diagramme objet-interaction : ici, par exemple, la pièce de 25 kg poussée par le vérin.
+
+Pour simplifier, on peut remplacer cette pièce par **un seul point** qui porte toute sa masse : un point de 25 kg. On oublie sa forme et sa taille, on ne garde que sa position. Ce n'est pas encore au programme de 3ème : en Seconde, ce point s'appellera un **point matériel**.
+
+Un mouvement se décrit toujours **par rapport à un objet de référence**. Un passager assis dans un train est immobile par rapport à son siège, mais il avance par rapport au quai : c'est la relativité du mouvement, vue au collège. À l'atelier, on décrit les mouvements par rapport au sol, aux bâtis et aux murs. En Seconde, cet objet de référence s'appellera le **référentiel**, ici le **référentiel terrestre**.
+:::
+
+::: niveau Seconde
 On appelle **système** l'objet étudié ; en Seconde, on le modélise par un **point matériel**, un point unique auquel on attribue toute la masse.
 
 On appelle **référentiel** l'objet de référence par rapport auquel on décrit le mouvement. Pour les machines d'un atelier, on choisit le **référentiel terrestre** : le sol, les bâtis, les murs.
+:::
 
+<!-- zone-niveau vecteur-vitesse : 3ème → Seconde -->
+::: niveau 3ème
+Au collège, on a vu qu'une vitesse a une **direction**, un **sens** et une **valeur**. Sa valeur se calcule en divisant la distance parcourue par la durée du trajet, $v = \dfrac{d}{t}$, et s'exprime en mètres par seconde (m/s).
+
+On peut donc la dessiner comme une force : une **flèche** qui part de l'objet, dans la direction et le sens où il avance, et d'autant plus longue que l'objet va vite. Pour la caisse que le palan descend, la flèche de la vitesse est verticale, vers le bas. En Seconde, cette flèche s'appellera le **vecteur vitesse**, noté $\vec{v}$.
+
+Un mouvement est **rectiligne uniforme** quand l'objet avance en ligne droite et que la valeur de sa vitesse ne change pas : la flèche garde la même direction, le même sens et la même longueur. Sur une suite de photos prises toutes les 0,2 s, l'objet parcourt alors la même distance entre deux photos.
+:::
+
+::: niveau Seconde
 À chaque instant, la vitesse du système est décrite par un **vecteur vitesse** $\vec{v}$, tangent à la trajectoire, orienté dans le sens du mouvement, de valeur $v$ en m/s. Un mouvement dont la trajectoire est une droite et la valeur de la vitesse constante est dit **rectiligne uniforme** : le vecteur vitesse ne change ni de direction ni de valeur.
+:::
 
 ::: facile
 Le **système** est l'objet étudié.
@@ -33,9 +55,29 @@ Il montre le sens du mouvement et la vitesse.
 
 On croit spontanément qu'un objet qui avance a besoin d'une force pour continuer d'avancer. C'est une idée fausse, que Galilée puis Newton ont corrigée. Une pièce lancée sur une glace parfaite continuerait tout droit, à la même vitesse, sans que rien ne la pousse ; si un chariot finit par s'arrêter, c'est que des frottements le freinent.
 
-Le **principe d'inertie** s'énonce ainsi : dans le référentiel terrestre, si les forces qui s'exercent sur un système **se compensent**, alors ce système est **immobile** ou en **mouvement rectiligne uniforme**, et réciproquement. L'objet immobile étudié en 3ème n'est donc qu'un cas particulier, celui d'une vitesse nulle.
+<!-- zone-niveau principe-inertie : 3ème → Seconde -->
+::: niveau 3ème
+En 3ème, on a vu qu'un objet **immobile** subit des forces qui **se compensent** : une pièce posée sur une table subit son poids, vers le bas, et la réaction de la table, vers le haut, de même valeur.
 
+La règle va plus loin : un objet qui avance **en ligne droite à vitesse constante** subit lui aussi des forces qui se compensent. Le vérin pousse la pièce de 25 kg à vitesse constante avec une force de 30 N vers l'avant ; le plan la freine avec un frottement de 30 N vers l'arrière. Verticalement, le poids, $25 \times 9{,}81 \approx 245{,}3$ N, est compensé par la réaction du plan, elle aussi d'environ 245,3 N.
+
+La règle marche aussi dans l'autre sens : si les forces se compensent, l'objet reste immobile ou garde un mouvement en ligne droite à vitesse constante. Cette règle n'est pas encore énoncée en 3ème : en Seconde, elle s'appellera le **principe d'inertie**, et on précisera qu'elle s'applique aux mouvements décrits par rapport au sol (le référentiel terrestre).
+:::
+
+::: niveau Seconde
+Le **principe d'inertie** s'énonce ainsi : dans le référentiel terrestre, si les forces qui s'exercent sur un système **se compensent**, alors ce système est **immobile** ou en **mouvement rectiligne uniforme**, et réciproquement. L'objet immobile étudié en 3ème n'est donc qu'un cas particulier, celui d'une vitesse nulle.
+:::
+
+<!-- zone-niveau contraposee-inertie : 3ème → Seconde -->
+::: niveau 3ème
+On se sert très souvent de la même règle **retournée** : si la vitesse d'un objet change (il accélère, ralentit ou tourne), alors les forces qu'il subit **ne se compensent pas**.
+
+Exemple : une caisse de 40 kg a un poids de $40 \times 9{,}81 = 392{,}4$ N. Si le câble du palan ne la retient plus qu'avec 300 N, il reste $392{,}4 - 300 = 92{,}4$ N vers le bas que rien ne compense : la descente accélère. En Seconde, cette façon de retourner une règle s'appellera la **contraposée**.
+:::
+
+::: niveau Seconde
 On utilise très souvent la **contraposée** de ce principe : si le vecteur vitesse d'un système varie (le système accélère, ralentit ou change de direction), alors les forces qui s'exercent sur lui **ne se compensent pas**.
+:::
 
 ::: facile
 Les forces se compensent.
@@ -60,7 +102,7 @@ On prend une photo de l'objet toutes les 0,2 s.
 Cette suite de photos est une **chronophotographie**.
 Les points ont le même écart : la vitesse reste la même.
 Les écarts grandissent : la vitesse augmente.
-Alors les forces se compensent mal.
+Alors les forces ne se compensent pas.
 :::
 
 ## Le schéma des forces en quatre gestes
@@ -114,18 +156,20 @@ $$F_x = F \cos \alpha$$
 
 $$F_y = F \sin \alpha$$
 
+Ce calcul va plus loin que le programme de physique-chimie de Seconde, qui demande seulement de représenter qualitativement la force exercée par un support. Il emprunte aux mathématiques la trigonométrie du triangle rectangle, vue en 3ème.
+
 **Ce que cela représente.**
 
 - **Données.** Une poussée $F$ de 250 N, inclinée de 20° sur l'horizontale.
 - **Méthode.** $F$ est l'hypoténuse du triangle rectangle : $F_x = F \cos \alpha$ (côté adjacent) et $F_y = F \sin \alpha$ (côté opposé).
-- **Résultat.** $F_x = 234{,}9$ N et $F_y = 85{,}5$ N, d'après les calculs ci-dessous.
+- **Résultat.** $F_x \approx 234{,}9$ N et $F_y \approx 85{,}5$ N, d'après les calculs ci-dessous.
 - **Interprétation.** C'est la [trigonométrie du triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) vue en 3ème, appliquée à une force.
 
-$$F_x = 250 \times \cos 20° = 250 \times 0{,}940 = 234{,}9 \text{ N}$$
+$$F_x = 250 \times \cos 20° \approx 250 \times 0{,}9397 \approx 234{,}9 \text{ N}$$
 
-$$F_y = 250 \times \sin 20° = 250 \times 0{,}342 = 85{,}5 \text{ N}$$
+$$F_y = 250 \times \sin 20° \approx 250 \times 0{,}3420 \approx 85{,}5 \text{ N}$$
 
-![La poussée F = 250 N inclinée de 20° remplacée par Fx = 234,9 N horizontale et Fy = 85,5 N verticale ; le triangle rectangle de côtés adjacent et opposé](img/ine-decomp.svg)
+![La poussée F = 250 N inclinée de 20° remplacée par Fx ≈ 234,9 N horizontale et Fy ≈ 85,5 N verticale ; le triangle rectangle de côtés adjacent et opposé](img/ine-decomp.svg)
 
 ## L'équilibre sur deux axes
 
@@ -153,7 +197,9 @@ flowchart TB
 
 En 3ème, l'équilibre concernait les objets immobiles. Ce cours l'étend aux objets qui avancent **à vitesse constante** : un convoyeur, un palan qui monte régulièrement, un chariot poussé sans à-coups. Il ajoute aussi un outil décisif : la décomposition d'une force inclinée, qui vient de la [trigonométrie du triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md).
 
-En Première, les [lois de Newton](lois-newton-equilibre.md) diront ce qui se passe quand les forces ne se compensent pas : la force qui reste fixe l'accélération. En Terminale, le [frottement](frottement-adherence.md) cessera d'être une force inconnue quelconque : il aura une limite, qui décide si une pièce glisse ou non.
+Le frottement n'est pas une notion du programme de physique-chimie de Seconde. On le traite ici comme une force de contact inconnue, que le principe d'inertie permet de calculer.
+
+En Première, les [lois de Newton](lois-newton-equilibre.md) diront ce qui se passe quand les forces ne se compensent pas : la force qui reste fixe la variation de la vitesse. Le cours de Terminale sur le [frottement](frottement-adherence.md) montrera que le frottement ne peut pas dépasser une valeur limite, qui décide si une pièce glisse ou non. Ce modèle, la loi de Coulomb, n'est pas au programme de physique-chimie du lycée : il est étudié en Terminale dans la spécialité sciences de l'ingénieur.
 
 # Exemple travaillé
 
@@ -173,9 +219,9 @@ $$F - f = 0 \quad \Rightarrow \quad f = F = 30 \text{ N}$$
 
 Sur l'axe vertical :
 
-$$R - P = 0 \quad \Rightarrow \quad R = P = 245{,}3 \text{ N}$$
+$$R - P = 0 \quad \Rightarrow \quad R = P \approx 245{,}3 \text{ N}$$
 
-![La pièce de 25 kg et ses quatre forces : F = 30 N du vérin vers l'avant, f = 30 N de frottement vers l'arrière, P = 245,3 N vers le bas, R = 245,3 N vers le haut](img/ine-graphe-ex.svg)
+![La pièce de 25 kg et ses quatre forces : F = 30 N du vérin vers l'avant, f = 30 N de frottement vers l'arrière, P ≈ 245,3 N vers le bas, R ≈ 245,3 N vers le haut](img/ine-graphe-ex.svg)
 
 **Sur le schéma.**
 
@@ -281,21 +327,21 @@ Un opérateur pousse un chariot de 150 kg avec une force de 250 N, inclinée de 
 
 1. Avec la décomposition :
 
-   $$F_x = 250 \times \cos 20° = 234{,}9 \text{ N}$$
+   $$F_x = 250 \times \cos 20° \approx 234{,}9 \text{ N}$$
 
-   $$F_y = 250 \times \sin 20° = 85{,}5 \text{ N, vers le bas}$$
+   $$F_y = 250 \times \sin 20° \approx 85{,}5 \text{ N, vers le bas}$$
 
 2. Sur l'axe horizontal, à vitesse constante, le frottement compense la composante horizontale :
 
-   $$f = F_x = 234{,}9 \text{ N}$$
+   $$f = F_x \approx 234{,}9 \text{ N}$$
 
 3. Sur l'axe vertical, le sol porte le poids **et** la composante verticale de la poussée :
 
    $$P = 150 \times 9{,}81 = 1\,471{,}5 \text{ N}$$
 
-   $$R = P + F_y = 1\,471{,}5 + 85{,}5 = 1\,557{,}0 \text{ N}$$
+   $$R = P + F_y \approx 1\,471{,}5 + 85{,}5 \approx 1\,557{,}0 \text{ N}$$
 
-4. En poussant vers le bas, on appuie le chariot contre le sol : la réaction augmente, et avec elle les frottements des roues. En tirant vers le haut, on soulage au contraire le sol. Le cours de Terminale chiffrera cet effet avec la [loi du frottement](frottement-adherence.md).
+4. En poussant vers le bas, on appuie le chariot contre le sol : la réaction augmente, et avec elle les frottements des roues. En tirant vers le haut, on soulage au contraire le sol. Le cours de Terminale chiffrera cet effet avec la [loi du frottement](frottement-adherence.md) (loi de Coulomb), hors programme de physique-chimie du lycée mais étudiée en Terminale en sciences de l'ingénieur.
 
 ::: demonstration
 
@@ -307,11 +353,13 @@ Un opérateur pousse un chariot de 150 kg avec une force de 250 N, inclinée de 
 
 **Étape 1, coordonnées de la poussée.**
 
-$$F_x = F \cos \alpha = 250 \times \cos 20° = 234{,}9 \text{ N}$$
+$$F_x = F \cos \alpha = 250 \times \cos 20° \approx 234{,}9 \text{ N}$$
 
-Pour la composante verticale, le signe moins vient du sens de la poussée, vers le bas :
+La composante verticale a pour valeur :
 
-$$F_y = -F \sin \alpha = -250 \times \sin 20° = -85{,}5 \text{ N}$$
+$$F_y = F \sin \alpha = 250 \times \sin 20° \approx 85{,}5 \text{ N}$$
+
+La poussée est dirigée vers le bas : sur l'axe $y$, orienté vers le haut, sa coordonnée vaut $-F_y$.
 
 **Étape 2, principe d'inertie sur $x$.**
 
@@ -319,29 +367,29 @@ $$F_x - f = 0$$
 
 On ajoute $f$ aux deux membres, puis on remplace $F_x$ par $F \cos \alpha$ :
 
-$$f = F_x = F \cos \alpha = 234{,}9 \text{ N}$$
+$$f = F_x = F \cos \alpha \approx 234{,}9 \text{ N}$$
 
-**Étape 3, principe d'inertie sur $y$.**
+**Étape 3, principe d'inertie sur $y$.** Les coordonnées sur $y$ valent $R$, $-P$ et $-F_y$ ; le frottement, horizontal, n'en a pas :
 
-$$R - P + F_y = 0$$
+$$R - P - F_y = 0$$
 
 :::: calcul Réaction du sol
-- [3] On isole $R$ : on ajoute $P$ et on retranche $F_y$ aux deux membres :
+- [3] On isole $R$ : on ajoute $P$ et $F_y$ aux deux membres :
 
-  $$R = P - F_y$$
+  $$R = P + F_y$$
 
-- [4] On remplace $P$ par $m \, g$ et $F_y$ par $-F \sin \alpha$ ; moins par moins donne plus.
+- [4] On remplace $P$ par $m \, g$ et $F_y$ par $F \sin \alpha$.
 - [2] La réaction du sol s'écrit :
 
-  $$R = m \, g - (-F \sin \alpha) = m \, g + F \sin \alpha$$
+  $$R = m \, g + F \sin \alpha$$
 
 - [1] Application numérique :
 
-  $$R = 150 \times 9{,}81 + 85{,}5 = 1\,557{,}0 \text{ N}$$
+  $$R = 150 \times 9{,}81 + 250 \times \sin 20° \approx 1\,471{,}5 + 85{,}5 \approx 1\,557{,}0 \text{ N}$$
 
 ::::
 
-**Conclusion.** $f = 234{,}9$ N et $R = 1\,557{,}0$ N : en poussant vers le bas, l'opérateur appuie le chariot sur le sol.
+**Conclusion.** $f \approx 234{,}9$ N et $R \approx 1\,557{,}0$ N : en poussant vers le bas, l'opérateur appuie le chariot sur le sol.
 
 :::
 
@@ -349,19 +397,20 @@ $$R - P + F_y = 0$$
 from math import cos, sin, radians
 m, g, F, a = 150, 9.81, 250, radians(20)
 P = m * g
-Fx, Fy = F * cos(a), -F * sin(a)   # poussée vers l'avant et vers le bas
+Fx = F * cos(a)                     # vers l'avant
+Fy = F * sin(a)                     # vers le bas
 f = Fx                              # équilibre sur x
-R = P - Fy                          # équilibre sur y
+R = P + Fy                          # équilibre sur y : R - P - Fy = 0
 print(f"Fx = {Fx:.1f} N ; Fy = {Fy:.1f} N")
 print(f"f = {f:.1f} N ; P = {P:.1f} N ; R = {R:.1f} N")
 ```
 
-![Chariot de 150 kg, toutes les flèches à l'échelle 1 cm pour 125 N : F = 250 N inclinée de 20°, f = 234,9 N, P = 1 471,5 N, R = 1 557,0 N](img/ine-graphe-ex2.svg)
+![Chariot de 150 kg, toutes les flèches à l'échelle 1 cm pour 125 N : F = 250 N inclinée de 20°, f ≈ 234,9 N, P = 1 471,5 N, R ≈ 1 557,0 N](img/ine-graphe-ex2.svg)
 
 **Sur le schéma.**
 
 - **Échelle.** Toutes les flèches sont à la même échelle.
-- **Verticale.** La réaction $R$ est un peu plus longue que le poids $P$ : la différence, 85,5 N, est la composante verticale de la poussée.
+- **Verticale.** La réaction $R$ est un peu plus longue que le poids $P$ : la différence, ≈ 85,5 N, est la composante verticale de la poussée.
 - **Horizontale.** Le frottement $f$, très court à côté du poids, a la même longueur que la composante horizontale de $F$.
 - **Interprétation.** Sur chaque axe, les forces forment une paire qui se compense.
 
@@ -384,9 +433,9 @@ Entre une presse et un poste de contrôle, les pièces de 2 kg descendent par un
 
    $$P = 2 \times 9{,}81 = 19{,}62 \text{ N}$$
 
-   $$P_{\text{le long}} = P \sin 10° = 19{,}62 \times 0{,}174 = 3{,}41 \text{ N, vers le bas de la pente}$$
+   $$P_{\text{le long}} = P \sin 10° \approx 19{,}62 \times 0{,}1736 \approx 3{,}41 \text{ N, vers le bas de la pente}$$
 
-   $$P_{\text{perpendiculaire}} = P \cos 10° = 19{,}62 \times 0{,}985 = 19{,}32 \text{ N, contre la glissière}$$
+   $$P_{\text{perpendiculaire}} = P \cos 10° \approx 19{,}62 \times 0{,}9848 \approx 19{,}32 \text{ N, contre la glissière}$$
 
 3. La pièce glisse à vitesse constante : les forces se compensent sur chaque axe. Le long de la pente :
 
@@ -400,7 +449,7 @@ Entre une presse et un poste de contrôle, les pièces de 2 kg descendent par un
 
    $$\frac{f}{P} = \sin 10° \approx 0{,}17$$
 
-   Le frottement ne vaut que 17 % du poids. Si la glissière était plus lisse, la pièce accélérerait et arriverait trop vite au poste de contrôle ; plus rugueuse, elle s'arrêterait en route.
+   Le frottement ne vaut que ≈ 17 % du poids. Si la glissière était plus lisse, la pièce accélérerait et arriverait trop vite au poste de contrôle ; plus rugueuse, elle s'arrêterait en route.
 
 ::: demonstration
 
@@ -410,7 +459,7 @@ Entre une presse et un poste de contrôle, les pièces de 2 kg descendent par un
 
 **Repère lié à la pente.** Axe $x$ le long de la glissière, vers le bas de la pente ; axe $y$ perpendiculaire, vers l'extérieur.
 
-**Étape 1, coordonnées des forces.**
+**Étape 1, coordonnées des forces.** Le poids est perpendiculaire à l'horizontale et l'axe $y$ à la pente : l'angle entre $\vec{P}$ et l'axe $y$ vaut donc $\alpha$ (angles à côtés perpendiculaires). La composante de $\vec{P}$ sur $y$ est le côté adjacent ($P \cos \alpha$), celle sur $x$ le côté opposé ($P \sin \alpha$).
 
 $$\vec{P} \begin{pmatrix} P \sin \alpha \\ -P \cos \alpha \end{pmatrix} \qquad \vec{R} \begin{pmatrix} 0 \\ R \end{pmatrix} \qquad \vec{f} \begin{pmatrix} -f \\ 0 \end{pmatrix}$$
 
@@ -433,7 +482,7 @@ $$\vec{P} + \vec{R} + \vec{f} = \vec{0}$$
 
 - [1] Application numérique :
 
-  $$f = 2 \times 9{,}81 \times \sin 10° = 3{,}41 \text{ N} \qquad R = 2 \times 9{,}81 \times \cos 10° = 19{,}32 \text{ N}$$
+  $$f = 2 \times 9{,}81 \times \sin 10° \approx 3{,}41 \text{ N} \qquad R = 2 \times 9{,}81 \times \cos 10° \approx 19{,}32 \text{ N}$$
 
 ::::
 
@@ -445,7 +494,7 @@ $P$ est un facteur commun non nul : on simplifie par $P$.
 
 $$\frac{f}{P} = \sin \alpha = \sin 10° \approx 0{,}17$$
 
-**Conclusion.** $f \approx 3{,}4$ N et $R \approx 19{,}3$ N ; le frottement vaut 17 % du poids, quelle que soit la masse.
+**Conclusion.** $f \approx 3{,}4$ N et $R \approx 19{,}3$ N ; le frottement vaut ≈ 17 % du poids, quelle que soit la masse.
 
 :::
 
@@ -458,11 +507,11 @@ R = P * cos(a)   # équilibre perpendiculairement à la pente
 print(f"P = {P:.2f} N ; f = {f:.2f} N ; R = {R:.2f} N ; f/P = {f / P:.2f}")
 ```
 
-![Les forces sur la pièce dans la glissière : P = 19,6 N vertical, décomposé en 3,4 N le long de la pente et 19,3 N perpendiculairement ; f = 3,4 N vers le haut de la pente ; R = 19,3 N perpendiculaire à la glissière](img/ine-graphe-ex3.svg)
+![Les forces sur la pièce dans la glissière : P ≈ 19,6 N vertical, décomposé en ≈ 3,4 N le long de la pente et ≈ 19,3 N perpendiculairement ; f ≈ 3,4 N vers le haut de la pente ; R ≈ 19,3 N perpendiculaire à la glissière](img/ine-graphe-ex3.svg)
 
 **Sur le schéma.**
 
-- **Pointillés violets.** Les composantes du poids : 3,4 N le long de la pente, 19,3 N contre la glissière.
+- **Pointillés violets.** Les composantes du poids : ≈ 3,4 N le long de la pente, ≈ 19,3 N contre la glissière.
 - **Flèche rouge.** Le frottement a la même longueur que la petite composante et le sens opposé.
 - **Flèche orange.** La réaction a la même longueur que la grande composante.
 - **Interprétation.** Avec des axes collés à la pente, l'équilibre se lit en deux paires, comme sur le plan horizontal.

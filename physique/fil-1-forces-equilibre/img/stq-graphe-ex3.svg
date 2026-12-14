@@ -31,11 +31,11 @@
 <line x1="860.0" y1="282.5" x2="860.0" y2="250.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
 <circle cx="860" cy="250" r="4.5" fill="#2563eb"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="860" y="302.5" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">130 N</text>
-<line x1="754.0" y1="315.0" x2="754.0" y2="250.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
-<circle cx="754" cy="250" r="4.5" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="754" y="335.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">260 N</text>
-<line x1="726.0" y1="96.0" x2="726.0" y2="226.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716" y="110.0" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">520 N</text>
+<line x1="740.0" y1="315.0" x2="740.0" y2="250.0" stroke="#2563eb" stroke-width="3.5" marker-end="url(#ab)"/>
+<circle cx="740" cy="250" r="4.5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740" y="335.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">260 N</text>
+<line x1="740.0" y1="96.0" x2="740.0" y2="226.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730" y="110.0" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">520 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="375" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">forces : 1 cm pour 80 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735" y="400" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">130 + 130 + 260 = 520 N ✓</text>
 </svg>
