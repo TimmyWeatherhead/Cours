@@ -1545,7 +1545,28 @@
       "guide-redaction/*.md"
     ],
     "not_prompts": [
-      "index.md"
+      "index.md",
+      "cours-a-venir.md"
     ]
+  },
+  "upcoming_courses": {
+    "$comment": "Cours à venir : chaque ligne « - à venir : Nom » d'un fichier .md (hors skipped_folders) annonce un cours pas encore écrit. tools/upcoming_courses.py les regroupe, ajoute matière et classe depuis le fichier de classement et écrit la liste (contrôlée en CI par --check).",
+    "key": "à venir",
+    "output": "guide-redaction/cours-a-venir.md",
+    "classifications": "tools/upcoming-courses.json",
+    "labels": {
+      "title": "Cours à venir",
+      "intro": "Liste générée par `python3 tools/upcoming_courses.py` depuis les lignes « - à venir : Nom » des fichiers .md du dépôt. Ne pas la modifier à la main : la matière, la classe et les cours peut-être déjà écrits viennent de `tools/upcoming-courses.json`.",
+      "count": "**{courses} cours à venir**, cités {mentions} fois.",
+      "course": "Cours à venir",
+      "grade": "Classe",
+      "cited_by": "Cité par",
+      "line": "ligne",
+      "written_title": "Peut-être déjà écrits",
+      "written_intro": "Ces cours sont encore annoncés « à venir », mais un cours du dépôt semble les traiter : remplacer la ligne « à venir » par un lien « cours » si c'est bien le cas.",
+      "written": "Cours existants",
+      "unclassified": "À classer",
+      "none": "Aucun cours à venir."
+    }
   }
 }

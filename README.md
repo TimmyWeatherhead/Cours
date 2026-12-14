@@ -42,6 +42,8 @@ Le vérificateur contrôle la classe des cours, le format du glossaire et le tit
 
 Le vérificateur contrôle ce fichier (codes `metier-*`) : genre du titre, clés permises, famille des fonctions, classe visée connue, liens vers des cours existants, entrée sans cours, doublons.
 
+Les cours annoncés `- à venir : Nom` (dans `metiers.md` ou dans n'importe quel cours) sont regroupés dans [`guide-redaction/cours-a-venir.md`](guide-redaction/cours-a-venir.md) par `python3 tools/upcoming_courses.py` (ajouter `--copy-to <chemin>` pour en écrire aussi une copie, par exemple dans le dossier « nouveaux cours à valider »). La matière, la classe et les cours qui semblent déjà les traiter sont dans `tools/upcoming-courses.json` ; la CI échoue si un cours à venir n'y est pas classé ou si la liste n'est pas à jour.
+
 ## Règles de code des outils
 
 Les outils du dépôt (`tools/`) suivent les mêmes règles que le site :
