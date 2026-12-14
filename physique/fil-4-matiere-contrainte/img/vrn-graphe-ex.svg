@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Vérin de diamètre 50 mm alimenté à 6 bar sur la face pleine : la pression de 0,6 N/mm² agit sur 1 963,5 mm², la tige sort avec une force de 1 178 N</title>
+<title id="t">Vérin de diamètre 50 mm alimenté à 6 bar sur la face pleine : la pression de 0,6 N/mm² agit sur ≈ 1 963,5 mm², la tige sort avec une force de ≈ 1 178 N</title>
 <rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <rect x="80" y="120" width="210" height="110" fill="#bae6fd"/>
@@ -16,7 +16,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185" y="82" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">p = 6 bar</text>
 <line x1="610.0" y1="175.0" x2="710.0" y2="175.0" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#av)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710" y="157" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">F ≈ 1 178 N</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185" y="262" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">S = 1 963,5 mm²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185" y="262" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">S ≈ 1 963,5 mm²</text>
 <rect x="80" y="290" width="760" height="50" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="321" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">6 bar = 0,6 N/mm²   ·   F = 0,6 × 1 963,5 ≈ 1 178 N   ·   soit le poids d'environ 120 kg</text>
 </svg>

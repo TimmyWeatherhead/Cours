@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Forces des deux vérins à 6 bar : Ø 50 mm, sortie 1 178 N et rentrée 990 N, à peine au-dessus des 981 N demandés ; Ø 63 mm, sortie 1 870 N et rentrée 1 682 N, avec une marge de 71 %</title>
+<title id="t">Forces des deux vérins à 6 bar : Ø 50 mm, sortie ≈ 1 178 N et rentrée ≈ 990 N, à peine au-dessus des 981 N demandés ; Ø 63 mm, sortie ≈ 1 870 N et rentrée ≈ 1 682 N, avec une marge de ≈ 71 %</title>
 <rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400" y="30" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Forces à 6 bar (tige Ø 20 mm)</text>
 <rect x="120" y="166.8" width="100" height="153.2" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="156.847" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1 178 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="156.847" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 1 178 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170" y="342" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 50 sortie</text>
 <rect x="270" y="191.4" width="100" height="128.6" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320" y="181.352" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">990 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320" y="181.352" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">≈ 990 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320" y="342" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 50 rentrée</text>
 <rect x="450" y="76.9" width="100" height="243.1" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500" y="66.86099999999999" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1 870 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500" y="66.86099999999999" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 1 870 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500" y="342" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 63 sortie</text>
 <rect x="600" y="101.4" width="100" height="218.6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650" y="91.35299999999998" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">1 682 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650" y="91.35299999999998" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">≈ 1 682 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650" y="342" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 63 rentrée</text>
 <line x1="100.0" y1="192.5" x2="760.0" y2="192.5" stroke="#ea580c" stroke-width="2" stroke-dasharray="8 5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="92" y="188.47" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">besoin</text>
@@ -22,6 +22,6 @@
 <rect x="770" y="110" width="140" height="150" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840" y="140" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">marge en</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840" y="160" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">rentrée</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840" y="196" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">Ø 50 : 0,9 %</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840" y="230" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">Ø 63 : 71 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840" y="196" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">Ø 50 : ≈ 0,9 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840" y="230" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">Ø 63 : ≈ 71 %</text>
 </svg>

@@ -11,11 +11,35 @@ resume: Un ressort s'allonge proportionnellement à la force, F = k × ΔL. Une 
 
 # Ce que la notion représente
 
+**Place dans les programmes.** Dans la voie générale, le programme de physique-chimie de Première étudie la pression et les forces pressantes, $P = F / S$, mais ni la loi de Hooke, ni la contrainte, ni la déformation, ni l'essai de traction. Ces notions figurent dans l'enseignement technologique de la série STI2D : contrainte normale, déformation et loi de Hooke en traction simple, module d'Young, limite élastique. Ce cours les présente en avance pour la voie générale ; la résistance des matériaux du BUT les reprend.
+
 ## Le ressort et la loi de Hooke
 
+<!-- zone-niveau loi-de-hooke : 3ème → Première -->
+::: niveau 3ème
+On suspend un ressort et on y accroche des masses. Chaque masse est attirée par la Terre : son **poids** vaut $P = m \times g$, avec $g = 9{,}81$ N/kg. On mesure l'**allongement** du ressort, c'est-à-dire sa longueur avec la masse moins sa longueur à vide.
+
+| Masse accrochée | 2 kg | 3 kg |
+|---|---|---|
+| Poids (force qui tire le ressort) | $2 \times 9{,}81 = 19{,}62$ N | $3 \times 9{,}81 = 29{,}43$ N |
+| Allongement du ressort | 40 mm | 60 mm |
+
+Le poids passe de 19,62 N à 29,43 N : il est multiplié par 1,5. L'allongement passe de 40 mm à 60 mm : il est multiplié par 1,5, lui aussi. Ce tableau est un tableau de proportionnalité, comme en mathématiques : l'allongement est **proportionnel** à la force. C'est la **loi de Hooke**, du nom du physicien anglais Robert Hooke qui l'a énoncée en 1678. Au collège, le ressort sert à étudier des situations d'équilibre, mais cette loi n'est pas au programme de 3e : elle est présentée dans ce cours de Première.
+
+Le coefficient de proportionnalité s'appelle la **raideur** du ressort, notée $k$. On l'obtient en divisant la force par l'allongement : $19{,}62 \div 40 \approx 0{,}49$ N par millimètre. La force est donc une fonction linéaire de l'allongement, $F = k \times \Delta L$, comme $f(x) = a \times x$ en mathématiques ; $\Delta L$ se lit « delta L » et désigne l'allongement. Un ressort raide demande une grande force pour un petit allongement ; un ressort souple s'allonge beaucoup sous une petite force.
+:::
+
+::: niveau Seconde
+En Seconde, on modélise l'action d'un système extérieur par une force. Ici, des masses accrochées à un ressort suspendu l'étirent. À l'équilibre, la masse est immobile : d'après le principe d'inertie, la force exercée par le ressort compense son poids $P = m \times g$, avec $g = 9{,}81$ N/kg. Avec 2 kg (poids de 19,62 N), le ressort s'allonge de 40 mm ; avec 3 kg (poids de 29,43 N), de 60 mm. La force est multipliée par 1,5, l'allongement aussi : l'allongement est **proportionnel** à la force. C'est la **loi de Hooke**, du nom du physicien anglais Robert Hooke qui l'a énoncée en 1678. Elle n'est pas au programme de physique-chimie de Seconde : elle est présentée dans ce cours de Première.
+
+Le coefficient de proportionnalité s'appelle la **raideur** du ressort, notée $k$ : $F = k \times \Delta L$, où $\Delta L$ est l'allongement. Ici, $k = 19{,}62 \div 40 \approx 0{,}49$ N/mm. La force est une fonction linéaire de l'allongement : sa courbe représentative est une droite qui passe par l'origine, de coefficient directeur $k$. Un ressort raide demande une grande force pour un petit allongement ; un ressort souple s'allonge beaucoup sous une petite force.
+:::
+
+::: niveau Première
 On accroche des masses à un ressort. Avec 2 kg, il s'allonge de 40 mm ; avec 3 kg, de 60 mm. La force est multipliée par 1,5, l'allongement aussi : l'allongement est **proportionnel** à la force. C'est la **loi de Hooke**, du nom du physicien anglais Robert Hooke qui l'a énoncée en 1678.
 
 Le coefficient de proportionnalité s'appelle la **raideur** du ressort, notée $k$. Un ressort raide demande une grande force pour un petit allongement ; un ressort souple s'allonge beaucoup sous une petite force.
+:::
 
 ![Ressort à vide, puis avec 2 kg (allongement 40 mm) et 3 kg (allongement 60 mm) ; à droite, la droite F en fonction de ΔL passe par l'origine](img/hk-ressort.svg)
 
@@ -29,12 +53,37 @@ La **raideur** dit si le ressort est dur ou souple.
 
 ## Une barre d'acier est un ressort très raide
 
+<!-- zone-niveau contrainte-deformation : 3ème → Première -->
+::: niveau 3ème
+Une tige d'acier tirée par une force s'allonge, elle aussi, et revient à sa longueur quand on la relâche : elle se comporte comme un ressort très raide. Exemple du cours : une tige d'acier de diamètre 10 mm et de longueur 300 mm est tirée par une force de 12 000 N, le poids d'une masse d'environ 1 220 kg. Elle ne s'allonge que de ≈ 0,22 mm, à peine plus de deux dixièmes de millimètre.
+
+Une tige épaisse s'allonge moins qu'une tige fine sous la même force, et une tige longue s'allonge plus qu'une tige courte. Pour comparer des barres de tailles différentes, on ne parle donc plus de force et d'allongement, mais de deux nombres rapportés aux dimensions de la barre :
+
+- la **contrainte**, notée $\sigma$ (la lettre grecque sigma) : la force divisée par l'aire de la section, c'est-à-dire de la surface qu'on verrait en coupant la tige. Pour la tige de 10 mm, la section est un disque de rayon 5 mm, d'aire $\pi \times 5^2 \approx 78{,}54$ mm² ; la contrainte vaut $12\,000 \div 78{,}54 \approx 152{,}8$ newtons sur chaque mm², ce que l'on écrit ≈ 152,8 MPa (mégapascals). C'est le même calcul que la pression du cours de 3e « Pression, appuis et écrasement », mais à l'intérieur de la matière ;
+- la **déformation**, notée $\varepsilon$ (la lettre grecque epsilon) : l'allongement divisé par la longueur de départ. Pour la tige, $0{,}2183 \div 300 \approx 0{,}000\,728$, soit $\approx 7{,}28 \times 10^{-4}$ en notation scientifique : chaque mètre de tige s'allonge d'environ 0,73 mm. C'est le quotient de deux longueurs en millimètres : la déformation n'a pas d'unité.
+
+La contrainte et la déformation ne sont pas au programme de 3e. Au lycée, on les étudie dans l'enseignement technologique de la série STI2D, puis en résistance des matériaux après le bac (au BUT) ; ce cours de Première les présente en avance.
+:::
+
+::: niveau Seconde
+Une tige d'acier tirée par une force s'allonge, elle aussi, et revient à sa longueur quand on la relâche : elle se comporte comme un ressort très raide. Exemple du cours : une tige d'acier de diamètre 10 mm et de longueur 300 mm, tirée par une force de 12 000 N, s'allonge de ≈ 0,22 mm seulement.
+
+Sous la même force, une tige épaisse s'allonge moins qu'une tige fine, et une tige longue plus qu'une tige courte. Pour comparer des barres de tailles différentes, on utilise deux grandeurs quotients, rapportées aux dimensions de la barre :
+
+- la **contrainte** $\sigma$ (lettre grecque sigma) : la force divisée par l'aire $S$ de la section, $\sigma = F / S$. Pour la tige, $S = \pi \times 5^2 \approx 78{,}54$ mm² et $\sigma = 12\,000 \div 78{,}54 \approx 152{,}8$ N/mm², c'est-à-dire ≈ 152,8 MPa. C'est le même quotient qu'une pression, mais à l'intérieur de la matière. Le cours de Seconde sur le vérin utilise déjà cette relation, écrite $F = p \times S$ ; au lycée, elle est au programme de physique-chimie de Première ;
+- la **déformation** $\varepsilon$ (lettre grecque epsilon) : l'allongement divisé par la longueur initiale, $\varepsilon = \Delta L / L_0$. Pour la tige, $0{,}2183 \div 300 \approx 7{,}28 \times 10^{-4}$. Quotient de deux longueurs, elle n'a pas d'unité.
+
+La contrainte et la déformation ne sont pas au programme de physique-chimie du lycée. On les étudie dans l'enseignement technologique de la série STI2D, puis en résistance des matériaux au BUT ; ce cours de Première les présente en avance.
+:::
+
+::: niveau Première
 Une tige d'acier tirée par une force s'allonge, elle aussi, et revient à sa longueur quand on la relâche. Elle se comporte comme un ressort très raide : l'allongement se compte en dixièmes de millimètre.
 
 Pour comparer des barres de tailles différentes, on ne parle plus de force et d'allongement, mais de deux grandeurs rapportées aux dimensions :
 
-- la **contrainte** $\sigma$ (lettre grecque sigma) : la force divisée par l'aire de la section. C'est la pression vue en 3ème, mais à l'intérieur de la matière ;
+- la **contrainte** $\sigma$ (lettre grecque sigma) : la force divisée par l'aire de la section. C'est le même quotient qu'une pression, $P = F / S$ (forces pressantes, au programme de physique-chimie de Première générale), mais à l'intérieur de la matière ;
 - la **déformation** $\varepsilon$ (lettre grecque epsilon) : l'allongement divisé par la longueur initiale. Elle n'a pas d'unité.
+:::
 
 ::: facile
 Une tige d'acier tirée s'allonge un peu.
@@ -50,12 +99,37 @@ Pour connaître un matériau, on fait un **essai de traction** : une machine tir
 
 ![Essai de traction : l'éprouvette de longueur initiale L0, tenue dans les mors de la machine, s'allonge de ΔL sous la force F](img/hk-essai.svg)
 
+<!-- zone-niveau courbe-traction : 3ème → Première -->
+::: niveau 3ème
+On trace la contrainte (en MPa) en fonction de la déformation. Pour un acier courant de construction, nommé S235, la courbe raconte la vie du matériau en quatre étapes :
+
+- la **zone élastique** : les points sont alignés sur une droite qui passe par l'origine. La contrainte est proportionnelle à la déformation, comme la force et l'allongement du ressort, et la pièce revient à sa longueur quand on arrête de tirer ;
+- la **limite élastique**, notée $R_e$, vaut 235 MPa pour cet acier. Si l'on tire plus fort, la pièce reste allongée quand on la relâche, comme un trombone qu'on a trop tordu et qui ne reprend pas sa forme. C'est la **plasticité** ;
+- la **résistance à la traction**, notée $R_m$, vaut 360 MPa : c'est la plus grande contrainte que l'acier supporte ;
+- la **striction** puis la **rupture** : l'éprouvette s'amincit à un endroit, comme un chewing-gum qu'on étire, puis casse, après s'être allongée d'environ 26 % de sa longueur, un peu plus d'un quart.
+
+La tige de l'exemple du cours, à ≈ 152,8 MPa, reste sous 235 MPa : elle travaille à ≈ 65 % de sa limite élastique et revient à sa longueur. Ces mots ne sont pas au programme de 3e : ils sont présentés dans ce cours de Première, puis repris en résistance des matériaux au BUT.
+:::
+
+::: niveau Seconde
+La courbe de la contrainte en fonction de la déformation raconte la vie du matériau. Pour l'acier de construction S235 :
+
+- la **zone élastique** : la courbe est une droite qui passe par l'origine. La contrainte est proportionnelle à la déformation, et la pièce revient à sa longueur quand on la décharge ;
+- la **limite élastique** $R_e = 235$ MPa : au-delà, la pièce reste allongée après décharge. C'est la **plasticité** ;
+- la **résistance à la traction** $R_m = 360$ MPa : la contrainte maximale ;
+- la **striction** puis la **rupture** : l'éprouvette s'amincit à un endroit et casse, après un allongement d'environ 26 % de sa longueur initiale.
+
+La tige de l'exemple du cours travaille à ≈ 152,8 MPa, soit ≈ 65 % de $R_e$ : elle reste dans la zone élastique. Ces notions ne sont pas au programme de physique-chimie de Seconde : ce cours de Première les présente, et la résistance des matériaux du BUT les reprend.
+:::
+
+::: niveau Première
 La courbe obtenue raconte la vie du matériau :
 
 - la **zone élastique** : une droite. La contrainte est proportionnelle à la déformation, et la pièce revient à sa longueur quand on la décharge ;
 - la **limite élastique** $R_e$ : au-delà, la pièce reste allongée après décharge. C'est la **plasticité** ;
 - la **résistance à la traction** $R_m$ : la contrainte maximale ;
 - la **striction** puis la **rupture** : l'éprouvette s'amincit à un endroit et casse.
+:::
 
 ![Courbe de traction d'un acier S235 : droite élastique jusqu'à Re = 235 MPa, plasticité, maximum Rm = 360 MPa, striction et rupture vers 26 % d'allongement](img/hk-courbe.svg)
 
@@ -92,8 +166,8 @@ Avec $F$ en N et $\Delta L$ en mm, la raideur $k$ est en N/mm.
 **Ce que cela représente.**
 
 - **Données.** Une masse de 2 kg, soit un poids de 19,62 N, allonge le ressort de 40 mm.
-- **Méthode.** On divise la force par l'allongement.
-- **Résultat.** La raideur vaut environ 0,49 N/mm : chaque newton de plus allonge le ressort d'environ 2 mm.
+- **Méthode.** On divise la force par l'allongement : $k = F / \Delta L$.
+- **Résultat.** $k = 19{,}62 / 40 \approx 0{,}49$ N/mm : chaque newton de plus allonge le ressort d'environ 2 mm.
 - **Interprétation.** La courbe de $F$ en fonction de $\Delta L$ est une droite qui passe par l'origine : c'est une fonction linéaire, de coefficient $k$.
 
 ## Contrainte, déformation et loi de Hooke
@@ -114,7 +188,7 @@ $E$ est le **module d'Young** du matériau : environ 210 000 MPa pour l'acier, 7
 
 - **Données.** Une contrainte de 100 MPa dans une tige d'acier, puis dans une tige d'aluminium.
 - **Méthode.** On divise la contrainte par le module d'Young : $\varepsilon = \sigma / E$.
-- **Résultat.** La déformation vaut $4{,}76 \times 10^{-4}$ pour l'acier et $1{,}43 \times 10^{-3}$ pour l'aluminium.
+- **Résultat.** La déformation vaut $\varepsilon \approx 4{,}76 \times 10^{-4}$ pour l'acier et $\varepsilon \approx 1{,}43 \times 10^{-3}$ pour l'aluminium.
 - **Interprétation.** Le module d'Young est la pente de la droite élastique : plus il est grand, plus le matériau est raide. L'acier est 3 fois plus raide que l'aluminium.
 
 ![Droites de Hooke de l'acier (E = 210 000 MPa) et de l'aluminium (E = 70 000 MPa) : la droite de l'acier est 3 fois plus raide](img/hk-hooke.svg)
@@ -128,19 +202,19 @@ $$\Delta L = \frac{F \times L_0}{E \times S}$$
 **Ce que cela représente.**
 
 - **Données.** La force, la longueur, le matériau et la section de la tige.
-- **Méthode.** On remplace $\varepsilon$ par $\Delta L / L_0$ et $\sigma$ par $F / S$ dans la loi de Hooke, puis on isole $\Delta L$.
+- **Méthode.** On remplace $\varepsilon$ par $\Delta L / L_0$ et $\sigma$ par $F / S$ dans la loi de Hooke, $F / S = E \times \Delta L / L_0$, puis on isole $\Delta L$.
 - **Résultat.** L'allongement est proportionnel à la force et à la longueur ; il est inversement proportionnel au module d'Young et à la section.
 - **Interprétation.** Pour qu'une tige s'allonge moins, on la raccourcit, on augmente sa section ou on choisit un matériau plus raide.
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
-| $k$ | raideur d'un ressort, en N/mm | ressort d'éjecteur : 0,49 N/mm |
-| $\sigma$ | contrainte normale, en MPa | 152,8 MPa dans une tige de rappel |
-| $\varepsilon$ | déformation, sans unité | $7{,}28 \times 10^{-4}$ |
+| $k$ | raideur d'un ressort, en N/mm | ressort d'éjecteur : ≈ 0,49 N/mm |
+| $\sigma$ | contrainte normale, en MPa | ≈ 152,8 MPa dans une tige de rappel |
+| $\varepsilon$ | déformation, sans unité | $\approx 7{,}28 \times 10^{-4}$ |
 | $E$ | module d'Young, en MPa | acier : 210 000 MPa ; aluminium : 70 000 MPa |
 | $R_e$ | limite élastique, en MPa | acier S235 : 235 MPa |
 | $R_m$ | résistance à la traction, en MPa | acier S235 : 360 MPa |
-| $L_0$, $\Delta L$ | longueur initiale et allongement, en mm | tirant de 1 200 mm, allongement de 0,51 mm |
+| $L_0$, $\Delta L$ | longueur initiale et allongement, en mm | tirant de 1 200 mm, allongement de ≈ 0,51 mm |
 
 # Le lien dans le fil rouge
 
@@ -156,7 +230,7 @@ flowchart TB
     click T href "../../resistance-des-materiaux/fil-1-bases/traction-compression.md"
 ```
 
-En Seconde, la [force d'un vérin](pression-fluides.md) venait d'une pression multipliée par une surface. Ici, le chemin s'inverse : une force divisée par une section donne la contrainte, la pression intérieure de la matière. La loi de Hooke est une [fonction linéaire](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) : sa droite passe par l'origine, et sa pente est le module d'Young.
+Dans le cours de Seconde, la [force d'un vérin](pression-fluides.md) venait d'une pression multipliée par une surface. Ici, le chemin s'inverse : une force divisée par une section donne la contrainte, la pression intérieure de la matière. La loi de Hooke est une [fonction linéaire](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) : sa droite passe par l'origine, et sa pente est le module d'Young.
 
 Au BUT, la [résistance des matériaux](../../resistance-des-materiaux/fil-1-bases/contrainte-deformation-essai-traction.md) reprend ces notions avec le torseur de cohésion. Le cours de [traction et compression](../../resistance-des-materiaux/fil-1-bases/traction-compression.md) dimensionne les pièces tendues avec un coefficient de sécurité, comme le tirant de l'exercice 3.
 
@@ -166,29 +240,29 @@ Au BUT, la [résistance des matériaux](../../resistance-des-materiaux/fil-1-bas
 
 **Étape 1, calculer la section.** Le rayon vaut 5 mm :
 
-$$S = \pi \times 5^2 \approx 78{,}54 \text{ mm}^2$$
+$$S = \pi \times r^2 = \pi \times 5^2 \approx 78{,}54 \text{ mm}^2$$
 
 **Étape 2, calculer la contrainte.** La force vaut 12 000 N :
 
-$$\sigma = \frac{12\,000}{78{,}54} \approx 152{,}8 \text{ MPa}$$
+$$\sigma = \frac{F}{S} = \frac{12\,000}{78{,}54} \approx 152{,}8 \text{ MPa}$$
 
-**Étape 3, comparer à la limite élastique.** $152{,}8 \div 235 \approx 0{,}65$ : la tige travaille à 65 % de $R_e$. Elle reste dans la zone élastique, et la loi de Hooke s'applique.
+**Étape 3, comparer à la limite élastique.** $\sigma / R_e = 152{,}8 \div 235 \approx 0{,}65$ : la tige travaille à ≈ 65 % de $R_e$. Elle reste dans la zone élastique, et la loi de Hooke s'applique.
 
 **Étape 4, calculer la déformation, puis l'allongement.**
 
-$$\varepsilon = \frac{152{,}8}{210\,000} \approx 7{,}28 \times 10^{-4}$$
+$$\varepsilon = \frac{\sigma}{E} = \frac{152{,}8}{210\,000} \approx 7{,}28 \times 10^{-4}$$
 
 $$\Delta L = \varepsilon \times L_0 = 7{,}28 \times 10^{-4} \times 300 \approx 0{,}22 \text{ mm}$$
 
 La tige s'allonge d'environ 0,22 mm et revient à sa longueur quand on la relâche.
 
-![Point de fonctionnement de la tige sur la droite de Hooke de l'acier : σ ≈ 152,8 MPa, à 65 % de Re = 235 MPa ; ε ≈ 7,28 × 10⁻⁴ et ΔL ≈ 0,22 mm](img/hk-graphe-ex.svg)
+![Point de fonctionnement de la tige sur la droite de Hooke de l'acier : σ ≈ 152,8 MPa, à ≈ 65 % de Re = 235 MPa ; ε ≈ 7,28 × 10⁻⁴ et ΔL ≈ 0,22 mm](img/hk-graphe-ex.svg)
 
 **Sur le graphe.**
 
 - **La droite bleue.** C'est la zone élastique de l'acier : sa pente vaut $E = 210\,000$ MPa.
 - **La ligne verte.** C'est la limite élastique, 235 MPa : la droite s'arrête là.
-- **Le point orange.** C'est la tige : 152,8 MPa, bien sous la ligne verte.
+- **Le point orange.** C'est la tige : ≈ 152,8 MPa, bien sous la ligne verte.
 - **Interprétation.** Tant que le point reste sous $R_e$, la pièce se comporte comme un ressort : elle s'allonge un peu et revient.
 
 # Pièges classiques
@@ -217,17 +291,21 @@ Pour étalonner le ressort d'un éjecteur de pièces, on le suspend et on y accr
 
 2. On isole la raideur dans $F = k \times \Delta L$ :
 
-   $$k = \frac{19{,}62}{40} \approx 0{,}49 \text{ N/mm}$$
+   $$k = \frac{P}{\Delta L} = \frac{19{,}62}{40} = 0{,}4905 \approx 0{,}49 \text{ N/mm}$$
 
 3. Le poids vaut $3 \times 9{,}81 = 29{,}43$ N, et :
 
-   $$\Delta L = \frac{29{,}43}{0{,}4905} = 60 \text{ mm}$$
+   $$\Delta L = \frac{P}{k} = \frac{29{,}43}{0{,}4905} = 60 \text{ mm}$$
 
    La masse est multipliée par 1,5, l'allongement aussi : 40 mm devient 60 mm.
 
 ::: demonstration
 
 **Données.** $m_1 = 2$ kg ; $\Delta L_1 = 40$ mm ; $m_2 = 3$ kg ; $g = 9{,}81$ N/kg.
+
+**On cherche.** La raideur $k$ du ressort, puis son allongement $\Delta L_2$ avec la masse $m_2$.
+
+**Raisonnement.** Démonstration directe : à l'équilibre, la force du ressort compense le poids ; on isole $k$, puis $\Delta L$, dans la loi de Hooke $F = k \times \Delta L$.
 
 **Raideur.**
 
@@ -237,7 +315,7 @@ Pour étalonner le ressort d'un éjecteur de pièces, on le suspend et on y accr
   $$F = k \times \Delta L$$
 
 - [4] On divise les deux membres par $\Delta L$ : $k = F / \Delta L$.
-- [4] La force est le poids de la masse : $F_1 = 2 \times 9{,}81 = 19{,}62$ N.
+- [4] À l'équilibre, la force du ressort compense le poids de la masse : $F_1 = m_1 \times g = 2 \times 9{,}81 = 19{,}62$ N.
 - [1] Application numérique :
 
   $$k = \frac{19{,}62}{40} = 0{,}4905 \text{ N/mm}$$
@@ -251,7 +329,7 @@ Pour étalonner le ressort d'un éjecteur de pièces, on le suspend et on y accr
 
   $$\Delta L = \frac{F}{k}$$
 
-- [4] Le nouveau poids vaut $F_2 = 3 \times 9{,}81 = 29{,}43$ N.
+- [4] Le nouveau poids vaut $F_2 = m_2 \times g = 3 \times 9{,}81 = 29{,}43$ N.
 - [1] Application numérique :
 
   $$\Delta L_2 = \frac{29{,}43}{0{,}4905} = 60 \text{ mm}$$
@@ -265,17 +343,19 @@ Pour étalonner le ressort d'un éjecteur de pièces, on le suspend et on y accr
 :::
 
 ```python run
-g = 9.81          # intensité de la pesanteur, en N/kg
-m1 = 2            # première masse, en kg
-dl1 = 40          # allongement mesuré, en mm
-m2 = 3            # deuxième masse, en kg
-k = m1 * g / dl1
-dl2 = m2 * g / k
+g = 9.81             # intensité de la pesanteur, en N/kg
+m1 = 2               # première masse, en kg
+elongation_1 = 40    # allongement mesuré avec m1, en mm
+m2 = 3               # deuxième masse, en kg
+weight_1 = m1 * g
+k = weight_1 / elongation_1
+weight_2 = m2 * g
+elongation_2 = weight_2 / k
 print(f"raideur : k = {k:.4f} N/mm")
-print(f"allongement avec {m2} kg : {dl2:.1f} mm")
+print(f"allongement avec {m2} kg : {elongation_2:.1f} mm")
 ```
 
-![Droite F = 0,49 × ΔL du ressort d'éjecteur : 19,62 N pour 40 mm, 29,43 N pour 60 mm](img/hk-graphe-ex1.svg)
+![Droite F ≈ 0,49 × ΔL du ressort d'éjecteur : 19,62 N pour 40 mm, 29,43 N pour 60 mm](img/hk-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -293,25 +373,29 @@ Une tige de section 50 mm² et de longueur 200 mm est tirée par une force de 5 
 
 **Solution**
 
-1. La contrainte vaut $\sigma = 5\,000 \div 50 = 100$ MPa. Elle ne dépend que de la force et de la section : elle est la même pour les deux matériaux.
+1. La contrainte vaut $\sigma = F / S = 5\,000 \div 50 = 100$ MPa. Elle ne dépend que de la force et de la section : elle est la même pour les deux matériaux.
 
 2. Pour l'acier :
 
-   $$\varepsilon = \frac{100}{210\,000} \approx 4{,}76 \times 10^{-4}$$
+   $$\varepsilon = \frac{\sigma}{E} = \frac{100}{210\,000} \approx 4{,}76 \times 10^{-4}$$
 
-   $$\Delta L = 4{,}76 \times 10^{-4} \times 200 \approx 0{,}095 \text{ mm}$$
+   $$\Delta L = \varepsilon \times L_0 = 4{,}76 \times 10^{-4} \times 200 \approx 0{,}095 \text{ mm}$$
 
 3. Pour l'aluminium :
 
-   $$\varepsilon = \frac{100}{70\,000} \approx 1{,}43 \times 10^{-3}$$
+   $$\varepsilon = \frac{\sigma}{E} = \frac{100}{70\,000} \approx 1{,}43 \times 10^{-3}$$
 
-   $$\Delta L = 1{,}43 \times 10^{-3} \times 200 \approx 0{,}29 \text{ mm}$$
+   $$\Delta L = \varepsilon \times L_0 = 1{,}43 \times 10^{-3} \times 200 \approx 0{,}29 \text{ mm}$$
 
    L'aluminium s'allonge 3 fois plus, car son module d'Young est 3 fois plus petit : $210\,000 \div 70\,000 = 3$.
 
 ::: demonstration
 
-**Données.** $F = 5\,000$ N ; $S = 50$ mm² ; $L_0 = 200$ mm ; $E_{\text{acier}} = 210\,000$ MPa ; $E_{\text{alu}} = 70\,000$ MPa.
+**Données.** $F = 5\,000$ N ; $S = 50$ mm² ; $L_0 = 200$ mm ; $E_{\text{acier}} = 210\,000$ MPa ; $E_{\text{alu}} = 70\,000$ MPa ; les deux tiges restent dans leur zone élastique.
+
+**On cherche.** La contrainte $\sigma$, puis l'allongement $\Delta L$ de chaque tige.
+
+**Raisonnement.** Démonstration directe : définition de la contrainte, puis loi de Hooke, valable dans la zone élastique, et définition de la déformation.
 
 **Contrainte.** $\sigma = F / S = 5\,000 \div 50 = 100$ MPa, pour les deux tiges.
 
@@ -343,20 +427,21 @@ Une tige de section 50 mm² et de longueur 200 mm est tirée par une force de 5 
 force = 5000          # force de traction, en N
 section = 50          # section de la tige, en mm²
 L0 = 200              # longueur initiale, en mm
-modules = {"acier": 210000, "aluminium": 70000}   # module d'Young, en MPa
+young_moduli = {"acier": 210000, "aluminium": 70000}   # module d'Young, en MPa
 sigma = force / section
 print(f"contrainte : {sigma:.0f} MPa")
-for nom, E in modules.items():
+for material, E in young_moduli.items():
     eps = sigma / E
-    print(f"{nom} : ε = {eps:.2e}, ΔL = {eps * L0:.3f} mm")
+    elongation = eps * L0
+    print(f"{material} : ε = {eps:.2e}, ΔL = {elongation:.3f} mm")
 ```
 
-![Contrainte de 100 MPa sur les droites de l'acier et de l'aluminium : déformation 4,76 × 10⁻⁴ pour l'acier, 1,43 × 10⁻³ pour l'aluminium ; allongements 0,095 mm et 0,29 mm](img/hk-graphe-ex2.svg)
+![Contrainte de 100 MPa sur les droites de l'acier et de l'aluminium : déformation ≈ 4,76 × 10⁻⁴ pour l'acier, ≈ 1,43 × 10⁻³ pour l'aluminium ; allongements ≈ 0,095 mm et ≈ 0,29 mm](img/hk-graphe-ex2.svg)
 
 **Sur le graphe.**
 
 - **La ligne violette.** C'est la contrainte commune, 100 MPa.
-- **Les deux points.** Elle coupe la droite raide de l'acier à $4{,}76 \times 10^{-4}$, et la droite de l'aluminium à $1{,}43 \times 10^{-3}$.
+- **Les deux points.** Elle coupe la droite raide de l'acier à $\varepsilon \approx 4{,}76 \times 10^{-4}$, et la droite de l'aluminium à $\varepsilon \approx 1{,}43 \times 10^{-3}$.
 - **Interprétation.** À contrainte égale, le matériau le moins raide se déforme le plus. Pour une pièce de précision, on regarde la raideur autant que la résistance.
 
 ## Exercice 3 — Le tirant de la potence (exercice pivot : dimensionner une tige tendue)
@@ -374,33 +459,37 @@ Le bras d'une potence d'atelier est tenu par un tirant en acier S235 ($R_e = 235
 
 1. La section vaut $S = \pi \times 4^2 \approx 50{,}27$ mm², et :
 
-   $$\sigma = \frac{10\,000}{50{,}27} \approx 198{,}9 \text{ MPa}$$
+   $$\sigma = \frac{F}{S} = \frac{10\,000}{50{,}27} \approx 198{,}9 \text{ MPa}$$
 
-   C'est sous $R_e = 235$ MPa : le tirant ne se déforme pas pour de bon. Mais il travaille à 85 % de sa limite élastique, sans réserve pour un choc ou une surcharge.
+   C'est sous $R_e = 235$ MPa : le tirant ne se déforme pas pour de bon. Mais il travaille à ≈ 85 % de sa limite élastique, sans réserve pour un choc ou une surcharge.
 
 2. L'allongement vaut :
 
-   $$\Delta L = \frac{198{,}9 \times 1\,200}{210\,000} \approx 1{,}14 \text{ mm}$$
+   $$\Delta L = \frac{\sigma \times L_0}{E} = \frac{198{,}9 \times 1\,200}{210\,000} \approx 1{,}14 \text{ mm}$$
 
 3. La contrainte admise vaut $235 \div 2 = 117{,}5$ MPa. La section minimale vaut :
 
-   $$S_{\text{min}} = \frac{10\,000}{117{,}5} \approx 85{,}1 \text{ mm}^2$$
+   $$S_{\text{min}} = \frac{F}{R_e / 2} = \frac{10\,000}{117{,}5} \approx 85{,}1 \text{ mm}^2$$
 
    Le diamètre minimal vaut :
 
-   $$d_{\text{min}} = \sqrt{\frac{4 \times 85{,}1}{\pi}} \approx 10{,}4 \text{ mm}$$
+   $$d_{\text{min}} = \sqrt{\frac{4 \times S_{\text{min}}}{\pi}} = \sqrt{\frac{4 \times 85{,}1}{\pi}} \approx 10{,}4 \text{ mm}$$
 
-4. Le rond de 10 mm est trop petit : sa contrainte, 127,3 MPa, dépasse 117,5 MPa. On choisit le rond de 12 mm : $S = \pi \times 6^2 \approx 113{,}1$ mm².
+4. Le rond de 10 mm est trop petit : sa contrainte, ≈ 127,3 MPa, dépasse 117,5 MPa. On choisit le rond de 12 mm : $S = \pi \times 6^2 \approx 113{,}1$ mm².
 
-   $$\sigma = \frac{10\,000}{113{,}1} \approx 88{,}4 \text{ MPa}$$
+   $$\sigma = \frac{F}{S} = \frac{10\,000}{113{,}1} \approx 88{,}4 \text{ MPa}$$
 
-   $$\Delta L = \frac{88{,}4 \times 1\,200}{210\,000} \approx 0{,}51 \text{ mm}$$
+   $$\Delta L = \frac{\sigma \times L_0}{E} = \frac{88{,}4 \times 1\,200}{210\,000} \approx 0{,}51 \text{ mm}$$
 
-   Le rapport $R_e / \sigma = 235 \div 88{,}4 \approx 2{,}66$ : la limite élastique est 2,66 fois plus grande que la contrainte. Au BUT, ce rapport s'appelle le **coefficient de sécurité**.
+   Le rapport $R_e / \sigma = 235 \div 88{,}4 \approx 2{,}66$ : la limite élastique est ≈ 2,66 fois plus grande que la contrainte. Au BUT, ce rapport s'appelle le **coefficient de sécurité**.
 
 ::: demonstration
 
-**Données.** $F = 10\,000$ N ; $L_0 = 1\,200$ mm ; $R_e = 235$ MPa ; $E = 210\,000$ MPa ; contrainte admise $R_e / 2$.
+**Données.** $F = 10\,000$ N ; $L_0 = 1\,200$ mm ; $R_e = 235$ MPa ; $E = 210\,000$ MPa ; contrainte admise $R_e / 2$ ; ronds de 8, 10, 12 et 14 mm.
+
+**On cherche.** La contrainte et l'allongement du tirant de 8 mm, le diamètre minimal $d_{\text{min}}$, puis le rond à monter et son rapport $R_e / \sigma$.
+
+**Raisonnement.** Démonstration directe : définition de la contrainte, loi de Hooke (valable sous $R_e$), puis résolution de l'inéquation $F / S \le R_e / 2$.
 
 **Tirant de 8 mm.**
 
@@ -410,7 +499,7 @@ Le bras d'une potence d'atelier est tenu par un tirant en acier S235 ($R_e = 235
   $$\sigma = \frac{F}{S} \qquad \Delta L = \frac{\sigma \times L_0}{E}$$
 
 - [4] Section : $S = \pi \times 4^2 = 16 \, \pi \approx 50{,}27$ mm².
-- [4] Contrainte : $\sigma = 10\,000 \div 50{,}27 \approx 198{,}9$ MPa, et $198{,}9 \div 235 \approx 0{,}85$.
+- [4] Contrainte : $\sigma = 10\,000 \div 50{,}27 \approx 198{,}9$ MPa, et $\sigma / R_e = 198{,}9 \div 235 \approx 0{,}85 < 1$ : le tirant reste dans la zone élastique, la loi de Hooke s'applique.
 - [1] Allongement :
 
   $$\Delta L = \frac{198{,}9 \times 1\,200}{210\,000} \approx 1{,}14 \text{ mm}$$
@@ -435,6 +524,7 @@ Le bras d'une potence d'atelier est tenu par un tirant en acier S235 ($R_e = 235
 **Tirant de 12 mm.**
 
 :::: calcul Contrainte et allongement du tirant de 12 mm
+- [4] Choix : les ronds de 8 et 10 mm ont un diamètre inférieur à $d_{\text{min}} \approx 10{,}4$ mm ; le plus petit rond qui convient est $d = 12$ mm.
 - [4] Section : $S = \pi \times 6^2 = 36 \, \pi \approx 113{,}1$ mm².
 - [4] Contrainte : $\sigma = 10\,000 \div 113{,}1 \approx 88{,}4$ MPa, sous 117,5 MPa.
 - [4] Allongement : $\Delta L = 88{,}4 \times 1\,200 \div 210\,000 \approx 0{,}51$ mm.
@@ -444,7 +534,7 @@ Le bras d'une potence d'atelier est tenu par un tirant en acier S235 ($R_e = 235
 
 ::::
 
-**Conclusion.** Le tirant de 8 mm travaille à 198,9 MPa, trop près de $R_e$ ; il faut au moins 10,4 mm de diamètre, et le rond de 12 mm donne 88,4 MPa, un allongement de 0,51 mm et un rapport $R_e / \sigma$ de 2,66.
+**Conclusion.** Le tirant de 8 mm travaille à ≈ 198,9 MPa, trop près de $R_e$ ; il faut au moins ≈ 10,4 mm de diamètre, et le rond de 12 mm donne ≈ 88,4 MPa, un allongement de ≈ 0,51 mm et un rapport $R_e / \sigma$ de ≈ 2,66.
 
 :::
 
@@ -455,24 +545,27 @@ force = 10000        # effort dans le tirant, en N
 L0 = 1200            # longueur du tirant, en mm
 Re = 235             # limite élastique de l'acier S235, en MPa
 E = 210000           # module d'Young de l'acier, en MPa
-sigma_adm = Re / 2
+MIN_SAFETY_FACTOR = 2    # contrainte admise = Re / 2, imposée par le bureau d'études
+sigma_adm = Re / MIN_SAFETY_FACTOR
 for d in (8, 10, 12, 14):
     section = math.pi * d ** 2 / 4
     sigma = force / section
-    allongement = sigma * L0 / E
+    elongation = sigma * L0 / E
     verdict = "accepté" if sigma <= sigma_adm else "refusé"
-    print(f"Ø {d} : σ = {sigma:.1f} MPa, ΔL = {allongement:.2f} mm, {verdict}")
-d_min = math.sqrt(4 * force / sigma_adm / math.pi)
+    print(f"Ø {d} : σ = {sigma:.1f} MPa, ΔL = {elongation:.2f} mm, {verdict}")
+section_min = force / sigma_adm
+d_min = math.sqrt(4 * section_min / math.pi)
+print(f"section minimale : {section_min:.1f} mm²")
 print(f"diamètre minimal : {d_min:.1f} mm")
 ```
 
-![Contrainte dans le tirant sous 10 kN : 198,9 MPa pour 8 mm et 127,3 MPa pour 10 mm, au-dessus de Re / 2 = 117,5 MPa ; 88,4 MPa pour 12 mm, accepté](img/hk-graphe-ex3.svg)
+![Contrainte dans le tirant sous 10 kN : ≈ 198,9 MPa pour 8 mm et ≈ 127,3 MPa pour 10 mm, au-dessus de Re / 2 = 117,5 MPa ; ≈ 88,4 MPa pour 12 mm, accepté](img/hk-graphe-ex3.svg)
 
 **Sur le schéma.**
 
 - **La ligne noire.** C'est la limite élastique, 235 MPa ; la ligne violette est la contrainte admise, 117,5 MPa.
 - **La barre rouge.** Le tirant de 8 mm reste sous $R_e$, mais bien au-dessus de la contrainte admise.
-- **La barre verte.** Le tirant de 12 mm, à 88,4 MPa, passe sous la ligne violette : c'est lui qu'on monte.
+- **La barre verte.** Le tirant de 12 mm, à ≈ 88,4 MPa, passe sous la ligne violette : c'est lui qu'on monte.
 - **Interprétation.** On ne dimensionne pas une pièce au ras de sa limite élastique : on garde une réserve, ici un facteur 2 au moins.
 
 # Ce qu'il faut retenir

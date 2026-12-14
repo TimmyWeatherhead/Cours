@@ -45432,6 +45432,134 @@
         "fingerprint": "9a59f537c97d",
         "invariants": "ebe04e135fde",
         "drawings": "e107cf2650d3"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater), plage 3ème → Seconde : 4 zones écrites dans « Ce que la notion représente » (gaz-parois, chocs-molecules, verin, pression-relative), variante Seconde = texte d'origine tel quel, en dernier. Variantes 3ème fondées sur le cycle 4 (force : point d'application, direction, sens, valeur ; pression atmosphérique, mesurer une pression, interprétation microscopique des états, ressource Éduscol de progression cycle 4) et sur le cours de 3e pression-appuis.md (p = F ÷ S, pascal) ; notions hors programme de 3e annoncées en Première spécialité (forces pressantes F = P.S, lien chocs/pression, annexe MENE1901635A relue). Ajout d'un paragraphe « Place dans les programmes » : la pression d'un gaz n'est pas au programme de Seconde 2019 (annexe MENE1901634A relue : ni fluide, ni force pressante, ni pascal), elle est en Première spécialité « Description d'un fluide au repos ». Valeurs recalculées en Python : 1 963,5 mm², 314,2 mm², 1 649,3 mm², 1 178 N, 990 N, 18 850 N, 1 921 kg, 0,6 N/mm² ; « ≈ » devant les arrondis. Reste du cours relu : aucun calcul faux (84 %, 16 %, 58,8 % ≈ 60 %, 11 781 N, 120 kg, marges 0,9 % et 71 %).",
+        "fingerprint": "fba3bbfd1184",
+        "invariants": "4542ebd9a253"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources 14/12/2026 : pas de ligne « Programme officiel » (rien à corriger côté registre). Relus : programme PC Seconde 2019 (education.gouv.fr, PDF 253347 : force et vecteur, pression seulement comme exemple de capteur, ni fluide ni pascal) ; PC spécialité Première générale 2019 (PDF 251859, « Description d'un fluide au repos » : pression, Mariotte, forces pressantes F = P.S, statique des fluides ; ni pression absolue/relative ni manomètre ni Hooke) ; annexe 2 Première STI2D (spe591) : aucune pression, seulement « force de frottement fluide » ; Éduscol cycle 4 (aide à la progression) : pression atmosphérique, mesurer une pression, modèle particulaire des états, force (point d'application, direction, sens, valeur). Corrigé : « Première » précisé en « Première générale » (l. 14, 22, 33, 57, STI2D sans pression) ; zone 3ème l. 57 : p = F ÷ S et F = p × S déclarées hors programme de 3e ; « en 3ème » remplacé par « dans le cours de 3ème » pour p = F/S (l. 26, 125, 177) ; l. 179 : loi de Hooke signalée en avance sur le programme de Première. Aucune instruction suspecte lue.",
+        "fingerprint": "9f31af652319",
+        "invariants": "b2ef84df530b"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de controle apres l'agent sources : relu l. 14, 20-33, 55-57, 125, 177, 179 (variantes 3eme et Seconde). Calculs refaits (18 850 N, 1 921 kg, 1 178 N, 990 N) : justes. Variante Seconde laissee intacte. Corrige variante 3eme l. 55 : 'Dans le cours de 3e' devient 'Dans le cours de 3e de ce site, [Pression, appuis et ecrasement](pression-appuis.md)' ; l. 57 : ajout 'les cours de 3e de ce site les presentent en avance' pour distinguer cours du site et programme officiel. Reserve l. 179 : 'en avance sur le programme' pour la loi de Hooke, absente des programmes de physique-chimie du lycee general, laissee (idiome du depot).",
+        "fingerprint": "6e053bbd9d0f",
+        "invariants": "60a780a8b364"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1 : planche des 10 dessins rendue (Chrome headless) et lue dessin par dessin, variantes 3ème/Seconde/facile comprises. Valeurs recalculées et vérifiées sur le dessin : droite F = 196,35 p (point à 6 bar sur 1 178 N), courbe F(d) = 0,471 d² (points 32, 40, 50, 63, 80, croisement 1 500 N à 56,4 mm), barres 1 178/990/1 870/1 682 N et ligne 981 N à l'échelle, échelle des pressions 0/1/7 bar, flèches perpendiculaires aux parois, sens des forces et couleurs conformes aux listes « Sur le schéma ». Corrections : « ≈ » ajouté devant les valeurs arrondies dans vrn-droite, vrn-faces, vrn-graphe-ex, vrn-graphe-ex2, vrn-graphe-ex3 (étiquettes et titres SVG) et dans 5 textes alternatifs du cours ; étiquette « air côté tige » de vrn-montage déplacée au-dessus de la chambre avant (elle était au-dessus de la chambre arrière, vide). Aucun chevauchement ni débordement.",
+        "fingerprint": "ac3ddeceacde",
+        "invariants": "15ac75a574ea",
+        "drawings": "778324af5a5c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 3 blocs python run (ex. 1 couvercle, ex. 2 choix du diamètre, ex. 3 force de rentrée) extraits en .py et passés à tools/check_python.py (isolé, deux graines, avertissements = erreurs) avant et après réécriture : 0 erreur, 0 avertissement ; relancés en python3 -I -W error, puis deux fois dans Pyodide 314.0.8 (site-cours/node_modules) sous Node : sorties identiques d'une exécution à l'autre et à CPython. Seul module : math (présent dans Pyodide) ; aucun appel interdit ; 2 à 4 lignes de sortie par bloc. Aucune erreur à corriger.",
+        "fingerprint": "ac3ddeceacde",
+        "invariants": "15ac75a574ea"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : valeurs du texte, des 4 zones de niveau (3ème, Seconde), des formules, de l'exemple travaillé, des démonstrations et des textes alternatifs recalculées : π×25² = 1963,50 ; π×10² = 314,16 ; 1963,5 − 314,2 = 1649,3 ; 0,6×1963,5 = 1178,1 ; 0,6×1649,3 = 989,6 ; 0,1×1963,5 = 196,35 ; 1178/9,81 = 120,1 kg ; 6×1963,5 = 11781 ; π×100² = 31415,9 ; 0,6×31415,9 = 18849,6 ; 18850/9,81 = 1921,5 ; 1500/0,6 = 2500 ; √(10000/π) = 56,42 ; π×31,5² = 3117,25 ; 0,6×3117,2 = 1870,3 ; 2803,08 ; 1681,8 ; marges 0,88 % et 71,4 % ; 1649,3/1963,5 = 0,84 exactement (84 % et 16 % sans ≈). Sorties Python identiques au texte (7 bar, 31415,9 mm², 18850 N, 1921 kg ; 2500 mm², 56,4 mm, 63 mm, 1870 N ; 1178/990/0,9 % et 1870/1682/71,4 %). Corrigé : « ≈ » ajouté devant 17 valeurs arrondies écrites sans lui (Données et Résultat des formules, tableau des symboles, S ≈ 1,9635 × 10⁻³ m² de l'étape 4, flèche violette, piège n° 1, ex. 2 sol. 3, conclusion et puces du graphe, ex. 3 sol. 1 et 3, conclusion et puces du schéma) ; les textes alternatifs des images avaient déjà reçu leurs ≈ par l'agent schémas pendant la passe. Laissés : « 50 mm < 56,4 mm < 63 mm » (inégalité vraie), marge du 63 mm à 71 % dans le texte et 71,4 % dans la sortie (même format .1f que 0,9 %).",
+        "fingerprint": "ac3ddeceacde",
+        "invariants": "15ac75a574ea"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : les 3 blocs réécrits, mêmes sorties. Noms français remplacés par des noms anglais (p_relative, diametre, surface, force, force_voulue, diametres, d_choisi, effort, d_tige, rentree, marge → GAUGE_PRESSURE, LID_DIAMETER, area, net_force, REQUIRED_FORCE, STANDARD_DIAMETERS, chosen_diameter, LOAD, ROD_DIAMETER, retraction_force, margin…) ; données en constantes nommées avec leur unité en commentaire ; facteur 0,1 caché dans « 6 * 0.1 » des ex. 2 et 3 nommé BAR_TO_N_PER_MM2 ; une étape par ligne dans l'ordre des démonstrations (pression absolue, rayon, aire, conversion, force, masse ; S = F/p, d = √(4S/π), choix, force ; aires pleine et annulaire, forces, marge), relation en commentaire. PEP 8 : lignes de print de plus de 79 caractères coupées. Cas limite : min() sur une liste vide (aucun diamètre normalisé assez grand) remplacé par un test explicite avec message. Pas de numpy, pas de division par zéro possible (p, π, effort constants non nuls), pas de boucle non bornée. check_format.py : 0 erreur (seul avertissement du cours : maths-video-choisie, hors de ma fonction).",
+        "fingerprint": "ac3ddeceacde",
+        "invariants": "15ac75a574ea"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral (14/12/2026). Toutes les valeurs recalculées en Python (calcul exact quand possible : 6000π, 315π) : 1963,5 ; 314,2 ; 1649,3 ; 1178 ; 989,6 ; 18849,6 ; 1921 ; 2500 ; 56,4 ; 3117,2 ; 1870 ; 2803 ; 1682 ; marges 0,877 % et 71,4 %. Erreurs corrigées : ex. 1, 18 850 ÷ 9,81 = 1 921,5 ne s'arrondit pas à 1 921 : la masse est calculée avec la force non arrondie 18 849,6 N (= 6 000 π) dans la solution et la démonstration ; ex. 3, la force de rentrée est donnée ≈ 989,6 N ≈ 990 N et la marge calculée avec 989,6 dans la solution comme dans la démonstration (incohérence 990 / 989,6 signalée par l'agent schémas). Formule symbolique avant l'AN ajoutée : S = π × r² (exemple), F = p × πd²/4 (ex. 2 et 3), marge = (F_rentrée − F_c)/F_c × 100 (ex. 3). « environ » remplacé par « ≈ » devant les valeurs arrondies (l. 22, 94, 102, 197, 311). Python, démonstrations et dessins concordants.",
+        "fingerprint": "430bea331042",
+        "invariants": "607433b861fd"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations (14/12/2026). Ajout dans les 3 démonstrations des lignes On cherche et Raisonnement (démonstration directe, page Acadomia). Hypothèse p_atm ≈ 1 bar posée dans les Données de l'ex. 1 ; justifications ajoutées (manomètre = écart à l'atmosphère ; P = m × g divisée par g ; force croissante avec d, or 50 < d_min < 63, donc 63 mm). Ex. 3 : la démonstration ne traitait pas la question 1 : force de sortie ajoutée ; conclusions de l'ex. 1, 2 et 3 complétées pour répondre à toutes les questions. Formules du cours F = p × S et aire du disque : physique hors formula_proofs.folders, pas de démonstration dépliable ajoutée (F = p × S est la définition de la pression du programme de Première).",
+        "fingerprint": "430bea331042",
+        "invariants": "607433b861fd"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul (14/12/2026). Homogénéité : N/mm² × mm² = N, d = √(4S/π) en mm, marge sans dimension. Ordre de grandeur : 6×10^5 Pa × 2×10^-3 m² ≈ 1 200 N. Cas particulier d_t = 0 : face annulaire = face pleine. Rapport (63/50)² = 1,5876, donc 1 178,1 × 1,5876 ≈ 1 870 N ; contrôle inverse d = 56,42 mm donne F = 1 500 N ; 0,6π × 525 = 315π ≈ 989,6 N ; 0,6π × 892,25 ≈ 1 681,9 N ; 84 % exact (2 100/2 500). Relecture de correcteur sur les variantes 3ème/Seconde : valeurs identiques au corps du cours. Aucune instruction suspecte dans le cours. Légendes et textes alternatifs des images non modifiés.",
+        "fingerprint": "430bea331042",
+        "invariants": "607433b861fd"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les modifications du vérificateur (calcul littéral). Planche des 10 dessins rendue en PNG (Chrome headless) et relue ; check_figures sans constat. Concordance vérifiée : vrn-graphe-ex1 (S ≈ 31 415,9 mm², F ≈ 18 850 N) avec les l. 22, 237, 275, 311 ; masse ≈ 1 921 kg (18 849,6 / 9,81 = 1 921,5) absente des dessins, sans conflit ; vrn-graphe-ex (S ≈ 1 963,5 mm², F ≈ 1 178 N, 120 kg) avec l'exemple travaillé S = π × r² ; vrn-graphe-ex2 (≈ 56,4 mm, Ø 63 ≈ 1 870 N) avec la justification du choix 63 mm ; vrn-graphe-ex3 (rentrée Ø 50 ≈ 990 N, marge ≈ 0,9 %, sortie ≈ 1 178 N, Ø 63 ≈ 1 682 N et ≈ 71 %) avec 989,6 N et la force de sortie ajoutée à la démonstration ; textes alternatifs conformes. Aucune modification.",
+        "fingerprint": "430bea331042",
+        "invariants": "607433b861fd",
+        "drawings": "f89ccb31ea24"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 de contrôle, exécution (après les corrections du vérificateur) : les 3 blocs python run extraits et passés à tools/check_python.py (0 erreur, 0 avertissement), relancés en python3 -I -W error, puis deux fois chacun dans Pyodide (site-cours/node_modules) sous Node : sorties identiques d'une exécution à l'autre et à CPython (7 bar, 31415.9 mm², 18850 N, 1921 kg ; 2500 mm², 56.4 mm, 63 mm, 1870 N ; Ø 50 : 1178/990 N, 0.9 % ; Ø 63 : 1870/1682 N, 71.4 %). Seul module : math. Aucune modification.",
+        "fingerprint": "430bea331042",
+        "invariants": "607433b861fd"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 de contrôle, concordance des passages modifiés : « ≈ » des l. 22, 94, 102, 197, 311 cohérent avec des valeurs arrondies (18 850 N, 1 921 kg, 1 bar, 1,9635e-3 m², 1 178 N) ; exemple travaillé S = π × r² = π × 25² = 1963,50 mm², comme le code (math.pi * radius ** 2) ; ex. 1 : m = 6000π / 9,81 = 1921,46 → 1 921 kg, sortie Python 1921 kg calculée elle aussi avec la force non arrondie ; p_atm ≈ 1 bar = ATMOSPHERIC_PRESSURE = 1 ; ex. 2 : 50 < 56,42 < 63, ce qui donne 63 mm, comme min(large_enough) du code ; ex. 3 : 0,6π × 525 = 989,60 N → 990 N affiché ; marge (989,6 − 981)/981 = 0,877 % → 0,9 % (sortie 0.9 %) ; sortie 0,6π × 625 = 1178,1 N dans la démonstration et en sortie du code (1178 N) ; 63 mm : 2803,1 mm², 1681,9 N, marge 71,46 % (texte 71 %, code 71.4 %). Aucune modification.",
+        "fingerprint": "430bea331042",
+        "invariants": "607433b861fd"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 de contrôle, lecture du code : les 3 blocs n'ont pas changé depuis ma passe précédente et suivent toujours l'ordre des démonstrations modifiées (ex. 1 : pression absolue, rayon, S = π r², conversion, F, m = F / g ; ex. 3 : la force de sortie, nouvelle dans la démonstration, était déjà calculée). Noms anglais, constantes nommées avec leur unité, PEP 8, pas de numpy ; cas limites : pas de division par zéro (GRAVITY, pressure, LOAD constants non nuls), racine d'un positif, boucles finies, cas « aucun diamètre ne suffit » traité. Aucune instruction suspecte dans le cours. Aucune modification.",
+        "fingerprint": "430bea331042",
+        "invariants": "607433b861fd"
       }
     ],
     "physique/fil-4-matiere-contrainte/hooke-traction.md": [
@@ -45444,6 +45572,134 @@
         "fingerprint": "0b587bcb3bd2",
         "invariants": "a8fb43d501d3",
         "drawings": "3aef69effab5"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater), plage 3ème → Première : 3 zones écrites dans « Ce que la notion représente », loi-de-hooke, contrainte-deformation, courbe-traction ; variante Première = texte d'origine inchangé. Variantes 3ème (P = m × g, tableau de proportionnalité, fonction linéaire, aire du disque, notation scientifique, MPa) et Seconde (modélisation d'une action par une force, principe d'inertie, coefficient directeur, grandeurs quotients) écrites avec les nombres du cours, recalculés en Python : 19,62 N et 29,43 N, rapport 1,5, k ≈ 0,49 N/mm, S ≈ 78,54 mm², σ ≈ 152,8 MPa, ΔL ≈ 0,218 mm, ε ≈ 7,28 × 10⁻⁴, 12 000 N ≈ poids de 1 220 kg, 152,8 / 235 ≈ 65 %, Re = 235 MPa, Rm = 360 MPa, rupture vers 26 %. Programmes relus : cycle 4 (ressource Éduscol de progression : ressort seulement pour des équilibres statiques, pression atmosphérique en notion implicite), Seconde PC 2019 (ni ressort, ni pression), Première PC 2019 (forces pressantes F = P.S, statique des fluides ; ni Hooke, ni élastique, ni contrainte), Première STI2D (force élastique, énergie potentielle élastique, pas de Hooke). Chaque variante 3ème et Seconde dit que Hooke, contrainte, déformation, Re et Rm ne sont pas au programme et annonce ce cours de Première puis le BUT. Aucune erreur certaine corrigée ailleurs ; signalé : F = P.S est au programme de Première, pas de Seconde (le cours dit « En Seconde, la force d'un vérin… »).",
+        "fingerprint": "12d80c1b3e94",
+        "invariants": "af6a8e6d975d"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 (14/12/2026), sources officielles : pas de ligne « Programme officiel » dans ce cours de physique (rien à corriger). Mentions de programme relues sur les textes officiels : PC Première générale 2019 (spe635, BO spécial n° 1 du 22/01/2019, partie Description d'un fluide au repos : pression, F = P.S ; ni Hooke, ressort, contrainte, déformation, module d'Young) ; SI Première-Terminale 2019 (spe640 : ni contrainte ni Hooke) ; enseignement technologique STI2D 2019 (spe591 annexe 1, § 3.2.3 Concept de résistance : contrainte normale, déformation et loi de Hooke en traction simple, module d'Young, limite élastique). Corrigé : l. 63 et l. 74, contrainte et déformation dites étudiées seulement au BUT, alors qu'elles figurent dans l'enseignement technologique STI2D ; l. 82, « la pression vue en 3ème » remplacée par P = F / S du programme de physique-chimie de Première générale (le cycle 4 ne donne pas P = F/S) ; l. 231, « En Seconde » devient « Dans le cours de Seconde » (F = p × S est au programme de Première, pas de Seconde). Vérifié exact : l. 25 (équilibre du ressort au cycle 4, Hooke hors programme de 3e), l. 31 (modélisation par une force et principe d'inertie en Seconde, Hooke hors programme de Seconde), l. 71, l. 109, l. 120. Aucune instruction suspecte dans le cours.",
+        "fingerprint": "90401f2cecfc",
+        "invariants": "fa90d52ffd2e"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle (14/12/2026) des modifications de l'agent sources. Relus en professeur : l. 63 (3ème, contrainte et déformation en enseignement technologique STI2D puis en RDM au BUT), l. 74 (Seconde, même ajout), l. 82 (Première, P = F / S des forces pressantes, programme de PC de Première générale), l. 231 (« Dans le cours de Seconde », cours pression-fluides.md de classe Seconde) : justes, clairs, cohérents avec les variantes (l. 71 dit déjà F = p × S au programme de Première) ; aucune modification. Ajouté hors zones, en tête de « Ce que la notion représente », un paragraphe « Place dans les programmes » (modèle mrua-chute-libre.md) : PC Première générale = pression et forces pressantes, sans Hooke, contrainte, déformation ni essai de traction ; ces notions en Première STI2D, enseignement technologique (spe591 annexe 1, § 3.2.3 relevé par l'agent sources) ; reprises en RDM au BUT. Aucune instruction suspecte dans le cours.",
+        "fingerprint": "17342339602c",
+        "invariants": "7141b01333b2"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 9 dessins rendue (Chrome headless) et lue dessin par dessin, variantes de niveau comprises (3ème, Seconde, Première, facile). Échelles et positions vérifiées : ressort (allongements 80/120 px dans le rapport 40/60 mm, points 19,62 N et 29,43 N sur la droite), courbe S235 (Re 235, Rm 360, rupture à ≈ 26 %), droites de Hooke (pentes 210 000 et 70 000 MPa), point de fonctionnement (ε ≈ 7,28e-4, σ ≈ 152,8), ex.1 (6,5 px/N et 6,5 px/mm), ex.2 (intersections 4,76e-4 et 1,43e-3), potence (flèches de traction sortantes), ex.3 (barres à 1,1 px/MPa). Couleurs des puces Sur le graphe/Sur le schéma conformes. Corrigé : ≈ ajouté devant les valeurs arrondies dans hk-graphe-ex.svg (S ≈ 78,54 mm², ≈ 65 % de Re, titre ≈ 0,22 mm), hk-graphe-ex2.svg (étiquettes et titre ≈ 4,76e-4, ≈ 1,43e-3, ≈ 0,095, ≈ 0,29 mm), hk-graphe-ex3.svg (étiquettes et titre ≈ 198,9, ≈ 127,3, ≈ 88,4 MPa) et dans 4 textes alternatifs du .md (figures 5, 6, 7, 9). Aucune injection relevée.",
+        "fingerprint": "a8a63759dc5e",
+        "invariants": "b14e2426353d",
+        "drawings": "4255efbdfda2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 3 blocs python run extraits en .py et passés à tools/check_python.py (isolé, deux exécutions, avertissements = erreurs) : 0 erreur, 0 avertissement ; mêmes sorties en CPython -I -W error et dans Pyodide (node_modules/pyodide du site, via Node). Modules : math seulement. Après correction du code (passe 3), blocs relancés : toujours 0 constat, sorties identiques.",
+        "fingerprint": "a8a63759dc5e",
+        "invariants": "b14e2426353d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : toutes les valeurs du texte, des variantes 3ème/Seconde/Première, des démonstrations, des tableaux et des textes alternatifs recalculées (S = 78,54 ; σ = 152,79 ; ε = 7,276e-4 ; ΔL = 0,2183 ; 65 % ; k = 0,4905 ; 60 mm ; 4,76e-4 ; 1,43e-3 ; 0,095 ; 0,29 ; 50,27 ; 198,9 ; 85 % ; 1,14 ; 85,1 ; 108,4 ; 10,4 ; 127,3 ; 113,1 ; 88,4 ; 0,51 ; 2,66) et comparées aux sorties Python. Erreur corrigée dans les variantes 3ème et Seconde : 0,218 ÷ 300 vaut 7,27e-4 et non 7,28e-4, remplacé par 0,2183 ÷ 300 ≈ 7,28e-4. Ajout de ≈ devant les valeurs arrondies qui n'en avaient pas (Résultat de la loi de Hooke, tableau des symboles, 65 %, 85 %, 127,3, 2,66, conclusion de l'exercice 3, puces Sur le graphe, 152,8 MPa en 3ème). Laissé : Python affiche ΔL alu = 0.286 mm, texte ≈ 0,29 mm (même valeur, une décimale de plus).",
+        "fingerprint": "a8a63759dc5e",
+        "invariants": "b14e2426353d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : noms français passés en anglais (nom -> material, modules -> young_moduli, allongement -> elongation, dl1/dl2 -> elongation_1/elongation_2) ; une étape par ligne dans l'ordre de la démonstration (exercice 1 : weight_1 puis k, weight_2 puis elongation_2 ; exercice 2 : elongation sortie de la f-string ; exercice 3 : section_min puis d_min, comme la démonstration, et section minimale affichée) ; facteur 2 nommé MIN_SAFETY_FACTOR. PEP 8 respecté, pas de numpy ; cas limites : divisions par des constantes non nulles, racine d'un positif, boucles bornées.",
+        "fingerprint": "a8a63759dc5e",
+        "invariants": "b14e2426353d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : variantes 3ème/Seconde/Première, formules, exemple travaillé, 3 exercices, démonstrations et blocs Python relus ; toutes les valeurs recalculées en Python (19,62 ; 29,43 ; k = 0,4905 ; S = 25π ≈ 78,54 ; σ ≈ 152,79 ; ε ≈ 7,276e-4 ; ΔL ≈ 0,2183 ; 65 % ; 1 223 kg ; 4,76e-4 ; 1,43e-3 ; 0,095 ; 0,29 ; 16π ≈ 50,27 ; 198,9 ; 85 % ; 1,14 ; 85,1 ; 108,4 ; 10,4 ; 127,3 ; 36π ≈ 113,1 ; 88,4 ; 0,51 ; 2,66) : aucune valeur fausse, ≈ présent devant chaque arrondi. Formule symbolique ajoutée avant l'application numérique : Les formules (Méthode k = F / ΔL, Résultat k = 19,62 / 40 ≈ 0,49 ; Méthode F / S = E × ΔL / L0), exemple travaillé (S = π × r², σ = F / S, σ / Re, ε = σ / E), exercice 1 (k = P / ΔL = 0,4905 ≈ 0,49, ΔL = P / k, F = m × g), exercice 2 (σ = F / S, ε = σ / E, ΔL = ε × L0), exercice 3 (σ = F / S, ΔL = σ × L0 / E, Smin = F / (Re / 2), dmin = √(4 Smin / π)). Variante Seconde : phrase sur le vérin reformulée (même sens). Légendes et textes alternatifs non modifiés.",
+        "fingerprint": "e51b929b4d7c",
+        "invariants": "620d83ef18d6"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : les 3 démonstrations reçoivent On cherche. et Raisonnement. (démonstration directe, page Acadomia) ; hypothèses explicitées (équilibre : la force du ressort compense le poids, ex. 1 ; zone élastique, ex. 2 ; Hooke valable sous Re, ex. 3) ; ex. 3 : σ / Re ≈ 0,85 < 1 justifie l'usage de Hooke, étape [4] ajoutée qui justifie le choix du rond de 12 mm (8 et 10 mm < dmin ≈ 10,4 mm) ; conclusions avec unité, qui répondent aux questions. Formules de Les formules : F = kΔL, σ = F/S, ε = ΔL/L0 sont des définitions ou une loi expérimentale ; ΔL = F L0 / (E S) est déduite dans la puce Méthode ; pas de démonstration dépliable sourcée (aucun cours de physique n'en a, physique hors formula_proofs.folders) : point laissé ouvert.",
+        "fingerprint": "e51b929b4d7c",
+        "invariants": "620d83ef18d6"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : allongements refaits par ΔL = F L0 / (E S) (0,2183 ; 1,1368 ; 0,0952 ; 0,5053 mm) ; contraintes du tirant par le rapport des carrés des diamètres (198,9 × 0,64 = 127,3 ; × 4/9 = 88,4) ; vérification dmin : π × 10,41² / 4 ≈ 85,1 mm² ; homogénéité : N/mm² = MPa, MPa × mm / MPa = mm, ε sans unité ; ordre de grandeur ε entre 1e-4 et 1e-3 conforme au piège n° 2 ; 29,43 / 0,4905 = 60 exactement. Relecture en correcteur : aucune autre erreur. Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "e51b929b4d7c",
+        "invariants": "620d83ef18d6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution (contrôle après vérificateur) : les 3 blocs python run (ex. 1, 2, 3) passent tools/check_python.py sans constat ; exécutés deux fois isolés (-I -W error), sortie identique, aucun avertissement. Aucun bloc modifié par le vérificateur. Aucune correction.",
+        "fingerprint": "e51b929b4d7c",
+        "invariants": "620d83ef18d6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : passages modifiés relus. Seconde l. 73 : S ≈ 78,54 mm², σ ≈ 152,8 MPa conformes. Exemple travaillé : ε ≈ 7,28e-4, ΔL ≈ 0,22 mm. Ex. 1 : k = 0,4905 N/mm, 60 mm = sortie. Ex. 2 : 100 MPa, 4,76e-4 / 0,095 mm, 1,43e-3 / 0,286 → 0,29 mm = sortie. Ex. 3 : 198,9 MPa et 1,14 mm, σ/Re = 0,846 ≈ 0,85 < 1, S_min 85,1 mm², 4×85,1/π ≈ 108,4, d_min 10,4 mm, nouvelle étape [4] (8 et 10 mm < 10,4 → 12 mm, 10 mm à 127,3 MPa refusé) = sortie, 88,4 MPa, 0,51 mm ; Re/σ ≈ 2,66 recalculé (non affiché par le code, conforme). Aucune correction.",
+        "fingerprint": "e51b929b4d7c",
+        "invariants": "620d83ef18d6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : code inchangé depuis ma vérification précédente ; noms anglais, constante MIN_SAFETY_FACTOR nommée, une étape par ligne, pas de numpy, pas de division par zéro ni racine négative (section_min > 0), boucles bornées. Aucune correction. check_format : 0 erreur propre à ce cours hors passe schémas en cours (agent parallèle).",
+        "fingerprint": "e51b929b4d7c",
+        "invariants": "620d83ef18d6"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après le vérificateur (calcul littéral). Planche des 9 dessins rendue en PNG (Chrome headless) et relue. Passages modifiés comparés aux dessins : Les formules et Méthode de l'allongement (hk-hooke : E acier 210 000, alu 70 000, rapport 3), exemple travaillé (hk-graphe-ex : S ≈ 78,54 mm², σ ≈ 152,8 MPa à ≈ 65 % de Re, ε ≈ 7,28e-4, ΔL ≈ 0,22 mm), exercice 1 (hk-graphe-ex1 : 19,62 N/40 mm, 29,43 N/60 mm, k ≈ 0,49 N/mm), exercice 2 (hk-graphe-ex2 : 100 MPa, ε 4,76e-4 et 1,43e-3, ΔL 0,095 et 0,29 mm), exercice 3 (hk-graphe-ex3 : 198,9 / 127,3 / 88,4 MPa, Re/2 = 117,5, d min ≈ 10,4 mm, Ø 12 retenu, ΔL ≈ 0,51 mm, Re/σ ≈ 2,66 ; échelle 1,1 px/MPa recalculée, hauteurs des barres et lignes exactes ; σ/Re ≈ 0,85 cohérent avec la barre Ø 8 et le ≈ 85 % de la solution). Phrase Seconde l. 73 sans dessin associé, cohérente avec hk-essai. Textes alternatifs et titres SVG conformes, couleurs des légendes « Sur le graphe/schéma » conformes. check_figures : 0 constat. Aucune modification.",
+        "fingerprint": "e51b929b4d7c",
+        "invariants": "620d83ef18d6",
+        "drawings": "6bc600215661"
       }
     ],
     "physique/fil-5-electricite-signaux/circuits-electriques-simples.md": [
