@@ -34,7 +34,7 @@ Un cours se lit de haut en bas dans cet ordre. Les parties 0 à 2 sont avant le 
 | 5 | Le lien dans le fil rouge (§ 5.3) | oui | section 3, schéma Mermaid |
 | 6 | Exemple travaillé (§ 5.4) | oui | section 4 |
 | 7 | Pièges classiques (§ 5.5) | oui | section 5 |
-| 8 | Exercices corrigés (§ 5.6) | oui | section 6, solutions repliées |
+| 8 | Exercices corrigés (§ 5.6) | oui | section 6, 7 exercices de difficulté 1 à 5, solutions repliées |
 | 9 | Ce qu'il faut retenir (§ 5.7) | oui | section 7 |
 | 10 | Récapitulatif / antisèche (§ 5.8) | oui | section 8, tableau |
 | 11 | Ressources et liens (§ 5.9) | oui | section 9, dernière |
@@ -148,6 +148,8 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ## Exercice 1 — Primitives et aires
 
+**Difficulté : 1/5**
+
 Énoncé.
 
 **Solution**
@@ -162,7 +164,15 @@ La solution, puis sa démonstration et sa vérification.
 print(…)
 ```
 
-## Exercice 3 — Énergie d'un cycle de presse (exercice pivot : bilan énergétique)
+## Exercice 7 — Énergie d'un cycle de presse (exercice pivot : bilan énergétique)
+
+**Difficulté : 5/5**
+
+Énoncé, avec le dessin du montage.
+
+**Rappel.** La notion empruntée, avec le lien vers [son cours](../fil-3-trigonometrie/trigonometrie-triangle.md).
+
+**Solution**
 
 # Ce qu'il faut retenir
 
@@ -250,11 +260,39 @@ Exactement trois citations, dans cet ordre : `> **Piège classique** : …`, `> 
 ### 5.6 Exercices corrigés
 
 1. La section commence par la phrase « Mettez en pratique. Essayez chaque exercice avant de regarder la solution. » (code `maths-exercices`).
-2. Une sous-partie par exercice : `## Exercice N — Titre`.
-3. Le **dernier** exercice est l'exercice pivot : `## Exercice 3 — Titre (exercice pivot : discipline)`, avec un vrai dessin de la pièce ou du montage **avant** la solution (code `maths-pivot`).
-4. Dans chaque exercice, dans cet ordre : l'énoncé (et son dessin) ; une ligne **Solution** seule en gras (code `maths-solution` ; hors des matières à fils, le site accepte aussi **Solution.**) ; la solution, avec son explication « **Ce que cela représente.** » ; un **graphe exact** en SVG de ce qui est étudié, lu par un paragraphe « **Sur le graphe.** » (code `maths-graphe-exact` ; le graphe peut être un panneau du dessin de l'énoncé, relu après la solution) ; la démonstration `::: demonstration` (code `demonstration`) ; la vérification ` ```python run `.
+2. Une sous-partie par exercice : `## Exercice N — Titre`, numérotés à partir de 1.
+3. **Sept exercices, de difficulté 1 à 5** (demande de Timmy, 14 décembre 2026), mesurée par rapport à la **classe du cours** (champ `classe` : 3ème, Seconde… BAC+5) :
 
-Sur le site : tout ce qui suit **Solution** jusqu'au titre suivant est **replié** comme du code dans un éditeur (« ▸ solution · 14 lignes repliées ») ; un choix « solutions : masquées / visibles » sous le titre de la section les ouvre ou les ferme toutes ; l'impression montre tout.
+   | Difficulté | Ce que l'exercice demande |
+   |---|---|
+   | 1 | une application directe du cours, facile pour la classe : une formule, une étape |
+   | 2 | une application en deux ou trois étapes, données toutes prêtes |
+   | 3 | un problème d'atelier : il faut choisir la méthode et organiser le calcul |
+   | 4 | un problème difficile pour la classe : plusieurs méthodes du cours enchaînées, une vérification critique du résultat |
+   | 5 | un problème très difficile pour la classe, qui **mêle une à deux notions d'autres cours** : chaque notion empruntée a son **rappel** et un **lien vers son cours** |
+
+   - La difficulté s'écrit seule sur la première ligne sous le titre : `**Difficulté : 3/5**` (code `exercice-difficulte`).
+   - Exactement 7 exercices (code `exercice-nombre`), rangés du plus facile au plus difficile, sans baisse, chaque niveau de 1 à 5 au moins une fois (code `exercice-progression`). Répartition conseillée : 1, 2, 3, 3, 4, 4, 5.
+   - Un exercice de difficulté 5 a, avant sa solution, un paragraphe `**Rappel.**` qui redit la notion empruntée et donne un lien relatif vers le cours qui la traite, par exemple `**Rappel.** Le cosinus d'un angle aigu ([trigonométrie dans le triangle rectangle](../fil-3-trigonometrie/trigonometrie-triangle.md)) vaut…` (code `exercice-rappel`).
+   - Ces contrôles s'appliquent aux cours de `exercise_levels.folders` de `tools/format-rules.json` : un cours ou un chapitre y entre quand ses exercices sont repris au nouveau format (les cours existants en ont trois).
+4. Le **dernier** exercice est l'exercice pivot : `## Exercice 7 — Titre (exercice pivot : discipline)`, avec un vrai dessin de la pièce ou du montage **avant** la solution (code `maths-pivot`) ; c'est en général l'exercice de difficulté 5.
+5. Dans chaque exercice, dans cet ordre : la ligne de difficulté ; l'énoncé (et son dessin) ; le rappel pour une difficulté 5 ; une ligne **Solution** seule en gras (code `maths-solution` ; hors des matières à fils, le site accepte aussi **Solution.**) ; la solution, avec son explication « **Ce que cela représente.** » ; un **graphe exact** en SVG de ce qui est étudié, lu par un paragraphe « **Sur le graphe.** » (code `maths-graphe-exact` ; le graphe peut être un panneau du dessin de l'énoncé, relu après la solution) ; la démonstration `::: demonstration` (code `demonstration`) ; la vérification ` ```python run `.
+
+Exemple d'un exercice de difficulté 5 dans un cours de Terminale sur les intégrales :
+
+~~~markdown
+## Exercice 7 — Énergie d'un vérin incliné (exercice pivot : bilan énergétique)
+
+**Difficulté : 5/5**
+
+Un vérin pousse une charge sur un plan incliné à 30° ; sa force varie avec la course…
+
+**Rappel.** Dans un triangle rectangle, le côté opposé à l'angle vaut l'hypoténuse multipliée par le sinus de cet angle ([trigonométrie dans le triangle rectangle](../fil-3-trigonometrie/trigonometrie-triangle.md)).
+
+**Solution**
+~~~
+
+Sur le site : la ligne de difficulté s'affiche telle quelle en gras sous le titre. Tout ce qui suit **Solution** jusqu'au titre suivant est **replié** comme du code dans un éditeur (« ▸ solution · 14 lignes repliées ») ; un choix « solutions : masquées / visibles » sous le titre de la section les ouvre ou les ferme toutes ; l'impression montre tout.
 
 ### 5.7 Ce qu'il faut retenir
 

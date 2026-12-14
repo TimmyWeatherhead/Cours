@@ -48,6 +48,7 @@ from source_quality import repository as source_quality
 from source_quality.domain import proof_findings
 from prompt_library import expected_prompts, load_rules as load_prompt_rules, read_library, repository_files, review as review_prompts
 from tracks import CourseCard, load_catalog, progression_by_track, render_progression
+import exercise_levels
 import level_text
 import figure_reading
 import function_demonstrations
@@ -180,6 +181,8 @@ MIN_INDEX_SIZE = float(DRAWINGS['min_index_size'])
 
 READING = RULES['reading']
 LEVEL_TEXT = RULES['level_text']
+EXERCISE_LEVELS = exercise_levels.load_rules(RULES['exercise_levels'])
+EXERCISE_LEVEL_FOLDERS = RULES['exercise_levels']['folders']
 ZONE_MARKER = level_text.ZoneMarker(**{k: v for k, v in LEVEL_TEXT['zone_marker'].items() if not k.startswith('$')})
 ROOT_INDEX = READING['root_index']
 GRADES_FIELD = READING['grades_field']
@@ -1092,6 +1095,14 @@ def check_level_text(course: Course, scale: level_text.GradeScale, report: Repor
         report.error(finding.code, course.name, finding.line, finding.message)
 
 
+def check_exercise_levels(course: Course, report: Report) -> None:
+    """Seven exercises of difficulty 1 to 5 (asked by Timmy, 2026-12-14), in the enrolled courses."""
+    if not in_folders(course.name, EXERCISE_LEVEL_FOLDERS):
+        return
+    for finding in exercise_levels.review(course.text, EXERCISE_LEVELS):
+        report.error(finding.code, course.name, finding.line, finding.message)
+
+
 def check_grade(course: Course, grades: set[str], report: Report) -> None:
     grade = course.header.get(GRADE_FIELD)
     if grade and grade_key(grade) not in grades:
@@ -1897,6 +1908,7 @@ def check(root: Path) -> Report:
             check_figures(root, course.name, report, figures_read)
         check_easy_read(course, report)
         check_level_text(course, scale, report)
+        check_exercise_levels(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
         elif relative.parts[0] in MODEL_FOLDERS:
