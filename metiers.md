@@ -34,7 +34,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 
 - description : Production et réseaux, machines tournantes et régimes transitoires.
 - cours : [Équations différentielles](mathematiques/fil-1-linearite/equations-differentielles.md)
-- à venir : Électricité, lois de base
+- cours : [Circuits électriques simples, série et dérivation](physique/fil-5-electricite-signaux/circuits-electriques-simples.md)
+- cours : [Loi d'Ohm, puissance et énergie électriques](physique/fil-5-electricite-signaux/tension-courant-ohm.md)
 
 ## Secteur : Agroalimentaire
 
@@ -140,7 +141,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Transmissions et vibrations](mathematiques/fil-3-trigonometrie/transmissions-engrenages-vibrations.md)
 - cours : [Équations différentielles](mathematiques/fil-1-linearite/equations-differentielles.md)
 - cours : [Moindres carrés](mathematiques/fil-5-algorithmique/moindres-carres.md)
-- à venir : Électricité, lois de base
+- cours : [Circuits électriques simples, série et dérivation](physique/fil-5-electricite-signaux/circuits-electriques-simples.md)
+- cours : [Loi d'Ohm, puissance et énergie électriques](physique/fil-5-electricite-signaux/tension-courant-ohm.md)
 
 ## Fonction : Outillage
 
@@ -184,7 +186,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Dichotomie](mathematiques/fil-5-algorithmique/dichotomie.md)
 - cours : [Équations différentielles](mathematiques/fil-1-linearite/equations-differentielles.md)
 - cours : [Python : objets](informatique/python/poo.md)
-- à venir : Électricité, lois de base
+- cours : [Circuits électriques simples, série et dérivation](physique/fil-5-electricite-signaux/circuits-electriques-simples.md)
+- cours : [Loi d'Ohm, puissance et énergie électriques](physique/fil-5-electricite-signaux/tension-courant-ohm.md)
 
 ## Fonction : Électricité
 
@@ -194,7 +197,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Nombres complexes](mathematiques/fil-3-trigonometrie/nombres-complexes.md)
 - cours : [Transmissions et vibrations](mathematiques/fil-3-trigonometrie/transmissions-engrenages-vibrations.md)
 - cours : [Équations différentielles](mathematiques/fil-1-linearite/equations-differentielles.md)
-- à venir : Électricité, lois de base
+- cours : [Circuits électriques simples, série et dérivation](physique/fil-5-electricite-signaux/circuits-electriques-simples.md)
+- cours : [Loi d'Ohm, puissance et énergie électriques](physique/fil-5-electricite-signaux/tension-courant-ohm.md)
 
 ## Fonction : Qualité
 

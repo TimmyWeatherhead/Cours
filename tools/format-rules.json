@@ -1552,6 +1552,7 @@
   "upcoming_courses": {
     "$comment": "Cours à venir : chaque ligne « - à venir : Nom » d'un fichier .md (hors skipped_folders) annonce un cours pas encore écrit. tools/upcoming_courses.py les regroupe, ajoute matière et classe depuis le fichier de classement et écrit la liste (contrôlée en CI par --check).",
     "key": "à venir",
+    "course_key": "cours",
     "output": "guide-redaction/cours-a-venir.md",
     "classifications": "tools/upcoming-courses.json",
     "labels": {

@@ -28,10 +28,12 @@ sys.path.insert(0, str(TOOLS))
 from upcoming_courses import (  # noqa: E402
     Classification,
     gather,
+    link_written,
     load_classifications,
     load_rules,
     read_mentions,
     render,
+    review_written,
 )
 
 FORMAT_RULES = json.loads((TOOLS / 'format-rules.json').read_text(encoding='utf-8'))
@@ -163,6 +165,50 @@ class TestRender(unittest.TestCase):
         self.assertFalse([line for line in imports if any(word in line for word in ('json', 'pathlib', 'repository', ' os'))])
 
 
+class TestWrittenCourses(unittest.TestCase):
+    """Un cours annoncé « à venir » qui est maintenant écrit (règle de Timmy, 2026-12-14 : toujours vérifier et relier)."""
+
+    PUBLISHED = {'physique/ohm.md': "Loi d'Ohm : tension et courant", 'physique/circuits.md': 'Circuits simples', 'outils/negociation.md': "Négociation et coût complet d'achat : le vrai prix"}
+
+    def courses(self, classifications=(NEGOTIATION, ELECTRICITY)):
+        return gather(all_mentions(), classifications, FILES | set(self.PUBLISHED))[0]
+
+    def test_written_course_still_upcoming_is_reported(self):
+        """Cours à venir : un cours classé « déjà écrit » encore annoncé « à venir » est signalé, avec le lien à mettre."""
+        links, findings = review_written(self.courses((ELECTRICITY,)), {'physique/ohm.md': self.PUBLISHED['physique/ohm.md']})
+        self.assertEqual(codes(findings), ['a-venir-deja-ecrit'])
+        self.assertEqual(links[ELECTRICITY.name], (("Loi d'Ohm", 'physique/ohm.md'),))
+
+    def test_course_with_the_same_title_is_found(self):
+        """Cours à venir : un cours publié dont le titre (avant « : ») est le nom annoncé est trouvé sans classement."""
+        links, findings = review_written(self.courses((NEGOTIATION,)), self.PUBLISHED)
+        self.assertIn("Négociation et coût complet d'achat", links)
+        self.assertEqual(links["Négociation et coût complet d'achat"], (("Négociation et coût complet d'achat", 'outils/negociation.md'),))
+        self.assertEqual(codes(findings), ['a-venir-deja-ecrit'])
+
+    def test_nothing_written_nothing_reported(self):
+        """Cours à venir : aucun cours écrit, aucune remarque."""
+        self.assertEqual(review_written(self.courses((NEGOTIATION,)), {}), ({}, ()))
+
+    def test_link_replaces_the_line_in_metiers(self):
+        """Cours à venir : la ligne « - à venir : Nom » devient une ligne « - cours : [titre](chemin) » par cours écrit, chemin depuis la racine pour metiers.md."""
+        text = link_written(CAREERS, 'metiers.md', {ELECTRICITY.name: (("Loi d'Ohm", 'physique/ohm.md'), ('Circuits simples', 'physique/circuits.md'))}, RULES)
+        self.assertNotIn('Électricité, lois de base', text)
+        self.assertIn("- cours : [Loi d'Ohm](physique/ohm.md)\n- cours : [Circuits simples](physique/circuits.md)\n", text)
+
+    def test_link_is_relative_in_a_course(self):
+        """Cours à venir : dans un cours, le lien est écrit depuis le dossier du cours."""
+        text = link_written(COURSE, 'management-de-projet/kanban.md', {NEGOTIATION.name: (('Négociation', 'outils/negociation.md'),)}, RULES)
+        self.assertIn('- cours : [Négociation](../outils/negociation.md)', text)
+
+    def test_link_already_in_the_section_is_not_doubled(self):
+        """Cours à venir : un lien déjà présent dans la même section n'est pas écrit deux fois ; la ligne « à venir » part quand même."""
+        careers = CAREERS + '- cours : [Ohm](physique/ohm.md)\n'
+        text = link_written(careers, 'metiers.md', {ELECTRICITY.name: (("Loi d'Ohm", 'physique/ohm.md'),)}, RULES)
+        self.assertEqual(text.count('physique/ohm.md'), 1)
+        self.assertNotIn('à venir : Électricité', text)
+
+
 class TestCommand(unittest.TestCase):
     """La commande tools/upcoming_courses.py sur un dépôt temporaire."""
 
@@ -201,8 +247,22 @@ class TestCommand(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             root = self.make_repository(folder)
             self.assertNotEqual(self.run_tool(root, '--check').returncode, 0)
-            self.run_tool(root)
+            self.run_tool(root, '--link')
             self.assertEqual(self.run_tool(root, '--check').returncode, 0)
+
+    def test_check_fails_until_the_written_course_is_linked(self):
+        """Cours à venir : --check échoue tant qu'un cours écrit reste « à venir » ; --link met le lien, retire le classement devenu inutile, et --check passe."""
+        with tempfile.TemporaryDirectory() as folder:
+            root = self.make_repository(folder)
+            self.run_tool(root)
+            failed = self.run_tool(root, '--check')
+            self.assertNotEqual(failed.returncode, 0)
+            self.assertIn('--link', failed.stderr)
+            self.assertEqual(self.run_tool(root, '--link').returncode, 0)
+            self.assertIn('- cours : [Ohm](physique/ohm.md)', (root / 'metiers.md').read_text(encoding='utf-8'))
+            names = [item.name for item in load_classifications(root / RULES.classifications)]
+            self.assertEqual(names, [NEGOTIATION.name])
+            self.assertEqual(self.run_tool(root, '--check').returncode, 0, self.run_tool(root, '--check').stderr)
 
     def test_check_fails_on_an_unclassified_course(self):
         """Cours à venir : --check échoue sur un cours à venir non classé, en disant lequel."""
