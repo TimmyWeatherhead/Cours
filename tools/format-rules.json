@@ -1568,5 +1568,85 @@
       "unclassified": "À classer",
       "none": "Aucun cours à venir."
     }
+  },
+  "course_structure": {
+    "$comment": "Document de référence « ordonnancement et structure d'un cours pour l'affichage web » (demande de Timmy, 2026-12-14 : le créer et le maintenir à jour). tools/course_structure_guide.py --check échoue si le document ne cite plus un élément des règles ci-dessous (« rule_paths » : chemins dans ce fichier, « [] » parcourt une liste), si les sections de « ordered_paths » n'y sont plus dans l'ordre, ou s'il ne cite plus entre accents graves un code du vérificateur relevé dans « codes ». Le site vérifie de son côté que le document cite chaque élément que son rendu connaît.",
+    "guide": "guide-redaction/ordonnancement-structure-cours-pour-affichage-web.md",
+    "rule_paths": [
+      "required_fields",
+      "fields",
+      "reading.grade_field",
+      "reading.grades_field",
+      "tracks.field",
+      "maths.sections",
+      "maths.exercises_sentence",
+      "maths.trap_titles",
+      "maths.cheat_sheet_header",
+      "maths.markers.chapter_line",
+      "maths.markers.comes_from",
+      "maths.markers.leads_to",
+      "maths.markers.chapter_start",
+      "maths.markers.key_point",
+      "maths.markers.trap",
+      "maths.markers.formula_meaning",
+      "maths.markers.symbols_table",
+      "maths.markers.first_step",
+      "maths.markers.pivot",
+      "maths.markers.solution",
+      "reading.deep_section_prefix",
+      "writing.programme_marker",
+      "writing.reasoning_marker",
+      "writing.demonstration_conclusion",
+      "formula_proofs.section",
+      "formula_proofs.source_marker",
+      "demonstrations.opening",
+      "demonstrations.closing",
+      "demonstrations.python",
+      "level_text.opening",
+      "level_text.zone_marker.opening",
+      "level_text.zone_marker.closing",
+      "level_text.zone_marker.separator",
+      "calculation_steps.opening",
+      "calculation_steps.closing",
+      "calculation_steps.levels[].name",
+      "french_text.easy_read_block.opening"
+    ],
+    "ordered_paths": [
+      "maths.sections"
+    ],
+    "codes": {
+      "$comment": "Codes du vérificateur que le document explique : chaque chaîne 'code' des fichiers « sources » qui vaut l'un des « exact » ou commence par l'un des « prefixes ».",
+      "sources": [
+        "tools/*.py",
+        "tools/*/*.py"
+      ],
+      "prefixes": [
+        "maths-",
+        "titre-",
+        "en-tete-",
+        "katex-",
+        "mermaid-",
+        "niveau-",
+        "python-"
+      ],
+      "exact": [
+        "calcul",
+        "calcul-litteral",
+        "demonstration",
+        "demo-fonction",
+        "preuve-formule",
+        "source-demonstration",
+        "approfondissement-titre",
+        "image-alt",
+        "lien-cours",
+        "programme",
+        "raisonnement",
+        "explication",
+        "etape-justifiee",
+        "paragraphe-long",
+        "source-officielle",
+        "filiere-absente"
+      ]
+    }
   }
 }

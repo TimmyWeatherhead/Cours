@@ -2,6 +2,8 @@
 
 Ce guide dit **comment écrire un cours pour qu'il parle comme un professeur spécialiste de la classe visée** : avec le vocabulaire, les notations et les définitions des programmes officiels, et avec des démonstrations rédigées comme sur une copie. Il sert à réécrire tous les cours du dépôt (mathématiques, management de projet, informatique, physique), fil par fil.
 
+L'ordre des parties d'un cours, leur écriture et leur affichage sur le site sont dans [Ordonnancement et structure d'un cours pour l'affichage web](ordonnancement-structure-cours-pour-affichage-web.md).
+
 Ce dossier n'est pas un cours : le site ne le publie pas (`readme.md` est ignoré) et le vérificateur le saute (`skipped_folders`).
 
 **Règle du projet.** Tout ce qui peut se contrôler automatiquement est contrôlé par `tools/check_format.py`, dans la section `writing` de `tools/format-rules.json`, avec ses tests dans `tests/test_check_format.py` (classe `TestWritingGuide`). Un dossier (une matière ou un fil) n'est soumis à ces contrôles qu'une fois réécrit : on l'ajoute alors à `writing.folders` et à `demonstrations.folders`.

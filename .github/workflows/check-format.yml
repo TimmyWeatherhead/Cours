@@ -30,6 +30,8 @@ jobs:
         run: python3 tools/agent_definitions.py --check
       - name: Vérifier que la liste des cours à venir est à jour
         run: python3 tools/upcoming_courses.py . --check
+      - name: Vérifier que le document sur l'ordre et la structure d'un cours est à jour
+        run: python3 tools/course_structure_guide.py .
       - name: Tester le vérificateur
         run: python3 -m unittest discover -s tests -v
       - name: Vérifier les cours

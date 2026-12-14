@@ -1,0 +1,376 @@
+# Ordonnancement et structure d'un cours pour l'affichage web
+
+Ce document dit **dans quel ordre viennent les parties d'un fichier `.md` de cours, comment chacune s'écrit, et comment le site l'affiche**. Il sert de référence à qui écrit ou reprend un cours (Timmy, les agents, le prompt de rédaction) et à qui touche au rendu du site.
+
+Il complète le [guide de rédaction](README.md), qui dit **comment écrire** (ton, vocabulaire, programmes officiels, sources), et le [modèle de chapitre](../mathematiques/parcours/modele-chapitre.md), qui donne un cours vide à remplir. Les règles exactes sont dans [`tools/format-rules.json`](../tools/format-rules.json) ; ce document les explique et les range dans l'ordre de lecture.
+
+**Il est tenu à jour par deux contrôles automatiques** (§ 10) : celui du dépôt Cours échoue si le document ne cite plus un élément des règles ou un code du vérificateur ; celui du dépôt site-cours échoue s'il ne cite plus un élément que le rendu du site connaît.
+
+## 1. Où se trouve un cours
+
+| Fichier | Rôle | Ce que le site en fait |
+|---|---|---|
+| `index.md` (racine) | en-tête seul : `nom`, `description`, `niveaux` (échelle Débutant → Expert), `classes` (échelle 3ème → BAC+5), `auteur`, `licence` | nom du site, échelles de niveau et de classe, auteur au centre de l'en-tête, licence dans le pied de page et à l'impression |
+| `<matière>/index.md` | en-tête : `nom`, `ordre`, `description` | une matière du menu et de la page « Tous les cours » (adresse `/matiere/<matière>`) |
+| `<matière>/<chapitre>/index.md` | en-tête : `nom`, `ordre`, `description` | un chapitre de la matière, replié dans le menu |
+| `<matière>/<chapitre>/<cours>.md` | **un cours** : en-tête puis texte | une page de cours (adresse `/cours/<matière>/<chapitre>/<cours>`) |
+| `<chapitre>/img/*.svg` | les dessins du cours | copiés avec le site, affichés en image (§ 7.9) |
+| `glossaire.md` | les mots expliqués selon la classe | mots colorés dans tous les cours (§ 8) |
+| `metiers.md` | les profils métier et leurs cours, dont les cours `à venir` | page « ~/Métiers » ; la liste [cours-a-venir.md](cours-a-venir.md) |
+
+Les fichiers `index.md`, `README.md`, `glossaire.md`, `metiers.md`, `prompts.md` ne sont pas des cours (`skipped_files`), ni les dossiers `tools`, `tests`, `guide-redaction`, `a-valider` (`skipped_folders`). Un cours de mathématiques, de physique ou de résistance des matériaux vit dans un chapitre dont le dossier commence par `fil-` (un fil rouge).
+
+## 2. L'ordre complet d'un cours
+
+Un cours se lit de haut en bas dans cet ordre. Les parties 0 à 2 sont avant le premier titre ; les parties 3 à 11 sont les sections `#`, toujours dans cet ordre (code `maths-sections` pour les matières de `maths.subject_folders` : `mathematiques`, `physique`, `resistance-des-materiaux`).
+
+| N° | Partie | Obligatoire | Affichage sur le site |
+|---|---|---|---|
+| 0 | En-tête `--- … ---` (§ 3) | oui | titre `h1`, résumé, niveau, classe, étiquettes, temps de lecture, date de mise à jour |
+| 1 | Ligne du fil rouge `> **Fil rouge …**` (§ 4.1) | oui (matières à fils) | encadré en tête de page, liens « Vient de » et « Sert à » cliquables |
+| 2 | Ligne du programme `> **Programme officiel** · …` (§ 4.2) | oui (cours réécrits) | même encadré, icône-lien vers chaque texte officiel |
+| 3 | Ce que la notion représente (§ 5.1) | oui | section 1 du sommaire |
+| 4 | Les formules (§ 5.2) | oui | section 2 |
+| 5 | Le lien dans le fil rouge (§ 5.3) | oui | section 3, schéma Mermaid |
+| 6 | Exemple travaillé (§ 5.4) | oui | section 4 |
+| 7 | Pièges classiques (§ 5.5) | oui | section 5 |
+| 8 | Exercices corrigés (§ 5.6) | oui | section 6, solutions repliées |
+| 9 | Ce qu'il faut retenir (§ 5.7) | oui | section 7 |
+| 10 | Récapitulatif / antisèche (§ 5.8) | oui | section 8, tableau |
+| 11 | Ressources et liens (§ 5.9) | oui | section 9, dernière |
+
+**Autres matières** (informatique, management de projet, conception industrielle) : même ordre, avec deux titres adaptés à une méthode plutôt qu'à une notion : « Ce que la méthode représente » à la place de la partie 3, et « Les règles et les outils » (ou « Les règles et les indicateurs » en management) à la place de la partie 4. Le vérificateur ne contrôle l'ordre strict que dans les matières à fils rouges.
+
+### Le squelette d'un cours
+
+~~~markdown
+---
+titre: Intégrales : de la vitesse à la distance
+niveau: intermediaire
+classe: Terminale
+filiere: [lycée]
+tags: [terminale, intégrale, primitive, aire]
+ordre: 7
+resume: L'intégrale additionne une grandeur qui varie : c'est l'aire sous la courbe.
+---
+
+> **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [dérivation](derivation-vitesse.md) · **Sert à** : [calcul intégral (F211)](calcul-integral.md)
+
+> **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · calcul intégral
+
+# Ce que la notion représente
+
+## Additionner ce qui varie
+
+<!-- zone-niveau additionner-ce-qui-varie : Seconde → Terminale -->
+::: niveau Seconde
+Le texte pour un lecteur de seconde.
+:::
+
+::: niveau Terminale
+Le même passage pour un lecteur de terminale.
+:::
+
+::: facile
+Des phrases courtes. Une idée par phrase.
+:::
+
+## Plus les tranches sont fines, plus c'est exact
+
+![Description complète du dessin, avec ses valeurs](img/integ-rectangles.svg)
+
+> **À retenir** : l'intégrale additionne une grandeur qui varie.
+
+# Les formules
+
+## Le théorème fondamental
+
+$$\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)$$
+
+**Ce que cela représente.**
+
+- **Données.** Une fonction $f$ continue sur $[a\,;\,b]$, une primitive $F$.
+- **Résultat.** $\int_a^b f = F(b) - F(a)$.
+- **Interprétation.** L'aire se lit sur la primitive.
+
+::: demonstration Le théorème fondamental
+**Données.** … **On cherche.** …
+
+**Raisonnement.** Démonstration directe.
+
+**Étape 1, la dérivée de l'aire.** …
+
+:::: calcul De F(b) − F(a) à l'intégrale
+- [2] Étape clé.
+- [4] Chaque règle citée.
+- [1] Résultat.
+::::
+
+**Conclusion.** …
+
+**Source.** [J.-C. Breton, Intégrale de Riemann, université de Rennes 1](https://…)
+:::
+
+| Symbole | Signification | Exemple GMP |
+|---|---|---|
+| $F$ | une primitive de $f$ | énergie |
+
+## Approfondissement : l'intégrale comme limite d'une somme
+
+Une partie d'une classe plus avancée, repliée pour les lecteurs plus jeunes.
+
+# Le lien dans le fil rouge
+
+```mermaid
+flowchart TB
+  A[Dérivation] --> B[Intégrales] --> C[Calcul intégral]
+```
+
+# Exemple travaillé
+
+**Étape 1, poser le problème.** …
+
+```python run
+print(round(200.0, 2))
+```
+
+# Pièges classiques
+
+> **Piège classique** : …
+
+> **Piège n°2** : …
+
+> **Piège n°3** : …
+
+# Exercices corrigés
+
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
+
+## Exercice 1 — Primitives et aires
+
+Énoncé.
+
+**Solution**
+
+La solution, puis sa démonstration et sa vérification.
+
+::: demonstration
+… **Raisonnement.** … **Conclusion.** …
+:::
+
+```python run
+print(…)
+```
+
+## Exercice 3 — Énergie d'un cycle de presse (exercice pivot : bilan énergétique)
+
+# Ce qu'il faut retenir
+
+- L'intégrale se calcule avec une primitive :
+  - $\boldsymbol{\int_a^b f = F(b) - F(a)}$
+
+# Récapitulatif / antisèche
+
+| Ce que je veux faire | Outil / formule | Section |
+|---|---|---|
+| Calculer une intégrale | primitive, puis $F(b) - F(a)$ | Exemple travaillé |
+
+# Ressources et liens
+
+- [Vidéo — Auteur : sujet](https://youtu.be/…)
+- [YouTube — intégrale, terminale](https://www.youtube.com/results?search_query=…)
+- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
+~~~
+
+## 3. L'en-tête (front matter)
+
+Entre deux lignes `---`, en tête du fichier (code `en-tete-absent` s'il manque). Une clé par ligne, `clé: valeur` ; une liste s'écrit `[a, b, c]`.
+
+| Champ | Obligatoire | Contenu | Affichage sur le site |
+|---|---|---|---|
+| `titre` | oui | le titre du cours, **sans niveau** (le site l'affiche déjà, code `titre-niveau`) ; pas de KaTeX : exposants Unicode (x², eⁱᶿ), code `maths-entete-katex` | le seul `h1` de la page, l'onglet du navigateur, la carte de l'accueil, les résultats de recherche |
+| `niveau` | oui | `debutant`, `intermediaire`, `avance` ou `expert` (en maths, imposé par la classe, code `maths-niveau`) | pastille de niveau ; tri des cours d'un chapitre |
+| `classe` | oui pour les cours réécrits | une classe de l'échelle `classes` de `index.md` (3ème … BAC+5), code `maths-classe-lecture` | classe affichée, choix par défaut de « Lire au niveau », plage des variantes `::: niveau` |
+| `filiere` | oui dans `tracks.required_folders` (code `filiere-absente`) | liste des filières : collège, lycée, BUT, prépa, licence, master, ingénieur | pages de progression par filière |
+| `tags` | oui | étiquettes ; en maths, la **première** est la classe (code `maths-classe`) et, si le titre cite une fiche du PPN (F111…), la **deuxième** est cette fiche (code `maths-fiche`) | étiquettes cliquables (`#étiquette`) qui filtrent la recherche |
+| `ordre` | oui | un nombre : la place du cours dans son chapitre | ordre du menu et de la page du chapitre |
+| `resume` | oui | deux phrases qui disent ce que le cours apporte | sous le titre, sur la carte du cours, dans les métadonnées de partage |
+| `serie` | non | le nom d'une série de cours d'un même chapitre | cours regroupés et ordonnés dans leur série |
+| `matiere`, `chapitre` | non | rangement forcé quand le dossier ne suffit pas | matière et chapitre affichés à la place de ceux du dossier |
+| `brouillon` | non | `oui` ou `non` | un brouillon n'est **pas publié** (absent du catalogue) |
+
+Le texte ne recommence pas par `# Titre` : le site affiche déjà le titre (code `titre-repete`). Un champ obligatoire absent ou vide donne `en-tete-champ`.
+
+## 4. Le chapeau : les lignes avant le premier titre
+
+Ce sont les deux seules citations `>` permises hors « À retenir » et pièges (code `maths-citation`).
+
+### 4.1 La ligne du fil rouge
+
+`> **Fil rouge N (nom du fil)** · **Vient de** : [cours](…) · **Sert à** : [cours](…)`, première ligne du texte (code `maths-fil-rouge`). Le premier cours d'un fil écrit **Point de départ du fil** à la place de « Vient de ». Hors maths, la ligne peut nommer un référentiel (« **Référentiel : …** »).
+
+Sur le site : un encadré en tête de page ; « Vient de » donne aussi au niveau de lecture les cours prérequis.
+
+### 4.2 La ligne du programme officiel
+
+`> **Programme officiel** · <programme> · <partie du programme>`, juste sous la ligne du fil rouge (dans la même citation ou dans une citation suivante). Le programme est cité **exactement** comme dans le registre `tools/official-sources.json` et doit s'appliquer aujourd'hui (codes `programme`, `source-officielle`).
+
+Sur le site : chaque texte reconnu dans le registre reçoit une **icône-lien** (maillon violet) qui ouvre le texte officiel dans un nouvel onglet, écrite au build.
+
+## 5. Les sections, dans l'ordre
+
+Chaque section commence par un titre `#`. Le site les numérote (1, 2, 3…) et les met dans le sommaire.
+
+### 5.1 Ce que la notion représente
+
+- Au moins **deux sous-parties `##`**, chacune une idée, avec un titre en phrase (code `maths-representation`).
+- Une situation concrète d'abord, puis la définition, puis la formule ; les zones adaptées au niveau (`::: niveau`, § 7.2) et le texte facile à lire (`::: facile`, § 7.3) vont ici.
+- Un dessin ou un schéma Mermaid par idée quand il aide.
+- **Une seule** citation `> **À retenir** : …`, à la fin de la section (code `maths-a-retenir`).
+
+### 5.2 Les formules
+
+- Une sous-partie `##` par formule : la formule dans un bloc `$$…$$` seul sur sa ligne, puis le marqueur **Ce que cela représente.** suivi de sa liste de puces (§ 7.6, code `maths-formules`).
+- Chaque formule théorique a sa **démonstration repliée** `::: demonstration <titre>`, finie par une ligne **Source.** officielle ou universitaire (codes `preuve-formule`, `source-demonstration`, § 7.4).
+- La section finit par le tableau `| Symbole | Signification | Exemple GMP |` (code `maths-symboles`, avertissement).
+- Une notion d'une classe plus avancée va dans une sous-partie `## Approfondissement : <titre>` (§ 7.1).
+
+### 5.3 Le lien dans le fil rouge
+
+Un schéma Mermaid « prérequis → notion → extensions », de haut en bas (code `maths-lien-fil`, § 7.8), puis quelques phrases qui disent d'où vient la notion et où elle sert. Les cases peuvent mener aux autres cours (`click`).
+
+### 5.4 Exemple travaillé
+
+Une situation d'atelier résolue **par étapes nommées en gras** : `**Étape 1, …**`, `**Étape 2, …**` (code `maths-exemple`), puis une vérification `python run` (§ 7.10).
+
+### 5.5 Pièges classiques
+
+Exactement trois citations, dans cet ordre : `> **Piège classique** : …`, `> **Piège n°2** : …`, `> **Piège n°3** : …` (code `maths-pieges`). Sur le site : trois encadrés.
+
+### 5.6 Exercices corrigés
+
+1. La section commence par la phrase « Mettez en pratique. Essayez chaque exercice avant de regarder la solution. » (code `maths-exercices`).
+2. Une sous-partie par exercice : `## Exercice N — Titre`.
+3. Le **dernier** exercice est l'exercice pivot : `## Exercice 3 — Titre (exercice pivot : discipline)`, avec un vrai dessin de la pièce ou du montage **avant** la solution (code `maths-pivot`).
+4. Dans chaque exercice, dans cet ordre : l'énoncé (et son dessin) ; une ligne **Solution** seule en gras (code `maths-solution`) ; la solution, avec son explication « **Ce que cela représente.** » ; un **graphe exact** en SVG de ce qui est étudié, lu par un paragraphe « **Sur le graphe.** » (code `maths-graphe-exact` ; le graphe peut être un panneau du dessin de l'énoncé, relu après la solution) ; la démonstration `::: demonstration` (code `demonstration`) ; la vérification ` ```python run `.
+
+Sur le site : tout ce qui suit **Solution** jusqu'au titre suivant est **replié** comme du code dans un éditeur (« ▸ solution · 14 lignes repliées ») ; un choix « solutions : masquées / visibles » sous le titre de la section les ouvre ou les ferme toutes ; l'impression montre tout.
+
+### 5.7 Ce qu'il faut retenir
+
+Une liste : une idée par puce ; chaque formule **en gras** (`$\boldsymbol{…}$`, code `maths-retenir-gras`), **seule sur sa sous-puce** (code `maths-retenir-ligne`) ; la dernière puce donne une image mentale.
+
+### 5.8 Récapitulatif / antisèche
+
+Un tableau dont l'en-tête est exactement `| Ce que je veux faire | Outil / formule | Section |` (code `maths-antiseche`). Sur le site : un tableau qui défile dans son cadre sur smartphone.
+
+### 5.9 Ressources et liens
+
+- Au moins une **vidéo choisie** : `- [Vidéo — Auteur : sujet](https://youtu.be/…)` (YouTube ou Exo7 sur Lille.Pod, code `maths-video-choisie`, avertissement), en plus des recherches `- [YouTube — sujet](https://www.youtube.com/results?search_query=…)`.
+- Les vidéos ne vont **que** dans cette section, en liens, jamais intégrées (`<iframe>`, `<video>` : code `maths-video`).
+- La **dernière ligne** est le lien vers l'annuaire de la matière, par exemple `- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)` (code `maths-ressources`).
+
+## 6. Le cours vu sur le site
+
+Ce que le visiteur voit, de haut en bas : le fil d'Ariane (matière › chapitre), le titre, le résumé, le niveau, la classe, le temps de lecture et la date de mise à jour ; la barre `$ réviser` (progression, ☆ Favori, impression) ; les listes « Lire au niveau » et « Détail des calculs » quand le cours a des zones de niveau ou des calculs ; le sommaire (à droite sur grand écran, replié sous « Sommaire » sur petit écran) ; puis le texte, section par section ; le bouton « Remonter en haut de la page » ; le nuage de mots du glossaire.
+
+Rien de tout cela ne s'écrit dans le `.md` : le site le tire de l'en-tête, des titres et des blocs.
+
+## 7. Les blocs et éléments du texte
+
+### 7.1 Titres
+
+- `#` est une section, `##` une sous-partie, `###` un détail. Le site décale d'un niveau (`#` → `h2`), numérote (« 1.2 »), donne une ancre unique et un maillon de copie de lien. Un niveau sauté (`###` sous `#`) donne `titre-saut` (vérificateur) et un avertissement au build.
+- Une sous-partie `## Approfondissement : <titre>` (ou `###`) est **repliée** pour un lecteur d'une classe plus jeune que celle du cours, avec un bouton pour l'ouvrir ; l'impression l'ouvre. Un titre qui commence par « Approfondissement » sans « : » donne `approfondissement-titre`.
+
+### 7.2 Texte adapté au niveau : `::: niveau`
+
+Un passage écrit une fois par classe, en blocs `::: niveau <classe>` … `:::` qui se suivent, précédés d'un repère caché `<!-- zone-niveau <nom> : <première classe> → <dernière classe> -->`.
+
+- Classes de la plus jeune à la plus avancée, une fois chacune (`niveau-ordre`), toutes connues de l'échelle `classes` (`niveau-classe`) ; au moins deux variantes (`niveau-seul`) ; la variante de la classe du cours est écrite, en dernier (`niveau-cours`) ; plage de N-2 à N (`niveau-plage`) ; bloc refermé (`niveau-bloc`).
+- Repère : présent et bien formé (`niveau-repere`), nom unique dans le cours (`niveau-repere-double`), plage égale à celle des variantes (`niveau-repere-plage`).
+- Pas de démonstration, de formule de référence ni de code Python dans ces blocs.
+
+Sur le site : on lit la variante de la classe choisie dans « Lire au niveau », ou la dernière écrite avant elle ; sans choix, celle de la classe du cours. Le repère n'apparaît ni à l'écran ni dans la recherche. Un PDF indique en tête le niveau choisi.
+
+### 7.3 Texte facile à lire : `::: facile`
+
+Le texte d'une section écrit au niveau A2 (lecteurs reconnus par la MDPH), en fin de section, refermé par `:::`. Sur le site : replié sous « Facile à lire », une phrase par ligne.
+
+### 7.4 Démonstration : `::: demonstration`
+
+`::: demonstration` (dans un exercice) ou `::: demonstration <titre>` (sous une formule), refermé par `:::`. Contenu dans l'ordre : **Données.**, **On cherche.**, **Raisonnement.** (l'un des cinq types, code `raisonnement`), les étapes **Étape 1, …** justifiées (pas de flèche ⟹, jamais deux `$$…$$` sans phrase entre eux : `etape-justifiee`), **Conclusion.** (code `demonstration`), et sous une formule **Source.** (code `source-demonstration`). Une démonstration sur une fonction contient un bloc `:::: calcul` avec des étapes [3] et [4] (code `demo-fonction`).
+
+Sur le site : un pli fermé « Démonstration pas à pas » (ou « Démonstration : <titre> ») ; ouvert à l'impression.
+
+### 7.5 Détail des calculs : `:::: calcul`
+
+Quatre deux-points, pour pouvoir aller dans une démonstration : `:::: calcul <titre>` … `::::`. Une puce par étape, `- [niveau] …` ; une suite d'étape est décalée de 2 espaces. Niveaux : [1] « Résultat seul » (toujours la dernière étape), [2] « Étapes clés », [3] « Détaillé », [4] « Toutes les étapes » ; au moins une étape [4]. Mauvaise forme : code `calcul`.
+
+Sur le site : la liste « Détail des calculs » règle tous les calculs de la page ; les boutons « − détail » / « + détail » règlent un seul calcul ; une étape s'affiche quand son niveau est inférieur ou égal au niveau choisi.
+
+### 7.6 Explications d'un résultat
+
+Un marqueur seul sur sa ligne (**Ce que cela représente.**, **Sur le graphe.**, **Sur le schéma.**), une ligne vide, puis une liste de puces « - **Étiquette.** … » : **Données.**, **Méthode.**, **Résultat.**, **Interprétation.** (code `explication`). Méthode et Résultat écrivent le calcul avec les symboles (`calcul-litteral`). Une puce fait au plus 40 mots, un paragraphe au plus 60 (`paragraphe-long`).
+
+### 7.7 Formules : KaTeX
+
+- `$…$` dans le texte, `$$…$$` seul sur ses lignes, ou un bloc ` ```math `. Le site les rend au build avec KaTeX ; chaque bloc a un bouton « Copier LaTeX ».
+- Un bloc `$$` est entouré de lignes vides (`maths-espace`) et refermé (`katex-bloc-ouvert`) ; une fraction au milieu d'une phrase va dans un bloc `$$` (`maths-fraction`) ; virgule décimale `0{,}75` (`maths-virgule`) ; une commande sans sa barre oblique (`katex-commande`) ; pas de `%` dans `\text{}` (`katex-pourcent`).
+
+### 7.8 Schémas : ` ```mermaid `
+
+- Lus de haut en bas, `flowchart TB` (`mermaid-sens`) ; 2 à 4 mots par ligne d'étiquette, puis `<br/>` (`mermaid-ligne-longue`) ; pas de KaTeX, des caractères Unicode (`mermaid-katex`) ; une case cliquable `click <case> href "<lien>"` nomme une case qui existe et mène à un cours qui existe (`mermaid-lien`).
+- `accTitle:` et `accDescr:` donnent le texte lu par les lecteurs d'écran.
+
+Sur le site : le schéma est dessiné au build en deux images (thème clair, thème sombre), dans une carte avec « Agrandir » et « Code » (la source, cachée jusqu'au clic) ; les cases cliquables mènent aux cours.
+
+### 7.9 Dessins : images SVG
+
+`![texte alternatif complet, avec les valeurs du dessin](img/nom.svg)` sur sa propre ligne. Le texte alternatif est obligatoire (`image-alt`) : c'est lui que lisent l'agent schémas et les lecteurs d'écran. Le dessin est un SVG sur fond blanc dans le dossier `img/` du chapitre, sans ressource externe, avec un titre (codes `svg-…` du vérificateur). Sur le site : une image qui s'agrandit au clic.
+
+### 7.10 Python exécutable : ` ```python run `
+
+Le bloc tourne dans le navigateur du visiteur (Pyodide). Le vérificateur l'exécute deux fois dans un Python isolé : syntaxe (`python-syntaxe`), exécution (`python-execution`), durée (`python-duree`), modules permis (`python-module`), appels interdits (`python-interdit`), hasard avec graine (`python-hasard`), une sortie (`python-sortie`), arrondi comme le texte (`python-arrondi`), valeurs égales à celles du texte (`python-concordance`).
+
+Sur le site : un bouton « ▶ Exécuter » à côté de « Copier » ; la sortie s'affiche sous le bloc ; le programme est arrêté après 10 secondes.
+
+### 7.11 Code ordinaire
+
+` ```langage ` (sql, ts, java…) : coloré au build, bouton « Copier », lignes qui passent à la ligne dans le cadre.
+
+### 7.12 Tableaux
+
+Tableaux Markdown `| … |`. Sur le site : ils défilent dans leur cadre sur un petit écran.
+
+### 7.13 Liens entre cours
+
+`[texte](../autre-chapitre/cours.md)` ou `[texte](cours.md#ancre)` : le chemin relatif d'un fichier qui existe (`lien-cours`). Le site le transforme en adresse de page. Règle de Timmy : quand un cours parle d'une notion traitée ailleurs, il met un lien vers ce cours.
+
+### 7.14 Citations
+
+Seules six citations `>` sont permises : la ligne du fil rouge, la ligne « Programme officiel », « À retenir » et les trois pièges (`maths-citation`).
+
+## 8. Ce que le site ajoute à partir d'autres fichiers
+
+- **Glossaire** (`glossaire.md`) : la première fois qu'un mot du glossaire apparaît dans une section, il est légèrement coloré ; un survol, un toucher ou le clavier ouvre sa définition écrite pour la classe du lecteur, avec sa norme. Rien à écrire dans le cours.
+- **Cours à venir** : une ligne `- à venir : Nom` (dans `metiers.md` aujourd'hui) annonce un cours pas encore écrit ; ils sont rassemblés dans [cours-a-venir.md](cours-a-venir.md).
+- **Programmes officiels** : registre `tools/official-sources.json` (icône-lien du § 4.2).
+
+## 9. Ce qui peut aller dans quoi
+
+| Bloc | Peut contenir | Ne contient pas |
+|---|---|---|
+| `::: niveau` | texte, formules `$…$`, listes, dessins | démonstration, formule de référence, `python run` |
+| `::: facile` | phrases courtes | formules complexes, code |
+| `::: demonstration` | texte, `$$…$$`, `:::: calcul` | une autre démonstration |
+| `:::: calcul` | puces `- [n]`, `$$…$$` décalés de 2 espaces | une démonstration |
+| solution (après **Solution**) | tout, jusqu'au titre suivant | un titre (il ferme la solution) |
+
+Un bloc `:::` se ferme à la première ligne `:::` : c'est pourquoi le calcul a quatre deux-points.
+
+## 10. Garder ce document à jour
+
+- **Dépôt Cours** : `python3 tools/course_structure_guide.py .` (lancé par `check-format.yml` à chaque PR) échoue si ce document ne cite plus un élément des règles listées dans la section `course_structure` de `tools/format-rules.json` (champs, sections, marqueurs, blocs), si les sections n'y sont plus dans l'ordre, ou si un code du vérificateur sur la structure n'y est pas cité entre accents graves. `--copy-to <chemin>` en écrit aussi une copie (dossier « nouveaux cours à valider » de l'ordinateur de Timmy). Tests : `tests/test_course_structure.py`.
+- **Dépôt site-cours** : `node tools/check-structure-guide.ts <dossier Cours>` (dans `ci.yml`, après la récupération des cours) échoue si ce document ne cite plus un élément que le rendu connaît (mots des blocs `:::`, champs d'en-tête, **Solution**, `python run`, `mermaid`, `math`, « Approfondissement », repère `zone-niveau`).
+- **Ajouter un élément** : écrire sa règle (vérificateur ou rendu, avec ses tests), puis sa place dans ce document (§ 2 si c'est une section, § 7 si c'est un bloc), dans la même PR ; ajouter son chemin à `course_structure.rule_paths` s'il vient de `format-rules.json`.
