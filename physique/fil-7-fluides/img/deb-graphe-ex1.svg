@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Aspiration d'une pompe de 15 L/min : la vitesse doit rester sous 1,5 m/s ; dans la conduite de diamètre 25 mm, v = 0,51 m/s ; le diamètre minimal vaut 14,6 mm ; un tube de diamètre 16 mm donnerait 1,24 m/s</title>
+<title id="t">Aspiration d'une pompe de 15 L/min : la vitesse doit rester sous 1,5 m/s ; dans la conduite de diamètre 25 mm, v ≈ 0,51 m/s ; le diamètre minimal vaut ≈ 14,6 mm ; un tube de diamètre 16 mm donnerait ≈ 1,24 m/s</title>
 <rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <line x1="96.0" y1="310.0" x2="634.0" y2="310.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
@@ -33,14 +33,14 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="249.375" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">aspiration : 1,5 m/s au plus</text>
 <circle cx="299.1" cy="259.4" r="6" fill="#dc2626"/>
 <line x1="299.1" y1="259.4" x2="299.1" y2="310.0" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4 4"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="307.05600000000004" y="299.875" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">D ≥ 14,6 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="307.05600000000004" y="299.875" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">D min ≈ 14,6 mm</text>
 <circle cx="516.0" cy="292.8" r="7" fill="#059669"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="516.0" y="278.82125" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">Ø 25 : 0,51 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="516.0" y="278.82125" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">Ø 25 : ≈ 0,51 m/s</text>
 <circle cx="328.8" cy="268.0" r="7" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.8" y="234.04874999999998" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">Ø 16 : 1,24 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.8" y="234.04874999999998" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">Ø 16 : ≈ 1,24 m/s</text>
 <rect x="680" y="100" width="220" height="170" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="134" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Q = 15 L/min</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="170" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">D min = √(4 Q / (π v))</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="206" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">≈ 14,6 mm</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="240" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">Ø 25 retenu : 0,51 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="240" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">Ø 25 retenu : ≈ 0,51 m/s</text>
 </svg>

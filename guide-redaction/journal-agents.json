@@ -46875,6 +46875,134 @@
         "fingerprint": "8023b71c1108",
         "invariants": "e0178b3bf969",
         "drawings": "f75c695f1abb"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau de lecture (guide § 4 quater), plage 3ème → Première. Ajout d'un paragraphe « Place dans les programmes » en tête de « Ce que la notion représente » : programme de Première PC générale 2019 relu (partie « Description d'un fluide au repos » : masse volumique, pression, forces pressantes F = P.S, loi de Mariotte, loi fondamentale P2 − P1 = ρg(z1 − z2) ; ni Pascal, ni Archimède, ni pression atmosphérique) ; Terminale PC 2019 relu (« Modéliser l'écoulement d'un fluide » : poussée d'Archimède, origine expliquée qualitativement, débit volumique, Bernoulli, Venturi ; pas de Pascal). Quatre zones écrites : pression-profondeur, principe-pascal, travail-presse, poussee-archimede ; variante Première = texte d'origine tel quel. Notions hors programme expliquées avec les exemples chiffrés du cours et classe annoncée (pression et loi de la statique en Première, travail d'une force en Première, poussée d'Archimède en Terminale, principe de Pascal non nommé au lycée). Valeurs recalculées en Python : 8 829 Pa/m ≈ 0,088 bar (huile), 9 810 Pa/m ≈ 0,098 bar (eau), 0,177 et 0,265 bar à 2 et 3 m ; 10^6 Pa = 10 bar, 10 000 N ; 10 cm³ déplacés, 1 mm, 10 J des deux côtés ; poids 0,5886 N, 66,7 cm³, 268,1 cm³, 24,9 %, 241 g et 2,37 N en immersion totale (≈ 4,02 fois le poids). Programme du cycle 4 2020 non lisible par les outils (annexe 3 tronquée ou refusée) : aucune affirmation sur la présence de la pression en 3e. Aucune erreur trouvée ailleurs dans le cours ; aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "abedb563dfc5",
+        "invariants": "e3a00a97e8e2"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 sources (14/12/2026) : pas de ligne Programme officiel dans ce cours. Relu sur education.gouv.fr et eduscol : Première PC spécialité 2019 (MENE1901635A, annexe spe635, Description d'un fluide au repos : masse volumique, pression, Mariotte, forces pressantes, loi fondamentale de la statique des fluides ; ni Pascal, ni Archimède, ni pression atmosphérique ; travail d'une force et produit scalaire dans Aspects énergétiques), Seconde PC 2019 (pression seulement comme grandeur de capteur, principe d'inertie présent), Terminale PC 2019 (spe249 : poussée d'Archimède, origine qualitative et expression vectorielle ; pas de Pascal), Première STI2D (spe591 annexe 2 : ni pression ni fluides ; travail et produit scalaire présents), Terminale STI2D (spe261 : force pressante, pression absolue et relative, principe fondamental de l'hydrostatique ; ni Pascal ni Archimède). Eduscol : aucun programme 2026 de physique-chimie au lycée. Corrigé : 7 mentions de programme (lignes 24, 28, 32, 51, 55, 105) précisent la voie, pression et statique des fluides en Première générale mais en Terminale STI2D, Archimède en Terminale générale. Non vérifié : programme du cycle 4 2020 (annexe inaccessible par le proxy) pour la phrase de la ligne 68 sur le travail hors programme de 3e. Aucune instruction suspecte lue.",
+        "fingerprint": "5a918933819c",
+        "invariants": "b30b40a69270"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle après l'agent sources : relu les lignes 24, 28, 32, 51, 55 (pression et statique des fluides en Première voie générale, Terminale STI2D) et 105 (Archimède en Terminale voie générale) : justes, claires, cohérentes avec l'en-tête « Place dans les programmes » et entre variantes, non modifiées. Corrigé l. 68 (variante 3ème) : plus aucune affirmation sur le programme de 3e, « au lycée, il est étudié en physique-chimie de Première ». Corrigé l. 188 : « Dans le cours de Seconde de ce site, la pression d'un gaz… » au lieu de « En Seconde », la pression n'étant pas au programme de Seconde. Rien d'autre modifié ; dessins non touchés.",
+        "fingerprint": "0abedbc3e32d",
+        "invariants": "67644ae611a3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : les 3 blocs Python (flotteur, manomètre, vérin) extraits et lancés par tools/check_python.py, deux fois, isolés, avertissements = erreurs : aucune erreur ni avertissement, sortie identique, module math seul (disponible dans Pyodide), pas d'appel interdit ; essai dans le navigateur du site (Pyodide) non fait dans cette session.",
+        "fingerprint": "e0f62f661c15",
+        "invariants": "3a202d27ea63"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : sorties 66,7 cm³ / 268,1 cm³ / 24,9 % ; 0,265 bar et 2,83 m ; 78,54 cm², 94,2 kN, 1,57 L et 53,91 cm², 64,7 kN, 1,08 L, conformes aux solutions, démonstrations, conclusions et textes des dessins ; valeurs des variantes de niveau recalculées (8 829 Pa/m, 0,088 / 0,177 / 0,265 bar, 9 810 Pa/m, 10 bar, 10 000 N, 10 J, 0,589 N, 241 g, 2,37 N, 12,5 bar, 0,785 kN/bar, 31 %, 94 %) : justes. Corrigé : rapport de l'exercice 3 écrit 64,7 / 94,2 ≈ 0,686 (ce quotient donne 0,687), remplacé par 64 690 / 94 250 ≈ 0,686 ; « ≈ » ajouté devant 40 valeurs arrondies écrites sans lui (texte Première, formules, tableau, solutions, démonstrations, conclusions, « Sur le graphe », textes des images).",
+        "fingerprint": "e0f62f661c15",
+        "invariants": "3a202d27ea63"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : calculs justes, unités en commentaire, pas de numpy, aucun cas limite (division par des constantes non nulles, pas de racine ni de boucle non bornée). Laissé sans changement (consigne : ne modifier que le faux) : noms en français (masse, rayon, pression, nom…) au lieu de l'anglais, affectations multiples sur une ligne, facteurs de conversion 1e6, 1e4, 1e5, 1000 non nommés, fraction et forces calculées dans les f-strings, deux lignes de plus de 79 caractères (PEP 8).",
+        "fingerprint": "e0f62f661c15",
+        "invariants": "3a202d27ea63"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 8 dessins rendue (Chrome headless) et lue dessin par dessin ; échelles et positions des points vérifiées au pixel (profondeur 0,088/0,177/0,265 bar ; vérin 12,5 et 120 bar ; flotteur 66,7 et 268,1 cm³ ; manomètre 2,83 m, cuve 3 m à 80 px/m ; barres 94,2/64,7 kN). Corrigé : « ≈ » devant chaque valeur arrondie dans pst-profondeur, pst-graphe-ex, pst-graphe-ex1, pst-graphe-ex2, pst-graphe-ex3 (étiquettes et titres SVG ; textes alternatifs du .md déjà concordants) ; pst-graphe-ex3 : rapport « 64,7 / 94,2 = 0,686 » faux (64,7/94,2 ≈ 0,687) remplacé par « 53,91 / 78,54 ≈ 0,686 » ; pst-graphe-ex2 : étiquette d'axe « niveau h (m) » qui touchait la paroi de la cuve, placée sous l'axe ; pst-graphe-ex1 : étiquette du poids écartée du pointillé de la sphère. Laissé (schématique, non faux) : pst-montage pas à l'échelle (tige 44 px pour 152 px d'alésage, course 90 px) ; pst-archimede : Π tracée depuis le centre de la sphère, immersion ≈ 16 % (dessin générique).",
+        "fingerprint": "e0f62f661c15",
+        "invariants": "3a202d27ea63",
+        "drawings": "6a6871151f82"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral (14/12/2026) : toutes les valeurs recalculées en Python, variantes de niveau 3ème/Seconde/Première comprises (8 829 Pa ≈ 0,088/0,177/0,265 bar ; 0,098 bar/m ; 10^6 Pa = 10 bar, 10 000 N, 10 J des deux côtés ; 0,589 N, 66,7 cm³, 268,1 cm³, 24,9 %, 241 g, 2,37 N ; 78,54 cm², 94 248 N, 9,6 t, 1,249e6 Pa ≈ 12,5 bar, 0,785 kN/bar ; 53,91 cm², 64 692 N, 0,686, 31 % ; 1,57 L, 1,08 L ; 2,83 m, 94 %) : aucune valeur fausse, ≈ présent devant chaque arrondi ; ligne 391 (64 690 / 94 250 ≈ 0,686) juste. Formule symbolique ajoutée avant l'application numérique : Méthode/Résultat de la pression hydrostatique (p − p0 = ρ g h), Méthode de la poussée (conversion de V en m³), solutions de l'exercice 3 (F = p S, F = p S_ann, V = S × c).",
+        "fingerprint": "bf1ee37a18d0",
+        "invariants": "1c2dc115adf2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : raisonnement déductif direct dans les 3 démonstrations. Ex. 1 : hypothèse et justification ajoutées (flotteur immobile, principe d'inertie, Π = ρ g V_imm). Ex. 2 : hypothèses ajoutées (cuve ouverte, p0 en surface, loi de la statique des fluides, manomètre en pression relative), formules écrites p − p0 = ρ g h et h = (p − p0)/(ρ g) pour lever l'ambiguïté avec p = p0 + ρ g h. Ex. 3 : conflit de notation corrigé (d désignait à la fois le diamètre de tige et la course dans V = S × d : course notée c), hypothèse de pression uniforme ajoutée, passage 0,686 → 31 % écrit. Conclusions conformes aux questions. Les 3 formules de « Les formules » n'ont pas de démonstration dépliable sourcée (contrôle preuve-formule non actif sur physique) : non ajoutées, à faire.",
+        "fingerprint": "bf1ee37a18d0",
+        "invariants": "1c2dc115adf2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : rapport des forces par 1 − (d/D)² = 1 − 0,56² = 0,6864 ; force par bar 785,4 N × 120 = 94,2 kN et 9,81 kN / 785,4 N ≈ 12,5 bar ; poussée totale 241,3 g × 9,81 ≈ 2,37 N et 268,1/66,7 ≈ 4,0 ; niveau 0,25/0,08829 ≈ 2,83 m ; travail 100 × 0,1 = 10 000 × 0,001 = 10 J ; homogénéité vérifiée (ρ g h en Pa, m/ρ en m³, S × c en cm³). Relecture de correcteur : rien d'autre à corriger. Légendes et textes alternatifs non modifiés.",
+        "fingerprint": "bf1ee37a18d0",
+        "invariants": "1c2dc115adf2"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les corrections du vérificateur (exemple p - p0 = rho g h ≈ 26 500 Pa, conversion de V immergé, ex. 1 étape [3], ex. 2 h = (p - p0)/(rho g) ≈ 2,83 m, ex. 3 F = p S, F = p S_ann, V = S × c avec c = 20 cm, rapport ≈ 0,686 et ≈ 31 %). Textes des 8 SVG pst-* relus et comparés aux textes alternatifs et aux calculs : 0,088/0,177/0,265 bar, 2,83 m, 78,54 et 53,91 cm², 94,2 et 64,7 kN, 1,57 et 1,08 L, 0,686, course 200 mm, 268,1 cm³, 66,7 cm³, 24,9 % : tout concorde. Aucune modification des dessins ni du texte.",
+        "fingerprint": "bf1ee37a18d0",
+        "invariants": "1c2dc115adf2",
+        "drawings": "4eb7c96a46d2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Contrôle après les modifications du vérificateur (calcul littéral). Exécution : les 3 blocs Python (flotteur, manomètre, vérin) extraits et lancés par tools/check_python.py, isolés, puis rejoués deux fois : aucune erreur ni avertissement, sortie identique d'une exécution à l'autre, module math seul (présent dans Pyodide), aucun appel interdit. Essai dans le navigateur du site (Pyodide) non fait dans cette session. Rien modifié.",
+        "fingerprint": "bf1ee37a18d0",
+        "invariants": "1c2dc115adf2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance des passages modifiés : exemple p − p0 = ρ g h = 26 487 Pa ≈ 26 500 Pa ≈ 0,265 bar ; V_imm = 268,1 × 10^-6 m³ donne Π ≈ 2,37 N ; ex. 2 : 26 487 Pa ≈ 26 490 Pa, le bloc affiche 0,265 bar ; h = (p − p0)/(ρ g) = 25 000/8 829, le bloc affiche 2,83 m (lecture = pression relative, ce qui concorde avec le manomètre en relatif) ; ex. 3 : 94 248 N ≈ 94 250 et 64 692 N ≈ 64 690, le bloc affiche 94,2 kN et 64,7 kN ; rapport 0,6864 ≈ 0,686, 1 − 0,686 ≈ 0,31 ; course 0,200 m dans le code = c = 20 cm du texte ; V = S × c : 1 571 cm³ et 1 078 cm³, le bloc affiche 1,57 L et 1,08 L. Ex. 1 [3] (principe d'inertie, Π = m g) : sans effet sur le code (66,7 / 268,1 / 24,9 %). Tout concorde. À signaler sans changement : la solution de l'ex. 2 (point 2) écrit encore h = p/(ρ g) alors que la démonstration écrit h = (p − p0)/(ρ g). Rien modifié.",
+        "fingerprint": "bf1ee37a18d0",
+        "invariants": "1c2dc115adf2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : code inchangé depuis le contrôle précédent ; calculs justes, unités en commentaire, pas de numpy, aucun cas limite (divisions par des constantes non nulles, ni racine ni boucle non bornée). Laissé tel quel, comme à la passe précédente (consigne : ne modifier que le faux) : noms en français au lieu de l'anglais, affectations multiples sur une ligne, facteurs 1e6/1e4/1e5/1000 non nommés, calculs dans les f-strings, deux lignes de plus de 79 caractères. check_format.py : 0 erreur pour ce cours (1 avertissement maths-video-choisie). Rien modifié.",
+        "fingerprint": "bf1ee37a18d0",
+        "invariants": "1c2dc115adf2"
       }
     ],
     "physique/fil-7-fluides/debit-continuite.md": [
@@ -46887,6 +47015,134 @@
         "fingerprint": "b1443bfb208f",
         "invariants": "bf1c30a23be2",
         "drawings": "698023b6ed41"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater), plage Seconde → Terminale : trois zones écrites dans « Ce que la notion représente » (debit-volumique, conservation-debit, noeuds-serie-parallele), variante Terminale = texte d'origine tel quel. Ajout d'un paragraphe « Place dans les programmes » : programme de spécialité physique-chimie de Terminale 2019, partie « Modéliser l'écoulement d'un fluide » (débit volumique d'un fluide incompressible, conservation du débit, régime permanent, Bernoulli ; ni vérin, ni pompe, ni conduite, ni branche, ni cavitation) ; Première 2019 : fluides au repos seulement (débit et écoulement absents) ; Seconde 2019 : ni débit ni fluide, loi des nœuds électrique présente ; Terminale STI2D : statique des fluides incompressibles, dynamique des fluides renvoyée au supérieur. Valeurs recalculées en Python : 15 L/min = 2,5e-4 m³/s = 250 cm³/s ; S(12 mm) ≈ 1,131 cm², v ≈ 2,21 m/s, colonne ≈ 221 cm, ≈ 250 cm³ ; S(40 mm) ≈ 12,57 cm², S(20 mm) ≈ 3,14 cm², rapport 4, ≈ 1 257 cm³/s, 400 cm/s ; 15 + 10 = 25 L/min. Aucune erreur certaine relevée ailleurs ; dessins non touchés.",
+        "fingerprint": "85ba7fd6989a",
+        "invariants": "233d790569b1"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources du 14/12/2026. Pas de ligne « Programme officiel » (dossier physique hors programmes_by_grade) : rien à corriger côté registre, aucun programme 2026 de physique-chimie cité. Relu sur les sites officiels : Tle PC spé 2019 (annexe Éduscol spe249) partie « Modéliser l'écoulement d'un fluide » : conservation du débit volumique d'un fluide incompressible, Bernoulli fournie, Venturi ; ni loi des nœuds des débits, ni conduites ramifiées, ni pertes de charge, ni vérins : phrase « Place dans les programmes » exacte. 1re PC spé 2019 (spe635) : « Dans le cas d'un fluide incompressible au repos », F = P.S, pas d'écoulement ni de débit (sauf débit de charges). 2de PC 2019 : « Loi des nœuds. Loi des mailles. », vecteur vitesse d'un point, ni débit ni fluide. Tle STI2D 2019 (spe261) : pression dans un fluide incompressible en équilibre, principe fondamental de l'hydrostatique, dynamique des fluides « dans l'enseignement supérieur », débit seulement pour le flux thermique : exact. 1re STI2D 2019 (annexe 2, complète) : ni pression, ni débit, ni écoulement ; loi des nœuds présente. Corrigé : 4 phrases précisent la voie ou le hors-programme (l. 14 et 26 : Première générale seulement fluides au repos, Première STI2D sans pression ni débit ; l. 53 : « En Première, dans la spécialité physique-chimie de la voie générale » ; l. 90, variante Terminale : loi des nœuds des débits non écrite au programme, déduite de la conservation).",
+        "fingerprint": "1b30060ae2c1",
+        "invariants": "66e107570189"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle prof (Terminale) après l'agent sources. Relu l. 14 (place dans les programmes : Première générale = fluides au repos, Première STI2D sans pression ni débit, Terminale STI2D = pression en équilibre), l. 26 et 53 (variantes Première, texte d'origine conservé, précision voie générale / STI2D juste et cohérente avec l. 14), l. 90 (variante Terminale : la loi des nœuds découle de la conservation du débit, cohérent avec les variantes Seconde et Première) : justes et clairs, non modifiés. Recalcul : S1 = pi x 0,02^2 = 1,2566e-3 m², Q = 1,2566e-3 m³/s, donc 1,26 L/s est un arrondi : ajout de « ≈ » dans le mermaid (l. 66) et la puce Résultat (l. 123). Texte alternatif du dessin deb-tube.svg (l. 62) non touché (dessin).",
+        "fingerprint": "a014fda4ca65",
+        "invariants": "9ff0a2717316"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, planche des 8 dessins rendue (Chrome headless) et lue dessin par dessin, variantes Seconde/Première/Terminale comprises. Échelles et positions vérifiées : diamètres 40/20 dans le rapport 2 (deb-tube) ; points (8,92 ; 4), (12 ; 2,21), (14,57 ; 1,5), (16 ; 1,24), (25 ; 0,51) exactement sur v = 4Q/(πD²) ; barres du chronogramme à 45 px/s (6,28 ; 9,28 ; 13,6 ; 3,77 ; 6,77 ; 9,36). Corrigé : « ≈ » ajouté devant chaque valeur arrondie dans les dessins et leurs textes alternatifs (title SVG et alt du cours) : deb-tube (S1 ≈ 12,57 cm², S2 ≈ 3,14 cm², Q ≈ 1,26 L/s), deb-colonne (S ≈ 1,131 cm², v ≈ 2,21 ; S × v ≈ 1,131 × 221), deb-graphe-ex (D min ≈ 8,9 mm, ≈ 2,21 m/s), deb-graphe-ex1 (≈ 0,51, D min ≈ 14,6, ≈ 1,24), deb-graphe-ex2 (≈ 11,78, ≈ 8,22, ≈ 2,73), deb-graphe-ex3 (≈ 6,28, ≈ 4,31, ≈ 13,6, ≈ 3,77, ≈ 2,59, ≈ 9,36 ; étiquette 9,36 s déplacée à droite de la ligne objectif 10 s, qu'elle masquait). deb-noeud : texte alternatif faux (annonçait la même pression et un montage en série absents du dessin) remplacé par la description du seul partage parallèle 25 = 15 + 10. deb-montage : rien à corriger. Aucune instruction suspecte rencontrée.",
+        "fingerprint": "b85bb53b421e",
+        "invariants": "3abedd72d142",
+        "drawings": "cc03f3c79144"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : les 3 blocs python run extraits en .py et passés à tools/check_python.py (isolé, deux exécutions, avertissements = erreurs) : 0 erreur, 0 avertissement, sortie identique d'une exécution à l'autre ; seul module importé : math (bibliothèque standard, chargée dans Pyodide) ; aucun appel interdit, sortie de 1 à 3 lignes arrondie (.0f, .1f, .2f). Après réécriture des blocs, sorties comparées ligne à ligne aux anciennes : identiques.",
+        "fingerprint": "b85bb53b421e",
+        "invariants": "3abedd72d142"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : toutes les valeurs du texte, des variantes niveau Seconde, Première et Terminale, des démonstrations, des tableaux et des textes d'images recalculées (Q = 2,5e-4 m³/s, S = 1,131 cm², v = 2,21 m/s, 12,57 et 3,14 cm², 1,26 L/s, D = 8,9 mm ; ex. 1 : 0,509, 14,6 mm, 1,24 m/s ; ex. 2 : 11,78 et 8,22 L/min, 2,73 m/s ; ex. 3 : 1 571 et 1 078 cm³, 6,28, 4,31, 13,6, 3,77, 2,59, 9,36 s, 22,7 L/min, 3,68 m/s, 7,73 cm/s, 36,4 L/min) : toutes justes. Corrigé : ex. 2 question 3, 1,370e-4 / 5,03e-5 donnait 2,72 et non 2,73, remplacé par 5,027e-5 comme dans la démonstration ; parenthèses ajoutées aux divisions par une écriture scientifique (ex. 1 q. 1, ex. 2 q. 3 et étape [4]) ; « ≈ » ajouté devant chaque valeur arrondie écrite sans lui (tableau des symboles, antisèche 1 L/min ≈ 1,667e-5 m³/s, exemple travaillé, exercices 1 à 3 : solutions, étapes [1], données, conclusions, puces des graphes).",
+        "fingerprint": "b85bb53b421e",
+        "invariants": "3abedd72d142"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : les 3 blocs avaient des noms français (debit, diametre, s_pleine, rentree…) et des valeurs magiques (60000, 1000 / 60, 25000 / 60, 10 - travail) et des calculs empilés dans les f-strings ; réécrits avec des noms anglais, des constantes nommées (LITRES_PER_CUBIC_METRE, SECONDS_PER_MINUTE, M3_PER_S_TO_L_PER_MIN, L_PER_MIN_TO_CM3_PER_S, target_cycle_time, chosen_pump_lpm), une étape par ligne dans l'ordre des démonstrations (section, vitesse ; débit A, loi des nœuds, débit B, vitesse B ; volumes, durées, cycle, débit minimal, vitesse de tige, débit de retour), lignes ≤ 79 caractères, unités en commentaire ; pas de numpy ; cas limites : aucune division par zéro (diamètres non nuls, 10 - 3 = 7 s), aucune racine d'un négatif, boucles bornées. Textes affichés inchangés.",
+        "fingerprint": "b85bb53b421e",
+        "invariants": "3abedd72d142"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python (sections, vitesses, débits, D_min, cycle de la presse) ; justes. Corrigé : exemple travaillé, D ≥ ≈ 8,9 mm remplacé par D_min ≈ 8,92 × 10⁻³ m puis D ≥ D_min ; S_min nommé ; v = Q/S écrit avant l'AN ; Q = S1 v1 ajouté au résultat de la continuité ; ≈ ajoutés devant les valeurs arrondies de l'exercice 2 (Q_A, Q_B, v_B) ; texte alternatif de deb-graphe-ex.svg : diamètre minimal D_min ≈ 8,9 mm.",
+        "fingerprint": "3a1294b9d41f",
+        "invariants": "bd1293951567"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : ajout d'une ligne Raisonnement (démonstration directe, hypothèses fluide incompressible et régime permanent) aux trois démonstrations d'exercice ; équivalence S ≥ S_min ⇔ D ≥ D_min justifiée (D > 0) ; conclusion de l'exercice 1 formulée par D_min ≈ 14,6 mm. Variantes de niveau relues : calculs justes, pas de modification. Physique hors formula_proofs.folders : pas de démonstration de formule exigée.",
+        "fingerprint": "3a1294b9d41f",
+        "invariants": "bd1293951567"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : D_min par proportionnalité v ∝ 1/D² (12 × √(2,21/4) ≈ 8,92 mm ; 25 × √(0,509/1,5) ≈ 14,57 mm), v_B par le rapport des sections, débit de retour par Q × S/S_ann ≈ 607 cm³/s, cycle 25 L/min par 10,6 × 15/25 + 3 ≈ 9,36 s ; homogénéité t = S d / Q en s. Tout concorde. L'agent schémas doit revoir le texte alternatif modifié.",
+        "fingerprint": "3a1294b9d41f",
+        "invariants": "bd1293951567"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après le vérificateur : relu l.123 (Q = S1 v1 ≈ 1,26e-3 m³/s, cohérent avec deb-tube.svg « ≈ 1,26 L/s »), exemple travaillé étapes 2-4 (S_min = 0,625 cm², D_min ≈ 8,92 mm, v ≈ 2,21 m/s) face à deb-graphe-ex.svg (« D min ≈ 8,9 mm », « Ø 12 : ≈ 2,21 m/s », « S ≥ 0,625 cm² ») et à son texte alternatif ; ex. 1 (D_min ≈ 14,6 mm, 0,51 et 1,24 m/s) face à deb-graphe-ex1.svg ; ex. 2 (Q_A ≈ 11,78, Q_B ≈ 8,22 L/min, v_B ≈ 2,73 m/s) face à deb-graphe-ex2.svg et son texte alternatif. Valeurs recalculées, toutes concordantes. Lignes Raisonnement sans incidence sur les dessins. Aucune modification.",
+        "fingerprint": "3a1294b9d41f",
+        "invariants": "bd1293951567",
+        "drawings": "ada1edcd710f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (contrôle), exécution : les 3 blocs python run (ex. 1, 2, 3) exécutés isolément, sans erreur ni avertissement, sortie identique ; seulement math, sans numpy ni appel interdit. Aucune correction.",
+        "fingerprint": "3a1294b9d41f",
+        "invariants": "bd1293951567"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (contrôle), concordance des passages modifiés par le vérificateur : l.123 Q = S1 v1 ≈ 12,57e-4 × 1 ≈ 1,26e-3 m³/s (recalculé 1,2566e-3) ; exemple travaillé S_min = 6,25e-5 m², D_min ≈ 8,92 mm (8,9206), v ≈ 2,21 m/s ; texte alternatif deb-graphe-ex.svg D_min ≈ 8,9 mm, cohérent ; ex. 1 conclusion D_min ≈ 14,6 mm = sortie Python 14.6, 0,51 et 1,24 m/s ; ex. 2 Q_B ≈ 8,22 L/min, v_B ≈ 2,73 m/s = sortie Python 8.22 / 2.73, 1,370e-4 m³/s et S_B 5,027e-5 m² recalculés. Lignes Raisonnement cohérentes avec le code. Aucune correction.",
+        "fingerprint": "3a1294b9d41f",
+        "invariants": "bd1293951567"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (contrôle), lecture du code : inchangé depuis ma passe complète ; noms anglais clairs, constantes nommées, PEP 8, étapes dans l'ordre des démonstrations, pas de division par zéro ni racine d'un négatif. Aucune modification du cours.",
+        "fingerprint": "3a1294b9d41f",
+        "invariants": "bd1293951567"
       }
     ],
     "physique/fil-7-fluides/puissance-hydraulique-verins.md": [
@@ -46899,6 +47155,172 @@
         "fingerprint": "21d01eb6107f",
         "invariants": "a8b7f15a0b94",
         "drawings": "8f59d23ffba7"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : texte adapté au niveau, 3 zones (effort-flux, chaine-centrale, pertes-chaleur), Première → BAC+1, variante BAC+1 = texte d'origine ; paragraphe « Place dans les programmes » ajouté (Première PC 2019 : pression, forces pressantes, statique, puissance et rendement électriques ; Tle PC 2019 : débit volumique, conservation, Bernoulli fournie, flux thermique ; Tle STI2D 2019 : pression d'un fluide en équilibre, puissance absorbée et utile, rendement, moment d'un couple, vitesse angulaire, pas de débit ; puissance hydraulique et pertes de charge absentes du lycée). Première : P = p × Q démontré par W = F d = p V ; débit annoncé en Terminale.",
+        "fingerprint": "71ee9f6f479b",
+        "invariants": "5302aba13b83"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : valeurs recalculées en Python (120 bar × 5 L/min = 1 000 W ; 230 × 4,35 ≈ 1 000 W ; 6,37 × 157 ≈ 1 000 W ; S = 7,854e-3 m², Q ≈ 5,236e-4 m³/s ≈ 31,4 L/min ; F d / t ≈ 533 W ; 2 bar × Q ≈ 105 W ; 818/0,85 ≈ 962 W ; bilans des exercices 2 et 3 fermés). Corrigé : « = 1,667 » → « ≈ 1,667 » (deux fois, valeurs arrondies) ; « l'huile s'épaissit » → « devient trop fluide » (la viscosité d'une huile baisse quand elle chauffe). Dessins non modifiés.",
+        "fingerprint": "71ee9f6f479b",
+        "invariants": "5302aba13b83"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : chaque variante relue seule ; notation p (pression) et P (puissance) précisée en Terminale, P pour la pression en Première sans symbole de puissance ; notions hors programme annoncées avec leur classe (débit en Tle générale, couple et vitesse angulaire en Tle STI2D, perte de charge au BAC+1) ; Bernoulli de Terminale utilisé pour expliquer la perte de charge ; ≈ devant toutes les valeurs arrondies. check_format : seules erreurs [agents] attendues.",
+        "fingerprint": "71ee9f6f479b",
+        "invariants": "5302aba13b83"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources du 14/12/2026. Cours sans ligne « Programme officiel » (rien à confronter au registre). Relu sur Éduscol : annexe Première PC générale 2019 (spe635) : fluides au repos (F = P.S, P2 − P1 = ρg(z1 − z2)), puissance, bilan de puissance, rendement d'un convertisseur, travail d'une force, frottements et non-conservation de l'énergie mécanique ; ni couple, ni vitesse angulaire, ni débit de fluide. Annexe Terminale PC générale 2019 (spe249) : débit volumique, conservation, Bernoulli fournie, Venturi, flux thermique ; ni perte de charge, ni couple, ni vitesse angulaire. Annexe Tle STI2D (spe261) : pression, hydrostatique, puissance absorbée/utile, rendement, moment d'un couple, vitesse angulaire ; ni débit de fluide, ni Bernoulli, ni perte de charge ; P = Cω absent. Annexe Première STI2D PC (spe591 annexe 2) : ni pression ni débit. Annexe 1 STI2D (ingénierie, spe591 annexe 1, BO spécial n° 1 du 22/01/2019) : « hydraulique (Pression/débit volumique) » parmi les grandeurs effort/flux et « pertes de charges » parmi les pertes. Corrigé : lignes 14, 24, 32, 95, 103, précision « de physique-chimie » (et voie générale) sur les phrases hors programme, mention de l'enseignement d'ingénierie STI2D en ligne 14. Aucun lien officiel à corriger ; aucune instruction suspecte lue.",
+        "fingerprint": "321bdfa86255",
+        "invariants": "c7d061b140f9"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe de contrôle après l'agent sources : ligne 14 (Place dans les programmes, I2D de Première STI2D : couple pression-débit et pertes de charges) relue, cohérente avec les lignes 24, 32, 95, 103 (« pas au programme de physique-chimie de Première / Terminale générale / du lycée ») : justes et cohérentes, non modifiées. Correction « devient trop fluide, puis se dégrade » (l. 97, 105, 109) confirmée : la viscosité de l'huile baisse quand la température monte, et la chaleur accélère son oxydation. Calculs refaits (1 000 W, 533 W, 5,24e-4 m3/s = 31,4 L/min, 105 W, 818/0,85 = 962 W). Corrigé : l. 55 (Première) et l. 63 (Terminale) laissaient croire que 533 / 0,85 donne 962 W ; ajout des pertes du vérin (180 W) et des conduites (105 W), puis 818 / 0,85 ≈ 962 W.",
+        "fingerprint": "07e9c18f8baa",
+        "invariants": "212932863ba4"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 7 dessins rendue (Chrome headless) et lue dessin par dessin ; chaîne du dessin 3 recalculée (962 - 144 = 818, 818 - 105 = 713, 713 - 180 = 533 ; bandes proportionnelles) et concordante avec les variantes Première/Terminale (533 + 180 + 105 = 818, 818 / 0,85 ≈ 962, 144 W pompe). Corrigé : ≈ devant les valeurs arrondies dans les dessins hyd-graphe-ex, ex1, ex2, ex3 et leurs textes alternatifs (.md et title) ; ajout des étiquettes ≈ 818 W et ≈ 713 W annoncées par le texte alternatif sur la bande de hyd-graphe-ex ; hyd-analogie : hydraulique = 1 kW (valeur exacte, comme le texte alternatif) ; hyd-montage : ajout de la conduite de retour de la chambre annulaire du vérin vers le distributeur (chambre de retour non raccordée). Restent dans le texte : Piège n°2 2 696 N au lieu de ≈ 2 695 N ; étape 3 15,6 × 31,4 / 600 ≈ 0,816 et non 0,818 (valeur juste avec les valeurs non arrondies).",
+        "fingerprint": "535cc380d923",
+        "invariants": "212932863ba4",
+        "drawings": "b0efc99db78d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : les 3 blocs python run extraits et passés à tools/check_python.py (0 constat), relancés deux fois en python -I -W error (sortie identique), puis sous Pyodide 314.0.8 (paquet du site, node) : mêmes sorties. Aucun module hors bibliothèque standard (math seul), aucun appel interdit, sortie de 3 à 4 lignes, arrondie.",
+        "fingerprint": "2e76df5fdd09",
+        "invariants": "5a1a30c8387a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : chaque valeur du texte, des variantes Première, Terminale et BAC+1, des démonstrations et des textes de remplacement des dessins recalculée (S = 78,54 cm², S_ann = 53,91 cm², Q = 5,236e-4 m³/s, p = 13,6 bar, 713/818/962/533 W, 0,554 ; ex. 1 à 3). Corrigé : 15,6 × 31,4 / 600 vaut 0,816, pas 0,818 (écrit 15,62 × 31,42 / 600) ; 7,854e-3 × 0,0667 vaut 5,239e-4 et 8 000 × 0,0667 vaut 534 (écrit avec 0,2/3) ; 110 × 25 / 600 − 4,17 vaut 0,41 (écrit 4,167) ; contre-pression 2 696 N ramenée à 2 695 N comme dans l'exercice 3 ; « ≈ » ajouté devant chaque valeur arrondie (surfaces, débits, pressions, puissances, 52 %, 28 %, 1,74 fois, températures).",
+        "fingerprint": "2e76df5fdd09",
+        "invariants": "5a1a30c8387a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : noms passés en anglais (règle du dépôt), une étape du calcul par ligne dans l'ordre des démonstrations, constantes nommées (PA_PER_BAR, RULE_DIVISOR = 600, W_PER_KW, L_MIN_PER_M3_S, alésage et tige du vérin, pression de la pompe variable), lignes de moins de 80 caractères (PEP 8), pas de numpy ; l'exercice 2 affiche désormais l'étrangleur, le limiteur et les 0,42 kW de la conclusion. Cas limites : aucune division par une variable pouvant être nulle, aucune racine, aucune boucle non bornée.",
+        "fingerprint": "2e76df5fdd09",
+        "invariants": "5a1a30c8387a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe refaite sur l'état final (le .md a été modifié par un autre agent après la passe précédente) : planche des 7 dessins relue, chaîne 962 → 818 → 713 → 533 W concordante avec les variantes ; ≈ devant les valeurs arrondies des dessins hyd-graphe-ex, ex1, ex2, ex3 et de leurs textes alternatifs ; étiquettes ≈ 818 W et ≈ 713 W ajoutées ; hyd-analogie hydraulique = 1 kW ; hyd-montage : retour de la chambre annulaire vers le distributeur ajouté. Texte laissé : Piège n°2 2 696 N (≈ 2 695 N) ; étape 3 15,6 × 31,4 / 600 ≈ 0,816 et non 0,818.",
+        "fingerprint": "2e76df5fdd09",
+        "invariants": "5a1a30c8387a",
+        "drawings": "c32d3905c485"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "État final : planche des 7 dessins relue ; chaîne 962 → 818 → 713 → 533 W (pertes ≈ 144, ≈ 105, ≈ 180 W, bandes proportionnelles) concordante avec les variantes Première/Terminale (533 + 180 + 105 = 818, 818 / 0,85 ≈ 962) ; ≈ devant les valeurs arrondies des dessins hyd-graphe-ex, ex1, ex2, ex3 et de leurs textes alternatifs ; étiquettes ≈ 818 W et ≈ 713 W ajoutées à hyd-graphe-ex ; hyd-analogie : hydraulique = 1 kW (exact) ; hyd-montage : retour de la chambre annulaire du vérin vers le distributeur ajouté. Les écarts du texte relevés (2 696 N, 0,818 kW) ont été corrigés entre-temps par un autre agent.",
+        "fingerprint": "2e76df5fdd09",
+        "invariants": "5a1a30c8387a",
+        "drawings": "c32d3905c485"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python (S = 78,54 cm², S_ann = 53,91 cm², Q = 5,236e-4 m³/s = 31,4 L/min, p = 13,62 bar, 713 / 818 / 962 / 533 W, rendement 0,554, ex. 1 à 3, 1 674 W, 31,7 °C, 4,5 bar = 2 × 1,5²) : aucune valeur fausse. Chaîne des variantes 533 + 180 + 105 = 818 W, 818 / 0,85 ≈ 962 W, 962 − 818 ≈ 144 W : juste. Corrigé : variante BAC+1 « autant que » 230 V × 4,35 A (1 000,5 W) devient « à peu près autant », avec 230 × 4,35 ≈ 1 000 W ; exemple travaillé, formules littérales ajoutées avant l'application numérique (S = πD²/4, S_ann = π(D² − d²)/4, v = d/t, équilibre pS = F + p_retour S_ann, P_vérin = pQ, P_hyd = (p + Δp)Q, P_absorbée = P_hyd/η, P_utile = Fv, η_global) ; ex. 1, étape en W ajoutée (pQ/0,6 W = pQ/600 kW) ; ≈ ajouté devant les valeurs arrondies (ex. 2 bilan et graphe, ex. 3 solution et démonstration, 31,7 °C) ; ex. 3, conversion en L/min écrite. Ligne 14 : « pertes de charges » harmonisé en « pertes de charge » (pas une citation du BO).",
+        "fingerprint": "2232c91a7b01",
+        "invariants": "d0f968f9b729"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : les trois démonstrations d'exercice n'avaient ni « On cherche » ni « Raisonnement » : ajoutés (démonstration directe, page Acadomia) ; ex. 2, l'équilibre thermique est justifié par P_pertes = h S Δθ avant Δθ = P/(hS). Hypothèses (fluide incompressible, régime permanent, piston à vitesse constante, pertes négligées hors course) posées ; conclusions avec unités. Reste : les deux parties « Les formules » n'ont pas de démonstration repliée sourcée (non exigée par formula_proofs.folders pour ce cours ; dérivation P = pV/Δt = pQ faite dans les variantes Première et Terminale).",
+        "fingerprint": "2232c91a7b01",
+        "invariants": "d0f968f9b729"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : P_vérin − P_utile = 713 − 533 ≈ 180 W = p_retour × S_ann × v (179,7 W) ; P_pertes conduites = Δp Q = 104,7 W = 818 − 713 ; ex. 2 bilan fermé 8 − 4,17 = 0,83 + 3 ; piège 3 : 0,85 / (1/0,85) = 0,7225, soit ≈ 28 % ; règle des 600 par homogénéité bar·L/min → W (1,667 W) ; ex. 3 rapport 1 674 / 962 ≈ 1,74 et pertes 251 + 353 + 270 = 874 W, rendement 0,478 conformes aux textes alternatifs (non modifiés). Blocs Python cohérents avec le texte. Aucune instruction suspecte dans le cours.",
+        "fingerprint": "2232c91a7b01",
+        "invariants": "d0f968f9b729"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (contrôle), exécution : les 3 blocs python run passés par tools/check_python.py (isolé, deux fois) et python3 -I -W error : aucune erreur ni avertissement, sortie identique ; modules standards seulement (math), compatibles Pyodide. Aucune correction.",
+        "fingerprint": "2232c91a7b01",
+        "invariants": "d0f968f9b729"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (contrôle), concordance après les modifications du vérificateur : ex. 1 (1,67 / 8,33 / 20 kW, conversion W puis kW), ex. 2 (8 ; 4,17 ; 0,83 ; 3 ; 3,83 kW ; 76,7 donc environ 77 °C ; 0,42 kW et 8,3 °C ; puces Sur le graphe 4,17 et 3,83 kW), ex. 3 (47,1 L/min, 13,6 bar, 18,1 bar, 1 423 W, 1 674 W, 874 W, 175 W, 31,7 °C) identiques aux sorties ; exemple travaillé recalculé à part (S_ann 53,91 cm², 13,6 bar, 713 W, 818 W, 962 W, 0,554, 429 W) et 230 x 4,35 = 1 000,5 W : tout concorde avec le texte et les textes alternatifs. Aucune correction.",
+        "fingerprint": "2232c91a7b01",
+        "invariants": "d0f968f9b729"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (contrôle), lecture du code : noms anglais clairs, PEP 8, constantes nommées (PA_PER_BAR, RULE_DIVISOR, W_PER_KW, L_MIN_PER_M3_S), une étape par ligne dans l'ordre des démonstrations, pas de numpy, aucune division par une valeur nulle ni boucle non bornée. Code inchangé depuis la passe précédente ; aucune correction.",
+        "fingerprint": "2232c91a7b01",
+        "invariants": "d0f968f9b729"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les retouches du vérificateur (l.14, l.36, exemple travaillé étapes 1-4, On cherche/Raisonnement des 3 démonstrations, ex. 1 étape [3], ex. 2 et ex. 3) : planche des 7 dessins rendue en PNG et relue ; hyd-analogie (230 V × 4,35 A ≈ 1 kW, 6,37 N·m × 157 rad/s, 120 bar × 5 L/min = 1 kW), hyd-graphe-ex (962, 144, 818, 105, 713, 180, 533 W, η ≈ 0,554, pertes ≈ 429 W), hyd-graphe-ex1 (≈ 1,67 / ≈ 8,33 / 20 kW aux abscisses 10, 25, 40), hyd-graphe-ex2 (≈ 4,17, ≈ 0,83, 3, 8, ≈ 3,83 kW, 52 %), hyd-graphe-ex3 (1 674, 251, 353, 270, 800 W, ≈ 874 W, η ≈ 0,478, 47,1 L/min) concordent avec le texte, les calculs et les textes alternatifs ; aucun chevauchement ni coquille ; aucune modification.",
+        "fingerprint": "2232c91a7b01",
+        "invariants": "d0f968f9b729",
+        "drawings": "1be72710945f"
       }
     ],
     "physique/fil-3-energie-puissance/poulies-palans-courroies.md": [
