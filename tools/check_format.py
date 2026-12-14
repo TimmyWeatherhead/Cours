@@ -70,6 +70,24 @@ MISSING_BACKSLASH = re.compile(r'(?<![\\A-Za-z])((?:\\\\)*)(?:(' + KATEX_COMMAND
 MODEL_FOLDERS = set(MATHS['subject_folders'])
 CHAPTER_PREFIX = MATHS['chapter_folder_prefix']
 MATHS_SECTIONS = MATHS['sections']
+OPTIONAL_SECTIONS = MATHS['optional_sections']['sections']
+
+
+def section_order() -> list[dict]:
+    """Every section « # » of a course in its order: the required ones, each followed by the optional ones placed after it."""
+    order: list[dict] = []
+    for title in MATHS_SECTIONS:
+        order.append({'title': title, 'required': True})
+        order.extend({**optional, 'required': False} for optional in OPTIONAL_SECTIONS if optional['after'] == title)
+    return order
+
+
+def section_place(title: str, order: list[dict]) -> int | None:
+    """The place of a section title in the order (exact title, or optional title by its prefix), None when unknown."""
+    for place, section in enumerate(order):
+        if section.get('title') == title or ('prefix' in section and title.startswith(section['prefix'])):
+            return place
+    return None
 SECTION = dict(zip(MATHS['section_keys'], MATHS_SECTIONS))
 LEVEL_BY_CLASS = MATHS['level_by_class']
 EXERCISES_SENTENCE = MATHS['exercises_sentence']
@@ -725,18 +743,21 @@ class MathsChapter:
                 self.error('maths-fil-rouge', n, f'la ligne « fil rouge » doit contenir {piece}')
 
     def check_section_order(self) -> None:
+        """The required sections, in their order; an optional section only in its place (maths.optional_sections)."""
         titles = [t for t, _, _ in self.split]
-        if titles == MATHS_SECTIONS:
+        order = section_order()
+        places = [section_place(t, order) for t in titles]
+        if [t for t in titles if t in MATHS_SECTIONS] == MATHS_SECTIONS and None not in places and places == sorted(places):
             return
         missing = [t for t in MATHS_SECTIONS if t not in titles]
-        extra = [t for t in titles if t not in MATHS_SECTIONS]
+        extra = [t for t, place in zip(titles, places) if place is None]
         detail = []
         if missing:
             detail.append('manquantes : ' + ', '.join(missing))
         if extra:
             detail.append('en trop : ' + ', '.join(extra))
         if not detail:
-            detail.append('ordre attendu : ' + ' → '.join(MATHS_SECTIONS))
+            detail.append('ordre attendu : ' + ' → '.join(MATHS_SECTIONS) + ' (sections facultatives à leur place : ' + ', '.join(o.get('title') or o['prefix'] + '…' for o in OPTIONAL_SECTIONS) + ')')
         line = self.split[0][1] if self.split else self.first_line_number
         self.error('maths-sections', line, 'sections « # » ' + ' ; '.join(detail))
 

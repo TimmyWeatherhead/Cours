@@ -32,14 +32,22 @@ Un cours se lit de haut en bas dans cet ordre. Les parties 0 à 2 sont avant le 
 | 3 | Ce que la notion représente (§ 5.1) | oui | section 1 du sommaire |
 | 4 | Les formules (§ 5.2) | oui | section 2 |
 | 5 | Le lien dans le fil rouge (§ 5.3) | oui | section 3, schéma Mermaid |
+| 5 bis | Bonnes pratiques (§ 5.10) | **facultatif** | une section de plus dans le sommaire |
 | 6 | Exemple travaillé (§ 5.4) | oui | section 4 |
 | 7 | Pièges classiques (§ 5.5) | oui | section 5 |
 | 8 | Exercices corrigés (§ 5.6) | oui | section 6, 7 exercices de difficulté 1 à 5, solutions repliées |
 | 9 | Ce qu'il faut retenir (§ 5.7) | oui | section 7 |
 | 10 | Récapitulatif / antisèche (§ 5.8) | oui | section 8, tableau |
+| 10 bis | Questions fréquentes (FAQ) (§ 5.10) | **facultatif** | questions en gras, réponses dessous |
+| 10 ter | Glossaire (§ 5.10) | **facultatif** | tableau des mots du cours |
+| 10 quater | Pour aller plus loin (§ 5.10) | **facultatif** | liste de pistes et de liens |
+| 10 quinquies | Veille et lectures recommandées (§ 5.10) | **facultatif** | liste de sources à suivre |
+| 10 sexies | Projet guidé : … (§ 5.10) | **facultatif** | un projet pas à pas |
 | 11 | Ressources et liens (§ 5.9) | oui | section 9, dernière |
 
 **Autres matières** (informatique, management de projet, conception industrielle) : même ordre, avec deux titres adaptés à une méthode plutôt qu'à une notion : « Ce que la méthode représente » à la place de la partie 3, et « Les règles et les outils » (ou « Les règles et les indicateurs » en management) à la place de la partie 4. Le vérificateur ne contrôle l'ordre strict que dans les matières à fils rouges.
+
+**Parties facultatives** (lignes « bis » à « sexies ») : on les ajoute **seulement si le cours en a besoin**, à la place indiquée, dans l'ordre du tableau ; un cours sans elles reste complet. Le vérificateur accepte une partie facultative à sa place et signale `maths-sections` si elle est ailleurs. La liste est dans `maths.optional_sections` de `tools/format-rules.json`.
 
 ### Le squelette d'un cours
 
@@ -126,6 +134,14 @@ flowchart TB
   A[Dérivation] --> B[Intégrales] --> C[Calcul intégral]
 ```
 
+# Bonnes pratiques
+
+- Facultatif : découper en tranches assez fines avant d'additionner.
+
+## Étude de cas approfondie : l'énergie d'une presse sur une journée
+
+Un cas réel suivi de bout en bout (facultatif).
+
 # Exemple travaillé
 
 **Étape 1, poser le problème.** …
@@ -133,6 +149,14 @@ flowchart TB
 ```python run
 print(round(200.0, 2))
 ```
+
+## Mise en œuvre concrète : la méthode des trapèzes en Python
+
+Facultatif : la méthode appliquée pas à pas.
+
+## Comparatif : rectangles contre trapèzes
+
+Facultatif : un tableau qui compare deux façons de faire.
 
 # Pièges classiques
 
@@ -184,6 +208,32 @@ print(…)
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Calculer une intégrale | primitive, puis $F(b) - F(a)$ | Exemple travaillé |
+
+# Questions fréquentes (FAQ)
+
+Facultative, comme les quatre sections suivantes.
+
+**Une intégrale peut-elle être négative ?**
+
+Oui : quand la courbe passe sous l'axe, l'aire compte en négatif.
+
+# Glossaire
+
+| Terme | Définition |
+|---|---|
+| Primitive | une fonction $F$ dont la dérivée est $f$ |
+
+# Pour aller plus loin
+
+- [Intégrales doubles (F211)](calcul-integral.md) : le volume sous une surface.
+
+# Veille et lectures recommandées
+
+- [Images des mathématiques (CNRS)](https://images.math.cnrs.fr/) : articles de vulgarisation.
+
+# Projet guidé : mesurer l'énergie consommée par un vérin
+
+**Étape 1.** … **Étape 2.** … le projet complet, pas à pas.
 
 # Ressources et liens
 
@@ -307,6 +357,23 @@ Un tableau dont l'en-tête est exactement `| Ce que je veux faire | Outil / form
 - Au moins une **vidéo choisie** : `- [Vidéo — Auteur : sujet](https://youtu.be/…)` (YouTube ou Exo7 sur Lille.Pod, code `maths-video-choisie`, avertissement), en plus des recherches `- [YouTube — sujet](https://www.youtube.com/results?search_query=…)`.
 - Les vidéos ne vont **que** dans cette section, en liens, jamais intégrées (`<iframe>`, `<video>` : code `maths-video`).
 - La **dernière ligne** est le lien vers l'annuaire de la matière, par exemple `- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)` (code `maths-ressources`).
+
+### 5.10 Les parties facultatives
+
+À ajouter **seulement si le cours en a besoin** (un cours de méthode, de technique ou de métier en a souvent besoin, un cours de notion rarement). Chacune garde sa place du § 2.
+
+| Partie | Place | Contenu |
+|---|---|---|
+| `# Bonnes pratiques` | après « Le lien dans le fil rouge » | les règles de métier à suivre, en liste ; peut contenir une sous-partie `## Étude de cas approfondie : <sujet>` (un cas réel suivi de bout en bout) |
+| `## Mise en œuvre concrète : <sujet>` | dans « Exemple travaillé » | la méthode appliquée pas à pas, avec code ou commandes |
+| `## Comparatif : <sujet>` | dans « Exemple travaillé » | un tableau qui compare deux ou trois solutions, critère par critère |
+| `# Questions fréquentes (FAQ)` | après « Récapitulatif / antisèche » | des questions d'élève **en gras**, chacune suivie de sa réponse courte |
+| `# Glossaire` | après la FAQ | un tableau `\| Terme \| Définition \|` des mots propres au cours ; les mots communs à plusieurs cours vont plutôt dans `glossaire.md` (§ 8) |
+| `# Pour aller plus loin` | après le glossaire | les notions suivantes, avec un lien vers leur cours ou une source de qualité |
+| `# Veille et lectures recommandées` | après « Pour aller plus loin » | les sources à suivre dans le temps (organismes officiels, revues, normes) |
+| `# Projet guidé : <sujet>` | juste avant « Ressources et liens » | un projet complet, par étapes nommées en gras |
+
+« Ressources et liens » reste **toujours la dernière** section (code `maths-ressources`). Les sous-parties `##` gardent les règles du § 7.1 (titres numérotés par le site, pas de saut de niveau).
 
 ## 6. Le cours vu sur le site
 

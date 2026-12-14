@@ -31,6 +31,45 @@
       "Récapitulatif / antisèche",
       "Ressources et liens"
     ],
+    "optional_sections": {
+      "$comment": "Sections « # » facultatives (demande de Timmy, 2026-12-14, d'après le cours OAuth/JWT) : chacune se met, si le cours en a besoin, après la section « after » (ou après la facultative qui la précède dans cette liste). « title » : titre exact ; « prefix » : début du titre, suivi d'un sujet.",
+      "sections": [
+        {
+          "title": "Bonnes pratiques",
+          "after": "Le lien dans le fil rouge"
+        },
+        {
+          "title": "Questions fréquentes (FAQ)",
+          "after": "Récapitulatif / antisèche"
+        },
+        {
+          "title": "Glossaire",
+          "after": "Récapitulatif / antisèche"
+        },
+        {
+          "title": "Pour aller plus loin",
+          "after": "Récapitulatif / antisèche"
+        },
+        {
+          "title": "Veille et lectures recommandées",
+          "after": "Récapitulatif / antisèche"
+        },
+        {
+          "prefix": "Projet guidé : ",
+          "after": "Récapitulatif / antisèche"
+        }
+      ],
+      "sub_parts": {
+        "$comment": "Sous-parties « ## » facultatives, au début de titre fixé, dans la section donnée.",
+        "Bonnes pratiques": [
+          "Étude de cas approfondie : "
+        ],
+        "Exemple travaillé": [
+          "Mise en œuvre concrète : ",
+          "Comparatif : "
+        ]
+      }
+    },
     "level_by_class": {
       "3eme": "debutant",
       "seconde": "debutant",
@@ -1611,7 +1650,9 @@
       "calculation_steps.levels[].name",
       "french_text.easy_read_block.opening",
       "exercise_levels.section",
-      "exercise_levels.recall_marker"
+      "exercise_levels.recall_marker",
+      "maths.optional_sections.sections",
+      "maths.optional_sections.sub_parts"
     ],
     "ordered_paths": [
       "maths.sections"
