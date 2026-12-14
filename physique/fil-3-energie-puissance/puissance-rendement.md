@@ -11,13 +11,38 @@ resume: La puissance P = W / Δt mesure le rythme du transfert d'énergie, en wa
 
 # Ce que la notion représente
 
+**Place dans les programmes.** Dans la voie générale, la puissance, le bilan de puissance et le rendement d'un convertisseur sont au programme de physique-chimie de Première, à propos des phénomènes électriques ; le programme de Terminale y ajoute le flux thermique, une puissance exprimée en watts, et le rendement d'une cellule photovoltaïque. Le couple et la vitesse angulaire n'y figurent pas : ils sont au programme de physique-chimie de Terminale STI2D (mouvement de rotation, moment d'un couple), qui définit aussi la puissance instantanée comme la dérivée de l'énergie par rapport au temps. Dans la voie générale, l'enseignement de sciences de l'ingénieur aborde dès la Première le couple, avec les torseurs d'actions mécaniques, et la vitesse angulaire. Ce cours les emploie pour les machines de l'atelier.
+
 ## La puissance, un débit d'énergie
 
+<!-- zone-niveau puissance-debit : Seconde → Terminale -->
+::: niveau Seconde
+Au collège, on a rencontré l'énergie et la puissance électriques : une lampe ou un radiateur affiche sa puissance en watts. On reprend ici la puissance pour des machines.
+
+Deux treuils montent la même charge de 250 kg à 2 m de haut. Ils lui transfèrent la même énergie, 4 905 J ; ce calcul, $250 \times 9{,}81 \times 2 = 4\,905$ J, sera justifié en Première avec l'énergie potentielle de pesanteur. Pourtant, le premier met 10 s et le second 5 s : le second est **plus puissant**. La **puissance** dit combien de joules sont transférés chaque seconde : on divise l'énergie par la durée. Le treuil A transfère $4\,905 \div 10 = 490{,}5$ J chaque seconde, soit 490,5 **watts** (W) ; le treuil B, $4\,905 \div 5 = 981$ W. Un watt, c'est un joule transféré chaque seconde.
+
+La distinction est la même qu'entre une distance, en mètres, et une vitesse, en mètres par seconde : l'énergie se compte en joules, la puissance en joules par seconde. Sur le graphique ci-dessous, l'énergie transférée par chaque treuil est représentée en fonction du temps par une droite : plus la droite monte vite, plus le treuil est puissant ; sa pente est la puissance. Quand la puissance change au cours du temps, on la définit comme la **dérivée** de l'énergie par rapport au temps ; la dérivée n'est pas au programme de Seconde : elle est vue en mathématiques en Première.
+:::
+
+::: niveau Première
+En Première, la puissance et l'énergie ont été étudiées dans les circuits électriques. Elles s'appliquent aussi aux machines. Deux treuils montent la même charge de 250 kg à 2 m de haut, à vitesse constante : la force du câble compense le poids, $250 \times 9{,}81 = 2\,452{,}5$ N, et son travail vaut $W = 2\,452{,}5 \times 2 = 4\,905$ J, le gain d'énergie potentielle de pesanteur $m \, g \, \Delta z$ de la charge. Pourtant, le premier met 10 s et le second 5 s : le second est **plus puissant**. La **puissance moyenne** est l'énergie transférée divisée par la durée du transfert :
+
+$$P = \frac{W}{\Delta t}$$
+
+Elle s'exprime en **watts** (W), 1 W valant 1 J par seconde : 490,5 W pour le treuil A ($4\,905 \div 10$) et 981 W pour le treuil B ($4\,905 \div 5$).
+
+La distinction est la même qu'entre une distance et une vitesse. Sur le graphique de l'énergie transférée en fonction du temps, la puissance est la pente de la courbe. Quand la durée $\Delta t$ devient de plus en plus petite, le quotient $\Delta W / \Delta t$ se rapproche d'un **nombre dérivé**, notion du programme de mathématiques de Première : on définit ainsi la **puissance instantanée** comme la dérivée de l'énergie par rapport au temps, comme la vitesse est la dérivée de la position.
+:::
+
+::: niveau Terminale
 Deux treuils montent la même charge de 250 kg à 2 m de haut. Ils lui transfèrent la même énergie, 4 905 J. Pourtant, le premier met 10 s et le second 5 s : le second est **plus puissant**. La **puissance** mesure le rythme auquel l'énergie est transférée. Elle s'exprime en **watts** (W) : 1 W correspond à 1 J transféré chaque seconde.
 
-![Deux treuils transfèrent 4 905 J : A en 10 s (490,5 W), B en 5 s (981 W) ; la pente de chaque droite est la puissance](img/pui-rythme.svg)
+L'énergie se compte en joules, la puissance en joules par seconde. La distinction est la même qu'entre une distance et une vitesse.
 
-L'énergie se compte en joules, la puissance en joules par seconde. La distinction est la même qu'entre une distance et une vitesse : la puissance est la **dérivée** de l'énergie par rapport au temps, comme la vitesse est la dérivée de la position.
+Le quotient $\dfrac{W}{\Delta t}$ est la **puissance moyenne** sur la durée $\Delta t$ ; la puissance instantanée est la **dérivée** de l'énergie par rapport au temps, comme la vitesse est la dérivée de la position. Quand la puissance est constante, comme pour les deux treuils, les deux sont égales.
+:::
+
+![Deux treuils transfèrent 4 905 J : A en 10 s (490,5 W), B en 5 s (981 W) ; la pente de chaque droite est la puissance](img/pui-rythme.svg)
 
 ::: facile
 La **puissance** dit à quelle vitesse l'énergie passe.
@@ -28,11 +53,41 @@ Un moteur plus puissant fait le même travail plus vite.
 
 ## La puissance d'une rotation
 
+<!-- zone-niveau couple-vitesse-angulaire : Seconde → Terminale -->
+::: niveau Seconde
+À l'atelier, la plupart des machines transmettent leur puissance par des arbres qui tournent : broches, réducteurs, tambours. Pour faire tourner un tambour, on exerce une force $F$, en newtons, tangente au tambour, à la distance $r$ de son axe. L'effet de rotation dépend des deux : avec une clé plus longue, la même force desserre plus facilement un écrou. On le mesure par le produit $C = F \times r$, appelé **couple**, en newtons-mètres (N·m). Exemple du cours : le moteur du convoyeur exerce sur son arbre un couple ≈ 23,7 N·m, autant qu'une force ≈ 237 N appliquée à 0,1 m de l'axe. Le couple n'est pas au programme de Seconde : il est étudié en sciences de l'ingénieur dès la Première et en physique-chimie de Terminale STI2D.
+
+Pour dire à quelle vitesse l'arbre tourne, on compte les tours qu'il fait en une minute ou en une seconde. Le cours emploie la **vitesse angulaire** $\omega$ (lettre grecque « oméga ») : l'angle dont l'arbre tourne chaque seconde, mesuré en radians par seconde. Ni la vitesse angulaire ni le radian ne sont au programme de Seconde : le radian est vu en mathématiques en Première, la vitesse angulaire dans les mêmes enseignements que le couple.
+:::
+
+::: niveau Première
+À l'atelier, la plupart des machines transmettent leur puissance par des arbres qui tournent : broches, réducteurs, tambours. Une force $F$, tangente au tambour, appliquée à la distance $r$ de l'axe, le fait d'autant mieux tourner que $r$ est grand. On mesure cet effet par le **couple** $C = F \times r$, en newtons-mètres (N·m). Exemple du cours : le moteur du convoyeur exerce sur son arbre un couple ≈ 23,7 N·m, autant qu'une force ≈ 237 N appliquée à 0,1 m de l'axe. Le couple n'est pas au programme de physique-chimie de Première générale : il est étudié en sciences de l'ingénieur dès la Première et en physique-chimie de Terminale STI2D.
+
+La vitesse de rotation se mesure par la **vitesse angulaire** $\omega$ : l'angle, en radians, dont l'arbre tourne chaque seconde ; elle s'exprime en radians par seconde (rad/s). Le radian est vu en mathématiques en Première, avec le cercle trigonométrique ; la vitesse angulaire n'est pas au programme de physique-chimie de Première générale : elle est étudiée dans les mêmes enseignements que le couple.
+:::
+
+::: niveau Terminale
 À l'atelier, la plupart des machines transmettent leur puissance par des arbres qui tournent : broches, réducteurs, tambours. Une force $F$ appliquée à la distance $r$ de l'axe exerce un **couple** $C = F \times r$, en newtons-mètres (N·m). La vitesse de rotation se mesure par la **vitesse angulaire** $\omega$, en radians par seconde.
+:::
 
 ![Tambour de rayon r : la force F tangente exerce le couple C = F × r ; P = C × ω, avec ω = 2 π N / 60](img/pui-couple.svg)
 
+<!-- zone-niveau conversion-tours-radians : Seconde → Terminale -->
+::: niveau Seconde
+Les catalogues donnent la fréquence de rotation $N$ en tours par minute (tr/min). Exemple du cours : le moteur du convoyeur tourne à 1 450 tr/min, soit $1\,450 \div 60 \approx 24{,}17$ tours chaque seconde. Pendant un tour, un point situé à 0,1 m de l'axe parcourt le périmètre du cercle, $2 \pi \times 0{,}1 \approx 0{,}628$ m ; il avance donc à $24{,}17 \times 0{,}628 \approx 15{,}18$ m/s.
+
+Le cours mesure les angles en radians : un tour complet vaut $2\pi \approx 6{,}28$ radians. Les 1 450 tr/min deviennent $2\pi \times 1\,450 \div 60 \approx 151{,}8$ rad/s. Il faut faire cette conversion avant tout calcul, comme on convertit des km/h en m/s.
+:::
+
+::: niveau Première
+Les catalogues donnent la fréquence de rotation $N$ en tours par minute. Un tour vaut $2\pi$ radians, la longueur du cercle trigonométrique, et une minute vaut 60 secondes : $\omega = \dfrac{2\pi N}{60}$. Exemple du cours : à 1 450 tr/min, $\omega \approx 151{,}8$ rad/s.
+
+Un point situé à la distance $r$ de l'axe parcourt l'arc de longueur $r \times \theta$ quand l'arbre tourne de l'angle $\theta$, en radians ; sa vitesse vaut donc $v = r \times \omega$, soit ≈ 15,18 m/s à 0,1 m de l'axe. La force tangente pousse toujours dans le sens du mouvement de ce point : comme pour la force d'un vérin (partie « Les formules »), sa puissance vaut $P = F \times v = F \times r \times \omega = C \times \omega$ : pour le moteur du convoyeur, $237 \times 15{,}18 \approx 23{,}7 \times 151{,}8 \approx 3\,600$ W.
+:::
+
+::: niveau Terminale
 Les catalogues donnent la fréquence de rotation $N$ en tours par minute. Un tour vaut $2\pi$ radians et une minute vaut 60 secondes : il faut convertir avant tout calcul.
+:::
 
 ::: facile
 Un moteur fait tourner un arbre.
@@ -43,9 +98,28 @@ Pour calculer, on la change en radians par seconde.
 
 ## Rendement et chaîne de puissance
 
+<!-- zone-niveau rendement-chaine : Seconde → Terminale -->
+::: niveau Seconde
+Aucune machine ne restitue toute la puissance qu'elle reçoit. Exemple du cours : le moteur du convoyeur reçoit 4 000 W du réseau électrique et fournit 3 600 W à son arbre ; les 400 W restants partent en pertes, surtout en chaleur. La part utile vaut $3\,600 \div 4\,000 = 0{,}90$, soit 90 % : c'est le **rendement** du moteur, noté $\eta$ (lettre grecque « êta »). Il est toujours inférieur à 1, c'est-à-dire à 100 %. Le rendement n'est pas au programme de Seconde : il est défini en Première, avec le rendement d'un convertisseur.
+
+Dans une chaîne de puissance, chaque bloc reçoit ce que fournit le bloc précédent. Le réducteur reçoit les 3 600 W du moteur et en restitue 95 % : $3\,600 \times 0{,}95 = 3\,420$ W arrivent au tapis. Au total, $3\,420 \div 4\,000 = 0{,}855$, et $0{,}90 \times 0{,}95 = 0{,}855$ : prendre 95 % de 90 %, c'est **multiplier** les deux rendements. On n'additionne pas les pourcentages.
+:::
+
+::: niveau Première
+En Première, le **rendement** d'un convertisseur a été défini comme le quotient de la puissance utile qu'il fournit par la puissance qu'il absorbe : $\eta = \dfrac{P_{\text{utile}}}{P_{\text{absorbée}}}$ (lettre grecque « êta »). Exemple du cours : le moteur du convoyeur absorbe 4 000 W électriques et fournit 3 600 W mécaniques, $\eta_1 = 0{,}90$ ; les 400 W restants sont dissipés, surtout en chaleur, par effet Joule et par frottement. Le rendement est donc toujours inférieur à 1.
+
+Dans une chaîne de puissance, chaque bloc reçoit la puissance utile du bloc précédent. Le réducteur, de rendement $\eta_2 = 0{,}95$, reçoit 3 600 W et en fournit 3 420 W. Le rendement total s'écrit :
+
+$$\eta_{\text{total}} = \frac{3\,420}{4\,000} = \frac{3\,420}{3\,600} \times \frac{3\,600}{4\,000} = \eta_2 \times \eta_1 = 0{,}855$$
+
+Les rendements se **multiplient**.
+:::
+
+::: niveau Terminale
 Aucune machine ne restitue toute la puissance qu'elle reçoit. Le **rendement** $\eta$ (lettre grecque « êta ») est la part de la puissance absorbée qui ressort en puissance utile. Il est toujours inférieur à 1 : le reste part en pertes, surtout en chaleur.
 
 Dans une chaîne de puissance, chaque bloc reçoit la puissance utile du bloc précédent. Les rendements se **multiplient**, comme les rapports d'un train d'engrenages.
+:::
 
 ![Chaîne réseau, moteur (η1), réducteur (η2), tapis : η total = η1 × η2](img/pui-chaine.svg)
 
@@ -81,9 +155,12 @@ $$P = F \times v$$
 **Ce que cela représente.**
 
 - **Données.** Un vérin pousse avec 1 200 N sur 0,25 m en 0,5 s.
-- **Méthode.** $W = 1\,200 \times 0{,}25 = 300$ J, puis $P = \dfrac{W}{\Delta t}$.
-- **Résultat.** $P = 600$ W, comme $F \times v = 1\,200 \times 0{,}5 = 600$ W.
-- **Interprétation.** Sur le graphe de la puissance en fonction du temps, le travail est l'aire sous la courbe : le BUT généralisera ce calcul avec une intégrale.
+- **Méthode.** $W = F \times d = 1\,200 \times 0{,}25 = 300$ J, puis $P = \dfrac{W}{\Delta t}$.
+- **Résultat.** $P = 600$ W, comme $P = F \times v = 1\,200 \times 0{,}5 = 600$ W, avec $v = \dfrac{d}{\Delta t}$ :
+
+  $$P = \frac{W}{\Delta t} = \frac{300}{0{,}5} = 600 \text{ W} \qquad v = \frac{d}{\Delta t} = \frac{0{,}25}{0{,}5} = 0{,}5 \text{ m/s}$$
+
+- **Interprétation.** Sur le graphe de la puissance en fonction du temps, le travail est l'aire sous la courbe : quand la puissance varie, cette aire se calcule avec une intégrale, notion du programme de mathématiques de Terminale.
 
 ![Puissance du vérin : 600 W constants pendant 0,5 s ; l'aire du rectangle vaut 300 J](img/pui-graphe-ex1.svg)
 
@@ -100,8 +177,8 @@ $$\eta = \frac{P_{\text{utile}}}{P_{\text{absorbée}}} < 1 \qquad \eta_{\text{to
 **Ce que cela représente.**
 
 - **Données.** Un moteur de rendement 0,90 et un réducteur de rendement 0,95.
-- **Méthode.** On multiplie les rendements : $\eta_{\text{total}} = 0{,}90 \times 0{,}95$.
-- **Résultat.** $\eta_{\text{total}} = 0{,}855$ : sur 4 000 W absorbés, 3 420 W arrivent au tapis.
+- **Méthode.** On multiplie les rendements : $\eta_{\text{total}} = \eta_1 \times \eta_2 = 0{,}90 \times 0{,}95$.
+- **Résultat.** $\eta_{\text{total}} = 0{,}855$ : sur 4 000 W absorbés, $P_{\text{utile}} = \eta_{\text{total}} \times P_{\text{absorbée}} = 0{,}855 \times 4\,000 = 3\,420$ W arrivent au tapis.
 - **Interprétation.** On ne multiplie pas les pertes et on n'additionne pas les rendements : chaque bloc garde une fraction de ce qu'il reçoit.
 
 ## Énergie consommée
@@ -114,7 +191,7 @@ Avec $P$ en kilowatts et $\Delta t$ en heures, $E$ s'exprime en **kilowattheures
 |---|---|---|
 | $P$ | puissance, en W | 4 kW pour un moteur de convoyeur |
 | $C$ | couple, en N·m | couple sur l'arbre d'une broche |
-| $\omega$ | vitesse angulaire, en rad/s | 151,8 rad/s à 1 450 tr/min |
+| $\omega$ | vitesse angulaire, en rad/s | ≈ 151,8 rad/s à 1 450 tr/min |
 | $N$ | fréquence de rotation, en tr/min | 6 000 tr/min pour une broche |
 | $\eta$ | rendement, sans unité, inférieur à 1 | 0,95 pour un réducteur |
 | $E$ | énergie consommée, en J ou en kWh | 10 kWh pour une séance de 2,5 h |
@@ -133,7 +210,7 @@ flowchart TB
     click B href "energetique-bilans-puissance.md"
 ```
 
-La Première comptait l'énergie en joules ; la Terminale compte son **débit**, en watts. La conversion des tours par minute en [radians par seconde](../../mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md) vient de la trigonométrie, et la multiplication des rendements suit la même logique que les rapports d'un [train d'engrenages](../../mathematiques/fil-3-trigonometrie/transmissions-engrenages-vibrations.md).
+La Première comptait l'énergie mécanique en joules ; ce cours compte son **débit**, en watts. La conversion des tours par minute en [radians par seconde](../../mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md) vient de la trigonométrie, et la multiplication des rendements suit la même logique que les rapports d'un [train d'engrenages](../../mathematiques/fil-3-trigonometrie/transmissions-engrenages-vibrations.md).
 
 Au BUT, le [bilan de puissance](energetique-bilans-puissance.md) remonte la chaîne depuis l'outil pour choisir le moteur d'une machine, et traite les cycles où la puissance varie.
 
@@ -143,17 +220,17 @@ Au BUT, le [bilan de puissance](energetique-bilans-puissance.md) remonte la cha�
 
 **Étape 1, rendement total.** Les rendements se multiplient :
 
-$$\eta_{\text{total}} = 0{,}90 \times 0{,}95 = 0{,}855$$
+$$\eta_{\text{total}} = \eta_1 \times \eta_2 = 0{,}90 \times 0{,}95 = 0{,}855$$
 
 **Étape 2, puissance utile.**
 
 $$P_u = \eta_{\text{total}} \times P_{\text{absorbée}} = 0{,}855 \times 4\,000 = 3\,420 \text{ W}$$
 
-**Étape 3, pertes.** $4\,000 - 3\,420 = 580$ W partent en chaleur. Le moteur en perd $4\,000 \times 0{,}10 = 400$ W ; le réducteur reçoit 3 600 W et en perd $3\,600 \times 0{,}05 = 180$ W. On retrouve $400 + 180 = 580$ W ✓.
+**Étape 3, pertes.** $P_{\text{absorbée}} - P_u = 4\,000 - 3\,420 = 580$ W partent en chaleur. Le moteur en perd $(1 - \eta_1) \times P_{\text{absorbée}} = 0{,}10 \times 4\,000 = 400$ W ; le réducteur reçoit 3 600 W et en perd $(1 - \eta_2) \times 3\,600 = 0{,}05 \times 3\,600 = 180$ W. On retrouve $400 + 180 = 580$ W ✓.
 
 **Étape 4, couple sur l'arbre du moteur.** On convertit la fréquence de rotation :
 
-$$\omega = \frac{2 \pi \times 1\,450}{60} \approx 151{,}8 \text{ rad/s}$$
+$$\omega = \frac{2 \pi N}{60} = \frac{2 \pi \times 1\,450}{60} \approx 151{,}8 \text{ rad/s}$$
 
 Le couple se calcule avec la puissance **mécanique fournie** par le moteur, 3 600 W, et non avec la puissance électrique absorbée :
 
@@ -169,7 +246,7 @@ $$C = \frac{P}{\omega} = \frac{3\,600}{151{,}8} \approx 23{,}7 \text{ N·m}$$
 
 # Pièges classiques
 
-> **Piège classique** : laisser la fréquence de rotation en tr/min dans $P = C \times \omega$. La formule exige des rad/s. Oublier la conversion fausse le résultat d'un facteur 9,55, le quotient de 60 par $2\pi$ : un couple de 23,7 N·m deviendrait 2,48 N·m.
+> **Piège classique** : laisser la fréquence de rotation en tr/min dans $P = C \times \omega$. La formule exige des rad/s. Oublier la conversion fausse le résultat d'un facteur ≈ 9,55, le quotient de 60 par $2\pi$ : un couple ≈ 23,7 N·m deviendrait ≈ 2,48 N·m.
 
 > **Piège n°2** : additionner les rendements, ou faire leur moyenne. Un moteur de rendement 0,90 suivi d'un réducteur de rendement 0,95 ne donnent ni 1,85 ni 0,925, mais $0{,}90 \times 0{,}95 = 0{,}855$.
 
@@ -201,7 +278,11 @@ Un vérin pneumatique pousse une pièce avec une force constante de 1 200 N, dan
 
 **Données.** $F = 1\,200$ N ; $d = 0{,}25$ m ; $\Delta t = 0{,}5$ s ; force dans le sens du déplacement, vitesse constante.
 
-**Travail.** La force et le déplacement ont même sens, $\cos 0° = 1$ :
+**On cherche.** Le travail $W$ du vérin, sa puissance moyenne $P$, puis $P$ à partir de la vitesse $v$ de la tige.
+
+**Raisonnement.** Démonstration directe : des données au résultat, par la définition du travail puis celle de la puissance moyenne.
+
+**Travail.** Par définition du travail d'une force constante, $W = F \times d \times \cos \alpha$. Or la force et le déplacement ont même sens : $\alpha = 0°$ et $\cos 0° = 1$, donc :
 
 $$W = F \times d = 1\,200 \times 0{,}25 = 300 \text{ J}$$
 
@@ -239,8 +320,9 @@ dt = 0.5     # durée de la course, en s
 W = F * d
 P = W / dt
 v = d / dt
+P_from_speed = F * v
 print(f"W = {W:.0f} J ; P = W / dt = {P:.0f} W")
-print(f"v = {v:.2f} m/s ; P = F × v = {F * v:.0f} W")
+print(f"v = {v:.2f} m/s ; P = F × v = {P_from_speed:.0f} W")
 ```
 
 ![Puissance du vérin : 600 W constants pendant 0,5 s ; l'aire du rectangle vaut 300 J](img/pui-graphe-ex1.svg)
@@ -249,7 +331,7 @@ print(f"v = {v:.2f} m/s ; P = F × v = {F * v:.0f} W")
 
 - **Le rectangle orange.** Sa hauteur est la puissance, 600 W, et sa largeur la durée, 0,5 s.
 - **Son aire.** Elle vaut $600 \times 0{,}5 = 300$ J : c'est le travail fourni.
-- **Interprétation.** Quand la puissance varie au cours du temps, le travail reste l'aire sous la courbe ; au BUT, on la calcule avec une intégrale.
+- **Interprétation.** Quand la puissance varie au cours du temps, le travail reste l'aire sous la courbe ; on la calcule alors avec une intégrale, notion du programme de mathématiques de Terminale.
 
 ## Exercice 2 — Le couple d'une broche
 
@@ -275,6 +357,10 @@ La broche d'un centre d'usinage développe une puissance mécanique de 3 kW.
 
 **Données.** $P = 3\,000$ W ; $N_1 = 6\,000$ tr/min ; $N_2 = 1\,500$ tr/min.
 
+**On cherche.** Les couples $C_1$ et $C_2$ disponibles à $N_1$ et à $N_2$.
+
+**Raisonnement.** Démonstration directe : on isole le couple dans $P = C \times \omega$, puis on applique la relation entre $\omega$ et $N$.
+
 **Couple en fonction de la fréquence de rotation.**
 
 :::: calcul Couple d'une broche à puissance constante
@@ -298,20 +384,21 @@ La broche d'un centre d'usinage développe une puissance mécanique de 3 kW.
 
 ::::
 
-**Conclusion.** À 3 kW, la broche offre 4,77 N·m à 6 000 tr/min et 19,1 N·m à 1 500 tr/min.
+**Conclusion.** À 3 kW, la broche offre ≈ 4,77 N·m à 6 000 tr/min et ≈ 19,1 N·m à 1 500 tr/min.
 
 :::
 
 ```python run
 from math import pi
+SECONDS_PER_MINUTE = 60
 P = 3000          # puissance mécanique de la broche, en W
 for N in (6000, 1500):   # fréquences de rotation, en tr/min
-    omega = 2 * pi * N / 60
+    omega = 2 * pi * N / SECONDS_PER_MINUTE
     C = P / omega
-    print(f"N = {N} tr/min : omega = {omega:.1f} rad/s, C = {C:.2f} N·m")
+    print(f"N = {N} tr/min : omega = {omega:.1f} rad/s, C = {C:.3g} N·m")
 ```
 
-![Hyperbole C = P / ω pour P = 3 kW : 19,1 N·m à 1 500 tr/min, 4,77 N·m à 6 000 tr/min](img/pui-graphe-ex2.svg)
+![Hyperbole C = P / ω pour P = 3 kW : ≈ 19,1 N·m à 1 500 tr/min, ≈ 4,77 N·m à 6 000 tr/min](img/pui-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -338,7 +425,7 @@ Le moteur du convoyeur de l'exemple absorbe 4 kW, avec un rendement de 0,90, et 
 
    $$C_s = \frac{3\,420}{7{,}59} \approx 450 \text{ N·m}$$
 
-   C'est environ 19 fois le couple du moteur.
+   C'est 19 fois le couple du moteur, soit $20 \times 0{,}95$.
 
 3. $E = 4 \text{ kW} \times 2{,}5 \text{ h} = 10$ kWh, soit $10 \times 0{,}25 = 2{,}50$ €.
 
@@ -347,6 +434,10 @@ Le moteur du convoyeur de l'exemple absorbe 4 kW, avec un rendement de 0,90, et 
 ::: demonstration
 
 **Données.** $P_{\text{abs}} = 4\,000$ W ; $\eta_1 = 0{,}90$ ; $\eta_2 = 0{,}95$ ; $N_m = 1\,450$ tr/min ; rapport $\dfrac{1}{20}$ ; $\Delta t = 2{,}5$ h ; prix 0,25 €/kWh.
+
+**On cherche.** La puissance utile $P_u$, le couple de sortie $C_s$, l'énergie $E$ consommée, son coût et la part payée par les pertes.
+
+**Raisonnement.** Démonstration directe : produit des rendements, conversion en rad/s, $C = P / \omega$, puis $E = P \times \Delta t$.
 
 **Puissance utile.**
 
@@ -374,9 +465,13 @@ $$P_u = \eta_1 \times \eta_2 \times P_{\text{abs}} = 0{,}855 \times 4\,000 = 3\,
 
 ::::
 
-**Comparaison.** Le moteur fournit 3 600 W à 151,8 rad/s, soit $C_m \approx 23{,}7$ N·m. On compare les deux couples :
+**Comparaison.** Le moteur fournit $P_m = 3\,600$ W à $\omega_m \approx 151{,}8$ rad/s, soit $C_m = \dfrac{P_m}{\omega_m} \approx 23{,}7$ N·m. Diviser par $C_m = \dfrac{P_m}{\omega_m}$ revient à multiplier par son inverse ; or $\dfrac{P_u}{P_m} = \eta_2$, puisque le réducteur reçoit $P_m$ et fournit $P_u$, et $\dfrac{\omega_m}{\omega_s} = 20$ :
 
-$$\frac{C_s}{C_m} = \frac{450}{23{,}7} \approx 19 = 20 \times 0{,}95$$
+$$\frac{C_s}{C_m} = \frac{P_u}{\omega_s} \times \frac{\omega_m}{P_m} = \frac{P_u}{P_m} \times \frac{\omega_m}{\omega_s} = \eta_2 \times 20 = 0{,}95 \times 20 = 19$$
+
+Contrôle avec les valeurs arrondies :
+
+$$\frac{C_s}{C_m} \approx \frac{450}{23{,}7} \approx 19$$
 
 Le réducteur multiplie le couple par 20, moins ses pertes.
 
@@ -384,11 +479,13 @@ Le réducteur multiplie le couple par 20, moins ses pertes.
 
 $$E = P_{\text{abs}} \times \Delta t = 4 \times 2{,}5 = 10 \text{ kWh}$$
 
-$$\text{coût} = 10 \times 0{,}25 = 2{,}50 \text{ €}$$
+$$\text{coût} = E \times \text{prix} = 10 \times 0{,}25 = 2{,}50 \text{ €}$$
 
 **Part des pertes.** Les pertes représentent la fraction $1 - \eta_{\text{total}} = 0{,}145$ de l'énergie absorbée :
 
-$$E_{\text{pertes}} = 0{,}145 \times 10 = 1{,}45 \text{ kWh} \qquad 1{,}45 \times 0{,}25 \approx 0{,}36 \text{ €}$$
+$$E_{\text{pertes}} = (1 - \eta_{\text{total}}) \times E = 0{,}145 \times 10 = 1{,}45 \text{ kWh}$$
+
+$$\text{coût}_{\text{pertes}} = E_{\text{pertes}} \times \text{prix} = 1{,}45 \times 0{,}25 \approx 0{,}36 \text{ €}$$
 
 **Conclusion.** Le tambour reçoit 3 420 W sous environ 450 N·m ; la séance coûte 2,50 €, dont environ 0,36 € de pertes.
 
@@ -396,22 +493,29 @@ $$E_{\text{pertes}} = 0{,}145 \times 10 = 1{,}45 \text{ kWh} \qquad 1{,}45 \time
 
 ```python run
 from math import pi
+SECONDS_PER_MINUTE = 60
+WATTS_PER_KILOWATT = 1000
 P_abs = 4000                   # puissance absorbée par le moteur, en W
-eta_moteur, eta_reducteur = 0.90, 0.95
-N_moteur = 1450                # tr/min
-rapport = 20                   # le réducteur divise la fréquence par 20
-duree_h = 2.5                  # durée de la séance, en h
-prix_kwh = 0.25                # €/kWh
-P_u = eta_moteur * eta_reducteur * P_abs
-omega_s = 2 * pi * (N_moteur / rapport) / 60
+eta_motor = 0.90               # rendement du moteur
+eta_reducer = 0.95             # rendement du réducteur
+N_motor = 1450                 # fréquence de rotation du moteur, en tr/min
+reduction_ratio = 20           # le réducteur divise la fréquence par 20
+duration_h = 2.5               # durée de la séance, en h
+price_per_kwh = 0.25           # prix du kilowattheure, en €
+eta_total = eta_motor * eta_reducer
+P_u = eta_total * P_abs
+N_s = N_motor / reduction_ratio
+omega_s = 2 * pi * N_s / SECONDS_PER_MINUTE
 C_s = P_u / omega_s
-E = P_abs / 1000 * duree_h
-pertes = (1 - eta_moteur * eta_reducteur) * E
-print(f"P utile = {P_u:.0f} W ; omega sortie = {omega_s:.3f} rad/s ; C sortie = {C_s:.0f} N·m")
-print(f"E = {E:.1f} kWh ; coût = {E * prix_kwh:.2f} € ; pertes = {pertes:.2f} kWh, soit {pertes * prix_kwh:.2f} €")
+E = P_abs / WATTS_PER_KILOWATT * duration_h
+cost = E * price_per_kwh
+E_losses = (1 - eta_total) * E
+cost_losses = E_losses * price_per_kwh
+print(f"P utile = {P_u:.0f} W ; N sortie = {N_s:.1f} tr/min ; omega sortie = {omega_s:.3f} rad/s ; C sortie = {C_s:.0f} N·m")
+print(f"E = {E:.1f} kWh ; coût = {cost:.2f} € ; pertes = {E_losses:.2f} kWh, soit {cost_losses:.2f} €")
 ```
 
-![Facture de la séance : 10 kWh, dont 8,55 kWh utiles (2,14 €) et 1,45 kWh de pertes (environ 0,36 €)](img/pui-graphe-ex3.svg)
+![Facture de la séance : 10 kWh, dont 8,55 kWh utiles (≈ 2,14 €) et 1,45 kWh de pertes (environ 0,36 €)](img/pui-graphe-ex3.svg)
 
 **Sur le schéma.**
 

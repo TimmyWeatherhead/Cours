@@ -34,15 +34,15 @@
 <line x1="194.0" y1="320.0" x2="194.0" y2="213.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
 <line x1="90.0" y1="213.0" x2="194.0" y2="213.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
 <circle cx="194.0" cy="213.0" r="6" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="204.0" y="235.03092035545973" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">0,2 m → 1,98 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="204.0" y="235.03092035545973" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">0,2 m → v ≈ 1,98 m/s</text>
 <line x1="506.0" y1="320.0" x2="506.0" y2="106.1" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
 <line x1="90.0" y1="106.1" x2="506.0" y2="106.1" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
 <circle cx="506.0" cy="106.1" r="6" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="516.0" y="128.06184071091945" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">0,8 m → 3,96 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="516.0" y="128.06184071091945" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">0,8 m → v ≈ 3,96 m/s</text>
 <rect x="680" y="90" width="220" height="200" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="122" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">v = √(2 g h)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="156" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">indépendant de m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="196" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">hauteur × 4</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="220" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">→ vitesse × 2</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="258" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">m = 2 kg : Ec = 15,70 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="258" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">m = 2 kg : Ec ≈ 15,70 J</text>
 </svg>
