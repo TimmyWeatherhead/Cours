@@ -11,13 +11,34 @@ resume: Sur une paroi plane, la pression d'un liquide au repos donne une force F
 
 # Ce que la notion représente
 
+**Place dans les programmes.** Dans la voie générale, le programme de physique-chimie de Première (2019) étudie la pression d'un fluide au repos, la force pressante sur une surface plane soumise à une pression $P$, $F = P \times S$, et la loi fondamentale de la statique des fluides, $P_2 - P_1 = \rho \, g \, (z_1 - z_2)$ ; le programme de Terminale ajoute la poussée d'Archimède. En série STI2D, le programme de physique-chimie de Terminale étudie la force pressante, la statique des fluides, les pressions absolue et relative, ainsi que le moment d'une force. Aucun de ces programmes ne calcule la force sur une paroi où la pression varie avec la profondeur, ni son point d'application, le centre de poussée, ni le moment quadratique : ce cours de BAC+1 les établit avec une intégrale, vue en mathématiques de Terminale (spécialité de la voie générale, et en STI2D), et les applique aux cuves de l'atelier.
+
 ## La pression croît avec la profondeur
 
+<!-- zone-niveau pression-profondeur : Première → BAC+1 -->
+::: niveau Première
+En Première générale, la loi fondamentale de la statique des fluides relie les pressions en deux points d'un liquide incompressible au repos : $P_2 - P_1 = \rho \, g \, (z_1 - z_2)$, où $z$ est l'altitude du point. Plaçons le point 1 à la surface de l'eau et le point 2 à la profondeur $h = z_1 - z_2$ : la pression y dépasse celle de la surface de $\rho \, g \, h$. Exemple du cours, un bac de 2 m d'eau, de masse volumique 1 000 kg/m³ : cet excès vaut $1\,000 \times 9{,}81 \times 1 = 9\,810$ Pa, soit 9,81 kPa, à 1 m de profondeur, et $1\,000 \times 9{,}81 \times 2 = 19\,620$ Pa, soit ≈ 19,6 kPa, au fond. Il est proportionnel à la profondeur. Cet excès sur la pression de l'air s'appelle la **pression relative** ; ce cours la note $p = \rho \, g \, h$. Le mot n'est pas au programme de physique-chimie de Première générale : il est employé en Terminale STI2D et dans ce cours de BAC+1.
+
+La pression exerce sur chaque surface une **force pressante** perpendiculaire à cette surface ; en un point du liquide, elle a la même valeur quelle que soit l'orientation de la surface. Sur la paroi verticale du bac, les flèches qui représentent ces forces sont donc horizontales et s'allongent régulièrement vers le bas : elles dessinent un triangle.
+
+Pourquoi ne pas compter l'air ? Il pousse aussi sur la face sèche de la paroi, avec la **pression atmosphérique**, la pression de l'air qui nous entoure, celle qui s'exerce aussi sur la surface de l'eau. Elle vaut ≈ $10^5$ Pa, soit ≈ 1 bar : le bar est une unité de pression employée à l'atelier, avec 1 bar = $10^5$ Pa. Sur une trappe de 0,2 m², la relation $F = P \times S$ donne $10^5 \times 0{,}2 = 20\,000$ N côté sec. Côté mouillé, la pression vaut celle de l'air plus $\rho \, g \, h$ : la part due à l'air donne aussi 20 000 N, en sens opposé. Les deux forces s'annulent ; seul l'excès $\rho \, g \, h$ pousse la paroi : on travaille en pression relative.
+:::
+
+::: niveau Terminale
+D'après la loi fondamentale de la statique des fluides, vue en Première générale et en Terminale STI2D, la pression dans un liquide incompressible au repos vaut $P = P_0 + \rho \, g \, h$ à la profondeur $h$ sous la surface libre, où $P_0$ est la pression de l'air au-dessus du liquide. Le terme $\rho \, g \, h$ est la **pression relative**, la pression comptée à partir de celle de l'air ; ce cours la note $p = \rho \, g \, h$. Elle est étudiée en Terminale STI2D ; le programme de physique-chimie de Terminale générale ne la nomme pas. Exemple du cours, 2 m d'eau : $p$ vaut 9,81 kPa à 1 m et ≈ 19,6 kPa au fond ; c'est une fonction linéaire de la profondeur.
+
+En un point, la pression a la même valeur dans toutes les directions, et la force pressante qu'elle exerce est perpendiculaire à chaque paroi. Sur une paroi verticale, les flèches de ces forces sont horizontales et s'allongent régulièrement vers le bas : elles dessinent un triangle.
+
+L'air pousse aussi la face sèche avec $P_0$ ≈ 1 bar, soit $10^5$ Pa. Côté mouillé, la part $P_0$ de la pression donne la même force, en sens opposé : sur une trappe de 0,2 m², $10^5 \times 0{,}2 = 20\,000$ N de chaque côté. Ces deux forces s'annulent dans le bilan : on travaille en pression relative.
+:::
+
+::: niveau BAC+1
 Dans un liquide au repos, la pression relative vaut $p = \rho \, g \, h$ à la profondeur $h$ (cours de [statique des fluides](../fil-7-fluides/pression-statique-fluides.md)). Elle est la même dans toutes les directions et pousse **perpendiculairement** à chaque paroi. Sur une paroi verticale, les flèches de pression s'allongent régulièrement vers le bas : elles dessinent un triangle.
 
 On travaille en pression **relative**. La pression atmosphérique agit aussi sur la face sèche de la paroi : elle s'annule dans le bilan.
+:::
 
-![Pression de l'eau sur la paroi verticale d'un bac de 2 m de profondeur : la pression relative vaut 0 à la surface, 9,81 kPa à 1 m et 19,6 kPa au fond ; elle croît linéairement avec la profondeur, p = ρ g h ; les flèches, perpendiculaires à la paroi, s'allongent vers le bas et forment un triangle](img/prp-profil.svg)
+![Pression de l'eau sur la paroi verticale d'un bac de 2 m de profondeur : la pression relative vaut 0 à la surface, 9,81 kPa à 1 m et ≈ 19,6 kPa au fond ; elle croît linéairement avec la profondeur, p = ρ g h ; les flèches, perpendiculaires à la paroi, s'allongent vers le bas et forment un triangle](img/prp-profil.svg)
 
 ::: facile
 Plus on descend dans l'eau, plus la pression est forte.
@@ -28,13 +49,38 @@ En bas, elle pousse beaucoup.
 
 ## La force est le volume du diagramme de pression
 
+<!-- zone-niveau force-triangle : Première → BAC+1 -->
+::: niveau Première
+En Première générale, la relation $F = P \times S$ donne la force pressante sur une surface plane soumise à une même pression $P$ en tous ses points. Sur une paroi verticale, la pression change avec la profondeur : on ne peut pas l'appliquer d'un seul coup. On découpe alors la paroi en bandes horizontales très minces ; sur chacune, la pression est presque la même, et $F = P \times S$ donne la force de la bande. La force totale est la somme des forces de toutes les bandes.
+
+Exemple du cours : une paroi de 1 m de large retient 2 m d'eau. La pression relative va de 0 Pa en haut à 19 620 Pa au fond, proportionnellement à la profondeur. Pour chaque bande proche du haut, il existe une bande aussi éloignée du fond, et leurs deux pressions ont pour moyenne celle de la mi-hauteur : la somme revient donc à appliquer la pression de mi-hauteur, $1\,000 \times 9{,}81 \times 1 = 9\,810$ Pa, à toute la surface, $2 \times 1 = 2$ m². D'où $F = 9\,810 \times 2 = 19\,620$ N. Sur le dessin, c'est l'aire du triangle de pression, $19\,620 \times 2 / 2 = 19\,620$ N/m, multipliée par la largeur, 1 m. Pour une largeur $b$ et une hauteur d'eau $H$ :
+
+$$F = \frac{\rho \, g \, H}{2} \times H \times b = \frac{\rho \, g \, b \, H^2}{2}$$
+
+Cette somme d'un très grand nombre de très petites forces est une **intégrale** ; elle n'est pas au programme de Première : l'intégrale est étudiée en mathématiques de Terminale.
+
+Le bas de la paroi est plus poussé que le haut : la force totale s'applique plus bas que la mi-hauteur, au tiers de la hauteur en partant du fond, soit $2 / 3 \approx 0{,}67$ m au-dessus du fond, ≈ 1,33 m sous la surface. Ce point se calcule avec les moments des forces, étudiés en Terminale STI2D et employés dans ce cours de BAC+1.
+:::
+
+::: niveau Terminale
+La force pressante $F = P \times S$, vue en Première générale et en Terminale STI2D, suppose la même pression sur toute la surface. Sur une paroi verticale de largeur $b$, la pression relative $p(h) = \rho \, g \, h$ varie avec la profondeur $h$. On découpe la paroi en bandes horizontales minces : chacune reçoit à peu près sa pression fois son aire, et la force totale est la somme de ces forces. Quand les bandes deviennent infiniment minces, cette somme devient une **intégrale**, étudiée en mathématiques de Terminale : $b$ fois l'aire sous la courbe de $p$, entre la surface et le fond, c'est-à-dire l'aire du triangle de pression fois la largeur. Pour une hauteur d'eau $H$, une primitive de $h \mapsto \rho \, g \, h$ est $h \mapsto \rho \, g \, h^2 / 2$, d'où :
+
+$$F = b \int_0^H \rho \, g \, h \, \mathrm{d}h = \frac{\rho \, g \, H}{2} \times H \times b = \frac{\rho \, g \, b \, H^2}{2}$$
+
+Exemple du cours : 2 m d'eau sur une paroi de 1 m de large donnent $F = 1\,000 \times 9{,}81 \times 1 \times 2^2 / 2 = 19\,620$ N.
+
+La force passe au tiers de la hauteur en partant du fond, soit $2 / 3 \approx 0{,}67$ m au-dessus du fond : le bas, plus poussé, compte davantage. Ce point se calcule avec les moments des forces, au programme de physique-chimie de Terminale STI2D mais pas de Terminale générale ; ce cours de BAC+1 l'établit.
+:::
+
+::: niveau BAC+1
 Chaque petite surface $\mathrm{d}S$ reçoit la force $p \, \mathrm{d}S$. La force totale est la somme de ces petites forces, une [intégrale](../../mathematiques/fil-1-linearite/integrales.md). Pour une paroi rectangulaire verticale de largeur $b$ et de hauteur mouillée $H$, c'est l'aire du triangle de pression multipliée par la largeur :
 
 $$F = \frac{\rho \, g \, H}{2} \times H \times b = \frac{\rho \, g \, b \, H^2}{2}$$
 
 La force passe par le centre de gravité du triangle, au tiers de la hauteur en partant du fond.
+:::
 
-![La force sur une paroi rectangulaire verticale de largeur b = 1 m, avec 2 m d'eau : vue de côté, la pression forme un triangle de 0 à 19,6 kPa ; la force est l'aire du triangle fois la largeur, F = ρ g H² b / 2 = 19 620 N ; elle passe par le centre de gravité du triangle, à H / 3 = 0,67 m au-dessus du fond, soit 1,33 m sous la surface](img/prp-prisme.svg)
+![La force sur une paroi rectangulaire verticale de largeur b = 1 m, avec 2 m d'eau : vue de côté, la pression forme un triangle de 0 à ≈ 19,6 kPa ; la force est l'aire du triangle fois la largeur, F = ρ g H² b / 2 = 19 620 N ; elle passe par le centre de gravité du triangle, à H / 3 ≈ 0,67 m au-dessus du fond, soit ≈ 1,33 m sous la surface](img/prp-prisme.svg)
 
 > **À retenir** : la force croît comme le **carré** de la hauteur. Deux fois plus d'eau, quatre fois plus de force sur la paroi.
 
@@ -47,7 +93,24 @@ Avec 2 fois plus d'eau, la force est 4 fois plus grande.
 
 ## Le centre de poussée est sous le centre de gravité
 
+<!-- zone-niveau centre-poussee : Première → BAC+1 -->
+::: niveau Première
+Prenons la plaque de l'exemple du cours : 0,6 m de large et 0,8 m de haut, verticale dans l'eau, son bord haut à 0,5 m sous la surface. La pression relative vaut $1\,000 \times 9{,}81 \times 0{,}5 = 4\,905$ Pa en haut et $1\,000 \times 9{,}81 \times 1{,}3 = 12\,753$ Pa en bas : le bas de la plaque est 2,6 fois plus poussé que le haut. Comme la pression croît régulièrement, la force totale vaut, comme pour la paroi du bac, la pression au milieu de la plaque, son centre de gravité $G$, à 0,9 m de profondeur, multipliée par l'aire $0{,}6 \times 0{,}8 = 0{,}48$ m² : $1\,000 \times 9{,}81 \times 0{,}9 \times 0{,}48 \approx 4\,238$ N.
+
+Cette force ne s'applique pourtant pas en $G$. Pensez à une porte : une même force la fait d'autant plus tourner qu'elle pousse loin des gonds. Si la plaque était une trappe tenue en haut par une charnière, les poussées du bas, à la fois plus fortes et plus loin de la charnière, la feraient tourner davantage que celles du haut. La force unique qui produit le même effet doit donc s'appliquer **plus bas** que $G$, en un point $P$ appelé **centre de poussée** : ici à ≈ 0,959 m de profondeur, ≈ 5,9 cm sous $G$. Cet effet de rotation d'une force s'appelle son **moment** ; il n'est pas au programme de physique-chimie de Première générale : il est étudié en Terminale STI2D et sert à placer $P$ dans ce cours de BAC+1.
+
+Plus la plaque est profonde, plus la pression y est presque la même du haut en bas, et plus $P$ se rapproche de $G$ : pour le hublot de 300 mm de diamètre de l'exercice 1, centré à 2 m de profondeur, l'écart n'est que de ≈ 2,81 mm.
+:::
+
+::: niveau Terminale
+Sur une plaque immergée, le bas est plus poussé que le haut. Pour la plaque de l'exemple du cours, 0,6 m sur 0,8 m, son bord haut à 0,5 m sous la surface, la pression relative va de 4 905 Pa en haut à 12 753 Pa en bas. La pression étant une fonction affine de la profondeur, la force totale vaut la pression du centre de gravité $G$, à 0,9 m, fois l'aire : $F = \rho \, g \, h_G \, S = 1\,000 \times 9{,}81 \times 0{,}9 \times 0{,}48 \approx 4\,238$ N.
+
+Pour l'effet de rotation autour d'une charnière, les forces du bas, plus grandes et plus éloignées d'une charnière placée en haut, comptent davantage : la force unique équivalente s'applique **plus bas** que $G$, en un point $P$ appelé **centre de poussée**, ici à ≈ 0,959 m de profondeur, ≈ 5,9 cm sous $G$. Cet effet se mesure par le **moment** d'une force, au programme de physique-chimie de Terminale STI2D mais pas de Terminale générale ; ce cours de BAC+1 l'utilise pour placer $P$. Plus la plaque est profonde, plus la pression y est uniforme, et plus $P$ se rapproche de $G$ : ≈ 2,81 mm d'écart seulement pour le hublot de l'exercice 1, à 2 m de profondeur.
+:::
+
+::: niveau BAC+1
 Sur une plaque immergée, le bas est plus poussé que le haut. La force résultante s'applique donc **plus bas** que le centre de gravité $G$ de la plaque, en un point $P$ appelé **centre de poussée**. Plus la plaque est profonde, plus la pression y est uniforme, et plus $P$ se rapproche de $G$.
+:::
 
 ```mermaid
 flowchart TB
@@ -77,9 +140,9 @@ $h_G$ est la profondeur du centre de gravité $G$ de la surface mouillée, $S$ s
 - **Données.** Une plaque verticale de 0,6 m de large et 0,8 m de haut, dans l'eau, son bord haut à 0,5 m sous la surface.
 - **Méthode.** On calcule $h_G$, puis $F$, puis l'écart entre $P$ et $G$.
 - **Résultat.** $h_G = 0{,}9$ m ; $F = 1\,000 \times 9{,}81 \times 0{,}9 \times 0{,}48 \approx 4\,238$ N ; $I_G = 0{,}6 \times 0{,}8^3 / 12 = 0{,}0256$ m⁴, d'où $h_P = 0{,}9 + 0{,}0256 / (0{,}9 \times 0{,}48) \approx 0{,}959$ m.
-- **Interprétation.** La force s'applique 5,9 cm sous $G$ : c'est peu sur la force, mais beaucoup sur un moment autour d'une charnière.
+- **Interprétation.** La force s'applique ≈ 5,9 cm sous $G$ : c'est peu sur la force, mais beaucoup sur un moment autour d'une charnière.
 
-![Plaque rectangulaire verticale de 0,6 m de large et 0,8 m de haut, immergée dans l'eau, son bord supérieur à 0,5 m sous la surface : la pression va de 4,9 kPa en haut à 12,75 kPa en bas et forme un trapèze ; la force vaut F = ρ g h_G S = 4 238 N avec h_G = 0,9 m ; elle s'applique au centre de poussée P, à 0,959 m, soit 5,9 cm sous le centre de gravité G](img/prp-trapeze.svg)
+![Plaque rectangulaire verticale de 0,6 m de large et 0,8 m de haut, immergée dans l'eau, son bord supérieur à 0,5 m sous la surface : la pression va de ≈ 4,9 kPa en haut à ≈ 12,75 kPa en bas et forme un trapèze ; la force vaut F = ρ g h_G S ≈ 4 238 N avec h_G = 0,9 m ; elle s'applique au centre de poussée P, à ≈ 0,959 m, soit ≈ 5,9 cm sous le centre de gravité G](img/prp-trapeze.svg)
 
 ## La paroi inclinée
 
@@ -108,10 +171,10 @@ La composante horizontale est la force sur la **projection** de la paroi sur un 
 
 - **Données.** Une vanne en quart de cylindre, de rayon 1 m et de largeur 1 m, l'eau au-dessus jusqu'au niveau de son axe O.
 - **Méthode.** La projection verticale est un rectangle de 1 m sur 1 m, de centre à 0,5 m ; le volume au-dessus est un quart de cylindre.
-- **Résultat.** $F_H = 9\,810 \times 0{,}5 \times 1 = 4\,905$ N ; $F_V = 9\,810 \times \pi \times 1^2 / 4 \approx 7\,705$ N ; $F = \sqrt{4\,905^2 + 7\,705^2} \approx 9\,134$ N, à 57,5° sous l'horizontale.
+- **Résultat.** $F_H = 9\,810 \times 0{,}5 \times 1 = 4\,905$ N ; $F_V = 9\,810 \times \pi \times 1^2 / 4 \approx 7\,705$ N ; $F = \sqrt{4\,905^2 + 7\,705^2} \approx 9\,134$ N, à ≈ 57,5° sous l'horizontale.
 - **Interprétation.** Chaque force de pression est perpendiculaire à l'arc, donc passe par son centre O : la résultante aussi, et la vanne ne crée aucun moment autour de son axe.
 
-![Vanne en quart de cylindre de rayon R = 1 m et de largeur 1 m, l'eau au-dessus jusqu'au niveau de l'axe O : la composante horizontale vaut la force sur la projection verticale, F_H = ρ g R² / 2 = 4 905 N ; la composante verticale vaut le poids de l'eau au-dessus de la vanne, F_V = ρ g π R² / 4 = 7 705 N ; la résultante, 9 134 N, passe par l'axe O et fait 57,5° avec l'horizontale](img/prp-courbe.svg)
+![Vanne en quart de cylindre de rayon R = 1 m et de largeur 1 m, l'eau au-dessus jusqu'au niveau de l'axe O : la composante horizontale vaut la force sur la projection verticale, F_H = ρ g R² / 2 = 4 905 N ; la composante verticale vaut le poids de l'eau au-dessus de la vanne, F_V = ρ g π R² / 4 ≈ 7 705 N ; la résultante, ≈ 9 134 N, passe par l'axe O et fait ≈ 57,5° avec l'horizontale](img/prp-courbe.svg)
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -119,8 +182,8 @@ La composante horizontale est la force sur la **projection** de la paroi sur un 
 | $h_G$ | profondeur du centre de gravité de la surface mouillée, en m | 1,45 m pour la trappe |
 | $S$ | aire de la surface mouillée, en m² | 0,2 m² |
 | $I_G$ | moment quadratique autour de l'axe horizontal par $G$, en m⁴ | $b h^3 / 12$ |
-| $h_P$ | profondeur du centre de poussée, en m | 1,464 m |
-| $F_H$, $F_V$ | composantes sur une paroi courbe, en N | 4 905 N et 7 705 N |
+| $h_P$ | profondeur du centre de poussée, en m | ≈ 1,464 m |
+| $F_H$, $F_V$ | composantes sur une paroi courbe, en N | 4 905 N et ≈ 7 705 N |
 
 # Le lien dans le fil rouge
 
@@ -137,7 +200,7 @@ flowchart TB
     click Q href "../../resistance-des-materiaux/fil-2-flexion/moments-quadratiques.md"
 ```
 
-La [statique des fluides](../fil-7-fluides/pression-statique-fluides.md) donnait la pression en un point, $p = p_0 + \rho g h$. Ce cours additionne ces pressions sur une surface, avec une [intégrale](../../mathematiques/fil-1-linearite/integrales.md), et retrouve le [moment quadratique](../../resistance-des-materiaux/fil-2-flexion/moments-quadratiques.md) de la résistance des matériaux. La force obtenue entre ensuite dans un bilan de [statique du solide](../fil-1-forces-equilibre/statique-solide-liaisons.md) : on isole la trappe, on écrit les moments autour de la charnière, on trouve l'effort sur le verrou.
+La [statique des fluides](../fil-7-fluides/pression-statique-fluides.md) donnait la pression totale en un point, $p = p_0 + \rho g h$, dont ce cours ne garde que la part relative $\rho g h$. Ce cours additionne ces pressions sur une surface, avec une [intégrale](../../mathematiques/fil-1-linearite/integrales.md), et retrouve le [moment quadratique](../../resistance-des-materiaux/fil-2-flexion/moments-quadratiques.md) de la résistance des matériaux. La force obtenue entre ensuite dans un bilan de [statique du solide](../fil-1-forces-equilibre/statique-solide-liaisons.md) : on isole la trappe, on écrit les moments autour de la charnière, on trouve l'effort sur le verrou.
 
 Ce cours ouvre le fil 8. Les cours suivants mettent le fluide en mouvement.
 
@@ -159,21 +222,21 @@ $$h_P = 0{,}75 + \frac{0{,}3375}{0{,}75 \times 1{,}8} = 0{,}75 + 0{,}25 = 1 \tex
 
 La force s'applique à 1 m sous la surface, soit à 0,5 m du fond : on retrouve le tiers de la hauteur.
 
-![Paroi de la cuve de trempe, 1,2 m de large, 1,5 m d'huile de masse volumique 870 kg/m³ : la pression relative va de 0 à 12,8 kPa au fond ; la force vaut F = ρ g b H² / 2 = 11 522 N, soit 11,5 kN ; elle s'applique à H / 3 = 0,5 m au-dessus du fond](img/prp-graphe-ex.svg)
+![Paroi de la cuve de trempe, 1,2 m de large, 1,5 m d'huile de masse volumique 870 kg/m³ : la pression relative va de 0 à ≈ 12,8 kPa au fond ; la force vaut F = ρ g b H² / 2 ≈ 11 522 N, soit ≈ 11,5 kN ; elle s'applique à H / 3 = 0,5 m au-dessus du fond](img/prp-graphe-ex.svg)
 
 **Sur le schéma.**
 
-- **Le triangle orange.** La pression va de 0 à la surface à 12,8 kPa au fond.
-- **La flèche rouge.** Les 11,5 kN s'appliquent au tiers de la hauteur.
-- **Interprétation.** C'est le poids d'une voiture de 1,2 t, appuyé surtout sur le bas de la paroi : les raidisseurs d'une cuve se placent en bas.
+- **Le triangle orange.** La pression va de 0 à la surface à ≈ 12,8 kPa au fond.
+- **La flèche rouge.** Les ≈ 11,5 kN s'appliquent au tiers de la hauteur.
+- **Interprétation.** C'est à peu près le poids d'une voiture de 1,2 t, appuyé surtout sur le bas de la paroi : les raidisseurs d'une cuve se placent en bas.
 
 # Pièges classiques
 
-> **Piège classique** : appliquer la force en $G$. Le centre de poussée est toujours plus profond que $G$. Pour la trappe de l'exercice 3, prendre $G$ au lieu de $P$ donnerait 1 237 N au verrou au lieu de 1 309 N : 5 % de moins, du mauvais côté de la sécurité.
+> **Piège classique** : appliquer la force en $G$. Le centre de poussée est toujours plus profond que $G$. Pour la trappe de l'exercice 3, prendre $G$ au lieu de $P$ donnerait ≈ 1 238 N au verrou au lieu de ≈ 1 309 N : ≈ 5 % de moins, du mauvais côté de la sécurité.
 
 > **Piège n°2** : compter la pression atmosphérique d'un seul côté. Si l'air agit sur la face sèche, la pression atmosphérique s'annule : on travaille en pression relative. Ajouter 1 bar sur la face mouillée de la trappe de 0,2 m² ajouterait à tort 20 kN.
 
-> **Piège n°3** : prendre la profondeur du bord au lieu de celle du centre de gravité. Sur la trappe de l'exercice 3, $h = 1{,}2$ m au lieu de $h_G = 1{,}45$ m sous-estime la force de 17 %.
+> **Piège n°3** : prendre la profondeur du bord au lieu de celle du centre de gravité. Sur la trappe de l'exercice 3, $h = 1{,}2$ m au lieu de $h_G = 1{,}45$ m sous-estime la force de ≈ 17 %.
 
 # Exercices corrigés
 
@@ -191,13 +254,13 @@ Une cuve de lavage pleine d'eau porte, sur sa paroi verticale, un hublot circula
 
 1. $S = \pi \times 0{,}15^2 \approx 0{,}0707$ m² ; $F = 1\,000 \times 9{,}81 \times 2 \times 0{,}0707 \approx 1\,387$ N.
 
-2. $I_G = \pi R^4 / 4$, donc $h_P - h_G = R^2 / (4 h_G) = 0{,}0225 / 8 \approx 2{,}81$ mm.
+2. $I_G = \pi R^4 / 4$, donc $h_P - h_G = R^2 / (4 h_G) = 0{,}0225 / 8 \approx 0{,}00281$ m, soit ≈ 2,81 mm.
 
-3. $1\,387 / 6 \approx 231$ N par vis. Le décalage de 2,81 mm charge un peu plus les vis du bas, mais si peu qu'on le néglige.
+3. $1\,387 / 6 \approx 231$ N par vis. Le décalage de ≈ 2,81 mm charge un peu plus les vis du bas, mais si peu qu'on le néglige.
 
 ::: demonstration
 
-**Données.** $D = 0{,}3$ m ; $h_G = 2$ m ; $\rho = 1\,000$ kg/m³ ; 6 vis.
+**Données.** $D = 0{,}3$ m, soit $R = 0{,}15$ m ; $h_G = 2$ m ; $\rho = 1\,000$ kg/m³ ; $g = 9{,}81$ N/kg ; 6 vis.
 
 :::: calcul Force sur le hublot
 - [3] La force vaut la pression au centre fois l'aire du disque :
@@ -205,7 +268,7 @@ Une cuve de lavage pleine d'eau porte, sur sa paroi verticale, un hublot circula
   $$F = \rho \, g \, h_G \, \pi R^2$$
 
 - [4] $F = 1\,000 \times 9{,}81 \times 2 \times \pi \times 0{,}15^2 \approx 1\,387$ N.
-- [1] L'eau pousse le hublot avec 1 387 N.
+- [1] L'eau pousse le hublot avec ≈ 1 387 N.
 
 ::::
 
@@ -215,32 +278,41 @@ Une cuve de lavage pleine d'eau porte, sur sa paroi verticale, un hublot circula
   $$h_P - h_G = \frac{I_G}{h_G \, S} = \frac{\pi R^4 / 4}{h_G \, \pi R^2} = \frac{R^2}{4 \, h_G}$$
 
 - [4] $h_P - h_G = 0{,}15^2 / (4 \times 2) \approx 0{,}00281$ m.
-- [1] Le centre de poussée est 2,81 mm sous le centre du hublot.
+- [1] Le centre de poussée est ≈ 2,81 mm sous le centre du hublot.
 
 ::::
 
-**Conclusion.** Le hublot reçoit 1 387 N, appliqués 2,81 mm sous son centre ; chaque vis reprend environ 231 N.
+**Conclusion.** Le hublot reçoit ≈ 1 387 N, appliqués ≈ 2,81 mm sous son centre ; chaque vis reprend environ 231 N.
 
 :::
 
 ```python run
 from math import pi
 
-rho, g, diametre, profondeur, vis = 1000, 9.81, 0.3, 2.0, 6    # kg/m³, N/kg, m, m, nombre
+WATER_DENSITY = 1000  # kg/m³
+GRAVITY = 9.81  # N/kg
+WINDOW_DIAMETER = 0.3  # m
+CENTRE_DEPTH = 2.0  # m, depth of the centre G
+SCREW_COUNT = 6
+MILLIMETRES_PER_METRE = 1000
 
-rayon = diametre / 2
-surface = pi * rayon**2
-force = rho * g * profondeur * surface
-ecart = (pi * rayon**4 / 4) / (profondeur * surface)
-print(f"F = {force:.0f} N, écart P-G = {1000 * ecart:.2f} mm, {force / vis:.0f} N par vis")
+radius = WINDOW_DIAMETER / 2
+area = pi * radius**2
+force = WATER_DENSITY * GRAVITY * CENTRE_DEPTH * area
+second_moment = pi * radius**4 / 4
+offset = second_moment / (CENTRE_DEPTH * area)
+offset_mm = MILLIMETRES_PER_METRE * offset
+force_per_screw = force / SCREW_COUNT
+print(f"F = {force:.0f} N, écart P-G = {offset_mm:.2f} mm, "
+      f"{force_per_screw:.0f} N par vis")
 ```
 
-![Écart entre le centre de poussée et le centre du hublot de diamètre 300 mm, en fonction de la profondeur du centre : h_P − h_G = R² / (4 h_G) ; 11,25 mm à 0,5 m, 5,63 mm à 1 m, 2,81 mm à 2 m, 1,41 mm à 4 m ; plus le hublot est profond, plus la pression est uniforme et plus P se rapproche de G](img/prp-graphe-ex1.svg)
+![Écart entre le centre de poussée et le centre du hublot de diamètre 300 mm, en fonction de la profondeur du centre : h_P − h_G = R² / (4 h_G) ; 11,25 mm à 0,5 m, ≈ 5,63 mm à 1 m, ≈ 2,81 mm à 2 m, ≈ 1,41 mm à 4 m ; plus le hublot est profond, plus la pression est uniforme et plus P se rapproche de G](img/prp-graphe-ex1.svg)
 
 **Sur le graphe.**
 
 - **La courbe.** L'écart est inversement proportionnel à la profondeur.
-- **Le point rouge.** À 2 m, il ne vaut que 2,81 mm.
+- **Le point rouge.** À 2 m, il ne vaut que ≈ 2,81 mm.
 - **Interprétation.** Pour une petite surface profonde, on peut appliquer la force au centre ; pour une grande surface près de la surface libre, jamais.
 
 ## Exercice 2 — La trappe inclinée d'une goulotte
@@ -258,7 +330,7 @@ Une trappe rectangulaire de 1 m de long et 0,8 m de large ferme le fond incliné
 
 ::: demonstration
 
-**Données.** $L = 1$ m ; $b = 0{,}8$ m ; $\alpha = 60°$ ; bord haut à la surface.
+**Données.** $L = 1$ m ; $b = 0{,}8$ m ; $\alpha = 60°$ ; $\rho = 1\,000$ kg/m³ ; $g = 9{,}81$ N/kg ; bord haut à la surface.
 
 :::: calcul Force sur la trappe
 - [3] On repère le centre de gravité le long de la trappe, puis en profondeur :
@@ -266,7 +338,7 @@ Une trappe rectangulaire de 1 m de long et 0,8 m de large ferme le fond incliné
   $$h_G = y_G \sin\alpha \qquad F = \rho \, g \, h_G \, b \, L$$
 
 - [4] $h_G = 0{,}5 \times 0{,}866 \approx 0{,}433$ m ; $F = 1\,000 \times 9{,}81 \times 0{,}433 \times 0{,}8 \approx 3\,398$ N.
-- [1] L'eau pousse la trappe avec 3 398 N, perpendiculairement à sa surface.
+- [1] L'eau pousse la trappe avec ≈ 3 398 N, perpendiculairement à sa surface.
 
 ::::
 
@@ -276,32 +348,37 @@ Une trappe rectangulaire de 1 m de long et 0,8 m de large ferme le fond incliné
   $$y_P = y_G + \frac{I_G}{y_G \, S} = \frac{L}{2} + \frac{b L^3 / 12}{(L / 2) \, b L} = \frac{2 L}{3}$$
 
 - [4] $y_P = 0{,}5 + 0{,}0667 / 0{,}4 \approx 0{,}667$ m.
-- [1] La force s'applique à 0,667 m du bord haut.
+- [1] La force s'applique à ≈ 0,667 m du bord haut.
 
 ::::
 
-**Conclusion.** La trappe reçoit 3 398 N, appliqués aux deux tiers de sa longueur, à 0,667 m du bord haut.
+**Conclusion.** La trappe reçoit ≈ 3 398 N, appliqués aux deux tiers de sa longueur, à ≈ 0,667 m du bord haut.
 
 :::
 
 ```python run
-from math import sin, radians
+from math import radians, sin
 
-rho, g, longueur, largeur, angle = 1000, 9.81, 1.0, 0.8, 60    # kg/m³, N/kg, m, m, degrés
+WATER_DENSITY = 1000  # kg/m³
+GRAVITY = 9.81  # N/kg
+HATCH_LENGTH = 1.0  # m, along the slope
+HATCH_WIDTH = 0.8  # m
+SLOPE_ANGLE = 60  # degrees from the horizontal
 
-y_g = longueur / 2
-h_g = y_g * sin(radians(angle))
-surface = longueur * largeur
-force = rho * g * h_g * surface
-y_p = y_g + (largeur * longueur**3 / 12) / (y_g * surface)
+y_g = HATCH_LENGTH / 2
+h_g = y_g * sin(radians(SLOPE_ANGLE))
+area = HATCH_LENGTH * HATCH_WIDTH
+force = WATER_DENSITY * GRAVITY * h_g * area
+second_moment = HATCH_WIDTH * HATCH_LENGTH**3 / 12
+y_p = y_g + second_moment / (y_g * area)
 print(f"h_G = {h_g:.3f} m, F = {force:.0f} N, y_P = {y_p:.3f} m")
 ```
 
-![Trappe rectangulaire de 1 m de long et 0,8 m de large, inclinée à 60° sur l'horizontale, son bord haut affleurant la surface de l'eau : la pression va de 0 à 8,50 kPa au bord bas, à 0,866 m de profondeur ; h_G = 0,433 m ; F = ρ g h_G S = 3 398 N, perpendiculaire à la trappe, à y_P = 0,667 m du bord haut, soit aux deux tiers de la longueur](img/prp-graphe-ex2.svg)
+![Trappe rectangulaire de 1 m de long et 0,8 m de large, inclinée à 60° sur l'horizontale, son bord haut affleurant la surface de l'eau : la pression va de 0 à ≈ 8,50 kPa au bord bas, à ≈ 0,866 m de profondeur ; h_G ≈ 0,433 m ; F = ρ g h_G S ≈ 3 398 N, perpendiculaire à la trappe, à y_P ≈ 0,667 m du bord haut, soit aux deux tiers de la longueur](img/prp-graphe-ex2.svg)
 
 **Sur le schéma.**
 
-- **Le triangle bleu.** La pression croît le long de la trappe, de 0 à 8,50 kPa.
+- **Le triangle bleu.** La pression croît le long de la trappe, de 0 à ≈ 8,50 kPa.
 - **La flèche rouge.** La force est perpendiculaire à la trappe et passe aux deux tiers de sa longueur.
 - **Interprétation.** L'inclinaison change la force, par $\sin\alpha$, mais pas la position relative du centre de poussée.
 
@@ -319,13 +396,13 @@ La cuve de trempe contient 1,7 m d'huile de masse volumique 870 kg/m³. Sa paroi
 
 1. $h_G = 1{,}2 + 0{,}25 = 1{,}45$ m ; $S = 0{,}2$ m² ; $F = 870 \times 9{,}81 \times 1{,}45 \times 0{,}2 \approx 2\,475$ N.
 
-2. $I_G = 0{,}4 \times 0{,}5^3 / 12 \approx 4{,}167 \times 10^{-3}$ m⁴ ; $h_P = 1{,}45 + 4{,}167 \times 10^{-3} / (1{,}45 \times 0{,}2) \approx 1{,}464$ m, soit 0,264 m sous la charnière.
+2. $I_G = 0{,}4 \times 0{,}5^3 / 12 \approx 4{,}167 \times 10^{-3}$ m⁴ ; $h_P = 1{,}45 + 4{,}167 \times 10^{-3} / (1{,}45 \times 0{,}2) \approx 1{,}464$ m, soit ≈ 0,264 m sous la charnière.
 
-3. Moments autour de la charnière : $F_{\text{verrou}} \times 0{,}5 = 2\,475 \times 0{,}264$, d'où $F_{\text{verrou}} \approx 1\,309$ N ; la charnière reprend $2\,475 - 1\,309 = 1\,166$ N. Avec la sécurité, $1{,}5 \times 1\,309 \approx 1\,963$ N : le verrou de 1,6 kN est insuffisant, on prend celui de 2,5 kN.
+3. Moments autour de la charnière : $F_{\text{verrou}} \times 0{,}5 \approx 2\,475 \times 0{,}2644$, d'où $F_{\text{verrou}} \approx 1\,309$ N ; la charnière reprend $2\,475 - 1\,309 \approx 1\,166$ N. Avec la sécurité, $1{,}5 \times 1\,308{,}7 \approx 1\,963$ N : le verrou de 1,6 kN est insuffisant, on prend celui de 2,5 kN.
 
 ::: demonstration
 
-**Données.** $\rho = 870$ kg/m³ ; $b = 0{,}4$ m ; $h = 0{,}5$ m ; bord haut à 1,2 m ; coefficient de sécurité 1,5.
+**Données.** $\rho = 870$ kg/m³ ; $g = 9{,}81$ N/kg ; $b = 0{,}4$ m ; $h = 0{,}5$ m ; bord haut à $h_{\text{haut}} = 1{,}2$ m ; coefficient de sécurité 1,5. On néglige le poids de la trappe et les frottements de la charnière ; le verrou agit sur le bord bas, perpendiculairement à la trappe.
 
 :::: calcul Force de l'huile
 - [3] On prend la pression au centre de gravité de la trappe :
@@ -333,7 +410,7 @@ La cuve de trempe contient 1,7 m d'huile de masse volumique 870 kg/m³. Sa paroi
   $$h_G = h_{\text{haut}} + \frac{h}{2} \qquad F = \rho \, g \, h_G \, b \, h$$
 
 - [4] $h_G = 1{,}2 + 0{,}25 = 1{,}45$ m ; $F = 870 \times 9{,}81 \times 1{,}45 \times 0{,}2 \approx 2\,475$ N.
-- [1] L'huile pousse la trappe avec 2 475 N.
+- [1] L'huile pousse la trappe avec ≈ 2 475 N.
 
 ::::
 
@@ -342,8 +419,8 @@ La cuve de trempe contient 1,7 m d'huile de masse volumique 870 kg/m³. Sa paroi
 
   $$h_P = h_G + \frac{b \, h^3 / 12}{h_G \, b \, h} = h_G + \frac{h^2}{12 \, h_G}$$
 
-- [4] $h_P = 1{,}45 + 0{,}25 / 17{,}4 \approx 1{,}45 + 0{,}0144 = 1{,}464$ m ; distance à la charnière : $1{,}464 - 1{,}2 = 0{,}264$ m.
-- [1] La force s'applique 0,264 m sous la charnière.
+- [4] $h_P = 1{,}45 + 0{,}25 / 17{,}4 \approx 1{,}45 + 0{,}01437 \approx 1{,}4644$ m, soit ≈ 1,464 m ; distance à la charnière : $h_P - h_{\text{haut}} \approx 1{,}4644 - 1{,}2 \approx 0{,}2644$ m.
+- [1] La force s'applique ≈ 0,264 m sous la charnière.
 
 ::::
 
@@ -352,34 +429,43 @@ La cuve de trempe contient 1,7 m d'huile de masse volumique 870 kg/m³. Sa paroi
 
   $$F_{\text{verrou}} = F \, \frac{h_P - h_{\text{haut}}}{h} \qquad F_{\text{charnière}} = F - F_{\text{verrou}}$$
 
-- [4] $F_{\text{verrou}} = 2\,475 \times 0{,}2644 / 0{,}5 \approx 1\,309$ N ; $F_{\text{charnière}} = 2\,475 - 1\,309 = 1\,166$ N ; avec la sécurité, $1{,}5 \times 1\,309 \approx 1\,963$ N.
-- [2] Avec la force appliquée en $G$, on aurait $2\,475 \times 0{,}25 / 0{,}5 \approx 1\,237$ N : l'erreur sous-estime le verrou.
-- [1] Il faut un verrou de plus de 1 963 N : le modèle de 2,5 kN.
+- [4] $F_{\text{verrou}} \approx 2\,475 \times 0{,}2644 / 0{,}5 \approx 1\,309$ N ; $F_{\text{charnière}} \approx 2\,475 - 1\,309 \approx 1\,166$ N ; avec la sécurité, $1{,}5 \times 1\,308{,}7 \approx 1\,963$ N.
+- [2] Avec la force appliquée en $G$, on aurait $2\,475 \times 0{,}25 / 0{,}5 \approx 1\,238$ N : l'erreur sous-estime le verrou.
+- [1] Il faut un verrou de plus de ≈ 1 963 N : le modèle de 2,5 kN.
 
 ::::
 
-**Conclusion.** Le verrou reprend 1 309 N, 1 963 N avec la sécurité : le modèle de 1,6 kN ne suffit pas, on monte le verrou de 2,5 kN.
+**Conclusion.** Le verrou reprend ≈ 1 309 N, ≈ 1 963 N avec la sécurité : le modèle de 1,6 kN ne suffit pas, on monte le verrou de 2,5 kN.
 
 :::
 
 ```python run
-rho, g = 870, 9.81                              # kg/m³, N/kg
-largeur, hauteur, haut, securite = 0.4, 0.5, 1.2, 1.5
+OIL_DENSITY = 870  # kg/m³
+GRAVITY = 9.81  # N/kg
+DOOR_WIDTH = 0.4  # m
+DOOR_HEIGHT = 0.5  # m
+HINGE_DEPTH = 1.2  # m, top edge of the door
+SAFETY_FACTOR = 1.5
 
-h_g = haut + hauteur / 2
-force = rho * g * h_g * largeur * hauteur
-h_p = h_g + hauteur**2 / (12 * h_g)
-verrou = force * (h_p - haut) / hauteur
-print(f"F = {force:.0f} N, h_P = {h_p:.3f} m, bras = {h_p - haut:.3f} m")
-print(f"verrou {verrou:.0f} N, charnière {force - verrou:.0f} N, avec sécurité {securite * verrou:.0f} N")
+h_g = HINGE_DEPTH + DOOR_HEIGHT / 2
+area = DOOR_WIDTH * DOOR_HEIGHT
+force = OIL_DENSITY * GRAVITY * h_g * area
+h_p = h_g + DOOR_HEIGHT**2 / (12 * h_g)
+lever_arm = h_p - HINGE_DEPTH
+latch_force = force * lever_arm / DOOR_HEIGHT
+hinge_force = force - latch_force
+design_latch_force = SAFETY_FACTOR * latch_force
+print(f"F = {force:.0f} N, h_P = {h_p:.3f} m, bras = {lever_arm:.3f} m")
+print(f"verrou {latch_force:.0f} N, charnière {hinge_force:.0f} N, "
+      f"avec sécurité {design_latch_force:.0f} N")
 ```
 
-![Trappe isolée : la pression de l'huile va de 10,24 kPa à la charnière à 14,51 kPa au verrou et forme un trapèze ; la force F = 2 475 N s'applique à 0,264 m sous la charnière ; l'équilibre des moments autour de la charnière donne la force du verrou, 2 475 × 0,264 / 0,5 = 1 309 N ; la charnière reprend 1 166 N](img/prp-graphe-ex3.svg)
+![Trappe isolée : la pression de l'huile va de ≈ 10,24 kPa à la charnière à ≈ 14,51 kPa au verrou et forme un trapèze ; la force F ≈ 2 475 N s'applique à ≈ 0,264 m sous la charnière ; l'équilibre des moments autour de la charnière donne la force du verrou, 2 475 × 0,2644 / 0,5 ≈ 1 309 N ; la charnière reprend ≈ 1 166 N](img/prp-graphe-ex3.svg)
 
 **Sur le schéma.**
 
-- **Le trapèze orange.** La pression va de 10,24 kPa en haut à 14,51 kPa en bas.
-- **Les trois flèches.** L'huile pousse avec 2 475 N ; le verrou et la charnière retiennent 1 309 N et 1 166 N.
+- **Le trapèze orange.** La pression va de ≈ 10,24 kPa en haut à ≈ 14,51 kPa en bas.
+- **Les trois flèches.** L'huile pousse avec ≈ 2 475 N ; le verrou et la charnière retiennent ≈ 1 309 N et ≈ 1 166 N.
 - **Interprétation.** Le centre de poussée est sous le milieu de la trappe : le verrou, en bas, reprend plus de la moitié de la force.
 
 # Ce qu'il faut retenir

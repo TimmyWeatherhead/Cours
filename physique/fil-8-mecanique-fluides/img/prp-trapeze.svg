@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Plaque rectangulaire verticale de 0,6 m de large et 0,8 m de haut, immergée dans l'eau, son bord supérieur à 0,5 m sous la surface : la pression va de 4,9 kPa en haut à 12,75 kPa en bas et forme un trapèze ; la force vaut F = ρ g h_G S = 4 238 N avec h_G = 0,9 m ; elle s'applique au centre de poussée P, à 0,959 m, soit 5,9 cm sous le centre de gravité G</title>
+<title id="t">Plaque rectangulaire verticale de 0,6 m de large et 0,8 m de haut, immergée dans l'eau, son bord supérieur à 0,5 m sous la surface : la pression va de ≈ 4,9 kPa en haut à ≈ 12,75 kPa en bas et forme un trapèze ; la force vaut F = ρ g h_G S ≈ 4 238 N avec h_G = 0,9 m ; elle s'applique au centre de poussée P, à ≈ 0,959 m, soit ≈ 5,9 cm sous le centre de gravité G</title>
 <rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
@@ -17,12 +17,12 @@
 <line x1="221.1" y1="286.1" x2="322.0" y2="286.1" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
 <line x1="204.8" y1="323.1" x2="322.0" y2="323.1" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
 <line x1="188.5" y1="360.2" x2="322.0" y2="360.2" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="266" y="167.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">4,9 kPa</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="258" y="397.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">12,75 kPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="266" y="167.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">≈ 4,9 kPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="258" y="397.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">≈ 12,75 kPa</text>
 <circle cx="335" cy="275.0" r="5" fill="#1f2937"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="346" y="271.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">G</text>
 <line x1="350.0" y1="289.8" x2="450.0" y2="289.8" stroke="#dc2626" stroke-width="4" marker-end="url(#ar)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="458" y="294.82500000000005" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">F = 4 238 N en P</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="458" y="294.82500000000005" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">F ≈ 4 238 N en P</text>
 <line x1="40.0" y1="50.0" x2="40.0" y2="175.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="104.5" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="46" y="117.5" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">0,5 m</text>
@@ -32,8 +32,8 @@
 <rect x="610" y="120" width="280" height="220" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="146" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">S = 0,6 × 0,8 = 0,48 m²</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="168" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">h_G = 0,5 + 0,4 = 0,9 m</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="188" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">F = ρ g h_G S = 4 238 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="188" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">F = ρ g h_G S ≈ 4 238 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="228" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">h_P = h_G + I_G / (h_G S)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="254" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">= 0,9 + 0,059 = 0,959 m</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="298" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">P est 5,9 cm sous G</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="254" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 0,9 + 0,059 = 0,959 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="298" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">P est ≈ 5,9 cm sous G</text>
 </svg>

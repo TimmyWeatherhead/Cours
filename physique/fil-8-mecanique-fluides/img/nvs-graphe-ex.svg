@@ -33,9 +33,9 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="556.0" y="193.11111111111111" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">v = 4 m/s</text>
 <rect x="620" y="70" width="270" height="240" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="104" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 16 mm, L = 5 m</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="128" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">μ = 0,040 Pa·s, Re = 1 391</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="128" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">μ = 0,040 Pa·s, Re ≈ 1 391</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="168" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">Δp = 32 μ L v / D²</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="196" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">= 1,00 bar</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="236" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">τ_p = Δp R / (2 L) = 80 Pa</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="276" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">Q = 48,3 L/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="276" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">Q ≈ 48,3 L/min</text>
 </svg>

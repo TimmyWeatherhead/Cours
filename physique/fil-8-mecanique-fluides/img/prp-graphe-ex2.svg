@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Trappe rectangulaire de 1 m de long et 0,8 m de large, inclinée à 60° sur l'horizontale, son bord haut affleurant la surface de l'eau : la pression va de 0 à 8,50 kPa au bord bas, à 0,866 m de profondeur ; h_G = 0,433 m ; F = ρ g h_G S = 3 398 N, perpendiculaire à la trappe, à y_P = 0,667 m du bord haut, soit aux deux tiers de la longueur</title>
+<title id="t">Trappe rectangulaire de 1 m de long et 0,8 m de large, inclinée à 60° sur l'horizontale, son bord haut affleurant la surface de l'eau : la pression va de 0 à ≈ 8,50 kPa au bord bas, à ≈ 0,866 m de profondeur ; h_G ≈ 0,433 m ; F = ρ g h_G S ≈ 3 398 N, perpendiculaire à la trappe, à y_P ≈ 0,667 m du bord haut, soit aux deux tiers de la longueur</title>
 <rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
@@ -18,20 +18,20 @@
 <line x1="344.0" y1="319.8" x2="266.3" y2="275.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
 <line x1="336.8" y1="369.8" x2="242.8" y2="315.6" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
 <line x1="274.8" y1="240.2" x2="193.4" y2="193.2" stroke="#dc2626" stroke-width="4" marker-end="url(#ar)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.39745962155615" y="185.2050807568877" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">F = 3 398 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.39745962155615" y="185.2050807568877" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">F ≈ 3 398 N</text>
 <circle cx="280.0" cy="243.2" r="5" fill="#dc2626"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="343.9230484541326" y="411.8076211353316" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">8,50 kPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="343.9230484541326" y="411.8076211353316" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">≈ 8,50 kPa</text>
 <path d="M225.0,407.7 A40,40 0 0 0 205.0,373.1" fill="none" stroke="#059669" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="235.2294734194974" y="383.7899074759311" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">60°</text>
 <line x1="185.0" y1="407.7" x2="255.0" y2="407.7" stroke="#6b7280" stroke-width="1.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="312.5" y="155.73651497465943" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">y_P = 0,667 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="312.5" y="155.73651497465943" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">y_P ≈ 0,667 m</text>
 <line x1="620.0" y1="70.0" x2="620.0" y2="329.8" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="191.9038105676658" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="628" y="204.9038105676658" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">0,866 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="612" y="204.9038105676658" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">≈ 0,866 m</text>
 <rect x="680" y="120" width="210" height="200" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="785" y="154" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">S = 1 × 0,8 = 0,8 m²</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="785" y="184" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">h_G = 0,5 × sin 60°</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="785" y="206" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">= 0,433 m</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="785" y="244" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">F = 3 398 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="785" y="206" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 0,433 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="785" y="244" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">F ≈ 3 398 N</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="785" y="282" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">à 2/3 de la longueur</text>
 </svg>
