@@ -43,7 +43,7 @@
 <circle cx="165.0" cy="277.6" r="7" fill="#059669"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="177.0" y="299.6" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">à vide : 1,2 N·m</text>
 <circle cx="392.5" cy="164.2" r="7" fill="#7c3aed"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="404.5" y="186.20000000000002" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">coupe : 5,4 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.5" y="152.2" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">coupe : 5,4 N·m</text>
 <circle cx="555.0" cy="83.2" r="7" fill="#dc2626"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="567.0" y="103.19999999999999" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">bourrage</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="567.0" y="119.19999999999999" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">8,4 N·m</text>
