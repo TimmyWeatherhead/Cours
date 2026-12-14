@@ -11,11 +11,45 @@ resume: Chauffer un solide, c'est l'agrandir dans toutes ses dimensions, trous c
 
 # Ce que la notion représente
 
+**Place dans les programmes.** Dans la voie générale, aucun programme de physique-chimie de 2019 (Seconde, spécialité de Première, spécialité de Terminale) ne nomme la dilatation thermique. La partie « L'énergie : conversions et transferts » de la Terminale étudie le modèle du gaz parfait, l'énergie interne, la capacité thermique, le premier principe et les transferts thermiques (flux, résistance thermique, loi de Newton), mais pas la dilatation des solides. Les programmes de physique-chimie et mathématiques de la série STI2D (Première et Terminale) ne la nomment pas non plus. La contrainte et le module d'Young ne sont au programme de physique-chimie d'aucune de ces classes : ils viennent du cours de la [loi de Hooke](../fil-4-matiere-contrainte/hooke-traction.md) de ce site (fil 4). Ce cours présente donc la dilatation en avance, pour l'atelier ; il ne demande que la proportionnalité et le calcul d'un écart de température.
+
 ## Chauffer, c'est agrandir
 
-Quand on chauffe un solide, ses atomes vibrent davantage et s'écartent un peu les uns des autres. Toutes les dimensions de la pièce augmentent : longueur, largeur, diamètre, épaisseur. C'est la **dilatation thermique**.
+<!-- zone-niveau agitation-dilatation : Seconde → Terminale -->
+::: niveau Seconde
+À l'échelle microscopique, on se représente un solide comme un ensemble d'entités (atomes, ions ou molécules) rangées de façon ordonnée et très proches les unes des autres ; en Seconde, ce modèle sert à décrire les changements d'état. Elles ne sont pas immobiles : chacune vibre autour de sa place. Quand on chauffe le solide, ces vibrations deviennent plus fortes, et les entités s'écartent un tout petit peu les unes des autres. Le lien entre la température et le mouvement des entités n'est pas au programme de Seconde : il est vu en Première, pour les fluides dans la voie générale, pour tout corps (l'agitation de ses constituants) en STI2D.
 
-L'effet est minuscule, mais l'atelier travaille au micromètre. Une barre d'acier de 1 m chauffée de 20 °C à 60 °C s'allonge d'environ un demi-millimètre : c'est vingt fois la tolérance d'un ajustement serré.
+Comme toutes les entités s'écartent, **toutes** les dimensions de la pièce augmentent : sa longueur, sa largeur, son diamètre, son épaisseur. Ce phénomène s'appelle la **dilatation thermique**. Il n'est au programme de physique-chimie d'aucune classe du lycée général : ce cours de Terminale le présente parce que l'atelier le rencontre tous les jours.
+:::
+
+::: niveau Première
+En Première générale, on relie les grandeurs macroscopiques d'un fluide, comme la température, au comportement microscopique de ses entités ; en Première STI2D, on associe la température d'un corps à l'agitation de ses constituants : plus la température est élevée, plus les entités s'agitent. Dans un solide, les entités sont rangées et restent à leur place, mais elles vibrent autour d'elle. Quand on chauffe le solide, ces vibrations s'amplifient et les entités s'écartent un peu les unes des autres.
+
+Toutes les dimensions de la pièce augmentent alors : longueur, largeur, diamètre, épaisseur. C'est la **dilatation thermique**. Elle ne figure pas au programme de physique-chimie de Première : ce cours de Terminale l'étudie pour ses effets sur les pièces mécaniques.
+:::
+
+::: niveau Terminale
+Quand on chauffe un solide, ses atomes vibrent davantage et s'écartent un peu les uns des autres. Toutes les dimensions de la pièce augmentent : longueur, largeur, diamètre, épaisseur. C'est la **dilatation thermique**.
+:::
+
+<!-- zone-niveau ordre-de-grandeur : Seconde → Terminale -->
+::: niveau Seconde
+L'effet est minuscule. Exemple du cours : une barre d'acier de 1 m, soit 1 000 mm, chauffée de 20 °C à 60 °C, s'allonge de 0,48 mm, à peine un demi-millimètre ; sa longueur passe de 1 000 mm à 1 000,48 mm.
+
+Pourtant, l'atelier de mécanique travaille au **micromètre** : 1 µm = 0,001 mm = $10^{-6}$ m. Quand on emboîte un arbre dans un trou, chaque diamètre doit rester dans un intervalle très étroit, la **tolérance**. Pour le trou de 50 mm de l'exemple travaillé, cet intervalle mesure 25 µm, soit 0,025 mm. L'allongement de la barre vaut $0{,}48 \div 0{,}025 = 19{,}2$ fois cette tolérance, soit environ vingt fois.
+
+C'est une situation de proportionnalité : une barre deux fois plus longue, de 2 m, s'allongerait deux fois plus, 0,96 mm ; chauffée deux fois moins, de 20 °C à 40 °C, elle s'allongerait deux fois moins, 0,24 mm.
+:::
+
+::: niveau Première
+L'effet est minuscule : une barre d'acier de 1 m chauffée de 20 °C à 60 °C s'allonge de 0,48 mm. Rapporté à sa longueur, cet allongement ne vaut que $0{,}48 \div 1\,000 = 4{,}8 \times 10^{-4}$, soit ≈ 0,05 %.
+
+Mais l'atelier travaille au micromètre (1 µm = $10^{-6}$ m). Les diamètres d'un arbre et d'un trou emboîtés doivent rester dans un intervalle étroit, la **tolérance** : 25 µm pour le trou de 50 mm de l'exemple travaillé. L'allongement de la barre en vaut $0{,}48 \div 0{,}025 = 19{,}2$ fois, soit environ vingt fois. L'allongement est proportionnel à la longueur et à l'écart de température : 0,96 mm pour 2 m, 0,24 mm pour un échauffement de 20 °C.
+:::
+
+::: niveau Terminale
+L'effet est minuscule, mais l'atelier travaille au micromètre. Une barre d'acier de 1 m chauffée de 20 °C à 60 °C s'allonge d'environ un demi-millimètre : c'est environ vingt fois la tolérance d'un ajustement serré.
+:::
 
 ![Dilatation d'une barre d'acier de 1 m chauffée de 20 °C à 60 °C : elle s'allonge de ΔL = 12 × 10⁻⁶ × 1 000 × 40 = 0,48 mm ; l'allongement est exagéré sur le dessin](img/dil-barre.svg)
 
@@ -25,7 +59,7 @@ L'allongement dépend de trois choses.
 flowchart TB
     L["Longueur L<br/>2 fois plus longue :<br/>2 fois plus d'allongement"] --> D["Allongement ΔL"]
     T["Écart de température Δθ<br/>2 fois plus chaud :<br/>2 fois plus d'allongement"] --> D
-    A["Matériau : coefficient α<br/>aluminium : 2 fois l'acier"] --> D
+    A["Matériau : coefficient α<br/>aluminium : ≈ 2 fois l'acier"] --> D
 ```
 
 > **À retenir** : l'allongement est proportionnel à la longueur, à l'écart de température et au coefficient de dilatation du matériau.
@@ -39,9 +73,24 @@ Ce phénomène s'appelle la **dilatation**.
 
 ## Un trou s'agrandit aussi
 
+<!-- zone-niveau trou-retrait : Seconde → Terminale -->
+::: niveau Seconde
+La dilatation multiplie **toutes** les longueurs de la pièce par le même nombre, comme une photo que l'on agrandit : pour de l'acier chauffé de 20 °C à 60 °C, ce nombre vaut 1,00048. Le trou d'une plaque percée ne se referme donc pas : il s'agrandit avec le métal qui l'entoure. Un trou de 40 mm de diamètre devient un trou de $40 \times 1{,}00048 = 40{,}0192$ mm.
+
+C'est le principe du **montage par retrait**, qui sert à fixer une couronne (une bague percée) sur un arbre sans vis ni colle. Exemple de l'exercice 3 : à 20 °C, le trou de la couronne, appelé **alésage**, mesure 79,96 mm, et l'arbre 80,00 mm : la couronne ne peut pas entrer. On la chauffe jusqu'à ≈ 166 °C : son alésage atteint ≈ 80,10 mm et elle glisse sur l'arbre. En refroidissant, elle voudrait revenir à 79,96 mm, mais l'arbre l'en empêche : elle le serre très fort.
+:::
+
+::: niveau Première
+La dilatation multiplie toutes les longueurs de la pièce par le même coefficient, comme une photo que l'on agrandit : 1,00048 pour de l'acier chauffé de 20 °C à 60 °C. Le trou d'une plaque percée ne se referme pas : il s'agrandit avec le métal qui l'entoure, et un trou de 40 mm passe à 40,0192 mm.
+
+C'est le principe du **montage par retrait** : on chauffe une couronne, son alésage (le trou usiné) s'agrandit, on la glisse sur l'arbre ; en refroidissant, elle serre l'arbre. Dans l'exercice 3, un alésage de 79,96 mm doit entrer sur un arbre de 80,00 mm : chauffé à ≈ 166 °C, il mesure ≈ 80,10 mm.
+:::
+
+::: niveau Terminale
 La dilatation agrandit toute la pièce dans la même proportion, comme une photo que l'on agrandit. Le trou d'une plaque percée ne se referme pas : il s'agrandit avec le métal qui l'entoure.
 
 C'est le principe du **montage par retrait** : on chauffe une couronne, son alésage s'agrandit, on la glisse sur l'arbre ; en refroidissant, elle serre l'arbre.
+:::
 
 ![Une plaque percée chauffée : la plaque et son trou s'agrandissent dans la même proportion ; le trou de 40 mm passe à 40 × (1 + α Δθ) ; dessin exagéré](img/dil-trou.svg)
 
@@ -53,7 +102,24 @@ Tout grandit de la même façon.
 
 ## La dilatation empêchée
 
+<!-- zone-niveau dilatation-empechee : Seconde → Terminale -->
+::: niveau Seconde
+Parfois, la pièce est **bridée** : fixée entre deux appuis, elle ne peut pas s'allonger. Exemple de l'exercice 1 : un rail d'acier de 2 m, libre, s'allongerait de 0,72 mm entre 20 °C et 50 °C. Bloqué entre deux montants, il garde sa longueur : il pousse sur les montants, et, d'après le principe des actions réciproques vu en Seconde, les montants exercent sur lui des forces opposées, qui le compriment.
+
+Pour comparer des pièces de tailles différentes, on divise la force par l'aire de la section de la pièce : on obtient la **contrainte**, exprimée en mégapascals (1 MPa = 1 N par mm²). Pour un rail d'acier bridé chauffé de 30 °C, elle vaut 75,6 MPa : chaque millimètre carré de la section du rail supporte une force de 75,6 N, quelle que soit la longueur du rail. La contrainte n'est au programme de physique-chimie d'aucune classe du lycée général ; elle est présentée dans le cours de la [loi de Hooke](../fil-4-matiere-contrainte/hooke-traction.md) de ce site.
+
+Trop comprimé, un rail long peut **flamber** : il se courbe brusquement sur le côté. C'est pourquoi les longues structures ont des **joints de dilatation** : des espaces laissés libres, où les pièces peuvent s'allonger.
+:::
+
+::: niveau Première
+Si la pièce est bridée et ne peut pas s'allonger, elle pousse sur ses appuis, qui la compriment en retour. Comme la pression vue en Première générale (en Terminale en STI2D), $P = F / S$, on décrit cet effort par une force divisée par une surface : la **contrainte**, en mégapascals (1 MPa = 1 N/mm² = $10^6$ Pa). Pour un rail d'acier bridé chauffé de 30 °C, elle vaut 75,6 MPa, quelle que soit sa longueur. La contrainte n'est pas au programme de physique-chimie de Première : elle est présentée dans le cours de la [loi de Hooke](../fil-4-matiere-contrainte/hooke-traction.md) de ce site.
+
+Un rail fixé rigidement entre deux montants peut ainsi se comprimer, puis **flamber**, c'est-à-dire se courber brusquement sur le côté. C'est pourquoi les longues structures ont des **joints de dilatation**, des espaces où les pièces peuvent s'allonger librement.
+:::
+
+::: niveau Terminale
 Si la pièce est bridée et ne peut pas s'allonger, la dilatation se transforme en **contrainte** : la pièce pousse sur ses appuis. Un rail fixé rigidement entre deux montants peut ainsi se comprimer, puis flamber. C'est pourquoi les longues structures ont des **joints de dilatation**.
+:::
 
 ::: facile
 Parfois, la pièce est bloquée entre 2 murs.
@@ -69,7 +135,7 @@ L'allongement d'une longueur $L$ chauffée de $\Delta\theta$ vaut :
 
 $$\Delta L = \alpha \, L \, \Delta\theta$$
 
-Le volume augmente environ trois fois plus vite :
+La variation relative du volume vaut environ trois fois celle d'une longueur :
 
 $$\Delta V \approx 3\alpha \, V \, \Delta\theta$$
 
@@ -77,7 +143,7 @@ $$\Delta V \approx 3\alpha \, V \, \Delta\theta$$
 
 - **Données.** Une barre d'acier de 1 m, $\alpha = 12 \times 10^{-6}$ par °C, chauffée de 10 °C.
 - **Méthode.** On multiplie le coefficient, la longueur et l'écart de température.
-- **Résultat.** $\Delta L = 12 \times 10^{-6} \times 1\,000 \times 10 = 0{,}12$ mm.
+- **Résultat.** $\Delta L = \alpha \, L \, \Delta\theta = 12 \times 10^{-6} \times 1\,000 \times 10 = 0{,}12$ mm.
 - **Interprétation.** L'écart $\Delta\theta$ est le même en degrés Celsius et en kelvins : pas de conversion à faire.
 
 ![Coefficients de dilatation linéique et allongement d'une barre de 1 m chauffée de 10 °C : invar 1,2 × 10⁻⁶ par °C, 0,012 mm ; carbure de tungstène 5, 0,05 mm ; acier 12, 0,12 mm ; cuivre 17, 0,17 mm ; aluminium 23, 0,23 mm](img/dil-alpha.svg)
@@ -92,7 +158,7 @@ $$\sigma = E \, \frac{\Delta L}{L} = E \, \alpha \, \Delta\theta$$
 
 - **Données.** Un rail d'acier bridé, $E = 210\,000$ MPa, chauffé de 30 °C.
 - **Méthode.** On multiplie le module d'Young, le coefficient de dilatation et l'écart de température.
-- **Résultat.** $\sigma = 210\,000 \times 12 \times 10^{-6} \times 30 = 75{,}6$ MPa.
+- **Résultat.** $\sigma = E \, \alpha \, \Delta\theta = 210\,000 \times 12 \times 10^{-6} \times 30 = 75{,}6$ MPa.
 - **Interprétation.** La contrainte ne dépend pas de la longueur : un rail court bridé souffre autant qu'un rail long.
 
 | Symbole | Signification | Exemple à l'atelier |
@@ -133,11 +199,11 @@ Au BUT, le cours [chaleur et transferts](chaleur-transferts.md) explique d'où v
 
 **Étape 1, l'écart de température.**
 
-$$\Delta\theta = 35 - 20 = 15 \text{ °C}$$
+$$\Delta\theta = \theta - \theta_{20} = 35 - 20 = 15 \text{ °C}$$
 
 **Étape 2, l'agrandissement du diamètre.**
 
-$$\Delta D = 12 \times 10^{-6} \times 50 \times 15 = 0{,}009 \text{ mm} = 9 \text{ µm}$$
+$$\Delta D = \alpha \, D \, \Delta\theta = 12 \times 10^{-6} \times 50 \times 15 = 0{,}009 \text{ mm} = 9 \text{ µm}$$
 
 **Étape 3, la comparaison avec la tolérance.** La zone de tolérance mesure 25 µm : $9 / 25 = 0{,}36$. La dilatation consomme 36 % de la zone.
 
@@ -149,7 +215,7 @@ Mesuré à 35 °C, l'alésage paraît 9 µm plus grand qu'à 20 °C. Une pièce 
 
 - **La droite bleue.** L'agrandissement du diamètre croît de 0,6 µm par degré au-dessus de 20 °C.
 - **Le point orange.** À 35 °C, il vaut 9 µm.
-- **Les tirets rouges.** La tolérance H7 mesure 25 µm : un écart de 42 °C l'avalerait entièrement.
+- **Les tirets rouges.** La tolérance H7 mesure 25 µm : un écart de ≈ 42 °C l'avalerait entièrement.
 - **Interprétation.** Toutes les cotes d'un dessin sont définies à 20 °C ; une mesure faite à une autre température doit être corrigée.
 
 # Pièges classiques
@@ -184,6 +250,10 @@ Un rail de guidage en acier de 2 m est fixé rigidement entre deux montants, san
 
 **Données.** $L = 2\,000$ mm ; $\Delta\theta = 50 - 20 = 30$ °C ; $\alpha = 12 \times 10^{-6}$ par °C ; $E = 210\,000$ MPa ; $R_e = 235$ MPa.
 
+**On cherche.** L'allongement libre $\Delta L$, la contrainte $\sigma$ du rail bridé et le rapport $\sigma / R_e$.
+
+**Raisonnement.** Démonstration directe : des données au résultat, par la loi de dilatation, puis la loi de Hooke.
+
 :::: calcul Allongement libre
 - [3] L'allongement vaut :
 
@@ -205,25 +275,28 @@ Un rail de guidage en acier de 2 m est fixé rigidement entre deux montants, san
 
 ::::
 
-**Conclusion.** Le rail s'allongerait de 0,72 mm ; bridé, il subit 75,6 MPa, soit 32 % de la limite élastique d'un S235, atteinte vers 93 °C d'écart.
+**Conclusion.** Le rail s'allongerait de 0,72 mm ; bridé, il subit 75,6 MPa, soit ≈ 32 % de la limite élastique d'un S235, atteinte vers 93 °C d'écart.
 
 :::
 
 ```python run
-alpha = 12e-6       # acier, par °C
-module = 210000     # module d'Young, en MPa
-longueur = 2000     # en mm
-ecart = 50 - 20     # en °C
-limite = 235        # limite élastique du S235, en MPa
+ALPHA = 12e-6                   # α, steel, per °C
+YOUNG_MODULUS = 210000          # E, in MPa
+LENGTH = 2000                   # L, in mm
+TEMPERATURE_RISE = 50 - 20      # Δθ, in °C
+YIELD_STRENGTH = 235            # Re of an S235 steel, in MPa
 
-allongement = alpha * longueur * ecart
-contrainte = module * alpha * ecart
-print(f"allongement libre : {allongement:.2f} mm")
-print(f"contrainte : {contrainte:.1f} MPa, soit {100 * contrainte / limite:.0f} % de Re")
-print(f"Re atteinte pour Δθ = {limite / (module * alpha):.0f} °C")
+free_elongation = ALPHA * LENGTH * TEMPERATURE_RISE
+stress_per_degree = YOUNG_MODULUS * ALPHA
+stress = stress_per_degree * TEMPERATURE_RISE
+yield_ratio = stress / YIELD_STRENGTH
+yield_temperature_rise = YIELD_STRENGTH / stress_per_degree
+print(f"allongement libre : {free_elongation:.2f} mm")
+print(f"contrainte : {stress:.1f} MPa, soit ≈ {100 * yield_ratio:.0f} % de Re")
+print(f"Re atteinte pour Δθ ≈ {yield_temperature_rise:.0f} °C")
 ```
 
-![Contrainte dans un rail d'acier bridé chauffé : σ = E α Δθ = 2,52 MPa par °C ; pour Δθ = 30 °C, σ = 75,6 MPa ; la limite élastique d'un acier S235, 235 MPa, serait atteinte vers Δθ = 93 °C](img/dil-graphe-ex1.svg)
+![Contrainte dans un rail d'acier bridé chauffé : σ = E α Δθ = 2,52 MPa par °C ; pour Δθ = 30 °C, σ = 75,6 MPa ; la limite élastique d'un acier S235, 235 MPa, serait atteinte pour Δθ ≈ 93 °C](img/dil-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -252,6 +325,10 @@ On contrôle des alésages Ø 50 H7 en acier à 35 °C ; la tolérance, définie
 
 **Données.** $D = 50$ mm ; $\Delta\theta = 15$ °C ; $\alpha = 12 \times 10^{-6}$ par °C ; lectures 50,021 et 50,028 mm.
 
+**On cherche.** Les cotes $D_{20}$ des pièces A et B à 20 °C, et leur conformité.
+
+**Raisonnement.** Démonstration directe : on retranche la dilatation calculée par la loi de dilatation, puis on compare aux limites de la tolérance.
+
 :::: calcul Correction des lectures
 - [3] La cote à 20 °C vaut la lecture moins la dilatation :
 
@@ -270,14 +347,20 @@ On contrôle des alésages Ø 50 H7 en acier à 35 °C ; la tolérance, définie
 :::
 
 ```python run
-alpha, diametre, ecart = 12e-6, 50, 35 - 20
-mini, maxi = 50.000, 50.025
+ALPHA = 12e-6                   # α, steel, per °C
+DIAMETER = 50                   # D, in mm
+TEMPERATURE_RISE = 35 - 20      # Δθ, in °C
+LOWER_LIMIT = 50.000            # smallest diameter at 20 °C, in mm
+UPPER_LIMIT = 50.025            # largest diameter at 20 °C, in mm
+READINGS = (("A", 50.021), ("B", 50.028))   # diameters read at 35 °C, in mm
 
-correction = alpha * diametre * ecart
-for nom, lecture in (("A", 50.021), ("B", 50.028)):
-    cote = lecture - correction
-    verdict = "conforme" if mini <= cote <= maxi else "non conforme"
-    print(f"pièce {nom} : lue {lecture:.3f}, à 20 °C {cote:.3f} mm -> {verdict}")
+correction = ALPHA * DIAMETER * TEMPERATURE_RISE
+for part, reading in READINGS:
+    size_at_20 = reading - correction
+    within = LOWER_LIMIT <= size_at_20 <= UPPER_LIMIT
+    verdict = "conforme" if within else "non conforme"
+    print(f"pièce {part} : lue {reading:.3f}, "
+          f"à 20 °C {size_at_20:.3f} mm -> {verdict}")
 ```
 
 ![Correction des mesures faites à 35 °C : chaque diamètre est diminué de 9 µm ; la pièce A, lue 50,021 mm, vaut 50,012 mm à 20 °C ; la pièce B, lue 50,028 mm hors tolérance, vaut 50,019 mm à 20 °C et est conforme ; tolérance de 50,000 à 50,025 mm](img/dil-graphe-ex2.svg)
@@ -311,6 +394,10 @@ Une couronne en acier doit être montée sur un arbre de Ø 80,00 mm avec un ser
 
 **Données.** Alésage à 20 °C : $D = 79{,}96$ mm ; arbre : 80,00 mm ; jeu voulu : 0,10 mm ; $\alpha = 12 \times 10^{-6}$ par °C.
 
+**On cherche.** L'agrandissement $\Delta D$, l'écart de température $\Delta\theta$ et la température de chauffe.
+
+**Raisonnement.** Démonstration directe : des données au résultat, en isolant $\Delta\theta$ dans la loi de dilatation.
+
 :::: calcul Agrandissement nécessaire
 - [3] L'alésage doit dépasser l'arbre du jeu voulu :
 
@@ -322,40 +409,45 @@ Une couronne en acier doit être montée sur un arbre de Ø 80,00 mm avec un ser
 ::::
 
 :::: calcul Température de chauffe
-- [3] On isole $\Delta\theta$ dans la loi de dilatation :
+- [3] La loi de dilatation donne $\Delta D = \alpha \, D \, \Delta\theta$ ; on divise les deux membres par $\alpha \, D$, non nul :
 
   $$\Delta\theta = \frac{\Delta D}{\alpha \, D}$$
 
-- [4] $\alpha \, D = 12 \times 10^{-6} \times 79{,}96 \approx 9{,}60 \times 10^{-4}$ mm par °C, et $0{,}14 / 9{,}60 \times 10^{-4} \approx 145{,}9$ °C.
+- [4] $\alpha \, D = 12 \times 10^{-6} \times 79{,}96 = 9{,}5952 \times 10^{-4} \approx 9{,}60 \times 10^{-4}$ mm par °C, et $\Delta\theta = 0{,}14 / (9{,}5952 \times 10^{-4}) \approx 145{,}9$ °C.
 - [2] Température : $20 + 145{,}9 \approx 166$ °C.
-- [4] Contact juste : $0{,}04 / 9{,}60 \times 10^{-4} \approx 41{,}7$ °C, soit $20 + 41{,}7 \approx 62$ °C.
+- [4] Contact juste : $\Delta\theta = 0{,}04 / (9{,}5952 \times 10^{-4}) \approx 41{,}7$ °C, soit $20 + 41{,}7 \approx 62$ °C.
 - [1] Il faut chauffer la couronne à environ 166 °C ; l'alésage égale l'arbre vers 62 °C.
 
 ::::
 
-**Conclusion.** L'alésage doit gagner 0,14 mm : on chauffe la couronne d'environ 146 °C, jusqu'à 166 °C ; dès 62 °C, elle n'est plus serrée.
+**Conclusion.** L'alésage doit gagner 0,14 mm : on chauffe la couronne d'environ 146 °C, jusqu'à ≈ 166 °C ; dès ≈ 62 °C, elle n'est plus serrée.
 
 :::
 
 ```python run
-alpha = 12e-6        # acier, par °C
-alesage = 79.96      # diamètre à 20 °C, en mm
-arbre = 80.00        # en mm
-jeu = 0.10           # jeu de montage voulu, en mm
+ALPHA = 12e-6                   # α, steel, per °C
+BORE = 79.96                    # D, bore diameter at 20 °C, in mm
+SHAFT = 80.00                   # shaft diameter, in mm
+CLEARANCE = 0.10                # fitting clearance wanted, in mm
+REFERENCE_TEMPERATURE = 20      # in °C
 
-par_degre = alpha * alesage
-chauffe = (arbre - alesage + jeu) / par_degre
-contact = (arbre - alesage) / par_degre
-print(f"agrandissement : {arbre - alesage + jeu:.2f} mm")
-print(f"chauffer de {chauffe:.0f} °C, soit {20 + chauffe:.0f} °C")
-print(f"contact juste à {20 + contact:.0f} °C")
+interference = SHAFT - BORE
+growth = interference + CLEARANCE
+growth_per_degree = ALPHA * BORE
+heating = growth / growth_per_degree
+contact_heating = interference / growth_per_degree
+heating_temperature = REFERENCE_TEMPERATURE + heating
+contact_temperature = REFERENCE_TEMPERATURE + contact_heating
+print(f"agrandissement : {growth:.2f} mm")
+print(f"chauffer de ≈ {heating:.0f} °C, soit ≈ {heating_temperature:.0f} °C")
+print(f"contact juste à ≈ {contact_temperature:.0f} °C")
 ```
 
-![Diamètre de l'alésage de la couronne en fonction de la température : 79,96 mm à 20 °C, croissance de 0,96 µm par °C ; il égale le diamètre de l'arbre, 80,00 mm, vers 62 °C, et atteint 80,10 mm, jeu de 0,10 mm, vers 166 °C](img/dil-graphe-ex3.svg)
+![Diamètre de l'alésage de la couronne en fonction de la température : 79,96 mm à 20 °C, croissance de ≈ 0,96 µm par °C ; il égale le diamètre de l'arbre, 80,00 mm, à ≈ 62 °C, et atteint 80,10 mm, jeu de 0,10 mm, à ≈ 166 °C](img/dil-graphe-ex3.svg)
 
 **Sur le graphe.**
 
-- **La droite rouge.** Le diamètre de l'alésage croît de 0,96 µm par degré.
+- **La droite rouge.** Le diamètre de l'alésage croît de ≈ 0,96 µm par degré.
 - **Le point noir.** Vers 62 °C, l'alésage égale l'arbre : le serrage a disparu.
 - **Le point violet.** Vers 166 °C, le jeu atteint 0,10 mm : on peut monter la couronne.
 - **Interprétation.** En refroidissant jusqu'à 20 °C, la couronne revient à 79,96 mm et serre l'arbre de 0,04 mm.

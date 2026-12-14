@@ -13,9 +13,45 @@ resume: La chaleur est de l'énergie qui voyage d'un corps chaud vers un corps f
 
 ## Chaleur et température
 
-La **chaleur** est de l'énergie qui passe d'un corps à un autre parce que leurs températures diffèrent. Elle se mesure en joules. La **température** décrit l'état du corps, en degrés Celsius ou en kelvins.
+<!-- zone-niveau chaleur-temperature : Première → BAC+1 -->
+::: niveau Première
+Au collège, on a vu que l'énergie existe sous plusieurs formes, dont l'énergie thermique, et qu'elle peut être transférée d'un système à un autre. En Seconde, lors des changements d'état, on a identifié le sens du **transfert thermique** : la glace qui fond reçoit de l'énergie de ce qui l'entoure. On appelle **chaleur** l'énergie qui passe ainsi d'un corps à un autre **parce que leurs températures diffèrent**. Comme toute énergie, elle se mesure en joules (J).
 
-Pour élever la température d'une pièce, il faut lui apporter une énergie proportionnelle à sa masse et à sa **capacité thermique massique** $c$. L'eau en demande neuf fois plus que l'acier à masse égale : c'est pourquoi on refroidit les machines avec des circuits d'eau.
+La **température** est l'une des grandeurs qui décrivent l'état d'un corps à notre échelle, comme la masse volumique et la pression d'un fluide vues en Première. Elle est liée au comportement des entités microscopiques qui le constituent : elles s'agitent d'autant plus que le corps est chaud. On la repère en degrés Celsius (°C) ; les physiciens emploient aussi le **kelvin** (K), avec $T = \theta + 273{,}15$. L'air de l'atelier, à 20 °C, est à ≈ 293 K ; la porte d'un four, à 300 °C, est à ≈ 573 K.
+
+Le mot « chaleur », le kelvin et le lien entre la température et l'agitation des constituants sont au programme de physique-chimie de Première STI2D. Dans la voie générale, ils ne sont pas au programme de Première : le kelvin sert en Terminale, avec le modèle du gaz parfait, et l'énergie échangée à cause d'un écart de température y est appelée transfert thermique.
+:::
+
+::: niveau Terminale
+Le premier principe de la thermodynamique, vu en Terminale, distingue la variation d'**énergie interne** $\Delta U$ d'un système des énergies qu'il échange avec l'extérieur : le travail $W$ et le **transfert thermique** $Q$, avec $\Delta U = W + Q$. Ce cours appelle **chaleur** le transfert thermique : l'énergie qui passe d'un corps à un autre parce que leurs températures diffèrent, spontanément du plus chaud vers le plus froid. Elle se mesure en joules.
+
+La **température** décrit l'état du système. On la repère en degrés Celsius, $\theta$, ou on l'exprime en kelvins, $T = \theta + 273{,}15$, l'échelle de l'équation d'état du gaz parfait : la porte d'un four à 300 °C est à ≈ 573 K, l'air de l'atelier à 20 °C est à ≈ 293 K.
+:::
+
+::: niveau BAC+1
+La **chaleur** est de l'énergie qui passe d'un corps à un autre parce que leurs températures diffèrent. Elle se mesure en joules. La **température** décrit l'état du corps, en degrés Celsius ou en kelvins.
+:::
+
+<!-- zone-niveau capacite-thermique : Première → BAC+1 -->
+::: niveau Première
+Pour élever la température d'une pièce, il faut lui apporter de l'énergie. Cette énergie est proportionnelle à la masse de la pièce et à l'élévation de température, et elle dépend du matériau. Pour chaque matériau, on note $c$ l'énergie qu'il faut pour élever de 1 °C la température de 1 kg : c'est sa **capacité thermique massique**, en joules par kilogramme et par kelvin, J/(kg·K). Un écart de 1 °C est aussi un écart de 1 K : on peut lire « joules par kilogramme et par degré ».
+
+Exemple du cours : 1 kg d'acier demande 460 J pour 1 °C, 1 kg d'eau 4 186 J, soit $4\,186 \div 460 = 9{,}1$ fois plus. La carcasse en acier de 45 kg du moteur de l'exemple travaillé demande $45 \times 460 = 20\,700$ J pour chaque degré. C'est pourquoi on refroidit les machines avec des circuits d'eau : à masse égale et pour le même échauffement, l'eau emporte environ neuf fois plus d'énergie que l'acier.
+
+La capacité thermique massique est au programme de physique-chimie de Première STI2D. Dans la voie générale, elle n'est pas au programme de Première : le programme de Terminale y introduit la capacité thermique d'un système incompressible, sans nommer la capacité thermique massique.
+:::
+
+::: niveau Terminale
+Pour un système incompressible, solide ou liquide, la variation d'énergie interne est proportionnelle à la variation de température : $\Delta U = C \, \Delta\theta$, où $C$ est la **capacité thermique** du système, en J/K. Pour un corps homogène de masse $m$, $C = m \, c$, où $c$ est la **capacité thermique massique** du matériau, en J/(kg·K). Sans travail échangé, le premier principe donne $Q = \Delta U = m \, c \, \Delta\theta$.
+
+Exemple du cours : $c = 460$ J/(kg·K) pour l'acier et $c = 4\,186$ J/(kg·K) pour l'eau. À masse égale, l'eau demande $4\,186 \div 460 = 9{,}1$ fois plus d'énergie que l'acier pour le même échauffement : c'est pourquoi on refroidit les machines avec des circuits d'eau.
+
+Le programme de Terminale générale parle de la capacité thermique $C$ du système, sans nommer la capacité thermique massique $c$ : celle-ci est au programme de physique-chimie de Première STI2D.
+:::
+
+::: niveau BAC+1
+Pour élever la température d'une pièce, il faut lui apporter une énergie proportionnelle à sa masse et à sa **capacité thermique massique** $c$. L'eau en demande environ neuf fois plus que l'acier à masse égale : c'est pourquoi on refroidit les machines avec des circuits d'eau.
+:::
 
 ::: facile
 La chaleur est de l'énergie qui voyage.
@@ -26,13 +62,40 @@ Une grosse pièce met longtemps à chauffer.
 
 ## Trois chemins pour la chaleur
 
+<!-- zone-niveau modes-de-transfert : Première → BAC+1 -->
+::: niveau Première
+La chaleur quitte une machine chaude par trois chemins, appelés **modes de transfert thermique** :
+
+- la **conduction** : la chaleur traverse la matière, sans que celle-ci se déplace, de la partie chaude vers la partie froide qui la touche, comme du moteur vers le bâti qui le porte ;
+- la **convection** : un fluide qui circule, de l'air ou de l'eau, emporte la chaleur avec lui, comme l'air réchauffé qui monte autour d'un moteur ;
+- le **rayonnement** : tout corps chaud émet un rayonnement, comme on l'a vu en Seconde avec le spectre de la lumière émise par un corps chaud ; ce rayonnement transporte l'énergie à distance, sans contact, même dans le vide. C'est ainsi que le Soleil chauffe la Terre, et que la porte d'un four à 300 °C chauffe le visage de l'opérateur.
+
+Les trois ne font passer de la chaleur d'un corps à l'autre que s'il y a un écart de température. Sans écart, rien ne passe par conduction ni par convection ; par rayonnement, chaque corps émet encore, mais il reçoit autant d'énergie qu'il en émet : le bilan est nul. Exemple du cours : à travers une plaque d'acier de 10 mm d'épaisseur et de 0,02 m², un écart de 10 °C fait passer 1 000 W, c'est-à-dire 1 000 J chaque seconde ; à travers la même épaisseur de laine de roche, seulement 0,8 W. L'acier conduit bien la chaleur, la laine de roche isole.
+
+Les trois modes de transfert sont décrits en Première STI2D. Dans la voie générale, ils ne sont pas au programme de Première : ils sont étudiés en Terminale.
+:::
+
+::: niveau Terminale
+Le programme de Terminale distingue trois modes de transfert thermique :
+
+- la **conduction**, de proche en proche à travers la matière, sans déplacement de matière, par exemple du moteur vers le bâti ;
+- la **convection**, avec un déplacement du fluide qui emporte l'énergie, comme l'air qui monte autour d'un moteur ;
+- le **rayonnement**, émis par tout corps chaud et qui transporte l'énergie à distance, sans support matériel.
+
+Chacun se chiffre par un **flux thermique** $\Phi$, l'énergie transférée par seconde, en watts : c'est une puissance. Pour la conduction à travers une paroi, $\Phi = \dfrac{\theta_1 - \theta_2}{R_{\text{th}}}$, où $R_{\text{th}}$ est la **résistance thermique** de la paroi, en K/W ; pour une paroi plane d'épaisseur $e$, de surface $S$ et de conductivité thermique $\lambda$, $R_{\text{th}} = \dfrac{e}{\lambda \, S}$. Exemple du cours, une plaque de 10 mm et de 0,02 m² avec un écart de 10 °C : en acier, $R_{\text{th}} = 0{,}01$ K/W et $\Phi = 1\,000$ W ; en laine de roche, $R_{\text{th}} = 12{,}5$ K/W et $\Phi = 0{,}8$ W. Sans écart de température, le flux de conduction est nul ; par rayonnement, chaque corps émet encore, mais il reçoit autant qu'il émet : le flux net est nul.
+
+La relation entre le flux, la résistance thermique et l'écart de température est au programme de Terminale générale ; le calcul de $R_{\text{th}}$ à partir de l'épaisseur et de la conductivité thermique figure dans celui de Terminale STI2D.
+:::
+
+::: niveau BAC+1
 La chaleur quitte une machine chaude par trois chemins :
 
 - la **conduction**, à travers la matière, par le contact avec le bâti ;
 - la **convection**, emportée par un fluide qui circule, comme l'air qui monte autour d'un moteur ;
 - le **rayonnement**, émis à distance par tout corps chaud, sans contact.
 
-Les trois sont pilotés par un écart de température : sans écart, rien ne circule.
+Les trois sont pilotés par un écart de température : sans écart, le transfert net est nul. Par rayonnement, chaque corps émet encore, mais il reçoit autant qu'il émet.
+:::
 
 ![Les trois modes de transfert de la chaleur d'un moteur chaud : conduction vers le bâti par le contact, convection vers l'air qui monte en se réchauffant, rayonnement vers le mur à distance](img/chl-modes.svg)
 
@@ -57,7 +120,26 @@ Elle s'envole aussi à distance, comme la chaleur du soleil.
 
 ## Le bilan : un réservoir qui se remplit et fuit
 
+<!-- zone-niveau bilan-equilibre : Première → BAC+1 -->
+::: niveau Première
+Une machine qui fonctionne dissipe une puissance, par frottements ou par effet Joule. En Première, on a vu l'effet Joule dans les conducteurs ohmiques et le bilan de puissance d'un convertisseur, dont le rendement est inférieur à 1 : le moteur du convoyeur de l'exemple travaillé perd ainsi ≈ 589 W en chaleur. Cette énergie s'accumule dans la machine comme l'eau dans un réservoir : la température monte.
+
+Avec la relation entre énergie, puissance et durée vue au collège, $E = P \times \Delta t$ : la broche de l'exercice 3, qui dissipe 250 W, reçoit $250 \times 60 = 15\,000$ J par minute. Il faut $12 \times 460 = 5\,520$ J pour élever de 1 °C son ensemble mobile en acier : si rien ne s'échappait, elle chaufferait au début de $15\,000 \div 5\,520 \approx 2{,}7$ °C par minute.
+
+Mais plus la machine est chaude, plus elle cède de chaleur à l'air : la broche cède 7,5 W pour chaque degré d'écart avec l'air de l'atelier, à 20 °C. La température cesse de monter quand la puissance évacuée égale la puissance dissipée : $7{,}5 \times (\theta - 20) = 250$, soit un écart $\theta - 20 \approx 33{,}3$ °C et $\theta \approx 53{,}3$ °C. C'est l'**équilibre thermique** : ce qui entre égale ce qui sort, et le niveau du réservoir ne bouge plus. Ce bilan thermique n'est pas au programme de physique-chimie de Première générale : il est fait en Terminale générale.
+:::
+
+::: niveau Terminale
+On applique le premier principe à la machine, système incompressible, pendant une courte durée $\mathrm{d}t$. Elle reçoit l'énergie $P \, \mathrm{d}t$ dissipée par frottements ou par effet Joule ; elle cède à l'air le transfert thermique $h \, S \, (\theta - \theta_{\text{air}}) \, \mathrm{d}t$, d'après la **loi phénoménologique de Newton**, l'air de l'atelier jouant le rôle d'un thermostat. Sa température obéit donc à une équation différentielle linéaire du premier ordre, à second membre constant :
+
+$$m \, c \, \frac{\mathrm{d}\theta}{\mathrm{d}t} = P - h \, S \, (\theta - \theta_{\text{air}})$$
+
+La température monte, puis se stabilise quand sa dérivée s'annule, c'est-à-dire quand la puissance évacuée égale la puissance dissipée : c'est l'**équilibre thermique**. Exemple du cours (exercice 3) : la broche dissipe 250 W avec $h S = 7{,}5$ W/K dans un air à 20 °C ; elle se stabilise à $20 + 250 \div 7{,}5 \approx 53{,}3$ °C. Elle s'en approche en quelques fois le temps caractéristique $\tau = m c / (h S) = 5\,520 \div 7{,}5 = 736$ s, que ce cours appelle constante de temps.
+:::
+
+::: niveau BAC+1
 Une machine qui fonctionne dissipe une puissance, par frottements ou par effet Joule. Cette puissance remplit un réservoir d'énergie : la température monte. Mais plus la machine est chaude, plus elle cède de chaleur à l'air. La température se stabilise quand la puissance évacuée égale la puissance dissipée : c'est l'**équilibre thermique**.
+:::
 
 ![Image du bilan thermique : un réservoir se remplit par la puissance dissipée et se vide par les transferts ; le niveau représente la température ; l'équilibre est atteint quand ce qui entre égale ce qui sort](img/chl-reservoir.svg)
 
@@ -87,9 +169,14 @@ $$P_{\text{cond}} = \lambda \, \frac{S}{e} \, \Delta\theta \qquad P_{\text{conv}
 
 **Ce que cela représente.**
 
-- **Données.** Une paroi de 0,02 m² et 10 mm d'épaisseur, 10 °C d'écart ; puis la porte d'un four, 0,5 m², $\varepsilon = 0{,}8$, à 300 °C dans un atelier à 20 °C.
-- **Méthode.** Conduction : $\lambda S \Delta\theta / e$ ; rayonnement : températures absolues, $T_1 = 573$ K et $T_2 = 293$ K, $\sigma = 5{,}67 \times 10^{-8}$ W/(m²·K⁴).
-- **Résultat.** L'acier conduit 1 000 W, la laine de roche 0,8 W ; la porte du four rayonne environ 2,28 kW.
+- **Données.** Une paroi de 0,02 m² et 10 mm d'épaisseur, 10 °C d'écart, en acier ($\lambda = 50$ W/(m·K)) ou en laine de roche ($\lambda = 0{,}04$ W/(m·K)) ; puis la porte d'un four, 0,5 m², $\varepsilon = 0{,}8$, à 300 °C dans un atelier à 20 °C.
+- **Méthode.** Conduction : $P_{\text{cond}} = \lambda S \Delta\theta / e$, avec $e = 0{,}01$ m ; rayonnement : températures absolues, $T_1 \approx 573$ K et $T_2 \approx 293$ K, $\sigma = 5{,}67 \times 10^{-8}$ W/(m²·K⁴).
+- **Résultat.** L'acier conduit 1 000 W, la laine de roche 0,8 W ; la porte du four rayonne ≈ 2,28 kW :
+
+  $$P_{\text{cond}} = \frac{50 \times 0{,}02 \times 10}{0{,}01} = 1\,000 \text{ W} \qquad P_{\text{cond}} = \frac{0{,}04 \times 0{,}02 \times 10}{0{,}01} = 0{,}8 \text{ W}$$
+
+  $$P_{\text{ray}} = 0{,}8 \times 5{,}67 \times 10^{-8} \times 0{,}5 \times \left(573^4 - 293^4\right) \approx 2{,}28 \times 10^{3} \text{ W}$$
+
 - **Interprétation.** Le rayonnement croît comme la puissance quatrième de la température absolue : négligeable pour une machine tiède, il domine pour un four.
 
 ![Conduction à travers une paroi de 0,02 m² et 10 mm d'épaisseur pour un écart de 10 °C : 1 000 W à travers l'acier, λ = 50 W/(m·K) ; 0,8 W à travers la laine de roche, λ = 0,04 W/(m·K)](img/chl-isolant.svg)
@@ -100,7 +187,7 @@ Le bilan d'une machine qui dissipe $P$ et cède sa chaleur par convection s'écr
 
 $$m \, c \, \frac{\mathrm{d}\theta}{\mathrm{d}t} = P - h \, S \, (\theta - \theta_{\text{air}})$$
 
-Sa solution, partant de la température de l'air, est un premier ordre :
+Sa solution, partant de la température de l'air, est un premier ordre. C'est l'équation $y' + a\,y = b$ démontrée dans le cours [équations différentielles](../../mathematiques/fil-1-linearite/equations-differentielles.md), avec $y = \theta$, $a = \dfrac{h S}{m c}$ et $b = \dfrac{P + h S \, \theta_{\text{air}}}{m c}$ : l'équilibre $\dfrac{b}{a}$ vaut $\theta_{\text{air}} + \dfrac{P}{h S}$ et $\tau = \dfrac{1}{a}$ :
 
 $$\theta(t) = \theta_{\text{air}} + \frac{P}{h S} \left(1 - e^{-t/\tau}\right) \qquad \tau = \frac{m \, c}{h \, S}$$
 
@@ -108,8 +195,8 @@ $$\theta(t) = \theta_{\text{air}} + \frac{P}{h S} \left(1 - e^{-t/\tau}\right) \
 
 - **Données.** Une broche dissipe 250 W ; $h S = 7{,}5$ W/K ; $m c = 5\,520$ J/K ; air à 20 °C.
 - **Méthode.** À l'équilibre, la dérivée est nulle : $P = h S (\theta - 20)$.
-- **Résultat.** $\theta_{\text{éq}} = 20 + 250 / 7{,}5 \approx 53{,}3$ °C et $\tau = 5\,520 / 7{,}5 = 736$ s.
-- **Interprétation.** L'équilibre dit où la machine finira ; la constante de temps dit quand : 63 % de l'échauffement en $\tau$, 95 % en $3\tau$.
+- **Résultat.** $\theta_{\text{éq}} = \theta_{\text{air}} + P / (h S) = 20 + 250 / 7{,}5 \approx 53{,}3$ °C et $\tau = m c / (h S) = 5\,520 / 7{,}5 = 736$ s.
+- **Interprétation.** L'équilibre dit où la machine finira ; la constante de temps dit quand : ≈ 63 % de l'échauffement en $\tau$, ≈ 95 % en $3\tau$.
 
 ![Équilibre thermique de la broche : la puissance dissipée, 250 W, est constante ; la puissance évacuée vaut h S (θ − 20) = 7,5 × (θ − 20) ; les deux droites se coupent à θ ≈ 53,3 °C](img/chl-bilan.svg)
 
@@ -148,7 +235,7 @@ Le bilan est une [équation différentielle](../../mathematiques/fil-1-linearite
 
 # Exemple travaillé
 
-**Le moteur du convoyeur du fil 5 perd 589 W.** Sa carcasse en acier pèse 45 kg, $c = 460$ J/(kg·K) ; ses ailettes échangent avec l'air de l'atelier, à 20 °C, avec $h S = 16$ W/K. On cherche la température d'équilibre et le temps de mise en température.
+**Le moteur du convoyeur du fil 5 perd ≈ 589 W.** Sa carcasse en acier pèse 45 kg, $c = 460$ J/(kg·K) ; ses ailettes échangent avec l'air de l'atelier, à 20 °C, avec $h S = 16$ W/K. On cherche la température d'équilibre et le temps de mise en température.
 
 **Étape 1, l'inertie thermique.**
 
@@ -156,27 +243,31 @@ $$m \, c = 45 \times 460 = 20\,700 \text{ J/K}$$
 
 **Étape 2, l'équilibre.**
 
-$$\theta_{\text{éq}} = 20 + \frac{589}{16} \approx 20 + 36{,}8 = 56{,}8 \text{ °C}$$
+$$\theta_{\text{éq}} = \theta_{\text{air}} + \frac{P}{h S} = 20 + \frac{589}{16} \approx 20 + 36{,}8 = 56{,}8 \text{ °C}$$
 
 **Étape 3, la constante de temps.**
 
-$$\tau = \frac{20\,700}{16} \approx 1\,294 \text{ s} \approx 21{,}6 \text{ min}$$
+$$\tau = \frac{m \, c}{h \, S} = \frac{20\,700}{16} \approx 1\,294 \text{ s} \approx 21{,}6 \text{ min}$$
 
-**Étape 4, le temps de mise en température.** Le moteur atteint 95 % de son échauffement en $3\tau \approx 64{,}7$ min, soit environ 55 °C. La carcasse reste loin des 130 °C admis par un bobinage de classe B : le refroidissement par ailettes suffit.
+**Étape 4, le temps de mise en température.** Le moteur atteint ≈ 95 % de son échauffement en $3\tau \approx 64{,}7$ min :
 
-![Échauffement du moteur du convoyeur : θ(t) = 20 + 36,8 × (1 − e^(−t/τ)) avec τ = 21,6 min ; 43,3 °C à τ, 55,0 °C à 3τ = 64,7 min, équilibre à 56,8 °C](img/chl-graphe-ex.svg)
+$$\theta(3\tau) = \theta_{\text{air}} + \frac{P}{h S} \left(1 - e^{-3}\right) \approx 20 + 36{,}8 \times 0{,}950 \approx 55{,}0 \text{ °C}$$
+
+La carcasse reste loin des 130 °C admis par un bobinage de classe B : le refroidissement par ailettes suffit.
+
+![Échauffement du moteur du convoyeur : θ(t) ≈ 20 + 36,8 × (1 − e^(−t/τ)) avec τ ≈ 21,6 min ; ≈ 43,3 °C à τ, ≈ 55,0 °C à 3τ ≈ 64,7 min, équilibre à ≈ 56,8 °C](img/chl-graphe-ex.svg)
 
 **Sur le graphe.**
 
 - **La courbe rouge.** La température monte vite au début, puis ralentit en approchant de l'équilibre.
-- **Les points orange.** 43,3 °C à $\tau$, 55,0 °C à $3\tau$.
+- **Les points orange.** ≈ 43,3 °C à $\tau$, ≈ 55,0 °C à $3\tau$.
 - **Interprétation.** Une heure après le démarrage, le moteur est pratiquement à sa température de régime.
 
 # Pièges classiques
 
 > **Piège classique** : confondre chaleur et température. À puissance égale, une grosse masse d'acier chauffe lentement : sa température ne dit pas, à elle seule, combien d'énergie elle a reçue.
 
-> **Piège n°2** : mettre des degrés Celsius dans la loi du rayonnement. $T_1^4 - T_2^4$ exige des kelvins : $300^4 - 20^4$ au lieu de $573^4 - 293^4$ donne un résultat douze fois trop petit.
+> **Piège n°2** : mettre des degrés Celsius dans la loi du rayonnement. $T_1^4 - T_2^4$ exige des kelvins : $300^4 - 20^4$ au lieu de $573^4 - 293^4$ donne un résultat ≈ 12 fois trop petit.
 
 > **Piège n°3** : oublier la constante de temps. L'équilibre dit où la machine finira, pas quand. Des pièces contrôlées le matin sur une machine froide ne décrivent pas la production de l'après-midi.
 
@@ -204,14 +295,30 @@ Une armoire électrique dissipe 150 W dans un atelier à 25 °C. Ses parois éch
 
 **Données.** $P = 150$ W ; $\theta_{\text{air}} = 25$ °C ; $S = 2{,}5$ m² ; $h = 10$ puis 60 W/(m²·K).
 
-:::: calcul Températures d'équilibre
-- [3] À l'équilibre, la puissance évacuée égale la puissance dissipée :
+**On cherche.** Les deux températures d'équilibre $\theta$, puis le rapport des échauffements $\theta - \theta_{\text{air}}$.
 
-  $$P = h \, S \, (\theta - \theta_{\text{air}}) \quad \Longrightarrow \quad \theta = \theta_{\text{air}} + \frac{P}{h S}$$
+**Raisonnement.** Démonstration directe : du bilan de puissance à l'équilibre à la température, puis application numérique.
+
+:::: calcul Températures d'équilibre
+- [3] À l'équilibre, la température ne varie plus : la puissance évacuée par convection égale la puissance dissipée.
+
+  $$P = h \, S \, (\theta - \theta_{\text{air}})$$
+
+- [4] On divise les deux membres par $h S$, qui est strictement positif :
+
+  $$\theta - \theta_{\text{air}} = \frac{P}{h S}$$
+
+- [3] On ajoute $\theta_{\text{air}}$ aux deux membres :
+
+  $$\theta = \theta_{\text{air}} + \frac{P}{h S}$$
 
 - [4] Sans ventilateur : $h S = 10 \times 2{,}5 = 25$ W/K et $\theta = 25 + 150 / 25 = 31$ °C.
 - [4] Avec ventilateur : $h S = 60 \times 2{,}5 = 150$ W/K et $\theta = 25 + 150 / 150 = 26$ °C.
-- [2] Échauffements : 6 °C puis 1 °C.
+- [2] Échauffements : $\theta - \theta_{\text{air}} = 31 - 25 = 6$ °C, puis $26 - 25 = 1$ °C.
+- [4] Le rapport des échauffements ne dépend que de $h$, car $P$ et $S$ sont les mêmes :
+
+  $$\frac{P / (h_1 S)}{P / (h_2 S)} = \frac{h_2}{h_1} = \frac{60}{10} = 6$$
+
 - [1] L'échauffement est divisé par 6.
 
 ::::
@@ -247,24 +354,29 @@ Un bain de 500 kg d'huile, $c = 2\,000$ J/(kg·K), sort de trempe à 80 °C. On 
 
 1. $Q = 500 \times 2\,000 \times 40 = 40\,000\,000$ J, soit 40 MJ.
 
-2. $t = Q / P = 40\,000\,000 / 25\,000 = 1\,600$ s, soit environ 27 min. En réalité, la puissance d'un échangeur baisse quand l'huile refroidit : 27 min est une durée minimale, utile pour planifier l'atelier.
+2. $t = Q / P = 40\,000\,000 / 25\,000 = 1\,600$ s, soit ≈ 27 min. En réalité, la puissance d'un échangeur baisse quand l'huile refroidit : 27 min est une durée minimale, utile pour planifier l'atelier.
 
 ::: demonstration
 
 **Données.** $m = 500$ kg ; $c = 2\,000$ J/(kg·K) ; de 80 °C à 40 °C ; $P = 25\,000$ W.
 
+**On cherche.** L'énergie $Q$ à évacuer, puis la durée $t$ du refroidissement.
+
+**Raisonnement.** Démonstration directe : énergie d'un corps qui change de température, puis relation entre énergie, puissance et durée.
+
 :::: calcul Énergie et durée
-- [3] L'énergie et la durée valent :
+- [3] L'huile ne change pas d'état : l'énergie qu'elle cède est proportionnelle à sa masse et à l'écart de température ; à puissance constante, $Q = P \, t$.
 
   $$Q = m \, c \, \Delta\theta \qquad t = \frac{Q}{P}$$
 
+- [4] L'écart de température vaut $\Delta\theta = 80 - 40 = 40$ °C ; $Q$ est l'énergie cédée par le bain.
 - [4] $Q = 500 \times 2\,000 \times 40 = 40\,000\,000$ J.
-- [4] $t = 40\,000\,000 / 25\,000 = 1\,600$ s.
-- [1] Il faut évacuer 40 MJ, en 1 600 s, soit environ 26,7 min.
+- [4] $t = 40\,000\,000 / 25\,000 = 1\,600$ s, et $1\,600 / 60 \approx 26{,}7$ min.
+- [1] Il faut évacuer 40 MJ, en 1 600 s, soit ≈ 26,7 min.
 
 ::::
 
-**Conclusion.** Le bain doit perdre 40 MJ ; à 25 kW, il faut au moins 1 600 s, environ 27 min.
+**Conclusion.** Le bain doit perdre 40 MJ ; à 25 kW, il faut au moins 1 600 s, soit ≈ 27 min.
 
 :::
 
@@ -278,17 +390,17 @@ duree = energie / puissance
 print(f"énergie : {energie / 1e6:.0f} MJ ; durée : {duree:.0f} s = {duree / 60:.1f} min")
 ```
 
-![Refroidissement de 500 kg d'huile de trempe de 80 °C à 40 °C par un échangeur de 25 kW : il faut évacuer Q = 40 MJ, soit 1 600 s, environ 27 min, à puissance constante](img/chl-graphe-ex2.svg)
+![Refroidissement de 500 kg d'huile de trempe de 80 °C à 40 °C par un échangeur de 25 kW : il faut évacuer Q = 40 MJ, soit 1 600 s, ≈ 27 min, à puissance constante](img/chl-graphe-ex2.svg)
 
 **Sur le graphe.**
 
 - **La droite bleue.** À puissance constante, la température baisse régulièrement de 1,5 °C par minute.
-- **Le point bleu.** 40 °C sont atteints au bout de 26,7 min.
+- **Le point bleu.** 40 °C sont atteints au bout de ≈ 26,7 min.
 - **Interprétation.** Ce modèle simple donne un ordre de grandeur ; le refroidissement réel suit une exponentielle, plus lente à la fin.
 
 ## Exercice 3 — La broche d'un centre d'usinage (exercice pivot : refroidir ne suffit pas)
 
-Une broche dissipe 250 W dans ses roulements. Son ensemble mobile, 12 kg d'acier ($c = 460$ J/(kg·K)), échange avec l'air de l'atelier, à 20 °C : $h = 50$ W/(m²·K), $S = 0{,}15$ m². L'arbre mesure 300 mm ; le cahier des charges exige qu'il reste stable à ± 5 µm.
+Une broche dissipe 250 W dans ses roulements. Son ensemble mobile, 12 kg d'acier ($c = 460$ J/(kg·K) ; coefficient de dilatation $\alpha = 12 \times 10^{-6}$ par °C), échange avec l'air de l'atelier, à 20 °C : $h = 50$ W/(m²·K), $S = 0{,}15$ m². L'arbre mesure 300 mm ; le cahier des charges exige qu'il reste stable à ± 5 µm.
 
 ![Broche d'usinage : les roulements dissipent 250 W ; l'ensemble mobile de 12 kg d'acier chauffe et cède sa chaleur à l'air ; un circuit d'eau peut la refroidir ; l'arbre de 300 mm se dilate](img/chl-montage.svg)
 
@@ -298,7 +410,7 @@ Une broche dissipe 250 W dans ses roulements. Son ensemble mobile, 12 kg d'acier
 
 **Solution**
 
-1. $h S = 7{,}5$ W/K et $m c = 5\,520$ J/K : $\theta_{\text{éq}} \approx 53{,}3$ °C et $\tau = 736$ s, environ 12 min.
+1. $h S = 7{,}5$ W/K et $m c = 5\,520$ J/K : $\theta_{\text{éq}} \approx 53{,}3$ °C et $\tau = 736$ s, soit ≈ 12 min.
 
 2. $\Delta L = 12 \times 10^{-6} \times 300 \times 33{,}3 \approx 0{,}12$ mm. Pour ± 5 µm : $\Delta\theta_{\max} = 0{,}005 / (12 \times 10^{-6} \times 300) \approx 1{,}39$ °C. La broche refroidie par l'air en est très loin.
 
@@ -306,15 +418,19 @@ Une broche dissipe 250 W dans ses roulements. Son ensemble mobile, 12 kg d'acier
 
 ::: demonstration
 
-**Données.** $P = 250$ W ; $m = 12$ kg ; $c = 460$ J/(kg·K) ; $h S = 50 \times 0{,}15 = 7{,}5$ W/K, puis 75 W/K ; $L = 300$ mm ; $\alpha = 12 \times 10^{-6}$ par °C.
+**Données.** $P = 250$ W ; $m = 12$ kg ; $c = 460$ J/(kg·K) ; $h S = 50 \times 0{,}15 = 7{,}5$ W/K, puis 75 W/K ; $L = 300$ mm ; $\alpha = 12 \times 10^{-6}$ par °C ; $\Delta L_{\max} = 5$ µm $= 0{,}005$ mm.
+
+**On cherche.** L'équilibre $\theta_{\text{éq}}$, la constante de temps $\tau$ et l'allongement $\Delta L$, à l'air puis à l'eau ; l'échauffement admissible $\Delta\theta_{\max}$.
+
+**Raisonnement.** Démonstration directe : bilan thermique à l'équilibre et solution du premier ordre (partie « Les formules »), puis loi de dilatation.
 
 :::: calcul Équilibre et constante de temps à l'air
-- [3] On écrit :
+- [3] À l'équilibre, la puissance évacuée égale la puissance dissipée ; la constante de temps est celle de la solution du bilan :
 
   $$\theta_{\text{éq}} = \theta_{\text{air}} + \frac{P}{h S} \qquad \tau = \frac{m \, c}{h \, S}$$
 
 - [4] $250 / 7{,}5 \approx 33{,}3$ °C, donc $\theta_{\text{éq}} \approx 53{,}3$ °C ; $m c = 12 \times 460 = 5\,520$ J/K et $\tau = 5\,520 / 7{,}5 = 736$ s.
-- [1] À l'air, la broche se stabilise vers 53,3 °C avec $\tau \approx 12{,}3$ min.
+- [1] À l'air, la broche se stabilise vers ≈ 53,3 °C avec $\tau \approx 12{,}3$ min.
 
 ::::
 
@@ -324,18 +440,18 @@ Une broche dissipe 250 W dans ses roulements. Son ensemble mobile, 12 kg d'acier
   $$\Delta L = \alpha \, L \, \Delta\theta \qquad \Delta\theta_{\max} = \frac{\Delta L_{\max}}{\alpha \, L}$$
 
 - [4] $12 \times 10^{-6} \times 300 \times 33{,}3 \approx 0{,}12$ mm ; $0{,}005 / (12 \times 10^{-6} \times 300) \approx 1{,}39$ °C.
-- [1] L'arbre s'allonge de 0,12 mm ; le cahier des charges n'admet que 1,39 °C d'échauffement.
+- [1] L'arbre s'allonge de ≈ 0,12 mm ; le cahier des charges n'admet que ≈ 1,39 °C d'échauffement.
 
 ::::
 
 :::: calcul Refroidissement par eau
 - [3] Mêmes relations avec $h S = 75$ W/K.
 - [4] $\theta_{\text{éq}} = 20 + 250 / 75 \approx 23{,}3$ °C ; $\tau = 5\,520 / 75 = 73{,}6$ s ; $\Delta L = 12 \times 10^{-6} \times 300 \times 3{,}33 \approx 0{,}012$ mm.
-- [1] Avec l'eau, l'échauffement tombe à 3,3 °C et l'allongement à 12 µm.
+- [1] Avec l'eau, l'échauffement tombe à ≈ 3,3 °C et l'allongement à ≈ 12 µm.
 
 ::::
 
-**Conclusion.** À l'air, la broche monte à 53,3 °C en $\tau \approx 12$ min et l'arbre s'allonge de 0,12 mm ; refroidie par eau, elle se stabilise à 23,3 °C en 74 s, mais 12 µm dépassent encore les ± 5 µm admis, soit 1,39 °C : il faut réguler la température.
+**Conclusion.** À l'air, la broche monte à ≈ 53,3 °C en $\tau \approx 12$ min et l'arbre s'allonge de 0,12 mm ; refroidie par eau, elle se stabilise à ≈ 23,3 °C en $\tau \approx 74$ s, mais 12 µm dépassent encore les ± 5 µm admis, soit ≈ 1,39 °C : il faut réguler la température.
 
 :::
 
@@ -351,13 +467,13 @@ for nom, hs in (("air", 7.5), ("eau", 75)):
     print(f"{nom} : {air + echauffement:.1f} °C, τ = {tau:.1f} s, ΔL = {1000 * alpha * longueur * echauffement:.0f} µm")
 ```
 
-![Échauffement de la broche : refroidie par l'air, θ monte vers 53,3 °C avec τ = 12,3 min ; refroidie par eau, θ monte vers 23,3 °C avec τ = 74 s ; la bande verte, 20 à 21,4 °C, correspond à ± 5 µm sur l'arbre de 300 mm](img/chl-graphe-ex3.svg)
+![Échauffement de la broche : refroidie par l'air, θ monte vers ≈ 53,3 °C avec τ ≈ 12,3 min ; refroidie par eau, θ monte vers ≈ 23,3 °C avec τ ≈ 74 s ; la bande verte, 20 à ≈ 21,4 °C, correspond à ± 5 µm sur l'arbre de 300 mm](img/chl-graphe-ex3.svg)
 
 **Sur le graphe.**
 
-- **La courbe rouge.** Refroidie par l'air, la broche met une demi-heure à se stabiliser, très haut.
-- **La courbe bleue.** Refroidie par eau, elle se stabilise en quelques minutes, à 23,3 °C.
-- **La bande verte.** Le cahier des charges n'admet que 1,39 °C d'échauffement : aucune des deux courbes n'y reste.
+- **La courbe rouge.** Refroidie par l'air, la broche atteint ≈ 95 % de son échauffement en $3\tau \approx 37$ min, et se stabilise très haut.
+- **La courbe bleue.** Refroidie par eau, elle se stabilise en quelques minutes, à ≈ 23,3 °C.
+- **La bande verte.** Le cahier des charges n'admet que ≈ 1,39 °C d'échauffement : aucune des deux courbes n'y reste.
 - **Interprétation.** Refroidir réduit l'échauffement ; seule une régulation de température le maîtrise.
 
 # Ce qu'il faut retenir
@@ -380,7 +496,7 @@ for nom, hs in (("air", 7.5), ("eau", 75)):
 | Comparer deux parois | $P = \lambda S \Delta\theta / e$ | Les formules |
 | Calculer le rayonnement d'un four | $P = \varepsilon \sigma S (T_1^4 - T_2^4)$, en kelvins | Les formules |
 | Prévoir une température d'équilibre | $\theta = \theta_{\text{air}} + P / (h S)$ | Exercice 1 |
-| Prévoir un temps de chauffe | $\tau = m c / (h S)$, 95 % en $3\tau$ | Exemple travaillé |
+| Prévoir un temps de chauffe | $\tau = m c / (h S)$, ≈ 95 % en $3\tau$ | Exemple travaillé |
 | Passer de la thermique à la cote | $\Delta L = \alpha L \Delta\theta$ | Exercice 3 |
 
 # Ressources et liens
