@@ -38,7 +38,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="295.0" y="41.089944237143186" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">T = 20 ms</text>
 <line x1="100.0" y1="67.1" x2="165.0" y2="67.1" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 4"/>
 <rect x="690" y="100" width="210" height="170" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="134" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">U max = 325 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="134" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">U max ≈ 325 V</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="172" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">T = 20 ms</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="210" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">f = 1 / T</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="238" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">= 50 Hz</text>

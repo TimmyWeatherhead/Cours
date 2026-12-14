@@ -1,38 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Axe de fraiseuse : 3 426 W absorbés au réseau ; le variateur perd 103 W, le moteur 399 W, le réducteur 146 W, la vis à billes 278 W ; 2 500 W arrivent à l'outil ; rendement total 0,73</title>
+<title id="t">Axe de fraiseuse : ≈ 3 425 W absorbés au réseau ; le variateur perd ≈ 103 W, le moteur ≈ 399 W, le réducteur ≈ 146 W, la vis à billes ≈ 278 W ; 2 500 W arrivent à l'outil ; rendement total ≈ 0,73</title>
 <rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Axe de CN : 3 426 W au réseau, 2 500 W à l'outil</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Axe de CN : ≈ 3 425 W au réseau, 2 500 W à l'outil</text>
 <rect x="60.0" y="90.0" width="160.0" height="89.1" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
 <line x1="60.0" y1="90.0" x2="220.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
 <line x1="60.0" y1="179.1" x2="220.0" y2="179.1" stroke="#2563eb" stroke-width="1.5"/>
 <path d="M220.0,176.4 A12.7,12.7 0 0 1 232.7,189.1 L232.7,249.1 L238.7,249.1 L231.3,263.1 L224.0,249.1 L230.0,249.1 L230.0,189.1 A10,10 0 0 0 220.0,179.1 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="231.3364" y="283.063" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">103 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="231.3364" y="283.063" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">≈ 103 W</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="231.3364" y="301.063" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">variateur</text>
 <rect x="220.0" y="90.0" width="180.0" height="86.4" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
 <line x1="220.0" y1="90.0" x2="400.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
 <line x1="220.0" y1="176.4" x2="400.0" y2="176.4" stroke="#2563eb" stroke-width="1.5"/>
 <path d="M400.0,166.0 A20.4,20.4 0 0 1 420.4,186.4 L420.4,246.4 L426.4,246.4 L415.2,260.4 L404.0,246.4 L410.0,246.4 L410.0,186.4 A10,10 0 0 0 400.0,176.4 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="415.18309999999997" y="280.3902" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">399 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="415.18309999999997" y="280.3902" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">≈ 399 W</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="415.18309999999997" y="298.3902" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">moteur</text>
 <rect x="400.0" y="90.0" width="180.0" height="76.0" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
 <line x1="400.0" y1="90.0" x2="580.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
 <line x1="400.0" y1="166.0" x2="580.0" y2="166.0" stroke="#2563eb" stroke-width="1.5"/>
 <path d="M580.0,162.2 A13.8,13.8 0 0 1 593.8,176.0 L593.8,236.0 L599.8,236.0 L591.9,250.0 L584.0,236.0 L590.0,236.0 L590.0,176.0 A10,10 0 0 0 580.0,166.0 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="591.9005999999999" y="270.024" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">146 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="591.9005999999999" y="270.024" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">≈ 146 W</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="591.9005999999999" y="288.024" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">réducteur</text>
 <rect x="580.0" y="90.0" width="160.0" height="72.2" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
 <line x1="580.0" y1="90.0" x2="740.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
 <line x1="580.0" y1="162.2" x2="740.0" y2="162.2" stroke="#2563eb" stroke-width="1.5"/>
 <path d="M740.0,155.0 A17.2,17.2 0 0 1 757.2,172.2 L757.2,232.2 L763.2,232.2 L753.6,246.2 L744.0,232.2 L750.0,232.2 L750.0,172.2 A10,10 0 0 0 740.0,162.2 Z" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="1.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="753.6114" y="266.2228" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">278 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="753.6114" y="266.2228" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">≈ 278 W</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="753.6114" y="284.2228" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">vis à billes</text>
 <rect x="740.0" y="90.0" width="110.0" height="65.0" fill="#2563eb" fill-opacity="0.28" stroke="none"/>
 <line x1="740.0" y1="90.0" x2="850.0" y2="90.0" stroke="#2563eb" stroke-width="1.5"/>
 <line x1="740.0" y1="155.0" x2="850.0" y2="155.0" stroke="#2563eb" stroke-width="1.5"/>
 <polygon points="850.0,82.0 876.0,122.5 850.0,163.0" fill="#2563eb" fill-opacity="0.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70" y="80" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">réseau : 3 426 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70" y="80" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">réseau : ≈ 3 425 W</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="850" y="80" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">outil : 2 500 W</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="330" font-size="15" fill="#059669" text-anchor="end" font-weight="bold">η = 0,73</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="880" y="330" font-size="15" fill="#059669" text-anchor="end" font-weight="bold">η ≈ 0,73</text>
 </svg>

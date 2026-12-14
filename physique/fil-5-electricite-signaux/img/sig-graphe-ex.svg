@@ -30,14 +30,14 @@
 <line x1="100.0" y1="111.6" x2="620.0" y2="111.6" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="516.0" y="103.625" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">230 V efficaces</text>
 <circle cx="204.0" cy="77.1" r="7" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="204.0" y="63.089944237143186" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">5 ms : 325 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="204.0" y="63.089944237143186" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">5 ms : ≈ 325 V</text>
 <circle cx="308.0" cy="195.0" r="7" fill="#ea580c"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="318.0" y="181.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">10 ms : 0 V</text>
 <circle cx="412.0" cy="312.9" r="7" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="412.0" y="336.9100557628568" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">15 ms : −325 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="412.0" y="336.9100557628568" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">15 ms : ≈ −325 V</text>
 <rect x="690" y="110" width="210" height="160" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="144" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">u(t) = 325 sin(314 t)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="144" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">u(t) ≈ 325 sin(314 t)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="184" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">T = 20 ms</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="214" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">ω = 314 rad/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="214" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">ω ≈ 314 rad/s</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="244" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">T / 4 = 5 ms</text>
 </svg>

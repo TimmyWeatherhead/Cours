@@ -40,7 +40,7 @@
 <rect x="690" y="90" width="210" height="200" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="122" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">T = 20 ms</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="156" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">φ = 2π × 2 / 20</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="182" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">= 0,628 rad</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="182" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">≈ 0,628 rad</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="208" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">= 36°</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="250" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">cos φ = 0,81</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795" y="250" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">cos φ ≈ 0,81</text>
 </svg>
