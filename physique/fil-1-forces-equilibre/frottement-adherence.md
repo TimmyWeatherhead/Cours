@@ -13,6 +13,34 @@ resume: La composante tangentielle de la réaction d'un contact s'adapte à l'é
 
 ## Les deux composantes de la réaction d'un support
 
+<!-- zone-niveau reaction-deux-composantes : Seconde → Terminale -->
+::: niveau Seconde
+On modélise l'action d'un support (une table, le sol) sur un objet par une **force**, représentée par un **vecteur** : une direction, un sens et une norme. Pour une pièce posée sur une table horizontale, cette force est verticale, vers le haut, donc perpendiculaire à la surface de la table.
+
+Ce dessin ne suffit plus quand la table est un peu penchée : la pièce reste pourtant immobile. D'après le principe d'inertie, les forces qui s'exercent sur elle se compensent. Or le poids est vertical, et une force perpendiculaire à la table penchée ne l'est pas : à elles deux, elles ne peuvent pas se compenser. Le support exerce donc aussi une action **parallèle** à la surface, qui retient la pièce le long de la pente.
+
+On écrit alors la force du support $\vec{R}$ comme la somme de deux vecteurs, mis bout à bout :
+
+- la **composante normale** $\vec{N}$, perpendiculaire à la surface (« normal » veut dire ici perpendiculaire), qui empêche la pièce de s'enfoncer dans la table ;
+- la **composante tangentielle** $\vec{T}$, parallèle à la surface, qui s'oppose au glissement : c'est la **force de frottement**.
+
+Le frottement n'est pas une notion du programme de physique-chimie de Seconde : le mot apparaît en Première, avec le travail d'une force de frottement.
+:::
+
+::: niveau Première
+Jusqu'ici, la force exercée par un support était dessinée perpendiculaire à la surface de contact : c'est le modèle du **contact sans frottement**.
+
+Ce modèle ne rend pas compte d'une observation banale : une pièce posée sur une table légèrement inclinée reste en place. Son vecteur vitesse ne varie pas (il reste nul), donc la somme des forces qui s'exercent sur elle est nulle. Or le poids, vertical, et une force perpendiculaire à la table inclinée ne peuvent pas avoir une somme nulle. Le support exerce donc aussi une action **parallèle** à la surface.
+
+On décompose la réaction totale du support en somme de deux vecteurs, $\vec{R} = \vec{N} + \vec{T}$ :
+
+- la **composante normale** $\vec{N}$, perpendiculaire à la surface de contact, qui empêche la pièce de s'enfoncer dans le support ;
+- la **composante tangentielle** $\vec{T}$, contenue dans le plan de contact, qui s'oppose au glissement : c'est la **force de frottement**.
+
+Ces deux vecteurs sont orthogonaux : leur produit scalaire est nul, $\vec{N} \cdot \vec{T} = 0$. Quand la pièce glisse, son déplacement $\overrightarrow{AB}$ est parallèle à la table, donc orthogonal à $\vec{N}$ : le travail $\vec{N} \cdot \overrightarrow{AB}$ est nul, alors que celui de $\vec{T}$, opposé au déplacement, est négatif : c'est l'exemple des frottements, force non conservative, vu en Première.
+:::
+
+::: niveau Terminale
 Jusqu'à présent, on a modélisé la réaction d'un support par une force perpendiculaire à la surface de contact : c'était l'hypothèse d'un **contact sans frottement**.
 
 Ce modèle est commode, mais il ne rend pas compte d'une observation banale : une pièce posée sur une table légèrement inclinée reste en place. Le support exerce donc aussi une action **parallèle** à la surface de contact.
@@ -21,8 +49,25 @@ On décompose ainsi la réaction totale $\vec{R}$ du support en deux composantes
 
 - la **composante normale** $\vec{N}$, perpendiculaire à la surface de contact, qui empêche la pièce de s'enfoncer dans le support ;
 - la **composante tangentielle** $\vec{T}$, contenue dans le plan de contact, qui s'oppose au glissement : c'est la **force de frottement**.
+:::
 
+<!-- zone-niveau adherence-glissement : Seconde → Terminale -->
+::: niveau Seconde
+Deux cas sont à distinguer. Prenons une pièce de 20 kg posée sur une table horizontale et tirée horizontalement.
+
+- Tant que la pièce ne glisse pas, on parle d'**adhérence**. Elle reste immobile : d'après le principe d'inertie, les forces qui s'exercent sur elle se compensent. Le frottement prend donc exactement la valeur qu'il faut : si l'on tire avec 40 N, le frottement vaut 40 N, dans le sens opposé à la traction.
+- Le frottement ne peut pourtant pas grandir sans fin : il a une valeur limite, proportionnelle à la composante normale $N$, ici ≈ 58,9 N (la partie suivante dit comment la calculer). Si l'on tire plus fort, les forces ne se compensent plus : l'adhérence est rompue et la pièce **glisse**.
+:::
+
+::: niveau Première
+Deux régimes sont à distinguer. Tant que la pièce ne glisse pas sur son support, on parle d'**adhérence** : la somme des forces est nulle, et $T$ prend exactement la valeur qu'impose cet équilibre ; c'est une inconnue du problème, comme $N$. Une pièce de 20 kg posée sur une table horizontale et tirée horizontalement avec 40 N subit ainsi un frottement $T = 40$ N.
+
+Mais $T$ ne peut pas dépasser une valeur limite, proportionnelle à $N$ : ≈ 58,9 N pour cette pièce. Si l'on tire avec 60 N, le frottement reste à cette limite, 58,86 N : la somme des forces horizontales vaut $60 - 58{,}86 = 1{,}14$ N vers l'avant. Elle n'est plus nulle, le vecteur vitesse varie : l'adhérence est rompue et la pièce **glisse**.
+:::
+
+::: niveau Terminale
 Deux régimes sont à distinguer. Tant que la pièce ne glisse pas sur son support, on parle d'**adhérence** : $T$ prend exactement la valeur qu'impose l'équilibre, comme une réaction inconnue. Mais $T$ ne peut pas dépasser une valeur limite, proportionnelle à $N$ ; si l'équilibre exige davantage, l'adhérence est rompue et la pièce **glisse**.
+:::
 
 ::: facile
 Une pièce reste en place sur une table un peu penchée.
@@ -35,11 +80,38 @@ Sans glissement, on parle d'**adhérence**.
 
 ## Le modèle de Coulomb
 
+<!-- zone-niveau valeur-limite-coulomb : Seconde → Terminale -->
+::: niveau Seconde
+Charles-Augustin de Coulomb a établi par l'expérience, à la fin du XVIIIe siècle, que cette valeur limite est **proportionnelle** à la composante normale $N$ : elle vaut $f \times N$. Le nombre $f$, appelé **coefficient de frottement**, est le coefficient de proportionnalité : il est sans unité et dépend des deux matériaux et de l'état des surfaces (sèches, huilées, rugueuses).
+
+Exemple : la pièce de 20 kg posée sur la table horizontale a une composante normale égale à son poids, $N = 20 \times 9{,}81 = 196{,}2$ N. Avec $f = 0{,}3$, la valeur limite vaut $0{,}3 \times 196{,}2 = 58{,}86$ N, soit ≈ 58,9 N. Si une bride appuyait sur la pièce et doublait $N$, la valeur limite doublerait aussi.
+
+Quelques ordres de grandeur : acier sur acier huilé, environ 0,1 ; acier sur acier sec, de 0,15 à 0,3 ; caoutchouc sur béton sec, environ 0,8.
+
+Contrairement à l'intuition, cette valeur limite ne dépend presque pas de l'aire de contact : poser une pièce sur une grande face ou sur une petite face ne change pas la force qu'il faut pour la faire glisser.
+
+Le coefficient de frottement et la relation $f \times N$ ne sont au programme de physique-chimie d'aucune classe de la voie générale ni de la série STI2D : on s'en sert ici comme d'une règle de proportionnalité. Ils sont étudiés en Terminale dans la spécialité sciences de l'ingénieur, puis après le bac, en statique du solide (BUT).
+:::
+
+::: niveau Première
+Charles-Augustin de Coulomb a établi expérimentalement, à la fin du XVIIIe siècle, que cette valeur limite vaut $f \times N$ : elle est proportionnelle à la norme de la composante normale. Le nombre $f$ est le **coefficient de frottement** : il est sans unité et dépend des deux matériaux et de l'état des surfaces (sèches, huilées, rugueuses). Pour la pièce de 20 kg sur une table horizontale, $N = 20 \times 9{,}81 = 196{,}2$ N et, avec $f = 0{,}3$, la valeur limite vaut $0{,}3 \times 196{,}2 = 58{,}86$ N, soit ≈ 58,9 N.
+
+Quelques ordres de grandeur : acier sur acier huilé, environ 0,1 ; acier sur acier sec, de 0,15 à 0,3 ; caoutchouc sur béton sec, environ 0,8.
+
+Contrairement à l'intuition, cette valeur limite ne dépend pas, en première approximation, de l'aire de contact : poser une pièce sur une grande face ou sur une petite face ne change pas la force qu'il faut pour la faire glisser.
+
+Pendant le glissement, le frottement garde la valeur $f \times N$ : c'est une force d'intensité constante, comme celle dont on calcule le travail en Première sur une trajectoire rectiligne. Le coefficient $f$ lui-même n'est au programme de physique-chimie ni de la voie générale ni de la série STI2D : il est étudié en Terminale dans la spécialité sciences de l'ingénieur, puis après le bac, en statique du solide (BUT).
+:::
+
+::: niveau Terminale
 Charles-Augustin de Coulomb a établi expérimentalement, à la fin du XVIIIe siècle, que cette valeur limite vaut $f \times N$. Le nombre $f$ est le **coefficient de frottement** : il est sans unité et dépend des deux matériaux et de l'état des surfaces (sèches, huilées, rugueuses).
 
 Quelques ordres de grandeur : acier sur acier huilé, environ 0,1 ; acier sur acier sec, de 0,15 à 0,3 ; caoutchouc sur béton sec, environ 0,8.
 
 Contrairement à l'intuition, cette valeur limite ne dépend pas, en première approximation, de l'aire de contact : poser une pièce sur une grande face ou sur une petite face ne change pas la force qu'il faut pour la faire glisser.
+
+Ce modèle figure au programme de la spécialité sciences de l'ingénieur de Terminale, parmi les connaissances, sous l'intitulé « Modèle de frottement – Loi de Coulomb ». Il n'est pas au programme de physique-chimie de Terminale, ni en voie générale, où le frottement entre solides n'apparaît pas, ni en STI2D, où la force de frottement entre solides est seulement supposée constante, sans coefficient.
+:::
 
 ::: facile
 Le frottement a une valeur maximale.
@@ -51,9 +123,26 @@ La taille de la surface de contact compte peu.
 
 ## Le cône de frottement
 
-La réaction totale $R$ du contact est la somme de $N$ et de $T$. Plus $T$ est grand par rapport à $N$, plus $R$ s'incline par rapport à la perpendiculaire au contact.
+<!-- zone-niveau cone-frottement : Seconde → Terminale -->
+::: niveau Seconde
+La force du support $\vec{R}$ est la somme de $\vec{N}$ et de $\vec{T}$ : mises bout à bout, les flèches de $\vec{N}$ et de $\vec{T}$ forment avec celle de $\vec{R}$ un **triangle rectangle**, l'angle droit étant entre $\vec{N}$ et $\vec{T}$. Plus $T$ est grand par rapport à $N$, plus $\vec{R}$ penche par rapport à la perpendiculaire au contact.
+
+L'angle $\varphi$ entre $\vec{R}$ et la perpendiculaire se calcule avec la **tangente** dans ce triangle rectangle : côté opposé sur côté adjacent, $\tan \varphi = T / N$. Comme $T$ ne dépasse jamais $f \times N$, ce rapport ne dépasse jamais $f$. Pour $f = 0{,}3$, on a $\tan \varphi = 0{,}3$ à la limite, soit $\varphi \approx 16{,}7°$ (touche « tan⁻¹ » ou « arctan » de la calculatrice). Ce plus grand angle s'appelle l'**angle de frottement**.
+
+$\vec{R}$ peut pencher dans toutes les directions autour de la perpendiculaire, d'au plus ≈ 16,7° : toutes ces directions remplissent un **cône** de révolution, dont le sommet est au point de contact et l'axe la perpendiculaire.
+:::
+
+::: niveau Première
+La réaction totale est la somme vectorielle $\vec{R} = \vec{N} + \vec{T}$. Comme $\vec{N} \cdot \vec{T} = 0$, les vecteurs $\vec{N}$, $\vec{T}$ et $\vec{R}$ forment un triangle rectangle. Plus $T$ est grand par rapport à $N$, plus $\vec{R}$ s'incline par rapport à la perpendiculaire au contact.
+
+Dans ce triangle rectangle, l'angle $\varphi$ entre $\vec{R}$ et $\vec{N}$ vérifie $\tan \varphi = T / N$ (côté opposé sur côté adjacent). Le plafond $T \leq fN$ revient donc à dire que $\vec{R}$ ne peut pas s'incliner au-delà de l'angle $\varphi$ tel que $\tan \varphi = f$ : c'est l'**angle de frottement**, $\varphi \approx 16{,}7°$ pour $f = 0{,}3$. Toutes les directions possibles de $\vec{R}$ forment un **cône** autour de la perpendiculaire.
+:::
+
+::: niveau Terminale
+La réaction totale $\vec{R}$ du contact est la somme des vecteurs $\vec{N}$ et $\vec{T}$. Plus $T$ est grand par rapport à $N$, plus $R$ s'incline par rapport à la perpendiculaire au contact.
 
 Le plafond $T \leq fN$ revient à dire que $R$ ne peut pas s'incliner au-delà d'un angle $\varphi$, l'**angle de frottement**. Toutes les directions possibles de $R$ forment un **cône** autour de la perpendiculaire.
+:::
 
 ```mermaid
 flowchart TB
@@ -83,11 +172,11 @@ L'égalité $T = f \times N$ n'est vraie qu'**à la limite du glissement**, ou p
 **Ce que cela représente.**
 
 - **Données.** Une pièce de 20 kg posée sur une table, tirée horizontalement par une force $F$, avec $f = 0{,}3$.
-- **Méthode.** La réaction normale vaut $N = 20 \times 9{,}81 = 196{,}2$ N ; le plafond vaut $f N = 0{,}3 \times 196{,}2 = 58{,}9$ N.
-- **Résultat.** Si $F \leq 58{,}9$ N, $T = F$ (droite bleue) ; si $F > 58{,}9$ N, $T = f \, N = 58{,}9$ N (palier rouge).
-- **Interprétation.** Sous 58,9 N, la pièce adhère ; au-delà, elle glisse.
+- **Méthode.** La réaction normale vaut $N = 20 \times 9{,}81 = 196{,}2$ N ; le plafond vaut $f N = 0{,}3 \times 196{,}2 = 58{,}86 \approx 58{,}9$ N.
+- **Résultat.** Si $F \leq f \, N \approx 58{,}9$ N, $T = F$ (droite bleue) ; si $F > f \, N$, $T = f \, N \approx 58{,}9$ N (palier rouge).
+- **Interprétation.** Sous ≈ 58,9 N, la pièce adhère ; au-delà, elle glisse.
 
-![Frottement T en fonction de la force de traction F, pièce de 20 kg, f = 0,3 : T = F jusqu'à 58,9 N (adhérence), puis T reste à 58,9 N (glissement)](img/frt-coulomb.svg)
+![Frottement T en fonction de la force de traction F, pièce de 20 kg, f = 0,3 : T = F jusqu'à ≈ 58,9 N (adhérence), puis T reste à ≈ 58,9 N (glissement)](img/frt-coulomb.svg)
 
 ## L'angle de frottement
 
@@ -100,9 +189,9 @@ $$\tan \varphi = \frac{T}{N} = f$$
 - **Données.** Le triangle rectangle formé par $N$, $T$ et $R$, et le coefficient de frottement $f$.
 - **Méthode.** Côté opposé sur côté adjacent, comme en [trigonométrie](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) : $\tan \varphi = T / N$.
 - **Résultat.** À la limite, ce rapport vaut $f$ : pour $f = 0{,}3$, $\varphi = \arctan 0{,}3 \approx 16{,}7°$.
-- **Interprétation.** La réaction totale ne peut pas s'écarter de plus de 16,7° de la perpendiculaire au contact.
+- **Interprétation.** La réaction totale ne peut pas s'écarter de plus de ≈ 16,7° de la perpendiculaire au contact.
 
-![Le cône de frottement de demi-angle φ autour de la perpendiculaire au contact : la réaction totale R = N + T reste dans le cône tant que la pièce adhère ; f = 0,3 donne φ = 16,7°](img/frt-cone.svg)
+![Le cône de frottement de demi-angle φ autour de la perpendiculaire au contact : la réaction totale R = N + T reste dans le cône tant que la pièce adhère ; f = 0,3 donne φ ≈ 16,7°](img/frt-cone.svg)
 
 ## Le glissement sur un plan incliné
 
@@ -152,7 +241,7 @@ $$f = \frac{\sin 17°}{\cos 17°} = \tan 17° \approx 0{,}31$$
 
 L'angle de frottement vaut donc $\varphi = 17°$. La masse de la pièce n'intervient pas : une pièce deux fois plus lourde glisserait au même angle.
 
-![Fraction du poids en fonction de l'angle α : sin α (ce qui entraîne) croise f cos α (ce qui retient) à α = 17°, d'où f = tan 17° = 0,31](img/frt-graphe-ex.svg)
+![Fraction du poids en fonction de l'angle α : sin α (ce qui entraîne) croise f cos α (ce qui retient) à α = 17°, d'où f = tan 17° ≈ 0,31](img/frt-graphe-ex.svg)
 
 **Sur le graphe.**
 
@@ -191,13 +280,15 @@ Une pièce de 20 kg repose sur une table horizontale. Le coefficient de frotteme
 
    $$T_{\max} = f \times N = 0{,}3 \times 196{,}2 = 58{,}86 \approx 58{,}9 \text{ N}$$
 
-   Il faut dépasser **58,9 N** pour faire glisser la pièce.
+   Il faut dépasser **≈ 58,9 N** pour faire glisser la pièce.
 
-3. Avec 40 N, on reste sous la valeur limite : la pièce ne bouge pas, et le frottement compense exactement la traction, $T = 40$ N, et non 58,9 N.
+3. Avec 40 N, on reste sous la valeur limite : la pièce ne bouge pas, et le frottement compense exactement la traction, $T = 40$ N, et non ≈ 58,9 N.
 
 ::: demonstration
 
 **Données.** $m = 20$ kg ; $g = 9{,}81$ N/kg ; $f = 0{,}3$ ; traction $F = 40$ N.
+
+**Raisonnement.** Démonstration directe : des données à la condition d'adhérence, par le principe d'inertie et le modèle de Coulomb.
 
 **Système.** La pièce, dans le référentiel terrestre. **Forces.** Poids $\vec{P}$, traction $\vec{F}$ horizontale, réaction de la table $\vec{R} = \vec{N} + \vec{T}$.
 
@@ -236,16 +327,23 @@ La pièce adhère si et seulement si $F \leq f \, m \, g = 58{,}86$ N.
 :::
 
 ```python run
-m, g, f = 20, 9.81, 0.3
-N = m * g
-T_max = f * N
-print(f"N = {N:.1f} N ; T_max = {T_max:.2f} N")
-for F in (40, 58, 60):
-    etat = "adhère, T = F" if F <= T_max else "glisse, T = f N"
-    print(f"F = {F} N : la pièce {etat}")
+MASS = 20  # kg
+GRAVITY = 9.81  # N/kg
+FRICTION_COEFFICIENT = 0.3
+PULLING_FORCES = (40, 58, 60)  # N
+
+normal_force = MASS * GRAVITY
+max_friction = FRICTION_COEFFICIENT * normal_force
+print(f"N = {normal_force:.1f} N ; T_max = {max_friction:.2f} N")
+for pulling_force in PULLING_FORCES:
+    if pulling_force <= max_friction:
+        state = "adhère, T = F"
+    else:
+        state = "glisse, T = f N"
+    print(f"F = {pulling_force} N : la pièce {state}")
 ```
 
-![Pièce de 20 kg à la limite du glissement, échelle 1 cm pour 25 N : F = 58,9 N, T = 58,9 N, N = P = 196,2 N ; la réaction totale R est sur le bord du cône de 16,7°](img/frt-graphe-ex1.svg)
+![Pièce de 20 kg à la limite du glissement, échelle 1 cm pour 25 N : F ≈ 58,9 N, T ≈ 58,9 N, N = P = 196,2 N ; la réaction totale R est sur le bord du cône de ≈ 16,7°](img/frt-graphe-ex1.svg)
 
 **Sur le schéma.**
 
@@ -267,9 +365,9 @@ Un opérateur tire une caisse de 20 kg avec une sangle qui fait un angle $\theta
 
    $$N = P - F \sin 30° = 196{,}2 - 100 \times 0{,}5 = 146{,}2 \text{ N}$$
 
-   $$T_{\max} = 0{,}3 \times 146{,}2 = 43{,}9 \text{ N}$$
+   $$T_{\max} = 0{,}3 \times 146{,}2 = 43{,}86 \approx 43{,}9 \text{ N}$$
 
-   La composante horizontale de la traction vaut $F\cos 30° = 100 \times 0{,}866 = 86{,}6$ N, bien plus que 43,9 N : la caisse **glisse**.
+   La composante horizontale de la traction vaut $F\cos 30° \approx 100 \times 0{,}866 = 86{,}6$ N, bien plus que ≈ 43,9 N : la caisse **glisse**.
 
 2. À la limite du glissement, la composante horizontale de la traction égale la valeur limite du frottement :
 
@@ -279,15 +377,17 @@ Un opérateur tire une caisse de 20 kg avec une sangle qui fait un angle $\theta
 
    $$F \, (\cos 30° + 0{,}3 \sin 30°) = 0{,}3 \times 196{,}2$$
 
-   $$F = \frac{58{,}86}{0{,}866 + 0{,}15} = \frac{58{,}86}{1{,}016} \approx 57{,}9 \text{ N}$$
+   $$F \approx \frac{58{,}86}{0{,}866 + 0{,}15} = \frac{58{,}86}{1{,}016} \approx 57{,}9 \text{ N}$$
 
-   C'est un peu moins que les 58,9 N d'une traction horizontale.
+   C'est un peu moins que les ≈ 58,9 N d'une traction horizontale.
 
 3. La formule générale est $F = \dfrac{fP}{\cos\theta + f\sin\theta}$. Le dénominateur est le plus grand pour $\theta = \varphi$, l'angle de frottement : $\tan\varphi = 0{,}3$, soit $\varphi \approx 16{,}7°$. On obtient alors $F \approx 56{,}4$ N.
 
 ::: demonstration
 
 **Données.** $P = 196{,}2$ N ; $f = 0{,}3$ ; $\theta = 30°$ ; traction disponible 100 N.
+
+**Raisonnement.** Démonstration directe : principe d'inertie et modèle de Coulomb à la limite du glissement, puis étude du signe de la dérivée du dénominateur.
 
 **Système.** La caisse. **Forces.** $\vec{P}$, $\vec{F}$ inclinée de $\theta$ au-dessus de l'horizontale, $\vec{N}$, $\vec{T}$.
 
@@ -321,7 +421,7 @@ $$F = \frac{f\,P}{\cos\theta + f\sin\theta}$$
 
 **Application à 30°.**
 
-$$F = \frac{0{,}3 \times 196{,}2}{0{,}866 + 0{,}3 \times 0{,}5} = \frac{58{,}86}{1{,}016} = 57{,}93 \text{ N}$$
+$$F \approx \frac{0{,}3 \times 196{,}2}{0{,}866 + 0{,}3 \times 0{,}5} = \frac{58{,}86}{1{,}016} \approx 57{,}93 \text{ N}$$
 
 **Angle optimal.** $F$ est minimale quand son dénominateur est maximal.
 
@@ -335,7 +435,7 @@ $$F = \frac{0{,}3 \times 196{,}2}{0{,}866 + 0{,}3 \times 0{,}5} = \frac{58{,}86}
 
   $$D'(\theta) = -\sin\theta + f\cos\theta$$
 
-- [3] Le maximum est atteint là où la dérivée s'annule :
+- [3] On cherche où la dérivée s'annule :
 
   $$-\sin\theta + f\cos\theta = 0 \quad \text{soit} \quad \sin\theta = f\cos\theta$$
 
@@ -343,6 +443,8 @@ $$F = \frac{0{,}3 \times 196{,}2}{0{,}866 + 0{,}3 \times 0{,}5} = \frac{58{,}86}
 - [2] L'angle cherché est l'angle de frottement :
 
   $$\tan\theta = f \quad \text{soit} \quad \theta = \varphi = \arctan 0{,}3 \approx 16{,}7°$$
+
+- [3] Comme $\cos\theta > 0$, on écrit $D'(\theta) = \cos\theta \, (f - \tan\theta)$ : $D'$ est positive avant $\varphi$ et négative après. Donc $D$ croît puis décroît : son maximum est atteint en $\varphi$.
 
 - [4] On remplace $f$ par $\tan\varphi = \dfrac{\sin\varphi}{\cos\varphi}$, puis on met au même dénominateur :
 
@@ -361,32 +463,55 @@ $$F = \frac{0{,}3 \times 196{,}2}{0{,}866 + 0{,}3 \times 0{,}5} = \frac{58{,}86}
 
 Application numérique :
 
-$$F_{\min} = \frac{0{,}3 \times 196{,}2}{\sqrt{1 + 0{,}3^2}} = \frac{58{,}86}{1{,}044} = 56{,}38 \text{ N}$$
+$$F_{\min} = \frac{0{,}3 \times 196{,}2}{\sqrt{1 + 0{,}3^2}} \approx \frac{58{,}86}{1{,}044} \approx 56{,}38 \text{ N}$$
 
-**Conclusion.** 57,9 N à 30°, 56,4 N au mieux : les 100 N font glisser la caisse quel que soit l'angle.
+**Conclusion.** ≈ 57,9 N à 30°, ≈ 56,4 N au mieux : à 30°, les 100 N font glisser la caisse. Or $F$ décroît jusqu'à $\varphi$ puis croît, et $F(60°) \approx 77{,}5$ N : les 100 N la font donc glisser pour tout angle de 0° à 60°. Près de 90°, ce n'est plus vrai : $F$ tend vers $P$.
 
 :::
 
 ```python run
-from math import cos, sin, radians, degrees, atan, sqrt
-f, P = 0.3, 20 * 9.81
-F = lambda th: f * P / (cos(radians(th)) + f * sin(radians(th)))
-print(f"θ = 0° : {F(0):.2f} N ; θ = 30° : {F(30):.2f} N")
-phi = degrees(atan(f))
-print(f"minimum pour θ = {phi:.1f}° : {F(phi):.2f} N (formule : {f * P / sqrt(1 + f * f):.2f} N)")
-th = 30
-N = P - 100 * sin(radians(th))
-print(f"sangle à 100 N : N = {N:.1f} N, f N = {f * N:.1f} N, F cos θ = {100 * cos(radians(th)):.1f} N")
+from math import atan, cos, degrees, radians, sin, sqrt
+
+FRICTION_COEFFICIENT = 0.3
+WEIGHT = 20 * 9.81  # N
+STRAP_ANGLE = 30  # degrees
+STRAP_FORCE = 100  # N
+
+
+def sliding_force(angle_deg):
+    """Pull F = f P / (cos θ + f sin θ) that starts the crate sliding."""
+    angle = radians(angle_deg)
+    denominator = cos(angle) + FRICTION_COEFFICIENT * sin(angle)
+    return FRICTION_COEFFICIENT * WEIGHT / denominator
+
+
+horizontal_case = sliding_force(0)
+strap_case = sliding_force(STRAP_ANGLE)
+print(f"θ = 0° : {horizontal_case:.2f} N ; "
+      f"θ = {STRAP_ANGLE}° : {strap_case:.2f} N")
+
+friction_angle = degrees(atan(FRICTION_COEFFICIENT))
+best_case = sliding_force(friction_angle)
+formula = FRICTION_COEFFICIENT * WEIGHT / sqrt(1 + FRICTION_COEFFICIENT ** 2)
+print(f"minimum pour θ = {friction_angle:.1f}° : {best_case:.2f} N "
+      f"(formule : {formula:.2f} N)")
+
+strap_angle = radians(STRAP_ANGLE)
+normal_force = WEIGHT - STRAP_FORCE * sin(strap_angle)
+max_friction = FRICTION_COEFFICIENT * normal_force
+horizontal_pull = STRAP_FORCE * cos(strap_angle)
+print(f"sangle à {STRAP_FORCE} N : N = {normal_force:.1f} N, "
+      f"f N = {max_friction:.1f} N, F cos θ = {horizontal_pull:.1f} N")
 ```
 
-![Traction minimale F en fonction de l'angle θ de la sangle : 58,9 N à 0°, minimum 56,4 N à 16,7°, 57,9 N à 30° ; la sangle tire 100 N, au-dessus de la courbe : la caisse glisse](img/frt-graphe-ex2.svg)
+![Traction minimale F en fonction de l'angle θ de la sangle : ≈ 58,9 N à 0°, minimum ≈ 56,4 N à ≈ 16,7°, ≈ 57,9 N à 30° ; la sangle tire 100 N, au-dessus de la courbe : la caisse glisse](img/frt-graphe-ex2.svg)
 
 **Sur le graphe.**
 
-- **Courbe bleue.** C'est la traction qu'il faut pour faire glisser la caisse, selon l'angle de la sangle ; elle descend légèrement jusqu'à 16,7°, puis remonte.
-- **Au-delà de 16,7°.** On tire surtout vers le haut et plus assez vers l'avant.
-- **Droite orange.** Les 100 N sont partout au-dessus de la courbe : quel que soit l'angle, la caisse glisse.
-- **Interprétation.** Le gain du meilleur angle reste faible : 2,5 N sur 58,9 N.
+- **Courbe bleue.** C'est la traction qu'il faut pour faire glisser la caisse, selon l'angle de la sangle ; elle descend légèrement jusqu'à ≈ 16,7°, puis remonte.
+- **Au-delà de ≈ 16,7°.** On tire surtout vers le haut et plus assez vers l'avant.
+- **Droite orange.** Les 100 N sont au-dessus de la courbe sur tout le graphe : de 0° à 60°, la caisse glisse.
+- **Interprétation.** Le gain du meilleur angle reste faible : ≈ 2,5 N sur ≈ 58,9 N.
 
 ## Exercice 3 — Un bridage tenu par la seule friction (exercice pivot : montage d'usinage)
 
@@ -405,9 +530,9 @@ Le coefficient de frottement vaut 0,25 sous la bride et sur la table. Le bureau 
 
 1. La table porte le poids et l'effort de la bride :
 
-   $$N_{\text{table}} = 4 \times 9{,}81 + 500 = 39{,}2 + 500 = 539{,}2 \text{ N}$$
+   $$N_{\text{table}} = 4 \times 9{,}81 + 500 = 39{,}24 + 500 = 539{,}24 \approx 539{,}2 \text{ N}$$
 
-   $$T_{\text{table}} = 0{,}25 \times 539{,}2 = 134{,}8 \text{ N}$$
+   $$T_{\text{table}} \approx 0{,}25 \times 539{,}2 = 134{,}8 \text{ N}$$
 
 2. Sous la bride, la réaction normale vaut l'effort de serrage :
 
@@ -415,7 +540,7 @@ Le coefficient de frottement vaut 0,25 sous la bride et sur la table. Le bureau 
 
    Les deux contacts retiennent la pièce ensemble :
 
-   $$T_{\max} = 134{,}8 + 125 = 259{,}8 \text{ N}$$
+   $$T_{\max} \approx 134{,}8 + 125 = 259{,}8 \text{ N}$$
 
 3. La marge vaut :
 
@@ -427,17 +552,27 @@ Le coefficient de frottement vaut 0,25 sous la bride et sur la table. Le bureau 
 
    $$\frac{259{,}8}{200} \approx 1{,}3 < 2$$
 
-   Le bridage est **refusé**. Deux solutions : serrer plus fort (il faudrait $T_{\max} \geq 400$ N, donc environ 780 N de serrage, ce que la pièce et la bride ne supportent pas toujours), ou mieux, **ajouter une butée** en face de l'effort de coupe : l'effort passe alors par un appui, pas par le frottement.
+   Le bridage est **refusé**. Deux solutions : serrer plus fort (il faudrait $T_{\max} \geq 400$ N, donc un serrage d'au moins ≈ 780,4 N, ce que la pièce et la bride ne supportent pas toujours), ou mieux, **ajouter une butée** en face de l'effort de coupe : l'effort passe alors par un appui, pas par le frottement.
 
 ::: demonstration
 
 **Données.** $m = 4$ kg ; $S = 500$ N ; $f = 0{,}25$ sous la bride et sur la table ; $F_c = 120$ N puis 200 N ; marge exigée $k = 2$.
 
+**Raisonnement.** Démonstration directe : principe d'inertie, modèle de Coulomb sur chaque contact, puis comparaison avec la marge exigée.
+
 **Système.** La pièce. **Forces verticales.** Poids $P = 39{,}24$ N, serrage $S = 500$ N, réaction normale de la table $N_{\text{t}}$. **Forces horizontales.** Effort de coupe $F_c$, frottements $T_{\text{t}}$ (table) et $T_{\text{b}}$ (bride).
 
 **Équilibre vertical.**
 
-$$N_{\text{t}} = P + S = 39{,}24 + 500 = 539{,}24 \text{ N}$$
+$$N_{\text{t}} - P - S = 0$$
+
+On ajoute $P$ et $S$ aux deux membres :
+
+$$N_{\text{t}} = P + S$$
+
+Application numérique :
+
+$$N_{\text{t}} = 39{,}24 + 500 = 539{,}24 \text{ N}$$
 
 **Valeurs limites (Coulomb).**
 
@@ -483,31 +618,48 @@ $$S \geq \frac{1}{2} \left( \frac{k \, F_c}{f} - P \right)$$
 
 Application numérique :
 
-$$S \geq \frac{1}{2} \left( \frac{2 \times 200}{0{,}25} - 39{,}24 \right) = 780{,}4 \text{ N}$$
+$$S \geq \frac{1}{2} \left( \frac{2 \times 200}{0{,}25} - 39{,}24 \right) = 780{,}38 \approx 780{,}4 \text{ N}$$
 
-**Conclusion.** La marge vaut 2,17 sous 120 N mais 1,30 sous 200 N ; il faudrait serrer à 780 N au moins.
+**Conclusion.** La marge vaut ≈ 2,17 sous 120 N mais ≈ 1,30 sous 200 N ; il faudrait serrer à ≈ 780,4 N au moins.
 
 :::
 
 ```python run
-m, g, f, S = 4, 9.81, 0.25, 500
-P = m * g
-T_max = f * (P + S) + f * S
-print(f"T_max = {T_max:.1f} N")
-for Fc in (120, 200):
-    k = T_max / Fc
-    print(f"coupe {Fc} N : marge {k:.2f} -> {'acceptée' if k >= 2 else 'refusée'}")
-S_min = (2 * 200 / f - P) / 2
-print(f"serrage nécessaire pour une marge de 2 à 200 N : {S_min:.0f} N")
+MASS = 4  # kg
+GRAVITY = 9.81  # N/kg
+FRICTION_COEFFICIENT = 0.25
+CLAMPING_FORCE = 500  # N
+REQUIRED_MARGIN = 2
+CUTTING_FORCES = (120, 200)  # N
+
+weight = MASS * GRAVITY
+table_normal_force = weight + CLAMPING_FORCE
+table_friction = FRICTION_COEFFICIENT * table_normal_force
+clamp_friction = FRICTION_COEFFICIENT * CLAMPING_FORCE
+max_friction = table_friction + clamp_friction
+print(f"T_max = {max_friction:.1f} N")
+for cutting_force in CUTTING_FORCES:
+    margin = max_friction / cutting_force
+    if margin >= REQUIRED_MARGIN:
+        verdict = "acceptée"
+    else:
+        verdict = "refusée"
+    print(f"coupe {cutting_force} N : marge {margin:.2f} -> {verdict}")
+
+largest_cut = max(CUTTING_FORCES)
+needed_normal_sum = REQUIRED_MARGIN * largest_cut / FRICTION_COEFFICIENT
+needed_clamping = (needed_normal_sum - weight) / 2
+print(f"serrage nécessaire pour une marge de {REQUIRED_MARGIN} "
+      f"à {largest_cut} N : {needed_clamping:.1f} N")
 ```
 
-![Frottement disponible 259,8 N (134,8 N sur la table et 125 N sous la bride) comparé aux efforts de coupe : 120 N, marge 2,2 acceptée ; 200 N, marge 1,3 refusée](img/frt-graphe-ex3.svg)
+![Frottement disponible ≈ 259,8 N (≈ 134,8 N sur la table et 125 N sous la bride) comparé aux efforts de coupe : 120 N, marge ≈ 2,2 acceptée ; 200 N, marge ≈ 1,3 refusée](img/frt-graphe-ex3.svg)
 
 **Sur le graphe.**
 
-- **Barre de gauche.** Elle empile les deux frottements disponibles : 134,8 N sur la table (vert) et 125 N sous la bride (orange).
+- **Barre de gauche.** Elle empile les deux frottements disponibles : ≈ 134,8 N sur la table (vert) et 125 N sous la bride (orange).
 - **Barre bleue.** L'effort de 120 N tient moins de la moitié de la hauteur : la marge est supérieure à 2.
-- **Barre rouge.** L'effort de 200 N dépasse la moitié : la marge tombe à 1,3.
+- **Barre rouge.** L'effort de 200 N dépasse la moitié : la marge tombe à ≈ 1,3.
 - **Interprétation.** Un frottement réel varie avec l'huile de coupe et les copeaux : on ne compte jamais sur lui seul pour un effort de coupe important.
 
 # Ce qu'il faut retenir

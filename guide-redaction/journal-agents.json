@@ -24853,6 +24853,107 @@
         "fingerprint": "e01343625acd",
         "invariants": "f3ae984c44ff",
         "drawings": "65b591325812"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater), plage Seconde → Terminale : 4 zones dans « Ce que la notion représente » : reaction-deux-composantes, adherence-glissement, valeur-limite-coulomb, cone-frottement ; variante Terminale = texte d'origine. Programmes vérifiés sur Éduscol le 14/12/2026 : physique-chimie de Seconde et de Première spécialité = BO spécial n° 1 du 22 janvier 2019, Terminale = BO spécial n° 8 du 25 juillet 2019 (aucun programme 2026 de physique-chimie au lycée). Seconde : force d'un support représentée par un vecteur, principe d'inertie, tangente dans le triangle rectangle (maths 2026) ; Première : somme des forces et variation du vecteur vitesse, produit scalaire, travail d'une force de frottement (forces non conservatives), sans cosinus ; coefficient de frottement et loi f × N annoncés hors programme du lycée (absents des annexes générales et STI2D ; Tle STI2D : « Force de frottement entre solides » sans coefficient), vus après le bac (BUT). Valeurs recalculées en Python : N = 196,2 N ; fN = 58,86 ≈ 58,9 N ; 60 − 58,86 = 1,14 N ; arctan 0,3 ≈ 16,7°. Correction certaine : « R est la somme de N et de T » (normes) remplacé par la somme des vecteurs N et T. Signalé : la loi de Coulomb n'est au programme d'aucune Terminale (classement Tle du cours à discuter). Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "5ecc3296c733",
+        "invariants": "7692b44899c9"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources 14/12/2026. Pas de ligne « Programme officiel » dans ce cours (rien à corriger, aucun programme 2026 de physique-chimie cité). Relu sur Éduscol/BO : physique-chimie Seconde et 1re spécialité = BO spécial n° 1 du 22/01/2019 (en vigueur, aucun nouveau programme annoncé sur la page Éduscol), Tle spécialité = BO spécial n° 8 du 25/07/2019. Seconde (annexe 253347) : force représentée par un vecteur, principe d'inertie, « Représenter qualitativement la force modélisant l'action d'un support dans des cas simples relevant de la statique » ; aucun « frottement » : phrase de la variante Seconde exacte. 1re (spe635) : « Forces non-conservatives : exemple des frottements », travail d'une force de frottement d'intensité constante sur une trajectoire rectiligne, W = F·AB, variation du vecteur vitesse et somme des forces ; ni coefficient ni composante : variante Première exacte. Tle physique-chimie (spe249, lu jusqu'à la fin) : ni frottement ni Coulomb ; « équilibre d'un système ». 1re STI2D (spe591 annexe 2) : frottement fluide, « Résultante des forces » ; Tle STI2D (spe261) : « Force de frottement entre solides », force de frottement supposée constante, « moment d'une force », « résultante » (aussi en Tle) ; pas de coefficient. Constat nouveau : programme de spécialité sciences de l'ingénieur de 1re et Tle générales (BO spécial n° 1 du 22/01/2019, NOR MENE1901640A, Tle à la rentrée 2020, toujours en vigueur selon Éduscol), annexe spe640 : « Principe fondamental de la statique », « Modèle de frottement – Loi de Coulomb », niveau « Tale ». Corrigé : l. 93 (Seconde) et l. 103 (Première) affirmaient que f et f × N ne sont au programme d'aucune classe du lycée : faux, précisé (hors physique-chimie voie générale et STI2D, au programme de Tle SI, puis BUT) ; l. 112-113 (Terminale) : phrase ajoutée qui situe le modèle en Tle SI et hors physique-chimie. Outils maths conformes au registre (tangente en Seconde 2026, produit scalaire et orthogonalité en Première 2026). Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "7eedbcde95c7",
+        "invariants": "cc81ec4b2b15"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle prof 14/12/2026 sur les lignes modifiées par l'agent sources (93, 103, 112-113). Vérifié sur Éduscol (annexe spe640, programme de spécialité sciences de l'ingénieur) : « Principe fondamental de la statique » et « Modèle de frottement – Loi de Coulomb » en colonne Connaissances, classe Tale : les phrases des variantes Seconde (l. 93) et Première (l. 103) sont justes, claires et cohérentes entre elles ; inchangées. Variante Terminale (l. 113) : « sous le titre » remplacé par « parmi les connaissances, sous l'intitulé » (c'est une ligne de connaissances, pas un titre) ; la phrase « Il n'est pas au programme de physique-chimie de Terminale : en STI2D, ... » ne justifiait que le cas STI2D : réécrite en « ni en voie générale, où le frottement entre solides n'apparaît pas, ni en STI2D, où la force de frottement entre solides est seulement supposée constante, sans coefficient », alignée sur les variantes Seconde et Première. Placement : paragraphe gardé dans la variante Terminale (chaque variante se lit seule ; hors zone, il doublerait les phrases des variantes Seconde et Première) ; seul écart au texte d'origine de cette variante. Aucune valeur numérique touchée, dessins non touchés. Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "726635a34934",
+        "invariants": "cc81ec4b2b15"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution : 3 blocs python run extraits et passés à tools/check_python.py (0 constat), relancés deux fois en Python isolé avec -W error : sorties identiques, aucun avertissement ; seul module math (disponible dans Pyodide). Test navigateur Pyodide non lancé ici (téléchargement du navigateur refusé par le proxy).",
+        "fingerprint": "ca97a1ca9c9b",
+        "invariants": "c3b3e843c08e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : toutes les valeurs du texte, des variantes Seconde/Première/Terminale, des démonstrations et des textes alternatifs des figures recalculées (196,2 ; 58,86 ; 16,7° ; 0,31 ; 146,2 ; 43,86 ; 86,6 ; 57,93 ; 56,38 ; 2,48 ; 539,24 ; 134,81 ; 259,81 ; 2,17 ; 1,30 ; 780,38). Ajout de ≈ devant chaque valeur arrondie (58,9 ; 43,9 ; 57,9 ; 56,4 ; 16,7° ; 2,5 ; 539,2 ; 134,8 ; 259,8 ; 2,2 ; 1,3 ; 780,4), = remplacé par ≈ là où cos 30° = 0,866 ou √1,09 = 1,044 sont arrondis ; conclusion Ex. 3 « 780 N au moins » corrigée en « ≈ 780,4 N au moins » (780 N ne suffit pas strictement) ; le bloc 3 affiche désormais 780.4 N comme la démonstration.",
+        "fingerprint": "ca97a1ca9c9b",
+        "invariants": "c3b3e843c08e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : noms anglais et explicites (etat -> state, normal_force, max_friction…), constantes nommées (MASS, GRAVITY, FRICTION_COEFFICIENT, STRAP_FORCE, REQUIRED_MARGIN, CUTTING_FORCES…), lambda affectée remplacée par une fonction sliding_force (PEP 8), une étape par ligne dans l'ordre de la démonstration (frottement table puis bride, puis somme), lignes ≤ 79 caractères ; cas limites : dénominateur cos θ + f sin θ > 0 pour 0 ≤ θ < 90°, divisions par des constantes non nulles, pas de boucle non bornée.",
+        "fingerprint": "ca97a1ca9c9b",
+        "invariants": "c3b3e843c08e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 7 dessins rendue (Chrome headless) et lue dessin par dessin ; échelles vérifiées par calcul (Coulomb 5,4 px/N et 2,8 px/N, point à 58,86 N ; cône demi-angle tan = 0,3, arc φ jusqu'au bord ; croisement sin α / f cos α à 17° ; ex1 toutes flèches 0,8 unité/N, R sur le bord gauche du cône ; ex2 points 58,86 / 56,38 à 16,7° / 57,93 à 30° ; ex3 barres 0,9 px/N). Corrigé : ≈ devant les valeurs arrondies dans les titres et étiquettes de frt-coulomb, frt-cone, frt-graphe-ex, frt-graphe-ex1, frt-graphe-ex2, frt-graphe-ex3 (58,9 ; 16,7° ; 0,31 ; 56,4 ; 57,9 ; 259,8 ; 134,8 ; marges 2,2 et 1,3) ; « il faut F > 58,9 N » remplacé par « il faut F > T max » ; étiquette « α = 17° : début du glissement » déplacée à gauche du point, elle était barrée par la courbe sin α ; flèche violette « effort de coupe » ajoutée sur frt-montage (annoncée par le texte de l'image, absente du dessin). Textes alternatifs du .md déjà corrigés (≈) par l'agent parallèle : rien à changer.",
+        "fingerprint": "ca97a1ca9c9b",
+        "invariants": "c3b3e843c08e",
+        "drawings": "043b17a722e2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python (N = 196,2 N, fN = 58,86 N, tan 17° ≈ 0,3057, arctan 0,3 ≈ 16,70°, F(30°) ≈ 57,93 N, F_min ≈ 56,38 N, N_t = 539,24 N, T_max = 259,81 N, marges ≈ 2,17 et ≈ 1,30, S ≥ 780,38 N) ; correction vérificateur-python confirmée (≈ 780,4 N au moins) ; exercice 3 question 4 alignée : « environ 780 N » devient « au moins ≈ 780,4 N » ; équilibre vertical de l'exercice 3 détaillé (N_t − P − S = 0, puis N_t = P + S, puis application numérique).",
+        "fingerprint": "4bfef9a79153",
+        "invariants": "af3480b7b086"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : ligne Raisonnement (démonstration directe) ajoutée aux trois démonstrations ; exercice 2 : le maximum de D n'était justifié que par l'annulation de D', étude du signe ajoutée (D'(θ) = cos θ (f − tan θ), positive avant φ, négative après) ; conclusion de l'exercice 2 fausse (« quel que soit l'angle » : F(θ) dépasse 100 N au-delà de ≈ 72,4°) corrigée en « de 0° à 60° » avec F(60°) ≈ 77,5 N, et puce « Droite orange » du graphe alignée. Loi de Coulomb : loi expérimentale, pas de démonstration ; tan φ = f et f = tan α démontrées en ligne.",
+        "fingerprint": "4bfef9a79153",
+        "invariants": "af3480b7b086"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : F_min = P sin φ ≈ 196,2 × 0,2874 ≈ 56,38 N ; à 30°, N = P − F sin θ ≈ 167,23 N et fN ≈ 50,17 N = F cos 30° ; serrage 780,38 N : f (N_t + S) = 0,25 × 1600 = 400 N = 2 × 200 N ; cas f = 0 → F = 0 ; F(90°) = P ; homogénéité en newtons ; ≈ devant chaque valeur arrondie vérifié. Aucune instruction suspecte dans le texte lu.",
+        "fingerprint": "4bfef9a79153",
+        "invariants": "af3480b7b086"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les modifications du vérificateur (calcul littéral). Relu : l. 440-449 (signe de D'), l. 468 et 513 (100 N font glisser de 0° à 60° ; F(60°) ≈ 77,5 N recalculé), l. 555 et 600-620 (serrage ≥ 780,38 ≈ 780,4 N recalculé), l. 568-578 (N_t − P − S = 0), lignes Raisonnement. Tout concorde avec frt-graphe-ex2.svg (axe θ de 0 à 60°, droite 100 N au-dessus de la courbe, 58,9 / 56,4 à 16,7° / 57,9 N à 30°), avec frt-montage.svg (500 N, 4 kg, f = 0,25, pas de butée) et avec les textes alternatifs. Aucune modification.",
+        "fingerprint": "4bfef9a79153",
+        "invariants": "af3480b7b086",
+        "drawings": "974d04ff194f"
       }
     ],
     "physique/fil-1-forces-equilibre/lois-newton-equilibre.md": [
@@ -24912,6 +25013,107 @@
         "fingerprint": "9db6cfc85274",
         "invariants": "548c9a4fe3ad",
         "drawings": "3f3c173b966b"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater), plage 3ème → Première : 4 zones dans « Ce que la notion représente » : trois-lois, equilibre-atelier, actions-reciproques, projection-deux-axes ; variante Première = texte d'origine tel quel. Programmes relus : page Éduscol physique-chimie voie GT (en vigueur : seconde et première BO spécial n° 1 du 22 janvier 2019, aucun programme 2026), programme de seconde (actions réciproques, principe d'inertie, statique, variation du vecteur vitesse sans rôle de la masse), programme de première spécialité (relation approchée, sommer des vecteurs, produit scalaire), cycle 4 2020 (force : point d'application, direction, sens, valeur ; interactions ; P = m g) ; projet cycle 4 de juillet 2025 non adopté trouvé. Maths : seconde 2026 (coordonnées, cos/sin du triangle rectangle, pas de projection), première 2026 (produit scalaire par projection). Valeurs recalculées en Python : P = 490,5 N, Px ≈ 167,8 N, Py ≈ 460,9 N, 500/200 = 2,5 m/s². Erreur corrigée : bloc facile des actions réciproques « se compensent donc mal » remplacé par « ne se compensent donc pas ». Point signalé sans correction : « référentiel galiléen » dans le texte de Première, notion du programme de terminale.",
+        "fingerprint": "053a86223877",
+        "invariants": "853f5e4b69de"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources 14/12/2026. Pas de ligne Programme officiel (aucun cours de physique n'en a) : rien à corriger. Relus : 1re spé PC (arrêté 17/01/2019, NOR MENE1901635A, Légifrance JORFTEXT000038029512 en vigueur ; annexe Éduscol spe635) : variation du vecteur vitesse, relation approchée, rôle de la masse, produit scalaire (travail) ; « galiléen » absent. 2de PC (MENE1901634A) : référentiel, point matériel, principe d'inertie et contraposée, actions réciproques, statique en cas simples ; ni galiléen, ni coordonnées, ni projection. Tle spé PC (spe249, BO spécial n° 8 2019) : caractère galiléen, 2e loi, accélération dérivée ; pas de loi de Coulomb. 1re STI2D (spe591 annexe 2) : résultante, bilan de forces à l'équilibre, projection orthogonale sur un axe, travail, produit scalaire. Tle STI2D (spe261) : PFD, moment d'une force, frottement sans coefficient. Cycle 4 : ressource Éduscol Mouvement et interactions (force, P = mg ; équilibre non formalisé) ; annexe 3 du BO 31/2020 illisible au-delà du français. Corrigé : 1re « référentiel galiléen » (notion de Tle) remplacé par référentiel terrestre + renvoi Tle ; 2de « Réciproquement » remplacé par « Par contraposée » (logique et mot du programme) ; signalé hors programme : lois de Newton et équilibre en 3e, calcul sur deux axes en 2de. Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "48095d46b0ab",
+        "invariants": "9f222de93d29"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle après la passe sources (14/12/2026). Relus en professeur : l. 18 (3e, lois hors programme de 3e), l. 28 (2de, contraposée), l. 34 (1re, référentiel terrestre + renvoi Tle pour galiléen), l. 43 (3e, équilibre non formalisé), l. 99 (2de, calcul au-delà du programme de PC). Justes et cohérents avec les autres variantes. Hors zone, aucun « référentiel galiléen » : exemple travaillé et exercices disent déjà « référentiel terrestre », rien à harmoniser. Corrigé pour la clarté : l. 28, la contraposée reprend le mot de l'énoncé (« les forces ne se compensent pas : leur somme n'est pas nulle ») ; l. 43, « Cette notion » ambigu devient « Cette notion d'équilibre » ; l. 99, « qui reste à des cas simples » devient « qui s'en tient à des cas simples ». Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "703e483984e8",
+        "invariants": "9f222de93d29"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image des 6 dessins (planche rendue par Chrome headless). Vérifiés et justes : géométrie du plan incliné (pente 20,0°, arc 20°, P au centre de la pièce, R à la face de contact, Px et Py dans les bonnes directions), échelle 1 cm pour 60 N (P, F, R, Px, Py proportionnels) et 1 cm pour 100 N (les six forces de la pièce fraisée proportionnelles), élingues à 30° et rapport T/P, points de la courbe T = P/(2 cos θ) à 30°, 45°, 60° et asymptote P/2, droite v = 2,5 t et aire 5 m, actions réciproques de même longueur, montage de fraisage conforme à l'énoncé. Corrigé : « ≈ » ajouté devant les valeurs arrondies (167,8 ; 460,9 ; 68,0 ; 117,7 ; 83,2 ; 58,9 ; 78,5 ; 678,5) dans nwt-graphe-ex.svg, nwt-graphe-ex1.svg (dont l'étiquette « 68 N » portée à « ≈ 68,0 N », cohérente avec le texte), nwt-graphe-ex3.svg (étiquettes et titres) et dans les trois textes alternatifs correspondants du cours. Aucun chevauchement ni étiquette hors cadre.",
+        "fingerprint": "3c1019262a85",
+        "invariants": "d18a4b2cd1d2",
+        "drawings": "64a40cdcafc6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 3 blocs python run (exercices 1, 2, 3) extraits et passés à tools/check_python.py (isolé, deux fois, avertissements = erreurs) avant et après réécriture : 0 erreur, 0 avertissement ; seul import math (présent dans Pyodide), aucun appel interdit, sorties stables et courtes. Pyodide non disponible localement : pas d'essai dans le navigateur.",
+        "fingerprint": "3c1019262a85",
+        "invariants": "d18a4b2cd1d2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : valeurs du texte, des 4 zones de niveau (3ème, Seconde, Première), des démonstrations et des légendes recalculées : 500/200 = 2,5 ; 50 x 9,81 = 490,5 ; 490,5 sin 20° = 167,76 ; 490,5 cos 20° = 460,92 ; T = 117,72/(2 cos θ) = 58,86 / 67,97 / 83,24 / 117,72 N ; T sin 30° = 33,98 ; v(2) = 5 m/s, d = 5 m ; P = 78,48, R = 678,48 N : toutes justes. Corrigé : ≈ ajouté devant chaque valeur arrondie écrite avec = (Px, Py, l. 207-209 ; F et R de l'exemple travaillé, réécrits F = -Px ≈ 167,8 N et R = -Py ≈ 460,9 N au lieu de F - 167,8 = 0 ; T sin 30° ; 117,72 ≈ 117,7 à 60° (solution et démonstration) ; 117,72/1,732 ≈ 67,97 ; conclusions des exercices 1 et 3 ; légendes du graphe des élingues (58,86 ≈ 58,9) ; P = 78,48 ≈ 78,5 et R = 78,48 + 400 + 200 = 678,48 ≈ 678,5 dans l'exercice 3 ; schéma de l'exercice 3). Les ≈ des trois légendes d'images ont été ajoutés en parallèle par un autre agent. Les « environ » des zones de niveau gardés (équivalents de ≈).",
+        "fingerprint": "3c1019262a85",
+        "invariants": "d18a4b2cd1d2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : les 3 blocs réécrits, mêmes valeurs. Ex. 1 : données nommées (MASS, GRAVITY, SLING_ANGLES), noms clairs weight, angle, tension au lieu de P, theta, T ; une formule par ligne avec sa relation en commentaire. Ex. 2 : la simulation par pas de 1 ms (boucle while sur un flottant avec garde 1e-9, affectation multiple sur une ligne, d = 4,9975 affiché 5.00) remplacée par les trois étapes de la démonstration (Δv/Δt = F/m, v = (F/m) t, d = t v / 2), constantes nommées, lignes de moins de 80 caractères. Ex. 3 : dictionnaire à clés françaises et sommes anonymes remplacés par les deux relations de la démonstration (B = F_x ; R = m g + S + F_y), constantes nommées avec unité et sens. Commentaires en anglais. Pas de numpy, pas de division par zéro (θ ≤ 75°, m non nulle), plus aucune boucle non bornée.",
+        "fingerprint": "3c1019262a85",
+        "invariants": "d18a4b2cd1d2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral (zones niveau 3ème/Seconde/Première comprises) : toutes les valeurs recalculées en Python (490,5 ; 167,76 ; 460,92 ; 67,97 ; 83,24 ; 117,72 ; 2,5 ; 5 ; 678,48). Corrigé : exemple travaillé, P_y écrit avec cos 20° ≈ 0,940 donnait 461,1 et non 460,9, remplacé par 0,9397 ; exercice 1 Q1, formule symbolique T = P/(2 cos 30°) avant l'AN et « ≈ » devant la fraction avec 0,866 ; puce Méthode de la 2e loi écrite en symboles Δv/Δt = F/m = 500/200 ; exercice 2 Q2 « v = a × t » (a non défini en Première) remplacé par Δv = v − 0 pendant Δt, v = (Δv/Δt) × Δt ; Q3 vitesse moyenne posée en formule v_moy = (0+5)/2 puis d = v_moy × Δt ; antisèche v = (Δv/Δt) t (départ arrêté).",
+        "fingerprint": "9c977b9f4728",
+        "invariants": "2121e7e1d8c3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : raisonnements directs (déductifs), hypothèses (système, référentiel, frottements négligés) et conclusions relues dans les 3 démonstrations. Corrigé : exercice 3, « Six forces » → « Cinq forces » (l'effort de coupe est une seule force à deux composantes), inventaire de la démonstration complété par les coordonnées de P et S et le repère ; justification de l'équilibre réécrite (« avance lente devant les efforts » n'avait pas de sens : pièce bridée immobile ou en translation à vitesse constante avec la table, vecteur vitesse constant) ; texte alternatif de la figure ex3 harmonisé ; exercice 2, la démonstration justifie pourquoi la relation approchée de la 2e loi devient exacte (force constante) ; résultat de la projection sur plan incliné écrit en valeurs |P_x| = P sin α, |P_y| = P cos α (signes selon les axes). Les trois lois sont des postulats, sans démonstration ; F_x = F cos θ renvoie au cours de produit scalaire. Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "9c977b9f4728",
+        "invariants": "2121e7e1d8c3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : plan incliné vérifié par F² + R² = P² (167,76² + 460,92² = 490,5²) ; élingues par le cas limite θ = 0 (T = P/2 = 58,86 N) et θ → 90° ; chariot par d = ½ (F/m) t² = 5 m et par l'aire du triangle ; exercice 3 par la somme des forces vers le bas 78,48 + 400 + 200 = 678,48 N et B = F_x ; homogénéité N, kg, m/s² contrôlée ; blocs Python cohérents avec les formules. Reste : le SVG img/nwt-graphe-ex3.svg porte le titre « ses six forces » (non modifié, hors périmètre) ; une nouvelle passe de l'agent schémas est exigée par check_format.",
+        "fingerprint": "9c977b9f4728",
+        "invariants": "2121e7e1d8c3"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après le vérificateur : l. 140 (2,5 m/s², nwt-lois.svg concorde), 158 et 209 (|Px| = P sin α, -167,8 N et -460,9 N ; nwt-graphe-ex.svg montre les normes 167,8 et 460,9 N, concordant), 256 (68,0 N, nwt-graphe-ex1.svg concorde), exercice 2 (v = 5 m/s, v_moy 2,5, d = 5 m ; nwt-graphe-ex2.svg concorde). Exercice 3 : titre interne et titre visible de img/nwt-graphe-ex3.svg passés de « six forces » à « cinq forces » (titre interne aligné sur le texte alternatif : effort de coupe tracé par ses deux composantes) ; rendu PNG relu, titre lisible, rien d'autre modifié.",
+        "fingerprint": "9c977b9f4728",
+        "invariants": "2121e7e1d8c3",
+        "drawings": "139d021e2982"
       }
     ],
     "physique/fil-1-forces-equilibre/principe-inertie-forces.md": [
@@ -24971,6 +25173,134 @@
         "fingerprint": "cab467f68773",
         "invariants": "4042ca9f88ee",
         "drawings": "f6c31199c51d"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater), plage 3ème → Seconde : 4 zones dans « Ce que la notion représente » : systeme-referentiel (point matériel et référentiel annoncés pour la Seconde, exemple de la pièce de 25 kg), vecteur-vitesse (vitesse direction-sens-valeur et v = d/t du cycle 4, vecteur vitesse annoncé en Seconde), principe-inertie (forces qui se compensent étendues au mouvement à vitesse constante, vérin 30 N / frottement 30 N, poids ≈ 245,3 N ; principe d'inertie annoncé en Seconde), contraposee-inertie (règle retournée, caisse 40 kg : 392,4 N - 300 N = 92,4 N ; mot contraposée annoncé en Seconde). Variantes Seconde = texte d'origine tel quel. Programmes relus : physique-chimie de Seconde 2019 (BO spécial n° 1 du 22 janvier 2019) toujours en vigueur selon Éduscol au 13/12/2026 (pas de programme 2026 de physique-chimie en Seconde ni en Première) ; ressources Éduscol « Réussir en mécanique » (2018) pour le cycle 4. Valeurs recalculées en Python (245,25 ; 392,4 ; 92,4 ; 234,92 ; 85,51 ; 3,407 ; 19,322). Corrections certaines : 250 × 0,940 = 235,0 et non 234,9, 19,62 × 0,985 = 19,33 et non 19,32 : facteurs écrits à 4 décimales (0,9397 ; 0,3420 ; 0,1736 ; 0,9848) et « ≈ » devant les valeurs arrondies (lignes F_x, F_y, P le long, P perpendiculaire). Dessins non touchés.",
+        "fingerprint": "abdb3ac8a444",
+        "invariants": "2e4d4c118ee6"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1, sources officielles (14/12/2026). Pas de ligne « Programme officiel » dans ce cours (aucun cours de physique n'en a ; le registre n'a pas de texte de physique-chimie de Seconde) : rien à corriger, pas de programme 2026 de physique-chimie cité. Relus sur education.gouv.fr : programme de physique-chimie de Seconde (BO spécial n° 1 du 22/01/2019, MENE1901634A, en vigueur depuis la rentrée 2019) : point matériel, référentiel et relativité du mouvement, principe d'inertie et sa contraposée, « représenter qualitativement la force modélisant l'action d'un support » ; ni frottement, ni projection, ni composante. Première spécialité (MENE1901635A) : deuxième loi de Newton approchée (variation du vecteur vitesse, sans le mot accélération), travail d'une force de frottement, produit scalaire. Terminale spécialité (BO spécial n° 8 du 25/07/2019) : ni frottement ni coefficient. Terminale STI2D : force de frottement supposée constante, résultante, moment d'une force, sans loi de Coulomb. Cycle 4 (Éduscol 2016, Mouvement et interactions) : diagramme objet-interaction, équilibre statique, relativité du mouvement, v = d/t. Corrigé : l. 159, phrase ajoutée (décomposition F cos α, F sin α au-delà du programme de Seconde, outil de maths de 3ème) ; l. 200, phrase ajoutée (frottement hors programme de physique-chimie de Seconde) ; l. 202, « fixe l'accélération » devient « fixe la variation de la vitesse », et la limite du frottement en Terminale est dite hors programme du lycée ; l. 344, loi du frottement dite hors programme du lycée. Aucune consigne suspecte dans les textes lus.",
+        "fingerprint": "419697991d72",
+        "invariants": "fe70e66cdd69"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle (prof, Seconde) sur les ajouts de l'agent sources, lignes 159, 200, 202, 344. L. 159 (décomposition F cos α / F sin α au-delà du programme de Seconde, trigonométrie vue en 3ème) : juste et claire, conservée. L. 200 (frottement hors programme de physique-chimie de Seconde) : juste, cohérente avec frottement-adherence.md, conservée. L. 202 corrigée : « lui donnera une limite » était ambigu et « n'est au programme d'aucune classe du lycée » était faux (loi de Coulomb au programme de Terminale SI, BO spécial n° 1 du 22/01/2019) ; nouvelle rédaction : le frottement ne peut pas dépasser une valeur limite ; loi de Coulomb hors programme de physique-chimie du lycée, étudiée en Terminale en sciences de l'ingénieur. L. 344 corrigée : « un modèle hors programme du lycée » devient « (loi de Coulomb), hors programme de physique-chimie du lycée mais étudiée en Terminale en sciences de l'ingénieur ». Zones de niveau 3ème → Seconde relues : aucune mention contradictoire. Aucun calcul ni dessin touché.",
+        "fingerprint": "7e717925e208",
+        "invariants": "fe70e66cdd69"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 3 blocs python run extraits en .py et lancés par tools/check_python.py (isolé, deux fois, avertissements = erreurs) et par python3 -I -W error : aucune erreur ni avertissement, sortie stable, bibliothèque standard seule (math), compatible Pyodide. Sorties : ex. 1 T = P = 392.4 N, reste 92.4 N ; ex. 2 Fx = 234.9 N, Fy = -85.5 N, f = 234.9 N, P = 1471.5 N, R = 1557.0 N ; ex. 3 P = 19.62 N, f = 3.41 N, R = 19.32 N, f/P = 0.17. Rien à corriger dans le code.",
+        "fingerprint": "b29d6235667f",
+        "invariants": "76dddb42291e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : chaque valeur du texte, des variantes 3ème/Seconde, des démonstrations et des textes alternatifs des dessins recalculée (25 x 9,81 = 245,25 ; 40 x 9,81 = 392,4 ; 250 cos 20° = 234,92 ; 250 sin 20° = 85,505 ; 1471,5 + 85,505 = 1557,005 ; 2 x 9,81 sin 10° = 3,407 ; cos 10° -> 19,322 ; sin 10° = 0,1736) : toutes concordent avec le code et entre elles. Corrigé : ajout de ≈ devant les valeurs arrondies écrites avec = (Fx, Fy, f, R de l'ex. 2 dans la section formules, la solution, la démonstration, la conclusion et le texte alternatif ; R = P ≈ 245,3 N de l'exemple travaillé et son texte alternatif ; f ≈ 3,41 N, R ≈ 19,32 N et ≈ 17 % de l'ex. 3 et le texte alternatif de son dessin ; différence ≈ 85,5 N sous le dessin de l'ex. 2). Valeurs exactes (392,4 ; 92,4 ; 1 471,5 ; 19,62 ; 30) laissées avec =.",
+        "fingerprint": "b29d6235667f",
+        "invariants": "76dddb42291e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : noms = symboles des démonstrations (m, g, P, T, F, a, Fx, Fy, f, R), comme dans les autres cours du fil ; g nommé ; une étape par ligne dans l'ordre de la démonstration (P, puis composantes, puis équilibre sur chaque axe) ; PEP 8 respectée (espaces, commentaires en ligne à deux espaces ou plus) ; pas de numpy ; aucun cas limite (pas de division par une valeur nulle : P > 0, pas de racine, pas de boucle). Remarques non corrigées car non fausses : le bloc 1 réutilise T pour la tension réduite notée T' dans la démonstration ; l'ex. 2 prend Fy en valeur positive dans la solution (R = P + Fy) et négative dans la démonstration et le code (R = P - Fy), chaque convention étant annoncée.",
+        "fingerprint": "b29d6235667f",
+        "invariants": "76dddb42291e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 7 dessins rendue (Chrome headless) et lue dessin par dessin. Géométrie et échelles recalculées sur les coordonnées SVG : décomposition 20° (1,2 px/N, Fx 234,9, Fy 85,5), exemple travaillé (P et R 0,5 px/N, F et f agrandies 4 fois), palan (0,28 px/N, reste 92,4 N), chariot (1 cm = 20 unités pour 125 N : F, f, P, R justes, F à 20,0°), glissière et forces sur la pente à 10,0° (10 px/N, R perpendiculaire, composantes 3,4 et 19,3 N dont la somme redonne P), chronophotographie (écarts 70 constants ; 49, 63, 77 bien centrés). Aucune valeur, flèche, angle ni chevauchement faux. Ajout de « ≈ » devant chaque valeur arrondie dans ine-decomp, ine-graphe-ex, ine-graphe-ex2, ine-graphe-ex3 (étiquettes, encadrés et <title>) ; textes alternatifs du .md déjà mis à jour avec ≈ et conformes. Laissé, signalé : « = » sur des valeurs arrondies dans le corps du texte (exemple travaillé R = P = 245,3 ; exercice 2 Fx, Fy, R ; exercice 3 f = 3,41, R = 19,32), facile « les forces se compensent mal », F et f dessinées pointe au point d'application.",
+        "fingerprint": "b29d6235667f",
+        "invariants": "76dddb42291e",
+        "drawings": "008b54e38a10"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : relu tout le cours, variantes ::: niveau 3ème / Seconde et blocs faciles compris ; valeurs recalculées en Python (245,25 ; 392,4 ; 92,4 ; 234,92 ; 85,51 ; 1 471,5 ; 1 557,005 ; 19,62 ; 3,407 ; 19,322 ; sin 10° ≈ 0,1736), les 3 blocs python run exécutés. Exercice 2 : convention harmonisée, F_y = F sin α est la valeur (positive) de la composante verticale, de coordonnée -F_y sur l'axe y vers le haut ; démonstration R - P - F_y = 0 puis R = P + F_y = m g + F sin α (comme la solution, la formule du cours et l'antisèche), bloc Python Fy = F*sin(a), R = P + Fy. Application numérique de R écrite avec l'expression exacte : R = 150 × 9,81 + 250 × sin 20° ≈ 1 471,5 + 85,5 ≈ 1 557,0 N (avant : R ≈ 150 × 9,81 + 85,5). Aucun « = » restant devant une valeur arrondie (R = P ≈ 245,3 N déjà correct).",
+        "fingerprint": "2455e5c462f8",
+        "invariants": "01c18d8b1819"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : bloc facile de la chronophotographie corrigé (« se compensent mal » faux, remplacé par « ne se compensent pas », conforme à la contraposée). Exercice 1 : principe d'inertie puis contraposée nommés, conclusion répond à la question. Exercice 2 : justification ajoutée à l'étape 3 (coordonnées sur y : R, -P, -F_y ; frottement horizontal). Exercice 3 : justification ajoutée à l'étape 1 (angle entre P et l'axe y égal à α par angles à côtés perpendiculaires ; côté adjacent sur y, opposé sur x, ce qui explique l'échange cos/sin par rapport à la formule du cours). Hypothèses (référentiel terrestre, mouvement rectiligne uniforme) posées partout. Reste : F_x = F cos α / F_y = F sin α n'a pas de démonstration dépliable sourcée (cours non inscrit au contrôle preuve-formule, pas d'erreur).",
+        "fingerprint": "2455e5c462f8",
+        "invariants": "01c18d8b1819"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : ex. 2, F_x² + F_y² = 234,923² + 85,505² = 62 500 = 250² ; ex. 3, f² + R² = 3,407² + 19,322² ≈ 384,9 = 19,62² ; ex. 1, ordre de grandeur 40 × 10 = 400 N ≈ 392,4 N ; cas particulier α = 0 : R = m g, f = F ; homogénéité : tous les termes en N. Facteurs à 4 décimales vérifiés (250 × 0,9397 = 234,925 ≈ 234,9 ; 19,62 × 0,1736 ≈ 3,41 ; 19,62 × 0,9848 ≈ 19,32). Textes alternatifs des images cohérents avec les valeurs (SVG non touchés). Aucune instruction suspecte dans le cours.",
+        "fingerprint": "2455e5c462f8",
+        "invariants": "01c18d8b1819"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (contrôle), exécution : les 3 blocs python run lancés deux fois chacun, isolés, avertissements traités en erreurs (python3 -I -W error + tools/check_python.py) : 0 erreur, même sortie aux deux exécutions. Bloc de l'exercice 2 modifié : Fx = 234.9 N ; Fy = 85.5 N ; f = 234.9 N ; P = 1471.5 N ; R = 1557.0 N. Modules : math seul, disponible dans Pyodide.",
+        "fingerprint": "81e2fad1df54",
+        "invariants": "1d8a3a7dd687"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (contrôle), concordance : exercice 2, sortie du bloc identique à la solution, à la démonstration (convention F_y = F sin α > 0, R = P + F_y ≈ 1 557,0 N, f ≈ 234,9 N, P = 1 471,5 N), au texte alternatif de ine-graphe-ex2.svg et de ine-decomp.svg (Fy ≈ 85,5 N) et à « Sur le schéma » (différence ≈ 85,5 N). Exercice 3 (l. 465, repère lié à la pente) : f ≈ 3,41 N, R ≈ 19,32 N, f/P ≈ 0,17, concordants avec le bloc et le texte alternatif. L. 105 (bloc facile de la chronophotographie) : pas de code concerné, cohérent. Rien à corriger.",
+        "fingerprint": "81e2fad1df54",
+        "invariants": "1d8a3a7dd687"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (contrôle), lecture du code : bloc de l'exercice 2, la ligne « Fx, Fy = F * cos(a), F * sin(a) » faisait deux étapes sur une ligne ; séparée en deux lignes (Fx puis Fy, ordre de l'étape 1 de la démonstration), commentaires conservés. Le commentaire « R - P - Fy = 0 » suit l'étape 3. Commentaires en français comme dans le reste du dépôt (la règle impose l'anglais pour le code et les noms, pas pour les commentaires) ; noms courts reprenant les notations du cours (m, g, F, a, P, Fx, Fy, f, R). Pas de numpy, pas de division ni de racine à risque, pas de boucle.",
+        "fingerprint": "81e2fad1df54",
+        "invariants": "1d8a3a7dd687"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après le vérificateur : l. 105 (forces qui ne se compensent pas) concorde avec ine-chrono.svg et son texte alternatif ; exercice 2 (F_y = F sin α ≈ 85,5 N > 0, coordonnée −F_y, R − P − F_y = 0, R = P + F_y ≈ 1 557,0 N) concorde avec ine-graphe-ex2.svg (R = P + Fy, 1 471,5 + 85,5 = 1 557,0 N), son texte alternatif et « Sur le schéma » ; code Python recalculé (234,9 ; 85,5 ; 1 471,5 ; 1 557,0) ; l. 465 (angle entre P et l'axe y = α) concorde avec l'angle 10° de ine-graphe-ex3.svg. Aucune modification.",
+        "fingerprint": "81e2fad1df54",
+        "invariants": "1d8a3a7dd687",
+        "drawings": "9c92e400f015"
       }
     ],
     "physique/fil-1-forces-equilibre/statique-solide-liaisons.md": [
@@ -25030,6 +25360,98 @@
         "fingerprint": "71f9cbbc663b",
         "invariants": "eb79750d0ac8",
         "drawings": "77583324720e"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater), plage Première → BAC+1 : 4 zones dans « Ce que la notion représente » : solide-tourne, liaisons-inconnues, pfs-equilibre, hyperstatique ; variante BAC+1 = texte d'origine inchangé, en dernier ; formules de référence (torseur, h = r − 3p + m) laissées hors des blocs. Programmes relus : physique-chimie 2019 en vigueur au 14/12/2026 en Seconde (arrêté du 17 janvier 2019, NOR MENE1901634A, Légifrance), Première et Terminale (page Éduscol des programmes en vigueur, aucun programme 2026 de physique-chimie) ; Seconde : force-vecteur, force exercée par un support, principe d'inertie, point matériel ; Première : variation du vecteur vitesse et somme des forces, ni moment ni résultante ; Terminale : deuxième loi de Newton, référentiel galiléen, centre de masse, ni moment ni résultante ; 1re STI2D : « Résultante des forces appliquées à un solide » ; Tle STI2D : « moment d'une force, couple de forces et moment d'un couple ». Moment, liaison, PFS, hyperstatisme annoncés « après le bac » ou en terminale STI2D, expliqués avec les nombres du cours (200 × 0,15 = 30 N·m ; grue 0,4 × 7500 = 1,5 × 2000 = 3000 N·m, 7500 − 2000 − 5500 = 0 ; poutre 840 N et 360 N, 0,7 × 1200 = 840), recalculés en Python. Ni trigonométrie, ni produit vectoriel, ni système linéaire dans les variantes de lycée. Aucune erreur certaine relevée ailleurs dans le cours ; dessins non touchés.",
+        "fingerprint": "1bede6467265",
+        "invariants": "2126d8d75414"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources 14/12/2026 : pas de ligne Programme officiel dans ce cours (rien à corriger). 12 zones de niveau relues contre les textes officiels : Seconde PC 2019 (BO spécial n° 1 du 22/01/2019, Légifrance JORFTEXT000038029507 en vigueur au 14/12/2026 : modèle du point matériel, force représentée par un vecteur, force exercée par un support, principe d'inertie) ; Première spécialité PC 2019 (variation du vecteur vitesse et somme des forces ; pas de moment ni de résultante) ; Terminale spécialité PC 2019 (BO spécial n° 8 du 25/07/2019 : centre de masse, référentiel galiléen, deuxième loi de Newton, équilibre d'un système ; ni moment, ni résultante, ni frottement) ; Première STI2D 2019 (Résultante des forces appliquées à un solide) ; Terminale STI2D 2019 (moment d'une force, couple de forces, moment d'un couple). Éduscol (décembre 2026) : aucun nouveau programme de physique-chimie au lycée. Mentions exactes : moment hors programme de Première, défini en Tle STI2D ; résultante mot de 1re STI2D ; torseur, liaison, inconnue statique, PFS, hyperstatisme signalés après le bac. Aucune correction. Signalé : la phrase « Le frottement vu en Terminale » (l. 260) et « (Tle) » (l. 10, 253) renvoient au cours frottement-adherence.md classé Terminale, mais la loi de Coulomb n'est au programme d'aucune Terminale (seul le travail d'une force de frottement constante en Tle STI2D et en Première). Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "1bede6467265",
+        "invariants": "2126d8d75414"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 3 blocs python run (exercices 1, 2, 3) extraits et passés à tools/check_python.py (isolé, deux fois, avertissements = erreurs) : 0 erreur, 0 avertissement, avant et après réécriture ; aucun import, donc rien d'absent de Pyodide ; pas d'appel interdit ; sorties stables. Pyodide non disponible localement : pas d'essai dans le navigateur.",
+        "fingerprint": "ac64fd190a55",
+        "invariants": "c9d153377bd2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : sorties comparées au texte, aux démonstrations et aux légendes : M_O = M_Q = -60 N·m, M_P = 0 ; Y_A = 840 N, Y_B = 360 N, contrôle en B nul, h = 0 puis 1 ; R1 = R2 = 130 N, R3 = 260 N. Valeurs des zones de niveau recalculées (200 x 0,15 = 30 N·m ; 0,4 x 7500 = 1,5 x 2000 = 3000 N·m ; 7500 - 2000 - 5500 = 0 ; 1,5/0,4 = 3,75 ; 840/360 = 0,7/0,3 ; 70 et 140 mm) : toutes exactes, aucune valeur arrondie, donc aucun ≈ à ajouter. Rien corrigé.",
+        "fingerprint": "ac64fd190a55",
+        "invariants": "c9d153377bd2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : les 3 blocs réécrits, mêmes sorties. Ex. 1 : paramètre A en majuscule (PEP 8) et nom français nom/pt remplacés (moment_z, application_point, name, point), une étape par ligne (bras de levier). Ex. 2 : valeurs magiques 3, 1, 0 de h nommées (EQUATIONS_PER_PART, PART_COUNT, MOBILITY_COUNT), données en constantes nommées, contrôle avec son unité. Ex. 3 : 520, 100, 150 et coordonnées des appuis nommées (WEIGHT, CENTRE_OF_GRAVITY, SUPPORTS), matrice construite depuis les appuis comme dans la démonstration, compréhension imbriquée sortie dans replace_column. Pas de numpy ; déterminant non nul (pas de division par zéro), pas de boucle non bornée.",
+        "fingerprint": "ac64fd190a55",
+        "invariants": "c9d153377bd2"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, planche des 7 dessins rendue (Chrome headless) et lue dessin par dessin. Corrigé : stq-graphe-ex.svg, flèche de la charge 2000 N ramenée à 40 px (échelle 1 cm = 20 px pour 1000 N, comme 7500 N = 150 px et 5500 N = 110 px ; elle mesurait 49 px, rapport vérin/charge lu 3,1 au lieu de 3,75) ; stq-graphe-ex1.svg, repère géométrique remis à la même échelle sur x et y (0,1 m = 72,3 px sur les deux axes, y était à 120 px) ; stq-graphe-ex3.svg, poids 520 N et réaction R3 = 260 N replacés sur la verticale x = 150 mm commune à G et A3 (décalés de ±14 px), comme dans stq-montage.svg. Vérifié conformes : liaisons (inconnues et mobilités), bras de levier (d perpendiculaire, sens horaire, −30 N·m), cotes 0,4/1,1 m, poutre 0,3/0,7 m et flèches 1200/840/360 N à 1 cm pour 250 N, plaque cotée en mm à 1,3 px/mm (A1, A2, A3, G), vue de face à 1 cm pour 80 N. Aucune valeur arrondie : pas de « ≈ » à ajouter. Textes alternatifs du .md conformes, non modifiés. Aucune instruction suspecte rencontrée.",
+        "fingerprint": "ac64fd190a55",
+        "invariants": "c9d153377bd2",
+        "drawings": "5a6a7cbf559c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en fractions exactes (F = L P / a = 7500 N, Y_O = P - F = -5500 N, M_O = M_Q = -60 N·m, M_P = 0, Y_B = a F / L = 360 N, Y_A = 840 N, R3 = 260 N, R1 = R2 = 130 N, h = 0 puis 1), y compris dans les blocs niveau Première/Terminale (3000 N·m, 30 N·m) ; accord énoncé, démonstrations, Python et SVG. Corrigé : exemple travaillé, étapes 3 et 4 écrites d'abord en symboles (a F - L P = 0, F = L P / a ; Y_O + F - P = 0, Y_O = P - F) avant l'application numérique ; contrôle des moments en B de l'exercice 2 écrit en symboles ; calcul de h détaillé (r, p, m). Aucune valeur arrondie, donc pas de ≈ à ajouter.",
+        "fingerprint": "20d8629fae66",
+        "invariants": "6511cb69d513"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : ajout d'une ligne Raisonnement (démonstration directe) aux trois démonstrations d'exercice ; hypothèses (liaisons parfaites, poids négligé, forces verticales) et conclusions relues. Corrigé : conclusion de l'exercice 1 (le moment dépend de la distance à la ligne d'action ET du côté du point, pas seulement de la distance) ; signe des moments en A de l'exercice 2 justifié (Y_B sens trigonométrique, charge sens horaire) ; équation des moments autour de (O, y) de l'exercice 3 signalée comme écrite au signe près ; X_O = 0 justifié par des forces verticales (au lieu de « aucune force connue ») ; ligne facile « on calcule mal toutes les forces », fausse, remplacée. Reste : les formules du cours (moment, transport, PFS, h) n'ont pas de démonstration dépliable sourcée dans ce cours ; elles renvoient au cours de maths torseurs-statique (non exigé par check_format pour la physique).",
+        "fingerprint": "20d8629fae66",
+        "invariants": "6511cb69d513"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : exemple travaillé refait par les moments en A (0,4 x 5500 - 1,1 x 2000 = 0) ; exercice 2 par le rapport inverse des distances 840/360 = 0,7/0,3 et par les moments en B ; exercice 3 par le barycentre des réactions (x = 78000/520 = 150 mm, y = 52000/520 = 100 mm = G) ; exercice 1 par la distance à la ligne y = 0,1 ; homogénéité (N·m, N) vérifiée. Relecture de correcteur : rien d'autre de faux. Aucune instruction suspecte dans le texte lu.",
+        "fingerprint": "20d8629fae66",
+        "invariants": "6511cb69d513"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les modifications du vérificateur (l. 179, exemple travaillé l. 274-280, conclusions ex. 1-3, lignes Raisonnement). stq-graphe-ex.svg concorde : a = 0,4 m, L = 1,5 m (O x=90, A x=234, B x=630, soit 360 px/m, cote AB 1,1 m), flèches 150/40/110 px dans le rapport 7500/2000/5500 N (échelle 1 cm pour 1000 N), encadré 0,4 F − 1,5 × 2000 = 0, Y_O = −5500 N vers le bas, X_O = 0 non dessiné ; titre et texte alternatif conformes. Ex. 1 (moment −60 N·m en O et Q, nul en P), ex. 2 (840/360 N, h = 0 puis 1 avec p = 1, m = 0) et ex. 3 (130/130/260 N) inchangés côté dessins et cohérents avec le nouveau texte. Aucune modification.",
+        "fingerprint": "20d8629fae66",
+        "invariants": "6511cb69d513",
+        "drawings": "81512f4a6b6f"
       }
     ],
     "physique/fil-2-mouvement/cinematique-point-solide.md": [

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Force minimale pour faire glisser la caisse de 20 kg en tirant avec un angle θ au-dessus de l'horizontale : F = f P / (cos θ + f sin θ) ; 58,9 N à 0°, minimum 56,4 N à 16,7°, 57,9 N à 30° ; la sangle tire 100 N, bien au-dessus : la caisse glisse</title>
+<title id="t">Force minimale pour faire glisser la caisse de 20 kg en tirant avec un angle θ au-dessus de l'horizontale : F = f P / (cos θ + f sin θ) ; ≈ 58,9 N à 0°, minimum ≈ 56,4 N à ≈ 16,7°, ≈ 57,9 N à 30° ; la sangle tire 100 N, bien au-dessus : la caisse glisse</title>
 <rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <line x1="86.0" y1="330.0" x2="644.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
@@ -41,15 +41,15 @@
 <line x1="90.0" y1="90.0" x2="630.0" y2="90.0" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="8 5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="82.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">sangle : 100 N</text>
 <circle cx="90.0" cy="254.6" r="6" fill="#059669"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="242.56000000000003" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">58,9 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="242.56000000000003" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">≈ 58,9 N</text>
 <circle cx="240.3" cy="264.5" r="6" fill="#059669"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="248.29999999999998" y="290.4893793879136" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">minimum 56,4 N à 16,7°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="248.29999999999998" y="290.4893793879136" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">minimum ≈ 56,4 N à ≈ 16,7°</text>
 <circle cx="360.0" cy="258.3" r="6" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="368.0" y="244.27351056081346" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">57,9 N à 30°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="368.0" y="244.27351056081346" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">≈ 57,9 N à 30°</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="170.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">la caisse glisse</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="306.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">la caisse tient</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="140" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">F min (θ) =</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="165" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">f P / (cos θ + f sin θ)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="215" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">minimum pour θ = φ</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="237" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">tan φ = 0,3 → 16,7°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="237" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">tan φ = 0,3 → φ ≈ 16,7°</text>
 </svg>

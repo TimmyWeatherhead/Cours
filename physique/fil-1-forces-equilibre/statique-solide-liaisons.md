@@ -13,6 +13,28 @@ resume: On isole un solide, on modélise chaque liaison par ses inconnues statiq
 
 ## Du point matériel au solide
 
+<!-- zone-niveau solide-tourne : Première → BAC+1 -->
+::: niveau Première
+En Seconde et en Première, une action mécanique se modélise par une **force**, représentée par un vecteur : une norme en newtons (N), une direction et un sens. L'objet étudié est réduit à un **point matériel** : s'il reste immobile, la somme des vecteurs forces qu'il subit est le vecteur nul (principe d'inertie, vu en Seconde).
+
+Un vrai solide, lui, peut aussi **tourner**. Une clé posée sur un écrou reçoit deux forces de même valeur et de sens opposés, mais qui ne sont pas portées par la même droite : leur somme est le vecteur nul, et pourtant la clé tourne.
+
+Il faut donc une deuxième grandeur, qui mesure l'effet de rotation d'une force autour d'un point. Elle vaut la valeur de la force multipliée par le **bras de levier** $d$, la distance entre ce point et la droite qui porte la force. Une force de 200 N dont la droite passe à 0,15 m du point donne $200 \times 0{,}15 = 30$ N·m. Cette grandeur s'appelle le **moment** de la force : elle n'est pas au programme de physique-chimie de Première ; on la définit en terminale STI2D, puis après le bac. La somme des forces s'appelle la **résultante** $\vec{R}$, un mot du programme de première STI2D.
+
+Après le bac, la résultante et le moment calculé en un point $A$, écrits ensemble, forment le **torseur de l'action mécanique** :
+:::
+
+::: niveau Terminale
+En Terminale, le système étudié est modélisé par un **point matériel**, son centre de masse : la deuxième loi de Newton relie la somme des forces à l'accélération, et un système immobile dans un référentiel galiléen subit des forces dont la somme est le vecteur nul. Un solide réel peut aussi **tourner**.
+
+Une clé posée sur un écrou reçoit deux forces opposées, de même valeur, mais portées par deux droites parallèles décalées : leur somme est nulle, et pourtant la clé tourne. La deuxième loi de Newton ne voit pas cette rotation.
+
+Pour décrire complètement une action mécanique sur un solide, il faut donc deux grandeurs : la **résultante** $\vec{R}$, somme des forces, qui tend à le translater, et le **moment** en un point $A$, qui tend à le faire tourner autour de ce point. Dans un problème plan, le moment vaut la force multipliée par le **bras de levier** $d$, distance de $A$ à la droite d'action : 200 N à 0,15 m de $A$ donnent $200 \times 0{,}15 = 30$ N·m. Le moment d'une force est au programme de terminale STI2D, pas à celui de la spécialité physique-chimie de la voie générale ; après le bac, il devient un vecteur $\vec{M}_A$.
+
+Après le bac, ces deux vecteurs, écrits ensemble au point $A$, forment le **torseur de l'action mécanique** :
+:::
+
+::: niveau BAC+1
 Jusqu'en Terminale, on a raisonné sur des objets assimilés à des points : il suffisait que la somme des forces soit nulle. Un solide réel peut aussi **tourner**.
 
 Une clé posée sur un écrou, soumise à deux forces opposées de même valeur mais décalées, a une résultante nulle et pourtant elle tourne.
@@ -20,6 +42,7 @@ Une clé posée sur un écrou, soumise à deux forces opposées de même valeur 
 Pour décrire complètement une action mécanique sur un solide, il faut donc deux grandeurs : la **résultante** $\vec{R}$, qui tend à le translater, et le **moment** $\vec{M}_A$ en un point $A$, qui tend à le faire tourner autour de ce point.
 
 Le couple formé de ces deux vecteurs s'appelle le **torseur de l'action mécanique**, écrit au point $A$ :
+:::
 
 $$\left\{\mathcal{T}_{1 \to 2}\right\} = \left\{ \begin{array}{c} \vec{R}_{1 \to 2} \\ \vec{M}_{A,\,1 \to 2} \end{array} \right\}_A$$
 
@@ -36,12 +59,37 @@ On regroupe les 2 dans un **torseur**.
 
 ## Les liaisons et leurs inconnues statiques
 
+<!-- zone-niveau liaisons-inconnues : Première → BAC+1 -->
+::: niveau Première
+Une poutre posée sur deux supports reçoit de chacun une force de contact : c'est la « force exercée par un support » vue en Seconde. On sait souvent dans quelle direction elle agit, mais pas quelle est sa valeur : c'est une **inconnue** du problème. Dans l'exercice 2, une poutre de 1 m porte 1200 N à 0,3 m du support $A$ ; les deux inconnues sont les forces des supports, et le calcul donne 840 N en $A$ et 360 N en $B$.
+
+Après le bac, chaque contact entre deux pièces s'appelle une **liaison**, et chaque inconnue une **inconnue statique**. Une liaison empêche certains mouvements ; pour chaque mouvement empêché, elle exerce une force ou un effet de rotation dont on ne connaît pas la valeur. Dans le plan, une pièce peut faire trois mouvements : glisser selon l'axe $x$, glisser selon l'axe $y$, tourner. D'où quatre cas courants :
+
+- l'**appui ponctuel** (une pièce simplement posée) empêche seulement de glisser selon $y$ : une inconnue, la force $Y$ ;
+- la **pivot** (une charnière) empêche les deux glissements et laisse tourner : deux inconnues, les forces $X$ et $Y$ ;
+- la **glissière** (un tiroir, selon $x$) empêche de glisser selon $y$ et de tourner : deux inconnues, la force $Y$ et l'effet de rotation $M$ ;
+- l'**encastrement** (une pièce soudée) empêche tout mouvement : trois inconnues, $X$, $Y$ et $M$.
+:::
+
+::: niveau Terminale
+Un support exerce sur une pièce une force de contact dont on connaît souvent la direction, mais pas la valeur : c'est une **inconnue** du problème. Dans un repère du plan, une force inconnue a deux coordonnées, $X$ selon $x$ et $Y$ selon $y$. Dans l'exercice 2, une poutre de 1 m porte 1200 N à 0,3 m du support $A$ : les forces des supports sont inconnues, et le calcul donne 840 N en $A$ et 360 N en $B$.
+
+Après le bac, deux pièces en contact forment une **liaison**. Une liaison parfaite (sans frottement, sans jeu) transmet exactement les actions qui s'opposent aux mouvements qu'elle interdit : à chaque mouvement interdit correspond une **inconnue statique**, une force ou un moment. Dans le plan, un solide a trois mouvements possibles, deux translations et une rotation, d'où les cas courants :
+
+- l'**appui ponctuel** de normale $\vec{y}$ interdit seulement la translation selon $\vec{y}$ : une inconnue, $Y$ ;
+- la **pivot** d'axe $(O, \vec{z})$, une charnière, interdit les deux translations : deux inconnues, $X$ et $Y$, et un moment nul en $O$ ;
+- la **glissière** d'axe $\vec{x}$ interdit la translation selon $\vec{y}$ et la rotation : deux inconnues, la force $Y$ et le moment $M$ ;
+- l'**encastrement** interdit tout mouvement : trois inconnues, $X$, $Y$ et $M$.
+:::
+
+::: niveau BAC+1
 Deux pièces en contact forment une **liaison**. Une liaison parfaite (sans frottement, sans jeu) transmet exactement les actions qui s'opposent aux mouvements qu'elle interdit : à chaque mouvement interdit correspond une **inconnue statique**. Dans le plan, un solide a trois mobilités, deux translations et une rotation, d'où les cas courants :
 
 - l'**appui ponctuel** (ou appui simple) de normale $\vec{y}$ interdit seulement la translation selon $\vec{y}$ : une inconnue, $Y$ ;
 - la **pivot** d'axe $(O, \vec{z})$ interdit les deux translations : deux inconnues, $X$ et $Y$, et un moment nul en $O$ ;
 - la **glissière** d'axe $\vec{x}$ interdit la translation selon $\vec{y}$ et la rotation : deux inconnues, $Y$ et $M$ ;
 - l'**encastrement** interdit tout mouvement : trois inconnues, $X$, $Y$ et $M$.
+:::
 
 ![Les quatre liaisons planes courantes : appui ponctuel (Y), pivot (X, Y), glissière d'axe x (Y, M), encastrement (X, Y, M), avec le mouvement que chacune laisse libre](img/stq-liaisons.svg)
 
@@ -64,9 +112,28 @@ flowchart TB
     P --> R["Résoudre :<br/>3 équations en plan"]
 ```
 
+<!-- zone-niveau pfs-equilibre : Première → BAC+1 -->
+::: niveau Première
+En Seconde, le principe d'inertie dit qu'un objet immobile subit des forces dont la somme est le vecteur nul. En Première, la somme des forces est reliée à la variation du vecteur vitesse : si la vitesse ne change pas, cette somme est nulle. Pour un solide, cela ne suffit pas : il ne doit pas non plus tourner, donc les effets de rotation doivent aussi se compenser, calculés autour d'un même point.
+
+Prenons le bras de grue de l'exemple travaillé, autour de sa charnière $O$. Le vérin pousse vers le haut avec 7500 N à 0,4 m de $O$ : effet $0{,}4 \times 7500 = 3000$ N·m dans un sens. La charge tire vers le bas avec 2000 N à 1,5 m : effet $1{,}5 \times 2000 = 3000$ N·m dans l'autre sens. Les deux effets se compensent : le bras ne tourne pas. Les forces se compensent aussi : 7500 N vers le haut, $2000 + 5500 = 7500$ N vers le bas (la charge et la charnière).
+
+Après le bac, ces deux conditions réunies s'appellent le **principe fondamental de la statique** (PFS). Dans le plan, il donne trois équations : deux pour les forces (selon $x$ et selon $y$), une pour les effets de rotation.
+:::
+
+::: niveau Terminale
+En Terminale, la deuxième loi de Newton s'écrit $\sum \vec{F} = m\,\vec{a}$ dans un référentiel galiléen : un système immobile a une accélération nulle, donc $\sum \vec{F} = \vec{0}$. Cette loi décrit le mouvement du centre de masse ; pour qu'un solide ne tourne pas, il faut en plus que la somme des moments, **calculés au même point**, soit nulle.
+
+Sur le bras de grue de l'exemple travaillé, autour de la pivot $O$ : le vérin (7500 N à 0,4 m) donne $0{,}4 \times 7500 = 3000$ N·m dans un sens, la charge (2000 N à 1,5 m) donne $1{,}5 \times 2000 = 3000$ N·m dans l'autre. Les moments se compensent, et les forces aussi : $7500 - 2000 - 5500 = 0$.
+
+Après le bac, ces deux conditions forment le **principe fondamental de la statique** (PFS). En plan, il fournit trois équations scalaires : deux en résultante (sur $x$ et sur $y$), une en moment. Le moment d'une force est au programme de terminale STI2D ; le PFS est vu après le bac.
+:::
+
+::: niveau BAC+1
 Le **principe fondamental de la statique** (PFS) affirme qu'un solide en équilibre dans un référentiel galiléen est soumis à un ensemble d'actions extérieures dont le torseur somme est nul.
 
 La somme des résultantes est nulle, **et** la somme des moments en un point quelconque est nulle. En plan, cela fournit trois équations scalaires : deux en résultante, une en moment.
+:::
 
 ::: facile
 On isole la pièce.
@@ -79,7 +146,22 @@ On obtient 3 équations.
 
 ## Isostatique ou hyperstatique
 
+<!-- zone-niveau hyperstatique : Première → BAC+1 -->
+::: niveau Première
+Trois équations ne permettent de trouver que trois inconnues. La poutre de l'exercice 2, posée sur deux supports, en a trois : deux pour la charnière en $A$, une pour l'appui en $B$. Les trois équations les donnent toutes : 0 N horizontalement en $A$, 840 N en $A$ et 360 N en $B$ verticalement.
+
+Ajoutons un troisième support sous la poutre : quatre inconnues, mais toujours trois équations. Plusieurs façons de partager les 1200 N entre les trois supports vérifient alors toutes les équations ; le vrai partage dépend de la façon dont la poutre fléchit et de la hauteur exacte des supports. Après le bac, on dit que le montage est **hyperstatique**, et c'est la résistance des matériaux (RDM) qui permet de conclure. L'excédent d'inconnues s'appelle le **degré d'hyperstatisme** ; il se calcule par la formule :
+:::
+
+::: niveau Terminale
+Trois équations ne permettent de trouver que trois inconnues. La poutre de l'exercice 2 sur une pivot et un appui en a trois, $X_A$, $Y_A$ et $Y_B$ : on trouve $X_A = 0$, $Y_A = 840$ N et $Y_B = 360$ N.
+
+Avec un troisième appui, il y a quatre inconnues pour trois équations : une infinité de partages des 1200 N vérifient les équations, et la statique seule ne peut pas choisir. Le montage est alors **hyperstatique** (un mot vu après le bac) : il faudra faire intervenir les déformations de la poutre, objet de la résistance des matériaux (RDM). Le **degré d'hyperstatisme** compte l'excédent d'inconnues :
+:::
+
+::: niveau BAC+1
 Trois équations ne permettent de trouver que trois inconnues. Si le montage en comporte davantage, la statique seule ne suffit plus : le système est **hyperstatique**, et il faudra faire intervenir les déformations (c'est l'objet de la RDM). Le **degré d'hyperstatisme** compte l'excédent d'inconnues :
+:::
 
 $$h = r - 3p + m$$
 
@@ -94,7 +176,7 @@ On a 3 équations.
 On peut donc trouver 3 inconnues.
 On a juste 3 inconnues : le montage est **isostatique**.
 On a plus de 3 inconnues : il est **hyperstatique**.
-Alors on calcule mal toutes les forces.
+Pour trouver les forces, il faut aussi étudier la déformation de la pièce.
 :::
 
 # Les formules
@@ -189,13 +271,13 @@ Le bras est horizontal et immobile ; son poids est négligé devant la charge. O
 
 La charge est connue : 2000 N vers le bas. On a trois inconnues, et le PFS plan donne trois équations : le problème est isostatique.
 
-**Étape 3, écrire l'équation des moments en $O$.** On choisit $O$ parce que les deux inconnues de la pivot y passent : elles disparaissent de l'équation.
+**Étape 3, écrire l'équation des moments en $O$.** On choisit $O$ parce que les deux inconnues de la pivot y passent : elles disparaissent de l'équation. Avec $a = OA = 0{,}4$ m, $L = OB = 1{,}5$ m et $P = 2000$ N, le vérin fait tourner le bras dans le sens trigonométrique autour de $O$, la charge dans le sens horaire :
 
-$$0{,}4\,F - 1{,}5 \times 2000 = 0 \quad \Longrightarrow \quad F = \frac{3000}{0{,}4} = 7500 \text{ N}$$
+$$a\,F - L\,P = 0 \quad \Longrightarrow \quad F = \frac{L\,P}{a} = \frac{1{,}5 \times 2000}{0{,}4} = 7500 \text{ N}$$
 
-**Étape 4, écrire les équations de résultante.** Sur $\vec{x}$, aucune force connue n'a de composante : $X_O = 0$. Sur $\vec{y}$ :
+**Étape 4, écrire les équations de résultante.** Sur $\vec{x}$, le vérin et la charge sont verticaux, sans composante horizontale : $X_O = 0$. Sur $\vec{y}$ :
 
-$$Y_O + 7500 - 2000 = 0 \quad \Longrightarrow \quad Y_O = -5500 \text{ N}$$
+$$Y_O + F - P = 0 \quad \Longrightarrow \quad Y_O = P - F = 2000 - 7500 = -5500 \text{ N}$$
 
 Le signe négatif indique que l'action de la pivot est dirigée vers le bas, de valeur 5500 N.
 
@@ -251,6 +333,8 @@ Une force $\vec{R} = (600 ; 0)$ N est appliquée au point $A(0{,}2 ; 0{,}1)$, le
 
 **Données.** $\vec{R} = (600 \,;\, 0)$ N appliquée en $A(0{,}2 \,;\, 0{,}1)$, en mètres ; points $O(0 \,;\, 0)$, $Q(0{,}2 \,;\, 0)$ et $P(0{,}5 \,;\, 0{,}1)$.
 
+**Raisonnement.** Démonstration directe : des coordonnées au moment en chaque point, par l'expression plane du produit vectoriel et la formule de transport.
+
 **Formule utilisée.** Pour une force $\vec{R} = (R_x ; R_y)$ appliquée en $A$, le moment en un point $B$ vaut :
 
 $$M_B = (x_A - x_B)\,R_y - (y_A - y_B)\,R_x$$
@@ -271,19 +355,27 @@ $$M_Q = M_O + 0 = -60 \text{ N·m}$$
 
 $$M_P = (0{,}2 - 0{,}5) \times 0 - (0{,}1 - 0{,}1) \times 600 = 0$$
 
-**Conclusion.** $M_O = M_Q = -60$ N·m et $M_P = 0$ : le moment ne dépend que de la distance du point à la ligne d'action $y = 0{,}1$ (0,1 m pour $O$ et $Q$, 0 pour $P$).
+**Conclusion.** $M_O = M_Q = -60$ N·m et $M_P = 0$ : le moment dépend de la distance du point à la ligne d'action $y = 0{,}1$ (0,1 m pour $O$ et $Q$, 0 pour $P$) et du côté où il se trouve ; $O$ et $Q$, tous deux sous la ligne, ont le même moment.
 
 :::
 
 ```python run
-def moment(point, A, R):
-    """Moment en point (plan, sur z) d'une force R appliquée en A."""
-    (xb, yb), (xa, ya), (rx, ry) = point, A, R
-    return (xa - xb) * ry - (ya - yb) * rx + 0.0  # + 0.0 : pas de « -0 »
+def moment_z(point, application_point, force):
+    """Moment on z at point of a plane force applied at application_point."""
+    x_point, y_point = point
+    x_application, y_application = application_point
+    force_x, force_y = force
+    lever_x = x_application - x_point
+    lever_y = y_application - y_point
+    return lever_x * force_y - lever_y * force_x + 0.0  # + 0.0 avoids "-0.0"
 
-A, R = (0.2, 0.1), (600, 0)
-for nom, pt in (("O", (0, 0)), ("Q", (0.2, 0)), ("P", (0.5, 0.1))):
-    print(f"M_{nom} = {moment(pt, A, R):.1f} N·m")
+
+APPLICATION_POINT_A = (0.2, 0.1)   # m
+FORCE_R = (600, 0)                 # N
+POINTS = {"O": (0, 0), "Q": (0.2, 0), "P": (0.5, 0.1)}   # m
+
+for name, point in POINTS.items():
+    print(f"M_{name} = {moment_z(point, APPLICATION_POINT_A, FORCE_R):.1f} N·m")
 ```
 
 ![Repère en mètres : R = 600 N horizontale en A(0,2 ; 0,1), ligne d'action y = 0,1 ; O et Q à 0,1 m, moment − 60 N·m ; P sur la ligne d'action, moment nul](img/stq-graphe-ex1.svg)
@@ -325,6 +417,8 @@ Une poutre de 1 m repose en $A$ sur une liaison pivot et en $B$ sur un appui sim
 
 **Données.** $L = AB = 1$ m ; charge $F = 1200$ N en $C$, avec $a = AC = 0{,}3$ m.
 
+**Raisonnement.** Démonstration directe : on isole la poutre, puis le PFS en moment et en résultante donne les réactions.
+
 **Système isolé.** La poutre $AB$.
 
 **Bilan des actions extérieures.**
@@ -335,7 +429,7 @@ Une poutre de 1 m repose en $A$ sur une liaison pivot et en $B$ sur un appui sim
 
 **PFS, moments en $A$.**
 
-Chaque moment vaut la force multipliée par son bras de levier ; la charge tourne en sens horaire, elle compte négativement :
+Chaque moment vaut la force multipliée par son bras de levier ; $Y_B$ fait tourner la poutre dans le sens trigonométrique autour de $A$, la charge dans le sens horaire, son moment compte négativement :
 
 $$\sum M_A = 0 \;:\; L \, Y_B - a \, F = 0$$
 
@@ -365,22 +459,31 @@ $$Y_A = F - Y_B = 1200 - 360 = 840 \text{ N}$$
 
 **Contrôle par les moments en $B$.**
 
-$$-1 \times Y_A + 0{,}7 \times 1200 = -840 + 840 = 0 \;✓$$
+$$\sum M_B = -L\,Y_A + (L - a)\,F = -1 \times 840 + 0{,}7 \times 1200 = -840 + 840 = 0 \;✓$$
 
-**Hyperstatisme.** $h = r - 3p + m$ : deux appuis, $h = 3 - 3 = 0$ ; trois appuis, $h = 4 - 3 = 1$.
+**Hyperstatisme.** $h = r - 3p + m$ avec $p = 1$ et $m = 0$ : deux appuis, $r = 3$ et $h = 3 - 3 \times 1 + 0 = 0$ ; trois appuis, $r = 4$ et $h = 4 - 3 \times 1 + 0 = 1$.
 
 **Conclusion.** $Y_A = 840$ N et $Y_B = 360$ N ; avec un troisième appui, le montage devient hyperstatique d'ordre 1.
 
 :::
 
 ```python run
-L, a, F = 1.0, 0.3, 1200   # longueur (m), position de la charge (m), charge (N)
-Y_B = a * F / L            # moments en A
-Y_A = F - Y_B              # résultante sur y
-print(f"Y_A = {Y_A:.0f} N ; Y_B = {Y_B:.0f} N")
-print(f"contrôle, moments en B : {-L * Y_A + (L - a) * F:.1f}")
-for r in (3, 4):
-    print(f"r = {r} inconnues : h = {r - 3 * 1 + 0}")
+BEAM_LENGTH = 1.0     # L = AB, in m
+LOAD_POSITION = 0.3   # a = AC, in m
+LOAD = 1200           # F, in N
+PART_COUNT = 1        # p: the beam alone
+MOBILITY_COUNT = 0    # m: the beam does not move
+EQUATIONS_PER_PART = 3   # plane PFS: two resultants, one moment
+
+reaction_b = LOAD_POSITION * LOAD / BEAM_LENGTH   # moments at A
+reaction_a = LOAD - reaction_b                    # resultant on y
+moment_check_b = -BEAM_LENGTH * reaction_a + (BEAM_LENGTH - LOAD_POSITION) * LOAD
+print(f"Y_A = {reaction_a:.0f} N ; Y_B = {reaction_b:.0f} N")
+print(f"contrôle, moments en B : {moment_check_b:.1f} N·m")
+
+for unknown_count in (3, 4):   # r: two supports, then three
+    degree = unknown_count - EQUATIONS_PER_PART * PART_COUNT + MOBILITY_COUNT
+    print(f"r = {unknown_count} inconnues : h = {degree}")
 ```
 
 ![1. Poutre sur une pivot en A et un appui en B, charge 1200 N à 0,3 m, troisième appui en pointillés. 2. Poutre isolée, 1 cm pour 250 N : R_A = 840 N et R_B = 360 N vers le haut ; h = 0 avec deux appuis, h = 1 avec trois](img/stq-graphe-ex2.svg)
@@ -418,6 +521,8 @@ Une plaque de 300 × 200 mm, de poids 520 N, est posée sur trois appuis ponctue
 
 ::: demonstration
 
+**Raisonnement.** Démonstration directe : le PFS pour des forces parallèles à $\vec{z}$ donne un système de trois équations, résolu par combinaisons de lignes.
+
 **Système isolé.** La plaque. **Repère.** $x$ et $y$ dans le plan des appuis, en mm ; forces selon $\vec{z}$.
 
 **Données.** $P = 520$ N ; $G(150 \,;\, 100)$, $A_1(30 \,;\, 30)$, $A_2(270 \,;\, 30)$, $A_3(150 \,;\, 170)$, en mm.
@@ -432,7 +537,7 @@ $$R_1 + R_2 + R_3 - 520 = 0$$
 
 $$30\,R_1 + 30\,R_2 + 170\,R_3 - 100 \times 520 = 0$$
 
-**Moments autour de l'axe $(O, \vec{y})$** (bras de levier = abscisses) :
+**Moments autour de l'axe $(O, \vec{y})$** (bras de levier = abscisses ; l'équation est écrite au signe près, ce qui ne change pas ses solutions) :
 
 $$30\,R_1 + 270\,R_2 + 150\,R_3 - 150 \times 520 = 0$$
 
@@ -479,22 +584,35 @@ $$R_1 = 520 - 130 - 260 = 130 \text{ N}$$
 :::
 
 ```python run
-# Lignes : résultante sur z, moments autour de x, moments autour de y
-K = [[1, 1, 1],
-     [30, 30, 170],
-     [30, 270, 150]]
-b = [520, 100 * 520, 150 * 520]
+WEIGHT = 520                                      # P, in N
+CENTRE_OF_GRAVITY = (150, 100)                    # G, in mm
+SUPPORTS = [(30, 30), (270, 30), (150, 170)]      # A1, A2, A3, in mm
 
-def det3(m):
-    return (m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1])
-            - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0])
-            + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0]))
 
-D = det3(K)   # non nul : une seule solution, montage isostatique
-R = [det3([[b[i] if j == k else K[i][j] for j in range(3)] for i in range(3)]) / D
-     for k in range(3)]   # règle de Cramer
-print(f"déterminant = {D}")
-print("R1 = {:.1f} N ; R2 = {:.1f} N ; R3 = {:.1f} N".format(*R))
+def determinant_3(matrix):
+    """Determinant of a 3 x 3 matrix, expanded along the first row."""
+    (a, b, c), (d, e, f), (g, h, i) = matrix
+    return a * (e * i - f * h) - b * (d * i - f * g) + c * (d * h - e * g)
+
+
+def replace_column(matrix, column, values):
+    """Copy of matrix with the given column replaced by values."""
+    return [[values[row] if col == column else matrix[row][col]
+             for col in range(3)] for row in range(3)]
+
+
+x_g, y_g = CENTRE_OF_GRAVITY
+# Rows: resultant on z, moments about (O, x), moments about (O, y)
+coefficients = [[1, 1, 1],
+                [y for _, y in SUPPORTS],
+                [x for x, _ in SUPPORTS]]
+right_side = [WEIGHT, y_g * WEIGHT, x_g * WEIGHT]
+
+main_determinant = determinant_3(coefficients)   # not zero: one solution
+reactions = [determinant_3(replace_column(coefficients, k, right_side))
+             / main_determinant for k in range(3)]   # Cramer's rule
+print(f"déterminant = {main_determinant}")
+print("R1 = {:.1f} N ; R2 = {:.1f} N ; R3 = {:.1f} N".format(*reactions))
 ```
 
 ![1. Vue de dessus : axe A1A2 en rouge, G à 70 mm et A3 à 140 mm de cet axe ; R1 = R2 = 130 N, R3 = 260 N. 2. Vue de face à l'échelle 1 cm pour 80 N : trois réactions vers le haut, 520 N vers le bas](img/stq-graphe-ex3.svg)
