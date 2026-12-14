@@ -23,5 +23,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="182" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">p : pression (Pa)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="206" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Q : débit (m³/s)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="252" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">120 bar × 5 L/min</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="280" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">≈ 1 kW</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="280" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">= 1 kW</text>
 </svg>

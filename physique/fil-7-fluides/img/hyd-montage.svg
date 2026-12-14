@@ -25,6 +25,8 @@
 <line x1="520.0" y1="88.0" x2="520.0" y2="60.0" stroke="#2563eb" stroke-width="3"/>
 <line x1="520.0" y1="60.0" x2="650.0" y2="60.0" stroke="#2563eb" stroke-width="3"/>
 <line x1="650.0" y1="60.0" x2="650.0" y2="150.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
+<line x1="620.0" y1="285.0" x2="590.0" y2="285.0" stroke="#dc2626" stroke-width="2"/>
+<line x1="590.0" y1="285.0" x2="590.0" y2="132.0" stroke="#dc2626" stroke-width="2" marker-end="url(#ar)"/>
 <rect x="620" y="150" width="90" height="150" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
 <rect x="623" y="153" width="84" height="60" fill="#fde68a"/>
 <rect x="623" y="213" width="84" height="14" fill="#9ca3af" stroke="#1f2937" stroke-width="2"/>

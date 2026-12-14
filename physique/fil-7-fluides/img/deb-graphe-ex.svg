@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Vitesse de l'huile en fonction du diamètre de la conduite pour 15 L/min : v = 4 Q / (π D²) ; la limite de 4 m/s impose D ≥ 8,9 mm ; avec le tube commercial de diamètre 12 mm, v = 2,21 m/s</title>
+<title id="t">Vitesse de l'huile en fonction du diamètre de la conduite pour 15 L/min : v = 4 Q / (π D²) ; la limite de 4 m/s impose un diamètre d'au moins ≈ 8,9 mm ; avec le tube commercial de diamètre 12 mm, v ≈ 2,21 m/s</title>
 <rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <line x1="96.0" y1="310.0" x2="634.0" y2="310.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
@@ -33,9 +33,9 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="165.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">refoulement : 4 m/s au plus</text>
 <circle cx="181.5" cy="175.0" r="6" fill="#dc2626"/>
 <line x1="181.5" y1="175.0" x2="181.5" y2="310.0" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4 4"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="189.536" y="299.875" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">D ≥ 8,9 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="189.536" y="299.875" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">D min ≈ 8,9 mm</text>
 <circle cx="245.6" cy="235.4" r="7" fill="#059669"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="255.60000000000002" y="223.4125" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">Ø 12 : 2,21 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="255.60000000000002" y="223.4125" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">Ø 12 : ≈ 2,21 m/s</text>
 <rect x="680" y="100" width="220" height="170" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="130" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Q = 15 L/min</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="154" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">= 2,5 × 10⁻⁴ m³/s</text>
