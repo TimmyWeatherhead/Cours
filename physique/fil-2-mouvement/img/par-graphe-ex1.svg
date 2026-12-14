@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Copeau lancé horizontalement à 3 m/s depuis 1 m : sans obstacle il toucherait le sol à 1,35 m ; le carter de 0,5 m de haut placé à 1,2 m l'intercepte, car à cette distance le copeau n'est plus qu'à 0,22 m du sol</title>
+<title id="t">Copeau lancé horizontalement à 3 m/s depuis 1 m : sans obstacle il toucherait le sol à ≈ 1,35 m ; le carter de 0,5 m de haut placé à 1,2 m l'intercepte, car à cette distance le copeau n'est plus qu'à ≈ 0,22 m du sol</title>
 <rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <line x1="106.0" y1="340.0" x2="584.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
@@ -35,16 +35,16 @@
 <rect x="475.0" y="213.9" width="10" height="126.1" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="489.99999999999994" y="209.91304347826087" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">carter, 0,5 m</text>
 <circle cx="478.0" cy="285.7" r="7" fill="#dc2626"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="467.99999999999994" y="277.7321739130435" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold">impact à 0,22 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="467.99999999999994" y="277.7321739130435" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold">impact à ≈ 0,22 m</text>
 <circle cx="525.4" cy="340.0" r="5" fill="#6b7280"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="527.0666666666667" y="328.0" font-size="12" fill="#374151" text-anchor="start" font-weight="bold">1,35 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="527.0666666666667" y="328.0" font-size="12" fill="#374151" text-anchor="start" font-weight="bold">≈ 1,35 m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="125.33333333333333" y="67.65217391304344" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">fraise : v0 = 3 m/s</text>
 <rect x="650" y="70" width="250" height="280" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="102" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Équation de trajectoire</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="136" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">y = 1 − 0,545 x²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="136" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">y ≈ 1 − 0,545 x²</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="180" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">sans carter :</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="204" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">y = 0 pour x = 1,35 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="204" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">y = 0 pour x ≈ 1,35 m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="248" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">en x = 1,2 m :</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="272" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">y = 0,22 m &lt; 0,5 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="272" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">y ≈ 0,22 m &lt; 0,5 m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="300" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">le carter arrête le copeau</text>
 </svg>

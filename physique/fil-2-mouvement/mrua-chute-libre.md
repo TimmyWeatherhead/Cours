@@ -11,8 +11,32 @@ resume: Quand la variation de vitesse est la même à chaque seconde, le mouveme
 
 # Ce que la notion représente
 
+**Place dans les programmes.** En Première STI2D, l'accélération est au programme de physique-chimie : elle y est définie comme la dérivée de la vitesse par rapport au temps. Dans la voie générale, le programme de physique-chimie de Première s'en tient au vecteur variation de vitesse et à la forme approchée de la deuxième loi de Newton : ce cours y emploie en avance l'accélération et le mouvement rectiligne uniformément accéléré, que la Terminale étudie.
+
 ## Une vitesse qui varie régulièrement
 
+<!-- zone-niveau acceleration : 3ème → Première -->
+::: niveau 3ème
+Au collège, on distingue les mouvements **uniformes**, où la valeur de la vitesse reste la même, et les mouvements dont la vitesse **varie**. On s'intéresse ici à un objet qui se déplace **en ligne droite** et dont la vitesse augmente (ou diminue) **de la même quantité à chaque seconde**.
+
+Exemple du cours : un axe de machine part de l'arrêt et atteint 1 m/s en 0,2 s, en gagnant de la vitesse régulièrement. Au bout de 0,1 s, il roule à 0,5 m/s ; au bout de 0,2 s, à 1 m/s. La vitesse est proportionnelle à la durée écoulée, comme une fonction linéaire : à ce rythme, l'axe gagnerait $1 \div 0{,}2 = 5$ m/s en une seconde.
+
+Ce gain de vitesse en une seconde s'appelle l'**accélération**, notée $a$. On la calcule en divisant le gain de vitesse par la durée : $a = 1 \div 0{,}2 = 5$ mètres par seconde, par seconde, ce que l'on écrit 5 m/s². Ce n'est pas une vitesse : 5 m/s² ne veut pas dire que l'axe va à 5 m/s, mais qu'il gagne 5 m/s à chaque seconde. L'accélération, grandeur exprimée en m/s², n'est pas au programme de 3e : au lycée, elle est étudiée dès la Première en série STI2D, et en Terminale dans la voie générale.
+
+Quand l'accélération garde la même valeur pendant tout le mouvement, on dit que le mouvement est **uniformément accéléré**, ou **uniformément ralenti** si la vitesse diminue : l'axe qui freine de 1 m/s jusqu'à l'arrêt en 0,2 s perd 5 m/s à chaque seconde.
+:::
+
+::: niveau Seconde
+En Seconde, on a vu que le vecteur vitesse d'un système peut varier, en valeur ou en direction, et l'on a appris à caractériser un mouvement rectiligne **uniforme** ou **non uniforme**. On s'intéresse ici au mouvement rectiligne non uniforme le plus simple : le système, modélisé par un point, se déplace en ligne droite, et la valeur de sa vitesse augmente (ou diminue) **de la même quantité pendant chaque seconde**.
+
+Exemple du cours : un axe de machine passe de 0 à 1 m/s en 0,2 s. Entre deux instants séparés de $\Delta t = 0{,}1$ s, le vecteur variation de vitesse $\Delta\vec{v}$ est toujours le même : dirigé selon la trajectoire, dans le sens du mouvement, de valeur 0,5 m/s. En divisant la variation de la valeur de la vitesse par la durée, on obtient la variation de vitesse par seconde :
+
+$$a = \frac{\Delta v}{\Delta t} = \frac{0{,}5}{0{,}1} = 5 \text{ m/s}^2$$
+
+Cette grandeur s'appelle l'**accélération** ; elle s'exprime en mètres par seconde par seconde (m/s²). Elle n'est pas au programme de Seconde. En Première STI2D, elle est définie comme la dérivée de la vitesse par rapport au temps ; le programme de Première de la voie générale ne la nomme pas : ce cours l'emploie en avance, et la Terminale générale la définira de la même façon. Lorsque $a$ garde la même valeur pendant tout le mouvement, celui-ci est dit **rectiligne uniformément accéléré**, ou **uniformément ralenti** si la vitesse diminue.
+:::
+
+::: niveau Première
 En Seconde, on a vu que le vecteur vitesse d'un système peut varier, en valeur ou en direction. On s'intéresse ici au cas le plus simple : un système modélisé par un point se déplace **en ligne droite**, et sa vitesse augmente (ou diminue) **de la même quantité pendant chaque seconde**.
 
 On appelle **accélération** la variation de vitesse par unité de temps :
@@ -21,7 +45,8 @@ $$a = \frac{\Delta v}{\Delta t}$$
 
 Elle s'exprime en mètres par seconde par seconde, notés m/s². Une accélération de 5 m/s² signifie que la vitesse gagne 5 m/s à chaque seconde.
 
-Lorsque $a$ garde la même valeur pendant tout le mouvement, celui-ci est dit **rectiligne uniformément accéléré**, ou **uniformément ralenti** si la vitesse diminue. En Terminale, l'accélération sera définie comme la dérivée de la vitesse par rapport au temps.
+Lorsque $a$ garde la même valeur pendant tout le mouvement, celui-ci est dit **rectiligne uniformément accéléré**, ou **uniformément ralenti** si la vitesse diminue.
+:::
 
 ::: facile
 La vitesse d'un objet change.
@@ -33,11 +58,28 @@ On dit alors que le mouvement est **uniformément accéléré**.
 
 ## Pourquoi l'accélération reste constante : la deuxième loi de Newton
 
+<!-- zone-niveau deuxieme-loi : 3ème → Première -->
+::: niveau 3ème
+Au collège, chaque action exercée sur un objet est modélisée par une **force**, qui a une direction, un sens et une valeur en newtons (N). Quand les forces qui s'exercent sur un objet se compensent, sa vitesse ne change pas ; quand elles ne se compensent pas, sa vitesse change. Cette règle n'est pas au programme de 3e : elle sera énoncée en Seconde sous le nom de principe d'inertie.
+
+Isaac Newton a précisé l'idée dans sa **deuxième loi** : plus la force non compensée est grande, plus la vitesse change vite ; plus la masse de l'objet est grande, moins elle change vite. Exemple du cours (exercice 3) : une vis à billes pousse un chariot de 40 kg avec une force de 200 N, et rien ne compense cette poussée. Le chariot gagne $200 \div 40 = 5$ m/s à chaque seconde. Si la force reste la même, ce gain reste le même à chaque seconde : le mouvement est uniformément accéléré. Ce calcul n'est pas au programme de 3e : il est vu en Première, avec la deuxième loi de Newton.
+:::
+
+::: niveau Seconde
+D'après le [principe d'inertie](../fil-1-forces-equilibre/principe-inertie-forces.md) vu en Seconde, si les forces qui s'exercent sur un système se compensent, son vecteur vitesse reste constant ; si le vecteur vitesse varie, la somme des forces n'est pas nulle. La [deuxième loi de Newton](../fil-1-forces-equilibre/lois-newton-equilibre.md), étudiée en Première, va plus loin : elle relie la somme des forces à la variation du vecteur vitesse $\Delta\vec{v}$ entre deux instants voisins, et fait intervenir la masse $m$ :
+
+$$\sum \vec{F} \approx m \, \frac{\Delta \vec{v}}{\Delta t}$$
+
+Si la somme des forces est **constante** et dirigée selon la trajectoire, le vecteur $\Delta\vec{v}$ est le même pendant chaque intervalle de même durée : la vitesse varie de la même quantité à chaque seconde. Exemple du cours (exercice 3) : une vis à billes pousse un chariot de 40 kg avec une force de 200 N, seule force non compensée ; la valeur de sa vitesse augmente de $200 \div 40 = 5$ m/s à chaque seconde. Ce calcul et le rôle de la masse ne sont pas au programme de Seconde : ils sont étudiés en Première.
+:::
+
+::: niveau Première
 La [deuxième loi de Newton](../fil-1-forces-equilibre/lois-newton-equilibre.md), dans sa forme approchée vue en Première, relie la somme des forces à la variation du vecteur vitesse :
 
 $$\sum \vec{F} \approx m \, \frac{\Delta \vec{v}}{\Delta t}$$
 
 Si la somme des forces est **constante** et dirigée selon la trajectoire, la variation de vitesse par seconde est elle aussi constante : le mouvement est uniformément accéléré. C'est le cas d'un chariot de machine poussé par un moteur qui fournit un effort constant.
+:::
 
 ::: facile
 La **2e loi de Newton** relie les forces et la vitesse.
@@ -48,11 +90,30 @@ L'accélération reste la même.
 
 ## La chute libre
 
+<!-- zone-niveau chute-libre : 3ème → Première -->
+::: niveau 3ème
+Un objet qui tombe est soumis à son **poids**, l'action à distance de la Terre, de valeur $P = m \times g$, avec $g \approx 9{,}81$ N/kg en France. Lorsque l'air ne le freine presque pas, ce qui est le cas pour un objet compact qui tombe de faible hauteur, le poids est la seule action qui compte : on parle de **chute libre**. Rien ne compense le poids : la vitesse de l'objet augmente, et de la même quantité à chaque seconde, ≈ 9,81 m/s.
+
+Exemple du cours (exercice 1) : une pièce de 200 g tombe d'un établi haut de 0,80 m. Au bout de 0,1 s, elle va à 0,981 m/s ; au bout de 0,2 s, à 1,962 m/s ; elle touche le sol après ≈ 0,40 s, à ≈ 3,96 m/s. Le nombre 9,81 sert donc deux fois : en N/kg pour calculer le poids, et en m/s gagnés par seconde (m/s²) pour la vitesse. Ce lien n'est pas au programme de 3e : il sera établi en Première avec la deuxième loi de Newton.
+
+Ce gain de vitesse ne dépend pas de la masse. Une pièce de 2 kg a un poids dix fois plus grand, 19,62 N au lieu de 1,962 N, mais elle est aussi dix fois plus difficile à mettre en mouvement : elle tombe exactement comme la pièce de 200 g. Dans le vide, **tous les objets tombent de la même façon** ; une vis et un carter lâchés ensemble touchent le sol en même temps, tant que l'air ne freine ni l'un ni l'autre. Le mot « chute libre » n'est pas au programme de 3e : il est employé à partir de la Seconde.
+:::
+
+::: niveau Seconde
+Un système est en **chute libre** lorsqu'il n'est soumis qu'à son poids $\vec{P} = m \, \vec{g}$, vertical et dirigé vers le bas, avec $g \approx 9{,}81$ N/kg : les frottements de l'air sont négligeables devant le poids, ce qui est le cas pour un objet compact qui tombe de faible hauteur. D'après le principe d'inertie, le poids n'étant pas compensé, le vecteur vitesse varie : il reste vertical, vers le bas, et sa valeur augmente.
+
+Exemple du cours (exercice 1) : une pièce de 200 g tombe d'un établi haut de 0,80 m. Sur la chronophotographie, où les positions sont relevées toutes les 0,1 s, elles sont de plus en plus espacées : la pièce parcourt ≈ 0,049 m pendant le premier intervalle, puis ≈ 0,147 m, ≈ 0,245 m et ≈ 0,343 m. Le mouvement est rectiligne et non uniforme, accéléré.
+
+La deuxième loi de Newton, vue en Première, précise que la valeur de la vitesse gagne alors ≈ 9,81 m/s à chaque seconde, **quelle que soit la masse** : une pièce de 2 kg et la pièce de 200 g, lâchées ensemble, touchent le sol en même temps, après ≈ 0,40 s, tant que l'air ne freine ni l'une ni l'autre.
+:::
+
+::: niveau Première
 Un objet est en **chute libre** lorsqu'il n'est soumis qu'à son poids : les frottements de l'air sont négligeables devant le poids, ce qui est le cas pour un objet compact qui tombe de faible hauteur. La deuxième loi de Newton donne alors :
 
 $$m \, \vec{g} \approx m \, \frac{\Delta \vec{v}}{\Delta t} \quad \Longrightarrow \quad a = g \approx 9{,}81 \text{ m/s}^2$$
 
 La masse se simplifie : dans le vide, **tous les objets tombent avec la même accélération**, quelle que soit leur masse. Une vis et un carter lâchés ensemble touchent le sol en même temps, tant que l'air ne freine ni l'un ni l'autre.
+:::
 
 ::: facile
 Un objet tombe.
@@ -64,7 +125,26 @@ Dans le vide, tous les objets tombent de la même façon.
 
 ## Le profil trapézoïdal d'un axe de machine
 
+<!-- zone-niveau profil-trapezoidal : 3ème → Première -->
+::: niveau 3ème
+Sur une machine à commande numérique, un axe (le chariot qui porte la pièce ou l'outil) se déplace en trois phases. Exemple de la figure ci-dessous :
+
+1. il démarre et sa vitesse augmente régulièrement, de 0 à 1 m/s en 0,2 s ;
+2. il garde la vitesse de travail, 1 m/s, pendant 0,3 s : le mouvement est uniforme, et la relation $d = v \times \Delta t$ donne $1 \times 0{,}3 = 0{,}3$ m ;
+3. sa vitesse diminue régulièrement, de 1 m/s à l'arrêt en 0,2 s.
+
+Sur le graphique de la vitesse en fonction du temps, la montée et la descente sont des segments obliques et le palier un segment horizontal : la figure a la forme d'un **trapèze**. Pendant la montée et la descente, la vitesse varie, et $d = v \times \Delta t$ ne s'applique plus. Ce cours de Première montre que la distance parcourue est alors l'aire sous le graphique : un triangle de $0{,}2 \times 1 \div 2 = 0{,}1$ m pour chaque phase, soit $0{,}1 + 0{,}3 + 0{,}1 = 0{,}5$ m en tout. Ce calcul par l'aire n'est au programme ni de 3e ni de physique-chimie de Première.
+:::
+
+::: niveau Seconde
+Le déplacement d'un axe de machine à commande numérique enchaîne trois mouvements rectilignes : un mouvement non uniforme où la vitesse augmente régulièrement jusqu'à la vitesse de travail, un palier où le mouvement est **uniforme**, puis un mouvement non uniforme où la vitesse diminue régulièrement jusqu'à l'arrêt. Exemple de la figure ci-dessous : la vitesse monte de 0 à 1 m/s en 0,2 s, reste égale à 1 m/s pendant 0,3 s, puis redescend à 0 en 0,2 s.
+
+Sur chaque phase, la vitesse est une fonction affine du temps : le graphe de la vitesse en fonction du temps est formé de trois segments et a la forme d'un **trapèze**. Pendant le palier, l'axe parcourt $1 \times 0{,}3 = 0{,}3$ m ; ce cours de Première montre que la distance totale, 0,5 m, est l'aire de ce trapèze, un calcul qui n'est au programme ni de Seconde ni de Première.
+:::
+
+::: niveau Première
 Le déplacement d'un axe de machine à commande numérique se fait en trois phases : une accélération constante jusqu'à la vitesse de travail, un palier à vitesse constante, puis une décélération constante jusqu'à l'arrêt. Le graphe de la vitesse en fonction du temps a la forme d'un **trapèze**.
+:::
 
 ![Profil trapézoïdal d'un axe : la vitesse monte en 0,2 s jusqu'à 1 m/s, reste constante 0,3 s, puis redescend en 0,2 s ; la position décrit un arc de parabole, une droite, puis un arc de parabole jusqu'à 0,5 m](img/mru-trapeze.svg)
 
@@ -146,9 +226,13 @@ $$v_0 = 1 \text{ m/s} \qquad v = 0 \qquad a = -5 \text{ m/s}^2$$
 
 $$v^2 - v_0^2 = 2 \, a \, \Delta x$$
 
-**Étape 3, calculer la distance d'arrêt.**
+**Étape 3, calculer la distance d'arrêt.** On divise les deux membres par $2 \, a$, non nul :
 
-$$0 - 1^2 = 2 \times (-5) \times \Delta x \quad \Longrightarrow \quad \Delta x = \frac{-1}{-10} = 0{,}1 \text{ m}$$
+$$\Delta x = \frac{v^2 - v_0^2}{2 \, a}$$
+
+Application numérique :
+
+$$\Delta x = \frac{0 - 1^2}{2 \times (-5)} = \frac{-1}{-10} = 0{,}1 \text{ m}$$
 
 **Étape 4, calculer la durée.** D'après $v = v_0 + a \, t$ :
 
@@ -205,7 +289,11 @@ Une pièce compacte de 200 g glisse du bord d'un établi haut de 0,80 m et tombe
 
 ::: demonstration
 
-**Données.** $v_0 = 0$ ; $\Delta x = 0{,}80$ m ; $g = 9{,}81$ m/s².
+**Données.** $v_0 = 0$ ; $\Delta x = 0{,}80$ m ; $g = 9{,}81$ m/s² ; frottements de l'air négligés ; axe vertical orienté vers le bas, dans le référentiel terrestre.
+
+**On cherche.** La vitesse $v$ de la pièce au sol et la durée $t$ de la chute.
+
+**Raisonnement.** Démonstration directe : des données au résultat, par la deuxième loi de Newton puis les relations du mouvement uniformément accéléré.
 
 **Étape 1, accélération.** Seul le poids agit ; la deuxième loi de Newton donne :
 
@@ -256,15 +344,15 @@ print(f"vitesse au sol : {v:.2f} m/s ; durée : {t:.3f} s")
 print(f"contrôle : x = g t² / 2 = {0.5 * g * t**2:.3f} m")
 for k in range(5):
     tk = 0.1 * k
-    print(f"t = {tk:.1f} s : x = {0.5 * g * tk**2:.3f} m ; v = {g * tk:.2f} m/s")
+    print(f"t = {tk:.1f} s : x = {0.5 * g * tk**2:.3f} m ; v = {g * tk:.3f} m/s")
 ```
 
-![Chute de la pièce : positions toutes les 0,1 s de plus en plus espacées ; la vitesse est une droite de pente 9,81 m/s² qui atteint 3,96 m/s à 0,40 s ; l'aire sous la droite vaut 0,8 m](img/mru-graphe-ex1.svg)
+![Chute de la pièce : positions toutes les 0,1 s de plus en plus espacées ; la vitesse est une droite de pente 9,81 m/s² qui atteint ≈ 3,96 m/s à ≈ 0,40 s ; l'aire sous la droite vaut 0,8 m](img/mru-graphe-ex1.svg)
 
 **Sur le graphe.**
 
 - **À gauche.** Les positions relevées toutes les 0,1 s sont de plus en plus espacées : la pièce parcourt chaque intervalle plus vite que le précédent.
-- **À droite.** La vitesse croît en ligne droite, avec une pente $g$ ; l'aire orange entre 0 et 0,40 s vaut 0,8 m.
+- **À droite.** La vitesse croît en ligne droite, avec une pente $g$ ; l'aire orange entre 0 et ≈ 0,40 s vaut 0,8 m.
 - **Interprétation.** L'aire sous la courbe de vitesse redonne la hauteur de l'établi : le calcul est cohérent.
 
 ## Exercice 2 — Une course trop courte pour un palier
@@ -283,15 +371,19 @@ Un axe doit parcourir 90 mm. Son accélération et sa décélération sont limit
 
 2. Il faut 60 mm pour accélérer et autant pour s'arrêter, soit 120 mm, plus que les 90 mm disponibles. Il n'y a **pas de palier** : le profil est un triangle, l'axe accélère sur la moitié de la course puis freine aussitôt.
 
-3. L'axe accélère sur 45 mm :
+3. L'axe accélère sur la moitié de la course, $L / 2 = 45$ mm :
 
-   $$v_{\max} = \sqrt{2 \times 3 \times 0{,}045} \approx 0{,}52 \text{ m/s}$$
+   $$v_{\max} = \sqrt{2 \, a \, \frac{L}{2}} = \sqrt{2 \times 3 \times 0{,}045} \approx 0{,}52 \text{ m/s}$$
 
-   Chaque phase dure $0{,}52 / 3 \approx 0{,}173$ s ; le déplacement dure environ 0,35 s.
+   Chaque phase dure $t_1 = v_{\max} / a \approx 0{,}52 / 3 \approx 0{,}173$ s ; le déplacement dure $t = 2 \, t_1 \approx 0{,}35$ s.
 
 ::: demonstration
 
-**Données.** $v_0 = 0$ ; $v = 0{,}6$ m/s ; $a = 3$ m/s² ; course $L = 0{,}090$ m.
+**Données.** $v_0 = 0$ ; $v = 0{,}6$ m/s ; $a = 3$ m/s² ; course $L = 0{,}090$ m ; décélération de même valeur que l'accélération.
+
+**On cherche.** S'il existe un palier ; sinon, la vitesse maximale atteinte $v_{\max}$ et la durée $t$ du déplacement.
+
+**Raisonnement.** Démonstration directe : des données au résultat, par les relations du mouvement uniformément accéléré, puis comparaison avec la course.
 
 **Étape 1, distance d'accélération.** Relation sans le temps :
 
@@ -311,7 +403,7 @@ $$\Delta x = \frac{0{,}6^2}{2 \times 3} = 0{,}06 \text{ m}$$
 
 **Étape 2, comparaison.** Accélérer puis freiner demande $2 \, \Delta x = 0{,}12$ m, plus que $L = 0{,}090$ m : pas de palier.
 
-**Étape 3, vitesse maximale.** L'axe accélère sur $L / 2$ :
+**Étape 3, vitesse maximale.** L'accélération et la décélération ont la même valeur et la même variation de vitesse : elles se font sur la même distance, donc l'axe accélère sur $L / 2$ :
 
 $$v_{\max}^2 - 0 = 2 \, a \, \frac{L}{2}$$
 
@@ -333,7 +425,11 @@ $$t_1 = \frac{v_{\max}}{a}$$
 
 Le freinage dure autant que l'accélération :
 
-$$t = 2 \, t_1 = 2 \times \frac{0{,}520}{3} \approx 0{,}35 \text{ s}$$
+$$t = 2 \, t_1 = \frac{2 \, v_{\max}}{a}$$
+
+Application numérique :
+
+$$t = \frac{2 \times 0{,}520}{3} \approx 0{,}346 \text{ s}$$
 
 **Contrôle par l'aire du triangle.**
 
@@ -345,22 +441,23 @@ $$L = \frac{1}{2} \, t \, v_{\max} = \frac{1}{2} \times 0{,}346 \times 0{,}520 \
 
 ```python run
 from math import sqrt
-a, vmax, course = 3, 0.6, 0.090
-d_acc = vmax**2 / (2 * a)
+a, v_limit, stroke = 3, 0.6, 0.090
+d_acc = v_limit**2 / (2 * a)
 print(f"distance pour atteindre 0,6 m/s : {d_acc * 1000:.0f} mm ; accélérer puis freiner : {2 * d_acc * 1000:.0f} mm")
-if 2 * d_acc > course:
-    v = sqrt(2 * a * course / 2)
-    t = 2 * v / a
-    print(f"pas de palier : v max réelle = {v:.3f} m/s ; durée = {t:.3f} s")
-    print(f"contrôle, aire du triangle : {0.5 * t * v * 1000:.1f} mm")
+if 2 * d_acc > stroke:
+    v_max = sqrt(a * stroke)
+    t1 = v_max / a
+    t = 2 * t1
+    print(f"pas de palier : v max réelle = {v_max:.3f} m/s ; durée = {t:.3f} s")
+    print(f"contrôle, aire du triangle : {0.5 * t * v_max * 1000:.1f} mm")
 ```
 
-![Course de 90 mm : le trapèze prévu exigerait 120 mm ; le profil réel est un triangle qui culmine à 0,52 m/s à 0,17 s et s'arrête à 0,35 s, d'aire 90 mm](img/mru-graphe-ex2.svg)
+![Course de 90 mm : monter à 0,6 m/s puis redescendre aussitôt (triangle gris en pointillés, sommet à 0,2 s, fin à 0,4 s) exigerait déjà 120 mm ; le profil réel est un triangle qui culmine à ≈ 0,52 m/s à ≈ 0,17 s et s'arrête à ≈ 0,35 s, d'aire 90 mm](img/mru-graphe-ex2.svg)
 
 **Sur le graphe.**
 
-- **Trapèze gris.** C'est le profil prévu : il monterait jusqu'à la vitesse maximale, en rouge, mais son aire dépasserait la course.
-- **Triangle bleu.** C'est le profil réel : il culmine à 0,52 m/s, et son aire orange vaut exactement 90 mm.
+- **Triangle gris.** C'est le plus court profil qui atteint la vitesse maximale, en rouge : 0,6 m/s à 0,2 s, puis l'arrêt à 0,4 s, sans palier. Son aire, 120 mm, dépasse déjà la course.
+- **Triangle bleu.** C'est le profil réel : il culmine à ≈ 0,52 m/s, et son aire orange vaut exactement 90 mm.
 - **Interprétation.** Sur une course trop courte, l'axe n'atteint jamais sa vitesse maximale : il accélère puis freine aussitôt.
 
 ## Exercice 3 — Le déplacement d'un axe de machine (exercice pivot : usinage)
@@ -376,19 +473,23 @@ L'axe X d'une machine à commande numérique déplace un chariot qui, avec sa pi
 
 **Solution**
 
-1. La durée de l'accélération est $t_1 = 1 / 5 = 0{,}2$ s, et la distance parcourue vaut :
+1. La durée de l'accélération est $t_1 = v / a = 1 / 5 = 0{,}2$ s, et la distance parcourue vaut :
 
-   $$d_1 = \frac{1}{2} \times 5 \times 0{,}2^2 = 0{,}1 \text{ m} = 100 \text{ mm}$$
+   $$d_1 = \frac{1}{2} \, a \, t_1^2 = \frac{1}{2} \times 5 \times 0{,}2^2 = 0{,}1 \text{ m} = 100 \text{ mm}$$
 
-2. La décélération, symétrique, consomme aussi 100 mm. Il reste $300 - 100 - 100 = 100$ mm pour le palier, parcourus à 1 m/s en 0,1 s.
+2. La décélération, symétrique, consomme aussi 100 mm. Il reste $d_2 = L - 2 \, d_1 = 300 - 2 \times 100 = 100$ mm pour le palier, parcourus à 1 m/s en $t_2 = d_2 / v = 0{,}1 / 1 = 0{,}1$ s.
 
-3. La durée totale vaut $0{,}2 + 0{,}1 + 0{,}2 = 0{,}5$ s.
+3. La durée totale vaut $t = 2 \, t_1 + t_2 = 0{,}2 + 0{,}1 + 0{,}2 = 0{,}5$ s.
 
 4. Pendant l'accélération, d'après la deuxième loi de Newton, $F = m \, a = 40 \times 5 = 200$ N. Pendant le palier, la vitesse est constante et les frottements sont négligés : d'après le principe d'inertie, la force motrice est nulle. Pendant la décélération, la vis retient le chariot avec une force de 200 N dirigée vers l'arrière.
 
 ::: demonstration
 
-**Données.** $m = 40$ kg ; $L = 0{,}3$ m ; $a = 5$ m/s² ; $v = 1$ m/s ; frottements négligés.
+**Données.** $m = 40$ kg ; $L = 0{,}3$ m ; $a = 5$ m/s² ; $v = 1$ m/s ; frottements négligés ; départ et arrivée à l'arrêt.
+
+**On cherche.** Les durées et distances des trois phases, la durée totale $t$ et la force motrice $F$ pendant l'accélération et pendant le palier.
+
+**Raisonnement.** Démonstration directe : des données au résultat, par les relations du mouvement uniformément accéléré, puis la deuxième loi de Newton et le principe d'inertie.
 
 **Étape 1, phase d'accélération.** Avec $v_0 = 0$, la vitesse vaut $v = a \, t_1$ en fin de phase ; on divise par $a$ :
 
@@ -426,15 +527,17 @@ $$t = 2 \, t_1 + t_2 = 2 \times 0{,}2 + 0{,}1 = 0{,}5 \text{ s}$$
 
 $$F = m \, a = 40 \times 5 = 200 \text{ N}$$
 
+Pendant le palier, la vitesse est constante et les frottements sont négligés : d'après le principe d'inertie, les forces se compensent, donc la force motrice est nulle, $F = 0$.
+
 **Conclusion.** $t = 0{,}5$ s ; $F = 200$ N pendant l'accélération, $F = 0$ pendant le palier.
 
 :::
 
 ```python run
-m, a, v, course = 40, 5, 1.0, 0.300
+m, a, v, stroke = 40, 5, 1.0, 0.300
 t1 = v / a
 d1 = 0.5 * a * t1**2
-d2 = course - 2 * d1
+d2 = stroke - 2 * d1
 t2 = d2 / v
 print(f"accélération : {t1:.2f} s sur {d1 * 1000:.0f} mm")
 print(f"palier : {t2:.2f} s sur {d2 * 1000:.0f} mm")

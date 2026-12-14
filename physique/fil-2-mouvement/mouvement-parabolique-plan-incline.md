@@ -13,13 +13,35 @@ resume: Avec la deuxième loi de Newton, ΣF = m a, on obtient le vecteur accél
 
 ## Position, vitesse, accélération
 
+<!-- zone-niveau position-vitesse-acceleration : Seconde → Terminale -->
+::: niveau Seconde
+Pour décrire le mouvement d'un point $M$, on choisit d'abord un **référentiel**, par exemple le sol de l'atelier, et on y fixe un repère : une origine $O$, un axe horizontal $x$ et un axe vertical $y$, orienté vers le haut. À chaque instant, la position du point est donnée par ses deux **coordonnées** $x$ et $y$, en mètres.
+
+Prenons la goutte de lubrifiant de l'exemple travaillé, lancée horizontalement à 2 m/s depuis 1,25 m de haut, et photographiée toutes les 0,1 s (chronophotographie). Entre deux images voisines $M$ et $M'$, la flèche qui va de $M$ à $M'$ est le **vecteur déplacement** $\overrightarrow{MM'}$. En le divisant par la durée $\Delta t = 0{,}1$ s, on obtient une bonne approximation du **vecteur vitesse** $\vec{v}$ :
+
+- horizontalement, la goutte avance de 0,2 m à chaque image, soit $0{,}2 / 0{,}1 = 2$ m/s : cette partie de la vitesse ne change pas ;
+- verticalement, on mesure qu'elle descend de ≈ 0,049 m entre 0 et 0,1 s, mais de ≈ 0,441 m entre 0,4 et 0,5 s : la vitesse moyenne de descente passe de ≈ 0,49 m/s ($0{,}049 / 0{,}1$) à ≈ 4,41 m/s ($0{,}441 / 0{,}1$).
+
+Le vecteur vitesse change donc de valeur et de direction au cours de la chute. La grandeur qui mesure de combien la vitesse change chaque seconde s'appelle l'**accélération**. Elle n'est pas au programme de Seconde : en Première, on calcule ce changement par seconde, $\Delta v / \Delta t$, sans encore lui donner ce nom, puis la Terminale définit exactement l'accélération.
+:::
+
+::: niveau Première
+On décrit le mouvement d'un point $M$ dans un repère $(O \,;\, \vec{i}, \vec{j})$ lié au référentiel d'étude, l'axe $(Oy)$ étant vertical vers le haut. Sur une chronophotographie, deux positions voisines $M$ et $M'$, séparées d'une durée $\Delta t$ courte, donnent le **vecteur vitesse** approché $\vec{v} \approx \dfrac{\overrightarrow{MM'}}{\Delta t}$.
+
+Entre deux instants voisins, le vecteur vitesse lui-même varie : on construit le **vecteur variation de vitesse** $\Delta\vec{v} = \vec{v}' - \vec{v}$. Pour la goutte de l'exemple travaillé, lancée horizontalement à 2 m/s, la coordonnée horizontale $v_x$ reste égale à 2 m/s, tandis que, d'après les positions mesurées, la coordonnée verticale $v_y$ diminue de 0,981 m/s toutes les 0,1 s. Le quotient $\Delta v_y / \Delta t = -0{,}981 / 0{,}1 = -9{,}81$ m/s² indique de combien la vitesse change en une seconde. Le programme de Première ne lui donne pas de nom : en Terminale, il donne une valeur approchée de l'accélération, l'**accélération moyenne** entre les deux instants.
+
+Quand $\Delta t$ devient de plus en plus petit, ces quotients se rapprochent d'un **nombre dérivé**, notion du programme de mathématiques de Première. La Terminale définira ainsi la vitesse comme la dérivée de la position, et l'accélération comme la dérivée de la vitesse.
+:::
+
+::: niveau Terminale
 En Terminale, on décrit le mouvement d'un point $M$ dans un repère $(O \,;\, \vec{i}, \vec{j})$ lié au référentiel d'étude par trois vecteurs, chacun dérivé du précédent par rapport au temps :
 
 - le **vecteur position** $\overrightarrow{OM}$, de coordonnées $x(t)$ et $y(t)$ ;
 - le **vecteur vitesse** $\vec{v} = \dfrac{\mathrm{d}\overrightarrow{OM}}{\mathrm{d}t}$, de coordonnées $v_x = \dfrac{\mathrm{d}x}{\mathrm{d}t}$ et $v_y = \dfrac{\mathrm{d}y}{\mathrm{d}t}$ ;
 - le **vecteur accélération** $\vec{a} = \dfrac{\mathrm{d}\vec{v}}{\mathrm{d}t}$.
 
-L'accélération moyenne $\Delta v / \Delta t$ de Première devient ainsi une grandeur instantanée, qui peut varier en valeur et en direction.
+Le quotient $\Delta v / \Delta t$ de Première, une accélération moyenne, devient ainsi une grandeur instantanée, qui peut varier en valeur et en direction.
+:::
 
 ::: facile
 On décrit le mouvement avec 3 flèches.
@@ -34,9 +56,26 @@ Dans un **référentiel galiléen**, la somme des forces extérieures appliquée
 
 $$\sum \vec{F}_{\text{ext}} = m \, \vec{a}$$
 
+<!-- zone-niveau methode-resolution : Seconde → Terminale -->
+::: niveau Seconde
+Cette relation, la **deuxième loi de Newton**, n'est pas au programme de Seconde. En Seconde, on dispose du **principe d'inertie** et de sa contraposée : si le vecteur vitesse d'un système varie, les forces qui s'exercent sur lui ne se compensent pas. C'est le cas de la goutte de l'exemple travaillé : seul son poids agit sur elle, $P = m \, g$, vertical et vers le bas, et sa vitesse de descente augmente.
+
+La deuxième loi dit en plus **de combien** la vitesse change. Quand le poids agit seul, la vitesse verticale augmente de 9,81 m/s chaque seconde, soit 0,981 m/s toutes les 0,1 s, quelle que soit la masse de la goutte. Ce calcul sera fait en Première, sous une forme approchée, puis en Terminale avec la relation exacte ; la Terminale précisera aussi que la loi vaut dans un référentiel dit galiléen, ce que le référentiel terrestre est pour les mouvements courts de l'atelier.
+
+La méthode suit toujours le même ordre : on définit le **système** (la goutte) et le **référentiel** (le sol de l'atelier), on fait l'**inventaire des forces** (ici le poids seul), on en déduit comment la vitesse change, puis on remonte à la position. Exemple : partie à 1,25 m de haut sans vitesse verticale, la goutte a au bout de $t$ secondes une vitesse de descente de $9{,}81 \times t$ m/s ; on établira en Terminale que sa hauteur vaut alors $y = 1{,}25 - 4{,}905 \, t^2$, en mètres. On peut déjà le contrôler : à $t = 0{,}1$ s, $y = 1{,}25 - 0{,}049\,05 \approx 1{,}201$ m, la position de la deuxième image de la chronophotographie. Retrouver la position à partir de la vitesse s'appelle chercher une **primitive** : c'est une notion du programme de mathématiques de Terminale. Les valeurs de départ, 1,25 m de haut et 2 m/s à l'horizontale, sont les **conditions initiales**.
+:::
+
+::: niveau Première
+En Première, on écrit cette loi sous une forme approchée, pour une durée $\Delta t$ courte : $\sum \vec{F} \approx m \, \dfrac{\Delta \vec{v}}{\Delta t}$. Pour une même somme des forces, la variation de vitesse est d'autant plus faible que la masse est grande : c'est le **rôle de la masse**. Exemple de l'exercice 2 : sur un plan incliné à 15° sans frottement, la seule force non compensée est la partie du poids le long du plan, ≈ 5,08 N, sur une pièce de 2 kg ; d'où $\Delta v / \Delta t \approx 5{,}08 / 2 \approx 2{,}54$ m/s². La Terminale remplace le quotient $\Delta \vec{v} / \Delta t$ par le vecteur accélération $\vec{a}$, et précise que la loi vaut dans un **référentiel galiléen** ; le référentiel terrestre l'est pour les mouvements courts de l'atelier.
+
+La méthode suit toujours le même ordre : on définit le système et le référentiel, on fait le **bilan des forces**, on applique la deuxième loi pour obtenir la variation de vitesse par seconde, puis on remonte à la vitesse et à la position. Avec la dérivation du programme de mathématiques de Première, on vérifie le résultat pour la goutte de l'exemple travaillé : la hauteur $y(t) = 1{,}25 - 4{,}905 \, t^2$ a pour dérivée $-9{,}81 \, t$, la vitesse verticale, qui a elle-même pour dérivée $-9{,}81$ m/s². Faire le chemin inverse, retrouver une fonction dont on connaît la dérivée, c'est chercher une **primitive** : notion du programme de mathématiques de Terminale. Les valeurs à $t = 0$, 1,25 m de haut et 2 m/s à l'horizontale, sont les **conditions initiales**.
+:::
+
+::: niveau Terminale
 Le référentiel terrestre est considéré comme galiléen pour les mouvements de courte durée étudiés à l'atelier.
 
 La méthode de résolution est toujours la même : on définit le système et le référentiel, on fait le **bilan des forces**, on applique la deuxième loi de Newton pour obtenir $\vec{a}$, puis on remonte à $\vec{v}$ et à $\overrightarrow{OM}$ par **primitives successives**, en utilisant les **conditions initiales**.
+:::
 
 ::: facile
 La somme des forces = masse × accélération.
@@ -48,11 +87,36 @@ On trouve l'accélération.
 
 ## Mouvement dans un champ de pesanteur uniforme
 
+<!-- zone-niveau decomposition-parabole : Seconde → Terminale -->
+::: niveau Seconde
+On lance un objet, appelé **projectile**, et on néglige l'action de l'air : la seule force qui s'exerce sur lui est son **poids** $\vec{P}$, vertical, vers le bas, de valeur $P = m \, g$ avec $g = 9{,}81$ N/kg. On dit qu'il est en **chute libre**.
+
+On regarde séparément ce qui se passe à l'horizontale et à la verticale, sur la chronophotographie du lancer horizontal à 2 m/s depuis 1,25 m de haut (dessin ci-dessous) :
+
+- **à l'horizontale**, aucune force n'agit, puisque le poids est vertical. Comme le dit le principe d'inertie, la vitesse horizontale ne change pas : les positions avancent de 0,2 m toutes les 0,1 s, le mouvement horizontal est **uniforme** ;
+- **à la verticale**, le poids n'est compensé par rien : la vitesse de descente augmente. Les positions descendent de ≈ 0,049 m, puis ≈ 0,147 m, ≈ 0,245 m, ≈ 0,343 m et ≈ 0,441 m d'une image à la suivante : on retrouve la chute libre verticale du cours de Seconde, ici sans vitesse initiale verticale.
+
+Ces deux mouvements se font en même temps, sans se gêner. La trajectoire obtenue a la forme de la courbe de la fonction carré du cours de mathématiques, retournée vers le bas : on l'appelle une **parabole**. Pour ce lancer, on montrera en Terminale que son équation est $y \approx 1{,}25 - 1{,}226 \, x^2$, avec $x$ et $y$ en mètres. Le poids est souvent décrit par le **champ de pesanteur** $\vec{g}$, une notion vue en Première.
+:::
+
+::: niveau Première
+Un projectile qui n'est soumis qu'à son poids $\vec{P} = m \, \vec{g}$ est en **chute libre**. Près du sol de l'atelier, le **champ de pesanteur** $\vec{g}$ est le même en tout point : vertical, vers le bas, de valeur $g = 9{,}81$ N/kg. On dit qu'il est **uniforme**.
+
+D'après la deuxième loi de Newton, $m \, \vec{g} \approx m \, \dfrac{\Delta \vec{v}}{\Delta t}$ : la variation du vecteur vitesse $\Delta\vec{v}$ pendant une durée $\Delta t$ a la direction et le sens du poids. Elle est verticale, vers le bas, et vaut $g \, \Delta t$ quelle que soit la masse ; ici, l'égalité est même exacte, car le poids ne change pas pendant la chute. Pour le lancer horizontal à 2 m/s depuis 1,25 m de haut (dessin ci-dessous), en 0,1 s, la vitesse verticale gagne 0,981 m/s vers le bas.
+
+- **Selon l'axe horizontal**, aucune force n'agit : la coordonnée $v_x$ reste égale à 2 m/s et le mouvement horizontal est **uniforme** ; les positions avancent de 0,2 m à chaque image.
+- **Selon l'axe vertical**, la coordonnée $v_y$ diminue de 9,81 m/s chaque seconde : c'est une **chute libre**, et les positions descendent de plus en plus vite.
+
+Ces deux mouvements se déroulent en même temps, sans s'influencer. Leur combinaison donne une trajectoire en forme de **parabole**, la courbe d'une fonction polynôme du second degré : ici $y \approx 1{,}25 - 1{,}226 \, x^2$, équation que l'on établira en Terminale.
+:::
+
+::: niveau Terminale
 Un projectile qui n'est soumis qu'à son poids a pour accélération $\vec{a} = \vec{g}$, verticale et dirigée vers le bas.
 
 Selon l'axe horizontal, aucune force n'agit : la coordonnée $v_x$ reste constante et le mouvement horizontal est **uniforme**. Selon l'axe vertical, l'accélération vaut $-g$ : c'est une **chute libre**.
 
 Ces deux mouvements se déroulent en même temps, sans s'influencer ; leur combinaison donne une trajectoire en forme de **parabole**.
+:::
 
 ![Lancer horizontal à 2 m/s depuis 1,25 m, une position toutes les 0,1 s : projetées sur l'axe horizontal, les positions sont régulièrement espacées ; projetées sur l'axe vertical, elles s'espacent de plus en plus ; la trajectoire est une parabole](img/par-decomposition.svg)
 
@@ -66,11 +130,33 @@ Sa trajectoire est une **parabole**.
 
 ## Le plan incliné
 
+<!-- zone-niveau plan-incline : Seconde → Terminale -->
+::: niveau Seconde
+Pour une pièce qui glisse sur un plan incliné d'un angle $\alpha$ avec l'horizontale, on ne prend pas un axe horizontal et un axe vertical : on choisit un repère **lié au plan**, avec un axe $x$ le long de la pente, vers le bas, et un axe $y$ perpendiculaire au plan. Dans ce repère, le mouvement se fait sur un seul axe, l'axe $x$.
+
+Le poids $\vec{P}$, vertical, est penché par rapport à ces deux axes. On le remplace par deux vecteurs qui, mis bout à bout, donnent $\vec{P}$ : l'un le long de la pente, l'autre perpendiculaire au plan. Ils forment avec $\vec{P}$ un triangle rectangle dont $\vec{P}$ est l'hypoténuse, et l'angle entre $\vec{P}$ et la perpendiculaire au plan vaut lui aussi $\alpha$. Avec le sinus et le cosinus du triangle rectangle du cours de mathématiques, pour la pièce de 2 kg de l'exercice 2, de poids $P = 2 \times 9{,}81 = 19{,}62$ N, sur un plan incliné à 15° :
+
+- la partie le long de la pente vaut $P \sin \alpha = 19{,}62 \times \sin 15° \approx 5{,}08$ N : c'est elle qui entraîne la pièce vers le bas de la pente ;
+- la partie perpendiculaire au plan vaut $P \cos \alpha = 19{,}62 \times \cos 15° \approx 18{,}95$ N : elle appuie la pièce contre le plan.
+
+Le plan agit sur la pièce par une force de contact, la **réaction**. Sa partie perpendiculaire au plan, notée $R_N$, compense exactement l'appui : ≈ 18,95 N. Si le contact n'est pas parfaitement glissant, le plan exerce aussi une force le long de la pente, $R_T$, qui freine la pièce : c'est le **frottement**. Le frottement n'est pas une notion du programme de physique-chimie de Seconde : le mot apparaît en Première. Sa valeur pendant le glissement, donnée par le [modèle de Coulomb](../fil-1-forces-equilibre/frottement-adherence.md), n'est au programme de physique-chimie d'aucune classe de la voie générale : elle est étudiée en Terminale dans la spécialité sciences de l'ingénieur.
+:::
+
+::: niveau Première
+Pour un solide qui glisse sur un plan incliné d'un angle $\alpha$, on choisit un repère orthonormé **lié au plan** : un axe $(Ox)$ le long de la ligne de plus grande pente, vers le bas, et un axe $(Oy)$ perpendiculaire au plan.
+
+On **projette** alors le poids sur chacun des axes : on trace le projeté orthogonal de la flèche de $\vec{P}$ sur chaque axe, la projection orthogonale qui sert aussi à définir le produit scalaire en mathématiques de Première. La flèche de $\vec{P}$ et ses deux projetés forment un triangle rectangle dont $\vec{P}$ est l'hypoténuse, et l'angle entre $\vec{P}$ et l'axe $(Oy)$ vaut $\alpha$. On obtient une composante $P \sin \alpha$ qui entraîne le solide le long du plan, et une composante $P \cos \alpha$ qui l'appuie contre lui. Pour la pièce de 2 kg de l'exercice 2, sur un plan à 15°, $P = 19{,}62$ N donne $P \sin \alpha \approx 5{,}08$ N et $P \cos \alpha \approx 18{,}95$ N.
+
+La réaction du plan a une composante normale $R_N$, perpendiculaire au plan, et une composante tangentielle $R_T$ : le **frottement**, l'exemple de force non conservative du programme de Première. Pendant le glissement, le [modèle de Coulomb](../fil-1-forces-equilibre/frottement-adherence.md) donne $R_T = f \, R_N$, où $f$ est le coefficient de frottement. Ce modèle n'est au programme de physique-chimie ni en Première ni en Terminale : il est étudié en Terminale dans la spécialité sciences de l'ingénieur, et on s'en sert ici comme d'une règle de proportionnalité. Avec $f = 0{,}15$, comme dans l'exercice 3, le frottement vaut $0{,}15 \times 18{,}95 \approx 2{,}84$ N : il reste $5{,}08 - 2{,}84 \approx 2{,}24$ N pour entraîner la pièce, d'où $\Delta v / \Delta t \approx 2{,}24 / 2 \approx 1{,}12$ m/s².
+:::
+
+::: niveau Terminale
 Pour un solide qui glisse sur un plan incliné, on choisit un repère **lié au plan** : un axe $(Ox)$ le long de la ligne de plus grande pente, un axe $(Oy)$ perpendiculaire au plan.
 
 Le poids se décompose alors en une composante $P \sin \alpha$ qui entraîne le solide le long du plan, et une composante $P \cos \alpha$ qui l'appuie contre lui.
 
-La réaction du plan a une composante normale $R_N$ et une composante tangentielle $R_T$, le frottement, décrite par le [modèle de Coulomb](../fil-1-forces-equilibre/frottement-adherence.md).
+La réaction du plan a une composante normale $R_N$ et une composante tangentielle $R_T$, le frottement, décrite par le [modèle de Coulomb](../fil-1-forces-equilibre/frottement-adherence.md). Le programme de physique-chimie de Terminale ne nomme ni le plan incliné ni le frottement : le plan incliné est ici une application de la deuxième loi de Newton, et le modèle de Coulomb vient de la spécialité sciences de l'ingénieur de Terminale.
+:::
 
 ```mermaid
 flowchart TB
@@ -105,6 +191,8 @@ Pour un **lancer horizontal** depuis la hauteur $h$, on a $\theta = 0$. En élim
 
 $$y = h - \frac{g}{2 \, v_0^2} \, x^2$$
 
+Ces équations sont démontrées pas à pas dans la démonstration de l'exercice 1 (étapes 1 à 3).
+
 **Ce que cela représente.**
 
 - **Données.** La vitesse initiale $v_0$, la hauteur de départ et l'intensité de la pesanteur $g$.
@@ -117,6 +205,8 @@ $$y = h - \frac{g}{2 \, v_0^2} \, x^2$$
 Pour un solide qui glisse vers le bas d'un plan incliné d'un angle $\alpha$, avec un coefficient de frottement $f$, la deuxième loi de Newton projetée dans le repère lié au plan donne :
 
 $$R_N = m \, g \cos \alpha \qquad a = g \sin \alpha - f \, g \cos \alpha$$
+
+Ces relations sont démontrées pas à pas dans la démonstration de l'exercice 2 (sans frottement) et de l'exercice 3 (avec frottement, étape 2).
 
 **Ce que cela représente.**
 
@@ -141,7 +231,7 @@ $$R_N = m \, g \cos \alpha \qquad a = g \sin \alpha - f \, g \cos \alpha$$
 ```mermaid
 flowchart TB
     M["Mouvement uniformément<br/>accéléré (1ère)"] --> T["Champ de pesanteur,<br/>plan incliné (Tle)"]
-    F["Frottement,<br/>modèle de Coulomb (Tle)"] --> T
+    F["Frottement,<br/>modèle de Coulomb (Tle SI)"] --> T
     D["Dérivées, primitives<br/>(maths, Tle)"] --> T
     T --> C["Cinématique<br/>(BUT)"]
     T --> Y["Dynamique<br/>du solide (BUT)"]
@@ -157,29 +247,53 @@ Au BUT, la [cinématique](cinematique-point-solide.md) étendra ces outils au so
 
 **Étape 1, poser le problème.** Système : la goutte, modélisée par un point. Référentiel terrestre, supposé galiléen. Seule force : le poids. Repère : origine au sol à la verticale de l'arbre, $(Oy)$ vers le haut. Conditions initiales : $x_0 = 0$, $y_0 = 1{,}25$ m, $v_{0x} = 2$ m/s, $v_{0y} = 0$.
 
-**Étape 2, écrire les équations horaires.** La deuxième loi de Newton donne $\vec{a} = \vec{g}$, d'où :
+**Étape 2, écrire les équations horaires.** La deuxième loi de Newton donne $\vec{a} = \vec{g}$. Les équations horaires du cours, avec $\theta = 0$, s'écrivent :
+
+$$x(t) = v_0 \, t \qquad y(t) = y_0 - \frac{1}{2} \, g \, t^2$$
+
+Application numérique : $v_0 = 2$ m/s, $y_0 = 1{,}25$ m, et le coefficient de $t^2$ vaut :
+
+$$\frac{1}{2} \, g = \frac{9{,}81}{2} = 4{,}905 \text{ m/s}^2$$
 
 $$x(t) = 2 \, t \qquad y(t) = 1{,}25 - 4{,}905 \, t^2$$
 
 **Étape 3, trouver l'instant de l'impact.** La goutte touche le sol quand $y = 0$ :
 
-$$4{,}905 \, t^2 = 1{,}25 \quad \Longrightarrow \quad t = \sqrt{\frac{1{,}25}{4{,}905}} \approx 0{,}505 \text{ s}$$
+$$y_0 - \frac{1}{2} \, g \, t^2 = 0$$
+
+On ajoute $\frac{1}{2} \, g \, t^2$ aux deux membres :
+
+$$\frac{1}{2} \, g \, t^2 = y_0$$
+
+On multiplie les deux membres par $\frac{2}{g}$, non nul :
+
+$$t^2 = \frac{2 \, y_0}{g}$$
+
+L'instant $t$ est positif : on prend la racine carrée.
+
+$$t = \sqrt{\frac{2 \, y_0}{g}} = \sqrt{\frac{2 \times 1{,}25}{9{,}81}} \approx 0{,}505 \text{ s}$$
 
 **Étape 4, calculer la distance et la vitesse.** On reporte cet instant dans les équations horaires et dans les coordonnées de la vitesse :
 
-$$x = 2 \times 0{,}505 \approx 1{,}01 \text{ m} \qquad v_y = -9{,}81 \times 0{,}505 \approx -4{,}95 \text{ m/s}$$
+$$x = v_0 \, t = 2 \times 0{,}505 \approx 1{,}01 \text{ m} \qquad v_y = -g \, t = -9{,}81 \times 0{,}505 \approx -4{,}95 \text{ m/s}$$
 
-$$v = \sqrt{2^2 + 4{,}95^2} \approx 5{,}34 \text{ m/s}$$
+$$v = \sqrt{v_x^2 + v_y^2} = \sqrt{2^2 + 4{,}95^2} \approx 5{,}34 \text{ m/s}$$
 
-**Étape 5, conclure.** La goutte touche le sol à environ 1,01 m de la verticale de l'arbre, à 5,34 m/s, sur une direction inclinée d'environ 68° sous l'horizontale. Le bac de récupération doit couvrir cette zone.
+L'angle $\beta$ de la vitesse sous l'horizontale vérifie, dans le triangle rectangle formé par $v_x$ et $v_y$ :
 
-![Trajectoire de la goutte : parabole partant de 1,25 m avec 2 m/s horizontalement, une position toutes les 0,1 s ; impact au sol à 1,01 m ; vitesse d'arrivée de composantes 2 m/s et −4,95 m/s, soit 5,34 m/s](img/par-graphe-ex.svg)
+$$\tan \beta = \frac{|v_y|}{v_x} = \frac{4{,}95}{2} \approx 2{,}48$$
+
+La calculatrice donne $\beta \approx 68°$.
+
+**Étape 5, conclure.** La goutte touche le sol à environ 1,01 m de la verticale de l'arbre, à ≈ 5,34 m/s, sur une direction inclinée d'environ 68° sous l'horizontale. Le bac de récupération doit couvrir cette zone.
+
+![Trajectoire de la goutte : parabole partant de 1,25 m avec 2 m/s horizontalement, une position toutes les 0,1 s ; impact au sol à ≈ 1,01 m ; vitesse d'arrivée de composantes 2 m/s et ≈ −4,95 m/s, soit ≈ 5,34 m/s](img/par-graphe-ex.svg)
 
 **Sur le graphe.**
 
 - **Positions.** Une toutes les 0,1 s : elles avancent toujours de 0,2 m horizontalement, mais descendent de plus en plus vite.
 - **Flèche verte.** Au point d'impact, la composante horizontale de la vitesse vaut toujours 2 m/s.
-- **Flèche violette.** La composante verticale a grandi jusqu'à 4,95 m/s.
+- **Flèche violette.** La composante verticale a grandi jusqu'à ≈ 4,95 m/s.
 - **Interprétation.** Le mouvement est la superposition d'un mouvement uniforme et d'une chute libre.
 
 # Pièges classiques
@@ -211,7 +325,7 @@ Un copeau quitte la fraise à 1,0 m du sol avec une vitesse horizontale de 3 m/s
 
 2. On remplace $t$ par $x / 3$ :
 
-   $$y = 1{,}0 - \frac{9{,}81}{2 \times 9} \, x^2 \approx 1{,}0 - 0{,}545 \, x^2$$
+   $$y = 1{,}0 - \frac{9{,}81}{2 \times 9} \, x^2 = 1{,}0 - 0{,}545 \, x^2$$
 
 3. Pour $y = 0$, on trouve $x^2 = 1{,}0 / 0{,}545$, soit $x \approx 1{,}35$ m.
 
@@ -220,6 +334,8 @@ Un copeau quitte la fraise à 1,0 m du sol avec une vitesse horizontale de 3 m/s
 ::: demonstration
 
 **Données.** $v_0 = 3$ m/s, horizontale ; $h = 1{,}0$ m ; $g = 9{,}81$ m/s² ; carter en $x_c = 1{,}2$ m, haut de 0,5 m.
+
+**Raisonnement.** Démonstration directe : la deuxième loi de Newton donne l'accélération, deux primitives donnent les équations horaires, puis on élimine le temps.
 
 **Étape 1, accélération.** Deuxième loi de Newton avec le poids seul :
 
@@ -260,7 +376,9 @@ $$y = h - \frac{g}{2 \, v_0^2} \, x^2$$
 
 Application numérique :
 
-$$\frac{g}{2 \, v_0^2} = \frac{9{,}81}{2 \times 3^2} \approx 0{,}545 \text{ m}^{-1} \qquad y = 1{,}0 - 0{,}545 \, x^2$$
+$$\frac{g}{2 \, v_0^2} = \frac{9{,}81}{2 \times 3^2} = 0{,}545 \text{ m}^{-1} \qquad y = 1{,}0 - 0{,}545 \, x^2$$
+
+Le quotient est exact, $18 \times 0{,}545 = 9{,}81$ : le coefficient n'est pas arrondi.
 
 **Étape 4, portée.** Le copeau touche le sol quand $y = 0$ :
 
@@ -280,29 +398,42 @@ $$x_P = v_0 \, \sqrt{\frac{2 \, h}{g}} = 3 \times \sqrt{\frac{2 \times 1{,}0}{9{
 
 **Étape 5, hauteur au droit du carter.**
 
-$$y(x_c) = 1{,}0 - 0{,}545 \times 1{,}2^2 \approx 0{,}22 \text{ m} < 0{,}5 \text{ m}$$
+On remplace $x$ par $x_c$ dans l'équation de la trajectoire :
 
-**Conclusion.** Le copeau touche le carter à 0,22 m du sol : il est arrêté.
+$$y(x_c) = h - \frac{g}{2 \, v_0^2} \, x_c^2 = 1{,}0 - 0{,}545 \times 1{,}2^2 \approx 0{,}22 \text{ m} < 0{,}5 \text{ m}$$
+
+**Conclusion.** Le copeau touche le carter à ≈ 0,22 m du sol : il est arrêté.
 
 :::
 
 ```python run
 from math import sqrt
-g, h, v0 = 9.81, 1.0, 3.0
-k = g / (2 * v0**2)
-print(f"trajectoire : y = {h} - {k:.3f} x²")
-print(f"portée sans obstacle : {sqrt(h / k):.3f} m ; durée : {sqrt(2 * h / g):.3f} s")
-y_carter = h - k * 1.2**2
-print(f"hauteur du copeau en x = 1,2 m : {y_carter:.2f} m ->", "arrêté" if y_carter < 0.5 else "passe au-dessus")
+
+GRAVITY = 9.81        # m/s²
+LAUNCH_HEIGHT = 1.0   # m
+LAUNCH_SPEED = 3.0    # m/s
+GUARD_DISTANCE = 1.2  # m
+GUARD_HEIGHT = 0.5    # m
+
+curvature = GRAVITY / (2 * LAUNCH_SPEED**2)
+print(f"trajectoire : y = {LAUNCH_HEIGHT} - {curvature:.3f} x²")
+
+landing_distance = LAUNCH_SPEED * sqrt(2 * LAUNCH_HEIGHT / GRAVITY)
+print(f"portée sans obstacle : x_P ≈ {landing_distance:.2f} m")
+
+height_at_guard = LAUNCH_HEIGHT - curvature * GUARD_DISTANCE**2
+is_stopped = height_at_guard < GUARD_HEIGHT
+verdict = "arrêté" if is_stopped else "passe au-dessus"
+print(f"x = {GUARD_DISTANCE} m : y ≈ {height_at_guard:.2f} m : {verdict}")
 ```
 
-![Trajectoire du copeau y = 1 − 0,545 x² : sans obstacle, impact à 1,35 m ; le carter de 0,5 m placé à 1,2 m est touché à 0,22 m de hauteur](img/par-graphe-ex1.svg)
+![Trajectoire du copeau y ≈ 1 − 0,545 x² : sans obstacle, impact à ≈ 1,35 m ; le carter de 0,5 m placé à 1,2 m est touché à ≈ 0,22 m de hauteur](img/par-graphe-ex1.svg)
 
 **Sur le graphe.**
 
 - **Parabole bleue.** Elle part horizontalement de 1 m et descend de plus en plus vite.
-- **Carter violet.** La parabole le rencontre à 0,22 m du sol, bien sous son bord supérieur.
-- **Prolongement gris.** Il montre le point d'impact sans carter, à 1,35 m.
+- **Carter violet.** La parabole le rencontre à ≈ 0,22 m du sol, bien sous son bord supérieur.
+- **Prolongement gris.** Il montre le point d'impact sans carter, à ≈ 1,35 m.
 - **Interprétation.** Le copeau est arrêté par le carter.
 
 ## Exercice 2 — Une pièce sur un plan incliné sans frottement
@@ -329,6 +460,8 @@ Une pièce de 2 kg est lâchée sans vitesse initiale sur un plan incliné à 15
 ::: demonstration
 
 **Données.** $m = 2$ kg ; $\alpha = 15°$ ; $L = 0{,}5$ m ; $v_0 = 0$ ; pas de frottement.
+
+**Raisonnement.** Démonstration directe : on projette la deuxième loi de Newton sur les deux axes du repère lié au plan, puis on applique les relations du mouvement uniformément accéléré.
 
 **Étape 1, projection sur $(Ox)$**, le long du plan.
 
@@ -380,26 +513,37 @@ Application numérique :
 
 $$v = \sqrt{2 \times 9{,}81 \times 0{,}5 \times \sin 15°} \approx 1{,}59 \text{ m/s}$$
 
-**Conclusion.** $a \approx 2{,}54$ m/s², $R_N \approx 18{,}95$ N, $v \approx 1{,}59$ m/s au bas du plan, atteint en 0,63 s.
+**Conclusion.** $a \approx 2{,}54$ m/s², $R_N \approx 18{,}95$ N, $v \approx 1{,}59$ m/s au bas du plan, atteint en ≈ 0,63 s.
 
 :::
 
 ```python run
 from math import sin, cos, radians, sqrt
-g, m, alpha, d = 9.81, 2.0, radians(15), 0.5
-a = g * sin(alpha)
-v = sqrt(2 * a * d)
-print(f"a = {a:.3f} m/s² ; R_N = {m * g * cos(alpha):.2f} N")
-print(f"v après {d} m = {v:.3f} m/s ; durée = {v / a:.3f} s")
-print(f"contrôle : h = {d * sin(alpha):.4f} m ; √(2gh) = {sqrt(2 * g * d * sin(alpha)):.3f} m/s")
+
+GRAVITY = 9.81             # m/s²
+MASS = 2.0                 # kg
+SLOPE_ANGLE = radians(15)  # rad
+SLIDE_LENGTH = 0.5         # m
+
+acceleration = GRAVITY * sin(SLOPE_ANGLE)
+normal_reaction = MASS * GRAVITY * cos(SLOPE_ANGLE)
+print(f"a ≈ {acceleration:.2f} m/s² ; R_N ≈ {normal_reaction:.2f} N")
+
+speed = sqrt(2 * acceleration * SLIDE_LENGTH)
+duration = speed / acceleration
+print(f"v ≈ {speed:.2f} m/s ; t ≈ {duration:.2f} s")
+
+drop_height = SLIDE_LENGTH * sin(SLOPE_ANGLE)
+free_fall_speed = sqrt(2 * GRAVITY * drop_height)
+print(f"h ≈ {drop_height:.3f} m ; √(2gh) ≈ {free_fall_speed:.2f} m/s")
 ```
 
-![Pièce de 2 kg sur un plan incliné à 15° sans frottement : poids 19,6 N, composante le long du plan 5,08 N, réaction normale 18,95 N ; a = 2,54 m/s², v = 1,59 m/s après 0,5 m](img/par-graphe-ex2.svg)
+![Pièce de 2 kg sur un plan incliné à 15° sans frottement : poids ≈ 19,6 N, composante le long du plan ≈ 5,08 N, réaction normale ≈ 18,95 N ; a ≈ 2,54 m/s², v ≈ 1,59 m/s après 0,5 m](img/par-graphe-ex2.svg)
 
 **Sur le schéma.**
 
-- **Poids rouge.** Vertical, c'est la plus grande force ; seule sa composante le long du plan, 5,08 N en pointillés, met la pièce en mouvement.
-- **Réaction bleue.** Elle compense exactement l'autre composante, 18,95 N.
+- **Poids rouge.** Vertical, $P = m \, g = 19{,}62$ N, c'est la plus grande force ; seule sa composante le long du plan, $P \sin \alpha \approx 5{,}08$ N en pointillés, met la pièce en mouvement.
+- **Réaction bleue.** Elle compense exactement l'autre composante : $R_N = P \cos \alpha \approx 18{,}95$ N.
 - **Interprétation.** L'accélération n'est qu'une fraction de $g$ : $\sin 15° \approx 0{,}26$.
 
 ## Exercice 3 — Du plan de chargement au bac (exercice pivot : manutention)
@@ -423,13 +567,15 @@ Au bas du plan, la pièce quitte le bord à 0,40 m au-dessus du fond d'un bac do
 
 3. Après le bord, seul le poids agit. Avec $v_{0x} = 1{,}06 \cos 15° \approx 1{,}02$ m/s et $v_{0y} = -1{,}06 \sin 15° \approx -0{,}27$ m/s :
 
-   $$x(t) = 1{,}02 \, t \qquad y(t) = 0{,}40 - 0{,}27 \, t - 4{,}905 \, t^2$$
+   $$x(t) \approx 1{,}02 \, t \qquad y(t) \approx 0{,}40 - 0{,}27 \, t - 4{,}905 \, t^2$$
 
 4. La pièce touche le fond quand $y = 0$, soit à $t \approx 0{,}26$ s, en $x \approx 0{,}26$ m. Comme $0{,}20 < 0{,}26 < 0{,}50$, elle tombe dans le bac.
 
 ::: demonstration
 
 **Données.** $\alpha = 15°$ ; $f = 0{,}15$ ; $L = 0{,}5$ m ; $v_0 = 0$ ; chute de $h = 0{,}40$ m ; bac entre 0,20 m et 0,50 m.
+
+**Raisonnement.** Démonstration directe : condition de glissement du modèle de Coulomb, deuxième loi de Newton sur le plan, puis équations horaires de la chute et résolution d'une équation du second degré.
 
 **Étape 1, condition de glissement** (modèle de Coulomb) :
 
@@ -461,7 +607,7 @@ Application numérique :
 
 $$a = 9{,}81 \times (0{,}2588 - 0{,}15 \times 0{,}9659) \approx 1{,}118 \text{ m/s}^2$$
 
-**Étape 3, vitesse au bord.**
+**Étape 3, vitesse au bord.** Le mouvement sur le plan est uniformément accéléré à partir du repos : la relation sans le temps donne $v_B^2 = 2 \, a \, L$, puis on prend la racine carrée.
 
 $$v_B = \sqrt{2 \, a \, L} = \sqrt{2 \times 1{,}118 \times 0{,}5} \approx 1{,}057 \text{ m/s}$$
 
@@ -505,24 +651,44 @@ $$x = v_{0x} \, t = 1{,}021 \times 0{,}259 \approx 0{,}26 \text{ m}$$
 
 ```python run
 from math import sin, cos, tan, radians, sqrt
-g, f, alpha, L, h = 9.81, 0.15, radians(15), 0.5, 0.40
-print(f"tan α = {tan(alpha):.3f} > f = {f} : la pièce glisse" if tan(alpha) > f else "la pièce reste immobile")
-a = g * (sin(alpha) - f * cos(alpha))
-v = sqrt(2 * a * L)
-print(f"a = {a:.3f} m/s² ; v au bord = {v:.3f} m/s ; durée sur le plan = {v / a:.2f} s")
-vx, vy = v * cos(alpha), -v * sin(alpha)
-t = (vy + sqrt(vy**2 + 2 * g * h)) / g          # racine positive de y(t) = 0
-x = vx * t
-print(f"chute : t = {t:.3f} s ; x = {x:.3f} m ->", "dans le bac" if 0.20 < x < 0.50 else "hors du bac")
+
+GRAVITY = 9.81             # m/s²
+FRICTION = 0.15            # coefficient f, sans unité
+SLOPE_ANGLE = radians(15)  # rad
+SLIDE_LENGTH = 0.5         # m
+DROP_HEIGHT = 0.40         # m
+BIN_NEAR_WALL = 0.20       # m
+BIN_FAR_WALL = 0.50        # m
+
+slope_tangent = tan(SLOPE_ANGLE)
+is_sliding = slope_tangent > FRICTION
+sliding_text = "la pièce glisse" if is_sliding else "la pièce reste immobile"
+print(f"tan α ≈ {slope_tangent:.3f} ; f = {FRICTION} : {sliding_text}")
+
+if is_sliding:
+    acceleration = GRAVITY * (sin(SLOPE_ANGLE) - FRICTION * cos(SLOPE_ANGLE))
+    edge_speed = sqrt(2 * acceleration * SLIDE_LENGTH)
+    print(f"a ≈ {acceleration:.3f} m/s² ; v_B ≈ {edge_speed:.3f} m/s")
+
+    speed_x = edge_speed * cos(SLOPE_ANGLE)
+    speed_y = -edge_speed * sin(SLOPE_ANGLE)
+    print(f"v_0x ≈ {speed_x:.3f} m/s ; v_0y ≈ {speed_y:.3f} m/s")
+
+    discriminant = speed_y**2 + 2 * GRAVITY * DROP_HEIGHT
+    impact_time = (speed_y + sqrt(discriminant)) / GRAVITY
+    impact_distance = speed_x * impact_time
+    in_bin = BIN_NEAR_WALL < impact_distance < BIN_FAR_WALL
+    verdict = "dans le bac" if in_bin else "hors du bac"
+    print(f"t ≈ {impact_time:.3f} s ; x ≈ {impact_distance:.2f} m : {verdict}")
 ```
 
-![Après le bord : la pièce part à 1,06 m/s, à 15° sous l'horizontale, à 0,40 m du fond ; elle touche le fond à 0,26 s, à 0,26 m du bord, entre les parois du bac situées à 0,20 m et 0,50 m](img/par-graphe-ex3.svg)
+![Après le bord : la pièce part à ≈ 1,06 m/s, à 15° sous l'horizontale, à 0,40 m du fond ; elle touche le fond à ≈ 0,26 s, à ≈ 0,26 m du bord, entre les parois du bac situées à 0,20 m et 0,50 m](img/par-graphe-ex3.svg)
 
 **Sur le graphe.**
 
-- **Flèche bleue.** C'est la vitesse au bord, 1,06 m/s, dirigée selon le plan.
-- **Trajectoire orange.** Elle franchit la paroi proche, à 0,20 m, encore au-dessus de son bord, et touche le fond à 0,26 m.
-- **Sans frottement.** La pièce arriverait au bord à 1,59 m/s et tomberait à 0,38 m.
+- **Flèche bleue.** C'est la vitesse au bord, ≈ 1,06 m/s, dirigée selon le plan.
+- **Trajectoire orange.** En $x = 0{,}20$ m, elle est encore à $y \approx 0{,}16$ m, au-dessus de la paroi, haute de 0,10 m sur le dessin ; elle touche le fond en $x \approx 0{,}26$ m.
+- **Sans frottement.** La pièce arriverait au bord à ≈ 1,59 m/s et tomberait à ≈ 0,38 m.
 - **Interprétation.** Dans les deux cas, la pièce tombe dans le bac.
 
 # Ce qu'il faut retenir

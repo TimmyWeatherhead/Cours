@@ -8,7 +8,7 @@
 <circle cx="260.0" cy="210.0" r="9.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
 <circle cx="260.0" cy="210.0" r="3" fill="#1f2937"/>
 <circle cx="260" cy="340" r="7" fill="#dc2626"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="246" y="330" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">I : v = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260" y="374" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">I : v = 0</text>
 <line x1="260.0" y1="210.0" x2="338.0" y2="210.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="299.0" y="198" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">v</text>
 <line x1="260.0" y1="80.0" x2="416.0" y2="80.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
