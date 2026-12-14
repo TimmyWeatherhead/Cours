@@ -38,6 +38,7 @@ class AgentProfile:
     keeps_invariants: bool = False
     tool: str | None = None
     subjects: tuple[str, ...] = ()
+    directory: bool = False
 
     @property
     def model(self) -> str:

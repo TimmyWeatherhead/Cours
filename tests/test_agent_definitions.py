@@ -22,7 +22,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'tools'))
 import agent_definitions as cli  # noqa: E402
 from ai_agents import definitions as ad, repository  # noqa: E402
 from ai_agents.repository import parse_agent, parse_settings  # noqa: E402
-from source_quality.domain import SourcePolicy, SourceTier  # noqa: E402
+from source_quality.domain import (  # noqa: E402
+    DirectorySection, DirectorySite, SourceDirectory, SourcePolicy, SourceTier)
 from source_quality.repository import load_policy  # noqa: E402
 
 CONFIG = parse_settings({'agents_dir': '.claude/agents', 'inbox': 'a-valider', 'kept_in_inbox': ['README.md'],
@@ -115,6 +116,23 @@ class TestRender(unittest.TestCase):
     def test_body_says_generated(self):
         """le fichier dit qu'il est généré et comment le refaire."""
         self.assertIn('python3 tools/agent_definitions.py', ad.render(entry(), CONFIG, POLICY))
+
+    def test_directory_only_for_agents_that_ask_for_it(self):
+        """annuaire : seul un agent marqué « directory » reçoit l'annuaire des sites par domaine, rangé par niveau de confiance."""
+        policy = SourcePolicy(
+            tiers=(SourceTier('officielle', 'Source officielle', ('easa.europa.eu',), (), True),
+                   SourceTier('exclue', 'Site exclu', ('reddit.com',), (), False, refused=True, web_reading=False)),
+            criteria=(), excluded=(), search_order=(),
+            directory=SourceDirectory((DirectorySection('Aéronautique', (
+                DirectorySite('Reddit r/aviation', 'https://www.reddit.com/r/aviation', ''),
+                DirectorySite('EASA', 'https://www.easa.europa.eu/en/regulations', 'règlements'))),)))
+        text = ad.render(entry(directory=True), CONFIG, policy)
+        section = text[text.index('## Annuaire des sites par domaine'):text.index('## Sources de ta fonction')]
+        self.assertIn('### Aéronautique', section)
+        self.assertLess(section.index('[EASA](https://www.easa.europa.eu/en/regulations) (règlements)'),
+                        section.index('[Reddit r/aviation](https://www.reddit.com/r/aviation)'))
+        self.assertIn('Site exclu', section)
+        self.assertNotIn('## Annuaire des sites par domaine', ad.render(entry(), CONFIG, policy))
 
     def test_sources_listed(self):
         """chaque source de la fonction de l'agent est listée."""

@@ -6,7 +6,8 @@ universitaire de l'information (à appliquer sur tous les agents). »
 
 Layers (domain-driven design, rule of Timmy):
 - domain.py: SourceTier, the SourcePolicy aggregate that sorts a web address
-  into a tier, and the review of the sources of a demonstration;
+  into a tier, the review of the sources of a demonstration, and the
+  SourceDirectory of trusted sites by field (DirectorySection, DirectorySite);
 - repository.py: infrastructure (tools/source-quality.json, and the official
   authorities of tools/official-sources.json for the official tier).
 check_format.py (code « source-demonstration ») and the agent files

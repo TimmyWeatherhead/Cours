@@ -5,7 +5,9 @@
       "id": "officielle",
       "label": "Source officielle",
       "official_authorities": true,
-      "domains": ["eduscol.education.fr", "iso.org", "afnor.org"],
+      "domains": [
+        "eduscol.education.fr", "iso.org", "afnor.org", "esa.int", "nasa.gov", "cnes.fr", "asc-csa.gc.ca", "geoportail.gouv.fr", "entreprises.gouv.fr", "douane.gouv.fr", "ademe.fr", "ineris.fr", "inrs.fr", "ameli.fr", "lne.fr", "onisep.fr"
+      ],
       "sufficient": true
     },
     {
@@ -15,7 +17,8 @@
         "hal.science", "archives-ouvertes.fr", "theses.fr", "cnrs.fr", "inria.fr", "ens.fr", "ens-lyon.fr",
         "ens-paris-saclay.fr", "polytechnique.edu", "polytechnique.fr", "centralesupelec.fr", "numdam.org",
         "persee.fr", "openedition.org", "exo7.emath.fr", "epfl.ch", "ethz.ch", "uclouvain.be", "ulb.ac.be", "ulb.be",
-        "ams.org", "smf.emath.fr", "springer.com", "cambridge.org", "sciencedirect.com"
+        "ams.org", "smf.emath.fr", "springer.com", "cambridge.org", "sciencedirect.com",
+        "cea.fr", "cea-tech.fr", "ipht.fr", "ihes.fr", "ihp.fr", "onera.fr", "home.cern", "gallica.bnf.fr", "enac.fr", "isae-supaero.fr", "artsetmetiers.fr", "lecnam.net", "ifpenergiesnouvelles.fr", "aiaa.org"
       ],
       "host_patterns": [
         "(^|\\.)univ-[a-z0-9-]+\\.fr$",
@@ -32,15 +35,65 @@
       "label": "Site pédagogique (complément)",
       "domains": [
         "bibmath.net", "demonstrations-mathematiques.com", "acadomia.fr", "mathformulas.in", "mathreference.org",
-        "youtube.com"
+        "youtube.com", "freecodecamp.org", "w3schools.com", "openclassrooms.com", "roadmap.sh", "leetcode.com", "codewars.com", "zestedesavoir.com", "fun-mooc.fr", "arxiv.org"
       ],
       "sufficient": false
+    },
+    {
+      "id": "professionnelle",
+      "label": "Organisme professionnel ou constructeur (complément)",
+      "domains": [
+        "developer.mozilla.org", "github.com", "ardupilot.org", "px4.io", "gifas.asso.fr", "aerospace-valley.com",
+        "airemploi.fr", "airbus.com", "safran-group.com", "safran-helicopter-engines.com", "dassault-aviation.com", "atr-aircraft.com",
+        "dji.com", "spacex.com", "ariane.group", "rocketlab.com", "blueorigin.com", "arianespace.com",
+        "iafastro.org", "cetim.fr", "cetiat.fr", "instituts-carnot.fr", "symop.com", "cecimo.eu",
+        "amtonline.com", "haascnc.com", "sandvik.coromant.com", "iscar.com", "renishaw.com", "heidenhain.fr",
+        "fanuc.eu", "fim.net", "cinov.asso.fr", "metiersindustrie.fr", "apec.fr", "irt-jules-verne.fr",
+        "irt-saintexupery.com", "irt-m2p.fr", "techniques-ingenieur.fr", "imdrr.fr", "afim.asso.fr", "clubdemeter.com",
+        "aslog.org", "francelogistique.fr", "tlf.asso.fr", "fntr.fr"
+      ],
+      "sufficient": false
+    },
+    {
+      "id": "veille",
+      "label": "Veille (presse, blogs, salons, boutiques)",
+      "domains": [
+        "dev.to", "infoq.com", "jdn.fr", "joelonsoftware.com", "blog.codinghorror.com", "martinfowler.com",
+        "jvns.ca", "simonwillison.net", "netflixtechblog.com", "testing.googleblog.com", "github.blog", "blog.cloudflare.com",
+        "vercel.com", "krebsonsecurity.com", "schneier.com", "troyhunt.com", "putaindecode.io", "blog.ippon.fr",
+        "blog.zenika.com", "blog.octo.com", "korben.info", "linuxfr.org", "developpez.com", "nextinpact.com",
+        "numerama.com", "zataz.com", "it-connect.fr", "aviationweek.com", "flightglobal.com", "journal-aviation.com",
+        "air-cosmos.com", "aerotime.aero", "aerobuzz.fr", "cirium.com", "iba.aero", "ch-aviation.com",
+        "aerocontact.com", "aerojobs.fr", "verticalmag.com", "suasnews.com", "dronelife.com", "dronedj.com",
+        "thedronegirl.com", "oscarliang.com", "dronenodes.com", "uavcoach.com", "petapixel.com", "lesnumeriques.com",
+        "tele-pilote.fr", "drone-technologie.fr", "drons.fr", "droneii.com", "spacenews.com", "spaceflightnow.com",
+        "nasaspaceflight.com", "space.com", "spaceintelreport.com", "brycetech.com", "heavens-above.com", "n2yo.com",
+        "spaceflight101.com", "preposterousuniverse.com", "backreaction.blogspot.com", "quantamagazine.org", "profmattstrassler.com", "pourlascience.fr",
+        "futura-sciences.com", "machinedesign.com", "productionmachining.com", "emo-hannover.com", "imts.com", "globalindustrie.com",
+        "micronora.com", "simodec.com", "salonsiane.com", "machinesproduction.fr", "industrie-mag.com", "usinenouvelle.com",
+        "usinedigitale.fr", "resale.fr", "exapro.fr", "perreau-machines-outils.com", "industryweek.com",
+        "maintenanceworld.com", "carl.fr", "dolio.fr", "supplychainmagazine.fr", "blog.hardis-group.com", "supplychaindive.com"
+      ],
+      "sufficient": false,
+      "web_reading": false
+    },
+    {
+      "id": "exclue",
+      "label": "Site exclu (forum, questions-réponses)",
+      "domains": [
+        "reddit.com", "stackoverflow.com", "stackexchange.com", "news.ycombinator.com", "lobste.rs", "usinages.com",
+        "practicalmachinist.com"
+      ],
+      "sufficient": false,
+      "refused": true,
+      "web_reading": false
     }
   ],
   "search_order": [
     "Chercher d'abord une source officielle du domaine : programme et documents ressources (BO, Éduscol), texte de loi ou de règlement (Légifrance, EUR-Lex), norme.",
     "À défaut, une source qui répond à TOUS les critères de qualité universitaire ci-dessous.",
     "Un site pédagogique (bibmath, demonstrations-mathematiques…) ne vient qu'en complément, jamais seul.",
+    "Un organisme professionnel ou un constructeur (fédération, centre technique, fiche d'un produit) ne vient qu'en complément ; un site de veille (presse, blog, salon, boutique) sert à suivre l'actualité d'un domaine, jamais de source d'un cours ; un site exclu (forum, questions-réponses) n'est jamais cité.",
     "Lire la source elle-même (pas un résumé), noter l'auteur, l'établissement, la date et le numéro du théorème ou de la page, puis la citer dans le cours."
   ],
   "criteria": [
@@ -55,5 +108,254 @@
     "blogs, wikis et pages sans auteur identifiable ;",
     "textes générés par une IA ;",
     "sites commerciaux de soutien scolaire, sauf en complément d'une source officielle ou universitaire."
-  ]
+  ],
+  "directory": {
+    "$comment": "Annuaire des sites de confiance par domaine, fourni par Timmy le 2026-12-14 (adresses vérifiées en ligne ce jour-là). Le niveau de confiance de chaque site vient des catégories « tiers » ci-dessus (premier niveau qui couvre son hôte) : chaque site doit y être classé, sans doublon (tests/test_source_quality.py). Rendu dans le fichier des agents marqués « directory » de tools/agents.json.",
+    "verified": "2026-12-14",
+    "sections": [
+      {
+        "field": "Informatique",
+        "sites": [
+        {"name": "MDN Web Docs", "url": "https://developer.mozilla.org", "note": "documentation web de référence, Mozilla"},
+        {"name": "freeCodeCamp", "url": "https://www.freecodecamp.org", "note": "cours gratuits avec certifications"},
+        {"name": "W3Schools", "url": "https://www.w3schools.com", "note": "tutoriels pour débuter"},
+        {"name": "OpenClassrooms", "url": "https://openclassrooms.com", "note": "parcours en français"},
+        {"name": "Stack Overflow", "url": "https://stackoverflow.com", "note": "questions-réponses"},
+        {"name": "Dev.to", "url": "https://dev.to", "note": "blogs communautaires"},
+        {"name": "Hacker News", "url": "https://news.ycombinator.com", "note": "actualités tech"},
+        {"name": "InfoQ", "url": "https://www.infoq.com", "note": "articles en profondeur"},
+        {"name": "JDN", "url": "https://www.jdn.fr", "note": "actualité numérique française"},
+        {"name": "GitHub", "url": "https://github.com", "note": "hébergement de code, open source"},
+        {"name": "LeetCode", "url": "https://leetcode.com", "note": "algorithmie, entretiens"},
+        {"name": "Codewars", "url": "https://www.codewars.com", "note": "exercices de code"},
+        {"name": "Roadmap.sh", "url": "https://roadmap.sh", "note": "parcours d'apprentissage par technologie"},
+        {"name": "Reddit r/programming", "url": "https://www.reddit.com/r/programming"},
+        {"name": "Joel on Software", "url": "https://www.joelonsoftware.com"},
+        {"name": "Coding Horror", "url": "https://blog.codinghorror.com"},
+        {"name": "Martin Fowler", "url": "https://martinfowler.com"},
+        {"name": "Julia Evans", "url": "https://jvns.ca"},
+        {"name": "Simon Willison", "url": "https://simonwillison.net"},
+        {"name": "Netflix Tech Blog", "url": "https://netflixtechblog.com"},
+        {"name": "Google Testing Blog", "url": "https://testing.googleblog.com"},
+        {"name": "GitHub Blog", "url": "https://github.blog"},
+        {"name": "Cloudflare Blog", "url": "https://blog.cloudflare.com"},
+        {"name": "Vercel Blog", "url": "https://vercel.com/blog"},
+        {"name": "Krebs on Security", "url": "https://krebsonsecurity.com"},
+        {"name": "Schneier on Security", "url": "https://www.schneier.com"},
+        {"name": "Troy Hunt", "url": "https://www.troyhunt.com"},
+        {"name": "Lobsters", "url": "https://lobste.rs"},
+        {"name": "Putain de code !", "url": "https://putaindecode.io"},
+        {"name": "Blog Ippon", "url": "https://blog.ippon.fr"},
+        {"name": "Blog Zenika", "url": "https://blog.zenika.com"},
+        {"name": "OCTO Talks !", "url": "https://blog.octo.com"},
+        {"name": "Korben", "url": "https://korben.info"},
+        {"name": "LinuxFr", "url": "https://linuxfr.org"},
+        {"name": "Zeste de Savoir", "url": "https://zestedesavoir.com"},
+        {"name": "Developpez.com", "url": "https://www.developpez.com"},
+        {"name": "Next INpact", "url": "https://nextinpact.com"},
+        {"name": "Numerama", "url": "https://www.numerama.com"},
+        {"name": "ZATAZ", "url": "https://zataz.com", "note": "sécurité"},
+        {"name": "IT-Connect", "url": "https://www.it-connect.fr", "note": "sysadmin"}
+        ]
+      },
+      {
+        "field": "Aéronautique et aviation",
+        "sites": [
+        {"name": "Aviation Week", "url": "https://www.aviationweek.com"},
+        {"name": "FlightGlobal", "url": "https://www.flightglobal.com"},
+        {"name": "Le Journal de l'Aviation", "url": "https://www.journal-aviation.com"},
+        {"name": "Air & Cosmos", "url": "https://www.air-cosmos.com"},
+        {"name": "Aerotime", "url": "https://www.aerotime.aero"},
+        {"name": "Aerobuzz", "url": "https://www.aerobuzz.fr"},
+        {"name": "Cirium", "url": "https://www.cirium.com", "note": "données et analyses"},
+        {"name": "IBA", "url": "https://www.iba.aero", "note": "intelligence de marché"},
+        {"name": "ch-aviation", "url": "https://www.ch-aviation.com", "note": "flottes et compagnies"},
+        {"name": "AIAA", "url": "https://www.aiaa.org", "note": "institut américain d'aéronautique"},
+        {"name": "GIFAS", "url": "https://www.gifas.asso.fr", "note": "fédération française"},
+        {"name": "Aerospace Valley", "url": "https://www.aerospace-valley.com", "note": "pôle de compétitivité"},
+        {"name": "Airemploi", "url": "https://www.airemploi.fr", "note": "observatoire des métiers"},
+        {"name": "Aerocontact", "url": "https://www.aerocontact.com", "note": "emploi"},
+        {"name": "Aerojobs", "url": "https://www.aerojobs.fr", "note": "emploi"},
+        {"name": "Airbus", "url": "https://www.airbus.com"},
+        {"name": "Safran", "url": "https://www.safran-group.com"},
+        {"name": "Dassault Aviation", "url": "https://www.dassault-aviation.com"},
+        {"name": "ATR", "url": "https://www.atr-aircraft.com"},
+        {"name": "ENAC", "url": "https://www.enac.fr", "note": "école nationale de l'aviation civile"},
+        {"name": "ISAE-SUPAERO", "url": "https://www.isae-supaero.fr"},
+        {"name": "Aviation Stack Exchange", "url": "https://aviation.stackexchange.com"},
+        {"name": "Reddit r/aviation", "url": "https://www.reddit.com/r/aviation"},
+        {"name": "Reddit r/flying", "url": "https://www.reddit.com/r/flying"}
+        ]
+      },
+      {
+        "field": "Hélicoptères et réglementation EASA",
+        "sites": [
+        {"name": "Vertical Magazine", "url": "https://www.verticalmag.com"},
+        {"name": "Safran Helicopter Engines", "url": "https://www.safran-helicopter-engines.com"},
+        {"name": "EASA, règlements", "url": "https://www.easa.europa.eu/en/regulations", "note": "Easy Access Rules : CS-27, CS-29, Part-21, M, 66, 145, FCL"},
+        {"name": "EUR-Lex", "url": "https://eur-lex.europa.eu", "note": "textes réglementaires officiels"}
+        ]
+      },
+      {
+        "field": "Drones",
+        "sites": [
+        {"name": "sUAS News", "url": "https://suasnews.com"},
+        {"name": "DroneLife", "url": "https://dronelife.com"},
+        {"name": "DroneDJ", "url": "https://dronedj.com"},
+        {"name": "Drone Girl", "url": "https://www.thedronegirl.com"},
+        {"name": "Oscar Liang", "url": "https://oscarliang.com", "note": "référence FPV"},
+        {"name": "Drone Nodes", "url": "https://dronenodes.com", "note": "technique et électronique"},
+        {"name": "ArduPilot", "url": "https://ardupilot.org", "note": "autopilotes open source"},
+        {"name": "PX4", "url": "https://px4.io", "note": "pilotage open source"},
+        {"name": "UAVCoach", "url": "https://uavcoach.com", "note": "pilote professionnel"},
+        {"name": "DJI Enterprise", "url": "https://enterprise.dji.com"},
+        {"name": "PetaPixel", "url": "https://petapixel.com", "note": "photo aérienne"},
+        {"name": "Les Numériques", "url": "https://www.lesnumeriques.com", "note": "tests"},
+        {"name": "Géoportail", "url": "https://www.geoportail.gouv.fr", "note": "zones de vol en France"},
+        {"name": "Reddit r/drones", "url": "https://www.reddit.com/r/drones"},
+        {"name": "Reddit r/fpv", "url": "https://www.reddit.com/r/fpv"},
+        {"name": "Télépilote", "url": "https://www.tele-pilote.fr/blog/"},
+        {"name": "Drone Technologie", "url": "https://drone-technologie.fr/blog-drone-technologie/"},
+        {"name": "Drons.fr", "url": "https://drons.fr/", "note": "boutique"},
+        {"name": "Drone Industry Insights", "url": "https://droneii.com/drone-publications", "note": "études de marché"}
+        ]
+      },
+      {
+        "field": "Spatial",
+        "sites": [
+        {"name": "SpaceNews", "url": "https://spacenews.com"},
+        {"name": "Spaceflight Now", "url": "https://spaceflightnow.com"},
+        {"name": "NASASpaceflight.com", "url": "https://www.nasaspaceflight.com"},
+        {"name": "Space.com", "url": "https://www.space.com"},
+        {"name": "ESA", "url": "https://www.esa.int"},
+        {"name": "NASA", "url": "https://www.nasa.gov"},
+        {"name": "CNES", "url": "https://cnes.fr"},
+        {"name": "ASC-CSA", "url": "https://www.asc-csa.gc.ca", "note": "agence spatiale canadienne"},
+        {"name": "Space Intel Report", "url": "https://spaceintelreport.com"},
+        {"name": "Bryce Tech", "url": "https://brycetech.com"},
+        {"name": "IAF", "url": "https://www.iafastro.org"},
+        {"name": "SpaceX", "url": "https://www.spacex.com"},
+        {"name": "ArianeGroup", "url": "https://www.ariane.group"},
+        {"name": "Rocket Lab", "url": "https://www.rocketlab.com"},
+        {"name": "Blue Origin", "url": "https://www.blueorigin.com"},
+        {"name": "Arianespace", "url": "https://www.arianespace.com"},
+        {"name": "Heavens Above", "url": "https://www.heavens-above.com", "note": "passages visibles"},
+        {"name": "N2YO", "url": "https://www.n2yo.com", "note": "suivi satellites"},
+        {"name": "Spaceflight101", "url": "https://spaceflight101.com"},
+        {"name": "arXiv", "url": "https://arxiv.org"}
+        ]
+      },
+      {
+        "field": "Physique théorique et mécanique physique",
+        "sites": [
+        {"name": "CEA", "url": "https://www.cea.fr"},
+        {"name": "CNRS", "url": "https://www.cnrs.fr"},
+        {"name": "Institut de physique", "url": "https://www.inp.cnrs.fr"},
+        {"name": "IPhT", "url": "https://www.ipht.fr", "note": "physique théorique (Saclay)"},
+        {"name": "IHÉS", "url": "https://www.ihes.fr"},
+        {"name": "Institut Henri Poincaré", "url": "https://www.ihp.fr"},
+        {"name": "ONERA", "url": "https://www.onera.fr"},
+        {"name": "CERN", "url": "https://home.cern"},
+        {"name": "MIT OpenCourseWare", "url": "https://ocw.mit.edu"},
+        {"name": "Stanford Encyclopedia of Philosophy", "url": "https://plato.stanford.edu"},
+        {"name": "HyperPhysics", "url": "http://hyperphysics.phy-astr.gsu.edu"},
+        {"name": "FUN-MOOC", "url": "https://www.fun-mooc.fr"},
+        {"name": "CEL", "url": "https://cel.archives-ouvertes.fr", "note": "polycopiés universitaires"},
+        {"name": "HAL", "url": "https://hal.science", "note": "archive ouverte française"},
+        {"name": "Gallica", "url": "https://gallica.bnf.fr", "note": "textes historiques"},
+        {"name": "NASA ADS", "url": "https://ui.adsabs.harvard.edu"},
+        {"name": "Sean Carroll", "url": "https://www.preposterousuniverse.com"},
+        {"name": "Backreaction (Sabine Hossenfelder)", "url": "https://backreaction.blogspot.com"},
+        {"name": "Quanta Magazine", "url": "https://www.quantamagazine.org"},
+        {"name": "Matt Strassler", "url": "https://profmattstrassler.com"},
+        {"name": "Pour la Science", "url": "https://www.pourlascience.fr"},
+        {"name": "Futura-Sciences", "url": "https://www.futura-sciences.com"},
+        {"name": "Images des Mathématiques", "url": "https://images.math.cnrs.fr"},
+        {"name": "IFP Energies Nouvelles", "url": "https://www.ifpenergiesnouvelles.fr"},
+        {"name": "CETIM", "url": "https://www.cetim.fr"},
+        {"name": "LNE", "url": "https://www.lne.fr"},
+        {"name": "CETIAT", "url": "https://www.cetiat.fr"},
+        {"name": "AFNOR", "url": "https://www.afnor.org"},
+        {"name": "Instituts Carnot", "url": "https://www.instituts-carnot.fr"},
+        {"name": "Arts et Métiers", "url": "https://www.artsetmetiers.fr"}
+        ]
+      },
+      {
+        "field": "Machine-outil et mécanique industrielle",
+        "sites": [
+        {"name": "Machine Design", "url": "https://www.machinedesign.com"},
+        {"name": "Production Machining", "url": "https://www.productionmachining.com"},
+        {"name": "EMO Hannover", "url": "https://www.emo-hannover.com", "note": "salon mondial"},
+        {"name": "IMTS", "url": "https://www.imts.com", "note": "salon américain"},
+        {"name": "Global Industrie", "url": "https://www.globalindustrie.com"},
+        {"name": "Micronora", "url": "https://www.micronora.com"},
+        {"name": "SIMODEC", "url": "https://www.simodec.com", "note": "décolletage"},
+        {"name": "Salon SIANE", "url": "https://www.salonsiane.com"},
+        {"name": "Symop", "url": "https://www.symop.com", "note": "syndicat français"},
+        {"name": "CECIMO", "url": "https://www.cecimo.eu", "note": "fédération européenne"},
+        {"name": "AMT", "url": "https://www.amtonline.com", "note": "association américaine"},
+        {"name": "Practical Machinist", "url": "https://www.practicalmachinist.com"},
+        {"name": "Haas", "url": "https://www.haascnc.com"},
+        {"name": "Sandvik Coromant", "url": "https://www.sandvik.coromant.com"},
+        {"name": "Iscar", "url": "https://www.iscar.com"},
+        {"name": "Renishaw", "url": "https://www.renishaw.com"},
+        {"name": "Heidenhain France", "url": "https://www.heidenhain.fr"},
+        {"name": "Fanuc Europe", "url": "https://www.fanuc.eu"},
+        {"name": "Usinages.com", "url": "https://www.usinages.com", "note": "forum francophone de référence"},
+        {"name": "Machines Production", "url": "https://www.machinesproduction.fr"},
+        {"name": "Industrie Mag", "url": "https://www.industrie-mag.com"},
+        {"name": "Usine Nouvelle", "url": "https://www.usinenouvelle.com"},
+        {"name": "L'Usine Digitale", "url": "https://www.usinedigitale.fr"},
+        {"name": "FIM", "url": "https://www.fim.net", "note": "fédération des industries mécaniques"},
+        {"name": "CINOV", "url": "https://www.cinov.asso.fr"},
+        {"name": "Métiers de l'Industrie", "url": "https://www.metiersindustrie.fr"},
+        {"name": "ONISEP", "url": "https://www.onisep.fr"},
+        {"name": "APEC", "url": "https://www.apec.fr"},
+        {"name": "RESALE", "url": "https://www.resale.fr", "note": "machines d'occasion, boutique"},
+        {"name": "Exapro", "url": "https://www.exapro.fr", "note": "machines d'occasion, boutique"},
+        {"name": "Perreau Machines-Outils", "url": "https://perreau-machines-outils.com", "note": "boutique"},
+        {"name": "CEA Tech", "url": "https://www.cea-tech.fr"},
+        {"name": "IRT Jules Verne", "url": "https://www.irt-jules-verne.fr", "note": "fabrication avancée"},
+        {"name": "IRT Saint-Exupéry", "url": "https://www.irt-saintexupery.com"},
+        {"name": "IRT M2P", "url": "https://www.irt-m2p.fr"},
+        {"name": "Techniques de l'Ingénieur", "url": "https://www.techniques-ingenieur.fr"},
+        {"name": "IndustryWeek", "url": "https://www.industryweek.com"},
+        {"name": "Reddit r/MechanicalEngineering", "url": "https://www.reddit.com/r/MechanicalEngineering"}
+        ]
+      },
+      {
+        "field": "Maintenance industrielle",
+        "sites": [
+        {"name": "INERIS", "url": "https://www.ineris.fr"},
+        {"name": "INRS", "url": "https://www.inrs.fr"},
+        {"name": "Ameli Risques Pro", "url": "https://risquesprofessionnels.ameli.fr"},
+        {"name": "IMdR", "url": "https://www.imdrr.fr", "note": "maîtrise des risques"},
+        {"name": "AFIM", "url": "https://www.afim.asso.fr", "note": "association française des responsables de maintenance"},
+        {"name": "CNAM / Cnam", "url": "https://www.lecnam.net", "note": "formation maintenance"},
+        {"name": "Maintenance World", "url": "https://www.maintenanceworld.com"},
+        {"name": "Carl", "url": "https://www.carl.fr", "note": "GMAO"},
+        {"name": "Dolio", "url": "https://www.dolio.fr", "note": "GMAO"}
+        ]
+      },
+      {
+        "field": "Logistique",
+        "sites": [
+        {"name": "Entreprises.gouv.fr", "url": "https://www.entreprises.gouv.fr"},
+        {"name": "Ministère de la Transition écologique", "url": "https://www.ecologie.gouv.fr"},
+        {"name": "Douanes", "url": "https://www.douane.gouv.fr"},
+        {"name": "ADEME", "url": "https://www.ademe.fr", "note": "logistique durable"},
+        {"name": "Club Déméter", "url": "https://www.clubdemeter.com"},
+        {"name": "ASLOG", "url": "https://www.aslog.org"},
+        {"name": "France Logistique", "url": "https://www.francelogistique.fr"},
+        {"name": "TLF", "url": "https://www.tlf.asso.fr"},
+        {"name": "FNTR", "url": "https://www.fntr.fr"},
+        {"name": "CRET-LOG", "url": "http://cret-log.univ-amu.fr"},
+        {"name": "Supply Chain Magazine", "url": "https://www.supplychainmagazine.fr"},
+        {"name": "Blog Hardis Group", "url": "https://blog.hardis-group.com"},
+        {"name": "Supply Chain Dive", "url": "https://www.supplychaindive.com"},
+        {"name": "Reddit r/logistics", "url": "https://www.reddit.com/r/logistics"}
+        ]
+      }
+    ]
+  }
 }
