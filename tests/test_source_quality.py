@@ -22,7 +22,8 @@ sys.path.insert(0, str(ROOT / 'tools'))
 
 from source_quality import repository  # noqa: E402
 from source_quality.domain import (  # noqa: E402
-    ACADEMIC, COMPLEMENT, OFFICIAL, SourcePolicy, SourceTier, proof_findings)
+    ACADEMIC, COMPLEMENT, EXCLUDED, OFFICIAL, PROFESSIONAL, WATCH, DirectorySection, DirectorySite, SourceDirectory,
+    SourcePolicy, SourceTier, proof_findings)
 
 
 def policy() -> SourcePolicy:
@@ -31,6 +32,8 @@ def policy() -> SourcePolicy:
             SourceTier(OFFICIAL, 'Source officielle', ('education.gouv.fr',), (), True),
             SourceTier(ACADEMIC, 'Source universitaire', ('hal.science',), (r'(^|\.)univ-[a-z0-9-]+\.fr$', r'\.edu$'), True),
             SourceTier(COMPLEMENT, 'Site pédagogique', ('bibmath.net',), (), False),
+            SourceTier(WATCH, 'Veille', ('korben.info',), (), False, web_reading=False),
+            SourceTier(EXCLUDED, 'Exclu', ('reddit.com',), (), False, refused=True, web_reading=False),
         ),
         criteria=('Auteur universitaire identifiable.',),
         excluded=('Forums.',),
@@ -87,6 +90,50 @@ class TestProofFindings(unittest.TestCase):
         self.assertIn('blog.example.com', findings[0])
 
 
+    def test_refused_site_is_named(self):
+        """démonstration : un site exclu (forum, questions-réponses) est refusé, même à côté d'une bonne source."""
+        findings = proof_findings(policy(), ['https://perso.univ-rennes1.fr/a.pdf', 'https://www.reddit.com/r/x'])
+        self.assertEqual(len(findings), 1)
+        self.assertIn('reddit.com', findings[0])
+        self.assertIn('exclu', findings[0])
+
+    def test_watch_site_is_not_enough_alone(self):
+        """démonstration : un site de veille (presse, blog) ne suffit pas seul."""
+        self.assertEqual(len(proof_findings(policy(), ['https://korben.info/x'])), 1)
+
+
+def directory() -> SourceDirectory:
+    return SourceDirectory((
+        DirectorySection('Informatique', (DirectorySite('Korben', 'https://korben.info', ''),
+                                          DirectorySite('Université', 'https://www.univ-lille.fr', 'cours'))),
+        DirectorySection('Aéronautique', (DirectorySite('Inconnu', 'https://example.com', ''),)),
+    ))
+
+
+class TestDirectory(unittest.TestCase):
+    def test_sites_grouped_by_tier_in_policy_order(self):
+        """annuaire : les sites d'un domaine sont rangés par niveau de confiance, du plus sûr au moins sûr."""
+        groups = policy().by_tier(directory().sections[0])
+        self.assertEqual([tier.identifier for tier, _ in groups], [ACADEMIC, WATCH])
+        self.assertEqual([site.name for site in groups[0][1]], ['Université'])
+
+    def test_unclassified_sites_are_listed(self):
+        """annuaire : un site de l'annuaire qu'aucun niveau ne couvre est signalé, pour le classer."""
+        self.assertEqual([site.name for site in policy().unclassified(directory())], ['Inconnu'])
+
+    def test_duplicates_are_listed(self):
+        """annuaire : un site présent deux fois (même hôte et même chemin) est signalé comme doublon."""
+        twice = SourceDirectory((DirectorySection('A', (DirectorySite('X', 'https://www.x.org/', ''),)),
+                                 DirectorySection('B', (DirectorySite('X bis', 'https://x.org', ''),))))
+        self.assertEqual(twice.duplicates(), ['x.org'])
+        self.assertEqual(directory().duplicates(), [])
+
+    def test_unreadable_tiers(self):
+        """annuaire : les sites de veille et les sites exclus ne sont pas lus par les agents sur le web."""
+        readable = [tier.identifier for tier in policy().tiers if tier.web_reading]
+        self.assertEqual(readable, [OFFICIAL, ACADEMIC, COMPLEMENT])
+
+
 class TestRepository(unittest.TestCase):
     def test_real_policy_takes_official_authorities(self):
         """qualité des sources : les domaines officiels viennent du registre des sources officielles (Légifrance, Éduscol, UE, ONU)."""
@@ -98,7 +145,20 @@ class TestRepository(unittest.TestCase):
         """qualité des sources : le fichier de règles donne l'ordre de recherche, les critères universitaires et les exclusions."""
         real = repository.load_policy(ROOT)
         self.assertTrue(real.search_order and real.criteria and real.excluded)
-        self.assertEqual([t.identifier for t in real.tiers], [OFFICIAL, ACADEMIC, COMPLEMENT])
+        self.assertEqual([t.identifier for t in real.tiers], [OFFICIAL, ACADEMIC, COMPLEMENT, PROFESSIONAL, WATCH, EXCLUDED])
+
+    def test_real_directory_is_classified_without_duplicates(self):
+        """annuaire : chaque site de l'annuaire réel a un niveau de confiance, et aucun n'y est deux fois."""
+        real = repository.load_policy(ROOT)
+        self.assertTrue(real.directory.sections)
+        self.assertEqual([site.url for site in real.unclassified(real.directory)], [])
+        self.assertEqual(real.directory.duplicates(), [])
+
+    def test_real_forums_are_refused(self):
+        """annuaire : les forums et sites de questions-réponses de l'annuaire (Reddit, Stack Overflow…) sont exclus."""
+        real = repository.load_policy(ROOT)
+        for url in ('https://www.reddit.com/r/aviation', 'https://stackoverflow.com', 'https://aviation.stackexchange.com'):
+            self.assertTrue(real.tier_of(url).refused, url)
 
 
 if __name__ == '__main__':

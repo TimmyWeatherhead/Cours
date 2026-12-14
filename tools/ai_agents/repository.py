@@ -33,6 +33,7 @@ def parse_agent(entry: dict) -> AgentProfile:
         keeps_invariants=entry.get('keeps_invariants', False),
         tool=entry.get('tool'),
         subjects=tuple(entry.get('subjects', [])),
+        directory=entry.get('directory', False),
     )
 
 
@@ -95,8 +96,8 @@ def touched_files(root: Path, base: str) -> list[tuple[str, str]]:
 
 
 def web_domains(root: Path, agents: list[AgentProfile], policy: SourcePolicy) -> list[str]:
-    """Sites the agents may read: every tier of the source policy, and the web sources of the agents."""
-    domains = {domain for tier in policy.tiers for domain in tier.domains}
+    """Sites the agents may read: every tier of the source policy marked for reading, and the web sources of the agents."""
+    domains = {domain for tier in policy.tiers if tier.web_reading for domain in tier.domains}
     domains |= {host_of(url) for a in agents for url in a.web_sources}
     return sorted(d for d in domains if d)
 

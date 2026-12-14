@@ -55,7 +55,8 @@ Ordre de recherche :
 1. Chercher d'abord une source officielle du domaine : programme et documents ressources (BO, Éduscol), texte de loi ou de règlement (Légifrance, EUR-Lex), norme.
 2. À défaut, une source qui répond à TOUS les critères de qualité universitaire ci-dessous.
 3. Un site pédagogique (bibmath, demonstrations-mathematiques…) ne vient qu'en complément, jamais seul.
-4. Lire la source elle-même (pas un résumé), noter l'auteur, l'établissement, la date et le numéro du théorème ou de la page, puis la citer dans le cours.
+4. Un organisme professionnel ou un constructeur (fédération, centre technique, fiche d'un produit) ne vient qu'en complément ; un site de veille (presse, blog, salon, boutique) sert à suivre l'actualité d'un domaine, jamais de source d'un cours ; un site exclu (forum, questions-réponses) n'est jamais cité.
+5. Lire la source elle-même (pas un résumé), noter l'auteur, l'établissement, la date et le numéro du théorème ou de la page, puis la citer dans le cours.
 
 Critères de qualité universitaire (tous exigés) :
 
