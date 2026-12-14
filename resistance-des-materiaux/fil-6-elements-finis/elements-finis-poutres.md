@@ -842,6 +842,6 @@ print(f"réactions en A : X = {shown(reactions[0]):.0f} N, "
 - [code_aster (EDF) — documentation de référence r3.08.01, éléments de poutre « exacts »](https://docaster-en-codeaster-doc-4113bb35b8213385c636b94f1536856d7f617.gitlab.io/manuals/man_r/r3/r3.08.01/index.html)
 - [Université de Toulon, F. Golay — Théorèmes de l'énergie en théorie des poutres](https://freddy.univ-tln.fr/Doc/rdm_fr/3_Energie_3.html)
 - [STAD — caractéristiques des poutrelles IPE](https://www.stad.fr/types-profils-ipe)
-- [Tata Steel — profils creux carrés EN 10210 (Celsius)](https://tatasteeleurope.com/construction/products/tube/structural-hollow-sections/blue-book/shs/celsius-s460nh)
+- [Tata Steel — profils creux carrés EN 10210 (Celsius)](https://web.archive.org/web/20240514162527/https://www.tatasteeleurope.com/construction/products/tube/structural-hollow-sections/blue-book/shs/celsius-s460nh)
 - [Master Mécanique, fiche nationale RNCP38682 (France compétences)](https://www.francecompetences.fr/recherche/rncp/38682/)
 - [Annuaire des sites de résistance des matériaux (cours, exercices, formulaires)](../parcours/ressources.md)

@@ -241,4 +241,4 @@ Les articles de Smals Research concluent de la même façon : la vraie question 
 - [Manuel du langage Cypher (Neo4j)](https://neo4j.com/docs/cypher-manual/current/)
 - [Norme ISO/IEC 39075:2024, langage GQL (ISO)](https://www.iso.org/fr/standard/76120.html)
 - [Vidéos : bases de données orientées graphe et Neo4j (YouTube)](https://www.youtube.com/results?search_query=base+de+donn%C3%A9es+orient%C3%A9e+graphe+neo4j+cypher)
-- [Classement des bases orientées graphe (DB-Engines)](https://db-engines.com/en/ranking/graph+dbms)
+- [Classement des bases orientées graphe (DB-Engines)](https://web.archive.org/web/20261112065652/https://db-engines.com/en/ranking/graph+dbms)

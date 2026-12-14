@@ -775,7 +775,7 @@ for count in (1, 2, 4):
 - [YouTube — vibrations des poutres en flexion, poutre console, modes propres](https://www.youtube.com/results?search_query=vibrations+poutre+console+modes+propres+flexion)
 - [YouTube — consistent and lumped mass matrix, beam element, finite element](https://www.youtube.com/results?search_query=consistent+lumped+mass+matrix+beam+element+finite+element)
 - [B. Bergeot — vibrations des systèmes continus, poutre encastrée-libre (diaporama)](https://baptistebergeotacademic.github.io/AcademicWebsite/documents/Diaporama_Vibrations_SytemesContinus_v1.pdf)
-- [T. Haukaas (UBC) — matrices de masse des éléments de barre et de poutre](https://civil-terje.sites.olt.ubc.ca/files/2024/02/Mass-Matrix-for-Truss-and-Frame-Elements.pdf)
+- [T. Haukaas (UBC) — matrices de masse des éléments de barre et de poutre](https://web.archive.org/web/20240226131400/https://civil-terje.sites.olt.ubc.ca/files/2024/02/Mass-Matrix-for-Truss-and-Frame-Elements.pdf)
 - [Catalogue STAD des poutrelles IPE (moments quadratiques, masses linéiques)](https://www.stad.fr/types-profils-ipe)
 - [Palan électrique à chaîne GIS LP 500 — caractéristiques techniques (vitesses de levage)](https://manualslib.fr/manual/507830/Gis-Lp-500.html?page=24)
 - [Master Mécanique, fiche nationale RNCP38682 (France compétences)](https://www.francecompetences.fr/recherche/rncp/38682/)

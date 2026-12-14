@@ -648,7 +648,7 @@ print(f"temps de cycle moyen pendant le correctif : {cycle:.1f} jours".replace("
 
 - [Guide Scrum (novembre 2020), scrumguides.org](https://scrumguides.org/)
 - [The Kanban Guide, kanbanguides.org](https://kanbanguides.org/)
-- [Scrumban, l'essai d'origine de Corey Ladas (Agile Alliance)](https://www.agilealliance.org/tag/scrumban/)
+- [Scrumban, l'essai d'origine de Corey Ladas (Agile Alliance)](https://web.archive.org/web/20250423204256/https://www.agilealliance.org/tag/scrumban/)
 - [Chercher « scrumban tutorial » sur YouTube](https://www.youtube.com/results?search_query=scrumban+tutorial)
 - [Chercher « scrumban vs kanban vs scrum » sur YouTube](https://www.youtube.com/results?search_query=scrumban+vs+kanban+vs+scrum)
 - [Chercher « classes of service kanban » sur YouTube](https://www.youtube.com/results?search_query=classes+of+service+kanban)

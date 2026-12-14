@@ -28,14 +28,14 @@ flowchart TB
 | Site | Points forts | Usage conseillé |
 |---|---|---|
 | [Mathovore](https://www.mathovore.fr/) | Retrace bien les notions à savoir, du collège au lycée ; cours complets | Première approche d'une notion ; les exercices peuvent manquer |
-| [XMaths](https://xmaths.free.fr/) | Particulièrement rigoureux sur les cours et leçons ; exercices nombreux et corrigés dans le détail | Leçon de référence, réentraînement |
+| [XMaths](https://web.archive.org/web/20260412030623/http://xmaths.free.fr/) | Particulièrement rigoureux sur les cours et leçons ; exercices nombreux et corrigés dans le détail | Leçon de référence, réentraînement |
 | [Maths-France](https://www.maths-france.fr/) | Lycée et prépa ; grand nombre de fiches résumés | Fiche de révision avant un contrôle |
 | [XM1Math — 1ère spé](https://www.xm1math.net/premiere_spe_gen/index.html#SECTION1) | Cours et exercices interactifs de spécialité 1ère | Approfondissement du palier 2 |
 
 # Exercices et entraînement
 
 - [Ilemaths](https://www.ilemaths.net/) : excellent pour les **exercices** ; les cours y sont présents mais parfois légers. Le **forum** permet de demander de l'aide sur un exercice précis.
-- [XMaths](https://xmaths.free.fr/) : exercices corrigés dans les moindres détails.
+- [XMaths](https://web.archive.org/web/20260412030623/http://xmaths.free.fr/) : exercices corrigés dans les moindres détails.
 
 # DS, DM et annales
 
