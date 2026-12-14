@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Équiprojectivité sur la bielle à θ = 60° : la vitesse de A, 3,14 m/s perpendiculaire à OA, a une projection de 3,00 m/s sur la direction AB ; la vitesse de B, horizontale, doit avoir la même projection, d'où 3,07 m/s ; en dessous, la vitesse du coulisseau en fonction de θ, maximale vers 77°</title>
+<title id="t">Équiprojectivité sur la bielle à θ = 60° : la vitesse de A, ≈ 3,14 m/s perpendiculaire à OA, a une projection de ≈ 3,00 m/s sur la direction AB ; la vitesse de B, horizontale, doit avoir la même projection, d'où ≈ 3,07 m/s ; en dessous, la vitesse du coulisseau en fonction de θ, maximale vers 77°</title>
 <rect x="1" y="1" width="918" height="558" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
@@ -16,18 +16,18 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="154.71796769724492" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="572.4099870362662" y="226" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
 <line x1="250.0" y1="130.7" x2="168.4" y2="83.6" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.3788377441242" y="77.5939676972449" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">V(A) = 3,14 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.3788377441242" y="77.5939676972449" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">V(A) ≈ 3,14 m/s</text>
 <line x1="250.0" y1="130.7" x2="162.3" y2="111.3" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ar)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="154.25184489118874" y="133.25837687420858" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">3,00 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="154.25184489118874" y="133.25837687420858" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">≈ 3,00 m/s</text>
 <line x1="562.4" y1="200.0" x2="470.3" y2="200.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ab)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="516.3749870362662" y="226" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">V(B) = 3,07 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="516.3749870362662" y="226" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">V(B) ≈ 3,07 m/s</text>
 <line x1="565.0" y1="188.3" x2="477.3" y2="168.8" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#ar)"/>
 <rect x="600" y="60" width="300" height="230" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="92" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Équiprojectivité</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="126" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">V(A) · AB = V(B) · AB</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="160" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">projection de V(A) :</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="184" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">3,00 m/s</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="222" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">V(B) × 0,976 = 3,00</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="184" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">≈ 3,00 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="222" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">V(B) × 0,976 ≈ 3,00</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750" y="250" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">V(B) ≈ 3,07 m/s</text>
 <line x1="106.0" y1="510.0" x2="724.0" y2="510.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="110.0" y1="514.0" x2="110.0" y2="318.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
@@ -61,7 +61,7 @@
 <circle cx="310.0" cy="356.5" r="6" fill="#dc2626"/>
 <circle cx="410.0" cy="352.9" r="6" fill="#059669"/>
 <circle cx="366.7" cy="348.1" r="6" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="302.0" y="376.5475568258722" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold">60° : 3,07</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="374.9203673205103" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">90° : 3,14</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="366.66666666666663" y="338.0715833623234" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">max 3,24 vers 77°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="318" y="378" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">60° : ≈ 3,07</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430" y="347" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">90° : ≈ 3,14</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="366.66666666666663" y="332" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">max ≈ 3,24 vers 77°</text>
 </svg>

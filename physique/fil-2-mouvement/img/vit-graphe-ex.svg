@@ -56,5 +56,6 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700" y="276" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">centrée 0,1 s</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820" y="276" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">0,800</text>
 <line x1="640.0" y1="134.0" x2="880.0" y2="134.0" stroke="#6b7280" stroke-width="1"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="330" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">m/s, sur [2 − Δt ; 2]</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="318" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">m/s, sur [2 − Δt ; 2]</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="338" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">dernière ligne : sur [1,95 ; 2,05]</text>
 </svg>

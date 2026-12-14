@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Goutte de lubrifiant lancée horizontalement à 2 m/s depuis 1,25 m : elle tombe pendant 0,50 s et touche le sol à 1,01 m de la verticale de l'arbre ; sa vitesse d'arrivée a pour composantes 2 m/s et 4,95 m/s, soit 5,34 m/s à 68° sous l'horizontale</title>
-<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 450" width="920" height="450" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Goutte de lubrifiant lancée horizontalement à 2 m/s depuis 1,25 m : une position toutes les 0,1 s ; elle tombe pendant ≈ 0,50 s et touche le sol à ≈ 1,01 m de la verticale de l'arbre ; sa vitesse d'arrivée a pour composantes 2 m/s et ≈ −4,95 m/s, soit ≈ 5,34 m/s à ≈ 68° sous l'horizontale</title>
+<rect x="1" y="1" width="918" height="448" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <line x1="106.0" y1="350.0" x2="584.0" y2="350.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="110.0" y1="354.0" x2="110.0" y2="38.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
@@ -37,20 +37,21 @@
 <circle cx="322.3" cy="176.7" r="5" fill="#2563eb"/>
 <circle cx="393.1" cy="250.3" r="5" fill="#2563eb"/>
 <circle cx="463.8" cy="344.9" r="5" fill="#2563eb"/>
-<line x1="467.3" y1="350.0" x2="499.3" y2="350.0" stroke="#059669" stroke-width="3" marker-end="url(#ag)"/>
-<line x1="467.3" y1="350.0" x2="467.3" y2="389.6" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="503.25636550650773" y="340.0" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">vx = 2 m/s</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="459.25636550650773" y="393.6" font-size="12" fill="#7c3aed" text-anchor="end" font-weight="bold">vy = 4,95 m/s</text>
+<line x1="467.3" y1="350.0" x2="495.3" y2="350.0" stroke="#059669" stroke-width="3" marker-end="url(#ag)"/>
+<line x1="467.3" y1="350.0" x2="467.3" y2="419.3" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="499.25636550650773" y="340.0" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">vx = 2 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="459.25636550650773" y="418.0" font-size="12" fill="#7c3aed" text-anchor="end" font-weight="bold">vy ≈ −4,95 m/s</text>
 <circle cx="467.3" cy="350.0" r="7" fill="#dc2626"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="459.25636550650773" y="338.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">sol à 1,01 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="459.25636550650773" y="338.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">sol à ≈ 1,01 m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="127.6923076923077" y="65.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">arbre : v0 = 2 m/s</text>
 <rect x="650" y="70" width="250" height="300" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="102" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Les deux axes</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="136" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">y : 1,25 = 9,81 t² / 2</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="160" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">t = 0,505 s</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="200" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">x : 2 × 0,505</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="224" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">= 1,01 m</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="268" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">vy = 9,81 × 0,505 = 4,95</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="294" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">v = 5,34 m/s</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="318" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">à 68° sous l'horizontale</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="160" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">t ≈ 0,505 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="200" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">x ≈ 2 × 0,505</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="224" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">≈ 1,01 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="268" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">vy ≈ −9,81 × 0,505 ≈ −4,95</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="294" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">v ≈ 5,34 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="318" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">à ≈ 68° sous l'horizontale</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775" y="348" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">un point toutes les 0,1 s</text>
 </svg>

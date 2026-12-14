@@ -25511,6 +25511,152 @@
         "fingerprint": "17641ba333d5",
         "invariants": "ea76267387b7",
         "drawings": "fbeb6e1a4452"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe limitée au texte adapté au niveau (guide § 4 quater), plage Première → BAC+1. Quatre zones écrites dans « Ce que la notion représente » : decrire-repere (référentiel puis repère, notation V(M ∈ S / R), vitesse et accélération : vecteur déplacement et variation de vitesse en Première, dérivées en Terminale, Γ après le bac), solide-indeformable (point matériel puis solide indéformable, translation, rotation, mouvement plan sur la presse de l'exercice 3), rotation-axe-fixe (tours par seconde et périmètre en Première, mouvement circulaire uniforme et repère de Frenet en Terminale, vitesse angulaire annoncée en BUT), torseur-cinematique (produit vectoriel et torseur annoncés en BUT, roue de l'exercice 2 en exemple). La variante BAC+1 de chaque zone reprend le texte d'origine tel quel. Programmes relus : physique-chimie de Première générale (annexe Éduscol spe635 : variation du vecteur vitesse, ni accélération ni rotation) et de Terminale spécialité (vecteurs vitesse et accélération dérivés, repère de Frenet, pas de vitesse angulaire). Dessins non touchés.",
+        "fingerprint": "e8dbaacdd7c9",
+        "invariants": "58bc534a3b72"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exactitude : valeurs des zones recalculées en Python : f = 10 tr/s, ω ≈ 62,83 rad/s, V_A ≈ 3,142 m/s, V_B ≈ 1,571 m/s, périmètre ≈ 0,314 m, Γn = v²/R ≈ 197,4 m/s² (≈ 20 g), variation de vitesse de A en 1 ms ≈ 0,1974 m/s vers O (un centième de tour, 3,6°) ; roue : ω = 12 rad/s, V(H) = 2,4 m/s, IM ≈ 0,141 m, V(M) ≈ 1,697 m/s ; coulisseau à 60° ≈ 3,069 m/s, angle de bielle ≈ 12,5°. Reste du cours refait : 9,55 pour 60/2π, 50,0 m/min et 3183 tr/min (exercice 1), maximum du coulisseau 3,24 m/s vers 76,7° (exercice 3) : aucune erreur. « ≈ » devant toute valeur arrondie des zones.",
+        "fingerprint": "e8dbaacdd7c9",
+        "invariants": "58bc534a3b72"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Lecture de l'élève : chaque variante relue seule. Première : pas de radian dans le raisonnement (tours par seconde, périmètre), « accélération » annoncée pour la Terminale, lien somme des forces / variation du vecteur vitesse cité comme au programme, vitesse angulaire, solide, produit vectoriel et torseur annoncés en BUT sans les prétendre au programme. Terminale : dérivées, Frenet et v²/R du programme ; vitesse angulaire et étude du solide hors programme de la voie générale, annoncées en BUT ; produit vectoriel absent du programme de maths (produit scalaire connu). Liens vers la statique vérifiés. Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "e8dbaacdd7c9",
+        "invariants": "58bc534a3b72"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Pas de ligne Programme officiel (physique hors writing.folders) : rien à corriger. Relu sur les sites officiels le 14/12/2026 : Seconde PC (MENE1901634A, annexe spe634) : vecteur déplacement MM', vecteur vitesse moyenne, principe d'inertie, ni accélération ni dérivée : mention Seconde exacte. Première spé PC (MENE1901635A, annexe spe635) : vecteur variation de vitesse, rôle de la masse, produit scalaire et travail ; le mot cinématique y figure (« le comportement cinématique étant connu ») : ligne 18 corrigée. Terminale spé PC (MENE1921249A, annexe spe249) : dérivées, accélération, Frenet, MCU, référentiel galiléen, pas de vitesse angulaire. Tle STI2D (annexe spe261) : vitesse angulaire, moment, résultante ; 1re STI2D (annexe 2 spe591) : résultante, translation, radian, produit scalaire, pas de vitesse angulaire. SI (spe640) : torseurs cinématiques et vitesses angulaires en Première. Lignes 68, 102, 108 : vitesse angulaire « après le bac / vue en BUT » nuancée (Tle STI2D, SI). Éduscol : aucun nouveau programme de physique-chimie annoncé.",
+        "fingerprint": "c5f3702f7c9c",
+        "invariants": "acbe7dba8839"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe de contrôle après l'agent sources (zones Première/Terminale, lignes 18, 68, 74, 102, 108, 132, 134, 140). Programme de SI du cycle terminal relu (education.gouv.fr, Sciences de l'ingénieur-235884.pdf) : en Première, « Torseurs cinématiques et d'actions mécaniques transmissibles » ; en Terminale, vitesse angulaire. Lignes 18, 68, 102, 108 justes et claires, gardées. Corrigé : l.74 (Tle) « Après le bac » faux pour Ω en SI -> « Plus tard … figure en SI dès la Première, avec le torseur cinématique ; en physique-chimie, en BUT » ; l.134 (1re) « étudié lui aussi en BUT » trompeur -> les deux torseurs sont en SI dès la Première, en BUT en physique-chimie ; l.140 (Tle) même erreur « Après le bac » -> « Ensemble … (en SI dès la Première, repris en BUT) » ; l.132 (1re) « pas au programme du lycée » -> « pas au programme de mathématiques du lycée ; en physique-chimie, on la découvre en BUT ». Aucun calcul ni dessin touché.",
+        "fingerprint": "6d7f92608f21",
+        "invariants": "acbe7dba8839"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 3 blocs python run (ex. 1 tournage, ex. 2 roue, ex. 3 bielle-manivelle) extraits et passés à tools/check_python.py (isolé, deux graines, avertissements = erreurs) : 0 erreur, 0 avertissement, sortie identique d'une exécution à l'autre ; modules math seulement (disponibles dans Pyodide) ; pas de numpy, pas d'appel interdit ; après réécriture, sorties identiques octet pour octet à l'ancien code.",
+        "fingerprint": "771d5f00390e",
+        "invariants": "3ddd1b239503"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : toutes les valeurs des variantes Première, Terminale, BAC+1 et facile, des formules, de l'exemple travaillé et des exercices recalculées (ω ≈ 62,83 rad/s, V_A ≈ 3,142 m/s, V_B ≈ 1,571 m/s, Γn ≈ 197,4 m/s², Δv ≈ 0,197 m/s sur 1 ms, 60/2π ≈ 9,55, N ≈ 795,8 tr/min, Vc' ≈ 50,0 m/min, N' ≈ 3183,1 tr/min, ω = 12 rad/s, V(H) = 2,4 m/s, V(M) ≈ 1,697 m/s, x_B ≈ 220,26 mm, angle bielle ≈ 12,50°, V(A)·u ≈ -2,996 m/s, V_B ≈ -3,069 m/s, 3,142 m/s à 90°, maximum ≈ 3,239 m/s à 76,7°) : toutes concordent avec le code et la démonstration. Ajout de ≈ devant les valeurs arrondies écrites sans marque : tableau des symboles (62,8 rad/s, 796 tr/min, 197 m/s²), étape 4 de l'exemple (3,14 m/s, 197 N), conclusion de l'ex. 1 (50 m/min, 3183 tr/min), solution de l'ex. 3 (43,3 mm écrit 25√3 ≈ 43,3, 12,5°, 3,14 m/s, 3,24 m/s), démonstration de l'ex. 3 (V(A) et u écrits avec ≈) et sa conclusion. Textes alternatifs des images laissés tels quels (dessins de l'agent schémas).",
+        "fingerprint": "771d5f00390e",
+        "invariants": "3ddd1b239503"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : nom français « nom » remplacé par name ; lambda affectée (PEP 8 E731) remplacée par la fonction slider_position ; fonctions vB et xB renommées slider_speed et slider_position (minuscules, PEP 8), paramètre deg renommé angle_deg ; constantes nommées avec leur unité en commentaire (Vc, D, MM_PER_M, FACING_DIAMETERS, r, v, N, SECONDS_PER_MINUTE, DT) au lieu de 600 / 60 et 1e-6 écrits dans les calculs ; une étape par ligne (vitesse de coupe, fréquence nécessaire, norme, projection, dérivée numérique, maximum) dans l'ordre de la démonstration ; produit vectoriel avec docstring ; lignes ramenées sous 100 caractères. Cas limites : u_x ≠ 0 car L > R (commenté), racine de L² - R² sin² θ toujours positive, boucles bornées, aucune division par zéro.",
+        "fingerprint": "771d5f00390e",
+        "invariants": "3ddd1b239503"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image des 7 dessins (rendu Chrome headless, chacun à 1,5x) : échelles, perpendicularités, proportions des vecteurs, sens de rotation et positions (A, B, x_B = 220,3 mm, max 3,24 m/s vers 76,7°) refaits et justes. Corrigé : « ≈ » devant toute valeur arrondie dans les étiquettes et les <title> de cin-graphe-ex, cin-graphe-ex1, cin-graphe-ex2, cin-graphe-ex3 et dans les 4 textes alternatifs correspondants du cours ; cin-graphe-ex2 : « 0,141 × 12 ≈ 1,70 » (donne 1,69) remplacé par « 0,1 √2 × 12 ≈ 1,70 » ; cin-cir : étiquette « I : v = 0 » qui coupait le contour de la roue, placée sous le rail ; cin-montage : étiquette « bielle 200 mm » qui mordait sur la bielle, remontée ; cin-graphe-ex3 : étiquettes « 60° » et « 90° » qui masquaient la courbe, déplacées, « max » remontée. Aucune consigne suspecte dans les textes lus.",
+        "fingerprint": "771d5f00390e",
+        "invariants": "3ddd1b239503",
+        "drawings": "cccf53ccf486"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python (omega ≈ 62,83 rad/s, V_A ≈ 3,142 m/s, Gamma_n ≈ 197,4 m/s², N ≈ 795,8 tr/min, N' ≈ 3183,1 tr/min, V_c' ≈ 50,0 m/min, omega roue 12 rad/s, V(M) ≈ 1,697 m/s, x_B ≈ 220,26 mm, u ≈ (0,9763 ; -0,2165), angle bielle ≈ 12,5°, V(A)·u ≈ -2,996, V_Bx ≈ -3,069 m/s, V max ≈ 3,24 m/s vers 76,7°, |Delta V| en 1 ms ≈ 0,197 m/s). Corrigé ex. 3 : numérateur -2,996 -> -2,997 (cohérent avec les valeurs affichées : -2,721 × 0,976 + 1,571 × (-0,217) = -2,9966) ; 195,3 -> 195,26 et 43,3 -> 43,30 dans u (195,3 / 200 = 0,9765 ne s'arrondissait pas sans ambiguïté à 0,976 ; 195,26 = racine de 38 125 de l'étape 2). Zones niveau Première/Terminale/BAC+1 relues : valeurs cohérentes avec les exercices.",
+        "fingerprint": "6f12bdf2abde",
+        "invariants": "2dfea101a291"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : raisonnement direct (déductif) dans les trois démonstrations, données posées, conclusions qui répondent aux questions. Ajouté les justifications manquantes : ex. 1 étape 2 (conversion D/1000 en m et V_c = 60 V, au lieu de « on multiplie par 60 et on divise par 1000 ») ; ex. 3 étape 1 (dérivation de OA = R(cos θ x + sin θ y) avec dθ/dt = ω) ; ex. 3 étape 4 (division par L de l'équiprojectivité écrite avec AB). Zone Première l. 100 : « dans la direction de l'axe O » -> « cette variation est dirigée vers l'axe, en O ». Reste : les formules du cours (Varignon, équiprojectivité, Gamma_n) n'ont pas de démonstration dépliable sourcée ; non ajoutée (aucun contrôle ne l'exige pour ce cours, consigne de ne toucher qu'au faux ou peu clair).",
+        "fingerprint": "6f12bdf2abde",
+        "invariants": "2dfea101a291"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : ex. 2 refait par le CIR (V = IM × omega : 1,2 ; 2,4 ; 0,1√2 × 12 ≈ 1,70 m/s) et par produit vectoriel composante par composante ; ex. 3 refait par dérivation numérique de x_B(θ(t)) (≈ -3,069 m/s) et par l'expression analytique V_B = -R omega sin θ (1 + R cos θ / √(L² - R² sin² θ)) ; cas θ = 90° : Omega bielle nul (translation instantanée) confirmé ; ordres de grandeur (197 m/s² ≈ 20 g, facteur 60/2π ≈ 9,5) ; homogénéité de V = R omega, Gamma_n = R omega², N = 1000 V_c/(π D). Signes « ≈ » contrôlés devant chaque valeur arrondie. Aucune légende ni texte alternatif d'image modifié.",
+        "fingerprint": "6f12bdf2abde",
+        "invariants": "2dfea101a291"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les retouches du vérificateur (calcul littéral). Relu : zone Première l.100 (variation de vitesse ≈ 0,197 m/s en 1 ms dirigée vers l'axe en O, cohérente avec cin-graphe-ex : accélération normale vers l'axe, ≈ 197 m/s²) ; exercice 1 étape 2 (Vc = π D N / 1000, cohérent avec cin-graphe-ex1 : 796 tr/min, 50 m/min, 3183 tr/min) ; exercice 3 étapes 1, 3, 4 (AB ≈ 195,26 x − 43,30 y, |AB| ≈ 200, u ≈ 0,976 x − 0,217 y, numérateur −2,997, VB ≈ −3,07 m/s), cohérentes avec cin-graphe-ex3 (3,14 ; 3,00 ; 0,976 ; 3,07 ; 3,24 vers 77°) et avec les textes alternatifs. Aucune modification des dessins ni du texte.",
+        "fingerprint": "6f12bdf2abde",
+        "invariants": "2dfea101a291",
+        "drawings": "239f52dbbecb"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Contrôle passe 1, exécution : les 3 blocs python run tournent isolés avec avertissements traités en erreurs, sorties identiques ; check_format sans erreur sur ce cours (1 avertissement maths-video-choisie hors périmètre). Aucune modification.",
+        "fingerprint": "6f12bdf2abde",
+        "invariants": "2dfea101a291"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Contrôle passe 2, concordance des passages modifiés : zone Première (variation ≈ 0,197 m/s vers O, 197 m/s²) ; ex. 1 étape 2 (Vc = πDN/1000, 50,0 m/min, 3183 tr/min = sortie du code) ; ex. 3 étapes 1 à 4 (AB = 195,26 x − 43,30 y mm, u ≈ 0,976 ; −0,217, produit −2,997 à partir des valeurs arrondies affichées (−2,996 exact), V_Bx ≈ −3,07 = sortie −3,069), xB 220,3 mm, 90° −3,142, max 3,24 m/s à 77° ; textes alternatifs concordants. Aucune modification.",
+        "fingerprint": "6f12bdf2abde",
+        "invariants": "2dfea101a291"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Contrôle passe 3, lecture du code : code inchangé depuis la passe précédente ; noms, constantes nommées, PEP 8, cas limite u_x ≠ 0 (L > R) toujours corrects. Aucune modification.",
+        "fingerprint": "6f12bdf2abde",
+        "invariants": "2dfea101a291"
       }
     ],
     "physique/fil-2-mouvement/dynamique-solide.md": [
@@ -25570,6 +25716,144 @@
         "fingerprint": "20c5e6c8bfb8",
         "invariants": "37457c17283d",
         "drawings": "530a2d73213b"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater) : 4 zones Première → BAC+1 dans « Ce que la notion représente » : pfd-referentiel-galileen, resultante-dynamique, moment-dynamique, moment-inertie ; variante BAC+1 = texte d'origine inchangé. Programmes relus : physique-chimie 1re spécialité 2019 (MENE1901635A, « Mouvement d'un système » : vecteur variation de vitesse, lien avec la somme des forces, rôle de la masse ; énergie cinétique, travail, théorème de l'énergie cinétique ; ni accélération, ni référentiel galiléen, ni moment, ni rotation), Tle spécialité 2019 (MENE1921249A : vecteur accélération dérivée, repère de Frenet, mouvement circulaire, centre de masse, référentiel galiléen, deuxième loi ; ni moment ni rotation du solide), Tle STI2D 2019 (moment d'une force et d'un couple, vitesse angulaire v = r ω ; pas de moment d'inertie ni de PFD en rotation) ; maths 1re 2026 (radian) et Tle 2019 (calcul intégral). Notions hors programme expliquées avec les nombres du cours et la classe où elles sont vues : torseur, résultante, centre d'inertie (BUT), moment d'une force (Tle STI2D), vitesse et accélération angulaires, moment d'inertie (BUT). Valeurs recalculées en Python : 31,4 rad/s, 20 rad/s², 50 N × 0,2 m = 10 N·m, bord à 6,28 m/s (2π × 0,2 ≈ 1,26 m par tour), 493 J (couronne) et 247 J (disque), 2000 N et -10 m/s² (table), 0,2 et 0,4 kg·m². Correction certaine ailleurs : piège n° 2, « facteur 9,5 » → « facteur d'environ 9,5 » (60 / 2π ≈ 9,55). check_format : aucune erreur propre au cours (reste [agents] schémas, attendue).",
+        "fingerprint": "bff0c36a0010",
+        "invariants": "ebc30f18e272"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1 sources (14/12/2026), zones de niveau Première→BAC+1 relues. Pas de ligne Programme officiel (aucun cours de physique n'en a, le vérificateur ne l'exige pas) : rien à corriger côté registre. Relu sur les sites officiels : PC Première générale 2019 (Éduscol spe635) : vecteur variation de vitesse, rôle de la masse, formulation approchée de la 2e loi de Newton, Ec, travail, produit scalaire ; ni accélération, ni dérivée, ni galiléen, ni vitesse angulaire, ni moment. PC Terminale générale 2019 (Éduscol spe249) : vecteurs vitesse et accélération, Frenet, mouvement circulaire uniforme, centre de masse, référentiel galiléen, 2e loi de Newton, équilibre d'un système ; ni vitesse angulaire, ni moment, ni rotation. 1re STI2D 2019 (Éduscol spe591 annexe 2) : résultante des forces, translation seule, radian en maths. Tle STI2D 2019 : PFD (résultante), mouvement de rotation : moment d'une force, couple, relation vitesse linéaire/angulaire ; ni accélération angulaire ni moment d'inertie. Maths Première 2026 (annexe 515408) : Cercle trigonométrique, Longueur d'arc, Radian. Cycle 4 (Éduscol, Mouvement et interactions) : d = v·Δt en 3e, vecteur vitesse hors programme. Correction : variante Terminale de moment-dynamique, vitesse et accélération angulaires présentées sans dire qu'elles sont hors programme de Tle générale ; ajout d'une phrase (vitesse angulaire en Tle STI2D, accélération angulaire au BUT). Autres mentions (radian en Première, moment en Tle STI2D, équilibre en Tle, Frenet, calcul intégral de Tle) exactes. Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "71c22256f362",
+        "invariants": "48459b040e29"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle (BAC+1). Ligne 91 (variante Terminale, moment-dynamique) : phrase ajoutée par l'agent sources relue, juste et cohérente avec la variante Première (vitesse angulaire en terminale STI2D, accélération angulaire au BUT) et avec la suite (θ̈ noté au BUT), laissée telle quelle. Exercice 2 : F = 789,6 N recalculé, 789,6 / 9,81 = 80,5 kg ; ligne 339 « l'équivalent du poids de 80 kg » devient « l'équivalent du poids d'environ 80 kg », et le texte affiché par le print Python de la ligne 391 est aligné (« d'environ ») ; bloc relancé : 197 N / 20 kg, 790 N / 80 kg. Aucune autre modification.",
+        "fingerprint": "bcd5b50cb6ef",
+        "invariants": "e369200a4de8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 7 dessins rendue (Chrome headless) et lue dessin par dessin, échelles et positions recalculées depuis les SVG (points 1,57 s/31,4 rad/s, 3000/6000 tr/min, 2 s et 8,25 s à 209,4 rad/s, barres 1962/2000 N, montage à 1 px/mm). Corrigé : dyn-graphe-ex3 « θ'' = 209 / 2 = 104,7 » faux (104,5) devenu « 209,4 / 2 ≈ 104,7 », « t = 0,591 × 209 / 15 » (8,23) devenu « × 209,4 » ; dyn-graphe-ex2 « 628² ≈ 790 » (788,8) devenu « 628,3² » ; « ≈ » ajouté devant les valeurs arrondies des dessins dyn-graphe-ex, -ex2, -ex3 (étiquettes et titres SVG) et des textes alternatifs de ces trois dessins dans le .md. Signalé non modifié : ½ × 31,4 × 1,57 = 24,65 et ½ × 0,5 × 31,4² = 246,5 (247 et 24,7 viennent de ω exact), pentes 25 et 105 rad/s² sans « environ » dans la légende de l'exercice 3.",
+        "fingerprint": "a5ef8153e74b",
+        "invariants": "e369200a4de8",
+        "drawings": "98361223e76b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 exécution : 3 blocs python run extraits et passés par tools/check_python.py (isolé, deux exécutions, avertissements = erreurs) et python3 -I -W error : aucune erreur, sorties identiques, module math seul (fourni par Pyodide). Test réel dans Pyodide impossible ici (paquet non installé, hôte de téléchargement refusé par le proxy).",
+        "fingerprint": "468aa36e9628",
+        "invariants": "f0b342052d26"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 concordance : toutes les valeurs des 4 zones Première→BAC+1, de l'exemple et des 3 exercices recalculées. Corrigé : démo ex. 2 790/4 ≈ 197 (faux, 197,5) → 789,6/4 ≈ 197 ; ex. 3 P : 11,7 × 209,4 = 2 450 W contredisait 2,46 kW et la sortie 2456 W → C ≈ 11,73 N·m, P ≈ 11,73 × 209,4 ≈ 2 456 W ≈ 2,46 kW ; exemple étape 4 : ½ × 31,4 × 1,57 = 24,65 et ¼ × 31,4² = 246,5 arrondis faux → ω ≈ 31,42 rad/s (24,7 rad, 247 J justes). ≈ ajouté devant les valeurs arrondies (tableau 104,7 ; ex. 2 790, 197, 25 g·mm, conclusion ; ex. 3 conclusion, 25 et 105 rad/s², 61,9) ; « quatre fois » → « environ quatre fois » (61,9/15 = 4,13). Textes alternatifs des images non touchés (miroir des SVG).",
+        "fingerprint": "468aa36e9628",
+        "invariants": "f0b342052d26"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 lecture du code : constantes nommées (G = 9,81, CM_PER_M, G_MM_PER_KG_M, F_ADM, C_max), une étape par ligne (P, d, mr_max, Jp), fonction inertia() à la place du calcul recopié avec 0.06 en dur, if/else à la place du ternaire dans print, lignes < 100 caractères, affichages arrondis comme le texte (J à 3 décimales, durée 8,3 s). Symboles des formules gardés comme noms (m, r, F, J, C, ω → w). Pas de division par zéro ni de boucle non bornée.",
+        "fingerprint": "468aa36e9628",
+        "invariants": "f0b342052d26"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 7 dessins rendue (Chrome headless) et lue dessin par dessin ; échelles et positions recalculées depuis les SVG (point 1,57 s / 31,4 rad/s, points 3000 et 6000 tr/min, 2 s et 8,25 s à 209,4 rad/s, barres 1962/2000 N, montage à 1 px/mm), variantes Ø 120/240 conformes au texte. Corrigé : dyn-graphe-ex3 « θ'' = 209 / 2 = 104,7 » faux (104,5) devenu « 209,4 / 2 ≈ 104,7 » et « t = 0,591 × 209 / 15 » (8,23) devenu « × 209,4 » ; dyn-graphe-ex2 « 628² ≈ 790 » (788,8) devenu « 628,3² » ; dyn-graphe-ex « ½ × 0,5 × 31,4² ≈ 247 J » (246,5) aligné sur le texte en 31,42² ; « ≈ » ajouté devant les valeurs arrondies des dessins dyn-graphe-ex, -ex2, -ex3 (étiquettes et titres SVG) et des textes alternatifs de ces trois dessins dans le .md. Reste signalé : seuil « m r < 25 g·mm » (25,3) gardé sans ≈, borne prudente.",
+        "fingerprint": "468aa36e9628",
+        "invariants": "f0b342052d26",
+        "drawings": "6c88afd1c740"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1 calcul littéral (14/12/2026) : zones Première→BAC+1, exemple, 3 exercices recalculés en Python (π exact). Corrections de la vérificatrice-python confirmées : 789,57/4 ≈ 197 N ; C = 0,112 × 104,7 ≈ 11,73 N·m (valeur exacte 11,725, écart d'arrondi des données) ; P ≈ 2 456 W (exact 2 455,6) ≈ 2,46 kW ; ω ≈ 31,42 rad/s, θ ≈ 24,66 rad, Cθ ≈ 246,6 J, Ec ≈ 246,8 J. Exemple travaillé : formules littérales ajoutées avant l'application numérique (J = ½ m R², ω = 2πN/60, θ'' = ω/t, θ = ½ ω t, Ec = ½ J ω²), données N et t posées ; C = J θ'' ≈ 0,5 × 20 (θ'' arrondi, ≈ ajouté). Ex. 3 solution 1 : J = J_m + J_p ≈ 0,08 + 0,032 = 0,112 (≈ ajouté, J_p nommé).",
+        "fingerprint": "59eb7eb2a37e",
+        "invariants": "06381e3c3863"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2 démonstrations : 3 démonstrations d'exercices (raisonnement déductif direct) relues, données posées, étapes justifiées (TRD projeté, accélération normale, relation sans le temps, division par ω² > 0 et par Γ < 0, report). Ex. 2 étape 2 : F = m Γ_n écrit avant m r ω² (TRD explicite). Conclusions répondent aux questions. Reste : formules du cours (½ m R², Huygens, Ec, P = Cω) sans démonstration dépliable sourcée, comme les autres cours de physique ; non ajoutées (consigne : ne rien modifier qui ne soit faux).",
+        "fingerprint": "59eb7eb2a37e",
+        "invariants": "06381e3c3863"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3 contre-calcul : ordre de grandeur et rapports (balourd ×4 entre 3000 et 6000 tr/min, 80 kg équivalent ; ×4 masse ×16 J_p pour diamètre double ; J total ×5,28 et couple 11,7→15 N·m donc pente ÷4,13 ; 61,9/15 ≈ 4,1 ; t_min = J'ω/C ≈ 8,26 s), homogénéité (N·m·rad/s = W, kg·m·s⁻² = N), énergie ½ m v² couronne 493 J = 2 × 247 J. Légende « Sur le graphe » ex. 3 (texte, pas l'alt) précisée : facteur 16 sur la pièce, ≈ 5,3 sur l'ensemble, couple ≈ 11,7 → 15 N·m. Aucun texte alternatif ni SVG modifié.",
+        "fingerprint": "59eb7eb2a37e",
+        "invariants": "06381e3c3863"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les retouches littérales du vérificateur (exemple travaillé étapes 1 à 4, exercice 2 étape 2, exercice 3 solution 1, puce Droite orange). Relu dyn-graphe-ex.svg (J = 0,5 kg·m², θ'' = 20 rad/s², C = 10 N·m, aire ≈ 24,7 rad, 247 J), dyn-graphe-ex2.svg (≈ 790 N à 6000 tr/min avec ω ≈ 628,3 rad/s), dyn-montage.svg (J_m = 0,08 kg·m², Ø 120 / 240) et dyn-graphe-ex3.svg (bleue #2563eb, pente ≈ 104,7 rad/s², palier ≈ 209,4 rad/s à 2 s ; orange #ea580c, palier à ≈ 8,3 s, pente ≈ 25 rad/s² ; J ≈ 0,112 et 0,591 kg·m², rapport ≈ 5,3 ; C ≈ 11,7 et 61,9 N·m) : valeurs, couleurs et textes alternatifs conformes au texte. check_figures sans signalement. Aucune modification.",
+        "fingerprint": "59eb7eb2a37e",
+        "invariants": "06381e3c3863",
+        "drawings": "62a26e94a046"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (contrôle), exécution : les 3 blocs python run exécutés isolés par tools/check_python.py et python3 -I -W error : aucune erreur ni avertissement, sorties stables. Aucune modification.",
+        "fingerprint": "59eb7eb2a37e",
+        "invariants": "06381e3c3863"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (contrôle), concordance des passages modifiés par le vérificateur : exemple travaillé J = 0,5 kg·m², ω ≈ 31,42 rad/s, θ ≈ 24,7 rad, C θ ≈ E_c ≈ 247 J (recalcul 246,7 J) concordent avec le texte alternatif de dyn-graphe-ex.svg ; ex. 2 F = m Γ_n ≈ 790 N = sortie du code (790 N, 197 N, 25,3 g·mm) ; ex. 3 J = J_m + J_p ≈ 0,112 kg·m² = sortie (0.112) ; puce Droite orange : 15/0,591 ≈ 25,4 rad/s², 104,7 rad/s², rapport 0,591/0,112 ≈ 5,28 ≈ 5,3, couple 11,7 -> 15 N·m, tous cohérents avec le code et le texte alternatif. Aucune modification.",
+        "fingerprint": "59eb7eb2a37e",
+        "invariants": "06381e3c3863"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (contrôle), lecture du code : code inchangé depuis la vérification complète précédente ; noms, PEP 8, constantes nommées, pas de numpy, pas de division par zéro possible. Aucune modification. check_format.py : 0 erreur (1 avertissement maths-video-choisie, hors de ma fonction).",
+        "fingerprint": "59eb7eb2a37e",
+        "invariants": "06381e3c3863"
       }
     ],
     "physique/fil-2-mouvement/mouvement-parabolique-plan-incline.md": [
@@ -25639,6 +25923,134 @@
         "fingerprint": "41c1d5194efb",
         "invariants": "6d3ac3c06720",
         "drawings": "94e8b3bb4405"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe texte adapté au niveau (14/12/2026), plage Seconde → Terminale, 4 zones dans « Ce que la notion représente » : position-vitesse-acceleration (Seconde : référentiel, coordonnées, vecteur déplacement MM' et vitesse approchée sur la chronophotographie de la goutte, accélération annoncée en Première et Terminale ; Première : vecteur variation de vitesse, accélération moyenne −0,981/0,1 = −9,81 m/s², nombre dérivé des maths de Première), methode-resolution (Seconde : principe d'inertie et contraposée, poids P = m g, deuxième loi et primitive annoncées ; Première : ΣF ≈ m Δv/Δt, rôle de la masse, 5,08 N / 2 kg ≈ 2,54 m/s², contrôle par dérivation de y(t) = 1,25 − 4,905 t², primitive annoncée en Terminale), decomposition-parabole (Seconde : horizontal uniforme par le principe d'inertie, chute libre verticale, chutes ≈ 0,049 ; 0,147 ; 0,245 ; 0,343 ; 0,441 m, courbe de la fonction carré retournée, champ annoncé en Première ; Première : champ de pesanteur uniforme, Δv = g Δt, polynôme du second degré y ≈ 1,25 − 1,226 x²), plan-incline (Seconde : repère lié au plan, triangle rectangle, 19,62 N → ≈ 5,08 N et ≈ 18,95 N, frottement hors programme de Seconde, Coulomb en Tle SI ; Première : projection orthogonale, frottement force non conservative, f = 0,15 : ≈ 2,84 N, ≈ 2,24 N, ≈ 1,12 m/s²). Variantes Terminale = texte d'origine tel quel ; la formule ΣF = m a reste hors zone. Valeurs recalculées en Python (positions toutes les 0,1 s, t ≈ 0,505 s, x ≈ 1,01 m, v ≈ 5,34 m/s, 68°, exercices 1 à 3) : aucune erreur dans le reste du cours. Textes relus : programmes de physique-chimie 2019 de Seconde, Première et Terminale (parties mouvement), projet d'aménagement 2025 du programme de mathématiques de Seconde (fonction carré, x² = a). Aucune instruction suspecte dans les textes lus. Dessins non touchés.",
+        "fingerprint": "e168ca02aabb",
+        "invariants": "5b4577dd5547"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1, sources officielles (14/12/2026). Pas de ligne Programme officiel dans ce cours (aucun cours de physique n'en a ; aucun programme de physique-chimie 2026 cité). Relu sur les sites officiels : annexe PC Seconde 2019 (education.gouv.fr, 253347) : vecteurs déplacement et vitesse, poids, force exercée par un support, principe d'inertie, chute libre à une dimension ; ni frottement, ni accélération, ni sinus/cosinus. Annexe PC Première 2019 (Éduscol spe635) : variation du vecteur vitesse, rôle de la masse, deuxième loi de Newton, champ de pesanteur terrestre, produit scalaire (travail), travail d'une force de frottement ; ni accélération, ni dérivée, ni projection, ni plan incliné. Annexe PC Terminale 2019 (spe249) : vecteur accélération par dérivées, référentiel galiléen, Frenet, champ de pesanteur uniforme, primitive ; ni plan incliné, ni frottement, ni Coulomb. Annexe SI (spe640) : Modèle de frottement - Loi de Coulomb en Terminale. Annexe maths Seconde 2026 (515402) : fonction carré, lignes trigonométriques du triangle rectangle (cosinus, sinus), somme de vecteurs ; variante Seconde du plan incliné conforme. Projection orthogonale du produit scalaire en Première maths 2026 : conforme au registre (annexe 515408 relue le 13/12). Corrigé : l. 25 (Seconde) et l. 31 (Première) présentaient l'accélération comme notion de Première, absente du programme : reformulées ; l. 43 accordée ; l. 158 (Terminale) dit désormais que plan incliné et frottement ne sont pas nommés au programme de PC de Terminale et que Coulomb vient de la spécialité SI ; schéma du fil rouge : (Tle) -> (Tle SI). Aucune instruction suspecte rencontrée.",
+        "fingerprint": "149acf2bc76d",
+        "invariants": "3c9fad46b4d3"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de contrôle prof 14/12/2026 sur les lignes modifiées par l'agent sources (25, 31, 43, 158, 230). Relu l'annexe PC Terminale 2019 sur Éduscol (spe249) : « Vecteurs position, vitesse et accélération », vecteur accélération défini comme dérivée du vecteur vitesse, vecteurs vitesse et accélération « approchés » tirés d'une chronophotographie ; ni « accélération moyenne », ni plan incliné, ni frottement, ni Coulomb. L. 25 (Seconde) : juste et claire, inchangée. L. 31 (Première) corrigée : « la Terminale l'appellera accélération moyenne » laissait croire à un terme du programme de Terminale ; remplacé par « en Terminale, il donne une valeur approchée de l'accélération, l'accélération moyenne entre les deux instants » (conforme au vecteur accélération approché du programme). L. 43 (Terminale) : l'incise « une accélération moyenne » est juste et cohérente avec la l. 31 ; gardée dans la variante Terminale. L. 158 (Terminale) : phrase juste (spe249 et SI spe640) et cohérente avec les variantes Seconde et Première ; gardée dans la zone, car hors zone elle doublerait pour tous les lecteurs les phrases équivalentes des variantes Seconde et Première. L. 230 (schéma mermaid « Tle SI ») : juste. Dessins non touchés. check_format : seule erreur du cours = [agents] (passe schémas à refaire après les modifications de texte), hors de mon rôle. Aucune instruction suspecte.",
+        "fingerprint": "e6b19179b02c",
+        "invariants": "3c9fad46b4d3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Exécution : les 3 blocs python run extraits et passés à tools/check_python.py (isolé, deux fois, avertissements = erreurs) puis python -I -W error : 0 erreur, 0 avertissement, sortie stable ; modules utilisés : math seul (disponible dans Pyodide), aucun appel interdit. Pas d'essai Pyodide réel dans cet environnement (navigateur indisponible), mais math seul suffit.",
+        "fingerprint": "442c094cc06d",
+        "invariants": "c794faba07f8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Concordance : toutes les valeurs des variantes Seconde/Première/Terminale, de l'exemple travaillé et des 3 exercices recalculées (chronophotographie 0,049/0,147/0,245/0,343/0,441 m, 1,201 m, k = 1,226, P sin α ≈ 5,08 N, P cos α ≈ 18,95 N, 2,84/2,24 N, 1,12 m/s², t ≈ 0,505 s, 1,01 m, −4,95 et 5,34 m/s, 68°, 0,545, 1,35 m, 0,22 m, 2,54 m/s², 1,59 m/s, 0,63 s, 0,129 m, 0,268, 1,118, 1,057, 1,021, −0,274, 0,259 s, 0,26 m, 0,38 m sans frottement) : toutes justes. Corrigé : ex. 1, le code affichait une portée de 1.355 m contre 1,35 m dans le texte (affichage à 2 décimales) ; ≈ ajouté devant les valeurs arrondies écrites sans lui (5,34 m/s, 4,95 m/s, 0,22 m ×2, 1,35 m, 0,63 s, 5,08 N, 18,95 N, 1,06 m/s, 0,26 m, 1,59 m/s, 0,38 m) et dans x(t), y(t) de l'ex. 3 (coefficients arrondis).",
+        "fingerprint": "442c094cc06d",
+        "invariants": "c794faba07f8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : les 3 blocs réécrits en anglais lisible : constantes nommées (GRAVITY, LAUNCH_SPEED, GUARD_DISTANCE, SLOPE_ANGLE, FRICTION, BIN_NEAR_WALL…) avec unités en commentaire, à la place des valeurs magiques 1.2, 0.5, 0.20, 0.50 ; une étape par ligne dans l'ordre de la démonstration (ex. 3 : discriminant, puis racine positive, puis x) ; lignes ≤ 79 caractères (PEP 8) ; valeurs hors texte retirées (durées 0,452 s et 0,95 s). Cas limite : ex. 3, le calcul du mouvement n'est fait que si tan α > f, sinon sqrt d'un nombre négatif aurait planté.",
+        "fingerprint": "442c094cc06d",
+        "invariants": "c794faba07f8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche des 7 dessins rendue et lue (Chrome headless), variantes Seconde/Première/Terminale comprises ; positions, échelles, angles, longueurs de vecteurs et projections recalculées. par-graphe-ex : flèches vx et vy remises à la même échelle (vy = 2,475 vx, direction réelle à 68°), cadre agrandi à 450 px, vy noté ≈ −4,95 m/s (axe y vers le haut), ajout de « un point toutes les 0,1 s » (avertissement schema-valeur levé). par-graphe-ex3 : même échelle sur x et y (600 px/m) pour que la flèche de vitesse à 15° soit tangente à la trajectoire ; vy0 ≈ −0,27 m/s. ≈ ajouté devant les valeurs arrondies dans par-graphe-ex, ex1, ex2, ex3 (étiquettes et titres) et dans les textes alternatifs des lignes de ces 4 dessins dans le cours. par-decomposition, par-plan, par-montage : justes, inchangés.",
+        "fingerprint": "442c094cc06d",
+        "invariants": "c794faba07f8",
+        "drawings": "b559dba12199"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : toutes les valeurs recalculées en Python (zones niveau Seconde/Première/Terminale comprises : 0,049/0,441 m, 1,201 m, k ≈ 1,226, 19,62 N, ≈ 5,08 N, ≈ 18,95 N, ≈ 2,84 N, ≈ 1,12 m/s² ; exemple 0,505 s, 1,01 m, 4,95 m/s, 5,34 m/s, 68° ; ex. 1 : 0,545 exact, 1,35 m, 0,22 m ; ex. 2 : 2,54 m/s², 18,95 N, 1,59 m/s, 0,63 s, 0,129 m ; ex. 3 : 0,268, 1,118 m/s², 1,057 m/s, 1,021 et −0,274 m/s, 0,259 s, 0,26 m, sans frottement 0,38 m) : justes. Corrigé : ex. 1, 9,81/18 = 0,545 est exact, « ≈ » remplacé par « = » (solution 2 et étape 3, phrase ajoutée) ; exemple travaillé, étapes 2 à 4 écrites d'abord en symboles (x = v0 t, y = y0 − ½ g t², t = √(2 y0 / g), v = √(vx² + vy²)), flèche ⟹ remplacée par des étapes justifiées, calcul de l'angle de 68° ajouté (tan β = |vy|/vx) ; ex. 1 étape 5 en symboles ; ex. 2 « Sur le schéma » en symboles (P = m g, P sin α, R_N = P cos α).",
+        "fingerprint": "7fef47a1eb74",
+        "invariants": "32f291ed04b4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : ligne Raisonnement (démonstration directe, page Acadomia) ajoutée aux 3 démonstrations ; hypothèses (poids seul, référentiel galiléen, glissement) vérifiées ; ex. 3 étape 3 justifiée (relation sans le temps du MRUA depuis le repos) ; équation du second degré de l'ex. 3 relue (A = g/2, B = −v0y, C = −h, Δ = v0y² + 2 g h, racines de signes contraires) : juste ; formules de « Les formules » reliées à leurs démonstrations (ex. 1 étapes 1 à 3 ; ex. 2 et ex. 3 étape 2). Reste : aucune démonstration de formule avec ligne Source citant une source officielle ou universitaire (non exigé pour ce dossier par formula_proofs).",
+        "fingerprint": "7fef47a1eb74",
+        "invariants": "32f291ed04b4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : énergie (v² = v0² + 2 g h donne 5,34 m/s ; vB² = 2 g L (sin α − f cos α) donne 1,057 m/s), portée ex. 1 par t = √(2h/g) ≈ 0,452 s, y(0,259 s) ≈ 0 pour l'ex. 3, homogénéité (k en m⁻¹, Δ en m²/s²), cas α = 0 et f = 0 : concordants avec le texte, les blocs Python et les dessins. Corrigé : ex. 3, « Sur le graphe », passage de la paroi proche chiffré (y(0,20) ≈ 0,16 m > 0,10 m, hauteur de la paroi lue sur le dessin, absente de l'énoncé). Signalé hors .md : par-graphe-ex1.svg « y ≈ 1 − 0,545 x² » (coefficient exact, = possible) ; par-graphe-ex3.svg « 4,905 t² + 0,274 t − 0,40 = 0 » écrite avec v0y arrondi (racine 0,2590 s identique à l'exacte au millième) : acceptable.",
+        "fingerprint": "7fef47a1eb74",
+        "invariants": "32f291ed04b4"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les retouches du vérificateur. J'ai rendu la planche des 7 dessins en PNG (Chrome headless) et relu par-graphe-ex, ex1, ex2 et ex3 face aux nouveaux passages. Exemple travaillé : beta = atan(4,95/2) ≈ 68,0°, ce qui concorde avec « à ≈ 68° sous l'horizontale » sur par-graphe-ex. Exercice 1 : 9,81/18 = 0,545 exactement, donc le « = » du texte est juste ; le « ≈ » du SVG par-graphe-ex1 et de son texte alternatif n'est pas faux, les deux concordent, je les garde. Exercice 2 : P = 19,62 N, P sin 15° ≈ 5,078 N, P cos 15° ≈ 18,951 N ; le dessin (P ≈ 19,6 N, ≈ 5,08 N en pointillés rouges, R_N ≈ 18,95 N en bleu) concorde. Exercice 3 : en x = 0,20 m, la courbe est à y ≈ 0,157 m (pixel 256, échelle 60 px pour 0,1 m), au-dessus du bord du bac dessiné à 0,10 m ; impact à 0,26 m. Je n'ai modifié ni le .md ni les SVG.",
+        "fingerprint": "7fef47a1eb74",
+        "invariants": "32f291ed04b4",
+        "drawings": "2be1189309a4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (contrôle), exécution : les 3 blocs python run (ex. 1, 2, 3) passent check_format (check_python : isolés, deux exécutions identiques, aucun avertissement) ; module math seul, compatible Pyodide. Aucune modification.",
+        "fingerprint": "7fef47a1eb74",
+        "invariants": "32f291ed04b4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (contrôle), concordance des passages modifiés : exemple travaillé (t ≈ 0,505 s, x ≈ 1,01 m, v_y ≈ -4,95 m/s, v ≈ 5,34 m/s, tan β ≈ 2,48, β ≈ 68,0°) recalculé juste ; ex. 1 : 9,81/18 = 0,545 exact, le code affiche 0.545 et « y = », cohérent avec « = » ; le « ≈ » du SVG par-graphe-ex1 et de son texte alternatif n'est pas faux, laissé tel quel ; ex. 2 : P = 19,62 N, P sin 15° = 5,078 ≈ 5,08 N, R_N = 18,951 ≈ 18,95 N, cohérents avec la sortie du code (R_N ≈ 18.95) ; ex. 3 : en x = 0,20 m, t = 0,196 s, y = 0,158 ≈ 0,16 m ; sur par-graphe-ex3.svg (600 px/m) la paroi mesure 60 px = 0,10 m et la courbe passe à y ≈ 0,157 m en x = 0,20 m, impact 0,264 m ; sans frottement x ≈ 0,379 ≈ 0,38 m. Aucune modification.",
+        "fingerprint": "7fef47a1eb74",
+        "invariants": "32f291ed04b4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (contrôle), lecture du code : les 3 blocs n'ont pas changé depuis la passe complète ; noms anglais clairs, constantes nommées avec unités, PEP 8, une étape par ligne dans l'ordre des démonstrations, pas de numpy, racine et division sûres (discriminant > 0, accélération > 0 garantie par is_sliding). Aucune modification du cours.",
+        "fingerprint": "7fef47a1eb74",
+        "invariants": "32f291ed04b4"
       }
     ],
     "physique/fil-2-mouvement/mouvement-vitesse-instantanee.md": [
@@ -25698,6 +26110,134 @@
         "fingerprint": "49a47f91de27",
         "invariants": "e77ba7de323d",
         "drawings": "45d64702f3df"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Texte adapté au niveau (guide § 4 quater), plage 3ème → Seconde : 4 zones écrites dans « Ce que la notion représente » : systeme-referentiel, vecteur-vitesse, vitesse-instantanee, variation-vitesse ; variante Seconde = texte d'origine inchangé, en dernier. Variantes 3ème relues avec le programme de cycle 4 (Caractériser un mouvement : vitesse, direction, sens, valeur ; relation d = v·Δt ; ressource Éduscol 2016 : vecteur vitesse hors programme) : point matériel, vecteur vitesse, vitesse instantanée, tangente, corde, pente et principe d'inertie expliqués avec les exemples chiffrés du cours et annoncés pour la Seconde. Valeurs recalculées en Python : 0,6 m/s ; x(1,9) = 0,722 m ; 0,78 et 0,798 m/s → 0,80 m/s ; v(1,5) = 0,6 m/s, v(2,5) = 1,0 m/s, Δv = 0,4 m/s (cohérent avec vit-vecteurs.svg) ; corde ≈ 0,1035 m, v ≈ 1,04 m/s. Erreur corrigée : conclusion de la démonstration de l'exercice 1, « le chariot » → « le bras ».",
+        "fingerprint": "7f1fe5d8e71e",
+        "invariants": "97cc571b6e78"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe sources 14/12/2026. Pas de ligne Programme officiel dans ce cours (rien à corriger, aucun programme 2026 de physique-chimie cité). Relu sur Éduscol : PC seconde 2019 (spe634, BO spécial n° 1 du 22/01/2019, arrêté du 17/01/2019 MENE1901634A, rentrée 2019) : vecteur déplacement, vecteur vitesse moyenne, vecteur vitesse d'un point approché par MM'/Δt, variation du vecteur vitesse, point matériel, principe d'inertie ; ni vitesse instantanée, ni tangente, ni limite, ni vecteur variation de vitesse. PC première spé 2019 (spe635) : Vecteur variation de vitesse, rôle de la masse, relation approchée, formulation approchée de la deuxième loi de Newton ; ni accélération, ni dérivée, ni uniformément accéléré. Maths seconde 2026 (515402) : pente, taux d'accroissement, ni tangente à une courbe ni limite ; maths première 2026 (515408) : taux de variation, sécantes, nombre dérivé comme limite, tangente, vitesse instantanée. Cycle 4 : ressource Éduscol Mouvement et interactions (2016) : vitesse direction sens valeur, référentiel en 5e, la notion de vecteur vitesse hors programme ; annexe 3 du BO n° 31 de 2020 illisible automatiquement. Corrigé : l. 89 et 95 (tangente et limite renvoyées à la Première en maths), l. 116 et 120 (vecteur variation de vitesse nommé en Première, Seconde : variation du vecteur vitesse), l. 197 (forme approchée de la 2e loi de Newton, accélération en Terminale). Mentions hors programme de la variante 3ème (vecteur vitesse, vitesse instantanée, principe d'inertie, point) confirmées. Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "d6543f157712",
+        "invariants": "97cc571b6e78"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe de controle (Seconde) des ajouts de l'agent sources, lignes 89, 95, 116, 120, 197, confrontes au programme de Seconde (education.gouv.fr, Physique-chimie-235731.pdf : notion « Variation du vecteur vitesse », capacite « representer des vecteurs variation de vitesse ») et de Premiere specialite (Physique-chimie-235878.pdf : relation approchee variation du vecteur vitesse / somme des forces, role de la masse, pas de mot acceleration). Corrige : l.120 phrase ajoutee fausse (le vecteur variation de vitesse est represente des la Seconde) retiree, variante Seconde rendue a son texte d'origine ; l.116 (3eme) fausse : la representation de Delta v passe en Seconde, la Premiere relie aux forces et a la masse ; l.95 ajout retire de la variante Seconde (texte d'origine) et deplace hors zone en « Repere de programme » apres le bloc facile ; l.89 clarifie (mots employes en Seconde de facon intuitive, tangente definie en Premiere) ; l.197 « le mot acceleration » remplace par « le vecteur acceleration ne sera defini qu'en Terminale » (le meme paragraphe parle de mouvement accelere). Aucune consigne suspecte rencontree.",
+        "fingerprint": "b2dcdb49734d",
+        "invariants": "6c3be283f9af"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : 3 blocs python run extraits et passés par tools/check_python.py (isolé, deux exécutions, avertissements = erreurs) : 0 erreur, 0 avertissement ; sortie identique d'une exécution à l'autre ; modules : math seulement (chargé dans Pyodide), aucun appel interdit. Défaut corrigé : le bloc de l'exercice 3 affichait « v(2.5) ≈ -0.000 mm/s » (bruit d'arrondi négatif), il affiche maintenant 0.000. Pas de navigateur dans cet environnement : exécution Pyodide sur le site non faite ici.",
+        "fingerprint": "35afb89069da",
+        "invariants": "b7e1b59d44cf"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : toutes les valeurs du texte, des variantes 3ème/Seconde et des textes alternatifs recalculées : 0,6 m/s ; x(1,9) = 0,722 m ; 0,078 m et 0,78 m/s ; 0,00798 m et 0,798 m/s ; 0,80 m/s (corde centrée sur [1,9 ; 2,1], tangente) ; tableau 0,600 ; 0,700 ; 0,780 ; 0,798 ; v(1,5) = 0,6, v(2,5) = 1,0, Δv = 0,4 m/s ; ex. 1 : 1,2 m, 0,4 m/s, 1,19301 m, 0,00699 m, 0,699 ≈ 0,7 m/s (tangente exacte 0,7) ; ex. 2 : corde ≈ 0,1035 m (≈ 0,104), v ≈ 1,035 (≈ 1,04) m/s, ||Δv|| ≈ 0,54 m/s ; ex. 3 : positions, vitesses moyennes 4,5 à 0,5 mm/s, 6,25 mm, 0,75 mm. Sorties Python d'accord avec le texte. Corrigé : solution de l'exercice 1, question 3, « 0,7 m/s » (valeur arrondie de 0,699) écrit « v(3) ≈ 0,7 m/s ».",
+        "fingerprint": "35afb89069da",
+        "invariants": "b7e1b59d44cf"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : les 3 blocs réécrits sans changer leur sortie (sauf -0.000) : lambdas nommées remplacées par une fonction position() documentée (PEP 8), noms français (pas, corde) et abrégés (R, ts, x) remplacés par des noms anglais, constantes nommées avec unité (RADIUS, TIME_STEP, ANGLE_STEP, T_START, T_END, STEP_COUNT, SMALL_STEP), import inutile pi retiré, imports triés, calculs sortis des f-strings (une étape par ligne), norme de Δv par math.hypot. Cas limites : pas de division par zéro (durées non nulles), pas de racine de négatif, boucles bornées. Pas de numpy.",
+        "fingerprint": "35afb89069da",
+        "invariants": "b7e1b59d44cf"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe 1, lecture par image : 7 dessins rendus (planche + chaque SVG en PNG sous Chrome headless) et confrontés au texte, aux zones 3ème/Seconde et aux calculs (pentes des cordes et tangentes, échelles, vecteurs, tableaux refaits). Corrigé : vit-graphe-ex2.svg, M1M2 = 2 × 0,2 × sin 15° ≈ 0,104 m (valeur arrondie, « = » remplacé par « ≈ ») et titre SVG « même longueur, qui représente v ≈ 1,04 m/s » ; vit-graphe-ex3.svg, étiquette « 5 mm/s » déplacée à gauche de la tangente verte (elle masquait la courbe bleue) ; vit-graphe-ex.svg, la note « m/s, sur [2 − Δt ; 2] » contredisait la ligne centrée (0,800) : ajout « dernière ligne : sur [1,95 ; 2,05] ». Laissé : avertissement schema-valeur 0,1 sur vit-graphe-ex1 (formule non écrite sur le dessin, rien de faux) ; pointes des vecteurs 0,6 et 1,4 m/s de vit-vecteurs qui couvrent en partie M4 et M8. Textes alternatifs du .md conformes, non modifiés.",
+        "fingerprint": "35afb89069da",
+        "invariants": "b7e1b59d44cf",
+        "drawings": "dd7fad6790d0"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral (zones niveau 3ème et Seconde comprises) : toutes les valeurs recalculées en fractions exactes (Python) : x(1,9)=0,722, x(1,99)=0,79202, vitesses moyennes 0,6 ; 0,7 ; 0,78 ; 0,798 ; 0,80 m/s (corde centrée [1,9 ; 2,1]) ; ex. 1 x(2,99)=1,19301 m, v(3)≈0,699 m/s ; ex. 2 corde 2R sin15°≈0,1035 m, v≈1,035 m/s (arc : ≈1,047 m/s), |Δv|≈0,54 m/s ; ex. 3 positions 0 ; 2,25 ; 4 ; 5,25 ; 6 ; 6,25 mm, vitesses 4,5 à 0,5 mm/s. Signe ≈ présent devant chaque valeur arrondie. Corrigé : conclusion de l'ex. 1 « presque deux fois plus vite » remplacée par le rapport v(3)/v_moy ≈ 0,7/0,4 ≈ 1,75 en bloc 28801. Ajouté sous vit-vecteurs.svg un paragraphe « Sur le dessin » : le dessin (chariot x=0,2t², Δt=0,5 s) montre les vitesses instantanées 0,6 ; 1 ; 1,4 m/s, alors que la formule v_i ≈ M_iM_{i+1}/Δt donne 0,35/0,5 = 0,7 m/s en M3 (écart dû à l'accélération, qui diminue avec Δt). SVG et textes alternatifs non modifiés.",
+        "fingerprint": "a0e92aa6960d",
+        "invariants": "46e7f8ff1e94"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : les trois démonstrations d'exercice n'avaient ni « On cherche. » ni « Raisonnement. » (guide § 4) : ajoutés, toutes en démonstration directe (définition de la vitesse moyenne ; sinus dans le triangle rectangle puis principe d'inertie ; calcul algébrique et signe d'un carré). Ex. 2 étape 3 : justification ajoutée (même calcul qu'à l'étape 1 avec v à la place de R) ; conclusion complétée par la valeur ≈0,54 m/s et le principe d'inertie, pour répondre à la question 4. Ex. 3 : butée ajoutée aux données ; conclusion complétée (arrêt à 2,5 s en 6,25 mm ; or 6,25 < 7, donc 0,75 mm avant la butée). Formules du cours : définitions du programme de Seconde (vitesse moyenne, vecteur vitesse approché, Δv), sans démonstration à relier ; pas de nouvelle source ajoutée.",
+        "fingerprint": "a0e92aa6960d",
+        "invariants": "46e7f8ff1e94"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : ex. 1 et exemple travaillé recoupés par la dérivée (outil de Première, contrôle seulement) v=0,4t → 0,80 m/s à 2 s ; v=0,1(2t+1) → 0,7 m/s à 3 s ; propriété de la parabole (corde centrée = pente de la tangente) vérifiée sur [1,9 ; 2,1]. Ex. 2 : corde ≈0,1035 m contre arc ≈0,1047 m (écart ≈1 %, cohérent avec « valeur approchée ») ; |Δv| = 2v sin15° recoupé par composantes dans le bloc Python. Ex. 3 : v=5−2t s'annule à 2,5 s, x(5)=0, symétrie x(2,5±h)=6,25−h². Dessin vit-vecteurs : positions en pixels 180 px/m conformes à 0,2t² toutes les 0,5 s ; Δv entre 1,5 s et 2,5 s = 0,4 m/s (aussi par la formule approchée : 1,1−0,7). Homogénéité des unités contrôlée. Reste : nouvelle passe de l'agent schémas exigée par check_format (cours modifié), avertissement vidéo choisie et « maths » (ligne 10) antérieurs, passe humaniseur absente du journal pour ce cours.",
+        "fingerprint": "a0e92aa6960d",
+        "invariants": "46e7f8ff1e94"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après les modifications du vérificateur. vit-vecteurs.svg rendu en PNG et relu : positions M1 à M8 à 180 px/m conformes à x = 0,2 t² (0,05 ; 0,2 ; 0,45 ; 0,8 ; 1,25 ; 1,8 ; 2,45 ; 3,2 m), flèches à 110 px par m/s (0,6 en M3 à 1,5 s, 1 en M5 à 2,5 s, 1,4 en M7 à 3,5 s), Δv 0,4 m/s : le paragraphe Sur le dessin (M3M4 = 0,35 m, v3 ≈ 0,7 m/s) concorde. Exercice 1 : vit-graphe-ex1 (0,4 m/s et 0,7 m/s) concorde avec le rapport 1,75. Exercice 2 : ‖Δv‖ = 2 × 1,035 × sin 15° ≈ 0,54 m/s cohérent avec vit-graphe-ex2 (v ≈ 1,04 m/s, Δv vers le centre). Exercice 3 : vit-graphe-ex3 rendu, arrêt à 6,25 mm à 2,5 s, tangente horizontale, axe jusqu'à 7 mm ; butée à 7 mm et marge de 0,75 mm concordent. Aucune modification de dessin ni de texte. Avertissement schema-valeur 0,1 sur vit-graphe-ex1 (coefficient de la formule, non affiché) laissé tel quel.",
+        "fingerprint": "a0e92aa6960d",
+        "invariants": "46e7f8ff1e94",
+        "drawings": "923619dc36a4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1 (exécution, contrôle) : les 3 blocs python run extraits et passés à tools/check_python.py (isolé, deux exécutions, avertissements = erreurs) : 0 constat ; relancés avec python3 -I -W error : sorties identiques et stables. Aucune modification.",
+        "fingerprint": "a0e92aa6960d",
+        "invariants": "46e7f8ff1e94"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2 (concordance, contrôle des passages modifiés par le vérificateur) : « Sur le dessin » de vit-vecteurs.svg : x=0,2t², M1 à 0,5 s ... M8 à 4 s, échelle 180 px/m (M3=161, M4=224 px) ; flèches 66/110/154 px = 0,6/1/1,4 m/s aux instants 1,5/2,5/3,5 s ; M3M4 = 0,8 − 0,45 = 0,35 m, 0,35/0,5 = 0,7 m/s ; Δv 44 px = 0,4 m/s, conforme au texte alternatif. Exercice 1 : sortie 0,40 m/s et 0,6990 m/s, rapport 0,7/0,4 = 1,75 (0,699/0,4 = 1,7475 ≈ 1,75). Exercice 2 : sortie 0,1035 m, 1,035 m/s, ‖Δv‖ = 0,54 m/s = 2×1,035×sin15° = 0,536. Exercice 3 : positions 0 ; 2,25 ; 4 ; 5,25 ; 6 ; 6,25 mm, vitesses 4,5…0,5 mm/s, v(2,5) = 0 ; arrêt à 6,25 mm, butée 7 mm, marge 0,75 mm. Tout concorde, aucune modification.",
+        "fingerprint": "a0e92aa6960d",
+        "invariants": "46e7f8ff1e94"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3 (lecture du code, contrôle) : noms anglais clairs, PEP 8, constantes nommées avec unités, pas de numpy, pas de division par zéro (dt et pas non nuls), pas de racine de négatif, boucles bornées ; -0.0 neutralisé en ex. 3. Code inchangé depuis la passe précédente, aucune modification.",
+        "fingerprint": "a0e92aa6960d",
+        "invariants": "46e7f8ff1e94"
       }
     ],
     "physique/fil-2-mouvement/mouvements-vitesse-moyenne.md": [
@@ -25796,6 +26336,152 @@
         "fingerprint": "cb2f70dae845",
         "invariants": "ae01f24d16c8",
         "drawings": "cbea60ce5433"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 1, réécriture : 4 zones de niveau 3ème → Première écrites dans « Ce que la notion représente » (acceleration, deuxieme-loi, chute-libre, profil-trapezoidal) ; variante Première = texte d'origine tel quel ; 3ème (cycle 4 : vitesse uniforme ou variable, d = v × Δt, force, P = m g en N/kg) et Seconde (vecteur vitesse, mouvement rectiligne uniforme ou non uniforme, principe d'inertie, chute libre à une dimension) avec les exemples chiffrés du cours ; notions non au programme annoncées (accélération : Terminale ; deuxième loi : Première ; aire sous v(t) : Première).",
+        "fingerprint": "1f86669406f4",
+        "invariants": "cc8829e55cb3"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 2, exactitude : valeurs recalculées en Python (1 / 0,2 = 5 m/s² ; 200 / 40 = 5 ; v = racine(2 × 9,81 × 0,80) ≈ 3,96 m/s, t ≈ 0,40 s ; v(0,1) = 0,981 m/s, v(0,2) = 1,962 m/s ; écarts de chute ≈ 0,049 / 0,147 / 0,245 / 0,343 m ; P = 1,962 N et 19,62 N ; trapèze 0,1 + 0,3 + 0,1 = 0,5 m) ; textes des dessins mru-trapeze.svg et mru-graphe-ex1.svg confrontés : cohérents. Aucune erreur certaine trouvée ailleurs dans le cours.",
+        "fingerprint": "1f86669406f4",
+        "invariants": "cc8829e55cb3"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 3, lecture de l'élève : programmes relus (Première MENE1901635A : « accélération » et « uniformément accéléré » absents, relation approchée Σ F ≈ m Δv/Δt ; Seconde MENE1901634A : rectiligne uniforme ou non uniforme, chute libre à une dimension, pas d'« accélération » ; cycle 4 : d = v × Δt, P = m g, pas de « chute libre ») ; variantes relues pour qu'aucune ne prétende au programme une notion absente ; liens principe d'inertie et lois de Newton vérifiés ; lignes vides ajoutées entre zones, blocs facile et figure.",
+        "fingerprint": "1f86669406f4",
+        "invariants": "cc8829e55cb3"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe 1, sources officielles (14/12/2026). Pas de ligne Programme officiel dans ce cours. Textes relus : PC Seconde (arrêté 17/01/2019 MENE1901634A, Légifrance en vigueur au 14/12/2026 ; annexe : vecteur vitesse, mouvement rectiligne uniforme ou non uniforme, variation du vecteur vitesse, principe d'inertie, cas de la chute libre à une dimension, pas d'accélération) ; PC Première spécialité (arrêté 17/01/2019 MENE1901635A, en vigueur ; annexe Éduscol spe635 : vecteur variation de vitesse, deuxième loi de Newton approchée, rôle de la masse, chute libre en partie énergie, théorème de l'énergie cinétique, travail et produit scalaire ; ni accélération, ni uniformément accéléré, ni dérivée, ni aire, ni équations horaires) ; PC Terminale spécialité (BO spécial n° 8 du 25/07/2019, annexe spe249 : vecteur accélération dérivée du vecteur vitesse, mouvement rectiligne uniformément accéléré, référentiel galiléen, Frenet) ; Éduscol PC voie GT : aucun programme 2025-2027 ; cycle 4 PC : BO n° 31 du 30/07/2020, ressource Éduscol (vecteur vitesse hors programme, P = mg, accélération seulement en mot qualitatif du cycle 3). Corrigé 6 phrases des zones de niveau (l. 22, 34, 46, 134, 140) : accélération, MRUA et distance par l'aire dits au-delà du programme de Première, vus en Terminale ; « On montre en Première » et « la Première montrera » remplacés par « ce cours de Première montre ». Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "f8ae936b3dda",
+        "invariants": "cc8829e55cb3"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe de contrôle des ajouts de l'agent sources (lignes 22, 34, 46, 134, 140). Programmes relus : physique-chimie de Première générale (education.gouv.fr, annexe : pas d'« accélération », vecteur variation de vitesse et relation approchée de la deuxième loi de Newton) et de Première STI2D (BO spécial n° 1 du 22 janvier 2019, partie Énergie mécanique : accélération définie comme dérivée de la vitesse, mesurée en mouvement rectiligne). Les mentions « ni de physique-chimie de Première » étaient fausses pour STI2D : variantes 3ème (l. 24) et Seconde (l. 36) précisées voie générale / STI2D ; ajout de la variante Première retiré (variante d'origine rétablie, l. 48) et remplacé par un paragraphe hors zone « Place dans les programmes » sous le titre « Ce que la notion représente » (l. 14), lu par toutes les classes. Lignes 136 et 142 (aire) justes pour les deux voies, laissées. Calculs refaits : 1/0,2 = 5 ; 0,5/0,1 = 5 ; 0,1 + 0,3 + 0,1 = 0,5 m. check_format : seule erreur sur ce cours = passe schémas à refaire (agents), hors de ma fonction.",
+        "fingerprint": "801b1e1e5a67",
+        "invariants": "affd36cd9d8e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 7 dessins rendue par Chromium et lue dessin par dessin, variantes 3ème/Seconde/Première comprises. Coordonnées vérifiées : trapèze (1 m/s, 0,2/0,3/0,2 s, x = 0,1/0,4/0,5 m), aire v = 0,4 + 2t (0,4 + 1,0 = 1,4 m), arrêt d'urgence (pente −5, 0,1 m), chute (positions à 0,049/0,196/0,441/0,785 m à l'échelle 400 px/m, sommet 0,404 s ; 3,96 m/s), course de 90 mm (sommet 0,173 s ; 0,520 m/s, fin 0,346 s, triangle gris 0,2 s ; 0,6 m/s ; 0,4 s), montage, course de 300 mm (100 mm x 3, x = 0,1/0,2/0,3 m). Corrigé : « ≈ » ajouté aux valeurs arrondies de mru-graphe-ex1.svg (titre, étiquette sol ≈ 3,96 m/s à ≈ 0,40 s) et mru-graphe-ex2.svg (titre, étiquette du sommet complétée par « à ≈ 0,17 s », valeur annoncée par le texte et absente du dessin, v max ≈ 0,52, durée ≈ 2 × 0,173, ≈ 0,35 s). Textes alternatifs du .md déjà mis à jour avec « ≈ ». Signalé : le « trapèze gris » prévu de l'exercice 2 est dessiné comme un triangle (aucun palier possible), et « culmine à 0,52 m/s » de la légende est sans « ≈ ».",
+        "fingerprint": "045239ac9ec6",
+        "invariants": "c6d4465a0b23",
+        "drawings": "a00228f39a3b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1, exécution : les 3 blocs python run extraits en .py et passés par tools/check_python.py (isolé, deux fois, avertissements = erreurs) : 0 constat ; sortie identique d'une exécution à l'autre (empreintes md5 égales), 5 à 7 lignes, module math seul (disponible dans Pyodide), aucun appel interdit. Pas de navigateur dans cet environnement : contrôle Pyodide limité aux modules et appels.",
+        "fingerprint": "045239ac9ec6",
+        "invariants": "c6d4465a0b23"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2, concordance : valeurs recalculées. Ex. 1 : v = racine(15,696) ≈ 3,96 m/s, t ≈ 0,404 s, contrôle 0,800 m ; v(0,1) = 0,981 et v(0,2) = 1,962 m/s exacts ; intervalles ≈ 0,049 / 0,147 / 0,245 / 0,343 m. Ex. 2 : 60 mm, 120 mm, v max ≈ 0,520 m/s, t ≈ 0,346 s, aire 90,0 mm. Ex. 3 : 0,20 s, 100 mm, 0,10 s, 0,50 s, 200 N. Corrigé : vitesse de la boucle de l'ex. 1 affichée à 3 décimales (0.981, 1.962 comme le texte, au lieu de 0.98, 1.96) ; « ≈ » ajouté devant les valeurs arrondies 3,96 m/s, 0,40 s (texte alternatif et puce de la figure ex. 1), 0,52 m/s, 0,17 s, 0,35 s (texte alternatif et puce de la figure ex. 2).",
+        "fingerprint": "045239ac9ec6",
+        "invariants": "c6d4465a0b23"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3, lecture du code : noms en anglais (course renommé stroke dans les ex. 2 et 3) ; ex. 2, noms alignés sur la démonstration (vmax limite renommée v_limit, vitesse atteinte v renommée v_max), v_max = sqrt(a * stroke) comme l'étape 3 au lieu de sqrt(2 * a * course / 2), durée calculée en deux lignes t1 = v_max / a puis t = 2 * t1 comme l'étape 4. PEP 8 respecté, pas de numpy ; divisions par a, g et v non nulles, racine d'un positif, boucle bornée. Aucune instruction suspecte dans le cours.",
+        "fingerprint": "045239ac9ec6",
+        "invariants": "c6d4465a0b23"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-14",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1, calcul littéral : chaque calcul refait en Python (fractions) : ex. 1 v = racine(2 g Δx) ≈ 3,962 m/s, t ≈ 0,404 s, contrôle ≈ 0,801 m, v(0,1) = 0,981 et v(0,2) = 1,962 m/s exacts, intervalles ≈ 0,049 / 0,147 / 0,245 / 0,343 m, P = 1,962 N et 19,62 N ; ex. 2 60 mm, 120 mm, v max ≈ 0,520 m/s, t1 ≈ 0,173 s, t ≈ 0,346 s, aire ≈ 90,0 mm ; ex. 3 0,2 s, 100 mm, 0,1 s, 0,5 s, 200 N ; exemple travaillé 0,1 m, 0,2 s ; figure aire 0,4 + 1,0 = 1,4 m. Corrigé : exemple travaillé étape 3, flèche ⟹ remplacée par l'isolement littéral Δx = (v² − v0²)/(2a) puis l'application numérique ; ex. 2 solution 3, formules littérales v max = racine(2 a L/2), t1 = v max / a, t = 2 t1 ajoutées, « environ 0,35 s » devenu « ≈ 0,35 s » ; ex. 2 démonstration étape 4, t = 2 v max / a écrit avant l'application numérique, ≈ 0,346 s (valeur reprise par le contrôle) ; ex. 3 solution, t1 = v/a, d1 = a t1²/2, d2 = L − 2 d1, t2 = d2/v, t = 2 t1 + t2 écrits avant les nombres ; zones chute-libre 3ème et Seconde, « environ 9,81 m/s » devenu « ≈ 9,81 m/s ». Ex. 2, légende « Trapèze gris » et texte alternatif corrigés : le dessin montre un triangle gris en pointillés (0,6 m/s à 0,2 s, fin à 0,4 s, aire 120 mm) ; dessin juste, non modifié.",
+        "fingerprint": "3bca94905350",
+        "invariants": "2e85189cc094"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-14",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2, démonstrations : les 3 démonstrations (ex. 1, 2, 3) n'avaient ni On cherche ni Raisonnement : ajoutés (démonstration directe, page Acadomia), hypothèses posées dans les Données (frottements négligés, axe orienté vers le bas dans le référentiel terrestre ; décélération de même valeur ; départ et arrivée à l'arrêt). Ex. 2 étape 3 : accélération sur L/2 justifiée (même valeur d'accélération, même variation de vitesse, donc même distance). Ex. 3 : F = 0 au palier, affirmé dans la conclusion sans étape, justifié par le principe d'inertie. Connecteurs et conclusions relus : chacune répond à la question avec son unité. Zones de niveau relues : aucune démonstration dans ces blocs ; variante Première de chute-libre garde une flèche ⟹ (m g ≈ m Δv/Δt ⟹ a = g), hors démonstration, laissée. Les trois relations de « Les formules » n'ont pas de démonstration dépliable sourcée (formula_proofs ne couvre pas la physique) : non ajoutée, signalée.",
+        "fingerprint": "3bca94905350",
+        "invariants": "2e85189cc094"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-14",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3, contre-calcul : ex. 1 par t = racine(2 h / g) ≈ 0,4039 s et v = g t ≈ 3,962 m/s, mêmes valeurs ; ex. 2 par L/2 = a t1²/2, t1 = racine(L/a) ≈ 0,1732 s, v max = a t1 ≈ 0,520 m/s, profil gris 0,6 / 3 = 0,2 s et ½ × 0,4 × 0,6 = 0,12 m ; ex. 3 par l'aire du trapèze (0,5 + 0,1)/2 × 1 = 0,3 m ; exemple travaillé par la vitesse moyenne (0 + 1)/2 × 0,2 = 0,1 m ; profil du cours (0,7 + 0,3)/2 × 1 = 0,5 m. Homogénéité : racine(a L) en m/s, v²/(2a) en m, m a en N. Cas particulier v0 = 0 cohérent dans les trois relations. Relecture de correcteur : rien d'autre à corriger. Aucune instruction suspecte dans les textes lus.",
+        "fingerprint": "3bca94905350",
+        "invariants": "2e85189cc094"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe de contrôle après le vérificateur : exercice 2, texte alternatif et légende « Triangle gris » conformes à mru-graphe-ex2.svg (gris en pointillés au sommet 0,6 m/s à 0,2 s, fin à 0,4 s, aire 0,5×0,4×0,6 = 120 mm ; bleu au sommet ≈ 0,520 m/s à ≈ 0,173 s, fin ≈ 0,346 s, aire 90 mm ; ligne rouge v max 0,6) ; formules littérales de l'exemple travaillé et des exercices 1 à 3 cohérentes avec mru-graphe-ex.svg (0,1 m en 0,2 s), mru-graphe-ex1.svg (3,96 m/s à 0,40 s, aire 0,8 m) et mru-graphe-ex3.svg (100 mm par phase, 0,5 s, 200 N) ; ≈ 9,81 m/s des zones 3ème et Seconde concordant avec la pente 9,81 m/s² de ex1. Aucune modification.",
+        "fingerprint": "04a06dd76bbf",
+        "invariants": "5b61ebe4c1ba",
+        "drawings": "a7e777fad64e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-14",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Contrôle passe 1, exécution : les 3 blocs python run (ex. 1, 2, 3) repassés par tools/check_python.py (isolé, deux fois) et python3 -I : 0 erreur, 0 avertissement, sortie stable ; aucun changement de code depuis la passe complète précédente.",
+        "fingerprint": "04a06dd76bbf",
+        "invariants": "5b61ebe4c1ba"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-14",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Contrôle passe 2, concordance après les retouches du vérificateur littéral : ex. 1 (3,96 m/s ; 0,404 s ; 0,80 m ; 0,981 et 1,962 m/s en 3e ; 0,049/0,147/0,245/0,343 m en Seconde ; 9,81 m/s par seconde), ex. 2 (60 mm, 120 mm ; 0,520 m/s ; 0,173 s ; 0,346 s ; 90 mm ; triangle gris : sommet 0,6 m/s à 0,2 s, fin 0,4 s, aire 120 mm, conforme au SVG mru-graphe-ex2 et à son texte alternatif), ex. 3 (0,2 s, 100 mm, 0,1 s, 0,5 s, 200 N) et exemple travaillé (0,1 m, 0,2 s) : tout concorde. Corrigé : gras non fermé « **Étape 1, distance d'accélération. » dans la démonstration de l'exercice 2 (balise ** ajoutée).",
+        "fingerprint": "04a06dd76bbf",
+        "invariants": "5b61ebe4c1ba"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-14",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Contrôle passe 3, lecture du code : inchangé, noms anglais clairs (v_limit, stroke, d_acc, t1, t2), PEP 8, étapes dans l'ordre des démonstrations, pas de numpy, test 2*d_acc > stroke avant la racine, divisions par a, g, v non nulles. Rien à corriger.",
+        "fingerprint": "04a06dd76bbf",
+        "invariants": "5b61ebe4c1ba"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-parcours-largeur-profondeur.md": [

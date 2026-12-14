@@ -13,11 +13,22 @@ resume: La vitesse instantanée s'obtient en calculant une vitesse moyenne sur u
 
 ## Système, référentiel, point matériel
 
+<!-- zone-niveau systeme-referentiel : 3ème → Seconde -->
+::: niveau 3ème
+Pour décrire un mouvement, on précise d'abord deux choses. Le **système** est l'objet dont on étudie le mouvement, par exemple le chariot de transfert de l'exemple travaillé. Le **référentiel** est l'objet par rapport auquel on décrit ce mouvement : ici, le sol de l'atelier. Le mouvement dépend de ce choix : par rapport au sol, le chariot avance ; par rapport à la pièce posée sur lui, il est immobile.
+
+Pour simplifier, on suit un seul point du chariot, par exemple une marque peinte sur son flanc, comme si tout le chariot était concentré en ce point. Cette façon de faire, appelée « modéliser le système par un point », n'est pas au programme de 3e : elle sera présentée en Seconde.
+
+On repère la position de ce point par la distance parcourue depuis le départ, le long de la glissière : le chariot de l'exemple travaillé est à 0,2 m du départ au bout de 1 s, et à 0,8 m au bout de 2 s. En Seconde, cette distance repérée le long d'un axe s'appellera l'**abscisse** $x$.
+:::
+
+::: niveau Seconde
 En Seconde, on précise les mots employés en 3ème. Le **système** est l'objet dont on étudie le mouvement ; lorsque sa taille et sa rotation n'importent pas, on le **modélise par un point** auquel on attribue toute sa masse.
 
 Le **référentiel** est l'objet de référence par rapport auquel on décrit le mouvement ; à l'atelier, c'est le **référentiel terrestre**.
 
 La position du point est repérée par ses coordonnées dans un repère lié au référentiel, par exemple l'abscisse $x$ le long d'une glissière.
+:::
 
 ::: facile
 Le **système** est l'objet étudié.
@@ -28,17 +39,38 @@ On repère la position du point avec des coordonnées.
 
 ## Le vecteur vitesse
 
+<!-- zone-niveau vecteur-vitesse : 3ème → Seconde -->
+::: niveau 3ème
+La vitesse ne se réduit pas à un nombre. Au collège, on la décrit par trois informations :
+
+- sa **direction** : la droite selon laquelle l'objet se déplace à cet instant ; sur une trajectoire courbe, c'est la droite qui touche la trajectoire en ce point sans la traverser ;
+- son **sens** : vers où l'objet va sur cette droite ;
+- sa **valeur** : la distance parcourue en une seconde, en m/s.
+
+Exemple du cours (exercice 2) : une marque collée au bord d'un plateau tournant de rayon 0,2 m parcourt environ 0,104 m en 0,1 s. La valeur de sa vitesse vaut environ $0{,}104 \div 0{,}1 \approx 1{,}04$ m/s, et elle reste la même pendant tout le tour. Pourtant la vitesse change : sa direction tourne de 30° toutes les 0,1 s.
+
+Pour montrer ces trois informations d'un seul coup, on dessine une flèche, comme pour une force : elle part du point, suit la direction du mouvement, pointe dans son sens, et sa longueur donne la valeur. En Seconde, cette flèche s'appellera le **vecteur vitesse** $\vec{v}$, et la droite qui touche la trajectoire, la **tangente** ; le vecteur vitesse n'est pas au programme de 3e.
+:::
+
+::: niveau Seconde
 La vitesse ne se réduit pas à un nombre : il faut aussi savoir **dans quelle direction** et **dans quel sens** le système se déplace. On la représente donc par un **vecteur vitesse** $\vec{v}$, qui a pour :
 
 - **direction** la tangente à la trajectoire au point considéré ;
 - **sens** celui du mouvement ;
 - **valeur** la vitesse $v$, en m/s.
+:::
 
 Sur une chronophotographie, où les positions $M_1, M_2, M_3, \dots$ sont relevées à intervalles de temps égaux $\Delta t$, on construit une **valeur approchée** du vecteur vitesse au point $M_i$ à partir du déplacement vers le point suivant :
 
 $$\vec{v}_i \approx \frac{\overrightarrow{M_i M_{i+1}}}{\Delta t}$$
 
 ![Chronophotographie d'un chariot qui accélère en ligne droite : vecteurs vitesse tangents à la trajectoire, de plus en plus longs ; entre 1,5 s et 2,5 s, le vecteur variation de vitesse Δv vaut 0,4 m/s vers l'avant](img/vit-vecteurs.svg)
+
+**Sur le dessin.** C'est le chariot de l'exemple travaillé, $x(t) = 0{,}2\,t^2$, photographié toutes les $\Delta t = 0{,}5$ s ($M_1$ à 0,5 s, $M_3$ à 1,5 s). Les flèches bleues donnent ses vitesses instantanées : 0,6 m/s à 1,5 s, 1 m/s à 2,5 s, 1,4 m/s à 3,5 s. La formule approchée donne un peu plus : en $M_3$, $M_3M_4 = 0{,}8 - 0{,}45 = 0{,}35$ m, donc :
+
+$$v_3 \approx \frac{M_3M_4}{\Delta t} = \frac{0{,}35}{0{,}5} = 0{,}7 \text{ m/s}$$
+
+Comme le chariot accélère, la vitesse moyenne vers le point suivant dépasse la vitesse au point de départ ; l'écart diminue quand $\Delta t$ diminue.
 
 ::: facile
 La vitesse est une flèche : le **vecteur vitesse**.
@@ -49,9 +81,25 @@ Sa longueur donne la vitesse en m/s.
 
 ## De la vitesse moyenne à la vitesse instantanée
 
+<!-- zone-niveau vitesse-instantanee : 3ème → Seconde -->
+::: niveau 3ème
+En 3e, la vitesse moyenne est la distance parcourue divisée par la durée du parcours : $v = \dfrac{d}{\Delta t}$, avec $d$ en mètres et $\Delta t$ en secondes. Le chariot de l'exemple travaillé est à 0,2 m du départ à 1 s et à 0,8 m à 2 s : il parcourt $0{,}8 - 0{,}2 = 0{,}6$ m en 1 s, sa vitesse moyenne vaut $0{,}6 \div 1 = 0{,}6$ m/s.
+
+Mais le chariot accélère : cette moyenne mélange le début de la seconde, plus lent, et la fin, plus rapide. Pour connaître sa vitesse **à l'instant** 2 s, celle qu'indiquerait un compteur, on refait le même calcul sur des durées de plus en plus courtes qui finissent à 2 s :
+
+- entre 1,9 s et 2 s, le chariot parcourt $0{,}8 - 0{,}722 = 0{,}078$ m en 0,1 s, soit $0{,}078 \div 0{,}1 = 0{,}78$ m/s ;
+- entre 1,99 s et 2 s, il parcourt 0,00798 m en 0,01 s, soit $0{,}00798 \div 0{,}01 = 0{,}798$ m/s.
+
+Les résultats se rapprochent de 0,80 m/s : c'est la **vitesse instantanée** du chariot à 2 s. Cette notion n'est pas au programme de 3e : elle est étudiée à partir de la Seconde.
+
+Sur le graphique de la distance en fonction du temps, la vitesse moyenne se lit sur le segment qui relie deux points de la courbe : c'est la hauteur dont il monte pour chaque seconde, 0,6 m par seconde entre 1 s et 2 s. Plus le segment est raide, plus la vitesse moyenne est grande. Quand les deux instants se rapprochent, le segment finit par se confondre avec la droite qui touche la courbe en 2 s, qui monte de 0,80 m par seconde. En Seconde, ce segment s'appellera une **corde**, cette droite la **tangente**, et la hauteur gagnée par seconde sa **pente**. Ces mots seront employés en Seconde de façon intuitive ; la tangente à une courbe ne sera définie précisément qu'en Première, en mathématiques.
+:::
+
+::: niveau Seconde
 La vitesse moyenne entre deux instants mélange tout ce qui s'est passé entre eux. Pour connaître la vitesse **à un instant précis**, celle qu'indiquerait un compteur, on calcule la vitesse moyenne sur une durée $\Delta t$ de plus en plus courte autour de cet instant. Les valeurs obtenues se stabilisent : leur limite est la **vitesse instantanée**.
 
 Graphiquement, sur la courbe de la position $x$ en fonction du temps, la vitesse moyenne est la pente d'une **corde** reliant deux points de la courbe. Quand les deux instants se rapprochent, la corde tend vers la **tangente** à la courbe, et sa pente vers la vitesse instantanée.
+:::
 
 ::: facile
 On veut la vitesse à 1 instant précis.
@@ -60,9 +108,25 @@ On obtient la **vitesse instantanée**.
 C'est la vitesse d'un compteur.
 :::
 
+**Repère de programme.** En Seconde, on approche la vitesse instantanée par la vitesse moyenne entre deux instants voisins ; les mots « limite » et « tangente » y sont employés de façon intuitive. Leur définition mathématique, avec le nombre dérivé, vient en Première.
+
 ## La variation du vecteur vitesse
 
+<!-- zone-niveau variation-vitesse : 3ème → Seconde -->
+::: niveau 3ème
+Chaque action d'un objet sur le système est modélisée par une **force**, avec une direction, un sens et une valeur en newtons (N). Quand les forces qui s'exercent sur un objet se compensent, sa vitesse ne change pas : ni sa valeur, ni sa direction, ni son sens. Inversement, dès que la vitesse change, **en valeur ou en direction**, les forces ne se compensent pas. Cette règle n'est pas au programme de 3e : elle sera énoncée en Seconde sous le nom de [principe d'inertie](../fil-1-forces-equilibre/principe-inertie-forces.md).
+
+Deux exemples du cours :
+
+- le chariot de l'exemple travaillé roule à 0,6 m/s à 1,5 s et à 1,0 m/s à 2,5 s : sa vitesse a augmenté de $1{,}0 - 0{,}6 = 0{,}4$ m/s vers l'avant, donc la poussée qu'il reçoit n'est pas compensée ;
+- la marque du plateau tournant garde une vitesse d'environ 1,04 m/s, mais sa direction tourne : les forces ne se compensent pas non plus, c'est le plateau qui la retient sur son cercle.
+
+En Seconde, ce changement s'appellera la **variation du vecteur vitesse** ; on le représentera par une flèche, le **vecteur variation de vitesse** $\Delta\vec{v}$. En Première, on le reliera aux forces et à la masse.
+:::
+
+::: niveau Seconde
 D'après le [principe d'inertie](../fil-1-forces-equilibre/principe-inertie-forces.md), si les forces qui s'exercent sur un système se compensent, son vecteur vitesse ne varie pas. Inversement, dès que le vecteur vitesse change, **en valeur ou en direction**, les forces ne se compensent pas. On mesure ce changement par le **vecteur variation de vitesse** $\Delta\vec{v} = \vec{v}_{i+1} - \vec{v}_i$.
+:::
 
 ```mermaid
 flowchart TB
@@ -138,7 +202,7 @@ flowchart TB
 
 En 3ème, la [vitesse moyenne](mouvements-vitesse-moyenne.md) résumait tout le trajet par un seul nombre. Ici, la vitesse devient une grandeur **instantanée** et **vectorielle**, et sa variation se relie aux forces par le [principe d'inertie](../fil-1-forces-equilibre/principe-inertie-forces.md).
 
-En Première, la limite de la vitesse moyenne prendra le nom de [dérivée](../../mathematiques/fil-1-linearite/derivation-vitesse.md), et la variation du vecteur vitesse sera reliée quantitativement aux forces par la [deuxième loi de Newton](../fil-1-forces-equilibre/lois-newton-equilibre.md), dans l'étude du [mouvement uniformément accéléré](mrua-chute-libre.md).
+En Première, la limite de la vitesse moyenne prendra le nom de [dérivée](../../mathematiques/fil-1-linearite/derivation-vitesse.md), et la variation du vecteur vitesse sera reliée quantitativement aux forces par une forme approchée de la [deuxième loi de Newton](../fil-1-forces-equilibre/lois-newton-equilibre.md), où intervient la masse. Le [mouvement uniformément accéléré](mrua-chute-libre.md) prolonge cette étude ; le **vecteur accélération**, lui, ne sera défini qu'en Terminale.
 
 # Exemple travaillé
 
@@ -198,11 +262,15 @@ La position du bras d'un manipulateur, le long de son axe, vaut $x(t) = 0{,}1\,(
 
    $$v(3) \approx \frac{1{,}2 - 1{,}19301}{0{,}01} = 0{,}699 \approx 0{,}7 \text{ m/s}$$
 
-3. Oui : 0,7 m/s contre 0,4 m/s en moyenne. Le bras accélère, sa courbe $x(t)$ se redresse, et la tangente en 3 s est plus pentue que la corde.
+3. Oui : $v(3) \approx 0{,}7$ m/s contre 0,4 m/s en moyenne. Le bras accélère, sa courbe $x(t)$ se redresse, et la tangente en 3 s est plus pentue que la corde.
 
 ::: demonstration
 
 **Données.** $x(t) = 0{,}1 \, (t^2 + t)$, en mètres ; $t_1 = 0$ ; $t_2 = 3$ s ; $\Delta t = 0{,}01$ s.
+
+**On cherche.** La vitesse moyenne $v_{\text{moy}}$ sur $[0 \,;\, 3]$, la vitesse instantanée approchée $v(3)$, et leur comparaison.
+
+**Raisonnement.** Démonstration directe : des données au résultat, par la définition de la vitesse moyenne, appliquée ensuite sur un intervalle très court.
 
 **Étape 1, positions.**
 
@@ -230,15 +298,28 @@ $$v_{\text{moy}} = \frac{x(t_2) - x(t_1)}{t_2 - t_1} = \frac{1{,}2 - 0}{3 - 0} =
 
 ::::
 
-**Conclusion.** $v_{\text{moy}} = 0{,}4$ m/s et $v(3) \approx 0{,}7$ m/s : à 3 s, le chariot va presque deux fois plus vite que sa vitesse moyenne.
+**Conclusion.** $v_{\text{moy}} = 0{,}4$ m/s et $v(3) \approx 0{,}7$ m/s. Leur rapport vaut :
+
+$$\frac{v(3)}{v_{\text{moy}}} \approx \frac{0{,}7}{0{,}4} \approx 1{,}75$$
+
+À 3 s, le bras va environ 1,75 fois plus vite que sa vitesse moyenne.
 
 :::
 
 ```python run
-x = lambda t: 0.1 * (t**2 + t)
-print(f"vitesse moyenne sur [0 ; 3] : {(x(3) - x(0)) / 3:.2f} m/s")
+def position(t):
+    """Position of the arm, in m, at time t in s."""
+    return 0.1 * (t**2 + t)
+
+
+T_START = 0  # s
+T_END = 3  # s
+
+mean_speed = (position(T_END) - position(T_START)) / (T_END - T_START)
+print(f"vitesse moyenne sur [0 ; 3] : {mean_speed:.2f} m/s")
 for dt in (1, 0.1, 0.01, 0.001):
-    print(f"Δt = {dt} s : v(3) ≈ {(x(3) - x(3 - dt)) / dt:.4f} m/s")
+    speed = (position(T_END) - position(T_END - dt)) / dt
+    print(f"Δt = {dt} s : v(3) ≈ {speed:.4f} m/s")
 ```
 
 ![Courbe x(t) = 0,1 (t² + t) : corde de 0 à 3 s de pente 0,4 m/s ; tangente en 3 s de pente 0,7 m/s](img/vit-graphe-ex1.svg)
@@ -276,6 +357,10 @@ Une caméra filme un repère collé au bord d'un plateau de rayon 0,2 m qui tour
 
 **Données.** $R = 0{,}2$ m ; angle entre deux positions $\theta = 30°$ ; $\Delta t = 0{,}1$ s.
 
+**On cherche.** La corde $M_1M_2$, la valeur approchée $v$ de la vitesse, et la variation $\Delta\vec{v}$ du vecteur vitesse.
+
+**Raisonnement.** Démonstration directe : des données au résultat, par le sinus dans un triangle rectangle, puis le principe d'inertie.
+
 **Étape 1, corde.** Dans le triangle isocèle $OM_1M_2$, la hauteur issue de $O$ coupe l'angle $\theta$ en deux.
 
 :::: calcul Longueur de la corde
@@ -299,24 +384,31 @@ Une caméra filme un repère collé au bord d'un plateau de rayon 0,2 m qui tour
 
 $$v \approx \frac{M_1M_2}{\Delta t} = \frac{0{,}1035}{0{,}1} \approx 1{,}035 \text{ m/s}$$
 
-**Étape 3, variation du vecteur vitesse.** $\vec{v}_1$ et $\vec{v}_2$ ont la même valeur $v$ et font entre eux l'angle $\theta$ ; le triangle formé par $\vec{v}_1$, $\vec{v}_2$ et $\Delta\vec{v}$ est isocèle :
+**Étape 3, variation du vecteur vitesse.** $\vec{v}_1$ et $\vec{v}_2$ ont la même valeur $v$ et font entre eux l'angle $\theta$ ; le triangle formé par $\vec{v}_1$, $\vec{v}_2$ et $\Delta\vec{v}$ est isocèle. Le même calcul qu'à l'étape 1, avec $v$ à la place de $R$, donne :
 
 $$\|\Delta\vec{v}\| = 2 \, v \sin \frac{\theta}{2} = 2 \times 1{,}035 \times \sin 15° \approx 0{,}54 \text{ m/s}$$
 
-**Conclusion.** $\|\Delta\vec{v}\| \neq 0$ : la valeur de la vitesse est constante, mais le vecteur vitesse change.
+**Conclusion.** $\|\Delta\vec{v}\| \approx 0{,}54$ m/s, donc $\Delta\vec{v} \neq \vec{0}$ : la valeur de la vitesse est constante, mais le vecteur vitesse change. D'après le principe d'inertie, les forces qui s'exercent sur le repère ne se compensent pas.
 
 :::
 
 ```python run
-from math import sin, cos, radians, pi
-R, dt, pas = 0.2, 0.1, radians(30)
-corde = 2 * R * sin(pas / 2)
-v = corde / dt
-print(f"M1M2 = {corde:.4f} m ; v ≈ {v:.3f} m/s (valeur exacte : {pas / dt * R:.3f} m/s)")
-v1 = (v, 0)                                  # tangent en haut du cercle
-v2 = (v * cos(-pas), v * sin(-pas))          # tourné de 30° vers le bas
+from math import cos, hypot, radians, sin
+
+RADIUS = 0.2  # m
+TIME_STEP = 0.1  # s
+ANGLE_STEP = radians(30)  # angle between two successive positions
+
+chord = 2 * RADIUS * sin(ANGLE_STEP / 2)
+speed = chord / TIME_STEP
+arc_speed = ANGLE_STEP * RADIUS / TIME_STEP  # length of the arc over the duration
+print(f"M1M2 = {chord:.4f} m ; v ≈ {speed:.3f} m/s (valeur exacte : {arc_speed:.3f} m/s)")
+
+v1 = (speed, 0)  # tangent at the top of the circle
+v2 = (speed * cos(-ANGLE_STEP), speed * sin(-ANGLE_STEP))  # turned 30° downwards
 dv = (v2[0] - v1[0], v2[1] - v1[1])
-print(f"Δv = ({dv[0]:.3f} ; {dv[1]:.3f}) m/s, de valeur {(dv[0]**2 + dv[1]**2) ** 0.5:.2f} m/s")
+dv_value = hypot(dv[0], dv[1])
+print(f"Δv = ({dv[0]:.3f} ; {dv[1]:.3f}) m/s, de valeur {dv_value:.2f} m/s")
 ```
 
 ![Plateau tournant de rayon 0,2 m, une position toutes les 0,1 s, tous les 30° ; v1 et v2 tangents de même longueur ; placés depuis un même point, Δv est dirigé vers le centre ; v ≈ 1,04 m/s](img/vit-graphe-ex2.svg)
@@ -354,7 +446,11 @@ En fin de course, la table d'une fraiseuse à commande numérique ralentit avant
 
 ::: demonstration
 
-**Données.** $x(t) = 5 \, t - t^2$, en mm ; $\Delta t = 0{,}5$ s.
+**Données.** $x(t) = 5 \, t - t^2$, en mm ; $\Delta t = 0{,}5$ s ; butée à 7 mm.
+
+**On cherche.** Les positions et les vitesses moyennes toutes les 0,5 s, puis l'instant et la position d'arrêt, comparée à la butée.
+
+**Raisonnement.** Démonstration directe : des données au résultat, par la définition de la vitesse moyenne, puis un calcul algébrique et le signe d'un carré.
 
 **Étape 1, positions.**
 
@@ -395,18 +491,30 @@ $$\frac{2{,}25 - 0}{0{,}5} = 4{,}5 \quad \frac{4 - 2{,}25}{0{,}5} = 3{,}5 \quad 
 
 ::::
 
-**Conclusion.** $x(t) \leq 6{,}25$ mm, avec égalité seulement pour $t = 2{,}5$ s : c'est la position d'arrêt.
+**Conclusion.** $x(t) \leq 6{,}25$ mm, avec égalité seulement pour $t = 2{,}5$ s : la table s'arrête à 2,5 s, en $x = 6{,}25$ mm. Or $6{,}25 < 7$, donc elle ne touche pas la butée : elle s'arrête $7 - 6{,}25 = 0{,}75$ mm avant.
 
 :::
 
 ```python run
-x = lambda t: 5 * t - t**2
-ts = [0.5 * k for k in range(6)]
-print("positions (mm) :", [x(t) for t in ts])
-print("vitesses moyennes (mm/s) :", [(x(b) - x(a)) / 0.5 for a, b in zip(ts, ts[1:])])
-dt = 0.001
+def position(t):
+    """Position of the table, in mm, at time t in s."""
+    return 5 * t - t**2
+
+
+TIME_STEP = 0.5  # s, between two positions
+STEP_COUNT = 5  # from 0 s to 2.5 s
+SMALL_STEP = 0.001  # s, to estimate an instantaneous speed
+
+times = [TIME_STEP * k for k in range(STEP_COUNT + 1)]
+positions = [position(t) for t in times]
+print("positions (mm) :", positions)
+mean_speeds = [(position(end) - position(start)) / TIME_STEP
+               for start, end in zip(times, times[1:])]
+print("vitesses moyennes (mm/s) :", mean_speeds)
 for t in (0, 2, 2.5):
-    print(f"v({t}) ≈ {(x(t + dt) - x(t - dt)) / (2 * dt):.3f} mm/s")
+    speed = (position(t + SMALL_STEP) - position(t - SMALL_STEP)) / (2 * SMALL_STEP)
+    shown_speed = round(speed, 3) + 0.0  # + 0.0 turns -0.0 into 0.0
+    print(f"v({t}) ≈ {shown_speed:.3f} mm/s")
 ```
 
 ![Position de la table x(t) = 5 t − t² : la courbe monte jusqu'à 6,25 mm à 2,5 s, tangente horizontale ; tangentes de pente 5 mm/s en 0 et 1 mm/s en 2 s ; vitesses moyennes 4,5 ; 3,5 ; 2,5 ; 1,5 ; 0,5 mm/s](img/vit-graphe-ex3.svg)

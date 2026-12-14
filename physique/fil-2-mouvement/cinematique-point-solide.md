@@ -13,6 +13,28 @@ resume: La cinématique décrit le mouvement sans en chercher la cause. Pour un 
 
 ## Décrire avant d'expliquer
 
+<!-- zone-niveau decrire-repere : Première → BAC+1 -->
+::: niveau Première
+La **cinématique** décrit le mouvement d'un objet sans chercher quelles forces le provoquent ; relier les forces au mouvement, c'est le rôle de la dynamique. Le programme de physique-chimie de Première n'emploie le mot « cinématique » qu'en passant (« le comportement cinématique étant connu ») ; la démarche est celle de la partie « Mouvement et interactions » : on choisit un système, un **référentiel**, puis on décrit la position et le vecteur vitesse du système.
+
+Un mouvement n'a de sens que par rapport à un référentiel : c'est la relativité du mouvement, vue en Seconde. Après le bac, en mécanique, on dit plutôt **repère**, noté $R$, et l'on écrit $\vec{V}(M \in S / R)$ la vitesse du point $M$ qui appartient à la pièce $S$, mesurée par rapport au repère $R$.
+
+Pourquoi nommer la pièce ? Sur une machine, un même endroit peut appartenir à plusieurs pièces qui ne bougent pas de la même façon. Exemple de l'exercice 2 : une roue de diamètre 200 mm roule sans glisser sur un rail, et son centre avance à 1,2 m/s. Le point de la roue qui touche le rail est, à cet instant, immobile par rapport au rail ; pourtant, l'endroit du contact avance avec la roue, à 1,2 m/s.
+
+En Seconde, on a approché le vecteur vitesse par le vecteur déplacement $\overrightarrow{MM'}$ divisé par la durée $\Delta t$ du déplacement ; en Première, on étudie le vecteur variation de vitesse entre deux instants voisins. En Terminale, on fera tendre cette durée vers zéro : le vecteur vitesse deviendra la **dérivée** par rapport au temps du vecteur position $\overrightarrow{OM}$, et la variation du vecteur vitesse, divisée par la durée, deviendra le vecteur accélération, dérivée du vecteur vitesse. Après le bac, on note l'accélération $\vec{\Gamma}$ et l'on précise, en indice, le repère dans lequel on dérive :
+:::
+
+::: niveau Terminale
+La **cinématique** décrit le mouvement sans en chercher les causes ; relier les forces au mouvement, comme le fait la deuxième loi de Newton en Terminale, c'est le rôle de la dynamique.
+
+Tout mouvement est décrit dans un **référentiel**. Après le bac, en mécanique, on dit plutôt **repère**, noté $R$, et l'on note $\vec{V}(M \in S / R)$ la vitesse du point $M$ appartenant au solide $S$ dans son mouvement par rapport à $R$.
+
+On nomme le solide parce que, sur un mécanisme, un même point géométrique peut appartenir à plusieurs pièces qui n'ont pas la même vitesse. Pour la roue de l'exercice 2, qui roule sans glisser avec son centre à 1,2 m/s, le point de la roue en contact avec le rail a une vitesse nulle par rapport au rail, alors que le point géométrique de contact, lui, avance à 1,2 m/s.
+
+En Terminale, le vecteur vitesse est la dérivée par rapport au temps du vecteur position $\overrightarrow{OM}$, et le vecteur accélération $\vec{a}$ la dérivée du vecteur vitesse. Après le bac, les définitions sont les mêmes : on note l'accélération $\vec{\Gamma}$ et l'on précise, en indice, le repère dans lequel on dérive :
+:::
+
+::: niveau BAC+1
 La **cinématique** étudie le mouvement des solides sans se préoccuper des actions mécaniques qui le provoquent ; c'est le rôle de la dynamique.
 
 Tout mouvement est défini **par rapport à un repère** : on note $\vec{V}(M \in S / R)$ la vitesse du point $M$ appartenant au solide $S$ dans son mouvement par rapport au repère $R$.
@@ -20,6 +42,7 @@ Tout mouvement est défini **par rapport à un repère** : on note $\vec{V}(M \i
 Cette écriture n'est pas une coquetterie : sur un mécanisme, un même point géométrique peut appartenir à plusieurs solides qui n'ont pas la même vitesse.
 
 Pour un point, on retrouve les définitions de Terminale, en précisant le repère de dérivation :
+:::
 
 $$\vec{V}(M / R) = \left[\frac{\mathrm{d}\overrightarrow{OM}}{\mathrm{d}t}\right]_R \qquad \vec{\Gamma}(M / R) = \left[\frac{\mathrm{d}\vec{V}(M / R)}{\mathrm{d}t}\right]_R$$
 
@@ -32,11 +55,34 @@ Dans une machine, un point peut appartenir à plusieurs pièces.
 
 ## Le solide indéformable
 
+<!-- zone-niveau solide-indeformable : Première → BAC+1 -->
+::: niveau Première
+En Seconde et en Première, le système étudié est modélisé par un **point matériel** : on suit un seul point. Une pièce de machine est plus qu'un point : elle a une taille, et ses points ne bougent pas tous de la même façon. Après le bac, on la modélise par un **solide indéformable** : un objet dont les points restent toujours à la même distance les uns des autres. L'étude du mouvement d'un solide n'est pas au programme de physique-chimie de Première ; elle est vue en BUT.
+
+On distingue trois mouvements de base, visibles sur la presse de l'exercice 3 :
+
+- la **translation** : tous les points ont le même vecteur vitesse ; quand la manivelle est à 60°, tous les points du coulisseau, guidé sur un axe, avancent à environ 3,07 m/s dans le même sens ;
+- la **rotation autour d'un axe fixe** : la manivelle de 50 mm tourne à 600 tours par minute, soit 10 tours par seconde ; tous ses points font 10 tours par seconde, mais ils ne vont pas tous aussi vite ;
+- le **mouvement plan** quelconque : la bielle, qui relie la manivelle au coulisseau, avance et tourne en même temps.
+
+Plus tard, la rapidité de rotation d'une pièce s'appelle la **vitesse angulaire**. Grâce à la forme fixe du solide, il suffit de connaître la vitesse d'**un** seul point et cette vitesse angulaire pour calculer la vitesse de **tous** les autres points.
+:::
+
+::: niveau Terminale
+En Terminale, le système est modélisé par un **point matériel**, son centre de masse, dont on étudie les vecteurs position, vitesse et accélération. Une pièce de machine est plus qu'un point : après le bac, on la modélise par un **solide indéformable**, un ensemble de points dont les distances mutuelles restent constantes. L'étude du mouvement d'un solide n'est pas au programme de physique-chimie de Terminale ; elle est vue en BUT.
+
+Cette seule propriété impose une structure forte au champ des vitesses : connaître la vitesse d'**un** point et la rapidité de rotation du solide suffit pour connaître la vitesse de **tous** les points. Plus tard, cette rapidité de rotation devient un vecteur porté par l'axe de rotation, la **vitesse angulaire** $\vec{\Omega}(S / R)$, en rad/s : ce vecteur figure en sciences de l'ingénieur dès la Première, avec le torseur cinématique ; en physique-chimie, on le découvre en BUT.
+
+Les trois mouvements de base se voient sur la presse de l'exercice 3 : la **translation**, où tous les points ont le même vecteur vitesse (le coulisseau, à environ 3,07 m/s quand la manivelle est à 60°) ; la **rotation autour d'un axe fixe** (la manivelle) ; le **mouvement plan** quelconque, combinaison des deux à chaque instant (la bielle).
+:::
+
+::: niveau BAC+1
 Un **solide indéformable** est un ensemble de points dont les distances mutuelles restent constantes.
 
 Cette seule propriété impose une structure très forte au champ des vitesses : connaître la vitesse d'**un** point et le vecteur **vitesse angulaire** $\vec{\Omega}(S / R)$ suffit pour connaître la vitesse de **tous** les points.
 
 Les trois mouvements de base sont la **translation**, où tous les points ont la même vitesse, la **rotation autour d'un axe fixe**, et le **mouvement plan** quelconque, combinaison des deux à chaque instant.
+:::
 
 ::: facile
 Un **solide indéformable** garde sa forme.
@@ -47,7 +93,24 @@ Il peut tourner autour d'un axe : c'est une **rotation**.
 
 ## La rotation autour d'un axe fixe
 
+<!-- zone-niveau rotation-axe-fixe : Première → BAC+1 -->
+::: niveau Première
+Prenons la manivelle de l'exemple travaillé : longue de 50 mm, elle tourne autour d'un axe fixe passant par $O$, à 600 tours par minute, soit $600 / 60 = 10$ tours par seconde. Son extrémité $A$ décrit un cercle de rayon 50 mm : en un tour, elle parcourt $2 \pi \times 0{,}05 \approx 0{,}314$ m, donc en une seconde $10 \times 0{,}314 \approx 3{,}14$ m. Sa vitesse vaut environ 3,14 m/s. Le point $B$, au milieu de la manivelle, fait lui aussi 10 tours par seconde, mais sur un cercle de rayon deux fois plus petit : sa vitesse vaut environ 1,57 m/s. Tous les points tournent au même rythme, mais la vitesse d'un point est proportionnelle à sa distance à l'axe.
+
+Le vecteur vitesse de chaque point est tangent à son cercle, donc perpendiculaire au rayon. Sa valeur reste la même, mais sa direction tourne : le vecteur variation de vitesse n'est pas nul. Entre deux instants séparés de 1 ms, la manivelle fait un centième de tour, et le vecteur vitesse de $A$ varie d'environ 0,197 m/s ; cette variation est dirigée vers l'axe, en $O$. D'après le lien, vu en Première, entre la somme des forces et la variation du vecteur vitesse, une force dirigée vers l'axe est donc nécessaire pour faire tourner le point $A$ : c'est elle qui charge l'articulation en $A$. En Terminale, cette variation rapportée à la durée s'appellera l'**accélération**, environ 197 m/s².
+
+Plus tard, la rapidité de rotation se mesure par la **vitesse angulaire** $\omega$ : l'angle balayé en une seconde, exprimé en radians (un tour vaut $2 \pi$ radians). Ici, $\omega = 10 \times 2 \pi \approx 62{,}8$ rad/s. Cette grandeur n'est pas au programme de physique-chimie de Première ; elle figure en sciences de l'ingénieur dès la Première, en physique-chimie de Terminale STI2D, et elle est reprise en BUT.
+:::
+
+::: niveau Terminale
+La manivelle de l'exemple travaillé, longue de 50 mm, tourne autour d'un axe fixe passant par $O$, à 600 tr/min, soit 10 tours par seconde. Chaque point $M$ décrit un cercle de rayon $OM$ à vitesse constante : c'est un **mouvement circulaire uniforme**, vu en Terminale. Dans le repère de Frenet, le vecteur vitesse est tangent au cercle, donc perpendiculaire au rayon, et le vecteur accélération est dirigé vers le centre, de valeur $v^2 / R$. Pour l'extrémité $A$, à 50 mm de l'axe : $v = 10 \times 2 \pi \times 0{,}05 \approx 3{,}14$ m/s et $a = v^2 / R \approx 197$ m/s².
+
+Pour décrire toute la pièce d'un coup, on repère sa position par l'angle $\theta(t)$ dont elle a tourné, en radians. Sa dérivée $\omega = \dfrac{\mathrm{d}\theta}{\mathrm{d}t}$ est la **vitesse angulaire**, en rad/s : un tour vaut $2 \pi$ rad, donc $\omega = 10 \times 2 \pi \approx 62{,}8$ rad/s. Cette grandeur n'est pas au programme de physique-chimie de Terminale générale ; elle figure en Terminale STI2D et en sciences de l'ingénieur, et elle est reprise en BUT. Un arc de cercle de rayon $R$ et d'angle $\theta$ mesure $R \, \theta$ : un point situé à la distance $R$ de l'axe va donc à $v = R \, \omega$, soit $0{,}05 \times 62{,}8 \approx 3{,}14$ m/s pour $A$ et $0{,}025 \times 62{,}8 \approx 1{,}57$ m/s pour le point $B$ à mi-longueur. Tous les points ont la même vitesse angulaire, mais pas la même vitesse.
+:::
+
+::: niveau BAC+1
 Pour un solide en rotation autour d'un axe fixe passant par $O$, d'angle $\theta(t)$, la vitesse angulaire vaut $\omega = \dfrac{\mathrm{d}\theta}{\mathrm{d}t}$ en rad/s. Chaque point $M$ décrit un cercle de rayon $OM$ ; sa vitesse est perpendiculaire au rayon et proportionnelle à sa distance à l'axe. Tous les points ont la même vitesse angulaire, mais pas la même vitesse.
+:::
 
 ![Disque en rotation autour d'un axe fixe O : les vitesses sont perpendiculaires aux rayons et proportionnelles à la distance à l'axe ; le long d'un rayon, les extrémités des vecteurs vitesse sont alignées avec O](img/cin-champ.svg)
 
@@ -64,7 +127,22 @@ Pour deux points $A$ et $B$ d'un même solide, la **relation de changement de po
 
 $$\vec{V}(B \in S / R) = \vec{V}(A \in S / R) + \overrightarrow{BA} \wedge \vec{\Omega}(S / R)$$
 
+<!-- zone-niveau torseur-cinematique : Première → BAC+1 -->
+::: niveau Première
+Cette relation utilise le **produit vectoriel**, noté $\wedge$, une opération sur les vecteurs qui n'est pas au programme de mathématiques du lycée ; en physique-chimie, on la découvre en BUT. Son sens, lui, se comprend sur la roue de l'exercice 2. La roue, de diamètre 200 mm, roule sans glisser sur le rail ; son centre $C$ avance à 1,2 m/s. À cet instant, le point de contact $I$ est immobile et toute la roue tourne autour de lui : la vitesse de chaque point est perpendiculaire au segment qui le joint à $I$, et proportionnelle à sa distance à $I$. Le centre, à 0,1 m de $I$, va à 1,2 m/s ; le point haut $H$, à 0,2 m de $I$, va deux fois plus vite, à 2,4 m/s. Connaître la vitesse d'un point et la rotation de la roue suffit donc pour trouver la vitesse de tous les autres.
+
+La vitesse angulaire et la vitesse d'un point, écrites ensemble, forment le **torseur cinématique** du solide. C'est le même outil que le torseur des actions mécaniques de la [statique](../fil-1-forces-equilibre/statique-solide-liaisons.md). Ces deux torseurs figurent au programme de sciences de l'ingénieur dès la Première ; en physique-chimie, on les découvre en BUT.
+:::
+
+::: niveau Terminale
+Cette relation utilise le **produit vectoriel**, noté $\wedge$ : il n'est pas au programme de Terminale, qui connaît le produit scalaire, et il est vu en BUT. Sur la roue de l'exercice 2, elle redonne une règle simple. En roulement sans glissement, le point de contact $I$ a une vitesse nulle et la roue tourne autour de $I$ à la vitesse angulaire $\omega = 1{,}2 / 0{,}1 = 12$ rad/s. Chaque point $M$ a une vitesse perpendiculaire à $IM$, de valeur $IM \times \omega$ : $0{,}1 \times 12 = 1{,}2$ m/s pour le centre, $0{,}2 \times 12 = 2{,}4$ m/s pour le point haut, $0{,}1 \sqrt{2} \times 12 \approx 1{,}70$ m/s pour le point avant.
+
+Le mouvement d'un solide se résume donc par deux vecteurs : la vitesse angulaire $\vec{\Omega}(S / R)$ et la vitesse $\vec{V}(A \in S / R)$ d'un point $A$. Ensemble, ils forment le **torseur cinématique** (au programme de sciences de l'ingénieur dès la Première, repris en BUT), de résultante $\vec{\Omega}(S / R)$ et de moment $\vec{V}(A \in S / R)$ au point $A$, avec la même relation de transport que le torseur des actions mécaniques de la [statique](../fil-1-forces-equilibre/statique-solide-liaisons.md).
+:::
+
+::: niveau BAC+1
 C'est exactement la relation de transport du moment d'un [torseur](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md), déjà rencontrée en [statique](../fil-1-forces-equilibre/statique-solide-liaisons.md). Le mouvement d'un solide se résume donc par son **torseur cinématique**, de résultante $\vec{\Omega}(S / R)$ et de moment $\vec{V}(A \in S / R)$ au point $A$.
+:::
 
 ```mermaid
 flowchart TB
@@ -126,9 +204,9 @@ $$\vec{V}(I \in 1 / 0) = \vec{0}$$
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $\vec{V}(M \in S / R)$ | vitesse du point $M$ de $S$ par rapport à $R$, en m/s | coulisseau d'une presse |
-| $\vec{\Omega}(S / R)$ | vecteur vitesse angulaire, en rad/s | manivelle à 62,8 rad/s |
-| $N$ | fréquence de rotation, en tr/min | broche à 796 tr/min |
-| $\Gamma_n$ | accélération normale, en m/s² | bout de manivelle : 197 m/s² |
+| $\vec{\Omega}(S / R)$ | vecteur vitesse angulaire, en rad/s | manivelle à ≈ 62,8 rad/s |
+| $N$ | fréquence de rotation, en tr/min | broche à ≈ 796 tr/min |
+| $\Gamma_n$ | accélération normale, en m/s² | bout de manivelle : ≈ 197 m/s² |
 | $V_c$ | vitesse de coupe, en m/min | 200 m/min en tournage d'un acier |
 | $I$ | centre instantané de rotation | contact d'une roue de chariot |
 
@@ -163,9 +241,9 @@ $$V_A = 0{,}050 \times 62{,}8 \approx 3{,}14 \text{ m/s} \qquad V_B = 0{,}025 \t
 
 $$\Gamma_n = R \, \omega^2 = 0{,}05 \times 62{,}8^2 \approx 197 \text{ m/s}^2$$
 
-**Étape 4, contrôler et interpréter.** En un tour, $A$ parcourt $2 \pi \times 0{,}05 \approx 0{,}314$ m, et la manivelle fait 10 tours par seconde : on retrouve 3,14 m/s. L'accélération vaut environ $20 \, g$ : une masse de 1 kg placée en $A$ exigerait un effort de 197 N vers l'axe, ce qui explique l'équilibrage des manivelles rapides.
+**Étape 4, contrôler et interpréter.** En un tour, $A$ parcourt $2 \pi \times 0{,}05 \approx 0{,}314$ m, et la manivelle fait 10 tours par seconde : on retrouve ≈ 3,14 m/s. L'accélération vaut environ $20 \, g$ : une masse de 1 kg placée en $A$ exigerait un effort de ≈ 197 N vers l'axe, ce qui explique l'équilibrage des manivelles rapides.
 
-![Manivelle de 50 mm à 600 tr/min : vitesse 3,14 m/s en A et 1,57 m/s en B, perpendiculaires à OA ; accélération de A dirigée vers O, 197 m/s²](img/cin-graphe-ex.svg)
+![Manivelle de 50 mm à 600 tr/min : vitesse ≈ 3,14 m/s en A et ≈ 1,57 m/s en B, perpendiculaires à OA ; accélération de A dirigée vers O, ≈ 197 m/s²](img/cin-graphe-ex.svg)
 
 **Sur le schéma.**
 
@@ -215,7 +293,7 @@ Le 2 du numérateur et le 2 du dénominateur se simplifient :
 
 $$V = \frac{\pi D N}{60} \quad \text{(D en m, V en m/s)}$$
 
-**Étape 2, unités d'atelier.** Avec $D$ en mm et $V_c$ en m/min, on multiplie par 60 et on divise par 1000 :
+**Étape 2, unités d'atelier.** Avec $D$ en mm, le diamètre vaut $D / 1000$ en mètres ; avec $V_c$ en m/min, $V_c = 60 \, V$. On remplace dans l'étape 1, et le 60 se simplifie :
 
 $$V_c = \frac{\pi D N}{1000}$$
 
@@ -235,20 +313,29 @@ $$V_c' = \frac{\pi D' N}{1000} = \frac{\pi \times 20 \times 796}{1000} \approx 5
 
 $$N' = \frac{1000 \, V_c}{\pi \, D'} = \frac{1000 \times 200}{\pi \times 20} \approx 3183 \text{ tr/min}$$
 
-**Conclusion.** $N \approx 796$ tr/min ; au diamètre 20 mm, la coupe tombe à 50 m/min, et il faudrait 3183 tr/min.
+**Conclusion.** $N \approx 796$ tr/min ; au diamètre 20 mm, la coupe tombe à $V_c' \approx 50$ m/min, et il faudrait $N' \approx 3183$ tr/min.
 
 :::
 
 ```python run
 from math import pi
-Vc, D = 200, 80
-N = 1000 * Vc / (pi * D)
-print(f"N = {N:.1f} tr/min, arrondi à {round(N)} tr/min")
-for d in (80, 60, 40, 20):
-    print(f"Ø {d} mm : Vc = {pi * d * round(N) / 1000:5.1f} m/min à N constant ; N nécessaire = {1000 * Vc / (pi * d):6.0f} tr/min")
+
+Vc = 200                  # vitesse de coupe conseillée, en m/min
+D = 80                    # diamètre de l'arbre, en mm
+MM_PER_M = 1000           # D en mm, Vc en m/min
+FACING_DIAMETERS = (80, 60, 40, 20)   # diamètres balayés pendant le dressage, en mm
+
+N_exact = MM_PER_M * Vc / (pi * D)
+N = round(N_exact)        # fréquence programmée sur le tour
+print(f"N = {N_exact:.1f} tr/min, arrondi à {N} tr/min")
+for d in FACING_DIAMETERS:
+    Vc_at_N = pi * d * N / MM_PER_M          # vitesse de coupe à N constant
+    N_needed = MM_PER_M * Vc / (pi * d)      # fréquence pour garder Vc
+    print(f"Ø {d} mm : Vc = {Vc_at_N:5.1f} m/min à N constant ; "
+          f"N nécessaire = {N_needed:6.0f} tr/min")
 ```
 
-![Vitesse de coupe en fonction du diamètre à 796 tr/min : droite passant par l'origine, 200 m/min au diamètre 80, 50 m/min au diamètre 20 ; il faudrait 3183 tr/min au diamètre 20](img/cin-graphe-ex1.svg)
+![Vitesse de coupe en fonction du diamètre à ≈ 796 tr/min : droite passant par l'origine, 200 m/min au diamètre 80, ≈ 50 m/min au diamètre 20 ; il faudrait ≈ 3183 tr/min au diamètre 20](img/cin-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -322,18 +409,27 @@ $$\|\vec{V}(M)\| = \sqrt{v^2 + v^2} = \sqrt{2 \, v^2} = v \sqrt{2} = 1{,}2 \sqrt
 
 ```python run
 def cross(u, v):
-    return (u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0])
+    """Produit vectoriel u ∧ v, en base orthonormée directe."""
+    return (u[1] * v[2] - u[2] * v[1],
+            u[2] * v[0] - u[0] * v[2],
+            u[0] * v[1] - u[1] * v[0])
 
-R, vc = 0.1, 1.2
-Omega = (0, 0, -vc / R)
-I = (0, -R, 0)
-for nom, P in (("C", (0, 0, 0)), ("H", (0, R, 0)), ("M", (R, 0, 0))):
-    PI = tuple(i - p for i, p in zip(I, P))
-    V = tuple(c + 0.0 for c in cross(PI, Omega))
-    print(f"V({nom}) = ({V[0]:.2f} ; {V[1]:.2f}) m/s, valeur {(V[0]**2 + V[1]**2) ** 0.5:.3f} m/s")
+
+r = 0.1                   # rayon de la roue, en m
+v = 1.2                   # vitesse du centre C, en m/s
+Omega = (0, 0, -v / r)    # roulement sans glissement : Ω_z = -v / r, en rad/s
+I = (0, -r, 0)            # point de contact, CIR, de vitesse nulle
+points = (("C", (0, 0, 0)), ("H", (0, r, 0)), ("M", (r, 0, 0)))
+
+for name, P in points:
+    PI_vector = tuple(i - p for i, p in zip(I, P))
+    # V(P) = V(I) + PI ∧ Ω, avec V(I) = 0 ; « + 0.0 » évite d'afficher « -0.00 »
+    V = tuple(c + 0.0 for c in cross(PI_vector, Omega))
+    norm = (V[0] ** 2 + V[1] ** 2) ** 0.5
+    print(f"V({name}) = ({V[0]:.2f} ; {V[1]:.2f}) m/s, valeur {norm:.3f} m/s")
 ```
 
-![Roue de diamètre 200 mm roulant sans glisser à 1,2 m/s : ω = 12 rad/s ; I immobile, centre 1,2 m/s, point haut 2,4 m/s, point avant 1,70 m/s vers l'avant et vers le bas](img/cin-graphe-ex2.svg)
+![Roue de diamètre 200 mm roulant sans glisser à 1,2 m/s : ω = 12 rad/s ; I immobile, centre 1,2 m/s, point haut 2,4 m/s, point avant ≈ 1,70 m/s vers l'avant et vers le bas](img/cin-graphe-ex2.svg)
 
 **Sur le schéma.**
 
@@ -357,23 +453,23 @@ Une presse mécanique transforme la rotation d'une manivelle $OA$ en translation
 
 1. $V_A = R \, \omega = 0{,}05 \times 62{,}8 \approx 3{,}14$ m/s, perpendiculairement à $OA$. La liaison pivot en $A$ impose que le centre de l'articulation ait la même vitesse, qu'on le considère sur la manivelle ou sur la bielle.
 
-2. $A$ a pour coordonnées $(25 \,;\, 43{,}3)$ mm. $B$ est sur l'axe, à la distance $L$ de $A$ : $x_B = 25 + \sqrt{200^2 - 43{,}3^2} \approx 220{,}3$ mm.
+2. $A$ a pour coordonnées $(25 \,;\, 25 \sqrt{3}) \approx (25 \,;\, 43{,}3)$ mm. $B$ est sur l'axe, à la distance $L$ de $A$ : $x_B = 25 + \sqrt{200^2 - 43{,}3^2} \approx 220{,}3$ mm.
 
-3. La projection de $\vec{V}(A)$ sur la direction de la bielle vaut environ 3,00 m/s. La vitesse de $B$, portée par $\vec{x}$, doit avoir la même projection ; la direction de la bielle fait un angle de 12,5° avec l'axe, d'où $V_B \approx 3{,}00 / 0{,}976 \approx 3{,}07$ m/s, dirigée vers $O$.
+3. La projection de $\vec{V}(A)$ sur la direction de la bielle vaut environ 3,00 m/s. La vitesse de $B$, portée par $\vec{x}$, doit avoir la même projection ; la direction de la bielle fait un angle de ≈ 12,5° avec l'axe, d'où $V_B \approx 3{,}00 / 0{,}976 \approx 3{,}07$ m/s, dirigée vers $O$.
 
-4. Pour $\theta = 90°$, $\vec{V}(A)$ est parallèle à l'axe, comme $\vec{V}(B)$ ; l'équiprojectivité impose alors $V_B = V_A = 3{,}14$ m/s : la bielle est, à cet instant, en **translation**. La vitesse maximale du coulisseau, 3,24 m/s, est atteinte un peu avant, vers 77°.
+4. Pour $\theta = 90°$, $\vec{V}(A)$ est parallèle à l'axe, comme $\vec{V}(B)$ ; l'équiprojectivité impose alors $V_B = V_A \approx 3{,}14$ m/s : la bielle est, à cet instant, en **translation**. La vitesse maximale du coulisseau, ≈ 3,24 m/s, est atteinte un peu avant, vers 77°.
 
 ::: demonstration
 
 **Données.** $R = 50$ mm ; $L = 200$ mm ; $N = 600$ tr/min ; $\theta = 60°$.
 
-**Étape 1, vitesse de $A$.** Rotation autour de $O$ :
+**Étape 1, vitesse de $A$.** Rotation autour de $O$ : on dérive $\overrightarrow{OA} = R \, (\cos \theta \, \vec{x} + \sin \theta \, \vec{y})$ par rapport au temps, avec $\dfrac{\mathrm{d}\theta}{\mathrm{d}t} = \omega$ :
 
 $$\omega = \frac{2 \pi N}{60} \qquad \vec{V}(A) = R \, \omega \, (-\sin \theta \, \vec{x} + \cos \theta \, \vec{y})$$
 
 Application numérique :
 
-$$\omega \approx 62{,}83 \text{ rad/s} \qquad \vec{V}(A) = 3{,}142 \times (-0{,}866 \, \vec{x} + 0{,}5 \, \vec{y}) = -2{,}721 \, \vec{x} + 1{,}571 \, \vec{y} \text{ m/s}$$
+$$\omega \approx 62{,}83 \text{ rad/s} \qquad \vec{V}(A) \approx 3{,}142 \times (-0{,}866 \, \vec{x} + 0{,}5 \, \vec{y}) \approx -2{,}721 \, \vec{x} + 1{,}571 \, \vec{y} \text{ m/s}$$
 
 **Étape 2, position de $B$.** $A$ a pour coordonnées $(R \cos \theta \,;\, R \sin \theta)$ et $B$ a pour coordonnées $(x_B \,;\, 0)$. La longueur de la bielle vaut $L$ :
 
@@ -400,9 +496,9 @@ $$\omega \approx 62{,}83 \text{ rad/s} \qquad \vec{V}(A) = 3{,}142 \times (-0{,}
 
 **Étape 3, direction de la bielle.**
 
-$$\vec{u} = \frac{\overrightarrow{AB}}{L} = \frac{195{,}3 \, \vec{x} - 43{,}3 \, \vec{y}}{200} = 0{,}976 \, \vec{x} - 0{,}217 \, \vec{y}$$
+$$\vec{u} = \frac{\overrightarrow{AB}}{L} \approx \frac{195{,}26 \, \vec{x} - 43{,}30 \, \vec{y}}{200} \approx 0{,}976 \, \vec{x} - 0{,}217 \, \vec{y}$$
 
-**Étape 4, équiprojectivité**, avec $\vec{V}(B) = V_{Bx} \, \vec{x}$ :
+**Étape 4, équiprojectivité**, avec $\vec{V}(B) = V_{Bx} \, \vec{x}$ ; on divise par $L$ les deux membres de $\vec{V}(B) \cdot \overrightarrow{AB} = \vec{V}(A) \cdot \overrightarrow{AB}$ :
 
 $$\vec{V}(B) \cdot \vec{u} = \vec{V}(A) \cdot \vec{u}$$
 
@@ -416,35 +512,56 @@ $$V_{Bx} = \frac{\vec{V}(A) \cdot \vec{u}}{u_x}$$
 
 Application numérique :
 
-$$V_{Bx} = \frac{-2{,}721 \times 0{,}976 + 1{,}571 \times (-0{,}217)}{0{,}976} \approx \frac{-2{,}996}{0{,}976} \approx -3{,}07 \text{ m/s}$$
+$$V_{Bx} = \frac{-2{,}721 \times 0{,}976 + 1{,}571 \times (-0{,}217)}{0{,}976} \approx \frac{-2{,}997}{0{,}976} \approx -3{,}07 \text{ m/s}$$
 
 **Étape 5, cas $\theta = 90°$.** $\vec{V}(A) = -R \, \omega \, \vec{x}$ est parallèle à $\vec{V}(B)$ ; leurs projections sur $\vec{u}$ sont égales et $u_x \neq 0$, donc $V_{Bx} = -R \, \omega \approx -3{,}142$ m/s.
 
-**Conclusion.** $V_B \approx 3{,}07$ m/s à 60° et 3,14 m/s à 90°.
+**Conclusion.** $V_B \approx 3{,}07$ m/s à 60° et $V_B \approx 3{,}14$ m/s à 90°.
 
 :::
 
 ```python run
 from math import pi, sin, cos, sqrt, radians
-R, L, w = 0.050, 0.200, 2 * pi * 600 / 60
-xB = lambda th: R * cos(th) + sqrt(L**2 - (R * sin(th))**2)
 
-def vB(deg):
-    th = radians(deg)
-    A = (R * cos(th), R * sin(th))
-    VA = (-R * w * sin(th), R * w * cos(th))
-    u = ((xB(th) - A[0]) / L, -A[1] / L)
-    return (VA[0] * u[0] + VA[1] * u[1]) / u[0]     # équiprojectivité
+R = 0.050                 # longueur de la manivelle OA, en m
+L = 0.200                 # longueur de la bielle AB, en m
+N = 600                   # fréquence de rotation, en tr/min
+SECONDS_PER_MINUTE = 60
+DT = 1e-6                 # pas de la dérivation numérique, en s
+omega = 2 * pi * N / SECONDS_PER_MINUTE   # vitesse angulaire, en rad/s
 
-print(f"ω = {w:.2f} rad/s ; V(A) = {R * w:.3f} m/s ; xB(60°) = {xB(radians(60)) * 1000:.1f} mm")
-print(f"V(B) à 60° : {vB(60):.3f} m/s ; à 90° : {vB(90):.3f} m/s")
-dt = 1e-6                                           # contrôle par dérivation numérique de xB(t)
-print(f"contrôle à 60° : {(xB(radians(60) + w * dt) - xB(radians(60) - w * dt)) / (2 * dt):.3f} m/s")
-dmax = max(range(181), key=lambda d: abs(vB(d)))
-print(f"vitesse maximale du coulisseau : {abs(vB(dmax)):.2f} m/s vers θ = {dmax}°")
+
+def slider_position(theta):
+    """Position du coulisseau : x_B = R cos θ + √(L² − R² sin² θ), en m."""
+    return R * cos(theta) + sqrt(L**2 - (R * sin(theta))**2)
+
+
+def slider_speed(angle_deg):
+    """Vitesse du coulisseau par équiprojectivité sur la bielle, en m/s."""
+    theta = radians(angle_deg)
+    A = (R * cos(theta), R * sin(theta))
+    V_A = (-R * omega * sin(theta), R * omega * cos(theta))
+    u = ((slider_position(theta) - A[0]) / L, -A[1] / L)   # direction de la bielle, de A vers B
+    projection = V_A[0] * u[0] + V_A[1] * u[1]              # V(A) · u
+    return projection / u[0]    # u_x ≠ 0 : la bielle n'est jamais verticale, car L > R
+
+
+theta_60 = radians(60)
+x_B_mm = slider_position(theta_60) * 1000
+print(f"ω = {omega:.2f} rad/s ; V(A) = {R * omega:.3f} m/s ; xB(60°) = {x_B_mm:.1f} mm")
+print(f"V(B) à 60° : {slider_speed(60):.3f} m/s ; à 90° : {slider_speed(90):.3f} m/s")
+
+# contrôle par dérivation numérique de x_B(t), avec θ = ω t
+x_after = slider_position(theta_60 + omega * DT)
+x_before = slider_position(theta_60 - omega * DT)
+print(f"contrôle à 60° : {(x_after - x_before) / (2 * DT):.3f} m/s")
+
+angle_max = max(range(181), key=lambda angle: abs(slider_speed(angle)))
+speed_max = abs(slider_speed(angle_max))
+print(f"vitesse maximale du coulisseau : {speed_max:.2f} m/s vers θ = {angle_max}°")
 ```
 
-![Équiprojectivité sur la bielle à θ = 60° : V(A) = 3,14 m/s, projection 3,00 m/s sur AB, d'où V(B) = 3,07 m/s ; en dessous, la vitesse du coulisseau en fonction de θ, 3,14 m/s à 90° et maximale, 3,24 m/s, vers 77°](img/cin-graphe-ex3.svg)
+![Équiprojectivité sur la bielle à θ = 60° : V(A) ≈ 3,14 m/s, projection ≈ 3,00 m/s sur AB, d'où V(B) ≈ 3,07 m/s ; en dessous, la vitesse du coulisseau en fonction de θ, ≈ 3,14 m/s à 90° et maximale, ≈ 3,24 m/s, vers 77°](img/cin-graphe-ex3.svg)
 
 **Sur le graphe.**
 
