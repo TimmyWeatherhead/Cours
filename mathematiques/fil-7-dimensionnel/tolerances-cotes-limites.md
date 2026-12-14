@@ -18,7 +18,19 @@ resume: Une cote de plan n'est jamais une valeur exacte : c'est un intervalle. O
 
 Aucune machine ne fabrique deux pièces exactement identiques. L'outil s'use, la matière chauffe, la mesure elle-même hésite au micromètre près. Un dessin de définition ne demande donc **jamais** une valeur exacte.
 
+<!-- zone-niveau cote-intervalle : 3ème → Seconde -->
+::: niveau 3ème
+Quand il porte « Ø 50 g6 », il ne dit pas « 50,000 mm ». Il dit : le diamètre réel $d$ de l'arbre, en millimètres, devra être **compris entre 49,975 et 49,991**, ces deux valeurs étant acceptées. On l'écrit avec deux inégalités : $49{,}975 \leq d \leq 49{,}991$, où le signe $\leq$ se lit « inférieur ou égal à ».
+
+- **Exemple.** Un arbre de 49,981 mm est bon : 49,981 est plus grand que 49,975 et plus petit que 49,991. Un arbre de 49,973 mm est trop petit.
+- **Ordre de grandeur.** Toutes ces valeurs ne diffèrent qu'au troisième chiffre après la virgule, c'est-à-dire au millième de millimètre. Avec le préfixe micro ($10^{-6}$), 1 mm = 1 000 µm : l'écart entre 49,975 et 49,991 vaut 0,016 mm, soit 16 µm, moins que l'épaisseur d'un cheveu.
+
+L'ensemble de tous les nombres compris entre 49,975 et 49,991 s'appelle un **intervalle**. En Seconde, on l'écrira $[49{,}975\,;\,49{,}991]$ et on dira que $d$ **appartient** à cet intervalle.
+:::
+
+::: niveau Seconde
 Quand il porte « Ø 50 g6 », il ne dit pas « 50,000 mm ». Il dit : le diamètre réel $d$ devra appartenir à l'intervalle $[49{,}975\,;\,49{,}991]$.
+:::
 
 Cet intervalle est un **contrat**. Le bureau d'études sait ce dont la pièce a besoin pour fonctionner ; l'atelier doit le tenir. Plus l'intervalle est étroit, plus la pièce coûte cher à fabriquer et à contrôler.
 
@@ -39,7 +51,21 @@ Une cote se lit en trois morceaux :
 - l'**écart supérieur** $es$, qui dit de combien on peut monter au plus par rapport à la nominale ;
 - l'**écart inférieur** $ei$, qui dit de combien on peut descendre au plus.
 
+<!-- zone-niveau ecarts-signes : 3ème → Seconde -->
+::: niveau 3ème
+Les écarts sont des **nombres relatifs** : ils ont un signe. Un écart positif fait monter au-dessus de la nominale, un écart négatif fait descendre en dessous. Pour Ø 50 g6, les deux écarts sont négatifs : $es = -0{,}009$ et $ei = -0{,}025$.
+
+Ajouter un nombre négatif revient à soustraire son opposé :
+
+- **Cote la plus grande.** $50 + (-0{,}009) = 50 - 0{,}009 = 49{,}991$ mm.
+- **Cote la plus petite.** $50 + (-0{,}025) = 50 - 0{,}025 = 49{,}975$ mm.
+
+Les deux cotes sont **sous** 50 mm. C'est voulu : cet arbre doit tourner librement dans un trou (un alésage) de 50 mm, il doit donc être un peu plus fin que lui.
+:::
+
+::: niveau Seconde
 Les écarts ont un **signe**. Pour Ø 50 g6, les deux écarts sont négatifs (−0,009 et −0,025) : tout l'intervalle est **sous** 50 mm. C'est voulu : cet arbre doit tourner librement dans un alésage de 50 mm.
+:::
 
 ```mermaid
 flowchart TB
@@ -61,11 +87,24 @@ Les écarts peuvent être positifs ou négatifs.
 
 ## Une cote ±, c'est une distance
 
+<!-- zone-niveau cote-distance : 3ème → Seconde -->
+::: niveau 3ème
+Une cote symétrique comme 60 ± 0,1 se lit « 60 plus ou moins 0,1 » : la cote $x$ de la pièce, en millimètres, peut s'éloigner de 60 d'au plus 0,1, vers le haut comme vers le bas.
+
+- **Les deux bornes.** On accepte de $60 - 0{,}1 = 59{,}9$ jusqu'à $60 + 0{,}1 = 60{,}1$, ces deux valeurs comprises : $59{,}9 \leq x \leq 60{,}1$.
+- **La tolérance.** C'est la longueur de cette plage : $60{,}1 - 59{,}9 = 0{,}2$ mm, le double de 0,1.
+- **Tester une pièce.** On calcule l'écart entre sa cote et 60, en retirant le plus petit nombre du plus grand pour qu'il soit positif. Une pièce à 60,15 mm est à $60{,}15 - 60 = 0{,}15$ de la nominale ; comme $0{,}15 > 0{,}1$, elle est refusée. Une pièce à 60,1 mm est exactement à 0,1 de la nominale : elle est acceptée.
+
+En Seconde, cet écart toujours positif s'appellera la **distance** entre $x$ et 60 et s'écrira avec la **valeur absolue** : $|x - 60|$. La règle « s'éloigner d'au plus 0,1 » deviendra l'inéquation $|x - 60| \leq 0{,}1$.
+:::
+
+::: niveau Seconde
 Une cote symétrique comme 60 ± 0,1 se lit avec la **valeur absolue** de seconde. La pièce est bonne quand la distance entre sa cote $x$ et la nominale 60 ne dépasse pas 0,1 :
 
 $$|x - 60| \leq 0{,}1$$
 
 L'ensemble des solutions est l'intervalle de centre 60 et de rayon 0,1, soit $[59{,}9\,;\,60{,}1]$. Le rayon $r$ est la moitié de la tolérance.
+:::
 
 ## Le vocabulaire
 
@@ -216,29 +255,29 @@ Ensuite viendra la mesure. Une pièce mesurée à 49,989 mm est-elle vraiment so
 
 **Étape 1, les cotes limites de l'arbre.**
 
-$$a_{\max} = 50 - 0{,}009 = 49{,}991 \text{ mm}$$
+$$a_{\max} = \text{nominale} + es = 50 + (-0{,}009) = 49{,}991 \text{ mm}$$
 
-$$a_{\min} = 50 - 0{,}025 = 49{,}975 \text{ mm}$$
+$$a_{\min} = \text{nominale} + ei = 50 + (-0{,}025) = 49{,}975 \text{ mm}$$
 
 **Étape 2, les cotes limites de l'alésage.**
 
-$$A_{\max} = 50 + 0{,}025 = 50{,}025 \text{ mm}$$
+$$A_{\max} = \text{nominale} + es = 50 + 0{,}025 = 50{,}025 \text{ mm}$$
 
-$$A_{\min} = 50 + 0 = 50{,}000 \text{ mm}$$
+$$A_{\min} = \text{nominale} + ei = 50 + 0 = 50{,}000 \text{ mm}$$
 
 **Étape 3, les tolérances.**
 
-$$T_{\text{arbre}} = 49{,}991 - 49{,}975 = 0{,}016 \text{ mm} = 16 \text{ µm}$$
+$$T_{\text{arbre}} = a_{\max} - a_{\min} = 49{,}991 - 49{,}975 = 0{,}016 \text{ mm} = 16 \text{ µm}$$
 
-$$T_{\text{alésage}} = 50{,}025 - 50{,}000 = 0{,}025 \text{ mm} = 25 \text{ µm}$$
+$$T_{\text{alésage}} = A_{\max} - A_{\min} = 50{,}025 - 50{,}000 = 0{,}025 \text{ mm} = 25 \text{ µm}$$
 
 **Étape 4, le jeu le plus petit.** On prend l'alésage le plus petit et l'arbre le plus gros :
 
-$$J_{\min} = 50{,}000 - 49{,}991 = 0{,}009 \text{ mm} = 9 \text{ µm}$$
+$$J_{\min} = A_{\min} - a_{\max} = 50{,}000 - 49{,}991 = 0{,}009 \text{ mm} = 9 \text{ µm}$$
 
 **Étape 5, le jeu le plus grand.** On prend l'alésage le plus grand et l'arbre le plus petit :
 
-$$J_{\max} = 50{,}025 - 49{,}975 = 0{,}050 \text{ mm} = 50 \text{ µm}$$
+$$J_{\max} = A_{\max} - a_{\min} = 50{,}025 - 49{,}975 = 0{,}050 \text{ mm} = 50 \text{ µm}$$
 
 L'arbre tourne toujours librement (au moins 9 µm de jeu) sans jamais flotter (au plus 50 µm).
 
@@ -286,7 +325,7 @@ $$59{,}9 \leq x \leq 60{,}1$$
 
 La tolérance est la longueur de cet intervalle :
 
-$$T = 60{,}1 - 59{,}9 = 0{,}2 \text{ mm}$$
+$$T = \text{cote}_{\max} - \text{cote}_{\min} = 60{,}1 - 59{,}9 = 0{,}2 \text{ mm}$$
 
 Pour la pièce mesurée, on calcule la distance à la nominale :
 
@@ -296,19 +335,30 @@ Cette distance dépasse le rayon :
 
 $$0{,}15 > 0{,}1$$
 
+Le dépassement est la différence entre cette distance et le rayon :
+
+$$0{,}15 - 0{,}1 = 0{,}05 \text{ mm}$$
+
 **Conclusion.** Les cotes limites sont 59,9 et 60,1 mm, la tolérance est 0,2 mm, et la pièce à 60,15 mm est hors tolérance, trop grande de 0,05 mm.
 
 :::
 
 ```python run
-nominale, r = 60.0, 0.1
-x = 60.15
-print(f"cotes limites : {nominale - r:.1f} et {nominale + r:.1f} mm")
-print(f"tolérance : {2 * r:.1f} mm")
-distance = abs(x - nominale)
-print(f"distance à la nominale : {distance:.2f} mm ->",
-      "bonne" if distance <= r else "hors tolérance")
-print(f"dépassement : {distance - r:.2f} mm")
+NOMINAL = 60.0  # mm
+RADIUS = 0.1  # mm, the ± of the drawing
+measured = 60.15  # mm
+
+lower_limit = NOMINAL - RADIUS
+upper_limit = NOMINAL + RADIUS
+tolerance = upper_limit - lower_limit
+print(f"cotes limites : {lower_limit:.1f} et {upper_limit:.1f} mm")
+print(f"tolérance : {tolerance:.1f} mm")
+
+distance = abs(measured - NOMINAL)
+verdict = "bonne" if distance <= RADIUS else "hors tolérance"
+print(f"distance à la nominale : {distance:.2f} mm -> {verdict}")
+excess = distance - RADIUS
+print(f"dépassement : {excess:.2f} mm")
 ```
 
 ![Exercice 1 : la cote 60 ± 0,1 autorise de 59,9 à 60,1 mm (zone verte, tolérance 0,2 mm) ; la pièce mesurée à 60,15 mm est à droite de la zone : hors tolérance](img/tol-graphe-ex1.svg)
@@ -360,16 +410,22 @@ $$49{,}991 - 49{,}989 = 0{,}002 \text{ mm} = 2 \text{ µm}$$
 :::
 
 ```python run
-cote_min, cote_max = 49.975, 49.991
-mesures = {"A": 49.989, "B": 49.973, "C": 49.981}
-for nom, d in mesures.items():
-    if d < cote_min:
-        print(f"{nom} : {d} mm -> trop petit de {(cote_min - d) * 1000:.0f} µm")
-    elif d > cote_max:
-        print(f"{nom} : {d} mm -> trop gros de {(d - cote_max) * 1000:.0f} µm")
+MICROMETRES_PER_MM = 1000
+LOWER_LIMIT = 49.975  # mm, Ø 50 g6
+UPPER_LIMIT = 49.991  # mm
+measurements = {"A": 49.989, "B": 49.973, "C": 49.981}  # mm
+
+for name, diameter in measurements.items():
+    if diameter < LOWER_LIMIT:
+        shortfall = (LOWER_LIMIT - diameter) * MICROMETRES_PER_MM
+        print(f"{name} : {diameter} mm -> trop petit de {shortfall:.0f} µm")
+    elif diameter > UPPER_LIMIT:
+        excess = (diameter - UPPER_LIMIT) * MICROMETRES_PER_MM
+        print(f"{name} : {diameter} mm -> trop gros de {excess:.0f} µm")
     else:
-        marge = min(d - cote_min, cote_max - d)
-        print(f"{nom} : {d} mm -> bon, marge {marge * 1000:.0f} µm")
+        margin = min(diameter - LOWER_LIMIT, UPPER_LIMIT - diameter)
+        margin_um = margin * MICROMETRES_PER_MM
+        print(f"{name} : {diameter} mm -> bon, marge {margin_um:.0f} µm")
 ```
 
 ![Exercice 2 : zone g6 de 49,975 à 49,991 mm ; l'arbre A à 49,989 est dedans, à 2 µm du bord ; l'arbre B à 49,973 est sous la zone, trop petit ; l'arbre C à 49,981 est dedans](img/tol-graphe-ex2.svg)
@@ -417,26 +473,35 @@ $$a_{\max} = 49{,}991 \leq 50{,}007$$
 
 L'alésage est fixé ; le jeu le plus petit vient de l'arbre le plus gros :
 
-$$J_{\min} = 50{,}012 - 49{,}991 = 0{,}021 \text{ mm}$$
+$$J_{\min} = A - a_{\max} = 50{,}012 - 49{,}991 = 0{,}021 \text{ mm} = 21 \text{ µm}$$
 
 Le jeu le plus grand vient de l'arbre le plus petit :
 
-$$J_{\max} = 50{,}012 - 49{,}975 = 0{,}037 \text{ mm}$$
+$$J_{\max} = A - a_{\min} = 50{,}012 - 49{,}975 = 0{,}037 \text{ mm} = 37 \text{ µm}$$
 
 **Conclusion.** L'arbre doit rester sous 50,007 mm, tout arbre g6 convient, et le jeu réel est compris entre 21 et 37 µm.
 
 :::
 
 ```python run
-alesage = 50.012
-jeu_voulu = 0.005
-a_min, a_max = 49.975, 49.991
-limite = alesage - jeu_voulu
-print(f"arbre au plus : {limite:.3f} mm")
-print("tout arbre g6 convient" if a_max <= limite else "g6 ne convient pas")
-j_min = alesage - a_max
-j_max = alesage - a_min
-print(f"jeu réel : de {j_min * 1000:.0f} à {j_max * 1000:.0f} µm")
+MICROMETRES_PER_MM = 1000
+BORE = 50.012  # mm, measured bore
+REQUIRED_CLEARANCE = 0.005  # mm
+SHAFT_MIN = 49.975  # mm, Ø 50 g6
+SHAFT_MAX = 49.991  # mm
+
+shaft_limit = BORE - REQUIRED_CLEARANCE
+print(f"arbre au plus : {shaft_limit:.3f} mm")
+if SHAFT_MAX <= shaft_limit:
+    print("tout arbre g6 convient")
+else:
+    print("g6 ne convient pas")
+
+clearance_min = BORE - SHAFT_MAX
+clearance_max = BORE - SHAFT_MIN
+clearance_min_um = clearance_min * MICROMETRES_PER_MM
+clearance_max_um = clearance_max * MICROMETRES_PER_MM
+print(f"jeu réel : de {clearance_min_um:.0f} à {clearance_max_um:.0f} µm")
 ```
 
 **Sur le graphe.**

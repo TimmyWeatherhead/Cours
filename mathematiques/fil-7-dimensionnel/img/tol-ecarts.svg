@@ -15,8 +15,8 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="113" y="166.0" font-size="12" fill="#374151" text-anchor="end">+20</text>
 <line x1="117.0" y1="118.0" x2="123.0" y2="118.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="113" y="122.0" font-size="12" fill="#374151" text-anchor="end">+30</text>
-<line x1="110.0" y1="250.0" x2="640.0" y2="250.0" stroke="#1f2937" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="646" y="255.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">nominale : 50,000 mm</text>
+<line x1="110.0" y1="250.0" x2="470.0" y2="250.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476" y="255.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">nominale : 50,000 mm</text>
 <rect x="250" y="140.0" width="110" height="110.0" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5" opacity="1"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="305.0" y="130.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">H7 (alésage)</text>
 <line x1="400.0" y1="250.0" x2="400.0" y2="140.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
