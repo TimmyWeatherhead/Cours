@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Machine de 50 kg avec un rotor à balourd qui tourne à ω rad/s et crée une force verticale de 100 N d'amplitude ; elle repose sur des plots de raideur k = 20 000 N/m et un amortisseur c = 800 N·s/m ; x est son déplacement vertical ; le sol reçoit la force transmise</title>
+<rect x="1" y="1" width="818" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
+<rect x="200" y="290" width="420" height="14" fill="url(#hatch)"/>
+<line x1="200" y1="290" x2="620" y2="290" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="260" y="80" width="300" height="110" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="110.0" font-size="14" fill="#1e3a8a" text-anchor="middle" font-weight="bold">machine 50 kg</text>
+<circle cx="410" cy="150" r="26" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="428" cy="140" r="7" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="168.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">balourd</text>
+<line x1="580" y1="160" x2="580" y2="70" stroke="#ea580c" stroke-width="3" marker-end="url(#ar)"/>
+<line x1="580" y1="160" x2="580" y2="250" stroke="#ea580c" stroke-width="3" marker-end="url(#ar)" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="592.0" y="120.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">F = 100 cos ωt (N)</text>
+<polyline points="320.0,190.0 334.0,202.5 306.0,215.0 334.0,227.5 306.0,240.0 334.0,252.5 306.0,265.0 334.0,277.5 320.0,290.0" fill="none" stroke="#059669" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="245.0" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">k</text>
+<line x1="500" y1="190" x2="500" y2="235" stroke="#1f2937" stroke-width="3"/>
+<rect x="485" y="225" width="30" height="45" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="500" y1="270" x2="500" y2="290" stroke="#1f2937" stroke-width="3"/>
+<line x1="489" y1="235" x2="511" y2="235" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="255.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">c</text>
+<line x1="220" y1="190" x2="220" y2="110" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="208.0" y="140.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="322.0" font-size="13" fill="#374151" text-anchor="middle">sol : reçoit la force transmise par k et c</text>
+</svg>
