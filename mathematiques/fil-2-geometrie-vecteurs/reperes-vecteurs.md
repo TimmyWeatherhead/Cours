@@ -244,7 +244,63 @@ Le chemin $A \to B \to C$ mesure $AB + BC = \sqrt{8\,500} + 60 \approx 152{,}2$ 
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Distances et alignement de trois trous
+## Exercice 1 — Le déplacement d'un foret
+
+**Difficulté : 1/5**
+
+Dans le repère d'une perceuse à commande numérique (en mm), le foret part du point $T(15 \,; 10)$ pour aller percer en $U(75 \,; 90)$.
+
+1. Calculer les coordonnées du vecteur $\vec{TU}$.
+2. Calculer la distance parcourue par le foret.
+
+**Solution**
+
+1. **Vecteur.** Arrivée moins départ : $\vec{TU} = (75 - 15 \,;\, 90 - 10) = (60 \,;\, 80)$.
+2. **Distance.** $TU = \sqrt{60^2 + 80^2} = \sqrt{3\,600 + 6\,400} = \sqrt{10\,000} = 100$ mm.
+
+::: demonstration
+
+**Données.** $T(15 \,; 10)$ et $U(75 \,; 90)$ dans un repère orthonormé, en mm.
+
+**On cherche.** Les coordonnées de $\vec{TU}$ et la longueur $TU$.
+
+**Raisonnement.** Démonstration directe : on applique la formule des coordonnées d'un vecteur, puis celle de la norme.
+
+**Étape 1.** Les coordonnées d'un vecteur sont les coordonnées de l'arrivée moins celles du départ :
+
+$$\vec{TU} = \begin{pmatrix} 75 - 15 \\ 90 - 10 \end{pmatrix} = \begin{pmatrix} 60 \\ 80 \end{pmatrix}$$
+
+**Étape 2.** Le repère est orthonormé : la longueur est donnée par le théorème de Pythagore appliqué aux écarts.
+
+$$TU = \sqrt{60^2 + 80^2} = \sqrt{10\,000} = 100$$
+
+**Conclusion.** $\vec{TU} = (60 \,; 80)$ et le foret parcourt 100 mm.
+
+:::
+
+```python run
+from math import hypot
+
+START = (15, 10)     # mm, point T
+TARGET = (75, 90)    # mm, point U
+
+dx = TARGET[0] - START[0]
+dy = TARGET[1] - START[1]
+print(f"vecteur TU = ({dx} ; {dy})")
+print(f"distance TU = {hypot(dx, dy):g} mm")
+```
+
+![Exercice 1 : dans le repère de la machine (mm), l'outil part de T(15 ; 10) et va percer en U(75 ; 90) ; vecteur TU = (60 ; 80), triangle rectangle de côtés 60 et 80 en pointillés ; la distance TU vaut √(60² + 80²) = 100 mm](img/vec-percage-simple.svg)
+
+**Sur le graphe.**
+
+- **Flèche violette.** C'est le vecteur $\vec{TU}$, du départ $T$ à l'arrivée $U$.
+- **Pointillés.** Les écarts $\Delta x = 60$ et $\Delta y = 80$ forment un triangle rectangle.
+- **Interprétation.** La distance est l'hypoténuse de ce triangle : 100 mm.
+
+## Exercice 2 — Distances et alignement de trois trous
+
+**Difficulté : 2/5**
 
 Trois trous ont pour centres $P(10 \,; 20)$, $Q(50 \,; 80)$ et $R(70 \,; 110)$ (en mm).
 
@@ -318,7 +374,9 @@ print("P, Q, R alignés :", determinant == 0)
 - **Flèches.** $\vec{PR}$ prolonge exactement $\vec{PQ}$ et est une fois et demie plus longue.
 - **Interprétation.** C'est la colinéarité, vue sur le plan.
 
-## Exercice 2 — Quatre trous en parallélogramme
+## Exercice 3 — Quatre trous en parallélogramme
+
+**Difficulté : 3/5**
 
 Une plaque porte quatre trous $A(10 \,; 10)$, $B(70 \,; 20)$, $C(80 \,; 60)$ et $D(20 \,; 50)$ (en mm).
 
@@ -394,7 +452,150 @@ print("milieu de [AC] :", midpoint_ac, "; milieu de [BD] :", midpoint_bd)
 - **Diagonales.** Elles se croisent exactement en $(45 \,; 35)$.
 - **Interprétation.** Ce point est le centre du motif.
 
-## Exercice 3 — Vérifier un programme de détourage en relatif (exercice pivot : commande numérique)
+## Exercice 4 — Cinq trous régulièrement espacés
+
+**Difficulté : 3/5**
+
+Sur une platine, on doit percer cinq trous alignés et régulièrement espacés, le premier en $A(10 \,; 20)$ et le dernier en $B(90 \,; 80)$ (en mm).
+
+1. Calculer $\vec{AB}$, puis le vecteur $\vec{p}$ qui fait passer d'un trou au suivant.
+2. Donner les coordonnées des cinq trous.
+3. Calculer l'entraxe, c'est-à-dire la distance entre deux trous voisins.
+4. Vérifier que le trou du milieu est le milieu de $[AB]$.
+
+**Solution**
+
+1. **Pas.** $\vec{AB} = (80 \,; 60)$. Il y a quatre intervalles entre cinq trous : $\vec{AB} = 4\,\vec{p}$, donc $\vec{p} = (20 \,; 15)$.
+2. **Trous.** On ajoute $\vec{p}$ à chaque fois : $(10 \,; 20)$, $(30 \,; 35)$, $(50 \,; 50)$, $(70 \,; 65)$ et $(90 \,; 80)$.
+3. **Entraxe.** $\lVert \vec{p} \rVert = \sqrt{20^2 + 15^2} = \sqrt{625} = 25$ mm.
+4. **Milieu.** La moyenne des coordonnées de $A$ et $B$ donne le milieu $(50 \,; 50)$ : c'est bien le troisième trou.
+
+::: demonstration
+
+**Données.** $A(10 \,; 20)$, $B(90 \,; 80)$ ; cinq trous alignés, régulièrement espacés, de $A$ à $B$.
+
+**On cherche.** Le vecteur pas, les cinq trous, l'entraxe et la position du trou du milieu.
+
+**Raisonnement.** Démonstration directe : produit d'un vecteur par un réel, relation de Chasles, norme, puis formule du milieu.
+
+**Étape 1, le pas.** Entre cinq trous, il y a quatre intervalles égaux, donc $\vec{AB} = 4\,\vec{p}$. On divise chaque coordonnée par 4 :
+
+$$\vec{AB} = \begin{pmatrix} 80 \\ 60 \end{pmatrix} \qquad \vec{p} = \begin{pmatrix} 20 \\ 15 \end{pmatrix}$$
+
+**Étape 2, les trous.** Par la relation de Chasles, le trou numéro $n$ (de 0 à 4) est en $A + n\,\vec{p}$. Pour $n = 4$, on retrouve $(10 + 80 \,; 20 + 60) = (90 \,; 80) = B$ : le calcul est cohérent.
+
+**Étape 3, l'entraxe.** On applique la formule de la norme au vecteur pas :
+
+$$\lVert \vec{p} \rVert = \sqrt{20^2 + 15^2} = \sqrt{400 + 225} = \sqrt{625} = 25$$
+
+**Étape 4, le milieu.** On fait la moyenne des abscisses, puis celle des ordonnées :
+
+$$x_I = \frac{10 + 90}{2} = 50 \qquad y_I = \frac{20 + 80}{2} = 50$$
+
+C'est le trou $A + 2\,\vec{p} = (50 \,; 50)$.
+
+**Conclusion.** Le pas vaut $\vec{p} = (20 \,; 15)$ ; les trous sont en $(10 \,; 20)$, $(30 \,; 35)$, $(50 \,; 50)$, $(70 \,; 65)$ et $(90 \,; 80)$ ; l'entraxe vaut 25 mm et le troisième trou est le milieu de $[AB]$.
+
+:::
+
+```python run
+from math import hypot
+
+FIRST = (10, 20)    # mm, hole A
+LAST = (90, 80)     # mm, hole B
+HOLES = 5
+
+intervals = HOLES - 1
+step = ((LAST[0] - FIRST[0]) / intervals, (LAST[1] - FIRST[1]) / intervals)
+holes = [(FIRST[0] + n * step[0], FIRST[1] + n * step[1]) for n in range(HOLES)]
+print("pas :", f"({step[0]:g} ; {step[1]:g})")
+print("trous :", " ; ".join(f"({x:g} ; {y:g})" for x, y in holes))
+print(f"entraxe : {hypot(*step):g} mm")
+middle = ((FIRST[0] + LAST[0]) / 2, (FIRST[1] + LAST[1]) / 2)
+print(f"milieu de [AB] : ({middle[0]:g} ; {middle[1]:g}) = trou n° 3 : {middle == holes[2]}")
+```
+
+![Exercice 4 : cinq trous régulièrement espacés de A(10 ; 20) à B(90 ; 80) ; le pas est le vecteur AB/4 = (20 ; 15), de longueur 25 mm ; trous en (10 ; 20), (30 ; 35), (50 ; 50), (70 ; 65) et (90 ; 80) ; le trou du milieu est le milieu (50 ; 50) de [AB]](img/vec-entraxe.svg)
+
+**Sur le graphe.**
+
+- **Quatre flèches.** Ce sont quatre copies du même vecteur pas $(20 \,; 15)$, mises bout à bout.
+- **Point vert.** Le troisième trou tombe au milieu de $[AB]$, en $(50 \,; 50)$.
+- **Interprétation.** Diviser un vecteur par 4 découpe le segment en quatre parts égales : c'est ainsi que la machine répartit des trous.
+
+## Exercice 5 — Équilibrer un anneau de levage
+
+**Difficulté : 4/5**
+
+Un anneau de levage est tiré par deux élingues. Dans un repère orthonormé, leurs forces valent $\vec{F_1} = (300 \,; 400)$ et $\vec{F_2} = (-500 \,; 100)$, en newtons. Un crochet exerce une troisième force $\vec{F_3}$ pour que l'anneau reste immobile : la somme des trois forces est nulle.
+
+1. Calculer $\vec{F_1} + \vec{F_2}$, puis $\vec{F_3}$.
+2. Calculer l'intensité (la norme) de $\vec{F_3}$.
+3. Le crochet est guidé selon la direction $\vec{d} = (2 \,; -5)$. Montrer que $\vec{F_3}$ est bien dans cette direction.
+
+**Solution**
+
+1. **Forces.** $\vec{F_1} + \vec{F_2} = (-200 \,; 500)$. L'équilibre impose $\vec{F_3} = -(\vec{F_1} + \vec{F_2}) = (200 \,; -500)$.
+2. **Intensité.** $\lVert \vec{F_3} \rVert = \sqrt{200^2 + 500^2} = \sqrt{290\,000} \approx 538{,}5$ N.
+3. **Direction.** $\det(\vec{F_3}, \vec{d}) = 200 \times (-5) - (-500) \times 2 = 0$ : les deux vecteurs sont colinéaires, et même $\vec{F_3} = 100\,\vec{d}$.
+
+::: demonstration
+
+**Données.** $\vec{F_1} = (300 \,; 400)$, $\vec{F_2} = (-500 \,; 100)$ en N ; équilibre : $\vec{F_1} + \vec{F_2} + \vec{F_3} = \vec{0}$ ; direction du crochet $\vec{d} = (2 \,; -5)$.
+
+**On cherche.** $\vec{F_3}$, son intensité, et sa colinéarité avec $\vec{d}$.
+
+**Raisonnement.** Démonstration directe : somme de vecteurs coordonnée par coordonnée, norme, puis critère du déterminant pour la colinéarité.
+
+**Étape 1, la somme.** On additionne les coordonnées :
+
+$$\vec{F_1} + \vec{F_2} = \begin{pmatrix} 300 - 500 \\ 400 + 100 \end{pmatrix} = \begin{pmatrix} -200 \\ 500 \end{pmatrix}$$
+
+L'équilibre donne $\vec{F_3} = -(\vec{F_1} + \vec{F_2})$, donc $\vec{F_3} = (200 \,; -500)$.
+
+**Étape 2, l'intensité.** On applique la formule de la norme :
+
+$$\lVert \vec{F_3} \rVert = \sqrt{200^2 + (-500)^2} = \sqrt{40\,000 + 250\,000} = \sqrt{290\,000}$$
+
+D'où $\lVert \vec{F_3} \rVert \approx 538{,}5$ N.
+
+**Étape 3, la direction.** Deux vecteurs sont colinéaires si et seulement si leur déterminant est nul :
+
+$$\det(\vec{F_3}, \vec{d}) = 200 \times (-5) - (-500) \times 2 = -1\,000 + 1\,000 = 0$$
+
+On le vérifie directement : $100 \times 2 = 200$ et $100 \times (-5) = -500$, donc $\vec{F_3} = 100\,\vec{d}$.
+
+**Conclusion.** $\vec{F_3} = (200 \,; -500)$, d'intensité environ 538,5 N, colinéaire à $\vec{d}$ et de même sens : le crochet guidé peut assurer l'équilibre.
+
+:::
+
+```python run
+from math import hypot
+
+FORCE_1 = (300, 400)      # N
+FORCE_2 = (-500, 100)     # N
+HOOK = (2, -5)            # direction of the guided hook
+
+total = (FORCE_1[0] + FORCE_2[0], FORCE_1[1] + FORCE_2[1])
+force_3 = (-total[0], -total[1])
+print(f"F1 + F2 = {total} ; F3 = {force_3}")
+print(f"‖F3‖ = {hypot(*force_3):.1f} N".replace(".", ","))
+determinant = force_3[0] * HOOK[1] - force_3[1] * HOOK[0]
+print(f"det(F3, d) = {determinant} ; F3 = {force_3[0] // HOOK[0]} × d")
+```
+
+![Exercice 5 : forces sur l'anneau (en N) : F₁ = (300 ; 400) en bleu, F₂ = (−500 ; 100) en orange, leur somme (−200 ; 500) en gris ; F₃ = (200 ; −500) en vert l'équilibre, de norme ≈ 538,5 N, sur la direction du crochet (2 ; −5)](img/vec-forces.svg)
+
+**Sur le graphe.**
+
+- **Flèches bleue et orange.** Ce sont les deux élingues ; leur somme, en gris, tire vers le haut et la gauche.
+- **Flèche verte.** $\vec{F_3}$ est l'opposée exacte de la somme grise : même longueur, sens contraire.
+- **Pointillés.** La direction du crochet passe par les deux flèches : $\vec{F_3}$ est colinéaire à $\vec{d}$.
+- **Interprétation.** Trois forces se compensent quand, mises bout à bout, elles referment un triangle.
+
+## Exercice 6 — Vérifier un programme de détourage en relatif
+
+**Difficulté : 4/5**
 
 **Énoncé.** Une pièce doit être détourée selon le contour $O \to A \to B \to C \to O$, avec $O(0 \,; 0)$, $A(40 \,; 0)$, $B(40 \,; 30)$ et $C(10 \,; 30)$. Le programme est écrit en **mode relatif** (G91) : chaque ligne donne le **déplacement** de l'outil, c'est-à-dire un vecteur.
 
@@ -509,6 +710,116 @@ print(f"retour O -> B : {direct_return:.0f} mm au lieu de {return_via_a} mm")
 
 **Décision : on ne lance pas le programme tel quel ; on corrige la dernière ligne en `X-10 Y-30` (somme des vecteurs nulle, contour fermé de ≈ 131,6 mm), sinon le détourage laisse une marche de 5 mm, et on programme le retour rapide en ligne droite O → B (50 mm au lieu de 70).**
 
+## Exercice 7 — Programmer le perçage d'une bride (exercice pivot : commande numérique)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une bride porte quatre trous $H_1$, $H_2$, $H_3$ et $H_4$ sur un cercle de centre $O(60 \,; 50)$ et de rayon 40 mm. Ils sont placés à 30°, 120°, 210° et 300°, angles mesurés depuis la direction de l'axe des abscisses. Le perçage est programmé en mode relatif (G91), du trou $H_1$ au trou $H_4$, puis retour en $H_1$.
+
+![Exercice 7, la bride à percer (schéma) : quatre trous H₁ à H₄ sur le cercle de centre O(60 ; 50) et de rayon 40 mm, aux angles 30°, 120°, 210° et 300° depuis l'axe des x ; le triangle rectangle en pointillés donne les écarts de H₁ par rapport à O, 40 cos 30° et 40 sin 30°](img/vec-bride.svg)
+
+**Rappel.** Dans un triangle rectangle, le [cosinus et le sinus](../fil-3-trigonometrie/trigonometrie-triangle.md) d'un angle aigu donnent les deux côtés de l'angle droit à partir de l'hypoténuse : côté adjacent $= \text{hypoténuse} \times \cos$, côté opposé $= \text{hypoténuse} \times \sin$. On utilise $\cos 30° = \sqrt{3}/2 \approx 0{,}866$ et $\sin 30° = 0{,}5$.
+
+1. Avec le triangle rectangle du dessin, calculer les coordonnées de $H_1$. En déduire celles des trois autres trous, au centième de millimètre.
+2. Écrire les quatre déplacements du programme ($\vec{H_1H_2}$, $\vec{H_2H_3}$, $\vec{H_3H_4}$, $\vec{H_4H_1}$) et vérifier que leur somme est nulle.
+3. Montrer que $H_1H_2H_3H_4$ est un carré.
+4. Le programmeur a tapé la deuxième ligne `X-14.64 Y-54.46`. Où le foret perce-t-il le troisième trou ? La position est tolérée à 0,05 mm près : que décider ?
+
+**Solution**
+
+1. **Coordonnées.** L'écart de $H_1$ à $O$ vaut $40 \cos 30° = 20\sqrt{3} \approx 34{,}64$ en $x$ et $40 \sin 30° = 20$ en $y$ : $H_1(94{,}64 \,; 70)$. Les autres trous sont tournés d'un quart de tour : $H_2(40 \,; 84{,}64)$, $H_3(25{,}36 \,; 30)$ et $H_4(80 \,; 15{,}36)$.
+2. **Programme.** $\vec{H_1H_2} = (-54{,}64 \,; 14{,}64)$, $\vec{H_2H_3} = (-14{,}64 \,; -54{,}64)$, $\vec{H_3H_4} = (54{,}64 \,; -14{,}64)$, $\vec{H_4H_1} = (14{,}64 \,; 54{,}64)$. Leur somme vaut $(0 \,; 0)$ : l'outil revient bien en $H_1$.
+3. **Carré.** $\vec{H_1H_2} = \vec{H_4H_3}$ : c'est un parallélogramme. Ses quatre côtés mesurent $\sqrt{3\,200} \approx 56{,}57$ mm, et ses diagonales mesurent toutes deux 80 mm : c'est un carré.
+4. **Erreur de frappe.** Le troisième trou serait percé en $(25{,}36 \,; 30{,}18)$, à 0,18 mm de $H_3$ : hors tolérance, on corrige la ligne avant de lancer le programme.
+
+::: demonstration
+
+**Données.** Centre $O(60 \,; 50)$ ; rayon 40 mm ; trous à 30°, 120°, 210° et 300° ; tolérance de position : 0,05 mm ; ligne tapée : déplacement $(-14{,}64 \,; -54{,}46)$.
+
+**On cherche.** Les coordonnées des trous, les déplacements du programme, la nature de $H_1H_2H_3H_4$, et l'effet de l'erreur de frappe.
+
+**Raisonnement.** Démonstration directe : trigonométrie dans le triangle rectangle, coordonnées de vecteurs et relation de Chasles, puis caractérisation d'un carré par ses côtés et ses diagonales.
+
+**Étape 1, le trou $H_1$.** Le triangle en pointillés est rectangle, d'hypoténuse $OH_1 = 40$ et d'angle 30° en $O$. On applique le cosinus et le sinus :
+
+$$\Delta x = 40 \cos 30° = 20\sqrt{3} \approx 34{,}64 \qquad \Delta y = 40 \sin 30° = 20$$
+
+On ajoute ces écarts aux coordonnées de $O$ : $H_1(94{,}64 \,; 70)$.
+
+**Étape 2, les autres trous.** Tourner d'un quart de tour autour de $O$ échange les écarts : $(\Delta x \,; \Delta y)$ devient $(-\Delta y \,; \Delta x)$. On obtient successivement les écarts $(-20 \,; 34{,}64)$, $(-34{,}64 \,; -20)$ et $(20 \,; -34{,}64)$, d'où $H_2(40 \,; 84{,}64)$, $H_3(25{,}36 \,; 30)$ et $H_4(80 \,; 15{,}36)$.
+
+**Étape 3, les déplacements.**
+
+:::: calcul Vecteurs du programme en relatif
+- [3] Chaque ligne du programme est un vecteur : arrivée moins départ.
+- [4] $\vec{H_1H_2} = (40 - 94{,}64 \,;\, 84{,}64 - 70) = (-54{,}64 \,;\, 14{,}64)$, et de même pour les trois autres.
+- [4] D'après la relation de Chasles, la somme des quatre vecteurs est $\vec{H_1H_1}$ ; on additionne les abscisses :
+
+  $$-54{,}64 - 14{,}64 + 54{,}64 + 14{,}64 = 0$$
+
+- [1] Les ordonnées s'annulent de même : la somme vaut $\vec{0}$, le programme referme le contour.
+
+::::
+
+**Étape 4, le carré.** On a $\vec{H_1H_2} = (-54{,}64 \,; 14{,}64) = \vec{H_4H_3}$ : $H_1H_2H_3H_4$ est un parallélogramme. Chaque côté a pour longueur :
+
+$$\sqrt{54{,}64^2 + 14{,}64^2} \approx \sqrt{3\,200} \approx 56{,}57$$
+
+Les diagonales $[H_1H_3]$ et $[H_2H_4]$ sont des diamètres du cercle : elles mesurent 80 mm et ont le même milieu $O$. Un parallélogramme aux diagonales égales est un rectangle, et un rectangle aux côtés égaux est un carré.
+
+**Étape 5, l'erreur de frappe.** Par la relation de Chasles, le foret va en $H_2$ plus le vecteur tapé :
+
+$$(40 - 14{,}64 \,;\, 84{,}64 - 54{,}46) = (25{,}36 \,;\, 30{,}18)$$
+
+L'écart avec $H_3(25{,}36 \,; 30)$ vaut 0,18 mm, plus que les 0,05 mm tolérés.
+
+**Conclusion.** Les trous sont en $H_1(94{,}64 \,; 70)$, $H_2(40 \,; 84{,}64)$, $H_3(25{,}36 \,; 30)$ et $H_4(80 \,; 15{,}36)$ ; les quatre déplacements ont une somme nulle et forment un carré de côté environ 56,57 mm. La ligne mal tapée décale le troisième trou de 0,18 mm : elle doit être corrigée.
+
+:::
+
+```python run
+from math import cos, sin, radians, hypot, isclose
+
+CENTER = (60.0, 50.0)     # mm, O
+RADIUS = 40.0             # mm
+ANGLES = [30, 120, 210, 300]
+TYPED = (-14.64, -54.46)  # mm, second line as typed
+TOLERANCE = 0.05          # mm
+
+
+def fr(value):
+    return f"{value:.2f}".replace(".", ",")
+
+
+holes = [(CENTER[0] + RADIUS * cos(radians(a)), CENTER[1] + RADIUS * sin(radians(a))) for a in ANGLES]
+for n, (x, y) in enumerate(holes, 1):
+    print(f"H{n} ({fr(x)} ; {fr(y)})")
+moves = [(holes[(i + 1) % 4][0] - holes[i][0], holes[(i + 1) % 4][1] - holes[i][1]) for i in range(4)]
+print("déplacements :", " ; ".join(f"({fr(dx)} ; {fr(dy)})" for dx, dy in moves))
+total = (sum(dx for dx, _ in moves), sum(dy for _, dy in moves))
+print(f"somme : ({fr(total[0] + 0.0)} ; {fr(total[1] + 0.0)})")
+sides = [hypot(dx, dy) for dx, dy in moves]
+diagonals = (hypot(holes[2][0] - holes[0][0], holes[2][1] - holes[0][1]), hypot(holes[3][0] - holes[1][0], holes[3][1] - holes[1][1]))
+print(f"côtés : {fr(sides[0])} mm ; diagonales : {fr(diagonals[0])} et {fr(diagonals[1])} mm")
+is_square = all(isclose(side, sides[0]) for side in sides) and isclose(*diagonals)
+print("carré" if is_square else "pas un carré")
+drilled = (round(holes[1][0], 2) + TYPED[0], round(holes[1][1], 2) + TYPED[1])
+gap = hypot(drilled[0] - round(holes[2][0], 2), drilled[1] - round(holes[2][1], 2))
+print(f"trou percé en ({fr(drilled[0])} ; {fr(drilled[1])}) : écart {fr(gap)} mm")
+print("à corriger" if gap > TOLERANCE else "dans la tolérance")
+```
+
+![Exercice 7, résultats à l'échelle : H₁(94,64 ; 70), H₂(40 ; 84,64), H₃(25,36 ; 30), H₄(80 ; 15,36) ; les quatre déplacements du programme en relatif (violet) H₁H₂ = (−54,64 ; 14,64), H₂H₃ = (−14,64 ; −54,64), H₃H₄ = (54,64 ; −14,64), H₄H₁ = (14,64 ; 54,64), de somme nulle et de longueur √3 200 ≈ 56,57 mm ; diagonales de 80 mm de même milieu O (vert) : un carré](img/vec-bride-graphe.svg)
+
+**Sur le graphe.**
+
+- **Flèches violettes.** Ce sont les quatre lignes du programme ; elles referment le contour en $H_1$.
+- **Triangle gris.** Il donne l'écart de $H_1$ à $O$ : $40 \cos 30° \approx 34{,}64$ et $40 \sin 30° = 20$.
+- **Diagonales vertes.** Elles se coupent en $O$ et mesurent 80 mm : le quadrilatère est un carré incliné de 30°.
+- **Interprétation.** Les coordonnées de chaque déplacement sont les mêmes nombres, 54,64 et 14,64, permutés et changés de signe : une faute de frappe se repère d'un coup d'œil.
+
+**Décision : on corrige la deuxième ligne en `X-14.64 Y-54.64` avant de lancer le perçage. Avec la ligne tapée, le troisième trou serait décalé de 0,18 mm, hors de la tolérance de 0,05 mm.**
+
 # Ce qu'il faut retenir
 
 - Un point est une adresse, un vecteur un déplacement (arrivée moins départ) :
@@ -527,12 +838,14 @@ print(f"retour O -> B : {direct_return:.0f} mm au lieu de {return_via_a} mm")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Trouver le déplacement de $A$ vers $B$ | $\vec{AB} = (x_B - x_A \,; y_B - y_A)$ | Les formules |
+| Trouver le déplacement de $A$ vers $B$ | $\vec{AB} = (x_B - x_A \,; y_B - y_A)$ | Exercice 1 |
 | Calculer une distance | $\sqrt{\Delta x^2 + \Delta y^2}$ | Exemple travaillé |
-| Vérifier un alignement | colinéarité, produit en croix nul | Exercice 1 |
-| Reconnaître un parallélogramme | $\vec{AB} = \vec{DC}$, ou diagonales de même milieu | Exercice 2 |
-| Suivre un programme en relatif | Chasles : additionner les déplacements | Exercice 3 |
-| Vérifier qu'un contour est fermé | somme des vecteurs $= \vec{0}$ | Exercice 3 |
+| Vérifier un alignement | colinéarité, produit en croix nul | Exercices 2 et 5 |
+| Reconnaître un parallélogramme | $\vec{AB} = \vec{DC}$, ou diagonales de même milieu | Exercices 3 et 7 |
+| Répartir des trous régulièrement | pas $= \vec{AB}$ divisé par le nombre d'intervalles | Exercice 4 |
+| Équilibrer des forces | somme des vecteurs force $= \vec{0}$ | Exercice 5 |
+| Suivre un programme en relatif | Chasles : additionner les déplacements | Exercices 6 et 7 |
+| Vérifier qu'un contour est fermé | somme des vecteurs $= \vec{0}$ | Exercices 6 et 7 |
 
 # Ressources et liens
 
