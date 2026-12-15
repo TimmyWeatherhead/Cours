@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : clé de serrage de 0,25 m ; force de 150 N perpendiculaire au manche, bras de levier 0,25 m, moment 37,5 N·m en sens horaire ; à 60° du manche, le bras de levier tombe à 0,217 m et le moment à 32,5 N·m</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : le bras de levier d&#x27;une clé</text>
+<circle cx="120.0" cy="200.0" r="16" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">O</text>
+<line x1="120.0" y1="200.0" x2="360.0" y2="200.0" stroke="#6b7280" stroke-width="14"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="232.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">0,25 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="76.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">force perpendiculaire : 37,5 N·m</text>
+<line x1="360.0" y1="200.0" x2="360.0" y2="310.0" stroke="#dc2626" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="318.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">150 N</text>
+<path d="M80.2,177.0 A46,46 0 0,1 159.8,177.0" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#ak)"/>
+<circle cx="520.0" cy="200.0" r="16" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">O</text>
+<line x1="520.0" y1="200.0" x2="760.0" y2="200.0" stroke="#6b7280" stroke-width="14"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="232.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">0,25 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="76.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">force à 60° : 32,5 N·m</text>
+<line x1="760.0" y1="200.0" x2="705.0" y2="295.3" stroke="#dc2626" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="715.0" y="303.3" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">150 N</text>
+<line x1="830.0" y1="78.8" x2="705.0" y2="295.3" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="520.0" y1="200.0" x2="700.0" y2="303.9" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="594.0" y="278.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">d ≈ 0,217 m</text>
+<path d="M480.2,177.0 A46,46 0 0,1 559.8,177.0" fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#ak)"/>
+</svg>

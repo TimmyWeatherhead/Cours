@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : chronophotographie d&#x27;une pièce sur un convoyeur toutes les 0,2 s ; positions 0, 6, 12, 18 et 24 cm, écarts égaux de 6 cm ; vitesse 0,3 m/s constante : les forces se compensent</title>
+<rect x="1" y="1" width="918" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : une pièce photographiée toutes les 0,2 s</text>
+<rect x="120.0" y="184.0" width="680.0" height="22.0" fill="#6b7280" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<circle cx="132.0" cy="195.0" r="9" fill="#1f2937"/>
+<circle cx="788.0" cy="195.0" r="9" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="234.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">tapis du convoyeur</text>
+<rect x="144.0" y="152.0" width="32.0" height="32.0" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="2"/>
+<circle cx="160.0" cy="168.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="140.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">0 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="268.0" font-size="12" fill="#1f2937" text-anchor="middle">t = 0,0 s</text>
+<rect x="276.0" y="152.0" width="32.0" height="32.0" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="2"/>
+<circle cx="292.0" cy="168.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="292.0" y="140.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">6 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="292.0" y="268.0" font-size="12" fill="#1f2937" text-anchor="middle">t = 0,2 s</text>
+<rect x="408.0" y="152.0" width="32.0" height="32.0" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="2"/>
+<circle cx="424.0" cy="168.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="424.0" y="140.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">12 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="424.0" y="268.0" font-size="12" fill="#1f2937" text-anchor="middle">t = 0,4 s</text>
+<rect x="540.0" y="152.0" width="32.0" height="32.0" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="2"/>
+<circle cx="556.0" cy="168.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="556.0" y="140.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">18 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="556.0" y="268.0" font-size="12" fill="#1f2937" text-anchor="middle">t = 0,6 s</text>
+<rect x="672.0" y="152.0" width="32.0" height="32.0" fill="#2563eb" fill-opacity="0.12" stroke="#2563eb" stroke-width="2"/>
+<circle cx="688.0" cy="168.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="688.0" y="140.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">24 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="688.0" y="268.0" font-size="12" fill="#1f2937" text-anchor="middle">t = 0,8 s</text>
+<path d="M164,116 Q164,106 180,106 L218.0,106 L226.0,96 L234.0,106 L272,106 Q288,106 288,116" fill="none" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="226.0" y="88.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">6 cm</text>
+<path d="M296,116 Q296,106 312,106 L350.0,106 L358.0,96 L366.0,106 L404,106 Q420,106 420,116" fill="none" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="358.0" y="88.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">6 cm</text>
+<path d="M428,116 Q428,106 444,106 L482.0,106 L490.0,96 L498.0,106 L536,106 Q552,106 552,116" fill="none" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="88.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">6 cm</text>
+<path d="M560,116 Q560,106 576,106 L614.0,106 L622.0,96 L630.0,106 L668,106 Q684,106 684,116" fill="none" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="622.0" y="88.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">6 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="292.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">écarts égaux : v = 0,06 / 0,2 = 0,3 m/s</text>
+</svg>

@@ -62,7 +62,7 @@ On regroupe les 2 dans un **torseur**.
 
 <!-- zone-niveau liaisons-inconnues : Première → BAC+1 -->
 ::: niveau Première
-Une poutre posée sur deux supports reçoit de chacun une force de contact : c'est la « force exercée par un support » vue en Seconde. On sait souvent dans quelle direction elle agit, mais pas quelle est sa valeur : c'est une **inconnue** du problème. Dans l'exercice 2, une poutre de 1 m porte 1200 N à 0,3 m du support $A$ ; les deux inconnues sont les forces des supports, et le calcul donne 840 N en $A$ et 360 N en $B$.
+Une poutre posée sur deux supports reçoit de chacun une force de contact : c'est la « force exercée par un support » vue en Seconde. On sait souvent dans quelle direction elle agit, mais pas quelle est sa valeur : c'est une **inconnue** du problème. Dans l'exercice 3, une poutre de 1 m porte 1200 N à 0,3 m du support $A$ ; les deux inconnues sont les forces des supports, et le calcul donne 840 N en $A$ et 360 N en $B$.
 
 Après le bac, chaque contact entre deux pièces s'appelle une **liaison**, et chaque inconnue une **inconnue statique**. Une liaison empêche certains mouvements ; pour chaque mouvement empêché, elle exerce une force ou un effet de rotation dont on ne connaît pas la valeur. Dans le plan, une pièce peut faire trois mouvements : glisser selon l'axe $x$, glisser selon l'axe $y$, tourner. D'où quatre cas courants :
 
@@ -73,7 +73,7 @@ Après le bac, chaque contact entre deux pièces s'appelle une **liaison**, et c
 :::
 
 ::: niveau Terminale
-Un support exerce sur une pièce une force de contact dont on connaît souvent la direction, mais pas la valeur : c'est une **inconnue** du problème. Dans un repère du plan, une force inconnue a deux coordonnées, $X$ selon $x$ et $Y$ selon $y$. Dans l'exercice 2, une poutre de 1 m porte 1200 N à 0,3 m du support $A$ : les forces des supports sont inconnues, et le calcul donne 840 N en $A$ et 360 N en $B$.
+Un support exerce sur une pièce une force de contact dont on connaît souvent la direction, mais pas la valeur : c'est une **inconnue** du problème. Dans un repère du plan, une force inconnue a deux coordonnées, $X$ selon $x$ et $Y$ selon $y$. Dans l'exercice 3, une poutre de 1 m porte 1200 N à 0,3 m du support $A$ : les forces des supports sont inconnues, et le calcul donne 840 N en $A$ et 360 N en $B$.
 
 Après le bac, deux pièces en contact forment une **liaison**. Une liaison parfaite (sans frottement, sans jeu) transmet exactement les actions qui s'opposent aux mouvements qu'elle interdit : à chaque mouvement interdit correspond une **inconnue statique**, une force ou un moment. Dans le plan, un solide a trois mouvements possibles, deux translations et une rotation, d'où les cas courants :
 
@@ -149,13 +149,13 @@ On obtient 3 équations.
 
 <!-- zone-niveau hyperstatique : Première → BAC+1 -->
 ::: niveau Première
-Trois équations ne permettent de trouver que trois inconnues. La poutre de l'exercice 2, posée sur deux supports, en a trois : deux pour la charnière en $A$, une pour l'appui en $B$. Les trois équations les donnent toutes : 0 N horizontalement en $A$, 840 N en $A$ et 360 N en $B$ verticalement.
+Trois équations ne permettent de trouver que trois inconnues. La poutre de l'exercice 3, posée sur deux supports, en a trois : deux pour la charnière en $A$, une pour l'appui en $B$. Les trois équations les donnent toutes : 0 N horizontalement en $A$, 840 N en $A$ et 360 N en $B$ verticalement.
 
 Ajoutons un troisième support sous la poutre : quatre inconnues, mais toujours trois équations. Plusieurs façons de partager les 1200 N entre les trois supports vérifient alors toutes les équations ; le vrai partage dépend de la façon dont la poutre fléchit et de la hauteur exacte des supports. Après le bac, on dit que le montage est **hyperstatique**, et c'est la résistance des matériaux (RDM) qui permet de conclure. L'excédent d'inconnues s'appelle le **degré d'hyperstatisme** ; il se calcule par la formule :
 :::
 
 ::: niveau Terminale
-Trois équations ne permettent de trouver que trois inconnues. La poutre de l'exercice 2 sur une pivot et un appui en a trois, $X_A$, $Y_A$ et $Y_B$ : on trouve $X_A = 0$, $Y_A = 840$ N et $Y_B = 360$ N.
+Trois équations ne permettent de trouver que trois inconnues. La poutre de l'exercice 3 sur une pivot et un appui en a trois, $X_A$, $Y_A$ et $Y_B$ : on trouve $X_A = 0$, $Y_A = 840$ N et $Y_B = 360$ N.
 
 Avec un troisième appui, il y a quatre inconnues pour trois équations : une infinité de partages des 1200 N vérifient les équations, et la statique seule ne peut pas choisir. Le montage est alors **hyperstatique** (un mot vu après le bac) : il faudra faire intervenir les déformations de la poutre, objet de la résistance des matériaux (RDM). Le **degré d'hyperstatisme** compte l'excédent d'inconnues :
 :::
@@ -302,7 +302,67 @@ Le signe négatif indique que l'action de la pivot est dirigée vers le bas, de 
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Transport d'un moment
+## Exercice 1 — Le couple d'une clé de serrage
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un opérateur serre un écrou avec une clé. Il applique une force de 150 N à 0,25 m du centre $O$ de l'écrou, perpendiculairement au manche, dans le sens horaire.
+
+1. Calculer le moment de la force en $O$.
+2. Le même opérateur tire maintenant avec 150 N, mais à 60° du manche. Que devient le moment ?
+
+**Solution**
+
+1. **Force perpendiculaire.** Le bras de levier vaut 0,25 m : $M_O = -150 \times 0{,}25 = -37{,}5$ N·m, négatif car la rotation est horaire.
+2. **Force inclinée.** Le bras de levier n'est plus que $d = 0{,}25 \times \sin 60° \approx 0{,}217$ m : $M_O \approx -32{,}5$ N·m.
+
+::: demonstration
+
+**Données.** $F = 150$ N ; $OA = 0{,}25$ m ; rotation horaire ; angle de 90°, puis de 60° avec le manche.
+
+**On cherche.** Le moment $M_O$ dans les deux cas.
+
+**Raisonnement.** Démonstration directe : le moment vaut la force fois le bras de levier, distance de $O$ à la ligne d'action, avec le signe du sens de rotation.
+
+**Étape 1, force perpendiculaire.** La ligne d'action est perpendiculaire au manche, donc $d = OA$ :
+
+$$M_O = -F \times OA = -150 \times 0{,}25 = -37{,}5 \text{ N·m}$$
+
+**Étape 2, force inclinée.** Dans le triangle rectangle formé par $O$, $A$ et le pied de la perpendiculaire à la ligne d'action, $d = OA \sin 60°$ :
+
+$$M_O = -F \times OA \sin 60° \approx -150 \times 0{,}2165 \approx -32{,}5 \text{ N·m}$$
+
+**Conclusion.** Le couple vaut 37,5 N·m quand on tire perpendiculairement, et seulement 32,5 N·m à 60°.
+
+:::
+
+```python run
+from math import radians, sin
+
+FORCE_N = 150
+ARM_M = 0.25
+TILTED_DEG = 60
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+print(f"perpendiculaire : M = {fr(-FORCE_N * ARM_M)} N·m")
+print(f"à {TILTED_DEG}° : M = {fr(-FORCE_N * ARM_M * sin(radians(TILTED_DEG)))} N·m")
+```
+
+![Exercice 1 : clé de serrage de 0,25 m ; force de 150 N perpendiculaire au manche, bras de levier 0,25 m, moment 37,5 N·m en sens horaire ; à 60° du manche, le bras de levier tombe à 0,217 m et le moment à 32,5 N·m](img/stq-cle.svg)
+
+**Sur le schéma.**
+
+- **À gauche.** La force est perpendiculaire au manche : le bras de levier est le manche entier.
+- **À droite.** La force est inclinée : le bras de levier, en pointillés, est la perpendiculaire menée de $O$ à la ligne d'action.
+- **Interprétation.** On serre le plus fort en tirant perpendiculairement au manche.
+
+## Exercice 2 — Transport d'un moment
+
+**Difficulté : 2/5**
 
 Une force $\vec{R} = (600 ; 0)$ N est appliquée au point $A(0{,}2 ; 0{,}1)$, les coordonnées étant en mètres.
 
@@ -388,7 +448,9 @@ for name, point in POINTS.items():
 - **Point vert.** $P$ est sur la ligne d'action.
 - **Interprétation.** La force ne peut pas faire tourner le solide autour de $P$ : son moment en $P$ est nul.
 
-## Exercice 2 — Poutre sur deux appuis, puis sur trois
+## Exercice 3 — Poutre sur deux appuis, puis sur trois
+
+**Difficulté : 3/5**
 
 Une poutre de 1 m repose en $A$ sur une liaison pivot et en $B$ sur un appui simple. Elle porte une charge verticale de 1200 N à 0,3 m de $A$. Son poids est négligé.
 
@@ -496,7 +558,141 @@ for unknown_count in (3, 4):   # r: two supports, then three
 - **Troisième appui.** En pointillés, il n'apporte aucune équation nouvelle mais une inconnue de plus.
 - **Interprétation.** C'est exactement ce que mesure $h = 1$ : le montage est hyperstatique d'ordre 1.
 
-## Exercice 3 — Plaque sur trois appuis (exercice pivot : mise en position d'un montage)
+## Exercice 4 — Une potence encastrée dans le mur
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une potence est un bras horizontal $AB$ de 0,8 m, soudé au mur en $A$. Elle porte en $B$ un palan chargé de 500 N. Le poids propre du bras, 60 N, s'applique en son milieu. On prend $\vec{x}$ de $A$ vers $B$ et $\vec{y}$ vers le haut.
+
+1. Quelle liaison modélise la soudure ? Combien d'inconnues apporte-t-elle ? Calculer $h$.
+2. Écrire le PFS et calculer les actions de l'encastrement en $A$.
+
+**Solution**
+
+1. **Liaison.** Un encastrement : trois inconnues $X_A$, $Y_A$, $M_A$. Avec une pièce et aucune mobilité, $h = 3 - 3 \times 1 + 0 = 0$ : le problème est isostatique.
+2. **PFS.** Sur $\vec{x}$, $X_A = 0$. Sur $\vec{y}$, $Y_A = 500 + 60 = 560$ N. Moments en $A$ : $M_A = 500 \times 0{,}8 + 60 \times 0{,}4 = 424$ N·m, dans le sens trigonométrique.
+
+::: demonstration
+
+**Données.** $AB = 0{,}8$ m ; charge $F = 500$ N en $B$ ; poids $P = 60$ N au milieu, à 0,4 m de $A$.
+
+**On cherche.** $X_A$, $Y_A$ et $M_A$.
+
+**Raisonnement.** Démonstration directe : on isole le bras et on écrit les trois équations du PFS plan, les moments étant pris en $A$, où passent les deux forces inconnues.
+
+**Étape 1, la résultante.** Sur $\vec{x}$, aucune force connue n'est horizontale : $X_A = 0$. Sur $\vec{y}$ :
+
+$$Y_A - P - F = 0 \quad \Longrightarrow \quad Y_A = 60 + 500 = 560 \text{ N}$$
+
+**Étape 2, les moments en $A$.** Les deux charges font tourner le bras dans le sens horaire autour de $A$ :
+
+$$M_A - 0{,}4 \times P - 0{,}8 \times F = 0$$
+
+$$M_A = 0{,}4 \times 60 + 0{,}8 \times 500 = 24 + 400 = 424 \text{ N·m}$$
+
+**Conclusion.** Le mur retient le bras avec 560 N vers le haut et un moment de 424 N·m.
+
+:::
+
+```python run
+ARM_LENGTH_M = 0.8
+LOAD_N = 500
+ARM_WEIGHT_N = 60
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+vertical = LOAD_N + ARM_WEIGHT_N
+moment = ARM_WEIGHT_N * ARM_LENGTH_M / 2 + LOAD_N * ARM_LENGTH_M
+print("X_A = 0 N")
+print(f"Y_A = {fr(vertical)} N")
+print(f"M_A = {fr(moment)} N·m")
+```
+
+![Exercice 4 : potence de 0,8 m soudée au mur en A ; poids propre 60 N au milieu, charge 500 N en B ; l'encastrement réagit par Y_A = 560 N vers le haut et M_A = 424 N·m](img/stq-potence.svg)
+
+**Sur le schéma.**
+
+- **Flèches violettes.** Les deux charges, 60 N à 0,4 m et 500 N à 0,8 m.
+- **Flèche verte.** $Y_A = 560$ N, la somme des deux charges.
+- **Arc orange.** Le moment d'encastrement, 424 N·m, qui empêche le bras de tourner.
+- **Interprétation.** La charge en bout de bras pèse pour l'essentiel du moment : c'est la soudure qui le reprend.
+
+## Exercice 5 — Un bras retenu par un tirant
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un bras horizontal $OB$ de 1,2 m est articulé au mur en $O$ par une liaison pivot. Il porte 1 500 N en $B$. Un tirant, accroché au bras en $C$ à 0,8 m de $O$, remonte vers le mur en faisant 30° avec le bras. Le poids du bras est négligé ; $\vec{x}$ va de $O$ vers $B$, $\vec{y}$ vers le haut.
+
+1. Pourquoi l'action du tirant est-elle dirigée selon son axe ?
+2. Calculer la tension $T$ du tirant.
+3. Calculer les composantes $X_O$ et $Y_O$ de l'action de la pivot. Interpréter leurs signes.
+
+**Solution**
+
+1. **Tirant.** C'est une pièce à deux liaisons, non chargée ailleurs : son action passe par ses deux points d'attache, selon son axe.
+2. **Tension.** Moments en $O$ : $0{,}8 \times T\sin 30° = 1{,}2 \times 1\,500$, d'où $T = 4\,500$ N.
+3. **Pivot.** Sur $\vec{x}$, $X_O = T\cos 30° \approx 3\,897{,}1$ N : le mur repousse le bras. Sur $\vec{y}$, $Y_O = 1\,500 - T\sin 30° = -750$ N : la pivot tire le bras vers le bas.
+
+::: demonstration
+
+**Données.** $OB = 1{,}2$ m ; $OC = 0{,}8$ m ; $F = 1\,500$ N en $B$ ; tirant à 30° du bras.
+
+**On cherche.** $T$, $X_O$ et $Y_O$.
+
+**Raisonnement.** Démonstration directe : PFS plan sur le bras isolé, moments pris en $O$ pour éliminer les deux inconnues de la pivot.
+
+**Étape 1, les coordonnées du tirant.** Il tire de $C$ vers le mur et vers le haut :
+
+$$\vec{T} \begin{pmatrix} -T\cos 30° \\ T\sin 30° \end{pmatrix}$$
+
+**Étape 2, les moments en $O$.** Seule la composante verticale de $\vec{T}$ a un bras de levier en $O$, égal à $OC$ :
+
+$$OC \times T\sin 30° - OB \times F = 0 \quad \Longrightarrow \quad T = \frac{1{,}2 \times 1\,500}{0{,}8 \times 0{,}5} = 4\,500 \text{ N}$$
+
+**Étape 3, la résultante.** Sur $\vec{x}$ puis sur $\vec{y}$ :
+
+$$X_O - T\cos 30° = 0 \quad \Longrightarrow \quad X_O \approx 3\,897{,}1 \text{ N}$$
+
+$$Y_O + T\sin 30° - F = 0 \quad \Longrightarrow \quad Y_O = 1\,500 - 2\,250 = -750 \text{ N}$$
+
+**Conclusion.** Le tirant porte 4 500 N, trois fois la charge ; la pivot pousse le bras vers $B$ avec 3 897,1 N et le tire vers le bas avec 750 N.
+
+:::
+
+```python run
+from math import cos, radians, sin
+
+ARM_M = 1.2
+TIE_POINT_M = 0.8
+LOAD_N = 1500
+TIE_ANGLE_DEG = 30
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+angle = radians(TIE_ANGLE_DEG)
+tension = ARM_M * LOAD_N / (TIE_POINT_M * sin(angle))
+print(f"T = {fr(tension)} N")
+print(f"X_O = {fr(tension * cos(angle))} N")
+print(f"Y_O = {fr(LOAD_N - tension * sin(angle))} N")
+```
+
+![Exercice 5 : bras OB de 1,2 m articulé au mur en O, charge 1 500 N en B, tirant accroché en C à 0,8 m et incliné de 30° ; tension T = 4 500 N ; pivot X_O ≈ 3 897,1 N vers B et Y_O = −750 N, vers le bas](img/stq-tirant.svg)
+
+**Sur le schéma.**
+
+- **Flèche orange.** La tension du tirant, 4 500 N, avec ses composantes en pointillés.
+- **Flèches bleues.** Les deux composantes de la pivot : 3 897,1 N vers $B$ et 750 N vers le bas.
+- **Interprétation.** Un tirant à 30° accroché avant le bout du bras travaille beaucoup plus que la charge : on le relève ou on l'accroche en $B$ pour le soulager.
+
+## Exercice 6 — Plaque sur trois appuis
+
+**Difficulté : 4/5**
 
 Une plaque de 300 × 200 mm, de poids 520 N, est posée sur trois appuis ponctuels d'un montage de contrôle : $A_1(30 ; 30)$, $A_2(270 ; 30)$ et $A_3(150 ; 170)$, en millimètres. Son centre de gravité est en $G(150 ; 100)$. Les appuis sont parfaits et toutes les forces sont verticales.
 
@@ -624,6 +820,100 @@ print("R1 = {:.1f} N ; R2 = {:.1f} N ; R3 = {:.1f} N".format(*reactions))
 - **Vue de face.** La flèche du milieu est deux fois plus longue que les deux autres ; les trois réunies équilibrent le poids.
 - **Interprétation.** Rapprocher $G$ de l'axe $A_1A_2$ déchargerait $A_3$ ; si $G$ sortait du triangle $A_1A_2A_3$, une réaction deviendrait négative et la plaque basculerait.
 
+## Exercice 7 — Limiter la course d'un palan sur une poutre (exercice pivot : placer les butées)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une poutre $AB$ de 2 m, de poids 400 N appliqué en son milieu, repose en $A$ sur une liaison pivot et en $B$ sur un appui simple. Un palan chargé de 3 000 N roule le long de la poutre ; on note $x$ sa distance à $A$, en mètres. Chaque support est garanti pour 3 000 N au plus. On cherche où placer les butées de fin de course du palan.
+
+![Exercice 7 : poutre AB de 2 m sur une pivot en A et un appui simple en B ; poids 400 N au milieu ; palan de 3 000 N à la distance x de A ; supports limités à 3 000 N](img/stq-palan.svg)
+
+**Rappel.** [Un système linéaire](../../mathematiques/fil-2-geometrie-vecteurs/algebre-lineaire.md) de $n$ équations à $n$ inconnues s'écrit $A\,X = B$ ; il a une solution unique si le déterminant de $A$ n'est pas nul.
+
+**Rappel.** [Une fonction affine](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) $x \mapsto a\,x + b$ a pour courbe une droite ; elle croît si $a > 0$ et décroît si $a < 0$.
+
+1. Écrire le PFS de la poutre sous la forme d'un système linéaire en $X_A$, $Y_A$ et $Y_B$. A-t-il une solution unique ?
+2. Exprimer $Y_A$ et $Y_B$ en fonction de $x$.
+3. Pour quelles positions $x$ les deux supports restent-ils sous 3 000 N ?
+4. Placer les butées.
+
+**Solution**
+
+1. **Système.** $X_A = 0$ ; $Y_A + Y_B = 3\,400$ ; $2\,Y_B = 400 + 3\,000\,x$ (moments en $A$). Le déterminant vaut 2, non nul : solution unique, le montage est isostatique.
+2. **Réactions.** $Y_B(x) = 200 + 1\,500\,x$ et $Y_A(x) = 3\,200 - 1\,500\,x$ : deux fonctions affines, l'une croissante, l'autre décroissante.
+3. **Limites.** $Y_B \leq 3\,000$ donne $x \leq 1{,}87$ m environ ; $Y_A \leq 3\,000$ donne $x \geq 0{,}13$ m environ.
+4. **Butées.** À 0,15 m, $Y_A = 2\,975$ N ; à 1,85 m, $Y_B = 2\,975$ N : les deux restent sous la limite.
+
+**Décision : placer les butées du palan à 0,15 m et à 1,85 m de A ; aucun support ne dépasse alors 2 975 N.**
+
+::: demonstration
+
+**Données.** $AB = 2$ m ; poids $P = 400$ N en $x = 1$ m ; charge $F = 3\,000$ N en $x$ ; limite des supports 3 000 N.
+
+**On cherche.** $Y_A(x)$, $Y_B(x)$ et la plage de $x$ admissible.
+
+**Raisonnement.** Démonstration directe : PFS plan sur la poutre isolée, résolu comme un système linéaire, puis deux inéquations affines.
+
+**Étape 1, le système.** Résultante sur $\vec{x}$, sur $\vec{y}$, puis moments en $A$ :
+
+$$\begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 1 \\ 0 & 0 & 2 \end{pmatrix} \begin{pmatrix} X_A \\ Y_A \\ Y_B \end{pmatrix} = \begin{pmatrix} 0 \\ 3\,400 \\ 400 + 3\,000\,x \end{pmatrix}$$
+
+La matrice est triangulaire, son déterminant vaut $1 \times 1 \times 2 = 2 \neq 0$.
+
+**Étape 2, la résolution.** On remonte depuis la dernière ligne :
+
+$$Y_B = 200 + 1\,500\,x \qquad Y_A = 3\,400 - Y_B = 3\,200 - 1\,500\,x$$
+
+**Étape 3, les inéquations.** $Y_B$ croît avec $x$ et $Y_A$ décroît :
+
+$$200 + 1\,500\,x \leq 3\,000 \iff x \leq \frac{2\,800}{1\,500} \approx 1{,}87 \text{ m}$$
+
+$$3\,200 - 1\,500\,x \leq 3\,000 \iff x \geq \frac{200}{1\,500} \approx 0{,}13 \text{ m}$$
+
+**Étape 4, les butées.** On les place à l'intérieur de la plage : en $x = 0{,}15$ m, $Y_A = 3\,200 - 225 = 2\,975$ N ; en $x = 1{,}85$ m, $Y_B = 200 + 2\,775 = 2\,975$ N.
+
+**Conclusion.** Le palan doit rester entre 0,13 et 1,87 m environ ; des butées à 0,15 et 1,85 m gardent les deux supports sous 3 000 N.
+
+:::
+
+```python run
+BEAM_M = 2
+BEAM_WEIGHT_N = 400
+HOIST_LOAD_N = 3000
+SUPPORT_LIMIT_N = 3000
+STOPS_M = (0.15, 1.85)
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def reactions(position):
+    """Solve the triangular system from the last row up: X_A, Y_A, Y_B."""
+    y_b = (BEAM_WEIGHT_N * BEAM_M / 2 + HOIST_LOAD_N * position) / BEAM_M
+    y_a = BEAM_WEIGHT_N + HOIST_LOAD_N - y_b
+    return 0, y_a, y_b
+
+
+slope = HOIST_LOAD_N / BEAM_M
+x_max = (SUPPORT_LIMIT_N - reactions(0)[2]) / slope
+x_min = (reactions(0)[1] - SUPPORT_LIMIT_N) / slope
+print(f"plage admissible : {fr(x_min)} m à {fr(x_max)} m")
+for stop in STOPS_M:
+    _, y_a, y_b = reactions(stop)
+    print(f"butée à {fr(stop)} m : Y_A = {fr(y_a, 0)} N, Y_B = {fr(y_b, 0)} N")
+```
+
+![Exercice 7 : réactions de la poutre selon la position x du palan ; Y_A = 3 200 − 1 500 x décroît, Y_B = 200 + 1 500 x croît ; limite 3 000 N ; plage admissible de 0,13 à 1,87 m ; butées à 0,15 m et 1,85 m, où la réaction la plus chargée vaut 2 975 N](img/stq-palan-graphe.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** $Y_A(x)$, qui décroît : la pivot est la plus chargée quand le palan est près de $A$.
+- **Droite orange.** $Y_B(x)$, qui croît : l'appui est le plus chargé quand le palan est près de $B$.
+- **Tirets rouges.** La limite de 3 000 N ; chaque droite la franchit à un bout de la poutre.
+- **Bande verte.** La plage de 0,13 à 1,87 m ; les butées à 0,15 et 1,85 m sont à l'intérieur.
+- **Interprétation.** Le poids propre de la poutre charge les deux supports de 200 N chacun : c'est lui qui interdit les derniers centimètres de chaque bout.
+
 # Ce qu'il faut retenir
 
 - Une action mécanique sur un solide se décrit par un torseur : une résultante et un moment, qui dépend du point.
@@ -641,11 +931,15 @@ print("R1 = {:.1f} N ; R2 = {:.1f} N ; R3 = {:.1f} N".format(*reactions))
 |---|---|---|
 | Modéliser une liaison plane | appui : $Y$ ; pivot : $X, Y$ ; glissière : $Y, M$ ; encastrement : $X, Y, M$ | Ce que la notion représente |
 | Calculer un moment simplement | $M_O = \pm F \times d$, $d$ perpendiculaire à la ligne d'action | Les formules |
-| Changer de point de calcul | $M_B = M_A + (x_A - x_B)R_y - (y_A - y_B)R_x$ | Exercice 1 |
+| Calculer un couple de serrage | $M_O = -F \times d$, $d = OA \sin\theta$ si la force est inclinée | Exercice 1 |
+| Changer de point de calcul | $M_B = M_A + (x_A - x_B)R_y - (y_A - y_B)R_x$ | Exercice 2 |
 | Trouver l'effort d'un vérin | moments au centre de la pivot | Exemple travaillé |
-| Calculer les réactions d'une poutre | moments en un appui, puis résultante | Exercice 2 |
-| Savoir si la statique suffit | $h = r - 3p + m$ | Exercice 2 |
-| Répartir une charge sur trois appuis | moments autour de l'axe de deux appuis | Exercice 3 |
+| Calculer les réactions d'une poutre | moments en un appui, puis résultante | Exercice 3 |
+| Savoir si la statique suffit | $h = r - 3p + m$ | Exercice 3 |
+| Trouver les actions d'un encastrement | $X_A$, $Y_A$, puis $M_A$ par les moments en $A$ | Exercice 4 |
+| Calculer la tension d'un tirant | moments au centre de la pivot, l'action du tirant suit son axe | Exercice 5 |
+| Répartir une charge sur trois appuis | moments autour de l'axe de deux appuis | Exercice 6 |
+| Limiter la course d'une charge mobile | réactions affines en $x$, comparées à la limite des supports | Exercice 7 |
 
 # Ressources et liens
 

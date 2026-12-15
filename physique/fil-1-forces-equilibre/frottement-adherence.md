@@ -263,7 +263,71 @@ L'angle de frottement vaut donc $\varphi = 17°$. La masse de la pièce n'interv
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Faire glisser une pièce sur la table
+## Exercice 1 — Mesurer un coefficient de frottement
+
+**Difficulté : 1/5**
+
+**Énoncé.** On pose une pièce en laiton sur une tôle d'acier, puis on incline lentement la tôle. La pièce commence à glisser quand la tôle fait 22° avec l'horizontale.
+
+1. Calculer le coefficient de frottement $f$ entre le laiton et l'acier.
+2. Quel est l'angle de frottement $\varphi$ ?
+3. La pièce reste-t-elle immobile, posée dans une goulotte de même tôle inclinée de 18° ?
+
+**Solution**
+
+1. **Coefficient.** À la limite du glissement, $f = \tan 22° \approx 0{,}40$.
+2. **Angle de frottement.** $\varphi = 22°$, puisque $\tan\varphi = f$.
+3. **Goulotte.** 18° est inférieur à l'angle de frottement de 22° : la pièce reste immobile.
+
+::: demonstration
+
+**Données.** Angle de début de glissement $\alpha = 22°$ ; goulotte à 18°.
+
+**On cherche.** $f$, $\varphi$, puis l'état de la pièce dans la goulotte.
+
+**Raisonnement.** Démonstration directe : à la limite du glissement, $T = fN$ ; on projette le poids le long de la pente et perpendiculairement.
+
+**Étape 1, les projections.** Le long de la pente, $T = P\sin\alpha$ ; perpendiculairement, $N = P\cos\alpha$.
+
+**Étape 2, la limite.** Avec $T = fN$, le poids se simplifie :
+
+$$f = \frac{\sin 22°}{\cos 22°} = \tan 22° \approx 0{,}40$$
+
+**Étape 3, la goulotte.** La pièce tient tant que $\tan\alpha \leq f$ ; or $\tan 18° \approx 0{,}32 < 0{,}40$.
+
+**Conclusion.** $f \approx 0{,}40$, $\varphi = 22°$, et la pièce reste immobile dans la goulotte à 18°.
+
+:::
+
+```python run
+from math import radians, tan
+
+SLIP_ANGLE_DEG = 22
+CHUTE_ANGLE_DEG = 18
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+friction = tan(radians(SLIP_ANGLE_DEG))
+needed = tan(radians(CHUTE_ANGLE_DEG))
+print(f"f = tan {SLIP_ANGLE_DEG}° ≈ {fr(friction)}")
+print(f"goulotte : tan {CHUTE_ANGLE_DEG}° ≈ {fr(needed)}")
+print("la pièce tient" if needed <= friction else "la pièce glisse")
+```
+
+![Exercice 1 : tôle inclinée de 22°, la pièce en laiton commence à glisser ; f = tan 22° ≈ 0,40 ; dans une goulotte à 18°, angle inférieur à l'angle de frottement, la pièce reste immobile](img/frt-laiton.svg)
+
+**Sur le schéma.**
+
+- **À gauche, la tôle à 22°.** La réaction totale (verte) penche de 22° par rapport à la perpendiculaire : elle est sur le bord du cône.
+- **À droite, la goulotte à 18°.** La réaction ne penche que de 18° : elle reste dans le cône, la pièce tient.
+- **Interprétation.** Une pièce posée tient sur une pente tant que l'angle de la pente reste sous l'angle de frottement.
+
+## Exercice 2 — Faire glisser une pièce sur la table
+
+**Difficulté : 2/5**
 
 Une pièce de 20 kg repose sur une table horizontale. Le coefficient de frottement vaut $f = 0{,}3$.
 
@@ -352,7 +416,9 @@ for pulling_force in PULLING_FORCES:
 - **Flèche orange.** La réaction totale, somme de $N$ et de $T$, est couchée exactement sur le bord vert du cône de frottement.
 - **Interprétation.** Un newton de plus et elle devrait sortir du cône, ce qui est impossible : la pièce glisse.
 
-## Exercice 2 — Tirer une caisse avec une sangle inclinée
+## Exercice 3 — Tirer une caisse avec une sangle inclinée
+
+**Difficulté : 3/5**
 
 Un opérateur tire une caisse de 20 kg avec une sangle qui fait un angle $\theta$ au-dessus de l'horizontale ; $f = 0{,}3$.
 
@@ -514,7 +580,154 @@ print(f"sangle à {STRAP_FORCE} N : N = {normal_force:.1f} N, "
 - **Droite orange.** Les 100 N sont au-dessus de la courbe sur tout le graphe : de 0° à 60°, la caisse glisse.
 - **Interprétation.** Le gain du meilleur angle reste faible : ≈ 2,5 N sur ≈ 58,9 N.
 
-## Exercice 3 — Un bridage tenu par la seule friction (exercice pivot : montage d'usinage)
+## Exercice 4 — Monter ou retenir une caisse sur une rampe
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une caisse de 30 kg est posée sur une rampe inclinée de 20°. Le coefficient de frottement vaut $f = 0{,}25$. Un câble parallèle à la rampe la relie à un treuil.
+
+1. Sans le câble, la caisse glisserait-elle ?
+2. Quelle tension faut-il pour la faire monter à vitesse constante ?
+3. Quelle tension minimale suffit pour la retenir immobile ?
+
+**Solution**
+
+1. **Sans câble.** $\tan 20° \approx 0{,}36 > 0{,}25$ : la pente dépasse l'angle de frottement, la caisse glisserait.
+2. **Montée.** $P = 294{,}3$ N. Le frottement s'oppose à la montée, vers le bas de la pente : $T = P\sin 20° + fP\cos 20° \approx 100{,}7 + 69{,}1 = 169{,}8$ N.
+3. **Retenue.** Le frottement aide alors le câble, vers le haut de la pente : $T_{\min} = P\sin 20° - fP\cos 20° \approx 100{,}7 - 69{,}1 = 31{,}5$ N.
+
+::: demonstration
+
+**Données.** $m = 30$ kg ; $g = 9{,}81$ N/kg ; $\alpha = 20°$ ; $f = 0{,}25$.
+
+**On cherche.** La tension à la montée et la tension minimale de retenue.
+
+**Raisonnement.** Démonstration directe : on écrit l'équilibre sur deux axes liés à la rampe, avec le frottement à sa valeur limite $fN$ et dans le sens opposé au glissement, réel ou possible.
+
+**Étape 1, la réaction normale.** Perpendiculairement à la rampe :
+
+$$N = P\cos 20° = 294{,}3 \times 0{,}9397 \approx 276{,}6 \text{ N} \qquad fN \approx 69{,}1 \text{ N}$$
+
+**Étape 2, la montée.** Le câble compense la composante du poids et le frottement, tous deux vers le bas :
+
+$$T = P\sin 20° + fN \approx 100{,}7 + 69{,}1 = 169{,}8 \text{ N}$$
+
+**Étape 3, la retenue.** La caisse tend à descendre : le frottement est vers le haut, au plus $fN$. Il s'ajoute à la tension :
+
+$$T_{\min} = P\sin 20° - fN \approx 100{,}7 - 69{,}1 = 31{,}5 \text{ N}$$
+
+**Conclusion.** Il faut 169,8 N pour monter la caisse, mais 31,5 N suffisent pour la retenir.
+
+:::
+
+```python run
+from math import cos, radians, sin
+
+MASS_KG = 30
+GRAVITY = 9.81           # N/kg
+SLOPE_DEG = 20
+FRICTION = 0.25
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+weight = MASS_KG * GRAVITY
+along = weight * sin(radians(SLOPE_DEG))
+grip = FRICTION * weight * cos(radians(SLOPE_DEG))
+print(f"P sin α = {fr(along)} N, f N = {fr(grip)} N")
+print(f"montée : T = {fr(along + grip)} N")
+print(f"retenue : T min = {fr(along - grip)} N")
+```
+
+![Exercice 4 : caisse de 30 kg sur une rampe à 20°, f = 0,25 ; composante du poids le long de la pente 100,7 N, frottement limite 69,1 N ; tension 169,8 N pour monter, 31,5 N pour retenir](img/frt-rampe.svg)
+
+**Sur le schéma.**
+
+- **À gauche, la montée.** Le frottement rouge pointe vers le bas de la pente, avec la composante du poids : la tension orange compense les deux.
+- **À droite, la retenue.** Le frottement rouge pointe vers le haut et aide la tension, plus courte.
+- **Interprétation.** Le frottement change de sens avec le mouvement : retenir une charge coûte bien moins que la monter.
+
+## Exercice 5 — Une pièce qui glisse sur une goulotte
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une pièce de 10 kg est lâchée sans vitesse en haut d'une goulotte inclinée de 25°, longue de 2 m. Le coefficient de frottement vaut $f = 0{,}3$.
+
+1. Vérifier que la pièce glisse.
+2. Avec la deuxième loi de Newton, calculer son accélération.
+3. Calculer la durée de la descente et la vitesse en bas de la goulotte.
+4. Une pièce de 20 kg de même matière descendrait-elle plus vite ?
+
+**Solution**
+
+1. **Glissement.** $\tan 25° \approx 0{,}47 > 0{,}3$ : la pièce glisse.
+2. **Accélération.** Le long de la pente, $m\,a = P\sin 25° - fP\cos 25°$, soit $a = g(\sin 25° - f\cos 25°) \approx 1{,}48$ m/s².
+3. **Descente.** Départ arrêté : $d = \frac{1}{2}a\,t^2$ donne $t \approx 1{,}64$ s, puis $v = a\,t \approx 2{,}43$ m/s.
+4. **Masse.** Non : la masse se simplifie dans l'accélération, qui ne dépend que de $g$, de l'angle et de $f$.
+
+::: demonstration
+
+**Données.** $m = 10$ kg ; $g = 9{,}81$ N/kg ; $\alpha = 25°$ ; $f = 0{,}3$ ; longueur $d = 2$ m ; départ arrêté.
+
+**On cherche.** L'accélération, la durée de la descente et la vitesse finale.
+
+**Raisonnement.** Démonstration directe : la deuxième loi, projetée le long de la pente, avec le frottement de glissement $T = fN$ ; puis les équations du mouvement uniformément accéléré.
+
+**Étape 1, la réaction normale.** Perpendiculairement à la pente, il n'y a pas de mouvement : $N = mg\cos\alpha$.
+
+**Étape 2, la deuxième loi.** Le long de la pente, vers le bas :
+
+$$m\,a = mg\sin\alpha - f\,mg\cos\alpha$$
+
+On divise par $m$, non nul :
+
+$$a = g\,(\sin\alpha - f\cos\alpha) = 9{,}81 \times (0{,}4226 - 0{,}2719) \approx 1{,}48 \text{ m/s}^2$$
+
+**Étape 3, la durée.** Départ arrêté, $d = \frac{1}{2}a\,t^2$, donc :
+
+$$t = \sqrt{\frac{2\,d}{a}} = \sqrt{\frac{4}{1{,}48}} \approx 1{,}64 \text{ s}$$
+
+**Étape 4, la vitesse finale.** $v = a\,t \approx 1{,}48 \times 1{,}64 \approx 2{,}43$ m/s.
+
+**Conclusion.** La pièce descend en 1,64 s environ et arrive à 2,43 m/s, quelle que soit sa masse.
+
+:::
+
+```python run
+from math import cos, radians, sin, sqrt
+
+MASS_KG = 10
+GRAVITY = 9.81           # N/kg
+SLOPE_DEG = 25
+FRICTION = 0.3
+LENGTH_M = 2
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+slope = radians(SLOPE_DEG)
+acceleration = (MASS_KG * GRAVITY * sin(slope) - FRICTION * MASS_KG * GRAVITY * cos(slope)) / MASS_KG
+duration = sqrt(2 * LENGTH_M / acceleration)
+print(f"a = {fr(acceleration)} m/s²")
+print(f"durée : {fr(duration)} s, vitesse finale : {fr(acceleration * duration)} m/s")
+```
+
+![Exercice 5 : vitesse de la pièce dans la goulotte à 25°, f = 0,3 : droite v = 1,48 t, de 0 à 2,43 m/s en 1,64 s ; l'aire sous la droite vaut la longueur de la goulotte, 2 m](img/frt-goulotte.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** La vitesse croît régulièrement, $v \approx 1{,}48\,t$ : sa pente est l'accélération.
+- **Point orange.** La pièce sort de la goulotte à $t \approx 1{,}64$ s, à 2,43 m/s.
+- **Aire bleue.** Le triangle sous la droite a une aire de 2 m, la longueur parcourue.
+- **Interprétation.** Sans frottement, l'accélération vaudrait $g\sin 25° \approx 4{,}15$ m/s² : le frottement en retire près des deux tiers.
+
+## Exercice 6 — Un bridage tenu par la seule friction
+
+**Difficulté : 4/5**
 
 Une pièce de 4 kg est serrée sur la table d'une fraiseuse par une bride qui appuie avec 500 N. Il n'y a **pas de butée** : seule la friction retient la pièce.
 
@@ -663,6 +876,108 @@ print(f"serrage nécessaire pour une marge de {REQUIRED_MARGIN} "
 - **Barre rouge.** L'effort de 200 N dépasse la moitié : la marge tombe à ≈ 1,3.
 - **Interprétation.** Un frottement réel varie avec l'huile de coupe et les copeaux : on ne compte jamais sur lui seul pour un effort de coupe important.
 
+## Exercice 7 — Incliner une goulotte d'évacuation (exercice pivot : choisir l'angle)
+
+**Difficulté : 5/5**
+
+**Énoncé.** En sortie de tour, des bagues en acier descendent seules une goulotte de 1,5 m vers un bac. Elles doivent toujours glisser, sans arriver à plus de 2 m/s, sinon elles se marquent. Pour connaître le frottement, on a incliné huit fois une tôle de la goulotte ; les bagues ont commencé à glisser aux angles suivants : 16°, 17°, 18°, 17°, 16°, 19°, 17° et 18°.
+
+![Exercice 7 : goulotte de 1,5 m inclinée d'un angle α entre la sortie du tour et le bac ; les bagues doivent toujours glisser et arriver à 2 m/s au plus ; angles de glissement mesurés de 16° à 19°](img/frt-evacuation.svg)
+
+**Rappel.** [La moyenne et l'étendue](../../mathematiques/fil-4-statistiques/statistiques-descriptives.md) résument une série : la moyenne est la somme des valeurs divisée par leur nombre, l'étendue est l'écart entre la plus grande et la plus petite.
+
+**Rappel.** [La tangente d'un angle aigu](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) est le côté opposé divisé par le côté adjacent ; elle croît avec l'angle.
+
+1. Calculer la moyenne et l'étendue des angles mesurés. En déduire les coefficients de frottement extrêmes.
+2. Quel angle minimal garantit que toutes les bagues glissent ?
+3. Pour la bague la plus glissante, calculer la vitesse en bas de la goulotte à 20° puis à 24°.
+4. Choisir l'angle de la goulotte.
+
+**Solution**
+
+1. **Statistiques.** Moyenne 17,25°, étendue 3°. Les coefficients vont de $\tan 16° \approx 0{,}287$ à $\tan 19° \approx 0{,}344$.
+2. **Toujours glisser.** Il faut dépasser le plus grand angle de frottement, 19° : on prend au moins 20°.
+3. **Vitesse en bas.** Avec $f = 0{,}287$, $a = g(\sin\alpha - f\cos\alpha)$ et $v = \sqrt{2\,a\,d}$ : environ 1,46 m/s à 20°, mais 2,06 m/s à 24°, trop vite.
+4. **Choix.** La vitesse atteint 2 m/s vers 23,5° : l'angle doit rester entre 20° et 23,5°. À 22°, la bague la plus glissante arrive à 1,79 m/s.
+
+**Décision : incliner la goulotte à 22°, au milieu de la plage de 20° à 23,5°, qui garantit le glissement de toutes les bagues et une arrivée sous 2 m/s.**
+
+::: demonstration
+
+**Données.** Huit angles de glissement : 16, 17, 18, 17, 16, 19, 17 et 18° ; longueur $d = 1{,}5$ m ; vitesse limite 2 m/s ; $g = 9{,}81$ N/kg.
+
+**On cherche.** La plage d'angles où toutes les bagues glissent et arrivent sous 2 m/s.
+
+**Raisonnement.** Démonstration directe : chaque mesure donne un coefficient $f = \tan\alpha$ ; le glissement impose le plus grand $f$, la vitesse le plus petit.
+
+**Étape 1, la série.** La somme vaut 138°, donc la moyenne vaut $138 / 8 = 17{,}25°$ ; l'étendue vaut $19 - 16 = 3°$. Les coefficients extrêmes sont :
+
+$$f_{\min} = \tan 16° \approx 0{,}287 \qquad f_{\max} = \tan 19° \approx 0{,}344$$
+
+**Étape 2, le glissement.** Une bague glisse si $\tan\alpha > f$. La tangente croît avec l'angle, donc toutes glissent dès que $\alpha > 19°$.
+
+**Étape 3, l'accélération.** La deuxième loi le long de la pente donne, la masse se simplifiant :
+
+$$a = g\,(\sin\alpha - f_{\min}\cos\alpha)$$
+
+**Étape 4, la vitesse en bas.** Départ arrêté, $d = \frac{1}{2}a\,t^2$ et $v = a\,t$, donc $v^2 = 2\,a\,d$. À 20°, $a \approx 0{,}71$ m/s² :
+
+$$v = \sqrt{2 \times 0{,}71 \times 1{,}5} \approx 1{,}46 \text{ m/s}$$
+
+À 24°, $a \approx 1{,}42$ m/s² et $v \approx 2{,}06$ m/s. La condition $v \leq 2$ impose $a \leq 4 / 3$ m/s², atteint vers 23,5°.
+
+**Conclusion.** L'angle doit rester entre 20° et 23,5° ; à 22°, la bague la plus glissante arrive à 1,79 m/s.
+
+:::
+
+```python run
+from math import atan, cos, degrees, radians, sin, sqrt, tan
+from statistics import mean
+
+SLIP_ANGLES_DEG = (16, 17, 18, 17, 16, 19, 17, 18)
+GRAVITY = 9.81           # N/kg
+LENGTH_M = 1.5
+SPEED_LIMIT = 2          # m/s
+TRIAL_ANGLES_DEG = (20, 22, 24)
+UPPER_SEARCH_DEG = 45
+SEARCH_STEPS = 60
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def exit_speed(angle_deg, friction):
+    slope = radians(angle_deg)
+    return sqrt(2 * GRAVITY * (sin(slope) - friction * cos(slope)) * LENGTH_M)
+
+
+f_min = tan(radians(min(SLIP_ANGLES_DEG)))
+f_max = tan(radians(max(SLIP_ANGLES_DEG)))
+print(f"moyenne {fr(mean(SLIP_ANGLES_DEG))}°, étendue {max(SLIP_ANGLES_DEG) - min(SLIP_ANGLES_DEG)}°")
+print(f"f de {fr(f_min, 3)} à {fr(f_max, 3)}, glissement au-delà de {fr(degrees(atan(f_max)), 0)}°")
+for angle in TRIAL_ANGLES_DEG:
+    print(f"à {angle}° : v = {fr(exit_speed(angle, f_min))} m/s")
+low, high = max(SLIP_ANGLES_DEG), UPPER_SEARCH_DEG
+for _ in range(SEARCH_STEPS):
+    middle = (low + high) / 2
+    if exit_speed(middle, f_min) <= SPEED_LIMIT:
+        low = middle
+    else:
+        high = middle
+print(f"angle maximal : {fr(low, 1)}°")
+```
+
+![Exercice 7 : vitesse d'arrivée de la bague la plus glissante, f = 0,287, selon l'angle de la goulotte ; nulle à 16°, 1,46 m/s à 20°, 1,79 m/s à 22°, 2 m/s vers 23,5°, 2,06 m/s à 24° ; plage verte de 20° à 23,5°](img/frt-evacuation-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** C'est la vitesse d'arrivée de la bague la plus glissante selon l'angle de la goulotte.
+- **Tirets rouges.** La limite de 2 m/s, franchie vers 23,5°.
+- **Bande grise.** De 16° à 19°, certaines bagues restent bloquées.
+- **Bande verte.** De 20° à 23,5°, toutes les bagues glissent et arrivent sous 2 m/s ; le point orange marque le choix de 22°.
+- **Interprétation.** La dispersion des mesures fixe le bas de la plage, la bague la plus glissante en fixe le haut.
+
 # Ce qu'il faut retenir
 
 - La composante tangentielle de la réaction s'adapte à l'équilibre jusqu'à une valeur limite proportionnelle à la composante normale.
@@ -681,9 +996,13 @@ print(f"serrage nécessaire pour une marge de {REQUIRED_MARGIN} "
 | Savoir si une pièce glisse | comparer le frottement demandé à $fN$ | Les formules |
 | Relier $f$ et un angle | $\tan\varphi = f$ | Les formules |
 | Mesurer $f$ | incliner jusqu'au glissement : $f = \tan\alpha$ | Exemple travaillé |
-| Trouver la force pour faire glisser | $F_{\min} = fN$ (traction horizontale) | Exercice 1 |
-| Traiter une traction inclinée | $N = P - F\sin\theta$, puis $F\cos\theta = fN$ | Exercice 2 |
-| Vérifier un bridage par friction | somme des $fN$ de chaque contact ≥ 2 × effort | Exercice 3 |
+| Mesurer $f$ par l'angle de glissement | $f = \tan\alpha$, la pièce tient si $\tan\alpha \leq f$ | Exercice 1 |
+| Trouver la force pour faire glisser | $F_{\min} = fN$ (traction horizontale) | Exercice 2 |
+| Traiter une traction inclinée | $N = P - F\sin\theta$, puis $F\cos\theta = fN$ | Exercice 3 |
+| Monter ou retenir une charge sur une pente | $T = P\sin\alpha \pm fP\cos\alpha$ | Exercice 4 |
+| Calculer l'accélération d'une pièce qui glisse | $a = g(\sin\alpha - f\cos\alpha)$ | Exercice 5 |
+| Vérifier un bridage par friction | somme des $fN$ de chaque contact ≥ 2 × effort | Exercice 6 |
+| Choisir l'angle d'une goulotte | $\tan\alpha > f_{\max}$ et $v = \sqrt{2ad}$ sous la limite | Exercice 7 |
 
 # Ressources et liens
 
