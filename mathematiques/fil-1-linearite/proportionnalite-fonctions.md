@@ -216,6 +216,8 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ## Exercice 1 — Échelles de plans
 
+**Difficulté : 1/5**
+
 1. Une pièce de 240 mm est dessinée à l'échelle 1:2,5. Quelle est sa longueur sur le plan ? Et à l'échelle 1:5 ?
 2. Sur un plan à l'échelle 1:10, un trou mesure 6 mm. Quel est son diamètre réel ?
 
@@ -279,6 +281,8 @@ print(f"échelle 1:10 : trou réel = {6 / k10:.0f} mm, vérification {6 / k10 * 
 
 ## Exercice 2 — Évolution du prix de l'acier
 
+**Difficulté : 2/5**
+
 L'acier d'un atelier coûte 1,20 €/kg. Il augmente de 8 % une première année, de 8 % la deuxième, puis baisse de 10 % la troisième.
 
 1. Calculer le prix après chaque année.
@@ -340,7 +344,241 @@ print(f"coefficient global {c:.5f}, soit {100 * (c - 1):+.2f} %")
 - **Trait gris.** L'addition des pourcentages donnerait $1{,}200 \times 1{,}06 = 1{,}272$ €/kg, au-dessus du vrai prix final.
 - **Interprétation.** Des pourcentages successifs se multiplient, ils ne s'additionnent pas.
 
-## Exercice 3 — Choisir un fournisseur pour une série (exercice pivot : industrialisation)
+## Exercice 3 — Masse des barres en stock
+
+**Difficulté : 2/5**
+
+Le magasin de l'atelier pèse des barres plates d'acier de même section :
+
+| Longueur $L$ (m) | 0,5 | 1,2 | 2 | 3 |
+|---|---|---|---|---|
+| Masse $m$ (kg) | 3,1 | 7,44 | 12,4 | 18,6 |
+
+1. Montrer que la masse est proportionnelle à la longueur et donner le coefficient de proportionnalité.
+2. Quelle est la masse d'une barre de 4,5 m ?
+3. Le palan du poste de sciage soulève au plus 50 kg. Quelle longueur de barre peut-il soulever au maximum ?
+
+**Solution**
+
+1. **On calcule le quotient $\dfrac{m}{L}$ de chaque colonne.**
+
+   $$\frac{3{,}1}{0{,}5} = 6{,}2 \qquad \frac{7{,}44}{1{,}2} = 6{,}2 \qquad \frac{12{,}4}{2} = 6{,}2 \qquad \frac{18{,}6}{3} = 6{,}2$$
+
+   Le quotient est toujours le même : la masse est proportionnelle à la longueur, de coefficient $k = 6{,}2$ kg par mètre.
+
+2. **Du mètre au kilogramme, on multiplie par $k$.**
+
+   $$m = 6{,}2 \times 4{,}5 = 27{,}9 \text{ kg}$$
+
+3. **Du kilogramme au mètre, on divise par $k$.**
+
+   $$L = \frac{50}{6{,}2} \approx 8{,}06 \text{ m}$$
+
+   Le palan soulève une barre d'au plus 8 m environ. Vérification : $6{,}2 \times 8 = 49{,}6$ kg, sous la limite ✓.
+
+::: demonstration
+
+**Données.** Le tableau des longueurs et des masses ; la limite de 50 kg du palan.
+
+**On cherche.** Le coefficient de proportionnalité, la masse d'une barre de 4,5 m et la longueur la plus grande que le palan soulève.
+
+**Raisonnement.** Démonstration directe : un tableau est de proportionnalité quand tous les quotients $\dfrac{m}{L}$ sont égaux ; ce quotient est le coefficient $k$, puis $m = k\,L$ et $L = \dfrac{m}{k}$.
+
+**Étape 1.** On calcule les quatre quotients :
+
+$$\frac{3{,}1}{0{,}5} = \frac{7{,}44}{1{,}2} = \frac{12{,}4}{2} = \frac{18{,}6}{3} = 6{,}2$$
+
+Ils sont égaux, donc $m = 6{,}2\,L$.
+
+**Étape 2.** Pour $L = 4{,}5$ m :
+
+$$m = 6{,}2 \times 4{,}5 = 27{,}9$$
+
+**Étape 3.** Le palan supporte la barre tant que $6{,}2\,L \leqslant 50$, c'est-à-dire tant que
+
+$$L \leqslant \frac{50}{6{,}2} \approx 8{,}06$$
+
+**Conclusion.** La masse est proportionnelle à la longueur, de coefficient 6,2 kg/m ; une barre de 4,5 m pèse 27,9 kg ; le palan soulève une barre d'au plus 8,06 m environ.
+
+:::
+
+```python run
+longueurs = [0.5, 1.2, 2, 3]
+masses = [3.1, 7.44, 12.4, 18.6]
+quotients = [round(m / L, 3) for L, m in zip(longueurs, masses)]
+print("quotients m / L :", quotients)
+k = quotients[0]
+print(f"barre de 4,5 m : {k * 4.5:.1f} kg")
+print(f"longueur maximale pour 50 kg : {50 / k:.2f} m")
+```
+
+![La droite m = 6,2 × L passe par l'origine et par les quatre points du tableau ; le point (4,5 ; 27,9) ; la limite de 50 kg du palan est atteinte pour L ≈ 8,06 m](img/prop-graphe-ex3.svg)
+
+**Sur le graphe.**
+
+- **Points bleus.** Les quatre colonnes du tableau sont alignées sur une droite qui passe par l'origine : c'est le signe de la proportionnalité.
+- **Lecture.** Pour $L = 4{,}5$ m, la droite donne $m = 27{,}9$ kg.
+- **Lecture à l'envers.** La ligne orange des 50 kg coupe la droite à l'abscisse $50 \div 6{,}2 \approx 8{,}06$ m.
+- **Interprétation.** Connaître $k$ suffit pour passer de la longueur à la masse, et de la masse à la longueur.
+
+## Exercice 4 — Retrouver un devis à partir de deux commandes
+
+**Difficulté : 3/5**
+
+Un sous-traitant usine des brides. Il a facturé 650 € pour une commande de 50 brides, puis 1 210 € pour 120 brides. Son prix suit une fonction affine $C(n) = a\,n + b$ du nombre $n$ de brides.
+
+1. Calculer le coefficient directeur $a$. Que représente-t-il ?
+2. Calculer l'ordonnée à l'origine $b$. Que représente-t-elle ?
+3. Combien coûteront 200 brides ? Quel est alors le prix de revient d'une bride ?
+
+**Solution**
+
+1. **Le coefficient directeur est l'accroissement du coût divisé par l'accroissement du nombre de pièces.**
+
+   $$a = \frac{1\,210 - 650}{120 - 50} = \frac{560}{70} = 8$$
+
+   Chaque bride de plus coûte 8 € : c'est le coût par pièce.
+
+2. **On remplace dans une des deux commandes.** Avec $C(50) = 650$ :
+
+   $$8 \times 50 + b = 650 \qquad \text{donc} \qquad b = 650 - 400 = 250$$
+
+   Les 250 € sont les frais fixes de la commande (réglage de la machine, programme), payés même pour une seule bride. Vérification : $C(120) = 960 + 250 = 1\,210$ ✓.
+
+3. **On applique la fonction.**
+
+   $$C(200) = 8 \times 200 + 250 = 1\,850 \text{ €}$$
+
+   Le prix de revient d'une bride vaut
+
+   $$\frac{1\,850}{200} = 9{,}25 \text{ €}$$
+
+   contre $650 \div 50 = 13$ € pour la première commande : les frais fixes se partagent sur plus de pièces.
+
+::: demonstration
+
+**Données.** $C(50) = 650$ et $C(120) = 1\,210$, avec $C(n) = a\,n + b$.
+
+**On cherche.** Les nombres $a$ et $b$, puis $C(200)$ et le prix d'une bride.
+
+**Raisonnement.** Démonstration directe : on soustrait les deux égalités pour éliminer $b$, puis on remplace $a$ dans l'une d'elles.
+
+**Étape 1.** On écrit les deux commandes :
+
+$$50\,a + b = 650 \qquad 120\,a + b = 1\,210$$
+
+**Étape 2.** On soustrait la première égalité de la seconde ; $b$ disparaît :
+
+$$70\,a = 560 \qquad \text{donc} \qquad a = 8$$
+
+**Étape 3.** On remplace $a$ par 8 dans la première égalité :
+
+$$400 + b = 650 \qquad \text{donc} \qquad b = 250$$
+
+**Étape 4.** On calcule $C(200) = 8 \times 200 + 250 = 1\,850$, puis le prix d'une bride :
+
+$$\frac{1\,850}{200} = 9{,}25$$
+
+**Conclusion.** $C(n) = 8\,n + 250$ : 8 € par bride et 250 € de frais fixes ; 200 brides coûtent 1 850 €, soit 9,25 € par bride.
+
+:::
+
+```python run
+n1, c1 = 50, 650
+n2, c2 = 120, 1210
+a = (c2 - c1) / (n2 - n1)
+b = c1 - a * n1
+print(f"a = {a:.0f} € par bride, b = {b:.0f} € de frais fixes")
+print(f"vérification : C(120) = {a * 120 + b:.0f} €")
+c200 = a * 200 + b
+print(f"C(200) = {c200:.0f} €, soit {c200 / 200:.2f} € par bride")
+```
+
+![La droite C(n) = 8 n + 250 passe par (50 ; 650) et (120 ; 1 210), coupe l'axe vertical en 250 € et passe par (200 ; 1 850)](img/prop-graphe-ex4.svg)
+
+**Sur le graphe.**
+
+- **Deux points.** Les deux commandes, (50 ; 650) et (120 ; 1 210), suffisent à tracer la droite.
+- **Pente.** Entre les deux points, on avance de 70 brides et on monte de 560 € : 8 € par bride.
+- **Ordonnée à l'origine.** La droite coupe l'axe vertical en 250 € : ce sont les frais fixes.
+- **Interprétation.** Le point (200 ; 1 850) se lit sur le prolongement de la droite, tant que le tarif ne change pas.
+
+## Exercice 5 — Remise, puis TVA
+
+**Difficulté : 3/5**
+
+Un fournisseur d'outils accorde une remise de 15 % sur son prix catalogue hors taxe. Après remise, une fraise carbure coûte 51 € hors taxe.
+
+1. Quel était le prix catalogue de la fraise ?
+2. On ajoute ensuite la TVA de 20 %. Quel est le prix payé toutes taxes comprises ?
+3. Un collègue affirme : « −15 % puis +20 %, cela fait +5 % sur le prix catalogue. » A-t-il raison ?
+
+**Solution**
+
+1. **On divise par le coefficient de la remise.** Une baisse de 15 % multiplie le prix par 0,85 :
+
+   $$\text{prix catalogue} = \frac{51}{0{,}85} = 60 \text{ €}$$
+
+   Vérification : $60 \times 0{,}85 = 51$ ✓.
+
+2. **On multiplie par le coefficient de la TVA.**
+
+   $$51 \times 1{,}2 = 61{,}20 \text{ €}$$
+
+3. **On multiplie les coefficients.**
+
+   $$0{,}85 \times 1{,}2 = 1{,}02$$
+
+   Le prix final vaut 1,02 fois le prix catalogue : la hausse est de **2 %**, et non de 5 %. Vérification : $60 \times 1{,}02 = 61{,}20$ ✓.
+
+::: demonstration
+
+**Données.** Remise de 15 %, prix après remise 51 €, TVA de 20 %.
+
+**On cherche.** Le prix catalogue, le prix toutes taxes comprises et l'évolution totale.
+
+**Raisonnement.** Démonstration directe : une évolution de $t\,\%$ multiplie par $1 + \dfrac{t}{100}$ ; on divise par ce coefficient pour revenir en arrière, et les coefficients successifs se multiplient.
+
+**Étape 1.** Le coefficient de la remise est $1 - 0{,}15 = 0{,}85$. Si $x$ est le prix catalogue :
+
+$$0{,}85\,x = 51 \qquad \text{donc} \qquad x = \frac{51}{0{,}85} = 60$$
+
+**Étape 2.** Le coefficient de la TVA est $1 + 0{,}20 = 1{,}2$ :
+
+$$51 \times 1{,}2 = 61{,}2$$
+
+**Étape 3.** Le coefficient global est le produit des deux coefficients :
+
+$$0{,}85 \times 1{,}2 = 1{,}02$$
+
+il correspond à une hausse de $(1{,}02 - 1) \times 100 = 2\,\%$.
+
+**Conclusion.** Le prix catalogue était de 60 € ; le prix payé est de 61,20 € ; l'évolution totale est de +2 %, le collègue se trompe.
+
+:::
+
+```python run
+apres_remise = 51
+catalogue = apres_remise / 0.85
+ttc = apres_remise * 1.2
+print(f"prix catalogue : {catalogue:.2f} €")
+print(f"prix TTC : {ttc:.2f} €")
+c = 0.85 * 1.2
+print(f"coefficient global {c:.2f}, soit {100 * (c - 1):+.0f} %")
+```
+
+![Les droites y = 0,85 x (après remise) et y = 1,02 x (prix TTC) comparées à y = x ; pour un prix catalogue de 60 €, on lit 51 € après remise et 61,20 € TTC](img/prop-graphe-ex5.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** Le prix après remise, $y = 0{,}85\,x$ : elle passe par (60 ; 51).
+- **Lecture à l'envers.** Partir de 51 € sur l'axe vertical et rejoindre la droite bleue ramène au prix catalogue de 60 €.
+- **Droite violette.** Le prix toutes taxes comprises, $y = 1{,}02\,x$, presque confondue avec $y = x$ : on ne paie que 2 % de plus que le prix catalogue.
+- **Interprétation.** Une remise puis une hausse se composent en multipliant leurs coefficients.
+
+## Exercice 6 — Choisir un fournisseur pour une série
+
+**Difficulté : 4/5**
 
 **Énoncé.** Une pièce plastique doit être injectée. Deux fournisseurs répondent :
 
@@ -420,7 +658,7 @@ print("A moins cher à partir de", premier, "pièces")
 print("20 000 pièces :", CA(20_000), "€ (A) contre", CB(20_000), "€ (B)")
 ```
 
-![Les deux droites de coût CA(n) = 2,4 n + 12 000 et CB(n) = 3,1 n + 4 000 pour n de 0 à 22 000 : elles se croisent en n ≈ 11 429 ; à 5000 pièces, B est en dessous (19 500 contre 24 000 €) ; à 20 000, A est en dessous (60 000 contre 66 000 €)](img/prop-graphe-ex3.svg)
+![Les deux droites de coût CA(n) = 2,4 n + 12 000 et CB(n) = 3,1 n + 4 000 pour n de 0 à 22 000 : elles se croisent en n ≈ 11 429 ; à 5000 pièces, B est en dessous (19 500 contre 24 000 €) ; à 20 000, A est en dessous (60 000 contre 66 000 €)](img/prop-graphe-ex6.svg)
 
 **Sur le graphe.**
 
@@ -430,6 +668,118 @@ print("20 000 pièces :", CA(20_000), "€ (A) contre", CB(20_000), "€ (B)")
 - **Interprétation.** À gauche, B est en dessous : bon choix pour les petites séries. À droite, A passe en dessous et l'écart grandit de $3{,}10 - 2{,}40 = 0{,}70$ € par pièce.
 
 **Choisir un procédé, c'est comparer deux droites : la part fixe pèse sur les petites séries, le coût unitaire sur les grandes.**
+
+## Exercice 7 — Goussets découpés au laser (exercice pivot : chiffrage d'une découpe)
+
+**Difficulté : 5/5**
+
+Un gousset est un renfort en forme de triangle rectangle, soudé dans l'angle d'un bâti. Sur le plan à l'échelle 1:5, les côtés de son angle droit mesurent $AB = 60$ mm et $AC = 80$ mm. L'atelier découpe les goussets au laser, qui suit tout le contour du triangle.
+
+![1. Le gousset sur le plan à l'échelle 1:5 : triangle rectangle en A, AB = 60 mm, AC = 80 mm, hypoténuse BC à trouver. 2. Les deux offres : laser de l'atelier, 15 € de mise en route par série et 0,90 € par mètre découpé ; sous-traitant, 1,50 € par gousset sans frais fixes](img/prop-gousset.svg)
+
+1. Calculer les longueurs réelles de $AB$ et $AC$.
+2. Calculer la longueur réelle de l'hypoténuse $BC$, puis la longueur de découpe d'un gousset, en mètres.
+3. Écrire le coût $L(n)$ de la découpe laser d'une série de $n$ goussets, puis le coût $S(n)$ chez le sous-traitant.
+4. À partir de combien de goussets la découpe laser est-elle la moins chère ? Que choisir pour une série de 100 goussets ?
+
+**Rappel.** Dans un triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés : dans le triangle $ABC$ rectangle en $A$, $BC^2 = AB^2 + AC^2$ (théorème de Pythagore, voir le cours [Pythagore et contrôle d'équerre](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md)).
+
+**Solution**
+
+1. **Du plan au réel, on divise par $k = 0{,}2$ (échelle 1:5).**
+
+   $$AB = \frac{60}{0{,}2} = 300 \text{ mm} \qquad AC = \frac{80}{0{,}2} = 400 \text{ mm}$$
+
+2. **Pythagore donne l'hypoténuse.**
+
+   $$BC^2 = 300^2 + 400^2 = 90\,000 + 160\,000 = 250\,000$$
+
+   $$BC = \sqrt{250\,000} = 500 \text{ mm}$$
+
+   La découpe suit le contour : $300 + 400 + 500 = 1\,200$ mm, soit **1,2 m** par gousset.
+
+3. **Deux fonctions.** Le laser coûte $0{,}90 \times 1{,}2 = 1{,}08$ € par gousset, plus 15 € par série :
+
+   $$L(n) = 1{,}08\,n + 15 \qquad S(n) = 1{,}5\,n$$
+
+   $L$ est affine, $S$ est linéaire.
+
+4. **On résout $L(n) < S(n)$.**
+
+   $$1{,}08\,n + 15 < 1{,}5\,n$$
+
+   $$15 < 0{,}42\,n$$
+
+   $$n > \frac{15}{0{,}42} \approx 35{,}7$$
+
+   Le laser est moins cher **à partir de 36 goussets**. Pour 100 goussets : $L(100) = 123$ € contre $S(100) = 150$ € : **on découpe au laser**, et on économise 27 €.
+
+::: demonstration
+
+**Données.** Plan à l'échelle 1:5 ; $AB = 60$ mm et $AC = 80$ mm sur le plan ; triangle rectangle en $A$ ; laser à 15 € par série et 0,90 € par mètre ; sous-traitant à 1,50 € par gousset.
+
+**On cherche.** Les côtés réels, la longueur de découpe, les fonctions de coût et la quantité à partir de laquelle le laser est le moins cher.
+
+**Raisonnement.** Démonstration directe en trois temps : l'échelle donne les côtés réels, le théorème de Pythagore donne l'hypoténuse, puis on compare une fonction affine et une fonction linéaire en résolvant une inéquation.
+
+**Étape 1.** À l'échelle 1:5, le coefficient vaut $k = 0{,}2$ ; du plan au réel on divise par $k$ :
+
+$$AB = \frac{60}{0{,}2} = 300 \qquad AC = \frac{80}{0{,}2} = 400$$
+
+**Étape 2.** Le triangle est rectangle en $A$, donc d'après le théorème de Pythagore :
+
+$$BC^2 = AB^2 + AC^2 = 90\,000 + 160\,000 = 250\,000$$
+
+$BC$ est une longueur, donc positive : $BC = 500$ mm. Le contour mesure $300 + 400 + 500 = 1\,200$ mm, soit 1,2 m.
+
+**Étape 3.** Un gousset coûte $0{,}90 \times 1{,}2 = 1{,}08$ € de découpe, et la série 15 € de mise en route :
+
+$$L(n) = 1{,}08\,n + 15 \qquad S(n) = 1{,}5\,n$$
+
+**Étape 4.** On résout $L(n) < S(n)$. On soustrait $1{,}08\,n$ aux deux membres, puis on divise par $0{,}42$, qui est positif, donc le sens de l'inégalité ne change pas :
+
+$$15 < 0{,}42\,n \qquad \text{donc} \qquad n > \frac{15}{0{,}42} \approx 35{,}7$$
+
+$n$ est un nombre entier, donc le laser est moins cher dès $n = 36$.
+
+**Étape 5.** Pour $n = 100$ :
+
+$$L(100) = 108 + 15 = 123 \qquad S(100) = 150$$
+
+**Conclusion.** Un gousset réel mesure 300 mm sur 400 mm, avec une hypoténuse de 500 mm et 1,2 m de découpe ; le laser coûte $L(n) = 1{,}08\,n + 15$ et devient moins cher que le sous-traitant à partir de 36 goussets ; pour 100 goussets, on choisit le laser (123 € contre 150 €).
+
+:::
+
+```python run
+import math
+k = 1 / 5
+ab, ac = 60 / k, 80 / k
+bc = math.sqrt(ab ** 2 + ac ** 2)
+contour = (ab + ac + bc) / 1000
+print(f"AB = {ab:.0f} mm, AC = {ac:.0f} mm, BC = {bc:.0f} mm, contour = {contour:.1f} m")
+def laser(n):
+    return 0.90 * contour * n + 15
+
+
+def sous_traitant(n):
+    return 1.5 * n
+
+
+premier = next(n for n in range(1, 200) if laser(n) < sous_traitant(n))
+print(f"égalité pour n = {15 / (1.5 - 0.90 * contour):.1f} ; laser moins cher dès {premier} goussets")
+print(f"100 goussets : laser {laser(100):.0f} €, sous-traitant {sous_traitant(100):.0f} €")
+```
+
+![Les droites L(n) = 1,08 n + 15 (laser) et S(n) = 1,5 n (sous-traitant) se croisent en n ≈ 35,7 ; à 100 goussets, le laser coûte 123 € et le sous-traitant 150 €](img/prop-graphe-ex7.svg)
+
+**Sur le graphe.**
+
+- **Droite orange.** Le sous-traitant, $S(n) = 1{,}5\,n$ : une droite qui passe par l'origine, car il n'a pas de frais fixes.
+- **Droite bleue.** Le laser part de 15 € (la mise en route), mais monte moins vite : 1,08 € par gousset.
+- **Croisement.** Les deux droites se coupent en $n \approx 35{,}7$ : c'est la résolution graphique de $L(n) = S(n)$.
+- **Interprétation.** À droite du croisement, la droite du laser est en dessous : à 100 goussets, l'écart vaut $150 - 123 = 27$ €.
+
+**Chiffrer une pièce, c'est enchaîner les outils : l'échelle donne les cotes, Pythagore la longueur de découpe, et deux droites le bon fournisseur.**
 
 # Ce qu'il faut retenir
 
@@ -450,9 +800,12 @@ print("20 000 pièces :", CA(20_000), "€ (A) contre", CB(20_000), "€ (B)")
 | Passer du réel au plan, et retour | $y = kx$ et $x = \frac{y}{k}$ | Exercice 1 |
 | Écrire un coût de série | $C(n) = an + b$ | Exemple travaillé |
 | Retrouver une quantité pour un coût | résoudre $an + b = c$ | Exemple travaillé |
-| Calculer un prix de revient | $\frac{C(n)}{n}$ | Exemple travaillé, exercice 3 |
+| Calculer un prix de revient | $\frac{C(n)}{n}$ | Exemple travaillé, exercices 4 et 6 |
 | Composer des pourcentages | multiplier les coefficients $1 + \frac{t}{100}$ | Exercice 2 |
-| Comparer deux procédés | résoudre $C_A(n) = C_B(n)$, lire le graphique | Exercice 3 |
+| Reconnaître la proportionnalité | quotients $\frac{y}{x}$ tous égaux | Exercice 3 |
+| Retrouver une fonction affine | $a = \frac{y_2 - y_1}{x_2 - x_1}$, puis $b = y_1 - a\,x_1$ | Exercice 4 |
+| Revenir avant une remise | diviser par le coefficient $1 - \frac{t}{100}$ | Exercice 5 |
+| Comparer deux procédés | résoudre $C_A(n) = C_B(n)$, lire le graphique | Exercices 6 et 7 |
 
 # Ressources et liens
 
