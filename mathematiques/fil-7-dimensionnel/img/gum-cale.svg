@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : quatre mesures d&#x27;une cale, 25,003 ; 25,001 ; 25,004 ; 25,000 mm ; moyenne 25,002 mm ; écart type s ≈ 1,83 µm ; incertitude de la moyenne u = s / 2 ≈ 0,91 µm</title>
+<rect x="1" y="1" width="858" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="110.0" y1="350.0" x2="560.0" y2="350.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="303.3" x2="560.0" y2="303.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="256.7" x2="560.0" y2="256.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="210.0" x2="560.0" y2="210.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="163.3" x2="560.0" y2="163.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="116.7" x2="560.0" y2="116.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="70.0" x2="560.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="106.0" y1="350.0" x2="574.0" y2="350.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="354.0" x2="110.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576.0" y="355.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">mesure</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="64.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">µm au-dessus de 25 mm</text>
+<line x1="200.0" y1="347.0" x2="200.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="290.0" y1="347.0" x2="290.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="380.0" y1="347.0" x2="380.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<line x1="470.0" y1="347.0" x2="470.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="107.0" y1="350.0" x2="113.0" y2="350.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="354.0" font-size="12" fill="#374151" text-anchor="end">−1</text>
+<line x1="107.0" y1="303.3" x2="113.0" y2="303.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="307.3" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="107.0" y1="256.7" x2="113.0" y2="256.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="260.7" font-size="12" fill="#374151" text-anchor="end">1</text>
+<line x1="107.0" y1="210.0" x2="113.0" y2="210.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="214.0" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="107.0" y1="163.3" x2="113.0" y2="163.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="167.3" font-size="12" fill="#374151" text-anchor="end">3</text>
+<line x1="107.0" y1="116.7" x2="113.0" y2="116.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="120.7" font-size="12" fill="#374151" text-anchor="end">4</text>
+<line x1="107.0" y1="70.0" x2="113.0" y2="70.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="74.0" font-size="12" fill="#374151" text-anchor="end">5</text>
+<line x1="110.0" y1="210.0" x2="560.0" y2="210.0" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="123.5" y="202.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">moyenne 25,002</text>
+<circle cx="200.0" cy="163.3" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="155.3" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">25,003</text>
+<circle cx="290.0" cy="256.7" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="248.7" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">25,001</text>
+<circle cx="380.0" cy="116.7" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="108.7" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">25,004</text>
+<circle cx="470.0" cy="303.3" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="295.3" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">25,000</text>
+<rect x="646" y="124.8" width="28" height="170.4" fill="#7c3aed" fill-opacity="0.18" stroke="#7c3aed" stroke-width="1.5"/>
+<rect x="690" y="167.4" width="28" height="85.2" fill="#7c3aed" fill-opacity="0.6" stroke="#7c3aed" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="114.8" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">± s ≈ 1,83</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="732.0" y="171.4" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">± u ≈ 0,91</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : quatre mesures d&#x27;une cale</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">écarts 1 ; −1 ; 2 ; −2 µm ; s = √(10 / 3) ≈ 1,83 µm ; u = s / √4 ≈ 0,91 µm</text>
+</svg>

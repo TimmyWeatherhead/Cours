@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : bague Ø 80 H7 en acier mesurée à 26 °C ; à chaud l&#x27;alésage est plus grand ; la correction ramène la mesure à 20 °C ; tolérance de 80,000 à 80,030 mm ; mesure brute 80,0332 mm, au-dessus de la limite</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : bague Ø 80 H7 mesurée à 26 °C</text>
+<circle cx="230" cy="180" r="110" fill="#6b7280" fill-opacity="0.15" stroke="#1f2937" stroke-width="2"/>
+<circle cx="230" cy="180" r="72" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<line x1="158.0" y1="180.0" x2="302.0" y2="180.0" stroke="#dc2626" stroke-width="1.8" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="172.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">Ø</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="318.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">à 26 °C : 80,0332 mm</text>
+<circle cx="640" cy="180" r="110" fill="#6b7280" fill-opacity="0.15" stroke="#1f2937" stroke-width="2"/>
+<circle cx="640" cy="180" r="66" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<line x1="574.0" y1="180.0" x2="706.0" y2="180.0" stroke="#2563eb" stroke-width="1.8" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="172.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Ø</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="318.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">à 20 °C : 80,0277 mm</text>
+<line x1="370.0" y1="180.0" x2="500.0" y2="180.0" stroke="#ea580c" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="435.0" y="168.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">− 5,52 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="435.0" y="206.0" font-size="12" fill="#ea580c" text-anchor="middle">dilatation retirée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="346.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">tolérance à 20 °C : 80,000 à 80,030 mm (écarts très agrandis)</text>
+</svg>
