@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Jointure de machines_cnc et ordres_fabrication sur o.machine_id = m.id : 4 paires, la machine 4 sans ordre, l'ordre 105 sans machine ; INNER JOIN 4 lignes, LEFT JOIN 5, RIGHT JOIN 5, FULL JOIN 6</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Qui correspond à qui ? Condition ON o.machine_id = m.id</text>
+<rect x="60" y="60" width="270" height="30" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="195" y="80" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">machines_cnc (m)</text>
+<rect x="60" y="90" width="50" height="30" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="85.0" y="110" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">id</text>
+<rect x="110" y="90" width="150" height="30" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="110" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">nom</text>
+<rect x="260" y="90" width="70" height="30" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="295.0" y="110" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">atelier</text>
+<rect x="60" y="120" width="50" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="85.0" y="140" font-size="12" fill="#1f2937" text-anchor="middle">1</text>
+<rect x="110" y="120" width="150" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="140" font-size="12" fill="#1f2937" text-anchor="middle">Tour T1</text>
+<rect x="260" y="120" width="70" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="295.0" y="140" font-size="12" fill="#1f2937" text-anchor="middle">A</text>
+<rect x="60" y="150" width="50" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="85.0" y="170" font-size="12" fill="#1f2937" text-anchor="middle">2</text>
+<rect x="110" y="150" width="150" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="170" font-size="12" fill="#1f2937" text-anchor="middle">Fraiseuse F1</text>
+<rect x="260" y="150" width="70" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="295.0" y="170" font-size="12" fill="#1f2937" text-anchor="middle">A</text>
+<rect x="60" y="180" width="50" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="85.0" y="200" font-size="12" fill="#1f2937" text-anchor="middle">3</text>
+<rect x="110" y="180" width="150" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="200" font-size="12" fill="#1f2937" text-anchor="middle">Centre C1</text>
+<rect x="260" y="180" width="70" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="295.0" y="200" font-size="12" fill="#1f2937" text-anchor="middle">B</text>
+<rect x="60" y="210" width="50" height="30" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="85.0" y="230" font-size="12" fill="#1f2937" text-anchor="middle">4</text>
+<rect x="110" y="210" width="150" height="30" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="230" font-size="12" fill="#1f2937" text-anchor="middle">Rectifieuse R1</text>
+<rect x="260" y="210" width="70" height="30" rx="0" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="295.0" y="230" font-size="12" fill="#1f2937" text-anchor="middle">B</text>
+<rect x="560" y="60" width="270" height="30" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="695" y="80" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">ordres_fabrication (o)</text>
+<rect x="560" y="90" width="60" height="30" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="110" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">id</text>
+<rect x="620" y="90" width="110" height="30" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="110" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">piece</text>
+<rect x="730" y="90" width="100" height="30" rx="0" fill="#f9fafb" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="110" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">machine_id</text>
+<rect x="560" y="120" width="60" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="140" font-size="12" fill="#1f2937" text-anchor="middle">101</text>
+<rect x="620" y="120" width="110" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="140" font-size="12" fill="#1f2937" text-anchor="middle">Arbre</text>
+<rect x="730" y="120" width="100" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="140" font-size="12" fill="#1f2937" text-anchor="middle">1</text>
+<rect x="560" y="150" width="60" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="170" font-size="12" fill="#1f2937" text-anchor="middle">102</text>
+<rect x="620" y="150" width="110" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="170" font-size="12" fill="#1f2937" text-anchor="middle">Bride</text>
+<rect x="730" y="150" width="100" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="170" font-size="12" fill="#1f2937" text-anchor="middle">2</text>
+<rect x="560" y="180" width="60" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="200" font-size="12" fill="#1f2937" text-anchor="middle">103</text>
+<rect x="620" y="180" width="110" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="200" font-size="12" fill="#1f2937" text-anchor="middle">Carter</text>
+<rect x="730" y="180" width="100" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="200" font-size="12" fill="#1f2937" text-anchor="middle">3</text>
+<rect x="560" y="210" width="60" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="230" font-size="12" fill="#1f2937" text-anchor="middle">104</text>
+<rect x="620" y="210" width="110" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="230" font-size="12" fill="#1f2937" text-anchor="middle">Axe</text>
+<rect x="730" y="210" width="100" height="30" rx="0" fill="#ffffff" stroke="#6b7280" stroke-width="1"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="230" font-size="12" fill="#1f2937" text-anchor="middle">1</text>
+<rect x="560" y="240" width="60" height="30" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="260" font-size="12" fill="#1f2937" text-anchor="middle">105</text>
+<rect x="620" y="240" width="110" height="30" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="260" font-size="12" fill="#1f2937" text-anchor="middle">Support</text>
+<rect x="730" y="240" width="100" height="30" rx="0" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="260" font-size="12" fill="#1f2937" text-anchor="middle">NULL</text>
+<path d="M 330 135 C 430 135, 460 135, 560 135" fill="none" stroke="#2563eb" stroke-width="2"/>
+<path d="M 330 165 C 430 165, 460 165, 560 165" fill="none" stroke="#2563eb" stroke-width="2"/>
+<path d="M 330 195 C 430 195, 460 195, 560 195" fill="none" stroke="#2563eb" stroke-width="2"/>
+<path d="M 330 135 C 430 135, 460 225, 560 225" fill="none" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="445" y="262" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">4 paires (traits bleus)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="195" y="262" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">machine 4 : aucun ordre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="695" y="292" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">ordre 105 : aucune machine</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="318" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Nombre de lignes de chaque jointure</text>
+<rect x="60" y="335" width="185" height="64" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="152" y="356" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">INNER JOIN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="152" y="375" font-size="13" fill="#1f2937" text-anchor="middle">4 paires</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="152" y="392" font-size="12" fill="#1f2937" text-anchor="middle">4 lignes</text>
+<rect x="265" y="335" width="185" height="64" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="357" y="356" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">LEFT JOIN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="357" y="375" font-size="13" fill="#1f2937" text-anchor="middle">4 + 1 = 5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="357" y="392" font-size="12" fill="#1f2937" text-anchor="middle">5 lignes</text>
+<rect x="470" y="335" width="185" height="64" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="562" y="356" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">RIGHT JOIN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="562" y="375" font-size="13" fill="#1f2937" text-anchor="middle">4 + 1 = 5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="562" y="392" font-size="12" fill="#1f2937" text-anchor="middle">5 lignes</text>
+<rect x="675" y="335" width="185" height="64" rx="6" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="767" y="356" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">FULL JOIN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="767" y="375" font-size="13" fill="#1f2937" text-anchor="middle">4 + 1 + 1 = 6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="767" y="392" font-size="12" fill="#1f2937" text-anchor="middle">6 lignes</text>
+</svg>
