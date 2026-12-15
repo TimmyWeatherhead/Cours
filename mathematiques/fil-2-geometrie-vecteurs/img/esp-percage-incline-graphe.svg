@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7, résultats à l&#x27;échelle (coupe y = 30) : le foret sort en S(40 ; 30 ; 20) pour t = 20 ; longueur percée ES = 20√2 ≈ 28,3 mm ; l&#x27;axe fait 45° avec la face supérieure (sin = 1/√2) et environ 18,4° avec la face inclinée (sin = 1/√10), tous deux sous les 60° de la règle des méthodes</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<defs><marker id="mblue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mviolet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="mgreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="morange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mdark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="mgrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="mtext" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="mred" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<polygon points="120.0,380.0 445.0,380.0 315.0,120.0 120.0,120.0" fill="#e5e7eb" fill-opacity="1" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="211.0" y1="81.0" x2="419.0" y2="289.0" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="8 5"/>
+<line x1="250.0" y1="120.0" x2="380.0" y2="250.0" stroke="#ffffff" stroke-width="12"/>
+<line x1="250.0" y1="120.0" x2="380.0" y2="250.0" stroke="#ea580c" stroke-width="4"/>
+<circle cx="250.0" cy="120.0" r="5" fill="#2563eb"/>
+<circle cx="380.0" cy="250.0" r="5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="108.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">E(20 ; 30 ; 40)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="392.0" y="254.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">S</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="250.0" font-size="13" fill="#1f2937" text-anchor="middle">bloc (coupe y = 30)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="411.0" y="185.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">face 2x + z = 100</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="126.5" y="112.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">face z = 40</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="282.5" y="402.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">x (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="205.0" y="77.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">axe du foret, u = (1 ; 0 ; −1)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="406.0" y="254.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">(40 ; 30 ; 20)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="301.0" y="189.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">ES ≈ 28,3 mm</text>
+<path d="M289.0,120.0 A39.0,39.0 0 0 1 277.6,147.6" fill="none" stroke="#059669" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="306.0" y="139.5" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">45°</text>
+<path d="M352.4,222.4 A39.0,39.0 0 0 1 362.6,215.1" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350.0" y="203.0" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">18,4°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="130.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">M(t) = (20 + t ; 30 ; 40 − t)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="155.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">2(20 + t) + 40 − t = 100 : t = 20</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="180.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">S(40 ; 30 ; 20), ES = 20√2 ≈ 28,3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="220.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">entrée : sin α = 1/√2, α = 45°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="245.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">sortie : sin β = 1/√10, β ≈ 18,4°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="285.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">règle : au moins 60° : lamages</text>
+</svg>
