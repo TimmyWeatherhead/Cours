@@ -2,9 +2,7 @@
   "$comment": "Classement des cours annoncés « - à venir : Nom » (tools/upcoming_courses.py) : matière (nom d'un index.md), classe (une des classes de index.md) et, s'il y en a, les cours du dépôt qui semblent déjà les traiter. Matières et classes proposées le 2026-12-14, à valider par Timmy.",
   "courses": [
     {"name": "Sécurité des machines et marquage CE", "subject": "Conception industrielle", "grade": "BAC+2"},
-    {"name": "AMDEC procédé et machine", "subject": "Conception industrielle", "grade": "BAC+2"},
     {"name": "Rentabilité d'un investissement (coût global, temps de retour, VAN)", "subject": "Management de projet", "grade": "BAC+2"},
-    {"name": "Réception d'un équipement (FAT, SAT, qualification)", "subject": "Conception industrielle", "grade": "BAC+3"},
     {"name": "Négociation et coût complet d'achat", "subject": "Management de projet", "grade": "BAC+2"},
     {"name": "Calcul des besoins (MRP)", "subject": "Mathématiques", "grade": "BAC+2"},
     {"name": "Plans d'échantillonnage pour le contrôle de réception", "subject": "Mathématiques", "grade": "BAC+2"}

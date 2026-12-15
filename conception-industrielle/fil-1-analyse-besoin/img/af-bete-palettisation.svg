@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
-  <title>Bête à cornes du futur moyen de palettisation de la biscuiterie : il rend service au service conditionnement, il agit sur les cartons de 12 kg, à 20 cartons par minute, dans le but de constituer des palettes de 40 cartons prêtes à expédier, sans port de charge</title>
+  <title>Bête à cornes du futur moyen de palettisation d'AeroRive : il rend service au service conditionnement, il agit sur les cartons de 12 kg, à 20 cartons par minute, dans le but de constituer des palettes de 40 cartons prêtes à expédier, sans port de charge</title>
   <rect x="5" y="5" width="890" height="510" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="450.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Bête à cornes du moyen de palettisation de la biscuiterie</text>
+  <text x="450.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Bête à cornes du moyen de palettisation d'AeroRive</text>
   <rect x="60" y="90" width="300" height="90" rx="8" fill="#2563eb" opacity="0.12"/>
   <rect x="60" y="90" width="300" height="90" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
   <text x="210.0" y="80.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="middle">À qui le produit rend-il service ?</text>
@@ -10,7 +10,7 @@
   <rect x="540" y="90" width="300" height="90" rx="8" fill="#ea580c" opacity="0.12"/>
   <rect x="540" y="90" width="300" height="90" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
   <text x="690.0" y="80.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">Sur quoi le produit agit-il ?</text>
-  <text x="690.0" y="125.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">les cartons de biscuits</text>
+  <text x="690.0" y="125.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">les cartons de composants</text>
   <text x="690.0" y="143.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">(12 kg, 20 cartons par minute)</text>
   <ellipse cx="450" cy="290" rx="150" ry="48" fill="#7c3aed" opacity="0.12"/>
   <ellipse cx="450" cy="290" rx="150" ry="48" fill="none" stroke="#7c3aed" stroke-width="2.5"/>

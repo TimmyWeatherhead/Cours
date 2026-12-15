@@ -4,10 +4,10 @@ niveau: intermediaire
 classe: BAC+2
 tags: [but-gmp, analyse-fonctionnelle, cahier-des-charges, consultation, reception]
 ordre: 5
-resume: Le cahier des charges fonctionnel rassemble le besoin, les fonctions de service et leurs critères chiffrés dans un document que le demandeur adresse aux fournisseurs, sans imposer de solution. On y apprend ses trois parties, sa validation par la traçabilité jusqu'aux essais de réception, et son usage pour classer les offres par leur valeur.
+resume: Le cahier des charges fonctionnel est la référence métier du besoin AeroRive, de ses exigences et des réponses fournisseurs avant la conception de la cellule. On y apprend ses trois parties, la traçabilité jusqu'aux essais de réception, le classement des offres et la transmission d'une baseline approuvée aux contextes aval.
 ---
 
-> **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : norme française (NF) et européenne (EN) NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel** · **Vient de** : [Critères, niveaux et flexibilité](criteres-niveaux-flexibilite.md) · **Sert à** : [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md), fil 2 (analyse technique de la solution choisie)
+> **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : norme française (NF) et européenne (EN) NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel** · **Vient de** : [Critères, niveaux et flexibilité](criteres-niveaux-flexibilite.md) · **Sert à** : [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md), [AMDEC du moyen neuf, chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md), fil 2 (analyse technique de la solution choisie)
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Spécifier », niveau 2 « Déterminer le besoin d'un client dans un cas industriel en collaboration » et niveau 3 « Déterminer le besoin d'un client dans un cas industriel » ; composante essentielle « En traduisant de façon pertinente et exhaustive les caractéristiques attendues en exigences techniques » ; référentiel du métier : NF EN 16271 et NF EN 12973
 
@@ -15,7 +15,7 @@ resume: Le cahier des charges fonctionnel rassemble le besoin, les fonctions de 
 
 ## Le problème : trois fournisseurs, trois réponses incomparables
 
-La biscuiterie a validé son besoin, décrit le milieu extérieur et caractérisé chaque fonction par un critère, un niveau et une flexibilité. Il reste à consulter des fournisseurs. Le service des achats envoie un courriel : « Faites-nous une offre pour palettiser nos cartons. »
+AeroRive fabrique des supports et des équerres aéronautiques, les emballe en cartons identifiés et veut automatiser leur palettisation. L'entreprise a validé son besoin, décrit le milieu extérieur et caractérisé chaque fonction par un critère, un niveau et une flexibilité. Il reste à consulter des fournisseurs. Le service industrialisation envoie un CdCF aux candidats.
 
 Trois offres reviennent. La première annonce 30 cartons par minute, la deuxième une « grande souplesse », la troisième un prix très bas sans parler de cadence. Aucune ne répond aux mêmes questions. On ne peut ni les comparer ni dire laquelle satisfait le besoin.
 
@@ -63,7 +63,7 @@ Le fournisseur choisit la machine.
 Il s'engage à atteindre les nombres du but.
 :::
 
-## Approfondissement : structurer un cahier des charges contractuel
+## Approfondissement : structurer un cahier des charges contractuel (BAC+5)
 
 Au niveau ingénieur, le CdCF devient une pièce du contrat. Le diplôme d'ingénieur du Conservatoire national des arts et métiers (Cnam), spécialité mécanique, en fait un bloc de compétences (BC01) : « Formuler et rédiger les éléments d'étude ou de prescription de produits ou systèmes mécaniques industriels complexes ».
 
@@ -89,7 +89,7 @@ Un changement demande un accord écrit et signé.
 
 La norme organise le CdCF en grandes parties. Le cours en retient trois, qui répondent chacune à une question du fournisseur.
 
-![Structure du cahier des charges fonctionnel en trois parties : 1, présentation du problème et du contexte (biscuiterie, ligne 3, enjeux, limites) ; 2, expression fonctionnelle du besoin (fonctions de service et contraintes, chacune avec critère, niveau et flexibilité de F0 à F3) ; 3, cadre de réponse demandé aux fournisseurs (tableau de réponse, coût global sur 7 ans, appel à variantes). Le demandeur écrit le document, les fournisseurs y répondent.](img/cdcf-structure.svg)
+![Structure du cahier des charges fonctionnel en trois parties : 1, présentation du problème et du contexte (AeroRive, cellule de palettisation, enjeux et limites) ; 2, expression fonctionnelle du besoin (fonctions de service et contraintes, chacune avec critère, niveau et flexibilité de F0 à F3) ; 3, cadre de réponse demandé aux fournisseurs (tableau de réponse, coût global sur 7 ans, appel à variantes). Le demandeur écrit le document, les fournisseurs y répondent.](img/cdcf-structure.svg)
 
 **Sur le schéma.**
 
@@ -144,7 +144,67 @@ On mesure la traçabilité par le **taux de couverture** $\tau$, la part des cri
 
 $$\tau = \frac{n_e}{n}$$
 
-Ici $n$ est le nombre de critères du CdCF et $n_e$ le nombre de critères vérifiables qui ont un essai de réception. On vise $\tau = 1$, soit 100 %.
+Ici $n$ est le nombre de critères d'acceptation du CdCF et $n_e$ le nombre de critères vérifiables qui ont un essai de réception prévu. On vise $\tau = 1$, soit 100 % de couverture des critères par un essai. Ce taux ne mesure pas, à lui seul, la conformité réglementaire de la machine.
+
+## Préparer une réponse fournisseur vérifiable
+
+Une offre n'est pas seulement un prix et une brochure. Pour pouvoir la comparer, le demandeur impose un cadre commun. Pour chaque exigence, le fournisseur doit donner sa réponse, la preuve annoncée, les écarts et les hypothèses qui conditionnent son engagement.
+
+| Champ de la réponse | Question à laquelle il répond |
+|---|---|
+| Identifiant de l'exigence | À quelle ligne du CdCF répond-on ? |
+| Statut | Conforme, écart, non répondu ou variante ? |
+| Valeur garantie | Quel niveau le fournisseur s'engage-t-il à atteindre ? |
+| Preuve proposée | Quel document, calcul, inspection ou essai le démontrera ? |
+| Hypothèse ou exclusion | Quelle condition peut déplacer le coût, le délai ou le résultat ? |
+| Responsable et jalon | Qui fournit la preuve, et quand sera-t-elle disponible ? |
+
+Une réponse « conforme » sans valeur mesurable ni preuve proposée reste à clarifier. Une réponse « non répondu » n'est pas une conformité implicite. Les variantes se dépouillent séparément de l'offre de base : on vérifie d'abord qu'elles satisfont les exigences impératives, puis on compare leurs avantages.
+
+::: facile
+Chaque fournisseur répond dans le même tableau.
+Il indique les écarts et les hypothèses.
+Il explique comment il prouvera chaque réponse.
+Une case vide reste une question ouverte.
+:::
+
+### Les exigences réglementaires forment un seuil d'admissibilité
+
+Pour un moyen neuf mis sur le marché ou en service à partir du 20 janvier 2027, le projet retient le règlement (UE) 2023/1230 comme référence réglementaire. Le fabricant doit notamment traiter les exigences essentielles de santé et de sécurité, établir la documentation technique et suivre la procédure d'évaluation de la conformité applicable avant d'établir la déclaration UE de conformité et d'apposer le marquage CE. Les obligations exactes dépendent du produit, de son périmètre et de la procédure qui lui est applicable. [Règlement (UE) 2023/1230, article 10 et article 54](https://eur-lex.europa.eu/eli/reg/2023/1230/en)
+
+Le demandeur ne transforme donc pas la conformité en un critère pondéré que le prix pourrait compenser. Il demande au fournisseur d'identifier son rôle, le périmètre de la machine et les preuves attendues. Les écarts réglementaires ou les pièces manquantes sont des points bloquants à clarifier avant une décision d'achat ou une mise en service.
+
+| Exigence ou point à instruire | Réponse demandée dans l'offre | Vérification prévue |
+|---|---|---|
+| Périmètre fourni et limites de la machine | Description des ensembles, interfaces et éléments exclus | Revue de la spécification et des plans |
+| Rôle de chaque acteur | Fabricant, intégrateur, fournisseur, utilisateur ou autre rôle pertinent | Matrice de responsabilités contractuelle |
+| Exigences applicables | Liste argumentée des exigences identifiées par le responsable concerné | Revue de conception et du dossier de preuves |
+| Évaluation de conformité applicable | Procédure envisagée et personne qui la porte | Vérification documentaire avant mise en service |
+| Déclaration UE et marquage CE | Documents et conditions de disponibilité annoncés | Contrôle d'identité, de périmètre et de cohérence |
+| Exigences du CdCF | Valeur garantie, preuve, essai et critère d'acceptation | FAT, SAT ou contrôle documentaire selon le cas |
+
+Cette matrice de consultation aide à suivre les preuves. Elle ne constitue pas elle-même une procédure de conformité et ne certifie pas la machine.
+
+::: facile
+Le prix ne compense pas une exigence de sécurité non traitée.
+On demande qui fournit chaque preuve.
+On vérifie les documents avant la mise en service.
+Le tableau de suivi ne remplace pas l'évaluation de conformité.
+:::
+
+### Niveau avancé : coût de possession et incertitudes de l'offre
+
+La comparaison économique s'améliore quand le coût couvre la période d'analyse choisie. En plus de l'achat, de l'installation et de l'exploitation, le dossier peut chiffrer la maintenance, l'outillage, la formation, les consommables, les arrêts planifiés, les coûts de qualification et la fin de vie. On n'ajoute une ligne que si les offres utilisent la même période et des hypothèses comparables.
+
+Le coût complet n'est pas une valeur certaine. Le demandeur note les hypothèses : heures annuelles, énergie, nombre d'opérateurs, fréquence d'entretien, durée de vie et prix des consommables. Au niveau BAC+5, les offres peuvent être comparées par scénarios bas, central et haut, puis par sensibilité aux hypothèses dominantes. Une valeur moyenne ne doit pas masquer un risque de disponibilité ou un écart impératif.
+
+Le tableau de décision sépare donc trois étages :
+
+1. **Admissibilité** : exigences impératives, périmètre clair et écarts traités.
+2. **Valeur technique** : critères pondérés, preuves annoncées et risques de réalisation.
+3. **Décision économique** : coût de possession cohérent, hypothèses explicites et analyse de sensibilité si nécessaire.
+
+Ce séquencement évite de retenir une offre « rentable » qui ne répond pas au besoin ou dont les preuves essentielles manquent.
 
 ## Règle 4 — Dépouiller les offres : note globale, coût global, valeur
 
@@ -179,14 +239,14 @@ $$V = \frac{S}{C}$$
 
 Le CdCF dit aussi comment la machine sera reçue. La réception se fait en deux temps, qui reprennent la branche droite du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md).
 
-- **Essais de réception en usine (FAT).** Le sigle vient de l'anglais *factory acceptance test*. La machine est essayée chez le fournisseur, avant expédition, avec des cartons fournis par la biscuiterie.
+- **Essais de réception en usine (FAT).** Le sigle vient de l'anglais *factory acceptance test*. La machine est essayée chez le fournisseur, avant expédition, avec des cartons représentatifs fournis par AeroRive.
 - **Essais de réception sur site (SAT).** Le sigle vient de l'anglais *site acceptance test*. La machine est essayée dans l'atelier, raccordée à la ligne 3, en production réelle.
 
 Les essais en usine prouvent les critères qui se mesurent hors de l'atelier : cadence, changement de format, hauteur de palette. Les essais sur site prouvent ceux qui dépendent de l'atelier : ambiance, raccordement, disponibilité. Le lieu d'essai de chaque critère du tableau de la partie 2 se fixe donc dès la rédaction.
 
 ## Tableau des symboles et termes
 
-| Terme ou symbole | Signification | Exemple (biscuiterie) |
+| Terme ou symbole | Signification | Exemple (AeroRive) |
 |---|---|---|
 | CdCF | cahier des charges fonctionnel : besoin exprimé en fonctions caractérisées | document de consultation du moyen de palettisation |
 | Spécification technique | description d'une solution | rédigée par le fournisseur retenu |
@@ -218,6 +278,16 @@ flowchart TB
 Ce cours ferme le fil rouge 1. Le [cours précédent](criteres-niveaux-flexibilite.md) a donné à chaque fonction un critère, un niveau et une flexibilité, et a noté des offres. Le CdCF assemble ces pièces en un document unique, que tous les fournisseurs reçoivent.
 
 Trois suites en partent. La consultation et le contrat sont traités dans [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md). La réception suit la branche droite du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md). L'offre retenue ouvre enfin le fil 2, l'analyse technique de la solution choisie, et le métier d'acquisition de moyens industriels.
+
+## Contexte borné DDD : besoin et consultation
+
+Ce contexte appartient au demandeur industriel. Il est la référence pour le besoin, les fonctions attendues, leurs critères, niveaux et flexibilités, ainsi que pour la réponse fournisseur comparée au CdCF. Il ne devient pas propriétaire de la conception détaillée, du contrat d'achat ni de la conformité du fabricant.
+
+**Entrées.** `Besoin qualifié`, `Milieu décrit`, `Fonctions de service priorisées`, `Critères d'acceptation définis`, hypothèses de cadence et retours des parties prenantes. **Sorties.** `CdCF approuvé`, matrice de réponse comprise, `Offre retenue` motivée et exigences reliées à leurs preuves et essais contractuels.
+
+Le contexte suivant reçoit les exigences approuvées comme base de conception.
+
+**Invariant.** Une exigence conserve son identifiant et sa révision ; une modification ne réécrit pas sans trace les résultats d'une offre ou d'un essai antérieur. Les clauses d'achat restent dans le contexte [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md).
 
 # Exemple travaillé
 
@@ -337,7 +407,7 @@ Le premier projet de CdCF du moyen de palettisation contient 10 critères. Le re
 | 5 | « machine fiable » | aucun |
 | 6 | disponibilité d'au moins 95 % sur 10 jours, F1 | site : relevé des arrêts |
 | 7 | « facile à nettoyer » | aucun |
-| 8 | fonctionner de 5 à 30 °C dans la poussière de farine, F0 | site : 10 jours de production |
+| 8 | fonctionner de 5 à 30 °C dans les poussières d'emballage, F0 | site : 10 jours de production |
 | 9 | aucun port de charge au poste, F0 | aucun |
 | 10 | surface au sol de 25 m² au plus, limite 30 m², F2 | site : relevé d'implantation |
 
@@ -410,7 +480,7 @@ print(f"Essais en usine : {len(FACTORY_TESTS)}, "
 
 ## Exercice 2 — Comparer deux offres par leur valeur
 
-L'équipementier automobile du premier cours consulte deux fournisseurs pour son moyen de vissage des carters, amorti sur 5 ans. Les deux offres passent tous les critères F0. Elles ont été notées avec la grille du cours précédent, notes de 0 à 4 pondérées.
+Chez AeroRive, un premier dépouillement simplifié compare deux architectures possibles pour le moyen de palettisation, amorti sur 5 ans. Les deux offres passent tous les critères F0. Elles ont été notées avec la grille du cours précédent, notes de 0 à 4 pondérées.
 
 - **Offre X.** Note globale $N_X = 2{,}88$ sur 4 ; achat et installation 120 k€ ; exploitation 12 k€ par an.
 - **Offre Y.** Note globale $N_Y = 3{,}20$ sur 4 ; achat et installation 165 k€ ; exploitation 15 k€ par an.
@@ -470,7 +540,7 @@ Or $4{,}00 > 3{,}33$, donc l'offre X a la meilleure valeur. Sans arrondi, le pro
 
 La baisse nécessaire vaut donc $0{,}240 - 0{,}200 = 0{,}040$ M€, soit 40 k€. Contrôle : $0{,}80 / 0{,}200 = 4{,}00$, la valeur de X.
 
-**Conclusion.** $V_X = 4{,}00$ et $V_Y \approx 3{,}33$ par million d'euros : on retient X ; Y n'égalerait X qu'avec un coût global de 0,200 M€, soit 40 k€ de moins.
+**Conclusion.** $V_X = 4{,}00$ et $V_Y \approx 3{,}33$ par million d'euros : dans ce dépouillement simplifié, X a la meilleure valeur ; Y n'égalerait X qu'avec un coût global de 0,200 M€, soit 40 k€ de moins. L'exercice 3 reprend le même projet avec le jeu d'offres détaillé du cas principal.
 
 :::
 
@@ -506,9 +576,9 @@ print(f"Baisse nécessaire : {reduction_k:.0f} k€")
 
 ## Exercice 3 — Choisir le moyen de palettisation (exercice pivot : décision)
 
-La biscuiterie a envoyé son CdCF à trois fournisseurs. L'amortissement se fait sur 7 ans. Les offres sont jugées sur les cinq critères de l'exemple travaillé du cours précédent, avec ses niveaux, ses limites, ses classes et ses poids. Les critères C4 et C5 relèvent de la conduite par l'opérateur (FC1) et de l'entretien par le technicien (FC2).
+AeroRive a envoyé son CdCF à trois fournisseurs. L'amortissement se fait sur 7 ans. Les offres sont jugées sur les cinq critères de l'exemple travaillé du cours précédent, avec ses niveaux, ses limites, ses classes et ses poids. Les critères C4 et C5 relèvent de la conduite par l'opérateur (FC1) et de l'entretien par le technicien (FC2).
 
-| Critère (fonction, classe, niveau, limite) | Poids | A : palettiseur à couches | B : robot polyarticulé | C : manipulateur assisté |
+| Critère (fonction, classe, niveau, limite) | Poids | A : palettiseur à couches | B : robot polyarticulé (Mécapont) | C : manipulateur assisté |
 |---|---|---|---|---|
 | C1 cadence au nouveau format (FP1, F0, au moins 24 palettes/h) | 0,35 | 30 palettes/h | 28 palettes/h | 18 palettes/h |
 | C2 niveau sonore au poste (FC6, F1, 75 dB(A), limite 78) | 0,35 | 74 dB(A) | 75,5 dB(A) | 72 dB(A) |
@@ -529,7 +599,7 @@ L'offre C plafonne à 18 palettes/h, sous le niveau F0 de 24 : elle est élimin�
 
 Les notes valent 4, 4, 2, 4, 2 pour A et 4, 3, 4, 2, 4 pour B. On trouve $N_A = 3{,}60$ et $N_B = 3{,}45$, donc $S_A = 0{,}90$ et $S_B \approx 0{,}86$. Les coûts globaux valent $C_A = 0{,}358$ M€ et $C_B = 0{,}322$ M€.
 
-On en tire $V_A \approx 2{,}51$ et $V_B \approx 2{,}68$ par million d'euros. On retient l'offre B. Elle satisfait un peu moins le besoin, à cause du bruit, mais coûte 36 k€ de moins sur 7 ans. Elle obtient aussi la note 4 sur le changement de format, que le futur carton rendra fréquent.
+On en tire $V_A \approx 2{,}51$ et $V_B \approx 2{,}68$ par million d'euros. On retient l'offre B de Mécapont. Elle satisfait un peu moins le besoin, à cause du bruit, mais coûte 36 k€ de moins sur 7 ans. Elle obtient aussi la note 4 sur le changement de format, que le futur carton rendra fréquent.
 
 L'offre A égalerait B avec un coût global de 0,336 M€, soit 22 k€ de moins : c'est l'argument de négociation à lui opposer.
 
@@ -685,6 +755,118 @@ print(french(f"{other} égalerait {best} à C = {break_even:.3f} M€, "
              f"soit {reduction_k:.0f} k€ de baisse"))
 ```
 
+## Exercice 4 — Traiter les écarts et les preuves de l'offre retenue
+
+AeroRive poursuit le même achat. Après le dépouillement de l'exercice 3, l'entreprise demande à l'offre B de compléter sa réponse. Le fournisseur déclare que la cellule satisfait les exigences applicables. Il joint une déclaration UE encore au stade de projet, une liste d'interfaces et un plan d'essais FAT. La déclaration ne porte pas encore le numéro de série du moyen livré. L'offre ne répond pas à l'exigence CC-18 concernant le contenu de la formation de maintenance.
+
+1. Classez chaque réponse comme fermée, à compléter ou ouverte.
+2. Peut-on considérer CC-18 comme satisfaite parce que la formation est comprise dans le prix ?
+3. La déclaration projet suffit-elle à clore la vérification documentaire avant mise en service ?
+4. Proposez une demande écrite au fournisseur pour chaque point ouvert.
+
+::: demonstration
+**Données.** Le dossier contient une déclaration UE provisoire, une liste d'interfaces et un plan FAT. Le contenu de la formation de maintenance manque.
+
+**On cherche.** L'état de preuve de chaque exigence et les demandes de clarification.
+
+**Raisonnement.** Démonstration directe : on distingue une promesse commerciale, une preuve prévue et une preuve finale associée au moyen livré. Le prix ne remplace pas le contenu d'une exigence. Une pièce provisoire ne prouve pas l'état final du produit.
+
+**Étape 1.** La liste d'interfaces est reçue ; elle reste à valider avec le site. Le plan FAT est reçu ; ses critères doivent être comparés au CdCF.
+
+**Étape 2.** CC-18 reste ouverte : le contrat dit que la formation est incluse, mais ne précise ni contenu, ni durée, ni évaluation.
+
+**Étape 3.** La déclaration en projet est une pièce à compléter. Le dossier final doit être cohérent avec l'identité, le périmètre et la configuration livrés.
+
+**Étape 4.** Demander une version finale de chaque livrable à son jalon, et un programme de formation précisant objectifs, durée, public et preuve de réalisation.
+
+**Conclusion.** Aucune exigence n'est fermée par la seule présence d'un prix ou d'une promesse. Les points ouverts reçoivent un responsable et une date.
+:::
+
+## Exercice 5 — Comparer les coûts sur la période d'analyse
+
+Pour le même projet, l'équipe décide d'ajouter la maintenance préventive et l'outillage au coût étudié sur sept ans. Les données de l'exercice 3 restent valables.
+
+| Offre | Achat et installation | Exploitation/an | Maintenance/an | Outillage/an |
+|---|---|---|---|---|
+| A | 260 k€ | 14 k€ | 5 k€ | 3 k€ |
+| B | 210 k€ | 16 k€ | 7 k€ | 5 k€ |
+
+1. Calculez le coût sur sept ans de chaque offre.
+2. Recalculez leur valeur avec les satisfactions de l'exercice 3.
+3. Expliquez pourquoi ce classement ne suffit toujours pas à décider de l'achat.
+
+::: demonstration
+**Données.** $S_A = 0{,}90$, $S_B = 3{,}45/4 = 0{,}8625$. La période vaut 7 ans.
+
+**On cherche.** Les coûts élargis et les valeurs des offres A et B.
+
+**Raisonnement.** Raisonnement par disjonction de cas : on additionne les coûts annuels comparables, puis on les multiplie par la même durée. On ajoute le coût initial. La valeur reste $V = S/C$ avec $C$ en M€.
+
+:::: calcul Coût sur sept ans des deux offres
+- [3] Pour A, le coût annuel vaut $14 + 5 + 3 = 22$ k€.
+- [4] Sur 7 ans, ce coût vaut $7 \times 22 = 154$ k€.
+- [3] On ajoute l'achat et l'installation : $C_A = 260 + 154 = 414$ k€.
+- [3] Pour B, le coût annuel vaut $16 + 7 + 5 = 28$ k€.
+- [4] Sur 7 ans, ce coût vaut $7 \times 28 = 196$ k€.
+- [3] On ajoute l'achat et l'installation : $C_B = 210 + 196 = 406$ k€.
+- [1] Résultat : $C_A = 0{,}414$ M€ et $C_B = 0{,}406$ M€.
+::::
+
+**Étape 2.** $V_A = 0{,}90/0{,}414 \approx 2{,}17$ par M€. $V_B = 0{,}8625/0{,}406 \approx 2{,}12$ par M€.
+
+**Étape 3.** La comparaison ne décide pas à la place du groupe. Il faut vérifier les exigences impératives, la disponibilité des preuves, les hypothèses, les risques et les conditions du chantier.
+
+**Conclusion.** Avec ces postes de coûts, A obtient la meilleure valeur. Le choix reste conditionné à l'admissibilité de l'offre et à la validation de ses preuves.
+:::
+
+## Exercice 6 — Fermer la couverture des critères par les essais
+
+Le tableau du CdCF compte 10 critères de réception. Sept ont un essai défini. Trois restent sans méthode, instrument ou seuil d'acceptation. Le fournisseur propose d'inscrire « conformité au règlement » comme essai unique pour ces trois lignes.
+
+1. Calculez le taux de couverture actuel.
+2. Expliquez pourquoi la phrase du fournisseur ne ferme pas ces trois critères.
+3. Proposez une action pour rendre la matrice exploitable.
+
+::: demonstration
+**Données.** $n = 10$ critères et $n_e = 7$ critères avec essai prévu.
+
+**On cherche.** Le taux de couverture et les informations qui manquent.
+
+**Raisonnement.** Démonstration directe : on applique $\tau = n_e/n$. Un essai doit avoir un objet, une méthode et un résultat attendu. Une déclaration générale ne précise pas comment vérifier chacun des critères.
+
+**Étape 1.** $\tau = 7/10 = 0{,}70$, soit 70 %.
+
+**Étape 2.** « Conformité au règlement » ne nomme ni critère du CdCF, ni méthode de mesure, ni document à examiner, ni résultat d'acceptation.
+
+**Étape 3.** Faire compléter chaque ligne par un responsable, une preuve documentaire ou un essai, un jalon et un seuil. Recalculer $\tau$ une fois les trois lignes renseignées.
+
+**Conclusion.** Le taux passe à 100 % seulement si chacun des dix critères possède une vérification définie. Ce chiffre reste une mesure de couverture du CdCF, pas une déclaration de conformité réglementaire.
+:::
+
+## Exercice 7 — Décider si le dossier peut passer au chantier
+
+Le projet de palettiseur neuf entre en préparation de site. Les exigences de cadence et de bruit sont couvertes par des essais prévus. La déclaration UE finale, l'identité de la configuration et le plan de levage restent à recevoir. La maintenance a validé l'accès aux organes courants ; l'équipe du site n'a pas encore approuvé les interfaces électriques.
+
+1. Classez les points comme clos, ouverts ou bloquants pour le jalon de démarrage du chantier.
+2. Définissez les responsabilités et les dates à attribuer.
+3. Peut-on annoncer une clôture de la consultation et de la préparation du site ?
+
+::: demonstration
+**Données.** Deux critères ont une méthode d'essai. Trois éléments documentaires ou de préparation ne sont pas disponibles ; une interface électrique n'est pas approuvée.
+
+**On cherche.** Les conditions à lever avant le jalon.
+
+**Raisonnement.** Démonstration directe : une consultation peut conduire à un choix conditionnel. Le démarrage des travaux exige toutefois que les interfaces, responsabilités et moyens de chantier soient suffisamment définis. Les preuves de conformité du moyen suivent leur propre jalon et ne sont pas remplacées par une réception commerciale.
+
+**Étape 1.** Les accès maintenance sont clos après validation. Les interfaces électriques sont ouvertes et bloquent les travaux qui en dépendent. Le plan de levage manque pour planifier la manutention. La déclaration finale et l'identité de configuration restent des livrables à suivre avant les vérifications prévues pour la mise en service.
+
+**Étape 2.** Le fournisseur fournit le plan de levage et les documents convenus. Le responsable électrique du site valide les interfaces. Le chef de projet inscrit un responsable, une échéance et un critère de fermeture pour chaque action.
+
+**Étape 3.** La consultation peut être close si la décision et ses conditions sont consignées. La préparation du site ne peut être déclarée close tant que l'interface et les éléments requis pour le chantier restent ouverts.
+
+**Conclusion.** La décision d'achat, le feu vert chantier, la réception et la mise en service sont des jalons distincts, avec des preuves propres.
+:::
+
 # Ce qu'il faut retenir
 
 - Le cahier des charges fonctionnel exprime le besoin du demandeur en fonctions de service et en contraintes, sans imposer de solution.
@@ -696,6 +878,8 @@ print(french(f"{other} égalerait {best} à C = {break_even:.3f} M€, "
 - On valide le CdCF par une revue avec les parties prenantes, des critères vérifiables et la traçabilité jusqu'aux essais de réception.
 
   - $\boldsymbol{\tau = \dfrac{n_e}{n}}$
+
+  - Un taux de couverture des critères de 100 % signifie que chaque critère retenu possède une méthode ou un essai prévu. Il ne prouve pas, à lui seul, la conformité réglementaire du moyen.
 
 - On dépouille les offres avec la notation du cours précédent, puis par leur coût global et leur valeur.
 
@@ -709,6 +893,10 @@ print(french(f"{other} égalerait {best} à C = {break_even:.3f} M€, "
 
 - Le CdCF prépare la réception : essais en usine chez le fournisseur, puis essais sur site, comme dans la branche droite du cycle en V.
 
+- La réponse du fournisseur doit rendre visibles les conformités, réserves, hypothèses, exclusions, variantes et preuves à fournir. Une offre commerciale ne remplace pas les documents et évaluations de conformité requis pour le moyen neuf.
+
+- À partir du 20 janvier 2027, le projet de moyen neuf s'appuie sur le règlement (UE) 2023/1230. Le cours de [l'AMDEC du moyen neuf, du chantier et de la réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md) suit les risques et les jalons en aval du CdCF.
+
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
@@ -717,11 +905,14 @@ print(french(f"{other} égalerait {best} à C = {break_even:.3f} M€, "
 | Écrire le besoin chiffré | tableau fonction, critère, niveau, flexibilité | Règle 2 |
 | Repérer une solution cachée | remplacer le produit par « une personne » | Pièges classiques |
 | Vérifier la traçabilité | $\tau = n_e / n$, viser 100 % | Règle 3 |
+| Évaluer la couverture | vérifier qu'un essai est prévu pour chaque critère ; cela ne vaut pas démonstration réglementaire | Règle 3 et exercices 6-7 |
 | Éliminer une offre | un niveau F0 manqué suffit | Règle 4 |
+| Examiner une offre | matrice de réponse, écarts, hypothèses et preuves attendues | Préparer une réponse fournisseur |
 | Noter une offre | notes de 0 à 4 par $r$, $N = \sum w_i n_i$, $S = N / 4$ | Règle 4 et cours précédent |
-| Chiffrer son coût | $C = C_a + N_{an} \times C_e$ | Règle 4 |
+| Chiffrer son coût | expliciter acquisition, installation, énergie, maintenance, consommables et période d'analyse | Règle 4 |
 | Comparer les offres | $V = S / C$, droites d'iso-valeur | Règle 4 et exercice 3 |
 | Préparer la réception | essais en usine (FAT), essais sur site (SAT) | Règle 5 |
+| Autoriser le chantier | vérifier les prérequis, interfaces, responsables et conditions de sécurité | Exercice 7 et cours du Fil 3 |
 
 # Ressources et liens
 
@@ -730,3 +921,5 @@ print(french(f"{other} égalerait {best} à C = {break_even:.3f} M€, "
 - [Essais de réception en usine et sur site (FAT et SAT)](https://www.youtube.com/results?search_query=FAT+SAT+r%C3%A9ception+machine+industrielle)
 - [NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
 - [NF EN 1325, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)
+- [Règlement (UE) 2023/1230 relatif aux machines — texte officiel EUR-Lex](https://eur-lex.europa.eu/eli/reg/2023/1230/en)
+- [AMDEC du moyen neuf, du chantier et de la réception — suite du fil rouge](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md)

@@ -70,9 +70,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Le besoin et sa validation](conception-industrielle/fil-1-analyse-besoin/besoin-bete-a-cornes.md)
 - cours : [Le cahier des charges fonctionnel](conception-industrielle/fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md)
 - à venir : Sécurité des machines et marquage CE
-- à venir : AMDEC procédé et machine
+- cours : [AMDEC procédé](conception-industrielle/fil-2-analyse-technique/amdec-processus-fabrication.md)
+- cours : [AMDEC du moyen neuf, chantier et réception](conception-industrielle/fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md)
 - à venir : Rentabilité d'un investissement (coût global, temps de retour, VAN)
-- à venir : Réception d'un équipement (FAT, SAT, qualification)
 
 ## Fonction : Achats industriels
 

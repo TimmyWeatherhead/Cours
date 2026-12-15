@@ -15,7 +15,7 @@ resume: Une fois la solution choisie, le concepteur regarde le produit de l'int�
 
 ## Le problème : la solution est choisie, il faut la comprendre
 
-La biscuiterie a dépouillé les offres de son cahier des charges fonctionnel (CdCF). Elle a retenu l'offre B, un robot polyarticulé, de valeur $V \approx 2{,}68$ contre $2{,}51$ pour le palettiseur à couches. L'intégrateur livre maintenant un dossier de vingt pages : robot, préhenseur, convoyeur, automate, grillage.
+AeroRive a dépouillé les offres de son cahier des charges fonctionnel (CdCF). Elle a retenu l'offre B, un robot polyarticulé, de valeur $V \approx 2{,}68$ contre $2{,}51$ pour le palettiseur à couches. L'intégrateur livre maintenant un dossier de vingt pages : robot, préhenseur, convoyeur, automate, grillage.
 
 Le responsable des méthodes doit relire ce dossier. Deux questions l'occupent. Chaque fonction du CdCF est-elle assurée par une pièce précise ? Chaque pièce achetée sert-elle à quelque chose ?
 
@@ -35,7 +35,7 @@ L'**analyse fonctionnelle externe** est celle du fil 1. Elle adopte le point de 
 
 L'**analyse fonctionnelle interne**, ou analyse fonctionnelle technique, adopte le point de vue du concepteur. Elle commence une fois la solution choisie. Elle ouvre la boîte et décrit les actions des constituants entre eux.
 
-- **Externe.** On parle de cartons, de cariste, de filmeuse, d'ambiance farineuse : ce qui entoure le produit.
+- **Externe.** On parle de cartons, de cariste, de filmeuse, d'ambiance chargée de poussières d'emballage : ce qui entoure le produit.
 - **Interne.** On parle de ventouses, de vide, de butée, de recette de l'automate : ce qui compose le produit.
 - **Le lien.** Chaque fonction de service se réalise par une ou plusieurs fonctions techniques. Ce cours vous apprend à écrire ce lien, puis à le contrôler.
 
@@ -91,7 +91,7 @@ L'analyse interne ne repart pas de zéro. Elle reprend la liste des [fonctions d
 | FC2 (fonction contrainte) | Permettre au technicien de maintenance d'entretenir le poste. |
 | FC3 (fonction contrainte) | S'adapter au convoyeur amont de la ligne 3. |
 | FC4 (fonction contrainte) | Utiliser l'énergie électrique 400 V triphasé. |
-| FC5 (fonction contrainte) | Résister à l'ambiance de l'atelier (farine, 5 à 30 °C). |
+| FC5 (fonction contrainte) | Résister à l'ambiance de l'atelier (poussières d'emballage, 5 à 30 °C). |
 | FC6 (fonction contrainte) | Protéger les personnes présentes autour du poste. |
 | FC7 (fonction contrainte) | S'implanter sur le sol existant de l'atelier. |
 | FC8 (fonction contrainte) | Accepter les deux formats de carton de la ligne 3. |
@@ -262,6 +262,12 @@ flowchart TB
 Ce cours ouvre le fil 2. Il reçoit du fil 1 les treize fonctions de service et l'offre retenue. Il rend au cours suivant les fonctions techniques codées, que le [diagramme FAST](diagramme-fast.md) range du « pourquoi » au « comment ».
 
 La matrice de contribution prépare aussi la fin du fil. Une fonction assurée par un seul constituant y est déjà visible : l'[analyse des défaillances](vers-amdec.md) regardera d'abord ce constituant. Côté projet, les niveaux vérifiés ici sont ceux que la réception contrôlera, en remontant la branche droite du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md).
+
+## Contexte borné DDD : décomposer la solution retenue
+
+Ce module appartient au contexte borné **Conception de la cellule**. Il reçoit `CdCF approuvé` et `Offre retenue`, puis le bureau d'études d'AeroRive maintient le modèle fonctionnel interne : constituants, fonctions techniques et contribution à chaque fonction de service.
+
+**Entrées.** `CdCF approuvé` et `Offre retenue`. **Sortie publiée.** `Architecture fonctionnelle interne`, avec ses codes et sa matrice de contribution, consommée par le cours FAST. L'invariant est qu'aucune fonction de service prioritaire n'est sans contribution et qu'aucune fonction technique n'est dépourvue d'un constituant responsable. La sélection du fournisseur et le contenu du contrat restent dans leur propre contexte.
 
 # Exemple travaillé
 

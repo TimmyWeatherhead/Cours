@@ -15,7 +15,7 @@ resume: Un produit vit dans un atelier, au contact de personnes, de matières, d
 
 ## Le problème : une machine ne vit pas seule
 
-Le besoin de la biscuiterie est validé : il faut constituer des palettes de cartons sans port de charge. Le futur moyen de palettisation reste pourtant une case vide. On ne sait pas encore avec quoi il sera en contact.
+Le besoin d'AeroRive est validé : il faut constituer des palettes de cartons sans port de charge. Le futur moyen de palettisation reste pourtant une case vide. On ne sait pas encore avec quoi il sera en contact.
 
 Or une machine pensée seulement pour produire devient vite pénible au quotidien. Le carter se démonte mal pour le nettoyage. L'armoire électrique bloque l'allée du cariste, et le changement de format prend une heure. Chacun de ces défauts vient d'un oubli : on a ignoré une partie de l'environnement du produit.
 
@@ -70,19 +70,19 @@ On parcourt la vie du produit dans l'ordre chronologique. On ouvre une nouvelle 
 - **Cadres bleus.** La production normale et la maintenance sont les deux pieuvres tracées dans ce cours.
 - **Interprétation.** Chaque case porte des exemples d'éléments différents : un seul diagramme ne peut pas décrire les six situations.
 
-Au minimum, on trace la pieuvre de la production normale et celle de la maintenance. Les autres se tracent dès qu'elles apportent un élément nouveau, comme la poussière de farine au nettoyage.
+Au minimum, on trace la pieuvre de la production normale et celle de la maintenance. Les autres se tracent dès qu'elles apportent un élément nouveau, comme les poussières d'emballage au nettoyage.
 
 ## Règle 2 — Lister les éléments du milieu extérieur sans solution
 
 Pour chaque situation, on passe en revue sept familles d'éléments. Avec cette grille, on n'oublie rien.
 
-| Famille | Question à se poser | Exemples à la biscuiterie |
+| Famille | Question à se poser | Exemples chez AeroRive |
 |---|---|---|
 | Personnes | qui agit sur le produit ou à côté de lui ? | opérateur de conditionnement, technicien de maintenance, cariste |
 | Matières | qu'est-ce que le produit reçoit ou rend ? | cartons, palettes EUR (palettes européennes) |
 | Autres équipements | quelle machine est en contact ? | convoyeur à rouleaux amont, transpalette électrique, filmeuse |
 | Énergies | qu'est-ce qui est disponible dans l'atelier ? | 400 V triphasé, air comprimé à 6 bar |
-| Ambiance | dans quel air le produit travaille-t-il ? | poussière de farine, 5 à 30 °C |
+| Ambiance | dans quel air le produit travaille-t-il ? | poussière d'emballage, 5 à 30 °C |
 | Sol | sur quoi le produit repose-t-il ? | dalle de l'atelier |
 | Exigences de sécurité | quelles règles protègent les personnes ? | exigences de sécurité des machines |
 
@@ -191,7 +191,7 @@ Ces durées ne sont pas encore des exigences. Le cours [Critères, niveaux et fl
 
 ## Tableau des symboles et termes
 
-| Terme ou symbole | Signification | Exemple (biscuiterie) |
+| Terme ou symbole | Signification | Exemple (AeroRive) |
 |---|---|---|
 | Cycle de vie | de la livraison au démantèlement du produit | six situations de vie |
 | Situation de vie | moment où l'entourage du produit reste le même | production normale, maintenance |
@@ -220,9 +220,15 @@ Le [cours précédent](besoin-bete-a-cornes.md) a validé le besoin et nommé le
 
 Le cours suivant, [Les fonctions de service et leur hiérarchie](fonctions-de-service.md), reprend les fonctions de chaque pieuvre, les rédige et les classe. Les personnes de la liste sont aussi des [parties prenantes](../../management-de-projet/fil-1-predictif/parties-prenantes.md) du projet : elles valideront le cahier des charges.
 
+## Contexte borné DDD : décrire le milieu et les situations
+
+Ce module reçoit `Besoin qualifié` et appartient au contexte borné **Besoin et consultation**. Le groupe de travail d'AeroRive possède le modèle des situations de vie, des personnes, des matières, des machines, des énergies et des règles qui interagissent avec le système à concevoir.
+
+**Entrée.** `Besoin qualifié`. **Sortie publiée.** L'événement `Milieu décrit`, accompagné de ses frontières, situations et interlocuteurs. Le contexte suivant transforme ces interactions en fonctions de service. L'invariant est qu'une relation importante du système avec l'extérieur reste visible dans au moins une situation ; une pieuvre ne choisit pas encore la solution technique.
+
 # Exemple travaillé
 
-La biscuiterie prépare la pieuvre de la situation maintenance. Le technicien de maintenance remplace les pièces d'usure pendant que la ligne 3 est arrêtée.
+AeroRive prépare la pieuvre de la situation maintenance. Le technicien de maintenance remplace les pièces d'usure pendant que la ligne 3 est arrêtée.
 
 **Étape 1 — Lister les candidats.** La grille de la règle 2 donne 7 candidats : technicien de maintenance, opérateur de conditionnement, cartons, pièces de rechange, énergie électrique, air comprimé, exigences de sécurité des machines.
 
@@ -311,7 +317,7 @@ print(f"Fonctions de la situation : {function_count}")
 >
 > Moyen de détection : si deux éléments ne sont jamais présents ensemble, ils appartiennent à deux situations de vie différentes.
 
-> **Piège n°3** : écrire une fonction principale qui ne touche qu'un élément. « Résister à la poussière de farine » ne relie l'ambiance à aucun autre élément.
+> **Piège n°3** : écrire une fonction principale qui ne touche qu'un élément. « Résister aux poussières d'emballage » ne relie l'ambiance à aucun autre élément.
 >
 > C'est une fonction contrainte. La classer comme principale fausse le décompte et, plus tard, la hiérarchie des fonctions.
 >
@@ -512,7 +518,7 @@ Chaque autre élément donne une fonction contrainte. Deux codes manquent : FC2 
 | FC1 (opérateur) | permettre à l'opérateur de conditionnement de conduire la palettisation |
 | FC3 (convoyeur amont) | s'adapter au convoyeur amont de la ligne 3 |
 | FC4 (énergie électrique) | utiliser l'énergie électrique 400 V triphasé |
-| FC5 (ambiance) | résister à l'ambiance de l'atelier : poussière de farine, 5 à 30 °C |
+| FC5 (ambiance) | résister à l'ambiance de l'atelier : poussière d'emballage, 5 à 30 °C |
 | FC6 (exigences de sécurité) | protéger les personnes présentes autour du poste |
 | FC7 (sol de l'atelier) | s'implanter sur le sol existant de l'atelier |
 | FC8 (cartons) | accepter les deux formats de carton de la ligne 3, 12 kg puis 8 kg |

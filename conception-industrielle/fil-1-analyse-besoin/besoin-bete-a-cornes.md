@@ -15,7 +15,7 @@ resume: Avant de chercher une machine, on énonce le besoin qu'elle doit satisfa
 
 ## Le problème : acheter une solution avant d'avoir un besoin
 
-Une biscuiterie conditionne ses biscuits en cartons de 12 kg. En bout de ligne 3, deux opérateurs posent les cartons à la main sur des palettes. Le responsable de production écrit au service des achats : « Il nous faut un robot de palettisation. »
+AeroRive emballe ses supports et ses équerres en cartons de 12 kg. En bout de ligne 3, deux opérateurs posent les cartons à la main sur des palettes. Le responsable de production demande au service industrialisation d'étudier l'automatisation de la palettisation.
 
 Cette phrase contient déjà une solution, le robot. Or d'autres réponses existent : un palettiseur à couches, un manipulateur assisté, un changement de format de carton. Si l'on part du robot, on ne les compare jamais. On risque aussi d'oublier ce qui compte pour l'atelier : la cadence, la stabilité des palettes, la sécurité.
 
@@ -94,9 +94,9 @@ Trois contrôles évitent qu'une solution s'y glisse.
 - **Le verbe dit un résultat.** « Constituer des palettes » est un résultat ; « saisir les cartons par ventouses » décrit déjà une solution.
 - **Les quantités sont celles du besoin.** La cadence et la masse des cartons viennent de la ligne de production, pas d'un catalogue de machines.
 
-Appliquée à la biscuiterie, la bête à cornes donne l'énoncé suivant.
+Appliquée au cas AeroRive, la bête à cornes donne l'énoncé suivant.
 
-![Bête à cornes du futur moyen de palettisation de la biscuiterie : il rend service au service conditionnement, il agit sur les cartons de 12 kg, à 20 cartons par minute, dans le but de constituer des palettes de 40 cartons prêtes à expédier, sans port de charge](img/af-bete-palettisation.svg)
+![Bête à cornes du futur moyen de palettisation d'AeroRive : il rend service au service conditionnement, il agit sur les cartons de 12 kg, à 20 cartons par minute, dans le but de constituer des palettes de 40 cartons prêtes à expédier, sans port de charge](img/af-bete-palettisation.svg)
 
 **Sur le schéma.**
 
@@ -168,13 +168,13 @@ On compare $P_n$, pour $n$ égal à la durée d'amortissement, à un **seuil de 
 
 - **Courbe bleue.** Pour $p = 0{,}04$, on lit $P_7 = 0{,}96^7 \approx 0{,}75$ : la courbe reste au-dessus du seuil jusqu'à environ 8,7 ans.
 - **Courbe orange.** Pour $p = 0{,}15$, on lit $P_7 = 0{,}85^7 \approx 0{,}32$ : la courbe passe sous le seuil vers 2,2 ans.
-- **Droite verte.** Le seuil de décision de la biscuiterie, 0,70.
+- **Droite verte.** Le seuil de décision d'AeroRive, 0,70.
 - **Droite violette.** L'horizon d'amortissement, $n = 7$ ans, où l'on lit les deux valeurs de $P_7$.
 - **Interprétation.** Avec 4 % par an, le besoin est validé sur les 7 ans d'amortissement ; avec 15 % par an, il faudrait une solution plus légère, ou louer le matériel.
 
 ## Tableau des symboles et termes
 
-| Terme ou symbole | Signification | Exemple (biscuiterie) |
+| Terme ou symbole | Signification | Exemple (AeroRive) |
 |---|---|---|
 | Produit | ce qui est fourni pour satisfaire un besoin, désigné sans technologie | moyen de palettisation |
 | Utilisateur | celui à qui le produit rend service | service conditionnement de la ligne 3 |
@@ -202,9 +202,15 @@ Ce cours ouvre le fil rouge. La suite du fil décrit l'environnement du produit 
 
 Côté projet, le besoin validé est la première pièce du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md) : la réception finale prouvera qu'il est satisfait. Il prépare aussi la consultation des fournisseurs, traitée dans [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md). Pour un logiciel, la même démarche prend la forme des [cas d'utilisation](../../informatique/analyse-du-besoin/diagramme-cas-utilisation-scenario.md).
 
+## Contexte borné DDD : qualifier le besoin
+
+Ce module appartient au contexte borné **Besoin et consultation**. Le responsable industrialisation d'AeroRive tient le modèle du besoin et de sa validation ; l'équipe consigne le problème observé, son bénéficiaire, les objets concernés, le résultat recherché et les hypothèses à confirmer.
+
+**Entrée.** Une demande de production, par exemple « il faut un robot ». **Sortie publiée.** L'événement `Besoin qualifié`, qui décrit la finalité sans verrouiller la technologie. L'invariant de passage est de pouvoir relier la demande à un problème documenté et à une autorité de décision. Le contexte du milieu extérieur reçoit ensuite cet événement pour inventorier les situations et interactions.
+
 # Exemple travaillé
 
-La biscuiterie prépare l'achat de son moyen de palettisation. Le responsable des méthodes conduit l'analyse du besoin avec la production, la maintenance et la sécurité.
+AeroRive prépare l'achat de son moyen de palettisation. Le responsable des méthodes conduit l'analyse du besoin avec la production, la maintenance et la sécurité.
 
 **Étape 1 — Reformuler la demande.** La demande « il nous faut un robot » devient « il faut constituer des palettes sans port de charge ». Le produit s'appelle désormais « moyen de palettisation ».
 
@@ -411,7 +417,7 @@ print(f"Probabilité annuelle maximale : {max_loss * 100:.1f} %")
 
 ## Exercice 3 — Du « robot » au besoin validé (exercice pivot : décision)
 
-Reprenez la biscuiterie. La direction annonce que la cadence passera à 24 cartons par minute dans deux ans, avec un carton de 8 kg et des palettes de 6 couches de 10 cartons. Le risque de passage aux bacs roulants reste de 4 % par an ; l'amortissement, de 7 ans ; le seuil, 0,70.
+Reprenez le cas AeroRive. La direction annonce que la cadence passera à 24 cartons par minute dans deux ans, avec un carton de 8 kg et des palettes de 6 couches de 10 cartons. Le risque de passage aux bacs roulants reste de 4 % par an ; l'amortissement, de 7 ans ; le seuil, 0,70.
 
 1. Calculez la cadence de palettes et la masse manutentionnée par heure après le changement.
 2. Le changement fait-il disparaître le besoin ? Justifiez avec la masse manutentionnée.

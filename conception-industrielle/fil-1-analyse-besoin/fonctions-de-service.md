@@ -15,11 +15,11 @@ resume: Chaque relation du diagramme pieuvre devient une fonction de service, é
 
 ## Le problème : une pieuvre ne suffit pas à acheter
 
-Le cours précédent a tracé le diagramme pieuvre du moyen de palettisation de la biscuiterie. Autour du produit, on lit les cartons de la ligne 3, les palettes européennes (EUR), l'opérateur, le cariste et son transpalette, la filmeuse, les énergies, la poussière de farine. Le technicien de maintenance apparaît sur une autre pieuvre, celle de la situation maintenance.
+Le cours précédent a tracé le diagramme pieuvre du moyen de palettisation d'AeroRive. Autour du produit, on lit les cartons de la ligne 3, les palettes européennes (EUR), l'opérateur, le cariste et son transpalette, la filmeuse, les énergies, les poussières d'emballage. Le technicien de maintenance apparaît sur une autre pieuvre, celle de la situation maintenance.
 
 Un trait sur un dessin ne dit pas encore ce que le fournisseur doit garantir. Le trait entre le produit et le sol, par exemple, peut vouloir dire « supporter la machine » ou « s'implanter sans travaux ». Deux fournisseurs liraient deux choses différentes.
 
-On transforme donc chaque relation en une phrase précise : une **fonction de service**. Puis on classe ces phrases, car elles n'ont pas toutes le même poids pour la biscuiterie.
+On transforme donc chaque relation en une phrase précise : une **fonction de service**. Puis on classe ces phrases, car elles n'ont pas toutes le même poids pour AeroRive.
 
 ::: facile
 Le diagramme pieuvre montre tout ce qui entoure la machine.
@@ -94,11 +94,11 @@ La liste du moyen de palettisation réunit les pieuvres de toutes les situations
 | FC2 (contrainte) | Permettre au technicien de maintenance d'entretenir le poste. | technicien de maintenance |
 | FC3 (contrainte) | S'adapter au convoyeur amont de la ligne 3. | convoyeur à rouleaux de la ligne 3 |
 | FC4 (contrainte) | Utiliser l'énergie électrique 400 V triphasé. | réseau électrique de l'atelier |
-| FC5 (contrainte) | Résister à l'ambiance de l'atelier. | poussière de farine, 5 à 30 °C |
+| FC5 (contrainte) | Résister à l'ambiance de l'atelier. | poussière d'emballage, 5 à 30 °C |
 | FC6 (contrainte) | Protéger les personnes présentes autour du poste. | personnes autour du poste, exigences de sécurité des machines |
 | FC7 (contrainte) | S'implanter sur le sol existant de l'atelier. | sol de l'atelier |
 | FC8 (contrainte) | Accepter les deux formats de carton de la ligne 3. | carton actuel de 12 kg et futur carton de 8 kg |
-| FC9 (contrainte) | Permettre le nettoyage du poste par l'équipe de conditionnement. | règles d'hygiène de la biscuiterie |
+| FC9 (contrainte) | Permettre le nettoyage du poste par l'équipe de conditionnement. | règles de propreté de l'atelier et de protection des composants |
 | FC10 (contrainte) | Utiliser l'air comprimé à 6 bar. | réseau d'air comprimé de l'atelier |
 
 FC2 résume en une phrase les trois fonctions de la pieuvre de maintenance : remplacer les pièces d'usure, consigner l'énergie électrique et purger l'air comprimé.
@@ -186,7 +186,7 @@ On trace ensuite l'**histogramme des poids**, les fonctions rangées de la plus 
 
 ## Tableau des symboles et termes
 
-| Terme ou symbole | Signification | Exemple (biscuiterie) |
+| Terme ou symbole | Signification | Exemple (AeroRive) |
 |---|---|---|
 | Fonction de service | action attendue du produit, exprimée en finalité | protéger les personnes présentes autour du poste |
 | Fonction principale (FP) | relie deux éléments du milieu extérieur à travers le produit | FP1 : constituer des palettes EUR à partir des cartons |
@@ -216,9 +216,15 @@ Le [cours suivant](criteres-niveaux-flexibilite.md) donne à chaque fonction des
 
 Le groupe de travail qui note les comparaisons réunit les [parties prenantes](../../management-de-projet/fil-1-predictif/parties-prenantes.md) du projet : production, maintenance, sécurité, achats.
 
+## Contexte borné DDD : exprimer et prioriser les fonctions
+
+Ce module reçoit `Milieu décrit`. Dans le contexte borné **Besoin et consultation**, il appartient au demandeur de nommer les services attendus et les contraintes, de garder leurs identifiants FP/FC, puis de documenter les arbitrages du tri croisé.
+
+**Entrée.** `Milieu décrit`. **Sortie publiée.** L'événement `Fonctions de service priorisées`, qui porte les fonctions, leur justification, leur poids et les cas d'usage concernés. Le contexte des critères y ajoute mesure, niveau et flexibilité. L'invariant est qu'une fonction reste formulée du point de vue du service rendu, sans introduire en douce un robot, un capteur ou une autre solution.
+
 # Exemple travaillé
 
-La biscuiterie réunit son groupe de travail : le responsable des méthodes, un opérateur de conditionnement, un technicien de maintenance et l'animateur sécurité. Ils partent du diagramme pieuvre.
+AeroRive réunit son groupe de travail : le responsable des méthodes, un opérateur de conditionnement, un technicien de maintenance et l'animateur sécurité. Ils partent du diagramme pieuvre.
 
 **Étape 1 — Écrire une fonction par trait.** Chaque relation reçoit une phrase qui passe les six contrôles de la règle 1. On obtient la liste de la règle 2 : trois fonctions principales et dix fonctions contraintes.
 
@@ -309,7 +315,7 @@ print(f"Somme des totaux : {total_sum}, somme des poids : {weight_sum:g} %")
 
 > **Piège n°2** : supprimer une fonction parce que son poids vaut 0 %. Dans l'exemple, FC5 (résister à l'ambiance) n'a gagné aucune comparaison.
 >
-> Pourtant, une machine qui s'encrasse dans la farine s'arrêtera. Un poids nul signifie seulement que les autres fonctions passent avant.
+> Pourtant, une machine qui s'encrasse dans les poussières d'emballage s'arrêtera. Un poids nul signifie seulement que les autres fonctions passent avant.
 >
 > Moyen de détection : vérifier que chaque fonction de la liste se retrouve dans le cahier des charges, quel que soit son poids.
 
@@ -525,7 +531,7 @@ print(line.replace(".", ","))
 
 ## Exercice 3 — Hiérarchiser six fonctions du moyen de palettisation (exercice pivot : décision)
 
-Le groupe de travail de la biscuiterie élargit le tri croisé à six fonctions : FP1, FC1, FC2, FC5, FC6 et FC8. Les six comparaisons de l'exemple travaillé sont conservées. Voici l'ensemble des notes.
+Le groupe de travail d'AeroRive élargit le tri croisé à six fonctions : FP1, FC1, FC2, FC5, FC6 et FC8. Les six comparaisons de l'exemple travaillé sont conservées. Voici l'ensemble des notes.
 
 | Paire | Gagnante | Note | Paire | Gagnante | Note |
 |---|---|---|---|---|---|

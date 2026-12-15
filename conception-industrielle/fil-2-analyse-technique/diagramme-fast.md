@@ -15,14 +15,14 @@ resume: Le diagramme FAST relie une fonction de service aux fonctions techniques
 
 ## Le problème : passer du « quoi » au « comment »
 
-La biscuiterie a retenu l'offre B de son cahier des charges fonctionnel : un robot polyarticulé, de valeur 2,68 contre 2,51 pour le palettiseur à couches. Le fil 1 disait ce que le produit doit faire. Il faut maintenant dire comment la cellule robotisée le fait.
+AeroRive a retenu l'offre B de son cahier des charges fonctionnel : un robot polyarticulé, de valeur 2,68 contre 2,51 pour le palettiseur à couches. Le fil 1 disait ce que le produit doit faire. Il faut maintenant dire comment la cellule robotisée le fait.
 
 Le [cours précédent](analyse-fonctionnelle-interne.md) a découpé chaque fonction de service en **fonctions techniques**. Reste à les ranger et à vérifier qu'aucune ne manque. Il faut aussi relier chacune à un composant que l'on peut acheter, régler et contrôler.
 
 Le **diagramme FAST** (Function Analysis System Technique, « technique d'analyse fonctionnelle et systématique ») fait ce travail. C'est un arbre couché, qui se lit de gauche à droite. Il part d'une fonction de service et finit sur des composants.
 
 ::: facile
-La biscuiterie a choisi un **robot** pour faire ses palettes.
+AeroRive a choisi un **robot** pour faire ses palettes.
 On sait ce que le robot doit faire.
 Il faut maintenant dire **comment** il le fait.
 Un **diagramme en arbre** range ces réponses de gauche à droite.
@@ -210,9 +210,15 @@ Le cours précédent a tiré les fonctions techniques des fonctions de service. 
 
 Les branches terminales du FAST deviendront ensuite les lignes de l'analyse des modes de défaillance, de leurs effets et de leur criticité (AMDEC). Chaque solution pourra tomber en panne, et le FAST dira quelle fonction de service sera alors touchée. Les [risques](../../management-de-projet/fil-4-pilotage/risques.md) du projet s'en nourrissent aussi.
 
+## Contexte borné DDD : relier le pourquoi au comment
+
+Ce module consomme `Architecture fonctionnelle interne`. Dans le contexte borné **Conception de la cellule**, le bureau d'études d'AeroRive tient les liens entre fonctions de service, fonctions techniques, choix de conception et conditions d'activation.
+
+**Entrée.** `Architecture fonctionnelle interne`. **Sortie publiée.** `Architecture fonctionnelle candidate`, révisée et reliée aux identifiants FP/FC/FT, qui devient une entrée du modèle SADT/IDEF0 et de l'analyse des défaillances. L'invariant est que chaque fonction terminale réponde à un « comment ? » relié en remontant à un « pourquoi ? » ; une idée de solution seule ne crée pas une fonction validée.
+
 # Exemple travaillé
 
-Le bureau des méthodes de la biscuiterie construit le FAST de FP1 avant la revue de conception avec l'intégrateur du robot.
+Le bureau des méthodes d'AeroRive construit le FAST de FP1 avant la revue de conception avec l'intégrateur du robot.
 
 **Étape 1 — Poser la fonction de service.** On recopie FP1 du cahier des charges fonctionnel : « constituer des palettes EUR à partir des cartons de la ligne 3 ». On la place seule, à gauche.
 
@@ -303,7 +309,7 @@ print(f"Cycle : {french(cycle, 1)} s ; "
 
 > **Piège n°3** : dimensionner la branche terminale avec le poids seul. Sans accélération ni coefficient de sécurité, on trouve $n \geq \dfrac{117{,}7}{117{,}8} \approx 1{,}0$, donc une seule ventouse.
 >
-> Au premier départ rapide, le carton tombe. Sur un carton couvert de farine, un peu d'air fuit aussi, et la dépression baisse.
+> Au premier départ rapide, le carton tombe. Sur un carton couvert de poussières d'emballage, un peu d'air fuit aussi, et la dépression baisse.
 >
 > Moyen de détection : écrire la force à fournir sous la forme $s\,m\,(g + a)$, et vérifier le seuil du vacuostat (exercice 2).
 

@@ -4,10 +4,10 @@ niveau: avance
 classe: BAC+3
 tags: [but-gmp, analyse-fonctionnelle, amdec, criticite, fiabilite]
 ordre: 5
-resume: Chaque fonction technique de la cellule de palettisation peut se perdre, se dégrader ou se produire hors commande. L'AMDEC part du diagramme de blocs, relie chaque mode de défaillance à sa cause, à son effet sur les fonctions de service et à sa détection, cote sa criticité C = G × F × D, puis choisit les actions sous un budget et les relie à la fiabilité et à la disponibilité.
+resume: Dans le contexte de conception de la cellule d'AeroRive, chaque fonction technique peut se perdre, se dégrader ou se produire hors commande. L'AMDEC relie modes, causes, effets et détection, hiérarchise les actions et publie des risques et une configuration révisée vers l'intégration.
 ---
 
-> **Fil rouge 2 (analyse fonctionnelle technique)** · **Référentiel : normes françaises (NF) reprenant des normes européennes (EN), NF EN IEC 60812 (édition d'octobre 2018), reprise d'une norme de la Commission électrotechnique internationale (IEC)** · **Vient de** : [Le diagramme de blocs : flux et interfaces](diagramme-de-blocs.md) · **Sert à** : [Risques](../../management-de-projet/fil-4-pilotage/risques.md), [Fiabilité](../../mathematiques/fil-4-statistiques/fiabilite.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md)
+> **Fil rouge 2 (analyse fonctionnelle technique)** · **Référentiel : normes françaises (NF) reprenant des normes européennes (EN), NF EN IEC 60812 (édition d'octobre 2018), reprise d'une norme de la Commission électrotechnique internationale (IEC)** · **Vient de** : [Le diagramme de blocs : flux et interfaces](diagramme-de-blocs.md) · **Sert à** : [AMDEC procédé de fabrication](amdec-processus-fabrication.md), [AMDEC moyen neuf, chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md), [Risques](../../management-de-projet/fil-4-pilotage/risques.md), [Fiabilité](../../mathematiques/fil-4-statistiques/fiabilite.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md)
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Développer », niveau 2 « Proposer des solutions dans un cas complexe » et niveau 3 « Proposer des solutions validées », composante essentielle « En validant chaque solution de façon pertinente » ; ressources R3.05, R4.05 et R5.05 « Ingénierie de construction mécanique » ; approfondissement : Diplôme d'ingénieur du Conservatoire national des arts et métiers (Cnam), spécialité mécanique, parcours structure (CYC9403A), inscrit au répertoire national des certifications professionnelles (RNCP) sous les fiches 39056 puis 42534, blocs de compétences BC02 (bloc « Concevoir, dimensionner et protyper [sic] des produits ou des systèmes mécaniques industriels complexes ») et BC04 (bloc « Installer, mettre en service, maintenir et faire évoluer techniquement les systèmes mécaniques industriels complexes ») ; référentiel du métier : NF EN IEC 60812
 
@@ -17,7 +17,7 @@ resume: Chaque fonction technique de la cellule de palettisation peut se perdre,
 
 Le diagramme de blocs du cours précédent montre comment la cellule de palettisation remplit ses fonctions. Le convoyeur amène les cartons, le robot les prend par ventouses, l'automate programmable (API) compte les couches. Tout cela décrit la cellule quand elle marche.
 
-Or une cellule tombe aussi en panne. Un vacuostat encrassé par la farine ne voit plus la perte de vide : le carton de 12 kg tombe pendant le transfert. Un opérateur neutralise (« shunte ») la barrière immatérielle pour évacuer une palette plus vite : la protection des personnes disparaît.
+Or une cellule tombe aussi en panne. Un vacuostat encrassé par la poussière fine d'emballage ne voit plus la perte de vide : le carton de 12 kg tombe pendant le transfert. Un opérateur neutralise (« shunte ») la barrière immatérielle pour évacuer une palette plus vite : la protection des personnes disparaît.
 
 L'**analyse des modes de défaillance, de leurs effets et de leur criticité (AMDEC)** recense ces défaillances avant qu'elles n'arrivent. Elle part des fonctions techniques, pas des pannes déjà vues. Elle classe chaque défaillance par sa criticité, puis décide des actions qui la font baisser.
 
@@ -38,7 +38,7 @@ La norme NF EN IEC 60812 décrit l'analyse des modes de défaillance et de leurs
 
 - **Défaillance.** La fin de l'aptitude d'un constituant à accomplir sa fonction technique : la ventouse ne tient plus le carton.
 - **Mode de défaillance.** La manière dont la défaillance se voit, du point de vue de la fonction : « vide insuffisant », « butée qui ne monte pas ».
-- **Cause.** Ce qui produit le mode : lèvres de ventouse usées, vérin grippé par la farine, câble coupé.
+- **Cause.** Ce qui produit le mode : lèvres de ventouse usées, vérin grippé par les poussières d'emballage, câble coupé.
 - **Effet.** La conséquence du mode, d'abord sur le constituant, puis sur une fonction de service du cahier des charges : FP1 (constituer des palettes), FC3 (convoyeur amont) ou FC6 (protéger les personnes).
 - **Détection.** Le moyen de voir le mode ou sa cause avant que l'effet n'atteigne la production ou une personne.
 
@@ -67,15 +67,32 @@ Pour chaque partie, on écrit ses pannes dans un **tableau**.
 Chaque ligne du tableau décrit une seule panne.
 :::
 
-## AMDEC produit, procédé et machine
+## AMDEC produit, procédé de fabrication et moyen
 
-La même méthode s'applique à trois objets différents. On choisit l'objet avant d'ouvrir la grille : c'est lui qui fixe ce que l'on appelle « fonction » et « effet ».
+La même méthode s'applique à des objets différents. L'équipe fixe le périmètre et le responsable avant d'ouvrir la grille : ils déterminent ce que signifient « fonction », « cause » et « effet ».
 
-- **AMDEC produit.** Elle porte sur la conception du produit. Pour l'intégrateur, la cellule est son produit : le préhenseur tient-il le carton de 12 kg en toute circonstance ?
-- **AMDEC procédé.** Elle porte sur les étapes de fabrication. Ici, les étapes de la palettisation : prise, transfert, dépose, changement de couche, évacuation.
-- **AMDEC machine.** Elle porte sur un moyen de production en service, pour préparer sa maintenance. La biscuiterie la fera sur la cellule installée.
+- **AMDEC produit ou conception.** Elle porte sur le produit ou le système conçu. Dans ce cours, Mécapont conçoit la cellule d'AeroRive : le préhenseur tient-il le carton dans les conditions définies ?
+- **AMDEC procédé de fabrication.** Elle porte sur les opérations qui transforment le produit. Le cours lié étudie l'usinage, le contrôle, l'identification et l'emballage des supports aéronautiques d'AeroRive.
+- **AMDEC moyen ou machine.** Elle porte sur le moyen de production et ses fonctions, ses interfaces et ses défaillances. Le Fil 3 suit l'acquisition, l'intégration et le chantier de la cellule neuve ; les analyses d'exploitation ou de maintenance gardent leur objectif et leur responsable propres.
 
-Ce cours conduit une AMDEC produit de la cellule. Il en garde les effets sur les fonctions de service, car ce sont elles que la biscuiterie a payées.
+La prise, le transfert et la dépose décrivent ici les conditions d'utilisation de la cellule et aident à chercher les défaillances de sa conception. Leur description ne transforme pas cette AMDEC produit en AMDEC du procédé qui fabrique les supports. Si le projet étudie un procédé de palettisation comme objet séparé, il en définit le périmètre, le propriétaire et les liens avec l'AMDEC du moyen.
+
+Ce cours conduit une AMDEC produit/conception de la cellule. Il relie les effets aux fonctions de service demandées dans le cahier des charges et transmet les risques de conception au contexte d'intégration.
+
+### Ce que cette AMDEC prouve — et ce qu'elle ne prouve pas
+
+L'AMDEC produit de ce chapitre organise l'identification des modes de défaillance de la cellule conçue. Elle relie ces modes aux fonctions du cahier des charges, aux causes, aux effets, aux contrôles et aux actions. Elle sert de support au raisonnement d'ingénierie et à la traçabilité du projet.
+
+Pour un moyen neuf mis sur le marché ou en service à partir du 20 janvier 2027, le cadre réglementaire de référence est le règlement (UE) 2023/1230. Le fabricant doit satisfaire les obligations qui lui incombent, notamment l'évaluation de conformité applicable, la documentation technique, la déclaration UE de conformité et le marquage CE lorsque requis. Cette AMDEC n'est ni la procédure de conformité ni une garantie à elle seule que toutes les exigences réglementaires sont couvertes. [Règlement (UE) 2023/1230, articles 10, 21, 24, 25 et 54](https://eur-lex.europa.eu/eli/reg/2023/1230/en)
+
+Le dossier de projet garde donc deux liens explicites : les lignes d'AMDEC qui informent l'analyse des risques de la machine, et la matrice des exigences et des preuves que le responsable de conformité doit maintenir. Le cours suivant étudie les risques de fabrication de la pièce ; le Fil 3 suit le moyen, son installation et sa réception.
+
+::: facile
+Cette AMDEC aide à étudier la conception de la cellule.
+Elle ne remplace pas la procédure de conformité.
+Le fabricant garde les obligations liées à son rôle.
+Les preuves et les essais se suivent dans un dossier séparé.
+:::
 
 ::: facile
 La méthode peut étudier un **produit**, une **façon de fabriquer** ou une **machine**.
@@ -235,9 +252,9 @@ $$A = \frac{\text{MTBF}}{\text{MTBF} + \text{MTTR}}$$
 - **Résultat.** $A \approx 0{,}962 \geq 0{,}95$.
 - **Interprétation.** Le critère est tenu, avec une marge de 1,2 point seulement : une ligne AMDEC qui allonge les réparations peut le faire tomber.
 
-## Approfondissement : limites de l'indice G × F × D et fréquences calculées
+## Approfondissement : limites de l'indice G × F × D et fréquences calculées (BAC+5)
 
-Cette partie relève du niveau ingénieur : blocs BC02 « Concevoir, dimensionner et protyper [sic] des produits ou des systèmes mécaniques industriels complexes » et BC04 « Installer, mettre en service, maintenir et faire évoluer techniquement les systèmes mécaniques industriels complexes » du diplôme d'ingénieur du Cnam.
+Cette partie relève du niveau ingénieur : blocs BC02 « Concevoir, dimensionner et prototyper des produits ou des systèmes mécaniques industriels complexes » et BC04 « Installer, mettre en service, maintenir et faire évoluer techniquement les systèmes mécaniques industriels complexes » du diplôme d'ingénieur du Cnam.
 
 **Un produit de notes ordinales.** $G$, $F$ et $D$ sont des rangs, pas des mesures : passer de 2 à 4 ne double pas le risque. Leur produit ne prend que 16 valeurs différentes sur les $4^3 = 64$ triplets possibles. Six triplets donnent $C = 16$, dont $(4\,;\,1\,;\,4)$ et $(1\,;\,4\,;\,4)$ : une blessure rare et invisible pèse autant qu'un arrêt bénin fréquent.
 
@@ -307,9 +324,19 @@ Ce cours ferme le fil 2. Le fil 1 avait fixé les fonctions de service et leurs 
 
 Ses résultats partent dans trois directions. Les lignes encore au-dessus du seuil entrent au registre des [risques](../../management-de-projet/fil-4-pilotage/risques.md) du projet. Les taux de défaillance se calculent avec le cours [Fiabilité](../../mathematiques/fil-4-statistiques/fiabilite.md). Les actions décidées deviennent des essais de la branche droite du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md).
 
+## Contexte borné DDD : conception du moyen
+
+Le bureau d'études qui conçoit la cellule tient ce contexte et la référence pour l'architecture étudiée, les fonctions techniques, les constituants et leurs interfaces. Il possède l'AMDEC de conception de la cellule : chaque ligne relie une fonction, un mode, une cause, un effet, une détection et une action. Les obligations contractuelles restent au contexte achat ; le fabricant reste responsable des tâches de conformité qui lui incombent.
+
+Dans le fil AeroRive, **Mécapont** fournit et conçoit la cellule de l'offre retenue. Ce nom identifie l'acteur du scénario de conception ; il ne suffit pas à lui seul à établir son rôle juridique de fabricant au titre du règlement.
+
+**Entrées.** `CdCF approuvé`, `Offre retenue`, `Baseline d'interfaces`, critères des fonctions de service et conditions du procédé. **Sorties.** `Configuration de référence publiée`, risques techniques transmis au registre projet, essais de conception proposés et actions affectées à un responsable.
+
+**Invariant.** Une modification de préhenseur, de programme ou de protection crée une nouvelle révision de configuration et déclenche la revue des lignes et preuves affectées. Le cours AMDEC moyen du Fil 3 consomme ces risques pour préparer l'intégration sur site ; il ne reprend pas la propriété de la conception du fournisseur.
+
 # Exemple travaillé
 
-Le bureau d'études de l'intégrateur ouvre la grille AMDEC du préhenseur. Autour de la table : la conception, la maintenance de la biscuiterie et le responsable de la sécurité. Le seuil d'action est fixé à $C \geq 12$, avec la règle de gravité.
+Le bureau d'études de l'intégrateur ouvre la grille AMDEC du préhenseur. Autour de la table : la conception, la maintenance d'AeroRive et le responsable de la sécurité. Le seuil d'action est fixé à $C \geq 12$, avec la règle de gravité.
 
 **Étape 1 — Choisir la fonction.** Le diagramme de blocs place le préhenseur entre le robot et le carton. Sa fonction technique FT22 est « maintenir le carton » pendant le transfert. Les ventouses, le générateur de vide, le distributeur et le vacuostat la réalisent.
 
@@ -433,7 +460,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 Au bout du convoyeur d'accumulation, une butée montée sur un vérin arrête chaque carton en position de prise ; un capteur de présence confirme son arrivée. La fonction technique est FT12 (arrêter le carton) en position de prise. Le groupe a relevé trois modes, déjà cotés :
 
-- la butée ne monte pas (vérin grippé par la farine) : le capteur ne voit pas le carton arrêté à temps, et l'automate arrête le convoyeur ; $G = 2$, $F = 3$, $D = 1$ ;
+- la butée ne monte pas (vérin grippé par les poussières d'emballage) : le capteur ne voit pas le carton arrêté à temps, et l'automate arrête le convoyeur ; $G = 2$, $F = 3$, $D = 1$ ;
 - la butée monte trop tard : le carton s'arrête décalé de 30 mm, la prise est décentrée et la couche se monte mal ; $G = 2$, $F = 3$, $D = 3$ ;
 - la butée monte sous un carton qui passe (capteur encrassé qui envoie un faux signal) : le carton est soulevé et coincé ; $G = 2$, $F = 2$, $D = 4$.
 
@@ -621,7 +648,7 @@ print(f"MTTR maximal : {fr(max_mttr, 3)} h")
 
 ## Exercice 3 — Classer cinq modes et dépenser le budget (exercice pivot : décision)
 
-La biscuiterie et l'intégrateur arrêtent la grille de la cellule avant la réception. Cinq modes restent à décider. Le plan de la cellule les situe.
+AeroRive et l'intégrateur arrêtent la grille de la cellule avant la réception. Cinq modes restent à décider. Le plan de la cellule les situe.
 
 ![Plan de la cellule robotisée de palettisation, vue de dessus, même disposition que dans l'analyse interne, sans échelle : convoyeur d'accumulation arrivant par le haut avec butée et capteur de présence (M4), robot à 4 axes au centre avec son préhenseur à ventouses (M2) et son vacuostat (M1), générateur de vide et silencieux (M5), postes de palettisation gauche et droit avec barrières immatérielles aux sorties de palettes (M3), magasin de palettes vides en haut à droite, table de sortie vers la filmeuse en bas, enceinte grillagée de 2 m et portillon de maintenance à droite](img/amdec-cellule.svg)
 
@@ -629,17 +656,17 @@ La biscuiterie et l'intégrateur arrêtent la grille de la cellule avant la réc
 
 - **Disposition.** C'est celle du plan de l'[analyse interne](analyse-fonctionnelle-interne.md) : convoyeur par le haut, robot au centre, postes à gauche et à droite, table de sortie en bas.
 - **Cercle et carré violets.** Le robot à 4 axes et son préhenseur à ventouses, où se trouvent M2 (ventouse usée) et M1 (vacuostat aveugle, en cyan).
-- **Cadre cyan.** Le générateur de vide et son silencieux, que la farine peut colmater (M5).
+- **Cadre cyan.** Le générateur de vide et son silencieux, que les poussières d'emballage peuvent colmater (M5).
 - **Traits rouges.** Les barrières immatérielles aux sorties de palettes des deux postes verts ; M3 est le shunt posé par un opérateur.
 - **Convoyeur marron.** Il amène les cartons jusqu'à la butée, dont le vérin peut se gripper (M4).
 - **Interprétation.** Les cinq modes touchent trois blocs du diagramme de blocs : le préhenseur (M1, M2, M5), la sécurité (M3) et le convoyeur (M4).
 
 | Mode | Cause | Effet | Détection | $G$ | $F$ | $D$ |
 |---|---|---|---|---|---|---|
-| M1 : le vacuostat ne détecte pas une perte de vide | membrane encrassée par la farine | carton lâché, palette à refaire (FP1) | aucune | 3 | 2 | 4 |
+| M1 : le vacuostat ne détecte pas une perte de vide | membrane encrassée par les poussières d'emballage | carton lâché, palette à refaire (FP1) | aucune | 3 | 2 | 4 |
 | M2 : vide insuffisant | lèvres de ventouse usées | prise ratée, arrêt court (FP1) | contrôle visuel à la prise de poste | 2 | 4 | 2 |
 | M3 : barrière immatérielle shuntée | shunt posé pour évacuer plus vite | personne dans la zone du robot (FC6) | ronde de l'encadrement | 4 | 2 | 3 |
-| M4 : butée bloquée en bas | vérin grippé par la farine | arrêt du convoyeur amont (FC3) | capteur de présence et temporisation | 2 | 3 | 1 |
+| M4 : butée bloquée en bas | vérin grippé par les poussières d'emballage | arrêt du convoyeur amont (FC3) | capteur de présence et temporisation | 2 | 3 | 1 |
 | M5 : vide plus faible sur toutes les prises | silencieux du générateur de vide colmaté | prises ratées, arrêts courts (FP1) | maintenance préventive | 2 | 3 | 3 |
 
 M1 touche FT23 (contrôler la prise), M2 FT22 (maintenir le carton), M4 FT12 (arrêter le carton) et M5 FT21 (créer le vide). M3 touche la barrière immatérielle, qui assure la fonction de service FC6.
@@ -818,6 +845,102 @@ for mode, notes in after.items():
 
 **Une AMDEC ne se termine pas sur un classement : elle se termine sur des actions payées, des criticités recalculées et des lignes ouvertes confiées au registre des risques.**
 
+## Exercice 4 — Revoir la ligne après un changement de format
+
+AeroRive ajoute un format de carton plus haut, tout en gardant la masse maximale de 12 kg. La fonction FT22 « maintenir le carton pendant le transfert » reste identique, mais le centre de gravité est différent. L'équipe repère une ligne initiale $G=3$, $F=2$, $D=2$, où la détection est le contrôle visuel au changement de format.
+
+1. Calculez la criticité initiale.
+2. Nommez deux éléments de conception à examiner avant de conserver les anciennes notes.
+3. Le groupe propose $D=3$ tant que la prise n'a pas été vérifiée sur le nouveau format. Calculez la priorité provisoire.
+
+::: demonstration
+**Données.** La fonction et la gravité sont conservées provisoirement ; le format change le centre de gravité. L'équipe augmente la note de non-détection de 2 à 3 en attendant un essai.
+
+**On cherche.** L'indice et les éléments qui justifient une revue de conception.
+
+**Raisonnement.** Démonstration directe : on recalcule sans confondre la conséquence supposée et les paramètres physiques qui peuvent changer la prise.
+
+**Étape 1.** Avant changement, $C=3\times2\times2=12$.
+
+**Étape 2.** Vérifier l'empreinte et la disposition des ventouses, l'effort disponible, la position du centre de gravité et les marges de vide dans les cas de carton déformé ou poreux.
+
+**Étape 3.** Avec $D=3$, $C=3\times2\times3=18$.
+
+**Conclusion.** La ligne reste à traiter selon le seuil du cours. Les notes deviennent définitives après essai représentatif et mise à jour des preuves.
+:::
+
+## Exercice 5 — Prouver qu'une action de détection fonctionne
+
+Pour un carton qui glisse, l'action consiste à surveiller le vide avant la levée et à interrompre le cycle si le seuil n'est pas atteint. Le fournisseur réalise un essai avec un carton nominal et annonce $D=1$. L'opérateur rappelle que plusieurs cartons sont poreux et que les ventouses s'usent.
+
+1. Le carton nominal seul permet-il de fermer la ligne ?
+2. Donnez trois cas d'essai qui représentent les limites prévues.
+3. Quelles preuves doivent accompagner la nouvelle note de détection ?
+
+::: demonstration
+**Données.** La détection automatique est nouvelle, mais le plan d'essai ne comporte qu'un carton nominal.
+
+**On cherche.** Si l'action et sa preuve couvrent les conditions d'utilisation.
+
+**Raisonnement.** Démonstration directe : une note de détection évalue la chance de voir le mode avant l'effet. Il faut donc provoquer ou simuler les conditions qui masquent la perte de prise.
+
+**Étape 1.** Non. Un essai nominal montre seulement le fonctionnement pour cette référence, cette configuration et cette date.
+
+**Étape 2.** Ajouter un carton poreux, une charge maximale prévue et une ventouse proche de son critère de remplacement. Vérifier aussi un défaut de capteur ou un signal hors plage.
+
+**Étape 3.** Conserver la version du programme, la configuration, les critères d'arrêt, les résultats de chaque cas, les défauts injectés, les signatures et le traitement des écarts. Confirmer que le redémarrage ne permet pas de contourner la barrière.
+
+**Conclusion.** La note D=1 est défendable seulement lorsque l'essai représente les cas importants et que la réaction est confirmée. Sinon, garder une note provisoire et l'action ouverte.
+:::
+
+## Exercice 6 — Séparer l'AMDEC produit de l'AMDEC procédé
+
+Un essai révèle que des cartons sont mal placés sur la palette. Le problème peut provenir de la trajectoire programmée, d'une erreur de format dans l'ordre de production ou d'un carton livré avec des dimensions différentes. L'équipe doit ouvrir les bonnes analyses sans fusionner les causes.
+
+1. Pour chacune des trois causes, indiquez l'analyse à mettre à jour en premier.
+2. Rédigez une question de revue pour chaque équipe.
+3. Proposez un lien de traçabilité entre les analyses.
+
+::: demonstration
+**Données.** Trois sources possibles contribuent au même symptôme : configuration de la cellule, information de production et variation du produit d'emballage.
+
+**On cherche.** À répartir l'étude selon son objet tout en gardant l'effet commun visible.
+
+**Raisonnement.** Démonstration directe : l'AMDEC produit examine la conception de la cellule ; l'AMDEC procédé examine la séquence réelle de préparation et de palettisation ; la conformité de la matière reçue relève des contrôles d'approvisionnement et du procédé d'entrée.
+
+**Étape 1.** Trajectoire programmée : AMDEC produit/conception. Mauvais format dans l'ordre : AMDEC procédé et gestion de configuration. Dimensions du carton hors spécification : AMDEC procédé de réception et contrôle fournisseur.
+
+**Étape 2.** Conception : la trajectoire conserve-t-elle la stabilité sur toute l'enveloppe validée ? Procédé : l'ordre sélectionne-t-il la recette selon la référence correcte ? Entrée : la dimension est-elle mesurée et le lot isolé si elle sort de la tolérance ?
+
+**Étape 3.** Utiliser un identifiant commun d'événement ou d'exigence ; consigner l'effet « palette à reprendre », le lot, la version de configuration et les actions, puis renvoyer chaque cause à son analyse propriétaire.
+
+**Conclusion.** Un symptôme partagé n'impose pas une AMDEC unique. Chaque responsable traite les causes de son périmètre et transmet les preuves utiles.
+:::
+
+## Exercice 7 — Transmettre les risques et les preuves au projet
+
+La cellule de palettisation doit être remplacée. L'AMDEC de conception du nouveau moyen comporte trois lignes : carton lâché pendant le transfert, palettisation incorrecte après sélection d'une mauvaise recette et accès à une zone dangereuse pendant le réglage. Le projet prépare le dossier d'achat et de réception.
+
+1. Pour chaque ligne, proposez un élément à transmettre au cahier des charges ou au fournisseur.
+2. Distinguez une preuve d'essai contractuelle d'une preuve de conformité réglementaire.
+3. Citez l'étape du projet où les interfaces et les preuves doivent être confirmées.
+
+::: demonstration
+**Données.** Les trois lignes concernent la tenue de charge, la configuration et la protection des personnes.
+
+**On cherche.** À transmettre des demandes vérifiables sans prétendre que l'AMDEC suffit à démontrer la conformité.
+
+**Raisonnement.** Démonstration directe : une exigence d'achat doit indiquer une fonction, une condition et un résultat observable. Les vérifications contractuelles du client et la procédure réglementaire du fabricant ont des responsabilités et des périmètres distincts.
+
+**Étape 1.** Tenue de charge : demander un essai de prise et transfert pour l'enveloppe de cartons validée. Recette : exiger une sélection liée à l'ordre, un blocage en cas de référence incohérente et un enregistrement de version. Réglage : demander la description des modes et protections applicables, puis définir l'essai de réception convenu.
+
+**Étape 2.** L'essai contractuel répond au critère accepté par le client. Le fabricant maintient les documents et suit la procédure d'évaluation de conformité applicable au règlement (UE) 2023/1230 pour les machines concernées à partir du 20 janvier 2027. Une fiche FAT ou cette AMDEC ne remplace pas ces obligations.
+
+**Étape 3.** Confirmer les interfaces au lancement de la conception, les preuves attendues avant la réception usine et les prérequis site avant la réception sur site. L'AMDEC du [moyen neuf, du chantier et de la réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md) poursuit ce suivi.
+
+**Conclusion.** Les risques du produit alimentent le CdCF, les essais et la revue d'intégration. Ils ne constituent pas une déclaration de conformité.
+:::
+
 # Ce qu'il faut retenir
 
 - L'AMDEC part des fonctions techniques et du diagramme de blocs, pas des pannes déjà vues.
@@ -846,6 +969,12 @@ for mode, notes in after.items():
 
   - $\boldsymbol{A = \dfrac{\text{MTBF}}{\text{MTBF} + \text{MTTR}}}$
 
+- Les changements de format, de programme ou de composants peuvent rendre une cotation ou un essai antérieur non représentatif.
+
+- Une AMDEC produit/conception partage ses risques avec le cahier des charges, l'AMDEC procédé et l'AMDEC du moyen, tout en laissant chaque analyse dans son périmètre.
+
+- Pour les machines neuves visées à partir du 20 janvier 2027, l'AMDEC ne remplace pas la procédure applicable au titre du [règlement (UE) 2023/1230](https://eur-lex.europa.eu/eli/reg/2023/1230/en).
+
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
@@ -858,6 +987,9 @@ for mode, notes in after.items():
 | Calculer la fiabilité d'une chaîne | $\lambda = \sum \lambda_i$, $\text{MTBF} = 1 / \lambda$, $R(t) = e^{-\lambda t}$ | Règle 5 |
 | Vérifier la disponibilité | $A = \text{MTBF} / (\text{MTBF} + \text{MTTR}) \geq 0{,}95$ | Règle 5, exercice 2 |
 | Convertir une classe de fréquence | $\lambda T < 1$ pour $F = 1$ | Approfondissement |
+| Revoir une cotation | répéter la revue après un changement et après un essai représentatif | Exercices 4-5 |
+| Séparer les périmètres | produit/conception, procédé, moyen ; tracer les causes entre propriétaires | Exercice 6 |
+| Préparer un moyen neuf | transmettre exigences et preuves, sans confondre réception et conformité | Exercice 7 |
 
 # Ressources et liens
 
@@ -865,3 +997,6 @@ for mode, notes in after.items():
 - [AMDEC machine et maintenance industrielle](https://www.youtube.com/results?search_query=AMDEC+machine+maintenance+industrielle)
 - [Fiabilité, taux de défaillance et MTBF](https://www.youtube.com/results?search_query=fiabilit%C3%A9+taux+de+d%C3%A9faillance+MTBF)
 - [NF EN IEC 60812, analyse des modes de défaillance et de leurs effets, AMDE et AMDEC (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-iec-60812/failure-modes-and-effects-analysis-fmea-and-fmeca/fa190819/82106)
+- [Règlement (UE) 2023/1230 relatif aux machines — texte officiel EUR-Lex](https://eur-lex.europa.eu/eli/reg/2023/1230/en)
+- [AMDEC procédé de fabrication — suite du fil rouge](amdec-processus-fabrication.md)
+- [AMDEC du moyen neuf, du chantier et de la réception — suite du fil rouge](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md)

@@ -15,7 +15,7 @@ resume: Une fonction de service ne se vérifie que si elle porte des chiffres. O
 
 ## Le problème : une fonction sans chiffre ne se vérifie pas
 
-Le cours précédent a listé les treize fonctions du moyen de palettisation de la biscuiterie. La première fonction principale (FP1) porte sur les palettes européennes (EUR). Elle s'écrit : « constituer des palettes EUR à partir des cartons de la ligne 3 ». Le tri croisé a donné un poids à six de ces fonctions.
+Le cours précédent a listé les treize fonctions du moyen de palettisation d'AeroRive. La première fonction principale (FP1) porte sur les palettes européennes (EUR). Elle s'écrit : « constituer des palettes EUR à partir des cartons de la ligne 3 ». Le tri croisé a donné un poids à six de ces fonctions.
 
 Cette phrase ne dit pas combien de palettes sortent en une heure, ni quelle hauteur elles atteignent. Deux fournisseurs peuvent la lire de deux façons. À la réception, personne ne pourra dire si la machine livrée la remplit.
 
@@ -190,7 +190,7 @@ Le rapport $r$ convient pour un minimum comme pour un maximum. Pour la disponibi
 
 ## Règle 5 — Noter chaque critère, puis pondérer
 
-La biscuiterie note chaque critère sur 4, à partir de $r$. C'est une règle d'entreprise, fixée avant d'ouvrir les offres.
+AeroRive note chaque critère sur 4, à partir de $r$. C'est une règle d'entreprise, fixée avant d'ouvrir les offres.
 
 | Position de l'offre | Note $n_i$ |
 |---|---|
@@ -218,7 +218,7 @@ La satisfaction $S$ va de 0 à 1. C'est le numérateur de la valeur $V = S / C$ 
 
 ## Tableau des symboles et termes
 
-| Terme ou symbole | Signification | Exemple (biscuiterie) |
+| Terme ou symbole | Signification | Exemple (AeroRive) |
 |---|---|---|
 | Critère d'appréciation | grandeur observée pour juger une fonction | cadence au nouveau format |
 | Niveau $x_N$ | valeur visée, avec son unité et son sens | ≥ 24 palettes/h |
@@ -247,9 +247,17 @@ Ce cours reprend les fonctions et les poids du cours précédent. Il leur ajoute
 
 La notation des offres sert lors de la consultation des fournisseurs, traitée dans [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md). Chaque critère deviendra un essai de réception du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md). Un critère F0 manqué est un risque majeur du projet, à suivre dans le registre des [risques](../../management-de-projet/fil-4-pilotage/risques.md).
 
+## Contexte borné DDD : référentiel de critères
+
+Ce module reçoit `Fonctions de service priorisées`. Le demandeur reste propriétaire des critères, de leurs unités, valeurs, tolérances, flexibilités, poids et règles de notation.
+
+**Entrée.** `Fonctions de service priorisées`. **Sortie publiée.** `Critères d'acceptation définis` ; le CdCF approuvé consolide ensuite cette baseline et les réponses des offres.
+
+L'invariant est qu'une valeur attendue reste mesurable et liée à une fonction et à une révision du besoin. Toute flexibilité F0 doit être satisfaite ; si une exigence ne possède ni règle de décision ni méthode de vérification, elle demeure ouverte et ne peut pas être considérée comme validée.
+
 # Exemple travaillé
 
-La biscuiterie reçoit une première offre, l'offre P. On la juge sur cinq critères, un par fonction pesée dans l'exercice pivot du cours précédent. Les poids du tri croisé y sont repris tels quels : 35 %, 35 %, 15 %, 10 % et 5 %.
+AeroRive reçoit une première offre, l'offre P. On la juge sur cinq critères, un par fonction pesée dans l'exercice pivot du cours précédent. Les poids du tri croisé y sont repris tels quels : 35 %, 35 %, 15 %, 10 % et 5 %.
 
 | Critère | Fonction | Niveau | Limite | Classe | Poids $w_i$ | Offre P |
 |---|---|---|---|---|---|---|
@@ -519,7 +527,7 @@ for name, layers, carton_height in FORMATS:
 
 ## Exercice 3 — Choisir entre deux offres (exercice pivot : décision)
 
-La biscuiterie compare deux offres A et B sur les cinq critères de l'exemple travaillé, avec les mêmes niveaux, limites, classes et poids.
+AeroRive compare deux offres A et B sur les cinq critères de l'exemple travaillé, avec les mêmes niveaux, limites, classes et poids.
 
 | Critère | Poids | Offre A | Offre B |
 |---|---|---|---|
