@@ -80,7 +80,7 @@ Pour mesurer la longueur d'une trajectoire, on la remplace par une ligne brisée
 
 $$\sqrt{x'(t)^2 + y'(t)^2}\; h$$
 
-Additionner ces longueurs ressemble à additionner les aires de rectangles sous une courbe : on obtient une **intégrale**, celle de la norme de la vitesse. Sur l'arc de l'exercice 1, 4 segments donnent $\approx 4{,}66$ et l'intégrale vaut $14/3 \approx 4{,}67$.
+Additionner ces longueurs ressemble à additionner les aires de rectangles sous une courbe : on obtient une **intégrale**, celle de la norme de la vitesse. Sur l'arc de l'exercice 2, 4 segments donnent $\approx 4{,}66$ et l'intégrale vaut $14/3 \approx 4{,}67$.
 :::
 
 ::: niveau BAC+1
@@ -88,7 +88,7 @@ Pour mesurer la longueur d'une trajectoire, on l'approche par une ligne brisée 
 
 $$\sqrt{x'(t_k)^2 + y'(t_k)^2}\;(t_{k+1} - t_k)$$
 
-Leur somme est une somme de Riemann de la fonction $\|\vec{v}\|$ ; quand le pas tend vers 0, elle tend vers son intégrale. Sur l'arc de l'exercice 1, 4 segments donnent $\approx 4{,}66$ et la limite vaut $14/3 \approx 4{,}67$.
+Leur somme est une somme de Riemann de la fonction $\|\vec{v}\|$ ; quand le pas tend vers 0, elle tend vers son intégrale. Sur l'arc de l'exercice 2, 4 segments donnent $\approx 4{,}66$ et la limite vaut $14/3 \approx 4{,}67$.
 :::
 
 ::: niveau BAC+2
@@ -206,7 +206,7 @@ $$L = \int_a^b \sqrt{1 + f'(x)^2}\;\mathrm{d}x$$
 
 ![1. L'arc x = t², y = (2/3)t³ pour t de 0 à √3, et une ligne brisée de 4 segments qui l'approche : ≈ 4,66 au lieu de 14/3 ≈ 4,67. 2. Zoom sur un petit morceau : le segment ds est l'hypoténuse du triangle de côtés dx = x′(t) dt et dy = y′(t) dt](img/courbes-longueur.svg)
 
-Il y a une deuxième lecture, très utile : $\|\vec{v}(t)\|$ est une vitesse, et la distance parcourue est l'**aire sous la courbe de la vitesse**, exactement comme en physique. L'exercice 1 le montre sur un graphe.
+Il y a une deuxième lecture, très utile : $\|\vec{v}(t)\|$ est une vitesse, et la distance parcourue est l'**aire sous la courbe de la vitesse**, exactement comme en physique. L'exercice 2 le montre sur un graphe.
 
 ## Coordonnées polaires
 
@@ -266,7 +266,7 @@ Le **pas** est la montée sur un tour : $p = 2\pi c$.
 
 **Ce que cela représente.**
 
-- **Données.** L'hélice est enroulée sur un cylindre de rayon $a$ ; on déroule le cylindre (dessin 2 de l'exercice 3).
+- **Données.** L'hélice est enroulée sur un cylindre de rayon $a$ ; on déroule le cylindre (dessin 2 de l'exercice 6).
 - **Méthode.** Un tour devient l'hypoténuse d'un triangle rectangle de base $2\pi a$ et de hauteur le pas $p = 2\pi c$.
 - **Résultat.** La pente $p / (2\pi a)$ est constante, donc la torsion aussi ; si $c = 0$, $\kappa = 1/a$ et $\tau = 0$.
 - **Interprétation.** L'hélice monte toujours au même rythme ; sans montée, elle redevient un cercle.
@@ -392,7 +392,68 @@ Avec 8 segments, on trouve $\approx 189{,}00$ mm ; avec 10 000, $\approx 193{,}7
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Longueur d'un arc
+## Exercice 1 — Un arc de contournage
+
+**Difficulté : 1/5**
+
+Une fraise contourne un arc de cercle de rayon 20 mm. Son centre suit $x = 20\cos t$, $y = 20\sin t$, pour $t$ de 0 à $\pi$.
+
+1. Donner les points de départ et d'arrivée, et le point de paramètre $t = \pi/2$.
+2. Calculer le vecteur vitesse en $t = \pi/2$ et sa norme.
+3. Calculer la longueur de l'arc.
+
+**Solution**
+
+1. **Points.** Départ $(20 \,; 0)$, arrivée $(-20 \,; 0)$ ; en $t = \pi/2$, le point est $(0 \,; 20)$, au sommet de l'arc.
+2. **Vitesse.** $\vec{v}(t) = (-20\sin t \,; 20\cos t)$, donc $\vec{v}(\pi/2) = (-20 \,; 0)$, de norme 20 : elle est horizontale, tangente à l'arc au sommet.
+3. **Longueur.** La norme de la vitesse vaut 20 pour tout $t$ : $L = 20 \times \pi \approx 62{,}83$ mm.
+
+::: demonstration
+
+**Données.** $x = 20\cos t$, $y = 20\sin t$, $t \in [0 \,; \pi]$.
+
+**On cherche.** Les points remarquables, la vitesse en $t = \pi/2$ et la longueur.
+
+**Raisonnement.** Démonstration directe : on dérive chaque coordonnée, puis on intègre la norme de la vitesse.
+
+**Étape 1.** On dérive : $x'(t) = -20\sin t$ et $y'(t) = 20\cos t$.
+
+**Étape 2.** La norme vaut $\sqrt{400\sin^2 t + 400\cos^2 t} = \sqrt{400} = 20$, car $\sin^2 t + \cos^2 t = 1$.
+
+**Étape 3.** On intègre une constante :
+
+$$L = \int_0^{\pi} 20\;\mathrm{d}t = 20\pi \approx 62{,}83$$
+
+**Conclusion.** La fraise va de $(20 \,; 0)$ à $(-20 \,; 0)$ en parcourant 62,83 mm, la moitié du périmètre d'un cercle de rayon 20 mm.
+
+:::
+
+```python run
+from math import cos, pi, sin, sqrt
+
+RADIUS = 20   # mm
+STEP_COUNT = 1000
+
+t = pi / 2
+velocity = (-RADIUS * sin(t), RADIUS * cos(t))
+print(f"v(π/2) = ({velocity[0]:g} ; {round(velocity[1], 9) + 0.0:g})")
+step = pi / STEP_COUNT
+length = sum(sqrt((RADIUS * sin((k + 0.5) * step))**2 + (RADIUS * cos((k + 0.5) * step))**2) * step
+             for k in range(STEP_COUNT))
+print(f"L = {length:.2f} mm ; 20π = {RADIUS * pi:.2f} mm".replace(".", ","))
+```
+
+![Exercice 1 : arc de contournage x = 20 cos t, y = 20 sin t (mm), pour t de 0 à π ; départ (20 ; 0), arrivée (−20 ; 0) ; en t = π/2 le point est en (0 ; 20) et la vitesse vaut (−20 ; 0), tangente à l'arc ; longueur de l'arc 20π ≈ 62,83 mm](img/courbes-arc.svg)
+
+**Sur le graphe.**
+
+- **Arc.** Le demi-cercle bleu va du point vert au point violet, dans le sens inverse des aiguilles d'une montre.
+- **Vitesse.** Au sommet, la flèche rouge est horizontale et pointe vers la gauche : elle est tangente à l'arc.
+- **Interprétation.** La vitesse garde la même norme tout le long : la longueur est simplement 20 fois l'angle balayé, $\pi$.
+
+## Exercice 2 — Longueur d'un arc
+
+**Difficulté : 2/5**
 
 On considère la courbe $x = t^2$, $y = \frac{2}{3}t^3$, pour $t$ de 0 à $\sqrt{3}$.
 
@@ -478,7 +539,9 @@ print(f"L ≈ {length:.4f} ; 14/3 = {14 / 3:.4f}")
 - **Aire orange.** Sous cette courbe, de 0 à $\sqrt{3}$, elle vaut exactement $\frac{14}{3}$.
 - **Interprétation.** La longueur de l'arc est la distance parcourue : l'aire sous la vitesse.
 
-## Exercice 2 — Rayon de courbure d'un profil de came
+## Exercice 3 — Rayon de courbure d'un profil de came
+
+**Difficulté : 3/5**
 
 Le fond d'une came à rainure a pour profil $y = \frac{x^2}{40}$ (mm), pour $x$ de $-30$ à $30$. Un galet roule au fond de la rainure.
 
@@ -566,7 +629,158 @@ print(f"galet de {ROLLER_RADIUS} mm :", verdict)
 - **Courbe $R(x)$.** À droite, symétrique, elle est la plus basse en $x = 0$ (20 mm) et monte vite sur les côtés.
 - **Interprétation.** Le galet convient tant que son rayon reste sous le minimum de cette courbe : la ligne verte, à 15, est bien en dessous.
 
-## Exercice 3 — Interpolation hélicoïdale (exercice pivot : FAO)
+## Exercice 4 — Une came en spirale
+
+**Difficulté : 3/5**
+
+Une came de levée a pour profil, en coordonnées polaires, $r(\theta) = 20 + \dfrac{5}{\pi}\,\theta$ (mm), pour $\theta$ de 0 à $2\pi$. Un poussoir en appui sur le profil monte quand la came tourne.
+
+1. Calculer $r$ pour $\theta = 0$, $\pi/2$, $\pi$, $3\pi/2$ et $2\pi$, puis les coordonnées cartésiennes de ces points.
+2. Quelle est la levée sur un tour ? Quelle levée par degré de rotation ?
+3. Écrire les équations paramétriques $x(\theta)$, $y(\theta)$ du profil.
+
+**Solution**
+
+1. **Points.** $r = 20$ ; 22,5 ; 25 ; 27,5 ; 30 mm. Avec $x = r\cos\theta$ et $y = r\sin\theta$ : $(20 \,; 0)$, $(0 \,; 22{,}5)$, $(-25 \,; 0)$, $(0 \,; -27{,}5)$ et $(30 \,; 0)$.
+2. **Levée.** De 20 à 30 mm : 10 mm par tour, soit $10 / 360 \approx 0{,}0278$ mm par degré, la même partout : c'est la propriété de la spirale d'Archimède.
+3. **Équations.** $x(\theta) = \left(20 + \tfrac{5}{\pi}\theta\right)\cos\theta$ et $y(\theta) = \left(20 + \tfrac{5}{\pi}\theta\right)\sin\theta$.
+
+::: demonstration
+
+**Données.** $r(\theta) = 20 + \dfrac{5}{\pi}\,\theta$, pour $\theta \in [0 \,; 2\pi]$.
+
+**On cherche.** Les points remarquables, la levée, puis les équations cartésiennes paramétrées.
+
+**Raisonnement.** Démonstration directe : on remplace $\theta$, puis on applique le passage des coordonnées polaires aux coordonnées cartésiennes.
+
+**Étape 1.** Pour $\theta = \pi/2$ : $r = 20 + 5 \times 0{,}5 = 22{,}5$, puis $x = 22{,}5\cos(\pi/2) = 0$ et $y = 22{,}5\sin(\pi/2) = 22{,}5$. Les autres points se calculent de même.
+
+**Étape 2.** $r$ est une fonction affine de $\theta$, de coefficient $5/\pi$ mm par radian. Sur un tour, $\theta$ augmente de $2\pi$ :
+
+$$\Delta r = \frac{5}{\pi} \times 2\pi = 10$$
+
+Un degré vaut $\pi/180$ radian, d'où une levée de $10 / 360 \approx 0{,}0278$ mm par degré.
+
+**Étape 3.** Les relations $x = r\cos\theta$ et $y = r\sin\theta$ donnent les équations paramétriques, avec $\theta$ comme paramètre.
+
+**Conclusion.** Le profil passe de 20 à 30 mm du centre en un tour, avec une levée régulière d'environ 0,0278 mm par degré.
+
+:::
+
+```python run
+from math import cos, pi, sin
+
+BASE_RADIUS = 20       # mm
+LIFT_PER_RADIAN = 5 / pi
+
+
+def radius(theta):
+    """Polar radius of the cam profile."""
+    return BASE_RADIUS + LIFT_PER_RADIAN * theta
+
+
+def fr(value):
+    """Number with a French decimal comma, -0 shown as 0."""
+    return f"{round(value, 6) + 0.0:g}".replace(".", ",")
+
+
+for k, name in enumerate(("0", "π/2", "π", "3π/2", "2π")):
+    theta = k * pi / 2
+    r = radius(theta)
+    print(f"θ = {name} : r = {fr(r)} ; point ({fr(r * cos(theta))} ; {fr(r * sin(theta))})")
+lift = radius(2 * pi) - radius(0)
+print(f"levée : {fr(lift)} mm par tour, {lift / 360:.4f} mm par degré".replace(".", ","))
+```
+
+![Exercice 4 : came en spirale d'Archimède r = 20 + (5/π) θ (mm), pour θ de 0 à 2π ; points (20 ; 0) à θ = 0, (0 ; 22,5) à π/2, (−25 ; 0) à π, (0 ; −27,5) à 3π/2, (30 ; 0) à 2π : la levée vaut 10 mm par tour, soit environ 0,0278 mm par degré](img/courbes-spirale.svg)
+
+**Sur le graphe.**
+
+- **Spirale.** Le profil bleu s'éloigne du centre régulièrement en tournant dans le sens direct.
+- **Fermeture.** Au bout d'un tour, il revient sur l'axe des $x$ 10 mm plus loin : le trait rouge est la levée totale.
+- **Interprétation.** Le saut final de 30 à 20 mm est la chute du poussoir, qu'il faut raccorder par un profil de retour.
+
+## Exercice 5 — Graver une ondulation
+
+**Difficulté : 4/5**
+
+Une machine de gravure suit le profil $y = 2\sin(x/5)$ (mm), pour $x$ de 0 à $10\pi$, soit une période. On l'écrit comme courbe paramétrée $x = t$, $y = 2\sin(t/5)$. La pointe avance à 300 mm/min, et la fraise conique laisse un sillon de rayon 3 mm.
+
+1. Calculer le rayon de courbure aux sommets de l'ondulation.
+2. Le sillon de rayon 3 mm peut-il suivre les virages sans déformer le motif ?
+3. Calculer la longueur de la trajectoire par une méthode numérique, et la durée de gravure.
+
+**Solution**
+
+1. **Courbure.** $y' = 0{,}4\cos(t/5)$ et $y'' = -0{,}08\sin(t/5)$. Aux sommets, $y' = 0$ et $\lvert y'' \rvert = 0{,}08$, donc $R = 1 / 0{,}08 = 12{,}5$ mm.
+2. **Sillon.** Le plus petit rayon de courbure, 12,5 mm, dépasse largement les 3 mm du sillon : le motif est respecté.
+3. **Longueur.** $L = \int_0^{10\pi} \sqrt{1 + 0{,}16\cos^2(t/5)}\;\mathrm{d}t \approx 32{,}64$ mm, contre 31,42 mm en ligne droite. À 300 mm/min, soit 5 mm/s, la gravure dure environ 6,53 s.
+
+::: demonstration
+
+**Données.** $x = t$, $y = 2\sin(t/5)$, $t \in [0 \,; 10\pi]$ ; avance 300 mm/min ; sillon de rayon 3 mm.
+
+**On cherche.** Le rayon de courbure minimal, puis la longueur et la durée.
+
+**Raisonnement.** Démonstration directe : formule de la courbure d'une courbe paramétrée, étude des maxima de $\lvert y'' \rvert$, puis intégrale de longueur calculée numériquement.
+
+**Étape 1.** Avec $x' = 1$ et $x'' = 0$, la courbure s'écrit :
+
+$$\kappa = \frac{\lvert y'' \rvert}{(1 + y'^2)^{3/2}}$$
+
+**Étape 2.**
+
+:::: calcul Courbure maximale
+- [3] On dérive : $y' = \dfrac{2}{5}\cos(t/5) = 0{,}4\cos(t/5)$ et $y'' = -0{,}08\sin(t/5)$.
+- [4] Le numérateur $\lvert y'' \rvert$ est maximal, égal à 0,08, quand $\sin(t/5) = \pm 1$ ; au même instant $\cos(t/5) = 0$, donc le dénominateur vaut 1, sa plus petite valeur.
+- [1] La courbure maximale et le rayon minimal valent donc :
+
+  $$\kappa_{\max} = 0{,}08 \qquad R_{\min} = \frac{1}{0{,}08} = 12{,}5$$
+
+::::
+
+**Étape 3.** La norme de la vitesse vaut $\sqrt{1 + 0{,}16\cos^2(t/5)}$ : elle n'a pas de primitive simple. La méthode des rectangles au point milieu, avec 100 000 pas, donne $L \approx 32{,}64$. La durée vaut $32{,}64 / 5 \approx 6{,}53$ s.
+
+**Conclusion.** Le rayon de courbure ne descend pas sous 12,5 mm, ce qui convient au sillon de 3 mm ; la trajectoire mesure environ 32,64 mm et se grave en 6,53 s environ.
+
+:::
+
+```python run
+from math import cos, pi, sin, sqrt
+
+AMPLITUDE = 2         # mm
+WAVE = 5              # mm, x/5 in the sine
+FEED = 300 / 60       # mm/s
+GROOVE_RADIUS = 3     # mm
+STEP_COUNT = 100000
+
+end = 2 * pi * WAVE
+step = end / STEP_COUNT
+length = 0.0
+min_radius = float("inf")
+for k in range(STEP_COUNT):
+    t = (k + 0.5) * step
+    slope = AMPLITUDE / WAVE * cos(t / WAVE)
+    bend = -AMPLITUDE / WAVE**2 * sin(t / WAVE)
+    length += sqrt(1 + slope**2) * step
+    if bend != 0:
+        min_radius = min(min_radius, (1 + slope**2) ** 1.5 / abs(bend))
+print(f"rayon de courbure minimal ≈ {min_radius:.2f} mm".replace(".", ","))
+print("sillon :", "convient" if GROOVE_RADIUS < min_radius else "trop gros")
+print(f"L ≈ {length:.2f} mm ; durée ≈ {length / FEED:.2f} s".replace(".", ","))
+```
+
+![Exercice 5 : gravure ondulée y = 2 sin(x/5) (mm) sur une période, x de 0 à 10π ≈ 31,42 mm ; aux sommets (5π/2 ; 2) et (15π/2 ; −2), rayon de courbure minimal 12,5 mm (cercles verts) ; longueur de la trajectoire ≈ 32,64 mm, gravée en ≈ 6,53 s à 300 mm/min](img/courbes-gravure.svg)
+
+**Sur le graphe.**
+
+- **Cercles osculateurs.** Aux sommets, les arcs verts de rayon 12,5 mm épousent l'ondulation.
+- **Échelle.** Les deux axes ont la même échelle : l'ondulation est vraiment douce.
+- **Interprétation.** Un sillon de 3 mm, quatre fois plus petit que le rayon de courbure, suit le motif sans l'écraser.
+
+## Exercice 6 — Interpolation hélicoïdale
+
+**Difficulté : 4/5**
 
 **Énoncé.** Pour fileter un alésage à la fraise, la commande numérique fait suivre au centre de l'outil une **hélice** : un cercle de rayon 10 mm autour de l'axe de l'alésage, en montant de 2 mm (le pas du filetage) à chaque tour. On fait 3 tours, avec une avance de 400 mm/min.
 
@@ -675,6 +889,111 @@ print(f"τ = {torsion:.4f} /mm ; angle d'hélice = {helix_angle:.2f}°")
 ```
 
 
+## Exercice 7 — Programmer le flanc d'une dent d'engrenage (exercice pivot : FAO)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Le flanc d'une dent d'engrenage (module 2, 20 dents, angle de pression 20°) est une développante de cercle. Elle est tracée par le bout d'un fil qu'on déroule d'un cercle de base de rayon $r_b = 20\cos 20° \approx 18{,}79$ mm :
+
+$$x(t) = r_b(\cos t + t\sin t) \qquad y(t) = r_b(\sin t - t\cos t)$$
+
+Le flanc utile va du cercle de pied actif, de rayon 19,2 mm, au cercle de tête, de rayon 22 mm. On veut l'usiner en commande numérique par petits segments, avec une flèche, écart entre la corde et la courbe, d'au plus 0,005 mm.
+
+![Exercice 7, le flanc d'une dent en développante de cercle (schéma à l'échelle, mm) : cercle de base de rayon rb = 20 cos 20° ≈ 18,79 ; le point M(t) est au bout du fil déroulé TM = rb t, tangent au cercle de base en T ; flanc actif du pied ρ = 19,2 à la tête ρ = 22, cercle primitif ρ = 20 ; tolérance de corde 0,005 mm](img/courbes-developpante.svg)
+
+**Rappel.** Dans un [triangle rectangle](../fil-3-trigonometrie/trigonometrie-triangle.md), le côté adjacent vaut l'hypoténuse fois le cosinus : c'est ainsi que $r_b = 20\cos 20°$. Le théorème de [Pythagore](pythagore-controle-equerre.md) relie les trois côtés ; dans un cercle de rayon $R$, une corde de longueur $c$ s'écarte de l'arc d'une flèche $e$ telle que $R^2 = (c/2)^2 + (R - e)^2$, soit $e \approx c^2 / (8R)$.
+
+1. Calculer le vecteur vitesse et montrer que sa norme vaut $r_b\,t$.
+2. Montrer que $OM^2 = r_b^2(1 + t^2)$ et que le rayon de courbure vaut $R = r_b\,t = \sqrt{\rho^2 - r_b^2}$, où $\rho = OM$.
+3. Calculer la longueur du flanc utile.
+4. Quel est le plus petit rayon de courbure du flanc utile ? En déduire la longueur maximale d'un segment et le nombre de segments à programmer.
+
+**Solution**
+
+1. **Vitesse.** $x' = r_b\,t\cos t$ et $y' = r_b\,t\sin t$ : $\lVert \vec{v} \rVert = r_b\,t$.
+2. **Distance et courbure.** $OM^2 = r_b^2\left[(\cos t + t\sin t)^2 + (\sin t - t\cos t)^2\right] = r_b^2(1 + t^2)$. La courbure vaut $1 / (r_b\,t)$, donc $R = r_b\,t = \sqrt{\rho^2 - r_b^2}$ : c'est la longueur du fil déroulé.
+3. **Longueur.** $L = \int r_b\,t\;\mathrm{d}t = r_b(t_a^2 - t_f^2)/2 = (22^2 - 19{,}2^2)/(2r_b) \approx 3{,}07$ mm.
+4. **Segments.** Le plus petit rayon est au pied actif : $R = \sqrt{19{,}2^2 - r_b^2} \approx 3{,}93$ mm. La corde maximale vaut $\sqrt{8 \times 3{,}93 \times 0{,}005} \approx 0{,}396$ mm, d'où $3{,}07 / 0{,}396 \approx 7{,}7$ : il faut au moins 8 segments.
+
+::: demonstration
+
+**Données.** $r_b = 20\cos 20° \approx 18{,}794$ mm ; flanc utile de $\rho_f = 19{,}2$ à $\rho_a = 22$ mm ; flèche maximale 0,005 mm.
+
+**On cherche.** La norme de la vitesse, le rayon de courbure, la longueur du flanc utile et le nombre de segments.
+
+**Raisonnement.** Démonstration directe : dérivation des coordonnées, formule de la courbure, intégrale de longueur, puis Pythagore pour la flèche d'une corde.
+
+**Étape 1, la vitesse.** On dérive $x$ : $r_b(-\sin t + \sin t + t\cos t) = r_b\,t\cos t$ ; de même $y' = r_b\,t\sin t$. La norme vaut $r_b\,t$, pour $t \geq 0$.
+
+**Étape 2, la distance au centre.** On développe les deux carrés : les termes croisés $2t\cos t\sin t$ s'annulent, et il reste $(\cos^2 t + \sin^2 t)(1 + t^2)$, d'où $OM^2 = r_b^2(1 + t^2)$.
+
+**Étape 3, la courbure.**
+
+:::: calcul Rayon de courbure de la développante
+- [3] On dérive encore : $x'' = r_b(\cos t - t\sin t)$ et $y'' = r_b(\sin t + t\cos t)$.
+- [4] Le numérateur vaut $x'y'' - y'x'' = r_b^2\,t\left[\cos t(\sin t + t\cos t) - \sin t(\cos t - t\sin t)\right] = r_b^2\,t^2$.
+- [4] La courbure vaut donc $r_b^2\,t^2 / (r_b\,t)^3 = 1 / (r_b\,t)$.
+- [1] Avec $OM^2 = \rho^2 = r_b^2(1 + t^2)$, on obtient :
+
+  $$R = r_b\,t = \sqrt{\rho^2 - r_b^2}$$
+
+::::
+
+**Étape 4, la longueur.** On intègre la vitesse : $L = \int_{t_f}^{t_a} r_b\,t\;\mathrm{d}t = r_b(t_a^2 - t_f^2)/2$. Comme $r_b^2\,t^2 = \rho^2 - r_b^2$, on obtient :
+
+$$L = \frac{\rho_a^2 - \rho_f^2}{2\,r_b} = \frac{484 - 368{,}64}{2 \times 18{,}794} \approx 3{,}07$$
+
+**Étape 5, les segments.** $R$ croît avec $\rho$ : le plus petit vaut $\sqrt{368{,}64 - 353{,}21} \approx 3{,}93$ au pied actif. Une corde de longueur $c$ y fait une flèche $c^2 / (8R)$. On impose $c^2 / (8 \times 3{,}93) \leq 0{,}005$ :
+
+$$c \leq \sqrt{8 \times 3{,}93 \times 0{,}005} \approx 0{,}396$$
+
+Le nombre de segments vaut au moins $3{,}07 / 0{,}396 \approx 7{,}7$, arrondi à 8.
+
+**Conclusion.** Le rayon de courbure du flanc va de 3,93 mm au pied actif à 11,44 mm en tête ; le flanc utile mesure 3,07 mm et demande au moins 8 segments de 0,396 mm au plus.
+
+:::
+
+```python run
+from math import ceil, cos, radians, sqrt
+
+PITCH_RADIUS = 20        # mm
+PRESSURE_ANGLE = 20      # degrees
+FOOT_RADIUS = 19.2       # mm, start of the useful flank
+TIP_RADIUS = 22          # mm
+CHORD_TOLERANCE = 0.005  # mm
+
+base = PITCH_RADIUS * cos(radians(PRESSURE_ANGLE))
+
+
+def curvature_radius(rho):
+    """Radius of curvature of the involute at distance rho from the centre."""
+    return sqrt(rho**2 - base**2)
+
+
+def fr(value, digits=2):
+    """Number with a French decimal comma."""
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+length = (TIP_RADIUS**2 - FOOT_RADIUS**2) / (2 * base)
+smallest = curvature_radius(FOOT_RADIUS)
+chord = sqrt(8 * smallest * CHORD_TOLERANCE)
+print(f"rb = {fr(base, 3)} mm ; flanc utile L = {fr(length)} mm")
+for rho in (FOOT_RADIUS, PITCH_RADIUS, TIP_RADIUS):
+    print(f"ρ = {fr(rho, 1)} : R = {fr(curvature_radius(rho))} mm")
+print(f"corde maxi {fr(chord, 3)} mm -> {ceil(length / chord)} segments")
+```
+
+![Exercice 7, résultats à l'échelle : le rayon de courbure en M(t) est la longueur du fil, R = rb t = √(ρ² − rb²) : ≈ 3,93 mm au pied actif (ρ = 19,2), ≈ 6,84 mm au primitif (ρ = 20), ≈ 11,44 mm en tête (ρ = 22) ; longueur du flanc actif (22² − 19,2²) / (2 rb) ≈ 3,07 mm ; corde maximale √(8 × 3,93 × 0,005) ≈ 0,396 mm, donc 8 segments](img/courbes-developpante-graphe.svg)
+
+**Sur le graphe.**
+
+- **Fils déroulés.** Chaque segment coloré part du cercle de base, tangent à lui, et arrive sur le flanc : sa longueur est le rayon de courbure en ce point.
+- **Flanc utile.** Le trait bleu épais va du pied actif (orange) à la tête (rouge) ; il est de plus en plus plat en s'éloignant du centre.
+- **Interprétation.** C'est près du pied que le flanc tourne le plus : c'est là que la tolérance de corde fixe la longueur des segments.
+
+**Décision : on programme le flanc utile en 8 segments au moins, de 0,396 mm au plus, le pas étant fixé par le rayon de courbure du pied actif (3,93 mm) ; plus haut, les mêmes segments respectent la tolérance avec de la marge.**
+
 # Ce qu'il faut retenir
 
 - Une courbe paramétrée est un point qui bouge.
@@ -700,11 +1019,14 @@ print(f"τ = {torsion:.4f} /mm ; angle d'hélice = {helix_angle:.2f}°")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Trouver la tangente, l'avance | vitesse $(x' \,; y')$ | Exercice 1 |
-| Mesurer une trajectoire | $\int \sqrt{x'^2 + y'^2}\,\mathrm{d}t$, ou en Python | Exemple travaillé, exercice 1 |
-| Choisir un rayon de fraise ou de galet | minimum du rayon de courbure | Exemple travaillé, exercice 2 |
-| Décrire une came | coordonnées polaires $r(\theta)$ | Les formules |
-| Programmer un filetage à la fraise | hélice, pas, longueur par le déroulé | Exercice 3 |
+| Trouver la tangente, l'avance | vitesse $(x' \,; y')$ | Exercice 2 |
+| Mesurer une trajectoire | $\int \sqrt{x'^2 + y'^2}\,\mathrm{d}t$, ou en Python | Exemple travaillé, exercice 2 |
+| Choisir un rayon de fraise ou de galet | minimum du rayon de courbure | Exemple travaillé, exercice 3 |
+| Décrire une came | coordonnées polaires $r(\theta)$ | Les formules, Exercice 4 |
+| Contourner un arc de cercle | vitesse de norme constante, $L = R\,\theta$ | Exercice 1 |
+| Mesurer une trajectoire sans primitive | méthode des rectangles en Python | Exercice 5 |
+| Découper un profil en segments | flèche $e \approx c^2 / (8R)$ au plus petit rayon | Exercice 7 |
+| Programmer un filetage à la fraise | hélice, pas, longueur par le déroulé | Exercice 6 |
 
 # Ressources et liens
 
