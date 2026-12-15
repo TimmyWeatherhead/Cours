@@ -354,7 +354,7 @@ On retient : **$f(x)$ a le signe de $a$, sauf entre les racines.**
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
-| $a$, $b$, $c$ | coefficients de la forme développée, $a \neq 0$ | $-0{,}02$, $1{,}6$ et $0$ pour le profil du carter (exercice 3) |
+| $a$, $b$, $c$ | coefficients de la forme développée, $a \neq 0$ | $-0{,}02$, $1{,}6$ et $0$ pour le profil du carter (exercice 6) |
 | $\alpha$, $\beta$ | coordonnées du sommet, $\alpha = -\frac{b}{2a}$, $\beta = f(\alpha)$ | flèche de 32 mm de l'arche, en $x = 40$ mm |
 | $\Delta$ | discriminant, $b^2 - 4ac$ | $\Delta = 1{,}44 > 0$ : le jet de lubrifiant retombe sur la pièce |
 | $x_1$, $x_2$ | racines, solutions de $f(x) = 0$ | pieds de l'arche, en 0 et 80 mm |
@@ -446,6 +446,8 @@ Deux nombres de somme 8 et de produit 12 : 2 et 6. Donc $x^2 - 8x + 12 = (x - 2)
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ## Exercice 1 — Signe d'une forme factorisée
+
+**Difficulté : 2/5**
 
 Soit $f(x) = (2x - 6)(4 - x)$ pour tout réel $x$.
 
@@ -550,6 +552,8 @@ print("somme des racines :", fr(-14 / -2), "; produit :", fr(-24 / -2))
 - **Interprétation.** Chaque ligne du tableau lit une courbe : la ligne de $f(x)$ est la règle des signes appliquée colonne par colonne.
 
 ## Exercice 2 — Factoriser en choisissant sa stratégie
+
+**Difficulté : 3/5**
 
 Soit $g(x) = 2x^2 - 7x + 5$ et $h(x) = x^2 - 2x + 3$.
 
@@ -672,7 +676,228 @@ print("minimum de h sur la grille :", fr(min(h(x) for x in grid)))
 - **Panneau 2.** La parabole $h$ a son point le plus bas en $S(1 \,;\, 2)$, lu sur la forme canonique : elle ne descend jamais sous 2.
 - **Interprétation.** $\Delta < 0$ se voit : la parabole $h$ ne rencontre pas l'axe des abscisses.
 
-## Exercice 3 — Le profil parabolique d'un carter (exercice pivot : conception et fabrication)
+## Exercice 3 — Les dimensions d'une plaque
+
+**Difficulté : 3/5**
+
+Une plaque rectangulaire de tôle a un périmètre de 50 cm et une aire de 150 cm².
+
+1. On note $x$ la longueur d'un côté, en cm. Montrer que $x$ est solution de $x^2 - 25x + 150 = 0$.
+2. Résoudre cette équation et donner les dimensions de la plaque. Contrôler avec la somme et le produit des racines.
+3. Peut-on découper une plaque de même périmètre et de 160 cm² ?
+
+**Solution**
+
+1. **Mettre en équation.** Le demi-périmètre vaut 25 cm, donc l'autre côté mesure $25 - x$ et l'aire vaut $x(25 - x) = 150$ :
+
+   $$25x - x^2 = 150 \iff x^2 - 25x + 150 = 0$$
+
+2. **Discriminant.**
+
+   $$\Delta = (-25)^2 - 4 \times 1 \times 150 = 625 - 600 = 25$$
+
+   $$x_1 = \frac{25 - 5}{2} = 10 \qquad x_2 = \frac{25 + 5}{2} = 15$$
+
+   Si un côté mesure 10 cm, l'autre mesure 15 cm, et inversement : la plaque mesure **10 cm sur 15 cm**. Contrôle : $10 + 15 = 25 = -\dfrac{b}{a}$ et $10 \times 15 = 150 = \dfrac{c}{a}$ ✓.
+
+3. **Même méthode avec 160 cm².** On obtient $x^2 - 25x + 160 = 0$ :
+
+   $$\Delta = 625 - 640 = -15 < 0$$
+
+   Pas de racine réelle : **impossible**. La plus grande aire de périmètre 50 cm est celle du carré de côté 12,5 cm, soit 156,25 cm².
+
+::: demonstration
+
+**Données.** Rectangle de périmètre 50 cm et d'aire 150 cm² ; $x$ est la longueur d'un côté.
+
+**On cherche.** Les dimensions du rectangle, puis s'il existe un rectangle de périmètre 50 cm et d'aire 160 cm².
+
+**Raisonnement.** Démonstration directe : on écrit une équation du second degré et on discute selon le signe de son discriminant.
+
+**Étape 1.** Le périmètre vaut $2(x + y) = 50$, donc l'autre côté est $y = 25 - x$, et l'aire donne :
+
+$$x(25 - x) = 150$$
+
+On développe, puis on passe tous les termes à droite :
+
+$$x^2 - 25x + 150 = 0$$
+
+**Étape 2.** $\Delta = 625 - 600 = 25 > 0$ et $\sqrt{\Delta} = 5$ : deux racines, 10 et 15. Si $x = 10$, alors $y = 15$ ; si $x = 15$, alors $y = 10$.
+
+**Étape 3.** Pour une aire de 160 cm², l'équation devient $x^2 - 25x + 160 = 0$, de discriminant $625 - 640 = -15 < 0$ : elle n'a pas de solution réelle.
+
+**Étape 4.** On écrit $x(25 - x) = -(x - 12{,}5)^2 + 156{,}25$ : l'aire ne dépasse jamais 156,25 cm², atteints pour $x = 12{,}5$.
+
+**Conclusion.** La plaque mesure 10 cm sur 15 cm ; aucune plaque de périmètre 50 cm n'a une aire de 160 cm², car l'aire maximale est 156,25 cm².
+
+:::
+
+```python run
+from math import sqrt
+delta = 25 ** 2 - 4 * 150
+x1, x2 = (25 - sqrt(delta)) / 2, (25 + sqrt(delta)) / 2
+print(f"Δ = {delta}, racines {x1:.0f} et {x2:.0f}, somme {x1 + x2:.0f}, produit {x1 * x2:.0f}")
+print(f"aire 160 : Δ = {25 ** 2 - 4 * 160}")
+print(f"aire maximale : {12.5 * (25 - 12.5)} cm²")
+```
+
+![La parabole g(x) = x² − 25 x + 150 pour x de 0 à 25 cm, qui coupe l'axe des abscisses en 10 et 15, de sommet (12,5 ; −6,25)](img/poly2-plaque.svg)
+
+**Sur le graphe.**
+
+- **Racines.** La parabole coupe l'axe des abscisses en 10 et 15 : ce sont les deux longueurs possibles d'un côté.
+- **Symétrie.** Le sommet est au milieu, en $x = 12{,}5$, la demi-somme des racines.
+- **Ordonnée du sommet.** $g(12{,}5) = -6{,}25$ : l'aire $x(25 - x) = 150 - g(x)$ vaut au plus $150 + 6{,}25 = 156{,}25$ cm².
+- **Interprétation.** Pour 160 cm², il faudrait $g(x) = -10$, plus bas que le sommet : impossible.
+
+## Exercice 4 — Retrouver une parabole par ses racines
+
+**Difficulté : 3/5**
+
+On cherche la fonction polynôme du second degré $f$ qui s'annule en $-2$ et en $6$ et dont la courbe passe par le point $(0 \,; 6)$.
+
+1. Déterminer $f(x)$ sous forme factorisée, puis développée.
+2. Donner la forme canonique et le maximum de $f$.
+3. Résoudre $f(x) > 0$.
+
+**Solution**
+
+1. **Forme factorisée.** $f$ s'annule en $-2$ et $6$, donc $f(x) = a(x + 2)(x - 6)$ avec $a \neq 0$. Avec $f(0) = 6$ :
+
+   $$a \times 2 \times (-6) = -12\,a = 6 \qquad \text{donc} \qquad a = -0{,}5$$
+
+   $$f(x) = -0{,}5(x + 2)(x - 6) = -0{,}5\,x^2 + 2x + 6$$
+
+2. **Sommet.** Il est au milieu des racines, en $\alpha = 2$, et $f(2) = -0{,}5 \times 4 \times (-4) = 8$ :
+
+   $$f(x) = -0{,}5(x - 2)^2 + 8$$
+
+   $a < 0$ : le maximum de $f$ vaut **8**, atteint en 2.
+
+3. **Signe.** $a = -0{,}5 < 0$ : $f(x)$ est du signe de $a$ à l'extérieur des racines, donc positif entre elles. $f(x) > 0$ sur $]-2 \,;\, 6[$.
+
+::: demonstration
+
+**Données.** $f$ polynôme du second degré, $f(-2) = f(6) = 0$ et $f(0) = 6$.
+
+**On cherche.** $f(x)$ sous ses trois formes, son maximum et l'ensemble des $x$ tels que $f(x) > 0$.
+
+**Raisonnement.** Démonstration directe : une fonction polynôme du second degré qui s'annule en deux réels distincts s'écrit $a(x - x_1)(x - x_2)$ ; un point de la courbe donne $a$.
+
+**Étape 1.** Puisque $f$ s'annule en $-2$ et $6$, $f(x) = a(x + 2)(x - 6)$. On remplace $x$ par 0 :
+
+$$f(0) = a \times 2 \times (-6) = -12\,a = 6 \qquad \text{donc} \qquad a = -0{,}5$$
+
+**Étape 2.** On développe : $-0{,}5(x^2 - 4x - 12) = -0{,}5\,x^2 + 2x + 6$.
+
+**Étape 3.** On développe la forme proposée $-0{,}5(x - 2)^2 + 8$ :
+
+$$-0{,}5(x^2 - 4x + 4) + 8 = -0{,}5\,x^2 + 2x + 6 = f(x)$$
+
+Comme $-0{,}5(x - 2)^2 \le 0$, on a $f(x) \le 8$, avec égalité pour $x = 2$.
+
+**Étape 4.** Pour $-2 < x < 6$, $x + 2 > 0$ et $x - 6 < 0$, donc $(x + 2)(x - 6) < 0$ et $f(x) = -0{,}5(x + 2)(x - 6) > 0$ ; hors de $[-2 \,;\, 6]$, les deux facteurs ont le même signe et $f(x) < 0$.
+
+**Conclusion.** $f(x) = -0{,}5(x + 2)(x - 6) = -0{,}5\,x^2 + 2x + 6 = -0{,}5(x - 2)^2 + 8$ ; son maximum vaut 8, atteint en 2 ; $f(x) > 0$ sur $]-2 \,;\, 6[$.
+
+:::
+
+```python run
+def f(x):
+    return -0.5 * (x + 2) * (x - 6)
+
+
+print(f"f(-2) = {f(-2):.0f}, f(6) = {abs(f(6)):.0f}, f(0) = {f(0):.0f}, f(2) = {f(2):.0f}")
+xs = [k / 10 for k in range(-40, 81)]
+positifs = [x for x in xs if f(x) > 0]
+print(f"f(x) > 0 de {min(positifs)} à {max(positifs)} (bornes exclues : -2 et 6)")
+print("formes égales :", all(abs(f(x) - (-0.5 * x ** 2 + 2 * x + 6)) < 1e-9 for x in xs))
+```
+
+![La parabole f(x) = −0,5 (x + 2)(x − 6) pour x de −3 à 7 : racines −2 et 6, point (0 ; 6), sommet (2 ; 8)](img/poly2-racines.svg)
+
+**Sur le graphe.**
+
+- **Racines.** La courbe coupe l'axe des abscisses en $-2$ et $6$ : la forme factorisée se lit directement.
+- **Point imposé.** Elle passe par $(0 \,; 6)$ : c'est ce point qui a fixé $a = -0{,}5$.
+- **Sommet.** $(2 \,; 8)$, au milieu des racines : la forme canonique se lit aussi.
+- **Interprétation.** Entre $-2$ et $6$, la courbe est au-dessus de l'axe : $f(x) > 0$.
+
+## Exercice 5 — Combien de solutions selon un paramètre
+
+**Difficulté : 4/5**
+
+Pour un réel $m$, on considère l'équation $x^2 + m\,x + 9 = 0$.
+
+1. Exprimer son discriminant $\Delta(m)$ en fonction de $m$.
+2. Selon les valeurs de $m$, combien l'équation a-t-elle de solutions ?
+3. Résoudre l'équation pour $m = 10$, puis pour $m = 6$.
+
+**Solution**
+
+1. **Discriminant.** Ici $a = 1$, $b = m$, $c = 9$ :
+
+   $$\Delta(m) = m^2 - 4 \times 1 \times 9 = m^2 - 36$$
+
+2. **Signe de $\Delta(m)$.** C'est lui-même un second degré en $m$, de racines $-6$ et $6$, en U :
+
+   - si $m < -6$ ou $m > 6$, $\Delta(m) > 0$ : **deux solutions** ;
+   - si $m = -6$ ou $m = 6$, $\Delta(m) = 0$ : **une solution** (racine double) ;
+   - si $-6 < m < 6$, $\Delta(m) < 0$ : **aucune solution** réelle.
+
+3. **Pour $m = 10$**, $\Delta = 100 - 36 = 64$ :
+
+   $$x_1 = \frac{-10 - 8}{2} = -9 \qquad x_2 = \frac{-10 + 8}{2} = -1$$
+
+   Contrôle : $-9 + (-1) = -10 = -\dfrac{b}{a}$ et $(-9) \times (-1) = 9 = \dfrac{c}{a}$ ✓. **Pour $m = 6$**, $x^2 + 6x + 9 = (x + 3)^2$ : une seule solution, $x = -3$.
+
+::: demonstration
+
+**Données.** L'équation $x^2 + m\,x + 9 = 0$, où $m$ est un réel.
+
+**On cherche.** Le nombre de solutions selon $m$, puis les solutions pour $m = 10$ et $m = 6$.
+
+**Raisonnement.** Raisonnement par disjonction de cas : le nombre de solutions dépend du signe du discriminant, lui-même trinôme du second degré en $m$.
+
+**Étape 1.** $\Delta(m) = b^2 - 4ac = m^2 - 36 = (m - 6)(m + 6)$.
+
+**Étape 2.** Le produit $(m - 6)(m + 6)$ est strictement positif quand les deux facteurs ont le même signe, c'est-à-dire $m < -6$ ou $m > 6$ ; nul pour $m = \pm 6$ ; strictement négatif pour $-6 < m < 6$.
+
+**Étape 3.** Pour $m = 10$, $\Delta = 64$ et $\sqrt{\Delta} = 8$ :
+
+$$x = \frac{-10 \pm 8}{2} \qquad \text{soit} \qquad x = -9 \ \text{ou} \ x = -1$$
+
+**Étape 4.** Pour $m = 6$, $x^2 + 6x + 9 = (x + 3)^2$, nul si et seulement si $x = -3$.
+
+**Conclusion.** Deux solutions si $|m| > 6$, une seule si $m = \pm 6$, aucune si $-6 < m < 6$ ; pour $m = 10$, les solutions sont $-9$ et $-1$ ; pour $m = 6$, la seule solution est $-3$.
+
+:::
+
+```python run
+from math import sqrt
+for m in (-8, -6, 0, 6, 10):
+    delta = m ** 2 - 36
+    if delta > 0:
+        r = sqrt(delta)
+        print(f"m = {m} : Δ = {delta}, deux solutions {(-m - r) / 2:.2f} et {(-m + r) / 2:.2f}")
+    elif delta == 0:
+        print(f"m = {m} : Δ = 0, une solution {-m / 2:.0f}")
+    else:
+        print(f"m = {m} : Δ = {delta}, aucune solution")
+```
+
+![La parabole Δ(m) = m² − 36 pour m de −9 à 9 : nulle en −6 et 6, de sommet (0 ; −36), négative entre −6 et 6 (zone rouge, aucune racine)](img/poly2-parametre.svg)
+
+**Sur le graphe.**
+
+- **Courbe.** Ce n'est pas $f$ qu'on trace, mais le discriminant en fonction du paramètre $m$.
+- **Zéros.** $\Delta(m)$ s'annule en $-6$ et $6$ : ce sont les valeurs qui donnent une racine double.
+- **Zone rouge.** Entre $-6$ et $6$, la courbe est sous l'axe : aucune solution réelle.
+- **Interprétation.** Hors de la zone, $\Delta(m) > 0$ : l'équation a deux solutions, qui se rapprochent quand $m$ approche $\pm 6$.
+
+## Exercice 6 — Le profil parabolique d'un carter
+
+**Difficulté : 4/5**
 
 **Énoncé.** Un carter de protection est découpé au laser dans une tôle. Il enjambe un convoyeur par une arche à **profil parabolique** : ouverture de 80 mm au pied, flèche (hauteur au milieu) de 32 mm. Pour programmer la découpe, on place l'origine O au pied gauche de l'arche, l'axe des abscisses sur le convoyeur, en millimètres.
 
@@ -821,6 +1046,120 @@ print("pièce de 45 mm : hauteur au plus", fr(lowest), "mm")
 
 **Décision : les pièces de 36 mm × 24 mm passent avec 2 mm de jeu de chaque côté. Pour des pièces de 45 mm de large, le bureau des méthodes limite la hauteur à 21,8 mm, valeur arrondie par défaut de 21,875 mm.**
 
+## Exercice 7 — Une pièce de rebut éjectée sous un carter (exercice pivot : sécurité d'un poste)
+
+**Difficulté : 5/5**
+
+Sur un poste de contrôle, un vérin éjecte verticalement vers le haut chaque pièce de rebut. La pièce quitte le vérin à 1 m du sol avec une vitesse de 4 m/s. Un carter de protection horizontal est placé au-dessus, son dessous à 1,6 m du sol.
+
+On néglige l'air, on prend $g \approx 10$ m/s², et on oriente l'axe $z$ vers le haut, avec l'origine au sol.
+
+![Poste d'éjection vu de face : un vérin vertical éjecte une pièce de rebut vers le haut à 4 m/s depuis 1 m au-dessus du sol ; le dessous du carter de protection est à 1,6 m du sol ; axe z vertical vers le haut, origine au sol](img/poly2-ejection.svg)
+
+1. Montrer que, sans carter, l'altitude de la pièce serait $z(t) = 1 + 4t - 5t^2$ (en m, $t$ en s).
+2. Sans carter, quelle hauteur maximale la pièce atteindrait-elle, et quand retomberait-elle au sol ?
+3. La pièce touche-t-elle le carter ? Si oui, à quel instant ?
+4. Jusqu'à quelle vitesse d'éjection $v_0$ la pièce ne touche-t-elle jamais le carter ?
+
+**Rappel.** En chute libre, la seule action est le poids : sur un axe vertical orienté vers le haut, l'accélération vaut $a = -g$, et la position d'un mouvement rectiligne uniformément accéléré est $z = z_0 + v_0\,t + \dfrac{1}{2}\,a\,t^2$ (voir le cours [Mouvement rectiligne uniformément accéléré et chute libre](../../physique/fil-2-mouvement/mrua-chute-libre.md), physique de première).
+
+**Solution**
+
+1. **Mettre en équation.** $z_0 = 1$, $v_0 = 4$ et $a = -g \approx -10$ :
+
+   $$z(t) = 1 + 4t + \frac{1}{2} \times (-10)\,t^2 = 1 + 4t - 5t^2$$
+
+2. **Sommet et racine.** $a = -5 < 0$ : la parabole a un maximum en
+
+   $$t = -\frac{4}{2 \times (-5)} = 0{,}4 \text{ s} \qquad z(0{,}4) = 1 + 1{,}6 - 0{,}8 = 1{,}8 \text{ m}$$
+
+   Retour au sol : $z(t) = 0 \iff 5t^2 - 4t - 1 = 0$, de discriminant $16 + 20 = 36$ :
+
+   $$t = \frac{4 + 6}{10} = 1 \text{ s}$$
+
+   (l'autre racine, $-0{,}2$, est négative et ne convient pas).
+
+3. **Le carter est à 1,6 m.** La hauteur maximale, 1,8 m, dépasse 1,6 m : **la pièce touche le carter**. On résout $z(t) = 1{,}6$ :
+
+   $$1 + 4t - 5t^2 = 1{,}6 \iff 5t^2 - 4t + 0{,}6 = 0$$
+
+   $$\Delta = 16 - 12 = 4 \qquad t_1 = \frac{4 - 2}{10} = 0{,}2 \qquad t_2 = \frac{4 + 2}{10} = 0{,}6$$
+
+   La pièce atteint le carter au premier instant, **$t = 0{,}2$ s**, puis s'y arrête.
+
+4. **Hauteur maximale en fonction de $v_0$.** Avec $z(t) = 1 + v_0\,t - 5t^2$, le sommet est en $t = \dfrac{v_0}{10}$ :
+
+   $$z_{\max} = 1 + v_0 \times \frac{v_0}{10} - 5 \times \frac{v_0^2}{100} = 1 + \frac{v_0^2}{20}$$
+
+   La pièce ne touche pas le carter si $z_{\max} < 1{,}6$, soit $v_0^2 < 12$ :
+
+   $$v_0 < \sqrt{12} \approx 3{,}46 \text{ m/s}$$
+
+::: demonstration
+
+**Données.** Départ à $z_0 = 1$ m avec $v_0 = 4$ m/s vers le haut ; chute libre, $g \approx 10$ m/s² ; dessous du carter à 1,6 m.
+
+**On cherche.** $z(t)$, la hauteur maximale et la date de retour au sol sans carter, la date du contact avec le carter, et la plus grande vitesse d'éjection sans contact.
+
+**Raisonnement.** Démonstration directe : la loi du mouvement donne un polynôme du second degré en $t$ ; son sommet donne la hauteur maximale ; ses racines donnent les instants où il atteint une altitude donnée.
+
+**Étape 1.** Le mouvement est rectiligne uniformément accéléré d'accélération $a = -g \approx -10$ :
+
+$$z(t) = z_0 + v_0\,t + \frac{1}{2}\,a\,t^2 = 1 + 4t - 5t^2$$
+
+**Étape 2.** On développe la forme canonique proposée :
+
+$$-5(t - 0{,}4)^2 + 1{,}8 = -5t^2 + 4t - 0{,}8 + 1{,}8 = z(t)$$
+
+donc $z(t) \le 1{,}8$, avec égalité pour $t = 0{,}4$. L'équation $z(t) = 0$ s'écrit, en changeant les signes :
+
+$$5t^2 - 4t - 1 = 0$$
+
+Or $5(t - 1)(t + 0{,}2) = 5t^2 - 4t - 1$ : les racines sont 1 et $-0{,}2$ ; comme $t \ge 0$, $t = 1$.
+
+**Étape 3.** On retranche 1,6 aux deux membres de $z(t) = 1{,}6$ et on change les signes :
+
+$$5t^2 - 4t + 0{,}6 = 0$$
+
+Or $5(t - 0{,}2)(t - 0{,}6) = 5t^2 - 4t + 0{,}6$ : les racines sont 0,2 et 0,6. La fonction $z$ est croissante sur $[0 \,;\, 0{,}4]$ : la première date où la pièce atteint 1,6 m est $t = 0{,}2$ s.
+
+**Étape 4.** Pour une vitesse $v_0 > 0$ quelconque, on écrit la forme canonique :
+
+$$1 + v_0\,t - 5t^2 = -5\left(t - \frac{v_0}{10}\right)^2 + 1 + \frac{v_0^2}{20}$$
+
+La hauteur maximale vaut $1 + \dfrac{v_0^2}{20}$ ; elle reste sous 1,6 m si et seulement si $v_0^2 < 12$, c'est-à-dire $v_0 < \sqrt{12}$ car $v_0 > 0$.
+
+**Conclusion.** $z(t) = 1 + 4t - 5t^2$ ; sans carter, la pièce monterait à 1,8 m en 0,4 s et retomberait au sol en 1 s ; elle touche donc le carter, à $t = 0{,}2$ s ; elle ne le toucherait jamais pour une vitesse d'éjection inférieure à $\sqrt{12} \approx 3{,}46$ m/s.
+
+:::
+
+```python run
+from math import sqrt
+
+
+def altitude(t, v0=4):
+    return 1 + v0 * t - 5 * t ** 2
+
+
+print(f"sommet : z(0,4) = {altitude(0.4):.2f} m ; retour au sol : z(1) = {altitude(1):.2f} m")
+dates = [k / 1000 for k in range(0, 1001)]
+contact = next(t for t in dates if altitude(t) >= 1.6 - 1e-9)
+print(f"première date à 1,6 m : t = {contact:.3f} s")
+v_limite = sqrt(12)
+print(f"vitesse limite : {v_limite:.2f} m/s, hauteur atteinte {1 + v_limite ** 2 / 20:.2f} m")
+```
+
+![La parabole z(t) = 1 + 4 t − 5 t² de la trajectoire sans carter : départ (0 ; 1), sommet (0,4 ; 1,8), ligne du carter à 1,6 m coupée en t = 0,2 et t = 0,6 s, retour au sol (1 ; 0)](img/poly2-ejection-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La trajectoire qu'aurait la pièce sans carter : elle monte, ralentit, s'arrête au sommet (0,4 ; 1,8), puis retombe.
+- **Ligne orange.** Le dessous du carter, à 1,6 m, coupe la courbe en $t = 0{,}2$ s et $t = 0{,}6$ s.
+- **Zone rouge.** Entre ces deux dates, la pièce serait au-dessus de 1,6 m : en réalité, elle touche le carter dès $t = 0{,}2$ s.
+- **Interprétation.** Pour que le sommet reste sous la ligne orange, il faut abaisser la vitesse sous 3,46 m/s : ou bien garder le carter.
+
+**Un second degré décide d'une mise en sécurité : le sommet donne la hauteur atteinte, les racines donnent les instants.**
+
 # Ce qu'il faut retenir
 
 - Le premier degré a une racine et change de signe en elle :
@@ -851,8 +1190,11 @@ print("pièce de 45 mm : hauteur au plus", fr(lowest), "mm")
 | Résoudre $ax^2 + bx + c = 0$ | $\Delta = b^2 - 4ac$, $x = \frac{-b \pm \sqrt{\Delta}}{2a}$ | Les formules |
 | Factoriser vite | racine évidente, puis produit $\frac{c}{a}$ | Exercice 2 |
 | Contrôler des racines | $x_1 + x_2 = -\frac{b}{a}$, $x_1 x_2 = \frac{c}{a}$ | Exemple travaillé, étape 4 |
-| Trouver $f$ connaissant ses racines | $f(x) = a(x - x_1)(x - x_2)$, puis un point pour $a$ | Exercice 3 |
-| Résoudre une inéquation | tout d'un côté, racines, signe de $a$ sauf entre les racines | Exercices 1 et 3 |
+| Trouver deux nombres de somme et produit donnés | racines de $x^2 - s\,x + p$ | Exercice 3 |
+| Trouver $f$ connaissant ses racines | $f(x) = a(x - x_1)(x - x_2)$, puis un point pour $a$ | Exercices 4 et 6 |
+| Compter les solutions selon un paramètre | signe de $\Delta(m)$ | Exercice 5 |
+| Trouver une hauteur maximale | forme canonique, sommet | Exercice 7 |
+| Résoudre une inéquation | tout d'un côté, racines, signe de $a$ sauf entre les racines | Exercices 1, 4 et 6 |
 
 # Ressources et liens
 
