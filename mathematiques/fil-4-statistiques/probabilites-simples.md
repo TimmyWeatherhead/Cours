@@ -222,7 +222,73 @@ $$20 \times 0{,}024 = 0{,}48 \text{ pièce défectueuse}$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Deux défauts qui ne se cumulent pas
+## Exercice 1 — Un roulement pris au hasard
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un bac du magasin contient 40 roulements : 24 roulements de type 6204, 10 de type 6205 et 6 de type 6206. Un technicien en prend un au hasard, sans regarder.
+
+1. Quelle est la probabilité qu'il prenne un 6204 ?
+2. Quelle est la probabilité qu'il ne prenne pas un 6204 ?
+3. Vérifier ce résultat en comptant les 6205 et les 6206.
+
+**Solution**
+
+1. **Un 6204.** Il y a 24 issues favorables sur 40 : $P(6204) = 24 / 40 = 0{,}6$.
+2. **Pas un 6204.** C'est l'événement contraire : $1 - 0{,}6 = 0{,}4$.
+3. **Vérification.** Les roulements qui ne sont pas des 6204 sont $10 + 6 = 16$, et $16 / 40 = 0{,}4$.
+
+::: demonstration
+
+**Données.** 40 roulements, tous ayant la même chance d'être pris : 24 de type 6204, 10 de type 6205, 6 de type 6206.
+
+**On cherche.** $P(6204)$ et la probabilité de l'événement contraire.
+
+**Raisonnement.** Démonstration directe : on compte les issues favorables, puis on applique la règle de l'événement contraire.
+
+**Étape 1, un 6204.** Les issues sont équiprobables :
+
+$$P(6204) = \frac{24}{40} = 0{,}6$$
+
+**Étape 2, l'événement contraire.** « Ne pas prendre un 6204 » est le contraire de « prendre un 6204 » :
+
+$$P(\overline{6204}) = 1 - 0{,}6 = 0{,}4$$
+
+**Étape 3, la vérification.** Les issues favorables au contraire sont les 6205 et les 6206 :
+
+$$\frac{10 + 6}{40} = \frac{16}{40} = 0{,}4$$
+
+**Conclusion.** $P(6204) = 0{,}6$ et la probabilité de ne pas prendre un 6204 vaut 0,4 ; les deux calculs concordent.
+
+:::
+
+```python run
+from fractions import Fraction
+
+BEARINGS = {"6204": 24, "6205": 10, "6206": 6}
+
+
+def fr(value):
+    return f"{float(value):.1f}".replace(".", ",")
+
+total = sum(BEARINGS.values())
+p_6204 = Fraction(BEARINGS["6204"], total)
+p_other = Fraction(BEARINGS["6205"] + BEARINGS["6206"], total)
+print(f"P(6204) = {fr(p_6204)} ; contraire : {fr(1 - p_6204)}")
+print(f"en comptant les 6205 et les 6206 : {fr(p_other)} ; égal : {'oui' if p_other == 1 - p_6204 else 'non'}")
+```
+
+![Exercice 1 : le bac de 40 roulements, une case par roulement : 6204 : 24 (bleu), 6205 : 10 (vert), 6206 : 6 (orange) ; total : 40 ; P(6204) = 0,6](img/ps-roulements.svg)
+
+**Sur le graphe.**
+
+- **Cases bleues.** Les 24 roulements 6204 occupent un peu plus de la moitié du bac.
+- **Cases vertes et orange.** Les 16 autres forment l'événement contraire.
+- **Interprétation.** Les deux parts se partagent tout le bac : leurs probabilités, 0,6 et 0,4, font 1.
+
+## Exercice 2 — Deux défauts qui ne se cumulent pas
+
+**Difficulté : 2/5**
 
 Un lot de 250 vis contient 8 vis à tête abîmée et 15 vis trop longues. Aucune vis n'a les deux défauts.
 
@@ -277,8 +343,8 @@ $$1 - 0{,}092 = 0{,}908$$
 from fractions import Fraction
 T, L, total = 8, 15, 250
 pT, pL = Fraction(T, total), Fraction(L, total)
-print("P(T) =", float(pT), " P(L) =", float(pL))
-print("P(T ∪ L) =", float(pT + pL), " P(bonne) =", float(1 - pT - pL), " décompte :", (total - T - L), "/", total)
+print(f"P(T) = {float(pT)} ; P(L) = {float(pL)}".replace(".", ","))
+print(f"P(T ∪ L) = {float(pT + pL)} ; P(bonne) = {float(1 - pT - pL)} ; décompte : {total - T - L} / {total}".replace(".", ","))
 ```
 
 ![Une grille de 25 × 10 cases représentant 250 vis : 8 orange (tête abîmée) et 15 bleues (trop longues), aucune case des deux couleurs ; défectueuse 23/250 = 0,092, bonne 227/250 = 0,908](img/prob-graphe-ex1.svg)
@@ -289,7 +355,9 @@ print("P(T ∪ L) =", float(pT + pL), " P(bonne) =", float(1 - pT - pL), " déco
 - **Cases blanches.** Les 227 cases blanches sont les vis bonnes.
 - **Interprétation.** Les événements sont incompatibles : on peut additionner 8 et 15.
 
-## Exercice 2 — Deux défauts qui se cumulent
+## Exercice 3 — Deux défauts qui se cumulent
+
+**Difficulté : 3/5**
 
 Sur 120 pièces, 9 ont un défaut de diamètre, 6 un défaut de rugosité, et 3 ont les deux.
 
@@ -332,8 +400,8 @@ $$P(D \cup R) = \frac{12}{120} = 0{,}1$$
 
 ```python run
 D, R, DR, total = 9, 6, 3, 120
-print("diamètre seul :", D - DR, " rugosité seule :", R - DR)
-print("P(D ∪ R) =", (D + R - DR) / total, " décompte :", (D - DR) + (R - DR) + DR, "pièces")
+print(f"diamètre seul : {D - DR} ; rugosité seule : {R - DR}")
+print(f"P(D ∪ R) = {(D + R - DR) / total} ; décompte : {(D - DR) + (R - DR) + DR} pièces".replace(".", ","))
 ```
 
 ![Une grille de 12 × 10 cases représentant 120 pièces : 6 orange (diamètre seul), 3 bleues (rugosité seule), 3 violettes (les deux) ; P(D ou R) = 9/120 + 6/120 − 3/120 = 12/120 = 0,1](img/prob-graphe-ex2.svg)
@@ -343,7 +411,156 @@ print("P(D ∪ R) =", (D + R - DR) / total, " décompte :", (D - DR) + (R - DR) 
 - **Cases colorées.** On compte 12 cases : 6 orange, 3 bleues et 3 violettes.
 - **Interprétation.** Les cases violettes ont les deux défauts : ce sont celles que la formule retire une fois.
 
-## Exercice 3 — Combien de temps produire pour livrer la commande ? (exercice pivot : production)
+## Exercice 4 — Deux machines, un seul bac
+
+**Difficulté : 3/5**
+
+**Énoncé.** Deux machines versent leurs pièces dans le même bac. En fin de poste, le bac contient 200 pièces : 120 viennent de la machine M1, dont 6 défectueuses, et 80 de la machine M2, dont 8 défectueuses. On prend une pièce au hasard.
+
+1. Calculer la probabilité de l'événement $D$ : « la pièce est défectueuse ».
+2. Calculer la probabilité que la pièce vienne de M1 et soit défectueuse.
+3. Calculer la probabilité de « la pièce vient de M2 ou elle est défectueuse », avec la formule du cours, puis en comptant les pièces.
+
+**Solution**
+
+1. **Défectueuse.** Il y a $6 + 8 = 14$ pièces défectueuses : $P(D) = 14 / 200 = 0{,}07$.
+2. **M1 et défectueuse.** 6 pièces sur 200 : $6 / 200 = 0{,}03$.
+3. **M2 ou défectueuse.** $P(M_2) = 80 / 200 = 0{,}4$ et $P(M_2 \cap D) = 8 / 200 = 0{,}04$. La formule donne $0{,}4 + 0{,}07 - 0{,}04 = 0{,}43$. En comptant : les 80 pièces de M2 et les 6 défectueuses de M1 font 86 pièces, et $86 / 200 = 0{,}43$.
+
+::: demonstration
+
+**Données.** 200 pièces : M1 en a produit 120, dont 6 défectueuses ; M2 en a produit 80, dont 8 défectueuses.
+
+**On cherche.** $P(D)$, $P(M_1 \cap D)$ et $P(M_2 \cup D)$.
+
+**Raisonnement.** Démonstration directe : on compte les issues favorables, puis on applique la relation $P(A \cup B) = P(A) + P(B) - P(A \cap B)$.
+
+**Étape 1, une pièce défectueuse.** Les défectueuses des deux machines s'ajoutent :
+
+$$P(D) = \frac{6 + 8}{200} = \frac{14}{200} = 0{,}07$$
+
+**Étape 2, M1 et défectueuse.** Seules les 6 défectueuses de M1 conviennent :
+
+$$P(M_1 \cap D) = \frac{6}{200} = 0{,}03$$
+
+**Étape 3, la formule.** Les événements $M_2$ et $D$ ont 8 pièces en commun :
+
+$$P(M_2 \cup D) = P(M_2) + P(D) - P(M_2 \cap D) = 0{,}4 + 0{,}07 - 0{,}04 = 0{,}43$$
+
+**Étape 4, le comptage.** Une pièce de $M_2 \cup D$ vient de M2 (80 pièces) ou est une défectueuse de M1 (6 pièces) :
+
+$$\frac{80 + 6}{200} = \frac{86}{200} = 0{,}43$$
+
+**Conclusion.** $P(D) = 0{,}07$, $P(M_1 \cap D) = 0{,}03$ et $P(M_2 \cup D) = 0{,}43$ ; la formule et le comptage concordent.
+
+:::
+
+```python run
+from fractions import Fraction
+
+MACHINES = {"M1": (120, 6), "M2": (80, 8)}  # (parts, defective)
+
+
+def fr(value):
+    return f"{float(value):.2f}".replace(".", ",")
+
+total = sum(n for n, _ in MACHINES.values())
+p_d = Fraction(sum(d for _, d in MACHINES.values()), total)
+p_m1_d = Fraction(MACHINES["M1"][1], total)
+p_m2 = Fraction(MACHINES["M2"][0], total)
+p_m2_d = Fraction(MACHINES["M2"][1], total)
+by_formula = p_m2 + p_d - p_m2_d
+by_count = Fraction(MACHINES["M2"][0] + MACHINES["M1"][1], total)
+print(f"P(D) = {fr(p_d)} ; P(M1 et D) = {fr(p_m1_d)}")
+print(f"P(M2 ou D) : formule {fr(by_formula)}, comptage {fr(by_count)}")
+```
+
+![Exercice 4 : 200 pièces, une case par pièce ; M1 : 120 pièces, 6 défectueuses (rouge) ; M2 : 80 pièces, 8 défectueuses ; défectueuses : 6 + 8 = 14 ; M2 ou défectueuse : 80 + 6 = 86 ; 86/200 = 0,43](img/ps-machines.svg)
+
+**Sur le graphe.**
+
+- **Cases rouges.** Les 14 défectueuses : 6 dans le bloc de M1, 8 dans celui de M2.
+- **Bloc vert.** Les 80 pièces de M2, défectueuses comprises.
+- **Interprétation.** Pour « M2 ou défectueuse », on prend tout le bloc vert et les 6 cases rouges de M1 : les 8 rouges de M2 ne sont comptées qu'une fois.
+
+## Exercice 5 — Deux pièces tirées l'une après l'autre
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un bac contient 10 pièces, dont 2 défectueuses. Un contrôleur prend une pièce au hasard, note si elle est bonne ($B$) ou défectueuse ($D$), puis la remet dans le bac. Il recommence une seconde fois.
+
+1. Construire l'arbre des deux tirages et indiquer la probabilité de chaque branche.
+2. Calculer la probabilité que les deux pièces soient bonnes.
+3. En déduire la probabilité qu'au moins une des deux pièces soit défectueuse.
+4. Le contrôleur ne remet plus la première pièce dans le bac. La probabilité que les deux pièces soient bonnes augmente-t-elle ou diminue-t-elle ?
+
+**Solution**
+
+1. **Arbre.** À chaque tirage, $P(B) = 8 / 10 = 0{,}8$ et $P(D) = 2 / 10 = 0{,}2$, car la pièce est remise.
+2. **Deux bonnes.** On multiplie les probabilités le long du chemin $B$-$B$ : $0{,}8 \times 0{,}8 = 0{,}64$.
+3. **Au moins une défectueuse.** C'est le contraire de « deux bonnes » : $1 - 0{,}64 = 0{,}36$.
+4. **Sans remise.** Après une bonne, il reste 7 bonnes sur 9 pièces : $0{,}8 \times 7 / 9 = 56 / 90 \approx 0{,}622$. La probabilité diminue.
+
+::: demonstration
+
+**Données.** 10 pièces, dont 8 bonnes et 2 défectueuses ; deux tirages successifs, d'abord avec remise, puis sans remise.
+
+**On cherche.** La probabilité de deux bonnes pièces, celle d'au moins une défectueuse, puis la probabilité de deux bonnes sans remise.
+
+**Raisonnement.** Démonstration directe : on lit les chemins de l'arbre, en multipliant les probabilités des branches, puis on passe par l'événement contraire.
+
+**Étape 1, les branches.** Avec remise, le bac est le même aux deux tirages :
+
+$$P(B) = \frac{8}{10} = 0{,}8 \qquad P(D) = \frac{2}{10} = 0{,}2$$
+
+**Étape 2, deux bonnes.** La probabilité d'un chemin est le produit des probabilités de ses branches :
+
+$$P(B\text{-}B) = 0{,}8 \times 0{,}8 = 0{,}64$$
+
+**Étape 3, au moins une défectueuse.** C'est l'événement contraire de $B$-$B$ :
+
+$$1 - 0{,}64 = 0{,}36$$
+
+Contrôle avec les trois autres chemins : $0{,}16 + 0{,}16 + 0{,}04 = 0{,}36$.
+
+**Étape 4, sans remise.** Après une bonne pièce, il reste 9 pièces, dont 7 bonnes :
+
+$$P(B\text{-}B) = \frac{8}{10} \times \frac{7}{9} = \frac{56}{90} \approx 0{,}622$$
+
+**Conclusion.** Avec remise, deux bonnes : 0,64, au moins une défectueuse : 0,36. Sans remise, deux bonnes : environ 0,622, un peu moins, car la première bonne pièce n'est plus dans le bac.
+
+:::
+
+```python run
+from fractions import Fraction
+
+GOOD, DEFECTIVE = 8, 2
+
+
+def fr(value, digits=2):
+    return f"{float(value):.{digits}f}".replace(".", ",")
+
+total = GOOD + DEFECTIVE
+p_good = Fraction(GOOD, total)
+both_good = p_good * p_good
+print(f"avec remise : B-B {fr(both_good)} ; au moins une D {fr(1 - both_good)}")
+other_paths = 2 * p_good * (1 - p_good) + (1 - p_good) ** 2
+print(f"contrôle par les trois autres chemins : {fr(other_paths)}")
+without = p_good * Fraction(GOOD - 1, total - 1)
+print(f"sans remise : B-B ≈ {fr(without, 3)} ; plus petit : {'oui' if without < both_good else 'non'}")
+```
+
+![Exercice 5 : arbre des deux tirages avec remise dans un bac de 10 pièces dont 2 défectueuses ; chaque branche : bonne B avec 0,8, défectueuse D avec 0,2 ; issues B-B : 0,64, B-D : 0,16, D-B : 0,16, D-D : 0,04 ; au moins une D : 1 − 0,64 = 0,36](img/ps-arbre.svg)
+
+**Sur le graphe.**
+
+- **Branches.** Chaque nœud se partage en $B$ (0,8) et $D$ (0,2) : la pièce remise, le bac ne change pas.
+- **Bout des chemins.** On multiplie le long de chaque chemin : les quatre résultats font $0{,}64 + 0{,}16 + 0{,}16 + 0{,}04 = 1$.
+- **Interprétation.** Trois chemins sur quatre contiennent un $D$ : il est plus court de calculer $1 - 0{,}64$.
+
+## Exercice 6 — Combien de temps produire pour livrer la commande ?
+
+**Difficulté : 4/5**
 
 **Énoncé.** Une presse produit 400 pièces par heure, avec un taux de rebut de 1,5 %. Le client commande 2 800 pièces bonnes, à livrer en fin de journée. L'équipe travaille 7 heures.
 
@@ -386,7 +603,7 @@ N = math.ceil(commande / p_bonne)
 t = N / cadence
 minutes = (t - int(t)) * 60
 print(f"pièces à lancer : {N}")
-print(f"durée : {t:.4f} h = {int(t)} h {int(minutes)} min {round((minutes % 1) * 60)} s")
+print(f"durée : {t:.4f} h = {int(t)} h {int(minutes)} min {round((minutes % 1) * 60)} s".replace(".", ","))
 ```
 
 ::: demonstration
@@ -420,8 +637,8 @@ et $0{,}1075 \times 60 = 6{,}45$ min, soit 7 h 06 min 27 s, qu'on arrondit au-de
 ```python run
 cadence, rebut, commande = 400, 0.015, 2800
 p = 1 - rebut
-print("P(bonne) =", p, " en 7 h :", round(cadence * 7 * p), "pièces bonnes")
-print("N =", round(commande / p, 1), " durée :", round(2843 / cadence, 3), "h")
+print(f"P(bonne) = {p} ; en 7 h : {round(cadence * 7 * p)} pièces bonnes".replace(".", ","))
+print(f"N = {round(commande / p, 1)} ; durée : {round(2843 / cadence, 3)} h".replace(".", ","))
 ```
 
 ![Pièces bonnes attendues B(t) = 394 t de 0 à 8 h, avec la commande de 2 800 en pointillé rouge ; zoom de 6,8 à 7,3 h : à 7 h, 2 758 pièces bonnes, 42 sous la commande ; la droite coupe 2 800 à t = 7,107 h, environ 7 h 07](img/prob-graphe-ex3.svg)
@@ -433,6 +650,114 @@ print("N =", round(commande / p, 1), " durée :", round(2843 / cadence, 3), "h")
 - **Interprétation.** La droite ne coupe la ligne rouge qu'à 7,107 h, soit 7 h 07.
 
 **Décision : on lance 2 843 pièces et on prolonge la production de 7 minutes (7 h 07 au lieu de 7 h) ; sinon, il manquera en moyenne 42 pièces bonnes à la livraison.**
+
+## Exercice 7 — Choisir le fournisseur de joints (exercice pivot : achats)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un atelier monte 10 000 joints par an. Un joint défectueux, découvert après montage, coûte 25 € de reprise. Deux fournisseurs sont en concurrence.
+
+- **Fournisseur A.** 0,40 € le joint, livraison gratuite.
+- **Fournisseur B.** 0,44 € le joint, plus 300 € de frais fixes par an.
+
+Pour estimer leurs taux de défauts, le contrôle a examiné 5 lots de 1 000 joints de chaque fournisseur.
+
+![Exercice 7, les relevés : défauts trouvés dans 5 lots de 1 000 joints de chaque fournisseur ; A : 14, 9, 12, 11, 14 (moyenne A : 12) ; B : 4, 6, 5, 7, 3 (moyenne B : 5)](img/ps-fournisseurs.svg)
+
+**Rappel.** Les [statistiques descriptives](statistiques-descriptives.md) : la moyenne d'une série est la somme des valeurs divisée par leur nombre.
+
+**Rappel.** Les [fonctions affines](../fil-1-linearite/proportionnalite-fonctions.md) : $f(n) = a\,n + b$ se représente par une droite ; deux droites se coupent à l'abscisse où les deux fonctions sont égales.
+
+1. Calculer le nombre moyen de défauts par lot de 1 000 joints pour chaque fournisseur. En déduire une estimation de la probabilité qu'un joint soit défectueux.
+2. Pour $n$ joints, combien de joints défectueux peut-on attendre en moyenne ? En déduire le coût annuel prévu, achat et reprises : montrer que $C_A(n) = 0{,}70\,n$ et $C_B(n) = 0{,}565\,n + 300$.
+3. À partir de combien de joints par an le fournisseur B devient-il moins cher ?
+4. Quel fournisseur choisir pour 10 000 joints par an ?
+
+**Solution**
+
+1. **Taux de défauts.** Pour A, $(14 + 9 + 12 + 11 + 14) / 5 = 12$ défauts par lot, donc $P(\text{défaut}) \approx 12 / 1\,000 = 0{,}012$. Pour B, $(4 + 6 + 5 + 7 + 3) / 5 = 5$, donc $P \approx 0{,}005$.
+2. **Coûts.** On attend en moyenne $0{,}012\,n$ joints défectueux chez A, qui coûtent $25 \times 0{,}012\,n = 0{,}30\,n$ € : $C_A(n) = 0{,}40\,n + 0{,}30\,n = 0{,}70\,n$. Chez B, $25 \times 0{,}005\,n = 0{,}125\,n$, donc $C_B(n) = 0{,}44\,n + 0{,}125\,n + 300 = 0{,}565\,n + 300$.
+3. **Seuil.** $0{,}70\,n = 0{,}565\,n + 300$ donne $n = 300 / 0{,}135 \approx 2\,222$. Au-delà de 2 222 joints par an, B est moins cher.
+4. **Choix.** Pour 10 000 joints : $C_A = 7\,000$ € et $C_B = 5\,950$ €. On choisit B, qui fait économiser 1 050 € par an.
+
+::: demonstration
+
+**Données.** 10 000 joints par an ; reprise d'un joint défectueux : 25 € ; A : 0,40 € le joint ; B : 0,44 € le joint et 300 € de frais fixes ; défauts sur 5 lots de 1 000 joints : A : 14, 9, 12, 11, 14 ; B : 4, 6, 5, 7, 3.
+
+**On cherche.** Les taux de défauts estimés, les fonctions de coût $C_A$ et $C_B$, le seuil où elles sont égales, puis le choix pour 10 000 joints.
+
+**Raisonnement.** Démonstration directe : moyenne des relevés, nombre moyen attendu, puis résolution d'une équation du premier degré.
+
+**Étape 1, les taux.** On calcule la moyenne des défauts par lot, puis on divise par 1 000 :
+
+$$\bar{x}_A = \frac{14 + 9 + 12 + 11 + 14}{5} = \frac{60}{5} = 12 \qquad \bar{x}_B = \frac{4 + 6 + 5 + 7 + 3}{5} = \frac{25}{5} = 5$$
+
+On estime donc $p_A = 0{,}012$ et $p_B = 0{,}005$.
+
+**Étape 2, le coût de A.** Sur $n$ joints, on attend en moyenne $p_A\,n$ joints défectueux, chacun repris pour 25 € :
+
+$$C_A(n) = 0{,}40\,n + 25 \times 0{,}012\,n = 0{,}40\,n + 0{,}30\,n = 0{,}70\,n$$
+
+**Étape 3, le coût de B.** On ajoute les frais fixes de 300 € :
+
+$$C_B(n) = 0{,}44\,n + 25 \times 0{,}005\,n + 300 = 0{,}565\,n + 300$$
+
+**Étape 4, le seuil.** Les deux coûts sont égaux quand :
+
+$$0{,}70\,n = 0{,}565\,n + 300$$
+
+On retranche $0{,}565\,n$ aux deux membres :
+
+$$0{,}135\,n = 300$$
+
+On divise par 0,135 :
+
+$$n = \frac{300}{0{,}135} \approx 2\,222{,}2$$
+
+Pour $n$ plus grand, $C_A(n) - C_B(n) = 0{,}135\,n - 300 > 0$ : B est moins cher.
+
+**Étape 5, les 10 000 joints.** On calcule les images de 10 000 :
+
+$$C_A(10\,000) = 7\,000 \text{ €} \qquad C_B(10\,000) = 5\,650 + 300 = 5\,950 \text{ €}$$
+
+**Conclusion.** $p_A \approx 0{,}012$ et $p_B \approx 0{,}005$ ; B devient moins cher au-delà de 2 222 joints par an. Pour 10 000 joints, B coûte 5 950 € contre 7 000 € pour A.
+
+:::
+
+```python run
+YEARLY_SEALS = 10_000
+REWORK_COST = 25        # € per defective seal
+LOT_SIZE = 1000
+SUPPLIERS = {
+    "A": {"price": 0.40, "fixed": 0, "defects": [14, 9, 12, 11, 14]},
+    "B": {"price": 0.44, "fixed": 300, "defects": [4, 6, 5, 7, 3]},
+}
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+slopes, costs = {}, {}
+for name, s in SUPPLIERS.items():
+    rate = sum(s["defects"]) / len(s["defects"]) / LOT_SIZE
+    slopes[name] = s["price"] + REWORK_COST * rate
+    costs[name] = slopes[name] * YEARLY_SEALS + s["fixed"]
+    print(f"{name} : taux ≈ {fr(rate, 3)} ; C(n) = {fr(slopes[name], 3)} n + {s['fixed']}")
+threshold = SUPPLIERS["B"]["fixed"] / (slopes["A"] - slopes["B"])
+print(f"B moins cher au-delà de {fr(threshold, 1)} joints")
+print(f"pour {fr(YEARLY_SEALS, 0)} joints : A {fr(costs['A'], 0)} €, B {fr(costs['B'], 0)} €")
+```
+
+![Exercice 7 : coût annuel prévu, en euros, en fonction du nombre n de joints ; A : 0,70 n (droite orange, passe par l'origine) ; B : 0,565 n + 300 (droite bleue) ; les droites se coupent pour n ≈ 2 222 joints ; pour 10 000 joints, A coûte 7 000 € et B 5 950 €](img/ps-fournisseurs-graphe.svg)
+
+**Sur le graphe.**
+
+- **Droite orange.** Le coût de A est proportionnel au nombre de joints : la droite passe par l'origine.
+- **Droite bleue.** Le coût de B part de 300 €, ses frais fixes, mais monte moins vite.
+- **Point violet.** Les droites se croisent vers 2 222 joints ; à droite de ce point, la droite bleue est sous l'orange.
+- **Interprétation.** Le joint le moins cher à l'achat n'est pas le moins cher au total : ses défauts coûtent 0,30 € par joint en reprises.
+
+**Décision : on choisit le fournisseur B ; pour 10 000 joints par an, il coûte 5 950 € au lieu de 7 000 €, soit 1 050 € d'économie.**
 
 # Ce qu'il faut retenir
 
@@ -450,12 +775,14 @@ print("N =", round(commande / p, 1), " durée :", round(2843 / cadence, 3), "h")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer une probabilité simple | favorables ÷ possibles | Les formules |
-| Passer par le contraire | $P(\bar{A}) = 1 - P(A)$ | Exemple travaillé |
-| Combiner deux défauts incompatibles | additionner | Exercice 1 |
-| Combiner deux défauts qui se cumulent | additionner, retirer $P(A \cap B)$ | Exercice 2 |
-| Prévoir un nombre moyen | nombre de tirages × probabilité | Exemple travaillé |
-| Dimensionner une production | quantité voulue ÷ P(bonne) | Exercice 3 |
+| Calculer une probabilité simple | favorables ÷ possibles | Les formules, exercice 1 |
+| Passer par le contraire | $P(\bar{A}) = 1 - P(A)$ | Exemple travaillé, exercices 1 et 5 |
+| Combiner deux défauts incompatibles | additionner | Exercice 2 |
+| Combiner deux défauts qui se cumulent | additionner, retirer $P(A \cap B)$ | Exercices 3 et 4 |
+| Enchaîner deux tirages | arbre : multiplier le long d'un chemin | Exercice 5 |
+| Prévoir un nombre moyen | nombre de tirages × probabilité | Exemple travaillé, exercice 7 |
+| Dimensionner une production | quantité voulue ÷ P(bonne) | Exercice 6 |
+| Comparer deux fournisseurs | coût affine : achat + reprises attendues | Exercice 7 |
 
 # Ressources et liens
 
