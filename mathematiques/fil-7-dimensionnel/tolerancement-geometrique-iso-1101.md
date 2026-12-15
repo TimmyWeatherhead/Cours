@@ -73,7 +73,7 @@ La norme ISO 1101 ajoute au plan des **tolérances géométriques**. Chacune dé
 - **un cylindre**, par exemple de diamètre 0,05 mm, donc de rayon 0,025 mm. Vu de dessus, c'est un **disque** : l'ensemble des points dont la distance au centre est inférieure ou égale au rayon ;
 - **une tranche** entre deux plans parallèles distants de 0,05 mm, comme une feuille de 0,05 mm d'épaisseur.
 
-Exemple, le perçage de l'exercice 1, dans un repère orthonormé gradué en mm :
+Exemple, le perçage de l'exercice 2, dans un repère orthonormé gradué en mm :
 
 - **Zone.** Diamètre 0,1 mm, donc rayon 0,05 mm, centrée sur le point théorique $P(30 ; 20)$.
 - **Mesure.** Le trou est en $M(30{,}03 ; 19{,}98)$ ; la distance entre deux points donne $PM = \sqrt{(x_M - x_P)^2 + (y_M - y_P)^2} = \sqrt{0{,}03^2 + (-0{,}02)^2} = \sqrt{0{,}0013} \approx 0{,}036$ mm.
@@ -85,7 +85,7 @@ Un intervalle borne un nombre sur une droite ; le disque borne un point dans le 
 ::: niveau Première
 La norme ISO 1101 ajoute au plan des **tolérances géométriques**. Chacune définit une **zone de tolérance** : un volume réel, comme un cylindre de diamètre 0,05 mm (de rayon 0,025 mm) ou la tranche d'espace entre deux plans parallèles distants de 0,05 mm. L'élément réel (un axe, une surface) doit rester tout entier dans cette zone.
 
-Vu de dessus, le cylindre est un disque de centre $P$ : un point $M$ y est quand la norme du vecteur $\overrightarrow{PM}$ est au plus égale au rayon. Pour le perçage de l'exercice 1, en mm, dans une base orthonormée :
+Vu de dessus, le cylindre est un disque de centre $P$ : un point $M$ y est quand la norme du vecteur $\overrightarrow{PM}$ est au plus égale au rayon. Pour le perçage de l'exercice 2, en mm, dans une base orthonormée :
 
 - **Points.** $P(30 ; 20)$ et $M(30{,}03 ; 19{,}98)$, donc $\overrightarrow{PM}(0{,}03 ; -0{,}02)$.
 - **Norme.** Pour un vecteur de coordonnées $(X ; Y)$ dans une base orthonormée, la norme vaut $\sqrt{X^2 + Y^2}$, donc $PM = \sqrt{0{,}03^2 + (-0{,}02)^2} = \sqrt{0{,}0013} \approx 0{,}036$ mm, sous le rayon 0,05 mm de la zone de Ø 0,1.
@@ -303,7 +303,77 @@ L'[état de surface](etat-surface-rugosite.md) descendra à une échelle plus fi
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Une zone de position
+## Exercice 1 — Lire trois cadres
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un plan porte trois cadres de tolérance :
+
+- **Cadre 1.** ⏥ │ 0,03 sur la face supérieure ;
+- **Cadre 2.** ∥ │ 0,02 │ A sur la même face ;
+- **Cadre 3.** ⌖ │ Ø 0,1 │ A │ B sur un perçage.
+
+Pour chaque cadre, donner l'exigence, sa famille, la forme et la taille de la zone, et ses références.
+
+**Solution**
+
+1. **Planéité** (forme) : la face doit tenir entre deux plans distants de 0,03 mm, placés au mieux, sans référence.
+2. **Parallélisme** (orientation) : la face doit tenir entre deux plans distants de 0,02 mm, parallèles à A ; la zone peut glisser en hauteur.
+3. **Position** : l'axe du perçage doit tenir dans un cylindre de diamètre 0,1 mm, donc de rayon 0,05 mm, centré sur la position théorique repérée depuis A puis B.
+
+::: demonstration
+
+**Données.** Trois cadres : ⏥ │ 0,03 ; ∥ │ 0,02 │ A ; ⌖ │ Ø 0,1 │ A │ B.
+
+**On cherche.** Le sens de chaque cadre et la zone qu'il définit.
+
+**Raisonnement.** Démonstration directe : on lit chaque cadre de gauche à droite, symbole puis valeur puis références, et on applique le tableau des trois familles.
+
+**Étape 1, le symbole.** ⏥ est la planéité (forme), ∥ le parallélisme (orientation), ⌖ la position.
+
+**Étape 2, la valeur.** Sans Ø, la valeur est la largeur entre deux plans : 0,03 et 0,02 mm. Avec Ø, c'est le diamètre d'un cylindre, dont le rayon vaut :
+
+$$\frac{t}{2} = \frac{0{,}1}{2} = 0{,}05$$
+
+**Étape 3, les références.** Le cadre 1 n'en a pas : la zone se place au mieux. Le cadre 2 a A : la zone est parallèle à A. Le cadre 3 a A puis B : on pose la pièce sur A, on l'oriente sur B, puis la zone est fixée.
+
+**Conclusion.** Planéité : deux plans à 0,03 mm, libres. Parallélisme : deux plans à 0,02 mm, parallèles à A. Position : cylindre de rayon 0,05 mm, centré sur le point théorique repéré depuis A et B.
+
+:::
+
+```python run
+FRAMES = [
+    ("⏥", 0.03, False, ()),
+    ("∥", 0.02, False, ("A",)),
+    ("⌖", 0.1, True, ("A", "B")),
+]
+NAMES = {"⏥": ("planéité", "forme"), "∥": ("parallélisme", "orientation"), "⌖": ("position", "position")}
+
+for symbol, value, is_diameter, refs in FRAMES:
+    name, family = NAMES[symbol]
+    if is_diameter:
+        zone = f"cylindre de Ø {value:g}, rayon {value / 2:g}"
+    else:
+        zone = f"deux plans distants de {value:g}"
+    if not refs:
+        where = "sans référence"
+    else:
+        where = ("référence " if len(refs) == 1 else "références ") + ", ".join(refs)
+    print(f"{name} ({family}) : {zone} mm, {where}".replace(".", ","))
+```
+
+![Exercice 1 : trois cadres ; 1. ⏥ 0,03 : planéité, deux plans distants de 0,03 placés au mieux, sans référence ; 2. ∥ 0,02 A : parallélisme, deux plans distants de 0,02 parallèles à A ; 3. ⌖ Ø 0,1 A B : position, cylindre de diamètre 0,1, rayon 0,05, centré sur le point théorique](img/iso-cadres.svg)
+
+**Sur le graphe.**
+
+- **Première case.** Le symbole dit quelle exigence s'applique.
+- **Deuxième case.** Le signe Ø, s'il est présent, annonce un cylindre ; sinon, deux plans.
+- **Cases suivantes.** Les références, dans l'ordre où l'on pose la pièce.
+- **Interprétation.** Plus un cadre a de références, moins sa zone est libre de se placer.
+
+## Exercice 2 — Une zone de position
+
+**Difficulté : 2/5**
 
 Une bride porte un perçage avec le cadre ⌖ │ Ø 0,1 │ A │ B. Sa position théorique est $(30 \,; 20)$ en mm, repérée depuis les faces A et B.
 
@@ -363,7 +433,7 @@ for name, (x, y) in HOLES.items():
     print(f"{name} : r ≈ {distance:.3f} mm -> {verdict}")
 ```
 
-![Exercice 1 : zone de position d'un perçage en vue de dessus, très agrandie ; position théorique (30 ; 20) ; zone ronde de Ø 0,1 ; le trou mesuré en (30,03 ; 19,98) est à ≈ 0,036 mm du centre : dedans ; le trou en (30,045 ; 20,045) est dans le carré ± 0,05 mais à ≈ 0,064 mm du centre : hors de la zone ronde](img/iso-graphe-ex1.svg)
+![Exercice 2 : zone de position d'un perçage en vue de dessus, très agrandie ; position théorique (30 ; 20) ; zone ronde de Ø 0,1 ; le trou mesuré en (30,03 ; 19,98) est à ≈ 0,036 mm du centre : dedans ; le trou en (30,045 ; 20,045) est dans le carré ± 0,05 mais à ≈ 0,064 mm du centre : hors de la zone ronde](img/iso-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -372,7 +442,9 @@ for name, (x, y) in HOLES.items():
 - **Points.** Le vert tombe dans le disque ; le rouge est dans un coin du carré, mais hors du disque.
 - **Interprétation.** Les coins du carré sont à $0{,}05\sqrt{2} \approx 0{,}071$ mm du centre : la zone carrée laissait passer des trous trop loin.
 
-## Exercice 2 — De la zone à l'angle
+## Exercice 3 — De la zone à l'angle
+
+**Difficulté : 3/5**
 
 L'axe d'un alésage de longueur 60 mm doit rester dans une zone de perpendicularité de largeur 0,04 mm par rapport à la face A.
 
@@ -427,7 +499,7 @@ print(f"sin θ ≈ {sin(theta):.2e}")
 print(f"tan θ − sin θ ≈ {gap:.1e}")
 ```
 
-![Exercice 2 : alésage de longueur 60 mm, bande de perpendicularité de largeur 0,04 mm à la face A, très agrandie ; l'axe le plus incliné possible va d'un coin bas de la bande au coin haut opposé : tan θ = 0,04 / 60, θ ≈ 0,038°](img/iso-graphe-ex2.svg)
+![Exercice 3 : alésage de longueur 60 mm, bande de perpendicularité de largeur 0,04 mm à la face A, très agrandie ; l'axe le plus incliné possible va d'un coin bas de la bande au coin haut opposé : tan θ = 0,04 / 60, θ ≈ 0,038°](img/iso-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -435,7 +507,144 @@ print(f"tan θ − sin θ ≈ {gap:.1e}")
 - **Axe rouge.** Le plus incliné possible : il joint deux coins opposés de la bande.
 - **Interprétation.** L'angle $\theta$ entre cet axe et la verticale est la limite permise.
 
-## Exercice 3 — Le contrôle du carter (exercice pivot : réception du carter)
+## Exercice 4 — La cote est bonne, mais la face ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une face est cotée $20 \pm 0{,}05$ depuis la face A, avec deux cadres : ⏥ │ 0,03 et ∥ │ 0,02 │ A. Le contrôleur pose la pièce sur A et relève la hauteur de la face en cinq points : 20,012 ; 20,031 ; 20,018 ; 20,026 ; 20,009 mm.
+
+1. La cote $20 \pm 0{,}05$ est-elle respectée en chaque point ?
+2. Calculer l'écart entre la plus grande et la plus petite hauteur. Le parallélisme est-il respecté ?
+3. Peut-on conclure sur la planéité ?
+
+**Solution**
+
+1. **La cote.** Toutes les hauteurs sont entre 19,95 et 20,05 : la cote est respectée.
+2. **Le parallélisme.** $20{,}031 - 20{,}009 = 0{,}022$ mm. Deux plans parallèles à A et distants de 0,02 ne peuvent pas contenir des points qui s'écartent de 0,022 en hauteur : le parallélisme n'est **pas** respecté.
+3. **La planéité.** Sa zone peut s'incliner librement ; la meilleure paire de plans est donc au plus aussi large que la bande parallèle à A, 0,022 mm, qui est sous 0,03 : la planéité est respectée.
+
+::: demonstration
+
+**Données.** Hauteurs depuis A : 20,012 ; 20,031 ; 20,018 ; 20,026 ; 20,009 ; cote $20 \pm 0{,}05$ ; parallélisme 0,02 à A ; planéité 0,03.
+
+**On cherche.** Le verdict pour la cote, le parallélisme et la planéité.
+
+**Raisonnement.** Raisonnement par disjonction de cas : on traite chaque exigence avec sa propre zone ; la zone de parallélisme ne peut que glisser en hauteur, celle de planéité peut en plus s'incliner.
+
+**Étape 1, la cote.** Chaque hauteur $h$ vérifie :
+
+$$19{,}95 \leq 20{,}009 \leq h \leq 20{,}031 \leq 20{,}05$$
+
+**Étape 2, le parallélisme.** Une bande parallèle à A contient tous les points si sa largeur dépasse l'écart entre la plus grande et la plus petite hauteur :
+
+$$20{,}031 - 20{,}009 = 0{,}022 > 0{,}02$$
+
+**Étape 3, la planéité.** La bande parallèle à A de largeur 0,022 contient tous les points ; la zone de planéité, libre de s'incliner, peut au moins prendre cette position :
+
+$$\text{défaut de planéité} \leq 0{,}022 < 0{,}03$$
+
+**Conclusion.** La cote et la planéité sont respectées, mais pas le parallélisme : la face est légèrement inclinée par rapport à A, et la pièce est refusée.
+
+:::
+
+```python run
+HEIGHTS = [20.012, 20.031, 20.018, 20.026, 20.009]   # mm depuis A
+NOMINAL, RADIUS = 20.0, 0.05
+PARALLELISM = 0.02
+FLATNESS = 0.03
+ROUNDING = 6
+
+size_ok = all(abs(h - NOMINAL) <= RADIUS for h in HEIGHTS)
+spread = round(max(HEIGHTS) - min(HEIGHTS), ROUNDING)
+print(f"cote 20 ± 0,05 : {'respectée' if size_ok else 'non respectée'}")
+print(f"écart des hauteurs : {spread:.3f} mm".replace(".", ","))
+print(f"parallélisme 0,02 : {'respecté' if spread <= PARALLELISM else 'non respecté'}")
+print(f"planéité 0,03 : {'respectée' if spread <= FLATNESS else 'à mesurer plus finement'}")
+```
+
+![Exercice 4 : hauteurs de la face mesurées depuis A : 20,012 ; 20,031 ; 20,018 ; 20,026 ; 20,009 ; écart total 20,031 − 20,009 = 0,022 mm ; une bande parallèle à A de largeur 0,02 ne peut pas tout contenir](img/iso-face.svg)
+
+**Sur le graphe.**
+
+- **Ligne bleue.** Le profil de la face, avec les hauteurs relevées ; les écarts sont très agrandis.
+- **Tirets rouges.** Une bande parallèle à A de 0,02 mm, posée sur le point le plus bas : le point à 20,031 en sort.
+- **Interprétation.** Une cote juste en chaque point ne garantit ni la forme ni l'orientation : chaque cadre se contrôle avec sa propre zone.
+
+## Exercice 5 — L'axe d'un alésage mesuré en deux points
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un alésage de longueur 50 mm porte les cadres ⊥ │ Ø 0,05 │ A et ⌖ │ Ø 0,05 │ A │ B. La machine à mesurer donne le centre de l'alésage en bas et en haut, en mm, dans un repère dont l'origine est sur l'axe théorique : bas $(0{,}010 \,;\, -0{,}005)$, haut $(-0{,}012 \,;\, 0{,}016)$.
+
+1. Calculer l'écart entre les deux centres, vu de dessus. La perpendicularité est-elle respectée ?
+2. Calculer la distance de chaque centre à l'axe théorique. La position est-elle respectée ?
+3. Calculer l'inclinaison $\theta$ de l'axe réel.
+
+**Solution**
+
+1. **La perpendicularité.** $\sqrt{0{,}022^2 + 0{,}021^2} \approx 0{,}0304$ mm. La zone de perpendicularité, qui peut glisser, est un cylindre de diamètre 0,05 : l'axe y tient, car $0{,}0304 \leq 0{,}05$.
+2. **La position.** En bas, $\sqrt{0{,}010^2 + 0{,}005^2} \approx 0{,}011$ mm ; en haut, $\sqrt{0{,}012^2 + 0{,}016^2} = 0{,}020$ mm. Les deux sont sous le rayon 0,025 : la position est respectée.
+3. **L'inclinaison.** $\tan \theta = 0{,}0304 / 50 \approx 0{,}000608$, donc $\theta \approx 0{,}035°$.
+
+::: demonstration
+
+**Données.** Longueur 50 mm ; centres bas $(0{,}010 \,;\, -0{,}005)$ et haut $(-0{,}012 \,;\, 0{,}016)$ ; zones de diamètre 0,05.
+
+**On cherche.** Le verdict pour la perpendicularité et la position, puis l'angle de l'axe.
+
+**Raisonnement.** Démonstration directe : la distance entre deux points d'un repère orthonormé donne chaque écart ; on la compare au diamètre de la zone qui glisse, et au rayon de la zone fixe.
+
+**Étape 1, l'écart haut − bas.**
+
+$$\Delta x = -0{,}012 - 0{,}010 = -0{,}022 \qquad \Delta y = 0{,}016 - (-0{,}005) = 0{,}021$$
+
+On applique la formule de la distance :
+
+$$\sqrt{0{,}022^2 + 0{,}021^2} = \sqrt{0{,}000925} \approx 0{,}0304$$
+
+**Étape 2, la perpendicularité.** La zone n'est fixée qu'en direction : un cylindre de diamètre 0,05 posé au mieux contient deux points distants de 0,0304, car $0{,}0304 \leq 0{,}05$.
+
+**Étape 3, la position.** La zone est centrée sur l'axe théorique, de rayon 0,025 :
+
+$$r_{\text{bas}} = \sqrt{0{,}010^2 + 0{,}005^2} \approx 0{,}011 \qquad r_{\text{haut}} = \sqrt{0{,}012^2 + 0{,}016^2} = 0{,}020$$
+
+**Étape 4, l'angle.** L'axe avance de 0,0304 mm sur 50 mm :
+
+$$\tan \theta = \frac{0{,}0304}{50} \approx 0{,}000608 \qquad \theta \approx 0{,}035°$$
+
+**Conclusion.** L'axe est incliné d'environ 0,035° ; il respecte la perpendicularité (0,0304 sous 0,05) et la position (0,011 et 0,020 sous 0,025).
+
+:::
+
+```python run
+from math import atan, degrees, hypot
+
+LENGTH = 50.0              # mm
+ZONE = 0.05                # diamètre des deux zones, mm
+BOTTOM = (0.010, -0.005)   # centre bas, mm
+TOP = (-0.012, 0.016)      # centre haut, mm
+
+shift = hypot(TOP[0] - BOTTOM[0], TOP[1] - BOTTOM[1])
+print(f"écart haut − bas : {shift:.4f} mm, perpendicularité {'bonne' if shift <= ZONE else 'mauvaise'}".replace(".", ","))
+radii = [hypot(*BOTTOM), hypot(*TOP)]
+ok = all(r <= ZONE / 2 for r in radii)
+print(f"rayons : {radii[0]:.3f} et {radii[1]:.3f} mm, position {'bonne' if ok else 'mauvaise'}".replace(".", ","))
+tangent = shift / LENGTH
+print(f"tan θ ≈ {tangent:.6f}, θ ≈ {degrees(atan(tangent)):.3f}°".replace(".", ","))
+```
+
+![Exercice 5 : centres de l'alésage mesurés en bas (0,010 ; −0,005) et en haut (−0,012 ; 0,016), à 50 mm l'un de l'autre ; écart 0,0304 mm, sous la perpendicularité Ø 0,05 ; rayons depuis l'axe théorique ≈ 0,011 et 0,020, sous 0,025 : position bonne ; tan θ ≈ 0,000608, θ ≈ 0,035°](img/iso-axe.svg)
+
+**Sur le graphe.**
+
+- **Flèche noire.** L'axe réel vu de dessus, du centre bas (bleu) au centre haut (orange).
+- **Cercle violet.** Le plus petit cylindre qui contient l'axe, de diamètre 0,0304 : il tient dans la zone de perpendicularité de 0,05.
+- **Disque vert pointillé.** La zone de position, fixée sur l'axe théorique : les deux centres sont dedans.
+- **Interprétation.** La zone qui glisse se juge sur l'écart entre les points ; la zone fixe, sur la distance de chaque point à son centre.
+
+## Exercice 6 — Le contrôle du carter
+
+**Difficulté : 4/5**
 
 On contrôle le carter de l'exemple avant d'y monter l'arbre. Les mesures donnent :
 
@@ -445,7 +654,7 @@ On contrôle le carter de l'exemple avant d'y monter l'arbre. Les mesures donnen
 1. Chaque exigence est-elle respectée ?
 2. Que faire si l'alésage 2 n'est pas conforme ?
 
-![Exercice 3 : le carter monté ; l'arbre Ø 50 g6 traverse les deux alésages ; si les axes des alésages ne sont pas alignés, l'arbre est forcé de fléchir et charge les roulements ; les deux cadres du plan : perpendicularité Ø 0,05 par rapport à A, coaxialité Ø 0,08 par rapport à B](img/iso-monte.svg)
+![Exercice 6 : le carter monté ; l'arbre Ø 50 g6 traverse les deux alésages ; si les axes des alésages ne sont pas alignés, l'arbre est forcé de fléchir et charge les roulements ; les deux cadres du plan : perpendicularité Ø 0,05 par rapport à A, coaxialité Ø 0,08 par rapport à B](img/iso-monte.svg)
 
 **Solution**
 
@@ -506,13 +715,112 @@ print(f"alésage 2 : {deviation_2} mm pour un rayon de",
       f"{coaxiality_radius:.2f} mm -> {verdict_2}")
 ```
 
-![Exercice 3 : vues de bout très agrandies ; 1. perpendicularité de l'alésage 1 : l'axe dévie de 0,03 mm sur sa longueur, et la zone de Ø 0,05 peut se placer au mieux : il tient dedans ; 2. coaxialité de l'alésage 2 : la zone de Ø 0,08 est centrée sur l'axe B, rayon 0,04 ; l'axe réel est à 0,06 de B : hors de la zone](img/iso-graphe-ex3.svg)
+![Exercice 6 : vues de bout très agrandies ; 1. perpendicularité de l'alésage 1 : l'axe dévie de 0,03 mm sur sa longueur, et la zone de Ø 0,05 peut se placer au mieux : il tient dedans ; 2. coaxialité de l'alésage 2 : la zone de Ø 0,08 est centrée sur l'axe B, rayon 0,04 ; l'axe réel est à 0,06 de B : hors de la zone](img/iso-graphe-ex3.svg)
 
 **Sur le graphe.**
 
 - **À gauche.** L'axe de l'alésage 1, vu de bout, est un petit segment de 0,03 mm ; le disque de Ø 0,05, placé au mieux, le contient.
 - **À droite.** Le disque de Ø 0,08 est cloué sur B ; le point rouge de l'axe réel, à 0,06 mm, est dehors.
 - **Interprétation.** Une zone qui peut glisser pardonne plus qu'une zone fixée sur une référence.
+
+## Exercice 7 — La perpendicularité qui aligne une courroie (exercice pivot : transmission par courroie)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un support de moteur porte un alésage de longueur $L = 40$ mm, avec le cadre ⊥ │ Ø $t$ │ A. L'arbre qui y tourne porte une poulie à 250 mm du bas de l'alésage. 
+
+Pour que la courroie ne s'use pas, le décalage $d$ de la poulie dû à l'inclinaison de l'arbre doit rester sous 0,2 mm. Le plan actuel indique $t = 0{,}05$.
+
+![Exercice 7 : un arbre tient dans un alésage de longueur 40 mm, perpendiculaire à la face A avec une zone Ø t ; la poulie est à 250 mm du bas de l'alésage ; son décalage d dû à l'inclinaison doit rester sous 0,2 mm pour la courroie](img/iso-poulie.svg)
+
+**Rappel.** [Dans un triangle rectangle](../fil-3-trigonometrie/trigonometrie-triangle.md), la tangente d'un angle aigu est le côté opposé divisé par le côté adjacent.
+
+**Rappel.** [Le théorème de Thalès](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md) : deux triangles emboîtés de même angle ont des côtés proportionnels ; un écart qui vaut $t$ à la distance $L$ vaut $t \times D / L$ à la distance $D$.
+
+1. Avec $t = 0{,}05$, quelle inclinaison maximale l'arbre peut-il avoir ? Quel décalage cela donne-t-il à la poulie ? Le plan convient-il ?
+2. Quelle valeur maximale de $t$ garantit $d \leq 0{,}2$ mm ? On retient la valeur ronde inférieure, 0,03 mm.
+3. Une pièce est mesurée : centre bas $(0{,}008 \,;\, -0{,}006)$, centre haut $(-0{,}010 \,;\, 0{,}018)$, en mm. Respecte-t-elle Ø 0,03 ? Quel est le décalage réel de sa poulie ?
+
+**Solution**
+
+1. **Le plan actuel.** L'arbre le plus incliné traverse la zone d'un bord à l'autre : $\tan \theta = 0{,}05 / 40 = 0{,}00125$, soit $\theta \approx 0{,}072°$. À 250 mm : $d = 250 \times 0{,}05 / 40 = 0{,}3125$ mm, plus que 0,2. Le plan ne convient pas.
+2. **La zone maximale.** $250 \, t / 40 \leq 0{,}2$ donne $t \leq 0{,}032$ mm. Avec $t = 0{,}03$ : $d \leq 0{,}1875$ mm.
+3. **La pièce.** L'écart haut − bas vaut $(-0{,}018 \,;\, 0{,}024)$, de longueur $\sqrt{0{,}018^2 + 0{,}024^2} = 0{,}030$ mm : la pièce respecte Ø 0,03, tout juste. Le décalage de sa poulie vaut $250 \times 0{,}030 / 40 = 0{,}1875$ mm.
+
+::: demonstration
+
+**Données.** $L = 40$ mm ; poulie à $D = 250$ mm du bas de l'alésage ; $d \leq 0{,}2$ mm ; zone actuelle $t = 0{,}05$ ; centres mesurés bas $(0{,}008 \,;\, -0{,}006)$ et haut $(-0{,}010 \,;\, 0{,}018)$.
+
+**On cherche.** Le décalage de la poulie selon $t$, la plus grande zone acceptable et le verdict pour la pièce mesurée.
+
+**Raisonnement.** Démonstration directe : l'axe le plus incliné forme un triangle rectangle de côtés $t$ et $L$ ; la poulie est sur le même axe, plus loin, et Thalès donne son décalage par proportionnalité.
+
+**Étape 1, l'angle maximal.**
+
+$$\tan \theta = \frac{t}{L} = \frac{0{,}05}{40} = 0{,}00125 \qquad \theta \approx 0{,}072°$$
+
+**Étape 2, le décalage de la poulie.** Les deux triangles rectangles ont le même angle $\theta$ :
+
+$$\frac{d}{D} = \frac{t}{L} \qquad d = \frac{250 \times 0{,}05}{40} = 0{,}3125$$
+
+**Étape 3, la zone maximale.** On veut $d \leq 0{,}2$ :
+
+$$\frac{250 \, t}{40} \leq 0{,}2 \qquad t \leq \frac{0{,}2 \times 40}{250} = 0{,}032$$
+
+**Étape 4, la pièce mesurée.**
+
+$$\Delta x = -0{,}010 - 0{,}008 = -0{,}018 \qquad \Delta y = 0{,}018 - (-0{,}006) = 0{,}024$$
+
+On applique la formule de la distance :
+
+$$\sqrt{0{,}018^2 + 0{,}024^2} = \sqrt{0{,}0009} = 0{,}030 \leq 0{,}03$$
+
+Son décalage à la poulie :
+
+$$d = \frac{250 \times 0{,}030}{40} = 0{,}1875 \leq 0{,}2$$
+
+**Conclusion.** Avec Ø 0,05, la poulie peut se décaler de 0,3125 mm : trop. Il faut une zone d'au plus 0,032 mm ; avec Ø 0,03, la pièce mesurée (écart 0,030) est acceptée, et sa poulie se décale de 0,1875 mm.
+
+:::
+
+```python run
+from math import atan, degrees, hypot
+
+BORE_LENGTH = 40.0          # mm
+PULLEY_DISTANCE = 250.0     # mm, du bas de l'alésage à la poulie
+MAX_OFFSET = 0.2            # mm, limite de la courroie
+OLD_ZONE = 0.05             # mm
+NEW_ZONE = 0.03             # mm, valeur ronde retenue
+BOTTOM = (0.008, -0.006)    # centre bas mesuré, mm
+TOP = (-0.010, 0.018)       # centre haut mesuré, mm
+
+
+def offset(zone):
+    return PULLEY_DISTANCE * zone / BORE_LENGTH
+
+
+def fr(value, digits=4):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+print(f"Ø 0,05 : θ ≈ {fr(degrees(atan(OLD_ZONE / BORE_LENGTH)), 3)}°, décalage {fr(offset(OLD_ZONE))} mm")
+print(f"zone maximale : {fr(MAX_OFFSET * BORE_LENGTH / PULLEY_DISTANCE, 3)} mm")
+measured = hypot(TOP[0] - BOTTOM[0], TOP[1] - BOTTOM[1])
+verdict = "acceptée" if round(measured, 6) <= NEW_ZONE else "refusée"
+print(f"pièce : écart {fr(measured, 3)} mm, {verdict} ; décalage {fr(offset(measured))} mm")
+```
+
+![Exercice 7 : décalage de la poulie d = 250 t / 40 = 6,25 t ; t = 0,05 donne 0,3125 mm, au-dessus de la limite 0,2 ; t max = 0,032 ; t = 0,03 donne 0,1875 ; pièce mesurée : axe du bas (0,008 ; −0,006) au haut (−0,010 ; 0,018), écart 0,030, décalage 0,1875 ≤ 0,2](img/iso-poulie-graphe.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** Le décalage est proportionnel à la zone : $d = 6{,}25 \, t$, le bras de levier 250/40 amplifie l'écart.
+- **Point rouge.** Le plan actuel, Ø 0,05, donne 0,3125 mm : au-dessus de la limite rouge.
+- **Point vert.** Ø 0,03 donne 0,1875 mm : sous la limite, avec une petite marge.
+- **À droite.** L'axe de la pièce mesurée, un écart de 0,030 mm : exactement la nouvelle zone.
+- **Interprétation.** Un défaut de quelques centièmes dans l'alésage devient plus de six fois plus grand à la poulie.
+
+**Décision : passer le cadre à ⊥ │ Ø 0,03 │ A ; accepter la pièce mesurée, mais, comme elle est exactement à la limite, vérifier l'incertitude de la mesure avant de la monter.**
 
 # Ce qu'il faut retenir
 
@@ -530,10 +838,14 @@ print(f"alésage 2 : {deviation_2} mm pour un rayon de",
 |---|---|---|
 | Lire un cadre ISO 1101 | symbole │ valeur │ références | Les formules |
 | Choisir les références | appui, puis orientation, puis blocage | Les formules |
-| Contrôler une position | $r = \sqrt{\Delta x^2 + \Delta y^2} \leq t/2$ | Exercice 1 |
-| Passer de la zone à l'angle | $\tan \theta = t / L$ | Exercice 2 |
-| Contrôler une coaxialité | écart à l'axe de référence $\leq t/2$ | Exercice 3 |
-| Contrôler une orientation | la zone glisse : écart total $\leq t$ | Exercice 3 |
+| Lire un cadre | symbole, tolérance, références : forme de la zone | Exercice 1 |
+| Contrôler une position | $r = \sqrt{\Delta x^2 + \Delta y^2} \leq t/2$ | Exercice 2 |
+| Passer de la zone à l'angle | $\tan \theta = t / L$ | Exercice 3 |
+| Séparer cote et orientation | écart total des hauteurs $\leq t$ (parallélisme) | Exercice 4 |
+| Contrôler un axe mesuré en deux points | écart des centres $\leq t$, rayons $\leq t/2$ | Exercice 5 |
+| Contrôler une coaxialité | écart à l'axe de référence $\leq t/2$ | Exercice 6 |
+| Contrôler une orientation | la zone glisse : écart total $\leq t$ | Exercice 6 |
+| Reporter une zone à distance | $d = D \, t / L$ (Thalès) | Exercice 7 |
 
 # Ressources et liens
 
