@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : composantes du moment en O de la force F = (100 ; −50 ; 200) N appliquée en A(0,3 ; 0,2 ; 0) m : Mx = 40 N·m, My = −60 N·m, Mz = −35 N·m ; seul Mz fait tourner l&#x27;axe z du volant, Mx et My chargent les paliers ; norme ≈ 80,2 N·m</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="130.0" y1="362.5" x2="520.0" y2="362.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="130.0" y1="307.5" x2="520.0" y2="307.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="130.0" y1="252.5" x2="520.0" y2="252.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="130.0" y1="142.5" x2="520.0" y2="142.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="130.0" y1="87.5" x2="520.0" y2="87.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="130.0" y1="197.5" x2="520.0" y2="197.5" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="1 0"/>
+<rect x="162.5" y="87.5" width="65.0" height="110.0" fill="#6b7280" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="195.0" y="76.5" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">Mx = +40</text>
+<rect x="292.5" y="197.5" width="65.0" height="165.0" fill="#6b7280" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="325.0" y="387.2" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">My = −60</text>
+<rect x="422.5" y="197.5" width="65.0" height="96.2" fill="#7c3aed" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455.0" y="318.5" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">Mz = −35</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="195.0" y="412.0" font-size="13" fill="#6b7280" text-anchor="middle">flexion des paliers</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="325.0" y="412.0" font-size="13" fill="#6b7280" text-anchor="middle">flexion des paliers</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455.0" y="412.0" font-size="13" fill="#7c3aed" text-anchor="middle">fait tourner le volant</text>
+<line x1="126.0" y1="390.0" x2="534.0" y2="390.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="130.0" y1="394.0" x2="130.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="536.0" y="395.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="138.0" y="54.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">N·m</text>
+<line x1="127.0" y1="362.5" x2="133.0" y2="362.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="124.0" y="366.5" font-size="12" fill="#374151" text-anchor="end">−60</text>
+<line x1="127.0" y1="307.5" x2="133.0" y2="307.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="124.0" y="311.5" font-size="12" fill="#374151" text-anchor="end">−40</text>
+<line x1="127.0" y1="252.5" x2="133.0" y2="252.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="124.0" y="256.5" font-size="12" fill="#374151" text-anchor="end">−20</text>
+<line x1="127.0" y1="197.5" x2="133.0" y2="197.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="124.0" y="201.5" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="127.0" y1="142.5" x2="133.0" y2="142.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="124.0" y="146.5" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="127.0" y1="87.5" x2="133.0" y2="87.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="124.0" y="91.5" font-size="12" fill="#374151" text-anchor="end">40</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="160.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">OA ∧ F = (0,2 × 200 − 0 ;</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="183.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">0 − 0,3 × 200 ; 0,3 × (−50) − 0,2 × 100)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="220.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">= (40 ; −60 ; −35) N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="258.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">‖M‖ ≈ 80,2 N·m</text>
+</svg>

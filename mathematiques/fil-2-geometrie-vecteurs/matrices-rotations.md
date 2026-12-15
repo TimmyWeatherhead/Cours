@@ -255,7 +255,74 @@ On vérifie la distance à l'origine : $\sqrt{50^2 + 10^2} = \sqrt{(-10)^2 + 50^
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Rotations successives
+## Exercice 1 — Un demi-tour du plateau
+
+**Difficulté : 1/5**
+
+Un plateau de fraiseuse tourne de 180° autour de son centre $O$, origine du repère. Avant le demi-tour, un trou est en $T(40 \,; 25)$, en mm.
+
+1. Écrire la matrice $R(180°)$.
+2. Calculer la position $T'$ du trou après le demi-tour.
+3. Vérifier que la distance du trou au centre n'a pas changé.
+
+**Solution**
+
+1. **Matrice.** Avec $\cos 180° = -1$ et $\sin 180° = 0$, $R(180°) = \begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}$.
+2. **Image.** $R(180°)\begin{pmatrix} 40 \\ 25 \end{pmatrix} = \begin{pmatrix} -40 \\ -25 \end{pmatrix}$ : le trou vient en $T'(-40 \,; -25)$.
+3. **Distance.** $OT = OT' = \sqrt{40^2 + 25^2} = \sqrt{2\,225} \approx 47{,}2$ mm.
+
+::: demonstration
+
+**Données.** Rotation de 180° autour de $O$ ; $T(40 \,; 25)$ en mm.
+
+**On cherche.** La matrice $R(180°)$, l'image $T'$ et les distances $OT$ et $OT'$.
+
+**Raisonnement.** Démonstration directe : on remplace l'angle dans la matrice de rotation, puis on fait le produit matrice × vecteur.
+
+**Étape 1.** On remplace $\theta$ par 180° dans $R(\theta)$ :
+
+$$R(180°) = \begin{pmatrix} \cos 180° & -\sin 180° \\ \sin 180° & \cos 180° \end{pmatrix} = \begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}$$
+
+**Étape 2.** On multiplie ligne par colonne :
+
+$$\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}\begin{pmatrix} 40 \\ 25 \end{pmatrix} = \begin{pmatrix} -1 \times 40 + 0 \times 25 \\ 0 \times 40 - 1 \times 25 \end{pmatrix} = \begin{pmatrix} -40 \\ -25 \end{pmatrix}$$
+
+**Étape 3.** Les deux distances valent $\sqrt{40^2 + 25^2} = \sqrt{2\,225} \approx 47{,}2$, car changer les signes ne change pas les carrés.
+
+**Conclusion.** Après le demi-tour, le trou est en $T'(-40 \,; -25)$, toujours à 47,2 mm du centre.
+
+:::
+
+```python run
+from math import cos, hypot, radians, sin
+
+ANGLE_DEGREES = 180
+HOLE = (40, 25)   # mm
+
+
+def rotate(angle_degrees, point):
+    """Image of a point by the rotation of given angle around the origin."""
+    a = radians(angle_degrees)
+    x, y = point
+    return (cos(a) * x - sin(a) * y, sin(a) * x + cos(a) * y)
+
+
+image = rotate(ANGLE_DEGREES, HOLE)
+print("T' =", " ; ".join(f"{round(c, 6) + 0.0:g}" for c in image))
+print(f"OT = {hypot(*HOLE):.1f} mm ; OT' = {hypot(*image):.1f} mm".replace(".", ","))
+```
+
+![Exercice 1 : plateau tourné de 180° autour de l'origine O ; R(180°) a pour colonnes (−1 ; 0) et (0 ; −1) ; le trou T(40 ; 25) vient en T'(−40 ; −25), symétrique de T par rapport à O ; la distance OT = OT' ≈ 47,2 mm ne change pas](img/mat-demi-tour.svg)
+
+**Sur le graphe.**
+
+- **Demi-tour.** L'arc orange fait tourner le plateau d'un demi-tour autour de $O$.
+- **Alignement.** $T$, $O$ et $T'$ sont alignés, et $O$ est le milieu de $[TT']$.
+- **Interprétation.** Un demi-tour change les signes des deux cotes : c'est la symétrie de centre $O$.
+
+## Exercice 2 — Rotations successives
+
+**Difficulté : 2/5**
 
 Appliquer $R(90°)$ puis $R(180°)$ au vecteur $(3 \,; 1)$, d'abord pas à pas, puis avec une seule matrice. Vérifier.
 
@@ -342,7 +409,9 @@ print("produit appliqué à v :", direct)
 - **Arcs.** Les deux rotations successives (90° puis 180°) et le grand arc de 270° arrivent au même point $(1 \,; -3)$.
 - **Interprétation.** L'enchaînement de deux rotations est une seule rotation.
 
-## Exercice 2 — Rotation, miroir ou déformation ?
+## Exercice 3 — Rotation, miroir ou déformation ?
+
+**Difficulté : 3/5**
 
 Pour chaque matrice, calculer le déterminant, la longueur des colonnes, et dire s'il s'agit d'une rotation, d'un miroir ou d'une déformation :
 
@@ -414,7 +483,174 @@ for name, matrix in matrices.items():
 - **Par $B$.** Le drapeau se retrouve à l'envers : c'est la marque d'un miroir ($\det = -1$).
 - **Interprétation.** Par $C$, le carré devient un rectangle de 2 sur 0,5 : même aire (1), mais forme changée.
 
-## Exercice 3 — Ordre rotation et translation d'une pince de robot (exercice pivot : robotique)
+## Exercice 4 — Les six positions d'un plateau diviseur
+
+**Difficulté : 3/5**
+
+Un plateau diviseur tourne de 60° à chaque indexage, autour de l'origine. Un trou part de $P_0(40 \,; 0)$, en mm.
+
+1. Écrire la matrice $R = R(60°)$ avec des valeurs exactes.
+2. Calculer la position $P_1$ du trou après un indexage.
+3. Calculer $R^2$, puis montrer que $R^3 = -I$, où $I$ est la matrice identité.
+4. Après combien d'indexages le trou revient-il en $P_0$ ?
+
+**Solution**
+
+1. **Matrice.** Avec $\cos 60° = 0{,}5$ et $\sin 60° = \sqrt{3}/2$, $R = \begin{pmatrix} 0{,}5 & -\sqrt{3}/2 \\ \sqrt{3}/2 & 0{,}5 \end{pmatrix}$.
+2. **Un indexage.** $R\,(40 \,; 0) = (20 \,; 20\sqrt{3}) \approx (20 \,; 34{,}64)$.
+3. **Puissances.** $R^2 = \begin{pmatrix} -0{,}5 & -\sqrt{3}/2 \\ \sqrt{3}/2 & -0{,}5 \end{pmatrix} = R(120°)$, puis $R^3 = R^2 \times R = -I$, la rotation de 180°.
+4. **Retour.** $R^6 = (-I)^2 = I$ : le trou revient en $P_0$ après 6 indexages, en passant par six positions régulières.
+
+::: demonstration
+
+**Données.** $R = R(60°)$ ; $P_0(40 \,; 0)$.
+
+**On cherche.** $P_1$, $R^2$, $R^3$, puis le plus petit $n$ tel que $R^n = I$.
+
+**Raisonnement.** Démonstration directe : produit matrice × vecteur, puis produits de matrices ligne par colonne.
+
+**Étape 1.** On applique $R$ au vecteur $(40 \,; 0)$ : la première colonne de $R$ est multipliée par 40, d'où $P_1(20 \,; 20\sqrt{3})$.
+
+**Étape 2.**
+
+:::: calcul Calculer R² puis R³
+- [3] Le coefficient en haut à gauche de $R^2$ vaut $0{,}5^2 - (\sqrt{3}/2)^2 = 0{,}25 - 0{,}75 = -0{,}5$.
+- [4] Les autres coefficients se calculent de même : $R^2 = \begin{pmatrix} -0{,}5 & -\sqrt{3}/2 \\ \sqrt{3}/2 & -0{,}5 \end{pmatrix}$, c'est $R(120°)$.
+- [4] En haut à gauche de $R^3 = R^2 \times R$ : $-0{,}5 \times 0{,}5 - (\sqrt{3}/2)^2 = -0{,}25 - 0{,}75 = -1$ ; en haut à droite : $0{,}5 \times \sqrt{3}/2 - \sqrt{3}/2 \times 0{,}5 = 0$.
+- [1] La seconde ligne se calcule de la même façon, d'où :
+
+  $$R^3 = \begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix} = -I$$
+
+::::
+
+**Étape 3.** On en déduit $R^6 = R^3 \times R^3 = (-I) \times (-I) = I$. Pour $n$ de 1 à 5, $R^n$ est la rotation de $60n$ degrés, qui n'est pas un tour complet : 6 est le plus petit exposant.
+
+**Conclusion.** Le trou passe par $P_1(20 \,; 34{,}64)$, puis quatre autres positions, et revient en $P_0$ au sixième indexage.
+
+:::
+
+```python run
+from math import cos, radians, sin
+
+STEP_DEGREES = 60
+START = (40, 0)   # mm
+
+
+def rotation(angle_degrees):
+    """Rotation matrix as a tuple of rows."""
+    a = radians(angle_degrees)
+    return ((cos(a), -sin(a)), (sin(a), cos(a)))
+
+
+def multiply(m, n):
+    """Product of two 2 x 2 matrices."""
+    return tuple(tuple(sum(m[i][k] * n[k][j] for k in range(2)) for j in range(2)) for i in range(2))
+
+
+def shown(values):
+    """Round to 0.01 and print with a French decimal comma."""
+    return " ; ".join(f"{round(v, 2) + 0.0:g}".replace(".", ",") for v in values)
+
+
+step = rotation(STEP_DEGREES)
+power = step
+for n in range(2, 7):
+    power = multiply(power, step)
+    print(f"R^{n} = ({shown(power[0])} / {shown(power[1])})")
+for k in range(6):
+    m = rotation(STEP_DEGREES * k)
+    point = (m[0][0] * START[0] + m[0][1] * START[1], m[1][0] * START[0] + m[1][1] * START[1])
+    print(f"P{k} = ({shown(point)})")
+```
+
+![Exercice 4 : plateau diviseur qui tourne de 60° à chaque indexage ; le trou part de P0(40 ; 0) et passe par P1(20 ; 34,64), P2(−20 ; 34,64), P3(−40 ; 0), P4, P5 : six positions sur le cercle de rayon 40 mm ; R(60°)³ = R(180°) = −I et R(60°)⁶ = I](img/mat-diviseur.svg)
+
+**Sur le graphe.**
+
+- **Hexagone.** Les six positions forment un hexagone régulier inscrit dans le cercle de rayon 40 mm.
+- **Demi-tour.** $P_3$ est l'opposé de $P_0$ : trois indexages font $R^3 = -I$.
+- **Interprétation.** Le plateau divise le tour en six parts égales, comme il faut pour percer six trous régulièrement espacés.
+
+## Exercice 5 — Commander une table à deux vérins
+
+**Difficulté : 4/5**
+
+Une petite table de positionnement est poussée par deux vérins de courses $a$ et $b$, comprises entre 0 et 5 mm. À cause de leur montage en biais, le déplacement de la table vaut $A\begin{pmatrix} a \\ b \end{pmatrix}$ avec $A = \begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$.
+
+L'automate reçoit une cible et doit calculer les courses. On veut savoir si deux cibles sont accessibles.
+
+1. Calculer $\det A$ et la matrice inverse $A^{-1}$.
+2. Quelles courses faut-il pour atteindre la cible $(10 \,; 10)$ ?
+3. Même question pour la cible $(7 \,; -1)$. Est-elle accessible ?
+4. Quelle est l'aire de la zone que la table peut atteindre ?
+
+**Solution**
+
+1. **Inverse.** $\det A = 3 \times 2 - 1 \times 1 = 5 \neq 0$, donc $A$ est inversible et $A^{-1} = \dfrac{1}{5}\begin{pmatrix} 2 & -1 \\ -1 & 3 \end{pmatrix}$.
+2. **Première cible.** $A^{-1}(10 \,; 10) = \tfrac{1}{5}(10 \,; 20) = (2 \,; 4)$ : courses de 2 mm et 4 mm, toutes deux entre 0 et 5.
+3. **Seconde cible.** $A^{-1}(7 \,; -1) = \tfrac{1}{5}(15 \,; -10) = (3 \,; -2)$ : le second vérin devrait reculer de 2 mm, ce qui est impossible.
+4. **Aire.** Le carré des courses, d'aire 25 mm², devient un parallélogramme d'aire $5 \times 25 = 125$ mm².
+
+::: demonstration
+
+**Données.** $A = \begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$ ; courses $0 \leq a \leq 5$ et $0 \leq b \leq 5$ ; cibles $(10 \,; 10)$ et $(7 \,; -1)$.
+
+**On cherche.** $A^{-1}$, les courses de chaque cible et l'aire de la zone atteinte.
+
+**Raisonnement.** Démonstration directe : formule de l'inverse d'une matrice 2 × 2, produit matrice × vecteur, puis le déterminant comme facteur des aires.
+
+**Étape 1.** Pour $\begin{pmatrix} p & q \\ r & s \end{pmatrix}$ de déterminant non nul, l'inverse échange $p$ et $s$, change le signe de $q$ et $r$, et divise par le déterminant :
+
+$$A^{-1} = \frac{1}{5}\begin{pmatrix} 2 & -1 \\ -1 & 3 \end{pmatrix}$$
+
+On vérifie que $A \times A^{-1} = I$ : le coefficient en haut à gauche vaut $(3 \times 2 + 1 \times (-1)) / 5 = 1$, et ainsi de suite.
+
+**Étape 2.**
+
+:::: calcul Courses pour les deux cibles
+- [3] Pour la cible $(10 \,; 10)$ : $a = (2 \times 10 - 10) / 5 = 2$ et $b = (-10 + 3 \times 10) / 5 = 4$.
+- [4] On contrôle : $A(2 \,; 4) = (3 \times 2 + 4 \,;\, 2 + 2 \times 4) = (10 \,; 10)$.
+- [4] Pour la cible $(7 \,; -1)$ : $a = (14 + 1) / 5 = 3$ et $b = (-7 - 3) / 5 = -2$.
+- [1] La seconde course est négative, hors de l'intervalle permis :
+
+  $$b = -2 < 0$$
+
+::::
+
+**Étape 3.** Le déterminant est le facteur des aires : le carré des courses, de côté 5 mm, devient un parallélogramme d'aire $5 \times 5^2 = 125$ mm².
+
+**Conclusion.** La cible $(10 \,; 10)$ s'atteint avec les courses $(2 \,; 4)$ ; la cible $(7 \,; -1)$ est inaccessible ; la table couvre une zone de 125 mm².
+
+:::
+
+```python run
+MATRIX = ((3, 1), (1, 2))
+STROKE_MAX = 5                  # mm, for each cylinder
+TARGETS = ((10, 10), (7, -1))   # mm
+
+(p, q), (r, s) = MATRIX
+det = p * s - q * r
+inverse = ((s / det, -q / det), (-r / det, p / det))
+print(f"det A = {det}")
+for target in TARGETS:
+    a = inverse[0][0] * target[0] + inverse[0][1] * target[1]
+    b = inverse[1][0] * target[0] + inverse[1][1] * target[1]
+    reachable = 0 <= a <= STROKE_MAX and 0 <= b <= STROKE_MAX
+    print(f"cible ({target[0]} ; {target[1]}) : a = {a:g}, b = {b:g} ->", "accessible" if reachable else "inaccessible")
+print(f"aire atteinte : {abs(det) * STROKE_MAX**2} mm²")
+```
+
+![Exercice 5 : table à deux vérins de courses a et b (0 à 5 mm) ; la table se déplace de A(a ; b) avec A = (3 1 ; 1 2), det A = 5 ; le carré des courses devient le parallélogramme violet de sommets (0 ; 0), (15 ; 5), (20 ; 15), (5 ; 10), d'aire 5 × 25 = 125 ; la cible (10 ; 10) est atteinte avec les courses (2 ; 4) ; la cible (7 ; −1) demanderait b = −2, impossible](img/mat-verins.svg)
+
+**Sur le graphe.**
+
+- **Colonnes.** Les flèches bleue et verte sont les images des vecteurs de base, $(3 \,; 1)$ et $(1 \,; 2)$.
+- **Zone atteinte.** Le parallélogramme violet regroupe tous les déplacements possibles ; la cible $(10 \,; 10)$ est dedans, atteinte par 2 pas bleus puis 4 pas verts.
+- **Interprétation.** La cible rouge est sous la zone : aucune course positive ne l'atteint.
+
+## Exercice 6 — Ordre rotation et translation d'une pince de robot
+
+**Difficulté : 4/5**
 
 **Énoncé.** La pince d'un robot subit, dans l'ordre, une rotation de 30° autour de l'axe Z, puis une translation $\vec{t} = (100 \,; 0 \,; 0)$ mm. La pointe de l'outil est en $\vec{p} = (20 \,; 0 \,; 0)$ mm dans le repère de la pince.
 
@@ -524,6 +760,121 @@ print(f"retour : ({shown(recovered)}) mm")
 
 **Décision : on code la transformation dans l'ordre rotation puis translation, $\vec{p}\,' = R_z(30°)\,\vec{p} + \vec{t}$, et on la valide sur un point test avant de lancer le robot : une inversion de l'ordre décale la pince de $\approx 52$ mm, assez pour une collision.**
 
+## Exercice 7 — Piloter un robot SCARA vers une cible (exercice pivot : robotique)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un robot SCARA, vu de dessus, a un bras de 300 mm qui tourne de $\theta_1$ autour de l'origine $O$, puis un avant-bras de 200 mm qui tourne de $\theta_2$ au coude, angle mesuré depuis le bras. La pince est donc en $R(\theta_1)\begin{pmatrix} 300 \\ 0 \end{pmatrix} + R(\theta_1)\,R(\theta_2)\begin{pmatrix} 200 \\ 0 \end{pmatrix}$.
+
+Un convoyeur occupe la zone $y < 0$ : le coude ne doit jamais y entrer. Le robot doit saisir une pièce en $C(400 \,; 100)$, en mm.
+
+![Exercice 7, le robot SCARA vu de dessus (schéma à l'échelle, mm) : bras 1 de 300 mm autour de O, bras 2 de 200 mm au coude ; position d'essai θ1 = 30°, θ2 = 60° : pince en (259,8 ; 350) ; cible C(400 ; 100) ; anneau atteignable entre 100 et 500 mm ; le convoyeur occupe y < 0](img/mat-scara.svg)
+
+**Rappel.** Les [formules d'addition](../fil-3-trigonometrie/formules-addition.md) donnent $\cos(a + b) = \cos a \cos b - \sin a \sin b$ et $\sin(a + b) = \sin a \cos b + \cos a \sin b$. Dans un triangle, la [formule d'Al-Kashi](produit-scalaire.md) relie un côté aux deux autres et à l'angle qu'ils forment : $c^2 = a^2 + b^2 - 2ab\cos \gamma$.
+
+1. Montrer avec les formules d'addition que $R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2)$.
+2. Position d'essai : calculer la pince pour $\theta_1 = 30°$ et $\theta_2 = 60°$.
+3. Pour atteindre $C$, calculer $OC$, puis $\cos \theta_2$ avec Al-Kashi dans le triangle formé par $O$, le coude et $C$.
+4. Les deux valeurs de $\theta_2$ donnent $\theta_1 \approx -13{,}2°$ ou $\theta_1 \approx 41{,}3°$. Calculer le coude dans chaque cas et choisir la bonne configuration.
+
+**Solution**
+
+1. **Produit.** Le coefficient en haut à gauche de $R(\theta_1)\,R(\theta_2)$ vaut $\cos\theta_1\cos\theta_2 - \sin\theta_1\sin\theta_2 = \cos(\theta_1 + \theta_2)$ ; les trois autres donnent de même $R(\theta_1 + \theta_2)$.
+2. **Essai.** $R(30°)(300 \,; 0) \approx (259{,}8 \,; 150)$ et $R(90°)(200 \,; 0) = (0 \,; 200)$ : la pince est en $(259{,}8 \,; 350)$.
+3. **Angle du coude.** $OC^2 = 400^2 + 100^2 = 170\,000$, donc $OC \approx 412{,}3$ mm. Al-Kashi donne $\cos\theta_2 = 1/3$, d'où $\theta_2 \approx \pm 70{,}5°$.
+4. **Choix.** Avec $\theta_1 \approx -13{,}2°$, le coude est en $(292{,}1 \,; -68{,}4)$, dans le convoyeur. Avec $\theta_1 \approx 41{,}3°$ et $\theta_2 \approx -70{,}5°$, il est en $(225{,}5 \,; 197{,}8)$ : c'est la configuration à retenir.
+
+::: demonstration
+
+**Données.** Bras de 300 mm et 200 mm ; pince en $R(\theta_1)(300 \,; 0) + R(\theta_1)R(\theta_2)(200 \,; 0)$ ; cible $C(400 \,; 100)$ ; coude interdit dans $y < 0$.
+
+**On cherche.** La règle $R(\theta_1)R(\theta_2) = R(\theta_1 + \theta_2)$, la pince d'essai, puis les angles qui amènent la pince en $C$ sans toucher le convoyeur.
+
+**Raisonnement.** Démonstration directe : produit de matrices et formules d'addition, puis formule d'Al-Kashi dans le triangle $O$, coude, $C$.
+
+**Étape 1, le produit de deux rotations.**
+
+:::: calcul Produit de deux rotations
+- [3] En haut à gauche : $\cos\theta_1\cos\theta_2 - \sin\theta_1\sin\theta_2 = \cos(\theta_1 + \theta_2)$.
+- [4] En bas à gauche : $\sin\theta_1\cos\theta_2 + \cos\theta_1\sin\theta_2 = \sin(\theta_1 + \theta_2)$ ; la seconde colonne donne $-\sin(\theta_1 + \theta_2)$ et $\cos(\theta_1 + \theta_2)$.
+- [1] Les quatre coefficients sont ceux de la rotation d'angle $\theta_1 + \theta_2$ :
+
+  $$R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2)$$
+
+::::
+
+**Étape 2, la position d'essai.** Avec $\theta_1 = 30°$, le bras finit en $(300\cos 30° \,; 300\sin 30°) \approx (259{,}8 \,; 150)$. L'avant-bras pointe à $30° + 60° = 90°$, soit $(0 \,; 200)$. La pince est en $(259{,}8 \,; 350)$.
+
+**Étape 3, l'angle du coude.** Dans le triangle $O$, coude, $C$, l'angle au coude vaut $180° - \theta_2$, et $\cos(180° - \theta_2) = -\cos\theta_2$. Al-Kashi donne :
+
+$$OC^2 = 300^2 + 200^2 + 2 \times 300 \times 200 \cos\theta_2$$
+
+On remplace $OC^2 = 170\,000$ et on isole le cosinus :
+
+$$\cos\theta_2 = \frac{170\,000 - 90\,000 - 40\,000}{120\,000} = \frac{1}{3}$$
+
+D'où $\theta_2 \approx 70{,}5°$ ou $\theta_2 \approx -70{,}5°$ : coude d'un côté ou de l'autre de la droite $(OC)$.
+
+**Étape 4, le coude.** Le coude est en $R(\theta_1)(300 \,; 0) = (300\cos\theta_1 \,; 300\sin\theta_1)$. Pour $\theta_1 \approx -13{,}2°$, sa cote $y = 300\sin(-13{,}2°) \approx -68{,}4$ est négative. Pour $\theta_1 \approx 41{,}3°$, on trouve $(225{,}5 \,; 197{,}8)$, avec $y > 0$.
+
+**Conclusion.** Deux configurations amènent la pince en $C$ ; seule celle avec $\theta_1 \approx 41{,}3°$ et $\theta_2 \approx -70{,}5°$ garde le coude hors du convoyeur.
+
+:::
+
+```python run
+from math import acos, atan2, cos, degrees, hypot, radians, sin
+
+ARM = 300        # mm
+FOREARM = 200    # mm
+TARGET = (400, 100)
+
+
+def rotate(angle_degrees, point):
+    """Image of a point by the rotation of given angle around the origin."""
+    a = radians(angle_degrees)
+    return (cos(a) * point[0] - sin(a) * point[1], sin(a) * point[0] + cos(a) * point[1])
+
+
+def tip(theta_1, theta_2):
+    """Position of the gripper, elbow first."""
+    elbow = rotate(theta_1, (ARM, 0))
+    hand = rotate(theta_1 + theta_2, (FOREARM, 0))
+    return elbow, (elbow[0] + hand[0], elbow[1] + hand[1])
+
+
+def num(value):
+    """Number to one decimal with a French decimal comma."""
+    return f"{value:.1f}".replace(".", ",")
+
+
+def fr(point):
+    """Coordinates to 0.1 mm with a French decimal comma."""
+    return " ; ".join(num(c) for c in point)
+
+
+print("essai 30°, 60° : pince en (" + fr(tip(30, 60)[1]) + ")")
+distance = hypot(*TARGET)
+cos_elbow = (distance**2 - ARM**2 - FOREARM**2) / (2 * ARM * FOREARM)
+elbow_angle = degrees(acos(cos_elbow))
+direction = degrees(atan2(TARGET[1], TARGET[0]))
+for theta_2 in (elbow_angle, -elbow_angle):
+    offset = degrees(atan2(FOREARM * sin(radians(theta_2)), ARM + FOREARM * cos(radians(theta_2))))
+    theta_1 = direction - offset
+    elbow, gripper = tip(theta_1, theta_2)
+    verdict = "convoyeur touché" if elbow[1] < 0 else "retenue"
+    print(f"θ1 = {num(theta_1)}°, θ2 = {num(theta_2)}° : coude ({fr(elbow)}), pince ({fr(gripper)}) -> {verdict}")
+```
+
+![Exercice 7, résultats à l'échelle : OC ≈ 412,3 mm, cos θ2 = 1/3 donc θ2 ≈ ± 70,5° ; coude en (292,1 ; −68,4) pour θ1 ≈ −13,2° (dans le convoyeur, rejeté) ou en (225,5 ; 197,8) pour θ1 ≈ 41,3°, θ2 ≈ −70,5° (retenu)](img/mat-scara-graphe.svg)
+
+**Sur le graphe.**
+
+- **Deux coudes.** Les deux bras brisés atteignent la même cible $C$, symétriques par rapport à la droite $(OC)$ en pointillés.
+- **Convoyeur.** Le coude rouge plonge dans la zone orange ; le coude vert reste au-dessus.
+- **Interprétation.** Le calcul donne toujours deux solutions : c'est l'atelier, ici le convoyeur, qui choisit.
+
+**Décision : on programme la configuration θ1 ≈ 41,3° et θ2 ≈ −70,5°, coude en (225,5 ; 197,8), et on bloque par logiciel toute position du coude sous y = 0.**
+
 # Ce qu'il faut retenir
 
 - Appliquer une matrice, c'est multiplier ; ses colonnes sont les images de $\vec{e}_1$ et $\vec{e}_2$ :
@@ -545,12 +896,15 @@ print(f"retour : ({shown(recovered)}) mm")
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Appliquer une transformation | produit matrice × vecteur | Les formules |
-| Savoir ce que fait une matrice | lire ses colonnes, calculer $\det$ | Exercice 2 |
-| Tourner un vecteur | $R(\theta)$ | Les formules |
+| Savoir ce que fait une matrice | lire ses colonnes, calculer $\det$ | Exercice 3 |
+| Tourner un vecteur | $R(\theta)$ | Les formules, Exercice 1 |
 | Passer du repère pièce au repère machine | cotes machine $= R \times$ cotes pièce | Exemple travaillé |
-| Enchaîner des rotations | $R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2)$ | Exercice 1 |
-| Enchaîner rotation et translation | $R\,\vec{p} + \vec{t}$, dans cet ordre | Exercice 3 |
-| Défaire une transformation | ordre inverse : $-\vec{t}$, puis $R(-\theta)$ | Exercice 3 |
+| Enchaîner des rotations | $R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2)$ | Exercice 2 |
+| Répéter une rotation | puissances $R(\theta)^n = R(n\theta)$ | Exercice 4 |
+| Retrouver la commande d'une cible | $A^{-1}$, si $\det A \neq 0$ | Exercice 5 |
+| Enchaîner rotation et translation | $R\,\vec{p} + \vec{t}$, dans cet ordre | Exercice 6 |
+| Défaire une transformation | ordre inverse : $-\vec{t}$, puis $R(-\theta)$ | Exercice 6 |
+| Placer un bras à deux segments | $R(\theta_1)R(\theta_2) = R(\theta_1 + \theta_2)$ et Al-Kashi | Exercice 7 |
 
 # Ressources et liens
 

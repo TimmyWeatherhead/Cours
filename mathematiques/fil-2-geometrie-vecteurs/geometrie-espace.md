@@ -269,7 +269,73 @@ Vérification : $2 \times 2 - 0{,}5 + 1{,}5 - 5 = 0$, $H$ est bien sur l'appui.
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Équation d'un plan et distance d'un point
+## Exercice 1 — La longueur d'une barre de structure
+
+**Difficulté : 1/5**
+
+Sur la maquette d'une charpente métallique, deux nœuds ont pour coordonnées $A(0 \,; 0 \,; 0)$ et $B(2 \,; 3 \,; 6)$, en mètres. On veut couper la barre $[AB]$ et repérer son milieu pour y souder un gousset.
+
+1. Calculer les coordonnées du vecteur $\vec{AB}$.
+2. Calculer la longueur de la barre.
+3. Donner les coordonnées du milieu $I$ de $[AB]$.
+
+**Solution**
+
+1. **Vecteur.** Arrivée moins départ : $\vec{AB} = (2 - 0 \,; 3 - 0 \,; 6 - 0) = (2 \,; 3 \,; 6)$.
+2. **Longueur.** $AB = \sqrt{2^2 + 3^2 + 6^2} = \sqrt{49} = 7$ m.
+3. **Milieu.** On fait la moyenne de chaque cote : $I(1 \,; 1{,}5 \,; 3)$.
+
+::: demonstration
+
+**Données.** $A(0 \,; 0 \,; 0)$ et $B(2 \,; 3 \,; 6)$, en mètres.
+
+**On cherche.** Le vecteur $\vec{AB}$, la longueur $AB$ et le milieu $I$.
+
+**Raisonnement.** Démonstration directe : on applique la formule de la distance dans l'espace, puis celle du milieu.
+
+**Étape 1.** Les coordonnées de $\vec{AB}$ sont les différences des cotes : $(2 \,; 3 \,; 6)$.
+
+**Étape 2.** La longueur est la racine de la somme des carrés :
+
+$$AB = \sqrt{2^2 + 3^2 + 6^2} = \sqrt{4 + 9 + 36} = \sqrt{49} = 7$$
+
+**Étape 3.** Le milieu a pour cotes les moyennes de celles de $A$ et de $B$ : $x_I = 1$, $y_I = 1{,}5$ et $z_I = 3$.
+
+**Conclusion.** La barre mesure exactement 7 m et son milieu est $I(1 \,; 1{,}5 \,; 3)$.
+
+:::
+
+```python run
+from math import sqrt
+
+NODE_A = (0, 0, 0)   # m
+NODE_B = (2, 3, 6)   # m
+
+
+def fr(value):
+    """Format a number with a French decimal comma."""
+    return f"{value:g}".replace(".", ",")
+
+
+vector = tuple(b - a for a, b in zip(NODE_A, NODE_B))
+length = sqrt(sum(c * c for c in vector))
+middle = tuple((a + b) / 2 for a, b in zip(NODE_A, NODE_B))
+print("AB =", " ; ".join(fr(c) for c in vector))
+print(f"longueur AB = {fr(length)} m")
+print("milieu I =", " ; ".join(fr(c) for c in middle))
+```
+
+![Exercice 1 : repère de l'espace en mètres, nœuds A(0 ; 0 ; 0) et B(2 ; 3 ; 6) d'une structure ; la barre [AB] mesure √(4 + 9 + 36) = 7 m ; son milieu I(1 ; 1,5 ; 3) ; la boîte en pointillés a pour côtés 2, 3 et 6](img/esp-barre.svg)
+
+**Sur le graphe.**
+
+- **Boîte.** La barre (violet) est la grande diagonale d'une boîte de 2 m, 3 m et 6 m.
+- **Milieu.** Le point vert est au centre de la boîte, à mi-hauteur : $z = 3$.
+- **Interprétation.** Pythagore deux fois donne $\sqrt{49} = 7$ m, une longueur entière, facile à couper.
+
+## Exercice 2 — Équation d'un plan et distance d'un point
+
+**Difficulté : 2/5**
 
 Un plan d'usinage passe par $A(1 \,; 2 \,; 0)$ et a pour vecteur normal $\vec{n}(1 \,; 0 \,; 3)$.
 
@@ -356,7 +422,9 @@ print(f"distance = {distance:.2f} ; H = ({foot_text})".replace(".", ","))
 - **Segment.** $[BH]$ est parallèle au vecteur normal et mesure $\approx 1{,}90$.
 - **Interprétation.** $B$ est à $\approx 1{,}90$ du plan, du côté où pointe $\vec{n}$.
 
-## Exercice 2 — Quatre points palpés sont-ils dans un même plan ?
+## Exercice 3 — Quatre points palpés sont-ils dans un même plan ?
+
+**Difficulté : 3/5**
 
 Un palpeur mesure le dessus d'une plaque en quatre points (cotes en mm) : $A(0 \,; 0 \,; 10)$, $B(100 \,; 0 \,; 10{,}05)$, $C(0 \,; 80 \,; 10{,}04)$ et $D(100 \,; 80 \,; 10{,}09)$.
 
@@ -445,7 +513,156 @@ print(f"D donne {abs(value_at_d):.0f} ; écart maxi : {max_gap:.2f} mm".replace(
 - **Points.** Les quatre points tombent exactement sur la même plaque inclinée.
 - **Interprétation.** La face est plane mais pas parallèle à la table ; le plus grand écart, 0,09 mm, est au coin $D$.
 
-## Exercice 3 — Effort d'usinage sur un appui plan incliné (exercice pivot : mise en position)
+## Exercice 4 — Où le foret touche-t-il la face ?
+
+**Difficulté : 3/5**
+
+Un foret part du point $P(0 \,; 0 \,; 10)$, en cm, et avance selon le vecteur directeur $\vec{u}(1 \,; 1 \,; -4)$. La face à percer a pour équation $x + y + 2z - 8 = 0$.
+
+1. Donner une représentation paramétrique de l'axe du foret.
+2. Calculer le point $I$ où l'axe perce la face.
+3. Le foret attaque-t-il la face à angle droit ?
+
+**Solution**
+
+1. **Axe.** Les points de l'axe s'écrivent $M(t) = (t \,; t \,; 10 - 4t)$, avec $t$ réel.
+2. **Intersection.** On remplace dans l'équation : $t + t + 2(10 - 4t) - 8 = 0$, donc $12 - 6t = 0$ et $t = 2$. Le foret perce la face en $I(2 \,; 2 \,; 2)$.
+3. **Angle droit ?** Le vecteur normal de la face est $\vec{n}(1 \,; 1 \,; 2)$. Il n'est pas colinéaire à $\vec{u}$ : les rapports $1/1$ et $-4/2$ diffèrent. Le foret attaque la face en biais.
+
+::: demonstration
+
+**Données.** $P(0 \,; 0 \,; 10)$, $\vec{u}(1 \,; 1 \,; -4)$ ; face $x + y + 2z - 8 = 0$.
+
+**On cherche.** Le point $I$ commun à l'axe et à la face, puis la position de l'axe par rapport à la normale.
+
+**Raisonnement.** Démonstration directe : on injecte la représentation paramétrique dans l'équation du plan, puis on teste la colinéarité de deux vecteurs.
+
+**Étape 1.** Un point de l'axe vérifie $\vec{PM} = t\,\vec{u}$, d'où $x = t$, $y = t$ et $z = 10 - 4t$.
+
+**Étape 2.** Ce point est sur la face quand ses cotes vérifient l'équation :
+
+$$t + t + 2\,(10 - 4t) - 8 = 12 - 6t = 0$$
+
+On trouve $t = 2$, puis $I(2 \,; 2 \,; 2)$. On vérifie : $2 + 2 + 4 - 8 = 0$.
+
+**Étape 3.** Si $\vec{u}$ était colinéaire à $\vec{n}(1 \,; 1 \,; 2)$, il existerait $k$ avec $\vec{u} = k\,\vec{n}$. La première cote donne $k = 1$, la troisième $k = -2$ : c'est impossible.
+
+**Conclusion.** Le foret perce la face en $I(2 \,; 2 \,; 2)$, et il l'attaque en biais.
+
+:::
+
+```python run
+START = (0, 0, 10)       # cm, point P
+DIRECTION = (1, 1, -4)   # vector u
+PLANE = (1, 1, 2, -8)    # a, b, c, d
+
+
+def value(point):
+    """Left-hand side of the plane equation at a point."""
+    a, b, c, d = PLANE
+    return a * point[0] + b * point[1] + c * point[2] + d
+
+
+normal = PLANE[:3]
+slope = sum(n * u for n, u in zip(normal, DIRECTION))
+t = -value(START) / slope
+hit = tuple(p + t * u for p, u in zip(START, DIRECTION))
+ratios = {u / n for u, n in zip(DIRECTION, normal)}
+print(f"t = {t:g}")
+print("I =", " ; ".join(f"{c:g}" for c in hit))
+print("u colinéaire à n :", "oui" if len(ratios) == 1 else "non")
+```
+
+![Exercice 4 : axe du foret partant de P(0 ; 0 ; 10), de vecteur directeur u = (1 ; 1 ; −4) ; il perce la face d'équation x + y + 2z − 8 = 0 au point I(2 ; 2 ; 2), pour t = 2 ; le vecteur normal n = (1 ; 1 ; 2) de la face n'est pas colinéaire à u : le foret attaque la face en biais](img/esp-foret-face.svg)
+
+**Sur le graphe.**
+
+- **Face.** Le triangle bleu est la partie de la face coupée par les trois axes.
+- **Foret.** Le trait orange descend de $P$ et traverse la face en $I$ ; les pointillés montrent la suite du perçage.
+- **Interprétation.** La flèche verte $\vec{n}$ et l'axe du foret ne sont pas alignés : le perçage n'est pas perpendiculaire à la face.
+
+## Exercice 5 — Le point visé par un capteur laser
+
+**Difficulté : 4/5**
+
+Un capteur laser placé en $M(5 \,; 4 \,; 5)$, en cm, mesure la distance à une face d'équation $2x + y + 2z - 6 = 0$. Il vise à angle droit : son rayon suit le vecteur normal $\vec{n}(2 \,; 1 \,; 2)$ et touche la face en $H$, projeté orthogonal de $M$.
+
+On veut connaître la distance mesurée, le point visé et le symétrique de $M$ par rapport à la face, utile pour placer un miroir de renvoi.
+
+1. Calculer la distance de $M$ à la face.
+2. Écrire la droite $M + t\,\vec{n}$ et calculer le point $H$.
+3. Vérifier que $MH$ redonne la distance du 1.
+4. Calculer le symétrique $M'$ de $M$ par rapport à la face.
+
+**Solution**
+
+1. **Distance.** En $M$, le membre de gauche vaut $10 + 4 + 10 - 6 = 18$ et $\lVert \vec{n} \rVert = \sqrt{4 + 1 + 4} = 3$. La distance vaut $18 / 3 = 6$ cm.
+2. **Point visé.** Les points du rayon s'écrivent $(5 + 2t \,; 4 + t \,; 5 + 2t)$. Dans l'équation : $18 + 9t = 0$, donc $t = -2$ et $H(1 \,; 2 \,; 1)$.
+3. **Contrôle.** $\vec{MH} = -2\,\vec{n}$, donc $MH = 2 \times 3 = 6$ cm : les deux méthodes concordent.
+4. **Symétrique.** $H$ est le milieu de $[MM']$, donc $M' = M - 4\,\vec{n} = (-3 \,; 0 \,; -3)$.
+
+::: demonstration
+
+**Données.** $M(5 \,; 4 \,; 5)$ ; face $2x + y + 2z - 6 = 0$ ; $\vec{n}(2 \,; 1 \,; 2)$.
+
+**On cherche.** La distance de $M$ à la face, le projeté $H$ et le symétrique $M'$.
+
+**Raisonnement.** Démonstration directe : formule de la distance, puis intersection de la droite normale avec le plan, puis milieu d'un segment.
+
+**Étape 1.** La formule de la distance d'un point à un plan donne :
+
+$$d = \frac{\lvert 2 \times 5 + 4 + 2 \times 5 - 6 \rvert}{\sqrt{2^2 + 1^2 + 2^2}} = \frac{18}{3} = 6$$
+
+**Étape 2.** On cherche $t$ tel que le point $(5 + 2t \,; 4 + t \,; 5 + 2t)$ soit sur la face.
+
+:::: calcul Trouver le point H
+- [3] On remplace dans l'équation : $2\,(5 + 2t) + (4 + t) + 2\,(5 + 2t) - 6 = 0$.
+- [4] On regroupe : $18 + 9t = 0$, donc $t = -2$.
+- [1] On reporte $t = -2$ dans le point du rayon :
+
+  $$H = (5 - 4 \,; 4 - 2 \,; 5 - 4) = (1 \,; 2 \,; 1)$$
+
+::::
+
+On vérifie que $H$ est sur la face : $2 + 2 + 2 - 6 = 0$.
+
+**Étape 3.** Le vecteur $\vec{MH} = -2\,\vec{n}$ a pour norme $2 \times 3 = 6$, comme à l'étape 1.
+
+**Étape 4.** Le symétrique $M'$ est tel que $H$ soit le milieu de $[MM']$ : $M' = M + 2\,\vec{MH} = M - 4\,\vec{n} = (-3 \,; 0 \,; -3)$.
+
+**Conclusion.** Le capteur mesure 6 cm, vise le point $H(1 \,; 2 \,; 1)$, et le symétrique de $M$ est $M'(-3 \,; 0 \,; -3)$.
+
+:::
+
+```python run
+from math import sqrt
+
+SENSOR = (5, 4, 5)       # cm, point M
+PLANE = (2, 1, 2, -6)    # a, b, c, d
+
+normal = PLANE[:3]
+normal_squared = sum(n * n for n in normal)
+value = sum(n * m for n, m in zip(normal, SENSOR)) + PLANE[3]
+distance = abs(value) / sqrt(normal_squared)
+t = -value / normal_squared
+foot = tuple(m + t * n for m, n in zip(SENSOR, normal))
+mirror = tuple(m + 2 * t * n for m, n in zip(SENSOR, normal))
+print(f"distance = {distance:g} cm")
+print(f"t = {t:g} ; H =", " ; ".join(f"{c:g}" for c in foot))
+print("M' =", " ; ".join(f"{c:g}" for c in mirror))
+```
+
+![Exercice 5 : un capteur laser en M(5 ; 4 ; 5) vise à angle droit la face d'équation 2x + y + 2z − 6 = 0 ; le rayon suit le vecteur normal n = (2 ; 1 ; 2) et touche la face en H(1 ; 2 ; 1) ; la distance MH vaut 18/3 = 6 cm ; le symétrique de M par rapport à la face est M'(−3 ; 0 ; −3)](img/esp-laser.svg)
+
+**Sur le graphe.**
+
+- **Rayon.** Le trait rouge plein va du capteur $M$ au point visé $H$ sur la face bleue.
+- **Symétrique.** Les pointillés prolongent le rayon de la même longueur, jusqu'à $M'$.
+- **Interprétation.** $H$ est le milieu de $[MM']$ : un miroir posé sur la face renverrait l'image de $M$ en $M'$.
+
+## Exercice 6 — Effort d'usinage sur un appui plan incliné
+
+**Difficulté : 4/5**
 
 **Énoncé.** Une pièce repose sur un appui plan d'équation $x + 2y + 2z - 6 = 0$ (cotes en dm). Le vecteur normal $\vec{n}(1 \,; 2 \,; 2)$ est orienté vers l'appui : une composante selon $+\vec{n}$ plaque la pièce contre lui. L'effort d'usinage vaut $\vec{F}(300 \,; 600 \,; 0)$ N.
 
@@ -541,6 +758,116 @@ print(f"bridage mini (f = 0,15) : {clamping:.0f} N")
 
 **Décision : l'appui seul ne tient pas la pièce ($\approx 447$ N de glissement contre 75 N de frottement possible) ; on prévoit un bridage normal d'au moins 2,5 kN, ou mieux une butée qui reprend directement l'effort tangentiel.**
 
+## Exercice 7 — Un perçage incliné à travers un bloc (exercice pivot : gamme d'usinage)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un bloc d'acier, coté en mm, est limité par le dessus $z = 40$, le fond $z = 0$ et une face inclinée d'équation $2x + z - 100 = 0$. Un trou de graissage entre par le dessus en $E(20 \,; 30 \,; 40)$ et suit le vecteur directeur $\vec{u}(1 \,; 0 \,; -1)$ jusqu'à la face inclinée.
+
+Le bureau des méthodes impose une règle : un foret ne doit ni attaquer ni quitter une face sous un angle inférieur à 60°, sinon il dérape. Il faut alors usiner d'abord un lamage, petite surface plane perpendiculaire à l'axe.
+
+![Exercice 7, le perçage incliné (coupe du bloc par le plan y = 30, à l'échelle, en mm) : face supérieure z = 40, face inclinée 2x + z − 100 = 0, fond z = 0 ; le foret entre en E(20 ; 30 ; 40) et suit le vecteur u = (1 ; 0 ; −1) jusqu'à la face inclinée](img/esp-percage-incline.svg)
+
+**Rappel.** Dans un [triangle rectangle](../fil-3-trigonometrie/trigonometrie-triangle.md), le sinus d'un angle aigu vaut côté opposé divisé par hypoténuse. Ici, l'hypoténuse est le vecteur $\vec{u}$, et le côté opposé à l'angle entre l'axe et la face est la composante de $\vec{u}$ le long de la normale, $\lvert \vec{u} \cdot \vec{n} \rvert / \lVert \vec{n} \rVert$.
+
+1. Donner une représentation paramétrique de l'axe du trou.
+2. Calculer le point de sortie $S$ sur la face inclinée, puis la longueur percée $ES$.
+3. Calculer l'angle entre l'axe et le dessus, puis entre l'axe et la face inclinée.
+4. Faut-il des lamages ? Où ?
+
+**Solution**
+
+1. **Axe.** $M(t) = (20 + t \,; 30 \,; 40 - t)$, avec $t \geq 0$.
+2. **Sortie.** Dans l'équation de la face inclinée : $2\,(20 + t) + 40 - t - 100 = t - 20 = 0$, donc $t = 20$ et $S(40 \,; 30 \,; 20)$. La longueur percée vaut $20\,\lVert \vec{u} \rVert = 20\sqrt{2} \approx 28{,}3$ mm.
+3. **Angles.** Avec le dessus, de normale $(0 \,; 0 \,; 1)$ : $\sin \alpha = 1 / \sqrt{2}$, donc $\alpha = 45°$. Avec la face inclinée, de normale $(2 \,; 0 \,; 1)$ : $\vec{u} \cdot \vec{n} = 1$, donc $\sin \beta = 1 / \sqrt{10}$ et $\beta \approx 18{,}4°$.
+4. **Lamages.** Les deux angles sont sous 60° : il faut un lamage à l'entrée $E$ et un autre à la sortie $S$.
+
+::: demonstration
+
+**Données.** Dessus $z = 40$ ; face inclinée $2x + z - 100 = 0$ ; $E(20 \,; 30 \,; 40)$ ; $\vec{u}(1 \,; 0 \,; -1)$ ; angle minimal 60°.
+
+**On cherche.** Le point de sortie $S$, la longueur $ES$, puis les angles d'entrée et de sortie.
+
+**Raisonnement.** Démonstration directe : intersection d'une droite et d'un plan, norme d'un vecteur, puis sinus dans le triangle rectangle formé par $\vec{u}$ et sa composante normale.
+
+**Étape 1, l'axe.** Un point de l'axe vérifie $\vec{EM} = t\,\vec{u}$, d'où $x = 20 + t$, $y = 30$ et $z = 40 - t$.
+
+**Étape 2, la sortie.**
+
+:::: calcul Trouver le point S
+- [3] On remplace dans l'équation de la face inclinée : $2\,(20 + t) + (40 - t) - 100 = 0$.
+- [4] On regroupe : $t - 20 = 0$, donc $t = 20$, puis $S(40 \,; 30 \,; 20)$ ; on vérifie $80 + 20 - 100 = 0$.
+- [1] La longueur percée vaut $t$ fois la norme de $\vec{u}$ :
+
+  $$ES = 20\,\sqrt{1^2 + 0^2 + 1^2} = 20\sqrt{2} \approx 28{,}3$$
+
+::::
+
+**Étape 3, l'angle d'entrée.** Le côté opposé est $\lvert \vec{u} \cdot \vec{n} \rvert / \lVert \vec{n} \rVert$ et l'hypoténuse $\lVert \vec{u} \rVert$. Avec la normale $(0 \,; 0 \,; 1)$ du dessus, $\vec{u} \cdot \vec{n} = -1$ :
+
+$$\sin \alpha = \frac{\lvert \vec{u} \cdot \vec{n} \rvert}{\lVert \vec{u} \rVert \, \lVert \vec{n} \rVert} = \frac{1}{\sqrt{2}}$$
+
+On en déduit $\alpha = 45°$.
+
+**Étape 4, l'angle de sortie.** Avec la normale $(2 \,; 0 \,; 1)$ de la face inclinée, $\vec{u} \cdot \vec{n} = 2 - 1 = 1$ et $\lVert \vec{n} \rVert = \sqrt{5}$ :
+
+$$\sin \beta = \frac{1}{\sqrt{2} \times \sqrt{5}} = \frac{1}{\sqrt{10}} \approx 0{,}316$$
+
+On en déduit $\beta \approx 18{,}4°$.
+
+**Conclusion.** Le trou sort en $S(40 \,; 30 \,; 20)$ après 28,3 mm de perçage. Il entre à 45° et sort à environ 18,4° : les deux angles sont inférieurs à 60°.
+
+:::
+
+```python run
+from math import asin, degrees, sqrt
+
+ENTRY = (20, 30, 40)            # mm, point E
+DIRECTION = (1, 0, -1)          # vector u
+TOP_NORMAL = (0, 0, 1)          # face z = 40
+SLOPE_PLANE = (2, 0, 1, -100)   # a, b, c, d of the inclined face
+MIN_ANGLE = 60                  # degrees, workshop rule
+
+
+def dot(u, v):
+    """Dot product of two vectors of space."""
+    return sum(u_i * v_i for u_i, v_i in zip(u, v))
+
+
+def angle_with_face(direction, normal):
+    """Angle in degrees between a line and a plane, from the normal."""
+    ratio = abs(dot(direction, normal)) / sqrt(dot(direction, direction) * dot(normal, normal))
+    return degrees(asin(ratio))
+
+
+def fr(value, digits=1):
+    """Format a number with a French decimal comma."""
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+slope_normal = SLOPE_PLANE[:3]
+t = -(dot(slope_normal, ENTRY) + SLOPE_PLANE[3]) / dot(slope_normal, DIRECTION)
+exit_point = tuple(e + t * u for e, u in zip(ENTRY, DIRECTION))
+length = t * sqrt(dot(DIRECTION, DIRECTION))
+entry_angle = angle_with_face(DIRECTION, TOP_NORMAL)
+exit_angle = angle_with_face(DIRECTION, slope_normal)
+print(f"t = {t:g} ; S =", " ; ".join(f"{c:g}" for c in exit_point))
+print(f"longueur percée ES = {fr(length)} mm")
+print(f"angle d'entrée : {fr(entry_angle)}° ; angle de sortie : {fr(exit_angle)}°")
+for name, angle in (("entrée", entry_angle), ("sortie", exit_angle)):
+    print(f"lamage en {name} :", "oui" if angle < MIN_ANGLE else "non")
+```
+
+![Exercice 7, résultats à l'échelle (coupe y = 30) : le foret sort en S(40 ; 30 ; 20) pour t = 20 ; longueur percée ES = 20√2 ≈ 28,3 mm ; l'axe fait 45° avec la face supérieure (sin = 1/√2) et environ 18,4° avec la face inclinée (sin = 1/√10), tous deux sous les 60° de la règle des méthodes](img/esp-percage-incline-graphe.svg)
+
+**Sur le graphe.**
+
+- **Coupe.** Le plan $y = 30$ contient tout l'axe du trou, qui apparaît en vraie grandeur.
+- **Angles.** L'arc vert mesure 45° à l'entrée ; l'arc rouge, environ 18,4° à la sortie, où le foret arrive presque à plat.
+- **Interprétation.** À la sortie, le foret glisserait le long de la pente : c'est là que le lamage est le plus nécessaire.
+
+**Décision : on prévoit dans la gamme deux lamages perpendiculaires à l'axe, l'un en E sur le dessus, l'autre en S sur la face inclinée, avant de percer le trou de 28,3 mm.**
+
 # Ce qu'il faut retenir
 
 - Dans l'espace, on ajoute une troisième cote :
@@ -561,12 +888,15 @@ print(f"bridage mini (f = 0,15) : {clamping:.0f} N")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Distance entre deux points | $\sqrt{\Delta x^2 + \Delta y^2 + \Delta z^2}$ | Les formules |
+| Distance entre deux points | $\sqrt{\Delta x^2 + \Delta y^2 + \Delta z^2}$ | Les formules, Exercice 1 |
 | Lire le vecteur normal d'un plan | coefficients de $x$, $y$, $z$ | Exemple travaillé |
-| Écrire l'équation d'un plan | $\vec{n} \cdot \vec{AM} = 0$ | Exercice 1 |
+| Écrire l'équation d'un plan | $\vec{n} \cdot \vec{AM} = 0$ | Exercice 2 |
 | Distance d'un point à un plan | $\frac{\lvert a\,x + b\,y + c\,z + d \rvert}{\lVert \vec{n} \rVert}$ | Exemple travaillé |
-| Plan passant par trois points | $\vec{n} \cdot \vec{AB} = 0$ et $\vec{n} \cdot \vec{AC} = 0$ | Exercice 2 |
-| Décomposer un effort sur un appui | projection sur $\vec{n}$, puis Pythagore | Exercice 3 |
+| Plan passant par trois points | $\vec{n} \cdot \vec{AB} = 0$ et $\vec{n} \cdot \vec{AC} = 0$ | Exercice 3 |
+| Point où une droite perce un plan | $M(t)$ remplacé dans l'équation | Exercice 4 |
+| Projeté orthogonal et symétrique | droite $M + t\,\vec{n}$, puis milieu | Exercice 5 |
+| Décomposer un effort sur un appui | projection sur $\vec{n}$, puis Pythagore | Exercice 6 |
+| Angle entre une droite et un plan | $\sin \theta = \lvert \vec{u} \cdot \vec{n} \rvert / (\lVert \vec{u} \rVert \lVert \vec{n} \rVert)$ | Exercice 7 |
 
 # Ressources et liens
 

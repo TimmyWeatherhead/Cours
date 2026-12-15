@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7, résultats : f(t) = CM² = 2 500 t² − 4 300 t + 2 525 (cm²) pour t de 0 à 2 s ; minimum 676 en t = 0,86 s, soit CM = 26 cm ; la courbe passe sous 900 (portée 30 cm) entre t ≈ 0,56 s et t ≈ 1,16 s, pendant ≈ 0,60 s</title>
+<rect x="1" y="1" width="818" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<defs><marker id="mblue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mviolet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="mgreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="morange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mdark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="mgrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="mtext" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="mred" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="110.0" y1="301.7" x2="600.0" y2="301.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="253.3" x2="600.0" y2="253.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="205.0" x2="600.0" y2="205.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="156.7" x2="600.0" y2="156.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="108.3" x2="600.0" y2="108.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="232.5" y1="350.0" x2="232.5" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="355.0" y1="350.0" x2="355.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="477.5" y1="350.0" x2="477.5" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="600.0" y1="350.0" x2="600.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="247.4" y="60.0" width="146.7" height="290.0" fill="#d1fae5" opacity="0.6"/>
+<polyline points="110.0,105.9 112.1,109.5 114.2,113.0 116.3,116.5 118.4,119.9 120.5,123.3 122.6,126.7 124.7,130.1 126.9,133.4 129.0,136.6 131.1,139.9 133.2,143.1 135.3,146.2 137.4,149.4 139.5,152.5 141.6,155.5 143.7,158.5 145.8,161.5 147.9,164.5 150.0,167.4 152.1,170.3 154.2,173.1 156.4,175.9 158.5,178.7 160.6,181.4 162.7,184.1 164.8,186.8 166.9,189.4 169.0,192.0 171.1,194.6 173.2,197.1 175.3,199.6 177.4,202.0 179.5,204.4 181.6,206.8 183.7,209.1 185.9,211.4 188.0,213.7 190.1,215.9 192.2,218.1 194.3,220.3 196.4,222.4 198.5,224.5 200.6,226.6 202.7,228.6 204.8,230.6 206.9,232.5 209.0,234.4 211.1,236.3 213.2,238.2 215.3,240.0 217.5,241.7 219.6,243.5 221.7,245.2 223.8,246.8 225.9,248.5 228.0,250.0 230.1,251.6 232.2,253.1 234.3,254.6 236.4,256.1 238.5,257.5 240.6,258.8 242.7,260.2 244.8,261.5 247.0,262.8 249.1,264.0 251.2,265.2 253.3,266.4 255.4,267.5 257.5,268.6 259.6,269.6 261.7,270.6 263.8,271.6 265.9,272.6 268.0,273.5 270.1,274.4 272.2,275.2 274.3,276.0 276.5,276.8 278.6,277.5 280.7,278.2 282.8,278.9 284.9,279.5 287.0,280.1 289.1,280.6 291.2,281.2 293.3,281.6 295.4,282.1 297.5,282.5 299.6,282.9 301.7,283.2 303.8,283.5 306.0,283.8 308.1,284.0 310.2,284.2 312.3,284.4 314.4,284.5 316.5,284.6 318.6,284.6 320.7,284.7 322.8,284.6 324.9,284.6 327.0,284.5 329.1,284.4 331.2,284.2 333.3,284.0 335.4,283.8 337.6,283.5 339.7,283.2 341.8,282.9 343.9,282.5 346.0,282.1 348.1,281.6 350.2,281.2 352.3,280.6 354.4,280.1 356.5,279.5 358.6,278.9 360.7,278.2 362.8,277.5 364.9,276.8 367.1,276.0 369.2,275.2 371.3,274.4 373.4,273.5 375.5,272.6 377.6,271.6 379.7,270.6 381.8,269.6 383.9,268.6 386.0,267.5 388.1,266.4 390.2,265.2 392.3,264.0 394.4,262.8 396.6,261.5 398.7,260.2 400.8,258.8 402.9,257.5 405.0,256.1 407.1,254.6 409.2,253.1 411.3,251.6 413.4,250.0 415.5,248.5 417.6,246.8 419.7,245.2 421.8,243.5 423.9,241.7 426.1,240.0 428.2,238.2 430.3,236.3 432.4,234.4 434.5,232.5 436.6,230.6 438.7,228.6 440.8,226.6 442.9,224.5 445.0,222.4 447.1,220.3 449.2,218.1 451.3,215.9 453.4,213.7 455.5,211.4 457.7,209.1 459.8,206.8 461.9,204.4 464.0,202.0 466.1,199.6 468.2,197.1 470.3,194.6 472.4,192.0 474.5,189.4 476.6,186.8 478.7,184.1 480.8,181.4 482.9,178.7 485.0,175.9 487.2,173.1 489.3,170.3 491.4,167.4 493.5,164.5 495.6,161.5 497.7,158.5 499.8,155.5 501.9,152.5 504.0,149.4 506.1,146.2 508.2,143.1 510.3,139.9 512.4,136.6 514.5,133.4 516.7,130.1 518.8,126.7 520.9,123.3 523.0,119.9 525.1,116.5 527.2,113.0 529.3,109.5 531.4,105.9" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="506.9" y="113.2" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">f(t) = CM²</text>
+<line x1="110.0" y1="263.0" x2="600.0" y2="263.0" stroke="#059669" stroke-width="2" stroke-dasharray="7 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="563.2" y="257.2" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">900 = 30²</text>
+<line x1="110.0" y1="284.7" x2="320.7" y2="284.7" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="320.7" y1="284.7" x2="320.7" y2="350.0" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="320.7" cy="284.7" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="332.7" y="306.7" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">minimum 676 en t = 0,86</text>
+<circle cx="247.4" cy="263.0" r="6" fill="#059669"/>
+<circle cx="394.0" cy="263.0" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="247.4" y="238.8" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">0,56</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="398.9" y="238.8" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">1,16</text>
+<line x1="106.0" y1="350.0" x2="614.0" y2="350.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="354.0" x2="110.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="616.0" y="355.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">t (s)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="54.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">CM² (cm²)</text>
+<line x1="232.5" y1="347.0" x2="232.5" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="232.5" y="368.0" font-size="12" fill="#374151" text-anchor="middle">0,5</text>
+<line x1="355.0" y1="347.0" x2="355.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="355.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="477.5" y1="347.0" x2="477.5" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="477.5" y="368.0" font-size="12" fill="#374151" text-anchor="middle">1,5</text>
+<line x1="600.0" y1="347.0" x2="600.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="107.0" y1="301.7" x2="113.0" y2="301.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="305.7" font-size="12" fill="#374151" text-anchor="end">500</text>
+<line x1="107.0" y1="253.3" x2="113.0" y2="253.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="257.3" font-size="12" fill="#374151" text-anchor="end">1 000</text>
+<line x1="107.0" y1="205.0" x2="113.0" y2="205.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="209.0" font-size="12" fill="#374151" text-anchor="end">1 500</text>
+<line x1="107.0" y1="156.7" x2="113.0" y2="156.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="160.7" font-size="12" fill="#374151" text-anchor="end">2 000</text>
+<line x1="107.0" y1="108.3" x2="113.0" y2="108.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="112.3" font-size="12" fill="#374151" text-anchor="end">2 500</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710.0" y="150.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">détection pendant</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710.0" y="175.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">1,16 − 0,56 ≈ 0,60 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710.0" y="215.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">CM min = √676 = 26 cm</text>
+</svg>

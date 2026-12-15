@@ -277,7 +277,67 @@ $$R_B = \frac{270}{0{,}8} = 337{,}5 \text{ N} \qquad R_A = 900 - 337{,}5 = 562{,
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Serrer ou plier : la direction du moment
+## Exercice 1 — Régler une clé dynamométrique
+
+**Difficulté : 1/5**
+
+Une vis doit être serrée à 40 N·m. L'opérateur tient la clé à 0,2 m de l'axe de la vis et pousse perpendiculairement au manche.
+
+1. Quelle force doit-il exercer ?
+2. Vérifier avec le produit vectoriel, pour $\vec{r} = (0{,}2 \,; 0 \,; 0)$ m et $\vec{F} = (0 \,; 200 \,; 0)$ N.
+3. Avec une rallonge, il tient la clé à 0,3 m. Quelle force suffit alors ?
+
+**Solution**
+
+1. **Force.** $M = d \times F$, donc $F = 40 / 0{,}2 = 200$ N.
+2. **Produit vectoriel.** $\vec{r} \wedge \vec{F} = (0 \,; 0 \,; 0{,}2 \times 200) = (0 \,; 0 \,; 40)$ N·m, porté par l'axe $z$ de la vis.
+3. **Rallonge.** $F = 40 / 0{,}3 \approx 133{,}3$ N : un bras plus long demande moins d'effort.
+
+::: demonstration
+
+**Données.** Couple voulu 40 N·m ; bras de levier 0,2 m, puis 0,3 m ; force perpendiculaire au manche.
+
+**On cherche.** La force nécessaire pour chaque bras, et la direction du moment.
+
+**Raisonnement.** Démonstration directe : on applique $M = d \times F$, puis la formule du produit vectoriel.
+
+**Étape 1.** La force est perpendiculaire au manche, donc le bras de levier est la longueur de la clé : $F = M / d = 40 / 0{,}2 = 200$.
+
+**Étape 2.** Avec $\vec{r} = (0{,}2 \,; 0 \,; 0)$ et $\vec{F} = (0 \,; 200 \,; 0)$, seules les composantes $r_x$ et $F_y$ sont non nulles. La troisième composante du produit vectoriel vaut $r_x F_y - r_y F_x = 0{,}2 \times 200 - 0 = 40$ ; les deux autres sont nulles.
+
+**Étape 3.** Avec 0,3 m de bras : $F = 40 / 0{,}3 \approx 133{,}3$.
+
+**Conclusion.** Il faut 200 N à 0,2 m, ou environ 133,3 N à 0,3 m ; le moment de 40 N·m est porté par l'axe de la vis.
+
+:::
+
+```python run
+TORQUE = 40               # N·m
+ARMS = (0.2, 0.3)         # m
+
+
+def cross(u, v):
+    """Cross product of two vectors of space."""
+    return (u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0])
+
+
+for arm in ARMS:
+    print(f"bras {arm} m : F = {TORQUE / arm:.1f} N".replace(".", ","))
+moment = cross((ARMS[0], 0, 0), (0, TORQUE / ARMS[0], 0))
+print("r ∧ F =", " ; ".join(f"{c:g}" for c in moment), "N·m")
+```
+
+![Exercice 1 : clé dynamométrique vue de dessus, axe de la vis en O, manche de 0,2 m selon x ; force de 200 N perpendiculaire au manche, selon y, au point A(0,2 ; 0 ; 0) ; moment en O : 0,2 × 200 = 40 N·m, porté par l'axe z de la vis](img/tor-cle.svg)
+
+**Sur le graphe.**
+
+- **Bras de levier.** Le manche gris mesure 0,2 m, de l'axe $O$ au point d'appui $A$.
+- **Force.** La flèche rouge de 200 N est perpendiculaire au manche.
+- **Interprétation.** La flèche violette tourne autour de la vis : le moment est porté par l'axe $z$, qui sort de la feuille.
+
+## Exercice 2 — Serrer ou plier : la direction du moment
+
+**Difficulté : 2/5**
 
 Une clé de 0,25 m, de centre $O$ (l'axe de la vis est $z$), reçoit une force à son extrémité $\vec{r} = (0{,}25 \,; 0 \,; 0)$ m.
 
@@ -371,7 +431,9 @@ print(f"contrôle : 0.25 × 80 × sin 120° ≈ {check:.2f} N·m")
 - **Extrêmes.** Il vaut 20 N·m à angle droit du manche, et 0 quand on pousse dans l'axe du manche.
 - **Interprétation.** À 120°, on garde $\sin 120° \approx 87$ % du maximum.
 
-## Exercice 2 — Le moment tout le long d'une potence
+## Exercice 3 — Le moment tout le long d'une potence
+
+**Difficulté : 3/5**
 
 Une potence horizontale est encastrée en $O$ et porte au bout, en $A(0{,}4 \,; 0 \,; 0)$ m, une charge $\vec{R} = (0 \,; -500 \,; 0)$ N.
 
@@ -444,7 +506,159 @@ for x in (0, 0.1, 0.2, 0.4):
 - **Lectures.** $-200$ N·m à l'encastrement, $-150$ N·m à 0,1 m, 0 au point d'application de la charge.
 - **Interprétation.** Au bout, le bras de levier est nul ; à l'encastrement, il est maximal.
 
-## Exercice 3 — Bridage d'une pièce en usinage (exercice pivot : mise en position)
+## Exercice 4 — Ce qui tourne et ce qui plie sur un volant
+
+**Difficulté : 3/5**
+
+Un volant de bridage tourne autour de l'axe $z$, qui passe par son centre $O$. L'opérateur tire sur la poignée, au point $A(0{,}3 \,; 0{,}2 \,; 0)$ m, avec la force $\vec{F} = (100 \,; -50 \,; 200)$ N, un peu de travers.
+
+1. Calculer le moment $\vec{M}(O) = \vec{OA} \wedge \vec{F}$.
+2. Quelle composante fait tourner le volant ? Que font les deux autres ?
+3. Calculer la norme du moment.
+4. Calculer le moment au point $P(0 \,; 0 \,; 0{,}1)$ de l'axe. Que remarque-t-on sur la composante $z$ ?
+
+**Solution**
+
+1. **Moment.** $\vec{M}(O) = (0{,}2 \times 200 - 0 \,;\, 0 - 0{,}3 \times 200 \,;\, 0{,}3 \times (-50) - 0{,}2 \times 100) = (40 \,; -60 \,; -35)$ N·m.
+2. **Rôle des composantes.** $M_z = -35$ N·m fait tourner le volant autour de son axe. $M_x$ et $M_y$ tendent à plier l'axe : ce sont ses paliers qui les reprennent.
+3. **Norme.** $\lVert \vec{M}(O) \rVert = \sqrt{1\,600 + 3\,600 + 1\,225} = \sqrt{6\,425} \approx 80{,}2$ N·m.
+4. **Transport.** $\vec{M}(P) = \vec{M}(O) + \vec{PO} \wedge \vec{F} = (35 \,; -70 \,; -35)$ N·m : la composante $z$ n'a pas changé.
+
+::: demonstration
+
+**Données.** $\vec{OA} = (0{,}3 \,; 0{,}2 \,; 0)$ m ; $\vec{F} = (100 \,; -50 \,; 200)$ N ; $P(0 \,; 0 \,; 0{,}1)$.
+
+**On cherche.** $\vec{M}(O)$, sa norme, puis $\vec{M}(P)$.
+
+**Raisonnement.** Démonstration directe : formule du produit vectoriel en coordonnées, puis formule de transport du moment.
+
+**Étape 1.**
+
+:::: calcul Produit vectoriel OA ∧ F
+- [3] Première composante : $y_A F_z - z_A F_y = 0{,}2 \times 200 - 0 \times (-50) = 40$.
+- [4] Deuxième : $z_A F_x - x_A F_z = 0 \times 100 - 0{,}3 \times 200 = -60$ ; troisième : $x_A F_y - y_A F_x = 0{,}3 \times (-50) - 0{,}2 \times 100 = -35$.
+- [1] Le moment en $O$ vaut donc :
+
+  $$\vec{M}(O) = (40 \,; -60 \,; -35) \text{ N·m}$$
+
+::::
+
+**Étape 2.** La norme est la racine de la somme des carrés : $\sqrt{40^2 + 60^2 + 35^2} = \sqrt{6\,425} \approx 80{,}2$.
+
+**Étape 3.** Avec $\vec{PO} = (0 \,; 0 \,; -0{,}1)$, on calcule $\vec{PO} \wedge \vec{F} = (0 - (-0{,}1) \times (-50) \,;\, -0{,}1 \times 100 - 0 \,;\, 0) = (-5 \,; -10 \,; 0)$, puis on l'ajoute à $\vec{M}(O)$ : $(35 \,; -70 \,; -35)$.
+
+**Conclusion.** Seuls 35 N·m sur les 80,2 N·m servent à tourner le volant ; cette composante selon l'axe est la même en tout point de l'axe.
+
+:::
+
+```python run
+from math import sqrt
+
+HANDLE = (0.3, 0.2, 0.0)      # m, point A
+FORCE = (100, -50, 200)       # N
+AXIS_POINT = (0.0, 0.0, 0.1)  # m, point P
+
+
+def cross(u, v):
+    """Cross product of two vectors of space."""
+    return (u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0])
+
+
+def shown(v):
+    """Vector components with a French decimal comma."""
+    return " ; ".join(f"{round(c, 6) + 0.0:g}".replace(".", ",") for c in v)
+
+
+moment_o = cross(HANDLE, FORCE)
+print(f"M(O) = ({shown(moment_o)}) N·m")
+print(f"norme : {sqrt(sum(c * c for c in moment_o)):.1f} N·m".replace(".", ","))
+p_to_o = tuple(-c for c in AXIS_POINT)
+moment_p = tuple(m + t for m, t in zip(moment_o, cross(p_to_o, FORCE)))
+print(f"M(P) = ({shown(moment_p)}) N·m")
+```
+
+![Exercice 4 : composantes du moment en O de la force F = (100 ; −50 ; 200) N appliquée en A(0,3 ; 0,2 ; 0) m : Mx = 40 N·m, My = −60 N·m, Mz = −35 N·m ; seul Mz fait tourner l'axe z du volant, Mx et My chargent les paliers ; norme ≈ 80,2 N·m](img/tor-manivelle.svg)
+
+**Sur le graphe.**
+
+- **Barres grises.** $M_x$ et $M_y$ sont les plus grandes : la force tirée de travers plie surtout l'axe.
+- **Barre violette.** $M_z = -35$ N·m est la seule part utile au serrage.
+- **Interprétation.** Pour bien serrer, il faut tirer dans le plan du volant, perpendiculairement à la poignée : $M_x$ et $M_y$ disparaissent alors.
+
+## Exercice 5 — La potence à tirant
+
+**Difficulté : 4/5**
+
+Une potence murale est faite d'une poutre horizontale $OB$ de 1 m, articulée au mur en $O$, et d'un tirant $BC$ qui la retient, accroché au mur en $C(0 \,; 0{,}75)$ m. Une charge de 600 N pend en $B(1 \,; 0)$.
+
+On néglige le poids de la poutre et du tirant ; le tirant ne transmet qu'une traction $T$ dirigée de $B$ vers $C$.
+
+1. Calculer le vecteur unitaire de $B$ vers $C$.
+2. Écrire l'équation des moments en $O$ et en déduire $T$.
+3. Écrire l'équation des forces et en déduire la réaction $(X \,; Y)$ de l'articulation en $O$.
+4. Le tirant admet 1 200 N. Est-il bien choisi ?
+
+**Solution**
+
+1. **Direction.** $\vec{BC} = (-1 \,; 0{,}75)$, de longueur $\sqrt{1 + 0{,}562\,5} = 1{,}25$ m ; le vecteur unitaire vaut $(-0{,}8 \,; 0{,}6)$.
+2. **Moments en $O$.** $1 \times 0{,}6\,T - 1 \times 600 = 0$, donc $T = 1\,000$ N.
+3. **Forces.** $X - 0{,}8\,T = 0$ et $Y + 0{,}6\,T - 600 = 0$ : $X = 800$ N et $Y = 0$. L'articulation pousse seulement à l'horizontale.
+4. **Tirant.** 1 000 N pour 1 200 N admis : il convient, avec un coefficient de sécurité de 1,2.
+
+::: demonstration
+
+**Données.** $O(0 \,; 0)$, $B(1 \,; 0)$, $C(0 \,; 0{,}75)$ en m ; charge $(0 \,; -600)$ N en $B$ ; tension $T$ selon $\vec{BC}$.
+
+**On cherche.** $T$, puis la réaction $(X \,; Y)$ en $O$.
+
+**Raisonnement.** Démonstration directe : principe fondamental de la statique, moments écrits au point $O$ pour éliminer la réaction inconnue de l'articulation.
+
+**Étape 1.** On divise $\vec{BC}$ par sa longueur : $\sqrt{(-1)^2 + 0{,}75^2} = 1{,}25$, d'où $\vec{u} = (-0{,}8 \,; 0{,}6)$ et la force du tirant $T\,\vec{u}$.
+
+**Étape 2.** Dans le plan, le moment en $O$ d'une force $(F_x \,; F_y)$ appliquée en $(x \,; y)$ vaut $x F_y - y F_x$. Pour le tirant : $1 \times 0{,}6\,T - 0$ ; pour la charge : $1 \times (-600) - 0$. La réaction en $O$ a un moment nul en $O$. La somme est nulle :
+
+$$0{,}6\,T - 600 = 0$$
+
+On en déduit $T = 600 / 0{,}6 = 1\,000$.
+
+**Étape 3.** La somme des forces est nulle : selon $x$, $X - 0{,}8 \times 1\,000 = 0$, donc $X = 800$ ; selon $y$, $Y + 0{,}6 \times 1\,000 - 600 = 0$, donc $Y = 0$.
+
+**Conclusion.** Le tirant tire avec 1 000 N et l'articulation pousse la poutre vers l'extérieur avec 800 N ; le tirant de 1 200 N convient.
+
+:::
+
+```python run
+from math import hypot
+
+HINGE = (0.0, 0.0)      # m, O
+TIP = (1.0, 0.0)        # m, B
+ANCHOR = (0.0, 0.75)    # m, C
+LOAD = (0.0, -600.0)    # N, at B
+TIE_RATING = 1200       # N
+
+dx, dy = ANCHOR[0] - TIP[0], ANCHOR[1] - TIP[1]
+length = hypot(dx, dy)
+unit = (dx / length, dy / length)
+lever = TIP[0] - HINGE[0]
+tension = -(lever * LOAD[1]) / (lever * unit[1])
+reaction = (-(tension * unit[0] + LOAD[0]), -(tension * unit[1] + LOAD[1]))
+print(f"u = ({unit[0]:g} ; {unit[1]:g})".replace(".", ","))
+print(f"T = {tension:g} N")
+print(f"réaction en O : ({reaction[0]:g} ; {reaction[1] + 0.0:g}) N")
+print("tirant :", "convient" if tension <= TIE_RATING else "trop faible")
+```
+
+![Exercice 5 : potence murale, poutre OB de 1 m articulée en O sur le mur, tirant BC vers C(0 ; 0,75) m ; charge 600 N en B ; le PFS donne la tension du tirant T = 1 000 N (direction (−0,8 ; 0,6)) et la réaction de l'articulation en O : (800 ; 0) N, horizontale](img/tor-potence-tirant.svg)
+
+**Sur le graphe.**
+
+- **Forces en B.** La charge rouge tire vers le bas, le tirant orange tire vers le mur et vers le haut.
+- **Réaction en O.** La flèche verte est horizontale : la poutre est seulement comprimée contre le mur.
+- **Interprétation.** Le tirant porte bien plus que la charge, 1 000 N pour 600 N, à cause de son inclinaison.
+
+## Exercice 6 — Bridage d'une pièce en usinage
+
+**Difficulté : 4/5**
 
 **Énoncé.** Une pièce de 200 mm de long et 100 mm de haut repose sur la table (plan $z = 0$), entre $x = 0$ et $x = 0{,}2$ m. Une butée basse (quelques millimètres de haut) en $x = 0{,}2$ m l'empêche de glisser.
 
@@ -553,6 +767,101 @@ for clamp_x in (0.02, 0.10, 0.19):
 
 **Décision : on place la bride au plus loin de l'arête de basculement, en $x = 0{,}02$ m, et on la règle à environ 556 N (≈ 278 N minimum × 2) ; une bride posée près de la butée demanderait 10 000 N (5 000 N minimum × 2) pour le même effet.**
 
+## Exercice 7 — Choisir la place d'une roue dentée sur un arbre (exercice pivot : transmission)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un arbre d'axe $x$ tourne dans deux paliers, $A(0 \,; 0 \,; 0)$ et $B(0{,}2 \,; 0 \,; 0)$, en m. Une roue dentée de rayon 0,05 m, placée en $x = 0{,}05$ m, transmet un couple de 60 N·m.
+
+Sur la dent en prise, au point $D(0{,}05 \,; 0{,}05 \,; 0)$, l'engrenage exerce un effort tangentiel $F_t$ selon $+z$ et un effort radial $F_r$ selon $-y$, avec un angle de pression de 20°. Les paliers ne reprennent que des efforts radiaux, selon $y$ et $z$.
+
+Le roulement prévu en $A$ admet au plus 900 N.
+
+![Exercice 7, l'arbre de transmission (schéma, cotes en m) : paliers A en x = 0 et B en x = 0,2 m, roue dentée de rayon 0,05 m en x = 0,05 m ; sur la dent, effort tangentiel Ft = 1 200 N (vers le lecteur) et effort radial Fr = Ft × tan 20° ≈ 436,8 N (vers le bas) ; le roulement A admet 900 N](img/tor-arbre.svg)
+
+**Rappel.** Dans un [triangle rectangle](../fil-3-trigonometrie/trigonometrie-triangle.md), $\tan \alpha$ vaut côté opposé divisé par côté adjacent : sur la dent, $F_r = F_t \tan 20°$. La longueur de l'hypoténuse se calcule par [Pythagore](pythagore-controle-equerre.md) : c'est ainsi qu'on obtient la charge totale d'un palier à partir de ses deux composantes.
+
+1. Calculer $F_t$ à partir du couple, puis $F_r$.
+2. Écrire le moment en $A$ de l'effort sur la dent, $\vec{AD} \wedge \vec{F}$, avec $\vec{F} = (0 \,; -F_r \,; F_t)$.
+3. Écrire les moments en $A$ selon $y$ et selon $z$ ; en déduire la réaction en $B$, puis celle en $A$.
+4. Le roulement $A$ tient-il ? Que propose-t-on ?
+
+**Solution**
+
+1. **Efforts sur la dent.** $F_t = 60 / 0{,}05 = 1\,200$ N et $F_r = 1\,200 \times \tan 20° \approx 436{,}8$ N.
+2. **Moment de la dent.** $\vec{AD} \wedge \vec{F} = (0{,}05 \times 1\,200 \,;\, -0{,}05 \times 1\,200 \,;\, -0{,}05 \times 436{,}8) \approx (60 \,; -60 \,; -21{,}84)$ N·m. La composante selon $x$, 60 N·m, est le couple transmis.
+3. **Réactions.** En $B$ : $B_z = -300$ N et $B_y \approx 109{,}2$ N, soit $\approx 319{,}3$ N. En $A$ : $A_z = -900$ N et $A_y \approx 327{,}6$ N, soit $\approx 957{,}8$ N.
+4. **Décision.** 957,8 N dépassent les 900 N admis : le roulement $A$ ne tient pas. Avec la roue au milieu de l'arbre, chaque palier porterait $\approx 638{,}5$ N.
+
+::: demonstration
+
+**Données.** Couple 60 N·m ; rayon 0,05 m ; angle de pression 20° ; $A(0 \,; 0 \,; 0)$, $B(0{,}2 \,; 0 \,; 0)$, $D(0{,}05 \,; 0{,}05 \,; 0)$ ; roulement $A$ limité à 900 N.
+
+**On cherche.** Les efforts sur la dent, puis les réactions radiales des paliers et leurs normes.
+
+**Raisonnement.** Démonstration directe : trigonométrie dans le triangle des efforts sur la dent, principe fondamental de la statique avec les moments écrits en $A$, puis Pythagore pour la charge totale.
+
+**Étape 1, la dent.** Le couple est l'effort tangentiel multiplié par le rayon : $F_t = 60 / 0{,}05 = 1\,200$. Dans le triangle rectangle des efforts, $F_r = F_t \tan 20° \approx 1\,200 \times 0{,}364 \approx 436{,}8$.
+
+**Étape 2, le moment de la dent en A.** Avec $\vec{AD} = (0{,}05 \,; 0{,}05 \,; 0)$ et $\vec{F} = (0 \,; -436{,}8 \,; 1\,200)$ :
+
+$$\vec{AD} \wedge \vec{F} = (0{,}05 \times 1\,200 - 0 \,;\, 0 - 0{,}05 \times 1\,200 \,;\, 0{,}05 \times (-436{,}8) - 0) = (60 \,; -60 \,; -21{,}84)$$
+
+**Étape 3, les réactions.**
+
+:::: calcul Moments en A, puis forces
+- [3] Le moment en $A$ de la réaction $(0 \,; B_y \,; B_z)$ en $B$ vaut $(0 \,; -0{,}2\,B_z \,; 0{,}2\,B_y)$ ; la réaction en $A$ a un moment nul en $A$.
+- [4] Selon $y$ : $-0{,}2\,B_z - 60 = 0$, donc $B_z = -300$. Selon $z$ : $0{,}2\,B_y - 21{,}84 = 0$, donc $B_y = 109{,}2$. Selon $x$, les 60 N·m sont équilibrés par le couple du moteur.
+- [4] Somme des forces : $A_y = 436{,}8 - 109{,}2 = 327{,}6$ et $A_z = -1\,200 + 300 = -900$.
+- [1] Par Pythagore, les charges radiales valent :
+
+  $$R_A = \sqrt{327{,}6^2 + 900^2} \approx 957{,}8 \text{ N} \qquad R_B = \sqrt{109{,}2^2 + 300^2} \approx 319{,}3 \text{ N}$$
+
+::::
+
+**Étape 4, la roue au milieu.** En $x = 0{,}1$ m, les bras de levier sont égaux : chaque palier reprend la moitié de l'effort sur la dent, $\sqrt{1\,200^2 + 436{,}8^2} / 2 \approx 638{,}5$ N.
+
+**Conclusion.** Avec la roue en $x = 0{,}05$ m, le palier $A$ reçoit environ 957,8 N, plus que les 900 N admis ; au milieu de l'arbre, chaque palier ne reçoit plus que 638,5 N environ.
+
+:::
+
+```python run
+from math import hypot, radians, tan
+
+TORQUE = 60.0          # N·m
+RADIUS = 0.05          # m
+PRESSURE_ANGLE = 20    # degrees
+SPAN = 0.2             # m, from A to B
+BEARING_LIMIT = 900    # N, bearing A
+
+
+def bearing_loads(gear_x):
+    """Radial loads on A and B for a gear at abscissa gear_x."""
+    tangential = TORQUE / RADIUS
+    radial = tangential * tan(radians(PRESSURE_ANGLE))
+    b_y, b_z = radial * gear_x / SPAN, -tangential * gear_x / SPAN
+    a_y, a_z = radial - b_y, -tangential - b_z
+    return hypot(a_y, a_z), hypot(b_y, b_z), tangential, radial
+
+
+load_a, load_b, ft, fr = bearing_loads(0.05)
+print(f"Ft = {ft:.0f} N ; Fr = {fr:.1f} N".replace(".", ","))
+print(f"roue en x = 0,05 : RA = {load_a:.1f} N, RB = {load_b:.1f} N".replace(".", ","))
+print("roulement A :", "tient" if load_a <= BEARING_LIMIT else "trop chargé")
+middle_a, middle_b, _, _ = bearing_loads(SPAN / 2)
+print(f"roue au milieu : RA = RB = {middle_a:.1f} N".replace(".", ","))
+```
+
+![Exercice 7, résultats : charge radiale sur chaque palier selon la position a de la roue entre A (a = 0) et B (a = 0,2 m) ; RA = 1 277 × (1 − a / 0,2) et RB = 1 277 × a / 0,2 ; en a = 0,05 m, RA ≈ 957,8 N dépasse les 900 N du roulement A (RB ≈ 319,3 N) ; roue au milieu, a = 0,1 m : 638,5 N sur chaque palier](img/tor-arbre-graphe.svg)
+
+**Sur le graphe.**
+
+- **Deux droites.** Quand la roue glisse de $A$ vers $B$, la charge de $A$ (bleue) baisse et celle de $B$ (verte) monte ; leur somme reste $\approx 1\,277$ N.
+- **Limite.** À $a = 0{,}05$ m, le point bleu est au-dessus de la ligne rouge des 900 N.
+- **Interprétation.** Les deux charges se croisent au milieu, à 638,5 N : c'est la place qui ménage le mieux les deux paliers.
+
+**Décision : on place la roue au milieu de l'arbre, en x = 0,1 m, où chaque palier reçoit environ 638,5 N ; si l'encombrement l'interdit, on choisit en A un roulement d'au moins 1 000 N de charge admissible.**
+
 # Ce qu'il faut retenir
 
 - Une action mécanique pousse et fait tourner :
@@ -572,12 +881,14 @@ for clamp_x in (0.02, 0.10, 0.19):
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer un moment de force | $\vec{OA} \wedge \vec{F}$, ou $d \times F$ | Les formules |
-| Savoir si une force serre ou plie | direction de $\vec{r} \wedge \vec{F}$ | Exercice 1 |
-| Déplacer le point de calcul | $\vec{M}(P) = \vec{M}(O) + \vec{PO} \wedge \vec{R}$ | Exercice 2 |
-| Calculer des réactions d'appuis | PFS : forces, puis moments en un appui | Exemple travaillé |
-| Trouver où une poutre est la plus chargée | moment le long de la poutre | Exercice 2 |
-| Dimensionner un bridage | moment autour de l'arête de basculement | Exercice 3 |
+| Calculer un moment de force | $\vec{OA} \wedge \vec{F}$, ou $d \times F$ | Les formules, Exercice 1 |
+| Savoir si une force serre ou plie | direction de $\vec{r} \wedge \vec{F}$ | Exercice 2 |
+| Déplacer le point de calcul | $\vec{M}(P) = \vec{M}(O) + \vec{PO} \wedge \vec{R}$ | Exercice 3 |
+| Calculer des réactions d'appuis | PFS : forces, puis moments en un appui | Exemple travaillé, Exercice 5 |
+| Séparer ce qui tourne et ce qui plie | composante du moment selon l'axe | Exercice 4 |
+| Charger les paliers d'un arbre | moments en un palier selon $y$ et $z$, puis Pythagore | Exercice 7 |
+| Trouver où une poutre est la plus chargée | moment le long de la poutre | Exercice 3 |
+| Dimensionner un bridage | moment autour de l'arête de basculement | Exercice 6 |
 
 # Ressources et liens
 

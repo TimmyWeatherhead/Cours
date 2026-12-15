@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" width="820" height="460" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : forces sur l&#x27;anneau (en N) : F₁ = (300 ; 400) en bleu, F₂ = (−500 ; 100) en orange, leur somme (−200 ; 500) en gris ; F₃ = (200 ; −500) en vert l&#x27;équilibre, de norme ≈ 538,5 N, sur la direction du crochet (2 ; −5)</title>
+<rect x="1" y="1" width="818" height="458" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<defs><marker id="mblue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mviolet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="mgreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="morange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mdark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="mgrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="mtext" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="mred" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="130.0" y1="339.1" x2="560.0" y2="339.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="130.0" y1="278.3" x2="560.0" y2="278.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="130.0" y1="156.5" x2="560.0" y2="156.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="130.0" y1="95.7" x2="560.0" y2="95.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="216.0" y1="400.0" x2="216.0" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="302.0" y1="400.0" x2="302.0" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="474.0" y1="400.0" x2="474.0" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="560.0" y1="400.0" x2="560.0" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="130.0" y1="217.4" x2="560.0" y2="217.4" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="388.0" y1="400.0" x2="388.0" y2="50.0" stroke="#9ca3af" stroke-width="1.2"/>
+<line x1="284.8" y1="34.8" x2="491.2" y2="400.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="3 5"/>
+<line x1="388.0" y1="217.4" x2="517.0" y2="95.7" stroke="#2563eb" stroke-width="3" marker-end="url(#mblue)"/>
+<line x1="388.0" y1="217.4" x2="173.0" y2="187.0" stroke="#ea580c" stroke-width="3" marker-end="url(#morange)"/>
+<line x1="388.0" y1="217.4" x2="302.0" y2="65.2" stroke="#6b7280" stroke-width="2.5" stroke-dasharray="7 4" marker-end="url(#mgrey)"/>
+<line x1="388.0" y1="217.4" x2="474.0" y2="369.6" stroke="#059669" stroke-width="3.5" marker-end="url(#mgreen)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="521.3" y="89.6" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">F₁ (300 ; 400)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="147.2" y="177.8" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">F₂ (−500 ; 100)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="297.7" y="59.1" font-size="13" fill="#6b7280" text-anchor="end" font-weight="bold">F₁ + F₂</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.4" y="363.5" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">F₃ (200 ; −500)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.9" y="229.6" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">anneau</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="440.0" font-size="13" fill="#374151" text-anchor="middle">Quadrillage : une case = 200 N.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="150.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">F₁ + F₂ + F₃ = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="175.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">F₃ = (200 ; −500)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="200.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">‖F₃‖ ≈ 538,5 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="240.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">crochet : direction (2 ; −5)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="265.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">det = 200 × (−5) − (−500) × 2 = 0</text>
+</svg>

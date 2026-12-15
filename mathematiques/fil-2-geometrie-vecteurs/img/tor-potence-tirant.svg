@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : potence murale, poutre OB de 1 m articulée en O sur le mur, tirant BC vers C(0 ; 0,75) m ; charge 600 N en B ; le PFS donne la tension du tirant T = 1 000 N (direction (−0,8 ; 0,6)) et la réaction de l&#x27;articulation en O : (800 ; 0) N, horizontale</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<defs><marker id="mblue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mviolet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="mgreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="morange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mdark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="mgrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="mtext" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="mred" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="154.7" y="53.3" width="32.0" height="306.7" fill="#e5e7eb" stroke="#6b7280"/>
+<line x1="186.7" y1="280.0" x2="453.3" y2="280.0" stroke="#2563eb" stroke-width="10" stroke-linecap="round"/>
+<line x1="453.3" y1="280.0" x2="186.7" y2="80.0" stroke="#6b7280" stroke-width="4" stroke-linecap="round"/>
+<line x1="453.3" y1="280.0" x2="453.3" y2="376.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#mred)"/>
+<line x1="453.3" y1="280.0" x2="376.5" y2="222.4" stroke="#ea580c" stroke-width="3.5" marker-end="url(#morange)"/>
+<line x1="186.7" y1="280.0" x2="264.0" y2="280.0" stroke="#059669" stroke-width="3.5" marker-end="url(#mgreen)"/>
+<circle cx="186.7" cy="280.0" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="178.7" y="304.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">O</text>
+<circle cx="453.3" cy="280.0" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="463.3" y="300.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<circle cx="186.7" cy="80.0" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.7" y="74.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">C(0 ; 0,75)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="461.3" y="354.7" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">600 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="362.7" y="205.3" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">T = 1 000 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="218.7" y="301.3" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">800 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="301.3" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">1 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="293.3" y="146.7" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">tirant</text>
+<line x1="116.0" y1="400.0" x2="534.0" y2="400.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="120.0" y1="404.0" x2="120.0" y2="28.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="536.0" y="405.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">x (m)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="128.0" y="34.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">y (m)</text>
+<line x1="186.7" y1="397.0" x2="186.7" y2="403.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="186.7" y="418.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="320.0" y1="397.0" x2="320.0" y2="403.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="418.0" font-size="12" fill="#374151" text-anchor="middle">0,5</text>
+<line x1="453.3" y1="397.0" x2="453.3" y2="403.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="453.3" y="418.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="117.0" y1="280.0" x2="123.0" y2="280.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="114.0" y="284.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="117.0" y1="146.7" x2="123.0" y2="146.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="114.0" y="150.7" font-size="12" fill="#374151" text-anchor="end">0,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="140.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">moments en O :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="163.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">1 × 0,6 T − 1 × 600 = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="193.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">T = 1 000 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="230.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">X − 0,8 T = 0 : X = 800 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="255.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">Y + 0,6 T − 600 = 0 : Y = 0</text>
+</svg>

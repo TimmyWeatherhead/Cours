@@ -293,7 +293,65 @@ Les trois réactions sont des **fonctions affines** de $x$ : on les trace.
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Inverse 2 × 2
+## Exercice 1 — Les réactions d'une poutre sur deux appuis
+
+**Difficulté : 1/5**
+
+Une poutre de 2 m repose sur deux appuis : $A$ en $x = 0$ et $B$ en $x = 2$ m. Une charge de 600 N s'exerce en $x = 1{,}5$ m. L'équilibre des forces et celui des moments autour de $A$ donnent le système :
+
+$$\begin{cases} R_A + R_B = 600 \\ 2\,R_B = 900 \end{cases}$$
+
+1. Écrire ce système sous la forme $A\,\vec{x} = \vec{b}$ et calculer $\det A$.
+2. Le système a-t-il une seule solution ? Calculer $R_A$ et $R_B$.
+
+**Solution**
+
+1. **Forme matricielle.** $A = \begin{pmatrix} 1 & 1 \\ 0 & 2 \end{pmatrix}$, $\vec{x} = \begin{pmatrix} R_A \\ R_B \end{pmatrix}$, $\vec{b} = \begin{pmatrix} 600 \\ 900 \end{pmatrix}$ et $\det A = 1 \times 2 - 1 \times 0 = 2$.
+2. **Solution.** $\det A \neq 0$ : une seule solution. La seconde ligne donne $R_B = 450$ N, puis la première $R_A = 600 - 450 = 150$ N.
+
+::: demonstration
+
+**Données.** $R_A + R_B = 600$ ; $2\,R_B = 900$.
+
+**On cherche.** $\det A$, puis $R_A$ et $R_B$.
+
+**Raisonnement.** Démonstration directe : le déterminant non nul garantit une solution unique ; le système triangulaire se résout en remontant.
+
+**Étape 1.** Le déterminant d'une matrice $2 \times 2$ est le produit de la diagonale moins celui de l'autre diagonale : $1 \times 2 - 1 \times 0 = 2$.
+
+**Étape 2.** La matrice est triangulaire : la dernière équation ne contient que $R_B$, d'où $R_B = 900 / 2 = 450$.
+
+**Étape 3.** On remonte dans la première équation : $R_A = 600 - 450 = 150$.
+
+**Conclusion.** L'appui $A$ porte 150 N et l'appui $B$ porte 450 N : l'appui le plus proche de la charge en porte le plus.
+
+:::
+
+```python run
+LOAD = 600          # N
+LOAD_POSITION = 1.5 # m
+SPAN = 2            # m
+
+matrix = ((1, 1), (0, SPAN))
+rhs = (LOAD, LOAD * LOAD_POSITION)
+det = matrix[0][0] * matrix[1][1] - matrix[0][1] * matrix[1][0]
+reaction_b = rhs[1] / matrix[1][1]
+reaction_a = rhs[0] - reaction_b
+print(f"det A = {det}")
+print(f"RA = {reaction_a:g} N ; RB = {reaction_b:g} N")
+```
+
+![Exercice 1 : poutre de 2 m posée sur deux appuis A (x = 0) et B (x = 2 m), charge de 600 N à x = 1,5 m ; l'équilibre donne RA + RB = 600 et 2 RB = 900, d'où RA = 150 N et RB = 450 N, flèches de longueur proportionnelle aux forces](img/algebre-lineaire-poutre.svg)
+
+**Sur le graphe.**
+
+- **Charge.** La flèche rouge de 600 N appuie aux trois quarts de la poutre.
+- **Réactions.** La flèche verte en $B$ est trois fois plus longue que la bleue en $A$.
+- **Interprétation.** Les deux réactions s'additionnent pour porter la charge, et la plus grande est du côté de la charge.
+
+## Exercice 2 — Inverse 2 × 2
+
+**Difficulté : 2/5**
 
 Résoudre $\begin{cases} 3x + y = 10 \\ 2x + y = 7 \end{cases}$ avec la matrice inverse.
 
@@ -356,7 +414,9 @@ print(f"det = {det} ; x = {x:.0f} ; y = {y:.0f}")
 - **Intersection.** La solution est le point commun aux deux droites, $(3 \,; 1)$.
 - **Interprétation.** Le déterminant non nul se voit : les pentes diffèrent, les droites se coupent en un seul point.
 
-## Exercice 2 — Diagonaliser pour calculer une puissance
+## Exercice 3 — Diagonaliser pour calculer une puissance
+
+**Difficulté : 3/5**
 
 Soit $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$. Diagonaliser $A$, puis calculer $A^5$.
 
@@ -429,7 +489,182 @@ print("A⁵ =", P)
 - **Diagonales.** Le grand axe est sur $(1 \,; 1)$, à la distance 3 ($\lambda = 3$) ; le petit axe sur $(1 \,; -1)$, à la distance 1 ($\lambda = 1$).
 - **Interprétation.** Appliquer $A$ cinq fois multiplie le grand axe par $3^5 = 243$ et laisse le petit à 1 : c'est $D^5$.
 
-## Exercice 3 — Contraintes principales dans un arbre (exercice pivot : RDM)
+## Exercice 4 — Charger trois machines à plein
+
+**Difficulté : 3/5**
+
+Un atelier fabrique trois pièces $P_1$, $P_2$ et $P_3$, en quantités $a$, $b$ et $c$. Chaque pièce passe sur un tour, une fraiseuse et une perceuse, avec les durées suivantes, en heures :
+
+| Machine | $P_1$ | $P_2$ | $P_3$ | Heures disponibles |
+|---|---|---|---|---|
+| Tour | 2 | 1 | 1 | 40 |
+| Fraiseuse | 1 | 3 | 1 | 50 |
+| Perceuse | 1 | 1 | 2 | 40 |
+
+On veut occuper les trois machines à plein, sans heure perdue.
+
+1. Écrire le système, puis calculer le déterminant de sa matrice.
+2. Résoudre le système par le pivot de Gauss.
+3. Vérifier le résultat machine par machine.
+
+**Solution**
+
+1. **Système.** $2a + b + c = 40$, $a + 3b + c = 50$ et $a + b + 2c = 40$. Le déterminant vaut 7 : une seule solution.
+2. **Pivot.** On trouve $c = 10$, puis $b = 10$ et $a = 10$.
+3. **Vérification.** Tour : $20 + 10 + 10 = 40$ h ; fraiseuse : $10 + 30 + 10 = 50$ h ; perceuse : $10 + 10 + 20 = 40$ h.
+
+::: demonstration
+
+**Données.** $2a + b + c = 40$ ; $a + 3b + c = 50$ ; $a + b + 2c = 40$.
+
+**On cherche.** Le déterminant de la matrice du système, puis $(a \,; b \,; c)$.
+
+**Raisonnement.** Démonstration directe : développement du déterminant selon la première ligne, puis pivot de Gauss et remontée.
+
+**Étape 1.** On développe selon la première ligne :
+
+$$\det A = 2\,(3 \times 2 - 1 \times 1) - 1\,(1 \times 2 - 1 \times 1) + 1\,(1 \times 1 - 3 \times 1) = 10 - 1 - 2 = 7$$
+
+**Étape 2.**
+
+:::: calcul Pivot de Gauss
+- [3] On place la perceuse en tête pour avoir un pivot égal à 1 : $a + b + 2c = 40$.
+- [4] On retire cette ligne à la fraiseuse : $2b - c = 10$ ; on retire deux fois cette ligne au tour : $-b - 3c = -40$.
+- [4] On ajoute la moitié de $2b - c = 10$ à $-b - 3c = -40$ : $-3{,}5\,c = -35$, donc $c = 10$.
+- [1] On remonte : $2b = 10 + 10$, donc $b = 10$, puis $a = 40 - 10 - 20$, d'où :
+
+  $$(a \,; b \,; c) = (10 \,; 10 \,; 10)$$
+
+::::
+
+**Conclusion.** Le déterminant vaut 7, la solution est unique : 10 pièces de chaque sorte occupent exactement les trois machines.
+
+:::
+
+```python run
+TIMES = ((2, 1, 1), (1, 3, 1), (1, 1, 2))   # hours per part, rows = machines
+HOURS = (40, 50, 40)                          # available hours
+MACHINES = ("tour", "fraiseuse", "perceuse")
+
+
+def det3(m):
+    """Determinant of a 3 x 3 matrix by the first row."""
+    return (m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1])
+            - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0])
+            + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0]))
+
+
+def gauss(m, b):
+    """Solve m x = b by Gaussian elimination with partial pivoting."""
+    rows = [list(row) + [value] for row, value in zip(m, b)]
+    n = len(rows)
+    for col in range(n):
+        pivot = max(range(col, n), key=lambda r: abs(rows[r][col]))
+        rows[col], rows[pivot] = rows[pivot], rows[col]
+        for r in range(col + 1, n):
+            factor = rows[r][col] / rows[col][col]
+            rows[r] = [x - factor * y for x, y in zip(rows[r], rows[col])]
+    x = [0.0] * n
+    for r in reversed(range(n)):
+        x[r] = (rows[r][n] - sum(rows[r][k] * x[k] for k in range(r + 1, n))) / rows[r][r]
+    return x
+
+
+print(f"det = {det3(TIMES)}")
+quantities = gauss(TIMES, HOURS)
+print("(a ; b ; c) =", " ; ".join(f"{q:g}" for q in quantities))
+for name, row in zip(MACHINES, TIMES):
+    print(f"{name} : {sum(t * q for t, q in zip(row, quantities)):g} h")
+```
+
+![Exercice 4 : heures occupées sur chaque machine par 10 pièces P1 (bleu), 10 pièces P2 (orange) et 10 pièces P3 (vert) ; tour 20 + 10 + 10 = 40 h, fraiseuse 10 + 30 + 10 = 50 h, perceuse 10 + 10 + 20 = 40 h : les trois machines sont occupées à plein](img/algebre-lineaire-machines.svg)
+
+**Sur le graphe.**
+
+- **Barres.** Chaque barre empile les heures prises par les trois pièces sur une machine.
+- **Sommets.** Les hauteurs atteignent exactement 40 h, 50 h et 40 h, les heures disponibles.
+- **Interprétation.** Le déterminant non nul garantit que ce plan de charge est le seul qui remplit les trois machines.
+
+## Exercice 5 — La disponibilité d'une machine à long terme
+
+**Difficulté : 4/5**
+
+Chaque matin, une presse est soit en marche, soit en panne. Si elle marche, elle marche encore le lendemain avec la probabilité 0,9. Si elle est en panne, elle est réparée dans la journée avec la probabilité 0,5. On note $p_n$ et $q_n$ les probabilités de marche et de panne le jour $n$. On a alors :
+
+$$\begin{pmatrix} p_{n+1} \\ q_{n+1} \end{pmatrix} = M \begin{pmatrix} p_n \\ q_n \end{pmatrix} \quad \text{avec} \quad M = \begin{pmatrix} 0{,}9 & 0{,}5 \\ 0{,}1 & 0{,}5 \end{pmatrix}$$
+
+Le jour 0, la presse sort de révision : $p_0 = 1$ et $q_0 = 0$.
+
+1. Calculer les valeurs propres de $M$.
+2. Trouver un vecteur propre pour chacune.
+3. Décomposer $(1 \,; 0)$ sur ces vecteurs propres et en déduire $p_n$.
+4. Quelle est la disponibilité de la presse à long terme ?
+
+**Solution**
+
+1. **Valeurs propres.** $\det(M - \lambda I) = \lambda^2 - 1{,}4\,\lambda + 0{,}4 = (\lambda - 1)(\lambda - 0{,}4)$ : $\lambda_1 = 1$ et $\lambda_2 = 0{,}4$.
+2. **Vecteurs propres.** $\vec{v}_1 = (5 \,; 1)$ pour 1 et $\vec{v}_2 = (1 \,; -1)$ pour 0,4.
+3. **Décomposition.** $(1 \,; 0) = \tfrac{1}{6}\,\vec{v}_1 + \tfrac{1}{6}\,\vec{v}_2$, donc $p_n = 5/6 + (1/6) \times 0{,}4^n$ : 1 ; 0,9 ; 0,86 ; 0,844…
+4. **Long terme.** $0{,}4^n$ tend vers 0 : $p_n$ tend vers $5/6 \approx 0{,}833$, soit une disponibilité d'environ 83,3 %.
+
+::: demonstration
+
+**Données.** $M = \begin{pmatrix} 0{,}9 & 0{,}5 \\ 0{,}1 & 0{,}5 \end{pmatrix}$ ; $(p_0 \,; q_0) = (1 \,; 0)$.
+
+**On cherche.** Les éléments propres de $M$, puis l'expression de $p_n$ et sa limite.
+
+**Raisonnement.** Démonstration directe : polynôme caractéristique, vecteurs propres, puis décomposition du vecteur initial sur la base propre.
+
+**Étape 1.** Le polynôme caractéristique d'une matrice $2 \times 2$ vaut $\lambda^2 - (\text{trace})\,\lambda + \det$. Ici la trace vaut 1,4 et le déterminant $0{,}45 - 0{,}05 = 0{,}4$ :
+
+$$\lambda^2 - 1{,}4\,\lambda + 0{,}4 = (\lambda - 1)(\lambda - 0{,}4)$$
+
+**Étape 2.** Pour $\lambda = 1$, la première ligne de $M - I$ donne $-0{,}1\,x + 0{,}5\,y = 0$, soit $x = 5y$ : $\vec{v}_1 = (5 \,; 1)$. Pour $\lambda = 0{,}4$, elle donne $0{,}5\,x + 0{,}5\,y = 0$ : $\vec{v}_2 = (1 \,; -1)$.
+
+**Étape 3.**
+
+:::: calcul Décomposer puis itérer
+- [3] On cherche $\alpha$ et $\beta$ avec $\alpha\,(5 \,; 1) + \beta\,(1 \,; -1) = (1 \,; 0)$ : la seconde cote donne $\alpha = \beta$, la première $6\alpha = 1$.
+- [4] Donc $\alpha = \beta = 1/6$. Appliquer $M$ multiplie $\vec{v}_1$ par 1 et $\vec{v}_2$ par 0,4 : après $n$ jours, $(p_n \,; q_n) = \tfrac{1}{6}\,\vec{v}_1 + \tfrac{1}{6} \times 0{,}4^n\,\vec{v}_2$.
+- [1] La première cote donne :
+
+  $$p_n = \frac{5}{6} + \frac{1}{6} \times 0{,}4^n$$
+
+::::
+
+**Étape 4.** Comme $0 < 0{,}4 < 1$, $0{,}4^n$ tend vers 0 et $p_n$ tend vers $5/6$.
+
+**Conclusion.** La presse marche environ 83,3 % des jours à long terme ; l'écart à cette valeur est divisé par 2,5 chaque jour.
+
+:::
+
+```python run
+MATRIX = ((0.9, 0.5), (0.1, 0.5))
+START = (1.0, 0.0)
+DAYS = 8
+
+state = START
+for day in range(DAYS + 1):
+    print(f"jour {day} : p = {state[0]:.4f}".replace(".", ","))
+    state = (MATRIX[0][0] * state[0] + MATRIX[0][1] * state[1],
+             MATRIX[1][0] * state[0] + MATRIX[1][1] * state[1])
+trace = MATRIX[0][0] + MATRIX[1][1]
+det = MATRIX[0][0] * MATRIX[1][1] - MATRIX[0][1] * MATRIX[1][0]
+print(f"trace {trace:.1f}, det {det:.1f}".replace(".", ","))
+print(f"limite 5/6 = {5 / 6:.3f}".replace(".", ","))
+```
+
+![Exercice 5 : probabilité pₙ que la machine marche le jour n, partant de p₀ = 1 ; pₙ = 5/6 + (1/6) × 0,4ⁿ : 1 ; 0,9 ; 0,86 ; 0,844 ; 0,8376… ; la suite tend vers 5/6 ≈ 0,833, la disponibilité à long terme (valeur propre 1), l'écart fond d'un facteur 0,4 par jour (seconde valeur propre)](img/algebre-lineaire-disponibilite.svg)
+
+**Sur le graphe.**
+
+- **Points bleus.** La probabilité de marche part de 1 et descend jour après jour.
+- **Pointillés verts.** Elle se rapproche de 5/6 sans jamais passer dessous.
+- **Interprétation.** La valeur propre 1 fixe la limite ; la valeur propre 0,4 fixe la vitesse : en une semaine, l'écart est devenu négligeable.
+
+## Exercice 6 — Contraintes principales dans un arbre
+
+**Difficulté : 4/5**
 
 **Énoncé.** Un arbre de transmission est encastré à gauche. À son extrémité droite, une force $F$ le fait fléchir et un couple $C$ le tord. Au point M, à la surface de l'arbre près de l'encastrement, la RDM donne :
 
@@ -550,6 +785,103 @@ print(f"σ1 = {s1:.0f} MPa ; σ2 = {s2:.0f} MPa ; θ = {degrees(atan(1 / 3)):.1f
 
    C'est la raison d'être des contraintes principales : les critères de résistance de la RDM (Tresca, von Mises) se calculent à partir de $\sigma_1$ et $\sigma_2$, jamais à partir des valeurs lues dans le repère du dessin.
 
+## Exercice 7 — Étalonner un capteur de force (exercice pivot : métrologie)
+
+**Difficulté : 5/5**
+
+**Énoncé.** On étalonne un capteur de force en lui appliquant quatre charges connues $F$ et en relevant sa tension $U$ :
+
+| $F$ (kN) | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| $U$ (mV) | 0,1 | 2,0 | 4,1 | 5,8 |
+
+On cherche un modèle $U = a\,F + b$. Le cahier des charges exige qu'aucune mesure ne s'écarte de plus de 0,15 mV de la droite d'étalonnage.
+
+![Exercice 7, les mesures d'étalonnage du capteur de force (schéma) : charges F = 0, 1, 2, 3 kN, tensions mesurées U = 0,1 ; 2,0 ; 4,1 ; 5,8 mV ; les quatre points ne sont pas exactement alignés : le système de 4 équations à 2 inconnues a, b n'a pas de solution exacte](img/algebre-lineaire-etalonnage.svg)
+
+**Rappel.** La [droite des moindres carrés](../fil-5-algorithmique/moindres-carres.md) est celle qui rend la plus petite possible la somme des carrés des résidus ; elle passe par le point moyen. La [moyenne](../fil-4-statistiques/statistiques-descriptives.md) d'une série est la somme des valeurs divisée par leur nombre.
+
+1. Écrire les quatre équations $a\,F_i + b = U_i$ sous la forme $A\,\vec{x} = \vec{b}$, avec $A$ de taille $4 \times 2$. Pourquoi ce système n'a-t-il pas de solution exacte ?
+2. Les moindres carrés reviennent à résoudre $A^{\mathsf{T}}A\,\vec{x} = A^{\mathsf{T}}\vec{b}$. Calculer $A^{\mathsf{T}}A$ et $A^{\mathsf{T}}\vec{b}$.
+3. Résoudre ce système $2 \times 2$ et vérifier que la droite passe par le point moyen.
+4. Calculer les résidus. Le capteur est-il conforme ? Quelle force correspond à une mesure de 3,0 mV ?
+
+**Solution**
+
+1. **Système.** $A = \begin{pmatrix} 0 & 1 \\ 1 & 1 \\ 2 & 1 \\ 3 & 1 \end{pmatrix}$, $\vec{x} = (a \,; b)$, $\vec{b} = (0{,}1 \,; 2{,}0 \,; 4{,}1 \,; 5{,}8)$. Les deux premières équations imposent $b = 0{,}1$ et $a = 1{,}9$, ce qui donne $3{,}9$ au lieu de $4{,}1$ pour la troisième : pas de solution exacte.
+2. **Équations normales.** $A^{\mathsf{T}}A = \begin{pmatrix} 14 & 6 \\ 6 & 4 \end{pmatrix}$ et $A^{\mathsf{T}}\vec{b} = (27{,}6 \,; 12)$.
+3. **Droite.** Le déterminant vaut 20 ; on trouve $a = 1{,}92$ mV/kN et $b = 0{,}12$ mV. Au point moyen $(1{,}5 \,; 3)$ : $1{,}92 \times 1{,}5 + 0{,}12 = 3$.
+4. **Conformité.** Les résidus valent $-0{,}02$ ; $-0{,}04$ ; $+0{,}14$ ; $-0{,}08$ mV : le plus grand, 0,14 mV, reste sous 0,15 mV. Une mesure de 3,0 mV correspond à $F = (3{,}0 - 0{,}12) / 1{,}92 = 1{,}5$ kN.
+
+::: demonstration
+
+**Données.** Points $(0 \,; 0{,}1)$, $(1 \,; 2{,}0)$, $(2 \,; 4{,}1)$, $(3 \,; 5{,}8)$ ; modèle $U = a\,F + b$ ; écart admis 0,15 mV.
+
+**On cherche.** $a$ et $b$ par les moindres carrés, les résidus, puis la force qui correspond à 3,0 mV.
+
+**Raisonnement.** Démonstration directe : produit de matrices, inverse d'une matrice $2 \times 2$, puis calcul des résidus.
+
+**Étape 1, les produits.** Chaque coefficient de $A^{\mathsf{T}}A$ est une somme sur les quatre mesures : $\sum F_i^2 = 0 + 1 + 4 + 9 = 14$, $\sum F_i = 6$ et le nombre de mesures vaut 4. De même, $\sum F_i U_i = 0 + 2{,}0 + 8{,}2 + 17{,}4 = 27{,}6$ et $\sum U_i = 12$.
+
+**Étape 2, la résolution.**
+
+:::: calcul Résoudre les équations normales
+- [3] Le déterminant vaut $14 \times 4 - 6 \times 6 = 20$, non nul : la solution est unique.
+- [4] Avec l'inverse d'une matrice $2 \times 2$ : $a = (4 \times 27{,}6 - 6 \times 12) / 20 = 38{,}4 / 20 = 1{,}92$.
+- [4] De même : $b = (14 \times 12 - 6 \times 27{,}6) / 20 = 2{,}4 / 20 = 0{,}12$.
+- [1] La droite d'étalonnage est donc :
+
+  $$U = 1{,}92\,F + 0{,}12$$
+
+::::
+
+**Étape 3, le point moyen.** Les moyennes valent $\bar{F} = 6 / 4 = 1{,}5$ et $\bar{U} = 12 / 4 = 3$. La seconde équation normale, divisée par 4, s'écrit $1{,}5\,a + b = 3$ : la droite passe toujours par le point moyen.
+
+**Étape 4, les résidus.** On calcule $U_i - (1{,}92\,F_i + 0{,}12)$ : $0{,}1 - 0{,}12 = -0{,}02$, $2{,}0 - 2{,}04 = -0{,}04$, $4{,}1 - 3{,}96 = 0{,}14$ et $5{,}8 - 5{,}88 = -0{,}08$. Leur somme est nulle, comme toujours avec les moindres carrés.
+
+**Conclusion.** La droite $U = 1{,}92\,F + 0{,}12$ s'écarte d'au plus 0,14 mV des mesures : le capteur est conforme, et 3,0 mV correspondent à 1,5 kN.
+
+:::
+
+```python run
+FORCES = (0, 1, 2, 3)              # kN
+VOLTAGES = (0.1, 2.0, 4.1, 5.8)    # mV
+MAX_RESIDUAL = 0.15                # mV
+READING = 3.0                      # mV
+
+
+def fr(value, digits=2):
+    """Number with a French decimal comma."""
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+s_ff = sum(f * f for f in FORCES)
+s_f = sum(FORCES)
+n = len(FORCES)
+s_fu = sum(f * u for f, u in zip(FORCES, VOLTAGES))
+s_u = sum(VOLTAGES)
+det = s_ff * n - s_f * s_f
+slope = (n * s_fu - s_f * s_u) / det
+offset = (s_ff * s_u - s_f * s_fu) / det
+residuals = [u - (slope * f + offset) for f, u in zip(FORCES, VOLTAGES)]
+worst = max(abs(r) for r in residuals)
+print(f"AᵀA = ({s_ff} {s_f} ; {s_f} {n}) ; Aᵀb = ({fr(s_fu, 1)} ; {fr(s_u, 1)}) ; det = {det}")
+print(f"U = {fr(slope)} F + {fr(offset)}")
+print("résidus :", " ; ".join(fr(r) for r in residuals), "mV")
+print(f"plus grand résidu {fr(worst)} mV ->", "conforme" if worst <= MAX_RESIDUAL else "non conforme")
+print(f"{fr(READING, 1)} mV -> F = {fr((READING - offset) / slope)} kN")
+```
+
+![Exercice 7, résultats à l'échelle : droite des moindres carrés U = 1,92 F + 0,12 obtenue en résolvant AᵀA (a ; b) = Aᵀb avec AᵀA = (14 6 ; 6 4) et Aᵀb = (27,6 ; 12) ; elle passe par le point moyen (1,5 ; 3) ; résidus −0,02 ; −0,04 ; +0,14 ; −0,08 mV (traits rouges), le plus grand vaut 0,14 mV](img/algebre-lineaire-etalonnage-graphe.svg)
+
+**Sur le graphe.**
+
+- **Droite.** La droite violette passe au milieu des quatre points, par le point moyen vert.
+- **Résidus.** Les écarts verticaux sont si petits qu'on les distingue à peine ; le plus grand, +0,14 mV, est au point $F = 2$ kN.
+- **Interprétation.** Le capteur est presque parfaitement linéaire : la droite suffit pour convertir une tension en force.
+
+**Décision : on accepte le capteur et on programme la conversion F = (U − 0,12) / 1,92 dans l'automate, avec un contrôle d'étalonnage à refaire si un résidu dépasse 0,15 mV.**
+
 # Ce qu'il faut retenir
 
 - Une matrice transforme des vecteurs ; un système d'équations s'écrit :
@@ -570,11 +902,13 @@ print(f"σ1 = {s1:.0f} MPa ; σ2 = {s2:.0f} MPa ; θ = {degrees(atan(1 / 3)):.1f
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Mettre un équilibre en équations | PFS : forces, puis moments autour de chaque axe | Exemple travaillé |
-| Savoir si un système a une solution unique | $\det A \ne 0$ | Exemple travaillé |
-| Résoudre un système 3 × 3 | pivot de Gauss, puis remonter | Exemple travaillé |
-| Résoudre un système 2 × 2 | $\vec{x} = A^{-1}\vec{b}$ | Exercice 1 |
-| Calculer une puissance $A^n$ | $P\,D^n\,P^{-1}$ | Exercice 2 |
-| Trouver les contraintes principales | valeurs et vecteurs propres de $\sigma$ | Exercice 3 |
+| Savoir si un système a une solution unique | $\det A \ne 0$ | Exemple travaillé, Exercice 1 |
+| Résoudre un système 3 × 3 | pivot de Gauss, puis remonter | Exemple travaillé, Exercice 4 |
+| Résoudre un système 2 × 2 | $\vec{x} = A^{-1}\vec{b}$ | Exercice 2 |
+| Calculer une puissance $A^n$ | $P\,D^n\,P^{-1}$ | Exercice 3 |
+| Trouver un état limite | vecteur propre de la valeur propre 1 | Exercice 5 |
+| Ajuster une droite à des mesures | $A^{\mathsf{T}}A\,\vec{x} = A^{\mathsf{T}}\vec{b}$ | Exercice 7 |
+| Trouver les contraintes principales | valeurs et vecteurs propres de $\sigma$ | Exercice 6 |
 
 # Ressources et liens
 

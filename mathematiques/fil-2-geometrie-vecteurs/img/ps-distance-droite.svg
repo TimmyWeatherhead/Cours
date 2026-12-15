@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : arête de la pièce, droite passant par O de vecteur unitaire e = (0,6 ; 0,8) ; centre du trou P(50 ; 20) ; projection OH = OP · e = 46 mm, pied H(27,6 ; 36,8) ; distance PH = √(2 900 − 46²) = 28 mm, égale à OP · n avec n = (0,8 ; −0,6)</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<defs><marker id="mblue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mviolet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="mgreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="morange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mdark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="mgrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="mtext" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="mred" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="150.0" y1="317.1" x2="500.0" y2="317.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="150.0" y1="268.6" x2="500.0" y2="268.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="150.0" y1="220.0" x2="500.0" y2="220.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="150.0" y1="171.4" x2="500.0" y2="171.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="150.0" y1="122.9" x2="500.0" y2="122.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="150.0" y1="74.3" x2="500.0" y2="74.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="220.0" y1="390.0" x2="220.0" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="266.7" y1="390.0" x2="266.7" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="313.3" y1="390.0" x2="313.3" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="360.0" y1="390.0" x2="360.0" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="406.7" y1="390.0" x2="406.7" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="453.3" y1="390.0" x2="453.3" y2="50.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="159.3" y1="385.1" x2="383.3" y2="74.3" stroke="#1f2937" stroke-width="3" stroke-dasharray="1 0"/>
+<line x1="173.3" y1="365.7" x2="201.3" y2="326.9" stroke="#2563eb" stroke-width="3" marker-end="url(#mblue)"/>
+<line x1="173.3" y1="365.7" x2="406.7" y2="268.6" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#mviolet)"/>
+<line x1="406.7" y1="268.6" x2="302.1" y2="187.0" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="7 4"/>
+<circle cx="173.3" cy="365.7" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165.3" y="383.7" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">O</text>
+<circle cx="406.7" cy="268.6" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="416.7" y="286.6" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">P(50 ; 20)</text>
+<circle cx="302.1" cy="187.0" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="292.1" y="179.0" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">H(27,6 ; 36,8)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.7" y="351.1" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">e = (0,6 ; 0,8)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="215.1" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">PH = 28 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="313.3" y="113.1" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">arête</text>
+<line x1="146.0" y1="390.0" x2="514.0" y2="390.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="150.0" y1="394.0" x2="150.0" y2="38.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="516.0" y="395.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">x (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="158.0" y="44.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">y (mm)</text>
+<line x1="220.0" y1="387.0" x2="220.0" y2="393.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="408.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="266.7" y1="387.0" x2="266.7" y2="393.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="266.7" y="408.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<line x1="313.3" y1="387.0" x2="313.3" y2="393.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="313.3" y="408.0" font-size="12" fill="#374151" text-anchor="middle">30</text>
+<line x1="360.0" y1="387.0" x2="360.0" y2="393.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="408.0" font-size="12" fill="#374151" text-anchor="middle">40</text>
+<line x1="406.7" y1="387.0" x2="406.7" y2="393.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="406.7" y="408.0" font-size="12" fill="#374151" text-anchor="middle">50</text>
+<line x1="453.3" y1="387.0" x2="453.3" y2="393.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="453.3" y="408.0" font-size="12" fill="#374151" text-anchor="middle">60</text>
+<line x1="147.0" y1="317.1" x2="153.0" y2="317.1" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="144.0" y="321.1" font-size="12" fill="#374151" text-anchor="end">10</text>
+<line x1="147.0" y1="268.6" x2="153.0" y2="268.6" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="144.0" y="272.6" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="147.0" y1="220.0" x2="153.0" y2="220.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="144.0" y="224.0" font-size="12" fill="#374151" text-anchor="end">30</text>
+<line x1="147.0" y1="171.4" x2="153.0" y2="171.4" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="144.0" y="175.4" font-size="12" fill="#374151" text-anchor="end">40</text>
+<line x1="147.0" y1="122.9" x2="153.0" y2="122.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="144.0" y="126.9" font-size="12" fill="#374151" text-anchor="end">50</text>
+<line x1="147.0" y1="74.3" x2="153.0" y2="74.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="144.0" y="78.3" font-size="12" fill="#374151" text-anchor="end">60</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="150.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">OH = OP · e = 30 + 16 = 46</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="175.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">PH² = OP² − OH² = 2 900 − 2 116</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="200.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">PH = √784 = 28 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="240.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">contrôle : OP · n = 40 − 12 = 28</text>
+</svg>
