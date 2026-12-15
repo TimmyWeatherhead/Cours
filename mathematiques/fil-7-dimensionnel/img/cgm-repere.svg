@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" width="880" height="460" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : vue de bout des sections de l&#x27;alésage 2 à z = 430, 440 et 450 mm ; l&#x27;axe B passe en x = 0,043 ; 0,044 ; 0,045 ; écarts des centres à B : 0,020 ; 0,030 ; 0,025 mm ; zone de rayon 0,04 autour de B ; depuis l&#x27;axe de la machine, la section 2 serait à 0,070 mm, hors de la zone</title>
+<rect x="1" y="1" width="878" height="458" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : les écarts se mesurent depuis l&#x27;axe B</text>
+<line x1="192.0" y1="252.0" x2="208.0" y2="268.0" stroke="#6b7280" stroke-width="2"/>
+<line x1="192.0" y1="268.0" x2="208.0" y2="252.0" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="286.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">axe z machine</text>
+<circle cx="200" cy="260" r="160.0" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="376.0" cy="260" r="160.0" fill="#7c3aed" fill-opacity="0.08" stroke="#7c3aed" stroke-width="2"/>
+<line x1="367.0" y1="255.0" x2="377.0" y2="265.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="367.0" y1="265.0" x2="377.0" y2="255.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="371.0" y1="255.0" x2="381.0" y2="265.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="371.0" y1="265.0" x2="381.0" y2="255.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="375.0" y1="255.0" x2="385.0" y2="265.0" stroke="#7c3aed" stroke-width="2"/>
+<line x1="375.0" y1="265.0" x2="385.0" y2="255.0" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="376.0" y="290.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">axe B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="544.0" y="150.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">zone Ø 0,08</text>
+<line x1="372.0" y1="260.0" x2="420.0" y2="196.0" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="420.0" cy="196.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="432.0" y="214.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">1 : e = 0,020</text>
+<line x1="376.0" y1="260.0" x2="472.0" y2="332.0" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="472.0" cy="332.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="482.0" y="350.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">2 : e = 0,030</text>
+<line x1="380.0" y1="260.0" x2="440.0" y2="180.0" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="440.0" cy="180.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="452.0" y="170.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">3 : e = 0,025</text>
+<line x1="200.0" y1="260.0" x2="472.0" y2="332.0" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="316.0" y="324.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">0,070 depuis la machine</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="110.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">axe B en x : 0,043 ; 0,044 ; 0,045</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="140.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">écarts à B : 0,020 ; 0,030 ; 0,025</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="170.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">2 e max = 0,060 ≤ 0,08</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="220.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">depuis l&#x27;axe machine :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="244.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">0,070 &gt; rayon 0,04</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="440.0" font-size="12" fill="#6b7280" text-anchor="middle">vue de bout, écarts très agrandis (z = 430, 440, 450 mm)</text>
+</svg>

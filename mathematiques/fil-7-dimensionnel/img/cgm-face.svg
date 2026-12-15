@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" width="880" height="460" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : face A de 100 × 60 mm palpée aux 4 coins ; hauteurs 0,004 ; 0,010 ; 0,002 ; 0,008 mm ; plan des moindres carrés à 0,007 sur le bord y = 0 et 0,005 sur le bord y = 60 ; écarts −0,003 ; +0,003 ; −0,003 ; +0,003 : face vrillée ; planéité 0,006 mm</title>
+<rect x="1" y="1" width="878" height="458" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : planéité de la face A sur quatre points</text>
+<rect x="90.0" y="90.0" width="400.0" height="240.0" fill="#6b7280" fill-opacity="0.12" stroke="#6b7280" stroke-width="2"/>
+<circle cx="90.0" cy="330.0" r="8" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="356.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">z = 0,004</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="374.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">écart −0,003</text>
+<circle cx="490.0" cy="330.0" r="8" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476.0" y="356.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">z = 0,010</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476.0" y="374.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">écart +0,003</text>
+<circle cx="490.0" cy="90.0" r="8" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476.0" y="60.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">z = 0,002</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476.0" y="78.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">écart −0,003</text>
+<circle cx="90.0" cy="90.0" r="8" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="60.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">z = 0,008</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="78.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">écart +0,003</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="202.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">face A, 100 × 60 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="224.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">plan : 0,007 en bas, 0,005 en haut</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="380.0" font-size="12" fill="#6b7280" text-anchor="middle">y = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="80.0" font-size="12" fill="#6b7280" text-anchor="middle">y = 60</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="655.0" y="110.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">les deux diagonales vues de côté</text>
+<line x1="540.0" y1="250.0" x2="770.0" y2="250.0" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="776.0" y="254.0" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">plan</text>
+<line x1="540.0" y1="304.0" x2="770.0" y2="196.0" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="540.0" y1="196.0" x2="770.0" y2="304.0" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="534.0" y="200.0" font-size="12" fill="#ea580c" text-anchor="end" font-weight="bold">+0,003</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="534.0" y="308.0" font-size="12" fill="#2563eb" text-anchor="end" font-weight="bold">−0,003</text>
+<line x1="800.0" y1="196.0" x2="800.0" y2="304.0" stroke="#1f2937" stroke-width="1.6" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="808.0" y="254.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">0,006</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="655.0" y="344.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">face vrillée : planéité 0,006 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="440.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">0,006 + 0,002 = 0,008 ≤ 0,01 : conformité prouvée sur ces 4 points</text>
+</svg>
