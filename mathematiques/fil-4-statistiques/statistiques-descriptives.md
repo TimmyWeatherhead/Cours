@@ -272,7 +272,72 @@ $$\sigma = \sqrt{\frac{0{,}0016}{5}} = \sqrt{0{,}00032} \approx 0{,}0179 \text{ 
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Une valeur aberrante
+## Exercice 1 — L'épaisseur de six plaques
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un contrôleur mesure l'épaisseur de six plaques découpées dans la même tôle, en mm : 2,03 · 2,00 · 1,98 · 2,01 · 2,05 · 1,99.
+
+1. Calculer l'épaisseur moyenne.
+2. Ranger les valeurs et donner la médiane.
+3. Calculer l'étendue.
+
+**Solution**
+
+1. **Moyenne.** La somme vaut 12,06 mm, et $12{,}06 / 6 = 2{,}01$ mm.
+2. **Médiane.** Rangées : 1,98 · 1,99 · **2,00** · **2,01** · 2,03 · 2,05. L'effectif est pair : la médiane est la moyenne des deux valeurs du milieu, 2,005 mm.
+3. **Étendue.** $2{,}05 - 1{,}98 = 0{,}07$ mm.
+
+::: demonstration
+
+**Données.** Six épaisseurs, en mm : 2,03 ; 2,00 ; 1,98 ; 2,01 ; 2,05 ; 1,99.
+
+**On cherche.** La moyenne $\bar{x}$, la médiane et l'étendue.
+
+**Raisonnement.** Démonstration directe : on applique les définitions de la moyenne, de la médiane et de l'étendue.
+
+**Étape 1, la moyenne.** On additionne les six mesures et on divise par 6 :
+
+$$\bar{x} = \frac{2{,}03 + 2{,}00 + 1{,}98 + 2{,}01 + 2{,}05 + 1{,}99}{6} = \frac{12{,}06}{6} = 2{,}01 \text{ mm}$$
+
+**Étape 2, la médiane.** On range : 1,98 ; 1,99 ; 2,00 ; 2,01 ; 2,03 ; 2,05. Comme $n = 6$ est pair, la médiane est la moyenne des valeurs de rangs 3 et 4 :
+
+$$\text{Me} = \frac{2{,}00 + 2{,}01}{2} = 2{,}005 \text{ mm}$$
+
+**Étape 3, l'étendue.** C'est l'écart entre la plus grande et la plus petite valeur :
+
+$$2{,}05 - 1{,}98 = 0{,}07 \text{ mm}$$
+
+**Conclusion.** Moyenne 2,01 mm, médiane 2,005 mm, étendue 0,07 mm.
+
+:::
+
+```python run
+from statistics import mean, median
+
+THICKNESSES = [2.03, 2.00, 1.98, 2.01, 2.05, 1.99]  # mm
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+print(f"rangées : {' ; '.join(fr(x) for x in sorted(THICKNESSES))}")
+print(f"moyenne {fr(mean(THICKNESSES))} mm ; médiane {fr(median(THICKNESSES), 3)} mm")
+print(f"étendue {fr(max(THICKNESSES) - min(THICKNESSES))} mm")
+```
+
+![Exercice 1 : les six épaisseurs de plaques, en mm, sur une droite graduée de 1,97 à 2,06 : 1,98 ; 1,99 ; 2,00 ; 2,01 ; 2,03 ; 2,05 ; moyenne 2,01 (trait violet) ; médiane 2,005 (pointillé orange) ; étendue 0,07 mm](img/desc-epaisseurs.svg)
+
+**Sur le graphe.**
+
+- **Points bleus.** Les six plaques, placées à leur épaisseur exacte.
+- **Médiane.** Le pointillé orange coupe la série en deux : trois plaques de chaque côté.
+- **Moyenne.** Le trait violet est un peu à droite de la médiane, tiré par la plaque de 2,05 mm.
+- **Interprétation.** Toutes les plaques tiennent dans une bande de 0,07 mm : la tôle est régulière.
+
+## Exercice 2 — Une valeur aberrante
+
+**Difficulté : 2/5**
 
 Une visseuse produit des couples de serrage mesurés (N·m) : 8,2 · 7,9 · 8,1 · 12,5 · 8,0.
 
@@ -330,7 +395,7 @@ from statistics import mean, median
 avec = [8.2, 7.9, 8.1, 12.5, 8.0]
 sans = [8.2, 7.9, 8.1, 8.0]
 for nom, x in (("avec 12,5", avec), ("sans 12,5", sans)):
-    print(f"{nom} : moyenne {mean(x):.2f}, médiane {median(x):.2f}, étendue {max(x) - min(x):.1f} N·m")
+    print(f"{nom} : moyenne {mean(x):.2f}, médiane {median(x):.2f}, étendue {max(x) - min(x):.1f} N·m".replace(".", ","))
 ```
 
 ![1. Les cinq couples sur une droite de 7,5 à 13 N·m : médiane 8,1, moyenne 8,94 tirée vers 12,5, étendue 4,6. 2. Les quatre couples restants, à l'échelle agrandie dix fois : moyenne et médiane confondues en 8,05, étendue 0,3](img/desc-graphe-ex1.svg)
@@ -342,7 +407,9 @@ for nom, x in (("avec 12,5", avec), ("sans 12,5", sans)):
 - **En bas.** Sans l'erreur, l'échelle est agrandie dix fois : moyenne et médiane tombent toutes deux en 8,05.
 - **Interprétation.** Une seule valeur aberrante suffit à fausser la moyenne, pas la médiane.
 
-## Exercice 2 — Vingt pièces regroupées en tableau
+## Exercice 3 — Vingt pièces regroupées en tableau
+
+**Difficulté : 3/5**
 
 On a mesuré 20 diamètres et regroupé les résultats :
 
@@ -384,7 +451,7 @@ m = sum(d * e for d, e in zip(diam, eff)) / n
 var = sum(e * (d - m) ** 2 for d, e in zip(diam, eff)) / n
 s = var ** 0.5
 dedans = sum(e for d, e in zip(diam, eff) if abs(d - m) <= s)
-print(f"n = {n}, moyenne = {m:.3f} mm, écart type = {s:.4f} mm")
+print(f"n = {n}, moyenne = {m:.3f} mm, écart type = {s:.4f} mm".replace(".", ","))
 print(f"entre x̄ − σ et x̄ + σ : {dedans} pièces sur {n} ({dedans / n:.0%})")
 ```
 
@@ -424,7 +491,7 @@ q1 = serie[math.ceil(n / 4) - 1]
 q3 = serie[math.ceil(3 * n / 4) - 1]
 mediane = (serie[n // 2 - 1] + serie[n // 2]) / 2
 print("effectifs cumulés :", [sum(eff[:k + 1]) for k in range(len(eff))])
-print(f"médiane {mediane:.2f} ; Q1 {q1:.2f} ; Q3 {q3:.2f} ; écart interquartile {q3 - q1:.2f} mm")
+print(f"médiane {mediane:.2f} ; Q1 {q1:.2f} ; Q3 {q3:.2f} ; écart interquartile {q3 - q1:.2f} mm".replace(".", ","))
 ```
 
 ![Histogramme des 20 diamètres de 24,97 à 25,03 mm, effectifs 1, 2, 4, 6, 4, 2, 1 ; moyenne = médiane = 25,00 ; bande de x̄ − σ = 24,9855 à x̄ + σ = 25,0145 contenant les trois barres vertes (14 pièces)](img/desc-graphe-ex2.svg)
@@ -436,7 +503,154 @@ print(f"médiane {mediane:.2f} ; Q1 {q1:.2f} ; Q3 {q3:.2f} ; écart interquartil
 - **Bande orange.** De $\bar{x} - \sigma$ à $\bar{x} + \sigma$, elle contient trois barres vertes : 14 pièces sur 20, soit 70 %.
 - **Interprétation.** Cette forme en cloche et cette proportion proche de 68 % annoncent la [loi normale](loi-normale-echantillonnage.md).
 
-## Exercice 3 — Quelle machine pour une cote serrée ? (exercice pivot : contrôle qualité)
+## Exercice 4 — Les pièces défectueuses de la journée
+
+**Difficulté : 3/5**
+
+**Énoncé.** Pendant 20 jours, un atelier note chaque soir le nombre de pièces défectueuses sorties d'une presse.
+
+| Défauts dans la journée | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Nombre de jours | 5 | 7 | 4 | 3 | 1 |
+
+1. Calculer le nombre moyen de défauts par jour.
+2. Calculer les effectifs cumulés croissants, puis la médiane, $Q_1$ et $Q_3$.
+3. Le responsable vise « au plus un défaut par jour, au moins 3 jours sur 4 ». L'objectif est-il atteint ?
+
+**Solution**
+
+1. **Moyenne.** Il y a $0 \times 5 + 1 \times 7 + 2 \times 4 + 3 \times 3 + 4 \times 1 = 28$ défauts en 20 jours : $28 / 20 = 1{,}4$ défaut par jour.
+2. **Effectifs cumulés.** 5 ; 12 ; 16 ; 19 ; 20. La médiane est la moyenne des valeurs de rangs 10 et 11, toutes deux égales à 1 : médiane 1. Le rang de $Q_1$ est $20 / 4 = 5$, donc $Q_1 = 0$ ; celui de $Q_3$ est 15, donc $Q_3 = 2$.
+3. **Objectif.** Il y a eu au plus un défaut pendant 12 jours sur 20, soit 60 %. C'est moins que 75 % : l'objectif n'est pas atteint.
+
+::: demonstration
+
+**Données.** Série de 20 jours : 0 défaut (5 jours), 1 (7 jours), 2 (4 jours), 3 (3 jours), 4 (1 jour).
+
+**On cherche.** La moyenne, la médiane, $Q_1$, $Q_3$, puis la part des jours avec au plus un défaut.
+
+**Raisonnement.** Démonstration directe : moyenne pondérée par les effectifs, puis lecture des rangs dans les effectifs cumulés.
+
+**Étape 1, la moyenne.** Chaque valeur compte autant de fois que son effectif :
+
+$$\bar{x} = \frac{0 \times 5 + 1 \times 7 + 2 \times 4 + 3 \times 3 + 4 \times 1}{20} = \frac{28}{20} = 1{,}4$$
+
+**Étape 2, les effectifs cumulés.** On additionne les effectifs de gauche à droite : 5, puis $5 + 7 = 12$, puis 16, 19 et 20.
+
+**Étape 3, la médiane.** $n = 20$ est pair : la médiane est la moyenne des valeurs de rangs 10 et 11. Les rangs 6 à 12 valent 1, donc la médiane vaut 1.
+
+**Étape 4, les quartiles.** Le quart de 20 est 5 : $Q_1$ est la valeur de rang 5, qui vaut 0 (rangs 1 à 5). Les trois quarts de 20 font 15 : $Q_3$ est la valeur de rang 15, qui vaut 2 (rangs 13 à 16).
+
+**Étape 5, l'objectif.** Les jours à 0 ou 1 défaut sont au nombre de 12, l'effectif cumulé sous la valeur 1 :
+
+$$\frac{12}{20} = 0{,}6 = 60\ \%$$
+
+**Conclusion.** Moyenne 1,4 défaut par jour, médiane 1, $Q_1 = 0$, $Q_3 = 2$ ; 60 % des jours ont au plus un défaut, moins que les 75 % visés.
+
+:::
+
+```python run
+DEFECTS = [0, 1, 2, 3, 4]
+DAYS = [5, 7, 4, 3, 1]
+TARGET_SHARE = 0.75
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+series = [d for d, n in zip(DEFECTS, DAYS) for _ in range(n)]
+size = len(series)
+cumulated = [sum(DAYS[:k + 1]) for k in range(len(DAYS))]
+median_value = (series[size // 2 - 1] + series[size // 2]) / 2
+q1 = series[-(-size // 4) - 1]
+q3 = series[-(-3 * size // 4) - 1]
+share = cumulated[1] / size
+print(f"moyenne {fr(sum(series) / size)} défaut par jour ; effectifs cumulés {cumulated}")
+print(f"médiane {fr(median_value, 0)} ; Q1 = {q1} ; Q3 = {q3}")
+print(f"au plus un défaut : {fr(100 * share, 0)} % des jours ; objectif atteint : {'oui' if share >= TARGET_SHARE else 'non'}")
+```
+
+![Exercice 4 : diagramme en bâtons du nombre de pièces défectueuses par jour, sur 20 jours : 0 défaut 5 jours, 1 défaut 7 jours, 2 défauts 4 jours, 3 défauts 3 jours, 4 défauts 1 jour ; effectifs cumulés 5, 12, 16, 19, 20 ; Q1 = 0, médiane 1, Q3 = 2](img/desc-defauts.svg)
+
+**Sur le graphe.**
+
+- **Bâtons.** La hauteur de chaque bâton est le nombre de jours ; le cumul est écrit dessous.
+- **Repères.** $Q_1$, la médiane et $Q_3$ tombent sur les bâtons 0, 1 et 2 : la moitié centrale des jours compte de 0 à 2 défauts.
+- **Interprétation.** Les deux premiers bâtons ne réunissent que 12 jours sur 20 : il faudrait au moins 15 jours pour tenir l'objectif.
+
+## Exercice 5 — La moyenne de trois équipes
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un tour produit des axes de diamètre visé 25,00 mm. L'équipe du matin a produit 120 axes, de diamètre moyen 25,02 mm ; l'équipe de l'après-midi 80 axes, de diamètre moyen 24,97 mm.
+
+1. Un technicien annonce : « la moyenne des deux équipes vaut $(25{,}02 + 24{,}97) / 2 = 24{,}995$ mm ». Pourquoi est-ce faux ? Calculer la vraie moyenne des 200 axes.
+2. L'équipe de nuit va produire 50 axes. Quel diamètre moyen doit-elle obtenir pour que la moyenne des 250 axes de la journée vaille 25,01 mm ?
+
+**Solution**
+
+1. **Moyenne des 200 axes.** Les deux équipes n'ont pas produit autant d'axes : chaque moyenne doit compter autant de fois que son effectif. La somme des diamètres vaut $120 \times 25{,}02 + 80 \times 24{,}97 = 5\,000$ mm, et $5\,000 / 200 = 25{,}00$ mm.
+2. **Équipe de nuit.** La journée doit totaliser $250 \times 25{,}01 = 6\,252{,}5$ mm. La nuit doit donc apporter $6\,252{,}5 - 5\,000 = 1\,252{,}5$ mm, soit une moyenne de $1\,252{,}5 / 50 = 25{,}05$ mm.
+
+::: demonstration
+
+**Données.** Matin : 120 axes, moyenne 25,02 mm ; après-midi : 80 axes, moyenne 24,97 mm ; nuit : 50 axes ; moyenne voulue sur la journée : 25,01 mm.
+
+**On cherche.** La moyenne des 200 premiers axes, puis la moyenne $m$ que doit obtenir l'équipe de nuit.
+
+**Raisonnement.** Démonstration directe : une moyenne multipliée par son effectif redonne la somme des valeurs ; on additionne les sommes, puis on divise par l'effectif total.
+
+**Étape 1, les sommes.** La somme des diamètres d'une équipe est son effectif fois sa moyenne :
+
+$$120 \times 25{,}02 = 3\,002{,}4 \text{ mm} \qquad 80 \times 24{,}97 = 1\,997{,}6 \text{ mm}$$
+
+**Étape 2, la moyenne des 200 axes.** On divise la somme totale par l'effectif total :
+
+$$\bar{x} = \frac{3\,002{,}4 + 1\,997{,}6}{200} = \frac{5\,000}{200} = 25{,}00 \text{ mm}$$
+
+La demi-somme 24,995 mm donnerait autant de poids aux 80 axes qu'aux 120 : elle est fausse.
+
+**Étape 3, la nuit.** On veut une moyenne de 25,01 mm sur 250 axes, donc une somme de $250 \times 25{,}01 = 6\,252{,}5$ mm. On écrit l'égalité des sommes :
+
+$$5\,000 + 50\,m = 6\,252{,}5$$
+
+On retranche 5 000 aux deux membres, puis on divise par 50 :
+
+$$m = \frac{1\,252{,}5}{50} = 25{,}05 \text{ mm}$$
+
+**Conclusion.** Les 200 premiers axes ont une moyenne de 25,00 mm ; l'équipe de nuit doit obtenir 25,05 mm de moyenne pour que la journée soit à 25,01 mm.
+
+:::
+
+```python run
+TEAMS = {"matin": (120, 25.02), "après-midi": (80, 24.97)}  # (axes, mean in mm)
+NIGHT_COUNT = 50
+DAY_TARGET = 25.01  # mm
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+count = sum(n for n, _ in TEAMS.values())
+total = sum(n * m for n, m in TEAMS.values())
+naive = sum(m for _, m in TEAMS.values()) / len(TEAMS)
+print(f"demi-somme {fr(naive, 3)} mm ; vraie moyenne des {count} axes : {fr(total / count)} mm")
+night_mean = (DAY_TARGET * (count + NIGHT_COUNT) - total) / NIGHT_COUNT
+print(f"moyenne à obtenir par l'équipe de nuit : {fr(night_mean)} mm")
+```
+
+![Exercice 5 : la moyenne de la journée est le point d'équilibre ; chaque équipe est un poids placé à sa moyenne, de hauteur proportionnelle à son nombre de pièces : matin : 120 pièces à 25,02 mm, après-midi : 80 pièces à 24,97 mm, nuit : 50 pièces à 25,05 mm ; journée : 25,01 mm ; matin + après-midi : 25,00 mm](img/desc-equipes.svg)
+
+**Sur le graphe.**
+
+- **Poids.** Chaque équipe est un bloc posé à son diamètre moyen ; sa hauteur est son nombre d'axes.
+- **Pointillé gris.** Sans la nuit, la barre s'équilibre à 25,00 mm, plus près du gros bloc du matin que la demi-somme 24,995.
+- **Triangle violet.** Avec le bloc de nuit à 25,05 mm, l'équilibre glisse à 25,01 mm.
+- **Interprétation.** Une moyenne est un point d'équilibre : les effectifs jouent le rôle des masses.
+
+## Exercice 6 — Quelle machine pour une cote serrée ?
+
+**Difficulté : 4/5**
 
 **Énoncé.** Deux centres d'usinage produisent la même cote, 40,00 mm avec une tolérance de ±0,10 mm (de 39,90 à 40,10 mm). On mesure 5 pièces sur chacun.
 
@@ -495,7 +709,7 @@ for nom, x in machines.items():
     m, s = mean(x), pstdev(x)
     bas, haut = m - 3 * s, m + 3 * s
     ok = 39.90 <= bas and haut <= 40.10
-    print(f"{nom} : moyenne {m:.3f}, σ {s:.4f}, ±3σ de {bas:.3f} à {haut:.3f} -> {'dans' if ok else 'hors'} tolérance")
+    print(f"{nom} : moyenne {m:.3f}, σ {s:.4f}, ±3σ de {bas:.3f} à {haut:.3f} -> {'dans' if ok else 'hors'} tolérance".replace(".", ","))
 ```
 
 ::: demonstration
@@ -532,7 +746,7 @@ machines = {"A": [40.02, 39.97, 40.01, 39.99, 40.01],
 for nom, x in machines.items():
     r = sorted(x)
     q1, me, q3 = r[math.ceil(len(r) / 4) - 1], r[len(r) // 2], r[math.ceil(3 * len(r) / 4) - 1]
-    print(f"{nom} : Q1 {q1:.2f}, médiane {me:.2f}, Q3 {q3:.2f}, écart interquartile {q3 - q1:.2f}, étendue {r[-1] - r[0]:.2f} mm")
+    print(f"{nom} : Q1 {q1:.2f}, médiane {me:.2f}, Q3 {q3:.2f}, écart interquartile {q3 - q1:.2f}, étendue {r[-1] - r[0]:.2f} mm".replace(".", ","))
 ```
 
 ![Les mesures des machines A et B sur une droite de 39,80 à 40,22 mm, avec les limites de tolérance 39,90 et 40,10 en rouge : la zone x̄ ± 3σ de A (39,946 à 40,054) est dans la tolérance, celle de B (39,835 à 40,205) déborde des deux côtés](img/desc-graphe-ex3.svg)
@@ -545,6 +759,109 @@ for nom, x in machines.items():
 - **Interprétation.** C'est là, hors des limites, que tomberont les futurs rebuts de B.
 
 **Décision : on usine la cote 40,00 ± 0,10 sur la machine A (zone à ±3σ de 39,946 à 40,054 mm, dans la tolérance) ; la machine B (σ ≈ 0,062 mm, zone de 39,835 à 40,205 mm) est réservée aux cotes larges et part en contrôle (jeux, usure de broche) avant toute cote serrée.**
+
+## Exercice 7 — Quand changer l'outil qui s'use ? (exercice pivot : production)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un tour automatique produit des bagues de cote 20,00 ± 0,05 mm, donc de 19,95 à 20,05 mm. L'outil s'use, et les pièces grossissent peu à peu. Toutes les heures, le régleur mesure 5 pièces, en mm.
+
+| Heure $t$ | Mesures (mm) |
+|---|---|
+| 0 h | 19,97 · 19,99 · 19,98 · 19,96 · 20,00 |
+| 1 h | 19,99 · 19,97 · 20,01 · 19,99 · 19,99 |
+| 2 h | 20,00 · 20,02 · 19,98 · 20,01 · 19,99 |
+| 3 h | 20,01 · 20,03 · 19,99 · 20,02 · 20,00 |
+| 4 h | 20,03 · 20,01 · 20,02 · 20,04 · 20,00 |
+
+![Exercice 7, les mesures : toutes les heures, 5 pièces mesurées, en mm, de t = 0 à t = 4 h ; la cote est 20,00 ± 0,05 mm (limites rouges mini 19,95 et maxi 20,05) ; les nuages de points montent d'heure en heure : l'outil s'use](img/desc-derive.svg)
+
+**Rappel.** Une [fonction affine](../fil-1-linearite/proportionnalite-fonctions.md) s'écrit $f(t) = a\,t + b$ : quand $t$ augmente de 1, $f(t)$ augmente de $a$, et $b = f(0)$. Sa représentation graphique est une droite.
+
+1. Calculer la moyenne et l'étendue de chaque prélèvement. Toutes les pièces mesurées sont-elles conformes ?
+2. Montrer que la moyenne $m(t)$ est une fonction affine du temps, et donner son expression.
+3. Dans chaque prélèvement, les pièces restent à au plus 0,02 mm de la moyenne. En supposant que l'usure continue au même rythme, à quel instant la plus grosse pièce atteindra-t-elle 20,05 mm ?
+4. Le régleur peut recentrer l'outil à tout moment, ce qui ramène la moyenne à 19,98 mm. Quand doit-il le faire ?
+
+**Solution**
+
+1. **Prélèvements.** Les moyennes valent 19,98 ; 19,99 ; 20,00 ; 20,01 et 20,02 mm, et chaque étendue vaut 0,04 mm. Toutes les mesures sont entre 19,96 et 20,04 mm : elles sont conformes.
+2. **Fonction affine.** La moyenne augmente de 0,01 mm chaque heure, à partir de 19,98 mm : $m(t) = 19{,}98 + 0{,}01\,t$, avec $t$ en heures.
+3. **Instant limite.** La plus grosse pièce mesure environ $m(t) + 0{,}02$. On résout $19{,}98 + 0{,}01\,t + 0{,}02 = 20{,}05$ : $t = 5$ h.
+4. **Recentrage.** À 5 h, des pièces seraient au maxi. Le régleur recentre l'outil un peu avant, à la mesure de 4 h, puis toutes les 4 heures.
+
+::: demonstration
+
+**Données.** Cote 20,00 ± 0,05 mm ; cinq prélèvements de 5 pièces, à $t = 0, 1, 2, 3, 4$ h ; écart des pièces à la moyenne : au plus 0,02 mm.
+
+**On cherche.** Les moyennes et étendues, l'expression de $m(t)$, l'instant où la plus grosse pièce atteint 20,05 mm, puis le moment du recentrage.
+
+**Raisonnement.** Démonstration directe : on calcule les moyennes, on vérifie que leurs accroissements sont constants, puis on résout une équation du premier degré.
+
+**Étape 1, les moyennes.** On additionne les 5 mesures de chaque heure et on divise par 5 :
+
+$$\frac{99{,}90}{5} = 19{,}98 \qquad \frac{99{,}95}{5} = 19{,}99 \qquad \frac{100{,}00}{5} = 20{,}00 \qquad \frac{100{,}05}{5} = 20{,}01 \qquad \frac{100{,}10}{5} = 20{,}02$$
+
+Chaque étendue vaut 0,04 mm : par exemple, à 0 h, $20{,}00 - 19{,}96 = 0{,}04$. La plus petite mesure est 19,96 mm et la plus grande 20,04 mm, toutes deux entre 19,95 et 20,05 mm.
+
+**Étape 2, la fonction affine.** D'une heure à la suivante, la moyenne augmente toujours de 0,01 mm. Les accroissements sont égaux, donc $m$ est affine, de coefficient $a = 0{,}01$ mm/h et d'ordonnée à l'origine $b = m(0) = 19{,}98$ mm :
+
+$$m(t) = 19{,}98 + 0{,}01\,t$$
+
+**Étape 3, l'instant limite.** La plus grosse pièce mesure au plus $m(t) + 0{,}02$. Elle atteint le maxi quand :
+
+$$19{,}98 + 0{,}01\,t + 0{,}02 = 20{,}05$$
+
+On retranche 20,00 aux deux membres :
+
+$$0{,}01\,t = 0{,}05$$
+
+On divise par 0,01 :
+
+$$t = 5 \text{ h}$$
+
+**Étape 4, le recentrage.** Un recentrage ramène $m$ à 19,98 mm, donc la plus petite pièce à 19,96 mm, au-dessus du mini. Les pièces restent conformes tant que $t < 5$ h après chaque recentrage ; en recentrant toutes les 4 heures, on garde une heure de marge.
+
+**Conclusion.** $m(t) = 19{,}98 + 0{,}01\,t$ ; la plus grosse pièce atteindrait 20,05 mm à $t = 5$ h. Le régleur recentre l'outil toutes les 4 heures, à chaque mesure de 4 h.
+
+:::
+
+```python run
+SAMPLES = [
+    [19.97, 19.99, 19.98, 19.96, 20.00],
+    [19.99, 19.97, 20.01, 19.99, 19.99],
+    [20.00, 20.02, 19.98, 20.01, 19.99],
+    [20.01, 20.03, 19.99, 20.02, 20.00],
+    [20.03, 20.01, 20.02, 20.04, 20.00],
+]
+LOWER, UPPER = 19.95, 20.05  # mm, tolerance
+HALF_SPREAD = 0.02           # mm, pieces around the mean
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+means = [sum(s) / len(s) for s in SAMPLES]
+for hour, (sample, m) in enumerate(zip(SAMPLES, means)):
+    ok = all(LOWER <= x <= UPPER for x in sample)
+    print(f"{hour} h : moyenne {fr(m)} mm, étendue {fr(max(sample) - min(sample))} mm, conformes : {'oui' if ok else 'non'}")
+steps = {round(b - a, 4) for a, b in zip(means, means[1:])}
+slope, start = steps.pop(), means[0]
+print(f"accroissement constant : {'oui' if not steps else 'non'} ; m(t) = {fr(start)} + {fr(slope)} t")
+limit = (UPPER - HALF_SPREAD - start) / slope
+print(f"la plus grosse pièce atteint {fr(UPPER)} mm à t = {fr(limit, 1)} h")
+```
+
+![Exercice 7 : moyennes horaires, de 19,98 mm à 0 h à 20,02 mm à 4 h, alignées sur la droite m(t) = 19,98 + 0,01 t ; les pièces restent à 0,02 mm au plus de la moyenne (bande bleue) ; le haut de la bande, m(t) + 0,02, atteint le maxi 20,05 mm à t = 5 h](img/desc-derive-graphe.svg)
+
+**Sur le graphe.**
+
+- **Points violets.** Les cinq moyennes sont alignées : c'est la droite de la fonction affine $m$, prolongée en pointillé après 4 h.
+- **Bande bleue.** Elle contient les pièces, à 0,02 mm au plus de la moyenne ; son bord haut, $m(t) + 0{,}02$, monte avec l'usure.
+- **Point orange.** Le bord haut touche la limite rouge de 20,05 mm à $t = 5$ h.
+- **Interprétation.** Partir de 19,98 mm, sous la cote nominale, laisse à l'outil le temps de s'user avant de sortir de la tolérance.
+
+**Décision : on recentre l'outil toutes les 4 heures, à chaque prélèvement de 4 h, pour ramener la moyenne à 19,98 mm ; les pièces ne dépassent jamais 20,04 mm.**
 
 # Ce qu'il faut retenir
 
@@ -564,14 +881,16 @@ for nom, x in machines.items():
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Trouver le centre d'une série | $\bar{x} = \frac{x_1 + \cdots + x_n}{n}$ | Les formules |
-| Trouver la valeur du milieu | médiane : trier, prendre le milieu | Les formules |
-| Mesurer la dispersion rapidement | étendue = max − min | Les formules |
-| Décrire la moitié centrale | quartiles $Q_1$, $Q_3$, boîte à moustaches | Les formules, exercice 2 |
+| Trouver le centre d'une série | $\bar{x} = \frac{x_1 + \cdots + x_n}{n}$ | Les formules, exercice 1 |
+| Trouver la valeur du milieu | médiane : trier, prendre le milieu | Les formules, exercice 1 |
+| Mesurer la dispersion rapidement | étendue = max − min | Les formules, exercice 1 |
+| Décrire la moitié centrale | quartiles $Q_1$, $Q_3$, boîte à moustaches | Les formules, exercices 3 et 4 |
 | Mesurer la dispersion finement (seconde) | écart type $\sigma$ | Approfondissement, exemple travaillé |
-| Repérer une valeur aberrante | comparer moyenne et médiane | Exercice 1 |
-| Traiter un tableau d'effectifs | pondérer chaque valeur par son effectif | Exercice 2 |
-| Choisir une machine | moyenne **et** dispersion : boîtes à moustaches, zone à ±3σ | Exercice 3 |
+| Repérer une valeur aberrante | comparer moyenne et médiane | Exercice 2 |
+| Traiter un tableau d'effectifs | pondérer chaque valeur par son effectif | Exercices 3 et 4 |
+| Regrouper plusieurs moyennes | pondérer chaque moyenne par son effectif | Exercice 5 |
+| Choisir une machine | moyenne **et** dispersion : boîtes à moustaches, zone à ±3σ | Exercice 6 |
+| Suivre l'usure d'un outil | moyennes horaires sur une droite affine | Exercice 7 |
 
 # Ressources et liens
 

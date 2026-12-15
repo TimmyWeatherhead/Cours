@@ -163,7 +163,7 @@ Sur $n$ pièces dont une proportion $f$ est défectueuse, le vrai taux de rebut 
 
 $$IC_{95} = \left[f - 1{,}96\sqrt{\frac{f(1-f)}{n}} \ ;\ f + 1{,}96\sqrt{\frac{f(1-f)}{n}}\right]$$
 
-C'est la même formule que pour une moyenne : l'écart type d'un nombre de défectueuses $\sqrt{np(1-p)}$ (loi binomiale), divisé par $n$, donne celui d'une fréquence. L'exercice 1 en trace la demi-largeur en fonction de $n$.
+C'est la même formule que pour une moyenne : l'écart type d'un nombre de défectueuses $\sqrt{np(1-p)}$ (loi binomiale), divisé par $n$, donne celui d'une fréquence. L'exercice 2 en trace la demi-largeur en fonction de $n$.
 
 ## Le test sur une moyenne
 
@@ -238,9 +238,9 @@ $|Z| = 15$ est très au-delà de 1,96 : on rejette $H_0$.
 from math import sqrt
 n, xbar, s, target = 36, 25.03, 0.012, 25.00
 e = s / sqrt(n)
-print(f"écart type de la moyenne : {e:.4f} mm")
-print(f"IC 95 % : [{xbar - 1.96*e:.3f} ; {xbar + 1.96*e:.3f}]")
-print(f"Z = {(xbar - target) / e:.1f}")
+print(f"écart type de la moyenne : {e:.4f} mm".replace(".", ","))
+print(f"IC 95 % : [{xbar - 1.96*e:.3f} ; {xbar + 1.96*e:.3f}]".replace(".", ","))
+print(f"Z = {(xbar - target) / e:.1f}".replace(".", ","))
 ```
 
 ![Densités en mm : en gris la cloche des pièces (s = 0,012, centrée en 25,03), en bleu la cloche étroite de la moyenne de 36 pièces (σ/√n = 0,002), avec l'intervalle [25,026 ; 25,034] ; la cible 25,00 en rouge est loin à gauche](img/est-graphe-ex.svg)
@@ -265,7 +265,74 @@ print(f"Z = {(xbar - target) / e:.1f}")
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Intervalle de confiance d'un taux de rebut
+## Exercice 1 — Encadrer le réglage d'une machine
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une machine usine des bagues de cote cible 40,000 mm. On connaît sa dispersion : $\sigma = 0{,}018$ mm. Sur 36 bagues, la moyenne mesurée vaut $\bar{x} = 40{,}012$ mm.
+
+1. Calculer l'écart type de la moyenne, $\sigma / \sqrt{n}$.
+2. Donner l'intervalle de confiance à 95 % du réglage $\mu$.
+3. La cible 40,000 mm est-elle dans cet intervalle ? Que conclure ?
+
+**Solution**
+
+1. **Écart type de la moyenne.** $0{,}018 / \sqrt{36} = 0{,}018 / 6 = 0{,}003$ mm.
+2. **Intervalle.** La demi-largeur vaut $1{,}96 \times 0{,}003 = 0{,}00588$ mm : $IC_{95} \approx [40{,}0061 \,; 40{,}0179]$ mm.
+3. **Conclusion.** 40,000 mm est en dehors, à gauche : la machine est réglée trop haut, d'environ 0,012 mm.
+
+::: demonstration
+
+**Données.** $\sigma = 0{,}018$ mm ; $n = 36$ ; $\bar{x} = 40{,}012$ mm ; cible 40,000 mm.
+
+**On cherche.** $\sigma / \sqrt{n}$, l'intervalle de confiance à 95 % de $\mu$, puis la position de la cible.
+
+**Raisonnement.** Démonstration directe : on applique la formule de l'intervalle de confiance d'une moyenne, $\sigma$ étant connu.
+
+**Étape 1, l'écart type de la moyenne.** On divise $\sigma$ par la racine de l'effectif :
+
+$$\frac{\sigma}{\sqrt{n}} = \frac{0{,}018}{\sqrt{36}} = \frac{0{,}018}{6} = 0{,}003 \text{ mm}$$
+
+**Étape 2, l'intervalle.** La demi-largeur vaut $1{,}96 \times 0{,}003 = 0{,}00588$ mm :
+
+$$IC_{95} = [40{,}012 - 0{,}00588 \,;\, 40{,}012 + 0{,}00588] \approx [40{,}0061 \,;\, 40{,}0179]$$
+
+**Étape 3, la cible.** $40{,}000 < 40{,}0061$ : la cible est sous la borne basse.
+
+**Conclusion.** $IC_{95} \approx [40{,}0061 \,; 40{,}0179]$ mm ne contient pas 40,000 mm : au niveau de 95 %, la machine est décalée vers le haut.
+
+:::
+
+```python run
+from math import sqrt
+
+SIGMA = 0.018    # mm
+N = 36
+MEAN = 40.012    # mm
+TARGET = 40.000  # mm
+Z_95 = 1.96
+
+
+def fr(value, digits=4):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+se = SIGMA / sqrt(N)
+low, high = MEAN - Z_95 * se, MEAN + Z_95 * se
+print(f"σ/√n = {fr(se, 3)} mm ; IC 95 % : [{fr(low)} ; {fr(high)}] mm")
+print(f"la cible est dans l'intervalle : {'oui' if low <= TARGET <= high else 'non'}")
+```
+
+![Exercice 1 : intervalle de confiance à 95 % de la moyenne, de 40,0061 à 40,0179 mm, centré sur x̄ = 40,012 mm ; la cible 40,000 mm (trait vert) est en dehors, à gauche](img/est-ic-cote.svg)
+
+**Sur le graphe.**
+
+- **Segment bleu.** L'intervalle de confiance, de 40,0061 à 40,0179 mm, autour de la moyenne mesurée.
+- **Trait vert.** La cible, 40,000 mm, reste à gauche du segment.
+- **Interprétation.** Si la machine visait juste, un écart pareil n'arriverait presque jamais : on la recale.
+
+## Exercice 2 — Intervalle de confiance d'un taux de rebut
+
+**Difficulté : 2/5**
 
 Sur 400 pièces contrôlées, 28 sont défectueuses.
 
@@ -324,8 +391,8 @@ $$n \geq \frac{1{,}96^2 \times 0{,}0651}{0{,}0125^2} \approx 1600{,}6$$
 import math
 f, n = 28 / 400, 400
 e = 1.96 * math.sqrt(f * (1 - f) / n)
-print(f"f = {f}, IC = [{f - e:.3f} ; {f + e:.3f}]")
-print("n mini :", math.ceil(1.96 ** 2 * f * (1 - f) / 0.0125 ** 2))
+print(f"f = {f}, IC = [{f - e:.3f} ; {f + e:.3f}]".replace(".", ","))
+print(f"n mini : {math.ceil(1.96 ** 2 * f * (1 - f) / 0.0125 ** 2)}")
 ```
 
 ![Demi-largeur de l'intervalle d'une fréquence f = 0,07 en fonction de n : ≈ ±0,0500 pour n = 100, ≈ ±0,0250 pour n = 400, ≈ ±0,0125 pour n = 1600](img/est-graphe-ex1.svg)
@@ -336,7 +403,9 @@ print("n mini :", math.ceil(1.96 ** 2 * f * (1 - f) / 0.0125 ** 2))
 - **Points.** $n = 400$ donne $\approx \pm 0{,}025$ ; pour $\pm 0{,}0125$, il faut $n \approx 1600$.
 - **Interprétation.** La courbe s'aplatit : chaque gain de précision coûte de plus en plus de pièces.
 
-## Exercice 2 — Le réglage a-t-il bougé ?
+## Exercice 3 — Le réglage a-t-il bougé ?
+
+**Difficulté : 3/5**
 
 Après un changement d'outil, on mesure 16 axes dont la cote doit rester sur 12,000 mm. On connaît la dispersion de la machine : $\sigma = 0{,}008$ mm. La moyenne mesurée est $\bar{x} = 12{,}005$ mm. Faut-il régler la machine (seuil 5 %) ?
 
@@ -361,7 +430,7 @@ from statistics import NormalDist
 from math import sqrt
 Z = (12.005 - 12.000) / (0.008 / sqrt(16))
 p = 2 * (1 - NormalDist().cdf(abs(Z)))
-print(f"Z = {Z:.2f}, probabilité bilatérale = {p:.4f}")
+print(f"Z = {Z:.2f}, probabilité bilatérale = {p:.4f}".replace(".", ","))
 ```
 
 ::: demonstration
@@ -389,7 +458,7 @@ $$Z = \frac{12{,}005 - 12{,}000}{0{,}002} = 2{,}5$$
 ```python run
 from statistics import NormalDist
 Z = (12.005 - 12.000) / (0.008 / 16 ** 0.5)
-print("Z =", round(Z, 2), " rejet :", abs(Z) > 1.96, " probabilité critique :", round(2 * (1 - NormalDist().cdf(abs(Z))), 4))
+print(f"Z = {round(Z, 2)} ; rejet : {'oui' if abs(Z) > 1.96 else 'non'} ; probabilité critique : {round(2 * (1 - NormalDist().cdf(abs(Z))), 4)}".replace(".", ","))
 ```
 
 ![Courbe N(0 ; 1) avec les zones de rejet rouges au-delà de ±1,96 et un trait violet en Z = 2,5, dans la zone de rejet ; la queue au-delà de 2,5 vaut ≈ 0,0062](img/est-graphe-ex2.svg)
@@ -400,7 +469,162 @@ print("Z =", round(Z, 2), " rejet :", abs(Z) > 1.96, " probabilité critique :",
 - **Aire violette.** $\approx 0{,}62$ % : la probabilité d'un écart aussi grand vers le haut si le réglage était resté sur 12,000.
 - **Interprétation.** C'est trop faible pour croire au hasard : on rejette $H_0$.
 
-## Exercice 3 — Choisir entre deux machines (exercice pivot : réception d'un investissement)
+## Exercice 4 — Le fournisseur dit-il vrai ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un fournisseur de joints annonce 2 % de joints défectueux. À la réception, on en contrôle 500 : 17 sont défectueux.
+
+1. Calculer la fréquence observée $f$.
+2. Donner l'intervalle de confiance à 95 % du vrai taux de défauts $p$.
+3. Peut-on affirmer, au niveau de 95 %, que le fournisseur sous-estime son taux ?
+4. Quel serait l'intervalle si l'on avait trouvé 34 défectueux sur 1 000 joints ?
+
+**Solution**
+
+1. **Fréquence.** $f = 17 / 500 = 0{,}034$, soit 3,4 %.
+2. **Intervalle.** La demi-largeur vaut $1{,}96\sqrt{0{,}034 \times 0{,}966 / 500} \approx 0{,}0159$ : $IC_{95} \approx [0{,}0181 \,; 0{,}0499]$.
+3. **Décision.** 2 % est dans l'intervalle : on ne peut pas contester le fournisseur avec 500 joints, même si 3,4 % paraît élevé.
+4. **Avec 1 000 joints.** Même fréquence, mais une demi-largeur de $1{,}96\sqrt{0{,}034 \times 0{,}966 / 1\,000} \approx 0{,}0112$ : $[0{,}0228 \,; 0{,}0452]$, qui exclut 2 %.
+
+::: demonstration
+
+**Données.** $n = 500$ joints, dont 17 défectueux ; taux annoncé : 2 %.
+
+**On cherche.** $f$, l'intervalle de confiance à 95 % de $p$, la conclusion, puis l'intervalle pour 34 défectueux sur 1 000.
+
+**Raisonnement.** Démonstration directe : on applique la formule de l'intervalle de confiance d'une fréquence et on regarde où tombe 2 %.
+
+**Étape 1, la fréquence.** On divise le nombre de défectueux par l'effectif :
+
+$$f = \frac{17}{500} = 0{,}034$$
+
+**Étape 2, l'intervalle.** On calcule la demi-largeur :
+
+$$1{,}96\sqrt{\frac{0{,}034 \times 0{,}966}{500}} \approx 1{,}96 \times 0{,}00810 \approx 0{,}0159$$
+
+D'où $IC_{95} \approx [0{,}034 - 0{,}0159 \,; 0{,}034 + 0{,}0159] = [0{,}0181 \,; 0{,}0499]$.
+
+**Étape 3, la position de 2 %.** $0{,}0181 \leq 0{,}02 \leq 0{,}0499$ : le taux annoncé est compatible avec l'échantillon.
+
+**Étape 4, avec 1 000 joints.** La fréquence reste $34 / 1\,000 = 0{,}034$, et l'effectif double :
+
+$$1{,}96\sqrt{\frac{0{,}034 \times 0{,}966}{1\,000}} \approx 0{,}0112$$
+
+L'intervalle devient $[0{,}0228 \,; 0{,}0452]$, et $0{,}02 < 0{,}0228$.
+
+**Conclusion.** Avec 500 joints, $IC_{95} \approx [1{,}81\ \% \,; 4{,}99\ \%]$ contient 2 % : on ne peut pas conclure. Avec 1 000 joints et la même fréquence, l'intervalle exclurait 2 %.
+
+:::
+
+```python run
+from math import sqrt
+
+ANNOUNCED = 0.02
+Z_95 = 1.96
+SAMPLES = [(17, 500), (34, 1000)]  # (defective, checked)
+
+
+def fr(value, digits=4):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+for defective, size in SAMPLES:
+    f = defective / size
+    half = Z_95 * sqrt(f * (1 - f) / size)
+    inside = f - half <= ANNOUNCED <= f + half
+    print(f"{defective}/{size} : f = {fr(f, 3)}, IC [{fr(f - half)} ; {fr(f + half)}], contient 2 % : {'oui' if inside else 'non'}")
+```
+
+![Exercice 4 : intervalle de confiance à 95 % du taux de défauts, de 1,81 % à 4,99 %, centré sur la fréquence observée f = 3,4 % ; le taux annoncé : 2 % (trait vert) est dedans](img/est-ic-taux.svg)
+
+**Sur le graphe.**
+
+- **Segment bleu.** L'intervalle de confiance du vrai taux, de 1,81 % à 4,99 %, autour de $f = 3{,}4$ %.
+- **Trait vert.** Le taux annoncé de 2 % tombe juste à l'intérieur, près de la borne basse.
+- **Interprétation.** 500 joints ne suffisent pas pour trancher : l'échantillon est trop petit pour séparer 2 % de 3,4 %.
+
+## Exercice 5 — Tester un réglage avec l'écart type de l'échantillon
+
+**Difficulté : 4/5**
+
+**Énoncé.** Après une intervention, on mesure 40 axes dont la cote cible est 12,000 mm. On ne connaît pas l'écart type de la machine. Les mesures donnent :
+
+- la somme des 40 cotes : $\sum x_i = 480{,}200$ mm ;
+- la somme des carrés des écarts à la moyenne : $\sum (x_i - \bar{x})^2 = 0{,}00312$ mm².
+
+1. Calculer $\bar{x}$ et l'écart type estimé $s$, en divisant par $n - 1$.
+2. Tester $H_0 : \mu = 12{,}000$ au seuil de 5 %, en remplaçant $\sigma$ par $s$ ($n \geq 30$).
+3. La décision change-t-elle si l'on divise par $n$ au lieu de $n - 1$ ?
+
+**Solution**
+
+1. **Estimations.** $\bar{x} = 480{,}200 / 40 = 12{,}005$ mm. $s^2 = 0{,}00312 / 39 = 0{,}00008$ mm², d'où $s \approx 0{,}00894$ mm.
+2. **Test.** $s / \sqrt{40} \approx 0{,}001414$ mm, donc $Z = 0{,}005 / 0{,}001414 \approx 3{,}54$. Comme $|Z| > 1{,}96$, on rejette $H_0$ : le réglage a bougé.
+3. **Division par $n$.** On trouverait $s \approx 0{,}00883$ mm et $Z \approx 3{,}58$ : même décision. Avec 40 pièces, l'écart entre $n$ et $n - 1$ est faible.
+
+::: demonstration
+
+**Données.** $n = 40$ ; $\sum x_i = 480{,}200$ mm ; $\sum (x_i - \bar{x})^2 = 0{,}00312$ mm² ; cible $\mu_0 = 12{,}000$ mm ; seuil 5 %.
+
+**On cherche.** $\bar{x}$, $s$, la statistique $Z$ et la décision.
+
+**Raisonnement.** Démonstration directe : estimation de la moyenne et de la variance, puis test sur une moyenne avec $s$ à la place de $\sigma$, licite car $n \geq 30$.
+
+**Étape 1, la moyenne.** On divise la somme par l'effectif :
+
+$$\bar{x} = \frac{480{,}200}{40} = 12{,}005 \text{ mm}$$
+
+**Étape 2, l'écart type.** On divise la somme des carrés des écarts par $n - 1 = 39$ :
+
+$$s^2 = \frac{0{,}00312}{39} = 0{,}00008 \qquad s = \sqrt{0{,}00008} \approx 0{,}00894 \text{ mm}$$
+
+**Étape 3, la statistique du test.** L'écart type de la moyenne vaut $s / \sqrt{40} \approx 0{,}001414$ mm :
+
+$$Z = \frac{\bar{x} - \mu_0}{s / \sqrt{n}} = \frac{12{,}005 - 12{,}000}{0{,}001414} \approx 3{,}54$$
+
+**Étape 4, la décision.** $|Z| \approx 3{,}54 > 1{,}96$ : on rejette $H_0$ au seuil de 5 %. La probabilité critique vaut $2\,P(Z > 3{,}54) \approx 0{,}0004$.
+
+**Étape 5, la division par $n$.** $\sqrt{0{,}00312 / 40} \approx 0{,}00883$ mm, d'où $Z \approx 3{,}58$, toujours au-delà de 1,96.
+
+**Conclusion.** $\bar{x} = 12{,}005$ mm, $s \approx 0{,}00894$ mm, $Z \approx 3{,}54$ : le réglage a bougé, et la décision ne dépend pas de la division par $n$ ou par $n - 1$.
+
+:::
+
+```python run
+from math import sqrt
+from statistics import NormalDist
+
+N = 40
+SUM_X = 480.200       # mm
+SUM_SQUARES = 0.00312  # mm², squared deviations from the mean
+TARGET = 12.000        # mm
+Z_CRIT = 1.96
+
+
+def fr(value, digits=4):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+mean = SUM_X / N
+for label, divisor in (("n − 1", N - 1), ("n", N)):
+    s = sqrt(SUM_SQUARES / divisor)
+    z = (mean - TARGET) / (s / sqrt(N))
+    print(f"division par {label} : s ≈ {fr(s, 5)} mm, Z ≈ {fr(z, 2)}, rejet : {'oui' if abs(z) > Z_CRIT else 'non'}")
+s = sqrt(SUM_SQUARES / (N - 1))
+z = (mean - TARGET) / (s / sqrt(N))
+print(f"x̄ = {fr(mean, 3)} mm ; probabilité critique ≈ {fr(2 * (1 - NormalDist().cdf(abs(z))))}")
+```
+
+![Exercice 5 : sous H₀, Z suit la loi N(0 ; 1) ; zone d'acceptation verte entre −1,96 et 1,96 ; la valeur observée Z ≈ 3,54 (point rouge) tombe loin dans la zone de rejet](img/est-test-z.svg)
+
+**Sur le graphe.**
+
+- **Zone verte.** Si le réglage n'avait pas bougé, $Z$ tomberait entre −1,96 et 1,96 dans 95 % des cas.
+- **Point rouge.** La valeur observée, 3,54, est au bout de la queue droite, là où la cloche est presque à zéro.
+- **Interprétation.** Un tel écart arrive environ 4 fois sur 10 000 avec une machine bien réglée : on conclut au décalage.
+
+## Exercice 6 — Choisir entre deux machines
+
+**Difficulté : 4/5**
 
 **Énoncé.** Une cote doit être usinée à $18{,}000 \pm 0{,}030$ mm. Deux fournisseurs proposent un centre d'usinage ; chacun usine 50 pièces d'essai :
 
@@ -445,7 +669,7 @@ print("Z =", round(Z, 2), " rejet :", abs(Z) > 1.96, " probabilité critique :",
 from math import sqrt
 for name, m, s in (("X", 18.002, 0.010), ("Y", 18.012, 0.006)):
     e = s / sqrt(50)
-    print(f"{name} : IC [{m - 1.96*e:.4f} ; {m + 1.96*e:.4f}], Z = {(m - 18) / e:.1f}, 6s = {6*s:.3f}")
+    print(f"{name} : IC [{m - 1.96*e:.4f} ; {m + 1.96*e:.4f}], Z = {(m - 18) / e:.1f}, 6s = {6*s:.3f}".replace(".", ","))
 ```
 
 ::: demonstration
@@ -472,7 +696,7 @@ $$IC_X = [17{,}9992 \,; 18{,}0048] \qquad IC_Y = [18{,}0103 \,; 18{,}0137]$$
 from math import sqrt
 for name, m, s in (("X", 18.002, 0.010), ("Y", 18.012, 0.006)):
     e = 1.96 * s / sqrt(50)
-    print(f"{name} : IC [{m - e:.4f} ; {m + e:.4f}], contient 18 : {m - e <= 18 <= m + e}, 6s = {6 * s:.3f} mm")
+    print(f"{name} : IC [{m - e:.4f} ; {m + e:.4f}], contient 18 : {'oui' if m - e <= 18 <= m + e else 'non'}, 6s = {6 * s:.3f} mm".replace(".", ","))
 ```
 
 ![1. Intervalles de confiance des moyennes : X [17,9992 ; 18,0048] contient la cible 18,000, Y [18,0103 ; 18,0137] est loin à droite. 2. Cloches des pièces avec la tolérance 17,97 à 18,03 : X (6 × s = 0,060) remplit toute la tolérance, Y recentrée de −0,012 mm (6 × s = 0,036) tient largement dedans](img/est-graphe-ex3.svg)
@@ -484,6 +708,109 @@ for name, m, s in (("X", 18.002, 0.010), ("Y", 18.012, 0.006)):
 - **Interprétation.** Y, une fois recentré, est le meilleur fournisseur.
 
 **Décision : on choisit la machine Y et on décale son origine programme de −0,012 mm à la réception, parce que son décentrage se corrige par un simple réglage alors que la dispersion de X ($6s = 0{,}060$ mm) remplit déjà toute la tolérance et ne se corrige pas.**
+
+## Exercice 7 — Combien d'axes mesurer pour voir un décalage ? (exercice pivot : contrôle en production)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un tour produit des axes de cote cible 12,000 mm, avec $\sigma = 0{,}008$ mm. Toutes les heures, le régleur mesure $n$ axes et calcule leur moyenne $\bar{x}$ ; il déclenche une alerte si $|\bar{x} - 12{,}000| > 1{,}96\,\sigma / \sqrt{n}$. Aujourd'hui, $n = 16$. Le client exige qu'un décalage du réglage à 12,006 mm soit détecté dès le premier contrôle, avec une probabilité d'au moins 0,90.
+
+![Exercice 7, le contrôle horaire (schéma) : toutes les heures, on mesure n axes et on calcule leur moyenne x̄ ; σ = 0,008 mm ; alerte si |x̄ − 12,000| > 1,96 σ / √n ; aujourd'hui : n = 16 ; décalage à détecter : 0,006 mm (réglage 12,006) ; exigence : alerte avec une probabilité ≥ 0,90](img/est-controle.svg)
+
+**Rappel.** La [loi normale et l'échantillonnage](loi-normale-echantillonnage.md) : la moyenne de $n$ pièces d'un processus $\mathcal{N}(\mu \,; \sigma^2)$ suit $\mathcal{N}(\mu \,; \sigma^2 / n)$.
+
+**Rappel.** Les [épreuves indépendantes](probabilites-conditionnelles-binomiale.md) : si un événement a la probabilité $q$ à chaque épreuve, il se produit au moins une fois en $k$ épreuves indépendantes avec la probabilité $1 - (1 - q)^k$.
+
+1. Avec $n = 16$, donner la zone d'acceptation de $\bar{x}$.
+2. Le réglage est passé à 12,006 mm. Calculer la probabilité de l'alerte au premier contrôle. L'exigence est-elle tenue ?
+3. Avec $n = 16$, quelle est la probabilité que le décalage soit détecté au plus tard au deuxième contrôle ?
+4. Trouver le plus petit $n$ qui tient l'exigence. On admet que $P(Z \leq 1{,}2816) = 0{,}90$, et on néglige la queue gauche.
+
+**Solution**
+
+1. **Zone d'acceptation.** $1{,}96 \times 0{,}008 / 4 = 0{,}00392$ mm : on accepte si $11{,}99608 \leq \bar{x} \leq 12{,}00392$.
+2. **Premier contrôle.** Si $\mu = 12{,}006$, $\bar{x} \sim \mathcal{N}(12{,}006 \,; 0{,}002^2)$. L'alerte haute a pour probabilité $P(Z > -1{,}04) \approx 0{,}851$ ; la basse est négligeable. $0{,}851 < 0{,}90$ : l'exigence n'est pas tenue.
+3. **Deux contrôles.** Le décalage échappe à un contrôle avec la probabilité 0,149 ; à deux contrôles indépendants, avec $0{,}149^2$. D'où $1 - 0{,}149^2 \approx 0{,}978$.
+4. **Taille minimale.** Il faut $0{,}006\sqrt{n} / 0{,}008 \geq 1{,}96 + 1{,}2816$, soit $\sqrt{n} \geq 4{,}322$ et $n \geq 18{,}68$ : $n = 19$, qui donne 0,905.
+
+::: demonstration
+
+**Données.** $\sigma = 0{,}008$ mm ; cible $\mu_0 = 12{,}000$ mm ; alerte si $|\bar{x} - 12| > 1{,}96\,\sigma / \sqrt{n}$ ; réglage décalé $\mu_1 = 12{,}006$ mm ; exigence : probabilité d'alerte d'au moins 0,90 ; $P(Z \leq 1{,}2816) = 0{,}90$.
+
+**On cherche.** La zone d'acceptation pour $n = 16$, la probabilité d'alerte si $\mu = \mu_1$, la probabilité de détection en deux contrôles, puis le plus petit $n$ qui tient l'exigence.
+
+**Raisonnement.** Démonstration directe : loi de la moyenne sous le réglage décalé, standardisation, événement contraire sur deux épreuves indépendantes, puis résolution d'une inéquation en $\sqrt{n}$.
+
+**Étape 1, la zone d'acceptation.** Avec $n = 16$, $\sigma / \sqrt{n} = 0{,}008 / 4 = 0{,}002$ mm, et la demi-largeur vaut $1{,}96 \times 0{,}002 = 0{,}00392$ mm :
+
+$$11{,}99608 \leq \bar{x} \leq 12{,}00392$$
+
+**Étape 2, la probabilité d'alerte.** Si $\mu = 12{,}006$, $\bar{x} \sim \mathcal{N}(12{,}006 \,; 0{,}002^2)$. On standardise la borne haute :
+
+$$z = \frac{12{,}00392 - 12{,}006}{0{,}002} = -1{,}04$$
+
+Donc $P(\bar{x} > 12{,}00392) = P(Z > -1{,}04) = P(Z < 1{,}04) \approx 0{,}851$. La borne basse est à $z = (11{,}99608 - 12{,}006) / 0{,}002 = -4{,}96$, de probabilité négligeable.
+
+**Étape 3, deux contrôles.** Le décalage échappe à un contrôle avec la probabilité $1 - 0{,}851 = 0{,}149$. Les contrôles portent sur des axes différents, donc ils sont indépendants :
+
+$$P(\text{détection en au plus 2 contrôles}) = 1 - 0{,}149^2 \approx 0{,}978$$
+
+**Étape 4, la taille minimale.** La borne haute vaut $12 + 1{,}96\,\sigma / \sqrt{n}$. En standardisant sous $\mu_1$, l'alerte haute a pour probabilité :
+
+$$P\left(Z > 1{,}96 - \frac{0{,}006\sqrt{n}}{0{,}008}\right)$$
+
+Elle vaut au moins 0,90 quand $1{,}96 - 0{,}006\sqrt{n} / 0{,}008 \leq -1{,}2816$. On isole $\sqrt{n}$ :
+
+$$\sqrt{n} \geq \frac{(1{,}96 + 1{,}2816) \times 0{,}008}{0{,}006} \approx 4{,}322$$
+
+On élève au carré, les deux membres étant positifs : $n \geq 18{,}68$. Le plus petit entier est 19. Contrôle : $P(Z > 1{,}96 - 0{,}006\sqrt{19} / 0{,}008) = P(Z > -1{,}309) \approx 0{,}905$.
+
+**Conclusion.** Avec 16 axes, l'alerte n'a que 0,851 de chances de se déclencher au premier contrôle, et 0,978 en deux contrôles. Pour tenir 0,90 dès le premier contrôle, il faut mesurer 19 axes par heure.
+
+:::
+
+```python run
+from math import sqrt, ceil
+from statistics import NormalDist
+
+SIGMA = 0.008      # mm
+TARGET = 12.000    # mm
+SHIFTED = 12.006   # mm
+Z_ALERT = 1.96
+REQUIRED = 0.90
+CURRENT_N = 16
+
+z = NormalDist()
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def alert_probability(n):
+    se = SIGMA / sqrt(n)
+    high, low = TARGET + Z_ALERT * se, TARGET - Z_ALERT * se
+    shifted = NormalDist(SHIFTED, se)
+    return (1 - shifted.cdf(high)) + shifted.cdf(low)
+
+p_16 = alert_probability(CURRENT_N)
+print(f"n = {CURRENT_N} : zone d'acceptation ± {fr(Z_ALERT * SIGMA / sqrt(CURRENT_N), 5)} mm ; alerte ≈ {fr(p_16)}")
+print(f"détection en au plus 2 contrôles ≈ {fr(1 - (1 - p_16) ** 2)}")
+root = (Z_ALERT + z.inv_cdf(REQUIRED)) * SIGMA / (SHIFTED - TARGET)
+n_min = ceil(root ** 2)
+print(f"√n ≥ {fr(root)} ; n ≥ {fr(root ** 2, 2)} : n = {n_min}, alerte ≈ {fr(alert_probability(n_min))}")
+```
+
+![Exercice 7 : probabilité de déclencher l'alerte au premier contrôle quand le réglage est décalé de 0,006 mm, en fonction du nombre n d'axes mesurés, de 1 à 40 ; n = 16 : 0,851, sous l'exigence 0,90 ; n = 19 : 0,905, au-dessus](img/est-puissance.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La probabilité d'alerte, calculée pour chaque $n$ : plus on mesure d'axes, plus la moyenne est précise et plus le décalage se voit.
+- **Point orange.** Le contrôle actuel, 16 axes, reste sous la ligne rouge des 0,90.
+- **Point vert.** Avec 19 axes, la courbe passe la ligne : 0,905.
+- **Interprétation.** Trois mesures de plus par heure suffisent ; la courbe s'aplatit ensuite, et mesurer 40 axes n'apporterait presque rien.
+
+**Décision : on passe de 16 à 19 axes mesurés par contrôle horaire ; un décalage de 0,006 mm est alors détecté dès le premier contrôle avec une probabilité de 0,905.**
 
 # Ce qu'il faut retenir
 
@@ -502,12 +829,13 @@ for name, m, s in (("X", 18.002, 0.010), ("Y", 18.012, 0.006)):
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Encadrer le vrai réglage | $\bar{x} \pm 1{,}96\,\sigma/\sqrt{n}$ | Les formules |
-| Estimer la variance | $s^2$, division par $n - 1$ | Les formules |
-| Estimer un taux de rebut | $f \pm 1{,}96\sqrt{f(1-f)/n}$ | Exercice 1 |
-| Choisir la taille d'échantillon | $n = 1{,}96^2 f(1-f)/e^2$ | Exercice 1 |
-| Tester un réglage | $Z = \frac{\bar{x} - \mu_0}{\sigma/\sqrt{n}}$, seuil 1,96 | Exercice 2 |
-| Recevoir une machine | centrage par IC, dispersion par $6s$ | Exercice 3 |
+| Encadrer le vrai réglage | $\bar{x} \pm 1{,}96\,\sigma/\sqrt{n}$ | Les formules, exercice 1 |
+| Estimer la variance | $s^2$, division par $n - 1$ | Les formules, exercice 5 |
+| Estimer un taux de rebut | $f \pm 1{,}96\sqrt{f(1-f)/n}$ | Exercices 2 et 4 |
+| Choisir la taille d'échantillon | $n = 1{,}96^2 f(1-f)/e^2$ | Exercice 2 |
+| Tester un réglage | $Z = \frac{\bar{x} - \mu_0}{\sigma/\sqrt{n}}$, seuil 1,96 | Exercices 3 et 5 |
+| Voir un décalage à coup sûr | probabilité d'alerte sous le réglage décalé, choix de $n$ | Exercice 7 |
+| Recevoir une machine | centrage par IC, dispersion par $6s$ | Exercice 6 |
 
 # Ressources et liens
 

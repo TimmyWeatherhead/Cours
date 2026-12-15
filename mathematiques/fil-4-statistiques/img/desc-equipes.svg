@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : la moyenne de la journée est le point d&#x27;équilibre ; chaque équipe est un poids placé à sa moyenne, de hauteur proportionnelle à son nombre de pièces : matin 120 pièces à 25,02 mm, après-midi 80 pièces à 24,97 mm, nuit 50 pièces à 25,05 mm ; équilibre à 25,01 mm (250 pièces) ; sans la nuit, équilibre à 25,00 mm</title>
+<rect x="1" y="1" width="818" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="76" y1="300" x2="754" y2="300" stroke="#1f2937" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="352.0" font-size="12" fill="#374151" text-anchor="middle">24,95</text>
+<line x1="80.0" y1="296" x2="80.0" y2="304" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="135.0" y="352.0" font-size="12" fill="#374151" text-anchor="middle">24,96</text>
+<line x1="135.0" y1="296" x2="135.0" y2="304" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="352.0" font-size="12" fill="#374151" text-anchor="middle">24,97</text>
+<line x1="190.0" y1="296" x2="190.0" y2="304" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="245.0" y="352.0" font-size="12" fill="#374151" text-anchor="middle">24,98</text>
+<line x1="245.0" y1="296" x2="245.0" y2="304" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="352.0" font-size="12" fill="#374151" text-anchor="middle">24,99</text>
+<line x1="300.0" y1="296" x2="300.0" y2="304" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="355.0" y="352.0" font-size="12" fill="#374151" text-anchor="middle">25,00</text>
+<line x1="355.0" y1="296" x2="355.0" y2="304" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="352.0" font-size="12" fill="#374151" text-anchor="middle">25,01</text>
+<line x1="410.0" y1="296" x2="410.0" y2="304" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="465.0" y="352.0" font-size="12" fill="#374151" text-anchor="middle">25,02</text>
+<line x1="465.0" y1="296" x2="465.0" y2="304" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="352.0" font-size="12" fill="#374151" text-anchor="middle">25,03</text>
+<line x1="520.0" y1="296" x2="520.0" y2="304" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="575.0" y="352.0" font-size="12" fill="#374151" text-anchor="middle">25,04</text>
+<line x1="575.0" y1="296" x2="575.0" y2="304" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="352.0" font-size="12" fill="#374151" text-anchor="middle">25,05</text>
+<line x1="630.0" y1="296" x2="630.0" y2="304" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685.0" y="352.0" font-size="12" fill="#374151" text-anchor="middle">25,06</text>
+<line x1="685.0" y1="296" x2="685.0" y2="304" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="352.0" font-size="12" fill="#374151" text-anchor="middle">25,07</text>
+<line x1="740.0" y1="296" x2="740.0" y2="304" stroke="#1f2937" stroke-width="1.2"/>
+<rect x="449.0" y="94.3" width="32" height="205.7" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="465.0" y="86.3" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">matin : 120</text>
+<rect x="174.0" y="162.9" width="32" height="137.1" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="154.9" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">après-midi : 80</text>
+<rect x="614.0" y="214.3" width="32" height="85.7" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="206.3" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">nuit : 50</text>
+<polygon points="410.0,303 396.0,330 424.0,330" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="428.0" y="326.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">journée : 25,01</text>
+<line x1="355.0" y1="300" x2="355.0" y2="111.4" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="355.0" y="102.9" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">matin + après-midi : 25,00</text>
+</svg>
