@@ -115,7 +115,7 @@ Appliquées à la fonction FP1 de la cellule, ces règles donnent l'arbre suivan
 
 ## Règle 4 — Chiffrer une branche terminale : la force d'une ventouse
 
-Une solution n'est retenue que si ses performances chiffrées suffisent. Prenons FT22 (maintenir le carton). Une ventouse plaquée sur le carton subit, d'un côté, la pression atmosphérique et, de l'autre, une pression plus basse. La différence $\Delta p$ crée une **force de maintien** :
+Une solution n'est retenue que si ses performances chiffrées suffisent. Prenons FT22 (maintenir le carton). Une ventouse plaquée sur le carton subit, d'un côté, la pression atmosphérique et, de l'autre, une pression plus basse. La différence $\Delta p$ crée une **force de maintien**, comme la pression d'un gaz sur le piston d'un [vérin](../../physique/fil-4-matiere-contrainte/pression-fluides.md) :
 
 $$F = \Delta p \times S$$
 
@@ -128,7 +128,7 @@ Ici $\Delta p$ est la dépression utile, en pascals, et $S$ la surface de la ven
 - **Résultat.** $F = 60\,000 \times 1{,}963 \times 10^{-3} \approx 117{,}8$ N par ventouse.
 - **Interprétation.** Une ventouse retient au repos environ 12 kg ; il en faut plusieurs dès que le carton bouge.
 
-Mais le carton ne reste pas immobile : le robot l'accélère vers le haut au départ de la montée. Le principe fondamental de la dynamique, projeté sur la verticale, s'écrit $F_{\text{tot}} - m g = m a$. La force à fournir vaut donc $F_{\text{tot}} = m (g + a)$.
+Mais le carton ne reste pas immobile : le robot l'accélère vers le haut au départ de la montée. Le [principe fondamental de la dynamique](../../physique/fil-2-mouvement/dynamique-solide.md), projeté sur la verticale, s'écrit $F_{\text{tot}} - m g = m a$. La force à fournir vaut donc $F_{\text{tot}} = m (g + a)$.
 
 On la multiplie par un **coefficient de sécurité** $s$, pris égal à 2 pour une prise en mouvement. Le nombre de ventouses $n$ doit vérifier :
 
@@ -212,9 +212,13 @@ Les branches terminales du FAST deviendront ensuite les lignes de l'analyse des 
 
 ## Contexte borné DDD : relier le pourquoi au comment
 
-Ce module consomme `Architecture fonctionnelle interne`. Dans le contexte borné **Conception de la cellule**, le bureau d'études d'AeroRive tient les liens entre fonctions de service, fonctions techniques, choix de conception et conditions d'activation.
+La conception pilotée par le domaine (DDD, de l'anglais *Domain-Driven Design*) vient du logiciel. Elle découpe un projet en **contextes bornés** : dans chacun, un responsable tient un modèle, et chaque mot n'y a qu'un sens. Le cours [Le langage omniprésent et les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) présente cette notion, appelée aussi contexte délimité.
 
-**Entrée.** `Architecture fonctionnelle interne`. **Sortie publiée.** `Architecture fonctionnelle candidate`, révisée et reliée aux identifiants FP/FC/FT, qui devient une entrée du modèle SADT/IDEF0 et de l'analyse des défaillances. L'invariant est que chaque fonction terminale réponde à un « comment ? » relié en remontant à un « pourquoi ? » ; une idée de solution seule ne crée pas une fonction validée.
+Ce cours reçoit l'`Architecture fonctionnelle interne`, publiée par le cours précédent. Il appartient au contexte borné **Conception de la cellule**. Le bureau d'études d'AeroRive y tient les liens entre fonctions de service, fonctions techniques, choix de conception et conditions d'activation.
+
+**Entrée.** `Architecture fonctionnelle interne`. **Sortie publiée.** `Architecture fonctionnelle candidate`, révisée et reliée aux codes des fonctions de service et des fonctions techniques. Elle devient une entrée du modèle SADT et IDEF0, puis de l'analyse des défaillances.
+
+**Invariant.** Un invariant est une règle qui doit rester vraie à chaque révision. Ici, chaque fonction terminale répond à un « comment ? » relié, en remontant, à un « pourquoi ? ». Une idée de solution seule ne crée pas une fonction validée.
 
 # Exemple travaillé
 

@@ -127,7 +127,7 @@ On découpe la solution en constituants assez gros pour être lisibles, assez fi
 **Ce que cela représente.**
 
 - **Données.** Palette de longueur $L = 1{,}2$ m et de largeur $\ell = 0{,}8$ m, grand côté perpendiculaire au rayon ; centre à $d = 1{,}5$ m du robot ; rayon d'action $R = 2{,}4$ m.
-- **Méthode.** Le coin le plus éloigné est à $d + \ell/2$ le long du rayon et à $L/2$ de côté. Le théorème de Pythagore donne $r = \sqrt{(d + \ell/2)^2 + (L/2)^2}$.
+- **Méthode.** Le coin le plus éloigné est à $d + \ell/2$ le long du rayon et à $L/2$ de côté. Le [théorème de Pythagore](../../mathematiques/fil-2-geometrie-vecteurs/pythagore-controle-equerre.md) donne $r = \sqrt{(d + \ell/2)^2 + (L/2)^2}$.
 - **Résultat.** $r = \sqrt{1{,}9^2 + 0{,}6^2} = \sqrt{3{,}97} \approx 1{,}99$ m, donc $r < R$.
 - **Interprétation.** Vu de dessus, le robot atteint tout le poste, coin le plus éloigné compris, avec $R - r \approx 0{,}41$ m de réserve.
 
@@ -265,9 +265,13 @@ La matrice de contribution prépare aussi la fin du fil. Une fonction assurée p
 
 ## Contexte borné DDD : décomposer la solution retenue
 
-Ce module appartient au contexte borné **Conception de la cellule**. Il reçoit `CdCF approuvé` et `Offre retenue`, puis le bureau d'études d'AeroRive maintient le modèle fonctionnel interne : constituants, fonctions techniques et contribution à chaque fonction de service.
+Ce passage emprunte ses mots à une méthode venue de l'informatique : la conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*). Le cours d'informatique [Le langage omniprésent et les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) la présente. Un contexte borné est une partie du projet où chaque mot garde un seul sens.
 
-**Entrées.** `CdCF approuvé` et `Offre retenue`. **Sortie publiée.** `Architecture fonctionnelle interne`, avec ses codes et sa matrice de contribution, consommée par le cours FAST. L'invariant est qu'aucune fonction de service prioritaire n'est sans contribution et qu'aucune fonction technique n'est dépourvue d'un constituant responsable. La sélection du fournisseur et le contenu du contrat restent dans leur propre contexte.
+Ce module appartient au contexte borné **Conception de la cellule**. Il reçoit `CdCF approuvé` et `Offre retenue`. Le bureau d'études d'AeroRive y tient le modèle fonctionnel interne : constituants, fonctions techniques et contribution à chaque fonction de service.
+
+**Entrées.** `CdCF approuvé` et `Offre retenue`. **Sortie publiée.** `Architecture fonctionnelle interne`, avec ses codes et sa matrice de contribution. Le cours sur le [diagramme FAST](diagramme-fast.md) la reprend ensuite.
+
+L'invariant est la règle qui reste vraie d'un bout à l'autre du module. Ici, aucune fonction de service prioritaire ne reste sans contribution. Aucune fonction technique ne reste sans constituant responsable. Le choix du fournisseur et le contenu du contrat restent dans leur propre contexte.
 
 # Exemple travaillé
 
@@ -706,5 +710,5 @@ print(f"Dépense évitée : {LABELER_COST_KEUR} k€")
 - [Analyse fonctionnelle interne et fonctions techniques](https://www.youtube.com/results?search_query=analyse+fonctionnelle+interne+fonction+technique)
 - [Fonction de service et fonction technique](https://www.youtube.com/results?search_query=fonction+de+service+fonction+technique+analyse+fonctionnelle)
 - [Cellule robotisée de palettisation](https://www.youtube.com/results?search_query=cellule+robotis%C3%A9e+palettisation+cartons)
-- [NF EN 1325, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)
+- [NF EN 1325, vocabulaire du management par la valeur, Association française de normalisation (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)
 - [NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)

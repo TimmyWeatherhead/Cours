@@ -8,7 +8,7 @@ ordre: 6
 resume: Le contexte de fabrication AeroRive possède la gamme, l'AMDEC procédé, le plan de contrôle et les résultats des lots de supports aéronautiques. Le cours suit la pièce de la réception matière à l'emballage, puis transmet les exigences de format, d'identification et de flux au contexte d'intégration.
 ---
 
-> **Fil rouge 2 (analyse fonctionnelle technique)** · **Référentiel : NF EN IEC 60812, analyse des modes de défaillance et de leurs effets ; Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) ; Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534)** · **Vient de** : [Des fonctions techniques à l'AMDEC](vers-amdec.md) · **Sert à** : [AMDEC moyen neuf, chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md), [Fiabilité](../../mathematiques/fil-4-statistiques/fiabilite.md), [Lean Six Sigma](../../management-de-projet/fil-3-qualite-lean/lean-six-sigma.md)
+> **Fil rouge 2 (analyse fonctionnelle technique)** · **Référentiel : norme française (NF) reprenant une norme européenne (EN), NF EN IEC 60812, reprise d'une norme de la Commission électrotechnique internationale (IEC), analyse des modes de défaillance et de leurs effets ; Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) ; Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, fiches du répertoire national des certifications professionnelles (RNCP) 39056 puis 42534)** · **Vient de** : [Des fonctions techniques à l'analyse des modes de défaillance, de leurs effets et de leur criticité (AMDEC)](vers-amdec.md) · **Sert à** : [AMDEC moyen neuf, chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md), [Fiabilité](../../mathematiques/fil-4-statistiques/fiabilite.md), [Lean Six Sigma](../../management-de-projet/fil-3-qualite-lean/lean-six-sigma.md)
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétences « Développer » et « Produire », ressources de conception, méthodes, qualité et production industrielle ; approfondissement : Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534), conception de systèmes mécaniques industriels complexes
 
@@ -22,6 +22,7 @@ Le fil rouge suit une entreprise fictive qui fabrique un support de rail de siè
 
 ::: facile
 Une gamme décrit les étapes pour fabriquer une pièce.
+On utilise l'analyse des modes de défaillance, de leurs effets et de leur criticité (AMDEC).
 Une AMDEC procédé cherche ce qui peut rater à chaque étape.
 L'équipe prévoit comment éviter le défaut ou le détecter.
 :::
@@ -36,12 +37,14 @@ Une AMDEC commence par un périmètre écrit. Sans cette limite, deux groupes an
 | AMDEC procédé | Les opérations qui fabriquent ou transforment le produit | Une opération peut-elle créer ou laisser passer un défaut ? |
 | AMDEC moyen | La machine ou l'équipement de production | Le moyen peut-il perdre sa fonction, arrêter la ligne ou produire une dérive ? |
 
-Ce cours étudie les opérations de fabrication du support. Une perceuse qui perd sa position relève de l'AMDEC moyen ; le trou décalé créé par cette dérive relève de l'AMDEC procédé ; la position du trou qui rendrait la pièce impropre à sa fonction se traite aussi dans l'AMDEC produit. Les analyses communiquent leurs résultats, mais ne fusionnent pas leurs périmètres.
+Ce cours étudie les opérations de fabrication du support. Prenons une perceuse qui perd sa position : cette dérive relève de l'AMDEC moyen. Le trou décalé qu'elle crée relève de l'AMDEC procédé.
 
-L'AMDEC procédé ne remplace ni l'analyse de risques pour la sécurité au travail ni une procédure de conformité du moyen. Pour un équipement neuf visé à partir du 20 janvier 2027, l'analyse de fabrication de la pièce reste distincte des obligations applicables au fabricant de la machine selon le règlement (UE) 2023/1230.
+Si la position du trou rend la pièce impropre à sa fonction, l'[AMDEC produit](vers-amdec.md) la traite aussi. Les analyses communiquent leurs résultats, mais ne fusionnent pas leurs périmètres.
+
+L'AMDEC procédé ne remplace ni l'analyse de risques pour la sécurité au travail ni une procédure de conformité du moyen. Prenons un équipement neuf visé à partir du 20 janvier 2027. L'analyse de fabrication de la pièce y reste distincte des obligations du fabricant de la machine, fixées par le règlement (UE) 2023/1230.
 
 ::: facile
-Le produit, le procédé et la machine sont trois objets différents.
+Le produit, le procédé et la machine sont 3 objets différents.
 On écrit le périmètre avant d'ouvrir la grille.
 Une même défaillance peut demander plusieurs analyses liées.
 :::
@@ -67,9 +70,13 @@ Un changement d'outil ou de réglage peut être une étape à part.
 
 ## Constituer un groupe qui connaît le travail
 
-L'AMDEC procédé est un travail d'équipe. Le pilote prépare le périmètre, anime les séances et suit le plan d'action. Les personnes de fabrication décrivent la réalité de l'opération. La qualité apporte les exigences et les résultats de contrôle. Les méthodes expliquent la gamme et les paramètres. La maintenance précise l'état des moyens. La logistique décrit l'identification et les transferts. Le fournisseur d'un procédé spécial contribue aux opérations qu'il réalise.
+L'AMDEC procédé est un travail d'équipe. Le pilote prépare le périmètre, anime les séances et suit le plan d'action. Les personnes de fabrication décrivent la réalité de l'opération. La qualité apporte les exigences et les résultats de contrôle. Les méthodes expliquent la gamme et les paramètres. La maintenance précise l'état des moyens.
 
-L'équipe garde les faits séparés des hypothèses. « L'opérateur oublie souvent » n'est pas une cause suffisamment précise ; « le réglage de l'origine est recopié manuellement depuis une feuille sans contrôle de révision » décrit une condition vérifiable. Les personnes ne sont pas notées dans l'AMDEC : on analyse les tâches, les moyens, l'information et les conditions du système de travail.
+La logistique décrit l'identification et les transferts. Le fournisseur d'un procédé spécial contribue aux opérations qu'il réalise.
+
+L'équipe garde les faits séparés des hypothèses. « L'opérateur oublie souvent » n'est pas une cause suffisamment précise ; « le réglage de l'origine est recopié manuellement depuis une feuille sans contrôle de révision » décrit une condition vérifiable.
+
+Les personnes ne sont pas notées dans l'AMDEC : on analyse les tâches, les moyens, l'information et les conditions du système de travail.
 
 ::: facile
 Les personnes qui font le travail participent à l'analyse.
@@ -156,13 +163,15 @@ Le groupe peut calculer un indice conventionnel :
 
 $$C = G \times O \times D$$
 
-où $G$ est la gravité, $O$ l'occurrence et $D$ la difficulté de détection. Ici, une valeur élevée de $D$ signifie que le défaut échappe facilement aux contrôles. Certaines organisations utilisent des noms, des échelles ou des règles de priorité différents. Il faut donc conserver la définition avec le résultat.
+où $G$ est la gravité, $O$ l'occurrence et $D$ la difficulté de détection. Ici, une valeur élevée de $D$ signifie que le défaut échappe facilement aux contrôles. Certaines organisations utilisent d'autres noms, d'autres échelles ou d'autres règles de priorité : on conserve donc toujours la définition à côté du résultat, pour que la note garde son sens.
 
-Un indice n'est pas une probabilité ni une preuve de conformité. Deux lignes de même produit peuvent avoir des combinaisons différentes. La gravité ne doit pas être compensée mécaniquement par une faible occurrence ou une bonne détection : les risques liés à la sécurité, aux exigences réglementaires ou aux caractéristiques critiques suivent les règles de décision de l'entreprise et les textes applicables.
+Un indice n'est pas une probabilité ni une preuve de conformité. Deux lignes de même produit peuvent avoir des combinaisons différentes. Une faible occurrence ou une bonne détection ne compense pas mécaniquement la gravité.
+
+Les risques liés à la sécurité, aux exigences réglementaires ou aux caractéristiques critiques suivent les règles de décision de l'entreprise et les textes applicables.
 
 ::: facile
 Les notes servent à décider où regarder d'abord.
-Elles ne prédisent pas exactement l'avenir.
+Elles restent des estimations.
 Le groupe explique chaque note par un fait ou une hypothèse.
 :::
 
@@ -187,9 +196,9 @@ La criticité résiduelle est recotée après mise en place et vérification de 
 
 **Raisonnement.** Démonstration directe : on applique la même convention de cotation avant et après action. Seules les notes justifiées par les résultats du contrôle changent.
 
-**Étape 1.** Avant action, $C = 3 \times 3 \times 3 = 27$.
+**Étape 1.** Avant action, $C = G \times O \times D = 3 \times 3 \times 3 = 27$.
 
-**Étape 2.** Après action observée, $C' = 3 \times 2 \times 1 = 6$.
+**Étape 2.** Après action observée, $C' = G \times O' \times D' = 3 \times 2 \times 1 = 6$.
 
 **Étape 3.** La gravité reste à 3, car le défaut aurait toujours le même effet s'il échappait au nouveau contrôle.
 
@@ -198,7 +207,7 @@ La criticité résiduelle est recotée après mise en place et vérification de 
 
 ## Prévenir, détecter et contenir : trois fonctions différentes
 
-La prévention agit avant que la cause ne produise le mode. La détection reconnaît le mode avant qu'il n'atteigne l'étape suivante. Le confinement limite la propagation après la découverte du défaut. Ces fonctions se complètent mais ne se substituent pas.
+La prévention agit avant que la cause ne produise le mode. La détection reconnaît le mode avant qu'il n'atteigne l'étape suivante. Le confinement, lui, limite la propagation une fois le défaut découvert, en bloquant les pièces déjà produites. Aucune des trois ne remplace les autres.
 
 | Réponse | Moment | Exemple |
 |---|---|---|
@@ -210,7 +219,7 @@ Pour une caractéristique importante, le plan de contrôle précise quoi mesurer
 
 ::: facile
 Prévenir évite le défaut.
-Détecter le voit avant qu'il continue.
+Détecter repère le défaut avant l'étape suivante.
 Contenir empêche un défaut découvert de se propager.
 :::
 
@@ -234,6 +243,7 @@ Un résultat conforme ne prouve que la caractéristique mesurée dans les condit
 L'équipe vérifie aussi la chaîne des instruments : l'instrument doit être adapté à la tolérance, son statut doit être valide et la méthode doit permettre de répéter la mesure. Si deux équipes lisent les mêmes pièces différemment, le système de mesure devient lui-même un sujet d'analyse.
 
 ::: facile
+Rappel : analyse des modes de défaillance, de leurs effets et de leur criticité (AMDEC).
 L'AMDEC dit pourquoi un contrôle est utile.
 Le plan de contrôle dit comment le faire.
 Une réaction écrite aide quand un résultat sort de la règle.
@@ -251,7 +261,7 @@ Dans une étude avancée, les notes d'occurrence et de détection reposent parfo
 
 Le produit des notes ne suffit pas pour classer les trois scénarios. L'équipe compare aussi la gravité, la qualité des données, la possibilité de contenir le défaut, la robustesse des contrôles et l'effort requis pour apprendre. La ligne de perte d'identification peut mériter une action de collecte d'information avant qu'un chiffre moyen ne la place trop bas.
 
-Une analyse de sensibilité consiste à recalculer la priorité avec les bornes plausibles. Si le classement change selon une note incertaine, le groupe l'indique et définit une mesure de réduction d'incertitude. Une campagne de mesure, un essai d'aptitude, une étude de répétabilité ou une surveillance temporaire peuvent fournir des données plus solides.
+Une analyse de sensibilité consiste à recalculer la priorité avec les bornes plausibles. Si le classement change selon une note incertaine, le groupe l'indique et définit une mesure de réduction d'incertitude. Une campagne de mesure, un essai d'aptitude, une étude de répétabilité ([maîtrise statistique des procédés (MSP) et capabilité](../../mathematiques/fil-4-statistiques/msp-capabilite.md)) ou une surveillance temporaire peuvent fournir des données plus solides.
 
 Les interactions entre opérations demandent aussi de remonter la chaîne. Un contrôle peut être efficace isolément, mais devenir inopérant si l'identification de lot se perd au transfert. La revue examine alors les dépendances : outil → programme → pièce → mesure → enregistrement → libération du lot. Les ruptures d'interface deviennent des lignes ou des actions propres.
 
@@ -262,7 +272,7 @@ Les interactions entre opérations demandent aussi de remonter la chaîne. Un co
 
 **Raisonnement.** Raisonnement par disjonction de cas : on calcule les deux bornes de la première ligne, puis l'indice de la seconde. La comparaison signale si les hypothèses peuvent renverser l'ordre.
 
-**Étape 1.** La perte d'identification vaut au minimum $3 \times 1 \times 3 = 9$ et au maximum $3 \times 3 \times 4 = 36$.
+**Étape 1.** Les notes sont positives, donc le produit croît quand $O$ ou $D$ croît : ses extrêmes sont atteints aux bornes. La perte d'identification vaut au minimum $G \times O_{\min} \times D_{\min} = 3 \times 1 \times 3 = 9$ et au maximum $G \times O_{\max} \times D_{\max} = 3 \times 3 \times 4 = 36$.
 
 **Étape 2.** La bavure vaut $2 \times 2 \times 2 = 8$.
 
@@ -275,7 +285,7 @@ L'analyse avancée ne remplace pas le jugement responsable. Elle rend visible l'
 
 ## Animer et maintenir l'analyse au poste
 
-Une AMDEC procédé utile n'est pas produite par une personne seule qui remplit des cases. L'équipe réunit les compétences qui voient les étapes sous des angles différents : méthodes, production, qualité, maintenance, conception produit et, selon l'opération, métrologie ou santé-sécurité. L'animateur garde le périmètre et le vocabulaire stables ; le propriétaire de la gamme répond des décisions et des actions.
+Une personne seule qui remplit des cases ne produit pas une AMDEC procédé utile. L'équipe réunit les compétences qui voient les étapes sous des angles différents : méthodes, production, qualité, maintenance, conception produit et, selon l'opération, métrologie ou santé-sécurité. L'animateur garde le périmètre et le vocabulaire stables ; le propriétaire de la gamme répond des décisions et des actions.
 
 Une revue peut suivre huit passes courtes :
 
@@ -288,22 +298,26 @@ Une revue peut suivre huit passes courtes :
 7. **Transférer au poste.** Mettre à jour instruction, plan de contrôle, maintenance, réaction aux écarts, formation et enregistrements.
 8. **Vérifier l'efficacité.** Examiner les résultats de lots ou d'essais convenus, les dérives et les incidents ; maintenir ouvertes les hypothèses non démontrées.
 
-La revue ne cherche pas un accord artificiel sur chaque chiffre. Si une personne cote l'occurrence à 2 et une autre à 4, le compte rendu capture la définition de l'échelle, les données consultées et la raison du désaccord. Le pilote choisit la suite : vérifier les incidents, conduire une observation, lancer une étude de mesure ou retenir provisoirement la valeur prudente définie par les règles internes.
+La revue ne cherche pas un accord artificiel sur chaque chiffre. Si une personne cote l'occurrence à 2 et une autre à 4, le compte rendu capture la définition de l'échelle, les données consultées et la raison du désaccord.
+
+Le pilote choisit la suite : vérifier les incidents, conduire une observation, lancer une étude de mesure ou retenir provisoirement la valeur prudente définie par les règles internes.
 
 | Événement déclencheur | Mise à jour à considérer |
 |---|---|
 | Changement de matière, fournisseur ou définition produit | Réviser les modes, causes, caractéristiques et preuves affectés |
 | Nouvelle machine, nouvel outil ou nouvelle version de programme | Réexaminer la gamme, la validation de démarrage et les interfaces avec l'AMDEC moyen |
 | Dérive du procédé ou résultat hors tolérance | Isoler le produit concerné, vérifier la réaction, les lots exposés et la maîtrise de la cause |
-| Modification du plan de contrôle ou de la fréquence | Confirmer que le risque, la capacité du procédé et les exigences justifient le changement |
+| Modification du plan de contrôle ou de la fréquence | Confirmer que le risque, la [capabilité du procédé](../../mathematiques/fil-4-statistiques/msp-capabilite.md) et les exigences justifient le changement |
 | Incident, réclamation, rebut ou reprise répétée | Rapprocher les données de l'analyse, revoir la cotation et ouvrir une action si nécessaire |
 | Action terminée | Vérifier une preuve d'installation puis une preuve de performance en production représentative |
 
-La fréquence ne se décide pas en fonction du seul coût de contrôle. Une mesure à 100 % peut manquer une erreur si le montage ou l'instrument est mal adapté ; un prélèvement peut être suffisant pour un paramètre stable et démontré, dans un cadre qualité donné. Le choix dépend de l'exigence, de la capacité observée, de la détection, de la gravité d'échappée et des règles client. Si la caractéristique est spéciale ou soumise à une validation particulière, l'équipe reprend les obligations et documents applicables avant d'approuver une réduction de contrôle.
+La fréquence ne se décide pas en fonction du seul coût de contrôle. Une mesure à 100 % peut manquer une erreur si le montage ou l'instrument est mal adapté. À l'inverse, un prélèvement peut suffire pour un paramètre stable et démontré, dans un cadre qualité donné.
+
+Le choix dépend de l'exigence, de la capacité observée, de la détection, de la gravité d'échappée et des règles client. Si la caractéristique est spéciale ou soumise à une validation particulière, l'équipe reprend les obligations et documents applicables avant d'approuver une réduction de contrôle.
 
 ### Approfondissement : maîtriser les interfaces et la preuve (BAC+5)
 
-Une chaîne de fabrication combine parfois plusieurs propriétaires : le bureau méthodes définit le programme, l'opérateur sélectionne la référence, la maintenance protège la configuration, le service qualité libère le lot et le système d'information conserve l'historique. Une ligne « mauvaise version utilisée » ne sera maîtrisée que si les interfaces entre ces rôles sont décrites et vérifiables.
+Une chaîne de fabrication combine parfois plusieurs propriétaires. Le bureau méthodes définit le programme et l'opérateur sélectionne la référence. La maintenance protège la configuration, le service qualité libère le lot et le système d'information conserve l'historique. Une ligne « mauvaise version utilisée » ne sera maîtrisée que si les interfaces entre ces rôles sont décrites et vérifiables.
 
 Pour une action d'identification automatique, l'ingénieur peut construire une matrice de preuve plutôt qu'annoncer « risque supprimé » :
 
@@ -317,7 +331,9 @@ Pour une action d'identification automatique, l'ingénieur peut construire une m
 
 Une preuve montre un résultat dans un périmètre, un état de configuration et une date donnés. Elle ne s'étend pas automatiquement à une autre référence, un autre site ou une version logicielle modifiée. À chaque changement, le responsable vérifie quels essais restent représentatifs et si les critères d'acceptation ont changé.
 
-Le niveau BAC+5 consiste à arbitrer entre risque, coût, capacité, robustesse et information encore manquante. Pour rendre l'arbitrage défendable, l'équipe documente les options rejetées, les hypothèses, les personnes responsables, les échéances, le risque résiduel, les conditions d'arrêt et le fait qui déclenchera une nouvelle revue. Elle évite de comparer uniquement la somme des produits $G\times O\times D$ : une gravité élevée, une cause inconnue ou une barrière dépendante d'une même source d'énergie peut exiger une décision particulière, même si le total arithmétique paraît faible.
+Le niveau BAC+5 consiste à arbitrer entre risque, coût, capacité, robustesse et information encore manquante. L'équipe évite de comparer uniquement la somme des produits $G\times O\times D$. Une gravité élevée, une cause inconnue ou une barrière dépendante d'une même source d'énergie peut exiger une décision particulière, même si le total arithmétique paraît faible.
+
+Pour rendre l'arbitrage défendable, l'équipe documente les options rejetées, les hypothèses, les personnes responsables, les échéances, le risque résiduel, les conditions d'arrêt et le fait qui déclenchera une nouvelle revue.
 
 ::: facile
 Une équipe écrit la gamme telle qu'elle est réellement utilisée.
@@ -328,7 +344,9 @@ Une action n'est close qu'après une preuve adaptée.
 
 ## Lien avec le règlement des moyens neufs
 
-Ce cours porte sur le procédé qui fabrique la pièce. Il ne déclare pas que la machine est conforme au règlement (UE) 2023/1230. Pour les machines neuves mises sur le marché ou en service à partir du 20 janvier 2027, le fabricant porte les obligations qui lui reviennent au titre du règlement, dont l'évaluation de conformité applicable et la documentation technique. L'AMDEC procédé de l'utilisateur ne remplace pas ces tâches. [Règlement (UE) 2023/1230, articles 10, 21, 24, 25 et 54](https://eur-lex.europa.eu/eli/reg/2023/1230/en)
+Ce cours porte sur le procédé qui fabrique la pièce.
+
+Il ne déclare pas la machine conforme au règlement (UE) 2023/1230. Pour une machine neuve mise sur le marché ou en service à partir du 20 janvier 2027, le fabricant porte l'évaluation de conformité applicable et la documentation technique. L'AMDEC procédé de l'utilisateur ne remplace pas ces tâches. [Règlement (UE) 2023/1230, articles 10, 21, 24, 25 et 54](https://eur-lex.europa.eu/eli/reg/2023/1230/en)
 
 Le groupe peut néanmoins constater qu'une étape de fabrication dépend d'une fonction de la machine : sélection du programme, bridage, aspiration, mesure ou arrêt en cas d'écart. Il transmet cette information à l'équipe d'intégration ou au responsable de l'AMDEC moyen. Le point de passage contient la cause, l'effet, la preuve actuelle, l'action demandée et le responsable de réponse.
 
@@ -349,25 +367,35 @@ flowchart LR
     D --> J["Résultats des lots<br/>et amélioration"]
 ```
 
-Le cours précédent [Des fonctions techniques à l'AMDEC](vers-amdec.md) étudie la cellule de palettisation conçue par Mécapont comme son produit. Ici, l'équipe étudie séparément le procédé qui usine et emballe les supports manipulés par cette cellule. Le lien entre les contextes passe par les formats de carton, l'identification, la traçabilité et les besoins de flux. Si une cause relève du moyen, la ligne est liée à l'analyse de la machine prévue dans le [Fil 3](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md). Les exigences et essais de la cellule restent liés au [cahier des charges fonctionnel](../fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md).
+Le cours précédent [Des fonctions techniques à l'AMDEC](vers-amdec.md) étudie la cellule de palettisation conçue par Mécapont comme son produit. Ici, l'équipe étudie séparément le procédé qui usine et emballe les supports manipulés par cette cellule. Le lien entre les contextes passe par les formats de carton, l'identification, la traçabilité et les besoins de flux.
 
-La chaîne ne s'arrête pas à la note : l'AMDEC transmet des contrôles au plan de surveillance, des actions aux responsables, et des hypothèses à la revue de risques. Les résultats des lots ramènent ensuite de nouvelles données à l'équipe.
+Si une cause relève du moyen, la ligne est liée à l'analyse de la machine prévue dans le [fil 3](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md). Les exigences et essais de la cellule restent liés au [cahier des charges fonctionnel](../fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md).
+
+Une fois les notes posées, l'AMDEC transmet des contrôles au plan de surveillance, des actions aux responsables, et des hypothèses à la revue des [risques](../../management-de-projet/fil-4-pilotage/risques.md). Les résultats des lots ramènent ensuite de nouvelles données à l'équipe.
 
 ## Contexte borné DDD : procédé de fabrication
+
+Un **contexte borné** vient de la conception pilotée par le domaine (DDD, de l'anglais « Domain-Driven Design ») : une équipe y tient un modèle, et chaque mot n'y a qu'un sens. Le cours [Le langage omniprésent et les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) présente cette notion.
 
 Le contexte méthodes/production/qualité est la référence pour la gamme réellement exécutée, les opérations, les caractéristiques du produit, les contrôles, les lots et la réaction aux écarts. Une cause relevant d'un moyen est transmise au propriétaire de sa conception ou de son intégration ; l'AMDEC procédé ne change pas elle-même une configuration de machine.
 
 **Entrées.** Définition et révision du support, exigences produit, séquence de fabrication, formats de carton et règles d'identification. **Sorties.** `Gamme et contrôle définis`, risques procédé affectés, critères d'arrêt ou de confinement, retours de lots et besoins d'identification et de manutention transmis au contexte moyen.
 
-**Invariant.** Un résultat de mesure appartient au lot, à l'opération et au plan de contrôle appliqué. Un changement de plan, de matière ou de programme garde sa date d'effet : les enregistrements anciens ne sont pas recalculés comme s'ils venaient de la nouvelle version. Les événements de production alimentent la revue de procédé et, lorsqu'ils révèlent une cause moyen, la revue du Fil 3.
+**Invariant.** Un résultat de mesure appartient au lot, à l'opération et au plan de contrôle appliqué.
+
+Un changement de plan, de matière ou de programme garde sa date d'effet : les enregistrements anciens ne sont pas recalculés comme s'ils venaient de la nouvelle version. Les événements de production alimentent la revue de procédé et, lorsqu'ils révèlent une cause liée au moyen, la revue du fil 3.
 
 # Exemple travaillé
 
 ## Cas fil rouge : fabriquer un support de rail
 
-Le fabricant fictif reçoit un lopin matière identifié, usine quatre perçages et deux surfaces d'appui, ébavure, lave, contrôle et emballe le support. Les cotes d'exemple ne décrivent aucune pièce réelle. L'exigence illustrée est la position de quatre trous par rapport à une référence de la pièce. Le document de fabrication prévoit une tolérance de position de 0,20 mm et une mesure de première pièce.
+Le fabricant fictif reçoit un lopin matière identifié, usine quatre perçages et deux surfaces d'appui, ébavure, lave, contrôle et emballe le support. Les cotes d'exemple ne décrivent aucune pièce réelle.
 
-L'équipe choisit l'opération « régler et lancer le perçage ». Elle décrit le mode « position des trous hors tolérance », l'effet « la pièce ne s'assemble pas dans le gabarit client », et une cause « mauvais repère ou mauvaise version du programme chargé ». Le contrôle actuel mesure la première pièce seulement. Le défaut d'une pièce suivante peut donc se propager si l'outil glisse ou si le réglage change.
+L'exigence illustrée est la position de quatre trous par rapport à une référence de la pièce. Le document de fabrication prévoit une tolérance de position de 0,20 mm et une mesure de première pièce.
+
+L'équipe choisit l'opération « régler et lancer le perçage ». Elle décrit le mode « position des trous hors tolérance », l'effet « la pièce ne s'assemble pas dans le gabarit client », et une cause « mauvais repère ou mauvaise version du programme chargé ».
+
+Le contrôle actuel mesure la première pièce seulement. Le défaut d'une pièce suivante peut donc se propager si l'outil glisse ou si le réglage change.
 
 | Élément de la ligne | État initial |
 |---|---|
@@ -386,9 +414,10 @@ Le responsable méthodes est propriétaire de l'association programme-référenc
 
 ## Revue de la cotation après une campagne pilote
 
-Après une série pilote, l'équipe constate que le contrôle automatique empêche le mauvais programme et que les mesures de 30 pièces restent conformes. Les chiffres ci-dessous sont des données de formation, pas un taux industriel certifié. La fréquence passe de 3 à 1 selon l'échelle du cours ; la détection passe de 3 à 1. La gravité reste à 3.
+Après la série pilote, le contrôle automatique empêche le mauvais programme et les mesures de 30 pièces restent conformes. Les chiffres ci-dessous sont des données de formation, pas un taux industriel certifié. L'occurrence $O$ passe de 3 à 1 selon l'échelle du cours ; la non-détection $D$ passe de 3 à 1. La gravité reste à 3.
 
 :::: calcul Cotation illustrative après action
+- [2] On part de la définition de l'indice résiduel : $C' = G' \times O' \times D'$.
 - [3] L'indice initial vaut $C = 3 \times 3 \times 3 = 27$.
 - [3] La gravité ne change pas : $G' = 3$.
 - [3] La prévention vérifiée fait passer l'occurrence retenue à $O' = 1$.
@@ -441,7 +470,7 @@ La gamme initiale comporte débit, usinage, ébavurage, lavage, contrôle et emb
 
 **Raisonnement.** Démonstration directe : on découpe les opérations quand le but, le moyen ou la cause possible change.
 
-**Étape 1.** Séparer la réception matière et l'identification, le débit, le montage, le chargement/validation du programme, l'usinage, le contrôle première pièce, l'usinage du lot, l'ébavurage, le lavage, le séchage, l'identification du bac, l'attente protégée, le contrôle final et l'emballage.
+**Étape 1.** Séparer d'abord la réception matière et l'identification, le débit, le montage, puis le chargement et la validation du programme. Viennent ensuite l'usinage, le contrôle première pièce et l'usinage du lot. La gamme se termine par l'ébavurage, le lavage, le séchage, l'identification du bac, l'attente protégée, le contrôle final et l'emballage.
 
 **Étape 2.** Vérifier le programme avant l'usinage. Contrôler le bac et le temps d'attente au transfert entre lavage et contrôle.
 
@@ -489,7 +518,7 @@ L'équipe retient pour la cause « mauvaise version du programme » $G=3$, $O=3$
 
 **Raisonnement.** Démonstration directe : on calcule les indices, puis on revient aux effets et aux critères qui justifient chaque note.
 
-**Étape 1.** Programme : $C = 3 \times 3 \times 3 = 27$. Bavure : $C = 2 \times 2 \times 1 = 4$.
+**Étape 1.** On applique $C = G \times O \times D$. Programme : $C = 3 \times 3 \times 3 = 27$. Bavure : $C = 2 \times 2 \times 1 = 4$.
 
 **Étape 2.** Le trou hors position peut bloquer l'assemblage, et le défaut peut échapper aux contrôles. La bavure est repérée avant expédition dans ce scénario.
 
@@ -500,7 +529,11 @@ L'équipe retient pour la cause « mauvaise version du programme » $G=3$, $O=3$
 
 ## Exercice 4 — Distinguer prévention, détection et confinement
 
-Pour empêcher le chargement du mauvais programme, l'équipe propose : (a) associer l'ordre de fabrication au fichier approuvé ; (b) mesurer le premier article après chaque changement ; (c) bloquer le lot depuis la dernière mesure conforme si une pièce échoue.
+L'équipe veut empêcher le chargement du mauvais programme. Elle propose trois actions :
+
+- (a) associer l'ordre de fabrication au fichier approuvé ;
+- (b) mesurer le premier article après chaque changement ;
+- (c) bloquer le lot depuis la dernière mesure conforme si une pièce échoue.
 
 Classez chaque action et indiquez la preuve à collecter.
 
@@ -510,6 +543,19 @@ Classez chaque action et indiquez la preuve à collecter.
 **On cherche.** Leur fonction et leur vérification.
 
 **Raisonnement.** Démonstration directe : on classe les actions selon le moment où elles limitent le défaut.
+
+On place chaque action sur la chronologie du défaut, avec le tableau « Prévenir, détecter et contenir ».
+
+:::: calcul Classement des trois actions selon leur moment
+- [3] Action (a) : elle agit avant que la cause ne produise le mode, puisque le fichier est choisi par l'ordre de fabrication.
+- [4] Le moment « avant l'apparition » correspond à la ligne « Prévenir » du tableau : (a) est une prévention.
+- [3] Action (b) : elle agit après l'apparition d'un réglage faux, mais avant le transfert du lot.
+- [4] Le moment « avant transfert » correspond à la ligne « Détecter » : (b) est une détection.
+- [3] Action (c) : elle agit après la découverte d'une pièce hors tolérance.
+- [4] Le moment « après découverte » correspond à la ligne « Contenir » : (c) est un confinement.
+- [1] Résultat : (a) prévention, (b) détection, (c) confinement.
+
+::::
 
 **Étape 1.** L'association automatique du fichier prévient la sélection incorrecte. Preuve : test de correspondance référence-version.
 
@@ -522,7 +568,7 @@ Classez chaque action et indiquez la preuve à collecter.
 
 ## Exercice 5 — Choisir un contrôle adapté
 
-Le diamètre d'un trou est une caractéristique définie par le plan. L'équipe hésite entre contrôle visuel, calibre et mesure tridimensionnelle. Le contrôle final est prévu sur un échantillon de 1 pièce sur 10.
+Le diamètre d'un trou est une caractéristique définie par le plan. L'équipe hésite entre contrôle visuel, calibre et mesure tridimensionnelle. Le contrôle final est prévu sur un [échantillon](../../mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md) de 1 pièce sur 10.
 
 1. Quelle information manque pour décider entre ces moyens ?
 2. Pourquoi un contrôle par échantillon peut-il ne pas détecter une dérive entre deux prélèvements ?
@@ -559,7 +605,7 @@ Avant action, la ligne « programme incorrect » vaut $G=3$, $O=3$, $D=3$. Aprè
 
 **Raisonnement.** Démonstration directe : le produit se calcule selon l'échelle, mais l'acceptation d'une action demande une preuve d'efficacité représentative.
 
-**Étape 1.** $C' = 3 \times 1 \times 1 = 3$.
+**Étape 1.** $C' = G \times O' \times D' = 3 \times 1 \times 1 = 3$.
 
 **Étape 2.** Un seul lot ne couvre pas nécessairement les changements de série, les opérateurs, les arrêts-reprises ou les mises à jour de programme.
 

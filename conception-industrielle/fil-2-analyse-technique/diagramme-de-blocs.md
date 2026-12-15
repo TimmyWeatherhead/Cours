@@ -92,7 +92,7 @@ Les 9 blocs ne recopient pas les 9 constituants de l'[analyse interne](analyse-f
 
 ## Règle 2 — Lire une chaîne d'énergie et une chaîne d'information
 
-Dans un système automatisé, les blocs se rangent en deux chaînes, déjà rencontrées en sciences de l'ingénieur au lycée. La **chaîne d'énergie** fait le travail ; la **chaîne d'information** la commande. Chaque maillon porte un verbe.
+Dans un système automatisé, les blocs se rangent en deux chaînes, déjà rencontrées en sciences de l'ingénieur au lycée et dans le cours [Formes d'énergie, conversions et chaîne d'énergie](../../physique/fil-3-energie-puissance/energies-conversions.md). La **chaîne d'énergie** fait le travail ; la **chaîne d'information** la commande. Chaque maillon porte un verbe.
 
 - **Chaîne d'énergie.** Alimenter, distribuer, convertir, transmettre, agir sur la matière d'œuvre.
 - **Chaîne d'information.** Acquérir l'état du système, traiter, communiquer les ordres et les messages.
@@ -142,7 +142,7 @@ $$N_i = N_{\text{int}} + N_{\text{ext}}$$
 
 ## Règle 4 — Rendements en série : le bilan de puissance
 
-Chaque bloc d'une chaîne d'énergie perd une partie de la puissance qu'il reçoit. Son **rendement** $\eta$ est le rapport de la puissance qu'il fournit à la puissance qu'il absorbe. Dans une chaîne, chaque bloc reçoit ce que le précédent lui fournit. Les rendements se multiplient donc :
+Chaque bloc d'une chaîne d'énergie perd une partie de la puissance qu'il reçoit. Son **rendement** $\eta$ est le rapport de la puissance qu'il fournit à la puissance qu'il absorbe. Or chaque bloc reçoit ce que le précédent lui fournit, et le cours [Puissance, couple et rendement d'une chaîne](../../physique/fil-3-energie-puissance/puissance-rendement.md) en tire la règle : les rendements se multiplient.
 
 $$\eta = \eta_1 \times \eta_2 \times \cdots \times \eta_k$$
 
@@ -224,9 +224,13 @@ Ces liens servent au cours suivant. L'AMDEC examine chaque bloc et chaque interf
 
 ## Contexte borné DDD : publier les interfaces physiques
 
-Ce module consomme la `Décomposition d'activités équilibrée` et appartient au contexte borné **Conception de la cellule**. Le bureau d'études tient les constituants et leurs interfaces de matière, d'énergie et d'information ; chaque flux possède une direction, une unité, un débit ou une condition, ainsi que des limites de responsabilité.
+La conception pilotée par le domaine (DDD, de l'anglais *Domain-Driven Design*) vient du logiciel. Elle découpe un projet en **contextes bornés** : dans chacun, un responsable tient un modèle, et chaque mot n'y a qu'un sens. Le cours [Le langage omniprésent et les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) présente cette notion, appelée aussi contexte délimité.
 
-**Entrée.** `Décomposition d'activités équilibrée`. **Sortie publiée.** `Baseline d'interfaces`, consommée par l'AMDEC de conception et le dossier d'intégration. L'invariant est qu'un flux transmis entre deux constituants garde sa référence, sa valeur et son état de configuration jusqu'à l'essai qui le vérifie. Une interface entre fournisseur et site est également attribuée à un propriétaire.
+Ce cours reçoit la `Décomposition d'activités équilibrée` du cours [SADT et IDEF0](sadt-idef0.md). Il appartient au contexte borné **Conception de la cellule**. Le bureau d'études y tient les constituants et leurs interfaces de matière, d'énergie et d'information. Chaque flux possède une direction, une unité, un débit ou une condition, et des limites de responsabilité.
+
+**Entrée.** `Décomposition d'activités équilibrée`. **Sortie publiée.** `Baseline d'interfaces`, c'est-à-dire la liste de référence des interfaces, consommée par l'[AMDEC de conception](vers-amdec.md) et le dossier d'intégration.
+
+**Invariant.** Un invariant est une règle qui doit rester vraie à chaque révision. Ici, un flux transmis entre deux constituants garde sa référence, sa valeur et son état de configuration jusqu'à l'essai qui le vérifie. Chaque interface entre le fournisseur et le site a aussi un propriétaire désigné.
 
 # Exemple travaillé
 
@@ -262,6 +266,7 @@ FEED_TIME_S = 1.6
 CARTONS_PER_MINUTE = 20
 AVAILABLE_FLOW_NL_PER_MIN = 100
 SECONDS_PER_MINUTE = 60
+PERCENT = 100
 
 
 def fr(value, digits=2):
@@ -274,7 +279,7 @@ absorbed_power = USEFUL_POWER_KW / efficiency
 volume_per_cycle = VENTURI_FLOW_NL_PER_MIN * FEED_TIME_S / SECONDS_PER_MINUTE
 mean_flow = CARTONS_PER_MINUTE * volume_per_cycle
 reserve = AVAILABLE_FLOW_NL_PER_MIN - mean_flow
-reserve_percent = 100 * reserve / AVAILABLE_FLOW_NL_PER_MIN
+reserve_percent = PERCENT * reserve / AVAILABLE_FLOW_NL_PER_MIN
 
 print(f"Charge sur la bride : {carried_mass} kg (maximum {PAYLOAD_KG} kg)")
 print(f"Rendement : {fr(efficiency, 4)}, puissance absorbée : {fr(absorbed_power)} kW")
