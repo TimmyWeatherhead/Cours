@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7, le contrôle horaire (schéma) : toutes les heures, on mesure n axes et on calcule leur moyenne x̄ ; σ = 0,008 mm ; alerte si |x̄ − 12,000| &gt; 1,96 σ / √n ; le client veut détecter un décalage de 0,006 mm, réglage passé à 12,006 mm, dès le premier contrôle avec une probabilité d&#x27;au moins 0,90</title>
+<rect x="1" y="1" width="818" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<polygon points="40.0,120.0 200.0,120.0 200.0,220.0 40.0,220.0" fill="#e5e7eb" fill-opacity="1" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="165.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">tour</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="192.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">σ = 0,008 mm</text>
+<line x1="200.0" y1="170.0" x2="290.0" y2="170.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="245.0" y="158.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">1 h</text>
+<polygon points="295.0,120.0 475.0,120.0 475.0,220.0 295.0,220.0" fill="#dbeafe" fill-opacity="1" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="385.0" y="160.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">n axes mesurés</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="385.0" y="190.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">moyenne x̄</text>
+<line x1="475.0" y1="170.0" x2="560.0" y2="170.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<polygon points="565.0,105.0 790.0,105.0 790.0,235.0 565.0,235.0" fill="#fee2e2" fill-opacity="1" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="677.0" y="140.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">alerte si</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="677.0" y="168.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">|x̄ − 12,000| &gt; 1,96 σ / √n</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="677.0" y="205.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">aujourd&#x27;hui : n = 16</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="285.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">décalage à détecter : 0,006 mm (réglage 12,006)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="312.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">exigence : alerte avec une probabilité ≥ 0,90</text>
+</svg>
