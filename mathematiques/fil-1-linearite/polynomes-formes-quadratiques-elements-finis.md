@@ -648,7 +648,89 @@ print(f"énergie au minimum : {fr(energy, 1)} N·mm ; -F u3 / 2 = {fr(-0.5 * LOA
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Nature des points critiques par la hessienne
+## Exercice 1 — Lire la matrice d'une forme quadratique
+
+**Difficulté : 1/5**
+
+Soit la forme quadratique $q(x, y) = 3x^2 + 2xy + 2y^2$.
+
+1. Écrire sa matrice symétrique $A$, telle que $q(\mathbf{x}) = \mathbf{x}^{T} A\,\mathbf{x}$.
+2. Calculer les mineurs principaux dominants $\Delta_1$ et $\Delta_2$, puis conclure avec le critère de Sylvester.
+3. Vérifier le résultat sur deux points : calculer $q(1, -1)$ et $q(-1, 2)$.
+
+**Solution**
+
+1. **Matrice.** Les carrés donnent la diagonale, et le terme croisé $2xy$ se partage en deux moitiés égales hors diagonale : $A = \begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$.
+2. **Sylvester.** $\Delta_1 = 3 > 0$ et $\Delta_2 = 3 \times 2 - 1 \times 1 = 5 > 0$ : la forme est définie positive.
+3. **Vérification.** $q(1, -1) = 3 - 2 + 2 = 3 > 0$ et $q(-1, 2) = 3 - 4 + 8 = 7 > 0$ : les deux valeurs sont bien positives.
+
+::: demonstration
+
+**Données.** $q(x, y) = 3x^2 + 2xy + 2y^2$, forme quadratique de $\mathbb{R}^2$.
+
+**On cherche.** Sa matrice symétrique, ses deux mineurs principaux dominants et le signe de $q$.
+
+**Raisonnement.** Démonstration directe : on identifie les coefficients de $a\,x^2 + 2b\,xy + c\,y^2$, puis on applique le critère de Sylvester.
+
+**Étape 1, identifier les coefficients.**
+
+:::: calcul Matrice de la forme
+- [3] On compare $3x^2 + 2xy + 2y^2$ à $a\,x^2 + 2b\,xy + c\,y^2$, terme à terme.
+- [4] Les carrés donnent $a = 3$ et $c = 2$ ; le terme croisé donne $2b = 2$, donc $b = 1$.
+- [1] La matrice symétrique porte $a$ et $c$ sur la diagonale, $b$ hors diagonale :
+
+  $$A = \begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$$
+
+::::
+
+**Étape 2, les mineurs.** Le premier mineur est le coin en haut à gauche, le second le déterminant :
+
+$$\Delta_1 = 3 \qquad \Delta_2 = 3 \times 2 - 1 \times 1 = 5$$
+
+**Étape 3, conclure.** Les deux mineurs sont strictement positifs : d'après le critère de Sylvester, $A$ est définie positive, donc $q(\mathbf{x}) > 0$ pour tout $\mathbf{x} \neq \mathbf{0}$.
+
+**Étape 4, vérifier sur deux points.** On remplace dans $q$ :
+
+$$q(1, -1) = 3 - 2 + 2 = 3 \qquad q(-1, 2) = 3 - 4 + 8 = 7$$
+
+**Conclusion.** $A = \begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$, $\Delta_1 = 3$ et $\Delta_2 = 5$ : la forme $q$ est définie positive, et les valeurs $q(1, -1) = 3$ et $q(-1, 2) = 7$ le confirment.
+
+:::
+
+```python run
+COEF_X2 = 3      # coefficient of x²
+COEF_XY = 2      # coefficient of xy
+COEF_Y2 = 2      # coefficient of y²
+
+
+def q(x, y):
+    return COEF_X2 * x ** 2 + COEF_XY * x * y + COEF_Y2 * y ** 2
+
+
+half_cross = COEF_XY / 2
+matrix = [[COEF_X2, half_cross], [half_cross, COEF_Y2]]
+minor_1 = matrix[0][0]
+minor_2 = matrix[0][0] * matrix[1][1] - matrix[0][1] * matrix[1][0]
+for row in matrix:
+    print("A :", "  ".join(f"{value:g}" for value in row))
+print(f"Δ1 = {minor_1:g} ; Δ2 = {minor_2:g}")
+print("définie positive" if minor_1 > 0 and minor_2 > 0 else "pas définie positive")
+for point in [(1, -1), (-1, 2)]:
+    print(f"q{point} = {q(*point):g}")
+```
+
+![Exercice 1 : lignes de niveau de q(x, y) = 3x² + 2xy + 2y² pour q = 1, 4 et 9 : des ellipses fermées autour de l'origine, car la matrice est définie positive (Δ₁ = 3, Δ₂ = 5) ; points (1 ; −1), où q = 3, et (−1 ; 2), où q = 7](img/pfq-sylvester.svg)
+
+**Sur le graphe.**
+
+- **Ellipses.** Les lignes $q = 1$, $q = 4$ et $q = 9$ sont des ellipses fermées autour de l'origine.
+- **Axes inclinés.** Le terme croisé $2xy$ incline les ellipses : leurs axes ne sont pas ceux du repère.
+- **Points.** $(1 \,;\, -1)$ tombe entre les niveaux 1 et 4 ($q = 3$), et $(-1 \,;\, 2)$ entre 4 et 9 ($q = 7$).
+- **Interprétation.** Une forme définie positive est un bol : ses lignes de niveau se referment toutes autour du minimum $q = 0$.
+
+## Exercice 2 — Nature des points critiques par la hessienne
+
+**Difficulté : 2/5**
 
 On étudie la fonction $f(x, y) = x^3 - 3x + y^2$ sur $\mathbb{R}^2$.
 
@@ -743,7 +825,7 @@ for point in [(1, 0), (-1, 0)]:
 print(f"f(-3, 0) = {f(-3, 0):g}")
 ```
 
-![Exercice 1 : lignes de niveau de f(x, y) = x³ − 3x + y² pour c = −1,5 ; −1 ; 0 ; 1 ; 2 ; 3 ; 4. Autour de (1 ; 0), des courbes fermées : un minimum local, f = −2. En (−1 ; 0), la ligne de niveau 2 (tirets rouges) se croise : un col, f = 2 ; f descend selon x (flèches bleues) et monte selon y (flèches orange)](img/pfq-ex1.svg)
+![Exercice 2 : lignes de niveau de f(x, y) = x³ − 3x + y² pour c = −1,5 ; −1 ; 0 ; 1 ; 2 ; 3 ; 4. Autour de (1 ; 0), des courbes fermées : un minimum local, f = −2. En (−1 ; 0), la ligne de niveau 2 (tirets rouges) se croise : un col, f = 2 ; f descend selon x (flèches bleues) et monte selon y (flèches orange)](img/pfq-ex1.svg)
 
 **Sur le graphe.**
 
@@ -752,7 +834,9 @@ print(f"f(-3, 0) = {f(-3, 0):g}")
 - **Flèches.** Au col, $f$ descend selon $x$ ($f_{xx} = -6$) et monte selon $y$ ($f_{yy} = 2$).
 - **Interprétation.** À gauche, les lignes ne se referment pas : $f$ descend sans fin vers $-\infty$, il n'y a pas de minimum global.
 
-## Exercice 2 — Réduire une forme quadratique non définie
+## Exercice 3 — Réduire une forme quadratique non définie
+
+**Difficulté : 3/5**
 
 Soit $q(x, y) = x^2 + 4xy + y^2$.
 
@@ -828,7 +912,7 @@ for x, y in [(1, 0), (1, -1), (0.3, 1.7)]:
     print(f"q({x:g} ; {y:g}) = {round(q, 6):g}, forme réduite : {round(reduced, 6):g}".replace(".", ","))
 ```
 
-![Exercice 2 : q(x, y) = x² + 4xy + y², matrice de valeurs propres 3 et −1. 1. Lignes de niveau q = 1 et 4 (orange) et q = −1 et −4 (bleu) : des hyperboles d'axes portés par u₁ = (1 ; 1)/√2 (valeur propre 3) et u₂ = (1 ; −1)/√2 (valeur propre −1) ; tirets gris : le niveau 0, droites y = (−2 ± √3)x. 2. Dans la base propre, q = 3X² − Y² : sommets en X = ±1/√3 ≈ ±0,58 pour q = 1 et Y = ±1 pour q = −1](img/pfq-ex2.svg)
+![Exercice 3 : q(x, y) = x² + 4xy + y², matrice de valeurs propres 3 et −1. 1. Lignes de niveau q = 1 et 4 (orange) et q = −1 et −4 (bleu) : des hyperboles d'axes portés par u₁ = (1 ; 1)/√2 (valeur propre 3) et u₂ = (1 ; −1)/√2 (valeur propre −1) ; tirets gris : le niveau 0, droites y = (−2 ± √3)x. 2. Dans la base propre, q = 3X² − Y² : sommets en X = ±1/√3 ≈ ±0,58 pour q = 1 et Y = ±1 pour q = −1](img/pfq-ex2.svg)
 
 **Sur le graphe.**
 
@@ -837,7 +921,9 @@ for x, y in [(1, 0), (1, -1), (0.3, 1.7)]:
 - **Panneau 2.** Dans la base propre, l'hyperbole $q = 1$ a ses sommets en $X = \pm 1/\sqrt{3} \approx \pm 0{,}58$.
 - **Interprétation.** Une énergie de cette forme serait instable : selon $\mathbf{u}_2$, la structure perdrait de l'énergie en se déplaçant.
 
-## Exercice 3 — Les conditions aux nœuds des polynômes d'Hermite
+## Exercice 4 — Les conditions aux nœuds des polynômes d'Hermite
+
+**Difficulté : 3/5**
 
 On considère les polynômes d'Hermite d'un élément de poutre de longueur $\ell$, avec $\xi = x/\ell$ :
 
@@ -928,7 +1014,7 @@ print(f"rotation en 1/3 : {h[1] + h[2] + h[3]} (attendu ξ = {third})")
 print(f"maximum de H2/ℓ : {h[1]} ≈ {round(float(h[1]), 3)}".replace(".", ","))
 ```
 
-![Exercice 3 : conditions aux nœuds des fonctions d'Hermite. 1. H₁ = 1 − 3ξ² + 2ξ³ (bleu) et H₃ = 3ξ² − 2ξ³ (orange) valent 1 ou 0 aux nœuds, avec une tangente horizontale (traits épais) ; leur somme vaut 1 (tirets gris). 2. H₂/ℓ = ξ − 2ξ² + ξ³ (vert) et H₄/ℓ = −ξ² + ξ³ (violet) sont nulles aux nœuds ; pente 1 en ξ = 0 pour H₂/ℓ et en ξ = 1 pour H₄/ℓ, pente 0 à l'autre nœud ; extrêmes ±4/27 ≈ ±0,148](img/pfq-ex3.svg)
+![Exercice 4 : conditions aux nœuds des fonctions d'Hermite. 1. H₁ = 1 − 3ξ² + 2ξ³ (bleu) et H₃ = 3ξ² − 2ξ³ (orange) valent 1 ou 0 aux nœuds, avec une tangente horizontale (traits épais) ; leur somme vaut 1 (tirets gris). 2. H₂/ℓ = ξ − 2ξ² + ξ³ (vert) et H₄/ℓ = −ξ² + ξ³ (violet) sont nulles aux nœuds ; pente 1 en ξ = 0 pour H₂/ℓ et en ξ = 1 pour H₄/ℓ, pente 0 à l'autre nœud ; extrêmes ±4/27 ≈ ±0,148](img/pfq-ex3.svg)
 
 **Sur le graphe.**
 
@@ -937,7 +1023,134 @@ print(f"maximum de H2/ℓ : {h[1]} ≈ {round(float(h[1]), 3)}".replace(".", ","
 - **Panneau 2.** $H_2/\ell$ part avec la pente 1 et arrive à plat ; $H_4/\ell$ fait l'inverse, avec des extrêmes $\pm 4/27 \approx \pm 0{,}148$.
 - **Interprétation.** Chaque polynôme « allume » un seul degré de liberté : c'est la propriété de Lagrange étendue aux pentes.
 
-## Exercice 4 — Le bras de potence : rigidité définie positive et flèche (exercice pivot : éléments finis de poutre)
+## Exercice 5 — Une forme en trois variables avec un couplage
+
+**Difficulté : 4/5**
+
+Trois masses alignées sont reliées par des ressorts. Leur énergie s'écrit, avec un coefficient de couplage $a$ réel sans dimension :
+
+$$q_a(x, y, z) = x^2 + y^2 + z^2 + 2a\,xy + 2a\,yz$$
+
+1. Écrire la matrice symétrique $A_a$ de $q_a$.
+2. Calculer ses trois mineurs principaux dominants en fonction de $a$.
+3. Pour quelles valeurs de $a$ la forme est-elle définie positive ?
+4. Montrer que les valeurs propres de $A_a$ sont $1$ et $1 \pm a\sqrt{2}$. Pour $a = \sqrt{2}/2$, trouver un vecteur non nul $\mathbf{v}$ tel que $q_a(\mathbf{v}) = 0$.
+
+**Solution**
+
+1. **Matrice.** $A_a = \begin{pmatrix} 1 & a & 0 \\ a & 1 & a \\ 0 & a & 1 \end{pmatrix}$ : chaque terme croisé $2a$ se partage en deux moitiés $a$.
+2. **Mineurs.** $\Delta_1 = 1$, $\Delta_2 = 1 - a^2$ et, en développant selon la première ligne, $\Delta_3 = 1 - 2a^2$.
+3. **Définie positive.** Il faut $1 - a^2 > 0$ et $1 - 2a^2 > 0$. La seconde condition entraîne la première : $q_a$ est définie positive si et seulement si $|a| < \sqrt{2}/2 \approx 0{,}707$.
+4. **Valeurs propres.** Le polynôme caractéristique se factorise en $(1 - \lambda)\left[(1 - \lambda)^2 - 2a^2\right]$. Pour $a = \sqrt{2}/2$, la valeur propre $1 - a\sqrt{2}$ est nulle ; le vecteur $\mathbf{v} = (1 \,;\, -\sqrt{2} \,;\, 1)$ vérifie $A_a\,\mathbf{v} = \mathbf{0}$, donc $q_a(\mathbf{v}) = 0$.
+
+::: demonstration
+
+**Données.** $q_a(x, y, z) = x^2 + y^2 + z^2 + 2a\,xy + 2a\,yz$, avec $a$ réel.
+
+**On cherche.** La matrice $A_a$, ses mineurs, la condition sur $a$ pour que $q_a$ soit définie positive, ses valeurs propres, et un vecteur isotrope pour $a = \sqrt{2}/2$.
+
+**Raisonnement.** Démonstration directe : critère de Sylvester sur les trois mineurs, puis factorisation du polynôme caractéristique ; un produit matriciel donne le vecteur cherché.
+
+**Étape 1, la matrice.** Les carrés $x^2$, $y^2$, $z^2$ donnent la diagonale de 1. Le terme $2a\,xy$ place $a$ en positions $(1, 2)$ et $(2, 1)$, le terme $2a\,yz$ en $(2, 3)$ et $(3, 2)$. Il n'y a pas de terme en $xz$ : les coins valent 0.
+
+**Étape 2, les mineurs.**
+
+:::: calcul Mineurs principaux dominants
+- [3] Le premier mineur est le coefficient en haut à gauche : $\Delta_1 = 1$.
+- [3] Le deuxième est le déterminant du bloc $2 \times 2$ : $\Delta_2 = 1 \times 1 - a \times a = 1 - a^2$.
+- [4] On développe $\det A_a$ selon la première ligne ; le troisième terme est nul car le coin vaut 0 :
+
+  $$\Delta_3 = 1 \times (1 - a^2) - a \times (a - 0) + 0 = 1 - 2a^2$$
+
+- [1] Les trois mineurs :
+
+  $$\Delta_1 = 1 \qquad \Delta_2 = 1 - a^2 \qquad \Delta_3 = 1 - 2a^2$$
+
+::::
+
+**Étape 3, la condition sur $a$.** D'après le critère de Sylvester, $q_a$ est définie positive si et seulement si $\Delta_1$, $\Delta_2$ et $\Delta_3$ sont strictement positifs. $\Delta_1 = 1$ l'est toujours. Si $2a^2 < 1$, alors $a^2 < 1$ : la condition sur $\Delta_3$ suffit, et elle s'écrit $2a^2 < 1$, soit :
+
+$$|a| < \frac{\sqrt{2}}{2} \approx 0{,}707$$
+
+**Étape 4, les valeurs propres.**
+
+:::: calcul Polynôme caractéristique
+- [3] On développe $\det(A_a - \lambda I)$ selon la première ligne, en posant $\mu = 1 - \lambda$ :
+
+  $$\det(A_a - \lambda I) = \mu\,(\mu^2 - a^2) - a \times a\,\mu = \mu\,(\mu^2 - 2a^2)$$
+
+- [4] Ce produit est nul pour $\mu = 0$ ou $\mu^2 = 2a^2$, c'est-à-dire $\mu = \pm a\sqrt{2}$.
+- [1] Les trois valeurs propres :
+
+  $$\lambda = 1 \qquad \lambda = 1 - a\sqrt{2} \qquad \lambda = 1 + a\sqrt{2}$$
+
+::::
+
+Pour $a \geq 0$, la plus petite est $1 - a\sqrt{2}$ : elle est positive exactement quand $a < \sqrt{2}/2$, ce qui confirme l'étape 3.
+
+**Étape 5, le vecteur isotrope.** Pour $a = \sqrt{2}/2$, on calcule $A_a\,\mathbf{v}$ avec $\mathbf{v} = (1 \,;\, -\sqrt{2} \,;\, 1)$. Chaque ligne donne zéro, car $a\sqrt{2} = 1$ :
+
+$$A_a\,\mathbf{v} = \begin{pmatrix} 1 - a\sqrt{2} \\ a - \sqrt{2} + a \\ -a\sqrt{2} + 1 \end{pmatrix} = \mathbf{0}$$
+
+On en déduit $q_a(\mathbf{v}) = \mathbf{v}^{T} A_a\,\mathbf{v} = 0$ avec $\mathbf{v} \neq \mathbf{0}$ : à cette valeur de $a$, la forme n'est plus définie positive.
+
+**Conclusion.** $\Delta_1 = 1$, $\Delta_2 = 1 - a^2$, $\Delta_3 = 1 - 2a^2$ : $q_a$ est définie positive si et seulement si $|a| < \sqrt{2}/2 \approx 0{,}707$. Les valeurs propres valent $1$ et $1 \pm a\sqrt{2}$, et pour $a = \sqrt{2}/2$, $q_a(1, -\sqrt{2}, 1) = 0$.
+
+:::
+
+```python run
+import math
+
+COUPLINGS = [0.0, 0.5, math.sqrt(2) / 2, 0.8]
+TOLERANCE = 1e-12        # a minor below this counts as zero
+
+
+def fr(value):
+    rounded = round(value, 3) + 0.0      # + 0.0 turns -0.0 into 0.0
+    return f"{rounded:.3f}".replace(".", ",")
+
+
+def matrix(a):
+    return [[1.0, a, 0.0], [a, 1.0, a], [0.0, a, 1.0]]
+
+
+def det2(m):
+    return m[0][0] * m[1][1] - m[0][1] * m[1][0]
+
+
+def det3(m):
+    return (m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1])
+            - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0])
+            + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0]))
+
+
+for a in COUPLINGS:
+    m = matrix(a)
+    minors = (m[0][0], det2(m), det3(m))
+    smallest = 1 - abs(a) * math.sqrt(2)
+    positive = all(value > TOLERANCE for value in minors)
+    verdict = "définie positive" if positive else "pas définie positive"
+    print(f"a = {fr(a)} : Δ1 = {fr(minors[0])} ; Δ2 = {fr(minors[1])} ; Δ3 = {fr(minors[2])} ; λ min = {fr(smallest)} ; {verdict}")
+
+a = math.sqrt(2) / 2
+v = [1.0, -math.sqrt(2), 1.0]
+image = [sum(row[j] * v[j] for j in range(3)) for row in matrix(a)]
+value = sum(v[i] * image[i] for i in range(3))
+print("A v =", " ; ".join(fr(component) for component in image), "; q(v) =", fr(value))
+```
+
+![Exercice 5 : pour la matrice de q_a, mineurs Δ₂ = 1 − a² (bleu) et Δ₃ = 1 − 2a² (orange), et plus petite valeur propre 1 − √2 |a| (violet, tirets), pour a de −1 à 1 ; Δ₃ et la valeur propre s'annulent en a = ±√2/2 ≈ ±0,707 : q_a est définie positive pour |a| < 0,707 (bande verte)](img/pfq-couplage.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** $\Delta_2 = 1 - a^2$ ne s'annule qu'en $a = \pm 1$ : elle ne décide de rien ici.
+- **Courbe orange.** $\Delta_3 = 1 - 2a^2$ s'annule plus tôt, en $a = \pm 0{,}707$ : c'est elle qui fixe la limite.
+- **Tirets violets.** La plus petite valeur propre $1 - \sqrt{2}\,|a|$ s'annule aux mêmes points que $\Delta_3$.
+- **Interprétation.** Un couplage trop fort ($|a| \geq 0{,}707$) crée une direction $\mathbf{v}$ où l'énergie ne croît plus : le système de ressorts perd sa stabilité.
+
+## Exercice 6 — Le bras de potence : rigidité définie positive et flèche
+
+**Difficulté : 4/5**
 
 **Énoncé.** On reprend l'exemple travaillé du cours sur les [éléments finis de poutre](../../resistance-des-materiaux/fil-6-elements-finis/elements-finis-poutres.md). Le bras de la potence d'atelier est une console IPE 180 de $L = 2$ m, encastrée en A en haut du poteau, supposé rigide. Le palan exerce $F = 4\,905$ N vers le bas au bout B.
 
@@ -945,7 +1158,7 @@ On donne $I_{Gz} = 1\,317$ cm⁴ et $E = 210\,000$ MPa, donc $E\,I_{Gz} = 2{,}76
 
 $$K_e = \frac{E\,I_{Gz}}{L^3} \begin{pmatrix} 12 & 6L & -12 & 6L \\ 6L & 4L^2 & -6L & 2L^2 \\ -12 & -6L & 12 & -6L \\ 6L & 2L^2 & -6L & 4L^2 \end{pmatrix}$$
 
-![Exercice pivot, la potence d'atelier (schéma, bras à l'échelle) : poteau encastré au sol, bras IPE 180 de L = 2 m encastré en A en haut du poteau, supposé rigide ; le palan exerce F = 4 905 N vers le bas au bout B. Modèle : un seul élément de poutre (carré 1) entre le nœud 1 en A (v₁ = θ₁ = 0) et le nœud 2 en B, inconnues v₂ et θ₂ (sens positifs en violet)](img/pfq-potence.svg)
+![Exercice 6, la potence d'atelier (schéma, bras à l'échelle) : poteau encastré au sol, bras IPE 180 de L = 2 m encastré en A en haut du poteau, supposé rigide ; le palan exerce F = 4 905 N vers le bas au bout B. Modèle : un seul élément de poutre (carré 1) entre le nœud 1 en A (v₁ = θ₁ = 0) et le nœud 2 en B, inconnues v₂ et θ₂ (sens positifs en violet)](img/pfq-potence.svg)
 
 1. Montrer que $K_e$ n'est pas inversible, en calculant $K_e\,\mathbf{t}$ pour $\mathbf{t} = (1 \,;\, 0 \,;\, 1 \,;\, 0)$.
 2. L'encastrement impose $v_1 = \theta_1 = 0$. Écrire la matrice réduite $K_r$ et montrer qu'elle est définie positive par le critère de Sylvester.
@@ -1073,7 +1286,7 @@ mid = 0.5 * v2 - LENGTH / 8 * theta2
 print(f"flèche à mi-longueur : {fr(mid)} mm")
 ```
 
-![Exercice pivot, résultats exacts. 1. Lignes de niveau de l'énergie potentielle Π = ½ uᵀKu + F v₂ du bras, en fonction de v₂ et de w = L θ₂ (en mm) : ellipses centrées au minimum M ≈ (−4,73 ; −7,09), où Π ≈ −11 599 N·mm ; le niveau 0 passe par l'origine O. 2. Déformée v(x) = H₃ v₂ + H₄ θ₂ du bras : ≈ −1,48 mm à mi-longueur, ≈ −4,73 mm au bout B](img/pfq-ex4.svg)
+![Exercice 6, résultats exacts. 1. Lignes de niveau de l'énergie potentielle Π = ½ uᵀKu + F v₂ du bras, en fonction de v₂ et de w = L θ₂ (en mm) : ellipses centrées au minimum M ≈ (−4,73 ; −7,09), où Π ≈ −11 599 N·mm ; le niveau 0 passe par l'origine O. 2. Déformée v(x) = H₃ v₂ + H₄ θ₂ du bras : ≈ −1,48 mm à mi-longueur, ≈ −4,73 mm au bout B](img/pfq-ex4.svg)
 
 **Sur le graphe.**
 
@@ -1084,6 +1297,159 @@ print(f"flèche à mi-longueur : {fr(mid)} mm")
 - **Interprétation.** Le critère de Sylvester garantit l'unicité avant tout calcul ; la flèche de ≈ 4,73 mm est ensuite le minimum d'un polynôme de degré 2.
 
 **Décision : le modèle à un élément est exact pour cette console chargée au bout, car la déformée de RDM est un polynôme de degré 3, que les polynômes d'Hermite contiennent. On peut s'y fier pour vérifier la flèche admissible du bras.**
+
+## Exercice 7 — Le mât de levage flambe-t-il ? (exercice pivot : stabilité par la hessienne)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un mât de levage vertical est modélisé par deux tronçons rigides OB et BC de longueur $L = 500$ mm. Il est articulé au sol en O et au milieu en B. Chaque articulation est tenue par un ressort de torsion de raideur $k = 2 \times 10^{7}$ N·mm/rad. Une charge verticale $P = 10\,000$ N appuie en haut, en C.
+
+On repère une position voisine de la position droite par les angles $\theta_1$ et $\theta_2$ des tronçons avec la verticale. L'énergie potentielle vaut :
+
+$$\Pi(\theta_1, \theta_2) = \frac{1}{2}\,k\,\theta_1^2 + \frac{1}{2}\,k\,(\theta_2 - \theta_1)^2 - P\,L\,(2 - \cos\theta_1 - \cos\theta_2)$$
+
+![Exercice 7, le mât de levage (schéma) : deux tronçons rigides de L = 500 mm, articulés en O au sol et en B, avec un ressort de torsion de raideur k à chaque articulation ; la charge P verticale s'applique en haut C. À gauche, la position droite ; à droite, une position voisine repérée par les angles θ₁ et θ₂ comptés depuis la verticale ; le haut descend de L(1 − cos θ₁) + L(1 − cos θ₂)](img/pfq-mat.svg)
+
+**Rappel.** Le [développement de Taylor](formule-taylor.md) de $\cos$ en 0 à l'ordre 2 donne $\cos\theta = 1 - \frac{\theta^2}{2} + o(\theta^2)$. Les [valeurs propres](../fil-2-geometrie-vecteurs/algebre-lineaire.md) d'une matrice $M$ sont les racines de $\det(M - \lambda I) = 0$. Le cours de RDM sur le [flambement](../../resistance-des-materiaux/fil-4-stabilite-energie/flambement.md) traite la poutre continue.
+
+1. Montrer qu'au voisinage de la position droite, $\Pi$ s'approche par la forme quadratique $\frac{1}{2}\,\boldsymbol{\theta}^{T} H\,\boldsymbol{\theta}$, avec $H = K - P\,L\,I$ et $K = k \begin{pmatrix} 2 & -1 \\ -1 & 1 \end{pmatrix}$.
+2. Pour $P = 10\,000$ N, calculer les mineurs de $H$. La position droite est-elle stable ?
+3. Trouver la charge critique $P_{cr}$ pour laquelle $\det H = 0$, et la forme du mode de flambement.
+4. Le cahier des charges demande un coefficient de sécurité de 2 au flambement. Est-il respecté ? Sinon, quelle raideur $k$ faut-il ?
+
+**Solution**
+
+1. **Forme quadratique.** Avec $1 - \cos\theta \approx \frac{\theta^2}{2}$, le terme de la charge devient $-\frac{1}{2}\,P\,L\,(\theta_1^2 + \theta_2^2)$. Les ressorts donnent $\frac{1}{2}\,\boldsymbol{\theta}^{T} K\,\boldsymbol{\theta}$ : au total, $\Pi \approx \frac{1}{2}\,\boldsymbol{\theta}^{T} (K - P\,L\,I)\,\boldsymbol{\theta}$. $H$ est la hessienne de $\Pi$ en $(0, 0)$.
+2. **Stabilité.** $P\,L = 5 \times 10^{6}$ N·mm, $\Delta_1 = 2k - P\,L = 3{,}5 \times 10^{7}$ et $\Delta_2 = (2k - P\,L)(k - P\,L) - k^2 = 1{,}25 \times 10^{14}$. Les deux sont positifs : $H$ est définie positive, la position droite est un minimum, donc stable.
+3. **Charge critique.** $\det H = 0$ donne $(P\,L)^2 - 3k\,P\,L + k^2 = 0$, de plus petite racine $P\,L = \frac{3 - \sqrt{5}}{2}\,k$, soit $P_{cr} \approx 15\,279$ N. Le mode vérifie $\theta_2 \approx 1{,}618\,\theta_1$ : le haut s'incline plus que le bas.
+4. **Sécurité.** $P_{cr}/P \approx 1{,}53 < 2$ : la marge est insuffisante. Il faut $k \geq \frac{2\,P\,L}{0{,}382} \approx 2{,}62 \times 10^{7}$ N·mm/rad.
+
+::: demonstration
+
+**Données.** $L = 500$ mm ; $k = 2 \times 10^{7}$ N·mm/rad ; $P = 10\,000$ N ; énergie $\Pi(\theta_1, \theta_2)$ de l'énoncé.
+
+**On cherche.** La hessienne $H$ de $\Pi$ en $(0, 0)$, son signe pour $P = 10\,000$ N, la charge critique, le mode, et la raideur qui donne un coefficient de sécurité de 2.
+
+**Raisonnement.** Démonstration directe : développement de Taylor à l'ordre 2, critère de Sylvester sur la hessienne, puis résolution d'une équation du second degré et d'un système linéaire.
+
+**Étape 1, l'approximation quadratique.**
+
+:::: calcul Taylor à l'ordre 2
+- [3] Le [développement de Taylor](formule-taylor.md) en 0 donne, pour chaque angle :
+
+  $$2 - \cos\theta_1 - \cos\theta_2 = \frac{\theta_1^2 + \theta_2^2}{2} + o(\lVert \boldsymbol{\theta} \rVert^2)$$
+
+- [4] On développe les ressorts : $\theta_1^2 + (\theta_2 - \theta_1)^2 = 2\theta_1^2 - 2\theta_1\theta_2 + \theta_2^2$, de matrice $\begin{pmatrix} 2 & -1 \\ -1 & 1 \end{pmatrix}$.
+- [1] On regroupe les deux parties en une seule forme quadratique :
+
+  $$\Pi \approx \frac{1}{2}\,\boldsymbol{\theta}^{T} \begin{pmatrix} 2k - P\,L & -k \\ -k & k - P\,L \end{pmatrix} \boldsymbol{\theta}$$
+
+::::
+
+Le gradient de $\Pi$ est nul en $(0, 0)$ : la position droite est un point critique, et la matrice ci-dessus est sa hessienne $H$.
+
+**Étape 2, Sylvester pour $P = 10\,000$ N.**
+
+:::: calcul Mineurs de H
+- [4] Application numérique : $P\,L = 10\,000 \times 500 = 5 \times 10^{6}$ N·mm, et $2k = 4 \times 10^{7}$ N·mm.
+- [3] Premier mineur : $\Delta_1 = 4 \times 10^{7} - 5 \times 10^{6} = 3{,}5 \times 10^{7}$.
+- [3] Second mineur, en développant le déterminant :
+
+  $$\Delta_2 = (3{,}5 \times 10^{7}) \times (1{,}5 \times 10^{7}) - (2 \times 10^{7})^2 = 1{,}25 \times 10^{14}$$
+
+- [1] Les deux mineurs sont strictement positifs : $H$ est définie positive.
+
+::::
+
+La position droite est un minimum local strict de $\Pi$ : l'équilibre est stable.
+
+**Étape 3, la charge critique.**
+
+:::: calcul Annulation du déterminant
+- [3] On pose $p = P\,L/k$, sans dimension. On développe $\det H$ et on divise par $k^2$ :
+
+  $$\frac{\det H}{k^2} = (2 - p)(1 - p) - 1 = p^2 - 3p + 1$$
+
+- [4] Le discriminant vaut $9 - 4 = 5$ ; la plus petite racine est :
+
+  $$p_{cr} = \frac{3 - \sqrt{5}}{2} \approx 0{,}382$$
+
+- [4] On revient à $P$ : $P_{cr} = p_{cr}\,k/L$.
+- [1] Application numérique :
+
+  $$P_{cr} \approx \frac{0{,}381\,966 \times 2 \times 10^{7}}{500} \approx 15\,279 \text{ N}$$
+
+::::
+
+Le nombre $p_{cr}\,k$ est la plus petite [valeur propre](../fil-2-geometrie-vecteurs/algebre-lineaire.md) de $K$ : la plus petite valeur propre de $H$ vaut $p_{cr}\,k - P\,L$, et elle s'annule en $P_{cr}$.
+
+**Étape 4, le mode de flambement.** Pour $p = p_{cr}$, la première ligne de $H\,\boldsymbol{\theta} = \mathbf{0}$ s'écrit $(2 - p_{cr})\,\theta_1 - \theta_2 = 0$. Le mode vérifie donc :
+
+$$\theta_2 = (2 - p_{cr})\,\theta_1 = \frac{1 + \sqrt{5}}{2}\,\theta_1 \approx 1{,}618\,\theta_1$$
+
+**Étape 5, le coefficient de sécurité.** Le rapport vaut $P_{cr}/P \approx 1{,}528$, inférieur à 2. Pour obtenir $P_{cr} \geq 2P$, il faut $p_{cr}\,k \geq 2\,P\,L$, d'où la raideur minimale :
+
+$$k_{\min} = \frac{2\,P\,L}{p_{cr}} \approx \frac{2 \times 5 \times 10^{6}}{0{,}381\,966} \approx 2{,}62 \times 10^{7} \text{ N·mm/rad}$$
+
+**Conclusion.** Pour $P = 10\,000$ N, $H$ est définie positive ($\Delta_1 = 3{,}5 \times 10^{7}$, $\Delta_2 = 1{,}25 \times 10^{14}$) : le mât est stable. La charge critique vaut $P_{cr} \approx 15\,279$ N, avec le mode $\theta_2 \approx 1{,}618\,\theta_1$. Le coefficient de sécurité n'est que de 1,53 ; il faut $k \geq 2{,}62 \times 10^{7}$ N·mm/rad.
+
+:::
+
+```python run
+import math
+
+LENGTH = 500.0           # mm, each rigid segment
+STIFFNESS = 2e7          # N·mm/rad, torsion spring at O and at B
+LOAD = 10000.0           # N, vertical load at the top
+SAFETY_TARGET = 2.0      # required buckling safety factor
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def sci(value):
+    mantissa, exponent = f"{value:.3e}".split("e")
+    return f"{mantissa.replace('.', ',')} × 10^{int(exponent)}"
+
+
+def hessian(load, stiffness):
+    lever = load * LENGTH
+    return [[2 * stiffness - lever, -stiffness], [-stiffness, stiffness - lever]]
+
+
+h = hessian(LOAD, STIFFNESS)
+minor_1 = h[0][0]
+minor_2 = h[0][0] * h[1][1] - h[0][1] * h[1][0]
+verdict = "stable" if minor_1 > 0 and minor_2 > 0 else "instable"
+print(f"Δ1 = {sci(minor_1)} ; Δ2 = {sci(minor_2)} : {verdict}")
+
+critical_ratio = (3 - math.sqrt(5)) / 2          # smallest root of p² − 3p + 1
+critical_load = critical_ratio * STIFFNESS / LENGTH
+mode_ratio = 2 - critical_ratio
+print(f"p_cr = {fr(critical_ratio, 6)} ; P_cr = {fr(critical_load)} N ; θ2/θ1 = {fr(mode_ratio, 3)}")
+
+h_cr = hessian(critical_load, STIFFNESS)
+determinant = h_cr[0][0] * h_cr[1][1] - h_cr[0][1] * h_cr[1][0]
+print(f"det H(P_cr) / k² = {fr(abs(determinant) / STIFFNESS ** 2, 6)}")
+
+safety = critical_load / LOAD
+needed_stiffness = SAFETY_TARGET * LOAD * LENGTH / critical_ratio
+print(f"coefficient de sécurité = {fr(safety, 3)}")
+print(f"raideur minimale pour {SAFETY_TARGET:g} : {sci(needed_stiffness)} N·mm/rad")
+print(f"charge maximale avec k actuel : {fr(critical_load / SAFETY_TARGET)} N")
+```
+
+![Exercice 7 : en fonction de la charge P (kN), avec k = 2 × 10⁷ N·mm/rad et L = 500 mm : Δ₂/k² = (P/40)² − 3 P/40 + 1 (bleu) et plus petite valeur propre de la hessienne divisée par k, 0,382 − P/40 (violet, tirets) ; les deux s'annulent en P ≈ 15,28 kN ; à P = 10 kN, Δ₂/k² = 0,3125 et λ min/k ≈ 0,132 (équilibre stable)](img/pfq-mat-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** $\Delta_2/k^2$ décroît avec la charge ; elle vaut 0,3125 pour $P = 10$ kN.
+- **Tirets violets.** La plus petite valeur propre de $H$, divisée par $k$, vaut environ 0,132 à 10 kN.
+- **Point rouge.** Les deux courbes s'annulent ensemble à la charge critique, $P_{cr} \approx 15{,}28$ kN.
+- **Interprétation.** Dans la bande verte, la hessienne est définie positive et le mât reste droit. Au-delà, une direction d'énergie décroissante existe : le mât flambe.
+
+**Décision : le mât est stable sous 10 000 N, mais son coefficient de sécurité au flambement n'est que de 1,53. Il faut des articulations d'au moins 2,62 × 10⁷ N·mm/rad (26,2 kN·m/rad), ou limiter la charge à 7 639 N avec les ressorts actuels.**
 
 # Ce qu'il faut retenir
 
@@ -1115,12 +1481,13 @@ print(f"flèche à mi-longueur : {fr(mid)} mm")
 | Compter les coefficients d'un polynôme | $\dim \mathbb{R}_k[x, y] = (k + 1)(k + 2)/2$ | Les formules |
 | Approcher une fonction près d'un point | Taylor ordre 2, hessienne | Les formules |
 | Écrire la matrice d'une forme quadratique | moitié du terme croisé hors diagonale | Piège classique |
-| Savoir si une forme est définie positive | mineurs $\Delta_1, \dots, \Delta_n > 0$ (Sylvester) | Exercices 2 et 4 |
-| Réduire une forme quadratique | valeurs et vecteurs propres, $A = P\,D\,P^{T}$ | Exercice 2 |
-| Trouver la nature d'un point critique | signe de la hessienne | Exercice 1 |
-| Interpoler un déplacement dans un élément | Lagrange (valeurs), Hermite (valeurs et pentes) | Exercice 3 |
+| Savoir si une forme est définie positive | mineurs $\Delta_1, \dots, \Delta_n > 0$ (Sylvester) | Exercices 1, 3, 5 et 6 |
+| Réduire une forme quadratique | valeurs et vecteurs propres, $A = P\,D\,P^{T}$ | Exercices 3 et 5 |
+| Trouver la nature d'un point critique | signe de la hessienne | Exercice 2 |
+| Interpoler un déplacement dans un élément | Lagrange (valeurs), Hermite (valeurs et pentes) | Exercice 4 |
 | Obtenir une matrice de rigidité | $K = \int B^{T} E\,S\,B\,dx$ | Les formules |
-| Vérifier qu'un calcul EF a une solution unique | $K$ réduite définie positive | Exercice 4 |
+| Vérifier qu'un calcul EF a une solution unique | $K$ réduite définie positive | Exercice 6 |
+| Savoir si un équilibre est stable (flambement) | hessienne de l'énergie définie positive, charge critique quand $\det H = 0$ | Exercice 7 |
 
 # Ressources et liens
 
