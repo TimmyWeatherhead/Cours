@@ -2,11 +2,11 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1852 tests**, tous verts le 2026-12-14. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1890 tests**, tous verts le 2026-12-14. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt      | Suite                                                                                                                                   | Tests                                                                                                                                                                                                                                        | Lancer                                                                                         | En CI                                                                                                                                                       |
 | ---------- | --------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Cours      | vérificateur de mise en forme `tests/test_check_format.py`                                                                              | 273                                                                                                                                                                                                                                          | `python3 -m unittest discover -s tests -v`                                                     | `check-format.yml`, à chaque PR et push sur main                                                                                                            |
+| Cours      | vérificateur de mise en forme `tests/test_check_format.py`                                                                              | 275                                                                                                                                                                                                                                          | `python3 -m unittest discover -s tests -v`                                                     | `check-format.yml`, à chaque PR et push sur main                                                                                                            |
 | Cours      | outils du humaniseur `tests/test_humanizer.py`                                                                                          | 23                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
 | Cours      | outils de l'agent texte français `tests/test_french_text.py`                                                                            | 32                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
 | Cours      | lecture des dessins par l'agent schémas `tests/test_figure_reading.py`                                                                  | 17                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
@@ -22,6 +22,9 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 | Cours      | texte adapté au niveau de lecture `tests/test_level_text.py`                                                                            | 16                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
 | Cours      | bibliothèque des prompts `tests/test_prompt_library.py`                                                                                 | 17                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml` (chaque prompt du dépôt listé dans `prompts.md`)                                                                                         |
 | Cours      | cours à venir `tests/test_upcoming_courses.py`                                                                                          | 24                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml` (`upcoming_courses.py --check` : liste `guide-redaction/cours-a-venir.md` à jour)                                                        |
+| Cours      | ordre et structure d'un cours `tests/test_course_structure.py`                                                                                          | 14                                                                                                                                                                                                                                          | même commande                                                                                  | `check-format.yml` (`course_structure_guide.py` : document de structure à jour)                                                        |
+| Cours      | gestionnaire des prompts `tests/test_prompt_manager.py`                                                                                               | 14                                                                                                                                                                                                                                          | même commande                                                                                  | `check-format.yml` (`prompt_manager.py --check` : gestionnaire à jour)                                                                  |
+| Cours      | difficulté des exercices `tests/test_exercise_levels.py`                                                                                              | 14                                                                                                                                                                                                                                          | même commande                                                                                  | `check-format.yml` (`check_format.py`, cours de `exercise_levels.folders`)                                                               |
 | Cours      | relevé des sources officielles `tools/check_sources.py`                                                                                 | tous les textes du registre                                                                                                                                                                                                                  | `python3 tools/check_sources.py .`                                                             | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier »)                                                                                 |
 | Cours      | liens externes `tools/check_links.py`                                                                                                   | tous les liens web                                                                                                                                                                                                                           | `python3 tools/check_links.py .` (`--repair` le lundi)                                         | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket)                                                                                     |
 | Cours      | vérification des cours `tools/check_format.py`                                                                                          | tous les cours et leurs dessins (règles dans `tools/format-rules.json`)                                                                                                                                                                      | `python3 tools/check_format.py .`                                                              | `check-format.yml`                                                                                                                                          |
@@ -118,12 +121,14 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Ligne fil rouge sans vient de               | `maths-fil-rouge`    |
 | Premier maillon point de départ             | —                    |
 
-### Les 9 sections des cours de maths (13)
+### Les 9 sections des cours de maths (15)
 
 | Test                                                    | Code vérifié           |
 | ------------------------------------------------------- | ---------------------- |
 | Section manquante                                       | `maths-sections`       |
 | Sections dans le désordre                               | `maths-sections`       |
+| Sections facultatives à leur place acceptées            | —                      |
+| Section facultative hors de sa place                    | `maths-sections`       |
 | Une seule sous partie dans représentation               | `maths-representation` |
 | Pas de mermaid dans représentation                      | `maths-representation` |
 | Deux à retenir                                          | `maths-a-retenir`      |
@@ -958,6 +963,57 @@ Après la PR Cours #153 (protection du Python des cours) : modules du navigateur
 - Cours à venir : --check échoue sur un cours à venir non classé, en disant lequel.
 - Cours à venir : chaque cours à venir du dépôt est classé et guide-redaction/cours-a-venir.md est à jour.
 - Cours à venir : chaque classement donne une matière du dépôt et une classe de index.md.
+
+# 1 decies. Dépôt Cours : le document sur l'ordre et la structure d'un cours (14)
+
+`tests/test_course_structure.py` : paquet `tools/course_structure/` (conception par le domaine : le domaine ne lit aucun fichier) et commande `tools/course_structure_guide.py`. Elle vérifie que `guide-redaction/ordonnancement-structure-cours-pour-affichage-web.md` cite chaque élément des règles de `format-rules.json` (section `course_structure`), les sections d'un cours dans leur ordre et chaque code du vérificateur sur la structure entre accents graves ; `--copy-to` en écrit une copie. Tests sur des textes écrits dans le test, puis sur un dossier temporaire et sur le vrai dépôt.
+
+- un chemin donne un texte, une liste, les valeurs d'un dictionnaire (sans « $comment ») ou un champ de chaque élément d'une liste (« [] »).
+- un chemin qui n'existe plus dans les règles est signalé (le réglage doit suivre les règles).
+- seules les chaînes égales à un code « exact » ou qui commencent par un préfixe sont des codes ; « demonstrations » (une clé) n'en est pas un.
+- un document qui cite tout, dans l'ordre, ne donne aucun constat.
+- un élément des règles absent du document est signalé, avec le chemin de sa règle.
+- les sections citées dans un autre ordre que celui des règles sont signalées.
+- un code du vérificateur doit être cité entre accents graves ; écrit sans eux, il est signalé absent.
+- un nouveau code du vérificateur (préfixe connu) absent du document est signalé.
+- un code « exact » du réglage que le vérificateur n'émet plus est signalé (réglage à nettoyer).
+- le domaine ne lit aucun fichier (DDD, règle de Timmy).
+- la commande passe sur un document à jour et en écrit la copie (--copy-to).
+- la commande échoue sur un document qui ne cite plus un élément, en disant lequel.
+- la commande échoue si le document n'existe pas.
+- le document guide-redaction/ordonnancement-structure-cours-pour-affichage-web.md cite tous les éléments des règles, dans l'ordre, et tous les codes du vérificateur sur la structure.
+
+# 1 undecies. Dépôt Cours : le gestionnaire des prompts de cours (13)
+
+`tests/test_prompt_manager.py` : paquet `tools/prompt_manager/` (conception par le domaine : le domaine ne lit aucun fichier) et commande `tools/prompt_manager.py`. Elle écrit les parties marquées de `guide-redaction/gestionnaire-des-prompts-cours.md` (chaîne des agents, agents hors chaîne, copies du dossier local `MesAgents\claude-code`, prompts seulement locaux) depuis `tools/agents.json` et `tools/prompt-manager.json`, échoue en CI (`--check`) quand elles ne suivent plus, en écrit la copie (`--copy-to`) et compare les copies locales au dépôt (`--compare`). Tests sur des données écrites dans le test, puis sur un dossier temporaire et sur le vrai dépôt.
+
+- la chaîne donne les agents en service dans l'ordre du registre (« after »), avec chaque passe et son objet, et le fichier local de l'agent.
+- les agents hors de la chaîne (rédacteurs, spécialistes) sont listés à part, avec les dossiers qu'ils relisent.
+- chaque copie dit son original dans le dépôt Cours ; chaque prompt seulement local dit son rôle.
+- deux écritures donnent le même texte (ni date ni ordre au hasard).
+- seules les parties entre « <!-- debut:nom --> » et « <!-- fin:nom --> » changent ; le texte écrit à la main reste.
+- remplir un document déjà rempli ne change rien.
+- une partie dont les repères ont disparu du document est signalée.
+- une copie absente ou différente de l'original est signalée ; une copie à jour ne l'est pas.
+- le domaine ne lit aucun fichier (DDD, règle de Timmy).
+- la commande remplit le document et en écrit la copie (--copy-to) ; --check passe ensuite.
+- --compare <dossier local> signale les copies absentes ou anciennes, et passe quand elles sont à jour.
+- guide-redaction/gestionnaire-des-prompts-cours.md suit le registre des agents et la liste des copies.
+- chaque copie listée dans tools/prompt-manager.json a son original dans le dépôt.
+
+# 1 duodecies. Dépôt Cours : la difficulté des exercices (9)
+
+`tests/test_exercise_levels.py` : paquet `tools/exercise_levels/` (conception par le domaine : le domaine ne lit aucun fichier), appelé par `check_format.py` dans les cours de `exercise_levels.folders`. Sept exercices de difficulté 1 à 5 pour la classe du cours (ligne « **Difficulté : N/5** » sous le titre), sans baisse, chaque niveau au moins une fois ; un exercice de difficulté 5 a un « **Rappel.** » et un lien vers le cours de la notion empruntée.
+
+- sept exercices de 1 à 5, sans baisse, le 5 avec rappel et lien, ne déclenchent rien.
+- un cours inscrit qui n'a pas sept exercices est signalé.
+- un exercice sans ligne « **Difficulté : N/5** » sous son titre, ou avec un niveau hors de 1 à 5, est signalé.
+- les exercices vont du plus facile au plus difficile ; une baisse est signalée.
+- chaque niveau de 1 à 5 est donné au moins une fois.
+- un exercice de difficulté 5 sans paragraphe « **Rappel.** » ou sans lien vers un autre cours est signalé.
+- un fichier sans section « Exercices corrigés » (une fiche, un parcours) ne déclenche rien.
+- le domaine ne lit aucun fichier (DDD, règle de Timmy).
+- check_format.py signale un cours inscrit dans exercise_levels.folders, et laisse les autres.
 
 # 2. Dépôt site-cours : les tests du site (1258)
 

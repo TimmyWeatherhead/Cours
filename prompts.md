@@ -36,6 +36,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format, que chaque fichi
 
 - description : Les guides que lisent les agents avant de travailler : comment un cours doit parler, ce que chaque relecteur contrôle et les commandes qui le prouvent.
 - prompt : [Guide de rédaction des cours](guide-redaction/README.md)
+- prompt : [Ordonnancement et structure d'un cours pour l'affichage web](guide-redaction/ordonnancement-structure-cours-pour-affichage-web.md)
+- prompt : [Gestionnaire des prompts de cours](guide-redaction/gestionnaire-des-prompts-cours.md)
 - prompt : [Guide de l'agent rédacteur de résistance des matériaux](guide-redaction/rdm/README.md)
 - prompt : [Guide de l'agent éléments finis](guide-redaction/elements-finis/README.md)
 - prompt : [Guide de l'agent humaniseur](guide-redaction/humaniseur/README.md)

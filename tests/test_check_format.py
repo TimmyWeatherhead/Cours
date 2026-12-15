@@ -581,6 +581,21 @@ class TestSections(BaseTest):
         chapter = MODEL_CHAPTER.replace('# Les formules', '# TEMP').replace('# Le lien dans le fil rouge', '# Les formules').replace('# TEMP', '# Le lien dans le fil rouge')
         self.assertReports(self.check(chapter), 'maths-sections')
 
+    def test_optional_sections_in_their_place(self):
+        """Sections facultatives : « Bonnes pratiques », FAQ, glossaire, « Pour aller plus loin », veille et projet guidé, chacune à sa place, sont acceptées."""
+        chapter = self.replace_in_model('# Exemple travaillé\n', '# Bonnes pratiques\n\n- **Règle.** Une bonne pratique.\n\n# Exemple travaillé\n')
+        extra = ('# Questions fréquentes (FAQ)\n\n**Une question ?**\nUne réponse.\n\n# Glossaire\n\n- **Mot** : définition.\n\n'
+                 '# Pour aller plus loin\n\n- Une piste.\n\n# Veille et lectures recommandées\n\nUne lecture.\n\n'
+                 '# Projet guidé : monter le banc de mesure\n\n(1) Une étape.\n\n# Ressources et liens\n')
+        self.assertIn('# Ressources et liens\n', chapter)
+        chapter = chapter.replace('# Ressources et liens\n', extra, 1)
+        self.assertOnly(self.check(chapter))
+
+    def test_optional_section_out_of_place(self):
+        """Sections facultatives : une section facultative hors de sa place (la FAQ avant les exercices) est signalée."""
+        chapter = self.replace_in_model('# Exercices corrigés\n', '# Questions fréquentes (FAQ)\n\nUne réponse.\n\n# Exercices corrigés\n')
+        self.assertReports(self.check(chapter), 'maths-sections')
+
     def test_single_sub_part_in_representation(self):
         """Une seule sous partie dans représentation."""
         chapter = self.replace_in_model('## Une somme qui se stabilise\n', '')

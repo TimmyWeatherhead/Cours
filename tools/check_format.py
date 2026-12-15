@@ -48,6 +48,7 @@ from source_quality import repository as source_quality
 from source_quality.domain import proof_findings
 from prompt_library import expected_prompts, load_rules as load_prompt_rules, read_library, repository_files, review as review_prompts
 from tracks import CourseCard, load_catalog, progression_by_track, render_progression
+import exercise_levels
 import level_text
 import figure_reading
 import function_demonstrations
@@ -69,6 +70,24 @@ MISSING_BACKSLASH = re.compile(r'(?<![\\A-Za-z])((?:\\\\)*)(?:(' + KATEX_COMMAND
 MODEL_FOLDERS = set(MATHS['subject_folders'])
 CHAPTER_PREFIX = MATHS['chapter_folder_prefix']
 MATHS_SECTIONS = MATHS['sections']
+OPTIONAL_SECTIONS = MATHS['optional_sections']['sections']
+
+
+def section_order() -> list[dict]:
+    """Every section « # » of a course in its order: the required ones, each followed by the optional ones placed after it."""
+    order: list[dict] = []
+    for title in MATHS_SECTIONS:
+        order.append({'title': title, 'required': True})
+        order.extend({**optional, 'required': False} for optional in OPTIONAL_SECTIONS if optional['after'] == title)
+    return order
+
+
+def section_place(title: str, order: list[dict]) -> int | None:
+    """The place of a section title in the order (exact title, or optional title by its prefix), None when unknown."""
+    for place, section in enumerate(order):
+        if section.get('title') == title or ('prefix' in section and title.startswith(section['prefix'])):
+            return place
+    return None
 SECTION = dict(zip(MATHS['section_keys'], MATHS_SECTIONS))
 LEVEL_BY_CLASS = MATHS['level_by_class']
 EXERCISES_SENTENCE = MATHS['exercises_sentence']
@@ -180,6 +199,8 @@ MIN_INDEX_SIZE = float(DRAWINGS['min_index_size'])
 
 READING = RULES['reading']
 LEVEL_TEXT = RULES['level_text']
+EXERCISE_LEVELS = exercise_levels.load_rules(RULES['exercise_levels'])
+EXERCISE_LEVEL_FOLDERS = RULES['exercise_levels']['folders']
 ZONE_MARKER = level_text.ZoneMarker(**{k: v for k, v in LEVEL_TEXT['zone_marker'].items() if not k.startswith('$')})
 ROOT_INDEX = READING['root_index']
 GRADES_FIELD = READING['grades_field']
@@ -722,18 +743,21 @@ class MathsChapter:
                 self.error('maths-fil-rouge', n, f'la ligne « fil rouge » doit contenir {piece}')
 
     def check_section_order(self) -> None:
+        """The required sections, in their order; an optional section only in its place (maths.optional_sections)."""
         titles = [t for t, _, _ in self.split]
-        if titles == MATHS_SECTIONS:
+        order = section_order()
+        places = [section_place(t, order) for t in titles]
+        if [t for t in titles if t in MATHS_SECTIONS] == MATHS_SECTIONS and None not in places and places == sorted(places):
             return
         missing = [t for t in MATHS_SECTIONS if t not in titles]
-        extra = [t for t in titles if t not in MATHS_SECTIONS]
+        extra = [t for t, place in zip(titles, places) if place is None]
         detail = []
         if missing:
             detail.append('manquantes : ' + ', '.join(missing))
         if extra:
             detail.append('en trop : ' + ', '.join(extra))
         if not detail:
-            detail.append('ordre attendu : ' + ' → '.join(MATHS_SECTIONS))
+            detail.append('ordre attendu : ' + ' → '.join(MATHS_SECTIONS) + ' (sections facultatives à leur place : ' + ', '.join(o.get('title') or o['prefix'] + '…' for o in OPTIONAL_SECTIONS) + ')')
         line = self.split[0][1] if self.split else self.first_line_number
         self.error('maths-sections', line, 'sections « # » ' + ' ; '.join(detail))
 
@@ -1089,6 +1113,14 @@ def check_level_text(course: Course, scale: level_text.GradeScale, report: Repor
     """Passages written once per school year (« ::: niveau <classe> »), in every course: the site shows the one of the reader's year."""
     found, problems = level_text.passages(course.text, LEVEL_TEXT['opening'], LEVEL_TEXT['closing'], ZONE_MARKER)
     for finding in problems + level_text.review(found, scale, course.header.get(GRADE_FIELD), LEVEL_TEXT['lowest_offset']):
+        report.error(finding.code, course.name, finding.line, finding.message)
+
+
+def check_exercise_levels(course: Course, report: Report) -> None:
+    """Seven exercises of difficulty 1 to 5 (asked by Timmy, 2026-12-14), in the enrolled courses."""
+    if not in_folders(course.name, EXERCISE_LEVEL_FOLDERS):
+        return
+    for finding in exercise_levels.review(course.text, EXERCISE_LEVELS):
         report.error(finding.code, course.name, finding.line, finding.message)
 
 
@@ -1897,6 +1929,7 @@ def check(root: Path) -> Report:
             check_figures(root, course.name, report, figures_read)
         check_easy_read(course, report)
         check_level_text(course, scale, report)
+        check_exercise_levels(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
         elif relative.parts[0] in MODEL_FOLDERS:
