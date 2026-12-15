@@ -299,9 +299,9 @@ cutting_speed = tool_radius_m * angular_speed  # m/s
 cutting_speed_per_minute = cutting_speed * SECONDS_PER_MINUTE  # m/min
 turn_duration_ms = SECONDS_PER_MINUTE / spindle_speed_rpm * MS_PER_S
 
-print(f"omega = {angular_speed:.1f} rad/s")
-print(f"v = {cutting_speed:.2f} m/s = {cutting_speed_per_minute:.1f} m/min")
-print(f"un tour dure {turn_duration_ms:.0f} ms")
+print(f"ω = {angular_speed:.1f} rad/s".replace(".", ","))
+print(f"v = {cutting_speed:.2f} m/s = {cutting_speed_per_minute:.1f} m/min".replace(".", ","))
+print(f"un tour dure {turn_duration_ms:.0f} ms".replace(".", ","))
 ```
 
 ![1. La vitesse v = r ω en fonction du rayon, de 0 à 10 mm, pour ω = 314,2 rad/s : une droite qui part de 0 et atteint 3,14 m/s au rayon 10 mm, 1,57 m/s à 5 mm. 2. L'angle parcouru θ = ω t en fonction du temps : 2π rad, soit un tour, en 20 ms](img/radians-graphe-ex.svg)
@@ -329,7 +329,74 @@ print(f"un tour dure {turn_duration_ms:.0f} ms")
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Conversions d'angles
+## Exercice 1 — Longueur de courroie au contact d'une poulie
+
+**Difficulté : 1/5**
+
+Une courroie s'enroule sur une poulie de diamètre 100 mm, sur un angle de $\frac{2\pi}{3}$ rad.
+
+1. Convertir cet angle en degrés.
+2. Calculer la longueur de courroie en contact avec la poulie, arrondie au dixième de millimètre.
+
+**Solution**
+
+1. **En degrés.** On remplace $\pi$ rad par 180° :
+
+   $$\frac{2\pi}{3} \text{ rad} = \frac{2 \times 180°}{3} = 120°$$
+
+2. **Longueur au contact.** C'est un arc de cercle de rayon $r = 50$ mm. En radians, la longueur d'un arc est le rayon multiplié par l'angle :
+
+   $$\ell = 50 \times \frac{2\pi}{3} = \frac{100\pi}{3} \approx 104{,}7 \text{ mm}$$
+
+::: demonstration
+
+**Données.** Diamètre de la poulie 100 mm, donc rayon $r = 50$ mm ; angle d'enroulement $\theta = \frac{2\pi}{3}$ rad.
+
+**On cherche.** L'angle en degrés, puis la longueur $\ell$ de l'arc de contact.
+
+**Raisonnement.** Démonstration directe : la correspondance $\pi$ rad $= 180°$, puis la définition du radian.
+
+**Étape 1, la conversion.** Les mesures en radians et en degrés sont proportionnelles, avec $\pi$ rad $= 180°$ :
+
+$$\theta = \frac{2 \times 180}{3} = 120°$$
+
+**Étape 2, la longueur d'arc.** Par définition du radian, un angle de $\theta$ rad intercepte sur un cercle de rayon $r$ un arc de longueur :
+
+$$\ell = r\,\theta$$
+
+Application numérique :
+
+$$\ell = 50 \times \frac{2\pi}{3} \approx 104{,}7 \text{ mm}$$
+
+**Conclusion.** La courroie s'enroule sur 120° et touche la poulie sur environ 104,7 mm.
+
+:::
+
+```python run
+from math import pi, degrees
+
+RADIUS = 50              # mm, half of the 100 mm diameter
+WRAP_ANGLE = 2 * pi / 3  # rad
+
+
+def fr(value):
+    return f"{value:.1f}".replace(".", ",")
+
+print(f"angle : {degrees(WRAP_ANGLE):.0f}°")
+print(f"longueur au contact : {fr(RADIUS * WRAP_ANGLE)} mm")
+```
+
+![Exercice 1 : poulie de diamètre 100 mm (rayon 50 mm), à l'échelle ; la courroie (orange) s'enroule sur un angle de 2π/3 rad, soit 120° ; longueur de courroie au contact 50 × 2π/3 ≈ 104,7 mm](img/radians-courroie.svg)
+
+**Sur le graphe.**
+
+- **Angle.** Les deux rayons en tirets encadrent l'angle d'enroulement, $\frac{2\pi}{3}$ rad, un tiers de tour.
+- **Arc orange.** La partie de la courroie posée sur la poulie : 104,7 mm, le tiers du périmètre $100\pi \approx 314{,}2$ mm.
+- **Interprétation.** Plus l'angle d'enroulement est grand, plus la courroie touche la poulie, et mieux elle entraîne sans glisser.
+
+## Exercice 2 — Conversions d'angles
+
+**Difficulté : 2/5**
 
 1. Convertir 90° en radians.
 2. Convertir $\frac{5\pi}{6}$ rad en degrés.
@@ -390,9 +457,9 @@ $$\theta = 1{,}5\pi \approx 4{,}712 \text{ rad}$$
 ```python run
 from math import pi, radians, degrees
 
-print(f"90° = {radians(90):.3f} rad (π/2 = {pi / 2:.3f})")
-print(f"5π/6 rad = {degrees(5 * pi / 6):.0f}°")
-print(f"0,75 tour = {0.75 * 2 * pi:.3f} rad")
+print(f"90° = {radians(90):.3f} rad (π/2 = {pi / 2:.3f})".replace(".", ","))
+print(f"5π/6 rad = {degrees(5 * pi / 6):.0f}°".replace(".", ","))
+print(f"0,75 tour = {0.75 * 2 * pi:.3f} rad".replace(".", ","))
 ```
 
 ![1. Les trois angles sur le cercle : 90° = π/2, 150° = 5π/6, 270° = 3π/2. 2. La droite de conversion θ en rad = θ en degrés × π/180, de 0 à 360° : 1,571 rad à 90°, 2,618 rad à 150°, 4,712 rad à 270°](img/radians-graphe-ex1.svg)
@@ -406,7 +473,9 @@ print(f"0,75 tour = {0.75 * 2 * pi:.3f} rad")
 - **Lectures.** $90° \to 1{,}571$ rad ; $150° \to 2{,}618$ rad ; $270° \to 4{,}712$ rad ; $360° \to 2\pi \approx 6{,}28$ rad.
 - **Interprétation.** Convertir des degrés en radians est une proportionnalité.
 
-## Exercice 2 — Percer six trous sur un cercle
+## Exercice 3 — Percer six trous sur un cercle
+
+**Difficulté : 3/5**
 
 Une bride porte 6 trous régulièrement répartis sur un cercle de perçage de diamètre 80 mm, centré sur l'origine de la machine. Le premier trou est sur l'axe X.
 
@@ -481,7 +550,7 @@ R = 40  # rayon du cercle de perçage, en mm
 for k in range(6):
     angle = k * pi / 3
     print(f"trou {k} : X = {R * cos(angle):6.2f} mm ; "
-          f"Y = {R * sin(angle):6.2f} mm")
+          f"Y = {R * sin(angle):6.2f} mm".replace(".", ","))
 ```
 
 ![Le cercle de perçage de rayon 40 mm et ses six trous espacés de 60°, avec leurs coordonnées : (40 ; 0), (20 ; 34,64), (−20 ; 34,64), (−40 ; 0), (−20 ; −34,64), (20 ; −34,64)](img/radians-graphe-ex2.svg)
@@ -493,7 +562,186 @@ for k in range(6):
 - **Signes de $Y$.** Les trous 4 et 5, sous l'axe horizontal, ont $Y_k < 0$.
 - **Interprétation.** Par symétrie, il suffisait de calculer **un seul** trou, le trou 1 : les autres ont les mêmes nombres, au signe près.
 
-## Exercice 3 — Transmission par poulies (exercice pivot : usinage)
+## Exercice 4 — Retrouver la position d'un bras de robot
+
+**Difficulté : 3/5**
+
+Un bras de robot de 250 mm tourne autour de l'origine d'un repère orthonormé. Le codeur ne donne que $\cos\theta = -0{,}6$, et l'on sait que le bras pointe **sous** l'axe horizontal ($\sin\theta < 0$).
+
+1. Calculer $\sin\theta$.
+2. Calculer les coordonnées $(X ; Y)$ du bout $P$ du bras, puis une mesure de $\theta$ en radians dans $[0 ; 2\pi[$.
+3. Le bras fait ensuite un demi-tour. Quelles sont les nouvelles coordonnées ?
+
+**Solution**
+
+1. **Sinus.** D'après la relation $\cos^2\theta + \sin^2\theta = 1$ :
+
+   $$\sin^2\theta = 1 - 0{,}36 = 0{,}64$$
+
+   Donc $\sin\theta = 0{,}8$ ou $\sin\theta = -0{,}8$. Le bras est sous l'axe : $\sin\theta = -0{,}8$.
+
+2. **Coordonnées et angle.** On multiplie par la longueur du bras : $X = 250 \times (-0{,}6) = -150$ mm et $Y = 250 \times (-0{,}8) = -200$ mm.
+
+   Le cosinus et le sinus sont négatifs : $\theta$ est entre $\pi$ et $\frac{3\pi}{2}$. La touche Arccos donne $\alpha \approx 0{,}927$ rad pour $\cos\alpha = 0{,}6$, et $\theta = \pi + \alpha \approx 4{,}069$ rad (environ 233,1°).
+
+3. **Demi-tour.** On ajoute $\pi$ : $\cos(\theta + \pi) = -\cos\theta = 0{,}6$ et $\sin(\theta + \pi) = -\sin\theta = 0{,}8$. Le bout du bras arrive en $(150 ; 200)$.
+
+::: demonstration
+
+**Données.** Longueur du bras $L = 250$ mm ; $\cos\theta = -0{,}6$ ; $\sin\theta < 0$.
+
+**On cherche.** $\sin\theta$, les coordonnées de $P$, une mesure de $\theta$, puis la position après un demi-tour.
+
+**Raisonnement.** Démonstration directe : la relation fondamentale, le signe donné, puis les angles associés.
+
+**Étape 1, le sinus.** Pour tout réel $\theta$, $\cos^2\theta + \sin^2\theta = 1$. On isole $\sin^2\theta$ :
+
+$$\sin^2\theta = 1 - \cos^2\theta = 1 - 0{,}36 = 0{,}64$$
+
+Les deux nombres de carré 0,64 sont 0,8 et −0,8. Comme $\sin\theta < 0$, on garde $\sin\theta = -0{,}8$.
+
+**Étape 2, les coordonnées.** Le point image de $\theta$ sur le cercle trigonométrique a pour coordonnées $(\cos\theta ; \sin\theta)$. Le bras est 250 fois plus long, donc :
+
+$$X = 250\cos\theta = -150 \text{ mm} \qquad Y = 250\sin\theta = -200 \text{ mm}$$
+
+**Étape 3, une mesure de l'angle.** Soit $\alpha$ dans $[0 ; \frac{\pi}{2}]$ tel que $\cos\alpha = 0{,}6$ ; la calculatrice donne $\alpha \approx 0{,}927$ rad. Par les angles associés, $\cos(\pi + \alpha) = -\cos\alpha = -0{,}6$ et $\sin(\pi + \alpha) = -\sin\alpha = -0{,}8$. Ce sont les valeurs cherchées, donc :
+
+$$\theta = \pi + \alpha \approx 4{,}069 \text{ rad}$$
+
+**Étape 4, le demi-tour.** Un demi-tour ajoute $\pi$ à l'angle. Par les angles associés :
+
+$$\cos(\theta + \pi) = -\cos\theta = 0{,}6 \qquad \sin(\theta + \pi) = -\sin\theta = 0{,}8$$
+
+Les nouvelles coordonnées sont donc $(250 \times 0{,}6 ; 250 \times 0{,}8) = (150 ; 200)$.
+
+**Conclusion.** $\sin\theta = -0{,}8$ ; le bout du bras est en $(-150 ; -200)$, pour $\theta \approx 4{,}069$ rad ; après un demi-tour, il est en $(150 ; 200)$, symétrique par rapport à l'origine.
+
+:::
+
+```python run
+from math import pi, acos, sqrt, cos, sin
+
+ARM = 250        # mm, length of the arm
+COSINE = -0.6    # given by the encoder
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
+sine = -sqrt(1 - COSINE ** 2)  # negative: the arm points below the axis
+angle = pi + acos(-COSINE)
+print(f"sin θ = {fr(sine, 1)} ; θ ≈ {fr(angle)} rad")
+print(f"P({fr(ARM * COSINE, 0)} ; {fr(ARM * sine, 0)}) mm")
+print(f"après un demi-tour : ({fr(ARM * cos(angle + pi), 0)} ; {fr(ARM * sin(angle + pi), 0)}) mm")
+```
+
+![Exercice 4 : bras de 250 mm articulé à l'origine ; position P, avec cos θ = −0,6 et sin θ = −0,8 : P(−150 ; −200), θ ≈ 4,069 rad (233,1°) ; position symétrique P' par rapport à l'origine, angle θ + π : P'(150 ; 200)](img/radians-bras.svg)
+
+**Sur le graphe.**
+
+- **Bras bleu.** Il pointe en bas à gauche : $X$ et $Y$ sont négatifs, comme $\cos\theta$ et $\sin\theta$.
+- **Arc violet.** L'angle $\theta \approx 4{,}069$ rad, un peu plus d'un demi-tour.
+- **Tirets verts.** Après un demi-tour, le bout du bras est en $P'(150 ; 200)$, symétrique de $P$ par rapport à l'origine.
+- **Interprétation.** Le cosinus seul laisse deux positions possibles, $(-150 ; 200)$ et $(-150 ; -200)$ : il faut le signe du sinus pour choisir.
+
+## Exercice 5 — Régler un plateau tournant à 8 postes
+
+**Difficulté : 4/5**
+
+Un plateau tournant fait passer des pièces d'un poste de travail au suivant. Il compte 8 postes régulièrement répartis, et les pièces sont posées à 0,4 m de l'axe. Le constructeur annonce un pas en 0,5 s. Au-delà de 0,5 m/s de vitesse moyenne, les pièces glissent sur le plateau.
+
+Chaque poste travaille 2 s pendant que le plateau est arrêté.
+
+1. De quel angle, en radians, le plateau tourne-t-il à chaque pas ? Quelle est sa vitesse angulaire moyenne ?
+2. Quelle est la vitesse moyenne d'une pièce ? Glisse-t-elle ?
+3. Quelle durée minimale faut-il donner au pas ? Combien de pièces par heure sort-on alors, au lieu de combien ?
+
+**Solution**
+
+1. **Angle et vitesse angulaire.** Le tour est partagé en 8 :
+
+   $$\Delta\theta = \frac{2\pi}{8} = \frac{\pi}{4} \approx 0{,}785 \text{ rad}$$
+
+   Cet angle est parcouru en 0,5 s, donc $\omega \approx 0{,}785 / 0{,}5 \approx 1{,}571$ rad/s.
+2. **Vitesse des pièces.** $v = r\,\omega = 0{,}4 \times 1{,}571 \approx 0{,}628$ m/s, plus que 0,5 m/s : **les pièces glissent**.
+3. **Durée minimale.** Une pièce parcourt l'arc $0{,}4 \times 0{,}785 \approx 0{,}314$ m. À 0,5 m/s au plus, il faut au moins $0{,}314 / 0{,}5 \approx 0{,}628$ s.
+
+   Une pièce sort à chaque cycle (travail plus pas). Le cycle passe de 2,5 s à environ 2,628 s, et la cadence de 1 440 à 1 369 pièces par heure.
+
+::: demonstration
+
+**Données.** 8 postes ; rayon $r = 0{,}4$ m ; durée annoncée du pas $t = 0{,}5$ s ; vitesse maximale $v_{\max} = 0{,}5$ m/s ; travail de 2 s par poste.
+
+**On cherche.** L'angle $\Delta\theta$ d'un pas, la vitesse angulaire $\omega$, la vitesse $v$ d'une pièce, la durée minimale $t_{\min}$ du pas et les deux cadences.
+
+**Raisonnement.** Démonstration directe : partage du tour, définition de la vitesse angulaire, relation $v = r\,\omega$, longueur d'arc $\ell = r\,\theta$.
+
+**Étape 1, l'angle d'un pas.** Un tour vaut $2\pi$ rad, partagé en 8 angles égaux :
+
+$$\Delta\theta = \frac{2\pi}{8} = \frac{\pi}{4} \approx 0{,}785 \text{ rad}$$
+
+**Étape 2, la vitesse angulaire moyenne.** C'est l'angle parcouru divisé par la durée :
+
+$$\omega = \frac{\Delta\theta}{t} = \frac{\pi}{4 \times 0{,}5} = \frac{\pi}{2} \approx 1{,}571 \text{ rad/s}$$
+
+**Étape 3, la vitesse d'une pièce.** Une pièce à la distance $r$ de l'axe a pour vitesse $v = r\,\omega$. Application numérique :
+
+$$v \approx 0{,}4 \times 1{,}571 \approx 0{,}628 \text{ m/s}$$
+
+Or $0{,}628 > 0{,}5$ : les pièces glissent.
+
+**Étape 4, la durée minimale.** Pendant un pas, une pièce parcourt l'arc $\ell = r\,\Delta\theta$ :
+
+$$\ell = 0{,}4 \times \frac{\pi}{4} = 0{,}1\pi \approx 0{,}314 \text{ m}$$
+
+Sa vitesse moyenne vaut $\ell / t$ ; elle reste sous $v_{\max}$ si $t \geq \ell / v_{\max}$ :
+
+$$t_{\min} = \frac{0{,}1\pi}{0{,}5} = 0{,}2\pi \approx 0{,}628 \text{ s}$$
+
+**Étape 5, les cadences.** Une pièce sort à chaque cycle de travail et de pas, et une heure dure 3 600 s. Avec le pas annoncé, $3\,600 / 2{,}5 = 1\,440$ pièces par heure. Avec le pas minimal, $3\,600 / 2{,}628 \approx 1\,369$ pièces par heure (arrondi par défaut, car une pièce entamée ne compte pas).
+
+**Conclusion.** Le pas fait $\frac{\pi}{4}$ rad ; en 0,5 s, les pièces vont à 0,628 m/s et glissent. Il faut un pas d'au moins 0,628 s, et la cadence passe de 1 440 à 1 369 pièces par heure.
+
+:::
+
+```python run
+from math import pi, floor
+
+STATIONS = 8
+RADIUS = 0.4        # m, distance of the parts to the axis
+STEP_TIME = 0.5     # s, announced by the maker
+MAX_SPEED = 0.5     # m/s, beyond it the parts slide
+WORK_TIME = 2       # s, work at each station
+SECONDS_PER_HOUR = 3600
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+step_angle = 2 * pi / STATIONS
+omega = step_angle / STEP_TIME
+speed = RADIUS * omega
+print(f"pas : {fr(step_angle)} rad ; ω ≈ {fr(omega)} rad/s ; v ≈ {fr(speed)} m/s ; glisse : {'oui' if speed > MAX_SPEED else 'non'}")
+arc = RADIUS * step_angle
+min_time = arc / MAX_SPEED
+print(f"arc ≈ {fr(arc)} m ; durée minimale ≈ {fr(min_time)} s")
+before = floor(SECONDS_PER_HOUR / (WORK_TIME + STEP_TIME))
+after = floor(SECONDS_PER_HOUR / (WORK_TIME + min_time))
+print(f"cadence : {before} pièces/h, puis {after} pièces/h")
+```
+
+![Exercice 5 : plateau tournant à 8 postes, vu de dessus, pièces à 0,4 m de l'axe ; d'un poste au suivant, π/4 rad ; arc parcouru par une pièce 0,4 × π/4 ≈ 0,314 m ; en 0,5 s, v ≈ 0,628 m/s, plus que 0,5 m/s ; il faut au moins 0,628 s](img/radians-plateau.svg)
+
+**Sur le graphe.**
+
+- **Huit postes.** Deux postes voisins sont séparés de $\frac{\pi}{4}$ rad (arc violet), un huitième de tour.
+- **Arc orange.** Le trajet d'une pièce du poste 1 au poste 2 : 0,314 m.
+- **Vitesse.** Parcourir 0,314 m en 0,5 s, c'est 0,628 m/s : trop vite pour la limite de 0,5 m/s.
+- **Interprétation.** La durée minimale dépend aussi du rayon : avec des pièces deux fois plus loin de l'axe, l'arc doublerait, et la durée minimale aussi.
+
+## Exercice 6 — Transmission par poulies
+
+**Difficulté : 4/5**
 
 **Énoncé.** Un moteur tourne à 1450 tr/min. Sa poulie, de diamètre 80 mm, entraîne par courroie la poulie de la broche, de diamètre 200 mm. La courroie ne glisse pas : elle a la même vitesse sur les deux poulies.
 
@@ -613,10 +861,10 @@ min_diameter = min_cutting_speed * MM_PER_M / (pi * spindle_speed_rpm)
 max_diameter = max_cutting_speed * MM_PER_M / (pi * spindle_speed_rpm)
 
 print(f"ω moteur = {motor_angular_speed:.1f} rad/s ; "
-      f"courroie = {belt_speed:.2f} m/s")
+      f"courroie = {belt_speed:.2f} m/s".replace(".", ","))
 print(f"broche : {spindle_speed_rpm:.0f} tr/min "
-      f"(rapport {speed_ratio:.2f}) ; Vc = {cutting_speed:.1f} m/min")
-print(f"diamètres possibles : {min_diameter:.1f} à {max_diameter:.1f} mm")
+      f"(rapport {speed_ratio:.2f}) ; Vc = {cutting_speed:.1f} m/min".replace(".", ","))
+print(f"diamètres possibles : {min_diameter:.1f} à {max_diameter:.1f} mm".replace(".", ","))
 ```
 
 ![La vitesse de coupe Vc = π D × 580 / 1000 en fonction du diamètre D de la fraise, de 0 à 100 mm ; la bande conseillée de 100 à 140 m/min ; la fraise de 63 mm donne 114,8 m/min ; les diamètres de 54,9 à 76,8 mm restent dans la bande](img/radians-graphe-ex3.svg)
@@ -630,6 +878,126 @@ print(f"diamètres possibles : {min_diameter:.1f} à {max_diameter:.1f} mm")
 - **Interprétation.** En dehors de ces diamètres, il faudrait changer de poulies.
 
 **La vitesse de coupe se règle par la transmission : on part du catalogue d'outils, et on remonte jusqu'aux diamètres des poulies avec v = r ω.**
+
+## Exercice 7 — Régler la lubrification d'une presse à bielle-manivelle (exercice pivot : production)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Dans une presse mécanique, une manivelle $OA$ de 50 mm tourne autour du point fixe $O$. Une bielle $AB$ de 200 mm relie $A$ au coulisseau $B$, guidé sur un axe horizontal qui passe par $O$. On repère la manivelle par l'angle $\theta$ entre $[OA)$ et cet axe ; la position du coulisseau est $x = OB$.
+
+L'automate doit déclencher un jet de lubrifiant quand le coulisseau passe au **milieu de sa course**, en descente. Le programmeur propose de le régler à $\theta = \frac{\pi}{2}$.
+
+![Exercice 7, la presse à bielle-manivelle (schéma à l'échelle) : manivelle OA de 50 mm qui tourne autour de O, bielle AB de 200 mm, coulisseau B guidé sur l'axe ; la position x = OB va de 250 mm (point mort haut, θ = 0) à 150 mm (point mort bas, θ = π) ; dessinée ici à θ ≈ 82,8°, où x = 200 mm, le milieu de la course](img/radians-presse.svg)
+
+**Rappel.** La [trigonométrie dans le triangle rectangle](trigonometrie-triangle.md) : si $H$ est le projeté de $A$ sur l'axe et si $\theta$ est aigu, le triangle $OHA$ est rectangle en $H$, donc $OH = 50\cos\theta$ et $AH = 50\sin\theta$. Avec le cercle trigonométrique, ces formules restent vraies pour tout réel $\theta$ (au signe près de $AH$).
+
+**Rappel.** Le [théorème de Pythagore](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md) : dans le triangle $AHB$, rectangle en $H$, $AB^2 = AH^2 + HB^2$.
+
+1. Montrer que $x(\theta) = 50\cos\theta + \sqrt{200^2 - 2\,500\sin^2\theta}$.
+2. Calculer $x(0)$ et $x(\pi)$ : les points morts haut et bas. En déduire la course et la position du milieu.
+3. Calculer $x\left(\frac{\pi}{2}\right)$. Le réglage du programmeur convient-il ?
+4. Trouver l'angle $\theta$ de $[0 ; \pi]$ pour lequel le coulisseau est au milieu de la course. La presse fait 60 coups par minute : combien de temps après le point mort haut faut-il déclencher le jet ?
+
+**Solution**
+
+1. **Position.** $OH = 50\cos\theta$ et $AH = 50\sin\theta$. Dans le triangle $AHB$, $HB = \sqrt{200^2 - 2\,500\sin^2\theta}$, et $x = OH + HB$.
+2. **Points morts.** $x(0) = 50 + 200 = 250$ mm ; $x(\pi) = -50 + 200 = 150$ mm. La course vaut 100 mm, et le milieu est à $x = 200$ mm.
+3. **À $\frac{\pi}{2}$.** $x = 0 + \sqrt{40\,000 - 2\,500} = \sqrt{37\,500} \approx 193{,}65$ mm : le coulisseau a **déjà dépassé** le milieu de 6,35 mm. Le réglage ne convient pas.
+4. **Angle du milieu.** On résout $x(\theta) = 200$ : on trouve $\cos\theta = 0{,}125$, d'où $\theta \approx 1{,}445$ rad (environ 82,8°).
+
+   À 60 coups par minute, la manivelle fait un tour par seconde. Le jet doit partir $1{,}445 / (2\pi) \approx 0{,}230$ s après le point mort haut, et non 0,25 s.
+
+::: demonstration
+
+**Données.** $OA = r = 50$ mm ; $AB = L = 200$ mm ; $B$ sur l'axe horizontal passant par $O$ ; 60 coups par minute.
+
+**On cherche.** L'expression de $x(\theta)$, les points morts, $x\left(\frac{\pi}{2}\right)$, puis l'angle et l'instant du milieu de course.
+
+**Raisonnement.** Démonstration directe : coordonnées du point $A$ sur le cercle, théorème de Pythagore dans le triangle $AHB$, puis résolution d'une équation en $\cos\theta$, avec vérification après l'élévation au carré.
+
+**Étape 1, l'expression de $x$.** Dans le repère d'origine $O$ et d'axe l'axe du coulisseau, $A$ a pour coordonnées $(r\cos\theta ; r\sin\theta)$. Son projeté $H$ sur l'axe vérifie $OH = r\cos\theta$ (mesure algébrique) et $AH = r\lvert\sin\theta\rvert$. Le triangle $AHB$ est rectangle en $H$ ; d'après le théorème de Pythagore :
+
+$$HB^2 = L^2 - AH^2 = L^2 - r^2\sin^2\theta$$
+
+$B$ est du côté des $x$ positifs par rapport à $H$, car $L > r$. Donc :
+
+$$x(\theta) = r\cos\theta + \sqrt{L^2 - r^2\sin^2\theta} = 50\cos\theta + \sqrt{40\,000 - 2\,500\sin^2\theta}$$
+
+**Étape 2, les points morts.** Avec $\sin 0 = \sin\pi = 0$, $\cos 0 = 1$ et $\cos\pi = -1$ :
+
+$$x(0) = 50 + 200 = 250 \text{ mm} \qquad x(\pi) = -50 + 200 = 150 \text{ mm}$$
+
+La course vaut $250 - 150 = 100$ mm et le milieu est à $x_m = 200$ mm.
+
+**Étape 3, à $\frac{\pi}{2}$.** Le cosinus de $\frac{\pi}{2}$ vaut 0 et son sinus vaut 1 :
+
+$$x\left(\frac{\pi}{2}\right) = \sqrt{40\,000 - 2\,500} = \sqrt{37\,500} \approx 193{,}65 \text{ mm}$$
+
+Or $193{,}65 < 200$ : en descente, le coulisseau a déjà passé le milieu, de $200 - 193{,}65 = 6{,}35$ mm.
+
+**Étape 4, l'équation du milieu.** On pose $c = \cos\theta$, avec $\sin^2\theta = 1 - c^2$. L'équation $x(\theta) = 200$ s'écrit :
+
+$$\sqrt{40\,000 - 2\,500(1 - c^2)} = 200 - 50c$$
+
+Le membre de droite est positif, car $c \leq 1$. Deux nombres positifs sont égaux si et seulement si leurs carrés le sont :
+
+$$37\,500 + 2\,500c^2 = 40\,000 - 20\,000c + 2\,500c^2$$
+
+Les termes en $c^2$ s'éliminent : $20\,000c = 2\,500$, donc $c = 0{,}125$.
+
+**Étape 5, l'angle.** Sur $[0 ; \pi]$, un seul réel a pour cosinus 0,125. La touche Arccos, en mode radians, donne :
+
+$$\theta \approx 1{,}445 \text{ rad}$$
+
+En degrés, on multiplie par $180 / \pi$ et on trouve environ 82,8°.
+
+**Étape 6, l'instant.** À 60 coups par minute, la manivelle fait un tour, soit $2\pi$ rad, par seconde. La durée depuis le point mort haut est proportionnelle à l'angle :
+
+$$t = \frac{1{,}445}{2\pi} \approx 0{,}230 \text{ s}$$
+
+**Conclusion.** Le milieu de la course (200 mm) est atteint à $\theta \approx 1{,}445$ rad (82,8°), soit 0,230 s après le point mort haut ; à $\frac{\pi}{2}$, le coulisseau est à 193,65 mm, déjà 6,35 mm plus bas.
+
+:::
+
+```python run
+from math import pi, cos, sin, sqrt, acos, degrees
+
+CRANK = 50            # mm, OA
+ROD = 200             # mm, AB
+STROKES_PER_MIN = 60
+SECONDS_PER_MIN = 60
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def position(theta):
+    return CRANK * cos(theta) + sqrt(ROD ** 2 - (CRANK * sin(theta)) ** 2)
+
+top, bottom = position(0), position(pi)
+middle = (top + bottom) / 2
+print(f"PMH {fr(top, 0)} mm ; PMB {fr(bottom, 0)} mm ; milieu {fr(middle, 0)} mm")
+at_right_angle = position(pi / 2)
+print(f"x(π/2) ≈ {fr(at_right_angle)} mm, soit {fr(middle - at_right_angle)} mm sous le milieu")
+cosine = (middle ** 2 - ROD ** 2 + CRANK ** 2) / (2 * CRANK * middle)  # from (x - r c)² = L² - r² (1 - c²)
+theta = acos(cosine)
+period = SECONDS_PER_MIN / STROKES_PER_MIN
+print(f"cos θ = {fr(cosine, 3)} ; θ ≈ {fr(theta, 3)} rad ({fr(degrees(theta), 1)}°)")
+print(f"jet à {fr(theta / (2 * pi) * period, 3)} s après le PMH ; contrôle x(θ) = {fr(position(theta))} mm")
+```
+
+![Exercice 7 : position x(θ) = 50 cos θ + √(200² − (50 sin θ)²) du coulisseau, en mm, pour θ de 0 à 2π ; à θ = π/2, x ≈ 193,65 mm, déjà sous le milieu de la course (200 mm) ; le milieu est atteint à θ ≈ 1,445 rad (82,8°) à la descente et ≈ 4,838 rad (277,2°) à la remontée](img/radians-presse-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La position du coulisseau sur un tour : elle descend du point mort haut (250 mm) au point mort bas (150 mm), puis remonte.
+- **Ligne verte.** Le milieu de la course, 200 mm.
+- **Point rouge.** À $\frac{\pi}{2}$, la courbe est déjà sous la ligne verte : 193,65 mm.
+- **Points violets.** La courbe coupe la ligne verte en 1,445 rad à la descente, et en $2\pi - 1{,}445 pprox 4{,}838$ rad à la remontée.
+- **Interprétation.** La courbe n'est pas une sinusoïde parfaite : l'inclinaison de la bielle fait passer le milieu de la course avant le quart de tour.
+
+**Décision : on règle le jet de lubrifiant à θ ≈ 82,8° (1,445 rad), soit 0,230 s après le point mort haut, et non à 90° : à 90°, le coulisseau a déjà dépassé le milieu de 6,35 mm.**
 
 # Ce qu'il faut retenir
 
@@ -648,11 +1016,15 @@ print(f"diamètres possibles : {min_diameter:.1f} à {max_diameter:.1f} mm")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Convertir degrés ↔ radians | $\times \frac{\pi}{180}$ ou $\times \frac{180}{\pi}$ | Exercice 1 |
+| Calculer une longueur d'arc | $\ell = r\,\theta$, $\theta$ en radians | Exercice 1 |
+| Convertir degrés ↔ radians | $\times \frac{\pi}{180}$ ou $\times \frac{180}{\pi}$ | Exercice 2 |
 | Convertir tr/min → rad/s | $\omega = \frac{2\pi N}{60}$ | Exemple travaillé |
-| Calculer une vitesse de coupe | $v = r\,\omega$ ou $V_c = \frac{\pi D N}{1000}$ | Exemple travaillé, exercice 3 |
-| Placer des trous sur un cercle | $X = R\cos\theta$, $Y = R\sin\theta$ | Exercice 2 |
-| Calculer un rapport de transmission | $r = \frac{N_{\text{sortie}}}{N_{\text{entrée}}} = \frac{D_{\text{motrice}}}{D_{\text{réceptrice}}}$ | Exercice 3 |
+| Calculer une vitesse de coupe | $v = r\,\omega$ ou $V_c = \frac{\pi D N}{1000}$ | Exemple travaillé, exercice 6 |
+| Placer des trous sur un cercle | $X = R\cos\theta$, $Y = R\sin\theta$ | Exercice 3 |
+| Trouver $\sin\theta$ à partir de $\cos\theta$ | $\cos^2\theta + \sin^2\theta = 1$, puis le signe | Exercice 4 |
+| Limiter la vitesse d'une pièce qui tourne | $\ell = r\,\Delta\theta$, $t \geq \ell / v_{\max}$ | Exercice 5 |
+| Calculer un rapport de transmission | $r = \frac{N_{\text{sortie}}}{N_{\text{entrée}}} = \frac{D_{\text{motrice}}}{D_{\text{réceptrice}}}$ | Exercice 6 |
+| Suivre un mécanisme bielle-manivelle | $x = r\cos\theta + \sqrt{L^2 - r^2\sin^2\theta}$ | Exercice 7 |
 | Déduire un angle d'un autre | symétries du cercle | Les formules |
 
 # Ressources et liens

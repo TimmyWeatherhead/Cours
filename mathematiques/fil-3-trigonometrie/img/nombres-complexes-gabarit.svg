@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" width="820" height="500" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : gabarit à trois trous A(1 ; 2), B(4 ; 3) et C(3 ; 6), en cm, à l&#x27;échelle ; (zC − zB) / (zA − zB) = −i : l&#x27;angle en B est droit et BA = BC = √10 ≈ 3,16 cm</title>
+<rect x="1" y="1" width="818" height="498" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<defs><marker id="mblue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mviolet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="mgreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="morange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mdark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="mgrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="mtext" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="mred" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="180.0" y1="400.0" x2="540.0" y2="400.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="180.0" y1="340.0" x2="540.0" y2="340.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="180.0" y1="280.0" x2="540.0" y2="280.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="180.0" y1="220.0" x2="540.0" y2="220.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="180.0" y1="160.0" x2="540.0" y2="160.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="180.0" y1="100.0" x2="540.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="180.0" y1="40.0" x2="540.0" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="240.0" y1="460.0" x2="240.0" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="300.0" y1="460.0" x2="300.0" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="360.0" y1="460.0" x2="360.0" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="420.0" y1="460.0" x2="420.0" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="480.0" y1="460.0" x2="480.0" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="540.0" y1="460.0" x2="540.0" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<polygon points="240.0,340.0 420.0,280.0 360.0,100.0" fill="#dbeafe" fill-opacity="0.6" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="420.0" y1="280.0" x2="240.0" y2="340.0" stroke="#ea580c" stroke-width="3" marker-end="url(#morange)"/>
+<line x1="420.0" y1="280.0" x2="360.0" y2="100.0" stroke="#7c3aed" stroke-width="3" marker-end="url(#mviolet)"/>
+<polyline points="400.1,286.6 393.4,266.7 413.4,260.1" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+<circle cx="240.0" cy="340.0" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="356.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">A(1 ; 2)</text>
+<circle cx="420.0" cy="280.0" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="432.0" y="294.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">B(4 ; 3)</text>
+<circle cx="360.0" cy="100.0" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="92.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">C(3 ; 6)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="354.0" y="343.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">zA − zB = −3 − i</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="405.0" y="166.0" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">zC − zB = −1 + 3i</text>
+<line x1="176.0" y1="460.0" x2="554.0" y2="460.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="180.0" y1="464.0" x2="180.0" y2="28.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="556.0" y="465.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">x (cm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="188.0" y="34.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">y (cm)</text>
+<line x1="180.0" y1="457.0" x2="180.0" y2="463.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180.0" y="478.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="240.0" y1="457.0" x2="240.0" y2="463.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="478.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="300.0" y1="457.0" x2="300.0" y2="463.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="478.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="360.0" y1="457.0" x2="360.0" y2="463.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="478.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<line x1="420.0" y1="457.0" x2="420.0" y2="463.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="478.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="480.0" y1="457.0" x2="480.0" y2="463.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="478.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="540.0" y1="457.0" x2="540.0" y2="463.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="478.0" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<line x1="177.0" y1="460.0" x2="183.0" y2="460.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="464.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="177.0" y1="340.0" x2="183.0" y2="340.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="344.0" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="177.0" y1="220.0" x2="183.0" y2="220.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="224.0" font-size="12" fill="#374151" text-anchor="end">4</text>
+<line x1="177.0" y1="100.0" x2="183.0" y2="100.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="104.0" font-size="12" fill="#374151" text-anchor="end">6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="190.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">quotient = −i</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="215.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">module 1, argument −90°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="250.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">BA = BC = √10 ≈ 3,16 cm</text>
+</svg>

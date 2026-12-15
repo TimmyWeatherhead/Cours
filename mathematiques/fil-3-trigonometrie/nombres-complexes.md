@@ -325,7 +325,82 @@ Les modules se sont bien multipliés, comme les longueurs des flèches.
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Second degré avec Δ < 0
+## Exercice 1 — Calculer avec deux nombres complexes
+
+**Difficulté : 1/5**
+
+On pose $z_1 = 2 + 3i$ et $z_2 = 1 - i$. Calculer sous forme algébrique $z_1 + z_2$, $z_1 z_2$ et $\overline{z_1}$, puis le module $\lvert z_1 \rvert$.
+
+**Solution**
+
+1. **Somme.** On ajoute les parties réelles, puis les parties imaginaires : $z_1 + z_2 = 3 + 2i$.
+2. **Produit.** On développe, puis on remplace $i^2$ par $-1$ :
+
+   $$z_1 z_2 = 2 - 2i + 3i - 3i^2 = 2 + i + 3 = 5 + i$$
+
+3. **Conjugué.** On change le signe de la partie imaginaire : $\overline{z_1} = 2 - 3i$.
+4. **Module.**
+
+   $$\lvert z_1 \rvert = \sqrt{2^2 + 3^2} = \sqrt{13} \approx 3{,}61$$
+
+::: demonstration
+
+**Données.** $z_1 = 2 + 3i$ et $z_2 = 1 - i$.
+
+**On cherche.** $z_1 + z_2$, $z_1 z_2$, $\overline{z_1}$ et $\lvert z_1 \rvert$.
+
+**Raisonnement.** Démonstration directe : les règles de calcul dans $\mathbb{C}$, avec $i^2 = -1$.
+
+**Étape 1, la somme.** On additionne terme à terme :
+
+$$z_1 + z_2 = (2 + 1) + (3 - 1)i = 3 + 2i$$
+
+**Étape 2, le produit.** On développe comme avec des réels :
+
+$$z_1 z_2 = 2 \times 1 + 2 \times (-i) + 3i \times 1 + 3i \times (-i) = 2 - 2i + 3i - 3i^2$$
+
+On remplace $i^2$ par $-1$, puis on regroupe :
+
+$$z_1 z_2 = 2 + i + 3 = 5 + i$$
+
+**Étape 3, le conjugué.** Le conjugué de $a + ib$ est $a - ib$, donc $\overline{z_1} = 2 - 3i$.
+
+**Étape 4, le module.** Le module de $a + ib$ est $\sqrt{a^2 + b^2}$ :
+
+$$\lvert z_1 \rvert = \sqrt{4 + 9} = \sqrt{13} \approx 3{,}61$$
+
+**Conclusion.** $z_1 + z_2 = 3 + 2i$, $z_1 z_2 = 5 + i$, $\overline{z_1} = 2 - 3i$ et $\lvert z_1 \rvert = \sqrt{13} \approx 3{,}61$.
+
+:::
+
+```python run
+Z1 = complex(2, 3)
+Z2 = complex(1, -1)
+
+
+def show(z):
+    sign = "+" if z.imag >= 0 else "−"
+    coefficient = "" if abs(z.imag) == 1 else f"{abs(z.imag):g}"
+    return f"{z.real:g} {sign} {coefficient}i"
+
+print(f"z1 + z2 = {show(Z1 + Z2)}")
+print(f"z1 z2 = {show(Z1 * Z2)}")
+print(f"conjugué de z1 = {show(Z1.conjugate())}")
+print(f"|z1| = {abs(Z1):.2f}".replace(".", ","))
+```
+
+![Exercice 1 : plan complexe à la même échelle sur les deux axes ; z₁ = 2 + 3i (bleu), z₂ = 1 − i (orange), leur somme 3 + 2i (vert), diagonale du parallélogramme, leur produit 5 + i (violet) et le conjugué 2 − 3i de z₁ (gris), symétrique de z₁ par rapport à l'axe réel ; |z₁| = √13 ≈ 3,61](img/nombres-complexes-calculs.svg)
+
+**Sur le graphe.**
+
+- **Somme.** La flèche verte est la diagonale du parallélogramme construit sur $z_1$ et $z_2$ : on additionne comme des vecteurs.
+- **Conjugué.** Le point gris est le symétrique de $z_1$ par rapport à l'axe réel.
+- **Produit.** La flèche violette n'est pas construite avec le parallélogramme : un produit allonge et tourne, il ne s'ajoute pas.
+- **Interprétation.** Sa longueur vaut $\sqrt{26}$, le produit des longueurs $\sqrt{13} \times \sqrt{2}$.
+
+## Exercice 2 — Second degré avec Δ < 0
+
+**Difficulté : 2/5**
 
 Résoudre dans $\mathbb{C}$ l'équation $z^2 + 2z + 5 = 0$.
 
@@ -408,7 +483,9 @@ print(f"contrôle : z1² + 2 z1 + 5 = {z1**2 + 2 * z1 + 5}")
 - **Panneau 2.** Les deux racines $-1 \pm 2i$ : partie réelle $-1$, l'abscisse du sommet ; partie imaginaire $\pm 2 = \pm\sqrt{4}$, liée à la hauteur du sommet.
 - **Interprétation.** Les racines sont conjuguées, donc symétriques par rapport à l'axe réel.
 
-## Exercice 2 — Forme exponentielle et puissance
+## Exercice 3 — Forme exponentielle et puissance
+
+**Difficulté : 3/5**
 
 Soit $z = -2 + 2i$.
 
@@ -485,7 +562,7 @@ from math import degrees
 
 z = complex(-2, 2)
 r, theta = cmath.polar(z)
-print(f"|z| = {r:.4f} (2√2 = {2 * 2 ** 0.5:.4f}) ; arg z = {degrees(theta):.0f}°")
+print(f"|z| = {r:.4f} (2√2 = {2 * 2 ** 0.5:.4f}) ; arg z = {degrees(theta):.0f}°".replace(".", ","))
 print(f"z³ = {z**3}")
 ```
 
@@ -500,9 +577,162 @@ print(f"z³ = {z**3}")
 - **Angles.** Ils augmentent de 135° à chaque fois : 135°, puis 270° (la flèche $-8i$ pointe vers le bas), puis $405° = 360° + 45°$.
 - **Interprétation.** Après un tour complet, la flèche de $z^3$ pointe à 45°, sur la diagonale : ses deux coordonnées sont égales, $16 + 16i$.
 
-## Exercice 3 — Deux vibrations en une flèche (exercice pivot : maintenance)
+## Exercice 4 — Contrôler l'équerre d'un gabarit à trois trous
 
-**Énoncé.** On reprend les deux vibrations de l'exercice 3 des [formules d'addition](formules-addition.md) : sur le bâti d'une machine, un balourd donne $x_1(t) = 3\cos(\omega t)$ et un moteur voisin $x_2(t) = 4\sin(\omega t)$ (µm).
+**Difficulté : 3/5**
+
+Un gabarit de perçage porte trois trous $A(1 ; 2)$, $B(4 ; 3)$ et $C(3 ; 6)$, en centimètres. Le plan demande que l'angle $\widehat{ABC}$ soit droit et que $BA = BC$. On associe à chaque point son affixe : $z_A = 1 + 2i$, $z_B = 4 + 3i$, $z_C = 3 + 6i$.
+
+1. Calculer le quotient $q = \dfrac{z_C - z_B}{z_A - z_B}$ sous forme algébrique.
+2. En déduire son module et un argument. Le gabarit est-il conforme ?
+
+**Solution**
+
+1. **Quotient.** $z_C - z_B = -1 + 3i$ et $z_A - z_B = -3 - i$. On multiplie le numérateur et le dénominateur par le conjugué $-3 + i$ du dénominateur :
+
+   $$q = \frac{(-1 + 3i)(-3 + i)}{(-3)^2 + 1^2} = \frac{3 - i - 9i + 3i^2}{10} = \frac{-10i}{10} = -i$$
+
+2. **Interprétation.** $\lvert q \rvert = 1$ et $\arg q = -\pi / 2$ : on passe de $\overrightarrow{BA}$ à $\overrightarrow{BC}$ par un quart de tour, sans changer la longueur. L'angle en $B$ est droit et $BA = BC = \sqrt{10} \approx 3{,}16$ cm : le gabarit est conforme.
+
+::: demonstration
+
+**Données.** $z_A = 1 + 2i$, $z_B = 4 + 3i$, $z_C = 3 + 6i$.
+
+**On cherche.** Le quotient $q$, son module, un argument, puis la conformité.
+
+**Raisonnement.** Démonstration directe : division par le conjugué, puis lecture géométrique du module et de l'argument d'un quotient.
+
+**Étape 1, les deux différences.** On soustrait parties réelles et parties imaginaires :
+
+$$z_C - z_B = -1 + 3i \qquad z_A - z_B = -3 - i$$
+
+**Étape 2, la division.** On multiplie en haut et en bas par $-3 + i$, le conjugué du dénominateur. En bas, $(-3 - i)(-3 + i) = 9 + 1 = 10$. En haut, on développe :
+
+$$(-1 + 3i)(-3 + i) = 3 - i - 9i + 3i^2 = 3 - 10i - 3 = -10i$$
+
+Donc $q = -10i / 10 = -i$.
+
+**Étape 3, la lecture géométrique.** Le module d'un quotient est le quotient des modules, et son argument est la différence des arguments :
+
+$$\lvert q \rvert = \frac{BC}{BA} \qquad \arg q = (\overrightarrow{BA}, \overrightarrow{BC})$$
+
+Or $\lvert -i \rvert = 1$ et $\arg(-i) = -\pi / 2$. Donc $BC = BA$ et l'angle orienté de $\overrightarrow{BA}$ à $\overrightarrow{BC}$ vaut $-\pi / 2$ : l'angle $\widehat{ABC}$ est droit.
+
+**Étape 4, la longueur.**
+
+$$BA = \lvert -3 - i \rvert = \sqrt{9 + 1} = \sqrt{10} \approx 3{,}16 \text{ cm}$$
+
+**Conclusion.** $q = -i$ : le triangle $ABC$ est rectangle et isocèle en $B$, avec $BA = BC = \sqrt{10} \approx 3{,}16$ cm. Le gabarit est conforme.
+
+:::
+
+```python run
+from cmath import phase
+from math import degrees
+
+Z_A = complex(1, 2)
+Z_B = complex(4, 3)
+Z_C = complex(3, 6)
+
+quotient = (Z_C - Z_B) / (Z_A - Z_B)
+print(f"q : partie réelle {abs(quotient.real):g}, partie imaginaire {quotient.imag:g}".replace("-", "−"))
+print(f"module {abs(quotient):g} ; argument {degrees(phase(quotient)):g}°".replace("-", "−"))
+print(f"BA = {abs(Z_A - Z_B):.2f} cm ; BC = {abs(Z_C - Z_B):.2f} cm".replace(".", ","))
+```
+
+![Exercice 4 : gabarit à trois trous A(1 ; 2), B(4 ; 3) et C(3 ; 6), en cm, à l'échelle ; (zC − zB) / (zA − zB) = −i : l'angle en B est droit et les deux côtés issus de B mesurent √10 ≈ 3,16 cm](img/nombres-complexes-gabarit.svg)
+
+**Sur le graphe.**
+
+- **Flèche orange.** $\overrightarrow{BA}$, d'affixe $-3 - i$.
+- **Flèche violette.** $\overrightarrow{BC}$, d'affixe $-1 + 3i$ : c'est la flèche orange tournée d'un quart de tour.
+- **Angle droit.** Il est marqué en $B$ ; les deux flèches ont la même longueur, $\sqrt{10} \approx 3{,}16$ cm.
+- **Interprétation.** Un seul quotient donne les deux contrôles, l'angle (par l'argument) et les longueurs (par le module).
+
+## Exercice 5 — Six trous qui s'équilibrent
+
+**Difficulté : 4/5**
+
+Une bride tournante porte six trous identiques, régulièrement répartis sur un cercle de rayon 40 mm. Le premier trou est à $\frac{\pi}{12}$ rad (15°) de l'axe des abscisses. On note $z_0 = 40\,e^{i\pi/12}$ son affixe et $w = e^{i\pi/3}$.
+
+1. Écrire $z_0$ sous forme algébrique, au centième près.
+2. Justifier que le trou $k$ a pour affixe $z_k = z_0\,w^k$, pour $k$ de 0 à 5, et que $w^6 = 1$.
+3. Montrer que $S = z_0 + z_1 + \dots + z_5 = 0$. Pourquoi la bride reste-t-elle équilibrée ?
+
+**Solution**
+
+1. **Forme algébrique.** $z_0 = 40\cos 15° + 40i\sin 15° \approx 38{,}64 + 10{,}35i$.
+2. **Les trous.** Deux trous voisins sont séparés de $2\pi / 6 = \pi / 3$ : multiplier par $w$ fait tourner de $\pi / 3$ sans changer la distance. Six rotations de $\pi / 3$ font un tour : $w^6 = e^{2i\pi} = 1$.
+3. **Somme nulle.** $S = z_0(1 + w + \dots + w^5)$. C'est une somme de termes d'une suite géométrique de raison $w \neq 1$ :
+
+   $$1 + w + \dots + w^5 = \frac{1 - w^6}{1 - w} = 0$$
+
+   Donc $S = 0$ : le centre de gravité des six trous est au centre de la bride, qui reste équilibrée en tournant.
+
+::: demonstration
+
+**Données.** Six trous sur un cercle de rayon 40 mm ; $z_0 = 40\,e^{i\pi/12}$ ; $w = e^{i\pi/3}$.
+
+**On cherche.** La forme algébrique de $z_0$, l'expression de $z_k$, puis la somme $S$.
+
+**Raisonnement.** Démonstration directe : forme exponentielle, produit d'exponentielles, somme des termes d'une suite géométrique.
+
+**Étape 1, la forme algébrique.** Par définition, $e^{i\theta} = \cos\theta + i\sin\theta$. Avec $\cos 15° \approx 0{,}9659$ et $\sin 15° \approx 0{,}2588$ :
+
+$$z_0 = 40\cos 15° + 40i\sin 15° \approx 38{,}64 + 10{,}35i$$
+
+**Étape 2, les trous suivants.** Le trou $k$ est sur le même cercle, à l'angle $\pi / 12 + k\pi / 3$. Comme $e^{ia}e^{ib} = e^{i(a + b)}$ :
+
+$$z_k = 40\,e^{i(\pi/12 + k\pi/3)} = 40\,e^{i\pi/12} \times \left(e^{i\pi/3}\right)^k = z_0\,w^k$$
+
+De même, $w^6 = e^{6i\pi/3} = e^{2i\pi} = \cos 2\pi + i\sin 2\pi = 1$.
+
+**Étape 3, la somme.** On met $z_0$ en facteur :
+
+$$S = z_0\,(1 + w + w^2 + w^3 + w^4 + w^5)$$
+
+Comme $w \neq 1$, la somme des six premiers termes de la suite géométrique de raison $w$ vaut :
+
+$$1 + w + \dots + w^5 = \frac{1 - w^6}{1 - w}$$
+
+Or $w^6 = 1$, donc cette somme est nulle, et $S = 0$.
+
+**Étape 4, l'équilibrage.** Les six trous ont la même masse enlevée. Leur centre de gravité a pour affixe $S / 6 = 0$ : c'est le centre de la bride.
+
+**Conclusion.** $z_0 \approx 38{,}64 + 10{,}35i$, $z_k = z_0\,w^k$ et $S = 0$ : les six trous ne déplacent pas le centre de gravité, et la bride reste équilibrée.
+
+:::
+
+```python run
+from cmath import exp, pi
+
+RADIUS = 40          # mm
+HOLES = 6
+FIRST_ANGLE = pi / 12
+
+z0 = RADIUS * exp(1j * FIRST_ANGLE)
+w = exp(2j * pi / HOLES)
+holes = [z0 * w ** k for k in range(HOLES)]
+total = sum(holes)
+print(f"z0 ≈ {z0.real:.2f} + {z0.imag:.2f}i".replace(".", ","))
+print(f"module de w⁶ : {abs(w ** HOLES):.6f}".replace(".", ","))
+print(f"somme des six affixes nulle : {'oui' if abs(total) < 1e-9 else 'non'}")
+```
+
+![Exercice 5 : six trous sur un cercle de rayon 40 mm, à l'échelle ; z₀ = 40 e^(iπ/12) ≈ 38,64 + 10,35i, puis chaque trou s'obtient en multipliant le précédent par e^(iπ/3) ; à droite, les six vecteurs mis bout à bout forment un hexagone fermé : leur somme est nulle](img/nombres-complexes-six-trous.svg)
+
+**Sur le graphe.**
+
+- **À gauche.** Les six affixes partent du centre ; chacune est la précédente tournée de $\frac{\pi}{3}$ rad.
+- **À droite.** Les mêmes flèches, mises bout à bout dans l'ordre, forment un hexagone régulier.
+- **Fermeture.** L'hexagone se referme sur son point de départ : la somme des six flèches est nulle.
+- **Interprétation.** Si l'on oubliait un trou, la somme vaudrait l'opposé de ce trou, de module 40 mm : la bride serait déséquilibrée.
+
+## Exercice 6 — Deux vibrations en une flèche
+
+**Difficulté : 4/5**
+
+**Énoncé.** On reprend les deux vibrations de l'exercice 6 des [formules d'addition](formules-addition.md) : sur le bâti d'une machine, un balourd donne $x_1(t) = 3\cos(\omega t)$ et un moteur voisin $x_2(t) = 4\sin(\omega t)$ (µm).
 
 Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'une flèche de longueur $R$ qui tourne à la vitesse $\omega$ (dessin 1). Comme toutes les flèches tournent ensemble, on peut les figer à l'instant $t = 0$ : on représente la vibration par la flèche complexe $R\,e^{i\varphi}$, son **amplitude complexe**.
 
@@ -585,7 +815,7 @@ arrow_1 = AMPLITUDE_1 * cmath.exp(0j)
 arrow_2 = AMPLITUDE_2 * cmath.exp(1j * PHASE_2)
 total = arrow_1 + arrow_2
 amplitude, phase = cmath.polar(total)
-print(f"X = {total.real:.3f} {total.imag:+.3f} i ; R = {amplitude:.2f} µm ; φ ≈ {degrees(phase):.1f}°")
+print(f"X = {total.real:.3f} {total.imag:+.3f} i ; R = {amplitude:.2f} µm ; φ ≈ {degrees(phase):.1f}°".replace(".", ","))
 ```
 
 ![Les vibrations x₁ = 3 cos ωt (bleu), x₂ = 4 sin ωt (orange) et leur somme x ≈ 5 cos(ωt − 53,1°) (vert), qui vaut 3 en ωt = 0 et culmine à 5 en ωt ≈ 53,1°](img/nombres-complexes-graphe-ex3.svg)
@@ -597,6 +827,118 @@ print(f"X = {total.real:.3f} {total.imag:+.3f} i ; R = {amplitude:.2f} µm ; φ 
 - **En $\omega t \approx 53{,}1°$.** La flèche est couchée sur l'axe réel : la courbe atteint son maximum, $|3 - 4i| = 5$.
 - **Pointillés.** Les courbes $x_1$ et $x_2$, dont la somme point par point donne la courbe verte.
 - **Interprétation.** Le plan complexe et le graphe dans le temps disent la même chose : amplitude 5, retard d'environ 53,1°.
+
+## Exercice 7 — Équilibrer un rotor avec une masse d'essai (exercice pivot : maintenance)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un ventilateur d'atelier vibre trop. Le technicien de maintenance mesure la vibration du palier avec un capteur et un repère de phase collé sur le rotor : il l'écrit comme une amplitude complexe, en micromètres (µm).
+
+- Sans masse ajoutée : $V_0 = 3 + 4i$.
+- Avec une **masse d'essai** de 10 g vissée sur le repère (angle 0) : $V_1 = -1 + 6i$.
+
+Le rotor est linéaire. Une masse $m$ posée à l'angle $\theta$ est représentée par le complexe $M = m\,e^{i\theta}$ ; elle ajoute $\alpha M$ à la vibration. Le nombre complexe fixe $\alpha$ est le **coefficient d'influence**. On cherche la masse de correction $M_c$ qui annule la vibration, une fois la masse d'essai retirée. Le constructeur demande moins de 0,5 µm après équilibrage.
+
+![Exercice 7, le rotor vu de face (schéma) : rayon 120 mm, repère de phase à 0° ; la masse d'essai de 10 g est posée sur le repère ; la masse de correction de 11,18 g est posée à 79,7° du repère dans le sens de rotation, soit à 166,9 mm le long de la jante](img/nombres-complexes-equilibrage.svg)
+
+**Rappel.** La [longueur d'un arc](radians-cercle-trigo.md) de rayon $r$ et d'angle $\theta$, en radians, vaut $\ell = r\,\theta$ ; pour un angle en degrés, on le multiplie d'abord par $\pi / 180$.
+
+1. Calculer le coefficient d'influence $\alpha$.
+2. Calculer $M_c$ sous forme algébrique, puis sa masse (module) et son angle (argument), en degrés.
+3. La masse se pose sur la jante, de rayon 120 mm. À quelle distance du repère, **mesurée le long de la jante**, faut-il la fixer ?
+4. Le magasin n'a que des masses entières : on pose 11 g à 80°. Quelle vibration reste-t-il ? Le constructeur est-il satisfait ?
+
+**Solution**
+
+1. **Coefficient d'influence.** La masse d'essai vaut $M_e = 10$ (angle 0). Elle a changé la vibration de $V_1 - V_0 = -4 + 2i$, donc $\alpha = (-4 + 2i) / 10 = -0{,}4 + 0{,}2i$ µm par gramme.
+2. **Masse de correction.** On veut $V_0 + \alpha M_c = 0$, donc $M_c = -V_0 / \alpha$. Avec le conjugué :
+
+   $$M_c = \frac{-(3 + 4i)(-0{,}4 - 0{,}2i)}{0{,}4^2 + 0{,}2^2} = \frac{0{,}4 + 2{,}2i}{0{,}2} = 2 + 11i$$
+
+   Sa masse vaut $\sqrt{4 + 121} = \sqrt{125} \approx 11{,}18$ g, à l'angle $\theta$ tel que $\tan\theta = 11 / 2$, avec $\theta$ aigu : $\theta \approx 79{,}7°$.
+3. **Sur la jante.** $79{,}7° \approx 1{,}391$ rad, et $\ell = 120 \times 1{,}391 \approx 166{,}9$ mm.
+4. **Avec 11 g à 80°.** La vibration restante vaut $V_0 + \alpha \times 11e^{i80°} \approx 0{,}07 + 0{,}05i$, de module $\approx 0{,}08$ µm : moins de 0,5 µm, le constructeur est satisfait.
+
+::: demonstration
+
+**Données.** $V_0 = 3 + 4i$ ; $V_1 = -1 + 6i$ avec $M_e = 10$ g à l'angle 0 ; modèle linéaire $V = V_0 + \alpha M$ ; jante de rayon $r = 120$ mm ; seuil 0,5 µm.
+
+**On cherche.** $\alpha$, puis $M_c$ (masse et angle), la distance le long de la jante et la vibration restante avec 11 g à 80°.
+
+**Raisonnement.** Démonstration directe : le modèle linéaire donne $\alpha$, puis $M_c$ par une division avec le conjugué. La forme exponentielle donne la masse et l'angle, la longueur d'arc donne la position. On contrôle enfin la solution arrondie.
+
+**Étape 1, le coefficient d'influence.** Avec la masse d'essai, $V_1 = V_0 + \alpha M_e$. On isole $\alpha$ :
+
+$$\alpha = \frac{V_1 - V_0}{M_e} = \frac{-4 + 2i}{10} = -0{,}4 + 0{,}2i$$
+
+**Étape 2, la masse de correction.** On veut une vibration nulle : $V_0 + \alpha M_c = 0$, soit $M_c = -V_0 / \alpha$. On multiplie en haut et en bas par $\overline{\alpha} = -0{,}4 - 0{,}2i$ ; en bas, $\alpha\overline{\alpha} = 0{,}16 + 0{,}04 = 0{,}2$. En haut :
+
+$$-(3 + 4i)(-0{,}4 - 0{,}2i) = 1{,}2 + 0{,}6i + 1{,}6i + 0{,}8i^2 = 0{,}4 + 2{,}2i$$
+
+On divise par 0,2 :
+
+$$M_c = 2 + 11i$$
+
+**Étape 3, la masse et l'angle.** Le module donne la masse, l'argument donne l'angle :
+
+$$\lvert M_c \rvert = \sqrt{2^2 + 11^2} = \sqrt{125} \approx 11{,}18 \text{ g}$$
+
+Les parties réelle et imaginaire sont positives, donc $\theta$ est aigu, avec $\cos\theta = 2 / \sqrt{125}$. La touche Arccos donne $\theta \approx 79{,}7°$.
+
+**Étape 4, la position sur la jante.** On convertit l'angle en radians, puis on applique $\ell = r\,\theta$ :
+
+$$\ell \approx 120 \times 79{,}7 \times \frac{\pi}{180} \approx 120 \times 1{,}391 \approx 166{,}9 \text{ mm}$$
+
+**Étape 5, le contrôle avec 11 g à 80°.** On écrit la masse arrondie sous forme algébrique, avec $\cos 80° \approx 0{,}1736$ et $\sin 80° \approx 0{,}9848$ :
+
+$$11e^{i80°} \approx 1{,}910 + 10{,}833i$$
+
+On la multiplie par $\alpha$, en remplaçant $i^2$ par $-1$ :
+
+$$\alpha \times 11e^{i80°} \approx -2{,}931 - 3{,}951i$$
+
+On ajoute $V_0$ : la vibration restante vaut environ $0{,}069 + 0{,}049i$, de module $\sqrt{0{,}069^2 + 0{,}049^2} \approx 0{,}08$ µm.
+
+**Conclusion.** $\alpha = -0{,}4 + 0{,}2i$ ; $M_c = 2 + 11i$, soit 11,18 g à 79,7°, à 166,9 mm du repère le long de la jante. Avec 11 g à 80°, il reste environ 0,08 µm, sous les 0,5 µm demandés.
+
+:::
+
+```python run
+from cmath import exp, phase
+from math import pi, radians, degrees
+
+V0 = complex(3, 4)        # µm, without added mass
+V1 = complex(-1, 6)       # µm, with the trial mass
+TRIAL_MASS = 10           # g, at angle 0
+RIM_RADIUS = 120          # mm
+LIMIT = 0.5               # µm, required by the maker
+ROUND_MASS, ROUND_ANGLE = 11, 80   # g and degrees, available in stock
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
+alpha = (V1 - V0) / TRIAL_MASS
+print(f"α = {fr(alpha.real, 1)} + {fr(alpha.imag, 1)}i µm/g")
+correction = -V0 / alpha
+angle = phase(correction)
+print(f"Mc = {fr(correction.real, 0)} + {fr(correction.imag, 0)}i : {fr(abs(correction))} g à {fr(degrees(angle), 1)}°")
+print(f"le long de la jante : {fr(RIM_RADIUS * angle, 1)} mm")
+residual = V0 + alpha * ROUND_MASS * exp(1j * radians(ROUND_ANGLE))
+print(f"reste avec {ROUND_MASS} g à {ROUND_ANGLE}° : {fr(residual.real, 3)} + {fr(residual.imag, 3)}i, module {fr(abs(residual))} µm")
+print(f"sous {fr(LIMIT, 1)} µm : {'oui' if abs(residual) < LIMIT else 'non'}")
+```
+
+![Exercice 7 : plan des vibrations en µm, à la même échelle sur les deux axes ; V₀ = 3 + 4i (bleu, sans masse), V₁ = −1 + 6i (orange, avec la masse d'essai) ; l'effet de la masse d'essai V₁ − V₀ = −4 + 2i (tirets violets) ; la masse de correction doit produire exactement −V₀ = −3 − 4i (vert) pour ramener la vibration à 0](img/nombres-complexes-equilibrage-graphe.svg)
+
+**Sur le graphe.**
+
+- **Flèche bleue.** La vibration de départ, $V_0$, d'amplitude 5 µm.
+- **Tirets violets.** L'effet des 10 g d'essai : la vibration passe de $V_0$ à $V_1$.
+- **Flèche verte.** L'effet que doit produire la correction : $-V_0$, pour revenir à l'origine.
+- **Interprétation.** La flèche verte est la flèche violette allongée et tournée. Le quotient de ces deux flèches vaut $M_c / M_e$ : il donne la masse (rapport des longueurs) et l'angle (écart des directions).
+
+**Décision : on retire la masse d'essai et on fixe 11 g à 80° du repère, dans le sens de rotation, à environ 167 mm le long de la jante. La vibration calculée tombe de 5 µm à 0,08 µm, sous les 0,5 µm du constructeur.**
 
 # Ce qu'il faut retenir
 
@@ -617,11 +959,15 @@ print(f"X = {total.real:.3f} {total.imag:+.3f} i ; R = {amplitude:.2f} µm ; φ 
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Multiplier ou diviser | développer avec $i^2 = -1$ ; conjugué au dénominateur | Exemple travaillé |
-| Passer en forme exponentielle | $r = \sqrt{a^2 + b^2}$, $\theta$ par $\cos\theta$ et $\sin\theta$ | Exercice 2 |
-| Calculer une puissance | Moivre : $r^n e^{in\theta}$ | Exercice 2 |
-| Résoudre avec $\Delta < 0$ | $\frac{-b \pm i\sqrt{-\Delta}}{2a}$ | Exercice 1 |
-| Additionner des vibrations | additionner les amplitudes complexes | Exercice 3 |
+| Calculer en forme algébrique | développer avec $i^2 = -1$ ; conjugué $a - ib$ ; module $\sqrt{a^2 + b^2}$ | Exercice 1 |
+| Multiplier ou diviser | développer avec $i^2 = -1$ ; conjugué au dénominateur | Exemple travaillé, exercice 4 |
+| Contrôler un angle droit et deux longueurs | quotient $\frac{z_C - z_B}{z_A - z_B}$ : module et argument | Exercice 4 |
+| Passer en forme exponentielle | $r = \sqrt{a^2 + b^2}$, $\theta$ par $\cos\theta$ et $\sin\theta$ | Exercice 3 |
+| Calculer une puissance | Moivre : $r^n e^{in\theta}$ | Exercice 3 |
+| Répartir des trous et vérifier l'équilibre | $z_k = z_0\,w^k$, somme géométrique nulle | Exercice 5 |
+| Résoudre avec $\Delta < 0$ | $\frac{-b \pm i\sqrt{-\Delta}}{2a}$ | Exercice 2 |
+| Additionner des vibrations | additionner les amplitudes complexes | Exercice 6 |
+| Équilibrer un rotor | $\alpha = \frac{V_1 - V_0}{M_e}$, $M_c = -\frac{V_0}{\alpha}$ | Exercice 7 |
 
 # Ressources et liens
 

@@ -545,7 +545,7 @@ $$z_1 + z_2 + z_3 = -\frac{b}{a} \qquad z_1 z_2 z_3 = -\frac{d}{a}$$
 |---|---|---|
 | $P(z)$ | polynôme de la variable complexe $z$ | équation caractéristique $20r^2 + 560r + 50\,000$ d'une pompe |
 | $n$ | degré, plus grande puissance de $z$ | 2 pour un système masse-ressort, 4 pour deux masses couplées |
-| $a$ | racine : $P(a) = 0$ | $-14 + 48i$, racine de l'exercice 3 |
+| $a$ | racine : $P(a) = 0$ | $-14 + 48i$, racine de l'exercice 6 |
 | $Q(z)$ | quotient : $P(z) = (z - a)\,Q(z)$, de degré $n - 1$ | le second degré qui reste après une racine évidente |
 | $\overline{z}$ | conjugué de $z$ | $-14 - 48i$, l'autre racine de la pompe |
 | $\mathbb{U}_n$ | racines $n$-ièmes de l'unité, $z^n = 1$ | positions de $n$ trous régulièrement répartis sur un cercle |
@@ -563,7 +563,7 @@ flowchart TB
 
 Le cours de première [Polynômes du second degré](../fil-1-linearite/polynomes-second-degre.md) écrivait $f(x) = a(x - x_1)(x - x_2)$ quand $\Delta > 0$. Le cours [Nombres complexes](nombres-complexes.md) a donné deux racines conjuguées quand $\Delta < 0$. Ce cours généralise : une racine $a$ donne un facteur $z - a$, quel que soit le degré.
 
-Au BUT, le cours [Transmissions, engrenages et vibrations](transmissions-engrenages-vibrations.md) étudie les vibrations des machines. Une pièce sur un support élastique obéit à une équation différentielle. Chercher ses solutions sous la forme $e^{rt}$ mène à une équation polynomiale en $r$ : l'**équation caractéristique**. Ses racines complexes conjuguées donnent l'amortissement et la pulsation de la vibration (exercice 3).
+Au BUT, le cours [Transmissions, engrenages et vibrations](transmissions-engrenages-vibrations.md) étudie les vibrations des machines. Une pièce sur un support élastique obéit à une équation différentielle. Chercher ses solutions sous la forme $e^{rt}$ mène à une équation polynomiale en $r$ : l'**équation caractéristique**. Ses racines complexes conjuguées donnent l'amortissement et la pulsation de la vibration (exercice 6).
 
 # Exemple travaillé
 
@@ -626,7 +626,78 @@ $$2 \times (1 + 2i)(1 - 2i) = 2 \times 5 = 10 = -\frac{-10}{1} \;✓$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Les quatre solutions de z⁴ = 16
+## Exercice 1 — Une racine donnée, deux racines déduites
+
+**Difficulté : 1/5**
+
+On pose $P(z) = z^3 + z^2 + z + 1$.
+
+1. Vérifier que $i$ est racine de $P$.
+2. Justifier sans calcul que $-i$ est aussi racine de $P$.
+3. Vérifier que $-1$ est racine de $P$, puis que $P(z) = (z + 1)(z^2 + 1)$.
+
+**Solution**
+
+1. **Racine $i$.** $i^2 = -1$ et $i^3 = -i$, donc $P(i) = -i - 1 + i + 1 = 0$.
+2. **Racine $-i$.** Les coefficients de $P$ sont réels : le conjugué $-i$ d'une racine est aussi racine.
+3. **Racine $-1$ et factorisation.** $P(-1) = -1 + 1 - 1 + 1 = 0$. On développe :
+
+   $$(z + 1)(z^2 + 1) = z^3 + z + z^2 + 1 = P(z)$$
+
+   Les racines de $P$ sont $-1$, $i$ et $-i$ : trois racines pour un polynôme de degré 3.
+
+::: demonstration
+
+**Données.** $P(z) = z^3 + z^2 + z + 1$, à coefficients réels.
+
+**On cherche.** Les racines $i$, $-i$ et $-1$, puis la factorisation.
+
+**Raisonnement.** Démonstration directe : calcul de $P(i)$ et de $P(-1)$, propriété des racines conjuguées, puis développement.
+
+**Étape 1, $P(i)$.** On calcule les puissances de $i$ : $i^2 = -1$ et $i^3 = i^2 \times i = -i$. Donc :
+
+$$P(i) = -i + (-1) + i + 1 = 0$$
+
+**Étape 2, la racine conjuguée.** Pour un polynôme à coefficients réels, $\overline{P(z)} = P(\overline{z})$. Comme $P(i) = 0$, on obtient $P(-i) = \overline{0} = 0$.
+
+**Étape 3, la racine réelle.** On remplace $z$ par $-1$ :
+
+$$P(-1) = (-1)^3 + (-1)^2 + (-1) + 1 = -1 + 1 - 1 + 1 = 0$$
+
+**Étape 4, la factorisation.** On développe le produit proposé, puis on range par degrés décroissants :
+
+$$(z + 1)(z^2 + 1) = z^3 + z^2 + z + 1 = P(z)$$
+
+**Conclusion.** $i$, $-i$ et $-1$ sont racines de $P$, et $P(z) = (z + 1)(z^2 + 1)$.
+
+:::
+
+```python run
+COEFFICIENTS = [1, 1, 1, 1]   # z³ + z² + z + 1
+
+
+def evaluate(coefficients, z):
+    value = 0
+    for c in coefficients:
+        value = value * z + c   # Horner scheme
+    return value
+
+for name, z in (("i", 1j), ("−i", -1j), ("−1", -1)):
+    print(f"P({name}) = {abs(evaluate(COEFFICIENTS, z)):g}")
+```
+
+![Exercice 1 : dans le plan complexe, à la même échelle sur les deux axes, les trois racines de P(z) = z³ + z² + z + 1 = (z + 1)(z² + 1) : i et sa conjuguée −i, symétriques par rapport à l'axe réel, et la racine réelle −1 ; toutes sur le cercle de rayon 1](img/polyc-trois-racines.svg)
+
+**Sur le graphe.**
+
+- **Point bleu.** La racine donnée, $i$.
+- **Point orange.** Sa conjuguée $-i$, symétrique par rapport à l'axe réel (tirets violets).
+- **Point vert.** La racine réelle $-1$, seule sur l'axe réel.
+- **Interprétation.** Un polynôme réel de degré impair a toujours au moins une racine réelle : les racines non réelles vont par paires.
+
+## Exercice 2 — Les quatre solutions de z⁴ = 16
+
+**Difficulté : 2/5**
 
 1. Écrire $z^4 - 16$ sous la forme $(z - 2)\,R(z)$ à l'aide de l'identité $z^n - a^n$.
 2. Montrer que $-2$ est racine de $R$, puis factoriser $R(z)$ par $z + 2$.
@@ -706,7 +777,9 @@ print("nombre de solutions :", len(solutions))
 
 - **Interprétation.** Le carré du dessin $\mathbb{U}_4$ est agrandi deux fois : $z^4 = 16$ a autant de solutions que son degré.
 
-## Exercice 2 — Une racine complexe connue
+## Exercice 3 — Une racine complexe connue
+
+**Difficulté : 3/5**
 
 Soit $P(z) = z^3 - 3z^2 + z + 5$.
 
@@ -812,7 +885,177 @@ print(f"somme des racines : {sum(roots.values()).real:.0f} ; −b/a = 3")
 - **Contrôle.** La somme des racines vaut $-1 + 4 = 3 = -\dfrac{-3}{1}$ : c'est la formule de Viète.
 - **Interprétation.** Connaître une racine non réelle d'un polynôme réel de degré 3, c'est en connaître deux : il ne reste qu'un facteur du premier degré à trouver.
 
-## Exercice 3 — La pompe sur plots élastiques (exercice pivot : maintenance vibratoire)
+## Exercice 4 — Trois trous à 120°
+
+**Difficulté : 3/5**
+
+Un flasque porte trois trous dont les centres, repérés en centimètres dans le plan complexe, sont les solutions de l'équation $z^3 = 8$.
+
+1. Factoriser $z^3 - 8$ par $z - 2$ à l'aide de l'identité $z^n - a^n$.
+2. Résoudre $z^3 = 8$ dans $\mathbb{C}$.
+3. Montrer que les trois trous sont sur un cercle de rayon 2 cm et calculer la distance entre deux trous voisins.
+
+**Solution**
+
+1. **Factorisation.** Avec $n = 3$ et $a = 2$ : $z^3 - 8 = (z - 2)(z^2 + 2z + 4)$.
+2. **Solutions.** $z^2 + 2z + 4 = 0$ a pour discriminant $\Delta = 4 - 16 = -12$. Ses racines sont :
+
+   $$z = \frac{-2 \pm i\sqrt{12}}{2} = -1 \pm i\sqrt{3}$$
+
+   Les solutions sont $2$, $-1 + i\sqrt{3}$ et $-1 - i\sqrt{3}$.
+3. **Cercle et distance.** $\lvert -1 \pm i\sqrt{3} \rvert = \sqrt{1 + 3} = 2$ : les trois trous sont à 2 cm du centre. La distance entre $2$ et $-1 + i\sqrt{3}$ vaut $\lvert -3 + i\sqrt{3} \rvert = \sqrt{12} = 2\sqrt{3} \approx 3{,}46$ cm.
+
+::: demonstration
+
+**Données.** L'équation $z^3 = 8$ ; l'identité $z^n - a^n = (z - a)(z^{n-1} + a\,z^{n-2} + \dots + a^{n-1})$.
+
+**On cherche.** Les trois solutions, leur module et la distance entre deux d'entre elles.
+
+**Raisonnement.** Démonstration directe : factorisation par $z - 2$, puis second degré à discriminant négatif.
+
+**Étape 1, la factorisation.** Avec $n = 3$ et $a = 2$, le second facteur est $z^2 + 2z + 2^2$ :
+
+$$z^3 - 8 = (z - 2)(z^2 + 2z + 4)$$
+
+**Étape 2, le second degré.** Un produit est nul si et seulement si l'un des facteurs est nul. Pour le second facteur, $\Delta = 2^2 - 4 \times 1 \times 4 = -12 < 0$, donc deux racines complexes conjuguées :
+
+$$z = \frac{-2 \pm i\sqrt{12}}{2}$$
+
+Or $\sqrt{12} = 2\sqrt{3}$, donc $z = -1 \pm i\sqrt{3}$.
+
+**Étape 3, les modules.** $\lvert 2 \rvert = 2$, et $\lvert -1 + i\sqrt{3} \rvert = \sqrt{(-1)^2 + 3} = 2$ ; de même pour la conjuguée. Les trois points sont sur le cercle de centre $O$ et de rayon 2.
+
+**Étape 4, la distance.** La distance entre deux points est le module de la différence de leurs affixes :
+
+$$\lvert (-1 + i\sqrt{3}) - 2 \rvert = \lvert -3 + i\sqrt{3} \rvert = \sqrt{9 + 3} = 2\sqrt{3} \approx 3{,}46$$
+
+Par symétrie, les deux autres distances sont égales : le triangle est équilatéral.
+
+**Conclusion.** Les solutions de $z^3 = 8$ sont $2$ et $-1 \pm i\sqrt{3}$ ; les trous sont sur un cercle de rayon 2 cm, à $2\sqrt{3} \approx 3{,}46$ cm les uns des autres.
+
+:::
+
+```python run
+from math import sqrt
+
+TARGET = 8
+roots = [complex(2, 0), complex(-1, sqrt(3)), complex(-1, -sqrt(3))]
+
+
+def fr(value):
+    return f"{value:.2f}".replace(".", ",").replace("-", "−")
+
+
+def show(z):
+    sign = "−" if z.imag < 0 else "+"
+    return f"{fr(z.real)} {sign} {fr(abs(z.imag))}i"
+
+for z in roots:
+    print(f"z = {show(z)} : z³ = {fr((z ** 3).real)} ; |z| = {fr(abs(z))}")
+print(f"distance entre deux trous : {fr(abs(roots[1] - roots[0]))} cm")
+```
+
+![Exercice 4 : trois trous de perçage, solutions de z³ = 8, à l'échelle (cm) : 2, −1 + i√3 ≈ −1 + 1,73i et −1 − i√3, sur le cercle de rayon 2, espacés de 120° ; ils forment un triangle équilatéral de côté 2√3 ≈ 3,46 cm](img/polyc-trois-trous.svg)
+
+**Sur le graphe.**
+
+- **Cercle.** Les trois solutions sont sur le cercle de rayon 2 : leur module vaut $\sqrt[3]{8} = 2$.
+- **Angles.** Elles sont espacées de 120°, le tiers d'un tour.
+- **Triangle.** Elles forment un triangle équilatéral de côté $2\sqrt{3} \approx 3{,}46$ cm.
+- **Interprétation.** Ce sont les racines cubiques de l'unité, $1$, $e^{2i\pi/3}$ et $e^{-2i\pi/3}$, multipliées par 2.
+
+## Exercice 5 — Stabilité d'un axe asservi
+
+**Difficulté : 4/5**
+
+Le réglage d'un axe de machine-outil conduit au polynôme caractéristique :
+
+$$P(z) = z^4 + 4z^3 + 9z^2 + 16z + 20$$
+
+Chaque racine $-\lambda + i\omega$ correspond à un mouvement en $e^{-\lambda t}\cos(\omega t)$. L'axe est **stable** si toutes les racines ont une partie réelle strictement négative : alors toutes les oscillations s'éteignent.
+
+1. Vérifier que $2i$ est racine de $P$. En déduire une deuxième racine.
+2. En déduire que $P(z) = (z^2 + 4)(z^2 + 4z + 5)$, puis toutes les racines de $P$.
+3. L'axe est-il stable ? Décrire le mouvement qui ne s'éteint pas.
+
+**Solution**
+
+1. **Racine $2i$.** $(2i)^2 = -4$, $(2i)^3 = -8i$, $(2i)^4 = 16$. Donc $P(2i) = 16 - 32i - 36 + 32i + 20 = 0$. Les coefficients sont réels : $-2i$ est aussi racine.
+2. **Factorisation.** $(z - 2i)(z + 2i) = z^2 + 4$. En identifiant $P(z) = (z^2 + 4)(z^2 + bz + c)$, on trouve $b = 4$ et $c = 5$. Le second facteur a $\Delta = 16 - 20 = -4$, d'où $z = -2 \pm i$. Les racines sont $2i$, $-2i$, $-2 + i$ et $-2 - i$.
+3. **Stabilité.** $-2 \pm i$ ont une partie réelle $-2 < 0$ : leur oscillation s'éteint. Mais $\pm 2i$ ont une partie réelle nulle : le mouvement en $\cos(2t)$ ne s'éteint pas. L'axe n'est **pas stable** ; il oscille sans fin, avec une période $2\pi / 2 = \pi \approx 3{,}14$ s.
+
+::: demonstration
+
+**Données.** $P(z) = z^4 + 4z^3 + 9z^2 + 16z + 20$, à coefficients réels ; critère : toutes les parties réelles strictement négatives.
+
+**On cherche.** Les quatre racines, puis la stabilité.
+
+**Raisonnement.** Démonstration directe : calcul de $P(2i)$, racine conjuguée, factorisation par identification, second degré à discriminant négatif.
+
+**Étape 1, la racine $2i$.** On calcule les puissances de $2i$, puis on remplace :
+
+$$P(2i) = 16 + 4(-8i) + 9(-4) + 16(2i) + 20 = 16 - 32i - 36 + 32i + 20 = 0$$
+
+$P$ est à coefficients réels, donc le conjugué $-2i$ est aussi racine.
+
+**Étape 2, le facteur du second degré.** $2i$ et $-2i$ sont racines, donc $P$ se factorise par :
+
+$$(z - 2i)(z + 2i) = z^2 - (2i)^2 = z^2 + 4$$
+
+**Étape 3, l'identification.** On écrit $P(z) = (z^2 + 4)(z^2 + bz + c)$ et on développe :
+
+$$(z^2 + 4)(z^2 + bz + c) = z^4 + bz^3 + (c + 4)z^2 + 4bz + 4c$$
+
+On identifie avec $P$ : $b = 4$, puis $c + 4 = 9$ donne $c = 5$ ; contrôles : $4b = 16$ et $4c = 20$.
+
+**Étape 4, le second facteur.** $z^2 + 4z + 5$ a pour discriminant $\Delta = 16 - 20 = -4 < 0$ :
+
+$$z = \frac{-4 \pm 2i}{2} = -2 \pm i$$
+
+**Étape 5, la stabilité.** Les racines $-2 \pm i$ ont une partie réelle $-2 < 0$. Les racines $\pm 2i$ ont une partie réelle nulle : le critère n'est pas vérifié. Le mouvement associé, $\cos(2t)$, a une pulsation de 2 rad/s ; sa période vaut $2\pi / 2 = \pi$ s.
+
+**Conclusion.** $P(z) = (z^2 + 4)(z^2 + 4z + 5)$, de racines $\pm 2i$ et $-2 \pm i$. L'axe n'est pas stable : une oscillation de période $\pi \approx 3{,}14$ s ne s'éteint pas.
+
+:::
+
+```python run
+from math import pi
+
+COEFFICIENTS = [1, 4, 9, 16, 20]   # z⁴ + 4z³ + 9z² + 16z + 20
+ROOTS = [2j, -2j, complex(-2, 1), complex(-2, -1)]
+
+
+def evaluate(coefficients, z):
+    value = 0
+    for c in coefficients:
+        value = value * z + c   # Horner scheme
+    return value
+
+def show(z):
+    imaginary = "i" if abs(z.imag) == 1 else f"{abs(z.imag):g}i"
+    if z.real == 0:
+        return ("−" if z.imag < 0 else "") + imaginary
+    sign = "−" if z.imag < 0 else "+"
+    return f"{z.real:g} {sign} {imaginary}".replace("-", "−")
+
+for z in ROOTS:
+    print(f"racine {show(z)} : |P| = {abs(evaluate(COEFFICIENTS, z)):g} ; partie réelle {'< 0' if z.real < 0 else '= 0'}")
+stable = all(z.real < 0 for z in ROOTS)
+print(f"axe stable : {'oui' if stable else 'non'} ; période de l'oscillation entretenue : {2 * pi / 2:.2f} s".replace(".", ","))
+```
+
+![Exercice 5 : les quatre racines de P(z) = z⁴ + 4z³ + 9z² + 16z + 20 = (z² + 4)(z² + 4z + 5) dans le plan complexe, à la même échelle ; −2 + i et −2 − i dans le demi-plan Re < 0 (vert : la vibration s'éteint) ; 2i et −2i sur l'axe imaginaire, en bordure (la vibration ne s'éteint pas)](img/polyc-asservissement.svg)
+
+**Sur le graphe.**
+
+- **Zone verte.** Le demi-plan des parties réelles négatives : les racines qui s'y trouvent donnent des oscillations amorties.
+- **Points verts.** $-2 \pm i$, bien à l'intérieur : leur oscillation s'éteint, divisée par $e^{2} \approx 7{,}4$ chaque seconde.
+- **Points rouges.** $\pm 2i$, sur l'axe imaginaire, en bordure : leur oscillation garde la même amplitude.
+- **Interprétation.** Il suffit d'une seule paire de racines hors de la zone verte pour que l'axe ne soit pas stable : il faut revoir le réglage.
+
+## Exercice 6 — La pompe sur plots élastiques
+
+**Difficulté : 4/5**
 
 **Énoncé.** Une pompe de masse $m = 20$ kg est posée sur des plots en élastomère. Ils se comportent comme un ressort de raideur $k = 50\,000$ N/m et un amortisseur de coefficient $c = 560$ N·s/m. Après un choc, la pompe vibre verticalement.
 
@@ -945,6 +1188,116 @@ Le programme retrouve $-14 \pm 48i$, $-30 \pm 40i$ et la racine double $-50$, to
 
 **Décision : avec les plots actuels, la pompe oscille, mais son amplitude est divisée par environ 6 à chaque période. Pour qu'elle revienne sans osciller, il faudrait $c \ge 2\,000$ N·s/m ; des plots de 1 200 N·s/m ne suffisent pas.**
 
+## Exercice 7 — Plier un bac à copeaux de 8 litres (exercice pivot : fabrication)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un chaudronnier fabrique un bac à copeaux dans une tôle de 60 × 40 cm. Il découpe un carré de côté $x$ (en cm) à chaque coin, puis plie les quatre bords pour former un bac sans couvercle, de hauteur $x$.
+
+Le bac doit contenir **exactement 8 litres** ($8\,000$ cm³), et l'atelier demande une hauteur d'au moins 8 cm pour que les copeaux ne débordent pas.
+
+![Exercice 7, le patron du bac à copeaux (à l'échelle) : tôle de 60 × 40 cm ; on découpe un carré de côté x à chaque coin (orange), puis on plie les quatre bords (tirets) ; le fond mesure (60 − 2x) × (40 − 2x) et la hauteur x ; dessiné pour x = 10 cm](img/polyc-bac.svg)
+
+**Rappel.** Le [second degré](../fil-1-linearite/polynomes-second-degre.md) : si $\Delta = b^2 - 4ac > 0$, l'équation $az^2 + bz + c = 0$ a deux solutions réelles, $(-b - \sqrt{\Delta}) / (2a)$ et $(-b + \sqrt{\Delta}) / (2a)$.
+
+**Rappel.** La [dérivation](../fil-1-linearite/derivation-vitesse.md) : si $V'$ s'annule en changeant de signe, de + à −, la fonction $V$ y atteint un maximum.
+
+1. Montrer que le volume vaut $V(x) = x(60 - 2x)(40 - 2x)$, pour $0 < x < 20$, et que $V(x) = 8\,000$ équivaut à $x^3 - 50x^2 + 600x - 2\,000 = 0$.
+2. Vérifier que 10 est racine, puis factoriser par $x - 10$ et trouver toutes les solutions. Lesquelles conviennent ?
+3. Quel volume maximal peut-on obtenir avec cette tôle, et pour quel $x$ ?
+4. Quelle découpe choisir ?
+
+**Solution**
+
+1. **Volume.** Le fond mesure $(60 - 2x) \times (40 - 2x)$ et la hauteur $x$. On développe : $V(x) = 4x^3 - 200x^2 + 2\,400x$. L'équation $V(x) = 8\,000$, divisée par 4, donne $x^3 - 50x^2 + 600x - 2\,000 = 0$.
+2. **Solutions.** $10^3 - 50 \times 100 + 6\,000 - 2\,000 = 0$. Par identification, le polynôme vaut $(x - 10)(x^2 - 40x + 200)$. Le second facteur a $\Delta = 800$, d'où $x = 20 \pm 10\sqrt{2}$. Seules $x = 10$ et $x = 20 - 10\sqrt{2} \approx 5{,}86$ sont entre 0 et 20 cm.
+3. **Maximum.** $V'(x) = 12x^2 - 400x + 2\,400$ s'annule, de + à −, en $x = (100 - \sqrt{2\,800}) / 6 \approx 7{,}85$ cm : le volume maximal vaut environ 8 450 cm³.
+4. **Choix.** La solution $x \approx 5{,}86$ cm donne un bac trop bas. On retient $x = 10$ cm : un bac de 40 × 20 × 10 cm.
+
+::: demonstration
+
+**Données.** Tôle de 60 × 40 cm ; carrés de côté $x$ aux coins, avec $0 < x < 20$ ; volume voulu 8 000 cm³ ; hauteur d'au moins 8 cm.
+
+**On cherche.** L'équation du problème, ses solutions, le volume maximal, puis la découpe à choisir.
+
+**Raisonnement.** Démonstration directe : mise en équation, racine évidente et factorisation par $x - 10$, second degré, puis étude du signe de la dérivée.
+
+**Étape 1, le volume.** Après découpe et pliage, le fond mesure $60 - 2x$ par $40 - 2x$ et la hauteur vaut $x$. On développe d'abord le produit des deux longueurs :
+
+$$(60 - 2x)(40 - 2x) = 2\,400 - 200x + 4x^2$$
+
+Donc $V(x) = 4x^3 - 200x^2 + 2\,400x$. On écrit $V(x) = 8\,000$, puis on divise par 4 :
+
+$$x^3 - 50x^2 + 600x - 2\,000 = 0$$
+
+**Étape 2, la racine évidente.** On remplace $x$ par 10 :
+
+$$1\,000 - 5\,000 + 6\,000 - 2\,000 = 0$$
+
+**Étape 3, la factorisation.** 10 est racine, donc le polynôme s'écrit $(x - 10)(x^2 + bx + c)$. On développe :
+
+$$(x - 10)(x^2 + bx + c) = x^3 + (b - 10)x^2 + (c - 10b)x - 10c$$
+
+On identifie : $b - 10 = -50$ donne $b = -40$, et $-10c = -2\,000$ donne $c = 200$ ; contrôle : $c - 10b = 200 + 400 = 600$.
+
+**Étape 4, le second facteur.** $x^2 - 40x + 200$ a pour discriminant $\Delta = 1\,600 - 800 = 800 > 0$ :
+
+$$x = \frac{40 \pm \sqrt{800}}{2} = 20 \pm 10\sqrt{2}$$
+
+Or $20 + 10\sqrt{2} \approx 34{,}14 > 20$ : on l'écarte. Il reste $x = 10$ et $x = 20 - 10\sqrt{2} \approx 5{,}86$.
+
+**Étape 5, le maximum.** On dérive $V$ :
+
+$$V'(x) = 12x^2 - 400x + 2\,400 = 4(3x^2 - 100x + 600)$$
+
+Le trinôme a pour discriminant $10\,000 - 7\,200 = 2\,800$. Sa plus petite racine vaut :
+
+$$x_m = \frac{100 - \sqrt{2\,800}}{6} \approx 7{,}85$$
+
+L'autre racine, environ 25,5, est hors de $]0 ; 20[$. Sur $]0 ; 20[$, $V'$ est positive avant $x_m$ et négative après : $V$ y atteint son maximum, $V(x_m) \approx 8\,450$ cm³.
+
+**Étape 6, le choix.** La hauteur doit être d'au moins 8 cm : $5{,}86 < 8$ est écartée, $10 \geq 8$ convient.
+
+**Conclusion.** Le bac contient 8 litres pour $x = 10$ cm ou $x = 20 - 10\sqrt{2} \approx 5{,}86$ cm ; le volume maximal est d'environ 8 450 cm³, pour $x \approx 7{,}85$ cm. Avec la hauteur minimale de 8 cm, on découpe des carrés de 10 cm.
+
+:::
+
+```python run
+from math import sqrt
+
+LENGTH, WIDTH = 60, 40     # cm, sheet
+TARGET = 8000              # cm³, 8 litres
+MIN_HEIGHT = 8             # cm
+
+
+def volume(x):
+    return x * (LENGTH - 2 * x) * (WIDTH - 2 * x)
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+delta = 40 ** 2 - 4 * 200
+candidates = [10, (40 - sqrt(delta)) / 2, (40 + sqrt(delta)) / 2]
+valid = [x for x in candidates if 0 < x < WIDTH / 2]
+for x in valid:
+    print(f"x = {fr(x)} cm : V = {fr(volume(x), 0)} cm³ ; hauteur suffisante : {'oui' if x >= MIN_HEIGHT else 'non'}")
+x_max = (100 - sqrt(100 ** 2 - 4 * 3 * 600)) / 6
+print(f"maximum : V ≈ {fr(volume(x_max), 0)} cm³ pour x ≈ {fr(x_max)} cm")
+print(f"bac retenu : {fr(LENGTH - 20, 0)} × {fr(WIDTH - 20, 0)} × 10 cm")
+```
+
+![Exercice 7 : volume V(x) = x(60 − 2x)(40 − 2x) du bac, en cm³, pour x de 0 à 20 cm ; la droite V = 8 000 cm³ coupe la courbe en x = 20 − 10√2 ≈ 5,86 cm et en x = 10 cm ; le volume est maximal, ≈ 8 450 cm³, pour x ≈ 7,85 cm ; la zone verte est celle des hauteurs d'au moins 8 cm](img/polyc-bac-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Le volume part de 0 (pas de bord), monte jusqu'à environ 8 450 cm³, puis redescend à 0 pour $x = 20$ (plus de fond).
+- **Ligne orange.** Les 8 000 cm³ voulus : elle coupe la courbe deux fois, en 5,86 et en 10 cm.
+- **Zone verte.** Les hauteurs d'au moins 8 cm : seule la solution 10 cm y tombe.
+- **Interprétation.** Le maximum est à peine au-dessus des 8 litres : une tôle de 60 × 40 cm suffit tout juste.
+
+**Décision : on découpe des carrés de 10 cm aux quatre coins de la tôle de 60 × 40 cm, et l'on plie : le bac mesure 40 × 20 × 10 cm et contient exactement 8 litres.**
+
 # Ce qu'il faut retenir
 
 - L'identité des puissances, démontrée en développant :
@@ -967,14 +1320,15 @@ Le programme retrouve $-14 \pm 48i$, $-30 \pm 40i$ et la racine double $-50$, to
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Factoriser $z^n - a^n$ | $(z - a)(z^{n-1} + a\,z^{n-2} + \dots + a^{n-1})$ | Exercice 1 |
-| Factoriser un polynôme dont une racine $a$ est connue | $P(z) = (z - a)\,Q(z)$, puis identification des coefficients | Exemple travaillé, étape 2 |
-| Trouver une racine évidente | essayer $\pm 1$, $\pm 2$… parmi les diviseurs du terme constant | Exemple travaillé, étape 1 |
-| Résoudre un second degré réel avec $\Delta < 0$ | $\frac{-b \pm i\sqrt{-\Delta}}{2a}$ | Exercice 3 |
-| Utiliser une racine non réelle d'un polynôme réel | sa conjuguée est racine ; produit $z^2 - 2\,\mathrm{Re}(z_0)\,z + \lvert z_0 \rvert^2$ | Exercice 2 |
-| Dire qu'on a toutes les solutions | au plus $n$ racines pour le degré $n$ | Exercice 1 |
+| Factoriser $z^n - a^n$ | $(z - a)(z^{n-1} + a\,z^{n-2} + \dots + a^{n-1})$ | Exercices 2 et 4 |
+| Factoriser un polynôme dont une racine $a$ est connue | $P(z) = (z - a)\,Q(z)$, puis identification des coefficients | Exemple travaillé, étape 2 ; exercice 7 |
+| Trouver une racine évidente | essayer $\pm 1$, $\pm 2$… parmi les diviseurs du terme constant | Exemple travaillé, étape 1 ; exercice 1 |
+| Résoudre un second degré réel avec $\Delta < 0$ | $\frac{-b \pm i\sqrt{-\Delta}}{2a}$ | Exercices 4 et 6 |
+| Utiliser une racine non réelle d'un polynôme réel | sa conjuguée est racine ; produit $z^2 - 2\,\mathrm{Re}(z_0)\,z + \lvert z_0 \rvert^2$ | Exercices 1, 3 et 5 |
+| Dire qu'on a toutes les solutions | au plus $n$ racines pour le degré $n$ | Exercice 2 |
 | Résoudre $z^n = 1$ | $e^{\frac{2ik\pi}{n}}$, $k = 0, \dots, n - 1$ | Les formules |
-| Lire une vibration | racines $-\lambda \pm i\omega$ ; $T = \frac{2\pi}{\omega}$ | Exercice 3 |
+| Juger la stabilité d'un système | toutes les racines avec $\mathrm{Re} < 0$ | Exercice 5 |
+| Lire une vibration | racines $-\lambda \pm i\omega$ ; $T = \frac{2\pi}{\omega}$ | Exercice 6 |
 
 # Ressources et liens
 

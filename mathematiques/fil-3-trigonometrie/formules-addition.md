@@ -293,7 +293,83 @@ et $\cos 15° \approx 0{,}9659$ ✓. Contrôle de bon sens : 15° est un petit a
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Valeurs exactes
+## Exercice 1 — Les deux angles d'une équerre 3-4-5
+
+**Difficulté : 1/5**
+
+Une équerre de traçage a la forme d'un triangle rectangle de côtés 30, 40 et 50 cm. Ses deux angles aigus $a$ et $b$ vérifient :
+
+- $\cos a = 0{,}6$ et $\sin a = 0{,}8$ ;
+- $\cos b = 0{,}8$ et $\sin b = 0{,}6$.
+
+Calculer $\cos(a + b)$ et $\sin(a + b)$. Que vaut $a + b$ ?
+
+**Solution**
+
+1. **Cosinus de la somme.** On applique $\cos(a + b) = \cos a \cos b - \sin a \sin b$ :
+
+   $$\cos(a + b) = 0{,}6 \times 0{,}8 - 0{,}8 \times 0{,}6 = 0{,}48 - 0{,}48 = 0$$
+
+2. **Sinus de la somme.** On applique $\sin(a + b) = \sin a \cos b + \cos a \sin b$ :
+
+   $$\sin(a + b) = 0{,}8 \times 0{,}8 + 0{,}6 \times 0{,}6 = 0{,}64 + 0{,}36 = 1$$
+
+3. **L'angle.** Le point de coordonnées $(0 ; 1)$ correspond à 90° : $a + b = 90°$, comme dans tout triangle rectangle.
+
+::: demonstration
+
+**Données.** $\cos a = 0{,}6$, $\sin a = 0{,}8$, $\cos b = 0{,}8$, $\sin b = 0{,}6$ ; $a$ et $b$ sont aigus.
+
+**On cherche.** $\cos(a + b)$, $\sin(a + b)$, puis $a + b$.
+
+**Raisonnement.** Démonstration directe : les formules d'addition, puis la lecture du point sur le cercle trigonométrique.
+
+**Étape 1, le cosinus.** D'après la formule d'addition :
+
+$$\cos(a + b) = \cos a \cos b - \sin a \sin b$$
+
+On remplace par les valeurs données :
+
+$$\cos(a + b) = 0{,}48 - 0{,}48 = 0$$
+
+**Étape 2, le sinus.** De même :
+
+$$\sin(a + b) = \sin a \cos b + \cos a \sin b = 0{,}64 + 0{,}36 = 1$$
+
+**Étape 3, l'angle.** $a$ et $b$ sont aigus, donc $a + b$ est entre 0° et 180°. Sur cet intervalle, le seul angle de cosinus 0 et de sinus 1 est 90°.
+
+**Conclusion.** $\cos(a + b) = 0$ et $\sin(a + b) = 1$, donc $a + b = 90°$.
+
+:::
+
+```python run
+from math import acos, degrees
+
+COS_A, SIN_A = 0.6, 0.8
+COS_B, SIN_B = 0.8, 0.6
+
+
+def fr(value):
+    return f"{value:g}".replace(".", ",")
+
+cos_sum = COS_A * COS_B - SIN_A * SIN_B
+sin_sum = SIN_A * COS_B + COS_A * SIN_B
+print(f"cos(a + b) = {fr(round(cos_sum, 10))} ; sin(a + b) = {fr(round(sin_sum, 10))}")
+print(f"a + b = {degrees(acos(COS_A)) + degrees(acos(COS_B)):.0f}°")
+```
+
+![Exercice 1 : cercle trigonométrique ; le point M de l'angle a, avec cos a = 0,6 et sin a = 0,8 (a ≈ 53,1°) ; en tournant encore de b, avec cos b = 0,8 et sin b = 0,6 (b ≈ 36,9°), on arrive au point (0 ; 1) : cos(a + b) = 0 et sin(a + b) = 1, donc a + b = 90°](img/formules-addition-equerre.svg)
+
+**Sur le graphe.**
+
+- **Flèche bleue.** Le point $M(0{,}6 ; 0{,}8)$ de l'angle $a$, environ 53,1°.
+- **Arc orange.** La rotation supplémentaire de $b$, environ 36,9°.
+- **Flèche violette.** On arrive au point $(0 ; 1)$, à 90° : c'est ce que donnent les formules d'addition.
+- **Interprétation.** Les formules retrouvent sans calculatrice que les deux angles aigus d'un triangle rectangle sont complémentaires.
+
+## Exercice 2 — Valeurs exactes
+
+**Difficulté : 2/5**
 
 Calculer les valeurs exactes de $\sin 75°$ et $\cos 75°$.
 
@@ -358,8 +434,8 @@ $$\cos 75° = \frac{\sqrt{6} - \sqrt{2}}{4} \approx 0{,}259$$
 ```python run
 from math import sin, cos, sqrt, radians
 
-print(f"sin 75° = {sin(radians(75)):.4f} ; (√6 + √2)/4 = {(sqrt(6) + sqrt(2)) / 4:.4f}")
-print(f"cos 75° = {cos(radians(75)):.4f} ; (√6 − √2)/4 = {(sqrt(6) - sqrt(2)) / 4:.4f}")
+print(f"sin 75° = {sin(radians(75)):.4f} ; (√6 + √2)/4 = {(sqrt(6) + sqrt(2)) / 4:.4f}".replace(".", ","))
+print(f"cos 75° = {cos(radians(75)):.4f} ; (√6 − √2)/4 = {(sqrt(6) - sqrt(2)) / 4:.4f}".replace(".", ","))
 ```
 
 On retrouve $\sin 75° = \cos 15°$ : deux angles **complémentaires** (leur somme fait 90°) échangent sinus et cosinus, car tourner de 90° échange les deux axes.
@@ -373,7 +449,9 @@ On retrouve $\sin 75° = \cos 15°$ : deux angles **complémentaires** (leur som
 - **Diagonale.** La droite $y = x$ fait 45° : $75 - 45 = 30°$ au-dessus, $45 - 15 = 30°$ en dessous.
 - **Interprétation.** Les deux points sont symétriques par rapport à la diagonale, qui échange abscisse et ordonnée, donc cosinus et sinus.
 
-## Exercice 2 — Duplication
+## Exercice 3 — Duplication
+
+**Difficulté : 3/5**
 
 Un angle aigu $a$ vérifie $\cos a = 0{,}8$. Calculer $\sin a$, $\sin 2a$ et $\cos 2a$.
 
@@ -443,7 +521,7 @@ $$\cos 2a = 0{,}64 - 0{,}36 = 0{,}28$$
 from math import acos, sin, cos
 
 a = acos(0.8)  # l'angle aigu dont le cosinus vaut 0,8 (en radians)
-print(f"sin a = {sin(a):.2f} ; sin 2a = {sin(2 * a):.2f} ; cos 2a = {cos(2 * a):.2f}")
+print(f"sin a = {sin(a):.2f} ; sin 2a = {sin(2 * a):.2f} ; cos 2a = {cos(2 * a):.2f}".replace(".", ","))
 ```
 
 ![Sur le cercle trigonométrique, l'angle a d'environ 36,9° a pour point (0,8 ; 0,6) ; l'angle 2a d'environ 73,7° a pour point (0,28 ; 0,96)](img/formules-addition-graphe-ex2.svg)
@@ -455,7 +533,178 @@ print(f"sin a = {sin(a):.2f} ; sin 2a = {sin(2 * a):.2f} ; cos 2a = {cos(2 * a):
 - **Point orange.** À l'angle $2a$ : $(0{,}28 \,;\, 0{,}96)$, les valeurs calculées.
 - **Interprétation.** En doublant l'angle, le point monte le long du cercle, mais son ordonnée reste $\leq 1$ : elle passe de 0,6 à 0,96, pas à $2 \times 0{,}6 = 1{,}2$. Le sinus ne double pas.
 
-## Exercice 3 — Deux vibrations sur une machine (exercice pivot : maintenance)
+## Exercice 4 — Levée d'une came excentrique
+
+**Difficulté : 3/5**
+
+Une came excentrique (un disque monté hors de son centre) soulève un poussoir. Quand l'arbre tourne de $\theta$, la levée du poussoir vaut, en millimètres :
+
+$$h(\theta) = 10\,(1 - \cos\theta)$$
+
+1. Avec la formule de duplication, montrer que $h(\theta) = 20\sin^2\left(\frac{\theta}{2}\right)$.
+2. Calculer la levée à 60°, sans calculatrice.
+3. Pour quel angle $\theta$, entre 0° et 180°, la levée atteint-elle 15 mm ?
+
+**Solution**
+
+1. **Autre écriture.** La duplication donne $\cos 2x = 1 - 2\sin^2 x$. On l'applique à $x = \theta / 2$, puis on multiplie par 10 :
+
+   $$h(\theta) = 10 \times 2\sin^2\left(\frac{\theta}{2}\right) = 20\sin^2\left(\frac{\theta}{2}\right)$$
+
+2. **À 60°.** $\sin 30° = 0{,}5$, donc $h = 20 \times 0{,}25 = 5$ mm.
+3. **Levée de 15 mm.** On divise 15 par 20 : le carré de $\sin(\theta / 2)$ vaut 0,75. L'angle $\theta / 2$ est entre 0° et 90°, son sinus est positif et vaut $\sqrt{3} / 2$. Donc $\theta / 2 = 60°$ et $\theta = 120°$.
+
+::: demonstration
+
+**Données.** $h(\theta) = 10(1 - \cos\theta)$, en mm ; $\theta$ entre 0° et 180° pour la question 3.
+
+**On cherche.** Une écriture de $h$ avec un carré de sinus, $h(60°)$, puis l'angle où $h = 15$ mm.
+
+**Raisonnement.** Démonstration directe : la formule de duplication $\cos 2x = 1 - 2\sin^2 x$, puis une équation en $\sin\frac{\theta}{2}$.
+
+**Étape 1, la duplication.** Pour tout réel $x$ :
+
+$$\cos 2x = 1 - 2\sin^2 x$$
+
+On l'applique à $x = \frac{\theta}{2}$, pour lequel $2x = \theta$, puis on isole $1 - \cos\theta$ :
+
+$$1 - \cos\theta = 2\sin^2\left(\frac{\theta}{2}\right)$$
+
+On multiplie par 10 :
+
+$$h(\theta) = 20\sin^2\left(\frac{\theta}{2}\right)$$
+
+**Étape 2, à 60°.** La moitié de 60° est 30°, et $\sin 30° = 0{,}5$ :
+
+$$h(60°) = 20 \times 0{,}5^2 = 20 \times 0{,}25 = 5 \text{ mm}$$
+
+**Étape 3, la levée de 15 mm.** On résout l'équation $h(\theta) = 15$, puis on divise par 20 :
+
+$$\sin^2\left(\frac{\theta}{2}\right) = 0{,}75$$
+
+L'angle $\theta / 2$ est entre 0° et 90°, donc son sinus est positif :
+
+$$\sin\left(\frac{\theta}{2}\right) = \sqrt{0{,}75} = \frac{\sqrt{3}}{2}$$
+
+Sur cet intervalle, la seule solution est $\theta / 2 = 60°$, donc $\theta = 120°$.
+
+**Conclusion.** $h(\theta) = 20\sin^2(\theta / 2)$ ; la levée vaut 5 mm à 60° et atteint 15 mm à $\theta = 120°$.
+
+:::
+
+```python run
+from math import cos, sin, asin, sqrt, radians, degrees
+
+ECCENTRICITY = 10   # mm, h = 10 (1 - cos θ)
+TARGET = 15         # mm
+
+
+def lift(theta_deg):
+    return ECCENTRICITY * (1 - cos(radians(theta_deg)))
+
+
+def fr(value):
+    return f"{value:.2f}".replace(".", ",")
+
+print(f"h(60°) = {fr(lift(60))} mm ; 20 sin²(30°) = {fr(20 * sin(radians(30)) ** 2)} mm")
+half_angle = degrees(asin(sqrt(TARGET / (2 * ECCENTRICITY))))
+print(f"levée de {TARGET} mm pour θ = {2 * half_angle:.0f}° ; contrôle h = {fr(lift(2 * half_angle))} mm")
+```
+
+![Exercice 4 : levée h(θ) = 10(1 − cos θ) = 20 sin²(θ/2) d'une came excentrique d'excentricité 10 mm, en mm, pour θ de 0° à 360° ; 5 mm à 60°, 15 mm à 120°, 20 mm au maximum à 180°](img/formules-addition-came.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La levée part de 0, monte jusqu'à 20 mm à 180°, puis redescend : un tour de came fait un aller-retour du poussoir.
+- **Point orange.** 5 mm à 60° : le quart seulement de la levée maximale, pour le tiers de la montée.
+- **Point violet.** 15 mm à 120°.
+- **Interprétation.** La levée démarre lentement : c'est le carré du sinus, presque plat près de 0, qui évite un choc au départ du poussoir.
+
+## Exercice 5 — Faire tourner une rainure dans un programme d'usinage
+
+**Difficulté : 4/5**
+
+Une rainure droite va de $A(40 ; 10)$ à $B(40 ; -10)$, en millimètres, dans le repère de la pièce. Sur une nouvelle version de la pièce, la rainure doit être tournée de 30° autour de l'origine $O$, dans le sens direct.
+
+1. Un point $M$ est repéré par $OM = \rho$ et par l'angle $\alpha$ : $X = \rho\cos\alpha$ et $Y = \rho\sin\alpha$. Avec les formules d'addition, montrer que son image après une rotation d'angle $\beta$ a pour coordonnées $X' = X\cos\beta - Y\sin\beta$ et $Y' = X\sin\beta + Y\cos\beta$.
+2. Calculer les coordonnées de $A'$ et $B'$, arrondies au centième.
+3. Le bord de la pièce est à $X = 40$ mm. L'axe de la rainure tournée reste-t-il dans la pièce ?
+
+**Solution**
+
+1. **Formules de rotation.** L'image $M'$ est à la même distance $\rho$, avec l'angle $\alpha + \beta$. La formule d'addition du cosinus donne $X' = \rho\cos\alpha\cos\beta - \rho\sin\alpha\sin\beta = X\cos\beta - Y\sin\beta$ ; celle du sinus donne $Y' = X\sin\beta + Y\cos\beta$.
+2. **Images.** Avec $\cos 30° \approx 0{,}866$ et $\sin 30° = 0{,}5$ : $A'(29{,}64 ; 28{,}66)$ et $B'(39{,}64 ; 11{,}34)$.
+3. **Bord de la pièce.** Le plus grand $X$ est celui de $B'$, 39,64 mm, moins que 40 mm : l'axe de la rainure reste dans la pièce, à 0,36 mm du bord.
+
+::: demonstration
+
+**Données.** $A(40 ; 10)$, $B(40 ; -10)$ ; rotation de centre $O$ et d'angle $\beta = 30°$ ; bord de la pièce en $X = 40$ mm.
+
+**On cherche.** Les formules de la rotation, les coordonnées de $A'$ et $B'$, puis la position par rapport au bord.
+
+**Raisonnement.** Démonstration directe : coordonnées polaires, formules d'addition, puis application numérique.
+
+**Étape 1, l'abscisse de l'image.** La rotation conserve la distance à $O$ et ajoute $\beta$ à l'angle, donc $X' = \rho\cos(\alpha + \beta)$. D'après la formule d'addition :
+
+$$X' = \rho\cos\alpha\cos\beta - \rho\sin\alpha\sin\beta$$
+
+On reconnaît $X = \rho\cos\alpha$ et $Y = \rho\sin\alpha$ :
+
+$$X' = X\cos\beta - Y\sin\beta$$
+
+**Étape 2, l'ordonnée de l'image.** De même, $Y' = \rho\sin(\alpha + \beta)$, et la formule d'addition du sinus donne :
+
+$$Y' = \rho\sin\alpha\cos\beta + \rho\cos\alpha\sin\beta = X\sin\beta + Y\cos\beta$$
+
+**Étape 3, le point $A'$.** Avec $\cos 30° = \sqrt{3} / 2 \approx 0{,}866$ et $\sin 30° = 0{,}5$ :
+
+$$X_{A'} = 40 \times 0{,}866 - 10 \times 0{,}5 \approx 29{,}64 \qquad Y_{A'} = 40 \times 0{,}5 + 10 \times 0{,}866 \approx 28{,}66$$
+
+**Étape 4, le point $B'$.** On remplace $Y = 10$ par $Y = -10$ :
+
+$$X_{B'} \approx 34{,}64 + 5 = 39{,}64 \qquad Y_{B'} \approx 20 - 8{,}66 = 11{,}34$$
+
+**Étape 5, le contrôle.** Une rotation conserve les distances. $OA^2 = 40^2 + 10^2 = 1\,700$ et $29{,}64^2 + 28{,}66^2 \approx 1\,700$ : la distance $OA' \approx 41{,}23$ mm est bien conservée.
+
+**Conclusion.** $A'(29{,}64 ; 28{,}66)$ et $B'(39{,}64 ; 11{,}34)$ ; le plus grand $X$ vaut 39,64 mm : l'axe reste sous le bord à 40 mm, à 0,36 mm.
+
+:::
+
+```python run
+from math import cos, sin, radians, hypot
+
+ANGLE = 30          # degrees, rotation of the slot
+EDGE_X = 40         # mm, edge of the part
+POINTS = {"A": (40, 10), "B": (40, -10)}
+
+
+def fr(value):
+    return f"{value:.2f}".replace(".", ",")
+
+
+def rotate(x, y, beta):
+    return (x * cos(beta) - y * sin(beta), x * sin(beta) + y * cos(beta))
+
+beta = radians(ANGLE)
+images = {name: rotate(x, y, beta) for name, (x, y) in POINTS.items()}
+for name, (x, y) in images.items():
+    print(f"{name}' ({fr(x)} ; {fr(y)}) ; distance à O : {fr(hypot(x, y))} mm")
+largest_x = max(x for x, _ in images.values())
+print(f"plus grand X : {fr(largest_x)} mm ; axe dans la pièce : {'oui' if largest_x < EDGE_X else 'non'} ; marge {fr(EDGE_X - largest_x)} mm")
+```
+
+![Exercice 5 : rainure AB d'extrémités A(40 ; 10) et B(40 ; −10), à l'échelle ; tournée de 30° autour de l'origine, elle devient A'B', avec A'(29,64 ; 28,66) et B'(39,64 ; 11,34) ; les distances à l'origine sont conservées (√1 700 ≈ 41,23 mm)](img/formules-addition-poche.svg)
+
+**Sur le graphe.**
+
+- **Rainure bleue.** La rainure d'origine, verticale, de $A$ à $B$.
+- **Rainure orange.** Son image, tournée de 30° : elle penche vers la gauche.
+- **Arc gris.** $A$, $B$, $A'$ et $B'$ sont sur le même cercle de centre $O$ et de rayon 41,23 mm : la rotation conserve les distances.
+- **Interprétation.** $B'$ frôle la verticale $X = 40$ : l'axe passe à 0,36 mm du bord, donc une rainure de plus de 0,72 mm de large déborderait. Il faut vérifier la largeur de la rainure avant de valider.
+
+## Exercice 6 — Deux vibrations sur une machine
+
+**Difficulté : 4/5**
 
 **Énoncé.** Sur le bâti d'une machine, deux sources vibrent à la même fréquence : un balourd (une masse mal répartie sur un rotor) donne $x_1(t) = 3\cos(\omega t)$ et un moteur voisin $x_2(t) = 4\sin(\omega t)$, en µm. Un capteur posé sur le bâti mesure la vibration totale.
 
@@ -537,12 +786,12 @@ from math import cos, sin, atan2, sqrt, degrees, radians
 
 R = sqrt(3**2 + 4**2)
 phi = degrees(atan2(4, 3))
-print(f"R = {R:.1f} µm ; φ = {phi:.1f}°")
+print(f"R = {R:.1f} µm ; φ = {phi:.1f}°".replace(".", ","))
 # contrôle en quelques instants (ωt en degrés)
 for wt in (0, 53.1, 90, 200):
     somme = 3 * cos(radians(wt)) + 4 * sin(radians(wt))
     forme = R * cos(radians(wt - phi))
-    print(f"ωt = {wt:5.1f}° : somme = {somme:6.3f} ; 5 cos(ωt − φ) = {forme:6.3f}")
+    print(f"ωt = {wt:5.1f}° : somme = {somme:6.3f} ; 5 cos(ωt − φ) = {forme:6.3f}".replace(".", ","))
 ```
 
 ![Trois courbes dans le temps : en phase, 7 cos ωt (amplitude 7) ; en quadrature, 3 cos ωt + 4 sin ωt (amplitude 5, maximum en ωt ≈ 53,1°) ; en opposition, −cos ωt (amplitude 1)](img/formules-addition-graphe-ex3.svg)
@@ -554,6 +803,112 @@ for wt in (0, 53.1, 90, 200):
 - **En quadrature (bleu).** $3\cos\omega t + 4\sin\omega t \approx 5\cos(\omega t - 53{,}1°)$ : maximum 5, 53,1° plus tard.
 - **En opposition (vert).** $3\cos\omega t - 4\cos\omega t = -\cos\omega t$ : amplitude 1, maximum en 180°.
 - **Interprétation.** Les deux sources sont les mêmes ; seul le déphasage change le résultat.
+
+## Exercice 7 — Puissance d'un moteur et facteur de puissance (exercice pivot : maintenance électrique)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un moteur d'atelier est branché sur le réseau à 50 Hz ($\omega = 100\pi$ rad/s). La tension à ses bornes et le courant qu'il absorbe valent, en volts et en ampères :
+
+$$u(t) = 230\sqrt{2}\cos(\omega t) \qquad i(t) = 10\sqrt{2}\cos(\omega t - \varphi)$$
+
+Le courant est en retard sur la tension, avec $\cos\varphi = 0{,}8$. La puissance reçue à chaque instant est $p(t) = u(t) \times i(t)$, en watts. Le règlement intérieur de l'usine demande un facteur de puissance $\cos\varphi$ d'au moins 0,93 ; en dessous, on installe une compensation (des condensateurs).
+
+![Exercice 7 : sur une période de 20 ms, la tension u(t) = 230√2 cos(ωt), d'amplitude ≈ 325 V (bleu, échelle de gauche), et le courant i(t) = 10√2 cos(ωt − φ), d'amplitude ≈ 14,1 A (orange, échelle de droite), en retard de φ ≈ 36,9° (≈ 2,05 ms), avec cos φ = 0,8](img/formules-addition-puissance.svg)
+
+**Rappel.** La [valeur moyenne d'une fonction](../fil-1-linearite/integrales.md) $f$ sur $[a ; b]$ est l'intégrale de $f$ sur $[a ; b]$, divisée par la longueur $b - a$ : c'est la hauteur du rectangle qui a la même aire que la courbe.
+
+1. Avec les formules d'addition, montrer que $2\cos A \cos B = \cos(A + B) + \cos(A - B)$, puis que $p(t) = 2\,300\left[\cos\varphi + \cos(2\omega t - \varphi)\right]$.
+2. Calculer la valeur moyenne de $p$ sur une période $T = 0{,}02$ s. C'est la puissance $P$ que facture le compteur.
+3. Entre quelles valeurs $p(t)$ varie-t-elle ? Pendant quelle part du temps est-elle négative ?
+4. Le moteur respecte-t-il le règlement de l'usine ?
+
+**Solution**
+
+1. **Produit de cosinus.** On additionne $\cos(A + B) = \cos A\cos B - \sin A\sin B$ et $\cos(A - B) = \cos A\cos B + \sin A\sin B$ : les sinus s'éliminent, et il reste $2\cos A\cos B$. Avec $A = \omega t$ et $B = \omega t - \varphi$, on a $A + B = 2\omega t - \varphi$ et $A - B = \varphi$. Le facteur devant le produit vaut $230\sqrt{2} \times 10\sqrt{2} = 4\,600$, d'où la formule.
+2. **Puissance moyenne.** La moyenne de $\cos(2\omega t - \varphi)$ sur $T$ est nulle (deux oscillations complètes). Il reste $P = 2\,300 \times 0{,}8 = 1\,840$ W.
+3. **Valeurs extrêmes.** Le cosinus varie entre −1 et 1 : $p$ varie de $2\,300 \times (0{,}8 - 1) = -460$ W à $2\,300 \times 1{,}8 = 4\,140$ W. Elle est négative quand $\cos(2\omega t - \varphi) < -0{,}8$, soit environ 20,5 % du temps.
+4. **Règlement.** $\cos\varphi = 0{,}8 < 0{,}93$ : le moteur ne respecte pas le règlement.
+
+::: demonstration
+
+**Données.** $u(t) = 230\sqrt{2}\cos(\omega t)$ ; $i(t) = 10\sqrt{2}\cos(\omega t - \varphi)$ ; $\omega = 100\pi$ rad/s ; $T = 0{,}02$ s ; $\cos\varphi = 0{,}8$ ; seuil du règlement 0,93.
+
+**On cherche.** L'expression de $p(t)$, sa valeur moyenne $P$, ses valeurs extrêmes, la part du temps où elle est négative, puis la conformité.
+
+**Raisonnement.** Démonstration directe : formules d'addition, valeur moyenne par une primitive, puis étude du signe d'un cosinus sur le cercle trigonométrique.
+
+**Étape 1, le produit de deux cosinus.** On écrit les deux formules d'addition, puis on les additionne membre à membre :
+
+$$\cos(A + B) + \cos(A - B) = 2\cos A\cos B$$
+
+**Étape 2, l'expression de $p$.** On multiplie les deux amplitudes : $230\sqrt{2} \times 10\sqrt{2} = 230 \times 10 \times 2 = 4\,600$. Donc $p(t) = 4\,600\cos(\omega t)\cos(\omega t - \varphi)$, et l'étape 1 avec $A = \omega t$ et $B = \omega t - \varphi$ donne :
+
+$$p(t) = 2\,300\left[\cos(2\omega t - \varphi) + \cos\varphi\right]$$
+
+**Étape 3, la valeur moyenne.** Une primitive de $\cos(2\omega t - \varphi)$ est $\sin(2\omega t - \varphi) / (2\omega)$. Or $2\omega T = 4\pi$, donc le sinus reprend la même valeur en $0$ et en $T$ :
+
+$$\int_0^T \cos(2\omega t - \varphi)\,\mathrm{d}t = \frac{\sin(4\pi - \varphi) - \sin(-\varphi)}{2\omega} = 0$$
+
+Il reste la moyenne de la constante $2\,300\cos\varphi$ :
+
+$$P = 2\,300 \times 0{,}8 = 1\,840 \text{ W}$$
+
+**Étape 4, les valeurs extrêmes.** Pour tout réel $\theta$, $-1 \leq \cos\theta \leq 1$, et les deux bornes sont atteintes pendant une période. Donc $p$ varie entre $2\,300 \times (0{,}8 - 1) = -460$ W et $2\,300 \times (0{,}8 + 1) = 4\,140$ W.
+
+**Étape 5, la part du temps où $p < 0$.** $p(t) < 0$ équivaut à $\cos\theta < -0{,}8$, avec $\theta = 2\omega t - \varphi$. Sur un tour, avec $\alpha = \arccos 0{,}8 \approx 0{,}6435$ rad, cela arrive pour $\theta$ entre $\pi - \alpha$ et $\pi + \alpha$, soit un arc de $2\alpha$. Comme $\theta$ tourne à vitesse constante, la part du temps est :
+
+$$\frac{2\alpha}{2\pi} \approx \frac{1{,}287}{6{,}283} \approx 0{,}205$$
+
+**Étape 6, le règlement.** $\cos\varphi = 0{,}8$ et $0{,}8 < 0{,}93$.
+
+**Conclusion.** $p(t) = 2\,300[0{,}8 + \cos(2\omega t - \varphi)]$ ; le compteur facture 1 840 W ; la puissance varie de −460 W à 4 140 W et elle est négative environ 20,5 % du temps. Avec $\cos\varphi = 0{,}8 < 0{,}93$, le moteur ne respecte pas le règlement.
+
+:::
+
+```python run
+from math import pi, cos, acos, sqrt
+
+VOLTAGE = 230          # V, effective voltage
+CURRENT = 10           # A, effective current
+POWER_FACTOR = 0.8     # cos φ
+RULE = 0.93            # minimal power factor in the plant
+FREQUENCY = 50         # Hz
+SAMPLES = 100_000
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+omega = 2 * pi * FREQUENCY
+period = 1 / FREQUENCY
+phi = acos(POWER_FACTOR)
+apparent = VOLTAGE * CURRENT
+
+
+def power(t):
+    u = VOLTAGE * sqrt(2) * cos(omega * t)
+    i = CURRENT * sqrt(2) * cos(omega * t - phi)
+    return u * i
+
+values = [power(period * k / SAMPLES) for k in range(SAMPLES)]
+print(f"moyenne de p sur une période ≈ {fr(sum(values) / SAMPLES)} W ; 2 300 × 0,8 = {fr(apparent * POWER_FACTOR)} W")
+print(f"p varie de {fr(min(values))} W à {fr(max(values))} W")
+negative = sum(1 for v in values if v < 0) / SAMPLES
+print(f"p < 0 pendant {fr(100 * negative, 1)} % du temps ; théorie : {fr(100 * 2 * acos(POWER_FACTOR) / (2 * pi), 1)} %")
+print(f"règlement respecté : {'oui' if POWER_FACTOR >= RULE else 'non'}")
+```
+
+![Exercice 7 : puissance instantanée p(t) = 2 300 (0,8 + cos(2ωt − φ)) en W, sur une période de 20 ms ; elle oscille deux fois par période entre −460 W et 4 140 W ; sa valeur moyenne vaut 2 300 × 0,8 = 1 840 W ; elle est négative environ 20,5 % du temps (zones rouges)](img/formules-addition-puissance-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La puissance oscille deux fois plus vite que la tension : deux bosses par période de 20 ms.
+- **Ligne verte.** La moyenne, 1 840 W : les aires au-dessus et en dessous de cette ligne se compensent.
+- **Zones rouges.** La puissance est négative : le moteur renvoie de l'énergie au réseau, environ 20,5 % du temps.
+- **Interprétation.** Plus $\varphi$ est grand, plus la ligne verte descend et plus les zones rouges grossissent : le réseau transporte du courant pour rien.
+
+**Décision : le facteur de puissance du moteur (0,8) est inférieur aux 0,93 du règlement ; on installe une compensation par condensateurs, sans changer le moteur, qui fournit bien 1 840 W en moyenne.**
 
 # Ce qu'il faut retenir
 
@@ -573,9 +928,13 @@ for wt in (0, 53.1, 90, 200):
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Valeur exacte d'un angle composé | décomposer (15° = 45° − 30°), formule d'addition | Exemple travaillé |
-| Passer de $a$ à $2a$ | duplication | Exercice 2 |
-| Additionner deux vibrations | $R = \sqrt{A^2 + B^2}$, $\varphi$ par $\cos\varphi = A/R$ | Exercice 3 |
+| Valeur exacte d'un angle composé | décomposer (15° = 45° − 30°), formule d'addition | Exemple travaillé, exercice 2 |
+| Cosinus et sinus d'une somme connue par ses termes | $\cos(a + b)$, $\sin(a + b)$ | Exercice 1 |
+| Passer de $a$ à $2a$ | duplication | Exercice 3 |
+| Remplacer $1 - \cos\theta$ par un carré | $1 - \cos\theta = 2\sin^2(\theta / 2)$ | Exercice 4 |
+| Faire tourner un point | $X' = X\cos\beta - Y\sin\beta$, $Y' = X\sin\beta + Y\cos\beta$ | Exercice 5 |
+| Additionner deux vibrations | $R = \sqrt{A^2 + B^2}$, $\varphi$ par $\cos\varphi = A/R$ | Exercice 6 |
+| Calculer une puissance moyenne | $2\cos A\cos B = \cos(A + B) + \cos(A - B)$, puis moyenne | Exercice 7 |
 | Contrôler une formule | tester $a = b = 0$ ou $a = b = 45°$ | Pièges classiques |
 
 # Ressources et liens

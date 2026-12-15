@@ -335,7 +335,77 @@ $$P_e = 5 \times 100{,}5 \approx 503 \text{ W} \qquad P_s = 45 \times 11{,}17 \a
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le réducteur d'un convoyeur
+## Exercice 1 — Un pignon et sa roue
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un pignon de 18 dents engrène avec une roue de 54 dents. Les deux roues ont un module de 2 mm. Le moteur fait tourner le pignon à 1 500 tr/min.
+
+1. Calculer les diamètres primitifs du pignon et de la roue.
+2. En déduire l'entraxe, la distance entre les deux axes.
+3. Calculer le rapport de réduction et la vitesse de la roue.
+
+**Solution**
+
+1. **Diamètres.** Avec $d = m\,Z$ : le pignon a un diamètre primitif de $2 \times 18 = 36$ mm, la roue de $2 \times 54 = 108$ mm.
+2. **Entraxe.** Les cercles primitifs se touchent, donc l'entraxe est la somme des rayons : $18 + 54 = 72$ mm.
+3. **Rapport et vitesse.** $i = 54 / 18 = 3$ : la roue tourne trois fois moins vite que le pignon, à $1\,500 / 3 = 500$ tr/min.
+
+::: demonstration
+
+**Données.** Pignon de $Z_e = 18$ dents, roue de $Z_s = 54$ dents, module $m = 2$ mm, vitesse du pignon $N_e = 1\,500$ tr/min.
+
+**On cherche.** Les diamètres primitifs $d_e$ et $d_s$, l'entraxe $a$, le rapport $i$ et la vitesse $N_s$.
+
+**Raisonnement.** Démonstration directe : on applique $d = m\,Z$, puis la loi des engrenages.
+
+**Étape 1, les diamètres.** Le diamètre primitif vaut le module fois le nombre de dents :
+
+$$d_e = m\,Z_e = 2 \times 18 = 36 \text{ mm} \qquad d_s = m\,Z_s = 2 \times 54 = 108 \text{ mm}$$
+
+**Étape 2, l'entraxe.** Les deux cercles primitifs sont tangents au point de contact. La distance des centres est donc la somme des rayons :
+
+$$a = \frac{d_e + d_s}{2} = \frac{36 + 108}{2} = 72 \text{ mm}$$
+
+**Étape 3, le rapport et la vitesse.** Le rapport de réduction est le quotient des nombres de dents :
+
+$$i = \frac{Z_s}{Z_e} = \frac{54}{18} = 3 \qquad N_s = \frac{N_e}{i} = \frac{1\,500}{3} = 500 \text{ tr/min}$$
+
+**Conclusion.** Les diamètres primitifs valent 36 mm et 108 mm, l'entraxe 72 mm ; la roue tourne à 500 tr/min, avec $i = 3$.
+
+:::
+
+```python run
+MODULE = 2           # mm
+TEETH_PINION = 18
+TEETH_WHEEL = 54
+SPEED_PINION = 1500  # rpm
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+d_pinion = MODULE * TEETH_PINION
+d_wheel = MODULE * TEETH_WHEEL
+center_distance = (d_pinion + d_wheel) / 2
+ratio = TEETH_WHEEL / TEETH_PINION
+speed_wheel = SPEED_PINION / ratio
+print(f"diamètres primitifs : {fr(d_pinion)} mm et {fr(d_wheel)} mm")
+print(f"entraxe : {fr(center_distance)} mm")
+print(f"i = {fr(ratio)} ; vitesse de la roue : {fr(speed_wheel)} tr/min")
+```
+
+![Exercice 1 : pignon de 18 dents et roue de 54 dents, module 2 mm, à l'échelle ; diamètres primitifs Ø 36 mm et Ø 108 mm (cercles en tirets), tangents au point de contact ; entraxe 72 mm ; le pignon tourne à 1 500 tr/min, la roue à 500 tr/min ; i = 54 / 18 = 3](img/transmissions-pignon-roue.svg)
+
+**Sur le graphe.**
+
+- **Cercles en tirets.** Ce sont les cercles primitifs, de 36 mm et 108 mm : ils se touchent en un seul point.
+- **Entraxe.** La cote de 72 mm relie les deux centres : c'est $18 + 54$, la somme des rayons.
+- **Interprétation.** La roue a trois fois plus de dents que le pignon : elle fait un tour quand le pignon en fait trois.
+
+## Exercice 2 — Le réducteur d'un convoyeur
+
+**Difficulté : 2/5**
 
 Un moteur tourne à 1450 tr/min avec un couple de 4 N·m. Il entraîne un réducteur à un étage, pignon de 17 dents et roue de 68 dents, de rendement 0,95. La roue de sortie entraîne le tapis par un tambour de diamètre 200 mm.
 
@@ -438,9 +508,9 @@ C_s = eta * i * C_e
 P_e = C_e * 2 * pi * N_e / 60
 P_s = C_s * 2 * pi * N_s / 60
 v = pi * d * N_s / 60
-print(f"i = {i:.0f} ; Ns = {N_s} tr/min ; Cs = {C_s:.1f} N·m")
-print(f"Pe = {P_e:.0f} W ; Ps = {P_s:.0f} W ; tapis : {v:.2f} m/s")
-print(f"fréquences : {N_s / 60:.2f} Hz, {N_e / 60:.1f} Hz, engrènement {N_e / 60 * Z_e:.1f} Hz")
+print(f"i = {i:.0f} ; Ns = {N_s} tr/min ; Cs = {C_s:.1f} N·m".replace(".", ","))
+print(f"Pe = {P_e:.0f} W ; Ps = {P_s:.0f} W ; tapis : {v:.2f} m/s".replace(".", ","))
+print(f"fréquences : {N_s / 60:.2f} Hz, {N_e / 60:.1f} Hz, engrènement {N_e / 60 * Z_e:.1f} Hz".replace(".", ","))
 ```
 
 ![Le spectre attendu du réducteur : trois raies, à ≈ 6,04 Hz (arbre de sortie), ≈ 24,2 Hz (arbre moteur) et ≈ 410,8 Hz (engrènement)](img/transmissions-graphe-ex1.svg)
@@ -452,7 +522,9 @@ print(f"fréquences : {N_s / 60:.2f} Hz, {N_e / 60:.1f} Hz, engrènement {N_e / 
 - **Hauteurs.** Elles dépendent de l'état de la machine et ne se calculent pas ici ; seules les **positions** sont prévues.
 - **Interprétation.** Le technicien compare ce spectre prévu au spectre mesuré : une raie qui grandit au fil des mois signale la pièce qui s'use.
 
-## Exercice 2 — Le profil d'une poignée (Bézier)
+## Exercice 3 — Le profil d'une poignée (Bézier)
+
+**Difficulté : 3/5**
 
 Le profil d'une poignée est une courbe de Bézier cubique de points de contrôle $P_0(0;0)$, $P_1(20;0)$, $P_2(20;30)$ et $P_3(50;30)$, en mm.
 
@@ -525,7 +597,7 @@ def bezier(t):
 
 for t in (0.5, 0.25):
     x, y = bezier(t)
-    print(f"B({t}) = ({x:.2f} ; {y:.2f})")
+    print(f"B({t}) = ({x:.2f} ; {y:.2f})".replace(".", ","))
 ```
 
 ![La courbe de Bézier exacte de points de contrôle P0(0;0), P1(20;0), P2(20;30), P3(50;30), avec son polygone de contrôle ; les points t = 0,25 (≈ 12,03 ; ≈ 4,69) et t = 0,5 (21,25 ; 15)](img/transmissions-graphe-ex2.svg)
@@ -536,7 +608,169 @@ for t in (0.5, 0.25):
 - **Points calculés.** $B(0{,}25) \approx (12{,}03 \,; 4{,}69)$ et $B(0{,}5) = (21{,}25 \,; 15)$ sont sur la courbe.
 - **Interprétation.** Les tangentes en $P_0$ et en $P_3$ sont horizontales, comme le prévoient $B'(0) = 3\,\overrightarrow{P_0P_1}$ et $B'(1) = 3\,\overrightarrow{P_2P_3}$.
 
-## Exercice 3 — Un pic de vibration sur une broche (exercice pivot : maintenance)
+## Exercice 4 — Un réducteur à deux étages
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un moteur tourne à 1 440 tr/min avec un couple de 10 N·m. Il entraîne un réducteur à deux étages. Le premier étage mène une roue de 68 dents par un pignon de 17 dents. Le second mène une roue de 60 dents par un pignon de 20 dents. Chaque étage a un rendement de 0,97.
+
+1. Calculer le rapport de chaque étage, puis le rapport total.
+2. Calculer la vitesse et le couple de l'arbre intermédiaire, puis de l'arbre de sortie.
+3. Calculer les puissances d'entrée et de sortie. Combien de watts le réducteur perd-il ?
+
+**Solution**
+
+1. **Rapports.** $i_1 = 68 / 17 = 4$ et $i_2 = 60 / 20 = 3$ : le rapport total vaut $i = 4 \times 3 = 12$.
+2. **Arbre intermédiaire.** Il tourne à $1\,440 / 4 = 360$ tr/min, avec un couple de $0{,}97 \times 4 \times 10 = 38{,}8$ N·m. **Sortie.** Elle tourne à $360 / 3 = 120$ tr/min, avec $0{,}97 \times 3 \times 38{,}8 \approx 112{,}9$ N·m.
+3. **Puissances.** $P_e \approx 1\,508$ W et $P_s \approx 1\,419$ W : le réducteur perd environ 89 W, qui le chauffent.
+
+::: demonstration
+
+**Données.** $N_e = 1\,440$ tr/min ; $C_e = 10$ N·m ; étage 1 : 17 dents → 68 dents ; étage 2 : 20 dents → 60 dents ; rendement $\eta = 0{,}97$ par étage.
+
+**On cherche.** Les rapports $i_1$, $i_2$ et $i$, les vitesses et couples des arbres, les puissances $P_e$ et $P_s$.
+
+**Raisonnement.** Démonstration directe : on applique la loi d'un étage deux fois de suite, la sortie du premier étage étant l'entrée du second.
+
+**Étape 1, les rapports.** Chaque rapport est un quotient de nombres de dents, et les rapports d'un train se multiplient :
+
+$$i_1 = \frac{68}{17} = 4 \qquad i_2 = \frac{60}{20} = 3 \qquad i = i_1 \times i_2 = 12$$
+
+**Étape 2, l'arbre intermédiaire.** On applique $N_s = N_e / i$ et $C_s = \eta \, i \, C_e$ au premier étage :
+
+$$N_1 = \frac{1\,440}{4} = 360 \text{ tr/min} \qquad C_1 = 0{,}97 \times 4 \times 10 = 38{,}8 \text{ N·m}$$
+
+**Étape 3, l'arbre de sortie.** Le second étage reçoit $N_1$ et $C_1$ :
+
+$$N_s = \frac{360}{3} = 120 \text{ tr/min} \qquad C_s = 0{,}97 \times 3 \times 38{,}8 \approx 112{,}9 \text{ N·m}$$
+
+**Étape 4, les puissances.** On calcule $P = C\,\omega$, avec $\omega = 2\pi N / 60$ en rad/s :
+
+$$P_e = 10 \times \frac{2\pi \times 1\,440}{60} \approx 1\,508 \text{ W} \qquad P_s = 112{,}9 \times \frac{2\pi \times 120}{60} \approx 1\,419 \text{ W}$$
+
+Contrôle : $0{,}97^2 = 0{,}9409$ et $0{,}9409 \times 1\,508 \approx 1\,419$ W. La perte vaut $1\,508 - 1\,419 = 89$ W.
+
+**Conclusion.** $i = 12$ ; l'arbre intermédiaire tourne à 360 tr/min avec 38,8 N·m, la sortie à 120 tr/min avec environ 112,9 N·m ; le réducteur perd environ 89 W.
+
+:::
+
+```python run
+from math import pi
+
+SPEED_IN = 1440      # rpm
+TORQUE_IN = 10       # N·m
+STAGES = [(17, 68), (20, 60)]  # (pinion teeth, wheel teeth)
+EFFICIENCY = 0.97    # per stage
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def power(torque, speed):
+    return torque * 2 * pi * speed / 60
+
+speed, torque, total_ratio = SPEED_IN, TORQUE_IN, 1
+for pinion, wheel in STAGES:
+    ratio = wheel / pinion
+    total_ratio *= ratio
+    speed = speed / ratio
+    torque = EFFICIENCY * ratio * torque
+    print(f"étage {pinion} → {wheel} : i = {fr(ratio, 0)}, {fr(speed, 0)} tr/min, {fr(torque)} N·m")
+p_in = power(TORQUE_IN, SPEED_IN)
+p_out = power(torque, speed)
+print(f"i = {fr(total_ratio, 0)} ; Pe ≈ {fr(p_in, 0)} W ; Ps ≈ {fr(p_out, 0)} W ; perte ≈ {fr(p_in - p_out, 0)} W")
+```
+
+![Exercice 4 : réducteur à deux étages (schéma) ; moteur 1 440 tr/min et 10 N·m ; étage 1 : 17 dents → 68 dents (i₁ = 68 / 17 = 4), arbre intermédiaire à 360 tr/min et ≈ 38,8 N·m ; étage 2 : 20 dents → 60 dents (i₂ = 60 / 20 = 3) ; sortie à 120 tr/min et ≈ 112,9 N·m ; η = 0,97² = 0,9409 ; Pe ≈ 1 508 W, Ps ≈ 1 419 W](img/transmissions-train-12.svg)
+
+**Sur le graphe.**
+
+- **Arbres.** Chaque arbre porte sa vitesse au-dessus et son couple en dessous : la vitesse baisse d'un arbre à l'autre, le couple monte.
+- **Rendement.** Les deux étages se suivent, donc les rendements se multiplient : $0{,}97^2 = 0{,}9409$.
+- **Interprétation.** La puissance baisse à peine, de 1 508 W à 1 419 W : un réducteur échange de la vitesse contre du couple, il ne crée pas d'énergie.
+
+## Exercice 5 — Deux moteurs qui battent
+
+**Difficulté : 4/5**
+
+**Énoncé.** Deux moteurs voisins sont fixés sur le même bâti. L'un tourne à 1 480 tr/min, l'autre à 1 500 tr/min. Chacun fait vibrer le bâti avec une amplitude de 1 µm, à sa fréquence de rotation.
+
+Le technicien entend un bruit qui gonfle puis s'éteint, régulièrement. On modélise la vibration du bâti, en µm, par $x(t) = \sin(2\pi f_1 t) + \sin(2\pi f_2 t)$. On rappelle la formule d'addition :
+
+$$\sin p + \sin q = 2 \sin\left(\frac{p + q}{2}\right) \cos\left(\frac{p - q}{2}\right)$$
+
+1. Calculer les fréquences $f_1$ et $f_2$ des deux moteurs, en hertz.
+2. Avec cette formule, écrire $x(t)$ sous forme d'un produit.
+3. En déduire l'amplitude maximale de la vibration et la durée entre deux silences.
+4. Ce bruit signale-t-il un défaut ?
+
+**Solution**
+
+1. **Fréquences.** $f_1 = 1\,480 / 60 \approx 24{,}67$ Hz et $f_2 = 1\,500 / 60 = 25$ Hz.
+2. **Produit.** $x(t) = 2 \sin\big(\pi (f_1 + f_2) t\big) \cos\big(\pi (f_2 - f_1) t\big)$ : une vibration rapide, vers 24,83 Hz, multipliée par une enveloppe lente.
+3. **Battement.** L'enveloppe monte jusqu'à 2 µm. Elle s'annule toutes les $1 / (f_2 - f_1) = 3$ s : c'est un **battement** de fréquence $f_2 - f_1 \approx 0{,}333$ Hz.
+4. **Diagnostic.** Non : chaque moteur vibre normalement. Les deux vibrations s'ajoutent quand elles sont en phase et s'annulent quand elles sont en opposition.
+
+::: demonstration
+
+**Données.** $N_1 = 1\,480$ tr/min ; $N_2 = 1\,500$ tr/min ; amplitude 1 µm par moteur ; $x(t) = \sin(2\pi f_1 t) + \sin(2\pi f_2 t)$.
+
+**On cherche.** $f_1$ et $f_2$, une écriture de $x(t)$ en produit, l'amplitude maximale et la durée entre deux silences.
+
+**Raisonnement.** Démonstration directe : on transforme la somme en produit, puis on lit l'enveloppe.
+
+**Étape 1, les fréquences.** Une fréquence en hertz est un nombre de tours par seconde :
+
+$$f_1 = \frac{1\,480}{60} \approx 24{,}67 \text{ Hz} \qquad f_2 = \frac{1\,500}{60} = 25 \text{ Hz}$$
+
+**Étape 2, le produit.** On pose $p = 2\pi f_1 t$ et $q = 2\pi f_2 t$. Alors $(p + q) / 2 = \pi (f_1 + f_2) t$ et $(p - q) / 2 = -\pi (f_2 - f_1) t$. Le cosinus est pair, donc :
+
+$$x(t) = 2 \cos\big(\pi (f_2 - f_1) t\big) \times \sin\big(\pi (f_1 + f_2) t\big)$$
+
+**Étape 3, l'enveloppe.** Le sinus oscille vite, à $(f_1 + f_2) / 2 \approx 24{,}83$ Hz, entre $-1$ et 1. Le facteur $E(t) = 2 \cos\big(\pi (f_2 - f_1) t\big)$ varie lentement : il fixe l'amplitude, au plus 2 µm. Il s'annule quand $\pi (f_2 - f_1) t = \pi / 2 + k\pi$ :
+
+$$t = \frac{1}{2(f_2 - f_1)} + \frac{k}{f_2 - f_1} = 1{,}5 + 3k \text{ s}$$
+
+**Étape 4, la durée entre deux silences.** Deux annulations successives sont séparées de $1 / (f_2 - f_1)$, avec $f_2 - f_1 = 20 / 60 \approx 0{,}333$ Hz :
+
+$$\frac{1}{f_2 - f_1} = \frac{60}{20} = 3 \text{ s}$$
+
+**Conclusion.** $x(t) = 2 \cos\big(\pi (f_2 - f_1) t\big) \sin\big(\pi (f_1 + f_2) t\big)$ : la vibration atteint 2 µm et s'éteint toutes les 3 s. C'est un battement, pas un défaut.
+
+:::
+
+```python run
+from math import sin, cos, pi
+
+SPEED_1, SPEED_2 = 1480, 1500   # rpm
+AMPLITUDE = 1                    # µm per motor
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+f_1, f_2 = SPEED_1 / 60, SPEED_2 / 60
+beat = f_2 - f_1
+print(f"f1 ≈ {fr(f_1)} Hz ; f2 = {fr(f_2)} Hz ; battement ≈ {fr(beat, 3)} Hz")
+print(f"silence toutes les {fr(1 / beat, 1)} s ; amplitude maximale {fr(2 * AMPLITUDE, 0)} µm")
+t = 0.37  # s, any instant
+total = AMPLITUDE * (sin(2 * pi * f_1 * t) + sin(2 * pi * f_2 * t))
+product = 2 * AMPLITUDE * cos(pi * beat * t) * sin(pi * (f_1 + f_2) * t)
+print(f"somme et produit égaux à t = {fr(t)} s : {'oui' if abs(total - product) < 1e-12 else 'non'}")
+```
+
+![Exercice 5 : vibration x(t) du bâti, en µm, sur 6 s ; l'enveloppe orange monte à 2 µm puis s'annule à t = 1,5 s et 4,5 s ; 3 s entre deux silences : c'est un battement](img/transmissions-battement.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La somme des deux vibrations, tracée à partir de sa formule : ses oscillations rapides, vers 25 Hz, forment un ruban serré.
+- **Enveloppe orange.** Les courbes $\pm 2 \cos\big(\pi (f_2 - f_1) t\big)$ encadrent le ruban : il est le plus large à 0, 3 et 6 s, nul à 1,5 et 4,5 s.
+- **Interprétation.** Le « wouah-wouah » toutes les 3 s vient de deux moteurs presque synchrones. Il disparaît si l'on arrête l'un des deux.
+
+## Exercice 6 — Un pic de vibration sur une broche
+
+**Difficulté : 4/5**
 
 **Énoncé.** Sur un centre d'usinage, la broche tourne à 6000 tr/min. Elle est entraînée par un engrenage multiplicateur : une roue de 90 dents, sur l'arbre moteur, mène un pignon de 30 dents calé sur la broche. Un accéléromètre posé sur le palier de broche montre un pic net à 500 Hz pendant l'usinage. La fraise montée a 5 dents.
 
@@ -633,6 +867,140 @@ print(f"passage des dents : {f_dents:.0f} Hz ; le pic de {f_pic} Hz vaut {f_pic 
 
 **En maintenance, on ne lit pas un pic de vibration seul : on le divise par la fréquence de rotation, et le multiple obtenu désigne la pièce qui vibre.**
 
+## Exercice 7 — Isoler un ventilateur qui fait trembler l'atelier (exercice pivot : maintenance)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un groupe moto-ventilateur aspire les fumées d'un poste de soudage. Le moteur tourne à 1 450 tr/min et entraîne le ventilateur par une courroie, d'une poulie de Ø 100 mm vers une poulie de Ø 160 mm. Les deux machines sont fixées sur un châssis.
+
+L'ensemble pèse 120 kg et repose sur quatre plots élastiques, de raideur totale $k = 1{,}2 \times 10^6$ N/m.
+
+Depuis le changement de ventilateur, le sol de l'atelier tremble. Le balourd du ventilateur secoue le châssis à la fréquence de rotation du ventilateur. On modélise le châssis par une masse $m$ sur un ressort $k$, sans amortissement. La part de la secousse transmise au sol est le **facteur d'amplification** :
+
+$$T = \frac{1}{|1 - r^2|} \qquad \text{avec } r = \frac{f}{f_0}$$
+
+Ici $f$ est la fréquence de la secousse et $f_0$ la fréquence propre du châssis sur ses plots.
+
+![Exercice 7, le groupe moto-ventilateur (schéma) : moteur à 1 450 tr/min, poulie motrice Ø 100, courroie, poulie du ventilateur Ø 160, soit 906,25 tr/min et ≈ 15,10 Hz ; châssis : 120 kg, posé sur quatre plots élastiques (plots : raideur totale k)](img/transmissions-ventilateur.svg)
+
+**Rappel.** Les [équations différentielles](../fil-1-linearite/equations-differentielles.md) du second ordre : pour $a\,y'' + c\,y = 0$, on cherche $y = e^{rt}$, et $r$ doit vérifier l'équation caractéristique $a\,r^2 + c = 0$.
+
+**Rappel.** Les [polynômes à racines complexes](polynomes-racines-complexes.md) : $r^2 = -\omega^2$, avec $\omega > 0$, a deux racines complexes conjuguées, $r = \pm i\omega$ ; les solutions réelles s'écrivent alors $A\cos(\omega t) + B\sin(\omega t)$.
+
+1. Calculer la vitesse du ventilateur, puis les fréquences de rotation du moteur et du ventilateur, en hertz.
+2. Le mouvement libre du châssis vérifie $m\,x'' + k\,x = 0$. Résoudre l'équation caractéristique et en déduire la pulsation propre $\omega_0$ et la fréquence propre $f_0$.
+3. Calculer $r$ et $T$ pour le ventilateur, puis pour le moteur. Expliquer le tremblement.
+4. Les plots isolent quand $T < 1$, c'est-à-dire quand $r > \sqrt{2}$. Quelle raideur totale maximale faut-il pour isoler les deux machines ?
+5. Le fournisseur propose des plots de 125 000 N/m chacun. Vérifier qu'ils conviennent.
+
+**Solution**
+
+1. **Fréquences.** Le ventilateur tourne à $1\,450 \times 100 / 160 = 906{,}25$ tr/min. Le moteur tourne à $1\,450 / 60 \approx 24{,}17$ Hz, le ventilateur à $906{,}25 / 60 \approx 15{,}10$ Hz.
+2. **Fréquence propre.** $m\,r^2 + k = 0$ donne $r = \pm i\,\omega_0$, avec $\omega_0 = \sqrt{k / m} = 100$ rad/s, d'où $f_0 \approx 15{,}92$ Hz.
+3. **Amplification.** Pour le ventilateur, $r \approx 0{,}949$ et $T \approx 10{,}06$ : la secousse arrive au sol multipliée par 10, car le ventilateur tourne presque à la fréquence propre. Pour le moteur, $r \approx 1{,}518$ et $T \approx 0{,}77$.
+4. **Raideur maximale.** La fréquence la plus basse, celle du ventilateur, impose $f_0 \leq 15{,}10 / \sqrt{2} \approx 10{,}68$ Hz, soit $k \leq 540\,387$ N/m, environ 540 kN/m.
+5. **Plots proposés.** Quatre plots de 125 000 N/m donnent $k = 500\,000$ N/m, sous la limite. Alors $f_0 \approx 10{,}27$ Hz ; pour le ventilateur, $r \approx 1{,}470$ et $T \approx 0{,}86$ ; pour le moteur, $r \approx 2{,}352$ et $T \approx 0{,}22$.
+
+::: demonstration
+
+**Données.** Moteur à $N_m = 1\,450$ tr/min ; poulies de Ø 100 mm et Ø 160 mm ; masse $m = 120$ kg ; raideur actuelle $k = 1{,}2 \times 10^6$ N/m ; facteur $T = 1 / |1 - r^2|$, avec $r = f / f_0$.
+
+**On cherche.** Les fréquences d'excitation, la fréquence propre $f_0$, les facteurs $T$, la raideur maximale qui isole, puis le contrôle des plots proposés.
+
+**Raisonnement.** Démonstration directe : équation caractéristique d'un oscillateur, puis comparaison des fréquences d'excitation à la fréquence propre.
+
+**Étape 1, les fréquences d'excitation.** La courroie ne glisse pas : les vitesses de rotation sont inversement proportionnelles aux diamètres.
+
+$$N_v = 1\,450 \times \frac{100}{160} = 906{,}25 \text{ tr/min}$$
+
+On divise par 60 pour passer en hertz :
+
+$$f_m = \frac{1\,450}{60} \approx 24{,}17 \text{ Hz} \qquad f_v = \frac{906{,}25}{60} \approx 15{,}10 \text{ Hz}$$
+
+**Étape 2, la fréquence propre.** On cherche $x = e^{rt}$ dans $m\,x'' + k\,x = 0$. On obtient $(m\,r^2 + k)\,e^{rt} = 0$, et l'exponentielle ne s'annule pas :
+
+$$m\,r^2 + k = 0$$
+
+On divise par $m$, qui n'est pas nul :
+
+$$r^2 = -\frac{k}{m}$$
+
+Un nombre négatif a deux racines carrées complexes conjuguées :
+
+$$r = \pm i\,\omega_0 \quad \text{avec } \omega_0 = \sqrt{\frac{k}{m}}$$
+
+Les solutions réelles sont $x(t) = A\cos(\omega_0 t) + B\sin(\omega_0 t)$ : le châssis oscille à la pulsation $\omega_0$. Application numérique :
+
+$$\omega_0 = \sqrt{\frac{1{,}2 \times 10^6}{120}} = \sqrt{10\,000} = 100 \text{ rad/s} \qquad f_0 = \frac{\omega_0}{2\pi} \approx 15{,}92 \text{ Hz}$$
+
+**Étape 3, les facteurs d'amplification.** Pour le ventilateur, $r = 15{,}10 / 15{,}92 \approx 0{,}949$ :
+
+$$T_v = \frac{1}{|1 - 0{,}949^2|} \approx 10{,}06$$
+
+Pour le moteur, $r = 24{,}17 / 15{,}92 \approx 1{,}518$ et $T_m = 1 / |1 - 1{,}518^2| \approx 0{,}77$. Le ventilateur excite le châssis presque à sa fréquence propre : c'est une quasi-résonance.
+
+**Étape 4, la raideur maximale.** Il faut $r > \sqrt{2}$ pour chaque machine, soit $f_0 < f / \sqrt{2}$. La condition la plus sévère vient de la plus petite fréquence, $f_v$ :
+
+$$f_0 \leq \frac{15{,}10}{\sqrt{2}} \approx 10{,}68 \text{ Hz}$$
+
+Or $f_0 = \sqrt{k / m} / (2\pi)$, donc $k = m\,(2\pi f_0)^2$, qui croît avec $f_0$ :
+
+$$k \leq 120 \times (2\pi \times 10{,}68)^2 \approx 540\,387 \text{ N/m}$$
+
+**Étape 5, les plots proposés.** Quatre plots en parallèle additionnent leurs raideurs : $k = 4 \times 125\,000 = 500\,000$ N/m, sous la limite.
+
+$$\omega_0 = \sqrt{\frac{500\,000}{120}} \approx 64{,}55 \text{ rad/s} \qquad f_0 \approx 10{,}27 \text{ Hz}$$
+
+Pour le ventilateur, $r \approx 1{,}470$ et $T_v \approx 0{,}86$ ; pour le moteur, $r \approx 2{,}352$ et $T_m \approx 0{,}22$. Les deux facteurs sont inférieurs à 1.
+
+**Conclusion.** Les plots actuels placent la fréquence propre à 15,92 Hz, tout près des 15,10 Hz du ventilateur : la secousse est amplifiée environ 10 fois. Une raideur totale d'au plus 540 kN/m isole les deux machines ; les plots de 500 kN/m au total conviennent.
+
+:::
+
+```python run
+from math import sqrt, pi
+
+MASS = 120                     # kg
+SPEED_MOTOR = 1450             # rpm
+PULLEY_MOTOR, PULLEY_FAN = 100, 160  # mm
+STIFFNESS_NOW = 1.2e6          # N/m, total
+STIFFNESS_NEW = 4 * 125_000    # N/m, four mounts
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def natural_frequency(stiffness):
+    return sqrt(stiffness / MASS) / (2 * pi)
+
+
+def amplification(f, f_0):
+    return 1 / abs(1 - (f / f_0) ** 2)
+
+speed_fan = SPEED_MOTOR * PULLEY_MOTOR / PULLEY_FAN
+f_motor, f_fan = SPEED_MOTOR / 60, speed_fan / 60
+print(f"ventilateur : {fr(speed_fan)} tr/min ; moteur {fr(f_motor)} Hz, ventilateur {fr(f_fan)} Hz")
+for name, k in (("plots actuels", STIFFNESS_NOW), ("plots proposés", STIFFNESS_NEW)):
+    f_0 = natural_frequency(k)
+    t_fan, t_motor = amplification(f_fan, f_0), amplification(f_motor, f_0)
+    isolated = t_fan < 1 and t_motor < 1
+    print(f"{name} : f0 ≈ {fr(f_0)} Hz ; T ventilateur ≈ {fr(t_fan)} ; T moteur ≈ {fr(t_motor)} ; isolation : {'oui' if isolated else 'non'}")
+k_max = MASS * (2 * pi * f_fan / sqrt(2)) ** 2
+print(f"raideur maximale ≈ {fr(k_max, 0)} N/m")
+```
+
+![Exercice 7 : facteur d'amplification T = 1 / |1 − r²| en fonction de r = f / f₀ ; la courbe tend vers l'infini à la résonance r = 1 ; T vaut 1 pour r = 0 ; zone rouge : amplification ; zone verte, isolation : r > √2 ; plots actuels : T ≈ 10,06 ; plots proposés : ventilateur : T ≈ 0,86 et moteur : T ≈ 0,22](img/transmissions-ventilateur-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Le facteur $T$, tracé à partir de sa formule : il vaut 1 au repos, explose à la résonance $r = 1$, puis passe sous 1 après $r = \sqrt{2}$.
+- **Point rouge.** Les plots actuels : le ventilateur est à $r \approx 0{,}949$, sur le flanc de la résonance, avec $T \approx 10{,}06$.
+- **Points verts.** Les plots proposés : le ventilateur ($T \approx 0{,}86$) et le moteur ($T \approx 0{,}22$) sont dans la zone verte.
+- **Interprétation.** Des plots plus souples font baisser la fréquence propre loin sous les fréquences des machines : le châssis ne suit plus la secousse.
+
+**Décision : on remplace les plots par quatre plots de 125 000 N/m, soit 500 kN/m au total, sous la limite de 540 kN/m ; la secousse du ventilateur transmise au sol passe d'environ 10 fois à 0,86 fois sa valeur.**
+
 # Ce qu'il faut retenir
 
 - Un engrenage est une poulie qui ne glisse pas ; on compte les dents :
@@ -653,13 +1021,16 @@ print(f"passage des dents : {f_dents:.0f} Hz ; le pic de {f_pic} Hz vaut {f_pic 
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer un rapport de réduction | $i = Z_s / Z_e$ | Exemple travaillé |
-| Calculer un train d'engrenages | $i = i_1 \times i_2$ | Exemple travaillé |
-| Calculer un couple de sortie | $C_s = \eta \, i \, C_e$, vérifier par $P = C\omega$ | Exemple travaillé, exercice 1 |
-| Vitesse d'un tapis sur tambour | $v = \pi d N / 60$ | Exercice 1 |
-| Prévoir les raies d'un spectre | $f_{\text{rot}} = N/60$, $f_{\text{eng}} = NZ/60$ | Exercices 1 et 3 |
-| Identifier l'origine d'un pic | pic / $f_{\text{rot}}$ = nombre d'événements par tour | Exercice 3 |
-| Calculer un point d'une courbe de Bézier | poids $(1-t)^3$, $3(1-t)^2t$, $3(1-t)t^2$, $t^3$ | Exercice 2 |
+| Calculer un rapport de réduction | $i = Z_s / Z_e$ | Exemple travaillé, exercice 1 |
+| Calculer un entraxe | $a = (d_e + d_s)/2$, avec $d = m\,Z$ | Exercice 1 |
+| Calculer un train d'engrenages | $i = i_1 \times i_2$ | Exemple travaillé, exercice 4 |
+| Calculer un couple de sortie | $C_s = \eta \, i \, C_e$, vérifier par $P = C\omega$ | Exemple travaillé, exercices 2 et 4 |
+| Vitesse d'un tapis sur tambour | $v = \pi d N / 60$ | Exercice 2 |
+| Prévoir les raies d'un spectre | $f_{\text{rot}} = N/60$, $f_{\text{eng}} = NZ/60$ | Exercices 2 et 6 |
+| Identifier l'origine d'un pic | pic / $f_{\text{rot}}$ = nombre d'événements par tour | Exercice 6 |
+| Reconnaître un battement | $\sin p + \sin q$ en produit, silence toutes les $1/(f_2 - f_1)$ | Exercice 5 |
+| Isoler une machine sur plots | $f_0 = \sqrt{k/m}/(2\pi)$, isolation si $f/f_0 > \sqrt{2}$ | Exercice 7 |
+| Calculer un point d'une courbe de Bézier | poids $(1-t)^3$, $3(1-t)^2t$, $3(1-t)t^2$, $t^3$ | Exercice 3 |
 
 # Ressources et liens
 

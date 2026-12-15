@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : réducteur à deux étages (schéma) ; moteur 1 440 tr/min et 10 N·m ; étage 1 : 17 dents → 68 dents (i₁ = 4), arbre intermédiaire à 360 tr/min ; étage 2 : 20 dents → 60 dents (i₂ = 3) ; sortie à 120 tr/min et ≈ 112,9 N·m ; rendement 0,97 par étage, soit 0,9409</title>
+<rect x="1" y="1" width="818" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="40" y="170" width="90" height="70" rx="8" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="85.0" y="210.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">moteur</text>
+<line x1="130.0" y1="205.0" x2="250.0" y2="205.0" stroke="#1f2937" stroke-width="5"/>
+<rect x="250" y="185" width="30" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="250" y="225" width="30" height="160" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<line x1="280.0" y1="305.0" x2="470.0" y2="305.0" stroke="#1f2937" stroke-width="5"/>
+<rect x="440" y="285" width="30" height="40" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="440" y="105" width="30" height="180" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<line x1="470.0" y1="195.0" x2="640.0" y2="195.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="265.0" y="175.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">17</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="232.0" y="330.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">68</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455.0" y="345.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">20</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="422.0" y="150.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">60</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="195.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">1 440 tr/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="225.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">10 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="295.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">360 tr/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="325.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">≈ 38,8 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="185.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">120 tr/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="215.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">≈ 112,9 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="265.0" y="405.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">i₁ = 68 / 17 = 4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455.0" y="405.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">i₂ = 60 / 20 = 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="120.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">i = 4 × 3 = 12</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="150.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">η = 0,97² = 0,9409</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="190.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Pe ≈ 1 508 W</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="215.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">Ps ≈ 1 419 W</text>
+</svg>

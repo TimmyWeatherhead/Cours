@@ -220,7 +220,76 @@ On retrouve bien la valeur de la force.
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Largeur d'une fraisure
+## Exercice 1 — Hauteur atteinte par une échelle
+
+**Difficulté : 1/5**
+
+Une échelle de 3 m est appuyée contre un mur vertical. Elle fait un angle de 70° avec le sol horizontal. À quelle hauteur arrive-t-elle sur le mur ? À quelle distance du mur se trouve son pied ?
+
+**Solution**
+
+L'échelle, le mur et le sol forment un triangle rectangle ; l'échelle en est l'hypoténuse.
+
+1. **Hauteur.** La hauteur est le côté **opposé** à l'angle de 70° : on utilise le sinus.
+
+   $$h = 3 \times \sin 70° \approx 3 \times 0{,}940 \approx 2{,}82 \text{ m}$$
+
+2. **Distance au mur.** La distance est le côté **adjacent** à l'angle de 70° : on utilise le cosinus.
+
+   $$d = 3 \times \cos 70° \approx 3 \times 0{,}342 \approx 1{,}03 \text{ m}$$
+
+::: demonstration
+
+**Données.** Triangle rectangle au pied du mur ; hypoténuse (l'échelle) $L = 3$ m ; angle avec le sol $\alpha = 70°$.
+
+**On cherche.** La hauteur $h$ atteinte sur le mur et la distance $d$ du pied au mur.
+
+**Raisonnement.** Démonstration directe : on nomme les côtés pour l'angle de 70°, puis on applique le sinus et le cosinus.
+
+**Étape 1, la hauteur.** $h$ est le côté opposé à $\alpha$, donc :
+
+$$\sin\alpha = \frac{h}{L}$$
+
+On multiplie les deux membres par $L$ :
+
+$$h = L \times \sin\alpha = 3 \times \sin 70° \approx 2{,}82 \text{ m}$$
+
+**Étape 2, la distance.** $d$ est le côté adjacent à $\alpha$, donc $d = L \times \cos\alpha$. Application numérique :
+
+$$d = 3 \times \cos 70° \approx 1{,}03 \text{ m}$$
+
+**Conclusion.** L'échelle arrive à environ 2,82 m de haut, et son pied est à environ 1,03 m du mur.
+
+:::
+
+```python run
+from math import sin, cos, radians
+
+LADDER = 3     # m, length of the ladder
+ANGLE = 70     # degrees, angle with the floor
+
+
+def fr(value):
+    return f"{value:.2f}".replace(".", ",")
+
+height = LADDER * sin(radians(ANGLE))
+distance = LADDER * cos(radians(ANGLE))
+print(f"hauteur atteinte : {fr(height)} m")
+print(f"distance du pied au mur : {fr(distance)} m")
+```
+
+![Exercice 1 : échelle de 3 m appuyée contre un mur vertical, à l'échelle, inclinée de 70° sur le sol ; hauteur atteinte 3 × sin 70° ≈ 2,82 m (côté opposé) ; pied à 3 × cos 70° ≈ 1,03 m du mur (côté adjacent)](img/trigo-triangle-echelle.svg)
+
+**Sur le graphe.**
+
+- **Hypoténuse.** L'échelle (bleu), en face de l'angle droit marqué au pied du mur.
+- **Côté opposé.** La hauteur sur le mur (orange), 2,82 m.
+- **Côté adjacent.** La distance au sol (vert), 1,03 m : elle touche l'angle de 70°.
+- **Interprétation.** Plus l'échelle est droite, plus elle monte haut, mais plus elle risque de basculer : l'angle de 70° est un compromis courant.
+
+## Exercice 2 — Largeur d'une fraisure
+
+**Difficulté : 2/5**
 
 Une fraisure est le logement conique d'une vis à tête fraisée. Son demi-angle mesure 45° et sa profondeur 3 mm. De combien s'élargit-elle de chaque côté, à la surface ? Même question avec un demi-angle de 30°.
 
@@ -282,7 +351,7 @@ from math import tan, radians
 p = 3  # profondeur, en mm
 for alpha in (45, 30):
     e = p * tan(radians(alpha))  # Python calcule en radians
-    print(f"demi-angle {alpha}° : élargissement {e:.2f} mm")
+    print(f"demi-angle {alpha}° : élargissement {e:.2f} mm".replace(".", ","))
 ```
 
 ![1. Coupe d'une fraisure de profondeur 3 mm et de demi-angle α : l'élargissement est le côté opposé. 2. La courbe de l'élargissement 3 tan α pour α de 0° à 60° : 1,73 mm à 30°, 3 mm à 45°, 5,2 mm à 60°](img/trigo-triangle-graphe-ex1.svg)
@@ -293,7 +362,9 @@ for alpha in (45, 30):
 - **Lectures.** $3 \times \tan 30° \approx 1{,}73$ mm ; $3 \times \tan 45° = 3$ mm ; $3 \times \tan 60° \approx 3 \times 1{,}732 \approx 5{,}2$ mm.
 - **Interprétation.** La tangente augmente très vite quand l'angle se rapproche de 90° : une fraisure très ouverte devient très large.
 
-## Exercice 2 — Angle d'une rampe de chargement
+## Exercice 3 — Angle d'une rampe de chargement
+
+**Difficulté : 3/5**
 
 Une rampe permet de monter un chariot sur un quai de 1,2 m de haut. Elle commence à 4 m du quai, mesurés à l'horizontale.
 
@@ -363,7 +434,8 @@ from math import atan, degrees, sqrt
 h, d = 1.2, 4  # hauteur et avancée, en m
 alpha = degrees(atan(h / d))
 L = sqrt(d**2 + h**2)
-print(f"angle : {alpha:.1f}° ; longueur : {L:.2f} m ; convient : {alpha < 20}")
+verdict = "oui" if alpha < 20 else "non"
+print(f"angle : {alpha:.1f}° ; longueur : {L:.2f} m".replace(".", ",") + f" ; convient : {verdict}")
 ```
 
 ![La courbe de la pente tan α pour α de 0° à 30° : la pente 0,3 correspond à 16,7°, et l'angle limite 20° à une pente de 0,36](img/trigo-triangle-graphe-ex2.svg)
@@ -375,7 +447,198 @@ print(f"angle : {alpha:.1f}° ; longueur : {L:.2f} m ; convient : {alpha < 20}")
 - **Limite des chariots.** $\tan 20° \approx 0{,}36 > 0{,}3$ : elle est plus à droite.
 - **Interprétation.** $16{,}7° < 20°$ : il reste de la marge.
 
-## Exercice 3 — Retenir un chariot sur un banc incliné (exercice pivot : conception)
+## Exercice 4 — Mesurer la hauteur d'un silo
+
+**Difficulté : 3/5**
+
+Pour vérifier la hauteur d'un silo, un technicien se place à 25 m de sa paroi, sur un sol horizontal. Son œil est à 1,6 m du sol. Avec un clinomètre (un rapporteur à viseur), il voit le sommet du silo sous un angle de 38° au-dessus de l'horizontale.
+
+1. Calculer la hauteur du silo, arrondie au centimètre.
+2. Un collègue fait la même visée à 40 m du silo. Quel angle doit-il lire ?
+
+**Solution**
+
+1. **Hauteur.** Le triangle rectangle part de l'œil : le côté adjacent à l'angle de 38° est la distance horizontale, 25 m ; le côté opposé est la partie du silo au-dessus de l'œil. On utilise la tangente :
+
+   $$25 \times \tan 38° \approx 25 \times 0{,}7813 \approx 19{,}53 \text{ m}$$
+
+   On ajoute la hauteur de l'œil : $1{,}6 + 19{,}53 \approx 21{,}13$ m.
+
+2. **À 40 m.** La partie au-dessus de l'œil ne change pas, 19,53 m ; le côté adjacent devient 40 m :
+
+   $$\tan\beta \approx \frac{19{,}53}{40} \approx 0{,}488$$
+
+   À la calculatrice (touche Arctan), $\beta \approx 26{,}0°$.
+
+::: demonstration
+
+**Données.** Distance horizontale $D = 25$ m ; hauteur de l'œil $e = 1{,}6$ m ; angle de visée $\alpha = 38°$ ; seconde distance $D' = 40$ m.
+
+**On cherche.** La hauteur $H$ du silo, puis l'angle $\beta$ lu à 40 m.
+
+**Raisonnement.** Démonstration directe : la tangente dans le triangle rectangle de visée, puis l'Arctan.
+
+**Étape 1, le triangle de visée.** L'horizontale de l'œil est perpendiculaire à la paroi verticale. Le triangle formé par l'œil, le pied de cette horizontale sur la paroi et le sommet est donc rectangle. Pour l'angle $\alpha$, $D$ est le côté adjacent et la partie $u$ du silo au-dessus de l'œil est le côté opposé :
+
+$$\tan\alpha = \frac{u}{D}$$
+
+On multiplie les deux membres par $D$ :
+
+$$u = D \times \tan\alpha = 25 \times \tan 38° \approx 19{,}53 \text{ m}$$
+
+**Étape 2, la hauteur du silo.** L'œil est à 1,6 m du sol, donc on ajoute cette hauteur :
+
+$$H = e + u \approx 1{,}6 + 19{,}53 \approx 21{,}13 \text{ m}$$
+
+**Étape 3, l'angle à 40 m.** Dans le nouveau triangle de visée, le côté opposé vaut toujours $u$ et le côté adjacent vaut $D'$ :
+
+$$\tan\beta = \frac{u}{D'}$$
+
+Application numérique :
+
+$$\tan\beta \approx \frac{19{,}53}{40} \approx 0{,}488$$
+
+La touche Arctan donne $\beta \approx 26{,}0°$.
+
+**Conclusion.** Le silo mesure environ 21,13 m ; à 40 m, le collègue doit lire un angle d'environ 26,0°.
+
+:::
+
+```python run
+from math import tan, atan, radians, degrees
+
+DISTANCE = 25        # m, horizontal distance to the silo
+EYE = 1.6            # m, height of the eye
+SIGHT_ANGLE = 38     # degrees, read on the clinometer
+FAR_DISTANCE = 40    # m, second position
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+above_eye = DISTANCE * tan(radians(SIGHT_ANGLE))
+height = EYE + above_eye
+far_angle = degrees(atan(above_eye / FAR_DISTANCE))
+print(f"partie au-dessus de l'œil : {fr(above_eye)} m ; hauteur du silo : {fr(height)} m")
+print(f"angle à lire à {FAR_DISTANCE} m : {fr(far_angle, 1)}°")
+```
+
+![Exercice 4 : mesure de la hauteur d'un silo, à l'échelle ; l'œil de l'opérateur est à 1,6 m du sol, à 25 m du silo ; il voit le sommet sous un angle de 38° ; partie au-dessus de l'œil 25 × tan 38° ≈ 19,53 m ; hauteur du silo ≈ 21,13 m](img/trigo-triangle-silo.svg)
+
+**Sur le graphe.**
+
+- **Triangle de visée.** Il part de l'œil, à 1,6 m du sol ; son angle droit est sur la paroi du silo.
+- **Côté adjacent.** L'horizontale de 25 m (tirets verts).
+- **Côté opposé.** La partie du silo au-dessus de l'œil (orange), 19,53 m.
+- **Interprétation.** L'oubli le plus courant est la hauteur de l'œil : sans elle, on trouverait 19,53 m au lieu de 21,13 m.
+
+## Exercice 5 — Installer un convoyeur incliné
+
+**Difficulté : 4/5**
+
+Un convoyeur à bande droit doit monter des cartons du sol jusqu'à une mezzanine, 2,5 m plus haut. Au-delà de 18° d'inclinaison, les cartons glissent sur la bande. Au sol, on dispose de 7 m de place, mesurés à l'horizontale.
+
+1. Avec 7 m d'avancée, quel serait l'angle du convoyeur ? Convient-il ?
+2. Quelle avancée faut-il au minimum pour respecter 18° ? Quelle est alors la longueur de la bande ?
+3. Avec 7 m d'avancée et 18°, à quelle hauteur maximale pourrait-on monter ?
+
+**Solution**
+
+1. **Angle avec 7 m.** On connaît le côté opposé (2,5 m) et le côté adjacent (7 m) :
+
+   $$\tan\alpha = \frac{2{,}5}{7} \approx 0{,}357$$
+
+   La touche Arctan donne $\alpha \approx 19{,}7°$, plus que 18° : les cartons glisseraient.
+
+2. **Avancée minimale.** À 18°, la hauteur reste le côté opposé. On isole le côté adjacent :
+
+   $$d = \frac{2{,}5}{\tan 18°} \approx \frac{2{,}5}{0{,}3249} \approx 7{,}69 \text{ m}$$
+
+   La bande est l'hypoténuse, donc on divise la hauteur par le sinus :
+
+   $$L = \frac{2{,}5}{\sin 18°} \approx \frac{2{,}5}{0{,}3090} \approx 8{,}09 \text{ m}$$
+
+3. **Hauteur maximale.** Avec 7 m et 18° : $7 \times \tan 18° \approx 7 \times 0{,}3249 \approx 2{,}27$ m, moins que les 2,5 m demandés.
+
+   Il faut donc libérer environ 0,69 m de place au sol, ou bien monter en deux tronçons.
+
+::: demonstration
+
+**Données.** Hauteur à monter $h = 2{,}5$ m ; place au sol $D = 7$ m ; angle maximal $\alpha_{\max} = 18°$.
+
+**On cherche.** L'angle avec 7 m d'avancée, l'avancée $d$ et la longueur $L$ à 18°, puis la hauteur maximale avec 7 m.
+
+**Raisonnement.** Démonstration directe : dans le triangle rectangle du convoyeur, la tangente relie hauteur et avancée, le sinus relie hauteur et longueur de bande.
+
+**Étape 1, l'angle avec 7 m.** La hauteur est le côté opposé à $\alpha$ et l'avancée le côté adjacent :
+
+$$\tan\alpha = \frac{h}{D}$$
+
+On remplace par les longueurs de l'énoncé :
+
+$$\tan\alpha = \frac{2{,}5}{7} \approx 0{,}357$$
+
+La touche Arctan donne $\alpha \approx 19{,}7°$. Or $19{,}7° > 18°$ : cette installation ne convient pas.
+
+**Étape 2, l'avancée minimale.** À l'angle $\alpha_{\max}$, on part de la même égalité, puis on isole $d$ :
+
+$$\tan\alpha_{\max} = \frac{h}{d} \qquad \text{donc} \qquad d = \frac{h}{\tan\alpha_{\max}}$$
+
+Application numérique :
+
+$$d = \frac{2{,}5}{\tan 18°} \approx 7{,}69 \text{ m}$$
+
+**Étape 3, la longueur de bande.** La bande est l'hypoténuse et $h$ le côté opposé, donc :
+
+$$\sin\alpha_{\max} = \frac{h}{L} \qquad \text{donc} \qquad L = \frac{h}{\sin\alpha_{\max}}$$
+
+On remplace par les valeurs :
+
+$$L = \frac{2{,}5}{\sin 18°} \approx 8{,}09 \text{ m}$$
+
+Contrôle par le théorème de Pythagore : $7{,}69^2 + 2{,}5^2 \approx 59{,}14 + 6{,}25 = 65{,}39$ et $8{,}09^2 \approx 65{,}45$, égalité à l'arrondi près.
+
+**Étape 4, la hauteur maximale.** Avec $D = 7$ m et $\alpha_{\max} = 18°$, le côté opposé vaut $D \times \tan\alpha_{\max}$ :
+
+$$7 \times \tan 18° \approx 2{,}27 \text{ m}$$
+
+**Conclusion.** Avec 7 m, le convoyeur serait incliné de 19,7° : trop raide. Pour 18°, il faut 7,69 m au sol et une bande de 8,09 m ; dans 7 m, on ne monte qu'à 2,27 m.
+
+:::
+
+```python run
+from math import tan, sin, atan, radians, degrees
+
+HEIGHT = 2.5       # m, height of the mezzanine
+FLOOR = 7          # m, available horizontal length
+MAX_ANGLE = 18     # degrees, beyond it the boxes slide
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+angle_7m = degrees(atan(HEIGHT / FLOOR))
+print(f"angle avec {FLOOR} m : {fr(angle_7m, 1)}° ; convient : {'oui' if angle_7m <= MAX_ANGLE else 'non'}")
+floor_needed = HEIGHT / tan(radians(MAX_ANGLE))
+belt = HEIGHT / sin(radians(MAX_ANGLE))
+print(f"à {MAX_ANGLE}° : avancée {fr(floor_needed)} m ; bande {fr(belt)} m")
+max_height = FLOOR * tan(radians(MAX_ANGLE))
+print(f"hauteur maximale avec {FLOOR} m : {fr(max_height)} m")
+```
+
+![Exercice 5 : avancée au sol nécessaire, 2,5 / tan α, pour monter des pièces de 2,5 m, quand l'angle α du convoyeur va de 10° à 30° ; la place disponible est de 7 m (ligne verte) ; à l'angle maximal de 18°, il faut 7,69 m ; avec 7 m, l'angle serait de 19,7°](img/trigo-triangle-convoyeur.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** L'avancée $2{,}5 / \tan\alpha$ diminue quand l'angle augmente : un convoyeur plus raide prend moins de place.
+- **Zone verte.** Les angles permis, jusqu'à 18° (ligne violette).
+- **Point orange.** À 18°, il faut 7,69 m, au-dessus de la ligne verte des 7 m disponibles.
+- **Point rouge.** La courbe coupe la ligne des 7 m en 19,7°, hors de la zone permise.
+- **Interprétation.** Aucun point de la courbe n'est à la fois dans la zone verte et sous les 7 m : un seul tronçon droit ne peut pas convenir.
+
+## Exercice 6 — Retenir un chariot sur un banc incliné
+
+**Difficulté : 4/5**
 
 **Énoncé.** Un banc d'essai est incliné de 20° sur l'horizontale. Un chariot de poids 200 N (force verticale) y est retenu par un vérin **parallèle au plan incliné**. Les roulements du chariot reprennent la part du poids perpendiculaire au plan.
 
@@ -454,7 +717,7 @@ P = 200  # poids du chariot, en N
 F_verin = P * sin(radians(20))
 F_roulements = P * cos(radians(20))
 alpha_limite = degrees(asin(100 / P))
-print(f"vérin : {F_verin:.1f} N ; roulements : {F_roulements:.1f} N")
+print(f"vérin : {F_verin:.1f} N ; roulements : {F_roulements:.1f} N".replace(".", ","))
 print(f"angle limite pour un vérin de 100 N : {alpha_limite:.0f}°")
 ```
 
@@ -468,6 +731,121 @@ print(f"angle limite pour un vérin de 100 N : {alpha_limite:.0f}°")
 - **Interprétation.** Tant que la courbe orange reste sous la ligne violette, le vérin tient.
 
 **Le vérin se choisit avec le sinus, les roulements avec le cosinus** : partager la force en deux donne les deux cahiers des charges.
+
+## Exercice 7 — Tracer et découper les parois d'une trémie (exercice pivot : fabrication)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une trémie distribue des granulés de plastique à une presse à injecter. Elle est faite de deux parois en tôle inclinées, fermées par deux flasques verticaux : sa coupe est un trapèze isocèle. L'ouverture du haut mesure 1,2 m, la sortie du bas 0,3 m, et la hauteur 0,9 m.
+
+Les granulés ne s'écoulent bien que si chaque paroi fait **au moins 60°** avec l'horizontale. Un capteur de niveau bas $C$ doit être percé dans une paroi, à l'endroit où la largeur intérieure de la trémie vaut 0,6 m.
+
+![Exercice 7, la trémie (coupe à l'échelle) : ouverture du haut 1,2 m, sortie 0,3 m, hauteur 0,9 m ; chaque paroi avance de 0,45 m ; angle α de la paroi avec l'horizontale ; les parois prolongées (tirets) se coupent en S, 0,3 m sous la sortie ; le capteur de niveau C est là où la largeur vaut 0,6 m, 0,3 m au-dessus de la sortie](img/trigo-triangle-tremie.svg)
+
+**Rappel.** Le [théorème de Pythagore](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md) : dans un triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés.
+
+**Rappel.** Le [théorème de Thalès](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md) : deux droites parallèles qui coupent les côtés d'un triangle découpent un triangle réduit, dont les côtés sont proportionnels à ceux du grand triangle.
+
+1. Calculer l'angle $\alpha$ d'une paroi avec l'horizontale. Les granulés s'écoulent-ils ?
+2. Calculer la longueur d'une paroi, du bord bas au bord haut, pour la découpe de la tôle.
+3. Les parois prolongées se coupent en un point $S$. Avec le théorème de Thalès, calculer la distance de $S$ à la sortie, puis la hauteur du capteur au-dessus de la sortie.
+4. À quelle distance du bord bas, **mesurée le long de la tôle**, faut-il percer le trou du capteur ?
+
+**Solution**
+
+1. **Angle.** Chaque paroi avance de $(1{,}2 - 0{,}3) / 2 = 0{,}45$ m pour une hauteur de 0,9 m. Dans le triangle rectangle sous la paroi, $\tan\alpha = 0{,}9 / 0{,}45 = 2$, d'où $\alpha \approx 63{,}4°$. C'est plus que 60° : les granulés s'écoulent.
+2. **Longueur de paroi.** D'après le théorème de Pythagore, $\sqrt{0{,}9^2 + 0{,}45^2} = \sqrt{1{,}0125} \approx 1{,}006$ m, soit 1 006 mm.
+3. **Point $S$ et capteur.** Les largeurs horizontales sont parallèles. Le théorème de Thalès dans le triangle de sommet $S$ donne $s / (s + 0{,}9) = 0{,}3 / 1{,}2$, d'où $s = 0{,}3$ m. La largeur 0,6 m est la moitié de 1,2 m : elle se trouve à mi-distance de $S$, soit à 0,6 m de $S$, donc 0,3 m au-dessus de la sortie.
+4. **Perçage.** Le long de la tôle, la hauteur 0,3 m correspond à $0{,}3 / \sin\alpha \approx 0{,}335$ m : on perce à 335 mm du bord bas.
+
+::: demonstration
+
+**Données.** Ouverture $B = 1{,}2$ m ; sortie $b = 0{,}3$ m ; hauteur $H = 0{,}9$ m ; angle minimal 60° ; largeur au capteur $\ell = 0{,}6$ m.
+
+**On cherche.** L'angle $\alpha$, la longueur $p$ de la paroi, la distance $s$ de $S$ à la sortie, la hauteur $h_C$ du capteur et la distance $c$ du perçage le long de la tôle.
+
+**Raisonnement.** Démonstration directe : la tangente donne l'angle, le théorème de Pythagore la longueur de paroi, le théorème de Thalès la position du capteur, le sinus le report sur la tôle.
+
+**Étape 1, l'avancée d'une paroi.** La trémie est symétrique, donc chaque paroi avance de la moitié de la différence des largeurs :
+
+$$a = \frac{B - b}{2} = \frac{1{,}2 - 0{,}3}{2} = 0{,}45 \text{ m}$$
+
+**Étape 2, l'angle.** Sous la paroi, le triangle rectangle a pour côté opposé à $\alpha$ la hauteur $H$ et pour côté adjacent l'avancée $a$ :
+
+$$\tan\alpha = \frac{H}{a} = \frac{0{,}9}{0{,}45} = 2$$
+
+La touche Arctan donne $\alpha \approx 63{,}4°$. Or $63{,}4° \geq 60°$ : les granulés s'écoulent.
+
+**Étape 3, la longueur de paroi.** La paroi est l'hypoténuse de ce triangle. D'après le théorème de Pythagore :
+
+$$p^2 = H^2 + a^2 = 0{,}81 + 0{,}2025 = 1{,}0125$$
+
+Une longueur est positive :
+
+$$p = \sqrt{1{,}0125} \approx 1{,}006 \text{ m}$$
+
+**Étape 4, le point $S$.** La sortie et l'ouverture sont horizontales, donc parallèles. Dans le triangle de sommet $S$, le théorème de Thalès donne :
+
+$$\frac{s}{s + H} = \frac{b}{B} = \frac{0{,}3}{1{,}2} = \frac{1}{4}$$
+
+On fait le produit en croix : $4s = s + 0{,}9$, donc $3s = 0{,}9$ et $s = 0{,}3$ m.
+
+**Étape 5, la hauteur du capteur.** La largeur $\ell$ est elle aussi horizontale. Le théorème de Thalès, avec la largeur $B$ placée à $s + H = 1{,}2$ m de $S$, donne la distance $x$ de $S$ à cette largeur :
+
+$$\frac{x}{1{,}2} = \frac{\ell}{B} = \frac{0{,}6}{1{,}2} = 0{,}5$$
+
+Donc $x = 0{,}6$ m, et le capteur est à $h_C = x - s = 0{,}6 - 0{,}3 = 0{,}3$ m au-dessus de la sortie.
+
+**Étape 6, le report sur la tôle.** Entre le bord bas et le capteur, la tôle est l'hypoténuse d'un petit triangle rectangle dont le côté opposé à $\alpha$ vaut $h_C$ :
+
+$$\sin\alpha = \frac{h_C}{c} \qquad \text{donc} \qquad c = \frac{h_C}{\sin\alpha}$$
+
+Application numérique, avec $\sin\alpha \approx 0{,}894$ :
+
+$$c \approx \frac{0{,}3}{0{,}894} \approx 0{,}335 \text{ m}$$
+
+Contrôle avec le théorème de Thalès le long de la paroi : $1{,}006 \times 0{,}3 / 0{,}9 \approx 0{,}335$ m.
+
+**Conclusion.** Les parois font environ 63,4° avec l'horizontale : les granulés s'écoulent. Chaque paroi mesure 1 006 mm ; le point $S$ est 0,3 m sous la sortie, et le trou du capteur se perce à 335 mm du bord bas, le long de la tôle.
+
+:::
+
+```python run
+from math import atan, sin, sqrt, degrees
+
+TOP = 1.2          # m, upper opening
+OUTLET = 0.3       # m, lower outlet
+HEIGHT = 0.9       # m, height of the hopper
+MIN_ANGLE = 60     # degrees, the pellets flow above it
+SENSOR_WIDTH = 0.6  # m, inner width at the sensor
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+offset = (TOP - OUTLET) / 2
+angle = atan(HEIGHT / offset)
+print(f"avancée : {fr(offset, 2)} m ; angle : {fr(degrees(angle), 1)}° ; écoulement : {'oui' if degrees(angle) >= MIN_ANGLE else 'non'}")
+wall = sqrt(HEIGHT ** 2 + offset ** 2)
+print(f"paroi : {fr(wall)} m, soit {round(wall * 1000)} mm")
+apex = OUTLET * HEIGHT / (TOP - OUTLET)
+sensor_height = SENSOR_WIDTH / TOP * (apex + HEIGHT) - apex
+print(f"S est à {fr(apex, 1)} m sous la sortie ; capteur à {fr(sensor_height, 1)} m au-dessus")
+drill = sensor_height / sin(angle)
+print(f"perçage à {round(drill * 1000)} mm du bord bas, le long de la tôle")
+```
+
+![Exercice 7 : angle α de la paroi, Arctan(0,9 / ((1,2 − b) / 2)), selon la largeur b de la sortie, de 0 à 0,8 m ; la limite d'écoulement des granulés, 60°, est atteinte pour b ≈ 0,16 m ; la trémie prévue (b = 0,3 m) a des parois à 63,4°](img/trigo-triangle-tremie-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** L'angle de paroi augmente avec la largeur $b$ de la sortie : à hauteur égale, une sortie plus large rend les parois plus raides.
+- **Zone rouge.** Sous 60°, les granulés restent collés aux parois.
+- **Point violet.** La limite est atteinte pour une sortie d'environ 0,16 m.
+- **Point orange.** La trémie prévue, avec sa sortie de 0,3 m, a des parois à 63,4°.
+- **Interprétation.** La marge est de 3,4° : réduire la sortie sous 0,16 m bloquerait l'écoulement.
+
+**Décision : on découpe deux parois de 1 006 mm, inclinées à 63,4°, et on perce le trou du capteur de niveau bas à 335 mm du bord bas de la tôle ; la sortie de 0,3 m ne doit pas être réduite sous 0,16 m.**
 
 # Ce qu'il faut retenir
 
@@ -488,9 +866,13 @@ print(f"angle limite pour un vérin de 100 N : {alpha_limite:.0f}°")
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Partager une force inclinée | $F \times \cos\theta$ et $F \times \sin\theta$ | Exemple travaillé |
-| Calculer une largeur à partir d'une profondeur | $\tan\alpha = \frac{\text{opposé}}{\text{adjacent}}$ | Exercice 1 |
-| Retrouver un angle | touche Arctan, Arccos ou Arcsin, en degrés | Exercice 2 |
-| Dimensionner un vérin | part le long du mouvement, puis marge | Exercice 3 |
+| Calculer un côté à partir de l'hypoténuse | $h = L \sin\alpha$, $d = L \cos\alpha$ | Exercice 1 |
+| Calculer une largeur à partir d'une profondeur | $\tan\alpha = \frac{\text{opposé}}{\text{adjacent}}$ | Exercice 2 |
+| Retrouver un angle | touche Arctan, Arccos ou Arcsin, en degrés | Exercice 3 |
+| Mesurer une hauteur inaccessible | distance $\times \tan$ (angle de visée), plus la hauteur de l'œil | Exercice 4 |
+| Respecter un angle maximal avec une place limitée | $d = h / \tan\alpha$, $L = h / \sin\alpha$ | Exercice 5 |
+| Dimensionner un vérin | part le long du mouvement, puis marge | Exercice 6 |
+| Tracer une pièce en tôle inclinée | tangente, Pythagore, Thalès, report $h / \sin\alpha$ | Exercice 7 |
 
 # Ressources et liens
 

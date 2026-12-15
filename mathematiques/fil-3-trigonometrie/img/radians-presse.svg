@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7, la presse à bielle-manivelle (schéma à l&#x27;échelle) : manivelle OA de 50 mm qui tourne autour de O, bielle AB de 200 mm, coulisseau B guidé sur l&#x27;axe ; la position x = OB va de 250 mm (point mort haut, θ = 0) à 150 mm (point mort bas, θ = π) ; dessinée ici à θ ≈ 82,8°, où x = 200 mm, le milieu de la course</title>
+<rect x="1" y="1" width="818" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="110.0" y1="220.0" x2="771.0" y2="220.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="8 5"/>
+<circle cx="150" cy="220" r="115.0" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="495.0" y1="180.0" x2="495.0" y2="260.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="725.0" y1="180.0" x2="725.0" y2="260.0" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="495.0" y="278.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">PMB 150</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725.0" y="278.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">PMH 250</text>
+<line x1="610.0" y1="165.0" x2="610.0" y2="260.0" stroke="#059669" stroke-width="2" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.0" y="158.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">milieu 200</text>
+<rect x="588.0" y="204.0" width="44" height="32" fill="#dbeafe" stroke="#1f2937" stroke-width="2"/>
+<line x1="150.0" y1="220.0" x2="164.4" y2="105.9" stroke="#ea580c" stroke-width="8"/>
+<line x1="164.4" y1="105.9" x2="610.0" y2="220.0" stroke="#2563eb" stroke-width="6"/>
+<circle cx="150.0" cy="220.0" r="6" fill="#1f2937"/>
+<circle cx="164.4" cy="105.9" r="5" fill="#1f2937"/>
+<circle cx="610.0" cy="220.0" r="5" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="136.0" y="242.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">O</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="154.4" y="95.9" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="612.0" y="256.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="169.2" y="163.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">50 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="397.2" y="153.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">bielle 200 mm</text>
+<polyline points="184.0,220.0 184.0,219.2 184.0,218.4 183.9,217.5 183.8,216.7 183.8,215.9 183.6,215.1 183.5,214.3 183.4,213.5 183.2,212.7 183.0,211.9 182.8,211.1 182.6,210.3 182.3,209.5 182.1,208.7 181.8,208.0 181.5,207.2 181.2,206.5 180.9,205.7 180.5,205.0 180.1,204.2 179.7,203.5 179.3,202.8 178.9,202.1 178.5,201.4 178.0,200.7 177.5,200.1 177.1,199.4 176.6,198.8 176.0,198.1 175.5,197.5 175.0,196.9 174.4,196.3 173.8,195.7 173.2,195.2 172.6,194.6 172.0,194.1 171.4,193.6 170.7,193.0 170.1,192.6 169.4,192.1 168.7,191.6 168.0,191.2 167.3,190.7 166.6,190.3 165.9,189.9 165.2,189.6 164.4,189.2 163.7,188.9 162.9,188.6 162.2,188.3 161.4,188.0 160.6,187.7 159.9,187.5 159.1,187.2 158.3,187.0 157.5,186.8 156.7,186.7 155.9,186.5 155.1,186.4 154.2,186.3" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="190.0" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">θ ≈ 82,8°</text>
+<line x1="150.0" y1="305.0" x2="610.0" y2="305.0" stroke="#1f2937" stroke-width="1.5" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="325.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">x = OB</text>
+</svg>

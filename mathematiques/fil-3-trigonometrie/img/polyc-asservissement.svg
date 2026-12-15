@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : les quatre racines de P(z) = z⁴ + 4z³ + 9z² + 16z + 20 = (z² + 4)(z² + 4z + 5) dans le plan complexe, à la même échelle ; −2 + i et −2 − i dans le demi-plan Re &lt; 0 (vert : la vibration s&#x27;éteint) ; 2i et −2i sur l&#x27;axe imaginaire, en bordure (la vibration ne s&#x27;éteint pas)</title>
+<rect x="1" y="1" width="818" height="468" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="200.0" y="72.0" width="224.0" height="358.0" fill="#059669" fill-opacity="0.08"/>
+<line x1="200.0" y1="378.9" x2="520.0" y2="378.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="200.0" y1="314.9" x2="520.0" y2="314.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="200.0" y1="187.1" x2="520.0" y2="187.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="200.0" y1="123.1" x2="520.0" y2="123.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="232.0" y1="430.0" x2="232.0" y2="72.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="296.0" y1="430.0" x2="296.0" y2="72.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="360.0" y1="430.0" x2="360.0" y2="72.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="488.0" y1="430.0" x2="488.0" y2="72.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="200.0" y1="251.0" x2="520.0" y2="251.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="424.0" y1="430.0" x2="424.0" y2="72.0" stroke="#1f2937" stroke-width="1.2"/>
+<line x1="424.0" y1="430.0" x2="424.0" y2="72.0" stroke="#dc2626" stroke-width="2.4"/>
+<circle cx="296.0" cy="187.1" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="284.0" y="192.1" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">−2 + i</text>
+<circle cx="296.0" cy="314.9" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="284.0" y="319.9" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">−2 − i</text>
+<circle cx="424.0" cy="123.1" r="6" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="436.0" y="128.1" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">2i</text>
+<circle cx="424.0" cy="378.9" r="6" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="436.0" y="383.9" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">−2i</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="212.8" y="97.6" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">Re &lt; 0 : vibration amortie</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.4" y="88.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">Re = 0</text>
+<line x1="196.0" y1="430.0" x2="534.0" y2="430.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="200.0" y1="434.0" x2="200.0" y2="60.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="536.0" y="435.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">Re</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="208.0" y="66.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">Im</text>
+<line x1="232.0" y1="427.0" x2="232.0" y2="433.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="232.0" y="448.0" font-size="12" fill="#374151" text-anchor="middle">−3</text>
+<line x1="296.0" y1="427.0" x2="296.0" y2="433.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="296.0" y="448.0" font-size="12" fill="#374151" text-anchor="middle">−2</text>
+<line x1="360.0" y1="427.0" x2="360.0" y2="433.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="448.0" font-size="12" fill="#374151" text-anchor="middle">−1</text>
+<line x1="424.0" y1="427.0" x2="424.0" y2="433.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="424.0" y="448.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="488.0" y1="427.0" x2="488.0" y2="433.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="488.0" y="448.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="197.0" y1="378.9" x2="203.0" y2="378.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="194.0" y="382.9" font-size="12" fill="#374151" text-anchor="end">−2</text>
+<line x1="197.0" y1="314.9" x2="203.0" y2="314.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="194.0" y="318.9" font-size="12" fill="#374151" text-anchor="end">−1</text>
+<line x1="197.0" y1="187.1" x2="203.0" y2="187.1" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="194.0" y="191.1" font-size="12" fill="#374151" text-anchor="end">1</text>
+<line x1="197.0" y1="123.1" x2="203.0" y2="123.1" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="194.0" y="127.1" font-size="12" fill="#374151" text-anchor="end">2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="40.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">(z² + 4)(z² + 4z + 5)</text>
+</svg>
