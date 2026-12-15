@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : consommation E en kWh selon la durée de marche x en heures : points (1 ; 3), (2 ; 5), (3 ; 6), (4 ; 8) ; droite des moindres carrés E = 1,6x + 1,5 passant par le point moyen (2,5 ; 5,5) ; résidus −0,1 ; 0,3 ; −0,3 ; 0,1</title>
+<rect x="1" y="1" width="818" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="100.0" y1="276.0" x2="700.0" y2="276.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="222.0" x2="700.0" y2="222.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="168.0" x2="700.0" y2="168.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="114.0" x2="700.0" y2="114.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="60.0" x2="700.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="220.0" y1="330.0" x2="220.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="340.0" y1="330.0" x2="340.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="460.0" y1="330.0" x2="460.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="580.0" y1="330.0" x2="580.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="700.0" y1="330.0" x2="700.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="96.0" y1="330.0" x2="714.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="334.0" x2="100.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="335.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">x (h)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="54.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">E (kWh)</text>
+<line x1="100.0" y1="327.0" x2="100.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="220.0" y1="327.0" x2="220.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="340.0" y1="327.0" x2="340.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="460.0" y1="327.0" x2="460.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<line x1="580.0" y1="327.0" x2="580.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="700.0" y1="327.0" x2="700.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="97.0" y1="330.0" x2="103.0" y2="330.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="334.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="97.0" y1="276.0" x2="103.0" y2="276.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="280.0" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="97.0" y1="222.0" x2="103.0" y2="222.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="226.0" font-size="12" fill="#374151" text-anchor="end">4</text>
+<line x1="97.0" y1="168.0" x2="103.0" y2="168.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="172.0" font-size="12" fill="#374151" text-anchor="end">6</text>
+<line x1="97.0" y1="114.0" x2="103.0" y2="114.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="118.0" font-size="12" fill="#374151" text-anchor="end">8</text>
+<line x1="97.0" y1="60.0" x2="103.0" y2="60.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="64.0" font-size="12" fill="#374151" text-anchor="end">10</text>
+<polyline points="100.0,289.5 103.0,288.4 106.0,287.3 109.0,286.3 112.0,285.2 115.0,284.1 118.0,283.0 121.0,281.9 124.0,280.9 127.0,279.8 130.0,278.7 133.0,277.6 136.0,276.5 139.0,275.5 142.0,274.4 145.0,273.3 148.0,272.2 151.0,271.1 154.0,270.1 157.0,269.0 160.0,267.9 163.0,266.8 166.0,265.7 169.0,264.7 172.0,263.6 175.0,262.5 178.0,261.4 181.0,260.3 184.0,259.3 187.0,258.2 190.0,257.1 193.0,256.0 196.0,254.9 199.0,253.9 202.0,252.8 205.0,251.7 208.0,250.6 211.0,249.5 214.0,248.5 217.0,247.4 220.0,246.3 223.0,245.2 226.0,244.1 229.0,243.1 232.0,242.0 235.0,240.9 238.0,239.8 241.0,238.7 244.0,237.7 247.0,236.6 250.0,235.5 253.0,234.4 256.0,233.3 259.0,232.3 262.0,231.2 265.0,230.1 268.0,229.0 271.0,227.9 274.0,226.9 277.0,225.8 280.0,224.7 283.0,223.6 286.0,222.5 289.0,221.5 292.0,220.4 295.0,219.3 298.0,218.2 301.0,217.1 304.0,216.1 307.0,215.0 310.0,213.9 313.0,212.8 316.0,211.7 319.0,210.7 322.0,209.6 325.0,208.5 328.0,207.4 331.0,206.3 334.0,205.3 337.0,204.2 340.0,203.1 343.0,202.0 346.0,200.9 349.0,199.9 352.0,198.8 355.0,197.7 358.0,196.6 361.0,195.5 364.0,194.5 367.0,193.4 370.0,192.3 373.0,191.2 376.0,190.1 379.0,189.1 382.0,188.0 385.0,186.9 388.0,185.8 391.0,184.7 394.0,183.7 397.0,182.6 400.0,181.5 403.0,180.4 406.0,179.3 409.0,178.3 412.0,177.2 415.0,176.1 418.0,175.0 421.0,173.9 424.0,172.9 427.0,171.8 430.0,170.7 433.0,169.6 436.0,168.5 439.0,167.5 442.0,166.4 445.0,165.3 448.0,164.2 451.0,163.1 454.0,162.1 457.0,161.0 460.0,159.9 463.0,158.8 466.0,157.7 469.0,156.7 472.0,155.6 475.0,154.5 478.0,153.4 481.0,152.3 484.0,151.3 487.0,150.2 490.0,149.1 493.0,148.0 496.0,146.9 499.0,145.9 502.0,144.8 505.0,143.7 508.0,142.6 511.0,141.5 514.0,140.5 517.0,139.4 520.0,138.3 523.0,137.2 526.0,136.1 529.0,135.1 532.0,134.0 535.0,132.9 538.0,131.8 541.0,130.7 544.0,129.7 547.0,128.6 550.0,127.5 553.0,126.4 556.0,125.3 559.0,124.3 562.0,123.2 565.0,122.1 568.0,121.0 571.0,119.9 574.0,118.9 577.0,117.8 580.0,116.7 583.0,115.6 586.0,114.5 589.0,113.5 592.0,112.4 595.0,111.3 598.0,110.2 601.0,109.1 604.0,108.1 607.0,107.0 610.0,105.9 613.0,104.8 616.0,103.7 619.0,102.7 622.0,101.6 625.0,100.5 628.0,99.4 631.0,98.3 634.0,97.3 637.0,96.2 640.0,95.1 643.0,94.0 646.0,92.9 649.0,91.9 652.0,90.8 655.0,89.7 658.0,88.6 661.0,87.5 664.0,86.5 667.0,85.4 670.0,84.3 673.0,83.2 676.0,82.1 679.0,81.1 682.0,80.0 685.0,78.9 688.0,77.8 691.0,76.7 694.0,75.7 697.0,74.6 700.0,73.5" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="220.0" y1="249.0" x2="220.0" y2="246.3" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="220.0" cy="249.0" r="6" fill="#ea580c"/>
+<line x1="340.0" y1="195.0" x2="340.0" y2="203.1" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="340.0" cy="195.0" r="6" fill="#ea580c"/>
+<line x1="460.0" y1="168.0" x2="460.0" y2="159.9" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="460.0" cy="168.0" r="6" fill="#ea580c"/>
+<line x1="580.0" y1="114.0" x2="580.0" y2="116.7" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="580.0" cy="114.0" r="6" fill="#ea580c"/>
+<path d="M393.0,174.5 l14,14 m0,-14 l-14,14" stroke="#7c3aed" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="412.0" y="201.5" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">point moyen (2,5 ; 5,5)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="496.0" y="78.9" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">E = 1,6x + 1,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="124.0" y="87.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">résidus : −0,1 ; 0,3 ; −0,3 ; 0,1</text>
+</svg>
