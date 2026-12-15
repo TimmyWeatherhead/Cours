@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : distance parcourue par jour selon l&#x27;emplacement du dépôt ; somme pondérée des distances en allées : M 112, C 64, E 76 ; distance aller-retour de 30 m par allée : M 3 360 m, C 1 920 m, E 2 280 m ; C est le meilleur emplacement</title>
+<rect x="1" y="1" width="818" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Distance parcourue par jour selon le dépôt</text>
+<line x1="150.0" y1="340.0" x2="720.0" y2="340.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="220" y="121.6" width="100" height="218.4" fill="#2563eb" fill-opacity="0.85"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="91.6" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">3 360 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="111.6" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">somme 112</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="364.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">dépôt en M</text>
+<rect x="400" y="215.2" width="100" height="124.8" fill="#059669" fill-opacity="0.85"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="185.2" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">1 920 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="205.2" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">somme 64</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="364.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">dépôt en C</text>
+<rect x="580" y="191.8" width="100" height="148.2" fill="#2563eb" fill-opacity="0.85"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="161.8" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">2 280 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="181.8" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">somme 76</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="364.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">dépôt en E</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="390.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">aller-retour : 2 × 15 m par allée</text>
+</svg>

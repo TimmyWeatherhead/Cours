@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : allées M-A 20 m, A-B 30 m, B-C 20 m, C-M 30 m, A-C 40 m ; A et C de degré 3 (orange) ; on repasse dans A-C (pointillé violet) : tournée M, A, C, A, B, C, M de 180 m</title>
+<rect x="1" y="1" width="818" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="170.9" y1="218.3" x2="379.1" y2="101.7" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="249.0" y="154.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">20 m</text>
+<line x1="421.1" y1="101.4" x2="638.9" y2="218.6" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="556.0" y="154.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">30 m</text>
+<line x1="638.2" y1="240.1" x2="421.8" y2="339.9" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="556.0" y="308.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">20 m</text>
+<line x1="378.4" y1="339.6" x2="171.6" y2="240.4" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="249.0" y="308.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">30 m</text>
+<line x1="400.0" y1="114.0" x2="400.0" y2="326.0" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="225.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">40 m</text>
+<line x1="424.0" y1="114.0" x2="424.0" y2="326.0" stroke="#7c3aed" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="150.0" cy="230.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="235.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="196.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">degré 2</text>
+<circle cx="400.0" cy="90.0" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="95.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="56.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">degré 3</text>
+<circle cx="400.0" cy="350.0" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="355.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="394.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">degré 3</text>
+<circle cx="660.0" cy="230.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="235.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="196.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">degré 2</text>
+<circle cx="283.8" cy="175.7" r="11" fill="#059669"/>
+<text x="283.8" y="180.2" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="382.0" cy="181.0" r="11" fill="#059669"/>
+<text x="382.0" y="185.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="442.0" cy="259.0" r="11" fill="#059669"/>
+<text x="442.0" y="263.5" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="486.5" cy="116.2" r="11" fill="#059669"/>
+<text x="486.5" y="120.7" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="485.5" cy="330.3" r="11" fill="#059669"/>
+<text x="485.5" y="334.8" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="282.8" cy="273.8" r="11" fill="#059669"/>
+<text x="282.8" y="278.3" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Nettoyer toutes les allées et revenir</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="800.0" y="404.0" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">20 + 40 + 40 + 30 + 20 + 30 = 180 m</text>
+</svg>

@@ -230,7 +230,7 @@ $$c_C + r \geq c_B + 0 = c_B$$
 
 ![Zone visitée en vert contenant M (0) et A (3) ; B, le moins cher des non-visités, vaut 5 ; C vaut 8 ; un autre chemin vers B passant par C coûterait au moins 8, plus que 5](img/dij-invariant.svg)
 
-C'est aussi pourquoi un poids **négatif** casse tout : une arête négative pourrait faire baisser un coût déjà déclaré définitif (exercice 2).
+C'est aussi pourquoi un poids **négatif** casse tout : une arête négative pourrait faire baisser un coût déjà déclaré définitif (exercice 3).
 
 ## Remonter les prédécesseurs
 
@@ -364,13 +364,96 @@ Le programme affiche les coûts M 0, A 3, B 5, C 6, D 9, K 8 et le chemin `M -> 
 
 > **Piège n°2** : oublier un voisin qui a déjà un coût. Au tour 2, B vaut déjà 6 ; sans la comparaison à 3 + 2 = 5, B reste à 6, puis C passe à 7 au lieu de 6 et K à 9 au lieu de 8. On examine **tous** les voisins non visités.
 
-> **Piège n°3** : appliquer Dijkstra avec des poids négatifs. Un sommet déclaré définitif pourrait encore baisser, et l'algorithme le rate (exercice 2). Un temps ou une distance n'est jamais négatif ; un coût avec une remise peut l'être, et il faut alors un autre algorithme (Bellman-Ford).
+> **Piège n°3** : appliquer Dijkstra avec des poids négatifs. Un sommet déclaré définitif pourrait encore baisser, et l'algorithme le rate (exercice 3). Un temps ou une distance n'est jamais négatif ; un coût avec une remise peut l'être, et il faut alors un autre algorithme (Bellman-Ford).
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Lire tous les chemins dans le tableau final
+## Exercice 1 — Un premier tableau de Dijkstra
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un graphe a quatre sommets S, A, B, T et cinq arêtes pondérées : S–A = 4, S–B = 1, B–A = 2, A–T = 1 et B–T = 6.
+
+1. Dérouler l'algorithme de Dijkstra depuis S.
+2. Donner le plus court chemin de S à T et sa longueur.
+
+**Solution**
+
+1. **Le tableau.** Chaque case donne coût (prédécesseur).
+
+   | Tour | S | A | B | T | Marqué |
+   |---|---|---|---|---|---|
+   | 1 | 0 | 4 (S) | **1 (S)** | ∞ | S |
+   | 2 | 0 | **3 (B)** | 1 (S) | 7 (B) | B |
+   | 3 | 0 | 3 (B) | 1 (S) | **4 (A)** | A |
+   | 4 | 0 | 3 (B) | 1 (S) | 4 (A) | T |
+
+2. **Le chemin.** T vient de A, A de B, B de S : S → B → A → T, de longueur 4.
+
+::: demonstration
+
+**Données.** S–A = 4, S–B = 1, B–A = 2, A–T = 1, B–T = 6 ; départ S.
+
+**On cherche.** Le coût final de T et son chemin.
+
+**Raisonnement.** Démonstration directe : à chaque tour, on marque le plus petit coût non visité et on met à jour ses voisins par $\min(\text{coût}(V) \,;\, \text{coût}(S) + w)$.
+
+**Étape 1, on marque S.** A reçoit 4 et B reçoit 1.
+
+**Étape 2, on marque B (1).** A s'améliore, et T reçoit $1 + 6 = 7$ :
+
+$$\min(4 \,;\, 1 + 2) = 3$$
+
+**Étape 3, on marque A (3).** T s'améliore :
+
+$$\min(7 \,;\, 3 + 1) = 4$$
+
+**Étape 4, on marque T (4) et on vérifie.** Les poids du chemin S → B → A → T donnent :
+
+$$1 + 2 + 1 = 4$$
+
+**Conclusion.** Le plus court chemin de S à T est S → B → A → T, de longueur 4 ; l'arête directe S–A, de poids 4, n'en fait pas partie.
+
+:::
+
+```python run
+POIDS = {("S", "A"): 4, ("S", "B"): 1, ("B", "A"): 2, ("A", "T"): 1, ("B", "T"): 6}
+DEPART, ARRIVEE = "S", "T"
+
+voisins = {}
+for (a, b), w in POIDS.items():
+    voisins.setdefault(a, []).append((b, w))
+    voisins.setdefault(b, []).append((a, w))
+cout = {s: float("inf") for s in voisins}
+pred = {}
+cout[DEPART] = 0
+visites = set()
+while len(visites) < len(voisins):
+    s = min((v for v in voisins if v not in visites), key=lambda v: cout[v])
+    visites.add(s)
+    for v, w in voisins[s]:
+        if v not in visites and cout[s] + w < cout[v]:
+            cout[v], pred[v] = cout[s] + w, s
+chemin = [ARRIVEE]
+while chemin[-1] != DEPART:
+    chemin.append(pred[chemin[-1]])
+print(f"coûts : {cout}")
+print(f"chemin : {' → '.join(reversed(chemin))}, longueur {cout[ARRIVEE]}")
+```
+
+![Exercice 1 : graphe pondéré S-A 4, S-B 1, B-A 2, A-T 1, B-T 6 ; coûts finaux S 0, B 1, A 3, T 4 ; plus court chemin S, B, A, T de longueur 4 (vert)](img/dij-simple.svg)
+
+**Sur le graphe.**
+
+- **Sous chaque sommet.** Son coût final et son prédécesseur, lus dans la dernière ligne du tableau.
+- **Arêtes vertes.** Le chemin S → B → A → T, de poids $1 + 2 + 1 = 4$.
+- **Interprétation.** Le détour par B est plus court que l'arête directe S–A : le plus court n'est pas le plus direct.
+
+## Exercice 2 — Lire tous les chemins dans le tableau final
+
+**Difficulté : 2/5**
 
 On reprend la dernière ligne du tableau de l'exemple : M 0, A 3 (M), B 5 (A), C 6 (B), D 9 (B), K 8 (C).
 
@@ -442,7 +525,9 @@ for but in ("D", "K"):
 - **Chemin orange.** Même tronc M → A → B, puis B → C → K : $5 + 1 + 2 = 8$.
 - **Interprétation.** Les deux chemins se séparent en B : C et D ont tous deux B pour prédécesseur.
 
-## Exercice 2 — Quand un poids est négatif
+## Exercice 3 — Quand un poids est négatif
+
+**Difficulté : 3/5**
 
 Un graphe **orienté** (chaque arête a un sens) a trois liaisons : S → A de coût 2, S → B de coût 3 et B → A de coût −2 (une remise accordée si l'on passe par B).
 
@@ -509,7 +594,186 @@ print("chemin S -> B -> A :", 3 + (-2))
 - **Dessin 2.** Le chemin S → B → A, en orange puis rouge, coûte $3 - 2 = 1$.
 - **Interprétation.** L'arête rouge négative fait baisser un coût que l'algorithme croyait définitif.
 
-## Exercice 3 — Le trajet le plus rapide d'une fraiseuse (exercice pivot : usinage)
+## Exercice 4 — Une allée fermée pour travaux
+
+**Difficulté : 3/5**
+
+**Énoncé.** Les allées d'un atelier relient cinq postes ; leurs durées de parcours, en minutes, sont : M–A = 2, M–B = 5, A–B = 2, A–C = 6, B–C = 3, B–D = 7 et C–D = 2.
+
+1. Dérouler Dijkstra depuis M. Quel est le plus court trajet de M à D ?
+2. L'allée B–C est fermée pour travaux. Refaire le calcul. Combien de temps perd-on ?
+
+**Solution**
+
+1. **Toutes les allées ouvertes.**
+
+   | Tour | M | A | B | C | D | Marqué |
+   |---|---|---|---|---|---|---|
+   | 1 | 0 | **2 (M)** | 5 (M) | ∞ | ∞ | M |
+   | 2 | 0 | 2 (M) | **4 (A)** | 8 (A) | ∞ | A |
+   | 3 | 0 | 2 (M) | 4 (A) | **7 (B)** | 11 (B) | B |
+   | 4 | 0 | 2 (M) | 4 (A) | 7 (B) | **9 (C)** | C |
+
+   Trajet : M → A → B → C → D, en 9 min.
+
+2. **Sans B–C.** Au tour 3, B ne met plus C à jour : C garde 8 (A). Au tour 4, on marque C, et D passe de 11 à $8 + 2 = 10$. Trajet : M → A → C → D, en 10 min. On perd 1 min.
+
+::: demonstration
+
+**Données.** Les sept allées et leurs durées ; puis les mêmes sans B–C.
+
+**On cherche.** La durée du plus court trajet de M à D, avec et sans B–C.
+
+**Raisonnement.** Démonstration directe : on applique la mise à jour de Dijkstra tour par tour, puis on contrôle chaque résultat en additionnant les poids du chemin.
+
+**Étape 1, avec B–C.** Les mises à jour qui comptent sont :
+
+$$\text{coût}(B) = \min(5 \,;\, 2 + 2) = 4 \qquad \text{coût}(C) = \min(8 \,;\, 4 + 3) = 7$$
+
+Puis D s'améliore par C :
+
+$$\text{coût}(D) = \min(11 \,;\, 7 + 2) = 9$$
+
+**Étape 2, sans B–C.** C ne peut être atteint que par A :
+
+$$\text{coût}(C) = 2 + 6 = 8$$
+
+Puis D se calcule par C ou par B :
+
+$$\text{coût}(D) = \min(4 + 7 \,;\, 8 + 2) = 10$$
+
+**Étape 3, le contrôle.** M → A → C → D vaut $2 + 6 + 2 = 10$ min ; M → A → B → D vaut $2 + 2 + 7 = 11$ min.
+
+**Conclusion.** Le trajet passe de 9 min à 10 min : la fermeture de B–C coûte 1 min par trajet.
+
+:::
+
+```python run
+ALLEES = {("M", "A"): 2, ("M", "B"): 5, ("A", "B"): 2, ("A", "C"): 6,
+          ("B", "C"): 3, ("B", "D"): 7, ("C", "D"): 2}
+DEPART, ARRIVEE = "M", "D"
+
+
+def dijkstra(allees):
+    voisins = {}
+    for (a, b), w in allees.items():
+        voisins.setdefault(a, []).append((b, w))
+        voisins.setdefault(b, []).append((a, w))
+    cout = {s: float("inf") for s in voisins}
+    pred = {}
+    cout[DEPART] = 0
+    visites = set()
+    while len(visites) < len(voisins):
+        s = min((v for v in voisins if v not in visites), key=lambda v: cout[v])
+        visites.add(s)
+        for v, w in voisins[s]:
+            if v not in visites and cout[s] + w < cout[v]:
+                cout[v], pred[v] = cout[s] + w, s
+    chemin = [ARRIVEE]
+    while chemin[-1] != DEPART:
+        chemin.append(pred[chemin[-1]])
+    return cout[ARRIVEE], " → ".join(reversed(chemin))
+
+avant = dijkstra(ALLEES)
+apres = dijkstra({k: w for k, w in ALLEES.items() if k != ("B", "C")})
+print(f"toutes ouvertes : {avant[1]}, {avant[0]} min")
+print(f"B-C fermée : {apres[1]}, {apres[0]} min ; perte {apres[0] - avant[0]} min")
+```
+
+![Exercice 4 : 1. allées M-A 2, M-B 5, A-B 2, A-C 6, B-C 3, B-D 7, C-D 2 (minutes) ; plus court chemin M, A, B, C, D de 9 min. 2. Allée B-C fermée (rouge) : plus court chemin M, A, C, D de 10 min](img/dij-travaux.svg)
+
+**Sur le graphe.**
+
+- **Dessin 1.** Le trajet vert M → A → B → C → D ; les nombres bleus sont les coûts finaux.
+- **Dessin 2.** L'allée B–C, en pointillé rouge, est fermée ; le trajet vert passe par A–C.
+- **Coût de D.** Il passe de 9 à 10.
+- **Interprétation.** Une fermeture ne change que les coûts des sommets atteints par l'allée fermée : A et B gardent 2 et 4.
+
+## Exercice 5 — Passer obligatoirement par le contrôle
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un lot doit aller du poste S au poste T, en passant obligatoirement par le poste de contrôle Q. Les durées, en minutes, sont : S–A = 2, S–B = 4, A–T = 5, B–T = 4, A–Q = 3, B–Q = 2 et Q–T = 4.
+
+1. Quel est le plus court trajet de S à T, sans contrainte ?
+2. Pourquoi le seul tableau de Dijkstra depuis S ne suffit-il pas pour le trajet par Q ?
+3. Trouver le plus court trajet de S à T qui passe par Q. Combien coûte le passage au contrôle ?
+
+**Solution**
+
+1. **Sans contrainte.** Dijkstra depuis S donne A = 2, B = 4, Q = 5 (par A) et T = 7 (par A) : S → A → T, en 7 min.
+2. **Le tableau ne suffit pas.** Il donne les trajets qui **partent** de S. Il donne bien S → Q, mais pas la suite de Q à T.
+3. **Par Q.** Le trajet se coupe en deux : de S à Q, puis de Q à T. Dijkstra depuis S donne 5 min jusqu'à Q, par S → A → Q. Dijkstra depuis Q donne 4 min jusqu'à T, par l'arête Q–T. Total : 9 min, par S → A → Q → T. Le contrôle coûte 2 min.
+
+::: demonstration
+
+**Données.** Les sept arêtes et leurs durées ; le passage par Q est imposé.
+
+**On cherche.** Le plus court trajet de S à T qui passe par Q.
+
+**Raisonnement.** Démonstration directe : un trajet par Q est un trajet de S à Q suivi d'un trajet de Q à T ; sa durée est la plus petite quand chacun des deux morceaux est le plus court possible.
+
+**Étape 1, de S à Q.** Les deux candidats sont :
+
+$$\text{S–A–Q} : 2 + 3 = 5 \qquad \text{S–B–Q} : 4 + 2 = 6$$
+
+Dijkstra depuis S confirme $d(S, Q) = 5$.
+
+**Étape 2, de Q à T.** Dijkstra depuis Q marque B (2), puis A (3), puis T :
+
+$$d(Q, T) = \min(4 \,;\, 2 + 4 \,;\, 3 + 5) = 4$$
+
+**Étape 3, le total.**
+
+$$d(S, Q) + d(Q, T) = 5 + 4 = 9$$
+
+**Étape 4, le coût du contrôle.** Sans contrainte, $d(S, T) = 7$. L'écart vaut $9 - 7 = 2$ min.
+
+**Conclusion.** Le plus court trajet par Q est S → A → Q → T, en 9 min, soit 2 min de plus que S → A → T.
+
+:::
+
+```python run
+DUREES = {("S", "A"): 2, ("S", "B"): 4, ("A", "T"): 5, ("B", "T"): 4,
+          ("A", "Q"): 3, ("B", "Q"): 2, ("Q", "T"): 4}
+
+
+def dijkstra(depart):
+    voisins = {}
+    for (a, b), w in DUREES.items():
+        voisins.setdefault(a, []).append((b, w))
+        voisins.setdefault(b, []).append((a, w))
+    cout = {s: float("inf") for s in voisins}
+    cout[depart] = 0
+    visites = set()
+    while len(visites) < len(voisins):
+        s = min((v for v in voisins if v not in visites), key=lambda v: cout[v])
+        visites.add(s)
+        for v, w in voisins[s]:
+            if v not in visites and cout[s] + w < cout[v]:
+                cout[v] = cout[s] + w
+    return cout
+
+depuis_s = dijkstra("S")
+depuis_q = dijkstra("Q")
+print(f"sans contrainte : d(S, T) = {depuis_s['T']} min")
+par_q = depuis_s["Q"] + depuis_q["T"]
+print(f"par Q : d(S, Q) + d(Q, T) = {depuis_s['Q']} + {depuis_q['T']} = {par_q} min")
+print(f"coût du contrôle : {par_q - depuis_s['T']} min")
+```
+
+![Exercice 5 : graphe S-A 2, S-B 4, A-T 5, B-T 4, A-Q 3, B-Q 2, Q-T 4 ; sans contrainte, S, A, T de longueur 7 (pointillé gris) ; en passant par le poste de contrôle Q : S, A, Q (5) puis Q, T (4), longueur 9 (vert)](img/dij-point-impose.svg)
+
+**Sur le graphe.**
+
+- **Pointillé gris.** L'arête A–T du trajet sans contrainte, S → A → T en 7 min.
+- **Arêtes vertes.** Le trajet par Q : S → A → Q, puis Q → T.
+- **Poste violet.** Q, le passage imposé.
+- **Interprétation.** Un passage imposé coupe le problème en deux plus courts chemins, qu'on additionne.
+
+## Exercice 6 — Le trajet le plus rapide d'une fraiseuse
+
+**Difficulté : 4/5**
 
 Une fraiseuse à commande numérique doit aller de l'origine O au point de contrôle P sans toucher les brides. Les trajets possibles et leurs durées (en secondes) sont : O–A = 4, O–B = 2, B–A = 1, A–P = 3, B–P = 7, A–C = 2 et C–P = 2.
 
@@ -608,6 +872,135 @@ print(" -> ".join(trajet), ":", cout["P"], "s")
 - **Arêtes grises.** O–A, que l'on croirait direct, et le détour A → C → P, plus lent d'une seconde.
 - **Interprétation.** Le dessin confirme la réponse à la question 3.
 
+## Exercice 7 — Éviter la porte coupe-feu ? (exercice pivot : logistique interne)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un chariot autonome porte des outils du magasin M à la presse P, 40 fois par jour. Les durées des trajets, en secondes, sont : M–A = 40, M–B = 30, A–P = 45, B–C = 20, C–P = 25 et A–C = 15.
+
+Sur le trajet B–C, une porte coupe-feu est fermée 3 fois sur 10 ; quand elle est fermée, le chariot attend 60 s qu'elle s'ouvre.
+
+![Exercice 7 : trajets du chariot en secondes : M-A 40, M-B 30, A-P 45, B-C 20, C-P 25, A-C 15 ; une porte coupe-feu sur B-C (rouge), fermée 3 fois sur 10, qui fait attendre 60 s](img/dij-porte.svg)
+
+**Rappel.** L'[espérance](../fil-4-statistiques/probabilites-conditionnelles-binomiale.md) d'une variable aléatoire est la moyenne de ses valeurs pondérées par leurs probabilités : c'est sa valeur moyenne sur un grand nombre d'essais.
+
+**Rappel.** Les [inéquations du premier degré](../fil-5-algorithmique/equations-calcul-litteral.md) : on isole l'inconnue en faisant la même opération des deux côtés ; diviser par un nombre positif garde le sens de l'inégalité.
+
+1. Sans tenir compte de la porte, dérouler Dijkstra depuis M. Quel trajet le chariot prend-il ?
+2. On note $X$ la durée du trajet B–C. Donner sa loi, puis son espérance.
+3. Refaire Dijkstra avec la durée moyenne de B–C. Quel trajet est le plus rapide en moyenne ?
+4. Pour quelles probabilités $p$ de porte fermée le trajet par B reste-t-il le meilleur ? Combien de temps le bon choix fait-il gagner par jour ?
+
+**Solution**
+
+1. **Sans la porte.** Dijkstra marque M, puis B (30), A (40), C (50 par B), P (75 par C). Trajet : M → B → C → P, en 75 s.
+2. **La durée de B–C.** $X$ vaut 20 s avec la probabilité 0,7, et 80 s avec la probabilité 0,3. Son espérance vaut $E(X) = 20 \times 0{,}7 + 80 \times 0{,}3 = 38$ s.
+3. **Avec la durée moyenne.** C passe par A : $40 + 15 = 55$ s, moins que $30 + 38 = 68$ s. P vaut alors $55 + 25 = 80$ s. Trajet : M → A → C → P, en 80 s en moyenne, contre 93 s par B.
+4. **Le seuil et le gain.** Par B, la durée moyenne vaut $75 + 60p$. Elle reste au plus 80 s si $p \leqslant 1/12 \approx 0{,}083$. Avec $p = 0{,}3$, le bon trajet gagne 13 s par voyage, soit 520 s, environ 8 min 40 s, par jour.
+
+::: demonstration
+
+**Données.** Durées M–A 40, M–B 30, A–P 45, B–C 20, C–P 25, A–C 15 (s) ; porte fermée avec la probabilité $p = 0{,}3$ ; attente 60 s ; 40 trajets par jour.
+
+**On cherche.** Le trajet de plus petite durée moyenne, le seuil de $p$ et le gain par jour.
+
+**Raisonnement.** Démonstration directe : on remplace la durée aléatoire de B–C par son espérance, ce qui donne des poids positifs ; Dijkstra s'applique alors, et l'inéquation compare les deux meilleurs trajets.
+
+**Étape 1, Dijkstra sans la porte.** Les mises à jour décisives sont :
+
+$$\text{coût}(C) = \min(30 + 20 \,;\, 40 + 15) = 50 \qquad \text{coût}(P) = \min(40 + 45 \,;\, 50 + 25) = 75$$
+
+**Étape 2, l'espérance de $X$.** $X$ prend deux valeurs, $20$ et $20 + 60 = 80$ :
+
+$$E(X) = 20 \times 0{,}7 + 80 \times 0{,}3 = 14 + 24 = 38 \text{ s}$$
+
+**Étape 3, Dijkstra avec 38 s sur B–C.** C est mis à jour par A :
+
+$$\text{coût}(C) = \min(30 + 38 \,;\, 40 + 15) = 55$$
+
+Puis P :
+
+$$\text{coût}(P) = \min(40 + 45 \,;\, 55 + 25) = 80$$
+
+**Étape 4, la moyenne du trajet par B.** Par linéarité de la moyenne :
+
+$$30 + 38 + 25 = 93 \text{ s}$$
+
+**Étape 5, le seuil.** Pour une probabilité $p$, la durée moyenne par B vaut $30 + (20 + 60p) + 25 = 75 + 60p$. Elle ne dépasse pas les 80 s du trajet par A si :
+
+$$75 + 60p \leqslant 80 \quad \text{soit} \quad 60p \leqslant 5$$
+
+On divise par 60, un nombre positif :
+
+$$p \leqslant \frac{5}{60} = \frac{1}{12} \approx 0{,}083$$
+
+**Étape 6, le gain.** Avec $p = 0{,}3$, on gagne $93 - 80 = 13$ s par trajet :
+
+$$40 \times 13 = 520 \text{ s} \approx 8{,}7 \text{ min par jour}$$
+
+**Conclusion.** Tant que la porte est fermée plus d'une fois sur 12, le trajet M → A → C → P est le plus rapide en moyenne ; avec $p = 0{,}3$, il fait gagner 13 s par trajet et 520 s par jour.
+
+:::
+
+```python run
+DUREES = {("M", "A"): 40, ("M", "B"): 30, ("A", "P"): 45, ("B", "C"): 20, ("C", "P"): 25, ("A", "C"): 15}
+DOOR = ("B", "C")
+P_CLOSED = 0.3
+WAIT = 60                # s
+TRIPS_PER_DAY = 40
+START, END = "M", "P"
+
+
+def fr(value):
+    return f"{value:g}".replace(".", ",")
+
+
+def dijkstra(durees):
+    voisins = {}
+    for (a, b), w in durees.items():
+        voisins.setdefault(a, []).append((b, w))
+        voisins.setdefault(b, []).append((a, w))
+    cout = {s: float("inf") for s in voisins}
+    pred = {}
+    cout[START] = 0
+    visites = set()
+    while len(visites) < len(voisins):
+        s = min((v for v in voisins if v not in visites), key=lambda v: cout[v])
+        visites.add(s)
+        for v, w in voisins[s]:
+            if v not in visites and cout[s] + w < cout[v]:
+                cout[v], pred[v] = cout[s] + w, s
+    chemin = [END]
+    while chemin[-1] != START:
+        chemin.append(pred[chemin[-1]])
+    return cout[END], " → ".join(reversed(chemin))
+
+nominal_time, nominal_path = dijkstra(DUREES)
+print(f"sans la porte : {nominal_path}, {nominal_time} s")
+open_time = DUREES[DOOR]
+expected = open_time * (1 - P_CLOSED) + (open_time + WAIT) * P_CLOSED
+print(f"E(X) = {fr(round(expected, 6))} s")
+moyennes = dict(DUREES)
+moyennes[DOOR] = expected
+best_time, best_path = dijkstra(moyennes)
+via_b = DUREES[("M", "B")] + expected + DUREES[("C", "P")]
+print(f"en moyenne : {best_path}, {fr(round(best_time, 6))} s ; par B : {fr(round(via_b, 6))} s")
+print(f"seuil : p ≤ {fr(round((best_time - nominal_time) / WAIT, 3))}")
+print(f"gain par jour : {fr(round(TRIPS_PER_DAY * (via_b - best_time), 6))} s")
+```
+
+![Exercice 7 : durée moyenne d'un trajet selon la probabilité p que la porte soit fermée, de 0 à 0,5 ; par B et C : 75 + 60p (orange) ; par A et C : 80 s (vert) ; par A direct : 85 s (gris) ; égalité en p = 1/12 ≈ 0,083 ; pour p = 0,3 : 93 s contre 80 s](img/dij-porte-graphe.svg)
+
+**Sur le graphe.**
+
+- **Droite orange.** La durée moyenne par B monte de 60 s quand $p$ passe de 0 à 1 : c'est l'attente multipliée par la probabilité.
+- **Droite verte.** Le trajet par A et C ne passe pas la porte : 80 s, quel que soit $p$.
+- **Point violet.** Les deux droites se croisent en $p = 1/12$.
+- **Point orange.** Avec $p = 0{,}3$, le trajet par B prend 93 s en moyenne.
+- **Interprétation.** Le trajet le plus court sur le plan n'est le meilleur que si la porte est presque toujours ouverte.
+
+**Décision : on programme le trajet M → A → C → P ; avec une porte fermée 3 fois sur 10, il gagne 13 s par trajet en moyenne, soit 520 s par jour.**
+
 # Ce qu'il faut retenir
 
 - Un graphe pondéré porte un poids positif sur chaque arête ; dans ce cours, la longueur d'une chaîne est la somme des poids (au programme de mathématiques expertes, c'est son nombre d'arêtes).
@@ -625,9 +1018,13 @@ print(" -> ".join(trajet), ":", cout["P"], "s")
 | Trouver le trajet le moins cher | tableau de Dijkstra | Exemple travaillé |
 | Choisir le sommet suivant | plus petit coût non visité | Ce que la notion représente |
 | Mettre à jour un voisin | $\min(\text{coût}(V) \,;\, \text{coût}(S) + w)$ | Les formules |
-| Reconstruire le chemin | remonter les prédécesseurs | Exercice 1 |
-| Obtenir tous les trajets d'un départ | un seul tableau complet | Exercice 1 |
-| Savoir si Dijkstra s'applique | poids tous positifs ou nuls | Exercice 2 |
+| Dérouler un premier tableau | marquer le plus petit coût, mettre à jour ses voisins | Exercice 1 |
+| Reconstruire le chemin | remonter les prédécesseurs | Exercice 2 |
+| Obtenir tous les trajets d'un départ | un seul tableau complet | Exercice 2 |
+| Savoir si Dijkstra s'applique | poids tous positifs ou nuls | Exercice 3 |
+| Tenir compte d'une allée fermée | retirer l'arête et refaire le tableau | Exercice 4 |
+| Imposer un point de passage | $d(S, Q) + d(Q, T)$, deux tableaux | Exercice 5 |
+| Choisir un trajet aux durées aléatoires | remplacer chaque durée par son espérance | Exercice 7 |
 | Traiter des poids négatifs | Bellman-Ford : mise à jour de tous les arcs, $n - 1$ fois | Les cousins de Dijkstra |
 | Aller plus vite vers un but connu | A\* : plus petit $\text{coût}(V) + h(V)$ | Les cousins de Dijkstra |
 

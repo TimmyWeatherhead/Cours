@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : contrôle final, λ = 10 pièces par heure ; capacité à 6 € par heure pour chaque pièce par heure de μ ; encours à 15 € par heure et par pièce au poste ; le client veut au plus 5 % des pièces plus de 30 min au poste</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : quelle cadence donner au contrôle final ?</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="120.0" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">λ = 10 pièces par heure</text>
+<line x1="60" y1="140" x2="250" y2="140" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<rect x="270" y="95" width="170" height="90" rx="10" fill="#7c3aed" fill-opacity="0.15" stroke="#7c3aed" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="355.0" y="133.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">contrôle final</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="355.0" y="157.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">cadence μ à choisir</text>
+<line x1="440" y1="140" x2="540" y2="140" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="145.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">client</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="245.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Capacité :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="245.0" font-size="15" fill="#1f2937" text-anchor="start">6 € par heure pour chaque pièce/h de μ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="285.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Encours :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="285.0" font-size="15" fill="#1f2937" text-anchor="start">15 € par heure pour chaque pièce au poste</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="325.0" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">Client :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="325.0" font-size="15" fill="#dc2626" text-anchor="start">au plus 5 % des pièces plus de 30 min au poste</text>
+</svg>

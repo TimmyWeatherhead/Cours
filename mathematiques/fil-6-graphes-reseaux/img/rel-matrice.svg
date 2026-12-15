@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : 1. matrice d&#x27;adjacence des robots R1 à R5, sommes des lignes 2, 3, 4, 3, 2, total 14. 2. Graphe : R1-R2, R1-R3, R2-R3, R2-R4, R3-R4, R3-R5, R4-R5, soit 7 liaisons ; R3 est relié aux 4 autres</title>
+<rect x="1" y="1" width="898" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="679.4" y1="104.1" x2="764.2" y2="165.7" stroke="#2563eb" stroke-width="3"/>
+<line x1="667.4" y1="112.8" x2="729.0" y2="302.3" stroke="#7c3aed" stroke-width="3"/>
+<line x1="776.2" y1="202.7" x2="743.8" y2="302.3" stroke="#7c3aed" stroke-width="3"/>
+<line x1="764.2" y1="193.9" x2="603.0" y2="311.1" stroke="#2563eb" stroke-width="3"/>
+<line x1="712.4" y1="325.2" x2="607.6" y2="325.2" stroke="#7c3aed" stroke-width="3"/>
+<line x1="717.0" y1="311.1" x2="555.8" y2="193.9" stroke="#7c3aed" stroke-width="3"/>
+<line x1="576.2" y1="302.3" x2="543.8" y2="202.7" stroke="#2563eb" stroke-width="3"/>
+<circle cx="660.0" cy="90.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="95.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">R1</text>
+<circle cx="783.6" cy="179.8" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="783.6" y="184.8" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">R2</text>
+<circle cx="736.4" cy="325.2" r="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="736.4" y="330.2" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">R3</text>
+<circle cx="583.6" cy="325.2" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="583.6" y="330.2" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">R4</text>
+<circle cx="536.4" cy="179.8" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="536.4" y="184.8" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">R5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="36.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. La matrice d&#x27;adjacence</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="93.0" y="78.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">R1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="139.0" y="78.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">R2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="78.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">R3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="231.0" y="78.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">R4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="277.0" y="78.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">R5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="48.0" y="118.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">R1</text>
+<rect x="70" y="90" width="46" height="46" fill="#f3f4f6" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="93.0" y="118.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">0</text>
+<rect x="116" y="90" width="46" height="46" fill="#ede9fe" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="139.0" y="118.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<rect x="162" y="90" width="46" height="46" fill="#ede9fe" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="118.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<rect x="208" y="90" width="46" height="46" fill="#ffffff" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="231.0" y="118.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">0</text>
+<rect x="254" y="90" width="46" height="46" fill="#ffffff" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="277.0" y="118.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="334.0" y="118.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">→ 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="48.0" y="164.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">R2</text>
+<rect x="70" y="136" width="46" height="46" fill="#ede9fe" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="93.0" y="164.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<rect x="116" y="136" width="46" height="46" fill="#f3f4f6" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="139.0" y="164.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">0</text>
+<rect x="162" y="136" width="46" height="46" fill="#ede9fe" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="164.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<rect x="208" y="136" width="46" height="46" fill="#ede9fe" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="231.0" y="164.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<rect x="254" y="136" width="46" height="46" fill="#ffffff" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="277.0" y="164.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="334.0" y="164.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">→ 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="48.0" y="210.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">R3</text>
+<rect x="70" y="182" width="46" height="46" fill="#ede9fe" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="93.0" y="210.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<rect x="116" y="182" width="46" height="46" fill="#ede9fe" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="139.0" y="210.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<rect x="162" y="182" width="46" height="46" fill="#f3f4f6" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="210.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">0</text>
+<rect x="208" y="182" width="46" height="46" fill="#ede9fe" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="231.0" y="210.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<rect x="254" y="182" width="46" height="46" fill="#ede9fe" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="277.0" y="210.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="334.0" y="210.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">→ 4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="48.0" y="256.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">R4</text>
+<rect x="70" y="228" width="46" height="46" fill="#ffffff" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="93.0" y="256.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">0</text>
+<rect x="116" y="228" width="46" height="46" fill="#ede9fe" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="139.0" y="256.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<rect x="162" y="228" width="46" height="46" fill="#ede9fe" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="256.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<rect x="208" y="228" width="46" height="46" fill="#f3f4f6" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="231.0" y="256.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">0</text>
+<rect x="254" y="228" width="46" height="46" fill="#ede9fe" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="277.0" y="256.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="334.0" y="256.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">→ 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="48.0" y="302.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">R5</text>
+<rect x="70" y="274" width="46" height="46" fill="#ffffff" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="93.0" y="302.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">0</text>
+<rect x="116" y="274" width="46" height="46" fill="#ffffff" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="139.0" y="302.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">0</text>
+<rect x="162" y="274" width="46" height="46" fill="#ede9fe" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="302.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<rect x="208" y="274" width="46" height="46" fill="#ede9fe" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="231.0" y="302.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">1</text>
+<rect x="254" y="274" width="46" height="46" fill="#f3f4f6" stroke="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="277.0" y="302.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="334.0" y="302.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">→ 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="334.0" y="78.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">somme</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="360.0" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">total : 2 + 3 + 4 + 3 + 2 = 14 = 2 × 7</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="36.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Le graphe des liaisons</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="400.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">7 liaisons ; R3 touche les 4 autres</text>
+</svg>

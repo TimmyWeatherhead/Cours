@@ -315,7 +315,77 @@ Le comptage est juste. La somme est paire, et il y a 4 sommets de degré impair 
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Compter les arêtes sans dessiner
+## Exercice 1 — Le réseau de quatre machines
+
+**Difficulté : 1/5**
+
+**Énoncé.** Quatre machines A, B, C et D sont reliées par des câbles réseau : A–B, A–C, B–C et C–D.
+
+1. Dessiner le graphe du réseau.
+2. Donner le degré de chaque machine.
+3. Vérifier la formule des degrés.
+4. Quelle machine, si elle tombe en panne, coupe D du reste du réseau ?
+
+**Solution**
+
+1. **Le graphe.** Quatre sommets A, B, C, D et quatre arêtes : A–B, A–C, B–C et C–D.
+2. **Les degrés.** A touche B et C : degré 2. B touche A et C : degré 2. C touche A, B et D : degré 3. D touche C : degré 1.
+3. **Contrôle.** $2 + 2 + 3 + 1 = 8$ et $2 \times 4 = 8$ ✓.
+4. **Le point fragile.** D n'a qu'un voisin, C. Si C tombe en panne, D est isolé.
+
+::: demonstration
+
+**Données.** Sommets A, B, C, D ; arêtes A–B, A–C, B–C, C–D, donc $a = 4$.
+
+**On cherche.** Le degré de chaque sommet, le contrôle de la somme, et le sommet dont la panne isole D.
+
+**Raisonnement.** Démonstration directe : on compte les arêtes qui touchent chaque sommet, puis on compare la somme au double du nombre d'arêtes.
+
+**Étape 1, les degrés.**
+
+$$\deg(A) = 2 \qquad \deg(B) = 2 \qquad \deg(C) = 3 \qquad \deg(D) = 1$$
+
+**Étape 2, la somme.**
+
+$$2 + 2 + 3 + 1 = 8$$
+
+**Étape 3, la formule des degrés.** Le double du nombre d'arêtes vaut :
+
+$$2a = 2 \times 4 = 8$$
+
+Les deux nombres sont égaux : le comptage est juste.
+
+**Étape 4, le voisin de D.** Comme $\deg(D) = 1$, D a un seul voisin : C. Sans C, D n'a plus d'arête.
+
+**Conclusion.** Les degrés sont 2, 2, 3 et 1 ; la panne de C isole D.
+
+:::
+
+```python run
+CABLES = [("A", "B"), ("A", "C"), ("B", "C"), ("C", "D")]
+MACHINES = ["A", "B", "C", "D"]
+
+degres = {m: sum(m in cable for cable in CABLES) for m in MACHINES}
+for machine, degre in degres.items():
+    print(f"degré de {machine} : {degre}")
+somme = sum(degres.values())
+print(f"somme : {somme} ; 2 × câbles : {2 * len(CABLES)} ; juste : {'oui' if somme == 2 * len(CABLES) else 'non'}")
+voisins_de_d = [m for cable in CABLES if "D" in cable for m in cable if m != "D"]
+print(f"voisins de D : {', '.join(voisins_de_d)}")
+```
+
+![Exercice 1 : réseau de 4 machines ; câbles A-B, A-C, B-C, C-D ; degrés A 2, B 2, C 3, D 1 ; somme 8 = 2 × 4 câbles ; le câble C-D est le seul vers D](img/rel-reseau-machines.svg)
+
+**Sur le graphe.**
+
+- **Triangle bleu.** A, B et C sont reliés deux à deux : chacun a deux voisins dans le triangle.
+- **Arête orange.** C–D est le seul câble qui touche D.
+- **Somme.** $2 + 2 + 3 + 1 = 8$, le double des 4 câbles.
+- **Interprétation.** C a le plus grand degré, et c'est aussi le seul passage vers D.
+
+## Exercice 2 — Compter les arêtes sans dessiner
+
+**Difficulté : 2/5**
 
 Un graphe a 5 sommets de degrés 1, 2, 2, 3 et 4.
 
@@ -388,7 +458,9 @@ print(f"1 + 2 + 2 + 2 = {1 + 2 + 2 + 2} : paire ? {(1 + 2 + 2 + 2) % 2 == 0}")
 - **Couleurs.** 4 arêtes violettes et 2 bleues.
 - **Interprétation.** On retrouve les 6 arêtes calculées à la question 1.
 
-## Exercice 2 — Relier tous les postes
+## Exercice 3 — Relier tous les postes
+
+**Difficulté : 3/5**
 
 Six postes doivent tous pouvoir communiquer deux à deux par une liaison directe.
 
@@ -453,7 +525,154 @@ for n in (6, 7):
 - **Poste P7.** Il apporte 6 traits orange, un vers chaque poste.
 - **Interprétation.** Chaque nouveau poste ajoute autant de liaisons qu'il y a déjà de postes : le total grimpe vite.
 
-## Exercice 3 — Le graphe des liaisons d'un montage (exercice pivot : conception mécanique)
+## Exercice 4 — Lire une matrice d'adjacence
+
+**Difficulté : 3/5**
+
+**Énoncé.** Cinq robots R1 à R5 d'une cellule échangent des données. Le tableau ci-dessous est la matrice d'adjacence du réseau : le 1 à la ligne $i$ et à la colonne $j$ signifie que les robots $i$ et $j$ sont reliés.
+
+$$M = \begin{pmatrix} 0 & 1 & 1 & 0 & 0 \\ 1 & 0 & 1 & 1 & 0 \\ 1 & 1 & 0 & 1 & 1 \\ 0 & 1 & 1 & 0 & 1 \\ 0 & 0 & 1 & 1 & 0 \end{pmatrix}$$
+
+1. Pourquoi la matrice est-elle symétrique, avec des 0 sur la diagonale ?
+2. Donner le degré de chaque robot.
+3. Combien le réseau a-t-il de liaisons ? Les écrire.
+4. Quel robot est relié à tous les autres ?
+
+**Solution**
+
+1. **Symétrie.** Une liaison entre R1 et R2 relie aussi R2 à R1 : le 1 apparaît à la ligne 1, colonne 2, et à la ligne 2, colonne 1. Un robot n'est pas relié à lui-même : la diagonale ne porte que des 0.
+2. **Degrés.** Le degré d'un robot est la somme de sa ligne : 2, 3, 4, 3 et 2.
+3. **Liaisons.** La somme des degrés vaut 14, donc il y a $14 / 2 = 7$ liaisons. Au-dessus de la diagonale, on lit : R1–R2, R1–R3, R2–R3, R2–R4, R3–R4, R3–R5 et R4–R5.
+4. **Robot central.** R3 a le degré 4, soit les 4 autres robots : il est relié à tous.
+
+::: demonstration
+
+**Données.** La matrice $M$ ci-dessus, de terme $m_{ij}$ à la ligne $i$ et à la colonne $j$.
+
+**On cherche.** Les degrés, le nombre $a$ de liaisons et le robot relié à tous.
+
+**Raisonnement.** Démonstration directe : chaque 1 d'une ligne $i$ marque un voisin du robot $i$ ; on additionne la ligne pour avoir le degré, puis on applique la formule des degrés.
+
+**Étape 1, le degré est la somme d'une ligne.**
+
+$$\deg(R_i) = \sum_{j=1}^{5} m_{ij}$$
+
+Ligne par ligne : $\deg(R_1) = 2$, $\deg(R_2) = 3$, $\deg(R_3) = 4$, $\deg(R_4) = 3$, $\deg(R_5) = 2$.
+
+**Étape 2, la somme des degrés.**
+
+$$2 + 3 + 4 + 3 + 2 = 14$$
+
+**Étape 3, la formule des degrés.** On remplace dans $\sum \deg(v) = 2a$ :
+
+$$14 = 2a \quad \text{donc} \quad a = 7$$
+
+**Étape 4, le robot relié à tous.** Un robot relié aux 4 autres a le degré $5 - 1 = 4$. Seul R3 a le degré 4.
+
+**Conclusion.** Les degrés sont 2, 3, 4, 3 et 2 ; le réseau a 7 liaisons ; R3 est relié à tous les autres robots.
+
+:::
+
+```python run
+ROBOTS = ["R1", "R2", "R3", "R4", "R5"]
+M = [
+    [0, 1, 1, 0, 0],
+    [1, 0, 1, 1, 0],
+    [1, 1, 0, 1, 1],
+    [0, 1, 1, 0, 1],
+    [0, 0, 1, 1, 0],
+]
+
+taille = len(ROBOTS)
+symetrique = all(M[i][j] == M[j][i] for i in range(taille) for j in range(taille))
+print(f"matrice symétrique : {'oui' if symetrique else 'non'}")
+degres = [sum(ligne) for ligne in M]
+for robot, degre in zip(ROBOTS, degres):
+    print(f"degré de {robot} : {degre}")
+liaisons = [f"{ROBOTS[i]}-{ROBOTS[j]}" for i in range(taille) for j in range(i + 1, taille) if M[i][j]]
+print(f"{sum(degres)} / 2 = {len(liaisons)} liaisons : {', '.join(liaisons)}")
+centraux = [r for r, d in zip(ROBOTS, degres) if d == taille - 1]
+print(f"relié à tous : {', '.join(centraux)}")
+```
+
+![Exercice 4 : 1. matrice d'adjacence des robots R1 à R5, sommes des lignes 2, 3, 4, 3, 2, total 14. 2. Graphe : R1-R2, R1-R3, R2-R3, R2-R4, R3-R4, R3-R5, R4-R5, soit 7 liaisons ; R3 est relié aux 4 autres](img/rel-matrice.svg)
+
+**Sur le graphe.**
+
+- **Matrice.** Les cases violettes sont les 1 ; la colonne « somme » donne les degrés.
+- **Graphe.** Chaque 1 au-dessus de la diagonale devient une arête : 7 en tout.
+- **Arêtes violettes.** Ce sont les 4 liaisons de R3, une vers chaque autre robot.
+- **Interprétation.** La matrice et le dessin portent la même information ; la matrice se lit sans rien dessiner.
+
+## Exercice 5 — Sept robots, combien de voisins ?
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un fabricant veut relier 7 robots de façon que chaque robot échange avec exactement le même nombre $k$ d'autres robots, pour répartir la charge.
+
+1. Est-ce possible avec $k = 3$ ?
+2. Avec $k = 4$, combien faut-il de liaisons ?
+3. Proposer un réseau qui marche avec $k = 4$.
+
+**Solution**
+
+1. **$k = 3$.** La somme des degrés vaudrait $7 \times 3 = 21$, un nombre impair. Or elle vaut toujours le double du nombre de liaisons. C'est **impossible**.
+2. **$k = 4$.** La somme vaut $7 \times 4 = 28$, donc il faut $28 / 2 = 14$ liaisons.
+3. **Construction.** On place les robots en cercle. Chacun se relie à ses deux voisins immédiats, puis aux deux robots situés deux places plus loin. Chaque robot a ainsi 4 voisins.
+
+::: demonstration
+
+**Données.** $n = 7$ robots, tous de degré $k$.
+
+**On cherche.** Si $k = 3$ est possible, le nombre $a$ de liaisons pour $k = 4$, et un réseau qui convient.
+
+**Raisonnement.** Démonstration par l'absurde pour $k = 3$ : si le réseau existait, la formule des degrés imposerait $21 = 2a$. Démonstration directe pour $k = 4$, puis une construction qu'on vérifie.
+
+**Étape 1, la formule des degrés.** Les 7 robots ont le même degré $k$ :
+
+$$\sum \deg(v) = 7k = 2a$$
+
+**Étape 2, le cas $k = 3$.** On aurait $21 = 2a$. Un double est pair ; 21 est impair. Aucun entier $a$ ne convient : le réseau n'existe pas.
+
+**Étape 3, le cas $k = 4$.**
+
+$$28 = 2a \quad \text{donc} \quad a = 14$$
+
+**Étape 4, la construction.** On numérote les robots de 1 à 7 en cercle. Le robot $i$ est relié aux robots $i \pm 1$ et $i \pm 2$, en comptant après 7 à partir de 1. Ces 4 robots sont distincts entre eux et différents de $i$, car $7 > 4$. Chaque robot a donc le degré 4.
+
+**Étape 5, le contrôle.** Le cercle des voisins immédiats donne 7 liaisons, celui des robots à deux places en donne 7 autres : $7 + 7 = 14$ ✓.
+
+**Conclusion.** Avec 3 voisins chacun, c'est impossible ; avec 4 voisins, il faut 14 liaisons, et le réseau en cercle de l'étape 4 convient.
+
+:::
+
+```python run
+ROBOTS = 7
+SAUTS = (1, 2)          # voisins immédiats, puis deux places plus loin
+
+for k in (3, 4):
+    somme = ROBOTS * k
+    possible = somme % 2 == 0
+    print(f"k = {k} : somme {somme}, {'possible' if possible else 'impossible (somme impaire)'}")
+
+liaisons = {tuple(sorted((i, (i + s) % ROBOTS))) for i in range(ROBOTS) for s in SAUTS}
+degres = [sum(i in liaison for liaison in liaisons) for i in range(ROBOTS)]
+print(f"réseau en cercle : {len(liaisons)} liaisons ; degrés {degres}")
+print(f"tous de degré 4 : {'oui' if set(degres) == {4} else 'non'}")
+```
+
+![Exercice 5 : 7 robots R1 à R7 placés en cercle ; chacun relié à ses 2 voisins immédiats (7 liaisons bleues) et aux 2 robots situés deux places plus loin (7 liaisons violettes) ; chaque robot a le degré 4 ; total 7 × 4 / 2 = 14 liaisons](img/rel-robots.svg)
+
+**Sur le graphe.**
+
+- **Heptagone bleu.** Chaque robot touche ses deux voisins immédiats : 7 liaisons.
+- **Étoile violette.** Chaque robot touche les deux robots situés deux places plus loin : 7 liaisons de plus.
+- **Degrés.** Chaque sommet porte 2 traits bleus et 2 violets : degré 4.
+- **Interprétation.** Avec un nombre impair de robots, le degré commun doit être pair ; c'est pourquoi 3 était impossible.
+
+## Exercice 6 — Le graphe des liaisons d'un montage
+
+**Difficulté : 4/5**
 
 Un ensemble se monte à partir de cinq pièces : le carter S1, l'arbre S2, les roulements S3, la poulie S4 et le joint à lèvre S5. Dans la coupe ci-dessous, les contacts sont : carter–roulements, arbre–roulements, arbre–poulie, carter–joint et arbre–joint.
 
@@ -524,6 +743,126 @@ print("voisins de S4 sans l'arbre :", [a for a in sans_arbre if "S4" in a])
 - **Arête S2–S4.** C'est la seule qui touche la poulie (degré 1).
 - **Interprétation.** Retirer S2 isolerait S4, comme dit à la question 3.
 
+## Exercice 7 — Câbler les armoires d'un atelier (exercice pivot : réseau industriel)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un atelier compte 6 armoires de commande A1 à A6 à relier par un réseau. Un câble posé coûte 150 €. Deux plans sont possibles. Plan 1 : un câble direct entre chaque paire d'armoires. Plan 2 : chaque armoire reliée par un câble à un commutateur central S, qui coûte 900 €.
+
+![Exercice 7 : 1. six armoires A1 à A6 reliées deux à deux, graphe complet de 15 câbles à 150 € posés. 2. Les mêmes six armoires reliées en étoile à un commutateur S à 900 € : 6 câbles, degré de S égal à 6, degré de chaque armoire égal à 1](img/rel-armoires.svg)
+
+**Rappel.** Les [fonctions affines](../fil-1-linearite/proportionnalite-fonctions.md) : un coût de la forme $b + an$ part de $b$ et augmente de $a$ à chaque unité de plus.
+
+**Rappel.** Le [second degré](../fil-1-linearite/polynomes-second-degre.md) : l'équation $ax^2 + bx + c = 0$, avec $\Delta = b^2 - 4ac > 0$, a deux solutions $\dfrac{-b \pm \sqrt{\Delta}}{2a}$.
+
+1. Plan 1 : combien de câbles ? Quel coût ?
+2. Plan 2 : donner le degré de S et celui d'une armoire, vérifier la formule des degrés, puis calculer le coût.
+3. Pour $n$ armoires, écrire le coût de chaque plan. Jusqu'à combien d'armoires le plan 1 est-il le moins cher ?
+4. Si le commutateur tombe en panne, que devient le réseau du plan 2 ? On envisage de doubler le commutateur : deux commutateurs, et chaque armoire reliée aux deux. Quel coût ? Quel plan retenir pour 6 armoires ?
+
+**Solution**
+
+1. **Plan 1.** C'est un graphe complet à 6 sommets : $6 \times 5 / 2 = 15$ câbles, soit $15 \times 150 = 2\,250$ €.
+2. **Plan 2.** S touche les 6 armoires : degré 6. Chaque armoire touche S seul : degré 1. La somme $6 + 6 \times 1 = 12$ vaut bien $2 \times 6$ câbles. Coût : $900 + 6 \times 150 = 1\,800$ €.
+3. **Pour $n$ armoires.** Plan 1 : $75n(n - 1)$ €. Plan 2 : $900 + 150n$ €. L'égalité donne $n^2 - 3n - 12 = 0$, de solution positive $n \approx 5{,}27$. Le plan 1 est le moins cher jusqu'à 5 armoires.
+4. **Panne et doublement.** Si S tombe, toutes les armoires passent au degré 0 : plus aucune liaison. Avec deux commutateurs : $2 \times 900 + 12 \times 150 = 3\,600$ €.
+
+::: demonstration
+
+**Données.** $n$ armoires ; câble posé 150 € ; commutateur 900 €.
+
+**On cherche.** Le coût de chaque plan, le nombre d'armoires à coût égal, l'effet d'une panne de S et le coût du commutateur doublé.
+
+**Raisonnement.** Démonstration directe : la formule du graphe complet et la formule des degrés comptent les câbles ; on écrit les coûts, puis on résout l'équation du second degré de leur égalité.
+
+**Étape 1, le plan 1.** Le graphe complet à $n$ sommets a $\dfrac{n(n-1)}{2}$ arêtes. Son coût vaut :
+
+$$C_1(n) = 150 \times \frac{n(n-1)}{2} = 75n(n-1)$$
+
+Pour $n = 6$ : $C_1(6) = 75 \times 6 \times 5 = 2\,250$ €.
+
+**Étape 2, le plan 2.** Le graphe a $n + 1$ sommets et $n$ arêtes. Contrôle par les degrés pour $n = 6$ :
+
+$$\deg(S) + 6 \times 1 = 6 + 6 = 12 = 2 \times 6$$
+
+Le coût est une fonction affine de $n$ :
+
+$$C_2(n) = 900 + 150n$$
+
+Pour $n = 6$ : $C_2(6) = 900 + 900 = 1\,800$ €.
+
+**Étape 3, l'égalité des coûts.** On écrit $C_1(n) = C_2(n)$ :
+
+$$75n^2 - 75n = 900 + 150n$$
+
+On regroupe tout à gauche, puis on divise par 75 :
+
+$$n^2 - 3n - 12 = 0$$
+
+**Étape 4, le discriminant.**
+
+$$\Delta = (-3)^2 - 4 \times 1 \times (-12) = 9 + 48 = 57$$
+
+La solution positive vaut :
+
+$$n = \frac{3 + \sqrt{57}}{2} \approx 5{,}27$$
+
+Le coefficient de $n^2$ est positif : $C_1 - C_2$ est négatif entre les racines. Pour $2 \leqslant n \leqslant 5$, le plan 1 coûte moins ; dès $n = 6$, il coûte plus.
+
+**Étape 5, la panne de S.** Toutes les arêtes du plan 2 touchent S. Retirer S retire les 6 arêtes : chaque armoire passe au degré 0.
+
+**Étape 6, le commutateur doublé.** Deux commutateurs et deux câbles par armoire :
+
+$$C_3(n) = 2 \times 900 + 2 \times 150n = 1\,800 + 300n$$
+
+Pour $n = 6$ : $C_3(6) = 1\,800 + 1\,800 = 3\,600$ €.
+
+**Conclusion.** Pour 6 armoires : 2 250 € en graphe complet, 1 800 € en étoile, 3 600 € en étoile doublée. L'étoile simple tombe entière avec son commutateur ; dans le graphe complet, une panne d'armoire ou de câble ne coupe aucune autre liaison.
+
+:::
+
+```python run
+from math import sqrt
+
+CABINETS = 6
+CABLE = 150         # € par câble posé
+SWITCH = 900        # € par commutateur
+
+
+def fr(value):
+    return f"{value:,.2f}".replace(",", " ").replace(".", ",").removesuffix(",00")
+
+
+def complete_cost(n):
+    return CABLE * n * (n - 1) // 2
+
+
+def star_cost(n, switches=1):
+    return switches * (SWITCH + CABLE * n)
+
+print(f"plan 1 : {CABINETS * (CABINETS - 1) // 2} câbles, {fr(complete_cost(CABINETS))} €")
+print(f"plan 2 : {CABINETS} câbles, {fr(star_cost(CABINETS))} €")
+print(f"degrés du plan 2 : S {CABINETS}, armoires 1 ; somme {CABINETS + CABINETS} = 2 × {CABINETS}")
+delta = 3 ** 2 + 4 * 12
+print(f"Δ = {delta} ; coûts égaux pour n = {fr((3 + sqrt(delta)) / 2)}")
+for n in range(4, 8):
+    moins_cher = "plan 1" if complete_cost(n) < star_cost(n) else "plan 2"
+    print(f"n = {n} : plan 1 {fr(complete_cost(n))} €, plan 2 {fr(star_cost(n))} € → {moins_cher}")
+print(f"étoile doublée : {fr(star_cost(CABINETS, switches=2))} €")
+```
+
+![Exercice 7 : coût du câblage selon le nombre n d'armoires, de 2 à 8 ; graphe complet 75n(n − 1) (bleu) ; étoile 900 + 150n (orange) ; égalité en n ≈ 5,27 ; pour 6 armoires : 2 250 € contre 1 800 € ; étoile doublée 1 800 + 300n : 3 600 € (violet)](img/rel-armoires-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Le graphe complet : son coût suit une parabole, car le nombre de câbles grandit comme $n^2$.
+- **Droite orange.** L'étoile : 900 € de commutateur, puis 150 € par armoire.
+- **Point vert.** Les coûts se croisent en $n \approx 5{,}27$ : jusqu'à 5 armoires, le graphe complet coûte moins.
+- **Points en $n = 6$.** 2 250 € en complet, 1 800 € en étoile, 3 600 € en étoile doublée.
+- **Interprétation.** La sûreté contre une panne coûte 450 € avec le graphe complet, contre 1 800 € en doublant le commutateur.
+
+**Décision : on câble les 6 armoires en graphe complet, pour 2 250 € ; c'est 450 € de plus que l'étoile, mais aucune panne d'un câble ou d'une armoire n'isole les autres, et c'est 1 350 € de moins que l'étoile doublée.**
+
 # Ce qu'il faut retenir
 
 - Un graphe, ce sont des sommets (les objets) et des arêtes (les relations) ; la position des points n'a pas de sens.
@@ -541,9 +880,13 @@ print("voisins de S4 sans l'arbre :", [a for a in sans_arbre if "S4" in a])
 | Compter les arêtes sans dessiner | $\sum \deg(v) = 2 \times$ arêtes | Les formules |
 | Vérifier un comptage de degrés | la somme doit être paire et valoir 2 × arêtes | Exemple travaillé |
 | Savoir si des degrés sont possibles | nombre pair de degrés impairs | Les formules |
-| Compter les liaisons d'un groupe complet | $\frac{n(n-1)}{2}$ | Exercice 2 |
+| Lire les degrés d'un petit réseau | compter les arêtes de chaque sommet | Exercice 1 |
+| Compter les liaisons d'un groupe complet | $\frac{n(n-1)}{2}$ | Exercice 3 |
+| Lire une matrice d'adjacence | degré = somme de la ligne | Exercice 4 |
+| Savoir si tous les sommets peuvent avoir le même degré $k$ | $n \times k$ doit être pair | Exercice 5 |
 | Repérer l'élément central | degré maximal, seul passage vers d'autres | Exemple travaillé |
-| Modéliser un montage | une arête par contact entre pièces | Exercice 3 |
+| Modéliser un montage | une arête par contact entre pièces | Exercice 6 |
+| Choisir entre graphe complet et étoile | coûts $75n(n-1)$ et $900 + 150n$, panne du centre | Exercice 7 |
 | Représenter une relation à sens unique ou chiffrée | arc (flèche), poids sur la liaison | Orienter et pondérer |
 
 # Ressources et liens

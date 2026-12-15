@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : opérateurs O1 à O4, postes P1 à P4 ; compétences O1 : P1, P2 ; O2 : P1 ; O3 : P2, P3 ; O4 : P3, P4. 1. Affectation gloutonne O1-P1, O3-P2, O4-P3 (vert) : O2 reste seul. 2. Chaîne alternée O2, P1, O1, P2, O3, P3, O4, P4 inversée : O2-P1, O1-P2, O3-P3, O4-P4, quatre affectations</title>
+<rect x="1" y="1" width="898" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="132.0" y1="90.0" x2="318.0" y2="90.0" stroke="#059669" stroke-width="4"/>
+<line x1="130.9" y1="96.8" x2="319.1" y2="158.2" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="130.9" y1="158.2" x2="319.1" y2="96.8" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="130.9" y1="233.2" x2="319.1" y2="171.8" stroke="#059669" stroke-width="4"/>
+<line x1="132.0" y1="240.0" x2="318.0" y2="240.0" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="130.9" y1="308.2" x2="319.1" y2="246.8" stroke="#059669" stroke-width="4"/>
+<line x1="132.0" y1="315.0" x2="318.0" y2="315.0" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="582.0" y1="90.0" x2="768.0" y2="90.0" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="580.9" y1="96.8" x2="769.1" y2="158.2" stroke="#059669" stroke-width="4"/>
+<line x1="580.9" y1="158.2" x2="769.1" y2="96.8" stroke="#059669" stroke-width="4"/>
+<line x1="580.9" y1="233.2" x2="769.1" y2="171.8" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="582.0" y1="240.0" x2="768.0" y2="240.0" stroke="#059669" stroke-width="4"/>
+<line x1="580.9" y1="308.2" x2="769.1" y2="246.8" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="582.0" y1="315.0" x2="768.0" y2="315.0" stroke="#059669" stroke-width="4"/>
+<circle cx="110.0" cy="90.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="95.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">O1</text>
+<circle cx="340.0" cy="90.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="95.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P1</text>
+<circle cx="110.0" cy="165.0" r="22" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="170.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">O2</text>
+<circle cx="340.0" cy="165.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="170.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P2</text>
+<circle cx="110.0" cy="240.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="245.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">O3</text>
+<circle cx="340.0" cy="240.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="245.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P3</text>
+<circle cx="110.0" cy="315.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="320.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">O4</text>
+<circle cx="340.0" cy="315.0" r="22" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="320.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P4</text>
+<circle cx="560.0" cy="90.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="95.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">O1</text>
+<circle cx="790.0" cy="90.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="95.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P1</text>
+<circle cx="560.0" cy="165.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="170.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">O2</text>
+<circle cx="790.0" cy="165.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="170.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P2</text>
+<circle cx="560.0" cy="240.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="245.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">O3</text>
+<circle cx="790.0" cy="240.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="245.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P3</text>
+<circle cx="560.0" cy="315.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="320.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">O4</text>
+<circle cx="790.0" cy="315.0" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="320.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Affectation gloutonne : 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Après la chaîne alternée : 4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="386.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">O2 et P4 restent libres</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="386.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">chacun a son poste</text>
+</svg>

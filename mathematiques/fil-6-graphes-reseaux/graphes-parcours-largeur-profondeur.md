@@ -142,7 +142,7 @@ Dans le **parcours en profondeur**, on supprime toujours le **dernier** élémen
 
 C'est la méthode de celui qui sort d'un labyrinthe en suivant un mur.
 
-Depuis M, on va toujours vers le premier voisin pas encore visité, dans l'ordre alphabétique, et on revient en arrière quand on est bloqué : l'ordre de visite est M, A, C, B, D, E, K (c'est l'exercice 1).
+Depuis M, on va toujours vers le premier voisin pas encore visité, dans l'ordre alphabétique, et on revient en arrière quand on est bloqué : l'ordre de visite est M, A, C, B, D, E, K (c'est l'exercice 2).
 
 Pour retrouver cet ordre avec la liste, on ne marque un sommet vu qu'au moment où on le supprime, et on ajoute ses voisins dans l'ordre alphabétique inverse ; un sommet déjà vu qu'on supprime est ignoré.
 
@@ -204,7 +204,7 @@ Le fil 5 n'étudie ni file ni pile : il apporte la boucle `while` de l'[algorith
 Attention à l'ordre de visite donné par la pile :
 
 - **Avec les trois règles du début.** On marque un sommet vu dès qu'on l'empile, et on empile les voisins dans l'ordre alphabétique. La pile visite alors l'atelier dans l'ordre M, B, D, E, K, C, A : c'est bien un parcours en profondeur.
-- **Ordre du schéma.** L'ordre M, A, C, B, D, E, K du schéma et de l'exercice 1 est celui de la version récursive, qui s'enfonce toujours dans le premier voisin jamais vu.
+- **Ordre du schéma.** L'ordre M, A, C, B, D, E, K du schéma et de l'exercice 2 est celui de la version récursive, qui s'enfonce toujours dans le premier voisin jamais vu.
 - **Pour le retrouver avec une pile.** On ne marque un sommet vu qu'au moment où on le retire, on empile ses voisins dans l'ordre alphabétique inverse, et on ignore un sommet déjà vu qu'on retire.
 :::
 
@@ -405,7 +405,7 @@ print("postes vus :", len(distance), "sur", len(voisins))
 
 > **Piège classique** : oublier de marquer un sommet comme vu au moment où on le met en attente. Il peut alors entrer deux fois dans la file, et sur un graphe avec un cycle, le programme ne s'arrête plus.
 
-> **Piège n°2** : croire que le parcours en profondeur donne les distances. Dans l'exercice 1, il atteint B en quatrième position, par M → A → C → B, alors que B est voisin de M : $d(B) = 1$. Seul le parcours en largeur donne les distances.
+> **Piège n°2** : croire que le parcours en profondeur donne les distances. Dans l'exercice 2, il atteint B en quatrième position, par M → A → C → B, alors que B est voisin de M : $d(B) = 1$. Seul le parcours en largeur donne les distances.
 
 > **Piège n°3** : appliquer le parcours en largeur à des liaisons de longueurs différentes. Il compte des liaisons, pas des mètres. Dès que les allées n'ont pas la même longueur, il faut l'algorithme de [Dijkstra](graphes-pondere-dijkstra.md).
 
@@ -413,7 +413,87 @@ print("postes vus :", len(distance), "sur", len(voisins))
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — En profondeur, et les cycles
+## Exercice 1 — Les couches autour du magasin
+
+**Difficulté : 1/5**
+
+**Énoncé.** Cinq postes sont reliés par des allées : M–A, M–B, A–C, B–C et C–D. Les voisins sont rangés dans l'ordre alphabétique, avec M en premier.
+
+1. Faire le parcours en largeur depuis M. Donner l'ordre de visite.
+2. Donner la distance de chaque poste à M, en nombre d'allées.
+3. Donner un trajet le plus court de M à D.
+
+**Solution**
+
+1. **L'ordre.** M fait entrer A et B dans la file. A fait entrer C. B n'apporte rien de nouveau, car C est déjà vu. C fait entrer D. L'ordre est M, A, B, C, D.
+2. **Les distances.** $d(M) = 0$ ; $d(A) = d(B) = 1$ ; $d(C) = 2$ ; $d(D) = 3$.
+3. **Le trajet.** D a été découvert par C, C par A, A par M : M → A → C → D, en 3 allées.
+
+::: demonstration
+
+**Données.** Allées M–A, M–B, A–C, B–C, C–D ; départ M.
+
+**On cherche.** La distance de chaque poste à M et un plus court trajet de M à D.
+
+**Raisonnement.** Démonstration directe : on déroule la file et on note $d(v) = d(u) + 1$ à chaque découverte, puis on remonte les prédécesseurs.
+
+**Étape 1, la couche 0.** $d(M) = 0$.
+
+**Étape 2, la couche 1.** M découvre A et B :
+
+$$d(A) = d(B) = 0 + 1 = 1$$
+
+**Étape 3, la couche 2.** A découvre C ; B ne découvre rien :
+
+$$d(C) = 1 + 1 = 2$$
+
+**Étape 4, la couche 3.** C découvre D :
+
+$$d(D) = 2 + 1 = 3$$
+
+**Étape 5, les prédécesseurs.** $D \leftarrow C \leftarrow A \leftarrow M$.
+
+**Conclusion.** Le plus court trajet de M à D compte 3 allées : M → A → C → D.
+
+:::
+
+```python run
+from collections import deque
+
+VOISINS = {"M": ["A", "B"], "A": ["M", "C"], "B": ["M", "C"], "C": ["A", "B", "D"], "D": ["C"]}
+DEPART, ARRIVEE = "M", "D"
+
+distance = {DEPART: 0}
+predecesseur = {}
+file = deque([DEPART])
+ordre = []
+while file:
+    sommet = file.popleft()
+    ordre.append(sommet)
+    for voisin in VOISINS[sommet]:
+        if voisin not in distance:
+            distance[voisin] = distance[sommet] + 1
+            predecesseur[voisin] = sommet
+            file.append(voisin)
+print(f"ordre de visite : {', '.join(ordre)}")
+print(f"distances : {distance}")
+trajet = [ARRIVEE]
+while trajet[-1] != DEPART:
+    trajet.append(predecesseur[trajet[-1]])
+print(f"trajet : {' → '.join(reversed(trajet))}, {distance[ARRIVEE]} allées")
+```
+
+![Exercice 1 : parcours en largeur depuis M ; liaisons M-A, M-B, A-C, B-C, C-D ; distances d(M) = 0, d(A) = d(B) = 1, d(C) = 2, d(D) = 3 ; trajet le plus court M, A, C, D en vert](img/par-couches-simple.svg)
+
+**Sur le graphe.**
+
+- **Couleurs.** Une couleur par couche : M seul en couche 0, A et B en couche 1, C en 2, D en 3.
+- **Allées vertes.** Le trajet M → A → C → D retrouvé par les prédécesseurs.
+- **Interprétation.** Passer par B donne un autre trajet de même longueur ; le parcours garde le premier trouvé.
+
+## Exercice 2 — En profondeur, et les cycles
+
+**Difficulté : 2/5**
 
 On reprend l'atelier de l'exemple, avec les mêmes listes de voisins.
 
@@ -479,7 +559,7 @@ print("ordre :", ", ".join(ordre))
 print("liaisons qui ferment un cycle :", retours)
 ```
 
-![Exercice 1 : parcours en profondeur depuis M, ordre M, A, C, B, D, E, K ; arbre orange M-A, A-C, C-B, B-D, D-E, E-K ; les arêtes B-M et E-C en rouge mènent à des sommets déjà vus : deux cycles M, A, C, B et C, B, D, E](img/par-graphe-ex1.svg)
+![Exercice 2 : parcours en profondeur depuis M, ordre M, A, C, B, D, E, K ; arbre orange M-A, A-C, C-B, B-D, D-E, E-K ; les arêtes B-M et E-C en rouge mènent à des sommets déjà vus : deux cycles M, A, C, B et C, B, D, E](img/par-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -488,7 +568,9 @@ print("liaisons qui ferment un cycle :", retours)
 - **Pointillés rouges.** Les liaisons B–M et E–C de la question 2.
 - **Interprétation.** Chaque pointillé rouge ajouté au chemin orange forme une boucle : deux liaisons de trop, deux cycles.
 
-## Exercice 2 — Un câble coupé dans le réseau de l'usine
+## Exercice 3 — Un câble coupé dans le réseau de l'usine
+
+**Difficulté : 3/5**
 
 Huit machines sont reliées par dix câbles : 1–2, 1–3, 2–3, 3–4, 4–5, 5–6, 6–7, 6–8, 7–8 et 4–7. Le serveur est branché sur la machine 1.
 
@@ -554,7 +636,7 @@ print("sans 4-7 ni 5-6 :", vues_depuis(1, sans_47_56))
 print("depuis 6 :", vues_depuis(6, sans_47_56))
 ```
 
-![Exercice 2 : 1. Câble 4-7 coupé (croix rouge) : depuis la machine 1 on atteint encore les 8 machines par 4, 5, 6 : réseau connexe. 2. Câble 5-6 coupé aussi : deux morceaux, machines 1 à 5 en bleu, machines 6, 7, 8 en orange, injoignables depuis 1](img/par-graphe-ex2.svg)
+![Exercice 3 : 1. Câble 4-7 coupé (croix rouge) : depuis la machine 1 on atteint encore les 8 machines par 4, 5, 6 : réseau connexe. 2. Câble 5-6 coupé aussi : deux morceaux, machines 1 à 5 en bleu, machines 6, 7, 8 en orange, injoignables depuis 1](img/par-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -562,13 +644,185 @@ print("depuis 6 :", vues_depuis(6, sans_47_56))
 - **Dessin 2.** La seconde croix sur 5–6 coupe ce dernier chemin : le morceau orange 6, 7, 8 est isolé.
 - **Interprétation.** Le câble 5–6 était devenu le seul passage : c'est lui qu'il fallait réparer en premier.
 
-## Exercice 3 — Le trajet d'un chariot autonome (exercice pivot : logistique interne)
+## Exercice 4 — Combien de sauts jusqu'au capteur le plus loin ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un serveur, branché sur le capteur 1, interroge six capteurs reliés par sept liaisons : 1–2, 1–3, 2–4, 3–4, 4–5, 5–6 et 3–6. Un message met 1 saut pour passer d'un capteur à un voisin. Les voisins sont rangés dans l'ordre croissant.
+
+1. Faire le parcours en largeur depuis 1 : ordre de visite et nombre de sauts jusqu'à chaque capteur.
+2. Combien d'opérations élémentaires demande ce parcours ?
+3. Le cahier des charges impose au plus 2 sauts. Est-il respecté ? On ajoute la liaison 3–5 : que devient le capteur 5 ?
+
+**Solution**
+
+1. **Le parcours.** 1 fait entrer 2 et 3. 2 fait entrer 4. 3 fait entrer 6, car 4 est déjà vu. 4 fait entrer 5. 6 et 5 n'apportent rien. Ordre : 1, 2, 3, 4, 6, 5. Sauts : 1 pour 2 et 3 ; 2 pour 4 et 6 ; 3 pour 5.
+2. **Le travail.** Avec $n = 6$ et $a = 7$ : $N_{\text{opérations}} = 6 + 2 \times 7 = 20$.
+3. **Le cahier des charges.** Le capteur 5 est à 3 sauts : il n'est pas respecté. Avec 3–5, le capteur 3 découvre 5 : $d(5) = 1 + 1 = 2$. Tous les capteurs sont alors à 2 sauts au plus.
+
+::: demonstration
+
+**Données.** Liaisons 1–2, 1–3, 2–4, 3–4, 4–5, 5–6, 3–6 ; $n = 6$, $a = 7$.
+
+**On cherche.** Le nombre de sauts de chaque capteur, le travail du parcours, et l'effet de la liaison 3–5.
+
+**Raisonnement.** Démonstration directe : le parcours en largeur donne les vraies distances, $d(v) = d(u) + 1$ ; la formule du travail donne le nombre d'opérations.
+
+**Étape 1, les couches.** $d(1) = 0$, puis $d(2) = d(3) = 1$. Le capteur 2 découvre 4 et le capteur 3 découvre 6 :
+
+$$d(4) = d(6) = 1 + 1 = 2$$
+
+Le capteur 4 découvre 5 :
+
+$$d(5) = 2 + 1 = 3$$
+
+**Étape 2, le travail.**
+
+$$N_{\text{opérations}} = n + 2a = 6 + 14 = 20$$
+
+**Étape 3, la liaison 3–5.** Le capteur 3 sort de la file avant le capteur 4, et 5 est son voisin :
+
+$$d(5) = d(3) + 1 = 2$$
+
+Les autres distances ne changent pas, car aucune n'empruntait le capteur 5.
+
+**Conclusion.** Sans la liaison 3–5, le capteur 5 est à 3 sauts et le cahier des charges n'est pas tenu ; avec elle, le plus loin est à 2 sauts.
+
+:::
+
+```python run
+from collections import deque
+
+LIAISONS = [(1, 2), (1, 3), (2, 4), (3, 4), (4, 5), (5, 6), (3, 6)]
+SERVEUR = 1
+SAUTS_MAX = 2
+
+
+def sauts(liaisons):
+    voisins = {}
+    for a, b in liaisons:
+        voisins.setdefault(a, []).append(b)
+        voisins.setdefault(b, []).append(a)
+    distance = {SERVEUR: 0}
+    file = deque([SERVEUR])
+    while file:
+        capteur = file.popleft()
+        for voisin in sorted(voisins[capteur]):
+            if voisin not in distance:
+                distance[voisin] = distance[capteur] + 1
+                file.append(voisin)
+    return distance
+
+for nom, liaisons in (("réseau actuel", LIAISONS), ("avec 3-5", LIAISONS + [(3, 5)])):
+    d = sauts(liaisons)
+    pire = max(d.values())
+    print(f"{nom} : ordre {list(d)} ; sauts {d} ; au plus {SAUTS_MAX} : {'oui' if pire <= SAUTS_MAX else 'non'}")
+print(f"opérations : {len(sauts(LIAISONS)) + 2 * len(LIAISONS)}")
+```
+
+![Exercice 4 : réseau de capteurs 1-2, 1-3, 2-4, 3-4, 4-5, 5-6, 3-6 ; distances depuis le serveur 1 : capteurs 2 et 3 à 1 saut, 4 et 6 à 2 sauts, 5 à 3 sauts ; la liaison ajoutée 3-5 (pointillé violet) ramène le capteur 5 à 2 sauts](img/par-capteurs.svg)
+
+**Sur le graphe.**
+
+- **Couleurs.** Une couleur par nombre de sauts : bleu pour 1, vert pour 2, orange pour le capteur 5, à 3 sauts.
+- **Pointillé violet.** La liaison 3–5 : elle place le capteur 5 juste derrière le capteur 3.
+- **Interprétation.** Pour raccourcir le pire cas, on relie le capteur le plus loin à un capteur proche du serveur.
+
+## Exercice 5 — Les tuyaux qu'on peut fermer
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un compresseur C alimente cinq postes P1 à P5 par six tuyaux : C–P1, C–P2, P1–P3, P2–P3, P3–P4 et P4–P5. Pour une maintenance, on veut fermer un tuyau sans priver aucun poste d'air.
+
+1. Faire le parcours en profondeur depuis C, en prenant toujours le premier voisin jamais vu (ordre C, P1, P2, P3, P4, P5). Donner l'ordre de visite.
+2. Quelle liaison mène à un sommet déjà vu, autre que celui d'où l'on vient ? Quel cycle ferme-t-elle ?
+3. Quels tuyaux peut-on fermer ? Lesquels sont critiques ?
+
+**Solution**
+
+1. **L'ordre.** C → P1 → P3. De P3, le premier voisin nouveau est P2. En P2, il ne reste rien de nouveau : on revient en P3, puis on descend en P4 et en P5. Ordre : C, P1, P3, P2, P4, P5.
+2. **Le cycle.** En P2, venu de P3, la liaison P2–C mène à C, déjà vu : elle ferme le cycle C, P1, P3, P2.
+3. **Les tuyaux.** Fermer un tuyau du cycle laisse l'autre côté du cycle : on peut fermer C–P1, P1–P3, P3–P2 ou P2–C. Fermer P3–P4 prive P4 et P5 ; fermer P4–P5 prive P5 : ces deux tuyaux sont critiques.
+
+::: demonstration
+
+**Données.** $n = 6$ sommets et $a = 6$ tuyaux ; le parcours en profondeur depuis C.
+
+**On cherche.** Les cycles du réseau et les tuyaux dont la fermeture coupe un poste.
+
+**Raisonnement.** Démonstration directe : le parcours en profondeur utilise une liaison par sommet découvert ; les liaisons restantes ferment chacune un cycle ; on teste ensuite la connexité sans chaque tuyau.
+
+**Étape 1, les liaisons de descente.** Le parcours découvre 5 sommets après C, avec une liaison chacun :
+
+$$n - 1 = 5 \text{ liaisons}$$
+
+**Étape 2, les liaisons en plus.** Il reste $a - (n - 1) = 6 - 5 = 1$ liaison : P2–C. Elle mène à C déjà vu, et ferme le cycle C, P1, P3, P2.
+
+**Étape 3, un tuyau du cycle.** Si on ferme P1–P3, l'air passe encore par C → P2 → P3. De même pour les trois autres tuyaux du cycle : le parcours depuis C voit toujours les 6 sommets.
+
+**Étape 4, un tuyau hors du cycle.** Sans P3–P4, le parcours depuis C voit C, P1, P2, P3 :
+
+$$N_{\text{vus}} = 4 < 6$$
+
+Sans P4–P5, il voit 5 sommets sur 6.
+
+**Conclusion.** Les quatre tuyaux du cycle peuvent être fermés un par un ; P3–P4 et P4–P5 sont critiques, car aucun autre chemin ne mène à P4 ou à P5.
+
+:::
+
+```python run
+TUYAUX = [("C", "P1"), ("C", "P2"), ("P1", "P3"), ("P2", "P3"), ("P3", "P4"), ("P4", "P5")]
+COMPRESSEUR = "C"
+
+
+def voisins(tuyaux):
+    liste = {}
+    for a, b in tuyaux:
+        liste.setdefault(a, []).append(b)
+        liste.setdefault(b, []).append(a)
+    return {s: sorted(v) for s, v in liste.items()}
+
+
+def profondeur(tuyaux, depart):
+    liste = voisins(tuyaux)
+    vus = []
+
+    def explorer(sommet):
+        vus.append(sommet)
+        for voisin in liste.get(sommet, []):
+            if voisin not in vus:
+                explorer(voisin)
+
+    explorer(depart)
+    return vus
+
+print(f"ordre en profondeur : {', '.join(profondeur(TUYAUX, COMPRESSEUR))}")
+postes = len(voisins(TUYAUX))
+print(f"liaisons en plus de n - 1 : {len(TUYAUX) - (postes - 1)}")
+for tuyau in TUYAUX:
+    reste = [t for t in TUYAUX if t != tuyau]
+    vus = len(profondeur(reste, COMPRESSEUR))
+    print(f"fermer {tuyau[0]}-{tuyau[1]} : {vus} sommets alimentés sur {postes} → {'possible' if vus == postes else 'critique'}")
+```
+
+![Exercice 5 : réseau d'air comprimé, compresseur C et postes P1 à P5 ; tuyaux C-P1, C-P2, P1-P3, P2-P3, P3-P4, P4-P5 ; ordre du parcours en profondeur 1 à 6 : C, P1, P3, P2, P4, P5 ; le tuyau P2-C mène à C déjà vu et ferme le cycle C, P1, P3, P2 (violet) ; P3-P4 et P4-P5 sont des tuyaux critiques (orange) : en fermer un prive d'air P5](img/par-air-comprime.svg)
+
+**Sur le graphe.**
+
+- **Numéros de visite.** Ils suivent le parcours en profondeur : C, P1, P3, P2, puis P4 et P5.
+- **Cycle violet.** C'est le cycle fermé par la liaison P2–C ; chacun de ses tuyaux a un remplaçant.
+- **Tuyaux orange.** P3–P4 et P4–P5 n'ont aucun remplaçant : les fermer coupe des postes.
+- **Interprétation.** Un tuyau est fermable quand il appartient à un cycle ; sinon, c'est un point fragile du réseau.
+
+## Exercice 6 — Le trajet d'un chariot autonome
+
+**Difficulté : 4/5**
 
 Un chariot autonome se déplace dans un atelier découpé en cases de 2 m, 6 colonnes sur 4 rangées. Il passe d'une case à une case voisine, en ligne ou en colonne. Les machines occupent les 3 cases du bas de la colonne 3 et les 3 cases du haut de la colonne 5.
 
 Le chariot part de la case S, en bas à gauche, et doit livrer la case T, en haut à droite.
 
-![Plan de l'atelier pour l'exercice 3 : 6 colonnes sur 4 rangées de cases de 2 m (12 m sur 8 m) ; une machine occupe le bas de la colonne 3, une autre le haut de la colonne 5 ; le chariot part de S en bas à gauche et livre T en haut à droite](img/par-atelier.svg)
+![Plan de l'atelier pour l'exercice 6 : 6 colonnes sur 4 rangées de cases de 2 m (12 m sur 8 m) ; une machine occupe le bas de la colonne 3, une autre le haut de la colonne 5 ; le chariot part de S en bas à gauche et livre T en haut à droite](img/par-atelier.svg)
 
 1. Combien de déplacements au minimum ? Quelle distance parcourt-il ?
 2. Une palette est posée sur la seule case libre de la colonne 3. Que doit signaler le chariot ?
@@ -639,7 +893,7 @@ avec_palette = distances(machines | {(2, 3)})
 print("cases vues avec la palette :", len(avec_palette), "; T atteinte :", T in avec_palette)
 ```
 
-![Exercice 3 : 1. Atelier de 6 cases sur 4, machines en gris ; chaque case porte sa distance au départ S ; le chariot atteint T en 14 déplacements par le chemin orange. 2. Une palette bloque la case du haut de la colonne 3 : les cases de droite n'ont plus de distance, T est injoignable](img/par-graphe-ex3.svg)
+![Exercice 6 : 1. Atelier de 6 cases sur 4, machines en gris ; chaque case porte sa distance au départ S ; le chariot atteint T en 14 déplacements par le chemin orange. 2. Une palette bloque la case du haut de la colonne 3 : les cases de droite n'ont plus de distance, T est injoignable](img/par-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -647,6 +901,127 @@ print("cases vues avec la palette :", len(avec_palette), "; T atteinte :", T in 
 - **Cases orange.** Un plus court trajet : il monte par la colonne 2, passe en haut de la colonne 3 et redescend par la colonne 4.
 - **Dessin 2.** La palette bouche le seul passage : les cases de droite gardent un tiret.
 - **Interprétation.** Le parcours dit en même temps la longueur du trajet et s'il existe un trajet.
+
+## Exercice 7 — Où placer le dépôt du chariot ? (exercice pivot : logistique interne)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un chariot livre les sept postes de l'atelier de l'exemple. Les allées relient M–A, M–B, A–C, B–C, B–D, C–E, D–E et E–K ; chacune mesure 15 m. Chaque livraison est un aller-retour depuis le dépôt du chariot, par le plus court trajet. Le dépôt est aujourd'hui en M ; on peut le déplacer en C ou en E.
+
+![Exercice 7 : atelier de 7 postes ; allées M-A, M-B, A-C, B-C, B-D, C-E, D-E, E-K, chacune de 15 m ; livraisons par jour : M 6, A 10, B 6, C 12, D 4, E 8, K 10 ; emplacements candidats pour le dépôt du chariot : M, C et E (violet)](img/par-depot.svg)
+
+Le chariot roule à 1 m/s, et une heure de chariot coûte 40 €. Déplacer le dépôt coûte 2 400 €.
+
+**Rappel.** La [moyenne pondérée](../fil-4-statistiques/statistiques-descriptives.md) : chaque valeur compte autant de fois que son effectif : on divise la somme des $n_i x_i$ par la somme des effectifs $n_i$.
+
+**Rappel.** La [proportionnalité](../fil-1-linearite/proportionnalite-fonctions.md) : à vitesse constante, la durée est proportionnelle à la distance.
+
+1. Faire le parcours en largeur depuis M, depuis C, puis depuis E. Donner les distances, en allées.
+2. Pour chaque emplacement, calculer la somme des distances pondérées par les livraisons, puis la distance moyenne d'une livraison.
+3. En déduire la distance parcourue par jour pour chaque emplacement.
+4. Combien de temps et d'argent le meilleur emplacement fait-il gagner par jour ? En combien de jours le déplacement est-il remboursé ?
+
+**Solution**
+
+1. **Les distances.** Depuis M : A et B à 1, C et D à 2, E à 3, K à 4. Depuis C : A, B, E à 1 ; M, D, K à 2. Depuis E : C, D, K à 1 ; A, B à 2 ; M à 3.
+2. **Les sommes pondérées.** Il y a 56 livraisons par jour. Depuis M : 112, soit 2 allées en moyenne. Depuis C : 64, soit environ 1,14. Depuis E : 76, soit environ 1,36.
+3. **Les distances par jour.** Un aller-retour sur une allée fait 30 m. Depuis M : $30 \times 112 = 3\,360$ m. Depuis C : 1 920 m. Depuis E : 2 280 m.
+4. **Le gain.** Le dépôt en C économise $3\,360 - 1\,920 = 1\,440$ m par jour, soit 1 440 s, ou 24 min. À 40 € l'heure : 16 € par jour. Le déplacement est remboursé en $2\,400 / 16 = 150$ jours.
+
+::: demonstration
+
+**Données.** Allées de 15 m ; livraisons par jour $n_v$ : M 6, A 10, B 6, C 12, D 4, E 8, K 10 ; chariot à 1 m/s ; 40 € l'heure ; déplacement 2 400 €.
+
+**On cherche.** La distance parcourue par jour pour chaque dépôt, le gain du meilleur et le temps de remboursement.
+
+**Raisonnement.** Démonstration directe : le parcours en largeur donne les vraies distances $d(v)$ ; la distance par jour est une somme pondérée par les livraisons ; durée et coût sont proportionnels à la distance.
+
+**Étape 1, les distances depuis C.** C découvre A, B et E ; A découvre M, B découvre D, E découvre K :
+
+$$d(A) = d(B) = d(E) = 1 \qquad d(M) = d(D) = d(K) = 2$$
+
+**Étape 2, la somme pondérée depuis C.** On note $S = \sum n_v \, d(v)$ :
+
+$$S_C = 6 \times 2 + 10 \times 1 + 6 \times 1 + 12 \times 0 + 4 \times 2 + 8 \times 1 + 10 \times 2 = 64$$
+
+Le même calcul donne $S_M = 112$ et $S_E = 76$.
+
+**Étape 3, la moyenne.** Le total des livraisons vaut $6 + 10 + 6 + 12 + 4 + 8 + 10 = 56$ :
+
+$$\bar{d}_C = \frac{64}{56} \approx 1{,}14 \text{ allée}$$
+
+**Étape 4, la distance par jour.** Chaque allée est faite à l'aller et au retour, soit $2 \times 15 = 30$ m :
+
+$$D_M = 30 \times 112 = 3\,360 \text{ m} \qquad D_C = 30 \times 64 = 1\,920 \text{ m}$$
+
+**Étape 5, le gain.** Le chariot économise $3\,360 - 1\,920 = 1\,440$ m. À 1 m/s, cela fait 1 440 s, soit 24 min, ou 0,4 h :
+
+$$0{,}4 \times 40 = 16 \text{ € par jour}$$
+
+**Étape 6, le remboursement.**
+
+$$\frac{2\,400}{16} = 150 \text{ jours}$$
+
+**Conclusion.** Le dépôt en C réduit la distance de 3 360 m à 1 920 m par jour ; il fait gagner 24 min et 16 € par jour, et le déplacement est remboursé en 150 jours.
+
+:::
+
+```python run
+from collections import deque
+
+ALLEES = [("M", "A"), ("M", "B"), ("A", "C"), ("B", "C"), ("B", "D"), ("C", "E"), ("D", "E"), ("E", "K")]
+LIVRAISONS = {"M": 6, "A": 10, "B": 6, "C": 12, "D": 4, "E": 8, "K": 10}
+ALLEE = 15                # m
+VITESSE = 1               # m/s
+COUT_HEURE = 40           # €
+DEPLACEMENT = 2400        # €
+CANDIDATS = ["M", "C", "E"]
+SECONDES_PAR_HEURE = 3600
+
+
+def fr(value):
+    return f"{value:,.2f}".replace(",", " ").replace(".", ",").replace(",00", "")
+
+
+def distances(depart):
+    voisins = {}
+    for a, b in ALLEES:
+        voisins.setdefault(a, []).append(b)
+        voisins.setdefault(b, []).append(a)
+    d = {depart: 0}
+    file = deque([depart])
+    while file:
+        poste = file.popleft()
+        for voisin in sorted(voisins[poste]):
+            if voisin not in d:
+                d[voisin] = d[poste] + 1
+                file.append(voisin)
+    return d
+
+total = sum(LIVRAISONS.values())
+metres = {}
+for depot in CANDIDATS:
+    d = distances(depot)
+    somme = sum(LIVRAISONS[p] * d[p] for p in LIVRAISONS)
+    metres[depot] = 2 * ALLEE * somme
+    print(f"dépôt en {depot} : somme {somme}, moyenne {fr(somme / total)} (en allées), {fr(metres[depot])} m par jour")
+meilleur = min(metres, key=metres.get)
+gain_s = (metres["M"] - metres[meilleur]) / VITESSE
+gain_euros = gain_s / SECONDES_PAR_HEURE * COUT_HEURE
+print(f"meilleur : {meilleur} ; gain {fr(gain_s / 60)} min et {fr(gain_euros)} € par jour")
+print(f"remboursé en {fr(DEPLACEMENT / gain_euros)} jours")
+```
+
+![Exercice 7 : distance parcourue par jour selon l'emplacement du dépôt ; somme pondérée des distances en allées : M 112, C 64, E 76 ; distance aller-retour de 30 m par allée : M 3 360 m, C 1 920 m, E 2 280 m ; C est le meilleur emplacement](img/par-depot-graphe.svg)
+
+**Sur le graphe.**
+
+- **Barres bleues.** Le dépôt en M, à un bout de l'atelier, fait parcourir 3 360 m par jour ; en E, 2 280 m.
+- **Barre verte.** Le dépôt en C, à 2 allées au plus de chaque poste, ne demande que 1 920 m.
+- **Sommes.** Elles pondèrent chaque distance par le nombre de livraisons : le poste C, livré 12 fois, compte beaucoup.
+- **Interprétation.** Le meilleur dépôt est proche des postes les plus livrés, pas forcément au milieu du plan.
+
+**Décision : on déplace le dépôt en C ; le chariot roule 1 440 m de moins par jour, et les 2 400 € du déplacement sont remboursés en 150 jours.**
 
 # Ce qu'il faut retenir
 
@@ -665,9 +1040,13 @@ print("cases vues avec la palette :", len(avec_palette), "; T atteinte :", T in 
 |---|---|---|
 | Trouver le trajet avec le moins de liaisons | parcours en largeur, $d(v) = d(u) + 1$ | Exemple travaillé |
 | Retrouver le trajet lui-même | remonter les prédécesseurs | Exemple travaillé |
-| Savoir si un réseau a des boucles | parcours en profondeur, liaison vers un sommet déjà vu | Exercice 1 |
-| Savoir si tout est relié | comparer $N_{\text{vus}}$ et $n$ | Exercice 2 |
-| Guider un robot dans une grille | une case = un sommet, parcours en largeur | Exercice 3 |
+| Écrire les couches et les distances | file, $d(v) = d(u) + 1$ | Exercice 1 |
+| Savoir si un réseau a des boucles | parcours en profondeur, liaison vers un sommet déjà vu | Exercice 2 |
+| Savoir si tout est relié | comparer $N_{\text{vus}}$ et $n$ | Exercice 3 |
+| Vérifier un nombre de sauts maximal | plus grande distance du parcours en largeur | Exercice 4 |
+| Trouver les liaisons critiques | celles qui n'appartiennent à aucun cycle | Exercice 5 |
+| Guider un robot dans une grille | une case = un sommet, parcours en largeur | Exercice 6 |
+| Placer un dépôt | somme des distances pondérées par les livraisons | Exercice 7 |
 | Tenir compte de longueurs différentes | algorithme de Dijkstra | Pièges classiques |
 
 # Ressources et liens

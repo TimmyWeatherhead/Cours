@@ -376,7 +376,77 @@ print(f"meilleur plan : {best[0]:g} pièces A et {best[1]:g} pièces B")
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Lire une région et trouver le maximum
+## Exercice 1 — Un plan est-il possible ?
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un atelier fabrique $x$ pièces A et $y$ pièces B par jour. Les contraintes sont :
+
+$$2x + y \leq 50 \qquad x + 3y \leq 60 \qquad x \geq 0 \,;\; y \geq 0$$
+
+Le profit est $Z = 40x + 30y$, en euros.
+
+1. Le plan P $(12 \,;\, 12)$ respecte-t-il les contraintes ? Si oui, que rapporte-t-il ?
+2. Même question pour le plan Q $(22 \,;\, 10)$.
+
+**Solution**
+
+1. **Le plan P.** $2 \times 12 + 12 = 36 \leq 50$ et $12 + 3 \times 12 = 48 \leq 60$ : P est possible. Il rapporte $Z = 40 \times 12 + 30 \times 12 = 840$ €.
+2. **Le plan Q.** $2 \times 22 + 10 = 54$ dépasse 50 : la première contrainte n'est pas respectée. Q est impossible, même si $22 + 3 \times 10 = 52 \leq 60$.
+
+::: demonstration
+
+**Données.** Contraintes $2x + y \leq 50$, $x + 3y \leq 60$, $x \geq 0$, $y \geq 0$ ; objectif $Z = 40x + 30y$.
+
+**On cherche.** Si P $(12 \,;\, 12)$ et Q $(22 \,;\, 10)$ sont dans la région des possibles, et la valeur de $Z$ en P.
+
+**Raisonnement.** Démonstration directe : un plan est possible quand il vérifie toutes les contraintes ; une seule contrainte violée suffit à l'exclure.
+
+**Étape 1, le plan P.** On remplace $x$ et $y$ par 12 :
+
+$$2 \times 12 + 12 = 36 \leq 50 \qquad 12 + 3 \times 12 = 48 \leq 60$$
+
+Les deux nombres sont positifs : les quatre contraintes sont vérifiées.
+
+**Étape 2, le profit de P.**
+
+$$Z = 40 \times 12 + 30 \times 12 = 480 + 360 = 840$$
+
+**Étape 3, le plan Q.** On remplace $x$ par 22 et $y$ par 10 dans la première contrainte :
+
+$$2 \times 22 + 10 = 54 > 50$$
+
+**Conclusion.** P est possible et rapporte 840 € ; Q est impossible, car il demande 54 unités de la première ressource alors qu'il n'y en a que 50.
+
+:::
+
+```python run
+CONSTRAINTS = [("2x + y", 2, 1, 50), ("x + 3y", 1, 3, 60)]   # a·x + b·y <= c
+PROFIT_X = 40                            # € par pièce A
+PROFIT_Y = 30                            # € par pièce B
+PLANS = {"P": (12, 12), "Q": (22, 10)}
+
+for name, (x, y) in PLANS.items():
+    broken = [f"{text} = {a * x + b * y} > {c}"
+              for text, a, b, c in CONSTRAINTS if a * x + b * y > c]
+    if broken or x < 0 or y < 0:
+        print(f"{name} ({x} ; {y}) : impossible, {', '.join(broken)}")
+    else:
+        print(f"{name} ({x} ; {y}) : possible, Z = {PROFIT_X * x + PROFIT_Y * y} €")
+```
+
+![Exercice 1 : région 2x + y ≤ 50, x + 3y ≤ 60 ; sommets (0 ; 0), (0 ; 20), (18 ; 14), (25 ; 0) ; le plan P (12 ; 12) est dans la région, Z = 840 ; le plan Q (22 ; 10) est hors de la région car 2 × 22 + 10 = 54 > 50](img/lp-plans-test.svg)
+
+**Sur le graphe.**
+
+- **Zone verte.** Les plans possibles, sous les deux droites et dans le quart $x \geq 0$, $y \geq 0$.
+- **Point vert P.** Il est dans la zone : le plan est possible.
+- **Point rouge Q.** Il est au-dessus de la droite bleue $2x + y = 50$, donc hors de la zone.
+- **Interprétation.** Q aurait rapporté $40 \times 22 + 30 \times 10 = 1\,180$ €, mais il demande plus de la première ressource qu'il n'y en a.
+
+## Exercice 2 — Lire une région et trouver le maximum
+
+**Difficulté : 2/5**
 
 Les contraintes d'un problème sont :
 
@@ -483,7 +553,7 @@ for x, y in sorted(vertices):
     print(f"({x} ; {y}) : Z = {PROFIT_X * x + PROFIT_Y * y}")
 ```
 
-![Exercice 1 : région x + 2y ≤ 80, 3x + y ≤ 90 ; sommets (0 ; 0), (0 ; 40), (20 ; 30), (30 ; 0) ; Z = 2x + 3y vaut 0, 120, 130 et 60 ; maximum 130 en (20 ; 30)](img/lp-graphe-ex1.svg)
+![Exercice 2 : région x + 2y ≤ 80, 3x + y ≤ 90 ; sommets (0 ; 0), (0 ; 40), (20 ; 30), (30 ; 0) ; Z = 2x + 3y vaut 0, 120, 130 et 60 ; maximum 130 en (20 ; 30)](img/lp-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -492,7 +562,9 @@ for x, y in sorted(vertices):
 - **Droite orange pointillée.** $Z = 130$ ne touche la région qu'en ce point.
 - **Interprétation.** Elle passe juste au-dessus de $(0 \,;\, 40)$, où $Z$ ne vaut que 120.
 
-## Exercice 2 — Acheter des heures de tour ?
+## Exercice 3 — Acheter des heures de tour ?
+
+**Difficulté : 3/5**
 
 Dans l'atelier de l'exemple, le plan optimal est 40 A et 20 B, pour 1 600 €. Un sous-traitant propose des heures de tour à 12 € l'heure.
 
@@ -572,7 +644,7 @@ for extra_hours in (0, 10, 20, 30):
           f"bilan à {HOUR_PRICE} €/h = {balance} €")
 ```
 
-![Exercice 2 : chaque heure de tour achetée rapporte 10 € tant qu'il y en a au plus 20 ; le profit passe de 1 600 € à 1 800 € puis plafonne ; au prix de 12 € l'heure, le coût dépasse le gain dès la première heure](img/lp-graphe-ex2.svg)
+![Exercice 3 : chaque heure de tour achetée rapporte 10 € tant qu'il y en a au plus 20 ; le profit passe de 1 600 € à 1 800 € puis plafonne ; au prix de 12 € l'heure, le coût dépasse le gain dès la première heure](img/lp-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -581,7 +653,190 @@ for extra_hours in (0, 10, 20, 30):
 - **Coût en rouge.** 12 € par heure, toujours au-dessus : à 10 heures, on paie 120 € pour gagner 100 €.
 - **Interprétation.** Le prix dual fixe le prix maximal à payer pour une ressource.
 
-## Exercice 3 — La meilleure journée de tôlerie (exercice pivot : gestion de production)
+## Exercice 4 — Le mélange de poudres le moins cher
+
+**Difficulté : 3/5**
+
+**Énoncé.** Pour une pièce frittée, on mélange deux poudres vendues en sacs. On achète $x$ sacs A et $y$ sacs B.
+
+- **Sac A.** 1 kg de fer et 1 kg de cuivre, pour 2 €.
+- **Sac B.** 1 kg de fer et 3 kg de cuivre, pour 3 €.
+- **Besoin du lot.** Au moins 10 kg de fer et au moins 15 kg de cuivre.
+
+1. Écrire le coût $C$ et les contraintes.
+2. Trouver les sommets de la région des possibles et le mélange le moins cher.
+3. On n'achète que des sacs entiers. Quel achat retenir ?
+
+**Solution**
+
+1. **Le problème.** On minimise $C = 2x + 3y$ sous $x + y \geq 10$ (fer), $x + 3y \geq 15$ (cuivre), $x \geq 0$ et $y \geq 0$. Les contraintes sont des « au moins » : la région est au-dessus des droites et n'a pas de fin vers le haut.
+2. **Les sommets.** Sur les axes : $(0 \,;\, 10)$ et $(15 \,;\, 0)$. Le croisement des deux frontières donne $(7{,}5 \,;\, 2{,}5)$. Les coûts valent 30, 22,5 et 30 € : le minimum est 22,5 € en $(7{,}5 \,;\, 2{,}5)$.
+3. **Les sacs entiers.** Le coût d'un achat entier est un nombre entier, au moins 22,5 € : il vaut donc au moins 23 €. Le plan $(7 \,;\, 3)$ coûte $14 + 9 = 23$ € et respecte $7 + 3 = 10$ et $7 + 9 = 16 \geq 15$ : c'est le bon achat.
+
+::: demonstration
+
+**Données.** $C = 2x + 3y$ à minimiser ; $x + y \geq 10$ ; $x + 3y \geq 15$ ; $x \geq 0$ ; $y \geq 0$.
+
+**On cherche.** Le mélange de coût minimal, puis le meilleur achat en sacs entiers.
+
+**Raisonnement.** Démonstration directe : le coût grandit quand on s'éloigne de l'origine ; son minimum est donc sur un sommet du bord bas de la région, que l'on compare aux autres.
+
+**Étape 1, le sommet entre les deux frontières.** On soustrait la première équation de la seconde :
+
+$$(x + 3y) - (x + y) = 15 - 10$$
+
+On en tire $y$, puis $x$ :
+
+$$2y = 5 \qquad y = 2{,}5 \qquad x = 10 - 2{,}5 = 7{,}5$$
+
+**Étape 2, les sommets sur les axes.** Pour $x = 0$, le point $(0 \,;\, 5)$ manque de fer ; la région commence en $(0 \,;\, 10)$. Pour $y = 0$, le point $(10 \,;\, 0)$ manque de cuivre ; elle commence en $(15 \,;\, 0)$.
+
+**Étape 3, les coûts.**
+
+$$C(0 \,;\, 10) = 30 \qquad C(7{,}5 \,;\, 2{,}5) = 15 + 7{,}5 = 22{,}5 \qquad C(15 \,;\, 0) = 30$$
+
+**Étape 4, les sacs entiers.** Un achat entier coûte un nombre entier d'euros, au moins égal à 22,5 : il coûte au moins 23 €. Le plan $(7 \,;\, 3)$ atteint ce coût :
+
+$$7 + 3 = 10 \geq 10 \qquad 7 + 3 \times 3 = 16 \geq 15 \qquad C = 2 \times 7 + 3 \times 3 = 23$$
+
+**Conclusion.** Le mélange idéal est 7,5 sacs A et 2,5 sacs B, pour 22,5 € ; en sacs entiers, on achète 7 sacs A et 3 sacs B, pour 23 €.
+
+:::
+
+```python run
+from fractions import Fraction
+
+COST_A = 2              # € par sac A
+COST_B = 3              # € par sac B
+IRON_NEED = 10          # kg de fer au moins
+COPPER_NEED = 15        # kg de cuivre au moins
+COPPER_A = 1            # kg de cuivre par sac A
+COPPER_B = 3            # kg de cuivre par sac B
+
+
+def feasible(x, y):
+    return x + y >= IRON_NEED and COPPER_A * x + COPPER_B * y >= COPPER_NEED
+
+
+def fr(value):
+    return f"{float(value):g}".replace(".", ",")
+
+
+y_cross = Fraction(COPPER_NEED - IRON_NEED, COPPER_B - COPPER_A)
+x_cross = IRON_NEED - y_cross
+vertices = [(0, IRON_NEED), (x_cross, y_cross), (COPPER_NEED, 0)]
+for x, y in vertices:
+    print(f"({fr(x)} ; {fr(y)}) : C = {fr(COST_A * x + COST_B * y)} €")
+
+best = min((COST_A * x + COST_B * y, x, y)
+           for x in range(COPPER_NEED + 1) for y in range(IRON_NEED + 1) if feasible(x, y))
+print(f"sacs entiers : {best[1]} A et {best[2]} B, C = {best[0]} €")
+```
+
+![Exercice 4 : région x + y ≥ 10, x + 3y ≥ 15, non bornée ; sommets (0 ; 10), (7,5 ; 2,5), (15 ; 0) ; coût C = 2x + 3y vaut 30, 22,5 et 30 ; en sacs entiers le minimum est 23 € en (7 ; 3)](img/lp-poudres.svg)
+
+**Sur le graphe.**
+
+- **Zone verte.** Elle est au-dessus des deux droites et monte sans fin : on peut toujours acheter plus.
+- **Droite orange pointillée.** $C = 22{,}5$ ne touche la zone qu'au sommet orange ; une droite de coût plus bas passerait sous la zone.
+- **Point vert.** $(7 \,;\, 3)$ est sur la droite bleue, juste au-dessus de la droite violette : c'est un achat entier possible.
+- **Interprétation.** Arrondir le sommet $(7{,}5 \,;\, 2{,}5)$ en $(8 \,;\, 2)$ manquerait de cuivre : $8 + 6 = 14 < 15$. Il faut vérifier les contraintes après chaque arrondi.
+
+## Exercice 5 — Jusqu'où le profit de A peut-il bouger ?
+
+**Difficulté : 4/5**
+
+**Énoncé.** On reprend l'atelier du cours : $2x + y \leq 100$ (tour), $x + y \leq 60$ (matière), $x \geq 0$, $y \geq 0$. La pièce B rapporte toujours 20 €, mais le profit $p$ de la pièce A peut changer : $Z = px + 20y$. Les sommets sont $(0 \,;\, 0)$, $(0 \,;\, 60)$, $S\,(40 \,;\, 20)$ et $Q\,(50 \,;\, 0)$.
+
+1. Exprimer $Z$ à chaque sommet en fonction de $p$.
+2. Pour quelles valeurs de $p$ le plan $S$ reste-t-il le meilleur ?
+3. Un client propose de payer la pièce A plus cher, pour un profit de 45 €. Quel plan faut-il alors choisir, et que rapporte-t-il ?
+
+**Solution**
+
+1. **Les sommets.** $Z(0 \,;\, 0) = 0$, $Z(0 \,;\, 60) = 1\,200$, $Z(S) = 40p + 400$ et $Z(Q) = 50p$.
+2. **La plage de $p$.** $S$ bat $(0 \,;\, 60)$ quand $40p + 400 \geq 1\,200$, soit $p \geq 20$. Il bat $Q$ quand $40p + 400 \geq 50p$, soit $p \leq 40$. $S$ reste le meilleur pour $20 \leq p \leq 40$.
+3. **Pour $p = 45$.** On sort de la plage : $Z(S) = 2\,200$ et $Z(Q) = 2\,250$. On fabrique 50 pièces A et aucune pièce B, pour 2 250 €.
+
+::: demonstration
+
+**Données.** Sommets $(0 \,;\, 0)$, $(0 \,;\, 60)$, $(40 \,;\, 20)$, $(50 \,;\, 0)$ ; objectif $Z = px + 20y$.
+
+**On cherche.** Les valeurs de $p$ pour lesquelles $S\,(40 \,;\, 20)$ est le sommet de profit maximal.
+
+**Raisonnement.** Démonstration directe : le maximum est sur un sommet ; $S$ est le meilleur exactement quand son profit dépasse celui de chacun des autres sommets.
+
+**Étape 1, les profits aux sommets.**
+
+$$Z(0 \,;\, 60) = 20 \times 60 = 1\,200 \qquad Z(S) = 40p + 20 \times 20 = 40p + 400 \qquad Z(Q) = 50p$$
+
+L'origine donne 0, toujours plus petit que les autres pour $p \geq 0$.
+
+**Étape 2, $S$ contre $(0 \,;\, 60)$.** On veut :
+
+$$40p + 400 \geq 1\,200$$
+
+On retire 400 aux deux membres, puis on divise par 40 :
+
+$$40p \geq 800 \qquad p \geq 20$$
+
+**Étape 3, $S$ contre $Q$.** On veut :
+
+$$40p + 400 \geq 50p$$
+
+On retire $40p$ aux deux membres, puis on divise par 10 :
+
+$$400 \geq 10p \qquad p \leq 40$$
+
+**Étape 4, le cas $p = 45$.**
+
+$$Z(S) = 40 \times 45 + 400 = 2\,200 \qquad Z(Q) = 50 \times 45 = 2\,250 \qquad Z(0 \,;\, 60) = 1\,200$$
+
+La même plage se lit sur les pentes : la droite de profit a la pente $-p/20$, qui doit rester entre celle de la matière ($-1$) et celle du tour ($-2$).
+
+**Conclusion.** $S$ reste optimal pour $20 \leq p \leq 40$ ; à $p = 45$, le meilleur plan devient $Q\,(50 \,;\, 0)$, qui rapporte 2 250 €.
+
+:::
+
+```python run
+PROFIT_B = 20                                   # € par pièce B
+VERTICES = {"(0 ; 0)": (0, 0), "(0 ; 60)": (0, 60), "S (40 ; 20)": (40, 20), "Q (50 ; 0)": (50, 0)}
+NEW_PROFIT_A = 45                               # € proposés pour la pièce A
+
+
+def profit(profit_a, name):
+    x, y = VERTICES[name]
+    return profit_a * x + PROFIT_B * y
+
+
+def euros(value):
+    return f"{value:,}".replace(",", " ")
+
+
+def s_is_best(profit_a):
+    return all(profit(profit_a, "S (40 ; 20)") >= profit(profit_a, name) for name in VERTICES)
+
+
+kept = [p for p in range(0, 61) if s_is_best(p)]
+print(f"S est le meilleur pour p de {kept[0]} à {kept[-1]} €")
+for name in VERTICES:
+    print(f"p = {NEW_PROFIT_A}, {name} : Z = {euros(profit(NEW_PROFIT_A, name))} €")
+best = max(VERTICES, key=lambda name: profit(NEW_PROFIT_A, name))
+print(f"plan à choisir : {best}")
+```
+
+![Exercice 5 : région de l'atelier, sommets (0 ; 0), (0 ; 60), S (40 ; 20), Q (50 ; 0) ; Z = px + 20y ; S reste le meilleur pour 20 ≤ p ≤ 40 ; pour p = 45, Q donne 2 250 € contre 2 200 € en S](img/lp-sensibilite.svg)
+
+**Sur le graphe.**
+
+- **Droite grise pointillée.** Pour $p = 30$, la droite de profit, de pente $-1{,}5$, touche la zone en $S$ : c'est l'exemple du cours.
+- **Droite orange pointillée.** Pour $p = 45$, la pente $-2{,}25$ est plus raide que celle du tour : la droite touche la zone en dernier en $Q$.
+- **Tableau.** $S$ donne 2 200 € et $Q$ donne 2 250 €.
+- **Interprétation.** Un prix qui bouge peu ne change pas le plan ; au-delà d'un seuil, il faut changer de sommet d'un coup, sans plan intermédiaire meilleur.
+
+## Exercice 6 — La meilleure journée de tôlerie
+
+**Difficulté : 4/5**
 
 Une tôlerie découpe au laser puis plie deux pièces :
 
@@ -716,13 +971,148 @@ for market in (50, 70):
     print(f"marché {market} : Z max = {best_profit:g} €")
 ```
 
-![Exercice 3 : région de la tôlerie, sommets (0 ; 0), (0 ; 50), (20 ; 50), (60 ; 30), (80 ; 0) ; Z = 4x + 5y vaut 0, 250, 330, 390, 320 ; maximum 390 € en (60 ; 30), 60 supports et 30 équerres](img/lp-graphe-ex3.svg)
+![Exercice 6 : région de la tôlerie, sommets (0 ; 0), (0 ; 50), (20 ; 50), (60 ; 30), (80 ; 0) ; Z = 4x + 5y vaut 0, 250, 330, 390, 320 ; maximum 390 € en (60 ; 30), 60 supports et 30 équerres](img/lp-graphe-ex3.svg)
 
 **Sur le graphe.**
 
 - **Région verte.** Cinq sommets, limités par la droite bleue du laser, la violette du pliage et la rouge pointillée du marché, $y = 50$.
 - **Droite orange.** $Z = 390$ touche la région seulement en $(60 \,;\, 30)$, croisement du laser et du pliage.
 - **Interprétation.** Ce point est bien en dessous de la limite du marché : monter la droite rouge ne changerait rien au meilleur plan.
+
+## Exercice 7 — Portails ou grilles quand l'acier augmente ? (exercice pivot : gestion de production)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une serrurerie fabrique chaque mois $x$ portails P et $y$ grilles G. Le carnet de commandes absorbe tout ce qui est fabriqué.
+
+- **Portail.** 2 h de soudure et 1 h de peinture ; vendu 550 €, il contient 350 € d'acier.
+- **Grille.** 1 h de soudure et 1 h de peinture ; vendue 250 €, elle contient 100 € d'acier.
+- **Atelier.** 80 h de soudure et 50 h de peinture par mois.
+- **Hausse.** Le fournisseur annonce + 25 % sur le prix de l'acier ; les prix de vente ne bougent pas.
+
+![Exercice 7 : portail P : 2 h de soudure, 1 h de peinture, vendu 550 €, acier 350 € ; grille G : 1 h de soudure, 1 h de peinture, vendue 250 €, acier 100 € ; 80 h de soudure et 50 h de peinture par mois ; l'acier va augmenter de 25 %](img/lp-portails.svg)
+
+**Rappel.** [Augmenter de 25 %, c'est multiplier par 1,25](../fil-1-linearite/proportionnalite-fonctions.md) : le coefficient multiplicateur d'une hausse de $t\,\%$ est $1 + t/100$.
+
+**Rappel.** [Une équation du premier degré](../fil-5-algorithmique/equations-calcul-litteral.md) se résout en regroupant les termes en $t$ d'un côté et les nombres de l'autre, puis en divisant.
+
+1. Écrire les contraintes et trouver les sommets de la région des possibles.
+2. Avant la hausse, quel plan donne la plus grande marge sur l'acier ?
+3. Après la hausse, calculer les nouvelles marges et le nouveau meilleur plan. Combien perd-on si l'on garde l'ancien plan ?
+4. À partir de quelle hausse de l'acier le meilleur plan change-t-il ?
+
+**Solution**
+
+1. **La région.** $2x + y \leq 80$ (soudure), $x + y \leq 50$ (peinture), $x \geq 0$, $y \geq 0$. Les sommets sont $(0 \,;\, 0)$, $(0 \,;\, 50)$, $(40 \,;\, 0)$ et le croisement $(30 \,;\, 20)$.
+2. **Avant la hausse.** Les marges valent $550 - 350 = 200$ € et $250 - 100 = 150$ €. Avec $Z = 200x + 150y$ : 7 500 € en $(0 \,;\, 50)$, 9 000 € en $(30 \,;\, 20)$ et 8 000 € en $(40 \,;\, 0)$. Le meilleur plan est 30 portails et 20 grilles.
+3. **Après la hausse.** L'acier coûte $350 \times 1{,}25 = 437{,}5$ € et $100 \times 1{,}25 = 125$ €. Les marges tombent à 112,5 € et 125 €. Le profit vaut 6 250 € en $(0 \,;\, 50)$, 5 875 € en $(30 \,;\, 20)$ et 4 500 € en $(40 \,;\, 0)$. Garder l'ancien plan ferait perdre 375 € par mois.
+4. **Le seuil.** Pour une hausse $t$, les marges sont $200 - 350t$ et $150 - 100t$. Le plan $(30 \,;\, 20)$ cède sa place à $(0 \,;\, 50)$ quand la marge d'un portail descend sous celle d'une grille : dès $t = 20\,\%$.
+
+::: demonstration
+
+**Données.** Contraintes $2x + y \leq 80$ et $x + y \leq 50$ ; marges avant hausse 200 € et 150 € ; acier 350 € et 100 € ; hausse de 25 %.
+
+**On cherche.** Le meilleur plan avant et après la hausse, la perte si l'on ne change rien, et la hausse à partir de laquelle le plan change.
+
+**Raisonnement.** Démonstration directe : on calcule les sommets une fois, car la hausse ne touche pas aux heures ; seul l'objectif change, et on compare l'objectif aux sommets.
+
+**Étape 1, le sommet entre les deux frontières.** On soustrait la seconde équation de la première :
+
+$$(2x + y) - (x + y) = 80 - 50$$
+
+On trouve $x$, puis $y$ :
+
+$$x = 30 \qquad y = 50 - 30 = 20$$
+
+**Étape 2, le profit avant la hausse.**
+
+$$Z(30 \,;\, 20) = 200 \times 30 + 150 \times 20 = 9\,000$$
+
+Les autres sommets donnent $150 \times 50 = 7\,500$ et $200 \times 40 = 8\,000$, plus petits.
+
+**Étape 3, les marges après la hausse.** On multiplie le coût de l'acier par 1,25 :
+
+$$550 - 350 \times 1{,}25 = 112{,}5 \qquad 250 - 100 \times 1{,}25 = 125$$
+
+**Étape 4, le profit après la hausse.**
+
+$$Z(0 \,;\, 50) = 125 \times 50 = 6\,250 \qquad Z(30 \,;\, 20) = 112{,}5 \times 30 + 125 \times 20 = 5\,875$$
+
+Le sommet $(40 \,;\, 0)$ donne $112{,}5 \times 40 = 4\,500$. La perte en gardant l'ancien plan vaut $6\,250 - 5\,875 = 375$ €.
+
+**Étape 5, le seuil.** Les deux plans se valent quand $30a + 20b = 50b$, c'est-à-dire quand les marges $a$ du portail et $b$ de la grille sont égales :
+
+$$200 - 350t = 150 - 100t$$
+
+On regroupe les termes en $t$ :
+
+$$50 = 250t \qquad t = 0{,}2$$
+
+Pour $t > 0{,}2$, la marge d'un portail est plus petite que celle d'une grille, et $(0 \,;\, 50)$ devient le meilleur sommet.
+
+**Conclusion.** Avant la hausse, 30 portails et 20 grilles rapportent 9 000 € ; avec l'acier à + 25 %, 50 grilles rapportent 6 250 €, soit 375 € de plus que l'ancien plan ; le basculement a lieu dès 20 % de hausse.
+
+:::
+
+```python run
+from fractions import Fraction
+
+WELDING_HOURS = 80                  # h de soudure par mois
+PAINT_HOURS = 50                    # h de peinture par mois
+PRICE = {"P": 550, "G": 250}        # € de vente
+STEEL = {"P": 350, "G": 100}        # € d'acier avant la hausse
+RISE = Fraction(25, 100)            # hausse annoncée de l'acier
+
+x_cross = WELDING_HOURS - PAINT_HOURS          # soudure moins peinture
+VERTICES = [(0, 0), (0, PAINT_HOURS), (x_cross, PAINT_HOURS - x_cross), (WELDING_HOURS // 2, 0)]
+
+
+def margins(rise):
+    return {k: PRICE[k] - STEEL[k] * (1 + rise) for k in PRICE}
+
+
+def profit(rise, vertex):
+    m = margins(rise)
+    return m["P"] * vertex[0] + m["G"] * vertex[1]
+
+
+def best(rise):
+    return max(VERTICES, key=lambda v: profit(rise, v))
+
+
+def plan(vertex):
+    return f"({vertex[0]} ; {vertex[1]})"
+
+
+def euros(value):
+    return f"{float(value):,.0f}".replace(",", " ")
+
+
+for rise in (0, RISE):
+    for vertex in VERTICES:
+        print(f"hausse {float(rise) * 100:g} %, {plan(vertex)} : Z = {euros(profit(rise, vertex))} €")
+    print(f"  meilleur plan : {plan(best(rise))}")
+
+old_plan = best(0)
+loss = profit(RISE, best(RISE)) - profit(RISE, old_plan)
+print(f"perte si l'on garde {plan(old_plan)} : {euros(loss)} €")
+
+# marges égales : PRICE_P - STEEL_P (1 + t) = PRICE_G - STEEL_G (1 + t)
+gap = (PRICE["P"] - STEEL["P"]) - (PRICE["G"] - STEEL["G"])
+threshold = Fraction(gap, STEEL["P"] - STEEL["G"])
+print(f"le plan change dès une hausse de {float(threshold) * 100:g} %")
+```
+
+![Exercice 7 : région 2x + y ≤ 80, x + y ≤ 50 ; sommets (0 ; 0), (0 ; 50), (30 ; 20), (40 ; 0) ; avant la hausse Z = 200x + 150y, maximum 9 000 € en (30 ; 20) ; après + 25 % sur l'acier Z = 112,5x + 125y, maximum 6 250 € en (0 ; 50) contre 5 875 € en (30 ; 20)](img/lp-portails-graphe.svg)
+
+**Sur le graphe.**
+
+- **Droite grise pointillée.** Avant la hausse, la droite $Z = 9\,000$, de pente $-200/150 \approx -1{,}33$, touche la zone en $(30 \,;\, 20)$.
+- **Droite orange pointillée.** Après la hausse, la pente $-112{,}5/125 = -0{,}9$ est moins raide que celle de la peinture ($-1$) : la droite touche la zone en dernier en $(0 \,;\, 50)$.
+- **Tableau.** Il range les profits avant et après la hausse ; la perte de 375 € est l'écart entre 6 250 € et 5 875 €.
+- **Interprétation.** Le portail porte beaucoup d'acier : une hausse de la matière le pénalise plus que la grille, jusqu'à le rendre moins rentable par heure de peinture.
+
+**Décision : dès que la hausse est confirmée, passer à 50 grilles par mois et arrêter les portails, sauf à revoir leur prix de vente ; au-delà de 20 % de hausse, garder l'ancien plan rapporte moins chaque mois.**
 
 # Ce qu'il faut retenir
 
@@ -741,10 +1131,14 @@ for market in (50, 70):
 |---|---|---|
 | Écrire le problème | $\max Z$ sous $a_{i1}x + a_{i2}y \leq b_i$, $x, y \geq 0$ | Les formules |
 | Garder le bon côté d'une contrainte | tester l'origine | Les formules |
-| Trouver un sommet | résoudre le système de deux frontières | Exercice 1 |
+| Savoir si un plan est possible | le remplacer dans chaque contrainte | Exercice 1 |
+| Trouver un sommet | résoudre le système de deux frontières | Exercice 2 |
 | Trouver le meilleur plan | $Z$ calculé à chaque sommet | Exemple travaillé |
-| Savoir ce que vaut une ressource | prix dual $\Delta Z / \Delta b$ de la contrainte active | Exercice 2 |
-| Savoir si une limite gêne | contrainte non active : prix dual nul | Exercice 3 |
+| Savoir ce que vaut une ressource | prix dual $\Delta Z / \Delta b$ de la contrainte active | Exercice 3 |
+| Minimiser un coût | région au-dessus des droites, sommets du bas, arrondi vérifié | Exercice 4 |
+| Savoir si un prix change le plan | pente de l'objectif comparée à celles des frontières | Exercice 5 |
+| Savoir si une limite gêne | contrainte non active : prix dual nul | Exercice 6 |
+| Réagir à une hausse de matière | nouvel objectif aux mêmes sommets, seuil de basculement | Exercice 7 |
 
 # Ressources et liens
 

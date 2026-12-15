@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : région x + y ≥ 10, x + 3y ≥ 15, non bornée ; sommets (0 ; 10), (7,5 ; 2,5), (15 ; 0) ; coût C = 2x + 3y vaut 30, 22,5 et 30 ; en sacs entiers le minimum est 23 € en (7 ; 3)</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : le mélange le moins cher</text>
+<line x1="56.0" y1="380.0" x2="494.0" y2="380.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="60.0" y1="384.0" x2="60.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="496.0" y="385.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="68.0" y="54.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">y</text>
+<line x1="60.0" y1="377.0" x2="60.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="165.0" y1="377.0" x2="165.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="270.0" y1="377.0" x2="270.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="375.0" y1="377.0" x2="375.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="375.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">15</text>
+<line x1="480.0" y1="377.0" x2="480.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<line x1="57.0" y1="380.0" x2="63.0" y2="380.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="384.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="57.0" y1="265.7" x2="63.0" y2="265.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="269.7" font-size="12" fill="#374151" text-anchor="end">5</text>
+<line x1="57.0" y1="151.4" x2="63.0" y2="151.4" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="54.0" y="155.4" font-size="12" fill="#374151" text-anchor="end">10</text>
+<polygon points="60.0,60.0 60.0,151.4 217.5,322.9 375.0,380.0 480.0,380.0 480.0,60.0" fill="#059669" fill-opacity="0.22"/>
+<line x1="60.0" y1="151.4" x2="217.5" y2="322.9" stroke="#059669" stroke-width="2.5"/>
+<line x1="217.5" y1="322.9" x2="375.0" y2="380.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="60.0" y1="151.4" x2="60.0" y2="60.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="375.0" y1="380.0" x2="480.0" y2="380.0" stroke="#059669" stroke-width="2.5"/>
+<line x1="60.0" y1="151.4" x2="270.0" y2="380.0" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="135.6" y="210.9" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">x + y = 10</text>
+<line x1="60.0" y1="265.7" x2="375.0" y2="380.0" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="385.5" y="346.6" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">x + 3y = 15</text>
+<line x1="110.4" y1="245.1" x2="296.2" y2="380.0" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="64.2" y="238.3" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">C = 22,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="354.0" y="151.4" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">région non bornée</text>
+<circle cx="60.0" cy="151.4" r="5" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="68.0" y="143.4" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">(0 ; 10)</text>
+<circle cx="375.0" cy="380.0" r="5" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="379.0" y="368.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">(15 ; 0)</text>
+<circle cx="217.5" cy="322.9" r="7" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="207.5" y="342.9" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">(7,5 ; 2,5)</text>
+<circle cx="207.0" cy="311.4" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="217.0" y="297.4" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">(7 ; 3)</text>
+<rect x="540" y="90" width="350" height="228" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="715.0" y="122.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">C = 2x + 3y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="166.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">(0 ; 10)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="870.0" y="166.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">30</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="208.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">(7,5 ; 2,5)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="870.0" y="208.0" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">22,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="250.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">(15 ; 0)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="870.0" y="250.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">30</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="292.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">sacs entiers (7 ; 3)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="870.0" y="292.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">23</text>
+</svg>
