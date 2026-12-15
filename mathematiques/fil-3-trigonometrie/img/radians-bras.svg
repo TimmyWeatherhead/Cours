@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : bras de 250 mm articulé à l&#x27;origine ; position P, avec cos θ = −0,6 et sin θ = −0,8 : P(−150 ; −200), θ ≈ 4,069 rad (233,1°) ; position symétrique P&#x27; par rapport à l&#x27;origine, angle θ + π : P&#x27;(150 ; 200)</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="210.0" y1="380.7" x2="610.0" y2="380.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="210.0" y1="348.6" x2="610.0" y2="348.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="210.0" y1="316.4" x2="610.0" y2="316.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="210.0" y1="284.3" x2="610.0" y2="284.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="210.0" y1="252.1" x2="610.0" y2="252.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="210.0" y1="220.0" x2="610.0" y2="220.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="210.0" y1="187.9" x2="610.0" y2="187.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="210.0" y1="155.7" x2="610.0" y2="155.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="210.0" y1="123.6" x2="610.0" y2="123.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="210.0" y1="91.4" x2="610.0" y2="91.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="210.0" y1="59.3" x2="610.0" y2="59.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="243.3" y1="400.0" x2="243.3" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="276.7" y1="400.0" x2="276.7" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="310.0" y1="400.0" x2="310.0" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="343.3" y1="400.0" x2="343.3" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="376.7" y1="400.0" x2="376.7" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="410.0" y1="400.0" x2="410.0" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="443.3" y1="400.0" x2="443.3" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="476.7" y1="400.0" x2="476.7" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="510.0" y1="400.0" x2="510.0" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="543.3" y1="400.0" x2="543.3" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="576.7" y1="400.0" x2="576.7" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="610.0" y1="400.0" x2="610.0" y2="40.0" stroke="#e5e7eb" stroke-width="1"/>
+<circle cx="410.0" cy="220.0" r="166.7" fill="none" stroke="#6b7280" stroke-width="1.8" stroke-dasharray="6 5"/>
+<line x1="410.0" y1="220.0" x2="310.0" y2="348.6" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+<line x1="410.0" y1="220.0" x2="510.0" y2="91.4" stroke="#059669" stroke-width="4" stroke-dasharray="9 6"/>
+<polyline points="455.0,220.0 454.9,217.0 454.6,213.9 454.1,210.9 453.4,207.9 452.4,205.0 451.3,202.2 450.0,199.4 448.5,196.8 446.9,194.2 445.0,191.8 443.0,189.5 440.9,187.3 438.6,185.3 436.2,183.4 433.7,181.7 431.0,180.2 428.3,178.9 425.4,177.7 422.5,176.8 419.6,176.0 416.6,175.5 413.5,175.1 410.5,175.0 407.4,175.1 404.4,175.3 401.4,175.8 398.4,176.5 395.5,177.4 392.6,178.5 389.9,179.8 387.2,181.2 384.6,182.8 382.2,184.6 379.8,186.6 377.6,188.7 375.6,191.0 373.7,193.4 372.0,195.9 370.4,198.6 369.1,201.3 367.9,204.1 366.9,207.0 366.1,209.9 365.6,212.9 365.2,216.0 365.0,219.0 365.0,222.1 365.3,225.1 365.7,228.1 366.4,231.1 367.2,234.0 368.3,236.9 369.5,239.7 371.0,242.4 372.6,245.0 374.3,247.4 376.3,249.8 378.4,252.0 380.6,254.1 383.0,256.0" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="358.0" y="186.0" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">θ ≈ 4,069 rad (233,1°)</text>
+<line x1="210.0" y1="348.6" x2="310.0" y2="348.6" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="310.0" y1="348.6" x2="310.0" y2="400.0" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="310.0" cy="348.6" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="370.6" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">P(−150 ; −200)</text>
+<line x1="210.0" y1="91.4" x2="510.0" y2="91.4" stroke="#059669" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="510.0" y1="91.4" x2="510.0" y2="400.0" stroke="#059669" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="510.0" cy="91.4" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="81.4" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">P&#x27;(150 ; 200)</text>
+<line x1="206.0" y1="400.0" x2="624.0" y2="400.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="210.0" y1="404.0" x2="210.0" y2="28.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="626.0" y="405.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">X (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="218.0" y="34.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">Y (mm)</text>
+<line x1="243.3" y1="397.0" x2="243.3" y2="403.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="243.3" y="418.0" font-size="12" fill="#374151" text-anchor="middle">−250</text>
+<line x1="310.0" y1="397.0" x2="310.0" y2="403.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310.0" y="418.0" font-size="12" fill="#374151" text-anchor="middle">−150</text>
+<line x1="410.0" y1="397.0" x2="410.0" y2="403.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="418.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="510.0" y1="397.0" x2="510.0" y2="403.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="418.0" font-size="12" fill="#374151" text-anchor="middle">150</text>
+<line x1="576.7" y1="397.0" x2="576.7" y2="403.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576.7" y="418.0" font-size="12" fill="#374151" text-anchor="middle">250</text>
+<line x1="207.0" y1="348.6" x2="213.0" y2="348.6" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="204.0" y="352.6" font-size="12" fill="#374151" text-anchor="end">−200</text>
+<line x1="207.0" y1="220.0" x2="213.0" y2="220.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="204.0" y="224.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="207.0" y1="91.4" x2="213.0" y2="91.4" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="204.0" y="95.4" font-size="12" fill="#374151" text-anchor="end">200</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="150.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">cos θ = −0,6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="175.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">sin θ = −0,8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="215.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">250 × (−0,6) = −150</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="237.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">250 × (−0,8) = −200</text>
+</svg>
