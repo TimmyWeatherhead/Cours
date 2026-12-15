@@ -32735,6 +32735,16 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "7a76629b28b4",
         "invariants": "4b054c152097"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-15",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "7a76629b28b4",
+        "invariants": "4b054c152097",
+        "drawings": "ca3a0802d756"
       }
     ],
     "physique/fil-1-forces-equilibre/lois-newton-equilibre.md": [
