@@ -242,7 +242,7 @@ flowchart TB
 
 Au lycée, la [dérivée](derivation-vitesse.md) servait à étudier des variations. Ici, elle devient un **outil de mesure** : la pente dit combien d'erreur sur $x$ atterrit sur $y$.
 
-Quand la grandeur dépend de plusieurs cotes (un volume dépend de $D$ et de $L$), on additionne une différentielle par cote : c'est l'exercice 3, et c'est la porte des [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), où l'on combine les incertitudes en somme quadratique.
+Quand la grandeur dépend de plusieurs cotes (un volume dépend de $D$ et de $L$), on additionne une différentielle par cote : c'est l'exercice 6, et c'est la porte des [fonctions de plusieurs variables (F311)](fonctions-plusieurs-variables.md), où l'on combine les incertitudes en somme quadratique.
 
 Le développement limité sert aussi dans les [équations différentielles](equations-differentielles.md) : remplacer $\sin\theta$ par $\theta$ pour un petit angle rend linéaire l'équation d'un pendule ou d'un bras oscillant.
 
@@ -289,7 +289,74 @@ La différentielle (15,71) ne se trompe que de $\pi \times 0{,}1^2 \approx 0{,}0
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Dérivées de la fiche
+## Exercice 1 — Calculer sans calculatrice avec la différentielle
+
+**Difficulté : 1/5**
+
+Sur un plan, on doit estimer rapidement deux valeurs : $\sqrt{4{,}1}$ et $\dfrac{1}{0{,}98}$.
+
+1. Avec $f(x) = \sqrt{x}$, écrire $\mathrm{d}y = f'(4)\,\mathrm{d}x$ et en déduire une valeur approchée de $\sqrt{4{,}1}$.
+2. Faire de même avec $g(x) = \dfrac{1}{x}$ en $x = 1$ pour estimer $\dfrac{1}{0{,}98}$.
+3. Comparer aux valeurs exactes.
+
+**Solution**
+
+1. **Racine.** $f'(x) = \dfrac{1}{2\sqrt{x}}$, donc $f'(4) = 0{,}25$ ; avec $\mathrm{d}x = 0{,}1$ :
+
+   $$\sqrt{4{,}1} \approx 2 + 0{,}25 \times 0{,}1 = 2{,}025$$
+
+2. **Inverse.** $g'(x) = -\dfrac{1}{x^2}$, donc $g'(1) = -1$ ; avec $\mathrm{d}x = -0{,}02$ :
+
+   $$\frac{1}{0{,}98} \approx 1 + (-1) \times (-0{,}02) = 1{,}02$$
+
+3. **Comparaison.** $\sqrt{4{,}1} \approx 2{,}02485$ et $1/0{,}98 \approx 1{,}02041$ : les erreurs valent environ 0,00015 et 0,0004.
+
+::: demonstration
+
+**Données.** $f(x) = \sqrt{x}$ en $x = 4$ avec $\mathrm{d}x = 0{,}1$ ; $g(x) = \dfrac{1}{x}$ en $x = 1$ avec $\mathrm{d}x = -0{,}02$.
+
+**On cherche.** Des valeurs approchées de $f(4{,}1)$ et $g(0{,}98)$.
+
+**Raisonnement.** Démonstration directe : près d'un point $a$, $f(a + \mathrm{d}x) \approx f(a) + f'(a)\,\mathrm{d}x$.
+
+**Étape 1.** La dérivée de $\sqrt{x}$ est $\dfrac{1}{2\sqrt{x}}$ ; en $x = 4$, elle vaut $\dfrac{1}{4}$. On applique l'approximation :
+
+$$f(4{,}1) \approx 2 + 0{,}25 \times 0{,}1 = 2{,}025$$
+
+**Étape 2.** La dérivée de $\dfrac{1}{x}$ est $-\dfrac{1}{x^2}$ ; en $x = 1$, elle vaut $-1$. On applique l'approximation :
+
+$$g(0{,}98) \approx 1 - 1 \times (-0{,}02) = 1{,}02$$
+
+**Étape 3.** Les valeurs exactes sont $2{,}024\,85$ et $1{,}020\,41$ : l'écart est de l'ordre de $(\mathrm{d}x)^2$, le terme que la différentielle néglige.
+
+**Conclusion.** $\sqrt{4{,}1} \approx 2{,}025$ et $1/0{,}98 \approx 1{,}02$, à quelques dix-millièmes près.
+
+:::
+
+```python run
+from math import sqrt
+
+ROOT_POINT, ROOT_STEP = 4, 0.1
+INVERSE_POINT, INVERSE_STEP = 1, -0.02
+
+root_estimate = sqrt(ROOT_POINT) + ROOT_STEP / (2 * sqrt(ROOT_POINT))
+inverse_estimate = 1 / INVERSE_POINT - INVERSE_STEP / INVERSE_POINT**2
+
+print(f"√4,1 ≈ {root_estimate:.5f} ; exact {sqrt(ROOT_POINT + ROOT_STEP):.5f}")
+print(f"1/0,98 ≈ {inverse_estimate:.5f} ; exact {1 / (INVERSE_POINT + INVERSE_STEP):.5f}")
+```
+
+![La courbe y = √x pour x de 3 à 5 et sa tangente en x = 4, y = 2 + (x − 4)/4 ; en x = 4,1, la tangente donne 2,025 et la courbe 2,02485](img/diff-racine.svg)
+
+**Sur le graphe.**
+
+- **Tangente orange.** Elle passe par $(4 \,; 2)$ avec la pente $\frac{1}{4}$ : c'est la différentielle dessinée.
+- **Point vert.** En $x = 4{,}1$, tangente et courbe sont indiscernables : 2,025 contre 2,02485.
+- **Interprétation.** Plus on s'éloigne de 4, plus la courbe passe sous sa tangente : l'approximation ne vaut que pour de petits $\mathrm{d}x$.
+
+## Exercice 2 — Dérivées de la fiche
+
+**Difficulté : 2/5**
 
 Dériver $f(x) = \arcsin(2x)$, $g(x) = \cosh(3x)$ et $h(x) = \ln(\cosh x)$. Donner l'équation de la tangente à $h$ en $x = 1$.
 
@@ -366,7 +433,9 @@ print(f"tangente : y ≈ {slope:.3f} (x - 1) + {height:.3f}")
 - **Panneau 2.** La dérivée se lit au même endroit : $\tanh 1 \approx 0{,}762$, et $-1 < \tanh x < 1$.
 - **Interprétation.** La pente de $h$ ne dépasse jamais 1.
 
-## Exercice 2 — Approximation des petits angles sur une règle sinus
+## Exercice 3 — Approximation des petits angles sur une règle sinus
+
+**Difficulté : 3/5**
 
 Une règle sinus de longueur $L = 100$ mm, posée sur une cale de hauteur $H$, s'incline d'un angle $\theta$ tel que $H = L \sin\theta$.
 
@@ -461,7 +530,161 @@ print(f"erreur exacte à θmax ≈ {error_at_max:.4f} mm")
 - **Panneau 2.** L'erreur $100\,\theta - 100\sin\theta \approx 100\,\theta^3/6$ grandit très lentement puis très vite : 0,0007 mm à 2°, 0,011 mm à 5°, 0,088 mm à 10°.
 - **Interprétation.** La ligne des 0,01 mm est franchie à 4,8° : au-delà, l'approximation des petits angles ne suffit plus.
 
-## Exercice 3 — Incertitude sur le volume d'un arbre (exercice pivot : plan de contrôle)
+## Exercice 4 — Flèche d'un câble porte-outils
+
+**Difficulté : 3/5**
+
+Un câble porte-outils est tendu entre deux poteaux distants de 20 m. Avec un repère centré au point bas, il prend la forme d'une **chaînette** :
+
+$$y(x) = 20\left(\cosh\frac{x}{20} - 1\right) \qquad (x \text{ et } y \text{ en m}, \; -10 \le x \le 10)$$
+
+1. Calculer la flèche, c'est-à-dire la hauteur $y(10)$ des points d'attache au-dessus du point bas.
+2. Avec $\cosh u \approx 1 + \dfrac{u^2}{2}$, remplacer la chaînette par une parabole. Quelle flèche donne-t-elle ? Quelle erreur ?
+3. Calculer la pente du câble à l'attache, puis son angle avec l'horizontale.
+
+**Solution**
+
+1. **Flèche.**
+
+   $$y(10) = 20\,(\cosh 0{,}5 - 1) \approx 20 \times 0{,}127\,63 \approx 2{,}553 \text{ m}$$
+
+2. **Parabole.** Avec $u = \frac{x}{20}$, $y \approx 20 \times \dfrac{x^2}{800} = \dfrac{x^2}{40}$ ; en $x = 10$, elle donne 2,5 m, soit 5 cm de moins que le câble.
+
+3. **Pente.** $y'(x) = \sinh\dfrac{x}{20}$, donc $y'(10) = \sinh 0{,}5 \approx 0{,}521$ ; l'angle vaut $\arctan(0{,}521) \approx 27{,}5°$.
+
+::: demonstration
+
+**Données.** $y(x) = 20\left(\cosh\dfrac{x}{20} - 1\right)$ sur $[-10 \,; 10]$ ; $\cosh u \approx 1 + \dfrac{u^2}{2}$ près de 0.
+
+**On cherche.** $y(10)$, la parabole approchée et sa flèche, puis $y'(10)$ et l'angle à l'attache.
+
+**Raisonnement.** Démonstration directe : valeur de $\cosh$, développement limité à l'ordre 2, dérivée d'une composée et fonction réciproque $\arctan$.
+
+**Étape 1.** On remplace $x$ par 10 : $y(10) = 20\,(\cosh 0{,}5 - 1)$. Par définition de $\cosh$ :
+
+$$\cosh 0{,}5 = \frac{e^{0{,}5} + e^{-0{,}5}}{2} \approx 1{,}127\,63$$
+
+D'où $y(10) \approx 20 \times 0{,}127\,63 \approx 2{,}553$.
+
+**Étape 2.** Avec $u = \frac{x}{20}$, petit devant 1, le développement donne $\cosh u - 1 \approx \dfrac{u^2}{2}$. On multiplie par 20 :
+
+$$y(x) \approx 20 \times \frac{x^2}{2 \times 400} = \frac{x^2}{40}$$
+
+En $x = 10$, on obtient 2,5 ; l'écart vaut $2{,}553 - 2{,}5 = 0{,}053$ m.
+
+**Étape 3.** La dérivée de $\cosh$ est $\sinh$ ; par la dérivée des composées, $y'(x) = 20 \times \dfrac{1}{20}\sinh\dfrac{x}{20} = \sinh\dfrac{x}{20}$. En $x = 10$, $y'(10) = \sinh 0{,}5 \approx 0{,}5211$.
+
+**Étape 4.** La pente est la tangente de l'angle avec l'horizontale ; la fonction réciproque donne l'angle : $\arctan(0{,}5211) \approx 0{,}480$ rad, soit 27,5°.
+
+**Conclusion.** La flèche vaut environ 2,553 m ; la parabole $\dfrac{x^2}{40}$ donne 2,5 m, à 5 cm près ; le câble arrive à l'attache avec une pente de 0,521, soit environ 27,5°.
+
+:::
+
+```python run
+from math import atan, cosh, degrees, sinh
+
+CATENARY_PARAMETER = 20  # m
+HALF_SPAN = 10  # m
+
+sag = CATENARY_PARAMETER * (cosh(HALF_SPAN / CATENARY_PARAMETER) - 1)
+parabola_sag = HALF_SPAN**2 / (2 * CATENARY_PARAMETER)
+slope = sinh(HALF_SPAN / CATENARY_PARAMETER)
+
+print(f"flèche du câble : {sag:.3f} m ; parabole : {parabola_sag:.3f} m ; écart {sag - parabola_sag:.3f} m")
+print(f"pente à l'attache : {slope:.4f} ; angle : {degrees(atan(slope)):.1f}°")
+```
+
+![Le câble y = 20 (cosh(x/20) − 1) pour x de −10 à 10 m, comparé à la parabole y = x²/40 ; aux appuis : 2,553 m pour le câble et 2,5 m pour la parabole ; à l'appui, la pente du câble vaut 0,521, soit 27,5°](img/diff-chainette.svg)
+
+**Sur le graphe.**
+
+- **Deux courbes confondues.** Près du point bas, la chaînette bleue et la parabole orange ne se distinguent pas : c'est le développement limité.
+- **Aux appuis.** Le câble monte à 2,553 m, la parabole à 2,5 m : l'écart de 5 cm vient du terme en $u^4$ négligé.
+- **Tangente verte.** Sa pente vaut $\sinh 0{,}5 \approx 0{,}521$ : le câble arrive incliné de 27,5° sur l'attache.
+- **Interprétation.** Pour une flèche faible devant la portée, la parabole suffit ; pour dimensionner l'attache, on garde $\sinh$.
+
+## Exercice 5 — Incertitude sur l'angle d'une rampe
+
+**Difficulté : 4/5**
+
+L'angle d'une rampe de came se contrôle par deux mesures au pied à coulisse : la hauteur $h = 30{,}0 \pm 0{,}05$ mm et la longueur de base $b = 50{,}0 \pm 0{,}05$ mm. L'angle vaut $\alpha = \arctan\dfrac{h}{b}$, et le plan tolère $\pm 5'$ (minutes d'angle) sur sa valeur.
+
+1. Calculer $\alpha$ en degrés.
+2. Montrer que $\mathrm{d}\alpha = \dfrac{b\,\mathrm{d}h - h\,\mathrm{d}b}{b^2 + h^2}$.
+3. Majorer l'incertitude sur $\alpha$, en radians puis en minutes d'angle. Le pied à coulisse suffit-il ?
+
+**Solution**
+
+1. **Angle.** $\alpha = \arctan 0{,}6 \approx 30{,}96°$.
+
+2. **Différentielle.** Avec $(\arctan u)' = \dfrac{1}{1 + u^2}$ et $u = \frac{h}{b}$, on a $\mathrm{d}u = \dfrac{b\,\mathrm{d}h - h\,\mathrm{d}b}{b^2}$ ; on multiplie par $\dfrac{1}{1 + h^2/b^2} = \dfrac{b^2}{b^2 + h^2}$.
+
+3. **Majoration**, chaque erreur prise dans le sens défavorable :
+
+   $$\lvert\mathrm{d}\alpha\rvert \le \frac{50 \times 0{,}05 + 30 \times 0{,}05}{3\,400} \approx 0{,}001\,18 \text{ rad}$$
+
+   Soit environ 0,067°, c'est-à-dire **4′** : c'est sous les 5′ tolérés, mais l'instrument consomme déjà 80 % de la tolérance.
+
+::: demonstration
+
+**Données.** $h = 30{,}0 \pm 0{,}05$ mm ; $b = 50{,}0 \pm 0{,}05$ mm ; $\alpha = \arctan\dfrac{h}{b}$ ; tolérance $\pm 5'$.
+
+**On cherche.** $\alpha$, l'expression de $\mathrm{d}\alpha$, puis un majorant de $\lvert\mathrm{d}\alpha\rvert$.
+
+**Raisonnement.** Démonstration directe : dérivée de $\arctan$ et des composées, une différentielle par mesure, puis inégalité triangulaire.
+
+**Étape 1.** $\dfrac{h}{b} = 0{,}6$, donc $\alpha = \arctan 0{,}6 \approx 0{,}5404$ rad, soit 30,96°.
+
+**Étape 2.** On pose $u = \dfrac{h}{b}$. En différentiant par rapport à $h$, puis à $b$, et en additionnant :
+
+$$\mathrm{d}u = \frac{\mathrm{d}h}{b} - \frac{h\,\mathrm{d}b}{b^2} = \frac{b\,\mathrm{d}h - h\,\mathrm{d}b}{b^2}$$
+
+La dérivée de $\arctan$ donne $\mathrm{d}\alpha = \dfrac{\mathrm{d}u}{1 + u^2}$, et $1 + u^2 = \dfrac{b^2 + h^2}{b^2}$. On remplace :
+
+$$\mathrm{d}\alpha = \frac{b\,\mathrm{d}h - h\,\mathrm{d}b}{b^2 + h^2}$$
+
+**Étape 3.** Par l'inégalité triangulaire, $\lvert b\,\mathrm{d}h - h\,\mathrm{d}b\rvert \le b\,\lvert\mathrm{d}h\rvert + h\,\lvert\mathrm{d}b\rvert$. Avec $b^2 + h^2 = 3\,400$ :
+
+$$\lvert\mathrm{d}\alpha\rvert \le \frac{2{,}5 + 1{,}5}{3\,400} \approx 0{,}001\,176$$
+
+**Étape 4.** On convertit les radians en degrés, puis en minutes d'angle :
+
+$$0{,}001\,176 \times \frac{180}{\pi} \approx 0{,}0674°$$
+
+Et $0{,}0674 \times 60 \approx 4{,}0'$.
+
+**Conclusion.** $\alpha \approx 30{,}96°$ ; $\mathrm{d}\alpha = \dfrac{b\,\mathrm{d}h - h\,\mathrm{d}b}{b^2 + h^2}$ ; l'incertitude ne dépasse pas 4′, sous la tolérance de 5′.
+
+:::
+
+```python run
+from math import atan, degrees
+
+HEIGHT, BASE = 30.0, 50.0  # mm
+CALIPER_ERROR = 0.05  # mm
+ANGLE_TOLERANCE = 5  # minutes d'angle
+MINUTES_PER_DEGREE = 60
+
+angle = degrees(atan(HEIGHT / BASE))
+bound = (BASE * CALIPER_ERROR + HEIGHT * CALIPER_ERROR) / (BASE**2 + HEIGHT**2)
+worst = degrees(atan((HEIGHT + CALIPER_ERROR) / (BASE - CALIPER_ERROR))) - angle
+
+print(f"α = {angle:.2f}° ; majorant de dα = {bound:.6f} rad = {degrees(bound) * MINUTES_PER_DEGREE:.2f}′")
+print(f"pire cas exact : {worst * MINUTES_PER_DEGREE:.2f}′ pour {ANGLE_TOLERANCE}′ tolérées")
+```
+
+![L'angle α(h) = arctan(h/50), en degrés, pour h de 0 à 60 mm ; en h = 30 mm, α ≈ 30,96° et la tangente a une pente de 0,843° par mm](img/diff-came.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** L'angle croît de moins en moins vite avec $h$ : $\arctan$ s'aplatit.
+- **Tangente orange.** En $h = 30$, sa pente vaut $\frac{b}{b^2 + h^2} = \frac{50}{3\,400}$ rad par mm, soit 0,843° par mm.
+- **Lecture.** Une erreur de 0,05 mm sur $h$ décale l'angle de $0{,}05 \times 0{,}843 \approx 0{,}042°$ ; celle sur $b$ ajoute le reste.
+- **Interprétation.** Le pire cas exact (4,0′) confirme la différentielle : à cette échelle, l'arctangente est une droite.
+
+## Exercice 6 — Incertitude sur le volume d'un arbre
+
+**Difficulté : 4/5**
 
 **Énoncé.** Le volume d'un arbre cylindrique sert à calculer sa masse pour un équilibrage. Les cotes sont mesurées au pied à coulisse : $D = 40{,}0 \pm 0{,}05$ mm et $L = 120{,}0 \pm 0{,}2$ mm. Le volume vaut
 
@@ -592,6 +815,118 @@ for plan, d_diameter, d_length in PLANS:
 
 **Décision : on mesure le diamètre au micromètre et on garde le pied à coulisse pour la longueur ; l'incertitude tombe à 0,19 %, sous l'exigence de 0,25 %. On investit en précision sur la cote qui pèse le plus, celle qui est au carré.**
 
+## Exercice 7 — Monter une couronne par frettage (exercice pivot : assemblage à chaud)
+
+**Difficulté : 5/5**
+
+Une couronne dentée en acier doit être frettée sur un moyeu.
+
+À 20 °C, l'alésage de la couronne mesure $D_0 = 80{,}000$ mm et le moyeu 80,060 mm : il y a 0,060 mm de serrage. Pour l'enfiler, on chauffe la couronne ; il faut alors un **jeu de montage d'au moins 0,030 mm**, donc un alésage d'au moins 80,090 mm. Le moyeu reste à 20 °C.
+
+![Frettage : une couronne en acier, alésage de 80,000 mm à 20 °C, est chauffée au four à 150 °C puis enfilée sur un moyeu de 80,060 mm resté à 20 °C ; il faut un jeu de montage d'au moins 0,030 mm, donc un alésage d'au moins 80,090 mm](img/diff-frettage.svg)
+
+1. Avec $\alpha = 12 \times 10^{-6}$ par °C, à quelle température minimale $\theta_{\min}$ faut-il chauffer la couronne ?
+2. Le coefficient de cet acier n'est connu qu'à $\pm 1 \times 10^{-6}$ près. Avec la différentielle de $\Delta\theta = \dfrac{0{,}090}{\alpha\,D_0}$ par rapport à $\alpha$, estimer l'incertitude sur $\Delta\theta$. Comparer au calcul exact pour $\alpha = 11 \times 10^{-6}$.
+3. La couronne sort du four à 150 °C et refroidit à l'air : $\theta(t) = 20 + 130\,e^{-0{,}25\,t}$ ($t$ en min). De combien de temps dispose-t-on pour l'enfiler, dans le cas nominal puis dans le cas le plus défavorable ?
+
+**Rappel.** Un solide de longueur $L$ chauffé de $\Delta\theta$ s'allonge de $\Delta L = \alpha\,L\,\Delta\theta$, et un trou s'agrandit dans la même proportion (voir le cours [Dilatation thermique](../../physique/fil-6-thermique/dilatation-thermique.md)). Pour une pièce qui refroidit dans un atelier, c'est l'écart à la température ambiante qui décroît en exponentielle ; le logarithme donne l'instant où une température est atteinte (voir le cours [Exponentielle et logarithme](exponentielle-logarithme.md)).
+
+**Solution**
+
+1. **Dilatation.** Il faut $\alpha\,D_0\,\Delta\theta \ge 0{,}090$ mm :
+
+   $$\Delta\theta \ge \frac{0{,}090}{12 \times 10^{-6} \times 80} = 93{,}75 \text{ °C}$$
+
+   Soit $\theta_{\min} = 113{,}75$ °C.
+
+2. **Différentielle.** $\dfrac{\mathrm{d}(\Delta\theta)}{\mathrm{d}\alpha} = -\dfrac{0{,}090}{\alpha^2 D_0} = -\dfrac{\Delta\theta}{\alpha}$, donc :
+
+   $$\lvert\mathrm{d}(\Delta\theta)\rvert = \Delta\theta \times \frac{\lvert\mathrm{d}\alpha\rvert}{\alpha} = \frac{93{,}75}{12} \approx 7{,}8 \text{ °C}$$
+
+   La différentielle annonce $\theta_{\min} \approx 121{,}6$ °C au pire ; le calcul exact avec $\alpha = 11 \times 10^{-6}$ donne $\Delta\theta \approx 102{,}3$, soit 122,3 °C.
+
+3. **Temps de montage.** On résout $20 + 130\,e^{-0{,}25\,t} \ge \theta_{\min}$ :
+
+   $$t \le 4 \ln\frac{130}{\theta_{\min} - 20}$$
+
+   Cas nominal (113,75 °C) : $t \le 1{,}31$ min, soit 78 s. Cas défavorable (122,3 °C) : $t \le 0{,}96$ min, soit **58 s**.
+
+::: demonstration
+
+**Données.** $D_0 = 80$ mm ; jeu voulu : dilatation d'au moins 0,090 mm ; $\alpha = (12 \pm 1) \times 10^{-6}$ par °C ; $\theta(t) = 20 + 130\,e^{-0{,}25\,t}$.
+
+**On cherche.** $\theta_{\min}$, l'incertitude sur $\Delta\theta$, puis la durée pendant laquelle $\theta(t) \ge \theta_{\min}$.
+
+**Raisonnement.** Raisonnement par disjonction de cas : on traite la valeur nominale de $\alpha$, puis la valeur la plus défavorable ; la différentielle estime l'écart, le logarithme résout l'inéquation du refroidissement.
+
+**Étape 1.** L'alésage grandit de $\alpha\,D_0\,\Delta\theta$ ; il faut que cette quantité atteigne 0,090 mm. Comme $\alpha\,D_0 = 9{,}6 \times 10^{-4}$ mm par °C :
+
+$$\Delta\theta \ge \frac{0{,}090}{9{,}6 \times 10^{-4}} = 93{,}75$$
+
+**Étape 2.** On dérive $\Delta\theta(\alpha) = \dfrac{0{,}090}{D_0}\,\alpha^{-1}$ par rapport à $\alpha$ :
+
+$$\frac{\mathrm{d}(\Delta\theta)}{\mathrm{d}\alpha} = -\frac{0{,}090}{D_0\,\alpha^2} = -\frac{\Delta\theta}{\alpha}$$
+
+Avec $\lvert\mathrm{d}\alpha\rvert = 1 \times 10^{-6}$, on multiplie par $\lvert\mathrm{d}\alpha\rvert$ :
+
+$$\lvert\mathrm{d}(\Delta\theta)\rvert = 93{,}75 \times \frac{1 \times 10^{-6}}{12 \times 10^{-6}} \approx 7{,}8 \text{ °C}$$
+
+Le calcul exact avec $\alpha = 11 \times 10^{-6}$ donne $\Delta\theta \approx 102{,}3$ : la différentielle sous-estime de 0,7 °C, car $\frac{1}{\alpha}$ est convexe.
+
+**Étape 3.** On cherche les $t$ tels que $20 + 130\,e^{-0{,}25\,t} \ge \theta_{\min}$. On soustrait 20, puis on divise par 130 :
+
+$$e^{-0{,}25\,t} \ge \frac{\theta_{\min} - 20}{130}$$
+
+La fonction $\ln$ est strictement croissante ; on divise ensuite par $-0{,}25$, négatif, ce qui change le sens :
+
+$$t \le 4 \ln\frac{130}{\theta_{\min} - 20}$$
+
+**Étape 4.** Cas nominal, $\theta_{\min} - 20 = 93{,}75$ : $t \le 4 \ln 1{,}3867 \approx 1{,}31$ min. Cas défavorable, $\theta_{\min} - 20 = 102{,}3$ : $t \le 4 \ln 1{,}2708 \approx 0{,}96$ min.
+
+**Conclusion.** Il faut chauffer à 113,75 °C au moins ; l'incertitude sur $\alpha$ ajoute environ 8 °C (122,3 °C au pire) ; sortie du four à 150 °C, la couronne doit être enfilée en moins de 78 s dans le cas nominal, et en moins de 58 s pour couvrir l'incertitude.
+
+:::
+
+```python run
+from math import log
+
+BORE = 80.0  # mm à 20 °C
+NEEDED_GROWTH = 0.090  # mm : 0,060 de serrage + 0,030 de jeu
+NOMINAL_ALPHA = 12e-6  # par °C
+ALPHA_ERROR = 1e-6  # par °C
+ROOM, OVEN = 20, 150  # °C
+COOLING_RATE = 0.25  # par minute
+SECONDS_PER_MINUTE = 60
+
+
+def required_heating(alpha):
+    return NEEDED_GROWTH / (alpha * BORE)
+
+
+def mounting_time(alpha):
+    return log((OVEN - ROOM) / required_heating(alpha)) / COOLING_RATE
+
+
+nominal = required_heating(NOMINAL_ALPHA)
+differential = nominal * ALPHA_ERROR / NOMINAL_ALPHA
+worst = required_heating(NOMINAL_ALPHA - ALPHA_ERROR)
+print(f"Δθ nominal = {nominal:.2f} °C ; différentielle ±{differential:.2f} °C ; exact au pire {worst:.2f} °C")
+for name, alpha in (("nominal", NOMINAL_ALPHA), ("défavorable", NOMINAL_ALPHA - ALPHA_ERROR)):
+    minutes = mounting_time(alpha)
+    print(f"{name} : θmin = {ROOM + required_heating(alpha):.2f} °C ; montage en {minutes:.2f} min = {minutes * SECONDS_PER_MINUTE:.0f} s")
+```
+
+![La température θ(t) = 20 + 130 e^(−0,25 t) de la couronne pour t de 0 à 3 min : 150 °C à la sortie du four ; elle passe sous 122,3 °C à 0,96 min (58 s) et sous 113,75 °C à 1,31 min (78 s) ; zone verte : montage sûr](img/diff-frettage-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La couronne perd 30 °C dans la première minute : le temps de montage est court.
+- **Ligne violette.** 113,75 °C, le minimum si $\alpha = 12 \times 10^{-6}$ : franchie à 1,31 min (78 s).
+- **Ligne orange.** 122,3 °C, le minimum si $\alpha = 11 \times 10^{-6}$ : franchie à 0,96 min (58 s).
+- **Interprétation.** L'incertitude sur un seul coefficient retire 21 s au monteur : un écart de 8 % sur $\alpha$ coûte 27 % du temps disponible.
+
+**Décision : chauffer la couronne à 150 °C et l'enfiler en moins de 50 s (58 s au pire, avec une marge) ; si le poste ne le permet pas, chauffer à 170 °C plutôt que de compter sur la valeur nominale de $\alpha$.**
+
 # Ce qu'il faut retenir
 
 - Dérivée d'une composée : extérieur, fois intérieur :
@@ -610,12 +945,16 @@ for plan, d_diameter, d_length in PLANS:
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Dériver une fonction composée | $u' \times f'(u)$ | Exercice 1 |
+| Approcher une valeur sans calculatrice | $f(a + \mathrm{d}x) \approx f(a) + f'(a)\,\mathrm{d}x$ | Exercice 1 |
+| Dériver une fonction composée | $u' \times f'(u)$ | Exercice 2 |
 | Propager une incertitude | $\mathrm{d}y = f'(x)\,\mathrm{d}x$ | Exemple travaillé |
-| Incertitude relative d'une puissance | $\frac{\mathrm{d}y}{y} = n\,\frac{\mathrm{d}x}{x}$ | Exemple, exercice 3 |
-| Approximer près d'un point | développement limité, ordre 1 ou 2 | Exercice 2 |
-| Chiffrer l'erreur d'une approximation | le premier terme négligé | Exercice 2 |
-| Choisir quelle cote mesurer plus finement | comparer les parts de chaque cote | Exercice 3 |
+| Incertitude relative d'une puissance | $\frac{\mathrm{d}y}{y} = n\,\frac{\mathrm{d}x}{x}$ | Exemple, exercice 6 |
+| Approximer près d'un point | développement limité, ordre 1 ou 2 | Exercices 3 et 4 |
+| Chiffrer l'erreur d'une approximation | le premier terme négligé | Exercice 3 |
+| Étudier un câble suspendu | $y = a\left(\cosh\frac{x}{a} - 1\right)$, pente $\sinh\frac{x}{a}$ | Exercice 4 |
+| Incertitude sur un angle | $\mathrm{d}\alpha = \frac{b\,\mathrm{d}h - h\,\mathrm{d}b}{b^2 + h^2}$ pour $\alpha = \arctan\frac{h}{b}$ | Exercice 5 |
+| Choisir quelle cote mesurer plus finement | comparer les parts de chaque cote | Exercice 6 |
+| Incertitude due à un coefficient | $\lvert\mathrm{d}y\rvert = \lvert y'(\alpha)\rvert\,\lvert\mathrm{d}\alpha\rvert$ | Exercice 7 |
 
 # Ressources et liens
 

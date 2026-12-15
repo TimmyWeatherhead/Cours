@@ -258,6 +258,8 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ## Exercice 1 — Temps de doublement
 
+**Difficulté : 1/5**
+
 Une cadence croît au taux continu de 8 % par heure : $P(t) = P_0\,e^{0{,}08\,t}$.
 
 1. Au bout de combien de temps la cadence a-t-elle doublé ?
@@ -337,7 +339,93 @@ print(f"coefficient horaire continu : {continuous_factor:.4f}")
 - **Doublement.** La courbe coupe la ligne $y = 2$ à 8,66 h ; le point $n = 9$ l'atteint presque ($1{,}08^9 \approx 1{,}999$), d'où $n \approx 9{,}01$.
 - **Interprétation.** Les deux modèles sont proches pour un petit taux : on choisit celui qui colle au phénomène (bonds ou continu).
 
-## Exercice 2 — Fuite d'un réservoir d'air
+## Exercice 2 — Atténuation du signal d'un capteur
+
+**Difficulté : 2/5**
+
+Le signal d'un capteur de vibrations s'atténue après un choc. La fraction du signal initial encore présente au temps $t$ (en ms) vaut $s(t) = e^{-0{,}1\,t}$. Le signal est jugé éteint sous un quart de sa valeur initiale.
+
+1. Résoudre $e^{-0{,}1\,t} = 0{,}5$ : au bout de combien de temps le signal a-t-il perdu la moitié de sa valeur ?
+2. Résoudre l'inéquation $e^{-0{,}1\,t} < 0{,}25$. À partir de quand le signal est-il éteint ?
+3. Calculer $e^{2 \ln 3}$ sans calculatrice.
+
+**Solution**
+
+1. **Appliquer $\ln$ aux deux membres.**
+
+   $$-0{,}1\,t = \ln 0{,}5 = -\ln 2$$
+
+   $$t = 10 \ln 2 \approx 6{,}93 \text{ ms}$$
+
+2. **La fonction $\ln$ conserve l'ordre.**
+
+   $$-0{,}1\,t < \ln 0{,}25 = -\ln 4$$
+
+   On divise par $-0{,}1$, négatif : le sens change.
+
+   $$t > 10 \ln 4 \approx 13{,}86 \text{ ms}$$
+
+   Le signal est éteint après 13,86 ms environ.
+
+3. **Puissance d'une exponentielle.** $2 \ln 3 = \ln(3^2) = \ln 9$, donc $e^{2\ln 3} = e^{\ln 9} = 9$.
+
+::: demonstration
+
+**Données.** $s(t) = e^{-0{,}1\,t}$, $t$ en ms ; signal éteint sous 0,25.
+
+**On cherche.** La solution de $s(t) = 0{,}5$, les solutions de $s(t) < 0{,}25$ et la valeur de $e^{2\ln 3}$.
+
+**Raisonnement.** Démonstration directe : on applique $\ln$, réciproque de $\exp$ et strictement croissante, puis on isole $t$.
+
+**Étape 1.** On applique $\ln$ aux deux membres de $e^{-0{,}1\,t} = 0{,}5$, avec $\ln(e^{x}) = x$ :
+
+$$-0{,}1\,t = \ln 0{,}5$$
+
+Comme $\ln 0{,}5 = \ln\frac{1}{2} = -\ln 2$, on divise par $-0{,}1$ :
+
+$$t = 10 \ln 2 \approx 6{,}93$$
+
+**Étape 2.** La fonction $\ln$ est strictement croissante : elle conserve l'ordre. Appliquée à $e^{-0{,}1\,t} < 0{,}25$, elle donne :
+
+$$-0{,}1\,t < \ln 0{,}25$$
+
+Comme $\ln 0{,}25 = -\ln 4$, on divise par $-0{,}1$, **négatif** : le sens change.
+
+$$t > 10 \ln 4 \approx 13{,}86$$
+
+**Étape 3.** Avec $n \ln a = \ln(a^n)$, on a $2 \ln 3 = \ln 9$ ; et $e^{\ln x} = x$ pour $x > 0$, donc $e^{2 \ln 3} = 9$.
+
+**Conclusion.** Le signal perd la moitié de sa valeur en $10 \ln 2 \approx 6{,}93$ ms ; il est éteint pour $t > 10 \ln 4 \approx 13{,}86$ ms ; et $e^{2 \ln 3} = 9$.
+
+:::
+
+```python run
+from math import exp, log
+
+DECAY_RATE = 0.1  # par ms
+HALF = 0.5  # moitié du signal initial
+OFF_THRESHOLD = 0.25  # signal jugé éteint en dessous
+
+half_time = -log(HALF) / DECAY_RATE
+off_time = -log(OFF_THRESHOLD) / DECAY_RATE
+
+print(f"moitié : t = {half_time:.2f} ms ; éteint pour t > {off_time:.2f} ms")
+print(f"s(13) = {exp(-DECAY_RATE * 13):.3f} ; s(14) = {exp(-DECAY_RATE * 14):.3f}")
+print(f"e^(2 ln 3) = {exp(2 * log(3)):.6f}")
+```
+
+![La courbe y = e^(−0,1 t) pour t de 0 à 30 ms : elle vaut 1 en 0 et passe sous la ligne y = 0,25 pour t > 10 ln 4 ≈ 13,86 (zone verte)](img/expo-inequation.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Elle descend sans jamais toucher 0 : une exponentielle reste strictement positive.
+- **Ligne orange.** Le seuil $y = 0{,}25$, coupé en $t = 10 \ln 4 \approx 13{,}86$ ms.
+- **Zone verte.** Tous les $t$ qui vérifient l'inéquation : la courbe y est sous la ligne.
+- **Interprétation.** Le quart est atteint deux fois plus tard que la moitié, car $\ln 4 = 2 \ln 2$.
+
+## Exercice 3 — Fuite d'un réservoir d'air
+
+**Difficulté : 3/5**
 
 Le réservoir d'air comprimé d'un poste de bridage fuit : la pression suit $p(t) = 6\,e^{-k\,t}$ (bar, $t$ en minutes). On mesure 6 bar à l'arrêt du compresseur, puis 5,4 bar 10 minutes plus tard. Les vérins de bridage ont besoin d'au moins 4 bar.
 
@@ -436,7 +524,180 @@ print(f"p(t) = {pressure(working_time, leak_rate):.3f} bar ; p(10) = {pressure(M
 - **Ligne des 4 bar.** Coupée à $t = \ln 1{,}5 / k \approx 38{,}5$ min : au-delà, le bridage n'est plus garanti.
 - **Interprétation.** Une fuite « de 10 % en 10 minutes » ne vide pas le réservoir en 100 minutes : la perte ralentit avec la pression.
 
-## Exercice 3 — Quand mesurer après traitement thermique ? (exercice pivot : contrôle qualité)
+## Exercice 4 — Pic de concentration d'un additif
+
+**Difficulté : 3/5**
+
+On injecte un additif anticorrosion dans le circuit de fluide de coupe d'un centre d'usinage. Au point de prélèvement, la concentration suit
+
+$$c(t) = 50\,t\,e^{-0{,}2\,t} \qquad (\text{mg/L}, \; t \text{ en min})$$
+
+1. Montrer que $c'(t) = 50\,(1 - 0{,}2\,t)\,e^{-0{,}2\,t}$.
+2. Étudier les variations de $c$ sur $[0 \,; 30]$.
+3. À quel instant faut-il prélever pour mesurer le pic ? Quelle valeur attend-on ?
+
+**Solution**
+
+1. **Dérivée d'un produit**, avec $u = 50\,t$ et $v = e^{-0{,}2\,t}$, donc $u' = 50$ et $v' = -0{,}2\,e^{-0{,}2\,t}$ :
+
+   $$c'(t) = 50\,e^{-0{,}2\,t} - 10\,t\,e^{-0{,}2\,t} = 50\,(1 - 0{,}2\,t)\,e^{-0{,}2\,t}$$
+
+2. **Signe de la dérivée.** $e^{-0{,}2\,t} > 0$, donc $c'(t)$ a le signe de $1 - 0{,}2\,t$ : positif avant 5, négatif après. La fonction $c$ croît sur $[0 \,; 5]$ et décroît sur $[5 \,; 30]$.
+
+3. **Maximum en $t = 5$.**
+
+   $$c(5) = 250\,e^{-1} = \frac{250}{e} \approx 92{,}0 \text{ mg/L}$$
+
+   On prélève 5 min après l'injection et l'on attend environ 92 mg/L.
+
+::: demonstration
+
+**Données.** $c(t) = 50\,t\,e^{-0{,}2\,t}$ sur $[0 \,; 30]$.
+
+**On cherche.** $c'(t)$, les variations de $c$ et son maximum.
+
+**Raisonnement.** Démonstration directe : dérivée d'un produit, puis étude du signe de la dérivée.
+
+**Étape 1.** On pose $u(t) = 50\,t$ et $v(t) = e^{-0{,}2\,t}$. Alors $u'(t) = 50$ et, avec $\left(e^{kt}\right)' = k\,e^{kt}$, $v'(t) = -0{,}2\,e^{-0{,}2\,t}$. La règle $(uv)' = u'v + uv'$ donne :
+
+$$c'(t) = 50\,e^{-0{,}2\,t} + 50\,t \times (-0{,}2)\,e^{-0{,}2\,t}$$
+
+On met $50\,e^{-0{,}2\,t}$ en facteur :
+
+$$c'(t) = 50\,(1 - 0{,}2\,t)\,e^{-0{,}2\,t}$$
+
+**Étape 2.** Pour tout $t$, $50\,e^{-0{,}2\,t} > 0$ ; donc $c'(t)$ a le signe de $1 - 0{,}2\,t$, qui s'annule en $t = 5$, est positif avant et négatif après.
+
+**Étape 3.** La fonction $c$ est croissante sur $[0 \,; 5]$ puis décroissante sur $[5 \,; 30]$ : elle atteint son maximum en $t = 5$.
+
+$$c(5) = 50 \times 5 \times e^{-1} = \frac{250}{e} \approx 91{,}97$$
+
+**Conclusion.** $c'(t) = 50\,(1 - 0{,}2\,t)\,e^{-0{,}2\,t}$ ; la concentration est maximale 5 min après l'injection et vaut $250/e \approx 92$ mg/L.
+
+:::
+
+```python run
+from math import exp
+
+AMPLITUDE = 50  # mg/L par minute
+DECAY_RATE = 0.2  # par minute
+DURATION = 30  # min
+
+
+def concentration(time):
+    return AMPLITUDE * time * exp(-DECAY_RATE * time)
+
+
+peak_time = max(range(DURATION + 1), key=concentration)
+print(f"pic à t = {peak_time} min : c = {concentration(peak_time):.2f} mg/L")
+print(f"c(4) = {concentration(4):.2f} ; c(6) = {concentration(6):.2f} mg/L")
+```
+
+![La concentration c(t) = 50 t e^(−0,2 t) pour t de 0 à 30 min : elle monte jusqu'au maximum (5 ; ≈ 92), où la tangente est horizontale, puis redescend vers 0](img/expo-additif.svg)
+
+**Sur le graphe.**
+
+- **Montée.** Au début, le facteur $50\,t$ l'emporte : la concentration grimpe vite.
+- **Tangente orange.** Horizontale en $t = 5$, là où $c'(5) = 0$ : c'est le sommet, à 92 mg/L environ.
+- **Descente.** Ensuite, l'exponentielle l'emporte et ramène la concentration vers 0.
+- **Interprétation.** Un prélèvement à 3 min ou à 10 min sous-estimerait le pic ($c(3) \approx 82$, $c(10) \approx 68$ mg/L).
+
+## Exercice 5 — Loi de Taylor pour l'usure d'un outil
+
+**Difficulté : 4/5**
+
+La loi de Taylor relie la durée de vie $T$ d'un outil (en min) à la vitesse de coupe $v$ (en m/min) : $T = C\,v^{-n}$, avec $C > 0$ et $n > 0$. Deux essais en tournage donnent $T = 60$ min à $v = 100$ m/min, et $T = 7{,}5$ min à $v = 200$ m/min.
+
+1. Montrer que $\ln T = \ln C - n \ln v$.
+2. En déduire $n$, puis $C$.
+3. Quelle vitesse de coupe choisir pour que l'outil dure 30 min ?
+
+**Solution**
+
+1. **Logarithme d'un produit et d'une puissance.** $\ln T = \ln C + \ln\left(v^{-n}\right) = \ln C - n \ln v$.
+
+2. **Soustraire les deux essais** élimine $\ln C$ :
+
+   $$\ln 60 - \ln 7{,}5 = n\,(\ln 200 - \ln 100)$$
+
+   $$n = \frac{\ln 8}{\ln 2} = 3$$
+
+   Puis $C = 60 \times 100^3 = 6 \times 10^7$.
+
+3. **Résoudre $T = 30$.** $v^3 = C / 30 = 2 \times 10^6$, donc :
+
+   $$\ln v = \frac{\ln(2 \times 10^6)}{3} \approx 4{,}836$$
+
+   $$v = e^{4{,}836} \approx 126 \text{ m/min}$$
+
+::: demonstration
+
+**Données.** $T = C\,v^{-n}$ ; $T(100) = 60$ ; $T(200) = 7{,}5$.
+
+**On cherche.** La relation entre $\ln T$ et $\ln v$, les constantes $n$ et $C$, puis $v$ tel que $T = 30$.
+
+**Raisonnement.** Démonstration directe : le logarithme transforme la loi de puissance en relation affine, qu'on écrit pour les deux essais.
+
+**Étape 1.** $T$, $C$ et $v$ sont strictement positifs. Avec $\ln(ab) = \ln a + \ln b$ puis $\ln\left(a^{p}\right) = p \ln a$ :
+
+$$\ln T = \ln C + \ln\left(v^{-n}\right) = \ln C - n \ln v$$
+
+**Étape 2.** On écrit la relation pour le premier essai :
+
+$$\ln 60 = \ln C - n \ln 100$$
+
+Puis pour le second :
+
+$$\ln 7{,}5 = \ln C - n \ln 200$$
+
+On soustrait la seconde ligne de la première : $\ln C$ disparaît.
+
+$$\ln 60 - \ln 7{,}5 = n\,(\ln 200 - \ln 100)$$
+
+Avec $\ln a - \ln b = \ln\frac{a}{b}$, il reste $\ln 8 = n \ln 2$. Comme $\ln 8 = \ln\left(2^3\right) = 3 \ln 2$ et $\ln 2 \neq 0$, on obtient $n = 3$.
+
+**Étape 3.** Le premier essai donne $60 = C \times 100^{-3}$, donc $C = 60 \times 10^6 = 6 \times 10^7$.
+
+**Étape 4.** On cherche $v$ tel que $6 \times 10^7 \times v^{-3} = 30$, soit $v^3 = 2 \times 10^6$. On applique $\ln$ :
+
+$$3 \ln v = \ln\left(2 \times 10^6\right)$$
+
+On divise par 3, puis on applique $\exp$, réciproque de $\ln$ :
+
+$$v = e^{\ln(2 \times 10^6)/3} \approx 125{,}99$$
+
+**Conclusion.** $\ln T = \ln C - n \ln v$ ; $n = 3$ et $C = 6 \times 10^7$ ; pour une durée de vie de 30 min, on règle la vitesse de coupe à 126 m/min environ.
+
+:::
+
+```python run
+from math import exp, log
+
+SPEED_1, LIFE_1 = 100, 60.0  # m/min, min (essai 1)
+SPEED_2, LIFE_2 = 200, 7.5  # m/min, min (essai 2)
+TARGET_LIFE = 30  # min
+
+exponent = log(LIFE_1 / LIFE_2) / log(SPEED_2 / SPEED_1)
+constant = LIFE_1 * SPEED_1 ** exponent
+target_speed = exp((log(constant) - log(TARGET_LIFE)) / exponent)
+
+print(f"n = {exponent:.3f} ; C = {constant:.3e}")
+print(f"v pour T = {TARGET_LIFE} min : {target_speed:.2f} m/min")
+print(f"contrôle : T({target_speed:.2f}) = {constant / target_speed ** exponent:.2f} min")
+```
+
+![La durée de vie T(v) = 6 × 10⁷ / v³ pour v de 80 à 220 m/min : essai 1 (100 ; 60), essai 2 (200 ; 7,5) et le point (126 ; 30) choisi pour une durée de vie de 30 min](img/expo-taylor.svg)
+
+**Sur le graphe.**
+
+- **Points violets.** Les deux essais : ils suffisent à fixer $n$ et $C$, donc toute la courbe.
+- **Point vert.** $(126 \,; 30)$ : la vitesse à régler pour une durée de vie de 30 min.
+- **Pente.** Entre 100 et 200 m/min, la durée de vie est divisée par $2^3 = 8$.
+- **Interprétation.** Gagner 26 % de vitesse au-delà de 100 m/min coûte la moitié de la durée de vie de l'outil.
+
+## Exercice 6 — Quand mesurer après traitement thermique ?
+
+**Difficulté : 4/5**
 
 **Énoncé.** Après revenu, des arbres sont mesurés sur une machine à mesurer tridimensionnelle. La mesure n'est fiable qu'en dessous de 70 °C (dilatation et limite du palpeur). Les pièces sortent à 620 °C dans un atelier à 20 °C ; pour les arbres habituels, le refroidissement suit
 
@@ -561,6 +822,118 @@ for rate in (USUAL_RATE, MASSIVE_RATE):
 
 **Décision : fixer la consigne à 2 h d'attente (36 °C et 50 °C), et pour toute nouvelle pièce, calculer $t = \frac{\ln 12}{k}$ à partir d'une courbe de refroidissement mesurée, plutôt que d'appliquer la règle des 1 h 30.**
 
+## Exercice 7 — Arrêt amorti d'un chariot de transfert (exercice pivot : sécurité machine)
+
+**Difficulté : 5/5**
+
+Sur une ligne d'assemblage, un chariot de transfert de 500 kg roule sur un rail. Au moment d'un arrêt d'urgence, il roule à 2 m/s ; un amortisseur le freine et sa vitesse suit alors
+
+$$v(t) = 2\,e^{-0{,}5\,t} \qquad (\text{m/s}, \; t \text{ en s})$$
+
+Une butée de fin de course se trouve à 4,5 m devant le chariot. Derrière elle, l'opérateur n'a le droit d'entrer que si l'énergie cinétique du chariot est inférieure à **5 J**.
+
+![Chariot de transfert de 500 kg sur un rail, lancé à 2 m/s vers la droite, freiné par un amortisseur ; butée de fin de course à 4,5 m du point de départ ; zone opérateur après la butée](img/expo-chariot.svg)
+
+1. Montrer que l'énergie cinétique vaut $E_c(t) = 1\,000\,e^{-t}$ (en J). Au bout de combien de temps est-elle divisée par 2 ? Et la vitesse ?
+2. La puissance dissipée par l'amortisseur vaut $P(t) = -E_c'(t)$. Calculer sa valeur maximale. L'amortisseur, donné pour 1,2 kW, convient-il ?
+3. À partir de quel instant l'opérateur peut-il entrer ?
+4. On admet que la position du chariot est $x(t) = 4\,\left(1 - e^{-0{,}5\,t}\right)$ (en m). Vérifier que $x'(t) = v(t)$ et $x(0) = 0$. Le chariot touche-t-il la butée ?
+
+**Rappel.** L'énergie cinétique d'un solide de masse $m$ (en kg) en translation à la vitesse $v$ (en m/s) vaut $E_c = \frac{1}{2}\,m\,v^2$, en joules (voir le cours [Énergie cinétique, énergie mécanique et conservation](../../physique/fil-3-energie-puissance/energie-cinetique-potentielle.md)).
+
+**Solution**
+
+1. **Énergie cinétique.** $v(t)^2 = 4\,\left(e^{-0{,}5\,t}\right)^2 = 4\,e^{-t}$, donc :
+
+   $$E_c(t) = \frac{1}{2} \times 500 \times 4\,e^{-t} = 1\,000\,e^{-t}$$
+
+   Elle est divisée par 2 quand $e^{-t} = 0{,}5$, soit $t = \ln 2 \approx 0{,}69$ s. La vitesse, elle, est divisée par 2 quand $e^{-0{,}5\,t} = 0{,}5$, soit $t = 2 \ln 2 \approx 1{,}39$ s : l'énergie baisse deux fois plus vite, car elle dépend du carré de la vitesse.
+
+2. **Puissance dissipée.** $E_c'(t) = -1\,000\,e^{-t}$, donc $P(t) = 1\,000\,e^{-t}$. Cette fonction décroît : son maximum est $P(0) = 1\,000$ W, soit 1 kW < 1,2 kW. L'amortisseur convient.
+
+3. **Accès opérateur.** On résout $1\,000\,e^{-t} < 5$, soit $e^{-t} < 0{,}005$ :
+
+   $$t > -\ln 0{,}005 = \ln 200 \approx 5{,}30 \text{ s}$$
+
+4. **Position.** $x'(t) = 4 \times 0{,}5\,e^{-0{,}5\,t} = 2\,e^{-0{,}5\,t} = v(t)$ et $x(0) = 4\,(1 - 1) = 0$. Comme $e^{-0{,}5\,t} > 0$, on a $x(t) < 4$ pour tout $t$ : le chariot s'arrête avant 4 m et **ne touche pas** la butée, placée à 4,5 m. À 5,30 s, il est à $x \approx 3{,}72$ m.
+
+::: demonstration
+
+**Données.** $m = 500$ kg ; $v(t) = 2\,e^{-0{,}5\,t}$ ; $E_c = \frac{1}{2}\,m\,v^2$ ; $P = -E_c'$ ; amortisseur de 1,2 kW ; accès si $E_c < 5$ J ; butée à 4,5 m ; $x(t) = 4\,\left(1 - e^{-0{,}5\,t}\right)$.
+
+**On cherche.** $E_c(t)$ et ses temps de division par 2, le maximum de $P$, l'instant d'accès et la position limite du chariot.
+
+**Raisonnement.** Démonstration directe : propriétés de l'exponentielle, dérivée de $e^{kt}$, puis logarithme pour les inéquations.
+
+**Étape 1.** Avec $\left(e^{a}\right)^2 = e^{2a}$ :
+
+$$v(t)^2 = 4\,e^{-t}$$
+
+On remplace dans la formule de l'énergie cinétique :
+
+$$E_c(t) = \frac{1}{2} \times 500 \times 4\,e^{-t} = 1\,000\,e^{-t}$$
+
+**Étape 2.** $E_c(t) = 500$ donne $e^{-t} = 0{,}5$ ; on applique $\ln$ : $-t = -\ln 2$, donc $t = \ln 2 \approx 0{,}69$. De même, $v(t) = 1$ donne $-0{,}5\,t = -\ln 2$, donc $t = 2 \ln 2 \approx 1{,}39$.
+
+**Étape 3.** Avec $\left(e^{kt}\right)' = k\,e^{kt}$ et $k = -1$, $E_c'(t) = -1\,000\,e^{-t}$, donc $P(t) = 1\,000\,e^{-t}$. La fonction $t \mapsto e^{-t}$ est strictement décroissante sur $[0 \,; +\infty[$ ; le maximum de $P$ est donc $P(0) = 1\,000$ W, inférieur à 1 200 W.
+
+**Étape 4.** On cherche les $t$ tels que $1\,000\,e^{-t} < 5$. On divise par 1 000, positif :
+
+$$e^{-t} < 0{,}005$$
+
+La fonction $\ln$ est strictement croissante, et $\ln 0{,}005 = -\ln 200$ :
+
+$$-t < -\ln 200$$
+
+On multiplie par $-1$ : le sens change.
+
+$$t > \ln 200 \approx 5{,}30$$
+
+**Étape 5.** la dérivée de $e^{-0{,}5\,t}$ est $-0{,}5\,e^{-0{,}5\,t}$, donc $x'(t) = -4 \times (-0{,}5)\,e^{-0{,}5\,t} = 2\,e^{-0{,}5\,t} = v(t)$ ; et $x(0) = 4\,(1 - e^{0}) = 0$. Pour tout $t$, $e^{-0{,}5\,t} > 0$, donc $1 - e^{-0{,}5\,t} < 1$ et $x(t) < 4 < 4{,}5$.
+
+**Conclusion.** $E_c(t) = 1\,000\,e^{-t}$ est divisée par 2 en $\ln 2 \approx 0{,}69$ s, la vitesse en $2 \ln 2 \approx 1{,}39$ s ; la puissance dissipée ne dépasse pas 1 kW, l'amortisseur de 1,2 kW convient ; l'opérateur peut entrer après $\ln 200 \approx 5{,}30$ s ; le chariot reste en deçà de 4 m et ne touche pas la butée.
+
+:::
+
+```python run
+from math import exp, log
+
+MASS = 500  # kg
+START_SPEED = 2.0  # m/s
+DECAY_RATE = 0.5  # par seconde, pour la vitesse
+DAMPER_RATING = 1200  # W
+SAFE_ENERGY = 5  # J
+STOP_DISTANCE = 4.5  # m, position de la butée
+
+
+def kinetic_energy(time):
+    speed = START_SPEED * exp(-DECAY_RATE * time)
+    return MASS * speed ** 2 / 2
+
+
+def position(time):
+    return START_SPEED / DECAY_RATE * (1 - exp(-DECAY_RATE * time))
+
+
+access_time = log(kinetic_energy(0) / SAFE_ENERGY)
+print(f"Ec(0) = {kinetic_energy(0):.0f} J ; Ec(ln 2) = {kinetic_energy(log(2)):.0f} J")
+print(f"puissance maximale {kinetic_energy(0):.0f} W pour {DAMPER_RATING} W admis")
+print(f"accès après {access_time:.2f} s ; Ec = {kinetic_energy(access_time):.2f} J")
+print(f"position à {access_time:.2f} s : {position(access_time):.2f} m ;"
+      f" à 10 s : {position(10):.3f} m < {STOP_DISTANCE} m")
+```
+
+![L'énergie cinétique Ec(t) = 1 000 e^(−t) pour t de 0 à 6 s : 1 000 J au départ, 500 J en t = ln 2 ≈ 0,69 s, sous 5 J à partir de t = ln 200 ≈ 5,30 s (zone verte : accès autorisé)](img/expo-chariot-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** L'énergie part de 1 000 J et fond vite : elle est divisée par 2 toutes les 0,69 s.
+- **Point violet.** $(0{,}69 \,; 500)$ : la moitié de l'énergie est déjà dissipée, alors que la vitesse vaut encore 1,41 m/s.
+- **Zone verte.** À partir de $\ln 200 \approx 5{,}30$ s, l'énergie est sous 5 J : l'accès opérateur est autorisé.
+- **Interprétation.** La courbe semble nulle dès 4 s, mais le calcul seul dit quand le seuil de 5 J est franchi.
+
+**Décision : l'amortisseur de 1,2 kW convient, la butée n'est jamais touchée, et la porte de la zone opérateur se déverrouille 5,3 s après l'arrêt d'urgence (6 s avec une marge).**
+
 # Ce qu'il faut retenir
 
 - L'exponentielle transforme les additions en multiplications, et elle est égale à sa dérivée :
@@ -582,9 +955,13 @@ for rate in (USUAL_RATE, MASSIVE_RATE):
 |---|---|---|
 | Modéliser une évolution continue | $y(t) = y_0\,e^{kt}$ | Les formules |
 | Trouver le temps pour atteindre une valeur | $t = \frac{1}{k}\ln\frac{y}{y_0}$ | Exemple travaillé |
-| Trouver $k$ à partir de deux mesures | $k = \frac{1}{t}\ln\frac{y}{y_0}$ | Exercice 2 |
+| Résoudre une équation ou une inéquation avec $\exp$ | appliquer $\ln$, qui conserve l'ordre ; changer le sens si l'on divise par un négatif | Exercice 2 |
+| Trouver $k$ à partir de deux mesures | $k = \frac{1}{t}\ln\frac{y}{y_0}$ | Exercice 3 |
 | Calculer une demi-vie, un doublement | $\frac{\ln 2}{\lvert k \rvert}$ | Exercice 1 |
-| Modéliser un refroidissement | $T_a + (T_0 - T_a)\,e^{-kt}$ | Exercice 3 |
+| Trouver le maximum de $t\,e^{kt}$ | $\left(t\,e^{kt}\right)' = (1 + k t)\,e^{kt}$ | Exercice 4 |
+| Trouver un exposant à partir de deux essais | $\ln$ rend la loi de puissance affine : $n = \frac{\ln(T_1 / T_2)}{\ln(v_2 / v_1)}$ | Exercice 5 |
+| Modéliser un refroidissement | $T_a + (T_0 - T_a)\,e^{-kt}$ | Exercice 6 |
+| Élever une exponentielle au carré | $\left(e^{kt}\right)^2 = e^{2kt}$ : l'énergie décroît deux fois plus vite que la vitesse | Exercice 7 |
 | Vérifier qu'un phénomène est exponentiel | $\ln$ de l'écart en fonction de $t$ : une droite | Exemple travaillé |
 
 # Ressources et liens

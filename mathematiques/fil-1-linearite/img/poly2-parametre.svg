@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Δ(m) = m² − 36 pour m de −9 à 9 : nul en m = −6 et m = 6, négatif entre les deux (aucune racine)</title>
+<rect x="1" y="1" width="818" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="80.0" y1="337.1" x2="680.0" y2="337.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="80.0" y1="140.6" x2="680.0" y2="140.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="80.0" y1="60.0" x2="680.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="180.0" y1="350.0" x2="180.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="280.0" y1="350.0" x2="280.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="480.0" y1="350.0" x2="480.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="580.0" y1="350.0" x2="580.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="680.0" y1="350.0" x2="680.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="180.0" y="60.0" width="400.0" height="290.0" fill="#fee2e2" opacity="0.55"/>
+<line x1="80.0" y1="221.1" x2="694.0" y2="221.1" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="380.0" y1="350.0" x2="380.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="696.0" y="226.1" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="388.0" y="54.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">Δ(m)</text>
+<polyline points="80.0,76.1 83.0,81.3 86.0,86.4 89.0,91.5 92.0,96.6 95.0,101.6 98.0,106.5 101.0,111.4 104.0,116.2 107.0,121.0 110.0,125.7 113.0,130.4 116.0,135.0 119.0,139.6 122.0,144.1 125.0,148.5 128.0,152.9 131.0,157.3 134.0,161.6 137.0,165.9 140.0,170.1 143.0,174.2 146.0,178.3 149.0,182.4 152.0,186.4 155.0,190.3 158.0,194.2 161.0,198.0 164.0,201.8 167.0,205.5 170.0,209.2 173.0,212.8 176.0,216.4 179.0,219.9 182.0,223.4 185.0,226.8 188.0,230.2 191.0,233.5 194.0,236.8 197.0,240.0 200.0,243.2 203.0,246.3 206.0,249.3 209.0,252.3 212.0,255.3 215.0,258.2 218.0,261.0 221.0,263.8 224.0,266.5 227.0,269.2 230.0,271.9 233.0,274.4 236.0,277.0 239.0,279.5 242.0,281.9 245.0,284.3 248.0,286.6 251.0,288.9 254.0,291.1 257.0,293.2 260.0,295.4 263.0,297.4 266.0,299.4 269.0,301.4 272.0,303.3 275.0,305.1 278.0,306.9 281.0,308.7 284.0,310.4 287.0,312.0 290.0,313.6 293.0,315.2 296.0,316.6 299.0,318.1 302.0,319.5 305.0,320.8 308.0,322.1 311.0,323.3 314.0,324.5 317.0,325.6 320.0,326.7 323.0,327.7 326.0,328.7 329.0,329.6 332.0,330.4 335.0,331.2 338.0,332.0 341.0,332.7 344.0,333.4 347.0,334.0 350.0,334.5 353.0,335.0 356.0,335.4 359.0,335.8 362.0,336.2 365.0,336.5 368.0,336.7 371.0,336.9 374.0,337.0 377.0,337.1 380.0,337.1 383.0,337.1 386.0,337.0 389.0,336.9 392.0,336.7 395.0,336.5 398.0,336.2 401.0,335.8 404.0,335.4 407.0,335.0 410.0,334.5 413.0,334.0 416.0,333.4 419.0,332.7 422.0,332.0 425.0,331.2 428.0,330.4 431.0,329.6 434.0,328.7 437.0,327.7 440.0,326.7 443.0,325.6 446.0,324.5 449.0,323.3 452.0,322.1 455.0,320.8 458.0,319.5 461.0,318.1 464.0,316.6 467.0,315.2 470.0,313.6 473.0,312.0 476.0,310.4 479.0,308.7 482.0,306.9 485.0,305.1 488.0,303.3 491.0,301.4 494.0,299.4 497.0,297.4 500.0,295.4 503.0,293.2 506.0,291.1 509.0,288.9 512.0,286.6 515.0,284.3 518.0,281.9 521.0,279.5 524.0,277.0 527.0,274.4 530.0,271.9 533.0,269.2 536.0,266.5 539.0,263.8 542.0,261.0 545.0,258.2 548.0,255.3 551.0,252.3 554.0,249.3 557.0,246.3 560.0,243.2 563.0,240.0 566.0,236.8 569.0,233.5 572.0,230.2 575.0,226.8 578.0,223.4 581.0,219.9 584.0,216.4 587.0,212.8 590.0,209.2 593.0,205.5 596.0,201.8 599.0,198.0 602.0,194.2 605.0,190.3 608.0,186.4 611.0,182.4 614.0,178.3 617.0,174.2 620.0,170.1 623.0,165.9 626.0,161.6 629.0,157.3 632.0,152.9 635.0,148.5 638.0,144.1 641.0,139.6 644.0,135.0 647.0,130.4 650.0,125.7 653.0,121.0 656.0,116.2 659.0,111.4 662.0,106.5 665.0,101.6 668.0,96.6 671.0,91.5 674.0,86.4 677.0,81.3 680.0,76.1" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="72.9" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">Δ(m) = m² − 36</text>
+<circle cx="180.0" cy="221.1" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="172.0" y="209.1" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">−6</text>
+<circle cx="580.0" cy="221.1" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="588.0" y="209.1" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">6</text>
+<circle cx="380.0" cy="337.1" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="355.1" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">(0 ; −36)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="285.6" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">Δ &lt; 0 : aucune racine</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="124.4" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">Δ &gt; 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="176.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">Δ &gt; 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="239.1" font-size="12" fill="#374151" text-anchor="middle">−9</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="239.1" font-size="12" fill="#374151" text-anchor="middle">−3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="239.1" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="239.1" font-size="12" fill="#374151" text-anchor="middle">9</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">Deux racines pour |m| &gt; 6, une racine double pour m = ±6, aucune pour −6 &lt; m &lt; 6.</text>
+</svg>

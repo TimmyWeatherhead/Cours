@@ -350,7 +350,77 @@ Euler donne ≈ 97,7 rad/s à 0,5 s, au lieu de ≈ 94,8 : la méthode approche 
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Refroidissement d'une pièce
+## Exercice 1 — Décharge d'un condensateur
+
+**Difficulté : 1/5**
+
+Un condensateur de filtrage se décharge dans une résistance. Sa tension vérifie $u' + 0{,}5\,u = 0$ ($t$ en s), avec $u(0) = 12$ V.
+
+1. Donner $u(t)$ et la constante de temps $\tau$.
+2. Calculer $u(2)$.
+3. Au bout de combien de temps reste-t-il 5 % de la tension, soit 0,6 V ?
+
+**Solution**
+
+1. **Forme $y' + a\,y = 0$** avec $a = 0{,}5$ : $u(t) = 12\,e^{-t/2}$, et la constante de temps, inverse de $a$, vaut $\tau = 2$ s.
+
+2. **Valeur.** $u(2) = 12\,e^{-1} \approx 4{,}41$ V.
+
+3. **Seuil.** $12\,e^{-t/2} = 0{,}6$ donne $e^{-t/2} = 0{,}05$ :
+
+   $$t = 2 \ln 20 \approx 5{,}99 \text{ s}$$
+
+   Soit environ $3\tau$.
+
+::: demonstration
+
+**Données.** $u' + 0{,}5\,u = 0$ ; $u(0) = 12$.
+
+**On cherche.** $u(t)$, $\tau$, $u(2)$ et l'instant où $u = 0{,}6$.
+
+**Raisonnement.** Démonstration directe : solutions de $y' + a\,y = 0$, condition initiale, puis logarithme.
+
+**Étape 1.** Les solutions de $y' + a\,y = 0$ sont les fonctions $t \mapsto C\,e^{-a t}$. Avec $a = 0{,}5$ et $u(0) = C = 12$, on obtient $u(t) = 12\,e^{-0{,}5\,t}$ ; la constante de temps, inverse de 0,5, vaut $\tau = 2$ s.
+
+**Étape 2.** $u(2) = 12\,e^{-1} \approx 12 \times 0{,}3679 \approx 4{,}41$.
+
+**Étape 3.** On résout $12\,e^{-t/2} = 0{,}6$. On divise par 12, puis on applique $\ln$ :
+
+$$-\frac{t}{2} = \ln 0{,}05 = -\ln 20$$
+
+On multiplie par $-2$ : $t = 2 \ln 20 \approx 5{,}99$.
+
+**Conclusion.** $u(t) = 12\,e^{-t/2}$ avec $\tau = 2$ s ; $u(2) \approx 4{,}41$ V ; il reste 5 % de la tension au bout de $2 \ln 20 \approx 6$ s, soit trois constantes de temps.
+
+:::
+
+```python run
+from math import exp, log
+
+START_VOLTAGE = 12.0  # V
+TIME_CONSTANT = 2.0  # s
+RESIDUAL_SHARE = 0.05  # 5 %
+EULER_STEP = 0.001  # s
+
+voltage = START_VOLTAGE
+for _ in range(round(2 / EULER_STEP)):
+    voltage -= EULER_STEP * voltage / TIME_CONSTANT
+print(f"u(2) : Euler {voltage:.3f} V ; formule {START_VOLTAGE * exp(-2 / TIME_CONSTANT):.3f} V")
+print(f"5 % atteints à t = {TIME_CONSTANT * log(1 / RESIDUAL_SHARE):.2f} s")
+```
+
+![La tension u(t) = 12 e^(−t/2), en V, pour t de 0 à 8 s, avec sa tangente en 0 ; 4,41 V à t = 2 s ; la ligne des 0,6 V (5 %) est atteinte à t = 2 ln 20 ≈ 5,99 s](img/equadiff-rc.svg)
+
+**Sur le graphe.**
+
+- **Tangente orange.** Elle part de 12 V avec la pente $-6$ V/s et coupe l'axe en $t = \tau = 2$ s.
+- **Point violet.** À $t = \tau$, il reste $e^{-1} \approx 37$ % de la tension : 4,41 V.
+- **Point vert.** À $t \approx 6$ s, soit $3\tau$, il reste 5 % : on considère alors le condensateur déchargé.
+- **Interprétation.** La courbe ne touche jamais 0 : on fixe un seuil, et le logarithme donne le temps.
+
+## Exercice 2 — Refroidissement d'une pièce
+
+**Difficulté : 2/5**
 
 Une pièce sort d'un four à 200 °C dans un atelier à 20 °C. Sa température vérifie $\theta' = -0{,}1\,(\theta - 20)$, $t$ en minutes.
 
@@ -446,7 +516,9 @@ print(f"vérification : θ({exact_time:.1f}) ≈ {check:.0f} °C")
 - **Lecture.** La courbe croise la ligne violette de 60 °C en $t = 10\,\ln 4{,}5 \approx 15{,}0$ min, la réponse à la question 2.
 - **Interprétation.** La vraie courbe ralentit, car l'écart à l'équilibre diminue.
 
-## Exercice 2 — Second ordre, Δ < 0
+## Exercice 3 — Second ordre, Δ < 0
+
+**Difficulté : 3/5**
 
 Résoudre $y'' + 4y' + 13y = 0$ avec $y(0) = 1$ et $y'(0) = 0$.
 
@@ -535,7 +607,147 @@ print(f"y(0) = {y(0):.0f} ; y'(0) ≈ {abs(first_derivative(0)):.0f}")
 - **Extremums.** $y'(t) = -\frac{13}{3}\,e^{-2t}\sin 3t$ s'annule pour $t = \pi/3 \approx 1{,}05$ (minimum, $y = -e^{-2\pi/3} \approx -0{,}123$) puis $t = 2\pi/3 \approx 2{,}09$ (maximum, $y = e^{-4\pi/3} \approx 0{,}015$).
 - **Interprétation.** En une période, l'amplitude a été divisée par $e^{4\pi/3} \approx 66$.
 
-## Exercice 3 — Régler l'amortisseur d'une machine (exercice pivot : conception)
+## Exercice 4 — Second ordre, Δ > 0 : retour sans oscillation
+
+**Difficulté : 3/5**
+
+Le bras d'un robot, fortement amorti, revient à sa position de repos selon $y'' + 5y' + 6y = 0$, avec $y(0) = 1$ (écart initial) et $y'(0) = 0$ (lâché sans vitesse).
+
+1. Résoudre l'équation caractéristique.
+2. Donner la solution qui vérifie les conditions initiales.
+3. Calculer $y(1)$. Le bras dépasse-t-il la position de repos ?
+
+**Solution**
+
+1. **Équation caractéristique.** $r^2 + 5r + 6 = 0$, $\Delta = 25 - 24 = 1 > 0$ : $r_1 = -2$ et $r_2 = -3$.
+
+2. **Solution.** $y(t) = A\,e^{-2t} + B\,e^{-3t}$. Les conditions donnent $A + B = 1$ et $-2A - 3B = 0$, d'où $A = 3$ et $B = -2$ :
+
+   $$y(t) = 3\,e^{-2t} - 2\,e^{-3t}$$
+
+3. **Valeur.** $y(1) = 3\,e^{-2} - 2\,e^{-3} \approx 0{,}31$. On a $y(t) = e^{-3t}\,(3\,e^{t} - 2) > 0$, car $3\,e^{t} \ge 3 > 2$ : le bras ne dépasse jamais la position de repos.
+
+::: demonstration
+
+**Données.** $y'' + 5y' + 6y = 0$ ; $y(0) = 1$ ; $y'(0) = 0$.
+
+**On cherche.** Les racines caractéristiques, la solution, $y(1)$ et le signe de $y$.
+
+**Raisonnement.** Démonstration directe : équation caractéristique à discriminant positif, puis système des conditions initiales.
+
+**Étape 1.** On remplace $y''$ par $r^2$, $y'$ par $r$ et $y$ par 1 : $r^2 + 5r + 6 = 0$. Le discriminant vaut $25 - 24 = 1$ ; les racines sont :
+
+$$r_1 = \frac{-5 - 1}{2} = -3 \qquad r_2 = \frac{-5 + 1}{2} = -2$$
+
+**Étape 2.** Avec deux racines réelles distinctes, les solutions sont $y(t) = A\,e^{-2t} + B\,e^{-3t}$, et $y'(t) = -2A\,e^{-2t} - 3B\,e^{-3t}$. En $t = 0$ : $A + B = 1$ et $-2A - 3B = 0$. La seconde équation donne $A = -\frac{3B}{2}$ ; on remplace dans la première, multipliée par 2 : $-3B + 2B = 2$, donc $B = -2$, puis $A = 3$.
+
+**Étape 3.** $y(1) = 3\,e^{-2} - 2\,e^{-3} \approx 0{,}406 - 0{,}100 \approx 0{,}31$.
+
+**Étape 4.** On factorise $e^{-3t}$ : $y(t) = e^{-3t}\,(3\,e^{t} - 2)$. Pour $t \ge 0$, $e^{t} \ge 1$, donc $3\,e^{t} - 2 \ge 1 > 0$ ; et $e^{-3t} > 0$.
+
+**Conclusion.** $y(t) = 3\,e^{-2t} - 2\,e^{-3t}$ ; $y(1) \approx 0{,}31$ ; $y$ reste strictement positif : le retour est apériodique, sans dépassement.
+
+:::
+
+```python run
+from math import exp
+
+STEP = 0.0001
+DURATION = 1.0
+
+position, speed = 1.0, 0.0
+for _ in range(round(DURATION / STEP)):
+    acceleration = -5 * speed - 6 * position
+    speed += STEP * acceleration
+    position += STEP * speed
+formula = 3 * exp(-2) - 2 * exp(-3)
+print(f"y(1) : Euler {position:.4f} ; formule {formula:.4f}")
+print(f"minimum sur [0 ; 5] : {min(3 * exp(-2 * t / 100) - 2 * exp(-3 * t / 100) for t in range(501)):.5f} > 0")
+```
+
+![La solution y(t) = 3 e^(−2t) − 2 e^(−3t) pour t de 0 à 3, avec en tirets 3 e^(−2t) : elle part de 1 avec une tangente horizontale et décroît vers 0 sans osciller ; y(1) ≈ 0,31](img/equadiff-aperiodique.svg)
+
+**Sur le graphe.**
+
+- **Départ.** La courbe part de 1 avec une tangente horizontale : c'est $y'(0) = 0$.
+- **Tirets gris.** Le terme $3\,e^{-2t}$, le plus lent, finit par imposer sa forme ; $-2\,e^{-3t}$ s'éteint plus vite.
+- **Point violet.** $(1 \,; 0{,}31)$ : au bout d'une seconde, il reste 31 % de l'écart.
+- **Interprétation.** Aucune oscillation : avec $\Delta > 0$, l'amortissement est trop fort pour que le bras dépasse le repos.
+
+## Exercice 5 — Erreur de traînage d'un axe asservi
+
+**Difficulté : 4/5**
+
+Un axe de machine suit une consigne qui avance à vitesse constante : $c(t) = 2t$ (mm, $t$ en s). L'asservissement corrige la position $x$ proportionnellement à l'écart : $x' = 2\,(c - x)$, avec $x(0) = 0$.
+
+1. Écrire l'équation sous la forme $x' + 2x = 4t$, puis chercher une solution particulière de la forme $x_p(t) = \alpha t + \beta$.
+2. En déduire $x(t)$.
+3. Montrer que l'écart $c(t) - x(t)$ tend vers une limite, l'**erreur de traînage**. À partir de quand est-il à 1 % près de cette limite ?
+
+**Solution**
+
+1. **Solution particulière.** $x_p' + 2x_p = \alpha + 2\alpha t + 2\beta = 4t$ pour tout $t$ : $2\alpha = 4$ et $\alpha + 2\beta = 0$, donc $x_p(t) = 2t - 1$.
+
+2. **Solution générale.** $x(t) = C\,e^{-2t} + 2t - 1$ ; $x(0) = 0$ donne $C = 1$ :
+
+   $$x(t) = 2t - 1 + e^{-2t}$$
+
+3. **Écart.** $c(t) - x(t) = 1 - e^{-2t}$, qui tend vers **1 mm**. Il est à 1 % près de 1 mm quand $e^{-2t} \le 0{,}01$, soit $t \ge \ln(100) / 2 \approx 2{,}30$ s.
+
+::: demonstration
+
+**Données.** $x' = 2\,(2t - x)$ ; $x(0) = 0$.
+
+**On cherche.** Une solution particulière affine, la solution $x(t)$, la limite de $c - x$ et l'instant où l'écart est à 1 % de sa limite.
+
+**Raisonnement.** Démonstration directe : solution générale = solution de l'équation homogène + solution particulière, puis condition initiale et logarithme.
+
+**Étape 1.** On développe : $x' = 4t - 2x$, soit $x' + 2x = 4t$. Pour $x_p(t) = \alpha t + \beta$, on a $x_p' = \alpha$, et l'équation devient $2\alpha\,t + (\alpha + 2\beta) = 4t$. Deux fonctions affines égales pour tout $t$ ont les mêmes coefficients : $2\alpha = 4$ et $\alpha + 2\beta = 0$, donc $\alpha = 2$ et $\beta = -1$.
+
+**Étape 2.** Les solutions de $x' + 2x = 0$ sont $C\,e^{-2t}$ ; la solution générale est $x(t) = C\,e^{-2t} + 2t - 1$. La condition $x(0) = C - 1 = 0$ donne $C = 1$.
+
+**Étape 3.** $c(t) - x(t) = 2t - (2t - 1 + e^{-2t}) = 1 - e^{-2t}$. Comme $e^{-2t}$ tend vers 0 quand $t \to +\infty$, l'écart tend vers 1.
+
+**Étape 4.** L'écart diffère de 1 de $e^{-2t}$. On résout $e^{-2t} \le 0{,}01$ : $\ln$ est croissante, donc $-2t \le -\ln 100$ ; on divise par $-2$, négatif, et le sens change.
+
+$$t \ge \frac{\ln 100}{2} \approx 2{,}303$$
+
+**Conclusion.** $x(t) = 2t - 1 + e^{-2t}$ ; l'erreur de traînage vaut 1 mm, atteinte à 1 % près après 2,30 s.
+
+:::
+
+```python run
+from math import exp, log
+
+GAIN = 2  # par seconde
+RAMP_SPEED = 2  # mm/s
+STEP = 0.0001
+CHECK_TIMES = (1, 2.303, 4)
+
+position, time = 0.0, 0.0
+results = {}
+for target in CHECK_TIMES:
+    while time < target - STEP / 2:
+        position += STEP * GAIN * (RAMP_SPEED * time - position)
+        time += STEP
+    results[target] = RAMP_SPEED * target - position
+for target, gap in results.items():
+    print(f"t = {target} s : écart Euler {gap:.4f} mm ; formule {1 - exp(-GAIN * target):.4f} mm")
+print(f"écart à 1 % près dès t = {log(100) / GAIN:.3f} s")
+```
+
+![La consigne c(t) = 2t et la position x(t) = 2t − 1 + e^(−2t), en mm, pour t de 0 à 4 s ; l'écart entre elles tend vers 1 mm ; il est à 1 % près de 1 mm dès t = ln 100 / 2 ≈ 2,30 s](img/equadiff-rampe.svg)
+
+**Sur le graphe.**
+
+- **Droite orange.** La consigne, qui avance de 2 mm par seconde.
+- **Courbe bleue.** La position démarre lentement, puis devient parallèle à la consigne.
+- **Trait violet.** L'écart vertical, presque égal à 1 mm dès la verticale verte de 2,30 s.
+- **Interprétation.** Un asservissement proportionnel suit une rampe avec un retard constant : pour l'annuler, il faut un correcteur intégral.
+
+## Exercice 6 — Régler l'amortisseur d'une machine
+
+**Difficulté : 4/5**
 
 **Énoncé.** Une machine de 50 kg repose sur des plots élastiques de raideur $k = 20\,000$ N/m et sur un amortisseur réglable de coefficient $c$ (N·s/m). Après un choc, son déplacement vérifie
 
@@ -656,6 +868,106 @@ print(f"x(0,25) : critique ≈ {critical:.2f}, apériodique ≈ {overdamped:.2f}
 ```
 
 
+## Exercice 7 — Vibrations forcées par un balourd (exercice pivot : isoler une machine)
+
+**Difficulté : 5/5**
+
+On reprend la machine de l'exercice 6 : 50 kg, plots de raideur $k = 20\,000$ N/m, amortisseur réglé à $c = 800$ N·s/m. Son rotor présente un balourd qui crée une force verticale $100 \cos(\omega t)$ (N), où $\omega$ est la vitesse de rotation en rad/s. Le déplacement vérifie
+
+$$50\,x'' + 800\,x' + 20\,000\,x = 100\cos(\omega t)$$
+
+![Machine de 50 kg avec un rotor à balourd qui tourne à ω rad/s et crée une force verticale de 100 N d'amplitude ; elle repose sur des plots de raideur k = 20 000 N/m et un amortisseur c = 800 N·s/m ; x est son déplacement vertical ; le sol reçoit la force transmise](img/equadiff-balourd.svg)
+
+1. On cherche une solution particulière $x_p = \mathrm{Re}\left(X\,e^{i\omega t}\right)$, avec $X$ complexe. Montrer que $X = \dfrac{100}{20\,000 - 50\,\omega^2 + 800\,i\,\omega}$.
+2. Calculer l'amplitude $\lvert X\rvert$ en mm pour $\omega = 20$ rad/s, puis pour la vitesse de service $\omega = 50$ rad/s.
+3. Pourquoi peut-on ne garder que $x_p$ au bout de quelques secondes ?
+4. La force transmise au sol vaut $k\,x + c\,x'$. Calculer son amplitude en service. Les plots isolent-ils le sol des vibrations ?
+
+**Rappel.** Pour un complexe $z = a + i\,b$, le module vaut $\lvert z\rvert = \sqrt{a^2 + b^2}$, et le module d'un quotient est le quotient des modules. Avec $e^{i\theta} = \cos\theta + i\sin\theta$, on a $\mathrm{Re}\left(e^{i\omega t}\right) = \cos(\omega t)$, et la dérivée de $t \mapsto e^{i\omega t}$ est $t \mapsto i\omega\,e^{i\omega t}$ (voir le cours [Nombres complexes](../fil-3-trigonometrie/nombres-complexes.md)).
+
+**Solution**
+
+1. **Méthode complexe.** On résout $50\,z'' + 800\,z' + 20\,000\,z = 100\,e^{i\omega t}$ avec $z = X\,e^{i\omega t}$ : $z' = i\omega\,z$ et $z'' = -\omega^2 z$, donc $X\,(20\,000 - 50\,\omega^2 + 800\,i\,\omega) = 100$. Les coefficients étant réels, $x_p = \mathrm{Re}(z)$ vérifie l'équation réelle.
+
+2. **Amplitudes.**
+
+   $$\omega = 20 : \quad \lvert X\rvert = \frac{100}{\lvert 0 + 16\,000\,i\rvert} = 6{,}25 \text{ mm}$$
+
+   $$\omega = 50 : \quad \lvert X\rvert = \frac{100}{\sqrt{105\,000^2 + 40\,000^2}} \approx 0{,}89 \text{ mm}$$
+
+3. **Régime transitoire.** Les solutions de l'équation sans second membre sont pseudo-périodiques et décroissent comme $e^{-8t}$ (exercice 6) : après 1 s, elles sont divisées par près de 3 000.
+
+4. **Force transmise.** $k\,x_p + c\,x_p' = \mathrm{Re}\left((k + i\,c\,\omega)\,X\,e^{i\omega t}\right)$, d'amplitude :
+
+   $$\lvert 20\,000 + 40\,000\,i\rvert \times 0{,}000\,89 \approx 44\,721 \times 0{,}000\,89 \approx 40 \text{ N}$$
+
+   **Le sol ne reçoit que 40 N pour 100 N de balourd : les plots isolent.**
+
+::: demonstration
+
+**Données.** $m = 50$ ; $c = 800$ ; $k = 20\,000$ ; force $100\cos(\omega t)$ ; $\omega = 20$ puis $50$ rad/s.
+
+**On cherche.** $X$, ses modules aux deux vitesses, la justification du régime permanent et l'amplitude de la force transmise.
+
+**Raisonnement.** Démonstration directe : méthode complexe pour le second membre sinusoïdal, module d'un quotient, puis signe de la partie réelle des racines caractéristiques.
+
+**Étape 1.** On pose $z(t) = X\,e^{i\omega t}$. Alors $z' = i\omega\,X\,e^{i\omega t}$ et $z'' = (i\omega)^2\,X\,e^{i\omega t} = -\omega^2\,X\,e^{i\omega t}$. On remplace dans $50\,z'' + 800\,z' + 20\,000\,z = 100\,e^{i\omega t}$ et l'on divise par $e^{i\omega t}$, non nul :
+
+$$X\,\left(20\,000 - 50\,\omega^2 + 800\,i\,\omega\right) = 100$$
+
+**Étape 2.** Les coefficients 50, 800 et 20 000 sont réels : la partie réelle de $z$ vérifie l'équation avec $\mathrm{Re}\left(100\,e^{i\omega t}\right) = 100\cos(\omega t)$. Donc $x_p = \mathrm{Re}(z)$ est une solution particulière, d'amplitude $\lvert X\rvert$.
+
+**Étape 3.** Pour $\omega = 20$ : $50 \times 400 = 20\,000$, la partie réelle du dénominateur s'annule, et :
+
+$$\lvert X\rvert = \frac{100}{16\,000} = 0{,}006\,25 \text{ m}$$
+
+Pour $\omega = 50$ : $20\,000 - 125\,000 = -105\,000$ et $800 \times 50 = 40\,000$ ; le module du dénominateur vaut $\sqrt{105\,000^2 + 40\,000^2} \approx 112\,361$, d'où $\lvert X\rvert \approx 0{,}000\,890$ m.
+
+**Étape 4.** L'équation caractéristique $50\,r^2 + 800\,r + 20\,000 = 0$ a pour discriminant $640\,000 - 4\,000\,000 < 0$ ; ses racines sont $-8 \pm i\sqrt{336}$. Les solutions sans second membre sont de la forme $e^{-8t}\left(A\cos(\sqrt{336}\,t) + B\sin(\sqrt{336}\,t)\right)$, majorées en valeur absolue par $(\lvert A\rvert + \lvert B\rvert)\,e^{-8t}$, qui tend vers 0.
+
+**Étape 5.** $k\,z + c\,z' = (k + i\,c\,\omega)\,z$ ; sa partie réelle est la force transmise, d'amplitude $\lvert k + i\,c\,\omega\rvert\,\lvert X\rvert$. À $\omega = 50$ : $\lvert 20\,000 + 40\,000\,i\rvert = \sqrt{2 \times 10^9} \approx 44\,721$, et :
+
+$$44\,721 \times 0{,}000\,890 \approx 39{,}8 \text{ N}$$
+
+**Conclusion.** $X = \dfrac{100}{20\,000 - 50\,\omega^2 + 800\,i\,\omega}$ ; l'amplitude vaut 6,25 mm à 20 rad/s et 0,89 mm à 50 rad/s ; le régime transitoire s'éteint en $e^{-8t}$ ; en service, le sol reçoit environ 40 N pour 100 N de balourd.
+
+:::
+
+```python run
+from math import exp
+
+MASS = 50  # kg
+DAMPING = 800  # N·s/m
+STIFFNESS = 20000  # N/m
+FORCE = 100  # N
+SPEEDS = (20, 50)  # rad/s
+METERS_TO_MM = 1000
+
+
+def amplitude(omega):
+    return FORCE / abs(complex(STIFFNESS - MASS * omega**2, DAMPING * omega))
+
+
+for omega in SPEEDS:
+    print(f"ω = {omega} rad/s : |X| = {METERS_TO_MM * amplitude(omega):.3f} mm")
+transmitted = abs(complex(STIFFNESS, DAMPING * 50)) * amplitude(50)
+print(f"force transmise à 50 rad/s : {transmitted:.1f} N pour {FORCE} N")
+peak = max((amplitude(w / 100), w / 100) for w in range(1, 8001))
+print(f"amplitude maximale : {METERS_TO_MM * peak[0]:.2f} mm à ω ≈ {peak[1]:.1f} rad/s")
+print(f"décroissance du transitoire après 1 s : facteur {exp(8):.0f}")
+```
+
+![L'amplitude |X(ω)| = 100 / |20 000 − 50 ω² + 800 i ω|, en mm, pour ω de 0 à 80 rad/s : 5 mm à ω = 0, maximum ≈ 6,82 mm vers ω ≈ 16,5 rad/s, 6,25 mm à ω₀ = 20 rad/s, puis 0,89 mm à la vitesse de service ω = 50 rad/s](img/equadiff-balourd-graphe.svg)
+
+**Sur le graphe.**
+
+- **À vitesse nulle.** $\lvert X\rvert$ vaut 100 N divisés par 20 000 N/m, soit 5 mm : c'est l'écrasement statique sous 100 N.
+- **Bosse.** Le maximum, 6,82 mm, est un peu avant $\omega_0 = 20$ rad/s, à cause de l'amortissement ; en $\omega_0$, l'amplitude vaut encore 6,25 mm.
+- **Point violet.** À 50 rad/s, l'amplitude retombe à 0,89 mm.
+- **Interprétation.** Il faut traverser vite la zone de 10 à 30 rad/s au démarrage et tourner bien au-dessus : là, les plots filtrent.
+
+**Décision : garder les plots et l'amortisseur à 800 N·s/m pour une vitesse de service de 50 rad/s (0,89 mm, 40 N transmis au sol) ; programmer une montée en vitesse rapide pour franchir la zone de 10 à 30 rad/s.**
+
 # Ce qu'il faut retenir
 
 - Premier ordre, la grandeur rejoint sa valeur finale :
@@ -678,10 +990,13 @@ print(f"x(0,25) : critique ≈ {critical:.2f}, apériodique ≈ {overdamped:.2f}
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
+| Résoudre $y' + ay = 0$ | $y = C\,e^{-at}$, $\tau = \frac{1}{a}$ | Exercice 1 |
 | Résoudre $y' + ay = b$ | $y_\infty = b/a$, $\tau = 1/a$, puis $y_0$ | Exemple travaillé |
-| Temps pour atteindre une valeur | isoler $e^{-t/\tau}$, puis $\ln$ | Exercice 1 |
-| Résoudre un second ordre | équation caractéristique, signe de $\Delta$ | Exercice 2 |
-| Régler un amortissement | $\Delta = 0$ donne $c_c$ | Exercice 3 |
+| Temps pour atteindre une valeur | isoler $e^{-t/\tau}$, puis $\ln$ | Exercices 1 et 2 |
+| Résoudre un second ordre | équation caractéristique, signe de $\Delta$ | Exercices 3 et 4 |
+| Second membre affine | solution particulière $\alpha t + \beta$ | Exercice 5 |
+| Régler un amortissement | $\Delta = 0$ donne $c_c$ | Exercice 6 |
+| Second membre sinusoïdal | $x_p = \mathrm{Re}\left(X e^{i\omega t}\right)$, $X = \frac{F}{k - m\omega^2 + i c \omega}$ | Exercice 7 |
 | Approcher une solution | méthode d'Euler, pas $h$ | Exemple travaillé |
 
 # Ressources et liens

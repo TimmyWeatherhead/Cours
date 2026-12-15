@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Le gousset sur le plan à l'échelle 1:5 : triangle rectangle en A, AB = 60 mm, AC = 80 mm, hypoténuse BC inconnue. 2. Les deux offres : laser 15 € de mise en route et 0,90 € par mètre découpé ; sous-traitant 1,50 € par gousset</title>
+<rect x="1" y="1" width="818" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="30" y="36" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">1. Le gousset sur le plan (échelle 1:5)</text>
+<polygon points="80,300 80,120 320,300" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polyline points="80,284 96,284 96,300" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="66" y="318" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="66" y="124" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="334" y="318" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60" y="214" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">60 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200" y="326" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">80 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="222" y="196" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">BC = ?</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="30" y="350" font-size="13" fill="#374151" text-anchor="start">La découpe laser suit tout le contour du triangle.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="36" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">2. Les deux offres</text>
+<rect x="460" y="60" width="330" height="110" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476" y="90" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">Découpe laser (atelier)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476" y="118" font-size="14" fill="#374151" text-anchor="start">mise en route : 15 € par série</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476" y="144" font-size="14" fill="#374151" text-anchor="start">découpe : 0,90 € par mètre</text>
+<rect x="460" y="190" width="330" height="90" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476" y="220" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">Sous-traitant</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476" y="248" font-size="14" fill="#374151" text-anchor="start">1,50 € par gousset, sans frais fixes</text>
+</svg>

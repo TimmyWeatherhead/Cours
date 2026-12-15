@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">B(q) = −q³ + 12 q² + 60 q − 200 pour q de 0 à 15 : B(0) = −200, maximum B(10) = 600, B(15) = 25</title>
+<rect x="1" y="1" width="818" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="100.0" y1="325.3" x2="680.0" y2="325.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="207.4" x2="680.0" y2="207.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="148.4" x2="680.0" y2="148.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="89.5" x2="680.0" y2="89.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="196.7" y1="340.0" x2="196.7" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="293.3" y1="340.0" x2="293.3" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="390.0" y1="340.0" x2="390.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="486.7" y1="340.0" x2="486.7" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="583.3" y1="340.0" x2="583.3" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="680.0" y1="340.0" x2="680.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="266.3" x2="680.0" y2="266.3" stroke="#9ca3af" stroke-width="1.2"/>
+<polyline points="100.0,325.3 102.9,323.9 105.8,322.5 108.7,321.1 111.6,319.6 114.5,318.1 117.4,316.6 120.3,315.0 123.2,313.4 126.1,311.8 129.0,310.1 131.9,308.4 134.8,306.7 137.7,304.9 140.6,303.1 143.5,301.3 146.4,299.5 149.3,297.6 152.2,295.7 155.1,293.7 158.0,291.8 160.9,289.8 163.8,287.8 166.7,285.7 169.6,283.7 172.5,281.6 175.4,279.5 178.3,277.4 181.2,275.3 184.1,273.1 187.0,270.9 189.9,268.7 192.8,266.5 195.7,264.3 198.6,262.1 201.5,259.8 204.4,257.5 207.3,255.3 210.2,253.0 213.1,250.7 216.0,248.3 218.9,246.0 221.8,243.7 224.7,241.3 227.6,239.0 230.5,236.6 233.4,234.3 236.3,231.9 239.2,229.5 242.1,227.1 245.0,224.8 247.9,222.4 250.8,220.0 253.7,217.6 256.6,215.2 259.5,212.8 262.4,210.4 265.3,208.1 268.2,205.7 271.1,203.3 274.0,200.9 276.9,198.6 279.8,196.2 282.7,193.8 285.6,191.5 288.5,189.1 291.4,186.8 294.3,184.5 297.2,182.2 300.1,179.9 303.0,177.6 305.9,175.3 308.8,173.0 311.7,170.8 314.6,168.6 317.5,166.3 320.4,164.1 323.3,161.9 326.2,159.8 329.1,157.6 332.0,155.5 334.9,153.4 337.8,151.3 340.7,149.2 343.6,147.2 346.5,145.1 349.4,143.1 352.3,141.2 355.2,139.2 358.1,137.3 361.0,135.4 363.9,133.5 366.8,131.7 369.7,129.9 372.6,128.1 375.5,126.3 378.4,124.6 381.3,122.9 384.2,121.2 387.1,119.6 390.0,118.0 392.9,116.5 395.8,114.9 398.7,113.5 401.6,112.0 404.5,110.6 407.4,109.2 410.3,107.9 413.2,106.6 416.1,105.4 419.0,104.1 421.9,103.0 424.8,101.8 427.7,100.8 430.6,99.7 433.5,98.7 436.4,97.8 439.3,96.9 442.2,96.0 445.1,95.2 448.0,94.5 450.9,93.8 453.8,93.1 456.7,92.5 459.6,92.0 462.5,91.5 465.4,91.0 468.3,90.6 471.2,90.3 474.1,90.0 477.0,89.8 479.9,89.6 482.8,89.5 485.7,89.5 488.6,89.5 491.5,89.6 494.4,89.7 497.3,89.9 500.2,90.1 503.1,90.5 506.0,90.8 508.9,91.3 511.8,91.8 514.7,92.4 517.6,93.0 520.5,93.7 523.4,94.5 526.3,95.4 529.2,96.3 532.1,97.3 535.0,98.3 537.9,99.5 540.8,100.7 543.7,102.0 546.6,103.3 549.5,104.7 552.4,106.3 555.3,107.8 558.2,109.5 561.1,111.2 564.0,113.1 566.9,114.9 569.8,116.9 572.7,119.0 575.6,121.1 578.5,123.3 581.4,125.7 584.3,128.0 587.2,130.5 590.1,133.1 593.0,135.7 595.9,138.5 598.8,141.3 601.7,144.2 604.6,147.2 607.5,150.3 610.4,153.5 613.3,156.7 616.2,160.1 619.1,163.5 622.0,167.1 624.9,170.7 627.8,174.5 630.7,178.3 633.6,182.3 636.5,186.3 639.4,190.4 642.3,194.6 645.2,199.0 648.1,203.4 651.0,207.9 653.9,212.6 656.8,217.3 659.7,222.1 662.6,227.1 665.5,232.1 668.4,237.3 671.3,242.5 674.2,247.9 677.1,253.4 680.0,258.9" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="618.1" y="169.1" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">B(q)</text>
+<line x1="100.0" y1="89.5" x2="486.7" y2="89.5" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="486.7" y1="89.5" x2="486.7" y2="340.0" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="486.7" cy="89.5" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="486.7" y="75.5" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">(10 ; 600)</text>
+<circle cx="100.0" cy="325.3" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="112.0" y="331.3" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">(0 ; −200)</text>
+<circle cx="680.0" cy="258.9" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="246.9" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">(15 ; 25)</text>
+<line x1="96.0" y1="340.0" x2="694.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="344.0" x2="100.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="696.0" y="345.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">q (centaines)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="54.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">B (centaines d&#x27;€)</text>
+<line x1="293.3" y1="337.0" x2="293.3" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="293.3" y="358.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="486.7" y1="337.0" x2="486.7" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="486.7" y="358.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="680.0" y1="337.0" x2="680.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">15</text>
+<line x1="97.0" y1="325.3" x2="103.0" y2="325.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="329.3" font-size="12" fill="#374151" text-anchor="end">−200</text>
+<line x1="97.0" y1="207.4" x2="103.0" y2="207.4" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="211.4" font-size="12" fill="#374151" text-anchor="end">200</text>
+<line x1="97.0" y1="148.4" x2="103.0" y2="148.4" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="152.4" font-size="12" fill="#374151" text-anchor="end">400</text>
+<line x1="97.0" y1="89.5" x2="103.0" y2="89.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="93.5" font-size="12" fill="#374151" text-anchor="end">600</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">B croît sur [0 ; 10] (B&#x27; &gt; 0), puis décroît sur [10 ; 15] (B&#x27; &lt; 0) : le maximum est en q = 10.</text>
+</svg>

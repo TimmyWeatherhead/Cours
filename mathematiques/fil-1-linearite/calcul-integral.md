@@ -224,7 +224,7 @@ flowchart TB
     C --> A["Courbes (F411) :<br/>longueur d'arc"]
 ```
 
-Le chapitre [intégrales](integrales.md) donnait le sens (aire, limite de sommes) et les primitives usuelles ; F211 rend l'outil utilisable sur les vraies courbes. Le moment quadratique de l'exercice 2 est une intégrale de $y^2$ sur une section : il revient en [statique](../fil-2-geometrie-vecteurs/torseurs-statique.md) et dans les [intégrales doubles (F311)](fonctions-plusieurs-variables.md).
+Le chapitre [intégrales](integrales.md) donnait le sens (aire, limite de sommes) et les primitives usuelles ; F211 rend l'outil utilisable sur les vraies courbes. Le moment quadratique de l'exercice 3 est une intégrale de $y^2$ sur une section : il revient en [statique](../fil-2-geometrie-vecteurs/torseurs-statique.md) et dans les [intégrales doubles (F311)](fonctions-plusieurs-variables.md).
 
 L'intégrale impropre est le pont direct vers la [fiabilité](../fil-4-statistiques/fiabilite.md) du fil 4 : la durée de vie moyenne d'un composant (MTBF) est l'aire sous sa courbe de survie $R(t)$, de 0 à l'infini.
 
@@ -305,7 +305,79 @@ print(f"pic de puissance P(10) ≈ {power(TIME_CONSTANT):.0f} W")
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Par parties et changement de variable
+## Exercice 1 — Valeur moyenne d'une tension redressée
+
+**Difficulté : 1/5**
+
+Un pont de diodes redresse la tension du réseau pour alimenter un électroaimant de bridage. La tension obtenue est $u(t) = 325\,\lvert\sin(100\pi t)\rvert$ (en V, $t$ en s) : elle reprend la même forme toutes les 0,01 s, et sur $[0 \,; 0{,}01]$ elle vaut $325 \sin(100\pi t)$.
+
+1. Calculer $\displaystyle\int_0^{0{,}01} 325 \sin(100\pi t)\,\mathrm{d}t$.
+2. En déduire la valeur moyenne $\bar{u}$ de la tension sur une demi-période.
+
+**Solution**
+
+1. **Primitive de $\sin(a t)$** : $-\frac{\cos(a t)}{a}$, avec $a = 100\pi$.
+
+   $$\int_0^{0{,}01} 325 \sin(100\pi t)\,\mathrm{d}t = \frac{325}{100\pi}\Big[-\cos(100\pi t)\Big]_0^{0{,}01} = \frac{325 \times 2}{100\pi} = \frac{6{,}5}{\pi} \approx 2{,}07 \text{ V·s}$$
+
+2. **Valeur moyenne** : l'intégrale divisée par la durée.
+
+   $$\bar{u} = \frac{1}{0{,}01} \times \frac{6{,}5}{\pi} = \frac{650}{\pi} \approx 206{,}9 \text{ V}$$
+
+::: demonstration
+
+**Données.** $u(t) = 325 \sin(100\pi t)$ sur $[0 \,; 0{,}01]$ ; valeur moyenne sur $[a \,; b]$ : $\dfrac{1}{b - a}\displaystyle\int_a^b u(t)\,\mathrm{d}t$.
+
+**On cherche.** L'intégrale de $u$ sur une demi-période, puis $\bar{u}$.
+
+**Raisonnement.** Démonstration directe : une primitive de $\sin(a t)$, puis la définition de la valeur moyenne.
+
+**Étape 1.** La dérivée de $-\dfrac{\cos(100\pi t)}{100\pi}$ est $\sin(100\pi t)$ ; par linéarité :
+
+$$\int_0^{0{,}01} 325 \sin(100\pi t)\,\mathrm{d}t = \frac{325}{100\pi}\left(-\cos\pi + \cos 0\right)$$
+
+Comme $\cos\pi = -1$ et $\cos 0 = 1$, la parenthèse vaut 2 :
+
+$$\int_0^{0{,}01} 325 \sin(100\pi t)\,\mathrm{d}t = \frac{650}{100\pi} = \frac{6{,}5}{\pi} \approx 2{,}069$$
+
+**Étape 2.** On divise par la durée, $0{,}01$ s :
+
+$$\bar{u} = \frac{6{,}5}{0{,}01\,\pi} = \frac{650}{\pi} \approx 206{,}9$$
+
+**Conclusion.** L'intégrale vaut environ 2,07 V·s et la tension moyenne environ 206,9 V, soit $650/\pi$.
+
+:::
+
+```python run
+from math import pi, sin
+
+PEAK_VOLTAGE = 325  # V
+ANGULAR_SPEED = 100 * pi  # rad/s
+HALF_PERIOD = 0.01  # s
+STEP_COUNT = 100_000
+
+
+def voltage(time):
+    return PEAK_VOLTAGE * abs(sin(ANGULAR_SPEED * time))
+
+
+step = HALF_PERIOD / STEP_COUNT
+area = sum(voltage((i + 0.5) * step) for i in range(STEP_COUNT)) * step
+print(f"aire ≈ {area:.4f} V·s ; 6,5/π = {6.5 / pi:.4f}")
+print(f"valeur moyenne ≈ {area / HALF_PERIOD:.1f} V ; 650/π = {650 / pi:.1f} V")
+```
+
+![La tension redressée u(t) = 325 |sin(100π t)| pour t de 0 à 20 ms : deux alternances, aire de 6,5/π ≈ 2,07 V·s sous la première ; la ligne de la valeur moyenne est à 650/π ≈ 206,9 V](img/calc-redresse.svg)
+
+**Sur le graphe.**
+
+- **Aire bleue.** Sous la première alternance, elle vaut $6{,}5/\pi \approx 2{,}07$ V·s.
+- **Ligne orange.** Le rectangle de hauteur 206,9 V et de largeur 10 ms a la même aire : c'est le sens de la valeur moyenne.
+- **Interprétation.** La moyenne vaut environ 64 % de la crête ($2/\pi \approx 0{,}637$) : un voltmètre en continu lit 207 V, pas 325 V.
+
+## Exercice 2 — Par parties et changement de variable
+
+**Difficulté : 2/5**
 
 Calculer $\displaystyle\int_0^1 x\,e^{2x}\,\mathrm{d}x$ et $\displaystyle\int_0^2 x\,e^{x^2}\,\mathrm{d}x$.
 
@@ -376,7 +448,9 @@ print(f"J ≈ {j_rectangles:.1f} (rectangles) ; (e⁴ − 1)/2 ≈ {j_formula:.1
 - **Panneau 2.** $x\,e^{x^2}$ explose : $2\,e^4 \approx 109$ en $x = 2$ ; presque toute l'aire de 26,8 est dans le dernier demi-intervalle.
 - **Interprétation.** Un calcul par rectangles grossiers y serait très imprécis ; le calcul exact ne l'est pas.
 
-## Exercice 2 — Moment quadratique d'une poutre
+## Exercice 3 — Moment quadratique d'une poutre
+
+**Difficulté : 3/5**
 
 La rigidité en flexion d'une poutre dépend du **moment quadratique** de sa section, qui additionne chaque petite bande de matière, pondérée par le carré de sa distance $y$ à l'axe :
 
@@ -454,7 +528,180 @@ print(f"rapport ≈ {on_edge / flat:.0f}")
 - **À plat.** L'aire orange ne va que de −10 à +10 et ne dépasse pas $60 \times 10^2 = 6\,000$.
 - **Interprétation.** Le rapport des aires est $360\,000 / 40\,000 = 9$ : dans $I = b\,h^3/12$, la hauteur compte au cube.
 
-## Exercice 3 — Durée de vie moyenne d'un capteur (exercice pivot : choix d'un fournisseur)
+## Exercice 4 — Valeur efficace de la tension du réseau
+
+**Difficulté : 3/5**
+
+La tension du réseau vaut $u(t) = 325 \sin(100\pi t)$ (en V, $t$ en s), de période $T = 0{,}02$ s. Sa valeur efficace est
+
+$$U_{\text{eff}} = \sqrt{\frac{1}{T}\int_0^{T} u(t)^2\,\mathrm{d}t}$$
+
+C'est la tension continue qui chaufferait autant une résistance.
+
+1. Linéariser $\sin^2 a$, puis calculer $\displaystyle\int_0^{0{,}02} \sin^2(100\pi t)\,\mathrm{d}t$.
+2. En déduire $U_{\text{eff}}$. Reconnaître la tension annoncée du réseau.
+3. Le constructeur de l'électroaimant de l'exercice 1 appelle **facteur de forme** le quotient $U_{\text{eff}} / \bar{u}$. Le calculer.
+
+**Solution**
+
+1. **Linéarisation.** $\sin^2 a = \dfrac{1 - \cos 2a}{2}$, donc :
+
+   $$\int_0^{0{,}02} \sin^2(100\pi t)\,\mathrm{d}t = \left[\frac{t}{2} - \frac{\sin(200\pi t)}{400\pi}\right]_0^{0{,}02} = 0{,}01$$
+
+   car $\sin(4\pi) = \sin 0 = 0$.
+
+2. **Valeur efficace.**
+
+   $$U_{\text{eff}} = \sqrt{\frac{325^2 \times 0{,}01}{0{,}02}} = \frac{325}{\sqrt{2}} \approx 229{,}8 \text{ V}$$
+
+   On retrouve les **230 V** du réseau.
+
+3. **Facteur de forme.**
+
+   $$\frac{U_{\text{eff}}}{\bar{u}} = \frac{325 / \sqrt{2}}{650 / \pi} = \frac{\pi}{2\sqrt{2}} \approx 1{,}11$$
+
+::: demonstration
+
+**Données.** $u(t) = 325 \sin(100\pi t)$ ; $T = 0{,}02$ s ; $\bar{u} = \dfrac{650}{\pi}$ (exercice 1).
+
+**On cherche.** L'intégrale de $\sin^2(100\pi t)$ sur une période, $U_{\text{eff}}$ et le quotient $U_{\text{eff}} / \bar{u}$.
+
+**Raisonnement.** Démonstration directe : la formule $\cos 2a = 1 - 2\sin^2 a$ transforme le carré en somme de fonctions dont on connaît une primitive.
+
+**Étape 1.** De $\cos 2a = 1 - 2\sin^2 a$, on tire $\sin^2 a = \dfrac{1 - \cos 2a}{2}$. Avec $a = 100\pi t$ :
+
+$$\sin^2(100\pi t) = \frac{1}{2} - \frac{\cos(200\pi t)}{2}$$
+
+**Étape 2.** Une primitive est $\dfrac{t}{2} - \dfrac{\sin(200\pi t)}{400\pi}$. Entre 0 et 0,02, le terme en sinus vaut $\sin(4\pi) - \sin 0 = 0$ ; il reste la moitié de 0,02, soit 0,01.
+
+**Étape 3.** Par linéarité, $\displaystyle\int_0^{T} u(t)^2\,\mathrm{d}t = 325^2 \times 0{,}01$. On divise par $T = 0{,}02$ :
+
+$$\frac{1}{T}\int_0^{T} u(t)^2\,\mathrm{d}t = \frac{325^2}{2}$$
+
+On prend la racine carrée :
+
+$$U_{\text{eff}} = \frac{325}{\sqrt{2}} \approx 229{,}8$$
+
+**Étape 4.** On divise par $\bar{u}$ :
+
+$$\frac{U_{\text{eff}}}{\bar{u}} = \frac{325}{\sqrt{2}} \times \frac{\pi}{650} = \frac{\pi}{2\sqrt{2}} \approx 1{,}111$$
+
+**Conclusion.** L'intégrale vaut 0,01 s ; $U_{\text{eff}} \approx 229{,}8$ V, soit $325/\sqrt{2}$ : c'est la tension annoncée du réseau, 230 V ; le facteur de forme vaut environ 1,11.
+
+:::
+
+```python run
+from math import pi, sin, sqrt
+
+PEAK_VOLTAGE = 325  # V
+ANGULAR_SPEED = 100 * pi  # rad/s
+PERIOD = 0.02  # s
+STEP_COUNT = 100_000
+
+step = PERIOD / STEP_COUNT
+square_area = sum(sin(ANGULAR_SPEED * (i + 0.5) * step) ** 2 for i in range(STEP_COUNT)) * step
+rms_voltage = sqrt(PEAK_VOLTAGE ** 2 * square_area / PERIOD)
+mean_rectified = 2 * PEAK_VOLTAGE / pi
+
+print(f"intégrale de sin² ≈ {square_area:.5f} s")
+print(f"U_eff ≈ {rms_voltage:.1f} V ; 325/√2 = {PEAK_VOLTAGE / sqrt(2):.1f} V")
+print(f"facteur de forme ≈ {rms_voltage / mean_rectified:.3f}")
+```
+
+![Le carré u(t)² = 325² sin²(100π t) pour t de 0 à 20 ms, en milliers de V² : il oscille entre 0 et 105,6 ; la ligne de sa moyenne est à 325²/2 ≈ 52,8](img/calc-efficace.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** $u^2$ reste positif et oscille deux fois plus vite que $u$ : c'est la forme $\frac{1 - \cos 2a}{2}$.
+- **Ligne orange.** À mi-hauteur, 52,8 milliers de V² : les bosses au-dessus comblent exactement les creux en dessous.
+- **Interprétation.** La moyenne de $u^2$ vaut la moitié de son maximum ; la racine carrée donne $325/\sqrt{2} \approx 230$ V.
+
+## Exercice 5 — Durée moyenne de fonctionnement d'une électrovanne
+
+**Difficulté : 4/5**
+
+La durée de fonctionnement $T$ (en heures) d'une électrovanne de presse avant sa première panne suit une loi de densité
+
+$$f(t) = \frac{1}{500}\,e^{-t/500} \qquad (t \ge 0)$$
+
+La probabilité que la vanne tienne plus de $a$ heures est $\displaystyle\int_a^{+\infty} f(t)\,\mathrm{d}t$, et sa durée moyenne est $\displaystyle\int_0^{+\infty} t\,f(t)\,\mathrm{d}t$.
+
+1. Vérifier que $\displaystyle\int_0^{+\infty} f(t)\,\mathrm{d}t = 1$.
+2. Calculer la durée moyenne, par parties sur $[0 \,; N]$ puis par passage à la limite.
+3. Quelle proportion des vannes dépasse 1 000 h ?
+
+**Solution**
+
+1. **Intégrale de la densité.** $\displaystyle\int_0^{N} f(t)\,\mathrm{d}t = 1 - e^{-N/500}$, qui tend vers 1.
+
+2. **Par parties**, avec $u = t$, $u' = 1$, $v' = f(t)$, $v = -e^{-t/500}$ :
+
+   $$\int_0^{N} t\,f(t)\,\mathrm{d}t = -N\,e^{-N/500} + 500\left(1 - e^{-N/500}\right)$$
+
+   Par croissances comparées, $N\,e^{-N/500}$ tend vers 0 : la durée moyenne vaut **500 h**.
+
+3. **Survie à 1 000 h.**
+
+   $$\int_{1000}^{+\infty} f(t)\,\mathrm{d}t = e^{-2} \approx 0{,}135$$
+
+   Environ 13,5 % des vannes dépassent 1 000 h.
+
+::: demonstration
+
+**Données.** $f(t) = \dfrac{1}{500}\,e^{-t/500}$ pour $t \ge 0$.
+
+**On cherche.** $\displaystyle\int_0^{+\infty} f$, $\displaystyle\int_0^{+\infty} t\,f(t)\,\mathrm{d}t$ et $\displaystyle\int_{1000}^{+\infty} f$.
+
+**Raisonnement.** Démonstration directe : on calcule chaque intégrale sur un segment $[0 \,; N]$, par primitive ou par parties, puis on fait tendre $N$ vers $+\infty$.
+
+**Étape 1.** $-e^{-t/500}$ est une primitive de $f$. Pour $N > 0$ :
+
+$$\int_0^{N} f(t)\,\mathrm{d}t = 1 - e^{-N/500}$$
+
+Comme $e^{-N/500}$ tend vers 0, l'intégrale converge et vaut 1.
+
+**Étape 2.** On pose $u(t) = t$ et $v(t) = -e^{-t/500}$ ; alors $u' = 1$ et $v' = f$. La formule $\displaystyle\int_0^N u\,v' = \big[u\,v\big]_0^N - \int_0^N u'\,v$ donne :
+
+$$\int_0^{N} t\,f(t)\,\mathrm{d}t = -N\,e^{-N/500} + \int_0^{N} e^{-t/500}\,\mathrm{d}t$$
+
+La dernière intégrale vaut $500\left(1 - e^{-N/500}\right)$.
+
+**Étape 3.** On pose $X = N/500$ : $N\,e^{-N/500} = 500\,X\,e^{-X}$, et $X\,e^{-X}$ tend vers 0 quand $X \to +\infty$ (croissances comparées). Donc l'intégrale tend vers 500.
+
+**Étape 4.** Pour $N > 1000$, $\displaystyle\int_{1000}^{N} f(t)\,\mathrm{d}t = e^{-2} - e^{-N/500}$, qui tend vers $e^{-2} \approx 0{,}1353$.
+
+**Conclusion.** La densité a une intégrale égale à 1 ; la durée moyenne de fonctionnement vaut 500 h ; environ 13,5 % des vannes dépassent 1 000 h.
+
+:::
+
+```python run
+from math import exp
+
+MEAN_LIFE = 500  # h
+CHECK_TIME = 1000  # h
+
+
+def mean_up_to(bound):
+    """Intégrale de t f(t) de 0 à bound, par la formule obtenue par parties."""
+    return -bound * exp(-bound / MEAN_LIFE) + MEAN_LIFE * (1 - exp(-bound / MEAN_LIFE))
+
+
+for bound in (1_000, 5_000, 10_000, 20_000):
+    print(f"N = {bound:>6} h : intégrale ≈ {mean_up_to(bound):.3f} h")
+print(f"part au-delà de {CHECK_TIME} h : {exp(-CHECK_TIME / MEAN_LIFE):.4f}")
+```
+
+![La fonction g(t) = t f(t) = t × (1/500) e^(−t/500) pour t de 0 à 3 000 h, en millièmes : maximum en t = 500 h (0,736) ; l'aire sous la courbe, prolongée jusqu'à l'infini, vaut la durée moyenne, 500 h](img/calc-electrovanne.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** $t\,f(t)$ monte jusqu'à $t = 500$ h, puis décroît : la queue s'écrase assez vite pour que l'aire reste finie.
+- **Aire bleue.** Prolongée jusqu'à l'infini, elle vaut 500 h ; jusqu'à 3 000 h, elle en contient déjà 98 %.
+- **Interprétation.** La moyenne de 500 h ne dit pas que chaque vanne tient 500 h : 13,5 % dépassent 1 000 h, et 63 % lâchent avant 500 h.
+
+## Exercice 6 — Durée de vie moyenne d'un capteur
+
+**Difficulté : 4/5**
 
 **Énoncé.** Trois fournisseurs proposent un capteur de proximité. Chacun donne la probabilité $R(t)$ qu'un capteur fonctionne encore après $t$ heures :
 
@@ -569,6 +816,131 @@ print(f"aire sous R2 : {area_2_million:.0f} h pour N = 10⁶ h, {area_2_billion:
 
 **Décision : on retient le fournisseur 1 (MTBF 8 000 h, 37 % des capteurs en service à 8 000 h). On écarte le fournisseur 3 (MTBF 1 000 h), et on demande au fournisseur 2 un autre modèle de fiabilité : le sien n'a pas de MTBF, on ne peut pas bâtir un plan de maintenance dessus.**
 
+## Exercice 7 — Bras de potence : rond plein ou tube ? (exercice pivot : choix d'une section)
+
+**Difficulté : 5/5**
+
+Un bras de potence de levage, encastré dans un poteau, mesure $L = 800$ mm et porte une charge $F = 2\,000$ N à son extrémité.
+
+Le bureau d'études hésite entre trois sections en acier : un rond plein, diamètre 50 mm, un tube de 60 × 5 mm (diamètre extérieur 60 mm, épaisseur 5 mm) et un tube de 50 × 4 mm. La contrainte ne doit pas dépasser **160 MPa**.
+
+![Bras de potence en console de 800 mm encastré dans un poteau, charge F = 2 000 N au bout ; trois sections au choix : rond plein, diamètre 50 mm, tube de 60 × 5 mm, tube de 50 × 4 mm](img/calc-potence.svg)
+
+1. Découper le disque de rayon $R$ en bandes horizontales : à la hauteur $y$, la bande a pour largeur $2\sqrt{R^2 - y^2}$. Montrer, avec le changement de variable $y = R \sin\theta$, que le moment quadratique du disque vaut
+
+   $$I = \int_{-R}^{R} y^2 \times 2\sqrt{R^2 - y^2}\,\mathrm{d}y = \frac{\pi R^4}{4}$$
+
+2. En déduire le moment quadratique d'un tube de rayons $R$ (extérieur) et $r$ (intérieur).
+3. Calculer la contrainte maximale dans chaque section.
+4. Quelle section choisir ? Comparer les masses.
+
+**Rappel.** Dans une poutre en flexion, la contrainte normale vaut $\sigma = \dfrac{M\,y}{I}$ : elle est maximale sur la fibre la plus éloignée de l'axe, ici $y = R$. Pour une console de longueur $L$ chargée par $F$ au bout, le moment fléchissant est maximal à l'encastrement et vaut $M = F\,L$ (voir le cours [Contraintes normales en flexion : choisir un profilé](../../resistance-des-materiaux/fil-2-flexion/contraintes-flexion.md)).
+
+**Solution**
+
+1. **Changement de variable.** $y = R\sin\theta$ avec $\theta \in \left[-\frac{\pi}{2} \,; \frac{\pi}{2}\right]$ : $\mathrm{d}y = R\cos\theta\,\mathrm{d}\theta$ et $\sqrt{R^2 - y^2} = R\cos\theta$, car $\cos\theta \ge 0$.
+
+   $$I = 2R^4 \int_{-\pi/2}^{\pi/2} \sin^2\theta\,\cos^2\theta\,\mathrm{d}\theta$$
+
+   Or $\sin^2\theta\,\cos^2\theta = \dfrac{\sin^2 2\theta}{4} = \dfrac{1 - \cos 4\theta}{8}$, dont l'intégrale sur un intervalle de longueur $\pi$ vaut $\dfrac{\pi}{8}$.
+
+   $$I = 2R^4 \times \frac{\pi}{8} = \frac{\pi R^4}{4}$$
+
+2. **Tube.** L'intégrale est additive : le tube, c'est le grand disque moins le petit.
+
+   $$I_{\text{tube}} = \frac{\pi\,(R^4 - r^4)}{4}$$
+
+3. **Contraintes**, avec $M = F\,L = 1{,}6 \times 10^6$ N·mm :
+
+   | Section | $I$ (mm⁴) | $\sigma = M\,R / I$ (MPa) |
+   |---|---|---|
+   | rond plein Ø 50 | 306 796 | 130,4 |
+   | tube 60 × 5 | 329 376 | 145,7 |
+   | tube 50 × 4 | 154 051 | 259,7 |
+
+4. **Choix.** Le tube 50 × 4 dépasse 160 MPa : refusé. Le rond plein et le tube 60 × 5 conviennent. Les masses sont proportionnelles aux aires des sections : $625\pi \approx 1\,963$ mm² pour le rond plein, $275\pi \approx 864$ mm² pour le tube. **Le tube 60 × 5 tient la charge avec 44 % de la masse du rond plein.**
+
+::: demonstration
+
+**Données.** $I = \displaystyle\int_{-R}^{R} y^2 \times 2\sqrt{R^2 - y^2}\,\mathrm{d}y$ ; $F = 2\,000$ N ; $L = 800$ mm ; $\sigma = \dfrac{M\,y}{I}$ et $M = F\,L$ ; $\sigma \le 160$ MPa.
+
+**On cherche.** $I$ pour un disque, puis pour un tube, les contraintes des trois sections et la section la plus légère qui convient.
+
+**Raisonnement.** Démonstration directe : changement de variable trigonométrique et linéarisation pour le disque, additivité de l'intégrale pour le tube, puis application numérique.
+
+**Étape 1.** On pose $y = R\sin\theta$. Quand $\theta$ va de $-\frac{\pi}{2}$ à $\frac{\pi}{2}$, $y$ va de $-R$ à $R$, et $\mathrm{d}y = R\cos\theta\,\mathrm{d}\theta$. Sur cet intervalle, $\cos\theta \ge 0$, donc $\sqrt{R^2 - R^2\sin^2\theta} = R\cos\theta$. L'intégrale devient :
+
+$$I = \int_{-\pi/2}^{\pi/2} R^2\sin^2\theta \times 2R\cos\theta \times R\cos\theta\,\mathrm{d}\theta = 2R^4\int_{-\pi/2}^{\pi/2} \sin^2\theta\,\cos^2\theta\,\mathrm{d}\theta$$
+
+**Étape 2.** Avec $\sin 2\theta = 2\sin\theta\cos\theta$, puis $\sin^2 a = \dfrac{1 - \cos 2a}{2}$ :
+
+$$\sin^2\theta\,\cos^2\theta = \frac{\sin^2 2\theta}{4} = \frac{1 - \cos 4\theta}{8}$$
+
+Une primitive est $\dfrac{\theta}{8} - \dfrac{\sin 4\theta}{32}$ ; le terme en sinus s'annule en $\pm\frac{\pi}{2}$, car $\sin(\pm 2\pi) = 0$. L'intégrale vaut donc $\dfrac{\pi}{8}$, et :
+
+$$I = 2R^4 \times \frac{\pi}{8} = \frac{\pi R^4}{4}$$
+
+**Étape 3.** Les bandes du tube sont celles du disque de rayon $R$ privées de celles du disque de rayon $r$. Par additivité de l'intégrale :
+
+$$I_{\text{tube}} = \frac{\pi R^4}{4} - \frac{\pi r^4}{4} = \frac{\pi\,(R^4 - r^4)}{4}$$
+
+**Étape 4.** $M = F\,L = 2\,000 \times 800 = 1{,}6 \times 10^6$ N·mm. Pour le rond plein, $R = 25$ :
+
+$$I = \frac{\pi \times 25^4}{4} \approx 306\,796 \text{ mm}^4$$
+
+On en déduit la contrainte sur la fibre extrême :
+
+$$\sigma = \frac{1{,}6 \times 10^6 \times 25}{306\,796} \approx 130{,}4 \text{ MPa}$$
+
+**Étape 5.** Pour le tube 60 × 5, $R = 30$ et $r = 25$ : $I \approx 329\,376$ mm⁴ et $\sigma \approx 145{,}7$ MPa. Pour le tube 50 × 4, $R = 25$ et $r = 21$ : $I \approx 154\,051$ mm⁴ et $\sigma \approx 259{,}7$ MPa, au-dessus de 160 MPa.
+
+**Étape 6.** À longueur et matière égales, la masse est proportionnelle à l'aire de la section : $\pi \times 25^2 = 625\pi$ pour le rond plein, $\pi\,(30^2 - 25^2) = 275\pi$ pour le tube, soit un rapport de 275 sur 625, égal à 0,44.
+
+**Conclusion.** $I = \dfrac{\pi R^4}{4}$ pour un disque et $\dfrac{\pi (R^4 - r^4)}{4}$ pour un tube ; le tube 50 × 4 est refusé (259,7 MPa) ; le tube 60 × 5 (145,7 MPa) convient avec 44 % de la masse du rond plein (130,4 MPa).
+
+:::
+
+```python run
+from math import pi, sqrt
+
+LOAD = 2000  # N
+ARM_LENGTH = 800  # mm
+ALLOWED_STRESS = 160  # MPa
+STRIP_COUNT = 200_000
+SECTIONS = {"rond plein Ø 50": (25, 0), "tube 60 × 5": (30, 25), "tube 50 × 4": (25, 21)}
+
+
+def disc_second_moment(radius):
+    """Somme des bandes y² × 2√(R² − y²) dy, de −R à R (point milieu)."""
+    dy = 2 * radius / STRIP_COUNT
+    total = 0.0
+    for i in range(STRIP_COUNT):
+        y = -radius + (i + 0.5) * dy
+        total += y**2 * 2 * sqrt(radius**2 - y**2) * dy
+    return total
+
+
+print(f"disque R = 25 : bandes ≈ {disc_second_moment(25):.0f} mm⁴ ; π R⁴ / 4 = {pi * 25**4 / 4:.0f} mm⁴")
+bending_moment = LOAD * ARM_LENGTH
+for name, (outer, inner) in SECTIONS.items():
+    inertia = pi * (outer**4 - inner**4) / 4
+    stress = bending_moment * outer / inertia
+    area = pi * (outer**2 - inner**2)
+    verdict = "convient" if stress <= ALLOWED_STRESS else "refusé"
+    print(f"{name} : I = {inertia:.0f} mm⁴ ; σ = {stress:.1f} MPa ({verdict}) ; aire = {area:.0f} mm²")
+```
+
+![La fonction h(y) = 2 y² √(25² − y²) pour y de −25 à 25 mm, en milliers de mm³ : nulle au centre et aux bords, maximum ≈ 12,0 en y = ±20,4 ; l'aire sous la courbe vaut I = π × 25⁴ / 4 ≈ 306 796 mm⁴](img/calc-potence-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Le poids de chaque bande du rond plein : nul sur l'axe ($y = 0$), maximal vers $y = \pm 20{,}4$ mm, nul au bord où la bande n'a plus de largeur.
+- **Aire bleue.** Elle vaut $I = \pi \times 25^4 / 4 \approx 306\,796$ mm⁴.
+- **Creux central.** La matière proche de l'axe ne compte presque pas : c'est elle que le tube enlève.
+- **Interprétation.** Le tube 60 × 5 place toute sa matière loin de l'axe : moins de matière, mais un moment quadratique plus grand que celui du rond plein.
+
+**Décision : on retient le tube 60 × 5 (145,7 MPa pour 160 MPa admis), 56 % plus léger que le rond plein ; on refuse le tube 50 × 4 (259,7 MPa).**
+
 # Ce qu'il faut retenir
 
 - Un produit : par parties, en dérivant le facteur qui se simplifie :
@@ -584,12 +956,16 @@ print(f"aire sous R2 : {area_2_million:.0f} h pour N = 10⁶ h, {area_2_billion:
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Intégrer un produit | par parties | Exemple travaillé, exercice 1 |
-| Intégrer une composée | $u = g(x)$, changer les bornes | Exercice 1 |
-| Calculer un moment quadratique | $I = \int b\,y^2\,\mathrm{d}y = \frac{b\,h^3}{12}$ | Exercice 2 |
+| Calculer une valeur moyenne | $\frac{1}{b - a}\int_a^b u(t)\,\mathrm{d}t$ | Exercice 1 |
+| Intégrer un produit | par parties | Exemple travaillé, exercice 2 |
+| Intégrer une composée | $u = g(x)$, changer les bornes | Exercice 2 |
+| Calculer un moment quadratique | $I = \int b\,y^2\,\mathrm{d}y = \frac{b\,h^3}{12}$ | Exercice 3 |
+| Intégrer un carré de sinus | $\sin^2 a = \frac{1 - \cos 2a}{2}$ ; valeur efficace $\frac{U}{\sqrt{2}}$ | Exercice 4 |
 | Intégrer jusqu'à l'infini | $\lim_{N \to +\infty} \int_0^N$ | Les formules |
-| Calculer une MTBF | $\int_0^{+\infty} R(t)\,\mathrm{d}t$ | Exercice 3 |
-| Valider un modèle de durée de vie | vérifier que l'intégrale converge | Exercice 3 |
+| Calculer une durée moyenne | par parties sur $[0 \,; N]$, puis $N \to +\infty$ | Exercice 5 |
+| Calculer une MTBF | $\int_0^{+\infty} R(t)\,\mathrm{d}t$ | Exercice 6 |
+| Valider un modèle de durée de vie | vérifier que l'intégrale converge | Exercice 6 |
+| Moment quadratique d'un disque, d'un tube | $y = R\sin\theta$ : $\frac{\pi R^4}{4}$ ; tube $\frac{\pi (R^4 - r^4)}{4}$ | Exercice 7 |
 
 # Ressources et liens
 

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Système bielle-manivelle : manivelle OA de rayon r = 40 mm tournant à 3 000 tr/min autour de O, bielle AB de longueur l = 160 mm, piston B qui coulisse sur l'axe ; θ angle de la manivelle, x = OB position du piston ; triangle O, A, et H projeté de A sur l'axe</title>
+<rect x="1" y="1" width="818" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="60" y1="200" x2="780" y2="200" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="6 5"/>
+<circle cx="170" cy="200" r="92.0" fill="none" stroke="#9ca3af" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="555.3" y="172" width="70" height="56" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="229.1" y1="129.5" x2="229.1" y2="200" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="170" y1="200" x2="229.1" y2="129.5" stroke="#ea580c" stroke-width="6" stroke-linecap="round"/>
+<line x1="229.1" y1="129.5" x2="590.3" y2="200" stroke="#059669" stroke-width="6" stroke-linecap="round"/>
+<circle cx="170.0" cy="200.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="229.1" cy="129.5" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<circle cx="590.3" cy="200.0" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<path d="M 204 200 A 34 34 0 0 0 191.9 174.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="218.0" y="186.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">θ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="156.0" y="222.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">O</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="219.1" y="117.5" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="233.1" y="222.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">H</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.3" y="248.0" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="bold">piston B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="169.6" y="164.8" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">r = 40</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="419.7" y="150.8" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">l = 160</text>
+<line x1="170" y1="270" x2="590.3" y2="270" stroke="#1f2937" stroke-width="1.5" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.2" y="292.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">x = OB</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="60.0" font-size="13" fill="#374151" text-anchor="middle">3 000 tr/min</text>
+</svg>

@@ -485,7 +485,7 @@ Quand $f$ est positive, $\mu$ l'est aussi : à gauche, on lit l'aire du rectangl
 
 ## Aire au-dessus et en dessous de l'axe
 
-Là où $f$ est négative, l'intégrale compte l'aire **en négatif**. Pour une vitesse, l'intégrale donne alors le **déplacement** (les reculs se retranchent) ; pour la **distance** parcourue, on intègre $|v|$, en découpant aux changements de signe (exercice 2).
+Là où $f$ est négative, l'intégrale compte l'aire **en négatif**. Pour une vitesse, l'intégrale donne alors le **déplacement** (les reculs se retranchent) ; pour la **distance** parcourue, on intègre $|v|$, en découpant aux changements de signe (exercice 3).
 
 
 ::: demonstration L'aire comptée en négatif
@@ -612,7 +612,72 @@ print(f"vitesse moyenne : {mean_speed:.1f} m/min")
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Primitives et aires
+## Exercice 1 — Retrouver l'aire d'un trapèze
+
+**Difficulté : 1/5**
+
+Une tôle a la forme du domaine compris entre l'axe des abscisses, les droites $x = 0$ et $x = 4$, et la droite $y = 2x + 1$ (en dm).
+
+1. Calculer $\displaystyle\int_0^4 (2x + 1)\,\mathrm{d}x$ avec une primitive.
+2. Vérifier avec la formule de l'aire d'un trapèze.
+
+**Solution**
+
+1. **Primitive.** $F(x) = x^2 + x$ convient, car $F'(x) = 2x + 1$ :
+
+   $$\int_0^4 (2x + 1)\,\mathrm{d}x = F(4) - F(0) = 16 + 4 - 0 = 20$$
+
+2. **Trapèze.** Les bases mesurent $f(0) = 1$ et $f(4) = 9$, la hauteur 4 :
+
+   $$\frac{(1 + 9) \times 4}{2} = 20 \text{ dm}^2$$
+
+::: demonstration
+
+**Données.** $f(x) = 2x + 1$ sur $[0 \,; 4]$, positive.
+
+**On cherche.** $\displaystyle\int_0^4 f(x)\,\mathrm{d}x$, puis la comparaison avec l'aire du trapèze.
+
+**Raisonnement.** Démonstration directe : théorème fondamental, puis formule géométrique.
+
+**Étape 1.** La fonction $F(x) = x^2 + x$ a pour dérivée $2x + 1$ : c'est une primitive de $f$. Le théorème fondamental donne :
+
+$$\int_0^4 f(x)\,\mathrm{d}x = F(4) - F(0) = 20 - 0 = 20$$
+
+**Étape 2.** Le domaine est un trapèze de bases parallèles $f(0) = 1$ et $f(4) = 9$, de hauteur 4. Son aire vaut la demi-somme des bases fois la hauteur :
+
+$$\frac{1 + 9}{2} \times 4 = 20$$
+
+**Conclusion.** L'intégrale vaut 20 et la tôle mesure 20 dm² : pour une fonction positive, l'intégrale est bien l'aire sous la courbe.
+
+:::
+
+```python run
+LOWER, UPPER = 0, 4
+RECTANGLE_COUNT = 1000
+
+
+def line(x):
+    return 2 * x + 1
+
+
+width = (UPPER - LOWER) / RECTANGLE_COUNT
+riemann = sum(line(LOWER + (i + 0.5) * width) for i in range(RECTANGLE_COUNT)) * width
+primitive = (UPPER**2 + UPPER) - (LOWER**2 + LOWER)
+trapezoid = (line(LOWER) + line(UPPER)) * (UPPER - LOWER) / 2
+print(f"rectangles : {riemann:.4f} ; primitive : {primitive} ; trapèze : {trapezoid}")
+```
+
+![La droite y = 2x + 1 pour x de 0 à 5 ; entre 0 et 4, l'aire sous la droite est un trapèze de bases 1 et 9 et de hauteur 4 : 20](img/integ-trapeze.svg)
+
+**Sur le graphe.**
+
+- **Aire bleue.** Le trapèze sous la droite, entre $(0 \,; 1)$ et $(4 \,; 9)$.
+- **Lecture.** Les deux bases verticales mesurent 1 et 9 ; la largeur vaut 4.
+- **Interprétation.** Pour une droite, la géométrie suffit ; l'intégrale donne le même résultat et marchera aussi pour une courbe.
+
+## Exercice 2 — Primitives et aires
+
+**Difficulté : 2/5**
 
 1. Trouver une primitive de $f(x) = x^3$, de $g(t) = e^{-0{,}5\,t}$ et de $h(t) = 4\cos t$.
 2. Calculer $\displaystyle\int_0^2 x^3\,\mathrm{d}x$, $\displaystyle\int_0^2 e^{-0{,}5\,t}\,\mathrm{d}t$ et $\displaystyle\int_0^{\pi/2} 4\cos t\,\mathrm{d}t$.
@@ -702,7 +767,9 @@ print("∫ 4 cos t de 0 à π/2 ≈", round(midpoint_sum(four_cos, 0, pi / 2), 3
 - **Panneau 3.** Sous l'arche de $4\cos t$, l'aire vaut exactement 4, soit environ 64 % du rectangle $(\pi/2) \times 4 \approx 6{,}28$.
 - **Interprétation.** Chaque aire se compare au rectangle qui encadre la courbe : elle en est une fraction.
 
-## Exercice 2 — Navette qui dépasse puis recule
+## Exercice 3 — Navette qui dépasse puis recule
+
+**Difficulté : 3/5**
 
 La navette d'un magasin automatique va vers un emplacement, le dépasse, puis revient. Sa vitesse est $v(t) = 30 - 10\,t$ (m/min) pendant 5 min.
 
@@ -780,7 +847,157 @@ print(f"distance ≈ {distance:.1f} m")
 - **Panneau 2.** La position monte jusqu'à 45 m, avec une tangente horizontale en $t = 3$ (vitesse nulle), puis redescend à 25 m.
 - **Interprétation.** La distance parcourue additionne la montée et la descente : $45 + 20 = 65$ m.
 
-## Exercice 3 — Énergie d'un cycle de presse (exercice pivot : bilan énergétique)
+## Exercice 4 — Aire d'une plaque découpée au laser
+
+**Difficulté : 3/5**
+
+Une plaque est découpée entre la parabole $y = 4x - x^2$ et la droite $y = x$ (en dm). La tôle pèse 8 kg/m².
+
+1. Trouver les points d'intersection des deux courbes.
+2. Montrer que la parabole est au-dessus de la droite entre ces points.
+3. Calculer l'aire de la plaque, puis sa masse.
+
+**Solution**
+
+1. **Intersections.** $4x - x^2 = x$ équivaut à $x\,(3 - x) = 0$ : $x = 0$ ou $x = 3$, d'où les points $(0 \,; 0)$ et $(3 \,; 3)$.
+
+2. **Position.** $(4x - x^2) - x = x\,(3 - x)$ est positif sur $[0 \,; 3]$, produit de deux facteurs positifs.
+
+3. **Aire.**
+
+   $$\mathcal{A} = \int_0^3 (3x - x^2)\,\mathrm{d}x = \left[\frac{3x^2}{2} - \frac{x^3}{3}\right]_0^3 = \frac{27}{2} - 9 = 4{,}5 \text{ dm}^2$$
+
+   Soit $0{,}045$ m², et une masse de $8 \times 0{,}045 = 0{,}36$ kg.
+
+::: demonstration
+
+**Données.** $f(x) = 4x - x^2$, $g(x) = x$ ; tôle de 8 kg/m².
+
+**On cherche.** Les intersections, la position relative, l'aire entre les courbes et la masse.
+
+**Raisonnement.** Démonstration directe : on étudie le signe de $f - g$, puis on intègre $f - g$ entre les intersections.
+
+**Étape 1.** On résout $f(x) = g(x)$ : $4x - x^2 - x = 0$, soit $x\,(3 - x) = 0$. Un produit est nul si et seulement si l'un des facteurs est nul : $x = 0$ ou $x = 3$.
+
+**Étape 2.** Pour $0 \le x \le 3$, on a $x \ge 0$ et $3 - x \ge 0$ ; donc $f(x) - g(x) = x\,(3 - x) \ge 0$ : la parabole est au-dessus.
+
+**Étape 3.** L'aire entre deux courbes est l'intégrale de « haut moins bas ». Une primitive de $3x - x^2$ est $\frac{3x^2}{2} - \frac{x^3}{3}$ :
+
+$$\mathcal{A} = \left(\frac{27}{2} - 9\right) - 0 = 4{,}5$$
+
+**Étape 4.** 1 dm² vaut $0{,}01$ m², donc $\mathcal{A} = 0{,}045$ m², et la masse vaut $8 \times 0{,}045 = 0{,}36$ kg.
+
+**Conclusion.** Les courbes se coupent en $(0 \,; 0)$ et $(3 \,; 3)$ ; la plaque mesure 4,5 dm² et pèse 0,36 kg.
+
+:::
+
+```python run
+LOWER, UPPER = 0, 3
+SHEET_DENSITY = 8  # kg/m²
+DM2_PER_M2 = 100
+RECTANGLE_COUNT = 1000
+
+
+def gap(x):
+    return (4 * x - x**2) - x
+
+
+width = (UPPER - LOWER) / RECTANGLE_COUNT
+area = sum(gap(LOWER + (i + 0.5) * width) for i in range(RECTANGLE_COUNT)) * width
+print(f"aire ≈ {area:.4f} dm² ; masse ≈ {SHEET_DENSITY * area / DM2_PER_M2:.3f} kg")
+```
+
+![La parabole y = 4x − x² et la droite y = x pour x de 0 à 4 dm ; elles se coupent en (0 ; 0) et (3 ; 3) ; l'aire entre elles vaut 4,5 dm²](img/integ-plaque.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue et droite orange.** Elles se croisent en $(0 \,; 0)$ et $(3 \,; 3)$, bords de la plaque.
+- **Aire bleue.** Entre ces points, la parabole est au-dessus : on intègre « haut moins bas ».
+- **Interprétation.** Au-delà de 3, la droite repasse au-dessus : intégrer jusqu'à 4 sans regarder le signe donnerait une aire fausse.
+
+## Exercice 5 — Volume pompé par une pompe doseuse
+
+**Difficulté : 4/5**
+
+Au démarrage, le débit d'une pompe doseuse vaut $Q(t) = 6\,t\,e^{-t/2}$ (L/min, $t$ en min). Le bac à remplir contient 15 L.
+
+1. Avec une intégration par parties, montrer que $\displaystyle\int_0^4 t\,e^{-t/2}\,\mathrm{d}t = 4 - 12\,e^{-2}$.
+2. En déduire le volume pompé en 4 min et le débit moyen.
+3. Le bac est-il plein au bout de 4 min ?
+
+**Solution**
+
+1. **Par parties**, avec $u = t$, $u' = 1$, $v' = e^{-t/2}$ et $v = -2\,e^{-t/2}$ :
+
+   $$\int_0^4 t\,e^{-t/2}\,\mathrm{d}t = \Big[-2t\,e^{-t/2}\Big]_0^4 + 2\int_0^4 e^{-t/2}\,\mathrm{d}t = -8\,e^{-2} + 4\,(1 - e^{-2}) = 4 - 12\,e^{-2}$$
+
+2. **Volume et moyenne.**
+
+   $$V = 6\,(4 - 12\,e^{-2}) = 24 - 72\,e^{-2} \approx 14{,}26 \text{ L}$$
+
+   Le débit moyen vaut $14{,}26 / 4 \approx 3{,}56$ L/min.
+
+3. **Non** : il manque environ 0,74 L.
+
+::: demonstration
+
+**Données.** $Q(t) = 6\,t\,e^{-t/2}$ sur $[0 \,; 4]$ ; bac de 15 L.
+
+**On cherche.** $\displaystyle\int_0^4 t\,e^{-t/2}\,\mathrm{d}t$, le volume $V = \displaystyle\int_0^4 Q(t)\,\mathrm{d}t$, le débit moyen, puis la comparaison avec 15 L.
+
+**Raisonnement.** Démonstration directe : intégration par parties, linéarité, puis définition de la valeur moyenne.
+
+**Étape 1.** On pose $u(t) = t$ et $v'(t) = e^{-t/2}$ ; alors $u'(t) = 1$ et $v(t) = -2\,e^{-t/2}$, car la dérivée de $-2\,e^{-t/2}$ est $e^{-t/2}$. La formule $\displaystyle\int_a^b u\,v' = \big[u\,v\big]_a^b - \int_a^b u'\,v$ donne :
+
+$$\int_0^4 t\,e^{-t/2}\,\mathrm{d}t = -8\,e^{-2} + 2\int_0^4 e^{-t/2}\,\mathrm{d}t$$
+
+**Étape 2.** Une primitive de $e^{-t/2}$ est $-2\,e^{-t/2}$ ; l'intégrale restante vaut $2\,(1 - e^{-2})$. On regroupe :
+
+$$\int_0^4 t\,e^{-t/2}\,\mathrm{d}t = -8\,e^{-2} + 4 - 4\,e^{-2} = 4 - 12\,e^{-2}$$
+
+**Étape 3.** Par linéarité, $V = 6\,(4 - 12\,e^{-2}) = 24 - 72\,e^{-2} \approx 14{,}256$.
+
+**Étape 4.** Le débit moyen est l'intégrale divisée par la durée :
+
+$$\bar{Q} = \frac{24 - 72\,e^{-2}}{4} \approx 3{,}564$$
+
+**Conclusion.** En 4 min, la pompe débite $24 - 72\,e^{-2} \approx 14{,}26$ L, soit 3,56 L/min en moyenne : le bac de 15 L n'est pas plein.
+
+:::
+
+```python run
+from math import exp
+
+AMPLITUDE = 6  # L/min par minute
+DECAY = 0.5  # par minute
+DURATION = 4  # min
+TANK = 15  # L
+RECTANGLE_COUNT = 10_000
+
+
+def flow(time):
+    return AMPLITUDE * time * exp(-DECAY * time)
+
+
+width = DURATION / RECTANGLE_COUNT
+volume = sum(flow((i + 0.5) * width) for i in range(RECTANGLE_COUNT)) * width
+exact = 24 - 72 * exp(-2)
+print(f"volume ≈ {volume:.3f} L ; formule {exact:.3f} L ; débit moyen {exact / DURATION:.3f} L/min")
+print(f"manque pour remplir le bac : {TANK - exact:.2f} L")
+```
+
+![Le débit Q(t) = 6t e^(−t/2), en L/min, pour t de 0 à 6 min : maximum 12/e ≈ 4,41 en t = 2 ; l'aire de 0 à 4 min est le volume pompé, 14,26 L ; la ligne du débit moyen est à 3,56 L/min](img/integ-pompe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Le débit monte jusqu'à 4,41 L/min à $t = 2$ min, puis décroît.
+- **Aire bleue.** Le volume pompé en 4 min : 14,26 L.
+- **Ligne orange.** Le rectangle de hauteur 3,56 L/min sur 4 min a la même aire : c'est le débit moyen.
+- **Interprétation.** Même au débit maximal, il faudrait 3,4 min pour 15 L ; avec la montée et la descente, 4 min ne suffisent pas.
+
+## Exercice 6 — Énergie d'un cycle de presse
+
+**Difficulté : 4/5**
 
 **Énoncé.** La puissance absorbée par une presse pendant un cycle de 8 s suit $P(t) = 15\,e^{-t/2}$ (kW, $t$ en s) : un pic au démarrage, puis une décroissance.
 
@@ -886,6 +1103,111 @@ print(f"gain : {yearly_kwh:.0f} kWh, soit {yearly_euros:.0f} € par an")
 
 **Décision : on choisit la servo-presse, qui économise environ 2 600 kWh et 394 € par an malgré son pic de puissance plus élevé (à vérifier : l'abonnement électrique doit accepter le pic de 20 kW).**
 
+## Exercice 7 — Arrêter un chariot sur une butée à ressort (exercice pivot : sécurité d'un convoyeur)
+
+**Difficulté : 5/5**
+
+En bout de convoyeur, un chariot de 200 kg peut arriver à 1,5 m/s sur une butée à ressort progressif. Quand la butée est écrasée de $x$ mètres, elle repousse le chariot avec la force
+
+$$F(x) = 2\,000\,x + 6\,000\,x^2 \qquad (\text{N})$$
+
+La butée peut s'écraser de 0,40 m au plus, et la décélération du chariot ne doit pas dépasser 9,81 m/s² (1 g).
+
+![Chariot de 200 kg arrivant à 1,5 m/s sur une butée à ressort progressif ; x est l'écrasement de la butée, 0,40 m au plus avant la fin de course](img/integ-butee.svg)
+
+1. Expliquer pourquoi le travail de la force de la butée, pour un écrasement $d$, vaut $W(d) = \displaystyle\int_0^d F(x)\,\mathrm{d}x$. Calculer $W(d)$.
+2. Avec le théorème de l'énergie cinétique, montrer que le chariot s'arrête pour l'écrasement $d$ tel que $W(d) = 225$ J.
+3. Montrer que cette équation a une seule solution, comprise entre 0,36 et 0,37 m.
+4. La butée convient-elle ?
+
+**Rappel.** Une force constante $F$ qui agit le long d'un déplacement $\ell$, dans le sens de ce déplacement, fournit le travail $W = F \times \ell$ (voir le cours [Travail d'une force et énergie potentielle de pesanteur](../../physique/fil-3-energie-puissance/travail-energie.md)). La variation de l'énergie cinétique $E_c = \frac{1}{2}\,m\,v^2$ est égale à la somme des travaux des forces (voir le cours [Énergie cinétique, énergie mécanique et conservation](../../physique/fil-3-energie-puissance/energie-cinetique-potentielle.md)).
+
+**Solution**
+
+1. **Force variable.** Sur un petit écrasement $\mathrm{d}x$, la force change peu : elle fournit $F(x)\,\mathrm{d}x$. En additionnant ces tranches, on obtient l'aire sous la courbe de $F$, donc une intégrale :
+
+   $$W(d) = \Big[1\,000\,x^2 + 2\,000\,x^3\Big]_0^d = 1\,000\,d^2 + 2\,000\,d^3$$
+
+2. **Énergie cinétique.** Au contact :
+
+   $$E_c = \frac{1}{2} \times 200 \times 1{,}5^2 = 225 \text{ J}$$
+
+   À l'arrêt, $E_c = 0$. La butée freine, son travail est résistant : $0 - 225 = -W(d)$, d'où $W(d) = 225$.
+
+3. **Solution unique.** $W$ est strictement croissante sur $[0 \,; 0{,}4]$, avec $W(0{,}36) \approx 222{,}9$ et $W(0{,}37) \approx 238{,}2$. Par le théorème des valeurs intermédiaires, l'équation a une seule solution $d$, et une dichotomie donne $d \approx 0{,}361$ m.
+
+4. **Vérifications.** $d \approx 0{,}361$ m < 0,40 m. La force maximale vaut $F(d) \approx 1\,506$ N, donc la décélération maximale vaut $1\,506 / 200 \approx 7{,}5$ m/s² < 9,81 m/s². **La butée convient.**
+
+::: demonstration
+
+**Données.** $m = 200$ kg ; $v_0 = 1{,}5$ m/s ; $F(x) = 2\,000\,x + 6\,000\,x^2$ ; écrasement au plus 0,40 m ; décélération au plus 9,81 m/s².
+
+**On cherche.** $W(d)$, l'équation de l'arrêt, sa solution, puis la vérification des deux limites.
+
+**Raisonnement.** Démonstration directe : travail d'une force variable comme intégrale, théorème de l'énergie cinétique, puis théorème des valeurs intermédiaires pour une fonction strictement croissante.
+
+**Étape 1.** On découpe $[0 \,; d]$ en petits écrasements ; sur chacun, la force est presque constante et fournit $F(x) \times \mathrm{d}x$. La somme de ces travaux tend vers l'aire sous $F$, donc $W(d) = \displaystyle\int_0^d F(x)\,\mathrm{d}x$. Une primitive de $F$ est $1\,000\,x^2 + 2\,000\,x^3$, qui vaut 0 en 0 :
+
+$$W(d) = 1\,000\,d^2 + 2\,000\,d^3$$
+
+**Étape 2.** L'énergie cinétique initiale vaut :
+
+$$E_c = \frac{1}{2} \times 200 \times 2{,}25 = 225 \text{ J}$$
+
+Le poids et la réaction du rail ne travaillent pas (déplacement horizontal) ; la force de la butée s'oppose au déplacement, son travail vaut $-W(d)$. Le théorème de l'énergie cinétique donne $0 - 225 = -W(d)$, soit $W(d) = 225$.
+
+**Étape 3.** Pour $d > 0$, $W'(d) = F(d) > 0$ : $W$ est continue et strictement croissante sur $[0 \,; 0{,}4]$. Or $W(0{,}36) = 129{,}6 + 93{,}312 = 222{,}912$ et $W(0{,}37) = 136{,}9 + 101{,}306 = 238{,}206$ ; 225 est entre les deux. Par le théorème des valeurs intermédiaires, il existe un unique $d$ dans $]0{,}36 \,; 0{,}37[$ tel que $W(d) = 225$.
+
+**Étape 4.** La dichotomie donne $d \approx 0{,}3614$. Comme $F$ est croissante, la force est maximale en fin d'écrasement : $F(d) \approx 1\,506$ N. La décélération maximale vaut :
+
+$$a_{\max} = \frac{F(d)}{m} \approx \frac{1\,506}{200} \approx 7{,}53 \text{ m/s}^2$$
+
+**Conclusion.** $W(d) = 1\,000\,d^2 + 2\,000\,d^3$ ; le chariot s'arrête après $d \approx 0{,}361$ m d'écrasement, sous les 0,40 m disponibles, avec une décélération d'au plus 7,5 m/s², sous 1 g : la butée convient.
+
+:::
+
+```python run
+MASS = 200  # kg
+SPEED = 1.5  # m/s
+MAX_TRAVEL = 0.40  # m
+MAX_DECELERATION = 9.81  # m/s²
+PRECISION = 1e-6  # m
+
+
+def force(x):
+    return 2000 * x + 6000 * x**2
+
+
+def work(x):
+    return 1000 * x**2 + 2000 * x**3
+
+
+kinetic_energy = MASS * SPEED**2 / 2
+low, high = 0.36, 0.37
+while high - low > PRECISION:
+    middle = (low + high) / 2
+    if work(middle) < kinetic_energy:
+        low = middle
+    else:
+        high = middle
+stop = (low + high) / 2
+print(f"Ec = {kinetic_energy:.0f} J ; W(0,36) = {work(0.36):.3f} ; W(0,37) = {work(0.37):.3f}")
+print(f"arrêt à d = {stop:.4f} m (course {MAX_TRAVEL} m)")
+print(f"force maximale {force(stop):.0f} N ; décélération {force(stop) / MASS:.2f} m/s² (limite {MAX_DECELERATION})")
+```
+
+![La force de la butée F(x) = 2 000x + 6 000x², en N, pour x de 0 à 0,4 m ; l'aire sous la courbe de 0 à d ≈ 0,361 m vaut 225 J ; F(d) ≈ 1 506 N ; la fin de course est à 0,40 m](img/integ-butee-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La force croît de plus en plus vite : c'est le ressort « progressif ».
+- **Aire bleue.** Le travail de la butée : elle atteint 225 J, toute l'énergie du chariot, en $d \approx 0{,}361$ m.
+- **Point violet.** $(0{,}361 \,; 1\,506)$ : la force la plus grande, qui donne la décélération maximale.
+- **Ligne rouge.** La fin de course, à 0,40 m.
+- **Interprétation.** L'aire grossit de plus en plus vite en fin d'écrasement : les derniers centimètres absorbent beaucoup d'énergie, et il reste ici 4 cm de marge.
+
+**Décision : la butée convient (0,361 m d'écrasement pour 0,40 m, 7,5 m/s² pour 9,81 m/s²) ; si la vitesse d'arrivée pouvait dépasser 1,5 m/s, il faudrait refaire le calcul, car la marge de course n'est que de 4 cm.**
+
 # Ce qu'il faut retenir
 
 - L'intégrale est l'aire sous la courbe, limite des sommes de rectangles ; on la calcule avec une primitive :
@@ -902,12 +1224,15 @@ print(f"gain : {yearly_kwh:.0f} kWh, soit {yearly_euros:.0f} € par an")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer une intégrale | primitive, puis $F(b) - F(a)$ | Exemple travaillé |
-| Intégrer une puissance, une exponentielle | $\frac{x^{n+1}}{n+1}$, $\frac{e^{kt}}{k}$ | Exercice 1 |
+| Calculer une intégrale | primitive, puis $F(b) - F(a)$ | Exemple travaillé, exercice 1 |
+| Intégrer une puissance, une exponentielle | $\frac{x^{n+1}}{n+1}$, $\frac{e^{kt}}{k}$ | Exercice 2 |
 | Approcher une intégrale numériquement | somme de rectangles au milieu | Exemple travaillé |
-| Distance à partir d'une vitesse | $\int \lvert v \rvert$, découpé aux arrêts | Exercice 2 |
-| Énergie à partir d'une puissance | $W = \int P\,\mathrm{d}t$ | Exercice 3 |
-| Valeur moyenne | $\mu = \frac{1}{b-a}\int_a^b f$ | Les formules, exercice 3 |
+| Distance à partir d'une vitesse | $\int \lvert v \rvert$, découpé aux arrêts | Exercice 3 |
+| Aire entre deux courbes | $\int_a^b (f - g)$, avec $f \ge g$ entre les intersections | Exercice 4 |
+| Intégrer un produit $t\,e^{kt}$ | par parties : $\int u\,v' = \big[u\,v\big] - \int u'\,v$ | Exercice 5 |
+| Énergie à partir d'une puissance | $W = \int P\,\mathrm{d}t$ | Exercice 6 |
+| Valeur moyenne | $\mu = \frac{1}{b-a}\int_a^b f$ | Les formules, exercices 5 et 6 |
+| Travail d'une force variable | $W = \int_0^d F(x)\,\mathrm{d}x$, puis théorème de l'énergie cinétique | Exercice 7 |
 
 # Ressources et liens
 

@@ -36,6 +36,8 @@ _tracks = mock.patch.object(cf, 'TRACK_FOLDERS', [])
 _track_pages = mock.patch.object(cf, 'TRACK_PAGES', [])
 #: The formulas need their demonstration only in the tests that enrol the course themselves (TestFormulaProofs).
 _formula_proofs = mock.patch.object(cf, 'FORMULA_PROOF_FOLDERS', [])
+#: The fake chapters keep 3 exercises: the 7 difficulty levels are tested in test_exercise_levels.py.
+_exercise_levels = mock.patch.object(cf, 'EXERCISE_LEVEL_FOLDERS', [])
 
 
 def setUpModule() -> None:
@@ -43,9 +45,11 @@ def setUpModule() -> None:
     _tracks.start()
     _track_pages.start()
     _formula_proofs.start()
+    _exercise_levels.start()
 
 
 def tearDownModule() -> None:
+    _exercise_levels.stop()
     _formula_proofs.stop()
     _track_pages.stop()
     _tracks.stop()
