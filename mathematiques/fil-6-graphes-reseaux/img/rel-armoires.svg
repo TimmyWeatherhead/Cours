@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : 1. six armoires A1 à A6 reliées deux à deux, graphe complet de 15 câbles à 150 € posés. 2. Les mêmes six armoires reliées en étoile à un commutateur S à 900 € : 6 câbles, degré de S égal à 6, degré de chaque armoire égal à 1</title>
+<rect x="1" y="1" width="898" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="245.8" y1="92.0" x2="325.5" y2="138.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="237.0" y1="100.8" x2="334.2" y2="269.2" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="225.0" y1="104.0" x2="225.0" y2="336.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="213.0" y1="100.8" x2="115.8" y2="269.2" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="204.2" y1="92.0" x2="124.5" y2="138.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="346.2" y1="174.0" x2="346.2" y2="266.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="334.2" y1="170.8" x2="237.0" y2="339.2" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="325.5" y1="162.0" x2="124.5" y2="278.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="322.2" y1="150.0" x2="127.8" y2="150.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="325.5" y1="302.0" x2="245.8" y2="348.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="322.2" y1="290.0" x2="127.8" y2="290.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="325.5" y1="278.0" x2="124.5" y2="162.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="204.2" y1="348.0" x2="124.5" y2="302.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="213.0" y1="339.2" x2="115.8" y2="170.8" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="103.8" y1="266.0" x2="103.8" y2="174.0" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="675.0" y1="192.0" x2="675.0" y2="104.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="699.2" y1="206.0" x2="775.5" y2="162.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="699.2" y1="234.0" x2="775.5" y2="278.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="675.0" y1="248.0" x2="675.0" y2="336.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="650.8" y1="234.0" x2="574.5" y2="278.0" stroke="#ea580c" stroke-width="3"/>
+<line x1="650.8" y1="206.0" x2="574.5" y2="162.0" stroke="#ea580c" stroke-width="3"/>
+<circle cx="225.0" cy="80.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="85.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A1</text>
+<circle cx="346.2" cy="150.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="346.2" y="155.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A2</text>
+<circle cx="346.2" cy="290.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="346.2" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A3</text>
+<circle cx="225.0" cy="360.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="365.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A4</text>
+<circle cx="103.8" cy="290.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="103.8" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A5</text>
+<circle cx="103.8" cy="150.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="103.8" y="155.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A6</text>
+<circle cx="675.0" cy="80.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="85.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A1</text>
+<circle cx="796.2" cy="150.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="796.2" y="155.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A2</text>
+<circle cx="796.2" cy="290.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="796.2" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A3</text>
+<circle cx="675.0" cy="360.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="365.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A4</text>
+<circle cx="553.8" cy="290.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="553.8" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A5</text>
+<circle cx="553.8" cy="150.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="553.8" y="155.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A6</text>
+<circle cx="675.0" cy="220.0" r="28" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="225.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">S</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="36.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Graphe complet</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="36.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Étoile autour d&#x27;un commutateur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="404.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">câble posé : 150 €</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="404.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">commutateur S : 900 €</text>
+</svg>

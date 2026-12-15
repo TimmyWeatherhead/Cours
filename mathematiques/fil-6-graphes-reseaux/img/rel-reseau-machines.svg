@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : réseau de 4 machines ; câbles A-B, A-C, B-C, C-D ; degrés A 2, B 2, C 3, D 1 ; somme 8 = 2 × 4 câbles ; le câble C-D est le seul vers D</title>
+<rect x="1" y="1" width="818" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="200.0" y1="134.0" x2="200.0" y2="246.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="222.6" y1="118.2" x2="397.4" y2="181.8" stroke="#2563eb" stroke-width="3"/>
+<line x1="222.6" y1="261.8" x2="397.4" y2="198.2" stroke="#2563eb" stroke-width="3"/>
+<line x1="444.0" y1="190.0" x2="606.0" y2="190.0" stroke="#ea580c" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="525.0" y="220.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">seul câble vers D</text>
+<circle cx="200.0" cy="110.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="76.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">degré 2</text>
+<circle cx="200.0" cy="270.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="275.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="312.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">degré 2</text>
+<circle cx="420.0" cy="190.0" r="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="195.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="156.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">degré 3</text>
+<circle cx="630.0" cy="190.0" r="24" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="195.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="156.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">degré 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="36.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le réseau des quatre machines</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="335.0" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">somme des degrés : 2 + 2 + 3 + 1 = 8 = 2 × 4 câbles</text>
+</svg>

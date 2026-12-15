@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : 7 robots R1 à R7 placés en cercle ; chacun relié à ses 2 voisins immédiats (7 liaisons bleues) et aux 2 robots situés deux places plus loin (7 liaisons violettes) ; chaque robot a le degré 4 ; total 7 × 4 / 2 = 14 liaisons</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="431.6" y1="90.4" x2="513.5" y2="129.8" stroke="#2563eb" stroke-width="3"/>
+<line x1="425.0" y1="98.8" x2="551.0" y2="256.8" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="540.4" y1="163.6" x2="560.6" y2="252.2" stroke="#2563eb" stroke-width="3"/>
+<line x1="529.8" y1="163.6" x2="484.8" y2="360.8" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="551.0" y1="294.4" x2="494.4" y2="365.4" stroke="#2563eb" stroke-width="3"/>
+<line x1="544.4" y1="286.0" x2="362.2" y2="373.7" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="455.4" y1="384.2" x2="364.6" y2="384.2" stroke="#2563eb" stroke-width="3"/>
+<line x1="457.8" y1="373.7" x2="275.6" y2="286.0" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="325.6" y1="365.4" x2="269.0" y2="294.4" stroke="#2563eb" stroke-width="3"/>
+<line x1="335.2" y1="360.8" x2="290.2" y2="163.6" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="259.4" y1="252.2" x2="279.6" y2="163.6" stroke="#2563eb" stroke-width="3"/>
+<line x1="269.0" y1="256.8" x2="395.0" y2="98.8" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="306.5" y1="129.8" x2="388.4" y2="90.4" stroke="#2563eb" stroke-width="3"/>
+<line x1="308.9" y1="140.2" x2="511.1" y2="140.2" stroke="#7c3aed" stroke-width="2.5"/>
+<circle cx="410.0" cy="80.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="85.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">R1</text>
+<circle cx="535.1" cy="140.2" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="535.1" y="145.2" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">R2</text>
+<circle cx="566.0" cy="275.6" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="566.0" y="280.6" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">R3</text>
+<circle cx="479.4" cy="384.2" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="479.4" y="389.2" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">R4</text>
+<circle cx="340.6" cy="384.2" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.6" y="389.2" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">R5</text>
+<circle cx="254.0" cy="275.6" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="254.0" y="280.6" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">R6</text>
+<circle cx="284.9" cy="140.2" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="284.9" y="145.2" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">R7</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Sept robots, quatre liaisons chacun</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="400.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">bleu : voisin immédiat</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="424.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">violet : deux places plus loin</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="412.0" font-size="14" fill="#374151" text-anchor="end" font-weight="bold">7 × 4 / 2 = 14 liaisons</text>
+</svg>
