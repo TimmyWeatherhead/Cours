@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 410" width="820" height="410" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : carré A-B, B-C, C-D, D-A et poste E relié à C ; de A à C, deux plus courts chemins, par B ou par D (vert et orange) ; intermédiarités A 0,5, B 1, C 3,5, D 1, E 0 ; somme 6</title>
+<rect x="1" y="1" width="818" height="408" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="200.5" y1="197.5" x2="339.5" y2="112.5" stroke="#059669" stroke-width="4"/>
+<line x1="380.5" y1="112.5" x2="519.5" y2="197.5" stroke="#059669" stroke-width="4"/>
+<line x1="200.5" y1="222.5" x2="339.5" y2="307.5" stroke="#ea580c" stroke-width="4" stroke-dasharray="9 6"/>
+<line x1="380.5" y1="307.5" x2="519.5" y2="222.5" stroke="#ea580c" stroke-width="4" stroke-dasharray="9 6"/>
+<line x1="564.0" y1="210.0" x2="696.0" y2="210.0" stroke="#1f2937" stroke-width="3"/>
+<circle cx="180.0" cy="210.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180.0" y="215.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180.0" y="176.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">B = 0,5</text>
+<circle cx="360.0" cy="100.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="105.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="66.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">B = 1</text>
+<circle cx="540.0" cy="210.0" r="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="215.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="176.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">B = 3,5</text>
+<circle cx="360.0" cy="320.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="325.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="364.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">B = 1</text>
+<circle cx="720.0" cy="210.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="215.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="176.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">B = 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Intermédiarité avec deux plus courts chemins</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="396.0" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">de A à C : 2 chemins, chacun compte pour 1/2</text>
+</svg>

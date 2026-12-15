@@ -103,7 +103,7 @@ L'**intermédiarité** regarde si le sommet est un passage.
 ::: niveau Seconde
 Les moteurs de recherche ont rendu célèbre une quatrième mesure, pour des pages reliées par des liens à sens unique. Un lecteur arrive sur une page, puis clique au hasard sur un des liens de cette page, et ainsi de suite. Au bout d'un long moment, la part du temps passée sur chaque page est son **PageRank**.
 
-Exemple avec les trois fiches de l'exercice 2 : F1 renvoie vers F2 et F3, F2 vers F3, F3 vers F1. Un lecteur sur F1 choisit F2 ou F3 avec la même chance : la probabilité d'aller sur F2 sachant qu'il est sur F1 vaut $P_{F1}(F2) = \frac{1}{2}$. Sur F2 ou F3, il suit l'unique lien.
+Exemple avec les trois fiches de l'exercice 3 : F1 renvoie vers F2 et F3, F2 vers F3, F3 vers F1. Un lecteur sur F1 choisit F2 ou F3 avec la même chance : la probabilité d'aller sur F2 sachant qu'il est sur F1 vaut $P_{F1}(F2) = \frac{1}{2}$. Sur F2 ou F3, il suit l'unique lien.
 
 Imaginons 1 000 lecteurs : 400 sur F1, 200 sur F2 et 400 sur F3. Chacun clique une fois :
 
@@ -119,7 +119,7 @@ En Terminale, dans l'option mathématiques expertes, on rangera ces probabilité
 ::: niveau Première
 Les moteurs de recherche ont rendu célèbre une quatrième mesure, pour des pages reliées par des liens à sens unique. Un lecteur arrive sur une page, puis clique au hasard sur un des liens de cette page, et ainsi de suite. Au bout d'un long moment, la part du temps passée sur chaque page est son **PageRank**.
 
-Exemple avec les trois fiches de l'exercice 2 : F1 renvoie vers F2 et F3, F2 vers F3, F3 vers F1. Chaque clic est une épreuve, décrite par un arbre pondéré : $P_{F1}(F2) = P_{F1}(F3) = \frac{1}{2}$, $P_{F2}(F3) = 1$ et $P_{F3}(F1) = 1$.
+Exemple avec les trois fiches de l'exercice 3 : F1 renvoie vers F2 et F3, F2 vers F3, F3 vers F1. Chaque clic est une épreuve, décrite par un arbre pondéré : $P_{F1}(F2) = P_{F1}(F3) = \frac{1}{2}$, $P_{F2}(F3) = 1$ et $P_{F3}(F1) = 1$.
 
 Le lecteur part d'une fiche choisie au hasard, chacune avec la probabilité $\frac{1}{3}$. Après un clic, la formule des probabilités totales donne pour F3 :
 
@@ -233,7 +233,7 @@ $$\pi = \frac{1 - d}{n} + d \, \pi \, P$$
 **Sur le schéma.**
 
 - **Dessin 1.** F1 a deux liens sortants : chacun a la probabilité $\frac{1}{2}$. F2 et F3 n'en ont qu'un : probabilité 1.
-- **Dessin 2.** Les parts de temps 0,4 ; 0,2 ; 0,4, calculées à l'exercice 2.
+- **Dessin 2.** Les parts de temps 0,4 ; 0,2 ; 0,4, calculées à l'exercice 3.
 - **Interprétation.** F2 ne reçoit que la moitié des visites de F1 : elle est deux fois moins lue que F1 et F3.
 
 | Symbole | Signification | Exemple à l'atelier |
@@ -330,7 +330,7 @@ for poste in "MABCDEK":
 
 # Pièges classiques
 
-> **Piège classique** : croire qu'un sommet de petit degré est sans importance. Dans l'exercice 3, la cellule X n'a pas plus de voisins que la machine A2, mais tous les trajets entre les deux îlots passent par elle.
+> **Piège classique** : croire qu'un sommet de petit degré est sans importance. Dans l'exercice 6, la cellule X n'a pas plus de voisins que la machine A2, mais tous les trajets entre les deux îlots passent par elle.
 
 > **Piège n°2** : compter deux fois une paire dans l'intermédiarité. La paire $\{s, t\}$ et la paire $\{t, s\}$ sont la même : on compte chaque paire une seule fois, sans le sommet $v$ lui-même.
 
@@ -340,7 +340,88 @@ for poste in "MABCDEK":
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le poste du milieu d'une ligne
+## Exercice 1 — Le poste au centre de l'étoile
+
+**Difficulté : 1/5**
+
+**Énoncé.** Cinq postes sont reliés par cinq liaisons : C–A, C–B, C–D, C–E et A–B.
+
+1. Calculer la centralité de degré $C_D$ de chaque poste.
+2. Calculer la proximité $C_P$ de C, de A et de D.
+3. Quel poste est le plus central ?
+
+**Solution**
+
+1. **Degrés.** Avec $n = 5$, on divise le degré par $n - 1 = 4$. C a 4 voisins : $C_D = 1$. A et B en ont 2 : $C_D = 0{,}5$. D et E en ont 1 : $C_D = 0{,}25$.
+2. **Proximités.** C est voisin de tous : somme des distances 4, $C_P = 4 / 4 = 1$. A : distances 1, 1, 2, 2, somme 6, $C_P = 4 / 6 \approx 0{,}67$. D : distances 1, 2, 2, 2, somme 7, $C_P = 4 / 7 \approx 0{,}57$.
+3. **Le plus central.** C a la plus grande valeur pour les deux mesures.
+
+::: demonstration
+
+**Données.** $n = 5$ sommets ; liaisons C–A, C–B, C–D, C–E, A–B.
+
+**On cherche.** $C_D$ et $C_P$ des postes.
+
+**Raisonnement.** Démonstration directe : on applique les deux formules du cours, avec les distances lues sur le graphe.
+
+**Étape 1, le degré de C.**
+
+$$C_D(C) = \frac{\deg(C)}{n - 1} = \frac{4}{4} = 1$$
+
+**Étape 2, les autres degrés.** $C_D(A) = C_D(B) = 2 / 4 = 0{,}5$ et $C_D(D) = C_D(E) = 1 / 4 = 0{,}25$.
+
+**Étape 3, la proximité de A.** A est à 1 de B et de C, à 2 de D et de E :
+
+$$C_P(A) = \frac{4}{1 + 1 + 2 + 2} = \frac{4}{6} \approx 0{,}67$$
+
+**Étape 4, la proximité de D.** D est à 1 de C, à 2 de A, B et E :
+
+$$C_P(D) = \frac{4}{1 + 2 + 2 + 2} = \frac{4}{7} \approx 0{,}57$$
+
+**Conclusion.** C a $C_D = 1$ et $C_P = 1$ : c'est le poste le plus central.
+
+:::
+
+```python run
+from collections import deque
+
+LIAISONS = [("C", "A"), ("C", "B"), ("C", "D"), ("C", "E"), ("A", "B")]
+
+voisins = {}
+for a, b in LIAISONS:
+    voisins.setdefault(a, []).append(b)
+    voisins.setdefault(b, []).append(a)
+n = len(voisins)
+
+
+def distances(depart):
+    d = {depart: 0}
+    file = deque([depart])
+    while file:
+        s = file.popleft()
+        for v in voisins[s]:
+            if v not in d:
+                d[v] = d[s] + 1
+                file.append(v)
+    return d
+
+for poste in sorted(voisins):
+    cd = len(voisins[poste]) / (n - 1)
+    cp = (n - 1) / sum(distances(poste).values())
+    print(f"{poste} : C_D = {cd:.2f} ; C_P = {cp:.2f}".replace(".", ","))
+```
+
+![Exercice 1 : cinq postes ; liaisons C-A, C-B, C-D, C-E, A-B ; centralité de degré C 1, A et B 0,5, D et E 0,25 ; proximité C 1, A et B 0,67, D et E 0,57](img/cen-etoile.svg)
+
+**Sur le graphe.**
+
+- **Poste violet.** C touche les 4 autres : ses deux centralités valent 1, le maximum.
+- **Postes du haut.** A et B ont une liaison de plus que D et E : leurs deux valeurs sont plus grandes.
+- **Interprétation.** Ici, degré et proximité donnent le même classement ; ce n'est pas toujours le cas.
+
+## Exercice 2 — Le poste du milieu d'une ligne
+
+**Difficulté : 2/5**
 
 Cinq postes sont en ligne : P1–P2, P2–P3, P3–P4 et P4–P5.
 
@@ -415,7 +496,7 @@ print(intermediarites(ligne))
 print(intermediarites(ligne + [("P2", "P4")]))
 ```
 
-![Exercice 1 : 1. Cinq postes en ligne P1 à P5 : intermédiarités 0, 3, 4, 3, 0 ; P3 est au milieu de 4 trajets. 2. Avec la liaison directe P2-P4 (violet) : P3 tombe à 0, P2 et P4 gardent 3](img/cen-graphe-ex1.svg)
+![Exercice 2 : 1. Cinq postes en ligne P1 à P5 : intermédiarités 0, 3, 4, 3, 0 ; P3 est au milieu de 4 trajets. 2. Avec la liaison directe P2-P4 (violet) : P3 tombe à 0, P2 et P4 gardent 3](img/cen-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -423,7 +504,9 @@ print(intermediarites(ligne + [("P2", "P4")]))
 - **Dessin 2.** La liaison violette contourne P3 : $B(P3) = 0$.
 - **Interprétation.** Un raccourci retire son rôle de passage au poste qu'il contourne.
 
-## Exercice 2 — Classer trois fiches techniques
+## Exercice 3 — Classer trois fiches techniques
+
+**Difficulté : 3/5**
 
 Un intranet de maintenance compte trois fiches. F1 renvoie vers F2 et F3, F2 renvoie vers F3, et F3 renvoie vers F1.
 
@@ -504,7 +587,7 @@ print("avec amortissement :", [round(x, 2) for x in pr])
 
 Avec l'amortissement $d = 0{,}85$, le programme donne $\pi \approx (0{,}39 \,;\, 0{,}21 \,;\, 0{,}40)$ : le classement ne change presque pas.
 
-![Exercice 2 : parts de F1 (bleu), F2 (violet) et F3 (orange) de l'étape 0 à l'étape 8 en partant de 1/3 partout ; elles oscillent puis se rapprochent de 0,4 ; 0,2 ; 0,4 (pointillés)](img/cen-graphe-ex2.svg)
+![Exercice 3 : parts de F1 (bleu), F2 (violet) et F3 (orange) de l'étape 0 à l'étape 8 en partant de 1/3 partout ; elles oscillent puis se rapprochent de 0,4 ; 0,2 ; 0,4 (pointillés)](img/cen-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -513,11 +596,200 @@ Avec l'amortissement $d = 0{,}85$, le programme donne $\pi \approx (0{,}39 \,;\,
 - **Courbe violette.** F2 oscille autour de 0,2.
 - **Interprétation.** Les oscillations s'amortissent : la suite $(\pi_n)$ se rapproche de la distribution invariante.
 
-## Exercice 3 — La cellule de transfert à protéger (exercice pivot : maintenance)
+## Exercice 4 — Deux plus courts chemins
+
+**Difficulté : 3/5**
+
+**Énoncé.** Quatre postes forment un carré : A–B, B–C, C–D et D–A. Un cinquième poste E est relié à C.
+
+1. Combien y a-t-il de plus courts chemins de A à C ? Et de A à E ?
+2. Calculer l'intermédiarité de chaque poste.
+3. Vérifier le résultat avec la somme des intermédiarités.
+
+**Solution**
+
+1. **Les chemins.** De A à C, il y a 2 chemins de longueur 2 : par B ou par D. De A à E, il y en a 2 aussi, de longueur 3 : A–B–C–E et A–D–C–E.
+2. **Les intermédiarités.** Une paire à deux chemins donne la moitié de 1 à chacun de leurs sommets intermédiaires.
+
+   - **A.** La paire {B, D} a deux chemins, l'un par A : $B(A) = 0{,}5$.
+   - **B et D.** {A, C} et {A, E} donnent 0,5 chacune : $B(B) = B(D) = 1$.
+   - **C.** {B, D} donne 0,5 ; {A, E}, {B, E} et {D, E} donnent 1 chacune : $B(C) = 3{,}5$.
+   - **E.** Il n'est sur aucun trajet : $B(E) = 0$.
+
+3. **Contrôle.** La somme vaut $0{,}5 + 1 + 3{,}5 + 1 + 0 = 6$. Les paires à distance 2 sont {A, C}, {B, D}, {B, E} et {D, E}, chacune apporte 1 ; la paire {A, E}, à distance 3, apporte 2 : $4 + 2 = 6$ ✓.
+
+::: demonstration
+
+**Données.** Arêtes A–B, B–C, C–D, D–A, C–E.
+
+**On cherche.** $B(v)$ pour chaque poste.
+
+**Raisonnement.** Démonstration directe : on applique $B(v) = \sum \sigma_{st}(v) / \sigma_{st}$ paire par paire, puis on contrôle avec $\sum B(v) = \sum \big(d(s, t) - 1\big)$.
+
+**Étape 1, les paires voisines.** A–B, B–C, C–D, D–A et C–E sont des arêtes : ces paires n'ont pas de sommet intermédiaire.
+
+**Étape 2, les paires à deux chemins.** Pour {A, C}, {B, D} et {A, E}, on a $\sigma_{st} = 2$. Chaque chemin pèse :
+
+$$\frac{1}{\sigma_{st}} = \frac{1}{2}$$
+
+**Étape 3, les paires à un chemin.** {B, E} passe par C seul, {D, E} aussi : chacune donne 1 à C.
+
+**Étape 4, l'intermédiarité de C.** C reçoit 0,5 de {B, D}, et 1 de chacune des paires {A, E}, {B, E}, {D, E}, car les deux chemins de {A, E} passent par C :
+
+$$B(C) = 0{,}5 + 1 + 1 + 1 = 3{,}5$$
+
+**Étape 5, le contrôle.** Les distances moins 1 donnent :
+
+$$\sum \big(d(s, t) - 1\big) = 4 \times 1 + 1 \times 2 = 6 = 0{,}5 + 1 + 3{,}5 + 1 + 0$$
+
+**Conclusion.** Les intermédiarités valent A 0,5, B 1, C 3,5, D 1 et E 0 ; C, seul passage vers E, est le poste le plus traversé.
+
+:::
+
+```python run
+from collections import deque
+from itertools import combinations
+
+ARETES = [("A", "B"), ("B", "C"), ("C", "D"), ("D", "A"), ("C", "E")]
+
+voisins = {}
+for a, b in ARETES:
+    voisins.setdefault(a, []).append(b)
+    voisins.setdefault(b, []).append(a)
+
+
+def comptage(depart):
+    """Distances et nombres de plus courts chemins depuis un sommet."""
+    d, sigma = {depart: 0}, {depart: 1}
+    file = deque([depart])
+    while file:
+        s = file.popleft()
+        for v in voisins[s]:
+            if v not in d:
+                d[v], sigma[v] = d[s] + 1, 0
+                file.append(v)
+            if d[v] == d[s] + 1:
+                sigma[v] += sigma[s]
+    return d, sigma
+
+info = {s: comptage(s) for s in voisins}
+inter = {v: 0.0 for v in voisins}
+controle = 0
+for s, t in combinations(sorted(voisins), 2):
+    d_st, sigma_st = info[s][0][t], info[s][1][t]
+    controle += d_st - 1
+    for v in voisins:
+        if v not in (s, t) and info[s][0][v] + info[v][0][t] == d_st:
+            inter[v] += info[s][1][v] * info[v][1][t] / sigma_st
+print({v: round(b, 2) for v, b in inter.items()})
+print(f"somme {sum(inter.values()):g} ; somme des d - 1 : {controle}")
+```
+
+![Exercice 4 : carré A-B, B-C, C-D, D-A et poste E relié à C ; de A à C, deux plus courts chemins, par B ou par D (vert et orange) ; intermédiarités A 0,5, B 1, C 3,5, D 1, E 0 ; somme 6](img/cen-carre.svg)
+
+**Sur le graphe.**
+
+- **Chemins vert et orange.** Les deux plus courts chemins de A à C : B et D se partagent la paire, 0,5 chacun.
+- **Poste violet.** C cumule 3,5 : tout trajet vers E passe par lui.
+- **Interprétation.** Un trajet partagé entre deux chemins compte pour moitié ; c'est ce qui donne des intermédiarités non entières.
+
+## Exercice 5 — Une fiche que personne ne cite
+
+**Difficulté : 4/5**
+
+**Énoncé.** On reprend les trois fiches de l'exercice 3 : F1 renvoie vers F2 et F3, F2 vers F3, F3 vers F1. Un technicien ajoute une fiche F4, qui renvoie vers F2 ; aucune fiche ne renvoie vers F4.
+
+1. Écrire la matrice de transition $P$ à 4 fiches.
+2. Sans amortissement, quelle est la distribution invariante ? Que vaut la part de F4 ?
+3. Avec l'amortissement $d = 0{,}85$, écrire les équations du PageRank. Les résoudre.
+4. Comparer les deux classements.
+
+**Solution**
+
+1. **La matrice.** Dans l'ordre F1, F2, F3, F4 :
+
+   $$P = \begin{pmatrix} 0 & 0{,}5 & 0{,}5 & 0 \\ 0 & 0 & 1 & 0 \\ 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \end{pmatrix}$$
+
+2. **Sans amortissement.** Aucun lien n'arrive sur F4 : la colonne 4 de $P$ est nulle, donc $\pi_4 = 0$. Les trois autres fiches retrouvent la distribution de l'exercice 3 : $\pi = (0{,}4 \,;\, 0{,}2 \,;\, 0{,}4 \,;\, 0)$.
+3. **Avec amortissement.** Chaque fiche reçoit d'abord $(1 - 0{,}85) / 4 = 0{,}0375$, puis 0,85 fois ce que lui envoient ses liens. On trouve $\pi \approx (0{,}360 \,;\, 0{,}223 \,;\, 0{,}380 \,;\, 0{,}0375)$.
+4. **Les classements.** F3 passe devant F1, et F2 gagne un peu grâce au lien de F4. F4 n'a que la part du saut au hasard, mais elle n'est plus nulle.
+
+::: demonstration
+
+**Données.** La matrice $P$ ci-dessus ; $n = 4$ ; $d = 0{,}85$.
+
+**On cherche.** La distribution $\pi$ qui vérifie $\pi = (1 - d)/n + d \, \pi P$.
+
+**Raisonnement.** Démonstration directe : on écrit une équation par fiche, on exprime $\pi_2$ et $\pi_3$ en fonction de $\pi_1$, puis on résout.
+
+**Étape 1, la part de F4.** Aucune colonne ne l'alimente :
+
+$$\pi_4 = \frac{1 - 0{,}85}{4} = 0{,}0375$$
+
+**Étape 2, les trois autres équations.** F2 reçoit la moitié de F1 et tout F4 ; F3 la moitié de F1 et tout F2 ; F1 tout F3 :
+
+$$\pi_2 = 0{,}0375 + 0{,}85\,(0{,}5\,\pi_1 + \pi_4) = 0{,}069375 + 0{,}425\,\pi_1$$
+
+On remplace $\pi_2$ dans l'équation de F3 :
+
+$$\pi_3 = 0{,}0375 + 0{,}85\,(0{,}5\,\pi_1 + \pi_2) \approx 0{,}09647 + 0{,}78625\,\pi_1$$
+
+**Étape 3, l'équation de F1.** On remplace $\pi_3$ dans $\pi_1 = 0{,}0375 + 0{,}85\,\pi_3$ :
+
+$$\pi_1 \approx 0{,}11950 + 0{,}66831\,\pi_1$$
+
+On regroupe les termes en $\pi_1$, puis on divise :
+
+$$\pi_1 \approx \frac{0{,}11950}{0{,}33169} \approx 0{,}360$$
+
+**Étape 4, les autres parts.** $\pi_2 \approx 0{,}069375 + 0{,}425 \times 0{,}360 \approx 0{,}223$ et $\pi_3 \approx 0{,}09647 + 0{,}78625 \times 0{,}360 \approx 0{,}380$.
+
+**Étape 5, le contrôle.** $0{,}360 + 0{,}223 + 0{,}380 + 0{,}0375 \approx 1$.
+
+**Conclusion.** Avec amortissement, $\pi \approx (0{,}360 \,;\, 0{,}223 \,;\, 0{,}380 \,;\, 0{,}0375)$ : F4 n'est plus à zéro, et son lien fait monter F2.
+
+:::
+
+```python run
+LIENS = {"F1": ["F2", "F3"], "F2": ["F3"], "F3": ["F1"], "F4": ["F2"]}
+AMORTISSEMENT = 0.85
+ETAPES = 200
+
+fiches = list(LIENS)
+n = len(fiches)
+
+
+def pagerank(d):
+    pi = {f: 1 / n for f in fiches}
+    for _ in range(ETAPES):
+        nouveau = {f: (1 - d) / n for f in fiches}
+        for source, cibles in LIENS.items():
+            for cible in cibles:
+                nouveau[cible] += d * pi[source] / len(cibles)
+        pi = nouveau
+    return pi
+
+pi = pagerank(AMORTISSEMENT)
+print("avec amortissement :", " ; ".join(f"{f} {v:.4f}".replace(".", ",") for f, v in pi.items()))
+print(f"somme : {sum(pi.values()):.4f}".replace(".", ","))
+```
+
+![Exercice 5 : 1. fiches F1 vers F2 et F3 (1/2 chacun), F2 vers F3, F3 vers F1, nouvelle fiche F4 vers F2 ; aucun lien vers F4. 2. PageRank avec amortissement 0,85 : F1 0,360 ; F2 0,223 ; F3 0,380 ; F4 0,0375](img/cen-fiches.svg)
+
+**Sur le graphe.**
+
+- **Flèche orange.** Le seul lien de F4 part vers F2 ; aucune flèche n'arrive sur F4.
+- **Barres bleues.** F3 dépasse F1, et F2 monte à 0,223 au lieu de 0,2.
+- **Barre orange.** F4 garde 0,0375, la part du saut au hasard.
+- **Interprétation.** Le facteur d'amortissement donne une petite part à chaque fiche, même à celle que personne ne cite.
+
+## Exercice 6 — La cellule de transfert à protéger
+
+**Difficulté : 4/5**
 
 Une usine a deux îlots. L'îlot d'usinage compte quatre machines, A1 à A4, et l'îlot d'assemblage trois, B1 à B3. Une cellule de transfert X, avec un robot, passe les pièces de l'un à l'autre.
 
-![Plan de l'usine de l'exercice 3 : îlot A d'usinage (A1 à A4), îlot B d'assemblage (B1 à B3) ; entre les deux, la cellule de transfert X, reliée à A2, A3, B1 et B2 par des convoyeurs](img/cen-usine.svg)
+![Plan de l'usine de l'exercice 6 : îlot A d'usinage (A1 à A4), îlot B d'assemblage (B1 à B3) ; entre les deux, la cellule de transfert X, reliée à A2, A3, B1 et B2 par des convoyeurs](img/cen-usine.svg)
 
 Les convoyeurs relient A1–A2, A1–A3, A2–A3, A1–A4, A2–A4, A2–X, A3–X, X–B1, X–B2, B1–B2, B1–B3 et B2–B3.
 
@@ -597,13 +869,137 @@ print("avant :", intermediarites(convoyeurs))
 print("avec A3-B2 :", intermediarites(convoyeurs + [("A3", "B2")]))
 ```
 
-![Exercice 3 : 1. Intermédiarité de chaque machine : X vaut 12, car les 4 × 3 = 12 trajets entre îlots passent tous par X ; A2 vaut 6,5. 2. Avec un convoyeur direct A3-B2 (violet), X tombe à environ 5,17, à égalité avec A3](img/cen-graphe-ex3.svg)
+![Exercice 6 : 1. Intermédiarité de chaque machine : X vaut 12, car les 4 × 3 = 12 trajets entre îlots passent tous par X ; A2 vaut 6,5. 2. Avec un convoyeur direct A3-B2 (violet), X tombe à environ 5,17, à égalité avec A3](img/cen-graphe-ex3.svg)
 
 **Sur le graphe.**
 
 - **Dessin 1.** X, en orange, porte 12 : le plus grand nombre du réseau.
 - **Dessin 2.** Le convoyeur violet A3–B2 fait passer l'intermédiarité de X à environ 5,17, autant que A3.
 - **Interprétation.** Doubler un passage obligé divise le risque : c'est l'autre réponse possible, à côté de la maintenance préventive de X.
+
+## Exercice 7 — Quel convoyeur doubler ? (exercice pivot : maintenance)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Sept postes d'une usine sont reliés par des convoyeurs : A–B, A–H, B–H, H–X, X–Y, Y–Z et Y–W. Les postes H, X et Y portent des aiguillages qui tombent parfois en panne. Quand l'un d'eux est en panne, tous les trajets qui passent par lui sont coupés jusqu'à la réparation.
+
+![Exercice 7 : sept postes reliés par des convoyeurs A-B, A-H, B-H, H-X, X-Y, Y-Z, Y-W ; probabilité de panne par mois : H 2 %, X 5 %, Y 3 % ; degrés H 3, X 2, Y 3](img/cen-convoyeurs.svg)
+
+Chaque mois, H tombe en panne avec la probabilité 0,02, X avec 0,05 et Y avec 0,03. Une paire de postes coupée coûte en moyenne 400 € de retards par panne. On peut doubler un seul aiguillage, pour 2 700 € ; une fois doublé, il ne coupe plus aucun trajet.
+
+**Rappel.** Le [parcours en largeur](graphes-parcours-largeur-profondeur.md) donne les distances d'un sommet à tous les autres, et donc les plus courts chemins.
+
+**Rappel.** L'[espérance](../fil-4-statistiques/probabilites-conditionnelles-binomiale.md) d'une variable aléatoire est la moyenne de ses valeurs pondérées par leurs probabilités.
+
+1. Donner le degré de H, X et Y. Lequel semble le plus important ?
+2. Calculer l'intermédiarité de H, X et Y. Contrôler avec la somme des intermédiarités.
+3. On note $N$ le nombre de paires coupées par un aiguillage en un mois. Calculer l'espérance de $N$ pour H, X et Y.
+4. Quel aiguillage doubler ? En combien de mois le doublement est-il remboursé ?
+
+**Solution**
+
+1. **Les degrés.** H et Y ont le degré 3, X seulement 2. Au degré, X paraît le moins important.
+2. **Les intermédiarités.** Chaque paire n'a qu'un plus court chemin.
+
+   - **H.** Il est sur les 8 trajets entre {A, B} et {X, Y, Z, W}.
+   - **X.** Il sépare {A, B, H} de {Y, Z, W} : $3 \times 3 = 9$.
+   - **Y.** Il est sur les trajets de {A, B, H, X} vers Z et vers W, soit 8, plus la paire {Z, W} : 9.
+   - **Contrôle.** Les autres postes valent 0. Somme : 26, comme $\sum \big(d(s, t) - 1\big)$.
+3. **Les espérances.** $N$ vaut $B$ avec la probabilité $p$, et 0 sinon : $E(N) = p \times B$. H : $0{,}02 \times 8 = 0{,}16$. X : $0{,}05 \times 9 = 0{,}45$. Y : $0{,}03 \times 9 = 0{,}27$.
+4. **La décision.** X coupe le plus de paires en moyenne : $0{,}45 \times 400 = 180$ € par mois. Le doublement de X est remboursé en $2\,700 / 180 = 15$ mois.
+
+::: demonstration
+
+**Données.** Convoyeurs A–B, A–H, B–H, H–X, X–Y, Y–Z, Y–W ; pannes mensuelles $p_H = 0{,}02$, $p_X = 0{,}05$, $p_Y = 0{,}03$ ; 400 € par paire coupée ; doublement 2 700 €.
+
+**On cherche.** L'aiguillage dont la panne coûte le plus en moyenne, et le délai de remboursement de son doublement.
+
+**Raisonnement.** Démonstration directe : on compte les paires dont le trajet passe par chaque aiguillage ; la panne est une épreuve de Bernoulli, et l'espérance du nombre de paires coupées vaut $p \times B$.
+
+**Étape 1, l'intermédiarité de X.** Retirer X sépare le réseau en {A, B, H} et {Y, Z, W}. Tout trajet d'un groupe à l'autre passe par X :
+
+$$B(X) = 3 \times 3 = 9$$
+
+**Étape 2, celles de H et de Y.** H est sur les trajets de A et de B vers X, Y, Z, W, soit $2 \times 4 = 8$. Y est sur les trajets de A, B, H, X vers Z et W, soit $4 \times 2 = 8$, plus {Z, W} :
+
+$$B(H) = 8 \qquad B(Y) = 8 + 1 = 9$$
+
+**Étape 3, le contrôle.** Les 21 paires se répartissent par distance : 7 à distance 1, 6 à distance 2, 4 à distance 3 et 4 à distance 4. La formule du cours donne :
+
+$$\sum \big(d(s, t) - 1\big) = 7 \times 0 + 6 \times 1 + 4 \times 2 + 4 \times 3 = 26$$
+
+On retrouve $B(H) + B(X) + B(Y) = 8 + 9 + 9 = 26$, car A, B, Z et W ne sont jamais intermédiaires.
+
+**Étape 4, l'espérance.** La variable $N$ vaut $B$ avec la probabilité $p$, et 0 avec la probabilité $1 - p$ :
+
+$$E(N) = p \times B + (1 - p) \times 0 = p \times B$$
+
+Pour X : $E(N) = 0{,}05 \times 9 = 0{,}45$.
+
+**Étape 5, le coût et le remboursement.**
+
+$$0{,}45 \times 400 = 180 \text{ € par mois} \qquad \frac{2\,700}{180} = 15 \text{ mois}$$
+
+**Conclusion.** L'aiguillage X, de plus petit degré, coupe en moyenne 0,45 paire par mois, plus que Y (0,27) et H (0,16) : c'est lui qu'on double, et le doublement est remboursé en 15 mois.
+
+:::
+
+```python run
+from collections import deque
+from itertools import combinations
+
+CONVEYORS = [("A", "B"), ("A", "H"), ("B", "H"), ("H", "X"), ("X", "Y"), ("Y", "Z"), ("Y", "W")]
+FAILURE = {"H": 0.02, "X": 0.05, "Y": 0.03}      # probabilité de panne par mois
+COST_PER_PAIR = 400                              # € par paire coupée
+DOUBLING = 2700                                  # €
+
+neighbours = {}
+for a, b in CONVEYORS:
+    neighbours.setdefault(a, []).append(b)
+    neighbours.setdefault(b, []).append(a)
+
+
+def counts(start):
+    """Distances et nombres de plus courts chemins depuis un poste."""
+    dist, sigma = {start: 0}, {start: 1}
+    queue = deque([start])
+    while queue:
+        s = queue.popleft()
+        for v in neighbours[s]:
+            if v not in dist:
+                dist[v], sigma[v] = dist[s] + 1, 0
+                queue.append(v)
+            if dist[v] == dist[s] + 1:
+                sigma[v] += sigma[s]
+    return dist, sigma
+
+info = {s: counts(s) for s in neighbours}
+betweenness = {v: 0.0 for v in neighbours}
+check = 0
+for s, t in combinations(sorted(neighbours), 2):
+    d_st, sigma_st = info[s][0][t], info[s][1][t]
+    check += d_st - 1
+    for v in neighbours:
+        if v not in (s, t) and info[s][0][v] + info[v][0][t] == d_st:
+            betweenness[v] += info[s][1][v] * info[v][1][t] / sigma_st
+print(f"somme des intermédiarités : {sum(betweenness.values()):g} ; somme des d - 1 : {check}")
+expected = {v: p * betweenness[v] for v, p in FAILURE.items()}
+for v, e in expected.items():
+    print(f"{v} : degré {len(neighbours[v])}, B = {betweenness[v]:g}, E(N) = {e:.2f}".replace(".", ","))
+best = max(expected, key=expected.get)
+monthly = expected[best] * COST_PER_PAIR
+print(f"à doubler : {best} ; {monthly:g} € par mois ; remboursé en {DOUBLING / monthly:g} mois")
+```
+
+![Exercice 7 : pour H, X et Y : intermédiarité 8, 9 et 9 (barres claires) ; nombre moyen de paires coupées par mois p × B : 0,16 pour H, 0,45 pour X, 0,27 pour Y (barres foncées) ; X est le poste à doubler](img/cen-convoyeurs-graphe.svg)
+
+**Sur le graphe.**
+
+- **Barres grises.** Les intermédiarités : X et Y à 9, H à 8, malgré le degré 2 de X.
+- **Barres de couleur.** Les espérances $p \times B$ : X arrive en tête avec 0,45 paire coupée par mois.
+- **Interprétation.** Le degré ne suffit pas : il faut combiner la place du poste dans le réseau et son risque de panne.
+
+**Décision : on double l'aiguillage X, pour 2 700 € ; il évite en moyenne 180 € de retards par mois, soit un remboursement en 15 mois.**
 
 # Ce qu'il faut retenir
 
@@ -621,11 +1017,15 @@ print("avec A3-B2 :", intermediarites(convoyeurs + [("A3", "B2")]))
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Placer un magasin au plus près de tous | plus grande proximité $C_P$ | Exemple travaillé |
-| Trouver un passage obligé | plus grande intermédiarité $B$ | Exercice 3 |
+| Comparer degré et proximité | $C_D = \deg(v) / (n - 1)$, $C_P$ par les distances | Exercice 1 |
+| Partager une paire entre plusieurs chemins | chaque chemin compte $1 / \sigma_{st}$ | Exercice 4 |
+| Trouver un passage obligé | plus grande intermédiarité $B$ | Exercice 6 |
 | Contrôler un calcul d'intermédiarités | $\sum B(v) = \sum (d(s, t) - 1)$ | Les formules |
-| Classer des pages ou des fiches liées | distribution invariante $\pi = \pi P$ | Exercice 2 |
+| Classer des pages ou des fiches liées | distribution invariante $\pi = \pi P$ | Exercice 3 |
+| Tenir compte du saut au hasard | amortissement $d = 0{,}85$ | Exercice 5 |
 | Écrire la matrice de transition | $\frac{1}{\ell_i}$ par lien sortant, somme de chaque ligne égale à 1 | Les formules |
-| Réduire un risque de blocage | doubler le passage obligé | Exercice 3 |
+| Réduire un risque de blocage | doubler le passage obligé | Exercice 6 |
+| Choisir le poste à protéger | plus grande espérance $p \times B$ | Exercice 7 |
 
 # Ressources et liens
 

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : cinq postes ; liaisons C-A, C-B, C-D, C-E, A-B ; centralité de degré C 1, A et B 0,5, D et E 0,25 ; proximité C 1, A et B 0,67, D et E 0,57</title>
+<rect x="1" y="1" width="818" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="389.9" y1="201.8" x2="270.1" y2="123.2" stroke="#1f2937" stroke-width="3"/>
+<line x1="430.1" y1="201.8" x2="549.9" y2="123.2" stroke="#1f2937" stroke-width="3"/>
+<line x1="389.9" y1="228.2" x2="270.1" y2="306.8" stroke="#1f2937" stroke-width="3"/>
+<line x1="430.1" y1="228.2" x2="549.9" y2="306.8" stroke="#1f2937" stroke-width="3"/>
+<line x1="274.0" y1="110.0" x2="546.0" y2="110.0" stroke="#1f2937" stroke-width="3"/>
+<circle cx="410.0" cy="215.0" r="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="220.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="250.0" cy="110.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="76.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">degré 0,5 ; proximité 0,67</text>
+<circle cx="570.0" cy="110.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="76.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">degré 0,5 ; proximité 0,67</text>
+<circle cx="250.0" cy="320.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="325.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="364.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">degré 0,25 ; proximité 0,57</text>
+<circle cx="570.0" cy="320.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="325.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="364.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">degré 0,25 ; proximité 0,57</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Degré et proximité de chaque poste</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="448.0" y="220.0" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">degré 1 ; proximité 1</text>
+</svg>

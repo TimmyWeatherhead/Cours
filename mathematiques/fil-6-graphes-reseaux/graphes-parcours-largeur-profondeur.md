@@ -558,7 +558,7 @@ print("ordre :", ", ".join(ordre))
 print("liaisons qui ferment un cycle :", retours)
 ```
 
-![Exercice 1 : parcours en profondeur depuis M, ordre M, A, C, B, D, E, K ; arbre orange M-A, A-C, C-B, B-D, D-E, E-K ; les arêtes B-M et E-C en rouge mènent à des sommets déjà vus : deux cycles M, A, C, B et C, B, D, E](img/par-graphe-ex1.svg)
+![Exercice 2 : parcours en profondeur depuis M, ordre M, A, C, B, D, E, K ; arbre orange M-A, A-C, C-B, B-D, D-E, E-K ; les arêtes B-M et E-C en rouge mènent à des sommets déjà vus : deux cycles M, A, C, B et C, B, D, E](img/par-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -635,7 +635,7 @@ print("sans 4-7 ni 5-6 :", vues_depuis(1, sans_47_56))
 print("depuis 6 :", vues_depuis(6, sans_47_56))
 ```
 
-![Exercice 2 : 1. Câble 4-7 coupé (croix rouge) : depuis la machine 1 on atteint encore les 8 machines par 4, 5, 6 : réseau connexe. 2. Câble 5-6 coupé aussi : deux morceaux, machines 1 à 5 en bleu, machines 6, 7, 8 en orange, injoignables depuis 1](img/par-graphe-ex2.svg)
+![Exercice 3 : 1. Câble 4-7 coupé (croix rouge) : depuis la machine 1 on atteint encore les 8 machines par 4, 5, 6 : réseau connexe. 2. Câble 5-6 coupé aussi : deux morceaux, machines 1 à 5 en bleu, machines 6, 7, 8 en orange, injoignables depuis 1](img/par-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -892,7 +892,7 @@ avec_palette = distances(machines | {(2, 3)})
 print("cases vues avec la palette :", len(avec_palette), "; T atteinte :", T in avec_palette)
 ```
 
-![Exercice 3 : 1. Atelier de 6 cases sur 4, machines en gris ; chaque case porte sa distance au départ S ; le chariot atteint T en 14 déplacements par le chemin orange. 2. Une palette bloque la case du haut de la colonne 3 : les cases de droite n'ont plus de distance, T est injoignable](img/par-graphe-ex3.svg)
+![Exercice 6 : 1. Atelier de 6 cases sur 4, machines en gris ; chaque case porte sa distance au départ S ; le chariot atteint T en 14 déplacements par le chemin orange. 2. Une palette bloque la case du haut de la colonne 3 : les cases de droite n'ont plus de distance, T est injoignable](img/par-graphe-ex3.svg)
 
 **Sur le graphe.**
 
