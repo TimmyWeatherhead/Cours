@@ -205,7 +205,67 @@ $$\frac{117{,}7}{20} \approx 5{,}9 \text{ cm}$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le palan qui monte une caisse
+## Exercice 1 — Le poids d'une clé dynamométrique
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une clé dynamométrique a une masse de 2,5 kg. On prend $g = 9{,}81$ N/kg.
+
+1. Calculer la valeur de son poids.
+2. Représenter ce poids par une flèche à l'échelle 1 cm pour 10 N : quelle longueur faut-il tracer ?
+
+**Solution**
+
+1. **Poids.** $P = 2{,}5 \times 9{,}81 \approx 24{,}5$ N.
+2. **Flèche.** $24{,}5 / 10 = 2{,}45$ cm : une flèche verticale, vers le bas, partant du centre de la clé, longue d'environ 2,5 cm.
+
+::: demonstration
+
+**Données.** $m = 2{,}5$ kg ; $g = 9{,}81$ N/kg ; échelle 1 cm pour 10 N.
+
+**On cherche.** La valeur du poids et la longueur de sa flèche.
+
+**Raisonnement.** Démonstration directe : on applique $P = m \times g$, puis la règle de l'échelle.
+
+**Étape 1, le poids.** La masse est en kilogrammes :
+
+$$P = m \times g = 2{,}5 \times 9{,}81 = 24{,}525 \text{ N}$$
+
+**Étape 2, la longueur.** Chaque centimètre représente 10 N :
+
+$$\ell = \frac{24{,}525}{10} \approx 2{,}45 \text{ cm}$$
+
+**Conclusion.** Le poids vaut environ 24,5 N ; on le dessine par une flèche verticale, vers le bas, de 2,45 cm.
+
+:::
+
+```python run
+MASS_KG = 2.5
+GRAVITY = 9.81           # N/kg
+SCALE_N_PER_CM = 10
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+weight = MASS_KG * GRAVITY
+print(f"P = {fr(weight, 1)} N")
+print(f"flèche : {fr(weight / SCALE_N_PER_CM)} cm vers le bas")
+```
+
+![Exercice 1 : clé dynamométrique de 2,5 kg ; poids P = 24,5 N, flèche verticale vers le bas partant du centre de gravité, longue de 2,45 cm à l'échelle 1 cm pour 10 N](img/frc-cle.svg)
+
+**Sur le schéma.**
+
+- **Point noir.** C'est le centre de gravité de la clé, point d'application du poids.
+- **Flèche violette.** Elle est verticale, vers le bas, longue de 2,45 cm.
+- **Règle.** Elle rappelle l'échelle : 1 cm pour 10 N.
+- **Interprétation.** Une flèche de force donne quatre informations : point, direction, sens et valeur.
+
+## Exercice 2 — Le palan qui monte une caisse
+
+**Difficulté : 2/5**
 
 Un palan soulève verticalement une caisse de masse 8 kg, **à vitesse constante**.
 
@@ -280,7 +340,9 @@ print(f"P = {P:.2f} N, donc T = {T:.1f} N vers le haut")
 - **Flèche verte.** En pointillés, elle indique le sens du mouvement ; ce n'est pas une force.
 - **Interprétation.** Une vitesse ne « demande » pas de force supplémentaire : tant qu'elle reste constante, les forces se compensent.
 
-## Exercice 2 — La même pièce sur la Lune
+## Exercice 3 — La même pièce sur la Lune
+
+**Difficulté : 3/5**
 
 Une pièce de masse 5 kg est emportée sur la Lune, où l'intensité de la pesanteur vaut $g_{\text{Lune}} = 1{,}62$ N/kg.
 
@@ -354,7 +416,140 @@ print(f"rapport : {P_terre / P_lune:.1f}")
 - **Barre de la Lune.** Elle est environ 6 fois plus courte, comme le rapport $9{,}81 / 1{,}62 \approx 6{,}1$.
 - **Interprétation.** La masse s'exprime en kilogrammes et ne change pas ; le poids s'exprime en newtons et dépend de $g$.
 
-## Exercice 3 — Le carter sur deux cales (exercice pivot : contrôle sur marbre)
+## Exercice 4 — Appuyer sur une pièce posée
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une pièce de 4 kg est posée sur l'établi. Pour la tracer, un technicien appuie dessus, verticalement vers le bas, avec une force $F = 30$ N. La pièce reste immobile.
+
+1. Faire l'inventaire des actions qui s'exercent sur la pièce.
+2. Calculer le poids de la pièce.
+3. Calculer la force $R$ exercée par l'établi.
+
+**Solution**
+
+1. **Inventaire.** Trois objets agissent : la Terre (poids $\vec{P}$, vers le bas), la main (force $\vec{F}$, vers le bas) et l'établi (réaction $\vec{R}$, vers le haut).
+2. **Poids.** $P = 4 \times 9{,}81 \approx 39{,}2$ N.
+3. **Réaction.** La pièce est immobile, donc la force vers le haut compense les deux forces vers le bas : $R = P + F \approx 69{,}2$ N.
+
+::: demonstration
+
+**Données.** $m = 4$ kg ; $g = 9{,}81$ N/kg ; $F = 30$ N vers le bas ; pièce immobile.
+
+**On cherche.** $P$, puis $R$.
+
+**Raisonnement.** Démonstration directe : les trois forces sont verticales ; à l'équilibre, ce qui pousse vers le haut égale ce qui pousse vers le bas.
+
+**Étape 1, le poids.**
+
+$$P = 4 \times 9{,}81 = 39{,}24 \text{ N}$$
+
+**Étape 2, l'équilibre.** On compte positivement vers le haut :
+
+$$R - P - F = 0$$
+
+On ajoute $P$ et $F$ aux deux membres :
+
+$$R = P + F = 39{,}24 + 30 = 69{,}24 \text{ N}$$
+
+**Conclusion.** L'établi pousse vers le haut avec environ 69,2 N : plus que le poids, car il compense aussi la main.
+
+:::
+
+```python run
+MASS_KG = 4
+GRAVITY = 9.81           # N/kg
+HAND_FORCE_N = 30        # vers le bas
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+weight = MASS_KG * GRAVITY
+reaction = weight + HAND_FORCE_N    # équilibre : vers le haut = vers le bas
+print(f"P = {fr(weight)} N, F = {fr(HAND_FORCE_N)} N")
+print(f"R = {fr(reaction)} N vers le haut")
+```
+
+![Exercice 4 : pièce de 4 kg sur l'établi ; poids P = 39,2 N et force de la main F = 30 N vers le bas ; réaction de l'établi R = 69,2 N vers le haut, aussi longue que P et F mises bout à bout](img/frc-appui.svg)
+
+**Sur le schéma.**
+
+- **Flèches violette et rouge.** Le poids et la force de la main, toutes deux vers le bas.
+- **Flèche orange.** La réaction de l'établi, vers le haut, aussi longue que les deux autres mises bout à bout.
+- **Interprétation.** Un appui ne porte pas « le poids » : il fournit la force qu'il faut pour que tout se compense.
+
+## Exercice 5 — Deux caisses accrochées l'une sous l'autre
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un palan tient, immobile, une caisse A de 12 kg. Sous la caisse A, un second câble tient une caisse B de 5 kg. On note $T_1$ la tension du câble du palan et $T_2$ celle du câble entre A et B.
+
+1. En étudiant la caisse B seule, calculer $T_2$.
+2. En étudiant la caisse A seule, calculer $T_1$.
+3. Retrouver $T_1$ en étudiant l'ensemble des deux caisses.
+
+**Solution**
+
+1. **Caisse B.** Deux forces : son poids $P_B = 5 \times 9{,}81 \approx 49{,}1$ N vers le bas, et $T_2$ vers le haut. Donc $T_2 \approx 49{,}1$ N.
+2. **Caisse A.** Trois forces : $T_1$ vers le haut, son poids $P_A \approx 117{,}7$ N et le câble du bas, qui la tire vers le bas avec $T_2$. Donc $T_1 = P_A + T_2 \approx 166{,}8$ N.
+3. **Ensemble.** Le câble entre A et B est intérieur au système : il ne compte pas. Il reste $T_1 = P_A + P_B \approx 166{,}8$ N, le même résultat.
+
+::: demonstration
+
+**Données.** $m_A = 12$ kg ; $m_B = 5$ kg ; $g = 9{,}81$ N/kg ; tout est immobile.
+
+**On cherche.** $T_2$ puis $T_1$, de deux façons.
+
+**Raisonnement.** Démonstration directe : on choisit un système, on fait l'inventaire des forces extérieures à ce système, puis on écrit que les forces verticales se compensent.
+
+**Étape 1, la caisse B.** Les forces sont $T_2$ vers le haut et $P_B$ vers le bas :
+
+$$T_2 = P_B = 5 \times 9{,}81 = 49{,}05 \text{ N}$$
+
+**Étape 2, la caisse A.** Elle subit $T_1$ vers le haut, son poids et le câble du bas vers le bas :
+
+$$T_1 = P_A + T_2 = 117{,}72 + 49{,}05 = 166{,}77 \text{ N}$$
+
+**Étape 3, l'ensemble.** Les seules forces extérieures sont $T_1$ et les deux poids :
+
+$$T_1 = (m_A + m_B) \times g = 17 \times 9{,}81 = 166{,}77 \text{ N}$$
+
+**Conclusion.** $T_2 \approx 49{,}1$ N et $T_1 \approx 166{,}8$ N ; le câble du haut porte les deux caisses, celui du bas la seule caisse B.
+
+:::
+
+```python run
+MASS_A_KG = 12
+MASS_B_KG = 5
+GRAVITY = 9.81           # N/kg
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+lower_tension = MASS_B_KG * GRAVITY
+upper_tension = MASS_A_KG * GRAVITY + lower_tension
+whole_system = (MASS_A_KG + MASS_B_KG) * GRAVITY
+print(f"T2 = {fr(lower_tension)} N")
+print(f"T1 = {fr(upper_tension)} N")
+print(f"vérification avec l'ensemble : {fr(whole_system)} N")
+```
+
+![Exercice 5 : caisse A de 12 kg sous le palan, caisse B de 5 kg sous A ; câble du haut T1 = 166,8 N, câble du bas T2 = 49,1 N ; poids P_A = 117,7 N et P_B = 49,1 N](img/frc-caisses.svg)
+
+**Sur le schéma.**
+
+- **À gauche, la caisse B.** $T_2$ vers le haut compense son poids.
+- **Au milieu, la caisse A.** $T_1$ vers le haut compense son poids plus la traction $T_2$ du câble du bas.
+- **À droite, l'ensemble.** Le câble intérieur disparaît : $T_1$ compense les deux poids.
+- **Interprétation.** Le choix du système décide des forces à compter : une force intérieure ne figure jamais dans l'inventaire.
+
+## Exercice 6 — Le carter sur deux cales
+
+**Difficulté : 4/5**
 
 Au service contrôle, un carter de masse 18 kg est posé sur deux cales identiques, placées à la même distance $a$ de part et d'autre du milieu du carter.
 
@@ -442,6 +637,107 @@ print(f"vérification : R1 + R2 - P = {R + R - P:.2f} N")
 - **Encadré.** Les flèches placées bout à bout reviennent au point de départ : la somme des forces est nulle.
 - **Interprétation.** Si l'on rapprochait une cale du milieu, elle porterait plus que l'autre ; ce partage se calcule avec la notion de moment, en [statique du solide](statique-solide-liaisons.md).
 
+## Exercice 7 — Peser une pièce avec un peson à ressort (exercice pivot : choisir le palan)
+
+**Difficulté : 5/5**
+
+**Énoncé.** L'atelier a deux palans : l'un porte au plus 8 kg, l'autre 10 kg. Pour peser une pièce, on se sert d'un peson à ressort qu'on étalonne d'abord avec des masses connues :
+
+| Masse (kg) | 2 | 4 | 6 | 8 | 10 |
+|---|---|---|---|---|---|
+| Allongement (cm) | 2,0 | 3,9 | 5,9 | 7,9 | 9,8 |
+
+Accrochée au peson, la pièce allonge le ressort de 8,6 cm.
+
+![Exercice 7 : un peson à ressort ; une masse accrochée tire le ressort avec son poids ; l'allongement mesuré sur la règle est proportionnel à cette force ; la pièce inconnue allonge le ressort de 8,6 cm](img/frc-peson.svg)
+
+**Rappel.** [Deux grandeurs proportionnelles](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) ont un quotient constant, le coefficient de proportionnalité ; leur représentation graphique est une droite qui passe par l'origine.
+
+**Rappel.** [La moyenne d'une série](../../mathematiques/fil-4-statistiques/statistiques-descriptives.md) est la somme des valeurs divisée par leur nombre.
+
+1. Calculer le poids de chaque masse d'étalonnage.
+2. Calculer le quotient allongement / poids pour chaque mesure, puis leur moyenne $k$. L'allongement est-il proportionnel au poids ?
+3. En déduire le poids, puis la masse de la pièce.
+4. Quel palan faut-il utiliser ?
+
+**Solution**
+
+1. **Poids.** 19,62 ; 39,24 ; 58,86 ; 78,48 ; 98,1 N.
+2. **Quotients.** Environ 0,1019 ; 0,0994 ; 0,1002 ; 0,1007 ; 0,0999 cm/N, de moyenne $k \approx 0{,}1004$ cm/N. Les quotients sont presque égaux : l'allongement est proportionnel au poids, aux erreurs de lecture près.
+3. **Pièce.** $P = 8{,}6 / 0{,}1004 \approx 85{,}7$ N, donc $m = 85{,}7 / 9{,}81 \approx 8{,}7$ kg.
+4. **Palan.** 8,7 kg dépasse les 8 kg du petit palan : il faut celui de 10 kg.
+
+**Décision : lever la pièce, d'environ 8,7 kg, avec le palan de 10 kg ; le palan de 8 kg serait en surcharge.**
+
+::: demonstration
+
+**Données.** Cinq masses et leurs allongements ; allongement de la pièce 8,6 cm ; $g = 9{,}81$ N/kg ; palans de 8 et 10 kg.
+
+**On cherche.** Le coefficient $k$, le poids et la masse de la pièce, puis le palan.
+
+**Raisonnement.** Démonstration directe : on vérifie la proportionnalité par les quotients, on en prend la moyenne, puis on divise l'allongement de la pièce par ce coefficient.
+
+**Étape 1, les poids.** Chaque poids vaut $m \times 9{,}81$, par exemple pour 2 kg :
+
+$$P = 2 \times 9{,}81 = 19{,}62 \text{ N}$$
+
+**Étape 2, les quotients.** Pour la première mesure :
+
+$$\frac{2{,}0}{19{,}62} \approx 0{,}1019 \text{ cm/N}$$
+
+Les cinq quotients ont pour moyenne :
+
+$$k = \frac{0{,}1019 + 0{,}0994 + 0{,}1002 + 0{,}1007 + 0{,}0999}{5} \approx 0{,}1004 \text{ cm/N}$$
+
+**Étape 3, la pièce.** L'allongement vaut $k \times P$, donc :
+
+$$P = \frac{8{,}6}{0{,}1004} \approx 85{,}7 \text{ N}$$
+
+On divise par $g$ pour retrouver la masse :
+
+$$m = \frac{85{,}7}{9{,}81} \approx 8{,}7 \text{ kg}$$
+
+**Étape 4, le palan.** On compare aux charges maximales : $8 < 8{,}7 \leq 10$.
+
+**Conclusion.** La pièce pèse environ 85,7 N, soit 8,7 kg : seul le palan de 10 kg convient.
+
+:::
+
+```python run
+GRAVITY = 9.81                       # N/kg
+MASSES_KG = [2, 4, 6, 8, 10]
+STRETCHES_CM = [2.0, 3.9, 5.9, 7.9, 9.8]
+PART_STRETCH_CM = 8.6
+HOIST_LIMITS_KG = [8, 10]
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+weights = [mass * GRAVITY for mass in MASSES_KG]
+ratios = [stretch / weight for stretch, weight in zip(STRETCHES_CM, weights)]
+coefficient = round(sum(ratios) / len(ratios), 4)   # valeur retenue, au dix-millième
+print("quotients :", " ; ".join(fr(ratio, 4) for ratio in ratios), "cm/N")
+print(f"k ≈ {fr(coefficient, 4)} cm/N")
+part_weight = PART_STRETCH_CM / coefficient
+part_mass = part_weight / GRAVITY
+print(f"pièce : P ≈ {fr(part_weight)} N, m ≈ {fr(part_mass)} kg")
+for limit in HOIST_LIMITS_KG:
+    verdict = "convient" if part_mass <= limit else "en surcharge"
+    print(f"palan de {limit} kg : {verdict}")
+```
+
+![Exercice 7 : allongement du ressort en fonction du poids ; les 5 points d'étalonnage (19,62 N ; 2,0 cm) à (98,1 N ; 9,8 cm) sont alignés avec l'origine, k ≈ 0,1004 cm/N ; la pièce, 8,6 cm, correspond à 85,7 N, soit 8,7 kg, entre les limites des palans 78,5 N (8 kg) et 98,1 N (10 kg)](img/frc-peson-graphe.svg)
+
+**Sur le graphe.**
+
+- **Points bleus.** Ce sont les cinq mesures d'étalonnage, presque sur une droite qui passe par l'origine.
+- **Droite violette.** Elle a pour coefficient directeur $k \approx 0{,}1004$ cm/N.
+- **Point orange.** L'allongement de 8,6 cm se lit à 85,7 N sur l'axe des poids.
+- **Bandes.** La pièce dépasse la limite du palan de 8 kg (78,5 N), mais pas celle du palan de 10 kg (98,1 N).
+- **Interprétation.** Un ressort étalonné transforme une longueur en force : c'est le principe du dynamomètre.
+
 # Ce qu'il faut retenir
 
 - Une action mécanique se modélise par une force, représentée par une flèche : point d'application, direction, sens et valeur en newtons.
@@ -460,10 +756,14 @@ print(f"vérification : R1 + R2 - P = {R + R - P:.2f} N")
 | Faire l'inventaire des forces | diagramme objet-interaction : une force par objet qui agit | Ce que la notion représente |
 | Représenter une force | flèche : point, direction, sens, longueur à l'échelle | Ce que la notion représente |
 | Calculer un poids | $P = m \times g$, $g \approx 9{,}81$ N/kg | Les formules |
+| Dessiner un poids à l'échelle | longueur = valeur / échelle | Exercice 1 |
 | Trouver la réaction d'un support | équilibre : $R = P$ | Exemple travaillé |
-| Trouver la tension d'un câble | vitesse constante ou arrêt : $T = P$ | Exercice 1 |
-| Distinguer masse et poids | masse en kg (fixe), poids en N (dépend de $g$) | Exercice 2 |
-| Partager un poids sur deux appuis symétriques | $R_1 = R_2 = P / 2$ | Exercice 3 |
+| Trouver la tension d'un câble | vitesse constante ou arrêt : $T = P$ | Exercice 2 |
+| Distinguer masse et poids | masse en kg (fixe), poids en N (dépend de $g$) | Exercice 3 |
+| Équilibrer trois forces sur une même ligne | vers le haut = vers le bas : $R = P + F$ | Exercice 4 |
+| Choisir le système étudié | ne compter que les forces extérieures | Exercice 5 |
+| Partager un poids sur deux appuis symétriques | $R_1 = R_2 = P / 2$ | Exercice 6 |
+| Peser avec un ressort étalonné | allongement proportionnel au poids : $P = x / k$ | Exercice 7 |
 
 # Ressources et liens
 
