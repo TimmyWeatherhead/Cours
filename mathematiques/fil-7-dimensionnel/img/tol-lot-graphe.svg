@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : avant, moyenne 20,02 mm et 7 arbres sur 20 au-dessus de 20,02, soit 35 % ; après une correction de −0,02 mm sur le diamètre, valeurs de 19,98 à 20,02, moyenne 20,00, tous dans la zone ; 140 reprises et 560 € par jour évités</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : avant et après la correction de −0,02 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="90.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">avant : moyenne 20,02, 7 hors zone</text>
+<line x1="40.0" y1="300.0" x2="440.0" y2="300.0" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="72.5" y="300.0" width="35.0" height="0.0" fill="#059669" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90.0" y="292.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="90.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">19,98</text>
+<rect x="122.5" y="300.0" width="35.0" height="0.0" fill="#059669" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="292.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">19,99</text>
+<rect x="172.5" y="240.0" width="35.0" height="60.0" fill="#059669" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="232.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">20,00</text>
+<rect x="222.5" y="150.0" width="35.0" height="150.0" fill="#059669" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="142.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">20,01</text>
+<rect x="272.5" y="120.0" width="35.0" height="180.0" fill="#059669" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="112.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">20,02</text>
+<rect x="322.5" y="150.0" width="35.0" height="150.0" fill="#ea580c" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="142.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">20,03</text>
+<rect x="372.5" y="240.0" width="35.0" height="60.0" fill="#ea580c" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="232.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">20,04</text>
+<rect x="65.0" y="110.0" width="250.0" height="190.0" fill="#059669" fill-opacity="0.08"/>
+<line x1="65.0" y1="110.0" x2="65.0" y2="300.0" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="315.0" y1="110.0" x2="315.0" y2="300.0" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="90.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">après : moyenne 20,00, 0 hors zone</text>
+<line x1="480.0" y1="300.0" x2="880.0" y2="300.0" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="512.5" y="240.0" width="35.0" height="60.0" fill="#059669" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="232.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">19,98</text>
+<rect x="562.5" y="150.0" width="35.0" height="150.0" fill="#059669" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="142.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">19,99</text>
+<rect x="612.5" y="120.0" width="35.0" height="180.0" fill="#059669" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="112.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">20,00</text>
+<rect x="662.5" y="150.0" width="35.0" height="150.0" fill="#059669" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="142.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">20,01</text>
+<rect x="712.5" y="240.0" width="35.0" height="60.0" fill="#059669" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="232.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">20,02</text>
+<rect x="762.5" y="300.0" width="35.0" height="0.0" fill="#ea580c" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="292.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">20,03</text>
+<rect x="812.5" y="300.0" width="35.0" height="0.0" fill="#ea580c" fill-opacity="0.75"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830.0" y="292.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830.0" y="320.0" font-size="12" fill="#1f2937" text-anchor="middle">20,04</text>
+<rect x="505.0" y="110.0" width="250.0" height="190.0" fill="#059669" fill-opacity="0.08"/>
+<line x1="505.0" y1="110.0" x2="505.0" y2="300.0" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="755.0" y1="110.0" x2="755.0" y2="300.0" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="360.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">reprises : 35 % de 400 = 140 arbres, soit 560 € par jour, avant ; 0 € après</text>
+</svg>

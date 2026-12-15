@@ -302,7 +302,74 @@ L'arbre tourne toujours librement (au moins 9 µm de jeu) sans jamais flotter (a
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Lire une cote symétrique
+## Exercice 1 — Lire une cote dissymétrique
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un plan indique la cote $25^{+0{,}1}_{-0{,}05}$ : nominale 25 mm, écart supérieur $+0{,}1$, écart inférieur $-0{,}05$.
+
+1. Calculer les cotes limites et la tolérance.
+2. Une pièce mesure 25,08 mm. Est-elle bonne ?
+
+**Solution**
+
+1. **Les limites.** $\text{cote}_{\max} = 25 + 0{,}1 = 25{,}1$ mm et $\text{cote}_{\min} = 25 + (-0{,}05) = 24{,}95$ mm. La tolérance vaut $0{,}1 - (-0{,}05) = 0{,}15$ mm.
+2. **La pièce.** $24{,}95 \leq 25{,}08 \leq 25{,}1$ : la pièce est bonne.
+
+::: demonstration
+
+**Données.** Nominale 25 mm ; $es = +0{,}1$ ; $ei = -0{,}05$ ; pièce mesurée à 25,08 mm.
+
+**On cherche.** Les cotes limites, la tolérance et le verdict pour la pièce.
+
+**Raisonnement.** Démonstration directe : on ajoute chaque écart, avec son signe, à la nominale, puis on teste l'appartenance de la mesure à l'intervalle.
+
+**Étape 1, la cote max.**
+
+$$\text{cote}_{\max} = 25 + 0{,}1 = 25{,}1$$
+
+**Étape 2, la cote min.** On ajoute un nombre négatif :
+
+$$\text{cote}_{\min} = 25 + (-0{,}05) = 24{,}95$$
+
+**Étape 3, la tolérance.**
+
+$$T = es - ei = 0{,}1 - (-0{,}05) = 0{,}15$$
+
+**Étape 4, la pièce.**
+
+$$24{,}95 \leq 25{,}08 \leq 25{,}1$$
+
+**Conclusion.** La pièce doit mesurer entre 24,95 et 25,1 mm, soit une tolérance de 0,15 mm ; la pièce à 25,08 mm est bonne.
+
+:::
+
+```python run
+NOMINAL = 25.0       # mm
+UPPER_DEV = 0.1      # écart supérieur, mm
+LOWER_DEV = -0.05    # écart inférieur, mm
+measured = 25.08     # mm
+
+upper_limit = NOMINAL + UPPER_DEV
+lower_limit = NOMINAL + LOWER_DEV
+tolerance = UPPER_DEV - LOWER_DEV
+print(f"cotes limites : {lower_limit:.2f} et {upper_limit:.2f} mm".replace(".", ","))
+print(f"tolérance : {tolerance:.2f} mm".replace(".", ","))
+verdict = "bonne" if lower_limit <= measured <= upper_limit else "hors tolérance"
+print(f"pièce à {measured:.2f} mm : {verdict}".replace(".", ","))
+```
+
+![Exercice 1 : la cote 25 (+0,1 ; −0,05) autorise de 24,95 à 25,1 mm, tolérance 0,15 mm ; la pièce mesurée à 25,08 mm est dans la zone, donc bonne](img/tol-dissym.svg)
+
+**Sur le graphe.**
+
+- **Zone verte.** Elle va de 24,95 à 25,1 : elle n'est pas centrée sur la nominale 25.
+- **Point bleu.** La pièce à 25,08 est dans la zone, à 0,02 mm du bord droit.
+- **Interprétation.** Une cote dissymétrique laisse plus de place d'un côté : ici, 0,1 mm au-dessus de la nominale contre 0,05 mm en dessous.
+
+## Exercice 2 — Lire une cote symétrique
+
+**Difficulté : 2/5**
 
 Un plan indique 60 ± 0,1. Donner les cotes limites et la tolérance. Une pièce mesurée à 60,15 mm est-elle bonne ?
 
@@ -362,7 +429,7 @@ excess = distance - RADIUS
 print(f"dépassement : {excess:.2f} mm")
 ```
 
-![Exercice 1 : la cote 60 ± 0,1 autorise de 59,9 à 60,1 mm (zone verte, tolérance 0,2 mm) ; la pièce mesurée à 60,15 mm est à droite de la zone : hors tolérance](img/tol-graphe-ex1.svg)
+![Exercice 2 : la cote 60 ± 0,1 autorise de 59,9 à 60,1 mm (zone verte, tolérance 0,2 mm) ; la pièce mesurée à 60,15 mm est à droite de la zone : hors tolérance](img/tol-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -370,7 +437,9 @@ print(f"dépassement : {excess:.2f} mm")
 - **Point rouge.** Il est à 60,15, à droite du bord de la zone, à mi-chemin de 60,2.
 - **Interprétation.** La pièce dépasse de 0,05 mm : elle est hors tolérance, mais reprenable.
 
-## Exercice 2 — Trier trois arbres
+## Exercice 3 — Trier trois arbres
+
+**Difficulté : 3/5**
 
 Trois arbres Ø 50 g6 (écarts −0,009 et −0,025) sont mesurés : A à 49,989 mm, B à 49,973 mm et C à 49,981 mm. Lesquels sont bons ?
 
@@ -429,7 +498,7 @@ for name, diameter in measurements.items():
         print(f"{name} : {diameter} mm -> bon, marge {margin_um:.0f} µm")
 ```
 
-![Exercice 2 : zone g6 de 49,975 à 49,991 mm ; l'arbre A à 49,989 est dedans, à 2 µm du bord ; l'arbre B à 49,973 est sous la zone, trop petit ; l'arbre C à 49,981 est dedans](img/tol-graphe-ex2.svg)
+![Exercice 3 : zone g6 de 49,975 à 49,991 mm ; l'arbre A à 49,989 est dedans, à 2 µm du bord ; l'arbre B à 49,973 est sous la zone, trop petit ; l'arbre C à 49,981 est dedans](img/tol-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -438,7 +507,157 @@ for name, diameter in measurements.items():
 - **Trait orange.** Il montre les 2 µm qui séparent A du bord droit.
 - **Interprétation.** À cette échelle, 2 µm est un cheveu : la mesure doit être sûre pour trancher.
 
-## Exercice 3 — Le jeu réel d'un palier (exercice pivot : montage d'un arbre)
+## Exercice 4 — Un ajustement serré
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une bague doit être emmanchée à la presse sur un arbre : on choisit l'ajustement Ø 30 H7/p6. La norme donne pour l'alésage H7 les écarts 0 et $+0{,}021$ mm, et pour l'arbre p6 les écarts $+0{,}022$ et $+0{,}035$ mm.
+
+1. Calculer les cotes limites de l'alésage et de l'arbre.
+2. Calculer les jeux extrêmes $J_{\min}$ et $J_{\max}$.
+3. Que signifie le signe des résultats ? La bague peut-elle tourner sur l'arbre ?
+
+**Solution**
+
+1. **Les cotes limites.** Alésage : $A \in [30{,}000 \,;\, 30{,}021]$. Arbre : $a \in [30{,}022 \,;\, 30{,}035]$.
+2. **Les jeux.** $J_{\min} = 30{,}000 - 30{,}035 = -0{,}035$ mm et $J_{\max} = 30{,}021 - 30{,}022 = -0{,}001$ mm.
+3. **Le serrage.** Les deux jeux sont négatifs : l'arbre est toujours plus gros que l'alésage. C'est un **serrage**, de 1 à 35 µm : la bague ne tourne jamais sur l'arbre.
+
+::: demonstration
+
+**Données.** $A \in [30{,}000 \,;\, 30{,}021]$ et $a \in [30{,}022 \,;\, 30{,}035]$, en mm ; jeu $J = A - a$.
+
+**On cherche.** Les bornes du jeu et leur signe.
+
+**Raisonnement.** Démonstration directe : on applique les formules des pires cas, qui viennent de la somme d'inégalités, puis on lit le signe.
+
+**Étape 1, le jeu le plus petit.** Alésage le plus petit et arbre le plus gros :
+
+$$J_{\min} = A_{\min} - a_{\max} = 30{,}000 - 30{,}035 = -0{,}035$$
+
+**Étape 2, le jeu le plus grand.** Alésage le plus grand et arbre le plus petit :
+
+$$J_{\max} = A_{\max} - a_{\min} = 30{,}021 - 30{,}022 = -0{,}001$$
+
+**Étape 3, le signe.** On a donc :
+
+$$-0{,}035 \leq J \leq -0{,}001 < 0$$
+
+Quelles que soient les pièces, $A - a < 0$, c'est-à-dire $A < a$.
+
+**Conclusion.** Le jeu est toujours négatif : l'ajustement H7/p6 donne un serrage compris entre 1 µm et 35 µm, et la bague reste bloquée sur l'arbre.
+
+:::
+
+```python run
+NOMINAL = 30.0                    # mm
+BORE_DEVS = (0.0, 0.021)          # H7 : écarts inférieur et supérieur, mm
+SHAFT_DEVS = (0.022, 0.035)       # p6 : écarts inférieur et supérieur, mm
+UM_PER_MM = 1000
+
+bore_min, bore_max = (NOMINAL + d for d in BORE_DEVS)
+shaft_min, shaft_max = (NOMINAL + d for d in SHAFT_DEVS)
+clearance_min = bore_min - shaft_max
+clearance_max = bore_max - shaft_min
+print(f"alésage : {bore_min:.3f} à {bore_max:.3f} mm".replace(".", ","))
+print(f"arbre : {shaft_min:.3f} à {shaft_max:.3f} mm".replace(".", ","))
+print(f"jeu : de {clearance_min * UM_PER_MM:.0f} à {clearance_max * UM_PER_MM:.0f} µm".replace("-", "−"))
+kind = "serrage" if clearance_max < 0 else "jeu ou incertain"
+print(f"ajustement : {kind}, de {-clearance_max * UM_PER_MM:.0f} à {-clearance_min * UM_PER_MM:.0f} µm")
+```
+
+![Exercice 4 : Ø 30 H7/p6 ; alésage H7 de 0 à +21 µm, arbre p6 de +22 à +35 µm, au-dessus ; jeu de −35 à −1 µm : serrage de 1 à 35 µm](img/tol-serrage.svg)
+
+**Sur le graphe.**
+
+- **Rectangle orange.** La zone de l'alésage H7, posée sur la ligne zéro.
+- **Rectangle bleu.** La zone de l'arbre p6, entièrement au-dessus de celle de l'alésage.
+- **Petit écart rouge.** 1 µm seulement sépare les deux zones : c'est le serrage minimal.
+- **Interprétation.** Quand la zone de l'arbre est au-dessus de celle de l'alésage, le jeu est toujours négatif : l'assemblage se fait à la presse.
+
+## Exercice 5 — Choisir l'arbre pour un jeu imposé
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un alésage est coté $\text{Ø}\,40^{+0{,}025}_{\;\,0}$. Le bureau d'études veut un jeu compris entre 0,010 et 0,040 mm, quelles que soient les pièces.
+
+1. Quelle cote maximale l'arbre ne doit-il pas dépasser pour garantir le jeu minimal ?
+2. Quelle cote minimale doit-il respecter pour garantir le jeu maximal ?
+3. Quelle est la tolérance de l'arbre ? Montrer qu'elle vaut l'écart entre les deux jeux moins la tolérance de l'alésage.
+
+**Solution**
+
+1. **Le jeu minimal.** Il faut $A_{\min} - a_{\max} \geq 0{,}010$, donc $a_{\max} \leq 40{,}000 - 0{,}010 = 39{,}990$ mm.
+2. **Le jeu maximal.** Il faut $A_{\max} - a_{\min} \leq 0{,}040$, donc $a_{\min} \geq 40{,}025 - 0{,}040 = 39{,}985$ mm.
+3. **La tolérance.** $T_a = 39{,}990 - 39{,}985 = 0{,}005$ mm, soit 5 µm. On vérifie : $0{,}040 - 0{,}010 - 0{,}025 = 0{,}005$. L'alésage prend déjà 25 µm des 30 µm permis : l'arbre n'en garde que 5.
+
+::: demonstration
+
+**Données.** $A \in [40{,}000 \,;\, 40{,}025]$ ; jeu voulu $0{,}010 \leq J \leq 0{,}040$ pour tous les couples de pièces.
+
+**On cherche.** Les cotes limites $a_{\min}$ et $a_{\max}$ de l'arbre et sa tolérance.
+
+**Raisonnement.** Démonstration directe : on écrit chaque exigence sur le pire cas qui la menace, puis on la résout comme une inéquation.
+
+**Étape 1, le jeu minimal.** Le pire cas est le plus petit alésage avec le plus gros arbre :
+
+$$A_{\min} - a_{\max} \geq 0{,}010$$
+
+On isole $a_{\max}$ :
+
+$$a_{\max} \leq 40{,}000 - 0{,}010 = 39{,}990$$
+
+**Étape 2, le jeu maximal.** Le pire cas est le plus grand alésage avec le plus petit arbre :
+
+$$A_{\max} - a_{\min} \leq 0{,}040$$
+
+On isole $a_{\min}$ :
+
+$$a_{\min} \geq 40{,}025 - 0{,}040 = 39{,}985$$
+
+**Étape 3, la tolérance de l'arbre.**
+
+$$T_a = a_{\max} - a_{\min} = 39{,}990 - 39{,}985 = 0{,}005$$
+
+**Étape 4, la relation générale.** On soustrait les deux exigences, avec $T_A = A_{\max} - A_{\min}$ :
+
+$$J_{\max} - J_{\min} = (A_{\max} - A_{\min}) + (a_{\max} - a_{\min}) = T_A + T_a$$
+
+Ici $0{,}030 = 0{,}025 + 0{,}005$.
+
+**Conclusion.** L'arbre doit mesurer entre 39,985 et 39,990 mm : sa tolérance n'est que de 5 µm, car la plage de jeu de 30 µm se partage entre les deux pièces.
+
+:::
+
+```python run
+BORE_MIN = 40.000         # mm
+BORE_MAX = 40.025         # mm
+CLEARANCE_MIN = 0.010     # mm
+CLEARANCE_MAX = 0.040     # mm
+UM_PER_MM = 1000
+
+shaft_max = BORE_MIN - CLEARANCE_MIN
+shaft_min = BORE_MAX - CLEARANCE_MAX
+shaft_tol = shaft_max - shaft_min
+bore_tol = BORE_MAX - BORE_MIN
+print(f"arbre : de {shaft_min:.3f} à {shaft_max:.3f} mm".replace(".", ","))
+print(f"tolérance de l'arbre : {shaft_tol * UM_PER_MM:.0f} µm")
+print(f"vérification : {(CLEARANCE_MAX - CLEARANCE_MIN) * UM_PER_MM:.0f} = "
+      f"{bore_tol * UM_PER_MM:.0f} + {shaft_tol * UM_PER_MM:.0f} µm")
+```
+
+![Exercice 5 : alésage Ø 40 de 0 à +25 µm ; pour un jeu de 10 à 40 µm, l'arbre doit aller de −15 à −10 µm, soit 39,985 à 39,990 mm, tolérance 5 µm ; 25 + 5 = 30 = 40 − 10](img/tol-jeu-vise.svg)
+
+**Sur le graphe.**
+
+- **Flèche verte.** Le jeu minimal de 10 µm, entre le bas de l'alésage et le haut de l'arbre.
+- **Flèche violette.** Le jeu maximal de 40 µm, entre le haut de l'alésage et le bas de l'arbre.
+- **Rectangle bleu.** La zone de l'arbre, très étroite : 5 µm, de −15 à −10 µm.
+- **Interprétation.** Une plage de jeu étroite se paie par des tolérances serrées ; pour élargir celle de l'arbre, il faudrait resserrer celle de l'alésage.
+
+## Exercice 6 — Le jeu réel d'un palier
+
+**Difficulté : 4/5**
 
 Un carter de réducteur a été usiné : son alésage mesure 50,012 mm. On veut y monter un arbre avec un jeu d'au moins 0,005 mm.
 
@@ -446,7 +665,7 @@ Un carter de réducteur a été usiné : son alésage mesure 50,012 mm. On veut 
 2. Un arbre Ø 50 g6 convient-il ?
 3. Entre quelles valeurs le jeu réel sera-t-il avec un arbre g6 ?
 
-![Exercice 3 : 1. le palier, un alésage usiné à 50,012 mm reçoit un arbre g6. 2. Diagramme des écarts : l'alésage réel est à +12 µm ; pour un jeu d'au moins 5 µm, l'arbre doit rester sous +7 µm ; la zone g6 (−25 à −9 µm) est bien dessous ; jeu réel de 21 à 37 µm](img/tol-graphe-ex3.svg)
+![Exercice 6 : 1. le palier, un alésage usiné à 50,012 mm reçoit un arbre g6. 2. Diagramme des écarts : l'alésage réel est à +12 µm ; pour un jeu d'au moins 5 µm, l'arbre doit rester sous +7 µm ; la zone g6 (−25 à −9 µm) est bien dessous ; jeu réel de 21 à 37 µm](img/tol-graphe-ex3.svg)
 
 **Solution**
 
@@ -513,6 +732,105 @@ print(f"jeu réel : de {clearance_min_um:.0f} à {clearance_max_um:.0f} µm")
 - **Flèches.** De l'alésage au haut du rectangle, 21 µm en vert ; jusqu'au bas, 37 µm en violet.
 - **Interprétation.** Le jeu réel tient dans une plage de 16 µm, la tolérance de l'arbre seul.
 
+## Exercice 7 — Régler le tour d'après un lot mesuré (exercice pivot : réglage de production)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un tour produit 400 arbres par jour, cotés Ø 20 ± 0,02. Le contrôleur mesure 20 arbres pris dans la production, au centième de millimètre. Un arbre trop gros peut être repris, pour 4 € ; un arbre trop petit est jeté.
+
+![Exercice 7 : 20 arbres Ø 20 ± 0,02 ; diamètres mesurés 20,00 (2 arbres), 20,01 (5), 20,02 (6), 20,03 (5), 20,04 (2) ; zone de 19,98 à 20,02 mm ; 400 arbres par jour, reprise à 4 €](img/tol-lot.svg)
+
+**Rappel.** [La moyenne d'une série](../fil-4-statistiques/statistiques-descriptives.md) donnée par valeurs et effectifs : $\bar{x} = (n_1 x_1 + n_2 x_2 + \dots) / N$, où $N$ est l'effectif total.
+
+**Rappel.** [Appliquer un pourcentage](../fil-1-linearite/proportionnalite-fonctions.md) : prendre $p\,\%$ d'une quantité, c'est la multiplier par $p / 100$.
+
+1. Donner l'intervalle de tolérance. Combien d'arbres de l'échantillon sont hors tolérance, et de quel côté ?
+2. Quel pourcentage cela représente-t-il ? Si la production a la même répartition, combien coûtent les reprises par jour ?
+3. Calculer le diamètre moyen de l'échantillon. De combien faut-il corriger le diamètre pour centrer la production sur 20 mm ? De combien l'outil doit-il se rapprocher de l'axe ?
+4. Après cette correction, chaque diamètre baisse de la même quantité. Les 20 arbres seraient-ils tous bons ? Quelle décision prendre ?
+
+**Solution**
+
+1. **Les hors tolérance.** L'intervalle est $[19{,}98 \,;\, 20{,}02]$. Les arbres à 20,03 (5) et 20,04 (2) sont au-dessus : 7 arbres trop gros, aucun trop petit.
+2. **Le coût.** $7 / 20 = 0{,}35$, soit 35 %. Sur 400 arbres : $400 \times 0{,}35 = 140$ reprises, soit $140 \times 4 = 560$ € par jour.
+3. **Le réglage.** La moyenne vaut 20,02 mm : il faut baisser le diamètre de 0,02 mm. Le diamètre vaut deux fois le rayon : l'outil doit avancer de 0,01 mm vers l'axe.
+4. **Après correction.** Les diamètres vont de 19,98 à 20,02 : les 20 arbres sont dans la tolérance. On corrige l'outil et on recontrôle un échantillon : les 560 € de reprises par jour disparaissent.
+
+::: demonstration
+
+**Données.** Tolérance $[19{,}98 \,;\, 20{,}02]$ ; échantillon de 20 arbres : 20,00 (2), 20,01 (5), 20,02 (6), 20,03 (5), 20,04 (2) ; 400 arbres par jour ; reprise à 4 €.
+
+**On cherche.** La part hors tolérance, son coût, la correction qui centre la production et le résultat de cette correction.
+
+**Raisonnement.** Démonstration directe : on teste chaque valeur dans l'intervalle, on passe à la production par proportionnalité, puis la moyenne donne le décalage du réglage ; une même baisse de tous les diamètres translate l'intervalle des valeurs.
+
+**Étape 1, les arbres hors tolérance.** $20{,}03 > 20{,}02$ et $20{,}04 > 20{,}02$ ; les autres valeurs sont dans l'intervalle :
+
+$$5 + 2 = 7$$
+
+**Étape 2, le pourcentage et le coût.**
+
+$$\frac{7}{20} = 0{,}35 \qquad 400 \times 0{,}35 = 140 \qquad 140 \times 4 = 560$$
+
+**Étape 3, la moyenne.** On écrit chaque valeur comme $20 + $ un écart, pour calculer plus simplement :
+
+$$\bar{x} = 20 + \frac{2 \times 0 + 5 \times 0{,}01 + 6 \times 0{,}02 + 5 \times 0{,}03 + 2 \times 0{,}04}{20}$$
+
+Le numérateur vaut $0{,}05 + 0{,}12 + 0{,}15 + 0{,}08 = 0{,}40$ :
+
+$$\bar{x} = 20 + \frac{0{,}40}{20} = 20{,}02$$
+
+**Étape 4, la correction.** Pour centrer sur 20, on retire $20{,}02 - 20 = 0{,}02$ mm au diamètre. Le diamètre vaut deux fois le rayon : l'outil avance de $0{,}02 / 2 = 0{,}01$ mm.
+
+**Étape 5, après la correction.** On retire 0,02 à chaque inégalité qui encadre les mesures :
+
+$$20{,}00 - 0{,}02 \leq x - 0{,}02 \leq 20{,}04 - 0{,}02$$
+
+Soit $19{,}98 \leq x - 0{,}02 \leq 20{,}02$ : toutes les valeurs sont dans la tolérance.
+
+**Conclusion.** 35 % des arbres sont trop gros, ce qui coûte 560 € de reprises par jour ; en avançant l'outil de 0,01 mm, le diamètre moyen passe de 20,02 à 20,00 mm et tout l'échantillon entre dans la tolérance.
+
+:::
+
+```python run
+NOMINAL = 20.00             # mm
+RADIUS = 0.02               # mm, le ± du plan
+SAMPLE = {20.00: 2, 20.01: 5, 20.02: 6, 20.03: 5, 20.04: 2}   # diamètre : effectif
+DAILY_OUTPUT = 400          # arbres par jour
+REWORK_COST = 4             # € par arbre trop gros
+ROUNDING = 6                # chiffres gardés pour éviter les restes de calcul en flottants
+
+
+def is_good(diameter):
+    return round(abs(diameter - NOMINAL), ROUNDING) <= RADIUS
+
+
+total = sum(SAMPLE.values())
+too_big = sum(n for d, n in SAMPLE.items() if not is_good(d) and d > NOMINAL)
+share = too_big / total
+print(f"trop gros : {too_big} sur {total}, soit {share * 100:.0f} %")
+print(f"reprises : {DAILY_OUTPUT * share:.0f} arbres, {DAILY_OUTPUT * share * REWORK_COST:.0f} € par jour")
+
+mean = sum(d * n for d, n in SAMPLE.items()) / total
+shift = round(mean - NOMINAL, ROUNDING)
+print(f"moyenne : {mean:.2f} mm ; correction du diamètre : −{shift:.2f} mm ; outil : {shift / 2:.3f} mm".replace(".", ","))
+
+corrected = {round(d - shift, 2): n for d, n in SAMPLE.items()}
+bad = sum(n for d, n in corrected.items() if not is_good(d))
+print(f"après correction : de {min(corrected):.2f} à {max(corrected):.2f} mm, {bad} hors tolérance".replace(".", ","))
+```
+
+![Exercice 7 : avant, moyenne 20,02 mm et 7 arbres sur 20 au-dessus de 20,02, soit 35 % ; après une correction de −0,02 mm sur le diamètre, valeurs de 19,98 à 20,02, moyenne 20,00, tous dans la zone ; 140 reprises et 560 € par jour évités](img/tol-lot-graphe.svg)
+
+**Sur le graphe.**
+
+- **À gauche.** La série est décalée vers le haut de la zone verte : les barres orange dépassent 20,02.
+- **À droite.** La même série glisse de 0,02 mm vers la gauche : elle remplit toute la zone, sans en sortir.
+- **Les bords.** Les deux barres extrêmes touchent les limites 19,98 et 20,02 : il ne reste aucune marge.
+- **Interprétation.** Le défaut venait du réglage, pas de la dispersion : la série a la bonne largeur, elle était seulement mal placée.
+
+**Décision : avancer l'outil de 0,01 mm vers l'axe, puis recontrôler 20 arbres ; si une valeur sort encore de la zone, la dispersion du tour, qui occupe toute la tolérance, devra être réduite.**
+
 # Ce qu'il faut retenir
 
 - Une cote de plan est une cote nominale et deux écarts signés ; les cotes limites s'obtiennent en ajoutant chaque écart.
@@ -533,10 +851,14 @@ print(f"jeu réel : de {clearance_min_um:.0f} à {clearance_max_um:.0f} µm")
 |---|---|---|
 | Lire une cote avec ses écarts | nominale + $es$, nominale + $ei$ | Les formules |
 | Calculer une tolérance | $T = es - ei$ | Les formules |
-| Lire une cote ± | $\lvert x - a \rvert \leq r$ | Exercice 1 |
+| Lire une cote dissymétrique | nominale + chaque écart, avec son signe | Exercice 1 |
+| Lire une cote ± | $\lvert x - a \rvert \leq r$ | Exercice 2 |
 | Calculer le jeu d'un ajustement | $J_{\min}$ et $J_{\max}$ par les pires cas | Exemple travaillé |
-| Trier des pièces mesurées | appartenance à l'intervalle | Exercice 2 |
-| Garantir un jeu minimal | arbre ≤ alésage − jeu visé | Exercice 3 |
+| Trier des pièces mesurées | appartenance à l'intervalle | Exercice 3 |
+| Reconnaître un serrage | $J_{\max} < 0$ | Exercice 4 |
+| Coter l'arbre pour un jeu imposé | $J_{\max} - J_{\min} = T_A + T_a$ | Exercice 5 |
+| Garantir un jeu minimal | arbre ≤ alésage − jeu visé | Exercice 6 |
+| Recentrer un réglage | moyenne du lot comparée à la nominale | Exercice 7 |
 
 # Ressources et liens
 

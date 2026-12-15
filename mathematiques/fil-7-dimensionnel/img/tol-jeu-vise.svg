@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : alésage Ø 40 de 0 à +25 µm ; pour un jeu de 10 à 40 µm, l&#x27;arbre doit aller de −15 à −10 µm, soit 39,985 à 39,990 mm, tolérance 5 µm ; 25 + 5 = 30 = 40 − 10</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : quel arbre pour un jeu de 10 à 40 µm ?</text>
+<line x1="150.0" y1="356.0" x2="150.0" y2="68.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="158.0" y="64.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">écart (µm)</text>
+<line x1="146.0" y1="329.2" x2="154.0" y2="329.2" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="333.2" font-size="12" fill="#1f2937" text-anchor="end">−30</text>
+<line x1="146.0" y1="287.7" x2="154.0" y2="287.7" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="291.7" font-size="12" fill="#1f2937" text-anchor="end">−20</text>
+<line x1="146.0" y1="246.2" x2="154.0" y2="246.2" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="250.2" font-size="12" fill="#1f2937" text-anchor="end">−10</text>
+<line x1="146.0" y1="204.6" x2="154.0" y2="204.6" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="208.6" font-size="12" fill="#1f2937" text-anchor="end">0</text>
+<line x1="146.0" y1="163.1" x2="154.0" y2="163.1" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="167.1" font-size="12" fill="#1f2937" text-anchor="end">+10</text>
+<line x1="146.0" y1="121.5" x2="154.0" y2="121.5" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="125.5" font-size="12" fill="#1f2937" text-anchor="end">+20</text>
+<line x1="146.0" y1="80.0" x2="154.0" y2="80.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="84.0" font-size="12" fill="#1f2937" text-anchor="end">+30</text>
+<line x1="150.0" y1="204.6" x2="620.0" y2="204.6" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="209.6" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">ligne zéro (nominale)</text>
+<rect x="190.0" y="100.8" width="110.0" height="103.8" fill="#ea580c" fill-opacity="0.2" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="245.0" y="157.7" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">alésage</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="306.0" y="105.8" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">+25</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="306.0" y="209.6" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">0</text>
+<rect x="320.0" y="246.2" width="110.0" height="20.8" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="375.0" y="261.5" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">arbre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="436.0" y="251.2" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">−10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="436.0" y="271.9" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">−15</text>
+<line x1="470.0" y1="204.6" x2="470.0" y2="246.2" stroke="#059669" stroke-width="2.5" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="230.4" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">jeu min 10</text>
+<line x1="580.0" y1="100.8" x2="580.0" y2="266.9" stroke="#7c3aed" stroke-width="2.5" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="147.3" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">jeu max 40</text>
+<line x1="300.0" y1="266.9" x2="580.0" y2="266.9" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="300.0" y1="100.8" x2="580.0" y2="100.8" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="430.0" y1="246.2" x2="470.0" y2="246.2" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="308.5" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">T alésage + T arbre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="328.5" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">= 25 + 5 = 30 = 40 − 10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="278.5" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">arbre : 39,985 à 39,990 mm</text>
+</svg>
