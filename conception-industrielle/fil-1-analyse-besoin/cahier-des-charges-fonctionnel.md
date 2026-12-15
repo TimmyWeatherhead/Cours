@@ -7,7 +7,7 @@ ordre: 5
 resume: Le cahier des charges fonctionnel est la référence du besoin d'AeroRive, de ses exigences et des réponses des fournisseurs, avant la conception de la cellule. On y apprend ses trois parties, la traçabilité jusqu'aux essais de réception, le classement des offres et la transmission d'une version approuvée aux étapes suivantes du projet.
 ---
 
-> **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : norme française (NF) et européenne (EN) NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel** · **Vient de** : [Critères, niveaux et flexibilité](criteres-niveaux-flexibilite.md) · **Sert à** : [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md), [analyse des modes de défaillance, de leurs effets et de leur criticité (AMDEC) du moyen neuf, chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md), [fil 2 (analyse technique de la solution choisie)](../fil-2-analyse-technique/analyse-fonctionnelle-interne.md)
+> **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : norme française (NF) et européenne (EN) NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel** · **Vient de** : [Critères, niveaux et flexibilité](criteres-niveaux-flexibilite.md) · **Sert à** : [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md), [fil 2 (analyse technique de la solution choisie)](../fil-2-analyse-technique/analyse-fonctionnelle-interne.md)
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Spécifier », niveau 2 « Déterminer le besoin d'un client dans un cas industriel en collaboration » et niveau 3 « Déterminer le besoin d'un client dans un cas industriel » ; composante essentielle « En traduisant de façon pertinente et exhaustive les caractéristiques attendues en exigences techniques » ; référentiel du métier : NF EN 16271 et NF EN 12973
 
@@ -949,7 +949,7 @@ Le projet de palettiseur neuf entre en préparation de site. Les exigences de ca
 
 - La réponse du fournisseur doit rendre visibles les conformités, réserves, hypothèses, exclusions, variantes et preuves à fournir. Une offre commerciale ne remplace pas les documents et évaluations de conformité requis pour le moyen neuf.
 
-- À partir du 20 janvier 2027, le projet de moyen neuf s'appuie sur le règlement (UE) 2023/1230. Le cours de [l'AMDEC du moyen neuf, du chantier et de la réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md) suit les risques et les jalons en aval du CdCF.
+- À partir du 20 janvier 2027, le projet de moyen neuf s'appuie sur le règlement (UE) 2023/1230.
 
 # Récapitulatif / antisèche
 
@@ -976,4 +976,3 @@ Le projet de palettiseur neuf entre en préparation de site. Les exigences de ca
 - [NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
 - [NF EN 1325, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)
 - [Règlement (UE) 2023/1230 relatif aux machines — texte officiel EUR-Lex](https://eur-lex.europa.eu/eli/reg/2023/1230/en)
-- [AMDEC du moyen neuf, du chantier et de la réception — suite du fil rouge](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md)
