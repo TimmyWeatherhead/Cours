@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : la MMT mesure la pièce étalon à 8, 10, 12, 14 et 16 h ; le biais monte de 0,2 à 1,9 µm à mesure que la salle se réchauffe ; entre deux requalifications espacées de Δ heures, la dérive non corrigée s&#x27;accumule</title>
+<rect x="1" y="1" width="918" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la salle se réchauffe, la machine dérive</text>
+<line x1="100.0" y1="230.0" x2="820.0" y2="230.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="816.0" y="254.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">heure</text>
+<line x1="172.0" y1="225.0" x2="172.0" y2="235.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="172.0" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">8 h</text>
+<rect x="146.0" y="150.0" width="52.0" height="50.0" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="172.0" y="172.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">étalon</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="172.0" y="192.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">b = 0,2</text>
+<line x1="316.0" y1="225.0" x2="316.0" y2="235.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="316.0" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">10 h</text>
+<rect x="290.0" y="150.0" width="52.0" height="50.0" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="316.0" y="172.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">étalon</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="316.0" y="192.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">b = 0,6</text>
+<line x1="460.0" y1="225.0" x2="460.0" y2="235.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">12 h</text>
+<rect x="434.0" y="150.0" width="52.0" height="50.0" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="172.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">étalon</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="192.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">b = 1,1</text>
+<line x1="604.0" y1="225.0" x2="604.0" y2="235.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="604.0" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">14 h</text>
+<rect x="578.0" y="150.0" width="52.0" height="50.0" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="604.0" y="172.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">étalon</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="604.0" y="192.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">b = 1,4</text>
+<line x1="748.0" y1="225.0" x2="748.0" y2="235.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="748.0" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">16 h</text>
+<rect x="722.0" y="150.0" width="52.0" height="50.0" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="748.0" y="172.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">étalon</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="748.0" y="192.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">b = 1,9</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="172.0" y="120.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">biais corrigé</text>
+<line x1="202.0" y1="100.0" x2="574.0" y2="100.0" stroke="#ea580c" stroke-width="2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="388.0" y="90.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">Δ heures sans correction : la dérive s&#x27;accumule</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="604.0" y="120.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">biais corrigé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="286.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">dérive non corrigée au plus α Δ</text>
+</svg>

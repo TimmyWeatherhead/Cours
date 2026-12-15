@@ -290,7 +290,80 @@ $$u_b = \frac{s}{\sqrt{n}} = \frac{1{,}5}{\sqrt{20}} \approx 0{,}34 \text{ µm}$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Vérifier la machine
+## Exercice 1 — Corriger le biais et énoncer la mesure
+
+**Difficulté : 1/5**
+
+**Énoncé.** Le programme de l'exemple travaillé a un biais de 0,6 µm et une incertitude élargie $U = 3{,}2$ µm ($k = 2$). Sur un arbre de série, la MMT affiche 49,9836 mm. La tolérance Ø 50 g6 va de 49,975 à 49,991 mm.
+
+1. Corriger le biais.
+2. Écrire le résultat avec son incertitude, puis l'intervalle qu'il définit.
+3. Cet intervalle est-il entièrement dans la tolérance ?
+
+**Solution**
+
+1. **Correction.** La machine lit 0,6 µm trop haut : $49{,}9836 - 0{,}0006 = 49{,}9830$ mm.
+2. **Résultat.** $\varnothing = 49{,}9830 \pm 0{,}0032$ mm ($k = 2$), soit l'intervalle de 49,9798 à 49,9862 mm.
+3. **Verdict.** $49{,}975 \leq 49{,}9798$ et $49{,}9862 \leq 49{,}991$ : l'intervalle entier est dans la tolérance, l'arbre est accepté sans doute.
+
+::: demonstration
+
+**Données.** Lecture 49,9836 mm ; biais $b = 0{,}6$ µm ; $U = 3{,}2$ µm ; tolérance de 49,975 à 49,991 mm.
+
+**On cherche.** La valeur corrigée, son intervalle et le verdict.
+
+**Raisonnement.** Démonstration directe : on retranche le biais, puis on encadre par $\pm U$ et l'on compare les bornes à la tolérance.
+
+**Étape 1, la correction.** En mm, $0{,}6$ µm vaut 0,0006 :
+
+$$49{,}9836 - 0{,}0006 = 49{,}9830 \text{ mm}$$
+
+**Étape 2, l'intervalle.** On ajoute et on retranche $U = 0{,}0032$ mm :
+
+$$49{,}9830 - 0{,}0032 = 49{,}9798 \qquad 49{,}9830 + 0{,}0032 = 49{,}9862$$
+
+**Étape 3, la comparaison.** Les deux bornes sont dans la tolérance :
+
+$$49{,}975 \leq 49{,}9798 \qquad 49{,}9862 \leq 49{,}991$$
+
+**Conclusion.** L'arbre vaut $49{,}9830 \pm 0{,}0032$ mm ; même au pire de l'incertitude, il reste dans la tolérance g6.
+
+:::
+
+```python run
+READING_MM = 49.9836
+BIAS_UM = 0.6
+EXPANDED_UM = 3.2
+LOWER_MM = 49.975
+UPPER_MM = 49.991
+UM_PER_MM = 1000
+
+
+def fr(value, digits=4):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+corrected = READING_MM - BIAS_UM / UM_PER_MM
+low = corrected - EXPANDED_UM / UM_PER_MM
+high = corrected + EXPANDED_UM / UM_PER_MM
+print(f"valeur corrigée : {fr(corrected)} mm")
+print(f"intervalle : de {fr(low)} à {fr(high)} mm")
+inside = LOWER_MM <= low and high <= UPPER_MM
+print("verdict :", "accepté sans doute" if inside else "zone de doute")
+```
+
+![Exercice 1 : tolérance g6 de 49,975 à 49,991 mm ; lecture 49,9836 mm ; biais retranché 0,6 µm ; valeur corrigée 49,9830 mm ; intervalle ± U de 49,9798 à 49,9862 mm, entièrement dans la tolérance](img/mmt-biais.svg)
+
+**Sur le graphe.**
+
+- **Bande verte.** C'est la tolérance g6, de 49,975 à 49,991 mm.
+- **Flèche orange.** Le biais de 0,6 µm est retranché de la lecture.
+- **Barre violette.** C'est l'intervalle $\pm U$ autour de la valeur corrigée.
+- **Interprétation.** La barre tient tout entière dans la bande : la décision ne dépend pas de l'incertitude.
+
+## Exercice 2 — Vérifier la machine
+
+**Difficulté : 2/5**
 
 Le constructeur garantit une erreur maximale $E = 1{,}8 + L/300$ µm, avec $L$ en millimètres. On mesure un étalon de 300 mm et l'on trouve un écart de 1,2 µm. La machine est-elle dans sa tolérance ? Et avec un écart de 3,5 µm ?
 
@@ -339,7 +412,7 @@ for deviation in MEASURED_DEVIATIONS:
     print(f"écart {deviation} µm -> {verdict}")
 ```
 
-![Exercice 1 : erreur maximale tolérée de la MMT, E = 1,8 + L / 300 µm, selon la longueur L ; à 300 mm elle vaut 2,8 µm ; un écart mesuré de 1,2 µm est dessous (machine conforme), un écart de 3,5 µm est au-dessus (machine à recalibrer)](img/mmt-graphe-ex1.svg)
+![Exercice 2 : erreur maximale tolérée de la MMT, E = 1,8 + L / 300 µm, selon la longueur L ; à 300 mm elle vaut 2,8 µm ; un écart mesuré de 1,2 µm est dessous (machine conforme), un écart de 3,5 µm est au-dessus (machine à recalibrer)](img/mmt-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -347,7 +420,9 @@ for deviation in MEASURED_DEVIATIONS:
 - **À 300 mm.** Le point vert, 1,2 µm, est dans la zone verte ; le point rouge, 3,5 µm, est au-dessus de la droite.
 - **Interprétation.** La vérification se fait toujours à une longueur donnée : la même erreur peut être bonne sur 600 mm et mauvaise sur 100 mm.
 
-## Exercice 2 — Plus de points
+## Exercice 3 — Plus de points
+
+**Difficulté : 3/5**
 
 On mesure l'alésage Ø 50 H7 avec deux programmes, chacun répété 10 fois sur la pièce étalon pour estimer leur dispersion. Le programme A palpe 4 points et donne $s = 2{,}0$ µm ; le programme B palpe 16 points répartis et donne $s = 1{,}0$ µm. L'étalon a toujours $u_{\text{cal}} = 0{,}4$ µm.
 
@@ -411,7 +486,7 @@ for name, std_dev in PROGRAMS:
     print(f"programme {name} : u_b = {u_b:.2f} µm, U = {expanded:.1f} µm, T/U = {ratio:.1f}")
 ```
 
-![Exercice 2 : alésage palpé en 4 points (programme A, s = 2,0 µm) ou en 16 points répartis (programme B, s = 1,0 µm) ; pour une mesure, u_p = s et l'incertitude élargie vaut U ≈ 4,3 µm pour A et U ≈ 2,2 µm pour B](img/mmt-graphe-ex2.svg)
+![Exercice 3 : alésage palpé en 4 points (programme A, s = 2,0 µm) ou en 16 points répartis (programme B, s = 1,0 µm) ; pour une mesure, u_p = s et l'incertitude élargie vaut U ≈ 4,3 µm pour A et U ≈ 2,2 µm pour B](img/mmt-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -420,14 +495,190 @@ for name, std_dev in PROGRAMS:
 - **Barres de $U$.** Celle du programme B est presque deux fois plus courte.
 - **Interprétation.** Plus de points, c'est à la fois moins de dispersion et moins de défauts cachés.
 
-## Exercice 3 — La pièce sortie de l'usinage (exercice pivot : contrôle en production)
+## Exercice 4 — Le cercle de quatre points à 90°
+
+**Difficulté : 3/5**
+
+**Énoncé.** On palpe une section de l'arbre en quatre points à 0°, 90°, 180° et 270°. Les distances au centre théorique valent, en mm :
+
+- **À 0°.** $r_1 = 25{,}004$ ;
+- **À 90°.** $r_2 = 24{,}995$ ;
+- **À 180°.** $r_3 = 24{,}996$ ;
+- **À 270°.** $r_4 = 25{,}003$.
+
+Pour quatre points également répartis et de petits écarts, on admet que le cercle des moindres carrés a pour rayon $R = (r_1 + r_2 + r_3 + r_4)/4$ et pour centre $a = (r_1 - r_3)/2$, $b = (r_2 - r_4)/2$.
+
+1. Calculer le diamètre $2R$ et le centre $(a \,;\, b)$.
+2. Calculer l'écart de chaque point au cercle, $e_i = r_i - (R + a\cos\varphi_i + b\sin\varphi_i)$.
+3. Que montrent ces écarts ?
+
+**Solution**
+
+1. **Cercle.** $R = 99{,}998 / 4 = 24{,}9995$ mm, donc $2R = 49{,}999$ mm ; centre $a = 0{,}004$ mm et $b = -0{,}004$ mm.
+2. **Écarts.** $e_1 = +0{,}5$ µm, $e_2 = -0{,}5$ µm, $e_3 = +0{,}5$ µm, $e_4 = -0{,}5$ µm.
+3. **Lecture.** Le centre est décalé de $\sqrt{4^2 + 4^2} \approx 5{,}7$ µm : c'est un défaut de position, pas de forme. Les écarts alternent + et − : la section est légèrement ovale, d'une circularité d'environ 1 µm.
+
+::: demonstration
+
+**Données.** $r_1 = 25{,}004$ ; $r_2 = 24{,}995$ ; $r_3 = 24{,}996$ ; $r_4 = 25{,}003$ mm, aux angles 0°, 90°, 180° et 270°.
+
+**On cherche.** Le cercle des moindres carrés et les écarts des points.
+
+**Raisonnement.** Démonstration directe : on applique les formules admises, puis on retranche le cercle de chaque distance mesurée.
+
+**Étape 1, le rayon.** On fait la moyenne des quatre distances :
+
+$$R = \frac{25{,}004 + 24{,}995 + 24{,}996 + 25{,}003}{4} = \frac{99{,}998}{4} = 24{,}9995 \text{ mm}$$
+
+**Étape 2, le centre.** On fait la demi-différence des points opposés :
+
+$$a = \frac{25{,}004 - 24{,}996}{2} = 0{,}004 \qquad b = \frac{24{,}995 - 25{,}003}{2} = -0{,}004$$
+
+**Étape 3, les écarts.** À 0°, $\cos 0 = 1$ et $\sin 0 = 0$, donc le cercle passe à $R + a$ :
+
+$$e_1 = 25{,}004 - (24{,}9995 + 0{,}004) = 0{,}0005 \text{ mm}$$
+
+À 90°, le cercle passe à $R + b$ :
+
+$$e_2 = 24{,}995 - (24{,}9995 - 0{,}004) = -0{,}0005 \text{ mm}$$
+
+De même, à 180° le cercle passe à $R - a$ et à 270° à $R - b$, ce qui donne $e_3 = +0{,}0005$ et $e_4 = -0{,}0005$ mm.
+
+**Conclusion.** Le diamètre vaut 49,999 mm ; le décalage du centre, environ 5,7 µm, n'est pas un défaut de forme ; les écarts de ± 0,5 µm, alternés, révèlent un léger ovale.
+
+:::
+
+```python run
+from math import cos, sin, radians, hypot
+
+ANGLES_DEG = [0, 90, 180, 270]
+RADII_MM = [25.004, 24.995, 24.996, 25.003]
+UM_PER_MM = 1000
+
+
+def fr(value, digits=1):
+    return f"{value:+.{digits}f}".replace(".", ",").replace("-", "−")
+
+
+radius = sum(RADII_MM) / len(RADII_MM)
+center_x = (RADII_MM[0] - RADII_MM[2]) / 2
+center_y = (RADII_MM[1] - RADII_MM[3]) / 2
+print(f"diamètre : {2 * radius:.3f} mm".replace(".", ","))
+print(f"centre : ({fr(center_x * UM_PER_MM)} ; {fr(center_y * UM_PER_MM)}) µm")
+print(f"décalage du centre : {hypot(center_x, center_y) * UM_PER_MM:.1f} µm".replace(".", ","))
+for angle, measured in zip(ANGLES_DEG, RADII_MM):
+    phi = radians(angle)
+    circle = radius + center_x * cos(phi) + center_y * sin(phi)
+    print(f"écart à {angle}° : {fr((measured - circle) * UM_PER_MM)} µm")
+```
+
+![Exercice 4 : section palpée en 4 points à 0°, 90°, 180° et 270° ; distances 25,004 ; 24,995 ; 24,996 ; 25,003 mm ; cercle des moindres carrés de diamètre 49,999 mm, centre décalé de (0,004 ; −0,004) mm ; écarts au cercle + 0,5 ; − 0,5 ; + 0,5 ; − 0,5 µm : léger ovale](img/mmt-quatre.svg)
+
+**Sur le graphe.**
+
+- **Cercle gris.** C'est le cercle théorique, centré sur l'origine.
+- **Cercle bleu.** C'est le cercle des moindres carrés, décalé de 4 µm en $x$ et de −4 µm en $y$ ; les écarts sont très agrandis.
+- **Points.** Les écarts au cercle bleu alternent : dehors à 0° et 180°, dedans à 90° et 270°.
+- **Interprétation.** Le cercle sépare le défaut de position, son centre, du défaut de forme, les écarts qui restent.
+
+## Exercice 5 — Combien de mesures par pièce ?
+
+**Difficulté : 4/5**
+
+**Énoncé.** On reprend le budget de l'exemple travaillé : $u_{\text{cal}} = 0{,}4$ µm, $s = 1{,}5$ µm, $u_b^2 = 0{,}1125$ µm², $u_w \approx 0$. Chaque pièce de série est maintenant mesurée $n$ fois, et l'on garde la moyenne : $u_p = s / \sqrt{n}$. On contrôle un alésage Ø 50 H6, de tolérance 16 µm, et l'on veut $U$ au plus égal au huitième de la tolérance.
+
+1. Exprimer $U$ en fonction de $n$.
+2. Trouver le plus petit $n$ qui donne $U \leq 2$ µm.
+3. Peut-on atteindre $U \leq 1$ µm en mesurant plus ?
+
+**Solution**
+
+1. **Formule.** $U(n) = 2\sqrt{0{,}2725 + 2{,}25 / n}$ µm.
+2. **Nombre de mesures.** Il faut $2{,}25 / n \leq 0{,}7275$, soit $n \geq 3{,}09$ : $n = 4$, qui donne $U \approx 1{,}83$ µm. Avec 3 mesures, $U \approx 2{,}02$ µm, juste au-dessus.
+3. **Limite.** Quand $n$ grandit, $U$ décroît vers $2\sqrt{0{,}2725} \approx 1{,}04$ µm sans jamais l'atteindre : 1 µm est impossible. Il faudrait un meilleur étalon ou plus de mesures de l'étalon.
+
+::: demonstration
+
+**Données.** $u_{\text{cal}}^2 = 0{,}16$ µm² ; $u_b^2 = 0{,}1125$ µm² ; $s^2 = 2{,}25$ µm² ; $k = 2$ ; objectif $U \leq 16 / 8 = 2$ µm.
+
+**On cherche.** $U(n)$, le plus petit $n$ tel que $U(n) \leq 2$, et la limite de $U(n)$.
+
+**Raisonnement.** Démonstration directe : on écrit le budget en fonction de $n$, on résout une inéquation, puis on calcule une limite.
+
+**Étape 1, le budget.** Seule la répétabilité dépend de $n$ :
+
+$$U(n) = 2\sqrt{0{,}16 + \frac{2{,}25}{n} + 0{,}1125} = 2\sqrt{0{,}2725 + \frac{2{,}25}{n}}$$
+
+**Étape 2, l'inéquation.** Les deux membres de $U(n) \leq 2$ sont positifs ; on divise par 2 et on élève au carré :
+
+$$0{,}2725 + \frac{2{,}25}{n} \leq 1$$
+
+On isole $n$, qui est positif :
+
+$$\frac{2{,}25}{n} \leq 0{,}7275 \qquad n \geq \frac{2{,}25}{0{,}7275} \approx 3{,}09$$
+
+Le plus petit entier qui convient est 4 :
+
+$$U(3) = 2\sqrt{1{,}0225} \approx 2{,}02 \qquad U(4) = 2\sqrt{0{,}835} \approx 1{,}83$$
+
+**Étape 3, la limite.** Quand $n$ tend vers l'infini, $2{,}25 / n$ tend vers 0 :
+
+$$\lim_{n \to +\infty} U(n) = 2\sqrt{0{,}2725} \approx 1{,}04 \text{ µm}$$
+
+Comme $U(n)$ décroît vers 1,04 µm, on a toujours $U(n) > 1{,}04 > 1$.
+
+**Conclusion.** Quatre mesures par pièce suffisent pour $U \leq 2$ µm ; aucune répétition ne descendra sous 1,04 µm, car l'étalon et la correction du biais restent.
+
+:::
+
+```python run
+from math import sqrt
+
+U_CAL_SQ = 0.16          # µm²
+U_BIAS_SQ = 0.1125       # µm²
+DEVIATION_SQ = 2.25      # s², µm²
+COVERAGE_FACTOR = 2
+TOLERANCE_UM = 16
+TARGET_RATIO = 8
+
+
+def expanded(count):
+    return COVERAGE_FACTOR * sqrt(U_CAL_SQ + U_BIAS_SQ + DEVIATION_SQ / count)
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+target = TOLERANCE_UM / TARGET_RATIO
+count = 1
+while expanded(count) > target:
+    count += 1
+for n in (1, count - 1, count):
+    print(f"n = {n} : U ≈ {fr(expanded(n))} µm")
+print(f"plus petit n pour U ≤ {fr(target, 0)} µm : {count}")
+print(f"limite quand n grandit : {fr(COVERAGE_FACTOR * sqrt(U_CAL_SQ + U_BIAS_SQ))} µm")
+```
+
+![Exercice 5 : incertitude élargie U(n) = 2 √(0,2725 + 2,25 / n) selon le nombre n de mesures par pièce ; 3,18 µm pour n = 1, 2,02 pour n = 3, 1,83 pour n = 4 ; objectif 2 µm atteint à partir de n = 4 ; asymptote 1,04 µm](img/mmt-repetitions.svg)
+
+**Sur le graphe.**
+
+- **Points bleus.** Ce sont les valeurs de $U(n)$ pour $n$ de 1 à 10.
+- **Tirets rouges.** L'objectif de 2 µm est franchi entre $n = 3$ et $n = 4$.
+- **Tirets violets.** L'asymptote à 1,04 µm, que la courbe ne franchit jamais.
+- **Interprétation.** Répéter coûte du temps pour un gain qui s'épuise : au-delà de 4 mesures, c'est l'étalon qu'il faut améliorer.
+
+## Exercice 6 — La pièce sortie de l'usinage
+
+**Difficulté : 4/5**
 
 Dans l'exemple, une pièce sort de la machine-outil et arrive à 24 °C, alors que l'étalon est à 20 °C. On ne corrige pas la dilatation.
 
 1. Quelle erreur la température peut-elle causer sur le diamètre ?
 2. Ajoutée au budget comme une erreur bornée, que devient $U$ ?
 
-![Exercice 3 : la pièce arrive à 24 °C au lieu de 20 °C ; l'erreur de dilatation possible, 2,3 µm, ajoutée au budget comme une erreur bornée donne u_w ≈ 1,33 µm, presque autant que la répétabilité ; U passe de ≈ 3,2 à ≈ 4,1 µm](img/mmt-graphe-ex3.svg)
+![Exercice 6 : la pièce arrive à 24 °C au lieu de 20 °C ; l'erreur de dilatation possible, 2,3 µm, ajoutée au budget comme une erreur bornée donne u_w ≈ 1,33 µm, presque autant que la répétabilité ; U passe de ≈ 3,2 à ≈ 4,1 µm](img/mmt-graphe-ex3.svg)
 
 **Solution**
 
@@ -497,6 +748,123 @@ print(f"part de la température dans u_c² : {temperature_share:.0f} %")
 - **Part de la température.** Avec $u_w^2 \approx 1{,}76$ µm² sur ≈ 4,29 µm², elle pèse à elle seule ≈ 41 % de la somme des carrés.
 - **Interprétation.** C'est la source la plus facile à supprimer : il suffit de laisser la pièce refroidir.
 
+## Exercice 7 — La dérive de la machine au fil de la journée (exercice pivot : planifier les requalifications)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Le programme de l'exemple travaillé a, sans dérive, $u_c^2 = 2{,}5225$ µm². Mais la salle se réchauffe au cours de la journée. Le métrologue mesure la pièce étalon toutes les deux heures et note le biais $b$ :
+
+| Heure $t$ | 8 | 10 | 12 | 14 | 16 |
+|---|---|---|---|---|---|
+| Biais $b$ (µm) | 0,2 | 0,6 | 1,1 | 1,4 | 1,9 |
+
+Le biais est corrigé à chaque requalification, puis il dérive jusqu'à la suivante. On veut garder $U \leq 3{,}5$ µm.
+
+![Exercice 7 : la MMT mesure la pièce étalon à 8, 10, 12, 14 et 16 h ; le biais monte de 0,2 à 1,9 µm à mesure que la salle se réchauffe ; entre deux requalifications espacées de Δ heures, la dérive non corrigée s'accumule](img/mmt-derive.svg)
+
+**Rappel.** [La droite des moindres carrés](../fil-5-algorithmique/moindres-carres.md) $y = \alpha x + \beta$ a pour pente $\alpha = \sum (x_i - \bar{x})(y_i - \bar{y}) / \sum (x_i - \bar{x})^2$ et passe par le point moyen $(\bar{x} \,;\, \bar{y})$.
+
+**Rappel.** [Une erreur bornée](incertitude-gum-budget.md) entre $-a$ et $+a$, sans valeur plus probable qu'une autre, suit une loi rectangulaire d'incertitude-type $a / \sqrt{3}$.
+
+1. Calculer la droite des moindres carrés $b = \alpha t + \beta$. Quelle vitesse de dérive donne-t-elle ?
+2. Entre deux requalifications espacées de $\Delta$ heures, la dérive non corrigée est au plus $\alpha \Delta$ ; par prudence, on la traite comme une erreur bornée à $\pm \alpha \Delta$. Écrire $U$ en fonction de $\Delta$.
+3. Quel intervalle $\Delta$ maximal garde $U \leq 3{,}5$ µm ? Proposer un planning.
+
+**Solution**
+
+1. **Droite.** $\bar{t} = 12$ h, $\bar{b} = 1{,}04$ µm ; $\alpha = 8{,}4 / 40 = 0{,}21$ µm/h et $\beta = 1{,}04 - 0{,}21 \times 12 = -1{,}48$ µm. La machine dérive d'environ 0,21 µm par heure.
+2. **Budget.** La dérive s'ajoute comme une erreur bornée : $u_d = 0{,}21 \, \Delta / \sqrt{3}$, d'où $U(\Delta) = 2\sqrt{2{,}5225 + (0{,}21 \, \Delta)^2 / 3}$.
+3. **Intervalle.** $U \leq 3{,}5$ donne $\Delta \leq 6{,}06$ h. Une seule requalification à 8 h laisserait 8 h de dérive jusqu'à 16 h : $U \approx 3{,}72$ µm, trop. Avec une seconde à 14 h, on reste sous 6 h, et $U \approx 3{,}49$ µm.
+
+**Décision : requalifier la MMT sur l'étalon à 8 h et à 14 h, et corriger le biais mesuré à chaque fois ; l'incertitude reste sous 3,5 µm toute la journée.**
+
+::: demonstration
+
+**Données.** Cinq couples $(t \,;\, b)$ ; $u_c^2 = 2{,}5225$ µm² sans dérive ; $k = 2$ ; objectif $U \leq 3{,}5$ µm.
+
+**On cherche.** La vitesse de dérive $\alpha$, la fonction $U(\Delta)$ et l'intervalle maximal $\Delta$.
+
+**Raisonnement.** Démonstration directe : les moindres carrés donnent la vitesse de dérive, la loi rectangulaire la transforme en incertitude-type, puis on résout une inéquation.
+
+**Étape 1, les moyennes.** On fait la moyenne des heures puis des biais :
+
+$$\bar{t} = \frac{60}{5} = 12 \qquad \bar{b} = \frac{5{,}2}{5} = 1{,}04$$
+
+**Étape 2, la pente.** Les écarts $t_i - \bar{t}$ valent −4 ; −2 ; 0 ; 2 ; 4 et les écarts $b_i - \bar{b}$ valent −0,84 ; −0,44 ; 0,06 ; 0,36 ; 0,86 :
+
+$$\sum (t_i - \bar{t})(b_i - \bar{b}) = 3{,}36 + 0{,}88 + 0 + 0{,}72 + 3{,}44 = 8{,}4$$
+
+On divise par la somme des carrés des écarts d'heures :
+
+$$\alpha = \frac{8{,}4}{16 + 4 + 0 + 4 + 16} = \frac{8{,}4}{40} = 0{,}21 \text{ µm/h}$$
+
+La droite passe par le point moyen :
+
+$$\beta = \bar{b} - \alpha \, \bar{t} = 1{,}04 - 0{,}21 \times 12 = -1{,}48$$
+
+**Étape 3, le budget avec dérive.** Une dérive bornée par $\alpha \Delta$ donne $u_d = \alpha \Delta / \sqrt{3}$, qui s'ajoute aux autres sources :
+
+$$U(\Delta) = 2\sqrt{2{,}5225 + \frac{(0{,}21 \, \Delta)^2}{3}}$$
+
+**Étape 4, l'intervalle maximal.** On divise $U \leq 3{,}5$ par 2, puis on élève au carré :
+
+$$2{,}5225 + \frac{0{,}0441 \, \Delta^2}{3} \leq 3{,}0625$$
+
+On isole $\Delta^2$, puis on prend la racine, $\Delta$ étant positif :
+
+$$\Delta^2 \leq \frac{3 \times 0{,}54}{0{,}0441} \approx 36{,}7 \qquad \Delta \leq 6{,}06 \text{ h}$$
+
+**Étape 5, les plannings.** On calcule $U$ pour 8 h puis 6 h sans requalification :
+
+$$U(8) = 2\sqrt{2{,}5225 + 0{,}9408} \approx 3{,}72 \qquad U(6) = 2\sqrt{2{,}5225 + 0{,}5292} \approx 3{,}49$$
+
+**Conclusion.** La machine dérive de 0,21 µm/h ; il faut la requalifier au moins toutes les 6 h, par exemple à 8 h et à 14 h, pour garder $U \leq 3{,}5$ µm.
+
+:::
+
+```python run
+from math import sqrt
+
+HOURS = [8, 10, 12, 14, 16]
+BIASES_UM = [0.2, 0.6, 1.1, 1.4, 1.9]
+BASE_VARIANCE = 2.5225     # µm², sans dérive
+COVERAGE_FACTOR = 2
+TARGET_UM = 3.5
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
+
+mean_t = sum(HOURS) / len(HOURS)
+mean_b = sum(BIASES_UM) / len(BIASES_UM)
+covariation = sum((t - mean_t) * (b - mean_b) for t, b in zip(HOURS, BIASES_UM))
+variation = sum((t - mean_t) ** 2 for t in HOURS)
+slope = covariation / variation
+intercept = mean_b - slope * mean_t
+print(f"dérive α = {fr(slope)} µm/h, β = {fr(intercept)} µm")
+
+
+def expanded(interval_h):
+    return COVERAGE_FACTOR * sqrt(BASE_VARIANCE + (slope * interval_h) ** 2 / 3)
+
+
+max_interval = sqrt(3 * ((TARGET_UM / COVERAGE_FACTOR) ** 2 - BASE_VARIANCE)) / slope
+print(f"intervalle maximal : {fr(max_interval)} h")
+for interval in (8, 6):
+    print(f"requalification toutes les {interval} h : U ≈ {fr(expanded(interval))} µm")
+```
+
+![Exercice 7 : à gauche, biais mesuré 0,2 ; 0,6 ; 1,1 ; 1,4 ; 1,9 µm à 8, 10, 12, 14 et 16 h, droite des moindres carrés b = 0,21 t − 1,48 ; à droite, U selon l'intervalle Δ entre requalifications : 3,49 µm à 6 h, 3,72 µm à 8 h ; limite 3,5 µm franchie à Δ ≈ 6,06 h](img/mmt-derive-graphe.svg)
+
+**Sur le graphe.**
+
+- **Points et droite, à gauche.** Les cinq biais s'alignent presque sur la droite des moindres carrés, de pente 0,21 µm/h.
+- **Courbe violette, à droite.** C'est $U$ selon l'intervalle entre deux requalifications.
+- **Tirets rouges.** La limite de 3,5 µm coupe la courbe vers 6,06 h.
+- **Points.** 6 h, en vert, est sous la limite ; 8 h, en rouge, au-dessus.
+- **Interprétation.** La droite transforme cinq contrôles en une vitesse de dérive, et le budget transforme cette vitesse en un planning de requalification.
+
 # Ce qu'il faut retenir
 
 - Une MMT palpe des points et calcule la forme des moindres carrés ; le nombre et la place des points décident des défauts qu'elle voit.
@@ -512,10 +880,14 @@ print(f"part de la température dans u_c² : {temperature_share:.0f} %")
 |---|---|---|
 | Comprendre le diamètre affiché | cercle des moindres carrés | Les formules |
 | Voir un défaut de forme | plus de points, bien répartis | Les formules |
-| Vérifier la machine | écart sur étalon ≤ $E$ (ISO 10360) | Exercice 1 |
+| Énoncer une mesure de série | lecture − biais, $\pm U$, comparé à la tolérance | Exercice 1 |
+| Vérifier la machine | écart sur étalon ≤ $E$ (ISO 10360) | Exercice 2 |
 | Chiffrer l'incertitude d'un programme | $U = k\sqrt{u_{\text{cal}}^2 + u_p^2 + u_b^2 + u_w^2}$ | Exemple travaillé |
-| Choisir un programme | comparer $U$ des deux programmes | Exercice 2 |
-| Traiter la température | stabiliser ou corriger ; sinon $u_w = \Delta / \sqrt{3}$ | Exercice 3 |
+| Choisir un programme | comparer $U$ des deux programmes | Exercice 3 |
+| Séparer position et forme | cercle de 4 points : centre, rayon, écarts | Exercice 4 |
+| Choisir le nombre de mesures | plus petit $n$ tel que $U(n) \leq$ objectif | Exercice 5 |
+| Traiter la température | stabiliser ou corriger ; sinon $u_w = \Delta / \sqrt{3}$ | Exercice 6 |
+| Planifier les requalifications | dérive par moindres carrés, $u_d = \alpha \Delta / \sqrt{3}$ | Exercice 7 |
 
 # Ressources et liens
 
