@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="820" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : campagne de 1 000 h sur 10 presses identiques (bleu), λ = 0,0002 par heure, sans réparation ; la commande exige au moins 8 presses en marche jusqu&#x27;au bout ; options : révision des 10 presses (1 200 € chacune, λ devient 0,0001) ou location d&#x27;une 11e presse (pointillés, 3 000 €) ; pénalité 60 000 €</title>
+<rect x="1" y="1" width="818" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="40" y="70" width="56" height="90" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="52" y="84" width="32" height="14" fill="#2563eb"/>
+<line x1="68" y1="98" x2="68" y2="130" stroke="#2563eb" stroke-width="4"/>
+<rect x="48" y="132" width="40" height="10" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="68.0" y="182.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">1</text>
+<rect x="110" y="70" width="56" height="90" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="122" y="84" width="32" height="14" fill="#2563eb"/>
+<line x1="138" y1="98" x2="138" y2="130" stroke="#2563eb" stroke-width="4"/>
+<rect x="118" y="132" width="40" height="10" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="138.0" y="182.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">2</text>
+<rect x="180" y="70" width="56" height="90" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="192" y="84" width="32" height="14" fill="#2563eb"/>
+<line x1="208" y1="98" x2="208" y2="130" stroke="#2563eb" stroke-width="4"/>
+<rect x="188" y="132" width="40" height="10" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="208.0" y="182.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">3</text>
+<rect x="250" y="70" width="56" height="90" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="262" y="84" width="32" height="14" fill="#2563eb"/>
+<line x1="278" y1="98" x2="278" y2="130" stroke="#2563eb" stroke-width="4"/>
+<rect x="258" y="132" width="40" height="10" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="278.0" y="182.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">4</text>
+<rect x="320" y="70" width="56" height="90" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="332" y="84" width="32" height="14" fill="#2563eb"/>
+<line x1="348" y1="98" x2="348" y2="130" stroke="#2563eb" stroke-width="4"/>
+<rect x="328" y="132" width="40" height="10" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="348.0" y="182.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">5</text>
+<rect x="390" y="70" width="56" height="90" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="402" y="84" width="32" height="14" fill="#2563eb"/>
+<line x1="418" y1="98" x2="418" y2="130" stroke="#2563eb" stroke-width="4"/>
+<rect x="398" y="132" width="40" height="10" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="418.0" y="182.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">6</text>
+<rect x="460" y="70" width="56" height="90" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="472" y="84" width="32" height="14" fill="#2563eb"/>
+<line x1="488" y1="98" x2="488" y2="130" stroke="#2563eb" stroke-width="4"/>
+<rect x="468" y="132" width="40" height="10" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="488.0" y="182.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">7</text>
+<rect x="530" y="70" width="56" height="90" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="542" y="84" width="32" height="14" fill="#2563eb"/>
+<line x1="558" y1="98" x2="558" y2="130" stroke="#2563eb" stroke-width="4"/>
+<rect x="538" y="132" width="40" height="10" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="558.0" y="182.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">8</text>
+<rect x="600" y="70" width="56" height="90" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="612" y="84" width="32" height="14" fill="#2563eb"/>
+<line x1="628" y1="98" x2="628" y2="130" stroke="#2563eb" stroke-width="4"/>
+<rect x="608" y="132" width="40" height="10" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="628.0" y="182.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">9</text>
+<rect x="670" y="70" width="56" height="90" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="682" y="84" width="32" height="14" fill="#2563eb"/>
+<line x1="698" y1="98" x2="698" y2="130" stroke="#2563eb" stroke-width="4"/>
+<rect x="678" y="132" width="40" height="10" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="698.0" y="182.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">10</text>
+<rect x="740" y="70" width="56" height="90" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="6 4"/>
+<rect x="752" y="84" width="32" height="14" fill="#ea580c"/>
+<line x1="768" y1="98" x2="768" y2="130" stroke="#ea580c" stroke-width="4"/>
+<rect x="748" y="132" width="40" height="10" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="768.0" y="182.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">11</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="44.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">campagne de 1 000 h, sans réparation : au moins 8 presses sur 10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="220.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">λ = 0,0002 par heure</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="248.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">révision : 1 200 € par presse, λ = 0,0001</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="276.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">11e presse louée : 3 000 €</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="248.0" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">commande perdue :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="276.0" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">60 000 €</text>
+</svg>

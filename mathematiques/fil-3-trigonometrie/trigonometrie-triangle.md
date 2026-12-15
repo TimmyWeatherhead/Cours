@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-TRI-TTRI-001
 titre: Trigonométrie dans le triangle rectangle : cosinus, sinus, tangente
 niveau: debutant
 classe: 3ème

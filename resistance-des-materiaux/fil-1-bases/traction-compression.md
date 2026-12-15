@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-BAS-TCOM-001
 titre: Traction et compression : dimensionner une pièce tendue
 niveau: avance
 classe: BAC+1

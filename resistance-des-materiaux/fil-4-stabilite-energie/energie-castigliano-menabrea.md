@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-STB-ECAS-001
 titre: Énergie de déformation, théorèmes de Castigliano et de Ménabréa
 niveau: expert
 classe: BAC+4

@@ -711,12 +711,13 @@
     ]
   },
   "agents": {
-    "$comment": "Agents IA : registre (nom, fonction, sources, nombre de passes) et journal des passes par cours. Le vérificateur exige, pour chaque cours des dossiers d'un agent, toutes ses passes, numérotées, avec constats, la dernière faite sur le texte actuel (empreinte). Les champs d'en-tête de « fingerprint_ignored_fields » (classement, comme la filière) ne comptent pas dans l'empreinte : les ajouter ne demande pas de refaire les passes. Les lignes de « fingerprint_ignored_lines » (vidéos choisies de « Ressources et liens », liens externes qu'aucun agent ne relit) non plus.",
+    "$comment": "Agents IA : registre (nom, fonction, sources, nombre de passes) et journal des passes par cours. Le vérificateur exige, pour chaque cours des dossiers d'un agent, toutes ses passes, numérotées, avec constats, la dernière faite sur le texte actuel (empreinte). Les champs d'en-tête de « fingerprint_ignored_fields » (classement, comme la filière, ou référence du catalogue, « id ») ne comptent pas dans l'empreinte : les ajouter ne demande pas de refaire les passes. Les lignes de « fingerprint_ignored_lines » (vidéos choisies de « Ressources et liens », liens externes qu'aucun agent ne relit) non plus.",
     "registry": "agents.json",
     "journal": "guide-redaction/journal-agents.json",
     "fingerprint_length": 12,
     "fingerprint_ignored_fields": [
-      "filiere"
+      "filiere",
+      "id"
     ],
     "fingerprint_ignored_lines": "^- \\[Vidéo — [^\\]]+\\]\\(https://[^)\\s]+\\)$",
     "required_fields": [
@@ -1696,7 +1697,7 @@
   },
   "exercise_levels": {
     "$comment": "Demande de Timmy (2026-12-14) : 7 exercices par cours, de difficulté 1 à 5 par rapport à la classe du cours (1 = facile pour la classe, 5 = très difficile et mêlant une à deux notions d'autres cours, avec un rappel et un lien vers l'autre cours). Chaque exercice de la section « section » a, juste sous son titre, la ligne « marker » ; difficultés de « lowest » à « highest », jamais en baisse, chacune au moins une fois ; un exercice de difficulté « mixed_from » ou plus a un paragraphe « recall_marker » et un lien vers un autre cours du dépôt (.md). Contrôlé dans les cours de « folders » (chapitre ou fichier) : un cours y entre quand ses exercices sont repris. Codes : exercice-nombre, exercice-difficulte, exercice-progression, exercice-rappel.",
-    "folders": ["mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs", "mathematiques/fil-3-trigonometrie"],
+    "folders": ["mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs", "mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique"],
     "section": "Exercices corrigés",
     "title": "^## Exercice (\\d+) — \\S",
     "count": 7,

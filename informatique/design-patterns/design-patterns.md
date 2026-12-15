@@ -1,4 +1,5 @@
 ---
+id: Timmy-INF-DPA-DPAT-003
 titre: "Patrons de conception : principes SOLID et patrons de création"
 niveau: intermediaire
 classe: BAC+2

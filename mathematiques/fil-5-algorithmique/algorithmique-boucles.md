@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-ALG-ABOU-001
 titre: Algorithmique et boucles : faire répéter la machine
 niveau: debutant
 classe: Seconde
@@ -207,7 +208,7 @@ temps = 0                   # avant la boucle : on part de zéro
 for i in range(40):         # 40 tours, i = 0 à 39
     temps = temps + 12 + 3  # dans la boucle : perçage + déplacement
 print(temps, "s")           # après la boucle : on lit le résultat
-print(temps / 60, "min")
+print(f"{temps / 60:g} min")
 ```
 
 Le programme affiche 600 s, soit 10 min.
@@ -244,7 +245,72 @@ du cycle. Optimiser l'ordre de perçage pour raccourcir les déplacements est un
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Lire une boucle
+## Exercice 1 — Le temps de vissage d'un robot
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un robot met 10 s à se mettre en place, puis pose 12 vis, à raison de 4 s par vis. On calcule le temps total avec ce programme :
+
+```python
+t = 10
+for i in range(12):
+    t = t + 4
+```
+
+1. Combien de tours fait la boucle ?
+2. Que vaut `t` après le premier tour ? Après le deuxième ?
+3. Que vaut `t` à la fin ? Retrouver ce résultat par un seul calcul.
+
+**Solution**
+
+1. **Nombre de tours.** `range(12)` donne les valeurs de 0 à 11 : 12 tours, un par vis.
+2. **Premiers tours.** $t = 10 + 4 = 14$, puis $t = 14 + 4 = 18$.
+3. **Valeur finale.** Chaque tour ajoute 4 : $t = 10 + 12 \times 4 = 58$ s.
+
+::: demonstration
+
+**Données.** $t \leftarrow 10$, puis 12 fois $t \leftarrow t + 4$.
+
+**On cherche.** La valeur de $t$ en fin de programme.
+
+**Raisonnement.** Démonstration directe : on suit la variable tour par tour, puis on regroupe les ajouts.
+
+**Étape 1.** La boucle bornée fait un tour pour chaque valeur $i = 0, 1, \ldots, 11$, soit 12 tours.
+
+**Étape 2.** Après $k$ tours, on a ajouté $k$ fois 4 : $t = 10 + 4k$. Pour $k = 1$ et $k = 2$, on trouve 14 et 18.
+
+**Étape 3.** Après les 12 tours :
+
+$$t = 10 + 4 \times 12 = 10 + 48 = 58$$
+
+**Conclusion.** Le vissage complet dure 58 s.
+
+:::
+
+```python run
+SETUP = 10        # s
+PER_SCREW = 4     # s
+SCREWS = 12
+
+t = SETUP
+for i in range(SCREWS):
+    t = t + PER_SCREW
+print(f"temps total : {t} s")
+print(f"calcul direct : {SETUP + SCREWS * PER_SCREW} s")
+```
+
+![Exercice 1 : la valeur de t après chaque tour de boucle, de 0 à 12 tours : 10 s au départ, puis 4 s de plus à chaque vis, jusqu'à t = 58 s au 12e tour](img/boucles-vis.svg)
+
+**Sur le graphe.**
+
+- **Premier point.** Le départ, avant la boucle : $t = 10$ s.
+- **Points suivants.** Ils montent tous de la même marche, 4 s par tour.
+- **Dernier point.** Au 12e tour, $t = 58$ s.
+- **Interprétation.** Ajouter toujours la même quantité donne des points alignés : la boucle calcule ici une fonction affine.
+
+## Exercice 2 — Lire une boucle
+
+**Difficulté : 2/5**
 
 Que vaut `s` après ce programme ?
 
@@ -309,7 +375,9 @@ print("valeur finale de s :", s)
 - **Marches.** La marche entre deux barres vaut `i` : $s_{i} = s_{i-1} + i$, soit $+1$, $+2$, $+3$, $+4$.
 - **Interprétation.** Les marches grandissent : ce n'est plus une droite comme dans l'exemple, où l'on ajoutait toujours 15.
 
-## Exercice 2 — La boucle qui cherche √10
+## Exercice 3 — La boucle qui cherche √10
+
+**Difficulté : 3/5**
 
 On cherche un nombre $x$ tel que $x^2 = 10$ avec la boucle :
 
@@ -374,8 +442,8 @@ tours = 0
 while x**2 < 10:
     x = x + 0.5
     tours = tours + 1
-print("x final :", x, "  tours :", tours)
-print("racine de 10 :", round(10**0.5, 3))
+print(f"x final : {x:g}   tours : {tours}".replace(".", ","))
+print(f"racine de 10 : {10**0.5:.3f}".replace(".", ","))
 ```
 
 ![La courbe y = x² et la ligne y = 10 ; les essais de 0 à 3 par pas de 0,5 (carré inférieur à 10) et l'arrêt à 3,5 (carré 12,25) ; la solution √10 ≈ 3,162 entre 3 et 3,5](img/boucles-graphe-ex2.svg)
@@ -387,7 +455,159 @@ print("racine de 10 :", round(10**0.5, 3))
 - **Solution exacte.** La courbe croise la ligne en $\sqrt{10} \approx 3{,}162$.
 - **Interprétation.** La boucle a encadré la solution entre 3 et 3,5, sans la trouver.
 
-## Exercice 3 — Trier un lot de pièces (exercice pivot : contrôle qualité)
+## Exercice 4 — Quand changer une meule ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une meule neuve mesure 300 mm de diamètre. Chaque dressage lui retire 0,8 mm de diamètre. On la change dès que son diamètre passe sous 250 mm.
+
+```python
+d = 300
+n = 0
+while d >= 250:
+    d = d - 0.8
+    n = n + 1
+```
+
+1. Que comptent les variables `d` et `n` ?
+2. Exprimer $d$ en fonction de $n$, puis trouver par le calcul la valeur de `n` à la sortie de la boucle.
+3. Que vaut `d` à la sortie ?
+
+**Solution**
+
+1. **Les variables.** `d` est le diamètre de la meule ; `n` compte les dressages.
+2. **Le calcul.** Après $n$ dressages, $d = 300 - 0{,}8n$. La boucle s'arrête au premier $n$ tel que $300 - 0{,}8n < 250$, c'est-à-dire $0{,}8n > 50$, soit $n > 62{,}5$. Donc $n = 63$.
+3. **Diamètre final.** $d = 300 - 0{,}8 \times 63 = 249{,}6$ mm.
+
+::: demonstration
+
+**Données.** $d \leftarrow 300$, $n \leftarrow 0$ ; tant que $d \geq 250$ : $d \leftarrow d - 0{,}8$ et $n \leftarrow n + 1$.
+
+**On cherche.** Les valeurs de $n$ et de $d$ à la sortie de la boucle.
+
+**Raisonnement.** Démonstration directe : on exprime $d$ après $n$ tours, puis on résout l'inéquation qui arrête la boucle.
+
+**Étape 1.** Chaque tour retire 0,8 et ajoute 1 à $n$, donc après $n$ tours :
+
+$$d = 300 - 0{,}8n$$
+
+**Étape 2.** La boucle s'arrête dès que $d < 250$ :
+
+$$300 - 0{,}8n < 250$$
+
+**Étape 3.** On retire 300 des deux membres :
+
+$$-0{,}8n < -50$$
+
+**Étape 4.** On divise par $-0{,}8$, qui est négatif : le sens de l'inégalité change.
+
+$$n > 62{,}5$$
+
+**Étape 5.** $n$ est entier : le premier entier qui convient est 63. Contrôle : pour $n = 62$, $d = 250{,}4 \geq 250$ ; pour $n = 63$, $d = 249{,}6 < 250$.
+
+**Conclusion.** La boucle s'arrête avec $n = 63$ et $d = 249{,}6$ mm.
+
+:::
+
+```python run
+NEW_DIAMETER = 300    # mm
+PER_DRESSING = 0.8    # mm
+LIMIT = 250           # mm
+
+d = NEW_DIAMETER
+n = 0
+while d >= LIMIT:
+    d = d - PER_DRESSING
+    n = n + 1
+print(f"n = {n} dressages ; d = {d:.1f} mm".replace(".", ","))
+```
+
+![Exercice 4 : diamètre de la meule après n dressages, d = 300 − 0,8 n (mm), pour n de 0 à 70 ; la limite 250 mm est franchie au 63e dressage, d = 249,6 mm ; au 62e, d = 250,4 mm](img/boucles-meule.svg)
+
+**Sur le graphe.**
+
+- **Points bleus.** Le diamètre après chaque dressage, sur la droite $d = 300 - 0{,}8n$.
+- **Ligne rouge.** La limite de 250 mm.
+- **Point orange.** Le 63e dressage, le premier sous la ligne : la boucle s'arrête là.
+- **Interprétation.** La boucle trouve par essais ce que l'inéquation donne en trois lignes ; les deux méthodes se contrôlent l'une l'autre.
+
+## Exercice 5 — Analyser des temps de cycle
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une cellule d'usinage enregistre les durées de ses 12 derniers cycles, en secondes :
+
+58 ; 61 ; 57 ; 63 ; 59 ; 60 ; 66 ; 58 ; 57 ; 62 ; 59 ; 60
+
+1. Écrire un algorithme qui parcourt la liste et calcule, en un seul passage : la durée moyenne, la durée maximale et le numéro du cycle le plus long, et le nombre de cycles de plus de 60 s.
+2. Donner les résultats.
+3. Un élève initialise le maximum à 0. Un autre l'initialise à la première durée de la liste. Les deux méthodes donnent-elles ici le même résultat ? Laquelle est la plus sûre ?
+
+**Solution**
+
+1. **L'algorithme.**
+   - **Avant la boucle.** Une somme à 0, un compteur à 0, le maximum égal à la première durée et son numéro à 1.
+   - **Dans la boucle, pour chaque cycle.** Ajouter la durée à la somme ; si elle dépasse 60, ajouter 1 au compteur ; si elle dépasse le maximum, la garder avec son numéro.
+   - **Après la boucle.** Diviser la somme par 12.
+2. **Résultats.** La somme vaut 720, donc la moyenne est 60 s. Le maximum est 66 s, au cycle 7. Quatre cycles dépassent 60 s : 61, 63, 66 et 62.
+3. **Initialisation.** Ici, toutes les durées sont positives : les deux méthodes trouvent 66. Mais partir de la première valeur marche toujours, même pour des valeurs négatives (un écart à une cote, par exemple) ; partir de 0 donnerait alors un maximum faux.
+
+::: demonstration
+
+**Données.** Les 12 durées de la liste.
+
+**On cherche.** La moyenne, le maximum et sa position, le nombre de durées strictement supérieures à 60.
+
+**Raisonnement.** Démonstration directe : on déroule la boucle en tenant à jour une somme, un compteur et le plus grand élément vu.
+
+**Étape 1, la somme.** On additionne les 12 durées :
+
+$$58 + 61 + 57 + 63 + 59 + 60 + 66 + 58 + 57 + 62 + 59 + 60 = 720$$
+
+**Étape 2, la moyenne.**
+
+$$\bar{t} = \frac{720}{12} = 60 \text{ s}$$
+
+**Étape 3, le maximum.** Le maximum provisoire passe de 58 à 61 (cycle 2), à 63 (cycle 4), puis à 66 (cycle 7) ; aucune durée suivante ne dépasse 66.
+
+**Étape 4, le compteur.** Les durées strictement supérieures à 60 sont 61, 63, 66 et 62 : le compteur vaut 4. Les deux durées égales à 60 ne comptent pas.
+
+**Conclusion.** Moyenne 60 s, maximum 66 s au cycle 7, et 4 cycles de plus de 60 s.
+
+:::
+
+```python run
+CYCLES = [58, 61, 57, 63, 59, 60, 66, 58, 57, 62, 59, 60]   # s
+THRESHOLD = 60                                              # s
+
+total = 0
+slow = 0
+longest = CYCLES[0]
+longest_index = 1
+for number, duration in enumerate(CYCLES, start=1):
+    total = total + duration
+    if duration > THRESHOLD:
+        slow = slow + 1
+    if duration > longest:
+        longest = duration
+        longest_index = number
+print(f"moyenne : {total / len(CYCLES):g} s")
+print(f"maximum : {longest} s au cycle {longest_index}")
+print(f"cycles de plus de {THRESHOLD} s : {slow}")
+```
+
+![Exercice 5 : les 12 temps de cycle en secondes (58, 61, 57, 63, 59, 60, 66, 58, 57, 62, 59, 60) ; la moyenne 60 s en ligne violette ; 4 cycles au-dessus de 60 s en orange ; le maximum 66 s au cycle 7](img/boucles-cycles.svg)
+
+**Sur le graphe.**
+
+- **Barres orange.** Les 4 cycles de plus de 60 s, que le compteur a trouvés.
+- **Ligne violette.** La moyenne, 60 s : les barres qui la dépassent compensent celles qui restent dessous.
+- **Barre la plus haute.** Le cycle 7, à 66 s : c'est celui qu'il faut analyser en premier.
+- **Interprétation.** Une seule boucle suffit à tirer trois informations d'une liste, si l'on prépare les bonnes variables avant d'y entrer.
+
+## Exercice 6 — Trier un lot de pièces
+
+**Difficulté : 4/5**
 
 **Énoncé.** Un lot de 10 axes est contrôlé au micromètre. La cote demandée est 25 ± 0,2 mm, bornes comprises. Les mesures, en mm, sont :
 
@@ -413,7 +633,7 @@ print("racine de 10 :", round(10**0.5, 3))
        else:
            rebuts = rebuts + 1
    print("conformes :", conformes, "rebuts :", rebuts)
-   print("taux :", 100 * conformes / len(cotes), "%")
+   print(f"taux : {100 * conformes / len(cotes):g} %")
    ```
 
 2. **Le résultat.** Deux pièces sortent de la tolérance : 25,3 (trop grande) et 24,7 (trop petite). Les 8 autres sont conformes :
@@ -465,9 +685,9 @@ cotes = [25.1, 24.9, 25.2, 24.8, 25.0, 25.3, 24.95, 25.05, 24.7, 25.15]
 large = sum(1 for c in cotes if 24.8 <= c <= 25.2)
 strict = sum(1 for c in cotes if 24.8 < c < 25.2)
 taux = 100 * large / len(cotes)
-print("taux bornes comprises :", taux, "%")
-print("taux bornes exclues :", 100 * strict / len(cotes), "%")
-print("moyenne :", round(sum(cotes) / len(cotes), 3), "mm")
+print(f"taux bornes comprises : {taux:g} %")
+print(f"taux bornes exclues : {100 * strict / len(cotes):g} %")
+print(f"moyenne : {sum(cotes) / len(cotes):.3f} mm".replace(".", ","))
 print("lot accepté" if taux >= 90 else "lot refusé")
 ```
 
@@ -481,6 +701,107 @@ print("lot accepté" if taux >= 90 else "lot refusé")
 - **Interprétation.** La dispersion déborde des deux côtés, alors que le centre du nuage reste proche de 25.
 
 **Une boucle et une condition suffisent à trier un lot ; mais c'est l'écriture exacte de la condition, `<` ou `<=`, qui fait le contrat qualité.**
+
+## Exercice 7 — Régler un tour avant que l'outil ne s'use trop (exercice pivot : usure d'outil)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un tour usine des axes de cote $25 \pm 0{,}2$ mm. À cause de l'usure de l'outil, la pièce numéro $k$ après un réglage mesure $24{,}85 + 0{,}013k$ mm : la première mesure 24,863 mm.
+
+Le régleur recentre la machine dès qu'une pièce mesurée dépasse un seuil $S$ ; la pièce suivante repart alors à 24,863 mm. Une pièce prend 1 min, un réglage 5 min.
+
+![Exercice 7 : la cote d'un axe sur l'intervalle de tolérance de 24,8 à 25,2 mm ; réglage à 24,85 mm ; l'usure ajoute 0,013 mm par pièce ; le régleur recentre dès qu'une pièce dépasse le seuil S, 25,15 mm ou 25,19 mm ; 1 min par pièce, 5 min par réglage](img/boucles-usure.svg)
+
+**Rappel.** Résoudre une inéquation se fait comme pour une [équation](equations-calcul-litteral.md) : on fait la même opération des deux côtés, et le sens ne change pas quand on ajoute un nombre ou qu'on multiplie par un nombre positif.
+
+**Rappel.** La [moyenne](../fil-4-statistiques/statistiques-descriptives.md) d'une série est la somme de ses valeurs divisée par leur nombre.
+
+1. Écrire une boucle `while` qui trouve le numéro de la première pièce qui dépasse $S = 25{,}15$ mm.
+2. Retrouver ce numéro en résolvant une inéquation.
+3. Calculer la cote moyenne des pièces d'un cycle, du premier réglage au suivant.
+4. Pour réduire les arrêts, on propose $S = 25{,}19$ mm. Combien de pièces par heure gagne-t-on ? Que se passe-t-il pour la dernière pièce du cycle ?
+
+**Solution**
+
+1. **La boucle.** On part de $k = 0$ et d'une cote nulle ; tant que la cote ne dépasse pas $S$, on ajoute 1 à $k$ et on recalcule la cote. La boucle s'arrête à $k = 24$ : la 24e pièce mesure 25,162 mm.
+2. **L'inéquation.** $24{,}85 + 0{,}013k > 25{,}15$ donne $0{,}013k > 0{,}3$, puis $k > 23{,}08$. Le premier entier qui convient est 24.
+3. **La moyenne.** Les cotes montent régulièrement de 24,863 à 25,162 mm : leur moyenne est celle des deux extrêmes, $(24{,}863 + 25{,}162) / 2 = 25{,}0125$ mm, presque au centre de la tolérance.
+4. **Seuil à 25,19 mm.** $k > 26{,}15$, donc le cycle compte 27 pièces. Le rendement passe de $24 / 29 \times 60 \approx 49{,}7$ à $27 / 32 \times 60 \approx 50{,}6$ pièces par heure. Mais la 27e pièce mesure 25,201 mm : elle sort de la tolérance.
+
+::: demonstration
+
+**Données.** Cote de la pièce $k$ : $24{,}85 + 0{,}013k$ mm ; tolérance $[24{,}8 \,;\, 25{,}2]$ ; seuil $S = 25{,}15$ ou $25{,}19$ mm ; 1 min par pièce, 5 min par réglage.
+
+**On cherche.** La pièce qui déclenche le réglage, la moyenne d'un cycle et le rendement pour chaque seuil.
+
+**Raisonnement.** Démonstration directe : on résout l'inéquation d'arrêt de la boucle, on calcule une moyenne, puis on compare deux rendements.
+
+**Étape 1, l'inéquation.** La boucle s'arrête à la première pièce qui vérifie :
+
+$$24{,}85 + 0{,}013k > 25{,}15$$
+
+**Étape 2, on retire 24,85 des deux côtés.**
+
+$$0{,}013k > 0{,}3$$
+
+**Étape 3, on divise par 0,013, qui est positif.**
+
+$$k > 23{,}08$$
+
+Le premier entier qui convient est $k = 24$, de cote $24{,}85 + 0{,}013 \times 24 = 25{,}162$ mm.
+
+**Étape 4, la moyenne.** On groupe la 1re et la 24e pièce, la 2e et la 23e, et ainsi de suite : chaque paire a la même somme, $24{,}863 + 25{,}162 = 50{,}025$. Les 12 paires donnent une somme de $12 \times 50{,}025 = 600{,}3$ mm, d'où la moyenne :
+
+$$\frac{600{,}3}{24} = 25{,}0125 \text{ mm}$$
+
+**Étape 5, le rendement à 25,15 mm.** Un cycle dure $24 + 5 = 29$ min pour 24 pièces : $24 / 29 \times 60 \approx 49{,}7$ pièces par heure.
+
+**Étape 6, le seuil à 25,19 mm.** Le même calcul donne $0{,}013k > 0{,}34$, soit $k > 26{,}15$ : $k = 27$. Le cycle dure 32 min pour 27 pièces, soit environ 50,6 pièces par heure. La 27e pièce mesure $24{,}85 + 0{,}013 \times 27 = 25{,}201$ mm, au-dessus de 25,2 mm.
+
+**Conclusion.** Avec $S = 25{,}15$ mm, la 24e pièce déclenche le réglage, la moyenne vaut 25,0125 mm et toutes les pièces sont bonnes. Le seuil de 25,19 mm ne gagne qu'environ 0,9 pièce par heure et produit une pièce hors tolérance à chaque cycle.
+
+:::
+
+```python run
+START = 24.85          # mm, cote avant la première pièce
+WEAR = 0.013           # mm par pièce
+UPPER = 25.2           # mm, limite haute
+PART_TIME = 1          # min
+SETTING_TIME = 5       # min
+MINUTES_PER_HOUR = 60
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def cycle(threshold):
+    k = 0
+    size = 0
+    while size <= threshold:
+        k = k + 1
+        size = START + WEAR * k
+    return k, size
+
+for threshold in (25.15, 25.19):
+    parts, last = cycle(threshold)
+    sizes = [START + WEAR * k for k in range(1, parts + 1)]
+    rate = parts / (parts * PART_TIME + SETTING_TIME) * MINUTES_PER_HOUR
+    print(f"S = {fr(threshold, 2)} : {parts} pièces, dernière à {fr(last)} mm, moyenne {fr(sum(sizes) / parts, 4)} mm")
+    print(f"   {fr(rate, 1)} pièces par heure ; dernière pièce bonne : {'oui' if last <= UPPER else 'non'}")
+```
+
+![Exercice 7 : cote de chaque pièce sur deux cycles ; seuil S = 25,15 (bleu) : la 24e pièce, à 25,162 mm, déclenche le réglage ; seuil S = 25,19 (orange) : la 27e pièce sort à 25,201 mm, au-dessus de la limite 25,2 ; moyenne d'un cycle à S = 25,15 : 25,0125 mm](img/boucles-usure-graphe.svg)
+
+**Sur le graphe.**
+
+- **Points bleus.** Deux cycles avec $S = 25{,}15$ mm : la cote monte de 0,013 mm par pièce, puis retombe après le réglage.
+- **Point bleu marqué.** La 24e pièce, à 25,162 mm, juste au-dessus de la ligne violette du seuil.
+- **Cercles orange.** Avec $S = 25{,}19$ mm, la montée continue jusqu'à la 27e pièce, à 25,201 mm, au-dessus de la limite rouge.
+- **Ligne verte.** La moyenne d'un cycle, 25,0125 mm, presque au centre de la tolérance.
+- **Interprétation.** Le seuil doit laisser au moins un pas d'usure de marge sous la limite de tolérance.
+
+**Décision : on garde le seuil de 25,15 mm ; le seuil de 25,19 mm ne gagne qu'environ une pièce par heure et fait sortir une pièce de la tolérance à chaque cycle.**
 
 # Ce qu'il faut retenir
 
@@ -497,11 +818,13 @@ print("lot accepté" if taux >= 90 else "lot refusé")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Répéter $n$ fois une action | `for i in range(n)` | Les formules, exemple travaillé |
-| Répéter jusqu'à une cible | `while condition` | Les formules, exercice 2 |
+| Répéter $n$ fois une action | `for i in range(n)` | Les formules, exercice 1 |
+| Répéter jusqu'à une cible | `while condition` | Les formules, exercice 3 |
 | Cumuler une somme | initialiser avant, cumuler dedans, lire après | Exemple travaillé |
-| Suivre un programme à la main | tableau d'état, une ligne par tour | Exercice 1 |
-| Compter des pièces conformes | boucle + condition + compteur | Exercice 3 |
+| Suivre un programme à la main | tableau d'état, une ligne par tour | Exercice 2 |
+| Prévoir l'arrêt d'une boucle `while` | résoudre l'inéquation de la condition | Exercices 4 et 7 |
+| Moyenne, maximum et compteur en un passage | préparer les variables avant la boucle | Exercice 5 |
+| Compter des pièces conformes | boucle + condition + compteur | Exercice 6 |
 | Éviter la boucle infinie | une condition qui finit par devenir fausse, `<` plutôt que `!=` | Piège classique |
 
 # Ressources et liens

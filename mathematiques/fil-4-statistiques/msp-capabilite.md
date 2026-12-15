@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-STA-MCAP-001
 titre: MSP et capabilité : piloter la production par les statistiques
 niveau: avance
 classe: BAC+2
@@ -231,9 +232,9 @@ Le réglage suffit : on ne touche pas à la machine.
 mu, s, itmin, itmax = 25.01, 0.012, 24.95, 25.05
 cp = (itmax - itmin) / (6 * s)
 cpk = min(itmax - mu, mu - itmin) / (3 * s)
-print(f"Cp = {cp:.2f}, Cpk = {cpk:.2f}")
+print(f"Cp = {cp:.2f}, Cpk = {cpk:.2f}".replace(".", ","))
 mu = 25.00
-print(f"recentrée : Cpk = {min(itmax - mu, mu - itmin) / (3 * s):.2f}")
+print(f"recentrée : Cpk = {min(itmax - mu, mu - itmin) / (3 * s):.2f}".replace(".", ","))
 ```
 
 ![Cloche bleue réglée sur 25,01 et cloche grise pointillée recentrée sur 25,00, dans la tolérance 24,95 à 25,05 ; flèches de 0,04 ≈ 3,33σ vers l'IT max et de 0,06 = 5σ vers l'IT min](img/msp-graphe-ex.svg)
@@ -257,7 +258,75 @@ print(f"recentrée : Cpk = {min(itmax - mu, mu - itmin) / (3 * s):.2f}")
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Lire une carte de contrôle
+## Exercice 1 — Capable sur le papier, pas en réalité
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une cote est tolérancée $12 \pm 0{,}02$ mm. La machine a une dispersion $\sigma = 0{,}004$ mm et elle est réglée à $\mu = 12{,}005$ mm.
+
+1. Calculer $C_p$.
+2. Calculer $C_{pk}$.
+3. La machine est-elle capable au sens de l'exigence 1,33 ? Que faut-il faire ?
+
+**Solution**
+
+1. **Capabilité potentielle.** $\text{IT} = 0{,}04$ mm et $6\sigma = 0{,}024$ mm : $C_p = 0{,}04 / 0{,}024 \approx 1{,}67$.
+2. **Capabilité réelle.** La limite la plus proche est 12,02 mm, à 0,015 mm du réglage : $C_{pk} = 0{,}015 / 0{,}012 = 1{,}25$.
+3. **Décision.** $C_p \geq 1{,}33$ mais $C_{pk} < 1{,}33$ : la machine est assez précise mais mal centrée. On la recentre sur 12,000 mm ; alors $C_{pk} = C_p \approx 1{,}67$.
+
+::: demonstration
+
+**Données.** $\text{IT}_{\min} = 11{,}98$ mm ; $\text{IT}_{\max} = 12{,}02$ mm ; $\sigma = 0{,}004$ mm ; $\mu = 12{,}005$ mm.
+
+**On cherche.** $C_p$ et $C_{pk}$, puis l'action à mener.
+
+**Raisonnement.** Démonstration directe : on applique les définitions de $C_p$ et de $C_{pk}$.
+
+**Étape 1, $C_p$.** On divise l'intervalle de tolérance par $6\sigma$ :
+
+$$C_p = \frac{12{,}02 - 11{,}98}{6 \times 0{,}004} = \frac{0{,}04}{0{,}024} \approx 1{,}67$$
+
+**Étape 2, $C_{pk}$.** On mesure la distance du réglage à chaque limite, en unités de $3\sigma = 0{,}012$ mm :
+
+$$C_{pk} = \min\left(\frac{12{,}02 - 12{,}005}{0{,}012} \ ;\ \frac{12{,}005 - 11{,}98}{0{,}012}\right) = \min(1{,}25 \ ;\ 2{,}08) = 1{,}25$$
+
+**Étape 3, le recentrage.** Réglée sur 12,000 mm, la machine est à 0,02 mm des deux limites : $C_{pk} = 0{,}02 / 0{,}012 \approx 1{,}67 = C_p$.
+
+**Conclusion.** $C_p \approx 1{,}67$ mais $C_{pk} = 1{,}25 < 1{,}33$ ; un simple recentrage rend la machine capable.
+
+:::
+
+```python run
+IT_MIN, IT_MAX = 11.98, 12.02  # mm
+SIGMA = 0.004                  # mm
+SETTING = 12.005               # mm
+REQUIRED = 1.33
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def cpk(mu):
+    return min(IT_MAX - mu, mu - IT_MIN) / (3 * SIGMA)
+
+cp = (IT_MAX - IT_MIN) / (6 * SIGMA)
+print(f"Cp ≈ {fr(cp)} ; Cpk = {fr(cpk(SETTING))} ; capable : {'oui' if cpk(SETTING) >= REQUIRED else 'non'}")
+centre = (IT_MIN + IT_MAX) / 2
+print(f"recentrée sur {fr(centre, 3)} mm : Cpk ≈ {fr(cpk(centre))}")
+```
+
+![Exercice 1 : cote 12 ± 0,02 mm (limites rouges 11,98 et 12,02) ; cloche de moyenne μ = 12,005 mm ; distance à la limite haute 0,015 mm, soit Cpk = 1,25 ; distance à la limite basse 0,025 mm (2,08) ; Cp ≈ 1,67](img/msp-cpk-simple.svg)
+
+**Sur le graphe.**
+
+- **Cloche bleue.** Les cotes produites, étroites par rapport à la tolérance : c'est le $C_p$ élevé.
+- **Flèche orange.** La cloche est poussée vers 12,02 mm ; il ne reste que 0,015 mm de marge de ce côté.
+- **Interprétation.** $C_{pk}$ regarde la marge la plus courte : un recentrage de 0,005 mm suffit à la porter à 0,02 mm.
+
+## Exercice 2 — Lire une carte de contrôle
+
+**Difficulté : 2/5**
 
 Sur une carte des moyennes ($n = 5$, $\mu = 30{,}00$ mm, $\sigma = 0{,}04$ mm), les six derniers prélèvements donnent : 30,01 · 30,00 · 30,02 · 30,03 · 30,05 · 30,08.
 
@@ -304,8 +373,8 @@ $$LCL = 30{,}00 - 3 \times 0{,}0179 \approx 29{,}946 \text{ mm}$$
 mu, s, n = 30.00, 0.04, 5
 e = s / n ** 0.5
 points = [30.01, 30.00, 30.02, 30.03, 30.05, 30.08]
-print(f"UCL = {mu + 3 * e:.3f}  LCL = {mu - 3 * e:.3f}  surveillance = {mu + 2 * e:.3f}")
-print("hors limites :", [i + 1 for i, x in enumerate(points) if x > mu + 3 * e or x < mu - 3 * e])
+print(f"UCL = {mu + 3 * e:.3f}  LCL = {mu - 3 * e:.3f}  surveillance = {mu + 2 * e:.3f}".replace(".", ","))
+print(f"hors limites : {[i + 1 for i, x in enumerate(points) if x > mu + 3 * e or x < mu - 3 * e]}")
 ```
 
 ![Carte de six moyennes : CL = 30,00, UCL ≈ 30,054, LCL ≈ 29,946, zone jaune entre ≈ 30,036 et ≈ 30,054 ; le point 5 (30,05) est orange dans la zone jaune, le point 6 (30,08) rouge au-dessus de UCL](img/msp-graphe-ex1.svg)
@@ -317,7 +386,9 @@ print("hors limites :", [i + 1 for i, x in enumerate(points) if x > mu + 3 * e o
 - **Point 6.** Il sort au-dessus du trait rouge : $30{,}08 > UCL \approx 30{,}054$.
 - **Interprétation.** La pente régulière de la ligne bleue, plus que le seul dernier point, montre la dérive.
 
-## Exercice 2 — Chiffrer un décentrage en pièces par million
+## Exercice 3 — Chiffrer un décentrage en pièces par million
+
+**Difficulté : 3/5**
 
 On reprend la machine de l'exemple : 25 ± 0,05 mm, $\sigma = 0{,}012$ mm.
 
@@ -347,7 +418,7 @@ from statistics import NormalDist
 for mu in (25.01, 25.00):
     X = NormalDist(mu, 0.012)
     haut, bas = 1 - X.cdf(25.05), X.cdf(24.95)
-    print(f"μ = {mu:.2f} : au-dessus ≈ {haut*1e6:.1f} ppm, en dessous ≈ {bas*1e6:.1f} ppm")
+    print(f"μ = {mu:.2f} : au-dessus ≈ {haut*1e6:.1f} ppm, en dessous ≈ {bas*1e6:.1f} ppm".replace(".", ","))
 ```
 
 ::: demonstration
@@ -382,7 +453,7 @@ soit ≈ 31 ppm.
 from statistics import NormalDist
 haut = 1 - NormalDist(25.01, 0.012).cdf(25.05)
 centre = 2 * (1 - NormalDist(25.00, 0.012).cdf(25.05))
-print(f"décentrée : ≈ {haut * 1e6:.0f} ppm au-dessus ; recentrée : ≈ {centre * 1e6:.0f} ppm ; rapport ≈ {haut / centre:.1f}")
+print(f"décentrée : ≈ {haut * 1e6:.0f} ppm au-dessus ; recentrée : ≈ {centre * 1e6:.0f} ppm ; rapport ≈ {haut / centre:.1f}".replace(".", ","))
 ```
 
 ![Zoom sur la queue haute de 25,045 à 25,07 mm, densité de 0 à 0,6 : réglée sur 25,01, hauteur ≈ 0,129 en 25,05 et aire rouge de ≈ 429 ppm ; recentrée, hauteur ≈ 0,006 et ≈ 15 ppm au-dessus (≈ 31 ppm avec les deux côtés)](img/msp-graphe-ex2.svg)
@@ -394,7 +465,174 @@ print(f"décentrée : ≈ {haut * 1e6:.0f} ppm au-dessus ; recentrée : ≈ {cen
 - **À droite.** Recentrée, la courbe est presque à zéro : $f(25{,}05) \approx 0{,}006$, aire de ≈ 15,5 ppm au-dessus de 25,05 ; la queue basse en ajoute autant, soit ≈ 31 ppm en tout.
 - **Interprétation.** $429/15{,}5 \approx 28$ : recentrer divise par environ vingt-huit les pièces trop grandes, et $429/31 \approx 14$ : par environ quatorze l'ensemble des rebuts.
 
-## Exercice 3 — Régler en tenant compte de l'usure (exercice pivot : changement d'outil)
+## Exercice 4 — Estimer la capabilité à partir d'une carte
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une cote est tolérancée $50 \pm 0{,}04$ mm. On a relevé 25 échantillons de 5 pièces. La moyenne des moyennes vaut $\bar{\bar{x}} = 50{,}003$ mm, et la moyenne des étendues $\bar{R} = 0{,}0186$ mm. Pour des échantillons de 5 pièces, on estime l'écart type par $\hat{\sigma} = \bar{R} / d_2$, avec $d_2 = 2{,}326$.
+
+1. Estimer $\sigma$.
+2. Calculer $C_p$ et $C_{pk}$. La machine est-elle capable ?
+3. Calculer les limites de la carte des moyennes pour la suite de la production.
+
+**Solution**
+
+1. **Écart type.** $\hat{\sigma} = 0{,}0186 / 2{,}326 \approx 0{,}0080$ mm.
+2. **Capabilités.** $C_p = 0{,}08 / (6 \times 0{,}0080) \approx 1{,}67$. La limite la plus proche est 50,04 mm, à 0,037 mm : $C_{pk} = 0{,}037 / 0{,}024 \approx 1{,}54$. Les deux dépassent 1,33 : la machine est capable.
+3. **Limites.** $3\hat{\sigma} / \sqrt{5} \approx 0{,}0107$ mm : $UCL \approx 50{,}0137$ mm et $LCL \approx 49{,}9923$ mm.
+
+::: demonstration
+
+**Données.** Tolérance de 49,96 à 50,04 mm ; 25 échantillons de $n = 5$ pièces ; $\bar{\bar{x}} = 50{,}003$ mm ; $\bar{R} = 0{,}0186$ mm ; $d_2 = 2{,}326$.
+
+**On cherche.** $\hat{\sigma}$, $C_p$, $C_{pk}$ et les limites de la carte des moyennes.
+
+**Raisonnement.** Démonstration directe : estimation de $\sigma$ par l'étendue moyenne, puis application des formules de capabilité et des limites de contrôle.
+
+**Étape 1, l'écart type.** On divise l'étendue moyenne par $d_2$ :
+
+$$\hat{\sigma} = \frac{\bar{R}}{d_2} = \frac{0{,}0186}{2{,}326} \approx 0{,}0080 \text{ mm}$$
+
+**Étape 2, $C_p$.** L'intervalle de tolérance vaut 0,08 mm :
+
+$$C_p = \frac{0{,}08}{6 \times 0{,}0080} \approx 1{,}67$$
+
+**Étape 3, $C_{pk}$.** Le réglage est à $50{,}04 - 50{,}003 = 0{,}037$ mm de la limite haute et à 0,043 mm de la limite basse. Avec $3\hat{\sigma} \approx 0{,}024$ mm :
+
+$$C_{pk} = \min\left(\frac{0{,}037}{0{,}024} \ ;\ \frac{0{,}043}{0{,}024}\right) \approx \min(1{,}54 \ ;\ 1{,}79) = 1{,}54$$
+
+**Étape 4, les limites de la carte.** L'écart type d'une moyenne de 5 pièces vaut $\hat{\sigma} / \sqrt{5} \approx 0{,}00358$ mm :
+
+$$UCL = 50{,}003 + 3 \times 0{,}00358 \approx 50{,}0137 \qquad LCL \approx 49{,}9923$$
+
+**Conclusion.** $\hat{\sigma} \approx 0{,}0080$ mm, $C_p \approx 1{,}67$ et $C_{pk} \approx 1{,}54$ : la machine est capable ; on surveille la suite avec $LCL \approx 49{,}9923$ mm et $UCL \approx 50{,}0137$ mm.
+
+:::
+
+```python run
+from math import sqrt
+
+IT_MIN, IT_MAX = 49.96, 50.04  # mm
+GRAND_MEAN = 50.003            # mm
+MEAN_RANGE = 0.0186            # mm
+D2 = 2.326                     # constant for samples of 5
+N = 5
+
+
+def fr(value, digits=4):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+sigma = MEAN_RANGE / D2
+cp = (IT_MAX - IT_MIN) / (6 * sigma)
+cpk = min(IT_MAX - GRAND_MEAN, GRAND_MEAN - IT_MIN) / (3 * sigma)
+half = 3 * sigma / sqrt(N)
+print(f"σ ≈ {fr(sigma)} mm ; Cp ≈ {fr(cp, 2)} ; Cpk ≈ {fr(cpk, 2)}")
+print(f"carte : LCL ≈ {fr(GRAND_MEAN - half)} mm, UCL ≈ {fr(GRAND_MEAN + half)} mm")
+```
+
+![Exercice 4 : cloche estimée de moyenne x̄ = 50,003 mm et σ ≈ 0,0080 mm dans la tolérance 50 ± 0,04 mm (limites 49,96 et 50,04) ; 3σ ≈ 0,024 mm ; distances aux limites 0,037 mm (Cpk ≈ 1,54) et 0,043 mm ; Cp ≈ 1,67](img/msp-estimation.svg)
+
+**Sur le graphe.**
+
+- **Cloche bleue.** Elle est tracée avec la moyenne et l'écart type estimés ; la partie colorée couvre $\pm 3\hat{\sigma}$.
+- **Flèches.** La marge la plus courte, 0,037 mm vers 50,04, vaut plus de 1,5 fois $3\hat{\sigma}$.
+- **Interprétation.** L'étendue, facile à lire sur chaque échantillon, suffit à estimer la dispersion de la machine.
+
+## Exercice 5 — Jusqu'où peut-on laisser dériver le réglage ?
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une cote est tolérancée $25 \pm 0{,}05$ mm, et la machine a une dispersion $\sigma = 0{,}010$ mm. On note $\delta$ le décentrage du réglage : $\mu = 25 + \delta$.
+
+1. Calculer $C_p$. Exprimer $C_{pk}$ en fonction de $\delta$.
+2. Pour quels décentrages a-t-on $C_{pk} \geq 4/3$ ?
+3. Au décentrage limite, combien de pièces par million sortent de la tolérance ?
+4. L'usure fait dériver le réglage jusqu'à 0,015 mm entre deux contrôles. Quel écart type faudrait-il pour garder $C_{pk} \geq 4/3$ ?
+
+**Solution**
+
+1. **Capabilités.** $C_p = 0{,}10 / 0{,}06 \approx 1{,}67$. La limite la plus proche est à $0{,}05 - |\delta|$, donc $C_{pk} = (0{,}05 - |\delta|) / 0{,}03$.
+2. **Décentrage permis.** $C_{pk} \geq 4/3$ équivaut à $0{,}05 - |\delta| \geq 0{,}04$, soit $|\delta| \leq 0{,}010$ mm.
+3. **Rebut au décentrage limite.** La limite proche est à $4\sigma$, la limite lointaine à $6\sigma$ : $P(Z > 4) + P(Z > 6) \approx 32$ pièces par million.
+4. **Écart type nécessaire.** Il faut $0{,}05 - 0{,}015 \geq 4\sigma$, soit $\sigma \leq 0{,}00875$ mm.
+
+::: demonstration
+
+**Données.** Tolérance $25 \pm 0{,}05$ mm ; $\sigma = 0{,}010$ mm ; réglage $\mu = 25 + \delta$ ; seuil $C_{pk} \geq 4/3$ ; dérive maximale de 0,015 mm.
+
+**On cherche.** $C_p$, l'expression de $C_{pk}(\delta)$, le décentrage permis, le rebut au décentrage limite, puis l'écart type nécessaire.
+
+**Raisonnement.** Démonstration directe : on écrit $C_{pk}$ en fonction de $\delta$, on résout l'inéquation, puis on lit les queues de la loi normale.
+
+**Étape 1, les capabilités.** L'intervalle de tolérance vaut 0,10 mm et $3\sigma = 0{,}03$ mm :
+
+$$C_p = \frac{0{,}10}{0{,}06} \approx 1{,}67 \qquad C_{pk}(\delta) = \frac{0{,}05 - |\delta|}{0{,}03}$$
+
+**Étape 2, l'inéquation.** On veut :
+
+$$\frac{0{,}05 - |\delta|}{0{,}03} \geq \frac{4}{3}$$
+
+On multiplie les deux membres par 0,03, qui est positif :
+
+$$0{,}05 - |\delta| \geq 0{,}04$$
+
+On ajoute $|\delta| - 0{,}04$ aux deux membres :
+
+$$|\delta| \leq 0{,}010$$
+
+**Étape 3, le rebut.** Pour $\delta = 0{,}010$, la limite haute est à $0{,}04 = 4\sigma$ et la limite basse à $0{,}06 = 6\sigma$ :
+
+$$P(Z > 4) + P(Z > 6) \approx 31{,}7 \times 10^{-6} + 0{,}001 \times 10^{-6}$$
+
+Soit environ 32 pièces par million.
+
+**Étape 4, l'écart type nécessaire.** Avec $|\delta| = 0{,}015$, la marge la plus courte vaut $0{,}035$ mm ; elle doit valoir au moins $3\sigma \times 4/3 = 4\sigma$ :
+
+$$4\sigma \leq 0{,}035$$
+
+On divise les deux membres par 4 :
+
+$$\sigma \leq 0{,}00875 \text{ mm}$$
+
+**Conclusion.** $C_p \approx 1{,}67$ ; le réglage peut s'écarter de 0,010 mm au plus, et le rebut est alors d'environ 32 ppm. Pour tolérer une dérive de 0,015 mm, il faudrait $\sigma \leq 0{,}00875$ mm.
+
+:::
+
+```python run
+from statistics import NormalDist
+
+HALF_TOL = 0.05   # mm
+SIGMA = 0.010     # mm
+REQUIRED = 4 / 3
+DRIFT = 0.015     # mm
+
+z = NormalDist()
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+cp = 2 * HALF_TOL / (6 * SIGMA)
+delta_max = HALF_TOL - 3 * SIGMA * REQUIRED
+near, far = (HALF_TOL - delta_max) / SIGMA, (HALF_TOL + delta_max) / SIGMA
+ppm = ((1 - z.cdf(near)) + (1 - z.cdf(far))) * 1e6
+print(f"Cp ≈ {fr(cp, 2)} ; décentrage permis : ± {fr(delta_max)} mm")
+print(f"au décentrage limite : limites à {fr(near, 0)} σ et {fr(far, 0)} σ, ≈ {fr(ppm, 1)} ppm")
+print(f"σ maximal pour une dérive de {fr(DRIFT)} mm : {fr((HALF_TOL - DRIFT) / (3 * REQUIRED), 5)} mm")
+```
+
+![Exercice 5 : Cpk = (0,05 − |δ|) / 0,03 en fonction du décentrage δ, de −0,05 à 0,05 mm, pour σ = 0,010 mm ; Cp ≈ 1,67 au centre ; la droite du seuil 1,33 coupe le toit en δ = −0,010 et δ = 0,010](img/msp-decentrage.svg)
+
+**Sur le graphe.**
+
+- **Toit bleu.** $C_{pk}$ vaut $C_p \approx 1{,}67$ au centre et baisse linéairement quand le réglage s'écarte.
+- **Ligne rouge.** Le seuil 1,33 coupe le toit à $\pm 0{,}010$ mm.
+- **Segment vert.** La plage des réglages permis : 0,02 mm de large en tout.
+- **Interprétation.** Un $C_p$ confortable laisse une marge de réglage ; elle est consommée par l'usure entre deux contrôles.
+
+## Exercice 6 — Régler en tenant compte de l'usure
+
+**Difficulté : 4/5**
 
 **Énoncé.** Une cote est tolérancée 40 ± 0,03 mm. Le procédé a une dispersion $\sigma = 0{,}005$ mm, mais l'usure de l'outil fait grossir la cote de 0,002 mm toutes les 100 pièces. On exige $C_{pk} \geq 1{,}33$ en permanence.
 
@@ -429,9 +667,9 @@ print(f"décentrée : ≈ {haut * 1e6:.0f} ppm au-dessus ; recentrée : ≈ {cen
 ```python run
 s, deriv = 0.005, 0.002 / 100
 lo, hi = 39.97 + 4 * s, 40.03 - 4 * s
-print(f"Cp = {0.06 / (6 * s):.2f}, zone de réglage [{lo:.2f} ; {hi:.2f}]")
+print(f"Cp = {0.06 / (6 * s):.2f}, zone de réglage [{lo:.2f} ; {hi:.2f}]".replace(".", ","))
 for depart in (40.00, lo):
-    print(f"départ {depart:.2f} : changer l'outil après {(hi - depart) / deriv:.0f} pièces")
+    print(f"départ {depart:.2f} : changer l'outil après {(hi - depart) / deriv:.0f} pièces".replace(".", ","))
 ```
 
 ::: demonstration
@@ -463,8 +701,8 @@ $$\frac{40{,}01 - 39{,}99}{0{,}00002} = 1000 \text{ pièces}$$
 ```python run
 s, derive = 0.005, 0.002 / 100
 bas, haut = 39.97 + 4 * s, 40.03 - 4 * s
-print(f"Cp = {0.06 / (6 * s):.2f} ; zone [{bas:.2f} ; {haut:.2f}]")
-print("pièces depuis 40,00 :", round((haut - 40.00) / derive), " depuis 39,99 :", round((haut - bas) / derive))
+print(f"Cp = {0.06 / (6 * s):.2f} ; zone [{bas:.2f} ; {haut:.2f}]".replace(".", ","))
+print(f"pièces depuis 40,00 : {round((haut - 40.00) / derive)} ; depuis 39,99 : {round((haut - bas) / derive)}")
 ```
 
 ![1. Réglage μ en fonction du nombre de pièces : départ à 39,99 (bleu) jusqu'à 40,01 en 1000 pièces, bande μ ± 3σ des pièces bleue, zone verte de 39,99 à 40,01, tolérance 39,97 à 40,03 ; départ à 40,00 en gris pointillé, 40,01 dès 500 pièces. 2. Cpk : de ≈ 1,33 à 2 (500 pièces) puis ≈ 1,33 à 1000 pièces ; départ 40,00 : de 2 à ≈ 1,33 en 500 pièces](img/msp-graphe-ex3.svg)
@@ -477,6 +715,119 @@ print("pièces depuis 40,00 :", round((haut - 40.00) / derive), " depuis 39,99 :
 - **Interprétation.** Régler au bas de la zone double la durée de vie utile de l'outil.
 
 **Décision : on règle chaque outil neuf à 39,990 mm et on le change toutes les 1000 pièces, avec une carte de contrôle pour vérifier que la dérive suit bien 0,002 mm par 100 pièces, parce que ce réglage garde Cpk ≥ 1,33 deux fois plus longtemps qu'un réglage au centre et divise par deux la consommation d'outils.**
+
+## Exercice 7 — Recentrer ou acheter une machine plus précise ? (exercice pivot : investissement)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un atelier usine 200 000 axes par an, de cote $40 \pm 0{,}03$ mm. Chaque axe hors tolérance coûte 3,50 €. La machine actuelle a une dispersion $\sigma = 0{,}012$ mm et elle est réglée à 40,004 mm. Un fournisseur propose une machine de dispersion $\sigma = 0{,}006$ mm, pour 30 000 €. La production doit augmenter de 5 % par an.
+
+![Exercice 7, les deux machines : tolérance 40 ± 0,03 mm (limites 39,97 et 40,03) ; machine actuelle (bleu) : σ = 0,012, μ = 40,004 : ses queues débordent des deux côtés ; machine proposée (vert) centrée, σ = 0,006, entièrement dans la tolérance](img/msp-machines.svg)
+
+**Rappel.** La [loi normale](loi-normale-echantillonnage.md) : si $X \sim \mathcal{N}(\mu \,; \sigma^2)$, alors $P(X > b) = P\big(Z > (b - \mu) / \sigma\big)$, avec $Z \sim \mathcal{N}(0 \,; 1)$.
+
+**Rappel.** Les [suites géométriques](../fil-1-linearite/suites-limites.md) : si $u_{k+1} = q\,u_k$ avec $q \neq 1$, alors $u_0 + u_1 + \cdots + u_{k-1} = u_0\,\dfrac{q^k - 1}{q - 1}$.
+
+1. Calculer $C_p$ et $C_{pk}$ de la machine actuelle, puis sa proportion d'axes hors tolérance.
+2. On la recentre sur 40,000 mm. Que deviennent $C_{pk}$ et le rebut ? Le recentrage suffit-il ?
+3. Calculer le rebut de la nouvelle machine, centrée, puis l'économie de la première année par rapport à la machine actuelle recentrée.
+4. Avec une production qui croît de 5 % par an, l'économie suit une suite géométrique. Au bout de combien d'années l'investissement est-il remboursé ?
+
+**Solution**
+
+1. **Machine actuelle.** $C_p = 0{,}06 / 0{,}072 \approx 0{,}83$ et $C_{pk} = 0{,}026 / 0{,}036 \approx 0{,}72$. Les limites sont à $-2{,}83\sigma$ et $+2{,}17\sigma$ : rebut $\approx 0{,}0023 + 0{,}0151 = 1{,}74$ %.
+2. **Recentrage.** $C_{pk} = C_p \approx 0{,}83$ ; les limites sont à $\pm 2{,}5\sigma$ : rebut $\approx 1{,}24$ %. C'est mieux, mais la machine reste non capable.
+3. **Nouvelle machine.** $C_p \approx 1{,}67$ et les limites sont à $\pm 5\sigma$ : moins d'un axe par million. L'économie de la première année vaut $200\,000 \times 0{,}01242 \times 3{,}50 \approx 8\,693$ €.
+4. **Retour sur investissement.** Les économies cumulées valent $8\,693 \times (1{,}05^k - 1) / 0{,}05$ : 27 405 € après 3 ans, 37 468 € après 4 ans. La machine est remboursée pendant la quatrième année.
+
+::: demonstration
+
+**Données.** Tolérance de 39,97 à 40,03 mm ; machine actuelle : $\sigma = 0{,}012$ mm, $\mu = 40{,}004$ mm ; machine proposée : $\sigma = 0{,}006$ mm, 30 000 € ; 200 000 axes la première année, +5 % par an ; 3,50 € par axe hors tolérance.
+
+**On cherche.** Les capabilités et les rebuts des trois situations, l'économie annuelle, puis l'année où les économies cumulées dépassent 30 000 €.
+
+**Raisonnement.** Démonstration directe : standardisation des limites, lecture des queues de la loi normale, puis somme des termes d'une suite géométrique et résolution par le logarithme.
+
+**Étape 1, la machine actuelle.** On calcule les capabilités, avec $6\sigma = 0{,}072$ mm et $3\sigma = 0{,}036$ mm :
+
+$$C_p = \frac{0{,}06}{0{,}072} \approx 0{,}83 \qquad C_{pk} = \frac{40{,}03 - 40{,}004}{0{,}036} \approx 0{,}72$$
+
+On standardise les limites : $(40{,}03 - 40{,}004) / 0{,}012 \approx 2{,}17$ et $(39{,}97 - 40{,}004) / 0{,}012 \approx -2{,}83$.
+
+$$P(\text{hors tolérance}) = P(Z > 2{,}17) + P(Z < -2{,}83) \approx 0{,}0151 + 0{,}0023 = 0{,}0174$$
+
+**Étape 2, le recentrage.** Réglée sur 40,000 mm, la machine a ses limites à $\pm 0{,}03 / 0{,}012 = \pm 2{,}5$ écarts types :
+
+$$P(\text{hors tolérance}) = 2\,P(Z > 2{,}5) \approx 2 \times 0{,}00621 = 0{,}0124$$
+
+Et $C_{pk} = C_p \approx 0{,}83 < 1{,}33$ : la dispersion seule est trop grande.
+
+**Étape 3, la nouvelle machine.** Ses limites sont à $\pm 0{,}03 / 0{,}006 = \pm 5$ écarts types : $2\,P(Z > 5) \approx 5{,}7 \times 10^{-7}$. Le gain par axe vaut donc presque tout le rebut de la machine recentrée :
+
+$$200\,000 \times (0{,}012419 - 0{,}0000006) \times 3{,}50 \approx 8\,693 \text{ €}$$
+
+**Étape 4, les économies cumulées.** La production est multipliée par 1,05 chaque année, l'économie aussi : $u_k = 8\,693 \times 1{,}05^k$. Après $k$ années :
+
+$$S_k = 8\,693 \times \frac{1{,}05^k - 1}{1{,}05 - 1}$$
+
+On cherche $S_k \geq 30\,000$. On multiplie par 0,05 et on divise par 8 693 :
+
+$$1{,}05^k \geq 1 + \frac{30\,000 \times 0{,}05}{8\,693} \approx 1{,}1726$$
+
+La fonction $\ln$ est croissante :
+
+$$k \geq \frac{\ln 1{,}1726}{\ln 1{,}05} \approx 3{,}26$$
+
+Contrôle : $S_3 \approx 27\,405$ € et $S_4 \approx 37\,468$ €.
+
+**Conclusion.** Recentrer fait passer le rebut de 1,74 % à 1,24 %, sans rendre la machine capable. La nouvelle machine supprime presque tout le rebut, économise 8 693 € la première année, et elle est remboursée pendant la quatrième année.
+
+:::
+
+```python run
+from math import log, ceil
+from statistics import NormalDist
+
+IT_MIN, IT_MAX = 39.97, 40.03  # mm
+OLD_SIGMA, OLD_MEAN = 0.012, 40.004
+NEW_SIGMA = 0.006
+CENTRE = 40.000
+PARTS = 200_000                # first year
+GROWTH = 1.05
+SCRAP_COST = 3.50              # €
+INVESTMENT = 30_000            # €
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def out_of_tolerance(mu, sigma):
+    law = NormalDist(mu, sigma)
+    return law.cdf(IT_MIN) + (1 - law.cdf(IT_MAX))
+
+old = out_of_tolerance(OLD_MEAN, OLD_SIGMA)
+centred = out_of_tolerance(CENTRE, OLD_SIGMA)
+new = out_of_tolerance(CENTRE, NEW_SIGMA)
+print(f"actuelle : {fr(100 * old)} % ; recentrée : {fr(100 * centred)} % ; nouvelle : {fr(new * 1e6, 2)} ppm")
+saving = PARTS * (centred - new) * SCRAP_COST
+print(f"économie de la première année ≈ {fr(saving, 0)} €")
+k = log(1 + INVESTMENT * (GROWTH - 1) / saving) / log(GROWTH)
+for years in (ceil(k) - 1, ceil(k)):
+    print(f"après {years} ans : {fr(saving * (GROWTH ** years - 1) / (GROWTH - 1), 0)} €")
+print(f"k ≈ {fr(k)} : remboursée pendant l'année {ceil(k)}")
+```
+
+![Exercice 7 : économies cumulées S(k) = 8 693 × (1,05ᵏ − 1) / 0,05, en euros, après k années, de 0 à 6 ; la droite investissement : 30 000 € est franchie entre 3 ans : 27 405 € et 4 ans : 37 468 €](img/msp-rentabilite.svg)
+
+**Sur le graphe.**
+
+- **Points bleus.** Les économies cumulées à la fin de chaque année : elles montent un peu plus vite chaque année, car la production augmente.
+- **Ligne rouge.** Le prix de la machine, 30 000 €.
+- **Points de part et d'autre.** 27 405 € après 3 ans, encore sous la ligne ; 37 468 € après 4 ans, au-dessus.
+- **Interprétation.** Le recentrage est gratuit et doit être fait tout de suite ; il ne suffit pourtant pas, car c'est la dispersion qui rend la machine non capable.
+
+**Décision : on recentre la machine actuelle dès maintenant, puis on achète la machine de σ = 0,006 mm ; elle est remboursée par la baisse du rebut pendant sa quatrième année.**
 
 # Ce qu'il faut retenir
 
@@ -495,12 +846,15 @@ print("pièces depuis 40,00 :", round((haut - 40.00) / derive), " depuis 39,99 :
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Juger la dispersion | $C_p = \text{IT}/6\sigma$ | Les formules |
-| Juger dispersion et centrage | $C_{pk}$, distance à la limite la plus proche | Exemple travaillé |
-| Poser des limites de surveillance | $\mu \pm 3\sigma/\sqrt{n}$ | Les formules |
-| Détecter une dérive | point hors limites, tendance | Exercice 1 |
-| Chiffrer des rebuts | $z$ des limites, ppm | Exercice 2 |
-| Régler avec l'usure | zone de réglage $\pm(\text{IT}/2 - 4\sigma)$ | Exercice 3 |
+| Juger la dispersion | $C_p = \text{IT}/6\sigma$ | Les formules, exercice 1 |
+| Juger dispersion et centrage | $C_{pk}$, distance à la limite la plus proche | Exemple travaillé, exercice 1 |
+| Estimer $\sigma$ sur une carte | $\hat{\sigma} = \bar{R}/d_2$ | Exercice 4 |
+| Poser des limites de surveillance | $\mu \pm 3\sigma/\sqrt{n}$ | Les formules, exercice 4 |
+| Détecter une dérive | point hors limites, tendance | Exercice 2 |
+| Chiffrer des rebuts | $z$ des limites, ppm | Exercices 3 et 7 |
+| Borner le décentrage | $C_{pk}(\delta) = (\text{IT}/2 - |\delta|)/3\sigma$ | Exercice 5 |
+| Régler avec l'usure | zone de réglage $\pm(\text{IT}/2 - 4\sigma)$ | Exercice 6 |
+| Justifier un investissement | économie annuelle, somme géométrique | Exercice 7 |
 
 # Ressources et liens
 

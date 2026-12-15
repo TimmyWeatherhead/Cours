@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-ELF-VPOU-001
 titre: Vibrations des poutres, masse équivalente et matrice de masse
 niveau: expert
 classe: BAC+4

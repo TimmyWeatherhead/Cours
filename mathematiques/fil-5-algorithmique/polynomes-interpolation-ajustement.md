@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-ALG-PINT-001
 titre: Polynômes d'interpolation et d'ajustement : faire passer une courbe par des mesures
 niveau: avance
 classe: BAC+1
@@ -605,7 +606,82 @@ print(f"aire sous la rampe : ≈ {fr(area)} mm²")
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Lagrange et Vandermonde avec quatre points
+## Exercice 1 — Une parabole d'étalonnage
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un capteur de position est étalonné en trois points : en $x = 0$, 1 et 2 cm, il donne $y = 2$, 3 et 6 V.
+
+1. Écrire le système de Vandermonde qui donne le polynôme $P(x) = a + bx + cx^2$ passant par ces trois points.
+2. Le résoudre.
+3. Quelle tension le capteur donne-t-il, d'après $P$, en $x = 1{,}5$ cm ?
+
+**Solution**
+
+1. **Le système.** $a = 2$ ; $a + b + c = 3$ ; $a + 2b + 4c = 6$.
+2. **La résolution.** Avec $a = 2$ : $b + c = 1$ et $2b + 4c = 4$. On retranche deux fois la première : $2c = 2$, donc $c = 1$ et $b = 0$. Ainsi $P(x) = 2 + x^2$.
+3. **La valeur interpolée.** $P(1{,}5) = 2 + 2{,}25 = 4{,}25$ V.
+
+::: demonstration
+
+**Données.** Les points $(0 \,;\, 2)$, $(1 \,;\, 3)$, $(2 \,;\, 6)$, d'abscisses distinctes.
+
+**On cherche.** Le polynôme $P(x) = a + bx + cx^2$ qui passe par ces points, puis $P(1{,}5)$.
+
+**Raisonnement.** Démonstration directe : chaque point donne une équation linéaire en $a$, $b$, $c$ ; on résout par substitution et combinaison.
+
+**Étape 1, le système.** On écrit $P(x_i) = y_i$ pour chaque point :
+
+$$a = 2 \qquad a + b + c = 3 \qquad a + 2b + 4c = 6$$
+
+**Étape 2, on remplace $a$ par 2.**
+
+$$b + c = 1 \qquad 2b + 4c = 4$$
+
+**Étape 3, on retranche deux fois la première équation à la seconde.**
+
+$$2c = 2$$
+
+donc $c = 1$, puis $b = 1 - 1 = 0$.
+
+**Étape 4, la valeur en 1,5.**
+
+$$P(1{,}5) = 2 + 1{,}5^2 = 4{,}25$$
+
+**Conclusion.** $P(x) = 2 + x^2$ et le capteur donne 4,25 V en $x = 1{,}5$ cm.
+
+:::
+
+```python run
+XS = [0, 1, 2]       # cm
+YS = [2, 3, 6]       # V
+TARGET = 1.5         # cm
+
+
+def fr(value):
+    return f"{value:g}".replace(".", ",")
+
+a = YS[0]
+c = ((YS[2] - a) - 2 * (YS[1] - a)) / 2
+b = (YS[1] - a) - c
+print(f"P(x) = {fr(a)} + {fr(b)} x + {fr(c)} x²")
+print(f"P({fr(TARGET)}) = {fr(a + b * TARGET + c * TARGET ** 2)} V")
+passes = [a + b * x + c * x * x for x in XS] == YS
+print(f"passe par les trois points : {'oui' if passes else 'non'}")
+```
+
+![Exercice 1 : la parabole P(x) = 2 + x² passe par les trois points d'étalonnage (0 ; 2), (1 ; 3), (2 ; 6) ; valeur interpolée P(1,5) = 4,25](img/polyi-capteur.svg)
+
+**Sur le graphe.**
+
+- **Points orange.** Les trois mesures d'étalonnage.
+- **Courbe bleue.** La parabole $P(x) = 2 + x^2$ passe exactement par les trois.
+- **Point violet.** La lecture entre deux points : $P(1{,}5) = 4{,}25$ V.
+- **Interprétation.** Trois points d'abscisses distinctes fixent une seule parabole ; on s'en sert pour lire entre les mesures.
+
+## Exercice 2 — Lagrange et Vandermonde avec quatre points
+
+**Difficulté : 2/5**
 
 On cherche le polynôme $P$ de degré au plus 3 qui passe par les points $(0 \,;\, 1)$, $(1 \,;\, 0)$, $(2 \,;\, 1)$ et $(3 \,;\, 10)$.
 
@@ -723,7 +799,9 @@ print("contrôle des points :", [x**3 - 2 * x**2 + 1 for x in xs])
 - **Barres.** Les deux points voisins de 1,5 pèsent $0{,}5625$ chacun ; les deux points lointains, $-0{,}0625$.
 - **Interprétation.** Une valeur interpolée est une moyenne pondérée des mesures : les points proches comptent le plus.
 
-## Exercice 2 — Interpoler ou ajuster une gorge palpée sur MMT
+## Exercice 3 — Interpoler ou ajuster une gorge palpée sur MMT
+
+**Difficulté : 3/5**
 
 Une MMT palpe cinq points d'une gorge dont le profil nominal est $y = 1 + x^2$, en millimètres :
 
@@ -846,7 +924,176 @@ print(f"ajustement : y = {fr(a)} + {fr(b)} x + {fr(c)} x², valeur en 3 : {fr(a 
 - **Barres.** Les poids $1$, $-5$, $10$, $-10$, $5$ ont une somme de valeurs absolues de 31 : ils amplifient le bruit.
 - **Interprétation.** Hors des points, l'interpolation de mesures bruitées n'est pas fiable ; l'ajustement lisse le bruit.
 
-## Exercice 3 — La courbe d'usure d'un outil de tournage (exercice pivot : fabrication)
+## Exercice 4 — Le couple maximal d'un moteur
+
+**Difficulté : 3/5**
+
+**Énoncé.** Le banc d'essai d'un moteur donne son couple $C$ (en N·m) à trois régimes $x$ (en milliers de tr/min) : 80 N·m à 1, 100 N·m à 2 et 90 N·m à 4.
+
+1. Calculer les poids de Lagrange $L_0(3)$, $L_1(3)$ et $L_2(3)$, puis le couple interpolé $P(3)$.
+2. Déterminer les coefficients de $P(x) = a + bx + cx^2$.
+3. En quel régime le couple interpolé est-il maximal ? Quelle est sa valeur ?
+
+**Solution**
+
+1. **Les poids en 3.** $L_0(3) = -1/3$, $L_1(3) = 1$ et $L_2(3) = 1/3$, de somme 1. Donc $P(3) = -80/3 + 100 + 90/3 = 310/3 \approx 103{,}33$ N·m.
+2. **Les coefficients.** Le système de Vandermonde donne $c = -25/3$, $b = 45$ et $a = 130/3$ : $P(x) = \frac{130}{3} + 45x - \frac{25}{3}x^2$.
+3. **Le maximum.** $P'(x) = 45 - \frac{50}{3}x$ s'annule en $x = 2{,}7$. Le couple maximal vaut $P(2{,}7) \approx 104{,}08$ N·m, vers 2 700 tr/min.
+
+::: demonstration
+
+**Données.** Points $(1 \,;\, 80)$, $(2 \,;\, 100)$, $(4 \,;\, 90)$.
+
+**On cherche.** $P(3)$, les coefficients de $P$ et son maximum.
+
+**Raisonnement.** Démonstration directe : formule de Lagrange en 3, système de Vandermonde, puis étude du signe de la dérivée d'un polynôme du second degré.
+
+**Étape 1, les poids.** Les écarts $3 - x_j$ valent 2, 1 et $-1$. On applique la formule de chaque poids :
+
+$$L_0(3) = \frac{(3 - 2)(3 - 4)}{(1 - 2)(1 - 4)} = -\frac{1}{3} \qquad L_1(3) = \frac{(3 - 1)(3 - 4)}{(2 - 1)(2 - 4)} = 1$$
+
+Le troisième poids :
+
+$$L_2(3) = \frac{(3 - 1)(3 - 2)}{(4 - 1)(4 - 2)} = \frac{1}{3}$$
+
+**Étape 2, la valeur interpolée.**
+
+$$P(3) = 80 \times \left(-\frac{1}{3}\right) + 100 \times 1 + 90 \times \frac{1}{3} = \frac{310}{3} \approx 103{,}33$$
+
+**Étape 3, le système.** $a + b + c = 80$, $a + 2b + 4c = 100$, $a + 4b + 16c = 90$. On retranche la première à la deuxième, puis la deuxième à la troisième :
+
+$$b + 3c = 20 \qquad 2b + 12c = -10$$
+
+**Étape 4, la résolution.** On retranche deux fois la première à la seconde : $6c = -50$, donc $c = -\frac{25}{3}$. Puis $b = 20 + 25 = 45$ et $a = 80 - 45 + \frac{25}{3} = \frac{130}{3}$.
+
+**Étape 5, le maximum.** $P'(x) = 45 - \frac{50}{3}x$ est positive avant 2,7 et négative après :
+
+$$P(2{,}7) = \frac{130}{3} + 121{,}5 - 60{,}75 \approx 104{,}08$$
+
+**Conclusion.** $P(3) \approx 103{,}33$ N·m ; le couple interpolé est maximal vers 2 700 tr/min, où il vaut environ 104,08 N·m.
+
+:::
+
+```python run
+SPEEDS = [1, 2, 4]          # milliers de tr/min
+TORQUES = [80, 100, 90]     # N·m
+TARGET = 3
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
+
+def basis_value(i, x):
+    weight = 1.0
+    for j, x_j in enumerate(SPEEDS):
+        if j != i:
+            weight *= (x - x_j) / (SPEEDS[i] - x_j)
+    return weight
+
+weights = [basis_value(i, TARGET) for i in range(3)]
+print("poids en 3 :", " ; ".join(fr(w, 4) for w in weights))
+print(f"P(3) ≈ {fr(sum(t * w for t, w in zip(TORQUES, weights)))} N·m")
+c = -25 / 3
+b = 45
+a = 130 / 3
+best = -b / (2 * c)
+print(f"maximum en x = {fr(best, 1)} : {fr(a + b * best + c * best ** 2)} N·m")
+print("contrôle des points :", " ; ".join(fr(a + b * x + c * x * x, 0) for x in SPEEDS))
+```
+
+![Exercice 4 : couple d'un moteur en N·m selon le régime x en milliers de tr/min ; la parabole d'interpolation P(x) = 130/3 + 45x − (25/3)x² passe par (1 ; 80), (2 ; 100), (4 ; 90) ; P(3) ≈ 103,33 ; maximum ≈ 104,08 N·m en x = 2,7](img/polyi-couple.svg)
+
+**Sur le graphe.**
+
+- **Points orange.** Les trois mesures du banc.
+- **Point violet.** $P(3) \approx 103{,}33$ : il dépasse les deux mesures voisines, 100 et 90 N·m.
+- **Point vert.** Le sommet de la parabole, en $x = 2{,}7$, à environ 104,08 N·m.
+- **Interprétation.** Le maximum interpolé n'a jamais été mesuré : il faut le confirmer par un essai à 2 700 tr/min.
+
+## Exercice 5 — Raccorder deux paliers de came
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une came doit faire monter son poussoir de 8 mm pendant que l'arbre tourne de 40°, entre deux paliers. Pour éviter les chocs, la levée doit partir et arriver avec une pente nulle. On pose $s = \theta / 40$ et l'on cherche une levée $P(\theta) = 8\,Q(s)$, avec $Q(s) = a + bs + cs^2 + ds^3$.
+
+1. Traduire les conditions $Q(0) = 0$, $Q'(0) = 0$, $Q(1) = 1$ et $Q'(1) = 0$ en un système de quatre équations.
+2. Le résoudre.
+3. Calculer la levée à 10° et la pente maximale de la levée, en mm par degré.
+
+**Solution**
+
+1. **Le système.** $a = 0$ ; $b = 0$ ; $a + b + c + d = 1$ ; $b + 2c + 3d = 0$.
+2. **La résolution.** Il reste $c + d = 1$ et $2c + 3d = 0$, d'où $d = -2$ et $c = 3$ : $Q(s) = 3s^2 - 2s^3$.
+3. **Levée et pente.** En 10°, $s = 0{,}25$ et $P = 8 \times 0{,}15625 = 1{,}25$ mm. La pente vaut $\frac{8}{40}Q'(s) = 0{,}2 \times 6s(1 - s)$, maximale en $s = 0{,}5$ : 0,3 mm par degré, en 20°.
+
+::: demonstration
+
+**Données.** Levée 8 mm sur 40° ; $Q(s) = a + bs + cs^2 + ds^3$ avec $Q(0) = 0$, $Q'(0) = 0$, $Q(1) = 1$, $Q'(1) = 0$.
+
+**On cherche.** Les coefficients de $Q$, la levée en 10° et la pente maximale.
+
+**Raisonnement.** Démonstration directe : quatre conditions donnent un système linéaire à quatre inconnues ; puis on étudie la dérivée.
+
+**Étape 1, les conditions.** $Q'(s) = b + 2cs + 3ds^2$. Les deux conditions en 0 donnent $a = 0$ et $b = 0$. Les deux conditions en 1 donnent :
+
+$$c + d = 1 \qquad 2c + 3d = 0$$
+
+**Étape 2, la résolution.** On retranche deux fois la première équation à la seconde : $d = -2$, puis $c = 3$.
+
+$$Q(s) = 3s^2 - 2s^3$$
+
+**Étape 3, la levée en 10°.** $s = 10 / 40 = 0{,}25$ :
+
+$$P(10) = 8\left(3 \times 0{,}0625 - 2 \times 0{,}015625\right) = 8 \times 0{,}15625 = 1{,}25 \text{ mm}$$
+
+**Étape 4, la pente.** Par dérivation d'une fonction composée, $\frac{\mathrm{d}P}{\mathrm{d}\theta} = \frac{8}{40}\,Q'(s) = 0{,}2 \times 6s(1 - s)$. Le produit $s(1 - s)$ est maximal en $s = 0{,}5$, où il vaut 0,25 :
+
+$$\max \frac{\mathrm{d}P}{\mathrm{d}\theta} = 0{,}2 \times 6 \times 0{,}25 = 0{,}3 \text{ mm par degré}$$
+
+**Conclusion.** $Q(s) = 3s^2 - 2s^3$ ; la levée vaut 1,25 mm en 10° et la pente maximale 0,3 mm par degré, atteinte en 20°.
+
+:::
+
+```python run
+LIFT = 8.0       # mm
+ANGLE = 40.0     # degrés
+PROBE = 10.0     # degrés
+STEPS = 400
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".rstrip("0").rstrip(".").replace(".", ",")
+
+
+def lift(theta):
+    s = theta / ANGLE
+    return LIFT * (3 * s ** 2 - 2 * s ** 3)
+
+
+def slope(theta):
+    s = theta / ANGLE
+    return LIFT / ANGLE * 6 * s * (1 - s)
+
+print(f"Q(0) = {lift(0) / LIFT:g}, Q(1) = {lift(ANGLE) / LIFT:g}, pentes aux bouts : {slope(0):g} et {slope(ANGLE):g}")
+print(f"levée en {fr(PROBE)}° : {fr(lift(PROBE))} mm")
+angles = [ANGLE * k / STEPS for k in range(STEPS + 1)]
+steepest = max(angles, key=slope)
+print(f"pente maximale : {fr(slope(steepest))} mm/° en {fr(steepest)}°")
+```
+
+![Exercice 5 : levée de la came P(θ) = 8 (3s² − 2s³), s = θ/40, de 0 à 8 mm sur 40° (bleu), départ et arrivée à pente nulle ; pente P'(θ) en mm par degré (orange, échelle de droite), maximale 0,3 mm/° en θ = 20° ; P(10) = 1,25 mm](img/polyi-raccord.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La levée part à plat, monte, puis arrive à plat à 8 mm : pas de choc aux paliers.
+- **Courbe orange.** La pente, nulle aux deux bouts et maximale au milieu, 0,3 mm par degré en 20°.
+- **Point violet.** La levée à 10°, 1,25 mm.
+- **Interprétation.** Imposer des pentes en plus des points ajoute des équations, donc des coefficients : quatre conditions, un polynôme de degré 3.
+
+## Exercice 6 — La courbe d'usure d'un outil de tournage
+
+**Difficulté : 4/5**
 
 **Énoncé.** On tourne un acier C45 avec une plaquette carbure, à vitesse de coupe constante. Toutes les 5 minutes, on arrête la coupe et on mesure au microscope d'atelier l'**usure en dépouille** $VB$, la largeur de la bande usée sur la face de dépouille. La norme ISO 3685 prend comme critère de fin de vie $VB = 0{,}3$ mm.
 
@@ -1005,6 +1252,121 @@ print(f"VB(25) = {fr(0.03 + 0.005 * 25 + 0.0002 * 25**2, 2)} mm")
 
 **Décision : on change la plaquette toutes les 25 minutes de coupe, avec $VB(25) = 0{,}28$ mm. La parabole sert aussi à suivre la dérive : une mesure qui s'écarte de plus de 0,02 mm de la courbe signale un problème de coupe.**
 
+## Exercice 7 — La pompe suffira-t-elle ? (exercice pivot : maintenance)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Le circuit d'arrosage de coupe d'un atelier doit débiter au moins 35 m³/h. On a mesuré au banc la hauteur $H$ fournie par la pompe selon le débit $Q$ :
+
+| $Q$ (m³/h) | 0 | 10 | 20 | 30 | 40 |
+|---|---|---|---|---|---|
+| $H$ (m) | 39,9 | 39,2 | 36,0 | 30,8 | 24,1 |
+
+Le réseau demande une hauteur $H_r = 10 + 0{,}01\,Q^2$ : 10 m de dénivelé et des pertes de charge en $Q^2$. Avec l'encrassement des filtres, les 10 m peuvent augmenter.
+
+![Exercice 7 : les cinq mesures du banc d'essai de la pompe, hauteur H en mètres selon le débit Q en m³/h : (0 ; 39,9), (10 ; 39,2), (20 ; 36,0), (30 ; 30,8), (40 ; 24,1) ; courbe du réseau Hr = 10 + 0,01 Q² en gris ; débit exigé 35 m³/h](img/polyi-pompe.svg)
+
+**Rappel.** Les [moindres carrés](moindres-carres.md) : on choisit les coefficients qui rendent minimale la somme des carrés des résidus ; ils sont solutions des équations normales.
+
+**Rappel.** Le [second degré](../fil-1-linearite/polynomes-second-degre.md) : l'équation $\alpha X^2 = \beta$ avec $\alpha > 0$ et $\beta > 0$ a pour solution positive $X = \sqrt{\beta / \alpha}$.
+
+1. On pose $u = (Q - 20)/10$. Ajuster par les moindres carrés une parabole $H = a + bu + cu^2$, puis l'écrire en fonction de $Q$.
+2. Trouver le point de fonctionnement : le débit pour lequel la pompe fournit la hauteur que demande le réseau.
+3. Jusqu'à quel dénivelé équivalent $s$, au lieu de 10 m, le débit reste-t-il d'au moins 35 m³/h ?
+
+**Solution**
+
+1. **Ajustement.** Avec $u = -2, -1, 0, 1, 2$ : $\sum u_i^2 = 10$, $\sum u_i^4 = 34$, $\sum H_i = 170$, $\sum u_i H_i = -40$, $\sum u_i^2 H_i = 326$. Les équations normales donnent $a = 36$, $b = -4$, $c = -1$. En remplaçant $u$ : $H = 40 - 0{,}01\,Q^2$. Les résidus valent $-0{,}1$ ; $0{,}2$ ; $0$ ; $-0{,}2$ ; $0{,}1$.
+2. **Point de fonctionnement.** $40 - 0{,}01Q^2 = 10 + 0{,}01Q^2$ donne $Q^2 = 1\,500$, soit $Q \approx 38{,}73$ m³/h, pour $H = 25$ m. C'est plus que 35 m³/h.
+3. **Marge d'encrassement.** Il faut $40 - 0{,}01 \times 35^2 \geq s + 0{,}01 \times 35^2$, soit $s \leq 40 - 24{,}5 = 15{,}5$ m.
+
+::: demonstration
+
+**Données.** Cinq mesures $(Q_i \,;\, H_i)$ ; réseau $H_r = s + 0{,}01Q^2$ avec $s = 10$ m ; débit exigé 35 m³/h.
+
+**On cherche.** La parabole des moindres carrés, le point de fonctionnement et la valeur maximale de $s$.
+
+**Raisonnement.** Démonstration directe : équations normales en variable centrée, retour à $Q$, puis résolution d'une équation du second degré sans terme du premier degré.
+
+**Étape 1, les sommes.** Les $u_i$ sont symétriques : $\sum u_i = \sum u_i^3 = 0$. On calcule les seconds membres :
+
+$$\sum H_i = 170 \qquad \sum u_i H_i = -2 \times 39{,}9 - 39{,}2 + 30{,}8 + 2 \times 24{,}1 = -40$$
+
+Le dernier, en pondérant par $u_i^2$ :
+
+$$\sum u_i^2 H_i = 4 \times 39{,}9 + 39{,}2 + 30{,}8 + 4 \times 24{,}1 = 326$$
+
+**Étape 2, les équations normales.**
+
+$$5a + 10c = 170 \qquad 10b = -40 \qquad 10a + 34c = 326$$
+
+On retranche deux fois la première à la troisième : $14c = -14$, donc $c = -1$. Puis $5a = 180$ donne $a = 36$, et $b = -4$.
+
+**Étape 3, retour à $Q$.** On remplace $u$ par $(Q - 20)/10$ :
+
+$$H = 36 - 0{,}4(Q - 20) - 0{,}01(Q - 20)^2 = 40 - 0{,}01Q^2$$
+
+**Étape 4, le point de fonctionnement.** On égale la hauteur de la pompe et celle du réseau :
+
+$$40 - 0{,}01Q^2 = 10 + 0{,}01Q^2$$
+
+d'où $0{,}02Q^2 = 30$, soit $Q^2 = 1\,500$ et $Q = \sqrt{1\,500} \approx 38{,}73$ m³/h ; alors $H = 40 - 15 = 25$ m.
+
+**Étape 5, la marge.** Le débit reste au moins égal à 35 m³/h tant que la pompe fournit, à 35 m³/h, au moins ce que demande le réseau :
+
+$$40 - 12{,}25 \geq s + 12{,}25$$
+
+donc $s \leq 15{,}5$ m.
+
+**Conclusion.** La pompe suit $H = 40 - 0{,}01Q^2$ ; elle débite environ 38,73 m³/h sur le réseau propre, et reste suffisante tant que le dénivelé équivalent ne dépasse pas 15,5 m.
+
+:::
+
+```python run
+from math import sqrt
+
+FLOWS = [0, 10, 20, 30, 40]               # m³/h
+HEADS = [39.9, 39.2, 36.0, 30.8, 24.1]    # m
+CENTRE, SCALE = 20, 10                    # u = (Q − 20) / 10
+STATIC = 10                               # m
+LOSS = 0.01                               # m par (m³/h)²
+REQUIRED = 35                             # m³/h
+
+
+def fr(value, digits=2):
+    return f"{round(value, digits):g}".replace(".", ",").replace("-", "−")
+
+us = [(q - CENTRE) / SCALE for q in FLOWS]
+s2 = sum(u ** 2 for u in us)
+s4 = sum(u ** 4 for u in us)
+sh = sum(HEADS)
+suh = sum(u * h for u, h in zip(us, HEADS))
+su2h = sum(u * u * h for u, h in zip(us, HEADS))
+c = (su2h - s2 / len(us) * sh) / (s4 - s2 ** 2 / len(us))
+a = (sh - s2 * c) / len(us)
+b = suh / s2
+print(f"H = {fr(a)} + ({fr(b)}) u + ({fr(c)}) u²")
+print("résidus :", " ; ".join(fr(h - (a + b * u + c * u * u)) for u, h in zip(us, HEADS)))
+shutoff = a - b * CENTRE / SCALE + c * (CENTRE / SCALE) ** 2
+curvature = c / SCALE ** 2
+print(f"en Q : H = {fr(shutoff)} − {fr(-curvature, 4)} Q²")
+flow = sqrt((shutoff - STATIC) / (LOSS - curvature))
+print(f"point de fonctionnement : Q ≈ {fr(flow)} m³/h, H ≈ {fr(STATIC + LOSS * flow ** 2)} m")
+limit = shutoff + curvature * REQUIRED ** 2 - LOSS * REQUIRED ** 2
+print(f"dénivelé maximal pour {REQUIRED} m³/h : {fr(limit)} m")
+```
+
+![Exercice 7 : parabole ajustée H = 40 − 0,01 Q² (bleu) sur les cinq mesures ; réseau Hr = 10 + 0,01 Q² (gris) : point de fonctionnement Q ≈ 38,73 m³/h, H = 25 m ; réseau encrassé Hr = 15,5 + 0,01 Q² (orange) : Q = 35 m³/h, la limite](img/polyi-pompe-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La parabole ajustée passe au milieu des cinq points noirs, à 0,2 m au plus de chacun.
+- **Courbe grise.** Le réseau propre : elle coupe la courbe de la pompe en $Q \approx 38{,}73$ m³/h.
+- **Courbe orange.** Le réseau encrassé jusqu'à $s = 15{,}5$ m : le croisement recule à 35 m³/h, la limite.
+- **Interprétation.** L'encrassement relève la courbe du réseau et fait reculer le point de fonctionnement vers les petits débits.
+
+**Décision : la pompe convient ; on surveille la perte de charge des filtres et on les nettoie avant que le dénivelé équivalent n'atteigne 15,5 m, soit 5,5 m de marge.**
+
 # Ce qu'il faut retenir
 
 - La base de Lagrange vaut 1 en une abscisse et 0 aux autres :
@@ -1029,13 +1391,16 @@ print(f"VB(25) = {fr(0.03 + 0.005 * 25 + 0.0002 * 25**2, 2)} mm")
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Faire passer un polynôme par $n + 1$ points | base de Lagrange, $P = \sum y_i\,L_i$ | Les formules, exemple travaillé |
-| Calculer une valeur interpolée sans développer | poids $L_i(x)$, puis $\sum y_i\,L_i(x)$ | Exercice 1, exercice 2 |
-| Obtenir les coefficients du polynôme | système de Vandermonde, pivot de Gauss | Exercice 1 |
+| Trouver une parabole par trois points | système de Vandermonde $3 \times 3$ | Exercice 1 |
+| Calculer une valeur interpolée sans développer | poids $L_i(x)$, puis $\sum y_i\,L_i(x)$ | Exercices 2, 3 et 4 |
+| Obtenir les coefficients du polynôme | système de Vandermonde, pivot de Gauss | Exercice 2 |
+| Imposer des pentes en plus des points | une équation par condition sur $P$ ou $P'$ | Exercice 5 |
 | Évaluer, dériver, intégrer un profil | $P(x)$, $P'(x)$, $\int P(x)\,\mathrm{d}x$ | Exemple travaillé |
-| Ajuster une parabole à des mesures | équations normales $3 \times 3$ | Les formules, exercices 2 et 3 |
-| Simplifier les équations normales | centrer la variable : $u = (t - 15)/5$ | Exercice 3 |
-| Savoir si une droite suffit | résidus en arc : ajouter un terme en $x^2$ | Exercice 3 |
-| Éviter les oscillations | petit degré, ou ajustement | Phénomène de Runge, exercice 2 |
+| Ajuster une parabole à des mesures | équations normales $3 \times 3$ | Les formules, exercices 3, 6 et 7 |
+| Simplifier les équations normales | centrer la variable : $u = (t - 15)/5$ | Exercices 6 et 7 |
+| Savoir si une droite suffit | résidus en arc : ajouter un terme en $x^2$ | Exercice 6 |
+| Croiser deux courbes ajustées | égaler les deux expressions | Exercice 7 |
+| Éviter les oscillations | petit degré, ou ajustement | Phénomène de Runge, exercice 3 |
 
 # Ressources et liens
 

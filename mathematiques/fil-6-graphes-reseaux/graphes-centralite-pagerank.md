@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-GRA-GCEN-001
 titre: Mesurer l'importance d'un sommet : centralités et PageRank
 niveau: intermediaire
 classe: Terminale

@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-PIL-PORT-001
 titre: Portefeuille de projets : choisir et arrêter avec des chiffres
 niveau: intermediaire
 classe: BAC+2

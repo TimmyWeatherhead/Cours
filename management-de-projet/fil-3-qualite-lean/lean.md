@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-QLE-LEAN-001
 titre: Lean : voir la valeur, éliminer le reste
 niveau: intermediaire
 classe: BAC+2

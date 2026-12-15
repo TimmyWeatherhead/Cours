@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-ELF-DLIN-001
 titre: Au-delà du linéaire, plasticité, effet P-Δ et méthode de Newton-Raphson
 niveau: expert
 classe: BAC+5

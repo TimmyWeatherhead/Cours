@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-GRA-GSTO-001
 titre: Gestion des stocks : le lot économique de Wilson
 niveau: avance
 classe: BAC+2

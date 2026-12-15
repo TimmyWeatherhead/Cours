@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-LIN-FTAY-001
 titre: Formule de Taylor : remplacer une fonction par un polynôme
 niveau: avance
 classe: BAC+1

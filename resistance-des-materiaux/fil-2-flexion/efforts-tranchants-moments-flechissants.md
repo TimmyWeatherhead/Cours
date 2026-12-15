@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-FLX-ETRA-001
 titre: Efforts tranchants et moments fléchissants : les diagrammes d'une poutre
 niveau: avance
 classe: BAC+1

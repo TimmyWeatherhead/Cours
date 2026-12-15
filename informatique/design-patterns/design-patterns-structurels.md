@@ -1,4 +1,5 @@
 ---
+id: Timmy-INF-DPA-DPAT-002
 titre: "Patrons de conception structurels"
 niveau: intermediaire
 classe: BAC+2

@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-GEO-PCON-001
 titre: Le théorème de Pythagore : vérifier un angle droit
 niveau: debutant
 classe: 3ème

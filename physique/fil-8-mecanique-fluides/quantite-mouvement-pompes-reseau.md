@@ -1,4 +1,5 @@
 ---
+id: Timmy-PHY-MFL-QMOU-001
 titre: Quantité de mouvement d'un fluide, efforts sur les coudes et les jets, pompe sur son réseau
 niveau: avance
 classe: BAC+3

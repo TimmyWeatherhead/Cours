@@ -1,4 +1,5 @@
 ---
+id: Timmy-PHY-MFL-BFLU-001
 titre: Écoulement d'un fluide parfait : théorème de Bernoulli
 niveau: avance
 classe: BAC+2

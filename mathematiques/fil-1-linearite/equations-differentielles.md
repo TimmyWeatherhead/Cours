@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-LIN-EDIF-001
 titre: Équations différentielles : prévoir comment un système évolue
 niveau: avance
 classe: BAC+2

@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-GEO-TMIS-001
 titre: Le théorème de Thalès : proportions et mises à l'échelle
 niveau: debutant
 classe: 3ème

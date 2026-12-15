@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-LIN-SLIM-001
 titre: Suites arithmétiques, géométriques et limites
 niveau: intermediaire
 classe: Terminale

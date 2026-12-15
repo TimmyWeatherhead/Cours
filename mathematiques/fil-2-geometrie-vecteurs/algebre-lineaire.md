@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-GEO-ALIN-001
 titre: Algèbre linéaire (F212) : résoudre, inverser, trouver les bonnes directions
 niveau: avance
 classe: BAC+1

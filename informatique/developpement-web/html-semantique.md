@@ -1,4 +1,5 @@
 ---
+id: Timmy-INF-WEB-HSEM-001
 titre: "Le HTML sémantique : structurer une page web"
 niveau: debutant
 classe: BAC+1

@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-PIL-EVM-001
 titre: EVM — valeur acquise : piloter coût et délai avec des chiffres
 niveau: intermediaire
 classe: BAC+2

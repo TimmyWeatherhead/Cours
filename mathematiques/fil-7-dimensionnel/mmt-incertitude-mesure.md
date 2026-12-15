@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-DIM-MINC-001
 titre: Mesurer sur une MMT : stratégie de palpage et incertitude
 niveau: avance
 classe: BAC+2

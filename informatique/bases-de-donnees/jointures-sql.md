@@ -1,4 +1,5 @@
 ---
+id: Timmy-INF-BDD-JSQL-001
 titre: Jointures SQL : interne, externes, auto-jointure et anti-jointure
 niveau: intermediaire
 classe: BAC+1

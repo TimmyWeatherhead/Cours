@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : coût moyen de non-qualité C(μ) par alésage, en euros, en fonction du réglage μ de 30,00 à 30,10 mm ; minimum ≈ 0,0721 € pour μ ≈ 30,041 mm ; au réglage centré 30,05 mm, C ≈ 0,1366 € ; courbe tracée tant que C ≤ 1 €</title>
+<rect x="1" y="1" width="818" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="100.0" y1="292.0" x2="700.0" y2="292.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="234.0" x2="700.0" y2="234.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="176.0" x2="700.0" y2="176.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="118.0" x2="700.0" y2="118.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="60.0" x2="700.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="220.0" y1="350.0" x2="220.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="340.0" y1="350.0" x2="340.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="460.0" y1="350.0" x2="460.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="580.0" y1="350.0" x2="580.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="700.0" y1="350.0" x2="700.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="96.0" y1="350.0" x2="714.0" y2="350.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="354.0" x2="100.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="355.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">μ (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="54.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">C(μ) (€)</text>
+<line x1="100.0" y1="347.0" x2="100.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">30,00</text>
+<line x1="220.0" y1="347.0" x2="220.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">30,02</text>
+<line x1="340.0" y1="347.0" x2="340.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">30,04</text>
+<line x1="460.0" y1="347.0" x2="460.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">30,06</text>
+<line x1="580.0" y1="347.0" x2="580.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">30,08</text>
+<line x1="700.0" y1="347.0" x2="700.0" y2="353.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="368.0" font-size="12" fill="#374151" text-anchor="middle">30,10</text>
+<line x1="97.0" y1="350.0" x2="103.0" y2="350.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="354.0" font-size="12" fill="#374151" text-anchor="end">0,00</text>
+<line x1="97.0" y1="292.0" x2="103.0" y2="292.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="296.0" font-size="12" fill="#374151" text-anchor="end">0,20</text>
+<line x1="97.0" y1="234.0" x2="103.0" y2="234.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="238.0" font-size="12" fill="#374151" text-anchor="end">0,40</text>
+<line x1="97.0" y1="176.0" x2="103.0" y2="176.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="180.0" font-size="12" fill="#374151" text-anchor="end">0,60</text>
+<line x1="97.0" y1="118.0" x2="103.0" y2="118.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="122.0" font-size="12" fill="#374151" text-anchor="end">0,80</text>
+<line x1="97.0" y1="60.0" x2="103.0" y2="60.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="64.0" font-size="12" fill="#374151" text-anchor="end">1,00</text>
+<polyline points="100.0,60.0 102.0,63.9 104.0,67.7 106.0,71.6 108.0,75.5 110.0,79.4 112.1,83.2 114.1,87.1 116.1,90.9 118.1,94.7 120.1,98.6 122.1,102.4 124.1,106.2 126.1,110.0 128.1,113.8 130.1,117.5 132.2,121.3 134.2,125.0 136.2,128.7 138.2,132.4 140.2,136.1 142.2,139.7 144.2,143.4 146.2,147.0 148.2,150.6 150.3,154.1 152.3,157.7 154.3,161.2 156.3,164.7 158.3,168.1 160.3,171.5 162.3,174.9 164.3,178.3 166.3,181.6 168.3,185.0 170.3,188.2 172.4,191.5 174.4,194.7 176.4,197.9 178.4,201.0 180.4,204.1 182.4,207.2 184.4,210.2 186.4,213.2 188.4,216.2 190.4,219.1 192.5,222.0 194.5,224.9 196.5,227.7 198.5,230.5 200.5,233.2 202.5,235.9 204.5,238.6 206.5,241.2 208.5,243.8 210.6,246.4 212.6,248.9 214.6,251.3 216.6,253.8 218.6,256.1 220.6,258.5 222.6,260.8 224.6,263.1 226.6,265.3 228.6,267.5 230.7,269.6 232.7,271.7 234.7,273.8 236.7,275.8 238.7,277.8 240.7,279.7 242.7,281.6 244.7,283.5 246.7,285.3 248.7,287.1 250.7,288.9 252.8,290.6 254.8,292.2 256.8,293.9 258.8,295.4 260.8,297.0 262.8,298.5 264.8,300.0 266.8,301.4 268.8,302.8 270.8,304.2 272.9,305.5 274.9,306.8 276.9,308.0 278.9,309.2 280.9,310.4 282.9,311.6 284.9,312.7 286.9,313.7 288.9,314.8 291.0,315.8 293.0,316.7 295.0,317.6 297.0,318.5 299.0,319.4 301.0,320.2 303.0,321.0 305.0,321.7 307.0,322.4 309.0,323.1 311.0,323.7 313.1,324.4 315.1,324.9 317.1,325.5 319.1,326.0 321.1,326.4 323.1,326.8 325.1,327.2 327.1,327.6 329.1,327.9 331.1,328.2 333.2,328.4 335.2,328.6 337.2,328.8 339.2,328.9 341.2,329.0 343.2,329.1 345.2,329.1 347.2,329.1 349.2,329.0 351.3,328.9 353.3,328.7 355.3,328.5 357.3,328.3 359.3,328.0 361.3,327.6 363.3,327.3 365.3,326.8 367.3,326.3 369.3,325.8 371.3,325.2 373.4,324.6 375.4,323.9 377.4,323.2 379.4,322.3 381.4,321.5 383.4,320.6 385.4,319.6 387.4,318.5 389.4,317.4 391.4,316.2 393.5,315.0 395.5,313.6 397.5,312.2 399.5,310.8 401.5,309.2 403.5,307.6 405.5,305.9 407.5,304.1 409.5,302.2 411.5,300.2 413.6,298.1 415.6,296.0 417.6,293.7 419.6,291.3 421.6,288.9 423.6,286.3 425.6,283.6 427.6,280.8 429.6,277.9 431.7,274.9 433.7,271.7 435.7,268.4 437.7,265.0 439.7,261.5 441.7,257.8 443.7,254.0 445.7,250.0 447.7,245.9 449.7,241.6 451.7,237.2 453.8,232.6 455.8,227.8 457.8,222.9 459.8,217.8 461.8,212.5 463.8,207.1 465.8,201.4 467.8,195.6 469.8,189.6 471.8,183.4 473.9,176.9 475.9,170.3 477.9,163.4 479.9,156.4 481.9,149.1 483.9,141.5 485.9,133.8 487.9,125.8 489.9,117.6 492.0,109.1 494.0,100.4 496.0,91.4 498.0,82.1 500.0,72.6 502.0,62.8" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="344.8" cy="329.1" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="334.8" y="269.1" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">minimum : 0,0721 € en μ ≈ 30,041</text>
+<line x1="344.8" y1="321.1" x2="344.8" y2="279.1" stroke="#059669" stroke-width="1.6"/>
+<circle cx="400.0" cy="310.4" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="414.0" y="288.4" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">centré 30,05 : 0,1366 €</text>
+</svg>

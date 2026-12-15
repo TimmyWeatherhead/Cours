@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-TRI-TENG-001
 titre: Transmissions, engrenages et vibrations : l'angle dans la machine
 niveau: avance
 classe: BAC+2

@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-QLE-KAIZ-001
 titre: Kaizen : améliorer un peu, tous les jours, avec ceux qui font
 niveau: intermediaire
 classe: BAC+2

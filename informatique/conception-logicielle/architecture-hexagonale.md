@@ -1,4 +1,5 @@
 ---
+id: Timmy-INF-CLO-AHEX-001
 titre: "L'architecture hexagonale : ports et adaptateurs"
 niveau: avance
 classe: BAC+3

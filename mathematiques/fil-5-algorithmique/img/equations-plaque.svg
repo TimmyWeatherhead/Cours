@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : plaque en triangle rectangle, côtés de l&#x27;angle droit 30 cm et 40 cm, troisième côté inconnu (?) ; découpe laser : 60 € de mise en route, 2 € par pièce et 5 € par mètre découpé ; poinçonnage : outil à 300 €, puis 3 € par pièce</title>
+<rect x="1" y="1" width="818" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<polygon points="120,300 120,60 440,300" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polyline points="120,282 138,282 138,300" fill="none" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="98.0" y="186.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">30 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="326.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">40 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="170.0" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">?</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="90.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">laser :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="116.0" font-size="14" fill="#2563eb" text-anchor="start">60 € de mise en route</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="140.0" font-size="14" fill="#2563eb" text-anchor="start">2 € par pièce + 5 € par mètre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="200.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">poinçonnage :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="226.0" font-size="14" fill="#ea580c" text-anchor="start">outil à 300 €</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="250.0" font-size="14" fill="#ea580c" text-anchor="start">3 € par pièce</text>
+</svg>

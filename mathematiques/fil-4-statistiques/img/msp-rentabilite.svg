@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : économies cumulées S(k) = 8 693 × (1,05ᵏ − 1) / 0,05, en euros, après k années, de 0 à 6 ; la droite de l&#x27;investissement, 30 000 €, est franchie entre 3 ans (27 405 €) et 4 ans (37 468 €), vers k ≈ 3,26</title>
+<rect x="1" y="1" width="818" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="110.0" y1="285.0" x2="690.0" y2="285.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="240.0" x2="690.0" y2="240.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="195.0" x2="690.0" y2="195.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="150.0" x2="690.0" y2="150.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="105.0" x2="690.0" y2="105.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="60.0" x2="690.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="206.7" y1="330.0" x2="206.7" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="303.3" y1="330.0" x2="303.3" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="400.0" y1="330.0" x2="400.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="496.7" y1="330.0" x2="496.7" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="593.3" y1="330.0" x2="593.3" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="690.0" y1="330.0" x2="690.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="106.0" y1="330.0" x2="704.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="334.0" x2="110.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="706.0" y="335.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">k (années)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="54.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">économies (€)</text>
+<line x1="110.0" y1="327.0" x2="110.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="206.7" y1="327.0" x2="206.7" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="206.7" y="348.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="303.3" y1="327.0" x2="303.3" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="303.3" y="348.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="400.0" y1="327.0" x2="400.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<line x1="496.7" y1="327.0" x2="496.7" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="496.7" y="348.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="593.3" y1="327.0" x2="593.3" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="593.3" y="348.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="690.0" y1="327.0" x2="690.0" y2="333.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="348.0" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<line x1="107.0" y1="330.0" x2="113.0" y2="330.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="334.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="107.0" y1="285.0" x2="113.0" y2="285.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="289.0" font-size="12" fill="#374151" text-anchor="end">10 000</text>
+<line x1="107.0" y1="240.0" x2="113.0" y2="240.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="244.0" font-size="12" fill="#374151" text-anchor="end">20 000</text>
+<line x1="107.0" y1="195.0" x2="113.0" y2="195.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="199.0" font-size="12" fill="#374151" text-anchor="end">30 000</text>
+<line x1="107.0" y1="150.0" x2="113.0" y2="150.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="154.0" font-size="12" fill="#374151" text-anchor="end">40 000</text>
+<line x1="107.0" y1="105.0" x2="113.0" y2="105.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="109.0" font-size="12" fill="#374151" text-anchor="end">50 000</text>
+<line x1="107.0" y1="60.0" x2="113.0" y2="60.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="64.0" font-size="12" fill="#374151" text-anchor="end">60 000</text>
+<polyline points="110.0,330.0 112.9,328.9 115.8,327.7 118.7,326.6 121.6,325.4 124.5,324.3 127.4,323.1 130.3,321.9 133.2,320.8 136.1,319.6 139.0,318.5 141.9,317.3 144.8,316.1 147.7,315.0 150.6,313.8 153.5,312.6 156.4,311.5 159.3,310.3 162.2,309.1 165.1,307.9 168.0,306.8 170.9,305.6 173.8,304.4 176.7,303.2 179.6,302.0 182.5,300.8 185.4,299.7 188.3,298.5 191.2,297.3 194.1,296.1 197.0,294.9 199.9,293.7 202.8,292.5 205.7,291.3 208.6,290.1 211.5,288.9 214.4,287.7 217.3,286.5 220.2,285.3 223.1,284.0 226.0,282.8 228.9,281.6 231.8,280.4 234.7,279.2 237.6,278.0 240.5,276.7 243.4,275.5 246.3,274.3 249.2,273.1 252.1,271.8 255.0,270.6 257.9,269.4 260.8,268.1 263.7,266.9 266.6,265.7 269.5,264.4 272.4,263.2 275.3,261.9 278.2,260.7 281.1,259.4 284.0,258.2 286.9,256.9 289.8,255.7 292.7,254.4 295.6,253.2 298.5,251.9 301.4,250.6 304.3,249.4 307.2,248.1 310.1,246.9 313.0,245.6 315.9,244.3 318.8,243.0 321.7,241.8 324.6,240.5 327.5,239.2 330.4,237.9 333.3,236.7 336.2,235.4 339.1,234.1 342.0,232.8 344.9,231.5 347.8,230.2 350.7,228.9 353.6,227.6 356.5,226.3 359.4,225.0 362.3,223.7 365.2,222.4 368.1,221.1 371.0,219.8 373.9,218.5 376.8,217.2 379.7,215.9 382.6,214.6 385.5,213.3 388.4,212.0 391.3,210.6 394.2,209.3 397.1,208.0 400.0,206.7 402.9,205.4 405.8,204.0 408.7,202.7 411.6,201.4 414.5,200.0 417.4,198.7 420.3,197.3 423.2,196.0 426.1,194.7 429.0,193.3 431.9,192.0 434.8,190.6 437.7,189.3 440.6,187.9 443.5,186.6 446.4,185.2 449.3,183.9 452.2,182.5 455.1,181.1 458.0,179.8 460.9,178.4 463.8,177.0 466.7,175.7 469.6,174.3 472.5,172.9 475.4,171.5 478.3,170.2 481.2,168.8 484.1,167.4 487.0,166.0 489.9,164.6 492.8,163.2 495.7,161.9 498.6,160.5 501.5,159.1 504.4,157.7 507.3,156.3 510.2,154.9 513.1,153.5 516.0,152.1 518.9,150.7 521.8,149.3 524.7,147.8 527.6,146.4 530.5,145.0 533.4,143.6 536.3,142.2 539.2,140.8 542.1,139.3 545.0,137.9 547.9,136.5 550.8,135.1 553.7,133.6 556.6,132.2 559.5,130.7 562.4,129.3 565.3,127.9 568.2,126.4 571.1,125.0 574.0,123.5 576.9,122.1 579.8,120.6 582.7,119.2 585.6,117.7 588.5,116.3 591.4,114.8 594.3,113.4 597.2,111.9 600.1,110.4 603.0,109.0 605.9,107.5 608.8,106.0 611.7,104.5 614.6,103.1 617.5,101.6 620.4,100.1 623.3,98.6 626.2,97.1 629.1,95.7 632.0,94.2 634.9,92.7 637.8,91.2 640.7,89.7 643.6,88.2 646.5,86.7 649.4,85.2 652.3,83.7 655.2,82.2 658.1,80.7 661.0,79.2 663.9,77.6 666.8,76.1 669.7,74.6 672.6,73.1 675.5,71.6 678.4,70.0 681.3,68.5 684.2,67.0 687.1,65.4 690.0,63.9" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="206.7" cy="290.9" r="6" fill="#2563eb"/>
+<circle cx="303.3" cy="249.8" r="6" fill="#2563eb"/>
+<circle cx="400.0" cy="206.7" r="6" fill="#2563eb"/>
+<circle cx="496.7" cy="161.4" r="6" fill="#2563eb"/>
+<circle cx="593.3" cy="113.8" r="6" fill="#2563eb"/>
+<circle cx="690.0" cy="63.9" r="6" fill="#2563eb"/>
+<line x1="110" y1="195.0" x2="690" y2="195.0" stroke="#dc2626" stroke-width="2.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="119.7" y="187.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">investissement : 30 000 €</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="119.7" y="82.5" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">S(k) = 8 693 × (1,05ᵏ − 1) / 0,05</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="226.7" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">3 ans : 27 405 €</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="486.7" y="149.4" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">4 ans : 37 468 €</text>
+</svg>

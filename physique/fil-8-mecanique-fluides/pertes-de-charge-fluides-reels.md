@@ -1,4 +1,5 @@
 ---
+id: Timmy-PHY-MFL-PCHA-001
 titre: Écoulement d'un fluide réel : nombre de Reynolds et pertes de charge
 niveau: avance
 classe: BAC+2

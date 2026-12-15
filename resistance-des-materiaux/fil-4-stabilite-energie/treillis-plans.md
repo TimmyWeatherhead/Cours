@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-STB-TPLA-001
 titre: Treillis plans : calculer les efforts dans les barres
 niveau: avance
 classe: BAC+2

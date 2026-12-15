@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-STB-PHYP-001
 titre: Poutres hyperstatiques
 niveau: avance
 classe: BAC+3

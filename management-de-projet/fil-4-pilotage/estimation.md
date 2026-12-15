@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-PIL-ESTI-001
 titre: Estimation : chiffrer avant de s'engager
 niveau: intermediaire
 classe: BAC+2
