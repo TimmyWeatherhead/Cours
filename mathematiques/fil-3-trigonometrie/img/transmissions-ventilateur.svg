@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7, le groupe moto-ventilateur (schéma) : moteur à 1 450 tr/min, poulie motrice Ø 100 mm, courroie, poulie du ventilateur Ø 160 mm (906,25 tr/min) ; les deux machines sont sur un même châssis de 120 kg posé sur quatre plots élastiques (raideur totale k) ; l&#x27;excitation du balourd du ventilateur se transmet au sol par les plots</title>
+<rect x="1" y="1" width="818" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="120" y="260" width="560" height="28" fill="#9ca3af" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="279.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">châssis : 120 kg</text>
+<path d="M150,288 l -12,10 l 24,10 l -24,10 l 24,10 l -12,10" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M300,288 l -12,10 l 24,10 l -24,10 l 24,10 l -12,10" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M500,288 l -12,10 l 24,10 l -24,10 l 24,10 l -12,10" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path d="M650,288 l -12,10 l 24,10 l -24,10 l 24,10 l -12,10" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="90.0" y1="340.0" x2="720.0" y2="340.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="95.0" y1="340.0" x2="85.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="111.0" y1="340.0" x2="101.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="127.0" y1="340.0" x2="117.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="143.0" y1="340.0" x2="133.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="159.0" y1="340.0" x2="149.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="175.0" y1="340.0" x2="165.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="191.0" y1="340.0" x2="181.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="207.0" y1="340.0" x2="197.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="223.0" y1="340.0" x2="213.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="239.0" y1="340.0" x2="229.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="255.0" y1="340.0" x2="245.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="271.0" y1="340.0" x2="261.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="287.0" y1="340.0" x2="277.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="303.0" y1="340.0" x2="293.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="319.0" y1="340.0" x2="309.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="335.0" y1="340.0" x2="325.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="351.0" y1="340.0" x2="341.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="367.0" y1="340.0" x2="357.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="383.0" y1="340.0" x2="373.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="399.0" y1="340.0" x2="389.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="415.0" y1="340.0" x2="405.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="431.0" y1="340.0" x2="421.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="447.0" y1="340.0" x2="437.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="463.0" y1="340.0" x2="453.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="479.0" y1="340.0" x2="469.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="495.0" y1="340.0" x2="485.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="511.0" y1="340.0" x2="501.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="527.0" y1="340.0" x2="517.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="543.0" y1="340.0" x2="533.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="559.0" y1="340.0" x2="549.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="575.0" y1="340.0" x2="565.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="591.0" y1="340.0" x2="581.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="607.0" y1="340.0" x2="597.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="623.0" y1="340.0" x2="613.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="639.0" y1="340.0" x2="629.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="655.0" y1="340.0" x2="645.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="671.0" y1="340.0" x2="661.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="687.0" y1="340.0" x2="677.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="703.0" y1="340.0" x2="693.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="719.0" y1="340.0" x2="709.0" y2="352.0" stroke="#6b7280" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="375.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">plots : raideur totale k</text>
+<rect x="160" y="170" width="150" height="90" rx="10" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="235.0" y="220.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">moteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="235.0" y="155.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">1 450 tr/min</text>
+<circle cx="335" cy="200" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<circle cx="560" cy="160" r="35" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+<line x1="335.0" y1="178.0" x2="560.0" y2="125.0" stroke="#1f2937" stroke-width="2.5"/>
+<line x1="335.0" y1="222.0" x2="560.0" y2="195.0" stroke="#1f2937" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="335.0" y="245.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">Ø 100</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="112.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">Ø 160</text>
+<rect x="520" y="195" width="80" height="65" fill="#f3f4f6" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="232.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">ventilateur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="150.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">906,25 tr/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="175.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">≈ 15,10 Hz</text>
+</svg>
