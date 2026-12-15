@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : positions M1 et M2 du coulisseau, distantes de 3 cm en 0,05 s ; vecteur vitesse v1 tracé en M1, vers la droite, long de 3 cm à l&#x27;échelle 1 cm pour 0,2 m/s : 0,6 m/s</title>
+<rect x="1" y="1" width="918" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : le vecteur vitesse du coulisseau</text>
+<line x1="120.0" y1="170.0" x2="800.0" y2="170.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
+<circle cx="260.0" cy="170.0" r="7" fill="#2563eb"/>
+<circle cx="410.0" cy="170.0" r="7" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="200.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">M1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="200.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">M2</text>
+<line x1="260.0" y1="220.0" x2="410.0" y2="220.0" stroke="#6b7280" stroke-width="1" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="335.0" y="240.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">3 cm en 0,05 s</text>
+<line x1="260.0" y1="130.0" x2="410.0" y2="130.0" stroke="#ea580c" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="335.0" y="116.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">v1 = 0,6 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="110.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">échelle :</text>
+<line x1="620.0" y1="130.0" x2="670.0" y2="130.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="135.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">1 cm pour 0,2 m/s</text>
+</svg>

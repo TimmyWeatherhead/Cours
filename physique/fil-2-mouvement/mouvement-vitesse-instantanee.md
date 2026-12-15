@@ -48,7 +48,7 @@ La vitesse ne se réduit pas à un nombre. Au collège, on la décrit par trois 
 - son **sens** : vers où l'objet va sur cette droite ;
 - sa **valeur** : la distance parcourue en une seconde, en m/s.
 
-Exemple du cours (exercice 2) : une marque collée au bord d'un plateau tournant de rayon 0,2 m parcourt environ 0,104 m en 0,1 s. La valeur de sa vitesse vaut environ $0{,}104 \div 0{,}1 \approx 1{,}04$ m/s, et elle reste la même pendant tout le tour. Pourtant la vitesse change : sa direction tourne de 30° toutes les 0,1 s.
+Exemple du cours (exercice 3) : une marque collée au bord d'un plateau tournant de rayon 0,2 m parcourt environ 0,104 m en 0,1 s. La valeur de sa vitesse vaut environ $0{,}104 \div 0{,}1 \approx 1{,}04$ m/s, et elle reste la même pendant tout le tour. Pourtant la vitesse change : sa direction tourne de 30° toutes les 0,1 s.
 
 Pour montrer ces trois informations d'un seul coup, on dessine une flèche, comme pour une force : elle part du point, suit la direction du mouvement, pointe dans son sens, et sa longueur donne la valeur. En Seconde, cette flèche s'appellera le **vecteur vitesse** $\vec{v}$, et la droite qui touche la trajectoire, la **tangente** ; le vecteur vitesse n'est pas au programme de 3e.
 :::
@@ -239,13 +239,74 @@ Avec $\Delta t = 0{,}01$ s, on trouve 0,798 m/s : les valeurs se rapprochent de 
 
 > **Piège n°2** : lire une position au lieu d'une vitesse. Sur la courbe $x(t)$, l'ordonnée est une **position** ; la vitesse est la **pente**. Un point d'ordonnée 0,8 m à 2 s ne signifie pas que le chariot va à 0,8 m/s : c'est une coïncidence de cet exemple.
 
-> **Piège n°3** : croire qu'une vitesse de valeur constante implique des forces qui se compensent. Dans un mouvement circulaire uniforme, la valeur de la vitesse ne change pas, mais sa **direction** change : $\Delta\vec{v}$ n'est pas nul, et les forces ne se compensent pas (exercice 2).
+> **Piège n°3** : croire qu'une vitesse de valeur constante implique des forces qui se compensent. Dans un mouvement circulaire uniforme, la valeur de la vitesse ne change pas, mais sa **direction** change : $\Delta\vec{v}$ n'est pas nul, et les forces ne se compensent pas (exercice 3).
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le bras d'un manipulateur
+## Exercice 1 — Construire un vecteur vitesse
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une caméra filme le coulisseau d'un vérin qui avance en ligne droite vers la droite. Deux positions successives $M_1$ et $M_2$, séparées de 0,05 s, sont distantes de 3 cm.
+
+1. Calculer la valeur $v_1$ de la vitesse du coulisseau en $M_1$.
+2. Avec l'échelle 1 cm pour 0,2 m/s, quelle longueur donner au vecteur $\vec{v}_1$ ?
+3. Donner la direction et le sens de $\vec{v}_1$.
+
+**Solution**
+
+1. **Valeur.** $v_1 = M_1M_2 / \Delta t = 0{,}03 / 0{,}05 = 0{,}6$ m/s.
+2. **Longueur.** $0{,}6 / 0{,}2 = 3$ cm.
+3. **Direction et sens.** Celle de la droite $(M_1M_2)$, de $M_1$ vers $M_2$, c'est-à-dire vers la droite.
+
+::: demonstration
+
+**Données.** $M_1M_2 = 3$ cm $= 0{,}03$ m ; $\Delta t = 0{,}05$ s ; échelle 1 cm pour 0,2 m/s.
+
+**On cherche.** La valeur, la longueur et l'orientation de $\vec{v}_1$.
+
+**Raisonnement.** Démonstration directe : on approche $\vec{v}_1$ par $\overrightarrow{M_1M_2} / \Delta t$.
+
+**Étape 1, la valeur.**
+
+$$v_1 = \frac{M_1M_2}{\Delta t} = \frac{0{,}03}{0{,}05} = 0{,}6 \text{ m/s}$$
+
+**Étape 2, la longueur.** Chaque centimètre représente 0,2 m/s, donc $0{,}6 / 0{,}2 = 3$ cm.
+
+**Étape 3, l'orientation.** $\vec{v}_1$ a la direction et le sens de $\overrightarrow{M_1M_2}$.
+
+**Conclusion.** $\vec{v}_1$ part de $M_1$, vers la droite, et mesure 3 cm : il représente 0,6 m/s.
+
+:::
+
+```python run
+DISPLACEMENT_M = 0.03
+TIME_STEP_S = 0.05
+SCALE_MS_PER_CM = 0.2
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+speed = DISPLACEMENT_M / TIME_STEP_S
+print(f"v1 = {fr(speed)} m/s")
+print(f"longueur du vecteur : {fr(speed / SCALE_MS_PER_CM)} cm")
+```
+
+![Exercice 1 : positions M1 et M2 du coulisseau, distantes de 3 cm en 0,05 s ; vecteur vitesse v1 tracé en M1, vers la droite, long de 3 cm à l'échelle 1 cm pour 0,2 m/s : 0,6 m/s](img/vit-coulisseau.svg)
+
+**Sur le schéma.**
+
+- **Points bleus.** Les positions $M_1$ et $M_2$, séparées de 3 cm.
+- **Flèche orange.** Le vecteur $\vec{v}_1$, tracé à partir de $M_1$ : 3 cm à l'échelle choisie.
+- **Interprétation.** Pour un mouvement rectiligne, le vecteur vitesse est porté par la trajectoire elle-même.
+
+## Exercice 2 — Le bras d'un manipulateur
+
+**Difficulté : 2/5**
 
 La position du bras d'un manipulateur, le long de son axe, vaut $x(t) = 0{,}1\,(t^2 + t)$, avec $x$ en mètres et $t$ en secondes.
 
@@ -331,7 +392,9 @@ for dt in (1, 0.1, 0.01, 0.001):
 - **Tangente bleue.** En 3 s, elle est nettement plus pentue : 0,7 m/s.
 - **Interprétation.** Plus la courbe est incurvée, plus l'écart entre vitesse moyenne et vitesse instantanée est grand.
 
-## Exercice 2 — Un point d'un plateau tournant
+## Exercice 3 — Un point d'un plateau tournant
+
+**Difficulté : 3/5**
 
 Une caméra filme un repère collé au bord d'un plateau de rayon 0,2 m qui tourne régulièrement. Les positions sont relevées toutes les 0,1 s ; deux positions successives sont séparées d'un angle de 30°.
 
@@ -421,7 +484,141 @@ print(f"Δv = ({dv[0]:.3f} ; {dv[1]:.3f}) m/s, de valeur {dv_value:.2f} m/s")
 - **Vecteur orange.** Reportés à partir d'un même point, ils font apparaître $\Delta\vec{v}$, orienté vers le centre du plateau.
 - **Interprétation.** Un mouvement de valeur constante n'est pas forcément un mouvement sans force.
 
-## Exercice 3 — La table en fin de course (exercice pivot : usinage)
+## Exercice 4 — Un convoyeur qui démarre
+
+**Difficulté : 3/5**
+
+**Énoncé.** Au démarrage, la position d'un carton posé sur un convoyeur vaut $x(t) = 0{,}05\,t^2$, avec $x$ en mètres et $t$ en secondes.
+
+1. Calculer la vitesse moyenne du carton entre 0 et 4 s.
+2. Estimer sa vitesse instantanée à 4 s par la vitesse moyenne entre 3,9 s et 4,1 s.
+3. Comparer les deux résultats et expliquer l'écart.
+
+**Solution**
+
+1. **Vitesse moyenne.** $x(4) = 0{,}05 \times 16 = 0{,}8$ m, donc $v_{\text{moy}} = 0{,}8 / 4 = 0{,}2$ m/s.
+2. **Vitesse instantanée.** $x(4{,}1) = 0{,}8405$ m et $x(3{,}9) = 0{,}7605$ m, donc $v(4) \approx 0{,}08 / 0{,}2 = 0{,}4$ m/s.
+3. **Comparaison.** La vitesse atteinte à 4 s est le double de la vitesse moyenne : le carton accélère, il va de plus en plus vite.
+
+::: demonstration
+
+**Données.** $x(t) = 0{,}05\,t^2$ ; intervalles $[0 \,;\, 4]$ et $[3{,}9 \,;\, 4{,}1]$.
+
+**On cherche.** La vitesse moyenne sur 4 s et la vitesse instantanée à 4 s.
+
+**Raisonnement.** Démonstration directe : la vitesse moyenne est la pente d'une corde ; sur un intervalle très court autour de 4 s, elle approche la vitesse instantanée.
+
+**Étape 1, la vitesse moyenne.**
+
+$$v_{\text{moy}} = \frac{x(4) - x(0)}{4 - 0} = \frac{0{,}8 - 0}{4} = 0{,}2 \text{ m/s}$$
+
+**Étape 2, les positions autour de 4 s.** $x(4{,}1) = 0{,}05 \times 16{,}81 = 0{,}8405$ m et $x(3{,}9) = 0{,}05 \times 15{,}21 = 0{,}7605$ m.
+
+**Étape 3, la vitesse instantanée.**
+
+$$v(4) \approx \frac{0{,}84050 - 0{,}76050}{4{,}1 - 3{,}9} = \frac{0{,}08}{0{,}2} = 0{,}4 \text{ m/s}$$
+
+**Conclusion.** Le carton passe à 0,4 m/s à 4 s, alors que sa vitesse moyenne sur 4 s n'est que de 0,2 m/s.
+
+:::
+
+```python run
+COEFFICIENT = 0.05      # x(t) = 0.05 t², in m
+TIME_S = 4
+HALF_STEP_S = 0.1
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def position(time):
+    return COEFFICIENT * time ** 2
+
+
+mean_speed = (position(TIME_S) - position(0)) / TIME_S
+instant_speed = (position(TIME_S + HALF_STEP_S) - position(TIME_S - HALF_STEP_S)) / (2 * HALF_STEP_S)
+print(f"vitesse moyenne sur [0 ; 4] : {fr(mean_speed, 1)} m/s")
+print(f"vitesse à 4 s : {fr(instant_speed, 1)} m/s")
+```
+
+![Exercice 4 : courbe x(t) = 0,05 t² du carton ; corde de 0 à 4 s, de pente 0,2 m/s ; tangente en 4 s, de pente 0,4 m/s ; position 0,8 m à 4 s](img/vit-carton.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La position du carton, de plus en plus pentue.
+- **Corde orange.** De 0 à 4 s, sa pente est la vitesse moyenne, 0,2 m/s.
+- **Tangente verte.** En 4 s, sa pente est la vitesse instantanée, 0,4 m/s.
+- **Interprétation.** La tangente est deux fois plus pentue que la corde : la vitesse atteinte dépasse nettement la vitesse moyenne.
+
+## Exercice 5 — Un véhicule autoguidé dans un virage
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un véhicule autoguidé roule à la vitesse constante de 1 m/s. Il prend un virage d'un quart de tour : avant le virage, il roule vers l'est ; après, vers le nord. On prend un repère orthonormé, $\vec{i}$ vers l'est et $\vec{j}$ vers le nord.
+
+1. Donner les coordonnées du vecteur vitesse $\vec{v}_1$ avant le virage, puis $\vec{v}_2$ après.
+2. Calculer les coordonnées et la valeur du vecteur variation de vitesse $\Delta\vec{v} = \vec{v}_2 - \vec{v}_1$.
+3. La valeur de la vitesse n'a pas changé. Les forces qui s'exercent sur le véhicule se compensent-elles pendant le virage ?
+
+**Solution**
+
+1. **Vecteurs.** $\vec{v}_1\,(1 \,;\, 0)$ et $\vec{v}_2\,(0 \,;\, 1)$, en m/s.
+2. **Variation.** $\Delta\vec{v}\,(-1 \,;\, 1)$, de valeur $\sqrt{2} \approx 1{,}41$ m/s, dirigée vers le nord-ouest, c'est-à-dire vers l'intérieur du virage.
+3. **Forces.** Non : $\Delta\vec{v}$ n'est pas nul, car la direction de la vitesse a changé. Les forces ne se compensent pas ; leur somme est orientée vers l'intérieur du virage.
+
+::: demonstration
+
+**Données.** Vitesse de valeur 1 m/s, vers l'est puis vers le nord ; repère $(\vec{i}, \vec{j})$ orthonormé.
+
+**On cherche.** $\Delta\vec{v}$, sa valeur, puis la conclusion sur les forces.
+
+**Raisonnement.** Démonstration directe : on soustrait les coordonnées des deux vecteurs, puis on applique le principe d'inertie par contraposée.
+
+**Étape 1, les coordonnées.** $\vec{v}_1 = 1\,\vec{i}$, soit $(1 \,;\, 0)$ ; $\vec{v}_2 = 1\,\vec{j}$, soit $(0 \,;\, 1)$.
+
+**Étape 2, la différence.** On soustrait coordonnée par coordonnée :
+
+$$\Delta\vec{v}\,(0 - 1 \,;\, 1 - 0) = (-1 \,;\, 1)$$
+
+**Étape 3, la valeur.** Dans un repère orthonormé :
+
+$$\Delta v = \sqrt{(-1)^2 + 1^2} = \sqrt{2} \approx 1{,}41 \text{ m/s}$$
+
+**Étape 4, les forces.** D'après le principe d'inertie, si les forces se compensaient, le vecteur vitesse resterait constant. Il change, donc elles ne se compensent pas.
+
+**Conclusion.** Pendant le virage, $\Delta\vec{v}$ vaut environ 1,41 m/s vers l'intérieur : les forces ne se compensent pas, bien que la valeur de la vitesse reste 1 m/s.
+
+:::
+
+```python run
+from math import hypot
+
+SPEED_BEFORE = (1, 0)   # m/s, towards the east
+SPEED_AFTER = (0, 1)    # m/s, towards the north
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+delta = (SPEED_AFTER[0] - SPEED_BEFORE[0], SPEED_AFTER[1] - SPEED_BEFORE[1])
+print(f"Δv = ({delta[0]} ; {delta[1]}) m/s")
+print(f"valeur : {fr(hypot(*delta))} m/s")
+print(f"valeurs de v avant et après : {fr(hypot(*SPEED_BEFORE), 0)} et {fr(hypot(*SPEED_AFTER), 0)} m/s")
+```
+
+![Exercice 5 : véhicule autoguidé dans un virage d'un quart de tour ; vitesse v1 de 1 m/s vers l'est avant, v2 de 1 m/s vers le nord après ; construction Δv = v2 − v1 = (−1 ; 1), de valeur 1,41 m/s, dirigée vers l'intérieur du virage](img/vit-virage.svg)
+
+**Sur le schéma.**
+
+- **À gauche, la trajectoire.** Le vecteur $\vec{v}_1$ avant le virage, $\vec{v}_2$ après, tous deux tangents à la trajectoire.
+- **À droite, la construction.** $\vec{v}_1$ et $\vec{v}_2$ partent du même point ; $\Delta\vec{v}$ va de l'extrémité de $\vec{v}_1$ à celle de $\vec{v}_2$.
+- **Interprétation.** $\Delta\vec{v}$ pointe vers l'intérieur du virage : c'est là que tire la somme des forces.
+
+## Exercice 6 — La table en fin de course
+
+**Difficulté : 4/5**
 
 En fin de course, la table d'une fraiseuse à commande numérique ralentit avant la butée. Sa position, comptée à partir du début du ralentissement, vaut $x(t) = 5t - t^2$, avec $x$ en millimètres et $t$ en secondes.
 
@@ -527,6 +724,98 @@ for t in (0, 2, 2.5):
 - **Partie grise.** En pointillés, elle montre ce que ferait la table si on la laissait repartir en arrière.
 - **Interprétation.** La symétrie de la courbe situe le sommet au milieu de $[0 \,;\, 5]$ : la table s'arrête à 2,5 s.
 
+## Exercice 7 — Placer le point de prise d'un robot (exercice pivot : régler la prise)
+
+**Difficulté : 5/5**
+
+**Énoncé.** En fin de ligne, un convoyeur ralentit jusqu'à l'arrêt. Une caméra suit une pièce ; à partir du début du ralentissement, sa position vaut $x(t) = 1{,}2\,t - 0{,}2\,t^2$, avec $x$ en mètres et $t$ en secondes. Un robot doit saisir la pièce au vol : sa pince n'accepte pas une pièce qui passe à plus de 0,5 m/s. On veut placer le point de prise le plus tôt possible le long du convoyeur.
+
+![Exercice 7 : convoyeur qui ralentit en fin de ligne ; x compté à partir du début du ralentissement ; une caméra suit la pièce ; le robot la saisit au vol si elle passe à 0,5 m/s au plus](img/vit-prise.svg)
+
+**Rappel.** [Une fonction du second degré](../../mathematiques/fil-1-linearite/fonctions-reference-second-degre.md) a pour courbe une parabole ; elle est symétrique par rapport à la verticale qui passe par son sommet.
+
+**Rappel.** [Une boucle « pour »](../../mathematiques/fil-5-algorithmique/algorithmique-boucles.md) répète le même calcul pour chaque valeur d'une liste : elle remplit un tableau de valeurs.
+
+1. Calculer $x(0)$ et $x(6)$. En déduire l'instant et la position où la pièce s'arrête.
+2. Estimer la vitesse de la pièce à 1,5 s, 1,75 s et 2 s, par la vitesse moyenne sur un intervalle de 0,1 s centré sur chaque instant.
+3. À partir de quel instant la pièce passe-t-elle à 0,5 m/s au plus ? Où est-elle alors ?
+4. Placer le point de prise.
+
+**Solution**
+
+1. **Arrêt.** $x(0) = 0$ et $x(6) = 7{,}2 - 7{,}2 = 0$. La parabole est symétrique par rapport à $t = 3$ s : son sommet, où la tangente est horizontale, est en $t = 3$ s, et $x(3) = 1{,}8$ m. La pièce s'arrête à 1,8 m.
+2. **Vitesses.** Environ 0,6 m/s à 1,5 s, 0,5 m/s à 1,75 s et 0,4 m/s à 2 s : la pièce ralentit régulièrement.
+3. **Seuil.** La vitesse descend à 0,5 m/s à 1,75 s ; la pièce est alors en $x(1{,}75) \approx 1{,}49$ m.
+4. **Point de prise.** Un point placé à 1,5 m est atteint juste après 1,75 s, à environ 0,49 m/s.
+
+**Décision : placer le point de prise du robot à 1,5 m du début du ralentissement, où la pièce passe à environ 0,49 m/s.**
+
+::: demonstration
+
+**Données.** $x(t) = 1{,}2\,t - 0{,}2\,t^2$ ; vitesse limite de la pince 0,5 m/s ; intervalles de 0,1 s centrés.
+
+**On cherche.** L'arrêt de la pièce, sa vitesse à trois instants, puis le point de prise.
+
+**Raisonnement.** Démonstration directe : on utilise la symétrie de la parabole pour trouver l'arrêt, puis des vitesses moyennes sur des intervalles courts pour approcher les vitesses instantanées.
+
+**Étape 1, l'arrêt.** $x(0) = 0$ et $x(6) = 1{,}2 \times 6 - 0{,}2 \times 36 = 0$. Le sommet est au milieu de $[0 \,;\, 6]$, en $t = 3$ s :
+
+$$x(3) = 1{,}2 \times 3 - 0{,}2 \times 9 = 3{,}6 - 1{,}8 = 1{,}8 \text{ m}$$
+
+**Étape 2, la vitesse à 1,75 s.** $x(1{,}8) = 2{,}16 - 0{,}648 = 1{,}512$ m et $x(1{,}7) = 2{,}04 - 0{,}578 = 1{,}462$ m :
+
+$$v(1{,}75) \approx \frac{1{,}512 - 1{,}462}{0{,}1} = 0{,}5 \text{ m/s}$$
+
+Les mêmes calculs donnent environ 0,6 m/s à 1,5 s et 0,4 m/s à 2 s.
+
+**Étape 3, la position au seuil.** $x(1{,}75) = 2{,}1 - 0{,}6125 = 1{,}4875 \approx 1{,}49$ m.
+
+**Étape 4, le point de prise.** La vitesse diminue avec le temps, donc au-delà de 1,49 m la pièce passe à moins de 0,5 m/s. À 1,5 m, elle passe à environ 0,49 m/s.
+
+**Conclusion.** Le point de prise le plus tôt possible est à 1,49 m environ ; on le place à 1,5 m, avant l'arrêt à 1,8 m.
+
+:::
+
+```python run
+SPEED_LIMIT = 0.5        # m/s, gripper limit
+HALF_STEP_S = 0.05       # centred interval of 0.1 s
+TIMES_S = (1.5, 1.75, 2)
+PICK_POINT_M = 1.5
+SEARCH_STEP_S = 0.001
+STOP_TIME_S = 3
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def position(time):
+    return 1.2 * time - 0.2 * time ** 2
+
+
+def speed(time):
+    return (position(time + HALF_STEP_S) - position(time - HALF_STEP_S)) / (2 * HALF_STEP_S)
+
+
+print(f"arrêt : x(3) = {fr(position(STOP_TIME_S), 1)} m")
+for time in TIMES_S:
+    print(f"t = {fr(time)} s : x = {fr(position(time), 3)} m, v ≈ {fr(speed(time))} m/s")
+time = 0
+while position(time) < PICK_POINT_M:
+    time += SEARCH_STEP_S
+print(f"au point de prise ({fr(PICK_POINT_M, 1)} m) : t ≈ {fr(time)} s, v ≈ {fr(speed(time))} m/s")
+```
+
+![Exercice 7 : position de la pièce x(t) = 1,2 t − 0,2 t² ; parabole de sommet (3 s ; 1,8 m), arrêt de la pièce ; vitesses estimées 0,6 m/s à 1,5 s, 0,5 m/s à 1,75 s, 0,4 m/s à 2 s ; au-delà de 1,49 m la pièce passe sous 0,5 m/s ; point de prise à 1,5 m](img/vit-prise-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La position de la pièce ; elle s'aplatit jusqu'au sommet, à 1,8 m, où la pièce s'arrête.
+- **Tangentes.** Leur pente est la vitesse : 0,6 m/s à 1,5 s, 0,5 m/s à 1,75 s, 0,4 m/s à 2 s.
+- **Bande verte.** Au-dessus de 1,49 m, la pièce passe à moins de 0,5 m/s : la pince peut la saisir.
+- **Point orange.** Le point de prise retenu, à 1,5 m.
+- **Interprétation.** Plus on prend tard, plus la pièce est lente, mais moins il reste de convoyeur avant l'arrêt : 1,5 m concilie les deux.
+
 # Ce qu'il faut retenir
 
 - Le vecteur vitesse est tangent à la trajectoire, orienté dans le sens du mouvement ; on l'approche à partir de deux positions successives.
@@ -543,8 +832,13 @@ for t in (0, 2, 2.5):
 | Construire un vecteur vitesse | $\overrightarrow{M_iM_{i+1}} / \Delta t$, tangent à la trajectoire | Ce que la notion représente |
 | Calculer une vitesse moyenne | $\Delta x / \Delta t$, pente d'une corde | Les formules |
 | Estimer une vitesse instantanée | vitesse moyenne sur une durée très courte | Exemple travaillé |
-| Repérer des forces non compensées | $\Delta\vec{v} \neq \vec{0}$ | Exercice 2 |
-| Trouver l'instant d'arrêt | tangente horizontale, sommet de la courbe | Exercice 3 |
+| Tracer un vecteur vitesse à l'échelle | $v = M_1M_2 / \Delta t$, puis longueur = $v$ / échelle | Exercice 1 |
+| Comparer vitesse moyenne et vitesse atteinte | corde sur $[0 \,;\, t]$, intervalle court centré en $t$ | Exercice 2 |
+| Repérer des forces non compensées | $\Delta\vec{v} \neq \vec{0}$ | Exercice 3 |
+| Estimer une vitesse instantanée | $v(t) \approx \dfrac{x(t + h) - x(t - h)}{2h}$ | Exercice 4 |
+| Calculer une variation de vitesse dans un virage | $\Delta\vec{v} = \vec{v}_2 - \vec{v}_1$ en coordonnées | Exercice 5 |
+| Trouver l'instant d'arrêt | tangente horizontale, sommet de la courbe | Exercice 6 |
+| Choisir un point de prise au vol | vitesse sous la limite, avant l'arrêt | Exercice 7 |
 
 # Ressources et liens
 
