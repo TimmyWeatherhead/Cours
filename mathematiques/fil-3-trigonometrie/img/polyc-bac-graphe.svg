@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : volume V(x) = x(60 − 2x)(40 − 2x) du bac, en cm³, pour x de 0 à 20 cm ; la droite V = 8 000 cm³ coupe la courbe en x = 20 − 10√2 ≈ 5,86 cm et en x = 10 cm ; le volume est maximal, ≈ 8 450 cm³, pour x ≈ 7,85 cm ; la zone verte est celle des hauteurs d&#x27;au moins 8 cm</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="330.0" y="60.0" width="330.0" height="320.0" fill="#059669" fill-opacity="0.07"/>
+<line x1="110.0" y1="346.3" x2="660.0" y2="346.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="312.6" x2="660.0" y2="312.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="278.9" x2="660.0" y2="278.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="245.3" x2="660.0" y2="245.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="211.6" x2="660.0" y2="211.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="177.9" x2="660.0" y2="177.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="144.2" x2="660.0" y2="144.2" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="110.5" x2="660.0" y2="110.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="76.8" x2="660.0" y2="76.8" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="165.0" y1="380.0" x2="165.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="220.0" y1="380.0" x2="220.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="275.0" y1="380.0" x2="275.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="330.0" y1="380.0" x2="330.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="385.0" y1="380.0" x2="385.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="440.0" y1="380.0" x2="440.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="495.0" y1="380.0" x2="495.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="550.0" y1="380.0" x2="550.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="605.0" y1="380.0" x2="605.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="660.0" y1="380.0" x2="660.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<polyline points="110.0,380.0 112.8,372.0 115.5,364.1 118.2,356.4 121.0,348.7 123.8,341.2 126.5,333.9 129.2,326.7 132.0,319.6 134.8,312.6 137.5,305.8 140.2,299.0 143.0,292.5 145.8,286.0 148.5,279.7 151.2,273.4 154.0,267.3 156.8,261.4 159.5,255.5 162.2,249.8 165.0,244.2 167.8,238.7 170.5,233.3 173.2,228.1 176.0,222.9 178.8,217.9 181.5,213.0 184.2,208.2 187.0,203.5 189.8,198.9 192.5,194.5 195.2,190.1 198.0,185.9 200.8,181.7 203.5,177.7 206.2,173.8 209.0,170.0 211.8,166.3 214.5,162.7 217.2,159.2 220.0,155.8 222.8,152.5 225.5,149.3 228.2,146.2 231.0,143.2 233.8,140.4 236.5,137.6 239.2,134.9 242.0,132.3 244.8,129.8 247.5,127.4 250.2,125.1 253.0,122.8 255.8,120.7 258.5,118.7 261.2,116.7 264.0,114.9 266.8,113.1 269.5,111.5 272.2,109.9 275.0,108.4 277.8,107.0 280.5,105.6 283.2,104.4 286.0,103.2 288.8,102.2 291.5,101.2 294.2,100.3 297.0,99.4 299.8,98.7 302.5,98.0 305.2,97.4 308.0,96.9 310.8,96.4 313.5,96.1 316.2,95.8 319.0,95.6 321.8,95.4 324.5,95.4 327.2,95.4 330.0,95.4 332.8,95.6 335.5,95.8 338.2,96.1 341.0,96.4 343.8,96.8 346.5,97.3 349.2,97.9 352.0,98.5 354.8,99.1 357.5,99.9 360.2,100.7 363.0,101.5 365.8,102.5 368.5,103.4 371.2,104.5 374.0,105.6 376.8,106.7 379.5,107.9 382.2,109.2 385.0,110.5 387.8,111.9 390.5,113.3 393.2,114.8 396.0,116.3 398.8,117.9 401.5,119.6 404.2,121.2 407.0,123.0 409.8,124.7 412.5,126.6 415.2,128.4 418.0,130.3 420.8,132.3 423.5,134.3 426.2,136.3 429.0,138.4 431.8,140.6 434.5,142.7 437.2,144.9 440.0,147.2 442.8,149.5 445.5,151.8 448.2,154.1 451.0,156.5 453.8,158.9 456.5,161.4 459.2,163.9 462.0,166.4 464.8,169.0 467.5,171.6 470.2,174.2 473.0,176.8 475.8,179.5 478.5,182.2 481.2,184.9 484.0,187.7 486.7,190.4 489.5,193.2 492.3,196.1 495.0,198.9 497.8,201.8 500.5,204.7 503.3,207.6 506.0,210.5 508.8,213.4 511.5,216.4 514.2,219.4 517.0,222.4 519.8,225.4 522.5,228.4 525.2,231.5 528.0,234.5 530.8,237.6 533.5,240.6 536.2,243.7 539.0,246.8 541.8,249.9 544.5,253.0 547.2,256.2 550.0,259.3 552.8,262.4 555.5,265.5 558.2,268.7 561.0,271.8 563.8,275.0 566.5,278.1 569.2,281.2 572.0,284.4 574.8,287.5 577.5,290.7 580.2,293.8 583.0,296.9 585.8,300.1 588.5,303.2 591.2,306.3 594.0,309.4 596.8,312.5 599.5,315.6 602.2,318.7 605.0,321.8 607.8,324.9 610.5,327.9 613.2,331.0 616.0,334.0 618.8,337.0 621.5,340.0 624.2,343.0 627.0,346.0 629.8,348.9 632.5,351.8 635.2,354.8 638.0,357.6 640.8,360.5 643.5,363.4 646.2,366.2 649.0,369.0 651.8,371.8 654.5,374.6 657.2,377.3 660.0,380.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="536.2" y="204.8" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">V(x)</text>
+<line x1="110.0" y1="110.5" x2="660.0" y2="110.5" stroke="#ea580c" stroke-width="2.2" stroke-dasharray="8 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="654.5" y="103.8" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">8 000 cm³</text>
+<line x1="110.0" y1="110.5" x2="271.1" y2="110.5" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="271.1" y1="110.5" x2="271.1" y2="380.0" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="271.1" cy="110.5" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="263.1" y="100.5" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">5,86</text>
+<line x1="110.0" y1="110.5" x2="385.0" y2="110.5" stroke="#059669" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="385.0" y1="110.5" x2="385.0" y2="380.0" stroke="#059669" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="385.0" cy="110.5" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="395.0" y="100.5" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">10 cm</text>
+<circle cx="325.8" cy="95.4" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="325.8" y="81.4" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">max ≈ 8 450 cm³ en x ≈ 7,85</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="335.5" y="346.3" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">hauteur ≥ 8 cm</text>
+<line x1="106.0" y1="380.0" x2="674.0" y2="380.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="384.0" x2="110.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="676.0" y="385.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">x (cm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="54.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">V (cm³)</text>
+<line x1="110.0" y1="377.0" x2="110.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="247.5" y1="377.0" x2="247.5" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="247.5" y="398.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="385.0" y1="377.0" x2="385.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="385.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="522.5" y1="377.0" x2="522.5" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="522.5" y="398.0" font-size="12" fill="#374151" text-anchor="middle">15</text>
+<line x1="660.0" y1="377.0" x2="660.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<line x1="107.0" y1="380.0" x2="113.0" y2="380.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="384.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="107.0" y1="312.6" x2="113.0" y2="312.6" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="316.6" font-size="12" fill="#374151" text-anchor="end">2 000</text>
+<line x1="107.0" y1="245.3" x2="113.0" y2="245.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="249.3" font-size="12" fill="#374151" text-anchor="end">4 000</text>
+<line x1="107.0" y1="177.9" x2="113.0" y2="177.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="181.9" font-size="12" fill="#374151" text-anchor="end">6 000</text>
+<line x1="107.0" y1="110.5" x2="113.0" y2="110.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="114.5" font-size="12" fill="#374151" text-anchor="end">8 000</text>
+</svg>
