@@ -242,7 +242,7 @@ while b - a > 0.01:
     else:                  # sinon elle est dans [m ; b]
         a = m
     tours = tours + 1
-print(tours, "tours :", round(a, 3), "≤ x ≤", round(b, 3))
+print(f"{tours} tours : {a:.3f} ≤ x ≤ {b:.3f}".replace(".", ","))
 ```
 
 ![La courbe f(x) = x³ − 20 sur [2 ; 3] et les milieux essayés : 2,5 (f négatif), 2,75 (positif), 2,625, 2,6875 (négatifs), 2,71875 (positif) ; ils se resserrent autour de la solution ≈ 2,714, où la courbe coupe l'axe](img/dicho-graphe-ex.svg)
@@ -270,7 +270,80 @@ print(tours, "tours :", round(a, 3), "≤ x ≤", round(b, 3))
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Combien de tours ?
+## Exercice 1 — Trois tours à la main
+
+**Difficulté : 1/5**
+
+**Énoncé.** On cherche une valeur approchée de $\sqrt{2}$, solution positive de $x^2 - 2 = 0$. On pose $f(x) = x^2 - 2$ sur $[1 ; 2]$.
+
+1. Vérifier que $f(1)$ et $f(2)$ sont de signes contraires.
+2. Faire trois tours de dichotomie à la main.
+3. Quelle est la largeur de l'intervalle obtenu ?
+
+**Solution**
+
+1. **Signes.** $f(1) = -1 < 0$ et $f(2) = 2 > 0$.
+2. **Les tours.**
+   - **Tour 1.** $m = 1{,}5$ et $f(1{,}5) = 0{,}25 > 0$ : on garde $[1 ; 1{,}5]$.
+   - **Tour 2.** $m = 1{,}25$ et $f(1{,}25) = -0{,}4375 < 0$ : on garde $[1{,}25 ; 1{,}5]$.
+   - **Tour 3.** $m = 1{,}375$ et $f(1{,}375) \approx -0{,}109 < 0$ : on garde $[1{,}375 ; 1{,}5]$.
+3. **Largeur.** $1 / 2^3 = 0{,}125$ : on sait que $1{,}375 \leq \sqrt{2} \leq 1{,}5$.
+
+::: demonstration
+
+**Données.** $f(x) = x^2 - 2$, continue sur $[1 ; 2]$.
+
+**On cherche.** Un encadrement de la solution de $f(x) = 0$ après trois tours.
+
+**Raisonnement.** Démonstration directe : à chaque tour, on garde la moitié aux bornes de laquelle $f$ change de signe ; le théorème des valeurs intermédiaires garantit que la solution y reste.
+
+**Étape 1.** $f(1) = -1$ et $f(2) = 2$ sont de signes contraires, et $f$ est continue : une solution existe dans $[1 ; 2]$.
+
+**Étape 2.** $f(1{,}5) = 2{,}25 - 2 = 0{,}25 > 0$ : le changement de signe est entre 1 et 1,5.
+
+**Étape 3.** $f(1{,}25) = 1{,}5625 - 2 = -0{,}4375 < 0$ : il est entre 1,25 et 1,5.
+
+**Étape 4.** $f(1{,}375) = 1{,}890625 - 2 = -0{,}109375 < 0$ : il est entre 1,375 et 1,5.
+
+**Conclusion.** Après trois tours, $1{,}375 \leq \sqrt{2} \leq 1{,}5$, intervalle de largeur 0,125.
+
+:::
+
+```python run
+LOW, HIGH = 1.0, 2.0
+ROUNDS = 3
+
+
+def f(x):
+    return x * x - 2
+
+
+def fr(value):
+    return f"{value:g}".replace(".", ",").replace("-", "−")
+
+a, b = LOW, HIGH
+for round_number in range(1, ROUNDS + 1):
+    m = (a + b) / 2
+    if f(a) * f(m) <= 0:
+        b = m
+    else:
+        a = m
+    print(f"tour {round_number} : m = {fr(m)}, f(m) = {fr(f(m))}, on garde [{fr(a)} ; {fr(b)}]")
+print(f"largeur : {fr(b - a)} ; √2 ≈ {fr(round(2 ** 0.5, 3))}")
+```
+
+![Exercice 1 : la courbe f(x) = x² − 2 sur [1 ; 2] ; milieux essayés 1,5 (f = 0,25 > 0), 1,25 (f = −0,4375 < 0), 1,375 (f ≈ −0,109 < 0) ; il reste l'intervalle [1,375 ; 1,5], qui contient √2 ≈ 1,414](img/dicho-racine2.svg)
+
+**Sur le graphe.**
+
+- **Point orange.** Au-dessus de l'axe : la solution est à gauche de 1,5.
+- **Points verts.** Sous l'axe : la solution est à droite de 1,25, puis de 1,375.
+- **Trait violet.** L'intervalle qui reste, $[1{,}375 ; 1{,}5]$, contient bien $\sqrt{2} \approx 1{,}414$.
+- **Interprétation.** Trois tours divisent la largeur par $2^3 = 8$.
+
+## Exercice 2 — Combien de tours ?
+
+**Difficulté : 2/5**
 
 On part d'un intervalle de largeur 1.
 
@@ -329,7 +402,7 @@ for eps in (0.001, 1e-6):
     n = 0
     while 1 / 2**n > eps:
         n = n + 1
-    print("précision", eps, ":", n, "tours  (ln/ln 2 =", round(math.log(1 / eps) / math.log(2), 2), ")")
+    print(f"précision {eps:g} : {n} tours  (ln/ln 2 = {math.log(1 / eps) / math.log(2):.2f})".replace(".", ","))
 ```
 
 ![La largeur de l'intervalle 1/2ⁿ en fonction du nombre de tours n, de 0 à 22, sur une échelle verticale logarithmique : elle descend en ligne droite ; elle passe sous 0,001 au 10e tour et sous 10⁻⁶ au 20e](img/dicho-graphe-ex1.svg)
@@ -341,7 +414,9 @@ for eps in (0.001, 1e-6):
 - **Lectures.** $1/2^{10} \approx 0{,}00098 < 0{,}001$ et $1/2^{20} \approx 9{,}5 \times 10^{-7} < 10^{-6}$.
 - **Interprétation.** Dix tours de plus gagnent trois décimales.
 
-## Exercice 2 — Dichotomie contre pas fixe
+## Exercice 3 — Dichotomie contre pas fixe
+
+**Difficulté : 3/5**
 
 On cherche la solution de $x^3 = 20$ dans $[2 ; 3]$.
 
@@ -393,7 +468,7 @@ import math
 for eps in (0.01, 0.0001):
     pas_fixe = round(1 / eps)
     dicho = math.ceil(math.log(1 / eps) / math.log(2))
-    print("ε =", eps, ": pas fixe", pas_fixe, "tests, dichotomie", dicho, "tours")
+    print(f"ε = {eps:g} : pas fixe {pas_fixe} tests, dichotomie {dicho} tours".replace(".", ","))
 # Nombre réel de tests du pas fixe pour ε = 0,01 (premier x tel que x³ ≥ 20)
 k = 1
 while (2 + k / 100) ** 3 < 20:
@@ -410,7 +485,187 @@ print("pas fixe, tests réels pour 0,01 :", k)
 - **Dichotomie.** Le coût monte à peine : $\log_2 10 \approx 3{,}3$ tours de plus par décimale.
 - **Interprétation.** C'est pourquoi les logiciels ne cherchent jamais à pas fixe.
 
-## Exercice 3 — Graduer la jauge d'une cuve (exercice pivot : maintenance)
+## Exercice 4 — Quand sortir une pièce du four ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une pièce sort d'un traitement thermique à 200 °C et refroidit à l'air. Sa température, en °C, au bout de $t$ minutes vaut $T(t) = 20 + 180e^{-0{,}05t}$. On peut la manipuler quand elle est descendue à 60 °C.
+
+1. Justifier que l'équation $T(t) = 60$ a une unique solution dans $[0 ; 60]$.
+2. Combien de tours de dichotomie faut-il pour la trouver à 0,1 min près ? Donner l'intervalle obtenu.
+3. Résoudre l'équation avec le logarithme et comparer.
+
+**Solution**
+
+1. **Existence et unicité.** $T$ est continue et strictement décroissante ; $T(0) = 200 > 60$ et $T(60) = 20 + 180e^{-3} \approx 29 < 60$. D'après le théorème des valeurs intermédiaires, la solution existe et elle est unique.
+2. **Dichotomie.** Il faut $60 / 2^n \leq 0{,}1$, soit $2^n \geq 600$ : $n = 10$ tours. Ils laissent $[30{,}06 ; 30{,}12]$.
+3. **Logarithme.** $180e^{-0{,}05t} = 40$, donc $e^{-0{,}05t} = 2/9$ et $t = 20\ln 4{,}5 \approx 30{,}08$ min, bien dans l'intervalle.
+
+::: demonstration
+
+**Données.** $T(t) = 20 + 180e^{-0{,}05t}$ ; seuil de 60 °C ; intervalle $[0 ; 60]$ ; précision 0,1 min.
+
+**On cherche.** L'instant $t$ tel que $T(t) = 60$.
+
+**Raisonnement.** Démonstration directe : le théorème des valeurs intermédiaires donne l'existence, la stricte monotonie l'unicité ; puis on compte les tours et on résout exactement pour contrôler.
+
+**Étape 1, la monotonie.** $T'(t) = -9e^{-0{,}05t} < 0$ : $T$ est strictement décroissante et continue sur $[0 ; 60]$.
+
+**Étape 2, les bornes.** $T(0) = 200$ et $T(60) = 20 + 180e^{-3} \approx 28{,}96$ : 60 est entre les deux, donc l'équation a une unique solution.
+
+**Étape 3, le nombre de tours.** Il faut $\frac{60}{2^n} \leq 0{,}1$, soit $2^n \geq 600$ :
+
+$$n \geq \frac{\ln 600}{\ln 2} \approx 9{,}23$$
+
+donc 10 tours, qui laissent $[30{,}059 ; 30{,}117]$ (valeurs arrondies).
+
+**Étape 4, la résolution exacte.** On isole l'exponentielle :
+
+$$e^{-0{,}05t} = \frac{60 - 20}{180} = \frac{2}{9}$$
+
+On prend le logarithme, fonction strictement croissante :
+
+$$-0{,}05t = \ln\frac{2}{9}$$
+
+D'où :
+
+$$t = 20\ln 4{,}5 \approx 30{,}08 \text{ min}$$
+
+**Conclusion.** La pièce est manipulable au bout de 30,08 min environ ; la dichotomie l'encadrait entre 30,06 et 30,12 min.
+
+:::
+
+```python run
+from math import exp, log
+
+START, AMBIENT = 200, 20     # °C
+RATE = 0.05                  # par minute
+TARGET = 60                  # °C
+LOW, HIGH = 0.0, 60.0        # min
+PRECISION = 0.1              # min
+
+
+def temperature(t):
+    return AMBIENT + (START - AMBIENT) * exp(-RATE * t)
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+a, b, rounds = LOW, HIGH, 0
+while b - a > PRECISION:
+    m = (a + b) / 2
+    rounds = rounds + 1
+    if (temperature(a) - TARGET) * (temperature(m) - TARGET) <= 0:
+        b = m
+    else:
+        a = m
+print(f"{rounds} tours : t dans [{fr(a)} ; {fr(b)}] min")
+exact = log((START - AMBIENT) / (TARGET - AMBIENT)) / RATE
+print(f"valeur exacte : 20 ln 4,5 ≈ {fr(exact)} min")
+```
+
+![Exercice 4 : température T(t) = 20 + 180 e^(−0,05 t) d'une pièce qui refroidit, de 0 à 60 min ; la ligne 60 °C la coupe en t = 20 ln 4,5 ≈ 30,08 min ; après 10 tours de dichotomie, t est entre 30,06 et 30,12 min](img/dicho-refroidissement.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La pièce part de 200 °C et refroidit vite au début, puis de plus en plus lentement.
+- **Ligne rouge.** Le seuil de 60 °C.
+- **Point vert.** Le croisement, à $t \approx 30{,}08$ min, dans l'intervalle donné par la dichotomie.
+- **Interprétation.** Quand l'équation se résout exactement, la dichotomie sert de contrôle ; quand elle ne se résout pas, elle reste seule.
+
+## Exercice 5 — La température d'une résistance chauffante
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une résistance chauffante de moule dissipe 50 W. À l'équilibre, elle perd autant de puissance qu'elle en reçoit : par convection, $0{,}5(T - 293)$ watts, et par rayonnement, $5{,}67 \times 10^{-10}(T^4 - 293^4)$ watts, où $T$ est sa température en kelvins.
+
+1. On pose $f(T) = 0{,}5(T - 293) + 5{,}67 \times 10^{-10}(T^4 - 293^4) - 50$. Montrer que $f(T) = 0$ a une unique solution dans $[293 ; 400]$.
+2. Pourquoi ne peut-on pas résoudre cette équation à la main ?
+3. Combien de tours faut-il pour 0,1 K ? Donner la température d'équilibre en kelvins, puis en degrés Celsius.
+
+**Solution**
+
+1. **Unicité.** $f$ est continue et strictement croissante sur $[293 ; 400]$, car somme de fonctions croissantes. $f(293) = -50 < 0$ et $f(400) \approx 13{,}8 > 0$ : une seule solution.
+2. **Pas de formule.** C'est une équation de degré 4 en $T$ : le programme de terminale ne donne pas de méthode pour la résoudre.
+3. **Dichotomie.** $107 / 2^n \leq 0{,}1$ donne $2^n \geq 1\,070$, soit 11 tours. Ils laissent $[378{,}16 ; 378{,}21]$ : $T \approx 378{,}2$ K, soit environ 105 °C.
+
+::: demonstration
+
+**Données.** $f(T) = 0{,}5(T - 293) + 5{,}67 \times 10^{-10}(T^4 - 293^4) - 50$ sur $[293 ; 400]$ ; précision 0,1 K.
+
+**On cherche.** La solution de $f(T) = 0$, à 0,1 K près.
+
+**Raisonnement.** Démonstration directe : la dérivée prouve la stricte croissance, le théorème des valeurs intermédiaires donne l'unique solution, la dichotomie l'encadre.
+
+**Étape 1, la dérivée.**
+
+$$f'(T) = 0{,}5 + 4 \times 5{,}67 \times 10^{-10}\,T^3$$
+
+Pour $T > 0$, les deux termes sont positifs : $f'(T) > 0$, donc $f$ est strictement croissante.
+
+**Étape 2, les bornes.** $f(293) = -50$. En $T = 400$, la convection vaut 53,5 W et le rayonnement environ 10,3 W :
+
+$$f(400) \approx 53{,}5 + 10{,}3 - 50 = 13{,}8 > 0$$
+
+**Étape 3, l'unique solution.** $f$ est continue, strictement croissante, et change de signe : l'équation a une unique solution dans $[293 ; 400]$.
+
+**Étape 4, le nombre de tours.** Il faut $\frac{107}{2^n} \leq 0{,}1$, soit $2^n \geq 1\,070$ :
+
+$$n \geq \frac{\ln 1\,070}{\ln 2} \approx 10{,}06$$
+
+donc 11 tours.
+
+**Étape 5, le résultat.** Les 11 tours laissent $[378{,}16 ; 378{,}21]$. On retire 273,15 pour passer en degrés Celsius : $378{,}2 - 273{,}15 \approx 105$ °C.
+
+**Conclusion.** La résistance se stabilise vers 378,2 K, soit environ 105 °C.
+
+:::
+
+```python run
+from math import ceil, log
+
+POWER = 50              # W
+CONVECTION = 0.5        # W par kelvin
+RADIATION = 5.67e-10    # W par K⁴
+AMBIENT = 293           # K
+LOW, HIGH = 293.0, 400.0
+PRECISION = 0.1         # K
+KELVIN_OFFSET = 273.15
+
+
+def f(t):
+    return CONVECTION * (t - AMBIENT) + RADIATION * (t ** 4 - AMBIENT ** 4) - POWER
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
+print(f"f(293) = {fr(f(LOW), 1)} ; f(400) = {fr(f(HIGH), 1)}")
+print(f"tours prévus : {ceil(log((HIGH - LOW) / PRECISION) / log(2))}")
+a, b = LOW, HIGH
+while b - a > PRECISION:
+    m = (a + b) / 2
+    if f(a) * f(m) <= 0:
+        b = m
+    else:
+        a = m
+middle = (a + b) / 2
+print(f"T dans [{fr(a)} ; {fr(b)}] K, soit environ {fr(middle - KELVIN_OFFSET, 0)} °C")
+```
+
+![Exercice 5 : puissance perdue par la résistance, P(T) = 0,5 (T − 293) + 5,67 × 10⁻¹⁰ (T⁴ − 293⁴), en watts, pour T de 293 à 400 K ; la ligne 50 W la coupe en T ≈ 378,2 K, soit environ 105 °C](img/dicho-resistance.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La puissance perdue au total : elle monte de plus en plus vite, à cause du terme en $T^4$.
+- **Pointillés gris.** La convection seule : sans rayonnement, il faudrait monter plus haut pour perdre 50 W.
+- **Point vert.** L'équilibre, à $T \approx 378{,}2$ K, où la perte égale les 50 W reçus.
+- **Interprétation.** Le rayonnement abaisse la température d'équilibre ; la dichotomie trouve ce point sans formule.
+
+## Exercice 6 — Graduer la jauge d'une cuve
+
+**Difficulté : 4/5**
 
 **Énoncé.** La cuve d'huile de coupe d'une machine est un cylindre **couché** de rayon $R = 0{,}5$ m et de longueur $L = 2$ m. On veut placer sur la jauge le repère 1000 L, soit 1 m³, à 1 mm près. Le volume de liquide pour une hauteur $h$ (en m) vaut, d'après la géométrie du segment de disque :
 
@@ -468,7 +723,7 @@ Ici, $\arccos u$ désigne l'angle, en radians, compris entre 0 et $\pi$, dont le
            b = m
        else:
            a = m
-   print(f"h entre {a*1000:.1f} et {b*1000:.1f} mm")
+   print(f"h entre {a*1000:.1f} et {b*1000:.1f} mm".replace(".", ","))
    ```
 
 ::: demonstration
@@ -508,16 +763,16 @@ import math
 R, L = 0.5, 2.0
 def V(h):
     return L * (R**2 * math.acos((R - h) / R) - (R - h) * math.sqrt(2*R*h - h*h))
-print("V(0,5) =", round(V(0.5), 3), "  V(1) =", round(V(1), 3))
+print(f"V(0,5) = {V(0.5):.3f}   V(1) = {V(1):.3f}".replace(".", ","))
 a, b = 0.5, 1.0
 for tour in range(1, 10):
     m = (a + b) / 2
-    print(tour, round(m, 6), round(V(m) - 1, 4))
+    print(f"{tour} {m:.6f} {V(m) - 1:.4f}".replace(".", ",").replace("-", "−"))
     if (V(a) - 1) * (V(m) - 1) <= 0:
         b = m
     else:
         a = m
-print("h entre", round(a, 6), "et", round(b, 6), "m")
+print(f"h entre {a:.6f} et {b:.6f} m".replace(".", ","))
 ```
 
 ![La courbe exacte du volume V(h) pour h de 0 à 1 m, en S ; la ligne 1 m³ la coupe en h ≈ 0,608 m ; V(0,5) ≈ 0,785 et V(1) ≈ 1,571](img/dicho-graphe-ex3.svg)
@@ -530,6 +785,126 @@ print("h entre", round(a, 6), "et", round(b, 6), "m")
 - **Interprétation.** On ne peut pas graduer la jauge en parts égales.
 
 **Quand une formule ne se remonte pas, on ne la remonte pas : on encadre la réponse, et on sait d'avance combien de tours il faut pour la précision voulue.**
+
+## Exercice 7 — Trouver la cadence la plus rentable (exercice pivot : réglage de production)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une ligne d'emboutissage tourne à 24 pièces par minute. Plus elle va vite, plus elle rebute : à la cadence $v$ (pièces par minute), le taux de rebut vaut $r(v) = 0{,}01e^{0{,}1v}$. Chaque pièce consomme 1 € de matière ; une bonne pièce est vendue 1,20 €, une pièce rebutée ne rapporte rien.
+
+![Exercice 7 : taux de rebut r(v) = 0,01 e^(0,1 v) de la ligne selon la cadence v, de 0 à 30 pièces par minute : 1 % à cadence nulle, 2,7 % à 10, 11,0 % à 24 (cadence actuelle), 20,1 % à 30](img/dicho-cadence.svg)
+
+**Rappel.** La [dérivée d'un produit](../fil-1-linearite/derivation-vitesse.md) : $(uw)' = u'w + uw'$ ; une fonction dont la dérivée est négative sur un intervalle y est décroissante.
+
+**Rappel.** La [fonction exponentielle](../fil-1-linearite/exponentielle-logarithme.md) : $\left(e^{kv}\right)' = k\,e^{kv}$, et $e^{kv} > 0$ pour tout $v$.
+
+1. Montrer que la marge par minute vaut $B(v) = 0{,}2v - 0{,}012\,v\,e^{0{,}1v}$. Calculer $B(24)$.
+2. Calculer $B'(v)$. Montrer que $B'$ est strictement décroissante sur $[10 ; 30]$, puis que $B'(v) = 0$ a une unique solution $v^*$ dans cet intervalle.
+3. Peut-on calculer $v^*$ à la main ? Combien de tours de dichotomie faut-il pour l'avoir à 0,1 près ? Donner l'intervalle obtenu.
+4. Quelle cadence faut-il régler, et que rapporte-t-elle ?
+
+**Solution**
+
+1. **La marge.** Par minute : $v$ pièces, dont $v(1 - r)$ bonnes. Marge : $1{,}2v(1 - r) - v = 0{,}2v - 1{,}2\,v\,r = 0{,}2v - 0{,}012\,v\,e^{0{,}1v}$. À 24 pièces par minute : $B(24) \approx 1{,}63$ € par minute.
+2. **La dérivée.** $B'(v) = 0{,}2 - 0{,}012\,e^{0{,}1v}(1 + 0{,}1v)$. Le produit $e^{0{,}1v}(1 + 0{,}1v)$ est strictement croissant pour $v \geq 0$, donc $B'$ est strictement décroissante. $B'(10) \approx 0{,}135 > 0$ et $B'(30) \approx -0{,}764 < 0$ : une unique solution $v^*$.
+3. **Dichotomie.** L'équation $e^{0{,}1v}(1 + 0{,}1v) = 50/3$ ne se résout pas avec les fonctions du programme. Il faut $20 / 2^n \leq 0{,}1$, soit 8 tours, qui laissent $[17{,}81 ; 17{,}89]$.
+4. **Décision.** $B$ croît avant $v^*$ et décroît après : le maximum vaut $B(v^*) \approx 2{,}29$ € par minute. À 18 pièces par minute, la marge vaut encore 2,29 €, contre 1,63 € aujourd'hui.
+
+::: demonstration
+
+**Données.** Cadence $v$ ; rebut $r(v) = 0{,}01e^{0{,}1v}$ ; 1 € de matière par pièce ; 1,20 € par bonne pièce.
+
+**On cherche.** La cadence $v^*$ qui rend la marge maximale, à 0,1 près, et la marge correspondante.
+
+**Raisonnement.** Démonstration directe : on dérive la marge, on étudie le signe de la dérivée avec le théorème des valeurs intermédiaires, puis on localise son zéro par dichotomie.
+
+**Étape 1, la marge.** Les recettes valent $1{,}2\,v(1 - r(v))$ et la matière coûte $v$ :
+
+$$B(v) = 1{,}2\,v - 1{,}2\,v\,r(v) - v = 0{,}2v - 0{,}012\,v\,e^{0{,}1v}$$
+
+Application numérique : $B(24) = 4{,}8 - 0{,}288\,e^{2{,}4} \approx 1{,}63$.
+
+**Étape 2, la dérivée.** On dérive le produit $v\,e^{0{,}1v}$ :
+
+$$\left(v\,e^{0{,}1v}\right)' = e^{0{,}1v} + 0{,}1v\,e^{0{,}1v} = e^{0{,}1v}(1 + 0{,}1v)$$
+
+donc :
+
+$$B'(v) = 0{,}2 - 0{,}012\,e^{0{,}1v}(1 + 0{,}1v)$$
+
+**Étape 3, la monotonie de $B'$.** Pour $v \geq 0$, $e^{0{,}1v}$ et $1 + 0{,}1v$ sont positifs et strictement croissants : leur produit l'est aussi. Donc $B'$ est strictement décroissante et continue.
+
+**Étape 4, l'unique zéro.** $B'(10) = 0{,}2 - 0{,}024e \approx 0{,}135 > 0$ et $B'(30) = 0{,}2 - 0{,}048e^{3} \approx -0{,}764 < 0$. D'après le théorème des valeurs intermédiaires, $B'$ s'annule en un unique $v^*$ de $[10 ; 30]$ : $B$ croît avant $v^*$ et décroît après.
+
+**Étape 5, le nombre de tours.** Il faut $\frac{20}{2^n} \leq 0{,}1$, soit $2^n \geq 200$ :
+
+$$n \geq \frac{\ln 200}{\ln 2} \approx 7{,}64$$
+
+donc 8 tours.
+
+**Étape 6, les tours.** Les milieux successifs sont 20 ($B' < 0$), 15 ($B' > 0$), 17,5 ($B' > 0$), 18,75 ($B' < 0$), 18,125 ($B' < 0$), 17,8125 ($B' > 0$), 17,96875 ($B' < 0$) et 17,890625 ($B' < 0$). Il reste $[17{,}8125 ; 17{,}890625]$.
+
+**Étape 7, la marge maximale.** Au milieu, $v \approx 17{,}85$ : $B(17{,}85) \approx 2{,}29$ € par minute, avec un rebut de $0{,}01e^{1{,}785} \approx 6{,}0$ %.
+
+**Conclusion.** La marge est maximale pour $v^* \approx 17{,}85$ pièces par minute, où elle vaut environ 2,29 € par minute, contre 1,63 € à 24 pièces par minute.
+
+:::
+
+```python run
+from math import ceil, exp, log
+
+MATERIAL = 1.00        # € par pièce
+PRICE = 1.20           # € par bonne pièce
+SCRAP_BASE = 0.01
+SCRAP_RATE = 0.1       # par pièce/min
+CURRENT = 24           # pièces par minute
+LOW, HIGH = 10.0, 30.0
+PRECISION = 0.1
+SET_SPEED = 18         # cadence réglable, entière
+MINUTES_PER_HOUR = 60
+
+
+def scrap(v):
+    return SCRAP_BASE * exp(SCRAP_RATE * v)
+
+
+def margin(v):
+    return PRICE * v * (1 - scrap(v)) - MATERIAL * v
+
+
+def slope(v):
+    return (PRICE - MATERIAL) - PRICE * SCRAP_BASE * exp(SCRAP_RATE * v) * (1 + SCRAP_RATE * v)
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
+print(f"B({CURRENT}) ≈ {fr(margin(CURRENT))} €/min ; B'(10) ≈ {fr(slope(LOW), 3)} ; B'(30) ≈ {fr(slope(HIGH), 3)}")
+print(f"tours prévus : {ceil(log((HIGH - LOW) / PRECISION) / log(2))}")
+a, b = LOW, HIGH
+while b - a > PRECISION:
+    m = (a + b) / 2
+    if slope(a) * slope(m) <= 0:
+        b = m
+    else:
+        a = m
+best = (a + b) / 2
+print(f"v* dans [{fr(a)} ; {fr(b)}] ; B ≈ {fr(margin(best))} €/min ; rebut ≈ {fr(100 * scrap(best), 1)} %")
+gain = (margin(SET_SPEED) - margin(CURRENT)) * MINUTES_PER_HOUR
+print(f"réglage à {SET_SPEED} pièces/min : {fr(margin(SET_SPEED))} €/min, soit {fr(gain, 0)} € de plus par heure")
+```
+
+![Exercice 7 : marge par minute B(v) = 0,2 v − 0,012 v e^(0,1 v), en euros, pour v de 0 à 30 ; maximum ≈ 2,29 €/min en v ≈ 17,85, trouvé par dichotomie sur B' dans [17,81 ; 17,89] ; à la cadence actuelle 24, B ≈ 1,63 €/min](img/dicho-marge.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La marge monte avec la cadence, tant que le rebut reste faible, puis s'effondre quand il explose.
+- **Point vert.** Le sommet, en $v \approx 17{,}85$, à 2,29 € par minute : c'est là que $B'$ s'annule.
+- **Trait violet.** L'intervalle laissé par les 8 tours de dichotomie sur $B'$.
+- **Point rouge.** La cadence actuelle, 24 pièces par minute, déjà sur la pente descendante : 1,63 € par minute.
+- **Interprétation.** Aller plus vite fait perdre de l'argent : les pièces rebutées coûtent plus que ce que rapportent les pièces en plus.
+
+**Décision : on règle la ligne à 18 pièces par minute ; la marge passe d'environ 1,63 € à 2,29 € par minute, soit environ 40 € de plus par heure, avec un rebut ramené de 11 % à 6 %.**
 
 # Ce qu'il faut retenir
 
@@ -548,10 +923,13 @@ print("h entre", round(a, 6), "et", round(b, 6), "m")
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Prouver qu'une solution existe | continuité + $f(a)f(b) < 0$ | Les formules, exemple travaillé |
-| Prévoir le nombre de tours | $n \ge \log_2\frac{b - a}{\varepsilon}$ | Exercice 1 |
+| Dérouler la dichotomie à la main | tester le signe au milieu, garder la bonne moitié | Exercice 1 |
+| Prévoir le nombre de tours | $n \ge \log_2\frac{b - a}{\varepsilon}$ | Exercice 2 |
 | Programmer la recherche | `while b - a > eps`, test `f(a) * f(m) <= 0` | Exemple travaillé |
-| Comparer deux stratégies de recherche | $\frac{1}{\varepsilon}$ contre $\log_2\frac{1}{\varepsilon}$ | Exercice 2 |
-| Résoudre une formule non inversible | encadrer, puis dichotomie | Exercice 3 |
+| Comparer deux stratégies de recherche | $\frac{1}{\varepsilon}$ contre $\log_2\frac{1}{\varepsilon}$ | Exercice 3 |
+| Prouver l'unicité de la solution | continuité + stricte monotonie | Exercices 4 et 5 |
+| Résoudre une formule non inversible | encadrer, puis dichotomie | Exercices 5 et 6 |
+| Trouver un maximum | dichotomie sur le signe de la dérivée | Exercice 7 |
 
 # Ressources et liens
 
