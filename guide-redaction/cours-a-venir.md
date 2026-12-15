@@ -2,12 +2,13 @@
 
 Liste générée par `python3 tools/upcoming_courses.py` depuis les lignes « - à venir : Nom » des fichiers .md du dépôt. Ne pas la modifier à la main : la matière, la classe et les cours peut-être déjà écrits viennent de `tools/upcoming-courses.json`.
 
-**5 cours à venir**, cités 5 fois.
+**6 cours à venir**, cités 6 fois.
 
 ## Conception industrielle
 
 | Cours à venir | Classe | Cité par |
 |---|---|---|
+| Réception d'un équipement (FAT, SAT, qualification) | BAC+3 | `metiers.md` ligne 75 (Fonction : Acquisition de moyens industriels) |
 | Sécurité des machines et marquage CE | BAC+2 | `metiers.md` ligne 72 (Fonction : Acquisition de moyens industriels) |
 
 ## Management de projet
@@ -15,7 +16,7 @@ Liste générée par `python3 tools/upcoming_courses.py` depuis les lignes « - 
 | Cours à venir | Classe | Cité par |
 |---|---|---|
 | Négociation et coût complet d'achat | BAC+2 | `metiers.md` ligne 87 (Fonction : Achats industriels) |
-| Rentabilité d'un investissement (coût global, temps de retour, VAN) | BAC+2 | `metiers.md` ligne 75 (Fonction : Acquisition de moyens industriels) |
+| Rentabilité d'un investissement (coût global, temps de retour, VAN) | BAC+2 | `metiers.md` ligne 74 (Fonction : Acquisition de moyens industriels) |
 
 ## Mathématiques
 
