@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : 300 pièces représentées par un rectangle ; colonne acier : 180 pièces (largeur 180), dont 9 défectueuses (rouge) ; colonne aluminium : 120 pièces, dont 3 défectueuses ; P sachant acier (D) = 9/180 = 0,05 ; P sachant aluminium (D) = 3/120 = 0,025</title>
+<rect x="1" y="1" width="818" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="100" y="60" width="360.0" height="240" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="460.0" y="60" width="240.0" height="240" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+<rect x="100" y="252.0" width="360.0" height="48.0" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<rect x="460.0" y="276.0" width="240.0" height="24.0" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="48.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">acier : 180 pièces</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="48.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">aluminium : 120 pièces</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="281.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">9 défectueuses</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="293.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="160.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">9/180 = 0,05</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="160.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">3/120 = 0,025</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="345.0" font-size="12" fill="#6b7280" text-anchor="middle">bandes rouges agrandies 4 fois en hauteur</text>
+</svg>

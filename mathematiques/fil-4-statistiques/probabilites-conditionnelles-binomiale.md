@@ -319,7 +319,79 @@ print(f"E(X) = {n * p}")
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — D'où vient le rebut ?
+## Exercice 1 — Acier ou aluminium ?
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un bac contient 300 pièces : 180 en acier, dont 9 défectueuses, et 120 en aluminium, dont 3 défectueuses. On prend une pièce au hasard. On note $A$ : « la pièce est en acier » et $D$ : « la pièce est défectueuse ».
+
+1. Calculer $P(A)$ et $P(A \cap D)$.
+2. Calculer $P_A(D)$, la probabilité qu'une pièce en acier soit défectueuse. Faire de même pour une pièce en aluminium.
+3. Quel matériau donne le plus de défauts, en proportion ?
+
+**Solution**
+
+1. **Probabilités simples.** $P(A) = 180 / 300 = 0{,}6$ et $P(A \cap D) = 9 / 300 = 0{,}03$.
+2. **Probabilités conditionnelles.** $P_A(D) = 0{,}03 / 0{,}6 = 0{,}05$ : c'est aussi $9 / 180$. Pour l'aluminium, $3 / 120 = 0{,}025$.
+3. **Comparaison.** L'acier : 5 % de défauts, deux fois plus que l'aluminium, qui en a 2,5 %.
+
+::: demonstration
+
+**Données.** 300 pièces ; acier : 180 pièces, dont 9 défectueuses ; aluminium : 120 pièces, dont 3 défectueuses.
+
+**On cherche.** $P(A)$, $P(A \cap D)$, $P_A(D)$ et $P_{\bar{A}}(D)$.
+
+**Raisonnement.** Démonstration directe : on applique la définition $P_A(D) = P(A \cap D) / P(A)$.
+
+**Étape 1, les probabilités simples.** Les 300 pièces sont équiprobables :
+
+$$P(A) = \frac{180}{300} = 0{,}6 \qquad P(A \cap D) = \frac{9}{300} = 0{,}03$$
+
+**Étape 2, la probabilité conditionnelle.** Comme $P(A) \neq 0$ :
+
+$$P_A(D) = \frac{P(A \cap D)}{P(A)} = \frac{0{,}03}{0{,}6} = 0{,}05$$
+
+C'est la proportion de défectueuses parmi les pièces en acier : $9 / 180 = 0{,}05$.
+
+**Étape 3, l'aluminium.** De même, avec $P(\bar{A}) = 0{,}4$ et $P(\bar{A} \cap D) = 3 / 300 = 0{,}01$ :
+
+$$P_{\bar{A}}(D) = \frac{0{,}01}{0{,}4} = 0{,}025$$
+
+**Conclusion.** $P(A) = 0{,}6$, $P(A \cap D) = 0{,}03$, $P_A(D) = 0{,}05$ et $P_{\bar{A}}(D) = 0{,}025$ : l'acier a deux fois plus de défauts, en proportion.
+
+:::
+
+```python run
+from fractions import Fraction
+
+TOTAL = 300
+STEEL, STEEL_DEFECTIVE = 180, 9
+ALU, ALU_DEFECTIVE = 120, 3
+
+
+def fr(value, digits=3):
+    return f"{float(value):.{digits}f}".rstrip("0").rstrip(".").replace(".", ",")
+
+p_steel = Fraction(STEEL, TOTAL)
+p_steel_and_d = Fraction(STEEL_DEFECTIVE, TOTAL)
+p_d_given_steel = p_steel_and_d / p_steel
+p_d_given_alu = Fraction(ALU_DEFECTIVE, TOTAL) / Fraction(ALU, TOTAL)
+print(f"P(A) = {fr(p_steel)} ; P(A ∩ D) = {fr(p_steel_and_d)}")
+print(f"P_A(D) = {fr(p_d_given_steel)} ; aluminium : {fr(p_d_given_alu)}")
+print(f"rapport acier / aluminium : {fr(p_d_given_steel / p_d_given_alu)}")
+```
+
+![Exercice 1 : 300 pièces représentées par un rectangle ; colonne acier : 180 pièces, dont 9 défectueuses (rouge) ; colonne aluminium : 120 pièces, dont 3 défectueuses ; 9/180 = 0,05 ; 3/120 = 0,025 ; bandes rouges agrandies 4 fois en hauteur](img/bin-acier-alu.svg)
+
+**Sur le graphe.**
+
+- **Colonnes.** Leurs largeurs sont proportionnelles aux nombres de pièces : 180 et 120.
+- **Bandes rouges.** Leur hauteur, agrandie 4 fois, est la part de défectueuses dans chaque colonne : celle de l'acier est deux fois plus haute.
+- **Interprétation.** $P_A(D)$ ne regarde que la colonne acier : on change d'univers en sachant que la pièce est en acier.
+
+## Exercice 2 — D'où vient le rebut ?
+
+**Difficulté : 2/5**
 
 L'atelier a deux tours : T1 fait 60 % de la production avec 3 % de rebut, T2 fait 40 % avec 5 % de rebut.
 
@@ -371,8 +443,8 @@ p_t1, p_t2 = 0.6, 0.4          # parts de production de T1 et T2
 reject_t1, reject_t2 = 0.03, 0.05  # taux de rebut de chaque tour
 p_reject = p_t1 * reject_t1 + p_t2 * reject_t2
 p_t2_given_reject = p_t2 * reject_t2 / p_reject
-print("P(R) =", round(p_reject, 3))
-print("P_R(T2) ≈", round(p_t2_given_reject, 2))
+print(f"P(R) = {round(p_reject, 3)}".replace(".", ","))
+print(f"P_R(T2) ≈ {round(p_t2_given_reject, 2)}".replace(".", ","))
 ```
 
 ![1. Carré d'aire 1 : colonnes T1 (0,6) et T2 (0,4), fines bandes rouges d'aires 0,018 et 0,020. 2. Bandes agrandies dix fois en hauteur ; la part de T2 dans les rebuts vaut 0,020 / 0,038 ≈ 0,53](img/bin-graphe-ex1.svg)
@@ -383,7 +455,9 @@ print("P_R(T2) ≈", round(p_t2_given_reject, 2))
 - **Zoom.** Le rectangle rouge de T2 (0,020) est un peu plus grand que celui de T1 (0,018).
 - **Interprétation.** T2 fournit ≈ 53 % de l'aire rouge : plus de la moitié des rebuts.
 
-## Exercice 2 — Combien de pièces prélever pour détecter un défaut ?
+## Exercice 3 — Combien de pièces prélever pour détecter un défaut ?
+
+**Difficulté : 3/5**
 
 Une production a 2 % de pièces défectueuses. On prélève $n$ pièces.
 
@@ -438,9 +512,9 @@ def p_at_least_one(n):
 n = 1
 while p_at_least_one(n) < TARGET:
     n = n + 1
-print("n = 5 :", round(p_at_least_one(5), 3))
+print(f"n = 5 : {round(p_at_least_one(5), 3)}".replace(".", ","))
 print("premier n :", n)
-print(round(p_at_least_one(n - 1), 3), "puis", round(p_at_least_one(n), 3))
+print(f"{round(p_at_least_one(n - 1), 3)} puis {round(p_at_least_one(n), 3)}".replace(".", ","))
 ```
 
 ![P(X ≥ 1) = 1 − 0,98ⁿ en fonction de n de 0 à 100 : ≈ 0,096 pour 5 pièces, ≈ 0,497 pour 34, ≈ 0,507 pour 35 ; la courbe franchit la droite 0,5 entre 34 et 35](img/bin-graphe-ex2.svg)
@@ -451,7 +525,147 @@ print(round(p_at_least_one(n - 1), 3), "puis", round(p_at_least_one(n), 3))
 - **Courbe.** Elle monte de plus en plus lentement : les premières pièces prélevées apportent le plus.
 - **Interprétation.** La droite rouge à 0,5 est franchie entre 34 pièces (≈ 0,497) et 35 pièces (≈ 0,507).
 
-## Exercice 3 — Choisir une règle d'acceptation (exercice pivot : contrôle de réception)
+## Exercice 4 — Le coût moyen de la non-qualité
+
+**Difficulté : 3/5**
+
+**Énoncé.** Sur une ligne d'usinage, 94 % des pièces sont conformes, 5 % doivent être retouchées et 1 % partent au rebut. Une retouche coûte 4 € et un rebut 30 €. On note $C$ le coût de non-qualité d'une pièce prise au hasard, en euros.
+
+1. Donner la loi de probabilité de $C$.
+2. Calculer l'espérance $E(C)$ et l'interpréter.
+3. La ligne produit 2 000 pièces par semaine. Quel budget de non-qualité prévoir ?
+4. Une amélioration divise par deux la part de rebut, qui passe en retouche. Que devient $E(C)$ ?
+
+**Solution**
+
+1. **Loi.** $C$ prend la valeur 0 avec la probabilité 0,94, la valeur 4 avec 0,05 et la valeur 30 avec 0,01.
+2. **Espérance.** $E(C) = 0 \times 0{,}94 + 4 \times 0{,}05 + 30 \times 0{,}01 = 0{,}5$ € : en moyenne, chaque pièce coûte 0,50 € de non-qualité.
+3. **Budget.** $2\,000 \times 0{,}5 = 1\,000$ € par semaine.
+4. **Amélioration.** La loi devient 0 (0,94), 4 (0,055), 30 (0,005), et $E(C) = 0{,}22 + 0{,}15 = 0{,}37$ €.
+
+::: demonstration
+
+**Données.** Pièce conforme : 0 € avec 0,94 ; retouche : 4 € avec 0,05 ; rebut : 30 € avec 0,01 ; 2 000 pièces par semaine.
+
+**On cherche.** La loi de $C$, $E(C)$, le budget hebdomadaire, puis $E(C)$ après l'amélioration.
+
+**Raisonnement.** Démonstration directe : l'espérance est la moyenne des valeurs pondérées par leurs probabilités.
+
+**Étape 1, la loi.** Les trois cas sont incompatibles et couvrent toutes les pièces : $0{,}94 + 0{,}05 + 0{,}01 = 1$.
+
+**Étape 2, l'espérance.** On pondère chaque valeur par sa probabilité :
+
+$$E(C) = 0 \times 0{,}94 + 4 \times 0{,}05 + 30 \times 0{,}01 = 0 + 0{,}2 + 0{,}3 = 0{,}5$$
+
+**Étape 3, le budget.** Sur un grand nombre de pièces, la moyenne des coûts est proche de $E(C)$ :
+
+$$2\,000 \times 0{,}5 = 1\,000 \text{ €}$$
+
+**Étape 4, l'amélioration.** La moitié du rebut, 0,005, passe en retouche : la retouche monte à $0{,}05 + 0{,}005 = 0{,}055$.
+
+$$E(C) = 4 \times 0{,}055 + 30 \times 0{,}005 = 0{,}22 + 0{,}15 = 0{,}37$$
+
+**Conclusion.** $E(C) = 0{,}50$ € par pièce, soit 1 000 € par semaine ; après l'amélioration, $E(C) = 0{,}37$ € par pièce.
+
+:::
+
+```python run
+LAW = {0: 0.94, 4: 0.05, 30: 0.01}   # cost (€): probability
+PARTS_PER_WEEK = 2000
+SCRAP_COST, REWORK_COST = 30, 4
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def expectation(law):
+    return sum(value * prob for value, prob in law.items())
+
+print(f"somme des probabilités : {fr(sum(LAW.values()))}")
+print(f"E(C) = {fr(expectation(LAW))} € ; budget : {fr(PARTS_PER_WEEK * expectation(LAW), 0)} € par semaine")
+moved = LAW[SCRAP_COST] / 2
+improved = {0: LAW[0], REWORK_COST: LAW[REWORK_COST] + moved, SCRAP_COST: LAW[SCRAP_COST] - moved}
+print(f"après l'amélioration : E(C) = {fr(expectation(improved))} €")
+```
+
+![Exercice 4 : loi du coût C de non-qualité d'une pièce, en euros : C = 0 avec 0,94 ; C = 4 (retouche) avec 0,05 ; C = 30 (rebut) avec 0,01 ; espérance E(C) = 0,5 € : point d'équilibre (triangle violet)](img/bin-cout.svg)
+
+**Sur le graphe.**
+
+- **Bâtons.** Presque toute la probabilité est en $C = 0$ ; les bâtons de 4 € et de 30 € sont petits.
+- **Triangle violet.** L'espérance, 0,5 €, est le point d'équilibre des bâtons : le petit bâton de 30 € pèse loin.
+- **Interprétation.** Le rebut, une pièce sur cent, coûte plus que les retouches : 0,30 € contre 0,20 € par pièce.
+
+## Exercice 5 — Le capteur qui se trompe
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un poste de contrôle automatique trie les pièces. Il rejette 98 % des pièces défectueuses, mais aussi, par erreur, 3 % des pièces bonnes. La production contient 2 % de pièces défectueuses. On note $D$ : « la pièce est défectueuse » et $R$ : « la pièce est rejetée ».
+
+1. Construire l'arbre pondéré.
+2. Calculer $P(R)$.
+3. Une pièce vient d'être rejetée. Quelle est la probabilité qu'elle soit vraiment défectueuse ?
+4. Le responsable propose de jeter toutes les pièces rejetées. Qu'en penser ?
+
+**Solution**
+
+1. **Arbre.** Premier niveau : $D$ (0,02) et $\bar{D}$ (0,98). Second niveau : $P_D(R) = 0{,}98$ et $P_{\bar{D}}(R) = 0{,}03$.
+2. **Probabilités totales.** $P(R) = 0{,}02 \times 0{,}98 + 0{,}98 \times 0{,}03 = 0{,}0196 + 0{,}0294 = 0{,}049$.
+3. **Remonter à la cause.** $P_R(D) = 0{,}0196 / 0{,}049 = 0{,}4$.
+4. **Décision.** Six pièces rejetées sur dix sont bonnes : il vaut mieux les recontrôler à la main que les jeter.
+
+::: demonstration
+
+**Données.** $P(D) = 0{,}02$ ; $P_D(R) = 0{,}98$ ; $P_{\bar{D}}(R) = 0{,}03$.
+
+**On cherche.** $P(R)$, puis $P_R(D)$.
+
+**Raisonnement.** Démonstration directe : formule des probabilités totales sur l'arbre, puis définition de la probabilité conditionnelle.
+
+**Étape 1, les deux chemins vers $R$.** La probabilité d'un chemin est le produit de ses branches :
+
+$$P(D \cap R) = 0{,}02 \times 0{,}98 = 0{,}0196 \qquad P(\bar{D} \cap R) = 0{,}98 \times 0{,}03 = 0{,}0294$$
+
+**Étape 2, les probabilités totales.** $D$ et $\bar{D}$ séparent toute la production :
+
+$$P(R) = 0{,}0196 + 0{,}0294 = 0{,}049$$
+
+**Étape 3, la probabilité inverse.** Comme $P(R) \neq 0$ :
+
+$$P_R(D) = \frac{P(D \cap R)}{P(R)} = \frac{0{,}0196}{0{,}049} = 0{,}4$$
+
+**Conclusion.** $P(R) = 0{,}049$ et $P_R(D) = 0{,}4$ : 60 % des pièces rejetées sont bonnes, car les pièces bonnes sont beaucoup plus nombreuses.
+
+:::
+
+```python run
+P_DEFECTIVE = 0.02
+P_REJECT_IF_DEFECTIVE = 0.98
+P_REJECT_IF_GOOD = 0.03
+
+
+def fr(value, digits=4):
+    return f"{value:.{digits}f}".rstrip("0").rstrip(".").replace(".", ",")
+
+path_defective = P_DEFECTIVE * P_REJECT_IF_DEFECTIVE
+path_good = (1 - P_DEFECTIVE) * P_REJECT_IF_GOOD
+p_reject = path_defective + path_good
+print(f"chemins : {fr(path_defective)} et {fr(path_good)} ; P(R) = {fr(p_reject)}")
+print(f"P_R(D) = {fr(path_defective / p_reject)} ; pièces rejetées bonnes : {fr(100 * path_good / p_reject, 1)} %")
+```
+
+![Exercice 5 : arbre du contrôle automatique ; défectueuse D (0,02) puis rejetée (0,98) ou acceptée (0,02) ; bonne (0,98) puis rejetée (0,03) ou acceptée (0,97) ; chemins 0,0196, 0,0004, 0,0294 et 0,9506 ; P(rejet) = 0,0196 + 0,0294 = 0,049](img/bin-capteur.svg)
+
+**Sur le graphe.**
+
+- **Chemins orange.** Les deux façons d'être rejetée : 0,0196 par une vraie défectueuse, 0,0294 par une bonne.
+- **Comparaison.** Le chemin des bonnes rejetées est le plus gros des deux, bien que le capteur ne se trompe que 3 fois sur 100.
+- **Interprétation.** Un rejet ne prouve pas le défaut : sur 49 pièces rejetées, environ 19,6 sont défectueuses et 29,4 sont bonnes, en moyenne.
+
+## Exercice 6 — Choisir une règle d'acceptation
+
+**Difficulté : 4/5**
 
 **Énoncé.** Un client reçoit des lots de pièces. Un lot normal contient 4 % de défectueuses ; un lot dégradé, 20 %. À chaque livraison, il contrôle un échantillon de 10 pièces, et $X$ est le nombre de défectueuses.
 
@@ -505,8 +719,8 @@ def binomial(n, p, k):
 for p in (0.04, 0.20):
     accept_rule_1 = binomial(SAMPLE_SIZE, p, 0)
     accept_rule_2 = accept_rule_1 + binomial(SAMPLE_SIZE, p, 1)
-    print(f"p = {p:.2f} : règle 1 accepte {accept_rule_1:.3f},",
-          f"règle 2 accepte {accept_rule_2:.3f}")
+    print(f"p = {p:.2f} : règle 1 accepte {accept_rule_1:.3f}, "
+          f"règle 2 accepte {accept_rule_2:.3f}".replace(".", ","))
 ```
 
 ::: demonstration
@@ -541,8 +755,8 @@ donc la règle 2 le refuse avec la probabilité ≈ 0,624.
 for p in (0.04, 0.2):
     p0 = (1 - p) ** 10
     p1 = 10 * p * (1 - p) ** 9
-    print(f"p = {p} : P(X = 0) = {p0:.3f}, P(X = 1) = {p1:.3f}")
-    print(f"  règle 1 refuse {1 - p0:.3f}, règle 2 refuse {1 - p0 - p1:.3f}")
+    print(f"p = {p} : P(X = 0) = {p0:.3f}, P(X = 1) = {p1:.3f}".replace(".", ","))
+    print(f"  règle 1 refuse {1 - p0:.3f}, règle 2 refuse {1 - p0 - p1:.3f}".replace(".", ","))
 ```
 
 ![1. Lot normal, B(10 ; 0,04) : bâtons verts k = 0 (≈ 0,665) et k = 1 (≈ 0,277), acceptés à ≈ 0,942 ; rouges k ≥ 2, refusés à ≈ 0,058. 2. Lot dégradé, B(10 ; 0,20) : verts ≈ 0,107 et ≈ 0,268, acceptés à ≈ 0,376 ; refusés à ≈ 0,624](img/bin-graphe-ex3.svg)
@@ -555,6 +769,103 @@ for p in (0.04, 0.2):
 - **Interprétation.** La règle 2 accepte le bon lot et refuse le plus souvent le lot dégradé.
 
 **Décision : on adopte la règle 2 (accepter si au plus 1 défectueuse sur 10) : elle ne refuse que ≈ 5,8 % des lots normaux, contre ≈ 33,5 % avec la règle 1, et refuse encore ≈ 62 % des lots dégradés ; pour arrêter davantage de lots dégradés, il faudra un échantillon plus grand.**
+
+## Exercice 7 — À quelle cadence régler la presse ? (exercice pivot : production)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une presse produit $v$ pièces par minute, pour $0 \leq v \leq 100$. Plus elle va vite, plus elle produit de pièces défectueuses : chaque pièce est défectueuse avec la probabilité $q(v) = 0{,}002\,v$, indépendamment des autres. Une pièce bonne rapporte 0,40 € ; une pièce défectueuse fait perdre 1,60 € (matière et tri). Aujourd'hui, la presse tourne à 70 pièces par minute.
+
+![Exercice 7, la presse (schéma) : elle produit v pièces par minute ; chaque pièce est défectueuse avec la probabilité q(v) = 0,002 v ; une pièce bonne rapporte 0,40 € ; une pièce défectueuse fait perdre 1,60 € ; aujourd'hui : v = 70](img/bin-presse.svg)
+
+**Rappel.** La [dérivation](../fil-1-linearite/derivation-vitesse.md) : la dérivée de $a\,v^2 + b\,v$ est $2a\,v + b$ ; si elle passe du signe + au signe − en $v_0$, la fonction atteint un maximum en $v_0$.
+
+**Rappel.** Les [polynômes du second degré](../fil-1-linearite/polynomes-second-degre.md) : la parabole de $a\,v^2 + b\,v + c$, avec $a < 0$, a son sommet en $v = -b / (2a)$.
+
+1. On note $G$ le gain apporté par une pièce. Donner la loi de $G$ et montrer que $E(G) = 0{,}40 - 0{,}004\,v$.
+2. En déduire que le gain moyen par minute vaut $g(v) = 0{,}40\,v - 0{,}004\,v^2$. Calculer $g(70)$.
+3. Étudier les variations de $g$ sur $[0 \,; 100]$ et trouver la cadence qui maximise le gain moyen.
+4. À cette cadence, quelle est la probabilité qu'un échantillon de 4 pièces contienne au moins une pièce défectueuse ?
+
+**Solution**
+
+1. **Loi de $G$.** $G = 0{,}40$ avec la probabilité $1 - 0{,}002\,v$ et $G = -1{,}60$ avec la probabilité $0{,}002\,v$. Donc $E(G) = 0{,}40 (1 - 0{,}002\,v) - 1{,}60 \times 0{,}002\,v = 0{,}40 - 0{,}004\,v$.
+2. **Gain par minute.** On produit $v$ pièces : $g(v) = v\,E(G) = 0{,}40\,v - 0{,}004\,v^2$. À 70 pièces par minute, $g(70) = 28 - 19{,}6 = 8{,}4$ €.
+3. **Maximum.** $g'(v) = 0{,}40 - 0{,}008\,v$ s'annule en $v = 50$, positive avant et négative après : $g(50) = 20 - 10 = 10$ € par minute.
+4. **Échantillon.** À $v = 50$, $q = 0{,}1$. La probabilité d'au moins une défectueuse parmi 4 vaut $1 - 0{,}9^4 \approx 0{,}344$.
+
+::: demonstration
+
+**Données.** Cadence $v$ entre 0 et 100 pièces par minute ; $q(v) = 0{,}002\,v$ ; gain d'une pièce bonne : 0,40 € ; perte d'une pièce défectueuse : 1,60 € ; pièces indépendantes.
+
+**On cherche.** $E(G)$, $g(v)$, $g(70)$, la cadence qui maximise $g$, puis la probabilité d'au moins une défectueuse dans un échantillon de 4 pièces.
+
+**Raisonnement.** Démonstration directe : espérance d'une variable à deux valeurs, étude du signe de la dérivée, puis événement contraire sur 4 épreuves de Bernoulli.
+
+**Étape 1, l'espérance de $G$.** On pondère les deux valeurs par leurs probabilités :
+
+$$E(G) = 0{,}40 \times (1 - 0{,}002\,v) + (-1{,}60) \times 0{,}002\,v$$
+
+On développe, puis on regroupe les termes en $v$ :
+
+$$E(G) = 0{,}40 - 0{,}0008\,v - 0{,}0032\,v = 0{,}40 - 0{,}004\,v$$
+
+**Étape 2, le gain par minute.** Chaque pièce apporte en moyenne $E(G)$ ; on en produit $v$ par minute :
+
+$$g(v) = v \times E(G) = 0{,}40\,v - 0{,}004\,v^2$$
+
+Application numérique : $g(70) = 0{,}40 \times 70 - 0{,}004 \times 4\,900 = 28 - 19{,}6 = 8{,}4$.
+
+**Étape 3, les variations.** On dérive :
+
+$$g'(v) = 0{,}40 - 0{,}008\,v$$
+
+$g'(v) > 0$ pour $v < 50$ et $g'(v) < 0$ pour $v > 50$ : $g$ est croissante puis décroissante, et atteint son maximum en $v = 50$. Le sommet de la parabole donne la même valeur : $-0{,}40 / (2 \times (-0{,}004)) = 50$.
+
+$$g(50) = 0{,}40 \times 50 - 0{,}004 \times 2\,500 = 20 - 10 = 10$$
+
+**Étape 4, l'échantillon.** À $v = 50$, $q = 0{,}002 \times 50 = 0{,}1$. Les 4 pièces sont indépendantes ; le chemin « 4 bonnes » a pour probabilité $0{,}9^4 = 0{,}6561$. Par l'événement contraire :
+
+$$P(\text{au moins une défectueuse}) = 1 - 0{,}9^4 = 0{,}3439$$
+
+**Conclusion.** $E(G) = 0{,}40 - 0{,}004\,v$ et $g(v) = 0{,}40\,v - 0{,}004\,v^2$ ; $g(70) = 8{,}4$ € par minute, et le maximum, 10 € par minute, est atteint pour $v = 50$. À cette cadence, un échantillon de 4 pièces contient au moins une défectueuse avec la probabilité 0,3439.
+
+:::
+
+```python run
+GOOD_GAIN = 0.40       # € per good part
+BAD_LOSS = 1.60        # € per defective part
+DEFECT_SLOPE = 0.002   # q(v) = DEFECT_SLOPE * v
+CURRENT_SPEED = 70     # parts per minute
+SAMPLE = 4
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def gain_per_minute(v):
+    q = DEFECT_SLOPE * v
+    return v * (GOOD_GAIN * (1 - q) - BAD_LOSS * q)
+
+best = max(range(0, 101), key=gain_per_minute)
+print(f"g(70) = {fr(gain_per_minute(CURRENT_SPEED))} €/min")
+print(f"maximum : g({best}) = {fr(gain_per_minute(best))} €/min")
+print(f"gain en plus : {fr(60 * (gain_per_minute(best) - gain_per_minute(CURRENT_SPEED)), 0)} € par heure")
+q_best = DEFECT_SLOPE * best
+print(f"q = {fr(q_best, 1)} ; au moins une défectueuse sur {SAMPLE} : {fr(1 - (1 - q_best) ** SAMPLE, 4)}")
+```
+
+![Exercice 7 : gain moyen par minute g(v) = 0,40 v − 0,004 v², en euros, pour une cadence v de 0 à 100 pièces par minute ; la parabole culmine à 10 €/min pour v = 50 ; à la cadence actuelle v = 70, g = 8,4 €/min ; g s'annule en v = 100](img/bin-presse-graphe.svg)
+
+**Sur le graphe.**
+
+- **Parabole bleue.** Le gain moyen par minute, tracé à partir de $g(v)$ : nul à l'arrêt, nul aussi à 100 pièces par minute, où les pertes mangent tout.
+- **Point vert.** Le sommet, en $v = 50$ : 10 € par minute.
+- **Point orange.** La cadence actuelle, 70 pièces par minute, ne donne que 8,4 € par minute.
+- **Interprétation.** Aller plus vite produit plus de pièces, mais au-delà de 50 pièces par minute, les défectueuses coûtent plus que ce que rapportent les pièces en plus.
+
+**Décision : on règle la presse à 50 pièces par minute au lieu de 70 ; le gain moyen passe de 8,4 € à 10 € par minute, soit 96 € de plus par heure.**
 
 # Ce qu'il faut retenir
 
@@ -578,13 +889,15 @@ for p in (0.04, 0.2):
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
+| Probabilité sachant un événement | $P_A(B) = P(A \cap B) / P(A)$ | Les formules, exercice 1 |
 | Probabilité d'un parcours | $P(B) \times P_B(A)$ | Les formules |
-| Probabilité globale d'un résultat | probabilités totales : somme des chemins | Exercice 1 |
-| Retrouver la cause | $P_B(A) = \frac{P(A \cap B)}{P(B)}$ | Exercice 1 |
+| Probabilité globale d'un résultat | probabilités totales : somme des chemins | Exercices 2 et 5 |
+| Retrouver la cause | $P_B(A) = \frac{P(A \cap B)}{P(B)}$ | Exercices 2 et 5 |
 | « Exactement $k$ succès » | $\binom{n}{k}p^k(1-p)^{n-k}$ | Exemple travaillé |
-| « Au moins un » | $1 - P(X = 0)$ | Exercice 2 |
-| Nombre moyen de succès | $E(X) = np$ | Les formules |
-| Choisir une règle d'acceptation | $P(X \leq c)$ pour un bon et un mauvais lot | Exercice 3 |
+| « Au moins un » | $1 - P(X = 0)$ | Exercices 3 et 7 |
+| Nombre moyen, coût moyen | espérance : valeurs pondérées par leurs probabilités | Les formules, exercices 4 et 7 |
+| Choisir une règle d'acceptation | $P(X \leq c)$ pour un bon et un mauvais lot | Exercice 6 |
+| Régler une cadence | gain moyen $v\,E(G)$, maximum par la dérivée | Exercice 7 |
 
 # Ressources et liens
 
