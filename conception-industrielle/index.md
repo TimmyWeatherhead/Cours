@@ -1,5 +1,5 @@
 ---
 nom: Conception industrielle
 ordre: 5
-description: Du besoin du client à la solution technique : analyse fonctionnelle du besoin, cahier des charges fonctionnel, puis analyse technique de la solution choisie.
+description: Du besoin du client à la mise en service d'un moyen neuf : analyse fonctionnelle, consultation, conception technique, AMDEC, préparation du chantier, réception et clôture.
 ---

@@ -15,7 +15,7 @@ resume: Le FAST dit par quelles solutions la cellule réalise ses fonctions ; la
 
 ## Le problème : décrire ce que fait la cellule, pas ses pièces
 
-La biscuiterie a choisi un robot polyarticulé pour palettiser les cartons de la ligne 3. Le [diagramme FAST](diagramme-fast.md) a relié chaque fonction de service aux fonctions techniques, puis aux constituants : convoyeur, robot, préhenseur, magasin, automate.
+AeroRive a choisi un robot polyarticulé pour palettiser les cartons de la ligne 3. Le [diagramme FAST](diagramme-fast.md) a relié chaque fonction de service aux fonctions techniques, puis aux constituants : convoyeur, robot, préhenseur, magasin, automate.
 
 Le FAST laisse pourtant une question ouverte. Dans quel ordre la cellule traite-t-elle les cartons ? Qu'est-ce qui entre, qu'est-ce qui sort, et à quel débit ? Qui commande chaque étape ?
 
@@ -49,7 +49,7 @@ Une **activité** est une action qui change l'état d'une matière d'œuvre. On 
 
 La **matière d'œuvre** est ce que l'activité transforme ou déplace : des cartons, des palettes, une information. Elle peut être un produit, de l'énergie ou une donnée.
 
-La **valeur ajoutée** est ce que la matière d'œuvre gagne en traversant l'activité. Un carton posé à sa place sur une palette vaut plus, pour la biscuiterie, qu'un carton en bout de convoyeur : il est prêt à partir chez le client.
+La **valeur ajoutée** est ce que la matière d'œuvre gagne en traversant l'activité. Un carton posé à sa place sur une palette vaut plus, pour AeroRive, qu'un carton en bout de convoyeur : il est prêt à partir chez le client.
 
 ::: facile
 Une **activité** est une action, écrite avec un verbe : palettiser les cartons.
@@ -229,9 +229,15 @@ Le FAST a dit comment chaque fonction technique est réalisée. Ce cours a ordon
 
 Les flèches de sortie annoncent aussi la suite du fil. La flèche O2, cartons écartés, est la trace d'une défaillance : l'analyse des modes de défaillance, de leurs effets et de leur criticité (AMDEC) partira de là. Les diagrammes d'activité du langage UML (Unified Modeling Language), vus dans [UML 2 par la pratique](../../informatique/uml/uml2-par-la-pratique.md), décrivent, pour un logiciel, des enchaînements proches.
 
+## Contexte borné DDD : décrire les activités et leurs flux
+
+Ce module reçoit l'`Architecture fonctionnelle candidate` et appartient au contexte borné **Conception de la cellule**. Le bureau d'études AeroRive tient le modèle des activités : entrées, sorties, contrôles et mécanismes de chaque boîte, avec les quantités et temps qui permettent de raisonner sur la capacité.
+
+**Entrée.** `Architecture fonctionnelle candidate`. **Sortie publiée.** `Décomposition d'activités équilibrée`, remise au diagramme de blocs pour préciser les flux physiques et les interfaces. L'invariant est qu'une décomposition conserve les entrées, sorties et contrôles de son parent ; toute différence doit être nommée comme une transformation, une information supplémentaire ou une frontière changée.
+
 # Exemple travaillé
 
-Le bureau des méthodes de la biscuiterie modélise la cellule avant la réception. Il veut vérifier que la décomposition tient les débits et les temps, aujourd'hui à 20 cartons/min.
+Le bureau des méthodes d'AeroRive modélise la cellule avant la réception. Il veut vérifier que la décomposition tient les débits et les temps, aujourd'hui à 20 cartons/min.
 
 **Étape 1 — Tracer le A-0.** L'activité globale s'écrit « palettiser les cartons ». On place les 11 flèches frontières de la règle 2 : I1, I2 ; C1 à C4 ; O1 à O4 ; M1.
 

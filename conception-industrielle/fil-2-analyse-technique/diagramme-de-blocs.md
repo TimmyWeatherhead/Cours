@@ -15,7 +15,7 @@ resume: Le diagramme de blocs montre les constituants d'une solution et les flux
 
 ## Le problème : des constituants qui doivent se parler
 
-La biscuiterie a retenu le robot polyarticulé du fil 1. Les cours précédents ont découpé ses fonctions techniques, puis ses activités avec l'analyse fonctionnelle descendante et sa forme normalisée. Il reste une question de câbleur et de tuyauteur : quels constituants échangent quoi ?
+AeroRive a retenu le robot polyarticulé du fil 1. Les cours précédents ont découpé ses fonctions techniques, puis ses activités avec l'analyse fonctionnelle descendante et sa forme normalisée. Il reste une question de câbleur et de tuyauteur : quels constituants échangent quoi ?
 
 Le robot reçoit de l'énergie électrique. Le préhenseur reçoit de l'air comprimé. Le capteur du convoyeur prévient l'automate qu'un carton attend. Un oubli dans ces échanges coûte cher sur le chantier. Il manque un câble, le tuyau est trop petit, ou bien personne n'envoie le signal attendu.
 
@@ -222,6 +222,12 @@ Le diagramme de blocs reprend les constituants nommés dans le diagramme FAST et
 
 Ces liens servent au cours suivant. L'AMDEC examine chaque bloc et chaque interface : que se passe-t-il si le vide n'est pas atteint ? Les blocs en série se traitent comme les rendements : leurs fiabilités se multiplient, comme le montre le cours [Fiabilité](../../mathematiques/fil-4-statistiques/fiabilite.md).
 
+## Contexte borné DDD : publier les interfaces physiques
+
+Ce module consomme la `Décomposition d'activités équilibrée` et appartient au contexte borné **Conception de la cellule**. Le bureau d'études tient les constituants et leurs interfaces de matière, d'énergie et d'information ; chaque flux possède une direction, une unité, un débit ou une condition, ainsi que des limites de responsabilité.
+
+**Entrée.** `Décomposition d'activités équilibrée`. **Sortie publiée.** `Baseline d'interfaces`, consommée par l'AMDEC de conception et le dossier d'intégration. L'invariant est qu'un flux transmis entre deux constituants garde sa référence, sa valeur et son état de configuration jusqu'à l'essai qui le vérifie. Une interface entre fournisseur et site est également attribuée à un propriétaire.
+
 # Exemple travaillé
 
 Le bureau des méthodes prépare la commande de la cellule. Il spécifie trois interfaces critiques au rythme d'aujourd'hui, 20 cartons par minute.
@@ -376,7 +382,7 @@ print(f"Interfaces à spécifier : {interface_count}")
 Le convoyeur d'accumulation tourne en continu, deux postes de 7 h, 220 jours par an. Sa chaîne d'énergie comprend un variateur ($\eta_1 = 0{,}97$), un moteur asynchrone ($\eta_2 = 0{,}80$), un réducteur à roue et vis ($\eta_3 = 0{,}65$) et une transmission par chaîne ($\eta_4 = 0{,}95$). Les rouleaux demandent $P_u = 0{,}25$ kW.
 
 1. Calculez le rendement de la chaîne et la puissance absorbée.
-2. On remplace le réducteur par un réducteur à engrenages parallèles de rendement 0,95. Quelle énergie la biscuiterie économise-t-elle par an ?
+2. On remplace le réducteur par un réducteur à engrenages parallèles de rendement 0,95. Quelle énergie AeroRive économise-t-elle par an ?
 
 **Solution.**
 
@@ -456,7 +462,7 @@ print(f"Énergie économisée : {saved_energy:.0f} kWh par an")
 
 ## Exercice 3 — La cellule à 24 cartons par minute (exercice pivot : décision)
 
-La biscuiterie passera à 24 cartons par minute. Le robot garde son cycle de 2,2 s ; le temps disponible par carton tombe à 2,5 s. Le fournisseur annonce 1,8 kW utiles au bras, avec les rendements de la règle 4. Le générateur de vide consomme 160 NL/min pendant 1,6 s par cycle. Le compresseur dispose encore de 100 NL/min.
+AeroRive passera à 24 cartons par minute. Le robot garde son cycle de 2,2 s ; le temps disponible par carton tombe à 2,5 s. Le fournisseur annonce 1,8 kW utiles au bras, avec les rendements de la règle 4. Le générateur de vide consomme 160 NL/min pendant 1,6 s par cycle. Le compresseur dispose encore de 100 NL/min.
 
 Le fournisseur propose de supprimer le pré-vide : l'automate ouvre le distributeur au contact du carton seulement. Le robot attend alors le signal « vide atteint » 0,30 s après le contact, au lieu de 0,15 s. L'alimentation tombe à $1{,}6 - 0{,}35 + 0{,}15 = 1{,}4$ s par cycle.
 
