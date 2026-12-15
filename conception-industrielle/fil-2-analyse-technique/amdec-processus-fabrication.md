@@ -1,4 +1,5 @@
 ---
+id: Timmy-IND-ATE-APRO-001
 titre: AMDEC procédé : maîtriser les risques d'une fabrication
 niveau: avance
 classe: BAC+3

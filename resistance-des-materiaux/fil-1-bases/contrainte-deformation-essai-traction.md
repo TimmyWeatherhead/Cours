@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-BAS-CDEF-001
 titre: Contrainte, déformation et essai de traction
 niveau: avance
 classe: BAC+1

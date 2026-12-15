@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-PIL-RISQ-001
 titre: Risques et incertitudes : payer l'imprévu avant qu'il n'arrive
 niveau: intermediaire
 classe: BAC+2

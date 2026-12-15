@@ -292,7 +292,7 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 
 | Test                                                                                                                                                                                  | Code vérifié |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
-| Agents IA : ajouter le champ « filiere » (classement) ne change pas l'empreinte d'un cours ; changer la classe la change.                                                             | —            |
+| Agents IA : ajouter le champ « filiere » (classement) ou « id » (référence du catalogue) ne change pas l'empreinte d'un cours ; changer la classe la change.                                                             | —            |
 | Agents IA : ajouter une vidéo choisie dans « Ressources et liens » (lien externe que les agents ne relisent pas) ne change pas l'empreinte ; changer une recherche YouTube la change. | —            |
 | Agents IA : le registre nomme l'agent prof, sa fonction, ses sources et ses 3 passes par cours.                                                                                       | —            |
 | Agents IA : le registre donne pour l'agent prof sa distribution (modèle et éditeur), sa pile MCP complète, son origine et sa nationalité.                                             | —            |

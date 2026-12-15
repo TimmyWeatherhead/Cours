@@ -1,4 +1,5 @@
 ---
+id: Timmy-PHY-FLU-PHYD-001
 titre: Puissance hydraulique et vérins
 niveau: avance
 classe: BAC+1

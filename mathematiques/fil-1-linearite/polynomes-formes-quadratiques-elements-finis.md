@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-LIN-PFOR-001
 titre: Polynômes de plusieurs variables et formes quadratiques : les fonctions de forme des éléments finis
 niveau: expert
 classe: BAC+4

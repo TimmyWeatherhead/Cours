@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-FAT-FWOH-001
 titre: Fatigue des métaux et courbe de Wöhler
 niveau: expert
 classe: BAC+4

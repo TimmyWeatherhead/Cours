@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-STA-ETES-001
 titre: Estimation et tests d'hypothèse (F115)
 niveau: avance
 classe: BAC+1

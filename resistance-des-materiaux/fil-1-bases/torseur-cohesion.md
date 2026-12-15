@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-BAS-TCOH-001
 titre: Torseur de cohésion : ce qui se passe à l'intérieur d'une poutre
 niveau: avance
 classe: BAC+1

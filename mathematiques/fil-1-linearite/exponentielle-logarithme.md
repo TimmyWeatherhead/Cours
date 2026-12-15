@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-LIN-ELOG-001
 titre: Exponentielle et logarithme
 niveau: intermediaire
 classe: Terminale

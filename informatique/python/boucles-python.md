@@ -1,4 +1,5 @@
 ---
+id: Timmy-INF-PYT-BPYT-001
 titre: Les boucles en Python
 niveau: debutant
 classe: BAC+1

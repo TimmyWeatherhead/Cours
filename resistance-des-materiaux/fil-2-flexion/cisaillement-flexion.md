@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-FLX-CFLE-001
 titre: "Cisaillement en flexion : la formule de Jourawski"
 niveau: avance
 classe: BAC+2

@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-PRE-CACH-001
 titre: Contrats et achats : partager le risque avec le prestataire
 niveau: avance
 classe: BAC+2

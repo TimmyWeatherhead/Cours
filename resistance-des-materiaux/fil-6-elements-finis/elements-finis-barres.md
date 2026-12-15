@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-ELF-EFIN-001
 titre: Éléments finis de barre : matrice de rigidité, assemblage et treillis
 niveau: expert
 classe: BAC+4

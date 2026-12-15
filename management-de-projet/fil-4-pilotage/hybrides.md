@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-PIL-HYBR-001
 titre: Approches hybrides : le prédictif pour le cadre, l'agile pour le contenu
 niveau: avance
 classe: BAC+3

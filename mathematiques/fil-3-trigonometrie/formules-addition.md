@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-TRI-FADD-001
 titre: Formules d'addition : enchaîner deux rotations, additionner deux vibrations
 niveau: intermediaire
 classe: Terminale

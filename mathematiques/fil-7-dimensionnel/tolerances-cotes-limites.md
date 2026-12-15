@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-DIM-TCOT-001
 titre: Cotes limites et tolérances : ce que le plan promet
 niveau: debutant
 classe: Seconde

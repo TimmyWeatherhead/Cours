@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-ALG-DICH-001
 titre: Dichotomie : la boucle qui coupe en deux
 niveau: intermediaire
 classe: Terminale

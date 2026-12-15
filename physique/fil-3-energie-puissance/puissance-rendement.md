@@ -1,4 +1,5 @@
 ---
+id: Timmy-PHY-ENE-PREN-001
 titre: Puissance, couple et rendement d'une chaîne
 niveau: intermediaire
 classe: Terminale

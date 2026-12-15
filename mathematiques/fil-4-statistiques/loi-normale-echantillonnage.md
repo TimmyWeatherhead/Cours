@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-STA-LNOR-001
 titre: Loi normale et échantillonnage
 niveau: avance
 classe: BAC+1

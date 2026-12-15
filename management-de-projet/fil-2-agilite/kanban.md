@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-AGI-KANB-001
 titre: Kanban : visualiser le flux continu et limiter le travail en cours
 niveau: intermediaire
 classe: BAC+2

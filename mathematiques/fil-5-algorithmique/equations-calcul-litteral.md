@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-ALG-ECAL-001
 titre: Équations et calcul littéral : remonter une formule
 niveau: debutant
 classe: 3ème

@@ -1,4 +1,5 @@
 ---
+id: Timmy-INF-WEB-HAPI-001
 titre: "HTTP et API REST : exposer le domaine sur le web"
 niveau: intermediaire
 classe: BAC+2

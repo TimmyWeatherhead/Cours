@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-FLX-MQUA-001
 titre: Moments quadratiques : la forme de la section compte
 niveau: avance
 classe: BAC+1

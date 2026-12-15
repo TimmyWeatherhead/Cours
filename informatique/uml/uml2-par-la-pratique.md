@@ -1,4 +1,5 @@
 ---
+id: Timmy-INF-UML-UPRA-001
 titre: "UML 2 : les diagrammes de structure"
 niveau: debutant
 classe: BAC+1

@@ -1496,12 +1496,14 @@ class TestAgents(BaseTest):
         return repo.check()
 
     def test_fingerprint_ignores_track_field(self):
-        """Agents IA : ajouter le champ « filiere » (classement) ne change pas l'empreinte d'un cours ; changer la classe la change."""
+        """Agents IA : ajouter le champ « filiere » (classement) ou « id » (référence du catalogue) ne change pas l'empreinte d'un cours ; changer la classe la change."""
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / 'cours.md'
             path.write_text(WRITTEN_CHAPTER, encoding='utf-8')
             before = cf.fingerprint(path)
             path.write_text(WRITTEN_CHAPTER.replace('filiere: [BUT]\n', '', 1), encoding='utf-8')
+            self.assertEqual(cf.fingerprint(path), before)
+            path.write_text(WRITTEN_CHAPTER.replace('---\n', '---\nid: Timmy-MAT-LIN-PFON-001\n', 1), encoding='utf-8')
             self.assertEqual(cf.fingerprint(path), before)
             path.write_text(WRITTEN_CHAPTER.replace('classe: BAC+1\n', 'classe: BAC+2\n', 1), encoding='utf-8')
             self.assertNotEqual(cf.fingerprint(path), before)

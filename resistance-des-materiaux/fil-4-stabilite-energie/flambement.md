@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-STB-FLAM-001
 titre: Flambement des poutres comprimées
 niveau: avance
 classe: BAC+3

@@ -1,4 +1,5 @@
 ---
+id: Timmy-INF-UML-UDIA-001
 titre: "UML 2 : les diagrammes de comportement"
 niveau: intermediaire
 classe: BAC+1

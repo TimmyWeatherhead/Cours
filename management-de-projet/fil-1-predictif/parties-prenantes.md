@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-PRE-PPRE-001
 titre: Parties prenantes : qui décide, qui bloque, qui aide
 niveau: intermediaire
 classe: BAC+2

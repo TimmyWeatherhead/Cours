@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-GRA-GMOD-001
 titre: Modéliser des relations avec des graphes : sommets, arêtes, degrés
 niveau: intermediaire
 classe: Terminale

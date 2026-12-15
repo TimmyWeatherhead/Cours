@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-GEO-CBAS-001
 titre: Changement de base : multiplier par eⁱᶿ, c'est tourner
 niveau: intermediaire
 classe: Terminale

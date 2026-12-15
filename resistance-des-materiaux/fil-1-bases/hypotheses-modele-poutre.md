@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-BAS-HMOD-001
 titre: Hypothèses de la RDM et modèle poutre
 niveau: avance
 classe: BAC+1

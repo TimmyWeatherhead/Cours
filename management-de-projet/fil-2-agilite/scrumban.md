@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-AGI-SCRU-002
 titre: Scrumban : le tempo du sprint, le flux du Kanban
 niveau: intermediaire
 classe: BAC+2

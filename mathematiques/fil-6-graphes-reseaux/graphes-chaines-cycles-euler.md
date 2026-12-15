@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-GRA-GCHA-001
 titre: Chaînes, cycles et ponts de Königsberg : quand un parcours complet existe-t-il ?
 niveau: intermediaire
 classe: Terminale

@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-AGI-MPOC-001
 titre: MVP et PoC : prouver la valeur avant d'investir
 niveau: intermediaire
 classe: BAC+2

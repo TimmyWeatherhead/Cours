@@ -1,4 +1,5 @@
 ---
+id: Timmy-INF-CLO-EOBJ-001
 titre: Entités, objets-valeurs et agrégats
 niveau: intermediaire
 classe: BAC+2

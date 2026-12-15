@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-STA-MCAP-001
 titre: MSP et capabilité : piloter la production par les statistiques
 niveau: avance
 classe: BAC+2

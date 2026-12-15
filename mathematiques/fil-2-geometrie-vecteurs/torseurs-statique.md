@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-GEO-TSTA-001
 titre: Torseurs et statique : les vecteurs qui poussent et qui tournent
 niveau: avance
 classe: BAC+1
