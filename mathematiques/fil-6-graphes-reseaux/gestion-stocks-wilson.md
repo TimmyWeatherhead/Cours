@@ -316,7 +316,78 @@ C'est environ quatre fois le coût minimal : le lot économique fait gagner plus
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le lot de la visserie
+## Exercice 1 — Les filtres à huile de la maintenance
+
+**Difficulté : 1/5**
+
+**Énoncé.** Le service maintenance consomme 3 600 filtres à huile par an. Un filtre coûte 4 €, une commande coûte 50 € de frais fixes et le taux de possession est de 25 % par an.
+
+1. Calculer le loyer annuel d'un filtre, $p_u \, t$.
+2. Calculer le lot économique $Q^*$ et le nombre de commandes par an.
+3. Calculer le coût de gestion minimal.
+
+**Solution**
+
+1. **Le loyer.** $p_u \, t = 4 \times 0{,}25 = 1$ € par filtre et par an.
+2. **Le lot.** $Q^* = \sqrt{2 \times 3\,600 \times 50 / 1} = \sqrt{360\,000} = 600$ filtres, soit $3\,600 / 600 = 6$ commandes par an, une tous les deux mois.
+3. **Le coût.** $C(600) = 6 \times 50 + 300 \times 1 = 300 + 300 = 600$ € par an.
+
+::: demonstration
+
+**Données.** $D = 3\,600$ filtres par an ; $C_L = 50$ € ; $p_u = 4$ € ; $t = 0{,}25$ par an.
+
+**On cherche.** Le lot économique $Q^*$, le nombre de commandes $N^*$ et le coût $C(Q^*)$.
+
+**Raisonnement.** Démonstration directe : on applique la formule de Wilson, puis le coût de gestion au lot trouvé.
+
+**Étape 1, le loyer d'un filtre.**
+
+$$p_u \, t = 4 \times 0{,}25 = 1$$
+
+**Étape 2, le lot économique.**
+
+$$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t}} = \sqrt{\frac{2 \times 3\,600 \times 50}{1}} = \sqrt{360\,000} = 600$$
+
+**Étape 3, le nombre de commandes.**
+
+$$N^* = \frac{D}{Q^*} = \frac{3\,600}{600} = 6$$
+
+**Étape 4, le coût de gestion.**
+
+$$C(600) = 6 \times 50 + \frac{600}{2} \times 1 = 300 + 300 = 600$$
+
+**Conclusion.** On commande 600 filtres, 6 fois par an, pour un coût de gestion de 600 € par an.
+
+:::
+
+```python run
+from math import sqrt
+
+DEMAND = 3600          # filtres par an
+ORDER_COST = 50        # € par commande
+UNIT_PRICE = 4         # € par filtre
+HOLDING_RATE = 0.25    # par an
+
+rent = UNIT_PRICE * HOLDING_RATE
+lot = sqrt(2 * DEMAND * ORDER_COST / rent)
+orders = DEMAND / lot
+cost = orders * ORDER_COST + lot / 2 * rent
+print(f"loyer d'un filtre : {rent:g} € par an")
+print(f"lot économique : {lot:g} filtres, {orders:g} commandes par an")
+print(f"coût de gestion : {cost:g} € par an")
+```
+
+![Exercice 1 : filtres à huile, coût de gestion selon le lot Q ; passation 180 000 / Q, possession 0,5 Q ; minimum 600 € par an pour Q* = 600 filtres, où passation et possession valent 300 € chacune ; 6 commandes par an](img/wil-filtres.svg)
+
+**Sur le graphe.**
+
+- **Courbe violette.** Le coût de gestion, somme des deux autres ; son fond est à 600 €, pour 600 filtres.
+- **Point noir.** La passation (orange) et la possession (bleue) s'y croisent, à 300 € chacune.
+- **Interprétation.** Au lot économique, on paie autant pour commander que pour stocker.
+
+## Exercice 2 — Le lot de la visserie
+
+**Difficulté : 2/5**
 
 Un atelier consomme 12 000 vis par an, à 0,50 € la vis. Une commande coûte 15 € et le taux de possession est de 25 % par an.
 
@@ -389,7 +460,7 @@ holding = economic_lot / 2 * holding_cost
 print(f"passation = {ordering:.0f} € ; possession = {holding:.0f} €")
 ```
 
-![Exercice 1 : visserie, coût total selon le lot ; minimum ≈ 212 € par an pour Q* ≈ 1 697 vis, où passation et possession valent chacune ≈ 106 €](img/wil-graphe-ex1.svg)
+![Exercice 2 : visserie, coût total selon le lot ; minimum ≈ 212 € par an pour Q* ≈ 1 697 vis, où passation et possession valent chacune ≈ 106 €](img/wil-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -397,7 +468,9 @@ print(f"passation = {ordering:.0f} € ; possession = {holding:.0f} €")
 - **Position du fond.** Loin à droite, vers 1 700 vis.
 - **Interprétation.** La droite bleue de possession monte lentement : le loyer d'une vis n'est que de 0,125 € par an.
 
-## Exercice 2 — Une remise, puis un réglage rapide
+## Exercice 3 — Une remise, puis un réglage rapide
+
+**Difficulté : 3/5**
 
 On reprend les roulements de l'exemple : $Q^* = 300$, coût de gestion 720 € par an.
 
@@ -492,7 +565,7 @@ print(f"C_L = {REDUCED_ORDER_COST} € : Q* = {economic_lot:.0f}, "
       f"gestion = {minimum_cost:.0f} €")
 ```
 
-![Exercice 2 : 1. coût annuel achat compris : 29 520 € au lot de 300 sans remise, 29 028 € au lot de 500 avec 2 % de remise ; 2. coût de gestion avec un lancement à 45 € (minimum 720 € à 300 pièces) et à 15 € (minimum ≈ 416 € à ≈ 173 pièces)](img/wil-graphe-ex2.svg)
+![Exercice 3 : 1. coût annuel achat compris : 29 520 € au lot de 300 sans remise, 29 028 € au lot de 500 avec 2 % de remise ; 2. coût de gestion avec un lancement à 45 € (minimum 720 € à 300 pièces) et à 15 € (minimum ≈ 416 € à ≈ 173 pièces)](img/wil-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -501,7 +574,186 @@ print(f"C_L = {REDUCED_ORDER_COST} € : Q* = {economic_lot:.0f}, "
 - **Dessin 2.** La courbe verte ($C_L = 15$ €) est sous la violette ($C_L = 45$ €), et son fond est plus à gauche, à ≈ 173 pièces.
 - **Interprétation.** Moins un lancement coûte, plus les lots et le stock sont petits.
 
-## Exercice 3 — Le lot de pistons fabriqués sur place (exercice pivot : gestion de production)
+## Exercice 4 — Un ou deux cartons par commande ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un atelier consomme 6 000 bagues par an, à 10 € pièce. Une commande coûte 75 € de frais fixes et le taux de possession est de 15 % par an. Le fournisseur ne livre que des cartons entiers de 500 bagues.
+
+1. Calculer le lot économique $Q^*$ et le coût minimal $C(Q^*)$.
+2. Comparer le coût de gestion pour un carton ($Q = 500$) et pour deux cartons ($Q = 1\,000$) par commande.
+3. Quel choix faire, et de combien dépasse-t-il le minimum ?
+
+**Solution**
+
+1. **L'idéal.** Le loyer vaut $10 \times 0{,}15 = 1{,}5$ €. $Q^* = \sqrt{2 \times 6\,000 \times 75 / 1{,}5} = \sqrt{600\,000} \approx 775$ bagues, et $C(Q^*) = \sqrt{2 \times 6\,000 \times 75 \times 1{,}5} = \sqrt{1\,350\,000} \approx 1\,162$ €.
+2. **Les deux cartons.** $C(500) = 12 \times 75 + 250 \times 1{,}5 = 900 + 375 = 1\,275$ € ; $C(1\,000) = 6 \times 75 + 500 \times 1{,}5 = 450 + 750 = 1\,200$ €.
+3. **Le choix.** Deux cartons par commande : 1 200 €, environ 3,3 % au-dessus du minimum. Un seul carton dépasserait le minimum de près de 10 %.
+
+::: demonstration
+
+**Données.** $D = 6\,000$ bagues par an ; $C_L = 75$ € ; $p_u = 10$ € ; $t = 0{,}15$ par an ; lots multiples de 500.
+
+**On cherche.** Le meilleur lot parmi 500 et 1 000, et son écart au minimum.
+
+**Raisonnement.** Démonstration directe : le coût $C(Q)$ décroît avant $Q^*$ et croît après ; le meilleur lot permis est donc l'un des deux multiples de 500 qui encadrent $Q^*$, et on les compare.
+
+**Étape 1, le lot idéal.**
+
+$$Q^* = \sqrt{\frac{2 \times 6\,000 \times 75}{1{,}5}} = \sqrt{600\,000} \approx 774{,}6$$
+
+On a $500 < 774{,}6 < 1\,000$ : seuls ces deux lots sont candidats.
+
+**Étape 2, le coût minimal.**
+
+$$C(Q^*) = \sqrt{2 \times 6\,000 \times 75 \times 1{,}5} = \sqrt{1\,350\,000} \approx 1\,161{,}9$$
+
+**Étape 3, les deux candidats.**
+
+$$C(500) = \frac{6\,000}{500} \times 75 + \frac{500}{2} \times 1{,}5 = 900 + 375 = 1\,275$$
+
+Avec deux cartons, il y a 6 commandes par an :
+
+$$C(1\,000) = \frac{6\,000}{1\,000} \times 75 + \frac{1\,000}{2} \times 1{,}5 = 450 + 750 = 1\,200$$
+
+**Étape 4, l'écart au minimum.**
+
+$$\frac{1\,200}{1\,161{,}9} \approx 1{,}033$$
+
+**Conclusion.** On commande deux cartons, soit 1 000 bagues : le coût de gestion vaut 1 200 € par an, 3,3 % seulement au-dessus du minimum de 1 162 €.
+
+:::
+
+```python run
+from math import sqrt
+
+DEMAND = 6000          # bagues par an
+ORDER_COST = 75        # € par commande
+UNIT_PRICE = 10        # € par bague
+HOLDING_RATE = 0.15    # par an
+BOX = 500              # bagues par carton
+
+rent = UNIT_PRICE * HOLDING_RATE
+
+
+def cost(lot):
+    return DEMAND / lot * ORDER_COST + lot / 2 * rent
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+ideal = sqrt(2 * DEMAND * ORDER_COST / rent)
+print(f"Q* = {fr(ideal, 1)}, C(Q*) = {fr(cost(ideal), 1)} €")
+for boxes in (1, 2):
+    lot = boxes * BOX
+    excess = (cost(lot) / cost(ideal) - 1) * 100
+    print(f"{boxes} carton(s) : C({fr(lot)}) = {fr(cost(lot))} €, + {fr(excess, 1)} %")
+```
+
+![Exercice 4 : bagues livrées par cartons de 500 ; coût de gestion 450 000 / Q + 0,75 Q ; minimum ≈ 1 162 € pour Q* ≈ 775 ; un carton (Q = 500) : 1 275 € ; deux cartons (Q = 1 000) : 1 200 €, soit 3,3 % au-dessus du minimum](img/wil-cartons.svg)
+
+**Sur le graphe.**
+
+- **Point violet.** Le fond de la courbe, à 1 162 € pour 775 bagues : un lot que le fournisseur ne livre pas.
+- **Point rouge.** Un carton : la courbe remonte vite à gauche du fond, 1 275 €.
+- **Point vert.** Deux cartons : la courbe monte lentement à droite du fond, 1 200 €.
+- **Interprétation.** Le fond est plat et dissymétrique : un lot un peu trop gros coûte moins cher qu'un lot un peu trop petit.
+
+## Exercice 5 — Quel réglage pour des lots de 240 pièces ?
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une presse fabrique 9 600 pièces par an, de valeur 25 € ; le taux de possession est de 20 % par an. Chaque lancement demande un réglage de 2 h 30, compté 60 € de l'heure. Le responsable lean veut des lots de 240 pièces.
+
+1. Calculer le coût de lancement, le lot économique et le coût de gestion minimal actuels.
+2. Isoler $C_L$ dans la formule de Wilson. Quel coût de lancement rend le lot de 240 pièces économique ? Quelle durée de réglage cela représente-t-il ?
+3. Après ce chantier SMED, que deviennent le coût de gestion minimal et le stock moyen ?
+
+**Solution**
+
+1. **Aujourd'hui.** $C_L = 2{,}5 \times 60 = 150$ €, le loyer vaut $25 \times 0{,}20 = 5$ €. $Q^* = \sqrt{2 \times 9\,600 \times 150 / 5} = \sqrt{576\,000} \approx 759$ pièces et $C(Q^*) = \sqrt{14\,400\,000} \approx 3\,795$ € par an.
+2. **Le lancement visé.** $C_L = Q^2 \, p_u \, t / (2D) = 240^2 \times 5 / 19\,200 = 15$ €, soit $15 / 60 = 0{,}25$ h : un réglage de 15 minutes.
+3. **Après le SMED.** $C(240) = \sqrt{2 \times 9\,600 \times 15 \times 5} = \sqrt{1\,440\,000} = 1\,200$ € par an. Le stock moyen passe d'environ 379 à 120 pièces.
+
+::: demonstration
+
+**Données.** $D = 9\,600$ pièces par an ; $p_u = 25$ € ; $t = 0{,}20$ par an ; réglage de 2,5 h à 60 € de l'heure ; lot visé $Q = 240$.
+
+**On cherche.** Le coût de lancement $C_L$ qui fait de 240 le lot économique, puis le coût et le stock qui en résultent.
+
+**Raisonnement.** Démonstration directe : on inverse la formule de Wilson pour exprimer $C_L$ en fonction de $Q^*$, puis on remplace.
+
+**Étape 1, la situation actuelle.**
+
+$$Q^* = \sqrt{\frac{2 \times 9\,600 \times 150}{5}} = \sqrt{576\,000} \approx 758{,}9$$
+
+**Étape 2, isoler $C_L$.** On élève la formule de Wilson au carré :
+
+$$Q^{*2} = \frac{2 \, D \, C_L}{p_u \, t}$$
+
+On multiplie par $p_u \, t$ et on divise par $2D$ :
+
+$$C_L = \frac{Q^{*2} \, p_u \, t}{2 \, D}$$
+
+**Étape 3, le coût de lancement visé.**
+
+$$C_L = \frac{240^2 \times 5}{2 \times 9\,600} = \frac{288\,000}{19\,200} = 15$$
+
+À 60 € de l'heure, 15 € représentent un quart d'heure de réglage.
+
+**Étape 4, le nouveau coût minimal.**
+
+$$C(240) = \sqrt{2 \times 9\,600 \times 15 \times 5} = \sqrt{1\,440\,000} = 1\,200$$
+
+**Étape 5, les stocks moyens.** Avant, $758{,}9 / 2 \approx 379$ pièces ; après, $240 / 2 = 120$ pièces.
+
+**Conclusion.** Il faut ramener le réglage de 2 h 30 à 15 minutes ; le lot passe à 240 pièces, le coût de gestion de 3 795 € à 1 200 € par an et le stock moyen de 379 à 120 pièces.
+
+:::
+
+```python run
+from math import sqrt
+
+DEMAND = 9600          # pièces par an
+UNIT_PRICE = 25        # € par pièce
+HOLDING_RATE = 0.20    # par an
+HOURLY_RATE = 60       # € par heure de réglage
+SETUP_HOURS = 2.5      # réglage actuel
+TARGET_LOT = 240       # lot visé par le lean
+MINUTES_PER_HOUR = 60
+
+rent = UNIT_PRICE * HOLDING_RATE
+
+
+def fr(value):
+    return f"{value:,.0f}".replace(",", " ")
+
+
+setup_cost = SETUP_HOURS * HOURLY_RATE
+lot = sqrt(2 * DEMAND * setup_cost / rent)
+print(f"aujourd'hui : C_L = {fr(setup_cost)} €, Q* = {fr(lot)}, "
+      f"C = {fr(sqrt(2 * DEMAND * setup_cost * rent))} €, stock moyen {fr(lot / 2)}")
+
+target_cost = TARGET_LOT ** 2 * rent / (2 * DEMAND)
+minutes = target_cost / HOURLY_RATE * MINUTES_PER_HOUR
+print(f"visé : C_L = {target_cost:g} €, soit {minutes:g} minutes de réglage")
+print(f"après SMED : C = {fr(sqrt(2 * DEMAND * target_cost * rent))} €, stock moyen {TARGET_LOT // 2}")
+```
+
+![Exercice 5 : coût de gestion avec un lancement à 150 € (minimum ≈ 3 795 € pour Q* ≈ 759) et à 15 € après SMED (minimum 1 200 € pour Q* = 240) ; le lot et le coût sont divisés par √10 ≈ 3,16](img/wil-smed.svg)
+
+**Sur le graphe.**
+
+- **Courbe orange.** Le coût avec un réglage de 2 h 30 : son fond est loin à droite et haut.
+- **Courbe verte.** Avec un réglage de 15 minutes, le fond glisse vers les petits lots et descend.
+- **Les deux fonds.** Diviser $C_L$ par 10 divise le lot et le coût par $\sqrt{10} \approx 3{,}16$.
+- **Interprétation.** Le lean ne demande pas de petits lots par principe : il les rend économiques en réduisant les réglages.
+
+## Exercice 6 — Le lot de pistons fabriqués sur place
+
+**Difficulté : 4/5**
 
 Un atelier fabrique lui-même ses pistons sur un tour, par campagnes. Pendant une campagne, le tour en produit 50 par jour ; le montage en consomme 20 par jour, tous les jours.
 
@@ -599,7 +851,7 @@ holding = peak_stock / 2 * holding_cost
 print(f"lancements {setups:.0f} €, possession {holding:.0f} €")
 ```
 
-![Exercice 3 : stock de pistons avec des lots de 600 : il monte de 30 par jour pendant 12 jours jusqu'à 360, puis baisse de 20 par jour pendant 18 jours ; cycle de 30 jours ; stock moyen 180](img/wil-graphe-ex3.svg)
+![Exercice 6 : stock de pistons avec des lots de 600 : il monte de 30 par jour pendant 12 jours jusqu'à 360, puis baisse de 20 par jour pendant 18 jours ; cycle de 30 jours ; stock moyen 180](img/wil-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -607,6 +859,122 @@ print(f"lancements {setups:.0f} €, possession {holding:.0f} €")
 - **Descente.** Il redescend en 18 jours (−20 par jour).
 - **Ligne verte.** Le stock moyen, à 180, la moitié de 360.
 - **Interprétation.** Sous l'axe, 12 jours de tour et 18 jours libres forment un cycle de 30 jours.
+
+## Exercice 7 — Quel stock de sécurité pour les roulements ? (exercice pivot : gestion de production)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une ligne de montage consomme 4 800 roulements par an, sur 48 semaines, soit 100 par semaine en moyenne. Un roulement coûte 20 €, une commande coûte 96 € de frais fixes et le taux de possession est de 20 % par an. Le fournisseur livre une semaine après la commande.
+
+- **Demande pendant le délai.** Elle varie d'une semaine à l'autre : elle suit une loi normale de moyenne $\mu = 100$ et d'écart type $\sigma = 15$ roulements.
+- **Rupture.** Si le stock s'épuise avant la livraison, la ligne s'arrête : chaque rupture coûte 600 €.
+- **Stock de sécurité.** On lance la commande quand le stock descend à $100 + S$ ; les $S$ roulements en plus restent en permanence au magasin.
+
+![Exercice 7 : demande pendant le délai de livraison d'une semaine, loi normale de moyenne 100 roulements et d'écart type 15 ; repères 100 + 2 × 15 = 130 et 100 + 3 × 15 = 145 ; D = 4 800 par an, C_L = 96 €, 20 € pièce, taux 20 %, rupture 600 €](img/wil-securite.svg)
+
+**Rappel.** [Loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) : environ 95,4 % des valeurs sont à moins de $2\sigma$ de la moyenne et 99,7 % à moins de $3\sigma$ ; par symétrie, il en reste la moitié du reste au-dessus de $\mu + 2\sigma$ ou de $\mu + 3\sigma$.
+
+**Rappel.** [Espérance](../fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : sur $n$ épreuves indépendantes de probabilité $p$, le nombre moyen de succès est $n \, p$.
+
+1. Calculer le lot économique et le nombre de commandes par an.
+2. Sans stock de sécurité, quelle est la probabilité de rupture à chaque commande ? Combien de ruptures attendre par an, et pour quel coût ?
+3. Même question avec $S = 2\sigma = 30$, puis $S = 3\sigma = 45$ ; ajouter la possession du stock de sécurité.
+4. Quel stock de sécurité retenir, et à quel niveau lancer la commande ?
+
+**Solution**
+
+1. **Le lot.** Le loyer vaut $20 \times 0{,}20 = 4$ €. $Q^* = \sqrt{2 \times 4\,800 \times 96 / 4} = \sqrt{230\,400} = 480$ roulements : 10 commandes par an, pour 1 920 € de gestion.
+2. **Sans sécurité.** La commande part à 100 : il y a rupture si la demande dépasse sa moyenne, avec une probabilité de 0,5. On attend $10 \times 0{,}5 = 5$ ruptures par an, soit 3 000 €.
+3. **Avec sécurité.**
+   - **$S = 30$.** Probabilité $(1 - 0{,}954) / 2 = 0{,}023$ ; $10 \times 0{,}023 = 0{,}23$ rupture par an, 138 € ; possession $30 \times 4 = 120$ € ; total 258 €.
+   - **$S = 45$.** Probabilité $(1 - 0{,}997) / 2 = 0{,}0015$ ; 0,015 rupture par an, 9 € ; possession $45 \times 4 = 180$ € ; total 189 €.
+4. **Le choix.** $S = 45$ coûte le moins : la commande est lancée quand le stock descend à 145 roulements.
+
+::: demonstration
+
+**Données.** $D = 4\,800$ par an ; $C_L = 96$ € ; $p_u \, t = 4$ € ; demande pendant le délai de loi $\mathcal{N}(100 \,;\, 15^2)$ ; rupture à 600 € ; 10 commandes par an.
+
+**On cherche.** Le stock de sécurité $S$, parmi 0, 30 et 45, qui rend minimal le coût annuel de la sécurité et des ruptures.
+
+**Raisonnement.** Démonstration directe : pour chaque $S$, la loi normale donne la probabilité de rupture à une commande ; l'espérance donne le nombre moyen de ruptures par an ; on ajoute la possession du stock de sécurité et on compare.
+
+**Étape 1, le lot économique.**
+
+$$Q^* = \sqrt{\frac{2 \times 4\,800 \times 96}{4}} = \sqrt{230\,400} = 480$$
+
+Il y a donc $4\,800 / 480 = 10$ commandes par an.
+
+**Étape 2, la probabilité de rupture.** Avec un stock de sécurité $S$, il y a rupture quand la demande $X$ pendant le délai dépasse $100 + S$. Pour $S = 2\sigma$, par symétrie de la cloche :
+
+$$P(X > \mu + 2\sigma) = \frac{1 - 0{,}954}{2} = 0{,}023$$
+
+Pour $S = 3\sigma$, de même :
+
+$$P(X > \mu + 3\sigma) = \frac{1 - 0{,}997}{2} = 0{,}0015$$
+
+Pour $S = 0$, la moitié de la cloche est au-dessus de la moyenne : la probabilité vaut 0,5.
+
+**Étape 3, le coût des ruptures.** Sur 10 commandes indépendantes de probabilité $p$, on attend $10 \, p$ ruptures, à 600 € chacune :
+
+$$10 \times 0{,}5 \times 600 = 3\,000 \qquad 10 \times 0{,}023 \times 600 = 138 \qquad 10 \times 0{,}0015 \times 600 = 9$$
+
+**Étape 4, la possession du stock de sécurité.** Les $S$ roulements restent toute l'année, à 4 € chacun :
+
+$$30 \times 4 = 120 \qquad 45 \times 4 = 180$$
+
+**Étape 5, les totaux.**
+
+$$0 + 3\,000 = 3\,000 \qquad 120 + 138 = 258 \qquad 180 + 9 = 189$$
+
+**Conclusion.** Le stock de sécurité de 45 roulements donne le plus petit coût, 189 € par an ; la commande de 480 roulements est lancée quand le stock descend à $100 + 45 = 145$.
+
+:::
+
+```python run
+from math import sqrt
+
+DEMAND = 4800                 # roulements par an
+ORDER_COST = 96               # € par commande
+UNIT_PRICE = 20               # € par roulement
+HOLDING_RATE = 0.20           # par an
+RENT = UNIT_PRICE * HOLDING_RATE
+MEAN_LEAD = 100               # demande moyenne pendant le délai
+SIGMA_LEAD = 15               # écart type pendant le délai
+STOCKOUT_COST = 600           # € par arrêt de ligne
+# probabilité de dépasser μ + kσ, d'après les repères 95,4 % et 99,7 %
+TAIL = {0: 0.5, 2: (1 - 0.954) / 2, 3: (1 - 0.997) / 2}
+
+
+def fr(value):
+    return f"{value:,.0f}".replace(",", " ")
+
+
+lot = sqrt(2 * DEMAND * ORDER_COST / RENT)
+orders = DEMAND / lot
+print(f"lot : {fr(lot)} roulements, {orders:g} commandes par an")
+
+totals = {}
+for k, tail in TAIL.items():
+    safety = k * SIGMA_LEAD
+    stockouts = orders * tail
+    total = safety * RENT + stockouts * STOCKOUT_COST
+    totals[safety] = total
+    print(f"S = {safety} : {stockouts:.3g} rupture(s) par an, total {fr(total)} €".replace(".", ","))
+
+best = min(totals, key=totals.get)
+print(f"stock de sécurité retenu : {best}, commande lancée à {MEAN_LEAD + best}")
+```
+
+![Exercice 7 : stock avec lots de 480 et stock de sécurité de 45 : il descend de 525 à 45, commande lancée à 145 ; coût annuel du stock de sécurité et des ruptures : sans sécurité 3 000 €, à 2σ (30) 258 €, à 3σ (45) 189 €](img/wil-securite-graphe.svg)
+
+**Sur le graphe.**
+
+- **Dents bleues.** Le stock monte à $480 + 45 = 525$ à chaque livraison et redescend à 45, jamais à 0.
+- **Ligne orange.** La commande part à 145 : il reste une semaine de demande moyenne, plus la sécurité.
+- **Barres.** Le rouge (ruptures) fond quand $S$ grandit ; le vert (possession) monte lentement.
+- **Interprétation.** Un arrêt de ligne coûte 150 fois le loyer d'un roulement : il vaut mieux payer un peu de stock que des arrêts.
+
+**Décision : fixer le stock de sécurité à 45 roulements et lancer chaque commande de 480 quand le stock descend à 145 ; à revoir si le coût d'un arrêt ou l'écart type de la demande change.**
 
 # Ce qu'il faut retenir
 
@@ -627,8 +995,12 @@ print(f"lancements {setups:.0f} €, possession {holding:.0f} €")
 | Écrire le coût de gestion | $C(Q) = \frac{D}{Q} C_L + \frac{Q}{2} p_u t$ | Les formules |
 | Calculer le lot économique | $Q^* = \sqrt{2 D C_L / (p_u t)}$ | Exemple travaillé |
 | Compter les commandes | $N^* = D / Q^*$ | Exemple travaillé |
-| Juger une remise | coût total achat compris, à chaque lot possible | Exercice 2 |
-| Lot fabriqué sur place | facteur $1 - d/p$ sur le stock | Exercice 3 |
+| Appliquer la formule | loyer $p_u t$, puis $Q^*$ et $C(Q^*)$ | Exercice 1 |
+| Juger une remise | coût total achat compris, à chaque lot possible | Exercice 3 |
+| Lot imposé par le conditionnement | comparer les deux lots permis qui encadrent $Q^*$ | Exercice 4 |
+| Viser un lot plus petit | $C_L = Q^2 p_u t / (2D)$ | Exercice 5 |
+| Lot fabriqué sur place | facteur $1 - d/p$ sur le stock | Exercice 6 |
+| Fixer un stock de sécurité | loi normale, ruptures attendues et possession comparées | Exercice 7 |
 
 # Ressources et liens
 
