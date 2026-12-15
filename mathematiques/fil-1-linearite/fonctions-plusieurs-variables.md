@@ -370,7 +370,66 @@ La raison est dans le $y^2$ : la hauteur entre au **cube** dans $b\,h^3/12$, la 
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Dérivées partielles et différentielle
+## Exercice 1 — Aire d'une plaque rectangulaire
+
+**Difficulté : 1/5**
+
+Une plaque rectangulaire mesure $x = 40$ mm sur $y = 25$ mm. Après découpe, on mesure $x = 40{,}2$ mm et $y = 24{,}9$ mm. Son aire vaut $A(x, y) = x\,y$.
+
+1. Calculer $\partial A / \partial x$ et $\partial A / \partial y$ au point $(40 \,; 25)$.
+2. Estimer la variation de l'aire par la différentielle totale, puis la comparer au calcul exact.
+
+**Solution**
+
+1. **Dérivées partielles.** En gelant $y$, $\partial A / \partial x = y = 25$ ; en gelant $x$, $\partial A / \partial y = x = 40$.
+
+2. **Différentielle**, avec $\mathrm{d}x = 0{,}2$ et $\mathrm{d}y = -0{,}1$ :
+
+   $$\mathrm{d}A = 25 \times 0{,}2 + 40 \times (-0{,}1) = 5 - 4 = 1 \text{ mm}^2$$
+
+   Le calcul exact donne $40{,}2 \times 24{,}9 - 1\,000 = 0{,}98$ mm² : l'écart, $0{,}02$, est le produit $\mathrm{d}x\,\mathrm{d}y$ négligé.
+
+::: demonstration
+
+**Données.** $A(x, y) = x\,y$ ; point $(40 \,; 25)$ ; $\mathrm{d}x = 0{,}2$ ; $\mathrm{d}y = -0{,}1$.
+
+**On cherche.** Les dérivées partielles en $(40 \,; 25)$, la différentielle $\mathrm{d}A$ et la variation exacte.
+
+**Raisonnement.** Démonstration directe : dérivées partielles, puis formule de la différentielle totale.
+
+**Étape 1.** Si $y$ est fixé, $A$ est une fonction linéaire de $x$, de coefficient $y$ : $\partial A / \partial x = y$. De même, $\partial A / \partial y = x$. Au point $(40 \,; 25)$, elles valent 25 et 40.
+
+**Étape 2.** La différentielle totale s'écrit $\mathrm{d}A = (\partial A / \partial x)\,\mathrm{d}x + (\partial A / \partial y)\,\mathrm{d}y$ :
+
+$$\mathrm{d}A = 25 \times 0{,}2 + 40 \times (-0{,}1) = 1$$
+
+**Étape 3.** On développe le produit exact : $(x + \mathrm{d}x)(y + \mathrm{d}y) - x\,y = y\,\mathrm{d}x + x\,\mathrm{d}y + \mathrm{d}x\,\mathrm{d}y$. Le dernier terme vaut $0{,}2 \times (-0{,}1) = -0{,}02$, d'où la variation exacte $1 - 0{,}02 = 0{,}98$.
+
+**Conclusion.** $\partial A / \partial x = 25$ et $\partial A / \partial y = 40$ ; la différentielle annonce $+1$ mm², la variation exacte vaut $+0{,}98$ mm².
+
+:::
+
+```python run
+WIDTH, HEIGHT = 40.0, 25.0  # mm
+WIDTH_CHANGE, HEIGHT_CHANGE = 0.2, -0.1  # mm
+
+differential = HEIGHT * WIDTH_CHANGE + WIDTH * HEIGHT_CHANGE
+exact = (WIDTH + WIDTH_CHANGE) * (HEIGHT + HEIGHT_CHANGE) - WIDTH * HEIGHT
+print(f"différentielle : {differential:.2f} mm² ; exact : {exact:.2f} mm² ; écart {differential - exact:.2f}")
+```
+
+![Les lignes de niveau de A(x, y) = x y, A = 1 000 et A = 1 001 mm², pour x autour de 40 mm ; le point (40 ; 25) est sur la ligne 1 000, le point (40,2 ; 24,9) donne A = 1 000,98](img/plusieurs-variables-rectangle.svg)
+
+**Sur le graphe.**
+
+- **Ligne bleue.** Tous les rectangles d'aire 1 000 mm², dont $(40 \,; 25)$.
+- **Tirets orange.** Les rectangles d'aire 1 001 mm², à peine au-dessus.
+- **Point vert.** $(40{,}2 \,; 24{,}9)$ est presque sur les tirets : l'aire a gagné 0,98 mm².
+- **Interprétation.** Gagner en largeur et perdre en hauteur se compensent en partie : la différentielle chiffre ce bilan.
+
+## Exercice 2 — Dérivées partielles et différentielle
+
+**Difficulté : 2/5**
 
 Soit $f(x, y) = x^2 y + 3y^2$.
 
@@ -460,7 +519,9 @@ print("variation exacte =", round(exact_change, 3))
 ```
 
 
-## Exercice 2 — Centre de gravité d'une plaque triangulaire
+## Exercice 3 — Centre de gravité d'une plaque triangulaire
+
+**Difficulté : 3/5**
 
 Une plaque en triangle isocèle a une base de 60 mm (posée sur l'axe $y = 0$) et une hauteur de 90 mm. Trouver la hauteur $y_G$ de son centre de gravité par une intégrale double.
 
@@ -545,7 +606,160 @@ print(f"yG ≈ {y_g:.0f} mm")
 ```
 
 
-## Exercice 3 — Budget d'incertitude d'une masse volumique (exercice pivot : métrologie)
+## Exercice 4 — Gradient d'une carte de température
+
+**Difficulté : 3/5**
+
+Sur une plaque chauffée par son centre, la température vaut $T(x, y) = 80 - x^2 - 2y^2$ (°C, $x$ et $y$ en cm). Un capteur se trouve au point $(3 \,; 2)$.
+
+1. Calculer $T(3, 2)$ et le gradient de $T$ en ce point.
+2. Dans quelle direction la température augmente-t-elle le plus vite ? À quel rythme ?
+3. Le capteur se déplace dans la direction du vecteur unitaire $\vec{u} = (0{,}6 \,; 0{,}8)$. La température monte-t-elle ou baisse-t-elle, et à quel rythme ?
+
+**Solution**
+
+1. **Gradient.** $T(3, 2) = 80 - 9 - 8 = 63$ °C ; $\partial T / \partial x = -2x = -6$ et $\partial T / \partial y = -4y = -8$, donc $\overrightarrow{\mathrm{grad}}\,T(3, 2) = (-6 \,; -8)$.
+
+2. **Plus forte montée.** Dans la direction du gradient, vers le centre ; le rythme est sa norme, $\sqrt{36 + 64} = 10$ °C/cm.
+
+3. **Dérivée dans la direction $\vec{u}$.** $\overrightarrow{\mathrm{grad}}\,T \cdot \vec{u} = -6 \times 0{,}6 - 8 \times 0{,}8 = -10$ °C/cm : la température **baisse** de 10 °C par cm, le plus vite possible, car $\vec{u}$ est opposé au gradient.
+
+::: demonstration
+
+**Données.** $T(x, y) = 80 - x^2 - 2y^2$ ; point $(3 \,; 2)$ ; $\vec{u} = (0{,}6 \,; 0{,}8)$, de norme 1.
+
+**On cherche.** $T(3, 2)$, le gradient, la direction et le rythme de plus forte montée, puis la dérivée dans la direction $\vec{u}$.
+
+**Raisonnement.** Démonstration directe : dérivées partielles, puis la dérivée dans la direction $\vec{u}$ est le produit scalaire du gradient par $\vec{u}$.
+
+**Étape 1.** $T(3, 2) = 80 - 9 - 2 \times 4 = 63$. En gelant $y$, $\partial T / \partial x = -2x$ ; en gelant $x$, $\partial T / \partial y = -4y$. Au point $(3 \,; 2)$ : $-6$ et $-8$.
+
+**Étape 2.** Pour un vecteur unitaire $\vec{v}$, la dérivée dans la direction $\vec{v}$ vaut $\overrightarrow{\mathrm{grad}}\,T \cdot \vec{v} = \lVert\overrightarrow{\mathrm{grad}}\,T\rVert \cos\varphi$, où $\varphi$ est l'angle entre les deux vecteurs. Elle est maximale pour $\varphi = 0$ : dans la direction du gradient, avec la valeur $\sqrt{(-6)^2 + (-8)^2} = 10$.
+
+**Étape 3.** Pour $\vec{u}$ : $-6 \times 0{,}6 + (-8) \times 0{,}8 = -3{,}6 - 6{,}4 = -10$. Comme $\vec{u} = -\frac{1}{10}\,\overrightarrow{\mathrm{grad}}\,T$, on a $\varphi = \pi$ et $\cos\varphi = -1$ : c'est la plus forte baisse.
+
+**Conclusion.** $T(3, 2) = 63$ °C et $\overrightarrow{\mathrm{grad}}\,T = (-6 \,; -8)$ ; la température monte le plus vite vers le centre, à 10 °C/cm ; dans la direction $\vec{u}$, elle baisse de 10 °C/cm.
+
+:::
+
+```python run
+from math import hypot
+
+POINT = (3.0, 2.0)  # cm
+DIRECTION = (0.6, 0.8)  # vecteur unitaire
+STEP = 1e-5  # cm
+
+
+def temperature(x, y):
+    return 80 - x**2 - 2 * y**2
+
+
+x, y = POINT
+grad_x = (temperature(x + STEP, y) - temperature(x - STEP, y)) / (2 * STEP)
+grad_y = (temperature(x, y + STEP) - temperature(x, y - STEP)) / (2 * STEP)
+directional = grad_x * DIRECTION[0] + grad_y * DIRECTION[1]
+print(f"T = {temperature(x, y):.0f} °C ; gradient ≈ ({grad_x:.3f} ; {grad_y:.3f}) ; norme {hypot(grad_x, grad_y):.3f}")
+print(f"dérivée dans la direction u : {directional:.3f} °C/cm")
+```
+
+![Les lignes de niveau de T(x, y) = 80 − x² − 2y² : 60, 70 et 77 °C, ellipses centrées sur l'origine ; au point (3 ; 2), T = 63 °C et le gradient (−6 ; −8) pointe vers le centre chaud](img/plusieurs-variables-gradient.svg)
+
+**Sur le graphe.**
+
+- **Ellipses bleues.** Les lignes d'égale température ; elles sont plus serrées dans la direction $y$, où $T$ varie deux fois plus vite.
+- **Point violet.** Le capteur, entre les lignes de 60 et 70 °C, à 63 °C.
+- **Flèche orange.** Le gradient, perpendiculaire à la ligne de niveau, pointe vers le centre chaud.
+- **Interprétation.** Se déplacer le long d'une ellipse ne change pas la température ; suivre la flèche la fait monter de 10 °C par cm.
+
+## Exercice 5 — Plaque à densité variable
+
+**Difficulté : 4/5**
+
+Une plaque composite rectangulaire de 2 m sur 1 m est renforcée vers un coin. Sa masse surfacique vaut $\rho(x, y) = 2 + x\,y$ (kg/m², $0 \le x \le 2$, $0 \le y \le 1$).
+
+1. Calculer sa masse $M = \displaystyle\iint_R \rho(x, y)\,\mathrm{d}A$.
+2. Calculer les coordonnées de son centre de gravité $x_G = \dfrac{1}{M}\displaystyle\iint_R x\,\rho\,\mathrm{d}A$ et $y_G = \dfrac{1}{M}\displaystyle\iint_R y\,\rho\,\mathrm{d}A$.
+3. Comparer au centre géométrique. Où faut-il placer le point de levage ?
+
+**Solution**
+
+1. **Masse.** On intègre en $y$, puis en $x$ :
+
+   $$M = \int_0^2 \left(2 + \frac{x}{2}\right)\mathrm{d}x = 4 + 1 = 5 \text{ kg}$$
+
+2. **Moments.**
+
+   $$\iint_R x\,\rho\,\mathrm{d}A = \int_0^2 \left(2x + \frac{x^2}{2}\right)\mathrm{d}x = 4 + \frac{4}{3} = \frac{16}{3}$$
+
+   $$\iint_R y\,\rho\,\mathrm{d}A = \int_0^2 \left(1 + \frac{x}{3}\right)\mathrm{d}x = 2 + \frac{2}{3} = \frac{8}{3}$$
+
+   D'où $x_G = 16/15 \approx 1{,}067$ m et $y_G = 8/15 \approx 0{,}533$ m.
+
+3. **Décalage.** Le centre géométrique est en $(1 \,; 0{,}5)$ : G est décalé de 6,7 cm en $x$ et de 3,3 cm en $y$, vers le coin renforcé. Le point de levage se place en G.
+
+::: demonstration
+
+**Données.** $R = [0 \,; 2] \times [0 \,; 1]$ ; $\rho(x, y) = 2 + x\,y$.
+
+**On cherche.** $M$, $x_G$ et $y_G$.
+
+**Raisonnement.** Démonstration directe : sur un rectangle, l'intégrale double se calcule par deux intégrales simples successives (théorème de Fubini).
+
+**Étape 1.** À $x$ fixé, $\displaystyle\int_0^1 (2 + x\,y)\,\mathrm{d}y = \left[2y + \frac{x\,y^2}{2}\right]_0^1 = 2 + \frac{x}{2}$. On intègre en $x$ :
+
+$$M = \left[2x + \frac{x^2}{4}\right]_0^2 = 4 + 1 = 5$$
+
+**Étape 2.** À $x$ fixé, $\displaystyle\int_0^1 x\,(2 + x\,y)\,\mathrm{d}y = 2x + \frac{x^2}{2}$. On intègre en $x$ :
+
+$$\iint_R x\,\rho\,\mathrm{d}A = \left[x^2 + \frac{x^3}{6}\right]_0^2 = 4 + \frac{8}{6} = \frac{16}{3}$$
+
+**Étape 3.** À $x$ fixé, $\displaystyle\int_0^1 y\,(2 + x\,y)\,\mathrm{d}y = \left[y^2 + \frac{x\,y^3}{3}\right]_0^1 = 1 + \frac{x}{3}$. On intègre en $x$ :
+
+$$\iint_R y\,\rho\,\mathrm{d}A = \left[x + \frac{x^2}{6}\right]_0^2 = 2 + \frac{4}{6} = \frac{8}{3}$$
+
+**Étape 4.** On divise par $M = 5$ :
+
+$$x_G = \frac{16}{15} \approx 1{,}067 \qquad y_G = \frac{8}{15} \approx 0{,}533$$
+
+**Conclusion.** La plaque pèse 5 kg et son centre de gravité est en $\left(\frac{16}{15} \,; \frac{8}{15}\right) \approx (1{,}07 \,; 0{,}53)$, décalé vers le coin le plus dense.
+
+:::
+
+```python run
+LENGTH, WIDTH = 2.0, 1.0  # m
+CELLS = 400  # par côté
+
+
+def density(x, y):
+    return 2 + x * y
+
+
+dx, dy = LENGTH / CELLS, WIDTH / CELLS
+mass = moment_x = moment_y = 0.0
+for i in range(CELLS):
+    x = (i + 0.5) * dx
+    for j in range(CELLS):
+        y = (j + 0.5) * dy
+        piece = density(x, y) * dx * dy
+        mass += piece
+        moment_x += x * piece
+        moment_y += y * piece
+print(f"M ≈ {mass:.4f} kg ; xG ≈ {moment_x / mass:.4f} m (16/15 = {16 / 15:.4f}) ;"
+      f" yG ≈ {moment_y / mass:.4f} m (8/15 = {8 / 15:.4f})")
+```
+
+![La plaque de 2 m × 1 m de densité ρ(x, y) = 2 + x y, avec les lignes ρ = 2,5, 3 et 3,5 ; le centre géométrique (1 ; 0,5) et le centre de gravité G ≈ (1,07 ; 0,53) ; masse 5 kg](img/plusieurs-variables-plaque.svg)
+
+**Sur le graphe.**
+
+- **Tirets orange.** Les lignes d'égale densité, des hyperboles $x\,y = \text{constante}$ : la plaque est plus dense vers le coin $(2 \,; 1)$.
+- **Point gris.** Le centre géométrique $(1 \,; 0{,}5)$, qui serait G pour une plaque homogène.
+- **Point violet.** G, décalé vers le coin dense.
+- **Interprétation.** Lever la plaque par son centre géométrique la ferait pencher : on lève en G.
+
+## Exercice 6 — Budget d'incertitude d'une masse volumique
+
+**Difficulté : 4/5**
 
 **Énoncé.** Pour vérifier la nuance d'un acier, on mesure la masse volumique d'une éprouvette cylindrique : $\rho = \dfrac{m}{V}$ avec $V = \dfrac{\pi D^2 L}{4}$. Les mesures et leurs incertitudes types sont :
 
@@ -677,6 +891,103 @@ print(f"avec uL = 0,02 mm : uρ ≈ {better_u:.3f}")
 ```
 
 
+## Exercice 7 — Tailler la poutre la plus résistante dans un tronc (exercice pivot : optimisation sous contrainte)
+
+**Difficulté : 5/5**
+
+Pour l'appentis de l'atelier, on taille une poutre de section rectangulaire $b \times h$ (largeur $b$, hauteur $h$, en mm) dans un tronc de diamètre $D = 300$ mm. Les coins du rectangle touchent l'écorce. La poutre travaille en flexion, et sa résistance est fixée par son module de flexion $W(b, h) = \dfrac{b\,h^2}{6}$.
+
+![Section rectangulaire b × h découpée dans un tronc de diamètre 300 mm : la diagonale du rectangle est un diamètre, donc b² + h² = 300² ; la poutre travaille en flexion, h vertical](img/plusieurs-variables-tronc.svg)
+
+1. Justifier la contrainte $b^2 + h^2 = 300^2$.
+2. En exprimant $h^2$ en fonction de $b$, trouver la section qui rend $W$ maximal. Donner $b$, $h$, le rapport $h/b$ et $W$.
+3. Vérifier qu'en ce point les gradients de $W$ et de $g(b, h) = b^2 + h^2$ sont colinéaires.
+4. Le bois admet une contrainte de 10 MPa. Quel moment fléchissant la poutre supporte-t-elle ? Comparer avec une section carrée.
+
+**Rappel.** Dans une poutre fléchie, la contrainte maximale vaut $\sigma_{\max} = \dfrac{\lvert M\rvert}{W}$, où $W$ est le module de flexion de la section ; pour un rectangle de hauteur $h$ placée dans le plan de flexion, $W = \dfrac{b\,h^2}{6}$ (voir le cours [Contraintes normales en flexion : choisir un profilé](../../resistance-des-materiaux/fil-2-flexion/contraintes-flexion.md)).
+
+**Solution**
+
+1. **Pythagore.** La diagonale du rectangle joint deux coins opposés sur le cercle en passant par le centre : c'est un diamètre. Elle mesure 300 mm, et le triangle formé avec $b$ et $h$ est rectangle.
+
+2. **Une seule variable.** $h^2 = 90\,000 - b^2$, donc $W(b) = \dfrac{b\,(90\,000 - b^2)}{6}$ pour $0 < b < 300$ :
+
+   $$W'(b) = \frac{90\,000 - 3b^2}{6}$$
+
+   $W'$ s'annule en $b = \sqrt{30\,000} \approx 173{,}2$ mm, positive avant, négative après : c'est un maximum. Alors $h = \sqrt{60\,000} \approx 244{,}9$ mm, $h/b = \sqrt{2} \approx 1{,}41$, et $W \approx 1{,}732 \times 10^6$ mm³.
+
+3. **Gradients.** $\overrightarrow{\mathrm{grad}}\,W = \left(\dfrac{h^2}{6} \,; \dfrac{b\,h}{3}\right) = (10\,000 \,; 14\,142)$ et $\overrightarrow{\mathrm{grad}}\,g = (2b \,; 2h) = (346{,}4 \,; 489{,}9)$. Le déterminant $10\,000 \times 489{,}9 - 14\,142 \times 346{,}4$ vaut 0 aux arrondis près : ils sont colinéaires.
+
+4. **Moment admissible.** $M = \sigma \times W = 10 \times 1{,}732 \times 10^6 \approx 17{,}3$ kN·m. Le carré de côté $300/\sqrt{2} \approx 212{,}1$ mm donne $W \approx 1{,}591 \times 10^6$ mm³, soit 15,9 kN·m : **la bonne section porte 8,9 % de plus**, dans le même tronc.
+
+::: demonstration
+
+**Données.** $D = 300$ mm ; $W(b, h) = \dfrac{b\,h^2}{6}$ ; contrainte admissible 10 MPa.
+
+**On cherche.** La contrainte entre $b$ et $h$, la section qui maximise $W$, la colinéarité des gradients, puis le moment admissible comparé à celui d'un carré.
+
+**Raisonnement.** Démonstration directe : la contrainte permet de n'avoir qu'une variable ; on étudie le signe de la dérivée, puis on interprète avec les gradients.
+
+**Étape 1.** Deux coins opposés du rectangle sont sur le cercle et symétriques par rapport au centre : la diagonale est un diamètre, de longueur 300. Le triangle formé par $b$, $h$ et cette diagonale est rectangle ; par le théorème de Pythagore, $b^2 + h^2 = 90\,000$.
+
+**Étape 2.** On remplace $h^2$ par $90\,000 - b^2$ : $W(b) = \dfrac{90\,000\,b - b^3}{6}$ sur $]0 \,; 300[$. On dérive :
+
+$$W'(b) = \frac{90\,000 - 3b^2}{6}$$
+
+$W'(b) > 0$ si $b^2 < 30\,000$ et $W'(b) < 0$ si $b^2 > 30\,000$ : $W$ croît puis décroît, avec un maximum en $b = \sqrt{30\,000} = 100\sqrt{3}$.
+
+**Étape 3.** Alors $h^2 = 60\,000$, $h = 100\sqrt{6}$ et $h/b = \sqrt{2}$. On calcule :
+
+$$W = \frac{100\sqrt{3} \times 60\,000}{6} = 10^6\sqrt{3} \approx 1{,}732 \times 10^6$$
+
+**Étape 4.** $\partial W / \partial b = h^2 / 6 = 10\,000$ et $\partial W / \partial h = b\,h / 3 = 10^4\sqrt{2}$ ; $\overrightarrow{\mathrm{grad}}\,g = (200\sqrt{3} \,; 200\sqrt{6})$. Le second vecteur vaut $\frac{\sqrt{3}}{50}$ fois le premier.
+
+En effet, $\frac{\sqrt{3}}{50} \times 10\,000 = 200\sqrt{3}$ et $\frac{\sqrt{3}}{50} \times 10^4\sqrt{2} = 200\sqrt{6}$. Les gradients sont colinéaires : la ligne de niveau de $W$ est tangente au cercle.
+
+**Étape 5.** De $\sigma_{\max} = \lvert M\rvert / W \le 10$, on tire $\lvert M\rvert \le 10\,W \approx 1{,}732 \times 10^7$ N·mm, soit 17,3 kN·m. Pour le carré, $b = h = 150\sqrt{2}$ :
+
+$$W_{\text{carré}} = \frac{(150\sqrt{2})^3}{6} \approx 1{,}591 \times 10^6$$
+
+Le rapport vaut $1{,}732 / 1{,}591 \approx 1{,}089$.
+
+**Conclusion.** La section la plus résistante mesure $100\sqrt{3} \times 100\sqrt{6} \approx 173 \times 245$ mm, avec $h = \sqrt{2}\,b$ ; elle porte 17,3 kN·m, soit 8,9 % de plus que la section carrée tirée du même tronc.
+
+:::
+
+```python run
+from math import sqrt
+
+DIAMETER = 300  # mm
+ALLOWED_STRESS = 10  # MPa
+SAMPLES = 30000
+NMM_PER_KNM = 1e6
+
+
+def modulus(width):
+    return width * (DIAMETER**2 - width**2) / 6
+
+
+best_width = max((DIAMETER * i / SAMPLES for i in range(1, SAMPLES)), key=modulus)
+best_height = sqrt(DIAMETER**2 - best_width**2)
+square_side = DIAMETER / sqrt(2)
+square_modulus = square_side**3 / 6
+print(f"b ≈ {best_width:.1f} mm ; h ≈ {best_height:.1f} mm ; h/b ≈ {best_height / best_width:.3f}")
+print(f"W ≈ {modulus(best_width):.4e} mm³ ; carré {square_modulus:.4e} mm³ ; gain {100 * (modulus(best_width) / square_modulus - 1):.1f} %")
+print(f"moment admissible : {ALLOWED_STRESS * modulus(best_width) / NMM_PER_KNM:.2f} kN·m ;"
+      f" carré : {ALLOWED_STRESS * square_modulus / NMM_PER_KNM:.2f} kN·m")
+```
+
+![Dans le plan (b ; h) en mm, le quart de cercle b² + h² = 300² des sections possibles et les lignes de niveau W = b h²/6 = 1,5, 1,732 et 2 millions de mm³ ; la ligne 1,732 million touche le cercle en (173,2 ; 244,9) ; le carré (212,1 ; 212,1) donne 1,591 million](img/plusieurs-variables-tronc-graphe.svg)
+
+**Sur le graphe.**
+
+- **Arc bleu.** Toutes les sections qu'on peut tirer du tronc.
+- **Courbe orange.** La ligne de niveau $W = 1{,}732 \times 10^6$ mm³ ; elle touche l'arc en un seul point, $(173{,}2 \,; 244{,}9)$.
+- **Tirets gris.** $W = 2 \times 10^6$ ne rencontre pas l'arc : impossible ; $W = 1{,}5 \times 10^6$ le coupe deux fois : pas optimal.
+- **Interprétation.** Au point de contact, les gradients de $W$ et de $b^2 + h^2$ sont parallèles : c'est la règle de l'optimum sous contrainte.
+
+**Décision : tailler la poutre à 173 × 245 mm (rapport $h/b = \sqrt{2}$), posée sur chant ; elle supporte 17,3 kN·m, contre 15,9 kN·m pour une section carrée.**
+
 # Ce qu'il faut retenir
 
 - Dérivée partielle : dériver selon une variable, les autres **gelées**.
@@ -697,11 +1008,14 @@ print(f"avec uL = 0,02 mm : uρ ≈ {better_u:.3f}")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Effet d'une seule variable | dérivée partielle, les autres gelées | Exercice 1 |
-| Estimer une petite variation | différentielle totale | Exercice 1 |
-| Propager des incertitudes | somme quadratique des contributions | Exercice 3 |
-| Savoir quelle mesure améliorer | parts de chaque contribution au carré | Exercice 3 |
-| Centre de gravité d'une section | $\frac{1}{A}\iint y\,\mathrm{d}A$, par bandes | Exercice 2 |
+| Effet d'une seule variable | dérivée partielle, les autres gelées | Exercices 1 et 2 |
+| Estimer une petite variation | différentielle totale | Exercices 1 et 2 |
+| Direction de plus forte montée | gradient ; dérivée dans la direction $\vec{u}$ : $\overrightarrow{\mathrm{grad}}\,f \cdot \vec{u}$ | Exercice 4 |
+| Propager des incertitudes | somme quadratique des contributions | Exercice 6 |
+| Savoir quelle mesure améliorer | parts de chaque contribution au carré | Exercice 6 |
+| Centre de gravité d'une section | $\frac{1}{A}\iint y\,\mathrm{d}A$, par bandes | Exercice 3 |
+| Masse et centre de gravité d'une plaque non homogène | $M = \iint \rho\,\mathrm{d}A$, $x_G = \frac{1}{M}\iint x\,\rho\,\mathrm{d}A$ | Exercice 5 |
+| Optimiser sous une contrainte | réduire à une variable ; gradients colinéaires à l'optimum | Exercice 7 |
 | Raideur d'une poutre | $I = \iint y^2\,\mathrm{d}A$ | Exemple travaillé |
 
 # Ressources et liens
