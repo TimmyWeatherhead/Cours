@@ -8,7 +8,7 @@ ordre: 6
 resume: Le contexte de fabrication AeroRive possède la gamme, l'AMDEC procédé, le plan de contrôle et les résultats des lots de supports aéronautiques. Le cours suit la pièce de la réception matière à l'emballage, puis transmet les exigences de format, d'identification et de flux au contexte d'intégration.
 ---
 
-> **Fil rouge 2 (analyse fonctionnelle technique)** · **Référentiel : norme française (NF) reprenant une norme européenne (EN), NF EN IEC 60812, reprise d'une norme de la Commission électrotechnique internationale (IEC), analyse des modes de défaillance et de leurs effets ; Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) ; Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, fiches du répertoire national des certifications professionnelles (RNCP) 39056 puis 42534)** · **Vient de** : [Des fonctions techniques à l'analyse des modes de défaillance, de leurs effets et de leur criticité (AMDEC)](vers-amdec.md) · **Sert à** : [Fiabilité](../../mathematiques/fil-4-statistiques/fiabilite.md), [Lean Six Sigma](../../management-de-projet/fil-3-qualite-lean/lean-six-sigma.md)
+> **Fil rouge 2 (analyse fonctionnelle technique)** · **Référentiel : norme française (NF) reprenant une norme européenne (EN), NF EN IEC 60812, reprise d'une norme de la Commission électrotechnique internationale (IEC), analyse des modes de défaillance et de leurs effets ; Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) ; Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, fiches du répertoire national des certifications professionnelles (RNCP) 39056 puis 42534)** · **Vient de** : [Des fonctions techniques à l'analyse des modes de défaillance, de leurs effets et de leur criticité (AMDEC)](vers-amdec.md) · **Sert à** : [AMDEC moyen neuf, chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md), [Fiabilité](../../mathematiques/fil-4-statistiques/fiabilite.md), [Lean Six Sigma](../../management-de-projet/fil-3-qualite-lean/lean-six-sigma.md)
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétences « Développer » et « Produire », ressources de conception, méthodes, qualité et production industrielle ; approfondissement : Diplôme d'ingénieur du Cnam, spécialité mécanique, parcours structure (CYC9403A, RNCP 39056 puis 42534), conception de systèmes mécaniques industriels complexes
 
@@ -37,7 +37,7 @@ Une AMDEC commence par un périmètre écrit. Sans cette limite, deux groupes an
 | AMDEC procédé | Les opérations qui fabriquent ou transforment le produit | Une opération peut-elle créer ou laisser passer un défaut ? |
 | AMDEC moyen | La machine ou l'équipement de production | Le moyen peut-il perdre sa fonction, arrêter la ligne ou produire une dérive ? |
 
-Ce cours étudie les opérations de fabrication du support. Prenons une perceuse qui perd sa position : cette dérive relève de l'AMDEC moyen. Le trou décalé qu'elle crée relève de l'AMDEC procédé.
+Ce cours étudie les opérations de fabrication du support. Prenons une perceuse qui perd sa position : cette dérive relève de l'[AMDEC moyen](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md). Le trou décalé qu'elle crée relève de l'AMDEC procédé.
 
 Si la position du trou rend la pièce impropre à sa fonction, l'[AMDEC produit](vers-amdec.md) la traite aussi. Les analyses communiquent leurs résultats, mais ne fusionnent pas leurs périmètres.
 
@@ -369,7 +369,7 @@ flowchart LR
 
 Le cours précédent [Des fonctions techniques à l'AMDEC](vers-amdec.md) étudie la cellule de palettisation conçue par Mécapont comme son produit. Ici, l'équipe étudie séparément le procédé qui usine et emballe les supports manipulés par cette cellule. Le lien entre les contextes passe par les formats de carton, l'identification, la traçabilité et les besoins de flux.
 
-Si une cause relève du moyen, la ligne est liée à l'AMDEC du moyen, qui analyse la machine. Les exigences et essais de la cellule restent liés au [cahier des charges fonctionnel](../fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md).
+Si une cause relève du moyen, la ligne est liée à l'[AMDEC du moyen](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md), qui analyse la machine. Les exigences et essais de la cellule restent liés au [cahier des charges fonctionnel](../fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md).
 
 Une fois les notes posées, l'AMDEC transmet des contrôles au plan de surveillance, des actions aux responsables, et des hypothèses à la revue des [risques](../../management-de-projet/fil-4-pilotage/risques.md). Les résultats des lots ramènent ensuite de nouvelles données à l'équipe.
 
@@ -383,7 +383,7 @@ Le contexte méthodes/production/qualité est la référence pour la gamme réel
 
 **Invariant.** Un résultat de mesure appartient au lot, à l'opération et au plan de contrôle appliqué.
 
-Un changement de plan, de matière ou de programme garde sa date d'effet : les enregistrements anciens ne sont pas recalculés comme s'ils venaient de la nouvelle version. Les événements de production alimentent la revue de procédé et, lorsqu'ils révèlent une cause liée au moyen, la revue du fil 3.
+Un changement de plan, de matière ou de programme garde sa date d'effet : les enregistrements anciens ne sont pas recalculés comme s'ils venaient de la nouvelle version. Les événements de production alimentent la revue de procédé et, lorsqu'ils révèlent une cause liée au moyen, la revue du [fil 3](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md).
 
 # Exemple travaillé
 
@@ -667,4 +667,5 @@ Trois actions sont chiffrées : verrouillage du programme, 6 k€ ; contrôle au
 - [AMDEC processus : méthode et exemple](https://qualitexpert-dz.com/amdec/methode-amdec-processus/)
 - [AMDEC et applications industrielles](https://www.info-industrielle.fr/aeronautique/amdec-applications/)
 - [AMDEC : exercices corrigés, source d'inspiration uniquement](https://lecoursgratuit.com/exercices-corriges-amdec-analyse-des-modes-de-defaillance-de-leurs-effets-et-de-leur-criticite/)
+- [AMDEC du moyen neuf, du chantier et de la réception — suite du fil rouge](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md)
 - [Lean Six Sigma](../../management-de-projet/fil-3-qualite-lean/lean-six-sigma.md)

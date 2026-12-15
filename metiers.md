@@ -72,7 +72,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - à venir : Sécurité des machines et marquage CE
 - cours : [AMDEC procédé](conception-industrielle/fil-2-analyse-technique/amdec-processus-fabrication.md)
 - à venir : Rentabilité d'un investissement (coût global, temps de retour, VAN)
-- à venir : Réception d'un équipement (FAT, SAT, qualification)
+- cours : [AMDEC du moyen neuf, chantier et réception](conception-industrielle/fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md)
 
 ## Fonction : Achats industriels
 

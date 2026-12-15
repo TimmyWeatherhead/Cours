@@ -7,7 +7,7 @@ ordre: 5
 resume: Dans le contexte de conception de la cellule d'AeroRive, chaque fonction technique peut se perdre, se dégrader ou se produire hors commande. L'AMDEC relie modes, causes, effets et détection, hiérarchise les actions et publie des risques et une configuration révisée vers l'intégration.
 ---
 
-> **Fil rouge 2 (analyse fonctionnelle technique)** · **Référentiel : normes françaises (NF) reprenant des normes européennes (EN), NF EN IEC 60812 (édition d'octobre 2018), reprise d'une norme de la Commission électrotechnique internationale (IEC)** · **Vient de** : [Le diagramme de blocs : flux et interfaces](diagramme-de-blocs.md) · **Sert à** : [AMDEC (analyse des modes de défaillance, de leurs effets et de leur criticité) procédé de fabrication](amdec-processus-fabrication.md), [Risques](../../management-de-projet/fil-4-pilotage/risques.md), [Fiabilité](../../mathematiques/fil-4-statistiques/fiabilite.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md)
+> **Fil rouge 2 (analyse fonctionnelle technique)** · **Référentiel : normes françaises (NF) reprenant des normes européennes (EN), NF EN IEC 60812 (édition d'octobre 2018), reprise d'une norme de la Commission électrotechnique internationale (IEC)** · **Vient de** : [Le diagramme de blocs : flux et interfaces](diagramme-de-blocs.md) · **Sert à** : [AMDEC (analyse des modes de défaillance, de leurs effets et de leur criticité) procédé de fabrication](amdec-processus-fabrication.md), [AMDEC moyen neuf, chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md), [Risques](../../management-de-projet/fil-4-pilotage/risques.md), [Fiabilité](../../mathematiques/fil-4-statistiques/fiabilite.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md)
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Développer », niveau 2 « Proposer des solutions dans un cas complexe » et niveau 3 « Proposer des solutions validées », composante essentielle « En validant chaque solution de façon pertinente » ; ressources R3.05, R4.05 et R5.05 « Ingénierie de construction mécanique » ; approfondissement : Diplôme d'ingénieur du Conservatoire national des arts et métiers (Cnam), spécialité mécanique, parcours structure (CYC9403A), inscrit au répertoire national des certifications professionnelles (RNCP) sous les fiches 39056 puis 42534, blocs de compétences BC02 (bloc « Concevoir, dimensionner et protyper [sic] des produits ou des systèmes mécaniques industriels complexes ») et BC04 (bloc « Installer, mettre en service, maintenir et faire évoluer techniquement les systèmes mécaniques industriels complexes ») ; référentiel du métier : NF EN IEC 60812
 
@@ -73,7 +73,7 @@ La même méthode s'applique à des objets différents. L'équipe fixe le périm
 
 - **AMDEC produit ou conception.** Elle porte sur le produit ou le système conçu. Dans ce cours, Mécapont conçoit la cellule d'AeroRive : le préhenseur tient-il le carton dans les conditions définies ?
 - **AMDEC procédé de fabrication.** Elle porte sur les opérations qui transforment le produit. Le cours lié étudie l'usinage, le contrôle, l'identification et l'emballage des supports aéronautiques d'AeroRive.
-- **AMDEC moyen ou machine.** Elle porte sur le moyen de production et ses fonctions, ses interfaces et ses défaillances. Le fil 3 suit l'acquisition, l'intégration et le chantier de la cellule neuve ; les analyses d'exploitation ou de maintenance gardent leur objectif et leur responsable propres.
+- **AMDEC moyen ou machine.** Elle porte sur le moyen de production et ses fonctions, ses interfaces et ses défaillances. Le [fil 3](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md) suit l'acquisition, l'intégration et le chantier de la cellule neuve ; les analyses d'exploitation ou de maintenance gardent leur objectif et leur responsable propres.
 
 La prise, le transfert et la dépose décrivent ici les conditions d'utilisation de la cellule et aident à chercher les défaillances de sa conception. Leur description ne transforme pas cette AMDEC produit en AMDEC du procédé qui fabrique les supports.
 
@@ -344,7 +344,7 @@ Dans le fil AeroRive, **Mécapont** fournit et conçoit la cellule de l'offre re
 
 **Entrées.** `CdCF approuvé`, `Offre retenue`, `Baseline d'interfaces`, critères des fonctions de service et conditions du procédé. **Sorties.** `Configuration de référence publiée`, risques techniques transmis au registre projet, essais de conception proposés et actions affectées à un responsable.
 
-**Invariant.** Une modification de préhenseur, de programme ou de protection crée une nouvelle révision de configuration et déclenche la revue des lignes et preuves affectées. Le cours AMDEC moyen du fil 3 utilise ces risques pour préparer l'intégration sur site ; il ne reprend pas la propriété de la conception du fournisseur.
+**Invariant.** Une modification de préhenseur, de programme ou de protection crée une nouvelle révision de configuration et déclenche la revue des lignes et preuves affectées. Le cours [AMDEC moyen du fil 3](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md) utilise ces risques pour préparer l'intégration sur site ; il ne reprend pas la propriété de la conception du fournisseur.
 
 # Exemple travaillé
 
@@ -983,7 +983,7 @@ Tenue de charge : demander un essai de prise et transfert pour l'enveloppe de ca
 
 **Étape 2.** L'essai contractuel répond au critère accepté par le client. Le fabricant maintient les documents et suit la procédure d'évaluation de conformité applicable au règlement (UE) 2023/1230 pour les machines concernées à partir du 20 janvier 2027. Une fiche FAT (essai de réception en usine) ou cette AMDEC ne remplace pas ces obligations.
 
-**Étape 3.** Confirmer les interfaces au lancement de la conception, les preuves attendues avant la réception usine et les prérequis du site avant la réception sur site. Le contexte d'intégration poursuit ensuite ce suivi.
+**Étape 3.** Confirmer les interfaces au lancement de la conception, les preuves attendues avant la réception usine et les prérequis du site avant la réception sur site. L'AMDEC du [moyen neuf, du chantier et de la réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md) poursuit ensuite ce suivi.
 
 **Conclusion.** Les risques du produit alimentent le CdCF, les essais et la revue d'intégration. Ils ne constituent pas une déclaration de conformité.
 :::
@@ -1046,3 +1046,4 @@ Tenue de charge : demander un essai de prise et transfert pour l'enveloppe de ca
 - [NF EN IEC 60812, analyse des modes de défaillance et de leurs effets, AMDE et AMDEC (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-iec-60812/failure-modes-and-effects-analysis-fmea-and-fmeca/fa190819/82106)
 - [Règlement (UE) 2023/1230 relatif aux machines — texte officiel EUR-Lex](https://eur-lex.europa.eu/eli/reg/2023/1230/en)
 - [AMDEC procédé de fabrication — suite du fil rouge](amdec-processus-fabrication.md)
+- [AMDEC du moyen neuf, du chantier et de la réception — suite du fil rouge](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md)
