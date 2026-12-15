@@ -94,7 +94,7 @@ La liste du moyen de palettisation réunit les pieuvres de toutes les situations
 | FC2 (contrainte) | Permettre au technicien de maintenance d'entretenir le poste. | technicien de maintenance |
 | FC3 (contrainte) | S'adapter au convoyeur amont de la ligne 3. | convoyeur à rouleaux de la ligne 3 |
 | FC4 (contrainte) | Utiliser l'énergie électrique 400 V triphasé. | réseau électrique de l'atelier |
-| FC5 (contrainte) | Résister à l'ambiance de l'atelier. | poussière d'emballage, 5 à 30 °C |
+| FC5 (contrainte) | Résister à l'ambiance de l'atelier. | poussières d'emballage, 5 à 30 °C |
 | FC6 (contrainte) | Protéger les personnes présentes autour du poste. | personnes autour du poste, exigences de sécurité des machines |
 | FC7 (contrainte) | S'implanter sur le sol existant de l'atelier. | sol de l'atelier |
 | FC8 (contrainte) | Accepter les deux formats de carton de la ligne 3. | carton actuel de 12 kg et futur carton de 8 kg |
@@ -218,9 +218,15 @@ Le groupe de travail qui note les comparaisons réunit les [parties prenantes](.
 
 ## Contexte borné DDD : exprimer et prioriser les fonctions
 
-Ce module reçoit `Milieu décrit`. Dans le contexte borné **Besoin et consultation**, il appartient au demandeur de nommer les services attendus et les contraintes, de garder leurs identifiants FP/FC, puis de documenter les arbitrages du tri croisé.
+Ce passage emprunte ses mots à une méthode venue de l'informatique : la conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*). Le cours d'informatique [Le langage omniprésent et les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) la présente.
 
-**Entrée.** `Milieu décrit`. **Sortie publiée.** L'événement `Fonctions de service priorisées`, qui porte les fonctions, leur justification, leur poids et les cas d'usage concernés. Le contexte des critères y ajoute mesure, niveau et flexibilité. L'invariant est qu'une fonction reste formulée du point de vue du service rendu, sans introduire en douce un robot, un capteur ou une autre solution.
+Un contexte borné est une partie du projet où chaque mot garde un seul sens. Un événement, lui, est un résultat qu'un module annonce au module suivant quand son travail est fini, comme un compte rendu qu'on transmet.
+
+Ce module reçoit l'événement `Milieu décrit`, publié par le cours précédent. Il appartient au contexte borné **Besoin et consultation**. Dans ce contexte, le demandeur nomme les services attendus et les contraintes. Il garde leurs codes FP et FC, puis il note les arbitrages du tri croisé.
+
+**Entrée.** `Milieu décrit`. **Sortie publiée.** L'événement `Fonctions de service priorisées`. Il porte les fonctions, leur justification, leur poids et les cas d'usage concernés. Le contexte des critères y ajoute ensuite le critère, le niveau et la flexibilité.
+
+L'invariant est la règle qui reste vraie d'un bout à l'autre du module. Ici, chaque fonction reste écrite du point de vue du service rendu. Elle ne glisse jamais un robot, un capteur ou une autre solution.
 
 # Exemple travaillé
 
@@ -715,5 +721,5 @@ print(f"Fonctions prioritaires : {', '.join(top)}, {top_weight:g} % du poids")
 - [Fonctions de service : fonctions principales et fonctions contraintes](https://www.youtube.com/results?search_query=fonctions+de+service+fonction+principale+fonction+contrainte)
 - [Tri croisé et hiérarchisation des fonctions](https://www.youtube.com/results?search_query=tri+crois%C3%A9+hi%C3%A9rarchisation+des+fonctions+analyse+fonctionnelle)
 - [Méthode APTE (application aux techniques d'entreprise), analyse fonctionnelle du besoin](https://www.youtube.com/results?search_query=m%C3%A9thode+APTE+analyse+fonctionnelle+du+besoin)
-- [NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
+- [NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel, Association française de normalisation (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
 - [NF EN 1325, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)

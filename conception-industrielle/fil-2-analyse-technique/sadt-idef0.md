@@ -170,7 +170,7 @@ $$Q_c = Q_p \times n_c + Q_r$$
 
 ## Règle 5 — Le temps alloué à chaque boîte
 
-Chaque boîte doit traiter sa matière d'œuvre au rythme de la ligne. Le **temps disponible par carton** $t_d$ se déduit du débit :
+Chaque boîte doit traiter sa matière d'œuvre au rythme de la ligne. Le **temps disponible par carton** $t_d$ se déduit du débit. Le Lean appelle ce rythme imposé par le client le [*takt time*](../../management-de-projet/fil-3-qualite-lean/lean.md) :
 
 $$t_d = \frac{3\,600}{Q_c}$$
 
@@ -231,9 +231,13 @@ Les flèches de sortie annoncent aussi la suite du fil. La flèche O2, cartons �
 
 ## Contexte borné DDD : décrire les activités et leurs flux
 
-Ce module reçoit l'`Architecture fonctionnelle candidate` et appartient au contexte borné **Conception de la cellule**. Le bureau d'études AeroRive tient le modèle des activités : entrées, sorties, contrôles et mécanismes de chaque boîte, avec les quantités et temps qui permettent de raisonner sur la capacité.
+La conception pilotée par le domaine (DDD, de l'anglais *Domain-Driven Design*) vient du logiciel. Elle découpe un projet en **contextes bornés** : dans chacun, un responsable tient un modèle, et chaque mot n'y a qu'un sens. Le cours [Le langage omniprésent et les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) présente cette notion, appelée aussi contexte délimité.
 
-**Entrée.** `Architecture fonctionnelle candidate`. **Sortie publiée.** `Décomposition d'activités équilibrée`, remise au diagramme de blocs pour préciser les flux physiques et les interfaces. L'invariant est qu'une décomposition conserve les entrées, sorties et contrôles de son parent ; toute différence doit être nommée comme une transformation, une information supplémentaire ou une frontière changée.
+Ce cours reçoit l'`Architecture fonctionnelle candidate` du [diagramme FAST](diagramme-fast.md) et appartient au contexte borné **Conception de la cellule**. Le bureau d'études d'AeroRive y tient le modèle des activités. Pour chaque boîte, il note les entrées, les sorties, les contrôles et les mécanismes, avec les quantités et les temps qui servent à vérifier la capacité.
+
+**Entrée.** `Architecture fonctionnelle candidate`. **Sortie publiée.** `Décomposition d'activités équilibrée`, remise au diagramme de blocs pour préciser les flux physiques et les interfaces.
+
+**Invariant.** Un invariant est une règle qui doit rester vraie à chaque révision. Ici, une décomposition conserve les entrées, les sorties et les contrôles de son parent : c'est la règle 4. Toute différence reçoit un nom : une transformation, une information supplémentaire ou une frontière changée.
 
 # Exemple travaillé
 

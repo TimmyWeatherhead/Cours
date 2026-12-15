@@ -158,7 +158,7 @@ On note $p$ la probabilité que le besoin disparaisse pendant une année. On sup
 
 $$P_n = (1 - p)^n$$
 
-L'événement « le besoin existe encore après $n$ années » est l'intersection de $n$ événements « le besoin survit à l'année $k$ », chacun de probabilité $1 - p$. Ces événements sont supposés indépendants, donc la probabilité de leur intersection est le produit de leurs probabilités ([mémento sur les probabilités, bibmath.net](https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=proba)).
+L'événement « le besoin existe encore après $n$ années » est l'intersection de $n$ événements « le besoin survit à l'année $k$ », chacun de probabilité $1 - p$. Ces événements sont supposés indépendants, donc la probabilité de leur intersection est le produit de leurs probabilités ([mémento sur les probabilités, bibmath.net](https://www.bibmath.net/formulaire/index.php?action=affiche&quoi=proba)). Le cours [Probabilités conditionnelles et loi binomiale](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) revient sur cette indépendance.
 
 On compare $P_n$, pour $n$ égal à la durée d'amortissement, à un **seuil de décision** fixé par l'entreprise. La disparition du besoin est un risque du projet, au sens du cours [Risques](../../management-de-projet/fil-4-pilotage/risques.md).
 
@@ -204,7 +204,9 @@ Côté projet, le besoin validé est la première pièce du [cycle en V](../../m
 
 ## Contexte borné DDD : qualifier le besoin
 
-Ce module appartient au contexte borné **Besoin et consultation**. Le responsable industrialisation d'AeroRive tient le modèle du besoin et de sa validation ; l'équipe consigne le problème observé, son bénéficiaire, les objets concernés, le résultat recherché et les hypothèses à confirmer.
+La conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*) découpe un projet en contextes bornés. Chacun a son vocabulaire et son responsable : voir le cours sur [le langage omniprésent et les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md). Ce module appartient au contexte borné **Besoin et consultation**.
+
+Le responsable industrialisation d'AeroRive tient le modèle du besoin et de sa validation. L'équipe consigne le problème observé, son bénéficiaire, les objets concernés, le résultat recherché et les hypothèses à confirmer.
 
 **Entrée.** Une demande de production, par exemple « il faut un robot ». **Sortie publiée.** L'événement `Besoin qualifié`, qui décrit la finalité sans verrouiller la technologie. L'invariant de passage est de pouvoir relier la demande à un problème documenté et à une autorité de décision. Le contexte du milieu extérieur reçoit ensuite cet événement pour inventorier les situations et interactions.
 
@@ -258,7 +260,8 @@ survival = (1 - YEARLY_LOSS) ** YEARS
 print(f"Cadence : {pallets_per_hour:.0f} palettes par heure")
 print(f"Masse par heure : {mass_per_hour} kg, par poste : {mass_per_shift} kg")
 print(f"Masse par opérateur et par poste : {mass_per_operator:.0f} kg")
-print(f"Probabilité que le besoin existe dans {YEARS} ans : {survival:.2f}")
+line = f"Probabilité que le besoin existe dans {YEARS} ans : {survival:.2f}"
+print(line.replace(".", ","))
 print("Besoin validé" if survival >= THRESHOLD else "Besoin à revoir")
 ```
 
@@ -406,13 +409,15 @@ $$P_6 = 0{,}9^6 \approx 0{,}531$$
 YEARLY_LOSS = 0.10
 YEARS = 6
 THRESHOLD = 0.60
+PERCENT = 100
 
 survival = (1 - YEARLY_LOSS) ** YEARS
 max_loss = 1 - THRESHOLD ** (1 / YEARS)
 
-print(f"P6 = {survival:.3f}")
+print(f"P6 = {survival:.3f}".replace(".", ","))
 print("Besoin validé" if survival >= THRESHOLD else "Besoin non validé")
-print(f"Probabilité annuelle maximale : {max_loss * 100:.1f} %")
+line = f"Probabilité annuelle maximale : {max_loss * PERCENT:.1f} %"
+print(line.replace(".", ","))
 ```
 
 ## Exercice 3 — Du « robot » au besoin validé (exercice pivot : décision)
@@ -505,9 +510,11 @@ survival = (1 - YEARLY_LOSS) ** YEARS
 decision = "besoin validé" if survival >= THRESHOLD else "besoin à revoir"
 
 print(f"Cadence : {pallets_per_hour:.0f} palettes par heure")
-print(f"Masse : {mass_per_hour} kg/h, soit {mass_per_operator:.0f} kg/h par opérateur")
-print(f"Rapport à la charge actuelle : {load_ratio:.2f}")
-print(f"P7 = {survival:.3f} -> {decision}")
+print(f"Masse : {mass_per_hour} kg/h, "
+      f"soit {mass_per_operator:.0f} kg/h par opérateur")
+line = f"Rapport à la charge actuelle : {load_ratio:.2f}"
+print(line.replace(".", ","))
+print(f"P7 = {survival:.3f} -> {decision}".replace(".", ","))
 ```
 
 # Ce qu'il faut retenir

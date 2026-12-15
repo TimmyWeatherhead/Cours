@@ -15,7 +15,7 @@ resume: Une fonction de service ne se vérifie que si elle porte des chiffres. O
 
 ## Le problème : une fonction sans chiffre ne se vérifie pas
 
-Le cours précédent a listé les treize fonctions du moyen de palettisation d'AeroRive. La première fonction principale (FP1) porte sur les palettes européennes (EUR). Elle s'écrit : « constituer des palettes EUR à partir des cartons de la ligne 3 ». Le tri croisé a donné un poids à six de ces fonctions.
+Le [cours précédent](fonctions-de-service.md) a listé les treize fonctions du moyen de palettisation d'AeroRive. La première fonction principale (FP1) porte sur les palettes européennes (EUR). Elle s'écrit : « constituer des palettes EUR à partir des cartons de la ligne 3 ». Le tri croisé a donné un poids à six de ces fonctions.
 
 Cette phrase ne dit pas combien de palettes sortent en une heure, ni quelle hauteur elles atteignent. Deux fournisseurs peuvent la lire de deux façons. À la réception, personne ne pourra dire si la machine livrée la remplit.
 
@@ -80,7 +80,7 @@ Pour chaque fonction, on se demande : « À quoi verra-t-on, à la réception, q
 
 ## Règle 2 — Fixer le niveau et sa limite d'acceptation
 
-Le niveau se déduit de la production, comme dans le premier cours du fil. Il dit aussi le sens de l'exigence : **minimum** (« au moins », pour une cadence) ou **maximum** (« au plus », pour une durée ou une surface).
+Le niveau se déduit de la production, comme dans le [premier cours du fil](besoin-bete-a-cornes.md). Il dit aussi le sens de l'exigence : **minimum** (« au moins », pour une cadence) ou **maximum** (« au plus », pour une durée ou une surface).
 
 La hauteur de la palette chargée en donne un exemple. Elle vaut la hauteur de la palette vide plus celle des couches de cartons :
 
@@ -249,11 +249,11 @@ La notation des offres sert lors de la consultation des fournisseurs, traitée d
 
 ## Contexte borné DDD : référentiel de critères
 
-Ce module reçoit `Fonctions de service priorisées`. Le demandeur reste propriétaire des critères, de leurs unités, valeurs, tolérances, flexibilités, poids et règles de notation.
+En conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*), un contexte borné a son propre vocabulaire et son responsable. Le cours sur [les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) détaille cette idée. Ce module reçoit `Fonctions de service priorisées`. Le demandeur reste propriétaire des critères, de leurs unités, valeurs, tolérances, flexibilités, poids et règles de notation.
 
-**Entrée.** `Fonctions de service priorisées`. **Sortie publiée.** `Critères d'acceptation définis` ; le CdCF approuvé consolide ensuite cette baseline et les réponses des offres.
+**Entrée.** `Fonctions de service priorisées`. **Sortie publiée.** `Critères d'acceptation définis`. Le [cahier des charges fonctionnel](cahier-des-charges-fonctionnel.md) (CdCF) approuvé rassemble ensuite cette référence et les réponses des offres.
 
-L'invariant est qu'une valeur attendue reste mesurable et liée à une fonction et à une révision du besoin. Toute flexibilité F0 doit être satisfaite ; si une exigence ne possède ni règle de décision ni méthode de vérification, elle demeure ouverte et ne peut pas être considérée comme validée.
+L'invariant est qu'une valeur attendue, comme la cadence au nouveau format, reste mesurable et liée à une fonction et à une révision du besoin. Toute exigence de classe F0 doit être satisfaite. Une exigence sans règle de décision ni méthode de vérification reste ouverte : on ne peut pas la considérer comme validée.
 
 # Exemple travaillé
 
@@ -312,7 +312,8 @@ LIMITS = [24, 78, 20, 4, 3]
 OFFER_P = [25, 76.5, 17, 3, 1.5]
 IS_MINIMUM = [True, False, False, False, False]
 NOTE_MAX = 4
-NOTE_GRID = [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]  # (upper bound of r, note), rule 5
+# (upper bound of r, note), rule 5
+NOTE_GRID = [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]
 
 
 def grade(value, level, limit, is_minimum):
@@ -328,14 +329,15 @@ def grade(value, level, limit, is_minimum):
 
 
 criteria = zip(OFFER_P, LEVELS, LIMITS, IS_MINIMUM)
-notes = [grade(value, level, limit, is_minimum) for value, level, limit, is_minimum in criteria]
+notes = [grade(*criterion) for criterion in criteria]
 print("Notes de l'offre P :", notes)
 if None in notes:
     print("Offre P éliminée : un critère F0 est manqué")
 else:
     global_note = sum(weight * note for weight, note in zip(WEIGHTS, notes))
     satisfaction = global_note / NOTE_MAX
-    print(f"Note globale N = {global_note:.2f} sur {NOTE_MAX}".replace(".", ","))
+    line = f"Note globale N = {global_note:.2f} sur {NOTE_MAX}"
+    print(line.replace(".", ","))
     print(f"Satisfaction S = {satisfaction:.2f}".replace(".", ","))
 ```
 
@@ -433,7 +435,8 @@ CRITERIA = [
 ]
 
 
-NOTE_GRID = [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]  # (upper bound of r, note), rule 5
+# (upper bound of r, note), rule 5
+NOTE_GRID = [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]
 PERCENT = 100
 
 
@@ -450,7 +453,8 @@ for name, value, level, limit in CRITERIA:
     ratio = (value - level) / (limit - level)
     status = "dans la limite" if ratio <= 1 else "hors limite"
     note = note_from_ratio(ratio)
-    line = f"{name} : e = {gap * PERCENT:.1f} %, r = {ratio:.2f}, {status}, note {note}"
+    line = (f"{name} : e = {gap * PERCENT:.1f} %, r = {ratio:.2f}, "
+            f"{status}, note {note}")
     print(line.replace(".", ","))
 ```
 
@@ -517,12 +521,15 @@ HEIGHT_LIMIT_MM = 1144
 FORMATS = [("format actuel", 5, 200), ("nouveau format", 6, 160)]
 
 for name, layers, carton_height in FORMATS:
-    height = PALLET_HEIGHT_MM + layers * carton_height + (layers - 1) * SHEET_THICKNESS_MM
+    sheets = layers - 1
+    height = (PALLET_HEIGHT_MM + layers * carton_height
+              + sheets * SHEET_THICKNESS_MM)
     margin = HEIGHT_LIMIT_MM - height
     if margin >= 0:
         print(f"{name} : H = {height} mm, marge {margin} mm, conforme")
     else:
-        print(f"{name} : H = {height} mm, dépassement {-margin} mm, hors limite F0")
+        print(f"{name} : H = {height} mm, dépassement {-margin} mm, "
+              "hors limite F0")
 ```
 
 ## Exercice 3 — Choisir entre deux offres (exercice pivot : décision)
@@ -640,7 +647,8 @@ OFFERS = {"A": [22, 73, 12, 2, 1], "B": [26, 76.5, 19, 5, 1.5]}
 NEGOTIATED_TRAINING_DAYS = 3
 TRAINING_INDEX = 3
 NOTE_MAX = 4
-NOTE_GRID = [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]  # (upper bound of r, note), rule 5
+# (upper bound of r, note), rule 5
+NOTE_GRID = [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]
 
 
 def grade(value, level, limit, is_minimum):
@@ -656,9 +664,9 @@ def grade(value, level, limit, is_minimum):
 
 
 def evaluate(values):
-    """Return the notes, the global note N and whether an F0 criterion is missed."""
+    """Return the notes, the global note N and whether an F0 is missed."""
     criteria = zip(values, LEVELS, LIMITS, IS_MINIMUM)
-    results = [grade(value, level, limit, is_minimum) for value, level, limit, is_minimum in criteria]
+    results = [grade(*criterion) for criterion in criteria]
     notes = [note for note, _ in results]
     eliminated = any(missed for _, missed in results)
     total = sum(weight * note for weight, note in zip(WEIGHTS, notes))
@@ -667,14 +675,19 @@ def evaluate(values):
 
 for name, values in OFFERS.items():
     notes, total, eliminated = evaluate(values)
-    verdict = "éliminée (critère F0 manqué)" if eliminated else f"S = {total / NOTE_MAX:.2f}"
-    print(f"Offre {name} : notes {notes}, N = {total:.2f}, {verdict}".replace(".", ","))
+    if eliminated:
+        verdict = "éliminée (critère F0 manqué)"
+    else:
+        verdict = f"S = {total / NOTE_MAX:.2f}"
+    line = f"Offre {name} : notes {notes}, N = {total:.2f}, {verdict}"
+    print(line.replace(".", ","))
 
 negotiated = list(OFFERS["B"])
 negotiated[TRAINING_INDEX] = NEGOTIATED_TRAINING_DAYS
 notes, total, _ = evaluate(negotiated)
 satisfaction = total / NOTE_MAX
-line = f"Offre B avec {NEGOTIATED_TRAINING_DAYS} jours de formation : notes {notes}, N = {total:.2f}, S = {satisfaction:.2f}"
+line = (f"Offre B avec {NEGOTIATED_TRAINING_DAYS} jours de formation : "
+        f"notes {notes}, N = {total:.2f}, S = {satisfaction:.2f}")
 print(line.replace(".", ","))
 ```
 

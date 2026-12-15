@@ -82,7 +82,7 @@ Pour chaque situation, on passe en revue sept familles d'éléments. Avec cette 
 | Matières | qu'est-ce que le produit reçoit ou rend ? | cartons, palettes EUR (palettes européennes) |
 | Autres équipements | quelle machine est en contact ? | convoyeur à rouleaux amont, transpalette électrique, filmeuse |
 | Énergies | qu'est-ce qui est disponible dans l'atelier ? | 400 V triphasé, air comprimé à 6 bar |
-| Ambiance | dans quel air le produit travaille-t-il ? | poussière d'emballage, 5 à 30 °C |
+| Ambiance | dans quel air le produit travaille-t-il ? | poussières d'emballage, 5 à 30 °C |
 | Sol | sur quoi le produit repose-t-il ? | dalle de l'atelier |
 | Exigences de sécurité | quelles règles protègent les personnes ? | exigences de sécurité des machines |
 
@@ -174,7 +174,7 @@ On obtient cette égalité en comptant deux fois les extrémités des traits.
 
 ::::
 
-Cette égalité contrôle le décompte. Le nombre total de fonctions de la situation vaut $N_F = N_{FP} + N_{FC}$.
+Cette égalité contrôle le décompte. Elle rappelle la somme des degrés d'un [graphe](../../mathematiques/fil-6-graphes-reseaux/graphes-modeles-relations.md), égale à deux fois le nombre d'arêtes. Le nombre total de fonctions de la situation vaut $N_F = N_{FP} + N_{FC}$.
 
 Une interaction se qualifie aussi par sa fréquence. À 30 palettes par heure, le temps disponible par palette vaut :
 
@@ -222,9 +222,15 @@ Le cours suivant, [Les fonctions de service et leur hiérarchie](fonctions-de-se
 
 ## Contexte borné DDD : décrire le milieu et les situations
 
-Ce module reçoit `Besoin qualifié` et appartient au contexte borné **Besoin et consultation**. Le groupe de travail d'AeroRive possède le modèle des situations de vie, des personnes, des matières, des machines, des énergies et des règles qui interagissent avec le système à concevoir.
+Ce passage emprunte ses mots à une méthode venue de l'informatique : la conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*). Le cours d'informatique [Le langage omniprésent et les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) la présente.
 
-**Entrée.** `Besoin qualifié`. **Sortie publiée.** L'événement `Milieu décrit`, accompagné de ses frontières, situations et interlocuteurs. Le contexte suivant transforme ces interactions en fonctions de service. L'invariant est qu'une relation importante du système avec l'extérieur reste visible dans au moins une situation ; une pieuvre ne choisit pas encore la solution technique.
+Un contexte borné est une partie du projet où chaque mot garde un seul sens. Un événement, lui, est un résultat qu'un module annonce au module suivant quand son travail est fini, comme un compte rendu qu'on transmet.
+
+Ce module reçoit l'événement `Besoin qualifié`, publié par le cours précédent. Il appartient au contexte borné **Besoin et consultation**. Le groupe de travail d'AeroRive y tient le modèle des situations de vie. Ce modèle décrit les personnes, les matières, les machines, les énergies et les règles en contact avec le système à concevoir.
+
+**Entrée.** `Besoin qualifié`. **Sortie publiée.** L'événement `Milieu décrit`, avec ses frontières, ses situations et ses interlocuteurs. Le contexte suivant transforme ces relations en fonctions de service.
+
+L'invariant est la règle qui reste vraie d'un bout à l'autre du module. Ici, chaque relation importante du système avec l'extérieur reste visible dans au moins une situation. Et une pieuvre ne choisit pas encore la solution technique.
 
 # Exemple travaillé
 
@@ -518,7 +524,7 @@ Chaque autre élément donne une fonction contrainte. Deux codes manquent : FC2 
 | FC1 (opérateur) | permettre à l'opérateur de conditionnement de conduire la palettisation |
 | FC3 (convoyeur amont) | s'adapter au convoyeur amont de la ligne 3 |
 | FC4 (énergie électrique) | utiliser l'énergie électrique 400 V triphasé |
-| FC5 (ambiance) | résister à l'ambiance de l'atelier : poussière d'emballage, 5 à 30 °C |
+| FC5 (ambiance) | résister à l'ambiance de l'atelier : poussières d'emballage, 5 à 30 °C |
 | FC6 (exigences de sécurité) | protéger les personnes présentes autour du poste |
 | FC7 (sol de l'atelier) | s'implanter sur le sol existant de l'atelier |
 | FC8 (cartons) | accepter les deux formats de carton de la ligne 3, 12 kg puis 8 kg |
