@@ -180,7 +180,66 @@ La règle sert d'**étalon** : elle donne le rapport hauteur/ombre (ici $\frac{1
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Calculer avec Thalès, prouver avec la réciproque
+## Exercice 1 — Une réduction dans un triangle
+
+**Difficulté : 1/5**
+
+Dans le triangle $ABC$, $AB = 12$ cm, $AC = 15$ cm et $BC = 9$ cm. Le point $M$ est sur $[AB]$ avec $AM = 4$ cm. La parallèle à $(BC)$ passant par $M$ coupe $[AC]$ en $N$. Calculer $AN$ et $MN$.
+
+**Solution**
+
+Les droites $(MN)$ et $(BC)$ sont parallèles : d'après le théorème de Thalès, le petit triangle $AMN$ est une réduction de $ABC$. Le rapport se lit sur le côté $[AB]$, où les deux longueurs sont connues :
+
+$$k = \frac{AM}{AB} = \frac{4}{12} = \frac{1}{3}$$
+
+On divise donc chaque côté par 3 : $AN = 15 \div 3 = 5$ cm et $MN = 9 \div 3 = 3$ cm.
+
+::: demonstration
+
+**Données.** Triangle $ABC$ : $AB = 12$, $AC = 15$, $BC = 9$ (en cm) ; $M \in [AB]$ avec $AM = 4$ ; $N \in [AC]$ avec $(MN) \parallel (BC)$.
+
+**On cherche.** Les longueurs $AN$ et $MN$.
+
+**Raisonnement.** Démonstration directe : les droites sont parallèles, on applique le théorème de Thalès.
+
+**Étape 1.** $M$ est sur $[AB]$, $N$ sur $[AC]$, et $(MN) \parallel (BC)$. D'après le théorème de Thalès, les trois rapports sont égaux :
+
+$$\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC}$$
+
+**Étape 2.** On calcule le rapport connu, puis on l'applique à chaque côté :
+
+$$\frac{AM}{AB} = \frac{4}{12} = \frac{1}{3}$$
+
+On divise chaque côté par 3 : $AN = 15 \div 3 = 5$ et $MN = 9 \div 3 = 3$.
+
+**Conclusion.** $AN = 5$ cm et $MN = 3$ cm.
+
+:::
+
+```python run
+from fractions import Fraction
+
+SIDE_AB = 12   # cm
+SIDE_AC = 15   # cm
+SIDE_BC = 9    # cm
+SIDE_AM = 4    # cm
+
+ratio = Fraction(SIDE_AM, SIDE_AB)
+print(f"k = AM / AB = {ratio}")
+print(f"AN = {SIDE_AC * ratio} cm ; MN = {SIDE_BC * ratio} cm")
+```
+
+![Exercice 1 : triangle ABC à l'échelle, AB = 12 cm, AC = 15 cm, BC = 9 cm ; M sur [AB] avec AM = 4 cm ; la parallèle à (BC) passant par M coupe [AC] en N ; rapport k = 4/12 = 1/3, donc AN = 5 cm et MN = 3 cm](img/thales-gabarit.svg)
+
+**Sur le graphe.**
+
+- **Petit triangle orange.** $AMN$ a la même forme que $ABC$, avec des côtés trois fois plus courts.
+- **Côtés parallèles.** $[MN]$ (3 cm) et $[BC]$ (9 cm) sont parallèles.
+- **Interprétation.** Un seul rapport, un tiers, relie tous les côtés du petit triangle à ceux du grand.
+
+## Exercice 2 — Calculer avec Thalès, prouver avec la réciproque
+
+**Difficulté : 2/5**
 
 Dans le triangle $ABC$, $AB = 7{,}5$ cm, $AC = 9$ cm et $BC = 6$ cm. Le point $M$ est sur $[AB]$ avec $AM = 3$ cm.
 
@@ -250,7 +309,9 @@ print(f"produits en croix : {AM * AC} et {AB * AN2} ; égaux : {AM * AC == AB * 
 - **Panneau 2.** $N'$ est à 1 mm de $N$ (3,5 cm au lieu de 3,6 cm), et pourtant $(MN')$ n'est plus parallèle : le zoom × 5 montre l'écart.
 - **Interprétation.** La réciproque détecte des écarts que l'œil ne voit presque pas.
 
-## Exercice 2 — Hauteur d'un câble de portique
+## Exercice 3 — Hauteur d'un câble de portique
+
+**Difficulté : 3/5**
 
 Un câble tendu part du sommet d'un portique, à 4 m de haut, et descend en ligne droite jusqu'à un chariot posé au sol, à 6 m du pied du portique.
 
@@ -318,7 +379,139 @@ print(f"h(3 m) = {h:.1f} m ; barrière à x = {x:.1f} m du pied")
 - **Points lus.** (3 m ; 2 m) et (4,5 m ; 1 m) sont sur cette droite.
 - **Interprétation.** Chacun forme avec le chariot un petit triangle semblable au grand.
 
-## Exercice 3 — Maquette d'un carter au 1:4 (exercice pivot : prototypage)
+## Exercice 4 — L'image d'une chambre noire
+
+**Difficulté : 3/5**
+
+Une chambre noire est une boîte percée d'un petit trou $O$. Les rayons lumineux passent par $O$ et dessinent sur l'écran, au fond de la boîte, une image renversée. Un opérateur de 1,8 m se tient à 6 m du trou. L'écran est parallèle à l'opérateur.
+
+1. L'écran est à 5 cm derrière le trou. Quelle est la hauteur de l'image ?
+2. On veut une image de 24 mm, la hauteur d'un capteur photo. À quelle distance du trou faut-il placer l'écran ?
+
+**Solution**
+
+Les deux rayons venus de la tête et des pieds se croisent en $O$ : c'est la configuration papillon du théorème de Thalès. L'image est une réduction de l'opérateur, de rapport $k = d / 6$, où $d$ est la distance de l'écran au trou.
+
+1. **Hauteur de l'image.** Avec $d = 0{,}05$ m, la hauteur de l'image vaut 15 mm :
+
+   $$\text{image} = 1{,}8 \times \frac{0{,}05}{6} = 0{,}015 \text{ m}$$
+
+2. **Position de l'écran.** Il faut $1{,}8 \times d / 6 = 0{,}024$, d'où $d = 0{,}08$ m : l'écran se place à 8 cm du trou.
+
+::: demonstration
+
+**Données.** Objet de 1,8 m à 6 m du trou $O$ ; écran parallèle à l'objet, à 0,05 m derrière $O$ ; image voulue : 0,024 m.
+
+**On cherche.** La hauteur de l'image, puis la distance de l'écran pour une image de 24 mm.
+
+**Raisonnement.** Démonstration directe : les deux rayons se coupent en $O$ et l'objet est parallèle à l'écran, on applique le théorème de Thalès dans la configuration papillon.
+
+**Étape 1.** Les rayons forment deux triangles de sommet commun $O$, aux côtés opposés parallèles. D'après le théorème de Thalès :
+
+$$\frac{\text{image}}{1{,}8} = \frac{d}{6}$$
+
+**Étape 2.** Avec $d = 0{,}05$ m, on multiplie par 1,8 :
+
+$$\text{image} = 1{,}8 \times \frac{0{,}05}{6} = 0{,}015 \text{ m}$$
+
+L'image mesure donc 15 mm.
+
+**Étape 3.** Pour une image de 0,024 m, on isole $d$ dans la même égalité :
+
+$$d = 6 \times \frac{0{,}024}{1{,}8} = 0{,}08 \text{ m}$$
+
+**Conclusion.** À 5 cm du trou, l'image mesure 15 mm ; pour une image de 24 mm, l'écran se place à 8 cm du trou.
+
+:::
+
+```python run
+OBJECT = 1.8          # m, height of the operator
+DISTANCE = 6.0        # m, operator to the pinhole
+SCREEN = 0.05         # m, pinhole to the screen
+SENSOR = 0.024        # m, wanted image height
+
+image = OBJECT * SCREEN / DISTANCE
+print(f"image : {image * 1000:.0f} mm")
+needed = DISTANCE * SENSOR / OBJECT
+print(f"écran pour {SENSOR * 1000:.0f} mm : {needed * 100:.0f} cm")
+```
+
+![Exercice 4 : chambre noire en configuration papillon, schéma (distances horizontales réduites) : objet de 1,8 m à 6 m du trou O ; écran à 5 cm derrière O ; image renversée de 15 mm ; pour une image de 24 mm, l'écran se place à 8 cm](img/thales-stenope.svg)
+
+**Sur le graphe.**
+
+- **Rayons orange.** Ils se croisent en $O$ : le haut de l'opérateur arrive en bas de l'écran.
+- **Côtés parallèles.** L'opérateur (1,8 m) et l'image (15 mm) sont parallèles, de part et d'autre de $O$.
+- **Distances.** Le rapport $0{,}05 / 6$ est celui des hauteurs, comme dans la configuration papillon.
+- **Interprétation.** Éloigner l'écran agrandit l'image : à 8 cm, elle remplit un capteur de 24 mm.
+
+## Exercice 5 — Remplir une trémie conique
+
+**Difficulté : 4/5**
+
+Une trémie de dosage est un cône, pointe en bas, de hauteur $H = 60$ cm et de volume 80 L. On la remplit de granulés jusqu'à 45 cm de hauteur, mesurés depuis la pointe. La surface du liquide est un disque parallèle à la base.
+
+1. Montrer que la partie remplie est une réduction du cône complet et donner son rapport $k$.
+2. Quel volume de granulés contient la trémie ?
+3. La paroi intérieure en contact avec les granulés doit être nettoyée. Quelle fraction de la paroi est concernée ?
+4. Le volume rempli vaut-il les trois quarts du volume total ?
+
+**Solution**
+
+1. **Réduction.** Le plan de la surface est parallèle à la base : il coupe le cône selon un petit cône de même sommet, réduction du grand de rapport $k = 45/60 = 0{,}75$.
+2. **Volume.** Les volumes sont multipliés par $k^3$ : $80 \times 0{,}75^3 = 33{,}75$ L.
+3. **Paroi.** Les aires sont multipliées par $k^2 = 0{,}5625$ : environ 56 % de la paroi.
+4. **Pas les trois quarts.** $33{,}75$ L ne font que 42 % de 80 L, loin de 75 % : il faut monter à $k \approx 0{,}794$, soit environ 47,6 cm, pour remplir la moitié.
+
+::: demonstration
+
+**Données.** Cône pointe en bas : $H = 60$ cm, volume 80 L ; granulés jusqu'à $h = 45$ cm depuis la pointe ; surface parallèle à la base.
+
+**On cherche.** Le rapport de réduction, le volume rempli, la fraction de paroi mouillée, et la comparaison avec les trois quarts.
+
+**Raisonnement.** Démonstration directe : la section parallèle à la base donne une réduction ; on applique les règles $k$, $k^2$ et $k^3$ du changement d'échelle.
+
+**Étape 1, la réduction.** Le plan de la surface est parallèle à la base. Dans toute coupe verticale passant par la pointe, le théorème de Thalès donne le même rapport entre le petit cône et le grand :
+
+$$k = \frac{h}{H} = \frac{45}{60} = 0{,}75$$
+
+**Étape 2, le volume.** Un volume est multiplié par $k^3$ :
+
+$$V = 80 \times 0{,}75^3 = 80 \times 0{,}421\,875 = 33{,}75 \text{ L}$$
+
+**Étape 3, la paroi.** Une aire est multipliée par $k^2$ : $0{,}75^2 = 0{,}5625$, soit environ 56 % de la paroi.
+
+**Étape 4, la comparaison.** Le rapport des volumes vaut $33{,}75 / 80 \approx 0{,}42$, et non 0,75. Pour la moitié du volume, il faut $k^3 = 0{,}5$, donc $k = \sqrt[3]{0{,}5} \approx 0{,}794$, soit $0{,}794 \times 60 \approx 47{,}6$ cm.
+
+**Conclusion.** La partie remplie est le cône réduit de rapport 0,75 ; elle contient 33,75 L, soit 42 % du volume, et touche environ 56 % de la paroi. Remplir aux trois quarts de la hauteur ne remplit pas les trois quarts du volume.
+
+:::
+
+```python run
+HEIGHT = 60.0      # cm, cone height
+VOLUME = 80.0      # L, full cone
+LEVEL = 45.0       # cm, filling height from the tip
+
+ratio = LEVEL / HEIGHT
+filled = VOLUME * ratio ** 3
+print(f"k = {ratio:.2f} ; volume rempli = {filled:.2f} L ({filled / VOLUME:.0%})".replace(".", ","))
+print(f"paroi mouillée : {ratio ** 2:.4f} de la paroi".replace(".", ","))
+half = 0.5 ** (1 / 3)
+print(f"demi-volume pour k = {half:.3f}, soit {half * HEIGHT:.1f} cm".replace(".", ","))
+```
+
+![Exercice 5 : fraction remplie d'un cône pointe en bas, en fonction du rapport k = h/H de la hauteur du liquide : surface mouillée k² (bleu) et volume k³ (orange) ; pour k = 3/4, k² = 0,5625 et k³ = 27/64 ≈ 0,42, soit 33,75 L sur 80 L ; pour un demi-volume, k ≈ 0,794](img/thales-cone.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La paroi mouillée suit $k^2$ : 0,5625 pour $k = 0{,}75$.
+- **Courbe orange.** Le volume suit $k^3$ : seulement 0,42 pour $k = 0{,}75$.
+- **Point vert.** La moitié du volume est atteinte vers $k \approx 0{,}794$.
+- **Interprétation.** Dans un cône pointe en bas, le volume se loge surtout en haut : une jauge graduée en hauteur ne se lit pas en volume.
+
+## Exercice 6 — Maquette d'un carter au 1:4
+
+**Difficulté : 4/5**
 
 **Énoncé.** Un carter de réducteur est d'abord imprimé en résine à l'échelle 1:4, pour vérifier le montage avant l'usinage du carter définitif en aluminium.
 
@@ -402,6 +595,101 @@ print(f"volume réel : {volume * k**3:.0f} cm³, masse alu : {volume * k**3 * 2.
 
 **Décision : la maquette sert à valider l'encombrement et le montage ; on prévoit un carter réel d'environ 8,6 kg (3 200 cm³ d'aluminium, plus les surépaisseurs d'usinage) et le calcul de résistance se fait sur les cotes réelles, jamais sur la maquette.**
 
+## Exercice 7 — Régler la hauteur d'un chevalet (exercice pivot : contrôle de montage)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un chevalet en A sert à poser des tubes à couper. Ses deux pieds $[SA]$ et $[SB]$ mesurent 1,3 m et sont articulés au sommet $S$, où l'on pose le tube. Au sol, les pieds sont écartés de $AB = 1$ m.
+
+Une entretoise horizontale $[MN]$ les relie, fixée à $SM = SN = 0{,}52$ m du sommet. Le plan demande une hauteur de 1 200 mm à ± 5 mm.
+
+![Exercice 7, le chevalet en A (schéma) : deux pieds SA et SB de 1,3 m articulés au sommet S, où l'on pose un tube ; pieds écartés de AB = 1 m au sol ; entretoise horizontale MN fixée à SM = SN = 0,52 m du sommet ; le plan demande une hauteur de 1 200 mm à ± 5 mm](img/thales-chevalet.svg)
+
+**Rappel.** Le [théorème de Pythagore](pythagore-controle-equerre.md) : dans un triangle rectangle, le carré de l'hypoténuse est la somme des carrés des deux autres côtés. Ici, la hauteur issue de $S$ coupe le chevalet en deux triangles rectangles, d'hypoténuse un pied de 1,3 m et de base la moitié de $AB$.
+
+1. Calculer la hauteur $h$ du chevalet. Respecte-t-elle le plan ?
+2. Avec le théorème de Thalès dans le triangle $SAB$, calculer la longueur de l'entretoise et sa hauteur au-dessus du sol.
+3. Au montage, l'entretoise livrée mesure 0,42 m, les trous des pieds restant à 0,52 m de $S$. Quel écartement $AB$ et quelle hauteur obtient-on ?
+4. Le chevalet est-il conforme ? Que faut-il faire ?
+
+**Solution**
+
+1. **Hauteur.** La hauteur partage le chevalet en deux triangles rectangles de côtés 0,5 m et $h$, d'hypoténuse 1,3 m : $h = \sqrt{1{,}3^2 - 0{,}5^2} = \sqrt{1{,}44} = 1{,}2$ m. C'est la cote du plan.
+2. **Entretoise.** $(MN)$ est horizontale comme $(AB)$, donc parallèle. Le rapport vaut $SM / SA = 0{,}52 / 1{,}3 = 0{,}4$, d'où $MN = 0{,}4 \times 1 = 0{,}4$ m. Elle est à $0{,}4 \times 1{,}2 = 0{,}48$ m sous $S$, soit à 0,72 m du sol.
+3. **Entretoise de 0,42 m.** Le rapport reste 0,4, donc $AB = 0{,}42 / 0{,}4 = 1{,}05$ m. La demi-base vaut 0,525 m, et $h = \sqrt{1{,}3^2 - 0{,}525^2} \approx 1{,}189$ m.
+4. **Non conforme.** Le chevalet perd environ 11 mm, plus que les 5 mm tolérés : il faut une entretoise de 400 mm.
+
+::: demonstration
+
+**Données.** $SA = SB = 1{,}3$ m ; $AB = 1$ m ; $SM = SN = 0{,}52$ m ; $(MN)$ horizontale ; entretoise livrée : 0,42 m ; tolérance : $1\,200 \pm 5$ mm.
+
+**On cherche.** La hauteur $h$, la longueur et la hauteur de l'entretoise, puis l'effet d'une entretoise de 0,42 m.
+
+**Raisonnement.** Démonstration directe : le théorème de Pythagore dans le demi-chevalet, puis le théorème de Thalès dans le triangle $SAB$ coupé par la parallèle $(MN)$.
+
+**Étape 1, la hauteur.** Le triangle $SAB$ est isocèle en $S$ : sa hauteur issue de $S$ tombe au milieu $H$ de $[AB]$, avec $AH = 0{,}5$ m. Le triangle $SHA$ est rectangle en $H$ ; d'après le théorème de Pythagore :
+
+$$SH^2 = SA^2 - AH^2 = 1{,}69 - 0{,}25 = 1{,}44$$
+
+On en déduit $h = SH = \sqrt{1{,}44} = 1{,}2$ m, la cote du plan.
+
+**Étape 2, le rapport de Thalès.** $M \in [SA]$, $N \in [SB]$, et $(MN) \parallel (AB)$, toutes deux horizontales. D'après le théorème de Thalès :
+
+$$\frac{SM}{SA} = \frac{MN}{AB} = \frac{0{,}52}{1{,}3} = 0{,}4$$
+
+**Étape 3, l'entretoise.** On multiplie par 0,4 : $MN = 0{,}4 \times 1 = 0{,}4$ m. La parallèle coupe aussi la hauteur au même rapport : $MN$ est à $0{,}4 \times 1{,}2 = 0{,}48$ m sous $S$, donc à $1{,}2 - 0{,}48 = 0{,}72$ m du sol.
+
+**Étape 4, l'entretoise de 0,42 m.** Les trous restent à 0,52 m de $S$, donc le rapport vaut toujours 0,4. Le théorème de Thalès donne le nouvel écartement :
+
+$$AB = \frac{MN}{0{,}4} = \frac{0{,}42}{0{,}4} = 1{,}05 \text{ m}$$
+
+La demi-base vaut 0,525 m ; on applique de nouveau le théorème de Pythagore :
+
+$$h^2 = 1{,}69 - 0{,}525^2 = 1{,}69 - 0{,}275\,625 = 1{,}414\,375$$
+
+On en déduit $h \approx 1{,}189\,3$ m, soit $1\,200 - 1\,189{,}3 \approx 10{,}7$ mm de moins.
+
+**Conclusion.** Avec l'entretoise de 0,4 m, le chevalet mesure exactement 1,2 m et l'entretoise passe à 0,72 m du sol. Avec 0,42 m, les pieds s'écartent à 1,05 m et le chevalet s'abaisse d'environ 11 mm : il sort de la tolérance de ± 5 mm.
+
+:::
+
+```python run
+from math import sqrt
+
+LEG = 1.3             # m, SA = SB
+BASE = 1.0            # m, AB on the plan
+HOLE = 0.52           # m, SM = SN
+DELIVERED = 0.42      # m, brace delivered
+TARGET = 1200         # mm, height on the plan
+TOLERANCE = 5         # mm
+
+
+def height(base):
+    return sqrt(LEG ** 2 - (base / 2) ** 2)
+
+
+ratio = HOLE / LEG
+nominal = height(BASE)
+print(f"h = {nominal:.3f} m ; rapport = {ratio:.2f} ; MN = {ratio * BASE:.2f} m".replace(".", ","))
+print(f"entretoise à {nominal * (1 - ratio):.2f} m du sol".replace(".", ","))
+spread = DELIVERED / ratio
+actual = height(spread)
+gap = TARGET - actual * 1000
+print(f"avec {DELIVERED} m : AB = {spread:.2f} m, h = {actual:.4f} m, écart = {gap:.1f} mm".replace(".", ","))
+print("conforme" if abs(gap) <= TOLERANCE else "non conforme")
+```
+
+![Exercice 7, résultats à l'échelle : avec AB = 1 m (bleu), hauteur h = √(1,3² − 0,5²) = 1,2 m, rapport SM/SA = 0,4, entretoise MN = 0,4 m à 0,72 m du sol ; avec une entretoise de 0,42 m (orange), les pieds s'écartent à AB = 1,05 m et la hauteur tombe à 1,189 m, 11 mm plus bas](img/thales-chevalet-graphe.svg)
+
+**Sur le graphe.**
+
+- **Chevalet bleu.** Pieds de 1,3 m, base de 1 m : la hauteur vaut 1,2 m, en tirets violets.
+- **Entretoise verte.** Elle mesure 0,4 m, réduction de rapport 0,4 de la base, à 0,72 m du sol.
+- **Contour orange.** Avec 0,42 m, la base passe à 1,05 m : les pieds s'ouvrent et le sommet descend.
+- **Interprétation.** 2 cm de trop sur l'entretoise donnent 5 cm d'écartement en plus et 11 mm de hauteur en moins.
+
+**Décision : le chevalet monté avec l'entretoise de 0,42 m est refusé (1 189 mm, hors de 1 200 ± 5 mm). On recoupe l'entretoise à 400 mm, ce qui rétablit 1 200 mm et place l'entretoise à 0,72 m du sol.**
+
 # Ce qu'il faut retenir
 
 - Si $(MN) \parallel (BC)$, un seul rapport $k$ relie les deux triangles :
@@ -420,10 +708,12 @@ print(f"volume réel : {volume * k**3:.0f} cm³, masse alu : {volume * k**3 * 2.
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Mesurer une hauteur inaccessible | étalon + rapport des ombres | Exemple travaillé |
-| Calculer une longueur dans des triangles emboîtés | $\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC}$ | Les formules |
-| Prouver que deux droites sont parallèles | réciproque : comparer les rapports | Exercice 1 |
-| Trouver une hauteur sur une droite inclinée | petit triangle semblable au grand | Exercice 2 |
-| Passer d'une maquette au réel | longueurs $\times k$, aires $\times k^2$, volumes $\times k^3$ | Exercice 3 |
+| Calculer une longueur dans des triangles emboîtés | $\frac{AM}{AB} = \frac{AN}{AC} = \frac{MN}{BC}$ | Exercice 1 |
+| Calculer dans la configuration papillon | mêmes rapports, de part et d'autre du point commun | Exercice 4 |
+| Prouver que deux droites sont parallèles | réciproque : comparer les rapports | Exercice 2 |
+| Trouver une hauteur sur une droite inclinée | petit triangle semblable au grand | Exercice 3 |
+| Passer d'une maquette au réel | longueurs $\times k$, aires $\times k^2$, volumes $\times k^3$ | Exercices 5 et 6 |
+| Contrôler une cote de montage | Thalès pour les pièces, Pythagore pour la hauteur | Exercice 7 |
 
 # Ressources et liens
 

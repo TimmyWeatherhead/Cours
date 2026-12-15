@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7, résultats à l&#x27;échelle : avec AB = 1 m (bleu), hauteur h = √(1,3² − 0,5²) = 1,2 m, rapport SM/SA = 0,4, entretoise MN = 0,4 m à 0,72 m du sol ; avec une entretoise de 0,42 m (orange), les pieds s&#x27;écartent à AB = 1,05 m et la hauteur tombe à 1,189 m, 11 mm plus bas</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="60.0" y1="380.0" x2="560.0" y2="380.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="60.0" y1="380.0" x2="50.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="74.0" y1="380.0" x2="64.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="88.0" y1="380.0" x2="78.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="102.0" y1="380.0" x2="92.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="116.0" y1="380.0" x2="106.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="130.0" y1="380.0" x2="120.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="144.0" y1="380.0" x2="134.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="158.0" y1="380.0" x2="148.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="172.0" y1="380.0" x2="162.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="186.0" y1="380.0" x2="176.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="200.0" y1="380.0" x2="190.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="214.0" y1="380.0" x2="204.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="228.0" y1="380.0" x2="218.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="242.0" y1="380.0" x2="232.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="256.0" y1="380.0" x2="246.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="270.0" y1="380.0" x2="260.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="284.0" y1="380.0" x2="274.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="298.0" y1="380.0" x2="288.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="312.0" y1="380.0" x2="302.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="326.0" y1="380.0" x2="316.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="340.0" y1="380.0" x2="330.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="354.0" y1="380.0" x2="344.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="368.0" y1="380.0" x2="358.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="382.0" y1="380.0" x2="372.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="396.0" y1="380.0" x2="386.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="410.0" y1="380.0" x2="400.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="424.0" y1="380.0" x2="414.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="438.0" y1="380.0" x2="428.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="452.0" y1="380.0" x2="442.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="466.0" y1="380.0" x2="456.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="480.0" y1="380.0" x2="470.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="494.0" y1="380.0" x2="484.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="508.0" y1="380.0" x2="498.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="522.0" y1="380.0" x2="512.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="536.0" y1="380.0" x2="526.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<line x1="550.0" y1="380.0" x2="540.0" y2="392.0" stroke="#6b7280" stroke-width="1.5"/>
+<polygon points="300.0,80.0 175.0,380.0 425.0,380.0" fill="#dbeafe" fill-opacity="0.5" stroke="#2563eb" stroke-width="1"/>
+<line x1="300.0" y1="80.0" x2="175.0" y2="380.0" stroke="#2563eb" stroke-width="6"/>
+<line x1="300.0" y1="80.0" x2="425.0" y2="380.0" stroke="#2563eb" stroke-width="6"/>
+<line x1="250.0" y1="200.0" x2="350.0" y2="200.0" stroke="#059669" stroke-width="5"/>
+<circle cx="300.0" cy="80.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="68.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">S</text>
+<circle cx="175.0" cy="380.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="167.0" y="400.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<circle cx="425.0" cy="380.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="433.0" y="400.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<circle cx="250.0" cy="200.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="238.0" y="204.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">M</text>
+<circle cx="350.0" cy="200.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="362.0" y="204.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">N</text>
+<rect x="240" y="65.99999999999994" width="120" height="10" fill="#9ca3af"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="74.0" font-size="13" fill="#1f2937" text-anchor="start">tube posé en S</text>
+<line x1="300.0" y1="80.0" x2="300.0" y2="380.0" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="308.0" y="260.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">h = 1,2 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="192.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">MN = 0,4 m</text>
+<line x1="175.0" y1="410.0" x2="425.0" y2="410.0" stroke="#1f2937" stroke-width="1.4" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="405.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">AB = 1 m</text>
+<line x1="300.0" y1="82.7" x2="168.8" y2="380.0" stroke="#ea580c" stroke-width="2"/>
+<line x1="300.0" y1="82.7" x2="431.2" y2="380.0" stroke="#ea580c" stroke-width="2"/>
+<line x1="247.5" y1="201.6" x2="352.5" y2="201.6" stroke="#059669" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="441.2" y="370.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">AB = 1,05 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="110.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">SM / SA = 0,52 / 1,3 = 0,4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="135.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">h = √(1,3² − 0,5²) = 1,2 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="160.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">MN = 0,4 × 1 = 0,4 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="185.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">MN à 0,72 m du sol</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="235.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">entretoise de 0,42 m :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="260.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">AB = 0,42 / 0,4 = 1,05 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="285.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">h ≈ 1,189 m : 11 mm plus bas</text>
+</svg>
