@@ -355,7 +355,77 @@ $$W_q = \frac{L_q}{\lambda} \approx \frac{0{,}152}{8} \approx 0{,}019 \text{ h} 
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Les trois zones de charge
+## Exercice 1 — La machine à mesurer
+
+**Difficulté : 1/5**
+
+**Énoncé.** Des pièces arrivent au hasard à une machine à mesurer tridimensionnelle (MMT), à raison de 4 par heure en moyenne. Une mesure dure en moyenne 12 minutes, au hasard elle aussi : on admet le modèle M/M/1.
+
+1. Calculer $\mu$, puis l'occupation $\rho$ de la machine.
+2. Calculer le nombre moyen de pièces en attente $L_q$, le temps d'attente $W_q$ et le temps passé au poste $W$.
+
+**Solution**
+
+1. **L'occupation.** Une mesure de 12 minutes donne $\mu = 60 / 12 = 5$ pièces par heure ; $\rho = 4 / 5 = 0{,}8$. La machine mesure 48 minutes par heure.
+2. **L'attente.** $L_q = 0{,}8^2 / (1 - 0{,}8) = 0{,}64 / 0{,}2 = 3{,}2$ pièces ; $W_q = 0{,}8 / (5 - 4) = 0{,}8$ h, soit 48 minutes ; $W = 1 / (5 - 4) = 1$ h.
+
+::: demonstration
+
+**Données.** $\lambda = 4$ pièces par heure ; durée moyenne d'une mesure 12 min ; file M/M/1.
+
+**On cherche.** $\rho$, $L_q$, $W_q$ et $W$.
+
+**Raisonnement.** Démonstration directe : on convertit la durée de mesure en cadence, puis on applique les formules de la file M/M/1.
+
+**Étape 1, la cadence de service.** Une mesure dure 12 min, soit 12/60 h :
+
+$$\mu = \frac{60}{12} = 5$$
+
+**Étape 2, l'occupation.**
+
+$$\rho = \frac{\lambda}{\mu} = \frac{4}{5} = 0{,}8$$
+
+**Étape 3, la file.**
+
+$$L_q = \frac{\rho^2}{1 - \rho} = \frac{0{,}64}{0{,}2} = 3{,}2$$
+
+**Étape 4, les temps.**
+
+$$W_q = \frac{\rho}{\mu - \lambda} = \frac{0{,}8}{1} = 0{,}8 \qquad W = \frac{1}{\mu - \lambda} = 1$$
+
+La loi de Little le confirme : $\lambda \, W_q = 4 \times 0{,}8 = 3{,}2 = L_q$.
+
+**Conclusion.** La MMT est occupée à 80 % ; 3,2 pièces attendent en moyenne, 48 minutes chacune, et une pièce passe 1 heure au poste.
+
+:::
+
+```python run
+ARRIVALS = 4             # pièces par heure
+MEASURE_MINUTES = 12     # durée moyenne d'une mesure
+MINUTES_PER_HOUR = 60
+
+service = MINUTES_PER_HOUR / MEASURE_MINUTES
+load = ARRIVALS / service
+queue = load ** 2 / (1 - load)
+wait = load / (service - ARRIVALS)
+stay = 1 / (service - ARRIVALS)
+print(f"μ = {service:g} par heure, ρ = {load:g}".replace(".", ","))
+print(f"Lq = {queue:.1f} pièces".replace(".", ","))
+print(f"Wq = {wait:g} h = {wait * MINUTES_PER_HOUR:g} min, W = {stay:g} h".replace(".", ","))
+```
+
+![Exercice 1 : machine à mesurer, arrivées λ = 4 par heure, mesure de 12 minutes, μ = 5 par heure ; occupation ρ = 0,8 ; file Lq = 3,2 pièces ; attente Wq = 0,8 h = 48 min ; temps au poste W = 1 h](img/fa-mmt.svg)
+
+**Sur le graphe.**
+
+- **Carrés orange.** La file : 3,2 pièces en moyenne, d'où trois carrés pleins et un pâle.
+- **Cercle violet.** La MMT, occupée 80 % du temps.
+- **Flèche verte.** Le temps au poste, 1 h : 48 min d'attente plus 12 min de mesure.
+- **Interprétation.** La mesure ne dure que 12 minutes, mais la pièce reste une heure au poste : l'attente pèse quatre fois plus que le travail.
+
+## Exercice 2 — Les trois zones de charge
+
+**Difficulté : 2/5**
 
 Un poste traite $\mu = 12$ pièces par heure. Les arrivées valent $\lambda = 6$, puis 9, puis 11 pièces par heure. Calculer $\rho$, $W_q$ et $L_q$ dans les trois cas, puis comparer.
 
@@ -430,7 +500,7 @@ for arrival_rate in (6, 9, 11):
           f"Wq = {wait_minutes:.0f} min, Lq = {queue_length:.2f}")
 ```
 
-![Exercice 1 : attente Wq selon λ pour un poste à 12 pièces par heure ; 5 minutes à λ = 6, 15 minutes à λ = 9, 55 minutes à λ = 11, la courbe part à l'infini à λ = 12](img/fa-graphe-ex1.svg)
+![Exercice 2 : attente Wq selon λ pour un poste à 12 pièces par heure ; 5 minutes à λ = 6, 15 minutes à λ = 9, 55 minutes à λ = 11, la courbe part à l'infini à λ = 12](img/fa-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -439,7 +509,9 @@ for arrival_rate in (6, 9, 11):
 - **Droite rouge en tirets.** $\lambda = \mu = 12$ : l'attente y devient infinie.
 - **Interprétation.** Plus on s'approche de la droite, plus chaque pièce de plus coûte cher en attente.
 
-## Exercice 2 — Former le contrôleur, et quand
+## Exercice 3 — Former le contrôleur, et quand
+
+**Difficulté : 3/5**
 
 Reprendre le poste actuel : $\lambda = 8$ et $\mu = 10$ pièces par heure. Une pièce qui attend retarde l'assemblage ; on estime ce retard à 25 € par pièce en file et par heure. Une formation porterait $\mu$ à 12 par heure, pour un coût de 5 € par heure de travail.
 
@@ -534,7 +606,7 @@ for arrival_rate in (8, 9.5):
           f"avec {cost_with:.0f} €/h, écart {saving:.0f} €/h")
 ```
 
-![Exercice 2 : coût horaire de l'attente, 25 € par pièce en file et par heure, selon la cadence d'arrivée ; sans formation (μ = 10) 80 € à 8 par heure et ≈ 451 € à 9,5 ; avec formation (μ = 12) ≈ 33 € à 8 et ≈ 75 € à 9,5](img/fa-graphe-ex2.svg)
+![Exercice 3 : coût horaire de l'attente, 25 € par pièce en file et par heure, selon la cadence d'arrivée ; sans formation (μ = 10) 80 € à 8 par heure et ≈ 451 € à 9,5 ; avec formation (μ = 12) ≈ 33 € à 8 et ≈ 75 € à 9,5](img/fa-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -542,7 +614,172 @@ for arrival_rate in (8, 9.5):
 - **À $\lambda = 9{,}5$.** La courbe rouge, presque verticale, est à ≈ 451 € ; la verte n'est qu'à ≈ 75 €.
 - **Interprétation.** L'écart passe de ≈ 47 € à ≈ 376 € par heure : la formation vaut d'autant plus que la charge monte.
 
-## Exercice 3 — Le goulot de la ligne (exercice pivot : gestion de production)
+## Exercice 4 — Jusqu'à quelle cadence l'attente reste-t-elle courte ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un poste d'ébavurage traite en moyenne 12 pièces par heure (file M/M/1). Le chef d'atelier veut qu'une pièce n'attende pas plus de 10 minutes en moyenne avant d'être prise en charge.
+
+1. Exprimer l'attente $W_q$ en fonction de $\lambda$, puis écrire la condition $W_q \leq 10$ min.
+2. Résoudre cette inéquation : quelle cadence d'arrivée maximale le poste accepte-t-il ?
+3. À cette cadence, combien de pièces attendent en moyenne ?
+
+**Solution**
+
+1. **L'attente.** Avec $\rho = \lambda / 12$, $W_q = \rho / (12 - \lambda) = \lambda / (12(12 - \lambda))$ heure. La condition s'écrit $\lambda / (12(12 - \lambda)) \leq 1/6$, avec $\lambda < 12$.
+2. **La cadence maximale.** On multiplie par $12(12 - \lambda)$, positif : $6\lambda \leq 144 - 12\lambda$, soit $\lambda \leq 8$ pièces par heure.
+3. **La file.** Par la loi de Little, $L_q = \lambda \, W_q = 8 \times 1/6 \approx 1{,}33$ pièce.
+
+::: demonstration
+
+**Données.** $\mu = 12$ pièces par heure ; attente maximale $W_q = 10$ min $= 1/6$ h ; file M/M/1, donc $\lambda < \mu$.
+
+**On cherche.** La plus grande cadence $\lambda$ pour laquelle $W_q \leq 1/6$ h.
+
+**Raisonnement.** Démonstration directe : on écrit $W_q$ en fonction de $\lambda$, puis on résout l'inéquation en multipliant par un nombre positif, ce qui garde le sens.
+
+**Étape 1, l'attente en fonction de $\lambda$.**
+
+$$W_q = \frac{\rho}{\mu - \lambda} = \frac{\lambda}{12 \, (12 - \lambda)}$$
+
+**Étape 2, l'inéquation.** Pour $0 \leq \lambda < 12$, on veut :
+
+$$\frac{\lambda}{12 \, (12 - \lambda)} \leq \frac{1}{6}$$
+
+On multiplie les deux membres par $12(12 - \lambda) > 0$ :
+
+$$\lambda \leq 2 \, (12 - \lambda)$$
+
+On développe et on regroupe les termes en $\lambda$ :
+
+$$3\lambda \leq 24 \qquad \lambda \leq 8$$
+
+**Étape 3, la vérification.** À $\lambda = 8$, $\rho = 8/12 \approx 0{,}67$ et :
+
+$$W_q = \frac{8}{12 \times 4} = \frac{1}{6} \text{ h} = 10 \text{ min}$$
+
+**Étape 4, la file.** La loi de Little donne :
+
+$$L_q = \lambda \, W_q = 8 \times \frac{1}{6} \approx 1{,}33$$
+
+**Conclusion.** Le poste accepte au plus 8 pièces par heure, soit une occupation d'environ 67 % ; il y a alors 1,33 pièce en attente en moyenne.
+
+:::
+
+```python run
+from fractions import Fraction
+
+SERVICE = 12                      # pièces par heure
+MAX_WAIT = Fraction(10, 60)       # 10 minutes, en heure
+MINUTES_PER_HOUR = 60
+
+
+def wait(arrivals):
+    return Fraction(arrivals, SERVICE * (SERVICE - arrivals))
+
+
+# Wq croît avec λ : on cherche la plus grande cadence entière qui respecte la limite
+best = max(a for a in range(SERVICE) if wait(a) <= MAX_WAIT)
+print(f"cadence maximale : {best} pièces par heure")
+print(f"Wq = {wait(best) * MINUTES_PER_HOUR} min, ρ ≈ {best / SERVICE:.2f}".replace(".", ","))
+print(f"Lq = λ × Wq ≈ {float(best * wait(best)):.2f} pièce".replace(".", ","))
+print(f"à 9 par heure : Wq = {wait(9) * MINUTES_PER_HOUR} min")
+```
+
+![Exercice 4 : attente Wq en minutes selon la cadence λ pour un poste à μ = 12 par heure ; l'attente vaut 10 minutes pour λ = 8, où ρ ≈ 0,67 et Lq ≈ 1,33 ; au-delà, elle dépasse la limite de 10 minutes](img/fa-cadence-max.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** L'attente monte doucement, puis s'envole quand $\lambda$ approche 12.
+- **Point vert.** La courbe coupe la limite de 10 minutes en $\lambda = 8$.
+- **Zone rouge.** Au-delà de 8 pièces par heure, l'attente dépasse la limite : 15 minutes dès 9 pièces par heure.
+- **Interprétation.** Pour une attente courte, le poste doit garder une marge d'un tiers de sa capacité.
+
+## Exercice 5 — Une machine rapide ou deux machines lentes ?
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un poste de marquage laser reçoit en moyenne 9 pièces par heure. Pour le même prix, on peut installer :
+
+- **A.** une machine rapide, qui marque 12 pièces par heure (file M/M/1) ;
+- **B.** deux machines lentes, qui marquent chacune 6 pièces par heure, devant une file commune (file M/M/2).
+
+1. Calculer l'occupation, la file $L_q$ et l'attente $W_q$ pour A, puis pour B.
+2. Calculer le temps passé au poste $W$, marquage compris, dans les deux cas.
+3. Laquelle des deux solutions livre les pièces le plus vite ? Laquelle a la plus petite file ?
+
+**Solution**
+
+1. **La file.** Pour A, $\rho = 9/12 = 0{,}75$, $L_q = 0{,}5625 / 0{,}25 = 2{,}25$ pièces et $W_q = 2{,}25 / 9 = 0{,}25$ h, soit 15 min. Pour B, $\rho = 9 / (2 \times 6) = 0{,}75$, $L_q = 2 \times 0{,}421875 / 0{,}4375 \approx 1{,}93$ pièce et $W_q \approx 0{,}214$ h, soit environ 12,9 min.
+2. **Le temps au poste.** Un marquage dure 5 min sur A et 10 min sur B. A : $W = 15 + 5 = 20$ min. B : $W \approx 12{,}9 + 10 = 22{,}9$ min.
+3. **Le bilan.** B a la file la plus courte, mais A livre les pièces le plus vite : la machine rapide gagne 5 minutes de marquage, plus que les 2,1 minutes d'attente qu'elle perd.
+
+::: demonstration
+
+**Données.** $\lambda = 9$ pièces par heure ; A : un serveur, $\mu = 12$ ; B : deux serveurs, $\mu = 6$ chacun.
+
+**On cherche.** $L_q$, $W_q$ et $W$ pour A et pour B.
+
+**Raisonnement.** Démonstration directe : on applique la formule M/M/1 à A et la formule M/M/2 admise dans le cours à B, puis la loi de Little ; le temps au poste ajoute la durée moyenne du service, $1/\mu$.
+
+**Étape 1, la machine rapide.**
+
+$$\rho = \frac{9}{12} = 0{,}75 \qquad L_q = \frac{0{,}75^2}{1 - 0{,}75} = \frac{0{,}5625}{0{,}25} = 2{,}25$$
+
+La loi de Little donne l'attente, puis on ajoute le marquage, de durée $1/12$ h :
+
+$$W_q = \frac{2{,}25}{9} = 0{,}25 \text{ h} \qquad W = 0{,}25 + \frac{1}{12} \approx 0{,}333 \text{ h} = 20 \text{ min}$$
+
+**Étape 2, les deux machines lentes.** Chaque machine reçoit la moitié du flux :
+
+$$\rho = \frac{9}{2 \times 6} = 0{,}75 \qquad L_q = \frac{2 \times 0{,}75^3}{1 - 0{,}75^2} = \frac{0{,}84375}{0{,}4375} \approx 1{,}929$$
+
+On en déduit l'attente, puis on ajoute le marquage, de durée $1/6$ h :
+
+$$W_q = \frac{1{,}929}{9} \approx 0{,}214 \text{ h} \qquad W \approx 0{,}214 + \frac{1}{6} \approx 0{,}381 \text{ h} \approx 22{,}9 \text{ min}$$
+
+**Étape 3, la comparaison.** B attend $15 - 12{,}9 = 2{,}1$ min de moins, mais marque $10 - 5 = 5$ min de plus.
+
+**Conclusion.** Les deux solutions ont la même occupation, 0,75. B a moins de pièces en file (1,93 contre 2,25), mais A rend chaque pièce en 20 minutes contre 22,9 : à prix égal, la machine rapide livre plus vite.
+
+:::
+
+```python run
+ARRIVALS = 9             # pièces par heure
+FAST = 12                # cadence de la machine rapide
+SLOW = 6                 # cadence de chaque machine lente
+MINUTES_PER_HOUR = 60
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+# A : une machine (M/M/1)
+load_a = ARRIVALS / FAST
+queue_a = load_a ** 2 / (1 - load_a)
+# B : deux machines et une file commune (M/M/2, formule admise)
+load_b = ARRIVALS / (2 * SLOW)
+queue_b = 2 * load_b ** 3 / (1 - load_b ** 2)
+
+for name, load, queue, service in (("A", load_a, queue_a, FAST), ("B", load_b, queue_b, SLOW)):
+    wait = queue / ARRIVALS * MINUTES_PER_HOUR
+    stay = wait + MINUTES_PER_HOUR / service
+    print(f"{name} : ρ = {fr(load)}, Lq = {fr(queue)}, Wq = {fr(wait, 1)} min, W = {fr(stay, 1)} min")
+```
+
+![Exercice 5 : λ = 9 par heure ; A, une machine à μ = 12 : Lq = 2,25, Wq = 15 min, W = 20 min ; B, deux machines à μ = 6 : Lq ≈ 1,93, Wq ≈ 12,9 min, W ≈ 22,9 min](img/fa-un-ou-deux.svg)
+
+**Sur le graphe.**
+
+- **Barres de gauche.** B garde moins de pièces en file : 1,93 contre 2,25.
+- **Barres du milieu.** B fait aussi moins attendre : 12,9 minutes contre 15.
+- **Barres de droite.** Le classement s'inverse pour le temps au poste : 22,9 minutes pour B contre 20 pour A.
+- **Interprétation.** Deux machines lentes partagent mieux les rafales, une machine rapide travaille plus vite chaque pièce ; ici la vitesse l'emporte. Deux machines gardent tout de même le poste ouvert si l'une tombe en panne.
+
+## Exercice 6 — Le goulot de la ligne
+
+**Difficulté : 4/5**
 
 Une ligne enchaîne trois postes : détourage ($\mu = 15$ pièces par heure), perçage ($\mu = 10$) et contrôle ($\mu = 12$). Il entre $\lambda = 8$ pièces par heure. On admet que chaque poste se comporte comme une file M/M/1 qui reçoit les mêmes 8 pièces par heure.
 
@@ -639,7 +876,7 @@ service_rates["perçage"] = 12
 print(f"perçage à 12/h : {crossing_time(service_rates):.0f} min")
 ```
 
-![Exercice 3 : à gauche, occupation de chaque poste, détourage ≈ 0,53, perçage 0,8, contrôle ≈ 0,67 ; à droite, pièces en attente, ≈ 0,6, 3,2 et ≈ 1,3 ; tirets verts : le perçage passé à 12 par heure descend à ρ ≈ 0,67 et Lq ≈ 1,3 ; traversée de la ligne : ≈ 54 minutes, puis ≈ 39 minutes](img/fa-graphe-ex3.svg)
+![Exercice 6 : à gauche, occupation de chaque poste, détourage ≈ 0,53, perçage 0,8, contrôle ≈ 0,67 ; à droite, pièces en attente, ≈ 0,6, 3,2 et ≈ 1,3 ; tirets verts : le perçage passé à 12 par heure descend à ρ ≈ 0,67 et Lq ≈ 1,3 ; traversée de la ligne : ≈ 54 minutes, puis ≈ 39 minutes](img/fa-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -677,6 +914,124 @@ print("attente théorique :", round(theoretical_wait, 1), "min")
 
 La simulation donne ≈ 23,5 minutes, la formule 24 minutes : sur un grand nombre de pièces, le hasard se moyenne et retrouve la théorie.
 
+## Exercice 7 — Quelle cadence pour le contrôle final ? (exercice pivot : dimensionnement)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Au contrôle final, les pièces arrivent au hasard, 10 par heure en moyenne ; la file est de type M/M/1. On peut régler la cadence de service $\mu$, en pièces par heure, en ajoutant des moyens.
+
+- **Coût de la capacité.** Chaque pièce par heure de cadence coûte 6 € par heure : $6\mu$ € par heure.
+- **Coût de l'encours.** Chaque pièce présente au poste, en file ou en contrôle, coûte 15 € par heure.
+- **Exigence du client.** Au plus 5 % des pièces doivent rester plus de 30 minutes au poste.
+
+On admet que le temps $W$ passé au poste suit la [loi exponentielle](../fil-4-statistiques/fiabilite.md) de paramètre $\mu - \lambda$ : $P(W > t) = e^{-(\mu - \lambda) t}$.
+
+![Exercice 7 : contrôle final, λ = 10 pièces par heure ; capacité à 6 € par heure pour chaque pièce par heure de μ ; encours à 15 € par heure et par pièce au poste ; le client veut au plus 5 % des pièces plus de 30 min au poste](img/fa-controle-final.svg)
+
+**Rappel.** [La dérivée](../fil-1-linearite/derivation-vitesse.md) de $x \mapsto 1/(x - a)$ est $x \mapsto -1/(x - a)^2$ ; un minimum se trouve là où la dérivée s'annule en passant du négatif au positif.
+
+**Rappel.** [Le logarithme népérien](../fil-1-linearite/exponentielle-logarithme.md) défait l'exponentielle : $e^{-x} \leq c$ équivaut à $x \geq -\ln c$, pour $c > 0$.
+
+1. Montrer que le coût horaire vaut $C(\mu) = 6\mu + 150 / (\mu - 10)$ pour $\mu > 10$.
+2. Trouver la cadence $\mu$ qui rend ce coût minimal, et ce coût.
+3. Cette cadence respecte-t-elle l'exigence du client ? Sinon, quelle cadence entière faut-il, et que coûte-t-elle ?
+4. Quelle cadence retenir ?
+
+**Solution**
+
+1. **Le coût.** Le poste contient en moyenne $L = \lambda / (\mu - \lambda) = 10 / (\mu - 10)$ pièces, à 15 € par heure : $150 / (\mu - 10)$. On ajoute la capacité $6\mu$.
+2. **Le minimum.** $C'(\mu) = 6 - 150 / (\mu - 10)^2$ s'annule pour $(\mu - 10)^2 = 25$, soit $\mu = 15$. Le coût vaut $90 + 30 = 120$ € par heure.
+3. **Le client.** À $\mu = 15$, $P(W > 0{,}5) = e^{-2{,}5} \approx 0{,}082$ : 8,2 %, trop. Il faut $0{,}5(\mu - 10) \geq \ln 20 \approx 3{,}00$, soit $\mu \geq 15{,}99$ : on prend $\mu = 16$, avec $e^{-3} \approx 4{,}98$ %. Le coût vaut $96 + 25 = 121$ € par heure.
+4. **Le choix.** Une cadence de 16 pièces par heure : elle tient l'engagement pour 1 € de plus par heure que l'optimum.
+
+::: demonstration
+
+**Données.** $\lambda = 10$ par heure ; capacité $6\mu$ € par heure ; encours 15 € par pièce et par heure ; $P(W > t) = e^{-(\mu - 10) t}$ ; exigence $P(W > 0{,}5) \leq 0{,}05$.
+
+**On cherche.** La cadence $\mu$ de coût minimal, puis la plus petite cadence entière qui respecte l'exigence, et leurs coûts.
+
+**Raisonnement.** Démonstration directe : on écrit le coût comme une fonction de $\mu$, on étudie le signe de sa dérivée, puis on résout l'inéquation exponentielle avec le logarithme.
+
+**Étape 1, le coût horaire.** Le nombre moyen de pièces au poste est $L = \rho / (1 - \rho) = \lambda / (\mu - \lambda)$. Donc :
+
+$$C(\mu) = 6\mu + 15 \times \frac{10}{\mu - 10} = 6\mu + \frac{150}{\mu - 10}$$
+
+**Étape 2, la dérivée.** Pour $\mu > 10$ :
+
+$$C'(\mu) = 6 - \frac{150}{(\mu - 10)^2}$$
+
+On cherche où elle s'annule :
+
+$$(\mu - 10)^2 = \frac{150}{6} = 25$$
+
+Comme $\mu - 10 > 0$, on garde la racine positive : $\mu - 10 = 5$, soit $\mu = 15$. La dérivée est négative avant 15 et positive après : c'est un minimum.
+
+**Étape 3, le coût minimal.**
+
+$$C(15) = 6 \times 15 + \frac{150}{5} = 90 + 30 = 120$$
+
+**Étape 4, l'exigence du client.** On veut :
+
+$$e^{-(\mu - 10) \times 0{,}5} \leq 0{,}05$$
+
+On prend le logarithme, qui est croissant :
+
+$$0{,}5 \, (\mu - 10) \geq -\ln 0{,}05 = \ln 20 \approx 2{,}996$$
+
+On multiplie par 2 et on ajoute 10 :
+
+$$\mu \geq 10 + 2 \ln 20 \approx 15{,}99$$
+
+**Étape 5, la cadence entière et son coût.** À $\mu = 15$, $e^{-2{,}5} \approx 0{,}082$ dépasse 0,05. À $\mu = 16$, $e^{-3} \approx 0{,}0498$ convient :
+
+$$C(16) = 6 \times 16 + \frac{150}{6} = 96 + 25 = 121$$
+
+**Conclusion.** Le coût minimal, 120 € par heure, est atteint à $\mu = 15$, mais 8,2 % des pièces y restent plus de 30 minutes ; la cadence de 16 pièces par heure ramène cette part à 4,98 % pour 121 € par heure.
+
+:::
+
+```python run
+from math import ceil, exp, log
+
+ARRIVALS = 10            # pièces par heure
+CAPACITY_COST = 6        # € par heure et par pièce/h de cadence
+WIP_COST = 15            # € par heure et par pièce au poste
+LIMIT_HOURS = 0.5        # 30 minutes
+MAX_SHARE = 0.05         # au plus 5 % des pièces au-delà
+
+
+def cost(service):
+    return CAPACITY_COST * service + WIP_COST * ARRIVALS / (service - ARRIVALS)
+
+
+def late_share(service):
+    return exp(-(service - ARRIVALS) * LIMIT_HOURS)
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+best = ARRIVALS + (WIP_COST * ARRIVALS / CAPACITY_COST) ** 0.5
+print(f"coût minimal : μ = {best:g}, C = {cost(best):g} € par heure, retard {fr(late_share(best) * 100, 1)} %")
+
+bound = ARRIVALS - log(MAX_SHARE) / LIMIT_HOURS
+service = ceil(bound)
+print(f"exigence : μ ≥ {fr(bound)}, on prend μ = {service}")
+print(f"μ = {service} : C = {cost(service):g} € par heure, retard {fr(late_share(service) * 100)} %")
+```
+
+![Exercice 7 : à gauche, coût horaire C(μ) = 6μ + 150 / (μ − 10), minimum 120 € pour μ = 15, 121 € pour μ = 16 ; à droite, part des pièces plus de 30 min au poste, e^(−(μ − 10) × 0,5) : 8,2 % pour μ = 15, 4,98 % pour μ = 16, sous la limite de 5 %](img/fa-controle-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe violette.** Le coût descend vite, atteint son fond à $\mu = 15$, puis remonte lentement : à 16, il ne gagne que 1 €.
+- **Courbe bleue.** La part des pièces en retard fond quand $\mu$ grandit ; elle passe sous la ligne rouge des 5 % juste avant 16.
+- **Points verts.** La cadence 16 est la première à respecter l'exigence.
+- **Interprétation.** Le fond plat du coût laisse de la marge : respecter le client ne coûte presque rien.
+
+**Décision : régler le contrôle final à 16 pièces par heure, pour 121 € par heure ; l'engagement de 5 % au plus au-delà de 30 minutes est tenu, pour 1 € par heure de plus que l'optimum.**
+
 # Ce qu'il faut retenir
 
 - L'occupation du serveur décide de tout ; elle doit rester sous 1.
@@ -698,8 +1053,12 @@ La simulation donne ≈ 23,5 minutes, la formule 24 minutes : sur un grand nombr
 | Prévoir la longueur de la file | $L_q = \rho^2 / (1 - \rho)$ | Les formules |
 | Prévoir l'attente | $W_q = \rho / (\mu - \lambda)$, ou $W_q = L_q / \lambda$ | Les formules |
 | Comparer un ou deux serveurs | M/M/2 : $L_q = 2\rho^3 / (1 - \rho^2)$ avec $\rho = \lambda / (2\mu)$ | Exemple travaillé |
-| Décider d'investir | coût de l'attente contre coût du moyen | Exercice 2 |
-| Trouver le goulot d'une ligne | le poste au $\rho$ maximal ; traversée $\sum 1 / (\mu_i - \lambda)$ | Exercice 3 |
+| Chiffrer un poste | $\rho$, puis $L_q$, $W_q$ et $W$ | Exercice 1 |
+| Décider d'investir | coût de l'attente contre coût du moyen | Exercice 3 |
+| Fixer une cadence maximale | résoudre $W_q \leq$ limite, pour $\lambda < \mu$ | Exercice 4 |
+| Choisir entre une machine rapide et deux lentes | M/M/1 contre M/M/2, comparer $W = W_q + 1/\mu$ | Exercice 5 |
+| Trouver le goulot d'une ligne | le poste au $\rho$ maximal ; traversée $\sum 1 / (\mu_i - \lambda)$ | Exercice 6 |
+| Choisir la cadence d'un poste | $C(\mu)$ minimal, puis $P(W > t) = e^{-(\mu - \lambda) t}$ sous la limite | Exercice 7 |
 
 # Ressources et liens
 
