@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Une chute de tôle en triangle rectangle en O, OA = 60 cm (horizontal), OB = 40 cm (vertical) ; un rectangle OPMQ de largeur OP = x et de hauteur h, le sommet M sur l'hypoténuse AB ; Thalès dans le triangle APM et AOB</title>
+<rect x="1" y="1" width="818" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<polygon points="120,330 540,330 120,50" fill="#f3f4f6" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="120,330 274,330 274,152.66666666666666 120,152.66666666666666" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<polyline points="120,316 134,316 134,330" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="274" cy="152.7" r="5" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106.0" y="348.0" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">O</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="552.0" y="348.0" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106.0" y="54.0" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="274.0" y="350.0" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">P</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106.0" y="157.7" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">Q</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="288.0" y="144.7" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="197.0" y="320.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="264.0" y="241.3" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">h</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="407.0" y="366.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">OA = 60 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="106.3" font-size="14" fill="#7c3aed" text-anchor="end" font-weight="bold">OB = 40 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="60.0" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">Chute de tôle en triangle rectangle</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="90.0" font-size="13" fill="#374151" text-anchor="middle">Rectangle OPMQ à découper :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="112.0" font-size="13" fill="#374151" text-anchor="middle">M est sur le bord coupé [AB]</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="134.0" font-size="13" fill="#374151" text-anchor="middle">(MP) est parallèle à (OB)</text>
+</svg>

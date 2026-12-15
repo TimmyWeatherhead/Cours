@@ -330,6 +330,8 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ## Exercice 1 — Comparer sans calculatrice
 
+**Difficulté : 1/5**
+
 Comparer, en utilisant seulement le sens de variation des fonctions de référence :
 
 1. $2{,}3^2$ et $2{,}4^2$ ;
@@ -385,7 +387,143 @@ print("√50 =", round(sqrt(50), 3), "> 7 :", sqrt(50) > 7)
 - **Racine.** $\sqrt{49} = 7 < \sqrt{50} \approx 7{,}07$ : la courbe monte, très lentement.
 - **Interprétation.** Le sens de la pente suffit pour conclure, sans ces valeurs : c'est tout l'intérêt des fonctions de référence.
 
-## Exercice 2 — Forme canonique et racines
+## Exercice 2 — Vitesse de rotation d'une broche
+
+**Difficulté : 2/5**
+
+Pour usiner un acier à la bonne vitesse de coupe, la vitesse de rotation de la broche $N$ (en tr/min) dépend du diamètre $D$ de l'outil (en mm) selon
+
+$$N(D) = \frac{30\,000}{D}$$
+
+1. Calculer $N(20)$ et $N(50)$.
+2. Comment varie $N$ quand $D$ augmente ? Que se passe-t-il quand le diamètre double ?
+3. La broche d'une vieille fraiseuse ne dépasse pas 500 tr/min. Quel diamètre d'outil faut-il au minimum ?
+
+**Solution**
+
+1. **On remplace $D$ par sa valeur.**
+
+   $$N(20) = \frac{30\,000}{20} = 1\,500 \text{ tr/min} \qquad N(50) = \frac{30\,000}{50} = 600 \text{ tr/min}$$
+
+2. **$N$ est 30 000 fois la fonction inverse.** La fonction inverse est décroissante sur $]0 \,; +\infty[$ et on la multiplie par un nombre positif : $N$ diminue quand $D$ augmente. Si le diamètre double, $N$ est divisée par 2 :
+
+   $$N(2D) = \frac{30\,000}{2D} = \frac{N(D)}{2}$$
+
+3. **On cherche les $D$ tels que $N(D) \le 500$.**
+
+   $$\frac{30\,000}{D} \le 500 \iff 30\,000 \le 500\,D \iff D \ge 60$$
+
+   (on multiplie par $D > 0$, l'ordre ne change pas). Il faut un outil d'au moins **60 mm** de diamètre.
+
+::: demonstration
+
+**Données.** $N(D) = \dfrac{30\,000}{D}$ pour $D > 0$ ; vitesse maximale de 500 tr/min.
+
+**On cherche.** $N(20)$, $N(50)$, le sens de variation de $N$ et le plus petit diamètre possible.
+
+**Raisonnement.** Démonstration directe : on utilise le sens de variation de la fonction inverse, puis on résout une inéquation en multipliant par un nombre positif.
+
+**Étape 1.** On calcule les deux images :
+
+$$N(20) = \frac{30\,000}{20} = 1\,500 \qquad N(50) = \frac{30\,000}{50} = 600$$
+
+**Étape 2.** Si $0 < D_1 < D_2$, la fonction inverse étant décroissante sur $]0 \,; +\infty[$ :
+
+$$\frac{1}{D_1} > \frac{1}{D_2} \qquad \text{donc} \qquad \frac{30\,000}{D_1} > \frac{30\,000}{D_2}$$
+
+car on multiplie par $30\,000 > 0$ : $N$ est décroissante.
+
+**Étape 3.** Pour $D > 0$, on multiplie les deux membres de $\dfrac{30\,000}{D} \le 500$ par $D$, positif :
+
+$$30\,000 \le 500\,D \qquad \text{donc} \qquad D \ge \frac{30\,000}{500} = 60$$
+
+**Conclusion.** $N(20) = 1\,500$ tr/min et $N(50) = 600$ tr/min ; $N$ diminue quand $D$ augmente et est divisée par 2 quand $D$ double ; la vieille fraiseuse demande un outil d'au moins 60 mm.
+
+:::
+
+```python run
+def vitesse(d):
+    return 30_000 / d
+
+
+print(f"N(20) = {vitesse(20):.0f} tr/min, N(50) = {vitesse(50):.0f} tr/min")
+print(f"N(40) / N(20) = {vitesse(40) / vitesse(20):.2f}")
+plus_petit = next(d for d in range(1, 200) if vitesse(d) <= 500)
+print(f"diamètre minimal : {plus_petit} mm")
+```
+
+![La courbe N(D) = 30 000 / D pour D de 10 à 80 mm : elle descend toujours ; points (20 ; 1 500), (50 ; 600) et (60 ; 500)](img/second-degre-broche.svg)
+
+**Sur le graphe.**
+
+- **Courbe.** Une branche d'hyperbole qui descend toujours : plus l'outil est gros, plus il tourne lentement.
+- **Lectures.** $D = 20$ mm donne 1 500 tr/min, $D = 50$ mm donne 600 tr/min.
+- **Seuil.** La courbe passe sous 500 tr/min à partir de $D = 60$ mm.
+- **Interprétation.** La pente est forte pour les petits outils : un petit écart de diamètre y change beaucoup la vitesse.
+
+## Exercice 3 — Côté d'une plaque carrée
+
+**Difficulté : 2/5**
+
+Le magasin stocke des plaques de tôle carrées d'aire $A = 0{,}25$ m², $0{,}5$ m² et $1$ m².
+
+1. Exprimer le côté $c$ d'une plaque en fonction de son aire $A$.
+2. Calculer le côté de chaque plaque, au millimètre près.
+3. Un collègue pense qu'une plaque d'aire double a un côté double. Que vaut vraiment le rapport des côtés ?
+
+**Solution**
+
+1. **L'aire d'un carré est le carré du côté.** $A = c^2$ avec $c > 0$, donc $c = \sqrt{A}$.
+
+2. **On applique la racine carrée.**
+
+   $$\sqrt{0{,}25} = 0{,}5 \text{ m} \qquad \sqrt{0{,}5} \approx 0{,}707 \text{ m} \qquad \sqrt{1} = 1 \text{ m}$$
+
+3. **On compare les côtés de deux plaques dont l'aire double.**
+
+   $$\frac{\sqrt{2A}}{\sqrt{A}} = \sqrt{2} \approx 1{,}41$$
+
+   Le côté n'est multiplié que par 1,41 : pour doubler le côté, il faut quadrupler l'aire.
+
+::: demonstration
+
+**Données.** Des plaques carrées d'aire $A$ ; $A = 0{,}25$, $0{,}5$ et $1$ m².
+
+**On cherche.** Le côté $c$ en fonction de $A$, les trois côtés et le rapport des côtés quand l'aire double.
+
+**Raisonnement.** Démonstration directe : le côté est le nombre positif dont le carré vaut l'aire, c'est-à-dire la racine carrée de l'aire.
+
+**Étape 1.** Pour un carré de côté $c > 0$, $A = c^2$. Le seul nombre positif de carré $A$ est $\sqrt{A}$, donc $c = \sqrt{A}$.
+
+**Étape 2.** $\sqrt{0{,}25} = 0{,}5$ car $0{,}5^2 = 0{,}25$ ; $\sqrt{1} = 1$ ; $\sqrt{0{,}5} \approx 0{,}707$ car $0{,}707^2 \approx 0{,}4998$.
+
+**Étape 3.** Pour $A > 0$, $\sqrt{2A} = \sqrt{2} \times \sqrt{A}$, donc :
+
+$$\frac{\sqrt{2A}}{\sqrt{A}} = \sqrt{2} \approx 1{,}41$$
+
+**Conclusion.** $c = \sqrt{A}$ ; les côtés valent 0,5 m, environ 0,707 m et 1 m ; une plaque d'aire double a un côté environ 1,41 fois plus grand, et non 2 fois.
+
+:::
+
+```python run
+from math import sqrt
+for aire in (0.25, 0.5, 1):
+    print(f"A = {aire} m² : côté {sqrt(aire):.3f} m")
+print(f"rapport des côtés quand l'aire double : {sqrt(1) / sqrt(0.5):.2f}")
+```
+
+![La courbe c = √A avec les points (0,25 ; 0,5), (0,5 ; 0,707) et (1 ; 1)](img/second-degre-plaques.svg)
+
+**Sur le graphe.**
+
+- **Courbe.** La racine carrée monte de moins en moins vite : sa courbe se couche.
+- **Lectures.** Les trois plaques donnent les points (0,25 ; 0,5), (0,5 ; 0,707) et (1 ; 1).
+- **Comparaison.** De 0,5 à 1 m², l'aire double, mais le côté passe seulement de 0,707 à 1 m.
+- **Interprétation.** La racine « écrase » les grandes valeurs : c'est la réciproque du carré.
+
+## Exercice 4 — Forme canonique et racines
+
+**Difficulté : 3/5**
 
 Soit $f(x) = 2x^2 - 12x + 10$. (En seconde, on vérifie les formes données par développement ; en première, on les trouve avec le discriminant.)
 
@@ -465,7 +603,92 @@ print("f(x) ≤ 0 de", min(negatifs), "à", max(negatifs))
 - **Forme développée.** $f(0) = 10$ donne le point sur l'axe des ordonnées ; par symétrie d'axe $x = 3$, $f(6) = 2 \times 36 - 72 + 10 = 10$.
 - **Interprétation.** La zone orange, sous l'axe, est exactement l'intervalle $[1 \,; 5]$ où $f(x) \le 0$.
 
-## Exercice 3 — Plier une tôle en gouttière (exercice pivot : conception)
+## Exercice 5 — Distance de freinage d'un chariot
+
+**Difficulté : 4/5**
+
+Dans un atelier, la distance de freinage d'un chariot élévateur, en mètres, est modélisée par
+
+$$d(v) = 0{,}01\,v^2 + 0{,}2\,v$$
+
+où $v$ est la vitesse en km/h.
+
+1. Calculer $d(10)$ et $d(20)$. Quand la vitesse double, la distance double-t-elle ?
+2. Dans une allée, le cariste doit pouvoir s'arrêter en 8 m au plus. Quelle vitesse ne doit-il pas dépasser ?
+
+**Solution**
+
+1. **On remplace $v$.**
+
+   $$d(10) = 0{,}01 \times 100 + 0{,}2 \times 10 = 1 + 2 = 3 \text{ m}$$
+
+   $$d(20) = 0{,}01 \times 400 + 0{,}2 \times 20 = 4 + 4 = 8 \text{ m}$$
+
+   La distance est multipliée par
+
+   $$\frac{8}{3} \approx 2{,}67$$
+
+   soit plus que doublée, à cause du terme en $v^2$.
+
+2. **On résout $d(v) \le 8$.** On multiplie par 100, positif, pour n'avoir que des entiers :
+
+   $$0{,}01\,v^2 + 0{,}2\,v \le 8 \iff v^2 + 20\,v - 800 \le 0$$
+
+   Le discriminant :
+
+   $$\Delta = 20^2 - 4 \times 1 \times (-800) = 400 + 3\,200 = 3\,600$$
+
+   $$v_1 = \frac{-20 - 60}{2} = -40 \qquad v_2 = \frac{-20 + 60}{2} = 20$$
+
+   La parabole $v^2 + 20v - 800$ est en U, donc négative entre ses racines : $-40 \le v \le 20$. Une vitesse est positive : le cariste ne doit pas dépasser **20 km/h**.
+
+::: demonstration
+
+**Données.** $d(v) = 0{,}01\,v^2 + 0{,}2\,v$ pour $v \ge 0$ ; distance d'arrêt maximale 8 m.
+
+**On cherche.** $d(10)$, $d(20)$ et l'ensemble des vitesses telles que $d(v) \le 8$.
+
+**Raisonnement.** Démonstration directe : on se ramène à un trinôme du second degré, on le factorise grâce à ses racines, puis on étudie le signe du produit.
+
+**Étape 1.** On calcule $d(10) = 1 + 2 = 3$ et $d(20) = 4 + 4 = 8$.
+
+**Étape 2.** On multiplie l'inéquation $d(v) \le 8$ par 100, nombre positif : l'ordre est conservé.
+
+$$v^2 + 20\,v - 800 \le 0$$
+
+**Étape 3.** On développe la forme proposée $(v + 40)(v - 20)$ :
+
+$$v^2 - 20\,v + 40\,v - 800 = v^2 + 20\,v - 800$$
+
+**Étape 4.** Pour $v \ge 0$, le facteur $v + 40$ est strictement positif ; le produit est donc négatif ou nul exactement quand $v - 20 \le 0$, c'est-à-dire $v \le 20$.
+
+**Conclusion.** $d(10) = 3$ m et $d(20) = 8$ m, soit plus du double ; la distance de freinage reste inférieure ou égale à 8 m pour $0 \le v \le 20$ km/h.
+
+:::
+
+```python run
+def distance(v):
+    return 0.01 * v ** 2 + 0.2 * v
+
+
+print(f"d(10) = {distance(10):.1f} m, d(20) = {distance(20):.1f} m, rapport {distance(20) / distance(10):.2f}")
+vitesses = [k / 10 for k in range(0, 401)]
+admises = [v for v in vitesses if distance(v) <= 8 + 1e-9]
+print(f"d(v) ≤ 8 m pour v de {min(admises)} à {max(admises)} km/h")
+```
+
+![La courbe d(v) = 0,01 v² + 0,2 v pour v de 0 à 30 km/h, la ligne des 8 m, les points (10 ; 3) et (20 ; 8) ; zone verte des vitesses de 0 à 20 km/h](img/second-degre-freinage.svg)
+
+**Sur le graphe.**
+
+- **Courbe.** Une portion de parabole qui monte de plus en plus vite.
+- **Points.** (10 ; 3) et (20 ; 8) : la vitesse double, la distance est presque multipliée par 3.
+- **Ligne orange.** Les 8 m de l'allée coupent la courbe en $v = 20$ km/h.
+- **Interprétation.** La zone verte, de 0 à 20 km/h, est l'ensemble des vitesses sûres : c'est la solution de $d(v) \le 8$.
+
+## Exercice 6 — Plier une tôle en gouttière
+
+**Difficulté : 4/5**
 
 **Énoncé.** Une bande de tôle de 30 cm de large est pliée à angle droit sur ses deux bords, de $x$ cm chacun, pour former une gouttière à section rectangulaire. Plus la section est grande, plus la gouttière évacue d'eau.
 
@@ -556,6 +779,114 @@ print("S(x) ≥ 100 pour x de", min(ok), "à", max(ok), "cm")
 print("S(5) =", S(5), " S(10) =", S(10))
 ```
 
+## Exercice 7 — Le plus grand rectangle dans une chute de tôle (exercice pivot : optimisation de la matière)
+
+**Difficulté : 5/5**
+
+Il reste une chute de tôle en forme de triangle $AOB$ rectangle en $O$, avec $OA = 60$ cm et $OB = 40$ cm. On veut y découper un rectangle $OPMQ$ : $P$ sur $[OA]$ avec $OP = x$ cm, $M$ sur le bord coupé $[AB]$, et $(PM)$ parallèle à $(OB)$. On note $h = PM$ la hauteur du rectangle.
+
+![Une chute de tôle en triangle rectangle en O, OA = 60 cm horizontal, OB = 40 cm vertical ; le rectangle OPMQ de largeur OP = x et de hauteur h, avec le sommet M sur l'hypoténuse AB et (PM) parallèle à (OB)](img/second-degre-chute.svg)
+
+1. Montrer que $h = 40 - \dfrac{2}{3}\,x$, puis que l'aire du rectangle vaut $A(x) = -\dfrac{2}{3}\,x^2 + 40\,x$. Pour quelles valeurs de $x$ le rectangle existe-t-il ?
+2. Quelles dimensions donnent le plus grand rectangle ? Quelle part de la chute utilise-t-il ?
+3. Le rectangle doit servir de semelle d'au moins 450 cm². Entre quelles valeurs de $x$ faut-il rester ?
+
+**Rappel.** Si deux droites $(OB)$ et $(PM)$ sont parallèles, avec $P$ sur $[AO]$ et $M$ sur $[AB]$, alors les longueurs des triangles $APM$ et $AOB$ sont proportionnelles : $\dfrac{AP}{AO} = \dfrac{AM}{AB} = \dfrac{PM}{OB}$ (théorème de Thalès, voir le cours [Thalès et mise à l'échelle](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md)).
+
+**Solution**
+
+1. **Thalès donne la hauteur.** $AP = 60 - x$, et $(PM)$ est parallèle à $(OB)$ :
+
+   $$\frac{PM}{OB} = \frac{AP}{AO} \qquad \text{donc} \qquad \frac{h}{40} = \frac{60 - x}{60}$$
+
+   $$h = \frac{40\,(60 - x)}{60} = 40 - \frac{2}{3}\,x$$
+
+   L'aire est largeur fois hauteur :
+
+   $$A(x) = x\left(40 - \frac{2}{3}\,x\right) = -\frac{2}{3}\,x^2 + 40\,x$$
+
+   Le rectangle existe si $x > 0$ et $h > 0$, soit $0 < x < 60$.
+
+2. **Maximum.** $a = -\dfrac{2}{3} < 0$ : la parabole est tournée vers le bas, son sommet est un maximum.
+
+   $$\alpha = -\frac{40}{2 \times \left(-\frac{2}{3}\right)} = 30$$
+
+   $$A(30) = 30 \times (40 - 20) = 600 \text{ cm}^2$$
+
+   Le meilleur rectangle mesure **30 cm sur 20 cm**. La chute a une aire de
+
+   $$\frac{60 \times 40}{2} = 1\,200 \text{ cm}^2$$
+
+   et le rectangle en utilise exactement **la moitié**.
+
+3. **Contrainte.** On résout $A(x) \ge 450$. On passe tout à gauche, puis on multiplie par $-\dfrac{3}{2}$, négatif, ce qui **inverse** l'inégalité :
+
+   $$-\frac{2}{3}\,x^2 + 40\,x - 450 \ge 0 \iff x^2 - 60\,x + 675 \le 0$$
+
+   $$\Delta = 60^2 - 4 \times 675 = 3\,600 - 2\,700 = 900$$
+
+   $$x_1 = \frac{60 - 30}{2} = 15 \qquad x_2 = \frac{60 + 30}{2} = 45$$
+
+   La parabole $x^2 - 60x + 675$ est en U, négative entre ses racines : il faut **$15 \le x \le 45$ cm**.
+
+::: demonstration
+
+**Données.** Triangle $AOB$ rectangle en $O$, $OA = 60$, $OB = 40$ ; $P$ sur $[OA]$ avec $OP = x$, $M$ sur $[AB]$, $(PM)$ parallèle à $(OB)$, $h = PM$.
+
+**On cherche.** $h$ et $A(x)$, le maximum de $A$, puis les $x$ tels que $A(x) \ge 450$.
+
+**Raisonnement.** Démonstration directe : le théorème de Thalès donne $h$ ; la forme canonique donne le maximum ; la forme factorisée de $A(x) - 450$ donne l'intervalle.
+
+**Étape 1.** Les points $A$, $P$, $O$ d'une part et $A$, $M$, $B$ d'autre part sont alignés dans le même ordre, et $(PM)$ est parallèle à $(OB)$. D'après le théorème de Thalès :
+
+$$\frac{PM}{OB} = \frac{AP}{AO} \qquad \text{soit} \qquad \frac{h}{40} = \frac{60 - x}{60}$$
+
+donc $h = 40 - \dfrac{2}{3}\,x$ et $A(x) = x\,h = -\dfrac{2}{3}\,x^2 + 40\,x$, pour $0 < x < 60$.
+
+**Étape 2.** On développe la forme $-\dfrac{2}{3}(x - 30)^2 + 600$ :
+
+$$-\frac{2}{3}\left(x^2 - 60\,x + 900\right) + 600 = -\frac{2}{3}\,x^2 + 40\,x - 600 + 600 = A(x)$$
+
+Comme $-\dfrac{2}{3}(x - 30)^2 \le 0$, $A(x) \le 600$, avec égalité pour $x = 30$ ; alors $h = 40 - 20 = 20$.
+
+**Étape 3.** On développe $-\dfrac{2}{3}(x - 15)(x - 45)$ :
+
+$$-\frac{2}{3}\left(x^2 - 60\,x + 675\right) = -\frac{2}{3}\,x^2 + 40\,x - 450 = A(x) - 450$$
+
+**Étape 4.** $A(x) \ge 450$ équivaut à $-\dfrac{2}{3}(x - 15)(x - 45) \ge 0$, c'est-à-dire $(x - 15)(x - 45) \le 0$ : les deux facteurs sont de signes contraires, donc $15 \le x \le 45$.
+
+**Conclusion.** $h = 40 - \dfrac{2}{3}\,x$ et $A(x) = -\dfrac{2}{3}\,x^2 + 40\,x$ pour $0 < x < 60$ ; le plus grand rectangle mesure 30 cm sur 20 cm, soit 600 cm², la moitié de la chute ; l'aire atteint au moins 450 cm² pour $15 \le x \le 45$.
+
+:::
+
+```python run
+def hauteur(x):
+    return 40 - 2 * x / 3
+
+
+def aire(x):
+    return x * hauteur(x)
+
+
+xs = [k / 10 for k in range(1, 600)]
+meilleur = max(xs, key=aire)
+print(f"meilleur x = {meilleur:.1f} cm, h = {hauteur(meilleur):.1f} cm, aire = {aire(meilleur):.1f} cm²")
+print(f"part de la chute : {aire(meilleur) / (60 * 40 / 2):.2f}")
+admis = [x for x in xs if aire(x) >= 450 - 1e-9]
+print(f"aire ≥ 450 cm² pour x de {min(admis):.1f} à {max(admis):.1f} cm")
+```
+
+![La parabole A(x) = −(2/3) x² + 40 x pour x de 0 à 60 cm, sommet (30 ; 600), ligne des 450 cm² coupée en x = 15 et x = 45, zone verte entre les deux](img/second-degre-chute-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe.** Une parabole tournée vers le bas, nulle en $x = 0$ (pas de largeur) et en $x = 60$ (pas de hauteur).
+- **Sommet.** (30 ; 600) : le meilleur rectangle, au milieu des deux zéros.
+- **Ligne violette.** Les 450 cm² coupent la parabole en $x = 15$ et $x = 45$, symétriques par rapport à 30.
+- **Interprétation.** La zone verte, de 15 à 45 cm, donne toutes les largeurs acceptables : une large tolérance, car la parabole est plate près de son sommet.
+
+**Optimiser une découpe, c'est enchaîner deux outils : Thalès pour relier les cotes, le second degré pour trouver le meilleur pli ou la meilleure largeur.**
+
 
 # Ce qu'il faut retenir
 
@@ -576,11 +907,12 @@ print("S(5) =", S(5), " S(10) =", S(10))
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Comparer deux nombres | sens de variation de la fonction de référence | Exercice 1 |
+| Comparer deux nombres | sens de variation de la fonction de référence | Exercices 1 et 2 |
+| Retrouver un côté depuis une aire | $c = \sqrt{A}$ | Exercice 3 |
 | Trouver le meilleur point | sommet $\alpha = -\frac{b}{2a}$, $\beta = f(\alpha)$ | Les formules |
 | Résoudre $ax^2 + bx + c = 0$ | $\Delta = b^2 - 4ac$, $x = \frac{-b \pm \sqrt{\Delta}}{2a}$ | Exemple travaillé |
-| Factoriser | $a(x - x_1)(x - x_2)$ | Exercice 2 |
-| Résoudre une inéquation | signe de $a$ + position des racines | Exercice 3 |
+| Factoriser | $a(x - x_1)(x - x_2)$ | Exercice 4 |
+| Résoudre une inéquation | signe de $a$ + position des racines | Exercices 5, 6 et 7 |
 
 # Ressources et liens
 

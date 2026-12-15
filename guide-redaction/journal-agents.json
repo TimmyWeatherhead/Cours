@@ -7702,6 +7702,106 @@
         "findings": "Passe 3, lecture du code : pas de numpy, pas de division par zéro (grilles excluant 0 et 15), pas de racine d'un négatif, boucles finies. Rien de faux, donc rien corrigé (consigne : ne corriger que le faux). Remarques de style laissées en l'état : lambdas affectées (PEP 8 E731), noms en français (meilleur, canonique, factorisee, negatifs, ok) et tolérance 1e-9 non nommée.",
         "fingerprint": "7f9a25254e3e",
         "invariants": "5677cd05b850"
+      },
+      {
+        "agent": "prof",
+        "pass": 11,
+        "date": "2026-12-15",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 1/3 après l'ajout des exercices 2 (inverse, broche), 3 (racine, plaques), 5 (freinage, second degré) et 7 (pivot 5/5 : rectangle dans une chute, Thalès rappelé avec lien) ; anciens exercices 2 et 3 devenus 4 et 6 ; vocabulaire de seconde (fonctions de référence, sens de variation) et de première pour le discriminant, signalé comme approfondissement.",
+        "fingerprint": "a7b85644dc37",
+        "invariants": "8099a4028d59"
+      },
+      {
+        "agent": "prof",
+        "pass": 12,
+        "date": "2026-12-15",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 2/3 : énoncés relus (données suffisantes, unités, ordre des questions), difficultés 1, 2, 2, 3, 4, 4, 5 cohérentes pour une classe de seconde.",
+        "fingerprint": "a7b85644dc37",
+        "invariants": "8099a4028d59"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-15",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 3/3 : solutions et démonstrations relues ; inégalités multipliées par un nombre positif ou négatif justifiées ; antisèche mise à jour (exercices 1 à 7).",
+        "fingerprint": "a7b85644dc37",
+        "invariants": "8099a4028d59"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-15",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe après l'ajout des exercices : programme cité inchangé, pas de nouvelle source ; seul lien ajouté, interne, vers le cours de Thalès (fil 2).",
+        "fingerprint": "a7b85644dc37",
+        "invariants": "8099a4028d59"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-15",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe après l'ajout de 5 dessins lus en image : second-degre-broche (N = 30 000/D, points 20, 50, 60), second-degre-plaques (√A, points 0,25, 0,5, 1), second-degre-freinage (d(v), points (10 ; 3), (20 ; 8), seuil 8 m), second-degre-chute (triangle 60 × 40, rectangle OPMQ, M sur [AB]) et second-degre-chute-graphe (sommet (30 ; 600), 450 cm² en 15 et 45) ; étiquettes déplacées pour ne plus chevaucher les courbes.",
+        "fingerprint": "a7b85644dc37",
+        "invariants": "8099a4028d59",
+        "drawings": "cad04248feb1"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-15",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1/3 : formules en symboles avant les nombres (N = 30 000/D, c = √A, Δ = b² − 4ac, PM/OB = AP/AO), transformations justifiées ; deux fractions sorties des phrases.",
+        "fingerprint": "a7b85644dc37",
+        "invariants": "8099a4028d59"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-15",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2/3 : valeurs recalculées (1 500, 600, 60 ; 0,5, 0,707, 1,41 ; 3, 8, 2,67, Δ = 3 600, 20 ; h = 40 − 2x/3, 600, 1 200, Δ = 900, 15 et 45) ; formes canonique et factorisée vérifiées en développant.",
+        "fingerprint": "a7b85644dc37",
+        "invariants": "8099a4028d59"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-15",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3/3 : raisonnements directs, hypothèses (D > 0, v ≥ 0, 0 < x < 60) et conclusions qui répondent aux questions.",
+        "fingerprint": "a7b85644dc37",
+        "invariants": "8099a4028d59"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-15",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1/3 : 7 blocs exécutés sans erreur ni avertissement (tools/check_python.py).",
+        "fingerprint": "a7b85644dc37",
+        "invariants": "8099a4028d59"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-15",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2/3 : sorties identiques aux valeurs du texte (60 mm, 1,41, 20 km/h, 30 cm, 600 cm², 15 à 45 cm).",
+        "fingerprint": "a7b85644dc37",
+        "invariants": "8099a4028d59"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-15",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3/3 : nouveaux blocs écrits avec des fonctions nommées sur plusieurs lignes, tolérance de 1e-9 pour comparer des flottants.",
+        "fingerprint": "a7b85644dc37",
+        "invariants": "8099a4028d59"
       }
     ],
     "mathematiques/fil-1-linearite/derivation-vitesse.md": [
