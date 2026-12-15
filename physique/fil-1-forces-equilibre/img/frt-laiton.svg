@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : tôle inclinée de 22°, la pièce en laiton commence à glisser ; f = tan 22° ≈ 0,40 ; dans une goulotte à 18°, angle inférieur à l&#x27;angle de frottement, la pièce reste immobile</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : la réaction reste-t-elle dans le cône ?</text>
+<polygon points="60.0,350.0 393.8,350.0 393.8,215.1" fill="#6b7280" fill-opacity="0.25" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="342.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">22°</text>
+<polygon points="213.9,287.8 277.0,262.3 262.0,225.3 198.9,250.7" fill="#ea580c" fill-opacity="0.25" stroke="#1f2937" stroke-width="2"/>
+<line x1="245.4" y1="275.1" x2="245.4" y2="125.1" stroke="#059669" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="245.4" y1="275.1" x2="141.2" y2="167.2" stroke="#059669" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="245.4" y1="275.1" x2="245.4" y2="155.1" stroke="#059669" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="76.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">tôle à 22° : limite du glissement</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="255.4" y="151.1" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">R</text>
+<polygon points="500.0,350.0 842.4,350.0 842.4,238.8" fill="#6b7280" fill-opacity="0.25" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="342.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">18°</text>
+<polygon points="657.9,298.7 722.5,277.7 710.2,239.6 645.5,260.7" fill="#ea580c" fill-opacity="0.25" stroke="#1f2937" stroke-width="2"/>
+<line x1="690.2" y1="288.2" x2="700.7" y2="138.6" stroke="#059669" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="690.2" y1="288.2" x2="593.8" y2="173.3" stroke="#059669" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="690.2" y1="288.2" x2="690.2" y2="168.2" stroke="#059669" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="76.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">goulotte à 18° : la pièce tient</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.2" y="164.2" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">R</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="388.0" font-size="12" fill="#6b7280" text-anchor="middle">tirets verts : cône de demi-angle φ = 22° autour de la perpendiculaire ; f = tan 22° ≈ 0,40</text>
+</svg>
