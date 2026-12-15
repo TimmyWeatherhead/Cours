@@ -176,7 +176,62 @@ $$\sqrt{15^2 - 5^2} = \sqrt{225 - 25} = \sqrt{200} \approx 14{,}14 \text{ cm}$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Rectangle ou pas ?
+## Exercice 1 — La longueur d'un gousset
+
+**Difficulté : 1/5**
+
+Un gousset de renfort est une plaque en forme de triangle rectangle. Les deux côtés de l'angle droit mesurent 24 cm et 32 cm. Calculer la longueur du troisième côté.
+
+**Solution**
+
+Le troisième côté est l'hypoténuse, en face de l'angle droit. D'après le théorème de Pythagore :
+
+$$24^2 + 32^2 = 576 + 1\,024 = 1\,600$$
+
+L'hypoténuse mesure donc $\sqrt{1\,600} = 40$ cm.
+
+::: demonstration
+
+**Données.** Triangle rectangle ; côtés de l'angle droit : 24 cm et 32 cm.
+
+**On cherche.** La longueur de l'hypoténuse.
+
+**Raisonnement.** Démonstration directe : l'angle droit est connu, on applique le théorème de Pythagore.
+
+**Étape 1.** Le triangle est rectangle : le carré de l'hypoténuse $h$ est la somme des carrés des deux autres côtés.
+
+$$h^2 = 24^2 + 32^2 = 576 + 1\,024 = 1\,600$$
+
+**Étape 2.** On prend la racine carrée, car une longueur est positive :
+
+$$h = \sqrt{1\,600} = 40$$
+
+**Conclusion.** Le troisième côté du gousset mesure 40 cm.
+
+:::
+
+```python run
+from math import sqrt
+
+SIDE_1 = 24    # cm, first side of the right angle
+SIDE_2 = 32    # cm, second side of the right angle
+
+square = SIDE_1 ** 2 + SIDE_2 ** 2
+print(f"{SIDE_1}² + {SIDE_2}² = {SIDE_1 ** 2} + {SIDE_2 ** 2} = {square}")
+print(f"hypoténuse = √{square} = {sqrt(square):g} cm")
+```
+
+![Exercice 1 : gousset triangulaire rectangle à l'échelle, côtés de l'angle droit 24 cm et 32 cm ; l'hypoténuse mesure 40 cm, car 24² + 32² = 576 + 1 024 = 1 600 = 40²](img/pyth-gousset.svg)
+
+**Sur le graphe.**
+
+- **Angle droit.** Il est marqué en bas à gauche, entre les côtés de 24 cm et de 32 cm.
+- **Hypoténuse.** C'est le côté penché, en face de l'angle droit : 40 cm.
+- **Interprétation.** Le triangle 24-32-40 est le triangle 3-4-5 agrandi 8 fois : $3 \times 8 = 24$, $4 \times 8 = 32$, $5 \times 8 = 40$.
+
+## Exercice 2 — Rectangle ou pas ?
+
+**Difficulté : 2/5**
 
 Un triangle a pour côtés 8 cm, 15 cm et 17 cm. Est-il rectangle ? Même question pour 6 cm, 7 cm et 10 cm ; s'il ne l'est pas, l'angle opposé au grand côté est-il aigu ou obtus ?
 
@@ -239,7 +294,9 @@ for a, b, c in [(8, 15, 17), (6, 7, 10)]:
 - **Panneau 2.** Les côtés de 6 et 7 cm forment un angle plus ouvert que l'équerre en pointillés.
 - **Interprétation.** Le côté opposé, 10 cm, est donc plus long que l'hypoténuse d'un triangle rectangle de mêmes côtés : $\sqrt{85} \approx 9{,}22$ cm.
 
-## Exercice 2 — Diagonale de contrôle d'une plaque
+## Exercice 3 — Diagonale de contrôle d'une plaque
+
+**Difficulté : 3/5**
 
 Une plaque rectangulaire de 600 mm × 250 mm doit être contrôlée.
 
@@ -298,7 +355,146 @@ print(f"angle du coin pour une diagonale de {mesure} mm : {angle:.1f}°")
 - **Parallélogramme orange.** Déformé de 2,5°, il a les mêmes côtés, mais une diagonale de 640 mm, et l'autre s'allonge.
 - **Interprétation.** On contrôle **les deux** diagonales : leur différence révèle immédiatement la déformation.
 
-## Exercice 3 — Équerrage d'un plateau par la méthode 3-4-5 (exercice pivot : montage)
+## Exercice 4 — Ancrer le hauban d'un mât
+
+**Difficulté : 3/5**
+
+Un mât vertical de 4,8 m est maintenu par un câble de 5,2 m, tendu du haut du mât jusqu'à un ancrage au sol horizontal.
+
+1. À quelle distance du pied du mât faut-il placer l'ancrage ?
+2. Le monteur a percé l'ancrage à 2,1 m du pied. Le câble de 5,2 m est-il assez long ?
+
+**Solution**
+
+1. **Distance au pied.** Le mât, le sol et le câble forment un triangle rectangle au pied du mât ; le câble est l'hypoténuse. On calcule un côté de l'angle droit :
+
+   $$d = \sqrt{5{,}2^2 - 4{,}8^2} = \sqrt{27{,}04 - 23{,}04} = \sqrt{4} = 2 \text{ m}$$
+
+2. **Ancrage à 2,1 m.** Le câble devrait mesurer environ 5,24 m, car $4{,}8^2 + 2{,}1^2 = 27{,}45$. Le câble de 5,2 m est trop court d'environ 4 cm.
+
+::: demonstration
+
+**Données.** Mât vertical de 4,8 m ; sol horizontal ; câble de 5,2 m ; ancrage percé à 2,1 m du pied.
+
+**On cherche.** La distance de l'ancrage, puis si le câble suffit pour un ancrage à 2,1 m.
+
+**Raisonnement.** Démonstration directe : le mât vertical et le sol horizontal font un angle droit, on applique le théorème de Pythagore deux fois.
+
+**Étape 1.** Le câble est l'hypoténuse : $5{,}2^2 = 4{,}8^2 + d^2$. On isole $d^2$ :
+
+$$d^2 = 5{,}2^2 - 4{,}8^2 = 27{,}04 - 23{,}04 = 4$$
+
+Une distance est positive, donc $d = \sqrt{4} = 2$ m.
+
+**Étape 2.** Avec l'ancrage à 2,1 m, le câble nécessaire est l'hypoténuse du nouveau triangle :
+
+$$c^2 = 4{,}8^2 + 2{,}1^2 = 23{,}04 + 4{,}41 = 27{,}45$$
+
+On en déduit $c = \sqrt{27{,}45} \approx 5{,}24$ m, plus que les 5,2 m disponibles.
+
+**Conclusion.** L'ancrage doit être à 2 m du pied ; à 2,1 m, il faudrait un câble d'environ 5,24 m : celui de 5,2 m est trop court d'environ 4 cm.
+
+:::
+
+```python run
+from math import sqrt
+
+MAST = 4.8          # m, height of the mast
+CABLE = 5.2         # m, available cable
+DRILLED = 2.1       # m, anchor drilled by the fitter
+
+distance = sqrt(CABLE ** 2 - MAST ** 2)
+print(f"distance de l'ancrage : {distance:.2f} m".replace(".", ","))
+needed = sqrt(MAST ** 2 + DRILLED ** 2)
+print(f"câble nécessaire à {DRILLED} m : {needed:.2f} m".replace(".", ","))
+print(f"manque : {(needed - CABLE) * 100:.0f} cm")
+```
+
+![Exercice 4 : mât vertical de 4,8 m haubané par un câble de 5,2 m, à l'échelle ; ancré à 2 m du pied, le câble est tendu (4,8² + 2² = 5,2²) ; ancré à 2,1 m, il faudrait un câble de √27,45 ≈ 5,24 m (tirets orange)](img/pyth-hauban.svg)
+
+**Sur le graphe.**
+
+- **Câble violet.** Ancré à 2 m, il mesure exactement 5,2 m : $4{,}8^2 + 2^2 = 5{,}2^2$.
+- **Tirets orange.** Ancré à 2,1 m, le câble devrait mesurer environ 5,24 m.
+- **Interprétation.** Éloigner l'ancrage de 10 cm demande 4 cm de câble en plus : le câble de 5,2 m n'atteint plus l'ancrage percé.
+
+## Exercice 5 — Une barre dans une caisse
+
+**Difficulté : 4/5**
+
+Un magasinier doit ranger une barre rigide de 110 cm dans une caisse en forme de pavé droit. La caisse mesure 80 cm de long, 60 cm de large et 50 cm de haut. On néglige l'épaisseur de la barre.
+
+1. La barre tient-elle à plat au fond de la caisse ?
+2. Calculer la longueur de la diagonale $AG$ de la caisse, d'un coin du fond au coin opposé du couvercle.
+3. La barre peut-elle entrer dans la caisse fermée ?
+
+**Solution**
+
+1. **À plat.** La plus grande longueur au fond est la diagonale $AC$ du rectangle de 80 cm sur 60 cm :
+
+   $$AC = \sqrt{80^2 + 60^2} = \sqrt{6\,400 + 3\,600} = \sqrt{10\,000} = 100 \text{ cm}$$
+
+   La barre de 110 cm ne tient pas à plat.
+
+2. **Diagonale de la caisse.** L'arête $[CG]$ est verticale, donc perpendiculaire au fond : le triangle $ACG$ est rectangle en $C$.
+
+   $$AG = \sqrt{100^2 + 50^2} = \sqrt{12\,500} \approx 111{,}8 \text{ cm}$$
+
+3. **Caisse fermée.** $110 < 111{,}8$ : la barre entre, posée en biais d'un coin du fond au coin opposé du couvercle.
+
+::: demonstration
+
+**Données.** Pavé droit de 80 cm × 60 cm × 50 cm ; barre de 110 cm d'épaisseur négligeable.
+
+**On cherche.** La diagonale du fond, la diagonale de la caisse, puis si la barre entre.
+
+**Raisonnement.** Démonstration directe : on applique le théorème de Pythagore dans deux triangles rectangles successifs, d'abord dans le fond, puis dans un plan vertical.
+
+**Étape 1.** Le fond est un rectangle : le triangle $ABC$ est rectangle en $B$. D'après le théorème de Pythagore :
+
+$$AC^2 = 80^2 + 60^2 = 6\,400 + 3\,600 = 10\,000$$
+
+On en déduit $AC = \sqrt{10\,000} = 100$ cm, et $100 < 110$ : la barre ne tient pas à plat.
+
+**Étape 2.** L'arête $[CG]$ est perpendiculaire au fond, donc à la droite $(AC)$ tracée dans ce fond : le triangle $ACG$ est rectangle en $C$.
+
+$$AG^2 = AC^2 + CG^2 = 100^2 + 50^2 = 10\,000 + 2\,500 = 12\,500$$
+
+On prend la racine carrée : $AG = \sqrt{12\,500} \approx 111{,}8$ cm.
+
+**Étape 3.** La plus grande longueur dans la caisse est $AG \approx 111{,}8$ cm, et $110 < 111{,}8$ : la barre entre en biais.
+
+**Conclusion.** La diagonale du fond mesure 100 cm, trop peu pour la barre ; la diagonale de la caisse mesure environ 111,8 cm : la barre de 110 cm entre dans la caisse fermée, posée de $A$ à $G$.
+
+:::
+
+```python run
+from math import sqrt
+
+LENGTH = 80    # cm
+WIDTH = 60     # cm
+HEIGHT = 50    # cm
+BAR = 110      # cm, rigid bar
+
+floor_diagonal = sqrt(LENGTH ** 2 + WIDTH ** 2)
+box_diagonal = sqrt(floor_diagonal ** 2 + HEIGHT ** 2)
+print(f"diagonale du fond AC = {floor_diagonal:g} cm")
+print(f"diagonale de la caisse AG = {box_diagonal:.1f} cm".replace(".", ","))
+print("la barre entre" if BAR <= box_diagonal else "la barre n'entre pas")
+```
+
+![Exercice 5 : caisse de 80 × 60 × 50 cm en perspective cavalière ; diagonale du fond (orange) √(80² + 60²) = 100 cm ; elle forme un angle droit avec l'arête verticale de 50 cm ; diagonale de la caisse (violet) √(100² + 50²) ≈ 111,8 cm, plus longue que la barre de 110 cm](img/pyth-caisse.svg)
+
+**Sur le graphe.**
+
+- **Diagonale orange.** Elle traverse le fond de $A$ à $C$ : 100 cm.
+- **Angle droit en C.** L'arête verticale $[CG]$ de 50 cm est perpendiculaire à la diagonale du fond.
+- **Diagonale violette.** $AG \approx 111{,}8$ cm est la plus grande longueur que la caisse peut contenir.
+- **Interprétation.** La barre de 110 cm ne passe qu'en biais, en utilisant les trois dimensions.
+
+## Exercice 6 — Équerrage d'un plateau par la méthode 3-4-5
+
+**Difficulté : 4/5**
 
 **Énoncé.** Un monteur fixe un plateau sur un montant vertical. Il marque le coin $A$, un point $B$ à 30 cm sur le montant, un point $C$ à 40 cm sur le plateau, et mesure la diagonale $BC$ au mètre ruban. Le plan impose un équerrage à ±0,5° près.
 
@@ -375,6 +571,103 @@ for k, (a, b) in [(1, (30, 40)), (2, (60, 80))]:
 
 **Décision : on refuse le montage (92,4°, hors tolérance), on règle le plateau, puis on recontrôle avec un triangle 60-80-100 cm, qui donne une tolérance de lecture de ±4 mm au lieu de ±2 mm.**
 
+## Exercice 7 — Découper la jambe de force d'une potence murale (exercice pivot : fabrication)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un soudeur fabrique une potence murale. Le bras $[AB]$, horizontal, mesure 1,6 m ; il est fixé au mur vertical en $A$.
+
+La jambe de force $[BD]$ part du mur en $D$, 1,2 m sous $A$, et rejoint le bout $B$ du bras. Un raidisseur vertical $[EF]$ relie le bras, en $E$ à 0,6 m du mur, à la jambe de force, en $F$. Les longueurs sont prises d'axe en axe.
+
+![Exercice 7, la potence murale (schéma) : bras horizontal AB de 1,6 m fixé au mur en A, jambe de force BD fixée au mur en D, 1,2 m sous A, et soudée au bout B ; raidisseur vertical EF entre le bras, en E à 0,6 m du mur, et la jambe de force, en F ; la charge pend en B](img/pyth-potence-murale.svg)
+
+**Rappel.** Le [théorème de Thalès](thales-mise-a-lechelle.md) : si deux droites parallèles coupent les côtés d'un triangle, elles forment un triangle réduit dont les côtés sont proportionnels à ceux du grand triangle. Ici, $(EF)$ et $(AD)$ sont deux verticales, donc parallèles.
+
+1. Calculer la longueur $BD$ de la jambe de force.
+2. Avec le théorème de Thalès dans le triangle $ABD$, calculer $EF$ et $BF$.
+3. Contrôler les résultats : le triangle $BEF$ vérifie-t-il l'égalité de Pythagore ?
+4. Le soudeur a une barre de 3 m. Chaque coupe consomme 4 mm (trait de scie). Peut-il y tailler la jambe de force et le raidisseur ? Quelle chute reste-t-il ?
+
+**Solution**
+
+1. **Jambe de force.** Le mur est vertical et le bras horizontal : $ABD$ est rectangle en $A$. Avec le théorème de Pythagore, $BD = \sqrt{1{,}6^2 + 1{,}2^2} = \sqrt{4} = 2$ m.
+2. **Thalès.** $E$ est sur $[BA]$, $F$ sur $[BD]$, et $(EF)$ est parallèle à $(AD)$. Le rapport de réduction vaut $BE / BA = 1 / 1{,}6 = 0{,}625$, d'où $EF = 0{,}625 \times 1{,}2 = 0{,}75$ m et $BF = 0{,}625 \times 2 = 1{,}25$ m.
+3. **Contrôle.** $1^2 + 0{,}75^2 = 1{,}5625$ et $1{,}25^2 = 1{,}5625$ : l'égalité est vérifiée, les calculs sont cohérents.
+4. **Découpe.** $2 + 0{,}75 = 2{,}75$ m de pièces, plus 8 mm de traits de scie : la barre de 3 m suffit, et il reste une chute de 242 mm.
+
+::: demonstration
+
+**Données.** $AB = 1{,}6$ m horizontal ; $AD = 1{,}2$ m vertical ; $AE = 0{,}6$ m ; $(EF)$ vertical ; barre de 3 m ; trait de scie de 4 mm par coupe.
+
+**On cherche.** $BD$, puis $EF$ et $BF$, un contrôle de ces valeurs, et la chute de la barre.
+
+**Raisonnement.** Démonstration directe : le théorème de Pythagore dans $ABD$, le théorème de Thalès dans les triangles emboîtés $BEF$ et $BAD$, puis la réciproque du théorème de Pythagore comme contrôle.
+
+**Étape 1, la jambe de force.** Le triangle $ABD$ est rectangle en $A$ ; d'après le théorème de Pythagore :
+
+$$BD^2 = AB^2 + AD^2 = 1{,}6^2 + 1{,}2^2 = 2{,}56 + 1{,}44 = 4$$
+
+On en déduit $BD = \sqrt{4} = 2$ m.
+
+**Étape 2, le rapport de Thalès.** $E$ est sur $[BA]$ avec $BE = 1{,}6 - 0{,}6 = 1$ m. Les droites $(EF)$ et $(AD)$ sont verticales, donc parallèles. D'après le théorème de Thalès :
+
+$$\frac{BE}{BA} = \frac{EF}{AD} = \frac{BF}{BD} = \frac{1}{1{,}6} = 0{,}625$$
+
+**Étape 3, les longueurs.** On multiplie chaque côté du grand triangle par 0,625 :
+
+$$EF = 0{,}625 \times 1{,}2 = 0{,}75 \text{ m} \qquad BF = 0{,}625 \times 2 = 1{,}25 \text{ m}$$
+
+**Étape 4, le contrôle.** On compare les deux membres de l'égalité de Pythagore dans le triangle $BEF$ :
+
+$$BE^2 + EF^2 = 1^2 + 0{,}75^2 = 1 + 0{,}5625 = 1{,}5625$$
+
+Or $BF^2 = 1{,}25^2 = 1{,}5625$ : d'après la réciproque du théorème de Pythagore, $BEF$ est rectangle en $E$, comme le raidisseur vertical sous le bras horizontal. Les longueurs calculées sont cohérentes.
+
+**Étape 5, la découpe.** Deux pièces demandent deux coupes, soit $2 \times 4 = 8$ mm. On fait le bilan en millimètres :
+
+$$3\,000 - 2\,000 - 750 - 8 = 242 \text{ mm}$$
+
+**Conclusion.** La jambe de force mesure 2 m, le raidisseur 0,75 m, et $BF = 1{,}25$ m ; le contrôle par la réciproque confirme ces valeurs. La barre de 3 m suffit, avec une chute de 242 mm.
+
+:::
+
+```python run
+from math import sqrt, isclose
+
+ARM = 1.6            # m, horizontal arm AB
+WALL_DROP = 1.2      # m, AD on the wall
+STIFFENER_AT = 0.6   # m, AE, stiffener distance from the wall
+BAR = 3000           # mm, available bar
+SAW_CUT = 4          # mm, lost at each cut
+PIECES = 2           # brace and stiffener
+
+
+def fr(value):
+    return f"{value:g}".replace(".", ",")
+
+brace = sqrt(ARM ** 2 + WALL_DROP ** 2)
+ratio = (ARM - STIFFENER_AT) / ARM
+stiffener = ratio * WALL_DROP
+brace_part = ratio * brace
+print(f"BD = {fr(brace)} m ; rapport = {fr(ratio)} ; EF = {fr(stiffener)} m ; BF = {fr(brace_part)} m")
+check = (ARM - STIFFENER_AT) ** 2 + stiffener ** 2
+verdict = "égalité vérifiée" if isclose(check, brace_part ** 2) else "pas d'égalité"
+print(f"BE² + EF² = {fr(check)} ; BF² = {fr(brace_part ** 2)} : {verdict}")
+offcut = BAR - round(brace * 1000) - round(stiffener * 1000) - PIECES * SAW_CUT
+print(f"chute = {offcut} mm")
+```
+
+![Exercice 7, résultats à l'échelle : triangle ABD rectangle en A (bleu), BD = 2 m ; petit triangle EBF (orange), réduction de ABD de rapport BE / BA = 1 / 1,6 = 0,625 ; EF = 0,75 m et BF = 1,25 m ; contrôle 1² + 0,75² = 1,5625 = 1,25² ; dans une barre de 3 m, il reste une chute de 242 mm](img/pyth-potence-murale-graphe.svg)
+
+**Sur le graphe.**
+
+- **Triangle bleu.** $ABD$ est rectangle en $A$ ; sa jambe de force mesure 2 m.
+- **Triangle orange.** $EBF$ est une réduction de $ABD$, de rapport 0,625 : le raidisseur mesure 0,75 m.
+- **Proportions.** Les côtés 1,2 ; 1,6 ; 2 sont ceux du triangle 3-4-5 multipliés par 0,4.
+- **Interprétation.** Le petit triangle, lui aussi rectangle, est le triangle 3-4-5 multiplié par 0,25 : le contrôle par la réciproque le confirme.
+
+**Décision : on taille la jambe de force (2 000 mm) et le raidisseur (750 mm) dans une seule barre de 3 m ; il reste une chute de 242 mm. Au montage, on contrôle l'équerre en A par la méthode 3-4-5.**
+
 # Ce qu'il faut retenir
 
 - Dans un triangle rectangle, l'hypoténuse est le plus grand côté, en face de l'angle droit :
@@ -390,12 +683,14 @@ for k, (a, b) in [(1, (30, 40)), (2, (60, 80))]:
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer l'hypoténuse | $BC = \sqrt{AB^2 + AC^2}$ | Les formules |
-| Calculer un côté de l'angle droit | $AB = \sqrt{BC^2 - AC^2}$ | Exemple travaillé |
-| Prouver un angle droit | réciproque : comparer $BC^2$ et $AB^2 + AC^2$ | Exercice 1 |
-| Savoir si l'angle est trop ouvert | $BC^2 > AB^2 + AC^2$ : obtus | Exercices 1 et 3 |
-| Contrôler une plaque rectangulaire | mesurer les deux diagonales | Exercice 2 |
-| Contrôler un équerrage en atelier | triangle 3-4-5, au plus grand possible | Exercice 3 |
+| Calculer l'hypoténuse | $BC = \sqrt{AB^2 + AC^2}$ | Exercice 1 |
+| Calculer un côté de l'angle droit | $AB = \sqrt{BC^2 - AC^2}$ | Exercice 4 |
+| Prouver un angle droit | réciproque : comparer $BC^2$ et $AB^2 + AC^2$ | Exercices 2 et 7 |
+| Savoir si l'angle est trop ouvert | $BC^2 > AB^2 + AC^2$ : obtus | Exercices 2 et 6 |
+| Contrôler une plaque rectangulaire | mesurer les deux diagonales | Exercice 3 |
+| Contrôler un équerrage en atelier | triangle 3-4-5, au plus grand possible | Exercice 6 |
+| Calculer la diagonale d'un pavé | Pythagore deux fois : fond, puis hauteur | Exercice 5 |
+| Calculer une pièce coupée par une parallèle | Thalès dans le triangle, contrôle par Pythagore | Exercice 7 |
 
 # Ressources et liens
 

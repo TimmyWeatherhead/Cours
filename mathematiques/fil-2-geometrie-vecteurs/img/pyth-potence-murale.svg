@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7, la potence murale (schéma) : bras horizontal AB de 1,6 m fixé au mur en A, jambe de force BD fixée au mur en D, 1,2 m sous A, et soudée au bout B ; raidisseur vertical EF entre le bras, en E à 0,6 m du mur, et la jambe de force, en F ; la charge pend en B</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="150" y="40" width="30" height="340" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+<line x1="150.0" y1="62.0" x2="162.0" y2="50.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="78.0" x2="162.0" y2="66.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="94.0" x2="162.0" y2="82.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="110.0" x2="162.0" y2="98.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="126.0" x2="162.0" y2="114.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="142.0" x2="162.0" y2="130.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="158.0" x2="162.0" y2="146.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="174.0" x2="162.0" y2="162.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="190.0" x2="162.0" y2="178.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="206.0" x2="162.0" y2="194.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="222.0" x2="162.0" y2="210.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="238.0" x2="162.0" y2="226.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="254.0" x2="162.0" y2="242.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="270.0" x2="162.0" y2="258.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="286.0" x2="162.0" y2="274.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="302.0" x2="162.0" y2="290.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="318.0" x2="162.0" y2="306.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="334.0" x2="162.0" y2="322.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="350.0" x2="162.0" y2="338.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="366.0" x2="162.0" y2="354.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="150.0" y1="382.0" x2="162.0" y2="370.0" stroke="#6b7280" stroke-width="1.2"/>
+<line x1="180.0" y1="90.0" x2="484.0" y2="90.0" stroke="#2563eb" stroke-width="9"/>
+<line x1="180.0" y1="318.0" x2="484.0" y2="90.0" stroke="#7c3aed" stroke-width="7"/>
+<line x1="294.0" y1="90.0" x2="294.0" y2="232.5" stroke="#059669" stroke-width="6"/>
+<polyline points="194.0,90.0 194.0,104.0 180.0,104.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<polyline points="306.0,90.0 306.0,102.0 294.0,102.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+<circle cx="180.0" cy="90.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<circle cx="484.0" cy="90.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="496.0" y="80.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<circle cx="180.0" cy="318.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="168.0" y="336.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">D</text>
+<circle cx="294.0" cy="90.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="294.0" y="76.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text>
+<circle cx="294.0" cy="232.5" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="238.5" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">F</text>
+<line x1="484.0" y1="96.0" x2="484.0" y2="160.0" stroke="#dc2626" stroke-width="3.5" marker-end="url(#ar)"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="494.0" y="150.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">charge</text>
+<line x1="180.0" y1="60.0" x2="484.0" y2="60.0" stroke="#1f2937" stroke-width="1.4" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="332.0" y="54.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">AB = 1,6 m</text>
+<line x1="210.0" y1="90.0" x2="210.0" y2="90.0" stroke="#1f2937" stroke-width="0"/>
+<line x1="120.0" y1="90.0" x2="120.0" y2="318.0" stroke="#1f2937" stroke-width="1.4" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="114.0" y="209.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">AD = 1,2 m</text>
+<line x1="180.0" y1="130.0" x2="294.0" y2="130.0" stroke="#1f2937" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="237.0" y="124.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">AE = 0,6 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="382.0" y="249.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">jambe de force BD</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="284.0" y="186.2" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">raidisseur EF</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="150.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">bras AB horizontal</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="178.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">jambe de force BD</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="206.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">raidisseur EF vertical</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="240.0" font-size="13" fill="#1f2937" text-anchor="middle">longueurs d&#x27;axe en axe</text>
+</svg>
