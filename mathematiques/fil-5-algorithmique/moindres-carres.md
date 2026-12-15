@@ -243,8 +243,8 @@ a = sxy / sxx
 b = mU - a * mF
 res = [u - (a * f + b) for f, u in zip(F, U)]
 r2 = 1 - sum(r * r for r in res) / sum((u - mU) ** 2 for u in U)
-print(f"U = {a:.5f} F + {b:.4f}   r² = {r2:.6f}")
-print(f"U = 2,40 V  ->  F = {(2.40 - b) / a:.1f} N")
+print(f"U = {a:.5f} F + {b:.4f}   r² = {r2:.6f}".replace(".", ","))
+print(f"U = 2,40 V  ->  F = {(2.40 - b) / a:.1f} N".replace(".", ","))
 ```
 
 ![1. Les quatre points d'étalonnage et la droite U = 0,01521 F + 0,001. 2. Zoom de 140 à 165 N : le point moyen (150 ; 2,2825), marqué d'une croix, est sur la droite ; la lecture U = 2,40 V, un peu plus haut, renvoyée sur la droite donne F ≈ 157,7 N](img/mc-graphe-ex.svg)
@@ -260,7 +260,7 @@ print(f"U = 2,40 V  ->  F = {(2.40 - b) / a:.1f} N")
 
 $$\frac{0{,}001}{0{,}01521} \approx 0{,}07\text{ N}$$
 
-négligeable ici. L'exercice 3 montre un capteur où il ne l'est plus.
+négligeable ici. L'exercice 6 montre un capteur où il ne l'est plus.
 
 # Pièges classiques
 
@@ -276,7 +276,83 @@ négligeable ici. L'exercice 3 montre un capteur où il ne l'est plus.
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Estimer, puis calculer
+## Exercice 1 — La consommation d'une machine
+
+**Difficulté : 1/5**
+
+**Énoncé.** On relève l'énergie $E$ (en kWh) consommée par une machine selon sa durée de marche $x$ (en heures) :
+
+| $x$ (h) | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| $E$ (kWh) | 3 | 5 | 6 | 8 |
+
+1. Calculer le point moyen.
+2. Calculer la droite des moindres carrés $E = ax + b$.
+3. Que représentent $a$ et $b$ pour la machine ?
+
+**Solution**
+
+1. **Point moyen.** $\bar{x} = 2{,}5$ et $\bar{E} = 22 / 4 = 5{,}5$.
+2. **La droite.** Les écarts de $x$ valent $-1{,}5$ ; $-0{,}5$ ; $0{,}5$ ; $1{,}5$ et ceux de $E$ valent $-2{,}5$ ; $-0{,}5$ ; $0{,}5$ ; $2{,}5$. La somme des produits vaut 8 et celle des carrés des écarts de $x$ vaut 5 : $a = 8 / 5 = 1{,}6$, puis $b = 5{,}5 - 1{,}6 \times 2{,}5 = 1{,}5$. La droite est $E = 1{,}6x + 1{,}5$.
+3. **Sens physique.** $a = 1{,}6$ kWh par heure de marche ; $b = 1{,}5$ kWh, l'énergie de mise en route.
+
+::: demonstration
+
+**Données.** Les points $(1 \,;\, 3)$, $(2 \,;\, 5)$, $(3 \,;\, 6)$, $(4 \,;\, 8)$.
+
+**On cherche.** La droite des moindres carrés $E = ax + b$.
+
+**Raisonnement.** Démonstration directe : on applique les formules du cours : la pente est la somme des produits des écarts divisée par la somme des carrés des écarts de $x$, puis $b = \bar{E} - a\bar{x}$.
+
+**Étape 1, le point moyen.**
+
+$$\bar{x} = \frac{1 + 2 + 3 + 4}{4} = 2{,}5 \qquad \bar{E} = \frac{3 + 5 + 6 + 8}{4} = 5{,}5$$
+
+**Étape 2, les sommes.** On fait la somme des produits des écarts :
+
+$$3{,}75 + 0{,}25 + 0{,}25 + 3{,}75 = 8$$
+
+La somme des carrés des écarts de $x$ vaut $2{,}25 + 0{,}25 + 0{,}25 + 2{,}25 = 5$.
+
+**Étape 3, les coefficients.**
+
+$$a = \frac{8}{5} = 1{,}6 \qquad b = 5{,}5 - 1{,}6 \times 2{,}5 = 1{,}5$$
+
+**Conclusion.** La droite des moindres carrés est $E = 1{,}6x + 1{,}5$ ; ses résidus valent $-0{,}1$ ; $0{,}3$ ; $-0{,}3$ ; $0{,}1$.
+
+:::
+
+```python run
+HOURS = [1, 2, 3, 4]
+ENERGY = [3, 5, 6, 8]     # kWh
+
+
+def fr(value):
+    return f"{round(value, 3):g}".replace(".", ",").replace("-", "−")
+
+mean_x = sum(HOURS) / len(HOURS)
+mean_e = sum(ENERGY) / len(ENERGY)
+sxy = sum((x - mean_x) * (e - mean_e) for x, e in zip(HOURS, ENERGY))
+sxx = sum((x - mean_x) ** 2 for x in HOURS)
+slope = sxy / sxx
+intercept = mean_e - slope * mean_x
+print(f"point moyen ({fr(mean_x)} ; {fr(mean_e)})")
+print(f"E = {fr(slope)} x + {fr(intercept)}")
+print("résidus :", " ; ".join(fr(e - (slope * x + intercept)) for x, e in zip(HOURS, ENERGY)))
+```
+
+![Exercice 1 : consommation E en kWh selon la durée de marche x en heures : points (1 ; 3), (2 ; 5), (3 ; 6), (4 ; 8) ; droite des moindres carrés E = 1,6x + 1,5 passant par le point moyen (2,5 ; 5,5) ; résidus −0,1 ; 0,3 ; −0,3 ; 0,1](img/mc-energie.svg)
+
+**Sur le graphe.**
+
+- **Points orange.** Les quatre relevés.
+- **Croix violette.** Le point moyen $(2{,}5 \,;\, 5{,}5)$, par lequel passe la droite.
+- **Traits rouges.** Les résidus, de $-0{,}3$ à $0{,}3$ kWh, de part et d'autre de la droite.
+- **Interprétation.** L'ordonnée à l'origine, 1,5 kWh, se lit sur l'axe : c'est ce que la machine consomme avant même de produire.
+
+## Exercice 2 — Estimer, puis calculer
+
+**Difficulté : 2/5**
 
 On a relevé les points $(1 ; 2)$, $(2 ; 4{,}1)$, $(3 ; 5{,}9)$, $(4 ; 8{,}2)$.
 
@@ -333,9 +409,9 @@ sxy = sum((xi - mx) * (yi - my) for xi, yi in zip(x, y))
 sxx = sum((xi - mx) ** 2 for xi in x)
 a = sxy / sxx
 b = my - a * mx
-print("pente à vue :", round((8.2 - 2) / 3, 2))
-print(f"y = {a:.2f} x {b:+.2f}")
-print("résidus :", [round(yi - (a * xi + b), 2) for xi, yi in zip(x, y)])
+print(f"pente à vue : {(8.2 - 2) / 3:.2f}".replace(".", ","))
+print(f"y = {a:.2f} x {b:+.2f}".replace(".", ",").replace("-", "− "))
+print("résidus :", " ; ".join(f"{yi - (a * xi + b):.2f}".replace(".", ",") for xi, yi in zip(x, y)))
 ```
 
 ![Les quatre points, la droite des moindres carrés y = 2,04x − 0,05 en bleu et la droite à vue passant par le premier et le dernier point, de pente ≈ 2,07, en pointillés ; les résidus 0,01 ; 0,07 ; −0,17 ; 0,09](img/mc-graphe-ex1.svg)
@@ -347,7 +423,9 @@ print("résidus :", [round(yi - (a * xi + b), 2) for xi, yi in zip(x, y)])
 - **Plus grand résidu.** Au point $(3 \,;\, 5{,}9)$ : $5{,}9 - (2{,}04 \times 3 - 0{,}05) = -0{,}17$, sous la droite.
 - **Interprétation.** La meilleure droite n'est pas celle qui touche le plus de points.
 
-## Exercice 2 — Juger un étalonnage par ses résidus
+## Exercice 3 — Juger un étalonnage par ses résidus
+
+**Difficulté : 3/5**
 
 On reprend le capteur de l'exemple travaillé, dont la droite est $U = 0{,}01521\,F + 0{,}001$.
 
@@ -398,10 +476,10 @@ $$r^2 = 1 - \frac{7 \times 10^{-5}}{11{,}567} \approx 0{,}999994$$
 F = [0, 100, 200, 300]
 U = [0.000, 1.520, 3.050, 4.560]
 res = [u - (0.01521 * f + 0.001) for f, u in zip(F, U)]
-print("résidus (mV) :", [round(1000 * r) for r in res], " somme (mV) :", round(1000 * sum(res)))
+print("résidus (mV) :", " ; ".join(str(round(1000 * r)) for r in res), "  somme (mV) :", round(1000 * sum(res)))
 mU = sum(U) / 4
 r2 = 1 - sum(r * r for r in res) / sum((u - mU) ** 2 for u in U)
-print("r² =", round(r2, 6))
+print(f"r² = {r2:.6f}".replace(".", ","))
 ```
 
 ![Les résidus du capteur en millivolts, en fonction de la force : −1, −2, +7, −4 mV, sans tendance ; la ligne zéro est la droite d'étalonnage](img/mc-graphe-ex2.svg)
@@ -412,7 +490,171 @@ print("r² =", round(r2, 6))
 - **Allure.** Ils sont petits et dispersés au hasard autour de zéro, sans tendance.
 - **Interprétation.** C'est le signe d'un bon ajustement : on juge un étalonnage sur ce graphe, et non sur $r^2$ seul.
 
-## Exercice 3 — Étalonner une cellule de charge (exercice pivot : métrologie)
+## Exercice 4 — La raideur d'un ressort : une droite par l'origine
+
+**Difficulté : 3/5**
+
+**Énoncé.** On charge un ressort et on mesure son allongement $x$ (en mm) et la force $F$ (en N) :
+
+| $x$ (mm) | 2 | 4 | 6 | 8 |
+|---|---|---|---|---|
+| $F$ (N) | 41 | 79 | 122 | 158 |
+
+La loi de Hooke impose $F = kx$ : la droite doit passer par l'origine.
+
+1. Montrer que la somme $S(k) = \sum (F_i - kx_i)^2$ est minimale pour $k = \frac{\sum x_i F_i}{\sum x_i^2}$.
+2. Calculer $k$.
+3. La droite libre des moindres carrés vaut $F = 19{,}7x + 1{,}5$. Laquelle retenir ?
+
+**Solution**
+
+1. **Le minimum.** $S$ est un polynôme du second degré en $k$, de coefficient dominant $\sum x_i^2 > 0$. Sa dérivée $S'(k) = -2\sum x_i(F_i - kx_i)$ s'annule pour $k = \sum x_i F_i / \sum x_i^2$, où $S$ est minimale.
+2. **La raideur.** $\sum x_i F_i = 2\,394$ et $\sum x_i^2 = 120$ : $k = 19{,}95$ N/mm.
+3. **Le choix.** On retient $F = 19{,}95x$. Le décalage de 1,5 N de la droite libre n'a pas de sens physique : sans allongement, le ressort n'exerce aucune force.
+
+::: demonstration
+
+**Données.** Quatre couples $(x_i \,;\, F_i)$ ; modèle $F = kx$.
+
+**On cherche.** La valeur de $k$ qui rend minimale $S(k) = \sum (F_i - kx_i)^2$.
+
+**Raisonnement.** Démonstration directe : $S$ est une fonction du second degré en $k$ ; on étudie le signe de sa dérivée.
+
+**Étape 1, la dérivée.** On dérive chaque carré par rapport à $k$ :
+
+$$S'(k) = \sum 2(F_i - kx_i)(-x_i) = -2\sum x_i F_i + 2k\sum x_i^2$$
+
+**Étape 2, le signe.** $\sum x_i^2 > 0$, donc $S'(k)$ est négative puis positive, et s'annule pour :
+
+$$k = \frac{\sum x_i F_i}{\sum x_i^2}$$
+
+$S$ y atteint son minimum.
+
+**Étape 3, les sommes.**
+
+$$\sum x_i F_i = 82 + 316 + 732 + 1\,264 = 2\,394 \qquad \sum x_i^2 = 4 + 16 + 36 + 64 = 120$$
+
+**Étape 4, la raideur.**
+
+$$k = \frac{2\,394}{120} = 19{,}95 \text{ N/mm}$$
+
+**Conclusion.** La droite par l'origine des moindres carrés est $F = 19{,}95x$ ; c'est le modèle conforme à la loi de Hooke.
+
+:::
+
+```python run
+STRETCH = [2, 4, 6, 8]          # mm
+FORCE = [41, 79, 122, 158]      # N
+
+
+def fr(value):
+    return f"{round(value, 3):g}".replace(".", ",").replace("-", "−")
+
+k = sum(x * f for x, f in zip(STRETCH, FORCE)) / sum(x * x for x in STRETCH)
+print(f"par l'origine : F = {fr(k)} x")
+mean_x = sum(STRETCH) / len(STRETCH)
+mean_f = sum(FORCE) / len(FORCE)
+a = sum((x - mean_x) * (f - mean_f) for x, f in zip(STRETCH, FORCE)) / sum((x - mean_x) ** 2 for x in STRETCH)
+b = mean_f - a * mean_x
+print(f"droite libre : F = {fr(a)} x + {fr(b)}")
+print("résidus par l'origine :", " ; ".join(fr(f - k * x) for x, f in zip(STRETCH, FORCE)))
+```
+
+![Exercice 4 : force F en newtons selon l'allongement x en mm : points (2 ; 41), (4 ; 79), (6 ; 122), (8 ; 158) ; droite par l'origine F = 19,95x (bleu) ; droite libre F = 19,7x + 1,5 (pointillés gris)](img/mc-ressort.svg)
+
+**Sur le graphe.**
+
+- **Points orange.** Les quatre mesures, presque alignées avec l'origine.
+- **Droite bleue.** $F = 19{,}95x$, qui passe par l'origine.
+- **Pointillés gris.** La droite libre, presque confondue : elle coupe l'axe à 1,5 N au lieu de 0.
+- **Interprétation.** Quand la physique impose un point, on l'impose aussi au modèle : on perd un coefficient libre, et la raideur garde son sens.
+
+## Exercice 5 — La loi de Taylor d'un outil de coupe
+
+**Difficulté : 4/5**
+
+**Énoncé.** Des essais de tournage donnent la durée de vie $T$ (en min) d'un outil selon la vitesse de coupe $V$ (en m/min) :
+
+| $V$ (m/min) | 100 | 150 | 200 | 300 |
+|---|---|---|---|---|
+| $T$ (min) | 98 | 30 | 13 | 3,6 |
+
+On cherche une loi de Taylor $T = C\,V^{-n}$.
+
+1. Montrer que $X = \ln V$ et $Y = \ln T$ sont liés par une relation affine.
+2. Ajuster une droite $Y = \alpha X + \beta$ par les moindres carrés ; en déduire $n$ et $C$.
+3. Quelle durée de vie prévoir à 250 m/min ? À quelle vitesse faut-il couper pour qu'un outil dure 15 min ?
+
+**Solution**
+
+1. **Linéarisation.** $\ln T = \ln C - n\ln V$ : $Y = -nX + \ln C$, une droite.
+2. **Ajustement.** Sur les quatre points $(\ln V_i \,;\, \ln T_i)$, on trouve $\alpha \approx -3{,}00$ et $\beta \approx 18{,}43$ : $n \approx 3{,}00$ et $C = e^{18{,}43} \approx 1{,}006 \times 10^8$.
+3. **Prévisions.** $T(250) \approx 6{,}4$ min. Pour $T = 15$ min : $V = (C / 15)^{1/n} \approx 188$ m/min.
+
+::: demonstration
+
+**Données.** Quatre couples $(V_i \,;\, T_i)$ ; modèle $T = C\,V^{-n}$ avec $C > 0$.
+
+**On cherche.** $n$ et $C$ par les moindres carrés sur les logarithmes, puis $T(250)$ et la vitesse pour 15 min.
+
+**Raisonnement.** Démonstration directe : le logarithme transforme la puissance en relation affine ; on applique les formules de la droite des moindres carrés, puis on revient au modèle par l'exponentielle.
+
+**Étape 1, la linéarisation.** $\ln$ transforme un produit en somme et une puissance en produit :
+
+$$\ln T = \ln C + \ln V^{-n} = \ln C - n\ln V$$
+
+**Étape 2, les points transformés.** $X_i = \ln V_i \approx 4{,}605$ ; $5{,}011$ ; $5{,}298$ ; $5{,}704$ et $Y_i = \ln T_i \approx 4{,}585$ ; $3{,}401$ ; $2{,}565$ ; $1{,}281$.
+
+**Étape 3, la droite.** Les formules du cours, appliquées aux $(X_i \,;\, Y_i)$, donnent $\alpha \approx -3{,}001$ et $\beta = \bar{Y} - \alpha\bar{X} \approx 18{,}427$. On identifie $n = -\alpha \approx 3{,}00$ et $\ln C = \beta$, d'où $C = e^{18{,}427} \approx 1{,}006 \times 10^8$.
+
+**Étape 4, la prévision à 250 m/min.**
+
+$$T(250) = C \times 250^{-3{,}001} \approx 6{,}4 \text{ min}$$
+
+**Étape 5, la vitesse pour 15 min.** On isole $V$ dans $15 = C\,V^{-n}$ :
+
+$$V = \left(\frac{C}{15}\right)^{1/n} \approx 188 \text{ m/min}$$
+
+**Conclusion.** La loi ajustée est $T \approx 1{,}006 \times 10^8\,V^{-3}$ ; elle prévoit 6,4 min à 250 m/min, et une durée de 15 min à environ 188 m/min.
+
+:::
+
+```python run
+from math import exp, log
+
+SPEEDS = [100, 150, 200, 300]     # m/min
+LIVES = [98, 30, 13, 3.6]         # min
+PROBE_SPEED = 250                 # m/min
+TARGET_LIFE = 15                  # min
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
+xs = [log(v) for v in SPEEDS]
+ys = [log(t) for t in LIVES]
+mean_x, mean_y = sum(xs) / len(xs), sum(ys) / len(ys)
+alpha = sum((x - mean_x) * (y - mean_y) for x, y in zip(xs, ys)) / sum((x - mean_x) ** 2 for x in xs)
+beta = mean_y - alpha * mean_x
+n, c = -alpha, exp(beta)
+print(f"ln T = {fr(alpha)} ln V + {fr(beta)} ; n ≈ {fr(n, 2)} ; C ≈ {fr(c / 1e8)} × 10⁸")
+print(f"T({PROBE_SPEED}) ≈ {fr(c * PROBE_SPEED ** -n, 1)} min")
+print(f"V pour {TARGET_LIFE} min ≈ {fr((c / TARGET_LIFE) ** (1 / n), 0)} m/min")
+```
+
+![Exercice 5 : loi de Taylor linéarisée ; ln T en fonction de ln V pour V = 100, 150, 200, 300 m/min et T = 98, 30, 13, 3,6 min ; droite des moindres carrés ln T = −3,00 ln V + 18,43, soit T ≈ 1,006 × 10⁸ V⁻³ ; T(250) ≈ 6,4 min ; T = 15 min pour V ≈ 188 m/min](img/mc-taylor.svg)
+
+**Sur le graphe.**
+
+- **Points orange.** Les essais, en coordonnées logarithmiques : ils sont presque alignés.
+- **Droite bleue.** Sa pente, $-3{,}00$, donne directement l'exposant $n$.
+- **Point violet.** La prévision à 250 m/min, $T \approx 6{,}4$ min.
+- **Point vert.** La vitesse qui donne 15 min de durée de vie, environ 188 m/min.
+- **Interprétation.** Une loi en puissance devient une droite en double logarithme : la méthode des moindres carrés s'y applique.
+
+## Exercice 6 — Étalonner une cellule de charge
+
+**Difficulté : 4/5**
 
 **Énoncé.** Une cellule de charge (un pont de jauges) équipe un banc d'essai de traction. On l'étalonne avec des masses étalons et on relève :
 
@@ -510,12 +752,12 @@ mF, mU = sum(F) / 4, sum(U) / 4
 a = sum((f - mF) * (u - mU) for f, u in zip(F, U)) / sum((f - mF) ** 2 for f in F)
 b = mU - a * mF
 res = [u - (a * f + b) for f, u in zip(F, U)]
-print(f"U = {a:.6f} F + {b:.3f}")
-print("lecture 3,10 V :", round((3.10 - b) / a, 1), "N")
-print("décalage à vide :", round(b / a, 1), "N")
-print("résidus (mV) :", [round(1000 * r) for r in res])
+print(f"U = {a:.6f} F + {b:.3f}".replace(".", ","))
+print(f"lecture 3,10 V : {(3.10 - b) / a:.1f} N".replace(".", ","))
+print(f"décalage à vide : {b / a:.1f} N".replace(".", ","))
+print("résidus (mV) :", " ; ".join(str(round(1000 * r)) for r in res))
 e = max(abs(r) for r in res) / a
-print("erreur de linéarité :", round(e, 2), "N, soit", round(100 * e / 750, 2), "%")
+print(f"erreur de linéarité : {e:.2f} N, soit {100 * e / 750:.2f} %".replace(".", ","))
 ```
 
 ![Les quatre points d'étalonnage de la cellule et la droite U = 0,008016 F + 0,019 ; le décalage 0,019 V à F = 0 ; la lecture 3,10 V donne ≈ 384,4 N ; en encart, les résidus +1, +7, −17, +9 mV](img/mc-graphe-ex3.svg)
@@ -528,6 +770,115 @@ print("erreur de linéarité :", round(e, 2), "N, soit", round(100 * e / 750, 2)
 - **Interprétation.** C'est ce point qui fixe l'erreur de linéarité.
 
 **Un étalonnage, ce n'est pas seulement une droite : c'est une sensibilité, un décalage et une erreur de linéarité, chacun converti dans l'unité de la grandeur mesurée.**
+
+## Exercice 7 — Quand réétalonner un capteur qui dérive ? (exercice pivot : métrologie)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Le décalage à vide d'un capteur de force grandit avec le temps. On le mesure chaque mois, en mV :
+
+| mois $t$ | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|
+| décalage $y$ (mV) | 0,3 | 0,8 | 1,5 | 2,4 | 3,0 | 3,7 |
+
+La procédure qualité impose de réétalonner le capteur avant que le décalage ne dépasse 4,5 mV, avec une probabilité d'au moins 97,5 %.
+
+![Exercice 7 : décalage à vide d'un capteur en mV, mesuré chaque mois de 0 à 5 : 0,3 ; 0,8 ; 1,5 ; 2,4 ; 3,0 ; 3,7 ; limite admise 4,5 mV en rouge](img/mc-derive.svg)
+
+**Rappel.** La [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) : si $Y \sim \mathcal{N}(\mu \,;\, \sigma^2)$, alors $P(Y > b) = P\big(Z > (b - \mu)/\sigma\big)$ avec $Z \sim \mathcal{N}(0 \,;\, 1)$ ; $P(Z \leq 1{,}96) \approx 0{,}975$ et $P(Z > 1) \approx 0{,}159$.
+
+**Rappel.** L'[estimation](../fil-4-statistiques/estimation-tests-hypothese.md) d'un écart type : avec $n$ résidus d'un modèle à 2 coefficients, on divise la somme des carrés par $n - 2$.
+
+1. Calculer la droite des moindres carrés $y = at + b$ et ses résidus.
+2. Estimer l'écart type $s$ des résidus.
+3. On admet que le décalage au mois $t$ suit $\mathcal{N}(at + b \,;\, s^2)$. Au mois 6, quelle est la probabilité de dépasser 4,5 mV ?
+4. Jusqu'à quel mois peut-on attendre ? Comparer avec la réponse obtenue sans tenir compte de la dispersion.
+
+**Solution**
+
+1. **La droite.** $\bar{t} = 2{,}5$ et $\bar{y} = 11{,}7 / 6 = 1{,}95$ ; la somme des produits des écarts vaut 12,25 et celle des carrés des écarts de $t$ vaut 17,5. Donc $a = 0{,}7$ mV par mois et $b = 1{,}95 - 0{,}7 \times 2{,}5 = 0{,}2$ mV. Résidus : $0{,}1$ ; $-0{,}1$ ; $-0{,}1$ ; $0{,}1$ ; $0$ ; $0$.
+2. **L'écart type.** La somme des carrés des résidus vaut 0,04 ; $s = \sqrt{0{,}04 / 4} = 0{,}1$ mV.
+3. **Au mois 6.** La moyenne vaut $0{,}7 \times 6 + 0{,}2 = 4{,}4$ mV. $P(Y > 4{,}5) = P(Z > 1) \approx 0{,}159$ : 16 % de risque, trop.
+4. **Le délai.** Il faut $0{,}7t + 0{,}2 + 1{,}96 \times 0{,}1 \leq 4{,}5$, soit $t \leq 5{,}86$ : on réétalonne au mois 5. Sans la dispersion, on aurait trouvé $t \leq 6{,}14$, donc le mois 6, avec 16 % de risque de dépassement.
+
+::: demonstration
+
+**Données.** Six couples $(t_i \,;\, y_i)$ ; limite 4,5 mV ; niveau 97,5 %.
+
+**On cherche.** La droite de dérive, l'écart type des résidus, le risque au mois 6 et le dernier mois sûr.
+
+**Raisonnement.** Démonstration directe : moindres carrés, puis estimation de la dispersion, puis calcul d'une probabilité normale et résolution d'une inéquation.
+
+**Étape 1, les sommes.** Les écarts de $t$ valent $-2{,}5$ à $2{,}5$, de carrés de somme 17,5. Les écarts de $y$ valent $-1{,}65$ ; $-1{,}15$ ; $-0{,}45$ ; $0{,}45$ ; $1{,}05$ ; $1{,}75$, et la somme des produits des écarts vaut :
+
+$$4{,}125 + 1{,}725 + 0{,}225 + 0{,}225 + 1{,}575 + 4{,}375 = 12{,}25$$
+
+**Étape 2, les coefficients.**
+
+$$a = \frac{12{,}25}{17{,}5} = 0{,}7 \qquad b = 1{,}95 - 0{,}7 \times 2{,}5 = 0{,}2$$
+
+**Étape 3, l'écart type.** Les résidus valent $0{,}1$ ; $-0{,}1$ ; $-0{,}1$ ; $0{,}1$ ; 0 ; 0. Avec 6 points et 2 coefficients :
+
+$$s = \sqrt{\frac{4 \times 0{,}01}{6 - 2}} = 0{,}1 \text{ mV}$$
+
+**Étape 4, le risque au mois 6.** On centre et on réduit :
+
+$$P(Y > 4{,}5) = P\left(Z > \frac{4{,}5 - 4{,}4}{0{,}1}\right) = P(Z > 1) \approx 0{,}159$$
+
+**Étape 5, le dernier mois sûr.** On veut $P(Y \leq 4{,}5) \geq 0{,}975$, soit $\frac{4{,}5 - (0{,}7t + 0{,}2)}{0{,}1} \geq 1{,}96$ :
+
+$$0{,}7t \leq 4{,}5 - 0{,}2 - 0{,}196 = 4{,}104$$
+
+d'où $t \leq 5{,}86$ mois.
+
+**Étape 6, sans la dispersion.** La droite seule atteint 4,5 mV pour $0{,}7t = 4{,}3$, soit $t \approx 6{,}14$ mois.
+
+**Conclusion.** La dérive vaut 0,7 mV par mois, avec $s = 0{,}1$ mV. Au mois 6, le risque de dépasser la limite est d'environ 16 % ; il faut réétalonner au plus tard au mois 5.
+
+:::
+
+```python run
+from math import floor, sqrt
+from statistics import NormalDist
+
+MONTHS = [0, 1, 2, 3, 4, 5]
+OFFSETS = [0.3, 0.8, 1.5, 2.4, 3.0, 3.7]    # mV
+LIMIT = 4.5                                 # mV
+CONFIDENCE = 0.975
+PROBE_MONTH = 6
+COEFFICIENTS = 2
+
+
+def fr(value, digits=3):
+    return f"{round(value, digits):g}".replace(".", ",").replace("-", "−")
+
+mean_t = sum(MONTHS) / len(MONTHS)
+mean_y = sum(OFFSETS) / len(OFFSETS)
+a = sum((t - mean_t) * (y - mean_y) for t, y in zip(MONTHS, OFFSETS)) / sum((t - mean_t) ** 2 for t in MONTHS)
+b = mean_y - a * mean_t
+residuals = [y - (a * t + b) for t, y in zip(MONTHS, OFFSETS)]
+s = sqrt(sum(r * r for r in residuals) / (len(MONTHS) - COEFFICIENTS))
+print(f"y = {fr(a)} t + {fr(b)} ; résidus : {' ; '.join(fr(r) for r in residuals)} ; s = {fr(s)} mV")
+risk = 1 - NormalDist(a * PROBE_MONTH + b, s).cdf(LIMIT)
+print(f"risque au mois {PROBE_MONTH} : {fr(risk)}")
+z = NormalDist().inv_cdf(CONFIDENCE)
+safe = (LIMIT - b - z * s) / a
+naive = (LIMIT - b) / a
+print(f"avec dispersion : t ≤ {fr(safe, 2)}, soit le mois {floor(safe)}")
+print(f"sans dispersion : t ≤ {fr(naive, 2)}, soit le mois {floor(naive)}")
+```
+
+![Exercice 7 : droite de dérive y = 0,7t + 0,2 (bleu) et bande de sécurité y + 1,96 × 0,1 (pointillés violets) ; limite 4,5 mV atteinte par la droite en t ≈ 6,14 mois et par la bande en t ≈ 5,86 mois ; au 6e mois, P(décalage > 4,5) ≈ 0,159](img/mc-derive-graphe.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** La dérive moyenne, 0,7 mV par mois, qui passe au milieu des six mesures.
+- **Pointillés violets.** La droite relevée de $1{,}96\,s \approx 0{,}2$ mV : en dessous, on est sûr à 97,5 %.
+- **Croisements avec la limite.** La droite atteint 4,5 mV vers 6,14 mois ; la bande, dès 5,86 mois.
+- **Point vert.** Au mois 6, la moyenne, 4,4 mV, est sous la limite, mais à un seul écart type : 16 % de risque.
+- **Interprétation.** Une droite des moindres carrés prévoit une moyenne ; c'est la dispersion des résidus qui fixe la marge.
+
+**Décision : on réétalonne le capteur tous les 5 mois ; attendre 6 mois, comme le suggère la droite seule, ferait dépasser la limite une fois sur six.**
 
 # Ce qu'il faut retenir
 
@@ -546,11 +897,14 @@ print("erreur de linéarité :", round(e, 2), "N, soit", round(100 * e / 750, 2)
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Ajuster une droite | $a = \frac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2}$, $b = \bar{y} - a\bar{x}$ | Exemple travaillé, exercice 1 |
-| Lire une grandeur à partir du capteur | $F = \frac{U - b}{a}$ | Exemple travaillé, exercice 3 |
-| Juger l'ajustement | $r^2$ et graphe des résidus | Exercice 2 |
-| Chiffrer un décalage à vide | $\frac{b}{a}$ dans l'unité mesurée | Exercice 3 |
-| Chiffrer l'erreur de linéarité | plus grand résidu ÷ $a$, en % de la pleine échelle | Exercice 3 |
+| Ajuster une droite | $a = \frac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2}$, $b = \bar{y} - a\bar{x}$ | Exemple travaillé, exercices 1 et 2 |
+| Lire une grandeur à partir du capteur | $F = \frac{U - b}{a}$ | Exemple travaillé, exercice 6 |
+| Juger l'ajustement | $r^2$ et graphe des résidus | Exercice 3 |
+| Imposer le passage par l'origine | $k = \frac{\sum x_i y_i}{\sum x_i^2}$ | Exercice 4 |
+| Ajuster une loi en puissance | moindres carrés sur $\ln y$ et $\ln x$ | Exercice 5 |
+| Chiffrer un décalage à vide | $\frac{b}{a}$ dans l'unité mesurée | Exercice 6 |
+| Chiffrer l'erreur de linéarité | plus grand résidu ÷ $a$, en % de la pleine échelle | Exercice 6 |
+| Prévoir avec une marge | droite + $1{,}96\,s$, avec $s^2 = \frac{\sum e_i^2}{n - 2}$ | Exercice 7 |
 
 # Ressources et liens
 
