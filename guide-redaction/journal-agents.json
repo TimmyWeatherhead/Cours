@@ -34459,6 +34459,53 @@
         "fingerprint": "ad964d53f385",
         "invariants": "610943872312",
         "drawings": "0e861706736e"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 4,
+        "date": "2026-12-15",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "4881c7c19848",
+        "invariants": "b0f6295a56e1"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 5,
+        "date": "2026-12-15",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "4881c7c19848",
+        "invariants": "b0f6295a56e1"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 6,
+        "date": "2026-12-15",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "4881c7c19848",
+        "invariants": "b0f6295a56e1"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-15",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "4881c7c19848",
+        "invariants": "b0f6295a56e1",
+        "drawings": "242f62f2f129"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-15",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "4881c7c19848",
+        "invariants": "b0f6295a56e1",
+        "drawings": "e1d006b3ac51"
       }
     ],
     "physique/fil-2-mouvement/mrua-chute-libre.md": [

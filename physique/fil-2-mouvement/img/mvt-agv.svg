@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : véhicule autoguidé entre le magasin et la ligne d&#x27;assemblage, à 120 m ; aller à 1,2 m/s, retour à 1,5 m/s ; déchargement mesuré de 35 à 45 s ; objectif 17 livraisons par heure</title>
+<rect x="1" y="1" width="918" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : un véhicule autoguidé entre le magasin et la ligne</text>
+<rect x="60.0" y="120.0" width="140.0" height="110.0" fill="#6b7280" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="182.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">magasin</text>
+<rect x="720.0" y="120.0" width="140.0" height="110.0" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="172.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">ligne</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="192.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">d&#x27;assemblage</text>
+<line x1="200.0" y1="175.0" x2="720.0" y2="175.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="6 4"/>
+<rect x="300.0" y="150.0" width="60.0" height="30.0" fill="#ea580c" fill-opacity="0.3" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="170.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">AGV</text>
+<line x1="380.0" y1="140.0" x2="620.0" y2="140.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="130.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">aller : 1,2 m/s</text>
+<line x1="620.0" y1="210.0" x2="380.0" y2="210.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="232.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">retour : 1,5 m/s</text>
+<line x1="200.0" y1="270.0" x2="720.0" y2="270.0" stroke="#6b7280" stroke-width="1" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="290.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">120 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="260.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">déchargement :</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="280.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">35 à 45 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="324.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">objectif : 17 livraisons par heure</text>
+</svg>
