@@ -51857,62 +51857,6 @@
         "drawings": "94ec9fa3d584"
       }
     ],
-    "conception-industrielle/fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md": [
-      {
-        "agent": "prof",
-        "pass": 1,
-        "date": "2026-12-15",
-        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
-        "findings": "Passe 1 (réécriture) : ligne Programme officiel alignée sur le texte exigé (Cnam CYC9403A, RNCP 39056 puis 42534) ; titres d'approfondissement mis au format « ## Approfondissement : … (BAC+5) » et sections déplacées après la règle 8, avant le fil rouge ; blocs :::: calcul aux étapes [3] et [4] ajoutés pour la criticité de l'exemple (C = 18), l'exercice 2 (4 paires référence/recette dont 2 à bloquer), l'exercice 3 (C = 27 ≥ 18), l'exercice 5 (chemin de 6 jours, marge nulle) et la démonstration de planning (3 et 5 jours) ; vérifications python run ajoutées aux exercices 3, 5 et à la démonstration de planning ; liens vers Cycle de vie, Stage-Gate, Parties prenantes (RACI), Waterfall et chemin critique, Estimation. Sens, exemples et chiffres de Timmy conservés. Aucune instruction adressée aux agents dans le cours.",
-        "fingerprint": "375978bd73b4",
-        "invariants": "3d5f2ba86be5"
-      },
-      {
-        "agent": "prof",
-        "pass": 2,
-        "date": "2026-12-15",
-        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
-        "findings": "Passe 2 (exactitude) : calculs refaits — 20 cartons/min = 1 200 cartons/h soit 40 cartons par palette à 30 palettes/h, 24 cartons/min = 1 440 cartons/h soit 60 cartons par palette à 24 palettes/h (480 kg par palette dans les deux formats, cohérent) ; C = 18 et C = 27 justes ; blocs Python exécutés (27, 6 jours, marge 0, 3 et 5 jours). Exercice 5 : l'énoncé ne disait pas que la mise en place attend les ancrages ni combien dure la validation du sol ; dépendances précisées en liste et hypothèse explicite (validation acquise au début de l'arrêt), qui conserve le résultat de 6 jours de Timmy. Diagramme Mermaid confronté à la règle 5 : conforme.",
-        "fingerprint": "aa9de12ab3c6",
-        "invariants": "4059dd5c82df"
-      },
-      {
-        "agent": "prof",
-        "pass": 3,
-        "date": "2026-12-15",
-        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
-        "findings": "Passe 3 (lecture de l'élève) : cours relu au niveau BAC+3 BUT GMP. Sigles hors programme expliqués à la première apparition : cahier des charges fonctionnel (CdCF), automate programmable industriel (API), conception pilotée par le domaine (DDD) avec une phrase qui définit le contexte borné. Tableau des données complété par le nombre de cartons par palette (40 et 60) pour que l'élève retrouve les cadences. Lien ajouté vers l'analyse fonctionnelle interne. Notions de droit (règlement machines, rôle du fabricant) laissées au niveau de description, sans extrapolation. Formes de phrases trop longues laissées à l'humaniseur.",
-        "fingerprint": "d1d051f055e4",
-        "invariants": "7c9c4cee394b"
-      },
-      {
-        "agent": "sources",
-        "pass": 1,
-        "date": "2026-12-15",
-        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
-        "findings": "Passe 1 (sources officielles) : ligne Programme officiel confrontée au registre (BUT GMP, arrêté du 15 avril 2022, BO spécial n° 4 du 26 mai 2022, et Cnam CYC9403A, RNCP 39056 puis 42534 : citation exacte du registre). Règlement (UE) 2023/1230 : lien EUR-Lex (site officiel) conservé ; EUR-Lex indique une entrée en vigueur au 19 juillet 2023 et une version consolidée datée du 27 juillet 2026 ; application générale au 20 janvier 2027 (article 54). Aujourd'hui (15 décembre 2026) le texte n'est pas encore applicable : « depuis le 20 janvier 2027 » corrigé en « à partir du 20 janvier 2027 » dans le résumé et l'antisèche. Le texte de l'article 54 et l'acte modificatif de la version consolidée n'ont pas pu être lus (page EUR-Lex servie sans le texte) : point ouvert pour Timmy. Le règlement n'est pas au registre tools/official-sources.json : à y ajouter (non fait ici, registre partagé avec d'autres travailleurs). Ressources secondaires (blogs, sites commerciaux, lecoursgratuit) présentes en liste de liens seulement, jamais citées comme source d'une règle : signalées à Timmy.",
-        "fingerprint": "f706473b378c",
-        "invariants": "8c47249c06b3"
-      },
-      {
-        "agent": "humaniseur",
-        "pass": 1,
-        "date": "2026-12-15",
-        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
-        "findings": "Passe 1 (tics) : humanizer.py lancé ; connecteur de remplissage « notamment » employé 3 fois, retiré de la revue d'interface et de « Ce qu'il faut retenir » (énumération remise en phrase avec ses articles). Le « notamment » du règlement (obligations du fabricant) est gardé : la liste n'y est pas exhaustive. Pas d'emphase ni de récapitulatif creux relevés ; l'antithèse « Un jalon n'est pas seulement une date » est notée pour la passe 2. Les 14 phrases de plus de 30 mots restent pour la passe 2.",
-        "fingerprint": "2c81bdc93bf2",
-        "invariants": "8c47249c06b3"
-      },
-      {
-        "agent": "humaniseur",
-        "pass": 2,
-        "date": "2026-12-15",
-        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
-        "findings": "Passe 2 (rythme) : 14 phrases de plus de 30 mots coupées et 16 paragraphes de plus de 60 mots découpés. Obligations du fabricant (phrase de 56 mots) mises en liste étiquetée ; rôle des acteurs reformulé en deux questions ; énoncés des exercices 5, 6 et 7 et étapes des exercices 1 et 7 mis en listes étiquetées ; antithèse « Un jalon n'est pas seulement une date » remplacée par l'affirmation directe, avec le lien Stage-Gate ; partage des responsabilités du site AeroRive redit en deux phrases ; exercice 4, étape 2 : réponse « Non » donnée d'abord, puis les deux conditions. Contrôle humanizer : 0 remarque (rythme uniforme corrigé ligne 69).",
-        "fingerprint": "a8abb0717bf7",
-        "invariants": "eef56009f257"
-      }
-    ],
     "conception-industrielle/fil-2-analyse-technique/amdec-processus-fabrication.md": [
       {
         "agent": "prof",
