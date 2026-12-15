@@ -314,7 +314,79 @@ Cet étalon est une bague lisse mesurée par un programme simple : $s_g$ juge la
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Classer une série
+## Exercice 1 — Trois instruments pour une cote
+
+**Difficulté : 1/5**
+
+**Énoncé.** On doit contrôler une longueur de $40 \pm 0{,}05$ mm. L'atelier dispose de trois instruments :
+
+- **Pied à coulisse.** $U = 20$ µm ;
+- **Micromètre.** $U = 4$ µm ;
+- **Comparateur sur support.** $U = 30$ µm.
+
+1. Calculer la tolérance $T$ en µm, puis le rapport $T/U$ de chaque instrument.
+2. Quels instruments respectent la règle du 4:1 ?
+3. Quelle part de la tolérance reste utile avec chacun ?
+
+**Solution**
+
+1. **Rapports.** $T = 100$ µm ; $T/U$ vaut 5 pour le pied à coulisse, 25 pour le micromètre et environ 3,3 pour le comparateur.
+2. **Règle du 4:1.** Le pied à coulisse et le micromètre conviennent ; le comparateur est refusé.
+3. **Part utile.** $1 - 2U/T$ vaut 60 % pour le pied à coulisse, 92 % pour le micromètre et 40 % pour le comparateur.
+
+::: demonstration
+
+**Données.** Cote $40 \pm 0{,}05$ mm ; $U$ = 20, 4 et 30 µm.
+
+**On cherche.** $T/U$ et la part utile $1 - 2U/T$ pour chaque instrument.
+
+**Raisonnement.** Démonstration directe : on applique la règle du 4:1, puis la formule de la part utile.
+
+**Étape 1, la tolérance.** C'est l'écart entre les deux cotes limites :
+
+$$T = 40{,}05 - 39{,}95 = 0{,}1 \text{ mm} = 100 \text{ µm}$$
+
+**Étape 2, les rapports.** On divise la tolérance par chaque incertitude :
+
+$$\frac{100}{20} = 5 \geq 4 \qquad \frac{100}{4} = 25 \geq 4 \qquad \frac{100}{30} \approx 3{,}3 < 4$$
+
+**Étape 3, la part utile.** Les deux zones d'incertitude mangent $2U$ :
+
+$$1 - \frac{40}{100} = 0{,}60 \qquad 1 - \frac{8}{100} = 0{,}92 \qquad 1 - \frac{60}{100} = 0{,}40$$
+
+**Conclusion.** Le pied à coulisse et le micromètre sont acceptés ; le comparateur, avec 3,3:1, perdrait 60 % de la tolérance dans les zones d'incertitude.
+
+:::
+
+```python run
+TOLERANCE_UM = 100
+MIN_RATIO = 4
+INSTRUMENTS_UM = {"pied à coulisse": 20, "micromètre": 4, "comparateur": 30}
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+for name, expanded in INSTRUMENTS_UM.items():
+    ratio = TOLERANCE_UM / expanded
+    useful = 1 - 2 * expanded / TOLERANCE_UM
+    verdict = "accepté" if ratio >= MIN_RATIO else "refusé"
+    print(f"{name} : T/U = {fr(ratio)}, part utile {useful:.0%}, {verdict}".replace("%", " %"))
+```
+
+![Exercice 1 : tolérance 40 ± 0,05 mm, T = 100 µm ; pied à coulisse U = 20 µm, T/U = 5, part utile 60 % ; micromètre U = 4 µm, T/U = 25, part utile 92 % ; comparateur U = 30 µm, T/U ≈ 3,3, part utile 40 %, refusé](img/dec-instruments.svg)
+
+**Sur le graphe.**
+
+- **Barres.** Chacune représente la tolérance de 100 µm pour un instrument.
+- **Parties orange.** Ce sont les deux zones d'incertitude, de largeur $U$ de chaque côté à l'intérieur.
+- **Parties vertes.** C'est la part où la conformité peut être prouvée.
+- **Interprétation.** Plus $U$ est grand, plus la zone verte rétrécit : sous le 4:1, elle ne fait plus que la moitié de la tolérance.
+
+## Exercice 2 — Classer une série
+
+**Difficulté : 2/5**
 
 Un alésage Ø 50 H7 va de 50,000 à 50,025 mm. On le contrôle avec $U = 2$ µm. Quatre pièces mesurent 50,001 ; 50,012 ; 50,024 et 50,028 mm. Décider chaque pièce selon ISO 14253-1.
 
@@ -371,7 +443,7 @@ for value in MEASUREMENTS:
     print(f"{value:.3f} : {verdict}")
 ```
 
-![Exercice 1 : alésage Ø 50 H7 (50,000 à 50,025 mm) contrôlé avec U = 2 µm ; zone de conformité prouvée de 50,002 à 50,023 ; 50,012 ± 2 : conforme prouvé ; 50,001 ± 2 et 50,024 ± 2 : zone d'incertitude ; 50,028 ± 2 reste au-dessus de 50,025 : non-conformité prouvée](img/dec-graphe-ex1.svg)
+![Exercice 2 : alésage Ø 50 H7 (50,000 à 50,025 mm) contrôlé avec U = 2 µm ; zone de conformité prouvée de 50,002 à 50,023 ; 50,012 ± 2 : conforme prouvé ; 50,001 ± 2 et 50,024 ± 2 : zone d'incertitude ; 50,028 ± 2 reste au-dessus de 50,025 : non-conformité prouvée](img/dec-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -380,7 +452,9 @@ for value in MEASUREMENTS:
 - **Barre rouge.** Celle de 50,028 commence à droite de la limite 50,025.
 - **Interprétation.** Le verdict dépend de la barre entière, pas du point seul.
 
-## Exercice 2 — Qualifier un pied à coulisse
+## Exercice 3 — Qualifier un pied à coulisse
+
+**Difficulté : 3/5**
 
 On contrôle un épaulement de $80 \pm 0{,}1$ mm au pied à coulisse. Le [budget d'incertitude](incertitude-gum-budget.md) de ce pied à coulisse donne $U = 20$ µm.
 
@@ -445,7 +519,7 @@ max_std_dev = gauge_band / (SPREAD_WIDTH * CG_THRESHOLD)
 print(f"s_g maximal pour Cg = 1,33 : {max_std_dev:.1f} µm")
 ```
 
-![Exercice 2 : épaulement 80 ± 0,1 contrôlé au pied à coulisse ; 1. T = 200 µm et U = 20 µm : T/U = 10, 80 % de la tolérance reste utile ; 2. la bande de 20 % de T vaut 40 µm, la cloche des mesures 6 s_g = 36 µm : Cg ≈ 1,11, sous 1,33](img/dec-graphe-ex2.svg)
+![Exercice 3 : épaulement 80 ± 0,1 contrôlé au pied à coulisse ; 1. T = 200 µm et U = 20 µm : T/U = 10, 80 % de la tolérance reste utile ; 2. la bande de 20 % de T vaut 40 µm, la cloche des mesures 6 s_g = 36 µm : Cg ≈ 1,11, sous 1,33](img/dec-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -453,7 +527,167 @@ print(f"s_g maximal pour Cg = 1,33 : {max_std_dev:.1f} µm")
 - **À droite.** La cloche violette, large de 36 µm, remplit presque toute la bande verte de 40 µm.
 - **Interprétation.** Le moyen convient pour l'incertitude, mais il ne laisse pas assez de marge de répétabilité.
 
-## Exercice 3 — Le litige avec le fournisseur (exercice pivot : réception des pièces)
+## Exercice 4 — Un comparateur capable mais décalé
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une cote de $20 \pm 0{,}02$ mm, soit $T = 40$ µm, est contrôlée au comparateur. On mesure 10 fois une cale étalon de 20,000 mm ; les écarts lus, en µm, valent : 1 ; 2 ; 0 ; 1 ; 3 ; 2 ; 1 ; 2 ; 1 ; 2.
+
+1. Calculer le biais moyen et l'écart type $s_g$.
+2. Calculer $C_g$ et $C_{gk}$. Le moyen est-il capable ?
+3. Que devient $C_{gk}$ si l'on corrige le biais en réglant le zéro du comparateur ?
+
+**Solution**
+
+1. **Biais et dispersion.** Le biais moyen vaut $15 / 10 = 1{,}5$ µm, et $s_g = \sqrt{6{,}5 / 9} \approx 0{,}85$ µm.
+2. **Indices.** $C_g = 8 / (6 \times 0{,}85) \approx 1{,}57$ et $C_{gk} = (4 - 1{,}5) / (3 \times 0{,}85) \approx 0{,}98$. La dispersion est bonne, mais le biais fait tomber $C_{gk}$ sous 1,33 : le moyen n'est pas capable en l'état.
+3. **Après réglage.** Sans biais, $C_{gk} = 4 / (3 \times 0{,}85) \approx 1{,}57$, égal à $C_g$ : le moyen devient capable.
+
+::: demonstration
+
+**Données.** $T = 40$ µm ; 10 écarts à l'étalon : 1 ; 2 ; 0 ; 1 ; 3 ; 2 ; 1 ; 2 ; 1 ; 2 µm.
+
+**On cherche.** Le biais, $s_g$, $C_g$ et $C_{gk}$, avant et après réglage.
+
+**Raisonnement.** Démonstration directe : on calcule la moyenne et l'écart type de la série, puis on applique les formules des indices.
+
+**Étape 1, le biais.** La somme des écarts vaut 15 µm :
+
+$$\bar{x} - x_{\text{réf}} = \frac{15}{10} = 1{,}5 \text{ µm}$$
+
+**Étape 2, l'écart type.** Les écarts à 1,5 valent ± 0,5 huit fois et ± 1,5 deux fois. La somme des carrés vaut $8 \times 0{,}25 + 2 \times 2{,}25 = 6{,}5$ :
+
+$$s_g = \sqrt{\frac{6{,}5}{9}} \approx 0{,}85 \text{ µm}$$
+
+**Étape 3, les indices.** La bande vaut $0{,}2\,T = 8$ µm, sa demi-largeur $0{,}1\,T = 4$ µm :
+
+$$C_g = \frac{8}{6 \times 0{,}85} \approx 1{,}57 \qquad C_{gk} = \frac{4 - 1{,}5}{3 \times 0{,}85} \approx 0{,}98$$
+
+**Étape 4, après réglage.** Le biais devient nul :
+
+$$C_{gk} = \frac{4 - 0}{3 \times 0{,}85} \approx 1{,}57 \geq 1{,}33$$
+
+**Conclusion.** Le comparateur disperse peu, $C_g \approx 1{,}57$, mais son biais de 1,5 µm le rend non capable, $C_{gk} \approx 0{,}98$ ; un réglage du zéro suffit à le rendre capable.
+
+:::
+
+```python run
+from statistics import mean, stdev
+
+TOLERANCE_UM = 40
+BAND_SHARE = 0.2
+THRESHOLD = 1.33
+OFFSETS_UM = [1, 2, 0, 1, 3, 2, 1, 2, 1, 2]
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+bias = mean(OFFSETS_UM)
+deviation = stdev(OFFSETS_UM)
+cg = BAND_SHARE * TOLERANCE_UM / (6 * deviation)
+
+
+def cgk(current_bias):
+    return (BAND_SHARE / 2 * TOLERANCE_UM - abs(current_bias)) / (3 * deviation)
+
+
+print(f"biais {fr(bias, 1)} µm, s_g ≈ {fr(deviation)} µm")
+print(f"Cg ≈ {fr(cg)}, Cgk ≈ {fr(cgk(bias))}")
+capable = cg >= THRESHOLD and cgk(bias) >= THRESHOLD
+print("moyen capable" if capable else "moyen non capable en l'état")
+print(f"après réglage du zéro : Cgk ≈ {fr(cgk(0))}")
+```
+
+![Exercice 4 : 10 mesures d'une cale étalon ; écarts 0 à 3 µm, biais moyen 1,5 µm, écart type s_g ≈ 0,85 µm ; bande permise ± 4 µm (20 % de T = 40 µm) ; Cg ≈ 1,57 ; Cgk ≈ 0,98 car la cloche décalée de 1,5 µm s'approche du bord ; après réglage, Cgk ≈ 1,57](img/dec-comparateur.svg)
+
+**Sur le graphe.**
+
+- **Bande verte.** C'est la bande permise au moyen de mesure, ± 4 µm autour de la valeur de l'étalon.
+- **Points bleus.** Ce sont les dix écarts lus ; la cloche bleue a pour écart type 0,85 µm.
+- **Flèche orange.** Elle montre le biais de 1,5 µm qui rapproche la cloche du bord droit.
+- **Cloche violette.** Après réglage du zéro, la cloche est centrée : elle a deux fois plus de marge de chaque côté.
+- **Interprétation.** $C_g$ juge la largeur de la cloche, $C_{gk}$ sa place : un biais se corrige souvent par un simple réglage.
+
+## Exercice 5 — Le risque d'accepter près de la limite
+
+**Difficulté : 4/5**
+
+**Énoncé.** L'arbre Ø 50 g6 a pour limite haute 49,991 mm. La MMT a une incertitude élargie $U = 3{,}2$ µm, soit une incertitude-type $u = U/2 = 1{,}6$ µm. On admet que la valeur vraie suit une [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) centrée sur le résultat $x$, d'écart type $u$.
+
+1. Un arbre mesure 49,990 mm, 1 µm sous la limite. Quelle est la probabilité que sa valeur vraie dépasse la limite ?
+2. Même question pour un arbre mesuré à 49,9878 mm, à $U$ de la limite.
+3. Quelle valeur maximale faut-il accepter pour que ce risque reste sous 0,1 % ?
+
+**Solution**
+
+1. **À 1 µm.** $z = 1 / 1{,}6 = 0{,}625$ et $P(Z > 0{,}625) \approx 27$ % : accepter cet arbre, c'est parier à une chance sur quatre qu'il est mauvais.
+2. **À $U$.** $z = 3{,}2 / 1{,}6 = 2$ et $P(Z > 2) \approx 2{,}3$ % : c'est le risque maximal que laisse la règle de la norme ISO 14253-1.
+3. **Risque 0,1 %.** Il faut $z \geq 3{,}09$, soit $x \leq 49{,}991 - 3{,}09 \times 0{,}0016 \approx 49{,}9861$ mm.
+
+::: demonstration
+
+**Données.** $L_{\max} = 49{,}991$ mm ; $u = 1{,}6$ µm ; résultats 49,990 et 49,9878 mm ; risque visé 0,1 %.
+
+**On cherche.** $P(\text{valeur vraie} > L_{\max})$ pour chaque résultat, puis la limite d'acceptation pour 0,1 %.
+
+**Raisonnement.** Démonstration directe : on centre et on réduit la distance à la limite, puis on lit la loi normale centrée réduite.
+
+**Étape 1, l'arbre à 49,990.** La distance à la limite vaut 1 µm :
+
+$$z = \frac{49{,}991 - 49{,}990}{0{,}0016} = 0{,}625 \qquad P(Z > 0{,}625) \approx 0{,}266$$
+
+**Étape 2, l'arbre à 49,9878.** La distance vaut 3,2 µm, soit $U = 2u$ :
+
+$$z = \frac{3{,}2}{1{,}6} = 2 \qquad P(Z > 2) \approx 0{,}023$$
+
+**Étape 3, la limite pour 0,1 %.** On cherche $z$ tel que $P(Z > z) = 0{,}001$, soit $\Phi(z) = 0{,}999$ ; la table donne $z \approx 3{,}09$ :
+
+$$x \leq 49{,}991 - 3{,}09 \times 0{,}0016 \approx 49{,}9861 \text{ mm}$$
+
+**Conclusion.** Accepter jusqu'à la cote limite laisse jusqu'à 27 % de risque près de la limite ; la règle de la norme le ramène à 2,3 % au plus ; un client qui exige 0,1 % impose une bande de garde de $3{,}09\,u \approx 4{,}9$ µm.
+
+:::
+
+```python run
+from statistics import NormalDist
+
+UPPER_LIMIT_MM = 49.991
+STANDARD_UNCERTAINTY_MM = 0.0016
+RESULTS_MM = [49.990, 49.9878]
+TARGET_RISK = 0.001
+UM_PER_MM = 1000
+
+standard = NormalDist()
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+for result in RESULTS_MM:
+    z = (UPPER_LIMIT_MM - result) / STANDARD_UNCERTAINTY_MM
+    risk = 1 - standard.cdf(z)
+    print(f"x = {fr(result, 4)} : z = {fr(z, 3)}, risque ≈ {fr(100 * risk)} %")
+z_target = standard.inv_cdf(1 - TARGET_RISK)
+acceptance = UPPER_LIMIT_MM - z_target * STANDARD_UNCERTAINTY_MM
+print(f"pour 0,1 % : z ≈ {fr(z_target, 2)}, accepter jusqu'à {fr(acceptance, 4)} mm")
+print(f"bande de garde ≈ {fr(z_target * STANDARD_UNCERTAINTY_MM * UM_PER_MM)} µm")
+```
+
+![Exercice 5 : limite haute 49,991 ; cloches d'écart type u = 1,6 µm centrées sur trois résultats ; à 49,990, 1 µm sous la limite, ≈ 27 % de la cloche dépasse ; à 49,9878, à U de la limite, ≈ 2,3 % ; à 49,9861, ≈ 0,1 %](img/dec-risque.svg)
+
+**Sur le graphe.**
+
+- **Ligne rouge.** C'est la limite haute, 49,991 mm.
+- **Trois cloches.** Chacune est la loi de la valeur vraie pour un résultat ; l'aire coloriée au-delà de la limite est le risque.
+- **Aires.** 27 % à 1 µm de la limite, 2,3 % à $U$, 0,1 % à 4,9 µm.
+- **Interprétation.** Le risque baisse très vite quand on s'éloigne de la limite : la bande de garde achète la sécurité du client au prix de quelques micromètres de tolérance.
+
+## Exercice 6 — Le litige avec le fournisseur
+
+**Difficulté : 4/5**
 
 Votre MMT, avec $U = 3{,}2$ µm, mesure un arbre Ø 50 g6 à 49,9710 mm, et vous le refusez. Le fournisseur le mesure avec son instrument, $U = 4$ µm, et trouve 49,9742 mm. Il conteste le refus.
 
@@ -461,7 +695,7 @@ Votre MMT, avec $U = 3{,}2$ µm, mesure un arbre Ø 50 g6 à 49,9710 mm, et vous
 2. Les deux mesures se contredisent-elles ?
 3. Comment sortir d'un litige où les deux mesures tombent dans la zone d'incertitude ?
 
-![Exercice 3 : le même arbre Ø 50 g6 mesuré deux fois ; 1. chez vous, sur la MMT : 49,9710 mm, U = 3,2 µm ; 2. chez le fournisseur, au palmer d'atelier : 49,9742 mm, U = 4 µm](img/dec-litige.svg)
+![Exercice 6 : le même arbre Ø 50 g6 mesuré deux fois ; 1. chez vous, sur la MMT : 49,9710 mm, U = 3,2 µm ; 2. chez le fournisseur, au palmer d'atelier : 49,9742 mm, U = 4 µm](img/dec-litige.svg)
 
 **Solution**
 
@@ -527,13 +761,113 @@ else:
 print(f"écart {gap:.1f} µm pour {combined_uncertainty_um:.1f} µm -> {verdict}")
 ```
 
-![Exercice 3 : limite basse 49,975 ; votre MMT mesure 49,9710 avec U = 3,2 µm : l'intervalle s'arrête à 49,9742, sous la limite : non-conformité prouvée ; le fournisseur mesure 49,9742 avec U = 4 µm : son intervalle va de 49,9702 à 49,9782 et traverse la limite : il ne prouve rien](img/dec-graphe-ex3.svg)
+![Exercice 6 : limite basse 49,975 ; votre MMT mesure 49,9710 avec U = 3,2 µm : l'intervalle s'arrête à 49,9742, sous la limite : non-conformité prouvée ; le fournisseur mesure 49,9742 avec U = 4 µm : son intervalle va de 49,9702 à 49,9782 et traverse la limite : il ne prouve rien](img/dec-graphe-ex3.svg)
 
 **Sur le graphe.**
 
 - **Votre barre rouge.** Elle reste tout entière dans la zone hors tolérance.
 - **Barre orange du fournisseur.** Elle traverse la limite 49,975 : une grande partie de son intervalle est hors tolérance.
 - **Interprétation.** Celui qui affirme doit prouver : le fournisseur, avec un instrument plus flou, ne le peut pas.
+
+## Exercice 7 — Le procédé ou la mesure ? (exercice pivot : diagnostic d'une capabilité)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Sur l'arbre Ø 50 g6, $T = 16$ µm, l'audit qualité relève 50 arbres mesurés au palmer d'atelier : la moyenne est centrée et l'écart type observé vaut $\sigma_{\text{obs}} = 2{,}2$ µm. Le responsable de production veut changer de tour, car le procédé « n'est pas capable ». Une étude du palmer sur étalon donne $s_g = 1{,}2$ µm, sans biais notable.
+
+**Rappel.** [La capabilité du procédé](../fil-4-statistiques/msp-capabilite.md) : $C_p = T / (6\,\sigma)$ compare la tolérance à la largeur $6\,\sigma$ de la production ; on exige en général $C_p \geq 1{,}33$.
+
+**Rappel.** [Des sources indépendantes](incertitude-gum-budget.md) s'ajoutent par leurs carrés : la variance observée est la somme de la variance du procédé et de celle de la mesure, $\sigma_{\text{obs}}^2 = \sigma_{\text{proc}}^2 + s_g^2$.
+
+1. Calculer le $C_p$ observé. Que conclurait-on sans regarder la mesure ?
+2. Calculer l'écart type du procédé seul, puis son $C_p$.
+3. Calculer le $C_g$ du palmer.
+4. Quel $s_g$ maximal faut-il pour que le $C_p$ observé atteigne 1,33 ?
+
+![Exercice 7 : la dispersion observée sur les arbres, 2,2 µm, mélange la dispersion du tour et celle du palmer ; comme pour un triangle rectangle, les écarts types se composent par leurs carrés : 2,2² = σ_proc² + 1,2², σ_proc ≈ 1,84 µm](img/dec-procede.svg)
+
+**Solution**
+
+1. **Vu de loin.** $C_p = 16 / (6 \times 2{,}2) \approx 1{,}21 < 1{,}33$ : on croirait le tour insuffisant.
+2. **Le procédé seul.** $\sigma_{\text{proc}} = \sqrt{2{,}2^2 - 1{,}2^2} = \sqrt{3{,}4} \approx 1{,}84$ µm, donc $C_p \approx 1{,}45 \geq 1{,}33$ : le tour est capable.
+3. **Le palmer.** $C_g = 0{,}2 \times 16 / (6 \times 1{,}2) \approx 0{,}44$ : très loin de 1,33. C'est la mesure qui gonfle la dispersion.
+4. **Moyen à viser.** Il faut $\sigma_{\text{obs}} \leq 16 / (6 \times 1{,}33) \approx 2{,}005$ µm, donc $s_g \leq \sqrt{2{,}005^2 - 3{,}4} \approx 0{,}79$ µm.
+
+**Décision : garder le tour, qui est capable avec $C_p \approx 1{,}45$ ; remplacer le palmer par un moyen de $s_g \leq 0{,}79$ µm, comme la MMT, puis refaire l'étude de capabilité.**
+
+::: demonstration
+
+**Données.** $T = 16$ µm ; $\sigma_{\text{obs}} = 2{,}2$ µm ; $s_g = 1{,}2$ µm ; seuil 1,33.
+
+**On cherche.** Les $C_p$ observé et réel, le $C_g$ du palmer et le $s_g$ maximal.
+
+**Raisonnement.** Démonstration directe : on sépare les deux sources de dispersion par leurs variances, puis on applique les formules des indices.
+
+**Étape 1, le $C_p$ observé.** On divise la tolérance par six écarts types observés :
+
+$$C_{p,\text{obs}} = \frac{16}{6 \times 2{,}2} = \frac{16}{13{,}2} \approx 1{,}21$$
+
+**Étape 2, le procédé seul.** On retire la variance de la mesure :
+
+$$\sigma_{\text{proc}}^2 = 2{,}2^2 - 1{,}2^2 = 4{,}84 - 1{,}44 = 3{,}4 \qquad \sigma_{\text{proc}} \approx 1{,}84$$
+
+Le $C_p$ du tour vaut alors :
+
+$$C_p = \frac{16}{6 \times 1{,}84} \approx 1{,}45$$
+
+**Étape 3, le palmer.** La bande permise vaut 20 % de 16 µm, soit 3,2 µm :
+
+$$C_g = \frac{3{,}2}{6 \times 1{,}2} = \frac{3{,}2}{7{,}2} \approx 0{,}44$$
+
+**Étape 4, le moyen à viser.** On veut $C_{p,\text{obs}} \geq 1{,}33$, soit :
+
+$$\sigma_{\text{obs}} \leq \frac{16}{6 \times 1{,}33} \approx 2{,}005$$
+
+On remplace $\sigma_{\text{obs}}^2$ par $3{,}4 + s_g^2$, puis on isole $s_g$, qui est positif :
+
+$$s_g^2 \leq 2{,}005^2 - 3{,}4 \approx 0{,}62 \qquad s_g \leq 0{,}79 \text{ µm}$$
+
+**Conclusion.** Le tour est capable, $C_p \approx 1{,}45$ ; le palmer, $C_g \approx 0{,}44$, fausse le diagnostic. Un moyen de $s_g \leq 0{,}79$ µm rend la capabilité observée acceptable.
+
+:::
+
+```python run
+from math import sqrt
+
+TOLERANCE_UM = 16
+OBSERVED_SIGMA_UM = 2.2
+GAUGE_SIGMA_UM = 1.2
+THRESHOLD = 1.33
+BAND_SHARE = 0.2
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def capability(sigma):
+    return TOLERANCE_UM / (6 * sigma)
+
+
+process_sigma = sqrt(OBSERVED_SIGMA_UM**2 - GAUGE_SIGMA_UM**2)
+gauge_capability = BAND_SHARE * TOLERANCE_UM / (6 * GAUGE_SIGMA_UM)
+max_observed = TOLERANCE_UM / (6 * THRESHOLD)
+max_gauge = sqrt(max_observed**2 - process_sigma**2)
+print(f"Cp observé ≈ {fr(capability(OBSERVED_SIGMA_UM))}")
+print(f"σ du procédé ≈ {fr(process_sigma)} µm, Cp du tour ≈ {fr(capability(process_sigma))}")
+print(f"Cg du palmer ≈ {fr(gauge_capability)}")
+print(f"s_g maximal ≈ {fr(max_gauge)} µm")
+```
+
+![Exercice 7 : Cp selon l'écart type s_g du moyen de mesure, pour un tour d'écart type 1,84 µm ; avec le palmer, s_g = 1,2 µm, Cp observé ≈ 1,21 ; le seuil 1,33 est atteint pour s_g ≈ 0,79 µm ; sans erreur de mesure, Cp ≈ 1,45](img/dec-procede-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** C'est le $C_p$ observé selon l'écart type $s_g$ du moyen de mesure, le tour restant le même.
+- **Point rouge.** Avec le palmer, $s_g = 1{,}2$ µm, la courbe tombe à 1,21.
+- **Tirets rouges.** Le seuil 1,33 est franchi pour $s_g \approx 0{,}79$ µm.
+- **Tirets violets.** En $s_g = 0$, on retrouve le $C_p$ du tour seul, 1,45.
+- **Interprétation.** Avant d'accuser une machine, on qualifie le moyen de mesure : une mauvaise mesure fait paraître mauvais un bon procédé.
 
 # Ce qu'il faut retenir
 
@@ -553,10 +887,16 @@ print(f"écart {gap:.1f} µm pour {combined_uncertainty_um:.1f} µm -> {verdict}
 | Prouver une conformité | $L_{\min} + U \leq x \leq L_{\max} - U$ | Les formules |
 | Prouver une non-conformité | $x + U < L_{\min}$ ou $x - U > L_{\max}$ | Les formules |
 | Choisir un moyen de mesure | règle du 4:1 : $T/U \geq 4$ | Les formules |
+| Comparer plusieurs instruments | $T/U$ et part utile $1 - 2U/T$ | Exercice 1 |
+| Classer une série | conformité, non-conformité, zone d'incertitude | Exercice 2 |
+| Qualifier un pied à coulisse | $T/U$ puis $C_g$ | Exercice 3 |
 | Qualifier un instrument | $C_g$ et $C_{gk} \geq 1{,}33$ | Les formules |
+| Séparer dispersion et biais | $C_g$ bon, $C_{gk}$ faible : régler le zéro | Exercice 4 |
+| Chiffrer le risque près d'une limite | $P(Z > (L_{\max} - x)/u)$, bande de garde | Exercice 5 |
 | Trancher près d'une limite | moyenne de plusieurs mesures, $U$ baisse | Exemple travaillé |
-| Comparer deux mesures | écart $\leq \sqrt{U_1^2 + U_2^2}$ | Exercice 3 |
-| Gérer un litige | mesure d'arbitrage ou règle du contrat | Exercice 3 |
+| Comparer deux mesures | écart $\leq \sqrt{U_1^2 + U_2^2}$ | Exercice 6 |
+| Gérer un litige | mesure d'arbitrage ou règle du contrat | Exercice 6 |
+| Diagnostiquer une capabilité | $\sigma_{\text{obs}}^2 = \sigma_{\text{proc}}^2 + s_g^2$ | Exercice 7 |
 
 # Ressources et liens
 
