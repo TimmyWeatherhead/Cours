@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : 1. réseau A (2 j) vers B (3 j) et C (4 j), puis D (1 j) ; dates au plus tôt A 0, B 2, C 2, D 6 ; fin au jour 7 ; chemin critique A, C, D en orange. 2. Gantt : B a 1 jour de marge (pointillé)</title>
+<rect x="1" y="1" width="898" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Un petit projet de quatre tâches (durées en jours)</text>
+<line x1="159.0" y1="150.0" x2="237.0" y2="90.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="159.0" y1="150.0" x2="237.0" y2="210.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="359.0" y1="90.0" x2="437.0" y2="150.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="359.0" y1="210.0" x2="437.0" y2="150.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ak)"/>
+<rect x="41.0" y="118.0" width="118" height="64" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="142.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A (2)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="170.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">tôt 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="170.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">tard 0</text>
+<rect x="241.0" y="58.0" width="118" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="82.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B (3)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="110.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">tôt 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="110.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">tard 3</text>
+<rect x="241.0" y="178.0" width="118" height="64" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="202.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C (4)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="230.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">tôt 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="230.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">tard 2</text>
+<rect x="441.0" y="118.0" width="118" height="64" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="142.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D (1)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="170.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">tôt 6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="170.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">tard 6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="155.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">fin : jour 7</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="368.0" y="267.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<rect x="380.0" y="254" width="100.0" height="24" rx="4" fill="#ea580c" fill-opacity="0.85"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="368.0" y="301.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<rect x="480.0" y="288" width="150.0" height="24" rx="4" fill="#2563eb" fill-opacity="0.85"/>
+<rect x="630.0" y="288" width="50.0" height="24" rx="4" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="368.0" y="335.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">C</text>
+<rect x="480.0" y="322" width="200.0" height="24" rx="4" fill="#ea580c" fill-opacity="0.85"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="368.0" y="369.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">D</text>
+<rect x="680.0" y="356" width="50.0" height="24" rx="4" fill="#ea580c" fill-opacity="0.85"/>
+<line x1="380.0" y1="392.0" x2="730.0" y2="392.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="380.0" y1="392.0" x2="380.0" y2="398.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="414.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">0</text>
+<line x1="430.0" y1="392.0" x2="430.0" y2="398.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="414.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">1</text>
+<line x1="480.0" y1="392.0" x2="480.0" y2="398.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="414.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">2</text>
+<line x1="530.0" y1="392.0" x2="530.0" y2="398.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="414.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">3</text>
+<line x1="580.0" y1="392.0" x2="580.0" y2="398.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="414.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">4</text>
+<line x1="630.0" y1="392.0" x2="630.0" y2="398.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="414.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">5</text>
+<line x1="680.0" y1="392.0" x2="680.0" y2="398.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="414.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">6</text>
+<line x1="730.0" y1="392.0" x2="730.0" y2="398.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="414.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">7</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="746.0" y="397.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">j</text>
+</svg>

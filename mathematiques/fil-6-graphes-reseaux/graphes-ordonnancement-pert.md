@@ -302,7 +302,79 @@ On vérifie que c'est le plus long chemin : A → E → F dure 1 + 3 + 1 = 5 jou
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Qui fixe le début de l'assemblage ?
+## Exercice 1 — Un projet de quatre tâches
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un petit projet compte quatre tâches. A dure 2 jours et commence le projet. B (3 jours) et C (4 jours) attendent la fin de A. D (1 jour) attend la fin de B et de C.
+
+1. Calculer les dates de début au plus tôt et la durée du projet.
+2. Calculer les dates au plus tard et les marges.
+3. Donner le chemin critique.
+
+**Solution**
+
+1. **Au plus tôt.** A commence à 0 et finit à 2 ; B et C commencent à 2. D attend B (fin à 5) et C (fin à 6) : $t_{\text{tôt}}(D) = \max(5 \,;\, 6) = 6$. Le projet finit au jour 7.
+2. **Au plus tard.** D doit commencer à 6. B doit finir à 6 : $t_{\text{tard}}(B) = 6 - 3 = 3$. C : $6 - 4 = 2$. A doit finir avant B et C : $\min(3 \,;\, 2) - 2 = 0$. Marges : A 0, B 1, C 0, D 0.
+3. **Chemin critique.** A → C → D, de marge nulle : $2 + 4 + 1 = 7$ jours.
+
+::: demonstration
+
+**Données.** $d(A) = 2$, $d(B) = 3$, $d(C) = 4$, $d(D) = 1$ ; arcs A → B, A → C, B → D, C → D.
+
+**On cherche.** Les dates au plus tôt et au plus tard, les marges et le chemin critique.
+
+**Raisonnement.** Démonstration directe : on avance avec le max, on recule avec le min, puis $m(X) = t_{\text{tard}}(X) - t_{\text{tôt}}(X)$.
+
+**Étape 1, en avançant.** $t_{\text{tôt}}(A) = 0$, puis $t_{\text{tôt}}(B) = t_{\text{tôt}}(C) = 0 + 2 = 2$. Pour D :
+
+$$t_{\text{tôt}}(D) = \max(2 + 3 \,;\, 2 + 4) = 6$$
+
+La fin du projet vaut $6 + 1 = 7$.
+
+**Étape 2, en reculant.** $t_{\text{tard}}(D) = 7 - 1 = 6$, puis $t_{\text{tard}}(B) = 6 - 3 = 3$ et $t_{\text{tard}}(C) = 6 - 4 = 2$. Pour A :
+
+$$t_{\text{tard}}(A) = \min(3 \,;\, 2) - 2 = 0$$
+
+**Étape 3, la marge de B.**
+
+$$m(B) = 3 - 2 = 1$$
+
+Les autres marges sont nulles.
+
+**Conclusion.** Le projet dure 7 jours ; le chemin critique est A → C → D ; B peut glisser de 1 jour.
+
+:::
+
+```python run
+TASKS = {"A": (2, []), "B": (3, ["A"]), "C": (4, ["A"]), "D": (1, ["B", "C"])}
+
+early = {}
+for task, (duration, before) in TASKS.items():
+    early[task] = max((early[p] + TASKS[p][0] for p in before), default=0)
+end = max(early[t] + TASKS[t][0] for t in TASKS)
+late = {}
+for task in reversed(list(TASKS)):
+    followers = [t for t, (_, before) in TASKS.items() if task in before]
+    late[task] = min((late[f] for f in followers), default=end) - TASKS[task][0]
+print(f"fin du projet : jour {end}")
+for task in TASKS:
+    print(f"{task} : tôt {early[task]}, tard {late[task]}, marge {late[task] - early[task]}")
+print(f"chemin critique : {' → '.join(t for t in TASKS if late[t] == early[t])}")
+```
+
+![Exercice 1 : 1. réseau A (2 j) vers B (3 j) et C (4 j), puis D (1 j) ; dates au plus tôt A 0, B 2, C 2, D 6 ; fin au jour 7 ; chemin critique A, C, D en orange. 2. Gantt : B a 1 jour de marge (pointillé)](img/pert-simple.svg)
+
+**Sur le graphe.**
+
+- **Cases orange.** A, C et D ont « tôt » égal à « tard » : elles sont critiques.
+- **Gantt.** Les barres orange s'enchaînent sans trou de 0 à 7.
+- **Pointillé.** La marge de 1 jour de B, entre sa fin au jour 5 et le début de D au jour 6.
+- **Interprétation.** C'est C, la plus longue des deux branches, qui fixe la date de D.
+
+## Exercice 2 — Qui fixe le début de l'assemblage ?
+
+**Difficulté : 2/5**
 
 Deux tâches arrivent à l'assemblage : M dure 10 jours et commence au jour 0 ; N dure 3 jours et ne peut commencer qu'au jour 6.
 
@@ -362,7 +434,9 @@ print("marge de N :", marge_n, "jour")
 - **Barre N.** Elle finit au jour 9 ; la hachure qui la suit mesure 1 jour, la marge de la question 2.
 - **Interprétation.** Avec 2 jours de retard, N dépasserait le trait rouge et l'assemblage reculerait.
 
-## Exercice 2 — Un retard sur le carter ou sur l'arbre ?
+## Exercice 3 — Un retard sur le carter ou sur l'arbre ?
+
+**Difficulté : 3/5**
 
 Dans le réducteur de l'exemple, deux incidents sont possibles.
 
@@ -429,7 +503,161 @@ print("C à 7 jours :", fin_projet(1, 6, 7, 2, 3, 1), "jours")
 - **Hachure après C.** Elle est réduite à 1 jour.
 - **Interprétation.** Le chemin critique dicte les priorités de l'atelier.
 
-## Exercice 3 — Livrer en 10 jours au lieu de 12 (exercice pivot : gestion de production)
+## Exercice 4 — Planifier un arrêt de maintenance
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un arrêt de maintenance d'une presse compte sept tâches, en heures : A consignation (1), B démontage du moteur (3) et C vidange (2) après A, D remplacement des roulements (4) après B, E nettoyage du carter (1) après C, F remontage (2) après D et E, G essais (1) après F.
+
+1. Calculer les dates au plus tôt et la durée de l'arrêt.
+2. Calculer les dates au plus tard et les marges.
+3. Le chef d'atelier veut confier la vidange à un intérimaire qui n'arrive qu'à la 4e heure. Est-ce possible sans allonger l'arrêt ?
+
+**Solution**
+
+1. **Au plus tôt.** A 0 ; B et C 1 ; D 4 ; E 3 ; F $\max(4 + 4 \,;\, 3 + 1) = 8$ ; G 10. L'arrêt dure 11 h.
+2. **Au plus tard.** G 10 ; F 8 ; D $8 - 4 = 4$ ; E $8 - 1 = 7$ ; B $4 - 3 = 1$ ; C $7 - 2 = 5$ ; A $\min(1 \,;\, 5) - 1 = 0$. Marges : C et E 4 h, les autres 0.
+3. **L'intérimaire.** C peut commencer au plus tard à la 5e heure. Commencer à la 4e heure reste dans sa marge : l'arrêt dure toujours 11 h.
+
+::: demonstration
+
+**Données.** Durées A 1, B 3, C 2, D 4, E 1, F 2, G 1 (h) ; arcs A → B, A → C, B → D, C → E, D → F, E → F, F → G.
+
+**On cherche.** Les dates, les marges, et si C peut commencer à 4 h.
+
+**Raisonnement.** Démonstration directe : max en avançant, min en reculant ; une tâche peut glisser de sa marge sans retarder la fin.
+
+**Étape 1, la date de F.** F attend D et E :
+
+$$t_{\text{tôt}}(F) = \max(4 + 4 \,;\, 3 + 1) = 8$$
+
+Puis $t_{\text{tôt}}(G) = 8 + 2 = 10$ et la fin vaut $10 + 1 = 11$ h.
+
+**Étape 2, la date au plus tard de C.** E doit commencer au plus tard à $8 - 1 = 7$. Donc :
+
+$$t_{\text{tard}}(C) = 7 - 2 = 5$$
+
+**Étape 3, la marge de C.**
+
+$$m(C) = 5 - 1 = 4 \text{ h}$$
+
+**Étape 4, le départ à 4 h.** On a $1 \leqslant 4 \leqslant 5$ : C commence entre ses deux dates, donc la fin reste à 11 h. C finit à 6, E de 6 à 7, et F commence toujours à 8.
+
+**Conclusion.** L'arrêt dure 11 h, de chemin critique A → B → D → F → G ; la vidange peut attendre l'intérimaire jusqu'à la 5e heure.
+
+:::
+
+```python run
+TASKS = {"A": (1, []), "B": (3, ["A"]), "C": (2, ["A"]), "D": (4, ["B"]),
+         "E": (1, ["C"]), "F": (2, ["D", "E"]), "G": (1, ["F"])}
+TEMP_START = 4          # h, arrivée de l'intérimaire
+
+early = {}
+for task, (duration, before) in TASKS.items():
+    early[task] = max((early[p] + TASKS[p][0] for p in before), default=0)
+end = max(early[t] + TASKS[t][0] for t in TASKS)
+late = {}
+for task in reversed(list(TASKS)):
+    followers = [t for t, (_, before) in TASKS.items() if task in before]
+    late[task] = min((late[f] for f in followers), default=end) - TASKS[task][0]
+print(f"durée de l'arrêt : {end} h")
+for task in TASKS:
+    print(f"{task} : tôt {early[task]}, tard {late[task]}, marge {late[task] - early[task]}")
+print(f"vidange à {TEMP_START} h possible : {'oui' if early['C'] <= TEMP_START <= late['C'] else 'non'}")
+```
+
+![Exercice 4 : arrêt de maintenance, durées en heures ; A consignation 1, B démontage 3, C vidange 2, D roulements 4, E nettoyage 1, F remontage 2, G essais 1 ; dates tôt et tard : A 0 et 0, B 1 et 1, C 1 et 5, D 4 et 4, E 3 et 7, F 8 et 8, G 10 et 10 ; fin à 11 h ; chemin critique A, B, D, F, G en orange ; C et E ont 4 h de marge](img/pert-arret.svg)
+
+**Sur le graphe.**
+
+- **Cases orange.** Le chemin critique A → B → D → F → G : $1 + 3 + 4 + 2 + 1 = 11$ h.
+- **Cases bleues.** C et E ont 4 h d'écart entre « tôt » et « tard ».
+- **Interprétation.** La branche de la vidange est courte : elle peut attendre l'intérimaire sans retarder la presse.
+
+## Exercice 5 — Un seul pont roulant
+
+**Difficulté : 4/5**
+
+**Énoncé.** On reprend l'arrêt de maintenance de l'exercice 4. Le démontage du moteur B et la vidange C demandent tous deux le pont roulant de l'atelier, et il n'y en a qu'un : B et C ne peuvent pas se faire en même temps.
+
+1. Pourquoi le planning de l'exercice 4 ne tient-il plus ?
+2. On fait C après B. Donner les nouvelles dates. L'arrêt est-il allongé ?
+3. On fait B après C. Même question.
+4. Quelle règle simple retenir ?
+
+**Solution**
+
+1. **Le conflit.** Au plus tôt, B occupe le pont de 1 à 4 et C de 1 à 3 : les deux tâches se chevauchent.
+2. **C après B.** C de 4 à 6, E de 6 à 7. F attend D (fin à 8) et E (fin à 7) : il commence à 8. L'arrêt dure toujours 11 h.
+3. **B après C.** C de 1 à 3, B de 3 à 6, D de 6 à 10, F de 10 à 12, G de 12 à 13. L'arrêt dure 13 h : 2 h de plus.
+4. **La règle.** On décale la tâche qui a de la marge, ici C, et on ne touche pas au chemin critique.
+
+::: demonstration
+
+**Données.** Les dates de l'exercice 4 ; B et C ne peuvent pas se chevaucher.
+
+**On cherche.** La durée de l'arrêt dans chacun des deux ordres.
+
+**Raisonnement.** Raisonnement par disjonction de cas : soit C passe après B, soit B passe après C ; dans chaque cas, on ajoute l'arc imposé et on recalcule les dates au plus tôt.
+
+**Étape 1, le cas « C après B ».** On ajoute l'arc B → C :
+
+$$t_{\text{tôt}}(C) = \max(0 + 1 \,;\, 1 + 3) = 4$$
+
+Puis $t_{\text{tôt}}(E) = 4 + 2 = 6$, et F attend D et E :
+
+$$t_{\text{tôt}}(F) = \max(4 + 4 \,;\, 6 + 1) = 8$$
+
+La fin reste $8 + 2 + 1 = 11$ h. Le décalage de C, 3 h, est inférieur à sa marge de 4 h.
+
+**Étape 2, le cas « B après C ».** On ajoute l'arc C → B :
+
+$$t_{\text{tôt}}(B) = \max(0 + 1 \,;\, 1 + 2) = 3$$
+
+Puis D commence à $3 + 3 = 6$ et finit à 10 ; F de 10 à 12, G de 12 à 13. B, de marge nulle, a glissé de 2 h : la fin aussi.
+
+**Conclusion.** Faire C après B garde 11 h ; faire B après C donne 13 h. On décale la tâche qui a de la marge.
+
+:::
+
+```python run
+BASE = {"A": (1, []), "B": (3, ["A"]), "C": (2, ["A"]), "D": (4, ["B"]),
+        "E": (1, ["C"]), "F": (2, ["D", "E"]), "G": (1, ["F"])}
+
+
+def end_date(tasks):
+    early = {}
+    pending = dict(tasks)
+    while pending:
+        for task, (duration, before) in list(pending.items()):
+            if all(p in early for p in before):
+                early[task] = max((early[p] + tasks[p][0] for p in before), default=0)
+                del pending[task]
+    return max(early[t] + tasks[t][0] for t in tasks), early
+
+
+def with_arc(first, second):
+    tasks = dict(BASE)
+    duration, before = tasks[second]
+    tasks[second] = (duration, before + [first])
+    return tasks
+
+for first, second in (("B", "C"), ("C", "B")):
+    end, early = end_date(with_arc(first, second))
+    print(f"{second} après {first} : {second} commence à {early[second]} h, fin à {end} h")
+```
+
+![Exercice 5 : Gantt de l'arrêt, en heures, avec un seul pont roulant pour B et C. 1. C placé après B, de 4 à 6, dans sa marge : E de 6 à 7, F de 8 à 10, G de 10 à 11, fin toujours à 11 h. 2. B placé après C : B de 3 à 6, D de 6 à 10, F de 10 à 12, G de 12 à 13 : fin à 13 h](img/pert-pont.svg)
+
+**Sur le graphe.**
+
+- **Gantt 1.** C se glisse après B ; il ne reste que 1 h de marge, en pointillé, sur C et sur E ; F démarre toujours à 8.
+- **Gantt 2.** B démarre à 3 au lieu de 1 : toute la chaîne orange glisse de 2 h.
+- **Interprétation.** Une ressource partagée se règle en consommant les marges, jamais le chemin critique.
+
+## Exercice 6 — Livrer en 10 jours au lieu de 12
+
+**Difficulté : 4/5**
 
 Le client veut son réducteur en 10 jours. Le bureau des méthodes peut sous-traiter le traitement thermique (D passe de 2 à 1 jour, pour 400 €) et faire des heures supplémentaires sur l'usinage du carter (B gagne 1 jour pour 800 €, au plus 2 jours).
 
@@ -523,6 +751,114 @@ for nom, b, d, cout in plans:
 - **Dessin 2.** Le Gantt à 10 jours : B (5 j) puis D (1 j) en orange jusqu'au jour 6, C (4 j) suivi de 2 jours de marge.
 - **Interprétation.** La branche du carter reste critique, mais l'arbre n'est plus loin derrière.
 
+## Exercice 7 — Payer des heures supplémentaires contre une pénalité ? (exercice pivot : gestion de production)
+
+**Difficulté : 5/5**
+
+**Énoncé.** On reprend le réducteur de l'exemple. Le contrat prévoit une livraison en 13 jours et une pénalité de 2 000 € en cas de retard. Les durées ne sont pas sûres : pour chaque tâche, le bureau des méthodes donne une durée optimiste $a$, probable $m$ et pessimiste $b$.
+
+![Exercice 7 : réseau du réducteur ; estimations optimiste, probable et pessimiste en jours : A (1 ; 1 ; 1), B (5 ; 6 ; 9), C (3 ; 4 ; 7), D (1 ; 2 ; 3), E (2 ; 3 ; 4), F (1 ; 1 ; 1) ; chemin critique B, D, E, F en orange ; délai contractuel 13 jours, pénalité 2 000 €](img/pert-incertain.svg)
+
+La méthode PERT probabiliste estime la durée moyenne d'une tâche par $\mu = (a + 4m + b) / 6$ et son écart type par $\sigma = (b - a) / 6$. On admet que la durée $T$ du chemin critique B → D → E → F suit une loi normale, de moyenne la somme des $\mu$ et de variance la somme des $\sigma^2$.
+
+**Rappel.** La [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) : si $T$ suit $\mathcal{N}(\mu, \sigma^2)$, alors $Z = (T - \mu) / \sigma$ suit la loi normale centrée réduite, et $P(T > t) = 1 - \Phi\big((t - \mu) / \sigma\big)$.
+
+**Rappel.** L'[espérance](../fil-4-statistiques/probabilites-conditionnelles-binomiale.md) d'une variable aléatoire est la moyenne de ses valeurs pondérées par leurs probabilités.
+
+1. Calculer $\mu$ et $\sigma$ pour B, D, E et F, puis la moyenne et l'écart type de $T$.
+2. Calculer la probabilité de dépasser 13 jours, puis l'espérance de la pénalité.
+3. Des heures supplémentaires sur le carter, pour 800 €, ramènent B à (4 ; 5 ; 8). Reprendre les calculs.
+4. Faut-il payer les heures supplémentaires ?
+
+**Solution**
+
+1. **Le chemin critique.** B : $\mu = 38 / 6 \approx 6{,}33$ et $\sigma = 4 / 6 \approx 0{,}67$. D : $\mu = 2$, $\sigma = 1 / 3$. E : $\mu = 3$, $\sigma = 1 / 3$. F : $\mu = 1$, $\sigma = 0$. Donc $\mu_T \approx 12{,}33$ jours, $\sigma_T^2 = 2 / 3$ et $\sigma_T \approx 0{,}82$ jour.
+2. **Le risque.** $z = (13 - 12{,}33) / 0{,}82 \approx 0{,}82$, d'où $P(T > 13) \approx 0{,}21$. Pénalité moyenne : $0{,}21 \times 2\,000 \approx 414$ €.
+3. **Avec heures supplémentaires.** B passe à $\mu = 32 / 6 \approx 5{,}33$, même écart type : $\mu_T \approx 11{,}33$ jours. $z \approx 2{,}04$, $P(T > 13) \approx 0{,}02$ ; pénalité moyenne $\approx 41$ €.
+4. **La décision.** Les heures supplémentaires coûtent 800 € et font économiser en moyenne $414 - 41 = 373$ € de pénalité : elles ne sont pas rentables.
+
+::: demonstration
+
+**Données.** B (5 ; 6 ; 9), D (1 ; 2 ; 3), E (2 ; 3 ; 4), F (1 ; 1 ; 1) ; délai 13 jours ; pénalité 2 000 € ; heures supplémentaires 800 €, B devient (4 ; 5 ; 8).
+
+**On cherche.** $P(T > 13)$ et l'espérance du coût, avec et sans heures supplémentaires.
+
+**Raisonnement.** Démonstration directe : on additionne les moyennes et les variances le long du chemin critique ; on centre et on réduit pour lire la probabilité ; la pénalité vaut 2 000 € avec cette probabilité, 0 sinon.
+
+**Étape 1, la tâche B.**
+
+$$\mu_B = \frac{5 + 4 \times 6 + 9}{6} = \frac{38}{6} \approx 6{,}33 \qquad \sigma_B = \frac{9 - 5}{6} = \frac{2}{3}$$
+
+**Étape 2, le chemin critique.** On additionne les moyennes :
+
+$$\mu_T = \frac{38}{6} + 2 + 3 + 1 = \frac{37}{3} \approx 12{,}33$$
+
+Puis les variances :
+
+$$\sigma_T^2 = \frac{4}{9} + \frac{1}{9} + \frac{1}{9} + 0 = \frac{2}{3} \qquad \sigma_T \approx 0{,}816$$
+
+**Étape 3, la probabilité de retard.** On centre et on réduit :
+
+$$z = \frac{13 - 37/3}{0{,}816} \approx 0{,}82 \qquad P(T > 13) = 1 - \Phi(0{,}82) \approx 0{,}21$$
+
+**Étape 4, l'espérance de la pénalité.** La pénalité vaut 2 000 € avec la probabilité 0,207, et 0 sinon :
+
+$$E = 2\,000 \times 0{,}207 \approx 414 \text{ €}$$
+
+**Étape 5, avec heures supplémentaires.** $\mu_B$ perd 1 jour et $\sigma_B$ ne change pas :
+
+$$\mu_T = \frac{34}{3} \approx 11{,}33 \qquad z = \frac{13 - 34/3}{0{,}816} \approx 2{,}04 \qquad P(T > 13) \approx 0{,}021$$
+
+La pénalité moyenne tombe à $2\,000 \times 0{,}021 \approx 41$ €.
+
+**Étape 6, les coûts moyens.** Sans heures supplémentaires : 414 €. Avec : $800 + 41 = 841$ €.
+
+**Conclusion.** Le risque de retard passe de 21 % à 2 %, mais le coût moyen passe de 414 € à 841 € : les heures supplémentaires ne valent pas leur prix.
+
+:::
+
+```python run
+from math import erf, sqrt
+
+CRITICAL = {"B": (5, 6, 9), "D": (1, 2, 3), "E": (2, 3, 4), "F": (1, 1, 1)}
+OVERTIME_B = (4, 5, 8)
+DEADLINE = 13           # jours
+PENALTY = 2000          # €
+OVERTIME_COST = 800     # €
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def phi(z):
+    return 0.5 * (1 + erf(z / sqrt(2)))
+
+
+def risk(tasks):
+    mean = sum((a + 4 * m + b) / 6 for a, m, b in tasks.values())
+    sigma = sqrt(sum(((b - a) / 6) ** 2 for a, m, b in tasks.values()))
+    late = 1 - phi((DEADLINE - mean) / sigma)
+    return mean, sigma, late
+
+for label, tasks, extra in (("sans heures sup.", CRITICAL, 0), ("avec heures sup.", {**CRITICAL, "B": OVERTIME_B}, OVERTIME_COST)):
+    mean, sigma, late = risk(tasks)
+    expected = late * PENALTY
+    print(f"{label} : moyenne {fr(mean)} j, écart type {fr(sigma)} j, P(T > {DEADLINE}) = {fr(late, 3)}, "
+          f"pénalité moyenne {fr(expected, 0)} €, coût moyen {fr(extra + expected, 0)} €")
+```
+
+![Exercice 7 : loi normale de la durée T du chemin critique ; sans heures supplémentaires, moyenne 12,33 j (bleu), P(T > 13) ≈ 0,21 ; avec heures supplémentaires sur B, moyenne 11,33 j (vert), P(T > 13) ≈ 0,02 ; écart type 0,82 j ; délai 13 jours (rouge)](img/pert-incertain-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La durée sans heures supplémentaires, centrée sur 12,33 jours.
+- **Courbe verte.** La même cloche, décalée de 1 jour vers la gauche par les heures supplémentaires.
+- **Aires à droite du trait rouge.** Les probabilités de retard : 0,21 en bleu, 0,02 en vert.
+- **Interprétation.** Gagner 1 jour réduit beaucoup le risque, mais la pénalité évitée en moyenne reste inférieure au prix des heures.
+
+**Décision : on ne paie pas les heures supplémentaires ; elles coûtent 800 € pour éviter en moyenne 373 € de pénalité, et on accepte un risque de retard de 21 %.**
+
 # Ce qu'il faut retenir
 
 - Un graphe orienté de tâches porte les contraintes « finir avant de commencer » ; il ne doit pas avoir de cycle.
@@ -541,9 +877,13 @@ for nom, b, d, cout in plans:
 | Savoir quand une tâche peut commencer | max des fins des tâches précédentes | Les formules |
 | Connaître la durée du projet | plus grande fin de tâche | Exemple travaillé |
 | Savoir le dernier moment pour lancer une tâche | min des dates au plus tard suivantes, moins la durée | Les formules |
-| Savoir ce qui peut attendre | marge = tard − tôt | Exercice 2 |
+| Calculer les dates d'un petit projet | max en avançant, min en reculant | Exercice 1 |
+| Savoir ce qui peut attendre | marge = tard − tôt | Exercice 3 |
+| Caser une tâche dans sa marge | date de début entre tôt et tard | Exercice 4 |
+| Partager une ressource | décaler la tâche qui a de la marge | Exercice 5 |
 | Trouver les tâches à surveiller | marge nulle : chemin critique | Exemple travaillé |
-| Raccourcir le projet | comprimer les tâches critiques, la moins chère d'abord | Exercice 3 |
+| Raccourcir le projet | comprimer les tâches critiques, la moins chère d'abord | Exercice 6 |
+| Chiffrer un risque de retard | loi normale, $\mu = (a + 4m + b) / 6$, $\sigma = (b - a) / 6$ | Exercice 7 |
 
 # Ressources et liens
 
