@@ -8285,6 +8285,106 @@
         "fingerprint": "4776c19dd380",
         "invariants": "2557d33982c1",
         "drawings": "a38f566149d2"
+      },
+      {
+        "agent": "prof",
+        "pass": 11,
+        "date": "2026-12-15",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 1/3 après l'ajout des exercices 3 (nombre dérivé par la définition, tangente, approximation affine), 4 (dérivée d'un produit, puissance d'un générateur), 5 (variations d'un polynôme du troisième degré, bénéfice) et 7 (pivot 5/5 : bac en tôle de volume maximal, rappel du signe d'un trinôme avec lien) ; ancien pivot devenu exercice 6 ; vocabulaire du programme de première (taux de variation, nombre dérivé, tangente, approximation affine, fonction dérivée, extremum).",
+        "fingerprint": "eb42c849ec95",
+        "invariants": "e707ca21fc3c"
+      },
+      {
+        "agent": "prof",
+        "pass": 12,
+        "date": "2026-12-15",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 2/3 : énoncés relus, difficultés 1, 2, 3, 3, 4, 4, 5 ; renvoi « exercice 3 » de la partie position, vitesse, accélération corrigé en « exercice 6 ».",
+        "fingerprint": "eb42c849ec95",
+        "invariants": "e707ca21fc3c"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-15",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 3/3 : solutions et démonstrations relues ; antisèche mise à jour (définition, tangente, extremums, profil d'axe).",
+        "fingerprint": "eb42c849ec95",
+        "invariants": "e707ca21fc3c"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-15",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe après l'ajout des exercices : programme de première inchangé, aucune source externe ; un lien interne ajouté vers le cours Polynômes du second degré.",
+        "fingerprint": "eb42c849ec95",
+        "invariants": "e707ca21fc3c"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-15",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe après l'ajout de 5 dessins lus en image : deriv-broche (N = 30 000/D, tangente de pente −12 en (50 ; 600), N(48) = 625), deriv-generateur (P(I), sommet (12 ; 72), tangente horizontale), deriv-benefice (B(q), (0 ; −200), (10 ; 600), (15 ; 25)), deriv-boite (patron 30 cm, coins x, bac de fond 30 − 2x) et deriv-boite-graphe (sommet (5 ; 2 000), V(4) et V(6)) ; étiquettes déplacées hors des courbes, signe moins typographique sur les graduations.",
+        "fingerprint": "eb42c849ec95",
+        "invariants": "e707ca21fc3c",
+        "drawings": "3e028fada9a4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-15",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1/3 : formules en symboles avant les nombres ((uv)' = u'v + uv', taux de variation, y = f'(a)(x − a) + f(a)), fraction de l'étape 3 de l'exercice 3 sortie de la phrase.",
+        "fingerprint": "eb42c849ec95",
+        "invariants": "e707ca21fc3c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-15",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2/3 : valeurs recalculées (−600/(50 + h), −12, 588 et 588,2, 624 et 625 ; P' = 12 − I, 72 W, 6 V ; B' = −3(q − 10)(q + 2), 600, −200, 25 ; V' = 12(x² − 20x + 75), Δ = 100, 2 000, 1 936, 1 944) ; factorisations vérifiées en développant.",
+        "fingerprint": "eb42c849ec95",
+        "invariants": "e707ca21fc3c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-15",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3/3 : raisonnements directs, hypothèses (h ≠ 0, q + 2 > 0 sur [0 ; 15], 0 < x < 15) et changements de signe de la dérivée justifiés avant chaque extremum.",
+        "fingerprint": "eb42c849ec95",
+        "invariants": "e707ca21fc3c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-15",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1/3 : 9 blocs exécutés sans erreur ni avertissement (tools/check_python.py).",
+        "fingerprint": "eb42c849ec95",
+        "invariants": "e707ca21fc3c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-15",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2/3 : sorties identiques au texte (taux vers −12, 72 W, q = 10 et 600, x = 5 et 2 000 cm³, pertes 64 et 56 cm³).",
+        "fingerprint": "eb42c849ec95",
+        "invariants": "e707ca21fc3c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-15",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3/3 : nouveaux blocs relus (fonctions nommées, grilles explicites, une étape par ligne).",
+        "fingerprint": "eb42c849ec95",
+        "invariants": "e707ca21fc3c"
       }
     ],
     "mathematiques/fil-1-linearite/suites-limites.md": [

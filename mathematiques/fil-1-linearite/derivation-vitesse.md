@@ -225,7 +225,7 @@ $$a(t) = v'(t) = x''(t)$$
 
 **Ce que cela représente.**
 
-- **Données.** Les trois courbes de l'exercice 3 : position $x$, vitesse $v = x'$, accélération $a = v' = x''$.
+- **Données.** Les trois courbes de l'exercice 6 : position $x$, vitesse $v = x'$, accélération $a = v' = x''$.
 - **Méthode.** On les lit l'une sur l'autre, à la même abscisse, avec $v = x'$ et $a = v'$.
 - **Résultat.** Là où $v$ est maximale, $a = v' = 0$ et la position a sa pente la plus forte ; là où $v = 0$, la position a une tangente horizontale.
 - **Interprétation.** Chaque courbe est la pente de la précédente.
@@ -311,6 +311,8 @@ $$x'(2) = 6 \times 2 - 1 = 11 \text{ m/s}$$
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ## Exercice 1 — Dérivées de base et sommet
+
+**Difficulté : 1/5**
 
 1. Dériver $f(x) = 5x^3$, $g(t) = 4t - 7t^2$ et $h(x) = 3 - \dfrac{x^4}{2}$.
 2. Pour quelle valeur de $t$ la fonction $g$ est-elle maximale ? Quel est ce maximum ?
@@ -401,6 +403,8 @@ for name, function, formula in checks:
 
 ## Exercice 2 — Tangente et variations
 
+**Difficulté : 2/5**
+
 Pour $f(x) = x^2 - 4x + 3$ :
 
 1. Calculer $f'(x)$ et l'équation de la tangente au point d'abscisse 1.
@@ -486,7 +490,217 @@ print(f"minimum sur la grille : f({x_min:g}) = {f(x_min):g}")
 - **Panneau 2.** La valeur $f'(1) = 2 \times 1 - 4 = -2$ se lit sur la droite dérivée : c'est la pente de la tangente du panneau 1.
 - **Interprétation.** $f'$ passe de négative à positive en $x = 2$ : c'est le creux de la parabole.
 
-## Exercice 3 — Profil de mouvement d'un axe (exercice pivot : réglage machine)
+## Exercice 3 — Sensibilité de la vitesse de broche au diamètre
+
+**Difficulté : 3/5**
+
+La vitesse de rotation d'une broche vaut $N(D) = \dfrac{30\,000}{D}$ (en tr/min, $D$ diamètre de l'outil en mm).
+
+1. Pour $h \neq 0$, montrer que le taux de variation de $N$ entre 50 et $50 + h$ vaut $-\dfrac{600}{50 + h}$.
+2. En déduire le nombre dérivé $N'(50)$. Que signifie-t-il pour l'atelier ?
+3. Écrire l'équation de la tangente en 50 et s'en servir pour estimer $N(51)$ et $N(48)$. Comparer aux valeurs exactes.
+
+**Solution**
+
+1. **Taux de variation.** On réduit au même dénominateur :
+
+   $$\frac{N(50 + h) - N(50)}{h} = \frac{1}{h}\left(\frac{30\,000}{50 + h} - 600\right) = \frac{30\,000 - 600(50 + h)}{h\,(50 + h)} = \frac{-600\,h}{h\,(50 + h)} = -\frac{600}{50 + h}$$
+
+2. **Limite.** Quand $h$ tend vers 0, $50 + h$ tend vers 50 :
+
+   $$N'(50) = -\frac{600}{50} = -12$$
+
+   Autour d'un outil de 50 mm, chaque millimètre de diamètre en plus fait perdre environ **12 tr/min**.
+
+3. **Tangente.** $y = N'(50)(D - 50) + N(50) = -12(D - 50) + 600$.
+
+   - Pour $D = 51$ : $y = 588$, et la valeur exacte est $N(51) \approx 588{,}2$ tr/min.
+   - Pour $D = 48$ : $y = 624$, et la valeur exacte est $N(48) = 625$ tr/min.
+
+   L'approximation affine est excellente à 1 ou 2 mm du point.
+
+::: demonstration
+
+**Données.** $N(D) = \dfrac{30\,000}{D}$ pour $D > 0$.
+
+**On cherche.** Le taux de variation entre 50 et $50 + h$, le nombre dérivé en 50, la tangente et deux estimations.
+
+**Raisonnement.** Démonstration directe : on calcule le taux de variation, puis sa limite quand $h$ tend vers 0, qui est le nombre dérivé par définition.
+
+**Étape 1.** $N(50) = 600$. Pour $h \neq 0$ et $50 + h > 0$ :
+
+$$N(50 + h) - N(50) = \frac{30\,000 - 600\,(50 + h)}{50 + h} = \frac{-600\,h}{50 + h}$$
+
+**Étape 2.** On divise par $h \neq 0$ :
+
+$$\frac{N(50 + h) - N(50)}{h} = -\frac{600}{50 + h}$$
+
+**Étape 3.** Quand $h$ tend vers 0, ce quotient tend vers
+
+$$-\frac{600}{50} = -12$$
+
+donc $N$ est dérivable en 50 et $N'(50) = -12$.
+
+**Étape 4.** La tangente en 50 a pour équation $y = N'(50)(D - 50) + N(50)$, soit $y = -12(D - 50) + 600$. Elle donne 588 pour $D = 51$ et 624 pour $D = 48$.
+
+**Conclusion.** Le taux de variation vaut $-\dfrac{600}{50 + h}$, $N'(50) = -12$ tr/min par mm, et la tangente $y = -12(D - 50) + 600$ estime $N(51) \approx 588$ et $N(48) \approx 624$, pour des valeurs exactes de 588,2 et 625.
+
+:::
+
+```python run
+def vitesse(d):
+    return 30_000 / d
+
+
+for h in (1, 0.1, 0.01, 0.001):
+    taux = (vitesse(50 + h) - vitesse(50)) / h
+    print(f"h = {h} : taux de variation {taux:.4f}")
+for d in (51, 48):
+    print(f"D = {d} : tangente {-12 * (d - 50) + 600}, valeur exacte {vitesse(d):.1f}")
+```
+
+![La courbe N(D) = 30 000 / D pour D de 30 à 70 mm et sa tangente en (50 ; 600), de pente −12 ; le point (48 ; 625) de la courbe est presque sur la tangente](img/deriv-broche.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La vitesse de rotation baisse quand le diamètre augmente.
+- **Tangente orange.** Elle touche la courbe en (50 ; 600) avec une pente de $-12$ : c'est $N'(50)$.
+- **Point vert.** $N(48) = 625$ est presque sur la tangente, qui donne 624.
+- **Interprétation.** Loin du point, la tangente s'écarte de la courbe : l'approximation affine ne vaut que près de $D = 50$.
+
+## Exercice 4 — La puissance maximale d'un générateur
+
+**Difficulté : 3/5**
+
+Un générateur de chantier fournit une tension $U(I) = 12 - 0{,}5\,I$ (en V) quand il débite un courant $I$ (en A), pour $0 \le I \le 24$. La puissance fournie est $P(I) = U(I) \times I$.
+
+1. Calculer $P'(I)$ avec la formule de dérivation d'un produit.
+2. Étudier les variations de $P$ sur $[0 \,; 24]$.
+3. Quelle puissance maximale le générateur peut-il fournir ? Sous quelle tension ?
+
+**Solution**
+
+1. **Dérivée d'un produit.** Avec $u(I) = 12 - 0{,}5\,I$ et $v(I) = I$, on a $u' = -0{,}5$ et $v' = 1$ :
+
+   $$P'(I) = u'\,v + u\,v' = -0{,}5\,I + 12 - 0{,}5\,I = 12 - I$$
+
+2. **Signe de la dérivée.** $12 - I > 0$ pour $I < 12$ et $12 - I < 0$ pour $I > 12$ : $P$ est croissante sur $[0 \,; 12]$ et décroissante sur $[12 \,; 24]$.
+
+3. **Maximum.** Il est atteint en $I = 12$ A :
+
+   $$U(12) = 12 - 6 = 6 \text{ V} \qquad P(12) = 6 \times 12 = 72 \text{ W}$$
+
+   Le générateur donne au plus **72 W**, sous 6 V : la moitié de sa tension à vide.
+
+::: demonstration
+
+**Données.** $U(I) = 12 - 0{,}5\,I$ et $P(I) = U(I) \times I$ pour $0 \le I \le 24$.
+
+**On cherche.** $P'(I)$, les variations de $P$ et son maximum.
+
+**Raisonnement.** Démonstration directe : la dérivée d'un produit donne $P'$ ; son signe donne les variations et le maximum.
+
+**Étape 1.** $P = u\,v$ avec $u(I) = 12 - 0{,}5\,I$ et $v(I) = I$, dérivables sur $[0 \,; 24]$. D'après la formule $(u\,v)' = u'\,v + u\,v'$ :
+
+$$P'(I) = -0{,}5 \times I + (12 - 0{,}5\,I) \times 1 = 12 - I$$
+
+**Étape 2.** $P'(I) > 0$ sur $[0 \,; 12[$, $P'(12) = 0$ et $P'(I) < 0$ sur $]12 \,; 24]$ : $P$ est croissante puis décroissante.
+
+**Étape 3.** La dérivée s'annule en 12 en changeant de signe, du positif au négatif : $P$ admet un maximum en 12, qui vaut $P(12) = (12 - 6) \times 12 = 72$.
+
+**Conclusion.** $P'(I) = 12 - I$ ; $P$ croît sur $[0 \,; 12]$ et décroît sur $[12 \,; 24]$ ; la puissance maximale est 72 W, pour 12 A sous 6 V.
+
+:::
+
+```python run
+def puissance(i):
+    return (12 - 0.5 * i) * i
+
+
+courants = [k / 10 for k in range(0, 241)]
+meilleur = max(courants, key=puissance)
+print(f"maximum : P({meilleur:.1f}) = {puissance(meilleur):.1f} W, sous {12 - 0.5 * meilleur:.1f} V")
+print(f"dérivée approchée en 12 : {(puissance(12.001) - puissance(11.999)) / 0.002:.3f}")
+```
+
+![La parabole P(I) = 12 I − 0,5 I² pour I de 0 à 24 A, de sommet (12 ; 72) où la tangente est horizontale](img/deriv-generateur.svg)
+
+**Sur le graphe.**
+
+- **Courbe.** Une parabole tournée vers le bas : la puissance est nulle à vide ($I = 0$) et en court-circuit ($I = 24$ A).
+- **Sommet.** (12 ; 72) : la puissance maximale.
+- **Tangente orange.** Elle est horizontale au sommet : $P'(12) = 0$.
+- **Interprétation.** Avant 12 A, la dérivée est positive et la courbe monte ; après, elle est négative et la courbe descend.
+
+## Exercice 5 — Le bénéfice d'un atelier de découpe
+
+**Difficulté : 4/5**
+
+Un atelier découpe $q$ centaines de pièces par mois, avec $0 \le q \le 15$. Son bénéfice, en centaines d'euros, est
+
+$$B(q) = -q^3 + 12\,q^2 + 60\,q - 200$$
+
+1. Calculer $B'(q)$ et vérifier que $B'(q) = -3(q - 10)(q + 2)$.
+2. Dresser le tableau de variations de $B$ sur $[0 \,; 15]$.
+3. Combien de pièces faut-il produire pour un bénéfice maximal ? Quel est ce bénéfice ?
+
+**Solution**
+
+1. **Dériver.**
+
+   $$B'(q) = -3\,q^2 + 24\,q + 60$$
+
+   On développe la forme proposée : $-3(q - 10)(q + 2) = -3(q^2 - 8q - 20) = -3q^2 + 24q + 60$ ✓.
+
+2. **Signe de $B'$.** Sur $[0 \,; 15]$, $q + 2 > 0$, donc $B'(q)$ a le signe de $-3(q - 10)$ : positif pour $q < 10$, négatif pour $q > 10$. $B$ croît sur $[0 \,; 10]$ et décroît sur $[10 \,; 15]$, avec
+
+   $$B(0) = -200 \qquad B(10) = -1\,000 + 1\,200 + 600 - 200 = 600 \qquad B(15) = 25$$
+
+3. **Maximum.** Il faut produire **1 000 pièces** par mois ($q = 10$), pour un bénéfice de 600 centaines d'euros, soit **60 000 €**.
+
+::: demonstration
+
+**Données.** $B(q) = -q^3 + 12\,q^2 + 60\,q - 200$ pour $0 \le q \le 15$.
+
+**On cherche.** $B'(q)$, les variations de $B$ et son maximum.
+
+**Raisonnement.** Démonstration directe : on dérive, on factorise la dérivée, on étudie son signe, puis on lit le maximum.
+
+**Étape 1.** Par les formules des puissances et la somme, $B'(q) = -3\,q^2 + 24\,q + 60$.
+
+**Étape 2.** En développant, $-3(q - 10)(q + 2) = -3q^2 + 24q + 60 = B'(q)$.
+
+**Étape 3.** Pour $0 \le q \le 15$, $q + 2 > 0$. Donc $B'(q) > 0$ si $q < 10$, $B'(10) = 0$, et $B'(q) < 0$ si $q > 10$.
+
+**Étape 4.** $B$ est croissante sur $[0 \,; 10]$ et décroissante sur $[10 \,; 15]$ : son maximum est $B(10) = 600$.
+
+**Conclusion.** $B'(q) = -3(q - 10)(q + 2)$ ; $B$ croît jusqu'à $q = 10$ puis décroît ; le bénéfice maximal est de 600 centaines d'euros, soit 60 000 €, pour 1 000 pièces par mois.
+
+:::
+
+```python run
+def benefice(q):
+    return -q ** 3 + 12 * q ** 2 + 60 * q - 200
+
+
+quantites = [k / 100 for k in range(0, 1501)]
+meilleure = max(quantites, key=benefice)
+print(f"maximum en q = {meilleure:.2f} : B = {benefice(meilleure):.0f} centaines d'euros")
+print(f"B(0) = {benefice(0)}, B(15) = {benefice(15)}")
+```
+
+![La courbe B(q) = −q³ + 12 q² + 60 q − 200 pour q de 0 à 15 : départ (0 ; −200), maximum (10 ; 600), arrivée (15 ; 25)](img/deriv-benefice.svg)
+
+**Sur le graphe.**
+
+- **Départ.** $B(0) = -200$ : sans production, l'atelier paie ses frais fixes.
+- **Montée.** De 0 à 10 centaines de pièces, la dérivée est positive : le bénéfice augmente.
+- **Sommet.** (10 ; 600) : la tangente y est horizontale, $B'(10) = 0$.
+- **Interprétation.** Au-delà de 1 000 pièces, produire plus coûte plus que cela ne rapporte : la courbe redescend.
+
+## Exercice 6 — Profil de mouvement d'un axe
+
+**Difficulté : 4/5**
 
 **Énoncé.** L'axe X d'une machine de transfert doit déplacer une pièce de 100 mm en $T = 2$ s, en partant et en arrivant à l'arrêt. Le programme suit la loi de position (mm, s) :
 
@@ -655,6 +869,98 @@ print(f"Tmin accélération = {t_min_acceleration:.3f} s")
 
 **Décision : on programme $T = 1{,}8$ s, soit 10 % de temps gagné sur chaque transfert ; descendre plus bas ferait dépasser la vitesse maximale de l'axe.**
 
+## Exercice 7 — La boîte en tôle de plus grand volume (exercice pivot : conception d'un bac)
+
+**Difficulté : 5/5**
+
+Pour ranger la visserie, l'atelier plie des bacs ouverts dans des carrés de tôle de 30 cm de côté. On découpe un carré de côté $x$ cm dans chaque coin, puis on relève les quatre rabats.
+
+![1. Le patron : une tôle carrée de 30 cm de côté, un carré de côté x découpé dans chaque coin, rabats repliés selon les pointillés autour d'un fond de côté 30 − 2x. 2. La boîte ouverte obtenue : fond carré de côté 30 − 2x, hauteur x](img/deriv-boite.svg)
+
+1. Montrer que le volume du bac est $V(x) = x(30 - 2x)^2 = 4x^3 - 120x^2 + 900x$ (en cm³). Pour quelles valeurs de $x$ le bac existe-t-il ?
+2. Calculer $V'(x)$ et étudier son signe.
+3. Quelle découpe donne le bac le plus grand ? Quel est son volume ?
+4. Le dessinateur propose $x = 4$ cm, puis $x = 6$ cm. Combien de volume perd-on ?
+
+**Rappel.** Un polynôme du second degré $ax^2 + bx + c$ de discriminant $\Delta > 0$ et de racines $x_1 < x_2$ est du signe de $a$ à l'extérieur des racines, et du signe opposé entre elles (voir le cours [Polynômes du second degré](polynomes-second-degre.md)).
+
+**Solution**
+
+1. **Volume.** Le fond est un carré de côté $30 - 2x$ et la hauteur vaut $x$ :
+
+   $$V(x) = x(30 - 2x)^2 = x(900 - 120x + 4x^2) = 4x^3 - 120x^2 + 900x$$
+
+   Il faut $x > 0$ et $30 - 2x > 0$ : le bac existe pour $0 < x < 15$.
+
+2. **Dérivée.**
+
+   $$V'(x) = 12x^2 - 240x + 900 = 12(x^2 - 20x + 75)$$
+
+   Pour $x^2 - 20x + 75$ :
+
+   $$\Delta = 400 - 300 = 100 \qquad x_1 = \frac{20 - 10}{2} = 5 \qquad x_2 = \frac{20 + 10}{2} = 15$$
+
+   $a = 1 > 0$ : le trinôme est positif à l'extérieur des racines. Sur $]0 \,; 15[$, $V'(x) > 0$ pour $x < 5$ et $V'(x) < 0$ pour $5 < x < 15$.
+
+3. **Maximum.** $V$ croît puis décroît, avec un maximum en $x = 5$ :
+
+   $$V(5) = 5 \times 20^2 = 2\,000 \text{ cm}^3$$
+
+   On découpe des carrés de **5 cm** : le bac mesure 20 cm sur 20 cm sur 5 cm et contient **2 litres**.
+
+4. **Écart.** $V(4) = 4 \times 22^2 = 1\,936$ cm³ et $V(6) = 6 \times 18^2 = 1\,944$ cm³ : on ne perd que 64 et 56 cm³, environ 3 %. Le sommet est plat, la cote de découpe tolère un écart d'un centimètre.
+
+::: demonstration
+
+**Données.** Tôle carrée de 30 cm ; carrés de côté $x$ découpés aux coins ; bac ouvert de fond $(30 - 2x)^2$ et de hauteur $x$.
+
+**On cherche.** $V(x)$ et son domaine, le signe de $V'(x)$, le maximum de $V$, puis $V(4)$ et $V(6)$.
+
+**Raisonnement.** Démonstration directe : on dérive le volume, on étudie le signe de la dérivée grâce au signe d'un trinôme du second degré, puis on lit le maximum.
+
+**Étape 1.** Le volume d'un pavé est l'aire du fond fois la hauteur :
+
+$$V(x) = (30 - 2x)^2 \times x = 4x^3 - 120x^2 + 900x$$
+
+avec $x > 0$ et $30 - 2x > 0$, soit $0 < x < 15$.
+
+**Étape 2.** On dérive terme à terme :
+
+$$V'(x) = 12x^2 - 240x + 900 = 12(x^2 - 20x + 75)$$
+
+**Étape 3.** Le trinôme $x^2 - 20x + 75$ a pour discriminant $\Delta = 100 > 0$ et pour racines 5 et 15. Son coefficient $a = 1$ est positif : il est négatif entre 5 et 15, positif en dehors. Donc $V'(x) > 0$ sur $]0 \,; 5[$ et $V'(x) < 0$ sur $]5 \,; 15[$.
+
+**Étape 4.** $V'$ s'annule en 5 en passant du positif au négatif : $V$ admet un maximum en 5, égal à $V(5) = 5 \times 20^2 = 2\,000$.
+
+**Étape 5.** $V(4) = 4 \times 22^2 = 1\,936$ et $V(6) = 6 \times 18^2 = 1\,944$.
+
+**Conclusion.** $V(x) = 4x^3 - 120x^2 + 900x$ pour $0 < x < 15$ ; $V$ croît sur $]0 \,; 5]$ et décroît sur $[5 \,; 15[$ ; le bac le plus grand s'obtient avec des carrés de 5 cm et contient 2 000 cm³ ; à 4 cm ou 6 cm, il contient encore 1 936 ou 1 944 cm³.
+
+:::
+
+```python run
+def volume(x):
+    return x * (30 - 2 * x) ** 2
+
+
+cotes = [k / 100 for k in range(1, 1500)]
+meilleure = max(cotes, key=volume)
+print(f"découpe optimale : x = {meilleure:.2f} cm, volume {volume(meilleure):.0f} cm³")
+for x in (4, 6):
+    print(f"x = {x} cm : {volume(x):.0f} cm³, perte {volume(5) - volume(x):.0f} cm³")
+```
+
+![La courbe V(x) = x (30 − 2x)² pour x de 0 à 15 cm, de maximum (5 ; 2 000), avec les points (4 ; 1 936) et (6 ; 1 944) presque à la même hauteur](img/deriv-boite-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe.** Le volume est nul pour $x = 0$ (pas de rabats) et pour $x = 15$ (plus de fond).
+- **Sommet.** (5 ; 2 000) : le bac de 2 litres, là où la tangente est horizontale.
+- **Points verts.** $V(4) = 1\,936$ et $V(6) = 1\,944$ sont presque à la hauteur du sommet.
+- **Interprétation.** La courbe est plate près de son sommet : une petite erreur de découpe coûte peu de volume.
+
+**Optimiser une pièce, c'est dériver une fonction et étudier le signe de sa dérivée, souvent un trinôme du second degré.**
+
 # Ce qu'il faut retenir
 
 - Le nombre dérivé est la pente de la tangente, limite des pentes des sécantes :
@@ -677,9 +983,10 @@ print(f"Tmin accélération = {t_min_acceleration:.3f} s")
 | Calculer une vitesse moyenne | $\frac{x(b) - x(a)}{b - a}$ | Exemple travaillé |
 | Calculer une vitesse instantanée | dériver, puis remplacer : $x'(t)$ | Exemple travaillé |
 | Dériver une puissance, un produit | $(x^n)' = n\,x^{n-1}$, $(uv)' = u'v + uv'$ | Les formules |
-| Écrire une tangente | $y = f'(a)(x - a) + f(a)$ | Exercice 2 |
-| Trouver un maximum, un minimum | résoudre $f'(x) = 0$, vérifier le changement de signe | Exercices 1 et 3 |
-| Vérifier un profil d'axe | $v = x'$, $a = x''$, comparer aux limites | Exercice 3 |
+| Calculer un nombre dérivé par la définition | limite du taux de variation | Exercice 3 |
+| Écrire une tangente, approcher une valeur | $y = f'(a)(x - a) + f(a)$ | Exercices 2 et 3 |
+| Trouver un maximum, un minimum | résoudre $f'(x) = 0$, vérifier le changement de signe | Exercices 1, 4, 5 et 7 |
+| Vérifier un profil d'axe | $v = x'$, $a = x''$, comparer aux limites | Exercice 6 |
 
 # Ressources et liens
 

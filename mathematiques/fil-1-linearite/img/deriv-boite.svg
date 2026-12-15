@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">1. Le patron : une tôle carrée de 30 cm de côté, un carré de côté x découpé dans chaque coin, rabats repliés selon les pointillés. 2. La boîte ouverte obtenue : fond carré de côté 30 − 2x, hauteur x</title>
+<rect x="1" y="1" width="818" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="34.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">1. Le patron</text>
+<rect x="70" y="60" width="270" height="270" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="70" y="60" width="54" height="54" fill="#ffffff" stroke="#ea580c" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="286" y="60" width="54" height="54" fill="#ffffff" stroke="#ea580c" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="70" y="276" width="54" height="54" fill="#ffffff" stroke="#ea580c" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="286" y="276" width="54" height="54" fill="#ffffff" stroke="#ea580c" stroke-width="2" stroke-dasharray="5 3"/>
+<rect x="124" y="114" width="162" height="162" fill="none" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="97.0" y="92.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="205.0" y="200.0" font-size="14" fill="#1f2937" text-anchor="middle">fond</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="205.0" y="354.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">30 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="205.0" y="268.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">30 − 2x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350.0" y="92.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="34.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">2. La boîte pliée</text>
+<polygon points="500,210 700,210 700,280 500,280" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="700,210 770,168.0 770,238.0 700,280" fill="#93c5fd" stroke="#2563eb" stroke-width="2.5"/>
+<polygon points="500,210 570,168.0 770,168.0 700,210" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="306.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">30 − 2x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="250.0" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="753.0" y="277.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">30 − 2x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="330.0" font-size="13" fill="#374151" text-anchor="middle">boîte ouverte (sans couvercle)</text>
+</svg>
