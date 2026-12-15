@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Frettage : une couronne en acier, alésage de 80,000 mm à 20 °C, est chauffée au four à 150 °C puis enfilée sur un moyeu de 80,060 mm resté à 20 °C ; il faut un jeu de montage d'au moins 0,030 mm, donc un alésage d'au moins 80,090 mm</title>
+<rect x="1" y="1" width="818" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="40" y="60" width="230" height="200" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="155.0" y="85.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">four à 150 °C</text>
+<path d="M 85 170 a 70 70 0 1 0 140 0 a 70 70 0 1 0 -140 0 Z M 113 170 a 42 42 0 1 1 84 0 a 42 42 0 1 1 -84 0 Z" fill="#fecaca" fill-rule="evenodd" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="155.0" y="175.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">couronne</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="155.0" y="285.0" font-size="13" fill="#1f2937" text-anchor="middle">alésage 80,000 mm à 20 °C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="155.0" y="305.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">chauffé : au moins 80,090 mm</text>
+<line x1="300" y1="170" x2="430" y2="170" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="365.0" y="155.0" font-size="13" fill="#374151" text-anchor="middle">enfiler en</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="365.0" y="195.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">moins de 58 s</text>
+<rect x="470" y="130" width="300" height="80" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="175.0" font-size="13" fill="#1e3a8a" text-anchor="middle" font-weight="bold">moyeu Ø 80,060 mm à 20 °C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="250.0" font-size="13" fill="#1f2937" text-anchor="middle">serrage à froid : 0,060 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="272.0" font-size="13" fill="#1f2937" text-anchor="middle">jeu de montage voulu : au moins 0,030 mm</text>
+</svg>

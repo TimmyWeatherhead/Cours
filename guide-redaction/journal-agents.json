@@ -10871,6 +10871,106 @@
         "fingerprint": "7b1b3c8f0243",
         "invariants": "c333b26171d9",
         "drawings": "01186eacad2c"
+      },
+      {
+        "agent": "prof",
+        "pass": 21,
+        "date": "2026-12-15",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 1/3 : 7 exercices de difficulté 1 à 5 : nouveaux ex. 1 (approximation par la différentielle), 4 (chaînette, cosh, sinh, arctan), 5 (incertitude sur un angle par arctan), 7 pivot (frettage : dilatation, incertitude sur α, refroidissement exponentiel ; rappels dilatation et exponentielle) ; anciens 1→2 (2/5), 2→3 (3/5), 3→6 (4/5) ; antisèche complétée ; vocabulaire et notations de BAC+1 vérifiés.",
+        "fingerprint": "bd9d5f9e54f2",
+        "invariants": "70d34ca408e6"
+      },
+      {
+        "agent": "prof",
+        "pass": 22,
+        "date": "2026-12-15",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 2/3 : 7 exercices de difficulté 1 à 5 : nouveaux ex. 1 (approximation par la différentielle), 4 (chaînette, cosh, sinh, arctan), 5 (incertitude sur un angle par arctan), 7 pivot (frettage : dilatation, incertitude sur α, refroidissement exponentiel ; rappels dilatation et exponentielle) ; anciens 1→2 (2/5), 2→3 (3/5), 3→6 (4/5) ; antisèche complétée ; vocabulaire et notations de BAC+1 vérifiés.",
+        "fingerprint": "bd9d5f9e54f2",
+        "invariants": "70d34ca408e6"
+      },
+      {
+        "agent": "prof",
+        "pass": 23,
+        "date": "2026-12-15",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 3/3 : 7 exercices de difficulté 1 à 5 : nouveaux ex. 1 (approximation par la différentielle), 4 (chaînette, cosh, sinh, arctan), 5 (incertitude sur un angle par arctan), 7 pivot (frettage : dilatation, incertitude sur α, refroidissement exponentiel ; rappels dilatation et exponentielle) ; anciens 1→2 (2/5), 2→3 (3/5), 3→6 (4/5) ; antisèche complétée ; vocabulaire et notations de BAC+1 vérifiés.",
+        "fingerprint": "bd9d5f9e54f2",
+        "invariants": "70d34ca408e6"
+      },
+      {
+        "agent": "sources",
+        "pass": 8,
+        "date": "2026-12-15",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe : 7 exercices de difficulté 1 à 5 : nouveaux ex. 1 (approximation par la différentielle), 4 (chaînette, cosh, sinh, arctan), 5 (incertitude sur un angle par arctan), 7 pivot (frettage : dilatation, incertitude sur α, refroidissement exponentiel ; rappels dilatation et exponentielle) ; anciens 1→2 (2/5), 2→3 (3/5), 3→6 (4/5) ; antisèche complétée ; aucune source officielle ajoutée ni changée.",
+        "fingerprint": "bd9d5f9e54f2",
+        "invariants": "70d34ca408e6"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-15",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe : 7 exercices de difficulté 1 à 5 : nouveaux ex. 1 (approximation par la différentielle), 4 (chaînette, cosh, sinh, arctan), 5 (incertitude sur un angle par arctan), 7 pivot (frettage : dilatation, incertitude sur α, refroidissement exponentiel ; rappels dilatation et exponentielle) ; anciens 1→2 (2/5), 2→3 (3/5), 3→6 (4/5) ; antisèche complétée ; 5 dessins neufs (diff-racine, diff-chainette, diff-came, diff-frettage, diff-frettage-graphe) rendus en PNG et lus : valeurs conformes au texte, étiquettes déplacées, couleurs de la palette.",
+        "fingerprint": "bd9d5f9e54f2",
+        "invariants": "70d34ca408e6",
+        "drawings": "3fbcbcec8aa4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 20,
+        "date": "2026-12-15",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 1/3 : 7 exercices de difficulté 1 à 5 : nouveaux ex. 1 (approximation par la différentielle), 4 (chaînette, cosh, sinh, arctan), 5 (incertitude sur un angle par arctan), 7 pivot (frettage : dilatation, incertitude sur α, refroidissement exponentiel ; rappels dilatation et exponentielle) ; anciens 1→2 (2/5), 2→3 (3/5), 3→6 (4/5) ; antisèche complétée ; calculs recalculés (√4,1 ≈ 2,02485 ; flèche 2,553 m, pente 0,521, 27,5° ; α 30,96°, dα ≤ 4,0′ ; Δθ 93,75 / 102,3 °C ; montage 78 s / 58 s).",
+        "fingerprint": "bd9d5f9e54f2",
+        "invariants": "70d34ca408e6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 23,
+        "date": "2026-12-15",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 1/3 : 7 exercices de difficulté 1 à 5 : nouveaux ex. 1 (approximation par la différentielle), 4 (chaînette, cosh, sinh, arctan), 5 (incertitude sur un angle par arctan), 7 pivot (frettage : dilatation, incertitude sur α, refroidissement exponentiel ; rappels dilatation et exponentielle) ; anciens 1→2 (2/5), 2→3 (3/5), 3→6 (4/5) ; antisèche complétée ; 8 blocs exécutés en isolé, sorties identiques au texte (58 s corrigé).",
+        "fingerprint": "bd9d5f9e54f2",
+        "invariants": "70d34ca408e6"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 21,
+        "date": "2026-12-15",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 2/3 : 7 exercices de difficulté 1 à 5 : nouveaux ex. 1 (approximation par la différentielle), 4 (chaînette, cosh, sinh, arctan), 5 (incertitude sur un angle par arctan), 7 pivot (frettage : dilatation, incertitude sur α, refroidissement exponentiel ; rappels dilatation et exponentielle) ; anciens 1→2 (2/5), 2→3 (3/5), 3→6 (4/5) ; antisèche complétée ; calculs recalculés (√4,1 ≈ 2,02485 ; flèche 2,553 m, pente 0,521, 27,5° ; α 30,96°, dα ≤ 4,0′ ; Δθ 93,75 / 102,3 °C ; montage 78 s / 58 s).",
+        "fingerprint": "bd9d5f9e54f2",
+        "invariants": "70d34ca408e6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 24,
+        "date": "2026-12-15",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 2/3 : 7 exercices de difficulté 1 à 5 : nouveaux ex. 1 (approximation par la différentielle), 4 (chaînette, cosh, sinh, arctan), 5 (incertitude sur un angle par arctan), 7 pivot (frettage : dilatation, incertitude sur α, refroidissement exponentiel ; rappels dilatation et exponentielle) ; anciens 1→2 (2/5), 2→3 (3/5), 3→6 (4/5) ; antisèche complétée ; 8 blocs exécutés en isolé, sorties identiques au texte (58 s corrigé).",
+        "fingerprint": "bd9d5f9e54f2",
+        "invariants": "70d34ca408e6"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 22,
+        "date": "2026-12-15",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 3/3 : 7 exercices de difficulté 1 à 5 : nouveaux ex. 1 (approximation par la différentielle), 4 (chaînette, cosh, sinh, arctan), 5 (incertitude sur un angle par arctan), 7 pivot (frettage : dilatation, incertitude sur α, refroidissement exponentiel ; rappels dilatation et exponentielle) ; anciens 1→2 (2/5), 2→3 (3/5), 3→6 (4/5) ; antisèche complétée ; calculs recalculés (√4,1 ≈ 2,02485 ; flèche 2,553 m, pente 0,521, 27,5° ; α 30,96°, dα ≤ 4,0′ ; Δθ 93,75 / 102,3 °C ; montage 78 s / 58 s).",
+        "fingerprint": "bd9d5f9e54f2",
+        "invariants": "70d34ca408e6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 25,
+        "date": "2026-12-15",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 3/3 : 7 exercices de difficulté 1 à 5 : nouveaux ex. 1 (approximation par la différentielle), 4 (chaînette, cosh, sinh, arctan), 5 (incertitude sur un angle par arctan), 7 pivot (frettage : dilatation, incertitude sur α, refroidissement exponentiel ; rappels dilatation et exponentielle) ; anciens 1→2 (2/5), 2→3 (3/5), 3→6 (4/5) ; antisèche complétée ; 8 blocs exécutés en isolé, sorties identiques au texte (58 s corrigé).",
+        "fingerprint": "bd9d5f9e54f2",
+        "invariants": "70d34ca408e6"
       }
     ],
     "mathematiques/fil-1-linearite/formule-taylor.md": [
