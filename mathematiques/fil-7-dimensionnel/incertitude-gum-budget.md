@@ -356,7 +356,79 @@ On écrit la valeur avec autant de décimales que l'incertitude : écrire 49,984
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La source qui domine
+## Exercice 1 — Quatre mesures d'une cale
+
+**Difficulté : 1/5**
+
+**Énoncé.** On mesure quatre fois la même cale au micromètre d'atelier : 25,003 ; 25,001 ; 25,004 ; 25,000 mm.
+
+1. Calculer la moyenne $\bar{x}$.
+2. Calculer l'écart type expérimental $s$, en µm.
+3. En déduire l'incertitude-type de type A sur la moyenne.
+
+**Solution**
+
+1. **Moyenne.** $\bar{x} = 100{,}008 / 4 = 25{,}002$ mm.
+2. **Écart type.** Les écarts à la moyenne valent 1, −1, 2 et −2 µm ; $s = \sqrt{10 / 3} \approx 1{,}83$ µm.
+3. **Incertitude-type.** $u = s / \sqrt{4} = s / 2 \approx 0{,}91$ µm.
+
+::: demonstration
+
+**Données.** Quatre mesures : 25,003 ; 25,001 ; 25,004 ; 25,000 mm ; $n = 4$.
+
+**On cherche.** $\bar{x}$, $s$ et $u = s / \sqrt{n}$.
+
+**Raisonnement.** Démonstration directe : on applique les formules de type A du cours.
+
+**Étape 1, la moyenne.** On ajoute les quatre valeurs et on divise par 4 :
+
+$$\bar{x} = \frac{25{,}003 + 25{,}001 + 25{,}004 + 25{,}000}{4} = \frac{100{,}008}{4} = 25{,}002 \text{ mm}$$
+
+**Étape 2, l'écart type.** Les écarts à 25,002 mm valent, en µm, 1 ; −1 ; 2 ; −2. La somme de leurs carrés vaut $1 + 1 + 4 + 4 = 10$ µm², et l'on divise par $n - 1 = 3$ :
+
+$$s = \sqrt{\frac{10}{3}} \approx 1{,}83 \text{ µm}$$
+
+**Étape 3, l'incertitude de la moyenne.** On divise par $\sqrt{4} = 2$ :
+
+$$u = \frac{1{,}83}{2} \approx 0{,}91 \text{ µm}$$
+
+**Conclusion.** La cale mesure en moyenne 25,002 mm, avec une incertitude-type de répétabilité d'environ 0,91 µm.
+
+:::
+
+```python run
+from math import sqrt
+from statistics import mean, stdev
+
+MEASURES_MM = [25.003, 25.001, 25.004, 25.000]
+UM_PER_MM = 1000
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+average = mean(MEASURES_MM)
+deviation_um = stdev(MEASURES_MM) * UM_PER_MM      # divise par n − 1
+uncertainty_um = deviation_um / sqrt(len(MEASURES_MM))
+print(f"moyenne : {fr(average, 3)} mm")
+print(f"écart type s ≈ {fr(deviation_um)} µm")
+print(f"incertitude de la moyenne u ≈ {fr(uncertainty_um)} µm")
+```
+
+![Exercice 1 : quatre mesures d'une cale, 25,003 ; 25,001 ; 25,004 ; 25,000 mm ; moyenne 25,002 mm ; écart type s ≈ 1,83 µm ; incertitude de la moyenne u = s / 2 ≈ 0,91 µm](img/gum-cale.svg)
+
+**Sur le graphe.**
+
+- **Points bleus.** Ce sont les quatre mesures, en µm au-dessus de 25 mm.
+- **Ligne violette.** C'est la moyenne, 25,002 mm.
+- **Barre claire.** Elle montre $\pm s$, la dispersion d'une mesure isolée.
+- **Barre foncée.** Elle montre $\pm u$, deux fois plus courte : la moyenne de quatre mesures est plus sûre qu'une seule.
+- **Interprétation.** Répéter la mesure réduit l'incertitude de la moyenne, mais seulement comme $1 / \sqrt{n}$.
+
+## Exercice 2 — La source qui domine
+
+**Difficulté : 2/5**
 
 Un comparateur est étalonné à ± 2 µm et sa résolution est de 1 µm. Calculer l'incertitude-type de chaque source, puis leur combinaison.
 
@@ -411,7 +483,7 @@ print(f"résolution : {u_resolution:.2f} µm")
 print(f"combinée : {u_combined:.2f} µm (+{increase_percent:.0f} %)")
 ```
 
-![Exercice 1 : comparateur ; étalonnage u ≈ 1,15 µm, résolution u ≈ 0,29 µm ; combinées à angle droit, elles donnent ≈ 1,19 µm : la résolution n'ajoute presque rien](img/gum-graphe-ex1.svg)
+![Exercice 2 : comparateur ; étalonnage u ≈ 1,15 µm, résolution u ≈ 0,29 µm ; combinées à angle droit, elles donnent ≈ 1,19 µm : la résolution n'ajoute presque rien](img/gum-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -420,7 +492,9 @@ print(f"combinée : {u_combined:.2f} µm (+{increase_percent:.0f} %)")
 - **Flèche violette.** Leur combinaison, $\approx 1{,}19$ µm.
 - **Interprétation.** L'hypoténuse est presque aussi longue que le grand côté seul.
 
-## Exercice 2 — Vérifier le budget par simulation
+## Exercice 3 — Vérifier le budget par simulation
+
+**Difficulté : 3/5**
 
 Reprendre le budget du palmer. Tirer chaque source au hasard selon sa loi (rectangulaire pour la résolution, l'étalonnage et la température, normale pour la répétabilité), additionner, et recommencer 100 000 fois. Comparer l'écart type et l'intervalle à 95 % au calcul du GUM.
 
@@ -487,7 +561,7 @@ print("intervalle à 95 % :", round(errors[lower_index], 2), "à",
       round(errors[upper_index], 2), "µm")
 ```
 
-![Exercice 2 : histogramme de 100 000 erreurs simulées en tirant les quatre sources au hasard ; il épouse la cloche d'écart type ≈ 0,90 µm du calcul GUM ; 95 % des valeurs sont entre ≈ −1,75 et ≈ +1,75 µm](img/gum-graphe-ex2.svg)
+![Exercice 3 : histogramme de 100 000 erreurs simulées en tirant les quatre sources au hasard ; il épouse la cloche d'écart type ≈ 0,90 µm du calcul GUM ; 95 % des valeurs sont entre ≈ −1,75 et ≈ +1,75 µm](img/gum-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -495,11 +569,182 @@ print("intervalle à 95 % :", round(errors[lower_index], 2), "à",
 - **Barres grises des bords.** Ce sont les 5 % qui sortent de $\approx \pm 1{,}75$ µm.
 - **Interprétation.** La somme de quatre sources, dont trois rectangulaires, ressemble déjà à une loi normale.
 
-## Exercice 3 — Le bon instrument (exercice pivot : contrôle de réception)
+## Exercice 4 — Un entraxe mesuré sur piges
+
+**Difficulté : 3/5**
+
+**Énoncé.** Pour mesurer l'entraxe $E$ de deux alésages, on y place deux piges de diamètres $d_1$ et $d_2$, puis on mesure la cote extérieure $L$ par-dessus les piges. On a alors $E = L - (d_1 + d_2)/2$.
+
+Les mesures donnent $L = 92{,}046$ mm, $d_1 = 12{,}002$ mm et $d_2 = 11{,}998$ mm. Les incertitudes-types valent $u(L) = 3$ µm et $u(d_1) = u(d_2) = 1$ µm.
+
+1. Calculer $E$.
+2. Calculer les dérivées partielles de $E$ par rapport à $L$, $d_1$ et $d_2$.
+3. En déduire $u_c(E)$ et l'incertitude élargie $U$. Quelle source domine ?
+
+**Solution**
+
+1. **Entraxe.** $E = 92{,}046 - 24{,}000 / 2 = 80{,}046$ mm.
+2. **Coefficients.** $\partial E / \partial L = 1$ ; $\partial E / \partial d_1 = \partial E / \partial d_2 = -1/2$.
+3. **Incertitude.** $u_c = \sqrt{9 + 0{,}25 + 0{,}25} = \sqrt{9{,}5} \approx 3{,}08$ µm, et $U \approx 6{,}2$ µm. La mesure de $L$ pèse 9 µm² sur 9,5 µm², soit 95 % : c'est elle qu'il faut améliorer.
+
+::: demonstration
+
+**Données.** $E = L - (d_1 + d_2)/2$ ; $L = 92{,}046$ mm, $d_1 = 12{,}002$ mm, $d_2 = 11{,}998$ mm ; $u(L) = 3$ µm, $u(d_1) = u(d_2) = 1$ µm.
+
+**On cherche.** $E$, $u_c(E)$ et $U$.
+
+**Raisonnement.** Démonstration directe : on applique la loi de propagation du GUM, chaque incertitude étant multipliée par sa [dérivée partielle](../fil-1-linearite/fonctions-plusieurs-variables.md).
+
+**Étape 1, l'entraxe.** On remplace par les valeurs mesurées :
+
+$$E = 92{,}046 - \frac{12{,}002 + 11{,}998}{2} = 92{,}046 - 12{,}000 = 80{,}046 \text{ mm}$$
+
+**Étape 2, les dérivées partielles.** $E$ est une fonction affine de chaque variable :
+
+$$\frac{\partial E}{\partial L} = 1 \qquad \frac{\partial E}{\partial d_1} = -\frac{1}{2} \qquad \frac{\partial E}{\partial d_2} = -\frac{1}{2}$$
+
+**Étape 3, la combinaison.** On ajoute les carrés des contributions, en µm² :
+
+$$u_c^2 = 1^2 \times 3^2 + \left(\frac{1}{2}\right)^2 \times 1^2 + \left(\frac{1}{2}\right)^2 \times 1^2 = 9 + 0{,}25 + 0{,}25 = 9{,}5$$
+
+On prend la racine, puis on élargit avec $k = 2$ :
+
+$$u_c = \sqrt{9{,}5} \approx 3{,}08 \text{ µm} \qquad U = 2 \times 3{,}08 \approx 6{,}2 \text{ µm}$$
+
+**Conclusion.** $E = 80{,}046 \pm 0{,}006$ mm ($k = 2$) ; la cote $L$ fait 95 % de $u_c^2$, les piges presque rien.
+
+:::
+
+```python run
+from math import sqrt
+
+OUTSIDE_MM = 92.046
+PIN_1_MM = 12.002
+PIN_2_MM = 11.998
+U_OUTSIDE_UM = 3.0
+U_PIN_UM = 1.0
+COVERAGE_FACTOR = 2
+SENSITIVITIES = {"L": 1.0, "d1": -0.5, "d2": -0.5}
+UNCERTAINTIES_UM = {"L": U_OUTSIDE_UM, "d1": U_PIN_UM, "d2": U_PIN_UM}
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+center_distance = OUTSIDE_MM - (PIN_1_MM + PIN_2_MM) / 2
+contributions = {name: (SENSITIVITIES[name] * UNCERTAINTIES_UM[name]) ** 2
+                 for name in SENSITIVITIES}
+variance = sum(contributions.values())
+combined = sqrt(variance)
+print(f"E = {fr(center_distance, 3)} mm")
+for name, part in contributions.items():
+    print(f"{name} : {fr(part)} µm², soit {part / variance:.0%}".replace("%", " %"))
+print(f"u_c ≈ {fr(combined)} µm, U ≈ {fr(COVERAGE_FACTOR * combined, 1)} µm")
+```
+
+![Exercice 4 : entraxe mesuré sur deux piges de diamètres 12,002 et 11,998 mm ; cote extérieure L = 92,046 mm par-dessus les piges ; E = L − (d1 + d2) / 2 = 80,046 mm ; contributions à u_c² : L 9 µm² (95 %), chaque pige 0,25 µm² ; u_c ≈ 3,08 µm](img/gum-piges.svg)
+
+**Sur le graphe.**
+
+- **Vue de la pièce.** Les deux piges dans les alésages, la cote $L$ par-dessus et l'entraxe $E$ entre les centres.
+- **Barres.** La contribution de $L$, 9 µm², écrase celles des piges, 0,25 µm² chacune.
+- **Interprétation.** Le coefficient $-1/2$ divise par quatre le poids des piges dans $u_c^2$ : c'est l'instrument qui mesure $L$ qu'il faut améliorer.
+
+## Exercice 5 — Le rayon d'un arc mesuré par corde et flèche
+
+**Difficulté : 4/5**
+
+**Énoncé.** Pour contrôler le rayon $R$ d'une came, on mesure une corde $c = 40$ mm au pied à coulisse, avec $u(c) = 0{,}01$ mm, et la flèche $h = 2$ mm au comparateur, avec $u(h) = 0{,}002$ mm. La géométrie donne :
+
+$$R = \frac{c^2}{8h} + \frac{h}{2}$$
+
+1. Calculer $R$.
+2. Calculer les dérivées partielles $\partial R / \partial c$ et $\partial R / \partial h$ au point mesuré.
+3. En déduire $u_c(R)$ et $U$. Quelle mesure domine, alors que son incertitude est cinq fois plus petite ?
+
+**Solution**
+
+1. **Rayon.** $R = 1\,600 / 16 + 1 = 101$ mm.
+2. **Coefficients.** $\partial R / \partial c = c / (4h) = 5$ et $\partial R / \partial h = -c^2 / (8h^2) + 1/2 = -49{,}5$.
+3. **Incertitude.** Les contributions valent $5 \times 0{,}01 = 0{,}05$ mm pour la corde et $49{,}5 \times 0{,}002 = 0{,}099$ mm pour la flèche ; $u_c \approx 0{,}111$ mm et $U \approx 0{,}22$ mm. La flèche domine : une petite flèche amplifie près de 50 fois son erreur.
+
+::: demonstration
+
+**Données.** $c = 40$ mm, $u(c) = 0{,}01$ mm ; $h = 2$ mm, $u(h) = 0{,}002$ mm ; $R = c^2 / (8h) + h/2$.
+
+**On cherche.** $R$, ses coefficients de sensibilité, $u_c(R)$ et $U$.
+
+**Raisonnement.** Démonstration directe : le modèle n'est pas linéaire, on le linéarise au point mesuré par ses [dérivées partielles](../fil-1-linearite/fonctions-plusieurs-variables.md), puis on applique la loi de propagation.
+
+**Étape 1, le rayon.** On remplace par les valeurs mesurées :
+
+$$R = \frac{40^2}{8 \times 2} + \frac{2}{2} = \frac{1\,600}{16} + 1 = 101 \text{ mm}$$
+
+**Étape 2, la dérivée par rapport à $c$.** $h$ est fixé :
+
+$$\frac{\partial R}{\partial c} = \frac{2c}{8h} = \frac{c}{4h} = \frac{40}{8} = 5$$
+
+**Étape 3, la dérivée par rapport à $h$.** $c$ est fixé, et la dérivée de $1/h$ est $-1/h^2$ :
+
+$$\frac{\partial R}{\partial h} = -\frac{c^2}{8h^2} + \frac{1}{2} = -\frac{1\,600}{32} + 0{,}5 = -49{,}5$$
+
+**Étape 4, la combinaison.** On ajoute les carrés des contributions, en mm² :
+
+$$u_c^2 = (5 \times 0{,}01)^2 + (49{,}5 \times 0{,}002)^2 = 0{,}0025 + 0{,}009801 = 0{,}012301$$
+
+On prend la racine, puis on élargit avec $k = 2$ :
+
+$$u_c \approx 0{,}111 \text{ mm} \qquad U \approx 0{,}22 \text{ mm}$$
+
+**Conclusion.** $R = 101{,}00 \pm 0{,}22$ mm ($k = 2$) ; la flèche fait environ 80 % de $u_c^2$ : il vaut mieux mesurer une corde plus longue, pour une flèche plus grande.
+
+:::
+
+```python run
+from math import sqrt
+
+CHORD_MM = 40.0
+SAG_MM = 2.0
+U_CHORD_MM = 0.01
+U_SAG_MM = 0.002
+COVERAGE_FACTOR = 2
+
+
+def radius(chord, sag):
+    return chord**2 / (8 * sag) + sag / 2
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
+
+d_chord = CHORD_MM / (4 * SAG_MM)
+d_sag = -CHORD_MM**2 / (8 * SAG_MM**2) + 0.5
+part_chord = (d_chord * U_CHORD_MM) ** 2
+part_sag = (d_sag * U_SAG_MM) ** 2
+combined = sqrt(part_chord + part_sag)
+print(f"R = {fr(radius(CHORD_MM, SAG_MM), 2)} mm")
+print(f"∂R/∂c = {fr(d_chord, 1)}, ∂R/∂h = {fr(d_sag, 1)}")
+print(f"part de la flèche : {part_sag / (part_chord + part_sag):.0%}".replace("%", " %"))
+print(f"u_c ≈ {fr(combined)} mm, U ≈ {fr(COVERAGE_FACTOR * combined, 2)} mm")
+```
+
+![Exercice 5 : arc de rayon R ≈ 101 mm ; corde c = 40 mm, flèche h = 2 mm ; R = c² / (8 h) + h / 2 ; contributions : corde 5 × 0,01 = 0,05 mm, flèche 49,5 × 0,002 = 0,099 mm ; u_c ≈ 0,111 mm, U ≈ 0,22 mm](img/gum-fleche.svg)
+
+**Sur le graphe.**
+
+- **Arc bleu.** C'est le profil de la came, avec la corde $c$ et la flèche $h$, très agrandie.
+- **Barres.** La contribution de la flèche, 0,099 mm, vaut deux fois celle de la corde, 0,05 mm.
+- **Interprétation.** Le coefficient $-49{,}5$ amplifie l'erreur de la flèche : un modèle non linéaire peut rendre dominante la mesure la plus précise.
+
+## Exercice 6 — Le bon instrument
+
+**Difficulté : 4/5**
 
 On voudrait contrôler l'arbre Ø 50 g6 (tolérance 16 µm) avec un pied à coulisse : résolution 0,01 mm, étalonné à ± 0,015 mm, dans un atelier à 20 ± 2 °C ; trois mesures d'une cale de 25 mm donnent $s = 8$ µm. Établir le budget en micromètres et conclure.
 
-![Exercice 3 : 1. pied à coulisse, résolution 0,01 mm, étalonné à ± 0,015 mm. 2. Incertitude élargie : pied à coulisse U ≈ 20 µm, palmer U ≈ 1,8 µm, à comparer à la tolérance de 16 µm de l'arbre g6 : le pied à coulisse est plus flou que toute la tolérance](img/gum-graphe-ex3.svg)
+![Exercice 6 : 1. pied à coulisse, résolution 0,01 mm, étalonné à ± 0,015 mm. 2. Incertitude élargie : pied à coulisse U ≈ 20 µm, palmer U ≈ 1,8 µm, à comparer à la tolérance de 16 µm de l'arbre g6 : le pied à coulisse est plus flou que toute la tolérance](img/gum-graphe-ex3.svg)
 
 **Solution**
 
@@ -585,6 +830,141 @@ else:
 - **Petite barre violette.** Le palmer, $2U \approx 3{,}6$ µm : elle tient plus de quatre fois dans la tolérance.
 - **Interprétation.** Un instrument se choisit en comparant son $2U$ à la tolérance à contrôler.
 
+## Exercice 7 — Une bague mesurée à 26 °C (exercice pivot : contrôle en atelier non climatisé)
+
+**Difficulté : 5/5**
+
+**Énoncé.** L'alésage d'une bague en acier est coté Ø 80 H7, soit de 80,000 à 80,030 mm à 20 °C. En plein été, l'atelier est à 26 °C : la moyenne de 5 mesures vaut 80,0332 mm, avec $s = 1{,}5$ µm. On admet que l'instrument est compensé en température.
+
+Les sources d'incertitude sont les suivantes :
+
+- **Température de la pièce.** $\theta = 26$ °C à ± 1 °C près.
+- **Dilatation.** $\alpha = 11{,}5 \times 10^{-6}$ par °C, connu à ± $1 \times 10^{-6}$ par °C près.
+- **Étalonnage.** L'instrument est étalonné à ± 2 µm.
+
+Les trois bornes suivent des lois rectangulaires.
+
+![Exercice 7 : bague Ø 80 H7 en acier mesurée à 26 °C ; à chaud l'alésage est plus grand ; la correction ramène la mesure à 20 °C ; tolérance de 80,000 à 80,030 mm ; mesure brute 80,0332 mm, au-dessus de la limite](img/gum-bague.svg)
+
+**Rappel.** [Une grandeur proportionnelle](../fil-1-linearite/proportionnalite-fonctions.md) à une autre varie dans le même rapport : l'allongement d'une pièce est proportionnel à sa longueur et à l'écart de température, $\Delta D = D \, \alpha \, \Delta\theta$.
+
+**Rappel.** [La loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) : si $X$ suit $\mathcal{N}(\mu, \sigma)$, alors $Z = (X - \mu)/\sigma$ suit $\mathcal{N}(0, 1)$, et $P(X > b) = P(Z > (b - \mu)/\sigma)$.
+
+1. Faut-il rebuter la bague sur la mesure brute ?
+2. Ramener la mesure à 20 °C.
+3. Établir le budget d'incertitude du diamètre corrigé : $u_c$ et $U$.
+4. La valeur vraie suit une loi normale centrée sur la valeur corrigée, d'écart type $u_c$. Quelle est la probabilité qu'elle dépasse 80,030 mm ? Conclure.
+
+**Solution**
+
+1. **Mesure brute.** 80,0332 dépasse 80,030 : on serait tenté de rebuter. Mais la tolérance vaut à 20 °C, et la bague chaude est dilatée.
+2. **Correction.** $\Delta D = 80\,000 \times 11{,}5 \times 10^{-6} \times 6 = 5{,}52$ µm ; $D_{20} = 80{,}0332 - 0{,}0055 \approx 80{,}0277$ mm.
+3. **Budget.** Température 0,53 µm, coefficient $\alpha$ 0,28 µm, étalonnage 1,15 µm, répétabilité 0,67 µm ; $u_c \approx 1{,}46$ µm, $U \approx 2{,}9$ µm.
+4. **Risque.** La marge à la limite vaut $80{,}030 - 80{,}0277 = 2{,}3$ µm, soit $2{,}3 / 1{,}46 \approx 1{,}58$ écart type : $P \approx 5{,}6$ %. La bague est dans la tolérance, mais à moins de $U$ de la limite.
+
+**Décision : ne pas rebuter la bague ; corrigée à 20 °C, elle vaut 80,0277 ± 0,0029 mm, avec un risque d'environ 6 % d'être hors tolérance : on la remesure au laboratoire à 20 °C avant de la livrer.**
+
+::: demonstration
+
+**Données.** $D \approx 80\,000$ µm ; $\Delta\theta = 26 - 20 = 6$ °C ; bornes ± 1 °C, ± $10^{-6}$ par °C, ± 2 µm ; $s = 1{,}5$ µm sur 5 mesures ; mesure brute 80,0332 mm ; limite haute 80,030 mm.
+
+**On cherche.** Le diamètre à 20 °C, son incertitude et la probabilité de dépasser la limite.
+
+**Raisonnement.** Démonstration directe : on corrige l'effet de la température par proportionnalité, on chiffre chaque source par la loi de propagation du GUM, puis on calcule une probabilité par la loi normale centrée réduite.
+
+**Étape 1, la correction.** La dilatation est proportionnelle au diamètre et à l'écart de température :
+
+$$\Delta D = D \, \alpha \, \Delta\theta = 80\,000 \times 11{,}5 \times 10^{-6} \times 6 = 5{,}52 \text{ µm}$$
+
+On retire cette dilatation à la mesure brute :
+
+$$D_{20} = 80{,}0332 - 0{,}00552 \approx 80{,}0277 \text{ mm}$$
+
+**Étape 2, les sources liées à la température.** $\Delta D$ dépend de $\theta$ avec le coefficient $D \alpha$, et de $\alpha$ avec le coefficient $D \, \Delta\theta$ :
+
+$$u_\theta = D \, \alpha \times \frac{1}{\sqrt{3}} = 0{,}92 \times 0{,}577 \approx 0{,}53 \text{ µm}$$
+
+Le coefficient de dilatation, borné à $\pm 10^{-6}$ par °C, donne :
+
+$$u_\alpha = D \, \Delta\theta \times \frac{10^{-6}}{\sqrt{3}} = 0{,}48 \times 0{,}577 \approx 0{,}28 \text{ µm}$$
+
+**Étape 3, les sources de l'instrument.** L'étalonnage suit une loi rectangulaire, la répétabilité est de type A :
+
+$$u_{\text{étal}} = \frac{2}{\sqrt{3}} \approx 1{,}15 \text{ µm} \qquad u_{\text{rép}} = \frac{1{,}5}{\sqrt{5}} \approx 0{,}67 \text{ µm}$$
+
+**Étape 4, la combinaison.** On ajoute les carrés, en µm², puis on prend la racine :
+
+$$u_c^2 \approx 0{,}282 + 0{,}077 + 1{,}333 + 0{,}450 = 2{,}142 \qquad u_c \approx 1{,}46 \text{ µm}$$
+
+L'incertitude élargie vaut alors :
+
+$$U = 2 \times 1{,}46 \approx 2{,}9 \text{ µm}$$
+
+**Étape 5, la probabilité.** On centre et on réduit la limite haute :
+
+$$z = \frac{80{,}030 - 80{,}0277}{0{,}00146} \approx \frac{2{,}3}{1{,}46} \approx 1{,}58$$
+
+La table de la loi normale donne :
+
+$$P(Z > 1{,}58) \approx 0{,}056$$
+
+**Conclusion.** La mesure brute aurait rebuté une bonne pièce ; corrigée, la bague est dans la tolérance, mais avec un risque d'environ 5,6 % d'être hors tolérance, car la marge de 2,3 µm est plus petite que $U \approx 2{,}9$ µm.
+
+:::
+
+```python run
+from math import sqrt
+from statistics import NormalDist
+
+RAW_MEAN_MM = 80.0332
+UPPER_LIMIT_MM = 80.030
+DIAMETER_UM = 80_000
+EXPANSION_PER_C = 11.5e-6
+EXPANSION_BOUND_PER_C = 1e-6
+TEMPERATURE_GAP_C = 6.0
+TEMPERATURE_BOUND_C = 1.0
+CALIBRATION_BOUND_UM = 2.0
+DEVIATION_UM = 1.5
+MEASURE_COUNT = 5
+COVERAGE_FACTOR = 2
+UM_PER_MM = 1000
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+correction_um = DIAMETER_UM * EXPANSION_PER_C * TEMPERATURE_GAP_C
+corrected_mm = RAW_MEAN_MM - correction_um / UM_PER_MM
+budget = {
+    "température": DIAMETER_UM * EXPANSION_PER_C * TEMPERATURE_BOUND_C / sqrt(3),
+    "coefficient α": DIAMETER_UM * TEMPERATURE_GAP_C * EXPANSION_BOUND_PER_C / sqrt(3),
+    "étalonnage": CALIBRATION_BOUND_UM / sqrt(3),
+    "répétabilité": DEVIATION_UM / sqrt(MEASURE_COUNT),
+}
+combined = sqrt(sum(u**2 for u in budget.values()))
+margin_um = (UPPER_LIMIT_MM - corrected_mm) * UM_PER_MM
+risk = 1 - NormalDist().cdf(margin_um / combined)
+
+raw_verdict = "au-dessus de la limite" if RAW_MEAN_MM > UPPER_LIMIT_MM else "dans la tolérance"
+print(f"mesure brute : {raw_verdict}")
+print(f"correction {fr(correction_um)} µm, diamètre à 20 °C ≈ {fr(corrected_mm, 4)} mm")
+for name, u in budget.items():
+    print(f"  {name} : {fr(u)} µm")
+print(f"u_c ≈ {fr(combined)} µm, U ≈ {fr(COVERAGE_FACTOR * combined, 1)} µm")
+print(f"marge {fr(margin_um, 1)} µm, risque de dépasser la limite ≈ {fr(100 * risk, 1)} %")
+```
+
+![Exercice 7 : diamètre de la bague en µm au-dessus de 80 mm ; mesure brute 33,2 ; correction de dilatation − 5,52 ; valeur à 20 °C 27,7 ; cloche d'écart type u_c ≈ 1,46 µm ; intervalle ± U ≈ ± 2,9 µm de 24,8 à 30,6 ; limite haute 30 ; aire au-delà de la limite ≈ 5,6 %](img/gum-bague-graphe.svg)
+
+**Sur le graphe.**
+
+- **Point rouge.** La mesure brute, 33,2 µm au-dessus de 80 mm, est hors tolérance.
+- **Flèche orange.** La correction de dilatation la ramène de 5,52 µm, à 27,7 µm.
+- **Cloche violette.** C'est la loi de la valeur vraie, d'écart type 1,46 µm ; l'intervalle $\pm U$ dépasse la limite haute.
+- **Aire rouge.** La part de la cloche au-delà de 30 µm vaut environ 5,6 %.
+- **Interprétation.** Corriger la température évite un faux rebut ; l'incertitude, elle, dit s'il faut encore douter.
+
 # Ce qu'il faut retenir
 
 - Un résultat de mesure s'écrit toujours avec son incertitude élargie et son facteur $k$.
@@ -604,10 +984,15 @@ else:
 | Chiffrer une erreur bornée | $u = a / \sqrt{3}$ | Les formules |
 | Chiffrer une résolution | $u = r / (2\sqrt{3})$ | Les formules |
 | Exploiter des mesures répétées | $u = s / \sqrt{n}$ | Les formules |
+| Calculer moyenne, $s$ et $u$ d'une série | $u = s / \sqrt{n}$ | Exercice 1 |
 | Combiner les sources | $u_c = \sqrt{\sum u_i^2}$ | Les formules |
+| Voir la source qui domine | comparer les $u_i^2$ | Exercice 2 |
 | Énoncer un résultat | valeur $\pm U$, $U = 2 u_c$, $k = 2$ | Exemple travaillé |
-| Contrôler un budget | simulation de Monte-Carlo | Exercice 2 |
-| Choisir un instrument | comparer $2U$ à la tolérance | Exercice 3 |
+| Contrôler un budget | simulation de Monte-Carlo | Exercice 3 |
+| Propager dans un modèle affine | coefficients $\partial f / \partial x_i$ constants | Exercice 4 |
+| Propager dans un modèle non linéaire | dérivées partielles au point mesuré | Exercice 5 |
+| Choisir un instrument | comparer $2U$ à la tolérance | Exercice 6 |
+| Corriger la température et chiffrer le risque | $\Delta D = D \alpha \Delta\theta$, $P(Z > z)$ | Exercice 7 |
 
 # Ressources et liens
 

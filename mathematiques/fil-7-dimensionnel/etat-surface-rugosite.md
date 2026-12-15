@@ -249,7 +249,72 @@ Le rapport est dans la plage habituelle de 4 à 7 : pas de pic isolé. Si l'on a
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Un profil en dents de scie
+## Exercice 1 — Ra à partir de dix hauteurs
+
+**Difficulté : 1/5**
+
+**Énoncé.** Le rugosimètre relève dix hauteurs régulièrement espacées sur une portée, en µm, déjà comptées depuis la ligne moyenne : 1,4 ; −0,9 ; 0,6 ; −1,5 ; 1,1 ; −0,4 ; 0,9 ; −1,2 ; 0,3 ; −0,3.
+
+1. Vérifier que la moyenne des hauteurs est nulle.
+2. Calculer Ra comme la moyenne des valeurs absolues.
+3. La portée respecte-t-elle √ Ra 0,8 ?
+
+**Solution**
+
+1. **Moyenne.** Les hauteurs positives totalisent 4,3 µm, les négatives −4,3 µm : la moyenne vaut 0. C'est bien la ligne moyenne.
+2. **Ra.** La somme des valeurs absolues vaut 8,6 µm, donc $R_a = 8{,}6 / 10 = 0{,}86$ µm.
+3. **Verdict.** $0{,}86 > 0{,}8$ : la portée n'est pas conforme.
+
+::: demonstration
+
+**Données.** Dix hauteurs, en µm : 1,4 ; −0,9 ; 0,6 ; −1,5 ; 1,1 ; −0,4 ; 0,9 ; −1,2 ; 0,3 ; −0,3 ; limite Ra 0,8 µm.
+
+**On cherche.** La moyenne des hauteurs, puis Ra.
+
+**Raisonnement.** Démonstration directe : pour des points régulièrement espacés, la valeur moyenne de $|y|$ sur la longueur se remplace par la moyenne des $|y_k|$.
+
+**Étape 1, la moyenne des hauteurs.** On regroupe les positives puis les négatives :
+
+$$1{,}4 + 0{,}6 + 1{,}1 + 0{,}9 + 0{,}3 = 4{,}3$$
+
+Les négatives donnent la même somme au signe près :
+
+$$-0{,}9 - 1{,}5 - 0{,}4 - 1{,}2 - 0{,}3 = -4{,}3$$
+
+Le total est nul, donc la moyenne aussi.
+
+**Étape 2, Ra.** On ajoute les valeurs absolues, soit $4{,}3 + 4{,}3 = 8{,}6$, puis on divise par le nombre de points :
+
+$$R_a = \frac{8{,}6}{10} = 0{,}86 \text{ µm}$$
+
+**Conclusion.** $R_a = 0{,}86$ µm, au-dessus de la limite 0,8 µm : la portée est refusée.
+
+:::
+
+```python run
+HEIGHTS_UM = [1.4, -0.9, 0.6, -1.5, 1.1, -0.4, 0.9, -1.2, 0.3, -0.3]
+RA_LIMIT_UM = 0.8
+
+mean_height = sum(HEIGHTS_UM) / len(HEIGHTS_UM)
+ra = sum(abs(height) for height in HEIGHTS_UM) / len(HEIGHTS_UM)
+verdict = "conforme" if ra <= RA_LIMIT_UM else "non conforme"
+print(f"moyenne des hauteurs : {abs(mean_height):.2f} µm".replace(".", ","))
+print(f"Ra = {ra:.2f} µm".replace(".", ","))
+print(f"√ Ra 0,8 : {verdict}")
+```
+
+![Exercice 1 : dix hauteurs relevées depuis la ligne moyenne : 1,4 ; −0,9 ; 0,6 ; −1,5 ; 1,1 ; −0,4 ; 0,9 ; −1,2 ; 0,3 ; −0,3 µm ; leurs valeurs absolues ont pour moyenne Ra = 0,86 µm, au-dessus de la limite 0,8 µm](img/rug-dix.svg)
+
+**Sur le graphe.**
+
+- **Barres bleues.** Ce sont les dix hauteurs, au-dessus et en dessous de la ligne moyenne.
+- **Tirets violets.** Ils sont à ± 0,86 µm : c'est Ra.
+- **Tirets rouges.** Ils marquent la limite ± 0,8 µm, un peu plus serrée.
+- **Interprétation.** Ra est la hauteur moyenne des barres, mesurée sans tenir compte de leur sens.
+
+## Exercice 2 — Un profil en dents de scie
+
+**Difficulté : 2/5**
 
 Un profil a la forme d'une dent de scie régulière : crêtes à +6 µm, creux à −6 µm, droites entre les deux, une période de 0,2 mm. Calculer Ra et Rz.
 
@@ -303,7 +368,7 @@ print(f"Ra = {ra:.2f} µm")
 print(f"Rz = {rz:.1f} µm")
 ```
 
-![Exercice 1 : profil triangulaire de crêtes à +6 µm et de creux à −6 µm ; les écarts au profil moyen forment des triangles ; leur hauteur moyenne vaut la moitié de la crête : Ra = 3 µm ; Rz = 6 + 6 = 12 µm](img/rug-graphe-ex1.svg)
+![Exercice 2 : profil triangulaire de crêtes à +6 µm et de creux à −6 µm ; les écarts au profil moyen forment des triangles ; leur hauteur moyenne vaut la moitié de la crête : Ra = 3 µm ; Rz = 6 + 6 = 12 µm](img/rug-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -312,7 +377,9 @@ print(f"Rz = {rz:.1f} µm")
 - **Flèche orange.** Elle couvre toute la hauteur, de −6 à +6 µm : c'est Rz.
 - **Interprétation.** Pour un profil triangulaire, Ra vaut exactement la moitié de la crête.
 
-## Exercice 2 — Même Ra, surfaces différentes
+## Exercice 3 — Même Ra, surfaces différentes
+
+**Difficulté : 3/5**
 
 Deux profils ont pratiquement le même Ra, ≈ 1 µm. Le profil A est une sinusoïde d'amplitude $\pi/2 \approx 1{,}57$ µm et de période 1 mm. Le profil B est lisse sur 95 % de sa longueur, avec une pointe triangulaire de 21 µm de haut, large de 0,05 mm, chaque millimètre.
 
@@ -424,7 +491,7 @@ print("A : Ra, Rq, Rz =", roughness_parameters(profile_a))
 print("B : Ra, Rq, Rz =", roughness_parameters(profile_b))
 ```
 
-![Exercice 2 : deux profils de même Ra ≈ 1 µm ; A, une sinusoïde d'amplitude ≈ 1,57 µm : Rq ≈ 1,11 µm, Rz ≈ 3,1 µm ; B, une surface lisse à 95 % avec une pointe de 21 µm par millimètre : Rq ≈ 2,66 µm, Rz = 21 µm](img/rug-graphe-ex2.svg)
+![Exercice 3 : deux profils de même Ra ≈ 1 µm ; A, une sinusoïde d'amplitude ≈ 1,57 µm : Rq ≈ 1,11 µm, Rz ≈ 3,1 µm ; B, une surface lisse à 95 % avec une pointe de 21 µm par millimètre : Rq ≈ 2,66 µm, Rz = 21 µm](img/rug-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -433,14 +500,193 @@ print("B : Ra, Rq, Rz =", roughness_parameters(profile_b))
 - **Profil rouge.** Presque plat, il monte à 21 µm à chaque pointe.
 - **Interprétation.** Des trois paramètres affichés sous chaque profil, seul Ra est identique.
 
-## Exercice 3 — Choisir la finition (exercice pivot : gamme d'usinage de l'arbre)
+## Exercice 4 — Une rayure que Ra ne voit pas
+
+**Difficulté : 3/5**
+
+**Énoncé.** La portée d'un joint à lèvre exige Ra ≤ 0,4 µm et Rz ≤ 2,5 µm. Le rugosimètre affiche Ra = 0,35 µm et donne, pour chacune des 5 sections, le plus haut pic $Z_p$ et le plus profond creux $Z_v$, en µm :
+
+| Section | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| $Z_p$ | 1,1 | 1,2 | 1,0 | 1,1 | 1,2 |
+| $Z_v$ | 1,0 | 0,9 | 1,1 | 1,0 | 4,6 |
+
+1. Calculer Rz. La portée est-elle conforme ?
+2. Calculer le rapport Rz / Ra. Que signale-t-il ?
+3. Que vaudrait Rz sans la section 5 ?
+
+**Solution**
+
+1. **Rz.** Les hauteurs pic + creux valent 2,1 dans les quatre premières sections et 5,8 dans la cinquième ; $R_z = 14{,}2 / 5 = 2{,}84$ µm, au-dessus de 2,5. Ra est bon, mais la portée est refusée.
+2. **Le rapport.** $2{,}84 / 0{,}35 \approx 8{,}1$, au-delà de la plage habituelle de 4 à 7 : un défaut isolé, ici une rayure profonde de 4,6 µm dans la section 5.
+3. **Sans la section 5.** Rz vaudrait 2,1 µm, et le rapport $2{,}1 / 0{,}35 = 6$ : une surface saine.
+
+::: demonstration
+
+**Données.** Ra = 0,35 µm ; limites Ra ≤ 0,4 et Rz ≤ 2,5 µm ; les 5 couples $(Z_{p,i} \,;\, Z_{v,i})$ du tableau.
+
+**On cherche.** Rz, le rapport Rz / Ra et le verdict.
+
+**Raisonnement.** Démonstration directe : on applique la formule de Rz section par section, puis on compare le rapport à la plage des surfaces usinées courantes.
+
+**Étape 1, les hauteurs par section.** $Z_{p,i} + Z_{v,i}$ vaut :
+
+$$1{,}1 + 1{,}0 = 2{,}1 \qquad 1{,}2 + 0{,}9 = 2{,}1 \qquad 1{,}0 + 1{,}1 = 2{,}1 \qquad 1{,}1 + 1{,}0 = 2{,}1 \qquad 1{,}2 + 4{,}6 = 5{,}8$$
+
+**Étape 2, Rz.** On fait la moyenne des cinq hauteurs :
+
+$$R_z = \frac{4 \times 2{,}1 + 5{,}8}{5} = \frac{14{,}2}{5} = 2{,}84 > 2{,}5$$
+
+**Étape 3, le rapport.** On divise par Ra :
+
+$$\frac{R_z}{R_a} = \frac{2{,}84}{0{,}35} \approx 8{,}1 > 7$$
+
+**Étape 4, sans la section 5.** Les quatre hauteurs restantes valent toutes 2,1 :
+
+$$\frac{2{,}1}{0{,}35} = 6$$
+
+**Conclusion.** Ra seul aurait accepté la pièce ; Rz la refuse, et le rapport 8,1 désigne un creux isolé, la rayure de la section 5.
+
+:::
+
+```python run
+PEAKS_UM = [1.1, 1.2, 1.0, 1.1, 1.2]
+VALLEYS_UM = [1.0, 0.9, 1.1, 1.0, 4.6]
+RA_UM = 0.35
+RA_LIMIT_UM = 0.4
+RZ_LIMIT_UM = 2.5
+USUAL_RATIO_MAX = 7
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+heights = [peak + valley for peak, valley in zip(PEAKS_UM, VALLEYS_UM)]
+rz = sum(heights) / len(heights)
+ratio = rz / RA_UM
+print("hauteurs :", " ; ".join(fr(height, 1) for height in heights))
+print(f"Rz = {fr(rz)} µm, Ra = {fr(RA_UM)} µm")
+conform = RA_UM <= RA_LIMIT_UM and rz <= RZ_LIMIT_UM
+print("portée :", "conforme" if conform else "refusée")
+print(f"Rz / Ra = {fr(ratio, 1)}", "(défaut isolé)" if ratio > USUAL_RATIO_MAX else "")
+rz_without_scratch = sum(heights[:-1]) / (len(heights) - 1)
+print(f"sans la section 5 : Rz / Ra = {fr(rz_without_scratch / RA_UM, 1)}")
+```
+
+![Exercice 4 : hauteurs pic + creux des 5 sections : 2,1 ; 2,1 ; 2,1 ; 2,1 ; 5,8 µm ; Rz = 2,84 µm dépasse la limite 2,5 µm alors que Ra = 0,35 µm respecte 0,4 µm ; la section 5 porte une rayure de 4,6 µm de profondeur](img/rug-rayure.svg)
+
+**Sur le graphe.**
+
+- **Barres bleues.** Ce sont les hauteurs pic + creux des sections 1 à 4, toutes à 2,1 µm.
+- **Barre rouge.** La section 5 monte à 5,8 µm, à cause d'un creux de 4,6 µm.
+- **Tirets.** Rz = 2,84 µm, en violet, dépasse la limite 2,5 µm, en rouge.
+- **Interprétation.** Une seule rayure suffit à faire fuir un joint ; Ra, qui moyenne tout le profil, la dilue.
+
+## Exercice 5 — L'avance qui fixe la rugosité en tournage
+
+**Difficulté : 4/5**
+
+**Énoncé.** En tournage, l'outil a un bec arrondi de rayon $r = 0{,}8$ mm et avance de $f$ mm à chaque tour. Il laisse une suite d'arcs de cercle de largeur $f$. Près du creux, on remplace chaque arc par la parabole $y = x^2 / (2r)$, pour $x$ entre $-f/2$ et $f/2$.
+
+1. Montrer que la hauteur totale du profil vaut $R_t = f^2 / (8r)$.
+2. Montrer que la ligne moyenne est à la hauteur $R_t / 3$, puis que $R_a = 4 R_t / (9\sqrt{3})$.
+3. En déduire l'avance maximale pour un tournage fin à Ra ≤ 1,6 µm.
+
+**Solution**
+
+1. **Hauteur totale.** Au bord de l'arc, $y = (f/2)^2 / (2r) = f^2 / (8r)$.
+2. **Ligne moyenne et Ra.** La valeur moyenne de la parabole sur l'arc vaut $R_t / 3$ ; l'aire des écarts donne $R_a = 4 R_t / (9\sqrt{3}) \approx 0{,}257 \, R_t$, soit $R_a = f^2 / (18\sqrt{3} \, r) \approx f^2 / (31{,}2 \, r)$.
+3. **Avance maximale.** $f \leq \sqrt{18\sqrt{3} \times 0{,}8 \times 0{,}0016} \approx 0{,}20$ mm/tr. Le profil a alors une hauteur totale $R_t \approx 6{,}2$ µm, soit environ 3,9 fois Ra.
+
+::: demonstration
+
+**Données.** Rayon de bec $r = 0{,}8$ mm ; avance $f$ ; profil $y = x^2 / (2r)$ sur $[-f/2 \,;\, f/2]$ ; Ra visé 1,6 µm, soit 0,0016 mm.
+
+**On cherche.** $R_t$, la ligne moyenne, Ra en fonction de $f$, puis l'avance maximale.
+
+**Raisonnement.** Démonstration directe : on calcule des [intégrales](../fil-1-linearite/integrales.md) sur un seul arc, car le profil le répète à chaque tour.
+
+**Étape 1, la hauteur totale.** On note $a = f/2$. Le creux est en $x = 0$, les crêtes en $x = \pm a$ :
+
+$$R_t = \frac{a^2}{2r} = \frac{f^2}{8r}$$
+
+**Étape 2, la ligne moyenne.** C'est la valeur moyenne de $y$ sur l'arc :
+
+$$\bar{y} = \frac{1}{2a} \int_{-a}^{a} \frac{x^2}{2r} \, \mathrm{d}x = \frac{1}{2a} \times \frac{2a^3}{6r} = \frac{a^2}{6r} = \frac{R_t}{3}$$
+
+**Étape 3, Ra.** On pose $u = x / a$, ce qui ramène l'écart à la ligne moyenne à $R_t \, (u^2 - 1/3)$ pour $u$ dans $[-1 \,;\, 1]$. Par symétrie, on intègre sur $[0 \,;\, 1]$. L'écart change de signe en $u_0 = 1/\sqrt{3}$ :
+
+$$\int_0^{u_0} \left(\frac{1}{3} - u^2\right) \mathrm{d}u = \frac{u_0}{3} - \frac{u_0^3}{3} = \frac{2 u_0}{9}$$
+
+La seconde partie donne la même aire :
+
+$$\int_{u_0}^{1} \left(u^2 - \frac{1}{3}\right) \mathrm{d}u = \frac{1 - u_0^3}{3} - \frac{1 - u_0}{3} = \frac{2 u_0}{9}$$
+
+On ajoute les deux aires, avec $u_0 = 1/\sqrt{3}$ :
+
+$$R_a = R_t \times \frac{4 u_0}{9} = \frac{4}{9\sqrt{3}} \, R_t = \frac{f^2}{18\sqrt{3} \, r}$$
+
+**Étape 4, l'avance maximale.** On résout $f^2 \leq 18\sqrt{3} \, r \, R_a$, avec des longueurs en mm :
+
+$$f \leq \sqrt{31{,}18 \times 0{,}8 \times 0{,}0016} \approx 0{,}1998 \text{ mm/tr}$$
+
+À cette avance, la hauteur totale vaut :
+
+$$R_t = \frac{9\sqrt{3}}{4} \, R_a \approx 3{,}9 \times 1{,}6 \approx 6{,}2 \text{ µm}$$
+
+**Conclusion.** Ra croît comme le carré de l'avance ; avec un bec de 0,8 mm, on ne dépasse pas 0,20 mm/tr pour un tournage fin à 1,6 µm.
+
+:::
+
+```python run
+from math import sqrt
+
+NOSE_RADIUS_MM = 0.8
+TARGET_RA_MM = 0.0016          # 1,6 µm
+UM_PER_MM = 1000
+SAMPLE_COUNT = 100_000
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+max_feed = sqrt(18 * sqrt(3) * NOSE_RADIUS_MM * TARGET_RA_MM)
+total_height = max_feed**2 / (8 * NOSE_RADIUS_MM)
+
+# contrôle numérique : Ra du profil parabolique à cette avance
+half = max_feed / 2
+xs = [-half + (index + 0.5) * max_feed / SAMPLE_COUNT for index in range(SAMPLE_COUNT)]
+ys = [x**2 / (2 * NOSE_RADIUS_MM) for x in xs]
+mean_line = sum(ys) / SAMPLE_COUNT
+ra = sum(abs(y - mean_line) for y in ys) / SAMPLE_COUNT
+
+print(f"avance maximale : {fr(max_feed, 4)} mm/tr")
+print(f"Rt = {fr(total_height * UM_PER_MM)} µm")
+print(f"Ra recalculé sur le profil : {fr(ra * UM_PER_MM)} µm")
+print(f"Rt / Ra = {fr(total_height / ra)}")
+```
+
+![Exercice 5 : profil laissé par un bec de rayon 0,8 mm à l'avance 0,20 mm/tr, très agrandi en hauteur ; arcs de largeur f ; hauteur totale Rt = f² / (8 r) ≈ 6,2 µm ; ligne moyenne à Rt / 3 au-dessus des creux ; Ra = 1,6 µm](img/rug-tournage.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Ce sont trois arcs laissés par l'outil, un par tour ; les hauteurs sont très agrandies.
+- **Ligne violette.** C'est la ligne moyenne, au tiers de la hauteur totale à partir des creux.
+- **Zones coloriées.** Les écarts à la ligne moyenne ; leur hauteur moyenne vaut Ra = 1,6 µm.
+- **Interprétation.** Doubler l'avance multiplie Ra par quatre : la finition se règle d'abord par l'avance.
+
+## Exercice 6 — Choisir la finition
+
+**Difficulté : 4/5**
 
 L'arbre du carter porte trois zones : la portée de roulement, Ra 0,8 exigé ; la portée du joint à lèvre, Ra 0,4 exigé ; le corps, sans exigence particulière. L'atelier dispose du tournage (Ra 2,5), du tournage fin (Ra 1,2), de la rectification (Ra 0,6) et de la superfinition (Ra 0,15).
 
 1. Affecter le procédé le moins coûteux à chaque zone.
 2. Le tournage fin peut-il suffire pour la portée du joint ?
 
-![Exercice 3 : l'arbre du carter et ses trois zones ; la portée de roulement exige Ra 0,8 µm, la portée du joint à lèvre Ra 0,4 µm, le corps de l'arbre n'a pas d'exigence particulière (Ra 3,2 µm par défaut)](img/rug-arbre.svg)
+![Exercice 6 : l'arbre du carter et ses trois zones ; la portée de roulement exige Ra 0,8 µm, la portée du joint à lèvre Ra 0,4 µm, le corps de l'arbre n'a pas d'exigence particulière (Ra 3,2 µm par défaut)](img/rug-arbre.svg)
 
 **Solution**
 
@@ -492,7 +738,7 @@ ratio = fine_turning_ra / seal_limit
 print(f"tournage fin / limite du joint = {ratio:.0f}")
 ```
 
-![Exercice 3 : Ra obtenu par chaque procédé de l'atelier (tournage 2,5 ; tournage fin 1,2 ; rectification 0,6 ; superfinition 0,15 µm) face aux exigences : la portée de roulement (Ra ≤ 0,8) accepte la rectification et la superfinition ; la portée de joint (Ra ≤ 0,4) n'accepte que la superfinition](img/rug-graphe-ex3.svg)
+![Exercice 6 : Ra obtenu par chaque procédé de l'atelier (tournage 2,5 ; tournage fin 1,2 ; rectification 0,6 ; superfinition 0,15 µm) face aux exigences : la portée de roulement (Ra ≤ 0,8) accepte la rectification et la superfinition ; la portée de joint (Ra ≤ 0,4) n'accepte que la superfinition](img/rug-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -501,6 +747,132 @@ print(f"tournage fin / limite du joint = {ratio:.0f}")
 - **Point orange.** La rectification passe sous 0,8 mais pas sous 0,4.
 - **Points rouges.** Les deux tournages restent à droite des deux limites.
 - **Interprétation.** Chaque limite élimine des procédés : la plus sévère impose le plus coûteux.
+
+## Exercice 7 — Régler l'avance de finition de la portée (exercice pivot : réglage de la finition)
+
+**Difficulté : 5/5**
+
+**Énoncé.** La portée de roulement de l'arbre, longue de 30 mm, exige Ra ≤ 0,8 µm. On la finit au tour avec un bec de rayon $r = 0{,}8$ mm, à 1 200 tr/min. D'après l'exercice 5, le Ra théorique vaut $f^2 / (18\sqrt{3} \, r)$.
+
+L'atelier tourne aujourd'hui à $f = 0{,}10$ mm/tr. Sur 8 pièces, le rugosimètre a donné, en µm : 0,52 ; 0,58 ; 0,49 ; 0,61 ; 0,55 ; 0,57 ; 0,50 ; 0,58. Le réglage est sûr si la moyenne des Ra plus trois écarts types reste sous 0,8 µm. La machine se règle par pas de 0,01 mm/tr.
+
+![Exercice 7 : la portée de roulement de 30 mm, finie au tour par un outil de bec 0,8 mm qui avance de f à chaque tour ; Ra exigé 0,8 µm ; à 1 200 tr/min, une passe dure 30 / (f × 1 200) minutes](img/rug-reglage.svg)
+
+**Rappel.** [La moyenne et l'écart type](../fil-4-statistiques/statistiques-descriptives.md) d'une série : $\bar{x}$ est la somme des valeurs divisée par leur nombre ; l'écart type $\sigma$ est la racine de la moyenne des carrés des écarts à $\bar{x}$.
+
+**Rappel.** [La fonction carré](../fil-1-linearite/fonctions-reference-second-degre.md) est croissante sur $[0 \,;\, +\infty[$ : pour $f \geq 0$, $f^2 \leq k$ équivaut à $f \leq \sqrt{k}$.
+
+1. Calculer la moyenne et l'écart type des 8 Ra. Le réglage actuel est-il sûr ?
+2. Calculer le Ra théorique à 0,10 mm/tr. On admet que l'écart entre la moyenne mesurée et la théorie reste le même quand l'avance change : que vaut-il ?
+3. Quelle est la plus grande avance réglable qui reste sûre ?
+4. Quel temps de passe gagne-t-on par pièce ? Faut-il changer le réglage ?
+
+**Solution**
+
+1. **La série.** $\bar{x} = 4{,}40 / 8 = 0{,}55$ µm et $\sigma = 0{,}04$ µm. $0{,}55 + 3 \times 0{,}04 = 0{,}67 \leq 0{,}8$ : le réglage est sûr, avec de la marge.
+2. **L'écart à la théorie.** À 0,10 mm/tr, le Ra théorique vaut environ 0,40 µm. La surface réelle est plus rugueuse de $0{,}55 - 0{,}40 = 0{,}15$ µm, à cause des vibrations et de l'usure de l'outil.
+3. **L'avance maximale.** Il faut un Ra théorique d'au plus $0{,}8 - 0{,}12 - 0{,}15 = 0{,}53$ µm, d'où $f \leq 0{,}115$ mm/tr : on règle 0,11 mm/tr. À 0,12 mm/tr, on prévoirait $0{,}58 + 0{,}15 + 0{,}12 = 0{,}85 > 0{,}8$.
+4. **Le gain.** Une passe dure 15 s à 0,10 mm/tr et environ 13,6 s à 0,11 mm/tr : on gagne 1,4 s par pièce.
+
+**Décision : régler la finition à 0,11 mm/tr ; Ra moyen prévu 0,64 µm, 0,76 µm avec trois écarts types, sous 0,8 ; on vérifie Ra sur les premières pièces.**
+
+::: demonstration
+
+**Données.** Huit Ra mesurés à $f = 0{,}10$ mm/tr ; limite 0,8 µm ; $r = 0{,}8$ mm ; Ra théorique $f^2 / (18\sqrt{3} \, r)$ ; portée de 30 mm à 1 200 tr/min ; pas de réglage 0,01 mm/tr.
+
+**On cherche.** La moyenne et l'écart type, l'écart à la théorie, l'avance maximale sûre et le gain de temps.
+
+**Raisonnement.** Démonstration directe : la série donne la dispersion, la formule de l'exercice 5 donne l'effet de l'avance, et l'on combine les deux sous la limite.
+
+**Étape 1, la moyenne.** On ajoute les huit valeurs :
+
+$$\bar{x} = \frac{4{,}40}{8} = 0{,}55 \text{ µm}$$
+
+**Étape 2, l'écart type.** Les écarts à 0,55 valent −0,03 ; 0,03 ; −0,06 ; 0,06 ; 0 ; 0,02 ; −0,05 ; 0,03. La somme de leurs carrés vaut 0,0128 :
+
+$$\sigma = \sqrt{\frac{0{,}0128}{8}} = \sqrt{0{,}0016} = 0{,}04 \text{ µm}$$
+
+Le critère de sûreté du réglage actuel donne :
+
+$$0{,}55 + 3 \times 0{,}04 = 0{,}67 \leq 0{,}8$$
+
+**Étape 3, l'écart à la théorie.** Avec $18\sqrt{3} \approx 31{,}18$ et des longueurs en mm :
+
+$$R_{a,\text{th}} = \frac{0{,}10^2}{31{,}18 \times 0{,}8} \approx 0{,}00040 \text{ mm} = 0{,}40 \text{ µm}$$
+
+L'écart vaut donc $0{,}55 - 0{,}40 = 0{,}15$ µm.
+
+**Étape 4, l'avance maximale.** On veut $R_{a,\text{th}} + 0{,}15 + 3 \times 0{,}04 \leq 0{,}8$, soit $R_{a,\text{th}} \leq 0{,}53$ µm. Comme $f \geq 0$ et que le carré est croissant :
+
+$$f \leq \sqrt{31{,}18 \times 0{,}8 \times 0{,}00053} \approx 0{,}115 \text{ mm/tr}$$
+
+Au pas de 0,01, on retient 0,11. On contrôle 0,11 puis 0,12, en ajoutant l'écart 0,15 et la marge 0,12 au Ra théorique :
+
+$$0{,}49 + 0{,}15 + 0{,}12 = 0{,}76 \leq 0{,}8 \qquad 0{,}58 + 0{,}15 + 0{,}12 = 0{,}85 > 0{,}8$$
+
+**Étape 5, le temps de passe.** L'outil parcourt $f \times 1\,200$ mm par minute :
+
+$$t_{0,10} = \frac{30}{0{,}10 \times 1\,200} = 0{,}25 \text{ min} = 15 \text{ s} \qquad t_{0,11} = \frac{30}{0{,}11 \times 1\,200} \approx 13{,}6 \text{ s}$$
+
+**Conclusion.** L'avance 0,11 mm/tr reste sûre, avec 0,76 µm au pire contre 0,8 exigé, et fait gagner 1,4 s par pièce ; 0,12 mm/tr dépasserait la limite.
+
+:::
+
+```python run
+from math import sqrt
+from statistics import mean, pstdev
+
+MEASURED_RA_UM = [0.52, 0.58, 0.49, 0.61, 0.55, 0.57, 0.50, 0.58]
+CURRENT_FEED = 0.10        # mm/tr
+NOSE_RADIUS_MM = 0.8
+RA_LIMIT_UM = 0.8
+SIGMA_COUNT = 3
+FEED_STEP = 0.01           # mm/tr
+LENGTH_MM = 30.0
+SPEED_RPM = 1200
+UM_PER_MM = 1000
+SECONDS_PER_MINUTE = 60
+
+
+def theoretical_ra_um(feed):
+    return feed**2 / (18 * sqrt(3) * NOSE_RADIUS_MM) * UM_PER_MM
+
+
+def pass_time_s(feed):
+    return LENGTH_MM / (feed * SPEED_RPM) * SECONDS_PER_MINUTE
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+average = mean(MEASURED_RA_UM)
+sigma = pstdev(MEASURED_RA_UM)
+margin = SIGMA_COUNT * sigma
+offset = round(average - theoretical_ra_um(CURRENT_FEED), 2)
+print(f"moyenne {fr(average)} µm, écart type {fr(sigma)} µm, pire cas {fr(average + margin)} µm")
+print(f"Ra théorique à 0,10 : {fr(theoretical_ra_um(CURRENT_FEED))} µm, écart {fr(offset)} µm")
+
+steps = 1
+while theoretical_ra_um((steps + 1) * FEED_STEP) + offset + margin <= RA_LIMIT_UM:
+    steps += 1
+best_feed = steps * FEED_STEP
+for feed in (best_feed, best_feed + FEED_STEP):
+    worst = theoretical_ra_um(feed) + offset + margin
+    print(f"f = {fr(feed)} mm/tr : pire cas {fr(worst)} µm")
+gain = pass_time_s(CURRENT_FEED) - pass_time_s(best_feed)
+print(f"avance retenue {fr(best_feed)} mm/tr, gain {fr(gain, 1)} s par pièce")
+```
+
+![Exercice 7 : Ra en fonction de l'avance ; courbe théorique f² / (31,18 × 0,8) ; courbe prévue en ajoutant l'écart 0,15 et trois écarts types 0,12 ; à 0,10 mm/tr, 0,67 µm ; à 0,11 mm/tr, 0,76 µm sous la limite 0,8 ; à 0,12 mm/tr, 0,85 µm au-dessus ; avance maximale 0,115 mm/tr](img/rug-reglage-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** C'est le Ra théorique, une parabole en fonction de l'avance.
+- **Courbe violette.** C'est le pire cas prévu, la courbe bleue relevée de 0,15 + 0,12 = 0,27 µm.
+- **Tirets rouges.** La limite 0,8 µm coupe la courbe violette vers 0,115 mm/tr.
+- **Points.** 0,10 et 0,11 sont sous la limite, en vert ; 0,12 la dépasse, en rouge.
+- **Interprétation.** La marge statistique et l'écart à la théorie coûtent une partie de l'avance ; sans eux, la théorie seule aurait autorisé 0,14 mm/tr et des pièces refusées.
 
 # Ce qu'il faut retenir
 
@@ -518,10 +890,15 @@ print(f"tournage fin / limite du joint = {ratio:.0f}")
 |---|---|---|
 | Lire un symbole d'état de surface | √ Ra 0,8 : Ra maximal en µm | Exemple travaillé |
 | Calculer Ra | $\frac{1}{L} \int_0^L \lvert y \rvert \, \mathrm{d}x$ | Les formules |
+| Calculer Ra à partir de points relevés | moyenne des $\lvert y_k \rvert$ | Exercice 1 |
+| Calculer Ra d'un profil périodique | aire sur un motif : dent de scie $R_a = c/2$ | Exercice 2 |
 | Calculer Rz | moyenne des 5 hauteurs pic + creux | Les formules |
-| Détecter des pics isolés | comparer Rz (ou Rq) à Ra | Exercice 2 |
+| Détecter des pics isolés | comparer Rz (ou Rq) à Ra | Exercice 3 |
+| Repérer une rayure | Rz section par section, Rz / Ra > 7 | Exercice 4 |
+| Régler l'avance en tournage | $R_a \approx f^2 / (31{,}2 \, r)$ | Exercice 5 |
 | Fixer les conditions de mesure | $\lambda_c = 0{,}8$ mm, $L = 4$ mm pour Ra de 0,1 à 2 µm | Exemple travaillé |
-| Choisir la finition | plage de Ra de chaque procédé | Exercice 3 |
+| Choisir la finition | plage de Ra de chaque procédé | Exercice 6 |
+| Régler un procédé avec une marge statistique | théorie + écart mesuré + $3\sigma \leq$ limite | Exercice 7 |
 
 # Ressources et liens
 

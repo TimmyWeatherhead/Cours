@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : la portée de roulement de 30 mm, finie au tour par un outil de bec 0,8 mm qui avance de f à chaque tour ; Ra exigé 0,8 µm ; à 1 200 tr/min, une passe dure 30 / (f × 1 200) minutes</title>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : finition de la portée de roulement</text>
+<rect x="120.0" y="120.0" width="560.0" height="110.0" fill="#6b7280" fill-opacity="0.12" stroke="#6b7280" stroke-width="2"/>
+<rect x="330.0" y="120.0" width="220.0" height="110.0" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="180.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">portée 30 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="104.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">√ Ra 0,8</text>
+<line x1="330.0" y1="250.0" x2="550.0" y2="250.0" stroke="#1f2937" stroke-width="1.6" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="272.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">30 mm</text>
+<polygon points="500,120 540,50 590,50 550,120" fill="#ea580c" fill-opacity="0.35" stroke="#ea580c" stroke-width="2"/>
+<circle cx="508" cy="112" r="8" fill="none" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="58.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">outil, bec r = 0,8 mm</text>
+<line x1="660.0" y1="92.0" x2="600.0" y2="92.0" stroke="#1f2937" stroke-width="1.8" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="97.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">avance f par tour</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="104.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">1 200 tr/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="312.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">durée d&#x27;une passe : 30 / (f × 1 200) minutes</text>
+</svg>

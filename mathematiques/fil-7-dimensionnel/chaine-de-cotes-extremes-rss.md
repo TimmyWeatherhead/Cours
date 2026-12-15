@@ -329,11 +329,69 @@ $$L \approx 4 \pm 0{,}18, \text{ soit de } \approx 3{,}82 \text{ à } \approx 4{
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La distance entre deux trous
+## Exercice 1 — La hauteur de trois plaques empilées
+
+**Difficulté : 1/5**
+
+**Énoncé.** On empile trois plaques d'épaisseurs $A = 20 \pm 0{,}05$, $B = 30 \pm 0{,}1$ et $C = 10 \pm 0{,}05$ (en mm). La hauteur de la pile est $H = A + B + C$.
+
+1. Calculer la hauteur nominale de la pile.
+2. En pire cas, entre quelles valeurs la hauteur peut-elle varier ? Quelle est sa tolérance ?
+
+**Solution**
+
+1. **La nominale.** $H = 20 + 30 + 10 = 60$ mm.
+2. **Le pire cas.** $H_{\max} = 20{,}05 + 30{,}1 + 10{,}05 = 60{,}2$ mm et $H_{\min} = 19{,}95 + 29{,}9 + 9{,}95 = 59{,}8$ mm. La tolérance vaut $0{,}1 + 0{,}2 + 0{,}1 = 0{,}4$ mm.
+
+::: demonstration
+
+**Données.** $A = 20 \pm 0{,}05$, $B = 30 \pm 0{,}1$, $C = 10 \pm 0{,}05$ ; $H = A + B + C$.
+
+**On cherche.** Les valeurs extrêmes de $H$ et sa tolérance $T_H$.
+
+**Raisonnement.** Démonstration directe : dans une somme, $H$ est le plus grand quand chaque cote est au maximum, le plus petit quand chacune est au minimum.
+
+**Étape 1, la hauteur maximale.**
+
+$$H_{\max} = 20{,}05 + 30{,}1 + 10{,}05 = 60{,}2$$
+
+**Étape 2, la hauteur minimale.**
+
+$$H_{\min} = 19{,}95 + 29{,}9 + 9{,}95 = 59{,}8$$
+
+**Étape 3, la tolérance.** Elle vaut la somme des tolérances :
+
+$$T_H = 60{,}2 - 59{,}8 = 0{,}1 + 0{,}2 + 0{,}1 = 0{,}4$$
+
+**Conclusion.** La pile mesure $60 \pm 0{,}2$ mm en pire cas : entre 59,8 et 60,2 mm, avec une tolérance de 0,4 mm.
+
+:::
+
+```python run
+PLATES = {"A": (20.0, 0.05), "B": (30.0, 0.1), "C": (10.0, 0.05)}   # nominale, ± en mm
+
+nominal = sum(n for n, _ in PLATES.values())
+high = sum(n + r for n, r in PLATES.values())
+low = sum(n - r for n, r in PLATES.values())
+print(f"hauteur nominale : {nominal:g} mm")
+print(f"pire cas : de {low:.1f} à {high:.1f} mm, tolérance {high - low:.1f} mm".replace(".", ","))
+```
+
+![Exercice 1 : trois plaques empilées A = 20 ± 0,05, B = 30 ± 0,1, C = 10 ± 0,05 ; hauteur H = A + B + C = 60 mm, entre 59,8 et 60,2 mm en pire cas, tolérance 0,4 mm](img/chc-empilage.svg)
+
+**Sur le graphe.**
+
+- **À droite.** Les trois cotes de la chaîne, l'une au-dessus de l'autre.
+- **Flèche verte.** La hauteur $H$ va du bas de A au haut de C : c'est la somme des trois cotes.
+- **Interprétation.** Dans une somme, toutes les tolérances s'ajoutent : la plaque B, la moins précise, pèse pour moitié dans les 0,4 mm.
+
+## Exercice 2 — La distance entre deux trous
+
+**Difficulté : 2/5**
 
 Une plaque a une largeur $L = 100 \pm 0{,}2$ mm. Un trou est à $a = 25 \pm 0{,}1$ mm du bord gauche, un autre à $b = 40 \pm 0{,}1$ mm du bord droit. Quelle est la tolérance de la distance $d$ entre les deux trous, en pire cas puis avec la méthode RSS ?
 
-![Exercice 1 : plaque de largeur L = 100 ± 0,2 ; un trou à a = 25 ± 0,1 du bord gauche, un autre à b = 40 ± 0,1 du bord droit ; la distance entre trous vaut d = L − a − b = 35 mm](img/chc-graphe-ex1.svg)
+![Exercice 2 : plaque de largeur L = 100 ± 0,2 ; un trou à a = 25 ± 0,1 du bord gauche, un autre à b = 40 ± 0,1 du bord droit ; la distance entre trous vaut d = L − a − b = 35 mm](img/chc-graphe-ex1.svg)
 
 **Solution**
 
@@ -403,7 +461,9 @@ print(f"RSS : T = {rss_tolerance:.2f} mm, "
 - **Cote violette.** $d$ est coincée entre elles et n'est portée par aucune surface.
 - **Interprétation.** Les deux bouts de $d$ dépendent de trois cotes à la fois : c'est pourquoi sa tolérance est large.
 
-## Exercice 2 — Simuler 100 000 montages
+## Exercice 3 — Simuler 100 000 montages
+
+**Difficulté : 3/5**
 
 On suppose maintenant que chaque cote tombe **au hasard, uniformément**, n'importe où dans son intervalle : $A$ entre 79,9 et 80,1, $B$ entre 75,85 et 76,15. Simuler 100 000 montages, calculer l'écart type du jeu $L$ et la part des jeux qui sortent de l'intervalle RSS $4 \pm 0{,}18$.
 
@@ -471,7 +531,7 @@ outside_share = outside_count / len(clearances)
 print("hors de 4 ± 0,18 :", round(PERCENT * outside_share, 1), "%")
 ```
 
-![Exercice 2 : histogramme de 100 000 jeux simulés avec des cotes réparties uniformément dans leurs tolérances : un trapèze de 3,75 à 4,25 mm, écart type ≈ 0,104 mm ; ≈ 8,3 % des jeux sortent de 4 ± 0,18, l'intervalle RSS qui supposait des lois normales](img/chc-graphe-ex2.svg)
+![Exercice 3 : histogramme de 100 000 jeux simulés avec des cotes réparties uniformément dans leurs tolérances : un trapèze de 3,75 à 4,25 mm, écart type ≈ 0,104 mm ; ≈ 8,3 % des jeux sortent de 4 ± 0,18, l'intervalle RSS qui supposait des lois normales](img/chc-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -479,7 +539,147 @@ print("hors de 4 ± 0,18 :", round(PERCENT * outside_share, 1), "%")
 - **Pentes rouges.** Elles débordent des traits violets de l'intervalle RSS.
 - **Interprétation.** Ce sont les ≈ 8,3 % de jeux hors de $4 \pm 0{,}18$ : la promesse de la RSS ne tient pas.
 
-## Exercice 3 — Resserrer l'arbre (exercice pivot : cotation fonctionnelle)
+## Exercice 4 — Quatre rondelles : pire cas ou RSS ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un empilage comprend quatre rondelles identiques d'épaisseur $2 \pm 0{,}1$ mm, fabriquées indépendamment. On note $E$ l'épaisseur de la pile.
+
+1. Quelle est la tolérance de $E$ en pire cas ?
+2. Quelle est-elle avec la méthode RSS ?
+3. Pour $n$ rondelles de tolérance $t$, comparer les deux méthodes. Que se passe-t-il quand $n$ grandit ?
+
+**Solution**
+
+1. **Pire cas.** Chaque rondelle a une tolérance de 0,2 mm : $T_E = 4 \times 0{,}2 = 0{,}8$ mm.
+2. **RSS.** $T_E = \sqrt{4 \times 0{,}2^2} = \sqrt{0{,}16} = 0{,}4$ mm, deux fois moins.
+3. **Cas général.** Pire cas : $n \, t$. RSS : $\sqrt{n \, t^2} = \sqrt{n} \, t$. Le rapport vaut $\sqrt{n}$ : plus la chaîne est longue, plus la méthode RSS laisse de marge.
+
+::: demonstration
+
+**Données.** Quatre cotes indépendantes de tolérance $t = 0{,}2$ mm ; $E$ est leur somme.
+
+**On cherche.** La tolérance de $E$ selon les deux méthodes, puis le cas de $n$ cotes.
+
+**Raisonnement.** Démonstration directe : on applique les deux formules du cours, puis on factorise pour $n$ cotes égales.
+
+**Étape 1, le pire cas.**
+
+$$T_E = 0{,}2 + 0{,}2 + 0{,}2 + 0{,}2 = 4 \times 0{,}2 = 0{,}8$$
+
+**Étape 2, la méthode RSS.**
+
+$$T_E = \sqrt{0{,}2^2 + 0{,}2^2 + 0{,}2^2 + 0{,}2^2} = \sqrt{0{,}16} = 0{,}4$$
+
+**Étape 3, $n$ cotes égales.** On factorise sous la racine :
+
+$$\sqrt{n \, t^2} = \sqrt{n} \times \sqrt{t^2} = \sqrt{n} \, t$$
+
+Le quotient des deux tolérances vaut donc :
+
+$$\frac{n \, t}{\sqrt{n} \, t} = \sqrt{n}$$
+
+**Conclusion.** Pour quatre rondelles, la pile tient en 0,8 mm en pire cas et en 0,4 mm avec la RSS ; pour $n$ cotes égales, le gain de la RSS est un facteur $\sqrt{n}$, qui grandit avec la longueur de la chaîne.
+
+:::
+
+```python run
+from math import sqrt
+
+WASHER_TOL = 0.2      # mm, tolérance d'une rondelle
+
+for count in (2, 4, 9, 16):
+    worst = count * WASHER_TOL
+    rss = sqrt(count * WASHER_TOL ** 2)
+    print(f"{count:2d} rondelles : pire cas {worst:.1f} mm, RSS {rss:.1f} mm, rapport {worst / rss:g}".replace(".", ","))
+```
+
+![Exercice 4 : quatre rondelles de tolérance 0,2 mm ; en pire cas, la pile a une tolérance de 0,8 mm ; avec la méthode RSS, √(4 × 0,2²) = 0,4 mm, deux fois moins ; en général n × t contre √n × t](img/chc-quatre.svg)
+
+**Sur le graphe.**
+
+- **Barre rouge.** Les quatre tolérances bout à bout : 0,8 mm, comme si toutes les rondelles étaient au pire en même temps.
+- **Barre verte.** La tolérance RSS, 0,4 mm : les écarts indépendants se compensent en partie.
+- **Interprétation.** Avec 16 rondelles, le rapport passerait à 4 : sur les longues chaînes, le pire cas devient très pessimiste.
+
+## Exercice 5 — Répartir une tolérance entre trois cotes
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un jeu fonctionnel vaut $L = A - B - C$. Il doit avoir une tolérance $T_L = 0{,}3$ mm. La cote $A$, celle d'une pièce achetée, a une tolérance imposée $T_A = 0{,}2$ mm. On veut donner la même tolérance $t$ aux cotes $B$ et $C$.
+
+1. Quelle tolérance $t$ obtient-on en pire cas ?
+2. Et avec la méthode RSS ?
+3. Combien de fois la méthode RSS élargit-elle la tolérance de $B$ et $C$ ?
+
+**Solution**
+
+1. **Pire cas.** $0{,}2 + 2t = 0{,}3$, donc $t = 0{,}05$ mm, soit $\pm 0{,}025$.
+2. **RSS.** $0{,}2^2 + 2t^2 = 0{,}3^2$, donc $t^2 = 0{,}025$ et $t \approx 0{,}158$ mm, soit environ $\pm 0{,}079$.
+3. **Le gain.** $0{,}158 / 0{,}05 \approx 3{,}2$ : avec la RSS, B et C sont plus de trois fois moins serrées.
+
+::: demonstration
+
+**Données.** $L = A - B - C$ ; $T_L = 0{,}3$ ; $T_A = 0{,}2$ ; $T_B = T_C = t$.
+
+**On cherche.** La valeur de $t$ selon les deux méthodes.
+
+**Raisonnement.** Démonstration directe : on écrit l'équation de chaque méthode, puis on la résout en $t$, qui est positif.
+
+**Étape 1, le pire cas.** Les tolérances s'additionnent :
+
+$$0{,}2 + t + t = 0{,}3$$
+
+On isole $t$ :
+
+$$2t = 0{,}1 \qquad t = 0{,}05$$
+
+**Étape 2, la méthode RSS.** Les carrés s'additionnent :
+
+$$0{,}2^2 + t^2 + t^2 = 0{,}3^2$$
+
+On isole $t^2$ :
+
+$$2t^2 = 0{,}09 - 0{,}04 = 0{,}05 \qquad t^2 = 0{,}025$$
+
+Une tolérance est positive :
+
+$$t = \sqrt{0{,}025} \approx 0{,}158$$
+
+**Étape 3, la comparaison.**
+
+$$\frac{0{,}158}{0{,}05} \approx 3{,}2$$
+
+**Conclusion.** En pire cas, B et C n'ont que 0,05 mm de tolérance chacune ; avec la méthode RSS, environ 0,158 mm, soit à peu près 3,2 fois plus.
+
+:::
+
+```python run
+from math import sqrt
+
+GAP_TOL = 0.3       # mm, tolérance voulue sur L
+BOUGHT_TOL = 0.2    # mm, tolérance imposée de A
+FREE_COUNT = 2      # cotes B et C, de même tolérance
+
+worst = (GAP_TOL - BOUGHT_TOL) / FREE_COUNT
+rss = sqrt((GAP_TOL ** 2 - BOUGHT_TOL ** 2) / FREE_COUNT)
+print(f"pire cas : t = {worst:.3f} mm".replace(".", ","))
+print(f"RSS : t = {rss:.3f} mm".replace(".", ","))
+print(f"rapport : {rss / worst:.1f}".replace(".", ","))
+print(f"contrôle RSS : {sqrt(BOUGHT_TOL ** 2 + FREE_COUNT * rss ** 2):.3f} mm".replace(".", ","))
+```
+
+![Exercice 5 : L = A − B − C avec T_L = 0,3 mm et T_A = 0,2 mm ; en pire cas, B et C ont chacune 0,05 mm ; avec la méthode RSS, chacune ≈ 0,158 mm, environ 3 fois plus](img/chc-repartition.svg)
+
+**Sur le graphe.**
+
+- **Ligne rouge.** En pire cas, la cote A prend déjà 0,2 des 0,3 mm : il ne reste que deux petits morceaux de 0,05.
+- **Ligne verte.** Avec la RSS, A ne prend que $0{,}04$ sur les $0{,}09$ du total des carrés : B et C gardent de larges tolérances.
+- **Interprétation.** Plus une cote est grande dans la chaîne, plus elle « pèse » en RSS, car on additionne des carrés ; les petites tolérances comptent alors très peu.
+
+## Exercice 6 — Resserrer l'arbre
+
+**Difficulté : 4/5**
 
 Le client exige maintenant un jeu de fond d'au plus 4,15 mm, en visant toujours 4 mm. Le carter reste à $A = 80 \pm 0{,}1$.
 
@@ -487,7 +687,7 @@ Le client exige maintenant un jeu de fond d'au plus 4,15 mm, en visant toujours 
 2. Quelle tolérance donner à l'arbre en pire cas ?
 3. Et avec la méthode RSS ?
 
-![Exercice 3 : 1. le carter, l'arbre et le jeu de fond L = A − B. 2. Pour garder le jeu sous 4,15 mm en visant 4, la tolérance de l'arbre B passe de ± 0,15 à ± 0,05 en pire cas, mais seulement à ≈ ± 0,11 avec la méthode RSS](img/chc-graphe-ex3.svg)
+![Exercice 6 : 1. le carter, l'arbre et le jeu de fond L = A − B. 2. Pour garder le jeu sous 4,15 mm en visant 4, la tolérance de l'arbre B passe de ± 0,15 à ± 0,05 en pire cas, mais seulement à ≈ ± 0,11 avec la méthode RSS](img/chc-graphe-ex3.svg)
 
 **Solution**
 
@@ -495,7 +695,7 @@ Le client exige maintenant un jeu de fond d'au plus 4,15 mm, en visant toujours 
 2. En pire cas, $B = 76 \pm 0{,}05$.
 3. Avec la RSS, $B \approx 76 \pm 0{,}11$.
 
-La RSS laisse à l'arbre une tolérance plus de deux fois plus large qu'en pire cas : il coûte moins cher à tourner. En contrepartie, il faut vérifier que les arbres sortent bien centrés et resserrés, sans quoi l'exercice 2 montre que la promesse ne tient plus.
+La RSS laisse à l'arbre une tolérance plus de deux fois plus large qu'en pire cas : il coûte moins cher à tourner. En contrepartie, il faut vérifier que les arbres sortent bien centrés et resserrés, sans quoi l'exercice 3 montre que la promesse ne tient plus.
 
 ::: demonstration
 
@@ -558,6 +758,109 @@ print(f"RSS : T_B = {rss_shaft_tolerance:.2f} mm, "
 - **Barre verte.** Plus de deux fois plus longue que la rouge : ≈ ± 0,11 mm, permise par la RSS.
 - **Interprétation.** Le choix de la règle décide du prix de l'arbre.
 
+## Exercice 7 — Pire cas ou RSS pour un carter de série ? (exercice pivot : cotation fonctionnelle)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un carter de cote intérieure $A = 100 \pm 0{,}15$ reçoit trois pièces $B = 40 \pm 0{,}15$, $C = 30 \pm 0{,}15$ et $D = 28 \pm 0{,}15$ (en mm). Le jeu $J = A - B - C - D$ doit rester entre 1,7 et 2,3 mm. L'atelier monte 200 carters par semaine ; un montage hors jeu doit être démonté, pour 150 €.
+
+![Exercice 7 : carter A = 100 ± 0,15 contenant trois pièces B = 40 ± 0,15, C = 30 ± 0,15, D = 28 ± 0,15 ; jeu J = A − B − C − D = 2 mm, exigé entre 1,7 et 2,3 mm ; 200 montages par semaine](img/chc-boite.svg)
+
+**Rappel.** [La loi binomiale](../fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : si $X$ compte les succès sur $n$ épreuves indépendantes de probabilité $p$, alors $P(X = k) = \binom{n}{k} p^k (1 - p)^{n - k}$ et $E(X) = n \, p$.
+
+1. Calculer le jeu nominal, puis l'intervalle du jeu en pire cas. La cotation est-elle acceptable en pire cas ?
+2. Calculer la tolérance du jeu avec la méthode RSS. On admet, comme dans la section « Ce que promet la RSS », que 99,7 % des jeux sont alors dans $2 \pm 0{,}3$. Quelle est la probabilité $p$ qu'un montage soit hors jeu ?
+3. $X$ compte les montages hors jeu sur une semaine. Calculer $E(X)$, $P(X = 0)$ et la probabilité d'au moins un démontage.
+4. Pour tenir le jeu en pire cas, il faudrait passer les quatre cotes à $\pm 0{,}075$, pour 3 € de plus par cote et par montage. Quelle solution choisir ?
+
+**Solution**
+
+1. **Le pire cas.** $J = 100 - 40 - 30 - 28 = 2$ mm. Sa tolérance vaut $4 \times 0{,}3 = 1{,}2$ mm : $J \in [1{,}4 \,;\, 2{,}6]$, ce qui dépasse l'exigence $[1{,}7 \,;\, 2{,}3]$. Refusée en pire cas.
+2. **La RSS.** $T_J = \sqrt{4 \times 0{,}3^2} = 0{,}6$ mm, soit $2 \pm 0{,}3$ : exactement l'exigence. La probabilité d'un montage hors jeu vaut $p = 1 - 0{,}997 = 0{,}003$.
+3. **La semaine.** $X$ suit la loi binomiale $\mathcal{B}(200 \,;\, 0{,}003)$. $E(X) = 0{,}6$ démontage ; $P(X = 0) = 0{,}997^{200} \approx 0{,}548$ ; $P(X \geq 1) \approx 0{,}452$.
+4. **Le coût.** Démontages : $0{,}6 \times 150 = 90$ € par semaine en moyenne. Resserrer : $4 \times 3 \times 200 = 2\,400$ € par semaine. On garde les tolérances $\pm 0{,}15$.
+
+::: demonstration
+
+**Données.** Quatre cotes indépendantes de tolérance 0,3 mm ; $J = A - B - C - D$ ; exigence $[1{,}7 \,;\, 2{,}3]$ ; 200 montages par semaine ; démontage 150 € ; resserrage 3 € par cote et par montage.
+
+**On cherche.** L'intervalle du jeu selon les deux méthodes, la loi du nombre de démontages, puis le coût de chaque solution.
+
+**Raisonnement.** Démonstration directe : on compare les deux méthodes de cumul, puis on modélise les 200 montages indépendants par une loi binomiale et on compare les coûts moyens.
+
+**Étape 1, le pire cas.**
+
+$$J_{\text{nom}} = 100 - 40 - 30 - 28 = 2 \qquad T_J = 0{,}3 + 0{,}3 + 0{,}3 + 0{,}3 = 1{,}2$$
+
+Le jeu va de $2 - 0{,}6 = 1{,}4$ à $2 + 0{,}6 = 2{,}6$ : il sort de $[1{,}7 \,;\, 2{,}3]$.
+
+**Étape 2, la méthode RSS.**
+
+$$T_J = \sqrt{4 \times 0{,}3^2} = \sqrt{0{,}36} = 0{,}6$$
+
+Le jeu vaut $2 \pm 0{,}3$, soit 99,7 % des montages dans l'exigence ; il reste :
+
+$$p = 1 - 0{,}997 = 0{,}003$$
+
+**Étape 3, la loi binomiale.** Les 200 montages sont indépendants, chacun hors jeu avec la probabilité 0,003 :
+
+$$E(X) = 200 \times 0{,}003 = 0{,}6$$
+
+Aucun démontage dans la semaine :
+
+$$P(X = 0) = (1 - 0{,}003)^{200} = 0{,}997^{200} \approx 0{,}548$$
+
+On passe à l'événement contraire :
+
+$$P(X \geq 1) = 1 - P(X = 0) \approx 0{,}452$$
+
+**Étape 4, les coûts moyens par semaine.**
+
+$$0{,}6 \times 150 = 90 \qquad 4 \times 3 \times 200 = 2\,400$$
+
+**Conclusion.** Le pire cas refuse la cotation, mais la méthode RSS la valide à 99,7 % ; on attend 0,6 démontage par semaine, soit 90 € en moyenne, contre 2 400 € pour resserrer les quatre cotes : on garde $\pm 0{,}15$.
+
+:::
+
+```python run
+from math import comb, sqrt
+
+COTE_TOL = 0.3            # mm, tolérance de chaque cote (± 0,15)
+COTE_COUNT = 4            # A, B, C, D
+NOMINAL_GAP = 100 - 40 - 30 - 28
+INSIDE_3SIGMA = 0.997     # part dans ± 3σ (section « Ce que promet la RSS »)
+WEEKLY = 200              # montages par semaine
+REWORK = 150              # € par démontage
+TIGHTEN = 3               # € de plus par cote et par montage
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+worst = COTE_COUNT * COTE_TOL
+rss = sqrt(COTE_COUNT * COTE_TOL ** 2)
+print(f"pire cas : {fr(NOMINAL_GAP - worst / 2, 1)} à {fr(NOMINAL_GAP + worst / 2, 1)} mm")
+print(f"RSS : {fr(NOMINAL_GAP - rss / 2, 1)} à {fr(NOMINAL_GAP + rss / 2, 1)} mm")
+
+p = 1 - INSIDE_3SIGMA
+for k in range(4):
+    print(f"P(X = {k}) ≈ {fr(comb(WEEKLY, k) * p ** k * (1 - p) ** (WEEKLY - k))}")
+print(f"E(X) = {fr(WEEKLY * p, 1)} ; P(X ≥ 1) ≈ {fr(1 - (1 - p) ** WEEKLY)}")
+print(f"démontages : {WEEKLY * p * REWORK:.0f} € ; resserrage : {COTE_COUNT * TIGHTEN * WEEKLY:,} € par semaine".replace(",", " "))
+```
+
+![Exercice 7 : en pire cas le jeu va de 1,4 à 2,6 mm et dépasse l'exigence de 1,7 à 2,3 ; avec la méthode RSS, 2 ± 0,3 = 3σ, 0,3 % de mauvais montages ; sur 200 montages, P(0) ≈ 0,548, P(1) ≈ 0,330, P(2) ≈ 0,099, P(3) ≈ 0,020 ; au moins un ≈ 0,452](img/chc-boite-graphe.svg)
+
+**Sur le graphe.**
+
+- **Barre rouge.** Le pire cas déborde de la zone verte des deux côtés : 1,4 à 2,6 mm.
+- **Barre bleue.** La RSS remplit exactement la zone : 99,7 % des jeux y tombent.
+- **Barres violettes.** Une semaine sur deux environ se passe sans démontage ; trois démontages ou plus restent rares.
+- **Interprétation.** Le pire cas protège contre un événement presque impossible, les quatre pièces au pire en même temps, et cette protection coûterait 2 400 € par semaine.
+
+**Décision : garder les quatre cotes à ± 0,15 et accepter environ un démontage toutes les deux semaines ; surveiller le centrage des pièces, car la méthode RSS suppose des cotes indépendantes, centrées et dispersées sur ± 3σ.**
+
 # Ce qu'il faut retenir
 
 - On écrit toujours l'équation de la chaîne d'abord, en suivant les surfaces jusqu'à refermer la boucle.
@@ -575,8 +878,12 @@ print(f"RSS : T_B = {rss_shaft_tolerance:.2f} mm, "
 | Garantir le jeu à 100 % | $T_L = \sum T_i$ | Les formules |
 | Estimer le jeu en série | $T_L = \sqrt{\sum T_i^2}$ | Les formules |
 | Juger un dessin | comparer l'intervalle de $L$ à sa limite | Exemple travaillé |
-| Tester une autre répartition | simulation de Monte-Carlo | Exercice 2 |
-| Répartir une tolérance | résoudre $\sum T_i \leq T_L$ ou $\sqrt{\sum T_i^2} \leq T_L$ | Exercice 3 |
+| Cumuler une somme de cotes | maximum avec toutes les cotes au maximum | Exercice 1 |
+| Calculer une cote entre deux trous | $d = L - a - b$, pire cas | Exercice 2 |
+| Tester une autre répartition | simulation de Monte-Carlo | Exercice 3 |
+| Comparer les deux méthodes | $n \, t$ contre $\sqrt{n} \, t$ | Exercice 4 |
+| Répartir une tolérance | résoudre $\sum T_i \leq T_L$ ou $\sqrt{\sum T_i^2} \leq T_L$ | Exercices 5 et 6 |
+| Chiffrer le risque en série | $p$ par montage, loi binomiale sur la série | Exercice 7 |
 
 # Ressources et liens
 

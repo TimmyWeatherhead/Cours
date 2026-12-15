@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : en pire cas le jeu va de 1,4 à 2,6 mm et dépasse l&#x27;exigence de 1,7 à 2,3 ; avec la méthode RSS, 2 ± 0,3 = 3σ, 0,3 % de mauvais montages ; sur 200 montages, P(0) ≈ 0,548, P(1) ≈ 0,330, P(2) ≈ 0,099, P(3) ≈ 0,020 ; au moins un ≈ 0,452</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : pire cas, RSS, puis nombre de mauvais montages</text>
+<line x1="60.0" y1="230.0" x2="440.0" y2="230.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="87.1" y1="226.0" x2="87.1" y2="234.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="87.1" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">1,4</text>
+<line x1="168.6" y1="226.0" x2="168.6" y2="234.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="168.6" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">1,7</text>
+<line x1="250.0" y1="226.0" x2="250.0" y2="234.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">2,0</text>
+<line x1="331.4" y1="226.0" x2="331.4" y2="234.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="331.4" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">2,3</text>
+<line x1="412.9" y1="226.0" x2="412.9" y2="234.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="412.9" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">2,6</text>
+<rect x="168.6" y="80.0" width="162.9" height="160.0" fill="#059669" fill-opacity="0.08"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="72.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">exigence 1,7 à 2,3</text>
+<rect x="87.1" y="110.0" width="325.7" height="24.0" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="102.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="87.1" y="148.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">pire cas : 1,4 à 2,6</text>
+<rect x="168.6" y="170.0" width="162.9" height="24.0" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="214.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">RSS : 2 ± 0,3 (= 3σ)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="80.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">mauvais montages sur 200 (p = 0,003)</text>
+<rect x="540.0" y="107.2" width="60.0" height="182.8" fill="#7c3aed" fill-opacity="0.7"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="99.2" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">0,548</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="310.0" font-size="13" fill="#1f2937" text-anchor="middle">0</text>
+<rect x="625.0" y="180.0" width="60.0" height="110.0" fill="#7c3aed" fill-opacity="0.7"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="655.0" y="172.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">0,330</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="655.0" y="310.0" font-size="13" fill="#1f2937" text-anchor="middle">1</text>
+<rect x="710.0" y="257.1" width="60.0" height="32.9" fill="#7c3aed" fill-opacity="0.7"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="249.1" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">0,099</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="310.0" font-size="13" fill="#1f2937" text-anchor="middle">2</text>
+<rect x="795.0" y="283.5" width="60.0" height="6.5" fill="#7c3aed" fill-opacity="0.7"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="825.0" y="275.5" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">0,020</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="825.0" y="310.0" font-size="13" fill="#1f2937" text-anchor="middle">3</text>
+<line x1="520.0" y1="290.0" x2="880.0" y2="290.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="340.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">P(au moins un) = 1 − 0,997^200 ≈ 0,452</text>
+</svg>

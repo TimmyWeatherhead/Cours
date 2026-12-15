@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : trois cadres ; 1. ⏥ 0,03 : planéité, deux plans distants de 0,03 placés au mieux, sans référence ; 2. ∥ 0,02 A : parallélisme, deux plans distants de 0,02 parallèles à A ; 3. ⌖ Ø 0,1 A B : position, cylindre de diamètre 0,1, rayon 0,05, centré sur le point théorique</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : trois cadres de tolérance</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="50.0" y="103.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">1.</text>
+<rect x="80" y="80" width="44" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="102.0" y="103.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">⏥</text>
+<rect x="124" y="80" width="90" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="169.0" y="103.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">0,03</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="96.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">planéité : 2 plans distants de 0,03, placés au mieux</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="118.0" font-size="13" fill="#6b7280" text-anchor="start">forme, sans référence</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="50.0" y="193.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">2.</text>
+<rect x="80" y="170" width="44" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="102.0" y="193.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">∥</text>
+<rect x="124" y="170" width="90" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="169.0" y="193.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">0,02</text>
+<rect x="214" y="170" width="44" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="236.0" y="193.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="186.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">parallélisme : 2 plans distants de 0,02, parallèles à A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="208.0" font-size="13" fill="#6b7280" text-anchor="start">orientation</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="50.0" y="283.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">3.</text>
+<rect x="80" y="260" width="44" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="102.0" y="283.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">⌖</text>
+<rect x="124" y="260" width="90" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="169.0" y="283.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 0,1</text>
+<rect x="214" y="260" width="44" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="236.0" y="283.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<rect x="258" y="260" width="44" height="34" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="283.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="276.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">position : cylindre Ø 0,1 centré sur le point théorique</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="298.0" font-size="13" fill="#6b7280" text-anchor="start">position, rayon 0,05</text>
+</svg>

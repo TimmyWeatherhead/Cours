@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : entraxe mesuré sur deux piges de diamètres 12,002 et 11,998 mm ; cote extérieure L = 92,046 mm par-dessus les piges ; E = L − (d1 + d2) / 2 = 80,046 mm ; contributions à u_c² : L 9 µm² (95 %), chaque pige 0,25 µm² ; u_c ≈ 3,08 µm</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : entraxe mesuré sur deux piges</text>
+<rect x="80.0" y="90.0" width="420.0" height="150.0" fill="#6b7280" fill-opacity="0.12" stroke="#6b7280" stroke-width="2"/>
+<circle cx="170" cy="165" r="30.0" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<circle cx="170.0" cy="165.0" r="3" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="222.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">d1 = 12,002</text>
+<circle cx="410" cy="165" r="30.0" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<circle cx="410.0" cy="165.0" r="3" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="222.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">d2 = 11,998</text>
+<line x1="170.0" y1="165.0" x2="410.0" y2="165.0" stroke="#7c3aed" stroke-width="1.8" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="155.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">E = 80,046</text>
+<line x1="140.0" y1="70.0" x2="440.0" y2="70.0" stroke="#ea580c" stroke-width="1.8" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<line x1="140.0" y1="76.0" x2="140.0" y2="135.0" stroke="#ea580c" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="440.0" y1="76.0" x2="440.0" y2="135.0" stroke="#ea580c" stroke-width="1" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="62.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">L = 92,046 par-dessus les piges</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="270.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">E = L − (d1 + d2) / 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="102.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">contributions à u_c² (µm²)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="138.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">L</text>
+<rect x="640.0" y="120.0" width="144.0" height="26.0" fill="#ea580c" fill-opacity="0.35" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="792.0" y="138.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">9 µm² (95 %)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="180.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">d1</text>
+<rect x="640.0" y="162.0" width="4.0" height="26.0" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="652.0" y="180.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">0,25 µm²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="222.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">d2</text>
+<rect x="640.0" y="204.0" width="4.0" height="26.0" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="652.0" y="222.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">0,25 µm²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="270.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">u_c = √9,5 ≈ 3,08 µm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="380.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">coefficients : ∂E/∂L = 1 ; ∂E/∂d1 = ∂E/∂d2 = −1/2</text>
+</svg>

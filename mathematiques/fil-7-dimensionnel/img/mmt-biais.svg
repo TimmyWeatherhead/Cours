@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : tolérance g6 de 49,975 à 49,991 mm ; lecture 49,9836 mm ; biais retranché 0,6 µm ; valeur corrigée 49,9830 mm ; intervalle ± U de 49,9798 à 49,9862 mm, entièrement dans la tolérance</title>
+<rect x="1" y="1" width="918" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : corriger le biais, puis encadrer par ± U</text>
+<line x1="80.0" y1="230.0" x2="840.0" y2="230.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="156.0" y1="225.0" x2="156.0" y2="235.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="156.0" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">49,975</text>
+<line x1="308.0" y1="225.0" x2="308.0" y2="235.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="308.0" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">49,979</text>
+<line x1="460.0" y1="225.0" x2="460.0" y2="235.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">49,983</text>
+<line x1="612.0" y1="225.0" x2="612.0" y2="235.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="612.0" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">49,987</text>
+<line x1="764.0" y1="225.0" x2="764.0" y2="235.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="764.0" y="252.0" font-size="12" fill="#1f2937" text-anchor="middle">49,991</text>
+<rect x="156.0" y="80.0" width="608.0" height="130.0" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.0" y="98.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">tolérance g6 : 49,975 à 49,991</text>
+<circle cx="482.8" cy="130.0" r="7" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="494.8" y="128.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">lecture 49,9836</text>
+<line x1="482.8" y1="148.0" x2="464.0" y2="148.0" stroke="#ea580c" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="494.8" y="154.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">− 0,6 µm (biais)</text>
+<line x1="338.4" y1="185.0" x2="581.6" y2="185.0" stroke="#7c3aed" stroke-width="3" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<circle cx="460.0" cy="185.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="332.4" y="190.0" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">49,9798</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="587.6" y="190.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">49,9862</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="176.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">49,9830 ± 0,0032</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="284.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">l&#x27;intervalle ± U est tout entier dans la tolérance</text>
+</svg>
