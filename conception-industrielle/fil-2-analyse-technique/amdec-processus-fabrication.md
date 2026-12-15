@@ -369,7 +369,7 @@ flowchart LR
 
 Le cours précédent [Des fonctions techniques à l'AMDEC](vers-amdec.md) étudie la cellule de palettisation conçue par Mécapont comme son produit. Ici, l'équipe étudie séparément le procédé qui usine et emballe les supports manipulés par cette cellule. Le lien entre les contextes passe par les formats de carton, l'identification, la traçabilité et les besoins de flux.
 
-Si une cause relève du moyen, la ligne est liée à l'analyse de la machine. Les exigences et essais de la cellule restent liés au [cahier des charges fonctionnel](../fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md).
+Si une cause relève du moyen, la ligne est liée à l'AMDEC du moyen, qui analyse la machine. Les exigences et essais de la cellule restent liés au [cahier des charges fonctionnel](../fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md).
 
 Une fois les notes posées, l'AMDEC transmet des contrôles au plan de surveillance, des actions aux responsables, et des hypothèses à la revue des [risques](../../management-de-projet/fil-4-pilotage/risques.md). Les résultats des lots ramènent ensuite de nouvelles données à l'équipe.
 

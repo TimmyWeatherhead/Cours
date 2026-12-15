@@ -983,7 +983,7 @@ Tenue de charge : demander un essai de prise et transfert pour l'enveloppe de ca
 
 **Étape 2.** L'essai contractuel répond au critère accepté par le client. Le fabricant maintient les documents et suit la procédure d'évaluation de conformité applicable au règlement (UE) 2023/1230 pour les machines concernées à partir du 20 janvier 2027. Une fiche FAT (essai de réception en usine) ou cette AMDEC ne remplace pas ces obligations.
 
-**Étape 3.** Confirmer les interfaces au lancement de la conception, les preuves attendues avant la réception usine et les prérequis site avant la réception sur site.
+**Étape 3.** Confirmer les interfaces au lancement de la conception, les preuves attendues avant la réception usine et les prérequis du site avant la réception sur site. Le contexte d'intégration poursuit ensuite ce suivi.
 
 **Conclusion.** Les risques du produit alimentent le CdCF, les essais et la revue d'intégration. Ils ne constituent pas une déclaration de conformité.
 :::
