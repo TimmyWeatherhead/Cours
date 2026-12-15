@@ -67,7 +67,7 @@ La méthode suit toujours le même ordre : on définit le **système** (la goutt
 :::
 
 ::: niveau Première
-En Première, on écrit cette loi sous une forme approchée, pour une durée $\Delta t$ courte : $\sum \vec{F} \approx m \, \dfrac{\Delta \vec{v}}{\Delta t}$. Pour une même somme des forces, la variation de vitesse est d'autant plus faible que la masse est grande : c'est le **rôle de la masse**. Exemple de l'exercice 2 : sur un plan incliné à 15° sans frottement, la seule force non compensée est la partie du poids le long du plan, ≈ 5,08 N, sur une pièce de 2 kg ; d'où $\Delta v / \Delta t \approx 5{,}08 / 2 \approx 2{,}54$ m/s². La Terminale remplace le quotient $\Delta \vec{v} / \Delta t$ par le vecteur accélération $\vec{a}$, et précise que la loi vaut dans un **référentiel galiléen** ; le référentiel terrestre l'est pour les mouvements courts de l'atelier.
+En Première, on écrit cette loi sous une forme approchée, pour une durée $\Delta t$ courte : $\sum \vec{F} \approx m \, \dfrac{\Delta \vec{v}}{\Delta t}$. Pour une même somme des forces, la variation de vitesse est d'autant plus faible que la masse est grande : c'est le **rôle de la masse**. Exemple de l'exercice 3 : sur un plan incliné à 15° sans frottement, la seule force non compensée est la partie du poids le long du plan, ≈ 5,08 N, sur une pièce de 2 kg ; d'où $\Delta v / \Delta t \approx 5{,}08 / 2 \approx 2{,}54$ m/s². La Terminale remplace le quotient $\Delta \vec{v} / \Delta t$ par le vecteur accélération $\vec{a}$, et précise que la loi vaut dans un **référentiel galiléen** ; le référentiel terrestre l'est pour les mouvements courts de l'atelier.
 
 La méthode suit toujours le même ordre : on définit le système et le référentiel, on fait le **bilan des forces**, on applique la deuxième loi pour obtenir la variation de vitesse par seconde, puis on remonte à la vitesse et à la position. Avec la dérivation du programme de mathématiques de Première, on vérifie le résultat pour la goutte de l'exemple travaillé : la hauteur $y(t) = 1{,}25 - 4{,}905 \, t^2$ a pour dérivée $-9{,}81 \, t$, la vitesse verticale, qui a elle-même pour dérivée $-9{,}81$ m/s². Faire le chemin inverse, retrouver une fonction dont on connaît la dérivée, c'est chercher une **primitive** : notion du programme de mathématiques de Terminale. Les valeurs à $t = 0$, 1,25 m de haut et 2 m/s à l'horizontale, sont les **conditions initiales**.
 :::
@@ -135,7 +135,7 @@ Sa trajectoire est une **parabole**.
 ::: niveau Seconde
 Pour une pièce qui glisse sur un plan incliné d'un angle $\alpha$ avec l'horizontale, on ne prend pas un axe horizontal et un axe vertical : on choisit un repère **lié au plan**, avec un axe $x$ le long de la pente, vers le bas, et un axe $y$ perpendiculaire au plan. Dans ce repère, le mouvement se fait sur un seul axe, l'axe $x$.
 
-Le poids $\vec{P}$, vertical, est penché par rapport à ces deux axes. On le remplace par deux vecteurs qui, mis bout à bout, donnent $\vec{P}$ : l'un le long de la pente, l'autre perpendiculaire au plan. Ils forment avec $\vec{P}$ un triangle rectangle dont $\vec{P}$ est l'hypoténuse, et l'angle entre $\vec{P}$ et la perpendiculaire au plan vaut lui aussi $\alpha$. Avec le sinus et le cosinus du triangle rectangle du cours de mathématiques, pour la pièce de 2 kg de l'exercice 2, de poids $P = 2 \times 9{,}81 = 19{,}62$ N, sur un plan incliné à 15° :
+Le poids $\vec{P}$, vertical, est penché par rapport à ces deux axes. On le remplace par deux vecteurs qui, mis bout à bout, donnent $\vec{P}$ : l'un le long de la pente, l'autre perpendiculaire au plan. Ils forment avec $\vec{P}$ un triangle rectangle dont $\vec{P}$ est l'hypoténuse, et l'angle entre $\vec{P}$ et la perpendiculaire au plan vaut lui aussi $\alpha$. Avec le sinus et le cosinus du triangle rectangle du cours de mathématiques, pour la pièce de 2 kg de l'exercice 3, de poids $P = 2 \times 9{,}81 = 19{,}62$ N, sur un plan incliné à 15° :
 
 - la partie le long de la pente vaut $P \sin \alpha = 19{,}62 \times \sin 15° \approx 5{,}08$ N : c'est elle qui entraîne la pièce vers le bas de la pente ;
 - la partie perpendiculaire au plan vaut $P \cos \alpha = 19{,}62 \times \cos 15° \approx 18{,}95$ N : elle appuie la pièce contre le plan.
@@ -146,9 +146,9 @@ Le plan agit sur la pièce par une force de contact, la **réaction**. Sa partie
 ::: niveau Première
 Pour un solide qui glisse sur un plan incliné d'un angle $\alpha$, on choisit un repère orthonormé **lié au plan** : un axe $(Ox)$ le long de la ligne de plus grande pente, vers le bas, et un axe $(Oy)$ perpendiculaire au plan.
 
-On **projette** alors le poids sur chacun des axes : on trace le projeté orthogonal de la flèche de $\vec{P}$ sur chaque axe, la projection orthogonale qui sert aussi à définir le produit scalaire en mathématiques de Première. La flèche de $\vec{P}$ et ses deux projetés forment un triangle rectangle dont $\vec{P}$ est l'hypoténuse, et l'angle entre $\vec{P}$ et l'axe $(Oy)$ vaut $\alpha$. On obtient une composante $P \sin \alpha$ qui entraîne le solide le long du plan, et une composante $P \cos \alpha$ qui l'appuie contre lui. Pour la pièce de 2 kg de l'exercice 2, sur un plan à 15°, $P = 19{,}62$ N donne $P \sin \alpha \approx 5{,}08$ N et $P \cos \alpha \approx 18{,}95$ N.
+On **projette** alors le poids sur chacun des axes : on trace le projeté orthogonal de la flèche de $\vec{P}$ sur chaque axe, la projection orthogonale qui sert aussi à définir le produit scalaire en mathématiques de Première. La flèche de $\vec{P}$ et ses deux projetés forment un triangle rectangle dont $\vec{P}$ est l'hypoténuse, et l'angle entre $\vec{P}$ et l'axe $(Oy)$ vaut $\alpha$. On obtient une composante $P \sin \alpha$ qui entraîne le solide le long du plan, et une composante $P \cos \alpha$ qui l'appuie contre lui. Pour la pièce de 2 kg de l'exercice 3, sur un plan à 15°, $P = 19{,}62$ N donne $P \sin \alpha \approx 5{,}08$ N et $P \cos \alpha \approx 18{,}95$ N.
 
-La réaction du plan a une composante normale $R_N$, perpendiculaire au plan, et une composante tangentielle $R_T$ : le **frottement**, l'exemple de force non conservative du programme de Première. Pendant le glissement, le [modèle de Coulomb](../fil-1-forces-equilibre/frottement-adherence.md) donne $R_T = f \, R_N$, où $f$ est le coefficient de frottement. Ce modèle n'est au programme de physique-chimie ni en Première ni en Terminale : il est étudié en Terminale dans la spécialité sciences de l'ingénieur, et on s'en sert ici comme d'une règle de proportionnalité. Avec $f = 0{,}15$, comme dans l'exercice 3, le frottement vaut $0{,}15 \times 18{,}95 \approx 2{,}84$ N : il reste $5{,}08 - 2{,}84 \approx 2{,}24$ N pour entraîner la pièce, d'où $\Delta v / \Delta t \approx 2{,}24 / 2 \approx 1{,}12$ m/s².
+La réaction du plan a une composante normale $R_N$, perpendiculaire au plan, et une composante tangentielle $R_T$ : le **frottement**, l'exemple de force non conservative du programme de Première. Pendant le glissement, le [modèle de Coulomb](../fil-1-forces-equilibre/frottement-adherence.md) donne $R_T = f \, R_N$, où $f$ est le coefficient de frottement. Ce modèle n'est au programme de physique-chimie ni en Première ni en Terminale : il est étudié en Terminale dans la spécialité sciences de l'ingénieur, et on s'en sert ici comme d'une règle de proportionnalité. Avec $f = 0{,}15$, comme dans l'exercice 6, le frottement vaut $0{,}15 \times 18{,}95 \approx 2{,}84$ N : il reste $5{,}08 - 2{,}84 \approx 2{,}24$ N pour entraîner la pièce, d'où $\Delta v / \Delta t \approx 2{,}24 / 2 \approx 1{,}12$ m/s².
 :::
 
 ::: niveau Terminale
@@ -192,7 +192,7 @@ Pour un **lancer horizontal** depuis la hauteur $h$, on a $\theta = 0$. En élim
 
 $$y = h - \frac{g}{2 \, v_0^2} \, x^2$$
 
-Ces équations sont démontrées pas à pas dans la démonstration de l'exercice 1 (étapes 1 à 3).
+Ces équations sont démontrées pas à pas dans la démonstration de l'exercice 2 (étapes 1 à 3).
 
 **Ce que cela représente.**
 
@@ -207,7 +207,7 @@ Pour un solide qui glisse vers le bas d'un plan incliné d'un angle $\alpha$, av
 
 $$R_N = m \, g \cos \alpha \qquad a = g \sin \alpha - f \, g \cos \alpha$$
 
-Ces relations sont démontrées pas à pas dans la démonstration de l'exercice 2 (sans frottement) et de l'exercice 3 (avec frottement, étape 2).
+Ces relations sont démontrées pas à pas dans la démonstration de l'exercice 3 (sans frottement) et de l'exercice 6 (avec frottement, étape 2).
 
 **Ce que cela représente.**
 
@@ -309,7 +309,70 @@ La calculatrice donne $\beta \approx 68°$.
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Les copeaux d'une fraiseuse
+## Exercice 1 — Une bille qui quitte un tapis
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une bille de roulement quitte l'extrémité d'un tapis avec une vitesse horizontale de 1,5 m/s, à 0,8 m au-dessus du sol. On néglige l'action de l'air ; $g = 9{,}81$ m/s².
+
+1. Écrire les équations horaires $x(t)$ et $y(t)$, l'origine étant au sol à la verticale du bout du tapis et $(Oy)$ vers le haut.
+2. Calculer la durée de la chute, puis la distance horizontale parcourue.
+
+**Solution**
+
+1. **Équations.** $x(t) = 1{,}5\,t$ et $y(t) = 0{,}8 - 4{,}905\,t^2$.
+2. **Chute.** $y = 0$ pour $t = \sqrt{0{,}8 / 4{,}905} \approx 0{,}40$ s ; la bille tombe alors à $x \approx 1{,}5 \times 0{,}404 \approx 0{,}61$ m du tapis.
+
+::: demonstration
+
+**Données.** $v_0 = 1{,}5$ m/s, horizontale ; $y_0 = 0{,}8$ m ; $g = 9{,}81$ m/s².
+
+**On cherche.** $x(t)$, $y(t)$, la durée de la chute et le point d'impact.
+
+**Raisonnement.** Démonstration directe : la seule force est le poids, donc $\vec{a} = \vec{g}$ ; on primitive deux fois avec les conditions initiales.
+
+**Étape 1, les équations horaires.** Avec $a_x = 0$, $a_y = -g$, $v_x(0) = 1{,}5$ et $v_y(0) = 0$ :
+
+$$x(t) = 1{,}5\,t \qquad y(t) = 0{,}8 - 4{,}905\,t^2$$
+
+**Étape 2, l'instant de l'impact.** On résout $y(t) = 0$, avec $t > 0$ :
+
+$$t = \sqrt{\frac{0{,}8}{4{,}905}} \approx 0{,}404 \text{ s}$$
+
+**Étape 3, le point d'impact.** $x = 1{,}5 \times 0{,}404 \approx 0{,}61$ m.
+
+**Conclusion.** La bille tombe pendant 0,40 s environ et touche le sol à 0,61 m du tapis.
+
+:::
+
+```python run
+from math import sqrt
+
+SPEED = 1.5        # m/s, horizontal
+HEIGHT_M = 0.8
+GRAVITY = 9.81     # m/s²
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+fall_time = sqrt(2 * HEIGHT_M / GRAVITY)
+print(f"durée : {fr(fall_time)} s")
+print(f"distance horizontale : {fr(SPEED * fall_time)} m")
+```
+
+![Exercice 1 : trajectoire parabolique de la bille, y = 0,8 − 2,18 x² ; départ à 0,8 m de haut avec 1,5 m/s ; impact au sol à 0,61 m après 0,40 s](img/par-bille.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La trajectoire, une parabole tournée vers le bas, d'équation $y = 0{,}8 - 2{,}18\,x^2$.
+- **Points.** Les positions toutes les 0,1 s : régulièrement espacées en $x$, de plus en plus espacées en $y$.
+- **Interprétation.** Le mouvement horizontal est uniforme et le mouvement vertical est une chute libre : les deux se superposent.
+
+## Exercice 2 — Les copeaux d'une fraiseuse
+
+**Difficulté : 2/5**
 
 Un copeau quitte la fraise à 1,0 m du sol avec une vitesse horizontale de 3 m/s. On néglige l'action de l'air ; $g = 9{,}81$ m/s².
 
@@ -437,7 +500,9 @@ print(f"x = {GUARD_DISTANCE} m : y ≈ {height_at_guard:.2f} m : {verdict}")
 - **Prolongement gris.** Il montre le point d'impact sans carter, à ≈ 1,35 m.
 - **Interprétation.** Le copeau est arrêté par le carter.
 
-## Exercice 2 — Une pièce sur un plan incliné sans frottement
+## Exercice 3 — Une pièce sur un plan incliné sans frottement
+
+**Difficulté : 3/5**
 
 Une pièce de 2 kg est lâchée sans vitesse initiale sur un plan incliné à 15°. On néglige tout frottement ; $g = 9{,}81$ m/s².
 
@@ -547,7 +612,150 @@ print(f"h ≈ {drop_height:.3f} m ; √(2gh) ≈ {free_fall_speed:.2f} m/s")
 - **Réaction bleue.** Elle compense exactement l'autre composante : $R_N = P \cos \alpha \approx 18{,}95$ N.
 - **Interprétation.** L'accélération n'est qu'une fraction de $g$ : $\sin 15° \approx 0{,}26$.
 
-## Exercice 3 — Du plan de chargement au bac (exercice pivot : manutention)
+## Exercice 4 — Un chariot lancé sur une rampe
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un chariot est lancé à 2 m/s vers le haut d'une rampe inclinée de 10°, puis laissé libre. On néglige les frottements ; $g = 9{,}81$ m/s².
+
+1. Avec la deuxième loi de Newton, calculer l'accélération du chariot le long de la rampe.
+2. Établir $v(t)$ et $x(t)$, l'axe $(Ox)$ étant orienté vers le haut de la rampe.
+3. Quelle distance le chariot parcourt-il avant de s'arrêter ? En combien de temps ?
+
+**Solution**
+
+1. **Accélération.** Le long de la rampe, seule la composante du poids agit : $a = -g \sin 10° \approx -1{,}70$ m/s².
+2. **Équations.** $v(t) = 2 - 1{,}70\,t$ et $x(t) = 2\,t - 0{,}85\,t^2$.
+3. **Arrêt.** $v = 0$ pour $t \approx 1{,}17$ s ; le chariot a alors parcouru $x \approx 1{,}17$ m.
+
+::: demonstration
+
+**Données.** $v_0 = 2$ m/s vers le haut de la rampe ; $\alpha = 10°$ ; $g = 9{,}81$ m/s² ; pas de frottement.
+
+**On cherche.** L'accélération, puis la durée et la distance jusqu'à l'arrêt.
+
+**Raisonnement.** Démonstration directe : on projette la deuxième loi de Newton sur l'axe de la rampe, puis on primitive deux fois.
+
+**Étape 1, l'accélération.** Le poids a une composante $-m\,g\sin\alpha$ le long de $(Ox)$ ; la réaction, perpendiculaire à la rampe, n'en a pas. D'où $m\,a = -m\,g\sin\alpha$, et :
+
+$$a = -g\sin 10° \approx -9{,}81 \times 0{,}1736 \approx -1{,}70 \text{ m/s}^2$$
+
+**Étape 2, les primitives.** Avec $v(0) = 2$ et $x(0) = 0$ :
+
+$$v(t) = 2 - 1{,}70\,t \qquad x(t) = 2\,t - 0{,}85\,t^2$$
+
+**Étape 3, l'arrêt.** $v(t) = 0$ donne $t = 2 / 1{,}70 \approx 1{,}17$ s, puis :
+
+$$x = 2 \times 1{,}17 - 0{,}85 \times 1{,}17^2 \approx 1{,}17 \text{ m}$$
+
+**Conclusion.** Le chariot ralentit de 1,70 m/s chaque seconde et s'arrête après 1,17 m, en 1,17 s.
+
+:::
+
+```python run
+from math import radians, sin
+
+START_SPEED = 2      # m/s
+SLOPE_DEG = 10
+GRAVITY = 9.81       # m/s²
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+acceleration = -GRAVITY * sin(radians(SLOPE_DEG))
+stop_time = -START_SPEED / acceleration
+distance = START_SPEED * stop_time + acceleration * stop_time ** 2 / 2
+print(f"a = {fr(acceleration)} m/s²")
+print(f"arrêt après {fr(stop_time)} s et {fr(distance)} m")
+```
+
+![Exercice 4 : chariot lancé à 2 m/s sur une rampe à 10° ; vitesse v = 2 − 1,70 t qui s'annule à 1,17 s ; l'aire du triangle sous la droite vaut 1,17 m, la distance parcourue avant l'arrêt](img/par-rampe.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** La vitesse diminue de 1,70 m/s chaque seconde.
+- **Point rouge.** Elle s'annule à 1,17 s : le chariot s'arrête, puis redescendrait.
+- **Aire bleue.** Le triangle sous la droite vaut 1,17 m, la distance parcourue.
+- **Interprétation.** Sans frottement, la masse n'intervient pas : un chariot chargé monterait aussi loin.
+
+## Exercice 5 — Le jet d'une buse d'arrosage
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une buse projette du liquide de coupe à 3 m/s, à 30° au-dessus de l'horizontale, depuis 0,2 m au-dessus de la table de la machine. On assimile une goutte à un point et on néglige l'action de l'air ; $g = 9{,}81$ m/s².
+
+1. Établir les équations horaires de la goutte, l'origine étant sur la table à la verticale de la buse.
+2. Calculer la hauteur maximale atteinte par la goutte.
+3. À quelle distance horizontale de la buse la goutte retombe-t-elle sur la table ?
+
+**Solution**
+
+1. **Équations.** $v_{0x} = 3\cos 30° \approx 2{,}60$ m/s et $v_{0y} = 3\sin 30° = 1{,}5$ m/s : $x(t) \approx 2{,}60\,t$ et $y(t) = 0{,}2 + 1{,}5\,t - 4{,}905\,t^2$.
+2. **Sommet.** $v_y = 0$ à $t \approx 0{,}153$ s ; $y_{\max} \approx 0{,}315$ m.
+3. **Impact.** $y = 0$ pour $t \approx 0{,}406$ s, racine positive d'une équation du second degré ; alors $x \approx 1{,}06$ m.
+
+::: demonstration
+
+**Données.** $v_0 = 3$ m/s ; $\theta = 30°$ ; $y_0 = 0{,}2$ m ; $g = 9{,}81$ m/s².
+
+**On cherche.** Les équations horaires, la hauteur maximale et la portée sur la table.
+
+**Raisonnement.** Démonstration directe : on écrit les équations horaires du projectile, puis on résout $v_y = 0$ et $y = 0$.
+
+**Étape 1, les équations horaires.** Avec $a_x = 0$ et $a_y = -g$ :
+
+$$x(t) = v_0\cos\theta\;t \approx 2{,}598\,t \qquad y(t) = 0{,}2 + 1{,}5\,t - 4{,}905\,t^2$$
+
+**Étape 2, le sommet.** $v_y(t) = 1{,}5 - 9{,}81\,t$ s'annule à $t \approx 0{,}153$ s ; on remplace dans $y$ :
+
+$$y_{\max} = 0{,}2 + \frac{1{,}5^2}{2 \times 9{,}81} \approx 0{,}315 \text{ m}$$
+
+**Étape 3, l'impact.** On résout $-4{,}905\,t^2 + 1{,}5\,t + 0{,}2 = 0$. Le discriminant vaut $\Delta = 1{,}5^2 + 4 \times 4{,}905 \times 0{,}2 = 6{,}174$, et la racine positive est :
+
+$$t = \frac{1{,}5 + \sqrt{6{,}174}}{2 \times 4{,}905} \approx 0{,}406 \text{ s}$$
+
+**Étape 4, la portée.** $x \approx 2{,}598 \times 0{,}406 \approx 1{,}06$ m.
+
+**Conclusion.** La goutte monte à 0,315 m environ et retombe sur la table à 1,06 m de la buse.
+
+:::
+
+```python run
+from math import cos, radians, sin, sqrt
+
+SPEED = 3          # m/s
+ANGLE_DEG = 30
+HEIGHT_M = 0.2
+GRAVITY = 9.81     # m/s²
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+v_x = SPEED * cos(radians(ANGLE_DEG))
+v_y = SPEED * sin(radians(ANGLE_DEG))
+top = HEIGHT_M + v_y ** 2 / (2 * GRAVITY)
+half_g = GRAVITY / 2
+impact_time = (v_y + sqrt(v_y ** 2 + 4 * half_g * HEIGHT_M)) / (2 * half_g)
+print(f"hauteur maximale : {fr(top)} m")
+print(f"impact à t = {fr(impact_time)} s, x = {fr(v_x * impact_time, 2)} m")
+```
+
+![Exercice 5 : trajectoire du jet de la buse, lancé à 3 m/s à 30° depuis 0,2 m ; sommet à 0,315 m de haut à x ≈ 0,40 m ; retombée sur la table à 1,06 m de la buse après 0,406 s](img/par-buse.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La trajectoire de la goutte, une parabole.
+- **Point orange.** Le sommet, à 0,315 m, là où la vitesse est horizontale.
+- **Point rouge.** L'impact sur la table, à 1,06 m de la buse.
+- **Interprétation.** Le sommet n'est pas au milieu de la portée : la goutte part de 0,2 m et descend plus bas qu'elle n'est montée.
+
+## Exercice 6 — Du plan de chargement au bac
+
+**Difficulté : 4/5**
 
 Une pièce de 2 kg est déposée sans vitesse en haut d'un plan de chargement incliné à 15°, long de 0,5 m. Le coefficient de frottement de glissement entre la pièce et le plan vaut $f = 0{,}15$.
 
@@ -692,6 +900,90 @@ if is_sliding:
 - **Sans frottement.** La pièce arriverait au bord à ≈ 1,59 m/s et tomberait à ≈ 0,38 m.
 - **Interprétation.** Dans les deux cas, la pièce tombe dans le bac.
 
+## Exercice 7 — Régler un éjecteur de pièces (exercice pivot : viser un bac)
+
+**Difficulté : 5/5**
+
+**Énoncé.** En sortie de presse, un éjecteur pousse chaque pièce horizontalement hors du plateau, 0,6 m au-dessus du fond d'un bac. Les parois du bac sont à 0,25 m et à 0,45 m du bord du plateau, mesurées horizontalement. La pièce mesure 4 cm : son centre doit tomber à 2 cm au moins de chaque paroi. La vitesse donnée par l'éjecteur varie de ±10 % autour de la vitesse réglée. On néglige l'action de l'air et le frottement au départ ; $g = 9{,}81$ m/s².
+
+![Exercice 7 : éjecteur qui pousse la pièce horizontalement depuis un plateau à 0,6 m au-dessus du fond d'un bac ; parois du bac à 0,25 m et 0,45 m du bord ; pièce de 4 cm ; vitesse d'éjection ±10 %](img/par-ejecteur.svg)
+
+**Rappel.** [La fonction racine carrée](../../mathematiques/fil-1-linearite/fonctions-reference-second-degre.md) est croissante : si $t^2 = c$ avec $t > 0$ et $c > 0$, alors $t = \sqrt{c}$.
+
+**Rappel.** [Une cote tolérancée](../../mathematiques/fil-7-dimensionnel/tolerances-cotes-limites.md) se lit comme une valeur nominale et deux limites : une vitesse de 1 m/s à ±10 % va de 0,9 à 1,1 m/s.
+
+1. Montrer que le point de chute est à la distance $x = v_0 \sqrt{2h / g}$ du bord. Calculer $\sqrt{2h / g}$.
+2. Entre quelles distances le centre de la pièce doit-il tomber ? En déduire l'intervalle des vitesses d'éjection acceptables.
+3. Avec ±10 %, quelles vitesses réglées gardent toutes les pièces dans le bac ?
+4. Choisir la vitesse réglée.
+
+**Solution**
+
+1. **Portée.** $y(t) = 0{,}6 - 4{,}905\,t^2$ s'annule en $t = \sqrt{2h / g} \approx 0{,}350$ s ; donc $x = v_0 \times 0{,}350$.
+2. **Intervalle.** Le centre doit tomber entre 0,27 et 0,43 m : $v_0$ entre $0{,}27 / 0{,}350 \approx 0{,}77$ m/s et $0{,}43 / 0{,}350 \approx 1{,}23$ m/s.
+3. **Tolérance.** Il faut $0{,}9\,v \geq 0{,}77$ et $1{,}1\,v \leq 1{,}23$, soit $v$ entre 0,86 et 1,12 m/s environ.
+4. **Choix.** À 1 m/s, les pièces tombent entre $0{,}9 \times 0{,}350 \approx 0{,}31$ m et $1{,}1 \times 0{,}350 \approx 0{,}38$ m, au milieu du bac.
+
+**Décision : régler l'éjecteur à 1 m/s ; même à ±10 %, les pièces tombent entre 0,31 et 0,38 m du bord, autour du milieu du bac à 0,35 m.**
+
+::: demonstration
+
+**Données.** $h = 0{,}6$ m ; parois à 0,25 et 0,45 m ; marge de 2 cm de chaque côté ; vitesse à ±10 % ; $g = 9{,}81$ m/s².
+
+**On cherche.** La portée en fonction de $v_0$, puis la plage des vitesses réglées qui gardent toutes les pièces dans le bac.
+
+**Raisonnement.** Démonstration directe : on écrit les équations horaires du lancer horizontal, puis on traduit les limites du bac et la tolérance de l'éjecteur en inéquations sur la vitesse.
+
+**Étape 1, la durée de chute.** Avec $y(t) = h - \frac{1}{2}\,g\,t^2$, on résout $y = 0$ pour $t > 0$ :
+
+$$t_c = \sqrt{\frac{2\,h}{g}} = \sqrt{\frac{1{,}2}{9{,}81}} \approx 0{,}350 \text{ s}$$
+
+**Étape 2, la portée.** $x(t) = v_0\,t$, donc la pièce tombe à $x = v_0\,t_c \approx 0{,}350\,v_0$.
+
+**Étape 3, les vitesses acceptables.** Le centre doit tomber entre $0{,}25 + 0{,}02 = 0{,}27$ m et $0{,}45 - 0{,}02 = 0{,}43$ m :
+
+$$\frac{0{,}27}{0{,}350} \leq v_0 \leq \frac{0{,}43}{0{,}350} \qquad 0{,}77 \leq v_0 \leq 1{,}23 \text{ m/s}$$
+
+**Étape 4, la tolérance.** Pour une vitesse réglée $v$, la vitesse réelle va de $0{,}9\,v$ à $1{,}1\,v$. Il faut donc $0{,}9\,v \geq 0{,}77$ et $1{,}1\,v \leq 1{,}23$, soit $0{,}86 \leq v \leq 1{,}12$ m/s environ.
+
+**Conclusion.** Toute vitesse réglée entre 0,86 et 1,12 m/s convient ; 1 m/s place les pièces entre 0,31 et 0,38 m.
+
+:::
+
+```python run
+from math import sqrt
+
+HEIGHT_M = 0.6
+GRAVITY = 9.81           # m/s²
+WALLS_M = (0.25, 0.45)
+HALF_PART_M = 0.02
+SPREAD = 0.10            # ±10 %
+SETTING = 1.0            # m/s
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+fall_time = sqrt(2 * HEIGHT_M / GRAVITY)
+near, far = WALLS_M[0] + HALF_PART_M, WALLS_M[1] - HALF_PART_M
+v_low, v_high = near / fall_time, far / fall_time
+print(f"durée de chute : {fr(fall_time, 3)} s")
+print(f"vitesses acceptables : {fr(v_low)} à {fr(v_high)} m/s")
+print(f"vitesses réglées possibles : {fr(v_low / (1 - SPREAD))} à {fr(v_high / (1 + SPREAD))} m/s")
+lowest, highest = (1 - SPREAD) * SETTING * fall_time, (1 + SPREAD) * SETTING * fall_time
+print(f"réglage {fr(SETTING, 1)} m/s : chute entre {fr(lowest)} et {fr(highest)} m")
+```
+
+![Exercice 7 : trajectoires de la pièce éjectée depuis 0,6 m, pour 0,9, 1,0 et 1,1 m/s ; points de chute à 0,31, 0,35 et 0,38 m ; zone admissible du centre de la pièce entre 0,27 et 0,43 m ; parois du bac à 0,25 et 0,45 m](img/par-ejecteur-graphe.svg)
+
+**Sur le graphe.**
+
+- **Trois courbes.** Les trajectoires pour 0,9, 1,0 et 1,1 m/s, les extrêmes de la tolérance autour du réglage.
+- **Traits gris.** Les parois du bac, à 0,25 et 0,45 m.
+- **Bande verte.** La zone où doit tomber le centre de la pièce, entre 0,27 et 0,43 m.
+- **Interprétation.** Les trois points de chute restent groupés au milieu de la bande : la marge absorbe la dispersion de l'éjecteur.
+
 # Ce qu'il faut retenir
 
 - Le vecteur vitesse est la dérivée du vecteur position, le vecteur accélération la dérivée du vecteur vitesse.
@@ -711,10 +1003,14 @@ if is_sliding:
 |---|---|---|
 | Obtenir l'accélération | bilan des forces et $\sum \vec{F} = m \, \vec{a}$ | Ce que la notion représente |
 | Écrire les équations horaires | deux primitives et les conditions initiales | Les formules |
-| Trouver la forme de la trajectoire | éliminer $t$ entre $x(t)$ et $y(t)$ | Exercice 1 |
+| Calculer une durée de chute et une portée | $t = \sqrt{2h/g}$ puis $x = v_0 \, t$ | Exercice 1 |
+| Trouver la forme de la trajectoire | éliminer $t$ entre $x(t)$ et $y(t)$ | Exercice 2 |
 | Trouver un point d'impact | résoudre $y(t) = 0$, puis calculer $x(t)$ | Exemple travaillé |
 | Accélération sur un plan incliné | $a = g \sin \alpha - f \, g \cos \alpha$ | Les formules |
-| Savoir si une pièce glisse | $\tan \alpha > f$ | Exercice 3 |
+| Trouver où s'arrête un chariot lancé sur une pente | $a = -g \sin \alpha$, puis $v(t) = 0$ | Exercice 4 |
+| Trouver le sommet et le point de chute d'un jet | $v_y = 0$ au sommet, $y(t) = 0$ à l'impact | Exercice 5 |
+| Savoir si une pièce glisse | $\tan \alpha > f$ | Exercice 6 |
+| Régler une vitesse pour viser une zone | encadrer $x = v_0 \sqrt{2h/g}$ entre deux limites | Exercice 7 |
 
 # Ressources et liens
 

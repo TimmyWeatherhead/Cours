@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : trajectoire du jet de la buse, lancé à 3 m/s à 30° depuis 0,2 m ; sommet à 0,315 m de haut à x ≈ 0,40 m ; retombée sur la table à 1,06 m de la buse après 0,406 s</title>
+<rect x="1" y="1" width="858" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="90.0" y1="272.5" x2="660.0" y2="272.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90.0" y1="205.0" x2="660.0" y2="205.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90.0" y1="137.5" x2="660.0" y2="137.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90.0" y1="70.0" x2="660.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="185.0" y1="340.0" x2="185.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="280.0" y1="340.0" x2="280.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="375.0" y1="340.0" x2="375.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="470.0" y1="340.0" x2="470.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="565.0" y1="340.0" x2="565.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="660.0" y1="340.0" x2="660.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="86.0" y1="340.0" x2="674.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="90.0" y1="344.0" x2="90.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="676.0" y="345.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">x (m)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="98.0" y="64.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">y (m)</text>
+<line x1="185.0" y1="337.0" x2="185.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">0,2</text>
+<line x1="280.0" y1="337.0" x2="280.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">0,4</text>
+<line x1="375.0" y1="337.0" x2="375.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="375.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">0,6</text>
+<line x1="470.0" y1="337.0" x2="470.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">0,8</text>
+<line x1="565.0" y1="337.0" x2="565.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="565.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="660.0" y1="337.0" x2="660.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">1,2</text>
+<line x1="87.0" y1="272.5" x2="93.0" y2="272.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="276.5" font-size="12" fill="#374151" text-anchor="end">0,1</text>
+<line x1="87.0" y1="205.0" x2="93.0" y2="205.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="209.0" font-size="12" fill="#374151" text-anchor="end">0,2</text>
+<line x1="87.0" y1="137.5" x2="93.0" y2="137.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="141.5" font-size="12" fill="#374151" text-anchor="end">0,3</text>
+<line x1="87.0" y1="70.0" x2="93.0" y2="70.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="74.0" font-size="12" fill="#374151" text-anchor="end">0,4</text>
+<polyline points="90.0,205.0 94.2,201.6 98.4,198.3 102.5,195.1 106.7,191.9 110.9,188.8 115.1,185.8 119.2,182.9 123.4,180.0 127.6,177.2 131.8,174.5 136.0,171.9 140.1,169.3 144.3,166.9 148.5,164.5 152.7,162.1 156.8,159.9 161.0,157.7 165.2,155.6 169.4,153.6 173.5,151.6 177.7,149.8 181.9,148.0 186.1,146.2 190.3,144.6 194.4,143.0 198.6,141.5 202.8,140.1 207.0,138.8 211.1,137.5 215.3,136.3 219.5,135.2 223.7,134.2 227.9,133.2 232.0,132.3 236.2,131.5 240.4,130.8 244.6,130.1 248.7,129.5 252.9,129.0 257.1,128.6 261.3,128.3 265.4,128.0 269.6,127.8 273.8,127.6 278.0,127.6 282.2,127.6 286.3,127.7 290.5,127.9 294.7,128.1 298.9,128.5 303.0,128.9 307.2,129.4 311.4,129.9 315.6,130.5 319.8,131.3 323.9,132.0 328.1,132.9 332.3,133.8 336.5,134.8 340.6,135.9 344.8,137.1 349.0,138.3 353.2,139.6 357.3,141.0 361.5,142.5 365.7,144.0 369.9,145.7 374.1,147.4 378.2,149.1 382.4,151.0 386.6,152.9 390.8,154.9 394.9,157.0 399.1,159.1 403.3,161.3 407.5,163.6 411.7,166.0 415.8,168.5 420.0,171.0 424.2,173.6 428.4,176.3 432.5,179.0 436.7,181.9 440.9,184.8 445.1,187.8 449.2,190.8 453.4,194.0 457.6,197.2 461.8,200.5 466.0,203.8 470.1,207.3 474.3,210.8 478.5,214.4 482.7,218.0 486.8,221.8 491.0,225.6 495.2,229.5 499.4,233.5 503.6,237.5 507.7,241.6 511.9,245.8 516.1,250.1 520.3,254.5 524.4,258.9 528.6,263.4 532.8,268.0 537.0,272.6 541.1,277.3 545.3,282.1 549.5,287.0 553.7,292.0 557.9,297.0 562.0,302.1 566.2,307.3 570.4,312.6 574.6,317.9 578.7,323.3 582.9,328.8 587.1,334.4 591.3,340.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="90.0" y1="340.0" x2="90.0" y2="205.0" stroke="#6b7280" stroke-width="6"/>
+<line x1="90.0" y1="127.6" x2="278.7" y2="127.6" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="278.7" y1="127.6" x2="278.7" y2="340.0" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="278.7" cy="127.6" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="288.7" y="115.6" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">sommet : 0,315 m à x ≈ 0,40 m</text>
+<circle cx="591.3" cy="340.0" r="6" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="581.3" y="326.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">impact : 1,06 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="99.5" y="223.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">buse : 0,2 m, 3 m/s à 30°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : le jet de la buse</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">y = 0,2 + 1,5 t − 4,905 t² ; y = 0 pour t ≈ 0,406 s ; x ≈ 2,598 × 0,406 ≈ 1,06 m</text>
+</svg>
