@@ -274,9 +274,9 @@ $$R(5\,000) = e^{-0{,}0002 \times 5\,000} = e^{-1} \approx 0{,}37$$
 ```python run
 from math import exp
 lam = 0.0002
-print(f"MTBF = {1 / lam:.0f} h")
+print(f"MTBF = {1 / lam:,.0f} h".replace(",", " "))
 for t in (1000, 5000):
-    print(f"R({t}) = {exp(-lam * t):.3f}")
+    print(f"R({t:,}) = {exp(-lam * t):.3f}".replace(",", " ").replace(".", ","))
 ```
 
 ![Courbe R(t) = e^(−0,0002 t) de 0 à 15 000 h ; lecture R(1 000) ≈ 0,82 en vert et R(5 000) = e⁻¹ ≈ 0,37 en rouge](img/fia-graphe-ex.svg)
@@ -300,7 +300,74 @@ for t in (1000, 5000):
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Fiabilité d'une mission et MTBF
+## Exercice 1 — Estimer la MTBF d'un parc de pompes
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un atelier suit un parc de 12 pompes identiques. Sur un an, elles ont cumulé 60 000 h de fonctionnement et 6 pannes. On suppose les pompes en vie utile : leur taux de défaillance $\lambda$ est constant.
+
+1. Estimer $\lambda$.
+2. En déduire la MTBF d'une pompe.
+3. Calculer la fiabilité d'une pompe sur 1 000 h.
+
+**Solution**
+
+1. **Taux de défaillance.** On divise le nombre de pannes par le temps de fonctionnement cumulé : $\lambda = 6 / 60\,000 = 0{,}0001$ par heure.
+2. **MTBF.** $\text{MTBF} = 1 / \lambda = 10\,000$ h.
+3. **Fiabilité.** $R(1\,000) = e^{-0{,}0001 \times 1\,000} = e^{-0{,}1} \approx 0{,}905$ : une pompe sur dix environ tombe en panne avant 1 000 h.
+
+::: demonstration
+
+**Données.** 6 pannes en 60 000 h de fonctionnement cumulé ; taux constant ; durée de 1 000 h.
+
+**On cherche.** $\lambda$, la MTBF et $R(1\,000)$.
+
+**Raisonnement.** Démonstration directe : on estime le taux par le quotient des pannes sur les heures, puis on applique les formules de la loi exponentielle.
+
+**Étape 1, le taux.** Le taux est un nombre de pannes par heure de fonctionnement :
+
+$$\lambda = \frac{6}{60\,000} = 0{,}0001 \text{ par heure}$$
+
+**Étape 2, la MTBF.** En vie utile, la MTBF est l'inverse du taux :
+
+$$\text{MTBF} = \frac{1}{0{,}0001} = 10\,000 \text{ h}$$
+
+**Étape 3, la fiabilité.** Avec $R(t) = e^{-\lambda t}$ :
+
+$$R(1\,000) = e^{-0{,}1} \approx 0{,}905$$
+
+**Conclusion.** $\lambda = 0{,}0001$ par heure, MTBF $= 10\,000$ h et $R(1\,000) \approx 0{,}905$.
+
+:::
+
+```python run
+from math import exp
+
+FAILURES = 6
+OPERATING_HOURS = 60_000   # h, toutes pompes cumulées
+MISSION = 1_000            # h
+
+
+def fr(value, digits=3):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+rate = FAILURES / OPERATING_HOURS
+print(f"λ = {fr(rate, 4)} par heure")
+print(f"MTBF = {fr(1 / rate, 0)} h")
+print(f"R({fr(MISSION, 0)}) ≈ {fr(exp(-rate * MISSION))}")
+```
+
+![Exercice 1 : fiabilité R(t) = e^(−0,0001 t) d'une pompe, de 0 à 30 000 h ; à 1 000 h, R ≈ 0,905 ; à la MTBF, 10 000 h, R ≈ 0,37](img/fia-parc.svg)
+
+**Sur le graphe.**
+
+- **Point vert.** Au bout de 1 000 h, la courbe est encore haute : $R(1\,000) \approx 0{,}905$.
+- **Point rouge.** À la MTBF, 10 000 h, il ne reste que 37 % des pompes en marche.
+- **Interprétation.** La MTBF n'est pas une durée garantie : près des deux tiers des pompes tombent en panne avant elle.
+
+## Exercice 2 — Fiabilité d'une mission et MTBF
+
+**Difficulté : 2/5**
 
 Un capteur a un taux de défaillance $\lambda = 0{,}00005$ par heure.
 
@@ -353,7 +420,7 @@ $$\text{MTBF} = \frac{1}{\lambda} = 20\,000 \text{ h}$$
 ```python run
 from math import exp
 lam = 5e-5
-print("R(2000) =", round(exp(-lam * 2000), 3), " F(2000) =", round(1 - exp(-lam * 2000), 3), " MTBF =", round(1 / lam), "h")
+print(f"R(2 000) = {exp(-lam * 2000):.3f}  F(2 000) = {1 - exp(-lam * 2000):.3f}  MTBF = {1 / lam:,.0f} h".replace(",", " ").replace(".", ","))
 ```
 
 ![1. Zoom de R(t) entre 0,8 et 1 sur 3 000 h : R(2 000) ≈ 0,905, flèche rouge F ≈ 0,095 jusqu'à 1. 2. R(t) sur 100 000 h : aire bleue égale au rectangle orange de 1 × 20 000 h](img/fia-graphe-ex1.svg)
@@ -365,7 +432,9 @@ print("R(2000) =", round(exp(-lam * 2000), 3), " F(2000) =", round(1 - exp(-lam 
 - **Panneau 2.** La courbe entière : l'aire bleue sous elle, 20 000 h, est celle du rectangle orange $1 \times 20\,000$.
 - **Interprétation.** Une MTBF de 20 000 h n'empêche pas près d'une panne sur dix pendant une mission de 2 000 h.
 
-## Exercice 2 — Une cellule robotisée en série
+## Exercice 3 — Une cellule robotisée en série
+
+**Difficulté : 3/5**
 
 Une cellule s'arrête dès qu'un de ses trois éléments tombe en panne : la broche ($\lambda_1 = 0{,}00004$ par heure), le variateur ($\lambda_2 = 0{,}00001$) et le capteur de présence pièce ($\lambda_3 = 0{,}00005$).
 
@@ -395,9 +464,10 @@ Une cellule s'arrête dès qu'un de ses trois éléments tombe en panne : la bro
 from math import exp
 lams = {"broche": 4e-5, "variateur": 1e-5, "capteur": 5e-5}
 lam = sum(lams.values())
-print(f"λ = {lam:.5f} /h, MTBF = {1 / lam:.0f} h, R(1000) = {exp(-lam * 1000):.3f}")
+mtbf = f"{1 / lam:,.0f}".replace(",", " ")
+print(f"λ = {lam:.5f} /h ; MTBF = {mtbf} h ; R(1 000) = {exp(-lam * 1000):.3f}".replace(".", ","))
 for name, rate in lams.items():
-    print(f"{name} : {rate / lam:.0%} du taux")
+    print(f"{name} : {rate / lam:.0%} du taux".replace("%", " %"))
 ```
 
 ::: demonstration
@@ -430,7 +500,7 @@ $$\frac{5 \times 10^{-5}}{10^{-4}} = 0{,}5$$
 from math import exp
 lams = [4e-5, 1e-5, 5e-5]
 lam = sum(lams)
-print("λ =", lam, " MTBF =", round(1 / lam), "h  R(1000) =", round(exp(-lam * 1000), 3), " part du capteur :", lams[2] / lam)
+print(f"λ = {lam:g}  MTBF = {1 / lam:,.0f} h  R(1 000) = {exp(-lam * 1000):.3f}  part du capteur : {lams[2] / lam:g}".replace(",", " ").replace(".", ","))
 ```
 
 ![R(t) de 0 à 4 000 h pour le variateur (λ = 0,00001), la broche (0,00004), le capteur (0,00005) et le système (0,0001, violet) ; à 1 000 h, système ≈ 0,905](img/fia-graphe-ex2.svg)
@@ -441,7 +511,165 @@ print("λ =", lam, " MTBF =", round(1 / lam), "h  R(1000) =", round(exp(-lam * 1
 - **Courbe violette.** Le système, dont la pente au départ est la somme des trois : $\lambda = 10^{-4}$ ; $R(1\,000) \approx 0{,}905$.
 - **Interprétation.** Le système descend plus vite que chacun de ses composants.
 
-## Exercice 3 — Quand changer une courroie (exercice pivot : maintenance préventive)
+## Exercice 4 — Doubler une pompe de refroidissement
+
+**Difficulté : 3/5**
+
+**Énoncé.** Le refroidissement d'une machine-outil a deux pompes montées en parallèle : il fonctionne tant qu'au moins une pompe tourne. Chaque pompe a un taux de défaillance constant $\lambda = 0{,}0002$ par heure, et les pannes sont indépendantes.
+
+1. Calculer la fiabilité d'une pompe seule sur 2 000 h.
+2. Calculer la fiabilité du circuit sur 2 000 h.
+3. Calculer la MTBF du circuit et la comparer à celle d'une pompe seule.
+
+**Solution**
+
+1. **Pompe seule.** $R_1(2\,000) = e^{-0{,}0002 \times 2\,000} = e^{-0{,}4} \approx 0{,}670$.
+2. **Circuit.** Il ne tombe en panne que si les deux pompes tombent en panne : $F = 0{,}330^2 \approx 0{,}109$, donc $R(2\,000) \approx 0{,}891$.
+3. **MTBF.** $R(t) = 2e^{-\lambda t} - e^{-2\lambda t}$, dont l'aire vaut $3 / (2\lambda) = 7\,500$ h, contre 5 000 h pour une pompe seule.
+
+::: demonstration
+
+**Données.** Deux pompes indépendantes en parallèle ; $\lambda = 0{,}0002$ par heure chacune ; mission de 2 000 h.
+
+**On cherche.** $R_1(2\,000)$, la fiabilité du circuit $R(2\,000)$ et sa MTBF.
+
+**Raisonnement.** Démonstration directe : le circuit est en panne si et seulement si les deux pompes le sont ; on multiplie les probabilités de panne, puis on intègre la fiabilité.
+
+**Étape 1, une pompe.** $R_1(2\,000) = e^{-0{,}4} \approx 0{,}6703$, donc $F_1(2\,000) \approx 0{,}3297$.
+
+**Étape 2, le circuit.** Par indépendance, la probabilité que les deux pompes soient en panne est le produit :
+
+$$F(t) = F_1(t)^2$$
+
+On l'applique à 2 000 h :
+
+$$R(2\,000) = 1 - 0{,}3297^2 \approx 1 - 0{,}1087 = 0{,}891$$
+
+**Étape 3, la fiabilité en fonction du temps.** On développe le carré :
+
+$$R(t) = 1 - \left(1 - e^{-\lambda t}\right)^2 = 2e^{-\lambda t} - e^{-2\lambda t}$$
+
+**Étape 4, la MTBF.** On intègre chaque terme comme une loi exponentielle :
+
+$$\text{MTBF} = \int_0^{+\infty} \left(2e^{-\lambda t} - e^{-2\lambda t}\right) \mathrm{d}t = \frac{2}{\lambda} - \frac{1}{2\lambda} = \frac{3}{2\lambda}$$
+
+Application numérique :
+
+$$\text{MTBF} = \frac{3}{2 \times 0{,}0002} = 7\,500 \text{ h}$$
+
+**Conclusion.** Sur 2 000 h, la fiabilité passe de 0,670 à 0,891 ; la MTBF passe de 5 000 h à 7 500 h.
+
+:::
+
+```python run
+from math import exp
+
+RATE = 0.0002     # par heure, chaque pompe
+MISSION = 2_000   # h
+
+
+def fr(value, digits=3):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+single = exp(-RATE * MISSION)
+circuit = 1 - (1 - single) ** 2
+print(f"pompe seule : R ≈ {fr(single)} ; circuit : R ≈ {fr(circuit)}")
+print(f"MTBF : {fr(1 / RATE, 0)} h seule, {fr(3 / (2 * RATE), 0)} h en parallèle")
+```
+
+![Exercice 4 : fiabilité d'une pompe seule (bleu, λ = 0,0002) et de deux pompes en parallèle (vert), de 0 à 20 000 h ; à 2 000 h : 0,670 seule, 0,891 en parallèle ; MTBF 5 000 h seule, 7 500 h en parallèle](img/fia-redondance.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Une pompe seule : elle descend dès le départ, avec la pente $-\lambda$.
+- **Courbe verte.** Le circuit doublé : elle part à plat, car une seule panne ne l'arrête pas.
+- **Pointillés à 2 000 h.** L'écart entre 0,670 et 0,891 est le gain de la redondance sur la mission.
+- **Interprétation.** Doubler une pompe divise par trois le risque d'arrêt sur 2 000 h, mais n'allonge la MTBF que de moitié.
+
+## Exercice 5 — Un roulement qui s'use
+
+**Difficulté : 4/5**
+
+**Énoncé.** La durée de vie d'un roulement de broche suit une loi de Weibull de forme $\beta = 2$ et d'échelle $\eta = 10\,000$ h : $R(t) = e^{-(t/\eta)^2}$.
+
+1. Calculer $R(5\,000)$.
+2. Le catalogue donne la durée $L_{10}$, atteinte par 90 % des roulements. La calculer.
+3. Un roulement a déjà tourné 5 000 h. Quelle est la probabilité qu'il tienne encore 2 000 h ? La comparer à celle d'un roulement neuf.
+
+**Solution**
+
+1. **Fiabilité.** $R(5\,000) = e^{-0{,}5^2} = e^{-0{,}25} \approx 0{,}779$.
+2. **Durée $L_{10}$.** On résout $R(t) = 0{,}9$ : $t = \eta\sqrt{-\ln 0{,}9} \approx 3\,246$ h.
+3. **Roulement usagé.** $P = R(7\,000) / R(5\,000) = e^{-0{,}24} \approx 0{,}787$, contre $R(2\,000) = e^{-0{,}04} \approx 0{,}961$ pour un roulement neuf : la loi n'est pas sans mémoire, le roulement s'use.
+
+::: demonstration
+
+**Données.** Loi de Weibull, $\beta = 2$, $\eta = 10\,000$ h.
+
+**On cherche.** $R(5\,000)$, la durée $L_{10}$ telle que $R(L_{10}) = 0{,}9$, et $P(T > 7\,000 \mid T > 5\,000)$.
+
+**Raisonnement.** Démonstration directe : on applique la formule, puis le logarithme pour inverser l'exponentielle, puis la définition d'une probabilité conditionnelle.
+
+**Étape 1.** $(5\,000 / 10\,000)^2 = 0{,}25$, donc $R(5\,000) = e^{-0{,}25} \approx 0{,}779$.
+
+**Étape 2, on écrit l'équation.**
+
+$$e^{-(t/\eta)^2} = 0{,}9$$
+
+**Étape 3, on prend le logarithme.** La fonction $\ln$ est strictement croissante :
+
+$$\left(\frac{t}{\eta}\right)^2 = -\ln 0{,}9 \approx 0{,}1054$$
+
+**Étape 4, on prend la racine positive.**
+
+$$L_{10} = 10\,000 \times \sqrt{0{,}1054} \approx 3\,246 \text{ h}$$
+
+**Étape 5, la probabilité conditionnelle.** L'événement « tenir 7 000 h » est inclus dans « tenir 5 000 h », donc :
+
+$$P(T > 7\,000 \mid T > 5\,000) = \frac{R(7\,000)}{R(5\,000)} = e^{-0{,}49 + 0{,}25} = e^{-0{,}24} \approx 0{,}787$$
+
+**Étape 6, la comparaison.** Pour un roulement neuf, $R(2\,000) = e^{-0{,}04} \approx 0{,}961$, plus grand que 0,787.
+
+**Conclusion.** $R(5\,000) \approx 0{,}779$, $L_{10} \approx 3\,246$ h, et un roulement de 5 000 h n'a plus que 78,7 % de chances de tenir 2 000 h, contre 96,1 % s'il était neuf.
+
+:::
+
+```python run
+from math import exp, log, sqrt
+
+SCALE = 10_000    # h, η
+SHAPE = 2         # β
+TARGET = 0.9      # fiabilité visée pour L10
+AGE = 5_000       # h déjà tournées
+EXTRA = 2_000     # h demandées en plus
+TOLERANCE = 1e-9  # écart jugé nul
+
+
+def fr(value, digits=3):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def reliability(t):
+    return exp(-(t / SCALE) ** SHAPE)
+
+print(f"R({fr(AGE, 0)}) ≈ {fr(reliability(AGE))}")
+print(f"L10 ≈ {fr(SCALE * (-log(TARGET)) ** (1 / SHAPE), 0)} h")
+used = reliability(AGE + EXTRA) / reliability(AGE)
+print(f"usagé : {fr(used)} ; neuf : {fr(reliability(EXTRA))} ; sans mémoire : {'oui' if abs(used - reliability(EXTRA)) < TOLERANCE else 'non'}")
+```
+
+![Exercice 5 : fiabilité de Weibull R(t) = e^(−(t/10 000)²) d'un roulement, de 0 à 20 000 h ; L10 ≈ 3 246 h (R = 0,9) ; R(5 000) ≈ 0,779 ; R(7 000) ≈ 0,613 ; sachant 5 000 h tenues, survivre 2 000 h de plus : 0,613 / 0,779 ≈ 0,787, contre R(2 000) ≈ 0,961 pour un roulement neuf](img/fia-roulement.svg)
+
+**Sur le graphe.**
+
+- **Début de courbe.** Elle part à plat : un roulement neuf ne casse presque jamais, $R(2\,000) \approx 0{,}961$.
+- **Point vert.** À $L_{10} \approx 3\,246$ h, 10 % des roulements ont lâché.
+- **Points orange et rouge.** Entre 5 000 h et 7 000 h, la courbe chute de 0,779 à 0,613 : le quotient vaut 0,787.
+- **Interprétation.** Plus le roulement a tourné, plus les 2 000 h suivantes sont risquées : c'est l'usure, et c'est là que le remplacement préventif a du sens.
+
+## Exercice 6 — Quand changer une courroie
+
+**Difficulté : 4/5**
 
 **Énoncé.** La courroie d'un robot de palettisation s'use : sa durée de vie suit une loi de Weibull de forme $\beta = 3$ et d'échelle $\eta = 5\,000$ h. Un remplacement préventif coûte 500 € ; une casse en production coûte 8 000 € (arrêt, rebut, urgence, courroie comprise). Le robot tourne 4 000 h par an.
 
@@ -501,10 +729,10 @@ def C(T):
     return (PREVENTIVE_COST * R(T) + FAILURE_COST * (1 - R(T))) / area(T)
 
 
-print(f"F(4000) = {1 - R(4000):.3f}, F(2000) = {1 - R(2000):.3f}")
-print(f"C(2000) = {C(2000):.3f} €/h ; sans préventif : {FAILURE_COST / area(HORIZON):.3f} €/h")
+print(f"F(4 000) = {1 - R(4000):.3f} ; F(2 000) = {1 - R(2000):.3f}".replace(".", ","))
+print(f"C(2 000) = {C(2000):.3f} €/h ; sans préventif : {FAILURE_COST / area(HORIZON):.3f} €/h".replace(".", ","))
 T = min(range(500, 6001, 10), key=C)
-print(f"optimum : T = {T} h, {C(T):.3f} €/h")
+print(f"optimum : T = {T:,} h ; {C(T):.3f} €/h".replace(",", " ").replace(".", ","))
 ```
 
 ::: demonstration
@@ -554,9 +782,9 @@ cycle_2000 = area(2000)
 cycle_none = area(HORIZON)
 cost_2000 = (PREVENTIVE_COST * R(2000) + FAILURE_COST * (1 - R(2000))) / cycle_2000
 cost_none = FAILURE_COST / cycle_none
-print("F(4000) =", round(1 - R(4000), 3), " F(2000) =", round(1 - R(2000), 3))
-print("durée moyenne d'un cycle à 2000 h :", round(cycle_2000), "h ; sans préventif :", round(cycle_none), "h")
-print("C(2000) =", round(cost_2000, 3), "€/h ; sans préventif :", round(cost_none, 3), "€/h")
+print(f"F(4 000) = {1 - R(4000):.3f}  F(2 000) = {1 - R(2000):.3f}".replace(".", ","))
+print(f"durée moyenne d'un cycle à 2 000 h : {cycle_2000:,.0f} h ; sans préventif : {cycle_none:,.0f} h".replace(",", " "))
+print(f"C(2 000) = {cost_2000:.3f} €/h ; sans préventif : {cost_none:.3f} €/h".replace(".", ","))
 ```
 
 ![1. F(t) de la courroie (Weibull β = 3, η = 5 000 h) : F(2 000) ≈ 0,062, F(4 000) ≈ 0,40. 2. Coût par heure C(T) : minimum ≈ 0,47 €/h vers 1 600 h, ≈ 0,49 €/h à 2 000 h, contre ≈ 1,79 €/h sans préventif (trait rouge)](img/fia-graphe-ex3.svg)
@@ -569,6 +797,130 @@ print("C(2000) =", round(cost_2000, 3), "€/h ; sans préventif :", round(cost_
 - **Interprétation.** Changer la courroie vers 1 600 à 2 000 h coûte presque quatre fois moins cher que d'attendre la casse.
 
 **Décision : on change la courroie toutes les 1 600 h de fonctionnement (environ deux fois et demie par an), parce que cela ramène le coût d'environ 1,79 € à environ 0,47 € par heure ; un changement toutes les 2 000 h, plus facile à caler sur le planning, ne coûte qu'environ 5 % de plus.**
+
+## Exercice 7 — Tenir une commande avec dix presses (exercice pivot : sûreté de fonctionnement)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un atelier doit livrer une commande en une campagne de 1 000 h sur ses 10 presses identiques. Pendant la campagne, aucune réparation n'est possible : une presse en panne reste arrêtée. La commande est tenue si au moins 8 presses fonctionnent jusqu'au bout.
+
+Chaque presse a un taux de défaillance constant $\lambda = 0{,}0002$ par heure, et les pannes sont indépendantes. Une commande perdue coûte 60 000 € de pénalités.
+
+![Exercice 7 : campagne de 1 000 h sur 10 presses identiques (bleu), λ = 0,0002 par heure, sans réparation ; la commande exige au moins 8 presses en marche jusqu'au bout ; options : révision des 10 presses (1 200 € chacune, λ = 0,0001) ou location d'une 11e presse (pointillés, 3 000 €) ; commande perdue : 60 000 €](img/fia-presses.svg)
+
+**Rappel.** La [loi binomiale](probabilites-conditionnelles-binomiale.md) : si $X$ compte les succès de $n$ épreuves indépendantes de probabilité $p$, alors $P(X = k) = \binom{n}{k} p^k (1 - p)^{n - k}$.
+
+**Rappel.** Le [logarithme népérien](../fil-1-linearite/exponentielle-logarithme.md) : pour $a > 0$, $e^x = a$ équivaut à $x = \ln a$.
+
+1. Calculer la probabilité $p$ qu'une presse tombe en panne pendant la campagne, puis la probabilité de tenir la commande.
+2. Une révision des 10 presses avant la campagne coûte 1 200 € par presse et ramène $\lambda$ à 0,0001 par heure. Comparer le coût moyen (révision et pénalités) à celui de l'option « ne rien faire ».
+3. Autre option : louer une 11e presse identique, non révisée, pour 3 000 €. Il suffit alors que 3 presses au plus tombent en panne. Calculer le coût moyen.
+4. Quel taux $\lambda$ faudrait-il, avec 10 presses, pour tenir la commande avec une probabilité d'au moins 0,95 ?
+
+**Solution**
+
+1. **Sans rien faire.** $p = 1 - e^{-0{,}2} \approx 0{,}181$. Le nombre $X$ de presses en panne suit $\mathcal{B}(10 \,; 0{,}181)$ et $P(X \leq 2) \approx 0{,}734$.
+2. **Révision.** $p = 1 - e^{-0{,}1} \approx 0{,}095$ et $P(X \leq 2) \approx 0{,}938$. Coût moyen : $12\,000 + 60\,000 \times 0{,}062 \approx 15\,730$ €, contre $60\,000 \times 0{,}266 \approx 15\,990$ € sans rien faire : le gain est faible.
+3. **Location.** $X \sim \mathcal{B}(11 \,; 0{,}181)$ et $P(X \leq 3) \approx 0{,}878$. Coût moyen : $3\,000 + 60\,000 \times 0{,}122 \approx 10\,330$ €.
+4. **Taux visé.** Il faut $p \leq 0{,}0873$, donc $\lambda \leq 9{,}13 \times 10^{-5}$ par heure, soit une MTBF d'au moins 10 950 h environ.
+
+::: demonstration
+
+**Données.** Campagne de 1 000 h ; 10 presses indépendantes, $\lambda = 2 \times 10^{-4}$ par heure ; il en faut au moins 8 ; pénalité 60 000 € ; révision 1 200 € par presse ($\lambda = 10^{-4}$) ; location d'une 11e presse 3 000 €.
+
+**On cherche.** La probabilité de tenir la commande et le coût moyen de chaque option, puis le taux maximal pour une probabilité de 0,95.
+
+**Raisonnement.** Démonstration directe : loi exponentielle pour une presse, loi binomiale pour le parc, espérance du coût, puis inversion par le logarithme.
+
+**Étape 1, une presse.** Sans réparation, une presse tombe en panne pendant la campagne avec la probabilité :
+
+$$p = F(1\,000) = 1 - e^{-0{,}0002 \times 1\,000} = 1 - e^{-0{,}2} \approx 0{,}1813$$
+
+**Étape 2, le parc.** Les 10 presses sont indépendantes et ont la même probabilité $p$ : $X \sim \mathcal{B}(10 \,; 0{,}1813)$. La commande est tenue si $X \leq 2$ :
+
+$$P(X \leq 2) = 0{,}8187^{10} + 10 \times 0{,}1813 \times 0{,}8187^{9} + 45 \times 0{,}1813^2 \times 0{,}8187^{8}$$
+
+La somme vaut $0{,}1353 + 0{,}2996 + 0{,}2985 \approx 0{,}7335$. Le coût moyen est la pénalité fois la probabilité de la payer : $60\,000 \times 0{,}2665 \approx 15\,990$ €.
+
+**Étape 3, la révision.** Avec $\lambda = 10^{-4}$, on a $p = 1 - e^{-0{,}1} \approx 0{,}0952$ et :
+
+$$P(X \leq 2) \approx 0{,}3679 + 0{,}3869 + 0{,}1831 = 0{,}9379$$
+
+Le coût moyen vaut $10 \times 1\,200 + 60\,000 \times 0{,}0621 \approx 15\,730$ €.
+
+**Étape 4, la location.** Avec 11 presses, $X \sim \mathcal{B}(11 \,; 0{,}1813)$ et la commande est tenue si $X \leq 3$ :
+
+$$P(X \leq 3) \approx 0{,}1108 + 0{,}2699 + 0{,}2987 + 0{,}1984 = 0{,}8778$$
+
+Le coût moyen vaut $3\,000 + 60\,000 \times 0{,}1222 \approx 10\,330$ €.
+
+**Étape 5, le taux visé.** La probabilité $P(X \leq 2)$ décroît quand $p$ augmente ; on cherche par dichotomie la valeur de $p$ qui donne 0,95 : $p \approx 0{,}0873$. Puis on inverse $p = 1 - e^{-1\,000\lambda}$ :
+
+$$e^{-1\,000\lambda} = 1 - p \approx 0{,}9127$$
+
+La fonction $\ln$ est strictement croissante :
+
+$$\lambda = \frac{-\ln 0{,}9127}{1\,000} \approx 9{,}13 \times 10^{-5} \text{ par heure}$$
+
+**Conclusion.** Probabilité de tenir la commande : 0,734 sans rien faire, 0,938 avec la révision, 0,878 avec une 11e presse. Coûts moyens : 15 990 €, 15 727 € et 10 332 €. Pour atteindre 0,95 avec 10 presses, il faudrait $\lambda \leq 9{,}13 \times 10^{-5}$ par heure.
+
+:::
+
+```python run
+from math import comb, exp, log
+
+CAMPAIGN = 1_000          # h
+PRESSES = 10
+REQUIRED = 8              # presses en marche à la fin
+RATE = 0.0002             # par heure
+REVISED_RATE = 0.0001     # par heure
+REVISION_COST = 1_200     # € par presse
+RENTAL_COST = 3_000       # €
+PENALTY = 60_000          # €
+TARGET = 0.95
+STEPS = 60                # itérations de la dichotomie
+
+
+def fr(value, digits=3):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def failure_probability(rate):
+    return 1 - exp(-rate * CAMPAIGN)
+
+
+def order_kept(p, presses):
+    allowed = presses - REQUIRED
+    return sum(comb(presses, k) * p ** k * (1 - p) ** (presses - k) for k in range(allowed + 1))
+
+options = {
+    "ne rien faire": (0, order_kept(failure_probability(RATE), PRESSES)),
+    "réviser": (PRESSES * REVISION_COST, order_kept(failure_probability(REVISED_RATE), PRESSES)),
+    "louer une 11e presse": (RENTAL_COST, order_kept(failure_probability(RATE), PRESSES + 1)),
+}
+for name, (cost, kept) in options.items():
+    print(f"{name} : P(commande tenue) ≈ {fr(kept)} ; coût moyen ≈ {fr(cost + PENALTY * (1 - kept), 0)} €")
+
+low, high = 0.0, 0.5
+for _ in range(STEPS):
+    middle = (low + high) / 2
+    if order_kept(middle, PRESSES) >= TARGET:
+        low = middle
+    else:
+        high = middle
+print(f"p max ≈ {fr(low, 4)} ; λ max ≈ {fr(-log(1 - low) / CAMPAIGN * 1e5, 2)} × 10⁻⁵ par heure")
+```
+
+![Exercice 7 : probabilité de tenir la commande selon le taux de défaillance λ d'une presse, de 0 à 0,0003 par heure ; 10 presses (bleu) : 0,734 à λ = 0,0002 et 0,938 à λ = 0,0001 ; 11 presses (orange) : 0,878 à λ = 0,0002 ; le seuil 0,95 est atteint par 10 presses pour λ ≤ 0,0000913](img/fia-presses-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Avec 10 presses, la probabilité de tenir la commande chute vite quand $\lambda$ augmente : 0,734 à $\lambda = 0{,}0002$.
+- **Point vert.** La révision ramène $\lambda$ à 0,0001 et la probabilité à 0,938, encore sous le seuil rouge de 0,95.
+- **Courbe orange.** Avec une 11e presse, la probabilité vaut 0,878 sans toucher à $\lambda$.
+- **Interprétation.** La révision coûte 12 000 € pour un gain de 0,20 ; la location coûte 3 000 € pour un gain de 0,14 : elle achète la sécurité près de trois fois moins cher.
+
+**Décision : on loue une 11e presse pour la campagne, parce que le coût moyen tombe à environ 10 332 €, contre environ 15 990 € sans rien faire et 15 727 € avec la révision ; la révision reste utile ensuite pour viser une MTBF d'au moins 10 950 h.**
 
 # Ce qu'il faut retenir
 
@@ -590,11 +942,15 @@ print("C(2000) =", round(cost_2000, 3), "€/h ; sans préventif :", round(cost_
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Probabilité de survivre à $t$ | $R(t) = e^{-\lambda t}$ | Les formules |
-| Probabilité de panne avant $t$ | $F(t) = 1 - R(t)$ | Exercice 1 |
+| Estimer un taux sur un parc | $\lambda = \text{pannes} / \text{heures cumulées}$ | Exercice 1 |
+| Probabilité de panne avant $t$ | $F(t) = 1 - R(t)$ | Exercice 2 |
 | Durée moyenne de bon fonctionnement | $\int_0^{+\infty} R(t)\,\mathrm{d}t = 1/\lambda$ | Les formules |
-| Fiabilité d'un système en série | $\lambda_{\text{sys}} = \sum \lambda_i$ | Exercice 2 |
+| Fiabilité d'un système en série | $\lambda_{\text{sys}} = \sum \lambda_i$ | Exercice 3 |
+| Fiabilité de deux éléments en parallèle | $R = 1 - (1 - R_1)^2$, MTBF $= 3/(2\lambda)$ | Exercice 4 |
 | Modéliser l'usure | Weibull, $\beta > 1$ | Les formules |
-| Choisir une période de préventif | minimiser $C(T)$ | Exercice 3 |
+| Durée $L_{10}$, survie d'un élément usagé | $t = \eta\,(-\ln 0{,}9)^{1/\beta}$ ; $R(t + s)/R(t)$ | Exercice 5 |
+| Choisir une période de préventif | minimiser $C(T)$ | Exercice 6 |
+| Probabilité de garder $k$ machines sur $n$ | loi binomiale de paramètre $p = F(t)$ | Exercice 7 |
 
 # Ressources et liens
 
