@@ -8821,6 +8821,106 @@
         "fingerprint": "029f5932af4d",
         "invariants": "f73c298e3ce3",
         "drawings": "2fa9407061d3"
+      },
+      {
+        "agent": "prof",
+        "pass": 11,
+        "date": "2026-12-15",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 1/3 après l'ajout des exercices 2 (somme géométrique, production), 4 (sens de variation et limite, temps moyen par pièce), 5 (récurrence, suite croissante majorée, point fixe) et 7 (pivot 5/5 : rinçage d'un bac, suite arithmético-géométrique et logarithme rappelé avec lien) ; anciens exercices 2 et 3 devenus 3 et 6 ; vocabulaire de terminale (raison, suite auxiliaire, récurrence, théorème de la limite monotone).",
+        "fingerprint": "86ecd28f10e5",
+        "invariants": "198adc2f435f"
+      },
+      {
+        "agent": "prof",
+        "pass": 12,
+        "date": "2026-12-15",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 2/3 : énoncés relus, difficultés 1, 2, 3, 3, 4, 4, 5 ; renvois « exercice 3 » des formules et du graphe des limites corrigés en « exercice 6 » ; énoncé de l'exercice 7 en deux paragraphes.",
+        "fingerprint": "86ecd28f10e5",
+        "invariants": "198adc2f435f"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-15",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 3/3 : solutions et démonstrations relues (initialisation et hérédité nommées, sens d'inégalité justifiés) ; antisèche complétée.",
+        "fingerprint": "86ecd28f10e5",
+        "invariants": "198adc2f435f"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-15",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe après l'ajout des exercices : programme de terminale inchangé, aucune source externe ; un lien interne ajouté vers le cours Exponentielle et logarithme.",
+        "fingerprint": "86ecd28f10e5",
+        "invariants": "198adc2f435f"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-15",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe après l'ajout de 5 dessins lus en image : suites-production (12 barres de 2 000 à 3 421), suites-lot (points T(n), limite 2, seuil 2,5 en 240), suites-racine (u(n) sous y = 3), suites-rincage (bac 200 L, vidange 40 L, apport 40 L à 0,1 g/L ; « < » échappé en &lt;, il coupait le texte) et suites-rincage-graphe (c(12) ≈ 0,44 sous 0,5, limite 0,1) ; textes alternatifs réduits aux valeurs visibles.",
+        "fingerprint": "86ecd28f10e5",
+        "invariants": "198adc2f435f",
+        "drawings": "4b80b50184d5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-15",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1/3 : formules en symboles avant les nombres (p_n = p_1 q^(n−1), somme géométrique, v_n = c_n − ℓ, n > ln s / ln q), chaque passage justifié.",
+        "fingerprint": "86ecd28f10e5",
+        "invariants": "198adc2f435f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-15",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2/3 : valeurs recalculées (3 420,68 ; 31 834,25 ; 14 ; 4 ; 240 ; u1 ≈ 2,236 et u2 ≈ 2,734, l'ancien arrondi 2,733 corrigé partout ; ℓ = 3 ; c_n = 0,1 + 4,9 × 0,8^n ; 11,23 ; 12 cycles ; 480 L).",
+        "fingerprint": "86ecd28f10e5",
+        "invariants": "198adc2f435f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-15",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3/3 : raisonnements (direct, récurrence avec initialisation et hérédité, limite monotone puis continuité), hypothèses (n ≥ 1, ℓ ≥ 1, ln 0,8 < 0) et conclusions vérifiés.",
+        "fingerprint": "86ecd28f10e5",
+        "invariants": "198adc2f435f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-15",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1/3 : 10 blocs exécutés sans erreur ni avertissement (tools/check_python.py).",
+        "fingerprint": "86ecd28f10e5",
+        "invariants": "198adc2f435f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-15",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2/3 : sorties identiques au texte (31 834,25 ; 240 pièces ; u(2) = 2,734 ; 12 cycles, 0,437 g/L, 480 L).",
+        "fingerprint": "86ecd28f10e5",
+        "invariants": "198adc2f435f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-15",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3/3 : nouveaux blocs relus (boucles while de seuil lisibles, fonctions nommées, arrondis au millième).",
+        "fingerprint": "86ecd28f10e5",
+        "invariants": "198adc2f435f"
       }
     ],
     "mathematiques/fil-1-linearite/exponentielle-logarithme.md": [
@@ -43951,6 +44051,206 @@
         "findings": "Passe 3/3 : code relu (fonctions nommées sur plusieurs lignes, paramètre v0 par défaut, tolérance 1e-9 pour les flottants).",
         "fingerprint": "ba78cf17d95a",
         "invariants": "62c4d1bca491"
+      },
+      {
+        "agent": "prof",
+        "pass": 17,
+        "date": "2026-12-15",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 1/3 : difficulté de l'exercice 1 ramenée de 2/5 à 1/5 (application directe du signe d'une forme factorisée), pour que chaque niveau de 1 à 5 soit présent (exercice-progression)",
+        "fingerprint": "4b9b652a5c3e",
+        "invariants": "c581d7983570"
+      },
+      {
+        "agent": "prof",
+        "pass": 18,
+        "date": "2026-12-15",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 2/3 : difficulté de l'exercice 1 ramenée de 2/5 à 1/5 (application directe du signe d'une forme factorisée), pour que chaque niveau de 1 à 5 soit présent (exercice-progression)",
+        "fingerprint": "4b9b652a5c3e",
+        "invariants": "c581d7983570"
+      },
+      {
+        "agent": "prof",
+        "pass": 19,
+        "date": "2026-12-15",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 3/3 : difficulté de l'exercice 1 ramenée de 2/5 à 1/5 (application directe du signe d'une forme factorisée), pour que chaque niveau de 1 à 5 soit présent (exercice-progression)",
+        "fingerprint": "4b9b652a5c3e",
+        "invariants": "c581d7983570"
+      },
+      {
+        "agent": "sources",
+        "pass": 7,
+        "date": "2026-12-15",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe : difficulté de l'exercice 1 ramenée de 2/5 à 1/5 (application directe du signe d'une forme factorisée), pour que chaque niveau de 1 à 5 soit présent (exercice-progression) ; aucune source changée.",
+        "fingerprint": "4b9b652a5c3e",
+        "invariants": "c581d7983570"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-15",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe : difficulté de l'exercice 1 ramenée de 2/5 à 1/5 (application directe du signe d'une forme factorisée), pour que chaque niveau de 1 à 5 soit présent (exercice-progression) ; dessins inchangés, relus.",
+        "fingerprint": "4b9b652a5c3e",
+        "invariants": "c581d7983570",
+        "drawings": "6fb211e66b60"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 19,
+        "date": "2026-12-15",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1/3 : difficulté de l'exercice 1 ramenée de 2/5 à 1/5 (application directe du signe d'une forme factorisée), pour que chaque niveau de 1 à 5 soit présent (exercice-progression) ; calculs inchangés.",
+        "fingerprint": "4b9b652a5c3e",
+        "invariants": "c581d7983570"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-15",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1/3 : difficulté de l'exercice 1 ramenée de 2/5 à 1/5 (application directe du signe d'une forme factorisée), pour que chaque niveau de 1 à 5 soit présent (exercice-progression) ; blocs inchangés, réexécutés.",
+        "fingerprint": "4b9b652a5c3e",
+        "invariants": "c581d7983570"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 20,
+        "date": "2026-12-15",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2/3 : difficulté de l'exercice 1 ramenée de 2/5 à 1/5 (application directe du signe d'une forme factorisée), pour que chaque niveau de 1 à 5 soit présent (exercice-progression) ; calculs inchangés.",
+        "fingerprint": "4b9b652a5c3e",
+        "invariants": "c581d7983570"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-15",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2/3 : difficulté de l'exercice 1 ramenée de 2/5 à 1/5 (application directe du signe d'une forme factorisée), pour que chaque niveau de 1 à 5 soit présent (exercice-progression) ; blocs inchangés, réexécutés.",
+        "fingerprint": "4b9b652a5c3e",
+        "invariants": "c581d7983570"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 21,
+        "date": "2026-12-15",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3/3 : difficulté de l'exercice 1 ramenée de 2/5 à 1/5 (application directe du signe d'une forme factorisée), pour que chaque niveau de 1 à 5 soit présent (exercice-progression) ; calculs inchangés.",
+        "fingerprint": "4b9b652a5c3e",
+        "invariants": "c581d7983570"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-15",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3/3 : difficulté de l'exercice 1 ramenée de 2/5 à 1/5 (application directe du signe d'une forme factorisée), pour que chaque niveau de 1 à 5 soit présent (exercice-progression) ; blocs inchangés, réexécutés.",
+        "fingerprint": "4b9b652a5c3e",
+        "invariants": "c581d7983570"
+      },
+      {
+        "agent": "prof",
+        "pass": 20,
+        "date": "2026-12-15",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Passe 1/3 : difficultés des exercices 1 et 2 fixées à 1/5 et 2/5 (applications directes), progression 1, 2, 3, 3, 4, 4, 5 avec chaque niveau présent",
+        "fingerprint": "0be4850788b4",
+        "invariants": "58128913241d"
+      },
+      {
+        "agent": "prof",
+        "pass": 21,
+        "date": "2026-12-15",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Passe 2/3 : difficultés des exercices 1 et 2 fixées à 1/5 et 2/5 (applications directes), progression 1, 2, 3, 3, 4, 4, 5 avec chaque niveau présent",
+        "fingerprint": "0be4850788b4",
+        "invariants": "58128913241d"
+      },
+      {
+        "agent": "prof",
+        "pass": 22,
+        "date": "2026-12-15",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe 3/3 : difficultés des exercices 1 et 2 fixées à 1/5 et 2/5 (applications directes), progression 1, 2, 3, 3, 4, 4, 5 avec chaque niveau présent",
+        "fingerprint": "0be4850788b4",
+        "invariants": "58128913241d"
+      },
+      {
+        "agent": "sources",
+        "pass": 8,
+        "date": "2026-12-15",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe : difficultés des exercices 1 et 2 fixées à 1/5 et 2/5 (applications directes), progression 1, 2, 3, 3, 4, 4, 5 avec chaque niveau présent ; aucune source changée.",
+        "fingerprint": "0be4850788b4",
+        "invariants": "58128913241d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-15",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe : difficultés des exercices 1 et 2 fixées à 1/5 et 2/5 (applications directes), progression 1, 2, 3, 3, 4, 4, 5 avec chaque niveau présent ; dessins inchangés, relus.",
+        "fingerprint": "0be4850788b4",
+        "invariants": "58128913241d",
+        "drawings": "dba9afc58049"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 22,
+        "date": "2026-12-15",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe 1/3 : difficultés des exercices 1 et 2 fixées à 1/5 et 2/5 (applications directes), progression 1, 2, 3, 3, 4, 4, 5 avec chaque niveau présent ; calculs inchangés.",
+        "fingerprint": "0be4850788b4",
+        "invariants": "58128913241d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 22,
+        "date": "2026-12-15",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe 1/3 : difficultés des exercices 1 et 2 fixées à 1/5 et 2/5 (applications directes), progression 1, 2, 3, 3, 4, 4, 5 avec chaque niveau présent ; blocs inchangés, réexécutés.",
+        "fingerprint": "0be4850788b4",
+        "invariants": "58128913241d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 23,
+        "date": "2026-12-15",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe 2/3 : difficultés des exercices 1 et 2 fixées à 1/5 et 2/5 (applications directes), progression 1, 2, 3, 3, 4, 4, 5 avec chaque niveau présent ; calculs inchangés.",
+        "fingerprint": "0be4850788b4",
+        "invariants": "58128913241d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 23,
+        "date": "2026-12-15",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe 2/3 : difficultés des exercices 1 et 2 fixées à 1/5 et 2/5 (applications directes), progression 1, 2, 3, 3, 4, 4, 5 avec chaque niveau présent ; blocs inchangés, réexécutés.",
+        "fingerprint": "0be4850788b4",
+        "invariants": "58128913241d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 24,
+        "date": "2026-12-15",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe 3/3 : difficultés des exercices 1 et 2 fixées à 1/5 et 2/5 (applications directes), progression 1, 2, 3, 3, 4, 4, 5 avec chaque niveau présent ; calculs inchangés.",
+        "fingerprint": "0be4850788b4",
+        "invariants": "58128913241d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 24,
+        "date": "2026-12-15",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe 3/3 : difficultés des exercices 1 et 2 fixées à 1/5 et 2/5 (applications directes), progression 1, 2, 3, 3, 4, 4, 5 avec chaque niveau présent ; blocs inchangés, réexécutés.",
+        "fingerprint": "0be4850788b4",
+        "invariants": "58128913241d"
       }
     ],
     "mathematiques/fil-3-trigonometrie/polynomes-racines-complexes.md": [

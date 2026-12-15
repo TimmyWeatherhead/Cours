@@ -226,7 +226,7 @@ $$\ell = q\,\ell + b$$
 
 $$\ell = \frac{b}{1 - q}$$
 
-Pour le prouver, on étudie la **suite auxiliaire** $v_n = u_n - \ell$ : elle vérifie $v_{n+1} = q\,v_n$, donc elle est géométrique et $v_n = v_0\,q^n \to 0$. Ainsi $u_n = \ell + (u_0 - \ell)\,q^n$ tend vers $\ell$ (démonstration de l'exercice 3).
+Pour le prouver, on étudie la **suite auxiliaire** $v_n = u_n - \ell$ : elle vérifie $v_{n+1} = q\,v_n$, donc elle est géométrique et $v_n = v_0\,q^n \to 0$. Ainsi $u_n = \ell + (u_0 - \ell)\,q^n$ tend vers $\ell$ (démonstration de l'exercice 6).
 
 **Ce que cela représente.**
 
@@ -236,7 +236,7 @@ Pour le prouver, on étudie la **suite auxiliaire** $v_n = u_n - \ell$ : elle v�
 
   $$\ell = \frac{15}{1 - 0{,}96} = \frac{15}{0{,}04} = 375 \text{ L}$$
 
-- **Interprétation.** La cuve se stabilise à 375 L, qu'on parte de 500 L (elle descend) ou de 200 L (elle monte) : c'est la suite de l'exercice 3.
+- **Interprétation.** La cuve se stabilise à 375 L, qu'on parte de 500 L (elle descend) ou de 200 L (elle monte) : c'est la suite de l'exercice 6.
 
 ![Trois comportements : 1. 120 × 1,08ⁿ diverge vers +∞ ; 2. 100 × 0,88ⁿ converge vers 0 ; 3. u(n+1) = 0,96 u(n) + 15 converge vers 375, en partant de 500 comme de 200](img/suites-limites.svg)
 
@@ -319,6 +319,8 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ## Exercice 1 — Montée en régime d'une ligne
 
+**Difficulté : 1/5**
+
 Une ligne démarre à 300 pièces/h et gagne 15 pièces/h chaque heure, pendant 6 heures.
 
 1. Quelle est la cadence pendant la 6ᵉ heure ?
@@ -382,7 +384,72 @@ print("u5 =", last_rate, " somme =", sum(rates), " formule :", formula_total)
 - **Panneau 2.** La production cumulée monte de plus en plus vite : chaque heure produit 15 pièces de plus que la précédente.
 - **Interprétation.** Le total se lit comme une aire : nombre d'heures × hauteur moyenne.
 
-## Exercice 2 — Dépréciation d'un équipement
+## Exercice 2 — Production d'une nouvelle ligne sur un an
+
+**Difficulté : 2/5**
+
+Une nouvelle ligne produit 2 000 pièces le premier mois, puis 5 % de plus chaque mois que le mois précédent. On note $p_n$ la production du mois $n$, avec $p_1 = 2\,000$.
+
+1. Quelle est la nature de la suite $(p_n)$ ? Exprimer $p_n$ en fonction de $n$.
+2. Combien de pièces la ligne produit-elle le 12ᵉ mois ?
+3. Combien de pièces produit-elle en tout sur les 12 premiers mois ?
+
+**Solution**
+
+1. **Multiplier par le même nombre.** Ajouter 5 %, c'est multiplier par $1{,}05$ : $(p_n)$ est géométrique de raison $q = 1{,}05$ et de premier terme $p_1 = 2\,000$, donc $p_n = 2\,000 \times 1{,}05^{\,n-1}$.
+
+2. **Le 12ᵉ mois.**
+
+   $$p_{12} = 2\,000 \times 1{,}05^{11} \approx 3\,421 \text{ pièces}$$
+
+3. **Somme de termes géométriques.**
+
+   $$p_1 + \dots + p_{12} = 2\,000 \times \frac{1 - 1{,}05^{12}}{1 - 1{,}05} \approx 31\,834 \text{ pièces}$$
+
+   Sans la hausse, on aurait produit $12 \times 2\,000 = 24\,000$ pièces : la progression apporte près de 7 800 pièces de plus.
+
+::: demonstration
+
+**Données.** $p_1 = 2\,000$ et $p_{n+1} = 1{,}05\,p_n$ pour tout $n \ge 1$.
+
+**On cherche.** L'expression de $p_n$, la valeur de $p_{12}$ et la somme $S = p_1 + \dots + p_{12}$.
+
+**Raisonnement.** Démonstration directe : on reconnaît une suite géométrique, puis on applique la formule de la somme de ses premiers termes.
+
+**Étape 1.** Chaque terme s'obtient en multipliant le précédent par $1{,}05$ : la suite est géométrique de raison $q = 1{,}05$, et $p_n = p_1 \times q^{\,n-1} = 2\,000 \times 1{,}05^{\,n-1}$.
+
+**Étape 2.** Pour $n = 12$ :
+
+$$p_{12} = 2\,000 \times 1{,}05^{11} \approx 3\,420{,}68$$
+
+**Étape 3.** La somme des 12 premiers termes d'une suite géométrique de raison $q \neq 1$ vaut premier terme fois $\dfrac{1 - q^{12}}{1 - q}$ :
+
+$$S = 2\,000 \times \frac{1 - 1{,}05^{12}}{1 - 1{,}05} \approx 31\,834{,}25$$
+
+**Conclusion.** $p_n = 2\,000 \times 1{,}05^{\,n-1}$ ; la ligne produit environ 3 421 pièces le 12ᵉ mois et environ 31 834 pièces sur l'année.
+
+:::
+
+```python run
+production = [2000 * 1.05 ** (n - 1) for n in range(1, 13)]
+print(f"12e mois : {production[-1]:.2f} pièces")
+print(f"total sur 12 mois : {sum(production):.2f} pièces")
+formule = 2000 * (1 - 1.05 ** 12) / (1 - 1.05)
+print(f"formule de la somme : {formule:.2f} pièces")
+```
+
+![Douze barres de production, de 2 000 pièces le premier mois à 3 421 pièces le 12ᵉ mois, chaque barre valant 1,05 fois la précédente](img/suites-production.svg)
+
+**Sur le graphe.**
+
+- **Barres.** Chaque barre vaut 1,05 fois la précédente : elles montent un peu plus à chaque mois.
+- **Première et dernière.** 2 000 pièces le premier mois, environ 3 421 le 12ᵉ.
+- **Somme.** L'aire totale des barres représente les 31 834 pièces de l'année.
+- **Interprétation.** Une croissance de 5 % par mois fait presque doubler la production en un an.
+
+## Exercice 3 — Dépréciation d'un équipement
+
+**Difficulté : 3/5**
 
 Un équipement de 100 000 € perd 12 % de sa valeur de revente chaque année.
 
@@ -484,7 +551,148 @@ print(f"seuil : {bound:.2f} → n = {first_year} ; "
 - **Ligne des 1 000 €.** Franchie seulement à $n = 37$ ans.
 - **Interprétation.** Une suite géométrique de raison $0 < q < 1$ tend vers 0 sans l'atteindre.
 
-## Exercice 3 — Niveau d'une cuve de fluide de coupe (exercice pivot : maintenance)
+## Exercice 4 — Temps moyen par pièce selon la taille du lot
+
+**Difficulté : 3/5**
+
+Avant chaque lot, le réglage d'une presse prend 120 min ; ensuite chaque pièce demande 2 min. Pour un lot de $n$ pièces, le temps moyen par pièce est donc
+
+$$T_n = \frac{120 + 2n}{n} = 2 + \frac{120}{n} \qquad (n \ge 1)$$
+
+1. Calculer $T_{10}$ et $T_{60}$.
+2. Montrer que la suite $(T_n)$ est décroissante.
+3. Déterminer la limite de $T_n$. L'interpréter.
+4. À partir de quelle taille de lot le temps moyen descend-il à 2,5 min par pièce ?
+
+**Solution**
+
+1. **Valeurs.** $T_{10} = 2 + 12 = 14$ min et $T_{60} = 2 + 2 = 4$ min.
+
+2. **Différence de deux termes consécutifs.**
+
+   $$T_{n+1} - T_n = \frac{120}{n + 1} - \frac{120}{n} = \frac{-120}{n(n + 1)} < 0$$
+
+   La suite est décroissante : plus le lot est grand, plus le temps par pièce baisse.
+
+3. **Limite.** $\dfrac{120}{n}$ tend vers 0 quand $n$ tend vers $+\infty$, donc $T_n$ tend vers **2 min** : le réglage se répartit sur de plus en plus de pièces, mais on ne descend jamais sous le temps d'usinage d'une pièce.
+
+4. **Seuil.** $T_n \le 2{,}5$ équivaut à $\dfrac{120}{n} \le 0{,}5$, c'est-à-dire $n \ge 240$ : il faut des lots d'au moins **240 pièces**.
+
+::: demonstration
+
+**Données.** $T_n = 2 + \dfrac{120}{n}$ pour tout entier $n \ge 1$.
+
+**On cherche.** $T_{10}$, $T_{60}$, le sens de variation de $(T_n)$, sa limite et le plus petit $n$ tel que $T_n \le 2{,}5$.
+
+**Raisonnement.** Démonstration directe : on étudie le signe de $T_{n+1} - T_n$, puis on utilise la limite de $\dfrac{1}{n}$ et on résout une inéquation.
+
+**Étape 1.** $T_{10} = 2 + 12 = 14$ et $T_{60} = 2 + 2 = 4$.
+
+**Étape 2.** Pour $n \ge 1$, on réduit au même dénominateur :
+
+$$T_{n+1} - T_n = \frac{120\,n - 120\,(n + 1)}{n\,(n + 1)} = \frac{-120}{n\,(n + 1)}$$
+
+Le dénominateur est positif, donc $T_{n+1} - T_n < 0$ : la suite est strictement décroissante.
+
+**Étape 3.** On sait que $\dfrac{1}{n}$ tend vers 0 ; par produit par 120 puis somme avec 2, $T_n$ tend vers 2.
+
+**Étape 4.** Pour $n \ge 1$, on retranche 2 aux deux membres de $T_n \le 2{,}5$ :
+
+$$\frac{120}{n} \le 0{,}5$$
+
+puis on multiplie par $n > 0$ et on divise par $0{,}5$ : $n \ge 240$.
+
+**Conclusion.** $T_{10} = 14$ min et $T_{60} = 4$ min ; la suite est décroissante, de limite 2 min ; le temps moyen descend à 2,5 min dès les lots de 240 pièces.
+
+:::
+
+```python run
+def temps_moyen(n):
+    return 2 + 120 / n
+
+
+print(f"T(10) = {temps_moyen(10):.1f} min, T(60) = {temps_moyen(60):.1f} min")
+print("décroissante sur 1..1000 :", all(temps_moyen(n + 1) < temps_moyen(n) for n in range(1, 1000)))
+n = 1
+while temps_moyen(n) > 2.5:
+    n += 1
+print(f"premier lot à 2,5 min ou moins : {n} pièces ; T(100 000) = {temps_moyen(100_000):.4f} min")
+```
+
+![Les points (n ; T(n)) pour des lots de 10 à 300 pièces : de 14 min pour 10 pièces à 4 min pour 60 pièces, puis 2,5 min pour 240 pièces ; ils descendent vers la droite de la limite, 2 min](img/suites-lot.svg)
+
+**Sur le graphe.**
+
+- **Points.** Ils descendent vite pour les petits lots, puis de moins en moins.
+- **Droite verte.** La limite, 2 min : les points s'en approchent sans jamais l'atteindre.
+- **Point orange.** (240 ; 2,5) : à partir de ce lot, le temps moyen est sous la ligne des 2,5 min.
+- **Interprétation.** Augmenter le lot au-delà de 240 pièces fait peu gagner : la courbe est presque à plat.
+
+## Exercice 5 — Une suite croissante et majorée
+
+**Difficulté : 4/5**
+
+On définit la suite $(u_n)$ par $u_0 = 1$ et, pour tout entier naturel $n$, $u_{n+1} = \sqrt{2\,u_n + 3}$.
+
+1. Calculer $u_1$ et $u_2$ à $10^{-3}$ près.
+2. Démontrer par récurrence que, pour tout $n$, $1 \le u_n \le u_{n+1} \le 3$.
+3. En déduire que la suite converge, puis déterminer sa limite.
+
+**Solution**
+
+1. **Calcul.** $u_1 = \sqrt{5} \approx 2{,}236$ et $u_2 = \sqrt{2\sqrt{5} + 3} \approx 2{,}734$.
+
+2. **Récurrence.** La propriété est vraie pour $n = 0$ : $1 \le 1 \le 2{,}236 \le 3$. Si elle est vraie au rang $n$, on applique à $1 \le u_n \le u_{n+1} \le 3$ la fonction $f : x \mapsto \sqrt{2x + 3}$, croissante sur $[0 \,; +\infty[$ : $\sqrt{5} \le u_{n+1} \le u_{n+2} \le \sqrt{9} = 3$, et $\sqrt{5} \ge 1$. Elle est vraie au rang $n + 1$.
+
+3. **Limite.** La suite est croissante et majorée par 3 : elle converge vers un réel $\ell$. Comme $f$ est continue, $\ell = \sqrt{2\ell + 3}$, donc $\ell^2 - 2\ell - 3 = 0$, soit $(\ell - 3)(\ell + 1) = 0$. La limite est positive : **$\ell = 3$**.
+
+::: demonstration
+
+**Données.** $u_0 = 1$ et $u_{n+1} = f(u_n)$ avec $f(x) = \sqrt{2x + 3}$ pour $x \ge 0$.
+
+**On cherche.** $u_1$ et $u_2$, l'encadrement $1 \le u_n \le u_{n+1} \le 3$, puis la limite de la suite.
+
+**Raisonnement.** Démonstration par récurrence pour l'encadrement, puis démonstration directe : une suite croissante et majorée converge, et sa limite est un point fixe de $f$ continue.
+
+**Étape 1.** $u_1 = \sqrt{5} \approx 2{,}236$ et $u_2 = \sqrt{2\sqrt{5} + 3} \approx 2{,}734$.
+
+**Étape 2 (initialisation).** Pour $n = 0$ : $u_0 = 1$ et $u_1 = \sqrt{5} \approx 2{,}236$, donc $1 \le u_0 \le u_1 \le 3$.
+
+**Étape 3 (hérédité).** On suppose $1 \le u_n \le u_{n+1} \le 3$ pour un entier $n$. La fonction $f$ est croissante sur $[0 \,; +\infty[$, comme composée de $x \mapsto 2x + 3$ et de la racine carrée, toutes deux croissantes. Elle conserve donc l'ordre :
+
+$$f(1) \le f(u_n) \le f(u_{n+1}) \le f(3)$$
+
+soit $\sqrt{5} \le u_{n+1} \le u_{n+2} \le 3$ ; comme $\sqrt{5} \ge 1$, la propriété est vraie au rang $n + 1$.
+
+**Étape 4.** La suite est croissante et majorée par 3 : d'après le théorème de la limite monotone, elle converge vers un réel $\ell$ avec $1 \le \ell \le 3$.
+
+**Étape 5.** La fonction $f$ est continue en $\ell$ ; en passant à la limite dans $u_{n+1} = f(u_n)$, on obtient $\ell = \sqrt{2\ell + 3}$, donc $\ell^2 = 2\ell + 3$, soit $(\ell - 3)(\ell + 1) = 0$. Comme $\ell \ge 1$, $\ell = 3$.
+
+**Conclusion.** $u_1 \approx 2{,}236$ et $u_2 \approx 2{,}734$ ; pour tout $n$, $1 \le u_n \le u_{n+1} \le 3$ ; la suite converge vers 3.
+
+:::
+
+```python run
+from math import sqrt
+u = 1.0
+for n in range(9):
+    print(f"u({n}) = {u:.3f}")
+    u = sqrt(2 * u + 3)
+print(f"écart à 3 après 30 termes : {3 - u:.2e}")
+```
+
+![Les termes u(0) = 1, u(1) ≈ 2,236, u(2) ≈ 2,734, puis les suivants, montent de moins en moins sous la droite y = 3, majorant et limite](img/suites-racine.svg)
+
+**Sur le graphe.**
+
+- **Points bleus.** Chaque terme est au-dessus du précédent : la suite est croissante.
+- **Droite verte.** Aucun point ne la dépasse : 3 est un majorant.
+- **Accumulation.** Les points se tassent sous la droite : la suite converge vers 3.
+- **Interprétation.** Croissante et majorée suffit pour converger ; l'équation $\ell = \sqrt{2\ell + 3}$ donne la valeur de la limite.
+
+## Exercice 6 — Niveau d'une cuve de fluide de coupe
+
+**Difficulté : 4/5**
 
 **Énoncé.** La cuve centrale de fluide de coupe d'un îlot d'usinage contient 500 L. Chaque semaine, elle perd 4 % de son volume (évaporation et entraînement sur les copeaux), puis le technicien ajoute 15 L de fluide neuf. La pompe a besoin d'**au moins 400 L** pour ne pas aspirer d'air.
 
@@ -610,6 +818,96 @@ for top_up in (15, 16, 18):
 
 **Décision : on programme un apport de 18 L par semaine, qui stabilise la cuve à 450 L, au lieu des 15 L actuels qui la mèneraient sous le seuil de la pompe en 40 semaines.**
 
+## Exercice 7 — Rinçage d'un bac de dégraissage (exercice pivot : traitement de surface)
+
+**Difficulté : 5/5**
+
+Avant peinture, les pièces passent dans un bac de rinçage de 200 L. Au départ, l'eau du bac contient 5 g/L de dégraissant.
+
+À chaque cycle, on vidange 40 L du mélange, puis on remplit avec 40 L d'eau de rinçage qui contient elle-même 0,1 g/L de dégraissant. Le bac est jugé propre sous **0,5 g/L**. On note $c_n$ la concentration après $n$ cycles, avec $c_0 = 5$.
+
+![Bac de rinçage de 200 L à 5 g/L de dégraissant au départ ; à chaque cycle, on vidange 40 L du mélange, puis on remplit avec 40 L d'eau de rinçage à 0,1 g/L ; objectif : moins de 0,5 g/L](img/suites-rincage.svg)
+
+1. Montrer que $c_{n+1} = 0{,}8\,c_n + 0{,}02$.
+2. On pose $v_n = c_n - 0{,}1$. Montrer que $(v_n)$ est géométrique, puis que $c_n = 0{,}1 + 4{,}9 \times 0{,}8^n$.
+3. Quelle est la limite de $(c_n)$ ? L'eau du bac peut-elle redevenir aussi propre que l'eau de rinçage ?
+4. Après combien de cycles le bac est-il propre ? Quel volume d'eau de rinçage aura-t-on utilisé ?
+
+**Rappel.** La fonction logarithme népérien $\ln$ est strictement croissante sur $]0 \,; +\infty[$ et, pour tout $a > 0$ et tout entier $n$, $\ln(a^n) = n \ln a$ ; si $0 < a < 1$, alors $\ln a < 0$ (voir le cours [Exponentielle et logarithme](exponentielle-logarithme.md)).
+
+**Solution**
+
+1. **Bilan de matière.** Après la vidange, il reste 160 L à $c_n$ g/L, soit $160\,c_n$ g ; on ajoute $40 \times 0{,}1 = 4$ g. Dans 200 L :
+
+   $$c_{n+1} = \frac{160\,c_n + 4}{200} = 0{,}8\,c_n + 0{,}02$$
+
+2. **Suite auxiliaire.**
+
+   $$v_{n+1} = c_{n+1} - 0{,}1 = 0{,}8\,c_n - 0{,}08 = 0{,}8\,(c_n - 0{,}1) = 0{,}8\,v_n$$
+
+   $(v_n)$ est géométrique de raison $0{,}8$ et de premier terme $v_0 = 4{,}9$, donc $v_n = 4{,}9 \times 0{,}8^n$ et $c_n = 0{,}1 + 4{,}9 \times 0{,}8^n$.
+
+3. **Limite.** $0 < 0{,}8 < 1$, donc $0{,}8^n$ tend vers 0 et $c_n$ tend vers **0,1 g/L**. Comme $4{,}9 \times 0{,}8^n > 0$, on a toujours $c_n > 0{,}1$ : le bac s'approche de la propreté de l'eau de rinçage sans jamais l'atteindre.
+
+4. **Seuil.** On résout $c_n < 0{,}5$, soit $0{,}8^n < \dfrac{0{,}4}{4{,}9}$. On applique $\ln$, croissante, puis on divise par $\ln 0{,}8 < 0$, ce qui inverse l'inégalité :
+
+   $$n > \frac{\ln(0{,}4 / 4{,}9)}{\ln 0{,}8} \approx 11{,}23$$
+
+   Il faut **12 cycles**, soit $12 \times 40 = 480$ L d'eau de rinçage.
+
+::: demonstration
+
+**Données.** Bac de 200 L ; $c_0 = 5$ g/L ; à chaque cycle, vidange de 40 L puis apport de 40 L à 0,1 g/L ; seuil de propreté 0,5 g/L.
+
+**On cherche.** La relation de récurrence, l'expression de $c_n$, sa limite, puis le plus petit $n$ tel que $c_n < 0{,}5$.
+
+**Raisonnement.** Démonstration directe : un bilan de masse donne la relation ; la suite auxiliaire $v_n = c_n - 0{,}1$ est géométrique ; le logarithme résout l'inéquation de seuil.
+
+**Étape 1.** Après la vidange, le bac contient 160 L à la concentration $c_n$, soit $160\,c_n$ grammes ; l'apport ajoute $40 \times 0{,}1 = 4$ grammes, et le volume revient à 200 L. Donc :
+
+$$c_{n+1} = \frac{160\,c_n + 4}{200} = 0{,}8\,c_n + 0{,}02$$
+
+**Étape 2.** Pour tout $n$, on remplace $c_{n+1}$ :
+
+$$v_{n+1} = 0{,}8\,c_n + 0{,}02 - 0{,}1 = 0{,}8\,(c_n - 0{,}1) = 0{,}8\,v_n$$
+
+$(v_n)$ est géométrique de raison $0{,}8$ et de premier terme $v_0 = 5 - 0{,}1 = 4{,}9$, donc $c_n = v_n + 0{,}1 = 0{,}1 + 4{,}9 \times 0{,}8^n$.
+
+**Étape 3.** Comme $-1 < 0{,}8 < 1$, $0{,}8^n$ tend vers 0, donc $c_n$ tend vers $0{,}1$ ; et $4{,}9 \times 0{,}8^n > 0$ donne $c_n > 0{,}1$ pour tout $n$.
+
+**Étape 4.** $c_n < 0{,}5$ équivaut à $4{,}9 \times 0{,}8^n < 0{,}4$, soit $0{,}8^n < \dfrac{4}{49}$. La fonction $\ln$ est strictement croissante, donc l'inégalité équivaut à $n \ln 0{,}8 < \ln \dfrac{4}{49}$. Comme $\ln 0{,}8 < 0$, on divise en changeant le sens :
+
+$$n > \frac{\ln(4/49)}{\ln 0{,}8} \approx 11{,}23$$
+
+Le plus petit entier qui convient est $n = 12$.
+
+**Conclusion.** $c_{n+1} = 0{,}8\,c_n + 0{,}02$ et $c_n = 0{,}1 + 4{,}9 \times 0{,}8^n$ ; la concentration tend vers 0,1 g/L sans l'atteindre ; le bac est propre après 12 cycles, qui consomment 480 L d'eau de rinçage.
+
+:::
+
+```python run
+from math import log
+c = 5.0
+n = 0
+while c >= 0.5:
+    c = 0.8 * c + 0.02
+    n += 1
+print(f"propre après {n} cycles : c = {c:.3f} g/L, eau utilisée {40 * n} L")
+print(f"seuil par le logarithme : n > {log(0.4 / 4.9) / log(0.8):.2f}")
+print(f"formule au cycle 12 : {0.1 + 4.9 * 0.8 ** 12:.3f} g/L")
+```
+
+![Les concentrations c(n) de 0 à 14 cycles : 5 g/L au départ, puis une baisse rapide ; c(12) ≈ 0,44 g/L est le premier point sous la ligne du seuil de 0,5 g/L ; les points s'approchent de la limite de 0,1 g/L](img/suites-rincage-graphe.svg)
+
+**Sur le graphe.**
+
+- **Points bleus.** La concentration baisse fort au début : chaque cycle retire 20 % de l'écart à 0,1 g/L.
+- **Ligne orange.** Le seuil de 0,5 g/L : le 11ᵉ point est encore au-dessus (0,52), le 12ᵉ en dessous (0,44).
+- **Ligne verte.** La limite, 0,1 g/L : les points s'en approchent sans l'atteindre.
+- **Interprétation.** Au-delà de 12 cycles, chaque cycle gagne de moins en moins : rincer plus longtemps gaspille de l'eau.
+
+**Une suite arithmético-géométrique se ramène à une suite géométrique ; le logarithme donne ensuite le nombre de cycles.**
+
 # Ce qu'il faut retenir
 
 - Suite arithmétique : on ajoute $r$ à chaque étape :
@@ -631,10 +929,13 @@ for top_up in (15, 16, 18):
 |---|---|---|
 | Modéliser « + r à chaque étape » | $u_n = u_0 + n\,r$ | Exercice 1 |
 | Modéliser « + t % à chaque étape » | $u_n = u_0 \times q^n$, $q = 1 + \frac{t}{100}$ | Exemple travaillé |
-| Totaliser une production | somme arithmétique ou géométrique | Exemple, exercice 1 |
-| Savoir si ça s'envole ou s'écrase | comparer $q$ à 1 | Exercice 2 |
-| Trouver un niveau d'équilibre | $\ell = \frac{b}{1 - q}$ | Exercice 3 |
-| Trouver la première étape sous un seuil | boucle `while` | Exercices 2 et 3 |
+| Totaliser une production | somme arithmétique ou géométrique | Exemple, exercices 1 et 2 |
+| Savoir si ça s'envole ou s'écrase | comparer $q$ à 1 | Exercice 3 |
+| Étudier les variations d'une suite | signe de $u_{n+1} - u_n$ | Exercice 4 |
+| Prouver une convergence | croissante et majorée (récurrence), puis point fixe | Exercice 5 |
+| Trouver un niveau d'équilibre | $\ell = \frac{b}{1 - q}$ | Exercices 6 et 7 |
+| Résoudre $q^n < s$ | $n > \frac{\ln s}{\ln q}$ si $0 < q < 1$ | Exercice 7 |
+| Trouver la première étape sous un seuil | boucle `while` | Exercices 3, 4, 6 et 7 |
 
 # Ressources et liens
 

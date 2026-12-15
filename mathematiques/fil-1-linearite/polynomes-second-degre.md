@@ -447,7 +447,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ## Exercice 1 — Signe d'une forme factorisée
 
-**Difficulté : 2/5**
+**Difficulté : 1/5**
 
 Soit $f(x) = (2x - 6)(4 - x)$ pour tout réel $x$.
 
@@ -553,7 +553,7 @@ print("somme des racines :", fr(-14 / -2), "; produit :", fr(-24 / -2))
 
 ## Exercice 2 — Factoriser en choisissant sa stratégie
 
-**Difficulté : 3/5**
+**Difficulté : 2/5**
 
 Soit $g(x) = 2x^2 - 7x + 5$ et $h(x) = x^2 - 2x + 3$.
 
