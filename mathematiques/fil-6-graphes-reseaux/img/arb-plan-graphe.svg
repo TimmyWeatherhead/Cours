@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : 1. arbre de Kruskal : G-A 5 m, A-B 6 m, C-E 6 m, B-C 8 m, A-D 8,54 m, total 33,54 m, boîtes de dérivation en A, B et C ; 1 959,48 €. 2. Étoile depuis G : 5 + 9,85 + 15 + 12 + 19,21 = 61,06 m ; 2 747,62 €</title>
+<rect x="1" y="1" width="898" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="78.4" y1="308.8" x2="121.6" y2="251.2" stroke="#059669" stroke-width="3.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="112.0" y="286.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">5</text>
+<line x1="144.0" y1="240.0" x2="236.0" y2="240.0" stroke="#059669" stroke-width="3.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.0" y="258.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">6</text>
+<line x1="264.0" y1="80.0" x2="356.0" y2="80.0" stroke="#059669" stroke-width="3.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310.0" y="70.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">6</text>
+<line x1="250.0" y1="226.0" x2="250.0" y2="94.0" stroke="#059669" stroke-width="3.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="266.0" y="160.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">8</text>
+<line x1="125.1" y1="226.9" x2="74.9" y2="93.1" stroke="#059669" stroke-width="3.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="78.0" y="160.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">8,54</text>
+<line x1="528.4" y1="308.8" x2="571.6" y2="251.2" stroke="#2563eb" stroke-width="3"/>
+<line x1="532.8" y1="314.3" x2="687.2" y2="245.7" stroke="#2563eb" stroke-width="3"/>
+<path d="M520.0,320.0 Q650.0,210.0 695.0,93.1" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="520.0" y1="306.0" x2="520.0" y2="94.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="530.9" y1="311.3" x2="809.1" y2="88.7" stroke="#2563eb" stroke-width="3"/>
+<circle cx="70.0" cy="320.0" r="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="325.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">G</text>
+<circle cx="130.0" cy="240.0" r="14" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="245.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="250.0" cy="240.0" r="14" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="245.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="250.0" cy="80.0" r="14" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="85.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="70.0" cy="80.0" r="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="85.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="370.0" cy="80.0" r="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="85.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text>
+<circle cx="520.0" cy="320.0" r="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="325.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">G</text>
+<circle cx="580.0" cy="240.0" r="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="245.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="700.0" cy="240.0" r="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="245.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="700.0" cy="80.0" r="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="85.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="520.0" cy="80.0" r="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="85.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="820.0" cy="80.0" r="14" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820.0" y="85.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Arbre de Kruskal : 33,54 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="30.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Étoile depuis G : 61,06 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="536.0" y="276.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="619.0" y="296.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">9,85</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="658.0" y="192.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">15</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="504.0" y="200.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">12</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="739.0" y="128.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">19,21</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="362.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">orange : boîte de dérivation ; 1 959,48 €</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="362.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">2 747,62 €</text>
+</svg>

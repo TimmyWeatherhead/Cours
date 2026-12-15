@@ -89,7 +89,7 @@ On cherche l'arbre le moins cher : l'**arbre couvrant minimal**.
 
 <!-- zone-niveau coloration : Terminale → BAC+2 -->
 ::: niveau Terminale
-Dans l'exercice 1, cinq essais E1 à E5 doivent passer sur des bancs, et certains ne peuvent pas avoir lieu en même temps : E1 et E2, E1 et E3, E2 et E3, E3 et E4, E4 et E5.
+Dans l'exercice 2, cinq essais E1 à E5 doivent passer sur des bancs, et certains ne peuvent pas avoir lieu en même temps : E1 et E2, E1 et E3, E2 et E3, E3 et E4, E4 et E5.
 
 On dessine un sommet par essai et une arête entre deux essais incompatibles : le graphe est d'ordre 5 et a 5 arêtes.
 
@@ -103,7 +103,7 @@ Au programme de mathématiques expertes, on trouve le graphe, ses sommets adjace
 ::: niveau BAC+1
 On dessine un sommet par essai et une arête entre deux essais incompatibles (même banc, même opérateur). **Colorer** le graphe, c'est donner une couleur à chaque sommet de façon que deux sommets reliés n'aient jamais la même couleur. Une couleur est un créneau : tous les essais d'une même couleur peuvent avoir lieu ensemble.
 
-Dans l'exercice 1, les essais E1, E2 et E3 sont incompatibles deux à deux : il faut au moins 3 créneaux. Trois suffisent : {E3, E5}, {E1, E4} et {E2}. Le plus petit nombre de couleurs possible s'appelle le **nombre chromatique** $\chi(G)$ (la lettre grecque « khi ») : ici $\chi(G) = 3$.
+Dans l'exercice 2, les essais E1, E2 et E3 sont incompatibles deux à deux : il faut au moins 3 créneaux. Trois suffisent : {E3, E5}, {E1, E4} et {E2}. Le plus petit nombre de couleurs possible s'appelle le **nombre chromatique** $\chi(G)$ (la lettre grecque « khi ») : ici $\chi(G) = 3$.
 
 Le programme du BUT GMP cite, parmi les situations professionnelles, « gérer une ligne de production (planification et ordonnancement) ». La coloration est un outil de recherche opérationnelle pour cette planification ; ce cours la présente en 2e année.
 :::
@@ -126,7 +126,7 @@ Une couleur correspond à un créneau.
 
 <!-- zone-niveau couplage : Terminale → BAC+2 -->
 ::: niveau Terminale
-Dans l'exercice 3, trois opérateurs O1, O2, O3 se partagent trois machines F, T, M. On dessine les opérateurs d'un côté, les machines de l'autre, et une arête quand un opérateur sait conduire une machine : O1–F, O1–M, O2–T, O2–M, O3–F, O3–T. Chaque opérateur a le degré 2.
+Dans l'exercice 6, trois opérateurs O1, O2, O3 se partagent trois machines F, T, M. On dessine les opérateurs d'un côté, les machines de l'autre, et une arête quand un opérateur sait conduire une machine : O1–F, O1–M, O2–T, O2–M, O3–F, O3–T. Chaque opérateur a le degré 2.
 
 Affecter, c'est choisir des arêtes qui n'ont aucun sommet en commun : un opérateur n'a qu'une machine, une machine n'a qu'un opérateur. Un tel choix d'arêtes s'appelle un **couplage** ; on cherche celui qui a le plus d'arêtes, le **couplage maximum**.
 
@@ -142,7 +142,7 @@ On dessine les opérateurs d'un côté, les machines de l'autre, et une arête q
 
 Un **couplage** est un choix d'arêtes qui n'ont aucun sommet en commun : chaque opérateur a au plus une machine, chaque machine au plus un opérateur. On cherche le **couplage maximum**, celui qui a le plus d'arêtes.
 
-Dans l'îlot de l'exercice 3, O1 sait conduire F et M, O2 sait conduire T et M, O3 sait conduire F et T. Le couplage O1–M, O2–T, O3–F a 3 arêtes : il est maximum, puisqu'il n'y a que 3 machines.
+Dans l'îlot de l'exercice 6, O1 sait conduire F et M, O2 sait conduire T et M, O3 sait conduire F et T. Le couplage O1–M, O2–T, O3–F a 3 arêtes : il est maximum, puisqu'il n'y a que 3 machines.
 
 L'affectation « au premier venu » (O1 sur F, puis O2 sur T) n'a que 2 arêtes et laisse O3 sans machine ; la suite du cours montre comment la débloquer avec une chaîne alternée.
 :::
@@ -364,7 +364,75 @@ $$2 + 3 + 3 + 4 = 12 \text{ k€}$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Planifier des essais sur un banc
+## Exercice 1 — Relier quatre postes
+
+**Difficulté : 1/5**
+
+**Énoncé.** On doit relier quatre postes P, Q, R et S par des câbles. Les liaisons possibles et leurs coûts, en k€, sont : P–Q = 5, P–R = 2, Q–R = 3, Q–S = 4 et R–S = 6.
+
+1. Combien d'arêtes aura le réseau le moins cher ?
+2. Appliquer Kruskal. Quel est le coût du réseau ?
+
+**Solution**
+
+1. **Le nombre d'arêtes.** Le réseau le moins cher est un arbre à 4 sommets : $4 - 1 = 3$ arêtes.
+2. **Kruskal.** Par coût croissant : P–R (2), Q–R (3), Q–S (4), P–Q (5), R–S (6). On garde P–R, puis Q–R, puis Q–S : on a 3 arêtes, on s'arrête. Coût : $2 + 3 + 4 = 9$ k€.
+
+::: demonstration
+
+**Données.** Cinq liaisons possibles entre 4 postes, de coûts 5, 2, 3, 4 et 6 k€.
+
+**On cherche.** L'arbre couvrant de coût minimal.
+
+**Raisonnement.** Démonstration directe : on applique Kruskal, en refusant toute arête qui fermerait un cycle, jusqu'à $n - 1$ arêtes.
+
+**Étape 1, le tri.** $2 \le 3 \le 4 \le 5 \le 6$ : P–R, Q–R, Q–S, P–Q, R–S.
+
+**Étape 2, les trois premières.** P–R relie deux postes isolés ; Q–R ajoute Q ; Q–S ajoute S. Aucune ne ferme de cycle.
+
+**Étape 3, l'arrêt.** On a $n - 1 = 3$ arêtes : P–Q et R–S ne sont pas examinées. Elles fermeraient d'ailleurs un cycle : P et Q sont déjà reliés par R.
+
+**Étape 4, le coût.**
+
+$$2 + 3 + 4 = 9 \text{ k€}$$
+
+**Conclusion.** Le réseau le moins cher utilise P–R, Q–R et Q–S, pour 9 k€.
+
+:::
+
+```python run
+LIAISONS = {("P", "Q"): 5, ("P", "R"): 2, ("Q", "R"): 3, ("Q", "S"): 4, ("R", "S"): 6}
+
+morceau = {p: p for p in "PQRS"}
+
+
+def chef(poste):
+    while morceau[poste] != poste:
+        poste = morceau[poste]
+    return poste
+
+gardees = []
+for (a, b), cout in sorted(LIAISONS.items(), key=lambda item: item[1]):
+    if chef(a) != chef(b):
+        morceau[chef(a)] = chef(b)
+        gardees.append((a, b, cout))
+    if len(gardees) == len(morceau) - 1:
+        break
+print("gardées :", ", ".join(f"{a}-{b} ({c})" for a, b, c in gardees))
+print(f"coût : {sum(c for _, _, c in gardees)} k€")
+```
+
+![Exercice 1 : postes P, Q, R, S ; liaisons P-Q 5, P-R 2, Q-R 3, Q-S 4, R-S 6 (k€) ; Kruskal garde P-R, Q-R, Q-S (vert), refuse P-Q et R-S (pointillé rouge) ; coût 9 k€](img/arb-kruskal-simple.svg)
+
+**Sur le graphe.**
+
+- **Arêtes vertes.** Les trois liaisons gardées : elles relient les quatre postes sans boucle.
+- **Pointillés rouges.** P–Q et R–S fermeraient un cycle avec les arêtes vertes.
+- **Interprétation.** La liaison P–Q, plus directe, coûte plus cher que le passage par R.
+
+## Exercice 2 — Planifier des essais sur un banc
+
+**Difficulté : 2/5**
 
 Cinq essais E1 à E5 doivent passer sur des bancs. Certains ne peuvent pas avoir lieu en même temps : E1–E2, E1–E3, E2–E3, E3–E4 et E4–E5.
 
@@ -447,7 +515,9 @@ print("créneaux :", slots)
 - **Triangle E1, E2, E3.** Ses trois couleurs sont forcées, ce qui confirme le minimum.
 - **Interprétation.** E5 partage le créneau de E3, et E4 celui de E1, parce qu'ils ne sont pas reliés.
 
-## Exercice 2 — Le prix d'une zone interdite
+## Exercice 3 — Le prix d'une zone interdite
+
+**Difficulté : 3/5**
 
 On reprend l'exemple, mais la liaison C–E est interdite : elle traverserait une zone de stockage.
 
@@ -523,7 +593,155 @@ for label, network in networks:
 - **Réseau vert.** Il passe par B–D pour atteindre D et E : $2 + 3 + 3 + 5 = 13$ k€.
 - **Interprétation.** Seule l'arête qui reliait les deux morceaux a changé.
 
-## Exercice 3 — Affecter les opérateurs d'un îlot (exercice pivot : organisation de production)
+## Exercice 4 — Ranger six lots dans des fournées
+
+**Difficulté : 3/5**
+
+**Énoncé.** Six lots de pièces L1 à L6 doivent passer au four de traitement thermique. Certains lots ne peuvent pas cuire ensemble (alliages ou températures différents) : L1–L2, L1–L3, L1–L4, L2–L3, L3–L4, L4–L5, L5–L6 et L2–L6. Chaque fournée regroupe des lots compatibles.
+
+1. Donner les degrés et la borne haute $\Delta + 1$.
+2. Trouver une clique de 3 lots. Qu'en déduit-on ?
+3. Colorer avec Welsh-Powell. Combien de fournées faut-il ?
+
+**Solution**
+
+1. **Les degrés.** L1, L2, L3 et L4 ont le degré 3 ; L5 et L6 le degré 2. Donc $\Delta + 1 = 4$ : 4 fournées suffisent toujours.
+2. **La clique.** L1, L2 et L3 sont incompatibles deux à deux : il faut au moins 3 fournées.
+3. **Welsh-Powell.** Ordre : L1, L2, L3, L4, L5, L6. Fournée 1 : L1, puis L5. Fournée 2 : L2, puis L4. Fournée 3 : L3, puis L6. Trois fournées, le minimum.
+
+::: demonstration
+
+**Données.** Huit incompatibilités entre six lots.
+
+**On cherche.** Le nombre chromatique $\chi(G)$ et une répartition en fournées.
+
+**Raisonnement.** Démonstration directe : les bornes $k_{\text{clique}} \le \chi(G) \le \Delta + 1$ encadrent la réponse ; une coloration en 3 couleurs atteint la borne basse.
+
+**Étape 1, l'encadrement.** La clique {L1, L2, L3} a 3 sommets et $\Delta = 3$ :
+
+$$3 \le \chi(G) \le 4$$
+
+**Étape 2, la couleur 1.** L1 la prend. L2, L3, L4 sont voisins de L1 ; L5 ne l'est pas : il la prend. L6 est voisin de L5 : non.
+
+**Étape 3, la couleur 2.** L2 la prend. L3 est voisin de L2 ; L4 ne l'est pas : il la prend. L6 est voisin de L2 : non.
+
+**Étape 4, la couleur 3.** L3 la prend, puis L6, qui n'est pas voisin de L3.
+
+**Étape 5, le contrôle.** Chaque incompatibilité relie deux couleurs différentes : par exemple L4–L5 (2 et 1) et L5–L6 (1 et 3).
+
+**Conclusion.** $\chi(G) = 3$ : trois fournées suffisent, {L1, L5}, {L2, L4} et {L3, L6}, et on ne peut pas faire moins.
+
+:::
+
+```python run
+INCOMPATIBLES = [("L1", "L2"), ("L1", "L3"), ("L1", "L4"), ("L2", "L3"),
+                 ("L3", "L4"), ("L4", "L5"), ("L5", "L6"), ("L2", "L6")]
+
+voisins = {}
+for a, b in INCOMPATIBLES:
+    voisins.setdefault(a, set()).add(b)
+    voisins.setdefault(b, set()).add(a)
+ordre = sorted(voisins, key=lambda lot: (-len(voisins[lot]), lot))
+print(f"ordre de Welsh-Powell : {', '.join(ordre)} ; Δ + 1 = {max(len(v) for v in voisins.values()) + 1}")
+couleur = {}
+numero = 0
+while len(couleur) < len(voisins):
+    numero += 1
+    for lot in ordre:
+        if lot not in couleur and all(couleur.get(v) != numero for v in voisins[lot]):
+            couleur[lot] = numero
+for k in range(1, numero + 1):
+    print(f"fournée {k} : {', '.join(l for l in ordre if couleur[l] == k)}")
+print(f"coloration valide : {'oui' if all(couleur[a] != couleur[b] for a, b in INCOMPATIBLES) else 'non'}")
+```
+
+![Exercice 4 : six lots L1 à L6 ; incompatibilités L1-L2, L1-L3, L1-L4, L2-L3, L3-L4, L4-L5, L5-L6, L2-L6 ; coloration en 3 fournées : bleu {L1, L5}, orange {L2, L4}, vert {L3, L6} ; triangle L1, L2, L3 : il faut au moins 3 fournées](img/arb-fours.svg)
+
+**Sur le graphe.**
+
+- **Couleurs.** Une couleur par fournée ; aucun trait ne relie deux lots de même couleur.
+- **Triangle L1, L2, L3.** Ses trois lots ont trois couleurs différentes : c'est la clique qui impose 3 fournées.
+- **Interprétation.** La borne haute dit 4 fournées, la clique dit 3 ; Welsh-Powell atteint 3, donc c'est optimal.
+
+## Exercice 5 — Une chaîne alternée plus longue
+
+**Difficulté : 4/5**
+
+**Énoncé.** Quatre opérateurs O1 à O4 doivent tenir quatre postes P1 à P4. O1 sait tenir P1 et P2 ; O2 seulement P1 ; O3 P2 et P3 ; O4 P3 et P4. Le chef d'équipe affecte d'abord O1 à P1, O3 à P2 et O4 à P3.
+
+1. Pourquoi O2 reste-t-il sans poste ?
+2. Trouver une chaîne alternée qui part de O2.
+3. L'inverser et donner l'affectation obtenue. Est-elle la meilleure possible ?
+
+**Solution**
+
+1. **Le blocage.** O2 ne sait tenir que P1, déjà pris par O1. P4 reste libre, mais O2 ne sait pas le tenir.
+2. **La chaîne.** O2 → P1 (hors couplage) → O1 (dans le couplage) → P2 (hors) → O3 (dans) → P3 (hors) → O4 (dans) → P4 (hors), qui est libre.
+3. **L'inversion.** Les 4 arêtes hors couplage y entrent, les 3 du couplage en sortent : O2–P1, O1–P2, O3–P3, O4–P4. Les 4 opérateurs ont un poste : on ne peut pas faire mieux.
+
+::: demonstration
+
+**Données.** Compétences O1 : P1, P2 ; O2 : P1 ; O3 : P2, P3 ; O4 : P3, P4. Couplage de départ $C$ = {O1–P1, O3–P2, O4–P3}, donc $|C| = 3$.
+
+**On cherche.** Un couplage de 4 arêtes.
+
+**Raisonnement.** Démonstration directe : on construit une chaîne alternée d'un sommet libre à un autre ; l'inverser ajoute une arête au couplage, d'après le théorème de Berge.
+
+**Étape 1, les sommets libres.** O2 n'est dans aucune arête de $C$, ni P4.
+
+**Étape 2, la chaîne.** On part de O2 par une arête hors de $C$, et on revient chaque fois par l'arête de $C$ du poste atteint :
+
+- **La chaîne.** O2 → P1 → O1 → P2 → O3 → P3 → O4 → P4.
+- **Hors de $C$.** O2–P1, O1–P2, O3–P3 et O4–P4 : 4 arêtes.
+- **Dans $C$.** P1–O1, P2–O3 et P3–O4 : 3 arêtes.
+
+**Étape 3, l'inversion.**
+
+$$|C'| = |C| - 3 + 4 = 3 + 1 = 4$$
+
+**Étape 4, le maximum.** Il n'y a que 4 opérateurs : un couplage ne peut pas dépasser 4 arêtes.
+
+**Conclusion.** L'affectation O2–P1, O1–P2, O3–P3, O4–P4 occupe tous les opérateurs ; elle est maximale.
+
+:::
+
+```python run
+SAIT = {"O1": ["P1", "P2"], "O2": ["P1"], "O3": ["P2", "P3"], "O4": ["P3", "P4"]}
+DEPART = {"O1": "P1", "O3": "P2", "O4": "P3"}
+
+
+def augmenter(couplage, operateur, vus):
+    """Cherche une chaîne alternée depuis l'opérateur libre."""
+    for poste in SAIT[operateur]:
+        if poste in vus:
+            continue
+        vus.add(poste)
+        titulaire = next((o for o, p in couplage.items() if p == poste), None)
+        if titulaire is None or augmenter(couplage, titulaire, vus):
+            couplage[operateur] = poste
+            return True
+    return False
+
+couplage = dict(DEPART)
+print(f"départ : {len(couplage)} affectations ; libre : {', '.join(o for o in SAIT if o not in couplage)}")
+for operateur in SAIT:
+    if operateur not in couplage:
+        augmenter(couplage, operateur, set())
+print("après la chaîne :", ", ".join(f"{o}-{p}" for o, p in sorted(couplage.items())))
+print(f"{len(couplage)} affectations sur {len(SAIT)} opérateurs")
+```
+
+![Exercice 5 : opérateurs O1 à O4, postes P1 à P4 ; compétences O1 : P1, P2 ; O2 : P1 ; O3 : P2, P3 ; O4 : P3, P4. 1. Affectation gloutonne O1-P1, O3-P2, O4-P3 (vert) : O2 reste seul. 2. Chaîne alternée O2, P1, O1, P2, O3, P3, O4, P4 inversée : O2-P1, O1-P2, O3-P3, O4-P4, quatre affectations](img/arb-affectation.svg)
+
+**Sur le graphe.**
+
+- **Dessin 1.** Trois traits verts ; O2 (violet) et P4 (orange) n'ont pas de trait vert.
+- **Dessin 2.** La chaîne inversée : chaque opérateur glisse d'un poste vers le bas, et O2 prend P1.
+- **Interprétation.** La chaîne traverse tout l'îlot : un seul opérateur bloqué peut obliger à déplacer tous les autres.
+
+## Exercice 6 — Affecter les opérateurs d'un îlot
+
+**Difficulté : 4/5**
 
 Un îlot d'usinage a trois machines : une fraiseuse F, un tour T et un centre multi-axes M. Trois opérateurs sont présents : O1 (fraiseur) sait conduire F et M ; O2 (tourneur) sait conduire T et M ; O3 (polyvalent) sait conduire F et T.
 
@@ -605,6 +823,115 @@ print("affectations :", len(operator_of))
 - **Dessin 2.** La chaîne inversée : trois arêtes orange sans sommet commun.
 - **Interprétation.** La polyvalence de O1 (il sait conduire M) débloque l'îlot : le graphe montre où une formation rapporte le plus.
 
+## Exercice 7 — Câbler l'atelier depuis l'armoire (exercice pivot : implantation)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une armoire électrique G doit alimenter cinq machines A, B, C, D et E. Le plan donne leurs positions dans un repère en mètres. Les câbles vont en ligne droite, sous le plancher technique, et coûtent 45 € le mètre posé.
+
+![Exercice 7 : plan de l'atelier, repère en mètres ; armoire G (0 ; 0) ; machines A (3 ; 4), B (9 ; 4), C (9 ; 12), D (0 ; 12), E (15 ; 12) ; câble à 45 € le mètre, boîte de dérivation à 150 €](img/arb-plan.svg)
+
+Deux solutions sont possibles. L'**étoile** tire un câble de G vers chaque machine. L'**arbre** relie les machines entre elles ; chaque machine où le courant repart vers une autre demande une boîte de dérivation à 150 €.
+
+**Rappel.** La [distance dans un repère orthonormé](../fil-2-geometrie-vecteurs/reperes-vecteurs.md) : $AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$, conséquence du [théorème de Pythagore](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md).
+
+1. Calculer les longueurs de l'étoile, puis son coût.
+2. Calculer les distances utiles entre points, puis appliquer Kruskal aux 6 points. Quel arbre obtient-on ?
+3. Combien de boîtes de dérivation faut-il ? Quel est le coût de l'arbre ?
+4. Quelle solution retenir ?
+
+**Solution**
+
+1. **L'étoile.** $GA = 5$, $GB = \sqrt{97} \approx 9{,}85$, $GC = 15$, $GD = 12$ et $GE = \sqrt{369} \approx 19{,}21$ m. Total : 61,06 m, soit $61{,}06 \times 45 \approx 2\,747{,}62$ €.
+2. **Kruskal.** Les plus petites distances sont GA = 5, AB = 6, CE = 6, BC = 8, AD $= \sqrt{73} \approx 8{,}54$, CD = 9. On garde GA, AB, CE, BC et AD : 5 arêtes pour 6 points, on s'arrête. Longueur : 33,54 m.
+3. **Les boîtes et le coût.** Le courant repart de A (vers B et D), de B (vers C) et de C (vers E) : 3 boîtes. Coût : $33{,}54 \times 45 + 3 \times 150 \approx 1\,959{,}48$ €.
+4. **Le choix.** L'arbre coûte environ 788 € de moins que l'étoile, boîtes comprises.
+
+::: demonstration
+
+**Données.** G (0 ; 0), A (3 ; 4), B (9 ; 4), C (9 ; 12), D (0 ; 12), E (15 ; 12) ; 45 € par mètre ; 150 € par boîte.
+
+**On cherche.** Le coût de l'étoile et celui de l'arbre de Kruskal.
+
+**Raisonnement.** Démonstration directe : la formule de la distance donne le poids de chaque liaison ; Kruskal donne l'arbre de longueur minimale ; les degrés donnent le nombre de boîtes.
+
+**Étape 1, deux distances de l'étoile.**
+
+$$GB = \sqrt{9^2 + 4^2} = \sqrt{97} \approx 9{,}85 \qquad GE = \sqrt{15^2 + 12^2} = \sqrt{369} \approx 19{,}21$$
+
+Avec $GA = 5$, $GC = \sqrt{81 + 144} = 15$ et $GD = 12$, l'étoile mesure $5 + 9{,}85 + 15 + 12 + 19{,}21 \approx 61{,}06$ m.
+
+**Étape 2, le tri des liaisons.** Parmi les 15 paires, les plus courtes sont :
+
+$$GA = 5 \le AB = 6 = CE \le BC = 8 \le AD = \sqrt{3^2 + 8^2} \approx 8{,}54 \le CD = 9$$
+
+**Étape 3, Kruskal.** GA, AB et CE ne ferment aucun cycle. BC relie {G, A, B} à {C, E}. AD ajoute D. On a $6 - 1 = 5$ arêtes : on s'arrête.
+
+**Étape 4, la longueur de l'arbre.**
+
+$$5 + 6 + 6 + 8 + \sqrt{73} \approx 33{,}54 \text{ m}$$
+
+**Étape 5, les boîtes.** Une machine de degré 2 ou plus dans l'arbre renvoie le courant : A (degré 3), B (degré 2) et C (degré 2). D et E sont des feuilles. Il faut 3 boîtes.
+
+**Étape 6, les coûts.**
+
+$$33{,}54 \times 45 + 3 \times 150 \approx 1\,509{,}48 + 450 = 1\,959{,}48 \text{ €}$$
+
+L'étoile coûte $61{,}06 \times 45 \approx 2\,747{,}62$ €.
+
+**Conclusion.** L'arbre de Kruskal, de 33,54 m avec 3 boîtes, coûte 1 959,48 € contre 2 747,62 € pour l'étoile : il fait économiser environ 788 €.
+
+:::
+
+```python run
+from itertools import combinations
+from math import dist
+
+POINTS = {"G": (0, 0), "A": (3, 4), "B": (9, 4), "C": (9, 12), "D": (0, 12), "E": (15, 12)}
+CABLE = 45          # € par mètre posé
+BOX = 150           # € par boîte de dérivation
+SOURCE = "G"
+
+
+def fr(value):
+    return f"{value:,.2f}".replace(",", " ").replace(".", ",")
+
+star = sum(dist(POINTS[SOURCE], POINTS[m]) for m in POINTS if m != SOURCE)
+print(f"étoile : {fr(star)} m, {fr(star * CABLE)} €")
+
+edges = sorted((dist(POINTS[a], POINTS[b]), a, b) for a, b in combinations(POINTS, 2))
+group = {p: p for p in POINTS}
+
+
+def root(p):
+    while group[p] != p:
+        p = group[p]
+    return p
+
+tree = []
+for length, a, b in edges:
+    if root(a) != root(b):
+        group[root(a)] = root(b)
+        tree.append((a, b, length))
+length = sum(l for _, _, l in tree)
+degree = {p: sum(p in (a, b) for a, b, _ in tree) for p in POINTS}
+boxes = [p for p in POINTS if p != SOURCE and degree[p] >= 2]
+cost = length * CABLE + len(boxes) * BOX
+print("arbre :", ", ".join(f"{a}{b} {fr(l)}" for a, b, l in tree))
+print(f"longueur {fr(length)} m ; boîtes en {', '.join(boxes)} ; coût {fr(cost)} €")
+print(f"économie : {fr(star * CABLE - cost)} €")
+```
+
+![Exercice 7 : 1. arbre de Kruskal : G-A 5 m, A-B 6 m, C-E 6 m, B-C 8 m, A-D 8,54 m, total 33,54 m, boîtes de dérivation en A, B et C ; 1 959,48 €. 2. Étoile depuis G : 5 + 9,85 + 15 + 12 + 19,21 = 61,06 m ; 2 747,62 €](img/arb-plan-graphe.svg)
+
+**Sur le graphe.**
+
+- **Arbre vert.** Les 5 liaisons de Kruskal ; les machines orange A, B et C portent une boîte.
+- **Étoile bleue.** Cinq câbles partent de G ; celui de E, le plus long, mesure 19,21 m.
+- **Interprétation.** L'arbre profite de la proximité des machines entre elles ; l'étoile repart chaque fois de l'armoire.
+
+**Décision : on câble l'atelier selon l'arbre de Kruskal, pour 1 959,48 € ; il économise environ 788 € par rapport à l'étoile, boîtes de dérivation comprises.**
+
 # Ce qu'il faut retenir
 
 - Un arbre est connexe et sans cycle ; un arbre à $n$ sommets a $n - 1$ arêtes.
@@ -622,10 +949,14 @@ print("affectations :", len(operator_of))
 |---|---|---|
 | Relier tous les postes au moindre coût | Kruskal : trier, refuser les cycles, $n - 1$ arêtes | Les formules |
 | Vérifier un réseau | $n - 1$ arêtes, connexe, sans cycle | Exemple travaillé |
-| Chiffrer une contrainte d'implantation | refaire Kruskal sans l'arête, comparer | Exercice 2 |
-| Planifier des ressources incompatibles | Welsh-Powell, une couleur par créneau | Exercice 1 |
+| Relier quelques postes au moindre coût | Kruskal sur une petite liste | Exercice 1 |
+| Chiffrer une contrainte d'implantation | refaire Kruskal sans l'arête, comparer | Exercice 3 |
+| Planifier des ressources incompatibles | Welsh-Powell, une couleur par créneau | Exercice 2 |
+| Prouver qu'une coloration est minimale | clique de même taille | Exercice 4 |
 | Savoir si la coloration est minimale | comparer à la plus grande clique | Les formules |
-| Affecter opérateurs et machines | couplage, puis chaînes alternées | Exercice 3 |
+| Affecter opérateurs et machines | couplage, puis chaînes alternées | Exercice 6 |
+| Débloquer une affectation | chaîne alternée longue, inversée | Exercice 5 |
+| Câbler depuis un plan | distances par Pythagore, puis Kruskal | Exercice 7 |
 
 # Ressources et liens
 

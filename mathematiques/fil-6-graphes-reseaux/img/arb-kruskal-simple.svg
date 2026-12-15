@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : postes P, Q, R, S ; liaisons P-Q 5, P-R 2, Q-R 3, Q-S 4, R-S 6 (k€) ; Kruskal garde P-R, Q-R, Q-S (vert), refuse P-Q et R-S (pointillé rouge) ; coût 9 k€</title>
+<rect x="1" y="1" width="818" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="174.0" y1="110.0" x2="456.0" y2="110.0" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315.0" y="98.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">5</text>
+<line x1="165.4" y1="128.4" x2="284.6" y2="271.6" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="207.0" y="204.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+<line x1="463.0" y1="127.0" x2="317.0" y2="273.0" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="408.0" y="206.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">3</text>
+<line x1="498.7" y1="125.0" x2="661.3" y2="255.0" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="596.0" y="184.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">4</text>
+<line x1="324.0" y1="288.7" x2="656.0" y2="271.3" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="304.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="150.0" cy="110.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P</text>
+<circle cx="480.0" cy="110.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Q</text>
+<circle cx="300.0" cy="290.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">R</text>
+<circle cx="680.0" cy="270.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="275.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">S</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Relier quatre postes au moindre coût (k€)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="360.0" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">gardées : 2 + 3 + 4 = 9 k€ ; refusées : P-Q et R-S</text>
+</svg>
