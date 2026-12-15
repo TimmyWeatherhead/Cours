@@ -290,7 +290,69 @@ $$|R_3| \le 1{,}25 \times \frac{0{,}2^4}{24} \approx 0{,}000\,083$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Racine carrée sans calculatrice
+## Exercice 1 — Calculer e^0,1 avec un polynôme
+
+**Difficulté : 1/5**
+
+Une commande numérique ne sait faire que les quatre opérations. On veut $e^{0{,}1}$.
+
+1. Écrire le polynôme de Taylor $P_3$ de $f(x) = e^x$ en $a = 0$.
+2. Calculer $P_3(0{,}1)$ et comparer à la valeur exacte $e^{0{,}1} \approx 1{,}105\,171$.
+
+**Solution**
+
+1. **Toutes les dérivées valent $e^x$**, donc 1 en 0 :
+
+   $$P_3(x) = 1 + x + \frac{x^2}{2} + \frac{x^3}{6}$$
+
+2. **En $x = 0{,}1$.**
+
+   $$P_3(0{,}1) = 1 + 0{,}1 + 0{,}005 + 0{,}000\,167 \approx 1{,}105\,167$$
+
+   L'écart avec la valeur exacte est d'environ $4 \times 10^{-6}$ : c'est l'ordre du terme suivant, $\frac{0{,}1^4}{24} \approx 4{,}2 \times 10^{-6}$.
+
+::: demonstration
+
+**Données.** $f(x) = e^x$, $a = 0$, ordre 3, $x = 0{,}1$.
+
+**On cherche.** $P_3$ puis $P_3(0{,}1)$.
+
+**Raisonnement.** Démonstration directe : on applique la formule $P_n(x) = \sum_{k=0}^{n} \frac{f^{(k)}(a)}{k!}(x - a)^k$.
+
+**Étape 1.** La dérivée de $e^x$ est $e^x$ ; donc $f^{(k)}(0) = e^0 = 1$ pour tout $k$. Avec $2! = 2$ et $3! = 6$ :
+
+$$P_3(x) = 1 + x + \frac{x^2}{2} + \frac{x^3}{6}$$
+
+**Étape 2.** On remplace $x$ par 0,1 : $0{,}1^2 = 0{,}01$ et $0{,}1^3 = 0{,}001$.
+
+$$P_3(0{,}1) = 1 + 0{,}1 + 0{,}005 + 0{,}000\,166\,7 \approx 1{,}105\,167$$
+
+**Conclusion.** $P_3(0{,}1) \approx 1{,}105\,167$, à environ $4 \times 10^{-6}$ de $e^{0{,}1}$.
+
+:::
+
+```python run
+from math import exp, factorial
+
+POINT = 0.1
+ORDER = 3
+
+estimate = sum(POINT**k / factorial(k) for k in range(ORDER + 1))
+print(f"P3(0,1) = {estimate:.6f} ; e^0,1 = {exp(POINT):.6f} ; écart {exp(POINT) - estimate:.1e}")
+print(f"terme suivant : {POINT**(ORDER + 1) / factorial(ORDER + 1):.1e}")
+```
+
+![La courbe y = eˣ et son polynôme de Taylor d'ordre 3 en 0, P₃(x) = 1 + x + x²/2 + x³/6, pour x de −2 à 2 ; en x = 0,1, les deux valent 1,10517](img/tay-expo.svg)
+
+**Sur le graphe.**
+
+- **Courbes confondues.** Entre −1 et 1, la courbe bleue et le polynôme orange ne se distinguent pas.
+- **Point violet.** En $x = 0{,}1$, l'écart de $4 \times 10^{-6}$ est invisible à cette échelle.
+- **Interprétation.** Loin de 0, le polynôme décroche : à $x = 2$, il donne 6,33 au lieu de 7,39. On développe toujours près du point utile.
+
+## Exercice 2 — Racine carrée sans calculatrice
+
+**Difficulté : 2/5**
 
 On veut $\sqrt{102}$ avec 5 décimales, en développant $f(x) = \sqrt{x}$ en $a = 100$ (où la racine est connue).
 
@@ -373,7 +435,9 @@ print(f"erreur réelle = {real_error:.1e}  borne = {error_bound:.1e}")
 - **Parabole.** $\sqrt{102} - P_2(102) \approx 0{,}000\,005$ : cent fois plus proche, les deux marques se superposent.
 - **Interprétation.** Un ordre de plus divise ici l'erreur par 100.
 
-## Exercice 2 — Combien de termes pour calculer un cosinus ?
+## Exercice 3 — Combien de termes pour calculer un cosinus ?
+
+**Difficulté : 3/5**
 
 Une commande numérique calcule $\cos x$ pour $x$ entre 0 et $\frac{\pi}{4}$ (les autres angles s'y ramènent par symétrie) avec le polynôme
 
@@ -453,7 +517,157 @@ for degree in range(2, 12, 2):
 - **Panneau 2.** En échelle logarithmique, chaque paire de termes ajoutée fait descendre la borne de deux graduations environ : $2{,}5 \times 10^{-8} / 1{,}2 \times 10^{-10} \approx 200$.
 - **Interprétation.** Seule la barre de $P_{10}$ (verte) passe sous la ligne rouge de $10^{-9}$.
 
-## Exercice 3 — Tolérance de corde d'un parcours d'outil (exercice pivot : FAO)
+## Exercice 4 — Déformation vraie ou nominale ?
+
+**Difficulté : 3/5**
+
+Dans un essai de traction, une éprouvette de longueur $L_0$ s'allonge jusqu'à $L$. La **déformation nominale** vaut $\varepsilon = \dfrac{L - L_0}{L_0}$ ; la **déformation vraie** vaut $\ln(1 + \varepsilon)$.
+
+1. Écrire le développement de $\ln(1 + \varepsilon)$ en 0 à l'ordre 3.
+2. Calculer la déformation vraie pour $\varepsilon = 0{,}05$ avec ce développement, puis la comparer à la valeur exacte.
+3. L'écart relatif entre $\varepsilon$ et $\ln(1 + \varepsilon)$ vaut environ $\frac{\varepsilon}{2}$. Jusqu'à quel allongement reste-t-il sous 1 % ?
+
+**Solution**
+
+1. **Développement usuel.**
+
+   $$\ln(1 + \varepsilon) = \varepsilon - \frac{\varepsilon^2}{2} + \frac{\varepsilon^3}{3} + \dots$$
+
+2. **Pour $\varepsilon = 0{,}05$.**
+
+   $$\ln 1{,}05 \approx 0{,}05 - 0{,}001\,25 + 0{,}000\,042 = 0{,}048\,792$$
+
+   La valeur exacte est $0{,}048\,790$ : l'erreur est de $2 \times 10^{-6}$.
+
+3. **Seuil.** $\frac{\varepsilon}{2} \le 0{,}01$ donne $\varepsilon \le 0{,}02$ : jusqu'à 2 % d'allongement, la déformation nominale suffit.
+
+::: demonstration
+
+**Données.** $g(\varepsilon) = \ln(1 + \varepsilon)$, $a = 0$ ; $\varepsilon = 0{,}05$ ; tolérance relative 1 %.
+
+**On cherche.** Le développement d'ordre 3, la valeur approchée pour 0,05, puis l'allongement maximal.
+
+**Raisonnement.** Démonstration directe : dérivées successives de $\ln(1 + \varepsilon)$ en 0, puis comparaison de $\varepsilon$ et de son logarithme.
+
+**Étape 1.** $g'(\varepsilon) = (1 + \varepsilon)^{-1}$, $g''(\varepsilon) = -(1 + \varepsilon)^{-2}$, $g'''(\varepsilon) = 2(1 + \varepsilon)^{-3}$. En 0 : $g(0) = 0$, $g'(0) = 1$, $g''(0) = -1$, $g'''(0) = 2$. La formule de Taylor donne :
+
+$$P_3(\varepsilon) = \varepsilon - \frac{\varepsilon^2}{2} + \frac{2\,\varepsilon^3}{6} = \varepsilon - \frac{\varepsilon^2}{2} + \frac{\varepsilon^3}{3}$$
+
+**Étape 2.** Avec $\varepsilon = 0{,}05$, on a $\varepsilon^2 = 0{,}0025$ et $\varepsilon^3 = 0{,}000\,125$ :
+
+$$P_3(0{,}05) = 0{,}05 - 0{,}001\,25 + 0{,}000\,041\,7 \approx 0{,}048\,792$$
+
+**Étape 3.** L'écart entre $\varepsilon$ et $\ln(1 + \varepsilon)$ vaut, à l'ordre 2, $\frac{\varepsilon^2}{2}$ ; rapporté à $\ln(1 + \varepsilon) \approx \varepsilon$, il vaut $\frac{\varepsilon}{2}$. La condition $\frac{\varepsilon}{2} \le 0{,}01$ équivaut à $\varepsilon \le 0{,}02$.
+
+**Conclusion.** $\ln(1 + \varepsilon) \approx \varepsilon - \frac{\varepsilon^2}{2} + \frac{\varepsilon^3}{3}$ ; pour 5 %, la déformation vraie vaut 0,04879 ; la déformation nominale reste à moins de 1 % près jusqu'à 2 % d'allongement.
+
+:::
+
+```python run
+from math import log
+
+STRAIN = 0.05
+RELATIVE_TOLERANCE = 0.01
+CANDIDATES = (0.01, 0.02, 0.03)
+
+series = STRAIN - STRAIN**2 / 2 + STRAIN**3 / 3
+print(f"développement : {series:.6f} ; exact : {log(1 + STRAIN):.6f}")
+for strain in CANDIDATES:
+    true_strain = log(1 + strain)
+    gap = (strain - true_strain) / true_strain
+    print(f"ε = {strain} : écart relatif {100 * gap:.2f} % (tolérance {100 * RELATIVE_TOLERANCE:.0f} %)")
+```
+
+![La déformation vraie ln(1 + ε), la déformation nominale ε et l'approximation ε − ε²/2, pour ε de 0 à 0,3 ; en ε = 0,05, la déformation vraie vaut 0,04879](img/tay-deformation.svg)
+
+**Sur le graphe.**
+
+- **Droite orange.** La déformation nominale $\varepsilon$, tangente en 0 à la courbe bleue.
+- **Courbe bleue.** La déformation vraie, toujours en dessous : $\ln(1 + \varepsilon) < \varepsilon$.
+- **Tirets verts.** $\varepsilon - \frac{\varepsilon^2}{2}$ colle à la courbe bleue bien plus loin que la droite.
+- **Interprétation.** Pour un acier qui s'allonge de 20 % avant rupture, confondre les deux fausse le résultat de près de 10 %.
+
+## Exercice 5 — Intégrer une fonction sans primitive
+
+**Difficulté : 4/5**
+
+La fonction $x \mapsto e^{-x^2}$, qui intervient dans la loi normale des écarts de mesure, n'a pas de primitive exprimable avec les fonctions usuelles. On veut pourtant $I = \displaystyle\int_0^1 e^{-x^2}\,\mathrm{d}x$ à $10^{-3}$ près.
+
+1. À partir de $e^u = 1 + u + \frac{u^2}{2} + \frac{u^3}{6} + \frac{u^4}{24} + R_4(u)$, avec $u = -x^2$, écrire un polynôme qui approche $e^{-x^2}$.
+2. Pour $u \le 0$, montrer avec le reste de Lagrange que $\lvert R_4(u)\rvert \le \frac{\lvert u\rvert^5}{120}$.
+3. Intégrer le polynôme sur $[0 \,; 1]$ et majorer l'erreur. La précision est-elle atteinte ?
+
+**Solution**
+
+1. **Substitution.**
+
+   $$e^{-x^2} \approx 1 - x^2 + \frac{x^4}{2} - \frac{x^6}{6} + \frac{x^8}{24}$$
+
+2. **Reste de Lagrange.** $R_4(u) = \frac{e^{c}}{5!}\,u^5$ avec $c$ entre $u$ et 0, donc $c \le 0$ et $e^c \le 1$.
+
+3. **Intégration terme à terme.**
+
+   $$\int_0^1 \left(1 - x^2 + \frac{x^4}{2} - \frac{x^6}{6} + \frac{x^8}{24}\right)\mathrm{d}x = 1 - \frac{1}{3} + \frac{1}{10} - \frac{1}{42} + \frac{1}{216} \approx 0{,}747\,49$$
+
+   L'erreur est au plus :
+
+   $$\int_0^1 \frac{x^{10}}{120}\,\mathrm{d}x = \frac{1}{1\,320} \approx 0{,}000\,76$$
+
+   C'est sous $10^{-3}$. La valeur exacte est $0{,}746\,82$.
+
+::: demonstration
+
+**Données.** $I = \displaystyle\int_0^1 e^{-x^2}\,\mathrm{d}x$ ; $e^u = \sum_{k=0}^{4} \frac{u^k}{k!} + R_4(u)$ ; précision voulue $10^{-3}$.
+
+**On cherche.** Une valeur approchée de $I$ et un majorant de l'erreur.
+
+**Raisonnement.** Démonstration directe : développement de l'exponentielle, reste de Lagrange, puis intégration d'une inégalité.
+
+**Étape 1.** On remplace $u$ par $-x^2$ : $u^2 = x^4$, $u^3 = -x^6$, $u^4 = x^8$, d'où le polynôme $Q(x) = 1 - x^2 + \frac{x^4}{2} - \frac{x^6}{6} + \frac{x^8}{24}$ et $e^{-x^2} = Q(x) + R_4(-x^2)$.
+
+**Étape 2.** Le reste de Lagrange de l'exponentielle à l'ordre 4 s'écrit $R_4(u) = \frac{e^{c}}{5!}\,u^5$, avec $c$ entre $u$ et 0. Si $u \le 0$, alors $c \le 0$ et $0 < e^c \le 1$ ; avec $5! = 120$, on obtient $\lvert R_4(u)\rvert \le \frac{\lvert u\rvert^5}{120}$. Pour $u = -x^2$, cela donne $\lvert R_4(-x^2)\rvert \le \frac{x^{10}}{120}$.
+
+**Étape 3.** Une primitive de $x^{2k}$ est $\frac{x^{2k+1}}{2k+1}$ ; par linéarité :
+
+$$\int_0^1 Q(x)\,\mathrm{d}x = 1 - \frac{1}{3} + \frac{1}{10} - \frac{1}{42} + \frac{1}{216} \approx 0{,}747\,487$$
+
+**Étape 4.** On intègre l'inégalité de l'étape 2 sur $[0 \,; 1]$ :
+
+$$\left\lvert I - \int_0^1 Q(x)\,\mathrm{d}x\right\rvert \le \int_0^1 \frac{x^{10}}{120}\,\mathrm{d}x = \frac{1}{11 \times 120} = \frac{1}{1\,320}$$
+
+Or $\frac{1}{1\,320} \approx 0{,}000\,76 < 10^{-3}$.
+
+**Conclusion.** $I \approx 0{,}7475$ à moins de $0{,}000\,76$ près ; la précision de $10^{-3}$ est garantie (la valeur exacte est $0{,}746\,82$).
+
+:::
+
+```python run
+from math import erf, factorial, pi, sqrt
+
+ORDER = 4  # dernier terme du développement de exp
+TOLERANCE = 1e-3
+
+series_integral = sum((-1)**k / ((2 * k + 1) * factorial(k)) for k in range(ORDER + 1))
+error_bound = 1 / ((2 * ORDER + 3) * factorial(ORDER + 1))
+exact = sqrt(pi) / 2 * erf(1)
+
+print(f"intégrale du polynôme : {series_integral:.6f}")
+print(f"majorant de l'erreur : {error_bound:.6f} (tolérance {TOLERANCE})")
+print(f"valeur exacte : {exact:.6f} ; écart réel {series_integral - exact:.6f}")
+```
+
+![La courbe y = e^(−x²) et le polynôme 1 − x² + x⁴/2 − x⁶/6 + x⁸/24 pour x positif ; de 0 à 1, l'aire bleue vaut 0,7468 sous la courbe et 0,7475 sous le polynôme](img/tay-gauss.svg)
+
+**Sur le graphe.**
+
+- **Aire bleue.** C'est $I$, l'aire sous $e^{-x^2}$ entre 0 et 1 : environ 0,7468.
+- **Tirets orange.** Sur $[0 \,; 1]$, le polynôme suit la courbe d'assez près pour que les aires diffèrent de 0,0007.
+- **Après $x = 1{,}2$.** Le polynôme remonte alors que la courbe descend : le développement ne vaut que près de 0.
+- **Interprétation.** Le reste de Lagrange transforme « environ » en « à 0,000 76 près » : c'est ce que demande un calcul de tolérance.
+
+## Exercice 6 — Tolérance de corde d'un parcours d'outil
+
+**Difficulté : 4/5**
 
 **Énoncé.** Un logiciel de FAO transforme le contour d'une pièce en suite de segments (des déplacements G1) que la commande numérique exécute.
 
@@ -590,6 +804,114 @@ for tolerance in (0.01, 0.001):
 
 **Décision : on règle la FAO avec une tolérance de corde de 0,01 mm, soit des segments d'au plus 2 mm et 40 segments par quart de cercle de rayon 50. Pour une finition à 0,001 mm, on passe à 125 segments ; la formule $L = \sqrt{8Re}$, tirée de Taylor, suffit pour régler le logiciel.**
 
+## Exercice 7 — Accélération du piston d'un compresseur (exercice pivot : dimensionner un axe)
+
+**Difficulté : 5/5**
+
+Un compresseur d'atelier est entraîné par un système bielle-manivelle : manivelle $OA$ de rayon $r = 40$ mm, bielle $AB$ de longueur $l = 160$ mm, rotation à 3 000 tr/min. On note $\theta$ l'angle de la manivelle, $x = OB$ la position du piston et $\lambda = \frac{r}{l} = 0{,}25$.
+
+![Système bielle-manivelle : manivelle OA de rayon r = 40 mm tournant à 3 000 tr/min autour de O, bielle AB de longueur l = 160 mm, piston B qui coulisse sur l'axe ; θ angle de la manivelle, x = OB position du piston ; H projeté de A sur l'axe](img/tay-bielle.svg)
+
+1. Avec le triangle rectangle $AHB$, montrer que $x(\theta) = r\cos\theta + \sqrt{l^2 - r^2\sin^2\theta}$.
+2. Avec $\sqrt{1 - u} \approx 1 - \frac{u}{2}$, puis $\sin^2\theta = \frac{1 - \cos 2\theta}{2}$, montrer que
+
+   $$x(\theta) \approx l - \frac{r\lambda}{4} + r\left(\cos\theta + \frac{\lambda}{4}\cos 2\theta\right)$$
+
+3. Majorer l'erreur de cette approximation avec le reste de Lagrange.
+4. Avec $\theta = \omega t$, en déduire l'accélération du piston. Calculer sa valeur au point mort haut ($\theta = 0$) et au point mort bas ($\theta = 180°$). Le piston pèse 0,3 kg : quel effort d'inertie l'axe de piston doit-il supporter ?
+
+**Rappel.** Les formules de duplication donnent $\cos 2\theta = 1 - 2\sin^2\theta$, donc $\sin^2\theta = \frac{1 - \cos 2\theta}{2}$ (voir le cours [Formules d'addition](../fil-3-trigonometrie/formules-addition.md)). La dérivée de $\cos(k\,\omega t)$ par rapport à $t$ est $-k\,\omega\sin(k\,\omega t)$ (voir le cours [Dérivation](derivation-vitesse.md)).
+
+**Solution**
+
+1. **Pythagore.** $OH = r\cos\theta$, $AH = r\sin\theta$ et $HB = \sqrt{l^2 - r^2\sin^2\theta}$ ; $x = OH + HB$.
+
+2. **Développement.** $\sqrt{l^2 - r^2\sin^2\theta} = l\sqrt{1 - u}$ avec $u = \lambda^2\sin^2\theta \le 0{,}0625$ :
+
+   $$l\sqrt{1 - u} \approx l - \frac{l\,\lambda^2\sin^2\theta}{2} = l - \frac{r\lambda}{2}\sin^2\theta = l - \frac{r\lambda}{4} + \frac{r\lambda}{4}\cos 2\theta$$
+
+3. **Erreur.** Le reste vaut $l \times \frac{u^2}{8\,(1 - c)^{3/2}}$ avec $0 \le c \le u$ ; au plus :
+
+   $$160 \times \frac{0{,}0625^2}{8 \times 0{,}9375^{3/2}} \approx 0{,}086 \text{ mm}$$
+
+4. **Accélération.** En dérivant deux fois, $a(\theta) = -r\omega^2\left(\cos\theta + \lambda\cos 2\theta\right)$, avec $\omega = 100\pi \approx 314{,}2$ rad/s. Au point mort haut, $\lvert a\rvert = r\omega^2(1 + \lambda) \approx 4\,935$ m/s² ; au point mort bas, $r\omega^2(1 - \lambda) \approx 2\,961$ m/s². L'effort d'inertie maximal vaut $0{,}3 \times 4\,935 \approx 1\,480$ N.
+
+::: demonstration
+
+**Données.** $r = 40$ mm, $l = 160$ mm, $\lambda = 0{,}25$ ; $N = 3\,000$ tr/min ; masse du piston $m = 0{,}3$ kg ; $\theta = \omega t$.
+
+**On cherche.** $x(\theta)$, son approximation, un majorant de l'erreur, puis l'accélération aux points morts et l'effort d'inertie maximal.
+
+**Raisonnement.** Démonstration directe : Pythagore, développement de $\sqrt{1 - u}$ avec reste de Lagrange, formule de duplication, puis dérivation deux fois.
+
+**Étape 1.** $H$ est le projeté de $A$ sur l'axe ; dans le triangle $OHA$, $OH = r\cos\theta$ et $AH = r\sin\theta$. Le triangle $AHB$ est rectangle en $H$, donc $HB^2 = l^2 - r^2\sin^2\theta$, et $x = OH + HB = r\cos\theta + \sqrt{l^2 - r^2\sin^2\theta}$.
+
+**Étape 2.** On factorise $l^2$ sous la racine : $\sqrt{l^2 - r^2\sin^2\theta} = l\sqrt{1 - u}$, avec $u = \lambda^2\sin^2\theta$, compris entre 0 et $0{,}0625$. Le développement à l'ordre 1 et $l\,\lambda^2 = r\lambda$ donnent :
+
+$$l\sqrt{1 - u} \approx l - \frac{r\lambda}{2}\sin^2\theta$$
+
+On remplace $\sin^2\theta$ par $\frac{1 - \cos 2\theta}{2}$ et l'on ajoute $r\cos\theta$ :
+
+$$x(\theta) \approx l - \frac{r\lambda}{4} + r\left(\cos\theta + \frac{\lambda}{4}\cos 2\theta\right)$$
+
+**Étape 3.** Pour $h(u) = \sqrt{1 - u}$, $h''(u) = -\frac{1}{4}(1 - u)^{-3/2}$. Le reste de Lagrange d'ordre 1 vaut $\frac{h''(c)}{2}\,u^2$, avec $c$ entre 0 et $u$ ; sa valeur absolue est au plus $\frac{u^2}{8\,(1 - u)^{3/2}}$, car $(1 - c)^{-3/2}$ croît avec $c$. Avec $u \le 0{,}0625$ et le facteur $l = 160$ :
+
+$$\lvert\text{erreur}\rvert \le 160 \times \frac{0{,}0625^2}{8 \times 0{,}9375^{3/2}} \approx 0{,}086$$
+
+**Étape 4.** Avec $\theta = \omega t$, on dérive deux fois par rapport à $t$ ; la constante disparaît, $\cos(\omega t)$ donne $-\omega^2\cos(\omega t)$ et $\cos(2\omega t)$ donne $-4\omega^2\cos(2\omega t)$ :
+
+$$a = -r\omega^2\left(\cos\theta + \lambda\cos 2\theta\right)$$
+
+**Étape 5.** $\omega = \frac{2\pi \times 3\,000}{60} = 100\pi$ rad/s et $r\omega^2 = 0{,}04 \times 10\,000\,\pi^2 \approx 3\,948$ m/s². En $\theta = 0$, $\cos 0 + \lambda\cos 0 = 1{,}25$ ; en $\theta = 180°$, $\cos\pi + \lambda\cos 2\pi = -0{,}75$. D'où $\lvert a\rvert \approx 4\,935$ puis $2\,961$ m/s².
+
+**Étape 6.** L'effort d'inertie vaut $m\,\lvert a\rvert$, maximal au point mort haut : $0{,}3 \times 4\,935 \approx 1\,480$ N.
+
+**Conclusion.** $x(\theta) \approx l - \frac{r\lambda}{4} + r\left(\cos\theta + \frac{\lambda}{4}\cos 2\theta\right)$ à 0,086 mm près ; l'accélération vaut environ 4 935 m/s² au point mort haut et 2 961 m/s² au point mort bas ; l'axe de piston doit supporter 1 480 N d'effort d'inertie.
+
+:::
+
+```python run
+from math import cos, pi, sin, sqrt
+
+CRANK = 0.040  # m
+ROD = 0.160  # m
+SPEED_RPM = 3000  # tr/min
+PISTON_MASS = 0.3  # kg
+SAMPLES = 3600
+
+ratio = CRANK / ROD
+omega = 2 * pi * SPEED_RPM / 60
+
+
+def exact_position(angle):
+    return CRANK * cos(angle) + sqrt(ROD**2 - (CRANK * sin(angle))**2)
+
+
+def approx_position(angle):
+    return ROD - CRANK * ratio / 4 + CRANK * (cos(angle) + ratio / 4 * cos(2 * angle))
+
+
+angles = [2 * pi * i / SAMPLES for i in range(SAMPLES + 1)]
+max_error = max(abs(exact_position(a) - approx_position(a)) for a in angles)
+step = 1e-4  # rad, pour la dérivée seconde numérique
+second_derivative = (exact_position(step) - 2 * exact_position(0) + exact_position(-step)) / step**2
+
+print(f"erreur maximale : {1000 * max_error:.3f} mm (majorant 0,086 mm)")
+print(f"a(0) exacte ≈ {abs(second_derivative) * omega**2:.0f} m/s² ; formule {CRANK * omega**2 * (1 + ratio):.0f} m/s²")
+print(f"a(180°) ≈ {CRANK * omega**2 * (1 - ratio):.0f} m/s² ; effort maximal {PISTON_MASS * CRANK * omega**2 * (1 + ratio):.0f} N")
+```
+
+![L'accélération du piston a(θ) = r ω² (cos θ + λ cos 2θ), en km/s², pour θ de 0 à 360° avec r = 40 mm, ω = 100π rad/s et l = 160 mm : 4,93 en 0° et −2,96 en 180° ; en tirets, r ω² cos θ pour une bielle infinie](img/tay-bielle-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** L'accélération avec la bielle réelle : un pic étroit de 4,93 km/s² au point mort haut, un creux aplati de 2,96 km/s² au point mort bas.
+- **Tirets gris.** La sinusoïde $r\omega^2\cos\theta$ d'une bielle infiniment longue : 3,95 km/s² des deux côtés.
+- **Écart.** Le terme $\lambda\cos 2\theta$, apporté par le développement, ajoute 25 % en haut et retire 25 % en bas.
+- **Interprétation.** Dimensionner l'axe avec la sinusoïde seule sous-estimerait l'effort de 20 % ($3\,948$ contre $4\,935$ m/s²).
+
+**Décision : dimensionner l'axe de piston pour 1 480 N d'effort d'inertie au point mort haut, et non pour les 1 184 N que donnerait une bielle infinie.**
+
 # Ce qu'il faut retenir
 
 - Le polynôme de Taylor recopie les dérivées de $f$ en $a$ :
@@ -609,12 +931,14 @@ for tolerance in (0.01, 0.001):
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Approcher une fonction près de $a$ | $P_n(x) = \sum \frac{f^{(k)}(a)}{k!}(x-a)^k$ | Exemple travaillé |
-| Garantir une précision | reste de Lagrange $M\frac{\lvert x-a\rvert^{n+1}}{(n+1)!}$ | Exemple, exercice 1 |
-| Choisir le point de développement | là où la fonction est connue ($\sqrt{100}$) | Exercice 1 |
-| Choisir le nombre de termes | borne sous la tolérance | Exercice 2 |
-| Régler une tolérance de corde | $e \approx \frac{L^2}{8R}$, $L = \sqrt{8Re}$ | Exercice 3 |
-| Intégrer une fonction sans primitive | intégrer le développement terme à terme | Le lien dans le fil rouge |
+| Approcher une fonction près de $a$ | $P_n(x) = \sum \frac{f^{(k)}(a)}{k!}(x-a)^k$ | Exemple travaillé, exercice 1 |
+| Garantir une précision | reste de Lagrange $M\frac{\lvert x-a\rvert^{n+1}}{(n+1)!}$ | Exemple, exercices 2 et 5 |
+| Choisir le point de développement | là où la fonction est connue ($\sqrt{100}$) | Exercice 2 |
+| Choisir le nombre de termes | borne sous la tolérance | Exercice 3 |
+| Comparer une grandeur et son logarithme | $\ln(1 + \varepsilon) \approx \varepsilon - \frac{\varepsilon^2}{2}$ | Exercice 4 |
+| Intégrer une fonction sans primitive | intégrer le développement terme à terme, puis le reste | Exercice 5 |
+| Régler une tolérance de corde | $e \approx \frac{L^2}{8R}$, $L = \sqrt{8Re}$ | Exercice 6 |
+| Simplifier une racine de mécanisme | $\sqrt{1 - u} \approx 1 - \frac{u}{2}$ ; bielle-manivelle : $a \approx -r\omega^2(\cos\theta + \lambda\cos 2\theta)$ | Exercice 7 |
 
 # Ressources et liens
 
