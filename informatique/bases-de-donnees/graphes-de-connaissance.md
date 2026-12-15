@@ -1,4 +1,5 @@
 ---
+id: Timmy-INF-BDD-GCON-001
 titre: Graphes de connaissance : ontologie, triplets RDF et inférence
 niveau: avance
 classe: BAC+3

@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-ALG-ABOU-001
 titre: Algorithmique et boucles : faire répéter la machine
 niveau: debutant
 classe: Seconde

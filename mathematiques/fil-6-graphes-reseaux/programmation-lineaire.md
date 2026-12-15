@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-GRA-PLIN-001
 titre: Programmation linéaire : le meilleur plan de production sous contraintes
 niveau: avance
 classe: BAC+2

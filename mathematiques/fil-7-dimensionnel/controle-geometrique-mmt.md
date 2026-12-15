@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-DIM-CGEO-001
 titre: Contrôler une tolérance géométrique sur MMT : références, zone et verdict
 niveau: avance
 classe: BAC+2

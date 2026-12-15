@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-DIM-DCON-001
 titre: Décider de la conformité et qualifier le moyen de mesure
 niveau: avance
 classe: BAC+2

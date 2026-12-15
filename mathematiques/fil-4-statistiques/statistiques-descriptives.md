@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-STA-SDES-001
 titre: Statistiques descriptives : moyenne, médiane, quartiles
 niveau: debutant
 classe: 3ème

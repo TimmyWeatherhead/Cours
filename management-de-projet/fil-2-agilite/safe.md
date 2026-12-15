@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-AGI-SAFE-001
 titre: SAFe : faire collaborer six équipes agiles sur un même produit
 niveau: avance
 classe: BAC+3

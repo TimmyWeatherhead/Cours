@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-ALG-PINT-001
 titre: Polynômes d'interpolation et d'ajustement : faire passer une courbe par des mesures
 niveau: avance
 classe: BAC+1

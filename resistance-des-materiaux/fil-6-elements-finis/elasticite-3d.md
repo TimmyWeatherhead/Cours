@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-ELF-E3D-001
 titre: Élasticité en trois dimensions
 niveau: expert
 classe: BAC+4

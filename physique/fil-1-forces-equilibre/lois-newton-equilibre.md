@@ -1,4 +1,5 @@
 ---
+id: Timmy-PHY-FOR-LNEW-001
 titre: Lois de Newton et équilibre d'un solide
 niveau: intermediaire
 classe: Première

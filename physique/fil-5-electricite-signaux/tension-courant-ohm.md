@@ -1,4 +1,5 @@
 ---
+id: Timmy-PHY-ELE-TCOU-001
 titre: Loi d'Ohm, puissance et énergie électriques
 niveau: debutant
 classe: Seconde

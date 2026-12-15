@@ -1,4 +1,5 @@
 ---
+id: Timmy-PHY-ELE-SSIN-001
 titre: Signaux sinusoïdaux et courant alternatif
 niveau: intermediaire
 classe: Terminale

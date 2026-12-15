@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-PRE-CVIE-001
 titre: Cycle de vie d'un projet : les phases avant les méthodes
 niveau: debutant
 classe: BAC+1

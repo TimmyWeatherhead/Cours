@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-LIN-CINT-001
 titre: Calcul intégral (F211)
 niveau: avance
 classe: BAC+1

@@ -1,4 +1,5 @@
 ---
+id: Timmy-INF-DPA-DPAT-001
 titre: "Patrons de conception : les patrons comportementaux"
 niveau: intermediaire
 classe: BAC+2

@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-PRE-WCHE-001
 titre: Waterfall et chemin critique : séquencer quand tout se tient
 niveau: intermediaire
 classe: BAC+1

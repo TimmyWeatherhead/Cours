@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-PRE-PMBO-001
 titre: PMBOK : la boîte à outils complète du chef de projet
 niveau: avance
 classe: BAC+2

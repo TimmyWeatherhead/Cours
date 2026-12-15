@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-AGI-SCRU-001
 titre: Scrum : livrer un incrément toutes les deux semaines
 niveau: intermediaire
 classe: BAC+2

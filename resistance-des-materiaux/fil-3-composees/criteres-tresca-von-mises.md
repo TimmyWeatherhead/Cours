@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-CMP-CTRE-001
 titre: "Critères de limite élastique : Tresca et von Mises"
 niveau: avance
 classe: BAC+3

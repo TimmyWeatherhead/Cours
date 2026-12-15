@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-GRA-GPAR-001
 titre: Parcourir un graphe en largeur et en profondeur
 niveau: intermediaire
 classe: Terminale

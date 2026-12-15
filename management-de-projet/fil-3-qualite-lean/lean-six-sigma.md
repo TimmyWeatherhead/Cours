@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-QLE-LSIX-001
 titre: Lean Six Sigma : éliminer les défauts d'un processus avec la démarche DMAIC
 niveau: intermediaire
 classe: BAC+2

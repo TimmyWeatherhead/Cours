@@ -1,4 +1,5 @@
 ---
+id: Timmy-PHY-MVT-DSOL-001
 titre: Dynamique du solide (F313)
 niveau: avance
 classe: BAC+1

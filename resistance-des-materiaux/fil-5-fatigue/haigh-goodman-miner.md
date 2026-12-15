@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-FAT-HGOO-001
 titre: Contrainte moyenne et cumul du dommage, Haigh, Goodman, Miner
 niveau: expert
 classe: BAC+4

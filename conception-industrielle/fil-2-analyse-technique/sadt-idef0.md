@@ -1,4 +1,5 @@
 ---
+id: Timmy-IND-ATE-SIDE-001
 titre: SADT et IDEF0 : modéliser les activités
 niveau: intermediaire
 classe: BAC+2

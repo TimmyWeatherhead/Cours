@@ -1,4 +1,5 @@
 ---
+id: Timmy-INF-ABE-DCAS-001
 titre: "Décrire un cas d'utilisation : scénarios, règles de gestion et tests d'acceptation"
 niveau: debutant
 classe: BAC+1

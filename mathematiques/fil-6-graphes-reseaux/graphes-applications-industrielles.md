@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-GRA-GAPP-001
 titre: Arbres couvrants, coloration, couplages : les graphes au service de l'usine
 niveau: avance
 classe: BAC+2

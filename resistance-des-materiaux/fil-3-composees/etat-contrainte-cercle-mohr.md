@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-CMP-ECON-001
 titre: État de contrainte plan et cercle de Mohr
 niveau: avance
 classe: BAC+3

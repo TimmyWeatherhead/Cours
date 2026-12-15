@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-STA-PCON-001
 titre: Probabilités conditionnelles et loi binomiale
 niveau: intermediaire
 classe: Première

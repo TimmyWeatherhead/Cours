@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-TRI-PRAC-001
 titre: Polynômes et racines complexes : factoriser par z − a
 niveau: intermediaire
 classe: Terminale

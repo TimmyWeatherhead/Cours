@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-PRE-PRIN-001
 titre: PRINCE2 : gouverner un projet par étapes et par tolérances
 niveau: intermediaire
 classe: BAC+2

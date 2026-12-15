@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-PIL-OKR-001
 titre: OKR : relier les projets à la stratégie
 niveau: avance
 classe: BAC+3

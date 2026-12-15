@@ -1,4 +1,5 @@
 ---
+id: Timmy-IND-ATE-AMDE-001
 titre: Des fonctions techniques à l'AMDEC
 niveau: avance
 classe: BAC+3

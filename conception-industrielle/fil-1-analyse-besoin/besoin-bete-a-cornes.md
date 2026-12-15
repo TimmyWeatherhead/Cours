@@ -1,4 +1,5 @@
 ---
+id: Timmy-IND-ABE-BBET-001
 titre: Le besoin et sa validation : la bête à cornes
 niveau: intermediaire
 classe: BAC+1

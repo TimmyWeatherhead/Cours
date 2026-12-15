@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-DIM-IGUM-001
 titre: L'incertitude de mesure : le GUM et le budget d'incertitude
 niveau: avance
 classe: BAC+2

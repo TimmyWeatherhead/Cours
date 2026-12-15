@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-STA-FIAB-001
 titre: Fiabilité : R(t), MTBF et la courbe en baignoire
 niveau: avance
 classe: BAC+2

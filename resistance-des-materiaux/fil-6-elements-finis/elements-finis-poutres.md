@@ -1,4 +1,5 @@
 ---
+id: Timmy-RDM-ELF-EFIN-003
 titre: Éléments finis de poutre, fonctions d'Hermite et matrice de rigidité
 niveau: expert
 classe: BAC+4

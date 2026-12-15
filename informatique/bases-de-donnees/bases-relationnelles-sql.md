@@ -1,4 +1,5 @@
 ---
+id: Timmy-INF-BDD-BREL-001
 titre: Bases relationnelles et SQL : tables, clés et jointures
 niveau: debutant
 classe: Terminale

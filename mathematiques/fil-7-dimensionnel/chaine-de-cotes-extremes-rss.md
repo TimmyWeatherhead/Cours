@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-DIM-CCOT-001
 titre: Chaînes de cotes : le pire cas et la méthode statistique RSS
 niveau: intermediaire
 classe: Terminale

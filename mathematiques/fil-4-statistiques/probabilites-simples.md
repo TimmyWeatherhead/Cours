@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-STA-PSIM-001
 titre: Probabilités simples : quantifier le hasard d'un lot
 niveau: debutant
 classe: 3ème

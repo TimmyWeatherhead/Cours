@@ -1,4 +1,5 @@
 ---
+id: Timmy-MGT-PRE-SGAT-001
 titre: Stage-Gate : décider go, kill ou recycle aux portes du développement produit
 niveau: intermediaire
 classe: BAC+2

@@ -1,4 +1,5 @@
 ---
+id: Timmy-MAT-LIN-INTE-001
 titre: Intégrales : de la vitesse à la distance, de la puissance à l'énergie
 niveau: intermediaire
 classe: Terminale
