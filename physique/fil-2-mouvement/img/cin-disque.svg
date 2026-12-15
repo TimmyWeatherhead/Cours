@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : disque de 230 mm tournant à 6600 tr/min, soit ω ≈ 691 rad/s ; la vitesse d&#x27;un point du bord, perpendiculaire au rayon, vaut ≈ 79,5 m/s, sous la limite de 80 m/s ; au diamètre 180 mm, ≈ 62,2 m/s</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : la vitesse au bord du disque</text>
+<circle cx="280.0" cy="225.0" r="140.0" fill="#6b7280" fill-opacity="0.12" stroke="#6b7280" stroke-width="3"/>
+<circle cx="280.0" cy="225.0" r="109.6" fill="none" fill-opacity="1" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="280.0" cy="225.0" r="5" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="247.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">axe</text>
+<line x1="280.0" y1="225.0" x2="280.0" y2="85.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+<circle cx="280.0" cy="85.0" r="6" fill="#2563eb"/>
+<circle cx="280.0" cy="115.4" r="6" fill="#7c3aed"/>
+<line x1="280.0" y1="85.0" x2="439.0" y2="85.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="280.0" y1="115.4" x2="404.4" y2="115.4" stroke="#7c3aed" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="449.0" y="90.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">79,5 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="414.4" y="120.4" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">62,2 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="230.0" font-size="12" fill="#6b7280" text-anchor="end" font-weight="bold">Ø 230 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="268.0" y="195.0" font-size="12" fill="#6b7280" text-anchor="end" font-weight="bold">Ø 180 mm (usé)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="130.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">N = 6600 tr/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="154.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">ω ≈ 691 rad/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="190.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">limite inscrite : 80 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="226.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">neuf : 79,5 m/s, autorisé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="250.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">usé : 62,2 m/s</text>
+</svg>
