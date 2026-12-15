@@ -240,7 +240,72 @@ $$R + P_y = 0 \quad \Rightarrow \quad R = -P_y \approx 460{,}9 \text{ N}$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Deux élingues inclinées
+## Exercice 1 — Une caisse posée sur l'établi
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une caisse de 40 kg est posée sur un établi, immobile. On prend $g = 9{,}81$ N/kg.
+
+1. Calculer le poids de la caisse.
+2. Quelle force l'établi exerce-t-il sur la caisse ? Justifier avec la première loi.
+3. Quelle force la caisse exerce-t-elle sur l'établi ? Justifier avec la troisième loi.
+
+**Solution**
+
+1. **Poids.** $P = 40 \times 9{,}81 = 392{,}4$ N, vertical, vers le bas.
+2. **Établi sur caisse.** La caisse est immobile : d'après la première loi, les forces qu'elle reçoit se compensent. L'établi la pousse donc avec $R = 392{,}4$ N vers le haut.
+3. **Caisse sur établi.** D'après le principe des actions réciproques, la caisse appuie sur l'établi avec 392,4 N vers le bas. Cette force s'exerce sur l'établi : elle ne compense pas $\vec{R}$, qui s'exerce sur la caisse.
+
+::: demonstration
+
+**Données.** $m = 40$ kg ; $g = 9{,}81$ N/kg ; caisse immobile.
+
+**On cherche.** $P$, la force de l'établi sur la caisse et la force de la caisse sur l'établi.
+
+**Raisonnement.** Démonstration directe : première loi pour la caisse, puis troisième loi pour le couple caisse et établi.
+
+**Étape 1, le poids.**
+
+$$P = m\,g = 40 \times 9{,}81 = 392{,}4 \text{ N}$$
+
+**Étape 2, la première loi.** La caisse reçoit deux forces verticales et reste immobile, donc $\vec{R} + \vec{P} = \vec{0}$, soit $R = P = 392{,}4$ N vers le haut.
+
+**Étape 3, la troisième loi.** On applique la relation des actions réciproques :
+
+$$\vec{F}_{\text{caisse/établi}} = -\,\vec{F}_{\text{établi/caisse}}$$
+
+Sa valeur est 392,4 N, vers le bas.
+
+**Conclusion.** L'établi pousse la caisse avec 392,4 N vers le haut ; la caisse appuie sur l'établi avec 392,4 N vers le bas.
+
+:::
+
+```python run
+MASS_KG = 40
+GRAVITY = 9.81           # N/kg
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+weight = MASS_KG * GRAVITY
+print(f"poids P = {fr(weight)} N vers le bas")
+print(f"établi sur caisse : {fr(weight)} N vers le haut")
+print(f"caisse sur établi : {fr(weight)} N vers le bas")
+```
+
+![Exercice 1 : vue éclatée d'une caisse de 40 kg posée sur un établi ; sur la caisse, le poids P = 392,4 N vers le bas et la réaction R = 392,4 N vers le haut se compensent ; sur l'établi, la caisse appuie avec 392,4 N vers le bas](img/nwt-caisse.svg)
+
+**Sur le schéma.**
+
+- **À gauche, la caisse isolée.** Le poids violet et la réaction verte ont la même longueur : ils se compensent.
+- **À droite, l'établi isolé.** La flèche rouge est la force de la caisse sur l'établi.
+- **Interprétation.** La flèche verte et la flèche rouge sont réciproques : elles sont dessinées sur deux objets différents, jamais sur le même schéma.
+
+## Exercice 2 — Deux élingues inclinées
+
+**Difficulté : 2/5**
 
 Une pièce de 12 kg est suspendue au crochet d'un pont roulant par deux élingues symétriques, qui font chacune un angle de 30° avec la verticale.
 
@@ -335,7 +400,9 @@ for angle in SLING_ANGLES:
 - **Au-delà.** La tension monte lentement jusqu'à 30°, puis de plus en plus vite : $T \approx 83{,}2$ N à 45°, $T \approx 117{,}7$ N à 60°.
 - **Interprétation.** Vers 90°, elle deviendrait infinie : deux élingues presque horizontales ne peuvent pas porter une charge.
 
-## Exercice 2 — Un vérin qui lance un chariot
+## Exercice 3 — Un vérin qui lance un chariot
+
+**Difficulté : 3/5**
 
 Un vérin pousse un chariot de 200 kg avec une force horizontale de 500 N. On néglige les frottements. Le chariot part de l'arrêt.
 
@@ -419,7 +486,152 @@ print(f"v(2 s) = {final_velocity:.1f} m/s ; d = {distance:.1f} m")
 - **Aire bleue.** C'est un triangle de base 2 s et de hauteur 5 m/s ; son aire vaut la moitié du produit, soit 5 m.
 - **Interprétation.** Cette aire est la distance parcourue ; cette lecture sera généralisée par les [intégrales](../../mathematiques/fil-1-linearite/integrales.md) en Terminale.
 
-## Exercice 3 — L'effort de coupe et la butée (exercice pivot : usinage)
+## Exercice 4 — Freiner un chariot
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un chariot de 250 kg roule en ligne droite à 2 m/s sur un sol horizontal. L'opérateur actionne le frein, qui exerce une force constante de 125 N, opposée au mouvement. Le poids et la réaction du sol se compensent ; on néglige les autres frottements.
+
+1. Calculer la variation de vitesse du chariot par seconde.
+2. Au bout de combien de temps le chariot s'arrête-t-il ?
+3. Quelle distance parcourt-il pendant le freinage ?
+
+**Solution**
+
+1. **Deuxième loi.** La seule force horizontale est le freinage, de sens opposé à la vitesse : $\Delta v / \Delta t = -125 / 250 = -0{,}5$ m/s². La vitesse perd 0,5 m/s chaque seconde.
+2. **Durée.** Il faut perdre 2 m/s : $\Delta t = 2 / 0{,}5 = 4$ s.
+3. **Distance.** La vitesse diminue régulièrement de 2 à 0 m/s ; sa moyenne vaut 1 m/s, d'où $d = 1 \times 4 = 4$ m.
+
+::: demonstration
+
+**Données.** $m = 250$ kg ; $v_0 = 2$ m/s ; force de freinage $F = 125$ N, opposée au mouvement.
+
+**On cherche.** $\Delta v / \Delta t$, la durée du freinage et la distance d'arrêt.
+
+**Raisonnement.** Démonstration directe : la deuxième loi, projetée sur l'axe du mouvement, donne la variation de vitesse ; la vitesse est alors une fonction affine du temps.
+
+**Étape 1, la deuxième loi.** On oriente l'axe dans le sens du mouvement ; la force de freinage vaut $-F$ sur cet axe :
+
+$$\frac{\Delta v}{\Delta t} = \frac{-F}{m} = \frac{-125}{250} = -0{,}5 \text{ m/s}^2$$
+
+**Étape 2, la durée.** La vitesse vaut $v(t) = 2 - 0{,}5\,t$. Elle s'annule quand $0{,}5\,t = 2$ :
+
+$$t = \frac{2}{0{,}5} = 4 \text{ s}$$
+
+**Étape 3, la distance.** C'est l'aire du triangle sous la droite $v(t)$, de base 4 s et de hauteur 2 m/s :
+
+$$d = \frac{1}{2} \times 4 \times 2 = 4 \text{ m}$$
+
+**Conclusion.** Le chariot perd 0,5 m/s par seconde, s'arrête en 4 s et parcourt 4 m.
+
+:::
+
+```python run
+MASS_KG = 250
+START_SPEED = 2          # m/s
+BRAKE_FORCE_N = 125
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+rate = -BRAKE_FORCE_N / MASS_KG
+stop_time = START_SPEED / -rate
+distance = START_SPEED * stop_time / 2
+print(f"Δv/Δt = {fr(rate)} m/s²")
+print(f"arrêt au bout de {fr(stop_time)} s")
+print(f"distance d'arrêt : {fr(distance)} m")
+```
+
+![Exercice 4 : vitesse du chariot pendant le freinage, v = 2 − 0,5 t ; droite qui descend de 2 m/s à t = 0 jusqu'à 0 à t = 4 s ; l'aire du triangle sous la droite vaut 4 m](img/nwt-freinage.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** Elle a pour équation $v = 2 - 0{,}5\,t$ : sa pente négative est la variation de vitesse par seconde.
+- **Point rouge.** Le chariot s'arrête à $t = 4$ s.
+- **Aire bleue.** Le triangle de base 4 s et de hauteur 2 m/s a une aire de 4 m, la distance d'arrêt.
+- **Interprétation.** Avec deux fois plus de masse, la pente serait deux fois plus faible et la distance d'arrêt doublerait.
+
+## Exercice 5 — Une charge tenue par un câble et une barre
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une charge de 80 kg est suspendue au bout d'une barre horizontale fixée au mur. Un câble relie ce bout de barre au mur, plus haut, et fait un angle de 35° avec l'horizontale. On étudie le point d'attache, en équilibre sous trois forces : la charge (son poids), la tension $T$ du câble, dirigée vers le mur et vers le haut, et la poussée $N$ de la barre, horizontale, qui écarte le point du mur. Le câble supporte au plus 1 500 N.
+
+1. Écrire l'équilibre sur l'axe vertical et calculer $T$.
+2. Écrire l'équilibre sur l'axe horizontal et calculer $N$.
+3. Pour gagner de la hauteur, on voudrait fixer le câble plus bas, à 25° de l'horizontale. Est-ce possible ? Quel angle minimal faut-il garder ?
+
+**Solution**
+
+1. **Vertical.** $P = 80 \times 9{,}81 = 784{,}8$ N. Seule la tension a une composante verticale vers le haut : $T \sin 35° = P$, d'où $T \approx 1\,368{,}3$ N.
+2. **Horizontal.** La poussée de la barre compense la composante horizontale de la tension : $N = T \cos 35° \approx 1\,120{,}8$ N.
+3. **Angle.** À 25°, $T = 784{,}8 / \sin 25° \approx 1\,857{,}0$ N, au-delà des 1 500 N : c'est impossible. Il faut $\sin \theta \geq 784{,}8 / 1\,500$, soit $\theta \geq 31{,}5°$ environ.
+
+::: demonstration
+
+**Données.** $m = 80$ kg ; $g = 9{,}81$ N/kg ; câble à $\theta = 35°$ de l'horizontale ; limite du câble 1 500 N.
+
+**On cherche.** $T$, $N$, puis l'angle minimal du câble.
+
+**Raisonnement.** Démonstration directe : le point d'attache est en équilibre, donc la somme des forces est nulle sur chacun des deux axes.
+
+**Étape 1, les coordonnées.** Avec $x$ horizontal, dirigé du mur vers le bout de la barre, et $y$ vers le haut :
+
+$$\vec{T} \begin{pmatrix} -T\cos\theta \\ T\sin\theta \end{pmatrix} \qquad \vec{N} \begin{pmatrix} N \\ 0 \end{pmatrix} \qquad \vec{P} \begin{pmatrix} 0 \\ -P \end{pmatrix}$$
+
+**Étape 2, l'axe vertical.** La somme des ordonnées est nulle, $T\sin\theta - P = 0$. On isole $T$ :
+
+$$T = \frac{P}{\sin\theta} = \frac{784{,}8}{\sin 35°} \approx 1\,368{,}3 \text{ N}$$
+
+**Étape 3, l'axe horizontal.** La somme des abscisses est nulle, $N - T\cos\theta = 0$, d'où :
+
+$$N = T\cos\theta \approx 1\,368{,}3 \times 0{,}8192 \approx 1\,120{,}8 \text{ N}$$
+
+**Étape 4, l'angle minimal.** La tension ne doit pas dépasser 1 500 N. Comme $T = P / \sin\theta$, cela impose :
+
+$$\sin\theta \geq \frac{784{,}8}{1\,500} \approx 0{,}5232 \qquad \theta \geq 31{,}5°$$
+
+**Conclusion.** À 35°, le câble porte environ 1 368,3 N et la barre pousse avec 1 120,8 N ; on ne peut pas descendre sous 31,5° environ.
+
+:::
+
+```python run
+from math import asin, cos, degrees, radians, sin
+
+MASS_KG = 80
+GRAVITY = 9.81           # N/kg
+CABLE_ANGLE_DEG = 35
+LOWER_ANGLE_DEG = 25
+CABLE_LIMIT_N = 1500
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+weight = MASS_KG * GRAVITY
+tension = weight / sin(radians(CABLE_ANGLE_DEG))
+push = tension * cos(radians(CABLE_ANGLE_DEG))
+print(f"P = {fr(weight)} N")
+print(f"T = {fr(tension)} N, N = {fr(push)} N")
+print(f"à {LOWER_ANGLE_DEG}° : T = {fr(weight / sin(radians(LOWER_ANGLE_DEG)))} N")
+print(f"angle minimal : {fr(degrees(asin(weight / CABLE_LIMIT_N)))}°")
+```
+
+![Exercice 5 : charge de 80 kg au bout d'une barre horizontale fixée au mur, retenue par un câble à 35° de l'horizontale ; P = 784,8 N, tension T ≈ 1 368,3 N, poussée de la barre N ≈ 1 120,8 N ; le câble ne doit pas descendre sous 31,5°](img/nwt-potence.svg)
+
+**Sur le schéma.**
+
+- **Flèche orange.** La tension du câble, avec ses deux composantes en pointillés.
+- **Flèche bleue.** La poussée de la barre, aussi longue que la composante horizontale de $T$.
+- **Flèche violette.** Le poids, aussi long que la composante verticale de $T$.
+- **Interprétation.** Plus le câble est couché, plus sa composante verticale est faible pour une même tension : il doit tirer plus fort pour porter la même charge.
+
+## Exercice 6 — L'effort de coupe et la butée
+
+**Difficulté : 4/5**
 
 Une pièce de 8 kg est fraisée sur la table d'une fraiseuse. Une bride l'appuie sur la table avec 400 N.
 
@@ -506,6 +718,94 @@ print(f"table : R = {table_reaction:.1f} N vers le haut")
 - **Verticale.** La flèche verte de la table, $R \approx 678{,}5$ N, est aussi longue que les trois flèches vers le bas mises bout à bout : $400 + 200 + 78{,}48 = 678{,}48$ N.
 - **Interprétation.** Le poids est la plus petite des forces : ce sont les efforts de coupe et de bridage qui dimensionnent les appuis.
 
+## Exercice 7 — Régler le démarrage d'un vérin sur une rampe (exercice pivot : choisir la durée d'accélération)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un vérin électrique pousse un chariot de 120 kg le long d'une rampe inclinée de 15°, parallèlement à la rampe. Le chariot part de l'arrêt, atteint 0,6 m/s pendant une phase de démarrage de durée $t_a$ réglable, puis monte à vitesse constante. On néglige les frottements. Le vérin pousse au plus 350 N.
+
+![Exercice 7 : chariot de 120 kg poussé par un vérin parallèle à une rampe inclinée de 15° ; poids P = 1 177,2 N, réaction R perpendiculaire à la rampe, poussée F du vérin le long de la rampe ; vérin limité à 350 N](img/nwt-verin.svg)
+
+**Rappel.** [Le produit scalaire](../../mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md) donne la projection d'un vecteur sur un axe de vecteur unitaire $\vec{u}$ : $\vec{P} \cdot \vec{u} = P \cos(\vec{P}, \vec{u})$.
+
+**Rappel.** [La fonction inverse](../../mathematiques/fil-1-linearite/fonctions-reference-second-degre.md) $x \mapsto 1/x$ décroît sur $]0 \,; +\infty[$ : doubler $x$ divise le résultat par 2.
+
+1. Calculer la poussée nécessaire pendant la montée à vitesse constante, et la réaction de la rampe.
+2. Calculer la poussée nécessaire pendant un démarrage de 1,5 s. Le vérin convient-il ?
+3. Exprimer la poussée de démarrage en fonction de $t_a$, puis trouver la durée minimale de démarrage.
+
+**Solution**
+
+1. **Vitesse constante.** $P = 120 \times 9{,}81 = 1\,177{,}2$ N. Le long de la rampe, la poussée compense $P \sin 15° \approx 304{,}7$ N ; perpendiculairement, $R = P \cos 15° \approx 1\,137{,}1$ N.
+2. **Démarrage en 1,5 s.** $\Delta v / \Delta t = 0{,}6 / 1{,}5 = 0{,}4$ m/s². La deuxième loi donne $F = 304{,}7 + 120 \times 0{,}4 \approx 352{,}7$ N, au-dessus de 350 N : le vérin ne suffit pas.
+3. **Durée minimale.** $F(t_a) \approx 304{,}7 + 72 / t_a$. La condition $F \leq 350$ donne $t_a \geq 72 / 45{,}3 \approx 1{,}6$ s. Avec un réglage de 2 s, $F \approx 340{,}7$ N.
+
+**Décision : garder le vérin de 350 N et régler son démarrage sur 2 s, qui laisse environ 9,3 N de réserve.**
+
+::: demonstration
+
+**Données.** $m = 120$ kg ; $g = 9{,}81$ N/kg ; $\alpha = 15°$ ; vitesse finale 0,6 m/s ; vérin limité à 350 N.
+
+**On cherche.** La poussée à vitesse constante, la poussée de démarrage selon $t_a$ et la durée minimale.
+
+**Raisonnement.** Démonstration directe : on projette la deuxième loi sur l'axe $\vec{u}$ de la rampe, dirigé vers le haut de la pente, et sur l'axe perpendiculaire.
+
+**Étape 1, les projections du poids.** L'angle entre $\vec{P}$ et $\vec{u}$ vaut $90° + 15°$ :
+
+$$\vec{P} \cdot \vec{u} = P \cos 105° = -P \sin 15° \approx -304{,}7 \text{ N}$$
+
+Sur l'axe perpendiculaire, la réaction compense $P \cos 15° \approx 1\,137{,}1$ N.
+
+**Étape 2, la vitesse constante.** Les forces se compensent le long de la rampe : $F = P \sin 15° \approx 304{,}7$ N.
+
+**Étape 3, le démarrage.** Le long de la rampe, la deuxième loi s'écrit $F - P\sin\alpha = m\,\Delta v / \Delta t$, avec $\Delta v / \Delta t = 0{,}6 / t_a$ :
+
+$$F(t_a) = P\sin\alpha + \frac{m \times 0{,}6}{t_a} \approx 304{,}7 + \frac{72}{t_a}$$
+
+Pour $t_a = 1{,}5$ s, $F \approx 304{,}7 + 48 = 352{,}7$ N.
+
+**Étape 4, la durée minimale.** La fonction $t_a \mapsto 72 / t_a$ décroît : la condition $F \leq 350$ revient à $72 / t_a \leq 45{,}3$, soit :
+
+$$t_a \geq \frac{72}{45{,}3} \approx 1{,}6 \text{ s}$$
+
+**Conclusion.** Il faut au moins 1,6 s de démarrage ; à 2 s, la poussée vaut environ 340,7 N.
+
+:::
+
+```python run
+from math import cos, radians, sin
+
+MASS_KG = 120
+GRAVITY = 9.81           # N/kg
+SLOPE_DEG = 15
+FINAL_SPEED = 0.6        # m/s
+JACK_LIMIT_N = 350
+RAMP_TIMES_S = (1.5, 2)
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+weight = MASS_KG * GRAVITY
+along = weight * sin(radians(SLOPE_DEG))
+print(f"vitesse constante : F = {fr(along)} N, R = {fr(weight * cos(radians(SLOPE_DEG)))} N")
+for ramp_time in RAMP_TIMES_S:
+    push = along + MASS_KG * FINAL_SPEED / ramp_time
+    print(f"démarrage en {fr(ramp_time)} s : F = {fr(push)} N, réserve {fr(JACK_LIMIT_N - push)} N")
+print(f"durée minimale : {fr(MASS_KG * FINAL_SPEED / (JACK_LIMIT_N - along))} s")
+```
+
+![Exercice 7 : poussée de démarrage du vérin selon la durée d'accélération, F = 304,7 + 72 / ta ; la courbe descend vers 304,7 N ; elle passe à 352,7 N pour 1,5 s, au-dessus de la limite 350 N, et à 340,7 N pour 2 s ; la durée minimale est 1,6 s](img/nwt-verin-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** C'est la poussée de démarrage $F(t_a) \approx 304{,}7 + 72 / t_a$, une fonction inverse décalée.
+- **Tirets rouges.** La limite du vérin, 350 N ; la courbe la croise vers 1,6 s.
+- **Tirets gris.** La poussée à vitesse constante, 304,7 N, que la courbe approche sans l'atteindre.
+- **Points.** Le réglage de 1,5 s (rouge) dépasse la limite ; celui de 2 s (vert) reste en dessous.
+- **Interprétation.** Un démarrage plus doux coûte un peu de temps mais épargne le vérin : la pente fixe la plus grande part de l'effort.
+
 # Ce qu'il faut retenir
 
 - Deuxième loi : la somme des forces provoque une variation du vecteur vitesse de même sens ; l'équilibre est le cas où le vecteur vitesse ne varie pas.
@@ -524,9 +824,13 @@ print(f"table : R = {table_reaction:.1f} N vers le haut")
 | Calculer une variation de vitesse | $\Delta v / \Delta t = \sum F / m$ | Les formules |
 | Résoudre un équilibre dans le plan | $\sum F_x = 0$, $\sum F_y = 0$ | Les formules |
 | Étudier une pièce sur une pente | axes le long et perpendiculaire à la pente | Exemple travaillé |
-| Calculer la tension de deux élingues | $T = P / (2\cos\theta)$ | Exercice 1 |
-| Trouver une vitesse après une poussée | $v = \dfrac{\Delta v}{\Delta t}\,t$ (départ arrêté), distance = aire sous $v(t)$ | Exercice 2 |
-| Dimensionner une butée | équilibre horizontal, puis actions réciproques | Exercice 3 |
+| Distinguer forces compensées et actions réciproques | même objet : elles se compensent ; deux objets : réciproques | Exercice 1 |
+| Calculer la tension de deux élingues | $T = P / (2\cos\theta)$ | Exercice 2 |
+| Trouver une vitesse après une poussée | $v = \dfrac{\Delta v}{\Delta t}\,t$ (départ arrêté), distance = aire sous $v(t)$ | Exercice 3 |
+| Calculer un temps et une distance de freinage | $\Delta v / \Delta t = -F / m$, distance = aire sous $v(t)$ | Exercice 4 |
+| Résoudre un câble et une barre | $T = P / \sin\theta$, $N = T\cos\theta$ | Exercice 5 |
+| Dimensionner une butée | équilibre horizontal, puis actions réciproques | Exercice 6 |
+| Régler un démarrage sur une pente | $F = P\sin\alpha + m\,\Delta v / \Delta t$ | Exercice 7 |
 
 # Ressources et liens
 

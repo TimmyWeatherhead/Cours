@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : vue éclatée d&#x27;une caisse de 40 kg posée sur un établi ; sur la caisse, le poids P = 392,4 N vers le bas et la réaction R = 392,4 N vers le haut se compensent ; sur l&#x27;établi, la caisse appuie avec 392,4 N vers le bas</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : la caisse et l&#x27;établi, chacun isolé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="74.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">la caisse isolée</text>
+<rect x="190.0" y="170.0" width="120.0" height="80.0" fill="#ea580c" fill-opacity="0.2" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="292.0" y="240.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">40 kg</text>
+<line x1="240.0" y1="210.0" x2="240.0" y2="327.7" stroke="#7c3aed" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="327.7" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">P = 392,4 N</text>
+<line x1="260.0" y1="250.0" x2="260.0" y2="132.3" stroke="#059669" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="136.3" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">R = 392,4 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="74.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">l&#x27;établi isolé</text>
+<rect x="560.0" y="250.0" width="220.0" height="24.0" fill="#6b7280" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<rect x="575.0" y="274.0" width="18.0" height="80.0" fill="#6b7280" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<rect x="747.0" y="274.0" width="18.0" height="80.0" fill="#6b7280" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<line x1="670.0" y1="132.3" x2="670.0" y2="250.0" stroke="#dc2626" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="191.1" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">caisse sur établi : 392,4 N</text>
+<line x1="440.0" y1="80.0" x2="440.0" y2="370.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="392.0" font-size="12" fill="#6b7280" text-anchor="middle">la flèche verte et la flèche rouge sont réciproques : deux objets différents</text>
+</svg>
