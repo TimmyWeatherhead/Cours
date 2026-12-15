@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : motif découpé dans une tôle, rectangle de 240 mm sur 100 mm partagé par une barre verticale et une barre horizontale au milieu ; 9 points : coins NO, NE, SE, SO, milieux N, E, S, O et centre C ; 12 traits à découper, 1 020 mm en tout ; N, E, S, O ont 3 traits (orange)</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="137.0" y1="110.0" x2="391.0" y2="110.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="425.0" y1="110.0" x2="679.0" y2="110.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="696.0" y1="127.0" x2="696.0" y2="213.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="696.0" y1="247.0" x2="696.0" y2="333.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="679.0" y1="350.0" x2="425.0" y2="350.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="391.0" y1="350.0" x2="137.0" y2="350.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="120.0" y1="333.0" x2="120.0" y2="247.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="120.0" y1="213.0" x2="120.0" y2="127.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="408.0" y1="127.0" x2="408.0" y2="213.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="408.0" y1="247.0" x2="408.0" y2="333.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="137.0" y1="230.0" x2="391.0" y2="230.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="425.0" y1="230.0" x2="679.0" y2="230.0" stroke="#1f2937" stroke-width="3"/>
+<circle cx="120.0" cy="110.0" r="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">NO</text>
+<circle cx="408.0" cy="110.0" r="17" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="408.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">N</text>
+<circle cx="696.0" cy="110.0" r="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="696.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">NE</text>
+<circle cx="696.0" cy="230.0" r="17" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="696.0" y="235.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">E</text>
+<circle cx="696.0" cy="350.0" r="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="696.0" y="355.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">SE</text>
+<circle cx="408.0" cy="350.0" r="17" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="408.0" y="355.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">S</text>
+<circle cx="120.0" cy="350.0" r="17" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="355.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">SO</text>
+<circle cx="120.0" cy="230.0" r="17" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="235.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">O</text>
+<circle cx="408.0" cy="230.0" r="17" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="408.0" y="235.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le motif à découper (cotes en mm)</text>
+<line x1="120.0" y1="76.0" x2="696.0" y2="76.0" stroke="#6b7280" stroke-width="1.5" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="408.0" y="68.0" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="bold">240</text>
+<line x1="736.0" y1="110.0" x2="736.0" y2="350.0" stroke="#6b7280" stroke-width="1.5" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="748.0" y="235.0" font-size="14" fill="#6b7280" text-anchor="start" font-weight="bold">100</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="420.0" font-size="14" fill="#374151" text-anchor="middle" font-weight="bold">orange : 3 traits ; bleu : 2 traits ; centre C : 4 traits</text>
+</svg>

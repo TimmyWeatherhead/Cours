@@ -375,7 +375,72 @@ Elle emprunte 8 travées : les 6 du parc, plus A–B et C–D une seconde fois.
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Un huitième pont pour Königsberg
+## Exercice 1 — Un carré et sa diagonale d'un seul trait
+
+**Difficulté : 1/5**
+
+**Énoncé.** On dessine un carré A, B, C, D et sa diagonale A–C. Le graphe a 4 sommets et 5 arêtes : A–B, B–C, C–D, D–A et A–C.
+
+1. Le trajet A → B → C → D est-il une chaîne ? Quelle est sa longueur ? Est-il fermé ?
+2. Donner le degré de chaque sommet.
+3. Peut-on tracer la figure sans lever le crayon ni repasser sur un trait ? Si oui, d'où partir ?
+
+**Solution**
+
+1. **La chaîne.** Chaque pas suit une arête : A–B, B–C, puis C–D. C'est une chaîne de longueur 3. Elle part de A et finit en D : elle n'est pas fermée.
+2. **Les degrés.** A touche B, D et C : degré 3. B touche A et C : degré 2. C touche B, D et A : degré 3. D touche C et A : degré 2.
+3. **Le tracé.** Le graphe est connexe et a deux sommets impairs, A et C. Le tracé existe : on part de A et on arrive en C, par exemple A → B → C → D → A → C.
+
+::: demonstration
+
+**Données.** Arêtes A–B, B–C, C–D, D–A, A–C.
+
+**On cherche.** La longueur de la chaîne A → B → C → D, les degrés, et un tracé qui prend chaque arête une fois.
+
+**Raisonnement.** Démonstration directe : on compte les arêtes de la chaîne, puis les degrés ; la condition d'Euler dit si le tracé existe ; on vérifie enfin le tracé proposé.
+
+**Étape 1, la longueur.** La chaîne A → B → C → D emprunte 3 arêtes : sa longueur vaut 3.
+
+**Étape 2, les degrés.** On contrôle par la formule des degrés, avec 5 arêtes :
+
+$$3 + 2 + 3 + 2 = 10 = 2 \times 5$$
+
+**Étape 3, la condition d'Euler.** Le graphe est connexe, et seuls A et C sont impairs :
+
+$$N_{\text{impairs}} = 2$$
+
+Une chaîne eulérienne existe ; elle part d'un sommet impair et finit à l'autre.
+
+**Étape 4, le contrôle du tracé.** A → B → C → D → A → C emprunte A–B, B–C, C–D, D–A, A–C : les 5 arêtes, chacune une fois.
+
+**Conclusion.** A → B → C → D est une chaîne de longueur 3, non fermée ; la figure se trace d'un seul trait de A à C.
+
+:::
+
+```python run
+ARETES = {("A", "B"), ("B", "C"), ("C", "D"), ("D", "A"), ("A", "C")}
+TRACE = ["A", "B", "C", "D", "A", "C"]
+
+degres = {s: sum(s in arete for arete in ARETES) for s in "ABCD"}
+print(f"degrés : {degres}")
+impairs = [s for s, d in degres.items() if d % 2 == 1]
+print(f"sommets impairs : {', '.join(impairs)}")
+pas = [frozenset(p) for p in zip(TRACE, TRACE[1:])]
+chaque_arete_une_fois = len(pas) == len(set(pas)) == len(ARETES) and set(pas) == {frozenset(a) for a in ARETES}
+print(f"tracé {' → '.join(TRACE)} : chaque arête une fois : {'oui' if chaque_arete_une_fois else 'non'}")
+```
+
+![Exercice 1 : carré A, B, C, D avec la diagonale A-C ; degrés A 3, B 2, C 3, D 2 ; deux sommets impairs A et C (orange) ; tracé d'un seul trait numéroté de 1 à 5 : A, B, C, D, A, C](img/eul-carre.svg)
+
+**Sur le graphe.**
+
+- **Sommets orange.** A et C ont le degré 3 : ce sont le départ et l'arrivée.
+- **Numéros 1 à 5.** Ils suivent le tracé A → B → C → D → A → C ; la diagonale porte le dernier numéro.
+- **Interprétation.** Partir de B ou de D bloquerait le crayon avant la fin : seuls les sommets impairs conviennent.
+
+## Exercice 2 — Un huitième pont pour Königsberg
+
+**Difficulté : 2/5**
 
 On reprend le graphe des sept ponts : A et C sont reliés par deux ponts, B et C aussi, et un pont relie A–D, B–D et C–D.
 
@@ -452,7 +517,9 @@ print("chaque pont une fois :", prises == sorted(tuple(sorted(p)) for p in ponts
 - **Dessin 2.** L'arête violette est le huitième pont ; B et D deviennent bleus (degré 4).
 - **Interprétation.** Seuls A et C restent orange : ce sont le départ et l'arrivée, et l'itinéraire prend les 8 ponts une fois chacun.
 
-## Exercice 2 — Compter des trajets avec une matrice
+## Exercice 3 — Compter des trajets avec une matrice
+
+**Difficulté : 3/5**
 
 On reprend le triangle A–B, B–C, A–C.
 
@@ -526,7 +593,163 @@ print("chaînes de longueur 3 de A à B :", M3[0][1])
 - **Triangle orange.** A → B → C → B.
 - **Interprétation.** Les trois chaînes arrivent en B après 3 arêtes : le dessin et $\left(M^3\right)_{AB} = 3$ donnent le même nombre.
 
-## Exercice 3 — Une tournée d'inspection après travaux (exercice pivot : maintenance)
+## Exercice 4 — Les trajets en deux travées
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un chariot circule entre quatre zones A, B, C et D. Les travées sont A–B, A–C, B–C et C–D. On range les zones dans l'ordre A, B, C, D.
+
+1. Écrire la matrice d'adjacence $M$.
+2. Calculer $M^2$.
+3. Combien de trajets de A à D en exactement 2 travées ? Les écrire.
+4. Que lit-on sur la diagonale de $M^2$ ?
+
+**Solution**
+
+1. **La matrice.**
+
+   $$M = \begin{pmatrix} 0 & 1 & 1 & 0 \\ 1 & 0 & 1 & 0 \\ 1 & 1 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{pmatrix}$$
+
+2. **Le carré.** Ligne par colonne, on trouve :
+
+   $$M^2 = \begin{pmatrix} 2 & 1 & 1 & 1 \\ 1 & 2 & 1 & 1 \\ 1 & 1 & 3 & 0 \\ 1 & 1 & 0 & 1 \end{pmatrix}$$
+
+3. **De A à D.** Le coefficient $(A, D)$ de $M^2$ vaut 1 : un seul trajet, A → C → D.
+4. **La diagonale.** Elle vaut 2, 2, 3 et 1 : ce sont les degrés. Un aller-retour en 2 travées part par une arête et revient par la même ; il y en a autant que d'arêtes au sommet.
+
+::: demonstration
+
+**Données.** La matrice $M$ ci-dessus, de terme $m_{ij}$.
+
+**On cherche.** Le coefficient $(A, D)$ de $M^2$ et la diagonale de $M^2$.
+
+**Raisonnement.** Démonstration directe : on applique la règle du produit, $\left(M^2\right)_{ij} = \sum_k m_{ik} m_{kj}$, puis la propriété du cours sur les chaînes de longueur 2.
+
+**Étape 1, le coefficient $(A, D)$.** On multiplie la ligne de A par la colonne de D :
+
+$$\left(M^2\right)_{AD} = 0 \times 0 + 1 \times 0 + 1 \times 1 + 0 \times 0 = 1$$
+
+Le seul produit non nul passe par $k = C$ : la chaîne A → C → D.
+
+**Étape 2, un coefficient de la diagonale.** Pour un sommet $i$, on a $m_{ki} = m_{ik}$ et $m_{ik}^2 = m_{ik}$, car $m_{ik}$ vaut 0 ou 1 :
+
+$$\left(M^2\right)_{ii} = \sum_k m_{ik} \, m_{ki} = \sum_k m_{ik} = \deg(i)$$
+
+**Étape 3, les valeurs.** La diagonale vaut donc $\deg(A) = 2$, $\deg(B) = 2$, $\deg(C) = 3$, $\deg(D) = 1$.
+
+**Conclusion.** Il y a un seul trajet de A à D en 2 travées, A → C → D ; la diagonale de $M^2$ donne les degrés.
+
+:::
+
+```python run
+ZONES = "ABCD"
+M = [
+    [0, 1, 1, 0],
+    [1, 0, 1, 0],
+    [1, 1, 0, 1],
+    [0, 0, 1, 0],
+]
+
+
+def produit(a, b):
+    taille = len(a)
+    return [[sum(a[i][k] * b[k][j] for k in range(taille)) for j in range(taille)] for i in range(taille)]
+
+m2 = produit(M, M)
+for zone, ligne in zip(ZONES, m2):
+    print(f"ligne {zone} de M² : {ligne}")
+a, d = ZONES.index("A"), ZONES.index("D")
+trajets = [f"A → {ZONES[k]} → D" for k in range(len(ZONES)) if M[a][k] and M[k][d]]
+print(f"trajets de A à D en 2 travées : {m2[a][d]} ({', '.join(trajets)})")
+print(f"diagonale : {[m2[i][i] for i in range(4)]} ; degrés : {[sum(l) for l in M]}")
+```
+
+![Exercice 4 : 1. graphe des zones A-B, A-C, B-C, C-D ; la seule chaîne de longueur 2 de A à D est A, C, D (vert). 2. La matrice M² : lignes A (2, 1, 1, 1), B (1, 2, 1, 1), C (1, 1, 3, 0), D (1, 1, 0, 1) ; diagonale 2, 2, 3, 1 égale aux degrés](img/eul-matrice-carre.svg)
+
+**Sur le graphe.**
+
+- **Travées vertes.** A–C puis C–D : le seul trajet de A à D en 2 travées.
+- **Case verte.** Le coefficient $(A, D)$ de $M^2$ vaut 1, comme le compte du dessin.
+- **Diagonale violette.** 2, 2, 3 et 1 : les degrés de A, B, C et D.
+- **Interprétation.** Le 0 en $(C, D)$ dit qu'aucun trajet de 2 travées ne va de C à D : il faudrait un sommet voisin des deux.
+
+## Exercice 5 — Nettoyer toutes les allées au plus court
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une autolaveuse part du local M, doit passer dans toutes les allées d'un atelier, puis revenir en M. Les allées relient M, A, B et C : M–A (20 m), A–B (30 m), B–C (20 m), C–M (30 m) et A–C (40 m).
+
+1. La tournée peut-elle passer une seule fois dans chaque allée ?
+2. Quelles allées faut-il reprendre pour que la tournée soit possible, au plus court ? Quelle longueur totale ?
+3. Écrire une tournée qui convient.
+4. Si la machine n'avait pas besoin de revenir en M, quel serait le trajet le plus court ?
+
+**Solution**
+
+1. **Les degrés.** M : 2, A : 3, B : 2, C : 3. Deux sommets impairs, A et C : il existe une chaîne de A à C qui prend chaque allée une fois, mais pas de tournée fermée.
+2. **Les allées à reprendre.** Il faut rendre A et C pairs : on repasse sur un chemin de A à C. Trois chemins : A–C (40 m), A–B–C (50 m), A–M–C (50 m). Le plus court est A–C. Total : $140 + 40 = 180$ m.
+3. **La tournée.** M → A → C → A → B → C → M.
+4. **Sans retour.** La chaîne eulérienne de A à C suffit : 140 m. Il faut alors amener la machine en A, et la reprendre en C.
+
+::: demonstration
+
+**Données.** Allées M–A 20 m, A–B 30 m, B–C 20 m, C–M 30 m, A–C 40 m.
+
+**On cherche.** Les allées à reprendre pour une tournée fermée la plus courte possible, et sa longueur.
+
+**Raisonnement.** Démonstration directe : une tournée fermée demande des degrés tous pairs ; reprendre un chemin de A à C ajoute 1 au degré de A et de C, et 2 aux sommets intermédiaires ; on choisit le chemin le plus court.
+
+**Étape 1, la longueur des allées.**
+
+$$20 + 30 + 20 + 30 + 40 = 140 \text{ m}$$
+
+**Étape 2, les sommets impairs.** $\deg(A) = 3$ et $\deg(C) = 3$ ; M et B ont le degré 2 :
+
+$$N_{\text{impairs}} = 2$$
+
+Une chaîne fermée exige $N_{\text{impairs}} = 0$ : la tournée telle quelle est impossible.
+
+**Étape 3, les chemins de A à C.** Doubler un chemin de A à C rend A et C pairs, sans changer la parité des sommets intermédiaires. On compare :
+
+$$\text{A–C} : 40 \text{ m} \qquad \text{A–B–C} : 30 + 20 = 50 \text{ m} \qquad \text{A–M–C} : 20 + 30 = 50 \text{ m}$$
+
+**Étape 4, la tournée.** Avec A–C doublée, tous les degrés sont pairs. M → A → C → A → B → C → M emprunte chaque allée une fois et A–C deux fois :
+
+$$20 + 40 + 40 + 30 + 20 + 30 = 180 \text{ m}$$
+
+**Conclusion.** On reprend l'allée A–C : la tournée la plus courte mesure 180 m ; sans retour au local, 140 m suffisent, de A à C.
+
+:::
+
+```python run
+ALLEES = {("M", "A"): 20, ("A", "B"): 30, ("B", "C"): 20, ("C", "M"): 30, ("A", "C"): 40}
+TOURNEE = ["M", "A", "C", "A", "B", "C", "M"]
+
+
+def longueur(a, b):
+    return ALLEES.get((a, b)) or ALLEES[(b, a)]
+
+total = sum(ALLEES.values())
+degres = {s: sum(s in allee for allee in ALLEES) for s in "MABC"}
+print(f"longueur des allées : {total} m ; degrés : {degres}")
+chemins = {"A-C": longueur("A", "C"), "A-B-C": longueur("A", "B") + longueur("B", "C"), "A-M-C": longueur("A", "M") + longueur("M", "C")}
+print(f"chemins de A à C : {chemins}")
+parcours = sum(longueur(a, b) for a, b in zip(TOURNEE, TOURNEE[1:]))
+print(f"tournée {' → '.join(TOURNEE)} : {parcours} m = {total} + {min(chemins.values())}")
+```
+
+![Exercice 5 : allées M-A 20 m, A-B 30 m, B-C 20 m, C-M 30 m, A-C 40 m ; A et C de degré 3 (orange) ; on repasse dans A-C (pointillé violet) : tournée M, A, C, A, B, C, M de 180 m](img/eul-allees.svg)
+
+**Sur le graphe.**
+
+- **Sommets orange.** A et C sont les deux sommets impairs de l'étape 2.
+- **Pointillé violet.** L'allée A–C reprise : c'est le plus court des trois chemins de A à C.
+- **Numéros 1 à 6.** Ils suivent la tournée ; A–C porte le 2 et le 3.
+- **Interprétation.** On ne repasse pas au hasard : on double le chemin le plus court entre les deux sommets impairs.
+
+## Exercice 6 — Une tournée d'inspection après travaux
+
+**Difficulté : 4/5**
 
 Le parc de l'exemple a été réaménagé : une nouvelle travée relie la zone D au magasin M en faisant le tour par le bas (plan ci-dessous). L'équipe de maintenance veut une tournée qui passe une fois dans chaque travée.
 
@@ -608,6 +831,139 @@ print("chaque travée une fois :", prises == sorted(tuple(sorted(a)) for a in ou
 - **Numéros 1 à 6.** Ils suivent la tournée de la question 3 : chaque travée ouverte porte un seul numéro.
 - **Interprétation.** Chaque modification du réseau change les degrés : la maintenance refait le bilan à chaque fois.
 
+## Exercice 7 — Découper un motif avec le moins d'amorçages (exercice pivot : découpe plasma)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une machine de découpe plasma découpe 600 fois par jour le motif ci-dessous : un rectangle de 240 mm sur 100 mm, partagé par une barre verticale et une barre horizontale en son milieu.
+
+À chaque fois que la torche s'allume, il faut un **amorçage** de 4 s. Entre deux traits, la torche éteinte se déplace « à vide », en ligne droite.
+
+![Exercice 7 : motif découpé dans une tôle, rectangle de 240 mm sur 100 mm partagé par une barre verticale et une barre horizontale au milieu ; 9 points : coins NO, NE, SE, SO, milieux N, E, S, O et centre C ; 12 traits à découper, 1 020 mm en tout ; N, E, S, O ont 3 traits (orange)](img/eul-motif.svg)
+
+Le programme actuel découpe d'abord le contour en partant du coin NO, et y revient. Il va à vide de NO à N, découpe la barre N–C–S, va à vide de S à O, puis découpe la barre O–C–E.
+
+La découpe avance à 2 000 mm/min, le déplacement à vide à 10 000 mm/min. Une minute de machine coûte 1,50 €.
+
+**Rappel.** Le [théorème de Pythagore](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md) : dans un triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés.
+
+**Rappel.** La [proportionnalité](../fil-1-linearite/proportionnalite-fonctions.md) : à vitesse constante, la durée est proportionnelle à la longueur parcourue, $t = L / v$.
+
+1. Donner le degré de chaque point du motif. Peut-on tout découper d'un seul trait ?
+2. Montrer qu'avec un seul déplacement à vide, bien choisi, deux traits de torche suffisent. Écrire le programme.
+3. Calculer la longueur à vide de chaque programme.
+4. Calculer le temps par pièce de chaque programme, puis le gain par jour en minutes et en euros. Faut-il payer 1 h de programmeur, à 55 €, pour changer de programme ?
+
+**Solution**
+
+1. **Les degrés.** Les quatre coins ont le degré 2, le centre C le degré 4, et les milieux N, E, S, O le degré 3. Quatre points impairs : un seul trait est impossible.
+2. **Deux traits.** Un déplacement à vide de N à S agit comme une arête de plus : N et S deviennent pairs. Il reste deux points impairs, O et E : on part de O et on finit en E.
+
+   Programme : O → NO → N → NE → E → C → N, à vide jusqu'à S, puis S → SO → O → C → S → SE → E.
+3. **Longueurs à vide.** Programme actuel : NO–N vaut 120 mm, et S–O vaut $\sqrt{120^2 + 50^2} = 130$ mm, soit 250 mm. Programme d'Euler : N–S vaut 100 mm.
+4. **Temps et gain.** La découpe de 1 020 mm prend 30,6 s dans les deux cas. Programme actuel : $30{,}6 + 1{,}5 + 3 \times 4 = 44{,}1$ s. Programme d'Euler : $30{,}6 + 0{,}6 + 2 \times 4 = 39{,}2$ s. Gain : 4,9 s par pièce, soit 49 min et 73,50 € par jour.
+
+::: demonstration
+
+**Données.** Rectangle de 240 mm sur 100 mm ; 12 traits ; amorçage 4 s ; découpe 2 000 mm/min ; vide 10 000 mm/min ; 600 pièces par jour ; 1,50 € la minute.
+
+**On cherche.** Le nombre minimal de traits de torche, les longueurs à vide, le temps par pièce et le gain par jour.
+
+**Raisonnement.** Démonstration directe : la condition d'Euler sur les degrés donne le nombre de traits ; Pythagore donne la distance à vide en biais ; la proportionnalité entre durée et longueur donne les temps.
+
+**Étape 1, les degrés.** Chaque milieu touche deux demi-côtés et une barre : degré 3. Le centre touche les quatre demi-barres : degré 4. Contrôle par la formule des degrés, avec 12 traits :
+
+$$4 \times 2 + 4 + 4 \times 3 = 24 = 2 \times 12$$
+
+**Étape 2, un seul trait est impossible.** Le motif a quatre points impairs :
+
+$$N_{\text{impairs}} = 4$$
+
+La condition d'Euler n'est pas remplie.
+
+**Étape 3, deux traits suffisent.** Un déplacement à vide de N à S ajoute 1 au degré de N et de S, qui passent à 4. Il reste O et E impairs :
+
+$$N_{\text{impairs}} = 2$$
+
+Une chaîne de O à E prend chaque trait une fois, plus le passage à vide : elle se coupe en deux traits de torche. Le programme de la question 2 utilise les 12 traits, chacun une fois.
+
+**Étape 4, les longueurs à vide.** De S (120 ; 0) à O (0 ; 50), le trajet est l'hypoténuse d'un triangle rectangle de côtés 120 mm et 50 mm :
+
+$$d^2 = 120^2 + 50^2 = 14\,400 + 2\,500 = 16\,900$$
+
+D'où $d = 130$ mm. Programme actuel : $120 + 130 = 250$ mm. Programme d'Euler : 100 mm.
+
+**Étape 5, les durées.** La longueur découpée vaut $2 \times 240 + 2 \times 100 + 100 + 240 = 1\,020$ mm. Avec $t = L / v$ :
+
+$$t_{\text{découpe}} = \frac{1\,020}{2\,000} \text{ min} = 0{,}51 \text{ min} = 30{,}6 \text{ s}$$
+
+À vide : $250 / 10\,000 = 0{,}025$ min, soit 1,5 s ; et $100 / 10\,000 = 0{,}01$ min, soit 0,6 s.
+
+**Étape 6, le temps par pièce.** Avec trois amorçages :
+
+$$T_{\text{actuel}} = 30{,}6 + 1{,}5 + 12 = 44{,}1 \text{ s}$$
+
+Avec deux amorçages seulement :
+
+$$T_{\text{Euler}} = 30{,}6 + 0{,}6 + 8 = 39{,}2 \text{ s}$$
+
+**Étape 7, le gain par jour.** Le gain vaut $44{,}1 - 39{,}2 = 4{,}9$ s par pièce. Pour 600 pièces : $600 \times 4{,}9 = 2\,940$ s, soit 49 min. À 1,50 € la minute :
+
+$$49 \times 1{,}50 = 73{,}50 \text{ €}$$
+
+**Conclusion.** Le motif demande au moins deux traits de torche. Le programme d'Euler gagne 4,9 s par pièce, soit 73,50 € par jour, plus que l'heure de programmation à 55 €.
+
+:::
+
+```python run
+from math import hypot
+
+CUT_LENGTH = 2 * 240 + 2 * 100 + 100 + 240   # mm
+CUT_SPEED = 2000                              # mm/min
+AIR_SPEED = 10000                             # mm/min
+IGNITION = 4                                  # s par amorçage
+PARTS_PER_DAY = 600
+COST_PER_MINUTE = 1.50                        # €
+PROGRAMMER = 55                               # € pour 1 h
+SECONDS = 60
+
+
+def fr(value):
+    return f"{value:g}".replace(".", ",")
+
+
+def euros(value):
+    return f"{value:.2f}".replace(".", ",")
+
+
+def part_time(air_length, ignitions):
+    cut = CUT_LENGTH / CUT_SPEED * SECONDS
+    air = air_length / AIR_SPEED * SECONDS
+    return cut + air + ignitions * IGNITION
+
+print(f"somme des degrés : {4 * 2 + 4 + 4 * 3} = 2 × 12")
+current_air = 120 + hypot(120, 50)
+euler_air = 100
+current = part_time(current_air, 3)
+euler = part_time(euler_air, 2)
+print(f"à vide : actuel {fr(current_air)} mm, Euler {fr(euler_air)} mm")
+print(f"temps par pièce : actuel {fr(current)} s, Euler {fr(euler)} s")
+gain_minutes = PARTS_PER_DAY * (current - euler) / SECONDS
+print(f"gain par jour : {fr(gain_minutes)} min, soit {euros(gain_minutes * COST_PER_MINUTE)} €")
+print(f"reprogrammer ({PROGRAMMER} €) est rentable dès le premier jour : {'oui' if gain_minutes * COST_PER_MINUTE > PROGRAMMER else 'non'}")
+```
+
+![Exercice 7 : 1. programme actuel : contour depuis NO, déplacement à vide NO vers N (120 mm), barre N-C-S, déplacement à vide S vers O (130 mm), barre O-C-E ; 3 amorçages, 250 mm à vide. 2. Programme d'Euler : O, NO, N, NE, E, C, N, puis à vide N vers S (100 mm), puis S, SO, O, C, S, SE, E ; 2 amorçages, 100 mm à vide](img/eul-motif-programmes.svg)
+
+**Sur le graphe.**
+
+- **Cercles verts.** Chacun marque un amorçage : 3 pour le programme actuel, 2 pour celui d'Euler.
+- **Pointillés rouges.** Les déplacements à vide : 120 mm et 130 mm d'un côté, 100 mm de l'autre.
+- **Points orange.** N, E, S, O sont impairs ; le programme d'Euler part de O et finit en E, les deux restés impairs.
+- **Interprétation.** Chaque paire de points impairs reliée à vide coûte un amorçage ; Euler dit combien il en faut au minimum.
+
+**Décision : on paie l'heure de programmation à 55 € et on passe au programme d'Euler ; il gagne 4,9 s par pièce, soit 49 min et 73,50 € par jour.**
+
 # Ce qu'il faut retenir
 
 - Une chaîne est un trajet le long des arêtes ; sa longueur est son nombre d'arêtes ; une chaîne fermée revient au départ.
@@ -626,9 +982,13 @@ print("chaque travée une fois :", prises == sorted(tuple(sorted(a)) for a in ou
 |---|---|---|
 | Savoir si on peut aller partout | chercher une chaîne entre chaque couple (connexité) | Ce que la notion représente |
 | Ranger un graphe pour l'ordinateur | matrice d'adjacence $M$ | Les formules |
-| Compter les trajets de longueur $n$ | coefficient de $M^n$ | Exercice 2 |
+| Tracer une figure d'un seul trait | partir d'un des 2 sommets impairs | Exercice 1 |
+| Compter les trajets de longueur $n$ | coefficient de $M^n$ | Exercice 3 |
+| Lire les degrés dans $M^2$ | diagonale de $M^2$ | Exercice 4 |
 | Savoir si un parcours complet existe | connexe et 0 ou 2 sommets impairs | Approfondissement |
-| Choisir le départ et l'arrivée | les 2 sommets impairs | Exercice 3 |
+| Choisir le départ et l'arrivée | les 2 sommets impairs | Exercice 6 |
+| Fermer une tournée au plus court | doubler le plus court chemin entre les 2 sommets impairs | Exercice 5 |
+| Réduire les amorçages d'une découpe | un déplacement à vide par paire de sommets impairs en trop | Exercice 7 |
 | Rendre une tournée possible | doubler une arête entre deux sommets impairs | Exemple travaillé |
 | Visiter chaque machine une fois | cycle hamiltonien, essais d'ordres de visite | Approfondissement |
 
