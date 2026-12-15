@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : un chariot avance de d = (4 ; 0) m sous la force F = (120 ; −50) N ; la composante horizontale (120 N) travaille, la composante verticale (−50 N) est perpendiculaire au déplacement ; W = F · d = 120 × 4 + (−50) × 0 = 480 J</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<defs><marker id="mblue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mviolet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="mgreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="morange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mdark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="mgrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="mtext" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="mred" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<line x1="100.0" y1="362.7" x2="560.0" y2="362.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="276.2" x2="560.0" y2="276.2" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="103.2" x2="560.0" y2="103.2" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="225.5" y1="380.0" x2="225.5" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="309.1" y1="380.0" x2="309.1" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="392.7" y1="380.0" x2="392.7" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="476.4" y1="380.0" x2="476.4" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="560.0" y1="380.0" x2="560.0" y2="60.0" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="111.8" y="137.8" width="60" height="51.9" fill="#e5e7eb" stroke="#6b7280" stroke-width="2"/>
+<rect x="446.4" y="137.8" width="60" height="51.9" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="141.8" y1="189.7" x2="476.4" y2="189.7" stroke="#7c3aed" stroke-width="3.5" marker-end="url(#mviolet)"/>
+<line x1="141.8" y1="163.8" x2="309.1" y2="235.9" stroke="#2563eb" stroke-width="3.5" marker-end="url(#mblue)"/>
+<line x1="141.8" y1="163.8" x2="309.1" y2="163.8" stroke="#059669" stroke-width="2.5" stroke-dasharray="7 4"/>
+<line x1="309.1" y1="163.8" x2="309.1" y2="235.9" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="309.1" y="179.4" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">déplacement d = (4 ; 0) m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="233.8" y="258.9" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">F = (120 ; −50) N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.5" y="153.4" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">120 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="317.5" y="224.3" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">−50 N</text>
+<line x1="96.0" y1="380.0" x2="574.0" y2="380.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="384.0" x2="100.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576.0" y="385.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">x (m)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="54.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">y</text>
+<line x1="225.5" y1="377.0" x2="225.5" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.5" y="398.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="309.1" y1="377.0" x2="309.1" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="309.1" y="398.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="392.7" y1="377.0" x2="392.7" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="392.7" y="398.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<line x1="476.4" y1="377.0" x2="476.4" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476.4" y="398.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="560.0" y1="377.0" x2="560.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="97.0" y1="362.7" x2="103.0" y2="362.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="366.7" font-size="12" fill="#374151" text-anchor="end">−2</text>
+<line x1="97.0" y1="276.2" x2="103.0" y2="276.2" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="280.2" font-size="12" fill="#374151" text-anchor="end">−1</text>
+<line x1="97.0" y1="103.2" x2="103.0" y2="103.2" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="107.2" font-size="12" fill="#374151" text-anchor="end">1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="160.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">W = F · d</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="185.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">= 120 × 4 + (−50) × 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="210.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">= 480 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">Échelle des forces : 60 N par mètre du quadrillage.</text>
+</svg>

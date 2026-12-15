@@ -285,7 +285,59 @@ Le vérin n'utilise que 80 % de sa poussée pour faire avancer le plateau.
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Angle entre deux directions, test d'orthogonalité
+## Exercice 1 — Le travail d'une force sur un chariot
+
+**Difficulté : 1/5**
+
+Un opérateur pousse un chariot avec la force $\vec{F} = (120 \,; -50)$, en newtons, dirigée un peu vers le bas. Le chariot avance de $\vec{d} = (4 \,; 0)$, en mètres.
+
+1. Calculer le travail $W = \vec{F} \cdot \vec{d}$.
+2. La composante verticale de la force travaille-t-elle ?
+
+**Solution**
+
+1. **Travail.** $W = 120 \times 4 + (-50) \times 0 = 480$ J.
+2. **Composante verticale.** $(0 \,; -50) \cdot (4 \,; 0) = 0$ : elle est perpendiculaire au déplacement et ne travaille pas. Elle appuie le chariot sur le sol.
+
+::: demonstration
+
+**Données.** $\vec{F} = (120 \,; -50)$ en N ; $\vec{d} = (4 \,; 0)$ en m.
+
+**On cherche.** Le travail de $\vec{F}$, puis celui de sa composante verticale.
+
+**Raisonnement.** Démonstration directe : on applique l'expression du produit scalaire en coordonnées.
+
+**Étape 1.** Le travail est le produit scalaire de la force et du déplacement :
+
+$$W = \vec{F} \cdot \vec{d} = 120 \times 4 + (-50) \times 0 = 480$$
+
+**Étape 2.** La composante verticale est $(0 \,; -50)$. Son produit scalaire avec $\vec{d}$ vaut $0 \times 4 + (-50) \times 0 = 0$ : elle est orthogonale au déplacement.
+
+**Conclusion.** La force fournit un travail de 480 J, dû entièrement à sa composante horizontale de 120 N.
+
+:::
+
+```python run
+FORCE = (120, -50)      # N
+MOVE = (4, 0)           # m
+
+work = FORCE[0] * MOVE[0] + FORCE[1] * MOVE[1]
+vertical_work = 0 * MOVE[0] + FORCE[1] * MOVE[1]
+print(f"W = F · d = {work} J")
+print(f"travail de la composante verticale : {vertical_work} J")
+```
+
+![Exercice 1 : un chariot avance de d = (4 ; 0) m sous la force F = (120 ; −50) N ; la composante horizontale (120 N) travaille, la composante verticale (−50 N) est perpendiculaire au déplacement ; W = F · d = 120 × 4 + (−50) × 0 = 480 J](img/ps-travail.svg)
+
+**Sur le graphe.**
+
+- **Flèche bleue.** La force pousse vers l'avant et un peu vers le bas.
+- **Pointillés.** Elle se décompose en 120 N le long du déplacement (vert) et 50 N vers le bas (orange).
+- **Interprétation.** Seule la partie verte fait avancer le chariot : $120 \times 4 = 480$ J.
+
+## Exercice 2 — Angle entre deux directions, test d'orthogonalité
+
+**Difficulté : 2/5**
 
 1. Calculer l'angle entre $\vec{u}(1 \,; 2)$ et $\vec{v}(3 \,; 1)$.
 2. Montrer que $\vec{a}(2 \,; 5)$ et $\vec{b}(5 \,; -2)$ sont perpendiculaires.
@@ -367,7 +419,9 @@ print(f"cos θ = {cos_theta:.3f} ; θ = {theta_degrees:.0f}° ; a · b = {dot(a,
 - **Panneau 2.** $\vec{b}$ est $\vec{a}$ tourné d'un quart de tour : on échange les coordonnées et on change un signe.
 - **Interprétation.** D'où l'angle droit, et le produit scalaire nul.
 
-## Exercice 2 — Angle d'une articulation connue par trois longueurs
+## Exercice 3 — Angle d'une articulation connue par trois longueurs
+
+**Difficulté : 3/5**
 
 Deux barres de 6 dm et 7 dm sont articulées en $A$. L'écartement entre leurs extrémités libres $B$ et $C$ mesure 10 dm.
 
@@ -439,7 +493,145 @@ print(f"BC pour 90° : {right_angle_bc:.2f} dm")
 - **Lectures.** À 90°, $BC \approx 9{,}22$ dm ; la lecture 10 dm correspond à $\widehat{A} \approx 100{,}3°$.
 - **Interprétation.** Plus l'articulation s'ouvre, plus l'écartement grandit.
 
-## Exercice 3 — Effort d'avance et effort d'écartement en contournage (exercice pivot : usinage)
+## Exercice 4 — La portée d'un bras articulé
+
+**Difficulté : 3/5**
+
+Un bras de manipulation a deux segments : le bras $OA = 50$ cm, de l'épaule $O$ au coude $A$, et l'avant-bras $AB = 40$ cm, du coude à la pince $B$.
+
+1. Le coude est ouvert à $\widehat{OAB} = 120°$. Calculer la distance $OB$ entre l'épaule et la pince.
+2. Quel angle de coude faut-il pour atteindre une cible à 85 cm de l'épaule ?
+
+**Solution**
+
+1. **Al-Kashi.** $OB^2 = 50^2 + 40^2 - 2 \times 50 \times 40 \cos 120° = 4\,100 + 2\,000 = 6\,100$, donc $OB \approx 78{,}1$ cm.
+2. **Angle pour 85 cm.** $85^2 = 4\,100 - 4\,000 \cos\widehat{A}$ donne $\cos\widehat{A} = -0{,}781\,25$, soit $\widehat{A} \approx 141{,}4°$.
+
+::: demonstration
+
+**Données.** $OA = 50$ cm, $AB = 40$ cm ; angle du coude $\widehat{A} = 120°$ ; cible à $OB = 85$ cm.
+
+**On cherche.** $OB$ pour un coude à 120°, puis l'angle du coude pour $OB = 85$ cm.
+
+**Raisonnement.** Démonstration directe : on applique la loi d'Al-Kashi dans le triangle $OAB$, d'abord pour une longueur, puis pour un angle.
+
+**Étape 1, la distance.** La loi d'Al-Kashi donne, avec $\cos 120° = -0{,}5$ :
+
+$$OB^2 = 50^2 + 40^2 - 2 \times 50 \times 40 \times (-0{,}5) = 4\,100 + 2\,000 = 6\,100$$
+
+On en déduit $OB = \sqrt{6\,100} \approx 78{,}1$ cm.
+
+**Étape 2, l'angle.** On isole le cosinus dans la même loi, avec $OB = 85$ :
+
+$$\cos\widehat{A} = \frac{50^2 + 40^2 - 85^2}{2 \times 50 \times 40} = \frac{4\,100 - 7\,225}{4\,000} = -0{,}781\,25$$
+
+La calculatrice donne $\widehat{A} \approx 141{,}4°$. Le cosinus est bien compris entre $-1$ et $1$ : la cible est atteignable, car $85 < 50 + 40$.
+
+**Conclusion.** Coude à 120°, la pince est à environ 78,1 cm de l'épaule ; pour atteindre 85 cm, il faut ouvrir le coude à environ 141,4°.
+
+:::
+
+```python run
+from math import cos, acos, radians, degrees, sqrt
+
+ARM = 50.0           # cm, OA
+FOREARM = 40.0       # cm, AB
+ELBOW = 120.0        # degrees
+TARGET = 85.0        # cm
+
+reach = sqrt(ARM ** 2 + FOREARM ** 2 - 2 * ARM * FOREARM * cos(radians(ELBOW)))
+print(f"OB = {reach:.1f} cm".replace(".", ","))
+cosine = (ARM ** 2 + FOREARM ** 2 - TARGET ** 2) / (2 * ARM * FOREARM)
+print(f"cos A = {cosine:.5f} ; A = {degrees(acos(cosine)):.1f}°".replace(".", ","))
+```
+
+![Exercice 4 : bras à deux segments, épaule O, bras OA = 50 cm, avant-bras AB = 40 cm ; coude à 120° : OB = √6 100 ≈ 78,1 cm ; pour atteindre une cible à 85 cm, le coude s'ouvre à ≈ 141,4° ; portée maximale 90 cm (cercle gris)](img/ps-bras-robot.svg)
+
+**Sur le graphe.**
+
+- **Segments bleus.** Le bras et l'avant-bras forment un angle de 120° au coude $A$.
+- **Tirets violets.** La distance $OB \approx 78{,}1$ cm est le troisième côté du triangle.
+- **Arc gris.** Bras tendu, la portée maximale vaut $50 + 40 = 90$ cm.
+- **Interprétation.** Plus le coude s'ouvre, plus la pince s'éloigne : 141,4° pour 85 cm.
+
+## Exercice 5 — La distance d'un trou à une arête inclinée
+
+**Difficulté : 4/5**
+
+Sur une pièce, une arête rectiligne passe par l'origine $O$ et suit le vecteur unitaire $\vec{e} = (0{,}6 \,; 0{,}8)$. Un trou est centré en $P(50 \,; 20)$, en mm. Le plan impose au moins 25 mm entre le centre du trou et l'arête.
+
+1. Vérifier que $\vec{e}$ est unitaire. Calculer $\vec{OP} \cdot \vec{e}$ : que représente ce nombre ?
+2. En déduire le point $H$, projeté orthogonal de $P$ sur l'arête.
+3. Calculer la distance $PH$ de deux façons : par le théorème de Pythagore, puis avec le vecteur $\vec{n} = (0{,}8 \,; -0{,}6)$.
+4. Le trou respecte-t-il le plan ?
+
+**Solution**
+
+1. **Projection.** $\lVert\vec{e}\rVert = \sqrt{0{,}36 + 0{,}64} = 1$. Alors $\vec{OP} \cdot \vec{e} = 50 \times 0{,}6 + 20 \times 0{,}8 = 46$ : c'est la longueur $OH$ de l'ombre de $\vec{OP}$ sur l'arête.
+2. **Pied.** $\vec{OH} = 46\,\vec{e} = (27{,}6 \,; 36{,}8)$, donc $H(27{,}6 \,; 36{,}8)$.
+3. **Distance.** $PH^2 = OP^2 - OH^2 = 2\,900 - 2\,116 = 784$, donc $PH = 28$ mm. Avec $\vec{n}$, unitaire et orthogonal à $\vec{e}$ : $\vec{OP} \cdot \vec{n} = 40 - 12 = 28$.
+4. **Plan respecté.** $28 \geq 25$ : il reste 3 mm de marge.
+
+::: demonstration
+
+**Données.** Arête passant par $O$, de vecteur unitaire $\vec{e} = (0{,}6 \,; 0{,}8)$ ; $P(50 \,; 20)$ ; $\vec{n} = (0{,}8 \,; -0{,}6)$ ; distance minimale 25 mm.
+
+**On cherche.** La projection de $\vec{OP}$ sur l'arête, le pied $H$, la distance $PH$, et la conformité au plan.
+
+**Raisonnement.** Démonstration directe : produit scalaire avec un vecteur unitaire, puis théorème de Pythagore dans le triangle $OHP$, rectangle en $H$ ; le calcul avec $\vec{n}$ sert de contrôle.
+
+**Étape 1, la projection.** Comme $\lVert\vec{e}\rVert = 1$, le produit scalaire $\vec{OP} \cdot \vec{e}$ est la mesure algébrique du projeté de $\vec{OP}$ sur la droite :
+
+$$\vec{OP} \cdot \vec{e} = 50 \times 0{,}6 + 20 \times 0{,}8 = 30 + 16 = 46$$
+
+**Étape 2, le pied.** On reporte cette longueur sur l'arête : $\vec{OH} = 46\,\vec{e} = (46 \times 0{,}6 \,;\, 46 \times 0{,}8) = (27{,}6 \,;\, 36{,}8)$.
+
+**Étape 3, la distance.** Le triangle $OHP$ est rectangle en $H$. Avec $OP^2 = 50^2 + 20^2 = 2\,900$, le théorème de Pythagore donne :
+
+$$PH^2 = OP^2 - OH^2 = 2\,900 - 46^2 = 2\,900 - 2\,116 = 784$$
+
+Donc $PH = \sqrt{784} = 28$. Contrôle : $\vec{n} \cdot \vec{e} = 0{,}48 - 0{,}48 = 0$ et $\lVert\vec{n}\rVert = 1$, donc $\vec{OP} \cdot \vec{n}$ mesure l'écart à l'arête : $50 \times 0{,}8 + 20 \times (-0{,}6) = 28$.
+
+**Étape 4, le plan.** $28 \geq 25$ : la distance demandée est respectée, avec 3 mm de marge.
+
+**Conclusion.** Le projeté de $P$ sur l'arête est $H(27{,}6 \,; 36{,}8)$, la distance du trou à l'arête vaut 28 mm, et le plan est respecté.
+
+:::
+
+```python run
+from math import hypot, sqrt
+
+DIRECTION = (0.6, 0.8)     # unit vector of the edge
+NORMAL = (0.8, -0.6)       # unit vector orthogonal to the edge
+HOLE = (50.0, 20.0)        # mm, point P
+MIN_GAP = 25.0             # mm, required by the drawing
+
+
+def dot(u, v):
+    return u[0] * v[0] + u[1] * v[1]
+
+
+projection = dot(HOLE, DIRECTION)
+foot = (projection * DIRECTION[0], projection * DIRECTION[1])
+gap = sqrt(dot(HOLE, HOLE) - projection ** 2)
+print(f"‖e‖ = {hypot(*DIRECTION):g} ; OP · e = {projection:g}")
+print(f"H = ({foot[0]:.1f} ; {foot[1]:.1f})".replace(".", ","))
+print(f"PH = {gap:g} mm ; contrôle OP · n = {dot(HOLE, NORMAL):g} mm")
+print("plan respecté" if gap >= MIN_GAP else "plan non respecté")
+```
+
+![Exercice 5 : arête de la pièce, droite passant par O de vecteur unitaire e = (0,6 ; 0,8) ; centre du trou P(50 ; 20) ; projection OH = OP · e = 46 mm, pied H(27,6 ; 36,8) ; distance PH = √(2 900 − 46²) = 28 mm, égale à OP · n avec n = (0,8 ; −0,6)](img/ps-distance-droite.svg)
+
+**Sur le graphe.**
+
+- **Flèche violette.** $\vec{OP}$ va de l'origine au centre du trou.
+- **Point vert.** $H$ est l'ombre de $P$ sur l'arête, à 46 mm de $O$.
+- **Tirets orange.** $[PH]$ est perpendiculaire à l'arête : c'est la plus courte distance, 28 mm.
+- **Interprétation.** Un produit scalaire avec un vecteur unitaire mesure une longueur le long de ce vecteur.
+
+## Exercice 6 — Effort d'avance et effort d'écartement en contournage
+
+**Difficulté : 4/5**
 
 **Énoncé.** En contournage, la fraise avance selon la direction $\vec{e} = (0{,}8 \,; 0{,}6)$, un vecteur de longueur 1 (inclinaison $\approx 36{,}9°$). La pièce subit l'effort de coupe $\vec{F} = (300 \,; -100)$ N.
 
@@ -533,6 +725,116 @@ print(f"puissance d'avance : {feed_power:.0f} W ; bridage : {clamping_force:.0f}
 
 **Décision : le moteur d'avance de 80 W convient (60 W absorbés) ; le bridage est dimensionné pour 520 N, car l'effort d'écartement (260 N), qui ne coûte aucune puissance, est plus grand que l'effort d'avance.**
 
+## Exercice 7 — Une buse de lubrification passe devant un capteur (exercice pivot : automatisme)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Sur une ligne d'assemblage, une buse de lubrification glisse sur un rail rectiligne. Sa position à l'instant $t$, en secondes, est $M(t) = (10 + 40t \,;\, 5 + 30t)$ en cm, pour $0 \leq t \leq 2$. Un capteur fixe en $C(60 \,; 10)$ détecte la buse quand elle est à moins de 30 cm. L'automate doit voir la buse pendant au moins 0,5 s pour valider le graissage.
+
+![Exercice 7, la buse de lubrification (schéma) : rail rectiligne de M(0) = (10 ; 5) à M(2) = (90 ; 65) en cm, parcouru à la vitesse u = (40 ; 30) cm/s ; capteur fixe en C(60 ; 10), qui détecte la buse à moins de 30 cm (disque vert)](img/ps-buse.svg)
+
+**Rappel.** Un [polynôme du second degré](../fil-1-linearite/polynomes-second-degre.md) $f(t) = at^2 + bt + c$ avec $a > 0$ atteint son minimum en $t = -b/(2a)$. L'inéquation $f(t) \leq k$ se résout avec le discriminant de $f(t) - k$ : entre les racines, la parabole est sous la droite.
+
+1. Calculer $\vec{CM}(t)$, puis montrer que $f(t) = CM^2 = 2\,500t^2 - 4\,300t + 2\,525$.
+2. À quel instant la buse est-elle au plus près du capteur ? À quelle distance ?
+3. Vérifier avec le produit scalaire qu'à cet instant, $\vec{CM}$ est perpendiculaire au rail, de vecteur $\vec{u} = (40 \,; 30)$.
+4. Pendant combien de temps le capteur voit-il la buse ? Le graissage est-il validé ?
+
+**Solution**
+
+1. **Distance au carré.** $\vec{CM}(t) = (40t - 50 \,;\, 30t - 5)$. On développe : $(40t - 50)^2 + (30t - 5)^2 = 2\,500t^2 - 4\,300t + 2\,525$.
+2. **Plus près.** Le minimum est en $t = 4\,300 / 5\,000 = 0{,}86$ s, où $f = 676$ : la buse passe à $\sqrt{676} = 26$ cm du capteur.
+3. **Perpendicularité.** $\vec{CM}(0{,}86) = (-15{,}6 \,; 20{,}8)$ et $\vec{CM} \cdot \vec{u} = -624 + 624 = 0$ : le point le plus proche est le pied de la perpendiculaire.
+4. **Durée.** $f(t) \leq 900$ entre $t \approx 0{,}56$ s et $t \approx 1{,}16$ s, soit environ 0,60 s. C'est plus que 0,5 s : le graissage est validé, avec 0,1 s de marge.
+
+::: demonstration
+
+**Données.** $M(t) = (10 + 40t \,;\, 5 + 30t)$ en cm, $0 \leq t \leq 2$ ; $C(60 \,; 10)$ ; portée 30 cm ; présence minimale 0,5 s.
+
+**On cherche.** L'expression de $CM^2$, l'instant et la distance du plus proche passage, la perpendicularité, puis la durée de détection.
+
+**Raisonnement.** Démonstration directe : coordonnées de vecteur et norme, minimum d'un polynôme du second degré, produit scalaire nul, puis résolution d'une inéquation du second degré par le discriminant.
+
+**Étape 1, la distance au carré.**
+
+:::: calcul Développer CM²
+- [3] Arrivée moins départ : $\vec{CM}(t) = (10 + 40t - 60 \,;\, 5 + 30t - 10) = (40t - 50 \,;\, 30t - 5)$.
+- [4] On développe chaque carré : $(40t - 50)^2 = 1\,600t^2 - 4\,000t + 2\,500$ et $(30t - 5)^2 = 900t^2 - 300t + 25$.
+- [1] On additionne :
+
+  $$f(t) = CM^2 = 2\,500t^2 - 4\,300t + 2\,525$$
+
+::::
+
+**Étape 2, le minimum.** Le coefficient de $t^2$ est positif : $f$ est minimale au sommet de la parabole.
+
+$$t_0 = \frac{4\,300}{2 \times 2\,500} = 0{,}86$$
+
+On calcule $f(0{,}86) = 2\,500 \times 0{,}739\,6 - 4\,300 \times 0{,}86 + 2\,525 = 676$, d'où $CM = \sqrt{676} = 26$ cm.
+
+**Étape 3, la perpendicularité.** En $t_0 = 0{,}86$, $\vec{CM} = (34{,}4 - 50 \,;\, 25{,}8 - 5) = (-15{,}6 \,;\, 20{,}8)$. On calcule le produit scalaire avec $\vec{u}$ :
+
+$$\vec{CM} \cdot \vec{u} = -15{,}6 \times 40 + 20{,}8 \times 30 = -624 + 624 = 0$$
+
+Le segment $[CM]$ est alors perpendiculaire au rail.
+
+**Étape 4, la durée.**
+
+:::: calcul Résoudre CM² ≤ 30²
+- [3] La buse est détectée quand $f(t) \leq 900$, c'est-à-dire $2\,500t^2 - 4\,300t + 1\,625 \leq 0$.
+- [4] Le discriminant vaut $4\,300^2 - 4 \times 2\,500 \times 1\,625 = 18\,490\,000 - 16\,250\,000 = 2\,240\,000$, de racine carrée environ 1 496,7.
+- [4] Les racines valent $(4\,300 \pm 1\,496{,}7) / 5\,000$, soit environ 0,560 6 et 1,159 3.
+- [1] Le trinôme est négatif entre ses racines ; la durée de détection vaut :
+
+  $$1{,}159\,3 - 0{,}560\,6 \approx 0{,}60 \text{ s}$$
+
+::::
+
+**Conclusion.** La buse passe au plus près du capteur à $t = 0{,}86$ s, à 26 cm, perpendiculairement au rail. Elle reste détectée environ 0,60 s, plus que les 0,5 s exigées : le graissage est validé.
+
+:::
+
+```python run
+from math import sqrt
+
+START = (10.0, 5.0)     # cm, M(0)
+SPEED = (40.0, 30.0)    # cm/s, u
+SENSOR = (60.0, 10.0)   # cm, C
+RANGE = 30.0            # cm
+MIN_TIME = 0.5          # s, required presence
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+offset = (START[0] - SENSOR[0], START[1] - SENSOR[1])        # CM(0)
+a = SPEED[0] ** 2 + SPEED[1] ** 2
+b = 2 * (offset[0] * SPEED[0] + offset[1] * SPEED[1])
+c = offset[0] ** 2 + offset[1] ** 2
+print(f"f(t) = {a:g} t² + ({b:g}) t + {c:g}")
+t0 = -b / (2 * a)
+closest = (offset[0] + SPEED[0] * t0, offset[1] + SPEED[1] * t0)
+print(f"t0 = {fr(t0)} s ; CM = {fr(sqrt(a * t0 ** 2 + b * t0 + c), 1)} cm")
+print(f"CM · u = {fr(closest[0] * SPEED[0] + closest[1] * SPEED[1] + 0.0, 1)}")
+delta = b ** 2 - 4 * a * (c - RANGE ** 2)
+t1, t2 = (-b - sqrt(delta)) / (2 * a), (-b + sqrt(delta)) / (2 * a)
+duration = t2 - t1
+print(f"détection de {fr(t1, 3)} s à {fr(t2, 3)} s : {fr(duration)} s")
+print("graissage validé" if duration >= MIN_TIME else "graissage non validé")
+```
+
+![Exercice 7, résultats : f(t) = CM² = 2 500 t² − 4 300 t + 2 525 (cm²) pour t de 0 à 2 s ; minimum 676 en t = 0,86 s, soit CM = 26 cm ; la courbe passe sous 900 (portée 30 cm) entre t ≈ 0,56 s et t ≈ 1,16 s, pendant ≈ 0,60 s](img/ps-buse-graphe.svg)
+
+**Sur le graphe.**
+
+- **Parabole bleue.** $CM^2$ descend tant que la buse s'approche, puis remonte.
+- **Point violet.** Le sommet, en $t = 0{,}86$ s, vaut 676 : la buse passe à 26 cm.
+- **Bande verte.** Sous la droite $CM^2 = 900$, la buse est dans la portée, de 0,56 s à 1,16 s.
+- **Interprétation.** La durée de détection est l'écart entre les racines : 0,60 s, juste au-dessus des 0,5 s exigées.
+
+**Décision : le capteur placé en C(60 ; 10) valide le graissage (0,60 s de détection pour 0,5 s exigées). La marge n'est que de 0,1 s : si l'on accélère la buse de plus de 20 %, il faudra rapprocher le capteur du rail.**
+
 # Ce qu'il faut retenir
 
 - Le produit scalaire est un nombre, l'effet de $\vec{u}$ dans la direction de $\vec{v}$ :
@@ -551,12 +853,14 @@ print(f"puissance d'avance : {feed_power:.0f} W ; bridage : {clamping_force:.0f}
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer un produit scalaire | $x\,x' + y\,y'$ | Les formules |
-| Trouver l'angle entre deux vecteurs | $\cos\theta = \frac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert\lVert\vec{v}\rVert}$ | Exercice 1 |
-| Tester une perpendicularité | $\vec{u} \cdot \vec{v} = 0$ | Exercice 1 |
-| Trouver un angle à partir de trois longueurs | Al-Kashi | Exercice 2 |
-| Calculer un travail | $W = \vec{F} \cdot \vec{d}$ | Exemple travaillé |
-| Séparer effort utile et effort d'écartement | projection sur $\vec{e}$, puis Pythagore | Exercice 3 |
+| Calculer un produit scalaire | $x\,x' + y\,y'$ | Exercice 1 |
+| Trouver l'angle entre deux vecteurs | $\cos\theta = \frac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert\lVert\vec{v}\rVert}$ | Exercice 2 |
+| Tester une perpendicularité | $\vec{u} \cdot \vec{v} = 0$ | Exercices 2 et 7 |
+| Trouver un angle à partir de trois longueurs | Al-Kashi | Exercices 3 et 4 |
+| Calculer la distance d'un point à une droite | projection sur un vecteur unitaire, puis Pythagore | Exercice 5 |
+| Calculer un travail | $W = \vec{F} \cdot \vec{d}$ | Exercice 1 |
+| Séparer effort utile et effort d'écartement | projection sur $\vec{e}$, puis Pythagore | Exercice 6 |
+| Trouver le passage au plus près | minimum de $CM^2$, polynôme du second degré | Exercice 7 |
 
 # Ressources et liens
 
