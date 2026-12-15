@@ -949,7 +949,7 @@ Le projet de palettiseur neuf entre en préparation de site. Les exigences de ca
 
 - La réponse du fournisseur doit rendre visibles les conformités, réserves, hypothèses, exclusions, variantes et preuves à fournir. Une offre commerciale ne remplace pas les documents et évaluations de conformité requis pour le moyen neuf.
 
-- À partir du 20 janvier 2027, le projet de moyen neuf s'appuie sur le règlement (UE) 2023/1230.
+- À partir du 20 janvier 2027, le projet de moyen neuf s'appuie sur le règlement (UE) 2023/1230. Le fil 2 reprend ses obligations avec l'analyse des modes de défaillance, de leurs effets et de leur criticité (AMDEC) : [Des fonctions techniques à l'AMDEC](../fil-2-analyse-technique/vers-amdec.md).
 
 # Récapitulatif / antisèche
 
@@ -966,7 +966,7 @@ Le projet de palettiseur neuf entre en préparation de site. Les exigences de ca
 | Chiffrer son coût | expliciter acquisition, installation, énergie, maintenance, consommables et période d'analyse | Règle 4 |
 | Comparer les offres | $V = S / C$, droites d'iso-valeur | Règle 4 et exercice 3 |
 | Préparer la réception | essais en usine (FAT), essais sur site (SAT) | Règle 5 |
-| Autoriser le chantier | vérifier les prérequis, interfaces, responsables et conditions de sécurité | Exercice 7 et cours du fil 3 |
+| Autoriser le chantier | vérifier les prérequis, interfaces, responsables et conditions de sécurité | Exercice 7 |
 
 # Ressources et liens
 
