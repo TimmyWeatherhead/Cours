@@ -242,7 +242,69 @@ $$R - P = 0 \quad \Rightarrow \quad R = P \approx 245{,}3 \text{ N}$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le palan qui descend une caisse
+## Exercice 1 — Lire une chronophotographie
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une pièce posée sur un convoyeur est photographiée toutes les 0,2 s. Ses positions successives, mesurées sur la photo, valent 0 ; 6 ; 12 ; 18 et 24 cm.
+
+1. Comment évolue la distance parcourue entre deux photos ?
+2. Calculer la vitesse de la pièce, en m/s.
+3. Que peut-on dire des forces qui s'exercent sur elle ?
+
+**Solution**
+
+1. **Écarts.** La pièce avance de 6 cm entre deux photos, toujours la même distance, en ligne droite.
+2. **Vitesse.** $v = 0{,}06 / 0{,}2 = 0{,}3$ m/s.
+3. **Forces.** Le mouvement est rectiligne et uniforme : d'après le principe d'inertie, les forces se compensent.
+
+::: demonstration
+
+**Données.** Positions 0 ; 6 ; 12 ; 18 ; 24 cm ; intervalle 0,2 s.
+
+**On cherche.** La nature du mouvement, la vitesse et la conclusion sur les forces.
+
+**Raisonnement.** Démonstration directe : des écarts égaux en ligne droite signent un mouvement rectiligne uniforme, et le principe d'inertie relie ce mouvement aux forces.
+
+**Étape 1, les écarts.** Chaque écart vaut $6 - 0 = 12 - 6 = \ldots = 6$ cm, soit 0,06 m.
+
+**Étape 2, la vitesse.** On divise la distance par la durée :
+
+$$v = \frac{0{,}06}{0{,}2} = 0{,}3 \text{ m/s}$$
+
+**Conclusion.** La pièce va en ligne droite à 0,3 m/s constants : les forces qu'elle subit se compensent.
+
+:::
+
+```python run
+POSITIONS_CM = [0, 6, 12, 18, 24]
+INTERVAL_S = 0.2
+CM_PER_M = 100
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+gaps = [after - before for before, after in zip(POSITIONS_CM, POSITIONS_CM[1:])]
+print("écarts :", " ; ".join(str(gap) for gap in gaps), "cm")
+uniform = len(set(gaps)) == 1
+speed = gaps[0] / CM_PER_M / INTERVAL_S
+print(f"vitesse : {fr(speed, 1)} m/s")
+print("forces : se compensent" if uniform else "forces : ne se compensent pas")
+```
+
+![Exercice 1 : chronophotographie d'une pièce sur un convoyeur toutes les 0,2 s ; positions 0, 6, 12, 18 et 24 cm, écarts égaux de 6 cm ; vitesse 0,3 m/s constante : les forces se compensent](img/ine-convoyeur.svg)
+
+**Sur le schéma.**
+
+- **Points bleus.** Ce sont les positions successives de la pièce, toutes les 0,2 s.
+- **Accolades.** Elles montrent des écarts tous égaux à 6 cm.
+- **Interprétation.** Des points également espacés sur une droite signent un mouvement rectiligne uniforme, donc des forces qui se compensent.
+
+## Exercice 2 — Le palan qui descend une caisse
+
+**Difficulté : 2/5**
 
 Un palan descend une caisse de 40 kg **à vitesse constante**.
 
@@ -315,7 +377,9 @@ print(f"câble à {T} N : il reste {P - T:.1f} N vers le bas, la caisse accélè
 - **Dessin 2.** La flèche du câble est plus courte : la différence, 92,4 N, est la flèche rouge qui reste.
 - **Interprétation.** Le sens du mouvement, ici vers le bas, ne dit rien sur les forces ; seul un **changement** de vitesse révèle une force non compensée.
 
-## Exercice 2 — Pousser un chariot vers le bas
+## Exercice 3 — Pousser un chariot vers le bas
+
+**Difficulté : 3/5**
 
 Un opérateur pousse un chariot de 150 kg avec une force de 250 N, inclinée de 20° **sous** l'horizontale. Le chariot avance à vitesse constante.
 
@@ -415,7 +479,154 @@ print(f"f = {f:.1f} N ; P = {P:.1f} N ; R = {R:.1f} N")
 - **Horizontale.** Le frottement $f$, très court à côté du poids, a la même longueur que la composante horizontale de $F$.
 - **Interprétation.** Sur chaque axe, les forces forment une paire qui se compense.
 
-## Exercice 3 — La glissière d'alimentation (exercice pivot : manutention)
+## Exercice 4 — Tirer une caisse avec une sangle inclinée
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un cariste tire une caisse de 60 kg sur le sol de l'atelier avec une sangle inclinée de 30° au-dessus de l'horizontale. La sangle exerce une force $F = 200$ N et la caisse avance en ligne droite, à vitesse constante.
+
+1. Faire la liste des forces qui s'exercent sur la caisse.
+2. Décomposer $\vec{F}$ en une composante horizontale $F_x$ et une composante verticale $F_y$.
+3. Calculer la force de frottement $f$ et la réaction verticale $R$ du sol.
+
+**Solution**
+
+1. **Forces.** Le poids $P$, la réaction verticale $R$ du sol, le frottement $f$ (horizontal, vers l'arrière) et la traction $F$ de la sangle.
+2. **Composantes.** $F_x = 200 \cos 30° \approx 173{,}2$ N et $F_y = 200 \sin 30° = 100$ N.
+3. **Équilibre.** Horizontalement, $f = F_x \approx 173{,}2$ N. Verticalement, $R + F_y = P$, donc $R = 588{,}6 - 100 = 488{,}6$ N : la sangle soulage le sol d'une partie du poids.
+
+::: demonstration
+
+**Données.** $m = 60$ kg ; $g = 9{,}81$ N/kg ; $F = 200$ N à 30° ; vitesse constante en ligne droite.
+
+**On cherche.** $F_x$, $F_y$, $f$ et $R$.
+
+**Raisonnement.** Démonstration directe : d'après le principe d'inertie, les forces se compensent sur chacun des deux axes, horizontal et vertical.
+
+**Étape 1, les composantes.** Dans le triangle rectangle formé par la force et ses composantes :
+
+$$F_x = 200 \times \cos 30° \approx 173{,}2 \text{ N} \qquad F_y = 200 \times \sin 30° = 100 \text{ N}$$
+
+**Étape 2, l'axe horizontal.** Le frottement compense la composante horizontale :
+
+$$f = F_x \approx 173{,}2 \text{ N}$$
+
+**Étape 3, l'axe vertical.** On calcule d'abord le poids, $P = 60 \times 9{,}81 = 588{,}6$ N. Vers le haut, $R$ et $F_y$ compensent $P$ :
+
+$$R = P - F_y = 588{,}6 - 100 = 488{,}6 \text{ N}$$
+
+**Conclusion.** Le frottement vaut environ 173,2 N et le sol ne pousse plus qu'avec 488,6 N.
+
+:::
+
+```python run
+from math import cos, sin, radians
+
+MASS_KG = 60
+GRAVITY = 9.81           # N/kg
+PULL_N = 200
+ANGLE_DEG = 30
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+horizontal = PULL_N * cos(radians(ANGLE_DEG))
+vertical = PULL_N * sin(radians(ANGLE_DEG))
+weight = MASS_KG * GRAVITY
+print(f"Fx = {fr(horizontal)} N, Fy = {fr(vertical)} N")
+print(f"frottement f = {fr(horizontal)} N")
+print(f"réaction R = {fr(weight)} − {fr(vertical)} = {fr(weight - vertical)} N")
+```
+
+![Exercice 4 : caisse de 60 kg tirée par une sangle à 30° ; F = 200 N décomposée en Fx ≈ 173,2 N et Fy = 100 N ; frottement f ≈ 173,2 N vers l'arrière ; poids P = 588,6 N ; réaction du sol R = 488,6 N](img/ine-sangle.svg)
+
+**Sur le schéma.**
+
+- **Flèche orange.** La traction de la sangle, inclinée de 30°, avec ses deux composantes en pointillés.
+- **Flèche rouge.** Le frottement, aussi long que $F_x$.
+- **Flèches verticales.** $R$ et $F_y$ mis bout à bout sont aussi longs que $P$.
+- **Interprétation.** Tirer vers le haut allège l'appui sur le sol : la réaction n'est plus égale au poids.
+
+## Exercice 5 — Retenir une pièce sur une rampe
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une pièce de 10 kg est retenue immobile sur une rampe lisse, inclinée d'un angle $\alpha = 25°$, par un câble parallèle à la rampe. On néglige tout frottement.
+
+1. Faire la liste des forces et choisir des axes adaptés.
+2. Calculer la tension $T$ du câble et la réaction $R$ de la rampe.
+3. Le câble casse au-delà de 50 N. Jusqu'à quel angle peut-on incliner la rampe ?
+
+**Solution**
+
+1. **Forces et axes.** Le poids $P$ (vertical), la réaction $R$ (perpendiculaire à la rampe, car il n'y a pas de frottement) et la tension $T$ (le long de la rampe, vers le haut). On prend un axe le long de la rampe et un axe perpendiculaire.
+2. **Valeurs.** $T = P \sin 25° \approx 41{,}5$ N et $R = P \cos 25° \approx 88{,}9$ N, avec $P = 98{,}1$ N.
+3. **Angle limite.** Il faut $98{,}1 \times \sin \alpha \leq 50$, soit $\sin \alpha \leq 0{,}51$ et $\alpha \leq 30{,}6°$ environ.
+
+::: demonstration
+
+**Données.** $m = 10$ kg ; $g = 9{,}81$ N/kg ; $\alpha = 25°$ ; pas de frottement ; câble limité à 50 N.
+
+**On cherche.** $T$ et $R$, puis l'angle maximal.
+
+**Raisonnement.** Démonstration directe : on décompose le poids sur les axes de la rampe, puis on écrit l'équilibre sur chaque axe.
+
+**Étape 1, le poids.**
+
+$$P = 10 \times 9{,}81 = 98{,}1 \text{ N}$$
+
+**Étape 2, la décomposition.** L'angle entre le poids et la perpendiculaire à la rampe vaut $\alpha$. La composante le long de la rampe et la composante perpendiculaire valent :
+
+$$P_{\parallel} = P \sin \alpha \approx 41{,}46 \text{ N} \qquad P_{\perp} = P \cos \alpha \approx 88{,}91 \text{ N}$$
+
+**Étape 3, l'équilibre.** Sur chaque axe, une seule autre force compense la composante du poids :
+
+$$T = P_{\parallel} \approx 41{,}5 \text{ N} \qquad R = P_{\perp} \approx 88{,}9 \text{ N}$$
+
+**Étape 4, l'angle limite.** On veut $T = P \sin \alpha \leq 50$ :
+
+$$\sin \alpha \leq \frac{50}{98{,}1} \approx 0{,}5097 \qquad \alpha \leq 30{,}6°$$
+
+**Conclusion.** À 25°, le câble tient 41,5 N ; il casserait au-delà d'environ 30,6° d'inclinaison.
+
+:::
+
+```python run
+from math import asin, cos, degrees, radians, sin
+
+MASS_KG = 10
+GRAVITY = 9.81           # N/kg
+ANGLE_DEG = 25
+CABLE_LIMIT_N = 50
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+weight = MASS_KG * GRAVITY
+tension = weight * sin(radians(ANGLE_DEG))
+reaction = weight * cos(radians(ANGLE_DEG))
+max_angle = degrees(asin(CABLE_LIMIT_N / weight))
+print(f"P = {fr(weight)} N")
+print(f"T = {fr(tension)} N, R = {fr(reaction)} N")
+print(f"angle maximal : {fr(max_angle)}°")
+```
+
+![Exercice 5 : pièce de 10 kg sur une rampe lisse inclinée de 25° ; poids P = 98,1 N décomposé en 41,5 N le long de la rampe et 88,9 N perpendiculairement ; tension du câble T = 41,5 N ; réaction R = 88,9 N ; le câble casse au-delà de 50 N, soit 30,6°](img/ine-rampe.svg)
+
+**Sur le schéma.**
+
+- **Flèche violette.** Le poids, vertical, et ses deux composantes en pointillés.
+- **Flèche orange.** La tension, le long de la rampe, aussi longue que la composante du poids le long de la rampe.
+- **Flèche verte.** La réaction, perpendiculaire à la rampe, aussi longue que l'autre composante.
+- **Interprétation.** Plus la rampe est raide, plus la part du poids le long de la pente grandit : c'est elle que le câble doit retenir.
+
+## Exercice 6 — La glissière d'alimentation
+
+**Difficulté : 4/5**
 
 Entre une presse et un poste de contrôle, les pièces de 2 kg descendent par une glissière inclinée de 10°. On constate qu'elles glissent **à vitesse constante**.
 
@@ -517,6 +728,98 @@ print(f"P = {P:.2f} N ; f = {f:.2f} N ; R = {R:.2f} N ; f/P = {f / P:.2f}")
 - **Flèche orange.** La réaction a la même longueur que la grande composante.
 - **Interprétation.** Avec des axes collés à la pente, l'équilibre se lit en deux paires, comme sur le plan horizontal.
 
+## Exercice 7 — Monter un chariot au quai de chargement (exercice pivot : choisir le treuil)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un chariot de 150 kg est monté au quai de chargement par une rampe inclinée de 12°, longue de 6 m, tiré par un treuil dont le câble est parallèle à la rampe. Les roues roulent sans frottement notable. Une chronophotographie prise toutes les 0,5 s donne les positions 0 ; 0,25 ; 0,50 ; 0,75 et 1,00 m le long de la rampe. L'atelier dispose de deux treuils : l'un tire au plus 300 N, l'autre 400 N.
+
+![Exercice 7 : chariot de 150 kg tiré par un treuil le long d'une rampe de 6 m inclinée de 12° vers le quai de chargement ; positions relevées toutes les 0,5 s : 0 ; 0,25 ; 0,50 ; 0,75 ; 1,00 m](img/ine-quai.svg)
+
+**Rappel.** [Dans un triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md), le sinus d'un angle aigu est le côté opposé divisé par l'hypoténuse, le cosinus le côté adjacent divisé par l'hypoténuse.
+
+**Rappel.** [Une vitesse constante](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) rend la distance proportionnelle à la durée : $d = v \times t$, donc $t = d / v$.
+
+1. Quel est le mouvement du chariot ? Calculer sa vitesse.
+2. Calculer la tension du câble pendant la montée.
+3. Quel treuil faut-il choisir ? Quel angle maximal le petit treuil permettrait-il ?
+4. Combien de temps dure la montée ?
+
+**Solution**
+
+1. **Mouvement.** Les écarts valent tous 0,25 m en 0,5 s, en ligne droite : mouvement rectiligne uniforme à $v = 0{,}5$ m/s. Les forces se compensent.
+2. **Tension.** $P = 1\,471{,}5$ N ; le long de la rampe, la tension compense $P \sin 12° \approx 305{,}9$ N.
+3. **Treuil.** 305,9 N dépasse 300 N : il faut le treuil de 400 N. Le petit treuil n'accepterait que $\sin \alpha \leq 300 / 1\,471{,}5$, soit $\alpha \leq 11{,}8°$ environ.
+4. **Durée.** $t = 6 / 0{,}5 = 12$ s.
+
+**Décision : monter le chariot avec le treuil de 400 N, qui garde environ 94 N de réserve ; la montée de 6 m dure 12 s.**
+
+::: demonstration
+
+**Données.** $m = 150$ kg ; $g = 9{,}81$ N/kg ; $\alpha = 12°$ ; rampe de 6 m ; positions toutes les 0,5 s : 0 ; 0,25 ; 0,50 ; 0,75 ; 1,00 m ; treuils de 300 et 400 N.
+
+**On cherche.** La vitesse, la tension, le treuil, l'angle limite et la durée.
+
+**Raisonnement.** Démonstration directe : la chronophotographie montre un mouvement uniforme, donc des forces qui se compensent ; on écrit l'équilibre le long de la rampe.
+
+**Étape 1, la vitesse.** Les écarts valent tous 0,25 m :
+
+$$v = \frac{0{,}25}{0{,}5} = 0{,}5 \text{ m/s}$$
+
+**Étape 2, la tension.** Le poids vaut $150 \times 9{,}81 = 1\,471{,}5$ N. Le long de la rampe, la tension compense la composante du poids :
+
+$$T = P \sin 12° \approx 1\,471{,}5 \times 0{,}2079 \approx 305{,}9 \text{ N}$$
+
+**Étape 3, le treuil.** On compare aux deux limites : $300 < 305{,}9 \leq 400$. Pour le petit treuil, il faudrait :
+
+$$\sin \alpha \leq \frac{300}{1\,471{,}5} \approx 0{,}2039 \qquad \alpha \leq 11{,}8°$$
+
+**Étape 4, la durée.** La distance est proportionnelle à la durée :
+
+$$t = \frac{6}{0{,}5} = 12 \text{ s}$$
+
+**Conclusion.** La montée demande environ 305,9 N : seul le treuil de 400 N convient, et elle dure 12 s.
+
+:::
+
+```python run
+from math import asin, degrees, radians, sin
+
+MASS_KG = 150
+GRAVITY = 9.81               # N/kg
+SLOPE_DEG = 12
+RAMP_LENGTH_M = 6
+POSITIONS_M = [0, 0.25, 0.50, 0.75, 1.00]
+INTERVAL_S = 0.5
+WINCHES_N = [300, 400]
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+gaps = [round(after - before, 2) for before, after in zip(POSITIONS_M, POSITIONS_M[1:])]
+speed = gaps[0] / INTERVAL_S
+weight = MASS_KG * GRAVITY
+tension = weight * sin(radians(SLOPE_DEG))
+print("écarts :", " ; ".join(fr(gap, 2) for gap in gaps), "m")
+print(f"vitesse : {fr(speed)} m/s, tension : {fr(tension)} N")
+for limit in WINCHES_N:
+    verdict = f"convient, réserve {fr(limit - tension)} N" if tension <= limit else "trop faible"
+    print(f"treuil de {limit} N : {verdict}")
+print(f"angle maximal pour 300 N : {fr(degrees(asin(WINCHES_N[0] / weight)))}°")
+print(f"durée de la montée : {fr(RAMP_LENGTH_M / speed, 0)} s")
+```
+
+![Exercice 7 : tension nécessaire selon l'inclinaison de la rampe, T = 1 471,5 × sin α ; à 12°, 305,9 N, au-dessus de la limite 300 N du petit treuil et sous la limite 400 N du grand ; le petit treuil suffirait jusqu'à 11,8°](img/ine-quai-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** C'est la tension nécessaire, $1\,471{,}5 \sin \alpha$, selon l'angle de la rampe.
+- **Tirets rouges et verts.** Ce sont les limites des deux treuils, 300 et 400 N.
+- **Point orange.** À 12°, la tension vaut 305,9 N, juste au-dessus du petit treuil.
+- **Interprétation.** Un dixième de degré de pente coûte environ 2,5 N : l'angle de la rampe décide du treuil.
+
 # Ce qu'il faut retenir
 
 - Principe d'inertie : dans le référentiel terrestre, un système est immobile ou en mouvement rectiligne uniforme si et seulement si les forces qu'il subit se compensent.
@@ -535,9 +838,13 @@ print(f"P = {P:.2f} N ; f = {f:.2f} N ; R = {R:.2f} N ; f/P = {f / P:.2f}")
 | Savoir si les forces se compensent | vitesse constante (points également espacés) | Ce que la notion représente |
 | Décomposer une force inclinée | $F_x = F\cos\alpha$, $F_y = F\sin\alpha$ | Les formules |
 | Trouver un frottement à vitesse constante | il compense la force motrice : $f = F$ | Exemple travaillé |
-| Prévoir l'effet d'une force non compensée | la vitesse change | Exercice 1 |
-| Calculer la réaction sous une poussée inclinée | $R = P + F_y$ | Exercice 2 |
-| Étudier un plan incliné | axes le long et perpendiculaire à la pente | Exercice 3 |
+| Lire une chronophotographie | écarts égaux en ligne droite : $v = d / t$ constante | Exercice 1 |
+| Prévoir l'effet d'une force non compensée | la vitesse change | Exercice 2 |
+| Calculer la réaction sous une poussée inclinée | $R = P + F_y$ | Exercice 3 |
+| Calculer la réaction sous une traction inclinée | $R = P - F_y$, $f = F_x$ | Exercice 4 |
+| Trouver la tension d'un câble sur une rampe lisse | $T = P \sin\alpha$, $R = P \cos\alpha$ | Exercice 5 |
+| Étudier un plan incliné | axes le long et perpendiculaire à la pente | Exercice 6 |
+| Choisir un treuil pour une rampe | $T = P \sin\alpha$ comparée à la limite du treuil | Exercice 7 |
 
 # Ressources et liens
 
