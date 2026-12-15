@@ -282,7 +282,7 @@ $$10\,000 \times 0{,}0027 = 27 \text{ pièces hors tolérance}$$
 from statistics import NormalDist
 X = NormalDist(mu=25.00, sigma=0.01)
 p_ok = X.cdf(25.03) - X.cdf(24.97)
-print(f"conformes : {p_ok:.4%}")
+print(f"conformes : {p_ok:.4%}".replace(".", ","))
 print(f"hors tolérance sur 10 000 : {10000 * (1 - p_ok):.0f}")
 ```
 
@@ -308,7 +308,69 @@ print(f"hors tolérance sur 10 000 : {10000 * (1 - p_ok):.0f}")
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Standardiser et lire
+## Exercice 1 — Le poids des sachets de vis
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une ensacheuse remplit des sachets de vis. La masse $X$ d'un sachet, en grammes, suit la loi normale $\mathcal{N}(500 \,; 4^2)$.
+
+1. Quelle proportion de sachets pèse entre 492 g et 508 g ?
+2. Quelle proportion de sachets pèse plus de 512 g ?
+
+**Solution**
+
+1. **Entre 492 et 508 g.** Ce sont les bornes $500 \pm 2 \times 4$, soit $\mu \pm 2\sigma$ : environ 95,4 % des sachets.
+2. **Plus de 512 g.** $512 = 500 + 3 \times 4 = \mu + 3\sigma$. Il reste $1 - 0{,}9973 = 0{,}0027$ hors de $\mu \pm 3\sigma$, partagé entre les deux queues : environ 0,13 % des sachets.
+
+::: demonstration
+
+**Données.** $X \sim \mathcal{N}(500 \,; 4^2)$, en grammes.
+
+**On cherche.** $P(492 \leq X \leq 508)$ et $P(X > 512)$.
+
+**Raisonnement.** Démonstration directe : on écrit les bornes en nombre d'écarts types, puis on utilise les repères de la loi normale et sa symétrie.
+
+**Étape 1, les bornes en écarts types.** On standardise :
+
+$$z = \frac{492 - 500}{4} = -2 \qquad z = \frac{508 - 500}{4} = 2 \qquad z = \frac{512 - 500}{4} = 3$$
+
+**Étape 2, entre 492 et 508 g.** C'est le repère à deux écarts types :
+
+$$P(492 \leq X \leq 508) = P(-2 \leq Z \leq 2) \approx 0{,}954$$
+
+**Étape 3, plus de 512 g.** La cloche est symétrique : les deux queues au-delà de $\pm 3\sigma$ ont la même aire.
+
+$$P(X > 512) = \frac{1 - P(-3 \leq Z \leq 3)}{2} \approx \frac{1 - 0{,}9973}{2} \approx 0{,}0013$$
+
+**Conclusion.** Environ 95,4 % des sachets pèsent entre 492 et 508 g, et environ 0,13 % pèsent plus de 512 g.
+
+:::
+
+```python run
+from statistics import NormalDist
+
+MEAN, SD = 500, 4  # g
+mass = NormalDist(MEAN, SD)
+
+
+def fr(value, digits=4):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+print(f"P(492 ≤ X ≤ 508) ≈ {fr(mass.cdf(508) - mass.cdf(492))}")
+print(f"P(X > 512) ≈ {fr(1 - mass.cdf(512))}")
+```
+
+![Exercice 1 : masse X d'un sachet, loi normale de moyenne 500 g et d'écart type 4 g ; l'aire bleue, de 492 à 508 g (μ ± 2σ), vaut ≈ 0,954 ; au-delà de 512 g (μ + 3σ), l'aire orange vaut ≈ 0,0013](img/norm-sachets.svg)
+
+**Sur le graphe.**
+
+- **Aire bleue.** La bande de $\mu - 2\sigma$ à $\mu + 2\sigma$ porte environ 95,4 % de l'aire totale.
+- **Queue orange.** Au-delà de 512 g, l'aire est si fine qu'on la devine à peine : 13 sachets sur 10 000.
+- **Interprétation.** Il suffit de compter en écarts types pour lire ces proportions, sans table.
+
+## Exercice 2 — Standardiser et lire
+
+**Difficulté : 2/5**
 
 $X \sim \mathcal{N}(100 \,; 4^2)$. Calculer $P(X \leq 108)$ et $P(96 \leq X \leq 104)$.
 
@@ -361,8 +423,8 @@ $$P(-1 \leq Z \leq 1) \approx 2 \times 0{,}8413 - 1 \approx 0{,}683$$
 ```python run
 from statistics import NormalDist
 X = NormalDist(100, 4)
-print("P(X ≤ 108) =", round(X.cdf(108), 3))
-print("P(96 ≤ X ≤ 104) =", round(X.cdf(104) - X.cdf(96), 3))
+print(f"P(X ≤ 108) = {round(X.cdf(108), 3)}".replace(".", ","))
+print(f"P(96 ≤ X ≤ 104) = {round(X.cdf(104) - X.cdf(96), 3)}".replace(".", ","))
 ```
 
 ![1. Cloche N(100 ; 4²), aire à gauche de 108 : ≈ 0,977 (z = 2). 2. Même cloche, aire entre 96 et 104 : ≈ 0,683 (z = ±1)](img/norm-graphe-ex1.svg)
@@ -373,7 +435,9 @@ print("P(96 ≤ X ≤ 104) =", round(X.cdf(104) - X.cdf(96), 3))
 - **À droite.** L'aire entre 96 et 104 est la bande centrale $\pm\sigma$ : ≈ 68,3 %.
 - **Interprétation.** Toute probabilité normale se lit comme une aire sous la cloche.
 
-## Exercice 2 — Surveiller une machine par des moyennes de 4 pièces
+## Exercice 3 — Surveiller une machine par des moyennes de 4 pièces
+
+**Difficulté : 3/5**
 
 Une machine produit des arbres $X \sim \mathcal{N}(20{,}00 \,; 0{,}02^2)$. Toutes les heures, on mesure 4 arbres et on calcule leur moyenne $\bar{X}$. On déclenche une alerte si $\bar{X}$ dépasse 20,03 mm.
 
@@ -430,10 +494,10 @@ donc $P(\bar{X} > 20{,}03) = 1 - \Phi(-1) = \Phi(1) \approx 0{,}841$.
 ```python run
 from statistics import NormalDist
 sigma_mean = 0.02 / 4 ** 0.5
-print("σ de la moyenne :", sigma_mean)
-print("fausse alerte :", round(1 - NormalDist(20.00, sigma_mean).cdf(20.03), 5))
-print("alerte si μ = 20,04 :", round(1 - NormalDist(20.04, sigma_mean).cdf(20.03), 3))
-print("avec une pièce isolée :", round(1 - NormalDist(20.04, 0.02).cdf(20.03), 3))
+print(f"σ de la moyenne : {sigma_mean}".replace(".", ","))
+print(f"fausse alerte : {round(1 - NormalDist(20.00, sigma_mean).cdf(20.03), 5)}".replace(".", ","))
+print(f"alerte si μ = 20,04 : {round(1 - NormalDist(20.04, sigma_mean).cdf(20.03), 3)}".replace(".", ","))
+print(f"avec une pièce isolée : {round(1 - NormalDist(20.04, 0.02).cdf(20.03), 3)}".replace(".", ","))
 ```
 
 ![Deux cloches de moyennes de 4 pièces (σ = 0,01) : centrée en 20,00 (bleu) et en 20,04 (violet) ; limite d'alerte à 20,03 ; aire violette au-delà de la limite, ≈ 84,1 % ; aire bleue au-delà, ≈ 0,135 %, invisible](img/norm-graphe-ex2.svg)
@@ -445,7 +509,163 @@ print("avec une pièce isolée :", round(1 - NormalDist(20.04, 0.02).cdf(20.03),
 - **Cloche violette.** La machine décalée à 20,04 a son sommet au-delà de la limite : ≈ 84,1 % de son aire est à droite du trait.
 - **Interprétation.** Un décalage de la machine se voit très vite sur la moyenne d'un échantillon.
 
-## Exercice 3 — Un décalage de réglage (exercice pivot : réglage et rebuts)
+## Exercice 4 — Quelle dispersion pour 99 % de pièces conformes ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une cote doit valoir $50 \pm 0{,}03$ mm. La machine est centrée en 50,00 mm, et la cote suit une loi normale d'écart type $\sigma$. Le client exige au moins 99 % de pièces conformes.
+
+1. Écrire la condition sur $\sigma$ à l'aide de la variable $Z = (X - 50) / \sigma$.
+2. Trouver le réel $u$ tel que $P(-u \leq Z \leq u) = 0{,}99$, puis l'écart type maximal.
+3. La machine a un écart type de 0,013 mm. Atteint-elle l'objectif ?
+
+**Solution**
+
+1. **Condition.** Les limites 49,97 et 50,03 correspondent à $z = \pm 0{,}03 / \sigma$ : il faut $P(-0{,}03 / \sigma \leq Z \leq 0{,}03 / \sigma) \geq 0{,}99$.
+2. **Seuil.** Chaque queue doit valoir au plus 0,005, donc $u$ vérifie $P(Z \leq u) = 0{,}995$ : $u \approx 2{,}576$. D'où $\sigma \leq 0{,}03 / 2{,}576 \approx 0{,}0116$ mm.
+3. **Machine réelle.** $0{,}013 > 0{,}0116$ : non. Les limites ne sont qu'à $0{,}03 / 0{,}013 \approx 2{,}31$ écarts types, et la machine ne fait qu'environ 97,9 % de pièces conformes.
+
+::: demonstration
+
+**Données.** Cote $50 \pm 0{,}03$ mm ; $X \sim \mathcal{N}(50 \,; \sigma^2)$ ; objectif : au moins 99 % de pièces conformes ; machine réelle : $\sigma = 0{,}013$ mm.
+
+**On cherche.** L'écart type maximal $\sigma_{\max}$, puis la proportion conforme de la machine réelle.
+
+**Raisonnement.** Démonstration directe : on standardise, on utilise la symétrie de la cloche, puis on inverse la fonction de répartition de $Z$.
+
+**Étape 1, la standardisation.** Les limites deviennent :
+
+$$z = \frac{49{,}97 - 50}{\sigma} = -\frac{0{,}03}{\sigma} \qquad z = \frac{50{,}03 - 50}{\sigma} = \frac{0{,}03}{\sigma}$$
+
+**Étape 2, le seuil $u$.** Par symétrie, $P(-u \leq Z \leq u) = 2\,P(Z \leq u) - 1$. On veut cette probabilité égale à 0,99 :
+
+$$2\,P(Z \leq u) - 1 = 0{,}99$$
+
+On ajoute 1 aux deux membres, puis on divise par 2 :
+
+$$P(Z \leq u) = 0{,}995 \quad \text{d'où} \quad u \approx 2{,}576$$
+
+**Étape 3, l'écart type maximal.** La proportion conforme croît avec $0{,}03 / \sigma$ ; il faut donc $0{,}03 / \sigma \geq 2{,}576$ :
+
+$$\sigma \leq \frac{0{,}03}{2{,}576} \approx 0{,}0116 \text{ mm}$$
+
+**Étape 4, la machine réelle.** Avec $\sigma = 0{,}013$ mm, les limites sont à $0{,}03 / 0{,}013 \approx 2{,}31$ écarts types :
+
+$$P(-2{,}31 \leq Z \leq 2{,}31) = 2\,P(Z \leq 2{,}31) - 1 \approx 0{,}979$$
+
+**Conclusion.** Il faut $\sigma \leq 0{,}0116$ mm ; avec $\sigma = 0{,}013$ mm, la machine ne fait qu'environ 97,9 % de pièces conformes : l'objectif n'est pas atteint.
+
+:::
+
+```python run
+from statistics import NormalDist
+
+HALF_TOLERANCE = 0.03   # mm
+TARGET = 0.99
+REAL_SD = 0.013         # mm
+
+
+def fr(value, digits=4):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+z = NormalDist()
+u = z.inv_cdf((1 + TARGET) / 2)
+sd_max = HALF_TOLERANCE / u
+k = HALF_TOLERANCE / REAL_SD
+conforming = 2 * z.cdf(k) - 1
+print(f"u ≈ {fr(u, 3)} ; σ maximal ≈ {fr(sd_max)} mm")
+print(f"machine réelle : limites à {fr(k, 2)} σ, conformes ≈ {fr(conforming, 3)}")
+print(f"objectif atteint : {'oui' if conforming >= TARGET else 'non'}")
+```
+
+![Exercice 4 : cote de 50 ± 0,03 mm, machine centrée en 50,00 ; pour 99 % de pièces conformes, les limites 49,97 et 50,03 doivent être à 2,576 σ de la moyenne, d'où σ ≈ 0,0116 mm au plus ; l'aire bleue vaut 0,99, chaque queue orange 0,005](img/norm-sigma-max.svg)
+
+**Sur le graphe.**
+
+- **Limites rouges.** Les cotes 49,97 et 50,03 mm, fixées par le client.
+- **Aire bleue.** Avec $\sigma \approx 0{,}0116$ mm, elle vaut exactement 0,99 ; les deux queues orange se partagent le 1 % restant.
+- **Interprétation.** Une machine plus dispersée élargit la cloche : les queues grossissent au-delà des limites rouges.
+
+## Exercice 5 — Combien de pièces mesurer ?
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une machine produit des arbres de diamètre $X \sim \mathcal{N}(\mu \,; 0{,}02^2)$, en mm ; $\mu$ est inconnu. Pour vérifier le réglage, on mesure $n$ arbres et on calcule leur moyenne $\bar{X}$. On veut que $\bar{X}$ tombe à moins de 0,005 mm de $\mu$ avec une probabilité d'au moins 95 %.
+
+1. Quelle est la loi de $\bar{X}$ ?
+2. On admet que $P(-1{,}96 \leq Z \leq 1{,}96) \approx 0{,}95$ pour $Z \sim \mathcal{N}(0 \,; 1)$. Montrer que la condition s'écrit $1{,}96 \times 0{,}02 / \sqrt{n} \leq 0{,}005$.
+3. En déduire le nombre minimal d'arbres à mesurer.
+4. Le régleur mesure seulement 4 arbres. Quelle précision obtient-il, au même niveau de 95 % ?
+
+**Solution**
+
+1. **Loi de la moyenne.** $\bar{X} \sim \mathcal{N}(\mu \,; 0{,}02^2 / n)$, d'écart type $0{,}02 / \sqrt{n}$.
+2. **Condition.** 95 % des moyennes tombent à moins de $1{,}96$ écart type de $\mu$, soit à moins de $1{,}96 \times 0{,}02 / \sqrt{n}$. Cette distance doit être d'au plus 0,005 mm.
+3. **Nombre minimal.** $\sqrt{n} \geq 1{,}96 \times 0{,}02 / 0{,}005 = 7{,}84$, donc $n \geq 61{,}47$ : il faut mesurer 62 arbres.
+4. **Avec 4 arbres.** $1{,}96 \times 0{,}02 / 2 = 0{,}0196$ mm : une précision environ quatre fois moins bonne.
+
+::: demonstration
+
+**Données.** $X \sim \mathcal{N}(\mu \,; 0{,}02^2)$ ; précision voulue : 0,005 mm ; niveau : 95 % ; $P(-1{,}96 \leq Z \leq 1{,}96) \approx 0{,}95$.
+
+**On cherche.** Le nombre minimal $n$ d'arbres, puis la précision obtenue avec 4 arbres.
+
+**Raisonnement.** Démonstration directe : loi de la moyenne d'un échantillon, standardisation, puis résolution d'une inéquation.
+
+**Étape 1, la loi de $\bar{X}$.** La moyenne de $n$ pièces indépendantes d'un processus normal suit :
+
+$$\bar{X} \sim \mathcal{N}\left(\mu \,;\, \frac{0{,}02^2}{n}\right) \qquad \sigma_{\bar{X}} = \frac{0{,}02}{\sqrt{n}}$$
+
+**Étape 2, la condition.** On standardise : $Z = (\bar{X} - \mu) / \sigma_{\bar{X}}$. L'événement $|\bar{X} - \mu| \leq 1{,}96\,\sigma_{\bar{X}}$ a pour probabilité 0,95. Il faut donc :
+
+$$1{,}96 \times \frac{0{,}02}{\sqrt{n}} \leq 0{,}005$$
+
+**Étape 3, la résolution.** On multiplie les deux membres par $\sqrt{n} / 0{,}005$, qui est positif :
+
+$$\sqrt{n} \geq \frac{1{,}96 \times 0{,}02}{0{,}005} = 7{,}84$$
+
+On élève au carré, les deux membres étant positifs :
+
+$$n \geq 7{,}84^2 = 61{,}4656$$
+
+**Étape 4, avec 4 arbres.** On remplace $n$ par 4 :
+
+$$1{,}96 \times \frac{0{,}02}{\sqrt{4}} = 0{,}0196 \text{ mm}$$
+
+**Conclusion.** Il faut mesurer au moins 62 arbres ; avec 4 arbres, la moyenne n'est sûre qu'à 0,0196 mm près, au niveau de 95 %.
+
+:::
+
+```python run
+from math import sqrt, ceil
+
+SD = 0.02          # mm, one shaft
+PRECISION = 0.005  # mm
+Z_95 = 1.96
+SMALL_SAMPLE = 4
+
+
+def fr(value, digits=4):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+n_min = (Z_95 * SD / PRECISION) ** 2
+n = ceil(n_min)
+print(f"n ≥ {fr(n_min)} : il faut {n} arbres")
+print(f"demi-largeur avec {n} arbres : {fr(Z_95 * SD / sqrt(n), 5)} mm")
+print(f"avec {SMALL_SAMPLE} arbres : {fr(Z_95 * SD / sqrt(SMALL_SAMPLE))} mm")
+```
+
+![Exercice 5 : demi-largeur 1,96 × 0,02 / √n de l'intervalle où tombent 95 % des moyennes de n pièces, en mm, pour n de 4 à 100 ; n = 4 : 0,0196 ; elle passe sous l'objectif 0,005 mm à partir de n ≈ 61,5 : il faut n = 62 pièces](img/norm-echantillon.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La demi-largeur décroît comme $1 / \sqrt{n}$ : vite au début, puis de plus en plus lentement.
+- **Point vert.** Elle croise l'objectif de 0,005 mm vers $n = 61{,}5$ : on arrondit à 62 arbres.
+- **Interprétation.** Pour diviser l'incertitude par 2, il faut 4 fois plus de mesures.
+
+## Exercice 6 — Un décalage de réglage
+
+**Difficulté : 4/5**
 
 **Énoncé.** Un arbre doit être usiné à $\varnothing 20 \pm 0{,}06$ mm. Le processus produit $X \sim \mathcal{N}(20{,}00 \,; 0{,}02^2)$, et l'atelier fabrique 5 000 arbres par semaine.
 
@@ -489,9 +709,9 @@ Z = NormalDist()
 for mu in (20.00, 20.04):
     X = NormalDist(mu, 0.02)
     p_ok = X.cdf(20.06) - X.cdf(19.94)
-    print(f"μ = {mu:.2f} : conformes {p_ok:.4f}, rebuts par semaine {5000 * (1 - p_ok):.1f}")
+    print(f"μ = {mu:.2f} : conformes {p_ok:.4f}, rebuts par semaine {5000 * (1 - p_ok):.1f}".replace(".", ","))
 delta = 0.06 - 0.02 * Z.inv_cdf(0.99)
-print(f"décalage pour 1 % de rebut : {delta:.3f} mm")
+print(f"décalage pour 1 % de rebut : {delta:.3f} mm".replace(".", ","))
 ```
 
 ::: demonstration
@@ -527,8 +747,8 @@ from statistics import NormalDist
 for mu in (20.00, 20.04):
     X = NormalDist(mu, 0.02)
     p_ok = X.cdf(20.06) - X.cdf(19.94)
-    print(f"μ = {mu:.2f} : conformes {p_ok:.4f}, rebuts {5000 * (1 - p_ok):.1f}")
-print("δ =", round(0.06 - 0.02 * NormalDist().inv_cdf(0.99), 3), "mm")
+    print(f"μ = {mu:.2f} : conformes {p_ok:.4f}, rebuts {5000 * (1 - p_ok):.1f}".replace(".", ","))
+print(f"δ = {round(0.06 - 0.02 * NormalDist().inv_cdf(0.99), 3)} mm".replace(".", ","))
 ```
 
 ![Deux cloches N(20 ; 0,02²) en bleu et N(20,04 ; 0,02²) en violet, limites de tolérance 19,94 et 20,06 en rouge ; la cloche décalée déborde au-dessus de 20,06 avec une aire rouge de ≈ 15,9 %](img/norm-graphe-ex3.svg)
@@ -539,7 +759,117 @@ print("δ =", round(0.06 - 0.02 * NormalDist().inv_cdf(0.99), 3), "mm")
 - **Cloche violette.** Elle a glissé de 0,04 mm vers la droite : la limite haute n'est plus qu'à un écart type de son sommet.
 - **Interprétation.** L'aire rouge au-delà de 20,06 représente alors ≈ 15,9 % des arbres : il faut recentrer.
 
-**Décision : on recentre immédiatement la machine sur 20,00 mm, et on la surveille par la moyenne de 4 arbres toutes les heures (limites 20,00 ± 0,03 mm, exercice 2), parce qu'un décalage d'environ 0,013 mm suffit à atteindre 1 % de rebut, et qu'à 0,04 mm on perd environ 793 arbres par semaine.**
+**Décision : on recentre immédiatement la machine sur 20,00 mm, et on la surveille par la moyenne de 4 arbres toutes les heures (limites 20,00 ± 0,03 mm, exercice 3), parce qu'un décalage d'environ 0,013 mm suffit à atteindre 1 % de rebut, et qu'à 0,04 mm on perd environ 793 arbres par semaine.**
+
+## Exercice 7 — Régler un alésage quand les erreurs n'ont pas le même prix (exercice pivot : réglage)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un centre d'usinage réalise des alésages de cote 30,00 à 30,10 mm. Le diamètre $X$ suit la loi $\mathcal{N}(\mu \,; 0{,}02^2)$, où $\mu$ est le réglage choisi par l'opérateur.
+
+Un alésage trop petit se reprend à l'alésoir pour 2 € ; un alésage trop grand part au rebut, pour 20 €. L'atelier fait 10 000 alésages par semaine, et il règle aujourd'hui la machine au milieu de la tolérance, à 30,05 mm.
+
+![Exercice 7, l'alésage : cote de 30,00 à 30,10 mm, σ = 0,02 mm ; réglage μ = 30,05 ; un alésage trop petit (sous 30,00) : retouche : 2 € ; un alésage trop grand (au-dessus de 30,10) : rebut : 20 €](img/norm-alesage.svg)
+
+**Rappel.** Les [intégrales](../fil-1-linearite/integrales.md) : si $f$ est continue, $F(x) = \int_a^x f(t)\,dt$ est dérivable et $F' = f$. Ici, la fonction de répartition $\Phi$ de $\mathcal{N}(0 \,; 1)$ a pour dérivée la densité $\varphi(z) = e^{-z^2/2} / \sqrt{2\pi}$.
+
+**Rappel.** Le [logarithme népérien](../fil-1-linearite/exponentielle-logarithme.md) : pour $a > 0$, $e^{x} = a$ équivaut à $x = \ln a$.
+
+1. Calculer le coût moyen de non-qualité d'un alésage au réglage centré, $\mu = 30{,}05$ mm.
+2. On note $z_1 = (30 - \mu) / 0{,}02$ et $z_2 = (30{,}10 - \mu) / 0{,}02$. Montrer que le coût moyen vaut $C(\mu) = 2\,\Phi(z_1) + 20\,\big(1 - \Phi(z_2)\big)$, puis que $C'(\mu) = 50\,\big(20\,\varphi(z_2) - 2\,\varphi(z_1)\big)$.
+3. Résoudre $C'(\mu) = 0$. On remarquera que $z_2 = z_1 + 5$.
+4. Calculer le coût au réglage optimal et l'économie par semaine.
+
+**Solution**
+
+1. **Réglage centré.** Les limites sont à $\pm 2{,}5$ écarts types : chaque queue vaut $\Phi(-2{,}5) \approx 0{,}0062$. Donc $C(30{,}05) = 22 \times 0{,}0062 \approx 0{,}1366$ €.
+2. **Coût et dérivée.** $P(X < 30) = \Phi(z_1)$ et $P(X > 30{,}10) = 1 - \Phi(z_2)$. On dérive : $z_1$ et $z_2$ ont pour dérivée $-1 / 0{,}02 = -50$, d'où $C'(\mu) = -100\,\varphi(z_1) + 1\,000\,\varphi(z_2)$.
+3. **Réglage optimal.** $C'(\mu) = 0$ donne $\varphi(z_1) / \varphi(z_2) = 10$, soit $(z_2^2 - z_1^2) / 2 = \ln 10$. Avec $z_2 = z_1 + 5$ : $z_1 \approx -2{,}039$, donc $\mu \approx 30{,}041$ mm.
+4. **Économie.** $C(30{,}041) \approx 0{,}0721$ € par alésage, contre 0,1366 € : l'atelier économise environ 645 € par semaine.
+
+::: demonstration
+
+**Données.** $X \sim \mathcal{N}(\mu \,; 0{,}02^2)$ ; tolérance de 30,00 à 30,10 mm ; retouche : 2 € ; rebut : 20 € ; 10 000 alésages par semaine.
+
+**On cherche.** $C(30{,}05)$, l'expression de $C(\mu)$ et de $C'(\mu)$, le réglage qui annule $C'$, puis l'économie hebdomadaire.
+
+**Raisonnement.** Démonstration directe : espérance d'un coût à trois valeurs, dérivation d'une composée, puis résolution d'une équation grâce au logarithme.
+
+**Étape 1, le coût moyen.** Le coût vaut 2 € avec la probabilité $P(X < 30)$, 20 € avec $P(X > 30{,}10)$, et 0 € sinon. On standardise les deux limites :
+
+$$C(\mu) = 2\,\Phi(z_1) + 20\,\big(1 - \Phi(z_2)\big)$$
+
+Au réglage centré, $z_1 = -2{,}5$ et $z_2 = 2{,}5$. Par symétrie, $1 - \Phi(2{,}5) = \Phi(-2{,}5) \approx 0{,}00621$ :
+
+$$C(30{,}05) = 22 \times 0{,}00621 \approx 0{,}1366 \text{ €}$$
+
+**Étape 2, la dérivée.** $\Phi' = \varphi$, et $z_1$, $z_2$ sont des fonctions affines de $\mu$ de coefficient $-50$. La dérivée de $\Phi(z_1)$ est donc $-50\,\varphi(z_1)$ :
+
+$$C'(\mu) = -100\,\varphi(z_1) + 1\,000\,\varphi(z_2) = 50\,\big(20\,\varphi(z_2) - 2\,\varphi(z_1)\big)$$
+
+**Étape 3, l'équation.** $C'(\mu) = 0$ équivaut à $20\,\varphi(z_2) = 2\,\varphi(z_1)$. On écrit le quotient des densités :
+
+$$\frac{\varphi(z_1)}{\varphi(z_2)} = e^{(z_2^2 - z_1^2)/2} = 10$$
+
+On passe au logarithme, puis on factorise $z_2^2 - z_1^2 = (z_2 - z_1)(z_2 + z_1)$, avec $z_2 - z_1 = 5$ :
+
+$$5\,(2 z_1 + 5) = 2 \ln 10$$
+
+On isole $z_1$ :
+
+$$z_1 = \frac{1}{2}\left(\frac{2 \ln 10}{5} - 5\right) \approx -2{,}0395$$
+
+Donc $\mu = 30 - 0{,}02\,z_1 \approx 30{,}0408$ mm. Pour $\mu$ plus petit, $C' < 0$ ; pour $\mu$ plus grand, $C' > 0$ : c'est un minimum.
+
+**Étape 4, le coût optimal.** Avec $z_1 \approx -2{,}0395$ et $z_2 \approx 2{,}9605$ :
+
+$$C(30{,}0408) \approx 2 \times 0{,}0207 + 20 \times 0{,}00154 \approx 0{,}0721 \text{ €}$$
+
+L'économie vaut $(0{,}1366 - 0{,}0721) \times 10\,000 \approx 645$ € par semaine.
+
+**Conclusion.** Le réglage optimal est $\mu \approx 30{,}041$ mm, sous le milieu de la tolérance ; le coût moyen passe de 0,1366 € à 0,0721 € par alésage, soit environ 645 € d'économie par semaine.
+
+:::
+
+```python run
+from math import log
+from statistics import NormalDist
+
+LOWER, UPPER = 30.00, 30.10   # mm
+SD = 0.02                     # mm
+REWORK, SCRAP = 2, 20         # €
+PER_WEEK = 10_000
+CENTRED = 30.05               # mm
+
+z = NormalDist()
+
+
+def fr(value, digits=4):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def cost(mu):
+    return REWORK * z.cdf((LOWER - mu) / SD) + SCRAP * (1 - z.cdf((UPPER - mu) / SD))
+
+gap = (UPPER - LOWER) / SD
+z_1 = (2 * log(SCRAP / REWORK) / gap - gap) / 2
+best = LOWER - SD * z_1
+print(f"réglage centré : C ≈ {fr(cost(CENTRED))} €")
+print(f"z1 ≈ {fr(z_1)} ; réglage optimal μ ≈ {fr(best)} mm ; C ≈ {fr(cost(best))} €")
+print(f"contrôle : C un peu plus haut de part et d'autre : {'oui' if cost(best - 0.001) > cost(best) < cost(best + 0.001) else 'non'}")
+print(f"économie ≈ {fr((cost(CENTRED) - cost(best)) * PER_WEEK, 0)} € par semaine")
+```
+
+![Exercice 7 : coût moyen de non-qualité C(μ) par alésage, en euros, en fonction du réglage μ de 30,00 à 30,10 mm ; minimum : 0,0721 € en μ ≈ 30,041 mm ; au réglage centré 30,05 mm, C ≈ 0,1366 € ; courbe tracée tant que C ≤ 1 €](img/norm-alesage-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Le coût moyen, tracé à partir de $C(\mu)$ : il vaut environ 1 € à $\mu = 30{,}00$, où la moitié des alésages est trop petite, et s'envole vers la droite, où les rebuts coûtent cher.
+- **Point vert.** Le minimum, en $\mu \approx 30{,}041$ mm : 0,0721 € par alésage.
+- **Point orange.** Le réglage centré, 30,05 mm, coûte presque deux fois plus.
+- **Interprétation.** Quand un rebut coûte dix fois plus qu'une retouche, on règle un peu du côté de la retouche.
+
+**Décision : on règle la machine à 30,04 mm, au plus près de l'optimum 30,041 mm, au lieu de 30,05 mm ; le coût de non-qualité baisse d'environ 640 € par semaine.**
 
 # Ce qu'il faut retenir
 
@@ -558,11 +888,15 @@ print("δ =", round(0.06 - 0.02 * NormalDist().inv_cdf(0.99), 3), "mm")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
+| Lire une proportion sans table | repères $\mu \pm \sigma$, $\pm 2\sigma$, $\pm 3\sigma$ | Les formules, exercice 1 |
 | Passer à la loi standard | $Z = \frac{X - \mu}{\sigma}$ | Les formules |
 | Proportion de pièces conformes | placer les limites en nombre de $\sigma$ | Exemple travaillé |
-| Lire une probabilité | aire sous la cloche, table ou Python | Exercice 1 |
-| Surveiller par des moyennes | $\sigma_{\bar{X}} = \sigma/\sqrt{n}$, limites $\pm 3\sigma/\sqrt{n}$ | Exercice 2 |
-| Chiffrer un décalage de réglage | recalculer les $z$ des limites | Exercice 3 |
+| Lire une probabilité | aire sous la cloche, table ou Python | Exercice 2 |
+| Trouver l'écart type maximal | $P(Z \leq u) = 0{,}995$, puis $\sigma \leq$ demi-tolérance $/ u$ | Exercice 4 |
+| Surveiller par des moyennes | $\sigma_{\bar{X}} = \sigma/\sqrt{n}$, limites $\pm 3\sigma/\sqrt{n}$ | Exercice 3 |
+| Choisir la taille d'un échantillon | $1{,}96\,\sigma / \sqrt{n} \leq$ précision | Exercice 5 |
+| Chiffrer un décalage de réglage | recalculer les $z$ des limites | Exercice 6 |
+| Régler au moindre coût | dériver $C(\mu)$, avec $\Phi' = \varphi$ | Exercice 7 |
 | Approcher une binomiale | $\mu = np$, $\sigma = \sqrt{np(1-p)}$ | Les formules |
 
 # Ressources et liens
