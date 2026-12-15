@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : graphe pondéré S-A 4, S-B 1, B-A 2, A-T 1, B-T 6 ; coûts finaux S 0, B 1, A 3, T 4 ; plus court chemin S, B, A, T de longueur 4 (vert)</title>
+<rect x="1" y="1" width="818" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="152.6" y1="191.9" x2="387.4" y2="108.1" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="140.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">4</text>
+<line x1="152.6" y1="208.1" x2="387.4" y2="291.9" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="272.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">1</text>
+<line x1="410.0" y1="276.0" x2="410.0" y2="124.0" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="426.0" y="205.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+<line x1="432.6" y1="108.1" x2="667.4" y2="191.9" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="140.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">1</text>
+<line x1="432.6" y1="291.9" x2="667.4" y2="208.1" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="272.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="130.0" cy="200.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="205.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">S</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="244.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="410.0" cy="100.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="105.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="66.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">3 (B)</text>
+<circle cx="410.0" cy="300.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="305.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="344.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">1 (S)</text>
+<circle cx="690.0" cy="200.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="205.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">T</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="244.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">4 (A)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le plus court chemin de S à T</text>
+</svg>

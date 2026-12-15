@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : 1. allées M-A 2, M-B 5, A-B 2, A-C 6, B-C 3, B-D 7, C-D 2 (minutes) ; plus court chemin M, A, B, C, D de 9 min. 2. Allée B-C fermée (rouge) : plus court chemin M, A, C, D de 10 min</title>
+<rect x="1" y="1" width="898" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="77.8" y1="193.9" x2="152.2" y2="126.1" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="103.0" y="154.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+<line x1="77.8" y1="226.1" x2="152.2" y2="293.9" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="103.0" y="278.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">5</text>
+<line x1="170.0" y1="134.0" x2="170.0" y2="286.0" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="182.0" y="215.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+<line x1="194.0" y1="110.0" x2="276.0" y2="110.0" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="235.0" y="100.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">6</text>
+<line x1="183.1" y1="289.9" x2="286.9" y2="130.1" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="247.0" y="224.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">3</text>
+<line x1="193.1" y1="303.4" x2="356.9" y2="256.6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="275.0" y="300.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">7</text>
+<line x1="311.9" y1="130.8" x2="368.1" y2="229.2" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="354.0" y="176.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+<line x1="527.8" y1="193.9" x2="602.2" y2="126.1" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="553.0" y="154.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+<line x1="527.8" y1="226.1" x2="602.2" y2="293.9" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="553.0" y="278.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">5</text>
+<line x1="620.0" y1="134.0" x2="620.0" y2="286.0" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632.0" y="215.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">2</text>
+<line x1="644.0" y1="110.0" x2="726.0" y2="110.0" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="685.0" y="100.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">6</text>
+<line x1="633.1" y1="289.9" x2="736.9" y2="130.1" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="715.0" y="220.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">fermée</text>
+<line x1="643.1" y1="303.4" x2="806.9" y2="256.6" stroke="#6b7280" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725.0" y="300.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">7</text>
+<line x1="761.9" y1="130.8" x2="818.1" y2="229.2" stroke="#059669" stroke-width="4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="804.0" y="176.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="60.0" cy="210.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="215.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="254.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="170.0" cy="110.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="76.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="170.0" cy="310.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="315.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.0" y="354.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="300.0" cy="110.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="76.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">7</text>
+<circle cx="380.0" cy="250.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="255.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="294.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">9</text>
+<circle cx="510.0" cy="210.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="215.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="254.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="620.0" cy="110.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="76.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="620.0" cy="310.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="315.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="354.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="750.0" cy="110.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750.0" y="76.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">8</text>
+<circle cx="830.0" cy="250.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830.0" y="255.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">D</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="830.0" y="294.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Toutes les allées ouvertes</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="675.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Allée B-C fermée</text>
+</svg>

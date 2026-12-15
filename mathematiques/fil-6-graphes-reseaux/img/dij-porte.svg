@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : trajets du chariot en secondes : M-A 40, M-B 30, A-P 45, B-C 20, C-P 25, A-C 15 ; une porte coupe-feu sur B-C (rouge), fermée 3 fois sur 10, qui fait attendre 60 s</title>
+<rect x="1" y="1" width="818" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="142.1" y1="200.6" x2="357.9" y2="109.4" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="238.0" y="147.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">40</text>
+<line x1="140.5" y1="222.5" x2="279.5" y2="307.5" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="196.0" y="285.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">30</text>
+<line x1="403.4" y1="105.1" x2="676.6" y2="164.9" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="123.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">45</text>
+<line x1="394.2" y1="119.3" x2="505.8" y2="270.7" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="434.0" y="199.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">15</text>
+<line x1="540.0" y1="276.7" x2="680.0" y2="183.3" stroke="#1f2937" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="628.0" y="248.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">25</text>
+<line x1="323.8" y1="316.8" x2="496.2" y2="293.2" stroke="#dc2626" stroke-width="3.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="293.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">20</text>
+<circle cx="120.0" cy="210.0" r="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.0" y="215.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<circle cx="380.0" cy="100.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="105.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="300.0" cy="320.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="325.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="520.0" cy="290.0" r="24" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="295.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="700.0" cy="170.0" r="24" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="175.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">P</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Du magasin M à la presse P (durées en s)</text>
+<rect x="402" y="285" width="16" height="36" rx="3" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="370.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">porte : fermée avec la probabilité 0,3, attente 60 s</text>
+</svg>
