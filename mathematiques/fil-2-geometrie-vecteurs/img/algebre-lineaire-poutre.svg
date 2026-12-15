@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : poutre de 2 m posée sur deux appuis A (x = 0) et B (x = 2 m), charge de 600 N à x = 1,5 m ; l&#x27;équilibre donne RA + RB = 600 et 2 RB = 900, d&#x27;où RA = 150 N et RB = 450 N, flèches de longueur proportionnelle aux forces</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<defs><marker id="mblue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="mviolet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="mgreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="morange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="mdark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="mgrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="mtext" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="mred" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<rect x="180.0" y="221.5" width="300.0" height="17.0" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<polygon points="180.0,238.5 166.0,262.5 194.0,262.5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<polygon points="480.0,238.5 466.0,262.5 494.0,262.5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<line x1="405.0" y1="94.0" x2="405.0" y2="221.5" stroke="#dc2626" stroke-width="3.5" marker-end="url(#mred)"/>
+<line x1="180.0" y1="304.4" x2="180.0" y2="272.5" stroke="#2563eb" stroke-width="3.5" marker-end="url(#mblue)"/>
+<line x1="480.0" y1="368.1" x2="480.0" y2="272.5" stroke="#059669" stroke-width="3.5" marker-end="url(#mgreen)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="412.5" y="123.8" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">600 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="189.0" y="321.4" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">RA = 150 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="471.0" y="321.4" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">RB = 450 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180.0" y="208.8" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="208.8" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<line x1="180.0" y1="77.0" x2="405.0" y2="77.0" stroke="#6b7280" stroke-width="1.3" stroke-dasharray="1 0"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="292.5" y="70.6" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">1,5 m</text>
+<line x1="116.0" y1="400.0" x2="554.0" y2="400.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="120.0" y1="404.0" x2="120.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="556.0" y="405.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">x (m)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="128.0" y="54.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<line x1="180.0" y1="397.0" x2="180.0" y2="403.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="180.0" y="418.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="255.0" y1="397.0" x2="255.0" y2="403.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="255.0" y="418.0" font-size="12" fill="#374151" text-anchor="middle">0,5</text>
+<line x1="330.0" y1="397.0" x2="330.0" y2="403.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="418.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="405.0" y1="397.0" x2="405.0" y2="403.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="405.0" y="418.0" font-size="12" fill="#374151" text-anchor="middle">1,5</text>
+<line x1="480.0" y1="397.0" x2="480.0" y2="403.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="480.0" y="418.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="150.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">RA + RB = 600</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="175.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">2 RB = 1,5 × 600 = 900</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="210.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">det = 1 × 2 − 1 × 0 = 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="245.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">RB = 450 N, RA = 150 N</text>
+</svg>
