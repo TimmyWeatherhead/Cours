@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : arbre d&#x27;hélice d&#x27;un bateau de travail, vue de côté (y vers le haut) : moteur à gauche, arbre plein, de diamètre d, palier avant, palier arrière, hélice en porte-à-faux à droite ; la poussée de l&#x27;hélice comprime l&#x27;arbre, N = −12 kN ; le poids de l&#x27;hélice fléchit l&#x27;arbre, M_f = 150 N·m au palier arrière ; le moteur donne M_t = 600 N·m ; dans la section du palier arrière, point H en haut (fibre tendue par la flexion) et point A en bas (fibre comprimée)</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : l&#x27;arbre d&#x27;hélice d&#x27;un bateau de travail</text>
+<rect x="40.0" y="150.0" width="120.0" height="100.0" fill="#ea580c" fill-opacity="0.25" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="270.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">moteur</text>
+<rect x="160.0" y="186.0" width="560.0" height="28.0" fill="#6b7280" fill-opacity="0.3" stroke="#6b7280" stroke-width="2"/>
+<rect x="316.0" y="176.0" width="28.0" height="48.0" fill="#1f2937" fill-opacity="0.25" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="246.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">palier avant</text>
+<rect x="586.0" y="176.0" width="28.0" height="48.0" fill="#1f2937" fill-opacity="0.25" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="246.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">palier arrière</text>
+<polygon points="720,130 744,192 744,208 720,270 708,208 708,192" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760.0" y="140.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">hélice</text>
+<line x1="800.0" y1="200.0" x2="752.0" y2="200.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="806.0" y="204.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">poussée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="806.0" y="222.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">N = −12 kN</text>
+<line x1="726.0" y1="274.0" x2="726.0" y2="315.0" stroke="#7c3aed" stroke-width="3"/>
+<polygon points="726.0,324.0 721.0,315.0 731.0,315.0" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="316.0" font-size="12" fill="#7c3aed" text-anchor="end" font-weight="bold">poids : M_f = 150 N·m au palier</text>
+<line x1="180.0" y1="100.0" x2="560.0" y2="100.0" stroke="#059669" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="92.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">M_t = 600 N·m</text>
+<line x1="600.0" y1="160.0" x2="600.0" y2="240.0" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="600.0" cy="186.0" r="5" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="612.0" y="178.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">H</text>
+<circle cx="600.0" cy="214.0" r="5" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="612.0" y="230.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="330.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">H : fibre du haut, tendue par la flexion</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="352.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">A : fibre du bas, comprimée par la flexion et par la poussée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="40.0" y="400.0" font-size="12" fill="#6b7280" text-anchor="start">vue de côté (schéma), y vers le haut</text>
+</svg>

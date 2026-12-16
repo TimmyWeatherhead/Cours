@@ -346,7 +346,7 @@ Pour trouver le coin, on regarde le signe de chaque terme : le coin le plus tend
 | $I_{Gz}$, $I_{Gy}$ | moments quadratiques autour de $(G, \vec{z})$ et $(G, \vec{y})$ (mm⁴) | 1 317 et 101 cm⁴ pour l'IPE 180 |
 | $W_{el,z}$, $W_{el,y}$ | modules de flexion $I_{Gz}/v_y$ et $I_{Gy}/v_z$ (mm³) | 146,3 et 22,2 cm³ pour l'IPE 180 |
 | $y_0$ | position de l'axe neutre en flexion composée (mm) | $-1{,}44$ mm pour le poteau en tube 140 × 140 × 8 |
-| $\alpha$, $\beta$ | angles du vecteur moment et de l'axe neutre avec $\vec{z}$ | 2,9° et 33,1° pour le bras poussé de l'exercice 2 |
+| $\alpha$, $\beta$ | angles du vecteur moment et de l'axe neutre avec $\vec{z}$ | 2,9° et 33,1° pour le bras poussé de l'exercice 3 |
 | $\theta$ | angle du bras de la potence avec $\vec{y}$ | 45° : position la plus défavorable pour un tube carré |
 | $R_{pe}$ | résistance pratique, $R_e/s$ (MPa) | 78,3 MPa, S235 avec $s = 3$ |
 
@@ -429,7 +429,7 @@ L'axe neutre est décalé de 1,44 mm, du côté opposé au bras : la compression
 - **Point vert.** L'axe neutre, en $y = -1{,}44$ mm, presque en $G$.
 - **Interprétation.** La compression ne pèse que 2 % de la contrainte maximale ; c'est la flexion qui dimensionne le poteau, et le tube 140 travaille à 75 % de $R_{pe}$.
 
-**Décision provisoire : le tube 140 × 140 × 8 convient quand le bras est dans l'axe $\vec{y}$. Mais le bras tourne : l'exercice 3 vérifie toutes ses positions.**
+**Décision provisoire : le tube 140 × 140 × 8 convient quand le bras est dans l'axe $\vec{y}$. Mais le bras tourne : l'exercice 6 vérifie toutes ses positions.**
 
 # Pièges classiques
 
@@ -443,7 +443,84 @@ L'axe neutre est décalé de 1,44 mm, du côté opposé au bras : la compression
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le bâti en C d'une presse d'atelier
+## Exercice 1 — Le tirant d'une chape tiré de travers
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un tirant d'acier de section rectangulaire 20 × 60 mm ($b = 20$ mm suivant $\vec{z}$, $h = 60$ mm suivant $\vec{y}$) est tiré par $N = 24$ kN. À cause d'un défaut de la chape, l'effort passe à $e = 10$ mm au-dessus de $G$ : $M_{fz} = -N\,e$.
+
+1. Calculer $S$, $I_{Gz}$ et la contrainte de traction seule $N/S$.
+2. Calculer la contrainte en haut ($y = 30$ mm) et en bas ($y = -30$ mm).
+3. Que vaut le rapport $e/h$ ? Que remarque-t-on en bas ?
+
+**Solution**
+
+1. **Section.** $S = 1\,200$ mm², $I_{Gz} = 20 \times 60^3/12 = 360\,000$ mm⁴ et $N/S = 20$ MPa.
+2. **Fibres extrêmes.** $M_{fz} = -240\,000$ N·mm ; la flexion apporte $\pm 20$ MPa : 40 MPa en haut, 0 MPa en bas.
+3. **Noyau central.** $e/h = 1/6$ : l'effort est juste au bord du noyau central, la fibre du bas n'est plus du tout tendue.
+
+::: demonstration
+
+**Données.** $b = 20$ mm ; $h = 60$ mm ; $N = 24\,000$ N ; $e = 10$ mm ; $M_{fz} = -N\,e$.
+
+**On cherche.** $S$, $I_{Gz}$, $N/S$, puis $\sigma(30)$ et $\sigma(-30)$.
+
+**Raisonnement.** Démonstration directe : on applique la formule de la flexion composée $\sigma = N/S - M_{fz}\,y/I_{Gz}$ aux deux fibres extrêmes.
+
+:::: calcul Contraintes dans le tirant excentré
+- [3] Contrainte en flexion composée :
+
+  $$\sigma(y) = \frac{N}{S} - \frac{M_{fz}\,y}{I_{Gz}}$$
+
+- [4] $S = 20 \times 60 = 1\,200$ mm², $I_{Gz} = 360\,000$ mm⁴, $N/S = 24\,000/1\,200 = 20$ MPa et $M_{fz} = -24\,000 \times 10 = -240\,000$ N·mm.
+- [4] La fonction $\sigma(y) = 20 + 240\,000\,y/360\,000 = 20 + 0{,}667\,y$ est affine.
+- [4] En haut, $y = 30$ mm : $20 + 20 = 40$ MPa. En bas, $y = -30$ mm : $20 - 20 = 0$ MPa.
+- [1] Résultat :
+
+  $$\sigma_{\text{haut}} = 40 \text{ MPa} \qquad \sigma_{\text{bas}} = 0 \text{ MPa} \qquad \frac{e}{h} = \frac{1}{6}$$
+
+::::
+
+**Conclusion.** $S = 1\,200$ mm², $I_{Gz} = 360\,000$ mm⁴, $N/S = 20$ MPa ; 40 MPa en haut et 0 MPa en bas : avec $e = h/6$, la contrainte maximale double.
+
+:::
+
+```python run
+WIDTH = 20.0      # mm, along z
+HEIGHT = 60.0     # mm, along y
+FORCE = 24_000.0  # N, tension
+OFFSET = 10.0     # mm above G
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+area = WIDTH * HEIGHT
+inertia = WIDTH * HEIGHT ** 3 / 12
+moment = -FORCE * OFFSET
+
+
+def sigma(y):
+    return FORCE / area - moment * y / inertia + 0.0
+
+
+print(f"S = {fr(area)} mm², I_Gz = {fr(inertia)} mm⁴, N/S = {fr(FORCE / area)} MPa")
+print(f"haut : {fr(sigma(HEIGHT / 2))} MPa, bas : {fr(sigma(-HEIGHT / 2))} MPa")
+print(f"e/h = {fr(OFFSET / HEIGHT, 3)} (1/6 = {fr(1 / 6, 3)})")
+```
+
+![Exercice 1 : graphe exact de σ(y) = 20 + 0,667 y MPa dans le tirant 20 × 60 mm tiré par N = 24 kN à e = 10 mm au-dessus de G, y de −30 à 30 mm ; traction seule 20 MPa en tirets ; 40 MPa en haut, 0 MPa en bas](img/fco-tirant.svg)
+
+**Sur le graphe.**
+
+- **Tirets verts.** La traction seule donnerait 20 MPa partout.
+- **Droite bleue.** Avec l'excentrement, la contrainte va de 0 en bas à 40 MPa en haut : elle a doublé sur la fibre du haut.
+- **Interprétation.** Un petit défaut d'alignement, $h/6$, suffit à doubler la contrainte maximale ; on soigne l'alignement des chapes.
+
+## Exercice 2 — Le bâti en C d'une presse d'atelier
+
+**Difficulté : 2/5**
 
 Une presse d'atelier a un bâti en C, en acier S235, avec $s = 3$. Le coulisseau serre la pièce avec $F = 30$ kN, dans l'axe de la presse. La colonne du bâti a une section rectangulaire $b = 40$ mm (suivant $\vec{z}$), $h = 120$ mm (suivant $\vec{y}$) ; l'axe de la presse est à $e = 200$ mm de son centre de gravité $G$.
 
@@ -523,7 +600,7 @@ print(f"part de N : {100 * sigma_normal / sigma_press_side:.0f} %")
 print(f"F max = {force_max / 1000:.1f} kN")
 ```
 
-![Exercice 1, bâti en C d'une presse d'atelier : à gauche, le bâti (schéma), le coulisseau et la pièce dans l'axe situé à e = 200 mm du centre de gravité G de la colonne, les deux efforts F = 30 kN ouvrent le C ; coupure A-A de la colonne ; à droite, graphe exact de σ = F/S + F e y / I_Gz sur la section 40 × 120 mm, y vers l'axe de la presse : 68,75 MPa côté presse (y = 60 mm), −56,25 MPa côté dos (y = −60 mm), axe neutre en y = −6 mm ; tirets rouges : Rpe = 78,3 MPa](img/fco-ex1-presse.svg)
+![Exercice 2, bâti en C d'une presse d'atelier : à gauche, le bâti (schéma), le coulisseau et la pièce dans l'axe situé à e = 200 mm du centre de gravité G de la colonne, les deux efforts F = 30 kN ouvrent le C ; coupure A-A de la colonne ; à droite, graphe exact de σ = F/S + F e y / I_Gz sur la section 40 × 120 mm, y vers l'axe de la presse : 68,75 MPa côté presse (y = 60 mm), −56,25 MPa côté dos (y = −60 mm), axe neutre en y = −6 mm ; tirets rouges : Rpe = 78,3 MPa](img/fco-ex1-presse.svg)
 
 **Sur le graphe.**
 
@@ -532,7 +609,9 @@ print(f"F max = {force_max / 1000:.1f} kN")
 - **Point vert.** L'axe neutre, 6 mm derrière $G$.
 - **Interprétation.** La colonne travaille à 88 % de $R_{pe}$ ; c'est le bras de levier $e$ qui fait l'essentiel de la contrainte.
 
-## Exercice 2 — Le bras poussé à la main
+## Exercice 3 — Le bras poussé à la main
+
+**Difficulté : 3/5**
 
 Pour faire tourner le bras de la potence, l'opérateur pousse la charge : on modélise sa poussée par un effort horizontal $H = 5$ % de $F$, soit $H \approx 245$ N, au bout du bras, suivant $\vec{z}$.
 
@@ -616,7 +695,7 @@ print(f"alpha = {alpha:.1f}°, beta = {beta:.1f}°")
 print(f"H max = {push_max:.0f} N, soit {100 * push_max / load:.1f} % de F")
 ```
 
-![Exercice 2, bras IPE 180 poussé sur le côté : section d'encastrement vue suivant x (z vers la droite, y vers le haut, x s'enfonce dans la feuille), à l'échelle (congés non dessinés) ; F = 4 905 N vers le bas et H = 245 N suivant z donnent M_fz = −9 810 N·m et M_fy = −490,5 N·m ; l'axe neutre passe par G et fait β = 33,1° avec z ; contraintes aux bouts des semelles : 89,1 MPa (haut gauche), 44,9 MPa (haut droite), −44,9 MPa (bas gauche), −89,1 MPa (bas droite)](img/fco-ex2-ipe.svg)
+![Exercice 3, bras IPE 180 poussé sur le côté : section d'encastrement vue suivant x (z vers la droite, y vers le haut, x s'enfonce dans la feuille), à l'échelle (congés non dessinés) ; F = 4 905 N vers le bas et H = 245 N suivant z donnent M_fz = −9 810 N·m et M_fy = −490,5 N·m ; l'axe neutre passe par G et fait β = 33,1° avec z ; contraintes aux bouts des semelles : 89,1 MPa (haut gauche), 44,9 MPa (haut droite), −44,9 MPa (bas gauche), −89,1 MPa (bas droite)](img/fco-ex2-ipe.svg)
 
 **Sur le schéma.**
 
@@ -625,11 +704,196 @@ print(f"H max = {push_max:.0f} N, soit {100 * push_max / load:.1f} % de F")
 - **Coins.** 89,1 MPa en haut à gauche, $-89{,}1$ MPa en bas à droite, $\pm 44{,}9$ MPa sur les deux autres.
 - **Interprétation.** L'IPE est 13 fois moins raide autour de $\vec{y}$ : une petite poussée suffit à dépasser $R_{pe}$. On limite la poussée, ou l'on choisit un profilé plus large (HEA).
 
-## Exercice 3 — Le poteau quand le bras tourne (exercice pivot : choisir le tube du poteau en flexion déviée)
+## Exercice 4 — Le pilier en maçonnerie et son noyau central
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un pilier en maçonnerie de section carrée 300 × 300 mm porte une poutre qui lui transmet un effort de compression $N = -150$ kN. L'appui de la poutre est décalé de $e$ suivant $\vec{y}$ par rapport à $G$ : $M_{fz} = -N\,e$. La maçonnerie ne supporte pas la traction.
+
+1. Exprimer la contrainte sur la face opposée à l'appui ($y = -150$ mm) en fonction de $e$.
+2. Jusqu'à quel excentrement $e$ toute la section reste-t-elle comprimée ?
+3. Pour $e = 75$ mm, calculer les contraintes extrêmes et situer l'axe neutre. Quelle largeur de la section est tendue ?
+
+**Solution**
+
+1. **Fonction.** $\sigma(-150) = N/S + N\,e \times 150/I_{Gz} = -1{,}667\,(1 - 6\,e/300)$ MPa, une fonction affine de $e$.
+2. **Noyau central.** Elle s'annule pour $e = h/6 = 50$ mm : au-delà, la face opposée se met en traction.
+3. **$e = 75$ mm.** $-4{,}167$ MPa côté appui, $+0{,}833$ MPa sur la face opposée ; axe neutre à 100 mm de $G$, côté opposé : une bande de 50 mm est tendue.
+
+::: demonstration
+
+**Données.** Carré $h = 300$ mm ; $S = 90\,000$ mm² ; $I_{Gz} = 300^4/12 = 6{,}75 \times 10^8$ mm⁴ ; $W_{el} = 4{,}5 \times 10^6$ mm³ ; $N = -150\,000$ N ; $M_{fz} = -N\,e = 150\,000\,e$.
+
+**On cherche.** La fonction $\sigma(-150)$ de $e$, l'excentrement limite et, pour $e = 75$ mm, les contraintes et l'axe neutre.
+
+**Raisonnement.** Démonstration directe : on écrit la flexion composée sur la face opposée, on cherche quand elle s'annule, puis on applique la formule de l'axe neutre.
+
+:::: calcul Excentrement limite d'un pilier carré
+- [3] Sur la face opposée, $y = -h/2$ :
+
+  $$\sigma\left(-\frac{h}{2}\right) = \frac{N}{S} + \frac{M_{fz}\,h/2}{I_{Gz}} = \frac{N}{S} - \frac{N\,e}{W_{el}}$$
+
+- [4] Avec $W_{el} = S\,h/6$ pour un rectangle : $\sigma(-h/2) = (N/S)\,(1 - 6\,e/h)$, nulle pour $e = h/6$.
+- [2] Ici $N/S = -150\,000/90\,000 \approx -1{,}667$ MPa et $h/6 = 50$ mm.
+- [4] Pour $e = 75$ mm, $M_{fz} = 11{,}25 \times 10^6$ N·mm et $M_{fz}/W_{el} = 2{,}5$ MPa : côté appui $-1{,}667 - 2{,}5 \approx -4{,}167$ MPa, face opposée $-1{,}667 + 2{,}5 \approx 0{,}833$ MPa.
+- [3] Axe neutre :
+
+  $$y_0 = \frac{N\,I_{Gz}}{S\,M_{fz}} = \frac{-150\,000 \times 6{,}75 \times 10^8}{90\,000 \times 11{,}25 \times 10^6} = -100 \text{ mm}$$
+
+- [4] La zone tendue va de $y = -150$ à $y = -100$ mm : 50 mm de large.
+- [1] Résultat :
+
+  $$e_{\lim} = \frac{h}{6} = 50 \text{ mm} \qquad \sigma(-150) \approx +0{,}833 \text{ MPa pour } e = 75 \text{ mm}$$
+
+::::
+
+**Conclusion.** La section reste entièrement comprimée tant que $e \leq 50$ mm ; pour $e = 75$ mm, $-4{,}167$ et $+0{,}833$ MPa, axe neutre en $y = -100$ mm et une bande tendue de 50 mm, qui fissurerait.
+
+:::
+
+```python run
+SIDE = 300.0         # mm
+NORMAL = -150_000.0  # N, compression
+OFFSETS = (0.0, 25.0, 50.0, 75.0, 100.0)   # mm
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+area = SIDE ** 2
+inertia = SIDE ** 4 / 12
+half = SIDE / 2
+print(f"N/S = {fr(NORMAL / area, 3)} MPa, e lim = h/6 = {fr(SIDE / 6)} mm")
+for e in OFFSETS:
+    moment = -NORMAL * e
+    near = NORMAL / area - moment * half / inertia
+    far = NORMAL / area + moment * half / inertia + 0.0
+    print(f"e = {fr(e)} mm : côté appui {fr(near, 3)} MPa, face opposée {fr(far, 3)} MPa")
+moment = -NORMAL * 75.0
+print(f"axe neutre pour e = 75 mm : y0 = {fr(NORMAL * inertia / (area * moment))} mm")
+```
+
+![Exercice 4 : graphe exact des contraintes extrêmes du pilier 300 × 300 sous N = −150 kN en fonction de l'excentrement e, de 0 à 100 mm ; côté appui (rouge) σ = −1,667 (1 + 6 e / 300) MPa, de −1,667 à −5 ; face opposée (bleu) σ = −1,667 (1 − 6 e / 300) MPa, nulle en e = 50 mm (noyau central), +0,833 MPa en e = 75 mm](img/fco-pilier.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** La face opposée est comprimée tant que $e < 50$ mm, puis passe en traction : $+0{,}833$ MPa pour $e = 75$ mm.
+- **Droite rouge.** Le côté de l'appui est de plus en plus comprimé : $-4{,}167$ MPa pour $e = 75$ mm.
+- **Point violet.** $e = h/6 = 50$ mm, la limite du noyau central.
+- **Interprétation.** Pour un matériau qui ne tient pas la traction, on garde la charge dans le tiers central de la section.
+
+## Exercice 5 — La panne d'un toit en pente et sa lierne
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une panne de toiture en IPE 120 franchit $L = 4$ m entre deux fermes, sur appuis simples. Elle porte la couverture et la neige : $q = 1{,}5$ kN/m vertical, poids propre compris. La panne est posée perpendiculaire au versant, qui fait $\alpha = 20°$ avec l'horizontale : son âme suit la normale au toit ($\vec{y}$), ses semelles suivent la pente ($\vec{z}$).
+
+Catalogue Stad : $W_{el,z} = 52{,}96$ cm³ et $W_{el,y} = 8{,}65$ cm³. Acier S235 avec $s = 1{,}5$, soit $R_{pe} \approx 156{,}7$ MPa.
+
+1. Sur un toit plat, que vaudrait la contrainte maximale ?
+2. Décomposer $q$ suivant $\vec{y}$ et $\vec{z}$, calculer $M_{fz}$ et $M_{fy}$ à mi-portée, puis $\sigma_{\max}$. La panne tient-elle ?
+3. On ajoute une lierne à mi-portée : un tirant qui tient la panne dans la pente, donc un appui suivant $\vec{z}$ seulement. Recalculer $\sigma_{\max}$.
+4. Sans lierne, jusqu'à quelle pente la panne tient-elle ?
+
+**Solution**
+
+1. **Toit plat.** $M_{fz} = q\,L^2/8 = 3$ kN·m et $\sigma = 3 \times 10^6/52\,960 \approx 56{,}6$ MPa : la panne est très large.
+2. **Pente de 20°.** $q_y = q\cos\alpha \approx 1{,}410$ kN/m et $q_z = q\sin\alpha \approx 0{,}513$ kN/m ; $M_{fz} \approx 2{,}819$ kN·m et $M_{fy} \approx 1{,}026$ kN·m ; $\sigma_{\max} \approx 53{,}2 + 118{,}6 \approx 171{,}9$ MPa $> R_{pe}$ : la panne ne tient pas.
+3. **Avec lierne.** Dans la pente, la panne devient une poutre continue sur deux travées de 2 m : $M_{fy} = q_z\,(L/2)^2/8 \approx 0{,}256$ kN·m, à mi-portée, là où $M_{fz}$ est maximal. $\sigma_{\max} \approx 53{,}2 + 29{,}7 \approx 82{,}9$ MPa : elle tient.
+4. **Pente limite.** $\sigma_{\max}(\alpha) = (q\,L^2/8)\,(\cos\alpha/W_{el,z} + \sin\alpha/W_{el,y})$ atteint $R_{pe}$ pour $\alpha \approx 17{,}2°$.
+
+::: demonstration
+
+**Données.** $q = 1{,}5$ N/mm ; $L = 4\,000$ mm ; $\alpha = 20°$ ; $W_{el,z} = 52\,960$ mm³ ; $W_{el,y} = 8\,650$ mm³ ; $R_{pe} = 235/1{,}5 \approx 156{,}7$ MPa ; $N = 0$.
+
+**On cherche.** $\sigma_{\max}$ sans et avec lierne, puis l'angle $\alpha$ pour lequel $\sigma_{\max} = R_{pe}$.
+
+**Raisonnement.** Démonstration directe : on projette la charge sur les axes de la section, on calcule les deux moments à mi-portée, puis on additionne les contraintes au coin le plus sollicité.
+
+:::: calcul Panne en flexion déviée
+- [3] Une poutre sur deux appuis sous charge répartie $p$ a un moment maximal $p\,\ell^2/8$ à mi-portée. Suivant $\vec{y}$, $p = q\cos\alpha$ et $\ell = L$ :
+
+  $$M_{fz} = \frac{q\cos\alpha\,L^2}{8} = \frac{1{,}5 \times 0{,}939\,7 \times 4\,000^2}{8} \approx 2{,}819 \times 10^6 \text{ N·mm}$$
+
+- [4] Sans lierne, suivant $\vec{z}$, $p = q\sin\alpha$ et $\ell = L$ : $M_{fy} = 1{,}5 \times 0{,}342\,0 \times 4\,000^2/8 \approx 1{,}026 \times 10^6$ N·mm.
+- [3] Au coin le plus sollicité, avec $N = 0$ :
+
+  $$\sigma_{\max} = \frac{|M_{fz}|}{W_{el,z}} + \frac{|M_{fy}|}{W_{el,y}} = \frac{2{,}819 \times 10^6}{52\,960} + \frac{1{,}026 \times 10^6}{8\,650} \approx 53{,}23 + 118{,}62$$
+
+- [4] Soit $\sigma_{\max} \approx 171{,}85$ MPa, plus que $R_{pe} \approx 156{,}7$ MPa.
+- [4] Avec la lierne, deux travées de 2 m suivant $\vec{z}$ : le moment sur l'appui central vaut $q\sin\alpha\,(L/2)^2/8 \approx 0{,}256\,5 \times 10^6$ N·mm, soit $29{,}65$ MPa, et $\sigma_{\max} \approx 53{,}23 + 29{,}65 \approx 82{,}89$ MPa.
+- [4] Sans lierne, $\sigma_{\max}(\alpha)$ croît de 56,6 MPa à 0° jusqu'à $R_{pe}$ pour $\alpha \approx 17{,}2°$, trouvé par dichotomie.
+- [1] Résultat :
+
+  $$\sigma_{\max} \approx 171{,}9 \text{ MPa sans lierne} \qquad \sigma_{\max} \approx 82{,}9 \text{ MPa avec lierne}$$
+
+::::
+
+**Conclusion.** Sur un toit plat, l'IPE 120 travaille à 56,6 MPa ; à 20° de pente, la composante dans la pente, qui ne fait que 34 % de la charge, donne 118,6 MPa sur l'axe faible : 171,9 MPa en tout, au-dessus de $R_{pe} \approx 156{,}7$ MPa.
+
+Une lierne à mi-portée ramène la contrainte à 82,9 MPa. Sans lierne, la panne ne tient que jusqu'à 17,2° de pente.
+
+:::
+
+```python run
+import math
+
+LOAD = 1.5             # N/mm, vertical (kN/m)
+SPAN = 4000.0          # mm
+SLOPE_DEG = 20.0       # degrés
+W_STRONG = 52.96e3     # mm3, Wel,z de l'IPE 120 (Stad)
+W_WEAK = 8.65e3        # mm3, Wel,y de l'IPE 120 (Stad)
+YIELD = 235.0          # MPa, S235
+SAFETY = 1.5
+BISECTION_STEPS = 60
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+def stresses(slope_deg, tie=False):
+    angle = math.radians(slope_deg)
+    m_strong = LOAD * math.cos(angle) * SPAN ** 2 / 8
+    weak_span = SPAN / 2 if tie else SPAN
+    m_weak = LOAD * math.sin(angle) * weak_span ** 2 / 8
+    return m_strong / W_STRONG, m_weak / W_WEAK
+
+
+allowed = YIELD / SAFETY
+print(f"R_pe = {fr(allowed, 1)} MPa")
+print(f"toit plat : {fr(sum(stresses(0.0)), 1)} MPa")
+strong, weak = stresses(SLOPE_DEG)
+print(f"20° sans lierne : {fr(strong, 2)} + {fr(weak, 2)} = {fr(strong + weak, 2)} MPa, soit {fr(strong + weak, 1)} MPa")
+strong, weak = stresses(SLOPE_DEG, tie=True)
+print(f"20° avec lierne : {fr(strong, 2)} + {fr(weak, 2)} = {fr(strong + weak, 2)} MPa, soit {fr(strong + weak, 1)} MPa")
+low, high = 0.0, 30.0
+for _ in range(BISECTION_STEPS):
+    middle = (low + high) / 2
+    if sum(stresses(middle)) < allowed:
+        low = middle
+    else:
+        high = middle
+print(f"pente limite sans lierne : {fr(low, 1)}°")
+```
+
+![Exercice 5 : graphe exact de la contrainte maximale de la panne IPE 120 (L = 4 m, q = 1,5 kN/m) en fonction de la pente α, de 0 à 30° ; sans lierne (rouge), de 56,6 MPa à 0° à 171,9 MPa à 20° ; avec lierne à mi-portée (bleu), 82,9 MPa à 20° ; R_pe = 156,7 MPa en tirets, croisée sans lierne à α = 17,2°](img/fco-panne.svg)
+
+**Sur le graphe.**
+
+- **Courbe rouge.** Sans lierne, la contrainte monte vite avec la pente : l'axe faible de l'IPE prend la composante $q\sin\alpha$.
+- **Point violet.** Elle croise $R_{pe}$ à 17,2° ; à 20°, 171,9 MPa.
+- **Courbe bleue.** Avec la lierne, le moment dans la pente est divisé par 4 : 82,9 MPa à 20°.
+- **Interprétation.** Sur un toit en pente, on pose des liernes plutôt que de grossir les pannes : c'est l'axe faible qu'il faut tenir.
+
+## Exercice 6 — Le poteau quand le bras tourne
+
+**Difficulté : 4/5**
 
 La potence est pivotante : le bras peut faire n'importe quel angle $\theta$ avec $\vec{y}$, en tournant de $\vec{y}$ vers $\vec{z}$. On reprend le repère de l'exemple travaillé ($\vec{x}$ vertical vers le haut) et les tubes carrés 140 × 140 × 8 et 150 × 150 × 8 du catalogue (EN 10210), en acier S235, avec $s = 3$.
 
-![Montage de l'exercice pivot, vue de dessus à l'échelle : poteau en tube carré au centre O, bras IPE 180 de L = 2 m tourné de l'angle θ autour du poteau (ici θ = 45°), position θ = 0 en pointillé le long de y ; la charge F = 4 905 N, au bout du bras, est dirigée vers le bas (elle s'enfonce dans la feuille) ; y vers la droite, z vers le haut, x vers le lecteur ; en encart, les deux tubes essayés, 140 × 140 × 8 et 150 × 150 × 8](img/fco-montage-ex3.svg)
+![Exercice 6, montage, vue de dessus à l'échelle : poteau en tube carré au centre O, bras IPE 180 de L = 2 m tourné de l'angle θ autour du poteau (ici θ = 45°), position θ = 0 en pointillé le long de y ; la charge F = 4 905 N, au bout du bras, est dirigée vers le bas (elle s'enfonce dans la feuille) ; y vers la droite, z vers le haut, x vers le lecteur ; en encart, les deux tubes essayés, 140 × 140 × 8 et 150 × 150 × 8](img/fco-montage-ex3.svg)
 
 1. Écrire $N$, $M_{fy}$ et $M_{fz}$ au pied du poteau en fonction de $\theta$.
 2. Exprimer la contrainte de compression au coin le plus sollicité, pour $0 \leq \theta \leq 90°$, et trouver l'angle le plus défavorable.
@@ -722,7 +986,7 @@ neutral_offset = inertia / (area * ARM)
 print(f"axe neutre à {neutral_offset:.2f} mm de G")
 ```
 
-![Exercice pivot, contrainte maximale de compression dans le poteau en fonction de l'angle θ du bras, graphe exact |σ| max = F/S + (F L v / I)(|cos θ| + |sin θ|) pour θ de 0 à 180° : tube 140 × 140 × 8 en violet (58,4 MPa à 0°, 82,1 MPa à 45° et 135°), tube 150 × 150 × 8 en bleu (50,5 MPa à 0°, 70,9 MPa à 45°) ; tirets rouges : Rpe = 78,3 MPa ; le tube 140 dépasse Rpe entre 27,4° et 62,6° (et de 117,4° à 152,6°)](img/fco-graphe-ex3.svg)
+![Exercice 6, contrainte maximale de compression dans le poteau en fonction de l'angle θ du bras, graphe exact |σ| max = F/S + (F L v / I)(|cos θ| + |sin θ|) pour θ de 0 à 180° : tube 140 × 140 × 8 en violet (58,4 MPa à 0°, 82,1 MPa à 45° et 135°), tube 150 × 150 × 8 en bleu (50,5 MPa à 0°, 70,9 MPa à 45°) ; tirets rouges : Rpe = 78,3 MPa ; le tube 140 dépasse Rpe entre 27,4° et 62,6° (et de 117,4° à 152,6°)](img/fco-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -732,6 +996,120 @@ print(f"axe neutre à {neutral_offset:.2f} mm de G")
 - **Interprétation.** Une seule vérification à $\theta = 0$ aurait accepté le tube 140 ; c'est la flexion déviée qui impose le tube 150.
 
 **Décision : on retient pour le poteau un tube carré 150 × 150 × 8 (NF EN 10210, S235) ; dans la position la plus défavorable du bras, il travaille à 70,9 MPa pour 78,3 MPa permis, soit 91 %. Il reste à vérifier qu'il ne flambe pas (fil 4).**
+
+## Exercice 7 — La colonne en fonte du bâti en C (exercice pivot : dans quel sens couler la section en T)
+
+**Difficulté : 5/5**
+
+**Énoncé.** On reprend la presse de l'exercice 2, mais le fondeur propose un bâti en fonte grise EN-GJL-250, plus économique en série.
+
+La colonne a une section en T : une table de 120 × 20 mm et une âme de 20 × 100 mm, soit 120 mm de haut suivant $\vec{y}$. L'axe de la presse est à 200 mm de la face intérieure de la colonne.
+
+Comme dans le cours sur les contraintes de flexion, on prend $s = 4$ sur les résistances à la rupture : 62,5 MPa en traction et 210 MPa en compression. On note $y$ la position mesurée depuis $G$ vers l'axe de la presse.
+
+Deux sens de coulée sont possibles : **A**, table côté presse ; **B**, âme côté presse.
+
+1. Situer $G$, calculer $S$ et $I_{Gz}$.
+2. Pour chaque sens, donner l'excentrement $e$ de l'axe de la presse par rapport à $G$, puis les contraintes sur les deux faces pour $F = 30$ kN.
+3. Pour chaque sens, quel effort de serrage maximal la colonne supporte-t-elle ? Quel sens de coulée retenir ?
+
+![Exercice 7 : bâti en C vu de côté, à l'échelle, axe de la presse à 200 mm de la face intérieure de la colonne, F = 30 kN sur le coulisseau et sur la table ; coupure A-A ; en dessous, la section en T (table 120 × 20, âme 20 × 100) dans les deux sens de coulée : A, table côté presse, G à 37,27 mm de la face intérieure, e = 237,27 mm ; B, âme côté presse, G à 82,73 mm de la face intérieure, e = 282,73 mm](img/fco-presse-t.svg)
+
+**Rappel.** [Moments quadratiques](../fil-2-flexion/moments-quadratiques.md) : pour une section composée, $y_G = \sum S_i\,y_i / \sum S_i$, puis le théorème de Huygens $I_{Gz} = \sum (I_{G_i z} + S_i\,d_i^2)$ transporte chaque rectangle sur l'axe commun.
+
+**Rappel.** [Contraintes en flexion](../fil-2-flexion/contraintes-flexion.md) : une fonte résiste environ 3 fois mieux en compression qu'en traction ; on vérifie la fibre tendue en traction et la fibre comprimée en compression, séparément (exercices 3 et 5 de ce cours).
+
+**Solution**
+
+1. **Section.** $S = 4\,400$ mm² ; $G$ est à 82,73 mm du bout de l'âme, donc à 37,27 mm de la face de la table ; $I_{Gz} \approx 5\,673\,939$ mm⁴.
+2. **Contraintes à 30 kN.** $F/S \approx 6{,}82$ MPa partout. Sens A : $e = 237{,}27$ mm, $+53{,}6$ MPa sur la face intérieure (table) et $-97{,}0$ MPa au bout de l'âme. Sens B : $e = 282{,}73$ mm, $+130{,}5$ MPa au bout de l'âme, côté presse, et $-48{,}9$ MPa sur la table.
+3. **Efforts maximaux.** Sens A : la traction limite à $F \approx 35{,}0$ kN, la compression à 65,0 kN, donc $F_{\max} \approx 35{,}0$ kN. Sens B : $F_{\max} \approx 14{,}4$ kN, la traction limite encore.
+
+**Décision : on coule la colonne table côté presse (sens A) ; à 30 kN, la fibre tendue travaille à 53,6 MPa sur 62,5 et la fibre comprimée à 97,0 MPa sur 210 ; le sens B romprait la fonte dès 14,4 kN.**
+
+::: demonstration
+
+**Données.** Table $120 \times 20$ mm ; âme $20 \times 100$ mm ; $F = 30\,000$ N ; 200 mm de l'axe de la presse à la face intérieure ; limites 62,5 MPa en traction et 210 MPa en compression ; d'après l'exercice 2, $N = F$ et $M_{fz} = -F\,e$, d'où $\sigma(y) = F/S + F\,e\,y/I_{Gz}$.
+
+**On cherche.** $y_G$, $I_{Gz}$, puis, pour les sens A et B, $e$, les contraintes extrêmes et $F_{\max}$.
+
+**Raisonnement.** Démonstration directe : le barycentre des aires et le théorème de Huygens donnent $G$ et $I_{Gz}$ ; la formule de la flexion composée donne les deux faces ; on isole $F$ dans chacune des deux conditions de résistance.
+
+:::: calcul Colonne en fonte de section en T
+- [3] Depuis le bout de l'âme, l'âme a son centre à 50 mm et la table à 110 mm :
+
+  $$y_G = \frac{2\,000 \times 50 + 2\,400 \times 110}{2\,000 + 2\,400} = \frac{364\,000}{4\,400} \approx 82{,}73 \text{ mm}$$
+
+- [3] Théorème de Huygens, avec $d_{\text{âme}} = 32{,}73$ mm et $d_{\text{table}} = 27{,}27$ mm :
+
+  $$I_{Gz} = \frac{20 \times 100^3}{12} + 2\,000 \times 32{,}73^2 + \frac{120 \times 20^3}{12} + 2\,400 \times 27{,}27^2 \approx 5\,673\,939 \text{ mm}^4$$
+
+- [4] Sens A : $G$ est à 37,27 mm de la face intérieure, donc $e = 200 + 37{,}27 = 237{,}27$ mm et $F\,e \approx 7{,}118 \times 10^6$ N·mm.
+- [4] Face intérieure, $y = +37{,}27$ mm : $6{,}82 + 7{,}118 \times 10^6 \times 37{,}27/5\,673\,939 \approx 6{,}82 + 46{,}76 \approx 53{,}58$ MPa, en traction.
+- [4] Bout de l'âme, $y = -82{,}73$ mm : $6{,}82 - 103{,}78 \approx -96{,}97$ MPa, en compression.
+- [4] Sens B : $e = 200 + 82{,}73 = 282{,}73$ mm ; bout de l'âme côté presse, $y = +82{,}73$ mm : $6{,}82 + 123{,}67 \approx 130{,}48$ MPa ; table, $y = -37{,}27$ mm : $6{,}82 - 55{,}72 \approx -48{,}90$ MPa.
+- [3] Effort maximal en traction, sur la face intérieure $y = +v$ ; on divise par la parenthèse, positive :
+
+  $$F \leq \frac{62{,}5}{1/S + e\,v/I_{Gz}}$$
+
+- [4] Sens A : $1/4\,400 + 237{,}27 \times 37{,}27/5\,673\,939 \approx 1{,}786 \times 10^{-3}$ mm⁻², d'où $F \leq 34\,996$ N. En compression, $210/(237{,}27 \times 82{,}73/5\,673\,939 - 1/4\,400) \approx 64\,971$ N.
+- [4] Sens B : $1/4\,400 + 282{,}73 \times 82{,}73/5\,673\,939 \approx 4{,}350 \times 10^{-3}$ mm⁻², d'où $F \leq 14\,369$ N.
+- [1] Résultat :
+
+  $$F_{\max,A} \approx 35{,}0 \text{ kN} \qquad F_{\max,B} \approx 14{,}4 \text{ kN}$$
+
+::::
+
+**Conclusion.** $G$ est à 37,27 mm de la table et $I_{Gz} \approx 5\,673\,939$ mm⁴. Table côté presse, la colonne supporte 35,0 kN ; à 30 kN, elle travaille à 53,6 MPa en traction et $-97{,}0$ MPa en compression.
+
+Âme côté presse, la fibre tendue est 2,2 fois plus loin de $G$ et l'excentrement augmente : 130,5 MPa à 30 kN, et seulement 14,4 kN admissibles.
+
+:::
+
+```python run
+TABLE_WIDTH, TABLE_THICKNESS = 120.0, 20.0   # mm
+WEB_THICKNESS, WEB_HEIGHT = 20.0, 100.0      # mm
+GAP = 200.0              # mm, de l'axe de la presse à la face intérieure
+FORCE = 30_000.0         # N
+TENSION_LIMIT = 62.5     # MPa, EN-GJL-250, 250 / 4
+COMPRESSION_LIMIT = 210.0  # MPa, 840 / 4
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+web_area = WEB_THICKNESS * WEB_HEIGHT
+table_area = TABLE_WIDTH * TABLE_THICKNESS
+area = web_area + table_area
+web_centre = WEB_HEIGHT / 2
+table_centre = WEB_HEIGHT + TABLE_THICKNESS / 2
+y_g = (web_area * web_centre + table_area * table_centre) / area
+inertia = (WEB_THICKNESS * WEB_HEIGHT ** 3 / 12 + web_area * (y_g - web_centre) ** 2
+           + TABLE_WIDTH * TABLE_THICKNESS ** 3 / 12 + table_area * (table_centre - y_g) ** 2)
+v_table = WEB_HEIGHT + TABLE_THICKNESS - y_g
+v_web = y_g
+print(f"S = {fr(area)} mm², yG = {fr(y_g, 2)} mm, I_Gz = {fr(inertia)} mm⁴")
+
+for name, v_inner, v_back in (("A, table côté presse", v_table, v_web),
+                              ("B, âme côté presse", v_web, v_table)):
+    offset = GAP + v_inner
+    inner = FORCE / area + FORCE * offset * v_inner / inertia
+    back = FORCE / area - FORCE * offset * v_back / inertia
+    f_tension = TENSION_LIMIT / (1 / area + offset * v_inner / inertia)
+    f_compression = COMPRESSION_LIMIT / (offset * v_back / inertia - 1 / area)
+    print(f"{name} : e = {fr(offset, 2)} mm, {fr(inner, 1)} MPa et {fr(back, 1)} MPa à 30 kN")
+    print(f"   F max : {fr(f_tension / 1000, 1)} kN en traction, "
+          f"{fr(f_compression / 1000, 1)} kN en compression")
+```
+
+![Exercice 7 : graphe exact de la contrainte de traction maximale de la colonne en fonte, en MPa, en fonction de l'effort de serrage F de 0 à 40 kN ; sens A, table côté presse (bleu) : 1,786 F, 53,6 MPa à 30 kN ; sens B, âme côté presse (rouge) : 4,350 F, 130,5 MPa à 30 kN ; limite en traction 62,5 MPa en tirets, atteinte à 14,4 kN (B) et 35,0 kN (A)](img/fco-presse-graphe.svg)
+
+**Sur le graphe.**
+
+- **Droite rouge.** Âme côté presse, la traction monte 2,4 fois plus vite : la limite est atteinte dès 14,4 kN.
+- **Droite bleue.** Table côté presse, 53,6 MPa à 30 kN : la colonne tient, avec une réserve jusqu'à 35,0 kN.
+- **Interprétation.** Dans une fonte, la fibre tendue doit être la plus proche de $G$ : on met la table du T du côté tendu, ici la face intérieure du C.
 
 # Ce qu'il faut retenir
 
@@ -753,14 +1131,17 @@ print(f"axe neutre à {neutral_offset:.2f} mm de G")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Écrire les sollicitations d'un poteau chargé par un bras | $N = -F$, $M_{fz} = F\,L\cos\theta$, $M_{fy} = -F\,L\sin\theta$ | Exercice 3 |
+| Écrire les sollicitations d'un poteau chargé par un bras | $N = -F$, $M_{fz} = F\,L\cos\theta$, $M_{fy} = -F\,L\sin\theta$ | Exercice 6 |
 | Calculer la contrainte en flexion composée | $\sigma = N/S - M_{fz}\,y/I_{Gz}$ | Les formules |
 | Situer l'axe neutre | $y_0 = N\,I_{Gz}/(S\,M_{fz})$ | Exemple travaillé |
 | Calculer la contrainte en flexion déviée | $\sigma = N/S - M_{fz}\,y/I_{Gz} + M_{fy}\,z/I_{Gy}$ | Les formules |
-| Trouver l'inclinaison de l'axe neutre | $\tan\beta = (I_{Gz}/I_{Gy})\tan\alpha$ | Exercice 2 |
+| Trouver l'inclinaison de l'axe neutre | $\tan\beta = (I_{Gz}/I_{Gy})\tan\alpha$ | Exercice 3 |
 | Vérifier une section | $\lvert N\rvert/S + \lvert M_{fz}\rvert/W_{el,z} + \lvert M_{fy}\rvert/W_{el,y} \leq R_{pe}$ | Les formules |
 | Éviter toute traction dans un pilier | $e \leq W_{el}/S$ ($h/6$ pour un rectangle) | Approfondissement |
-| Trouver la position la plus défavorable d'un bras | $\cos\theta + \sin\theta = \sqrt{2}\sin(\theta + 45°)$ | Exercice 3 |
+| Trouver la position la plus défavorable d'un bras | $\cos\theta + \sin\theta = \sqrt{2}\sin(\theta + 45°)$ | Exercice 6 |
+| Garder toute une section comprimée ou tendue d'un côté | $e \leq h/6$, noyau central | Exercices 1 et 4 |
+| Vérifier une panne sur un toit en pente | $q\cos\alpha$ et $q\sin\alpha$, lierne à mi-portée | Exercice 5 |
+| Orienter une section en T en fonte sous charge excentrée | fibre tendue du côté de la table, la plus proche de $G$ | Exercice 7 |
 
 # Ressources et liens
 

@@ -325,7 +325,7 @@ $$\sigma_1 - \sigma_3 = 78{,}1 - (-19{,}5) = 97{,}6 \text{ MPa} \;✓$$
 - **Point A.** $(78{,}1 \,;\, -19{,}5)$ : il est au-delà du bord oblique de l'hexagone, où $\sigma_I - \sigma_{II} = 78{,}3$ (ici 97,6), et hors de l'ellipse.
 - **Interprétation.** Les deux critères refusent l'arbre de 40 mm : 97,6 et 89,4 MPa dépassent 78,3 MPa.
 
-**Étape 6, conclure.** L'arbre de 40 mm, juste suffisant en torsion seule, **ne tient pas** quand on ajoute la flexion, quel que soit le critère. Il faut un diamètre plus grand : c'est l'exercice pivot.
+**Étape 6, conclure.** L'arbre de 40 mm, juste suffisant en torsion seule, **ne tient pas** quand on ajoute la flexion, quel que soit le critère. Il faut un diamètre plus grand : c'est l'exercice 6.
 
 # Pièges classiques
 
@@ -339,7 +339,84 @@ $$\sigma_1 - \sigma_3 = 78{,}1 - (-19{,}5) = 97{,}6 \text{ MPa} \;✓$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Cisaillement pur : d'où vient Reg ≈ 0,5 Re ?
+## Exercice 1 — Un état triaxial au fond d'une gorge
+
+**Difficulté : 1/5**
+
+**Énoncé.** Au fond d'une gorge d'un arbre en acier S235, le calcul donne les trois contraintes principales $\sigma_1 = 90$ MPa, $\sigma_2 = 30$ MPa et $\sigma_3 = -20$ MPa. On prend $s = 2$, soit $R_{pe} = 117{,}5$ MPa.
+
+1. Calculer la contrainte équivalente de Tresca et le cisaillement maximal.
+2. Calculer la contrainte équivalente de von Mises.
+3. Le point est-il élastique pour chacun des deux critères ?
+
+**Solution**
+
+1. **Tresca.** $\sigma_{\text{éq,T}} = \sigma_1 - \sigma_3 = 110$ MPa et $\tau_{\max} = 55$ MPa.
+2. **Von Mises.** $\sigma_{\text{éq,VM}} = \sqrt{(60^2 + 50^2 + 110^2)/2} = \sqrt{9\,100} \approx 95{,}4$ MPa.
+3. **Vérification.** $110 \leq 117{,}5$ et $95{,}4 \leq 117{,}5$ MPa : le point est élastique pour les deux critères.
+
+::: demonstration
+
+**Données.** $\sigma_1 = 90$ MPa ; $\sigma_2 = 30$ MPa ; $\sigma_3 = -20$ MPa ; $R_{pe} = 235/2 = 117{,}5$ MPa.
+
+**On cherche.** $\sigma_{\text{éq,T}}$, $\tau_{\max}$ et $\sigma_{\text{éq,VM}}$.
+
+**Raisonnement.** Démonstration directe : on applique les deux définitions avec les contraintes principales rangées.
+
+:::: calcul Deux critères pour un état triaxial
+- [3] Tresca ne garde que les contraintes extrêmes :
+
+  $$\sigma_{\text{éq,T}} = \sigma_1 - \sigma_3 = 90 - (-20) = 110 \text{ MPa} \qquad \tau_{\max} = \frac{110}{2} = 55 \text{ MPa}$$
+
+- [4] Von Mises fait intervenir les trois écarts : $\sigma_1 - \sigma_2 = 60$, $\sigma_2 - \sigma_3 = 50$ et $\sigma_3 - \sigma_1 = -110$ MPa.
+- [3] Somme des carrés, divisée par 2 :
+
+  $$\sigma_{\text{éq,VM}} = \sqrt{\frac{60^2 + 50^2 + 110^2}{2}} = \sqrt{\frac{18\,200}{2}} = \sqrt{9\,100} \approx 95{,}39 \text{ MPa}$$
+
+- [4] Comparaison : $110 \leq 117{,}5$ et $95{,}39 \leq 117{,}5$.
+- [1] Résultat :
+
+  $$\sigma_{\text{éq,T}} = 110 \text{ MPa} \qquad \sigma_{\text{éq,VM}} \approx 95{,}4 \text{ MPa} \qquad R_{pe} = 117{,}5 \text{ MPa}$$
+
+::::
+
+**Conclusion.** Tresca donne 110 MPa ($\tau_{\max} = 55$ MPa), von Mises 95,4 MPa : sous $R_{pe} = 117{,}5$ MPa, le point est élastique pour les deux critères ; Tresca est le plus prudent.
+
+:::
+
+```python run
+import math
+
+SIGMA_1 = 90.0    # MPa
+SIGMA_2 = 30.0    # MPa
+SIGMA_3 = -20.0   # MPa
+ALLOWED = 235 / 2  # MPa, S235 avec s = 2
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+tresca = SIGMA_1 - SIGMA_3
+von_mises = math.sqrt(((SIGMA_1 - SIGMA_2) ** 2 + (SIGMA_2 - SIGMA_3) ** 2
+                       + (SIGMA_3 - SIGMA_1) ** 2) / 2)
+print(f"Tresca : {fr(tresca)} MPa, τmax = {fr(tresca / 2)} MPa")
+print(f"von Mises : {fr(von_mises, 1)} MPa")
+print(f"Rpe = {fr(ALLOWED, 1)} MPa : "
+      + ("élastique pour les deux" if max(tresca, von_mises) <= ALLOWED else "dépassé"))
+```
+
+![Exercice 1 : les trois demi-cercles de Mohr exacts de l'état σ1 = 90, σ2 = 30, σ3 = −20 MPa (même échelle sur σ et τ) : grand cercle de σ3 à σ1, rayon τmax = 55 MPa ; droite τ = Rpe/2 = 58,75 MPa en tirets ; contraintes équivalentes : Tresca 110 MPa, von Mises 95,4 MPa](img/cri-gorge.svg)
+
+**Sur le graphe.**
+
+- **Grand demi-cercle.** De $\sigma_3 = -20$ à $\sigma_1 = 90$ MPa : son rayon, 55 MPa, est le cisaillement maximal.
+- **Tirets.** Tresca autorise $R_{pe}/2 = 58{,}75$ MPa : le grand cercle reste dessous.
+- **Interprétation.** La contrainte intermédiaire $\sigma_2$ ne change pas le grand cercle, donc pas Tresca ; elle entre dans von Mises.
+
+## Exercice 2 — Cisaillement pur : d'où vient Reg ≈ 0,5 Re ?
+
+**Difficulté : 2/5**
 
 L'arbre du tambour, en ne regardant que la torsion comme au fil 1, porte $M_t = 490{,}5$ N·m. Acier S235, $s = 3$.
 
@@ -412,7 +489,7 @@ print(f"rapport des Reg = {reg_ratio:.3f}")
 print(f"rapport des diamètres = {diameter_ratio:.3f}")
 ```
 
-![Exercice 1, plan (σI ; σII) en MPa pour l'acier S235 (Re = 235 MPa), même échelle : la droite du cisaillement pur σII = −σI sort de l'hexagone de Tresca en τ = 117,5 MPa et de l'ellipse de von Mises en τ = 135,7 MPa : Reg = 0,5 Re ou 0,577 Re](img/cri-graphe-ex1.svg)
+![Exercice 2, plan (σI ; σII) en MPa pour l'acier S235 (Re = 235 MPa), même échelle : la droite du cisaillement pur σII = −σI sort de l'hexagone de Tresca en τ = 117,5 MPa et de l'ellipse de von Mises en τ = 135,7 MPa : Reg = 0,5 Re ou 0,577 Re](img/cri-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -421,7 +498,9 @@ print(f"rapport des diamètres = {diameter_ratio:.3f}")
 - **Point violet.** Il sort de l'ellipse en $\tau = 135{,}7$ MPa ; le rapport des deux vaut $\sqrt{3}/2 \approx 0{,}866$.
 - **Interprétation.** C'est sur cette droite que les deux critères s'écartent le plus : la torsion est le cas où le choix du critère compte.
 
-## Exercice 2 — Un état plan où les deux critères ne sont pas d'accord
+## Exercice 3 — Un état plan où les deux critères ne sont pas d'accord
+
+**Difficulté : 3/5**
 
 Un calcul donne, en un point de la surface d'un support soudé de machine en S235, l'état plan $\sigma_x = 120$ MPa, $\sigma_y = 50$ MPa, $\tau_{xy} = 30$ MPa. Ce support n'est pas un appareil de levage : on prend $s = 2$, donc $R_{pe} = 117{,}5$ MPa.
 
@@ -497,7 +576,7 @@ for name, value in criteria:
 print(f"écart faux sigma_I - sigma_II = {sigma_i - sigma_ii:.1f} MPa")
 ```
 
-![Exercice 2, plan (σI ; σII) en MPa, même échelle, critères tracés pour Rpe = 117,5 MPa : le point B (131,1 ; 38,9) est hors de l'hexagone de Tresca (σéq = 131,1 MPa) mais dans l'ellipse de von Mises (σéq = 116,6 MPa) ; l'écart σ1 − σ2 = 92,2 MPa n'est pas la contrainte de Tresca, car σ3 = 0](img/cri-graphe-ex2.svg)
+![Exercice 3, plan (σI ; σII) en MPa, même échelle, critères tracés pour Rpe = 117,5 MPa : le point B (131,1 ; 38,9) est hors de l'hexagone de Tresca (σéq = 131,1 MPa) mais dans l'ellipse de von Mises (σéq = 116,6 MPa) ; l'écart σ1 − σ2 = 92,2 MPa n'est pas la contrainte de Tresca, car σ3 = 0](img/cri-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -506,13 +585,181 @@ print(f"écart faux sigma_I - sigma_II = {sigma_i - sigma_ii:.1f} MPa")
 - **Ellipse violette.** Elle déborde l'hexagone dans ce quart : B est juste dedans, accepté.
 - **Interprétation.** Les deux critères divergent ici, et l'erreur $\sigma_I - \sigma_{II} = 92{,}2$ MPa aurait accepté B même selon Tresca.
 
-## Exercice 3 — L'arbre du treuil et le poteau de la potence (exercice pivot : choisir un diamètre par deux critères)
+## Exercice 4 — Le point critique d'une poutre de charpente selon l'Eurocode 3
+
+**Difficulté : 3/5**
+
+**Énoncé.** Dans une poutre de charpente en S235, à la jonction de l'âme et de la semelle d'une section très chargée, le calcul avec les charges majorées de l'Eurocode donne $\sigma_{x,Ed} = 180$ MPa et $\tau_{Ed} = 80$ MPa. On prend $\gamma_{M0} = 1{,}0$, d'où la limite $f_y/\gamma_{M0} = 235$ MPa.
+
+1. Vérifier le point avec la règle de l'Eurocode 3 (von Mises).
+2. Vérifier le même point avec Tresca. Les deux critères sont-ils d'accord ?
+3. Avec $\sigma_{x,Ed} = 180$ MPa, quel cisaillement maximal chaque critère autorise-t-il ?
+
+**Solution**
+
+1. **Eurocode 3.** $\sqrt{180^2 + 3 \times 80^2} = \sqrt{51\,600} \approx 227{,}2$ MPa $\leq 235$ MPa : le point est vérifié.
+2. **Tresca.** $\sqrt{180^2 + 4 \times 80^2} = \sqrt{58\,000} \approx 240{,}8$ MPa $> 235$ MPa : Tresca refuse ce que l'Eurocode accepte.
+3. **Cisaillement admissible.** Von Mises : $\tau \leq \sqrt{(235^2 - 180^2)/3} \approx 87{,}2$ MPa. Tresca : $\tau \leq \sqrt{(235^2 - 180^2)/4} \approx 75{,}5$ MPa.
+
+::: demonstration
+
+**Données.** $\sigma = 180$ MPa ; $\tau = 80$ MPa ; $f_y/\gamma_{M0} = 235$ MPa ; état plan $\sigma$, $\tau$ avec $\sigma_y = 0$.
+
+**On cherche.** $\sigma_{\text{éq,VM}}$, $\sigma_{\text{éq,T}}$ et, pour $\sigma = 180$ MPa, le $\tau$ limite de chaque critère.
+
+**Raisonnement.** Démonstration directe : on applique les formules du cas $\sigma$ et $\tau$, puis on isole $\tau$ dans chaque condition.
+
+:::: calcul Vérification d'un point d'âme
+- [3] Von Mises, la règle de l'Eurocode 3 avec $\sigma_{z,Ed} = 0$ :
+
+  $$\sigma_{\text{éq,VM}} = \sqrt{\sigma^2 + 3\,\tau^2} = \sqrt{32\,400 + 19\,200} = \sqrt{51\,600} \approx 227{,}2 \text{ MPa}$$
+
+- [4] Tresca : $\sigma_{\text{éq,T}} = \sqrt{\sigma^2 + 4\,\tau^2} = \sqrt{32\,400 + 25\,600} = \sqrt{58\,000} \approx 240{,}8$ MPa.
+- [3] $\tau$ limite par von Mises : on élève au carré la condition, les deux membres étant positifs, puis on isole $\tau^2$ :
+
+  $$\tau \leq \sqrt{\frac{235^2 - 180^2}{3}} = \sqrt{\frac{22\,825}{3}} \approx 87{,}2 \text{ MPa}$$
+
+- [4] $\tau$ limite par Tresca, de même avec 4 : $\tau \leq \sqrt{22\,825/4} \approx 75{,}5$ MPa.
+- [1] Résultat :
+
+  $$\sigma_{\text{éq,VM}} \approx 227{,}2 \text{ MPa} \leq 235 \qquad \sigma_{\text{éq,T}} \approx 240{,}8 \text{ MPa} > 235$$
+
+::::
+
+**Conclusion.** L'Eurocode 3 (von Mises) accepte le point, à 227,2 MPa sur 235 ; Tresca le refuse, à 240,8 MPa. Pour $\sigma = 180$ MPa, von Mises autorise 87,2 MPa de cisaillement, Tresca 75,5 MPa.
+
+:::
+
+```python run
+import math
+
+SIGMA = 180.0     # MPa, σx,Ed
+TAU = 80.0        # MPa, τEd
+LIMIT = 235 / 1.0  # MPa, fy / γM0
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+von_mises = math.sqrt(SIGMA ** 2 + 3 * TAU ** 2)
+tresca = math.sqrt(SIGMA ** 2 + 4 * TAU ** 2)
+print(f"von Mises (Eurocode 3) : {fr(von_mises, 1)} MPa "
+      + ("≤" if von_mises <= LIMIT else ">") + f" {fr(LIMIT)} MPa")
+print(f"Tresca : {fr(tresca, 1)} MPa " + ("≤" if tresca <= LIMIT else ">") + f" {fr(LIMIT)} MPa")
+print(f"τ admissible : von Mises {fr(math.sqrt((LIMIT ** 2 - SIGMA ** 2) / 3), 1)} MPa, "
+      f"Tresca {fr(math.sqrt((LIMIT ** 2 - SIGMA ** 2) / 4), 1)} MPa")
+```
+
+![Exercice 4 : graphe exact des limites élastiques dans le plan (σ ; τ) en MPa pour f_y/γM0 = 235 MPa : ellipse de von Mises σ² + 3 τ² = 235² (violet), qui coupe l'axe τ en 135,7 MPa, et ellipse de Tresca σ² + 4 τ² = 235² (bleu), qui le coupe en 117,5 MPa ; point P (180 ; 80) entre les deux courbes ; pour σ = 180 MPa, τ limite 87,2 MPa (von Mises) et 75,5 MPa (Tresca)](img/cri-eurocode.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Tresca, la plus prudente : elle passe sous le point $P$.
+- **Courbe violette.** Von Mises, la règle de l'Eurocode 3 : le point $P$ est à l'intérieur.
+- **Point P.** Il tombe dans la bande entre les deux critères, comme le point B de l'exercice 3.
+- **Interprétation.** Pour une charpente, on applique la règle de la norme, von Mises ; Tresca reste une vérification rapide et prudente.
+
+## Exercice 5 — L'épaisseur d'un réservoir d'air comprimé
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un réservoir d'air comprimé d'atelier est un cylindre fermé de diamètre $D = 600$ mm, en acier S235, sous $p = 1{,}6$ MPa.
+
+Loin des fonds, la paroi mince porte la contrainte circonférentielle $\sigma_\theta = p\,D/(2e)$ et la contrainte axiale $\sigma_x = p\,D/(4e)$ ; on néglige la contrainte radiale devant elles, si bien que la troisième contrainte principale vaut 0.
+
+On prend la contrainte admissible $f = R_e/1{,}5 \approx 156{,}7$ MPa et une surépaisseur de corrosion de 1 mm. Les tôles existent en 3, 4 et 5 mm.
+
+1. Ranger les contraintes principales, puis écrire $\sigma_{\text{éq,T}}$ et $\sigma_{\text{éq,VM}}$ en fonction de $\sigma_\theta$.
+2. En déduire l'épaisseur minimale de calcul pour chaque critère.
+3. Quelle tôle choisir avec chaque critère, surépaisseur comprise ? Vérifier la tôle de 4 mm corrodée (3 mm restants) avec les deux critères.
+
+**Solution**
+
+1. **Contraintes.** $\sigma_1 = \sigma_\theta$, $\sigma_2 = \sigma_\theta/2$, $\sigma_3 = 0$ : $\sigma_{\text{éq,T}} = \sigma_\theta$ et $\sigma_{\text{éq,VM}} = (\sqrt{3}/2)\,\sigma_\theta \approx 0{,}866\,\sigma_\theta$.
+2. **Épaisseurs.** Tresca : $e \geq p\,D/(2f) \approx 3{,}06$ mm. Von Mises : $e \geq \sqrt{3}\,p\,D/(4f) \approx 2{,}65$ mm, 13,4 % de moins.
+3. **Tôles.** Tresca : $3{,}06 + 1 = 4{,}06$ mm, donc 5 mm. Von Mises : $2{,}65 + 1 = 3{,}65$ mm, donc 4 mm. Tôle de 4 mm corrodée : $\sigma_\theta = 160$ MPa ; Tresca 160 MPa $> 156{,}7$, von Mises 138,6 MPa $\leq 156{,}7$.
+
+::: demonstration
+
+**Données.** $D = 600$ mm ; $p = 1{,}6$ MPa ; $f = 235/1{,}5 \approx 156{,}7$ MPa ; corrosion 1 mm ; tôles de 3, 4 et 5 mm.
+
+**On cherche.** $\sigma_{\text{éq}}$ en fonction de $\sigma_\theta$ pour les deux critères, l'épaisseur minimale de calcul et la tôle à choisir.
+
+**Raisonnement.** Démonstration directe : on range les contraintes principales, on applique les deux critères, puis on isole $e$ dans chaque condition.
+
+:::: calcul Épaisseur d'un réservoir mince par deux critères
+- [3] Avec $\sigma_x = \sigma_\theta/2$ et la contrainte radiale nulle, les contraintes principales rangées sont $\sigma_1 = \sigma_\theta$, $\sigma_2 = \sigma_\theta/2$, $\sigma_3 = 0$, donc :
+
+  $$\sigma_{\text{éq,T}} = \sigma_1 - \sigma_3 = \sigma_\theta$$
+
+- [3] Von Mises, avec $\sigma_3 = 0$ :
+
+  $$\sigma_{\text{éq,VM}} = \sqrt{\sigma_1^2 + \sigma_2^2 - \sigma_1\sigma_2} = \sigma_\theta\sqrt{1 + \frac{1}{4} - \frac{1}{2}} = \frac{\sqrt{3}}{2}\,\sigma_\theta$$
+
+- [4] Tresca : $p\,D/(2e) \leq f$, on multiplie par $e > 0$ et on divise par $f > 0$ : $e \geq 1{,}6 \times 600/(2 \times 156{,}7) \approx 3{,}06$ mm.
+- [4] Von Mises : $(\sqrt{3}/2)\,p\,D/(2e) \leq f$, d'où $e \geq \sqrt{3} \times 1{,}6 \times 600/(4 \times 156{,}7) \approx 2{,}65$ mm.
+- [4] Avec 1 mm de corrosion : 4,06 mm (Tresca), donc la tôle de 5 mm ; 3,65 mm (von Mises), donc la tôle de 4 mm.
+- [4] Tôle de 4 mm corrodée, $e = 3$ mm : $\sigma_\theta = 1{,}6 \times 600/6 = 160$ MPa ; Tresca 160 MPa, von Mises $0{,}866 \times 160 \approx 138{,}6$ MPa.
+- [1] Résultat :
+
+  $$e_{\text{T}} \approx 3{,}06 \text{ mm} \qquad e_{\text{VM}} \approx 2{,}65 \text{ mm} \qquad \text{tôle de 5 mm (Tresca), de 4 mm (von Mises)}$$
+
+::::
+
+**Conclusion.** Tresca demande 3,06 mm de calcul et la tôle de 5 mm ; von Mises, 2,65 mm et la tôle de 4 mm. Corrodée, la tôle de 4 mm porte $\sigma_\theta = 160$ MPa : refusée par Tresca, acceptée par von Mises à 138,6 MPa.
+
+:::
+
+```python run
+import math
+
+PRESSURE = 1.6        # MPa
+DIAMETER = 600.0      # mm
+ALLOWED = 235 / 1.5   # MPa, contrainte admissible f
+CORROSION = 1.0       # mm
+SHEETS = (3.0, 4.0, 5.0)  # mm, tôles du commerce
+CHECKED_SHEET = 4.0   # mm, tôle vérifiée une fois corrodée
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+def hoop(thickness):
+    return PRESSURE * DIAMETER / (2 * thickness)
+
+
+factor_vm = math.sqrt(3) / 2
+e_tresca = PRESSURE * DIAMETER / (2 * ALLOWED)
+e_von_mises = factor_vm * e_tresca
+print(f"f = {fr(ALLOWED, 1)} MPa")
+for name, e_min in (("Tresca", e_tresca), ("von Mises", e_von_mises)):
+    sheet = min(t for t in SHEETS if t >= e_min + CORROSION)
+    print(f"{name} : e ≥ {fr(e_min, 2)} mm, avec corrosion {fr(e_min + CORROSION, 2)} mm : tôle de {fr(sheet)} mm")
+sigma = hoop(CHECKED_SHEET - CORROSION)
+print(f"tôle de 4 mm corrodée : σθ = {fr(sigma)} MPa, Tresca {fr(sigma)} MPa, "
+      f"von Mises {fr(factor_vm * sigma, 1)} MPa")
+print(f"économie de von Mises : {fr(100 * (1 - factor_vm), 1)} %")
+```
+
+![Exercice 5 : graphe exact de la contrainte équivalente dans la paroi du réservoir (D = 600 mm, p = 1,6 MPa) en fonction de l'épaisseur restante e, de 2 à 5 mm ; Tresca σθ = 480 / e (bleu), von Mises 0,866 σθ (violet) ; f = 156,7 MPa en tirets, atteinte en e = 3,06 mm (Tresca) et 2,65 mm (von Mises) ; à e = 3 mm (tôle de 4 mm corrodée), 160 et 138,6 MPa](img/cri-reservoir.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Tresca croise $f$ à 3,06 mm : à 3 mm, 160 MPa, c'est refusé.
+- **Courbe violette.** Von Mises, 13,4 % plus bas, croise $f$ à 2,65 mm : à 3 mm, 138,6 MPa.
+- **Interprétation.** Pour une paroi en traction biaxiale, le choix du critère change la tôle : les codes de calcul des appareils à pression fixent lequel employer.
+
+## Exercice 6 — L'arbre du treuil et le poteau de la potence
+
+**Difficulté : 4/5**
 
 **Énoncé.** On reprend l'arbre plein du tambour du treuil : acier S235, $s = 3$, $R_{pe} \approx 78{,}3$ MPa ; paliers distants de $\ell = 300$ mm, tambour de rayon $r = 100$ mm au milieu, $F = 4\,905$ N, donc $M_f = 367\,875$ N·mm et $M_t = 490\,500$ N·mm.
 
 Puis on revient au pied du poteau de la potence, le tube carré 150 × 150 × 8 (NF EN 10210) retenu dans le cours de [flexion composée et flexion déviée](flexion-traction-deviee.md) : $S = 44{,}8$ cm² et $I_{Gy} = I_{Gz} = 1\,490$ cm⁴ (catalogue Tata Steel).
 
-![Exercice pivot : 1. la potence d'atelier, poteau de 3 m et bras de 2 m, palan à treuil qui lève F = 4 905 N ; 2. l'arbre du tambour du treuil, deux paliers distants de 300 mm, tambour de rayon 100 mm au milieu ; 3. la section du poteau, tube carré 150 × 150 × 8 (EN 10210), S = 4 480 mm² et IGz = 1 490 cm⁴ (catalogue) ; Wel = IGz/75 ≈ 198 667 mm³, calculé (le catalogue arrondit à 199 cm³)](img/cri-montage.svg)
+![Exercice 6 : 1. la potence d'atelier, poteau de 3 m et bras de 2 m, palan à treuil qui lève F = 4 905 N ; 2. l'arbre du tambour du treuil, deux paliers distants de 300 mm, tambour de rayon 100 mm au milieu ; 3. la section du poteau, tube carré 150 × 150 × 8 (EN 10210), S = 4 480 mm² et IGz = 1 490 cm⁴ (catalogue) ; Wel = IGz/75 ≈ 198 667 mm³, calculé (le catalogue arrondit à 199 cm³)](img/cri-montage.svg)
 
 1. Écrire $\sigma_{\text{éq,T}}$ et $\sigma_{\text{éq,VM}}$ de l'arbre en fonction de $d$, sous la forme $32\,M_i / (\pi d^3)$.
 2. Calculer le diamètre minimal selon chaque critère, puis choisir un diamètre de 5 en 5 mm et le vérifier.
@@ -629,7 +876,7 @@ sigma_max_diagonal = abs(normal_stress) + bending_stress * math.sqrt(2)
 print(f"poteau, bras à 45° : |sigma| max = {sigma_max_diagonal:.1f} MPa")
 ```
 
-![Exercice pivot : 1. graphes exacts de σéq en fonction de d (35 à 60 mm) pour l'arbre du treuil, Tresca (bleu) et von Mises (violet) ; ils coupent Rpe = 78,3 MPa en d = 43,0 mm et d = 41,8 mm ; pour d = 45 mm, 68,5 et 62,8 MPa ; 2. plan (σI ; σII) pour Rpe = 78,3 MPa : le point du poteau (−50,5 ; 0) est sur l'axe σI, que l'hexagone et l'ellipse coupent au même point, −78,3 ; le point de l'arbre de 45 mm (54,8 ; −13,7) est dans les deux domaines](img/cri-graphe-ex3.svg)
+![Exercice 6 : 1. graphes exacts de σéq en fonction de d (35 à 60 mm) pour l'arbre du treuil, Tresca (bleu) et von Mises (violet) ; ils coupent Rpe = 78,3 MPa en d = 43,0 mm et d = 41,8 mm ; pour d = 45 mm, 68,5 et 62,8 MPa ; 2. plan (σI ; σII) pour Rpe = 78,3 MPa : le point du poteau (−50,5 ; 0) est sur l'axe σI, que l'hexagone et l'ellipse coupent au même point, −78,3 ; le point de l'arbre de 45 mm (54,8 ; −13,7) est dans les deux domaines](img/cri-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -641,6 +888,102 @@ print(f"poteau, bras à 45° : |sigma| max = {sigma_max_diagonal:.1f} MPa")
 **Décision : on retient un arbre plein de 45 mm, accepté par les deux critères (Tresca, le plus prudent, demande 43,0 mm) ; la rigidité en torsion, vue au fil 1, peut encore imposer plus.**
 
 **Le poteau en tube 150 × 150 × 8 tient à 50,5 MPa, et à 70,9 MPa au plus quand le bras tourne : son état reste uniaxial. Son flambement se vérifie au fil 4.**
+
+## Exercice 7 — La vis serrée au couple (exercice pivot : vérifier une tige tendue et tordue pendant le serrage)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Le pied de la potence est fixé par des vis M12 de classe `8.8` ($R_e = 640$ MPa).
+
+Au serrage, la clé dynamométrique met dans chaque vis une précharge $F_0 = 35$ kN. Une partie du couple de serrage se perd en frottement sous la tête ; l'autre, $M_t = 45$ N·m, passe dans le filetage et **tord** la tige pendant le serrage. Ce couple est proportionnel à la précharge.
+
+Dans le filetage, on calcule sur la section résistante $S_{\text{rés}} = 84{,}3$ mm² (NF EN ISO 898-1), de diamètre équivalent $d_s = \sqrt{4\,S_{\text{rés}}/\pi}$. Les règles de calcul des assemblages vissés admettent, au serrage, une contrainte équivalente de 90 % de $R_e$, soit 576 MPa.
+
+1. Calculer $d_s$, la contrainte normale $\sigma$ et la contrainte tangentielle $\tau$ dans la tige pendant le serrage.
+2. Calculer $\sigma_{\text{éq,T}}$ et $\sigma_{\text{éq,VM}}$. La vis tient-elle au serrage ?
+3. Quelle précharge maximale chaque critère autorise-t-il ? Que devient la contrainte une fois la clé retirée ?
+
+![Exercice 7 : 1. le pied de la potence fixé sur sa platine par des vis M12, coupe à travers une vis : tête, platine, filetage dans le support ; la clé applique le couple de serrage ; la précharge F0 = 35 kN tend la tige, le couple M_t = 45 N·m la tord dans le filetage ; 2. la section résistante, S_rés = 84,3 mm², d_s = 10,36 mm, avec σ uniforme et τ maximal à la surface](img/cri-vis.svg)
+
+**Rappel.** [Traction et compression](../fil-1-bases/traction-compression.md) : dans une tige tendue, loin des points d'application des charges, la contrainte normale est uniforme : $\sigma = N/S$.
+
+**Rappel.** [Torsion des arbres circulaires](../fil-1-bases/torsion.md) : la contrainte tangentielle est maximale à la surface, $\tau = 16\,M_t/(\pi d^3)$.
+
+**Solution**
+
+1. **Contraintes au serrage.** $d_s \approx 10{,}36$ mm ; $\sigma = 35\,000/84{,}3 \approx 415{,}2$ MPa ; $\tau = 16 \times 45\,000/(\pi \times 10{,}36^3) \approx 206{,}1$ MPa.
+2. **Critères.** Tresca : $\sqrt{\sigma^2 + 4\tau^2} \approx 585{,}1$ MPa $> 576$. Von Mises : $\sqrt{\sigma^2 + 3\tau^2} \approx 547{,}5$ MPa $\leq 576$. La vis tient selon von Mises, le critère des règles de calcul des vis, et non selon Tresca.
+3. **Précharge maximale.** Les deux contraintes sont proportionnelles à $F_0$ : von Mises autorise $F_0 \leq 36{,}8$ kN, Tresca $34{,}5$ kN. Clé retirée, la torsion se relâche : il ne reste que $\sigma \approx 415{,}2$ MPa, 65 % de $R_e$.
+
+**Décision : on serre les vis M12 à $F_0 = 35$ kN ; pendant le serrage, la tige travaille à 547,5 MPa selon von Mises, sous les 576 MPa admis ; au-delà de 36,8 kN, la vis plastifierait pendant le serrage.**
+
+::: demonstration
+
+**Données.** $F_0 = 35\,000$ N ; $M_t = 45\,000$ N·mm ; $S_{\text{rés}} = 84{,}3$ mm² ; $R_e = 640$ MPa ; limite au serrage $0{,}9\,R_e = 576$ MPa.
+
+**On cherche.** $d_s$, $\sigma$, $\tau$, $\sigma_{\text{éq,T}}$, $\sigma_{\text{éq,VM}}$ et la précharge maximale pour chaque critère.
+
+**Raisonnement.** Démonstration directe : traction et torsion donnent $\sigma$ et $\tau$ ; les formules du cas $\sigma$ et $\tau$ donnent les contraintes équivalentes ; la proportionnalité à $F_0$ donne la précharge maximale.
+
+:::: calcul Vis tendue et tordue au serrage
+- [3] Diamètre équivalent de la section résistante :
+
+  $$d_s = \sqrt{\frac{4\,S_{\text{rés}}}{\pi}} = \sqrt{\frac{4 \times 84{,}3}{\pi}} \approx 10{,}36 \text{ mm}$$
+
+- [4] Traction : $\sigma = 35\,000/84{,}3 \approx 415{,}2$ MPa. Torsion : $\tau = 16 \times 45\,000/(\pi \times 10{,}36^3) \approx 206{,}1$ MPa.
+- [3] Contraintes équivalentes dans le cas $\sigma$ et $\tau$ :
+
+  $$\sigma_{\text{éq,T}} = \sqrt{415{,}2^2 + 4 \times 206{,}1^2} \approx 585{,}1 \text{ MPa} \qquad \sigma_{\text{éq,VM}} = \sqrt{415{,}2^2 + 3 \times 206{,}1^2} \approx 547{,}5 \text{ MPa}$$
+
+- [4] $M_t$ est proportionnel à $F_0$, donc $\sigma$ et $\tau$ aussi : chaque $\sigma_{\text{éq}}$ vaut $k\,F_0$, avec $k$ constant.
+- [4] Précharge maximale : $F_0 \leq 576 \times 35/547{,}5 \approx 36{,}8$ kN (von Mises) et $576 \times 35/585{,}1 \approx 34{,}5$ kN (Tresca).
+- [4] Clé retirée, $\tau$ disparaît : $\sigma \approx 415{,}2$ MPa, soit $415{,}2/640 \approx 65$ % de $R_e$.
+- [1] Résultat :
+
+  $$\sigma_{\text{éq,VM}} \approx 547{,}5 \text{ MPa} \leq 576 \text{ MPa} \qquad F_{0,\max} \approx 36{,}8 \text{ kN (von Mises)}$$
+
+::::
+
+**Conclusion.** Pendant le serrage, $\sigma \approx 415{,}2$ MPa et $\tau \approx 206{,}1$ MPa ; von Mises donne 547,5 MPa, sous 576 MPa, mais Tresca 585,1 MPa.
+
+La précharge de 35 kN est admise selon von Mises, qui tolère jusqu'à 36,8 kN ; Tresca limiterait à 34,5 kN. Une fois serrée, la vis ne porte plus que 415,2 MPa de traction.
+
+:::
+
+```python run
+import math
+
+PRELOAD = 35_000.0          # N
+THREAD_TORQUE = 45_000.0    # N·mm, couple qui tord la tige
+STRESS_AREA = 84.3          # mm², section résistante d'une M12
+YIELD = 640.0               # MPa, Re de la vis
+USAGE = 0.9                 # part de Re admise au serrage
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+diameter = math.sqrt(4 * STRESS_AREA / math.pi)
+sigma = PRELOAD / STRESS_AREA
+tau = 16 * THREAD_TORQUE / (math.pi * diameter ** 3)
+tresca = math.sqrt(sigma ** 2 + 4 * tau ** 2)
+von_mises = math.sqrt(sigma ** 2 + 3 * tau ** 2)
+limit = USAGE * YIELD
+print(f"d_s = {fr(diameter, 2)} mm, σ = {fr(sigma, 1)} MPa, τ = {fr(tau, 1)} MPa")
+print(f"Tresca : {fr(tresca, 1)} MPa, von Mises : {fr(von_mises, 1)} MPa, limite {fr(limit)} MPa")
+for name, value in (("von Mises", von_mises), ("Tresca", tresca)):
+    print(f"F0 max ({name}) = {fr(limit / value * PRELOAD / 1000, 1)} kN")
+print(f"après serrage : σ = {fr(sigma, 1)} MPa, soit {fr(100 * sigma / YIELD)} % de Re")
+```
+
+![Exercice 7 : graphe exact des contraintes équivalentes dans la tige de la vis M12 pendant le serrage, en fonction de la précharge F0 de 0 à 45 kN (le couple dans le filetage lui est proportionnel) : Tresca 16,72 F0 (bleu), von Mises 15,64 F0 (violet), F0 en kN ; limite 0,9 Re = 576 MPa en tirets, atteinte à 34,5 kN (Tresca) et 36,8 kN (von Mises) ; trait vertical à F0 = 35 kN : 585,1 et 547,5 MPa](img/cri-vis-graphe.svg)
+
+**Sur le graphe.**
+
+- **Droite violette.** Von Mises : à 35 kN, 547,5 MPa, sous la limite ; elle la croise à 36,8 kN.
+- **Droite bleue.** Tresca croise la limite dès 34,5 kN : à 35 kN, 585,1 MPa.
+- **Interprétation.** Pendant le serrage, la torsion ajoute 32 % à la contrainte de traction ; c'est pour cela que l'on ne serre pas une vis jusqu'à $R_e$ en traction seule.
 
 # Ce qu'il faut retenir
 
@@ -664,12 +1007,16 @@ print(f"poteau, bras à 45° : |sigma| max = {sigma_max_diagonal:.1f} MPa")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Trouver les contraintes principales d'un état plan | $\sigma_{I,II} = (\sigma_x + \sigma_y)/2 \pm \sqrt{((\sigma_x - \sigma_y)/2)^2 + \tau_{xy}^2}$, puis ranger avec 0 | Les formules, exercice 2 |
-| Vérifier par Tresca | $\sigma_1 - \sigma_3 \leq R_{pe}$ | Exercice 2 |
-| Vérifier par von Mises | $\sqrt{\sigma_x^2 + \sigma_y^2 - \sigma_x\sigma_y + 3\tau_{xy}^2} \leq R_{pe}$ | Exercice 2 |
+| Trouver les contraintes principales d'un état plan | $\sigma_{I,II} = (\sigma_x + \sigma_y)/2 \pm \sqrt{((\sigma_x - \sigma_y)/2)^2 + \tau_{xy}^2}$, puis ranger avec 0 | Les formules, exercice 3 |
+| Vérifier par Tresca | $\sigma_1 - \sigma_3 \leq R_{pe}$ | Exercice 3 |
+| Vérifier par von Mises | $\sqrt{\sigma_x^2 + \sigma_y^2 - \sigma_x\sigma_y + 3\tau_{xy}^2} \leq R_{pe}$ | Exercice 3 |
 | Vérifier un point d'arbre ou de poutre | $\sqrt{\sigma^2 + 4\tau^2}$ ou $\sqrt{\sigma^2 + 3\tau^2} \leq R_{pe}$ | Exemple travaillé |
-| Dimensionner un arbre fléchi et tordu | $d \geq \sqrt[3]{32\,M_i / (\pi R_{pe})}$, $M_i$ de Tresca ou de von Mises | Exercice 3 |
-| Trouver la limite en cisaillement | $R_{eg} = R_e/2$ ou $R_e/\sqrt{3}$ | Exercice 1 |
+| Dimensionner un arbre fléchi et tordu | $d \geq \sqrt[3]{32\,M_i / (\pi R_{pe})}$, $M_i$ de Tresca ou de von Mises | Exercice 6 |
+| Trouver la limite en cisaillement | $R_{eg} = R_e/2$ ou $R_e/\sqrt{3}$ | Exercice 2 |
+| Vérifier un état triaxial | $\sigma_1 - \sigma_3$ et $\sqrt{((\sigma_1 - \sigma_2)^2 + (\sigma_2 - \sigma_3)^2 + (\sigma_3 - \sigma_1)^2)/2}$ | Exercice 1 |
+| Vérifier un point de charpente (Eurocode 3) | $\sqrt{\sigma^2 + 3\tau^2} \leq f_y/\gamma_{M0}$ | Exercice 4 |
+| Dimensionner la paroi d'un réservoir mince | $\sigma_{\text{éq,T}} = \sigma_\theta$, $\sigma_{\text{éq,VM}} = (\sqrt{3}/2)\,\sigma_\theta$ | Exercice 5 |
+| Vérifier une vis au serrage | $\sigma = F_0/S_{\text{rés}}$, $\tau = 16\,M_t/(\pi d_s^3)$, von Mises $\leq 0{,}9\,R_e$ | Exercice 7 |
 | Vérifier une section de charpente | Eurocode 3, $\sqrt{\sigma_{x,Ed}^2 + 3\tau_{Ed}^2} \leq f_y/\gamma_{M0}$ | Les formules |
 | Traiter un matériau fragile | Rankine $\sigma_1 \leq R_t$ ; Mohr-Coulomb | Approfondissement |
 

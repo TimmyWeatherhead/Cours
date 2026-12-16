@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : 1. le pied de la potence fixé sur sa platine par des vis M12, coupe à travers une vis : tête, platine, filetage dans le support ; la clé applique le couple de serrage ; la précharge F0 = 35 kN tend la tige, le couple M_t = 45 N·m la tord dans le filetage ; 2. la section résistante, S_rés = 84,3 mm², d_s = 10,36 mm, avec σ uniforme et τ maximal à la surface</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la vis M12 du pied de la potence</text>
+<rect x="60.0" y="150.0" width="360.0" height="40.0" fill="#6b7280" fill-opacity="0.3" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="144.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">platine du pied</text>
+<rect x="60.0" y="190.0" width="360.0" height="120.0" fill="#1f2937" fill-opacity="0.12" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="330.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">support taraudé</text>
+<rect x="210.0" y="108.0" width="60.0" height="42.0" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="124.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">tête</text>
+<rect x="225.0" y="150.0" width="30.0" height="140.0" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+<line x1="225.0" y1="196.0" x2="255.0" y2="202.0" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="225.0" y1="206.0" x2="255.0" y2="212.0" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="225.0" y1="216.0" x2="255.0" y2="222.0" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="225.0" y1="226.0" x2="255.0" y2="232.0" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="225.0" y1="236.0" x2="255.0" y2="242.0" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="225.0" y1="246.0" x2="255.0" y2="252.0" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="225.0" y1="256.0" x2="255.0" y2="262.0" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="225.0" y1="266.0" x2="255.0" y2="272.0" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="225.0" y1="276.0" x2="255.0" y2="282.0" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="225.0" y1="286.0" x2="255.0" y2="292.0" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="240.0" y1="96.0" x2="240.0" y2="300.0" stroke="#1f2937" stroke-width="1" stroke-dasharray="8 4"/>
+<path d="M 194 92 A 46 14 0 0 0 286 92" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="72.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">couple de la clé</text>
+<line x1="310.0" y1="250.0" x2="310.0" y2="291.0" stroke="#dc2626" stroke-width="3"/>
+<polygon points="310.0,300.0 305.0,291.0 315.0,291.0" fill="#dc2626"/>
+<line x1="310.0" y1="200.0" x2="310.0" y2="159.0" stroke="#dc2626" stroke-width="3"/>
+<polygon points="310.0,150.0 305.0,159.0 315.0,159.0" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.0" y="230.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">F0 = 35 kN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="322.0" y="270.0" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">M_t = 45 N·m dans le filetage</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="110.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">section résistante</text>
+<circle cx="700" cy="220" r="46.6" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+<line x1="653.4" y1="284.6" x2="746.6" y2="284.6" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="304.6" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">d_s = 10,36 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="324.6" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">S_rés = 84,3 mm²</text>
+<line x1="746.6" y1="220.0" x2="746.6" y2="242.0" stroke="#059669" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="700.0" y1="266.6" x2="678.0" y2="266.6" stroke="#059669" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="653.4" y1="220.0" x2="653.4" y2="198.0" stroke="#059669" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="700.0" y1="173.4" x2="722.0" y2="173.4" stroke="#059669" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="776.6" y="190.0" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">τ max</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="224.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">σ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="400.0" font-size="12" fill="#6b7280" text-anchor="start">coupe (schéma) ; section à l&#x27;échelle 9 px par mm</text>
+</svg>

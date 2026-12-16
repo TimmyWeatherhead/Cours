@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : les trois cercles de Mohr exacts de la paroi du tube (même échelle sur σ et τ, τ vers le haut) : σ1 = 100, σ2 = 50, σ3 = 0 MPa ; cercle du plan de la paroi de centre 75 et de rayon 25 (bleu) ; grand cercle (σ1, σ3) de centre 50 et de rayon 50 (gris) ; point W de la soudure (66,4 ; −23,5) à 290° de X, sens horaire ; τmax = 50 MPa en haut du grand cercle</title>
+<rect x="1" y="1" width="858" height="498" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="214.0" y1="418.0" x2="646.0" y2="418.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="214.0" y1="338.0" x2="646.0" y2="338.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="214.0" y1="178.0" x2="646.0" y2="178.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="214.0" y1="98.0" x2="646.0" y2="98.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="310.0" y1="450.0" x2="310.0" y2="66.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="374.0" y1="450.0" x2="374.0" y2="66.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="438.0" y1="450.0" x2="438.0" y2="66.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="502.0" y1="450.0" x2="502.0" y2="66.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="566.0" y1="450.0" x2="566.0" y2="66.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="214.0" y1="258.0" x2="658.0" y2="258.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="246.0" y1="450.0" x2="246.0" y2="54.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="276.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">σ (MPa)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="254.0" y="64.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">τ (MPa)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310.0" y="274.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="374.0" y="274.0" font-size="12" fill="#374151" text-anchor="middle">40</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="438.0" y="274.0" font-size="12" fill="#374151" text-anchor="middle">60</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="502.0" y="274.0" font-size="12" fill="#374151" text-anchor="middle">80</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="566.0" y="274.0" font-size="12" fill="#374151" text-anchor="middle">100</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="422.0" font-size="12" fill="#374151" text-anchor="end">−50</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="342.0" font-size="12" fill="#374151" text-anchor="end">−25</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="182.0" font-size="12" fill="#374151" text-anchor="end">25</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="102.0" font-size="12" fill="#374151" text-anchor="end">50</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : trois cercles pour la paroi du tube</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="480.0" font-size="13" fill="#374151" text-anchor="middle">σ1 = 100, σ2 = 50, σ3 = 0 MPa ; soudure : normale à θ = 145°</text>
+<circle cx="406.0" cy="258.0" r="160.0" fill="#6b7280" fill-opacity="0.0" stroke="#6b7280" stroke-width="2.5"/>
+<circle cx="326.0" cy="258.0" r="80.0" fill="#6b7280" fill-opacity="0.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6 4"/>
+<circle cx="486.0" cy="258.0" r="80.0" fill="#2563eb" fill-opacity="0.0" stroke="#2563eb" stroke-width="3"/>
+<line x1="486.0" y1="258.0" x2="458.6" y2="333.2" stroke="#7c3aed" stroke-width="2"/>
+<circle cx="406.0" cy="258.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="398.0" y="248.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">X (50 ; 0)</text>
+<circle cx="566.0" cy="258.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="574.0" y="248.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">σ1 = 100</text>
+<circle cx="246.0" cy="258.0" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="238.0" y="248.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">σ3 = 0</text>
+<circle cx="458.6" cy="333.2" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.6" y="351.2" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">W (66,4 ; −23,5)</text>
+<circle cx="406.0" cy="98.0" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="406.0" y="86.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">τmax = 50</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="486.0" y="162.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">plan : R = 25</text>
+</svg>
