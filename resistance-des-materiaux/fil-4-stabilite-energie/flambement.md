@@ -439,7 +439,7 @@ Ce rapport dépasse largement $s = 3$ : **le poteau ne flambe pas**. Il faudrait
 - **Point orange.** À $H = 3$ m, $P_{cr} \approx 857{,}8$ kN, sous le palier : le poteau est juste du côté élancé.
 - **Interprétation.** La charge réelle, 4,9 kN, est collée à l'axe : le flambement n'est pas le critère qui dimensionne ce poteau.
 
-**Étape 6, interpréter.** Le tube 150 × 150 × 8 a été choisi pour la **flexion** du poteau (fil 3), qui demande une grande inertie. Cette inertie le rend aussi très stable. Le cas est différent pour une barre fine de treillis : c'est l'exercice 2.
+**Étape 6, interpréter.** Le tube 150 × 150 × 8 a été choisi pour la **flexion** du poteau (fil 3), qui demande une grande inertie. Cette inertie le rend aussi très stable. Le cas est différent pour une barre fine de treillis : c'est l'exercice 3.
 
 # Pièges classiques
 
@@ -453,7 +453,89 @@ Ce rapport dépasse largement $s = 3$ : **le poteau ne flambe pas**. Il faudrait
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le même poteau, quatre façons de le tenir
+## Exercice 1 — La biellette d'un bridage pneumatique
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un bridage pneumatique pousse sur la pièce par une biellette : un rond plein en acier S235 de $d = 20$ mm de diamètre et de $L = 1$ m, articulé à ses deux bouts. On prend $E = 210\,000$ MPa, $\lambda_{\lim} \approx 93{,}9$ et $s = 3$.
+
+1. Calculer le moment quadratique $I$, l'aire $S$ et le rayon de giration $i$ de la section.
+2. Calculer l'élancement $\lambda$. La formule d'Euler s'applique-t-elle ?
+3. Calculer la charge critique $P_{cr}$, puis l'effort de compression admissible $P_{cr}/s$.
+
+**Solution**
+
+1. **Section.** $I = \pi d^4/64 \approx 7\,854$ mm⁴, $S = \pi d^2/4 \approx 314{,}2$ mm², $i = \sqrt{I/S} = d/4 = 5$ mm.
+2. **Élancement.** Articulé aux deux bouts : $L_f = L = 1\,000$ mm, donc $\lambda = 1\,000/5 = 200 \geq 93{,}9$ : Euler s'applique.
+3. **Charge critique.** $P_{cr} = \pi^2 E I/L_f^2 \approx 16\,278$ N, soit 16,3 kN ; la biellette peut pousser au plus $16\,278/3 \approx 5\,426$ N.
+
+::: demonstration
+
+**Données.** $d = 20$ mm ; $L = 1\,000$ mm ; biellette articulée aux deux bouts ; $E = 210\,000$ MPa ; $\lambda_{\lim} \approx 93{,}9$ ; $s = 3$.
+
+**On cherche.** $I$, $S$, $i$, $\lambda$, $P_{cr}$ et l'effort admissible $P_{cr}/s$.
+
+**Raisonnement.** Démonstration directe : on calcule la section, on lit $L_f$ dans le tableau des appuis, on contrôle le domaine d'Euler, puis on applique la formule de la charge critique.
+
+:::: calcul Biellette en rond plein
+- [3] Moment quadratique du disque, en mm⁴ :
+
+  $$I = \frac{\pi\,d^4}{64} = \frac{\pi \times 20^4}{64} \approx 7\,854 \text{ mm}^4$$
+
+- [4] Aire $S = \pi \times 20^2/4 \approx 314{,}2$ mm², puis $i = \sqrt{7\,854/314{,}2} = 5$ mm : pour un disque, $i = d/4$.
+- [4] Articulé aux deux bouts, $L_f = L = 1\,000$ mm, et $\lambda = L_f/i = 1\,000/5 = 200$, qui dépasse $93{,}9$.
+- [3] Formule d'Euler, en N, mm et MPa :
+
+  $$P_{cr} = \frac{\pi^2\,E\,I}{L_f^2} = \frac{\pi^2 \times 210\,000 \times 7\,854}{1\,000^2} \approx 16\,278 \text{ N}$$
+
+- [4] On divise par le coefficient de sécurité : $16\,278/3 \approx 5\,426$ N.
+- [1] Résultat :
+
+  $$\lambda = 200 \qquad P_{cr} \approx 16\,278 \text{ N} \qquad \frac{P_{cr}}{s} \approx 5\,426 \text{ N}$$
+
+::::
+
+**Conclusion.** La biellette est très élancée ($\lambda = 200$) : Euler s'applique. Elle flambe sous 16,3 kN ; avec $s = 3$, le vérin ne doit pas pousser plus de 5,43 kN sur elle.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000          # MPa
+DIAMETER = 20           # mm
+LENGTH = 1000           # mm, articulée aux deux bouts
+SLENDERNESS_LIMIT = 93.9
+SAFETY = 3
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+inertia = math.pi * DIAMETER ** 4 / 64
+area = math.pi * DIAMETER ** 2 / 4
+gyration = math.sqrt(inertia / area)
+slenderness = LENGTH / gyration
+critical = math.pi ** 2 * YOUNG * inertia / LENGTH ** 2
+print(f"I = {fr(inertia)} mm4, S = {fr(area, 1)} mm2, i = {fr(gyration, 2)} mm")
+domain = "Euler s'applique" if slenderness >= SLENDERNESS_LIMIT else "pièce courte"
+print(f"lambda = {fr(slenderness, 1)} : {domain}")
+print(f"Pcr = {fr(critical)} N, effort admissible = {fr(critical / SAFETY)} N")
+```
+
+![Exercice 1 : graphe exact de la charge critique P_cr = π² E I / L² de la biellette ronde de 20 mm articulée aux deux bouts, en kN, en fonction de sa longueur L de 0,45 à 2 m ; trait plein là où Euler est valable (L ≥ 0,47 m, λ ≥ 93,9), tirets en dessous ; palier vert S R_e = 73,8 kN ; pour L = 1 m, λ = 200 et P_cr ≈ 16,3 kN ; effort admissible 5,43 kN](img/flb-biellette.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** $P_{cr}$ décroît comme $1/L^2$ : en doublant la longueur, on divise la charge critique par 4.
+- **Point orange.** À $L = 1$ m, $P_{cr} \approx 16{,}3$ kN, loin sous le palier vert : c'est le flambement qui limite la biellette.
+- **Palier vert.** $S\,R_e = 314{,}2 \times 235 \approx 73{,}8$ kN : l'effort qui plastifierait la section si elle ne flambait pas.
+- **Interprétation.** Sous 0,47 m, la biellette devient une pièce courte : on la vérifierait alors en compression simple.
+
+## Exercice 2 — Le même poteau, quatre façons de le tenir
+
+**Difficulté : 2/5**
 
 Le tube 150 × 150 × 8 de $L = 3$ m ($i \approx 57{,}67$ mm, $I = 1\,490$ cm⁴) peut être tenu de quatre façons : encastré-libre, articulé-articulé, encastré-articulé, encastré-encastré. Acier S235, $\lambda_{\lim} \approx 93{,}9$.
 
@@ -526,7 +608,7 @@ print(f"articulé : Pcr = {p_cr / 1000:.0f} kN, "
       f"sigma cr = {p_cr / AREA:.1f} MPa")
 ```
 
-![Exercice 1, tube 150 × 150 × 8 de L = 3 m (i ≈ 57,7 mm), élancement λ = L_f / i pour les quatre appuis, diagramme exact : encastré-libre 104,0 ; articulé-articulé 52,0 ; encastré-articulé 36,4 ; encastré-encastré 26,0 ; tirets rouges λ_lim = 93,9 ; seul le cas encastré-libre est au-dessus, dans le domaine d'Euler](img/flb-graphe-ex1.svg)
+![Exercice 2, tube 150 × 150 × 8 de L = 3 m (i ≈ 57,7 mm), élancement λ = L_f / i pour les quatre appuis, diagramme exact : encastré-libre 104,0 ; articulé-articulé 52,0 ; encastré-articulé 36,4 ; encastré-encastré 26,0 ; tirets rouges λ_lim = 93,9 ; seul le cas encastré-libre est au-dessus, dans le domaine d'Euler](img/flb-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -535,11 +617,13 @@ print(f"articulé : Pcr = {p_cr / 1000:.0f} kN, "
 - **Tirets rouges.** $\lambda_{\lim} \approx 93{,}9$, la frontière entre pièce élancée et pièce courte pour le S235.
 - **Interprétation.** Tenir la tête du poteau (par un hauban, par exemple) le rend si trapu que le flambement disparaît derrière la résistance.
 
-## Exercice 2 — La jambe de force d'un bras en treillis
+## Exercice 3 — La jambe de force d'un bras en treillis
+
+**Difficulté : 3/5**
 
 On remplace le bras plein de la potence par un treillis léger : une barre horizontale $AB$ de 2 m en haut du poteau et une **jambe de force** $CB$, du point $C$ situé 1,5 m sous $A$ jusqu'au bout $B$. Les nœuds $A$, $B$ et $C$ sont articulés. La charge $F = 4\,905$ N est en $B$.
 
-![Exercice 2, bras de potence en treillis à l'échelle : poteau de 3 m ; barre horizontale AB de 2 m en haut du poteau ; jambe de force CB, du point C 1,5 m sous A au bout B ; nœuds articulés ; F = 4 905 N en B vers le bas ; CB = 2,5 m](img/flb-treillis.svg)
+![Exercice 3, bras de potence en treillis à l'échelle : poteau de 3 m ; barre horizontale AB de 2 m en haut du poteau ; jambe de force CB, du point C 1,5 m sous A au bout B ; nœuds articulés ; F = 4 905 N en B vers le bas ; CB = 2,5 m](img/flb-treillis.svg)
 
 La jambe de force est un tube rond fini à chaud (NF EN 10210), en S235. Catalogue Tata Steel (Blue Book, tubes ronds) : 42,4 × 3,2, $S = 3{,}94$ cm², $I = 7{,}62$ cm⁴ ; 48,3 × 3,2, $S = 4{,}53$ cm², $I = 11{,}6$ cm⁴. On prend $s = 3$.
 
@@ -619,7 +703,7 @@ for name, (area, inertia) in TUBES.items():
           f"sigma = {strut / area:.1f} MPa")
 ```
 
-![Exercice 2, graphe exact de P_cr = π² E I / L² de la jambe de force bi-articulée, en kN, en fonction de sa longueur L de 1,5 à 3,5 m, pour les tubes 42,4 × 3,2 (I = 7,62 cm⁴, bleu) et 48,3 × 3,2 (I = 11,6 cm⁴, violet) ; tirets rouges s P = 24,5 kN ; orange P = 8,2 kN ; pour L = 2,5 m, P_cr ≈ 25,3 kN et 38,5 kN](img/flb-graphe-ex2.svg)
+![Exercice 3, graphe exact de P_cr = π² E I / L² de la jambe de force bi-articulée, en kN, en fonction de sa longueur L de 1,5 à 3,5 m, pour les tubes 42,4 × 3,2 (I = 7,62 cm⁴, bleu) et 48,3 × 3,2 (I = 11,6 cm⁴, violet) ; tirets rouges s P = 24,5 kN ; orange P = 8,2 kN ; pour L = 2,5 m, P_cr ≈ 25,3 kN et 38,5 kN](img/flb-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -628,11 +712,199 @@ for name, (area, inertia) in TUBES.items():
 - **Tirets rouges.** $s\,P = 3 \times 8\,175 = 24\,525$ N, la charge critique à atteindre.
 - **Interprétation.** Au-delà d'environ 2,54 m, le petit tube ne suffit plus : le flambement, et non la contrainte de 20,7 MPa, choisit la barre.
 
-## Exercice 3 — Le poteau de la potence à l'Eurocode 3 (exercice pivot : vérifier un poteau au flambement)
+## Exercice 4 — Rond plein ou tube, à masse égale
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une entretoise de bâti, articulée à ses deux bouts, mesure $L = 1{,}5$ m et reçoit une compression $P = 6$ kN. On prend $s = 3$, $E = 210\,000$ MPa, $R_e = 235$ MPa, donc $R_{pe} \approx 78{,}3$ MPa et $\lambda_{\lim} \approx 93{,}9$. Deux sections ont la même aire, donc la même masse :
+
+- un rond plein de $d_0 = 25$ mm ;
+- un tube de $D = 50$ mm de diamètre extérieur, dont le diamètre intérieur $d$ vérifie $D^2 - d^2 = d_0^2$.
+
+1. Calculer $d$ et l'épaisseur du tube, puis l'aire commune $S$.
+2. Calculer le moment quadratique de chaque section. Combien de fois le tube est-il plus raide ?
+3. Le rond plein résiste-t-il au flambement avec $s = 3$ ?
+4. Pour le tube, calculer $\lambda$. Peut-on utiliser Euler ? Vérifier le tube.
+
+**Solution**
+
+1. **Tube.** $d = \sqrt{50^2 - 25^2} \approx 43{,}30$ mm, épaisseur $\approx 3{,}35$ mm ; $S = \pi d_0^2/4 \approx 490{,}9$ mm².
+2. **Inerties.** Rond plein $I \approx 19\,175$ mm⁴ ; tube $I = \pi (D^4 - d^4)/64 \approx 134\,223$ mm⁴, exactement 7 fois plus.
+3. **Rond plein.** $P_{cr} \approx 17\,663$ N, soit $2{,}94\,P$ seulement : refusé, il faudrait $I \geq 19\,541$ mm⁴.
+4. **Tube.** $i \approx 16{,}54$ mm et $\lambda \approx 90{,}7 < 93{,}9$ : Euler ne s'applique plus. Le tube est une pièce courte ; $\sigma \approx 12{,}2$ MPa $\leq 78{,}3$ MPa, il convient largement.
+
+::: demonstration
+
+**Données.** $L = L_f = 1\,500$ mm ; $P = 6\,000$ N ; $s = 3$ ; $E = 210\,000$ MPa ; $R_{pe} \approx 78{,}3$ MPa ; $d_0 = 25$ mm ; $D = 50$ mm ; $D^2 - d^2 = d_0^2$.
+
+**On cherche.** $d$, $S$, les deux moments quadratiques, puis la vérification de chaque section.
+
+**Raisonnement.** Démonstration directe : on écrit $I$ de chaque section ; la relation entre les diamètres donne un rapport exact ; on vérifie ensuite chaque section dans son domaine.
+
+:::: calcul Rond plein et tube de même aire
+- [3] Aire commune, d'après la relation entre les diamètres :
+
+  $$S = \frac{\pi\,(D^2 - d^2)}{4} = \frac{\pi\,d_0^2}{4} \approx 490{,}9 \text{ mm}^2$$
+
+- [4] Diamètre intérieur : $d^2 = 2\,500 - 625 = 1\,875$, donc $d \approx 43{,}30$ mm, et l'épaisseur vaut $(50 - 43{,}30)/2 \approx 3{,}35$ mm.
+- [3] Rapport des inerties, avec $d^4 = 1\,875^2 = 3\,515\,625$ :
+
+  $$\frac{I_{tube}}{I_{plein}} = \frac{D^4 - d^4}{d_0^4} = \frac{6\,250\,000 - 3\,515\,625}{390\,625} = 7$$
+
+- [4] Valeurs : $I_{plein} = \pi \times 25^4/64 \approx 19\,175$ mm⁴ et $I_{tube} = 7 \times 19\,175 \approx 134\,223$ mm⁴.
+- [3] Charge critique du rond plein :
+
+  $$P_{cr} = \frac{\pi^2 \times 210\,000 \times 19\,175}{1\,500^2} \approx 17\,663 \text{ N} < s\,P = 18\,000 \text{ N}$$
+
+- [4] Le rond plein est refusé. Tube : $i = \sqrt{134\,223/490{,}9} \approx 16{,}54$ mm et $\lambda = 1\,500/16{,}54 \approx 90{,}7$, sous $93{,}9$.
+- [4] Pièce courte : on vérifie en compression, $\sigma = 6\,000/490{,}9 \approx 12{,}2$ MPa $\leq 78{,}3$ MPa.
+- [1] Résultat :
+
+  $$I_{tube} = 7\,I_{plein} \qquad \frac{P_{cr}}{P} \approx 2{,}94 < 3 \text{ (plein)} \qquad \sigma \approx 12{,}2 \text{ MPa (tube)}$$
+
+::::
+
+**Conclusion.** À masse égale, le tube a un moment quadratique 7 fois plus grand. Le rond plein flambe trop tôt (2,94 au lieu de 3). Le tube, avec $\lambda \approx 90{,}7$, n'est même plus élancé : il travaille à 12,2 MPa et convient largement.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000          # MPa
+ALLOWED = 235 / 3       # MPa
+LENGTH = 1500           # mm, articulée aux deux bouts
+LOAD = 6000             # N
+SAFETY = 3
+SOLID = 25              # mm
+OUTER = 50              # mm
+SLENDERNESS_LIMIT = 93.9
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+inner = math.sqrt(OUTER ** 2 - SOLID ** 2)
+area = math.pi * SOLID ** 2 / 4
+solid_inertia = math.pi * SOLID ** 4 / 64
+tube_inertia = math.pi * (OUTER ** 4 - inner ** 4) / 64
+print(f"d = {fr(inner, 2)} mm, épaisseur = {fr((OUTER - inner) / 2, 2)} mm, S = {fr(area, 1)} mm2")
+print(f"I plein = {fr(solid_inertia)} mm4, I tube = {fr(tube_inertia)} mm4, "
+      f"rapport = {fr(tube_inertia / solid_inertia, 2)}")
+critical = math.pi ** 2 * YOUNG * solid_inertia / LENGTH ** 2
+print(f"rond plein : Pcr = {fr(critical)} N, Pcr / P = {fr(critical / LOAD, 2)} (il faut {SAFETY})")
+slenderness = LENGTH / math.sqrt(tube_inertia / area)
+stress = LOAD / area
+print(f"tube : lambda = {fr(slenderness, 1)} < {fr(SLENDERNESS_LIMIT, 1)}, "
+      f"sigma = {fr(stress, 1)} MPa <= {fr(ALLOWED, 1)} MPa")
+```
+
+![Exercice 4 : les deux sections de même aire S = 490,9 mm², à l'échelle : rond plein, de 25 mm (I ≈ 19 175 mm⁴, i = 6,25 mm, λ = 240) et tube de 50 mm, intérieur 43,30 mm, épaisseur 3,35 mm (I ≈ 134 223 mm⁴, 7 fois plus, i ≈ 16,54 mm, λ ≈ 90,7) ; barres : P_cr du rond plein 17,7 kN sous s P = 18 kN (refusé) ; tube : pièce courte, σ = 12,2 MPa sous R_pe = 78,3 MPa](img/flb-sections.svg)
+
+**Sur le schéma.**
+
+- **Disque rouge.** Toute la matière est près du centre : $i = 6{,}25$ mm seulement, et $\lambda = 240$.
+- **Anneau bleu.** La même aire, repoussée loin du centre : $I$ multiplié par 7, $i \approx 16{,}54$ mm.
+- **Barres.** Le rond plein n'atteint pas les 18 kN demandés ; le tube n'est même plus dans le domaine d'Euler.
+- **Interprétation.** Contre le flambement, on éloigne la matière de l'axe : c'est pourquoi les barres comprimées sont presque toujours des tubes.
+
+## Exercice 5 — La barre de liaison chauffée entre deux bâtis
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une barre de liaison en acier S235, ronde et pleine, de $d = 20$ mm et de $L = 1$ m, relie deux bâtis très rigides. Elle est montée sans effort à 20 °C, puis la machine chauffe de $\Delta\theta$. Les bâtis empêchent toute [dilatation](../../physique/fil-6-thermique/dilatation-thermique.md) : la barre se comprime. On prend $E = 210\,000$ MPa, $\alpha = 12 \times 10^{-6}$ par °C et $\lambda_{\lim} \approx 93{,}9$.
+
+1. La barre ne peut pas s'allonger de $\alpha L \Delta\theta$. Montrer que l'effort de compression vaut $N = E\,S\,\alpha\,\Delta\theta$.
+2. Montrer que la barre flambe pour $\Delta\theta_{cr} = \pi^2/(\alpha\,\lambda^2)$, quels que soient $E$ et la taille de la section.
+3. Calculer $\Delta\theta_{cr}$ si la barre est encastrée à ses deux bouts, puis si elle y est articulée.
+4. Avec $s = 3$ sur l'échauffement, de combien la machine peut-elle chauffer dans le cas encastré ?
+
+**Solution**
+
+1. **Effort.** La barre garde sa longueur : son raccourcissement élastique compense la dilatation empêchée, $N L/(E S) = \alpha L \Delta\theta$, d'où $N = E S \alpha \Delta\theta$.
+2. **Seuil.** $N = P_{cr}$ donne $E S \alpha \Delta\theta = \pi^2 E I/L_f^2$, soit $\Delta\theta_{cr} = \pi^2 i^2/(\alpha L_f^2) = \pi^2/(\alpha \lambda^2)$.
+3. **Valeurs.** $i = 5$ mm. Encastrée : $L_f = 500$ mm, $\lambda = 100 \geq 93{,}9$, $\Delta\theta_{cr} \approx 82{,}2$ °C. Articulée : $\lambda = 200$, $\Delta\theta_{cr} \approx 20{,}6$ °C, quatre fois moins.
+4. **Marge.** $82{,}2/3 \approx 27{,}4$ °C : la machine peut monter jusqu'à environ 47 °C.
+
+::: demonstration
+
+**Données.** $d = 20$ mm ; $L = 1\,000$ mm ; $E = 210\,000$ MPa ; $\alpha = 12 \times 10^{-6}$ par °C ; appuis encastrés ou articulés ; $s = 3$.
+
+**On cherche.** L'effort $N$ en fonction de $\Delta\theta$, l'échauffement critique $\Delta\theta_{cr}$ et l'échauffement admissible.
+
+**Raisonnement.** Démonstration directe : on écrit que la longueur totale ne change pas, puis on égale l'effort thermique à la charge critique d'Euler.
+
+:::: calcul Flambement d'origine thermique
+- [3] Longueur bloquée : la dilatation libre est annulée par le raccourcissement élastique sous $N$ :
+
+  $$\alpha\,L\,\Delta\theta - \frac{N\,L}{E\,S} = 0 \qquad N = E\,S\,\alpha\,\Delta\theta$$
+
+- [4] La barre flambe quand $N$ atteint $P_{cr} = \pi^2 E I/L_f^2$ ; on divise par $E\,S\,\alpha$, avec $I/S = i^2$.
+- [3] Il reste, avec $\lambda = L_f/i$ :
+
+  $$\Delta\theta_{cr} = \frac{\pi^2\,i^2}{\alpha\,L_f^2} = \frac{\pi^2}{\alpha\,\lambda^2}$$
+
+- [4] Rond plein : $i = d/4 = 5$ mm. Encastrée-encastrée : $L_f = 0{,}5 \times 1\,000 = 500$ mm, $\lambda = 100$, au-dessus de $93{,}9$ : Euler s'applique.
+- [3] Application numérique, cas encastré :
+
+  $$\Delta\theta_{cr} = \frac{\pi^2}{12 \times 10^{-6} \times 100^2} \approx 82{,}2 \text{ °C}$$
+
+- [4] Cas articulé : $L_f = 1\,000$ mm, $\lambda = 200$, et $\Delta\theta_{cr} \approx 82{,}2/4 \approx 20{,}6$ °C.
+- [4] Contrôle : au seuil encastré, $\sigma = E\,\alpha\,\Delta\theta \approx 207{,}3$ MPa, sous $R_e = 235$ MPa : la barre flambe avant de plastifier. Avec $s = 3$ : $82{,}2/3 \approx 27{,}4$ °C.
+- [1] Résultat :
+
+  $$\Delta\theta_{cr} \approx 82{,}2 \text{ °C (encastrée)} \qquad \Delta\theta_{cr} \approx 20{,}6 \text{ °C (articulée)}$$
+
+::::
+
+**Conclusion.** Une barre bloquée entre deux bâtis flambe dès que $\Delta\theta$ atteint $\pi^2/(\alpha \lambda^2)$, sans dépendre de $E$ ni de la taille de la section. Encastrée, notre barre tient jusqu'à 82,2 °C d'échauffement ; articulée, 20,6 °C seulement. Avec $s = 3$, on admet 27,4 °C.
+
+:::
+
+```python run
+import math
+
+EXPANSION = 12e-6       # par °C
+YOUNG = 210000          # MPa
+DIAMETER = 20           # mm
+LENGTH = 1000           # mm
+SAFETY = 3
+SUPPORTS = [("encastrée", 0.5), ("articulée", 1.0)]
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+gyration = DIAMETER / 4
+for name, ratio in SUPPORTS:
+    slenderness = ratio * LENGTH / gyration
+    critical_rise = math.pi ** 2 / (EXPANSION * slenderness ** 2)
+    stress = YOUNG * EXPANSION * critical_rise
+    print(f"{name} : lambda = {fr(slenderness)}, échauffement critique = "
+          f"{fr(critical_rise, 1)} °C, sigma = {fr(stress, 1)} MPa")
+clamped_ratio = SUPPORTS[0][1]
+clamped = math.pi ** 2 / (EXPANSION * (clamped_ratio * LENGTH / gyration) ** 2)
+print(f"échauffement admissible (s = {SAFETY}) : {fr(clamped / SAFETY, 1)} °C")
+```
+
+![Exercice 5 : graphe exact de l'échauffement critique Δθ_cr = π² / (α λ²) d'une barre d'acier bloquée entre deux bâtis, en °C, en fonction de l'élancement λ de 93,9 à 250 (α = 12 × 10⁻⁶ par °C) ; point violet λ = 100 (encastrée, L_f = 0,5 m) : 82,2 °C ; point rouge λ = 200 (articulée) : 20,6 °C ; tirets verts : échauffement admissible 27,4 °C avec s = 3](img/flb-thermique.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** $\Delta\theta_{cr}$ décroît comme $1/\lambda^2$ ; la courbe ne dépend que de l'acier, par $\alpha$.
+- **Point violet.** Barre encastrée, $\lambda = 100$ : 82,2 °C.
+- **Point rouge.** La même barre articulée, $\lambda = 200$ : 20,6 °C, un été chaud suffit.
+- **Interprétation.** Une barre longue bloquée aux deux bouts flambe sous un faible échauffement : on la monte avec un bout coulissant, ou on la rend trapue.
+
+## Exercice 6 — Le poteau de la potence à l'Eurocode 3
+
+**Difficulté : 4/5**
 
 Le bureau d'études vérifie le poteau de la potence avec l'Eurocode 3 (NF EN 1993-1-1), comme pour une charpente. Le poteau est un tube carré 150 × 150 × 8 fini à chaud, en S235, de 3 m, encastré en pied et libre en tête.
 
-![Exercice pivot, montage : la potence d'atelier, poteau en tube carré 150 × 150 × 8 (NF EN 10210, S235, fini à chaud) de 3 m encastré dans le sol et libre en tête, bras de 2 m, charge F = 4 905 N ; à droite, la section cotée avec ses axes y et z, même moment quadratique I = 1 490 cm⁴ autour des deux axes](img/flb-montage-ex3.svg)
+![Exercice 6, montage : la potence d'atelier, poteau en tube carré 150 × 150 × 8 (NF EN 10210, S235, fini à chaud) de 3 m encastré dans le sol et libre en tête, bras de 2 m, charge F = 4 905 N ; à droite, la section cotée avec ses axes y et z, même moment quadratique I = 1 490 cm⁴ autour des deux axes](img/flb-montage-ex3.svg)
 
 On prend $f_y = R_e = 235$ MPa, $\gamma_{M1} = 1{,}0$ et, comme l'Eurocode 0 (NF EN 1990, bases de calcul) pour une charge variable, une charge pondérée $N_{Ed} = 1{,}5\,F$. Le tube, fini à chaud, suit la courbe $a$ ($\alpha = 0{,}21$) ; ses parois épaisses en font une section de classe 1 : elles ne voilent pas avant la plastification.
 
@@ -720,7 +992,7 @@ print(f"taux de travail = {100 * n_ed / n_b_rd:.1f} %")
 print(f"Euler seul : 1/lambda² = {1 / lam_bar ** 2:.3f}")
 ```
 
-![Exercice pivot, graphe exact du coefficient de réduction χ en fonction de λ̄, courbe a de l'Eurocode 3 (α = 0,21, bleu) et Euler seul χ = 1/λ̄² plafonné à 1 (tirets gris) ; pour le poteau, λ̄ ≈ 1,108 : χ ≈ 0,591 sur la courbe a et 1/λ̄² ≈ 0,815 pour Euler](img/flb-graphe-ex3.svg)
+![Exercice 6, graphe exact du coefficient de réduction χ en fonction de λ̄, courbe a de l'Eurocode 3 (α = 0,21, bleu) et Euler seul χ = 1/λ̄² plafonné à 1 (tirets gris) ; pour le poteau, λ̄ ≈ 1,108 : χ ≈ 0,591 sur la courbe a et 1/λ̄² ≈ 0,815 pour Euler](img/flb-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -730,6 +1002,118 @@ print(f"Euler seul : 1/lambda² = {1 / lam_bar ** 2:.3f}")
 - **Interprétation.** Le poteau est près de $\bar{\lambda} = 1$, là où l'écart avec Euler est le plus grand : l'Eurocode est plus prudent que la formule d'Euler.
 
 **Décision : le tube 150 × 150 × 8 est vérifié au flambement avec une marge énorme ($N_{Ed}/N_{b,Rd} \approx 1{,}2$ %). Le poteau reste dimensionné par la flexion composée du fil 3 ; une vérification complète combinerait les deux, ce que fait la clause `6.3.3` de l'Eurocode 3 (interaction flexion et compression).**
+
+## Exercice 7 — La tige du vérin de la presse à emmancher (exercice pivot : choisir une tige de vérin au flambement)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une presse d'atelier emmanche des bagues avec un vérin hydraulique : piston de $D = 50$ mm, pression de service $p = 160$ bar. En fin de course, la tige sort de $L = 600$ mm du corps du vérin. Le fabricant la modélise comme une poutre encastrée dans le vérin et libre en tête : $L_f = 2L$.
+
+La tige est un rond plein en acier ($E = 210\,000$ MPa, $R_e = 355$ MPa). Les diamètres de tige normalisés (ISO 3320) proches sont 32, 36 et 40 mm. On impose $s = 3$ au flambement.
+
+1. Calculer l'effort $F$ du vérin.
+2. Calculer le moment quadratique minimal de la tige, puis le diamètre minimal.
+3. Choisir le diamètre normalisé ; vérifier le domaine d'Euler et la contrainte de compression.
+4. Avec ce diamètre, quelle sortie de tige maximale peut-on admettre ?
+
+![Exercice 7 : presse à emmancher, vérin vertical à l'échelle : corps du vérin fixé au bâti (encastrement), piston D = 50 mm, huile à p = 160 bar ; tige ronde de diamètre d sortie de L = 600 mm, qui pousse la bague avec F ≈ 31,4 kN ; à droite, le modèle encastré-libre, déformée en quart d'onde et L_f = 2 L = 1 200 mm](img/flb-verin-montage.svg)
+
+**Rappel.** [Puissance hydraulique et vérins](../../physique/fil-7-fluides/puissance-hydraulique-verins.md) : l'huile sous la pression $p$ pousse le piston de surface $S$ avec la force $F = p \times S$ ; 1 bar vaut $10^5$ Pa, soit 0,1 MPa.
+
+**Rappel.** [Moments quadratiques](../fil-2-flexion/moments-quadratiques.md) : un disque de diamètre $d$ a pour moment quadratique $I = \pi d^4/64$ autour de tout diamètre.
+
+**Solution**
+
+1. **Effort.** $p = 16$ MPa et $S = \pi \times 50^2/4 \approx 1\,963{,}5$ mm² : $F \approx 31\,416$ N, soit 31,4 kN.
+2. **Inertie minimale.** $I \geq s\,F\,L_f^2/(\pi^2 E) \approx 65\,481$ mm⁴, d'où $d \geq (64\,I/\pi)^{1/4} \approx 33{,}98$ mm.
+3. **Choix.** La tige de 32 mm ne tient que $s \approx 2{,}36$ ; celle de 36 mm donne $P_{cr} \approx 118{,}7$ kN, $s \approx 3{,}78$. $\lambda = 1\,200/9 \approx 133{,}3 \geq \lambda_{\lim} \approx 76{,}4$ : Euler s'applique ; $\sigma \approx 30{,}9$ MPa.
+4. **Sortie maximale.** $L_{f,\max} = \sqrt{\pi^2 E I/(s F)} \approx 1\,347$ mm, soit une sortie de 673 mm au plus.
+
+**Décision : on retient la tige de 36 mm ; elle flambe sous 118,7 kN, 3,78 fois l'effort du vérin, et la sortie ne doit pas dépasser 673 mm.**
+
+::: demonstration
+
+**Données.** $D = 50$ mm ; $p = 160$ bar $= 16$ MPa ; $L = 600$ mm ; $L_f = 2L = 1\,200$ mm ; $E = 210\,000$ MPa ; $R_e = 355$ MPa ; $s = 3$ ; diamètres 32, 36, 40 mm.
+
+**On cherche.** $F$, $I_{\min}$, $d_{\min}$, le diamètre retenu et ses vérifications, puis la sortie maximale.
+
+**Raisonnement.** Démonstration directe : la pression donne l'effort, la condition $F \leq P_{cr}/s$ donne l'inertie puis le diamètre ; on vérifie ensuite le domaine d'Euler, et on renverse la condition pour trouver la longueur maximale.
+
+:::: calcul Tige de vérin au flambement
+- [3] Effort du vérin, avec $p$ en MPa, c'est-à-dire en N/mm² :
+
+  $$F = p \times \frac{\pi\,D^2}{4} = 16 \times \frac{\pi \times 50^2}{4} \approx 31\,416 \text{ N}$$
+
+- [3] Condition $s\,F \leq \pi^2 E I/L_f^2$ ; on multiplie par $L_f^2$ et on divise par $\pi^2 E$, positifs :
+
+  $$I \geq \frac{s\,F\,L_f^2}{\pi^2\,E} = \frac{3 \times 31\,416 \times 1\,200^2}{\pi^2 \times 210\,000} \approx 65\,481 \text{ mm}^4$$
+
+- [4] Avec $I = \pi d^4/64$ : $d^4 \geq 64 \times 65\,481/\pi$, donc $d \geq 33{,}98$ mm ; la tige de 32 mm ($I \approx 51\,472$ mm⁴) donne $P_{cr} \approx 74\,084$ N, soit $s \approx 2{,}36$ : refusée.
+- [3] Tige de 36 mm, $I = \pi \times 36^4/64 \approx 82\,448$ mm⁴ :
+
+  $$P_{cr} = \frac{\pi^2 \times 210\,000 \times 82\,448}{1\,200^2} \approx 118\,669 \text{ N}$$
+
+- [4] Sécurité : $118\,669/31\,416 \approx 3{,}78 \geq 3$. Élancement : $i = d/4 = 9$ mm, $\lambda = 1\,200/9 \approx 133{,}3$.
+- [4] Limite d'Euler de cet acier : $\lambda_{\lim} = \pi\sqrt{210\,000/355} \approx 76{,}4$, et $133{,}3 \geq 76{,}4$ : Euler s'applique. Contrainte : $31\,416/1\,017{,}9 \approx 30{,}9$ MPa.
+- [3] Sortie maximale : on isole $L_f$ dans $s\,F = \pi^2 E I/L_f^2$ :
+
+  $$L_{f,\max} = \sqrt{\frac{\pi^2\,E\,I}{s\,F}} = \sqrt{\frac{\pi^2 \times 210\,000 \times 82\,448}{3 \times 31\,416}} \approx 1\,347 \text{ mm}$$
+
+- [1] Résultat :
+
+  $$d = 36 \text{ mm} \qquad P_{cr} \approx 118{,}7 \text{ kN} \qquad L_{\max} = \frac{L_{f,\max}}{2} \approx 673 \text{ mm}$$
+
+::::
+
+**Conclusion.** Le vérin pousse avec 31,4 kN. La tige de 36 mm est la plus petite qui convient : elle flambe sous 118,7 kN (3,78 fois l'effort), avec $\lambda \approx 133{,}3$ et 30,9 MPa seulement. Elle admet une sortie de 673 mm, au-delà des 600 mm de la presse.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000          # MPa
+YIELD = 355             # MPa
+PRESSURE = 16           # MPa (160 bar)
+BORE = 50               # mm
+STROKE_OUT = 600        # mm
+LENGTH_FACTOR = 2       # encastrée-libre
+SAFETY = 3
+ROD_DIAMETERS = [32, 36, 40]    # mm, ISO 3320
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+force = PRESSURE * math.pi * BORE ** 2 / 4
+buckling_length = LENGTH_FACTOR * STROKE_OUT
+needed = SAFETY * force * buckling_length ** 2 / (math.pi ** 2 * YOUNG)
+d_min = (64 * needed / math.pi) ** 0.25
+print(f"F = {fr(force)} N, I mini = {fr(needed)} mm4, d mini = {fr(d_min, 2)} mm")
+limit = math.pi * math.sqrt(YOUNG / YIELD)
+for diameter in ROD_DIAMETERS:
+    inertia = math.pi * diameter ** 4 / 64
+    critical = math.pi ** 2 * YOUNG * inertia / buckling_length ** 2
+    slenderness = buckling_length / (diameter / 4)
+    stress = force / (math.pi * diameter ** 2 / 4)
+    print(f"d = {diameter} mm : Pcr = {fr(critical / 1000, 1)} kN, s = {fr(critical / force, 2)}, "
+          f"lambda = {fr(slenderness, 1)}, sigma = {fr(stress, 1)} MPa")
+chosen = ROD_DIAMETERS[1]
+inertia = math.pi * chosen ** 4 / 64
+max_length = math.sqrt(math.pi ** 2 * YOUNG * inertia / (SAFETY * force))
+print(f"lambda lim = {fr(limit, 1)} ; tige de {chosen} mm : sortie maxi = "
+      f"{fr(max_length / LENGTH_FACTOR)} mm")
+```
+
+![Exercice 7 : graphe exact du coefficient de sécurité s = P_cr / F de la tige encastrée-libre (L_f = 2 L, F ≈ 31,4 kN) en fonction de la sortie L de 300 à 1 000 mm, pour les tiges de 32 mm (rouge), 36 mm (bleu) et 40 mm (violet) ; tirets verts s = 3 ; à L = 600 mm, s ≈ 2,36 ; 3,78 et 5,76 ; la tige de 36 mm coupe s = 3 à L ≈ 673 mm](img/flb-verin-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe rouge.** La tige de 32 mm passe sous $s = 3$ dès 532 mm de sortie : à 600 mm, $s \approx 2{,}36$.
+- **Courbe bleue.** La tige de 36 mm donne $s \approx 3{,}78$ à 600 mm et coupe les tirets verts à 673 mm.
+- **Courbe violette.** La tige de 40 mm laisse une grande marge ($s \approx 5{,}76$), pour une tige plus lourde.
+- **Interprétation.** $s$ décroît comme $1/L^2$ : c'est la course du vérin, plus que sa pression, qui fixe le diamètre de la tige.
 
 # Ce qu'il faut retenir
 
@@ -756,11 +1140,14 @@ print(f"Euler seul : 1/lambda² = {1 / lam_bar ** 2:.3f}")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Trouver la longueur de flambement | tableau des appuis : $2L$, $L$, $0{,}7L$, $0{,}5L$ | Les formules, exercice 1 |
+| Trouver la longueur de flambement | tableau des appuis : $2L$, $L$, $0{,}7L$, $0{,}5L$ | Les formules, exercice 2 |
 | Calculer la charge critique | $P_{cr} = \pi^2 E I/L_f^2$, avec le plus petit $I$ | Exemple travaillé |
-| Savoir si Euler s'applique | $\lambda = L_f/i \geq \lambda_{\lim} = \pi\sqrt{E/R_e}$ | Exercice 1 |
-| Choisir une barre comprimée de treillis | $I \geq s\,P\,L_f^2/(\pi^2 E)$ | Exercice 2 |
-| Vérifier un poteau à l'Eurocode 3 | $\bar{\lambda}$, $\Phi$, $\chi$, puis $N_{Ed} \leq \chi A f_y/\gamma_{M1}$ | Exercice 3 |
+| Savoir si Euler s'applique | $\lambda = L_f/i \geq \lambda_{\lim} = \pi\sqrt{E/R_e}$ | Exercices 1 et 2 |
+| Choisir une barre comprimée de treillis | $I \geq s\,P\,L_f^2/(\pi^2 E)$ | Exercices 3 et 7 |
+| Vérifier un poteau à l'Eurocode 3 | $\bar{\lambda}$, $\Phi$, $\chi$, puis $N_{Ed} \leq \chi A f_y/\gamma_{M1}$ | Exercice 6 |
+| Comparer deux sections de même masse | à aire égale, éloigner la matière de l'axe : $I$ et $i$ augmentent | Exercice 4 |
+| Prévoir le flambement d'une barre bloquée qui chauffe | $N = E\,S\,\alpha\,\Delta\theta$, flambement pour $\Delta\theta_{cr} = \pi^2/(\alpha\,\lambda^2)$ | Exercice 5 |
+| Trouver la sortie maximale d'une tige de vérin | $L_{f,\max} = \sqrt{\pi^2 E I/(s F)}$, avec $F = p\,S$ | Exercice 7 |
 | Démontrer la formule d'Euler | $E\,I\,y'' = -P\,y$, solution en sinus, $\sin(kL) = 0$ | Les formules |
 
 # Ressources et liens
