@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : graphe exact de σ(y) = 90 000 y / 27 000 ≈ 3,333 y MPa dans le levier 12 × 30 mm sous M_fz = −90 N·m, pour y de −15 à 15 mm ; +50 MPa en haut (traction), −50 MPa en bas (compression), 0 sur la fibre neutre ; au trou, y = 10 mm, σ ≈ 33,3 MPa</title>
+<rect x="1" y="1" width="858" height="458" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="110.0" y1="333.3" x2="700.0" y2="333.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="286.7" x2="700.0" y2="286.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="240.0" x2="700.0" y2="240.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="193.3" x2="700.0" y2="193.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="146.7" x2="700.0" y2="146.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="100.0" x2="700.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="208.3" y1="380.0" x2="208.3" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="306.7" y1="380.0" x2="306.7" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="405.0" y1="380.0" x2="405.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="503.3" y1="380.0" x2="503.3" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="601.7" y1="380.0" x2="601.7" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="700.0" y1="380.0" x2="700.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="240.0" x2="700.0" y2="240.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="106.0" y1="380.0" x2="714.0" y2="380.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="384.0" x2="110.0" y2="88.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="385.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">y (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="94.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">σ (MPa)</text>
+<line x1="110.0" y1="377.0" x2="110.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">−15</text>
+<line x1="208.3" y1="377.0" x2="208.3" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="208.3" y="398.0" font-size="12" fill="#374151" text-anchor="middle">−10</text>
+<line x1="306.7" y1="377.0" x2="306.7" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="306.7" y="398.0" font-size="12" fill="#374151" text-anchor="middle">−5</text>
+<line x1="405.0" y1="377.0" x2="405.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="405.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="503.3" y1="377.0" x2="503.3" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="503.3" y="398.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="601.7" y1="377.0" x2="601.7" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="601.7" y="398.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="700.0" y1="377.0" x2="700.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">15</text>
+<line x1="107.0" y1="380.0" x2="113.0" y2="380.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="384.0" font-size="12" fill="#374151" text-anchor="end">−60</text>
+<line x1="107.0" y1="333.3" x2="113.0" y2="333.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="337.3" font-size="12" fill="#374151" text-anchor="end">−40</text>
+<line x1="107.0" y1="286.7" x2="113.0" y2="286.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="290.7" font-size="12" fill="#374151" text-anchor="end">−20</text>
+<line x1="107.0" y1="240.0" x2="113.0" y2="240.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="244.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="107.0" y1="193.3" x2="113.0" y2="193.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="197.3" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="107.0" y1="146.7" x2="113.0" y2="146.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="150.7" font-size="12" fill="#374151" text-anchor="end">40</text>
+<line x1="107.0" y1="100.0" x2="113.0" y2="100.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="104.0" font-size="12" fill="#374151" text-anchor="end">60</text>
+<polyline points="110.0,356.7 113.0,355.5 115.9,354.3 118.8,353.2 121.8,352.0 124.8,350.8 127.7,349.7 130.7,348.5 133.6,347.3 136.5,346.2 139.5,345.0 142.5,343.8 145.4,342.7 148.3,341.5 151.3,340.3 154.2,339.2 157.2,338.0 160.2,336.8 163.1,335.7 166.0,334.5 169.0,333.3 171.9,332.2 174.9,331.0 177.8,329.8 180.8,328.7 183.8,327.5 186.7,326.3 189.7,325.2 192.6,324.0 195.6,322.8 198.5,321.7 201.4,320.5 204.4,319.3 207.3,318.2 210.3,317.0 213.2,315.8 216.2,314.7 219.2,313.5 222.1,312.3 225.0,311.2 228.0,310.0 230.9,308.8 233.9,307.7 236.8,306.5 239.8,305.3 242.8,304.2 245.7,303.0 248.7,301.8 251.6,300.7 254.6,299.5 257.5,298.3 260.4,297.2 263.4,296.0 266.4,294.8 269.3,293.7 272.2,292.5 275.2,291.3 278.1,290.2 281.1,289.0 284.0,287.8 287.0,286.7 289.9,285.5 292.9,284.3 295.9,283.2 298.8,282.0 301.8,280.8 304.7,279.7 307.6,278.5 310.6,277.3 313.5,276.2 316.5,275.0 319.5,273.8 322.4,272.7 325.4,271.5 328.3,270.3 331.2,269.2 334.2,268.0 337.1,266.8 340.1,265.7 343.0,264.5 346.0,263.3 349.0,262.2 351.9,261.0 354.9,259.8 357.8,258.7 360.8,257.5 363.7,256.3 366.6,255.2 369.6,254.0 372.6,252.8 375.5,251.7 378.4,250.5 381.4,249.3 384.3,248.2 387.3,247.0 390.2,245.8 393.2,244.7 396.2,243.5 399.1,242.3 402.1,241.2 405.0,240.0 407.9,238.8 410.9,237.7 413.9,236.5 416.8,235.3 419.8,234.2 422.7,233.0 425.7,231.8 428.6,230.7 431.6,229.5 434.5,228.3 437.4,227.2 440.4,226.0 443.3,224.8 446.3,223.7 449.2,222.5 452.2,221.3 455.2,220.2 458.1,219.0 461.1,217.8 464.0,216.7 466.9,215.5 469.9,214.3 472.9,213.2 475.8,212.0 478.8,210.8 481.7,209.7 484.6,208.5 487.6,207.3 490.6,206.2 493.5,205.0 496.4,203.8 499.4,202.7 502.3,201.5 505.3,200.3 508.2,199.2 511.2,198.0 514.2,196.8 517.1,195.7 520.0,194.5 523.0,193.3 526.0,192.2 528.9,191.0 531.8,189.8 534.8,188.7 537.8,187.5 540.7,186.3 543.6,185.2 546.6,184.0 549.5,182.8 552.5,181.7 555.5,180.5 558.4,179.3 561.4,178.2 564.3,177.0 567.2,175.8 570.2,174.7 573.2,173.5 576.1,172.3 579.0,171.2 582.0,170.0 585.0,168.8 587.9,167.7 590.8,166.5 593.8,165.3 596.8,164.2 599.7,163.0 602.7,161.8 605.6,160.7 608.6,159.5 611.5,158.3 614.5,157.2 617.4,156.0 620.4,154.8 623.3,153.7 626.2,152.5 629.2,151.3 632.1,150.2 635.1,149.0 638.0,147.8 641.0,146.7 643.9,145.5 646.9,144.3 649.8,143.2 652.8,142.0 655.8,140.8 658.7,139.7 661.6,138.5 664.6,137.3 667.6,136.2 670.5,135.0 673.4,133.8 676.4,132.7 679.4,131.5 682.3,130.3 685.2,129.2 688.2,128.0 691.1,126.8 694.1,125.7 697.0,124.5 700.0,123.3" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="700.0" cy="123.3" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="688.0" y="115.3" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">+50 MPa en haut (traction)</text>
+<circle cx="110.0" cy="356.7" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="346.0" y="347.3" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">−50 MPa en bas (compression)</text>
+<line x1="110.0" y1="162.2" x2="601.7" y2="162.2" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="601.7" y1="162.2" x2="601.7" y2="380.0" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="601.7" cy="162.2" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="613.7" y="184.2" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">trou y = 10 mm : 33,3 MPa</text>
+<circle cx="405.0" cy="240.0" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="395.0" y="228.0" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">fibre neutre</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="42.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : σ proportionnelle à y</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="440.0" font-size="13" fill="#374151" text-anchor="middle">levier 12 × 30 mm, M_fz = −90 N·m : σ(y) ≈ 3,333 y MPa</text>
+</svg>

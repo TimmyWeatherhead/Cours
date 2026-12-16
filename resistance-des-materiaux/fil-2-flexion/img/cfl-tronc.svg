@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : section d&#x27;un tronc de diamètre D = 300 mm et rectangle inscrit b × h dont la diagonale vaut D ; axe z horizontal par G, hauteur h verticale ; pour la découpe optimale b ≈ 173,2 mm et h ≈ 244,9 mm, soit h = √2 b</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la poutre taillée dans un tronc</text>
+<circle cx="400" cy="225" r="82.5" fill="#ea580c" fill-opacity="0.18" stroke="#ea580c" stroke-width="3"/>
+<rect x="352.4" y="157.7" width="95.3" height="134.7" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<line x1="352.4" y1="292.3" x2="447.6" y2="157.7" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="467.4" y="159.6" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">D = 300 mm</text>
+<line x1="287.5" y1="225.0" x2="512.5" y2="225.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="522.5" y="230.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">z</text>
+<circle cx="400.0" cy="225.0" r="4" fill="#7c3aed"/>
+<line x1="352.4" y1="327.5" x2="447.6" y2="327.5" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="347.5" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">b ≈ 173,2 mm</text>
+<line x1="267.5" y1="157.7" x2="267.5" y2="292.3" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="259.5" y="230.0" font-size="13" fill="#6b7280" text-anchor="end" font-weight="bold">h ≈ 244,9 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="150.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">b² + h² = D²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="185.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">W_el = b h² / 6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="220.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">optimum : h = √2 b</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="255.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">hauteur verticale, sur chant</text>
+</svg>

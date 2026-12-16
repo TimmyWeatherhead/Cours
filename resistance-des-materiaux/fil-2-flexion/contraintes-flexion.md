@@ -239,7 +239,7 @@ Pour une section rectangulaire de largeur $b$ et de hauteur $h$, on part de $I_{
 
 ::::
 
-La hauteur $h$ est au carré : une règle posée sur chant résiste bien mieux qu'à plat (exercice 1).
+La hauteur $h$ est au carré : une règle posée sur chant résiste bien mieux qu'à plat (exercice 2).
 
 ## Une section non symétrique
 
@@ -249,7 +249,7 @@ $$\sigma_{\text{haut}} = -\frac{M_{fz}\,v_1}{I_{Gz}} \qquad \sigma_{\text{bas}} 
 
 **Ce que cela représente.**
 
-- **Données.** Section en T de l'exercice 2 : $I_{Gz} \approx 606\,667$ mm⁴, $v_1 = 20$ mm, $v_2 = 50$ mm ; $M_{fz} = 1\,000\,000$ N·mm.
+- **Données.** Section en T de l'exercice 3 : $I_{Gz} \approx 606\,667$ mm⁴, $v_1 = 20$ mm, $v_2 = 50$ mm ; $M_{fz} = 1\,000\,000$ N·mm.
 - **Méthode.** $\sigma_{\text{haut}} = -M_{fz}\,v_1/I_{Gz} = -1\,000\,000 \times 20 / 606\,667$ et $\sigma_{\text{bas}} = M_{fz}\,v_2/I_{Gz} = 1\,000\,000 \times 50 / 606\,667$.
 - **Résultat.** $\sigma_{\text{haut}} \approx -33{,}0$ MPa et $\sigma_{\text{bas}} \approx 82{,}4$ MPa.
 - **Interprétation.** La section a deux modules, $I_{Gz}/v_1$ et $I_{Gz}/v_2$ ; pour un acier, on prend le plus petit, $I_{Gz}/\max(v_1, v_2)$.
@@ -439,7 +439,84 @@ Or $69{,}6 \leq 78{,}3$ MPa : la condition reste vérifiée. Comme $M_{fz} < 0$,
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Une règle à plat ou sur chant
+## Exercice 1 — Le levier de la presse à main
+
+**Difficulté : 1/5**
+
+**Énoncé.** Le levier d'une presse à main est un plat d'acier de section 12 × 30 mm, posé sur chant : la hauteur $h = 30$ mm est verticale, perpendiculaire à l'axe $(G, \vec{z})$. Près de l'articulation, la section la plus chargée subit $M_{fz} = -90$ N·m : le levier travaille en console.
+
+1. Calculer $I_{Gz}$ et $W_{el}$.
+2. Calculer la contrainte normale en haut ($y = 15$ mm) et en bas ($y = -15$ mm). Quel côté est tendu ?
+3. Un trou de goupille est percé à $y = 10$ mm. Quelle contrainte y règne-t-il, sans tenir compte du trou ?
+
+**Solution**
+
+1. **Section.** $I_{Gz} = 12 \times 30^3/12 = 27\,000$ mm⁴ et $W_{el} = 12 \times 30^2/6 = 1\,800$ mm³.
+2. **Fibres extrêmes.** $\sigma = -M_{fz}\,y/I_{Gz} = 90\,000\,y/27\,000$ : $+50$ MPa en haut (traction) et $-50$ MPa en bas (compression).
+3. **Trou.** En $y = 10$ mm, $\sigma \approx 33{,}3$ MPa, en traction.
+
+::: demonstration
+
+**Données.** Rectangle $b = 12$ mm, $h = 30$ mm ; $M_{fz} = -90$ N·m $= -90\,000$ N·mm.
+
+**On cherche.** $I_{Gz}$, $W_{el}$, puis $\sigma$ en $y = 15$, $y = -15$ et $y = 10$ mm.
+
+**Raisonnement.** Démonstration directe : formules du rectangle, puis $\sigma = -M_{fz}\,y/I_{Gz}$, linéaire en $y$.
+
+:::: calcul Contraintes dans le levier
+- [3] Moment quadratique et module du rectangle :
+
+  $$I_{Gz} = \frac{b\,h^3}{12} = \frac{12 \times 27\,000}{12} = 27\,000 \text{ mm}^4 \qquad W_{el} = \frac{I_{Gz}}{h/2} = 1\,800 \text{ mm}^3$$
+
+- [4] Avec $M_{fz} = -90\,000$ N·mm, la fonction $\sigma(y) = -M_{fz}\,y/I_{Gz}$ devient $\sigma(y) = 90\,000\,y/27\,000 \approx 3{,}333\,y$ MPa.
+- [4] En haut, $y = 15$ mm : $\sigma = 3{,}333 \times 15 = +50$ MPa, positive, donc traction. En bas, $y = -15$ mm : $-50$ MPa, compression.
+- [4] On retrouve la valeur maximale par le module : $|M_{fz}|/W_{el} = 90\,000/1\,800 = 50$ MPa.
+- [1] Résultat :
+
+  $$\sigma(10) = \frac{90\,000 \times 10}{27\,000} \approx 33{,}3 \text{ MPa}$$
+
+::::
+
+**Conclusion.** $I_{Gz} = 27\,000$ mm⁴ et $W_{el} = 1\,800$ mm³ ; $+50$ MPa en haut (traction), $-50$ MPa en bas (compression) ; environ 33,3 MPa au trou, en $y = 10$ mm.
+
+:::
+
+```python run
+WIDTH = 12.0          # mm
+HEIGHT = 30.0         # mm
+MOMENT = -90_000.0    # N·mm
+HOLE_Y = 10.0         # mm
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+inertia = WIDTH * HEIGHT ** 3 / 12
+modulus = inertia / (HEIGHT / 2)
+
+
+def sigma(y):
+    return -MOMENT * y / inertia + 0.0
+
+
+print(f"I_Gz = {fr(inertia)} mm⁴, W_el = {fr(modulus)} mm³")
+for y in (HEIGHT / 2, -HEIGHT / 2, HOLE_Y):
+    kind = "traction" if sigma(y) > 0 else "compression"
+    print(f"y = {fr(y)} mm : sigma = {fr(sigma(y), 1)} MPa ({kind})")
+```
+
+![Exercice 1 : graphe exact de σ(y) = 90 000 y / 27 000 ≈ 3,333 y MPa dans le levier 12 × 30 mm sous M_fz = −90 N·m, pour y de −15 à 15 mm ; +50 MPa en haut (traction), −50 MPa en bas (compression), 0 sur la fibre neutre ; au trou, y = 10 mm, σ ≈ 33,3 MPa](img/cfl-levier.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** $\sigma$ est proportionnelle à $y$ : nulle sur la fibre neutre, elle atteint $+50$ MPa en haut et $-50$ MPa en bas.
+- **Point orange.** Le trou de goupille, en $y = 10$ mm, voit environ 33,3 MPa : les deux tiers du maximum.
+- **Interprétation.** Le levier est en console, $M_{fz} < 0$ : c'est le dessus qui est tendu ; on perce donc le trou près de la fibre neutre si l'on peut.
+
+## Exercice 2 — Une règle à plat ou sur chant
+
+**Difficulté : 2/5**
 
 Une règle en acier de section 30 × 3 mm est serrée dans un étau ; elle dépasse de 200 mm et l'on appuie à son bout avec une force verticale de $F = 10$ N, vers le bas. Le cours sur les [moments quadratiques](moments-quadratiques.md) a donné $I_{Gz} = 67{,}5$ mm⁴ à plat et $I_{Gz} = 6\,750$ mm⁴ sur chant.
 
@@ -521,7 +598,9 @@ print(f"rapport des contraintes = {sigmas[0] / sigmas[1]:.0f}")
 - **Segment bleu.** Sur chant, la droite s'étend sur 30 mm mais reste sous 4,4 MPa.
 - **Interprétation.** Les deux droites passent par 0 sur la fibre neutre ; plus la section est haute, plus la pente $\sigma/y$ est faible.
 
-## Exercice 2 — Un support en fonte de section en T
+## Exercice 3 — Un support en fonte de section en T
+
+**Difficulté : 3/5**
 
 Un support de machine en fonte grise EN-GJL-250 est une poutre sur deux appuis de section en T : une table de 80 × 10 mm et une âme de 10 × 60 mm, soit 70 mm de haut. Son moment quadratique vaut $I_{Gz} \approx 606\,667$ mm⁴ ; la section la plus chargée subit $M_{fz} = +1{,}5$ kN·m.
 
@@ -611,11 +690,185 @@ for name, v_top, v_bottom in (("table en haut", HEIGHT - y_g, y_g),
 - **Section du bas.** T renversé, la fibre tendue est à 20 mm de $G$ : $+49{,}5$ MPa, sous la limite.
 - **Interprétation.** Pour une fonte, on met la fibre la plus éloignée du côté comprimé, puisque la fonte résiste environ 3 fois mieux en compression.
 
-## Exercice 3 — La poutre du pont roulant (exercice pivot : choisir le profilé IPE d'une poutre fléchie)
+## Exercice 4 — La solive en bois : trouver la hauteur
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une solive en bois massif C24 de largeur $b = 75$ mm franchit $L = 4$ m entre deux murs, sur deux appuis simples. Elle porte une charge répartie $q = 1{,}5$ kN/m, poids propre compris. On prend une résistance pratique $R_{pe} = 10$ MPa (hypothèse de l'exercice, qui couvre la durée de charge et l'humidité sans le détail de l'Eurocode 5).
+
+1. Calculer $|M_{fz}|_{\max}$.
+2. Exprimer $\sigma_{\max}$ en fonction de la hauteur $h$, puis la hauteur minimale.
+3. Choisir la hauteur du commerce parmi 150, 175, 200 et 225 mm, puis calculer $\sigma_{\max}$.
+
+**Solution**
+
+1. **Moment.** Au milieu, $M_{\max} = q\,L^2/8 = 1{,}5 \times 16/8 = 3$ kN·m $= 3 \times 10^6$ N·mm.
+2. **Hauteur minimale.** $\sigma_{\max}(h) = 6\,M_{\max}/(b\,h^2)$ ; la condition $\sigma_{\max} \leq R_{pe}$ donne $h \geq \sqrt{24\,000} \approx 154{,}9$ mm.
+3. **Choix.** 150 mm donnerait 10,7 MPa, trop. On prend la solive de 75 × 175 mm : $W_{el} = 382\,812{,}5$ mm³ et $\sigma_{\max} \approx 7{,}84$ MPa.
+
+::: demonstration
+
+**Données.** $b = 75$ mm ; $L = 4\,000$ mm ; $q = 1{,}5$ N/mm ; $R_{pe} = 10$ MPa ; section rectangulaire.
+
+**On cherche.** $M_{\max}$, la fonction $\sigma_{\max}(h)$, la hauteur minimale et la hauteur retenue.
+
+**Raisonnement.** Démonstration directe : moment au milieu d'une poutre sur deux appuis, module du rectangle, puis condition de résistance résolue en $h$.
+
+:::: calcul Hauteur minimale de la solive
+- [3] Moment maximal au milieu d'une poutre sur deux appuis sous charge répartie :
+
+  $$M_{\max} = \frac{q\,L^2}{8} = \frac{1{,}5 \times 4\,000^2}{8} = 3 \times 10^6 \text{ N·mm}$$
+
+- [4] Avec $W_{el} = b\,h^2/6$, la fonction $\sigma_{\max}(h) = 6\,M_{\max}/(b\,h^2)$ décroît comme $1/h^2$.
+- [3] La condition $\sigma_{\max} \leq R_{pe}$ s'isole en $h$ :
+
+  $$h^2 \geq \frac{6\,M_{\max}}{b\,R_{pe}} = \frac{6 \times 3 \times 10^6}{75 \times 10} = 24\,000 \text{ mm}^2$$
+
+- [2] D'où $h \geq \sqrt{24\,000} \approx 154{,}9$ mm.
+- [4] Pour $h = 150$ mm : $W_{el} = 75 \times 150^2/6 = 281\,250$ mm³ et $\sigma_{\max} \approx 10{,}7$ MPa, au-dessus de 10 MPa.
+- [4] Pour $h = 175$ mm : $W_{el} = 75 \times 175^2/6 = 382\,812{,}5$ mm³.
+- [1] Résultat :
+
+  $$\sigma_{\max} = \frac{3 \times 10^6}{382\,812{,}5} \approx 7{,}84 \text{ MPa} \leq 10 \text{ MPa}$$
+
+::::
+
+**Conclusion.** $M_{\max} = 3$ kN·m ; il faut $h \geq 154{,}9$ mm ; la solive de 75 × 175 mm travaille à 7,84 MPa et convient.
+
+:::
+
+```python run
+import math
+
+WIDTH = 75.0            # mm
+SPAN = 4000.0           # mm
+LINE_LOAD = 1.5         # N/mm (1,5 kN/m)
+RPE = 10.0              # MPa
+STOCK = (150, 175, 200, 225)   # mm, commercial heights
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+moment = LINE_LOAD * SPAN ** 2 / 8
+h_min = math.sqrt(6 * moment / (WIDTH * RPE))
+print(f"M max = {fr(moment / 1e6, 1)} kN·m")
+print(f"h mini = {fr(h_min, 1)} mm")
+for h in STOCK:
+    modulus = WIDTH * h ** 2 / 6
+    sigma = moment / modulus
+    verdict = "convient" if sigma <= RPE else "refusée"
+    print(f"h = {h} mm : W = {fr(modulus, 1)} mm³, sigma = {fr(sigma, 2)} MPa, {verdict}")
+```
+
+![Exercice 4 : graphe exact de σ_max(h) = 6 M_max / (b h²) pour la solive de 75 mm sous M_max = 3 kN·m, h de 100 à 250 mm ; la courbe coupe la droite R_pe = 10 MPa en h ≈ 154,9 mm ; 10,67 MPa pour h = 150 mm (refusée), 7,84 MPa pour h = 175 mm (retenue)](img/cfl-solive.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** $\sigma_{\max}$ chute vite quand $h$ grandit : 25 mm de plus font passer de 10,67 à 7,84 MPa.
+- **Droite rouge.** La limite $R_{pe} = 10$ MPa coupe la courbe en $h \approx 154{,}9$ mm.
+- **Points orange.** 150 mm est juste au-dessus de la limite, 175 mm nettement en dessous.
+- **Interprétation.** Ajouter de la hauteur est le moyen le plus économe : $\sigma_{\max}$ varie comme $1/h^2$ et non comme $1/h$.
+
+## Exercice 5 — Le support en fonte en porte-à-faux : le moment change de signe
+
+**Difficulté : 4/5**
+
+**Énoncé.** On reprend la section en T en fonte de l'exercice 3 : table 80 × 10 mm, âme 10 × 60 mm, $I_{Gz} \approx 606\,667$ mm⁴, $G$ à 20 mm de la face de la table et à 50 mm de l'autre face. Limites : 62,5 MPa en traction, 210 MPa en compression.
+
+Cette fois, la poutre $ABC$ dépasse de ses appuis : articulation en $A$ ($x = 0$), appui simple en $B$ ($x = 1$ m), porte-à-faux jusqu'en $C$ ($x = 1{,}4$ m). Elle porte $P_1 = 4$ kN au milieu de $AB$ et $P_2 = 2$ kN au bout $C$.
+
+1. Calculer les réactions, puis $M_{fz}$ sous $P_1$ et sur l'appui $B$.
+2. Table en bas (le T renversé, retenu à l'exercice 3) : calculer les contraintes extrêmes dans les deux sections. Le support tient-il ?
+3. Table en haut : mêmes questions. Quelle position faut-il choisir ?
+
+**Solution**
+
+1. **Moments.** $Y_A = 1{,}2$ kN et $Y_B = 4{,}8$ kN. Sous $P_1$ : $M_{fz} = +0{,}6$ kN·m ; sur $B$ : $M_{fz} = -0{,}8$ kN·m.
+2. **Table en bas.** Sous $P_1$ : $-49{,}5$ MPa en haut et $+19{,}8$ MPa en bas. Sur $B$ : $+65{,}9$ MPa en haut, au-delà de 62,5 MPa : **le support casse sur l'appui**.
+3. **Table en haut.** Sous $P_1$ : $+49{,}5$ MPa en bas ; sur $B$ : $+26{,}4$ MPa en haut et $-65{,}9$ MPa en bas. Toutes les tractions restent sous 62,5 MPa : **on met la table en haut**.
+
+::: demonstration
+
+**Données.** $I_{Gz} \approx 606\,667$ mm⁴ ; distances à $G$ : 20 mm côté table, 50 mm côté âme ; $P_1 = 4$ kN en $x = 0{,}5$ m ; $P_2 = 2$ kN en $x = 1{,}4$ m ; appuis en $x = 0$ et $x = 1$ m.
+
+**On cherche.** $Y_A$, $Y_B$, les deux moments, puis les quatre contraintes extrêmes de chaque position.
+
+**Raisonnement.** Démonstration directe : PFS pour les réactions, torseur de cohésion pour les moments, puis $\sigma = -M_{fz}\,y/I_{Gz}$ sur chaque fibre extrême.
+
+:::: calcul Support en fonte avec porte-à-faux
+- [3] Moments en $B$ des actions extérieures, en kN·m :
+
+  $$-Y_A \times 1 + P_1 \times 0{,}5 - P_2 \times 0{,}4 = 0$$
+
+- [4] D'où $Y_A = 2 - 0{,}8 = 1{,}2$ kN, puis $Y_B = 4 + 2 - 1{,}2 = 4{,}8$ kN.
+- [4] Sous $P_1$, par la gauche : $M_{fz} = Y_A \times 0{,}5 = +0{,}6$ kN·m. Sur $B$, par la droite : $M_{fz} = -P_2 \times 0{,}4 = -0{,}8$ kN·m.
+- [3] Table en bas : $y = +50$ mm en haut, $y = -20$ mm en bas. Sur $B$, la fibre du haut vaut :
+
+  $$\sigma_{\text{haut}} = -\frac{M_{fz}\,y}{I_{Gz}} = -\frac{(-800\,000) \times 50}{606\,667} \approx +65{,}9 \text{ MPa}$$
+
+- [4] $65{,}9 > 62{,}5$ MPa en traction : la position est refusée, alors qu'elle passait sous $P_1$ ($-49{,}5$ et $+19{,}8$ MPa).
+- [4] Table en haut : $y = +20$ mm en haut, $y = -50$ mm en bas. Sous $P_1$ : $-19{,}8$ MPa en haut, $+49{,}5$ MPa en bas. Sur $B$ : $+26{,}4$ MPa en haut, $-65{,}9$ MPa en bas.
+- [4] Tractions : 49,5 et 26,4 MPa, sous 62,5 MPa ; compressions : 19,8 et 65,9 MPa, sous 210 MPa.
+- [1] Résultat :
+
+  $$\text{table en bas : } 65{,}9 \text{ MPa} > 62{,}5 \qquad \text{table en haut : } \sigma_{\text{traction}} \leq 49{,}5 \text{ MPa}$$
+
+::::
+
+**Conclusion.** $M_{fz} = +0{,}6$ kN·m sous $P_1$ et $-0{,}8$ kN·m sur $B$ ; le T renversé casse sur l'appui (65,9 MPa en traction) ; table en haut, la traction ne dépasse pas 49,5 MPa : on monte la table en haut.
+
+:::
+
+```python run
+INERTIA = 606_667.0     # mm⁴
+V_TABLE = 20.0          # mm, from G to the table face
+V_WEB = 50.0            # mm, from G to the web end
+R_TENSION = 62.5        # MPa
+R_COMPRESSION = 210.0   # MPa
+P1, P2 = 4.0, 2.0       # kN
+X_P1, X_B, X_C = 0.5, 1.0, 1.4   # m
+KNM_TO_NMM = 1e6
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+y_a = (P1 * (X_B - X_P1) - P2 * (X_C - X_B)) / X_B
+y_b = P1 + P2 - y_a
+moments = {"sous P1": y_a * X_P1, "sur B": -P2 * (X_C - X_B)}
+print(f"Y_A = {fr(y_a)} kN, Y_B = {fr(y_b)} kN")
+for name, (y_top, y_bottom) in {"table en bas": (V_WEB, -V_TABLE),
+                                "table en haut": (V_TABLE, -V_WEB)}.items():
+    ok = True
+    for where, m in moments.items():
+        top = -m * KNM_TO_NMM * y_top / INERTIA
+        bottom = -m * KNM_TO_NMM * y_bottom / INERTIA
+        tension = max(top, bottom, 0.0)
+        compression = -min(top, bottom, 0.0)
+        ok = ok and tension <= R_TENSION and compression <= R_COMPRESSION
+        print(f"{name}, {where} (M = {fr(m)} kN·m) : haut {fr(top)} MPa, bas {fr(bottom)} MPa")
+    print(f"{name} : {'tient' if ok else 'casse'}")
+```
+
+![Exercice 5 : contrainte de traction maximale, en MPa, dans les deux sections critiques (sous P1, M = +0,6 kN·m ; sur l'appui B, M = −0,8 kN·m) pour les deux positions du T en fonte ; table en bas : 19,8 et 65,9 ; table en haut : 49,5 et 26,4 ; droite rouge : limite en traction 62,5 MPa, dépassée seulement par le T renversé sur l'appui](img/cfl-porte-a-faux.svg)
+
+**Sur le graphe.**
+
+- **Barres violettes.** Le T renversé va bien sous $P_1$ (19,8 MPa) mais dépasse la limite sur l'appui (65,9 MPa) : c'est là que $M_{fz}$ change de signe et tend la fibre la plus éloignée.
+- **Barres bleues.** Table en haut, la traction culmine à 49,5 MPa sous $P_1$.
+- **Droite rouge.** La limite en traction, 62,5 MPa, sépare les deux positions.
+- **Interprétation.** Avec une fonte, on regarde **tous** les signes du moment : un porte-à-faux retourne la conclusion de l'exercice 3.
+
+## Exercice 6 — La poutre du pont roulant
+
+**Difficulté : 4/5**
 
 La poutre principale d'un pont roulant d'atelier a une portée de 6 m, articulée en $A$ et en appui simple en $B$. Elle porte son poids propre et ses équipements, répartis, $q = 0{,}5$ kN/m, et le palan au milieu $C$, $P = 10$ kN. Le cours sur les [efforts tranchants et moments fléchissants](efforts-tranchants-moments-flechissants.md) a donné le moment maximal au milieu : $M_{fz} = 17{,}25$ kN·m.
 
-![Montage de l'exercice pivot : poutre principale d'un pont roulant, portée de 6 m sur deux appuis A et B, charge répartie q = 0,5 kN/m sur toute la longueur et palan P = 10 kN au milieu C (3 m de chaque appui)](img/cfl-montage.svg)
+![Montage de l'exercice 6 : poutre principale d'un pont roulant, portée de 6 m sur deux appuis A et B, charge répartie q = 0,5 kN/m sur toute la longueur et palan P = 10 kN au milieu C (3 m de chaque appui)](img/cfl-montage.svg)
 
 La poutre est en acier S235. Pour une poutre de charpente, on prend ici $s = 1{,}5$ (hypothèse de l'exercice, sans les coefficients détaillés de l'Eurocode 3).
 
@@ -696,6 +949,104 @@ for name, modulus in CATALOGUE.items():
 
 **Décision : on retient un IPE 180 pour la poutre du pont roulant ; il travaille à 117,9 MPa pour 156,7 MPa permis. Sa flèche sera vérifiée dans le cours sur la [déformée et la flèche](deformee-fleche.md) : avec la limite $L/500 = 12$ mm, l'IPE 180 fléchit de 19,3 mm, et c'est la rigidité qui imposera l'IPE 220.**
 
+## Exercice 7 — La poutre taillée dans un tronc (exercice pivot : la section rectangulaire la plus résistante)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Pour l'auvent de l'atelier, un scieur taille une poutre rectangulaire $b \times h$ dans un tronc de diamètre $D = 300$ mm. Les quatre arêtes touchent le cercle : $b^2 + h^2 = D^2$. La poutre franchit $L = 5$ m sur deux appuis simples et porte $q = 4$ kN/m ; on garde $R_{pe} = 10$ MPa, comme à l'exercice 4.
+
+![Exercice 7 : section d'un tronc de diamètre D = 300 mm et rectangle inscrit b × h dont la diagonale vaut D ; axe z horizontal par G, hauteur h verticale ; pour la découpe optimale b ≈ 173,2 mm et h ≈ 244,9 mm, soit h = √2 b](img/cfl-tronc.svg)
+
+**Rappel.** [Moments quadratiques](moments-quadratiques.md) : pour un rectangle de largeur $b$ et de hauteur $h$ perpendiculaire à l'axe, $I_{Gz} = b\,h^3/12$, donc $W_{el} = b\,h^2/6$.
+
+**Rappel.** [Dérivation](../../mathematiques/fil-1-linearite/derivation-vitesse.md) : une fonction dérivable sur un intervalle atteint son maximum en un point où sa dérivée s'annule en passant du signe $+$ au signe $-$.
+
+1. Exprimer $W_{el}$ en fonction de la seule largeur $b$.
+2. Trouver $b$ et $h$ qui rendent $W_{el}$ maximal ; comparer à la découpe carrée.
+3. Calculer $M_{\max}$ et $\sigma_{\max}$ avec la découpe optimale.
+4. Quel est le plus petit diamètre de tronc qui convient ?
+
+**Solution**
+
+1. **Fonction.** $h^2 = D^2 - b^2$, d'où $W_{el}(b) = b\,(D^2 - b^2)/6$ pour $0 < b < D$.
+2. **Optimum.** $W_{el}'(b) = (D^2 - 3\,b^2)/6$ s'annule en $b = D/\sqrt{3} \approx 173{,}2$ mm ; alors $h = D\sqrt{2/3} \approx 244{,}9$ mm, soit $h = \sqrt{2}\,b$. $W_{el,\max} \approx 1\,732\,051$ mm³, contre 1 590 990 mm³ pour le carré ($b = h \approx 212{,}1$ mm) : 8,9 % de mieux.
+3. **Contrainte.** $M_{\max} = q\,L^2/8 = 12{,}5$ kN·m et $\sigma_{\max} \approx 7{,}22$ MPa $\leq 10$ MPa.
+4. **Tronc minimal.** $W_{el,\max} = D^3/(9\sqrt{3})$ ; la condition $W_{el,\max} \geq M_{\max}/R_{pe} = 1\,250\,000$ mm³ donne $D \geq 269{,}1$ mm.
+
+**Décision : on fait tailler la poutre 173 × 245 mm dans le tronc de 300 mm, posée sur chant ; elle travaille à 7,22 MPa. Il faut un tronc d'au moins 269,1 mm de diamètre.**
+
+::: demonstration
+
+**Données.** $D = 300$ mm ; $b^2 + h^2 = D^2$ ; $L = 5\,000$ mm ; $q = 4$ N/mm ; $R_{pe} = 10$ MPa.
+
+**On cherche.** La fonction $W_{el}(b)$, son maximum, $\sigma_{\max}$ et le diamètre minimal.
+
+**Raisonnement.** Démonstration directe : on écrit $W_{el}$ en fonction d'une seule variable, on étudie le signe de sa dérivée, puis on applique la condition de résistance.
+
+:::: calcul Découpe optimale d'une poutre dans un tronc
+- [3] Avec $h^2 = D^2 - b^2$, le module du rectangle devient une fonction de $b$ seul :
+
+  $$W_{el}(b) = \frac{b\,h^2}{6} = \frac{b\,(D^2 - b^2)}{6} = \frac{D^2\,b - b^3}{6}$$
+
+- [4] Sa dérivée vaut $W_{el}'(b) = (D^2 - 3\,b^2)/6$ : positive pour $b < D/\sqrt{3}$, négative au-delà. Le maximum est en $b = D/\sqrt{3}$.
+- [4] Alors $b \approx 300/1{,}732 \approx 173{,}2$ mm et $h^2 = D^2 - D^2/3 = 2\,D^2/3$, d'où $h \approx 244{,}9$ mm et $h/b = \sqrt{2}$.
+- [3] On remplace dans $W_{el}$ :
+
+  $$W_{el,\max} = \frac{1}{6} \times \frac{D}{\sqrt{3}} \times \frac{2\,D^2}{3} = \frac{D^3}{9\sqrt{3}} \approx 1\,732\,051 \text{ mm}^3$$
+
+- [4] Découpe carrée : $b = h = D/\sqrt{2} \approx 212{,}1$ mm et $W_{el} = b^3/6 \approx 1\,590\,990$ mm³ ; le rapport vaut environ 1,089.
+- [4] Moment au milieu : $M_{\max} = q\,L^2/8 = 4 \times 5\,000^2/8 = 12{,}5 \times 10^6$ N·mm ; contrainte $12{,}5 \times 10^6/1\,732\,051 \approx 7{,}22$ MPa.
+- [4] Tronc minimal : $D^3 \geq 9\sqrt{3}\,M_{\max}/R_{pe} = 15{,}59 \times 1\,250\,000 \approx 19{,}49 \times 10^6$ mm³.
+- [1] Résultat :
+
+  $$D \geq \sqrt[3]{19{,}49 \times 10^6} \approx 269{,}1 \text{ mm} \qquad \sigma_{\max} \approx 7{,}22 \text{ MPa}$$
+
+::::
+
+**Conclusion.** La découpe optimale est $b \approx 173{,}2$ mm, $h \approx 244{,}9$ mm ($h = \sqrt{2}\,b$), avec $W_{el} \approx 1\,732\,051$ mm³ ; la poutre travaille à 7,22 MPa ; il faut un tronc d'au moins 269,1 mm.
+
+:::
+
+```python run
+import math
+
+DIAMETER = 300.0     # mm
+SPAN = 5000.0        # mm
+LINE_LOAD = 4.0      # N/mm (4 kN/m)
+RPE = 10.0           # MPa
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+def modulus(b):
+    """Elastic modulus of the b × h rectangle inscribed in the log, mm³."""
+    return b * (DIAMETER ** 2 - b ** 2) / 6
+
+
+b_best = DIAMETER / math.sqrt(3)
+h_best = math.sqrt(DIAMETER ** 2 - b_best ** 2)
+square = DIAMETER / math.sqrt(2)
+best = modulus(b_best)
+print(f"b = {fr(b_best, 1)} mm, h = {fr(h_best, 1)} mm, h/b = {fr(h_best / b_best, 3)}")
+print(f"W max = {fr(best)} mm³, carré = {fr(modulus(square))} mm³")
+print(f"gain sur le carré = {fr(best / modulus(square), 3)}")
+moment = LINE_LOAD * SPAN ** 2 / 8
+print(f"M max = {fr(moment / 1e6, 1)} kN·m, sigma = {fr(moment / best, 2)} MPa")
+d_min = (9 * math.sqrt(3) * moment / RPE) ** (1 / 3)
+print(f"D mini = {fr(d_min, 1)} mm")
+```
+
+![Exercice 7 : graphe exact de W_el(b) = b (300² − b²) / 6 en 10⁶ mm³ pour b de 0 à 300 mm ; maximum 1,732 en b ≈ 173,2 mm ; découpe carrée b ≈ 212,1 mm : 1,591 ; droite rouge du module requis 1,25 × 10⁶ mm³, coupée en b ≈ 92,0 mm et b ≈ 243,2 mm ; toute largeur entre ces deux valeurs convient](img/cfl-tronc-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** $W_{el}(b)$ est nul pour une planche infiniment mince et pour $b = D$, où la hauteur s'annule ; entre les deux, il passe par un maximum.
+- **Point violet.** Le sommet, en $b \approx 173{,}2$ mm, vaut $1{,}732 \times 10^6$ mm³ ; le carré, en $b \approx 212{,}1$ mm, ne donne que $1{,}591 \times 10^6$ mm³.
+- **Droite rouge.** Le module requis, $1{,}25 \times 10^6$ mm³, laisse une plage de largeurs possibles ; le sommet donne la plus grande marge.
+- **Interprétation.** La règle des charpentiers, $h/b = \sqrt{2}$ (environ 7 sur 5), sort d'une dérivée nulle.
+
 # Ce qu'il faut retenir
 
 - En flexion, les fibres d'un côté s'allongent, celles de l'autre se raccourcissent ; la fibre neutre garde sa longueur et passe par $G$.
@@ -721,10 +1072,13 @@ for name, modulus in CATALOGUE.items():
 |---|---|---|
 | Calculer la contrainte en un point | $\sigma = -M_{fz}\,y/I_{Gz}$ | Les formules |
 | Trouver la contrainte maximale | $\sigma_{\max} = \lvert M_{fz}\rvert_{\max}/W_{el}$ | Les formules |
-| Calculer le module de flexion d'un rectangle | $W_{el} = b\,h^2/6$ | Exercice 1 |
+| Calculer le module de flexion d'un rectangle | $W_{el} = b\,h^2/6$ | Exercices 1, 2 et 4 |
 | Choisir un profilé | $W_{el} \geq \lvert M_{fz}\rvert_{\max}/R_{pe}$, puis catalogue | Exemple travaillé |
-| Traiter une section en T | $v_1 \neq v_2$, deux contraintes extrêmes | Exercice 2 |
-| Savoir quel côté est tendu | signe de $-M_{fz}\,y$ | Exercice 3 |
+| Traiter une section en T | $v_1 \neq v_2$, deux contraintes extrêmes | Exercice 3 |
+| Savoir quel côté est tendu | signe de $-M_{fz}\,y$ | Exercices 1 et 6 |
+| Vérifier une fonte quand le moment change de signe | chaque section critique, traction et compression | Exercice 5 |
+| Trouver la hauteur d'une section rectangulaire | $h \geq \sqrt{6\,M_{\max}/(b\,R_{pe})}$ | Exercice 4 |
+| Tailler la poutre la plus résistante dans un tronc | $W_{el}'(b) = 0$, d'où $h = \sqrt{2}\,b$ | Exercice 7 |
 | Préparer le calcul de la flèche | $1/\rho = M_{fz}/(E\,I_{Gz})$ | Les formules |
 
 # Ressources et liens

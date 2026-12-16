@@ -372,7 +372,83 @@ $\tau_{\max}$ est **environ 12 fois plus petite** que $\sigma_{\max}$, et loin d
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Section rectangulaire 40 × 120
+## Exercice 1 — La patte d'attache du palonnier
+
+**Difficulté : 1/5**
+
+**Énoncé.** La patte d'attache d'un palonnier de levage est un plat d'acier de section rectangulaire 30 × 60 mm : largeur $b = 30$ mm, hauteur $h = 60$ mm dans le plan de flexion. Dans la section la plus chargée, l'effort tranchant vaut $T = 18$ kN.
+
+1. Calculer la contrainte tangentielle moyenne $T/S$.
+2. Calculer $\tau_{\max}$ avec la formule du rectangle.
+3. Calculer $\tau$ à la cote $y = 15$ mm, à mi-chemin entre $G$ et le bord.
+
+**Solution**
+
+1. **Moyenne.** $S = 30 \times 60 = 1\,800$ mm² et $T/S = 18\,000/1\,800 = 10$ MPa.
+2. **Maximum.** $\tau_{\max} = 3\,T/(2\,S) = 1{,}5 \times 10 = 15$ MPa, sur l'axe $(G, \vec{z})$.
+3. **À $y = 15$ mm.** $\tau = 15 \times (1 - 4 \times 15^2/60^2) = 15 \times 0{,}75 = 11{,}25$ MPa.
+
+::: demonstration
+
+**Données.** $b = 30$ mm ; $h = 60$ mm ; $T = 18\,000$ N ; section rectangulaire.
+
+**On cherche.** $T/S$, $\tau_{\max}$ et $\tau(15)$.
+
+**Raisonnement.** Démonstration directe : on applique la répartition parabolique du rectangle, établie dans « Les formules ».
+
+:::: calcul Contraintes tangentielles dans la patte
+- [3] Répartition dans un rectangle, avec $S = b\,h$ :
+
+  $$\tau(y) = \frac{3\,T}{2\,S}\left(1 - \frac{4\,y^2}{h^2}\right)$$
+
+- [4] $S = 1\,800$ mm², d'où $T/S = 10$ MPa et $3\,T/(2\,S) = 15$ MPa.
+- [4] La fonction $\tau(y)$ vaut 15 MPa en $y = 0$ et 0 en $y = \pm 30$ mm, sur les faces.
+- [4] En $y = 15$ mm : $4\,y^2/h^2 = 4 \times 225/3\,600 = 0{,}25$.
+- [1] Résultat :
+
+  $$\tau_{\max} = 15 \text{ MPa} \qquad \tau(15) = 15 \times 0{,}75 = 11{,}25 \text{ MPa}$$
+
+::::
+
+**Conclusion.** Moyenne 10 MPa ; maximum 15 MPa sur l'axe neutre, 1,5 fois la moyenne ; 11,25 MPa à $y = 15$ mm.
+
+:::
+
+```python run
+SHEAR = 18_000.0   # N
+WIDTH = 30.0       # mm
+HEIGHT = 60.0      # mm
+Y_CHECK = 15.0     # mm
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+area = WIDTH * HEIGHT
+
+
+def tau(y):
+    return 1.5 * SHEAR / area * (1 - 4 * y ** 2 / HEIGHT ** 2)
+
+
+print(f"S = {fr(area)} mm², moyenne = {fr(SHEAR / area, 2)} MPa")
+print(f"tau max = {fr(tau(0.0), 2)} MPa")
+print(f"tau(15 mm) = {fr(tau(Y_CHECK), 2)} MPa")
+print(f"tau(30 mm) = {fr(tau(HEIGHT / 2) + 0.0, 2)} MPa")
+```
+
+![Exercice 1 : graphe exact de τ(y) = 15 (1 − 4 y² / 3 600) MPa dans la patte 30 × 60 mm sous T = 18 kN, y de −30 à 30 mm ; maximum 15 MPa en y = 0, 11,25 MPa en y = ± 15 mm, 0 sur les faces ; moyenne T / S = 10 MPa en tirets](img/jou-patte.svg)
+
+**Sur le graphe.**
+
+- **Parabole bleue.** $\tau$ est nulle sur les faces, où rien ne frotte, et culmine à 15 MPa sur l'axe neutre.
+- **Tirets orange.** La moyenne, 10 MPa, sous-estime le maximum d'un tiers.
+- **Interprétation.** Pour vérifier une patte en cisaillement de flexion, on prend $\tau_{\max} = 1{,}5\,T/S$, pas la moyenne.
+
+## Exercice 2 — Section rectangulaire 40 × 120
+
+**Difficulté : 2/5**
 
 Une barre de section rectangulaire $b = 40$ mm (largeur) et $h = 120$ mm (hauteur), fléchie autour de $(G, \vec{z})$, porte un effort tranchant $T = 20$ kN.
 
@@ -458,7 +534,7 @@ for y in (0, 30, -30, 60):
 print(f"T/S = {SHEAR / (WIDTH * HEIGHT):.2f} MPa")
 ```
 
-![Exercice 1, section rectangulaire 40 × 120 mm sous T = 20 kN : graphe exact de τ(y) = 6 T (h²/4 − y²) / (b h³), parabole nulle en y = ± 60 mm, 4,69 MPa en y = ± 30 mm, maximum 6,25 MPa en G ; la moyenne T/S = 4,17 MPa est en pointillé](img/jou-ex1.svg)
+![Exercice 2, section rectangulaire 40 × 120 mm sous T = 20 kN : graphe exact de τ(y) = 6 T (h²/4 − y²) / (b h³), parabole nulle en y = ± 60 mm, 4,69 MPa en y = ± 30 mm, maximum 6,25 MPa en G ; la moyenne T/S = 4,17 MPa est en pointillé](img/jou-ex1.svg)
 
 **Sur le graphe.**
 
@@ -467,7 +543,9 @@ print(f"T/S = {SHEAR / (WIDTH * HEIGHT):.2f} MPa")
 - **Pointillé orange.** La moyenne du fil 1, 4,17 MPa, sous-estime le maximum.
 - **Interprétation.** Le maximum vaut exactement 1,5 fois la moyenne : c'est la règle du rectangle.
 
-## Exercice 2 — Console courte très chargée
+## Exercice 3 — Console courte très chargée
+
+**Difficulté : 3/5**
 
 Une patte de fixation en acier S235, de section rectangulaire $b = 30$ mm et $h = 100$ mm, sort d'un bâti en console sur $L = 0{,}3$ m. Elle porte $F = 12$ kN à son bout. On prend $s = 3$ : $R_{pe} = 235 / 3 \approx 78{,}3$ MPa et $R_{pg} = 0{,}5 \times 235 / 3 \approx 39{,}2$ MPa.
 
@@ -545,7 +623,7 @@ for slenderness in (1, 3, 5, 10):
     print(f"L/h = {slenderness} : {100 / (4 * slenderness):.2f} %")
 ```
 
-![Exercice 2, rapport τmax / σmax = h / (4 L) pour une console rectangulaire chargée à son bout, en fonction de l'élancement L / h : 25 % pour L/h = 1, 8,33 % pour la console courte L/h = 3, 2,5 % pour L/h = 10 ; repère usuel : poutre longue au-delà de L/h = 5](img/jou-ex2.svg)
+![Exercice 3, rapport τmax / σmax = h / (4 L) pour une console rectangulaire chargée à son bout, en fonction de l'élancement L / h : 25 % pour L/h = 1, 8,33 % pour la console courte L/h = 3, 2,5 % pour L/h = 10 ; repère usuel : poutre longue au-delà de L/h = 5](img/jou-ex2.svg)
 
 **Sur le graphe.**
 
@@ -554,11 +632,173 @@ for slenderness in (1, 3, 5, 10):
 - **Zone orange.** En dessous de $L / h = 5$ (repère usuel), $\tau$ n'est plus négligeable.
 - **Interprétation.** Plus la poutre est courte et haute, plus l'effort tranchant compte.
 
-## Exercice 3 — Poutre en I soudée (exercice pivot : poutre reconstituée soudée)
+## Exercice 4 — L'axe de la poulie : rond plein ou tube face à l'effort tranchant
+
+**Difficulté : 3/5**
+
+**Énoncé.** On reprend l'axe de la poulie du cours sur les [moments quadratiques](moments-quadratiques.md) : rond plein de 40 mm ou tube 50 × 30, de même aire $S = 400\,\pi \approx 1\,256{,}6$ mm². Dans la section la plus chargée, $T = 12$ kN.
+
+1. Rond plein : montrer que $\tau(y) = T\,(r^2 - y^2)/(3\,I_{Gz})$, puis que $\tau_{\max} = (4/3)\,T/S$.
+2. Tube : en $G$, la coupe traverse deux parois ; calculer $\tau_{\max}$ par Jourawski.
+3. Comparer les deux maxima à la moyenne $T/S$.
+
+**Solution**
+
+1. **Rond plein.** Avec $\mu(y) = (2/3)\,(r^2 - y^2)^{3/2}$ et $b(y) = 2\sqrt{r^2 - y^2}$, Jourawski donne $\tau(y) = T\,(r^2 - y^2)/(3\,I_{Gz})$ ; en $G$, $\tau_{\max} \approx 12{,}73$ MPa $= (4/3)\, \times 9{,}55$ MPa.
+2. **Tube.** $\mu(0) = (D^3 - d^3)/12 \approx 8\,166{,}7$ mm³, $b(0) = D - d = 20$ mm, $I_{Gz} \approx 267\,035$ mm⁴ : $\tau_{\max} \approx 18{,}35$ MPa.
+3. **Comparaison.** Moyenne 9,55 MPa ; rond plein × 1,33 ; tube × 1,92. Le tube, meilleur en flexion, est moins bon en cisaillement.
+
+::: demonstration
+
+**Données.** $T = 12\,000$ N ; rond plein $d = 40$ mm, $r = 20$ mm, $I_{Gz} = 40\,000\,\pi \approx 125\,664$ mm⁴ ; tube $D = 50$ mm, $d = 30$ mm (rayons $R = 25$ mm et $r_i = 15$ mm), $I_{Gz} = 85\,000\,\pi \approx 267\,035$ mm⁴.
+
+**On cherche.** La fonction $\tau(y)$ du rond plein, $\tau_{\max}$ des deux sections et leurs rapports à $T/S$.
+
+**Raisonnement.** Démonstration directe : on calcule le moment statique de la partie au-dessus de $y$ par une intégrale, puis on applique la formule de Jourawski.
+
+:::: calcul Rond plein et tube sous effort tranchant
+- [3] Au-dessus de la cote $y$, le disque a la largeur $2\sqrt{r^2 - t^2}$ à la cote $t$ ; son moment statique vaut :
+
+  $$\mu(y) = \int_y^r t \times 2\sqrt{r^2 - t^2}\,dt = \frac{2}{3}\left(r^2 - y^2\right)^{3/2}$$
+
+- [4] Contrôle : la dérivée de $-(2/3)\,(r^2 - t^2)^{3/2}$ vaut $2\,t\sqrt{r^2 - t^2}$, et la primitive s'annule en $t = r$.
+- [4] On divise par $b(y) = 2\sqrt{r^2 - y^2}$ : la fonction $\tau(y) = T\,(r^2 - y^2)/(3\,I_{Gz})$ est une parabole, nulle en $y = \pm r$.
+- [4] En $G$ : $\tau_{\max} = T\,r^2/(3\,I_{Gz})$ ; avec $I_{Gz} = \pi\,r^4/4$ et $S = \pi\,r^2$, cela fait $(4/3)\,T/S = 12\,000 \times 400/(3 \times 125\,664) \approx 12{,}73$ MPa.
+- [4] Tube : le demi-anneau a pour moment statique la différence de ceux des deux demi-disques, $(2/3)\,(R^3 - r_i^3) = (D^3 - d^3)/12 = (125\,000 - 27\,000)/12 \approx 8\,166{,}7$ mm³.
+- [4] La coupe en $G$ traverse les deux parois : $b(0) = D - d = 20$ mm.
+- [1] Résultat :
+
+  $$\tau_{\max,\text{tube}} = \frac{12\,000 \times 8\,166{,}7}{20 \times 267\,035} \approx 18{,}35 \text{ MPa}$$
+
+::::
+
+**Conclusion.** Rond plein : $\tau(y) = T\,(r^2 - y^2)/(3\,I_{Gz})$ et $\tau_{\max} \approx 12{,}73$ MPa, 4/3 de la moyenne 9,55 MPa ; tube : $\tau_{\max} \approx 18{,}35$ MPa, 1,92 fois la moyenne.
+
+:::
+
+```python run
+import math
+
+SHEAR = 12_000.0   # N
+SOLID_D = 40.0     # mm
+TUBE_D = 50.0      # mm
+TUBE_d = 30.0      # mm
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+area = math.pi * SOLID_D ** 2 / 4
+r = SOLID_D / 2
+i_solid = math.pi * SOLID_D ** 4 / 64
+i_tube = math.pi * (TUBE_D ** 4 - TUBE_d ** 4) / 64
+tau_solid = SHEAR * r ** 2 / (3 * i_solid)
+mu_tube = (TUBE_D ** 3 - TUBE_d ** 3) / 12
+tau_tube = SHEAR * mu_tube / ((TUBE_D - TUBE_d) * i_tube)
+mean = SHEAR / area
+print(f"moyenne T/S = {fr(mean, 2)} MPa")
+print(f"rond plein : tau max = {fr(tau_solid, 2)} MPa (× {fr(tau_solid / mean, 2)})")
+print(f"tube : mu = {fr(mu_tube, 1)} mm³, tau max = {fr(tau_tube, 2)} MPa (× {fr(tau_tube / mean, 2)})")
+```
+
+![Exercice 4 : graphes exacts de τ(y) par Jourawski sous T = 12 kN ; rond plein Ø 40 (bleu) : parabole τ = T (r² − y²) / (3 I), maximum 12,73 MPa en G ; tube 50 × 30 (orange) : maximum 18,35 MPa en G, moindre dans les parois au-delà de y = ± 15 mm ; moyenne T / S = 9,55 MPa en tirets](img/jou-axe-poulie.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Le rond plein suit une parabole : 12,73 MPa en $G$, 0 sur les bords.
+- **Courbe orange.** Dans le tube, la coupe ne traverse que les parois : la largeur $b(y)$ est petite, d'où un maximum de 18,35 MPa.
+- **Interprétation.** À masse égale, le tube gagne en flexion (× 2,125 sur $I_{Gz}$) mais perd en cisaillement ; pour un axe court très chargé, il faut vérifier les deux.
+
+## Exercice 5 — Le support en fonte en T : où le cisaillement est-il maximal ?
+
+**Difficulté : 4/5**
+
+**Énoncé.** On reprend la section en T en fonte du cours sur les [contraintes normales](contraintes-flexion.md) : table 80 × 10 mm en haut, âme 10 × 60 mm, $I_{Gz} \approx 606\,667$ mm⁴, $G$ à 50 mm de la base, donc à 20 mm sous la face de la table. Près d'un appui, l'effort tranchant vaut $T = 8$ kN.
+
+1. Pourquoi $\tau$ est-elle maximale en $G$, et non à mi-hauteur de la section ?
+2. Calculer $\tau(G)$ par Jourawski, puis $\tau$ à la jonction table-âme, côté âme et côté table.
+3. Comparer $\tau_{\max}$ à la moyenne $T/S$, et au « 1,5 fois la moyenne » du rectangle.
+
+**Solution**
+
+1. **Position du maximum.** Quand on descend la coupe de $dy$, $\mu$ varie de $-b(y)\,y\,dy$ : $\mu$ croît tant que $y > 0$ et décroît ensuite. Il est maximal sur l'axe neutre, qui passe par $G$, à 50 mm de la base et non à 35 mm.
+2. **Valeurs.** $\mu(G) = 12\,500$ mm³ et $\tau(G) \approx 16{,}48$ MPa. À la jonction, $\mu = 12\,000$ mm³ : $\tau \approx 15{,}82$ MPa côté âme ($b = 10$ mm) et $\approx 1{,}98$ MPa côté table ($b = 80$ mm).
+3. **Comparaison.** $T/S = 8\,000/1\,400 \approx 5{,}71$ MPa ; $\tau_{\max}$ en vaut 2,88 fois, presque le double du 1,5 du rectangle.
+
+::: demonstration
+
+**Données.** Table $80 \times 10$ en haut, âme $10 \times 60$ ; $S = 1\,400$ mm² ; $I_{Gz} \approx 606\,667$ mm⁴ ; $G$ à 50 mm de la base ; jonction à $y = +10$ mm de $G$ ; $T = 8\,000$ N.
+
+**On cherche.** $\tau(G)$, $\tau$ de part et d'autre de la jonction, et $\tau_{\max}/(T/S)$.
+
+**Raisonnement.** Démonstration directe : on calcule $\mu$ avec la partie la plus simple, au-dessus ou au-dessous de la coupe, puis on applique Jourawski avec la largeur $b(y)$ de la coupe.
+
+:::: calcul Jourawski dans une section en T
+- [3] En $G$, la partie sous la coupe est l'âme sur 50 mm : aire $10 \times 50 = 500$ mm², centre à 25 mm de $G$ :
+
+  $$\mu(G) = 500 \times 25 = 12\,500 \text{ mm}^3$$
+
+- [4] Contrôle par la partie du dessus : table $800 \times 15$ plus âme $10 \times 10$ à 5 mm, soit $12\,000 + 500 = 12\,500$ mm³.
+- [3] Jourawski en $G$, avec $b = 10$ mm :
+
+  $$\tau(G) = \frac{T\,\mu(G)}{b\,I_{Gz}} = \frac{8\,000 \times 12\,500}{10 \times 606\,667} \approx 16{,}48 \text{ MPa}$$
+
+- [4] À la jonction, la partie au-dessus est la table seule : $\mu = 800 \times 15 = 12\,000$ mm³.
+- [4] Côté âme, $b = 10$ mm : $\tau \approx 15{,}82$ MPa ; côté table, $b = 80$ mm : $\tau \approx 1{,}98$ MPa. La fonction $\tau(y)$ saute à la jonction, car $b(y)$ saute.
+- [4] Moyenne : $T/S = 8\,000/1\,400 \approx 5{,}71$ MPa.
+- [1] Résultat :
+
+  $$\tau_{\max} = \tau(G) \approx 16{,}48 \text{ MPa} \approx 2{,}88 \times \frac{T}{S}$$
+
+::::
+
+**Conclusion.** $\tau$ est maximale en $G$ : $\tau(G) \approx 16{,}48$ MPa ; à la jonction, 15,82 MPa côté âme et 1,98 MPa côté table ; le maximum vaut 2,88 fois la moyenne de 5,71 MPa.
+
+:::
+
+```python run
+SHEAR = 8000.0          # N
+INERTIA = 606_667.0     # mm⁴
+FLANGE_B, FLANGE_T = 80.0, 10.0   # mm
+WEB_T, WEB_H = 10.0, 60.0         # mm
+Y_G = 50.0              # mm from the base
+HEIGHT = WEB_H + FLANGE_T
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+area = FLANGE_B * FLANGE_T + WEB_T * WEB_H
+y_joint = WEB_H - Y_G                       # 10 mm above G
+mu_g = WEB_T * Y_G * Y_G / 2                # web below G
+mu_joint = FLANGE_B * FLANGE_T * (HEIGHT - FLANGE_T / 2 - Y_G)
+tau_g = SHEAR * mu_g / (WEB_T * INERTIA)
+tau_web = SHEAR * mu_joint / (WEB_T * INERTIA)
+tau_flange = SHEAR * mu_joint / (FLANGE_B * INERTIA)
+mean = SHEAR / area
+print(f"mu(G) = {fr(mu_g)} mm³, tau(G) = {fr(tau_g, 2)} MPa")
+print(f"jonction (y = {fr(y_joint)} mm) : mu = {fr(mu_joint)} mm³")
+print(f"côté âme {fr(tau_web, 2)} MPa, côté table {fr(tau_flange, 2)} MPa")
+print(f"moyenne = {fr(mean, 2)} MPa, rapport = {fr(tau_g / mean, 2)}")
+```
+
+![Exercice 5 : graphe exact de τ(y) dans la section en T en fonte sous T = 8 kN, y mesuré depuis G de −50 mm (base) à +20 mm (face de la table) ; dans l'âme, parabole τ = T · 5 (2 500 − y²) / (10 I), maximum 16,48 MPa en G ; saut à la jonction (y = 10 mm) de 15,82 à 1,98 MPa ; dans la table, τ = T (400 − y²) / (2 I) jusqu'à 0 ; moyenne T / S = 5,71 MPa en tirets](img/jou-fonte-t.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Dans l'âme, $\tau$ croît depuis la base jusqu'à 16,48 MPa en $G$, puis redescend un peu jusqu'à 15,82 MPa à la jonction.
+- **Saut.** À la jonction, la largeur passe de 10 à 80 mm : $\tau$ tombe à 1,98 MPa dans la table.
+- **Interprétation.** Dans un T, la mince âme porte presque tout l'effort tranchant : le « 1,5 fois la moyenne » du rectangle ne s'applique pas.
+
+## Exercice 6 — Poutre en I soudée
+
+**Difficulté : 4/5**
 
 Pour une mezzanine d'atelier, on fabrique une poutre en I en soudant trois tôles de S235 : deux semelles $150 \times 12$ mm et une âme $300 \times 8$ mm (hauteur de l'âme entre les semelles : 300 mm). Quatre cordons de soudure d'angle continus relient l'âme aux semelles. Dans la section la plus chargée, l'effort tranchant vaut $T = 60$ kN.
 
-![Exercice 3, section de la poutre reconstituée soudée, à l'échelle : deux semelles 150 × 12 mm, une âme 300 × 8 mm, hauteur totale 324 mm ; quatre cordons de soudure d'angle relient l'âme aux semelles ; effort tranchant T = 60 kN vers le bas](img/jou-ex3-section.svg)
+![Exercice 6, section de la poutre reconstituée soudée, à l'échelle : deux semelles 150 × 12 mm, une âme 300 × 8 mm, hauteur totale 324 mm ; quatre cordons de soudure d'angle relient l'âme aux semelles ; effort tranchant T = 60 kN vers le bas](img/jou-ex3-section.svg)
 
 1. Calculer $I_{Gz}$ de la section.
 2. Calculer $\tau_{\max}$ dans l'âme par Jourawski, puis par $T / (h_w\,t_w)$ ; vérifier avec $R_{pg} \approx 39{,}2$ MPa ($s = 3$).
@@ -649,7 +889,7 @@ print(f"q = {flow:.1f} N/mm ; par cordon {flow / 2:.1f} N/mm")
 print(f"gorge mini = {flow / (2 * R_PG):.2f} mm")
 ```
 
-![Exercice 3, contrainte tangentielle exacte τ(y) dans la poutre soudée sous T = 60 kN : parabole dans l'âme, maximum 26,32 MPa en G, 19,93 MPa à la jonction âme-semelle, 1,06 MPa dans la semelle ; l'approximation T / (hw tw) = 25 MPa est en pointillé ; flux à la jonction q = 159,5 N/mm](img/jou-ex3.svg)
+![Exercice 6, contrainte tangentielle exacte τ(y) dans la poutre soudée sous T = 60 kN : parabole dans l'âme, maximum 26,32 MPa en G, 19,93 MPa à la jonction âme-semelle, 1,06 MPa dans la semelle ; l'approximation T / (hw tw) = 25 MPa est en pointillé ; flux à la jonction q = 159,5 N/mm](img/jou-ex3.svg)
 
 **Sur le graphe.**
 
@@ -659,6 +899,114 @@ print(f"gorge mini = {flow / (2 * R_PG):.2f} mm")
 - **Interprétation.** Le flux $q = 159{,}5$ N/mm se lit à la jonction : c'est lui, et non $\tau_{\max}$, qui dimensionne les cordons.
 
 **Décision : l'âme de 8 mm résiste à l'effort tranchant ($26{,}3 \leq 39{,}2$ MPa) ; quatre cordons continus de gorge $a = 3$ mm reprennent le glissement des semelles.**
+
+## Exercice 7 — Deux madriers boulonnés (exercice pivot : combien de boulons pour qu'ils travaillent ensemble ?)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Pour l'auvent de l'atelier, on n'a que des madriers de 75 × 150 mm. On en superpose deux pour obtenir une poutre de 75 × 300 mm, sur deux appuis simples de portée $L = 4$ m, sous $q = 5$ kN/m. On garde $R_{pe} = 10$ MPa pour le bois.
+
+Les deux madriers sont reliés par des boulons verticaux Ø 12, en acier de limite élastique $R_e = 240$ MPa ; chaque boulon est cisaillé dans le plan de contact.
+
+![Exercice 7 : 1. poutre de 4 m sur deux appuis, faite de deux madriers 75 × 150 superposés et boulonnés, charge q = 5 kN/m ; boulons plus serrés près des appuis ; 2. sans boulons, chaque madrier fléchit seul et les faces de contact glissent ; 3. section 75 × 300, plan de contact sur l'axe neutre](img/jou-madriers.svg)
+
+**Rappel.** [Cisaillement](../fil-1-bases/cisaillement.md) : une section cisaillée d'aire $S$ par un effort $F$ travaille à $\tau = F/S$ ; elle résiste si $\tau \leq R_{pg} = 0{,}5\,R_e/s$.
+
+**Rappel.** [Calcul intégral](../../mathematiques/fil-1-linearite/calcul-integral.md) : l'intégrale d'une fonction positive sur $[a\,;\,b]$ est l'aire sous sa courbe ; l'aire d'un triangle vaut la moitié de la base fois la hauteur.
+
+1. Calculer $\sigma_{\max}$ si les madriers fléchissent chacun de leur côté, puis s'ils travaillent ensemble.
+2. Calculer le flux de cisaillement $q_c(x)$ dans le plan de contact, sur la demi-portée.
+3. Calculer l'effort qu'un boulon peut reprendre ($s = 3$), puis l'espacement minimal près des appuis.
+4. Combien de boulons faut-il sur une demi-portée ? Comparer à un espacement constant.
+
+**Solution**
+
+1. **Flexion.** $M_{\max} = q\,L^2/8 = 10$ kN·m. Séparés : $W = 2 \times 75 \times 150^2/6 = 562\,500$ mm³ et $\sigma \approx 17{,}78$ MPa : refusé. Ensemble : $W = 75 \times 300^2/6 = 1\,125\,000$ mm³ et $\sigma \approx 8{,}89$ MPa : accepté.
+2. **Flux.** $\mu = 75 \times 150 \times 75 = 843\,750$ mm³ et $I_{Gz} = 168{,}75 \times 10^6$ mm⁴ ; $T(x) = q\,(L/2 - x)$, d'où $q_c(x) = T(x)\,\mu/I_{Gz}$, de 50 N/mm sur l'appui à 0 au milieu.
+3. **Boulon.** $F_b = 40 \times \pi \times 12^2/4 \approx 4\,524$ N ; espacement près des appuis $e = F_b/q_c \approx 90{,}5$ mm.
+4. **Nombre.** Le glissement total sur une demi-portée vaut l'aire sous $q_c$ : $50 \times 2\,000/2 = 50\,000$ N, soit $50\,000/4\,524 \approx 11{,}05$, donc 12 boulons. À espacement constant de 90 mm, il en faudrait 23.
+
+**Décision : on boulonne les deux madriers avec 12 boulons Ø 12 par demi-portée (24 en tout), espacés de 90 mm près des appuis et de plus en plus loin vers le milieu ; la poutre travaille alors à 8,89 MPa.**
+
+::: demonstration
+
+**Données.** $b = 75$ mm ; deux madriers de $h = 150$ mm ; $L = 4\,000$ mm ; $q = 5$ N/mm ; $R_{pe} = 10$ MPa ; boulon $d = 12$ mm, $R_e = 240$ MPa, $s = 3$.
+
+**On cherche.** $\sigma_{\max}$ dans les deux cas, la fonction $q_c(x)$, $F_b$, l'espacement minimal et le nombre de boulons.
+
+**Raisonnement.** Démonstration directe : module de flexion des deux montages ; Jourawski donne le flux dans le plan de contact ; le cisaillement simple donne la capacité d'un boulon ; l'intégrale du flux donne l'effort total à reprendre.
+
+:::: calcul Boulonnage de deux madriers
+- [3] Moment maximal au milieu, puis contraintes des deux montages :
+
+  $$M_{\max} = \frac{q\,L^2}{8} = 10^7 \text{ N·mm} \qquad \sigma_{\text{séparés}} = \frac{10^7}{562\,500} \approx 17{,}78 \text{ MPa}$$
+
+- [4] Ensemble : $\sigma = 10^7/1\,125\,000 \approx 8{,}89$ MPa ; le module est doublé, car $W$ varie comme $h^2$.
+- [4] Le plan de contact est l'axe neutre : la partie au-dessus est un madrier, $\mu = 75 \times 150 \times 75 = 843\,750$ mm³ ; $I_{Gz} = 75 \times 300^3/12 = 168{,}75 \times 10^6$ mm⁴.
+- [3] Flux de cisaillement dans le plan de contact, avec $T(x) = q\,(L/2 - x)$ :
+
+  $$q_c(x) = \frac{T(x)\,\mu}{I_{Gz}} = \frac{5\,(2\,000 - x) \times 843\,750}{168{,}75 \times 10^6} = 0{,}025\,(2\,000 - x) \text{ N/mm}$$
+
+- [4] Boulon : $R_{pg} = 0{,}5 \times 240/3 = 40$ MPa et $F_b = 40 \times \pi \times 144/4 \approx 4\,524$ N. Sur l'appui, $q_c = 50$ N/mm : $e = 4\,524/50 \approx 90{,}5$ mm.
+- [4] Un boulon reprend le glissement d'une longueur $e$ ; sur la demi-portée, il faut reprendre l'intégrale de $q_c$, aire d'un triangle de base 2 000 mm et de hauteur 50 N/mm.
+- [3] Effort total à reprendre :
+
+  $$\int_0^{2\,000} q_c(x)\,dx = \frac{2\,000 \times 50}{2} = 50\,000 \text{ N}$$
+
+- [4] Contrôle : cette intégrale vaut aussi $\mu\,M_{\max}/I_{Gz} = 843\,750 \times 10^7/(168{,}75 \times 10^6) = 50\,000$ N, car l'intégrale de $T$ sur la demi-portée est $M_{\max}$.
+- [4] On arrondit au nombre entier supérieur : 11 boulons laisseraient passer une partie du glissement.
+- [1] Résultat :
+
+  $$N = \frac{50\,000}{4\,524} \approx 11{,}05 \text{, soit 12 boulons par demi-portée}$$
+
+::::
+
+**Conclusion.** Séparés, les madriers travaillent à 17,78 MPa ; boulonnés, à 8,89 MPa. Le flux décroît de 50 N/mm sur l'appui à 0 au milieu ; un boulon reprend 4 524 N ; il faut 12 boulons par demi-portée, espacés de 90,5 mm au plus près des appuis.
+
+:::
+
+```python run
+import math
+
+WIDTH = 75.0          # mm
+PLANK_H = 150.0       # mm
+SPAN = 4000.0         # mm
+LINE_LOAD = 5.0       # N/mm
+RPE = 10.0            # MPa, timber
+BOLT_D = 12.0         # mm
+BOLT_RE = 240.0       # MPa, class 4.6
+SAFETY = 3
+UNIFORM_PITCH = 90.0  # mm
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+moment = LINE_LOAD * SPAN ** 2 / 8
+w_apart = 2 * WIDTH * PLANK_H ** 2 / 6
+w_joined = WIDTH * (2 * PLANK_H) ** 2 / 6
+print(f"séparés : {fr(moment / w_apart, 2)} MPa ; ensemble : {fr(moment / w_joined, 2)} MPa")
+mu = WIDTH * PLANK_H * PLANK_H / 2
+inertia = WIDTH * (2 * PLANK_H) ** 3 / 12
+flow_support = LINE_LOAD * SPAN / 2 * mu / inertia
+bolt = 0.5 * BOLT_RE / SAFETY * math.pi * BOLT_D ** 2 / 4
+print(f"flux sur appui = {fr(flow_support, 1)} N/mm, F_b = {fr(bolt)} N")
+print(f"espacement mini = {fr(bolt / flow_support, 1)} mm")
+total = flow_support * (SPAN / 2) / 2
+needed = total / bolt
+print(f"glissement total = {fr(total)} N, soit {fr(needed, 2)} boulons -> {math.ceil(needed)}")
+print(f"à pas constant de {fr(UNIFORM_PITCH)} mm : {math.ceil(SPAN / 2 / UNIFORM_PITCH)} boulons")
+```
+
+![Exercice 7 : graphe exact du flux de cisaillement q_c(x) = 0,025 (2 000 − x) N/mm dans le plan de contact des deux madriers, sur la demi-portée x de 0 à 2 000 mm ; 50 N/mm sur l'appui, 0 au milieu ; aire sous la droite 50 000 N, soit 11,05 boulons de 4 524 N ; espacement 90,5 mm près de l'appui](img/jou-madriers-flux.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** Le flux suit l'effort tranchant : 50 N/mm sur l'appui, nul au milieu, où $T = 0$.
+- **Aire colorée.** Elle vaut 50 000 N, le glissement total que les boulons d'une demi-portée doivent empêcher.
+- **Bandes.** Chaque bande d'aire 4 524 N correspond à un boulon : étroites près de l'appui, larges vers le milieu.
+- **Interprétation.** On place les boulons là où le flux est fort ; un pas constant de 90 mm en mettrait 23 au lieu de 12.
 
 # Ce qu'il faut retenir
 
@@ -684,10 +1032,13 @@ print(f"gorge mini = {flow / (2 * R_PG):.2f} mm")
 | Savoir pourquoi $\tau = 0$ en haut et en bas | réciprocité $\tau_{xy} = \tau_{yx}$, surface libre | Ce que la notion représente |
 | Calculer $\tau$ à une cote $y$ | $\tau = T\,\mu(y) / (b(y)\,I_{Gz})$ | Les formules |
 | Calculer un moment statique | $\mu = \sum A_i\,y_{G_i}$ | Les formules |
-| Section rectangulaire | $\tau_{\max} = 3\,T / (2\,S)$ | Exercice 1 |
+| Section rectangulaire | $\tau_{\max} = 3\,T / (2\,S)$ | Exercices 1 et 2 |
 | Profilé IPE ou HEA | $\tau \approx T / (h_w\,t_w)$ | Exemple travaillé |
-| Savoir si $\tau$ compte | $\tau_{\max} / \sigma_{\max} = h / (4\,L)$ | Exercice 2 |
-| Dimensionner des cordons de soudure | $q = T\,\mu / I_{Gz}$, $a \geq q / (2\,R_{pg})$ | Exercice 3 |
+| Savoir si $\tau$ compte | $\tau_{\max} / \sigma_{\max} = h / (4\,L)$ | Exercice 3 |
+| Dimensionner des cordons de soudure | $q = T\,\mu / I_{Gz}$, $a \geq q / (2\,R_{pg})$ | Exercice 6 |
+| Section circulaire pleine | $\tau_{\max} = 4\,T / (3\,S)$ | Exercice 4 |
+| Section en T ou dissymétrique | $\tau_{\max}$ en $G$, saut de $\tau$ quand $b(y)$ saute | Exercice 5 |
+| Espacer des boulons ou des connecteurs | $\int q_c\,dx = \mu\,M_{\max}/I_{Gz}$, puis $N = \int q_c\,dx / F_b$ | Exercice 7 |
 
 # Ressources et liens
 

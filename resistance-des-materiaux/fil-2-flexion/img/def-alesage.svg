@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : 1. barre d&#x27;alésage en porte-à-faux, serrée dans la tourelle, longueur L = 120 mm dans l&#x27;alésage Ø 50 H7, effort radial F = 200 N sur la plaquette au bout ; 2. le recul f de l&#x27;outil réduit le diamètre de 2 f</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la barre d&#x27;alésage en porte-à-faux</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="70.0" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">1. montage</text>
+<rect x="60.0" y="110.0" width="80.0" height="160.0" fill="#6b7280" fill-opacity="0.6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="290.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">tourelle</text>
+<rect x="180.0" y="127.5" width="370.0" height="125.0" fill="#ea580c" fill-opacity="0.15" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="119.5" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">alésage Ø 50 H7</text>
+<rect x="140.0" y="150.0" width="360.0" height="80.0" fill="#2563eb" fill-opacity="0.45" stroke="#2563eb" stroke-width="2"/>
+<polygon points="500,160 522,146 522,168" fill="#1f2937"/>
+<line x1="512.0" y1="80.0" x2="512.0" y2="129.0" stroke="#dc2626" stroke-width="3"/>
+<polygon points="512.0,140.0 506.0,129.0 518.0,129.0" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="512.0" y="72.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">F = 200 N</text>
+<line x1="140.0" y1="280.0" x2="500.0" y2="280.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="272.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">L = 120 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="195.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">barre Ø d</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="70.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">2. effet sur le diamètre</text>
+<circle cx="700" cy="210" r="80" fill="none" stroke="#ea580c" stroke-width="3"/>
+<circle cx="700" cy="210" r="66" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="7 5"/>
+<line x1="700.0" y1="130.0" x2="700.0" y2="144.0" stroke="#dc2626" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710.0" y="142.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">recul f</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="215.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">Ø réduit de 2 f</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="316.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">trait plein : cote visée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="334.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">tirets : cote obtenue (f exagérée)</text>
+</svg>

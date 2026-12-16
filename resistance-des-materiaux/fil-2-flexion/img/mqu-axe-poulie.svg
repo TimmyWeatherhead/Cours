@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : graphe exact de I_Gz(d) = π (40 000 + 50 d²) mm⁴ à aire constante S = 400 π mm², pour d de 0 à 40 mm ; 125 664 mm⁴ pour le rond plein (d = 0) et 267 035 mm⁴ pour le tube 50 × 30 (d = 30 mm) ; paroi de 10 mm en d = 30 mm et de 8,28 mm en d = 40 mm</title>
+<rect x="1" y="1" width="858" height="458" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="110.0" y1="307.5" x2="690.0" y2="307.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="235.0" x2="690.0" y2="235.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="162.5" x2="690.0" y2="162.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="90.0" x2="690.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="255.0" y1="380.0" x2="255.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="400.0" y1="380.0" x2="400.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="545.0" y1="380.0" x2="545.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="690.0" y1="380.0" x2="690.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="106.0" y1="380.0" x2="704.0" y2="380.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="384.0" x2="110.0" y2="78.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="706.0" y="385.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">d (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="84.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">I_Gz (10³ mm⁴)</text>
+<line x1="110.0" y1="377.0" x2="110.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="255.0" y1="377.0" x2="255.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="255.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="400.0" y1="377.0" x2="400.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<line x1="545.0" y1="377.0" x2="545.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="545.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">30</text>
+<line x1="690.0" y1="377.0" x2="690.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">40</text>
+<line x1="107.0" y1="380.0" x2="113.0" y2="380.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="384.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="107.0" y1="307.5" x2="113.0" y2="307.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="311.5" font-size="12" fill="#374151" text-anchor="end">100</text>
+<line x1="107.0" y1="235.0" x2="113.0" y2="235.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="239.0" font-size="12" fill="#374151" text-anchor="end">200</text>
+<line x1="107.0" y1="162.5" x2="113.0" y2="162.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="166.5" font-size="12" fill="#374151" text-anchor="end">300</text>
+<line x1="107.0" y1="90.0" x2="113.0" y2="90.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="94.0" font-size="12" fill="#374151" text-anchor="end">400</text>
+<polyline points="110.0,288.9 112.9,288.9 115.8,288.9 118.7,288.9 121.6,288.8 124.5,288.8 127.4,288.7 130.3,288.7 133.2,288.6 136.1,288.5 139.0,288.4 141.9,288.3 144.8,288.2 147.7,288.1 150.6,288.0 153.5,287.9 156.4,287.7 159.3,287.6 162.2,287.4 165.1,287.2 168.0,287.1 170.9,286.9 173.8,286.7 176.7,286.5 179.6,286.3 182.5,286.0 185.4,285.8 188.3,285.6 191.2,285.3 194.1,285.1 197.0,284.8 199.9,284.5 202.8,284.2 205.7,283.9 208.6,283.6 211.5,283.3 214.4,283.0 217.3,282.7 220.2,282.3 223.1,282.0 226.0,281.6 228.9,281.2 231.8,280.9 234.7,280.5 237.6,280.1 240.5,279.7 243.4,279.3 246.3,278.8 249.2,278.4 252.1,278.0 255.0,277.5 257.9,277.0 260.8,276.6 263.7,276.1 266.6,275.6 269.5,275.1 272.4,274.6 275.3,274.1 278.2,273.6 281.1,273.0 284.0,272.5 286.9,271.9 289.8,271.4 292.7,270.8 295.6,270.2 298.5,269.6 301.4,269.1 304.3,268.4 307.2,267.8 310.1,267.2 313.0,266.6 315.9,265.9 318.8,265.3 321.7,264.6 324.6,263.9 327.5,263.3 330.4,262.6 333.3,261.9 336.2,261.2 339.1,260.5 342.0,259.7 344.9,259.0 347.8,258.3 350.7,257.5 353.6,256.8 356.5,256.0 359.4,255.2 362.3,254.4 365.2,253.6 368.1,252.8 371.0,252.0 373.9,251.2 376.8,250.3 379.7,249.5 382.6,248.6 385.5,247.8 388.4,246.9 391.3,246.0 394.2,245.1 397.1,244.2 400.0,243.3 402.9,242.4 405.8,241.5 408.7,240.6 411.6,239.6 414.5,238.7 417.4,237.7 420.3,236.7 423.2,235.8 426.1,234.8 429.0,233.8 431.9,232.8 434.8,231.8 437.7,230.7 440.6,229.7 443.5,228.6 446.4,227.6 449.3,226.5 452.2,225.5 455.1,224.4 458.0,223.3 460.9,222.2 463.8,221.1 466.7,220.0 469.6,218.9 472.5,217.7 475.4,216.6 478.3,215.4 481.2,214.3 484.1,213.1 487.0,211.9 489.9,210.7 492.8,209.5 495.7,208.3 498.6,207.1 501.5,205.9 504.4,204.6 507.3,203.4 510.2,202.1 513.1,200.9 516.0,199.6 518.9,198.3 521.8,197.0 524.7,195.7 527.6,194.4 530.5,193.1 533.4,191.8 536.3,190.5 539.2,189.1 542.1,187.8 545.0,186.4 547.9,185.0 550.8,183.6 553.7,182.3 556.6,180.9 559.5,179.5 562.4,178.0 565.3,176.6 568.2,175.2 571.1,173.7 574.0,172.3 576.9,170.8 579.8,169.3 582.7,167.9 585.6,166.4 588.5,164.9 591.4,163.4 594.3,161.9 597.2,160.3 600.1,158.8 603.0,157.2 605.9,155.7 608.8,154.1 611.7,152.6 614.6,151.0 617.5,149.4 620.4,147.8 623.3,146.2 626.2,144.6 629.1,142.9 632.0,141.3 634.9,139.7 637.8,138.0 640.7,136.3 643.6,134.7 646.5,133.0 649.4,131.3 652.3,129.6 655.2,127.9 658.1,126.2 661.0,124.4 663.9,122.7 666.8,121.0 669.7,119.2 672.6,117.5 675.5,115.7 678.4,113.9 681.3,112.1 684.2,110.3 687.1,108.5 690.0,106.7" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="110.0" cy="288.9" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="124.0" y="312.9" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">rond plein : 125 664 mm⁴</text>
+<line x1="110.0" y1="186.4" x2="545.0" y2="186.4" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="545.0" y1="186.4" x2="545.0" y2="380.0" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="545.0" cy="186.4" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="533.0" y="174.4" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">tube 50 × 30 : 267 035 mm⁴</text>
+<circle cx="690.0" cy="106.7" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="678.0" y="96.7" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">376 991 mm⁴</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="553.7" y="351.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">paroi 10 mm en d = 30</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="684.2" y="216.9" font-size="12" fill="#6b7280" text-anchor="end" font-weight="bold">paroi 8,28 mm en d = 40</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="313.0" y="213.2" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">I_Gz(d) = π (40 000 + 50 d²)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="42.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : même masse, plus creux, plus raide</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="440.0" font-size="13" fill="#374151" text-anchor="middle">aire constante S = 400 π mm² : D² = 1 600 + d²</text>
+</svg>

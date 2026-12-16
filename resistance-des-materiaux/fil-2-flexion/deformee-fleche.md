@@ -203,7 +203,7 @@ En intégrant une fois pour toutes les cas les plus courants, on obtient un form
 - **Panneaux 3 et 4.** La poutre sur deux appuis descend le plus au milieu, où la tangente est horizontale par symétrie.
 - **Interprétation.** La flèche varie comme $L^3$ (charge ponctuelle) ou $L^4$ (charge répartie) : doubler la portée multiplie la flèche par 8 ou par 16.
 
-Le cas 1 est démontré dans l'exemple travaillé, le cas 4 dans l'exercice 1, le cas 2 dans l'exercice 2. Voici le cas 3, qui utilise la condition de symétrie.
+Le cas 1 est démontré dans l'exemple travaillé, le cas 4 dans l'exercice 2, le cas 2 dans l'exercice 3. Voici le cas 3, qui utilise la condition de symétrie.
 
 :::: calcul Deux appuis, charge F au milieu
 - [3] Sur $[0\,;\,L/2]$, par la gauche, seule la réaction $F/2$ de l'appui $A$ agit : $M_{fz}(x) = F\,x/2$. L'équation de la déformée s'écrit :
@@ -235,7 +235,7 @@ $$y_{1+2}(x) = y_1(x) + y_2(x)$$
 
 **Ce que cela représente.**
 
-- **Données.** Bras de la potence : flèche due au palan $f_F = 4{,}73$ mm, flèche due au poids propre du profilé $f_q = 0{,}133$ mm (exercice 2).
+- **Données.** Bras de la potence : flèche due au palan $f_F = 4{,}73$ mm, flèche due au poids propre du profilé $f_q = 0{,}133$ mm (exercice 3).
 - **Méthode.** Les deux flèches sont au même point, le bout : $f = f_F + f_q = 4{,}73 + 0{,}133$.
 - **Résultat.** $f \approx 4{,}86$ mm.
 - **Interprétation.** On découpe un chargement compliqué en cas usuels du formulaire, puis on additionne. On n'additionne que des flèches **au même point** : sinon, on additionne les fonctions $y(x)$.
@@ -361,7 +361,87 @@ soit $0{,}203°$, vers le bas.
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Poutre sur deux appuis sous charge uniforme
+## Exercice 1 — La lame flexible d'une butée de posage
+
+**Difficulté : 1/5**
+
+**Énoncé.** Sur un posage d'usinage, une butée escamotable est une lame d'acier ($E = 210\,000$ MPa) de section 20 × 5 mm, encastrée à une extrémité et longue de $L = 100$ mm. La pièce appuie au bout avec $F = 20$ N, perpendiculairement à la face de 20 mm : la hauteur fléchie vaut $h = 5$ mm.
+
+1. Calculer le moment quadratique $I_{Gz}$ de la lame.
+2. Calculer la flèche et la rotation au bout avec le formulaire (cas 1).
+3. En déduire la raideur de la butée, $k = F/f$.
+
+**Solution**
+
+1. **Section.** $I_{Gz} = 20 \times 5^3/12 \approx 208{,}3$ mm⁴.
+2. **Bout de la lame.** $f = F\,L^3/(3\,E\,I) \approx 0{,}152$ mm et $\theta = F\,L^2/(2\,E\,I) \approx 2{,}29 \times 10^{-3}$ rad.
+3. **Raideur.** $k = F/f = 3\,E\,I/L^3 \approx 131{,}25$ N/mm : il faut environ 131 N pour enfoncer la butée d'un millimètre.
+
+::: demonstration
+
+**Données.** $b = 20$ mm ; $h = 5$ mm ; $L = 100$ mm ; $F = 20$ N au bout ; $E = 210\,000$ MPa ; encastrement en $x = 0$.
+
+**On cherche.** $I_{Gz}$, la flèche $f$, la rotation $\theta$ au bout et la raideur $k$.
+
+**Raisonnement.** Démonstration directe : on applique le cas 1 du formulaire, démontré dans l'exemple travaillé, à la console chargée en bout.
+
+:::: calcul Flèche de la lame de butée
+- [3] Moment quadratique du rectangle, la hauteur fléchie étant $h = 5$ mm :
+
+  $$I_{Gz} = \frac{b\,h^3}{12} = \frac{20 \times 125}{12} \approx 208{,}3 \text{ mm}^4$$
+
+- [4] Rigidité de flexion : $E\,I = 210\,000 \times 208{,}3 \approx 4{,}375 \times 10^{7}$ N·mm².
+- [3] Cas 1 du formulaire, flèche au bout :
+
+  $$f = \frac{F\,L^3}{3\,E\,I} = \frac{20 \times 10^{6}}{3 \times 4{,}375 \times 10^{7}} \approx 0{,}152 \text{ mm}$$
+
+- [4] Rotation au bout : $\theta = F\,L^2/(2\,E\,I) = 20 \times 10^{4}/(8{,}75 \times 10^{7}) \approx 2{,}29 \times 10^{-3}$ rad.
+- [4] La déformée $y(x) = F\,x^2\,(x - 3\,L)/(6\,E\,I)$ est une fonction de degré 3, nulle avec une tangente horizontale à l'encastrement.
+- [1] Résultat :
+
+  $$k = \frac{F}{f} = \frac{3\,E\,I}{L^3} \approx 131{,}25 \text{ N/mm}$$
+
+::::
+
+**Conclusion.** $I_{Gz} \approx 208{,}3$ mm⁴ ; la lame fléchit de 0,152 mm et tourne de $2{,}29 \times 10^{-3}$ rad au bout ; sa raideur vaut environ 131,25 N/mm.
+
+:::
+
+```python run
+YOUNG = 210_000.0   # MPa
+WIDTH = 20.0        # mm
+THICKNESS = 5.0     # mm, bent height
+LENGTH = 100.0      # mm
+FORCE = 20.0        # N
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+inertia = WIDTH * THICKNESS ** 3 / 12
+ei = YOUNG * inertia
+deflection = FORCE * LENGTH ** 3 / (3 * ei)
+rotation = FORCE * LENGTH ** 2 / (2 * ei)
+print(f"I_Gz = {fr(inertia, 1)} mm⁴")
+print(f"f = {fr(deflection, 3)} mm, rotation = {fr(rotation * 1000, 2)} × 10⁻³ rad")
+print(f"k = {fr(FORCE / deflection, 2)} N/mm")
+for x in (25.0, 50.0, 75.0, 100.0):
+    y = FORCE * x ** 2 * (x - 3 * LENGTH) / (6 * ei)
+    print(f"x = {fr(x)} mm : y = {fr(y, 4)} mm")
+```
+
+![Exercice 1 : graphe exact de la déformée y(x) = F x² (x − 3L) / (6 E I) de la lame de butée 20 × 5 mm, L = 100 mm, F = 20 N, pour x de 0 à 100 mm ; tangente horizontale à l'encastrement, y = −0,0476 mm à mi-longueur et −0,152 mm au bout ; échelle verticale très exagérée](img/def-lame.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La lame part à l'horizontale de l'encastrement et descend de plus en plus vite : $-0{,}0476$ mm à mi-longueur, $-0{,}152$ mm au bout.
+- **Point orange.** La flèche au bout, 0,152 mm, vaut 3,2 fois celle du milieu : la courbe est de degré 3.
+- **Interprétation.** Une butée doit être raide : avec 131 N/mm, un appui de 20 N ne la fait reculer que de 0,15 mm.
+
+## Exercice 2 — Poutre sur deux appuis sous charge uniforme
+
+**Difficulté : 2/5**
 
 Une passerelle d'atelier repose sur une articulation en $A$ ($x = 0$) et un appui simple en $B$ ($x = L = 4$ m). La poutre est un IPE 180 ($E\,I = 2{,}766 \times 10^{12}$ N·mm²) ; elle porte une charge uniforme $q = 3$ kN/m, soit 3 N/mm, vers le bas.
 
@@ -466,7 +546,9 @@ print(f"rotation en A = {slope_a * 1000:.2f} x 10^-3 rad")
 - **Tirets.** La tangente en $A$ a la pente $y'(0) = -2{,}89 \times 10^{-3}$ : l'appui laisse la section tourner.
 - **Interprétation.** $L/f = 4\,000/3{,}62 \approx 1\,106$ : la passerelle est très raide pour cette charge.
 
-## Exercice 2 — Superposition : palan et poids propre du bras
+## Exercice 3 — Superposition : palan et poids propre du bras
+
+**Difficulté : 3/5**
 
 On reprend le bras de la potence (IPE 180, $L = 2$ m, $E\,I = 2{,}766 \times 10^{12}$ N·mm²). On tient compte maintenant de son **poids propre** : le catalogue STAD donne une masse linéique de 18,8 kg/m.
 
@@ -557,17 +639,192 @@ print(f"part du poids propre = {100 * f_weight / f_hook:.1f} %")
 - **Courbe orange en tirets.** Le palan seul : $-4{,}73$ mm au bout.
 - **Courbe verte.** Le poids propre seul, presque confondue avec l'axe ; le zoom montre $-0{,}133$ mm au bout.
 - **Courbe bleue.** La somme, point par point : $-4{,}86$ mm au bout.
-- **Interprétation.** Pour ce bras, le poids propre est négligeable devant la charge ; sur une longue poutre légèrement chargée, ce n'est plus vrai (exercice 3).
+- **Interprétation.** Pour ce bras, le poids propre est négligeable devant la charge ; sur une longue poutre légèrement chargée, ce n'est plus vrai (exercice 6).
 
-## Exercice 3 — Rigidité de la poutre du pont roulant (exercice pivot : rigidité du pont roulant)
+## Exercice 4 — Le palan arrêté au milieu du bras
 
-On reprend l'exercice pivot du cours sur les [contraintes normales](contraintes-flexion.md), avec les mêmes données. La poutre d'un pont roulant d'atelier a une portée $L = 6$ m entre les galets qui roulent sur les deux chemins de roulement : on la modélise, comme dans ce cours, par une poutre articulée en $A$ et en appui simple en $B$.
+**Difficulté : 3/5**
+
+**Énoncé.** On reprend le bras de la potence (IPE 180, $L = 2$ m, $E\,I = 2{,}766 \times 10^{12}$ N·mm²), encastré en $A$ ($x = 0$). Cette fois, le palan est arrêté au milieu du bras, en $C$ ($x = a = 1$ m), avec la même charge $F = 4\,905$ N. On néglige le poids propre.
+
+1. Calculer la flèche et la rotation en $C$ avec le cas 1 du formulaire, appliqué à la console $AC$.
+2. Que vaut $M_{fz}$ entre $C$ et le bout $B$ ? Quelle est la forme de la déformée sur $[a\,;\,L]$ ?
+3. En déduire la flèche au bout $B$ et la comparer à celle du palan placé au bout.
+
+**Solution**
+
+1. **En $C$.** $f_C = F\,a^3/(3\,E\,I) \approx 0{,}591$ mm et $\theta_C = F\,a^2/(2\,E\,I) \approx 8{,}87 \times 10^{-4}$ rad.
+2. **Entre $C$ et $B$.** Aucune charge sur $CB$ : $M_{fz} = 0$, donc $y'' = 0$ et la déformée y est un segment de droite, tangent à la courbe en $C$.
+3. **Au bout.** $f_B = f_C + \theta_C\,(L - a) \approx 0{,}591 + 0{,}887 = 1{,}478$ mm, soit 5/16 des 4,73 mm du palan placé au bout.
+
+::: demonstration
+
+**Données.** $E\,I = 2{,}766 \times 10^{12}$ N·mm² ; $F = 4\,905$ N en $x = a = 1\,000$ mm ; $L = 2\,000$ mm ; encastrement en $x = 0$.
+
+**On cherche.** $f_C$, $\theta_C$, la forme de $y$ sur $[a\,;\,L]$ et $f_B$.
+
+**Raisonnement.** Démonstration directe : sur $[0\,;\,a]$, la console $AC$ est dans le cas 1 ; sur $[a\,;\,L]$, le moment est nul et la déformée prolonge la tangente en $C$.
+
+:::: calcul Flèche au bout quand la charge est au milieu
+- [3] Sur $[0\,;\,a]$, par la droite, seule $F$ agit : $M_{fz}(x) = -F\,(a - x)$. C'est le cas 1 avec la longueur $a$ :
+
+  $$f_C = \frac{F\,a^3}{3\,E\,I} = \frac{4\,905 \times 10^{9}}{3 \times 2{,}766 \times 10^{12}} \approx 0{,}591 \text{ mm}$$
+
+- [4] Rotation en $C$ : $\theta_C = F\,a^2/(2\,E\,I) = 4\,905 \times 10^{6}/(5{,}532 \times 10^{12}) \approx 8{,}87 \times 10^{-4}$ rad.
+- [4] Sur $]a\,;\,L]$, la partie à droite de la coupure ne porte rien : $M_{fz} = 0$, donc $E\,I\,y'' = 0$ ; la fonction $y$ est affine, de pente constante $y'(a) = -\theta_C$.
+- [4] La déformée est continue et dérivable en $C$ : la droite part de $y(a) = -f_C$ avec la pente $-\theta_C$.
+- [3] Au bout, à la distance $L - a$ de $C$ :
+
+  $$f_B = f_C + \theta_C\,(L - a) = \frac{F\,a^3}{3\,E\,I} + \frac{F\,a^2\,(L - a)}{2\,E\,I}$$
+
+- [4] Avec $a = L/2$ : $f_B = F\,L^3/(24\,E\,I) + F\,L^3/(16\,E\,I) = 5\,F\,L^3/(48\,E\,I)$, soit $5/16$ de $F\,L^3/(3\,E\,I)$.
+- [1] Résultat :
+
+  $$f_B \approx 0{,}591 + 8{,}87 \times 10^{-4} \times 1\,000 \approx 1{,}478 \text{ mm}$$
+
+::::
+
+**Conclusion.** $f_C \approx 0{,}591$ mm et $\theta_C \approx 8{,}87 \times 10^{-4}$ rad ; la déformée est droite entre $C$ et $B$ ; $f_B \approx 1{,}478$ mm, soit 5/16 de la flèche du palan placé au bout (4,73 mm).
+
+:::
+
+```python run
+EI = 2.766e12      # N·mm², IPE 180
+FORCE = 4905.0     # N
+LOAD_X = 1000.0    # mm, hoist position a
+LENGTH = 2000.0    # mm
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+def deflection(x):
+    """y(x) for a load F at x = a on a cantilever, mm."""
+    if x <= LOAD_X:
+        return FORCE * x ** 2 * (x - 3 * LOAD_X) / (6 * EI)
+    f_c = FORCE * LOAD_X ** 3 / (3 * EI)
+    slope_c = FORCE * LOAD_X ** 2 / (2 * EI)
+    return -f_c - slope_c * (x - LOAD_X)
+
+
+f_c = FORCE * LOAD_X ** 3 / (3 * EI)
+theta_c = FORCE * LOAD_X ** 2 / (2 * EI)
+f_end = -deflection(LENGTH)
+f_tip_load = FORCE * LENGTH ** 3 / (3 * EI)
+print(f"f_C = {fr(f_c, 3)} mm, theta_C = {fr(theta_c * 1e4, 2)} × 10⁻⁴ rad")
+print(f"f_B = {fr(f_end, 3)} mm")
+print(f"palan au bout : {fr(f_tip_load, 2)} mm, rapport = {fr(f_end / f_tip_load, 4)}")
+```
+
+![Exercice 4 : graphes exacts de la déformée du bras de la potence (IPE 180, L = 2 m, F = 4 905 N) ; palan au milieu (bleu) : cubique jusqu'à −0,591 mm en C (x = 1 m), puis droite jusqu'à −1,478 mm au bout ; palan au bout (tirets orange) : −4,73 mm au bout ; échelle verticale exagérée](img/def-palan-milieu.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Jusqu'en $C$, la déformée est une cubique ; au-delà, c'est la tangente en $C$, un segment droit jusqu'à $-1{,}478$ mm.
+- **Tirets orange.** Avec le palan au bout, la flèche vaut 4,73 mm : 3,2 fois plus.
+- **Interprétation.** On n'additionne pas $f_C$ et une flèche « au bout » d'un autre cas : la partie non chargée suit la pente en $C$, ce qui ajoute $\theta_C\,(L - a)$.
+
+## Exercice 5 — Le chariot décentré : où la poutre fléchit-elle le plus ?
+
+**Difficulté : 4/5**
+
+**Énoncé.** La poutre du pont roulant, en IPE 220 ($E\,I = 210\,000 \times 2\,772 \times 10^{4} \approx 5{,}821 \times 10^{12}$ N·mm²), a une portée $L = 6$ m entre l'articulation $A$ ($x = 0$) et l'appui simple $B$. Le chariot s'arrête en $C$, à $a = 4$ m de $A$ et $b = 2$ m de $B$, avec $F = 10$ kN. On néglige ici la charge répartie.
+
+1. Écrire $M_{fz}(x)$ sur $[0\,;\,a]$ et sur $[a\,;\,L]$.
+2. Intégrer l'équation de la déformée sur les deux zones et montrer que, sur $[0\,;\,a]$ : $y(x) = -F\,b\,x\,(L^2 - b^2 - x^2)/(6\,L\,E\,I)$.
+3. Trouver l'abscisse $x_m$ de la flèche maximale et la flèche $f_{\max}$ ; comparer à la flèche au milieu et à celle du chariot centré.
+
+**Solution**
+
+1. **Moment.** $Y_A = F\,b/L$ ; sur $[0\,;\,a]$, $M_{fz} = F\,b\,x/L$ ; sur $[a\,;\,L]$, $M_{fz} = F\,b\,x/L - F\,(x - a)$.
+2. **Déformée.** Deux intégrations par zone, raccord de $y$ et de $y'$ en $C$, puis $y(0) = y(L) = 0$ : on obtient la formule demandée.
+3. **Maximum.** $y'(x_m) = 0$ donne $x_m = \sqrt{(L^2 - b^2)/3} \approx 3{,}266$ m, du côté de la plus grande longueur. $f_{\max} \approx 6{,}65$ mm, contre 6,59 mm au milieu (écart de 1 %) et 7,73 mm pour le chariot centré.
+
+::: demonstration
+
+**Données.** $L = 6\,000$ mm ; $a = 4\,000$ mm ; $b = 2\,000$ mm ; $F = 10\,000$ N ; $E\,I \approx 5{,}821 \times 10^{12}$ N·mm².
+
+**On cherche.** $M_{fz}$ par zone, la fonction $y(x)$ sur $[0\,;\,a]$, $x_m$, $f_{\max}$ et la flèche au milieu.
+
+**Raisonnement.** Démonstration directe : double intégration sur chaque zone ; la continuité de $y$ et de $y'$ en $C$ égale les constantes des deux zones, puis les appuis fixent celles qui restent.
+
+:::: calcul Déformée sous une charge décentrée
+- [3] Zone 1, $0 \le x \le a$ : $E\,I\,y_1'' = F\,b\,x/L$. Zone 2 : le terme $-F\,(x - a)$ s'ajoute. On intègre deux fois :
+
+  $$E\,I\,y_2(x) = \frac{F\,b\,x^3}{6\,L} - \frac{F\,(x - a)^3}{6} + C_1\,x + C_2$$
+
+- [4] Le terme en $(x - a)$ et sa dérivée sont nuls en $x = a$ : $y$ et $y'$ se raccordent en $C$ avec les **mêmes** constantes $C_1$ et $C_2$ dans les deux zones.
+- [4] $y(0) = 0$ donne $C_2 = 0$. $y(L) = 0$, avec $L - a = b$, donne $F\,b\,L^2/6 - F\,b^3/6 + C_1\,L = 0$, d'où $C_1 = -F\,b\,(L^2 - b^2)/(6\,L)$.
+- [3] Sur $[0\,;\,a]$, on met $F\,b\,x/(6\,L)$ en facteur :
+
+  $$y(x) = -\frac{F\,b\,x\,(L^2 - b^2 - x^2)}{6\,L\,E\,I}$$
+
+- [4] La dérivée de la fonction $x \mapsto x\,(L^2 - b^2 - x^2)$ vaut $L^2 - b^2 - 3\,x^2$ : elle s'annule en $x_m = \sqrt{(L^2 - b^2)/3} = \sqrt{32 \times 10^{6}/3} \approx 3\,266$ mm, qui est bien dans $[0\,;\,a]$.
+- [4] En $x_m$, $L^2 - b^2 - x_m^2 = 2\,(L^2 - b^2)/3$ ; on remplace et on simplifie : $f_{\max} = F\,b\,(L^2 - b^2)^{3/2}/(9\sqrt{3}\,L\,E\,I)$.
+- [4] Au milieu, $x = L/2$ : $f(L/2) = F\,b\,(3\,L^2 - 4\,b^2)/(48\,E\,I) \approx 6{,}59$ mm. Chariot centré : $F\,L^3/(48\,E\,I) \approx 7{,}73$ mm.
+- [1] Résultat :
+
+  $$f_{\max} = \frac{10\,000 \times 2\,000 \times (32 \times 10^{6})^{3/2}}{9\sqrt{3} \times 6\,000 \times 5{,}821 \times 10^{12}} \approx 6{,}65 \text{ mm}$$
+
+::::
+
+**Conclusion.** Sur $[0\,;\,a]$, $y(x) = -F\,b\,x\,(L^2 - b^2 - x^2)/(6\,L\,E\,I)$ ; la flèche maximale, $f_{\max} \approx 6{,}65$ mm, est en $x_m \approx 3{,}266$ m ; au milieu, 6,59 mm ; chariot centré, 7,73 mm.
+
+:::
+
+```python run
+import math
+
+EI = 210_000.0 * 2772e4   # N·mm², IPE 220
+SPAN = 6000.0             # mm
+FORCE = 10_000.0          # N
+POS_A = 4000.0            # mm, trolley from A
+POS_B = SPAN - POS_A      # mm, trolley from B
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+def deflection(x):
+    """Exact deflection for a point load at POS_A, mm (both zones)."""
+    left = FORCE * POS_B * x ** 3 / (6 * SPAN)
+    jump = FORCE * (x - POS_A) ** 3 / 6 if x > POS_A else 0.0
+    c1 = -FORCE * POS_B * (SPAN ** 2 - POS_B ** 2) / (6 * SPAN)
+    return (left - jump + c1 * x) / EI
+
+
+x_max = math.sqrt((SPAN ** 2 - POS_B ** 2) / 3)
+f_max = -deflection(x_max)
+f_mid = -deflection(SPAN / 2)
+f_centred = FORCE * SPAN ** 3 / (48 * EI)
+print(f"x_m = {fr(x_max)} mm, f max = {fr(f_max, 2)} mm")
+print(f"au milieu : {fr(f_mid, 2)} mm ({fr(100 * f_mid / f_max, 1)} % du maximum)")
+print(f"chariot centré : {fr(f_centred, 2)} mm")
+print(f"contrôle y(L) = {fr(deflection(SPAN) + 0.0, 6)} mm")
+```
+
+![Exercice 5 : graphe exact de la déformée de la poutre du pont roulant (IPE 220, L = 6 m) sous F = 10 kN en C (x = 4 m) ; minimum −6,65 mm en x ≈ 3,266 m, −6,59 mm au milieu (x = 3 m), −6,11 mm sous la charge ; en tirets, chariot centré : −7,73 mm au milieu ; échelle verticale exagérée](img/def-decentre.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La flèche maximale, 6,65 mm, n'est pas sous la charge ($x = 4$ m) mais en $x \approx 3{,}266$ m, du côté de la plus longue travée.
+- **Point violet.** Au milieu, 6,59 mm : 99 % du maximum. On peut vérifier la rigidité au milieu sans grande erreur.
+- **Tirets orange.** Chariot centré : 7,73 mm, le cas le plus défavorable.
+- **Interprétation.** Pour une seule charge entre deux appuis, $x_m$ reste toujours entre $0{,}5\,L$ et $0{,}577\,L$ : la flèche maximale reste proche du milieu.
+
+## Exercice 6 — Rigidité de la poutre du pont roulant
+
+**Difficulté : 4/5**
+
+On reprend l'exercice 6 du cours sur les [contraintes normales](contraintes-flexion.md), avec les mêmes données. La poutre d'un pont roulant d'atelier a une portée $L = 6$ m entre les galets qui roulent sur les deux chemins de roulement : on la modélise, comme dans ce cours, par une poutre articulée en $A$ et en appui simple en $B$.
 
 Le chariot et son palan exercent $P = 10$ kN au milieu ; la charge répartie $q = 0{,}5$ kN/m représente le poids propre et les équipements. En acier S235 avec $s = 1{,}5$, le cours sur les contraintes normales a retenu un **IPE 180** en résistance : $\sigma_{\max} \approx 117{,}9$ MPa $\le R_{pe} \approx 156{,}7$ MPa.
 
 Pour la rigidité, le bureau d'études choisit la flèche limite $f_{\lim} = L/500$, valeur courante pour un pont roulant mais qui n'est pas une règle de ce cours.
 
-![Montage de l'exercice pivot à l'échelle : poutre du pont roulant de 6 m entre les galets A et B qui roulent sur les rails, chariot et palan au milieu exerçant P = 10 kN, charge répartie q = 0,5 kN/m sur toute la poutre, poutre dessinée en IPE 180](img/def-montage-ex3.svg)
+![Montage de l'exercice 6 à l'échelle : poutre du pont roulant de 6 m entre les galets A et B qui roulent sur les rails, chariot et palan au milieu exerçant P = 10 kN, charge répartie q = 0,5 kN/m sur toute la poutre, poutre dessinée en IPE 180](img/def-montage-ex3.svg)
 
 1. Calculer la flèche au milieu avec l'IPE 180 ($I = 1\,317$ cm⁴) et la comparer à $f_{\lim}$.
 2. Quel moment quadratique minimal faut-il pour respecter $f_{\lim}$ ?
@@ -597,7 +854,7 @@ $$f_{\lim} = \frac{L}{500} = \frac{6\,000}{500} = 12 \text{ mm}$$
 - [3] Cas 3, charge $P$ au milieu : le calcul du cas 3 (section « Les quatre cas usuels ») donne $E\,I\,y_P(x) = P\,x^3/12 - P\,L^2\,x/16$ ; on met $-P\,x/48$ en facteur : $y_P(x) = -P\,x\,(3\,L^2 - 4\,x^2)/(48\,E\,I)$ sur $[0\,;\,L/2]$.
 - [4] Au milieu, $x = L/2$ : $3\,L^2 - 4\,(L/2)^2 = 3\,L^2 - L^2 = 2\,L^2$.
 - [4] On multiplie par $x = L/2$ : $P \times L/2 \times 2\,L^2 = P\,L^3$, donc $y_P(L/2) = -P\,L^3/(48\,E\,I)$.
-- [3] Cas 4, charge répartie : l'exercice 1 donne $y_q(L/2) = -5\,q\,L^4/(384\,E\,I)$.
+- [3] Cas 4, charge répartie : l'exercice 2 donne $y_q(L/2) = -5\,q\,L^4/(384\,E\,I)$.
 - [4] Les deux flèches maximales sont au même point, le milieu : le principe de superposition permet de les additionner.
 - [3] On met $1/(E\,I)$ en facteur :
 
@@ -668,6 +925,110 @@ print(f"avec L/250 = {F_LIMIT_LOOSE:.0f} mm, "
 
 **Décision : l'IPE 180, suffisant en résistance avec $s = 1{,}5$, ne respecte pas la limite $L/500$ choisie par le bureau d'études ; ce critère de rigidité, plus sévère, impose l'IPE 220. Pour un projet réel, la limite se lit dans la norme des chemins de roulement, NF EN 1993-6, et son annexe nationale.**
 
+## Exercice 7 — La barre d'alésage en porte-à-faux (exercice pivot : flèche d'outil et tolérance H7)
+
+**Difficulté : 5/5**
+
+**Énoncé.** On alèse sur tour un trou Ø 50 H7 de 120 mm de profondeur. La barre d'alésage, en acier ($E = 210\,000$ MPa), est un rond plein de diamètre $d$, serré dans la tourelle : elle travaille en console de longueur $L = 120$ mm. L'effort de coupe radial vaut $F = 200$ N au bout, là où se trouve la plaquette.
+
+Quand la barre fléchit de $f$, l'outil recule de $f$ et le diamètre usiné diminue de $2\,f$. Le bureau des méthodes accorde à ce défaut la moitié de la tolérance : $2\,f \leq T/2$.
+
+![Exercice 7 : 1. barre d'alésage en porte-à-faux, serrée dans la tourelle, longueur L = 120 mm dans l'alésage Ø 50 H7, effort radial F = 200 N sur la plaquette au bout ; 2. le recul f de l'outil réduit le diamètre de 2 f](img/def-alesage.svg)
+
+**Rappel.** [Cotes limites et tolérances](../../mathematiques/fil-7-dimensionnel/tolerances-cotes-limites.md) : pour un alésage Ø 50 H7, la norme ISO 286 donne $es = +0{,}025$ mm et $ei = 0$ ; la tolérance vaut $T = es - ei = 25$ µm.
+
+**Rappel.** [Moments quadratiques](moments-quadratiques.md) : un disque de diamètre $d$ a pour moment quadratique $I_{Gz} = \pi\,d^4/64$.
+
+1. Traduire la condition de l'atelier en flèche limite $f_{\lim}$.
+2. Calculer la flèche d'une barre de Ø 32 mm. Convient-elle ?
+3. Exprimer la flèche en fonction de $d$, puis le diamètre minimal.
+4. Choisir la barre parmi Ø 32, Ø 36 et Ø 40 mm ; la barre doit laisser au moins 5 mm de jeu par côté pour les copeaux.
+
+**Solution**
+
+1. **Flèche limite.** $2\,f \leq 25/2$ µm, soit $f_{\lim} = T/4 = 6{,}25$ µm.
+2. **Ø 32.** $I = \pi \times 32^4/64 \approx 51\,472$ mm⁴ et $f = F\,L^3/(3\,E\,I) \approx 10{,}66$ µm $> 6{,}25$ µm : refusée.
+3. **Fonction.** $f(d) = 64\,F\,L^3/(3\,\pi\,E\,d^4)$ ; $f(d) \leq f_{\lim}$ donne $d \geq 36{,}6$ mm.
+4. **Choix.** Ø 36 est trop juste (6,65 µm) ; Ø 40 donne $f \approx 4{,}37$ µm et laisse 5 mm de jeu par côté dans le Ø 50 : on la retient.
+
+**Décision : on alèse avec la barre de Ø 40 mm ; son recul, 4,37 µm, enlève 8,7 µm au diamètre, soit 35 % des 25 µm de la tolérance H7.**
+
+::: demonstration
+
+**Données.** $L = 120$ mm ; $F = 200$ N ; $E = 210\,000$ MPa ; $T = 25$ µm $= 0{,}025$ mm ; diamètres possibles 32, 36 et 40 mm.
+
+**On cherche.** $f_{\lim}$, la flèche de chaque barre, la fonction $f(d)$ et le diamètre minimal.
+
+**Raisonnement.** Démonstration directe : la tolérance fixe la flèche limite ; le cas 1 du formulaire et le moment quadratique du disque donnent $f(d)$ ; on isole $d$.
+
+:::: calcul Diamètre minimal de la barre d'alésage
+- [3] Le diamètre perd $2\,f$ ; la condition $2\,f \leq T/2$ s'écrit :
+
+  $$f_{\lim} = \frac{T}{4} = \frac{0{,}025}{4} = 0{,}006\,25 \text{ mm}$$
+
+- [4] Ø 32 : $I = \pi \times 32^4/64 \approx 51\,472$ mm⁴ et $E\,I \approx 1{,}081 \times 10^{10}$ N·mm².
+- [4] Cas 1 du formulaire : $f = F\,L^3/(3\,E\,I) = 200 \times 1{,}728 \times 10^{6}/(3{,}243 \times 10^{10}) \approx 0{,}010\,66$ mm, soit 10,66 µm.
+- [3] On remplace $I$ par $\pi\,d^4/64$ ; la flèche devient une fonction de $d$ :
+
+  $$f(d) = \frac{64\,F\,L^3}{3\,\pi\,E\,d^4}$$
+
+- [4] La fonction décroît comme $1/d^4$ : 10 % de diamètre en plus réduisent la flèche d'environ 32 %.
+- [4] $f(d) \leq f_{\lim}$ s'isole en $d^4 \geq 64\,F\,L^3/(3\,\pi\,E\,f_{\lim}) = 4{,}32 \times 10^{10}/12\,370 \approx 3{,}49 \times 10^{6}$ mm⁴.
+- [2] D'où $d \geq 36{,}6$ mm.
+- [4] Ø 40 : $I \approx 125\,664$ mm⁴ et $f = 3{,}456 \times 10^{8}/(7{,}917 \times 10^{10}) \approx 0{,}004\,37$ mm ; jeu par côté $(50 - 40)/2 = 5$ mm.
+- [1] Résultat :
+
+  $$d_{\min} = \sqrt[4]{\frac{64\,F\,L^3}{3\,\pi\,E\,f_{\lim}}} \approx 36{,}6 \text{ mm} \qquad f(40) \approx 4{,}37 \text{ µm}$$
+
+::::
+
+**Conclusion.** $f_{\lim} = 6{,}25$ µm ; la barre de Ø 32 fléchit de 10,66 µm et ne convient pas ; il faut $d \geq 36{,}6$ mm ; la barre de Ø 40 fléchit de 4,37 µm et convient.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210_000.0      # MPa
+OVERHANG = 120.0       # mm
+FORCE = 200.0          # N, radial cutting force
+TOLERANCE = 0.025      # mm, Ø 50 H7
+BORE = 50.0            # mm
+MIN_CLEARANCE = 5.0    # mm per side, chip room
+BARS = (32, 36, 40)    # mm
+UM_PER_MM = 1000
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+def deflection(d):
+    inertia = math.pi * d ** 4 / 64
+    return FORCE * OVERHANG ** 3 / (3 * YOUNG * inertia)
+
+
+f_lim = TOLERANCE / 4
+d_min = (64 * FORCE * OVERHANG ** 3 / (3 * math.pi * YOUNG * f_lim)) ** 0.25
+print(f"f lim = {fr(f_lim * UM_PER_MM, 2)} µm, d mini = {fr(d_min, 1)} mm")
+for d in BARS:
+    f = deflection(d)
+    clearance = (BORE - d) / 2
+    ok = f <= f_lim and clearance >= MIN_CLEARANCE
+    print(f"Ø {d} : f = {fr(f * UM_PER_MM, 2)} µm, jeu = {fr(clearance, 1)} mm, "
+          f"{'convient' if ok else 'refusée'}")
+print(f"perte de diamètre avec Ø 40 = {fr(2 * deflection(40) * UM_PER_MM, 1)} µm")
+```
+
+![Exercice 7 : graphe exact de la flèche f(d) = 64 F L³ / (3 π E d⁴) de la barre d'alésage, en µm, pour d de 28 à 44 mm (F = 200 N, L = 120 mm) ; droite rouge f_lim = 6,25 µm, coupée en d ≈ 36,6 mm ; Ø 32 : 10,66 µm (refusée), Ø 36 : 6,65 µm (refusée), Ø 40 : 4,37 µm (retenue)](img/def-alesage-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La flèche chute vite quand le diamètre augmente : de 10,66 µm pour Ø 32 à 4,37 µm pour Ø 40.
+- **Droite rouge.** La limite de 6,25 µm coupe la courbe en $d \approx 36{,}6$ mm.
+- **Points orange.** Ø 36 est juste au-dessus de la limite (6,65 µm) ; Ø 40 passe avec de la marge.
+- **Interprétation.** Le diamètre de la barre est le premier levier : la flèche varie comme $1/d^4$ et comme $L^3$. On sort la barre le moins possible de la tourelle.
+
 # Ce qu'il faut retenir
 
 - La courbure d'un tronçon est proportionnelle au moment fléchissant :
@@ -694,12 +1055,16 @@ print(f"avec L/250 = {F_LIMIT_LOOSE:.0f} mm, "
 |---|---|---|
 | Relier moment et courbure | $1/\rho = M_{fz}/(E\,I_{Gz})$ | Les formules |
 | Écrire l'équation de la déformée | $E\,I_{Gz}\,y'' = M_{fz}$ | Les formules |
-| Trouver $y(x)$ | deux intégrations, conditions aux limites | Exemple travaillé, exercice 1 |
+| Trouver $y(x)$ | deux intégrations, conditions aux limites | Exemple travaillé, exercices 2 et 5 |
 | Fixer les constantes | encastrement $y = y' = 0$ ; appui $y = 0$ ; symétrie $y' = 0$ | Les formules |
 | Flèche d'un cas courant | formulaire des quatre cas usuels | Les formules |
-| Cumuler plusieurs charges | superposition, au même point | Exercice 2 |
-| Vérifier la rigidité | $f \le f_{\lim}$, par exemple $L/500$ | Exercice 3 |
-| Choisir un profilé en rigidité | $I_{\min}$, puis catalogue | Exercice 3 |
+| Cumuler plusieurs charges | superposition, au même point | Exercice 3 |
+| Vérifier la rigidité | $f \le f_{\lim}$, par exemple $L/500$ | Exercices 6 et 7 |
+| Choisir un profilé en rigidité | $I_{\min}$, puis catalogue | Exercice 6 |
+| Raideur d'une console | $k = F/f = 3\,E\,I/L^3$ | Exercice 1 |
+| Flèche au bout, charge en $x = a$ | $f_B = f_C + \theta_C\,(L - a)$ | Exercice 4 |
+| Flèche maximale, charge décentrée | $y' = 0$ en $x_m = \sqrt{(L^2 - b^2)/3}$ | Exercice 5 |
+| Lier flèche d'outil et tolérance | $2\,f \le T/2$, puis $d_{\min}$ | Exercice 7 |
 
 # Ressources et liens
 

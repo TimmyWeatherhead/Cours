@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : 1. poutre de 4 m sur deux appuis, faite de deux madriers 75 × 150 superposés et boulonnés, charge q = 5 kN/m ; boulons plus serrés près des appuis ; 2. sans boulons, chaque madrier fléchit seul et les faces de contact glissent ; 3. section 75 × 300, plan de contact sur l&#x27;axe neutre</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : deux madriers boulonnés</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="66.0" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">1. poutre de 4 m, q = 5 kN/m</text>
+<line x1="80.0" y1="110.0" x2="550.0" y2="110.0" stroke="#ea580c" stroke-width="2"/>
+<line x1="90.0" y1="110.0" x2="90.0" y2="115.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="90.0,124.0 85.0,115.0 95.0,115.0" fill="#ea580c"/>
+<line x1="146.2" y1="110.0" x2="146.2" y2="115.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="146.2,124.0 141.2,115.0 151.2,115.0" fill="#ea580c"/>
+<line x1="202.5" y1="110.0" x2="202.5" y2="115.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="202.5,124.0 197.5,115.0 207.5,115.0" fill="#ea580c"/>
+<line x1="258.8" y1="110.0" x2="258.8" y2="115.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="258.8,124.0 253.8,115.0 263.8,115.0" fill="#ea580c"/>
+<line x1="315.0" y1="110.0" x2="315.0" y2="115.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="315.0,124.0 310.0,115.0 320.0,115.0" fill="#ea580c"/>
+<line x1="371.2" y1="110.0" x2="371.2" y2="115.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="371.2,124.0 366.2,115.0 376.2,115.0" fill="#ea580c"/>
+<line x1="427.5" y1="110.0" x2="427.5" y2="115.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="427.5,124.0 422.5,115.0 432.5,115.0" fill="#ea580c"/>
+<line x1="483.8" y1="110.0" x2="483.8" y2="115.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="483.8,124.0 478.8,115.0 488.8,115.0" fill="#ea580c"/>
+<line x1="540.0" y1="110.0" x2="540.0" y2="115.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="540.0,124.0 535.0,115.0 545.0,115.0" fill="#ea580c"/>
+<rect x="70.0" y="126.0" width="490.0" height="24.0" fill="#ea580c" fill-opacity="0.25" stroke="#ea580c" stroke-width="2"/>
+<rect x="70.0" y="150.0" width="490.0" height="24.0" fill="#ea580c" fill-opacity="0.25" stroke="#ea580c" stroke-width="2"/>
+<line x1="75.6" y1="122.0" x2="75.6" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="554.4" y1="122.0" x2="554.4" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="87.2" y1="122.0" x2="87.2" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="542.8" y1="122.0" x2="542.8" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="99.5" y1="122.0" x2="99.5" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="530.5" y1="122.0" x2="530.5" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="112.5" y1="122.0" x2="112.5" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="517.5" y1="122.0" x2="517.5" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="126.4" y1="122.0" x2="126.4" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="503.6" y1="122.0" x2="503.6" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="141.3" y1="122.0" x2="141.3" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="488.7" y1="122.0" x2="488.7" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="157.8" y1="122.0" x2="157.8" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="472.2" y1="122.0" x2="472.2" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="176.1" y1="122.0" x2="176.1" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="453.9" y1="122.0" x2="453.9" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="197.3" y1="122.0" x2="197.3" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="432.7" y1="122.0" x2="432.7" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="223.2" y1="122.0" x2="223.2" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="406.8" y1="122.0" x2="406.8" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="260.2" y1="122.0" x2="260.2" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="369.8" y1="122.0" x2="369.8" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="315.0" y1="122.0" x2="315.0" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="315.0" y1="122.0" x2="315.0" y2="178.0" stroke="#1f2937" stroke-width="2"/>
+<polygon points="74.0,174 62.0,192 86.0,192" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<line x1="58.0" y1="194" x2="90.0" y2="194" stroke="#1f2937" stroke-width="2"/>
+<polygon points="556.0,174 544.0,192 568.0,192" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="550.0" cy="196" r="3.5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="562.0" cy="196" r="3.5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<line x1="540.0" y1="201" x2="572.0" y2="201" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315.0" y="208.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">12 boulons par demi-portée, serrés près des appuis</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="270.0" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">2. sans boulons : les faces glissent</text>
+<path d="M 90 298 Q 240 322 390 298" fill="none" stroke="#ea580c" stroke-width="3"/>
+<path d="M 90 318 Q 240 342 390 318" fill="none" stroke="#ea580c" stroke-width="3"/>
+<path d="M 96 334 Q 240 358 384 334" fill="none" stroke="#ea580c" stroke-width="3"/>
+<line x1="114.0" y1="324.0" x2="103.0" y2="324.0" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="94.0,324.0 103.0,319.0 103.0,329.0" fill="#dc2626"/>
+<line x1="366.0" y1="324.0" x2="377.0" y2="324.0" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="386.0,324.0 377.0,319.0 377.0,329.0" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="380.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">glissement en bout, flèches rouges</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760.0" y="66.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">3. section</text>
+<rect x="722.5" y="165.0" width="37.5" height="75.0" fill="#ea580c" fill-opacity="0.3" stroke="#ea580c" stroke-width="2"/>
+<rect x="722.5" y="240.0" width="37.5" height="75.0" fill="#ea580c" fill-opacity="0.3" stroke="#ea580c" stroke-width="2"/>
+<line x1="670.0" y1="240.0" x2="810.0" y2="240.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="740.0" y="148.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">plan de contact = axe neutre</text>
+<line x1="700.0" y1="165.0" x2="700.0" y2="315.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="694.0" y="210.0" font-size="12" fill="#6b7280" text-anchor="end" font-weight="bold">300</text>
+<line x1="722.5" y1="332.0" x2="760.0" y2="332.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="741.2" y="350.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">75</text>
+</svg>

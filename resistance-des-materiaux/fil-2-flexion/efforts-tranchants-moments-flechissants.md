@@ -307,7 +307,7 @@ $$Y_A = 3 + 10 - 6{,}5 = 6{,}5 \text{ kN}$$
 
 > **Piège classique** : appliquer la résultante $q\,L$ de toute la charge répartie dans le calcul du torseur de cohésion. Pour la partie I, seule la charge entre $0$ et $x$ compte : $q\,x$, au milieu de $[0\,;\,x]$. Sinon, $M_{fz}(x)$ devient une droite au lieu d'une parabole, et $M_{fz}(0) \neq 0$ sur l'appui.
 
-> **Piège n°2** : chercher le moment maximal sous la plus grande force. Le maximum est là où $T_y$ **change de signe**. Sur la mezzanine de l'exercice 3, la force de 6 kN est en $x = 4$ m, mais le moment maximal est en $x = 2{,}4$ m, dans la charge répartie : 11,52 kN·m contre 8,4 kN·m sous la force.
+> **Piège n°2** : chercher le moment maximal sous la plus grande force. Le maximum est là où $T_y$ **change de signe**. Sur la mezzanine de l'exercice 6, la force de 6 kN est en $x = 4$ m, mais le moment maximal est en $x = 2{,}4$ m, dans la charge répartie : 11,52 kN·m contre 8,4 kN·m sous la force.
 
 > **Piège n°3** : se tromper de signe dans le saut de $T_y$. Avec la convention de ce cours, une force vers le bas fait **monter** le diagramme de $T_y$ de sa valeur ; une réaction vers le haut le fait descendre. Vérifiez qu'on revient à 0 au bout de la poutre : sinon une force est oubliée.
 
@@ -315,7 +315,76 @@ $$Y_A = 3 + 10 - 6{,}5 = 6{,}5 \text{ kN}$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le bras de la potence avec son poids propre
+## Exercice 1 — La console d'une étagère murale
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une console d'étagère, scellée dans le mur en $A$ ($x = 0$), dépasse de $L = 0{,}6$ m. Les cartons posés dessus donnent une charge répartie uniforme $q = 1\,500$ N/m vers le bas, sur toute sa longueur. On néglige son poids propre.
+
+1. Écrire $T_y(x)$ et $M_{fz}(x)$, en calculant par la droite.
+2. Calculer leurs valeurs à l'encastrement.
+3. Vérifier la relation $\mathrm{d}M_{fz}/\mathrm{d}x = -T_y$.
+
+**Solution**
+
+1. **Par la droite.** La partie II, de longueur $L - x$, porte $q\,(L - x)$ en son milieu : $T_y(x) = -q\,(L - x)$ et $M_{fz}(x) = -q\,(L - x)^2 / 2$.
+2. **Encastrement.** $T_y(0) = -900$ N et $M_{fz}(0) = -270$ N·m.
+3. **Vérification.** En dérivant, $\mathrm{d}M_{fz}/\mathrm{d}x = q\,(L - x) = -T_y$.
+
+::: demonstration
+
+**Données.** Console de $L = 0{,}6$ m, encastrée en $x = 0$ ; charge $q = 1\,500$ N/m vers le bas sur toute la longueur.
+
+**On cherche.** $T_y(x)$, $M_{fz}(x)$ et leurs valeurs en $x = 0$.
+
+**Raisonnement.** Démonstration directe : par la droite, le torseur de cohésion est égal aux actions sur II ; la charge de II est remplacée par sa résultante, au milieu de II.
+
+**Étape 1, la partie II.** Elle va de $x$ à $L$ ; sa charge a pour résultante $q\,(L - x)$ vers le bas, à la distance $(L - x)/2$ de $G$.
+
+:::: calcul Effort tranchant et moment par la droite
+- [3] Résultante des actions sur II, selon $\vec{y}$ :
+
+  $$T_y(x) = -q\,(L - x)$$
+
+- [4] Moment en $G$ : la résultante est à $(L - x)/2$ du côté $+\vec{x}$ et pointe vers $-\vec{y}$ ; avec $\vec{x} \wedge \vec{y} = \vec{z}$, il vaut $-q\,(L - x) \times (L - x)/2$.
+- [4] En $x = 0$ : $T_y = -1\,500 \times 0{,}6 = -900$ N et $M_{fz} = -1\,500 \times 0{,}36 / 2 = -270$ N·m.
+- [4] Dérivée de $-q\,(L - x)^2/2$ : $-q \times 2\,(L - x) \times (-1) / 2 = q\,(L - x)$, qui vaut bien $-T_y$.
+- [1] Résultat :
+
+  $$M_{fz}(x) = -\frac{q\,(L - x)^2}{2} \quad \text{et} \quad M_{fz}(0) = -270 \text{ N·m}$$
+
+::::
+
+**Conclusion.** $T_y$ croît en ligne droite de $-900$ N à 0 ; $M_{fz}$ remonte en parabole de $-270$ N·m à l'encastrement jusqu'à 0 au bout.
+
+:::
+
+```python run
+LINE_LOAD = 1500  # N/m, downwards
+LENGTH = 0.6  # m
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+for x in (0.0, 0.2, 0.4, 0.6):
+    shear = -LINE_LOAD * (LENGTH - x)
+    moment = -LINE_LOAD * (LENGTH - x) ** 2 / 2
+    print(f"x = {fr(x, 1)} m : Ty = {fr(shear + 0.0)} N, Mfz = {fr(moment + 0.0)} N·m")
+```
+
+![Exercice 1 : diagrammes exacts de la console d'étagère de 0,6 m sous q = 1 500 N/m ; Ty(x) = −1 500 (0,6 − x), de −900 N à 0 ; Mfz(x) = −750 (0,6 − x)², parabole de −270 N·m à l'encastrement à 0 au bout](img/dia-etagere.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** $T_y$ remonte régulièrement de $-900$ N à 0 : sa pente vaut $q = 1\,500$ N/m.
+- **Parabole orange.** $M_{fz}$ part de $-270$ N·m et arrive au bout avec une tangente horizontale, car $T_y = 0$ en $x = L$.
+- **Interprétation.** Toute la charge se cumule vers le mur : c'est le scellement qui reprend le moment de 270 N·m.
+
+## Exercice 2 — Le bras de la potence avec son poids propre
+
+**Difficulté : 2/5**
 
 Le bras de la potence est une console de $L = 2$ m, encastrée en $A$ ($x = 0$) sur le poteau. Le palan exerce $F = 4\,905$ N vers le bas en $B$ ($x = L$). Le bras est un IPE 180, de masse linéique 18,8 kg/m (catalogue de profilés ArcelorMittal), avec $g = 9{,}81$ m/s².
 
@@ -404,7 +473,9 @@ print(f"part du poids propre : {100 * share:.1f} %")
 - **Diagramme orange.** $M_{fz}$ est un arc de parabole, très proche de la droite grise sans poids propre.
 - **Interprétation.** La section la plus sollicitée reste l'encastrement ; le poids propre du bras ajoute 3,8 % au moment. Le cours sur les [contraintes normales en flexion](contraintes-flexion.md) en déduit $\sigma \approx 69{,}6$ MPa dans l'IPE 180, sous $R_{pe} \approx 78{,}3$ MPa.
 
-## Exercice 2 — La charge mobile du pont roulant
+## Exercice 3 — La charge mobile du pont roulant
+
+**Difficulté : 3/5**
 
 Le palan, $P = 10$ kN, roule le long de la poutre du pont roulant ($L = 6$ m, articulation en $A$, appui simple en $B$). On néglige ici le poids propre. Le palan est à la distance $a$ de $A$, avec $0 \le a \le L$.
 
@@ -497,7 +568,165 @@ print(f"maximum pour a = {best:.2f} m : {moment_under_load(best):.2f} kN·m")
 - **Point violet.** Pour $a = 2$ m, on lit 13,33 kN·m.
 - **Interprétation.** On dimensionne la poutre pour la position la plus défavorable, le milieu : 15 kN·m, plus 2,25 kN·m de poids propre.
 
-## Exercice 3 — La poutre de plancher de la mezzanine (exercice pivot : poutre de plancher de mezzanine d'atelier)
+## Exercice 4 — La planche de blindage sous une charge triangulaire
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une planche de blindage de tranchée, de portée $L = 3$ m, repose sur deux appuis : articulation en $A$ ($x = 0$), appui simple en $B$ ($x = 3$ m).
+
+La poussée de la terre la charge de façon **triangulaire** : nulle en $A$, elle croît en ligne droite jusqu'à $q_0 = 6$ kN/m en $B$. On dessine la planche à plat, la poussée lui étant perpendiculaire.
+
+1. Calculer la résultante de la charge, sa position, puis les réactions.
+2. Écrire $T_y(x)$ et $M_{fz}(x)$ par la gauche.
+3. Trouver la section la plus sollicitée et le moment maximal.
+
+**Solution**
+
+1. **Résultante.** L'aire du triangle vaut $q_0 L / 2 = 9$ kN, appliquée aux deux tiers depuis $A$, en $x = 2$ m. D'où $Y_B = 6$ kN et $Y_A = 3$ kN.
+2. **Par la gauche.** Sur $[0\,;\,x]$, la charge vaut $q_0 x^2 / (2L) = x^2$ kN, à $x/3$ de $G$ : $T_y(x) = x^2 - 3$ et $M_{fz}(x) = 3\,x - x^3/3$.
+3. **Maximum.** $T_y = 0$ en $x = \sqrt{3} \approx 1{,}732$ m ; $M_{\max} = 2\sqrt{3} \approx 3{,}464$ kN·m.
+
+::: demonstration
+
+**Données.** $L = 3$ m ; charge vers le bas $q(x) = q_0\,x / L$, avec $q_0 = 6$ kN/m ; articulation en $A$, appui simple en $B$.
+
+**On cherche.** $Y_A$, $Y_B$, $T_y(x)$, $M_{fz}(x)$ et le moment maximal.
+
+**Raisonnement.** Démonstration directe : la résultante d'une charge triangulaire est l'aire du triangle, appliquée à son centre de gravité ; on applique le PFS, puis la méthode par tronçons par la gauche.
+
+**Étape 1, les réactions.** Moments en $A$ : $3\,Y_B = 9 \times 2$, donc $Y_B = 6$ kN, et $Y_A = 9 - 6 = 3$ kN.
+
+**Étape 2, le tronçon.** Sur $[0\,;\,x]$, la charge est un petit triangle de hauteur $q_0\,x / L = 2\,x$ : sa résultante vaut $x \times 2\,x / 2 = x^2$ kN, à $2x/3$ de $A$, donc à $x/3$ de $G$.
+
+:::: calcul Effort tranchant, moment et maximum
+- [3] Par la gauche, opposé de la résultante des actions sur I :
+
+  $$T_y(x) = -(Y_A - x^2) = x^2 - 3$$
+
+- [4] Moment en $G$ des actions sur I : $-3\,x$ pour $Y_A$, $+x^2 \times x/3$ pour la charge ; on prend l'opposé : $M_{fz}(x) = 3\,x - x^3/3$.
+- [4] Contrôle : $\mathrm{d}M_{fz}/\mathrm{d}x = 3 - x^2 = -T_y$, et $\mathrm{d}T_y/\mathrm{d}x = 2\,x$, l'intensité de la charge.
+- [3] $T_y$ s'annule pour $x^2 = 3$, soit $x = \sqrt{3}$ :
+
+  $$M_{fz}(\sqrt{3}) = 3\sqrt{3} - \frac{3\sqrt{3}}{3} = 2\sqrt{3}$$
+
+- [1] Résultat :
+
+  $$M_{\max} = 2\sqrt{3} \approx 3{,}464 \text{ kN·m, en } x \approx 1{,}732 \text{ m}$$
+
+::::
+
+**Conclusion.** $Y_A = 3$ kN, $Y_B = 6$ kN ; le moment maximal, $2\sqrt{3} \approx 3{,}464$ kN·m, est en $x \approx 1{,}732$ m, décalé du milieu vers le côté le plus chargé.
+
+:::
+
+```python run
+from math import sqrt
+
+PEAK_LOAD = 6.0  # kN/m at B
+SPAN = 3.0  # m
+
+
+def fr(value, digits=3):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+resultant = PEAK_LOAD * SPAN / 2
+reaction_b = resultant * (2 * SPAN / 3) / SPAN
+reaction_a = resultant - reaction_b
+x_max = sqrt(2 * SPAN * reaction_a / PEAK_LOAD)  # Ty = q0 x² / (2L) − YA = 0
+moment_max = reaction_a * x_max - PEAK_LOAD * x_max**3 / (6 * SPAN)
+print(f"R = {fr(resultant, 0)} kN ; Y_A = {fr(reaction_a, 0)} kN ; Y_B = {fr(reaction_b, 0)} kN")
+print(f"Ty = 0 en x = {fr(x_max)} m ; M max = {fr(moment_max)} kN·m")
+```
+
+![Exercice 4 : diagrammes exacts de la planche de 3 m sous une charge triangulaire de 0 à 6 kN/m ; Ty(x) = x² − 3, de −3 à +6 kN, nul en x ≈ 1,732 m ; Mfz(x) = 3x − x³/3, maximum ≈ 3,464 kN·m en x ≈ 1,732 m](img/dia-triangle.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** $T_y$ est une parabole : sa pente, l'intensité de la charge, croît de 0 en $A$ à 6 kN/m en $B$.
+- **Courbe orange.** $M_{fz}$ est une cubique, maximale là où $T_y$ s'annule.
+- **Interprétation.** La section critique, à 1,732 m, n'est pas au milieu (1,5 m) : elle se décale vers le côté où la terre pousse le plus.
+
+## Exercice 5 — La patte soudée qui tire de travers : un couple ponctuel
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une poutre $AB$ de 4 m repose sur une articulation en $A$ ($x = 0$) et un appui à rouleau en $B$ ($x = 4$ m). En $C$ ($x = 1$ m), une patte soudée sur le dessus de la poutre porte, 0,3 m au-dessus de la ligne moyenne, un tendeur qui tire horizontalement avec $H = 10$ kN, vers $B$.
+
+1. Réduire l'action du tendeur au point $C$ de la ligne moyenne : force et couple.
+2. Calculer les réactions en $A$ et en $B$.
+3. Écrire $N$, $T_y$ et $M_{fz}$ sur les deux tronçons. Que se passe-t-il en $C$ ?
+
+**Solution**
+
+1. **Réduction.** En $C$ : la force $10\,\vec{x}$ kN et un couple $C_0 = -0{,}3 \times 10 = -3$ kN·m (sens horaire).
+2. **Réactions.** $X_A = -10$ kN ; moments en $A$ : $4\,Y_B - 3 = 0$, donc $Y_B = 0{,}75$ kN ; puis $Y_A = -0{,}75$ kN : l'appui $A$ retient la poutre vers le bas.
+3. **Tronçons.** Sur $[0\,;\,1[$ : $N = 10$ kN, $T_y = 0{,}75$ kN, $M_{fz} = -0{,}75\,x$. Sur $]1\,;\,4]$ : $N = 0$, $T_y = 0{,}75$ kN, $M_{fz} = 0{,}75\,(4 - x)$. En $C$, $M_{fz}$ **saute** de $-0{,}75$ à $+2{,}25$ kN·m : un saut de 3 kN·m, la valeur du couple.
+
+::: demonstration
+
+**Données.** $AB = 4$ m ; patte en $C$, $x = 1$ m ; tendeur $H = 10$ kN selon $+\vec{x}$, appliqué 0,3 m au-dessus de la ligne moyenne ; articulation en $A$, rouleau en $B$.
+
+**On cherche.** La réduction en $C$, les réactions, puis $N$, $T_y$, $M_{fz}$ par tronçon.
+
+**Raisonnement.** Démonstration directe : on transporte l'action du tendeur en $C$, on applique le PFS, puis la méthode par tronçons ; la relation $\mathrm{d}M_{fz}/\mathrm{d}x = -T_y$ sert de contrôle.
+
+**Étape 1, la réduction en C.** Le point d'application est $C + 0{,}3\,\vec{y}$ ; le moment en $C$ vaut $0{,}3\,\vec{y} \wedge 10\,\vec{x} = -3\,\vec{z}$, car $\vec{y} \wedge \vec{x} = -\vec{z}$.
+
+**Étape 2, les réactions.** Selon $\vec{x}$, seule l'articulation retient : $X_A = -10$ kN. Moments en $A$ : $4\,Y_B + (-3) = 0$, donc $Y_B = 0{,}75$ kN, et $Y_A = -Y_B = -0{,}75$ kN.
+
+**Étape 3, les tronçons.**
+
+:::: calcul Effort normal, effort tranchant et moment sur les deux tronçons
+- [3] Sur $[0\,;\,1[$, par la gauche, la partie I porte $X_A$ et $Y_A$. Opposés : $N = 10$ kN et $T_y = 0{,}75$ kN.
+- [4] Moment en $G$ de $Y_A$ : $-x\,\vec{x} \wedge (-0{,}75\,\vec{y}) = 0{,}75\,x\,\vec{z}$ ; opposé : $M_{fz} = -0{,}75\,x$.
+- [3] Sur $]1\,;\,4]$, par la droite, la partie II ne porte que $Y_B$ : $N = 0$, $T_y = 0{,}75$ kN et
+
+  $$M_{fz}(x) = 0{,}75\,(4 - x)$$
+
+- [4] En $x = 1$ : à gauche, $-0{,}75$ kN·m ; à droite, $0{,}75 \times 3 = 2{,}25$ kN·m. L'écart, 3 kN·m, est la valeur absolue du couple $C_0$.
+- [4] Contrôle : sur les deux tronçons, $\mathrm{d}M_{fz}/\mathrm{d}x = -0{,}75 = -T_y$.
+- [1] Résultat :
+
+  $$|M_{fz}|_{\max} = 2{,}25 \text{ kN·m, juste à droite de } C$$
+
+::::
+
+**Conclusion.** Le tendeur tend la poutre de $A$ à $C$ ($N = 10$ kN) et y crée un couple de 3 kN·m : le moment saute de $-0{,}75$ à $+2{,}25$ kN·m en $C$, où la poutre est la plus sollicitée.
+
+:::
+
+```python run
+PULL = 10.0  # kN, along +x
+LEVER = 0.3  # m above the neutral axis
+BRACKET_X = 1.0  # m
+SPAN = 4.0  # m
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+couple = -LEVER * PULL  # kN·m about z, at C
+reaction_b = -couple / SPAN
+reaction_a = -reaction_b
+print(f"C0 = {fr(couple)} kN·m ; X_A = {fr(-PULL)} kN ; Y_A = {fr(reaction_a)} kN ; Y_B = {fr(reaction_b)} kN")
+left = reaction_a * BRACKET_X
+right = reaction_b * (SPAN - BRACKET_X)
+print(f"en C : Mfz passe de {fr(left)} à {fr(right)} kN·m (saut de {fr(right - left)} kN·m)")
+```
+
+![Exercice 5 : poutre de 4 m, articulation en A, rouleau en B ; patte en C (x = 1 m) tirée horizontalement par H = 10 kN à 0,3 m au-dessus de la ligne moyenne, soit un couple de −3 kN·m en C ; Y_A = −0,75 kN, Y_B = 0,75 kN ; Mfz exact : −0,75 x jusqu'à −0,75 kN·m, saut à +2,25 kN·m en C, puis 0,75 (4 − x) jusqu'à 0](img/dia-patte.svg)
+
+**Sur le graphe.**
+
+- **En haut.** La poutre, la patte et le tendeur : l'effort horizontal décalé de 0,3 m vaut une force plus un couple.
+- **Diagramme orange.** Deux droites parallèles, de pente $-0{,}75$ kN·m/m, séparées en $C$ par une marche de 3 kN·m.
+- **Interprétation.** Un couple ponctuel fait sauter le moment, comme une force ponctuelle fait sauter l'effort tranchant.
+
+## Exercice 6 — La poutre de plancher de la mezzanine
+
+**Difficulté : 4/5**
 
 La mezzanine de l'atelier repose sur des poutres de $L = 5$ m : articulation en $A$ ($x = 0$), appui simple en $B$ ($x = 5$ m). Sur l'une d'elles, la zone de stockage donne une charge répartie uniforme $q = 4$ kN/m de $A$ à $C$ ($x = 3$ m). Le pied d'un rayonnage donne une force $P = 6$ kN vers le bas en $D$ ($x = 4$ m).
 
@@ -621,6 +850,107 @@ print(f"balayage : maximum en x = {best:.2f} m")
 
 **Décision : on choisira le profilé de la poutre de mezzanine pour $M_{\max} = 11{,}52$ kN·m en $x = 2{,}4$ m, avec la méthode du cours sur les [contraintes normales en flexion](contraintes-flexion.md), et on vérifiera le [cisaillement](cisaillement-flexion.md) près de l'appui $A$, où $|T_y| = 9{,}6$ kN.**
 
+## Exercice 7 — Le chariot à deux galets du pont roulant (exercice pivot : position la plus défavorable, puis moment de calcul)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Sur la poutre du pont roulant ($L = 6$ m, articulation en $A$, appui simple en $B$), le palan roule sur un chariot à **deux galets** distants de $e = 1$ m. Chargé, il pose $P_1 = P_2 = 5$ kN sur chaque galet. On néglige le poids propre. Le galet de gauche est à la distance $a$ de $A$, celui de droite à $a + 1$.
+
+Le bureau d'études hésite entre trois moments de calcul : 15 kN·m (les 10 kN en un seul point au milieu), 12,5 kN·m (le chariot centré) et le vrai maximum.
+
+![Exercice 7 : poutre de pont roulant de 6 m sur deux appuis ; chariot à deux galets de 5 kN distants de 1 m, galet de gauche à la distance a de A ; résultante de 10 kN au milieu du chariot](img/dia-chariot.svg)
+
+**Rappel.** [Polynômes du second degré](../../mathematiques/fil-1-linearite/polynomes-second-degre.md) : la fonction $f(a) = \alpha\,a^2 + \beta\,a + \gamma$, avec $\alpha < 0$, est maximale au sommet, en $a = -\beta / (2\alpha)$.
+
+**Rappel.** [Torseur de cohésion](../fil-1-bases/torseur-cohesion.md) : par la gauche, sur une poutre sur deux appuis chargée de forces ponctuelles, le moment sous la première charge vaut $M_{fz} = Y_A\,a$.
+
+1. Pourquoi le moment maximal est-il forcément sous l'un des deux galets ?
+2. Exprimer $Y_A$ en fonction de $a$, puis le moment $M_1(a)$ sous le galet de gauche.
+3. Trouver la position qui rend $M_1$ maximal et la valeur de ce maximum.
+4. Comparer aux deux autres valeurs et choisir le moment de calcul.
+
+**Solution**
+
+1. **Sous un galet.** Entre les galets et les appuis, il n'y a pas de charge : $M_{fz}$ y est affine par morceaux, donc maximal en un point de cassure, sous une charge.
+2. **Moment sous le galet de gauche.** Moments en $B$ : $6\,Y_A = 5\,(6 - a) + 5\,(5 - a)$, donc $Y_A = (55 - 10\,a)/6$ et $M_1(a) = a\,(55 - 10\,a)/6$.
+3. **Maximum.** $M_1(a) = (-10\,a^2 + 55\,a)/6$ a son sommet en $a = 55/20 = 2{,}75$ m, où $M_1 \approx 12{,}604$ kN·m. Par symétrie, le galet de droite donne le même maximum pour $a = 2{,}25$ m.
+4. **Comparaison.** 15 kN·m surestime de 19 % ; 12,5 kN·m sous-estime de 0,8 %.
+
+**Décision : on dimensionne la poutre pour $M_{\max} \approx 12{,}604$ kN·m, obtenu quand le galet de gauche est à 2,75 m de $A$, soit le milieu de la poutre à mi-chemin entre ce galet et la résultante. Le chariot centré (12,5 kN·m) ne suffit pas ; la charge unique au milieu (15 kN·m) surdimensionnerait la poutre.**
+
+::: demonstration
+
+**Données.** $L = 6$ m ; deux charges de 5 kN en $x = a$ et $x = a + 1$, avec $0 \le a \le 5$ ; articulation en $A$, appui simple en $B$.
+
+**On cherche.** $M_1(a)$, la position $a$ qui le rend maximal et la valeur maximale.
+
+**Raisonnement.** Démonstration directe : le PFS donne $Y_A(a)$ ; la méthode par tronçons donne le moment sous le galet ; on étudie ce polynôme du second degré.
+
+**Étape 1, la réaction en A.** Moments en $B$ des deux charges, de bras $6 - a$ et $5 - a$ :
+
+$$6\,Y_A = 5\,(6 - a) + 5\,(5 - a) = 55 - 10\,a$$
+
+Ainsi $Y_A = (55 - 10\,a)/6$, en kN.
+
+**Étape 2, le moment et son maximum.**
+
+:::: calcul Moment sous le galet de gauche et position la plus défavorable
+- [3] Par la gauche, en $x = a$, seule $Y_A$ agit sur la partie I :
+
+  $$M_1(a) = Y_A\,a = \frac{-10\,a^2 + 55\,a}{6}$$
+
+- [4] C'est un polynôme du second degré, avec $\alpha = -10/6 < 0$ : il a un maximum, au sommet.
+- [3] Sommet en $a = -\beta / (2\alpha) = 55 / 20 = 2{,}75$ m, puis on remplace :
+
+  $$M_1(2{,}75) = \frac{2{,}75 \times (55 - 27{,}5)}{6} = \frac{75{,}625}{6}$$
+
+- [4] $75{,}625 / 6 \approx 12{,}604$ ; et $2{,}75$ m est bien entre 0 et 5 m.
+- [4] Écarts : $15 / 12{,}604 \approx 1{,}19$ ; $12{,}5 / 12{,}604 \approx 0{,}992$.
+- [1] Résultat :
+
+  $$M_{\max} \approx 12{,}604 \text{ kN·m, pour } a = 2{,}75 \text{ m}$$
+
+::::
+
+**Conclusion.** Le moment maximal, ≈ 12,604 kN·m, apparaît sous le galet de gauche placé à 2,75 m de $A$ (ou sous celui de droite, chariot à 2,25 m) : c'est le moment de calcul de la poutre.
+
+:::
+
+```python run
+SPAN = 6.0  # m
+WHEEL_LOAD = 5.0  # kN per wheel
+WHEELBASE = 1.0  # m
+STEPS = 500
+
+
+def fr(value, digits=3):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def moment_under_left_wheel(a):
+    reaction_a = WHEEL_LOAD * ((SPAN - a) + (SPAN - a - WHEELBASE)) / SPAN
+    return reaction_a * a
+
+
+positions = [i * (SPAN - WHEELBASE) / STEPS for i in range(STEPS + 1)]
+best = max(positions, key=moment_under_left_wheel)
+worst_moment = moment_under_left_wheel(best)
+centred = moment_under_left_wheel((SPAN - WHEELBASE) / 2)
+single_load = 2 * WHEEL_LOAD * SPAN / 4
+print(f"maximum sous le galet de gauche : a = {fr(best, 2)} m, M = {fr(worst_moment)} kN·m")
+print(f"chariot centré : {fr(centred)} kN·m ; charge unique au milieu : {fr(single_load)} kN·m")
+print(f"écarts : {fr(single_load / worst_moment)} et {fr(centred / worst_moment)}")
+```
+
+![Exercice 7 : moment sous le galet de gauche M₁(a) = a (55 − 10 a) / 6 et sous le galet de droite M₂(a) = (10 a + 5)(5 − a) / 6, en fonction de la position a du chariot ; maximum ≈ 12,604 kN·m pour a = 2,75 m et a = 2,25 m ; chariot centré 12,5 kN·m ; charge unique au milieu 15 kN·m](img/dia-chariot-moment.svg)
+
+**Sur le graphe.**
+
+- **Parabole bleue.** Le moment sous le galet de gauche, maximal pour $a = 2{,}75$ m.
+- **Parabole orange.** Le moment sous le galet de droite, son symétrique, maximal pour $a = 2{,}25$ m.
+- **Traits pointillés.** 15 kN·m (charge unique) au-dessus de tout ; 12,5 kN·m (chariot centré, $a = 2{,}5$ m) au croisement des deux paraboles, sous le vrai maximum.
+- **Interprétation.** Le maximum n'est pas au centre : il est obtenu quand le milieu de la poutre partage en deux l'écart entre un galet et la résultante.
+
 # Ce qu'il faut retenir
 
 - En flexion plane, le torseur de cohésion se réduit à l'effort tranchant et au moment fléchissant.
@@ -647,10 +977,14 @@ print(f"balayage : maximum en x = {best:.2f} m")
 | Écrire $T_y(x)$ et $M_{fz}(x)$ | un tronçon entre deux charges ou appuis | Exemple travaillé |
 | Vérifier un diagramme | $\dfrac{dT_y}{dx} = -p$ et $\dfrac{dM_{fz}}{dx} = -T_y$ | Les formules |
 | Tracer sous une force ponctuelle | saut de $T_y$ égal à la force | Les formules |
-| Trouver la section la plus sollicitée | $T_y(x_0) = 0$, puis $M_{fz}(x_0)$ | Exercice 3 |
+| Trouver la section la plus sollicitée | $T_y(x_0) = 0$, puis $M_{fz}(x_0)$ | Exercice 6 |
 | Poutre sur deux appuis, cas usuel | $M_{\max} = q\,L^2/8 + P\,L/4$ | Exemple travaillé |
-| Console avec poids propre | $M_{fz}(0) = -F\,L - q\,L^2/2$ | Exercice 1 |
-| Placer une charge mobile | $M_{\max}(a) = P\,a\,(L - a)/L$, maximal en $L/2$ | Exercice 2 |
+| Console avec poids propre | $M_{fz}(0) = -F\,L - q\,L^2/2$ | Exercice 2 |
+| Placer une charge mobile | $M_{\max}(a) = P\,a\,(L - a)/L$, maximal en $L/2$ | Exercice 3 |
+| Console sous charge répartie seule | $T_y(0) = -q\,L$, $M_{fz}(0) = -q\,L^2/2$ | Exercice 1 |
+| Charge triangulaire | résultante $q_0\,L/2$ aux deux tiers, $M_{fz}$ de degré 3 | Exercice 4 |
+| Couple ponctuel $C$ | saut de $M_{fz}$ égal à $-C$, $T_y$ continu | Exercice 5 |
+| Chariot à deux charges mobiles | maximum de $M_{fz}(a)$ sous un galet, sommet de la parabole | Exercice 7 |
 
 # Ressources et liens
 
