@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : vérin Ø 63 alimenté à 100 bar et 20 L/min ; la pression donne la force, ≈ 31,2 kN ; le débit donne la vitesse, ≈ 0,107 m/s ; course de 300 mm en ≈ 2,81 s</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : le vérin Ø 63</text>
+<rect x="200.0" y="130.0" width="340.0" height="90.0" fill="#6b7280" fill-opacity="0.15" stroke="#6b7280" stroke-width="2"/>
+<rect x="202.0" y="132.0" width="158.0" height="86.0" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<rect x="360.0" y="132.0" width="14.0" height="86.0" fill="#1f2937" fill-opacity="0.6" stroke="#1f2937" stroke-width="2"/>
+<rect x="374.0" y="166.0" width="260.0" height="18.0" fill="#6b7280" fill-opacity="0.6" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="180.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">100 bar</text>
+<line x1="120.0" y1="200.0" x2="200.0" y2="200.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="250.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">20 L/min</text>
+<line x1="640.0" y1="150.0" x2="760.0" y2="150.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="135.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">F ≈ 31,2 kN</text>
+<line x1="640.0" y1="250.0" x2="760.0" y2="250.0" stroke="#059669" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="275.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">v ≈ 0,107 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="260.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 63 mm, course 300 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="320.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">course parcourue en ≈ 2,81 s</text>
+</svg>

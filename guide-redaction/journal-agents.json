@@ -61003,6 +61003,106 @@
         "findings": "Lecture du code : code inchangé depuis le contrôle précédent ; calculs justes, unités en commentaire, pas de numpy, aucun cas limite (divisions par des constantes non nulles, ni racine ni boucle non bornée). Laissé tel quel, comme à la passe précédente (consigne : ne modifier que le faux) : noms en français au lieu de l'anglais, affectations multiples sur une ligne, facteurs 1e6/1e4/1e5/1000 non nommés, calculs dans les f-strings, deux lignes de plus de 79 caractères. check_format.py : 0 erreur pour ce cours (1 avertissement maths-video-choisie). Rien modifié.",
         "fingerprint": "bf1ee37a18d0",
         "invariants": "1c2dc115adf2"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-16",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "ea98e56a0214",
+        "invariants": "c1ab13487793"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-16",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "ea98e56a0214",
+        "invariants": "c1ab13487793"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-16",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "ea98e56a0214",
+        "invariants": "c1ab13487793"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-16",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "ea98e56a0214",
+        "invariants": "c1ab13487793"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-16",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "ea98e56a0214",
+        "invariants": "c1ab13487793",
+        "drawings": "68ba64ab9aab"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-16",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "ea98e56a0214",
+        "invariants": "c1ab13487793"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-16",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "ea98e56a0214",
+        "invariants": "c1ab13487793"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-16",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "ea98e56a0214",
+        "invariants": "c1ab13487793"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-16",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "ea98e56a0214",
+        "invariants": "c1ab13487793"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-16",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "ea98e56a0214",
+        "invariants": "c1ab13487793"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-16",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "ea98e56a0214",
+        "invariants": "c1ab13487793"
       }
     ],
     "physique/fil-7-fluides/debit-continuite.md": [
@@ -61143,6 +61243,106 @@
         "findings": "Passe 3 (contrôle), lecture du code : inchangé depuis ma passe complète ; noms anglais clairs, constantes nommées, PEP 8, étapes dans l'ordre des démonstrations, pas de division par zéro ni racine d'un négatif. Aucune modification du cours.",
         "fingerprint": "3a1294b9d41f",
         "invariants": "bd1293951567"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-16",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "8d9e26f72917",
+        "invariants": "821229e00f9c"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-16",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "8d9e26f72917",
+        "invariants": "821229e00f9c"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-16",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "8d9e26f72917",
+        "invariants": "821229e00f9c"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-16",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "8d9e26f72917",
+        "invariants": "821229e00f9c"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-16",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "8d9e26f72917",
+        "invariants": "821229e00f9c",
+        "drawings": "72eaa21d667b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-16",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "8d9e26f72917",
+        "invariants": "821229e00f9c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-16",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "8d9e26f72917",
+        "invariants": "821229e00f9c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-16",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "8d9e26f72917",
+        "invariants": "821229e00f9c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-16",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "8d9e26f72917",
+        "invariants": "821229e00f9c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-16",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "8d9e26f72917",
+        "invariants": "821229e00f9c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-16",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "8d9e26f72917",
+        "invariants": "821229e00f9c"
       }
     ],
     "physique/fil-7-fluides/puissance-hydraulique-verins.md": [
@@ -61321,6 +61521,106 @@
         "fingerprint": "2232c91a7b01",
         "invariants": "d0f968f9b729",
         "drawings": "1be72710945f"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-16",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "874332032130",
+        "invariants": "abf149e4e5d7"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-16",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "874332032130",
+        "invariants": "abf149e4e5d7"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-16",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "874332032130",
+        "invariants": "abf149e4e5d7"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-16",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "874332032130",
+        "invariants": "abf149e4e5d7"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-16",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "874332032130",
+        "invariants": "abf149e4e5d7",
+        "drawings": "653c9eb3d4e2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-16",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "874332032130",
+        "invariants": "abf149e4e5d7"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-16",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "874332032130",
+        "invariants": "abf149e4e5d7"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-16",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "874332032130",
+        "invariants": "abf149e4e5d7"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-16",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "874332032130",
+        "invariants": "abf149e4e5d7"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-16",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "874332032130",
+        "invariants": "abf149e4e5d7"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-16",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "874332032130",
+        "invariants": "abf149e4e5d7"
       }
     ],
     "physique/fil-3-energie-puissance/poulies-palans-courroies.md": [

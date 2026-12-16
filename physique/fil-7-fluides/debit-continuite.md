@@ -195,7 +195,64 @@ $$v = \frac{Q}{S} = \frac{2{,}5 \times 10^{-4}}{1{,}131 \times 10^{-4}} \approx 
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — L'aspiration de la pompe
+## Exercice 1 — Remplir le réservoir d'une centrale
+
+**Difficulté : 1/5**
+
+**Énoncé.** On remplit le réservoir de 120 L d'une centrale hydraulique avec une pompe de transfert de 20 L/min.
+
+1. Convertir le débit en m³/s.
+2. Calculer la durée du remplissage.
+
+**Solution**
+
+1. **Conversion.** $20$ L/min $= 0{,}020$ m³ en 60 s, soit $Q \approx 3{,}33 \times 10^{-4}$ m³/s.
+2. **Durée.** $t = V / Q = 120 / 20 = 6$ min, soit 360 s.
+
+::: demonstration
+
+**Données.** $V = 120$ L $= 0{,}12$ m³ ; $Q = 20$ L/min.
+
+**On cherche.** Le débit en m³/s et la durée du remplissage.
+
+**Raisonnement.** Démonstration directe : le débit est un volume par unité de temps, $Q = V / t$ ; on convertit, puis on isole $t$.
+
+**Étape 1, conversion.** 1 L $= 10^{-3}$ m³ et 1 min $= 60$ s :
+
+$$Q = \frac{20 \times 10^{-3}}{60} \approx 3{,}33 \times 10^{-4} \text{ m}^3/\text{s}$$
+
+**Étape 2, durée.** On isole $t$ dans $Q = V / t$ : $t = V / Q = 0{,}12 / (3{,}33 \times 10^{-4}) \approx 360$ s.
+
+**Conclusion.** La pompe débite environ $3{,}33 \times 10^{-4}$ m³/s et remplit le réservoir en 360 s, soit 6 min.
+
+:::
+
+```python run
+VOLUME_L = 120
+FLOW_L_PER_MIN = 20
+
+
+def fr(value, digits=0):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+flow_si = FLOW_L_PER_MIN * 1e-3 / 60
+duration = VOLUME_L * 1e-3 / flow_si
+print(f"débit : {fr(flow_si * 1e4, 2)} × 10^-4 m³/s")
+print(f"durée : {fr(duration)} s, soit {fr(duration / 60)} min")
+```
+
+![Exercice 1 : volume dans le réservoir en fonction du temps, droite de pente 20 L/min ; 120 L atteints à 6 min](img/deb-reservoir.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** Le volume croît de 20 L chaque minute : la pente de la droite est le débit.
+- **Le point rouge.** Le réservoir est plein à 6 min.
+- **Interprétation.** Un débit deux fois plus grand donnerait une droite deux fois plus pentue et un remplissage en 3 min.
+
+## Exercice 2 — L'aspiration de la pompe
+
+**Difficulté : 2/5**
 
 Une pompe aspire 15 L/min dans une conduite de diamètre 25 mm. La vitesse d'aspiration doit rester sous 1,5 m/s.
 
@@ -271,7 +328,9 @@ print(f"diamètre minimal : {min_diameter_mm:.1f} mm")
 - **Le point orange.** Le tube de 16 mm est juste sous la limite.
 - **Interprétation.** À l'aspiration, on préfère la marge : une pompe qui cavite s'use vite et fait du bruit.
 
-## Exercice 2 — La branche qui se partage
+## Exercice 3 — La branche qui se partage
+
+**Difficulté : 3/5**
 
 Une ligne de 20 L/min se divise en deux branches. Dans la branche A, de diamètre 10 mm, on mesure une vitesse de 2,5 m/s. La branche B a un diamètre de 8 mm.
 
@@ -347,7 +406,139 @@ print(f"Q A = {flow_a_lpm:.2f} L/min ; Q B = {flow_b_lpm:.2f} L/min ; "
 - **La branche B.** Elle reçoit le reste, ≈ 8,22 L/min.
 - **Interprétation.** La loi des nœuds sert aussi de contrôle : une vitesse mesurée qui donnerait plus de 20 L/min dans A révélerait une erreur de mesure ou une fuite.
 
-## Exercice 3 — Le cycle de la presse (exercice pivot : le débit fixe le temps de cycle)
+## Exercice 4 — La réduction de la ligne de refoulement
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une ligne de refoulement de diamètre intérieur 16 mm transporte 30 L/min. Pour passer près d'un bâti, on envisage de la réduire à 10 mm sur un tronçon. Au refoulement, la vitesse doit rester sous 6 m/s.
+
+1. Calculer la vitesse dans le tube de 16 mm.
+2. Calculer la vitesse dans le tronçon de 10 mm. La réduction est-elle acceptable ?
+3. Calculer la vitesse dans un tronçon de 12 mm. Conclure.
+
+**Solution**
+
+1. **Tube de 16 mm.** $Q = 5 \times 10^{-4}$ m³/s et $S \approx 2{,}011 \times 10^{-4}$ m², donc $v \approx 2{,}49$ m/s.
+2. **Tronçon de 10 mm.** $v_2 = 2{,}49 \times (16 / 10)^2 \approx 6{,}37$ m/s : plus que 6 m/s, refusé.
+3. **Tronçon de 12 mm.** $v_3 = 2{,}49 \times (16 / 12)^2 \approx 4{,}42$ m/s : acceptable. On réduit à 12 mm, pas à 10 mm.
+
+::: demonstration
+
+**Données.** $Q = 30$ L/min $= 5 \times 10^{-4}$ m³/s ; $D_1 = 16$ mm ; $D_2 = 10$ mm ; $D_3 = 12$ mm ; $v_{\max} = 6$ m/s.
+
+**On cherche.** La vitesse dans chaque diamètre, et le plus petit diamètre acceptable parmi 10 et 12 mm.
+
+**Raisonnement.** Démonstration directe : on applique $v = Q / S$, puis la continuité $S_1 v_1 = S_2 v_2$, qui donne $v_2 = v_1 (D_1 / D_2)^2$.
+
+**Étape 1, tube de 16 mm.**
+
+$$v_1 = \frac{Q}{S_1} = \frac{4 \times 5 \times 10^{-4}}{\pi \times 0{,}016^2} \approx 2{,}49 \text{ m/s}$$
+
+**Étape 2, tronçon de 10 mm.** La continuité donne :
+
+$$v_2 = v_1 \left(\frac{D_1}{D_2}\right)^2 = 2{,}49 \times 2{,}56 \approx 6{,}37 \text{ m/s}$$
+
+**Étape 3, tronçon de 12 mm.** $v_3 = 2{,}49 \times (16 / 12)^2 \approx 4{,}42$ m/s, sous 6 m/s.
+
+**Conclusion.** Le tronçon de 10 mm ferait monter la vitesse à environ 6,37 m/s, au-delà de la limite ; celui de 12 mm la garde à environ 4,42 m/s.
+
+:::
+
+```python run
+from math import pi
+
+FLOW_M3_S = 30e-3 / 60
+DIAMETERS_MM = (16, 10, 12)
+MAX_SPEED = 6
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+for diameter in DIAMETERS_MM:
+    area = pi * (diameter / 1000) ** 2 / 4
+    speed = FLOW_M3_S / area
+    verdict = "acceptable" if speed <= MAX_SPEED else "trop rapide"
+    print(f"Ø {diameter} mm : v = {fr(speed)} m/s ({verdict})")
+```
+
+![Exercice 4 : vitesse de l'huile à 30 L/min en fonction du diamètre intérieur, v = 4 Q / (π D²) ; 2,49 m/s pour 16 mm, 4,42 m/s pour 12 mm, 6,37 m/s pour 10 mm ; limite de 6 m/s](img/deb-reduction.svg)
+
+**Sur le graphe.**
+
+- **La courbe bleue.** La vitesse croît très vite quand le diamètre diminue : elle varie comme $1 / D^2$.
+- **La ligne pointillée.** Au-dessus de 6 m/s, les pertes et le bruit deviennent gênants.
+- **Interprétation.** Entre 12 et 10 mm, la courbe franchit la limite : 12 mm est le plus petit diamètre acceptable des deux.
+
+## Exercice 5 — Les buses d'arrosage de coupe
+
+**Difficulté : 4/5**
+
+**Énoncé.** La pompe d'arrosage d'un tour débite 4 L/min de liquide de coupe, partagé également entre 3 buses de diamètre de sortie 2 mm. Au-delà de 10 m/s, le jet se pulvérise en brouillard, ce qu'on veut éviter.
+
+1. Calculer le débit de chaque buse, puis la vitesse du jet.
+2. Une buse se bouche. La pompe garde son débit. Calculer la nouvelle vitesse des jets.
+3. Quel débit de pompe maximal faut-il régler pour rester sous 10 m/s avec une buse bouchée ?
+
+**Solution**
+
+1. **Trois buses.** $Q_1 = 4 / 3 \approx 1{,}33$ L/min $\approx 2{,}22 \times 10^{-5}$ m³/s ; $S = \pi \times 0{,}001^2 \approx 3{,}14 \times 10^{-6}$ m² ; $v \approx 7{,}07$ m/s.
+2. **Deux buses.** Chaque buse reçoit 2 L/min : $v \approx 10{,}6$ m/s, plus que 10 m/s.
+3. **Réglage.** Avec 2 buses, il faut $Q \le 2 \times 10 \times 3{,}14 \times 10^{-6} \approx 6{,}28 \times 10^{-5}$ m³/s, soit ≈ 3,77 L/min.
+
+::: demonstration
+
+**Données.** $Q = 4$ L/min ; 3 buses, puis 2 ; $D = 2$ mm ; $v_{\max} = 10$ m/s.
+
+**On cherche.** La vitesse des jets avec 3 puis 2 buses, et le débit de pompe maximal avec 2 buses.
+
+**Raisonnement.** Démonstration directe : la loi des nœuds partage le débit de la pompe entre les buses ouvertes, puis $v = Q / S$ donne la vitesse de chaque jet.
+
+**Étape 1, trois buses.** La loi des nœuds donne $Q = 3 Q_1$, soit $Q_1 \approx 2{,}22 \times 10^{-5}$ m³/s. La section vaut $S = \pi D^2 / 4 \approx 3{,}14 \times 10^{-6}$ m² :
+
+$$v = \frac{Q_1}{S} = \frac{2{,}22 \times 10^{-5}}{3{,}14 \times 10^{-6}} \approx 7{,}07 \text{ m/s}$$
+
+**Étape 2, deux buses.** $Q = 2 Q_1'$, donc $Q_1' = 1{,}5 \, Q_1$ et $v' = 1{,}5 \times 7{,}07 \approx 10{,}6$ m/s.
+
+**Étape 3, débit maximal.** Il faut $Q / 2 \le v_{\max} \, S$, soit $Q \le 2 \times 10 \times 3{,}14 \times 10^{-6} \approx 6{,}28 \times 10^{-5}$ m³/s, environ 3,77 L/min.
+
+**Conclusion.** Avec 3 buses, les jets sortent à environ 7,07 m/s ; si une buse se bouche, ils passent à environ 10,6 m/s et se pulvérisent. Régler la pompe à 3,77 L/min au plus évite ce brouillard.
+
+:::
+
+```python run
+from math import pi
+
+PUMP_L_PER_MIN = 4
+NOZZLE_DIAMETER_M = 0.002
+MAX_SPEED = 10
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+area = pi * NOZZLE_DIAMETER_M ** 2 / 4
+pump_si = PUMP_L_PER_MIN * 1e-3 / 60
+for open_nozzles in (3, 2):
+    speed = pump_si / open_nozzles / area
+    print(f"{open_nozzles} buses : v = {fr(speed)} m/s")
+max_flow = 2 * MAX_SPEED * area
+print(f"débit maximal avec 2 buses : {fr(max_flow * 60e3)} L/min")
+```
+
+![Exercice 5 : vitesse des jets en fonction du débit de la pompe ; avec 3 buses, 7,07 m/s à 4 L/min ; avec 2 buses, 10,6 m/s à 4 L/min ; limite de 10 m/s atteinte à 3,77 L/min avec 2 buses](img/deb-buses.svg)
+
+**Sur le graphe.**
+
+- **Les deux droites.** La vitesse est proportionnelle au débit ; avec 2 buses, la pente est 1,5 fois plus forte.
+- **Les points à 4 L/min.** 7,07 m/s avec 3 buses, 10,6 m/s avec 2.
+- **Interprétation.** La droite des 2 buses croise la limite à 3,77 L/min : c'est le réglage qui protège contre une buse bouchée.
+
+## Exercice 6 — Le cycle de la presse
+
+**Difficulté : 4/5**
 
 La presse du cours de Première a un vérin de diamètre 100 mm, tige 56 mm, course 200 mm. Chaque cycle comprend la sortie de la tige, 3 s de travail, puis la rentrée. On veut un cycle de 10 s au plus. La ligne de refoulement a un diamètre de 12 mm.
 
@@ -452,6 +643,93 @@ print(f"débit minimal : {min_flow_lpm:.1f} L/min ; "
 - **La barre orange.** La rentrée est plus courte que la sortie : la face annulaire est plus petite.
 - **Interprétation.** La force se règle par la pression et le diamètre ; le temps de cycle se règle par le débit de la pompe.
 
+## Exercice 7 — La cuve tampon de l'arrosage (exercice pivot : choisir la pompe de reprise)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Le liquide de coupe d'un îlot d'usinage revient dans une cuve tampon cylindrique de diamètre 0,8 m, au débit de 40 L/min. Une pompe de reprise le renvoie vers la centrale de filtration. La cuve contient 150 L au départ ; l'alarme de débordement se déclenche à 0,9 m de hauteur. Le catalogue propose des pompes de 25, 32 et 45 L/min. La pompe choisie marche en tout ou rien : elle démarre quand le niveau atteint 0,7 m et s'arrête à 0,3 m ; son moteur supporte 6 démarrages par heure au plus.
+
+![Exercice 7 : cuve tampon cylindrique de diamètre 0,8 m ; le liquide arrive à 40 L/min ; une pompe de reprise le renvoie vers la filtration ; elle démarre à 0,7 m et s'arrête à 0,3 m ; alarme de débordement à 0,9 m](img/deb-cuve-tampon.svg)
+
+**Rappel.** [Fonctions affines](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) : une grandeur qui varie de la même quantité à chaque minute est une fonction affine du temps ; sa représentation est une droite.
+
+**Rappel.** [Dérivée et vitesse](../../mathematiques/fil-1-linearite/derivation-vitesse.md) : la dérivée d'une grandeur par rapport au temps est sa vitesse de variation ; ici, $\mathrm{d}V / \mathrm{d}t = Q_e - Q_s$.
+
+1. Calculer la section de la cuve. Sans pompe de reprise, à quelle vitesse le niveau monte-t-il, en cm/min ? En combien de temps l'alarme se déclenche-t-elle ?
+2. Pour chaque pompe du catalogue, calculer $Q_e - Q_s$ quand elle tourne. Laquelle empêche le débordement ?
+3. Avec la pompe retenue, calculer la durée d'une vidange de 0,7 m à 0,3 m, celle du remplissage pompe arrêtée, puis le nombre de démarrages par heure.
+
+**Solution**
+
+1. **Sans pompe.** $S = \pi \times 0{,}8^2 / 4 \approx 0{,}503$ m² ; $\mathrm{d}h / \mathrm{d}t = Q / S \approx 7{,}96$ cm/min. Le volume à 0,9 m vaut ≈ 452,4 L : il manque ≈ 302,4 L, remplis en ≈ 7,56 min.
+2. **Pompes.** $40 - 25 = +15$ L/min et $40 - 32 = +8$ L/min : le niveau monte quand même. $40 - 45 = -5$ L/min : seule la pompe de 45 L/min fait baisser le niveau.
+3. **Cycle.** Entre 0,3 m et 0,7 m, la cuve contient ≈ 201,1 L. Vidange : $201{,}1 / 5 \approx 40{,}2$ min ; remplissage : $201{,}1 / 40 \approx 5{,}03$ min ; cycle ≈ 45,2 min, soit ≈ 1,33 démarrage par heure.
+
+**Décision : pompe de reprise de 45 L/min, pilotée par les niveaux 0,3 m et 0,7 m ; environ 1,33 démarrage par heure, sous la limite de 6.**
+
+::: demonstration
+
+**Données.** $D = 0{,}8$ m ; $Q_e = 40$ L/min ; $V_0 = 150$ L ; alarme à 0,9 m ; pompes de 25, 32, 45 L/min ; démarrage à 0,7 m, arrêt à 0,3 m ; 6 démarrages par heure au plus.
+
+**On cherche.** La pompe qui empêche le débordement et son nombre de démarrages par heure.
+
+**Raisonnement.** Démonstration directe : le bilan de volume de la cuve donne $\mathrm{d}V / \mathrm{d}t = Q_e - Q_s$ ; les débits sont constants, donc le volume est une fonction affine du temps dans chaque phase.
+
+**Étape 1, sans pompe.** La section vaut $S \approx 0{,}503$ m², et le niveau monte à :
+
+$$\frac{\mathrm{d}h}{\mathrm{d}t} = \frac{Q_e}{S} = \frac{40 \times 10^{-3}}{0{,}503} \approx 0{,}0796 \text{ m/min}$$
+
+Le volume à 0,9 m vaut $0{,}503 \times 0{,}9 \approx 0{,}4524$ m³ ; il manque ≈ 302,4 L, remplis en $302{,}4 / 40 \approx 7{,}56$ min.
+
+**Étape 2, choix de la pompe.** Le niveau baisse seulement si $Q_e - Q_s < 0$, donc si $Q_s > 40$ L/min. Seule la pompe de 45 L/min convient : $\mathrm{d}V / \mathrm{d}t = -5$ L/min.
+
+**Étape 3, cycle.** Le volume entre 0,3 m et 0,7 m vaut $0{,}503 \times 0{,}4 \approx 0{,}2011$ m³. Pompe en marche, il diminue de 5 L/min : $201{,}1 / 5 \approx 40{,}2$ min. Pompe arrêtée, il augmente de 40 L/min : $201{,}1 / 40 \approx 5{,}03$ min. Un cycle dure ≈ 45,2 min, d'où $60 / 45{,}2 \approx 1{,}33$ démarrage par heure.
+
+**Conclusion.** Sans reprise, la cuve déborde en environ 7,56 min ; les pompes de 25 et 32 L/min ne font que retarder le débordement ; la pompe de 45 L/min tient le niveau avec environ 1,33 démarrage par heure.
+
+:::
+
+```python run
+from math import pi
+
+DIAMETER_M = 0.8
+INFLOW_L_MIN = 40
+START_VOLUME_L = 150
+ALARM_LEVEL_M = 0.9
+PUMPS_L_MIN = (25, 32, 45)
+HIGH_LEVEL_M = 0.7
+LOW_LEVEL_M = 0.3
+MAX_STARTS_PER_HOUR = 6
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+area = pi * DIAMETER_M ** 2 / 4
+rise_cm_min = INFLOW_L_MIN * 1e-3 / area * 100
+alarm_volume = area * ALARM_LEVEL_M * 1000
+print(f"section {fr(area, 3)} m² ; montée {fr(rise_cm_min)} cm/min ; "
+      f"alarme en {fr((alarm_volume - START_VOLUME_L) / INFLOW_L_MIN)} min")
+for pump in PUMPS_L_MIN:
+    print(f"pompe {pump} L/min : Qe − Qs = {INFLOW_L_MIN - pump:+d} L/min")
+pump = next(p for p in PUMPS_L_MIN if p > INFLOW_L_MIN)
+band = area * (HIGH_LEVEL_M - LOW_LEVEL_M) * 1000
+emptying = band / (pump - INFLOW_L_MIN)
+filling = band / INFLOW_L_MIN
+starts = 60 / (emptying + filling)
+print(f"pompe {pump} L/min : vidange {fr(emptying, 1)} min ; remplissage {fr(filling)} min ; "
+      f"{fr(starts)} démarrage(s) par heure (limite {MAX_STARTS_PER_HOUR})")
+```
+
+![Exercice 7 : hauteur de liquide dans la cuve sur deux cycles avec la pompe de 45 L/min ; le niveau monte de 0,3 m à 0,7 m en ≈ 5,03 min pompe arrêtée, puis redescend en ≈ 40,2 min pompe en marche ; alarme à 0,9 m jamais atteinte](img/deb-cuve-tampon-graphe.svg)
+
+**Sur le graphe.**
+
+- **Les montées raides.** Pompe arrêtée, le niveau monte de 7,96 cm par minute.
+- **Les descentes douces.** Pompe en marche, il ne baisse que de 5 L/min, soit environ 1 cm par minute.
+- **Interprétation.** Le niveau reste entre 0,3 m et 0,7 m, loin de l'alarme : le tout ou rien fait de la cuve un tampon, et le moteur ne démarre qu'un peu plus d'une fois par heure.
+
 # Ce qu'il faut retenir
 
 - Le débit est un volume par seconde ; il vaut la section fois la vitesse moyenne.
@@ -467,11 +745,13 @@ print(f"débit minimal : {min_flow_lpm:.1f} L/min ; "
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Convertir un débit | 1 L/min $\approx 1{,}667 \times 10^{-5}$ m³/s | Les formules |
-| Calculer une vitesse | $v = 4 Q / (\pi D^2)$ | Exercice 1 |
+| Convertir un débit | 1 L/min $\approx 1{,}667 \times 10^{-5}$ m³/s | Exercice 1 |
+| Calculer une vitesse | $v = 4 Q / (\pi D^2)$ | Exercice 2 |
 | Choisir un diamètre | $D = \sqrt{4 Q / (\pi v_{\max})}$ | Exemple travaillé |
-| Partager un débit | $Q = Q_1 + Q_2$ | Exercice 2 |
-| Calculer un temps de cycle | $t = S \, d / Q$ | Exercice 3 |
+| Passer d'un diamètre à un autre | $v_2 = v_1 (D_1 / D_2)^2$ | Exercice 4 |
+| Partager un débit | $Q = Q_1 + Q_2$ | Exercices 3 et 5 |
+| Calculer un temps de cycle | $t = S \, d / Q$ | Exercice 6 |
+| Suivre le niveau d'une cuve | $\mathrm{d}V / \mathrm{d}t = Q_e - Q_s$ | Exercice 7 |
 
 # Ressources et liens
 

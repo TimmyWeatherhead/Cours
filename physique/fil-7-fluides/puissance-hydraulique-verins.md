@@ -213,7 +213,72 @@ $$p = \frac{F + p_{\text{retour}} \, S_{\text{ann}}}{S} = \frac{8\,000 + 5 \time
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La règle des 600
+## Exercice 1 — La force et la vitesse d'un vérin
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un vérin de diamètre 63 mm est alimenté à 100 bar par une pompe de 20 L/min. Sa course vaut 300 mm.
+
+1. Calculer la surface du piston et la force de sortie.
+2. Calculer la vitesse de sortie et la durée de la course.
+
+**Solution**
+
+1. **Force.** $S = \pi \times 0{,}063^2 / 4 \approx 3{,}117 \times 10^{-3}$ m² ; $F = 10^7 \times 3{,}117 \times 10^{-3} \approx 31\,200$ N.
+2. **Vitesse.** $Q \approx 3{,}333 \times 10^{-4}$ m³/s ; $v = Q / S \approx 0{,}107$ m/s ; la course dure $0{,}3 / 0{,}107 \approx 2{,}81$ s.
+
+::: demonstration
+
+**Données.** $D = 0{,}063$ m ; $p = 100$ bar $= 10^7$ Pa ; $Q = 20$ L/min ; course $d = 0{,}3$ m.
+
+**On cherche.** La force de sortie, la vitesse de sortie et la durée de la course.
+
+**Raisonnement.** Démonstration directe : la pression donne la force, $F = p S$ ; le débit donne la vitesse, $v = Q / S$.
+
+**Étape 1, force.**
+
+$$F = p \, S = 10^7 \times \frac{\pi \times 0{,}063^2}{4} \approx 31\,200 \text{ N}$$
+
+**Étape 2, vitesse et durée.** $Q = 20 \times 10^{-3} / 60 \approx 3{,}333 \times 10^{-4}$ m³/s, donc :
+
+$$v = \frac{Q}{S} = \frac{3{,}333 \times 10^{-4}}{3{,}117 \times 10^{-3}} \approx 0{,}107 \text{ m/s}$$
+
+La course dure $t = d / v \approx 2{,}81$ s.
+
+**Conclusion.** Le vérin pousse avec environ 31,2 kN et sort à environ 0,107 m/s : la course de 300 mm dure environ 2,81 s.
+
+:::
+
+```python run
+from math import pi
+
+BORE_M = 0.063
+PRESSURE_PA = 100e5
+FLOW_M3_S = 20e-3 / 60
+STROKE_M = 0.3
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+area = pi * BORE_M ** 2 / 4
+speed = FLOW_M3_S / area
+print(f"surface : {fr(area * 1e3)} × 10^-3 m² ; force : {fr(PRESSURE_PA * area / 1000, 1)} kN")
+print(f"vitesse : {fr(speed)} m/s ; durée de la course : {fr(STROKE_M / speed, 2)} s")
+```
+
+![Exercice 1 : vérin Ø 63 alimenté à 100 bar et 20 L/min ; la pression donne la force, ≈ 31,2 kN ; le débit donne la vitesse, ≈ 0,107 m/s ; course de 300 mm en ≈ 2,81 s](img/hyd-verin-63.svg)
+
+**Sur le schéma.**
+
+- **La flèche rouge.** La force ne dépend que de la pression et de la surface.
+- **La flèche verte.** La vitesse ne dépend que du débit et de la surface.
+- **Interprétation.** Pour aller plus vite, on augmente le débit ; pour pousser plus fort, on augmente la pression ou le diamètre.
+
+## Exercice 2 — La règle des 600
+
+**Difficulté : 2/5**
 
 Calculer la puissance hydraulique, en kW, de trois centrales :
 
@@ -277,7 +342,9 @@ for pressure_bar, flow_l_min in power_units:
 - **Les points.** Chaque centrale se lit sur la droite de sa pression.
 - **Interprétation.** Doubler la pression ou doubler le débit double la puissance.
 
-## Exercice 2 — L'étrangleur qui chauffe
+## Exercice 3 — L'étrangleur qui chauffe
+
+**Difficulté : 3/5**
 
 Une pompe à cylindrée fixe débite 40 L/min ; son limiteur est réglé à 120 bar. Le vérin n'a besoin que de 25 L/min sous 100 bar : un étrangleur règle sa vitesse, et le surplus de débit retourne au réservoir par le limiteur.
 
@@ -373,7 +440,144 @@ print(f"pompe variable : pertes {variable_losses:.2f} kW, "
 - **Les rectangles orange et rouge.** L'étrangleur et le limiteur transforment ≈ 3,83 kW en chaleur.
 - **Interprétation.** Régler une vitesse en étranglant un débit trop grand coûte cher : on paie en chaleur ce qu'on économise sur la pompe.
 
-## Exercice 3 — La centrale de la presse (exercice pivot : du vérin au moteur)
+## Exercice 4 — Le moteur hydraulique d'un convoyeur
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un convoyeur de copeaux est entraîné par un moteur hydraulique de cylindrée $V_g = 50$ cm³ par tour. Il reçoit 30 L/min sous une différence de pression de 150 bar entre son entrée et sa sortie. On néglige les fuites et les frottements.
+
+1. Calculer sa vitesse de rotation, en tr/min.
+2. Calculer la puissance hydraulique qu'il reçoit.
+3. En déduire son couple, et vérifier la formule $C = \Delta p \, V_g / (2\pi)$.
+
+**Solution**
+
+1. **Vitesse.** $N = Q / V_g = 30\,000 / 50 = 600$ tr/min.
+2. **Puissance.** $P = 150 \times 30 / 600 = 7{,}5$ kW.
+3. **Couple.** $\omega = 2\pi \times 600 / 60 \approx 62{,}8$ rad/s, donc $C = P / \omega \approx 119{,}4$ N·m ; et $\Delta p \, V_g / (2\pi) = 15 \times 10^6 \times 50 \times 10^{-6} / (2\pi) \approx 119{,}4$ N·m.
+
+::: demonstration
+
+**Données.** $V_g = 50 \times 10^{-6}$ m³/tr ; $Q = 30$ L/min $= 30\,000$ cm³/min ; $\Delta p = 150$ bar $= 15 \times 10^6$ Pa.
+
+**On cherche.** La vitesse, la puissance et le couple du moteur hydraulique.
+
+**Raisonnement.** Démonstration directe : chaque tour avale une cylindrée, donc $Q = V_g \, N$ ; la puissance hydraulique, $\Delta p \, Q$, devient sans pertes la puissance mécanique $C \, \omega$.
+
+**Étape 1, vitesse.** $N = Q / V_g = 30\,000 / 50 = 600$ tr/min.
+
+**Étape 2, puissance.** $P = \Delta p \, Q = 15 \times 10^6 \times 5 \times 10^{-4} = 7\,500$ W.
+
+**Étape 3, couple.** Avec $N$ en tr/min, le débit vaut $Q = V_g \, N / 60$ en m³/s et $\omega = 2\pi N / 60$. On égale les deux puissances :
+
+$$C = \frac{\Delta p \, Q}{\omega} = \frac{\Delta p \, V_g \, N / 60}{2\pi N / 60} = \frac{\Delta p \, V_g}{2\pi}$$
+
+Ici, $C = 15 \times 10^6 \times 50 \times 10^{-6} / (2\pi) \approx 119{,}4$ N·m.
+
+**Conclusion.** Le moteur tourne à 600 tr/min, reçoit 7,5 kW et donne un couple d'environ 119,4 N·m ; le couple dépend de la pression, la vitesse du débit.
+
+:::
+
+```python run
+from math import pi
+
+DISPLACEMENT_M3 = 50e-6
+FLOW_M3_S = 30e-3 / 60
+PRESSURE_DROP_PA = 150e5
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+speed_rpm = FLOW_M3_S / DISPLACEMENT_M3 * 60
+power = PRESSURE_DROP_PA * FLOW_M3_S
+omega = 2 * pi * speed_rpm / 60
+print(f"vitesse : {fr(speed_rpm, 0)} tr/min ; puissance : {fr(power / 1000)} kW")
+print(f"couple P / ω : {fr(power / omega)} N·m ; Δp Vg / 2π : {fr(PRESSURE_DROP_PA * DISPLACEMENT_M3 / (2 * pi))} N·m")
+```
+
+![Exercice 4 : couple et vitesse du moteur hydraulique de 50 cm³/tr ; la vitesse croît avec le débit, 600 tr/min à 30 L/min ; le couple croît avec la pression, ≈ 119,4 N·m à 150 bar](img/hyd-hydromoteur.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** Le couple est proportionnel à la différence de pression : ≈ 0,796 N·m par bar.
+- **Le point rouge.** À 150 bar, il vaut ≈ 119,4 N·m.
+- **Interprétation.** Comme pour le vérin, la pression fait l'effort et le débit fait la vitesse ; leur produit fait la puissance.
+
+## Exercice 5 — Le montage différentiel
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un vérin de diamètre 80 mm, tige de 56 mm, est alimenté par une pompe de 30 L/min, avec un limiteur à 100 bar. En montage normal, la chambre arrière (côté tige) se vide au réservoir. En montage différentiel, on relie la chambre arrière à la chambre avant : l'huile chassée côté tige rejoint celle de la pompe.
+
+1. En montage normal, calculer la vitesse et la force de sortie.
+2. En montage différentiel, la pression est la même dans les deux chambres. Montrer que la force vaut $p \times S_{\text{tige}}$ et que la vitesse vaut $Q / S_{\text{tige}}$. Les calculer.
+3. Comparer les puissances dans les deux montages.
+
+**Solution**
+
+1. **Normal.** $S \approx 5{,}027 \times 10^{-3}$ m², $v = 5 \times 10^{-4} / S \approx 0{,}0995$ m/s, $F = 10^7 \times S \approx 50{,}3$ kN.
+2. **Différentiel.** $S_{\text{tige}} \approx 2{,}463 \times 10^{-3}$ m² : $v \approx 0{,}203$ m/s et $F \approx 24{,}6$ kN. La tige sort environ 2 fois plus vite, avec environ 2 fois moins de force.
+3. **Puissance.** $F \times v \approx 50{,}3 \times 0{,}0995 \approx 24{,}6 \times 0{,}203 \approx 5$ kW, soit $100 \times 30 / 600$ : la puissance de la pompe ne change pas.
+
+::: demonstration
+
+**Données.** $D = 0{,}08$ m ; $d = 0{,}056$ m ; $Q = 30$ L/min $= 5 \times 10^{-4}$ m³/s ; $p = 10^7$ Pa.
+
+**On cherche.** Vitesse et force de sortie dans les deux montages, puis la puissance.
+
+**Raisonnement.** Démonstration directe : on écrit l'équilibre des forces sur le piston et la conservation des volumes entre les deux chambres.
+
+**Étape 1, montage normal.** $F = p \, S = 10^7 \times 5{,}027 \times 10^{-3} \approx 50\,300$ N et $v = Q / S \approx 0{,}0995$ m/s.
+
+**Étape 2, force différentielle.** La même pression pousse sur la face pleine $S$ et retient sur la face annulaire $S - S_{\text{tige}}$ :
+
+$$F = p \, S - p \, (S - S_{\text{tige}}) = p \, S_{\text{tige}} \approx 24\,600 \text{ N}$$
+
+**Étape 3, vitesse différentielle.** La chambre avant reçoit $Q$ plus le débit chassé de l'arrière : $S v = Q + (S - S_{\text{tige}}) v$. D'où $S_{\text{tige}} \, v = Q$ et :
+
+$$v = \frac{Q}{S_{\text{tige}}} = \frac{5 \times 10^{-4}}{2{,}463 \times 10^{-3}} \approx 0{,}203 \text{ m/s}$$
+
+**Étape 4, puissance.** Dans les deux cas, $F \, v = p \, Q = 10^7 \times 5 \times 10^{-4} = 5\,000$ W.
+
+**Conclusion.** Le montage différentiel double presque la vitesse de sortie, 0,203 m/s au lieu de 0,0995 m/s, en divisant la force par deux, 24,6 kN au lieu de 50,3 kN : la puissance reste 5 kW. On l'utilise pour les approches rapides, sous faible effort.
+
+:::
+
+```python run
+from math import pi
+
+BORE_M = 0.080
+ROD_M = 0.056
+FLOW_M3_S = 30e-3 / 60
+PRESSURE_PA = 100e5
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+full_area = pi * BORE_M ** 2 / 4
+rod_area = pi * ROD_M ** 2 / 4
+for label, area in (("normal", full_area), ("différentiel", rod_area)):
+    speed = FLOW_M3_S / area
+    force = PRESSURE_PA * area
+    print(f"{label} : v = {fr(speed, 4)} m/s ; F = {fr(force / 1000)} kN ; "
+          f"F v = {fr(force * speed / 1000, 2)} kW")
+```
+
+![Exercice 5 : les deux montages du vérin Ø 80, tige 56, à 30 L/min et 100 bar ; montage normal : 50,3 kN à 0,0995 m/s ; montage différentiel : 24,6 kN à 0,203 m/s ; même puissance, 5 kW](img/hyd-differentiel.svg)
+
+**Sur le schéma.**
+
+- **En haut.** En montage normal, l'huile de la chambre arrière part au réservoir.
+- **En bas.** En montage différentiel, elle rejoint la chambre avant : le débit qui pousse le piston grandit.
+- **Interprétation.** On échange de la force contre de la vitesse, à puissance égale ; c'est le même échange qu'avec un réducteur mécanique.
+
+## Exercice 6 — La centrale de la presse
+
+**Difficulté : 4/5**
 
 On reprend la presse de l'exemple travaillé, mais la course de 200 mm doit se faire en 2 s. La charge, 8 kN, et la contre-pression, 5 bar, ne changent pas. Les pertes de charge des conduites croissent comme le carré du débit : 2 bar à 31,4 L/min deviennent 4,5 bar. Le cycle dure 10 s ; hors de la course de travail, on néglige les pertes.
 
@@ -468,6 +672,106 @@ print(f"pertes moyennes {mean_losses:.0f} W, huile à {oil_temperature:.1f} °C"
 - **La flèche des conduites.** À ≈ 47,1 L/min, les conduites perdent ≈ 353 W, plus que la pompe.
 - **Interprétation.** Aller 1,5 fois plus vite coûte ≈ 1,74 fois plus de puissance : les pertes de charge croissent plus vite que le débit.
 
+## Exercice 7 — Une pompe ou deux pour la presse (exercice pivot : ne pas chauffer l'huile pour rien)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Le vérin Ø 100 d'une presse fait, à chaque cycle, une approche de 300 mm à 0,15 m/s sous 20 bar, puis un pressage de 50 mm à 0,01 m/s sous 150 bar. On compare deux centrales. La centrale A a une seule pompe à cylindrée fixe, dimensionnée pour l'approche ; pendant le pressage, le surplus de débit retourne au réservoir par le limiteur, réglé à 150 bar. La centrale B a une pompe double : une grande pompe basse pression, mise à vide au-dessus de 20 bar, et une petite pompe haute pression pour le pressage ; on néglige la puissance de la grande pompe à vide. Les pompes ont un rendement de 0,85 ; le catalogue propose des moteurs de 2,2, 3, 4, 15 et 22 kW.
+
+![Exercice 7 : presse à vérin Ø 100 ; approche de 300 mm à 0,15 m/s sous 20 bar, puis pressage de 50 mm à 0,01 m/s sous 150 bar ; centrale A à une pompe et limiteur, centrale B à pompe double](img/hyd-pompe-double.svg)
+
+**Rappel.** [Proportionnalité](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) : à pression fixée, la puissance $p Q / 600$ est proportionnelle au débit.
+
+**Rappel.** [Calcul intégral](../../mathematiques/fil-1-linearite/calcul-integral.md) : l'énergie est l'intégrale de la puissance sur le temps, $E = \int P(t) \, \mathrm{d}t$ ; pour une puissance constante par morceaux, c'est la somme des aires des rectangles.
+
+1. Calculer les durées et les débits de l'approche et du pressage.
+2. Pour la centrale A, calculer la puissance hydraulique pendant chaque phase, puis l'énergie hydraulique par cycle.
+3. Même calcul pour la centrale B.
+4. Choisir le moteur de chaque centrale. Conclure.
+
+**Solution**
+
+1. **Phases.** Approche : 2 s et $Q = 7{,}854 \times 10^{-3} \times 0{,}15 \approx 70{,}7$ L/min. Pressage : 5 s et $Q \approx 4{,}71$ L/min.
+2. **Centrale A.** Approche : $20 \times 70{,}7 / 600 \approx 2{,}36$ kW. Pressage : toute la pompe débite sous 150 bar, $150 \times 70{,}7 / 600 \approx 17{,}7$ kW. Énergie : $2{,}356 \times 2 + 17{,}67 \times 5 \approx 93{,}1$ kJ.
+3. **Centrale B.** Approche : ≈ 2,36 kW. Pressage : $150 \times 4{,}71 / 600 \approx 1{,}18$ kW. Énergie : $4{,}71 + 5{,}89 \approx 10{,}6$ kJ.
+4. **Moteurs.** A : $17{,}7 / 0{,}85 \approx 20{,}8$ kW, donc 22 kW. B : $2{,}36 / 0{,}85 \approx 2{,}77$ kW, donc 3 kW. La centrale A transforme ≈ 82,5 kJ de plus par cycle en chaleur dans le limiteur.
+
+**Décision : centrale B à pompe double, moteur de 3 kW au lieu de 22 kW ; 10,6 kJ hydrauliques par cycle au lieu de 93,1 kJ.**
+
+::: demonstration
+
+**Données.** $S = \pi \times 0{,}1^2 / 4 \approx 7{,}854 \times 10^{-3}$ m² ; approche 0,3 m à 0,15 m/s sous 20 bar ; pressage 0,05 m à 0,01 m/s sous 150 bar ; rendement 0,85 ; moteurs de 2,2 à 22 kW.
+
+**On cherche.** La puissance maximale et l'énergie par cycle de chaque centrale, puis le moteur de chacune.
+
+**Raisonnement.** Démonstration par disjonction des cas : on calcule, pour chaque centrale et chaque phase, la puissance hydraulique $P = p Q$, puis l'énergie par cycle comme somme de puissances constantes multipliées par des durées.
+
+**Étape 1, phases.** Durées : $0{,}3 / 0{,}15 = 2$ s et $0{,}05 / 0{,}01 = 5$ s. Débits : $Q = S v$, soit $1{,}178 \times 10^{-3}$ m³/s ≈ 70,7 L/min, puis $7{,}854 \times 10^{-5}$ m³/s ≈ 4,71 L/min.
+
+**Étape 2, centrale A.** La pompe débite toujours 70,7 L/min. Pendant le pressage, le vérin n'en prend que 4,71 L/min ; le reste passe par le limiteur, sous la même pression de 150 bar :
+
+$$P_A = \frac{150 \times 70{,}7}{600} \approx 17{,}7 \text{ kW}$$
+
+L'énergie vaut $E_A = 2{,}356 \times 2 + 17{,}67 \times 5 \approx 93{,}1$ kJ.
+
+**Étape 3, centrale B.** Pendant le pressage, seule la petite pompe débite sous 150 bar :
+
+$$P_B = \frac{150 \times 4{,}71}{600} \approx 1{,}18 \text{ kW}$$
+
+L'énergie vaut $E_B = 2{,}356 \times 2 + 1{,}178 \times 5 \approx 10{,}6$ kJ.
+
+**Étape 4, moteurs.** Le moteur doit fournir la plus grande puissance hydraulique divisée par le rendement : A, ≈ 20,8 kW, donc 22 kW ; B, ≈ 2,77 kW, donc 3 kW.
+
+**Conclusion.** La centrale à pompe double fait le même travail avec un moteur de 3 kW et environ 10,6 kJ par cycle ; la centrale à une pompe demande 22 kW et chauffe l'huile d'environ 82,5 kJ par cycle dans son limiteur.
+
+:::
+
+```python run
+from math import pi
+
+BORE_M = 0.1
+APPROACH = {"stroke_m": 0.3, "speed": 0.15, "bar": 20}
+PRESSING = {"stroke_m": 0.05, "speed": 0.01, "bar": 150}
+EFFICIENCY = 0.85
+MOTORS_KW = (2.2, 3, 4, 15, 22)
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def kw(bar, l_per_min):
+    return bar * l_per_min / 600
+
+
+area = pi * BORE_M ** 2 / 4
+phases = {}
+for name, phase in (("approche", APPROACH), ("pressage", PRESSING)):
+    duration = phase["stroke_m"] / phase["speed"]
+    flow = area * phase["speed"] * 60_000
+    phases[name] = (duration, flow, phase["bar"])
+    print(f"{name} : {fr(duration, 0)} s ; {fr(flow)} L/min sous {phase['bar']} bar")
+
+t_app, q_app, p_app = phases["approche"]
+t_pr, q_pr, p_pr = phases["pressage"]
+plants = {"A (une pompe)": (kw(p_app, q_app), kw(p_pr, q_app)),
+          "B (pompe double)": (kw(p_app, q_app), kw(p_pr, q_pr))}
+for plant, (p1, p2) in plants.items():
+    energy = p1 * t_app + p2 * t_pr
+    needed = max(p1, p2) / EFFICIENCY
+    motor = min(m for m in MOTORS_KW if m >= needed)
+    print(f"centrale {plant} : {fr(p1)} kW puis {fr(p2)} kW ; {fr(energy, 1)} kJ par cycle ; "
+          f"moteur ≥ {fr(needed)} kW -> {fr(motor, 1)} kW")
+```
+
+![Exercice 7 : puissance hydraulique au cours d'un cycle de 7 s ; centrale A : 2,36 kW pendant 2 s puis 17,7 kW pendant 5 s, 93,1 kJ ; centrale B : 2,36 kW puis 1,18 kW, 10,6 kJ](img/hyd-pompe-double-graphe.svg)
+
+**Sur le graphe.**
+
+- **La courbe rouge.** Pendant le pressage, la centrale A fournit 17,7 kW, dont presque tout part en chaleur dans le limiteur.
+- **La courbe verte.** La centrale B ne fournit que 1,18 kW pendant le pressage.
+- **Interprétation.** L'aire sous chaque courbe est l'énergie par cycle : 93,1 kJ contre 10,6 kJ. Le moteur se choisit sur la hauteur de la courbe, la facture et l'échauffement sur son aire.
+
 # Ce qu'il faut retenir
 
 - La puissance hydraulique est le produit de la pression et du débit.
@@ -485,11 +789,15 @@ print(f"pertes moyennes {mean_losses:.0f} W, huile à {oil_temperature:.1f} °C"
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Estimer une puissance de tête | $P = p Q / 600$, en bar, L/min et kW | Exercice 1 |
+| Trouver l'effort et la vitesse d'un vérin | $F = p S$ et $v = Q / S$ | Exercice 1 |
+| Estimer une puissance de tête | $P = p Q / 600$, en bar, L/min et kW | Exercice 2 |
 | Trouver la pression d'un vérin | $p = (F + p_{\text{retour}} S_{\text{ann}}) / S$ | Exemple travaillé |
-| Choisir un moteur | $P_{\text{absorbée}} = P_{\text{utile}} / \eta$ | Exercice 3 |
-| Compter la chaleur d'un circuit | $\Delta p \times Q$ pour chaque perte | Exercice 2 |
-| Prévoir la température de l'huile | $\theta = \theta_{\text{air}} + \overline{P} / (h S)$ | Exercice 3 |
+| Trouver le couple d'un moteur hydraulique | $C = \Delta p V_g / (2\pi)$ | Exercice 4 |
+| Comparer montage normal et différentiel | $F = p S_{\text{tige}}$, $v = Q / S_{\text{tige}}$ | Exercice 5 |
+| Choisir un moteur | $P_{\text{absorbée}} = P_{\text{utile}} / \eta$ | Exercice 6 |
+| Compter la chaleur d'un circuit | $\Delta p \times Q$ pour chaque perte | Exercice 3 |
+| Prévoir la température de l'huile | $\theta = \theta_{\text{air}} + \overline{P} / (h S)$ | Exercice 6 |
+| Choisir entre une pompe et une pompe double | $E = \int P \, \mathrm{d}t$, somme des $P \times \Delta t$ | Exercice 7 |
 
 # Ressources et liens
 
