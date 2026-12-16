@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : cycle de 20 s du moteur d&#x27;un convoyeur ; 6 kW pendant 2 s, 2,5 kW pendant 10 s, 0,5 kW pendant 2 s, 0 pendant 6 s</title>
+<rect x="1" y="1" width="858" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="100.0" y1="301.4" x2="700.0" y2="301.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="262.9" x2="700.0" y2="262.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="224.3" x2="700.0" y2="224.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="185.7" x2="700.0" y2="185.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="147.1" x2="700.0" y2="147.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="108.6" x2="700.0" y2="108.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="70.0" x2="700.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="157.1" y1="340.0" x2="157.1" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="214.3" y1="340.0" x2="214.3" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="271.4" y1="340.0" x2="271.4" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="328.6" y1="340.0" x2="328.6" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="385.7" y1="340.0" x2="385.7" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="442.9" y1="340.0" x2="442.9" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="500.0" y1="340.0" x2="500.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="557.1" y1="340.0" x2="557.1" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="614.3" y1="340.0" x2="614.3" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="671.4" y1="340.0" x2="671.4" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="96.0" y1="340.0" x2="714.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="344.0" x2="100.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="345.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">t (s)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="64.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">P (kW)</text>
+<line x1="157.1" y1="337.0" x2="157.1" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="157.1" y="358.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="214.3" y1="337.0" x2="214.3" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="214.3" y="358.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="271.4" y1="337.0" x2="271.4" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="271.4" y="358.0" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<line x1="328.6" y1="337.0" x2="328.6" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="328.6" y="358.0" font-size="12" fill="#374151" text-anchor="middle">8</text>
+<line x1="385.7" y1="337.0" x2="385.7" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="385.7" y="358.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="442.9" y1="337.0" x2="442.9" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="442.9" y="358.0" font-size="12" fill="#374151" text-anchor="middle">12</text>
+<line x1="500.0" y1="337.0" x2="500.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="500.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">14</text>
+<line x1="557.1" y1="337.0" x2="557.1" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="557.1" y="358.0" font-size="12" fill="#374151" text-anchor="middle">16</text>
+<line x1="614.3" y1="337.0" x2="614.3" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="614.3" y="358.0" font-size="12" fill="#374151" text-anchor="middle">18</text>
+<line x1="671.4" y1="337.0" x2="671.4" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="671.4" y="358.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<line x1="97.0" y1="301.4" x2="103.0" y2="301.4" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="305.4" font-size="12" fill="#374151" text-anchor="end">1</text>
+<line x1="97.0" y1="262.9" x2="103.0" y2="262.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="266.9" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="97.0" y1="224.3" x2="103.0" y2="224.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="228.3" font-size="12" fill="#374151" text-anchor="end">3</text>
+<line x1="97.0" y1="185.7" x2="103.0" y2="185.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="189.7" font-size="12" fill="#374151" text-anchor="end">4</text>
+<line x1="97.0" y1="147.1" x2="103.0" y2="147.1" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="151.1" font-size="12" fill="#374151" text-anchor="end">5</text>
+<line x1="97.0" y1="108.6" x2="103.0" y2="108.6" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="112.6" font-size="12" fill="#374151" text-anchor="end">6</text>
+<line x1="97.0" y1="70.0" x2="103.0" y2="70.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="74.0" font-size="12" fill="#374151" text-anchor="end">7</text>
+<polygon points="100.0,340.0 100.0,108.6 157.1,108.6 157.1,243.6 442.9,243.6 442.9,320.7 500.0,320.7 500.0,340.0 671.4,340.0 671.4,340.0" fill="#2563eb" fill-opacity="0.22" stroke="#2563eb" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="128.6" y="98.6" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">6 kW, 2 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="233.6" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">2,5 kW, 10 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="508.6" y="305.3" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">0,5 kW, 2 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="585.7" y="328.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">arrêt, 6 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : un cycle de convoyeur de 20 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">démarrage, transport, freinage, arrêt ; le cycle se répète</text>
+</svg>

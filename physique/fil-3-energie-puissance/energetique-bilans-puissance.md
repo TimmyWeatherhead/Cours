@@ -59,13 +59,13 @@ On obtient la puissance du moteur à choisir.
 
 <!-- zone-niveau puissance-coupe : Terminale → BAC+2 -->
 ::: niveau Terminale
-Le **fraisage** est un usinage : une fraise, outil qui tourne sur lui-même, avance dans la pièce et enlève la matière en copeaux. À chaque minute, elle découpe un pavé de matière dont les trois dimensions sont la **profondeur de passe** $a_p$ (l'épaisseur enlevée), l'**engagement radial** $a_e$ (la largeur attaquée par la fraise) et la **vitesse d'avance** $v_f$ (la longueur parcourue en une minute). Le volume enlevé par minute est celui d'un pavé : $Q = a_p \times a_e \times v_f$. Exemple du cours (exercice 1) : avec $a_p = 3$ mm, $a_e = 20$ mm et $v_f = 400$ mm/min, $Q = 3 \times 20 \times 400 = 24\,000$ mm³ par minute, soit $24\,000 \div 60 = 400$ mm³ par seconde.
+Le **fraisage** est un usinage : une fraise, outil qui tourne sur lui-même, avance dans la pièce et enlève la matière en copeaux. À chaque minute, elle découpe un pavé de matière dont les trois dimensions sont la **profondeur de passe** $a_p$ (l'épaisseur enlevée), l'**engagement radial** $a_e$ (la largeur attaquée par la fraise) et la **vitesse d'avance** $v_f$ (la longueur parcourue en une minute). Le volume enlevé par minute est celui d'un pavé : $Q = a_p \times a_e \times v_f$. Exemple du cours (exercice 2) : avec $a_p = 3$ mm, $a_e = 20$ mm et $v_f = 400$ mm/min, $Q = 3 \times 20 \times 400 = 24\,000$ mm³ par minute, soit $24\,000 \div 60 = 400$ mm³ par seconde.
 
 Couper la matière demande de l'énergie : environ 2 J pour chaque millimètre cube d'un acier courant, 0,7 J pour un alliage d'aluminium, plus tendre. Ce nombre, en joules par millimètre cube, s'appelle l'**énergie spécifique de coupe** $k_c$. La puissance étant l'énergie transférée par seconde, l'outil dépense $400 \times 2 = 800$ J par seconde, soit 800 W. Le vocabulaire de l'usinage et l'énergie spécifique de coupe ne sont pas au programme de Terminale : ils sont enseignés en BUT GMP, et ce cours de 2e année les emploie.
 :::
 
 ::: niveau BAC+1
-En fraisage, la fraise enlève à chaque minute un pavé de matière de volume $Q = a_p \times a_e \times v_f$ : la profondeur de passe $a_p$, multipliée par l'engagement radial $a_e$ et par la vitesse d'avance $v_f$. Exemple du cours (exercice 1) : $Q = 3 \times 20 \times 400 = 24\,000$ mm³/min, soit 400 mm³/s. Chaque millimètre cube enlevé demande une énergie $k_c$, l'**énergie spécifique de coupe**, qui dépend de la matière : environ 2 J/mm³ pour un acier courant, 0,7 J/mm³ pour un alliage d'aluminium. Pour l'acier, la coupe dépense donc $400 \times 2 = 800$ J chaque seconde : $P_c = 800$ W. Ce calcul, qui part d'un réglage d'usinage pour aboutir à une puissance, est celui du dimensionnement étudié en 2e année.
+En fraisage, la fraise enlève à chaque minute un pavé de matière de volume $Q = a_p \times a_e \times v_f$ : la profondeur de passe $a_p$, multipliée par l'engagement radial $a_e$ et par la vitesse d'avance $v_f$. Exemple du cours (exercice 2) : $Q = 3 \times 20 \times 400 = 24\,000$ mm³/min, soit 400 mm³/s. Chaque millimètre cube enlevé demande une énergie $k_c$, l'**énergie spécifique de coupe**, qui dépend de la matière : environ 2 J/mm³ pour un acier courant, 0,7 J/mm³ pour un alliage d'aluminium. Pour l'acier, la coupe dépense donc $400 \times 2 = 800$ J chaque seconde : $P_c = 800$ W. Ce calcul, qui part d'un réglage d'usinage pour aboutir à une puissance, est celui du dimensionnement étudié en 2e année.
 :::
 
 ::: niveau BAC+2
@@ -86,13 +86,13 @@ L'acier demande plus d'énergie que l'aluminium.
 
 <!-- zone-niveau integrale-puissance : Terminale → BAC+2 -->
 ::: niveau Terminale
-Sur un cycle d'usinage, la puissance ne reste pas constante : l'axe accélère, avance à vitesse constante, puis freine. Pendant une phase à puissance constante, l'énergie transférée vaut $E = P \times \Delta t$, comme en Première. Sur le graphique de $P$ en fonction du temps, ce produit est l'aire d'un rectangle de hauteur $P$ et de largeur $\Delta t$ : dans l'exercice 2, le palier à 200 W pendant 2 s transfère $200 \times 2 = 400$ J.
+Sur un cycle d'usinage, la puissance ne reste pas constante : l'axe accélère, avance à vitesse constante, puis freine. Pendant une phase à puissance constante, l'énergie transférée vaut $E = P \times \Delta t$, comme en Première. Sur le graphique de $P$ en fonction du temps, ce produit est l'aire d'un rectangle de hauteur $P$ et de largeur $\Delta t$ : dans l'exercice 3, le palier à 200 W pendant 2 s transfère $200 \times 2 = 400$ J.
 
-Quand la puissance varie, on découpe la durée en petits intervalles sur lesquels elle change peu, et l'on additionne les petits rectangles : l'énergie est l'**aire sous la courbe** $P(t)$. En mathématiques, le programme de Terminale appelle cette aire l'[intégrale](../../mathematiques/fil-1-linearite/integrales.md) de la fonction $P$, continue et positive, sur l'intervalle de temps, et la calcule avec une primitive. Exemple du cours (exercice 2) : pendant l'accélération, la puissance monte régulièrement de 0 à 200 W en 2 s ; l'aire sous la courbe est celle d'un triangle de base 2 s et de hauteur 200 W, soit $2 \times 200 \div 2 = 200$ J. Calculer en physique un travail comme l'intégrale de la puissance n'est pas au programme de physique-chimie de Terminale : c'est une méthode du BUT GMP, employée dans ce cours de 2e année.
+Quand la puissance varie, on découpe la durée en petits intervalles sur lesquels elle change peu, et l'on additionne les petits rectangles : l'énergie est l'**aire sous la courbe** $P(t)$. En mathématiques, le programme de Terminale appelle cette aire l'[intégrale](../../mathematiques/fil-1-linearite/integrales.md) de la fonction $P$, continue et positive, sur l'intervalle de temps, et la calcule avec une primitive. Exemple du cours (exercice 3) : pendant l'accélération, la puissance monte régulièrement de 0 à 200 W en 2 s ; l'aire sous la courbe est celle d'un triangle de base 2 s et de hauteur 200 W, soit $2 \times 200 \div 2 = 200$ J. Calculer en physique un travail comme l'intégrale de la puissance n'est pas au programme de physique-chimie de Terminale : c'est une méthode du BUT GMP, employée dans ce cours de 2e année.
 :::
 
 ::: niveau BAC+1
-Sur un cycle d'usinage, la puissance ne reste pas constante : l'axe accélère, avance à vitesse constante, puis freine. Pour une phase à puissance constante, l'énergie vaut $P \times \Delta t$ ; dans l'exercice 2, le palier transfère $200 \times 2 = 400$ J. Quand la puissance varie, on additionne une infinité de petits produits $P(t) \, \mathrm{d}t$ : c'est l'[intégrale](../../mathematiques/fil-1-linearite/integrales.md) de la puissance, vue en Terminale comme l'**aire sous la courbe**. Pendant l'accélération de l'exercice 2, $P(t) = 100 \, t$ en watts, et l'intégrale de 0 à 2 s, calculée avec la primitive $50 \, t^2$, vaut 200 J.
+Sur un cycle d'usinage, la puissance ne reste pas constante : l'axe accélère, avance à vitesse constante, puis freine. Pour une phase à puissance constante, l'énergie vaut $P \times \Delta t$ ; dans l'exercice 3, le palier transfère $200 \times 2 = 400$ J. Quand la puissance varie, on additionne une infinité de petits produits $P(t) \, \mathrm{d}t$ : c'est l'[intégrale](../../mathematiques/fil-1-linearite/integrales.md) de la puissance, vue en Terminale comme l'**aire sous la courbe**. Pendant l'accélération de l'exercice 3, $P(t) = 100 \, t$ en watts, et l'intégrale de 0 à 2 s, calculée avec la primitive $50 \, t^2$, vaut 200 J.
 :::
 
 ::: niveau BAC+2
@@ -202,7 +202,7 @@ $$P_{\text{réseau}} = \frac{0{,}936}{0{,}97} \approx 0{,}965 \text{ kW}$$
 
 - **Les trois flèches rouges.** Le variateur perd ≈ 28,9 W, le moteur ≈ 93,6 W, la transmission ≈ 42,1 W : le moteur reste la première source de chaleur.
 - **La bande d'arrivée.** Elle représente 800 W sur ≈ 964,6 W, soit un rendement global de ≈ 0,829.
-- **Interprétation.** Pour réduire la facture, on choisit d'abord un moteur de meilleur rendement ; c'est l'objet de l'exercice 3.
+- **Interprétation.** Pour réduire la facture, on choisit d'abord un moteur de meilleur rendement ; c'est l'objet de l'exercice 6.
 
 # Pièges classiques
 
@@ -218,7 +218,82 @@ $$P_{\text{réseau}} = \frac{0{,}936}{0{,}97} \approx 0{,}965 \text{ kW}$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Puissance de coupe et couple du moteur
+## Exercice 1 — Remonter la chaîne d'une broche
+
+**Difficulté : 1/5**
+
+**Énoncé.** L'outil d'une perceuse à colonne demande une puissance de coupe de 2,4 kW. La transmission par courroie a un rendement de 0,90 et le moteur électrique un rendement de 0,85.
+
+1. Calculer la puissance mécanique que le moteur doit fournir sur son arbre.
+2. Calculer la puissance électrique absorbée par le moteur.
+3. Calculer les pertes et le rendement global de la chaîne.
+4. Choisir le moteur parmi 2,2 kW, 3 kW et 4 kW.
+
+**Solution**
+
+1. **Arbre moteur.** $P_m = 2{,}4 / 0{,}90 \approx 2{,}667$ kW.
+2. **Puissance absorbée.** $P_a = 2{,}667 / 0{,}85 \approx 3{,}137$ kW.
+3. **Pertes.** $3{,}137 - 2{,}4 \approx 0{,}737$ kW ; rendement global $0{,}90 \times 0{,}85 = 0{,}765$.
+4. **Choix.** Le moteur de 2,2 kW est trop faible pour fournir 2,667 kW ; on retient **3 kW**.
+
+::: demonstration
+
+**Données.** $P_c = 2{,}4$ kW ; $\eta_t = 0{,}90$ ; $\eta_m = 0{,}85$ ; tailles normalisées 2,2 kW, 3 kW et 4 kW.
+
+**On cherche.** La puissance sur l'arbre du moteur, la puissance absorbée, les pertes et la taille du moteur.
+
+**Raisonnement.** Démonstration directe : on part du besoin de l'outil et l'on remonte la chaîne en divisant par le rendement de chaque bloc.
+
+**Étape 1, transmission.** Elle reçoit $P_m$ et rend $\eta_t \, P_m = P_c$ :
+
+$$P_m = \frac{P_c}{\eta_t} = \frac{2{,}4}{0{,}90} \approx 2{,}667 \text{ kW}$$
+
+**Étape 2, moteur.** De même, $\eta_m \, P_a = P_m$ :
+
+$$P_a = \frac{P_m}{\eta_m} = \frac{2{,}667}{0{,}85} \approx 3{,}137 \text{ kW}$$
+
+**Étape 3, pertes.** Elles valent $P_a - P_c \approx 0{,}737$ kW. Le rendement global est le produit des rendements :
+
+$$\eta = \eta_t \times \eta_m = 0{,}90 \times 0{,}85 = 0{,}765$$
+
+**Étape 4, choix.** La puissance nominale d'un moteur est celle qu'il fournit sur son arbre. Elle doit dépasser 2,667 kW : 2,2 kW ne suffit pas, 3 kW convient.
+
+**Conclusion.** Le moteur de 3 kW absorbe environ 3,137 kW au réseau pour 2,4 kW de coupe.
+
+:::
+
+```python run
+CUTTING_POWER_KW = 2.4
+TRANSMISSION_EFFICIENCY = 0.90
+MOTOR_EFFICIENCY = 0.85
+STANDARD_MOTORS_KW = (2.2, 3.0, 4.0)
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+shaft_power = CUTTING_POWER_KW / TRANSMISSION_EFFICIENCY
+absorbed_power = shaft_power / MOTOR_EFFICIENCY
+losses = absorbed_power - CUTTING_POWER_KW
+overall = TRANSMISSION_EFFICIENCY * MOTOR_EFFICIENCY
+chosen = min(size for size in STANDARD_MOTORS_KW if size >= shaft_power)
+print(f"puissance sur l'arbre : {fr(shaft_power)} kW")
+print(f"puissance absorbée : {fr(absorbed_power)} kW ; pertes : {fr(losses)} kW")
+print(f"rendement global : {fr(overall)} ; moteur choisi : {fr(chosen, 1)} kW")
+```
+
+![Exercice 1 : chaîne d'une perceuse ; ≈ 3,137 kW absorbés au réseau, moteur de rendement 0,85, ≈ 2,667 kW sur l'arbre, transmission de rendement 0,90, 2,4 kW à l'outil ; pertes ≈ 0,471 kW dans le moteur et ≈ 0,267 kW dans la transmission](img/bil-chaine-perceuse.svg)
+
+**Sur le schéma.**
+
+- **De droite à gauche.** On part des 2,4 kW de l'outil et l'on divise par 0,90, puis par 0,85.
+- **Les flèches rouges.** Le moteur perd ≈ 0,471 kW, la transmission ≈ 0,267 kW.
+- **Interprétation.** Le moteur se choisit d'après la puissance sur son arbre, 2,667 kW, et non d'après la puissance de coupe.
+
+## Exercice 2 — Puissance de coupe et couple du moteur
+
+**Difficulté : 2/5**
 
 Fraisage d'une embase en acier : profondeur de passe $a_p = 3$ mm, engagement radial $a_e = 20$ mm, vitesse d'avance $v_f = 400$ mm/min, énergie spécifique de coupe $k_c = 2$ J/mm³. Entre le moteur et la broche, la transmission a un rendement de 0,85. Le moteur tourne à 1 450 tr/min.
 
@@ -321,7 +396,9 @@ print(f"avance maximale avec 1,1 kW : {vf_max:.1f} mm/min")
 - **Droite bleue.** La puissance du moteur est plus grande, du rapport $1 / 0{,}85$.
 - **Interprétation.** La droite bleue croise la limite du moteur, 1,1 kW, à 467,5 mm/min : au-delà, il faudrait le moteur de 1,5 kW.
 
-## Exercice 2 — Le cycle d'un axe de commande numérique
+## Exercice 3 — Le cycle d'un axe de commande numérique
+
+**Difficulté : 3/5**
 
 Un axe de commande numérique pousse une table contre une force résistante constante de 400 N, parallèle au déplacement. Sa vitesse suit le cycle suivant :
 
@@ -405,7 +482,177 @@ print(f"W = {W:.1f} J ; P max = {P_max:.0f} W ; P moyenne = {W / 5:.0f} W")
 - **La droite rouge en pointillés.** La puissance moyenne, 140 W, donne la même aire de 700 J sur 5 s.
 - **Interprétation.** Le moteur doit tenir le palier à 200 W : la puissance moyenne sert à chiffrer l'énergie, pas à choisir le moteur.
 
-## Exercice 3 — Le bilan annuel d'une fraiseuse (exercice pivot : énergie et coût)
+## Exercice 4 — La puissance de coupe en tournage
+
+**Difficulté : 3/5**
+
+**Énoncé.** On chariote un arbre en acier de diamètre 60 mm. Profondeur de passe $a_p = 2$ mm, avance $f = 0{,}2$ mm par tour, vitesse de coupe $v_c = 180$ m/min. L'effort de coupe vaut $F_c = k_c \, a_p \, f$, avec $k_c = 2000$ N/mm² pour cet acier. La chaîne entre le moteur et la broche a un rendement de 0,80.
+
+1. Calculer l'effort de coupe $F_c$.
+2. Calculer la puissance de coupe $P_c = F_c \, v_c$, puis la retrouver avec le débit de copeaux.
+3. Calculer la puissance que le moteur doit fournir.
+4. Calculer la fréquence de rotation de la broche et le couple sur la pièce.
+
+**Solution**
+
+1. **Effort.** $F_c = 2000 \times 2 \times 0{,}2 = 800$ N.
+2. **Puissance.** $v_c = 180 / 60 = 3$ m/s, donc $P_c = 800 \times 3 = 2400$ W. Débit : $2 \times 0{,}2 \times 3000 = 1200$ mm³/s, et $1200 \times 2 = 2400$ W.
+3. **Moteur.** $P_m = 2400 / 0{,}80 = 3000$ W.
+4. **Broche.** $N = 180 / (\pi \times 0{,}06) \approx 955$ tr/min ; $C = 800 \times 0{,}03 = 24$ N·m.
+
+::: demonstration
+
+**Données.** $D = 60$ mm ; $a_p = 2$ mm ; $f = 0{,}2$ mm/tr ; $v_c = 180$ m/min ; $k_c = 2000$ N/mm², soit 2 J/mm³ ; $\eta = 0{,}80$.
+
+**On cherche.** L'effort et la puissance de coupe, la puissance du moteur, la fréquence de rotation et le couple de la broche.
+
+**Raisonnement.** Démonstration directe : la puissance d'une force dont le point d'application avance dans sa direction est le produit de la force par la vitesse ; on la contrôle par le débit de copeaux, comme en fraisage.
+
+**Étape 1, effort de coupe.** La section du copeau vaut $a_p \times f = 0{,}4$ mm² :
+
+$$F_c = k_c \, a_p \, f = 2000 \times 0{,}4 = 800 \text{ N}$$
+
+**Étape 2, puissance de coupe.** La matière défile devant l'outil à $v_c = 3$ m/s :
+
+$$P_c = F_c \, v_c = 800 \times 3 = 2400 \text{ W}$$
+
+Contrôle : la section de 0,4 mm² défile à 3000 mm/s, soit un débit $Q = 1200$ mm³/s ; à 2 J/mm³, la coupe dépense $1200 \times 2 = 2400$ J chaque seconde.
+
+**Étape 3, moteur.**
+
+$$P_m = \frac{P_c}{\eta} = \frac{2400}{0{,}80} = 3000 \text{ W}$$
+
+**Étape 4, broche.** Un point de la surface parcourt $\pi D$ à chaque tour :
+
+$$N = \frac{v_c}{\pi D} = \frac{180}{\pi \times 0{,}06} \approx 954{,}9 \text{ tr/min}$$
+
+Le couple vaut $C = F_c \times D / 2 = 800 \times 0{,}03 = 24$ N·m. Contrôle : $\omega = 2 \pi N / 60 = v_c / R = 100$ rad/s, et $C \, \omega = 24 \times 100 = 2400$ W.
+
+**Conclusion.** La coupe demande 2,4 kW, soit 3 kW au moteur ; la broche tourne à environ 955 tr/min avec un couple de 24 N·m.
+
+:::
+
+```python run
+from math import pi
+
+DIAMETER_MM = 60
+DEPTH_MM = 2
+FEED_MM_PER_REV = 0.2
+CUTTING_SPEED_M_PER_MIN = 180
+SPECIFIC_FORCE_N_PER_MM2 = 2000
+EFFICIENCY = 0.80
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+force = SPECIFIC_FORCE_N_PER_MM2 * DEPTH_MM * FEED_MM_PER_REV
+speed = CUTTING_SPEED_M_PER_MIN / 60
+cutting_power = force * speed
+flow = DEPTH_MM * FEED_MM_PER_REV * speed * 1000
+energy_per_mm3 = SPECIFIC_FORCE_N_PER_MM2 / 1000
+print(f"effort de coupe : {fr(force, 0)} N ; puissance de coupe : {fr(cutting_power, 0)} W")
+print(f"débit : {fr(flow, 0)} mm³/s ; contrôle : {fr(flow * energy_per_mm3, 0)} W")
+print(f"puissance du moteur : {fr(cutting_power / EFFICIENCY, 0)} W")
+radius = DIAMETER_MM / 2000
+rotation = CUTTING_SPEED_M_PER_MIN / (pi * DIAMETER_MM / 1000)
+torque = force * radius
+print(f"fréquence de rotation : {fr(rotation)} tr/min ; couple : {fr(torque, 0)} N·m")
+print(f"contrôle : C × ω = {fr(torque * speed / radius, 0)} W")
+```
+
+![Exercice 4 : section d'un arbre de diamètre 60 mm qui tourne à ≈ 955 tr/min ; l'outil exerce sur la pièce l'effort de coupe Fc = 800 N, tangent, opposé au défilement de la surface à vc = 3 m/s ; couple sur la pièce 24 N·m ; puissance de coupe 2400 W](img/bil-tournage.svg)
+
+**Sur le schéma.**
+
+- **La flèche orange.** L'effort de l'outil sur la pièce est tangent, à 30 mm de l'axe : il crée un couple résistant de 24 N·m, que la broche doit vaincre.
+- **La flèche bleue.** La surface défile à 3 m/s devant l'outil.
+- **Interprétation.** La puissance se calcule indifféremment côté translation, $800 \times 3$, ou côté rotation, $24 \times 100$ : c'est la même énergie par seconde.
+
+## Exercice 5 — La presse et son volant d'inertie
+
+**Difficulté : 4/5**
+
+**Énoncé.** Pendant la descente d'une presse, de $t = 0$ à $t = 3$ s, la puissance absorbée par l'emboutissage vaut $P(t) = 4 \, t \, (3 - t)$, en kilowatts. La presse frappe une pièce toutes les 10 s et ne travaille pas entre deux frappes.
+
+1. Calculer le travail fourni à la pièce pendant une frappe.
+2. Calculer la puissance maximale et l'instant où elle est atteinte.
+3. Calculer la puissance moyenne sur la frappe, puis sur le cycle de 10 s.
+4. Un volant d'inertie permet au moteur de fournir la puissance moyenne du cycle en continu. Quelle énergie le volant doit-il rendre pendant la frappe ?
+
+**Solution**
+
+1. **Travail.** $W = \int_0^3 (12 \, t - 4 \, t^2) \, \mathrm{d}t = 54 - 36 = 18$ kJ.
+2. **Maximum.** $P'(t) = 12 - 8 \, t$ s'annule en $t = 1{,}5$ s ; $P(1{,}5) = 9$ kW.
+3. **Moyennes.** Sur la frappe, $18 / 3 = 6$ kW ; sur le cycle, $18 / 10 = 1{,}8$ kW.
+4. **Volant.** Pendant les 3 s, le moteur fournit $1{,}8 \times 3 = 5{,}4$ kJ ; le volant rend $18 - 5{,}4 = 12{,}6$ kJ, qu'il récupère pendant les 7 s de repos.
+
+::: demonstration
+
+**Données.** $P(t) = 4 \, t \, (3 - t)$ kW pour $0 \leq t \leq 3$ s ; $P = 0$ de 3 s à 10 s ; période $T = 10$ s.
+
+**On cherche.** Le travail d'une frappe, la puissance maximale, les puissances moyennes et l'énergie rendue par le volant.
+
+**Raisonnement.** Démonstration directe : le travail est l'intégrale de la puissance ; le maximum s'obtient par la dérivée ; la puissance moyenne est le travail divisé par la durée.
+
+**Étape 1, travail.** On développe $P(t) = 12 \, t - 4 \, t^2$, dont une primitive est $6 \, t^2 - 4 \, t^3 / 3$ :
+
+$$W = \int_0^3 (12 \, t - 4 \, t^2) \, \mathrm{d}t = \left[ 6 \, t^2 - \frac{4}{3} \, t^3 \right]_0^3 = 54 - 36 = 18 \text{ kJ}$$
+
+Les kilowatts multipliés par des secondes donnent des kilojoules.
+
+**Étape 2, maximum.** $P'(t) = 12 - 8 \, t$ est positive avant 1,5 s et négative après : $P$ est maximale en $t = 1{,}5$ s, où $P(1{,}5) = 4 \times 1{,}5 \times 1{,}5 = 9$ kW.
+
+**Étape 3, moyennes.**
+
+$$\bar{P}_{\text{frappe}} = \frac{18}{3} = 6 \text{ kW} \qquad \bar{P}_{\text{cycle}} = \frac{18}{10} = 1{,}8 \text{ kW}$$
+
+**Étape 4, volant.** Le moteur fournit 1,8 kW en continu, soit 5,4 kJ pendant la frappe. Le volant fournit le reste, puis le moteur le recharge pendant le repos :
+
+$$W_{\text{volant}} = 18 - 1{,}8 \times 3 = 12{,}6 \text{ kJ} \qquad 1{,}8 \times 7 = 12{,}6 \text{ kJ}$$
+
+**Conclusion.** Grâce au volant, un moteur d'environ 1,8 kW suffit, au lieu d'un moteur de 9 kW qui suivrait la pointe.
+
+:::
+
+```python run
+STROKE_S = 3.0
+CYCLE_S = 10.0
+STEPS = 30000
+
+
+def power_kw(time_s):
+    return 4 * time_s * (3 - time_s)
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+step = STROKE_S / STEPS
+work = sum(power_kw((k + 0.5) * step) * step for k in range(STEPS))
+peak_time = max((k * step for k in range(STEPS + 1)), key=power_kw)
+print(f"travail d'une frappe : {fr(work)} kJ")
+print(f"puissance maximale : {fr(power_kw(peak_time))} kW à t = {fr(peak_time)} s")
+cycle_mean = work / CYCLE_S
+print(f"moyenne sur la frappe : {fr(work / STROKE_S)} kW ; sur le cycle : {fr(cycle_mean)} kW")
+flywheel = work - cycle_mean * STROKE_S
+recharge = cycle_mean * (CYCLE_S - STROKE_S)
+print(f"énergie rendue par le volant : {fr(flywheel, 1)} kJ ; rechargée au repos : {fr(recharge, 1)} kJ")
+```
+
+![Exercice 5 : puissance d'une presse P(t) = 4t(3 − t) kW, de 0 à 3 s, nulle ensuite jusqu'à 10 s ; aire sous la courbe 18 kJ ; maximum 9 kW à 1,5 s ; moyenne 6 kW sur la frappe et 1,8 kW sur le cycle de 10 s](img/bil-presse.svg)
+
+**Sur le graphe.**
+
+- **L'aire bleue.** Elle vaut 18 kJ, le travail d'une frappe.
+- **Les deux droites.** 6 kW est la moyenne sur la frappe ; 1,8 kW est la moyenne sur le cycle, puissance que le moteur fournit en continu.
+- **Interprétation.** Pendant la frappe, la pièce reçoit 18 kJ et le moteur n'en fournit que 5,4 : le volant rend les 12,6 kJ manquants, puis le moteur le recharge pendant les 7 s de repos.
+
+## Exercice 6 — Le bilan annuel d'une fraiseuse
+
+**Difficulté : 4/5**
 
 La fraiseuse de l'exemple travaillé usine des embases. Par pièce, la coupe dure 2,0 min et appelle 964,6 W au réseau ; la manutention dure ensuite 0,5 min et appelle 150 W. La machine produit 8 h par jour, 220 jours par an. Le kilowattheure coûte 0,25 €.
 
@@ -512,6 +759,96 @@ print(f"moteur 0,93 : économie {E - E_neuf:.1f} kWh, {(E - E_neuf) * prix:.2f} 
 - **La partie rouge.** ≈ 231,8 kWh partent en chaleur dans la chaîne pendant la coupe.
 - **Interprétation.** Un gain de 3 points de rendement paraît modeste sur une machine ; sur un parc, il se compte en centaines d'euros par an, et il s'ajoute à chaque année de service du moteur.
 
+## Exercice 7 — Le moteur d'un convoyeur à cycle variable (exercice pivot : choisir sans surdimensionner)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Le moteur d'un convoyeur d'atelier répète un cycle de 20 s : démarrage chargé à 6 kW pendant 2 s, transport à 2,5 kW pendant 10 s, freinage à 0,5 kW pendant 2 s, puis arrêt pendant 6 s. Le catalogue propose des moteurs de 2,2 kW et de 3 kW. Le constructeur donne deux règles : le moteur ne chauffe pas trop si la **puissance équivalente** $P_{\text{éq}} = \sqrt{\sum P_k^2 \, \Delta t_k / T}$ ne dépasse pas sa puissance nominale ; il supporte en pointe 2 fois sa puissance nominale.
+
+![Exercice 7 : cycle de 20 s du moteur d'un convoyeur ; 6 kW pendant 2 s, 2,5 kW pendant 10 s, 0,5 kW pendant 2 s, 0 pendant 6 s](img/bil-convoyeur.svg)
+
+**Rappel.** [La valeur moyenne d'une fonction](../../mathematiques/fil-1-linearite/calcul-integral.md) sur un intervalle de longueur $T$ est son intégrale divisée par $T$ ; pour une fonction en escalier, l'intégrale est une somme de rectangles.
+
+**Rappel.** [Une moyenne pondérée](../../mathematiques/fil-4-statistiques/statistiques-descriptives.md) se calcule en multipliant chaque valeur par son effectif, ici sa durée, puis en divisant par l'effectif total.
+
+1. Calculer l'énergie d'un cycle et la puissance moyenne.
+2. Calculer la puissance équivalente.
+3. Le moteur de 2,2 kW convient-il ? Et celui de 3 kW ?
+4. Expliquer pourquoi la puissance moyenne seule aurait conduit à un mauvais choix.
+
+**Solution**
+
+1. **Énergie.** $6 \times 2 + 2{,}5 \times 10 + 0{,}5 \times 2 + 0 \times 6 = 38$ kJ ; $\bar{P} = 38 / 20 = 1{,}9$ kW.
+2. **Puissance équivalente.** $\sum P_k^2 \, \Delta t_k = 72 + 62{,}5 + 0{,}5 = 135$ ; $P_{\text{éq}} = \sqrt{135 / 20} \approx 2{,}598$ kW.
+3. **Choix.** Le moteur de 2,2 kW chaufferait, car 2,598 > 2,2, et sa pointe de 4,4 kW est sous les 6 kW du démarrage. Le moteur de 3 kW convient : 2,598 ≤ 3 et une pointe de 6 kW.
+4. **Piège.** La moyenne, 1,9 kW, passe sous 2,2 kW : elle oublie que l'échauffement croît comme le carré de la puissance et que le démarrage demande 6 kW.
+
+**Décision : retenir le moteur de 3 kW ; celui de 2,2 kW, choisi sur la puissance moyenne, chaufferait et calerait au démarrage.**
+
+::: demonstration
+
+**Données.** Phases $(P_k ; \Delta t_k)$ : (6 kW ; 2 s), (2,5 kW ; 10 s), (0,5 kW ; 2 s), (0 ; 6 s) ; $T = 20$ s ; moteurs de 2,2 kW et 3 kW, pointe admise 2 fois la puissance nominale.
+
+**On cherche.** L'énergie du cycle, les puissances moyenne et équivalente, puis le moteur qui respecte les deux règles.
+
+**Raisonnement.** Démonstration directe : l'énergie est l'aire sous la courbe en escalier ; la puissance moyenne est une moyenne pondérée par les durées ; la puissance équivalente applique la même moyenne aux carrés, puis prend la racine.
+
+**Étape 1, énergie et moyenne.** Chaque phase est un rectangle d'aire $P_k \, \Delta t_k$ :
+
+$$W = 12 + 25 + 1 + 0 = 38 \text{ kJ} \qquad \bar{P} = \frac{W}{T} = \frac{38}{20} = 1{,}9 \text{ kW}$$
+
+**Étape 2, puissance équivalente.** On pondère les carrés par les durées :
+
+$$\sum P_k^2 \, \Delta t_k = 36 \times 2 + 6{,}25 \times 10 + 0{,}25 \times 2 + 0 = 135$$
+
+On divise par la durée du cycle, puis on prend la racine :
+
+$$P_{\text{éq}} = \sqrt{\frac{135}{20}} = \sqrt{6{,}75} \approx 2{,}598 \text{ kW}$$
+
+**Étape 3, règle thermique.** Pour 2,2 kW : $2{,}598 > 2{,}2$, la règle n'est pas respectée. Pour 3 kW : $2{,}598 \leq 3$, elle l'est.
+
+**Étape 4, règle de pointe.** Le démarrage demande 6 kW. Le moteur de 2,2 kW n'admet que $2 \times 2{,}2 = 4{,}4$ kW ; celui de 3 kW admet $2 \times 3 = 6$ kW, juste ce qu'il faut.
+
+**Conclusion.** Seul le moteur de 3 kW respecte les deux règles. La puissance moyenne, 1,9 kW, sous-estime l'échauffement, car les phases fortes comptent au carré.
+
+:::
+
+```python run
+from math import sqrt
+
+PHASES = ((6.0, 2), (2.5, 10), (0.5, 2), (0.0, 6))   # (kW, s)
+CANDIDATES_KW = (2.2, 3.0)
+PEAK_FACTOR = 2
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+period = sum(duration for _, duration in PHASES)
+energy = sum(power * duration for power, duration in PHASES)
+squares = sum(power ** 2 * duration for power, duration in PHASES)
+mean_power = energy / period
+equivalent = sqrt(squares / period)
+peak = max(power for power, _ in PHASES)
+print(f"cycle : {period} s ; énergie : {fr(energy, 1)} kJ ; moyenne : {fr(mean_power, 2)} kW")
+print(f"somme des carrés : {fr(squares, 1)} ; puissance équivalente : {fr(equivalent)} kW")
+for rated in CANDIDATES_KW:
+    thermal_ok = equivalent <= rated
+    peak_ok = peak <= PEAK_FACTOR * rated
+    verdict = "convient" if thermal_ok and peak_ok else "ne convient pas"
+    print(f"moteur {fr(rated, 1)} kW : échauffement {'oui' if thermal_ok else 'non'}, "
+          f"pointe {fr(PEAK_FACTOR * rated, 1)} kW {'oui' if peak_ok else 'non'} → {verdict}")
+```
+
+![Exercice 7 : cycle du convoyeur comparé aux deux moteurs ; puissance moyenne 1,9 kW, puissance équivalente ≈ 2,598 kW ; moteur de 2,2 kW (pointe 4,4 kW) insuffisant ; moteur de 3 kW (pointe 6 kW) suffisant](img/bil-convoyeur-graphe.svg)
+
+**Sur le graphe.**
+
+- **Les deux droites vertes.** La moyenne, 1,9 kW, passe sous 2,2 kW ; la puissance équivalente, ≈ 2,598 kW, passe au-dessus.
+- **Les deux pointillés rouges.** La pointe admise par le moteur de 2,2 kW, 4,4 kW, reste sous le démarrage à 6 kW ; celle du moteur de 3 kW l'atteint.
+- **Interprétation.** Un moteur se choisit sur sa pointe et sur sa puissance équivalente, jamais sur sa seule puissance moyenne.
+
 # Ce qu'il faut retenir
 
 - On dimensionne en partant du besoin de l'outil et en divisant par chaque rendement ; on audite en multipliant depuis le réseau.
@@ -527,13 +864,15 @@ print(f"moteur 0,93 : économie {E - E_neuf:.1f} kWh, {(E - E_neuf) * prix:.2f} 
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer une puissance de coupe | $P_c = a_p \, a_e \, v_f \, k_c / 60\,000$ | Exercice 1 |
-| Remonter la chaîne | diviser par chaque $\eta$ | Exemple travaillé |
-| Choisir un moteur | taille normalisée juste au-dessus de $P_m$ | Exemple travaillé |
-| Couple sur l'arbre moteur | $C = P_m / \omega$ | Exercice 1 |
-| Travail sur un cycle variable | $W = \int P(t) \, \mathrm{d}t$ | Exercice 2 |
-| Puissance maximale ou moyenne | max pour le moteur, moyenne pour l'énergie | Exercice 2 |
-| Énergie et coût annuels | $E = \sum P_k \, \Delta t_k$, en kWh | Exercice 3 |
+| Calculer une puissance de coupe | $P_c = a_p \, a_e \, v_f \, k_c / 60\,000$ | Exercice 2 |
+| Puissance de coupe en tournage | $P_c = F_c \, v_c$, avec $F_c = k_c \, a_p \, f$ | Exercice 4 |
+| Remonter la chaîne | diviser par chaque $\eta$ | Exemple travaillé, exercice 1 |
+| Choisir un moteur | taille normalisée juste au-dessus de $P_m$ | Exemple travaillé, exercice 1 |
+| Couple sur l'arbre moteur | $C = P_m / \omega$ | Exercices 2 et 4 |
+| Travail sur un cycle variable | $W = \int P(t) \, \mathrm{d}t$ | Exercices 3 et 5 |
+| Puissance maximale ou moyenne | max pour le moteur, moyenne pour l'énergie | Exercices 3 et 5 |
+| Moteur d'un cycle variable | $P_{\text{éq}} = \sqrt{\sum P_k^2 \, \Delta t_k / T}$ et pointe admise | Exercice 7 |
+| Énergie et coût annuels | $E = \sum P_k \, \Delta t_k$, en kWh | Exercice 6 |
 
 # Ressources et liens
 
