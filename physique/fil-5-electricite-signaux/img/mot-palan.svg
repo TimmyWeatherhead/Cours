@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : palan d&#x27;atelier ; le moteur à 1 430 tr/min entraîne un réducteur de rendement 0,9, qui fait tourner le tambour de diamètre 200 mm ; le câble lève une charge de 500 kg à 0,25 m/s</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la chaîne d&#x27;énergie du palan</text>
+<rect x="60.0" y="90.0" width="160.0" height="80.0" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="125.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">moteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="148.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">1 430 tr/min</text>
+<line x1="220.0" y1="130.0" x2="290.0" y2="130.0" stroke="#1f2937" stroke-width="4"/>
+<rect x="290.0" y="90.0" width="160.0" height="80.0" fill="#ea580c" fill-opacity="0.3" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="125.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">réducteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="148.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">rendement 0,9</text>
+<line x1="450.0" y1="130.0" x2="560.0" y2="130.0" stroke="#1f2937" stroke-width="4"/>
+<circle cx="620" cy="130" r="60" fill="#6b7280" fill-opacity="0.3" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="126.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">tambour</text>
+<line x1="560.0" y1="205.0" x2="680.0" y2="205.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="680.0" y1="205.0" x2="560.0" y2="205.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="225.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">Ø 200 mm</text>
+<line x1="680.0" y1="130.0" x2="680.0" y2="300.0" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="630.0" y="300.0" width="100.0" height="70.0" fill="#059669" fill-opacity="0.3" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="342.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">500 kg</text>
+<line x1="760.0" y1="340.0" x2="760.0" y2="270.0" stroke="#dc2626" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="772.0" y="300.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">0,25 m/s</text>
+<line x1="680.0" y1="380.0" x2="680.0" y2="405.0" stroke="#6b7280" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="692.0" y="404.0" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">poids</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="260.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">puissance : moteur → réducteur → tambour → câble</text>
+</svg>

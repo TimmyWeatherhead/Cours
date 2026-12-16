@@ -82,11 +82,11 @@ Un moteur ne passe pas de l'arrêt à sa vitesse en un instant, un four ne chauf
 ::: niveau Terminale
 Le nombre $\tau$ est une durée, en secondes : c'est le **temps caractéristique** du système, comme $\tau = RC$ pour la charge d'un condensateur ; l'automatique l'appelle **constante de temps**. Plus $\tau$ est grand, plus le système est lent. Comme $1 - e^{-1} \approx 0{,}63$, la sortie a parcouru ≈ 63 % du chemin à $t = \tau$ ; comme $1 - e^{-3} \approx 0{,}95$, elle en a parcouru ≈ 95 % à $t = 3\tau$.
 
-Exemple du cours (exercice 2) : un axe de machine, de constante de temps $\tau = 0{,}4$ s, part de l'arrêt pour atteindre 1 000 tr/min ; il tourne à ≈ 632 tr/min au bout de 0,4 s, et à ≈ 950 tr/min au bout de $3 \times 0{,}4 = 1{,}2$ s. Le **temps de réponse à 5 %** est l'instant à partir duquel la sortie reste à moins de 5 % de sa valeur finale : il vaut ≈ $3\tau$, ici ≈ 1,2 s. Ce critère de rapidité n'est pas au programme de physique-chimie de Terminale : il est employé après le bac, en BUT GMP, dans ce cours.
+Exemple du cours (exercice 3) : un axe de machine, de constante de temps $\tau = 0{,}4$ s, part de l'arrêt pour atteindre 1 000 tr/min ; il tourne à ≈ 632 tr/min au bout de 0,4 s, et à ≈ 950 tr/min au bout de $3 \times 0{,}4 = 1{,}2$ s. Le **temps de réponse à 5 %** est l'instant à partir duquel la sortie reste à moins de 5 % de sa valeur finale : il vaut ≈ $3\tau$, ici ≈ 1,2 s. Ce critère de rapidité n'est pas au programme de physique-chimie de Terminale : il est employé après le bac, en BUT GMP, dans ce cours.
 :::
 
 ::: niveau BAC+1
-La **constante de temps** $\tau$, en secondes, mesure la lenteur du système. En $t = \tau$, $y(\tau) = y_\infty \left(1 - e^{-1}\right) \approx 0{,}63 \, y_\infty$ : la sortie a parcouru ≈ 63 % du chemin ; en $t = 3\tau$, $1 - e^{-3} \approx 0{,}95$, soit ≈ 95 %. Le **temps de réponse à 5 %**, instant à partir duquel la sortie reste à moins de 5 % de sa valeur finale, vaut donc $\tau \ln 20 \approx 3\tau$. Sur la figure ci-dessous, $\tau = 0{,}5$ s : ≈ 63 % à 0,5 s, ≈ 95 % à 1,5 s ; pour l'axe de l'exercice 2, $\tau = 0{,}4$ s donne un temps de réponse de ≈ $3 \times 0{,}4 = 1{,}2$ s.
+La **constante de temps** $\tau$, en secondes, mesure la lenteur du système. En $t = \tau$, $y(\tau) = y_\infty \left(1 - e^{-1}\right) \approx 0{,}63 \, y_\infty$ : la sortie a parcouru ≈ 63 % du chemin ; en $t = 3\tau$, $1 - e^{-3} \approx 0{,}95$, soit ≈ 95 %. Le **temps de réponse à 5 %**, instant à partir duquel la sortie reste à moins de 5 % de sa valeur finale, vaut donc $\tau \ln 20 \approx 3\tau$. Sur la figure ci-dessous, $\tau = 0{,}5$ s : ≈ 63 % à 0,5 s, ≈ 95 % à 1,5 s ; pour l'axe de l'exercice 3, $\tau = 0{,}4$ s donne un temps de réponse de ≈ $3 \times 0{,}4 = 1{,}2$ s.
 :::
 
 ::: niveau BAC+2
@@ -170,7 +170,7 @@ $$y(t) = y_\infty \left(1 - e^{-t/\tau}\right)$$
 
 $$y(\tau) \approx 0{,}63 \, y_\infty \qquad y(3\tau) \approx 0{,}95 \, y_\infty$$
 
-Le temps de réponse à 5 % est l'instant où $y = 0{,}95 \, y_\infty$ ; on l'arrondit à $3\tau$ (calcul détaillé à l'exercice 2) :
+Le temps de réponse à 5 % est l'instant où $y = 0{,}95 \, y_\infty$ ; on l'arrondit à $3\tau$ (calcul détaillé à l'exercice 3) :
 
 $$t_{5\%} = \tau \ln 20 \approx 3\tau$$
 
@@ -277,7 +277,76 @@ Sans le terme I, la commande resterait à 16 % : trop peu pour rattraper 8 °C d
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — L'erreur statique d'un convoyeur
+## Exercice 1 — La montée en vitesse d'une broche
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une broche de tour, du premier ordre, part de l'arrêt et doit atteindre 3 000 tr/min. Sa constante de temps vaut $\tau = 0{,}2$ s.
+
+1. Calculer sa vitesse au bout de 0,2 s et l'erreur à cet instant.
+2. Calculer sa vitesse au bout de 0,6 s.
+3. Calculer son temps de réponse à 5 %.
+
+**Solution**
+
+1. **En $\tau$.** $3\,000 \times (1 - e^{-1}) \approx 1\,896$ tr/min ; l'erreur vaut $3\,000 - 1\,896 \approx 1\,104$ tr/min.
+2. **En $3\tau$.** $3\,000 \times (1 - e^{-3}) \approx 2\,851$ tr/min, soit ≈ 95 % de la vitesse finale.
+3. **Temps de réponse.** $t_{5\%} = 0{,}2 \times \ln 20 \approx 0{,}6$ s.
+
+::: demonstration
+
+**Données.** $y_\infty = 3\,000$ tr/min ; $\tau = 0{,}2$ s ; instants 0,2 s et 0,6 s.
+
+**On cherche.** La vitesse aux deux instants, l'erreur en $t = \tau$ et le temps de réponse à 5 %.
+
+**Raisonnement.** Démonstration directe : on remplace $t$ dans la réponse du premier ordre, puis on applique la formule du temps de réponse.
+
+**Étape 1, vitesse en $\tau$.**
+
+$$y(0{,}2) = 3\,000 \left(1 - e^{-1}\right) \approx 1\,896 \text{ tr/min}$$
+
+L'erreur vaut $\varepsilon = 3\,000 - 1\,896 \approx 1\,104$ tr/min.
+
+**Étape 2, vitesse en $3\tau$.**
+
+$$y(0{,}6) = 3\,000 \left(1 - e^{-3}\right) \approx 2\,851 \text{ tr/min}$$
+
+**Étape 3, temps de réponse.**
+
+$$t_{5\%} = \tau \ln 20 = 0{,}2 \times \ln 20 \approx 0{,}6 \text{ s}$$
+
+**Conclusion.** La broche tourne à environ 1 896 tr/min au bout de 0,2 s et à environ 2 851 tr/min au bout de 0,6 s ; son temps de réponse à 5 % vaut environ 0,6 s.
+
+:::
+
+```python run
+from math import exp, log
+
+FINAL_RPM = 3000
+TAU_S = 0.2
+
+
+def fr(value, digits=0):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+for time in (TAU_S, 3 * TAU_S):
+    speed = FINAL_RPM * (1 - exp(-time / TAU_S))
+    print(f"t = {fr(time, 1)} s : {fr(speed)} tr/min ; erreur {fr(FINAL_RPM - speed)} tr/min")
+print(f"temps de réponse à 5 % : {fr(TAU_S * log(20), 2)} s")
+```
+
+![Exercice 1 : montée en vitesse de la broche, y(t) = 3 000 (1 − e^(−t / 0,2)) ; 1 896 tr/min à 0,2 s et 2 851 tr/min à 0,6 s ; la bande des 5 % commence à 2 850 tr/min](img/asv-broche.svg)
+
+**Sur le graphe.**
+
+- **La courbe bleue.** La vitesse monte vite au début, puis de plus en plus lentement vers 3 000 tr/min.
+- **Les deux points.** À 0,2 s, la broche a fait 63 % du chemin ; à 0,6 s, 95 %.
+- **Interprétation.** La tangente à l'origine coupe la droite des 3 000 tr/min en $t = \tau$ : c'est ainsi qu'on lit $\tau$ sur un relevé.
+
+## Exercice 2 — L'erreur statique d'un convoyeur
+
+**Difficulté : 2/5**
 
 Un convoyeur doit avancer à 1 m/s. Son variateur et son moteur forment un procédé de gain statique $K = 0{,}02$ m/s par % de commande. La boucle est corrigée en proportionnel.
 
@@ -361,7 +430,9 @@ print(f"Kp minimal pour 5 % : {(1 / 0.05 - 1) / K:.0f}")
 - **Les tirets verts.** La consigne, 1 m/s.
 - **Interprétation.** Multiplier $K_p$ par près de 5 ne fait que diviser l'erreur par 4 ; pour l'annuler, il faut le terme intégral.
 
-## Exercice 2 — Boucle ouverte contre boucle fermée
+## Exercice 3 — Boucle ouverte contre boucle fermée
+
+**Difficulté : 3/5**
 
 Un axe de machine a une constante de temps $\tau = 0{,}4$ s. En boucle ouverte, sa commande est réglée pour qu'il atteigne 1 000 tr/min. On le place dans une boucle fermée de consigne 1 000 tr/min, avec $K_p K = 4$.
 
@@ -455,7 +526,156 @@ print(f"fermée : τ = {tau_bf:.2f} s, finale {finale:.0f} tr/min, t5% = {3 * ta
 - **La courbe orange.** La boucle fermée monte 5 fois plus vite, mais plafonne à 800 tr/min.
 - **Interprétation.** La boucle fermée gagne en rapidité ; pour gagner aussi en précision, on ajoute le terme intégral.
 
-## Exercice 3 — Le régulateur PI d'un four (exercice pivot : le terme intégral prend le relais)
+## Exercice 4 — Les trois termes d'un PID d'axe
+
+**Difficulté : 3/5**
+
+**Énoncé.** L'axe X d'une fraiseuse est asservi en position par un PID de gains $K_p = 40$ %/mm, $K_i = 20$ %/(mm·s) et $K_d = 5$ %/(mm/s). À un instant donné, l'erreur vaut 0,5 mm, l'intégrale de l'erreur vaut 0,3 mm·s et l'erreur diminue de 2 mm/s.
+
+1. Calculer chacun des trois termes, puis la commande.
+2. Expliquer le signe du terme dérivé.
+3. La règle de mesure a un bruit : d'une milliseconde à la suivante, la mesure peut sauter de 0,01 mm. Quelle part de commande ce saut ajoute-t-il au terme dérivé ?
+
+**Solution**
+
+1. **Termes.** P : $40 \times 0{,}5 = 20$ % ; I : $20 \times 0{,}3 = 6$ % ; D : $5 \times (-2) = -10$ %. Commande : $u = 16$ %.
+2. **Signe de D.** L'erreur diminue vite : le terme D freine l'axe avant qu'il n'arrive sur la cote, ce qui évite le dépassement.
+3. **Bruit.** $0{,}01 / 0{,}001 = 10$ mm/s, soit $5 \times 10 = 50$ % de commande : le terme D amplifie le bruit, il faut filtrer la mesure.
+
+::: demonstration
+
+**Données.** $K_p = 40$ %/mm ; $K_i = 20$ %/(mm·s) ; $K_d = 5$ %/(mm/s) ; $\varepsilon = 0{,}5$ mm ; $\int \varepsilon \, \mathrm{d}t = 0{,}3$ mm·s ; $\mathrm{d}\varepsilon / \mathrm{d}t = -2$ mm/s ; saut de 0,01 mm en 1 ms.
+
+**On cherche.** Les trois termes du PID et la commande, puis l'effet du bruit sur le terme dérivé.
+
+**Raisonnement.** Démonstration directe : on applique la loi du PID terme à terme, puis on estime la dérivée du bruit par un taux de variation sur une période.
+
+**Étape 1, les trois termes.** On remplace chaque grandeur dans la loi du correcteur :
+
+$$u = K_p \, \varepsilon + K_i \int_0^t \varepsilon \, \mathrm{d}t + K_d \, \frac{\mathrm{d}\varepsilon}{\mathrm{d}t}$$
+
+Avec les valeurs, $u = 40 \times 0{,}5 + 20 \times 0{,}3 + 5 \times (-2) = 20 + 6 - 10 = 16$ %.
+
+**Étape 2, signe du terme D.** La dérivée de l'erreur est négative, donc le terme D est négatif : il retire de la commande pendant que l'axe s'approche vite de la cote.
+
+**Étape 3, bruit.** Un saut de 0,01 mm en 0,001 s donne un taux de variation de l'erreur :
+
+$$\frac{\Delta \varepsilon}{\Delta t} = \frac{0{,}01}{0{,}001} = 10 \text{ mm/s}$$
+
+Le terme dérivé varie alors de $5 \times 10 = 50$ %.
+
+**Conclusion.** La commande vaut 16 % : 20 % de P, 6 % de I et −10 % de D ; un bruit de 0,01 mm suffit à faire varier le terme D de 50 %, d'où le filtrage de la dérivée dans les variateurs.
+
+:::
+
+```python run
+KP = 40          # %/mm
+KI = 20          # %/(mm·s)
+KD = 5           # %/(mm/s)
+ERROR_MM = 0.5
+ERROR_INTEGRAL = 0.3      # mm·s
+ERROR_RATE = -2           # mm/s
+NOISE_MM = 0.01
+SAMPLE_S = 0.001
+
+
+def fr(value, digits=0):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+terms = {"P": KP * ERROR_MM, "I": KI * ERROR_INTEGRAL, "D": KD * ERROR_RATE}
+for name, value in terms.items():
+    print(f"terme {name} : {fr(value)} %")
+print(f"commande : {fr(sum(terms.values()))} %")
+noise_rate = NOISE_MM / SAMPLE_S
+print(f"bruit : {fr(noise_rate)} mm/s -> terme D {fr(KD * noise_rate)} %")
+```
+
+![Exercice 4 : barres des trois termes du PID ; P = 20 %, I = 6 %, D = −10 % ; la commande totale vaut 16 % ; le bruit de mesure ajouterait 50 % au terme D](img/asv-pid-axe.svg)
+
+**Sur le graphe.**
+
+- **Les barres.** P et I poussent l'axe vers la cote, D le retient.
+- **La barre de la commande.** Elle vaut la somme des trois termes, 16 %.
+- **Interprétation.** La barre grise du bruit, 50 %, est plus haute que la commande elle-même : sans filtre, le terme D ferait trembler l'axe.
+
+## Exercice 5 — Identifier une étuve, puis régler sa boucle
+
+**Difficulté : 4/5**
+
+**Énoncé.** On identifie l'étuve de cuisson de peinture d'un atelier, qui se comporte comme un premier ordre. Commandée à 50 % en boucle ouverte, elle finit par chauffer de 160 °C au-dessus de l'ambiante, et elle a pris 80 °C au bout de 10 min. On veut ensuite la régler en boucle fermée, avec un correcteur proportionnel, pour un temps de réponse à 5 % de 10 min au plus.
+
+1. Calculer le gain statique $K$ de l'étuve, en °C par %, et sa constante de temps $\tau$.
+2. Calculer la constante de temps en boucle fermée à viser, puis le plus petit gain $K_p$ qui convient.
+3. Avec $K_p = 1{,}04$ %/°C, calculer l'erreur statique relative. Conclure.
+
+**Solution**
+
+1. **Identification.** $K = 160 / 50 = 3{,}2$ °C/% ; la moitié de la valeur finale est atteinte en 600 s, donc $\tau = 600 / \ln 2 \approx 866$ s.
+2. **Réglage.** $\tau_{\text{bf}} \le 600 / \ln 20 \approx 200$ s, donc $1 + K_p K \ge 866 / 200 \approx 4{,}32$ et $K_p \ge 3{,}32 / 3{,}2 \approx 1{,}04$ %/°C.
+3. **Erreur.** $K_p K \approx 3{,}33$, donc $\varepsilon / c = 1 / 4{,}33 \approx 23$ % : l'étuve est assez rapide, mais elle reste nettement sous la consigne. Il faut un terme intégral.
+
+::: demonstration
+
+**Données.** Commande de 50 % ; élévation finale de 160 °C ; 80 °C au bout de $t_1 = 600$ s ; temps de réponse visé : 600 s au plus ; $K_p = 1{,}04$ %/°C.
+
+**On cherche.** Le gain $K$ et la constante $\tau$ de l'étuve, puis le gain $K_p$ minimal et l'erreur statique qu'il laisse.
+
+**Raisonnement.** Démonstration directe : on résout la réponse du premier ordre en $t_1$ pour trouver $\tau$, puis on retourne les formules de la boucle fermée.
+
+**Étape 1, gain et constante de temps.** Le gain vaut $K = 160 / 50 = 3{,}2$ °C/%. En $t_1$, la réponse vaut la moitié de sa valeur finale :
+
+$$1 - e^{-t_1 / \tau} = \frac{1}{2} \quad \Longleftrightarrow \quad \tau = \frac{t_1}{\ln 2} = \frac{600}{\ln 2} \approx 866 \text{ s}$$
+
+**Étape 2, boucle fermée.** Le temps de réponse vaut $\tau_{\text{bf}} \ln 20$, donc il faut $\tau_{\text{bf}} \le 600 / \ln 20 \approx 200$ s. Comme $\tau_{\text{bf}} = \tau / (1 + K_p K)$ :
+
+$$1 + K_p K \ge \frac{866}{200} \approx 4{,}32 \qquad K_p \ge \frac{3{,}32}{3{,}2} \approx 1{,}04 \text{ \%/°C}$$
+
+**Étape 3, erreur statique.** Avec $K_p = 1{,}04$ %/°C, $K_p K \approx 3{,}33$ et :
+
+$$\frac{\varepsilon}{c} = \frac{1}{1 + K_p K} \approx \frac{1}{4{,}33} \approx 0{,}23$$
+
+**Conclusion.** L'étuve a un gain de 3,2 °C/% et une constante de temps d'environ 866 s ; un gain $K_p$ de 1,04 %/°C tient les 10 min, mais laisse une erreur d'environ 23 % : seul un terme intégral peut l'annuler.
+
+:::
+
+```python run
+from math import log
+
+COMMAND_PCT = 50
+FINAL_RISE_C = 160
+RISE_AT_T1_C = 80
+T1_S = 600
+MAX_RESPONSE_S = 600
+KP = 1.04                # %/°C
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+gain = FINAL_RISE_C / COMMAND_PCT
+tau = -T1_S / log(1 - RISE_AT_T1_C / FINAL_RISE_C)
+print(f"K = {fr(gain, 1)} °C/% ; tau = {fr(tau, 0)} s")
+tau_closed_max = MAX_RESPONSE_S / log(20)
+kp_min = (tau / tau_closed_max - 1) / gain
+print(f"tau en boucle fermée ≤ {fr(tau_closed_max, 0)} s ; Kp ≥ {fr(kp_min)} %/°C")
+loop_gain = KP * gain
+print(f"Kp K = {fr(loop_gain)} ; erreur statique {fr(100 / (1 + loop_gain), 1)} % ; "
+      f"temps de réponse {fr(tau / (1 + loop_gain) * log(20), 0)} s")
+```
+
+![Exercice 5 : réponse de l'étuve en boucle ouverte, élévation qui tend vers 160 °C avec 80 °C à 600 s ; en boucle fermée avec Kp = 1,04 %/°C, élévation qui tend vers ≈ 123 °C pour une consigne de 160 °C et qui atteint 95 % de sa valeur finale vers 600 s](img/asv-etuve.svg)
+
+**Sur le graphe.**
+
+- **La courbe bleue.** En boucle ouverte, l'étuve a pris la moitié de son élévation finale à 600 s : c'est ce relevé qui donne $\tau$.
+- **La courbe orange.** En boucle fermée, la réponse est plus rapide mais plafonne vers 123 °C.
+- **Interprétation.** L'écart d'environ 37 °C avec la consigne de 160 °C est l'erreur statique de la correction proportionnelle.
+
+## Exercice 6 — Le régulateur PI d'un four
+
+**Difficulté : 4/5**
 
 Le four de trempe est régulé à 850 °C par un régulateur PI qui calcule sa commande toutes les 10 s, avec $K_p = 2$ %/°C et $K_i = 0{,}1$ %/(°C·s). Le terme intégral part de 0. Le thermocouple mesure successivement 830, 838, 844 et 848 °C aux instants 0, 10, 20 et 30 s.
 
@@ -531,6 +751,99 @@ print(f"P seul : erreur permanente {40 / kp:.0f} °C")
 - **Les parts orange.** Le terme I accumule l'erreur : 20, 32, 38, puis 40 %.
 - **Interprétation.** Quand la température arrive à la consigne, l'erreur s'annule mais la commande reste à 40 % : c'est le terme intégral qui la porte.
 
+## Exercice 7 — Régler la chauffe d'un four de revenu (exercice pivot : correcteur P ou PI)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un four de revenu se comporte comme un premier ordre : gain statique $K = 12$ °C par % de commande, au-dessus de l'ambiante de 20 °C, et constante de temps $\tau = 1\,200$ s. La commande des résistances est bornée entre 0 et 100 %. La consigne est 820 °C, soit une élévation de 800 °C. Le cahier des charges demande une erreur finale de 8 °C au plus, une mise en température à 95 % en moins de 25 min, et une commande qui ne tremble pas : le thermocouple a un bruit de ±1 °C, qui ne doit pas faire varier la commande de plus de ±5 %.
+
+![Exercice 7 : boucle de régulation du four de revenu ; la consigne de 820 °C est comparée à la mesure du thermocouple, le correcteur calcule la commande, bornée entre 0 et 100 %, qui alimente les résistances du four](img/asv-revenu.svg)
+
+**Rappel.** [Exponentielle et logarithme](../../mathematiques/fil-1-linearite/exponentielle-logarithme.md) : pour $0 < a < 1$, $e^{-t/\tau} = a$ équivaut à $t = -\tau \ln a = \tau \ln (1/a)$.
+
+**Rappel.** [Équations différentielles](../../mathematiques/fil-1-linearite/equations-differentielles.md) : la solution de $\tau \, y' + y = K u$ avec $y(0) = 0$ et $u$ constant est $y(t) = K u \left(1 - e^{-t/\tau}\right)$.
+
+1. En boucle ouverte, quelle commande faut-il, et quel est le temps de réponse à 5 % ? Le cahier des charges est-il tenu ?
+2. Avec un correcteur P, quel gain $K_p$ faut-il pour l'erreur de 8 °C ? Le bruit du thermocouple reste-t-il acceptable ?
+3. Au démarrage, la commande demandée dépasse 100 % : les résistances chauffent à fond. Calculer l'instant où le four atteint 95 % de l'élévation, soit 760 °C au-dessus de l'ambiante.
+4. Un correcteur PI de gain $K_p = 2$ %/°C convient-il ? Conclure.
+
+**Solution**
+
+1. **Boucle ouverte.** $u = 800 / 12 \approx 66{,}7$ % ; $t_{5\%} = 1\,200 \ln 20 \approx 3\,595$ s, soit ≈ 60 min : trop lent.
+2. **Correcteur P.** $1 + K_p K \ge 800 / 8 = 100$, donc $K_p \ge 99 / 12 = 8{,}25$ %/°C. Le bruit de ±1 °C fait varier la commande de $\pm 8{,}25$ % : plus que ±5 %, refusé.
+3. **Saturation.** À 100 %, $y(t) = 1\,200 (1 - e^{-t/1\,200})$ ; $y = 760$ °C pour $t = 1\,200 \ln (1\,200 / 440) \approx 1\,204$ s, soit ≈ 20 min, sous les 25 min.
+4. **Correcteur PI.** Le terme intégral annule l'erreur finale ; avec $K_p = 2$ %/°C, le bruit ne fait varier la commande que de ±2 %, et la chauffe à fond dure aussi ≈ 20 min.
+
+**Décision : correcteur PI avec $K_p = 2$ %/°C ; erreur finale nulle, mise en température en ≈ 20 min, commande stable à ±2 %.**
+
+::: demonstration
+
+**Données.** $K = 12$ °C/% ; $\tau = 1\,200$ s ; élévation visée 800 °C ; commande entre 0 et 100 % ; erreur ≤ 8 °C ; $t_{5\%} \le 1\,500$ s ; bruit ±1 °C, variation de commande ≤ ±5 %.
+
+**On cherche.** Le correcteur qui tient les trois exigences du cahier des charges.
+
+**Raisonnement.** Démonstration par disjonction des cas : on examine la boucle ouverte, le correcteur P, puis le correcteur PI, et on garde le seul qui tient les trois exigences.
+
+**Étape 1, boucle ouverte.** En régime établi, $y_\infty = K u$, donc $u = 800 / 12 \approx 66{,}7$ %. Le temps de réponse vaut $\tau \ln 20 \approx 3\,595$ s, plus que 1 500 s : refusé.
+
+**Étape 2, correcteur P.** L'erreur statique vaut $800 / (1 + K_p K)$ ; elle reste sous 8 °C si :
+
+$$1 + K_p K \ge \frac{800}{8} = 100 \qquad K_p \ge \frac{99}{12} = 8{,}25 \text{ \%/°C}$$
+
+Le terme P recopie le bruit multiplié par $K_p$ : ±1 °C donne ±8,25 % de commande, plus que ±5 % : refusé.
+
+**Étape 3, durée de la chauffe à fond.** Tant que la commande est bornée à 100 %, le four suit $y(t) = 1\,200 \left(1 - e^{-t/1\,200}\right)$. On cherche $t$ tel que $y = 760$ °C :
+
+$$e^{-t/1\,200} = \frac{1\,200 - 760}{1\,200} = \frac{440}{1\,200}$$
+
+D'où $t = 1\,200 \ln (1\,200 / 440) \approx 1\,204$ s, soit ≈ 20 min.
+
+**Étape 4, correcteur PI.** En régime établi, l'erreur est constante ; si elle n'était pas nulle, le terme intégral grandirait sans fin et la sortie ne serait pas établie. L'erreur finale est donc nulle. Avec $K_p = 2$ %/°C, le bruit fait varier la commande de ±2 % seulement. Au démarrage, $K_p \times 800 = 1\,600$ % : la commande est bornée à 100 % et la chauffe dure ≈ 1 204 s. Pendant cette chauffe, il faut bloquer le terme intégral : sinon il accumule l'erreur et fait dépasser la consigne à l'arrivée.
+
+**Conclusion.** La boucle ouverte est trop lente et le correcteur P assez précis fait trembler la commande ; le correcteur PI de gain 2 %/°C annule l'erreur, garde la commande stable et amène le four à 95 % en environ 20 min.
+
+:::
+
+```python run
+from math import log, exp
+
+GAIN = 12                # °C par %
+TAU_S = 1200
+RISE_C = 800
+MAX_ERROR_C = 8
+MAX_TIME_S = 25 * 60
+NOISE_C = 1
+MAX_JITTER_PCT = 5
+KP_PI = 2                # %/°C
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+print(f"boucle ouverte : u = {fr(RISE_C / GAIN)} % ; t5 = {fr(TAU_S * log(20), 0)} s")
+kp_p = (RISE_C / MAX_ERROR_C - 1) / GAIN
+print(f"correcteur P : Kp ≥ {fr(kp_p, 2)} %/°C ; bruit ±{fr(kp_p * NOISE_C, 2)} % "
+      f"({'refusé' if kp_p * NOISE_C > MAX_JITTER_PCT else 'accepté'})")
+full_power_rise = GAIN * 100
+target = 0.95 * RISE_C
+t_full = TAU_S * log(full_power_rise / (full_power_rise - target))
+print(f"chauffe à fond : {fr(target, 0)} °C atteints à {fr(t_full, 0)} s "
+      f"({fr(t_full / 60)} min ; limite {MAX_TIME_S} s)")
+print(f"vérification : y({fr(t_full, 0)} s) = {fr(full_power_rise * (1 - exp(-t_full / TAU_S)))} °C")
+print(f"correcteur PI : erreur finale 0 °C ; bruit ±{fr(KP_PI * NOISE_C, 0)} % ; "
+      f"commande initiale demandée {fr(KP_PI * RISE_C, 0)} % -> bornée à 100 %")
+```
+
+![Exercice 7 : élévation de température du four ; en boucle ouverte à 66,7 %, la courbe tend vers 800 °C et n'atteint 760 °C qu'à ≈ 3 595 s ; à pleine puissance, la courbe tend vers 1 200 °C et atteint 760 °C à ≈ 1 204 s, avant la limite de 1 500 s](img/asv-revenu-graphe.svg)
+
+**Sur le graphe.**
+
+- **La courbe bleue.** En boucle ouverte, le four met environ 60 min à entrer dans la bande des 5 %.
+- **La courbe rouge.** À pleine puissance, il atteint 760 °C vers 1 204 s : c'est la chauffe qu'impose le correcteur au démarrage.
+- **Interprétation.** La saturation fixe la durée de la mise en température ; le choix entre P et PI se fait sur l'erreur finale et sur le bruit, et seul le PI tient les deux.
+
 # Ce qu'il faut retenir
 
 - La boucle fermée compare la consigne à la mesure ; le correcteur agit sur l'erreur.
@@ -549,10 +862,14 @@ print(f"P seul : erreur permanente {40 / kp:.0f} °C")
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Calculer l'erreur d'une boucle | $\varepsilon = \text{consigne} - \text{mesure}$ | Les formules |
-| Prévoir l'erreur d'une correction P | $\varepsilon / c = 1 / (1 + K_p K)$ | Exercice 1 |
-| Trouver un temps de réponse | $t_{5\%} \approx 3\tau$, $\tau_{\text{bf}} = \tau / (1 + K_p K)$ | Exercice 2 |
+| Lire une réponse du premier ordre | $y = y_\infty (1 - e^{-t/\tau})$, $t_{5\%} = \tau \ln 20$ | Exercice 1 |
+| Prévoir l'erreur d'une correction P | $\varepsilon / c = 1 / (1 + K_p K)$ | Exercice 2 |
+| Trouver un temps de réponse | $t_{5\%} \approx 3\tau$, $\tau_{\text{bf}} = \tau / (1 + K_p K)$ | Exercice 3 |
 | Calculer une commande PID | somme des termes P, I et D | Exemple travaillé |
-| Calculer un PI dans un automate | $I_k = I_{k-1} + \varepsilon_k T_e$ | Exercice 3 |
+| Séparer les termes d'un PID, juger le bruit | $K_d \, \Delta\varepsilon / \Delta t$ | Exercice 4 |
+| Identifier un procédé et régler un gain P | $\tau = t_1 / \ln 2$, $K_p \ge (\tau / \tau_{\text{bf}} - 1) / K$ | Exercice 5 |
+| Calculer un PI dans un automate | $I_k = I_{k-1} + \varepsilon_k T_e$ | Exercice 6 |
+| Choisir entre P et PI avec une commande bornée | $t = \tau \ln \dfrac{K u_{\max}}{K u_{\max} - y}$ | Exercice 7 |
 | Diagnostiquer une boucle | P oscille, I dépasse, D suit le bruit | Pièges classiques |
 
 # Ressources et liens

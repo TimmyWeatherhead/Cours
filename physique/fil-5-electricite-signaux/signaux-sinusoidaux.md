@@ -288,7 +288,74 @@ $$u = U_{\max} \sin\left(\frac{\pi}{2}\right) = U_{\max} \approx 325 \text{ V}$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La sortie d'un variateur de vitesse
+## Exercice 1 — Lire un oscillogramme
+
+**Difficulté : 1/5**
+
+**Énoncé.** L'oscilloscope affiche la tension sinusoïdale de sortie d'un générateur basse fréquence. On lit une valeur crête de 17 V et une période de 4 ms.
+
+1. Calculer la fréquence du signal.
+2. Calculer sa valeur efficace.
+3. Calculer sa pulsation.
+
+**Solution**
+
+1. **Fréquence.** $f = 1 / 0{,}004 = 250$ Hz.
+2. **Valeur efficace.** $U_{\text{eff}} = 17 / \sqrt{2} \approx 12{,}0$ V.
+3. **Pulsation.** $\omega = 2\pi \times 250 = 500\pi \approx 1\,571$ rad/s.
+
+::: demonstration
+
+**Données.** $U_{\max} = 17$ V ; $T = 4$ ms $= 0{,}004$ s.
+
+**On cherche.** La fréquence $f$, la valeur efficace $U_{\text{eff}}$ et la pulsation $\omega$.
+
+**Raisonnement.** Démonstration directe : on applique les définitions du cours, $f = 1 / T$, $U_{\text{eff}} = U_{\max} / \sqrt{2}$ pour une sinusoïde et $\omega = 2\pi f$.
+
+**Étape 1, fréquence.**
+
+$$f = \frac{1}{T} = \frac{1}{0{,}004} = 250 \text{ Hz}$$
+
+**Étape 2, valeur efficace.**
+
+$$U_{\text{eff}} = \frac{U_{\max}}{\sqrt{2}} = \frac{17}{\sqrt{2}} \approx 12{,}0 \text{ V}$$
+
+**Étape 3, pulsation.**
+
+$$\omega = 2\pi f = 2\pi \times 250 = 500\pi \approx 1\,571 \text{ rad/s}$$
+
+**Conclusion.** Le signal a une fréquence de 250 Hz, une valeur efficace d'environ 12 V et une pulsation d'environ 1 571 rad/s.
+
+:::
+
+```python run
+from math import pi, sqrt
+
+PEAK_V = 17
+PERIOD_S = 0.004
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+frequency = 1 / PERIOD_S
+print(f"fréquence : {fr(frequency, 0)} Hz")
+print(f"valeur efficace : {fr(PEAK_V / sqrt(2))} V")
+print(f"pulsation : {fr(2 * pi * frequency, 0)} rad/s")
+```
+
+![Exercice 1 : sinusoïde de crête 17 V et de période 4 ms, sur deux périodes ; fréquence 250 Hz ; valeur efficace ≈ 12,0 V](img/sig-gbf.svg)
+
+**Sur le graphe.**
+
+- **La crête.** Le sommet de la courbe est à 17 V.
+- **La période.** Le motif se répète toutes les 4 ms.
+- **Interprétation.** La droite pointillée à 12 V marque la valeur efficace : la tension continue qui chaufferait autant une résistance.
+
+## Exercice 2 — La sortie d'un variateur de vitesse
+
+**Difficulté : 2/5**
 
 Un variateur alimente le moteur d'une broche. À pleine vitesse, il délivre 400 V efficaces entre phases à 50 Hz. Pour faire tourner la broche deux fois moins vite, il passe à 25 Hz en gardant le rapport $U_{\text{eff}} / f$ constant.
 
@@ -384,7 +451,9 @@ print(f"crêtes : ≈ {rated_peak:.0f} V à 50 Hz, "
 - **La courbe orange.** À 25 Hz, un seul motif en 40 ms, crête ≈ 283 V.
 - **Interprétation.** Le variateur change la fréquence pour changer la vitesse du moteur ; la forme sinusoïdale et les relations $T = 1 / f$, $\omega = 2\pi f$ restent les mêmes.
 
-## Exercice 2 — Le déphasage d'un moteur
+## Exercice 3 — Le déphasage d'un moteur
+
+**Difficulté : 3/5**
 
 On branche un moteur sur le secteur, 50 Hz. L'oscilloscope affiche la tension $u$ et le courant $i$. Le courant passe par zéro en montant 2 ms après la tension.
 
@@ -450,7 +519,151 @@ print(f"cos φ ≈ {power_factor:.2f}")
 - **La flèche violette.** Elle mesure le retard, $\Delta t = 2$ ms.
 - **Interprétation.** Un dixième de période de retard donne un dixième de tour, 36°.
 
-## Exercice 3 — Le capteur de vibration d'une broche (exercice pivot : signature vibratoire)
+## Exercice 4 — La puissance d'un moteur monophasé
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un moteur monophasé de touret à meuler est alimenté en 230 V, 50 Hz. Il absorbe un courant efficace de 6 A, et son facteur de puissance vaut $\cos \varphi = 0{,}8$. En régime sinusoïdal, la puissance active vaut $P = U_{\text{eff}} \, I_{\text{eff}} \cos \varphi$.
+
+1. Calculer la puissance active absorbée.
+2. Calculer le produit $U_{\text{eff}} \, I_{\text{eff}}$, appelé puissance apparente, en voltampères.
+3. Calculer le déphasage $\varphi$ en degrés.
+4. Calculer le retard $\Delta t$ du courant sur la tension, que l'on lirait à l'oscilloscope.
+
+**Solution**
+
+1. **Puissance active.** $P = 230 \times 6 \times 0{,}8 = 1\,104$ W.
+2. **Puissance apparente.** $S = 230 \times 6 = 1\,380$ VA.
+3. **Déphasage.** $\varphi = \cos^{-1}(0{,}8) \approx 36{,}9°$.
+4. **Retard.** $\Delta t = T \times \varphi / 360° = 20 \times 36{,}87 / 360 \approx 2{,}05$ ms.
+
+::: demonstration
+
+**Données.** $U_{\text{eff}} = 230$ V ; $I_{\text{eff}} = 6$ A ; $\cos \varphi = 0{,}8$ ; $f = 50$ Hz.
+
+**On cherche.** Les puissances active et apparente, le déphasage et le retard correspondant.
+
+**Raisonnement.** Démonstration directe : on applique la relation donnée pour $P$ ; on obtient $\varphi$ avec la touche $\cos^{-1}$ ; un déphasage de 360° correspond à une période entière, d'où la proportionnalité entre $\varphi$ et $\Delta t$.
+
+**Étape 1, puissance active.**
+
+$$P = U_{\text{eff}} \, I_{\text{eff}} \cos \varphi = 230 \times 6 \times 0{,}8 = 1\,104 \text{ W}$$
+
+**Étape 2, puissance apparente.** $S = 230 \times 6 = 1\,380$ VA ; on retrouve $\cos \varphi = P / S = 1\,104 / 1\,380 = 0{,}8$.
+
+**Étape 3, déphasage.** $\varphi$ est compris entre 0° et 90° :
+
+$$\varphi = \cos^{-1}(0{,}8) \approx 36{,}87°$$
+
+**Étape 4, retard.** La période vaut $T = 1 / 50 = 20$ ms. Le retard est à la période ce que $\varphi$ est à 360° :
+
+$$\Delta t = T \times \frac{\varphi}{360°} = 20 \times \frac{36{,}87}{360} \approx 2{,}05 \text{ ms}$$
+
+**Conclusion.** Le moteur consomme 1 104 W de puissance active ; son courant est en retard d'environ 2,05 ms, soit 36,9°, sur la tension.
+
+:::
+
+```python run
+from math import acos, degrees
+
+VOLTAGE_RMS_V = 230
+CURRENT_RMS_A = 6
+POWER_FACTOR = 0.8
+FREQUENCY_HZ = 50
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+active = VOLTAGE_RMS_V * CURRENT_RMS_A * POWER_FACTOR
+apparent = VOLTAGE_RMS_V * CURRENT_RMS_A
+phase_deg = degrees(acos(POWER_FACTOR))
+delay_ms = 1000 / FREQUENCY_HZ * phase_deg / 360
+print(f"puissance active : {fr(active, 0)} W ; puissance apparente : {fr(apparent, 0)} VA")
+print(f"déphasage : {fr(phase_deg)}° ; retard : {fr(delay_ms)} ms")
+```
+
+![Exercice 4 : tension de crête ≈ 325 V et courant de crête ≈ 8,5 A, à 50 Hz ; le courant passe par zéro ≈ 2,05 ms après la tension, soit φ ≈ 36,9° ; P = 1104 W](img/sig-touret.svg)
+
+**Sur le graphe.**
+
+- **La courbe bleue.** C'est la tension, de crête $230 \sqrt{2} \approx 325$ V.
+- **La courbe orange.** C'est le courant, de crête $6 \sqrt{2} \approx 8{,}5$ A, tracé sur sa propre échelle à droite.
+- **Interprétation.** L'écart de 2,05 ms entre les deux passages par zéro donne le déphasage : plus il est grand, plus la puissance active est faible pour le même courant.
+
+## Exercice 5 — Combien de temps la tension dépasse-t-elle 230 V ?
+
+**Difficulté : 4/5**
+
+**Énoncé.** La tension du secteur s'écrit $u(t) = 230\sqrt{2} \sin(100\pi t)$, en volts. Un relais à seuil s'enclenche dès que $u(t)$ dépasse 230 V.
+
+1. Montrer que, sur la première demi-période, $u(t) > 230$ équivaut à $\sin(100\pi t) > \sqrt{2} / 2$.
+2. Sur $[0 \,; \pi]$, quand a-t-on $\sin x > \sqrt{2} / 2$ ? En déduire les instants $t_1$ et $t_2$ où la tension franchit 230 V.
+3. Pendant quelle durée, par période, la tension dépasse-t-elle 230 V ? Quelle fraction de la période cela représente-t-il ?
+
+**Solution**
+
+1. **Équivalence.** On divise par $230\sqrt{2} > 0$ : $\sin(100\pi t) > 1 / \sqrt{2} = \sqrt{2} / 2$.
+2. **Instants.** Sur $[0 \,; \pi]$, $\sin x > \sqrt{2} / 2$ pour $\pi / 4 < x < 3\pi / 4$. Donc $t_1 = 1 / 400$ s = 2,5 ms et $t_2 = 3 / 400$ s = 7,5 ms.
+3. **Durée.** $7{,}5 - 2{,}5 = 5$ ms par période de 20 ms, soit le quart de la période ; sur la demi-période négative, la tension est sous 0.
+
+::: demonstration
+
+**Données.** $u(t) = 230\sqrt{2} \sin(100\pi t)$ ; seuil 230 V ; période $T = 20$ ms.
+
+**On cherche.** Les instants de franchissement du seuil et la durée pendant laquelle $u(t) > 230$ V.
+
+**Raisonnement.** Démonstration directe : on se ramène à une inéquation sur le sinus, qu'on résout sur le cercle trigonométrique, puis on revient au temps.
+
+**Étape 1, inéquation.** $230\sqrt{2} > 0$, donc on peut diviser sans changer le sens :
+
+$$230\sqrt{2} \sin(100\pi t) > 230 \iff \sin(100\pi t) > \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2}$$
+
+**Étape 2, cercle trigonométrique.** $\sin(\pi / 4) = \sin(3\pi / 4) = \sqrt{2} / 2$, et sur $[0 \,; \pi]$ le sinus dépasse cette valeur entre ces deux angles. On pose $x = 100\pi t$ :
+
+$$\frac{\pi}{4} < 100\pi t < \frac{3\pi}{4} \iff \frac{1}{400} < t < \frac{3}{400}$$
+
+soit $t_1 = 2{,}5$ ms et $t_2 = 7{,}5$ ms.
+
+**Étape 3, durée.** $t_2 - t_1 = 5$ ms. Sur $[\pi \,; 2\pi]$, le sinus est négatif : la tension ne dépasse pas 230 V. La durée par période est donc 5 ms, soit $5 / 20 = 1 / 4$ de la période.
+
+**Conclusion.** La tension dépasse 230 V de 2,5 ms à 7,5 ms après chaque passage par zéro en montant, soit 5 ms par période de 20 ms.
+
+:::
+
+```python run
+from math import pi, sin, sqrt
+
+RMS_V = 230
+FREQUENCY_HZ = 50
+THRESHOLD_V = 230
+STEPS = 200_000
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+period = 1 / FREQUENCY_HZ
+dt = period / STEPS
+above = [k * dt for k in range(STEPS) if RMS_V * sqrt(2) * sin(2 * pi * FREQUENCY_HZ * k * dt) > THRESHOLD_V]
+print(f"premier instant au-dessus : {fr(above[0] * 1000)} ms ; dernier : {fr(above[-1] * 1000)} ms")
+duration = len(above) * dt
+print(f"durée au-dessus de {THRESHOLD_V} V : {fr(duration * 1000)} ms, soit {fr(duration / period * 100, 1)} % de la période")
+```
+
+![Exercice 5 : tension du secteur u(t) = 230√2 sin(100πt) sur une période de 20 ms ; seuil de 230 V franchi à 2,5 ms et à 7,5 ms ; la tension dépasse 230 V pendant 5 ms, un quart de la période](img/sig-seuil.svg)
+
+**Sur le graphe.**
+
+- **La zone orange.** Elle marque les 5 ms pendant lesquelles la tension dépasse 230 V.
+- **Les deux points.** À 2,5 ms et 7,5 ms, la sinusoïde coupe la droite des 230 V.
+- **Interprétation.** La valeur efficace n'est pas une valeur « moyenne » atteinte souvent : la tension ne la dépasse qu'un quart du temps.
+
+## Exercice 6 — Le capteur de vibration d'une broche
+
+**Difficulté : 4/5**
 
 Une broche d'usinage tourne à 6 000 tr/min. Un capteur de vibration vissé sur un palier délivre la tension $u(t) = 1{,}2 \sin(628\,t)$, en volts.
 
@@ -536,6 +749,94 @@ print(f"rotation : {rotation_frequency:.0f} tr/s")
 - **La flèche violette.** Deux crêtes sont séparées de ≈ 10 ms : une vibration par tour de broche.
 - **Interprétation.** Comparer la fréquence d'une vibration à celle de la rotation, c'est la première lecture que fait un technicien de maintenance avec un analyseur de vibrations.
 
+## Exercice 7 — La sévérité vibratoire d'une broche (exercice pivot : équilibrer ou non)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une broche tourne à 6 000 tr/min. Un balourd fait vibrer son palier : le déplacement du palier s'écrit $x(t) = X \sin(\omega t)$, à la fréquence de rotation. Un accéléromètre mesure une accélération de crête $a_{\max} = 3{,}6$ m/s². Le constructeur de la broche demande d'équilibrer le rotor dès que la **vitesse vibratoire efficace** dépasse 2,8 mm/s.
+
+![Exercice 7 : broche à 6 000 tr/min ; un balourd fait vibrer le palier selon x(t) = X sin(ωt) ; un accéléromètre vissé sur le palier mesure une accélération de crête de 3,6 m/s²](img/sig-broche.svg)
+
+**Rappel.** [Les dérivées du sinus et du cosinus](../../mathematiques/fil-1-linearite/integrales.md) : $(\sin t)' = \cos t$ et $(\cos t)' = -\sin t$ ; la dérivée de $t \mapsto g(\omega t)$ est $t \mapsto \omega \, g'(\omega t)$. La vitesse est la dérivée de la position.
+
+**Rappel.** [Sur le cercle trigonométrique](../../mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md), $\sin$ et $\cos$ varient entre −1 et 1 : la crête de $A \cos(\omega t)$ vaut $A$.
+
+1. Calculer la fréquence de vibration et la pulsation $\omega$.
+2. Exprimer la vitesse $v(t)$ et l'accélération $a(t)$ du palier. En déduire $V_{\max} = a_{\max} / \omega$ et $X = a_{\max} / \omega^2$.
+3. Calculer la vitesse vibratoire efficace. Faut-il équilibrer la broche ?
+4. Après équilibrage, l'accéléromètre mesure 1,8 m/s² de crête. Conclure.
+
+**Solution**
+
+1. **Fréquence.** $f = 6\,000 / 60 = 100$ Hz ; $\omega = 2\pi \times 100 \approx 628{,}3$ rad/s.
+2. **Dérivées.** $v(t) = X\omega \cos(\omega t)$ et $a(t) = -X\omega^2 \sin(\omega t)$. Donc $a_{\max} = X\omega^2$ et $V_{\max} = X\omega = a_{\max} / \omega \approx 5{,}73$ mm/s ; $X \approx 9{,}1$ µm.
+3. **Efficace.** $V_{\text{eff}} = 5{,}73 / \sqrt{2} \approx 4{,}05$ mm/s : plus que 2,8 mm/s, il faut équilibrer.
+4. **Après.** $V_{\text{eff}} = 1{,}8 / 628{,}3 / \sqrt{2} \approx 2{,}03$ mm/s : sous 2,8 mm/s, la broche est acceptée.
+
+**Décision : équilibrer le rotor ; la vitesse vibratoire passe de 4,05 mm/s à 2,03 mm/s efficaces, sous le seuil de 2,8 mm/s.**
+
+::: demonstration
+
+**Données.** $N = 6\,000$ tr/min ; $x(t) = X \sin(\omega t)$ ; $a_{\max} = 3{,}6$ m/s², puis 1,8 m/s² ; seuil $V_{\text{eff}} \leq 2{,}8$ mm/s.
+
+**On cherche.** La vitesse vibratoire efficace avant et après équilibrage.
+
+**Raisonnement.** Démonstration directe : on dérive deux fois la position pour relier l'accélération mesurée à la vitesse, puis on passe de la crête à la valeur efficace d'une sinusoïde.
+
+**Étape 1, pulsation.** Le balourd fait un tour par tour de broche : $f = 6\,000 / 60 = 100$ Hz, et $\omega = 2\pi f \approx 628{,}3$ rad/s.
+
+**Étape 2, dérivées.** On dérive $x(t) = X \sin(\omega t)$ :
+
+$$v(t) = X\omega \cos(\omega t) \qquad a(t) = -X\omega^2 \sin(\omega t)$$
+
+Les crêtes valent $V_{\max} = X\omega$ et $a_{\max} = X\omega^2$, donc $V_{\max} = a_{\max} / \omega$ :
+
+$$V_{\max} = \frac{3{,}6}{628{,}3} \approx 5{,}73 \times 10^{-3} \text{ m/s} \qquad X = \frac{3{,}6}{628{,}3^2} \approx 9{,}1 \times 10^{-6} \text{ m}$$
+
+**Étape 3, valeur efficace.** $v(t)$ est sinusoïdale :
+
+$$V_{\text{eff}} = \frac{V_{\max}}{\sqrt{2}} \approx \frac{5{,}73}{\sqrt{2}} \approx 4{,}05 \text{ mm/s}$$
+
+C'est plus que 2,8 mm/s.
+
+**Étape 4, après équilibrage.** L'accélération est divisée par 2, la vitesse aussi : $V_{\text{eff}} \approx 4{,}05 / 2 \approx 2{,}03$ mm/s.
+
+**Conclusion.** Un palier qui ne bouge que de 9 µm vibre trop pour la broche : il faut l'équilibrer, et l'équilibrage ramène la vitesse vibratoire à 2,03 mm/s.
+
+:::
+
+```python run
+from math import pi, sqrt
+
+SPEED_RPM = 6000
+PEAK_ACCELERATIONS = (3.6, 1.8)     # m/s², avant et après équilibrage
+LIMIT_MM_PER_S = 2.8
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+frequency = SPEED_RPM / 60
+omega = 2 * pi * frequency
+print(f"fréquence : {fr(frequency, 0)} Hz ; pulsation : {fr(omega, 1)} rad/s")
+for label, peak_acc in zip(("avant", "après"), PEAK_ACCELERATIONS):
+    peak_speed = peak_acc / omega * 1000          # mm/s
+    displacement = peak_acc / omega ** 2 * 1e6    # µm
+    rms_speed = peak_speed / sqrt(2)
+    verdict = "à équilibrer" if rms_speed > LIMIT_MM_PER_S else "acceptée"
+    print(f"{label} : X = {fr(displacement, 1)} µm ; V crête = {fr(peak_speed)} mm/s ; "
+          f"V efficace = {fr(rms_speed)} mm/s → {verdict}")
+```
+
+![Exercice 7 : vitesse vibratoire du palier sur deux périodes (20 ms) ; avant équilibrage, crête ≈ 5,73 mm/s et valeur efficace ≈ 4,05 mm/s ; après, crête ≈ 2,86 mm/s et valeur efficace ≈ 2,03 mm/s ; seuil efficace 2,8 mm/s](img/sig-broche-graphe.svg)
+
+**Sur le graphe.**
+
+- **La courbe rouge.** Avant équilibrage, la vitesse oscille entre −5,73 et 5,73 mm/s.
+- **La courbe verte.** Après équilibrage, l'amplitude est divisée par 2.
+- **Interprétation.** Les droites pointillées des valeurs efficaces encadrent le seuil de 2,8 mm/s : 4,05 au-dessus, 2,03 en dessous.
+
 # Ce qu'il faut retenir
 
 - Une sinusoïde est un point tournant vu de profil : amplitude, fréquence et déphasage la décrivent.
@@ -555,10 +856,14 @@ print(f"rotation : {rotation_frequency:.0f} tr/s")
 |---|---|---|
 | Passer de l'efficace à la crête | $U_{\max} = U_{\text{eff}} \sqrt{2}$ | Les formules |
 | Écrire l'équation d'un signal | $\omega = 2\pi f$, puis $u(t) = U_{\max} \sin(\omega t)$ | Exemple travaillé |
-| Garder le rapport U / f d'un variateur | $U_2 = U_1 \times f_2 / f_1$ | Exercice 1 |
-| Mesurer un déphasage | $\varphi = 360° \times \Delta t / T$ | Exercice 2 |
-| Lire une équation de signal | $f = \omega / (2\pi)$, $T = 1 / f$ | Exercice 3 |
-| Reconnaître un balourd | fréquence de vibration = fréquence de rotation | Exercice 3 |
+| Lire un oscillogramme | $f = 1 / T$, $U_{\text{eff}} = U_{\max} / \sqrt{2}$ | Exercice 1 |
+| Garder le rapport U / f d'un variateur | $U_2 = U_1 \times f_2 / f_1$ | Exercice 2 |
+| Mesurer un déphasage | $\varphi = 360° \times \Delta t / T$ | Exercices 3 et 4 |
+| Calculer une puissance active | $P = U_{\text{eff}} \, I_{\text{eff}} \cos \varphi$ | Exercice 4 |
+| Trouver quand un signal dépasse un seuil | résoudre $\sin x > k$ sur le cercle | Exercice 5 |
+| Lire une équation de signal | $f = \omega / (2\pi)$, $T = 1 / f$ | Exercice 6 |
+| Reconnaître un balourd | fréquence de vibration = fréquence de rotation | Exercice 6 |
+| Passer de l'accélération à la vitesse | $V_{\max} = a_{\max} / \omega$ | Exercice 7 |
 
 # Ressources et liens
 

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : tolérance de 11,98 à 12,02 mm ; intervalle de A de 12,0111 à 12,0209 mm, qui dépasse 12,02 mm ; intervalle de B de 12,0146 à 12,0166 mm, dans la tolérance</title>
+<rect x="1" y="1" width="858" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="198.3" y="90.0" width="353.3" height="230.0" fill="#059669" fill-opacity="0.15"/>
+<line x1="106.0" y1="320.0" x2="654.0" y2="320.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="324.0" x2="110.0" y2="78.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="656.0" y="325.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">x (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="84.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<line x1="198.3" y1="317.0" x2="198.3" y2="323.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="198.3" y="338.0" font-size="12" fill="#374151" text-anchor="middle">11,98</text>
+<line x1="286.7" y1="317.0" x2="286.7" y2="323.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="286.7" y="338.0" font-size="12" fill="#374151" text-anchor="middle">11,99</text>
+<line x1="375.0" y1="317.0" x2="375.0" y2="323.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="375.0" y="338.0" font-size="12" fill="#374151" text-anchor="middle">12</text>
+<line x1="463.3" y1="317.0" x2="463.3" y2="323.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="463.3" y="338.0" font-size="12" fill="#374151" text-anchor="middle">12,01</text>
+<line x1="551.7" y1="317.0" x2="551.7" y2="323.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="551.7" y="338.0" font-size="12" fill="#374151" text-anchor="middle">12,02</text>
+<line x1="473.1" y1="166.7" x2="559.6" y2="166.7" stroke="#ea580c" stroke-width="6"/>
+<circle cx="516.3" cy="166.7" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="569.6" y="170.7" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">A : 12,0111 à 12,0209</text>
+<line x1="503.8" y1="243.3" x2="521.8" y2="243.3" stroke="#2563eb" stroke-width="6"/>
+<circle cx="512.8" cy="243.3" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="531.8" y="247.3" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">B : 12,0146 à 12,0166</text>
+<line x1="198.3" y1="320.0" x2="198.3" y2="90.0" stroke="#059669" stroke-width="2"/>
+<line x1="551.7" y1="320.0" x2="551.7" y2="90.0" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="375.0" y="109.2" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">tolérance : 11,98 à 12,02 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : seul B permet de conclure</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">intervalle x̄ ± 2u, avec u = s / √5</text>
+</svg>
