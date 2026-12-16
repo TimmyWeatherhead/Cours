@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : wagonnet de 150 kg tiré sur 8 m le long d&#x27;un rail incliné de 10° ; câble de 400 N à 15° du rail (≈ 3091 J), poids (≈ −2044 J), frottement de 60 N (−480 J), réaction normale (0 J) ; somme ≈ 567 J</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : le treuil tire le wagonnet</text>
+<line x1="90.0" y1="320.0" x2="779.4" y2="198.4" stroke="#1f2937" stroke-width="3"/>
+<polygon points="341.1,275.7 429.8,260.1 421.8,214.8 333.1,230.4" fill="#ea580c" fill-opacity="0.35" stroke="#ea580c" stroke-width="2"/>
+<line x1="425.8" y1="237.4" x2="552.6" y2="178.3" stroke="#2563eb" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="567.7" y="174.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">câble 400 N, 15° du rail</text>
+<line x1="337.1" y1="263.1" x2="258.3" y2="277.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="292.8" y="252.9" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold">frottement 60 N</text>
+<line x1="381.4" y1="245.3" x2="381.4" y2="355.3" stroke="#ea580c" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="389.4" y="345.3" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">poids 1471,5 N</text>
+<line x1="381.4" y1="245.3" x2="367.6" y2="166.5" stroke="#059669" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="359.6" y="166.5" font-size="12" fill="#059669" text-anchor="end" font-weight="bold">réaction</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="312.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">10°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="300.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">câble : ≈ 3091 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="322.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">poids : ≈ −2044 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="344.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">frottement : −480 J</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="366.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">somme : ≈ 567 J</text>
+</svg>
