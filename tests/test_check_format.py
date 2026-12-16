@@ -38,6 +38,8 @@ _track_pages = mock.patch.object(cf, 'TRACK_PAGES', [])
 _formula_proofs = mock.patch.object(cf, 'FORMULA_PROOF_FOLDERS', [])
 #: The fake chapters keep 3 exercises: the 7 difficulty levels are tested in test_exercise_levels.py.
 _exercise_levels = mock.patch.object(cf, 'EXERCISE_LEVEL_FOLDERS', [])
+#: The fake courses are copies of one model, with one id: the ids are tested in test_course_ids.py.
+_course_ids = mock.patch.object(cf, 'check_course_ids', lambda root, report: None)
 
 
 def setUpModule() -> None:
@@ -46,9 +48,11 @@ def setUpModule() -> None:
     _track_pages.start()
     _formula_proofs.start()
     _exercise_levels.start()
+    _course_ids.start()
 
 
 def tearDownModule() -> None:
+    _course_ids.stop()
     _exercise_levels.stop()
     _formula_proofs.stop()
     _track_pages.stop()

@@ -256,7 +256,7 @@ Entre deux lignes `---`, en tête du fichier (code `en-tete-absent` s'il manque)
 | `ordre` | oui | un nombre : la place du cours dans son chapitre | ordre du menu et de la page du chapitre |
 | `resume` | oui | deux phrases qui disent ce que le cours apporte | sous le titre, sur la carte du cours, dans les métadonnées de partage |
 | `serie` | non | le nom d'une série de cours d'un même chapitre | cours regroupés et ordonnés dans leur série |
-| `id` | non | la référence stable du cours dans le catalogue de Timmy (`Timmy-MAT-LIN-PFON-001`) : unique, jamais modifiée ni recopiée d'un autre cours ; un nouveau cours reçoit la sienne du catalogue ; hors de l'empreinte des agents | aucun ; l'adresse du cours vient du nom du fichier |
+| `id` | oui, sauf pages de `parcours` et de `tips` | la référence stable du cours dans le catalogue de Timmy (`Timmy-MAT-LIN-PFON-001`) : unique, jamais modifiée ni recopiée d'un autre cours ; un nouveau cours reçoit la sienne du catalogue ; hors de l'empreinte des agents ; codes `id-absent`, `id-format`, `id-doublon` | aucun ; l'adresse du cours vient du nom du fichier |
 | `matiere`, `chapitre` | non | rangement forcé quand le dossier ne suffit pas | matière et chapitre affichés à la place de ceux du dossier |
 | `brouillon` | non | `oui` ou `non` | un brouillon n'est **pas publié** (absent du catalogue) |
 
