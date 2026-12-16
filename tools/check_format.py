@@ -48,6 +48,7 @@ from source_quality import repository as source_quality
 from source_quality.domain import proof_findings
 from prompt_library import expected_prompts, load_rules as load_prompt_rules, read_library, repository_files, review as review_prompts
 from tracks import CourseCard, load_catalog, progression_by_track, render_progression
+import course_ids
 import exercise_levels
 import level_text
 import figure_reading
@@ -201,6 +202,7 @@ READING = RULES['reading']
 LEVEL_TEXT = RULES['level_text']
 EXERCISE_LEVELS = exercise_levels.load_rules(RULES['exercise_levels'])
 EXERCISE_LEVEL_FOLDERS = RULES['exercise_levels']['folders']
+COURSE_IDS = course_ids.load_rules(RULES['course_ids'])
 ZONE_MARKER = level_text.ZoneMarker(**{k: v for k, v in LEVEL_TEXT['zone_marker'].items() if not k.startswith('$')})
 ROOT_INDEX = READING['root_index']
 GRADES_FIELD = READING['grades_field']
@@ -1124,6 +1126,20 @@ def check_exercise_levels(course: Course, report: Report) -> None:
         report.error(finding.code, course.name, finding.line, finding.message)
 
 
+def check_course_ids(root: Path, report: Report) -> None:
+    """Every course has its catalogue id, in the shared format, never used twice (asked by Timmy, 2026-12-16)."""
+    entries = []
+    for path in sorted(root.rglob('*.md')):
+        relative = path.relative_to(root)
+        if not is_course_file(relative):
+            continue
+        course = read_course(path, root)
+        if course is not None:
+            entries.append(course_ids.CourseEntry(relative.as_posix(), course.header.get(COURSE_IDS.field)))
+    for finding in course_ids.review(entries, COURSE_IDS):
+        report.error(finding.code, finding.file, 1, finding.message)
+
+
 def check_grade(course: Course, grades: set[str], report: Report) -> None:
     grade = course.header.get(GRADE_FIELD)
     if grade and grade_key(grade) not in grades:
@@ -1944,6 +1960,7 @@ def check(root: Path) -> Report:
     for drawing in sorted(drawings):
         check_svg(drawing, str(drawing.relative_to(root.resolve())), report)
     check_sources_registry(report)
+    check_course_ids(root, report)
     check_track_progressions(root, report)
     check_agents(root, courses, report)
     return report
