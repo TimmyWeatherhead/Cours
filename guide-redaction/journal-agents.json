@@ -52414,6 +52414,16 @@
         "fingerprint": "a93c3e4a24c5",
         "invariants": "5e9c2067a861",
         "drawings": "eead36d587cf"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-16",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "92e0f6003453",
+        "invariants": "fbb4f0852a38",
+        "drawings": "17d75195b5f7"
       }
     ],
     "physique/fil-3-energie-puissance/travail-energie.md": [

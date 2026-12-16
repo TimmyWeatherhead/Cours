@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : chaîne d&#x27;énergie de la visseuse ; la batterie (énergie chimique) fournit 500 J d&#x27;énergie électrique au moteur, qui fournit 400 J d&#x27;énergie mécanique à l&#x27;embout et perd 100 J en chaleur ; part utile 80 %</title>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : la chaîne d&#x27;énergie de la visseuse</text>
+<rect x="40.0" y="120.0" width="170.0" height="70.0" fill="#059669" fill-opacity="0.15" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="125.0" y="150.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">batterie</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="125.0" y="170.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">(énergie chimique)</text>
+<rect x="370.0" y="120.0" width="170.0" height="70.0" fill="#ea580c" fill-opacity="0.15" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="455.0" y="160.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">moteur</text>
+<rect x="700.0" y="120.0" width="170.0" height="70.0" fill="#6b7280" fill-opacity="0.15" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="785.0" y="160.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">embout</text>
+<line x1="214.0" y1="155.0" x2="366.0" y2="155.0" stroke="#2563eb" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="143.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">500 J électrique</text>
+<line x1="544.0" y1="155.0" x2="696.0" y2="155.0" stroke="#2563eb" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="143.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">400 J mécanique</text>
+<line x1="455.0" y1="194.0" x2="455.0" y2="250.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="465.0" y="234.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">100 J de chaleur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="300.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">part utile du moteur : 400 / 500 × 100 = 80 %</text>
+</svg>
