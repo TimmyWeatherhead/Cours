@@ -78,13 +78,13 @@ Ce phénomène s'appelle la **dilatation**.
 ::: niveau Seconde
 La dilatation multiplie **toutes** les longueurs de la pièce par le même nombre, comme une photo que l'on agrandit : pour de l'acier chauffé de 20 °C à 60 °C, ce nombre vaut 1,00048. Le trou d'une plaque percée ne se referme donc pas : il s'agrandit avec le métal qui l'entoure. Un trou de 40 mm de diamètre devient un trou de $40 \times 1{,}00048 = 40{,}0192$ mm.
 
-C'est le principe du **montage par retrait**, qui sert à fixer une couronne (une bague percée) sur un arbre sans vis ni colle. Exemple de l'exercice 3 : à 20 °C, le trou de la couronne, appelé **alésage**, mesure 79,96 mm, et l'arbre 80,00 mm : la couronne ne peut pas entrer. On la chauffe jusqu'à ≈ 166 °C : son alésage atteint ≈ 80,10 mm et elle glisse sur l'arbre. En refroidissant, elle voudrait revenir à 79,96 mm, mais l'arbre l'en empêche : elle le serre très fort.
+C'est le principe du **montage par retrait**, qui sert à fixer une couronne (une bague percée) sur un arbre sans vis ni colle. Exemple de l'exercice 6 : à 20 °C, le trou de la couronne, appelé **alésage**, mesure 79,96 mm, et l'arbre 80,00 mm : la couronne ne peut pas entrer. On la chauffe jusqu'à ≈ 166 °C : son alésage atteint ≈ 80,10 mm et elle glisse sur l'arbre. En refroidissant, elle voudrait revenir à 79,96 mm, mais l'arbre l'en empêche : elle le serre très fort.
 :::
 
 ::: niveau Première
 La dilatation multiplie toutes les longueurs de la pièce par le même coefficient, comme une photo que l'on agrandit : 1,00048 pour de l'acier chauffé de 20 °C à 60 °C. Le trou d'une plaque percée ne se referme pas : il s'agrandit avec le métal qui l'entoure, et un trou de 40 mm passe à 40,0192 mm.
 
-C'est le principe du **montage par retrait** : on chauffe une couronne, son alésage (le trou usiné) s'agrandit, on la glisse sur l'arbre ; en refroidissant, elle serre l'arbre. Dans l'exercice 3, un alésage de 79,96 mm doit entrer sur un arbre de 80,00 mm : chauffé à ≈ 166 °C, il mesure ≈ 80,10 mm.
+C'est le principe du **montage par retrait** : on chauffe une couronne, son alésage (le trou usiné) s'agrandit, on la glisse sur l'arbre ; en refroidissant, elle serre l'arbre. Dans l'exercice 6, un alésage de 79,96 mm doit entrer sur un arbre de 80,00 mm : chauffé à ≈ 166 °C, il mesure ≈ 80,10 mm.
 :::
 
 ::: niveau Terminale
@@ -105,7 +105,7 @@ Tout grandit de la même façon.
 
 <!-- zone-niveau dilatation-empechee : Seconde → Terminale -->
 ::: niveau Seconde
-Parfois, la pièce est **bridée** : fixée entre deux appuis, elle ne peut pas s'allonger. Exemple de l'exercice 1 : un rail d'acier de 2 m, libre, s'allongerait de 0,72 mm entre 20 °C et 50 °C. Bloqué entre deux montants, il garde sa longueur : il pousse sur les montants, et, d'après le principe des actions réciproques vu en Seconde, les montants exercent sur lui des forces opposées, qui le compriment.
+Parfois, la pièce est **bridée** : fixée entre deux appuis, elle ne peut pas s'allonger. Exemple de l'exercice 2 : un rail d'acier de 2 m, libre, s'allongerait de 0,72 mm entre 20 °C et 50 °C. Bloqué entre deux montants, il garde sa longueur : il pousse sur les montants, et, d'après le principe des actions réciproques vu en Seconde, les montants exercent sur lui des forces opposées, qui le compriment.
 
 Pour comparer des pièces de tailles différentes, on divise la force par l'aire de la section de la pièce : on obtient la **contrainte**, exprimée en mégapascals (1 MPa = 1 N par mm²). Pour un rail d'acier bridé chauffé de 30 °C, elle vaut 75,6 MPa : chaque millimètre carré de la section du rail supporte une force de 75,6 N, quelle que soit la longueur du rail. La contrainte n'est au programme de physique-chimie d'aucune classe du lycée général ; elle est présentée dans le cours de la [loi de Hooke](../fil-4-matiere-contrainte/hooke-traction.md) de ce site.
 
@@ -231,7 +231,63 @@ Mesuré à 35 °C, l'alésage paraît 9 µm plus grand qu'à 20 °C. Une pièce 
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le rail bridé
+## Exercice 1 — Le profilé au soleil
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un profilé d'aluminium de 1,5 m, posé près d'une verrière, passe de 20 °C à 35 °C dans la journée. On donne $\alpha_{\text{alu}} = 23 \times 10^{-6}$ par °C et $\alpha_{\text{acier}} = 12 \times 10^{-6}$ par °C.
+
+1. Calculer l'allongement du profilé.
+2. Calculer l'allongement d'un profilé d'acier de même longueur dans les mêmes conditions.
+
+**Solution**
+
+1. **Aluminium.** $\Delta L = 23 \times 10^{-6} \times 1\,500 \times 15 \approx 0{,}52$ mm.
+2. **Acier.** $\Delta L = 12 \times 10^{-6} \times 1\,500 \times 15 = 0{,}27$ mm, presque deux fois moins.
+
+::: demonstration
+
+**Données.** $L = 1\,500$ mm ; $\Delta\theta = 35 - 20 = 15$ °C ; $\alpha_{\text{alu}} = 23 \times 10^{-6}$ par °C ; $\alpha_{\text{acier}} = 12 \times 10^{-6}$ par °C.
+
+**On cherche.** L'allongement $\Delta L$ de chaque profilé.
+
+**Raisonnement.** Démonstration directe : on applique $\Delta L = \alpha L \Delta\theta$ à chaque matériau.
+
+**Étape 1, aluminium.**
+
+$$\Delta L = \alpha \, L \, \Delta\theta = 23 \times 10^{-6} \times 1\,500 \times 15 \approx 0{,}52 \text{ mm}$$
+
+**Étape 2, acier.** Le même calcul avec $\alpha_{\text{acier}}$ donne $12 \times 10^{-6} \times 1\,500 \times 15 = 0{,}27$ mm.
+
+**Conclusion.** Le profilé d'aluminium s'allonge d'environ 0,52 mm, celui d'acier de 0,27 mm.
+
+:::
+
+```python run
+LENGTH_MM = 1500
+TEMPERATURE_RISE = 35 - 20
+ALPHAS = {"aluminium": 23e-6, "acier": 12e-6}
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+for material, alpha in ALPHAS.items():
+    print(f"{material} : allongement {fr(alpha * LENGTH_MM * TEMPERATURE_RISE)} mm")
+```
+
+![Exercice 1 : allongement d'un profilé de 1,5 m en fonction de l'échauffement ; droite de l'aluminium, 0,52 mm pour 15 °C ; droite de l'acier, 0,27 mm pour 15 °C](img/dil-profile.svg)
+
+**Sur le graphe.**
+
+- **Les deux droites.** L'allongement est proportionnel à l'échauffement ; la pente vaut $\alpha L$.
+- **Les deux points.** À 15 °C d'échauffement : 0,52 mm pour l'aluminium, 0,27 mm pour l'acier.
+- **Interprétation.** La droite de l'aluminium monte presque deux fois plus vite : son coefficient est presque double.
+
+## Exercice 2 — Le rail bridé
+
+**Difficulté : 2/5**
 
 Un rail de guidage en acier de 2 m est fixé rigidement entre deux montants, sans jeu. L'atelier passe de 20 °C à 50 °C. On donne $\alpha = 12 \times 10^{-6}$ par °C et $E = 210\,000$ MPa.
 
@@ -306,7 +362,9 @@ print(f"Re atteinte pour Δθ ≈ {yield_temperature_rise:.0f} °C")
 - **Les tirets rouges.** La limite élastique du S235, atteinte vers 93 °C.
 - **Interprétation.** Une structure longue doit pouvoir « respirer » : on prévoit des trous oblongs ou des joints de dilatation.
 
-## Exercice 2 — Corriger une mesure faite à chaud
+## Exercice 3 — Corriger une mesure faite à chaud
+
+**Difficulté : 3/5**
 
 On contrôle des alésages Ø 50 H7 en acier à 35 °C ; la tolérance, définie à 20 °C, va de 50,000 à 50,025 mm.
 
@@ -373,7 +431,137 @@ for part, reading in READINGS:
 - **Les points bleus.** Les cotes vraies : toutes deux dans la tolérance.
 - **Interprétation.** Sans correction, on aurait mis au rebut une pièce bonne.
 
-## Exercice 3 — Le montage par retrait (exercice pivot : chauffer juste ce qu'il faut)
+## Exercice 4 — Le joint de dilatation d'un châssis de convoyeur
+
+**Difficulté : 3/5**
+
+**Énoncé.** Le châssis d'acier d'un convoyeur extérieur mesure 30 m. Il est monté à 15 °C. Sur l'année, sa température varie de −5 °C à 35 °C. On donne $\alpha = 12 \times 10^{-6}$ par °C. Une extrémité est fixe ; l'autre glisse dans un joint de dilatation.
+
+1. Calculer l'allongement du châssis entre son montage et la plus forte chaleur.
+2. Calculer son raccourcissement entre son montage et le plus grand froid.
+3. Quelle course totale le joint doit-il permettre ?
+
+**Solution**
+
+1. **Été.** $\Delta L = 12 \times 10^{-6} \times 30\,000 \times 20 = 7{,}2$ mm.
+2. **Hiver.** $\Delta L = 12 \times 10^{-6} \times 30\,000 \times (-20) = -7{,}2$ mm.
+3. **Course.** De −7,2 mm à +7,2 mm, soit 14,4 mm : le joint doit glisser de ±7,2 mm autour de sa position de montage.
+
+::: demonstration
+
+**Données.** $L = 30\,000$ mm ; $\alpha = 12 \times 10^{-6}$ par °C ; montage à 15 °C ; températures extrêmes −5 °C et 35 °C.
+
+**On cherche.** Les variations de longueur extrêmes et la course du joint.
+
+**Raisonnement.** Démonstration directe : on applique $\Delta L = \alpha L \Delta\theta$ avec un écart compté depuis la température de montage, positif à chaud et négatif à froid.
+
+**Étape 1, plus forte chaleur.** $\Delta\theta = 35 - 15 = 20$ °C :
+
+$$\Delta L = 12 \times 10^{-6} \times 30\,000 \times 20 = 7{,}2 \text{ mm}$$
+
+**Étape 2, plus grand froid.** $\Delta\theta = -5 - 15 = -20$ °C, donc $\Delta L = -7{,}2$ mm.
+
+**Étape 3, course.** Le joint passe de −7,2 mm à +7,2 mm : sa course vaut $7{,}2 + 7{,}2 = 14{,}4$ mm, ce qui est aussi $\alpha L \times 40$ °C.
+
+**Conclusion.** Le châssis s'allonge de 7,2 mm l'été et raccourcit de 7,2 mm l'hiver ; le joint doit offrir une course de 14,4 mm, centrée sur la position de montage.
+
+:::
+
+```python run
+LENGTH_MM = 30_000
+ALPHA = 12e-6
+MOUNTING_C = 15
+EXTREMES_C = (-5, 35)
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+changes = [ALPHA * LENGTH_MM * (t - MOUNTING_C) for t in EXTREMES_C]
+for temperature, change in zip(EXTREMES_C, changes):
+    print(f"à {temperature} °C : variation {fr(change)} mm")
+print(f"course du joint : {fr(max(changes) - min(changes))} mm")
+```
+
+![Exercice 4 : variation de longueur du châssis de 30 m en fonction de la température, droite qui passe par 0 à 15 °C ; −7,2 mm à −5 °C et +7,2 mm à 35 °C ; course du joint 14,4 mm](img/dil-convoyeur.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** Elle passe par zéro à la température de montage, 15 °C.
+- **Les deux points.** −7,2 mm au plus froid, +7,2 mm au plus chaud.
+- **Interprétation.** Monter le châssis à une température proche du milieu de la plage partage la course du joint en deux moitiés égales.
+
+## Exercice 5 — Un roulement dans un carter en aluminium
+
+**Difficulté : 4/5**
+
+**Énoncé.** La bague extérieure d'acier d'un roulement, de Ø 62 mm, est montée serrée dans l'alésage d'un carter en aluminium. À 20 °C, le serrage vaut 0,02 mm. On donne $\alpha_{\text{alu}} = 23 \times 10^{-6}$ par °C et $\alpha_{\text{acier}} = 12 \times 10^{-6}$ par °C. Le carter et la bague sont à la même température.
+
+1. Quand la température monte de $\Delta\theta$, de combien le serrage diminue-t-il ?
+2. À quelle température le serrage s'annule-t-il ?
+3. En service, l'ensemble est à 80 °C. Que se passe-t-il ?
+
+**Solution**
+
+1. **Écart de dilatation.** L'alésage gagne $23 \times 10^{-6} \times 62 \times \Delta\theta$, la bague $12 \times 10^{-6} \times 62 \times \Delta\theta$ : le serrage diminue de $11 \times 10^{-6} \times 62 \times \Delta\theta = 6{,}82 \times 10^{-4} \, \Delta\theta$ mm.
+2. **Serrage nul.** $\Delta\theta = 0{,}02 / (6{,}82 \times 10^{-4}) \approx 29{,}3$ °C, soit vers 49 °C.
+3. **À 80 °C.** Le serrage diminue de $6{,}82 \times 10^{-4} \times 60 \approx 0{,}041$ mm : il devient un jeu d'environ 0,021 mm. La bague peut tourner dans le carter et l'user ; il faut un serrage plus fort ou une bague de carter en acier.
+
+::: demonstration
+
+**Données.** $D = 62$ mm ; serrage à 20 °C : $s_0 = 0{,}02$ mm ; $\alpha_{\text{alu}} = 23 \times 10^{-6}$ par °C ; $\alpha_{\text{acier}} = 12 \times 10^{-6}$ par °C ; service à 80 °C.
+
+**On cherche.** La loi du serrage en fonction de l'échauffement, la température où il s'annule, puis l'état du montage à 80 °C.
+
+**Raisonnement.** Démonstration directe : le serrage est la différence entre le diamètre de la bague et celui de l'alésage ; on soustrait leurs deux dilatations.
+
+**Étape 1, loi du serrage.** Les deux diamètres partent presque de 62 mm. Le serrage vaut :
+
+$$s = s_0 - (\alpha_{\text{alu}} - \alpha_{\text{acier}}) \, D \, \Delta\theta = 0{,}02 - 6{,}82 \times 10^{-4} \, \Delta\theta$$
+
+**Étape 2, serrage nul.** On résout $s = 0$ :
+
+$$\Delta\theta = \frac{s_0}{(\alpha_{\text{alu}} - \alpha_{\text{acier}}) \, D} = \frac{0{,}02}{11 \times 10^{-6} \times 62} \approx 29{,}3 \text{ °C}$$
+
+**Étape 3, à 80 °C.** $\Delta\theta = 60$ °C, donc $s = 0{,}02 - 6{,}82 \times 10^{-4} \times 60 \approx -0{,}021$ mm : le serrage négatif est un jeu.
+
+**Conclusion.** Le serrage disparaît vers 49 °C ; à 80 °C, il laisse place à un jeu d'environ 0,021 mm, et la bague n'est plus tenue.
+
+:::
+
+```python run
+DIAMETER_MM = 62
+INITIAL_FIT_MM = 0.02
+ALPHA_ALU = 23e-6
+ALPHA_STEEL = 12e-6
+START_C = 20
+SERVICE_C = 80
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+loss_per_degree = (ALPHA_ALU - ALPHA_STEEL) * DIAMETER_MM
+zero_rise = INITIAL_FIT_MM / loss_per_degree
+fit_service = INITIAL_FIT_MM - loss_per_degree * (SERVICE_C - START_C)
+print(f"perte de serrage : {fr(loss_per_degree * 1e4, 2)} × 10^-4 mm par °C")
+print(f"serrage nul pour un échauffement de {fr(zero_rise, 1)} °C, soit {fr(START_C + zero_rise, 1)} °C")
+print(f"à {SERVICE_C} °C : serrage {fr(fit_service)} mm (négatif = jeu)")
+```
+
+![Exercice 5 : serrage de la bague dans le carter en fonction de la température ; 0,02 mm à 20 °C, nul vers 49,3 °C, jeu de 0,021 mm à 80 °C](img/dil-carter.svg)
+
+**Sur le graphe.**
+
+- **La droite rouge.** Le serrage baisse de 6,82 × 10⁻⁴ mm par degré, parce que l'aluminium se dilate plus que l'acier.
+- **Le passage par zéro.** Vers 49 °C, la bague n'est plus serrée.
+- **Interprétation.** Sous l'axe, le serrage devient un jeu : à 80 °C, la bague flotte de 0,021 mm dans son logement.
+
+## Exercice 6 — Le montage par retrait
+
+**Difficulté : 4/5**
 
 Une couronne en acier doit être montée sur un arbre de Ø 80,00 mm avec un serrage de 0,04 mm : son alésage mesure 79,96 mm à 20 °C. Pour l'enfiler sans forcer, on veut un jeu de montage de 0,10 mm. On donne $\alpha = 12 \times 10^{-6}$ par °C.
 
@@ -453,6 +641,92 @@ print(f"contact juste à ≈ {contact_temperature:.0f} °C")
 - **Le point violet.** Vers 166 °C, le jeu atteint 0,10 mm : on peut monter la couronne.
 - **Interprétation.** En refroidissant jusqu'à 20 °C, la couronne revient à 79,96 mm et serre l'arbre de 0,04 mm.
 
+## Exercice 7 — Le jeu de pose d'un rail de pont roulant (exercice pivot : ni trop serré, ni trop ouvert)
+
+**Difficulté : 5/5**
+
+**Énoncé.** On pose, à 10 °C, un tronçon de rail d'acier de 12 m entre deux butées fixes. En service, le rail peut atteindre 45 °C l'été et descendre à −10 °C l'hiver. On donne $\alpha = 12 \times 10^{-6}$ par °C et $E = 210\,000$ MPa. La contrainte de compression du rail ne doit pas dépasser 60 MPa, et le jeu aux butées ne doit jamais dépasser 5 mm, sinon les galets du pont roulant cognent. On laisse, à la pose, un jeu $j$ entre le rail et les butées.
+
+![Exercice 7 : rail d'acier de 12 m posé à 10 °C entre deux butées fixes, avec un jeu j ; l'été, à 45 °C, le rail s'allonge et peut buter ; l'hiver, à −10 °C, il raccourcit et le jeu s'ouvre](img/dil-pont-roulant.svg)
+
+**Rappel.** [Fonctions affines](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) : une fonction $x \mapsto a x + b$ avec $a > 0$ est croissante ; sa représentation est une droite de pente $a$.
+
+**Rappel.** [Équations et calcul littéral](../../mathematiques/fil-5-algorithmique/equations-calcul-litteral.md) : pour isoler une inconnue, on fait la même opération des deux côtés de l'égalité.
+
+1. Sans jeu ($j = 0$), calculer la contrainte du rail à 45 °C. Est-ce acceptable ?
+2. Avec un jeu $j$, le rail s'allonge librement jusqu'à toucher les butées, puis il est comprimé. Montrer qu'à 45 °C, $\sigma = E \left(\alpha \times 35 - j / L\right)$. En déduire le jeu minimal.
+3. Calculer le jeu à −10 °C en fonction de $j$. En déduire le jeu maximal.
+4. Choisir un jeu de pose en millimètres entiers et vérifier les deux exigences.
+
+**Solution**
+
+1. **Sans jeu.** $\sigma = 210\,000 \times 12 \times 10^{-6} \times 35 = 88{,}2$ MPa : plus que 60 MPa, refusé.
+2. **Jeu minimal.** L'allongement libre vaut $\alpha L \times 35 = 5{,}04$ mm ; seule la part qui dépasse $j$ est empêchée : $\sigma = E (5{,}04 - j) / 12\,000$. $\sigma \le 60$ MPa donne $j \ge 5{,}04 - 60 \times 12\,000 / 210\,000 \approx 1{,}61$ mm.
+3. **Jeu maximal.** À −10 °C, le rail raccourcit de $\alpha L \times 20 = 2{,}88$ mm : le jeu vaut $j + 2{,}88$ mm. Il reste sous 5 mm si $j \le 2{,}12$ mm.
+4. **Choix.** $j = 2$ mm : $\sigma = 210\,000 \times (5{,}04 - 2) / 12\,000 = 53{,}2$ MPa et jeu d'hiver $2 + 2{,}88 = 4{,}88$ mm.
+
+**Décision : poser le rail avec un jeu de 2 mm à 10 °C ; 53,2 MPa au plus l'été, 4,88 mm de jeu au plus l'hiver.**
+
+::: demonstration
+
+**Données.** $L = 12\,000$ mm ; pose à 10 °C ; extrêmes 45 °C et −10 °C ; $\alpha = 12 \times 10^{-6}$ par °C ; $E = 210\,000$ MPa ; $\sigma \le 60$ MPa ; jeu ≤ 5 mm.
+
+**On cherche.** L'intervalle des jeux de pose qui tiennent les deux exigences, puis un jeu en millimètres entiers.
+
+**Raisonnement.** Démonstration directe : on écrit la contrainte d'été et le jeu d'hiver comme des fonctions affines de $j$, puis on encadre $j$ par les deux exigences.
+
+**Étape 1, sans jeu.** La dilatation est entièrement empêchée :
+
+$$\sigma = E \, \alpha \, \Delta\theta = 210\,000 \times 12 \times 10^{-6} \times 35 = 88{,}2 \text{ MPa}$$
+
+**Étape 2, été.** Libre, le rail s'allongerait de $\alpha L \Delta\theta = 12 \times 10^{-6} \times 12\,000 \times 35 = 5{,}04$ mm. Les butées laissent passer $j$ ; l'allongement empêché vaut $5{,}04 - j$, et la loi de Hooke donne :
+
+$$\sigma = E \, \frac{5{,}04 - j}{L} = E \left(\alpha \times 35 - \frac{j}{L}\right)$$
+
+$\sigma$ diminue quand $j$ augmente. On isole $j$ dans l'égalité $\sigma = 60$ MPa : $j = 5{,}04 - 60 \times 12\,000 / 210\,000 \approx 1{,}61$ mm, donc il faut $j \ge 1{,}61$ mm.
+
+**Étape 3, hiver.** Le rail raccourcit de $12 \times 10^{-6} \times 12\,000 \times 20 = 2{,}88$ mm. Le jeu vaut $j + 2{,}88$ mm, fonction croissante de $j$, qui reste sous 5 mm si $j \le 2{,}12$ mm.
+
+**Étape 4, choix.** Le seul jeu entier de l'intervalle [1,61 ; 2,12] est $j = 2$ mm. L'été, $\sigma = 210\,000 \times 3{,}04 / 12\,000 = 53{,}2$ MPa ; l'hiver, le jeu vaut 4,88 mm.
+
+**Conclusion.** Un jeu de pose de 2 mm tient les deux exigences : 53,2 MPa de compression au plus et 4,88 mm de jeu au plus. La marge est étroite : la pose doit se faire à une température connue.
+
+:::
+
+```python run
+LENGTH_MM = 12_000
+ALPHA = 12e-6
+YOUNG_MPA = 210_000
+MOUNTING_C = 10
+SUMMER_C = 45
+WINTER_C = -10
+MAX_STRESS_MPA = 60
+MAX_GAP_MM = 5
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+summer_growth = ALPHA * LENGTH_MM * (SUMMER_C - MOUNTING_C)
+winter_shrink = ALPHA * LENGTH_MM * (MOUNTING_C - WINTER_C)
+print(f"sans jeu : {fr(YOUNG_MPA * summer_growth / LENGTH_MM, 1)} MPa")
+gap_min = summer_growth - MAX_STRESS_MPA * LENGTH_MM / YOUNG_MPA
+gap_max = MAX_GAP_MM - winter_shrink
+print(f"jeu de pose entre {fr(gap_min)} mm et {fr(gap_max)} mm")
+gap = 2
+stress = YOUNG_MPA * max(summer_growth - gap, 0) / LENGTH_MM
+print(f"jeu {gap} mm : été {fr(stress, 1)} MPa ; hiver {fr(gap + winter_shrink)} mm")
+```
+
+![Exercice 7 : contrainte du rail en fonction de la température ; sans jeu, droite de 0 à 10 °C jusqu'à 88,2 MPa à 45 °C ; avec un jeu de 2 mm, contrainte nulle jusqu'à ≈ 23,9 °C puis 53,2 MPa à 45 °C ; limite 60 MPa](img/dil-pont-roulant-graphe.svg)
+
+**Sur le graphe.**
+
+- **La droite rouge.** Sans jeu, le rail est comprimé dès 10 °C et dépasse 60 MPa vers 33,8 °C.
+- **La ligne verte.** Avec 2 mm de jeu, le rail reste libre jusqu'à ≈ 23,9 °C, puis il est comprimé à la même vitesse.
+- **Interprétation.** Le jeu décale la droite vers la droite : à 45 °C, la contrainte n'est plus que de 53,2 MPa, sous la limite.
+
 # Ce qu'il faut retenir
 
 - Chauffer un solide agrandit toutes ses dimensions dans la même proportion, trous compris.
@@ -468,11 +742,14 @@ print(f"contact juste à ≈ {contact_temperature:.0f} °C")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer un allongement | $\Delta L = \alpha L \Delta\theta$ | Les formules |
+| Calculer un allongement | $\Delta L = \alpha L \Delta\theta$ | Exercice 1 |
 | Calculer une variation de volume | $\Delta V \approx 3\alpha V \Delta\theta$ | Les formules |
-| Calculer la contrainte d'une pièce bridée | $\sigma = E \alpha \Delta\theta$ | Exercice 1 |
-| Corriger une mesure faite à chaud | retrancher $\alpha D \Delta\theta$ | Exercice 2 |
-| Choisir une température de montage | $\Delta\theta = \Delta D / (\alpha D)$ | Exercice 3 |
+| Calculer la contrainte d'une pièce bridée | $\sigma = E \alpha \Delta\theta$ | Exercice 2 |
+| Corriger une mesure faite à chaud | retrancher $\alpha D \Delta\theta$ | Exercice 3 |
+| Dimensionner un joint de dilatation | course $= \alpha L (\theta_{\max} - \theta_{\min})$ | Exercice 4 |
+| Suivre un serrage entre deux matériaux | $s = s_0 - (\alpha_1 - \alpha_2) D \Delta\theta$ | Exercice 5 |
+| Choisir une température de montage | $\Delta\theta = \Delta D / (\alpha D)$ | Exercice 6 |
+| Choisir un jeu de pose | $\sigma = E (\alpha L \Delta\theta - j) / L$ | Exercice 7 |
 
 # Ressources et liens
 
