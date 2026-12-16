@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : paroi du four en coupe ; une couche de laine de roche d&#x27;épaisseur e sépare la face intérieure à 600 °C de la face extérieure à 40 °C ; la chaleur traverse l&#x27;isolant sur 6 m²</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la paroi isolée du four</text>
+<rect x="150.0" y="80.0" width="120.0" height="250.0" fill="#dc2626" fill-opacity="0.25" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="190.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">intérieur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="214.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">600 °C</text>
+<rect x="270.0" y="80.0" width="260.0" height="250.0" fill="#ea580c" fill-opacity="0.3" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="190.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">laine de roche</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="214.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">λ = 0,04 W/(m·K)</text>
+<rect x="530.0" y="80.0" width="40.0" height="250.0" fill="#6b7280" fill-opacity="0.5" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="190.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">extérieur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="214.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">40 °C</text>
+<line x1="270.0" y1="350.0" x2="530.0" y2="350.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="530.0" y1="350.0" x2="270.0" y2="350.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="372.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">épaisseur e</text>
+<line x1="300.0" y1="260.0" x2="500.0" y2="260.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="400.0" y="250.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">chaleur perdue P(e)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="120.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">surface 6 m²</text>
+</svg>
