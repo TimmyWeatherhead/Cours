@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : réduction horizontale de Ø 80 mm à Ø 50 mm, 15 L/s ; à l&#x27;entrée, 2,5 bar et ≈ 2,98 m/s, terme p₁ S₁ + ρ Q v₁ ≈ 1 301,4 N ; à la sortie, ≈ 2,25 bar et ≈ 7,64 m/s, terme ≈ 556,9 N ; l&#x27;eau pousse la réduction vers l&#x27;aval avec ≈ 744,5 N</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : la réduction Ø 80 → Ø 50</text>
+<polygon points="200.0,130.0 380.0,130.0 540.0,152.0 700.0,152.0 700.0,228.0 540.0,228.0 380.0,250.0 200.0,250.0" fill="#2563eb" fill-opacity="0.15" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="105.0" x2="250.0" y2="105.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="90.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">entrée : 2,5 bar, ≈ 2,98 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="280.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">p₁ S₁ + ρ Q v₁ ≈ 1 301,4 N</text>
+<line x1="780.0" y1="120.0" x2="650.0" y2="120.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="90.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">sortie : ≈ 2,25 bar, ≈ 7,64 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790.0" y="260.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">p₂ S₂ + ρ Q v₂ ≈ 556,9 N</text>
+<line x1="380.0" y1="190.0" x2="560.0" y2="190.0" stroke="#dc2626" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="178.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">F ≈ 744,5 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="345.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">l&#x27;eau pousse la réduction vers l&#x27;aval ; 15 L/s</text>
+</svg>

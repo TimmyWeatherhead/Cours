@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : perte de pression dans la conduite de 40 m à 60 L/min selon le diamètre intérieur ; ≈ 2,95 bar pour Ø 20 mm, ≈ 0,96 bar pour Ø 25 mm, ≈ 0,28 bar pour Ø 32 mm ; limite de 0,5 bar</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : perte de pression selon le diamètre</text>
+<line x1="150.0" y1="360.0" x2="770.0" y2="360.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="220.0" y="94.9" width="110.0" height="265.1" fill="#6b7280" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="275.0" y="382.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 20 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="275.0" y="84.9" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">≈ 2,95 bar</text>
+<rect x="410.0" y="273.5" width="110.0" height="86.5" fill="#6b7280" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="465.0" y="382.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 25 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="465.0" y="263.5" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">≈ 0,96 bar</text>
+<rect x="600.0" y="334.4" width="110.0" height="25.6" fill="#059669" fill-opacity="0.35" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="655.0" y="382.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 32 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="655.0" y="305.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">≈ 0,28 bar</text>
+<line x1="150.0" y1="315.0" x2="770.0" y2="315.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="775.0" y="320.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">limite 0,5 bar</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="415.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">60 L/min, 40 m d&#x27;acier, ΣK = 4</text>
+</svg>

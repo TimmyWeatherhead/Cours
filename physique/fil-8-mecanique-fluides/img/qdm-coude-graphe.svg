@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : effort de l&#x27;eau sur le coude réducteur, construit comme A u₁ − B u₂ ; A ≈ 1 301,4 N sur l&#x27;axe d&#x27;entrée, B ≈ 556,9 N sur la direction de sortie à 60° ; résultante F ≈ 1 130,9 N, de coordonnées ≈ 1 022,9 N et ≈ −482,3 N, à ≈ 25,2° sous l&#x27;axe d&#x27;entrée ; ≈ 1 413,7 N avec la sécurité de 1,25</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : F = A u₁ − B u₂</text>
+<line x1="150.0" y1="130.0" x2="760.0" y2="130.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="170.0" y1="130.0" x2="625.5" y2="130.0" stroke="#2563eb" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="397.7" y="118.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">A u₁ ≈ 1 301,4 N</text>
+<line x1="625.5" y1="130.0" x2="528.0" y2="298.8" stroke="#ea580c" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="635.5" y="214.4" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">− B u₂ ≈ 556,9 N</text>
+<line x1="170.0" y1="130.0" x2="528.0" y2="298.8" stroke="#dc2626" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="498.0" y="334.8" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">F ≈ 1 130,9 N : (≈ 1 022,9 ; ≈ −482,3) N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="498.0" y="354.8" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">≈ 1 413,7 N avec la sécurité de 1,25</text>
+<path d="M280,130 A110,110 0 0 1 269.5,176.9" fill="none" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="295.0" y="170.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">≈ 25,2°</text>
+<circle cx="170.0" cy="130.0" r="5" fill="#1f2937"/>
+</svg>

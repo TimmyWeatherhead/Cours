@@ -35,7 +35,7 @@ Un fluide réel a une **viscosité** : ses couches glissent les unes sur les aut
 ::: niveau Terminale
 En Terminale générale, la conservation du débit volumique d'un fluide incompressible, $Q = S \times v$, donne la vitesse du fluide dans une section de surface $S$ : on y prend une seule vitesse pour toute la section. Pour un fluide réel, la vitesse change d'un point à l'autre de la section : nulle contre la paroi, maximale au centre. On garde la relation de Terminale en précisant son sens : $v = Q / S$ est la **vitesse moyenne** sur la section, la même que dans le cours de [débit et continuité](../fil-7-fluides/debit-continuite.md).
 
-Exemple de l'exercice 2 : 149 L/min, soit $149 / 60\,000 \approx 2{,}48 \times 10^{-3}$ m³/s, dans un tube de Ø 50 mm, de section ≈ $1{,}96 \times 10^{-3}$ m², donnent $v \approx 1{,}26$ m/s. Le premier dessin montre qu'en régime laminaire la vitesse au centre vaut le double de la vitesse moyenne : l'huile qui circule en moyenne à 4 m/s dans le tube de Ø 16 mm de l'exemple travaillé va à 8 m/s sur l'axe du tube.
+Exemple de l'exercice 3 : 149 L/min, soit $149 / 60\,000 \approx 2{,}48 \times 10^{-3}$ m³/s, dans un tube de Ø 50 mm, de section ≈ $1{,}96 \times 10^{-3}$ m², donnent $v \approx 1{,}26$ m/s. Le premier dessin montre qu'en régime laminaire la vitesse au centre vaut le double de la vitesse moyenne : l'huile qui circule en moyenne à 4 m/s dans le tube de Ø 16 mm de l'exemple travaillé va à 8 m/s sur l'axe du tube.
 :::
 
 ::: niveau BAC+1
@@ -257,14 +257,87 @@ Soit ≈ 1,00 bar à 40 °C, et $\Delta p_{10} = 0{,}40 \times 312{,}5 \times 6\
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Quel régime dans les circuits de l'atelier ?
+## Exercice 1 — Le flexible d'huile hydraulique
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un flexible hydraulique de Ø 10 mm intérieur et de 4 m de long transporte de l'huile à 40 °C ($\nu = 46 \times 10^{-6}$ m²/s, $\rho = 870$ kg/m³) à la vitesse moyenne de 3 m/s.
+
+1. Calculer le nombre de Reynolds. Quel est le régime ?
+2. En déduire le coefficient de perte de charge $\lambda$.
+3. Calculer la perte de charge en mètres de colonne d'huile, puis en bar.
+
+**Solution**
+
+1. **Régime.** $Re = 3 \times 0{,}01 / (46 \times 10^{-6}) \approx 652$ : sous 2 000, l'écoulement est laminaire.
+2. **Coefficient.** En laminaire, $\lambda = 64 / Re \approx 64 / 652{,}2 \approx 0{,}0981$.
+3. **Perte.** $v^2 / (2 g) = 9 / 19{,}62 \approx 0{,}459$ m ; $\Delta h = 0{,}0981 \times 400 \times 0{,}459 \approx 18{,}0$ m ; $\Delta p = 870 \times 9{,}81 \times 18{,}0 \approx 1{,}54$ bar.
+
+::: demonstration
+
+**Données.** $D = 0{,}01$ m ; $L = 4$ m ; $v = 3$ m/s ; $\nu = 46 \times 10^{-6}$ m²/s ; $\rho = 870$ kg/m³ ; $g = 9{,}81$ m/s².
+
+**On cherche.** Le régime, le coefficient $\lambda$ et la perte de charge $\Delta h$, puis $\Delta p$.
+
+**Raisonnement.** Démonstration directe : on calcule $Re$, on applique la loi laminaire $\lambda = 64 / Re$, puis la formule de Darcy-Weisbach.
+
+**Étape 1, régime.** $Re = v \, D / \nu = 0{,}03 / (46 \times 10^{-6}) \approx 652$, sous le seuil de 2 000.
+
+**Étape 2, perte de charge.** On remplace $\lambda$ dans la formule de Darcy-Weisbach :
+
+$$\Delta h = \frac{64}{Re} \, \frac{L}{D} \, \frac{v^2}{2 \, g}$$
+
+Ici, $\Delta h \approx 0{,}0981 \times 400 \times 0{,}4587 \approx 18{,}0$ m.
+
+**Étape 3, pression.** $\Delta p = \rho \, g \, \Delta h \approx 870 \times 9{,}81 \times 18{,}0 \approx 153\,700$ Pa.
+
+**Conclusion.** L'huile s'écoule en régime laminaire ($Re \approx 652$) et perd ≈ 18,0 m de charge, soit ≈ 1,54 bar dans les 4 m de flexible.
+
+:::
+
+```python run
+GRAVITY = 9.81  # m/s²
+OIL_DENSITY = 870  # kg/m³
+OIL_VISCOSITY = 46e-6  # m²/s
+HOSE_DIAMETER = 0.01  # m
+HOSE_LENGTH = 4.0  # m
+SPEED = 3.0  # m/s
+LAMINAR_LIMIT = 2000
+LAMINAR_CONSTANT = 64
+PASCALS_PER_BAR = 100_000
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+reynolds = SPEED * HOSE_DIAMETER / OIL_VISCOSITY
+regime = "laminaire" if reynolds < LAMINAR_LIMIT else "non laminaire"
+friction = LAMINAR_CONSTANT / reynolds
+head_loss = friction * HOSE_LENGTH / HOSE_DIAMETER * SPEED**2 / (2 * GRAVITY)
+pressure_loss = OIL_DENSITY * GRAVITY * head_loss
+print(f"Re = {fr(reynolds, 0)} : {regime} ; λ = {fr(friction, 4)}")
+print(f"Δh = {fr(head_loss)} m ; Δp = {fr(pressure_loss / PASCALS_PER_BAR, 2)} bar")
+```
+
+![Exercice 1 : perte de pression dans le flexible d'huile de Ø 10 mm et de 4 m, en régime laminaire, en fonction de la vitesse ; Δp = 32 μ L v / D², proportionnelle à la vitesse ; à 3 m/s, Re ≈ 652, λ ≈ 0,0981, Δh ≈ 18,0 m, soit ≈ 1,54 bar](img/rel-flexible.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** En laminaire, la perte de pression est proportionnelle à la vitesse.
+- **Le point rouge.** À 3 m/s, elle vaut ≈ 1,54 bar.
+- **Interprétation.** L'huile visqueuse coûte cher en pression même sur un flexible court : c'est pourquoi on évite les vitesses élevées dans les retours.
+
+## Exercice 2 — Quel régime dans les circuits de l'atelier ?
+
+**Difficulté : 2/5**
 
 Calculer le nombre de Reynolds et donner le régime de chaque écoulement :
 
 1. huile hydraulique à 40 °C, $\nu = 46 \times 10^{-6}$ m²/s, dans un tube de Ø 10 mm à 6 m/s ;
 2. la même huile dans un tube de Ø 16 mm à 4 m/s ;
 3. air d'aspiration des copeaux, $\nu = 15 \times 10^{-6}$ m²/s, dans une gaine de Ø 100 mm à 5 m/s ;
-4. huile soluble de l'arrosage, assimilée à de l'eau, $\nu = 1{,}0 \times 10^{-6}$ m²/s, dans un tube de Ø 25 mm à 2,4576 m/s, soit ≈ 2,46 m/s (la vitesse de l'exercice 3).
+4. huile soluble de l'arrosage, assimilée à de l'eau, $\nu = 1{,}0 \times 10^{-6}$ m²/s, dans un tube de Ø 25 mm à 2,4576 m/s, soit ≈ 2,46 m/s (la vitesse de l'exercice 6).
 
 **Solution**
 
@@ -332,7 +405,9 @@ for name, speed, diameter, nu in flows:
 - **La bande rouge.** L'air et l'eau dépassent largement 4 000.
 - **Interprétation.** À vitesse comparable, c'est la viscosité qui décide : l'huile, 46 fois plus visqueuse que l'eau, reste laminaire.
 
-## Exercice 2 — Les pertes de la conduite de refroidissement
+## Exercice 3 — Les pertes de la conduite de refroidissement
+
+**Difficulté : 3/5**
 
 La conduite d'eau de refroidissement de l'exercice du Venturi, en acier neuf, $\varepsilon = 0{,}05$ mm, de Ø 50 mm, mesure 30 m. Elle débite 149 L/min. Elle comporte une entrée à arête vive, $K = 0{,}5$, 3 coudes à 90°, $K = 0{,}9$ chacun, et une vanne ouverte, $K = 2$. On prend $\nu = 1{,}0 \times 10^{-6}$ m²/s.
 
@@ -443,7 +518,197 @@ print(f"delta p = {pressure_drop_kpa:.1f} kPa, "
 - **Les marches rouges.** Chaque accessoire ajoute une marche ; la plus haute est celle de la vanne, $K = 2$.
 - **Interprétation.** Sur ce long circuit, les pertes régulières dominent : ≈ 73 % du total.
 
-## Exercice 3 — L'arrosage centralisé, en fluide réel (exercice pivot : revoir le moteur de la pompe)
+## Exercice 4 — Doubler le débit de l'arrosage
+
+**Difficulté : 3/5**
+
+**Énoncé.** On reprend la conduite d'arrosage de l'exercice 6 : acier, $\varepsilon = 0{,}05$ mm, Ø 25 mm, 6 m de long, $\sum K = 5{,}7$, huile soluble assimilée à de l'eau ($\nu = 1{,}0 \times 10^{-6}$ m²/s). Elle débite aujourd'hui ≈ 72,4 L/min et perd ≈ 3,67 m de charge. On veut ajouter 8 buses, donc doubler le débit, sans changer la conduite.
+
+1. Calculer la nouvelle vitesse et le nouveau nombre de Reynolds.
+2. Avec la formule de Colebrook, on trouve $\lambda \approx 0{,}0248$ au lieu de 0,0260. Calculer les nouvelles pertes régulières et singulières.
+3. Par combien les pertes sont-elles multipliées ? Comparer avec la règle « pertes proportionnelles au carré du débit ».
+
+**Solution**
+
+1. **Vitesse.** Même section, débit double : $v \approx 2 \times 2{,}457 \approx 4{,}91$ m/s ; $Re \approx 4{,}914 \times 0{,}025 / 10^{-6} \approx 122\,800$ : turbulent.
+2. **Pertes.** $v^2 / (2 g) \approx 1{,}231$ m ; $\Delta h_r = 0{,}0248 \times 240 \times 1{,}231 \approx 7{,}33$ m ; $\Delta h_s = 5{,}7 \times 1{,}231 \approx 7{,}01$ m ; total ≈ 14,34 m.
+3. **Rapport.** $14{,}34 / 3{,}674 \approx 3{,}90$. La règle du carré donnerait 4 : elle surestime un peu, car $\lambda$ baisse quand $Re$ augmente.
+
+::: demonstration
+
+**Données.** $Q_1 \approx 1{,}206 \times 10^{-3}$ m³/s et $Q_2 = 2 \, Q_1$ ; $D = 0{,}025$ m ; $L = 6$ m ; $\sum K = 5{,}7$ ; $\lambda_1 \approx 0{,}0260$ ; $\lambda_2 \approx 0{,}0248$ ; $g = 9{,}81$ m/s².
+
+**On cherche.** Les pertes de charge au débit doublé et le rapport avec les pertes actuelles.
+
+**Raisonnement.** Démonstration directe : la vitesse double avec le débit ; on applique Darcy-Weisbach et la formule des pertes singulières, puis on compare.
+
+**Étape 1, vitesse.** La section ne change pas, donc $v_2 = 2 \, v_1 \approx 4{,}91$ m/s et $Re_2 = 2 \, Re_1 \approx 122\,800$.
+
+**Étape 2, pertes.** Toutes les pertes s'écrivent avec la hauteur de vitesse :
+
+$$\Delta h = \left(\lambda \, \frac{L}{D} + \sum K\right) \frac{v^2}{2 \, g}$$
+
+Ici, $\Delta h_2 \approx (0{,}0248 \times 240 + 5{,}7) \times 1{,}231 \approx 14{,}34$ m.
+
+**Étape 3, rapport.** On divise les deux pertes ; la hauteur de vitesse est multipliée par 4 :
+
+$$\frac{\Delta h_2}{\Delta h_1} = 4 \times \frac{\lambda_2 \, L / D + \sum K}{\lambda_1 \, L / D + \sum K}$$
+
+Ici, $4 \times 11{,}66 / 11{,}94 \approx 3{,}90$.
+
+**Conclusion.** Au débit doublé, la conduite perd ≈ 14,34 m au lieu de ≈ 3,67 m : ≈ 3,90 fois plus, un peu moins que les 4 fois de la règle du carré.
+
+:::
+
+```python run
+from math import log10, pi, sqrt
+
+GRAVITY = 9.81  # m/s²
+WATER_VISCOSITY = 1.0e-6  # m²/s
+DIAMETER = 0.025  # m
+LENGTH = 6.0  # m
+ROUGHNESS = 0.05e-3  # m
+MINOR_LOSS_SUM = 5.7
+LITRES_PER_MINUTE = 60_000  # 1 m³/s = 60 000 L/min
+CURRENT_FLOW = 72.36 / LITRES_PER_MINUTE  # m³/s
+COLEBROOK_ROUGHNESS = 3.7
+COLEBROOK_REYNOLDS = 2.51
+LAMBDA_START = 0.02
+ITERATIONS = 30
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def colebrook(relative_roughness, reynolds):
+    friction = LAMBDA_START
+    for _ in range(ITERATIONS):
+        term = (relative_roughness / COLEBROOK_ROUGHNESS
+                + COLEBROOK_REYNOLDS / (reynolds * sqrt(friction)))
+        friction = (-2 * log10(term)) ** -2
+    return friction
+
+
+def head_loss(flow):
+    speed = flow / (pi * DIAMETER**2 / 4)
+    reynolds = speed * DIAMETER / WATER_VISCOSITY
+    friction = colebrook(ROUGHNESS / DIAMETER, reynolds)
+    velocity_head = speed**2 / (2 * GRAVITY)
+    return speed, reynolds, friction, (friction * LENGTH / DIAMETER + MINOR_LOSS_SUM) * velocity_head
+
+
+for flow in (CURRENT_FLOW, 2 * CURRENT_FLOW):
+    speed, reynolds, friction, loss = head_loss(flow)
+    print(f"{fr(LITRES_PER_MINUTE * flow, 1)} L/min : v = {fr(speed)} m/s, Re = {fr(reynolds, 0)}, "
+          f"λ = {fr(friction, 4)}, Δh = {fr(loss)} m")
+ratio = head_loss(2 * CURRENT_FLOW)[3] / head_loss(CURRENT_FLOW)[3]
+print(f"pertes multipliées par {fr(ratio)}")
+```
+
+![Exercice 4 : pertes de charge de la conduite d'arrosage de Ø 25 mm en fonction du débit ; ≈ 3,67 m à ≈ 72,4 L/min, ≈ 14,34 m à ≈ 144,7 L/min ; la courbe reste un peu sous la parabole de la règle du carré, car λ baisse de 0,0260 à 0,0248 ; rapport ≈ 3,90 au lieu de 4](img/rel-debit-double.svg)
+
+**Sur le graphe.**
+
+- **La courbe bleue.** Les pertes réelles, calculées avec Colebrook, montent presque comme le carré du débit.
+- **La parabole grise en pointillé.** C'est la règle du carré, partie du point actuel.
+- **Les deux points.** ≈ 3,67 m aujourd'hui, ≈ 14,34 m au débit doublé.
+- **Interprétation.** Doubler le débit dans la même conduite multiplie presque par 4 les pertes : il faut revoir la pompe, ou le diamètre.
+
+## Exercice 5 — Le diamètre de la conduite du poste de lavage
+
+**Difficulté : 4/5**
+
+**Énoncé.** On doit amener 60 L/min d'eau ($\nu = 1{,}0 \times 10^{-6}$ m²/s) à un poste de lavage, par une conduite en acier, $\varepsilon = 0{,}05$ mm, de 40 m, avec des accessoires de $\sum K = 4$. La perte de pression ne doit pas dépasser 0,5 bar. Le magasin a des tubes de Ø 20, 25 et 32 mm intérieurs.
+
+1. Pour chaque diamètre, calculer la vitesse et le nombre de Reynolds.
+2. Avec la formule de Colebrook, on trouve $\lambda \approx 0{,}0271$, 0,0265 et 0,0262. Calculer la perte de pression pour chaque diamètre.
+3. Choisir le tube. Expliquer pourquoi la perte baisse si vite avec le diamètre.
+
+**Solution**
+
+1. **Vitesses.** $Q = 10^{-3}$ m³/s. Ø 20 : $v \approx 3{,}18$ m/s, $Re \approx 63\,700$. Ø 25 : $v \approx 2{,}04$ m/s, $Re \approx 50\,900$. Ø 32 : $v \approx 1{,}24$ m/s, $Re \approx 39\,800$. Tous turbulents.
+2. **Pertes.** Ø 20 : $\Delta h \approx (0{,}0271 \times 2\,000 + 4) \times 0{,}516 \approx 30{,}0$ m, soit ≈ 2,95 bar. Ø 25 : ≈ 9,80 m, soit ≈ 0,96 bar. Ø 32 : ≈ 2,89 m, soit ≈ 0,28 bar.
+3. **Choix.** Seul le Ø 32 mm reste sous 0,5 bar. À débit fixé, $v$ varie comme $1 / D^2$, donc $v^2 / (2 g)$ comme $1 / D^4$, et $L / D$ ajoute encore un facteur $1 / D$ : la perte régulière varie à peu près comme $1 / D^5$.
+
+::: demonstration
+
+**Données.** $Q = 60$ L/min $= 10^{-3}$ m³/s ; $L = 40$ m ; $\varepsilon = 0{,}05$ mm ; $\sum K = 4$ ; $\rho \, g = 9\,810$ N/m³ ; limite 0,5 bar.
+
+**On cherche.** La perte de pression pour chaque diamètre, puis le plus petit diamètre qui respecte la limite.
+
+**Raisonnement.** Démonstration directe : pour chaque tube, on calcule la vitesse par la continuité, puis la perte totale par Darcy-Weisbach et les pertes singulières ; on compare à la limite.
+
+**Étape 1, vitesse.** $v = 4 \, Q / (\pi \, D^2)$ : ≈ 3,18, ≈ 2,04 et ≈ 1,24 m/s.
+
+**Étape 2, perte totale.** On regroupe pertes régulières et singulières :
+
+$$\Delta p = \rho \, g \left(\lambda \, \frac{L}{D} + \sum K\right) \frac{v^2}{2 \, g} = \left(\lambda \, \frac{L}{D} + \sum K\right) \frac{\rho \, v^2}{2}$$
+
+Pour Ø 32 mm : $(0{,}0262 \times 1\,250 + 4) \times 1\,000 \times 1{,}2434^2 / 2 \approx 36{,}7 \times 773 \approx 28\,400$ Pa.
+
+**Étape 3, effet du diamètre.** Avec $v = 4 Q / (\pi D^2)$, la perte régulière s'écrit :
+
+$$\Delta p_r = \lambda \, \frac{L}{D} \, \frac{\rho}{2} \left(\frac{4 \, Q}{\pi \, D^2}\right)^2 = \frac{8 \, \lambda \, \rho \, L \, Q^2}{\pi^2 \, D^5}$$
+
+**Conclusion.** Ø 20 mm perd ≈ 2,95 bar et Ø 25 mm ≈ 0,96 bar : trop ; le tube de Ø 32 mm ne perd que ≈ 0,28 bar, on le retient.
+
+:::
+
+```python run
+from math import log10, pi, sqrt
+
+GRAVITY = 9.81  # m/s²
+WATER_DENSITY = 1000  # kg/m³
+WATER_VISCOSITY = 1.0e-6  # m²/s
+FLOW = 60 / 60_000  # m³/s
+LENGTH = 40.0  # m
+ROUGHNESS = 0.05e-3  # m
+MINOR_LOSS_SUM = 4.0
+DIAMETERS = (0.020, 0.025, 0.032)  # m
+MAX_PRESSURE_LOSS = 0.5e5  # Pa
+PASCALS_PER_BAR = 100_000
+COLEBROOK_ROUGHNESS = 3.7
+COLEBROOK_REYNOLDS = 2.51
+LAMBDA_START = 0.02
+ITERATIONS = 30
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def colebrook(relative_roughness, reynolds):
+    friction = LAMBDA_START
+    for _ in range(ITERATIONS):
+        term = (relative_roughness / COLEBROOK_ROUGHNESS
+                + COLEBROOK_REYNOLDS / (reynolds * sqrt(friction)))
+        friction = (-2 * log10(term)) ** -2
+    return friction
+
+
+for diameter in DIAMETERS:
+    speed = 4 * FLOW / (pi * diameter**2)
+    reynolds = speed * diameter / WATER_VISCOSITY
+    friction = colebrook(ROUGHNESS / diameter, reynolds)
+    head = (friction * LENGTH / diameter + MINOR_LOSS_SUM) * speed**2 / (2 * GRAVITY)
+    pressure_loss = WATER_DENSITY * GRAVITY * head
+    verdict = "convient" if pressure_loss <= MAX_PRESSURE_LOSS else "trop de pertes"
+    print(f"Ø {fr(1000 * diameter, 0)} mm : v = {fr(speed)} m/s, Re = {fr(reynolds, 0)}, λ = {fr(friction, 4)}, "
+          f"Δh = {fr(head)} m, Δp = {fr(pressure_loss / PASCALS_PER_BAR)} bar -> {verdict}")
+```
+
+![Exercice 5 : perte de pression dans la conduite de 40 m à 60 L/min selon le diamètre intérieur ; ≈ 2,95 bar pour Ø 20 mm, ≈ 0,96 bar pour Ø 25 mm, ≈ 0,28 bar pour Ø 32 mm ; limite de 0,5 bar](img/rel-diametre.svg)
+
+**Sur le graphe.**
+
+- **Les trois barres.** La perte chute très vite quand le diamètre augmente.
+- **La ligne rouge.** C'est la limite de 0,5 bar : seule la barre de Ø 32 mm reste dessous.
+- **Interprétation.** Passer de Ø 25 à Ø 32 mm, soit 28 % de diamètre en plus, divise la perte par plus de 3 : un tube un peu plus gros économise beaucoup d'énergie.
+
+## Exercice 6 — L'arrosage centralisé, en fluide réel
+
+**Difficulté : 4/5**
 
 On reprend l'arrosage centralisé du cours de [Bernoulli](bernoulli-fluide-parfait.md) : 8 buses de Ø 4 mm, jets à 12 m/s, rampe à 2,5 m au-dessus de la surface du bac, pompe de rendement 0,55. En fluide parfait, on avait trouvé $H_m \approx 9{,}84$ m, ≈ 212 W, et choisi le moteur de 0,25 kW. La conduite réelle, en acier, $\varepsilon = 0{,}05$ mm, de Ø 25 mm, mesure 6 m. Elle comporte une crépine d'aspiration, $K = 0{,}5$, 3 coudes, $K = 0{,}9$ chacun, une vanne, $K = 2$, et l'entrée dans la rampe, $K = 0{,}5$. On prend $\nu = 1{,}0 \times 10^{-6}$ m²/s.
 
@@ -569,6 +834,135 @@ print(f"P absorbée = {absorbed_power:.0f} W, moteur = {motor}")
 - **La barre de droite.** Le fluide réel ajoute ≈ 1,92 m de pertes régulières et ≈ 1,75 m de pertes singulières : ≈ 13,52 m.
 - **Interprétation.** Les pertes ajoutent ≈ 37 % au besoin : un calcul en fluide parfait aurait fait choisir un moteur trop petit.
 
+## Exercice 7 — Le débit réel du canon de lavage (exercice pivot : garder la conduite ou l'agrandir)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une pompe centrifuge alimente le canon de lavage des bennes à copeaux. Sa courbe, donnée par le fabricant, est $H_p = 22 - 4 \times 10^6 \, Q^2$, avec $H_p$ en mètres et $Q$ en m³/s. La sortie du canon, à l'air libre, est 6 m au-dessus de la surface du bac d'aspiration. La conduite en acier, $\varepsilon = 0{,}05$ mm, mesure 25 m, avec des accessoires de $\sum K = 6$ ; l'énergie cinétique du jet compte comme une perte de plus, $K = 1$. L'eau a une viscosité $\nu = 1{,}0 \times 10^{-6}$ m²/s. Le lavage demande au moins 80 L/min. La conduite actuelle a un Ø intérieur de 25 mm ; on peut la remplacer par du Ø 32 mm.
+
+![Exercice 7 : pompe centrifuge de courbe H_p = 22 − 4 × 10⁶ Q², qui alimente le canon de lavage placé 6 m au-dessus du bac ; conduite en acier de 25 m, ε = 0,05 mm, ΣK = 6 plus la sortie du jet ; Ø 25 mm actuel ou Ø 32 mm ; besoin : 80 L/min au moins](img/rel-canon-lavage.svg)
+
+**Rappel.** [Polynômes du second degré](../../mathematiques/fil-1-linearite/polynomes-second-degre.md) : l'équation $a - b \, Q^2 = c + d \, Q^2$, avec $b + d > 0$ et $a > c$, a une seule racine positive, $Q = \sqrt{(a - c) / (b + d)}$.
+
+**Rappel.** [Dichotomie](../../mathematiques/fil-5-algorithmique/dichotomie.md) : pour résoudre $f(Q) = 0$ quand $f$ change de signe sur $[a \,; b]$, on coupe l'intervalle en deux et on garde la moitié où le signe change ; chaque étape divise l'incertitude par 2.
+
+1. Écrire la hauteur demandée par le réseau, $H_r(Q)$, en fonction de $\lambda$, $D$ et $Q$.
+2. Pour le Ø 25 mm, prendre d'abord $\lambda = 0{,}026$ et résoudre $H_p(Q) = H_r(Q)$ avec le second degré.
+3. Le coefficient $\lambda$ dépend de $Q$ par la formule de Colebrook : on résout alors par dichotomie. On trouve ≈ 72,4 L/min pour Ø 25 mm et ≈ 97,3 L/min pour Ø 32 mm. Vérifier ce second résultat à la main, avec $\lambda \approx 0{,}0248$.
+4. Conclure.
+
+**Solution**
+
+1. **Réseau.** $H_r = 6 + \left(\lambda L / D + \sum K + 1\right) Q^2 / (2 g S^2)$, avec $S = \pi D^2 / 4$.
+2. **Ø 25 mm.** $S \approx 4{,}909 \times 10^{-4}$ m² ; $(0{,}026 \times 1\,000 + 7) / (2 \times 9{,}81 \times S^2) \approx 6{,}98 \times 10^6$ ; $22 - 4 \times 10^6 \, Q^2 = 6 + 6{,}98 \times 10^6 \, Q^2$ donne $Q = \sqrt{16 / 10{,}98 \times 10^6} \approx 1{,}207 \times 10^{-3}$ m³/s, soit ≈ 72,4 L/min.
+3. **Ø 32 mm.** $S \approx 8{,}042 \times 10^{-4}$ m² ; $(0{,}0248 \times 781{,}25 + 7) / (2 g S^2) \approx 2{,}08 \times 10^6$ ; $Q = \sqrt{16 / 6{,}08 \times 10^6} \approx 1{,}622 \times 10^{-3}$ m³/s, soit ≈ 97,3 L/min. La pompe fournit alors $22 - 4 \times 10^6 \times 1{,}622^2 \times 10^{-6} \approx 11{,}47$ m.
+4. **Conclusion.** Avec le Ø 25 mm, le canon ne reçoit que ≈ 72,4 L/min, moins que les 80 L/min demandés ; avec le Ø 32 mm, il en reçoit ≈ 97,3.
+
+**Décision : remplacer la conduite par du Ø 32 mm ; le point de fonctionnement passe de ≈ 72,4 L/min à ≈ 97,3 L/min, au-dessus des 80 L/min demandés, sans changer de pompe.**
+
+::: demonstration
+
+**Données.** $H_p = 22 - 4 \times 10^6 \, Q^2$ ; $z = 6$ m ; $L = 25$ m ; $\varepsilon = 0{,}05$ mm ; $\sum K + 1 = 7$ ; $\nu = 1{,}0 \times 10^{-6}$ m²/s ; $g = 9{,}81$ m/s² ; $D = 25$ ou 32 mm.
+
+**On cherche.** Le débit au point de fonctionnement pour chaque diamètre.
+
+**Raisonnement.** Démonstration directe : le point de fonctionnement est l'intersection de la courbe de la pompe et de la courbe du réseau ; on la calcule d'abord avec $\lambda$ fixé, par le second degré, puis on la corrige par dichotomie, avec $\lambda$ donné par Colebrook.
+
+**Étape 1, courbe du réseau.** Bernoulli avec pompe, entre la surface du bac et la sortie du jet, avec $v = Q / S$ :
+
+$$H_r(Q) = z + \left(\lambda \, \frac{L}{D} + \sum K + 1\right) \frac{Q^2}{2 \, g \, S^2}$$
+
+**Étape 2, second degré.** On pose $d = (\lambda L / D + \sum K + 1) / (2 g S^2)$. L'égalité $H_p = H_r$ devient $22 - 4 \times 10^6 \, Q^2 = 6 + d \, Q^2$, d'où :
+
+$$Q = \sqrt{\frac{22 - 6}{4 \times 10^6 + d}}$$
+
+Pour Ø 25 mm, $d \approx 6{,}98 \times 10^6$ et $Q \approx 1{,}207 \times 10^{-3}$ m³/s ; pour Ø 32 mm, $d \approx 2{,}08 \times 10^6$ et $Q \approx 1{,}622 \times 10^{-3}$ m³/s.
+
+**Étape 3, dichotomie.** La fonction $f(Q) = H_p(Q) - H_r(Q)$ est positive pour $Q$ petit et négative pour $Q = 3 \times 10^{-3}$ m³/s ; on coupe l'intervalle en deux 60 fois, en recalculant $\lambda$ par Colebrook à chaque essai. Le programme trouve ≈ 72,4 L/min ($\lambda \approx 0{,}0260$) et ≈ 97,3 L/min ($\lambda \approx 0{,}0248$) : les valeurs choisies à l'étape 2 étaient justes.
+
+**Conclusion.** La conduite de Ø 25 mm limite le canon à ≈ 72,4 L/min ; avec du Ø 32 mm, la même pompe donne ≈ 97,3 L/min, ce qui couvre les 80 L/min demandés.
+
+:::
+
+```python run
+from math import log10, pi, sqrt
+
+GRAVITY = 9.81  # m/s²
+WATER_VISCOSITY = 1.0e-6  # m²/s
+PUMP_SHUTOFF_HEAD = 22.0  # m
+PUMP_CURVE_COEFFICIENT = 4e6  # m per (m³/s)²
+LIFT = 6.0  # m
+LENGTH = 25.0  # m
+ROUGHNESS = 0.05e-3  # m
+MINOR_LOSS_SUM = 6.0
+JET_EXIT_LOSS = 1.0
+REQUIRED_FLOW = 80  # L/min
+LITRES_PER_MINUTE = 60_000  # 1 m³/s = 60 000 L/min
+DIAMETERS = (0.025, 0.032)  # m
+LOW_FLOW, HIGH_FLOW = 1e-5, 3e-3  # m³/s, bracket for the bisection
+BISECTION_STEPS = 60
+COLEBROOK_ROUGHNESS = 3.7
+COLEBROOK_REYNOLDS = 2.51
+LAMBDA_START = 0.02
+ITERATIONS = 30
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def colebrook(relative_roughness, reynolds):
+    friction = LAMBDA_START
+    for _ in range(ITERATIONS):
+        term = (relative_roughness / COLEBROOK_ROUGHNESS
+                + COLEBROOK_REYNOLDS / (reynolds * sqrt(friction)))
+        friction = (-2 * log10(term)) ** -2
+    return friction
+
+
+def friction_factor(flow, diameter):
+    speed = flow / (pi * diameter**2 / 4)
+    return colebrook(ROUGHNESS / diameter, speed * diameter / WATER_VISCOSITY)
+
+
+def head_gap(flow, diameter):
+    """Pump head minus network head: zero at the operating point."""
+    area = pi * diameter**2 / 4
+    coefficient = friction_factor(flow, diameter) * LENGTH / diameter + MINOR_LOSS_SUM + JET_EXIT_LOSS
+    network = LIFT + coefficient * flow**2 / (2 * GRAVITY * area**2)
+    pump = PUMP_SHUTOFF_HEAD - PUMP_CURVE_COEFFICIENT * flow**2
+    return pump - network
+
+
+def operating_flow(diameter):
+    low, high = LOW_FLOW, HIGH_FLOW
+    for _ in range(BISECTION_STEPS):
+        middle = (low + high) / 2
+        if head_gap(middle, diameter) > 0:
+            low = middle
+        else:
+            high = middle
+    return (low + high) / 2
+
+
+for diameter in DIAMETERS:
+    flow = operating_flow(diameter)
+    litres = LITRES_PER_MINUTE * flow
+    head = PUMP_SHUTOFF_HEAD - PUMP_CURVE_COEFFICIENT * flow**2
+    verdict = "suffit" if litres >= REQUIRED_FLOW else "insuffisant"
+    print(f"Ø {fr(1000 * diameter, 0)} mm : Q = {fr(litres)} L/min, H = {fr(head, 2)} m, "
+          f"λ = {fr(friction_factor(flow, diameter), 4)} -> {verdict}")
+```
+
+![Exercice 7 : courbe de la pompe H_p = 22 − 4 × 10⁶ Q² et courbes du réseau pour les conduites de Ø 25 mm et Ø 32 mm ; points de fonctionnement ≈ 72,4 L/min sous ≈ 16,17 m et ≈ 97,3 L/min sous ≈ 11,47 m ; besoin de 80 L/min](img/rel-point-fonctionnement.svg)
+
+**Sur le graphe.**
+
+- **La courbe rouge.** C'est la pompe : plus elle débite, moins elle donne de hauteur.
+- **Les deux courbes du réseau.** Elles partent de 6 m, la hauteur à monter, et montent avec le carré du débit ; celle du Ø 32 mm monte bien moins vite.
+- **La droite verticale verte.** C'est le besoin de 80 L/min : le point du Ø 25 mm est à gauche, celui du Ø 32 mm à droite.
+- **Interprétation.** Le débit ne se choisit pas : il se lit au croisement de la pompe et du réseau. Pour l'augmenter, on peut changer la pompe ou, souvent moins cher, abaisser la courbe du réseau.
+
 # Ce qu'il faut retenir
 
 - Le nombre de Reynolds donne le régime d'écoulement.
@@ -586,11 +980,15 @@ print(f"P absorbée = {absorbed_power:.0f} W, moteur = {motor}")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Connaître le régime | $Re = v D / \nu$, seuils 2 000 et 4 000 | Exercice 1 |
-| Perte le long d'un tube | Darcy-Weisbach, $\lambda$ par $64 / Re$ ou Moody | Exercice 2 |
-| Perte d'un accessoire | $\Delta h_s = K v^2 / (2 g)$ | Les formules |
+| Perte en laminaire | $\lambda = 64 / Re$, puis Darcy-Weisbach | Exercice 1 |
+| Connaître le régime | $Re = v D / \nu$, seuils 2 000 et 4 000 | Exercice 2 |
+| Perte le long d'un tube | Darcy-Weisbach, $\lambda$ par $64 / Re$ ou Moody | Exercice 3 |
+| Perte d'un accessoire | $\Delta h_s = K v^2 / (2 g)$ | Exercice 3 |
+| Effet du débit | pertes presque proportionnelles à $Q^2$ en turbulent | Exercice 4 |
+| Choisir un diamètre | $\Delta p_r \propto \lambda L Q^2 / D^5$ | Exercice 5 |
 | Effet de la température | en laminaire, $\Delta p$ proportionnelle à $\nu$ | Exemple travaillé |
-| Choisir une pompe réelle | $H_m$ avec pertes, puis $P = \rho g Q H_m / \eta$ | Exercice 3 |
+| Choisir une pompe réelle | $H_m$ avec pertes, puis $P = \rho g Q H_m / \eta$ | Exercice 6 |
+| Trouver le point de fonctionnement | $H_p(Q) = H_r(Q)$, second degré puis dichotomie | Exercice 7 |
 
 # Ressources et liens
 

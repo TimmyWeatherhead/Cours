@@ -18,11 +18,11 @@ resume: En écoulement permanent, la somme des forces extérieures sur un volume
 ::: niveau BAC+1
 En 1re année, le cours de [dynamique du solide](../fil-2-mouvement/dynamique-solide.md) de ce site a donné le théorème de la résultante dynamique : la somme des forces extérieures appliquées à une pièce est égale à sa masse multipliée par l'accélération de son centre d'inertie, $\sum \vec F = m \, \vec a_G$. La pièce garde toujours la même masse. Un fluide qui coule ne se laisse pas suivre ainsi : la masse d'eau présente dans un coude se renouvelle sans cesse.
 
-On écrit donc la même loi avec la **quantité de mouvement**, le produit de la masse par la vitesse, $\vec p = m \, \vec v$, en kg·m/s : $\sum \vec F = \mathrm{d}\vec p / \mathrm{d}t$. Pour une masse fixe, $\mathrm{d}(m \, \vec v) / \mathrm{d}t = m \, \vec a$ : c'est la loi déjà connue. Exemple du cours (exercice 1) : un jet d'eau de Ø 4 mm sort à 12 m/s ; il apporte chaque seconde ≈ 0,151 kg d'eau, qui transporte une quantité de mouvement de 0,151 × 12 ≈ 1,81 kg·m/s. Si une plaque arrête cette vitesse, elle enlève au jet ≈ 1,81 kg·m/s chaque seconde : elle le freine, et il la pousse, avec ≈ 1,81 N. On calcule ainsi des **efforts** : la force qu'il faut pour tenir un coude, une lance d'incendie, une pièce frappée par un jet. Les cours de 1re année de ce site ne traitent pas la quantité de mouvement d'un fluide : c'est l'objet de ce cours de 3e année. Le cours de [Bernoulli](bernoulli-fluide-parfait.md), en 2e année, fera un bilan d'énergie du fluide, qui donne les vitesses et les pressions, mais pas ces forces.
+On écrit donc la même loi avec la **quantité de mouvement**, le produit de la masse par la vitesse, $\vec p = m \, \vec v$, en kg·m/s : $\sum \vec F = \mathrm{d}\vec p / \mathrm{d}t$. Pour une masse fixe, $\mathrm{d}(m \, \vec v) / \mathrm{d}t = m \, \vec a$ : c'est la loi déjà connue. Exemple du cours (exercice 2) : un jet d'eau de Ø 4 mm sort à 12 m/s ; il apporte chaque seconde ≈ 0,151 kg d'eau, qui transporte une quantité de mouvement de 0,151 × 12 ≈ 1,81 kg·m/s. Si une plaque arrête cette vitesse, elle enlève au jet ≈ 1,81 kg·m/s chaque seconde : elle le freine, et il la pousse, avec ≈ 1,81 N. On calcule ainsi des **efforts** : la force qu'il faut pour tenir un coude, une lance d'incendie, une pièce frappée par un jet. Les cours de 1re année de ce site ne traitent pas la quantité de mouvement d'un fluide : c'est l'objet de ce cours de 3e année. Le cours de [Bernoulli](bernoulli-fluide-parfait.md), en 2e année, fera un bilan d'énergie du fluide, qui donne les vitesses et les pressions, mais pas ces forces.
 :::
 
 ::: niveau BAC+2
-Le cours de [Bernoulli](bernoulli-fluide-parfait.md) a fait un bilan d'énergie : il relie la pression, la vitesse et l'altitude le long d'une ligne de courant, mais il ne dit rien des **efforts**. Quelle force faut-il pour tenir un coude, une lance d'incendie, une pièce frappée par un jet ? Pour le savoir, on applique au fluide le [principe fondamental de la dynamique](../fil-2-mouvement/dynamique-solide.md) de 1re année, écrit avec la **quantité de mouvement** $\vec p = m \, \vec v$, produit de la masse par la vitesse, en kg·m/s : $\sum \vec F = \mathrm{d}\vec p / \mathrm{d}t$. Pour une pièce de masse fixe, on retrouve $\sum \vec F = m \, \vec a_G$ ; pour un fluide, dont la masse se renouvelle sans cesse, cette forme permet de faire le bilan de ce qui entre et de ce qui sort. Exemple du cours (exercice 1) : le jet d'eau de Ø 4 mm, à 12 m/s, apporte ≈ 1,81 kg·m/s chaque seconde ; la plaque qui l'arrête reçoit ≈ 1,81 N.
+Le cours de [Bernoulli](bernoulli-fluide-parfait.md) a fait un bilan d'énergie : il relie la pression, la vitesse et l'altitude le long d'une ligne de courant, mais il ne dit rien des **efforts**. Quelle force faut-il pour tenir un coude, une lance d'incendie, une pièce frappée par un jet ? Pour le savoir, on applique au fluide le [principe fondamental de la dynamique](../fil-2-mouvement/dynamique-solide.md) de 1re année, écrit avec la **quantité de mouvement** $\vec p = m \, \vec v$, produit de la masse par la vitesse, en kg·m/s : $\sum \vec F = \mathrm{d}\vec p / \mathrm{d}t$. Pour une pièce de masse fixe, on retrouve $\sum \vec F = m \, \vec a_G$ ; pour un fluide, dont la masse se renouvelle sans cesse, cette forme permet de faire le bilan de ce qui entre et de ce qui sort. Exemple du cours (exercice 2) : le jet d'eau de Ø 4 mm, à 12 m/s, apporte ≈ 1,81 kg·m/s chaque seconde ; la plaque qui l'arrête reçoit ≈ 1,81 N.
 :::
 
 ::: niveau BAC+3
@@ -56,13 +56,13 @@ C'est pour cela qu'un tuyau d'arrosage recule dans la main.
 
 <!-- zone-niveau jets-coudes : BAC+1 → BAC+3 -->
 ::: niveau BAC+1
-Un jet qui frappe une plaque plane, perpendiculaire, s'étale sur la plaque et repart sur les côtés : dans l'axe du jet, sa vitesse tombe à zéro. La plaque lui enlève donc, chaque seconde, toute la quantité de mouvement qu'il apporte dans cet axe, et elle reçoit en retour une force égale, d'après le principe des actions réciproques. Exemple du cours (exercice 1) : le jet de Ø 4 mm, à 12 m/s, débite ≈ 0,151 kg/s ; sa vitesse passe de 12 m/s à 0, et la plaque reçoit ≈ 0,151 × 12 ≈ 1,81 N. Si un **auget**, petite coupe creuse, renvoie le jet vers l'arrière, la vitesse passe de 12 m/s à − 12 m/s : la variation est de 24 m/s, deux fois plus, et la force double, ≈ 3,62 N. C'est le principe de la turbine **Pelton**, une roue garnie d'augets que des jets d'eau font tourner dans les centrales de montagne.
+Un jet qui frappe une plaque plane, perpendiculaire, s'étale sur la plaque et repart sur les côtés : dans l'axe du jet, sa vitesse tombe à zéro. La plaque lui enlève donc, chaque seconde, toute la quantité de mouvement qu'il apporte dans cet axe, et elle reçoit en retour une force égale, d'après le principe des actions réciproques. Exemple du cours (exercice 2) : le jet de Ø 4 mm, à 12 m/s, débite ≈ 0,151 kg/s ; sa vitesse passe de 12 m/s à 0, et la plaque reçoit ≈ 0,151 × 12 ≈ 1,81 N. Si un **auget**, petite coupe creuse, renvoie le jet vers l'arrière, la vitesse passe de 12 m/s à − 12 m/s : la variation est de 24 m/s, deux fois plus, et la force double, ≈ 3,62 N. C'est le principe de la turbine **Pelton**, une roue garnie d'augets que des jets d'eau font tourner dans les centrales de montagne.
 
 Dans un coude, le fluide change de direction : la paroi doit le dévier, donc le fluide pousse le coude vers l'extérieur de la courbure. Il faut y ajouter les forces de pression sur les deux sections, calculées comme dans le cours [forces de pression sur les parois](forces-pression-parois.md) de 1re année : la pression multipliée par la surface. Exemple du cours : dans la conduite de refroidissement de Ø 50 mm, à 2 bar relatifs, la pression donne ≈ 392,7 N sur chaque axe, le changement de direction du débit ≈ 3,14 N seulement. À la pression des réseaux d'atelier, ce sont donc surtout les forces de pression qui comptent ; la conduite doit être tenue par des colliers ou un massif de béton.
 :::
 
 ::: niveau BAC+2
-Un jet qui frappe une plaque y perd sa vitesse dans l'axe : la plaque reçoit une force, égale à la quantité de mouvement que le jet perd chaque seconde. Exemple du cours (exercice 1) : un jet de Ø 4 mm à 12 m/s pousse une plaque plane de ≈ 1,81 N. Un jet renvoyé vers l'arrière, par un auget creux, change sa vitesse de $v$ à $-v$ : la force double, ≈ 3,62 N. C'est le principe de la turbine **Pelton**. La vitesse du jet se calcule avec Bernoulli, comme dans le cours de 2e année : la quantité de mouvement en tire la force.
+Un jet qui frappe une plaque y perd sa vitesse dans l'axe : la plaque reçoit une force, égale à la quantité de mouvement que le jet perd chaque seconde. Exemple du cours (exercice 2) : un jet de Ø 4 mm à 12 m/s pousse une plaque plane de ≈ 1,81 N. Un jet renvoyé vers l'arrière, par un auget creux, change sa vitesse de $v$ à $-v$ : la force double, ≈ 3,62 N. C'est le principe de la turbine **Pelton**. La vitesse du jet se calcule avec Bernoulli, comme dans le cours de 2e année : la quantité de mouvement en tire la force.
 
 Dans un coude, le fluide change de direction : la paroi doit le dévier, donc le fluide pousse le coude vers l'extérieur de la courbure. Les forces de pression sur les sections s'y ajoutent : on compte la pression relative, car la pression atmosphérique agit aussi sur l'extérieur du coude et s'annule dans le bilan. À 2 bar relatifs, dans la conduite de Ø 50 mm, elles donnent ≈ 392,7 N sur chaque axe, contre ≈ 3,14 N pour le changement de direction : à la pression des réseaux d'atelier, ce sont surtout les forces de pression qui comptent ; la conduite doit être tenue par des colliers ou un massif.
 :::
@@ -85,13 +85,13 @@ Un coude de tuyau est poussé vers l'extérieur du virage.
 
 <!-- zone-niveau pompe-reseau : BAC+1 → BAC+3 -->
 ::: niveau BAC+1
-Une **pompe centrifuge** est une roue à aubes qui tourne vite et lance le liquide vers l'extérieur. Elle lui donne de l'énergie, que l'on compte comme une **hauteur** $H$, en mètres de liquide : la hauteur à laquelle elle pourrait le monter sans aucune perte. D'après la loi de la statique des fluides, $p = \rho g h$, si le liquide a la même vitesse à l'entrée et à la sortie de la pompe, une hauteur de ≈ 14,36 m d'eau correspond à une hausse de pression d'environ $1\,000 \times 9{,}81 \times 14{,}36 \approx 1{,}41 \times 10^5$ Pa, soit ≈ 1,41 bar. Plus on demande de débit $Q$ à une pompe centrifuge, moins elle donne de hauteur : sa courbe $H(Q)$, fournie par le constructeur, descend. Pour la pompe B de l'exercice 3, $H = 20 - 0{,}0010 \, Q^2$, avec $Q$ en L/min.
+Une **pompe centrifuge** est une roue à aubes qui tourne vite et lance le liquide vers l'extérieur. Elle lui donne de l'énergie, que l'on compte comme une **hauteur** $H$, en mètres de liquide : la hauteur à laquelle elle pourrait le monter sans aucune perte. D'après la loi de la statique des fluides, $p = \rho g h$, si le liquide a la même vitesse à l'entrée et à la sortie de la pompe, une hauteur de ≈ 14,36 m d'eau correspond à une hausse de pression d'environ $1\,000 \times 9{,}81 \times 14{,}36 \approx 1{,}41 \times 10^5$ Pa, soit ≈ 1,41 bar. Plus on demande de débit $Q$ à une pompe centrifuge, moins elle donne de hauteur : sa courbe $H(Q)$, fournie par le constructeur, descend. Pour la pompe B de l'exercice 6, $H = 20 - 0{,}0010 \, Q^2$, avec $Q$ en L/min.
 
 Le **réseau** (tuyaux, coudes, buses) demande d'autant plus de hauteur que le débit est grand. Il faut d'abord monter l'eau de la **hauteur géométrique**, 2,5 m pour la rampe d'arrosage du cours ; il faut ensuite donner aux jets leur vitesse et compenser les frottements dans les tuyaux, les **pertes de charge** ; ces deux termes croissent comme $Q^2$ : $H = 2{,}5 + 0{,}0021 \, Q^2$. En 1re année, le cours de [puissance hydraulique](../fil-7-fluides/puissance-hydraulique-verins.md) a présenté la perte de charge comme une baisse de pression $\Delta p$ le long d'un circuit ; ici, on la compte en hauteur, $\Delta p / (\rho g)$. Son calcul à partir des tuyaux, des coudes et des buses fait l'objet du cours [fluides réels et pertes de charge](pertes-de-charge-fluides-reels.md) de 2e année. À 72,4 L/min, le réseau demande 13,52 m, alors que la pompe B donne $20 - 0{,}0010 \times 72{,}4^2 \approx 14{,}76$ m : elle donne plus que le nécessaire, et le débit augmente jusqu'à ce que les deux hauteurs soient égales, vers ≈ 75,1 L/min sous ≈ 14,36 m. La pompe se place d'elle-même au croisement des deux courbes : c'est le **point de fonctionnement**.
 :::
 
 ::: niveau BAC+2
-Une **pompe centrifuge** donne au fluide la hauteur manométrique $H$ du cours de [Bernoulli](bernoulli-fluide-parfait.md), mais pas une valeur fixe : plus on lui demande de débit, moins elle donne de hauteur ; sa courbe $H(Q)$, fournie par le constructeur, descend. Le **réseau** demande d'autant plus de hauteur que le débit est grand. Dans le cours sur les [pertes de charge](pertes-de-charge-fluides-reels.md), on a calculé sa hauteur manométrique pour un seul débit : 13,52 m à 72,4 L/min, dont 2,5 m de hauteur géométrique. Si on la calcule pour chaque débit, en admettant que les coefficients de pertes varient peu, la vitesse des jets et les pertes de charge croissent comme $Q^2$ : la courbe du réseau part de la hauteur géométrique et monte comme $Q^2$, $H = 2{,}5 + 0{,}0021 \, Q^2$, $Q$ en L/min. La pompe se place d'elle-même au croisement des deux courbes : c'est le **point de fonctionnement**. Pour la pompe B de l'exercice 3, $H = 20 - 0{,}0010 \, Q^2$, il se trouve vers ≈ 75,1 L/min sous ≈ 14,36 m.
+Une **pompe centrifuge** donne au fluide la hauteur manométrique $H$ du cours de [Bernoulli](bernoulli-fluide-parfait.md), mais pas une valeur fixe : plus on lui demande de débit, moins elle donne de hauteur ; sa courbe $H(Q)$, fournie par le constructeur, descend. Le **réseau** demande d'autant plus de hauteur que le débit est grand. Dans le cours sur les [pertes de charge](pertes-de-charge-fluides-reels.md), on a calculé sa hauteur manométrique pour un seul débit : 13,52 m à 72,4 L/min, dont 2,5 m de hauteur géométrique. Si on la calcule pour chaque débit, en admettant que les coefficients de pertes varient peu, la vitesse des jets et les pertes de charge croissent comme $Q^2$ : la courbe du réseau part de la hauteur géométrique et monte comme $Q^2$, $H = 2{,}5 + 0{,}0021 \, Q^2$, $Q$ en L/min. La pompe se place d'elle-même au croisement des deux courbes : c'est le **point de fonctionnement**. Pour la pompe B de l'exercice 6, $H = 20 - 0{,}0010 \, Q^2$, il se trouve vers ≈ 75,1 L/min sous ≈ 14,36 m.
 :::
 
 ::: niveau BAC+3
@@ -250,7 +250,73 @@ $$Q = \frac{149}{60\,000} \approx 2{,}483 \times 10^{-3} \text{ m}^3\text{/s} \q
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le jet d'arrosage sur la pièce
+## Exercice 1 — Le jet du tuyau sur le mur
+
+**Difficulté : 1/5**
+
+**Énoncé.** On rince le sol de l'atelier avec un tuyau dont l'embout, de Ø 20 mm, envoie un jet d'eau horizontal à 5 m/s. Le jet frappe un mur vertical, perpendiculairement, et s'étale le long du mur.
+
+1. Calculer le débit volumique, puis le débit massique du jet.
+2. Calculer la quantité de mouvement que le jet apporte chaque seconde.
+3. En déduire la force du jet sur le mur.
+
+**Solution**
+
+1. **Débits.** $S = \pi \times 0{,}01^2 \approx 3{,}142 \times 10^{-4}$ m² ; $Q = S v \approx 1{,}571 \times 10^{-3}$ m³/s ; $q_m = \rho Q \approx 1{,}571$ kg/s.
+2. **Quantité de mouvement.** Chaque seconde, le jet apporte $q_m \, v \approx 1{,}571 \times 5 \approx 7{,}85$ kg·m/s.
+3. **Force.** Le mur arrête le jet dans son axe : il lui enlève toute cette quantité de mouvement, donc $F = q_m \, v \approx 7{,}85$ N.
+
+::: demonstration
+
+**Données.** $d = 0{,}02$ m ; $v = 5$ m/s ; $\rho = 1\,000$ kg/m³ ; jet à la pression atmosphérique, poids du jet négligé.
+
+**On cherche.** Le débit massique $q_m$ et la force $F$ du jet sur le mur.
+
+**Raisonnement.** Démonstration directe : on applique le théorème de la quantité de mouvement au jet, projeté sur son axe ; après le choc, la vitesse dans l'axe est nulle.
+
+**Étape 1, débits.** $Q = \pi d^2 v / 4 \approx 1{,}571 \times 10^{-3}$ m³/s et $q_m = \rho \, Q \approx 1{,}571$ kg/s.
+
+**Étape 2, force.** Sur l'axe du jet, la vitesse passe de $v$ à 0 :
+
+$$F = q_m \, (v - 0) = \rho \, \frac{\pi \, d^2}{4} \, v^2$$
+
+Ici, $F \approx 1\,000 \times 3{,}142 \times 10^{-4} \times 25 \approx 7{,}85$ N.
+
+**Conclusion.** Le jet débite ≈ 1,571 kg/s et pousse le mur avec ≈ 7,85 N.
+
+:::
+
+```python run
+from math import pi
+
+WATER_DENSITY = 1000  # kg/m³
+NOZZLE_DIAMETER = 0.02  # m
+JET_SPEED = 5.0  # m/s
+
+
+def fr(value, digits=3):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+area = pi * NOZZLE_DIAMETER**2 / 4
+volume_flow = area * JET_SPEED
+mass_flow = WATER_DENSITY * volume_flow
+force = mass_flow * JET_SPEED
+print(f"Q = {fr(volume_flow * 1000)} L/s ; q_m = {fr(mass_flow)} kg/s")
+print(f"force sur le mur : {fr(force, 2)} N")
+```
+
+![Exercice 1 : jet d'eau horizontal de Ø 20 mm à 5 m/s ; débit massique ≈ 1,571 kg/s ; le mur arrête le jet dans son axe et reçoit F = q_m v ≈ 7,85 N ; l'eau repart le long du mur](img/qdm-jet-mur.svg)
+
+**Sur le schéma.**
+
+- **La flèche bleue.** Le jet arrive à 5 m/s et apporte ≈ 7,85 kg·m/s chaque seconde.
+- **Les flèches le long du mur.** L'eau repart sur les côtés : dans l'axe du jet, sa vitesse est nulle.
+- **Interprétation.** La force sur le mur, ≈ 7,85 N, est la quantité de mouvement que le jet perd chaque seconde.
+
+## Exercice 2 — Le jet d'arrosage sur la pièce
+
+**Difficulté : 2/5**
 
 Une buse de la rampe d'arrosage, de Ø 4 mm, envoie un jet d'huile soluble, assimilée à de l'eau, à 12 m/s sur une face plane de la pièce, perpendiculaire au jet.
 
@@ -316,7 +382,9 @@ print(f"{NOZZLE_COUNT} jets : {total_force:.1f} N")
 - **La courbe pointillée.** Un jet renvoyé pousse 2 fois plus à la même vitesse.
 - **Interprétation.** À 12 m/s, l'effort reste de l'ordre du newton : l'arrosage ne déplace pas la pièce, mais il chasse bien les copeaux.
 
-## Exercice 2 — Le recul du pistolet de nettoyage
+## Exercice 3 — Le recul du pistolet de nettoyage
+
+**Difficulté : 3/5**
 
 Un nettoyeur haute pression envoie 8 L/min d'eau sous 150 bar dans la buse de son pistolet. On néglige la vitesse en amont de la buse et les pertes.
 
@@ -393,7 +461,171 @@ print(f"recul = {recoil:.1f} N, soit {equivalent_mass:.1f} kg")
 - **Le point.** À 150 bar, ≈ 23,1 N.
 - **Interprétation.** C'est pourquoi les pistolets haute pression ont une poignée et une gâchette de sécurité : le recul est réel et brutal à l'ouverture.
 
-## Exercice 3 — Choisir et régler la pompe d'arrosage (exercice pivot : point de fonctionnement)
+## Exercice 4 — L'effort sur la réduction au refoulement de la pompe
+
+**Difficulté : 3/5**
+
+**Énoncé.** Au refoulement d'une pompe, une réduction droite et horizontale fait passer la conduite d'eau de Ø 80 mm à Ø 50 mm. Le débit vaut 15 L/s et la pression relative à l'entrée de la réduction 2,5 bar. On néglige le poids, la perte de charge de la réduction et la pression atmosphérique, qui agit tout autour.
+
+1. Calculer les vitesses à l'entrée et à la sortie de la réduction.
+2. Avec Bernoulli, calculer la pression relative à la sortie.
+3. Avec le théorème de la quantité de mouvement, calculer l'effort de l'eau sur la réduction. Dans quel sens agit-il ?
+
+**Solution**
+
+1. **Vitesses.** $S_1 \approx 5{,}027 \times 10^{-3}$ m², $S_2 \approx 1{,}963 \times 10^{-3}$ m² ; $v_1 \approx 2{,}98$ m/s, $v_2 \approx 7{,}64$ m/s.
+2. **Pression de sortie.** $p_2 = p_1 + \rho (v_1^2 - v_2^2) / 2 \approx 250\,000 - 24\,730 \approx 225\,270$ Pa, soit ≈ 2,25 bar.
+3. **Effort.** $p_1 S_1 + \rho Q v_1 \approx 1\,256{,}6 + 44{,}8 \approx 1\,301{,}4$ N ; $p_2 S_2 + \rho Q v_2 \approx 442{,}3 + 114{,}6 \approx 556{,}9$ N ; $F \approx 1\,301{,}4 - 556{,}9 \approx 744{,}5$ N, dans le sens de l'écoulement : l'eau pousse la réduction vers l'aval.
+
+::: demonstration
+
+**Données.** $D_1 = 0{,}08$ m ; $D_2 = 0{,}05$ m ; $Q = 0{,}015$ m³/s ; $p_1 = 250\,000$ Pa ; $\rho = 1\,000$ kg/m³ ; réduction horizontale, sans perte.
+
+**On cherche.** Les vitesses, la pression $p_2$ et l'effort $F$ de l'eau sur la réduction.
+
+**Raisonnement.** Démonstration directe : continuité pour les vitesses, Bernoulli pour $p_2$, puis théorème de la quantité de mouvement sur le volume d'eau contenu dans la réduction, projeté sur l'axe.
+
+**Étape 1, vitesses.** $v_1 = Q / S_1 \approx 2{,}984$ m/s et $v_2 = Q / S_2 \approx 7{,}639$ m/s.
+
+**Étape 2, pression de sortie.** À la même altitude, Bernoulli donne :
+
+$$p_2 = p_1 + \frac{\rho}{2} \left(v_1^2 - v_2^2\right)$$
+
+Ici, $p_2 \approx 250\,000 + 500 \times (8{,}905 - 58{,}36) \approx 225\,270$ Pa.
+
+**Étape 3, quantité de mouvement.** Sur l'axe, la paroi exerce $R$ sur l'eau ; les pressions agissent sur les deux sections :
+
+$$p_1 S_1 - p_2 S_2 + R = \rho \, Q \, (v_2 - v_1)$$
+
+L'eau exerce sur la réduction la force opposée, $F = -R$ :
+
+$$F = \left(p_1 S_1 + \rho \, Q \, v_1\right) - \left(p_2 S_2 + \rho \, Q \, v_2\right)$$
+
+Ici, $F \approx 1\,301{,}4 - 556{,}9 \approx 744{,}5$ N.
+
+**Conclusion.** L'eau sort de la réduction à ≈ 7,64 m/s sous ≈ 2,25 bar, et pousse la réduction vers l'aval avec ≈ 744,5 N : ce sont les brides qui reprennent cet effort.
+
+:::
+
+```python run
+from math import pi
+
+WATER_DENSITY = 1000  # kg/m³
+FLOW = 0.015  # m³/s
+INLET_DIAMETER = 0.08  # m
+OUTLET_DIAMETER = 0.05  # m
+INLET_PRESSURE = 250_000  # Pa, gauge
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+inlet_area = pi * INLET_DIAMETER**2 / 4
+outlet_area = pi * OUTLET_DIAMETER**2 / 4
+inlet_speed = FLOW / inlet_area
+outlet_speed = FLOW / outlet_area
+outlet_pressure = INLET_PRESSURE + WATER_DENSITY * (inlet_speed**2 - outlet_speed**2) / 2
+inlet_term = INLET_PRESSURE * inlet_area + WATER_DENSITY * FLOW * inlet_speed
+outlet_term = outlet_pressure * outlet_area + WATER_DENSITY * FLOW * outlet_speed
+force = inlet_term - outlet_term
+print(f"v1 = {fr(inlet_speed, 2)} m/s ; v2 = {fr(outlet_speed, 2)} m/s ; p2 = {fr(outlet_pressure, 0)} Pa")
+print(f"entrée : {fr(inlet_term)} N ; sortie : {fr(outlet_term)} N ; effort : {fr(force)} N vers l'aval")
+```
+
+![Exercice 4 : réduction horizontale de Ø 80 mm à Ø 50 mm, 15 L/s ; à l'entrée, 2,5 bar et ≈ 2,98 m/s, terme p₁ S₁ + ρ Q v₁ ≈ 1 301,4 N ; à la sortie, ≈ 2,25 bar et ≈ 7,64 m/s, terme ≈ 556,9 N ; l'eau pousse la réduction vers l'aval avec ≈ 744,5 N](img/qdm-reduction.svg)
+
+**Sur le schéma.**
+
+- **La flèche d'entrée.** La pression et le débit entrant poussent dans le sens de l'écoulement : ≈ 1 301,4 N.
+- **La flèche de sortie.** À la sortie, ils retiennent : ≈ 556,9 N.
+- **Interprétation.** La différence, ≈ 744,5 N, tire la réduction vers l'aval : sans brides solides, elle se déboîterait.
+
+## Exercice 5 — La roue à augets du banc d'essai
+
+**Difficulté : 4/5**
+
+**Énoncé.** Le banc d'essai du laboratoire de mécanique des fluides a une petite turbine à augets. Un jet d'eau de Ø 10 mm, à 30 m/s, frappe les augets, qui défilent à la vitesse $u$ et renvoient l'eau vers l'arrière, à 180°. La roue porte assez d'augets pour qu'ils reçoivent, à eux tous, tout le débit du jet. On néglige les frottements dans les augets.
+
+1. Dans le repère d'un auget, à quelle vitesse l'eau arrive-t-elle, et à quelle vitesse repart-elle ?
+2. Montrer que la force sur la roue vaut $F = 2 \rho Q (v - u)$, puis la puissance reçue $P = F \, u$.
+3. Calculer $P$ pour $u = 10$ m/s, puis la vitesse $u$ qui rend $P$ maximale et cette puissance maximale. La comparer à la puissance cinétique du jet.
+
+**Solution**
+
+1. **Repère de l'auget.** L'eau arrive à $v - u$ ; l'auget la renvoie à 180°, sans frottement : elle repart à $v - u$ vers l'arrière.
+2. **Force.** Chaque seconde, la roue reçoit le débit $Q$ ; sa vitesse relative passe de $v - u$ à $-(v - u)$ : $F = \rho Q \times 2 (v - u)$, et $P = 2 \rho Q (v - u) u$.
+3. **Puissance.** $Q = \pi \times 0{,}005^2 \times 30 \approx 2{,}356 \times 10^{-3}$ m³/s. À 10 m/s : $P = 2 \times 1\,000 \times 2{,}356 \times 10^{-3} \times 20 \times 10 \approx 942{,}5$ W. $P$ est un polynôme du second degré en $u$, nul en 0 et en $v$ : il est maximal au milieu, $u = 15$ m/s, et vaut $\rho Q v^2 / 2 \approx 1\,060{,}3$ W, toute la puissance cinétique du jet.
+
+::: demonstration
+
+**Données.** $d = 0{,}01$ m ; $v = 30$ m/s ; $\rho = 1\,000$ kg/m³ ; renvoi à 180°, sans frottement ; la roue reçoit tout le débit $Q$.
+
+**On cherche.** La force $F$ et la puissance $P$ reçues par la roue, puis la vitesse des augets qui rend $P$ maximale.
+
+**Raisonnement.** Démonstration directe : on applique le théorème de la quantité de mouvement dans le repère des augets, puis on étudie le trinôme $P(u)$.
+
+**Étape 1, force.** Dans le repère des augets, l'eau entre à $v - u$ et ressort à $-(v - u)$. Le débit reçu par la roue est $Q$ :
+
+$$F = \rho \, Q \left[(v - u) - \left(-(v - u)\right)\right] = 2 \, \rho \, Q \, (v - u)$$
+
+**Étape 2, puissance.** La force agit sur des augets qui avancent à $u$ :
+
+$$P(u) = F \, u = 2 \, \rho \, Q \, (v - u) \, u$$
+
+Ici, $P(10) \approx 2 \times 2{,}356 \times 20 \times 10 \approx 942{,}5$ W.
+
+**Étape 3, maximum.** $P(u) = 2 \rho Q (v u - u^2)$ s'annule en $u = 0$ et $u = v$ ; le coefficient de $u^2$ est négatif, donc le maximum est au milieu des racines, $u = v / 2 = 15$ m/s :
+
+$$P_{\max} = 2 \, \rho \, Q \, \frac{v}{2} \, \frac{v}{2} = \frac{\rho \, Q \, v^2}{2}$$
+
+Ici, $P_{\max} \approx 1\,000 \times 2{,}356 \times 10^{-3} \times 900 / 2 \approx 1\,060{,}3$ W.
+
+**Conclusion.** À 10 m/s, la roue reçoit ≈ 942,5 W ; à 15 m/s, la moitié de la vitesse du jet, elle reçoit ≈ 1 060,3 W, toute la puissance cinétique du jet : l'eau repart alors à vitesse nulle.
+
+:::
+
+```python run
+from math import pi
+
+WATER_DENSITY = 1000  # kg/m³
+JET_DIAMETER = 0.01  # m
+JET_SPEED = 30.0  # m/s
+BUCKET_SPEED = 10.0  # m/s
+SPEED_STEP = 0.5  # m/s, for the scan of the bucket speed
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+flow = pi * JET_DIAMETER**2 / 4 * JET_SPEED
+
+
+def wheel_power(bucket_speed):
+    force = 2 * WATER_DENSITY * flow * (JET_SPEED - bucket_speed)
+    return force * bucket_speed
+
+
+speeds = [index * SPEED_STEP for index in range(int(JET_SPEED / SPEED_STEP) + 1)]
+best_speed = max(speeds, key=wheel_power)
+jet_power = WATER_DENSITY * flow * JET_SPEED**2 / 2
+print(f"Q = {fr(flow * 1000, 3)} L/s ; P(10 m/s) = {fr(wheel_power(BUCKET_SPEED))} W")
+print(f"maximum à u = {fr(best_speed)} m/s : {fr(wheel_power(best_speed))} W ; "
+      f"puissance cinétique du jet : {fr(jet_power)} W")
+```
+
+![Exercice 5 : puissance reçue par la roue à augets en fonction de la vitesse des augets, P = 2 ρ Q (v − u) u, une parabole nulle à 0 et à 30 m/s ; ≈ 942,5 W à 10 m/s ; maximum de ≈ 1 060,3 W à 15 m/s, égal à la puissance cinétique du jet de Ø 10 mm à 30 m/s](img/qdm-augets.svg)
+
+**Sur le graphe.**
+
+- **La parabole bleue.** La puissance est nulle si la roue est bloquée, et nulle aussi si les augets vont aussi vite que le jet.
+- **Le point rouge.** À 15 m/s, elle atteint ≈ 1 060,3 W, son maximum.
+- **Interprétation.** Une turbine à augets bien réglée tourne pour que ses augets aillent à la moitié de la vitesse du jet : l'eau tombe alors au pied de la roue sans vitesse.
+
+## Exercice 6 — Choisir et régler la pompe d'arrosage
+
+**Difficulté : 4/5**
 
 On équipe l'arrosage centralisé du cours sur les [pertes de charge](pertes-de-charge-fluides-reels.md) d'une pompe centrifuge entraînée à 2 900 tr/min. Il faut 72,4 L/min pour que les jets sortent à 12 m/s ; à ce débit, le réseau demande 13,52 m. Toutes ses pertes et la vitesse des jets variant comme $Q^2$, sa courbe est $H = 2{,}5 + k Q^2$. Le fournisseur propose deux pompes : A, $H = 16 - 0{,}0008 \, Q^2$, et B, $H = 20 - 0{,}0010 \, Q^2$, avec $Q$ en L/min. On prend un rendement de 0,55.
 
@@ -506,6 +738,106 @@ print(f"variateur : N = {drive_speed:.0f} tr/min, P = {drive_power:.0f} W")
 - **Le point B.** La pompe B la dépasse un peu : les jets sortent à ≈ 12,45 m/s.
 - **Interprétation.** La courbe pointillée de B à 2 809 tr/min passe juste par le point demandé : le variateur ajuste la pompe au besoin, sans vanne qui gaspille de la charge.
 
+## Exercice 7 — Le coude réducteur de la station de pompage (exercice pivot : choisir le massif d'ancrage)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Dans la station de pompage de l'eau de refroidissement, une conduite horizontale de Ø 80 mm passe par un coude réducteur qui la dévie de 60° et la réduit à Ø 50 mm. Le débit vaut 15 L/s ; la pression relative à l'entrée du coude vaut 2,5 bar. On néglige le poids de l'eau, la perte de charge du coude et la pression atmosphérique. Le coude est tenu par un collier d'ancrage ; on dispose de colliers de 1 kN et de 1,6 kN, avec un coefficient de sécurité de 1,25.
+
+![Exercice 7 : coude réducteur horizontal de la station de pompage, qui dévie l'eau de 60° et passe de Ø 80 mm à Ø 50 mm ; 15 L/s ; 2,5 bar relatifs à l'entrée ; collier d'ancrage de 1 kN ou 1,6 kN, coefficient de sécurité 1,25](img/qdm-coude-reducteur.svg)
+
+**Rappel.** [Repères et vecteurs](../../mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md) : dans un repère orthonormé, on additionne deux vecteurs en additionnant leurs coordonnées ; la norme de $\vec F (F_x \,; F_y)$ vaut $\sqrt{F_x^2 + F_y^2}$.
+
+**Rappel.** [Trigonométrie dans le triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) : un vecteur de norme $B$ qui fait l'angle $\theta$ avec l'axe $x$ a pour coordonnées $(B \cos\theta \,; B \sin\theta)$ ; on retrouve l'angle par sa tangente.
+
+1. Calculer les vitesses et la pression relative à la sortie du coude.
+2. Calculer les deux termes $A = p_1 S_1 + \rho Q v_1$ et $B = p_2 S_2 + \rho Q v_2$.
+3. L'entrée suit l'axe $x$, la sortie la direction $\vec u_2 (\cos 60° \,; \sin 60°)$. Montrer que l'effort de l'eau sur le coude vaut $\vec F = A \, \vec u_1 - B \, \vec u_2$, puis calculer ses coordonnées, sa norme et sa direction.
+4. Choisir le collier.
+
+**Solution**
+
+1. **Vitesses et pression.** Comme à l'exercice 4 : $v_1 \approx 2{,}98$ m/s, $v_2 \approx 7{,}64$ m/s, $p_2 \approx 225\,270$ Pa.
+2. **Termes.** $A \approx 1\,301{,}4$ N ; $B \approx 556{,}9$ N.
+3. **Effort.** $F_x = A - B \cos 60° \approx 1\,301{,}4 - 278{,}5 \approx 1\,022{,}9$ N ; $F_y = -B \sin 60° \approx -482{,}3$ N ; $F = \sqrt{F_x^2 + F_y^2} \approx 1\,130{,}9$ N, à $\arctan(482{,}3 / 1\,022{,}9) \approx 25{,}2°$ sous l'axe d'entrée, du côté extérieur du coude.
+4. **Collier.** Avec la sécurité, $1{,}25 \times 1\,130{,}9 \approx 1\,413{,}7$ N : le collier de 1 kN ne suffit pas.
+
+**Décision : collier d'ancrage de 1,6 kN, orienté pour reprendre ≈ 1 130,9 N à ≈ 25,2° sous l'axe d'entrée, vers l'extérieur du coude ; ≈ 1 413,7 N avec la sécurité.**
+
+::: demonstration
+
+**Données.** $D_1 = 0{,}08$ m ; $D_2 = 0{,}05$ m ; $Q = 0{,}015$ m³/s ; $p_1 = 250\,000$ Pa ; $\rho = 1\,000$ kg/m³ ; déviation $\theta = 60°$ ; coude horizontal sans perte ; sécurité 1,25.
+
+**On cherche.** Le vecteur $\vec F$, effort de l'eau sur le coude, sa norme et sa direction, puis le collier.
+
+**Raisonnement.** Démonstration directe : on applique le théorème de la quantité de mouvement, sous forme vectorielle, à l'eau contenue dans le coude, puis on projette sur les axes $x$ et $y$.
+
+**Étape 1, pression de sortie.** Continuité et Bernoulli, à la même altitude, donnent $v_1 \approx 2{,}984$ m/s, $v_2 \approx 7{,}639$ m/s et $p_2 = p_1 + \rho (v_1^2 - v_2^2) / 2 \approx 225\,270$ Pa.
+
+**Étape 2, bilan vectoriel.** Sur l'eau du coude agissent la pression d'entrée, $p_1 S_1 \, \vec u_1$, celle de sortie, $-p_2 S_2 \, \vec u_2$, et la paroi, $\vec R$. Leur somme vaut le débit de quantité de mouvement sortant moins l'entrant :
+
+$$p_1 S_1 \, \vec u_1 - p_2 S_2 \, \vec u_2 + \vec R = \rho \, Q \left(v_2 \, \vec u_2 - v_1 \, \vec u_1\right)$$
+
+L'effort de l'eau sur le coude est $\vec F = -\vec R$ :
+
+$$\vec F = \left(p_1 S_1 + \rho \, Q \, v_1\right) \vec u_1 - \left(p_2 S_2 + \rho \, Q \, v_2\right) \vec u_2 = A \, \vec u_1 - B \, \vec u_2$$
+
+**Étape 3, coordonnées.** Avec $\vec u_1 (1 \,; 0)$ et $\vec u_2 (\cos 60° \,; \sin 60°)$ :
+
+$$F_x = A - B \cos 60° \qquad F_y = -B \sin 60°$$
+
+Ici, $F_x \approx 1\,022{,}9$ N et $F_y \approx -482{,}3$ N.
+
+**Étape 4, norme et direction.** $F = \sqrt{1\,022{,}9^2 + 482{,}3^2} \approx 1\,130{,}9$ N ; $\tan\alpha = 482{,}3 / 1\,022{,}9 \approx 0{,}4715$, d'où $\alpha \approx 25{,}2°$ sous l'axe $x$.
+
+**Conclusion.** L'eau pousse le coude avec ≈ 1 130,9 N, à ≈ 25,2° sous l'axe d'entrée ; avec la sécurité, il faut reprendre ≈ 1 413,7 N : on choisit le collier de 1,6 kN.
+
+:::
+
+```python run
+from math import atan2, cos, degrees, hypot, pi, radians, sin
+
+WATER_DENSITY = 1000  # kg/m³
+FLOW = 0.015  # m³/s
+INLET_DIAMETER = 0.08  # m
+OUTLET_DIAMETER = 0.05  # m
+INLET_PRESSURE = 250_000  # Pa, gauge
+DEVIATION = radians(60)
+SAFETY_FACTOR = 1.25
+ANCHOR_RATINGS = (1000, 1600)  # N
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+inlet_area = pi * INLET_DIAMETER**2 / 4
+outlet_area = pi * OUTLET_DIAMETER**2 / 4
+inlet_speed = FLOW / inlet_area
+outlet_speed = FLOW / outlet_area
+outlet_pressure = INLET_PRESSURE + WATER_DENSITY * (inlet_speed**2 - outlet_speed**2) / 2
+inlet_term = INLET_PRESSURE * inlet_area + WATER_DENSITY * FLOW * inlet_speed
+outlet_term = outlet_pressure * outlet_area + WATER_DENSITY * FLOW * outlet_speed
+force_x = inlet_term - outlet_term * cos(DEVIATION)
+force_y = -outlet_term * sin(DEVIATION)
+force = hypot(force_x, force_y)
+angle = degrees(atan2(-force_y, force_x))
+design_force = SAFETY_FACTOR * force
+chosen = min(rating for rating in ANCHOR_RATINGS if rating >= design_force)
+print(f"A = {fr(inlet_term)} N ; B = {fr(outlet_term)} N")
+print(f"F = ({fr(force_x)} ; {fr(force_y)}) N, norme {fr(force)} N, {fr(angle)}° sous l'axe")
+print(f"avec la sécurité : {fr(design_force)} N -> collier de {fr(chosen / 1000)} kN")
+```
+
+![Exercice 7 : effort de l'eau sur le coude réducteur, construit comme A u₁ − B u₂ ; A ≈ 1 301,4 N sur l'axe d'entrée, B ≈ 556,9 N sur la direction de sortie à 60° ; résultante F ≈ 1 130,9 N, de coordonnées ≈ 1 022,9 N et ≈ −482,3 N, à ≈ 25,2° sous l'axe d'entrée ; ≈ 1 413,7 N avec la sécurité de 1,25](img/qdm-coude-graphe.svg)
+
+**Sur le schéma.**
+
+- **La flèche bleue.** C'est $A \, \vec u_1$ : ≈ 1 301,4 N le long de l'axe d'entrée.
+- **La flèche orange.** C'est $-B \, \vec u_2$ : ≈ 556,9 N, à l'opposé de la direction de sortie.
+- **La flèche rouge.** Leur somme, ≈ 1 130,9 N, à ≈ 25,2° sous l'axe : c'est l'effort que le collier doit reprendre.
+- **Interprétation.** Le coude est poussé vers l'extérieur du virage ; on oriente le collier dans cette direction, et non dans l'axe de la conduite.
+
 # Ce qu'il faut retenir
 
 - Les forces sur un volume de contrôle font varier la quantité de mouvement du débit.
@@ -523,11 +855,15 @@ print(f"variateur : N = {drive_speed:.0f} tr/min, P = {drive_power:.0f} W")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Effort d'un jet sur une pièce | $F = \rho Q v$, ou $2 \rho Q v$ s'il est renvoyé | Exercice 1 |
-| Recul d'une lance ou d'un pistolet | $F = \rho Q v = 2 p S$ | Exercice 2 |
+| Force d'un jet arrêté par une paroi | $F = q_m v = \rho Q v$ | Exercice 1 |
+| Effort d'un jet sur une pièce | $F = \rho Q v$, ou $2 \rho Q v$ s'il est renvoyé | Exercice 2 |
+| Recul d'une lance ou d'un pistolet | $F = \rho Q v = 2 p S$ | Exercice 3 |
 | Effort sur un coude | $p S + \rho Q v$ sur chaque axe | Exemple travaillé |
-| Débit réel d'une pompe | intersection pompe et réseau | Exercice 3 |
-| Régler une pompe | similitude, $r^2 = (H_c + a Q_c^2) / H_0$ | Exercice 3 |
+| Effort sur une réduction | $(p_1 S_1 + \rho Q v_1) - (p_2 S_2 + \rho Q v_2)$ | Exercice 4 |
+| Puissance d'une roue à augets | $P = 2 \rho Q (v - u) u$, maximale à $u = v / 2$ | Exercice 5 |
+| Débit réel d'une pompe | intersection pompe et réseau | Exercice 6 |
+| Régler une pompe | similitude, $r^2 = (H_c + a Q_c^2) / H_0$ | Exercice 6 |
+| Effort sur un coude réducteur | $\vec F = A \, \vec u_1 - B \, \vec u_2$ | Exercice 7 |
 
 # Ressources et liens
 

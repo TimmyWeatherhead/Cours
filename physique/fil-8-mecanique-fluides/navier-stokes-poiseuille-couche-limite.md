@@ -80,13 +80,13 @@ Une particule de fluide obéit, comme un solide, au [principe fondamental de la 
 ::: niveau BAC+2
 Si l'on supprime la viscosité, $\mu = 0$, il reste le fluide parfait du cours de BAC+2 de ce site sur [Bernoulli](bernoulli-fluide-parfait.md) : l'équation de Navier-Stokes devient l'équation d'Euler. En la suivant le long d'une ligne de courant, en écoulement permanent, on retrouve la conservation de $p + \rho v^2 / 2 + \rho g z$ : le théorème de Bernoulli est un cas particulier de Navier-Stokes.
 
-Le cours sur les [pertes de charge](pertes-de-charge-fluides-reels.md) disait que le nombre de Reynolds compare l'inertie du fluide à sa viscosité. Navier-Stokes donne le sens précis de cette phrase : l'ordre de grandeur du terme d'inertie est $\rho v^2 / D$, celui du terme visqueux $\mu v / D^2$, et leur rapport vaut $\rho v D / \mu = v D / \nu = Re$. Pour l'huile du tube de Ø 16 mm à 4 m/s, avec $\nu = 46 \times 10^{-6}$ m²/s, $Re = 4 \times 0{,}016 / (46 \times 10^{-6}) \approx 1\,391$ : moins de 2 000, l'écoulement reste laminaire. Dans le jeu de 20 µm du piston de la presse (exercice 3), $Re \approx 0{,}29$ : la viscosité l'emporte de très loin.
+Le cours sur les [pertes de charge](pertes-de-charge-fluides-reels.md) disait que le nombre de Reynolds compare l'inertie du fluide à sa viscosité. Navier-Stokes donne le sens précis de cette phrase : l'ordre de grandeur du terme d'inertie est $\rho v^2 / D$, celui du terme visqueux $\mu v / D^2$, et leur rapport vaut $\rho v D / \mu = v D / \nu = Re$. Pour l'huile du tube de Ø 16 mm à 4 m/s, avec $\nu = 46 \times 10^{-6}$ m²/s, $Re = 4 \times 0{,}016 / (46 \times 10^{-6}) \approx 1\,391$ : moins de 2 000, l'écoulement reste laminaire. Dans le jeu de 20 µm du piston de la presse (exercice 6), $Re \approx 0{,}29$ : la viscosité l'emporte de très loin.
 :::
 
 ::: niveau BAC+3
 Sans viscosité, $\mu = 0$, l'équation de Navier-Stokes devient l'équation d'Euler, celle du fluide parfait ; on en tire, le long d'une ligne de courant et en écoulement permanent, le théorème de [Bernoulli](bernoulli-fluide-parfait.md) du cours de BAC+2 de ce site. Le bilan de quantité de mouvement du cours de BAC+3 et le bilan d'énergie de Bernoulli sortent donc de la même équation.
 
-Le nombre de Reynolds mesure le rapport entre le terme d'inertie, d'ordre de grandeur $\rho v^2 / D$, et le terme visqueux, d'ordre de grandeur $\mu v / D^2$ : $Re = \rho v D / \mu = v D / \nu$. Pour l'huile du tube de Ø 16 mm à 4 m/s, $Re \approx 1\,391$, encore laminaire ; dans le jeu de 20 µm du piston de la presse (exercice 3), $Re \approx 0{,}29$.
+Le nombre de Reynolds mesure le rapport entre le terme d'inertie, d'ordre de grandeur $\rho v^2 / D$, et le terme visqueux, d'ordre de grandeur $\mu v / D^2$ : $Re = \rho v D / \mu = v D / \nu$. Pour l'huile du tube de Ø 16 mm à 4 m/s, $Re \approx 1\,391$, encore laminaire ; dans le jeu de 20 µm du piston de la presse (exercice 6), $Re \approx 0{,}29$.
 :::
 
 ::: niveau BAC+4
@@ -276,7 +276,78 @@ $$\lambda = \frac{64 \, \mu}{\rho \, v \, D} = \frac{64}{Re}$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le frottement de la glissière lubrifiée
+## Exercice 1 — Le tube capillaire du banc de graissage
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un banc de graissage alimente un palier par un tube capillaire de Ø 2 mm intérieur et de 0,5 m de long. L'huile ($\mu = 0{,}040$ Pa·s, $\nu = 46 \times 10^{-6}$ m²/s) y passe sous une différence de pression de 2 bar. L'écoulement est laminaire et établi : c'est un écoulement de Poiseuille.
+
+1. Calculer le débit, en m³/s puis en L/min.
+2. Calculer la vitesse moyenne et la vitesse sur l'axe du tube.
+3. Vérifier que l'écoulement est bien laminaire.
+
+**Solution**
+
+1. **Débit.** $Q = \pi R^4 \Delta p / (8 \mu L) = \pi \times (10^{-3})^4 \times 2 \times 10^5 / (8 \times 0{,}040 \times 0{,}5) \approx 3{,}93 \times 10^{-6}$ m³/s, soit ≈ 0,236 L/min.
+2. **Vitesses.** $\bar v = Q / (\pi R^2) \approx 1{,}25$ m/s ; sur l'axe, le profil parabolique donne le double, 2,5 m/s.
+3. **Régime.** $Re = \bar v \, D / \nu = 1{,}25 \times 0{,}002 / (46 \times 10^{-6}) \approx 54$ : très en dessous de 2 000, l'écoulement est laminaire.
+
+::: demonstration
+
+**Données.** $R = 10^{-3}$ m ; $L = 0{,}5$ m ; $\Delta p = 2 \times 10^5$ Pa ; $\mu = 0{,}040$ Pa·s ; $\nu = 46 \times 10^{-6}$ m²/s.
+
+**On cherche.** Le débit $Q$, la vitesse moyenne $\bar v$, la vitesse maximale $v_{\max}$ et le nombre de Reynolds.
+
+**Raisonnement.** Démonstration directe : on applique la loi de Poiseuille, puis la définition de la vitesse moyenne et le profil parabolique, enfin la définition de $Re$.
+
+**Étape 1, débit.** La loi de Poiseuille donne :
+
+$$Q = \frac{\pi \, R^4 \, \Delta p}{8 \, \mu \, L}$$
+
+Ici, $Q \approx 6{,}283 \times 10^{-7} / 0{,}16 \approx 3{,}93 \times 10^{-6}$ m³/s.
+
+**Étape 2, vitesses.** $\bar v = Q / (\pi R^2) = R^2 \Delta p / (8 \mu L) = 1{,}25$ m/s ; le profil $v(r) = v_{\max} (1 - r^2 / R^2)$ a une moyenne égale à $v_{\max} / 2$, donc $v_{\max} = 2{,}5$ m/s.
+
+**Étape 3, régime.** $Re = 1{,}25 \times 0{,}002 / (46 \times 10^{-6}) \approx 54$.
+
+**Conclusion.** Le capillaire débite ≈ 0,236 L/min, à 1,25 m/s en moyenne et 2,5 m/s sur l'axe ; avec $Re \approx 54$, l'hypothèse laminaire est vérifiée.
+
+:::
+
+```python run
+from math import pi
+
+OIL_VISCOSITY = 0.040  # Pa·s
+OIL_KINEMATIC_VISCOSITY = 46e-6  # m²/s
+TUBE_RADIUS = 1e-3  # m
+TUBE_LENGTH = 0.5  # m
+PRESSURE_DROP = 2e5  # Pa
+LITRES_PER_MINUTE = 60_000  # 1 m³/s = 60 000 L/min
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+flow = pi * TUBE_RADIUS**4 * PRESSURE_DROP / (8 * OIL_VISCOSITY * TUBE_LENGTH)
+mean_speed = flow / (pi * TUBE_RADIUS**2)
+max_speed = 2 * mean_speed
+reynolds = mean_speed * 2 * TUBE_RADIUS / OIL_KINEMATIC_VISCOSITY
+print(f"Q = {fr(flow * 1e6)} × 10⁻⁶ m³/s, soit {fr(LITRES_PER_MINUTE * flow, 3)} L/min")
+print(f"vitesse moyenne {fr(mean_speed)} m/s ; sur l'axe {fr(max_speed)} m/s ; Re = {fr(reynolds, 0)}")
+```
+
+![Exercice 1 : profil de vitesse de Poiseuille dans le capillaire de Ø 2 mm, v(r) = v_max (1 − r² / R²) ; 2,5 m/s sur l'axe, nulle à la paroi, 1,25 m/s en moyenne ; débit ≈ 0,236 L/min sous 2 bar ; Re ≈ 54](img/nvs-capillaire.svg)
+
+**Sur le graphe.**
+
+- **La parabole bleue.** La vitesse est maximale sur l'axe, 2,5 m/s, et nulle contre la paroi.
+- **La droite verte.** C'est la vitesse moyenne, 1,25 m/s, la moitié du maximum.
+- **Interprétation.** Le débit varie comme $R^4$ : un capillaire deux fois plus fin débite seize fois moins, ce qui permet de doser finement le graissage.
+
+## Exercice 2 — Le frottement de la glissière lubrifiée
+
+**Difficulté : 2/5**
 
 La table d'une machine, de surface de contact 0,5 m², glisse à 0,2 m/s sur sa glissière. Un film d'huile de 0,05 mm, $\mu = 0{,}040$ Pa·s, sépare les surfaces. On suppose un écoulement de Couette.
 
@@ -334,7 +405,9 @@ for film_mm in (0.05, 0.025, 0.1):
 - **Le point rouge.** À 0,05 mm, 80 N.
 - **Interprétation.** Un film trop mince fait vite monter le frottement ; trop mince encore, il se rompt et les surfaces se touchent : c'est le grippage.
 
-## Exercice 2 — La couche limite sur la tôle de capotage
+## Exercice 3 — La couche limite sur la tôle de capotage
+
+**Difficulté : 3/5**
 
 L'air de refroidissement d'une armoire électrique, $\nu = 15 \times 10^{-6}$ m²/s, $\rho = 1{,}2$ kg/m³, longe une tôle plane de 0,6 m de long et 0,4 m de large à 5 m/s.
 
@@ -410,7 +483,166 @@ print(f"transition à {transition:.1f} m, Cf = {friction_coefficient:.5f}, "
 - **Le point.** En bout de tôle, ≈ 6,71 mm.
 - **Interprétation.** Pour mieux refroidir, on coupe la tôle en ailettes courtes : chaque bord d'attaque recommence une couche limite mince, qui échange mieux la chaleur.
 
-## Exercice 3 — La dérive de la presse (exercice pivot : tolérancer le jeu du piston)
+## Exercice 4 — Le couple de frottement d'un palier lisse
+
+**Difficulté : 3/5**
+
+**Énoncé.** L'arbre d'une pompe, de Ø 50 mm, tourne à 1 500 tr/min dans un palier lisse de 60 mm de long. Le jeu radial, rempli d'huile de viscosité $\mu = 0{,}030$ Pa·s, vaut 50 µm. L'arbre est centré dans le palier ; comme le jeu est très petit devant le rayon, on assimile le film à un écoulement de Couette plan.
+
+1. Calculer la vitesse de la surface de l'arbre.
+2. Calculer la contrainte de cisaillement dans le film et la force de frottement sur l'arbre.
+3. En déduire le couple de frottement et la puissance dissipée dans le palier.
+
+**Solution**
+
+1. **Vitesse.** $\omega = 2\pi \times 1\,500 / 60 \approx 157{,}1$ rad/s ; $U = \omega R \approx 157{,}1 \times 0{,}025 \approx 3{,}93$ m/s.
+2. **Frottement.** $\tau = \mu U / h = 0{,}030 \times 3{,}927 / (5 \times 10^{-5}) \approx 2\,356$ Pa ; $S = \pi D L \approx 9{,}425 \times 10^{-3}$ m² ; $F = \tau S \approx 22{,}2$ N.
+3. **Couple et puissance.** $C = F R \approx 22{,}2 \times 0{,}025 \approx 0{,}555$ N·m ; $P = C \omega \approx 87{,}2$ W.
+
+::: demonstration
+
+**Données.** $D = 0{,}05$ m, $R = 0{,}025$ m ; $L = 0{,}06$ m ; $h = 5 \times 10^{-5}$ m ; $N = 1\,500$ tr/min ; $\mu = 0{,}030$ Pa·s.
+
+**On cherche.** La contrainte $\tau$, la force $F$, le couple $C$ et la puissance $P$ dissipée.
+
+**Raisonnement.** Démonstration directe : le film, mince devant le rayon, est un écoulement de Couette entre une paroi fixe et une paroi qui glisse à $U = \omega R$ ; on intègre la contrainte sur la surface de l'arbre.
+
+**Étape 1, vitesse.** $U = \omega R = (2 \pi N / 60) \, R \approx 3{,}927$ m/s.
+
+**Étape 2, frottement.** Le profil de Couette est linéaire, donc la contrainte est la même partout :
+
+$$\tau = \mu \, \frac{U}{h} \qquad F = \tau \, \pi D L$$
+
+Ici, $\tau \approx 2\,356$ Pa et $F \approx 22{,}21$ N.
+
+**Étape 3, couple et puissance.** Toute la force agit au rayon $R$ :
+
+$$C = F \, R = \frac{\mu \, \omega \, R^2 \, \pi D L}{h} \qquad P = C \, \omega$$
+
+Ici, $C \approx 0{,}555$ N·m et $P \approx 87{,}2$ W.
+
+**Conclusion.** Le film d'huile freine l'arbre avec ≈ 0,555 N·m et transforme ≈ 87,2 W en chaleur : c'est cette chaleur qu'il faut évacuer pour garder l'huile assez visqueuse.
+
+:::
+
+```python run
+from math import pi
+
+OIL_VISCOSITY = 0.030  # Pa·s
+SHAFT_DIAMETER = 0.05  # m
+BEARING_LENGTH = 0.06  # m
+RADIAL_CLEARANCE = 50e-6  # m
+SPEED_RPM = 1500
+SECONDS_PER_MINUTE = 60
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+radius = SHAFT_DIAMETER / 2
+omega = 2 * pi * SPEED_RPM / SECONDS_PER_MINUTE
+surface_speed = omega * radius
+shear_stress = OIL_VISCOSITY * surface_speed / RADIAL_CLEARANCE
+area = pi * SHAFT_DIAMETER * BEARING_LENGTH
+force = shear_stress * area
+torque = force * radius
+power = torque * omega
+print(f"U = {fr(surface_speed, 2)} m/s ; τ = {fr(shear_stress, 0)} Pa ; F = {fr(force, 2)} N")
+print(f"couple {fr(torque, 3)} N·m ; puissance dissipée {fr(power)} W")
+```
+
+![Exercice 4 : puissance dissipée dans le palier lisse de Ø 50 mm, 60 mm de long, jeu de 50 µm, huile à 0,030 Pa·s, en fonction de la vitesse de rotation ; P = μ ω² R² π D L / h croît comme le carré de la vitesse ; à 1 500 tr/min, couple ≈ 0,555 N·m et P ≈ 87,2 W](img/nvs-palier.svg)
+
+**Sur le graphe.**
+
+- **La parabole bleue.** La puissance dissipée croît comme le carré de la vitesse de rotation.
+- **Le point rouge.** À 1 500 tr/min, ≈ 87,2 W.
+- **Interprétation.** Doubler la vitesse multiplie par 4 la chaleur produite : les paliers rapides ont besoin d'une circulation d'huile qui les refroidit.
+
+## Exercice 5 — Le piston qui entraîne l'huile dans son jeu
+
+**Difficulté : 4/5**
+
+**Énoncé.** On reprend le jeu radial du vérin de l'exercice 6 : $D = 100$ mm, $h = 20$ µm, longueur de guidage $L = 30$ mm, $\Delta p = 120$ bar, $\mu = 0{,}040$ Pa·s. Immobile, le piston laisse fuir $Q_0 \approx 2{,}09 \times 10^{-6}$ m³/s. Une charge extérieure enfonce maintenant le piston, à la vitesse $U$, vers la chambre sous pression, qui reste à 120 bar. Le jeu est mince : on le déroule en une fente plane de largeur $\pi D$.
+
+1. On note $x$ l'axe de la fuite, de la chambre haute vers la chambre basse, et $y$ la distance au cylindre fixe. Montrer que la vitesse de l'huile dans le jeu vaut $u(y) = -U \, \dfrac{y}{h} + \dfrac{\Delta p}{2 \mu L} \, y \, (h - y)$.
+2. En déduire le débit de fuite $Q = \pi D \left(\dfrac{h^3 \Delta p}{12 \mu L} - \dfrac{U h}{2}\right)$.
+3. Calculer la fuite pour $U = 0{,}1$ m/s, puis la vitesse $U$ qui annulerait la fuite.
+
+**Solution**
+
+1. **Profil.** L'écoulement est établi, parallèle à $x$ : Navier-Stokes se réduit à $\mu \, u'' = \mathrm{d}p / \mathrm{d}x = -\Delta p / L$. On intègre deux fois, avec $u(0) = 0$ sur le cylindre et $u(h) = -U$ sur le piston, qui remonte vers la chambre haute : c'est la somme d'un écoulement de Couette et d'un écoulement de Poiseuille.
+2. **Débit.** $\int_0^h u \, \mathrm{d}y = -U h / 2 + \Delta p \, h^3 / (12 \mu L)$, multiplié par la largeur $\pi D$.
+3. **Valeurs.** $\pi D U h / 2 = \pi \times 0{,}1 \times 0{,}1 \times 2 \times 10^{-5} / 2 \approx 3{,}14 \times 10^{-7}$ m³/s, donc $Q \approx 2{,}094 \times 10^{-6} - 0{,}314 \times 10^{-6} \approx 1{,}780 \times 10^{-6}$ m³/s, 15 % de moins qu'à l'arrêt. La fuite s'annule pour $U = h^2 \Delta p / (6 \mu L) = 4 \times 10^{-10} \times 1{,}2 \times 10^7 / 0{,}0072 \approx 0{,}667$ m/s.
+
+::: demonstration
+
+**Données.** $D = 0{,}1$ m ; $h = 2 \times 10^{-5}$ m ; $L = 0{,}03$ m ; $\Delta p = 1{,}2 \times 10^7$ Pa ; $\mu = 0{,}040$ Pa·s ; $U = 0{,}1$ m/s.
+
+**On cherche.** Le profil $u(y)$, le débit $Q$ et la vitesse qui annule la fuite.
+
+**Raisonnement.** Démonstration directe : on réduit l'équation de Navier-Stokes à une équation différentielle en $y$, on l'intègre avec les deux conditions d'adhérence, puis on intègre le profil sur l'épaisseur.
+
+**Étape 1, équation.** Écoulement permanent, établi, parallèle à $x$ : les termes d'inertie sont nuls et il reste $\mu \, \mathrm{d}^2 u / \mathrm{d}y^2 = \mathrm{d}p / \mathrm{d}x = -\Delta p / L$.
+
+**Étape 2, profil.** Deux intégrations donnent $u = -\Delta p \, y^2 / (2 \mu L) + a \, y + b$. Avec $u(0) = 0$, $b = 0$ ; avec $u(h) = -U$, $a = -U / h + \Delta p \, h / (2 \mu L)$ :
+
+$$u(y) = -U \, \frac{y}{h} + \frac{\Delta p}{2 \, \mu \, L} \, y \, (h - y)$$
+
+**Étape 3, débit.** On intègre sur l'épaisseur, puis on multiplie par $\pi D$ :
+
+$$Q = \pi D \int_0^h u \, \mathrm{d}y = \pi D \left(-\frac{U h}{2} + \frac{\Delta p \, h^3}{12 \, \mu \, L}\right)$$
+
+Ici, $Q \approx 2{,}094 \times 10^{-6} - 3{,}14 \times 10^{-7} \approx 1{,}780 \times 10^{-6}$ m³/s.
+
+**Étape 4, fuite nulle.** $Q = 0$ pour $U = \Delta p \, h^2 / (6 \, \mu \, L) \approx 0{,}667$ m/s.
+
+**Conclusion.** À 0,1 m/s, le piston ramène assez d'huile pour réduire la fuite de 15 %, à $Q \approx 1{,}780 \times 10^{-6}$ m³/s ; il faudrait ≈ 0,667 m/s pour l'annuler.
+
+:::
+
+```python run
+from math import pi
+
+PISTON_DIAMETER = 0.1  # m
+CLEARANCE = 20e-6  # m
+GUIDE_LENGTH = 0.03  # m
+PRESSURE_DROP = 120e5  # Pa
+OIL_VISCOSITY = 0.040  # Pa·s
+PISTON_SPEED = 0.1  # m/s, towards the pressure chamber
+POINTS = 1000  # for the numerical integration of the profile
+
+
+def fr(value, digits=3):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def speed(y):
+    pressure_part = PRESSURE_DROP / (2 * OIL_VISCOSITY * GUIDE_LENGTH) * y * (CLEARANCE - y)
+    return -PISTON_SPEED * y / CLEARANCE + pressure_part
+
+
+step = CLEARANCE / POINTS
+flow_per_width = sum(speed((index + 0.5) * step) for index in range(POINTS)) * step
+leak = pi * PISTON_DIAMETER * flow_per_width
+still_leak = pi * PISTON_DIAMETER * CLEARANCE**3 * PRESSURE_DROP / (12 * OIL_VISCOSITY * GUIDE_LENGTH)
+zero_leak_speed = CLEARANCE**2 * PRESSURE_DROP / (6 * OIL_VISCOSITY * GUIDE_LENGTH)
+print(f"fuite à l'arrêt : {fr(still_leak * 1e6)} × 10⁻⁶ m³/s ; à 0,1 m/s : {fr(leak * 1e6)} × 10⁻⁶ m³/s")
+print(f"baisse : {fr(100 * (1 - leak / still_leak), 1)} % ; fuite nulle à U = {fr(zero_leak_speed)} m/s")
+```
+
+![Exercice 5 : profils de vitesse dans le jeu de 20 µm ; piston immobile, parabole de Poiseuille, fuite ≈ 2,094 × 10⁻⁶ m³/s ; piston enfoncé à 0,1 m/s, on ajoute un profil de Couette linéaire de 0 à −0,1 m/s, fuite ≈ 1,780 × 10⁻⁶ m³/s, 15 % de moins ; fuite nulle à U ≈ 0,667 m/s](img/nvs-couette-poiseuille.svg)
+
+**Sur le graphe.**
+
+- **La parabole grise.** C'est la fuite de Poiseuille, piston immobile.
+- **La courbe bleue.** Le piston, qui remonte à 0,1 m/s, entraîne l'huile proche de lui vers la chambre haute : la vitesse devient négative près du piston.
+- **Interprétation.** Les deux écoulements s'additionnent, car l'équation est linéaire : le mouvement du piston peut freiner la fuite, jusqu'à l'annuler vers 0,667 m/s.
+
+## Exercice 6 — La dérive de la presse
+
+**Difficulté : 4/5**
 
 La presse hydraulique du fil 7 a un vérin de Ø 100 mm qui tient ≈ 94,2 kN sous 120 bar. Vanne fermée, l'huile de la chambre haute fuit vers la chambre basse, à pression presque nulle, par le jeu radial entre piston et cylindre : $h = 20$ µm sur une longueur de guidage de 30 mm. L'huile VG 46 est à 40 °C, $\mu = 0{,}040$ Pa·s, $\nu = 46 \times 10^{-6}$ m²/s.
 
@@ -507,6 +739,127 @@ print(f"dérive = {drift:.1f} mm/min, jeu max = {UM_PER_M * max_gap:.2f} µm, "
 - **La droite verte.** La limite de 5 mm/min coupe la courbe à ≈ 13,57 µm ; on prescrit 13,5 µm au plus.
 - **Interprétation.** Un essai à froid passerait la réception, à ≈ 1,84 mm/min ; c'est à chaud qu'il faut contrôler la dérive.
 
+## Exercice 7 — Quelle huile pour le palier de la pompe rapide (exercice pivot : l'équilibre thermique du film)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Le palier lisse de l'exercice 4 ($D = 50$ mm, $L = 60$ mm, jeu radial $h = 50$ µm) équipe maintenant une pompe qui tourne à 3 000 tr/min. La viscosité de l'huile baisse quand elle chauffe ; sur la plage utile, on la modélise par $\mu(T) = \mu_{40} \, \mathrm{e}^{-\beta (T - 40)}$, avec $\beta = 0{,}035$ °C⁻¹. Le palier évacue la chaleur vers l'air ambiant, à 25 °C, avec un coefficient global $K = 2{,}5$ W/°C. On hésite entre une huile ISO VG 32, $\mu_{40} = 0{,}028$ Pa·s, et une VG 68, $\mu_{40} = 0{,}060$ Pa·s. Le constructeur impose un palier à 75 °C au plus et une viscosité de service d'au moins 0,008 Pa·s pour garder le film.
+
+![Exercice 7 : palier lisse de Ø 50 mm et 60 mm de long, jeu radial 50 µm, à 3 000 tr/min ; le film d'huile chauffe par frottement visqueux et le palier évacue K (T − 25) avec K = 2,5 W/°C ; huile VG 32 ou VG 68 ; limites : 75 °C au plus, 0,008 Pa·s au moins](img/nvs-palier-thermique.svg)
+
+**Rappel.** [Exponentielle et logarithme](../../mathematiques/fil-1-linearite/exponentielle-logarithme.md) : la fonction $T \mapsto \mathrm{e}^{-\beta (T - 40)}$, avec $\beta > 0$, est strictement décroissante ; elle vaut 1 en $T = 40$ et est divisée par $\mathrm{e} \approx 2{,}72$ chaque fois que $T$ augmente de $1 / \beta$.
+
+**Rappel.** [Dichotomie](../../mathematiques/fil-5-algorithmique/dichotomie.md) : pour résoudre $f(T) = 0$ quand $f$ change de signe sur $[a \,; b]$, on coupe l'intervalle en deux et on garde la moitié où le signe change.
+
+1. Montrer que la puissance dissipée dans le film vaut $P(T) = k \, \mu(T)$ avec $k = \omega^2 R^2 \pi D L / h$, et calculer $k$.
+2. À l'équilibre, le palier évacue ce qu'il produit : écrire l'équation $f(T) = 0$. Montrer qu'elle a une seule solution au-dessus de 25 °C.
+3. Résoudre l'équation par dichotomie pour chaque huile ; on trouve ≈ 70,2 °C pour la VG 32 et ≈ 84,3 °C pour la VG 68. Vérifier la première valeur et calculer la viscosité de service.
+4. Choisir l'huile.
+
+**Solution**
+
+1. **Puissance.** D'après l'exercice 4, $P = C \omega = \mu \, \omega^2 R^2 \pi D L / h$. Ici, $\omega \approx 314{,}2$ rad/s : $k = 314{,}16^2 \times 0{,}025^2 \times \pi \times 0{,}05 \times 0{,}06 / (5 \times 10^{-5}) \approx 11\,627$ W/(Pa·s).
+2. **Équilibre.** $f(T) = k \, \mu_{40} \, \mathrm{e}^{-\beta (T - 40)} - K (T - 25)$. Le premier terme décroît, le second croît : $f$ est strictement décroissante. Elle est positive en 25 °C et négative quand $T$ est grand : elle s'annule une seule fois.
+3. **VG 32.** En 70,2 °C, $\mu \approx 0{,}028 \, \mathrm{e}^{-1{,}058} \approx 0{,}00972$ Pa·s, $P \approx 11\,627 \times 0{,}00972 \approx 113{,}1$ W, et $K (T - 25) \approx 2{,}5 \times 45{,}2 \approx 113{,}1$ W : l'équilibre est vérifié. **VG 68.** ≈ 84,3 °C et $\mu \approx 0{,}0127$ Pa·s, ≈ 148,2 W.
+4. **Choix.** La VG 68 garde plus de viscosité, mais chauffe le palier à ≈ 84,3 °C, au-dessus de 75 °C. La VG 32 respecte les deux limites.
+
+**Décision : huile ISO VG 32 ; le palier se stabilise à ≈ 70,2 °C, sous 75 °C, avec une viscosité de service de ≈ 0,0097 Pa·s, au-dessus de 0,008 Pa·s.**
+
+::: demonstration
+
+**Données.** $R = 0{,}025$ m ; $D = 0{,}05$ m ; $L = 0{,}06$ m ; $h = 5 \times 10^{-5}$ m ; $N = 3\,000$ tr/min ; $\beta = 0{,}035$ °C⁻¹ ; $K = 2{,}5$ W/°C ; $T_a = 25$ °C ; $\mu_{40} = 0{,}028$ ou $0{,}060$ Pa·s.
+
+**On cherche.** La température d'équilibre du palier et la viscosité de service pour chaque huile.
+
+**Raisonnement.** Démonstration directe : on écrit la puissance du frottement de Couette, puis le bilan thermique en régime permanent ; on montre que l'équation a une seule solution, que l'on encadre par dichotomie.
+
+**Étape 1, puissance du film.** Le film de Couette donne $C = \mu \omega R^2 \pi D L / h$ (exercice 4), donc :
+
+$$P(T) = C \, \omega = \frac{\omega^2 R^2 \, \pi D L}{h} \, \mu(T) = k \, \mu(T)$$
+
+Ici, $k \approx 98\,696 \times 6{,}25 \times 10^{-4} \times 9{,}425 \times 10^{-3} / (5 \times 10^{-5}) \approx 11\,627$ W/(Pa·s).
+
+**Étape 2, bilan thermique.** En régime permanent, la chaleur produite est évacuée :
+
+$$f(T) = k \, \mu_{40} \, \mathrm{e}^{-\beta (T - 40)} - K \, (T - T_a) = 0$$
+
+Le premier terme est strictement décroissant, le second strictement croissant : $f$ est strictement décroissante et continue. Pour la VG 32, $f(25) \approx 550 > 0$ et $f(150) \approx 7 - 312{,}5 < 0$ : $f$ s'annule une seule fois sur $[25 \,; 150]$.
+
+**Étape 3, dichotomie.** 60 coupes de l'intervalle $[25 \,; 150]$ donnent $T \approx 70{,}2$ °C pour la VG 32 et $T \approx 84{,}3$ °C pour la VG 68. Pour la VG 32, $\mu = 0{,}028 \, \mathrm{e}^{-0{,}035 \times 30{,}22} \approx 0{,}00972$ Pa·s.
+
+**Étape 4, choix.** VG 32 : 70,2 °C ≤ 75 °C et 0,00972 Pa·s ≥ 0,008 Pa·s. VG 68 : 84,3 °C > 75 °C.
+
+**Conclusion.** L'huile la plus visqueuse frotte plus et chauffe davantage le palier : la VG 68 le porte à ≈ 84,3 °C. La VG 32 le stabilise à ≈ 70,2 °C en gardant ≈ 0,0097 Pa·s : on la retient.
+
+:::
+
+```python run
+from math import exp, pi
+
+SHAFT_DIAMETER = 0.05  # m
+BEARING_LENGTH = 0.06  # m
+RADIAL_CLEARANCE = 50e-6  # m
+SPEED_RPM = 3000
+SECONDS_PER_MINUTE = 60
+REFERENCE_TEMPERATURE = 40  # °C
+VISCOSITY_SLOPE = 0.035  # 1/°C
+HEAT_TRANSFER = 2.5  # W/°C
+AMBIENT = 25  # °C
+MAX_TEMPERATURE = 75  # °C
+MIN_VISCOSITY = 0.008  # Pa·s
+OILS = {"VG 32": 0.028, "VG 68": 0.060}  # Pa·s at 40 °C
+LOW, HIGH = 25.0, 150.0  # °C, bracket for the bisection
+BISECTION_STEPS = 60
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+radius = SHAFT_DIAMETER / 2
+omega = 2 * pi * SPEED_RPM / SECONDS_PER_MINUTE
+film_factor = omega**2 * radius**2 * pi * SHAFT_DIAMETER * BEARING_LENGTH / RADIAL_CLEARANCE
+
+
+def viscosity(temperature, viscosity_40):
+    return viscosity_40 * exp(-VISCOSITY_SLOPE * (temperature - REFERENCE_TEMPERATURE))
+
+
+def heat_balance(temperature, viscosity_40):
+    produced = film_factor * viscosity(temperature, viscosity_40)
+    removed = HEAT_TRANSFER * (temperature - AMBIENT)
+    return produced - removed
+
+
+def equilibrium(viscosity_40):
+    low, high = LOW, HIGH
+    for _ in range(BISECTION_STEPS):
+        middle = (low + high) / 2
+        if heat_balance(middle, viscosity_40) > 0:
+            low = middle
+        else:
+            high = middle
+    return (low + high) / 2
+
+
+print(f"k = {fr(film_factor, 0)} W/(Pa·s)")
+for name, viscosity_40 in OILS.items():
+    temperature = equilibrium(viscosity_40)
+    service = viscosity(temperature, viscosity_40)
+    fits = temperature <= MAX_TEMPERATURE and service >= MIN_VISCOSITY
+    print(f"{name} : {fr(temperature)} °C, μ = {fr(service, 4)} Pa·s, "
+          f"P = {fr(film_factor * service)} W -> {'convient' if fits else 'ne convient pas'}")
+```
+
+![Exercice 7 : équilibre thermique du palier à 3 000 tr/min ; puissance produite par le film, k μ(T), décroissante, pour les huiles VG 32 et VG 68, et puissance évacuée, 2,5 (T − 25), croissante ; croisements à ≈ 70,2 °C, ≈ 113,1 W, pour la VG 32 et à ≈ 84,3 °C, ≈ 148,2 W, pour la VG 68 ; limite de 75 °C](img/nvs-palier-graphe.svg)
+
+**Sur le graphe.**
+
+- **Les deux courbes décroissantes.** C'est la chaleur produite par le film : elle baisse quand l'huile chauffe et devient plus fluide.
+- **La droite verte.** C'est la chaleur évacuée, proportionnelle à l'écart avec l'air ambiant.
+- **Les croisements.** Le palier se stabilise à ≈ 70,2 °C avec la VG 32 et à ≈ 84,3 °C avec la VG 68 ; la limite de 75 °C, en rouge, tranche.
+- **Interprétation.** Une huile plus épaisse n'est pas toujours plus sûre : à grande vitesse, elle produit plus de chaleur qu'elle ne protège.
+
 # Ce qu'il faut retenir
 
 - La viscosité crée un cisaillement proportionnel au gradient de vitesse.
@@ -524,11 +877,15 @@ print(f"dérive = {drift:.1f} mm/min, jeu max = {UM_PER_M * max_gap:.2f} µm, "
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Frottement d'un film lubrifiant | Couette, $F = \mu U S / h$ | Exercice 1 |
+| Débit et vitesses dans un capillaire | Poiseuille, $\bar v = v_{\max} / 2$ | Exercice 1 |
+| Frottement d'un film lubrifiant | Couette, $F = \mu U S / h$ | Exercice 2 |
 | Débit laminaire dans un tube | Poiseuille, $Q = \pi R^4 \Delta p / (8 \mu L)$ | Exemple travaillé |
 | Démontrer $\lambda = 64 / Re$ | profil parabolique et Darcy-Weisbach | Exemple travaillé |
-| Épaisseur et frottement d'une couche limite | Blasius, $\delta = 5 x / \sqrt{Re_x}$ | Exercice 2 |
-| Fuite et tolérance d'un jeu | $Q = \pi D h^3 \Delta p / (12 \mu L)$ | Exercice 3 |
+| Épaisseur et frottement d'une couche limite | Blasius, $\delta = 5 x / \sqrt{Re_x}$ | Exercice 3 |
+| Couple et chaleur d'un palier lisse | $C = \mu \omega R^2 \pi D L / h$, $P = C \omega$ | Exercice 4 |
+| Fuite d'un jeu avec paroi mobile | Couette + Poiseuille, $Q = \pi D (h^3 \Delta p / (12 \mu L) - U h / 2)$ | Exercice 5 |
+| Fuite et tolérance d'un jeu | $Q = \pi D h^3 \Delta p / (12 \mu L)$ | Exercice 6 |
+| Température d'équilibre d'un palier | $k \mu(T) = K (T - T_a)$, par dichotomie | Exercice 7 |
 
 # Ressources et liens
 

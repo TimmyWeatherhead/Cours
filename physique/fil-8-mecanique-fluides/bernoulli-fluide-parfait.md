@@ -98,13 +98,13 @@ Les hydrauliciens comptent l'énergie en mètres de fluide. Cette façon de comp
 
 On divise de même les deux autres termes de la relation de Bernoulli par $\rho g$. L'altitude $z$ reste $z$. L'énergie cinétique devient la **hauteur de vitesse** $v^2 / (2 g)$ : c'est la hauteur d'où un objet devrait tomber sans frottement pour atteindre la vitesse $v$, puisque $\frac{1}{2} m v^2 = m g h$ ; pour 1,5 m/s, $1{,}5^2 / (2 \times 9{,}81) \approx 0{,}11$ m. La somme des trois hauteurs s'appelle la **charge** $H$ : au point bas de l'exemple, $H \approx 0 + 20{,}39 + 0{,}11 \approx 20{,}50$ m.
 
-Un fluide parfait garde la même charge tout le long de la conduite : au point haut, l'altitude prend 3 m, la vitesse de 6 m/s prend ≈ 1,83 m, et il reste ≈ 15,67 m pour la pression, soit ≈ 1,54 bar. Une pompe augmente la charge : dans l'exercice 3, elle donne ≈ 9,84 m à l'huile soluble. Une turbine la diminue.
+Un fluide parfait garde la même charge tout le long de la conduite : au point haut, l'altitude prend 3 m, la vitesse de 6 m/s prend ≈ 1,83 m, et il reste ≈ 15,67 m pour la pression, soit ≈ 1,54 bar. Une pompe augmente la charge : dans l'exercice 6, elle donne ≈ 9,84 m à l'huile soluble. Une turbine la diminue.
 :::
 
 ::: niveau BAC+1
 Le cours de BAC+1 de ce site sur les [forces de pression sur les parois](forces-pression-parois.md) exprime la pression d'un liquide au repos par une hauteur, $p = \rho g h$ : à l'inverse, 2 bar correspondent à $200\,000 / 9\,810 \approx 20{,}39$ m d'eau. Ce cours de BAC+2 fait de même pour chaque terme de Bernoulli : en divisant par $\rho g$, chaque terme devient une hauteur, en mètres. $z$ est l'altitude, $p / (\rho g)$ la **hauteur de pression**, $v^2 / (2 g)$ la **hauteur de vitesse**, ≈ 0,11 m à 1,5 m/s. Leur somme est la **charge** $H$, ≈ 20,50 m au point bas de l'exemple.
 
-Un fluide parfait garde la même charge tout le long de la conduite ; une pompe l'augmente, une turbine la diminue. La puissance qu'une pompe donne au fluide, $p \times Q$ dans le cours de [puissance hydraulique](../fil-7-fluides/puissance-hydraulique-verins.md), s'écrit alors $\rho g Q H_m$ : dans l'exercice 3, ≈ 9,84 m sous ≈ 72,4 L/min donnent ≈ 116 W.
+Un fluide parfait garde la même charge tout le long de la conduite ; une pompe l'augmente, une turbine la diminue. La puissance qu'une pompe donne au fluide, $p \times Q$ dans le cours de [puissance hydraulique](../fil-7-fluides/puissance-hydraulique-verins.md), s'écrit alors $\rho g Q H_m$ : dans l'exercice 6, ≈ 9,84 m sous ≈ 72,4 L/min donnent ≈ 116 W.
 :::
 
 ::: niveau BAC+2
@@ -236,7 +236,81 @@ $$p_2 = p_1 + \frac{\rho \left(v_1^2 - v_2^2\right)}{2} - \rho \, g \, z_2 = 200
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La vidange du bac d'huile soluble
+## Exercice 1 — La charge dans la conduite d'eau de l'atelier
+
+**Difficulté : 1/5**
+
+**Énoncé.** Au pied d'un bâtiment, l'eau circule dans une conduite de Ø 40 mm à 2 m/s, sous une pression relative de 2,5 bar. La même conduite monte ensuite de 4 m pour alimenter une machine à laver les pièces. On raisonne en fluide parfait ($\rho = 1\,000$ kg/m³, $g = 9{,}81$ N/kg) et on prend l'altitude du pied comme référence.
+
+1. Calculer les trois termes de la charge au pied : hauteur de pression, hauteur de vitesse, altitude.
+2. En déduire la charge $H$.
+3. La vitesse change-t-elle en haut ? Calculer la pression en haut, en bar.
+
+**Solution**
+
+1. **Termes.** $p / (\rho g) = 250\,000 / 9\,810 \approx 25{,}48$ m ; $v^2 / (2 g) = 4 / 19{,}62 \approx 0{,}204$ m ; $z = 0$.
+2. **Charge.** $H \approx 25{,}48 + 0{,}204 + 0 \approx 25{,}69$ m.
+3. **En haut.** Même diamètre, même débit : la vitesse reste 2 m/s. La charge se conserve, donc la hauteur de pression perd les 4 m d'altitude : $p = 250\,000 - 9\,810 \times 4 = 210\,760$ Pa, soit ≈ 2,11 bar.
+
+::: demonstration
+
+**Données.** $p_1 = 2{,}5$ bar $= 250\,000$ Pa ; $v = 2$ m/s ; $z_1 = 0$ ; $z_2 = 4$ m ; même section en 1 et en 2.
+
+**On cherche.** La charge $H$ et la pression $p_2$ en haut.
+
+**Raisonnement.** Démonstration directe : on calcule la charge au pied, puis on écrit sa conservation entre le pied et le haut.
+
+**Étape 1, charge au pied.** Par définition :
+
+$$H = \frac{p_1}{\rho \, g} + \frac{v_1^2}{2 \, g} + z_1$$
+
+Ici, $H \approx 25{,}484 + 0{,}204 + 0 \approx 25{,}69$ m.
+
+**Étape 2, vitesse en haut.** La continuité donne $v_2 = v_1 \, S_1 / S_2 = v_1$ : la vitesse reste 2 m/s.
+
+**Étape 3, pression en haut.** La charge se conserve et les hauteurs de vitesse s'annulent :
+
+$$p_2 = p_1 - \rho \, g \, (z_2 - z_1)$$
+
+Ici, $p_2 = 250\,000 - 39\,240 = 210\,760$ Pa.
+
+**Conclusion.** La charge vaut ≈ 25,69 m ; en haut, la pression n'est plus que ≈ 2,11 bar, car 4 m d'altitude coûtent ≈ 0,39 bar.
+
+:::
+
+```python run
+WATER_DENSITY = 1000  # kg/m³
+GRAVITY = 9.81  # N/kg
+BOTTOM_PRESSURE = 250_000  # Pa, gauge
+SPEED = 2.0  # m/s
+RISE = 4.0  # m
+PASCALS_PER_BAR = 100_000
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+specific_weight = WATER_DENSITY * GRAVITY
+pressure_head = BOTTOM_PRESSURE / specific_weight
+velocity_head = SPEED**2 / (2 * GRAVITY)
+total_head = pressure_head + velocity_head
+top_pressure = BOTTOM_PRESSURE - specific_weight * RISE
+print(f"p/ρg = {fr(pressure_head)} m ; v²/2g = {fr(velocity_head, 3)} m ; H = {fr(total_head)} m")
+print(f"pression en haut : {fr(top_pressure, 0)} Pa, soit {fr(top_pressure / PASCALS_PER_BAR)} bar")
+```
+
+![Exercice 1 : ligne de charge de la conduite de Ø 40 mm ; la charge reste ≈ 25,69 m ; au pied, ≈ 25,48 m de pression et ≈ 0,204 m de vitesse ; en haut, 4 m d'altitude, la vitesse reste 2 m/s et la pression tombe à ≈ 2,11 bar](img/ber-charge-conduite.svg)
+
+**Sur le schéma.**
+
+- **Les deux barres.** Chacune empile l'altitude, la hauteur de pression et la hauteur de vitesse : leur total est le même, ≈ 25,69 m.
+- **La part grise.** En haut, les 4 m d'altitude prennent la place d'autant de hauteur de pression.
+- **Interprétation.** Monter de 10 m coûte environ 1 bar à l'eau : c'est la règle à retenir pour les étages d'un bâtiment.
+
+## Exercice 2 — La vidange du bac d'huile soluble
+
+**Difficulté : 2/5**
 
 Un bac d'huile soluble, assimilée à de l'eau, se vide par un orifice de Ø 10 mm placé 1,5 m sous la surface. Le bac est assez grand pour que la surface descende très lentement.
 
@@ -326,7 +400,9 @@ print(f"pour doubler v : h = {doubling_head:.1f} m")
 - **Le point rouge.** À 1,5 m, le jet sort à ≈ 5,42 m/s.
 - **Interprétation.** Quand le bac se vide, le débit baisse : la vidange ralentit en fin de course.
 
-## Exercice 2 — Le débitmètre à Venturi
+## Exercice 3 — Le débitmètre à Venturi
+
+**Difficulté : 3/5**
 
 Sur la conduite d'eau de refroidissement, de Ø 50 mm, un tube de Venturi a un col de Ø 25 mm. Le capteur mesure une différence de pression de 12 kPa entre l'entrée et le col.
 
@@ -414,7 +490,154 @@ print(f"Q = {flow_litres:.0f} L/min, "
 - **Les flèches.** L'eau va 4 fois plus vite au col qu'en amont.
 - **Interprétation.** Le Venturi n'a aucune pièce mobile : il ne mesure qu'une différence de pression, et le débit en découle.
 
-## Exercice 3 — L'arrosage centralisé de l'atelier (exercice pivot : choisir le moteur de la pompe)
+## Exercice 4 — Le tube de Pitot de la gaine d'aspiration
+
+**Difficulté : 3/5**
+
+**Énoncé.** La gaine rectangulaire qui aspire les fumées d'un poste de soudage mesure 200 mm × 300 mm. Un tube de Pitot, placé dans l'axe de la gaine, mesure une différence entre pression totale et pression statique de 180 Pa. L'air a une masse volumique de 1,2 kg/m³. On suppose la vitesse uniforme dans la section et l'air incompressible.
+
+1. Montrer, avec le théorème de Bernoulli, que la vitesse vaut $v = \sqrt{2 \, \Delta p / \rho}$, puis la calculer.
+2. Calculer le débit d'air, en m³/s puis en m³/h.
+3. Le Pitot est relié à un manomètre en U à eau. Quelle dénivellation affiche-t-il ?
+
+**Solution**
+
+1. **Vitesse.** Au nez du tube, l'air s'arrête : sa pression monte de $\rho v^2 / 2$. Donc $v = \sqrt{2 \times 180 / 1{,}2} = \sqrt{300} \approx 17{,}32$ m/s.
+2. **Débit.** $S = 0{,}2 \times 0{,}3 = 0{,}06$ m² ; $Q = 0{,}06 \times 17{,}32 \approx 1{,}039$ m³/s, soit ≈ 3 741 m³/h.
+3. **Manomètre.** $\Delta h = \Delta p / (\rho_{\text{eau}} g) = 180 / 9\,810 \approx 0{,}0183$ m, soit ≈ 18,3 mm d'eau.
+
+::: demonstration
+
+**Données.** $\Delta p = 180$ Pa ; $\rho_{\text{air}} = 1{,}2$ kg/m³ ; section $0{,}2 \times 0{,}3$ m² ; $\rho_{\text{eau}} \, g = 9\,810$ N/m³.
+
+**On cherche.** La vitesse $v$ de l'air, le débit $Q$ et la dénivellation $\Delta h$ du manomètre.
+
+**Raisonnement.** Démonstration directe : on écrit Bernoulli sur la ligne de courant qui arrive au nez du tube, où l'air est arrêté, puis on applique la définition du débit et la statique des fluides.
+
+**Étape 1, vitesse.** Entre un point en amont, à la vitesse $v$ et à la pression statique $p$, et le nez du tube, à vitesse nulle et à la pression totale $p_t$, à la même altitude :
+
+$$p + \frac{\rho \, v^2}{2} = p_t \qquad v = \sqrt{\frac{2 \, (p_t - p)}{\rho}}$$
+
+Ici, $v = \sqrt{360 / 1{,}2} \approx 17{,}32$ m/s.
+
+**Étape 2, débit.** $Q = S \, v = 0{,}06 \times 17{,}32 \approx 1{,}039$ m³/s ; avec 3 600 s par heure, $Q \approx 3\,741$ m³/h.
+
+**Étape 3, manomètre.** L'eau du U est au repos : $\Delta p = \rho_{\text{eau}} \, g \, \Delta h$, d'où $\Delta h = 180 / 9\,810 \approx 18{,}3$ mm.
+
+**Conclusion.** L'air circule à ≈ 17,32 m/s ; la gaine aspire ≈ 3 741 m³/h, et le manomètre affiche ≈ 18,3 mm d'eau.
+
+:::
+
+```python run
+from math import sqrt
+
+AIR_DENSITY = 1.2  # kg/m³
+PRESSURE_DIFFERENCE = 180  # Pa, total minus static
+DUCT_WIDTH = 0.2  # m
+DUCT_HEIGHT = 0.3  # m
+WATER_SPECIFIC_WEIGHT = 9810  # N/m³
+SECONDS_PER_HOUR = 3600
+MILLIMETRES_PER_METRE = 1000
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+speed = sqrt(2 * PRESSURE_DIFFERENCE / AIR_DENSITY)
+flow = DUCT_WIDTH * DUCT_HEIGHT * speed
+column = PRESSURE_DIFFERENCE / WATER_SPECIFIC_WEIGHT
+print(f"v = {fr(speed)} m/s ; Q = {fr(flow, 3)} m³/s, soit {fr(flow * SECONDS_PER_HOUR, 0)} m³/h")
+print(f"manomètre à eau : {fr(MILLIMETRES_PER_METRE * column, 1)} mm")
+```
+
+![Exercice 4 : vitesse de l'air mesurée par le tube de Pitot, v = √(2 Δp / ρ), en fonction de la différence de pression ; à 180 Pa, ≈ 17,32 m/s, soit ≈ 3 741 m³/h dans la gaine de 200 mm × 300 mm ; le manomètre à eau affiche ≈ 18,3 mm](img/ber-pitot-gaine.svg)
+
+**Sur le graphe.**
+
+- **La courbe bleue.** La vitesse suit la racine carrée de la différence de pression.
+- **Le point rouge.** À 180 Pa, l'air va à ≈ 17,32 m/s.
+- **Interprétation.** Quatre fois plus de différence de pression ne donne que deux fois plus de vitesse : aux faibles vitesses, le Pitot devient peu précis.
+
+## Exercice 5 — Le siphon qui vide le bac de rinçage
+
+**Difficulté : 4/5**
+
+**Énoncé.** On vide un bac de rinçage par un tuyau souple de Ø 20 mm, utilisé en siphon. Le tuyau passe par-dessus le bord du bac, son point haut est 0,8 m au-dessus de la surface de l'eau, et sa sortie, à l'air libre, 1,2 m en dessous. On raisonne en fluide parfait ; la pression atmosphérique vaut 101 325 Pa et l'eau à 20 °C bout sous 2 340 Pa.
+
+1. Calculer la vitesse de l'eau dans le tuyau et le débit, en L/min.
+2. Calculer la pression absolue au point haut du siphon.
+3. Jusqu'à quelle hauteur au-dessus de la surface peut-on faire passer le point haut avant que l'eau ne s'y vaporise ?
+
+**Solution**
+
+1. **Vitesse.** Entre la surface et la sortie, $v = \sqrt{2 \times 9{,}81 \times 1{,}2} \approx 4{,}85$ m/s. Débit : $Q = \pi \times 0{,}01^2 \times 4{,}852 \approx 1{,}524 \times 10^{-3}$ m³/s, soit ≈ 91,5 L/min.
+2. **Point haut.** Même vitesse que partout dans le tuyau ; la charge se conserve : $p_{\text{haut}} = p_{\text{atm}} - \rho g (0{,}8 + 1{,}2) = 101\,325 - 19\,620 = 81\,705$ Pa.
+3. **Limite.** Il faut $p_{\text{atm}} - \rho g (h + 1{,}2) \geq 2\,340$ Pa, soit $h \leq 98\,985 / 9\,810 - 1{,}2 \approx 8{,}89$ m.
+
+::: demonstration
+
+**Données.** $d = 0{,}02$ m ; point haut à $z_h = 0{,}8$ m ; sortie à $z_s = -1{,}2$ m ; surface libre à $z = 0$ ; $p_{\text{atm}} = 101\,325$ Pa ; $p_v = 2\,340$ Pa ; $\rho \, g = 9\,810$ N/m³.
+
+**On cherche.** La vitesse $v$, le débit $Q$, la pression $p_h$ au point haut et la hauteur maximale du point haut.
+
+**Raisonnement.** Démonstration directe : on écrit la conservation de la charge entre la surface libre, le point haut et la sortie, avec la continuité dans le tuyau de section constante.
+
+**Étape 1, vitesse.** Entre la surface, au repos sous $p_{\text{atm}}$, et la sortie, à l'air libre :
+
+$$\frac{p_{\text{atm}}}{\rho \, g} + 0 + 0 = \frac{p_{\text{atm}}}{\rho \, g} + \frac{v^2}{2 \, g} + z_s \qquad v = \sqrt{-2 \, g \, z_s}$$
+
+Ici, $v = \sqrt{23{,}544} \approx 4{,}85$ m/s et $Q \approx 91{,}5$ L/min.
+
+**Étape 2, point haut.** La section est la même, donc la vitesse aussi. Entre la surface et le point haut :
+
+$$p_h = p_{\text{atm}} - \rho \, g \, z_h - \frac{\rho \, v^2}{2} = p_{\text{atm}} - \rho \, g \, (z_h - z_s)$$
+
+Ici, $p_h = 101\,325 - 9\,810 \times 2 = 81\,705$ Pa.
+
+**Étape 3, limite.** L'eau se vaporise si $p_h < p_v$. On résout $p_{\text{atm}} - \rho \, g \, (h - z_s) \geq p_v$, d'où $h \leq (p_{\text{atm}} - p_v) / (\rho g) + z_s \approx 10{,}09 - 1{,}2 \approx 8{,}89$ m.
+
+**Conclusion.** Le siphon débite ≈ 91,5 L/min à ≈ 4,85 m/s ; au point haut, la pression absolue tombe à 81 705 Pa ; au-delà de ≈ 8,89 m, l'eau s'y vaporiserait et le siphon se désamorcerait.
+
+:::
+
+```python run
+from math import pi, sqrt
+
+GRAVITY = 9.81  # N/kg
+SPECIFIC_WEIGHT = 9810  # N/m³, water
+ATMOSPHERIC_PRESSURE = 101_325  # Pa
+VAPOUR_PRESSURE = 2340  # Pa, water at 20 °C
+HOSE_DIAMETER = 0.02  # m
+TOP_HEIGHT = 0.8  # m above the free surface
+OUTLET_DROP = 1.2  # m below the free surface
+LITRES_PER_MINUTE = 60_000  # 1 m³/s = 60 000 L/min
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+speed = sqrt(2 * GRAVITY * OUTLET_DROP)
+flow = pi * HOSE_DIAMETER**2 / 4 * speed
+top_pressure = ATMOSPHERIC_PRESSURE - SPECIFIC_WEIGHT * (TOP_HEIGHT + OUTLET_DROP)
+max_top_height = (ATMOSPHERIC_PRESSURE - VAPOUR_PRESSURE) / SPECIFIC_WEIGHT - OUTLET_DROP
+print(f"v = {fr(speed)} m/s ; Q = {fr(LITRES_PER_MINUTE * flow, 1)} L/min")
+print(f"pression absolue au point haut : {fr(top_pressure, 0)} Pa")
+print(f"point haut au plus à {fr(max_top_height)} m au-dessus de la surface")
+```
+
+![Exercice 5 : siphon de Ø 20 mm ; point haut 0,8 m au-dessus de la surface, sortie 1,2 m en dessous ; vitesse ≈ 4,85 m/s, débit ≈ 91,5 L/min ; pression absolue au point haut 81 705 Pa ; au-delà de ≈ 8,89 m de hauteur, l'eau s'y vaporiserait](img/ber-siphon.svg)
+
+**Sur le schéma.**
+
+- **Le tuyau.** Il monte de 0,8 m, puis descend jusqu'à 1,2 m sous la surface.
+- **Le point haut.** La pression y tombe à 81 705 Pa, sous la pression atmosphérique.
+- **Interprétation.** C'est la sortie, plus basse que la surface, qui fixe le débit ; le point haut ne fait que baisser la pression, jusqu'à la limite de vaporisation.
+
+## Exercice 6 — L'arrosage centralisé de l'atelier
+
+**Difficulté : 4/5**
 
 Une pompe aspire l'huile soluble, assimilée à de l'eau, dans un bac, et la refoule par une conduite de Ø 25 mm jusqu'à une rampe placée 2,5 m au-dessus de la surface du bac. La rampe alimente 8 buses de Ø 4 mm ; chaque jet doit sortir à 12 m/s pour casser les copeaux. La sortie de la pompe est à 0,3 m au-dessus de la surface. Le rendement de la pompe vaut 0,55. On raisonne en fluide parfait.
 
@@ -516,6 +739,113 @@ print(f"P hydraulique = {hydraulic_power:.0f} W, "
 - **Les barres.** La hauteur de pression de la rampe, ≈ 7,03 m, et sa hauteur de vitesse, ≈ 0,31 m, deviennent la hauteur de vitesse des jets, ≈ 7,34 m.
 - **Interprétation.** Les trois quarts de la charge servent à la vitesse des jets : diminuer cette vitesse est le premier levier pour économiser de l'énergie.
 
+## Exercice 7 — Vider la cuve de trempe pendant l'arrêt (exercice pivot : choisir la vanne de vidange)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Pour l'entretien annuel, on vide la cuve de trempe par un orifice au fond, équipé d'une vanne. La cuve a une section horizontale constante $A = 2$ m² et contient 1,2 m d'huile, assimilée à un fluide parfait. Le coefficient de débit de l'orifice vaut 0,62. L'arrêt prévoit 30 min pour la vidange, et le bac de décantation, en aval, n'accepte pas plus de 200 L/min. Le catalogue propose des vannes de Ø 30, 35 et 40 mm.
+
+![Exercice 7 : cuve de trempe de section 2 m², 1,2 m d'huile au départ, vidée par un orifice au fond de coefficient de débit 0,62 ; vannes de Ø 30, 35 ou 40 mm ; vidange en moins de 30 min et débit de pointe sous 200 L/min vers le bac de décantation](img/ber-vidange-cuve.svg)
+
+**Rappel.** [Équations différentielles](../../mathematiques/fil-1-linearite/equations-differentielles.md) : une équation qui relie $h$ et sa dérivée $\mathrm{d}h / \mathrm{d}t$ se résout ici en séparant les variables, $h$ d'un côté et $t$ de l'autre.
+
+**Rappel.** [Calcul intégral](../../mathematiques/fil-1-linearite/calcul-integral.md) : une primitive de $h^{-1/2}$ est $2 \sqrt{h}$, donc $\int_0^{h_0} h^{-1/2} \, \mathrm{d}h = 2 \sqrt{h_0}$.
+
+1. Avec la loi de Torricelli et la conservation du volume, montrer que la hauteur vérifie $A \, \dfrac{\mathrm{d}h}{\mathrm{d}t} = -C_d \, s \sqrt{2 \, g \, h}$, où $s$ est la section de l'orifice.
+2. En séparant les variables, montrer que la durée de vidange vaut $T = \dfrac{A}{C_d \, s} \sqrt{\dfrac{2 \, h_0}{g}}$.
+3. Calculer la durée de vidange et le débit de pointe pour chaque vanne.
+4. Choisir la vanne.
+
+**Solution**
+
+1. **Équation.** Le débit sortant vaut $C_d \, s \sqrt{2 g h}$ ; il fait baisser le volume $A \, h$ de la cuve : $A \, \mathrm{d}h / \mathrm{d}t = -C_d \, s \sqrt{2 g h}$.
+2. **Durée.** On sépare : $h^{-1/2} \, \mathrm{d}h = -(C_d \, s \sqrt{2 g} / A) \, \mathrm{d}t$. On intègre de $h_0$ à 0 et de 0 à $T$ : $2 \sqrt{h_0} = C_d \, s \sqrt{2 g} \, T / A$, d'où $T = (A / (C_d \, s)) \sqrt{2 h_0 / g}$.
+3. **Vannes.** $\sqrt{2 \times 1{,}2 / 9{,}81} \approx 0{,}4946$ s. Ø 30 : $T \approx 2\,257$ s, soit ≈ 37,6 min, et ≈ 127,6 L/min au départ. Ø 35 : ≈ 1 658 s, soit ≈ 27,6 min, et ≈ 173,7 L/min. Ø 40 : ≈ 1 270 s, soit ≈ 21,2 min, mais ≈ 226,8 L/min.
+4. **Choix.** Ø 30 est trop lent, Ø 40 dépasse le débit admis par le bac de décantation au début de la vidange.
+
+**Décision : vanne de Ø 35 mm ; la cuve se vide en ≈ 27,6 min, avec un débit de pointe de ≈ 173,7 L/min.**
+
+::: demonstration
+
+**Données.** $A = 2$ m² ; $h_0 = 1{,}2$ m ; $C_d = 0{,}62$ ; $g = 9{,}81$ m/s² ; $s = \pi d^2 / 4$ avec $d = 30$, 35 ou 40 mm ; limites 30 min et 200 L/min.
+
+**On cherche.** La durée de vidange $T$ et le débit de pointe $Q_0$ pour chaque vanne.
+
+**Raisonnement.** Démonstration directe : on applique Torricelli à chaque instant, la surface descendant lentement, puis on résout l'équation différentielle obtenue par séparation des variables.
+
+**Étape 1, équation de vidange.** Pendant $\mathrm{d}t$, le volume sorti, $C_d \, s \sqrt{2 g h} \, \mathrm{d}t$, est égal à la baisse du volume de la cuve, $-A \, \mathrm{d}h$ :
+
+$$A \, \frac{\mathrm{d}h}{\mathrm{d}t} = -C_d \, s \sqrt{2 \, g \, h}$$
+
+**Étape 2, séparation des variables.** On met $h$ d'un côté, $t$ de l'autre, puis on intègre de $t = 0$, où $h = h_0$, à $t = T$, où $h = 0$ :
+
+$$\int_{h_0}^{0} \frac{\mathrm{d}h}{\sqrt{h}} = -\frac{C_d \, s \sqrt{2 \, g}}{A} \int_0^T \mathrm{d}t$$
+
+Le membre de gauche vaut $-2 \sqrt{h_0}$, celui de droite $-C_d \, s \sqrt{2 g} \, T / A$. On isole $T$ :
+
+$$T = \frac{2 \, A \sqrt{h_0}}{C_d \, s \sqrt{2 \, g}} = \frac{A}{C_d \, s} \sqrt{\frac{2 \, h_0}{g}}$$
+
+**Étape 3, applications numériques.** Pour Ø 35 mm, $s \approx 9{,}621 \times 10^{-4}$ m², $C_d \, s \approx 5{,}965 \times 10^{-4}$ m², $T \approx 3\,353 \times 0{,}4946 \approx 1\,658$ s. Le débit est maximal au départ : $Q_0 = C_d \, s \sqrt{2 g h_0} \approx 5{,}965 \times 10^{-4} \times 4{,}852 \approx 2{,}894 \times 10^{-3}$ m³/s, soit ≈ 173,7 L/min. Comme $T$ varie comme $1 / d^2$, Ø 30 donne ≈ 2 257 s et Ø 40 ≈ 1 270 s.
+
+**Étape 4, choix.** Seule la vanne de Ø 35 mm respecte les deux limites : moins de 1 800 s et moins de 200 L/min.
+
+**Conclusion.** Avec la vanne de Ø 35 mm, la cuve se vide en ≈ 27,6 min, et le débit ne dépasse jamais ≈ 173,7 L/min.
+
+:::
+
+```python run
+from math import pi, sqrt
+
+GRAVITY = 9.81  # m/s²
+TANK_AREA = 2.0  # m²
+INITIAL_LEVEL = 1.2  # m
+DISCHARGE_COEFFICIENT = 0.62
+VALVE_DIAMETERS = (0.030, 0.035, 0.040)  # m
+MAX_DURATION = 30 * 60  # s
+MAX_FLOW = 200  # L/min
+LITRES_PER_MINUTE = 60_000  # 1 m³/s = 60 000 L/min
+TIME_STEP = 0.01  # s, for the numerical check
+SECONDS_PER_MINUTE = 60
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def drain_time(effective_area):
+    return TANK_AREA / effective_area * sqrt(2 * INITIAL_LEVEL / GRAVITY)
+
+
+def simulated_drain_time(effective_area):
+    """Step-by-step check of the formula (explicit Euler method)."""
+    level, time = INITIAL_LEVEL, 0.0
+    while level > 0:
+        level -= effective_area * sqrt(2 * GRAVITY * level) / TANK_AREA * TIME_STEP
+        time += TIME_STEP
+    return time
+
+
+for diameter in VALVE_DIAMETERS:
+    effective_area = DISCHARGE_COEFFICIENT * pi * diameter**2 / 4
+    duration = drain_time(effective_area)
+    peak = LITRES_PER_MINUTE * effective_area * sqrt(2 * GRAVITY * INITIAL_LEVEL)
+    fits = duration <= MAX_DURATION and peak <= MAX_FLOW
+    print(f"Ø {fr(1000 * diameter, 0)} mm : T = {fr(duration, 0)} s ({fr(duration / SECONDS_PER_MINUTE)} min), "
+          f"pointe {fr(peak)} L/min -> {'convient' if fits else 'ne convient pas'}")
+
+chosen = DISCHARGE_COEFFICIENT * pi * 0.035**2 / 4
+print(f"contrôle pas à pas pour Ø 35 mm : {fr(simulated_drain_time(chosen), 0)} s")
+```
+
+![Exercice 7 : hauteur d'huile dans la cuve de trempe pendant la vidange, h(t) = (√h₀ − C_d s √(2 g) t / (2 A))², pour les vannes de Ø 30, 35 et 40 mm ; vidange en ≈ 37,6 min, ≈ 27,6 min et ≈ 21,2 min ; limite de 30 min ; débits de pointe ≈ 127,6, ≈ 173,7 et ≈ 226,8 L/min, pour 200 L/min admis](img/ber-vidange-graphe.svg)
+
+**Sur le graphe.**
+
+- **Les trois courbes.** La hauteur baisse vite au début, puis de plus en plus lentement : le débit suit $\sqrt{h}$.
+- **La droite verticale rouge.** C'est la limite de 30 min : la courbe de Ø 30 mm la dépasse.
+- **Les pentes au départ.** Elles donnent le débit de pointe : celle de Ø 40 mm correspond à ≈ 226,8 L/min, trop pour le bac de décantation.
+- **Interprétation.** La vanne de Ø 35 mm est le compromis : ≈ 27,6 min de vidange et ≈ 173,7 L/min au plus.
+
 # Ce qu'il faut retenir
 
 - Le long d'une ligne de courant d'un fluide parfait, l'énergie se conserve.
@@ -531,11 +861,14 @@ print(f"P hydraulique = {hydraulic_power:.0f} W, "
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
+| Calculer la charge d'un écoulement | $H = p / (\rho g) + v^2 / (2 g) + z$ | Exercice 1 |
 | Trouver une pression dans une conduite | Bernoulli entre deux points | Exemple travaillé |
-| Vitesse d'un jet de vidange | $v = \sqrt{2 g h}$, puis $C_d$ | Exercice 1 |
-| Mesurer un débit | Venturi : $Q = S_2 \sqrt{2 \Delta p / (\rho (1 - (S_2 / S_1)^2))}$ | Exercice 2 |
-| Mesurer une vitesse | Pitot : $v = \sqrt{2 \Delta p / \rho}$ | Les formules |
-| Choisir une pompe | $H_m$, puis $P = \rho g Q H_m / \eta$ | Exercice 3 |
+| Vitesse d'un jet de vidange | $v = \sqrt{2 g h}$, puis $C_d$ | Exercice 2 |
+| Mesurer un débit | Venturi : $Q = S_2 \sqrt{2 \Delta p / (\rho (1 - (S_2 / S_1)^2))}$ | Exercice 3 |
+| Mesurer une vitesse | Pitot : $v = \sqrt{2 \Delta p / \rho}$ | Exercice 4 |
+| Vérifier un siphon | pression au point haut $p_{\text{atm}} - \rho g (z_h - z_s)$, à garder au-dessus de $p_v$ | Exercice 5 |
+| Choisir une pompe | $H_m$, puis $P = \rho g Q H_m / \eta$ | Exercice 6 |
+| Durée de vidange d'une cuve | $T = (A / (C_d s)) \sqrt{2 h_0 / g}$ | Exercice 7 |
 
 # Ressources et liens
 
