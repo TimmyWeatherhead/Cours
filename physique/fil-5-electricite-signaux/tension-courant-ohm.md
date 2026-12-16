@@ -202,7 +202,65 @@ $$U_{\text{étuve}} = U - U_{\text{câble}} = 230 - 6 = 224 \text{ V}$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La bobine de l'électrovanne
+## Exercice 1 — Une résistance chauffante
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une résistance chauffante de 47 Ω, qui garde au chaud le réservoir d'une machine, est traversée par un courant de 0,5 A. On la considère comme un conducteur ohmique.
+
+1. Calculer la tension à ses bornes.
+2. Calculer la puissance qu'elle reçoit.
+
+**Solution**
+
+1. **Tension.** $U = R \times I = 47 \times 0{,}5 = 23{,}5$ V.
+2. **Puissance.** $P = U \times I = 23{,}5 \times 0{,}5 = 11{,}75$ W.
+
+::: demonstration
+
+**Données.** $R = 47$ Ω ; $I = 0{,}5$ A.
+
+**On cherche.** La tension $U$ et la puissance $P$.
+
+**Raisonnement.** Démonstration directe : on applique la loi d'Ohm, puis la relation de la puissance électrique.
+
+**Étape 1, loi d'Ohm.**
+
+$$U = R \times I = 47 \times 0{,}5 = 23{,}5 \text{ V}$$
+
+**Étape 2, puissance.**
+
+$$P = U \times I = 23{,}5 \times 0{,}5 = 11{,}75 \text{ W}$$
+
+**Conclusion.** La résistance reçoit 23,5 V et chauffe avec une puissance de 11,75 W.
+
+:::
+
+```python run
+RESISTANCE_OHM = 47
+CURRENT_A = 0.5
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+voltage = RESISTANCE_OHM * CURRENT_A
+print(f"tension : {fr(voltage, 1)} V")
+print(f"puissance : {fr(voltage * CURRENT_A)} W")
+```
+
+![Exercice 1 : caractéristique d'une résistance de 47 Ω ; à 0,5 A, la tension vaut 23,5 V ; puissance 11,75 W](img/ohm-chauffante.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** C'est la caractéristique de la résistance : elle passe par l'origine, de pente 47 Ω.
+- **Le point orange.** À 0,5 A, on lit 23,5 V.
+- **Interprétation.** Le produit des deux coordonnées du point, 23,5 × 0,5, donne la puissance : 11,75 W.
+
+## Exercice 2 — La bobine de l'électrovanne
+
+**Difficulté : 2/5**
 
 Une électrovanne pneumatique possède une bobine de résistance 60 Ω, alimentée en 24 V. On la considère comme un conducteur ohmique.
 
@@ -276,7 +334,9 @@ print(f"puissance : P = {P:.1f} W")
 - **Le point orange.** Sous 24 V, on lit 0,4 A sur l'axe horizontal.
 - **Interprétation.** La caractéristique permet de lire l'intensité pour n'importe quelle tension, sans calcul.
 
-## Exercice 2 — Le coût de l'étuve
+## Exercice 3 — Le coût de l'étuve
+
+**Difficulté : 3/5**
 
 Une étuve de séchage reçoit une tension de 230 V et un courant de 4,2 A. Elle fonctionne 2,5 h par jour. Le kWh coûte 0,25 €.
 
@@ -351,7 +411,168 @@ print(f"énergie : {E_kwh:.3f} kWh ; coût ≈ {cout:.2f} €")
 - **Le point orange.** Au bout de 2,5 h, on lit 2,415 kWh.
 - **Interprétation.** Un coût de ≈ 60 centimes par jour, c'est peu pour une étuve ; sur une année et pour tout un atelier, cela devient un vrai poste de dépense.
 
-## Exercice 3 — L'alimentation des capteurs (exercice pivot : dimensionner une alimentation)
+## Exercice 4 — Lire une caractéristique, puis éviter la surchauffe
+
+**Difficulté : 3/5**
+
+**Énoncé.** On relève la caractéristique d'un résistor de commande :
+
+| $I$ (mA) | 0 | 20 | 40 | 60 | 80 |
+|---|---|---|---|---|---|
+| $U$ (V) | 0 | 2,2 | 4,4 | 6,6 | 8,8 |
+
+Le fabricant indique que ce résistor supporte au plus 0,25 W.
+
+1. Le résistor est-il un conducteur ohmique ? Calculer sa résistance.
+2. On le branche directement sur 12 V. Calculer l'intensité et la puissance reçue.
+3. Le résistor supporte-t-il ce branchement ?
+4. Quelle tension maximale peut-on lui appliquer ?
+
+**Solution**
+
+1. **Résistance.** $U / I$ est constant : $2{,}2 / 0{,}020 = 110$ Ω. C'est un conducteur ohmique de 110 Ω.
+2. **Sous 12 V.** $I = 12 / 110 \approx 0{,}109$ A ; $P = 12 \times 0{,}109 \approx 1{,}31$ W.
+3. **Non.** 1,31 W dépasse largement 0,25 W : le résistor brûle.
+4. **Tension maximale.** $P = U^2 / R \leq 0{,}25$ donne $U^2 \leq 27{,}5$, soit $U \leq 5{,}24$ V.
+
+::: demonstration
+
+**Données.** Couples $(I ; U)$ du tableau ; puissance maximale 0,25 W ; tension d'essai 12 V.
+
+**On cherche.** La résistance, la puissance reçue sous 12 V et la tension maximale.
+
+**Raisonnement.** Démonstration directe : on teste la proportionnalité de $U$ à $I$ ; on combine ensuite la loi d'Ohm et $P = U \times I$ pour exprimer la puissance avec $U$ et $R$ seulement.
+
+**Étape 1, proportionnalité.** On convertit les intensités en ampères : $2{,}2 / 0{,}02 = 4{,}4 / 0{,}04 = 6{,}6 / 0{,}06 = 8{,}8 / 0{,}08 = 110$. Le quotient est constant et la caractéristique passe par l'origine : $R = 110$ Ω.
+
+**Étape 2, sous 12 V.**
+
+$$I = \frac{U}{R} = \frac{12}{110} \approx 0{,}109 \text{ A} \qquad P = U \times I \approx 12 \times 0{,}109 \approx 1{,}31 \text{ W}$$
+
+**Étape 3, comparaison.** $1{,}31 / 0{,}25 \approx 5{,}2$ : le résistor recevrait plus de 5 fois sa puissance maximale.
+
+**Étape 4, tension maximale.** On remplace $I$ par $U / R$ dans $P = U \times I$ :
+
+$$P = \frac{U^2}{R} \leq 0{,}25 \quad \text{donc} \quad U^2 \leq 0{,}25 \times 110 = 27{,}5$$
+
+d'où $U \leq \sqrt{27{,}5} \approx 5{,}24$ V.
+
+**Conclusion.** Ce résistor de 110 Ω ne doit pas recevoir plus d'environ 5,24 V ; sous 12 V, il brûlerait.
+
+:::
+
+```python run
+from math import sqrt
+
+CURRENTS_A = (0.02, 0.04, 0.06, 0.08)
+VOLTAGES_V = (2.2, 4.4, 6.6, 8.8)
+MAX_POWER_W = 0.25
+TEST_VOLTAGE_V = 12
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+ratios = [u / i for u, i in zip(VOLTAGES_V, CURRENTS_A)]
+resistance = ratios[0]
+print("quotients U / I : " + " ; ".join(fr(r, 0) for r in ratios) + " Ω")
+current = TEST_VOLTAGE_V / resistance
+power = TEST_VOLTAGE_V * current
+print(f"sous {TEST_VOLTAGE_V} V : I = {fr(current)} A ; P = {fr(power, 2)} W")
+print(f"tension maximale : {fr(sqrt(MAX_POWER_W * resistance), 2)} V")
+```
+
+![Exercice 4 : caractéristique mesurée d'un résistor, droite U = 110 × I ; zone autorisée jusqu'à ≈ 5,24 V (0,25 W) ; à 12 V, I ≈ 0,109 A et P ≈ 1,31 W](img/ohm-caracteristique.svg)
+
+**Sur le graphe.**
+
+- **Les points bleus.** Ce sont les mesures ; ils sont alignés avec l'origine.
+- **La zone verte.** Elle s'arrête à 5,24 V, où la puissance atteint 0,25 W.
+- **Interprétation.** Le point rouge, à 12 V, est très au-delà : la loi d'Ohm reste vraie, mais le composant ne tient pas la puissance.
+
+## Exercice 5 — Choisir la section d'un câble
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un four d'atelier absorbe 10 A sous 230 V. Il est placé à 40 m du tableau électrique : le courant parcourt 80 m de câble, à l'aller et au retour. Un câble de cuivre de 1,5 mm² a une résistance de 0,0121 Ω par mètre ; un câble de 2,5 mm², de 0,00741 Ω par mètre. On veut une chute de tension inférieure à 3 % de 230 V.
+
+1. Calculer la chute de tension maximale autorisée.
+2. Calculer la résistance du câble de 1,5 mm², puis la chute de tension. Convient-il ?
+3. Même question pour le câble de 2,5 mm².
+4. Calculer la puissance perdue dans chaque câble.
+
+**Solution**
+
+1. **Chute autorisée.** $0{,}03 \times 230 = 6{,}9$ V.
+2. **1,5 mm².** $R = 80 \times 0{,}0121 = 0{,}968$ Ω ; $U = 0{,}968 \times 10 = 9{,}68$ V, soit 4,2 % : trop.
+3. **2,5 mm².** $R = 80 \times 0{,}00741 \approx 0{,}593$ Ω ; $U \approx 5{,}93$ V, soit 2,6 % : il convient.
+4. **Pertes.** $9{,}68 \times 10 = 96{,}8$ W contre $5{,}93 \times 10 \approx 59{,}3$ W.
+
+::: demonstration
+
+**Données.** $I = 10$ A ; $U = 230$ V ; longueur parcourue 80 m ; 0,0121 Ω/m pour 1,5 mm², 0,00741 Ω/m pour 2,5 mm² ; chute maximale 3 %.
+
+**On cherche.** La chute de tension et les pertes dans chaque câble, et le câble qui respecte les 3 %.
+
+**Raisonnement.** Démonstration directe : le câble, en série avec le four, se comporte comme un conducteur ohmique ; la loi d'Ohm donne sa chute de tension, et $P = U \times I$ ses pertes.
+
+**Étape 1, chute autorisée.** 3 % de 230 V :
+
+$$\Delta U_{\max} = \frac{3}{100} \times 230 = 6{,}9 \text{ V}$$
+
+**Étape 2, câble de 1,5 mm².** La résistance est proportionnelle à la longueur :
+
+$$R = 80 \times 0{,}0121 = 0{,}968 \ \Omega \qquad \Delta U = R \times I = 0{,}968 \times 10 = 9{,}68 \text{ V}$$
+
+$9{,}68 / 230 \approx 4{,}2$ % : plus que 3 %.
+
+**Étape 3, câble de 2,5 mm².**
+
+$$R = 80 \times 0{,}00741 \approx 0{,}593 \ \Omega \qquad \Delta U \approx 0{,}593 \times 10 \approx 5{,}93 \text{ V}$$
+
+$5{,}93 / 230 \approx 2{,}6$ % : moins que 3 %.
+
+**Étape 4, pertes.** La puissance perdue est le produit de la chute de tension par l'intensité : 96,8 W pour le câble fin, environ 59,3 W pour le câble de 2,5 mm².
+
+**Conclusion.** Le câble de 2,5 mm² respecte la limite de 3 % et chauffe moins ; celui de 1,5 mm² ne convient pas.
+
+:::
+
+```python run
+CURRENT_A = 10
+SUPPLY_V = 230
+CIRCUIT_LENGTH_M = 80
+MAX_DROP_PERCENT = 3
+OHM_PER_METRE = {"1,5 mm²": 0.0121, "2,5 mm²": 0.00741}
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+max_drop = MAX_DROP_PERCENT / 100 * SUPPLY_V
+print(f"chute autorisée : {fr(max_drop, 1)} V")
+for section, per_metre in OHM_PER_METRE.items():
+    resistance = CIRCUIT_LENGTH_M * per_metre
+    drop = resistance * CURRENT_A
+    percent = drop / SUPPLY_V * 100
+    verdict = "convient" if drop <= max_drop else "ne convient pas"
+    print(f"{section} : R = {fr(resistance, 3)} Ω ; chute {fr(drop)} V ({fr(percent, 1)} %) ; "
+          f"pertes {fr(drop * CURRENT_A, 1)} W → {verdict}")
+```
+
+![Exercice 5 : chute de tension pour 10 A sur 80 m de câble ; 9,68 V (4,2 %) avec 1,5 mm², 5,93 V (2,6 %) avec 2,5 mm² ; limite de 6,9 V (3 % de 230 V)](img/ohm-cable.svg)
+
+**Sur le graphe.**
+
+- **La barre rouge.** Le câble de 1,5 mm² dépasse la limite de 6,9 V.
+- **La barre verte.** Le câble de 2,5 mm² reste en dessous, à 5,93 V.
+- **Interprétation.** Un câble plus gros a moins de résistance : il fait chuter moins de tension et perd moins d'énergie en chaleur.
+
+## Exercice 6 — L'alimentation des capteurs
+
+**Difficulté : 4/5**
 
 Une alimentation de 24 V, protégée par un fusible de 1 A, alimente douze capteurs identiques branchés **en dérivation**. Chaque capteur consomme 0,05 A.
 
@@ -452,6 +673,99 @@ print(f"nombre maximal de capteurs : {n_max}")
 - **La ligne rouge.** C'est le calibre du fusible, 1 A : elle est atteinte à 20 capteurs.
 - **Interprétation.** Avant d'ajouter un capteur sur une machine, l'électricien fait ce compte : sinon le fusible fond et toute la ligne s'arrête.
 
+## Exercice 7 — La cartouche chauffante d'un moule (exercice pivot : tenir la puissance malgré la tolérance)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un moule d'injection est chauffé par une cartouche alimentée en 230 V. Pour que la matière ne brûle pas et ne fige pas, la puissance doit rester entre 380 W et 420 W. Le catalogue propose des cartouches de 120 Ω, 130 Ω et 140 Ω, avec deux classes de tolérance sur la résistance : ±5 % ou ±2 %, plus chère.
+
+![Exercice 7 : cartouche chauffante de résistance R alimentée en 230 V dans un moule ; la puissance doit rester entre 380 W et 420 W](img/ohm-cartouche.svg)
+
+**Rappel.** [La fonction inverse](../../mathematiques/fil-1-linearite/fonctions-reference-second-degre.md) $x \mapsto 1/x$ est décroissante sur $]0 \,; +\infty[$ : plus la résistance est petite, plus $230^2 / R$ est grand.
+
+**Rappel.** [Augmenter de 5 %](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md), c'est multiplier par 1,05 ; diminuer de 5 %, c'est multiplier par 0,95.
+
+1. En combinant la loi d'Ohm et $P = U \times I$, montrer que $P = U^2 / R$.
+2. Calculer la puissance nominale de chaque cartouche. Laquelle viser ?
+3. Pour la cartouche de 130 Ω à ±5 %, calculer les résistances extrêmes, puis les puissances extrêmes. Le cahier des charges est-il toujours respecté ?
+4. Même question à ±2 %. Choisir la cartouche.
+
+**Solution**
+
+1. **Formule.** $I = U / R$, donc $P = U \times U / R = U^2 / R$.
+2. **Nominal.** 120 Ω : ≈ 440,8 W ; 130 Ω : ≈ 406,9 W ; 140 Ω : ≈ 377,9 W. Seule la cartouche de 130 Ω est dans l'intervalle.
+3. **±5 %.** $R$ entre 123,5 Ω et 136,5 Ω, donc $P$ entre ≈ 387,5 W et ≈ 428,3 W : au-dessus de 420 W pour les cartouches les plus faibles en résistance.
+4. **±2 %.** $R$ entre 127,4 Ω et 132,6 Ω, donc $P$ entre ≈ 398,9 W et ≈ 415,2 W : toujours dans l'intervalle.
+
+**Décision : commander la cartouche de 130 Ω en tolérance ±2 % ; à ±5 %, certaines cartouches chaufferaient jusqu'à 428 W et brûleraient la matière.**
+
+::: demonstration
+
+**Données.** $U = 230$ V ; intervalle exigé $380 \leq P \leq 420$ W ; résistances 120 Ω, 130 Ω, 140 Ω ; tolérances ±5 % et ±2 %.
+
+**On cherche.** La cartouche et la tolérance qui gardent la puissance dans l'intervalle, quelle que soit la cartouche livrée.
+
+**Raisonnement.** Démonstration directe : on établit $P = U^2 / R$ ; comme $P$ décroît quand $R$ augmente, la puissance extrême la plus forte vient de la résistance la plus faible, et inversement.
+
+**Étape 1, formule.** La loi d'Ohm donne $I = U / R$. On remplace dans $P = U \times I$ :
+
+$$P = U \times \frac{U}{R} = \frac{U^2}{R}$$
+
+**Étape 2, puissances nominales.** $U^2 = 230^2 = 52\,900$ :
+
+$$P_{120} = \frac{52\,900}{120} \approx 440{,}8 \text{ W} \qquad P_{130} = \frac{52\,900}{130} \approx 406{,}9 \text{ W} \qquad P_{140} = \frac{52\,900}{140} \approx 377{,}9 \text{ W}$$
+
+Seule la cartouche de 130 Ω tombe entre 380 W et 420 W.
+
+**Étape 3, tolérance ±5 %.** $R_{\min} = 0{,}95 \times 130 = 123{,}5$ Ω et $R_{\max} = 1{,}05 \times 130 = 136{,}5$ Ω. La fonction $R \mapsto 52\,900 / R$ est décroissante :
+
+$$P_{\max} = \frac{52\,900}{123{,}5} \approx 428{,}3 \text{ W} \qquad P_{\min} = \frac{52\,900}{136{,}5} \approx 387{,}5 \text{ W}$$
+
+$P_{\max}$ dépasse 420 W : une cartouche livrée en bas de tolérance chaufferait trop.
+
+**Étape 4, tolérance ±2 %.** $R$ entre $0{,}98 \times 130 = 127{,}4$ Ω et $1{,}02 \times 130 = 132{,}6$ Ω :
+
+$$P_{\max} = \frac{52\,900}{127{,}4} \approx 415{,}2 \text{ W} \qquad P_{\min} = \frac{52\,900}{132{,}6} \approx 398{,}9 \text{ W}$$
+
+**Conclusion.** Toutes les cartouches de 130 Ω à ±2 % chauffent entre 398,9 W et 415,2 W : c'est le seul choix sûr.
+
+:::
+
+```python run
+SUPPLY_V = 230
+MIN_POWER_W = 380
+MAX_POWER_W = 420
+RESISTANCES_OHM = (120, 130, 140)
+TOLERANCES = (0.05, 0.02)
+CHOSEN_OHM = 130
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def power(resistance):
+    return SUPPLY_V ** 2 / resistance
+
+
+for resistance in RESISTANCES_OHM:
+    print(f"{resistance} Ω : {fr(power(resistance))} W")
+for tolerance in TOLERANCES:
+    low, high = CHOSEN_OHM * (1 - tolerance), CHOSEN_OHM * (1 + tolerance)
+    p_max, p_min = power(low), power(high)
+    ok = MIN_POWER_W <= p_min and p_max <= MAX_POWER_W
+    print(f"±{fr(tolerance * 100, 0)} % : R de {fr(low)} à {fr(high)} Ω ; "
+          f"P de {fr(p_min)} à {fr(p_max)} W → {'respecté' if ok else 'non respecté'}")
+```
+
+![Exercice 7 : puissance P = 230² / R en fonction de la résistance, de 115 à 145 Ω ; bande autorisée de 380 à 420 W ; 130 Ω à ±5 % donne de 387,5 à 428,3 W, qui sort de la bande ; 130 Ω à ±2 % donne de 398,9 à 415,2 W](img/ohm-cartouche-graphe.svg)
+
+**Sur le graphe.**
+
+- **La courbe bleue.** La puissance diminue quand la résistance augmente : c'est une fonction inverse.
+- **La bande verte.** Elle correspond aux puissances acceptées, de 380 W à 420 W.
+- **Interprétation.** Le segment orange, ±5 %, déborde au-dessus de 420 W ; le segment violet, ±2 %, reste dans la bande.
+
 # Ce qu'il faut retenir
 
 - La résistance, en ohms, freine le courant. Pour un conducteur ohmique, la caractéristique est une droite par l'origine.
@@ -467,12 +781,15 @@ print(f"nombre maximal de capteurs : {n_max}")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Trouver une intensité | $I = U / R$ | Exercice 1 |
-| Trouver une résistance | $R = U / I$, ou pente de la caractéristique | Exercice 2 |
-| Calculer une chute de tension dans un câble | $U = R \times I$ | Exemple travaillé |
-| Calculer une puissance | $P = U \times I$ | Les formules |
-| Calculer une énergie facturée | $E = P \times t$, en kW et en heures | Exercice 2 |
-| Vérifier un fusible | somme des intensités des branches ≤ calibre | Exercice 3 |
+| Trouver une tension | $U = R \times I$ | Exercice 1 |
+| Trouver une intensité | $I = U / R$ | Exercices 2 et 4 |
+| Trouver une résistance | $R = U / I$, ou pente de la caractéristique | Exercices 3 et 4 |
+| Calculer une chute de tension dans un câble | $U = R \times I$ | Exemple travaillé, exercice 5 |
+| Calculer une puissance | $P = U \times I$, ou $P = U^2 / R$ | Les formules, exercices 4 et 7 |
+| Calculer une énergie facturée | $E = P \times t$, en kW et en heures | Exercice 3 |
+| Choisir la section d'un câble | chute de tension sous la limite, en % | Exercice 5 |
+| Tenir compte d'une tolérance | calculer aux deux bornes de $R$ | Exercice 7 |
+| Vérifier un fusible | somme des intensités des branches ≤ calibre | Exercice 6 |
 
 # Ressources et liens
 
