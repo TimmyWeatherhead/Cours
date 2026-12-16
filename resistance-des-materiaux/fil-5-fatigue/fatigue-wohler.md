@@ -245,7 +245,7 @@ Le cours [Haigh, Goodman et Miner](haigh-goodman-miner.md) reprend telles quelle
 - **Deux limites d'endurance.** $\sigma'_D \approx 0{,}5\,R_m$ est celle de l'éprouvette polie, à 50 % de fiabilité ; $\sigma_D$ est celle de la pièce, après les facteurs de Marin.
 - **Facteurs de Marin.** Valeurs de Shigley, $R_m$ en MPa et $d$ en mm ; arbre usiné, 20 °C, flexion : $k_c = k_d = 1$.
 - **Fiabilité.** 99 % pour tout le fil, d'où $k_e = 0{,}814$.
-- **Entaille.** Épaulement 55/45 mm, congé $r = 3$ mm, $K_t \approx 1{,}84$ en flexion (cours des [concentrations de contraintes](concentrations-contraintes.md), exercice pivot).
+- **Entaille.** Épaulement 55/45 mm, congé $r = 3$ mm, $K_t \approx 1{,}84$ en flexion (cours des [concentrations de contraintes](concentrations-contraintes.md), exercice 6).
 - **Sensibilité.** $q$ par la formule de Peterson ; $K_f$ multiplie l'amplitude nominale, et l'on garde $\sigma_D$ sans entaille.
 - **Sécurité.** $s \geq 3$ (appareil de levage) ; $N = 3{,}6 \cdot 10^7$ cycles (30 tr/min, 20 000 h).
 
