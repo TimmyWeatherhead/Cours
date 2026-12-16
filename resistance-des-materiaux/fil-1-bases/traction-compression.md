@@ -383,7 +383,79 @@ $$\Delta L = \frac{F L}{E S} = \frac{4\,905 \times 400}{210\,000 \times 78{,}54}
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Une barre étagée en série
+## Exercice 1 — La tige du vérin de bridage en compression
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un vérin bride une pièce sur la table d'une fraiseuse. Sa tige, un rond plein en S235 ($R_e = 235$ MPa, $E = 210\,000$ MPa) de diamètre 25 mm, dépasse de $L = 150$ mm et pousse sur la pièce avec 30 kN. La tige est courte : on ne craint pas le flambement. On prend $s = 2$.
+
+1. Donner l'effort normal dans la tige. Est-elle tendue ou comprimée ?
+2. Calculer la contrainte et vérifier la condition de résistance.
+3. De combien la tige se raccourcit-elle ?
+
+**Solution**
+
+1. **Effort normal.** La tige est poussée à ses deux bouts : $N = -30\,000$ N, elle est **comprimée**.
+2. **Contrainte.** $S = \pi \times 25^2 / 4 \approx 490{,}87$ mm², $\sigma = N / S \approx -61{,}1$ MPa. $R_{pe} = 235 / 2 = 117{,}5$ MPa et $|\sigma| \leq R_{pe}$ : la tige **tient**.
+3. **Raccourcissement.** $\Delta L = N L / (E S) \approx -0{,}044$ mm.
+
+::: demonstration
+
+**Données.** $d = 25$ mm ; $L = 150$ mm ; $N = -30\,000$ N ; $R_e = 235$ MPa ; $E = 210\,000$ MPa ; $s = 2$.
+
+**On cherche.** $\sigma$, la vérification de résistance et $\Delta L$.
+
+**Raisonnement.** Démonstration directe : définition de la contrainte, condition de résistance en valeur absolue, puis formule de l'allongement, qui garde le signe de $N$.
+
+**Étape 1, la contrainte.** La section du rond vaut $\pi d^2 / 4 \approx 490{,}87$ mm², donc :
+
+$$\sigma = \frac{N}{S} = \frac{-30\,000}{490{,}87} \approx -61{,}1 \text{ MPa}$$
+
+**Étape 2, la résistance.** $R_{pe} = R_e / s = 117{,}5$ MPa ; en compression, on compare la valeur absolue : $61{,}1 \leq 117{,}5$.
+
+**Étape 3, le raccourcissement.** Avec N, mm et MPa, $\Delta L$ sort en mm :
+
+$$\Delta L = \frac{N\,L}{E\,S} = \frac{-30\,000 \times 150}{210\,000 \times 490{,}87} \approx -0{,}044 \text{ mm}$$
+
+**Conclusion.** La tige est comprimée à $\sigma \approx -61{,}1$ MPa, sous les 117,5 MPa admis, et raccourcit d'environ 0,044 mm.
+
+:::
+
+```python run
+from math import pi
+
+DIAMETER = 25  # mm
+LENGTH = 150  # mm
+NORMAL_FORCE = -30000  # N, compression
+YIELD_STRENGTH = 235  # MPa
+YOUNG_MODULUS = 210000  # MPa
+SAFETY_FACTOR = 2
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+area = pi * DIAMETER**2 / 4
+stress = NORMAL_FORCE / area
+allowed = YIELD_STRENGTH / SAFETY_FACTOR
+shortening = NORMAL_FORCE * LENGTH / (YOUNG_MODULUS * area)
+print(f"S = {fr(area, 2)} mm² ; σ = {fr(stress)} MPa ; Rpe = {fr(allowed)} MPa")
+print("la tige tient" if abs(stress) <= allowed else "la tige ne tient pas")
+print(f"ΔL = {fr(shortening, 3)} mm")
+```
+
+![Exercice 1 : tige de vérin de Ø 25 mm, 150 mm hors du corps, poussant la pièce avec 30 kN ; N = −30 000 N, σ ≈ −61,1 MPa pour Rpe = 117,5 MPa ; raccourcissement ≈ 0,044 mm](img/tra-verin.svg)
+
+**Sur le schéma.**
+
+- **Flèches rouges.** La pièce repousse la tige, le corps du vérin la pousse : les deux flèches se font face, la tige est comprimée.
+- **Jauge.** La contrainte, 61,1 MPa en valeur absolue, n'atteint qu'à peu près la moitié de $R_{pe}$.
+- **Interprétation.** Le raccourcissement, 0,044 mm, est invisible : la tige se comporte comme une cale très raide.
+
+## Exercice 2 — Une barre étagée en série
+
+**Difficulté : 2/5**
 
 Une barre en acier S235 ($E = 210\,000$ MPa) est encastrée en $A$. Le tronçon $AB$ mesure 300 mm, de diamètre 20 mm ; le tronçon $BC$ mesure 200 mm, de diamètre 12 mm. Un collier serré sur la barre en $B$ la tire avec 6 kN, et la charge tire l'extrémité $C$ avec 8 kN, toutes deux selon $+\vec{x}$.
 
@@ -473,7 +545,9 @@ print(f"allongement total : {total:.3f} mm")
 - **Contrainte.** $\sigma(x)$ monte de 44,6 à 70,7 MPa : l'effort baisse, mais la section baisse plus vite.
 - **Interprétation.** Le tronçon fin est le plus chargé ; c'est lui qu'on vérifie en premier.
 
-## Exercice 2 — Même raideur en acier et en aluminium
+## Exercice 3 — Même raideur en acier et en aluminium
+
+**Difficulté : 3/5**
 
 On veut remplacer la tige d'acier du palan ($E = 210\,000$ MPa, $d = 10$ mm, $L = 400$ mm) par une tige en alliage d'aluminium ($E = 70\,000$ MPa) de même longueur.
 
@@ -562,7 +636,182 @@ print(f"diamètre alu de même raideur : {d_alu:.2f} mm")
 - **Pointillés verts.** L'aluminium de 17,32 mm se superpose exactement à l'acier.
 - **Interprétation.** Ce qui compte pour la raideur est le produit $E S$, pas le matériau seul.
 
-## Exercice 3 — Le tirant de la potence (exercice pivot : tirant de la potence)
+## Exercice 4 — La suspente de 40 m et son poids propre
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une pompe de 15 kN est descendue dans un puits au bout d'une suspente verticale : un rond plein en acier de Ø 20 mm et de $L = 40$ m ($E = 210\,000$ MPa, masse volumique $\rho = 7\,850$ kg/m³). L'axe $\vec{x}$ part du haut ($x = 0$) et descend. Sur 40 m, le poids de la suspente n'est plus négligeable.
+
+1. Exprimer l'effort normal $N(x)$, poids propre compris. Où est-il maximal ?
+2. Calculer la contrainte maximale.
+3. Calculer l'allongement de la suspente, en séparant la part de la pompe et celle du poids propre.
+
+**Solution**
+
+1. **Effort normal.** Sous la coupure, la partie basse porte la pompe et la suspente restante : $N(x) = F + \rho\,g\,S\,(L - x)$. Il est maximal en haut : $N(0) \approx 15\,968$ N.
+2. **Contrainte.** $\sigma_{\max} = N(0) / S \approx 15\,968 / 314{,}16 \approx 50{,}8$ MPa.
+3. **Allongement.** Pompe : $F L / (E S) \approx 9{,}095$ mm ; poids propre : $\rho\,g\,L^2 / (2E) \approx 0{,}293$ mm ; total $\approx 9{,}39$ mm.
+
+::: demonstration
+
+**Données.** $F = 15\,000$ N ; $d = 20$ mm, $S \approx 314{,}16$ mm² ; $L = 40\,000$ mm ; $E = 210\,000$ MPa ; $\rho\,g = 7\,850 \times 9{,}81 \approx 77\,009$ N/m³, soit $7{,}70 \times 10^{-5}$ N/mm³.
+
+**On cherche.** $N(x)$, $\sigma_{\max}$ et l'allongement total.
+
+**Raisonnement.** Démonstration directe : on coupe en $x$ et on isole la partie basse ; puis on additionne les allongements de tranches minces, chacune sous son propre effort normal.
+
+**Étape 1, l'effort normal.** La partie basse, de longueur $L - x$, pèse $\rho\,g\,S\,(L - x)$ et porte la pompe :
+
+$$N(x) = F + \rho\,g\,S\,(L - x)$$
+
+Cette fonction affine décroît : son maximum est en $x = 0$, où $N(0) \approx 15\,000 + 968 = 15\,968$ N.
+
+**Étape 2, l'allongement.** Une tranche de longueur $\mathrm{d}x$ s'allonge de $N(x)\,\mathrm{d}x / (E S)$ ; on additionne de 0 à $L$.
+
+:::: calcul Allongement de la suspente
+- [3] Somme des allongements des tranches :
+
+  $$\Delta L = \int_0^L \frac{F + \rho\,g\,S\,(L - x)}{E\,S}\,\mathrm{d}x$$
+
+- [4] Le terme constant donne $F L / (E S)$ ; le second s'intègre en $\rho\,g\,S\,L^2 / 2$, divisé par $E S$ : il reste $\rho\,g\,L^2 / (2E)$.
+- [4] Pompe : $15\,000 \times 40\,000 / (210\,000 \times 314{,}16) \approx 9{,}095$ mm.
+- [4] Poids propre : $7{,}70 \times 10^{-5} \times 40\,000^2 / 420\,000 \approx 0{,}293$ mm.
+- [1] Résultat :
+
+  $$\Delta L \approx 9{,}095 + 0{,}293 \approx 9{,}39 \text{ mm}$$
+
+::::
+
+**Conclusion.** $N$ décroît de 15 968 N en haut à 15 000 N en bas ; $\sigma_{\max} \approx 50{,}8$ MPa ; la suspente s'allonge d'environ 9,39 mm, dont 0,293 mm dus à son poids.
+
+:::
+
+```python run
+from math import pi
+
+PUMP_WEIGHT = 15000  # N
+DIAMETER = 20  # mm
+LENGTH = 40000  # mm
+YOUNG_MODULUS = 210000  # MPa
+DENSITY = 7850  # kg/m³
+GRAVITY = 9.81  # m/s²
+MM3_PER_M3 = 1e9
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+area = pi * DIAMETER**2 / 4
+specific_weight = DENSITY * GRAVITY / MM3_PER_M3  # N/mm³
+top_force = PUMP_WEIGHT + specific_weight * area * LENGTH
+pump_part = PUMP_WEIGHT * LENGTH / (YOUNG_MODULUS * area)
+weight_part = specific_weight * LENGTH**2 / (2 * YOUNG_MODULUS)
+print(f"N(0) = {fr(top_force, 0)} N ; σ max = {fr(top_force / area, 1)} MPa")
+print(f"ΔL pompe = {fr(pump_part, 3)} mm ; ΔL poids propre = {fr(weight_part, 3)} mm")
+print(f"ΔL total = {fr(pump_part + weight_part)} mm")
+```
+
+![Exercice 4 : effort normal exact le long de la suspente de 40 m, N(x) = 15 000 + 24,19 (40 − x), en N : ≈ 15 968 N en haut (x = 0), 15 000 N en bas ; allongement total ≈ 9,39 mm](img/tra-suspente.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** $N$ baisse régulièrement de 15 968 N en haut à 15 000 N au niveau de la pompe : chaque mètre de suspente pèse environ 24,19 N.
+- **Triangle gris.** Entre la droite en pointillé, la pompe à 15 000 N, et la droite bleue : la part du poids propre, nulle en bas, 968 N en haut.
+- **Interprétation.** Le poids propre ne pèse que 6 % de l'effort en haut, mais il croît avec $L$ : il égalerait le poids de la pompe pour environ 620 m de suspente.
+
+## Exercice 5 — Deux tiges en parallèle : qui porte quoi ?
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une plaque rigide de 20 kN est suspendue par deux tiges verticales de même longueur, $L = 500$ mm : une tige en acier S235 de Ø 10 mm ($E = 210\,000$ MPa, $R_e = 235$ MPa) et une tige en aluminium 6060 T6 de Ø 14 mm ($E = 70\,000$ MPa, $R_{p0,2} = 150$ MPa).
+
+La charge est placée pour que la plaque descende sans tourner : les deux tiges s'allongent de la même quantité. On prend $s = 1{,}5$.
+
+1. Un technicien suppose que chaque tige porte 10 kN. Pourquoi est-ce faux ?
+2. Calculer la raideur de chaque tige, puis l'effort dans chacune.
+3. Calculer les contraintes et vérifier les deux tiges.
+
+**Solution**
+
+1. **Hypothèse fausse.** Les deux tiges ont le même allongement, pas forcément le même effort : la plus raide en prend davantage. Le PFS seul donne $N_s + N_a = 20$ kN, une équation pour deux inconnues.
+2. **Raideurs et efforts.** $k_s = E_s S_s / L \approx 32\,987$ N/mm et $k_a \approx 21\,551$ N/mm. Même allongement : $N_s \approx 12\,097$ N et $N_a \approx 7\,903$ N.
+3. **Contraintes.** $\sigma_s \approx 154{,}0$ MPa pour $R_{pe} \approx 156{,}7$ MPa : l'acier tient, tout juste. $\sigma_a \approx 51{,}3$ MPa pour 100 MPa : l'aluminium tient largement.
+
+::: demonstration
+
+**Données.** $F = 20\,000$ N ; $L = 500$ mm ; acier : $d = 10$ mm, $E_s = 210\,000$ MPa, $R_e = 235$ MPa ; aluminium : $d = 14$ mm, $E_a = 70\,000$ MPa, $R_{p0,2} = 150$ MPa ; $s = 1{,}5$.
+
+**On cherche.** $N_s$, $N_a$, $\sigma_s$, $\sigma_a$.
+
+**Raisonnement.** Démonstration directe : le PFS donne une équation, la compatibilité des allongements la seconde ; chaque tige se comporte comme un ressort de raideur $k = E S / L$.
+
+**Étape 1, les deux équations.** Équilibre de la plaque, puis même allongement $\Delta L$ :
+
+$$N_s + N_a = F \qquad \frac{N_s}{k_s} = \frac{N_a}{k_a}$$
+
+**Étape 2, la résolution.**
+
+:::: calcul Partage de la charge entre les deux tiges
+- [3] Raideurs : $S_s \approx 78{,}54$ mm² et $S_a \approx 153{,}94$ mm², d'où $k_s \approx 32\,987$ N/mm et $k_a \approx 21\,551$ N/mm.
+- [4] La seconde équation donne $N_a = N_s\,k_a / k_s$ ; on remplace dans la première, puis on isole $N_s$ :
+
+  $$N_s = F\,\frac{k_s}{k_s + k_a}$$
+
+- [4] $20\,000 \times 32\,987 / 54\,538 \approx 12\,097$ N, puis $N_a = 20\,000 - 12\,097 = 7\,903$ N.
+- [4] Allongement commun : $\Delta L = F / (k_s + k_a) \approx 0{,}367$ mm.
+- [1] Résultat :
+
+  $$N_s \approx 12\,097 \text{ N} \quad \text{et} \quad N_a \approx 7\,903 \text{ N}$$
+
+::::
+
+**Étape 3, les contraintes.** $\sigma_s = 12\,097 / 78{,}54 \approx 154{,}0$ MPa, sous $235 / 1{,}5 \approx 156{,}7$ MPa ; $\sigma_a = 7\,903 / 153{,}94 \approx 51{,}3$ MPa, sous $150 / 1{,}5 = 100$ MPa.
+
+**Conclusion.** L'acier, plus raide, porte ≈ 12 097 N à ≈ 154,0 MPa, presque à sa limite ; l'aluminium porte ≈ 7 903 N à ≈ 51,3 MPa. Les deux tiges tiennent, mais l'acier n'a presque plus de marge.
+
+:::
+
+```python run
+from math import pi
+
+LOAD = 20000  # N
+LENGTH = 500  # mm
+SAFETY_FACTOR = 1.5
+RODS = {
+    "acier": {"diameter": 10, "modulus": 210000, "yield": 235},
+    "aluminium": {"diameter": 14, "modulus": 70000, "yield": 150},
+}
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+for rod in RODS.values():
+    rod["area"] = pi * rod["diameter"] ** 2 / 4
+    rod["stiffness"] = rod["modulus"] * rod["area"] / LENGTH
+total_stiffness = sum(rod["stiffness"] for rod in RODS.values())
+print(f"allongement commun = {fr(LOAD / total_stiffness, 3)} mm")
+for name, rod in RODS.items():
+    force = LOAD * rod["stiffness"] / total_stiffness
+    stress = force / rod["area"]
+    allowed = rod["yield"] / SAFETY_FACTOR
+    print(f"{name} : k = {fr(rod['stiffness'], 0)} N/mm, N = {fr(force, 0)} N, "
+          f"σ = {fr(stress)} MPa pour {fr(allowed)} MPa")
+```
+
+![Exercice 5 : plaque rigide de 20 kN suspendue par une tige d'acier de Ø 10 mm et une tige d'aluminium de Ø 14 mm, toutes deux de 500 mm ; même allongement ≈ 0,367 mm ; l'acier porte ≈ 12 097 N (≈ 154,0 MPa), l'aluminium ≈ 7 903 N (≈ 51,3 MPa)](img/tra-parallele.svg)
+
+**Sur le schéma.**
+
+- **Deux ressorts.** L'acier (gris) et l'aluminium (bleu) descendent de la même hauteur, 0,367 mm.
+- **Barres de contrainte.** L'acier frôle sa limite de 156,7 MPa ; l'aluminium reste à la moitié de la sienne.
+- **Interprétation.** En parallèle, la charge va à la tige la plus raide : la supposer partagée moitié-moitié sous-estime la contrainte de l'acier (127,3 MPa au lieu de 154,0).
+
+## Exercice 6 — Le tirant de la potence
+
+**Difficulté : 4/5**
 
 Pour soulager la flèche, on la monte **articulée** sur le poteau en $O$ et on la soutient par un **tirant** $BA$ : un rond plein en S235, articulé à ses deux bouts.
 
@@ -679,6 +928,117 @@ for hh in (0.5, 1, 2, 3):
 
 **Décision : un tirant en rond de 14 mm en S235, attaché 1 m au-dessus de la flèche ; il travaille à 71,2 MPa et s'allonge de 0,76 mm sous la charge maximale.**
 
+## Exercice 7 — La barre d'écartement d'un four (exercice pivot : dilatation empêchée, puis choix du jeu)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Dans un four de revenu, une barre d'écartement en acier S235 ($R_e = 235$ MPa, $E = 210\,000$ MPa, $\alpha = 12 \times 10^{-6}$ par °C) tient deux parois rigides. Elle mesure $L = 1\,200$ mm et a un diamètre de 20 mm. On la monte à 20 °C ; en service, elle monte à 120 °C.
+
+On la monte avec un jeu $j$ entre son bout et la paroi. Le bureau d'études limite la contrainte de compression à $R_{pe} = R_e / 2$, et le guidage impose $j \leq 1$ mm. On néglige le flambement (barre guidée) et la variation de $E$ avec la température.
+
+![Exercice 7 : barre d'écartement de 1 200 mm et Ø 20 mm entre deux parois rigides, montée à 20 °C avec un jeu j à droite ; en service à 120 °C, elle s'allonge librement de α L Δθ ; si l'allongement dépasse j, les parois la compriment](img/tra-four-montage.svg)
+
+**Rappel.** [Dilatation thermique](../../physique/fil-6-thermique/dilatation-thermique.md) : une barre de longueur $L$ chauffée de $\Delta\theta$ s'allonge librement de $\Delta L = \alpha\,L\,\Delta\theta$.
+
+**Rappel.** [Proportionnalité et fonctions](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) : une fonction affine $f(x) = a\,x + b$ se représente par une droite de pente $a$ ; elle s'annule en $x = -b / a$.
+
+1. Calculer l'allongement libre de la barre entre 20 °C et 120 °C.
+2. Sans jeu, quelle contrainte la barre subirait-elle ? Conclure.
+3. Exprimer la contrainte en service en fonction du jeu $j$.
+4. Quel jeu minimal respecte $R_{pe}$ ? Choisir $j$ parmi 0,5 ; 0,8 ; 1,0 et 1,5 mm.
+
+**Solution**
+
+1. **Allongement libre.** $\Delta L_{th} = 12 \times 10^{-6} \times 1\,200 \times 100 = 1{,}44$ mm.
+2. **Sans jeu.** Les parois annulent tout l'allongement : $\sigma = -E\,\alpha\,\Delta\theta = -252$ MPa. C'est plus que $R_e$ : la barre se déformerait plastiquement.
+3. **Avec jeu.** Les parois ne reprennent que l'excès $1{,}44 - j$ : $\sigma(j) = -E\,(1{,}44 - j) / L = 175\,j - 252$ MPa pour $j < 1{,}44$ mm, et 0 au-delà.
+4. **Jeu minimal.** $|\sigma| \leq 117{,}5$ MPa donne $j \geq 0{,}769$ mm. Le jeu de 0,5 mm est trop petit, celui de 1,5 mm dépasse le guidage ; 0,8 et 1,0 mm conviennent.
+
+**Décision : jeu de montage de 1,0 mm ; à 120 °C, la barre est comprimée à ≈ 77,0 MPa (N ≈ 24,2 kN sur les parois), sous les 117,5 MPa admis, et le guidage reste dans sa limite de 1 mm. Le jeu de 0,8 mm tiendrait aussi, avec une marge de 5 MPa seulement.**
+
+::: demonstration
+
+**Données.** $L = 1\,200$ mm ; $d = 20$ mm ; $E = 210\,000$ MPa ; $\alpha = 12 \times 10^{-6}$ par °C ; $\Delta\theta = 120 - 20 = 100$ °C ; $R_{pe} = 235 / 2 = 117{,}5$ MPa ; $j \leq 1$ mm.
+
+**On cherche.** L'allongement libre, la contrainte sans jeu, la contrainte $\sigma(j)$ et le jeu minimal.
+
+**Raisonnement.** Démonstration directe : on calcule l'allongement libre par la loi de dilatation ; la part qui dépasse le jeu est empêchée par les parois, donc rendue par une compression élastique, que la loi de Hooke traduit en contrainte.
+
+**Étape 1, l'allongement libre.**
+
+$$\Delta L_{th} = \alpha\,L\,\Delta\theta = 12 \times 10^{-6} \times 1\,200 \times 100 = 1{,}44 \text{ mm}$$
+
+**Étape 2, la contrainte en fonction du jeu.** Si $j < \Delta L_{th}$, la barre touche la paroi ; les parois lui imposent un raccourcissement élastique $\Delta L_{th} - j$.
+
+:::: calcul Contrainte dans la barre selon le jeu
+- [3] Loi de Hooke, avec un raccourcissement de $\Delta L_{th} - j$ :
+
+  $$\sigma(j) = -E\,\frac{\Delta L_{th} - j}{L}$$
+
+- [4] $E / L = 210\,000 / 1\,200 = 175$ MPa/mm, donc $\sigma(j) = 175\,j - 252$ en MPa : une fonction affine de $j$, de pente 175.
+- [4] Sans jeu, $j = 0$ : $\sigma = -252$ MPa, au-delà de $R_e = 235$ MPa.
+- [3] Condition de résistance en compression, $252 - 175\,j \leq 117{,}5$ :
+
+  $$j \geq \frac{252 - 117{,}5}{175} \approx 0{,}769 \text{ mm}$$
+
+- [4] Avec $j = 1{,}0$ mm : $\sigma = 175 - 252 = -77{,}0$ MPa ; $S \approx 314{,}16$ mm², donc $N \approx -77{,}0 \times 314{,}16 \approx -24\,190$ N.
+- [1] Résultat, pour $j = 1{,}0$ mm :
+
+  $$\sigma \approx -77{,}0 \text{ MPa} \quad \text{et} \quad N \approx -24{,}2 \text{ kN}$$
+
+::::
+
+**Étape 3, le choix.** $0{,}5 < 0{,}769$ : refusé. $1{,}5 > 1$ : refusé par le guidage. Entre 0,8 mm ($\sigma = -112{,}0$ MPa) et 1,0 mm ($\sigma = -77{,}0$ MPa), on prend 1,0 mm, qui laisse la plus grande marge.
+
+**Conclusion.** Bloquée sans jeu, la barre plastifierait (252 MPa) ; avec un jeu de 1,0 mm, elle travaille à ≈ 77,0 MPa en compression et pousse les parois avec ≈ 24,2 kN.
+
+:::
+
+```python run
+from math import pi
+
+LENGTH = 1200  # mm
+DIAMETER = 20  # mm
+YOUNG_MODULUS = 210000  # MPa
+EXPANSION = 12e-6  # per °C
+MOUNTING_TEMPERATURE, SERVICE_TEMPERATURE = 20, 120  # °C
+YIELD_STRENGTH = 235  # MPa
+SAFETY_FACTOR = 2
+MAX_GAP = 1.0  # mm, guiding limit
+GAPS = (0.5, 0.8, 1.0, 1.5)  # mm
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+free_elongation = EXPANSION * LENGTH * (SERVICE_TEMPERATURE - MOUNTING_TEMPERATURE)
+allowed = YIELD_STRENGTH / SAFETY_FACTOR
+area = pi * DIAMETER**2 / 4
+
+
+def stress(gap):
+    return -YOUNG_MODULUS * max(free_elongation - gap, 0) / LENGTH
+
+
+print(f"allongement libre = {fr(free_elongation, 2)} mm ; sans jeu σ = {fr(stress(0))} MPa")
+min_gap = free_elongation - allowed * LENGTH / YOUNG_MODULUS
+print(f"jeu minimal = {fr(min_gap, 3)} mm")
+for gap in GAPS:
+    ok = abs(stress(gap)) <= allowed and gap <= MAX_GAP
+    print(f"j = {fr(gap)} mm : σ = {fr(stress(gap))} MPa, N = {fr(stress(gap) * area / 1000)} kN, "
+          f"{'accepté' if ok else 'refusé'}")
+```
+
+![Exercice 7 : contrainte exacte dans la barre à 120 °C en fonction du jeu de montage, σ(j) = 175 j − 252 MPa jusqu'à j = 1,44 mm, puis 0 ; limite −117,5 MPa atteinte pour j ≈ 0,769 mm ; guidage j ≤ 1 mm ; jeu retenu 1,0 mm, σ ≈ −77,0 MPa](img/tra-four-jeu.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** La contrainte remonte de $-252$ MPa sans jeu jusqu'à 0 pour $j = 1{,}44$ mm, avec une pente de 175 MPa par mm.
+- **Bande verte.** Les jeux acceptables : au-dessus de la limite $-117{,}5$ MPa ($j \geq 0{,}769$ mm) et à gauche du guidage ($j \leq 1$ mm).
+- **Point rouge.** Le jeu retenu, 1,0 mm, à $-77{,}0$ MPa, au bord droit de la bande.
+- **Interprétation.** Un dixième de millimètre de jeu vaut 17,5 MPa : au montage, le jeu se règle à la cale, pas à l'œil.
+
 # Ce qu'il faut retenir
 
 - Traction ou compression : le torseur de cohésion se réduit à l'effort normal, positif en traction.
@@ -707,9 +1067,13 @@ for hh in (0.5, 1, 2, 3):
 | Calculer la contrainte | $\sigma = N/S$, loin des charges | Les formules |
 | Calculer un allongement | $\Delta L = NL/(ES)$, en N, mm, MPa | Les formules |
 | Choisir une section | $S \geq \lvert N \rvert / R_{pe}$, puis diamètre du commerce | Exemple travaillé |
-| Comparer deux matériaux en raideur | $k = ES/L$ | Exercice 2 |
-| Traiter une barre à plusieurs tronçons | $N(x)$ par tronçon, allongements additionnés | Exercice 1 |
-| Trouver l'effort dans un tirant | PFS sur la pièce soutenue, moment à l'articulation | Exercice 3 |
+| Vérifier une pièce comprimée courte | $\lvert \sigma \rvert \leq R_{pe}$, $\Delta L < 0$ | Exercice 1 |
+| Comparer deux matériaux en raideur | $k = ES/L$ | Exercice 3 |
+| Traiter une barre à plusieurs tronçons | $N(x)$ par tronçon, allongements additionnés | Exercice 2 |
+| Tenir compte du poids propre | $N(x) = F + \rho g S (L - x)$, $\Delta L = FL/(ES) + \rho g L^2/(2E)$ | Exercice 4 |
+| Partager une charge entre barres en parallèle | même allongement : $N_i = F\,k_i / \sum k$ | Exercice 5 |
+| Trouver l'effort dans un tirant | PFS sur la pièce soutenue, moment à l'articulation | Exercice 6 |
+| Régler un jeu contre la dilatation | $\sigma = -E(\alpha L \Delta\theta - j)/L$ | Exercice 7 |
 
 # Ressources et liens
 
