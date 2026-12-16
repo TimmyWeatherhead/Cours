@@ -148,7 +148,7 @@ $$\frac{f}{L} \ll 1$$
   $$\frac{f}{L} = \frac{6}{2\,000}$$
 
 - **Résultat.** $f/L = 0{,}003$, soit 3 ‰, très petit devant 1.
-- **Interprétation.** On peut écrire le moment de $F$ avec le bras de levier $L$ de la forme non déformée ; l'exercice 2 chiffre l'erreur.
+- **Interprétation.** On peut écrire le moment de $F$ avec le bras de levier $L$ de la forme non déformée ; l'exercice 3 chiffre l'erreur.
 
 ![Petites déformations : la flèche de 2 000 mm fléchit de f = 6 mm sous F = 4 905 N (déformée exagérée 15 fois) ; on écrit l'équilibre sur la forme non déformée, bras de levier L = 2 000 mm](img/hyp-petites-def.svg)
 
@@ -303,7 +303,77 @@ La hauteur du poteau n'intervient pas : $F$ est verticale, son bras de levier en
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Cette pièce est-elle une poutre ?
+## Exercice 1 — La lisse d'un rayonnage chargée sur une partie
+
+**Difficulté : 1/5**
+
+**Énoncé.** La lisse d'un rayonnage de magasin mesure 1,8 m entre ses deux montants. On la modélise par une poutre $AB$ posée sur deux appuis. Des cartons y forment une charge répartie de $q = 1\,200$ N/m, de $x = 0{,}2$ m à $x = 1{,}4$ m depuis $A$.
+
+1. Calculer la résultante $Q$ de la charge répartie et son point d'application.
+2. Calculer les réactions $R_A$ et $R_B$ des montants.
+
+**Solution**
+
+1. **Résultante.** La charge s'étend sur $\ell = 1{,}4 - 0{,}2 = 1{,}2$ m : $Q = q \, \ell = 1\,200 \times 1{,}2 = 1\,440$ N, appliquée au milieu de la zone chargée, en $x = 0{,}8$ m.
+2. **Réactions.** Moments en $A$ : $R_B \times 1{,}8 = 1\,440 \times 0{,}8$, d'où $R_B = 640$ N. Forces verticales : $R_A = 1\,440 - 640 = 800$ N.
+
+::: demonstration
+
+**Données.** $L = 1{,}8$ m ; $q = 1\,200$ N/m de $x = 0{,}2$ m à $x = 1{,}4$ m ; appuis simples en $A$ ($x = 0$) et en $B$ ($x = 1{,}8$ m).
+
+**On cherche.** La résultante $Q$, sa position $x_Q$, et les réactions $R_A$ et $R_B$.
+
+**Raisonnement.** Démonstration directe : on remplace la charge répartie par sa résultante, appliquée au milieu de la zone chargée, puis on applique le principe fondamental de la statique à la lisse.
+
+**Étape 1, résultante.** La charge est uniforme sur $\ell = 1{,}2$ m :
+
+$$Q = q \, \ell \qquad x_Q = 0{,}2 + \frac{\ell}{2}$$
+
+Ici, $Q = 1\,440$ N et $x_Q = 0{,}8$ m.
+
+**Étape 2, moments en A.** Le moment de $R_A$ est nul en $A$ :
+
+$$R_B \, L - Q \, x_Q = 0 \qquad R_B = \frac{Q \, x_Q}{L}$$
+
+Ici, $R_B = 1\,440 \times 0{,}8 / 1{,}8 = 640$ N.
+
+**Étape 3, forces verticales.** $R_A + R_B - Q = 0$, donc $R_A = 1\,440 - 640 = 800$ N.
+
+**Conclusion.** Les cartons pèsent 1 440 N, appliqués à 0,8 m de $A$ ; le montant $A$, plus proche de la charge, reprend 800 N, et le montant $B$ 640 N.
+
+:::
+
+```python run
+LINE_LOAD = 1200  # N/m
+SPAN = 1.8  # m
+LOAD_START = 0.2  # m from A
+LOAD_END = 1.4  # m from A
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+loaded_length = LOAD_END - LOAD_START
+resultant = LINE_LOAD * loaded_length
+resultant_position = LOAD_START + loaded_length / 2
+reaction_b = resultant * resultant_position / SPAN
+reaction_a = resultant - reaction_b
+print(f"Q = {fr(resultant)} N à x = {fr(resultant_position, 1)} m")
+print(f"R_A = {fr(reaction_a)} N ; R_B = {fr(reaction_b)} N")
+```
+
+![Exercice 1 : lisse de rayonnage de 1,8 m sur deux appuis A et B ; charge répartie q = 1 200 N/m sur 1,2 m, à 0,2 m de A ; résultante Q = 1 440 N à 0,8 m de A ; réactions R_A = 800 N et R_B = 640 N](img/hyp-lisse.svg)
+
+**Sur le schéma.**
+
+- **Le rectangle orange.** C'est la charge répartie, de 0,2 m à 1,4 m.
+- **La flèche rouge.** C'est sa résultante, 1 440 N, au milieu de la zone chargée.
+- **Interprétation.** La résultante est plus près de $A$ que de $B$ : le montant $A$ porte davantage, 800 N contre 640 N.
+
+## Exercice 2 — Cette pièce est-elle une poutre ?
+
+**Difficulté : 2/5**
 
 Pour chaque pièce de l'atelier, on donne la longueur $L$ et la plus grande dimension $h$ de sa section droite. Dites si le modèle poutre convient : oui si $L/h \geq 10$, approché entre 5 et 10, non sous 5.
 
@@ -383,7 +453,9 @@ for name, (length, h) in pieces.items():
 - **Barres vertes.** Arbre, poutre de pont roulant et tirant dépassent 10.
 - **Interprétation.** L'échelle logarithmique montre d'un coup d'œil des pièces très différentes : seul le rapport compte, pas la taille.
 
-## Exercice 2 — Petites déformations : l'erreur sur le bras de levier
+## Exercice 3 — Petites déformations : l'erreur sur le bras de levier
+
+**Difficulté : 3/5**
 
 La flèche de la potence ($L = 2\,000$ mm) fléchit de $f = 6$ mm en bout sous $F = 4\,905$ N. On suppose que le bout de la flèche reste à 2 000 mm de l'encastrement, le long d'une corde inclinée.
 
@@ -499,7 +571,174 @@ print(f"f = 200 mm : {(1 - math.sqrt(1 - (200 / L)**2)) * 1000:.2f} pour mille")
 - **Points orange.** 1,25 ‰ à 100 mm, 5,01 ‰ à 200 mm.
 - **Interprétation.** L'erreur ne dépasse quelques ‰ que pour des flèches de l'ordre du dixième de la longueur : l'hypothèse des petites déformations est largement vérifiée ici.
 
-## Exercice 3 — Le pont roulant de l'atelier (exercice pivot : modélisation)
+## Exercice 4 — La poutre de convoyeur tirée en biais
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une poutre de convoyeur de 2,5 m repose en $A$ sur une articulation et en $B$ sur un appui simple, à rouleau. Un câble de mise en tension, fixé à 1,5 m de $A$, tire sur la poutre avec $F = 2\,000$ N, incliné de 30° sous l'horizontale, vers $B$. On néglige le poids propre.
+
+1. Pourquoi met-on une articulation d'un côté et un appui simple de l'autre, plutôt que deux articulations ?
+2. Décomposer $F$ en une composante horizontale et une composante verticale.
+3. Calculer les réactions en $A$ et en $B$.
+
+**Solution**
+
+1. **Liaisons.** L'articulation bloque la poutre en translation ; l'appui à rouleau la laisse se dilater ou s'allonger librement. Avec deux articulations, la poutre serait hyperstatique et une dilatation y créerait un effort normal parasite.
+2. **Composantes.** $F_x = 2\,000 \cos 30° \approx 1\,732$ N, vers $B$ ; $F_y = 2\,000 \sin 30° = 1\,000$ N, vers le bas.
+3. **Réactions.** L'appui à rouleau ne reprend qu'un effort vertical : $X_A \approx 1\,732$ N, dirigée de $B$ vers $A$. Moments en $A$ : $R_B \times 2{,}5 = 1\,000 \times 1{,}5$, donc $R_B = 600$ N. Forces verticales : $Y_A = 1\,000 - 600 = 400$ N.
+
+::: demonstration
+
+**Données.** $L = 2{,}5$ m ; $F = 2\,000$ N en $x = 1{,}5$ m, à 30° sous l'horizontale ; articulation en $A$ ($X_A$, $Y_A$) ; appui simple en $B$ ($R_B$ vertical).
+
+**On cherche.** Les composantes de $F$ et les réactions $X_A$, $Y_A$ et $R_B$.
+
+**Raisonnement.** Démonstration directe : on projette $F$ sur les axes, puis on écrit les trois équations du principe fondamental de la statique dans le plan.
+
+**Étape 1, composantes.** Dans le triangle rectangle formé par $F$ et ses projections :
+
+$$F_x = F \cos 30° \qquad F_y = F \sin 30°$$
+
+:::: calcul Composantes de la force du câble
+- [3] On remplace $F$ par 2 000 N et on lit les valeurs exactes :
+
+  $$\cos 30° = \frac{\sqrt{3}}{2} \qquad \sin 30° = \frac{1}{2}$$
+
+- [4] Composante horizontale : $2\,000 \times \sqrt{3} / 2 = 1\,000\sqrt{3}$, avec $\sqrt{3} \approx 1{,}732$.
+- [4] Composante verticale : $2\,000 \times 1/2 = 1\,000$ ; les deux sont en N, comme $F$.
+- [1] Résultat : $F_y = 1\,000$ N et
+
+  $$F_x \approx 1\,732 \text{ N}$$
+
+::::
+
+**Étape 2, forces horizontales.** Seule l'articulation reprend l'horizontale ; on oriente $X_A$ de $B$ vers $A$ : $X_A - F_x = 0$, donc $X_A \approx 1\,732$ N.
+
+**Étape 3, moments en A puis forces verticales.**
+
+$$R_B \, L - F_y \times 1{,}5 = 0 \qquad Y_A + R_B - F_y = 0$$
+
+Ici, $R_B = 600$ N et $Y_A = 400$ N.
+
+**Conclusion.** Toute la composante horizontale, ≈ 1 732 N, passe par l'articulation $A$ ; la composante verticale, 1 000 N, se partage en 400 N en $A$ et 600 N en $B$.
+
+:::
+
+```python run
+from math import cos, radians, sin
+
+FORCE = 2000  # N
+ANGLE = radians(30)  # below the horizontal
+SPAN = 2.5  # m
+FORCE_POSITION = 1.5  # m from A
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+horizontal = FORCE * cos(ANGLE)
+vertical = FORCE * sin(ANGLE)
+reaction_x_a = horizontal
+reaction_b = vertical * FORCE_POSITION / SPAN
+reaction_y_a = vertical - reaction_b
+print(f"F_x = {fr(horizontal)} N ; F_y = {fr(vertical)} N")
+print(f"X_A = {fr(reaction_x_a)} N ; Y_A = {fr(reaction_y_a)} N ; R_B = {fr(reaction_b)} N")
+```
+
+![Exercice 4 : poutre de convoyeur de 2,5 m, articulation en A, appui à rouleau en B ; câble F = 2 000 N à 1,5 m de A, à 30° sous l'horizontale ; composantes ≈ 1 732 N et 1 000 N ; réactions X_A ≈ 1 732 N, Y_A = 400 N, R_B = 600 N](img/hyp-convoyeur.svg)
+
+**Sur le schéma.**
+
+- **La flèche rouge inclinée.** C'est la traction du câble, 2 000 N à 30°.
+- **Les flèches vertes.** Ce sont les réactions : l'horizontale, ≈ 1 732 N, n'apparaît qu'en $A$.
+- **Interprétation.** Le rouleau en $B$ laisse la poutre libre de s'allonger : c'est le modèle isostatique, celui que le principe fondamental de la statique résout seul.
+
+## Exercice 5 — Deux palans sur le pont roulant : la superposition
+
+**Difficulté : 4/5**
+
+**Énoncé.** On reprend le pont roulant de l'exercice 6 : poutre IPE 300 de 6 m, articulation en $A$, appui simple en $B$, poids propre $q = 414$ N/m. On y ajoute un second palan : $P_1 = 10\,000$ N à 2 m de $A$ et $P_2 = 6\,000$ N à 4,5 m de $A$.
+
+1. Calculer séparément les réactions dues à $P_1$, à $P_2$ et au poids propre, puis les additionner.
+2. Vérifier le résultat par un PFS direct sur la poutre chargée par les trois actions.
+3. Quelle hypothèse de la RDM permet d'additionner les cas de charge pour les déformations et les contraintes, et pas seulement pour les réactions ?
+4. Où placer $P_2$ pour que les deux chemins de roulement soient également chargés ?
+
+**Solution**
+
+1. **Cas séparés.** $P_1$ : $R_A = 10\,000 \times 4 / 6 \approx 6\,666{,}7$ N et $R_B \approx 3\,333{,}3$ N. $P_2$ : $R_A = 6\,000 \times 1{,}5 / 6 = 1\,500$ N et $R_B = 4\,500$ N. Poids propre : $Q = 2\,484$ N, soit 1 242 N de chaque côté. Total : $R_A \approx 9\,408{,}7$ N et $R_B \approx 9\,075{,}3$ N.
+2. **Vérification.** Moments en $A$ : $6 \, R_B = 10\,000 \times 2 + 6\,000 \times 4{,}5 + 2\,484 \times 3 = 54\,452$, donc $R_B \approx 9\,075{,}3$ N ; $R_A = 18\,484 - 9\,075{,}3 \approx 9\,408{,}7$ N.
+3. **Hypothèse.** Le matériau reste élastique linéaire et les déformations restent petites : les équations sont linéaires, donc l'effet de plusieurs charges est la somme de leurs effets.
+4. **Équilibrage.** Avec $P_2$ en $x$ : $R_A - R_B = 3\,333{,}3 + 6\,000 (6 - 2x) / 6 = 0$, d'où $x \approx 4{,}667$ m.
+
+::: demonstration
+
+**Données.** $L = 6$ m ; $P_1 = 10\,000$ N en $x_1 = 2$ m ; $P_2 = 6\,000$ N en $x_2 = 4{,}5$ m ; $q = 414$ N/m ; articulation en $A$, appui simple en $B$.
+
+**On cherche.** Les réactions $R_A$ et $R_B$, par superposition puis directement, et la position de $P_2$ qui les égalise.
+
+**Raisonnement.** Démonstration directe : pour une charge $P$ en $x$ sur une poutre sur deux appuis, les moments en $A$ et en $B$ donnent les réactions ; on additionne les trois cas, puis on contrôle par un seul PFS.
+
+**Étape 1, une charge isolée.** Les moments en $B$ puis en $A$ donnent :
+
+$$R_A = P \, \frac{L - x}{L} \qquad R_B = P \, \frac{x}{L}$$
+
+**Étape 2, superposition.** On applique la formule à $P_1$, à $P_2$ et à $Q = q L = 2\,484$ N, placée en $x = 3$ m, puis on additionne : $R_A \approx 6\,666{,}7 + 1\,500 + 1\,242 \approx 9\,408{,}7$ N et $R_B \approx 3\,333{,}3 + 4\,500 + 1\,242 \approx 9\,075{,}3$ N.
+
+**Étape 3, PFS direct.** Moments en $A$ de toutes les actions :
+
+$$R_B \, L = P_1 \, x_1 + P_2 \, x_2 + Q \, \frac{L}{2}$$
+
+Ici, $R_B = 54\,452 / 6 \approx 9\,075{,}3$ N, comme par superposition.
+
+**Étape 4, égalité des réactions.** On écrit $R_A = R_B$ avec $P_2$ en $x$ ; le poids propre, symétrique, s'élimine :
+
+$$P_1 \, \frac{L - 2 x_1}{L} + P_2 \, \frac{L - 2x}{L} = 0 \qquad x = \frac{L}{2} + \frac{P_1 \, (L - 2 x_1)}{2 \, P_2}$$
+
+Ici, $x = 3 + 10\,000 \times 2 / 12\,000 \approx 4{,}667$ m.
+
+**Conclusion.** Les chemins reprennent ≈ 9 408,7 N en $A$ et ≈ 9 075,3 N en $B$, par superposition comme par PFS direct ; avec $P_2$ à ≈ 4,667 m de $A$, ils seraient également chargés.
+
+:::
+
+```python run
+SPAN = 6.0  # m
+LINE_LOAD = 414  # N/m, IPE 300 self-weight
+LOADS = ((10_000, 2.0), (6_000, 4.5))  # (N, m from A)
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def reactions(force, position):
+    return force * (SPAN - position) / SPAN, force * position / SPAN
+
+
+cases = [reactions(force, position) for force, position in LOADS]
+cases.append(reactions(LINE_LOAD * SPAN, SPAN / 2))
+reaction_a = sum(case[0] for case in cases)
+reaction_b = sum(case[1] for case in cases)
+direct_b = (sum(force * position for force, position in LOADS)
+            + LINE_LOAD * SPAN * SPAN / 2) / SPAN
+(first_force, first_position), (second_force, _) = LOADS
+balance_position = SPAN / 2 + first_force * (SPAN - 2 * first_position) / (2 * second_force)
+print(f"superposition : R_A = {fr(reaction_a)} N ; R_B = {fr(reaction_b)} N")
+print(f"PFS direct : R_B = {fr(direct_b)} N ; P2 à {fr(balance_position, 3)} m pour R_A = R_B")
+```
+
+![Exercice 5 : superposition sur le pont roulant de 6 m ; P₁ = 10 000 N à 2 m donne 6 666,7 N et 3 333,3 N ; P₂ = 6 000 N à 4,5 m donne 1 500 N et 4 500 N ; le poids propre, 2 484 N, donne 1 242 N de chaque côté ; total R_A ≈ 9 408,7 N et R_B ≈ 9 075,3 N](img/hyp-superposition.svg)
+
+**Sur le graphe.**
+
+- **Les barres empilées.** Chaque couleur est la part d'un cas de charge dans la réaction.
+- **Les deux totaux.** ≈ 9 408,7 N en $A$ et ≈ 9 075,3 N en $B$.
+- **Interprétation.** On peut calculer chaque palan seul, puis additionner : c'est ce que permet la linéarité du modèle, tant que le matériau reste élastique et les déformations petites.
+
+## Exercice 6 — Le pont roulant de l'atelier
+
+**Difficulté : 4/5**
 
 **Énoncé.** La poutre du pont roulant est un IPE 300 de 6 m de portée (42,2 kg/m). Ses chariots d'extrémité roulent sur deux chemins de roulement. Le palan, avec sa charge, pèse $P = 10\,000$ N et se trouve à 2 m du chemin de gauche.
 
@@ -588,6 +827,118 @@ print(f"R_A = {R_A:.1f} N, R_B = {R_B:.1f} N, somme = {R_A + R_B:.0f} N")
 
 **Décision : la poutre se calcule comme une poutre sur deux appuis, articulée en $A$ et en appui simple en $B$ ; chaque chemin de roulement doit porter au moins 11 242 N, et les zones d'appui et de galets se vérifient à part.**
 
+## Exercice 7 — La potence à tirant du poste de soudage (exercice pivot : modéliser, puis choisir le tirant)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une potence murale porte un palan au-dessus d'un poste de soudage. Sa flèche horizontale, un IPE 120 de 2 m (10,4 kg/m, hauteur 120 mm), est articulée au mur en $A$.
+
+Un tirant rond relie le bout de la flèche, $B$, à un point $C$ du mur situé 1 m au-dessus de $A$ ; il est articulé à ses deux bouts. Le palan et sa charge pèsent $F = 4\,905$ N, accrochés en $B$.
+
+L'atelier a des ronds de Ø 8, 10 et 12 mm, et limite la contrainte de traction du tirant à 160 MPa.
+
+![Exercice 7 : potence murale ; flèche IPE 120 de 2 m articulée au mur en A ; tirant de B à C, 1 m au-dessus de A, articulé à ses deux bouts ; palan F = 4 905 N en B ; ronds de Ø 8, 10 ou 12 mm, contrainte limite 160 MPa](img/hyp-potence-tirant.svg)
+
+**Rappel.** [Trigonométrie dans le triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) : dans le triangle $ABC$ rectangle en $A$, l'angle $\alpha$ en $B$ vérifie $\tan \alpha = AC / AB$, et l'hypoténuse vaut $BC = \sqrt{AB^2 + AC^2}$.
+
+**Rappel.** [Traction et compression](traction-compression.md) : une barre tendue par un effort normal $N$ subit la contrainte $\sigma = N / S$, à comparer à la contrainte admissible.
+
+1. Vérifier que la flèche et le tirant se modélisent comme des poutres. Quel effort transmet un tirant articulé à ses deux bouts et chargé seulement à ses bouts ?
+2. Modéliser la flèche : liaisons, charges, et calculer son poids propre $q$.
+3. Par le PFS de la flèche, calculer la tension $T$ du tirant et les réactions en $A$.
+4. Choisir le diamètre du tirant.
+
+**Solution**
+
+1. **Modèle.** Flèche : $L/h = 2\,000 / 120 \approx 16{,}7$ ; tirant : $BC = \sqrt{2^2 + 1^2} \approx 2{,}236$ m, et $2\,236 / 10 \approx 224$ pour Ø 10 : deux poutres. Le tirant, soumis à deux forces, les transmet le long de $BC$ : il est en traction pure.
+2. **Flèche.** Articulation en $A$ ; en $B$, la tension $T$ dirigée de $B$ vers $C$, et $F$ ; poids propre $q = 10{,}4 \times 9{,}81 \approx 102$ N/m, soit $Q \approx 204$ N au milieu.
+3. **Tension.** $\tan \alpha = 1 / 2$, $\alpha \approx 26{,}57°$, $\sin \alpha \approx 0{,}4472$. Moments en $A$ : $T \sin \alpha \times 2 = 4\,905 \times 2 + 204 \times 1$, d'où $T \approx 11\,196$ N. Réactions : $X_A = T \cos \alpha \approx 10\,014$ N, qui comprime la flèche ; $Y_A = 4\,905 + 204 - T \sin \alpha \approx 102$ N.
+4. **Diamètre.** Il faut $S \geq 11\,196 / 160 \approx 70{,}0$ mm². Ø 8 : 50,3 mm², trop faible ; Ø 10 : 78,5 mm², $\sigma \approx 142{,}6$ MPa. Le Ø 12 conviendrait aussi, mais le Ø 10 suffit.
+
+**Décision : tirant en rond de Ø 10 mm ; tendu à ≈ 11 196 N, il travaille à ≈ 142,6 MPa, sous les 160 MPa admis.**
+
+::: demonstration
+
+**Données.** $AB = 2$ m ; $AC = 1$ m ; $F = 4\,905$ N en $B$ ; flèche IPE 120, 10,4 kg/m, $h = 120$ mm ; $g = 9{,}81$ N/kg ; $\sigma_{\text{adm}} = 160$ MPa.
+
+**On cherche.** La tension $T$ du tirant, les réactions en $A$ et le diamètre du tirant.
+
+**Raisonnement.** Démonstration directe : on vérifie le critère de la poutre, on isole le tirant (deux forces), puis la flèche, à laquelle on applique le principe fondamental de la statique ; on termine par la condition de résistance en traction.
+
+**Étape 1, géométrie.** Dans le triangle $ABC$ rectangle en $A$ :
+
+$$\tan \alpha = \frac{AC}{AB} = \frac{1}{2} \qquad BC = \sqrt{AB^2 + AC^2}$$
+
+:::: calcul Angle et longueur du tirant
+- [3] L'angle est celui dont la tangente vaut 0,5 :
+
+  $$\alpha = \arctan 0{,}5$$
+
+- [4] La calculatrice, réglée en degrés, donne $\alpha \approx 26{,}57°$ ; on en tire $\sin\alpha \approx 0{,}4472$ et $\cos\alpha \approx 0{,}8944$.
+- [4] Pour l'hypoténuse : $2^2 + 1^2 = 5$, puis $\sqrt{5} \approx 2{,}236$ ; les longueurs sont en m.
+- [1] Résultat : $\alpha \approx 26{,}57°$ et
+
+  $$BC \approx 2{,}236 \text{ m}$$
+
+::::
+
+**Étape 2, poids propre.** $q = 10{,}4 \times 9{,}81 \approx 102$ N/m, et $Q = q \times AB \approx 204$ N, au milieu de $AB$.
+
+**Étape 3, moments en A.** Seule la composante verticale de $T$, $T \sin \alpha$, a un moment autour de $A$ ; son bras de levier vaut $AB$ :
+
+$$T \sin\alpha \times AB = F \times AB + Q \times \frac{AB}{2} \qquad T = \frac{F \, AB + Q \, AB / 2}{AB \, \sin\alpha}$$
+
+Ici, $T \approx 10\,014 / 0{,}8944 \approx 11\,196$ N.
+
+**Étape 4, réactions en A.** $X_A = T \cos\alpha \approx 10\,014$ N ; $Y_A = F + Q - T \sin\alpha \approx 4\,905 + 204 - 5\,007 \approx 102$ N.
+
+**Étape 5, diamètre.** La condition $T / S \leq \sigma_{\text{adm}}$ donne $S \geq 70{,}0$ mm², soit $d \geq \sqrt{4 S / \pi} \approx 9{,}44$ mm : le Ø 10 convient, avec $\sigma = 11\,196 / 78{,}5 \approx 142{,}6$ MPa.
+
+**Conclusion.** Le tirant est tendu à ≈ 11 196 N, plus du double de la charge, car il est peu incliné ; la flèche est comprimée par ≈ 10 014 N. Le rond de Ø 10 mm suffit, à ≈ 142,6 MPa.
+
+:::
+
+```python run
+from math import atan2, cos, degrees, hypot, pi, sin
+
+BOOM_LENGTH = 2.0  # m, AB
+TIE_HEIGHT = 1.0  # m, AC
+HOIST_LOAD = 4905  # N
+BOOM_MASS_PER_METRE = 10.4  # kg/m, IPE 120
+BOOM_DEPTH = 0.120  # m
+GRAVITY = 9.81  # N/kg
+ALLOWABLE_STRESS = 160  # MPa
+BAR_DIAMETERS = (8, 10, 12)  # mm
+SLENDER_RATIO = 10
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+angle = atan2(TIE_HEIGHT, BOOM_LENGTH)
+tie_length = hypot(BOOM_LENGTH, TIE_HEIGHT)
+self_weight = BOOM_MASS_PER_METRE * GRAVITY * BOOM_LENGTH
+tension = (HOIST_LOAD * BOOM_LENGTH + self_weight * BOOM_LENGTH / 2) / (BOOM_LENGTH * sin(angle))
+reaction_x = tension * cos(angle)
+reaction_y = HOIST_LOAD + self_weight - tension * sin(angle)
+print(f"L/h flèche = {fr(BOOM_LENGTH / BOOM_DEPTH)} ≥ {SLENDER_RATIO} ; α = {fr(degrees(angle), 2)}°")
+print(f"T = {fr(tension, 0)} N ; X_A = {fr(reaction_x, 0)} N ; Y_A = {fr(reaction_y, 0)} N")
+for diameter in BAR_DIAMETERS:
+    stress = tension / (pi * diameter**2 / 4)
+    verdict = "convient" if stress <= ALLOWABLE_STRESS else "trop faible"
+    print(f"Ø {diameter} mm : σ = {fr(stress)} MPa -> {verdict} ; L/d = {fr(1000 * tie_length / diameter, 0)}")
+```
+
+![Exercice 7 : flèche isolée AB de 2 m ; tension du tirant T ≈ 11 196 N, inclinée de ≈ 26,57° vers C ; charge F = 4 905 N en B et poids propre Q ≈ 204 N au milieu ; réactions en A : X_A ≈ 10 014 N et Y_A ≈ 102 N ; contrainte du tirant de Ø 10 mm ≈ 142,6 MPa](img/hyp-potence-pfs.svg)
+
+**Sur le schéma.**
+
+- **La flèche rouge inclinée.** C'est la tension du tirant, ≈ 11 196 N, dirigée vers $C$.
+- **Les flèches noires.** Ce sont les charges : 4 905 N en $B$ et ≈ 204 N au milieu.
+- **Les flèches vertes.** En $A$, le mur pousse la flèche avec ≈ 10 014 N et la porte avec ≈ 102 N.
+- **Interprétation.** Plus le tirant est couché, plus sa tension grandit : remonter $C$ de 1 m à 2 m diviserait presque la tension par 1,6.
+
 # Ce qu'il faut retenir
 
 - La RDM étudie le solide déformable : elle vérifie la résistance et la rigidité.
@@ -610,12 +961,14 @@ print(f"R_A = {R_A:.1f} N, R_B = {R_B:.1f} N, somme = {R_A + R_B:.0f} N")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Savoir si une pièce est une poutre | $L/h \geq 10$ (entre 5 et 10 : approché) | Exercice 1 |
-| Justifier les petites déformations | $f/L \ll 1$, erreur $e \approx (f/L)^2/2$ | Exercice 2 |
-| Modéliser une charge répartie | $Q = q\,\ell$ au milieu de $\ell$ | Les formules |
-| Modéliser une liaison | appui simple $Y$ ; articulation $X$, $Y$ ; encastrement $X$, $Y$, $M$ | Les formules |
+| Savoir si une pièce est une poutre | $L/h \geq 10$ (entre 5 et 10 : approché) | Exercice 2 |
+| Justifier les petites déformations | $f/L \ll 1$, erreur $e \approx (f/L)^2/2$ | Exercice 3 |
+| Modéliser une charge répartie | $Q = q\,\ell$ au milieu de $\ell$ | Exercice 1 |
+| Modéliser une liaison | appui simple $Y$ ; articulation $X$, $Y$ ; encastrement $X$, $Y$, $M$ | Exercice 4 |
 | Calculer les réactions | PFS : forces, puis moments en un appui | Exemple travaillé |
-| Repérer où le modèle ne vaut pas | zone de Saint-Venant, $d \approx h$ | Exercice 3 |
+| Additionner des cas de charge | superposition : réactions de chaque charge, puis somme | Exercice 5 |
+| Repérer où le modèle ne vaut pas | zone de Saint-Venant, $d \approx h$ | Exercice 6 |
+| Isoler une pièce tenue par un tirant | effort de tirant le long du tirant, puis $\sigma = T/S$ | Exercice 7 |
 
 # Ressources et liens
 
