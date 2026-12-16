@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : vérin vertical sous un plateau de 90 kg ; poids 882,9 N vers le bas ; l&#x27;air, à 5 bar au plus bas, pousse la face pleine du piston vers le haut</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : un vérin vertical sous un plateau</text>
+<rect x="300.0" y="90.0" width="320.0" height="20.0" fill="#1f2937" fill-opacity="0.45" stroke="#1f2937" stroke-width="2"/>
+<rect x="380.0" y="50.0" width="160.0" height="40.0" fill="#ea580c" fill-opacity="0.35" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="76.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">90 kg</text>
+<rect x="447.0" y="110.0" width="26.0" height="120.0" fill="#1f2937" fill-opacity="0.3" stroke="#1f2937" stroke-width="2"/>
+<rect x="400.0" y="230.0" width="120.0" height="160.0" fill="#6b7280" fill-opacity="0.2" stroke="#6b7280" stroke-width="2"/>
+<rect x="406.0" y="230.0" width="108.0" height="22.0" fill="#1f2937" fill-opacity="0.5" stroke="#1f2937" stroke-width="2"/>
+<line x1="420.0" y1="370.0" x2="420.0" y2="258.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="445.0" y1="370.0" x2="445.0" y2="258.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="475.0" y1="370.0" x2="475.0" y2="258.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="500.0" y1="370.0" x2="500.0" y2="258.0" stroke="#2563eb" stroke-width="2" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="330.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">air à 5 bar au plus bas</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="352.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">(6 bar en temps normal)</text>
+<line x1="660.0" y1="70.0" x2="660.0" y2="170.0" stroke="#7c3aed" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="672.0" y="130.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">P = 882,9 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="300.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">Ø d ?</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="420.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">force de sortie exigée : 1,5 × 882,9 ≈ 1324,4 N</text>
+</svg>

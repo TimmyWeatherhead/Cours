@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : technicien de 75 kg debout sur un pied ; poids 735,75 N réparti sur la semelle de 25 000 mm² ; pression ≈ 0,029 MPa, soit ≈ 0,29 bar</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : tout le poids sur une seule semelle</text>
+<rect x="120.0" y="280.0" width="680.0" height="30.0" fill="#6b7280" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="300.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">plancher de la mezzanine</text>
+<rect x="330.0" y="262.0" width="260.0" height="18.0" fill="#ea580c" fill-opacity="0.55" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="252.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">semelle : 25 000 mm²</text>
+<line x1="460.0" y1="80.0" x2="460.0" y2="232.0" stroke="#7c3aed" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="475.0" y="130.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">P = 75 × 9,81 = 735,75 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="340.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">p = 735,75 / 25 000 ≈ 0,029 MPa ≈ 0,29 bar</text>
+</svg>

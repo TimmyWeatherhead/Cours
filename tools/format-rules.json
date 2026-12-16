@@ -1697,7 +1697,7 @@
   },
   "exercise_levels": {
     "$comment": "Demande de Timmy (2026-12-14) : 7 exercices par cours, de difficulté 1 à 5 par rapport à la classe du cours (1 = facile pour la classe, 5 = très difficile et mêlant une à deux notions d'autres cours, avec un rappel et un lien vers l'autre cours). Chaque exercice de la section « section » a, juste sous son titre, la ligne « marker » ; difficultés de « lowest » à « highest », jamais en baisse, chacune au moins une fois ; un exercice de difficulté « mixed_from » ou plus a un paragraphe « recall_marker » et un lien vers un autre cours du dépôt (.md). Contrôlé dans les cours de « folders » (chapitre ou fichier) : un cours y entre quand ses exercices sont repris. Codes : exercice-nombre, exercice-difficulte, exercice-progression, exercice-rappel.",
-    "folders": ["mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs", "mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-6-graphes-reseaux", "mathematiques/fil-7-dimensionnel", "physique/fil-1-forces-equilibre", "physique/fil-2-mouvement", "physique/fil-3-energie-puissance"],
+    "folders": ["mathematiques/fil-1-linearite", "mathematiques/fil-2-geometrie-vecteurs", "mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-6-graphes-reseaux", "mathematiques/fil-7-dimensionnel", "physique/fil-1-forces-equilibre", "physique/fil-2-mouvement", "physique/fil-3-energie-puissance", "physique/fil-4-matiere-contrainte"],
     "section": "Exercices corrigés",
     "title": "^## Exercice (\\d+) — \\S",
     "count": 7,

@@ -278,7 +278,71 @@ La tige s'allonge d'environ 0,22 mm et revient à sa longueur quand on la relâc
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le ressort d'un éjecteur
+## Exercice 1 — Le ressort d'une pédale
+
+**Difficulté : 1/5**
+
+**Énoncé.** Le ressort de rappel d'une pédale de presse a une raideur $k = 1{,}5$ N/mm.
+
+1. Quelle force faut-il pour l'allonger de 30 mm ?
+2. De combien s'allonge-t-il sous une force de 60 N ?
+3. Que devient la force si l'on double l'allongement ?
+
+**Solution**
+
+1. **Force.** $F = k \times \Delta L = 1{,}5 \times 30 = 45$ N.
+2. **Allongement.** $\Delta L = F / k = 60 / 1{,}5 = 40$ mm.
+3. **Double allongement.** La force double : la loi de Hooke est une relation de proportionnalité.
+
+::: demonstration
+
+**Données.** $k = 1{,}5$ N/mm ; $\Delta L_1 = 30$ mm ; $F_2 = 60$ N.
+
+**On cherche.** La force $F_1$, l'allongement $\Delta L_2$ et l'effet d'un allongement doublé.
+
+**Raisonnement.** Démonstration directe : on applique la loi de Hooke $F = k \times \Delta L$, puis on l'inverse.
+
+**Étape 1, force.**
+
+$$F_1 = k \times \Delta L_1 = 1{,}5 \times 30 = 45 \text{ N}$$
+
+**Étape 2, allongement.** On divise les deux membres par $k$ :
+
+$$\Delta L_2 = \frac{F_2}{k} = \frac{60}{1{,}5} = 40 \text{ mm}$$
+
+**Étape 3, proportionnalité.** $F = k \times \Delta L$ est une fonction linéaire de $\Delta L$ : pour $2 \, \Delta L$, la force vaut $k \times 2 \, \Delta L = 2 \, F$.
+
+**Conclusion.** Il faut 45 N pour 30 mm ; 60 N allongent le ressort de 40 mm ; doubler l'allongement double la force.
+
+:::
+
+```python run
+STIFFNESS_N_PER_MM = 1.5
+STRETCH_MM = 30
+LOAD_N = 60
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+force = STIFFNESS_N_PER_MM * STRETCH_MM
+print(f"force pour {STRETCH_MM} mm : {fr(force)} N")
+print(f"allongement sous {LOAD_N} N : {fr(LOAD_N / STIFFNESS_N_PER_MM)} mm")
+print(f"force pour {2 * STRETCH_MM} mm : {fr(STIFFNESS_N_PER_MM * 2 * STRETCH_MM)} N")
+```
+
+![Exercice 1 : droite de Hooke d'un ressort de raideur 1,5 N/mm ; 30 mm pour 45 N, 40 mm pour 60 N, 60 mm pour 90 N](img/hk-pedale.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** Elle passe par l'origine : la force est proportionnelle à l'allongement, de pente 1,5 N/mm.
+- **Les trois points.** 45 N à 30 mm, 60 N à 40 mm, 90 N à 60 mm.
+- **Interprétation.** Lire la droite dans un sens donne la force, dans l'autre l'allongement.
+
+## Exercice 2 — Le ressort d'un éjecteur
+
+**Difficulté : 2/5**
 
 Pour étalonner le ressort d'un éjecteur de pièces, on le suspend et on y accroche une masse de 2 kg : il s'allonge de 40 mm. On prend $g = 9{,}81$ N/kg.
 
@@ -364,7 +428,9 @@ print(f"allongement avec {m2} kg : {elongation_2:.1f} mm")
 - **Les deux points bleus.** Ce sont les deux mesures : 19,62 N pour 40 mm, 29,43 N pour 60 mm.
 - **Interprétation.** La pente de la droite est la raideur $k$. Un ressort plus raide aurait une droite plus pentue.
 
-## Exercice 2 — Acier ou aluminium
+## Exercice 3 — Acier ou aluminium
+
+**Difficulté : 3/5**
 
 Une tige de section 50 mm² et de longueur 200 mm est tirée par une force de 5 kN. On la fabrique en acier ($E = 210\,000$ MPa), puis en aluminium ($E = 70\,000$ MPa). Les deux matériaux restent dans leur zone élastique.
 
@@ -445,7 +511,161 @@ for material, E in young_moduli.items():
 - **Les deux points.** Elle coupe la droite raide de l'acier à $\varepsilon \approx 4{,}76 \times 10^{-4}$, et la droite de l'aluminium à $\varepsilon \approx 1{,}43 \times 10^{-3}$.
 - **Interprétation.** À contrainte égale, le matériau le moins raide se déforme le plus. Pour une pièce de précision, on regarde la raideur autant que la résistance.
 
-## Exercice 3 — Le tirant de la potence (exercice pivot : dimensionner une tige tendue)
+## Exercice 4 — Dépouiller un essai de traction
+
+**Difficulté : 3/5**
+
+**Énoncé.** On tire une éprouvette d'acier de diamètre 10 mm, avec une longueur de mesure $L_0 = 50$ mm. Sous 15 kN, l'extensomètre mesure un allongement de 0,0455 mm. La courbe montre la limite élastique à 18,5 kN et la force maximale à 28,3 kN.
+
+1. Calculer la section initiale $S_0$.
+2. Calculer la contrainte et la déformation sous 15 kN, puis le module d'Young $E$.
+3. Calculer $R_e$ et $R_m$.
+4. Quel acier de la fiche du cours reconnaît-on ?
+
+**Solution**
+
+1. **Section.** $S_0 = \pi \times 5^2 \approx 78{,}54$ mm².
+2. **Module.** $\sigma = 15\,000 / 78{,}54 \approx 191$ MPa ; $\varepsilon = 0{,}0455 / 50 = 9{,}1 \times 10^{-4}$ ; $E = \sigma / \varepsilon \approx 209\,900$ MPa.
+3. **Limites.** $R_e = 18\,500 / 78{,}54 \approx 235{,}5$ MPa ; $R_m = 28\,300 / 78{,}54 \approx 360{,}3$ MPa.
+4. **Matériau.** $E$ proche de 210 000 MPa, $R_e$ proche de 235 MPa et $R_m$ de 360 MPa : c'est un acier S235.
+
+::: demonstration
+
+**Données.** $d = 10$ mm ; $L_0 = 50$ mm ; $F = 15$ kN donne $\Delta L = 0{,}0455$ mm ; $F_e = 18{,}5$ kN ; $F_m = 28{,}3$ kN.
+
+**On cherche.** Le module d'Young, la limite élastique et la résistance à la traction.
+
+**Raisonnement.** Démonstration directe : on ramène les forces à des contraintes, $\sigma = F / S_0$, et l'allongement à une déformation, $\varepsilon = \Delta L / L_0$ ; dans la zone élastique, $E = \sigma / \varepsilon$.
+
+**Étape 1, section.**
+
+$$S_0 = \pi \times 5^2 \approx 78{,}54 \text{ mm}^2$$
+
+**Étape 2, point élastique.** Sous 15 000 N :
+
+$$\sigma = \frac{15\,000}{78{,}54} \approx 191{,}0 \text{ MPa} \qquad \varepsilon = \frac{0{,}0455}{50} = 9{,}1 \times 10^{-4}$$
+
+Ce point est sous la limite élastique : la loi de Hooke s'applique.
+
+$$E = \frac{\sigma}{\varepsilon} = \frac{191{,}0}{9{,}1 \times 10^{-4}} \approx 209\,900 \text{ MPa}$$
+
+**Étape 3, limites.** On divise chaque force caractéristique par la section initiale :
+
+$$R_e = \frac{18\,500}{78{,}54} \approx 235{,}5 \text{ MPa} \qquad R_m = \frac{28\,300}{78{,}54} \approx 360{,}3 \text{ MPa}$$
+
+**Conclusion.** L'éprouvette a $E \approx 210\,000$ MPa, $R_e \approx 235$ MPa et $R_m \approx 360$ MPa : les valeurs d'un acier S235.
+
+:::
+
+```python run
+from math import pi
+
+DIAMETER_MM = 10
+GAUGE_LENGTH_MM = 50
+ELASTIC_FORCE_N = 15_000
+ELASTIC_STRETCH_MM = 0.0455
+YIELD_FORCE_N = 18_500
+MAX_FORCE_N = 28_300
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+area = pi * (DIAMETER_MM / 2) ** 2
+stress = ELASTIC_FORCE_N / area
+strain = ELASTIC_STRETCH_MM / GAUGE_LENGTH_MM
+print(f"section : {fr(area, 2)} mm²")
+print(f"contrainte : {fr(stress)} MPa ; déformation : {fr(strain * 1e4, 2)} × 10⁻⁴")
+print(f"module d'Young : {fr(round(stress / strain, -2), 0)} MPa (arrondi à la centaine)")
+print(f"Re : {fr(YIELD_FORCE_N / area)} MPa ; Rm : {fr(MAX_FORCE_N / area)} MPa")
+```
+
+![Exercice 4 : début de la courbe de traction d'une éprouvette de 78,54 mm² ; point mesuré à 191 MPa pour ε = 9,1 × 10⁻⁴, d'où E ≈ 209 900 MPa ; Re ≈ 235,5 MPa ; Rm ≈ 360,3 MPa](img/hk-depouillement.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** C'est la zone élastique ; le point mesuré donne sa pente, $E$.
+- **Les deux lignes.** $R_e$ marque la fin de la droite, $R_m$ le sommet de la courbe.
+- **Interprétation.** Trois lectures de la machine d'essai suffisent à identifier l'acier, à condition de tout ramener à la section et à la longueur initiales.
+
+## Exercice 5 — Deux ressorts en série ou côte à côte
+
+**Difficulté : 4/5**
+
+**Énoncé.** On dispose de deux ressorts de raideurs $k_1 = 2$ N/mm et $k_2 = 3$ N/mm, de masses négligeables. On tire avec une force de 30 N.
+
+1. **En série.** Les ressorts sont accrochés bout à bout et l'on tire sur le bout libre. Chaque ressort transmet la même force de 30 N. Calculer l'allongement de chacun, l'allongement total et la raideur équivalente.
+2. **Côte à côte.** Les ressorts sont accrochés à une même barre rigide, qui reste horizontale : ils ont le même allongement et les forces s'additionnent. Calculer l'allongement commun, la force portée par chacun et la raideur équivalente.
+3. Montrer qu'en série $1 / k = 1 / k_1 + 1 / k_2$ et que côte à côte $k = k_1 + k_2$.
+
+**Solution**
+
+1. **Série.** $\Delta L_1 = 30 / 2 = 15$ mm, $\Delta L_2 = 30 / 3 = 10$ mm, total 25 mm ; $k = 30 / 25 = 1{,}2$ N/mm.
+2. **Côte à côte.** $(2 + 3) \times \Delta L = 30$, donc $\Delta L = 6$ mm ; forces $2 \times 6 = 12$ N et $3 \times 6 = 18$ N ; $k = 30 / 6 = 5$ N/mm.
+3. **Formules.** En série, les allongements s'ajoutent ; côte à côte, ce sont les forces.
+
+::: demonstration
+
+**Données.** $k_1 = 2$ N/mm ; $k_2 = 3$ N/mm ; $F = 30$ N.
+
+**On cherche.** Les allongements et la raideur équivalente des deux montages, puis les formules générales.
+
+**Raisonnement.** Démonstration directe : on applique la loi de Hooke à chaque ressort, puis on additionne ce qui s'additionne, les allongements en série, les forces côte à côte.
+
+**Étape 1, en série.** Chaque ressort porte $F$ :
+
+$$\Delta L_1 = \frac{F}{k_1} = \frac{30}{2} = 15 \text{ mm} \qquad \Delta L_2 = \frac{F}{k_2} = \frac{30}{3} = 10 \text{ mm}$$
+
+L'allongement total vaut 25 mm, d'où $k = 30 / 25 = 1{,}2$ N/mm.
+
+**Étape 2, côte à côte.** Les deux ressorts ont le même allongement $\Delta L$ et leurs forces s'additionnent :
+
+$$k_1 \, \Delta L + k_2 \, \Delta L = F \quad \text{donc} \quad \Delta L = \frac{30}{2 + 3} = 6 \text{ mm}$$
+
+Le premier porte $2 \times 6 = 12$ N, le second $3 \times 6 = 18$ N, et $k = 30 / 6 = 5$ N/mm.
+
+**Étape 3, formules.** En série, $\Delta L = F / k_1 + F / k_2$ ; on divise par $F$ :
+
+$$\frac{\Delta L}{F} = \frac{1}{k} = \frac{1}{k_1} + \frac{1}{k_2}$$
+
+Côte à côte, $F = (k_1 + k_2) \, \Delta L$, donc $k = k_1 + k_2$. Contrôle : $1 / 2 + 1 / 3 = 5 / 6$ et $6 / 5 = 1{,}2$ ✓.
+
+**Conclusion.** En série, le montage est plus souple que chaque ressort, 1,2 N/mm ; côte à côte, il est plus raide, 5 N/mm.
+
+:::
+
+```python run
+STIFFNESS_1 = 2.0     # N/mm
+STIFFNESS_2 = 3.0     # N/mm
+FORCE_N = 30
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+stretch_1 = FORCE_N / STIFFNESS_1
+stretch_2 = FORCE_N / STIFFNESS_2
+series_total = stretch_1 + stretch_2
+print(f"série : {fr(stretch_1)} mm + {fr(stretch_2)} mm = {fr(series_total)} mm ; k = {fr(FORCE_N / series_total, 2)} N/mm")
+print(f"contrôle : 1 / (1/k1 + 1/k2) = {fr(1 / (1 / STIFFNESS_1 + 1 / STIFFNESS_2), 2)} N/mm")
+common = FORCE_N / (STIFFNESS_1 + STIFFNESS_2)
+print(f"côte à côte : {fr(common)} mm ; forces {fr(STIFFNESS_1 * common)} N et {fr(STIFFNESS_2 * common)} N ; "
+      f"k = {fr(FORCE_N / common)} N/mm")
+```
+
+![Exercice 5 : droites de Hooke de quatre montages ; côte à côte 5 N/mm (6 mm pour 30 N), k₂ = 3 N/mm (10 mm), k₁ = 2 N/mm (15 mm), en série 1,2 N/mm (25 mm)](img/hk-association.svg)
+
+**Sur le graphe.**
+
+- **Les deux droites du milieu.** Ce sont les ressorts seuls, 2 N/mm et 3 N/mm.
+- **La droite la plus raide.** Le montage côte à côte atteint 30 N après 6 mm seulement.
+- **Interprétation.** La droite la plus couchée, celle du montage en série, s'allonge de 25 mm : on monte des ressorts en série pour assouplir, côte à côte pour raidir.
+
+## Exercice 6 — Le tirant de la potence
+
+**Difficulté : 4/5**
 
 Le bras d'une potence d'atelier est tenu par un tirant en acier S235 ($R_e = 235$ MPa, $E = 210\,000$ MPa), de longueur 1 200 mm. Quand le palan soulève sa charge maximale, le tirant est tendu par une force de 10 kN.
 
@@ -569,6 +789,100 @@ print(f"diamètre minimal : {d_min:.1f} mm")
 - **La barre verte.** Le tirant de 12 mm, à ≈ 88,4 MPa, passe sous la ligne violette : c'est lui qu'on monte.
 - **Interprétation.** On ne dimensionne pas une pièce au ras de sa limite élastique : on garde une réserve, ici un facteur 2 au moins.
 
+## Exercice 7 — Les deux tirants d'une charge suspendue (exercice pivot : l'angle change tout)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un bac de 500 kg est suspendu à une poutre par deux tirants en acier S235 ($R_e = 235$ MPa, $E = 210\,000$ MPa), de longueur 800 mm, symétriques. Chaque tirant fait un angle $\alpha$ avec la verticale. Le bureau d'études hésite entre $\alpha = 30°$ et $\alpha = 60°$, qui demande moins de hauteur. Il impose $\sigma \leq R_e / 3$. Ronds disponibles : 8, 10 et 12 mm de diamètre. On prend $g = 9{,}81$ N/kg.
+
+![Exercice 7 : bac de 500 kg suspendu par deux tirants symétriques faisant l'angle α avec la verticale ; chaque tirant tire avec la tension T ; poids P = 4905 N](img/hk-tirants.svg)
+
+**Rappel.** [Dans un triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md), le cosinus d'un angle aigu est le côté adjacent divisé par l'hypoténuse : la composante verticale d'une tension $T$ inclinée de $\alpha$ sur la verticale vaut $T \cos \alpha$.
+
+**Rappel.** [La somme de vecteurs](../../mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md) se calcule coordonnée par coordonnée : le bac est en équilibre quand la somme des vecteurs forces est le vecteur nul.
+
+1. Écrire l'équilibre vertical du bac et montrer que $T = P / (2 \cos \alpha)$. Calculer $T$ pour les deux angles.
+2. Calculer la contrainte admissible, puis le diamètre minimal pour chaque angle.
+3. Choisir le rond pour chaque angle, puis calculer sa contrainte et son allongement.
+4. Conclure.
+
+**Solution**
+
+1. **Tension.** $2 \, T \cos \alpha = P = 4\,905$ N. À 30°, $T \approx 2\,832$ N ; à 60°, $T = 4\,905$ N.
+2. **Diamètre minimal.** $\sigma_{\text{adm}} = 235 / 3 \approx 78{,}3$ MPa. À 30°, $S \geq 36{,}2$ mm² et $d \geq 6{,}8$ mm ; à 60°, $S \geq 62{,}6$ mm² et $d \geq 8{,}9$ mm.
+3. **Choix.** À 30°, rond de 8 mm : $\sigma \approx 56{,}3$ MPa, $\Delta L \approx 0{,}21$ mm. À 60°, rond de 10 mm : $\sigma \approx 62{,}5$ MPa, $\Delta L \approx 0{,}24$ mm.
+4. **Conclusion.** Passer de 30° à 60° multiplie la tension par $\cos 30° / \cos 60° \approx 1{,}73$ et impose le diamètre supérieur.
+
+**Décision : monter les tirants à 30° en rond de 8 mm ; si la hauteur manque et qu'il faut 60°, passer en rond de 10 mm.**
+
+::: demonstration
+
+**Données.** $m = 500$ kg ; $g = 9{,}81$ N/kg ; deux tirants symétriques inclinés de $\alpha$ sur la verticale ; $L_0 = 800$ mm ; $R_e = 235$ MPa ; $E = 210\,000$ MPa ; $\sigma \leq R_e / 3$ ; ronds de 8, 10 et 12 mm.
+
+**On cherche.** La tension de chaque tirant, puis le plus petit rond qui respecte la contrainte admissible, pour chaque angle.
+
+**Raisonnement.** Démonstration directe : l'équilibre du bac donne la tension ; on en déduit la section minimale, puis le diamètre ; la loi de Hooke donne l'allongement.
+
+**Étape 1, équilibre.** Le bac reçoit son poids $P = 500 \times 9{,}81 = 4\,905$ N et les deux tensions. Les composantes horizontales, opposées, se compensent ; les composantes verticales, $T \cos \alpha$ chacune, compensent le poids :
+
+$$2 \, T \cos \alpha = P \quad \text{donc} \quad T = \frac{P}{2 \cos \alpha}$$
+
+À 30°, $T = 4\,905 / (2 \times 0{,}866) \approx 2\,832$ N. À 60°, $\cos 60° = 0{,}5$ et $T = 4\,905$ N.
+
+**Étape 2, diamètre minimal.** $\sigma_{\text{adm}} = 235 / 3 \approx 78{,}33$ MPa :
+
+$$S_{30} \geq \frac{2\,832}{78{,}33} \approx 36{,}2 \text{ mm}^2 \qquad S_{60} \geq \frac{4\,905}{78{,}33} \approx 62{,}6 \text{ mm}^2$$
+
+Avec $d = \sqrt{4 \, S / \pi}$, on trouve $d \geq 6{,}8$ mm à 30° et $d \geq 8{,}9$ mm à 60°.
+
+**Étape 3, ronds choisis.** À 30°, le rond de 8 mm a $S \approx 50{,}27$ mm² :
+
+$$\sigma = \frac{2\,832}{50{,}27} \approx 56{,}3 \text{ MPa} \qquad \Delta L = \frac{56{,}3}{210\,000} \times 800 \approx 0{,}21 \text{ mm}$$
+
+À 60°, le rond de 8 mm donnerait 97,6 MPa, trop ; le rond de 10 mm a $S \approx 78{,}54$ mm², d'où $\sigma \approx 62{,}5$ MPa et $\Delta L \approx 0{,}24$ mm.
+
+**Conclusion.** L'angle des tirants pèse plus lourd que la charge elle-même : à 60°, chaque tirant porte autant que tout le bac.
+
+:::
+
+```python run
+from math import cos, pi, radians, sqrt
+
+LOAD_KG = 500
+GRAVITY = 9.81              # N/kg
+LENGTH_MM = 800
+YIELD_MPA = 235
+YOUNG_MPA = 210_000
+SAFETY_FACTOR = 3
+ANGLES_DEG = (30, 60)
+DIAMETERS_MM = (8, 10, 12)
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+weight = LOAD_KG * GRAVITY
+allowed = YIELD_MPA / SAFETY_FACTOR
+print(f"poids : {fr(weight, 0)} N ; contrainte admissible : {fr(allowed, 2)} MPa")
+for angle in ANGLES_DEG:
+    tension = weight / (2 * cos(radians(angle)))
+    minimum = sqrt(4 * tension / allowed / pi)
+    chosen = min(d for d in DIAMETERS_MM if d >= minimum)
+    stress = tension / (pi * chosen ** 2 / 4)
+    stretch = stress / YOUNG_MPA * LENGTH_MM
+    print(f"{angle}° : T = {fr(tension, 0)} N ; d min = {fr(minimum)} mm ; rond de {chosen} mm : "
+          f"σ = {fr(stress)} MPa, ΔL = {fr(stretch, 2)} mm")
+```
+
+![Exercice 7 : tension d'un tirant en fonction de l'angle α avec la verticale, T = 4905 / (2 cos α) ; ≈ 2832 N à 30°, 4905 N à 60° ; seuils de 3937 N pour un rond de 8 mm et 6152 N pour un rond de 10 mm à σ = 78,3 MPa](img/hk-tirants-graphe.svg)
+
+**Sur le graphe.**
+
+- **La courbe bleue.** La tension grandit de plus en plus vite quand les tirants se couchent.
+- **Les deux droites.** Un rond de 8 mm supporte 3 937 N à 78,3 MPa, un rond de 10 mm 6 152 N.
+- **Interprétation.** Au-delà d'environ 51°, le rond de 8 mm ne suffit plus : à 60°, il faut le rond de 10 mm.
+
 # Ce qu'il faut retenir
 
 - Loi de Hooke : l'allongement d'un ressort est proportionnel à la force.
@@ -585,13 +899,17 @@ print(f"diamètre minimal : {d_min:.1f} mm")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Trouver la raideur d'un ressort | $k = F / \Delta L$ | Exercice 1 |
+| Utiliser la loi de Hooke d'un ressort | $F = k \times \Delta L$ | Exercice 1 |
+| Trouver la raideur d'un ressort | $k = F / \Delta L$ | Exercice 2 |
+| Associer deux ressorts | série : $1 / k = 1 / k_1 + 1 / k_2$ ; côte à côte : $k = k_1 + k_2$ | Exercice 5 |
 | Calculer une contrainte | $\sigma = F / S$, en N et mm², résultat en MPa | Les formules |
 | Vérifier la zone élastique | comparer $\sigma$ à $R_e$ | Exemple travaillé |
 | Calculer une déformation | $\varepsilon = \sigma / E$, avec $E$ en MPa | Exemple travaillé |
-| Calculer un allongement | $\Delta L = \varepsilon \times L_0$ | Exercice 2 |
-| Comparer deux matériaux | rapport des modules d'Young | Exercice 2 |
-| Choisir un diamètre | $S \ge F / \sigma_{\text{admise}}$, puis $d = \sqrt{4 \times S / \pi}$ | Exercice 3 |
+| Dépouiller un essai de traction | $E = \sigma / \varepsilon$ ; $R_e = F_e / S_0$ ; $R_m = F_m / S_0$ | Exercice 4 |
+| Calculer un allongement | $\Delta L = \varepsilon \times L_0$ | Exercice 3 |
+| Comparer deux matériaux | rapport des modules d'Young | Exercice 3 |
+| Choisir un diamètre | $S \ge F / \sigma_{\text{admise}}$, puis $d = \sqrt{4 \times S / \pi}$ | Exercices 6 et 7 |
+| Tirant incliné | $T = P / (2 \cos \alpha)$ pour deux tirants symétriques | Exercice 7 |
 
 # Ressources et liens
 

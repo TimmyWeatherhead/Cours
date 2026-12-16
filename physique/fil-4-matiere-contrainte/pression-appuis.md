@@ -176,7 +176,72 @@ $$p_2 = \frac{196{,}2}{5\,000} \approx 0{,}039 \text{ MPa}$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Une pièce sur quatre tampons
+## Exercice 1 — Debout sur une seule chaussure de sécurité
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un technicien de 75 kg se tient un instant sur un seul pied, sur le plancher d'une mezzanine. La semelle de sa chaussure de sécurité touche le plancher sur une surface de 25 000 mm². On prend $g = 9{,}81$ N/kg.
+
+1. Calculer la force pressante, c'est-à-dire le poids du technicien.
+2. Calculer la pression exercée sur le plancher, en MPa.
+3. Convertir cette pression en bar.
+
+**Solution**
+
+1. **Poids.** $P = 75 \times 9{,}81 = 735{,}75$ N.
+2. **Pression.** $p = 735{,}75 / 25\,000 \approx 0{,}029$ MPa.
+3. **En bar.** 1 MPa = 10 bar, donc $p \approx 0{,}29$ bar.
+
+::: demonstration
+
+**Données.** $m = 75$ kg ; $g = 9{,}81$ N/kg ; $S = 25\,000$ mm².
+
+**On cherche.** La force pressante $F$ et la pression $p$, en MPa puis en bar.
+
+**Raisonnement.** Démonstration directe : la force pressante est le poids ; on applique $p = F / S$ avec la force en newtons et la surface en mm², ce qui donne des MPa.
+
+**Étape 1, force pressante.** Le technicien est immobile : le plancher porte tout son poids.
+
+$$F = P = m \times g = 75 \times 9{,}81 = 735{,}75 \text{ N}$$
+
+**Étape 2, pression.**
+
+$$p = \frac{F}{S} = \frac{735{,}75}{25\,000} \approx 0{,}029 \text{ MPa}$$
+
+**Étape 3, conversion.** Comme 1 MPa = 10 bar, on multiplie par 10 : $p \approx 0{,}29$ bar.
+
+**Conclusion.** Debout sur un pied, le technicien exerce sur le plancher une pression d'environ 0,029 MPa, soit 0,29 bar.
+
+:::
+
+```python run
+MASS_KG = 75
+GRAVITY = 9.81            # N/kg
+SOLE_AREA_MM2 = 25_000
+BAR_PER_MPA = 10
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+force = MASS_KG * GRAVITY
+pressure = force / SOLE_AREA_MM2
+print(f"force pressante : {fr(force, 2)} N")
+print(f"pression : {fr(pressure)} MPa, soit {fr(pressure * BAR_PER_MPA, 2)} bar")
+```
+
+![Exercice 1 : technicien de 75 kg debout sur un pied ; poids 735,75 N réparti sur la semelle de 25 000 mm² ; pression ≈ 0,029 MPa, soit ≈ 0,29 bar](img/prs-semelle.svg)
+
+**Sur le schéma.**
+
+- **La flèche violette.** Elle représente le poids, 735,75 N, qui appuie sur le plancher.
+- **La bande orange.** C'est la surface de la semelle, 25 000 mm², sur laquelle le poids se répartit.
+- **Interprétation.** Une grande semelle répartit le poids : la pression reste faible, environ 0,29 bar.
+
+## Exercice 2 — Une pièce sur quatre tampons
+
+**Difficulté : 2/5**
 
 Une pièce de 12 kg repose sur 4 tampons en caoutchouc identiques, de diamètre 20 mm. Le poids se répartit également sur les 4 tampons. On prend $g = 9{,}81$ N/kg.
 
@@ -268,7 +333,9 @@ print(f"pression : {pression:.3f} MPa, soit {pression * 10:.2f} bar")
 - **Les quatre flèches orange.** Ce sont les actions des tampons sur la pièce : 29,43 N chacune, et leur somme compense le poids.
 - **Interprétation.** Chaque tampon ne porte que le quart du poids : multiplier les appuis, c'est diviser la force sur chacun.
 
-## Exercice 2 — Les pieds d'un banc en bois
+## Exercice 3 — Les pieds d'un banc en bois
+
+**Difficulté : 3/5**
 
 On veut poser une machine de 800 N sur un banc en bois. Le bois du plateau supporte au plus 0,5 MPa sans être marqué. La machine repose sur 4 pieds carrés identiques.
 
@@ -353,7 +420,174 @@ for cote in (20, 25):
 - **Le point vert.** Il correspond aux pieds de 25 mm × 25 mm : 2 500 mm² et 0,32 MPa, dans la zone sûre.
 - **Interprétation.** À droite de 1 600 mm², la courbe passe sous la ligne rouge : toute surface plus grande protège le bois.
 
-## Exercice 3 — Le bridage d'une pièce (exercice pivot : pression de contact d'une bride)
+## Exercice 4 — Une plaque sous le pied d'une machine
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une machine de 4 000 N repose sur 4 pieds ronds de diamètre 30 mm ; son poids se répartit également. Le revêtement en résine du sol de l'atelier supporte au plus 0,5 MPa.
+
+1. Calculer la force sur un pied et la surface d'un pied.
+2. Calculer la pression sous un pied. Le revêtement est-il abîmé ?
+3. On glisse sous chaque pied une plaque carrée en acier. Quelle aire minimale doit-elle avoir ? Quel côté minimal ?
+4. On choisit des plaques de 50 mm × 50 mm. Calculer la nouvelle pression sur la résine.
+
+**Solution**
+
+1. **Un pied.** $F = 4\,000 \div 4 = 1\,000$ N ; $S = \pi \times 15^2 \approx 706{,}9$ mm².
+2. **Pression.** $p = 1\,000 / 706{,}9 \approx 1{,}41$ MPa : c'est plus que 0,5 MPa, la résine est marquée.
+3. **Plaque.** $S = 1\,000 / 0{,}5 = 2\,000$ mm² ; le côté doit dépasser $\sqrt{2\,000} \approx 44{,}7$ mm.
+4. **Avec 50 mm.** $S = 2\,500$ mm² et $p = 1\,000 / 2\,500 = 0{,}4$ MPa, sous la limite.
+
+::: demonstration
+
+**Données.** Poids $P = 4\,000$ N sur 4 pieds ; diamètre d'un pied 30 mm ; limite du revêtement $p_{\max} = 0{,}5$ MPa.
+
+**On cherche.** La pression sous un pied nu, puis la plaque qui ramène la pression sous la limite.
+
+**Raisonnement.** Démonstration directe : on calcule la pression avec $p = F / S$, puis on isole la surface, $S = F / p$, pour trouver la plaque.
+
+**Étape 1, force et surface.** Chaque pied porte le quart du poids, soit 1 000 N. Le contact est un disque de rayon 15 mm :
+
+$$S = \pi \times 15^2 \approx 706{,}9 \text{ mm}^2$$
+
+**Étape 2, pression sous un pied nu.**
+
+$$p = \frac{F}{S} = \frac{1\,000}{706{,}9} \approx 1{,}41 \text{ MPa}$$
+
+C'est près de 3 fois la limite de 0,5 MPa.
+
+**Étape 3, aire minimale.** On isole $S$ :
+
+$$S_{\min} = \frac{F}{p_{\max}} = \frac{1\,000}{0{,}5} = 2\,000 \text{ mm}^2$$
+
+L'aire d'un carré de côté $c$ vaut $c^2$ : il faut $c^2 \geq 2\,000$, donc $c \geq \sqrt{2\,000} \approx 44{,}7$ mm.
+
+**Étape 4, plaque de 50 mm.** $S = 50 \times 50 = 2\,500$ mm² :
+
+$$p = \frac{1\,000}{2\,500} = 0{,}4 \text{ MPa}$$
+
+**Conclusion.** Sans plaque, la pression atteint 1,41 MPa et marque la résine ; une plaque de 50 mm × 50 mm la ramène à 0,4 MPa.
+
+:::
+
+```python run
+from math import pi, sqrt
+
+MACHINE_WEIGHT_N = 4000
+FEET = 4
+FOOT_DIAMETER_MM = 30
+FLOOR_LIMIT_MPA = 0.5
+PLATE_SIDE_MM = 50
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+force = MACHINE_WEIGHT_N / FEET
+foot_area = pi * (FOOT_DIAMETER_MM / 2) ** 2
+print(f"force sur un pied : {fr(force, 0)} N ; surface : {fr(foot_area, 1)} mm²")
+print(f"pression sous un pied nu : {fr(force / foot_area)} MPa")
+minimum_area = force / FLOOR_LIMIT_MPA
+print(f"aire minimale : {fr(minimum_area, 0)} mm² ; côté minimal : {fr(sqrt(minimum_area), 1)} mm")
+print(f"avec une plaque de {PLATE_SIDE_MM} mm : {fr(force / PLATE_SIDE_MM ** 2)} MPa")
+```
+
+![Exercice 4 : pied de machine de diamètre 30 mm chargé de 1000 N ; pression ≈ 1,41 MPa sur la résine sans plaque ; avec une plaque de 50 mm × 50 mm, 2500 mm², la pression tombe à 0,4 MPa, sous la limite de 0,5 MPa](img/prs-plaque.svg)
+
+**Sur le schéma.**
+
+- **À gauche.** Le pied nu concentre 1 000 N sur 706,9 mm² : 1,41 MPa.
+- **À droite.** La plaque étale la même force sur 2 500 mm² : 0,4 MPa.
+- **Interprétation.** La force n'a pas changé ; seule la surface a grandi, et la pression a été divisée par environ 3,5.
+
+## Exercice 5 — Le patin d'un vérin de bridage
+
+**Difficulté : 4/5**
+
+**Énoncé.** Sur un montage, un vérin pneumatique bride une pièce en aluminium. L'air comprimé, à 6 bar, pousse un piston de diamètre 50 mm. La tige du vérin appuie sur la pièce par un patin carré. L'aluminium ne doit pas subir plus de 5 MPa.
+
+1. Convertir 6 bar en MPa, puis calculer la surface du piston.
+2. Calculer la force pressante que l'air exerce sur le piston. On admet que la tige transmet toute cette force au patin.
+3. Avec un patin de 15 mm × 15 mm, la pièce est-elle marquée ?
+4. Quelle aire minimale le patin doit-il avoir ? Un patin de 20 mm × 20 mm convient-il ?
+
+**Solution**
+
+1. **Conversion.** 1 MPa = 10 bar, donc 6 bar = 0,6 MPa ; $S = \pi \times 25^2 \approx 1\,963{,}5$ mm².
+2. **Force.** $F = 0{,}6 \times 1\,963{,}5 \approx 1\,178$ N.
+3. **Patin de 15 mm.** $p = 1\,178 / 225 \approx 5{,}24$ MPa : plus de 5 MPa, la pièce est marquée.
+4. **Aire minimale.** $S = 1\,178 / 5 \approx 235{,}6$ mm². Le patin de 20 mm offre 400 mm² : $p \approx 2{,}95$ MPa, il convient.
+
+::: demonstration
+
+**Données.** Pression de l'air 6 bar ; piston de diamètre 50 mm ; patin carré de 15 mm puis de 20 mm de côté ; limite de l'aluminium 5 MPa.
+
+**On cherche.** La force du vérin et la pression sous chaque patin.
+
+**Raisonnement.** Démonstration directe : on utilise deux fois la même relation. Côté air, on connaît $p$ et $S$ et l'on calcule $F = p \times S$. Côté pièce, on connaît $F$ et $S$ et l'on calcule $p = F / S$.
+
+**Étape 1, conversion et surface du piston.** 6 bar = 0,6 MPa. Le piston est un disque de rayon 25 mm :
+
+$$S_{\text{piston}} = \pi \times 25^2 \approx 1\,963{,}5 \text{ mm}^2$$
+
+**Étape 2, force du vérin.** Avec des MPa et des mm², la force sort en newtons :
+
+$$F = p \times S = 0{,}6 \times 1\,963{,}5 \approx 1\,178 \text{ N}$$
+
+**Étape 3, patin de 15 mm.** Sa surface vaut $15 \times 15 = 225$ mm² :
+
+$$p = \frac{1\,178}{225} \approx 5{,}24 \text{ MPa}$$
+
+C'est plus que 5 MPa : l'aluminium est marqué.
+
+**Étape 4, aire minimale.** On isole la surface :
+
+$$S_{\min} = \frac{F}{p_{\max}} = \frac{1\,178}{5} \approx 235{,}6 \text{ mm}^2$$
+
+Le patin de 20 mm offre $20 \times 20 = 400$ mm², et la pression tombe à $1\,178 / 400 \approx 2{,}95$ MPa.
+
+**Conclusion.** Le vérin pousse avec environ 1 178 N ; le patin de 15 mm marque la pièce, celui de 20 mm la protège.
+
+:::
+
+```python run
+from math import pi
+
+AIR_PRESSURE_BAR = 6
+BAR_PER_MPA = 10
+PISTON_DIAMETER_MM = 50
+ALUMINIUM_LIMIT_MPA = 5
+PAD_SIDES_MM = (15, 20)
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+air_pressure = AIR_PRESSURE_BAR / BAR_PER_MPA
+piston_area = pi * (PISTON_DIAMETER_MM / 2) ** 2
+force = air_pressure * piston_area
+print(f"pression de l'air : {fr(air_pressure, 1)} MPa ; surface du piston : {fr(piston_area, 1)} mm²")
+print(f"force du vérin : {fr(force, 0)} N")
+print(f"aire minimale du patin : {fr(force / ALUMINIUM_LIMIT_MPA, 1)} mm²")
+for side in PAD_SIDES_MM:
+    contact = force / side ** 2
+    verdict = "pièce marquée" if contact > ALUMINIUM_LIMIT_MPA else "pièce protégée"
+    print(f"patin de {side} mm : {fr(contact)} MPa → {verdict}")
+```
+
+![Exercice 5 : vérin à 6 bar (0,6 MPa) sur un piston de 1963,5 mm², force ≈ 1178 N ; pression sous le patin de 15 mm ≈ 5,24 MPa, au-dessus de la limite de 5 MPa ; sous le patin de 20 mm ≈ 2,95 MPa](img/prs-patin.svg)
+
+**Sur le graphe.**
+
+- **La barre rouge.** Le patin de 15 mm dépasse de peu la limite de 5 MPa.
+- **La barre verte.** Le patin de 20 mm reste bien en dessous, à 2,95 MPa.
+- **Interprétation.** Une même force de 1 178 N peut marquer ou non la pièce : tout dépend de la surface du patin.
+
+## Exercice 6 — Le bridage d'une pièce
+
+**Difficulté : 4/5**
 
 Sur un montage d'usinage, une bride serre une pièce en aluminium avec une force de 200 N. Elle appuie sur la pièce par une pastille de contact de diamètre 10 mm. Pour ne pas marquer l'aluminium, la pression de contact ne doit pas dépasser 5 MPa.
 
@@ -460,6 +694,100 @@ print(f"force maximale avec la pastille : {p_adm * surface_pastille:.1f} N")
 - **Le cadre de droite.** Il donne la force maximale admissible avec la pastille : 392,7 N.
 - **Interprétation.** Pour serrer fort sans marquer, on ne change pas la force : on agrandit la surface de contact.
 
+## Exercice 7 — Les patins d'un tour posé sur une résine (exercice pivot : protéger le sol)
+
+**Difficulté : 5/5**
+
+**Énoncé.** On installe un tour de 1 200 kg sur 4 pieds réglables, sur un sol en résine qui supporte au plus 1 MPa. Le tour n'est pas équilibré : chacun des 2 pieds côté poupée porte 2 fois plus que chacun des 2 pieds côté contre-pointe. Le fournisseur propose des patins ronds de diamètre 60 mm, 80 mm ou 100 mm. On prend $g = 9{,}81$ N/kg.
+
+![Exercice 7 : tour de 1200 kg sur 4 pieds ; côté poupée, 2 pieds portant chacun 2x ; côté contre-pointe, 2 pieds portant chacun x ; sol en résine limité à 1 MPa](img/prs-tour.svg)
+
+**Rappel.** [Résoudre une équation du premier degré](../../mathematiques/fil-5-algorithmique/equations-calcul-litteral.md) : on regroupe les termes en $x$, puis on divise les deux membres par le nombre qui multiplie $x$.
+
+**Rappel.** [Deux grandeurs proportionnelles](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) varient dans le même rapport : à surface égale, une force 2 fois plus grande donne une pression 2 fois plus grande.
+
+1. Calculer le poids du tour. On note $x$ la force sur un pied côté contre-pointe : écrire et résoudre l'équation qui traduit l'équilibre.
+2. Avec les patins de 60 mm, calculer la pression sous chaque pied. Le sol tient-il ?
+3. Calculer le diamètre minimal d'un patin côté poupée.
+4. Choisir les patins.
+
+**Solution**
+
+1. **Forces.** $P = 1\,200 \times 9{,}81 = 11\,772$ N. Les 4 pieds portent tout le poids : $2x + 2x + x + x = 6x = 11\,772$, donc $x = 1\,962$ N et $2x = 3\,924$ N.
+2. **Patins de 60 mm.** $S \approx 2\,827$ mm². Côté poupée, $p \approx 1{,}39$ MPa : le sol est marqué. Côté contre-pointe, $p \approx 0{,}69$ MPa : il tient.
+3. **Diamètre minimal.** $S \geq 3\,924$ mm², donc $r^2 \geq 3\,924 / \pi \approx 1\,249$, $r \geq 35{,}3$ mm et un diamètre d'au moins 70,7 mm.
+4. **Choix.** Le patin de 80 mm donne 0,78 MPa côté poupée et 0,39 MPa côté contre-pointe.
+
+**Décision : poser le tour sur 4 patins de 80 mm ; ceux de 60 mm marqueraient la résine sous la poupée, à 1,39 MPa.**
+
+::: demonstration
+
+**Données.** $m = 1\,200$ kg ; $g = 9{,}81$ N/kg ; 2 pieds portant $2x$ et 2 pieds portant $x$ ; limite du sol 1 MPa ; patins de diamètre 60 mm, 80 mm ou 100 mm.
+
+**On cherche.** La force sur chaque pied, la pression sous chaque patin, puis le plus petit patin qui protège le sol.
+
+**Raisonnement.** Démonstration directe : l'équilibre du tour donne une équation en $x$ ; on calcule ensuite les pressions avec $p = F / S$, puis on isole la surface et le rayon.
+
+**Étape 1, équilibre.** Le tour est immobile : la somme des forces des 4 pieds compense son poids, $P = 1\,200 \times 9{,}81 = 11\,772$ N.
+
+$$2x + 2x + x + x = 11\,772 \quad \text{donc} \quad 6x = 11\,772$$
+
+On divise par 6 : $x = 1\,962$ N côté contre-pointe et $2x = 3\,924$ N côté poupée.
+
+**Étape 2, patins de 60 mm.** La surface vaut $\pi \times 30^2 \approx 2\,827{,}4$ mm² :
+
+$$p_{\text{poupée}} = \frac{3\,924}{2\,827{,}4} \approx 1{,}39 \text{ MPa}$$
+
+À surface égale, la pression est proportionnelle à la force : côté contre-pointe, elle est 2 fois plus petite, environ 0,69 MPa.
+
+**Étape 3, diamètre minimal.** Il faut $S \geq 3\,924 / 1 = 3\,924$ mm², soit $\pi \times r^2 \geq 3\,924$ :
+
+$$r^2 \geq \frac{3\,924}{\pi} \approx 1\,249{,}1 \qquad r \geq \sqrt{1\,249{,}1} \approx 35{,}3 \text{ mm}$$
+
+Le diamètre doit atteindre 70,7 mm au moins : 60 mm ne suffit pas, 80 mm convient.
+
+**Étape 4, patins de 80 mm.** $S = \pi \times 40^2 \approx 5\,026{,}5$ mm², d'où $3\,924 / 5\,026{,}5 \approx 0{,}78$ MPa côté poupée et 0,39 MPa côté contre-pointe.
+
+**Conclusion.** Des patins de 80 mm gardent toutes les pressions sous 1 MPa ; on les pose aux 4 pieds pour garder un réglage identique.
+
+:::
+
+```python run
+from math import pi, sqrt
+
+LATHE_MASS_KG = 1200
+GRAVITY = 9.81            # N/kg
+FLOOR_LIMIT_MPA = 1.0
+PAD_DIAMETERS_MM = (60, 80, 100)
+HEAVY_TO_LIGHT_RATIO = 2
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+weight = LATHE_MASS_KG * GRAVITY
+light = weight / (2 * HEAVY_TO_LIGHT_RATIO + 2)
+heavy = HEAVY_TO_LIGHT_RATIO * light
+print(f"poids : {fr(weight, 0)} N ; pied côté contre-pointe : {fr(light, 0)} N ; côté poupée : {fr(heavy, 0)} N")
+minimum_radius = sqrt(heavy / FLOOR_LIMIT_MPA / pi)
+print(f"diamètre minimal côté poupée : {fr(2 * minimum_radius, 1)} mm")
+for diameter in PAD_DIAMETERS_MM:
+    area = pi * (diameter / 2) ** 2
+    heavy_pressure = heavy / area
+    verdict = "sol protégé" if heavy_pressure <= FLOOR_LIMIT_MPA else "sol marqué"
+    print(f"patin de {diameter} mm : poupée {fr(heavy_pressure)} MPa, "
+          f"contre-pointe {fr(light / area)} MPa → {verdict}")
+```
+
+![Exercice 7 : pression sous les pieds du tour selon le diamètre du patin ; 60 mm : 1,39 MPa côté poupée, au-dessus de la limite de 1 MPa ; 80 mm : 0,78 MPa ; 100 mm : 0,5 MPa ; côté contre-pointe, la moitié](img/prs-tour-graphe.svg)
+
+**Sur le graphe.**
+
+- **Les barres orange.** Côté poupée, seul le patin de 60 mm dépasse la limite de 1 MPa.
+- **Les barres bleues.** Côté contre-pointe, la pression vaut chaque fois la moitié : 0,69, 0,39 et 0,25 MPa.
+- **Interprétation.** Le patin de 80 mm est le plus petit qui protège le sol partout ; celui de 100 mm n'apporterait qu'une marge inutile.
+
 # Ce qu'il faut retenir
 
 - Une force qui appuie perpendiculairement sur une surface est une force pressante.
@@ -479,9 +807,11 @@ print(f"force maximale avec la pastille : {p_adm * surface_pastille:.1f} N")
 |---|---|---|
 | Calculer une pression | $p = F / S$ | Les formules |
 | Trouver la force pressante d'une pièce posée | son poids, $P = m \times g$ | Exemple travaillé |
-| Calculer l'aire d'un contact rond | $S = \pi \times r^2$, avec $r$ = diamètre ÷ 2 | Exercice 1 |
-| Choisir une surface d'appui | $S = F / p$ | Exercice 2 |
-| Trouver une force maximale | $F = p \times S$ | Exercice 3 |
+| Calculer l'aire d'un contact rond | $S = \pi \times r^2$, avec $r$ = diamètre ÷ 2 | Exercices 2 et 4 |
+| Choisir une surface d'appui | $S = F / p$ | Exercices 3, 4 et 5 |
+| Trouver une force maximale | $F = p \times S$ | Exercice 6 |
+| Calculer la force d'un vérin | $F = p \times S$, avec $p$ en MPa et $S$ en mm² | Exercice 5 |
+| Répartir un poids sur des appuis inégaux | équation d'équilibre, puis $p = F / S$ pour chaque appui | Exercice 7 |
 | Obtenir directement des MPa | force en N, surface en mm² | Les unités de pression |
 | Convertir | 1 bar = 100 000 Pa ; 1 MPa = 10 bar | Les unités de pression |
 
