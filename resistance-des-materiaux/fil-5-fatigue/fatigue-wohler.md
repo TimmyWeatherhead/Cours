@@ -233,7 +233,7 @@ Pour une durée de vie finie $N$, on remplace $\sigma_D$ par la résistance à $
 
 **Ce que cela représente.**
 
-- **Données.** Arbre du treuil en C45 : $\sigma_D \approx 172{,}9$ MPa, $K_f \approx 1{,}784$, $\sigma_{a,\text{nom}} \approx 41{,}12$ MPa (exercice pivot).
+- **Données.** Arbre du treuil en C45 : $\sigma_D \approx 172{,}9$ MPa, $K_f \approx 1{,}784$, $\sigma_{a,\text{nom}} \approx 41{,}12$ MPa (exercice 6).
 - **Méthode.** $s = 172{,}9/(1{,}784 \times 41{,}12)$.
 - **Résultat.** $s \approx 2{,}36$.
 - **Interprétation.** En statique, le même arbre avait $R_e/\sigma = 370/41{,}1 \approx 9$ : la fatigue divise la marge par presque 4.
@@ -387,7 +387,95 @@ Contrôle en remplaçant $N$ dans la loi : $1\,083 \times (2 \times 6{,}04 \cdot
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Les paramètres de trois chargements
+## Exercice 1 — L'éprouvette de C45 au banc de flexion rotative
+
+**Difficulté : 1/5**
+
+Au laboratoire, une éprouvette polie de C45 tourne sur un banc de flexion rotative à la fréquence $f = 50$ Hz, soit 50 cycles par seconde. Sa loi de Basquin est celle de l'exemple travaillé : $\sigma'_f \approx 1\,083$ MPa et $b \approx -0{,}0851$ ; sa limite d'endurance vaut $\sigma'_D \approx 315$ MPa.
+
+1. Calculer le nombre de cycles à rupture sous une amplitude $\sigma_a = 400$ MPa.
+2. Combien de minutes dure cet essai ?
+3. Que se passe-t-il sous une amplitude de 300 MPa ?
+
+**Solution**
+
+1. **Durée de vie.** $N = \tfrac{1}{2}\,(400/1\,083)^{1/(-0{,}0851)} \approx 6{,}05 \cdot 10^4$ cycles.
+2. **Durée de l'essai.** $60\,538/50 \approx 1\,211$ s, soit environ 20 min.
+3. **Sous la limite d'endurance.** $300 < 315$ MPa : l'éprouvette ne rompt pas, sa vie est illimitée ; on arrête l'essai à $10^7$ cycles.
+
+::: demonstration
+
+**Données.** $\sigma'_f = 1\,083$ MPa ; $b = -0{,}0851$ ; $\sigma'_D = 315$ MPa ; $f = 50$ Hz ; $\sigma_a = 400$ MPa, puis 300 MPa.
+
+**On cherche.** Le nombre de cycles $N$ sous 400 MPa, la durée de l'essai, et le comportement sous 300 MPa.
+
+**Raisonnement.** Démonstration directe : on applique la loi de Basquin inversée, établie dans « Les formules », puis on compare 300 MPa à la limite d'endurance.
+
+:::: calcul Durée de vie de l'éprouvette
+- [3] La loi de Basquin inversée donne la durée de vie :
+
+  $$N = \frac{1}{2}\left(\frac{\sigma_a}{\sigma'_f}\right)^{1/b}$$
+
+- [4] Rapport des contraintes : $400/1\,083 \approx 0{,}3693$, dont le logarithme décimal vaut $-0{,}4326$.
+- [3] On passe au logarithme, puis on divise par $b$ :
+
+  $$\log(2N) = \frac{\log(\sigma_a/\sigma'_f)}{b} = \frac{-0{,}4326}{-0{,}0851} \approx 5{,}083$$
+
+- [4] $2N = 10^{5{,}083} \approx 1{,}211 \cdot 10^5$, donc $N \approx 6{,}05 \cdot 10^4$ cycles.
+- [3] À 50 cycles par seconde, la durée de l'essai vaut :
+
+  $$t = \frac{N}{f} = \frac{60\,538}{50} \approx 1\,211 \text{ s}$$
+
+- [4] En minutes : $1\,211/60 \approx 20{,}2$ min.
+- [4] Sous 300 MPa : $300 < \sigma'_D = 315$ MPa, on est dans le domaine d'endurance illimitée.
+- [1] Résultat :
+
+  $$N \approx 6{,}05 \cdot 10^4 \text{ cycles} \qquad t \approx 20 \text{ min}$$
+
+::::
+
+**Conclusion.** Sous 400 MPa, l'éprouvette casse après environ $6{,}05 \cdot 10^4$ cycles, en 20 minutes de banc. Sous 300 MPa, sous la limite d'endurance de 315 MPa, elle ne casse pas.
+
+:::
+
+```python run
+import math
+
+SIGMA_F = 1083.0        # MPa, coefficient de Basquin du C45 poli
+EXPONENT = -0.0851      # exposant de Basquin
+ENDURANCE = 315.0       # MPa, limite d'endurance de l'éprouvette
+FREQUENCY = 50.0        # Hz, cycles par seconde
+AMPLITUDES = (400.0, 300.0)   # MPa
+SECONDS_PER_MINUTE = 60
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+for amplitude in AMPLITUDES:
+    if amplitude <= ENDURANCE:
+        print(f"{fr(amplitude, 0)} MPa : sous la limite d'endurance, pas de rupture")
+        continue
+    log_2n = math.log10(amplitude / SIGMA_F) / EXPONENT
+    cycles = 10 ** log_2n / 2
+    minutes = cycles / FREQUENCY / SECONDS_PER_MINUTE
+    print(f"{fr(amplitude, 0)} MPa : log(2N) = {fr(log_2n, 3)},"
+          f" N = {fr(cycles, 0)} cycles, soit {fr(minutes)} min")
+```
+
+![Exercice 1 : courbe de Wöhler exacte de l'éprouvette polie de C45, N en échelle logarithmique de 10³ à 10⁷ cycles : droite de Basquin de 567 MPa à 10³ cycles jusqu'à 315 MPa à 10⁶ cycles, puis palier à σ′D = 315 MPa ; point rouge : σa = 400 MPa, N ≈ 6,05·10⁴ cycles ; tirets verts : σa = 300 MPa, sous le palier, pas de rupture](img/fat-eprouvette-c45.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La loi de Basquin descend de 567 à 315 MPa entre $10^3$ et $10^6$ cycles, puis le palier reste à 315 MPa.
+- **Point rouge.** À 400 MPa, la courbe donne $N \approx 6{,}05 \cdot 10^4$ cycles.
+- **Tirets verts.** La droite de 300 MPa passe sous le palier : elle ne coupe jamais la courbe.
+- **Interprétation.** Une baisse de 25 % de l'amplitude fait passer de 20 minutes de vie à une vie illimitée : en fatigue, la durée de vie est très sensible à la contrainte.
+
+## Exercice 2 — Les paramètres de trois chargements
+
+**Difficulté : 2/5**
 
 Pour chaque pièce, la contrainte au point le plus sollicité varie de façon sinusoïdale entre deux valeurs :
 
@@ -451,7 +539,7 @@ for name, (s_min, s_max) in CYCLES.items():
           f" sigma a = {s_amp:.1f} MPa, R = {ratio:.2f}")
 ```
 
-![Exercice 1 : trois chargements cycliques, graphes exacts de σ(t) sur deux périodes. 1. Point A de l'arbre tournant : de −41,1 à 41,1 MPa, σm = 0, R = −1. 2. Crochet : de 0 à 120 MPa, σm = 60 MPa, R = 0. 3. Vis serrée : de 200 à 240 MPa, σm = 220 MPa, R ≈ 0,83](img/fat-graphe-ex1.svg)
+![Exercice 2 : trois chargements cycliques, graphes exacts de σ(t) sur deux périodes. 1. Point A de l'arbre tournant : de −41,1 à 41,1 MPa, σm = 0, R = −1. 2. Crochet : de 0 à 120 MPa, σm = 60 MPa, R = 0. 3. Vis serrée : de 200 à 240 MPa, σm = 220 MPa, R ≈ 0,83](img/fat-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -460,7 +548,9 @@ for name, (s_min, s_max) in CYCLES.items():
 - **Panneau 3.** La violette oscille peu, entre 200 et 240 MPa, autour de 220 MPa.
 - **Interprétation.** La vis a la plus petite amplitude, mais la plus grande contrainte moyenne : seule la vérification de Haigh dira si elle tient.
 
-## Exercice 2 — L'arbre usiné en surcharge
+## Exercice 3 — L'arbre usiné en surcharge
+
+**Difficulté : 3/5**
 
 Un arbre de 45 mm en C45 ($R_m = 630$ MPa), usiné, sans entaille, tourne en flexion à 20 °C. On veut une fiabilité de 99 %.
 
@@ -543,7 +633,7 @@ print(f"b = {b:.4f}, sigma'f = {sigma_f:.0f} MPa")
 print(f"N = {cycles:.3g} cycles, soit {hours:.0f} h")
 ```
 
-![Exercice 2 : courbes de Wöhler exactes, N en échelle logarithmique de 10² à 10⁸. Bleu : éprouvette polie de C45, σ′D = 315 MPa. Orange : arbre usiné de 45 mm, fiabilité 99 %, de 567 MPa à 10³ cycles à σD = 172,9 MPa à 10⁶ cycles. À σa = 250 MPa, l'arbre tient N ≈ 1,17·10⁵ cycles ; l'éprouvette a une vie illimitée](img/fat-graphe-ex2.svg)
+![Exercice 3 : courbes de Wöhler exactes, N en échelle logarithmique de 10² à 10⁸. Bleu : éprouvette polie de C45, σ′D = 315 MPa. Orange : arbre usiné de 45 mm, fiabilité 99 %, de 567 MPa à 10³ cycles à σD = 172,9 MPa à 10⁶ cycles. À σa = 250 MPa, l'arbre tient N ≈ 1,17·10⁵ cycles ; l'éprouvette a une vie illimitée](img/fat-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -552,7 +642,223 @@ print(f"N = {cycles:.3g} cycles, soit {hours:.0f} h")
 - **Point rouge.** À 250 MPa, la courbe orange donne $N \approx 1{,}17 \cdot 10^5$ cycles.
 - **Interprétation.** La même amplitude est sans danger pour l'éprouvette et casse l'arbre en 65 h : les facteurs de Marin changent la décision.
 
-## Exercice 3 — L'arbre du treuil (exercice pivot : vérifier en fatigue un arbre épaulé)
+## Exercice 4 — La biellette en traction alternée
+
+**Difficulté : 3/5**
+
+La biellette d'un mécanisme de pompe est un plat d'acier S355 laminé à chaud, de largeur 30 mm et d'épaisseur $t$ à choisir. Sa surface reste brute de laminage. La norme NF EN 10025-2 garantit $R_m \geq 470$ MPa de 3 à 100 mm d'épaisseur ; on prend ce minimum.
+
+L'effort axial varie de $-25$ kN à $+25$ kN, à 20 °C, et l'on veut une vie illimitée avec une fiabilité de 99 %. On vérifie le corps de la biellette, loin des yeux d'articulation.
+
+1. Calculer la limite d'endurance $\sigma_D$ du corps avec les facteurs de Marin ; en traction, $k_b = 1$ et $k_c = 0{,}85$.
+2. Calculer le coefficient de sécurité $s$ pour $t = 10$ mm.
+3. Choisir $t$ dans la série 10, 12, 15, 20 mm pour obtenir $s \geq 2$.
+
+**Solution**
+
+1. **Marin.** $k_a = 57{,}7 \times 470^{-0{,}718} \approx 0{,}696$ et $\sigma'_D = 235$ MPa : $\sigma_D \approx 113{,}2$ MPa.
+2. **Épaisseur de 10 mm.** $\sigma_a = 25\,000/300 \approx 83{,}3$ MPa, d'où $s \approx 1{,}36 < 2$ : insuffisant.
+3. **Choix.** Il faut $30\,t \geq 2 \times 25\,000/113{,}2 \approx 442$ mm², soit $t \geq 14{,}7$ mm : on prend $t = 15$ mm, avec $s \approx 2{,}04$.
+
+::: demonstration
+
+**Données.** $R_m = 470$ MPa ; surface laminée à chaud ($a = 57{,}7$, $b = -0{,}718$) ; traction : $k_b = 1$, $k_c = 0{,}85$ ; 20 °C : $k_d = 1$ ; 99 % : $k_e = 0{,}814$ ; $F_a = 25\,000$ N ; largeur 30 mm ; $s \geq 2$.
+
+**On cherche.** $\sigma_D$, le coefficient $s$ pour $t = 10$ mm, puis l'épaisseur $t$ qui donne $s \geq 2$.
+
+**Raisonnement.** Démonstration directe : on corrige $\sigma'_D$ par Marin, on calcule l'amplitude de la contrainte normale, puis on isole la section dans la condition $s \geq 2$.
+
+:::: calcul Biellette en traction alternée
+- [3] Facteur de surface, laminé à chaud :
+
+  $$k_a = 57{,}7 \times 470^{-0{,}718} \approx 0{,}696$$
+
+- [4] Limite d'endurance de l'éprouvette : $\sigma'_D = 0{,}5 \times 470 = 235$ MPa.
+- [2] Limite d'endurance du corps de la biellette :
+
+  $$\sigma_D = 0{,}696 \times 1 \times 0{,}85 \times 1 \times 0{,}814 \times 235 \approx 113{,}2 \text{ MPa}$$
+
+- [4] L'effort va de $-25$ à $+25$ kN : $\sigma_m = 0$ et l'amplitude de l'effort vaut $F_a = 25\,000$ N.
+- [3] Pour $t = 10$ mm, la section vaut $30 \times 10 = 300$ mm², et :
+
+  $$\sigma_a = \frac{F_a}{S} = \frac{25\,000}{300} \approx 83{,}3 \text{ MPa} \qquad s = \frac{113{,}2}{83{,}3} \approx 1{,}36$$
+
+- [3] La condition $s \geq 2$ s'écrit $\sigma_D \geq 2\,F_a/S$ ; on isole la section :
+
+  $$S \geq \frac{2\,F_a}{\sigma_D} = \frac{2 \times 25\,000}{113{,}2} \approx 442 \text{ mm}^2$$
+
+- [4] Avec une largeur de 30 mm : $t \geq 442/30 \approx 14{,}7$ mm ; la série donne 15 mm.
+- [4] Vérification : $S = 450$ mm², $\sigma_a \approx 55{,}6$ MPa et $s = 113{,}2/55{,}6 \approx 2{,}04$.
+- [1] Résultat :
+
+  $$\sigma_D \approx 113{,}2 \text{ MPa} \qquad t = 15 \text{ mm} \qquad s \approx 2{,}04$$
+
+::::
+
+**Conclusion.** La surface brute de laminage et la traction réduisent la limite d'endurance à 113,2 MPa, moins de la moitié de $\sigma'_D$. Le plat de 10 mm ne donne que $s \approx 1{,}36$ ; il faut un plat de 15 mm, avec $s \approx 2{,}04$.
+
+:::
+
+```python run
+RM = 470.0                  # MPa, S355, minimum de NF EN 10025-2
+SURFACE_A, SURFACE_B = 57.7, -0.718    # Marin, laminé à chaud
+K_B, K_C, K_D, K_E = 1.0, 0.85, 1.0, 0.814   # traction, 20 °C, 99 %
+ENDURANCE_RATIO = 0.5       # sigma'D = 0,5 Rm
+FORCE_AMPLITUDE = 25000.0   # N
+WIDTH = 30.0                # mm
+THICKNESSES = (10, 12, 15, 20)   # mm, série disponible
+SAFETY = 2.0
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+k_a = SURFACE_A * RM ** SURFACE_B
+sigma_d = k_a * K_B * K_C * K_D * K_E * ENDURANCE_RATIO * RM
+print(f"ka = {fr(k_a, 3)}, sigma D = {fr(sigma_d)} MPa")
+min_area = SAFETY * FORCE_AMPLITUDE / sigma_d
+print(f"section mini = {fr(min_area, 0)} mm², t mini = {fr(min_area / WIDTH)} mm")
+for thickness in THICKNESSES:
+    sigma_a = FORCE_AMPLITUDE / (WIDTH * thickness)
+    safety = sigma_d / sigma_a
+    verdict = "convient" if safety >= SAFETY else "insuffisant"
+    print(f"t = {thickness} mm : sigma a = {fr(sigma_a)} MPa, s = {fr(safety, 2)} ({verdict})")
+```
+
+![Exercice 4 : graphe exact du coefficient de sécurité en fatigue s = σD × 30 t / 25 000 de la biellette en S355 laminé à chaud (σD ≈ 113,2 MPa) en fonction de l'épaisseur t de 8 à 20 mm ; tirets rouges : s = 2 ; points : t = 10 mm, s ≈ 1,36 ; t = 12 mm, s ≈ 1,63 ; t = 15 mm, s ≈ 2,04 (choix) ; épaisseur minimale 14,7 mm](img/fat-biellette.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** Le coefficient $s$ est proportionnel à l'épaisseur, car l'amplitude de contrainte varie comme $1/t$.
+- **Tirets rouges.** Le seuil $s = 2$, coupé par la droite à $t = 14{,}7$ mm.
+- **Points.** 10 et 12 mm restent sous le seuil ; 15 mm le dépasse, avec $s \approx 2{,}04$.
+- **Interprétation.** Le plat de 15 mm est le premier de la série qui passe ; en statique, le plat de 10 mm aurait eu une marge de 4,3 sur $R_e = 355$ MPa.
+
+## Exercice 5 — L'arbre de convoyeur entaillé en surcharge
+
+**Difficulté : 4/5**
+
+Un arbre de convoyeur en C45 ($R_m = 630$ MPa), usiné, a un diamètre $d = 30$ mm au pied d'un épaulement. Le congé a un rayon $r = 1$ mm et le cours des [concentrations de contraintes](concentrations-contraintes.md) donne $K_t \approx 2{,}0$ en flexion. L'arbre tourne à 100 tr/min sous un moment fixe, à 20 °C, avec une fiabilité demandée de 99 %.
+
+Après un changement de tambour, l'amplitude nominale de flexion au pied du congé atteint $\sigma_{a,\text{nom}} = 110$ MPa.
+
+1. Calculer la limite d'endurance $\sigma_D$ de l'arbre et le coefficient effectif $K_f$.
+2. Construire la loi de Basquin de l'arbre, de $0{,}9\,R_m$ à $10^3$ cycles jusqu'à $\sigma_D$ à $10^6$ cycles, et calculer sa durée de vie, en cycles puis en heures.
+3. Quelle amplitude nominale maximale donnerait une vie illimitée avec $s = 1{,}5$ ?
+
+**Solution**
+
+1. **Endurance et entaille.** $k_a \approx 0{,}817$, $k_b = 1{,}24 \times 30^{-0{,}107} \approx 0{,}862$ : $\sigma_D \approx 180{,}6$ MPa. $a \approx 0{,}213$ mm, $q \approx 0{,}825$ : $K_f \approx 1{,}82$.
+2. **Durée de vie.** $\sigma_a = 1{,}825 \times 110 \approx 200{,}7$ MPa, au-dessus de $\sigma_D$ : endurance limitée. $b \approx -0{,}1656$, $\sigma'_f \approx 1\,997$ MPa, $N \approx 5{,}28 \cdot 10^5$ cycles, soit environ 88 h.
+3. **Vie illimitée.** $\sigma_{a,\text{nom}} \leq 180{,}6/(1{,}5 \times 1{,}825) \approx 66{,}0$ MPa.
+
+::: demonstration
+
+**Données.** $R_m = 630$ MPa ; $d = 30$ mm ; usiné ; flexion ; 20 °C ; 99 % ; $r = 1$ mm ; $K_t = 2{,}0$ ; $\sigma_{a,\text{nom}} = 110$ MPa ; 100 tr/min ; $s = 1{,}5$.
+
+**On cherche.** $\sigma_D$, $K_f$, la durée de vie $N$ et l'amplitude nominale admissible en vie illimitée.
+
+**Raisonnement.** Démonstration directe : on corrige $\sigma'_D$ par Marin, on calcule $K_f$ par Peterson, on construit la droite de Basquin de l'arbre puis on l'inverse ; enfin on isole $\sigma_{a,\text{nom}}$ dans la condition de sécurité.
+
+:::: calcul Arbre entaillé en endurance limitée
+- [3] Facteurs de surface et de taille, $2{,}79 \leq 30 \leq 51$ mm :
+
+  $$k_a = 4{,}51 \times 630^{-0{,}265} \approx 0{,}817 \qquad k_b = 1{,}24 \times 30^{-0{,}107} \approx 0{,}862$$
+
+- [2] Avec $k_c = k_d = 1$, $k_e = 0{,}814$ et $\sigma'_D = 315$ MPa :
+
+  $$\sigma_D = 0{,}817 \times 0{,}862 \times 0{,}814 \times 315 \approx 180{,}6 \text{ MPa}$$
+
+- [3] Sensibilité à l'entaille du C45 pour $r = 1$ mm, formule de Peterson :
+
+  $$a = 0{,}025 \left(\frac{2\,070}{630}\right)^{1{,}8} \approx 0{,}213 \text{ mm} \qquad q = \frac{1}{1 + 0{,}213/1} \approx 0{,}825$$
+
+- [4] $K_f = 1 + 0{,}825 \times (2{,}0 - 1) \approx 1{,}825$, puis $\sigma_a = 1{,}825 \times 110 \approx 200{,}7$ MPa $> \sigma_D$ : endurance limitée.
+- [3] Droite de Basquin de l'arbre, entre 567 MPa à $10^3$ cycles et 180,6 MPa à $10^6$ cycles :
+
+  $$b = \frac{\log(180{,}6/567)}{3} = \frac{-0{,}4969}{3} \approx -0{,}1656$$
+
+- [4] $\sigma'_f = 567 \times 2\,000^{0{,}1656} \approx 1\,997$ MPa.
+- [3] On inverse la loi de Basquin :
+
+  $$N = \frac{1}{2}\left(\frac{200{,}7}{1\,997}\right)^{-1/0{,}1656} \approx 5{,}28 \cdot 10^5 \text{ cycles}$$
+
+- [4] À 100 tr/min, un cycle par tour : $100 \times 60 = 6\,000$ cycles par heure, d'où $5{,}28 \cdot 10^5/6\,000 \approx 88$ h.
+- [3] Vie illimitée avec $s = 1{,}5$ : $\sigma_D \geq s\,K_f\,\sigma_{a,\text{nom}}$, donc :
+
+  $$\sigma_{a,\text{nom}} \leq \frac{\sigma_D}{s\,K_f} = \frac{180{,}6}{1{,}5 \times 1{,}825} \approx 66{,}0 \text{ MPa}$$
+
+- [1] Résultat :
+
+  $$N \approx 5{,}28 \cdot 10^5 \text{ cycles} \qquad t \approx 88 \text{ h} \qquad \sigma_{a,\text{nom}} \leq 66{,}0 \text{ MPa}$$
+
+::::
+
+**Conclusion.** Le congé de 1 mm porte l'amplitude réelle à 200,7 MPa, au-dessus de la limite d'endurance de 180,6 MPa. L'arbre casserait après environ $5{,}28 \cdot 10^5$ cycles, soit 88 h de marche.
+
+Pour une vie illimitée avec $s = 1{,}5$, l'amplitude nominale doit redescendre à 66,0 MPa, 40 % de moins.
+
+:::
+
+```python run
+import math
+
+RM = 630.0                  # MPa, C45 +QT
+DIAMETER = 30.0             # mm
+FILLET = 1.0                # mm
+KT = 2.0                    # flexion, épaulement donné
+NOMINAL_AMPLITUDE = 110.0   # MPa
+SPEED = 100.0               # tr/min
+SAFETY = 1.5
+SURFACE_A, SURFACE_B = 4.51, -0.265   # Marin, surface usinée
+SIZE_A, SIZE_B = 1.24, -0.107         # Marin, taille (2,79 à 51 mm)
+K_C, K_D, K_E = 1.0, 1.0, 0.814       # flexion, 20 °C, fiabilité 99 %
+ENDURANCE_RATIO = 0.5       # sigma'D = 0,5 Rm
+LOW_CYCLE_RATIO = 0.9       # 0,9 Rm à 10^3 cycles
+N_1, N_2 = 1e3, 1e6         # cycles, les deux points de Basquin
+PETERSON_CONSTANT = 0.025   # mm
+PETERSON_RM = 2070.0        # MPa
+PETERSON_EXPONENT = 1.8
+MINUTES_PER_HOUR = 60
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+k_a = SURFACE_A * RM ** SURFACE_B
+k_b = SIZE_A * DIAMETER ** SIZE_B
+sigma_d = k_a * k_b * K_C * K_D * K_E * ENDURANCE_RATIO * RM
+length = PETERSON_CONSTANT * (PETERSON_RM / RM) ** PETERSON_EXPONENT
+q = 1 / (1 + length / FILLET)
+kf = 1 + q * (KT - 1)
+sigma_a = kf * NOMINAL_AMPLITUDE
+print(f"ka = {fr(k_a, 3)}, kb = {fr(k_b, 3)}, sigma D = {fr(sigma_d)} MPa")
+print(f"a = {fr(length, 3)} mm, q = {fr(q, 3)}, Kf = {fr(kf, 3)}, sigma a = {fr(sigma_a)} MPa")
+
+sigma_1 = LOW_CYCLE_RATIO * RM
+b = math.log10(sigma_d / sigma_1) / math.log10(N_2 / N_1)
+sigma_f = sigma_1 / (2 * N_1) ** b
+cycles = 0.5 * (sigma_a / sigma_f) ** (1 / b)
+hours = cycles / (SPEED * MINUTES_PER_HOUR)
+print(f"b = {fr(b, 4)}, sigma'f = {fr(sigma_f, 0)} MPa")
+print(f"N = {cycles:.3g} cycles, soit {fr(hours, 0)} h".replace(".", ","))
+print(f"amplitude nominale admissible = {fr(sigma_d / (SAFETY * kf))} MPa")
+```
+
+![Exercice 5 : courbe de Wöhler exacte de l'arbre usiné de 30 mm en C45 (fiabilité 99 %), N en échelle logarithmique de 10³ à 10⁷ cycles : de 567 MPa à 10³ cycles jusqu'à σD = 180,6 MPa à 10⁶ cycles, puis palier ; point rouge : amplitude au pied du congé σa = Kf σa,nom ≈ 200,7 MPa (Kf ≈ 1,82), N ≈ 5,28·10⁵ cycles ; tirets verts : σD/1,5 ≈ 120,4 MPa, amplitude au pied du congé admise en vie illimitée, soit 66,0 MPa nominaux](img/fat-arbre-entaille.svg)
+
+**Sur le graphe.**
+
+- **Courbe orange.** La droite de Basquin de l'arbre, entre 567 MPa à $10^3$ cycles et le palier de 180,6 MPa.
+- **Point rouge.** L'amplitude de 200,7 MPa au pied du congé coupe la courbe à $N \approx 5{,}28 \cdot 10^5$ cycles, juste avant le palier.
+- **Tirets verts.** L'amplitude admise au pied du congé, $\sigma_D/1{,}5 \approx 120{,}4$ MPa, soit 66,0 MPa nominaux.
+- **Interprétation.** Le point rouge est à peine 11 % au-dessus du palier, mais cela suffit pour passer d'une vie illimitée à 88 heures.
+
+## Exercice 6 — L'arbre du treuil
+
+**Difficulté : 4/5**
 
 L'arbre du tambour du treuil (fil 3) passe de $d = 45$ mm à $D = 55$ mm sous le tambour, avec un congé de rayon 3 mm. Le cours des [concentrations de contraintes](concentrations-contraintes.md) donne, au pied du congé, $K_t \approx 1{,}84$ en flexion.
 
@@ -561,7 +867,7 @@ L'arbre du tambour du treuil (fil 3) passe de $d = 45$ mm à $D = 55$ mm sous le
 - **Acier C45 trempé et revenu.** $R_m = 630$ MPa, $R_{p0,2} \geq 370$ MPa, barre de 40 à 100 mm (NF EN ISO 683-1, ex-EN 10083-2).
 - **Acier 42CrMo4 trempé et revenu.** $R_m = 900$ MPa, $R_{p0,2} \geq 650$ MPa, barre de 40 à 100 mm (NF EN ISO 683-2, ex-EN 10083-3).
 
-![Exercice pivot : arbre du tambour du treuil, tournant à 30 tr/min. 1. Vue de face à l'échelle 1,2 px/mm : paliers O et B à ℓ = 300 mm, tambour de rayon r = 100 mm au milieu C, câble vertical F = 4 905 N ; l'arbre de d = 45 mm passe à D = 55 mm sous le tambour ; le point A est au pied du congé, en bas, juste à gauche du tambour. 2. Zoom sur le congé : d = 45 mm, D = 55 mm, épaulement de 5 mm, rayon de congé 3 mm](img/fat-montage-ex3.svg)
+![Exercice 6 : arbre du tambour du treuil, tournant à 30 tr/min. 1. Vue de face à l'échelle 1,2 px/mm : paliers O et B à ℓ = 300 mm, tambour de rayon r = 100 mm au milieu C, câble vertical F = 4 905 N ; l'arbre de d = 45 mm passe à D = 55 mm sous le tambour ; le point A est au pied du congé, en bas, juste à gauche du tambour. 2. Zoom sur le congé : d = 45 mm, D = 55 mm, épaulement de 5 mm, rayon de congé 3 mm](img/fat-montage-ex3.svg)
 
 1. Décrire le cycle de la contrainte normale au point $A$ pour le C45 : $\sigma_m$, $\sigma_a$ au pied du congé, $R$.
 2. Calculer le nombre de cycles demandé. Dans quel domaine de la courbe de Wöhler est-on ?
@@ -597,7 +903,7 @@ L'arbre du tambour du treuil (fil 3) passe de $d = 45$ mm à $D = 55$ mm sous le
   $$N = 30 \times 60 \times 20\,000 = 3{,}6 \cdot 10^7 \text{ cycles}$$
 
 - [4] $3{,}6 \cdot 10^7 > 10^6$ : on est dans le domaine d'endurance illimitée, la référence est $\sigma_D$.
-- [3] Limite d'endurance de l'arbre en C45 (exercice 2) : $\sigma_D = 0{,}817 \times 0{,}825 \times 0{,}814 \times 315 \approx 172{,}9$ MPa, facteurs non arrondis.
+- [3] Limite d'endurance de l'arbre en C45 (exercice 3) : $\sigma_D = 0{,}817 \times 0{,}825 \times 0{,}814 \times 315 \approx 172{,}9$ MPa, facteurs non arrondis.
 - [2] Coefficient de sécurité du C45 :
 
   $$s = \frac{\sigma_D}{K_f\,\sigma_{a,\text{nom}}} = \frac{172{,}9}{73{,}4} \approx 2{,}36$$
@@ -679,7 +985,7 @@ safety_r5 = part_endurance(rm_c45, MACHINED) / (kf_r5 * sigma_nom)
 print(f"C45, r = 5 mm : s = {safety_r5:.2f}")
 ```
 
-![Exercice pivot : courbes de Wöhler exactes de l'arbre usiné de 45 mm (fiabilité 99 %), N en échelle logarithmique de 10³ à 10⁹ ; C45 : σD = 172,9 MPa ; 42CrMo4 : σD = 224,7 MPa ; durée de vie demandée N = 3,6·10⁷ cycles ; amplitude au pied du congé σa = 73,4 MPa (C45) et 74,4 MPa (42CrMo4) ; s = 2,36 pour le C45, 3,02 pour le 42CrMo4](img/fat-graphe-ex3.svg)
+![Exercice 6 : courbes de Wöhler exactes de l'arbre usiné de 45 mm (fiabilité 99 %), N en échelle logarithmique de 10³ à 10⁹ ; C45 : σD = 172,9 MPa ; 42CrMo4 : σD = 224,7 MPa ; durée de vie demandée N = 3,6·10⁷ cycles ; amplitude au pied du congé σa = 73,4 MPa (C45) et 74,4 MPa (42CrMo4) ; s = 2,36 pour le C45, 3,02 pour le 42CrMo4](img/fat-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -690,6 +996,153 @@ print(f"C45, r = 5 mm : s = {safety_r5:.2f}")
 - **Interprétation.** Les deux aciers tiennent indéfiniment ; seul le 42CrMo4 garde la marge de 3 demandée pour un appareil de levage.
 
 **Décision : on retient un arbre en 42CrMo4 trempé et revenu, usiné, avec un congé de 3 mm ($s \approx 3{,}02$). Le C45 ne passe ni rectifié ($s \approx 2{,}63$) ni avec le plus grand congé, $r = 5$ mm, $K_t \approx 1{,}64$ ($s \approx 2{,}61$). La torsion, presque constante, reste à ajouter : c'est le [diagramme de Haigh](haigh-goodman-miner.md).**
+
+## Exercice 7 — L'essieu du chariot de transfert (exercice pivot : diamètre d'un essieu tournant en fatigue)
+
+**Difficulté : 5/5**
+
+Un chariot de transfert d'atelier pèse 4 t en charge. Il roule sur deux rails, avec deux essieux tournants : les roues, de diamètre 200 mm, sont calées aux deux bouts de chaque essieu, à 1 000 mm l'une de l'autre.
+
+Le châssis repose sur chaque essieu par deux paliers à roulements, placés à $c = 60$ mm à l'intérieur des roues. On admet que la charge se répartit également sur les quatre roues, avec $g = 9{,}81$ m/s².
+
+- **Essieu.** Acier 42CrMo4 trempé et revenu, $R_m = 900$ MPa, usiné. Portée de roulement de diamètre $d$, corps central de diamètre $D = d + 10$ mm entre les paliers ; congé $r = 3$ mm au pied de l'épaulement, juste à l'intérieur de chaque palier.
+- **Service.** 20 km par jour, 250 jours par an, pendant 20 ans ; 20 °C, fiabilité 99 % ; $s \geq 3$, convention du fil pour la manutention.
+- **Épaulement.** Formule de Pilkey en flexion, $K_t = C_1 + C_2\,x + C_3\,x^2 + C_4\,x^3$ avec $x = 2h/D$ et $h = 5$ mm. Ici $h/r = 5/3$ pour tous les diamètres, d'où $C_1 \approx 2{,}286$, $C_2 \approx -2{,}849$, $C_3 \approx 2{,}238$ et $C_4 \approx -0{,}699$.
+- **Taille.** Au-delà de 51 mm, Shigley donne $k_b = 1{,}51\,d^{-0{,}157}$ pour $51 < d \leq 254$ mm.
+
+1. Tracer le diagramme du moment fléchissant de l'essieu et donner le moment au pied du congé.
+2. Calculer le nombre de cycles vu par un point de l'essieu. Dans quel domaine de la courbe de Wöhler est-on ?
+3. Calculer le coefficient de sécurité $s$ pour $d = 45$, 50 et 55 mm, puis choisir le plus petit diamètre qui convient.
+
+![Exercice 7 : essieu tournant du chariot de transfert, à l'échelle 0,6 px/mm. En haut : roues de 200 mm calées aux deux bouts, à 1 000 mm, réactions des rails P = 9 810 N vers le haut ; paliers du châssis à c = 60 mm à l'intérieur des roues, charges P = 9 810 N vers le bas ; portées de diamètre d, corps central D = d + 10 mm, congé r = 3 mm au pied de chaque épaulement (points rouges). En bas : diagramme exact du moment fléchissant, nul aux roues, croissant jusqu'à 588,6 N·m aux paliers, constant à 588,6 N·m entre eux](img/fat-essieu-montage.svg)
+
+**Rappel.** [Efforts tranchants et moments fléchissants](../fil-2-flexion/efforts-tranchants-moments-flechissants.md) : le moment fléchissant dans une section est la somme des moments des forces situées d'un côté ; il varie de façon affine entre deux charges et reste constant là où l'effort tranchant est nul.
+
+**Rappel.** [Concentrations de contraintes](concentrations-contraintes.md) : au pied d'un épaulement d'arbre en flexion, $\sigma_{\max} = K_t\,\sigma_{\text{nom}}$, avec $\sigma_{\text{nom}}$ calculée sur le petit diamètre ; la formule de Pilkey donne $K_t$ à partir de $x = 2h/D$ et de $h/r$.
+
+**Solution**
+
+1. **Moment.** $P = 4\,000 \times 9{,}81/4 = 9\,810$ N par roue. Le moment croît de 0 à la roue jusqu'à $P\,c = 588{,}6$ N·m au palier, puis reste constant entre les paliers : c'est la valeur au pied du congé.
+2. **Cycles.** Un tour de roue fait $\pi \times 0{,}2 \approx 0{,}628$ m : $N \approx 1{,}59 \cdot 10^8$ cycles, au-delà de $10^6$ : endurance illimitée, on vérifie avec $\sigma_D$.
+3. **Diamètre.** $q \approx 0{,}964$ et $k_a \approx 0{,}744$ pour tous les diamètres. $d = 45$ mm : $s \approx 1{,}89$ ; $d = 50$ mm : $s \approx 2{,}52$ ; $d = 55$ mm : $K_t \approx 1{,}898$, $K_f \approx 1{,}866$, $\sigma_D \approx 219{,}2$ MPa, $s \approx 3{,}26$.
+
+**Décision : on retient un essieu en 42CrMo4 avec des portées de 55 mm et un corps de 65 mm, congé de 3 mm ($s \approx 3{,}26$). L'essieu de 50 mm, avec $s \approx 2{,}52$, n'atteint pas la marge de 3 demandée.**
+
+::: demonstration
+
+**Données.** $m = 4\,000$ kg ; 4 roues ; $c = 60$ mm ; roues de 200 mm ; 20 km/jour, 250 jours/an, 20 ans ; $R_m = 900$ MPa ; usiné ; 99 % ; $D = d + 10$ mm ; $r = 3$ mm ; $C_1$ à $C_4$ ; $s \geq 3$.
+
+**On cherche.** Le moment au pied du congé, le nombre de cycles $N$ et le coefficient $s(d)$ pour $d = 45$, 50 et 55 mm.
+
+**Raisonnement.** Démonstration directe : on trace le moment par la méthode des sections, on compte les tours de roue, puis on calcule pour chaque diamètre $K_t$, $K_f$, $\sigma_D$ et la contrainte nominale.
+
+:::: calcul Essieu tournant du chariot de transfert
+- [3] Charge par roue, répartie également sur les quatre roues :
+
+  $$P = \frac{m\,g}{4} = \frac{4\,000 \times 9{,}81}{4} = 9\,810 \text{ N}$$
+
+- [4] Coupure entre la roue et le palier, à la distance $x \leq c$ de la roue : seule la réaction $P$ agit à gauche, donc $M(x) = P\,x$, affine.
+- [4] Coupure entre les paliers : à gauche, $P$ vers le haut à la roue et $P$ vers le bas au palier, d'où $M = P\,x - P\,(x - c) = P\,c$, constant.
+- [3] Moment au pied du congé, entre les paliers :
+
+  $$M_f = P\,c = 9\,810 \times 60 = 588\,600 \text{ N·mm} = 588{,}6 \text{ N·m}$$
+
+- [4] L'essieu tourne sous ce moment fixe : en un point du congé, $\sigma_m = 0$ et $R = -1$, un cycle par tour de roue.
+- [3] Nombre de tours sur la vie du chariot :
+
+  $$N = \frac{20\,000 \text{ m}}{\pi \times 0{,}2 \text{ m}} \times 250 \times 20 \approx 1{,}59 \cdot 10^8 \text{ cycles}$$
+
+- [4] $1{,}59 \cdot 10^8 > 10^6$ : domaine d'endurance illimitée, la référence est $\sigma_D$.
+- [4] Pour le 42CrMo4 et $r = 3$ mm, communs à tous les diamètres : $k_a = 4{,}51 \times 900^{-0{,}265} \approx 0{,}744$ ; $a \approx 0{,}112$ mm et $q = 1/(1 + 0{,}112/3) \approx 0{,}964$.
+- [3] Pour $d = 55$ mm, $D = 65$ mm et $x = 10/65 \approx 0{,}1538$ :
+
+  $$K_t = 2{,}286 - 2{,}849 \times 0{,}1538 + 2{,}238 \times 0{,}0237 - 0{,}699 \times 0{,}0036 \approx 1{,}898$$
+
+- [4] $K_f = 1 + 0{,}964 \times 0{,}898 \approx 1{,}866$ ; $k_b = 1{,}51 \times 55^{-0{,}157} \approx 0{,}805$.
+- [3] Limite d'endurance et contrainte nominale pour $d = 55$ mm :
+
+  $$\sigma_D = 0{,}744 \times 0{,}805 \times 0{,}814 \times 450 \approx 219{,}2 \text{ MPa} \qquad \sigma_{a,\text{nom}} = \frac{32 \times 588\,600}{\pi \times 55^3} \approx 36{,}0 \text{ MPa}$$
+
+- [2] Coefficient de sécurité pour $d = 55$ mm :
+
+  $$s = \frac{\sigma_D}{K_f\,\sigma_{a,\text{nom}}} = \frac{219{,}2}{1{,}866 \times 36{,}0} \approx 3{,}26$$
+
+- [4] Mêmes calculs pour $d = 45$ mm ($K_t \approx 1{,}838$, $\sigma_D \approx 224{,}7$ MPa, $\sigma_{a,\text{nom}} \approx 65{,}8$ MPa) : $s \approx 1{,}89$. Pour $d = 50$ mm ($K_t \approx 1{,}870$, $\sigma_D \approx 222{,}2$ MPa, $\sigma_{a,\text{nom}} \approx 48{,}0$ MPa) : $s \approx 2{,}52$.
+- [1] Résultat :
+
+  $$s(45) \approx 1{,}89 \qquad s(50) \approx 2{,}52 \qquad s(55) \approx 3{,}26 \geq 3$$
+
+::::
+
+**Conclusion.** Le moment vaut 588,6 N·m au pied du congé, et l'essieu voit $1{,}59 \cdot 10^8$ cycles : la vérification se fait en vie illimitée.
+
+Quand $d$ grandit, $K_t$ monte un peu et $\sigma_D$ baisse un peu, mais la contrainte nominale chute comme $1/d^3$. Le premier diamètre qui donne $s \geq 3$ est $d = 55$ mm, avec $s \approx 3{,}26$.
+
+:::
+
+```python run
+import math
+
+MASS = 4000.0               # kg, chariot en charge
+GRAVITY = 9.81              # m/s²
+WHEELS = 4
+OVERHANG = 60.0             # mm, de la roue au palier
+WHEEL_DIAMETER = 0.2        # m
+DISTANCE_PER_DAY = 20000.0  # m
+DAYS_PER_YEAR = 250
+YEARS = 20
+RM = 900.0                  # MPa, 42CrMo4 +QT
+STEP = 10.0                 # mm, D = d + 10
+FILLET = 3.0                # mm
+PILKEY = (2.286, -2.849, 2.238, -0.699)   # C1 à C4 pour h/r = 5/3
+MACHINED = (4.51, -0.265)   # Marin, surface usinée
+SMALL_SIZE = (1.24, -0.107)   # Marin, taille de 2,79 à 51 mm
+LARGE_SIZE = (1.51, -0.157)   # Marin, taille de 51 à 254 mm
+SIZE_LIMIT = 51.0           # mm
+K_C, K_D, K_E = 1.0, 1.0, 0.814   # flexion, 20 °C, fiabilité 99 %
+ENDURANCE_RATIO = 0.5       # sigma'D = 0,5 Rm
+PETERSON_CONSTANT = 0.025   # mm
+PETERSON_RM = 2070.0        # MPa
+PETERSON_EXPONENT = 1.8
+DIAMETERS = (45.0, 50.0, 55.0)   # mm
+SAFETY = 3.0
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+load = MASS * GRAVITY / WHEELS
+moment = load * OVERHANG                     # N.mm, entre les paliers
+cycles = DISTANCE_PER_DAY / (math.pi * WHEEL_DIAMETER) * DAYS_PER_YEAR * YEARS
+print(f"P = {fr(load, 0)} N, M = {fr(moment / 1000)} N·m, N = {fr(cycles / 1e8, 2)}·10^8 cycles")
+
+k_a = MACHINED[0] * RM ** MACHINED[1]
+length = PETERSON_CONSTANT * (PETERSON_RM / RM) ** PETERSON_EXPONENT
+q = 1 / (1 + length / FILLET)
+print(f"ka = {fr(k_a, 3)}, q = {fr(q, 3)}")
+for d in DIAMETERS:
+    x = 2 * (STEP / 2) / (d + STEP)
+    kt = sum(c * x ** k for k, c in enumerate(PILKEY))
+    kf = 1 + q * (kt - 1)
+    size = SMALL_SIZE if d <= SIZE_LIMIT else LARGE_SIZE
+    k_b = size[0] * d ** size[1]
+    sigma_d = k_a * k_b * K_C * K_D * K_E * ENDURANCE_RATIO * RM
+    sigma_nom = 32 * moment / (math.pi * d ** 3)
+    safety = sigma_d / (kf * sigma_nom)
+    verdict = "convient" if safety >= SAFETY else "insuffisant"
+    print(f"d = {fr(d, 0)} mm : Kt = {fr(kt, 3)}, Kf = {fr(kf, 3)}, sigma D = {fr(sigma_d)} MPa,")
+    print(f"  sigma nom = {fr(sigma_nom)} MPa, s = {fr(safety, 2)} ({verdict})")
+```
+
+![Exercice 7 : graphe exact du coefficient de sécurité en fatigue s(d) de l'essieu en 42CrMo4 en fonction du diamètre d des portées, de 40 à 60 mm, avec D = d + 10 mm, r = 3 mm et M = 588,6 N·m ; tirets rouges : s = 3 ; points : d = 45 mm, s ≈ 1,89 ; d = 50 mm, s ≈ 2,52 ; d = 55 mm, s ≈ 3,26 (choix) ; la courbe coupe s = 3 vers d ≈ 53,3 mm](img/fat-essieu-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Le coefficient $s$ croît vite avec $d$, à peu près comme $d^3$ : la baisse de la contrainte nominale l'emporte sur la hausse de $K_t$ et la baisse de $k_b$.
+- **Tirets rouges.** Le seuil $s = 3$, franchi entre 50 et 55 mm.
+- **Points.** 45 et 50 mm restent sous le seuil ; 55 mm le dépasse avec $s \approx 3{,}26$.
+- **Interprétation.** Gagner 5 mm de diamètre fait passer de 2,52 à 3,26 : en fatigue, quelques millimètres décident de la marge.
 
 # Ce qu'il faut retenir
 
@@ -716,13 +1169,17 @@ print(f"C45, r = 5 mm : s = {safety_r5:.2f}")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Décrire un cycle | $\sigma_m$, $\sigma_a$, $R = \sigma_{\min}/\sigma_{\max}$ | Exercice 1 |
+| Décrire un cycle | $\sigma_m$, $\sigma_a$, $R = \sigma_{\min}/\sigma_{\max}$ | Exercice 2 |
+| Lire la durée d'un essai d'éprouvette | $N = \tfrac{1}{2}(\sigma_a/\sigma'_f)^{1/b}$, $t = N/f$ | Exercice 1 |
 | Estimer la courbe d'un acier sans essai | $0{,}9\,R_m$ à $10^3$ cycles, $0{,}5\,R_m$ à $10^6$ cycles | Exemple travaillé |
 | Trouver les paramètres de Basquin | $b = \log(\sigma_2/\sigma_1)/\log(N_2/N_1)$, $\sigma'_f = \sigma_1/(2N_1)^b$ | Les formules |
-| Calculer une durée de vie | $N = \frac{1}{2}(\sigma_a/\sigma'_f)^{1/b}$ | Exemple travaillé, exercice 2 |
-| Passer de l'éprouvette à la pièce | $\sigma_D = k_a k_b k_c k_d k_e\,\sigma'_D$ | Exercice 2 |
-| Tenir compte d'un congé | $K_f = 1 + q(K_t - 1)$, $q = 1/(1 + a/r)$ | Exercice 3 |
-| Vérifier une vie illimitée | $s = \sigma_D/(K_f\,\sigma_{a,\text{nom}}) \geq 3$ | Exercice 3 |
+| Calculer une durée de vie | $N = \frac{1}{2}(\sigma_a/\sigma'_f)^{1/b}$ | Exemple travaillé, exercice 3 |
+| Passer de l'éprouvette à la pièce | $\sigma_D = k_a k_b k_c k_d k_e\,\sigma'_D$ | Exercice 3 |
+| Tenir compte d'un congé | $K_f = 1 + q(K_t - 1)$, $q = 1/(1 + a/r)$ | Exercice 6 |
+| Vérifier une vie illimitée | $s = \sigma_D/(K_f\,\sigma_{a,\text{nom}}) \geq 3$ | Exercice 6 |
+| Vérifier une pièce en traction alternée | $k_b = 1$, $k_c = 0{,}85$, $s = \sigma_D/\sigma_a$ | Exercice 4 |
+| Calculer la vie d'une pièce entaillée | Basquin de la pièce avec $\sigma_a = K_f\,\sigma_{a,\text{nom}}$ | Exercice 5 |
+| Choisir le diamètre d'un essieu tournant | $s(d) = \sigma_D(d)/(K_f(d)\,\sigma_{a,\text{nom}}(d)) \geq 3$ | Exercice 7 |
 
 # Ressources et liens
 
