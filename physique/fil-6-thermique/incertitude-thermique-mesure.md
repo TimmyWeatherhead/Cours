@@ -12,7 +12,7 @@ resume: Une cote se définit à 20 °C. Mesurée plus chaud, une pièce en acier
 
 # Ce que la notion représente
 
-**Place dans les programmes.** Les programmes de physique-chimie de la voie générale (2019) traitent l'incertitude-type dès la Seconde, par une approche statistique (évaluation de type A) ; la Première ajoute l'évaluation par une autre approche que statistique (type B), et la Terminale les incertitudes-types composées, à l'aide d'une formule fournie. La Terminale étudie aussi les transferts thermiques, la capacité thermique et la loi phénoménologique de Newton, qui servent à l'exercice 2. Ces programmes ne traitent ni la dilatation thermique, ni la loi rectangulaire $u = a / \sqrt{3}$, ni l'incertitude élargie, ni la décision de conformité : ce cours de 2e année de BUT GMP les présente ; la dilatation est vue en avance dans le cours [dilatation thermique](dilatation-thermique.md) de ce site, rangé en Terminale.
+**Place dans les programmes.** Les programmes de physique-chimie de la voie générale (2019) traitent l'incertitude-type dès la Seconde, par une approche statistique (évaluation de type A) ; la Première ajoute l'évaluation par une autre approche que statistique (type B), et la Terminale les incertitudes-types composées, à l'aide d'une formule fournie. La Terminale étudie aussi les transferts thermiques, la capacité thermique et la loi phénoménologique de Newton, qui servent à l'exercice 3. Ces programmes ne traitent ni la dilatation thermique, ni la loi rectangulaire $u = a / \sqrt{3}$, ni l'incertitude élargie, ni la décision de conformité : ce cours de 2e année de BUT GMP les présente ; la dilatation est vue en avance dans le cours [dilatation thermique](dilatation-thermique.md) de ce site, rangé en Terminale.
 
 ## Une cote se définit à 20 °C
 
@@ -28,7 +28,7 @@ La dilatation thermique n'est pas au programme de physique-chimie de Terminale :
 ::: niveau BAC+1
 Le cours [dilatation thermique](dilatation-thermique.md) a établi la loi $\Delta L = \alpha \, L \, \Delta\theta$. Toutes les cotes d'un dessin de définition sont données à **20 °C**, la température de référence de la norme ISO 1 : une cote décrit la pièce à 20 °C, et non dans l'état où on la mesure. Un arbre en acier de 50 mm, $\alpha = 12 \times 10^{-6}$ par °C, mesure 50 mm à 20 °C ; à 23 °C, il est plus long de $12 \times 10^{-6} \times 50\,000 \times 3 = 1{,}8$ µm.
 
-En 1re année, le cours [chaleur et transferts](chaleur-transferts.md) a montré qu'une pièce ne prend la température de l'air qui l'entoure qu'avec retard, selon une constante de temps $\tau = m \, c / (h \, S)$ : dans l'exercice 2, une pièce de 20 kg d'acier met ≈ 61 min à perdre ≈ 63 % de son écart de température. Dans un atelier, la pièce, l'étalon et l'instrument ne sont donc presque jamais à 20 °C : la température devient une **source d'erreur** à traiter comme les autres, ce que fait ce cours de 2e année.
+En 1re année, le cours [chaleur et transferts](chaleur-transferts.md) a montré qu'une pièce ne prend la température de l'air qui l'entoure qu'avec retard, selon une constante de temps $\tau = m \, c / (h \, S)$ : dans l'exercice 3, une pièce de 20 kg d'acier met ≈ 61 min à perdre ≈ 63 % de son écart de température. Dans un atelier, la pièce, l'étalon et l'instrument ne sont donc presque jamais à 20 °C : la température devient une **source d'erreur** à traiter comme les autres, ce que fait ce cours de 2e année.
 :::
 
 ::: niveau BAC+2
@@ -243,7 +243,76 @@ La température moyenne fournit presque toute l'incertitude thermique ; l'écart
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le choix de l'étalon
+## Exercice 1 — Une pièce en aluminium contre un étalon en acier
+
+**Difficulté : 1/5**
+
+**Énoncé.** On compare une longueur de 100 mm d'une pièce en aluminium, $\alpha_p = 23 \times 10^{-6}$ par °C, à un étalon en acier, $\alpha_e = 12 \times 10^{-6}$ par °C. La pièce et l'étalon sont à la même température, celle de l'atelier : 22 °C ± 1 °C.
+
+1. Calculer $L \, \Delta\alpha$ en µm par °C.
+2. De combien la lecture est-elle trop grande à 22 °C ?
+3. Calculer l'incertitude-type sur la température, puis sa contribution en micromètres.
+
+**Solution**
+
+1. **Sensibilité.** $L \, \Delta\alpha = 100\,000 \times 11 \times 10^{-6} = 1{,}1$ µm par °C.
+2. **Correction.** $1{,}1 \times (22 - 20) = 2{,}2$ µm : on retire 2,2 µm à la lecture.
+3. **Incertitude.** $u_\theta = 1 / \sqrt{3} \approx 0{,}577$ °C, donc $1{,}1 \times 0{,}577 \approx 0{,}635$ µm.
+
+::: demonstration
+
+**Données.** $L = 100\,000$ µm ; $\alpha_p = 23 \times 10^{-6}$ par °C ; $\alpha_e = 12 \times 10^{-6}$ par °C ; $\theta = 22$ °C ± 1 °C ; $\delta = 0$.
+
+**On cherche.** La correction à apporter à la lecture et la contribution de la température à l'incertitude.
+
+**Raisonnement.** Démonstration directe : on applique la formule de l'écart thermique avec $\delta = 0$, puis la loi rectangulaire.
+
+**Étape 1, sensibilité.** $\Delta\alpha = 23 \times 10^{-6} - 12 \times 10^{-6} = 11 \times 10^{-6}$ par °C, d'où $L \, \Delta\alpha = 1{,}1$ µm par °C.
+
+**Étape 2, correction.** Avec $\delta = 0$, l'écart thermique vaut :
+
+$$\Delta L = L \, \Delta\alpha \, (\theta - 20) = 1{,}1 \times 2 = 2{,}2 \text{ µm}$$
+
+**Étape 3, incertitude.** La température est connue à ± 1 °C, sans valeur plus probable :
+
+$$u_\theta = \frac{1}{\sqrt{3}} \approx 0{,}577 \text{ °C} \qquad L \, \Delta\alpha \, u_\theta \approx 1{,}1 \times 0{,}577 \approx 0{,}635 \text{ µm}$$
+
+**Conclusion.** La lecture est trop grande de 2,2 µm, qu'on retire ; il reste une incertitude-type d'environ 0,635 µm due à la température.
+
+:::
+
+```python run
+from math import sqrt
+
+LENGTH_UM = 100_000
+ALPHA_PART = 23e-6
+ALPHA_GAUGE = 12e-6
+TEMPERATURE_C = 22
+HALF_RANGE_C = 1
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+sensitivity = LENGTH_UM * (ALPHA_PART - ALPHA_GAUGE)
+u_theta = HALF_RANGE_C / sqrt(3)
+print(f"sensibilité : {fr(sensitivity, 1)} µm par °C")
+print(f"correction : {fr(sensitivity * (TEMPERATURE_C - 20), 1)} µm")
+print(f"u_theta = {fr(u_theta)} °C -> contribution {fr(sensitivity * u_theta)} µm")
+```
+
+![Exercice 1 : écart de lecture en fonction de la température de l'atelier, droite de pente 1,1 µm par °C qui passe par 0 à 20 °C ; 2,2 µm à 22 °C ; la bande 21-23 °C donne de 1,1 à 3,3 µm](img/inc-aluminium.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** L'écart vaut zéro à 20 °C, la température de référence, et croît de 1,1 µm par degré.
+- **Le point rouge.** À 22 °C, la lecture est trop grande de 2,2 µm.
+- **Interprétation.** La bande grisée montre ce que l'on ignore : entre 21 et 23 °C, l'écart vaut de 1,1 à 3,3 µm ; l'incertitude-type en résume l'ampleur.
+
+## Exercice 2 — Le choix de l'étalon
+
+**Difficulté : 2/5**
 
 On contrôle une cote de 50 mm dans l'atelier, à 23 °C ± 2 °C, la pièce et l'étalon différant de ± 0,5 °C au plus. Coefficients : acier $12 \times 10^{-6}$, carbure $5 \times 10^{-6}$, aluminium $23 \times 10^{-6}$ par °C.
 
@@ -315,7 +384,9 @@ for name, alpha_part, alpha_standard in PAIRS:
 - **La première barre.** Avec $\Delta\alpha = 0$, il ne reste que l'effet de l'écart $\delta$ entre pièce et étalon.
 - **Interprétation.** Choisir l'étalon du matériau de la pièce divise l'incertitude thermique par ≈ 2,4 par rapport au carbure.
 
-## Exercice 2 — La pièce qui sort de la machine
+## Exercice 3 — La pièce qui sort de la machine
+
+**Difficulté : 3/5**
 
 Une pièce de 20 kg d'acier ($c = 460$ J/(kg·K)) sort d'usinage à 28 °C dans un atelier à 20 °C. Posée sur le marbre, elle échange avec l'air : $h S = 2{,}5$ W/K. On veut contrôler une cote de 200 mm.
 
@@ -422,7 +493,152 @@ for temperature in (START_TEMPERATURE, TARGET_TEMPERATURE):
 - **La bande verte.** 20,5 °C ne sont atteints qu'au bout de ≈ 170 min, presque trois heures.
 - **Interprétation.** Mesurer à la sortie de la machine fausse la cote de 19,2 µm : il faut attendre, ou corriger avec la température mesurée.
 
-## Exercice 3 — Le contrôle d'un arbre Ø 50 g6 (exercice pivot : corriger pour décider)
+## Exercice 4 — Où gagner sur le budget d'incertitude
+
+**Difficulté : 3/5**
+
+**Énoncé.** On contrôle un diamètre de 120 mm d'une pièce en acier, $\alpha_p = 12 \times 10^{-6}$ par °C, par comparaison à un étalon en carbure, $\alpha_e = 5 \times 10^{-6}$ par °C. On a $u_{\text{rép}} = 0{,}6$ µm et $u_{\text{étalon}} = 0{,}5$ µm, avec $k = 2$.
+
+1. Dans l'atelier, la température est connue à ± 3 °C et l'écart pièce-étalon $\delta$ à ± 1 °C. Calculer $u_{\text{therm}}$, $u_c$ et $U$.
+2. Quelle source pèse le plus ?
+3. En salle de métrologie, la température est connue à ± 0,5 °C et $\delta$ à ± 0,2 °C. Recalculer $U$.
+
+**Solution**
+
+1. **Atelier.** $L \, \Delta\alpha = 0{,}84$ µm/°C et $L \, \alpha_e = 0{,}6$ µm/°C ; $u_\theta \approx 1{,}732$ °C et $u_\delta \approx 0{,}577$ °C ; contributions ≈ 1,455 et ≈ 0,346 µm ; $u_{\text{therm}} \approx 1{,}496$ µm, $u_c \approx 1{,}687$ µm, $U \approx 3{,}37$ µm.
+2. **Source dominante.** La température moyenne : 1,455 µm, plus que la répétabilité et l'étalon réunis.
+3. **Salle de métrologie.** Contributions ≈ 0,242 et ≈ 0,069 µm, $u_{\text{therm}} \approx 0{,}252$ µm, $u_c \approx 0{,}821$ µm, $U \approx 1{,}64$ µm : l'incertitude élargie est divisée par environ 2.
+
+::: demonstration
+
+**Données.** $L = 120\,000$ µm ; $\Delta\alpha = 7 \times 10^{-6}$ par °C ; $\alpha_e = 5 \times 10^{-6}$ par °C ; $u_{\text{rép}} = 0{,}6$ µm ; $u_{\text{étalon}} = 0{,}5$ µm ; $k = 2$ ; demi-étendues 3 °C et 1 °C, puis 0,5 °C et 0,2 °C.
+
+**On cherche.** L'incertitude élargie dans les deux locaux et la source dominante.
+
+**Raisonnement.** Démonstration directe : on convertit chaque demi-étendue en incertitude-type, on la multiplie par sa sensibilité, puis on compose les contributions indépendantes.
+
+**Étape 1, sensibilités.** $L \, \Delta\alpha = 120\,000 \times 7 \times 10^{-6} = 0{,}84$ µm/°C et $L \, \alpha_e = 120\,000 \times 5 \times 10^{-6} = 0{,}6$ µm/°C.
+
+**Étape 2, atelier.** $u_\theta = 3 / \sqrt{3} \approx 1{,}732$ °C et $u_\delta = 1 / \sqrt{3} \approx 0{,}577$ °C, d'où :
+
+$$u_{\text{therm}} = \sqrt{(0{,}84 \times 1{,}732)^2 + (0{,}6 \times 0{,}577)^2} \approx \sqrt{1{,}455^2 + 0{,}346^2} \approx 1{,}496 \text{ µm}$$
+
+Puis $u_c = \sqrt{1{,}496^2 + 0{,}6^2 + 0{,}5^2} \approx 1{,}687$ µm et $U = 2 u_c \approx 3{,}37$ µm.
+
+**Étape 3, salle de métrologie.** $u_\theta \approx 0{,}289$ °C et $u_\delta \approx 0{,}115$ °C, d'où des contributions ≈ 0,242 µm et ≈ 0,069 µm, $u_{\text{therm}} \approx 0{,}252$ µm et :
+
+$$u_c = \sqrt{0{,}252^2 + 0{,}6^2 + 0{,}5^2} \approx 0{,}821 \text{ µm} \qquad U \approx 1{,}64 \text{ µm}$$
+
+**Conclusion.** Dans l'atelier, la température moyenne domine le budget et $U \approx 3{,}37$ µm ; en salle de métrologie, $U \approx 1{,}64$ µm, et ce sont alors la répétabilité et l'étalon qui pèsent le plus.
+
+:::
+
+```python run
+from math import sqrt
+
+LENGTH_UM = 120_000
+DELTA_ALPHA = 7e-6
+ALPHA_GAUGE = 5e-6
+U_REPEAT = 0.6
+U_GAUGE = 0.5
+K = 2
+ROOMS = {"atelier": (3, 1), "salle de métrologie": (0.5, 0.2)}
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+for room, (half_theta, half_delta) in ROOMS.items():
+    c_theta = LENGTH_UM * DELTA_ALPHA * half_theta / sqrt(3)
+    c_delta = LENGTH_UM * ALPHA_GAUGE * half_delta / sqrt(3)
+    u_therm = sqrt(c_theta ** 2 + c_delta ** 2)
+    u_c = sqrt(u_therm ** 2 + U_REPEAT ** 2 + U_GAUGE ** 2)
+    print(f"{room} : {fr(c_theta)} et {fr(c_delta)} µm ; u_therm = {fr(u_therm)} µm ; "
+          f"u_c = {fr(u_c)} µm ; U = {fr(K * u_c, 2)} µm")
+```
+
+![Exercice 4 : budgets d'incertitude comparés ; atelier : température moyenne ≈ 1,455 µm, écart pièce-étalon ≈ 0,346 µm, répétabilité 0,6 µm, étalon 0,5 µm, U ≈ 3,37 µm ; salle de métrologie : ≈ 0,242 µm, ≈ 0,069 µm, 0,6 µm, 0,5 µm, U ≈ 1,64 µm](img/inc-budgets.svg)
+
+**Sur le schéma.**
+
+- **Les barres de l'atelier.** La barre de la température moyenne écrase les trois autres.
+- **Les barres de la salle.** La température moyenne passe sous la répétabilité et l'étalon.
+- **Interprétation.** Pour réduire une incertitude, on s'attaque d'abord à la plus grosse contribution : ici, la stabilité thermique du local.
+
+## Exercice 5 — Attendre ou corriger
+
+**Difficulté : 4/5**
+
+**Énoncé.** On contrôle une longueur de 300 mm d'une pièce en acier avec un étalon en acier, $\alpha = 12 \times 10^{-6}$ par °C, posé depuis longtemps sur le marbre. La pièce arrive de l'usinage plus chaude que l'étalon de $\delta_0 = 10$ °C. Son écart à l'étalon décroît selon $\delta(t) = 10 \, e^{-t/\tau}$, avec $\tau = 3\,000$ s.
+
+1. Sans correction, l'erreur de lecture vaut $L \, \alpha \, \delta$. Calculer cette erreur à l'arrivée de la pièce.
+2. On veut une erreur de 0,5 µm au plus sans correction. Combien de temps faut-il attendre ?
+3. On mesure plutôt $\delta$ avec deux thermomètres de contact, à ± 0,2 °C près, et on corrige tout de suite. Calculer l'incertitude-type qui reste. Quelle méthode choisir ?
+
+**Solution**
+
+1. **À l'arrivée.** $L \, \alpha = 300\,000 \times 12 \times 10^{-6} = 3{,}6$ µm/°C, donc l'erreur vaut $3{,}6 \times 10 = 36$ µm.
+2. **Attente.** Il faut $\delta \le 0{,}5 / 3{,}6 \approx 0{,}139$ °C, soit $t = 3\,000 \ln (10 / 0{,}139) = 3\,000 \ln 72 \approx 12\,830$ s, environ 3 h 34 min.
+3. **Correction.** $u_\delta = 0{,}2 / \sqrt{3} \approx 0{,}115$ °C, donc $3{,}6 \times 0{,}115 \approx 0{,}416$ µm, sous 0,5 µm : corriger évite plus de 3 h 30 d'attente.
+
+::: demonstration
+
+**Données.** $L = 300\,000$ µm ; $\alpha = 12 \times 10^{-6}$ par °C pour la pièce et l'étalon ; $\delta(t) = 10 \, e^{-t/\tau}$ ; $\tau = 3\,000$ s ; erreur admise 0,5 µm ; thermomètres à ± 0,2 °C.
+
+**On cherche.** L'erreur à l'arrivée, l'attente nécessaire sans correction, puis l'incertitude après correction.
+
+**Raisonnement.** Démonstration directe : avec $\Delta\alpha = 0$, seul le terme en $\delta$ de l'écart thermique reste ; on résout l'inéquation sur $\delta(t)$ avec le logarithme, puis on applique la loi rectangulaire.
+
+**Étape 1, erreur à l'arrivée.** Avec $\Delta\alpha = 0$, l'écart thermique se réduit à $L \, \alpha \, \delta = 3{,}6 \, \delta$ µm, soit 36 µm pour $\delta = 10$ °C.
+
+**Étape 2, attente.** On veut $3{,}6 \times 10 \, e^{-t/\tau} \le 0{,}5$. La fonction $t \mapsto e^{-t/\tau}$ décroît, donc :
+
+$$e^{-t/\tau} \le \frac{0{,}5}{36} = \frac{1}{72} \quad \Longleftrightarrow \quad t \ge \tau \ln 72 \approx 12\,830 \text{ s}$$
+
+**Étape 3, correction.** On retire $3{,}6 \, \delta_{\text{mesuré}}$ à la lecture. Il reste l'incertitude sur $\delta$, connu à ± 0,2 °C :
+
+$$u = L \, \alpha \, \frac{0{,}2}{\sqrt{3}} \approx 3{,}6 \times 0{,}115 \approx 0{,}416 \text{ µm}$$
+
+**Conclusion.** Sans correction, il faut attendre environ 12 830 s, plus de 3 h 30 ; en mesurant l'écart de température et en corrigeant, on contrôle tout de suite avec une incertitude-type d'environ 0,416 µm.
+
+:::
+
+```python run
+from math import exp, log, sqrt
+
+LENGTH_UM = 300_000
+ALPHA = 12e-6
+DELTA_0_C = 10
+TAU_S = 3000
+MAX_ERROR_UM = 0.5
+THERMOMETER_HALF_RANGE_C = 0.2
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+sensitivity = LENGTH_UM * ALPHA
+print(f"erreur à l'arrivée : {fr(sensitivity * DELTA_0_C, 1)} µm")
+wait = TAU_S * log(sensitivity * DELTA_0_C / MAX_ERROR_UM)
+print(f"attente sans correction : {fr(wait, 0)} s, soit {fr(wait / 3600, 2)} h")
+print(f"vérification : erreur après attente {fr(sensitivity * DELTA_0_C * exp(-wait / TAU_S))} µm")
+u_corrected = sensitivity * THERMOMETER_HALF_RANGE_C / sqrt(3)
+print(f"avec correction immédiate : u = {fr(u_corrected)} µm")
+```
+
+![Exercice 5 : erreur de lecture sans correction en fonction du temps d'attente, 36 µm à l'arrivée puis décroissance exponentielle ; elle passe sous 0,5 µm à ≈ 12 830 s ; avec correction immédiate, l'incertitude-type vaut ≈ 0,416 µm dès l'arrivée](img/inc-attente.svg)
+
+**Sur le graphe.**
+
+- **La courbe bleue.** L'erreur sans correction décroît comme l'écart de température : 36 µm au départ, divisée par $e$ toutes les 3 000 s.
+- **Le point rouge.** Elle passe sous 0,5 µm au bout d'environ 12 830 s.
+- **Interprétation.** La droite verte de la correction est déjà sous la limite à l'arrivée : mesurer la température coûte moins cher qu'attendre.
+
+## Exercice 6 — Le contrôle d'un arbre Ø 50 g6
+
+**Difficulté : 4/5**
 
 Un arbre Ø 50 g6 en acier doit avoir des écarts entre − 25 µm et − 9 µm, soit un diamètre de 49,975 à 49,991 mm. On le contrôle au comparateur, réglé sur un étalon en carbure de 50 mm. Le budget comprend la répétabilité, $u_{\text{rép}} = 0{,}5$ µm, et l'étalon, $u_{\text{étalon}} = 0{,}4$ µm ; on prend $k = 2$.
 
@@ -538,6 +754,111 @@ decide(-23.6, 20, 0.2, 0.1)     # metrology room
 - **L'intervalle bleu.** En salle, l'incertitude plus petite et la mesure sans correction tiennent dans la bande.
 - **Interprétation.** Près d'une limite, la température décide : corriger évite une erreur, la salle de métrologie permet de conclure.
 
+## Exercice 7 — Accepter ou refuser un arbre Ø 80 g5 (exercice pivot : la correction change le verdict)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un arbre en acier, $\alpha_p = 12 \times 10^{-6}$ par °C, doit mesurer Ø 80 g5 : écarts de − 23 µm à − 10 µm. On le contrôle au comparateur, réglé sur un étalon en carbure de 80 mm, $\alpha_e = 5 \times 10^{-6}$ par °C, d'incertitude-type 0,3 µm. L'atelier est à 24 °C ± 1 °C, et l'écart pièce-étalon $\delta$ est connu à ± 0,3 °C. Cinq lectures successives donnent, en µm : − 9,0 ; − 8,6 ; − 8,8 ; − 9,2 ; − 8,4. On prend $k = 2$ et on suit la règle de décision de l'ISO 14253-1 : on accepte la pièce seulement si tout l'intervalle $[x - U \, ; x + U]$ est dans la tolérance.
+
+![Exercice 7 : contrôle de l'arbre Ø 80 g5 en acier au comparateur, réglé sur un étalon en carbure de 80 mm ; atelier à 24 °C ± 1 °C ; cinq lectures entre − 9,2 et − 8,4 µm](img/inc-arbre-g5.svg)
+
+**Rappel.** [Échantillonnage](../../mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md) : la moyenne de $n$ valeurs indépendantes varie $\sqrt{n}$ fois moins qu'une valeur seule ; l'incertitude-type de la moyenne vaut $s / \sqrt{n}$, où $s$ est l'écart type estimé avec $n - 1$.
+
+**Rappel.** [Cotes limites et tolérances](../../mathematiques/fil-7-dimensionnel/tolerances-cotes-limites.md) : la cote est conforme si elle est comprise entre ses deux écarts, ici − 23 µm et − 10 µm.
+
+1. Calculer la moyenne des lectures, leur écart type $s$, puis $u_{\text{rép}} = s / \sqrt{5}$.
+2. Calculer la correction thermique et la mesure corrigée.
+3. Calculer $u_c$ et $U$.
+4. Conclure avec et sans la correction.
+
+**Solution**
+
+1. **Répétabilité.** Moyenne − 8,8 µm ; $s = \sqrt{0{,}4 / 4} \approx 0{,}316$ µm ; $u_{\text{rép}} \approx 0{,}141$ µm.
+2. **Correction.** $L \, \Delta\alpha = 80\,000 \times 7 \times 10^{-6} = 0{,}56$ µm/°C ; correction $0{,}56 \times 4 = 2{,}24$ µm ; mesure corrigée $- 8{,}8 - 2{,}24 = - 11{,}04$ µm.
+3. **Budget.** Température : $0{,}56 \times 0{,}577 \approx 0{,}323$ µm ; écart pièce-étalon : $0{,}4 \times 0{,}173 \approx 0{,}069$ µm ; $u_c = \sqrt{0{,}323^2 + 0{,}069^2 + 0{,}141^2 + 0{,}3^2} \approx 0{,}468$ µm et $U \approx 0{,}94$ µm.
+4. **Verdict.** Corrigé : $[- 11{,}98 \, ; - 10{,}10]$ µm, entièrement dans $[- 23 \, ; - 10]$ : la pièce est conforme. Sans correction : $[- 9{,}74 \, ; - 7{,}86]$ µm, entièrement au-dessus de − 10 µm : on la refuserait à tort.
+
+**Décision : accepter l'arbre ; mesure corrigée − 11,04 µm ± 0,94 µm, dans la tolérance g5.**
+
+::: demonstration
+
+**Données.** $L = 80\,000$ µm ; $\Delta\alpha = 7 \times 10^{-6}$ par °C ; $\alpha_e = 5 \times 10^{-6}$ par °C ; $\theta = 24$ °C ± 1 °C ; $\delta$ à ± 0,3 °C ; cinq lectures ; $u_{\text{étalon}} = 0{,}3$ µm ; $k = 2$ ; tolérance de − 23 µm à − 10 µm.
+
+**On cherche.** La mesure corrigée, son incertitude élargie, et le verdict de conformité avec et sans correction.
+
+**Raisonnement.** Démonstration directe : on estime la répétabilité par l'écart type de la moyenne, on corrige l'écart thermique, on compose le budget, puis on compare l'intervalle $[x - U \, ; x + U]$ aux limites de la tolérance.
+
+**Étape 1, répétabilité.** La moyenne vaut $- 44 / 5 = - 8{,}8$ µm. Les écarts à la moyenne sont − 0,2 ; 0,2 ; 0 ; − 0,4 ; 0,4, dont les carrés font 0,4 au total :
+
+$$s = \sqrt{\frac{0{,}4}{5 - 1}} \approx 0{,}316 \text{ µm} \qquad u_{\text{rép}} = \frac{s}{\sqrt{5}} \approx 0{,}141 \text{ µm}$$
+
+**Étape 2, correction.** On estime $\delta$ nul et on retire l'écart thermique $L \, \Delta\alpha \, (\theta - 20) = 0{,}56 \times 4 = 2{,}24$ µm. La mesure corrigée vaut $- 11{,}04$ µm.
+
+**Étape 3, budget.** $u_\theta = 1 / \sqrt{3} \approx 0{,}577$ °C et $u_\delta = 0{,}3 / \sqrt{3} \approx 0{,}173$ °C. Avec $L \, \alpha_e = 0{,}4$ µm/°C :
+
+$$u_c = \sqrt{(0{,}56 \times 0{,}577)^2 + (0{,}4 \times 0{,}173)^2 + 0{,}141^2 + 0{,}3^2} \approx 0{,}468 \text{ µm}$$
+
+Puis $U = 2 \, u_c \approx 0{,}94$ µm.
+
+**Étape 4, verdict.** Corrigé, l'intervalle va de $- 11{,}04 - 0{,}94 \approx - 11{,}98$ à $- 11{,}04 + 0{,}94 \approx - 10{,}10$ µm : ses deux bornes sont entre − 23 et − 10 µm. Sans correction, il irait de ≈ − 9,74 à ≈ − 7,86 µm, au-dessus de − 10 µm.
+
+**Conclusion.** L'arbre est conforme, avec une marge de 0,10 µm seulement ; oublier la correction de 2,24 µm aurait fait refuser une bonne pièce.
+
+:::
+
+```python run
+from math import sqrt
+from statistics import mean, stdev
+
+LENGTH_UM = 80_000
+DELTA_ALPHA = 7e-6
+ALPHA_GAUGE = 5e-6
+TEMPERATURE_C = 24
+HALF_THETA_C = 1
+HALF_DELTA_C = 0.3
+U_GAUGE = 0.3
+K = 2
+READINGS_UM = (-9.0, -8.6, -8.8, -9.2, -8.4)
+TOLERANCE_UM = (-23, -10)
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def verdict(low, high):
+    lower_limit, upper_limit = TOLERANCE_UM
+    if lower_limit <= low and high <= upper_limit:
+        return "conforme"
+    if high < lower_limit or low > upper_limit:
+        return "non conforme"
+    return "indécidable"
+
+
+average = mean(READINGS_UM)
+u_repeat = stdev(READINGS_UM) / sqrt(len(READINGS_UM))
+correction = LENGTH_UM * DELTA_ALPHA * (TEMPERATURE_C - 20)
+corrected = average - correction
+c_theta = LENGTH_UM * DELTA_ALPHA * HALF_THETA_C / sqrt(3)
+c_delta = LENGTH_UM * ALPHA_GAUGE * HALF_DELTA_C / sqrt(3)
+u_c = sqrt(c_theta ** 2 + c_delta ** 2 + u_repeat ** 2 + U_GAUGE ** 2)
+expanded = K * u_c
+print(f"moyenne {fr(average)} µm ; s = {fr(stdev(READINGS_UM), 3)} µm ; u_rép = {fr(u_repeat, 3)} µm")
+print(f"correction {fr(correction)} µm ; mesure corrigée {fr(corrected)} µm")
+print(f"u_c = {fr(u_c, 3)} µm ; U = {fr(expanded)} µm")
+for label, value in (("corrigé", corrected), ("sans correction", average)):
+    low, high = value - expanded, value + expanded
+    print(f"{label} : [{fr(low)} ; {fr(high)}] µm -> {verdict(low, high)}")
+```
+
+![Exercice 7 : tolérance g5 de l'arbre Ø 80, de − 23 µm à − 10 µm ; intervalle corrigé de − 11,98 à − 10,10 µm, dans la tolérance ; intervalle sans correction de − 9,74 à − 7,86 µm, au-dessus de la limite − 10 µm ; correction 2,24 µm](img/inc-arbre-g5-graphe.svg)
+
+**Sur le graphe.**
+
+- **La bande verte.** C'est la tolérance g5, de − 23 µm à − 10 µm.
+- **L'intervalle rouge.** Sans correction, toute la mesure tombe au-dessus de − 10 µm : refus.
+- **Interprétation.** L'intervalle bleu, corrigé de 2,24 µm, rentre entièrement dans la bande : la correction thermique change le verdict.
+
 # Ce qu'il faut retenir
 
 - Les cotes se définissent à 20 °C ; en comparaison, seules comptent la différence de matériaux et la différence de températures.
@@ -555,9 +876,13 @@ decide(-23.6, 20, 0.2, 0.1)     # metrology room
 |---|---|---|
 | Corriger une lecture faite hors de 20 °C | $\Delta L = L \Delta\alpha (\theta - 20)$ | Exemple travaillé |
 | Transformer une borne en incertitude-type | $u = a / \sqrt{3}$ | Les formules |
-| Choisir un étalon | même matériau que la pièce, $\Delta\alpha = 0$ | Exercice 1 |
-| Savoir quand mesurer une pièce chaude | $t = \tau \ln(\Delta\theta_0 / \Delta\theta)$ | Exercice 2 |
-| Décider de la conformité | intervalle $x \pm U$ dans la tolérance | Exercice 3 |
+| Corriger une lecture et chiffrer l'incertitude de température | $L \Delta\alpha (\theta - 20)$, $u = a / \sqrt{3}$ | Exercice 1 |
+| Choisir un étalon | même matériau que la pièce, $\Delta\alpha = 0$ | Exercice 2 |
+| Savoir quand mesurer une pièce chaude | $t = \tau \ln(\Delta\theta_0 / \Delta\theta)$ | Exercice 3 |
+| Trouver la source qui domine un budget | comparer les contributions $c_i \, u_i$ | Exercice 4 |
+| Choisir entre attendre et corriger | $u = L \alpha \, a_\delta / \sqrt{3}$ | Exercice 5 |
+| Décider de la conformité | intervalle $x \pm U$ dans la tolérance | Exercices 6 et 7 |
+| Estimer la répétabilité | $u_{\text{rép}} = s / \sqrt{n}$ | Exercice 7 |
 
 # Ressources et liens
 

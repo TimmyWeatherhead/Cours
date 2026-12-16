@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : budgets d&#x27;incertitude comparés ; atelier : température moyenne ≈ 1,455 µm, écart pièce-étalon ≈ 0,346 µm, répétabilité 0,6 µm, étalon 0,5 µm, U ≈ 3,37 µm ; salle de métrologie : ≈ 0,242 µm, ≈ 0,069 µm, 0,6 µm, 0,5 µm, U ≈ 1,64 µm</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : deux budgets d&#x27;incertitude</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="80.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">atelier : U ≈ 3,37 µm</text>
+<line x1="80.0" y1="330.0" x2="440.0" y2="330.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="95.0" y="111.8" width="60.0" height="218.2" fill="#ea580c" fill-opacity="0.45" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="125.0" y="103.8" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">1,455</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="125.0" y="352.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">température</text>
+<rect x="183.0" y="278.1" width="60.0" height="51.9" fill="#ea580c" fill-opacity="0.45" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="213.0" y="270.1" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">0,346</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="213.0" y="352.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">écart δ</text>
+<rect x="271.0" y="240.0" width="60.0" height="90.0" fill="#ea580c" fill-opacity="0.45" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="301.0" y="232.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">0,6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="301.0" y="352.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">répétabilité</text>
+<rect x="359.0" y="255.0" width="60.0" height="75.0" fill="#ea580c" fill-opacity="0.45" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="389.0" y="247.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">0,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="389.0" y="352.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">étalon</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="80.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">salle de métrologie : U ≈ 1,64 µm</text>
+<line x1="480.0" y1="330.0" x2="840.0" y2="330.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="495.0" y="293.7" width="60.0" height="36.3" fill="#2563eb" fill-opacity="0.45" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="525.0" y="285.7" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">0,242</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="525.0" y="352.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">température</text>
+<rect x="583.0" y="319.6" width="60.0" height="10.4" fill="#2563eb" fill-opacity="0.45" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="613.0" y="311.6" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">0,069</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="613.0" y="352.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">écart δ</text>
+<rect x="671.0" y="240.0" width="60.0" height="90.0" fill="#2563eb" fill-opacity="0.45" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="701.0" y="232.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">0,6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="701.0" y="352.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">répétabilité</text>
+<rect x="759.0" y="255.0" width="60.0" height="75.0" fill="#2563eb" fill-opacity="0.45" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="789.0" y="247.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">0,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="789.0" y="352.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">étalon</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="395.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">contributions en µm</text>
+</svg>
