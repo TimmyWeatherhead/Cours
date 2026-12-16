@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : volant A, couronne épaisse en acier de rayons 0,1 m et 0,2 m, épaisseur 0,05 m ; volant B, disque plein, de même masse et de rayon 0,2 m ; un anneau élémentaire de rayon r et de largeur dr sert au calcul du moment d&#x27;inertie</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : deux volants de même masse</text>
+<circle cx="240.0" cy="220.0" r="120.0" fill="#2563eb" fill-opacity="0.18" stroke="#2563eb" stroke-width="3"/>
+<circle cx="240.0" cy="220.0" r="60.0" fill="#ffffff" fill-opacity="1" stroke="#2563eb" stroke-width="2"/>
+<circle cx="240.0" cy="220.0" r="90.0" fill="none" fill-opacity="1" stroke="#ea580c" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="240.0" cy="220.0" r="5" fill="#1f2937"/>
+<line x1="240.0" y1="220.0" x2="300.0" y2="220.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="212.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">0,1 m</text>
+<line x1="240.0" y1="220.0" x2="136.1" y2="280.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="128.1" y="296.0" font-size="12" fill="#1f2937" text-anchor="end" font-weight="bold">0,2 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="372.0" y="140.0" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">anneau r, dr</text>
+<line x1="368.0" y1="136.0" x2="320.9" y2="173.0" stroke="#ea580c" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="374.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">A : couronne, épaisseur 0,05 m</text>
+<circle cx="640.0" cy="220.0" r="120.0" fill="#7c3aed" fill-opacity="0.18" stroke="#7c3aed" stroke-width="3"/>
+<circle cx="640.0" cy="220.0" r="5" fill="#1f2937"/>
+<line x1="640.0" y1="220.0" x2="760.0" y2="220.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="212.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">0,2 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="374.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">B : disque plein, épaisseur 0,0375 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="406.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">même masse : ≈ 37,0 kg en acier</text>
+</svg>

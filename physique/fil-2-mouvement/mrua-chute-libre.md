@@ -63,7 +63,7 @@ On dit alors que le mouvement est **uniformément accéléré**.
 ::: niveau 3ème
 Au collège, chaque action exercée sur un objet est modélisée par une **force**, qui a une direction, un sens et une valeur en newtons (N). Quand les forces qui s'exercent sur un objet se compensent, sa vitesse ne change pas ; quand elles ne se compensent pas, sa vitesse change. Cette règle n'est pas au programme de 3e : elle sera énoncée en Seconde sous le nom de principe d'inertie.
 
-Isaac Newton a précisé l'idée dans sa **deuxième loi** : plus la force non compensée est grande, plus la vitesse change vite ; plus la masse de l'objet est grande, moins elle change vite. Exemple du cours (exercice 3) : une vis à billes pousse un chariot de 40 kg avec une force de 200 N, et rien ne compense cette poussée. Le chariot gagne $200 \div 40 = 5$ m/s à chaque seconde. Si la force reste la même, ce gain reste le même à chaque seconde : le mouvement est uniformément accéléré. Ce calcul n'est pas au programme de 3e : il est vu en Première, avec la deuxième loi de Newton.
+Isaac Newton a précisé l'idée dans sa **deuxième loi** : plus la force non compensée est grande, plus la vitesse change vite ; plus la masse de l'objet est grande, moins elle change vite. Exemple du cours (exercice 6) : une vis à billes pousse un chariot de 40 kg avec une force de 200 N, et rien ne compense cette poussée. Le chariot gagne $200 \div 40 = 5$ m/s à chaque seconde. Si la force reste la même, ce gain reste le même à chaque seconde : le mouvement est uniformément accéléré. Ce calcul n'est pas au programme de 3e : il est vu en Première, avec la deuxième loi de Newton.
 :::
 
 ::: niveau Seconde
@@ -71,7 +71,7 @@ D'après le [principe d'inertie](../fil-1-forces-equilibre/principe-inertie-forc
 
 $$\sum \vec{F} \approx m \, \frac{\Delta \vec{v}}{\Delta t}$$
 
-Si la somme des forces est **constante** et dirigée selon la trajectoire, le vecteur $\Delta\vec{v}$ est le même pendant chaque intervalle de même durée : la vitesse varie de la même quantité à chaque seconde. Exemple du cours (exercice 3) : une vis à billes pousse un chariot de 40 kg avec une force de 200 N, seule force non compensée ; la valeur de sa vitesse augmente de $200 \div 40 = 5$ m/s à chaque seconde. Ce calcul et le rôle de la masse ne sont pas au programme de Seconde : ils sont étudiés en Première.
+Si la somme des forces est **constante** et dirigée selon la trajectoire, le vecteur $\Delta\vec{v}$ est le même pendant chaque intervalle de même durée : la vitesse varie de la même quantité à chaque seconde. Exemple du cours (exercice 6) : une vis à billes pousse un chariot de 40 kg avec une force de 200 N, seule force non compensée ; la valeur de sa vitesse augmente de $200 \div 40 = 5$ m/s à chaque seconde. Ce calcul et le rôle de la masse ne sont pas au programme de Seconde : ils sont étudiés en Première.
 :::
 
 ::: niveau Première
@@ -95,7 +95,7 @@ L'accélération reste la même.
 ::: niveau 3ème
 Un objet qui tombe est soumis à son **poids**, l'action à distance de la Terre, de valeur $P = m \times g$, avec $g \approx 9{,}81$ N/kg en France. Lorsque l'air ne le freine presque pas, ce qui est le cas pour un objet compact qui tombe de faible hauteur, le poids est la seule action qui compte : on parle de **chute libre**. Rien ne compense le poids : la vitesse de l'objet augmente, et de la même quantité à chaque seconde, ≈ 9,81 m/s.
 
-Exemple du cours (exercice 1) : une pièce de 200 g tombe d'un établi haut de 0,80 m. Au bout de 0,1 s, elle va à 0,981 m/s ; au bout de 0,2 s, à 1,962 m/s ; elle touche le sol après ≈ 0,40 s, à ≈ 3,96 m/s. Le nombre 9,81 sert donc deux fois : en N/kg pour calculer le poids, et en m/s gagnés par seconde (m/s²) pour la vitesse. Ce lien n'est pas au programme de 3e : il sera établi en Première avec la deuxième loi de Newton.
+Exemple du cours (exercice 2) : une pièce de 200 g tombe d'un établi haut de 0,80 m. Au bout de 0,1 s, elle va à 0,981 m/s ; au bout de 0,2 s, à 1,962 m/s ; elle touche le sol après ≈ 0,40 s, à ≈ 3,96 m/s. Le nombre 9,81 sert donc deux fois : en N/kg pour calculer le poids, et en m/s gagnés par seconde (m/s²) pour la vitesse. Ce lien n'est pas au programme de 3e : il sera établi en Première avec la deuxième loi de Newton.
 
 Ce gain de vitesse ne dépend pas de la masse. Une pièce de 2 kg a un poids dix fois plus grand, 19,62 N au lieu de 1,962 N, mais elle est aussi dix fois plus difficile à mettre en mouvement : elle tombe exactement comme la pièce de 200 g. Dans le vide, **tous les objets tombent de la même façon** ; une vis et un carter lâchés ensemble touchent le sol en même temps, tant que l'air ne freine ni l'un ni l'autre. Le mot « chute libre » n'est pas au programme de 3e : il est employé à partir de la Seconde.
 :::
@@ -103,7 +103,7 @@ Ce gain de vitesse ne dépend pas de la masse. Une pièce de 2 kg a un poids dix
 ::: niveau Seconde
 Un système est en **chute libre** lorsqu'il n'est soumis qu'à son poids $\vec{P} = m \, \vec{g}$, vertical et dirigé vers le bas, avec $g \approx 9{,}81$ N/kg : les frottements de l'air sont négligeables devant le poids, ce qui est le cas pour un objet compact qui tombe de faible hauteur. D'après le principe d'inertie, le poids n'étant pas compensé, le vecteur vitesse varie : il reste vertical, vers le bas, et sa valeur augmente.
 
-Exemple du cours (exercice 1) : une pièce de 200 g tombe d'un établi haut de 0,80 m. Sur la chronophotographie, où les positions sont relevées toutes les 0,1 s, elles sont de plus en plus espacées : la pièce parcourt ≈ 0,049 m pendant le premier intervalle, puis ≈ 0,147 m, ≈ 0,245 m et ≈ 0,343 m. Le mouvement est rectiligne et non uniforme, accéléré.
+Exemple du cours (exercice 2) : une pièce de 200 g tombe d'un établi haut de 0,80 m. Sur la chronophotographie, où les positions sont relevées toutes les 0,1 s, elles sont de plus en plus espacées : la pièce parcourt ≈ 0,049 m pendant le premier intervalle, puis ≈ 0,147 m, ≈ 0,245 m et ≈ 0,343 m. Le mouvement est rectiligne et non uniforme, accéléré.
 
 La deuxième loi de Newton, vue en Première, précise que la valeur de la vitesse gagne alors ≈ 9,81 m/s à chaque seconde, **quelle que soit la masse** : une pièce de 2 kg et la pièce de 200 g, lâchées ensemble, touchent le sol en même temps, après ≈ 0,40 s, tant que l'air ne freine ni l'une ni l'autre.
 :::
@@ -265,7 +265,65 @@ L'axe s'arrête en 10 cm et en 0,2 s.
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Une pièce tombe de l'établi
+## Exercice 1 — Un chariot qui démarre
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un chariot de transfert part de l'arrêt avec une accélération constante de 0,8 m/s², en ligne droite.
+
+1. Calculer sa vitesse au bout de 3 s.
+2. Calculer la distance parcourue pendant ces 3 s.
+
+**Solution**
+
+1. **Vitesse.** $v = v_0 + a\,t = 0 + 0{,}8 \times 3 = 2{,}4$ m/s.
+2. **Distance.** $x = a\,t^2 / 2 = 0{,}5 \times 0{,}8 \times 9 = 3{,}6$ m.
+
+::: demonstration
+
+**Données.** $v_0 = 0$ ; $a = 0{,}8$ m/s² ; $t = 3$ s ; $x_0 = 0$.
+
+**On cherche.** La vitesse et la distance au bout de 3 s.
+
+**Raisonnement.** Démonstration directe : on applique les relations du mouvement uniformément accéléré avec $v_0 = 0$ et $x_0 = 0$.
+
+**Étape 1, la vitesse.**
+
+$$v = v_0 + a\,t = 0{,}8 \times 3 = 2{,}4 \text{ m/s}$$
+
+**Étape 2, la distance.**
+
+$$x = x_0 + v_0\,t + \frac{1}{2}\,a\,t^2 = \frac{1}{2} \times 0{,}8 \times 3^2 = 3{,}6 \text{ m}$$
+
+**Conclusion.** Au bout de 3 s, le chariot roule à 2,4 m/s et a parcouru 3,6 m.
+
+:::
+
+```python run
+ACCELERATION = 0.8   # m/s²
+DURATION_S = 3
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+speed = ACCELERATION * DURATION_S
+distance = ACCELERATION * DURATION_S ** 2 / 2
+print(f"v = {fr(speed)} m/s, x = {fr(distance)} m")
+```
+
+![Exercice 1 : vitesse du chariot v = 0,8 t ; droite de 0 à 2,4 m/s en 3 s ; l'aire du triangle sous la droite vaut 3,6 m](img/mru-demarrage.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** La vitesse gagne 0,8 m/s chaque seconde : sa pente est l'accélération.
+- **Aire bleue.** Le triangle de base 3 s et de hauteur 2,4 m/s a une aire de 3,6 m, la distance parcourue.
+- **Interprétation.** La distance croît comme le carré du temps : en 6 s, le chariot parcourrait quatre fois plus.
+
+## Exercice 2 — Une pièce tombe de l'établi
+
+**Difficulté : 2/5**
 
 Une pièce compacte de 200 g glisse du bord d'un établi haut de 0,80 m et tombe verticalement. On néglige les frottements de l'air ; on prend $g = 9{,}81$ m/s².
 
@@ -356,7 +414,9 @@ for k in range(5):
 - **À droite.** La vitesse croît en ligne droite, avec une pente $g$ ; l'aire orange entre 0 et ≈ 0,40 s vaut 0,8 m.
 - **Interprétation.** L'aire sous la courbe de vitesse redonne la hauteur de l'établi : le calcul est cohérent.
 
-## Exercice 2 — Une course trop courte pour un palier
+## Exercice 3 — Une course trop courte pour un palier
+
+**Difficulté : 3/5**
 
 Un axe doit parcourir 90 mm. Son accélération et sa décélération sont limitées à 3 m/s², et sa vitesse à 0,6 m/s. Le programmeur prévoit un profil trapézoïdal.
 
@@ -461,7 +521,142 @@ if 2 * d_acc > stroke:
 - **Triangle bleu.** C'est le profil réel : il culmine à ≈ 0,52 m/s, et son aire orange vaut exactement 90 mm.
 - **Interprétation.** Sur une course trop courte, l'axe n'atteint jamais sa vitesse maximale : il accélère puis freine aussitôt.
 
-## Exercice 3 — Le déplacement d'un axe de machine (exercice pivot : usinage)
+## Exercice 4 — Un outil lâché d'une passerelle
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un technicien lâche une clé depuis la passerelle d'un pont roulant, à 5 m au-dessus du sol. On néglige l'action de l'air : la clé est en chute libre, avec $g = 9{,}81$ m/s².
+
+1. Calculer la durée de la chute.
+2. Calculer la vitesse de la clé quand elle touche le sol.
+3. Un collègue, en bas, réagit au cri « attention ! » au bout de 0,5 s. De quelle hauteur la clé est-elle déjà tombée ?
+
+**Solution**
+
+1. **Durée.** $h = \frac{1}{2}\,g\,t^2$ donne $t = \sqrt{2h / g} = \sqrt{10 / 9{,}81} \approx 1{,}01$ s.
+2. **Vitesse.** $v = g\,t \approx 9{,}81 \times 1{,}01 \approx 9{,}9$ m/s, soit près de 36 km/h.
+3. **Après 0,5 s.** $0{,}5 \times 9{,}81 \times 0{,}5^2 \approx 1{,}23$ m : la clé a encore à parcourir les trois quarts de la hauteur, mais elle va déjà à 4,9 m/s.
+
+::: demonstration
+
+**Données.** $h = 5$ m ; $v_0 = 0$ ; $a = g = 9{,}81$ m/s² ; temps de réaction 0,5 s.
+
+**On cherche.** La durée de la chute, la vitesse finale et la hauteur parcourue en 0,5 s.
+
+**Raisonnement.** Démonstration directe : on oriente l'axe vers le bas et on applique les relations du mouvement uniformément accéléré avec $a = g$.
+
+**Étape 1, la durée.** On isole $t$ dans $h = \frac{1}{2}\,g\,t^2$ :
+
+$$t = \sqrt{\frac{2\,h}{g}} = \sqrt{\frac{10}{9{,}81}} \approx 1{,}01 \text{ s}$$
+
+**Étape 2, la vitesse.** $v = g\,t \approx 9{,}9$ m/s ; la relation sans le temps donne la même valeur, $v = \sqrt{2\,g\,h} \approx 9{,}9$ m/s.
+
+**Étape 3, la hauteur en 0,5 s.**
+
+$$x = \frac{1}{2} \times 9{,}81 \times 0{,}5^2 \approx 1{,}23 \text{ m}$$
+
+**Conclusion.** La clé tombe en 1,01 s environ et touche le sol à 9,9 m/s ; en 0,5 s, elle a déjà parcouru 1,23 m.
+
+:::
+
+```python run
+from math import sqrt
+
+HEIGHT_M = 5
+GRAVITY = 9.81          # m/s²
+REACTION_S = 0.5
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+fall_time = sqrt(2 * HEIGHT_M / GRAVITY)
+print(f"durée : {fr(fall_time)} s")
+print(f"vitesse au sol : {fr(GRAVITY * fall_time, 1)} m/s")
+print(f"hauteur parcourue en {fr(REACTION_S, 1)} s : {fr(GRAVITY * REACTION_S ** 2 / 2)} m")
+```
+
+![Exercice 4 : hauteur parcourue par la clé en chute libre, x = 4,905 t² ; parabole qui atteint 1,23 m à 0,5 s et 5 m à 1,01 s, quand la clé touche le sol à 9,9 m/s](img/mru-chute.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La hauteur parcourue croît comme le carré du temps.
+- **Point orange.** À 0,5 s, la clé n'a parcouru que 1,23 m, moins du quart des 5 m.
+- **Point rouge.** Elle touche le sol à 1,01 s environ.
+- **Interprétation.** La seconde moitié de la durée couvre les trois quarts de la hauteur : c'est pourquoi le casque reste obligatoire sous une passerelle.
+
+## Exercice 5 — Freiner un chariot sur une distance imposée
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un chariot de 300 kg roule à 1,5 m/s sur un sol horizontal. Son frein exerce une force constante de 450 N, opposée au mouvement ; le poids et la réaction du sol se compensent, et l'on néglige les autres frottements.
+
+1. Avec la deuxième loi de Newton, calculer l'accélération du chariot pendant le freinage.
+2. Calculer la distance d'arrêt et la durée du freinage.
+3. Une nouvelle consigne impose un arrêt en 0,5 m au plus. Quelle force de freinage faut-il ?
+
+**Solution**
+
+1. **Accélération.** $a = -F / m = -450 / 300 = -1{,}5$ m/s².
+2. **Arrêt.** $\Delta x = v_0^2 / (2\,|a|) = 2{,}25 / 3 = 0{,}75$ m, en $t = v_0 / |a| = 1$ s.
+3. **Nouvelle consigne.** Il faut $|a| = v_0^2 / (2 \times 0{,}5) = 2{,}25$ m/s², donc $F = 300 \times 2{,}25 = 675$ N.
+
+::: demonstration
+
+**Données.** $m = 300$ kg ; $v_0 = 1{,}5$ m/s ; $F = 450$ N opposée au mouvement ; distance imposée 0,5 m.
+
+**On cherche.** L'accélération, la distance et la durée d'arrêt, puis la force nécessaire.
+
+**Raisonnement.** Démonstration directe : la deuxième loi donne une accélération constante ; on applique ensuite les relations du mouvement uniformément accéléré.
+
+**Étape 1, l'accélération.** Sur l'axe du mouvement, la seule force non compensée vaut $-F$ :
+
+$$a = \frac{-F}{m} = \frac{-450}{300} = -1{,}5 \text{ m/s}^2$$
+
+**Étape 2, la distance d'arrêt.** Avec $v = 0$ dans $v^2 - v_0^2 = 2\,a\,\Delta x$ :
+
+$$\Delta x = \frac{-v_0^2}{2\,a} = \frac{-2{,}25}{-3} = 0{,}75 \text{ m}$$
+
+La durée vient de $0 = v_0 + a\,t$, soit $t = 1{,}5 / 1{,}5 = 1$ s.
+
+**Étape 3, la force nécessaire.** Pour $\Delta x = 0{,}5$ m, la même relation donne $|a| = 2{,}25 / 1 = 2{,}25$ m/s², puis :
+
+$$F = m\,|a| = 300 \times 2{,}25 = 675 \text{ N}$$
+
+**Conclusion.** Le frein actuel arrête le chariot en 0,75 m et 1 s ; pour 0,5 m, il faut 675 N.
+
+:::
+
+```python run
+MASS_KG = 300
+START_SPEED = 1.5        # m/s
+BRAKE_FORCE_N = 450
+TARGET_DISTANCE_M = 0.5
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+deceleration = BRAKE_FORCE_N / MASS_KG
+print(f"a = −{fr(deceleration, 1)} m/s²")
+print(f"arrêt en {fr(START_SPEED ** 2 / (2 * deceleration))} m et {fr(START_SPEED / deceleration, 1)} s")
+needed = START_SPEED ** 2 / (2 * TARGET_DISTANCE_M)
+print(f"pour {fr(TARGET_DISTANCE_M, 1)} m : a = −{fr(needed)} m/s², F = {fr(MASS_KG * needed, 0)} N")
+```
+
+![Exercice 5 : vitesse du chariot pendant le freinage ; avec 450 N, droite de 1,5 m/s à 0 en 1 s, aire 0,75 m ; avec 675 N, droite plus pentue, arrêt en 0,67 s, aire 0,5 m](img/mru-freinage.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** Le freinage actuel : arrêt en 1 s ; l'aire sous la droite vaut 0,75 m.
+- **Droite orange.** Le freinage à 675 N : plus pentue, elle s'annule vers 0,67 s ; l'aire vaut 0,5 m.
+- **Interprétation.** La distance d'arrêt est inversement proportionnelle à la force de freinage : 1,5 fois plus de force, 1,5 fois moins de distance.
+
+## Exercice 6 — Le déplacement d'un axe de machine
+
+**Difficulté : 4/5**
 
 L'axe X d'une machine à commande numérique déplace un chariot qui, avec sa pièce, a une masse de 40 kg. Pour une course de 300 mm, le constructeur impose une accélération et une décélération de 5 m/s² et une vitesse de travail de 1 m/s. On néglige les frottements.
 
@@ -555,6 +750,97 @@ print(f"force motrice : {m * a:.0f} N à l'accélération, 0 N au palier, {-m * 
 - **Forces.** Le moteur ne pousse ou ne retient le chariot que pendant les phases où la vitesse varie.
 - **Interprétation.** L'accélération et la décélération consomment à elles deux les deux tiers de la course.
 
+## Exercice 7 — Choisir l'accélération d'un axe (exercice pivot : temps de cycle et effort moteur)
+
+**Difficulté : 5/5**
+
+**Énoncé.** L'axe d'un robot cartésien déplace une charge de 60 kg sur 0,4 m, avec un profil trapézoïdal symétrique : accélération $a$ depuis l'arrêt, palier à 0,8 m/s, décélération $a$ jusqu'à l'arrêt. Le déplacement doit durer 0,75 s au plus, et le moteur ne peut pas exercer plus de 240 N sur la charge. On néglige les frottements.
+
+![Exercice 7 : axe de robot cartésien qui déplace une charge de 60 kg sur 0,4 m ; profil trapézoïdal : accélération a, palier à 0,8 m/s, décélération a ; durée maximale 0,75 s ; force motrice maximale 240 N](img/mru-axe.svg)
+
+**Rappel.** [La vitesse est la dérivée de la position](../../mathematiques/fil-1-linearite/derivation-vitesse.md) : si $x(t) = \frac{1}{2}\,a\,t^2$, alors $v(t) = x'(t) = a\,t$.
+
+**Rappel.** [Une fonction du second degré](../../mathematiques/fil-1-linearite/polynomes-second-degre.md) $t \mapsto \frac{1}{2}\,a\,t^2$, avec $a > 0$, est croissante pour $t \geq 0$ : à une distance donnée correspond un seul instant positif.
+
+1. Pour $a = 2$ m/s², calculer la durée et la distance de l'accélération, vérifier qu'il y a un palier, puis calculer la durée totale.
+2. Montrer que, tant qu'il y a un palier, la durée totale vaut $T(a) = \dfrac{d}{v} + \dfrac{v}{a}$.
+3. Quelle accélération minimale respecte 0,75 s ? Quelle accélération maximale le moteur permet-il ?
+4. Choisir l'accélération.
+
+**Solution**
+
+1. **Pour 2 m/s².** $t_1 = v / a = 0{,}4$ s et $d_1 = 0{,}5 \times 2 \times 0{,}4^2 = 0{,}16$ m. Accélération et décélération couvrent 0,32 m, moins que 0,4 m : il reste un palier de 0,08 m, parcouru en 0,1 s. Durée totale $0{,}4 + 0{,}1 + 0{,}4 = 0{,}9$ s : trop lent.
+2. **Formule.** $T = 2\,\dfrac{v}{a} + \dfrac{d - v^2 / a}{v} = \dfrac{d}{v} + \dfrac{v}{a}$.
+3. **Limites.** $0{,}5 + 0{,}8 / a \leq 0{,}75$ donne $a \geq 3{,}2$ m/s². Le moteur impose $60\,a \leq 240$, soit $a \leq 4$ m/s².
+4. **Choix.** À 3,5 m/s², $T \approx 0{,}73$ s et $F = 210$ N : les deux contraintes sont tenues avec une marge.
+
+**Décision : régler l'accélération de l'axe à 3,5 m/s² ; le déplacement dure environ 0,73 s et le moteur ne fournit que 210 N sur 240 N.**
+
+::: demonstration
+
+**Données.** $m = 60$ kg ; $d = 0{,}4$ m ; $v = 0{,}8$ m/s ; durée maximale 0,75 s ; force maximale 240 N.
+
+**On cherche.** La durée totale en fonction de $a$, puis la plage de $a$ qui respecte les deux contraintes.
+
+**Raisonnement.** Démonstration directe : on découpe le profil en trois phases, on exprime chaque durée en fonction de $a$, puis on traduit les deux contraintes en inéquations sur $a$.
+
+**Étape 1, l'accélération.** Avec $x(t) = \frac{1}{2}\,a\,t^2$, la vitesse est la dérivée $v(t) = a\,t$. Elle atteint $v$ à $t_1 = v / a$, après la distance :
+
+$$d_1 = \frac{1}{2}\,a\,t_1^2 = \frac{v^2}{2\,a}$$
+
+**Étape 2, le palier.** La décélération, symétrique, prend la même durée et la même distance. Il reste pour le palier :
+
+$$d_2 = d - \frac{v^2}{a} \qquad t_2 = \frac{d_2}{v} = \frac{d}{v} - \frac{v}{a}$$
+
+**Étape 3, la durée totale.** On additionne les trois phases :
+
+$$T = 2\,\frac{v}{a} + \frac{d}{v} - \frac{v}{a} = \frac{d}{v} + \frac{v}{a}$$
+
+**Étape 4, les contraintes.** Pour la durée, on écrit :
+
+$$\frac{0{,}4}{0{,}8} + \frac{0{,}8}{a} \leq 0{,}75 \iff \frac{0{,}8}{a} \leq 0{,}25 \iff a \geq 3{,}2 \text{ m/s}^2$$
+
+Pour la force, la deuxième loi donne $m\,a \leq 240$, donc $a \leq 4$ m/s². Sur cette plage, $v^2 / a \leq 0{,}2$ m, moins que 0,4 m : le palier existe bien.
+
+**Conclusion.** L'accélération doit être comprise entre 3,2 et 4 m/s² ; à 3,5 m/s², $T \approx 0{,}73$ s et $F = 210$ N.
+
+:::
+
+```python run
+MASS_KG = 60
+STROKE_M = 0.4
+CRUISE_SPEED = 0.8       # m/s
+MAX_DURATION_S = 0.75
+MAX_FORCE_N = 240
+TRIAL_ACCELERATIONS = (2, 3.2, 3.5, 4)   # m/s²
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def total_time(acceleration):
+    return STROKE_M / CRUISE_SPEED + CRUISE_SPEED / acceleration
+
+
+for acceleration in TRIAL_ACCELERATIONS:
+    plateau = STROKE_M - CRUISE_SPEED ** 2 / acceleration
+    print(f"a = {fr(acceleration, 1)} m/s² : palier {fr(plateau)} m, T = {fr(total_time(acceleration))} s, F = {fr(MASS_KG * acceleration, 0)} N")
+a_min = CRUISE_SPEED / (MAX_DURATION_S - STROKE_M / CRUISE_SPEED)
+a_max = MAX_FORCE_N / MASS_KG
+print(f"plage admissible : {fr(a_min, 1)} à {fr(a_max, 1)} m/s²")
+```
+
+![Exercice 7 : durée du déplacement selon l'accélération, T = 0,5 + 0,8 / a ; 0,9 s pour 2 m/s², 0,75 s pour 3,2 m/s², 0,73 s pour 3,5 m/s², 0,7 s pour 4 m/s² ; plage verte de 3,2 à 4 m/s², limitée par le temps de cycle et par la force motrice de 240 N](img/mru-axe-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La durée du déplacement diminue quand l'accélération augmente, mais de moins en moins.
+- **Tirets rouges horizontaux.** La durée maximale de 0,75 s, atteinte pour 3,2 m/s².
+- **Tirets rouges verticaux.** La limite du moteur, 4 m/s², soit 240 N sur 60 kg.
+- **Bande verte et point orange.** Les réglages possibles, et le choix de 3,5 m/s².
+- **Interprétation.** Au-delà de 3 m/s², chaque m/s² supplémentaire ne gagne que quelques centièmes de seconde, alors qu'il coûte 60 N au moteur.
+
 # Ce qu'il faut retenir
 
 - L'accélération est la variation de vitesse par unité de temps ; elle est constante dans un mouvement uniformément accéléré.
@@ -576,9 +862,13 @@ print(f"force motrice : {m * a:.0f} N à l'accélération, 0 N au palier, {-m * 
 | Calculer une distance après une durée | $x = x_0 + v_0 t + \frac{1}{2} a t^2$ | Les formules |
 | Relier vitesse et distance sans la durée | $v^2 - v_0^2 = 2 \, a \, \Delta x$ | Exemple travaillé |
 | Calculer une distance d'arrêt | $\Delta x = v_0^2 / (2 \lvert a \rvert)$ | Exemple travaillé |
-| Étudier une chute libre | $a = g$, $v = \sqrt{2 g h}$ | Exercice 1 |
-| Savoir si un palier existe | comparer $2 \times v^2 / (2a)$ à la course | Exercice 2 |
-| Calculer la force qui accélère un chariot | $F \approx m \, \Delta v / \Delta t$ | Exercice 3 |
+| Calculer vitesse et distance d'un démarrage | $v = a\,t$, $x = \frac{1}{2} a t^2$ | Exercice 1 |
+| Étudier une chute libre | $a = g$, $v = \sqrt{2 g h}$ | Exercice 2 |
+| Savoir si un palier existe | comparer $2 \times v^2 / (2a)$ à la course | Exercice 3 |
+| Calculer une durée de chute | $t = \sqrt{2h / g}$ | Exercice 4 |
+| Dimensionner un frein pour une distance d'arrêt | $F = m\,v_0^2 / (2\,\Delta x)$ | Exercice 5 |
+| Calculer la force qui accélère un chariot | $F \approx m \, \Delta v / \Delta t$ | Exercice 6 |
+| Choisir l'accélération d'un profil trapézoïdal | $T = d / v + v / a$ et $m\,a \leq F_{\max}$ | Exercice 7 |
 
 # Ressources et liens
 

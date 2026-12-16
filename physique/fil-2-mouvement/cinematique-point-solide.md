@@ -20,7 +20,7 @@ La **cinématique** décrit le mouvement d'un objet sans chercher quelles forces
 
 Un mouvement n'a de sens que par rapport à un référentiel : c'est la relativité du mouvement, vue en Seconde. Après le bac, en mécanique, on dit plutôt **repère**, noté $R$, et l'on écrit $\vec{V}(M \in S / R)$ la vitesse du point $M$ qui appartient à la pièce $S$, mesurée par rapport au repère $R$.
 
-Pourquoi nommer la pièce ? Sur une machine, un même endroit peut appartenir à plusieurs pièces qui ne bougent pas de la même façon. Exemple de l'exercice 2 : une roue de diamètre 200 mm roule sans glisser sur un rail, et son centre avance à 1,2 m/s. Le point de la roue qui touche le rail est, à cet instant, immobile par rapport au rail ; pourtant, l'endroit du contact avance avec la roue, à 1,2 m/s.
+Pourquoi nommer la pièce ? Sur une machine, un même endroit peut appartenir à plusieurs pièces qui ne bougent pas de la même façon. Exemple de l'exercice 3 : une roue de diamètre 200 mm roule sans glisser sur un rail, et son centre avance à 1,2 m/s. Le point de la roue qui touche le rail est, à cet instant, immobile par rapport au rail ; pourtant, l'endroit du contact avance avec la roue, à 1,2 m/s.
 
 En Seconde, on a approché le vecteur vitesse par le vecteur déplacement $\overrightarrow{MM'}$ divisé par la durée $\Delta t$ du déplacement ; en Première, on étudie le vecteur variation de vitesse entre deux instants voisins. En Terminale, on fera tendre cette durée vers zéro : le vecteur vitesse deviendra la **dérivée** par rapport au temps du vecteur position $\overrightarrow{OM}$, et la variation du vecteur vitesse, divisée par la durée, deviendra le vecteur accélération, dérivée du vecteur vitesse. Après le bac, on note l'accélération $\vec{\Gamma}$ et l'on précise, en indice, le repère dans lequel on dérive :
 :::
@@ -30,7 +30,7 @@ La **cinématique** décrit le mouvement sans en chercher les causes ; relier le
 
 Tout mouvement est décrit dans un **référentiel**. Après le bac, en mécanique, on dit plutôt **repère**, noté $R$, et l'on note $\vec{V}(M \in S / R)$ la vitesse du point $M$ appartenant au solide $S$ dans son mouvement par rapport à $R$.
 
-On nomme le solide parce que, sur un mécanisme, un même point géométrique peut appartenir à plusieurs pièces qui n'ont pas la même vitesse. Pour la roue de l'exercice 2, qui roule sans glisser avec son centre à 1,2 m/s, le point de la roue en contact avec le rail a une vitesse nulle par rapport au rail, alors que le point géométrique de contact, lui, avance à 1,2 m/s.
+On nomme le solide parce que, sur un mécanisme, un même point géométrique peut appartenir à plusieurs pièces qui n'ont pas la même vitesse. Pour la roue de l'exercice 3, qui roule sans glisser avec son centre à 1,2 m/s, le point de la roue en contact avec le rail a une vitesse nulle par rapport au rail, alors que le point géométrique de contact, lui, avance à 1,2 m/s.
 
 En Terminale, le vecteur vitesse est la dérivée par rapport au temps du vecteur position $\overrightarrow{OM}$, et le vecteur accélération $\vec{a}$ la dérivée du vecteur vitesse. Après le bac, les définitions sont les mêmes : on note l'accélération $\vec{\Gamma}$ et l'on précise, en indice, le repère dans lequel on dérive :
 :::
@@ -60,7 +60,7 @@ Dans une machine, un point peut appartenir à plusieurs pièces.
 ::: niveau Première
 En Seconde et en Première, le système étudié est modélisé par un **point matériel** : on suit un seul point. Une pièce de machine est plus qu'un point : elle a une taille, et ses points ne bougent pas tous de la même façon. Après le bac, on la modélise par un **solide indéformable** : un objet dont les points restent toujours à la même distance les uns des autres. L'étude du mouvement d'un solide n'est pas au programme de physique-chimie de Première ; elle est vue en BUT.
 
-On distingue trois mouvements de base, visibles sur la presse de l'exercice 3 :
+On distingue trois mouvements de base, visibles sur la presse de l'exercice 6 :
 
 - la **translation** : tous les points ont le même vecteur vitesse ; quand la manivelle est à 60°, tous les points du coulisseau, guidé sur un axe, avancent à environ 3,07 m/s dans le même sens ;
 - la **rotation autour d'un axe fixe** : la manivelle de 50 mm tourne à 600 tours par minute, soit 10 tours par seconde ; tous ses points font 10 tours par seconde, mais ils ne vont pas tous aussi vite ;
@@ -74,7 +74,7 @@ En Terminale, le système est modélisé par un **point matériel**, son centre 
 
 Cette seule propriété impose une structure forte au champ des vitesses : connaître la vitesse d'**un** point et la rapidité de rotation du solide suffit pour connaître la vitesse de **tous** les points. Plus tard, cette rapidité de rotation devient un vecteur porté par l'axe de rotation, la **vitesse angulaire** $\vec{\Omega}(S / R)$, en rad/s : ce vecteur figure en sciences de l'ingénieur dès la Première, avec le torseur cinématique ; en physique-chimie, on le découvre en BUT.
 
-Les trois mouvements de base se voient sur la presse de l'exercice 3 : la **translation**, où tous les points ont le même vecteur vitesse (le coulisseau, à environ 3,07 m/s quand la manivelle est à 60°) ; la **rotation autour d'un axe fixe** (la manivelle) ; le **mouvement plan** quelconque, combinaison des deux à chaque instant (la bielle).
+Les trois mouvements de base se voient sur la presse de l'exercice 6 : la **translation**, où tous les points ont le même vecteur vitesse (le coulisseau, à environ 3,07 m/s quand la manivelle est à 60°) ; la **rotation autour d'un axe fixe** (la manivelle) ; le **mouvement plan** quelconque, combinaison des deux à chaque instant (la bielle).
 :::
 
 ::: niveau BAC+1
@@ -130,13 +130,13 @@ $$\vec{V}(B \in S / R) = \vec{V}(A \in S / R) + \overrightarrow{BA} \wedge \vec{
 
 <!-- zone-niveau torseur-cinematique : Première → BAC+1 -->
 ::: niveau Première
-Cette relation utilise le **produit vectoriel**, noté $\wedge$, une opération sur les vecteurs qui n'est pas au programme de mathématiques du lycée ; en physique-chimie, on la découvre en BUT. Son sens, lui, se comprend sur la roue de l'exercice 2. La roue, de diamètre 200 mm, roule sans glisser sur le rail ; son centre $C$ avance à 1,2 m/s. À cet instant, le point de contact $I$ est immobile et toute la roue tourne autour de lui : la vitesse de chaque point est perpendiculaire au segment qui le joint à $I$, et proportionnelle à sa distance à $I$. Le centre, à 0,1 m de $I$, va à 1,2 m/s ; le point haut $H$, à 0,2 m de $I$, va deux fois plus vite, à 2,4 m/s. Connaître la vitesse d'un point et la rotation de la roue suffit donc pour trouver la vitesse de tous les autres.
+Cette relation utilise le **produit vectoriel**, noté $\wedge$, une opération sur les vecteurs qui n'est pas au programme de mathématiques du lycée ; en physique-chimie, on la découvre en BUT. Son sens, lui, se comprend sur la roue de l'exercice 3. La roue, de diamètre 200 mm, roule sans glisser sur le rail ; son centre $C$ avance à 1,2 m/s. À cet instant, le point de contact $I$ est immobile et toute la roue tourne autour de lui : la vitesse de chaque point est perpendiculaire au segment qui le joint à $I$, et proportionnelle à sa distance à $I$. Le centre, à 0,1 m de $I$, va à 1,2 m/s ; le point haut $H$, à 0,2 m de $I$, va deux fois plus vite, à 2,4 m/s. Connaître la vitesse d'un point et la rotation de la roue suffit donc pour trouver la vitesse de tous les autres.
 
 La vitesse angulaire et la vitesse d'un point, écrites ensemble, forment le **torseur cinématique** du solide. C'est le même outil que le torseur des actions mécaniques de la [statique](../fil-1-forces-equilibre/statique-solide-liaisons.md). Ces deux torseurs figurent au programme de sciences de l'ingénieur dès la Première ; en physique-chimie, on les découvre en BUT.
 :::
 
 ::: niveau Terminale
-Cette relation utilise le **produit vectoriel**, noté $\wedge$ : il n'est pas au programme de Terminale, qui connaît le produit scalaire, et il est vu en BUT. Sur la roue de l'exercice 2, elle redonne une règle simple. En roulement sans glissement, le point de contact $I$ a une vitesse nulle et la roue tourne autour de $I$ à la vitesse angulaire $\omega = 1{,}2 / 0{,}1 = 12$ rad/s. Chaque point $M$ a une vitesse perpendiculaire à $IM$, de valeur $IM \times \omega$ : $0{,}1 \times 12 = 1{,}2$ m/s pour le centre, $0{,}2 \times 12 = 2{,}4$ m/s pour le point haut, $0{,}1 \sqrt{2} \times 12 \approx 1{,}70$ m/s pour le point avant.
+Cette relation utilise le **produit vectoriel**, noté $\wedge$ : il n'est pas au programme de Terminale, qui connaît le produit scalaire, et il est vu en BUT. Sur la roue de l'exercice 3, elle redonne une règle simple. En roulement sans glissement, le point de contact $I$ a une vitesse nulle et la roue tourne autour de $I$ à la vitesse angulaire $\omega = 1{,}2 / 0{,}1 = 12$ rad/s. Chaque point $M$ a une vitesse perpendiculaire à $IM$, de valeur $IM \times \omega$ : $0{,}1 \times 12 = 1{,}2$ m/s pour le centre, $0{,}2 \times 12 = 2{,}4$ m/s pour le point haut, $0{,}1 \sqrt{2} \times 12 \approx 1{,}70$ m/s pour le point avant.
 
 Le mouvement d'un solide se résume donc par deux vecteurs : la vitesse angulaire $\vec{\Omega}(S / R)$ et la vitesse $\vec{V}(A \in S / R)$ d'un point $A$. Ensemble, ils forment le **torseur cinématique** (au programme de sciences de l'ingénieur dès la Première, repris en BUT), de résultante $\vec{\Omega}(S / R)$ et de moment $\vec{V}(A \in S / R)$ au point $A$, avec la même relation de transport que le torseur des actions mécaniques de la [statique](../fil-1-forces-equilibre/statique-solide-liaisons.md).
 :::
@@ -264,7 +264,80 @@ $$\Gamma_n = R \, \omega^2 = 0{,}05 \times 62{,}8^2 \approx 197 \text{ m/s}^2$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Fréquence de rotation en tournage
+## Exercice 1 — La vitesse au bord d'un disque de tronçonneuse
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une tronçonneuse portative tourne à 6600 tr/min. On y monte un disque de diamètre 230 mm qui porte l'inscription « 80 m/s » : c'est la vitesse périphérique à ne jamais dépasser.
+
+1. Calculer la vitesse angulaire $\omega$ du disque, en rad/s.
+2. Calculer la vitesse d'un point du bord du disque neuf. Le disque peut-il être monté ?
+3. Usé, le disque ne mesure plus que 180 mm. Que devient la vitesse au bord ?
+
+**Solution**
+
+1. **Vitesse angulaire.** $\omega = 2 \pi \times 6600 / 60 \approx 691$ rad/s.
+2. **Disque neuf.** Le bord est à $R = 0{,}115$ m de l'axe : $V = R \, \omega \approx 79{,}5$ m/s, sous la limite de 80 m/s. Le montage est autorisé, de justesse.
+3. **Disque usé.** Avec $R = 0{,}09$ m, $V \approx 62{,}2$ m/s : la vitesse au bord baisse avec le diamètre.
+
+::: demonstration
+
+**Données.** $N = 6600$ tr/min ; $D = 230$ mm, puis $D' = 180$ mm ; limite de 80 m/s.
+
+**On cherche.** La vitesse angulaire, puis la vitesse d'un point du bord.
+
+**Raisonnement.** Démonstration directe : on convertit la fréquence de rotation, puis on applique $V = R \, \omega$ à un point du bord, à la distance $D / 2$ de l'axe.
+
+**Étape 1, conversion.** Un tour vaut $2 \pi$ radians et une minute vaut 60 s :
+
+$$\omega = \frac{2 \pi N}{60} = \frac{2 \pi \times 6600}{60} \approx 691{,}2 \text{ rad/s}$$
+
+**Étape 2, disque neuf.** Le rayon vaut $R = 0{,}230 / 2 = 0{,}115$ m :
+
+$$V = R \, \omega = 0{,}115 \times 691{,}2 \approx 79{,}5 \text{ m/s}$$
+
+**Étape 3, disque usé.** Le rayon vaut $R' = 0{,}180 / 2 = 0{,}09$ m :
+
+$$V' = R' \, \omega = 0{,}09 \times 691{,}2 \approx 62{,}2 \text{ m/s}$$
+
+**Conclusion.** Le disque neuf tourne à 79,5 m/s au bord, sous la limite de 80 m/s ; usé, il ne fait plus que 62,2 m/s.
+
+:::
+
+```python run
+from math import pi
+
+SPEED_RPM = 6600          # fréquence de rotation, en tr/min
+SECONDS_PER_MINUTE = 60
+MAX_RIM_SPEED = 80        # vitesse périphérique maximale du disque, en m/s
+DIAMETERS_MM = (230, 180) # disque neuf, puis disque usé
+MM_PER_M = 1000
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+omega = 2 * pi * SPEED_RPM / SECONDS_PER_MINUTE
+print(f"ω = {fr(omega)} rad/s")
+for diameter in DIAMETERS_MM:
+    radius = diameter / 2 / MM_PER_M
+    rim_speed = radius * omega
+    verdict = "autorisé" if rim_speed <= MAX_RIM_SPEED else "interdit"
+    print(f"Ø {diameter} mm : V = {fr(rim_speed)} m/s ({verdict})")
+```
+
+![Exercice 1 : disque de 230 mm tournant à 6600 tr/min, soit ω ≈ 691 rad/s ; la vitesse d'un point du bord, perpendiculaire au rayon, vaut ≈ 79,5 m/s, sous la limite de 80 m/s ; au diamètre 180 mm, ≈ 62,2 m/s](img/cin-disque.svg)
+
+**Sur le schéma.**
+
+- **Flèche bleue.** Elle part d'un point du bord, perpendiculaire au rayon : c'est la vitesse de 79,5 m/s.
+- **Cercle pointillé.** Il marque le bord du disque usé, où la flèche plus courte vaut 62,2 m/s.
+- **Interprétation.** Tous les points tournent à la même vitesse angulaire ; seul le bord risque d'atteindre la limite d'éclatement.
+
+## Exercice 2 — Fréquence de rotation en tournage
+
+**Difficulté : 2/5**
 
 On chariote un arbre en acier de diamètre 80 mm avec une vitesse de coupe conseillée de 200 m/min.
 
@@ -344,7 +417,9 @@ for d in FACING_DIAMETERS:
 - **Droite verte.** C'est la vitesse conseillée ; la droite bleue ne la coupe qu'au diamètre 80 mm.
 - **Interprétation.** Au diamètre 20 mm, l'outil coupe quatre fois trop lentement, ce qui dégrade l'état de surface.
 
-## Exercice 2 — Une roue de chariot
+## Exercice 3 — Une roue de chariot
+
+**Difficulté : 3/5**
 
 Une roue de diamètre 200 mm roule sans glisser sur un rail horizontal ; son centre $C$ avance à 1,2 m/s vers la droite. On prend $\vec{x}$ vers la droite, $\vec{y}$ vers le haut, $\vec{z}$ vers l'avant de la figure.
 
@@ -439,7 +514,172 @@ for name, P in points:
 - **Point avant.** Sa vitesse est perpendiculaire au segment pointillé $IM$.
 - **Interprétation.** Le calcul vectoriel et la construction autour du CIR donnent le même résultat.
 
-## Exercice 3 — Le coulisseau d'une presse (exercice pivot : bielle-manivelle)
+## Exercice 4 — Le démarrage d'une broche
+
+**Difficulté : 3/5**
+
+**Énoncé.** La broche d'un centre d'usinage démarre et passe de 0 à 3000 tr/min en 2 s, avec une accélération angulaire constante. Un mandrin de rayon 80 mm est fixé sur la broche.
+
+1. Calculer la vitesse angulaire finale et l'accélération angulaire $\dot{\omega}$.
+2. Combien de tours la broche fait-elle pendant le démarrage ?
+3. À la fin du démarrage, juste avant que la vitesse ne se stabilise, calculer la vitesse d'un point du bord du mandrin et les deux composantes de son accélération.
+
+**Solution**
+
+1. **Vitesses.** $\omega_f = 2 \pi \times 3000 / 60 \approx 314{,}2$ rad/s ; $\dot{\omega} = 314{,}2 / 2 \approx 157{,}1$ rad/s².
+2. **Nombre de tours.** L'angle balayé vaut $\theta = 0{,}5 \times 157{,}1 \times 2^2 \approx 314{,}2$ rad, soit 50 tours.
+3. **Bord du mandrin.** $V = 0{,}08 \times 314{,}2 \approx 25{,}1$ m/s ; $\Gamma_t = 0{,}08 \times 157{,}1 \approx 12{,}6$ m/s² ; $\Gamma_n = 0{,}08 \times 314{,}2^2 \approx 7896$ m/s². L'accélération normale écrase l'accélération tangentielle.
+
+::: demonstration
+
+**Données.** $\omega(0) = 0$ ; $N_f = 3000$ tr/min atteints à $t_f = 2$ s ; accélération angulaire constante ; $R = 0{,}08$ m.
+
+**On cherche.** $\dot{\omega}$, l'angle balayé, puis la vitesse et l'accélération d'un point du bord à $t_f$.
+
+**Raisonnement.** Démonstration directe : le mouvement de rotation est uniformément accéléré, on l'écrit comme le mouvement rectiligne uniformément accéléré, avec l'angle à la place de l'abscisse.
+
+**Étape 1, accélération angulaire.** $\omega(t) = \dot{\omega} \, t$ car $\omega(0) = 0$ :
+
+$$\omega_f = \frac{2 \pi \times 3000}{60} \approx 314{,}2 \text{ rad/s} \qquad \dot{\omega} = \frac{\omega_f}{t_f} \approx \frac{314{,}2}{2} \approx 157{,}1 \text{ rad/s}^2$$
+
+**Étape 2, angle balayé.** On primitive $\omega(t)$, avec $\theta(0) = 0$ :
+
+$$\theta(t_f) = 0{,}5 \times \dot{\omega} \, t_f^2 \approx 0{,}5 \times 157{,}1 \times 4 \approx 314{,}2 \text{ rad}$$
+
+Un tour vaut $2 \pi$ rad, d'où $314{,}2 / (2 \pi) = 50$ tours.
+
+**Étape 3, vitesse du bord.**
+
+$$V = R \, \omega_f = 0{,}08 \times 314{,}2 \approx 25{,}1 \text{ m/s}$$
+
+**Étape 4, accélération du bord.** La composante tangentielle vient de la variation de $\omega$, la composante normale de la rotation elle-même :
+
+$$\Gamma_t = R \, \dot{\omega} \approx 0{,}08 \times 157{,}1 \approx 12{,}6 \text{ m/s}^2 \qquad \Gamma_n = R \, \omega_f^2 \approx 0{,}08 \times 314{,}2^2 \approx 7896 \text{ m/s}^2$$
+
+**Conclusion.** La broche accélère de 157,1 rad/s² et fait 50 tours ; au bord du mandrin, $V \approx 25{,}1$ m/s, $\Gamma_t \approx 12{,}6$ m/s² et $\Gamma_n \approx 7896$ m/s².
+
+:::
+
+```python run
+from math import pi
+
+FINAL_RPM = 3000          # fréquence atteinte, en tr/min
+START_TIME = 2            # durée du démarrage, en s
+RADIUS = 0.08             # rayon du mandrin, en m
+SECONDS_PER_MINUTE = 60
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+omega_final = 2 * pi * FINAL_RPM / SECONDS_PER_MINUTE
+angular_acceleration = omega_final / START_TIME
+angle = 0.5 * angular_acceleration * START_TIME ** 2
+print(f"ω final = {fr(omega_final)} rad/s ; accélération angulaire = {fr(angular_acceleration)} rad/s²")
+print(f"angle balayé = {fr(angle)} rad, soit {fr(angle / (2 * pi), 0)} tours")
+print(f"bord : V = {fr(RADIUS * omega_final)} m/s ; "
+      f"Γt = {fr(RADIUS * angular_acceleration)} m/s² ; Γn = {fr(RADIUS * omega_final ** 2, 0)} m/s²")
+```
+
+![Exercice 4 : vitesse angulaire de la broche en fonction du temps, droite de 0 à ≈ 314,2 rad/s en 2 s, pente 157,1 rad/s² ; l'aire du triangle sous la droite vaut ≈ 314,2 rad, soit 50 tours](img/cin-broche.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** La vitesse angulaire croît de 157,1 rad/s chaque seconde : c'est la pente.
+- **Aire bleue.** Le triangle sous la droite vaut l'angle balayé, ≈ 314,2 rad, soit 50 tours.
+- **Interprétation.** Comme en translation, l'aire sous la courbe de vitesse donne le déplacement, ici un angle.
+
+## Exercice 5 — Une barre guidée par deux coulisseaux
+
+**Difficulté : 4/5**
+
+**Énoncé.** Sur un manipulateur, une barre $AB$ de longueur $L = 0{,}6$ m relie deux coulisseaux. Le coulisseau $A$ est guidé sur l'axe horizontal $(O, \vec{x})$, le coulisseau $B$ sur l'axe vertical $(O, \vec{y})$. À l'instant étudié, la barre fait 30° avec l'horizontale et $A$ s'éloigne de $O$ à 0,5 m/s.
+
+1. Construire le centre instantané de rotation $I$ de la barre et donner ses coordonnées.
+2. En déduire la vitesse angulaire de la barre et son sens.
+3. Calculer la vitesse du coulisseau $B$ et celle du milieu $M$ de la barre.
+4. Contrôler la vitesse de $B$ par équiprojectivité.
+
+**Solution**
+
+1. **CIR.** La vitesse de $A$ est horizontale, donc $I$ est sur la verticale de $A$ ; celle de $B$ est verticale, donc $I$ est sur l'horizontale de $B$. Avec $A \approx (0{,}520 \,;\, 0)$ et $B = (0 \,;\, 0{,}300)$, on trouve $I \approx (0{,}520 \,;\, 0{,}300)$.
+2. **Vitesse angulaire.** $\omega = V_A / IA = 0{,}5 / 0{,}3 \approx 1{,}67$ rad/s, dans le sens trigonométrique.
+3. **Vitesses.** $V_B = IB \times \omega \approx 0{,}520 \times 1{,}67 \approx 0{,}866$ m/s, vers le bas ; $M$ est à $L / 2 = 0{,}3$ m de $I$, donc $V_M = 0{,}5$ m/s.
+4. **Contrôle.** Les projections de $\vec{V}(A)$ et de $\vec{V}(B)$ sur la barre valent toutes deux $-0{,}433$ m/s.
+
+::: demonstration
+
+**Données.** $L = 0{,}6$ m ; angle de la barre avec l'horizontale $\varphi = 30°$ ; $\vec{V}(A) = 0{,}5 \, \vec{x}$ m/s ; $\vec{V}(B)$ portée par $\vec{y}$.
+
+**On cherche.** Le CIR, la vitesse angulaire de la barre, les vitesses de $B$ et de $M$.
+
+**Raisonnement.** Démonstration directe : le CIR est à l'intersection des perpendiculaires aux vitesses ; chaque vitesse vaut la distance au CIR multipliée par $\omega$.
+
+**Étape 1, positions.** $A$ est sur $(Ox)$ et $B$ sur $(Oy)$, à la distance $L$ l'un de l'autre :
+
+$$x_A = L \cos \varphi \approx 0{,}6 \times 0{,}866 \approx 0{,}520 \text{ m} \qquad y_B = L \sin \varphi = 0{,}6 \times 0{,}5 = 0{,}300 \text{ m}$$
+
+**Étape 2, CIR.** La perpendiculaire en $A$ à $\vec{V}(A)$ est la droite $x = x_A$ ; la perpendiculaire en $B$ à $\vec{V}(B)$ est la droite $y = y_B$. Elles se coupent en $I \approx (0{,}520 \,;\, 0{,}300)$. Le triangle $OAIB$ est un rectangle, donc $IA = y_B = 0{,}300$ m et $IB = x_A \approx 0{,}520$ m.
+
+**Étape 3, vitesse angulaire.** $A$ tourne autour de $I$ à la distance $IA$ :
+
+$$\omega = \frac{V_A}{IA} = \frac{0{,}5}{0{,}300} \approx 1{,}667 \text{ rad/s}$$
+
+$A$, sous $I$, part vers la droite : la barre tourne dans le sens trigonométrique.
+
+**Étape 4, vitesse de $B$.** $B$, à gauche de $I$, descend :
+
+$$V_B = IB \times \omega \approx 0{,}520 \times 1{,}667 \approx 0{,}866 \text{ m/s}$$
+
+**Étape 5, vitesse de $M$.** Dans le rectangle, la diagonale $IO$ coupe la diagonale $AB$ en son milieu $M$, et les diagonales ont la même longueur $L$ : $IM = L / 2 = 0{,}3$ m, d'où $V_M = 0{,}3 \times 1{,}667 = 0{,}5$ m/s.
+
+**Étape 6, équiprojectivité.** La direction de la barre est $\vec{u} = \overrightarrow{AB} / L = -\cos \varphi \, \vec{x} + \sin \varphi \, \vec{y} \approx -0{,}866 \, \vec{x} + 0{,}5 \, \vec{y}$ :
+
+$$\vec{V}(A) \cdot \vec{u} \approx 0{,}5 \times (-0{,}866) \approx -0{,}433 \qquad \vec{V}(B) \cdot \vec{u} \approx -0{,}866 \times 0{,}5 \approx -0{,}433$$
+
+**Conclusion.** $I \approx (0{,}520 \,;\, 0{,}300)$ ; $\omega \approx 1{,}67$ rad/s ; $V_B \approx 0{,}866$ m/s vers le bas ; $V_M = 0{,}5$ m/s.
+
+:::
+
+```python run
+from math import cos, sin, radians, hypot
+
+BAR_LENGTH = 0.6          # longueur AB, en m
+ANGLE_DEG = 30            # angle de la barre avec l'horizontale
+SPEED_A = 0.5             # vitesse de A le long de Ox, en m/s
+
+
+def fr(value, digits=3):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+phi = radians(ANGLE_DEG)
+A = (BAR_LENGTH * cos(phi), 0.0)
+B = (0.0, BAR_LENGTH * sin(phi))
+M = ((A[0] + B[0]) / 2, (A[1] + B[1]) / 2)
+I = (A[0], B[1])                          # intersection des perpendiculaires aux vitesses
+omega = SPEED_A / hypot(A[0] - I[0], A[1] - I[1])
+speed_B = omega * hypot(B[0] - I[0], B[1] - I[1])
+speed_M = omega * hypot(M[0] - I[0], M[1] - I[1])
+print(f"I = ({fr(I[0])} ; {fr(I[1])}) m ; ω = {fr(omega)} rad/s")
+print(f"V(B) = {fr(speed_B)} m/s vers le bas ; V(M) = {fr(speed_M)} m/s")
+
+u = ((B[0] - A[0]) / BAR_LENGTH, (B[1] - A[1]) / BAR_LENGTH)
+print(f"projections sur la barre : V(A)·u = {fr(SPEED_A * u[0])} ; V(B)·u = {fr(-speed_B * u[1])}")
+```
+
+![Exercice 5 : barre AB de 0,6 m inclinée à 30°, A sur l'axe horizontal à 0,520 m de O, B sur l'axe vertical à 0,300 m ; le CIR I est au quatrième sommet du rectangle OAIB ; V(A) = 0,5 m/s vers la droite, V(B) ≈ 0,866 m/s vers le bas, V(M) = 0,5 m/s, ω ≈ 1,67 rad/s](img/cin-barre.svg)
+
+**Sur le schéma.**
+
+- **Pointillés gris.** Les perpendiculaires aux vitesses de $A$ et de $B$ se coupent en $I$, le centre instantané de rotation.
+- **Flèches bleues.** Chaque vitesse est perpendiculaire au segment qui joint son point à $I$, et proportionnelle à sa longueur.
+- **Interprétation.** Le CIR remplace un calcul vectoriel par une construction de géométrie : $B$, plus loin de $I$ que $A$, va plus vite.
+
+## Exercice 6 — Le coulisseau d'une presse
+
+**Difficulté : 4/5**
 
 Une presse mécanique transforme la rotation d'une manivelle $OA$ en translation d'un coulisseau $B$. La manivelle mesure $OA = R = 50$ mm et tourne à 600 tr/min dans le sens trigonométrique ; la bielle mesure $AB = L = 200$ mm ; le coulisseau est guidé sur l'axe $(O, \vec{x})$. On étudie la position $\theta = 60°$.
 
@@ -570,6 +810,113 @@ print(f"vitesse maximale du coulisseau : {speed_max:.2f} m/s vers θ = {angle_ma
 - **En bas.** À cause de l'inclinaison de la bielle, la vitesse du coulisseau n'est pas une sinusoïde : elle culmine vers 77° et dépasse légèrement $R \, \omega$.
 - **Interprétation.** C'est cette loi entrée-sortie qui fixe la vitesse de frappe de la presse.
 
+## Exercice 7 — Une came excentrique qui soulève un poussoir (exercice pivot : cadence limite)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Sur un distributeur de pièces, un disque de rayon $r = 30$ mm tourne autour d'un axe fixe $O$ placé à $e = 10$ mm de son centre $C$ : c'est une **came excentrique**. Un poussoir à plateau, guidé verticalement, repose sur le disque. Seul son poids le maintient en contact. On veut savoir jusqu'à quelle fréquence de rotation la came peut tourner sans que le poussoir décolle. On prend $g = 9{,}81$ m/s².
+
+![Exercice 7 : came excentrique, disque de rayon 30 mm tournant autour de O, à 10 mm de son centre C ; poussoir à plateau guidé verticalement, posé sur le disque, tenu par son seul poids ; θ repère la droite OC par rapport à l'horizontale](img/cin-came.svg)
+
+**Rappel.** [Dérivée d'une fonction composée](../../mathematiques/fil-1-linearite/derivees-differentielles.md) : la dérivée de $t \mapsto \sin(\omega t)$ est $t \mapsto \omega \cos(\omega t)$, et celle de $t \mapsto \cos(\omega t)$ est $t \mapsto -\omega \sin(\omega t)$.
+
+**Rappel.** [Sinus et cosinus d'un angle en radians](../../mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md) : pour tout angle $\theta$, $\sin \theta$ et $\cos \theta$ restent entre $-1$ et $1$.
+
+1. Le plateau touche le disque en son point le plus haut. Montrer que la hauteur du plateau au-dessus de $O$ vaut $y(t) = r + e \sin(\omega t)$, avec $\theta = \omega t$.
+2. Établir la vitesse $v(t)$ et l'accélération $a(t)$ du poussoir. Donner leurs valeurs maximales à 300 tr/min.
+3. Le poussoir n'est tiré vers le bas que par son poids : il ne peut pas descendre avec une accélération supérieure à $g$. En déduire la condition de contact, puis la fréquence de rotation maximale.
+4. Le cahier des charges demande 300 tr/min. Conclure.
+
+**Solution**
+
+1. **Position.** $C$ a pour hauteur $e \sin \theta$ au-dessus de $O$ ; le point le plus haut du disque est à $r$ au-dessus de $C$ : $y = r + e \sin(\omega t)$.
+2. **Dérivées.** $v(t) = e \, \omega \cos(\omega t)$ et $a(t) = -e \, \omega^2 \sin(\omega t)$. À 300 tr/min, $\omega \approx 31{,}4$ rad/s : $v_{max} = e \, \omega \approx 0{,}314$ m/s et $a_{max} = e \, \omega^2 \approx 9{,}87$ m/s².
+3. **Contact.** En haut de course, la came demande au poussoir une accélération de $e \, \omega^2$ vers le bas. Il faut $e \, \omega^2 \leq g$, soit $\omega \leq \sqrt{g / e} \approx 31{,}3$ rad/s, donc $N \leq 299$ tr/min environ.
+4. **Conclusion.** À 300 tr/min, $e \, \omega^2 \approx 9{,}87$ m/s² dépasse $g$ : le poussoir décolle un instant en haut de course et retombe sur la came en la frappant.
+
+**Décision : à 300 tr/min, la came demande 9,87 m/s², plus que g ; on ajoute un ressort de rappel sur le poussoir, ou, sans ressort, on limite la came à 280 tr/min, où l'accélération demandée tombe à 8,60 m/s², avec 12 % de marge sous g.**
+
+::: demonstration
+
+**Données.** $r = 0{,}030$ m ; $e = 0{,}010$ m ; poussoir tenu par son seul poids ; $g = 9{,}81$ m/s² ; cadences étudiées 300 et 280 tr/min.
+
+**On cherche.** La loi du mouvement du poussoir, puis la fréquence de rotation maximale sans décollement.
+
+**Raisonnement.** Démonstration directe : on écrit la position du poussoir en fonction de l'angle de la came, on la dérive deux fois par rapport au temps, puis on compare l'accélération demandée vers le bas à celle que le poids peut donner.
+
+**Étape 1, position.** Avec $\theta = \omega t$, le centre $C$ est à la hauteur $e \sin \theta$ au-dessus de $O$. Le plateau, horizontal, touche le disque en son point le plus haut, à $r$ au-dessus de $C$ :
+
+$$y(t) = r + e \sin(\omega t)$$
+
+**Étape 2, vitesse.** On dérive, avec la dérivée de la fonction composée :
+
+$$v(t) = y'(t) = e \, \omega \cos(\omega t)$$
+
+**Étape 3, accélération.** On dérive encore :
+
+$$a(t) = v'(t) = -e \, \omega^2 \sin(\omega t)$$
+
+Comme $\cos$ et $\sin$ restent entre $-1$ et $1$, les valeurs maximales sont $e \, \omega$ et $e \, \omega^2$. À 300 tr/min :
+
+$$\omega = \frac{2 \pi \times 300}{60} \approx 31{,}42 \text{ rad/s} \qquad e \, \omega \approx 0{,}314 \text{ m/s} \qquad e \, \omega^2 \approx 9{,}87 \text{ m/s}^2$$
+
+**Étape 4, condition de contact.** En haut de course, $\sin(\omega t) = 1$ et $a = -e \, \omega^2$ : le poussoir doit freiner sa montée puis redescendre avec une accélération $e \, \omega^2$ vers le bas. Le plateau ne fait que pousser sur le poussoir : seule la pesanteur le tire vers le bas, avec au plus $g$, comme en chute libre. Le contact est donc conservé si :
+
+$$e \, \omega^2 \leq g \quad \text{donc} \quad \omega \leq \sqrt{\frac{g}{e}} = \sqrt{\frac{9{,}81}{0{,}010}} \approx 31{,}32 \text{ rad/s}$$
+
+**Étape 5, fréquence maximale.**
+
+$$N_{max} = \frac{60 \, \omega_{max}}{2 \pi} \approx \frac{60 \times 31{,}32}{2 \pi} \approx 299{,}1 \text{ tr/min}$$
+
+**Étape 6, choix de la cadence.** À 280 tr/min, $\omega \approx 29{,}32$ rad/s :
+
+$$e \, \omega^2 \approx 0{,}010 \times 29{,}32^2 \approx 8{,}60 \text{ m/s}^2$$
+
+La marge vaut $1 - 8{,}60 / 9{,}81 \approx 12$ %.
+
+**Conclusion.** Sans ressort, le poussoir suit la came jusqu'à 299 tr/min environ : 300 tr/min est juste au-delà, et 280 tr/min laisse 12 % de marge.
+
+:::
+
+```python run
+from math import pi, sqrt
+
+ECCENTRICITY = 0.010      # distance OC, en m
+GRAVITY = 9.81            # m/s²
+SECONDS_PER_MINUTE = 60
+SPEEDS_RPM = (280, 300)   # cadences étudiées, en tr/min
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def omega_of(rpm):
+    return 2 * pi * rpm / SECONDS_PER_MINUTE
+
+
+for rpm in SPEEDS_RPM:
+    omega = omega_of(rpm)
+    max_speed = ECCENTRICITY * omega
+    max_acceleration = ECCENTRICITY * omega ** 2
+    margin = 1 - max_acceleration / GRAVITY
+    state = "contact gardé" if max_acceleration <= GRAVITY else "le poussoir décolle"
+    print(f"{rpm} tr/min : v max = {fr(max_speed, 3)} m/s ; "
+          f"a max = {fr(max_acceleration)} m/s² ; marge {fr(100 * margin, 0)} % ({state})")
+
+omega_max = sqrt(GRAVITY / ECCENTRICITY)
+print(f"fréquence maximale sans ressort : {fr(omega_max * SECONDS_PER_MINUTE / (2 * pi), 1)} tr/min")
+```
+
+![Exercice 7 : accélération du poussoir sur un tour de came, a = −e ω² sin θ, pour 280 et 300 tr/min ; minimum −8,60 m/s² à 280 tr/min, −9,87 m/s² à 300 tr/min ; la droite a = −9,81 m/s² (−g) est franchie seulement à 300 tr/min, autour de θ = 90°](img/cin-came-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe verte.** À 280 tr/min, l'accélération du poussoir descend jusqu'à −8,60 m/s², au-dessus de la droite rouge.
+- **Courbe orange.** À 300 tr/min, elle descend jusqu'à −9,87 m/s² et franchit la droite rouge vers 90°, en haut de course.
+- **Droite rouge.** C'est $-g$ : la plus forte accélération vers le bas que le poids peut donner au poussoir.
+- **Interprétation.** Là où la courbe passe sous $-g$, la came s'éloigne plus vite que le poussoir ne peut tomber : il décolle.
+
 # Ce qu'il faut retenir
 
 - La vitesse d'un point se note avec le point, le solide auquel il appartient et le repère par rapport auquel il se déplace.
@@ -590,10 +937,14 @@ print(f"vitesse maximale du coulisseau : {speed_max:.2f} m/s vers θ = {angle_ma
 |---|---|---|
 | Convertir une fréquence de rotation | $\omega = 2 \pi N / 60$ | Les formules |
 | Calculer une vitesse en rotation | $V = R \, \omega$ | Exemple travaillé |
-| Régler une fréquence de broche | $N = 1000 \, V_c / (\pi D)$ | Exercice 1 |
-| Calculer la vitesse d'un point d'un solide | relation de changement de point | Exercice 2 |
-| Exploiter un roulement sans glissement | $\vec{V}(I) = \vec{0}$, CIR au contact | Exercice 2 |
-| Trouver la vitesse d'un coulisseau | équiprojectivité sur la bielle | Exercice 3 |
+| Vérifier la vitesse au bord d'un disque | $V = R \, \omega$ | Exercice 1 |
+| Régler une fréquence de broche | $N = 1000 \, V_c / (\pi D)$ | Exercice 2 |
+| Calculer la vitesse d'un point d'un solide | relation de changement de point | Exercice 3 |
+| Exploiter un roulement sans glissement | $\vec{V}(I) = \vec{0}$, CIR au contact | Exercice 3 |
+| Étudier un démarrage en rotation | $\Gamma_t = R \, \dot{\omega}$, $\Gamma_n = R \, \omega^2$ | Exercice 4 |
+| Trouver un CIR par construction | intersection des perpendiculaires aux vitesses | Exercice 5 |
+| Trouver la vitesse d'un coulisseau | équiprojectivité sur la bielle | Exercice 6 |
+| Trouver une cadence limite de came | dériver deux fois $y(t)$, comparer $e \, \omega^2$ à $g$ | Exercice 7 |
 
 # Ressources et liens
 

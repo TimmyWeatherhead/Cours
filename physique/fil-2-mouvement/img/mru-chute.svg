@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : hauteur parcourue par la clé en chute libre, x = 4,905 t² ; parabole qui atteint 1,23 m à 0,5 s et 5 m à 1,01 s, quand la clé touche le sol à 9,9 m/s</title>
+<rect x="1" y="1" width="858" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="90.0" y1="295.0" x2="660.0" y2="295.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90.0" y1="250.0" x2="660.0" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90.0" y1="205.0" x2="660.0" y2="205.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90.0" y1="160.0" x2="660.0" y2="160.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90.0" y1="115.0" x2="660.0" y2="115.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="90.0" y1="70.0" x2="660.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="185.0" y1="340.0" x2="185.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="280.0" y1="340.0" x2="280.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="375.0" y1="340.0" x2="375.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="470.0" y1="340.0" x2="470.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="565.0" y1="340.0" x2="565.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="660.0" y1="340.0" x2="660.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="86.0" y1="340.0" x2="674.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="90.0" y1="344.0" x2="90.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="676.0" y="345.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">t (s)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="98.0" y="64.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">hauteur parcourue (m)</text>
+<line x1="185.0" y1="337.0" x2="185.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="185.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">0,2</text>
+<line x1="280.0" y1="337.0" x2="280.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">0,4</text>
+<line x1="375.0" y1="337.0" x2="375.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="375.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">0,6</text>
+<line x1="470.0" y1="337.0" x2="470.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">0,8</text>
+<line x1="565.0" y1="337.0" x2="565.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="565.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="660.0" y1="337.0" x2="660.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">1,2</text>
+<line x1="87.0" y1="295.0" x2="93.0" y2="295.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="299.0" font-size="12" fill="#374151" text-anchor="end">1</text>
+<line x1="87.0" y1="250.0" x2="93.0" y2="250.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="254.0" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="87.0" y1="205.0" x2="93.0" y2="205.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="209.0" font-size="12" fill="#374151" text-anchor="end">3</text>
+<line x1="87.0" y1="160.0" x2="93.0" y2="160.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="164.0" font-size="12" fill="#374151" text-anchor="end">4</text>
+<line x1="87.0" y1="115.0" x2="93.0" y2="115.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="119.0" font-size="12" fill="#374151" text-anchor="end">5</text>
+<line x1="87.0" y1="70.0" x2="93.0" y2="70.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="84.0" y="74.0" font-size="12" fill="#374151" text-anchor="end">6</text>
+<line x1="90.0" y1="115.0" x2="660.0" y2="115.0" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="99.5" y="109.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">sol : 5 m</text>
+<polyline points="90.0,340.0 92.4,340.0 94.8,340.0 97.2,339.9 99.6,339.9 102.0,339.9 104.4,339.8 106.8,339.7 109.2,339.6 111.6,339.5 114.0,339.4 116.4,339.3 118.8,339.2 121.2,339.0 123.6,338.9 126.0,338.7 128.4,338.6 130.8,338.4 133.2,338.2 135.6,338.0 138.0,337.8 140.4,337.5 142.8,337.3 145.2,337.0 147.5,336.8 149.9,336.5 152.3,336.2 154.7,335.9 157.1,335.6 159.5,335.3 161.9,334.9 164.3,334.6 166.7,334.2 169.1,333.9 171.5,333.5 173.9,333.1 176.3,332.7 178.7,332.3 181.1,331.9 183.5,331.4 185.9,331.0 188.3,330.5 190.7,330.1 193.1,329.6 195.5,329.1 197.9,328.6 200.3,328.1 202.7,327.6 205.1,327.0 207.5,326.5 209.9,325.9 212.3,325.4 214.7,324.8 217.1,324.2 219.5,323.6 221.9,323.0 224.3,322.4 226.7,321.7 229.1,321.1 231.5,320.4 233.9,319.8 236.3,319.1 238.7,318.4 241.1,317.7 243.5,317.0 245.9,316.2 248.3,315.5 250.7,314.7 253.1,314.0 255.5,313.2 257.9,312.4 260.3,311.6 262.6,310.8 265.0,310.0 267.4,309.2 269.8,308.4 272.2,307.5 274.6,306.6 277.0,305.8 279.4,304.9 281.8,304.0 284.2,303.1 286.6,302.2 289.0,301.2 291.4,300.3 293.8,299.4 296.2,298.4 298.6,297.4 301.0,296.4 303.4,295.4 305.8,294.4 308.2,293.4 310.6,292.4 313.0,291.3 315.4,290.3 317.8,289.2 320.2,288.2 322.6,287.1 325.0,286.0 327.4,284.9 329.8,283.8 332.2,282.6 334.6,281.5 337.0,280.3 339.4,279.2 341.8,278.0 344.2,276.8 346.6,275.6 349.0,274.4 351.4,273.2 353.8,271.9 356.2,270.7 358.6,269.4 361.0,268.2 363.4,266.9 365.8,265.6 368.2,264.3 370.6,263.0 373.0,261.7 375.3,260.3 377.7,259.0 380.1,257.6 382.5,256.3 384.9,254.9 387.3,253.5 389.7,252.1 392.1,250.7 394.5,249.3 396.9,247.8 399.3,246.4 401.7,244.9 404.1,243.5 406.5,242.0 408.9,240.5 411.3,239.0 413.7,237.5 416.1,236.0 418.5,234.4 420.9,232.9 423.3,231.3 425.7,229.8 428.1,228.2 430.5,226.6 432.9,225.0 435.3,223.4 437.7,221.7 440.1,220.1 442.5,218.4 444.9,216.8 447.3,215.1 449.7,213.4 452.1,211.7 454.5,210.0 456.9,208.3 459.3,206.6 461.7,204.9 464.1,203.1 466.5,201.3 468.9,199.6 471.3,197.8 473.7,196.0 476.1,194.2 478.5,192.4 480.9,190.5 483.3,188.7 485.7,186.9 488.0,185.0 490.4,183.1 492.8,181.2 495.2,179.3 497.6,177.4 500.0,175.5 502.4,173.6 504.8,171.6 507.2,169.7 509.6,167.7 512.0,165.8 514.4,163.8 516.8,161.8 519.2,159.8 521.6,157.8 524.0,155.7 526.4,153.7 528.8,151.6 531.2,149.6 533.6,147.5 536.0,145.4 538.4,143.3 540.8,141.2 543.2,139.1 545.6,136.9 548.0,134.8 550.4,132.6 552.8,130.5 555.2,128.3 557.6,126.1 560.0,123.9 562.4,121.7 564.8,119.5 567.2,117.2 569.6,115.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="351.2" y="196.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">x = 4,905 t²</text>
+<line x1="90.0" y1="284.8" x2="327.5" y2="284.8" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="327.5" y1="284.8" x2="327.5" y2="340.0" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="327.5" cy="284.8" r="6" fill="#ea580c"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="339.5" y="306.8" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">0,5 s : 1,23 m</text>
+<line x1="90.0" y1="115.0" x2="569.6" y2="115.0" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="569.6" y1="115.0" x2="569.6" y2="340.0" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="569.6" cy="115.0" r="6" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="539.6" y="139.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">1,01 s : 9,9 m/s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : la clé tombe de 5 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">t = √(2 × 5 / 9,81) ≈ 1,01 s ; v = 9,81 × 1,01 ≈ 9,9 m/s</text>
+</svg>
