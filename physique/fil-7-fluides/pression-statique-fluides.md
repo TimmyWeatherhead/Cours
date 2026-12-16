@@ -103,13 +103,13 @@ Il avance 100 fois moins loin.
 ::: niveau 3ème
 Un objet plongé dans un liquide subit une action du liquide, que l'on modélise par une force : verticale, dirigée vers le haut, appelée **poussée d'Archimède**. Sa valeur est égale au **poids du liquide que l'objet chasse**, c'est-à-dire du liquide qui occuperait la place de la partie plongée.
 
-Exemple du cours (exercice 1) : un flotteur sphérique de 60 g et de volume ≈ 268,1 cm³ est posé sur de l'huile. Son poids vaut $P = m \times g = 0{,}060 \times 9{,}81 \approx 0{,}589$ N. Il s'enfonce jusqu'à ce que la poussée ait la même valeur que son poids : les deux forces ont alors la même direction, des sens opposés et la même valeur, elles se compensent, et le flotteur reste immobile (cette règle est énoncée en Seconde sous le nom de principe d'inertie). Il doit donc chasser 60 g d'huile ; comme 1 cm³ d'huile a une masse de 0,9 g, cela représente $60 \div 0{,}9 \approx 66{,}7$ cm³, ≈ un quart de son volume. Entièrement enfoncé, il chasserait ≈ 241 g d'huile et recevrait une poussée ≈ 2,37 N, ≈ 4 fois son poids : lâché au fond de la cuve, il remonte. C'est ainsi que fonctionnent les indicateurs de niveau à flotteur des réservoirs. Au lycée, la poussée d'Archimède est au programme de physique-chimie de Terminale de la voie générale.
+Exemple du cours (exercice 2) : un flotteur sphérique de 60 g et de volume ≈ 268,1 cm³ est posé sur de l'huile. Son poids vaut $P = m \times g = 0{,}060 \times 9{,}81 \approx 0{,}589$ N. Il s'enfonce jusqu'à ce que la poussée ait la même valeur que son poids : les deux forces ont alors la même direction, des sens opposés et la même valeur, elles se compensent, et le flotteur reste immobile (cette règle est énoncée en Seconde sous le nom de principe d'inertie). Il doit donc chasser 60 g d'huile ; comme 1 cm³ d'huile a une masse de 0,9 g, cela représente $60 \div 0{,}9 \approx 66{,}7$ cm³, ≈ un quart de son volume. Entièrement enfoncé, il chasserait ≈ 241 g d'huile et recevrait une poussée ≈ 2,37 N, ≈ 4 fois son poids : lâché au fond de la cuve, il remonte. C'est ainsi que fonctionnent les indicateurs de niveau à flotteur des réservoirs. Au lycée, la poussée d'Archimède est au programme de physique-chimie de Terminale de la voie générale.
 :::
 
 ::: niveau Seconde
 Un objet plongé dans un fluide subit une action du fluide modélisée par une force $\vec{\Pi}$, la **poussée d'Archimède** : verticale, vers le haut, de valeur égale au **poids du fluide déplacé**. Si $V_{\text{imm}}$ est le volume de la partie immergée et $\rho$ la masse volumique du fluide, la masse de fluide déplacé vaut $\rho \times V_{\text{imm}}$ et $\Pi = \rho \times V_{\text{imm}} \times g$. La poussée d'Archimède n'est pas au programme de Seconde : la Terminale de la voie générale en explique l'origine, et ce cours en emploie la formule en avance.
 
-Exemple du cours (exercice 1) : un flotteur de masse 60 g flotte sur de l'huile, $\rho = 900$ kg/m³. Il est immobile : d'après le principe d'inertie, les forces qui s'exercent sur lui se compensent, $\vec{P} + \vec{\Pi} = \vec{0}$. La poussée a donc la valeur du poids, $P = m \times g = 0{,}060 \times 9{,}81 \approx 0{,}589$ N, et le flotteur s'enfonce jusqu'à déplacer 60 g d'huile : $V_{\text{imm}} = m / \rho = 0{,}060 / 900 \approx 6{,}67 \times 10^{-5}$ m³, soit ≈ 66,7 cm³, ≈ un quart de ses ≈ 268,1 cm³. Entièrement plongé, il recevrait $\Pi \approx 2{,}37$ N, ≈ 4 fois son poids : il remonte. C'est le principe des indicateurs de niveau à flotteur dans les réservoirs.
+Exemple du cours (exercice 2) : un flotteur de masse 60 g flotte sur de l'huile, $\rho = 900$ kg/m³. Il est immobile : d'après le principe d'inertie, les forces qui s'exercent sur lui se compensent, $\vec{P} + \vec{\Pi} = \vec{0}$. La poussée a donc la valeur du poids, $P = m \times g = 0{,}060 \times 9{,}81 \approx 0{,}589$ N, et le flotteur s'enfonce jusqu'à déplacer 60 g d'huile : $V_{\text{imm}} = m / \rho = 0{,}060 / 900 \approx 6{,}67 \times 10^{-5}$ m³, soit ≈ 66,7 cm³, ≈ un quart de ses ≈ 268,1 cm³. Entièrement plongé, il recevrait $\Pi \approx 2{,}37$ N, ≈ 4 fois son poids : il remonte. C'est le principe des indicateurs de niveau à flotteur dans les réservoirs.
 :::
 
 ::: niveau Première
@@ -229,7 +229,70 @@ $$p = \frac{F}{S} = \frac{9\,810}{7{,}854 \times 10^{-3}} \approx 1{,}25 \times 
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le flotteur de niveau
+## Exercice 1 — Le fond d'une cuve d'eau
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une cuve ouverte de liquide de refroidissement, assimilé à de l'eau, $\rho = 1\,000$ kg/m³, est remplie sur 2 m de hauteur. On prend $g = 9{,}81$ N/kg et une pression atmosphérique $p_0 = 101\,300$ Pa.
+
+1. Calculer la pression relative au fond de la cuve, en pascals puis en bars.
+2. Calculer la pression absolue au fond.
+
+**Solution**
+
+1. **Relative.** $\rho g h = 1\,000 \times 9{,}81 \times 2 = 19\,620$ Pa, soit ≈ 0,196 bar.
+2. **Absolue.** $p = 101\,300 + 19\,620 = 120\,920$ Pa, soit ≈ 1,21 bar.
+
+::: demonstration
+
+**Données.** $\rho = 1\,000$ kg/m³ ; $g = 9{,}81$ N/kg ; $h = 2$ m ; $p_0 = 101\,300$ Pa.
+
+**On cherche.** La pression relative et la pression absolue au fond de la cuve.
+
+**Raisonnement.** Démonstration directe : on applique la loi de l'hydrostatique, $p = p_0 + \rho g h$.
+
+**Étape 1, pression relative.**
+
+$$p - p_0 = \rho \, g \, h = 1\,000 \times 9{,}81 \times 2 = 19\,620 \text{ Pa}$$
+
+Avec 1 bar = $10^5$ Pa, cela fait ≈ 0,196 bar.
+
+**Étape 2, pression absolue.**
+
+$$p = p_0 + \rho \, g \, h = 101\,300 + 19\,620 = 120\,920 \text{ Pa}$$
+
+**Conclusion.** Un manomètre au fond lit environ 0,196 bar ; la pression absolue vaut 120 920 Pa, soit environ 1,21 bar.
+
+:::
+
+```python run
+DENSITY = 1000          # kg/m³
+GRAVITY = 9.81          # N/kg
+HEIGHT_M = 2
+ATMOSPHERE_PA = 101_300
+
+
+def fr(value, digits=0):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+relative = DENSITY * GRAVITY * HEIGHT_M
+absolute = ATMOSPHERE_PA + relative
+print(f"pression relative : {fr(relative)} Pa, soit {fr(relative / 1e5, 3)} bar")
+print(f"pression absolue : {fr(absolute)} Pa, soit {fr(absolute / 1e5, 2)} bar")
+```
+
+![Exercice 1 : pression relative dans la cuve d'eau en fonction de la profondeur, p = 9 810 × h ; 19 620 Pa, soit ≈ 0,196 bar, au fond, à 2 m](img/pst-cuve-eau.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** La pression relative croît de 9 810 Pa par mètre de profondeur.
+- **Le point du fond.** À 2 m, elle vaut 19 620 Pa.
+- **Interprétation.** Il faudrait environ 10 m d'eau pour ajouter 1 bar : c'est pourquoi les cuves d'atelier restent à faible pression.
+
+## Exercice 2 — Le flotteur de niveau
+
+**Difficulté : 2/5**
 
 Un flotteur sphérique de diamètre 80 mm et de masse 60 g flotte sur de l'huile, $\rho = 900$ kg/m³.
 
@@ -293,7 +356,9 @@ print(f"volume immergé : {v_immerge:.1f} cm³ sur {v_sphere:.1f} cm³, soit {10
 - **Le point orange.** L'équilibre est au croisement, pour ≈ 66,7 cm³.
 - **Interprétation.** Entièrement plongée, la sphère recevrait ≈ 2,37 N : ≈ quatre fois son poids, elle remonte.
 
-## Exercice 2 — Le manomètre du fond de cuve
+## Exercice 3 — Le manomètre du fond de cuve
+
+**Difficulté : 3/5**
 
 Une cuve ouverte de 3 m de haut contient de l'huile, $\rho = 900$ kg/m³. Un manomètre placé au fond lit 0,25 bar.
 
@@ -351,7 +416,149 @@ print(f"niveau : {lecture / (rho * g):.2f} m")
 - **Le point rouge.** 0,25 bar correspondent à ≈ 2,83 m.
 - **Interprétation.** On lit le graphe à l'envers : la pression donne le niveau, sans voir l'intérieur de la cuve.
 
-## Exercice 3 — La presse d'atelier (exercice pivot : sortie et rentrée du vérin)
+## Exercice 4 — Le cric hydraulique
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un cric hydraulique d'atelier a un piston de pompe de diamètre 12 mm et un piston de levage de diamètre 60 mm. Il doit soulever une charge qui pèse 6 000 N.
+
+1. Calculer la pression dans le cric, en bars.
+2. Quelle force faut-il exercer sur le piston de pompe ?
+3. Le piston de pompe descend de 5 cm à chaque coup. Combien de coups faut-il pour lever la charge de 10 cm ?
+
+**Solution**
+
+1. **Pression.** $S_2 = \pi \times 0{,}03^2 \approx 2{,}827 \times 10^{-3}$ m², donc $p = 6\,000 / S_2 \approx 2{,}12 \times 10^6$ Pa, soit ≈ 21,2 bar.
+2. **Force.** Le rapport des surfaces vaut $(60 / 12)^2 = 25$ : $F_1 = 6\,000 / 25 = 240$ N.
+3. **Coups.** Le volume se conserve : pour 10 cm de levage, la pompe doit balayer $25 \times 10 = 250$ cm de course, soit $250 / 5 = 50$ coups.
+
+::: demonstration
+
+**Données.** $d_1 = 12$ mm ; $d_2 = 60$ mm ; $F_2 = 6\,000$ N ; 5 cm par coup ; levée de 10 cm.
+
+**On cherche.** La pression, la force sur le piston de pompe, puis le nombre de coups.
+
+**Raisonnement.** Démonstration directe : la pression est la même dans tout le fluide (principe de Pascal) ; le liquide est incompressible, donc le volume chassé par la pompe égale le volume reçu par le piston de levage.
+
+**Étape 1, pression.**
+
+$$p = \frac{F_2}{S_2} = \frac{6\,000}{\pi \times 0{,}03^2} \approx 2{,}12 \times 10^6 \text{ Pa}$$
+
+**Étape 2, force sur la pompe.** Les surfaces sont dans le rapport des carrés des diamètres :
+
+$$F_1 = F_2 \times \frac{S_1}{S_2} = 6\,000 \times \left(\frac{12}{60}\right)^2 = 240 \text{ N}$$
+
+**Étape 3, nombre de coups.** $S_1 \times c_1 = S_2 \times c_2$ donne une course de pompe totale $c_1 = 25 \times 10 = 250$ cm, soit 50 coups de 5 cm.
+
+**Conclusion.** Le cric travaille à environ 21,2 bar ; une force de 240 N suffit à soulever 6 000 N, mais il faut 50 coups de pompe pour lever la charge de 10 cm.
+
+:::
+
+```python run
+from math import pi
+
+PUMP_DIAMETER_M = 0.012
+LIFT_DIAMETER_M = 0.060
+LOAD_N = 6000
+STROKE_PER_PUMP_CM = 5
+LIFT_CM = 10
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+lift_area = pi * LIFT_DIAMETER_M ** 2 / 4
+pressure = LOAD_N / lift_area
+ratio = (LIFT_DIAMETER_M / PUMP_DIAMETER_M) ** 2
+pump_force = LOAD_N / ratio
+strokes = ratio * LIFT_CM / STROKE_PER_PUMP_CM
+print(f"pression : {fr(pressure / 1e5)} bar ; rapport des surfaces : {fr(ratio, 0)}")
+print(f"force sur la pompe : {fr(pump_force, 0)} N ; coups pour {LIFT_CM} cm : {fr(strokes, 0)}")
+```
+
+![Exercice 4 : cric hydraulique ; piston de pompe Ø 12 mm poussé par 240 N, piston de levage Ø 60 mm qui porte 6 000 N ; pression commune ≈ 21,2 bar ; 5 cm de pompe pour 2 mm de levage](img/pst-cric.svg)
+
+**Sur le schéma.**
+
+- **Le petit piston.** 240 N sur une surface 25 fois plus petite créent la même pression que la charge.
+- **Le grand piston.** Il reçoit 25 fois plus de force, mais monte 25 fois moins : 2 mm par coup de 5 cm.
+- **Interprétation.** Le cric échange de la course contre de la force : le travail fourni à la pompe se retrouve, aux pertes près, dans la charge levée.
+
+## Exercice 5 — Plonger une pièce dans le bain de trempe
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un palan descend une pièce d'acier de 50 kg, $\rho_{\text{acier}} = 7\,850$ kg/m³, dans un bain d'huile de trempe, $\rho = 900$ kg/m³. On prend $g = 9{,}81$ N/kg.
+
+1. Calculer le volume de la pièce et son poids.
+2. Calculer la poussée d'Archimède et la tension du câble quand la pièce est entièrement immergée.
+3. Montrer que la baisse relative de la tension vaut $\rho_{\text{huile}} / \rho_{\text{acier}}$. Que lirait le peson dans de l'eau ?
+
+**Solution**
+
+1. **Volume et poids.** $V = 50 / 7\,850 \approx 6{,}37 \times 10^{-3}$ m³ ; $P = 50 \times 9{,}81 = 490{,}5$ N.
+2. **Immergée.** $\Pi = 900 \times 9{,}81 \times 6{,}37 \times 10^{-3} \approx 56{,}2$ N ; $T = 490{,}5 - 56{,}2 \approx 434{,}3$ N.
+3. **Baisse relative.** $\Pi / P = \rho_{\text{huile}} V g / (\rho_{\text{acier}} V g) = 900 / 7\,850 \approx 11{,}5$ %. Dans l'eau, $\Pi \approx 62{,}5$ N et $T \approx 428{,}0$ N.
+
+::: demonstration
+
+**Données.** $m = 50$ kg ; $\rho_{\text{acier}} = 7\,850$ kg/m³ ; $\rho_{\text{huile}} = 900$ kg/m³ ; $\rho_{\text{eau}} = 1\,000$ kg/m³ ; $g = 9{,}81$ N/kg.
+
+**On cherche.** La tension du câble, pièce immergée, et la baisse relative qu'apporte la poussée.
+
+**Raisonnement.** Démonstration directe : la pièce est immobile, donc les forces se compensent : $T + \Pi = P$. On exprime ensuite $\Pi / P$ avec les masses volumiques.
+
+**Étape 1, volume et poids.** $V = m / \rho_{\text{acier}} = 50 / 7\,850 \approx 6{,}37 \times 10^{-3}$ m³ et $P = m g = 490{,}5$ N.
+
+**Étape 2, tension.** La poussée vaut :
+
+$$\Pi = \rho_{\text{huile}} \, g \, V = 900 \times 9{,}81 \times 6{,}37 \times 10^{-3} \approx 56{,}2 \text{ N}$$
+
+L'équilibre donne $T = P - \Pi \approx 490{,}5 - 56{,}2 = 434{,}3$ N.
+
+**Étape 3, baisse relative.** Comme $P = \rho_{\text{acier}} \, g \, V$, on a :
+
+$$\frac{\Pi}{P} = \frac{\rho_{\text{huile}} \, g \, V}{\rho_{\text{acier}} \, g \, V} = \frac{900}{7\,850} \approx 0{,}115$$
+
+Dans l'eau, $\Pi = 1\,000 \times 9{,}81 \times 6{,}37 \times 10^{-3} \approx 62{,}5$ N et $T \approx 428{,}0$ N.
+
+**Conclusion.** Plongée dans l'huile, la pièce ne tire plus que 434,3 N sur le câble, environ 11,5 % de moins que dans l'air ; dans l'eau, 428,0 N.
+
+:::
+
+```python run
+MASS_KG = 50
+STEEL_DENSITY = 7850
+GRAVITY = 9.81
+FLUIDS = {"huile": 900, "eau": 1000}
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+volume = MASS_KG / STEEL_DENSITY
+weight = MASS_KG * GRAVITY
+print(f"volume : {fr(volume * 1000, 2)} L ; poids : {fr(weight)} N")
+for name, density in FLUIDS.items():
+    buoyancy = density * GRAVITY * volume
+    tension = weight - buoyancy
+    print(f"{name} : poussée {fr(buoyancy)} N ; tension {fr(tension)} N ; "
+          f"baisse {fr(buoyancy / weight * 100)} %")
+```
+
+![Exercice 5 : bilan des forces sur la pièce immergée dans l'huile ; poids 490,5 N vers le bas ; tension du câble 434,3 N et poussée d'Archimède 56,2 N vers le haut](img/pst-trempe.svg)
+
+**Sur le schéma.**
+
+- **La flèche rouge.** Le poids, 490,5 N, ne change pas quand la pièce entre dans l'huile.
+- **Les deux flèches vers le haut.** Le câble et l'huile se partagent la charge : 434,3 N et 56,2 N.
+- **Interprétation.** La poussée ne dépend que du volume immergé : une pièce d'aluminium de même volume perdrait une part bien plus grande de son poids.
+
+## Exercice 6 — La presse d'atelier
+
+**Difficulté : 4/5**
 
 La presse de l'exemple travaillé a un vérin double effet de diamètre 100 mm, avec une tige de diamètre 56 mm et une course de 200 mm. Le circuit est à 120 bar.
 
@@ -428,6 +635,96 @@ for nom, surface in (("extension", s_pleine), ("rentrée", s_annulaire)):
 - **La barre orange.** En rentrée, la tige masque une partie de la face : ≈ 64,7 kN.
 - **Interprétation.** Un vérin simple tige est asymétrique : on le choisit pour l'effort le plus exigeant, et on vérifie l'autre sens.
 
+## Exercice 7 — Choisir le vérin d'une presse de démoulage (exercice pivot : sortir et arracher)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une presse doit pousser une pièce dans un moule avec 50 kN, puis l'arracher en rentrée avec 30 kN au moins. La centrale hydraulique peut fournir jusqu'à 160 bar. Le catalogue propose des vérins de diamètres 50, 63, 80 et 100 mm ; pour le Ø 80, les tiges existent en 45 mm et 56 mm.
+
+![Exercice 7 : presse de démoulage ; un vérin double effet pousse la pièce dans le moule avec 50 kN en extension, puis l'arrache avec 30 kN au moins en rentrée ; centrale jusqu'à 160 bar](img/pst-demoulage.svg)
+
+**Rappel.** [Fonction carré et racine carrée](../../mathematiques/fil-1-linearite/fonctions-reference-second-degre.md) : sur $[0 \, ; +\infty[$, $x \mapsto x^2$ est croissante ; si $x \ge 0$, alors $x^2 \ge a$ équivaut à $x \ge \sqrt{a}$.
+
+**Rappel.** [Équations et calcul littéral](../../mathematiques/fil-5-algorithmique/equations-calcul-litteral.md) : pour isoler $D$ dans $S = \pi D^2 / 4$, on multiplie par 4, on divise par $\pi$, puis on prend la racine carrée.
+
+1. À 160 bar, quel diamètre minimal faut-il pour 50 kN ? Choisir le diamètre du catalogue.
+2. Avec ce vérin, à quelle pression faut-il régler la centrale pour obtenir 50 kN ? On arrondit le réglage à 100 bar.
+3. À 100 bar, calculer la force de rentrée avec chacune des deux tiges. Choisir la tige.
+
+**Solution**
+
+1. **Diamètre.** $S \ge 50\,000 / (160 \times 10^5) = 3{,}125 \times 10^{-3}$ m², donc $D \ge \sqrt{4 S / \pi} \approx 63{,}1$ mm. Le Ø 63 donne ≈ 49,9 kN, juste trop peu : on prend le **Ø 80**.
+2. **Réglage.** $S = \pi \times 0{,}08^2 / 4 \approx 5{,}027 \times 10^{-3}$ m², donc $p = 50\,000 / S \approx 99{,}5$ bar ; à 100 bar, $F \approx 50{,}3$ kN.
+3. **Tige.** Tige 45 : $S_{\text{ann}} \approx 3{,}436 \times 10^{-3}$ m², $F \approx 34{,}4$ kN. Tige 56 : $S_{\text{ann}} \approx 2{,}564 \times 10^{-3}$ m², $F \approx 25{,}6$ kN, moins que 30 kN. On prend la **tige de 45 mm**.
+
+**Décision : vérin Ø 80 avec tige Ø 45, centrale réglée à 100 bar ; 50,3 kN en extension et 34,4 kN en rentrée.**
+
+::: demonstration
+
+**Données.** $F_{\text{sortie}} = 50\,000$ N ; $F_{\text{rentrée}} \ge 30\,000$ N ; $p_{\max} = 160 \times 10^5$ Pa ; diamètres 50, 63, 80, 100 mm ; tiges 45 et 56 mm pour le Ø 80.
+
+**On cherche.** Le diamètre du vérin, la pression de réglage et la tige.
+
+**Raisonnement.** Démonstration directe : on écrit $F = p S$ en extension puis en rentrée, on isole le diamètre minimal, et on compare chaque option du catalogue aux deux exigences.
+
+**Étape 1, diamètre minimal.** Il faut $p_{\max} \, \pi D^2 / 4 \ge 50\,000$, soit :
+
+$$D \ge \sqrt{\frac{4 \times 50\,000}{\pi \times 160 \times 10^5}} \approx 0{,}0631 \text{ m}$$
+
+Le Ø 63 est juste en dessous : $160 \times 10^5 \times \pi \times 0{,}063^2 / 4 \approx 49\,900$ N. Le premier diamètre qui convient est 80 mm.
+
+**Étape 2, pression de réglage.** Avec $S \approx 5{,}027 \times 10^{-3}$ m², $p = F / S \approx 9{,}95 \times 10^6$ Pa, soit ≈ 99,5 bar. Réglée à 100 bar, la centrale donne $F \approx 50\,300$ N.
+
+**Étape 3, rentrée.** L'huile pousse sur la couronne entre le piston et la tige :
+
+$$S_{\text{ann}} = \frac{\pi \left(D^2 - d^2\right)}{4}$$
+
+Pour $d = 45$ mm, $S_{\text{ann}} \approx 3{,}436 \times 10^{-3}$ m² et $F = 10^7 \times S_{\text{ann}} \approx 34\,400$ N. Pour $d = 56$ mm, $S_{\text{ann}} \approx 2{,}564 \times 10^{-3}$ m² et $F \approx 25\,600$ N.
+
+**Conclusion.** Le vérin Ø 80 réglé à 100 bar pousse avec environ 50,3 kN ; seule la tige de 45 mm laisse assez de surface en rentrée pour arracher la pièce, avec environ 34,4 kN.
+
+:::
+
+```python run
+from math import pi, sqrt
+
+PUSH_N = 50_000
+PULL_MIN_N = 30_000
+MAX_PRESSURE_PA = 160e5
+BORES_M = (0.050, 0.063, 0.080, 0.100)
+RODS_M = (0.045, 0.056)
+SETTING_PA = 100e5
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def area(diameter):
+    return pi * diameter ** 2 / 4
+
+
+d_min = sqrt(4 * PUSH_N / (pi * MAX_PRESSURE_PA))
+print(f"diamètre minimal : {fr(d_min * 1000)} mm")
+for bore in BORES_M:
+    print(f"Ø {fr(bore * 1000, 0)} à 160 bar : {fr(MAX_PRESSURE_PA * area(bore) / 1000)} kN")
+bore = next(b for b in BORES_M if MAX_PRESSURE_PA * area(b) >= PUSH_N)
+print(f"choix Ø {fr(bore * 1000, 0)} ; pression pour 50 kN : {fr(PUSH_N / area(bore) / 1e5)} bar")
+print(f"à 100 bar : sortie {fr(SETTING_PA * area(bore) / 1000)} kN")
+for rod in RODS_M:
+    pull = SETTING_PA * (area(bore) - area(rod))
+    verdict = "convient" if pull >= PULL_MIN_N else "trop faible"
+    print(f"tige {fr(rod * 1000, 0)} mm : rentrée {fr(pull / 1000)} kN ({verdict})")
+```
+
+![Exercice 7 : force de sortie à 160 bar en fonction du diamètre du vérin, F = p π D² / 4 ; 31,4 kN pour Ø 50, 49,9 kN pour Ø 63, 80,4 kN pour Ø 80 ; seuil de 50 kN franchi à D ≈ 63,1 mm](img/pst-demoulage-graphe.svg)
+
+**Sur le graphe.**
+
+- **La parabole bleue.** La force croît comme le carré du diamètre : doubler le diamètre multiplie la force par 4.
+- **La ligne pointillée.** Le seuil de 50 kN est franchi à 63,1 mm, juste au-dessus du Ø 63.
+- **Interprétation.** Le Ø 63 manque l'objectif de 0,1 kN : sans marge, on prend le diamètre suivant, et on règle la pression au plus juste.
+
 # Ce qu'il faut retenir
 
 - La pression d'un liquide au repos grandit avec la profondeur sous la surface libre.
@@ -446,9 +743,12 @@ for nom, surface in (("extension", s_pleine), ("rentrée", s_annulaire)):
 |---|---|---|
 | Calculer la force d'un vérin | $F = p \times S$, $S = \pi D^2 / 4$ | Exemple travaillé |
 | Trouver la pression nécessaire | $p = F / S$ | Exemple travaillé |
-| Calculer la pression d'une colonne | $p = \rho g h$, sous la surface libre | Exercice 2 |
-| Faire flotter un objet | $\rho g V_{\text{imm}} = m g$ | Exercice 1 |
-| Calculer la force de rentrée | $S = \pi (D^2 - d^2) / 4$ | Exercice 3 |
+| Calculer la pression d'une colonne | $p = \rho g h$, sous la surface libre | Exercices 1 et 3 |
+| Faire flotter un objet | $\rho g V_{\text{imm}} = m g$ | Exercice 2 |
+| Multiplier une force par un cric | $F_1 = F_2 \, S_1 / S_2$, volumes égaux | Exercice 4 |
+| Calculer la tension d'un câble dans un fluide | $T = P - \Pi$ | Exercice 5 |
+| Calculer la force de rentrée | $S = \pi (D^2 - d^2) / 4$ | Exercices 6 et 7 |
+| Choisir un diamètre de vérin | $D \ge \sqrt{4 F / (\pi p)}$ | Exercice 7 |
 
 # Ressources et liens
 

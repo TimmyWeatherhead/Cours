@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : presse de démoulage ; un vérin double effet pousse la pièce dans le moule avec 50 kN en extension, puis l&#x27;arrache avec 30 kN au moins en rentrée ; centrale jusqu&#x27;à 160 bar</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la presse de démoulage</text>
+<rect x="120.0" y="120.0" width="260.0" height="100.0" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="100.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">vérin Ø D, tige Ø d</text>
+<rect x="380.0" y="158.0" width="200.0" height="24.0" fill="#6b7280" fill-opacity="0.6" stroke="#6b7280" stroke-width="2"/>
+<rect x="580.0" y="110.0" width="160.0" height="120.0" fill="#ea580c" fill-opacity="0.3" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="175.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">moule</text>
+<line x1="600.0" y1="270.0" x2="720.0" y2="270.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="295.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">sortie : 50 kN</text>
+<line x1="560.0" y1="330.0" x2="420.0" y2="330.0" stroke="#059669" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="355.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">rentrée : ≥ 30 kN</text>
+<rect x="120.0" y="260.0" width="160.0" height="70.0" fill="#1f2937" fill-opacity="0.15" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="290.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">centrale</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="312.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">≤ 160 bar</text>
+<line x1="160.0" y1="260.0" x2="160.0" y2="220.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="240.0" y1="260.0" x2="240.0" y2="220.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+</svg>
