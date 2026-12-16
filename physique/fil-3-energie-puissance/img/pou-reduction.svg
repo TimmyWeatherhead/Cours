@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : courroie entre une poulie motrice de 125 mm à 1450 tr/min (couple ≈ 19,8 N·m) et une poulie menée de 250 mm à 725 tr/min (couple ≈ 37,9 N·m) ; courroie à ≈ 9,49 m/s ; rendement 0,96</title>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : la courroie double presque le couple</text>
+<circle cx="220.0" cy="190.0" r="50.0" fill="#2563eb" fill-opacity="0.15" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="600.0" cy="190.0" r="100.0" fill="#7c3aed" fill-opacity="0.15" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="213.4" y1="140.4" x2="586.8" y2="90.9" stroke="#1f2937" stroke-width="3"/>
+<line x1="213.4" y1="239.6" x2="586.8" y2="289.1" stroke="#1f2937" stroke-width="3"/>
+<circle cx="220.0" cy="190.0" r="4" fill="#1f2937"/>
+<circle cx="600.0" cy="190.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="270.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">Ø 125 mm, 1450 tr/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="292.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">C ≈ 19,8 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="320.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">Ø 250 mm, 725 tr/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="342.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">C ≈ 37,9 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="72.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">courroie ≈ 9,49 m/s ; rendement 0,96</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="820.0" y="190.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">3 kW</text>
+</svg>

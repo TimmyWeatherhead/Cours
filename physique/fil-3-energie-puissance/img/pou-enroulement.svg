@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : courroie plate ouverte entre une poulie de 100 mm et une poulie de 300 mm, entraxe e ; l&#x27;angle d&#x27;enroulement θ sur la petite poulie vaut π − 2β, avec sin β = (R₂ − R₁) / e ; brin tendu T₁ et brin mou T₂</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : l&#x27;angle d&#x27;enroulement sur la petite poulie</text>
+<circle cx="200.0" cy="210.0" r="55.0" fill="#2563eb" fill-opacity="0.15" stroke="#2563eb" stroke-width="2.5"/>
+<circle cx="750.0" cy="210.0" r="165.0" fill="#7c3aed" fill-opacity="0.15" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="189.0" y1="156.1" x2="717.0" y2="48.3" stroke="#dc2626" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="453.0" y="88.2" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">T₁ (brin tendu)</text>
+<line x1="189.0" y1="263.9" x2="717.0" y2="371.7" stroke="#059669" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="453.0" y="331.8" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">T₂ (brin mou)</text>
+<circle cx="200.0" cy="210.0" r="4" fill="#1f2937"/>
+<circle cx="750.0" cy="210.0" r="4" fill="#1f2937"/>
+<line x1="200.0" y1="210.0" x2="750.0" y2="210.0" stroke="#6b7280" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="475.0" y="228.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">entraxe e</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="135.0" y="215.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">θ = π − 2β</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="289.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">Ø 100 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="750.0" y="399.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">Ø 300 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="425.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">sin β = (R₂ − R₁) / e ; à 500 mm : θ ≈ 2,739 rad</text>
+</svg>
