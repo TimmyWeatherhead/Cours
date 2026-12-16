@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : pression sous les pieds du tour selon le diamètre du patin ; 60 mm : 1,39 MPa côté poupée, au-dessus de la limite de 1 MPa ; 80 mm : 0,78 MPa ; 100 mm : 0,5 MPa ; côté contre-pointe, la moitié</title>
+<rect x="1" y="1" width="858" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="110.0" y1="272.5" x2="620.0" y2="272.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="205.0" x2="620.0" y2="205.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="137.5" x2="620.0" y2="137.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="70.0" x2="620.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="106.0" y1="340.0" x2="634.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="344.0" x2="110.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="636.0" y="345.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">patin</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="64.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">p (MPa)</text>
+<line x1="107.0" y1="272.5" x2="113.0" y2="272.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="276.5" font-size="12" fill="#374151" text-anchor="end">0,4</text>
+<line x1="107.0" y1="205.0" x2="113.0" y2="205.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="209.0" font-size="12" fill="#374151" text-anchor="end">0,8</text>
+<line x1="107.0" y1="137.5" x2="113.0" y2="137.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="141.5" font-size="12" fill="#374151" text-anchor="end">1,2</text>
+<line x1="107.0" y1="70.0" x2="113.0" y2="70.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="74.0" font-size="12" fill="#374151" text-anchor="end">1,6</text>
+<rect x="195.8" y="105.8" width="40" height="234.2" fill="#ea580c" fill-opacity="0.45" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="215.8" y="97.8" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">1,39</text>
+<rect x="239.2" y="222.9" width="40" height="117.1" fill="#2563eb" fill-opacity="0.45" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="259.2" y="214.9" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">0,69</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="237.5" y="360.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 60 mm</text>
+<rect x="323.3" y="208.3" width="40" height="131.7" fill="#ea580c" fill-opacity="0.45" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="343.3" y="200.3" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">0,78</text>
+<rect x="366.7" y="274.1" width="40" height="65.9" fill="#2563eb" fill-opacity="0.45" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="386.7" y="266.1" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">0,39</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="365.0" y="360.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 80 mm</text>
+<rect x="450.8" y="255.7" width="40" height="84.3" fill="#ea580c" fill-opacity="0.45" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.8" y="247.7" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">0,50</text>
+<rect x="494.2" y="297.8" width="40" height="42.2" fill="#2563eb" fill-opacity="0.45" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="514.2" y="289.8" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">0,25</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="492.5" y="360.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 100 mm</text>
+<line x1="148.2" y1="171.2" x2="569.0" y2="171.2" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="575.0" y="175.2" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">limite : 1 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="588.1" y="103.8" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">poupée</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="588.1" y="129.1" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">contre-pointe</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : le plus petit patin qui protège le sol</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">poupée 3924 N, contre-pointe 1962 N ; Ø 100 mm : 0,5 MPa ; diamètre minimal ≈ 70,7 mm</text>
+</svg>

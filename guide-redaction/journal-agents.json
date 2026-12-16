@@ -58262,6 +58262,26 @@
         "fingerprint": "3ca2372e5097",
         "invariants": "492d78d7919c",
         "drawings": "8b73e213d935"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-16",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "f41244387a76",
+        "invariants": "2575ffff5fc7",
+        "drawings": "584ab125fe24"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-16",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "96d1fa023756",
+        "invariants": "063c5088557e",
+        "drawings": "bec7930a3a30"
       }
     ],
     "physique/fil-4-matiere-contrainte/pression-fluides.md": [
