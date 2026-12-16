@@ -273,13 +273,76 @@ $$\tau = \frac{F}{2S} = \frac{4\,905}{2 \times 113{,}1} \approx 21{,}7 \text{ MP
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Goupille de sécurité d'un limiteur de couple
+## Exercice 1 — La clavette d'une poulie
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une poulie transmet un couple $C = 120$ N·m à un arbre de diamètre $D = 30$ mm par une clavette parallèle de largeur $b = 8$ mm et de longueur $\ell = 40$ mm. La clavette est cisaillée dans le plan de contact entre l'arbre et le moyeu, au rayon $D/2$. Le fabricant admet une contrainte tangentielle de 60 MPa dans la clavette.
+
+1. Calculer l'effort tranchant $T$ dans la clavette.
+2. Calculer l'aire cisaillée et la contrainte tangentielle moyenne.
+3. La clavette convient-elle ?
+
+**Solution**
+
+1. **Effort.** Le couple est transmis au rayon $D/2 = 15$ mm : $T = C / (D/2) = 120\,000 / 15 = 8\,000$ N.
+2. **Contrainte.** La section cisaillée est le rectangle $b \times \ell = 320$ mm² : $\tau = 8\,000 / 320 = 25$ MPa.
+3. **Verdict.** $25 \leq 60$ MPa : la clavette **convient**.
+
+::: demonstration
+
+**Données.** $C = 120$ N·m $= 120\,000$ N·mm ; $D = 30$ mm ; $b = 8$ mm ; $\ell = 40$ mm ; contrainte admise 60 MPa.
+
+**On cherche.** $T$, $S$, $\tau_{\text{moy}}$ et le verdict.
+
+**Raisonnement.** Démonstration directe : le couple est le produit de l'effort par son bras de levier ; puis définition de la contrainte tangentielle moyenne et comparaison à la valeur admise.
+
+**Étape 1, l'effort tranchant.** Le couple vaut $C = T \times D/2$, donc :
+
+$$T = \frac{2\,C}{D} = \frac{2 \times 120\,000}{30} = 8\,000 \text{ N}$$
+
+**Étape 2, la contrainte.** Le plan cisaillé est un rectangle de 8 mm sur 40 mm, soit $S = 320$ mm². Ainsi $\tau_{\text{moy}} = T / S = 8\,000 / 320 = 25$ MPa.
+
+**Conclusion.** La clavette porte 8 000 N et travaille à 25 MPa, sous les 60 MPa admis : elle convient.
+
+:::
+
+```python run
+TORQUE = 120000  # N·mm
+SHAFT_DIAMETER = 30  # mm
+KEY_WIDTH = 8  # mm
+KEY_LENGTH = 40  # mm
+ALLOWED_SHEAR = 60  # MPa
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+shear_force = 2 * TORQUE / SHAFT_DIAMETER
+area = KEY_WIDTH * KEY_LENGTH
+shear_stress = shear_force / area
+print(f"T = {fr(shear_force)} N ; S = {fr(area)} mm² ; τ = {fr(shear_stress)} MPa")
+print("la clavette convient" if shear_stress <= ALLOWED_SHEAR else "la clavette ne convient pas")
+```
+
+![Exercice 1 : arbre de Ø 30 mm et moyeu de poulie liés par une clavette de 8 mm × 40 mm ; le couple C = 120 N·m donne T = 8 000 N au rayon 15 mm ; plan cisaillé de 320 mm², τ = 25 MPa pour 60 MPa admis](img/cis-clavette.svg)
+
+**Sur le schéma.**
+
+- **Coupe de l'arbre.** La clavette (orange) est à cheval sur l'arbre et le moyeu ; le plan cisaillé (rouge) est leur frontière.
+- **Flèches.** Le moyeu pousse la moitié haute de la clavette, l'arbre retient la moitié basse : 8 000 N de chaque côté.
+- **Interprétation.** Le bras de levier, 15 mm, est court : un couple modeste donne déjà un effort de 8 kN.
+
+## Exercice 2 — Goupille de sécurité d'un limiteur de couple
+
+**Difficulté : 2/5**
 
 Un convoyeur d'atelier est entraîné par un arbre de diamètre $D = 30$ mm. Le moyeu de la poulie est lié à l'arbre par une goupille cylindrique qui les traverse tous les deux. Le couple de service vaut 120 N·m. Au-delà de 200 N·m, la goupille doit casser pour protéger le motoréducteur.
 
 Le lot de goupilles a été essayé : $R_g = 288$ MPa (soit $0{,}8 \times 360$).
 
-![Exercice 1, coupe d'un limiteur de couple : l'arbre de diamètre D = 30 mm et le moyeu sont traversés par une goupille de diamètre d ; le couple C se transmet par deux sections cisaillées, au rayon D/2, qui portent chacune T = C / D](img/cis-limiteur.svg)
+![Exercice 2, coupe d'un limiteur de couple : l'arbre de diamètre D = 30 mm et le moyeu sont traversés par une goupille de diamètre d ; le couple C se transmet par deux sections cisaillées, au rayon D/2, qui portent chacune T = C / D](img/cis-limiteur.svg)
 
 1. Combien de sections sont cisaillées ? Exprimer l'effort tranchant $T$ dans chacune en fonction du couple $C$.
 2. Entre quelles valeurs doit être le diamètre $d$ de la goupille ?
@@ -352,7 +415,7 @@ print(f"d mini = {d_min:.2f} mm ; d maxi = {d_max:.2f} mm")
 print(f"Cr(5) = {k * 5**2 / 1000:.1f} N·m")
 ```
 
-![Exercice 1, couple de rupture de la goupille Cr = Rg × π d² / 4 × D en fonction de d, avec Rg = 288 MPa et D = 30 mm ; Cr = 120 N·m pour d = 4,21 mm, Cr = 200 N·m pour d = 5,43 mm ; la goupille de 5 mm casse à 169,6 N·m](img/cis-graphe-ex1.svg)
+![Exercice 2, couple de rupture de la goupille Cr = Rg × π d² / 4 × D en fonction de d, avec Rg = 288 MPa et D = 30 mm ; Cr = 120 N·m pour d = 4,21 mm, Cr = 200 N·m pour d = 5,43 mm ; la goupille de 5 mm casse à 169,6 N·m](img/cis-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -361,7 +424,9 @@ print(f"Cr(5) = {k * 5**2 / 1000:.1f} N·m")
 - **Point violet.** $d = 5$ mm casse à 169,6 N·m, dans la bande.
 - **Interprétation.** La bande est étroite (4,21 à 5,43 mm) : c'est pourquoi on essaie le lot de goupilles.
 
-## Exercice 2 — Poinçonner un trou dans une tôle
+## Exercice 3 — Poinçonner un trou dans une tôle
+
+**Difficulté : 3/5**
 
 On poinçonne un trou de diamètre $d = 20$ mm dans une tôle de S235 d'épaisseur $e = 3$ mm. On prend $R_g \approx 0{,}8\,R_m$. L'atelier a deux presses : 63 kN et 100 kN.
 
@@ -432,7 +497,7 @@ for Rm in (360, 510):
     print(f"Rm = {Rm} MPa : F = {F / 1000:.1f} kN")
 ```
 
-![Exercice 2, effort de poinçonnage F = Rg × π d × e d'un trou de 20 mm en fonction de l'épaisseur e : Rg = 288 MPa (Rm = 360 MPa) et Rg = 408 MPa (Rm = 510 MPa) ; pour e = 3 mm, 54,3 kN et 76,9 kN, sous la presse de 100 kN, au-dessus de celle de 63 kN](img/cis-graphe-ex2.svg)
+![Exercice 3, effort de poinçonnage F = Rg × π d × e d'un trou de 20 mm en fonction de l'épaisseur e : Rg = 288 MPa (Rm = 360 MPa) et Rg = 408 MPa (Rm = 510 MPa) ; pour e = 3 mm, 54,3 kN et 76,9 kN, sous la presse de 100 kN, au-dessus de celle de 63 kN](img/cis-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -441,13 +506,166 @@ for Rm in (360, 510):
 - **Presses.** La droite orange passe au-dessus de 63 kN dès $e \approx 2{,}5$ mm, et sous 100 kN jusqu'à $e \approx 3{,}9$ mm.
 - **Interprétation.** On choisit la presse sur la valeur haute de $R_m$ : la presse de 100 kN.
 
-## Exercice 3 — Boulons de la flèche sur le poteau (exercice pivot : assemblage boulonné de la potence)
+## Exercice 4 — Rivets à recouvrement ou éclisses : combien de rivets ?
+
+**Difficulté : 3/5**
+
+**Énoncé.** On raboute deux plats d'acier qui transmettent $F = 30$ kN en traction, avec des rivets en acier S235 de Ø 8 mm ($R_e = 235$ MPa). On prend $R_{eg} \approx 0{,}5\,R_e$ et $s = 2$. Deux montages sont possibles :
+
+- **à recouvrement** : les plats se chevauchent, chaque rivet traverse deux pièces ;
+- **à double éclisse** : les plats sont bout à bout, pris entre deux éclisses ; chaque rivet d'un côté du joint traverse trois pièces.
+
+1. Calculer la résistance pratique au glissement et la section d'un rivet.
+2. Combien de rivets faut-il à recouvrement ? Quelle contrainte en résulte ?
+3. Combien de rivets faut-il de chaque côté du joint avec les éclisses ?
+
+**Solution**
+
+1. **Résistance.** $R_{pg} = 0{,}5 \times 235 / 2 = 58{,}75$ MPa ; $S = \pi \times 8^2 / 4 \approx 50{,}27$ mm².
+2. **Recouvrement.** Simple cisaillement : $p \geq F / (R_{pg} S) \approx 10{,}16$, donc **11 rivets**, à $\tau \approx 54{,}3$ MPa.
+3. **Éclisses.** Double cisaillement : $p \geq F / (2 R_{pg} S) \approx 5{,}08$, donc **6 rivets** de chaque côté, à $\tau \approx 49{,}7$ MPa.
+
+::: demonstration
+
+**Données.** $F = 30\,000$ N ; rivets de $d = 8$ mm ; $R_e = 235$ MPa ; $R_{eg} \approx 0{,}5\,R_e$ ; $s = 2$.
+
+**On cherche.** Le nombre de rivets $p$ dans chaque montage.
+
+**Raisonnement.** Démonstration directe : on compte les sections cisaillées, $n$ par rivet, puis on écrit la condition de résistance $F / (p\,n\,S) \leq R_{pg}$ et on isole $p$.
+
+**Étape 1, la condition.** Avec $p$ rivets et $n$ sections par rivet :
+
+$$\frac{F}{p\,n\,S} \leq R_{pg} \qquad \text{donc} \qquad p \geq \frac{F}{n\,S\,R_{pg}}$$
+
+**Étape 2, les deux montages.** À recouvrement, $n = 1$ : $p \geq 30\,000 / (50{,}27 \times 58{,}75) \approx 10{,}16$. Avec les éclisses, $n = 2$ : $p \geq 5{,}08$. On arrondit à l'entier supérieur.
+
+**Étape 3, les contraintes.** $\tau = 30\,000 / (11 \times 50{,}27) \approx 54{,}3$ MPa à recouvrement ; $\tau = 30\,000 / (6 \times 2 \times 50{,}27) \approx 49{,}7$ MPa avec les éclisses.
+
+**Conclusion.** Il faut 11 rivets à recouvrement ($\tau \approx 54{,}3$ MPa), mais 6 seulement de chaque côté avec deux éclisses ($\tau \approx 49{,}7$ MPa) : le double cisaillement divise presque par deux le nombre de rivets.
+
+:::
+
+```python run
+from math import ceil, pi
+
+FORCE = 30000  # N
+RIVET_DIAMETER = 8  # mm
+YIELD_STRENGTH = 235  # MPa
+SHEAR_RATIO = 0.5  # Reg / Re
+SAFETY_FACTOR = 2
+JOINTS = {"recouvrement": 1, "double éclisse": 2}  # shear planes per rivet
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+allowed = SHEAR_RATIO * YIELD_STRENGTH / SAFETY_FACTOR
+area = pi * RIVET_DIAMETER**2 / 4
+print(f"Rpg = {fr(allowed)} MPa ; S = {fr(area)} mm²")
+for name, planes in JOINTS.items():
+    exact = FORCE / (planes * area * allowed)
+    rivets = ceil(exact)
+    stress = FORCE / (rivets * planes * area)
+    print(f"{name} : p ≥ {fr(exact)}, soit {rivets} rivets, τ = {fr(stress, 1)} MPa")
+```
+
+![Exercice 4 : à gauche, joint à recouvrement, chaque rivet de Ø 8 mm cisaillé dans 1 plan, 11 rivets, τ ≈ 54,3 MPa ; à droite, joint à double éclisse, chaque rivet cisaillé dans 2 plans, 6 rivets de chaque côté, τ ≈ 49,7 MPa ; F = 30 kN, Rpg = 58,75 MPa](img/cis-eclisses.svg)
+
+**Sur le schéma.**
+
+- **À gauche.** Un rivet du recouvrement : un seul plan rouge entre les deux plats.
+- **À droite.** Un rivet des éclisses : deux plans rouges, un sous chaque éclisse.
+- **Interprétation.** Le montage à éclisses ajoute deux pièces, mais chaque rivet y travaille dans deux sections au lieu d'une ; il garde aussi les plats dans le même plan, sans le décalage du recouvrement.
+
+## Exercice 5 — Découper une rondelle : un coup ou deux ?
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un outil à suivre découpe des rondelles dans une tôle de S235 de $e = 4$ mm : un poinçon de Ø 17 mm perce le trou, un poinçon de Ø 40 mm détoure la rondelle.
+
+La norme admet pour ce S235 une résistance $R_m$ de 360 à 510 MPa : on calcule avec la plus forte, et $R_g \approx 0{,}8\,R_m$. L'atelier dispose d'une presse de 250 kN.
+
+1. Calculer $R_g$ et l'effort de chaque poinçon.
+2. Si les deux poinçons coupent en même temps, la presse suffit-elle ?
+3. On décale les poinçons en hauteur, pour qu'ils coupent l'un après l'autre. Quel est alors l'effort maximal ?
+4. Quelle contrainte de compression subit le petit poinçon ? Que faut-il en conclure sur son acier ?
+
+**Solution**
+
+1. **Efforts.** $R_g = 0{,}8 \times 510 = 408$ MPa. Trou : $F_1 = 408 \times \pi \times 17 \times 4 \approx 87\,160$ N ; détourage : $F_2 = 408 \times \pi \times 40 \times 4 \approx 205\,083$ N.
+2. **Même temps.** $F_1 + F_2 \approx 292\,244$ N, plus que 250 kN : la presse **ne suffit pas**.
+3. **Poinçons décalés.** L'effort maximal est celui du plus grand contour, $\approx 205\,083$ N, sous 250 kN : la presse suffit.
+4. **Poinçon.** $\sigma = 87\,160 / (\pi \times 17^2 / 4) \approx 384{,}0$ MPa en compression : bien plus que la limite d'un S235. Le poinçon doit être en acier à outils trempé.
+
+::: demonstration
+
+**Données.** $e = 4$ mm ; poinçons de Ø 17 mm et Ø 40 mm ; $R_m = 510$ MPa (valeur haute) ; $R_g \approx 0{,}8\,R_m$ ; presse de 250 kN.
+
+**On cherche.** $F_1$, $F_2$, l'effort maximal selon le montage, et la contrainte dans le petit poinçon.
+
+**Raisonnement.** Démonstration directe : pour chaque contour, l'effort de découpe vaut $R_g \times p \times e$ ; on additionne si les coupes sont simultanées, on garde le plus grand sinon.
+
+**Étape 1, la résistance.** On prend la valeur haute, pour que la presse coupe toujours : $R_g = 0{,}8 \times 510 = 408$ MPa.
+
+**Étape 2, les efforts.** Pour un contour circulaire de diamètre $d$, $p = \pi d$ :
+
+$$F = R_g \times \pi d \times e$$
+
+Ici, $F_1 \approx 87\,160$ N pour le trou et $F_2 \approx 205\,083$ N pour le détourage.
+
+**Étape 3, la presse.** Ensemble, $F_1 + F_2 \approx 292\,244$ N : trop pour 250 kN. Décalés, le maximum vaut $F_2 \approx 205\,083$ N : c'est assez.
+
+**Étape 4, le poinçon.** Sa section vaut $\pi \times 17^2 / 4 \approx 226{,}98$ mm², donc $\sigma = 87\,160 / 226{,}98 \approx 384{,}0$ MPa.
+
+**Conclusion.** Simultanés, les poinçons demandent ≈ 292 244 N, plus que la presse ; décalés, ≈ 205 083 N suffisent. Le petit poinçon travaille à ≈ 384,0 MPa : il faut un acier à outils trempé.
+
+:::
+
+```python run
+from math import pi
+
+THICKNESS = 4  # mm
+HOLE_DIAMETER = 17  # mm
+OUTER_DIAMETER = 40  # mm
+MAX_TENSILE = 510  # MPa, upper value of the standard range
+SHEAR_RATIO = 0.8  # Rg / Rm
+PRESS_CAPACITY = 250000  # N
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+shear_strength = SHEAR_RATIO * MAX_TENSILE
+hole_force = shear_strength * pi * HOLE_DIAMETER * THICKNESS
+outer_force = shear_strength * pi * OUTER_DIAMETER * THICKNESS
+together = hole_force + outer_force
+staggered = max(hole_force, outer_force)
+print(f"Rg = {fr(shear_strength)} MPa ; F1 = {fr(hole_force)} N ; F2 = {fr(outer_force)} N")
+print(f"simultané : {fr(together)} N, {'assez' if together <= PRESS_CAPACITY else 'trop'} pour la presse")
+print(f"décalé : {fr(staggered)} N, {'assez' if staggered <= PRESS_CAPACITY else 'trop'} pour la presse")
+punch_stress = hole_force / (pi * HOLE_DIAMETER**2 / 4)
+print(f"contrainte dans le poinçon de Ø 17 : {fr(punch_stress, 1)} MPa")
+```
+
+![Exercice 5 : effort de la presse pendant la course, pour une rondelle de 4 mm (trou Ø 17, détourage Ø 40) ; poinçons simultanés, ≈ 292 244 N, au-dessus de la presse de 250 kN ; poinçons décalés, deux pics de ≈ 87 160 N puis ≈ 205 083 N, sous 250 kN](img/cis-rondelle.svg)
+
+**Sur le graphe.**
+
+- **Barre orange.** Les deux coupes en même temps : environ 292 kN, au-dessus du trait rouge de la presse.
+- **Barres bleues.** Les mêmes coupes décalées : deux efforts successifs, de 87 kN puis de 205 kN, tous deux sous 250 kN.
+- **Interprétation.** Décaler les poinçons d'une épaisseur de tôle ne change pas le travail total, mais étale l'effort : la presse existante suffit.
+
+## Exercice 6 — Boulons de la flèche sur le poteau
+
+**Difficulté : 4/5**
 
 La flèche de la potence se termine par une platine soudée. Cette platine est serrée sur la face du poteau par 4 boulons identiques, de classe `8.8` (on lit « huit-huit »). La charge au bout de la flèche vaut $F = 4\,905$ N.
 
 On admet que les 4 boulons se partagent également l'effort tranchant $F$, et que le moment $F \times L$ est repris par ailleurs (appui de la platine et traction des boulons, cours sur les assemblages).
 
-![Exercice 3, montage de la flèche sur le poteau : la platine soudée au bout de la flèche est serrée sur la face du poteau par 4 boulons ; la charge F = 4 905 N au bout de la flèche (L = 2 m) cisaille chaque boulon dans le plan de contact platine-poteau](img/cis-montage-ex3.svg)
+![Exercice 6, montage de la flèche sur le poteau : la platine soudée au bout de la flèche est serrée sur la face du poteau par 4 boulons ; la charge F = 4 905 N au bout de la flèche (L = 2 m) cisaille chaque boulon dans le plan de contact platine-poteau](img/cis-montage-ex3.svg)
 
 La classe `8.8` est le nom normalisé de la classe de qualité (norme NF EN ISO 898-1). Le premier 8 donne la résistance à la rupture, $R_m = 8 \times 100 = 800$ MPa. Le second 8 donne le rapport $R_e / R_m = 0{,}8$, donc la limite élastique vaut :
 
@@ -530,7 +748,7 @@ print(f"M6 filetage : {T / 20.1:.1f} MPa")
 print(f"M8 fût : {T / (math.pi * 8**2 / 4):.1f} MPa")
 ```
 
-![Exercice 3, contrainte tangentielle τ = F / (4 S) dans chaque boulon en fonction de son diamètre d : la droite Rpg = 106,7 MPa (s = 3) est atteinte pour d = 3,83 mm ; un boulon M6 travaille à 43,4 MPa, un M8 à 24,4 MPa](img/cis-graphe-ex3.svg)
+![Exercice 6, contrainte tangentielle τ = F / (4 S) dans chaque boulon en fonction de son diamètre d : la droite Rpg = 106,7 MPa (s = 3) est atteinte pour d = 3,83 mm ; un boulon M6 travaille à 43,4 MPa, un M8 à 24,4 MPa](img/cis-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -539,6 +757,117 @@ print(f"M8 fût : {T / (math.pi * 8**2 / 4):.1f} MPa")
 - **Interprétation.** Le cisaillement ne limite pas ces boulons. Le moment $F \times L = 4\,905 \times 2 = 9\,810$ N·m, laissé de côté ici, les tend fortement : c'est lui qui fixera leur diamètre réel.
 
 **Décision : en cisaillement, 4 boulons M6 de classe `8.8` suffisent ; on attend la vérification en traction sous le moment de 9 810 N·m avant de figer le diamètre.**
+
+## Exercice 7 — Les axes de la potence à tirant (exercice pivot : efforts aux articulations, puis diamètre des axes)
+
+**Difficulté : 5/5**
+
+**Énoncé.** On reprend la potence murale du poste de soudage : sa flèche de 2 m est articulée au mur en $A$, et un tirant la tient depuis $C$, 1 m au-dessus de $A$. Le palan charge le bout $B$ de $F = 4\,905$ N.
+
+Chaque articulation est une chape : un axe lisse en S235 traverse deux joues et une patte centrale.
+
+On prend $R_{eg} \approx 0{,}5\,R_e$ avec $R_e = 235$ MPa, et $s = 3$. Les axes existent en Ø 10, 12, 14 et 16 mm ; l'atelier préfère une seule référence pour les deux articulations.
+
+![Exercice 7 : potence murale, flèche AB de 2 m articulée en A, tirant de B à C, 1 m au-dessus de A ; F = 4 905 N en B ; zoom sur une chape : axe lisse dans deux joues et une patte, deux plans cisaillés](img/cis-axes-potence.svg)
+
+**Rappel.** [Hypothèses et modèle poutre](hypotheses-modele-poutre.md) : dans son exercice 7, le PFS de la flèche, poids propre compris, donne la tension du tirant $T \approx 11\,196$ N et l'action du mur en $A$ : $X_A \approx 10\,014$ N, $Y_A \approx 102$ N.
+
+**Rappel.** [Le théorème de Pythagore](../../mathematiques/fil-2-geometrie-vecteurs/pythagore-controle-equerre.md) : un vecteur de composantes $X$ et $Y$ perpendiculaires a pour norme $\sqrt{X^2 + Y^2}$.
+
+1. Quel effort chaque axe transmet-il ? Calculer la résultante en $A$.
+2. Combien de sections cisaillées compte chaque axe ? Calculer $R_{pg}$.
+3. Calculer le diamètre minimal de chaque axe et choisir.
+4. Quel diamètre aurait-on pris en comptant, à tort, une seule section ?
+
+**Solution**
+
+1. **Efforts.** L'axe $C$ transmet la tension du tirant, $T \approx 11\,196$ N. L'axe $A$ transmet la résultante $R_A = \sqrt{X_A^2 + Y_A^2} \approx 10\,014{,}6$ N.
+2. **Sections.** Deux joues et une patte : deux plans de glissement, $n = 2$. $R_{pg} = 0{,}5 \times 235 / 3 \approx 39{,}17$ MPa.
+3. **Diamètres.** Axe $A$ : $S \geq R_A / (2 R_{pg}) \approx 127{,}8$ mm², $d \geq 12{,}76$ mm. Axe $C$ : $S \geq 142{,}9$ mm², $d \geq 13{,}49$ mm. Ø 12 est trop faible pour les deux ; **Ø 14** convient aux deux.
+4. **Erreur de comptage.** Avec $n = 1$, il faudrait $d \geq 18{,}04$ mm en $A$ et $19{,}08$ mm en $C$ : un axe de Ø 20, surdimensionné.
+
+**Décision : un seul axe de Ø 14 mm en S235 pour les deux chapes ; en $C$, la plus chargée, il travaille à ≈ 36,4 MPa pour 39,2 MPa admis, et en $A$ à ≈ 32,5 MPa.**
+
+::: demonstration
+
+**Données.** $T \approx 11\,196$ N ; $X_A \approx 10\,014$ N, $Y_A \approx 102$ N ; chapes en double cisaillement ; $R_e = 235$ MPa ; $R_{eg} \approx 0{,}5\,R_e$ ; $s = 3$ ; axes de Ø 10 à 16 mm.
+
+**On cherche.** Les efforts dans les axes, leurs diamètres minimaux et le diamètre commun.
+
+**Raisonnement.** Démonstration directe : on lit les actions aux articulations dans le PFS de la flèche, on compose la résultante en $A$, puis on applique la condition de résistance au cisaillement $F / (n S) \leq R_{pg}$.
+
+**Étape 1, la résultante en A.** Les composantes $X_A$ et $Y_A$ sont perpendiculaires :
+
+$$R_A = \sqrt{X_A^2 + Y_A^2} = \sqrt{10\,014^2 + 102^2} \approx 10\,014{,}6 \text{ N}$$
+
+$Y_A$ est si petite que $R_A$ dépasse $X_A$ de moins de 1 N.
+
+**Étape 2, les diamètres minimaux.**
+
+:::: calcul Diamètre minimal des deux axes
+- [3] Condition de résistance en double cisaillement, isolée pour la section :
+
+  $$S \geq \frac{F}{2\,R_{pg}}$$
+
+- [4] $R_{pg} = 117{,}5 / 3 \approx 39{,}17$ MPa. Axe $A$ : $10\,014{,}6 / 78{,}33 \approx 127{,}8$ mm². Axe $C$ : $11\,196 / 78{,}33 \approx 142{,}9$ mm².
+- [4] Diamètres, par $d = \sqrt{4 S / \pi}$ : $12{,}76$ mm en $A$ et $13{,}49$ mm en $C$.
+- [4] Vérification du Ø 14, $S \approx 153{,}94$ mm² : $\tau_C = 11\,196 / 307{,}88 \approx 36{,}4$ MPa et $\tau_A \approx 32{,}5$ MPa.
+- [1] Résultat :
+
+  $$d_A \geq 12{,}76 \text{ mm} \quad d_C \geq 13{,}49 \text{ mm} \quad \text{donc Ø } 14$$
+
+::::
+
+**Étape 3, le comptage erroné.** Avec $n = 1$, la section double : $d \geq \sqrt{4 F / (\pi R_{pg})}$, soit 18,04 mm en $A$ et 19,08 mm en $C$.
+
+**Conclusion.** Les deux chapes reçoivent ≈ 10 014,6 N et ≈ 11 196 N ; en double cisaillement, un axe de Ø 14 mm convient aux deux, à ≈ 36,4 MPa au plus pour 39,2 MPa admis.
+
+:::
+
+```python run
+from math import atan2, cos, hypot, pi, sin, sqrt
+
+LOAD = 4905  # N at B
+BOOM_LENGTH = 2.0  # m
+TIE_HEIGHT = 1.0  # m
+LINEAR_MASS = 10.4  # kg/m, IPE 120
+GRAVITY = 9.81  # N/kg
+YIELD_STRENGTH = 235  # MPa
+SHEAR_RATIO = 0.5
+SAFETY_FACTOR = 3
+SHEAR_PLANES = 2
+PIN_DIAMETERS = (10, 12, 14, 16)  # mm
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+boom_weight = LINEAR_MASS * GRAVITY * BOOM_LENGTH
+angle = atan2(TIE_HEIGHT, BOOM_LENGTH)
+tension = (LOAD * BOOM_LENGTH + boom_weight * BOOM_LENGTH / 2) / (BOOM_LENGTH * sin(angle))
+reaction_a = hypot(tension * cos(angle), LOAD + boom_weight - tension * sin(angle))
+allowed = SHEAR_RATIO * YIELD_STRENGTH / SAFETY_FACTOR
+print(f"T = {fr(tension, 0)} N ; R_A = {fr(reaction_a)} N ; Rpg = {fr(allowed, 2)} MPa")
+for name, force in (("A", reaction_a), ("C", tension)):
+    minimum = sqrt(4 * force / (SHEAR_PLANES * allowed) / pi)
+    wrong = sqrt(4 * force / allowed / pi)
+    print(f"axe {name} : d ≥ {fr(minimum, 2)} mm (avec une seule section : {fr(wrong, 2)} mm)")
+for diameter in PIN_DIAMETERS:
+    area = pi * diameter**2 / 4
+    worst = max(reaction_a, tension) / (SHEAR_PLANES * area)
+    print(f"Ø {diameter} : τ max = {fr(worst)} MPa, {'retenu' if worst <= allowed else 'refusé'}")
+print(f"Ø 14 en A : τ = {fr(reaction_a / (SHEAR_PLANES * pi * 14**2 / 4))} MPa")
+```
+
+![Exercice 7 : contrainte tangentielle dans les axes en double cisaillement selon leur diamètre, axe C (T ≈ 11 196 N) et axe A (R_A ≈ 10 014,6 N) ; résistance pratique ≈ 39,2 MPa ; Ø 12 : ≈ 49,5 et ≈ 44,3 MPa, refusé ; Ø 14 : ≈ 36,4 et ≈ 32,5 MPa, retenu](img/cis-axes-choix.svg)
+
+**Sur le graphe.**
+
+- **Courbe orange.** L'axe $C$, le plus chargé : sa contrainte baisse comme $1/d^2$ et passe sous la limite entre Ø 12 et Ø 14.
+- **Courbe bleue.** L'axe $A$, un peu moins chargé, passe sous la limite plus tôt, vers 12,76 mm.
+- **Trait rouge.** $R_{pg} \approx 39{,}2$ MPa ; les points des quatre diamètres du magasin montrent que Ø 14 est le premier qui convient aux deux.
+- **Interprétation.** Le tirant charge son axe plus que le mur ne charge le sien : c'est l'axe $C$ qui fixe le diamètre commun.
 
 # Ce qu'il faut retenir
 
@@ -566,9 +895,13 @@ print(f"M8 fût : {T / (math.pi * 8**2 / 4):.1f} MPa")
 | Calculer la contrainte dans un axe | $\tau = T / S$, $S = \pi d^2 / 4$ | Les formules |
 | Calculer la résistance pratique | $R_{pg} = R_{eg} / s$, $R_{eg} \approx 0{,}5\,R_e$ | Les formules |
 | Dimensionner un axe de chape | $n = 2$, $d \geq \sqrt{4F / (2 \pi R_{pg})}$ | Exemple travaillé |
-| Dimensionner une goupille fusible | $C_r = R_g \times \pi d^2 / 4 \times D$ | Exercice 1 |
-| Choisir une presse de poinçonnage | $F = R_g \times \pi d \times e$, $R_m$ maximal | Exercice 2 |
-| Dimensionner des boulons cisaillés | $\tau = F / (n S) \leq R_{pg}$ | Exercice 3 |
+| Vérifier une clavette | $T = 2C/D$, $\tau = T / (b\,\ell)$ | Exercice 1 |
+| Dimensionner une goupille fusible | $C_r = R_g \times \pi d^2 / 4 \times D$ | Exercice 2 |
+| Choisir une presse de poinçonnage | $F = R_g \times \pi d \times e$, $R_m$ maximal | Exercice 3 |
+| Compter les rivets d'un joint | $p \geq F / (n\,S\,R_{pg})$, $n = 2$ avec deux éclisses | Exercice 4 |
+| Découper plusieurs contours | efforts additionnés si simultanés, le plus grand si décalés | Exercice 5 |
+| Dimensionner des boulons cisaillés | $\tau = F / (n S) \leq R_{pg}$ | Exercice 6 |
+| Dimensionner les axes d'une structure | résultante à l'articulation, puis $S \geq F / (2 R_{pg})$ | Exercice 7 |
 
 # Ressources et liens
 

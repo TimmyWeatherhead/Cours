@@ -337,8 +337,8 @@ $$P = M_t \, \omega \qquad \omega = \frac{2\pi N}{60}$$
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
 | $M_t$ | moment de torsion (N·m ou N·mm) | 490,5 N·m sur l'arbre du tambour |
-| $\varphi$ | angle de rotation d'une section (rad ou °) | 0,234° sur l'arbre de 1,2 m de l'exercice 3 |
-| $\theta$ | angle de torsion unitaire (rad/mm ou °/m) | 0,195 °/m pour l'arbre de 60 mm de l'exercice 3 |
+| $\varphi$ | angle de rotation d'une section (rad ou °) | 0,234° sur l'arbre de 1,2 m de l'exercice 6 |
+| $\theta$ | angle de torsion unitaire (rad/mm ou °/m) | 0,195 °/m pour l'arbre de 60 mm de l'exercice 6 |
 | $\gamma$ | glissement, $\gamma = \rho\,\theta$ (rad) | inclinaison d'une génératrice |
 | $\tau$ | contrainte tangentielle (MPa) | 39,0 MPa en surface d'un arbre de 40 mm |
 | $G$ | module de Coulomb (MPa) | 80 800 MPa pour l'acier |
@@ -432,7 +432,69 @@ Remarque de bureau d'études : l'arbre d'un tambour de treuil est court et la li
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le moteur du palan
+## Exercice 1 — La rallonge d'une clé à douille
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un mécanicien serre un écrou à $M_t = 40$ N·m avec une clé à douille. La rallonge, entre le cliquet et la douille, est assimilée à un arbre plein de diamètre $d = 12$ mm. Le fabricant admet une contrainte tangentielle de 250 MPa dans son acier au chrome-vanadium.
+
+1. Calculer le moment quadratique polaire $I_0$ de la rallonge.
+2. Calculer la contrainte tangentielle maximale.
+3. La rallonge résiste-t-elle ?
+
+**Solution**
+
+1. **Moment quadratique.** $I_0 = \pi d^4 / 32 = \pi \times 12^4 / 32 \approx 2\,035{,}8$ mm⁴.
+2. **Contrainte.** $\tau_{\max} = 16\,M_t / (\pi d^3) = 16 \times 40\,000 / (\pi \times 12^3) \approx 117{,}9$ MPa.
+3. **Verdict.** $117{,}9 \leq 250$ MPa : la rallonge **résiste**.
+
+::: demonstration
+
+**Données.** $M_t = 40$ N·m $= 40\,000$ N·mm ; $d = 12$ mm ; contrainte admise 250 MPa.
+
+**On cherche.** $I_0$, $\tau_{\max}$ et le verdict.
+
+**Raisonnement.** Démonstration directe : on applique les formules d'un arbre plein, puis la condition de résistance.
+
+**Étape 1, le moment quadratique.** Pour une section pleine de diamètre $d$ :
+
+$$I_0 = \frac{\pi d^4}{32} = \frac{\pi \times 20\,736}{32} \approx 2\,035{,}8 \text{ mm}^4$$
+
+**Étape 2, la contrainte maximale.** À la surface, $\rho = d/2 = 6$ mm, donc $\tau_{\max} = M_t \times 6 / I_0 = 240\,000 / 2\,035{,}8 \approx 117{,}9$ MPa, ce que donne aussi $16\,M_t / (\pi d^3)$.
+
+**Conclusion.** La rallonge travaille à ≈ 117,9 MPa en surface, moins de la moitié des 250 MPa admis : elle résiste.
+
+:::
+
+```python run
+from math import pi
+
+TORQUE = 40000  # N·mm
+DIAMETER = 12  # mm
+ALLOWED_SHEAR = 250  # MPa
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+polar_moment = pi * DIAMETER**4 / 32
+max_shear = TORQUE * (DIAMETER / 2) / polar_moment
+print(f"I0 = {fr(polar_moment)} mm⁴ ; τ max = {fr(max_shear)} MPa")
+print("la rallonge résiste" if max_shear <= ALLOWED_SHEAR else "la rallonge casse")
+```
+
+![Exercice 1 : contrainte tangentielle dans la section de la rallonge de Ø 12 mm sous 40 N·m, τ(ρ) = Mt ρ / I0, nulle au centre, ≈ 117,9 MPa en surface (ρ = 6 mm) ; limite admise 250 MPa](img/trs-rallonge.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** La contrainte croît en ligne droite du centre ($\rho = 0$) à la surface ($\rho = 6$ mm).
+- **Point rouge.** En surface, 117,9 MPa : c'est là que la rallonge casserait en premier.
+- **Interprétation.** Le cœur de la rallonge travaille peu : c'est pourquoi un tube peut remplacer un rond plein.
+
+## Exercice 2 — Le moteur du palan
+
+**Difficulté : 2/5**
 
 Le moteur du palan fournit $P = 1{,}5$ kW à $N = 1\,450$ tr/min. Son arbre est plein, en acier S235, avec $R_{pg} \approx 39{,}2$ MPa.
 
@@ -518,7 +580,9 @@ print(f"Mt à 2900 tr/min = {power / (2 * math.pi * 2900 / 60):.2f} N·m")
 - **Points orange.** 9,88 N·m à 1 450 tr/min, 4,94 N·m à 2 900 tr/min : vitesse doublée, moment divisé par 2.
 - **Interprétation.** Le réducteur, qui baisse la vitesse, augmente le couple : ses arbres lents sont plus gros.
 
-## Exercice 2 — Arbre creux contre arbre plein
+## Exercice 3 — Arbre creux contre arbre plein
+
+**Difficulté : 3/5**
 
 On remplace un arbre plein, dont le diamètre est $d_0$, par un arbre creux de même matériau, de diamètre extérieur $D$ et de diamètre intérieur $d = 0{,}6\,D$, qui supporte la même contrainte maximale sous le même moment $M_t$.
 
@@ -598,7 +662,170 @@ print(f"D = {d0 * ratio_d:.1f} mm, d = {k * d0 * ratio_d:.1f} mm")
 - **Points orange.** 0,702 pour $k = 0{,}6$ ; 0,387 pour $k = 0{,}9$, un tube mince.
 - **Interprétation.** On enlève la matière du centre, qui travaille peu ; mais une paroi trop mince peut flamber ou se cabosser, d'où des valeurs de $k$ raisonnables.
 
-## Exercice 3 — Arbre de transmission (exercice pivot : dimensionner un arbre en résistance et en rigidité)
+## Exercice 4 — L'arbre étagé : contrainte et angle par tronçon
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un arbre en acier C45 ($G = 80\,800$ MPa) transmet $M_t = 400$ N·m. Il a deux tronçons : 500 mm de Ø 40 mm, puis 300 mm de Ø 30 mm. On admet $R_{pg} = 80$ MPa.
+
+1. Calculer la contrainte maximale dans chaque tronçon. Où l'arbre est-il le plus sollicité ? Résiste-t-il ?
+2. Calculer l'angle de torsion de chaque tronçon, puis l'angle total entre les deux bouts, en degrés.
+3. Quel tronçon tord le plus ? Pourquoi ?
+
+**Solution**
+
+1. **Contraintes.** Ø 40 : $\tau \approx 31{,}8$ MPa ; Ø 30 : $\tau \approx 75{,}5$ MPa. Le petit tronçon est le plus sollicité, et $75{,}5 \leq 80$ : l'arbre résiste.
+2. **Angles.** $\varphi_1 = M_t L_1 / (G I_{01}) \approx 0{,}00985$ rad et $\varphi_2 \approx 0{,}01868$ rad ; total $\approx 0{,}02852$ rad, soit $\approx 1{,}634°$.
+3. **Comparaison.** Le tronçon de Ø 30, pourtant plus court, tord presque deux fois plus : $I_0$ varie comme $d^4$, et $(40/30)^4 \approx 3{,}16$.
+
+::: demonstration
+
+**Données.** $M_t = 400\,000$ N·mm ; $G = 80\,800$ MPa ; tronçon 1 : $d_1 = 40$ mm, $L_1 = 500$ mm ; tronçon 2 : $d_2 = 30$ mm, $L_2 = 300$ mm ; $R_{pg} = 80$ MPa.
+
+**On cherche.** $\tau_{\max}$ et $\varphi$ dans chaque tronçon, puis l'angle total.
+
+**Raisonnement.** Démonstration directe : le moment de torsion est le même dans les deux tronçons ; on applique à chacun les formules de l'arbre plein, puis on additionne les angles, car les rotations s'enchaînent.
+
+**Étape 1, les moments quadratiques.** $I_{01} = \pi \times 40^4 / 32 \approx 251\,327$ mm⁴ et $I_{02} = \pi \times 30^4 / 32 \approx 79\,522$ mm⁴.
+
+**Étape 2, les contraintes.** $\tau_1 = 16 \times 400\,000 / (\pi \times 40^3) \approx 31{,}8$ MPa et $\tau_2 = 16 \times 400\,000 / (\pi \times 30^3) \approx 75{,}5$ MPa.
+
+**Étape 3, les angles.** Pour un tronçon de longueur $L$, $\varphi = \theta\,L$ avec $\theta = M_t / (G\,I_0)$ :
+
+:::: calcul Angle de torsion total de l'arbre étagé
+- [3] Somme des angles des deux tronçons :
+
+  $$\varphi = \frac{M_t\,L_1}{G\,I_{01}} + \frac{M_t\,L_2}{G\,I_{02}}$$
+
+- [4] Tronçon 1 : $400\,000 \times 500 / (80\,800 \times 251\,327) \approx 0{,}00985$ rad.
+- [4] Tronçon 2 : $400\,000 \times 300 / (80\,800 \times 79\,522) \approx 0{,}01868$ rad.
+- [4] Somme $\approx 0{,}02852$ rad ; on multiplie par $180 / \pi$ pour passer en degrés.
+- [1] Résultat :
+
+  $$\varphi \approx 0{,}02852 \text{ rad} \approx 1{,}634°$$
+
+::::
+
+**Conclusion.** Le tronçon de Ø 30 mm travaille à ≈ 75,5 MPa, sous les 80 MPa admis ; l'arbre tord en tout de ≈ 1,634°, dont près des deux tiers dans ce petit tronçon.
+
+:::
+
+```python run
+from math import degrees, pi
+
+TORQUE = 400000  # N·mm
+SHEAR_MODULUS = 80800  # MPa
+ALLOWED_SHEAR = 80  # MPa
+SEGMENTS = ((40, 500), (30, 300))  # (diameter mm, length mm)
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+total_angle = 0.0
+for diameter, length in SEGMENTS:
+    polar_moment = pi * diameter**4 / 32
+    max_shear = 16 * TORQUE / (pi * diameter**3)
+    angle = TORQUE * length / (SHEAR_MODULUS * polar_moment)
+    total_angle += angle
+    verdict = "tient" if max_shear <= ALLOWED_SHEAR else "trop"
+    print(f"Ø {diameter} : τ = {fr(max_shear)} MPa ({verdict}), φ = {fr(angle, 5)} rad")
+print(f"angle total = {fr(total_angle, 5)} rad = {fr(degrees(total_angle), 3)}°")
+```
+
+![Exercice 4 : rotation des sections le long de l'arbre étagé, en degrés : de 0 à x = 500 mm (Ø 40), pente faible, ≈ 0,564° ; de 500 à 800 mm (Ø 30), pente plus forte, jusqu'à ≈ 1,634° ; contraintes ≈ 31,8 MPa puis ≈ 75,5 MPa](img/trs-etage.svg)
+
+**Sur le graphe.**
+
+- **Premier segment.** Sur le tronçon de Ø 40, la rotation monte doucement jusqu'à 0,564° en 500 mm.
+- **Second segment.** Sur le tronçon de Ø 30, la pente est plus de trois fois plus forte : 1,07° de plus en 300 mm.
+- **Interprétation.** L'angle total se lit au bout : 1,634°. Pour rendre l'arbre plus rigide, c'est le petit diamètre qu'il faut grossir.
+
+## Exercice 5 — L'arbre qui distribue la puissance à deux machines
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un arbre plein de Ø 35 mm, en acier ($G = 80\,800$ MPa), tourne à $N = 600$ tr/min. En $A$ ($x = 0$), une poulie motrice lui apporte $P = 15$ kW. En $B$ ($x = 0{,}8$ m), une machine prélève 9 kW ; en $C$ ($x = 1{,}5$ m), une seconde machine prélève les 6 kW restants. On néglige les pertes.
+
+1. Calculer la vitesse angulaire, puis le moment de torsion dans les tronçons $AB$ et $BC$.
+2. Calculer la contrainte maximale dans chaque tronçon.
+3. Calculer l'angle de torsion entre $A$ et $C$, en degrés.
+
+**Solution**
+
+1. **Moments.** $\omega = 2\pi \times 600 / 60 \approx 62{,}83$ rad/s. Sur $AB$, toute la puissance passe : $M_{AB} = 15\,000 / 62{,}83 \approx 238{,}7$ N·m. Sur $BC$, il ne reste que 6 kW : $M_{BC} \approx 95{,}5$ N·m.
+2. **Contraintes.** $\tau_{AB} \approx 28{,}4$ MPa et $\tau_{BC} \approx 11{,}3$ MPa : le tronçon $AB$ est le plus sollicité.
+3. **Angle.** $\varphi_{AC} = (M_{AB} \times 800 + M_{BC} \times 700) / (G\,I_0) \approx 0{,}02166$ rad, soit $\approx 1{,}241°$.
+
+::: demonstration
+
+**Données.** $d = 35$ mm ; $G = 80\,800$ MPa ; $N = 600$ tr/min ; 15 kW entrent en $A$ ; 9 kW sortent en $B$, à 800 mm ; 6 kW sortent en $C$, à 1 500 mm.
+
+**On cherche.** $M_t(x)$ sur chaque tronçon, $\tau_{\max}$ et l'angle $\varphi_{AC}$.
+
+**Raisonnement.** Démonstration directe : on coupe l'arbre dans chaque tronçon ; la puissance qui traverse la coupure donne le moment, par $P = M_t\,\omega$. Puis formules de l'arbre plein, tronçon par tronçon.
+
+**Étape 1, les moments.** Dans $AB$, la coupure laisse à droite les deux machines, qui prélèvent 15 kW ; dans $BC$, la seule machine $C$, 6 kW. Avec $\omega \approx 62{,}83$ rad/s, $M_{AB} \approx 238\,732$ N·mm et $M_{BC} \approx 95\,493$ N·mm.
+
+**Étape 2, contraintes et angle.** $I_0 = \pi \times 35^4 / 32 \approx 147\,324$ mm⁴, le même sur toute la longueur.
+
+:::: calcul Contraintes et angle de torsion entre A et C
+- [3] Contrainte en surface, $\tau = 16\,M_t / (\pi d^3)$ avec $\pi \times 35^3 \approx 134\,695$ mm³ :
+
+  $$\tau_{AB} \approx \frac{16 \times 238\,732}{134\,695} \approx 28{,}4 \text{ MPa}$$
+
+- [4] De même, $\tau_{BC} \approx 16 \times 95\,493 / 134\,695 \approx 11{,}3$ MPa.
+- [3] Angles : $\varphi_{AB} = M_{AB} \times 800 / (G\,I_0) \approx 0{,}01604$ rad et $\varphi_{BC} = M_{BC} \times 700 / (G\,I_0) \approx 0{,}00562$ rad.
+- [4] Somme : $0{,}01604 + 0{,}00562 \approx 0{,}02166$ rad ; fois $180 / \pi$ pour les degrés.
+- [1] Résultat :
+
+  $$\varphi_{AC} \approx 0{,}02166 \text{ rad} \approx 1{,}241°$$
+
+::::
+
+**Conclusion.** Le moment vaut ≈ 238,7 N·m sur $AB$ et ≈ 95,5 N·m sur $BC$ ; la contrainte maximale, ≈ 28,4 MPa, est dans $AB$ ; la poulie $C$ tourne de ≈ 1,241° de retard sur la poulie $A$.
+
+:::
+
+```python run
+from math import degrees, pi
+
+DIAMETER = 35  # mm
+SHEAR_MODULUS = 80800  # MPa
+SPEED = 600  # rpm
+INPUT_POWER = 15000  # W at A
+TAKE_OFFS = ((800, 9000), (1500, 6000))  # (position mm, power W) at B and C
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+omega = 2 * pi * SPEED / 60
+polar_moment = pi * DIAMETER**4 / 32
+print(f"ω = {fr(omega, 2)} rad/s ; I0 = {fr(polar_moment, 0)} mm⁴")
+power, start, total_angle = INPUT_POWER, 0, 0.0
+for position, taken in TAKE_OFFS:
+    torque = power / omega * 1000  # N·mm
+    max_shear = 16 * torque / (pi * DIAMETER**3)
+    total_angle += torque * (position - start) / (SHEAR_MODULUS * polar_moment)
+    print(f"de {start} à {position} mm : Mt = {fr(torque / 1000)} N·m, τ = {fr(max_shear)} MPa")
+    power, start = power - taken, position
+print(f"angle entre A et C = {fr(total_angle, 5)} rad = {fr(degrees(total_angle), 3)}°")
+```
+
+![Exercice 5 : diagramme du moment de torsion le long de l'arbre de Ø 35 mm à 600 tr/min : ≈ 238,7 N·m de A (x = 0) à B (0,8 m), ≈ 95,5 N·m de B à C (1,5 m) ; τ ≈ 28,4 MPa puis ≈ 11,3 MPa ; angle entre A et C ≈ 1,241°](img/trs-distribution.svg)
+
+**Sur le graphe.**
+
+- **Premier palier.** Entre $A$ et $B$, toute la puissance traverse l'arbre : 238,7 N·m.
+- **Marche en B.** La machine $B$ prélève 9 kW : le moment tombe à 95,5 N·m.
+- **Interprétation.** Le moment ne dépend que de la puissance qui traverse la coupure : on pourrait affiner l'arbre après $B$.
+
+## Exercice 6 — Arbre de transmission
+
+**Difficulté : 4/5**
 
 Un moteur transmet $P = 11$ kW à $N = 300$ tr/min à un réducteur, par un arbre plein en acier S235 de longueur $L = 1{,}2$ m porté par deux paliers. On prend $s = 3$ ($R_{pg} \approx 39{,}2$ MPa), $G = 80\,800$ MPa et $\theta_{\lim} = 0{,}25$ °/m.
 
@@ -689,6 +916,118 @@ print(f"theta = {theta_deg_m:.3f} °/m, angle total = {theta_deg_m * length_m:.3
 
 **Décision : on retient un arbre plein, $d = 60$ mm ; son angle unitaire, 0,195 °/m, reste sous la limite de 0,25 °/m, et l'arbre se tord de 0,234° sur 1,2 m.**
 
+## Exercice 7 — L'arbre de sortie d'un réducteur et sa clavette (exercice pivot : puissance, torsion, puis cisaillement)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un moteur de 4 kW tournant à 1 450 tr/min entraîne un réducteur de rapport 1/10 et de rendement $\eta = 0{,}94$. L'arbre de sortie, plein, en acier C45 ($R_e = 340$ MPa, $G = 80\,800$ MPa), entraîne un tambour de convoyeur par une clavette parallèle.
+
+Le bureau d'études prend $R_{eg} \approx 0{,}5\,R_e$ et $s = 2$. L'arbre est court : il admet $\theta_{\lim} = 1$ °/m. Les diamètres vont de 5 en 5 mm.
+
+Pour un arbre de 38 à 44 mm, la clavette normalisée a une section de 12 mm × 8 mm ; on admet 60 MPa de cisaillement dans la clavette, et les longueurs existent en 18, 20, 22 et 25 mm.
+
+![Exercice 7 : moteur de 4 kW à 1 450 tr/min, réducteur 1/10 de rendement 0,94, arbre de sortie de diamètre d à choisir, clavette 12 × 8 de longueur ℓ dans le moyeu du tambour](img/trs-reducteur.svg)
+
+**Rappel.** [Puissance et rendement](../../physique/fil-3-energie-puissance/puissance-rendement.md) : la puissance utile vaut $P_u = \eta\,P_a$, et une puissance de rotation s'écrit $P = M_t\,\omega$.
+
+**Rappel.** [Cisaillement](cisaillement.md) : une clavette qui transmet le couple $C$ sur un arbre de diamètre $d$ porte l'effort $T = 2C/d$ dans son plan cisaillé, d'aire $b \times \ell$.
+
+1. Calculer la puissance, la vitesse angulaire et le moment de torsion en sortie de réducteur.
+2. Calculer le diamètre minimal en résistance, puis en rigidité. Choisir $d$.
+3. Calculer l'effort sur la clavette et sa longueur minimale. Choisir $\ell$.
+
+**Solution**
+
+1. **Sortie du réducteur.** $P_s = 0{,}94 \times 4\,000 = 3\,760$ W ; $N_s = 145$ tr/min, $\omega \approx 15{,}18$ rad/s ; $M_t = 3\,760 / 15{,}18 \approx 247{,}6$ N·m.
+2. **Diamètre.** $R_{pg} = 0{,}5 \times 340 / 2 = 85$ MPa. Résistance : $d \geq 24{,}57$ mm. Rigidité : $d \geq 36{,}57$ mm. La rigidité l'emporte : **$d = 40$ mm**, avec $\tau_{\max} \approx 19{,}7$ MPa et $\theta \approx 0{,}699$ °/m.
+3. **Clavette.** $T = 2 \times 247\,623 / 40 \approx 12\,381$ N ; $\ell \geq 12\,381 / (12 \times 60) \approx 17{,}2$ mm : **$\ell = 18$ mm**, à $\tau \approx 57{,}3$ MPa.
+
+**Décision : arbre de sortie de Ø 40 mm et clavette 12 × 8 × 18 mm. C'est la rigidité qui fixe l'arbre (Ø 35 tordrait de ≈ 1,19 °/m), et l'arbre de Ø 40 ne travaille qu'à ≈ 19,7 MPa ; la clavette de 18 mm travaille à ≈ 57,3 MPa pour 60 MPa admis.**
+
+::: demonstration
+
+**Données.** $P_a = 4\,000$ W ; $N_m = 1\,450$ tr/min ; rapport 1/10 ; $\eta = 0{,}94$ ; $R_e = 340$ MPa ; $R_{eg} \approx 0{,}5\,R_e$ ; $s = 2$ ; $G = 80\,800$ MPa ; $\theta_{\lim} = 1$ °/m ; clavette $b = 12$ mm, 60 MPa admis.
+
+**On cherche.** $M_t$ en sortie, le diamètre $d$ de l'arbre et la longueur $\ell$ de la clavette.
+
+**Raisonnement.** Démonstration directe : bilan de puissance du réducteur, puis $P = M_t\,\omega$ ; conditions de résistance et de rigidité en torsion ; enfin condition de résistance de la clavette au cisaillement.
+
+**Étape 1, le moment en sortie.** Le réducteur divise la vitesse par 10 et garde 94 % de la puissance : $N_s = 145$ tr/min, $\omega = 2\pi \times 145 / 60 \approx 15{,}18$ rad/s, et $M_t = P_s / \omega \approx 247\,623$ N·mm.
+
+**Étape 2, le diamètre.**
+
+:::: calcul Diamètre de l'arbre en résistance et en rigidité
+- [3] Résistance, avec $R_{pg} = 85$ MPa :
+
+  $$d \geq \sqrt[3]{\frac{16\,M_t}{\pi R_{pg}}} \approx 24{,}57 \text{ mm}$$
+
+- [4] $\theta_{\lim} = 1$ °/m $= \pi / 180 / 1\,000 \approx 1{,}745 \times 10^{-5}$ rad/mm.
+- [3] Rigidité :
+
+  $$d \geq \sqrt[4]{\frac{32\,M_t}{\pi G \theta_{\lim}}} \approx 36{,}57 \text{ mm}$$
+
+- [4] On prend le plus grand, arrondi au multiple de 5 supérieur : 40 mm. Vérification : $\tau_{\max} \approx 19{,}7$ MPa et $\theta \approx 0{,}699$ °/m ; Ø 35 donnerait 1,19 °/m, trop.
+- [1] Résultat :
+
+  $$d = 40 \text{ mm}$$
+
+::::
+
+**Étape 3, la clavette.** L'effort tangentiel au rayon de l'arbre vaut $T = 2\,M_t / d \approx 12\,381$ N. La condition $T / (b\,\ell) \leq 60$ MPa donne $\ell \geq 17{,}2$ mm ; la longueur de 18 mm convient, à $\tau = 12\,381 / (12 \times 18) \approx 57{,}3$ MPa.
+
+**Conclusion.** En sortie, $M_t \approx 247{,}6$ N·m ; l'arbre de Ø 40 mm tient la rigidité (≈ 0,699 °/m) avec une contrainte de ≈ 19,7 MPa ; la clavette 12 × 8 × 18 mm travaille à ≈ 57,3 MPa.
+
+:::
+
+```python run
+from math import ceil, pi, radians
+
+MOTOR_POWER = 4000  # W
+MOTOR_SPEED = 1450  # rpm
+GEAR_RATIO = 1 / 10
+EFFICIENCY = 0.94
+YIELD_STRENGTH = 340  # MPa, C45
+SHEAR_RATIO = 0.5
+SAFETY_FACTOR = 2
+SHEAR_MODULUS = 80800  # MPa
+TWIST_LIMIT = radians(1) / 1000  # rad/mm, 1 °/m
+DIAMETER_STEP = 5  # mm
+KEY_WIDTH = 12  # mm, for shafts of 38 to 44 mm
+KEY_ALLOWED_SHEAR = 60  # MPa
+KEY_LENGTHS = (18, 20, 22, 25)  # mm
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+power = EFFICIENCY * MOTOR_POWER
+omega = 2 * pi * MOTOR_SPEED * GEAR_RATIO / 60
+torque = power / omega * 1000  # N·mm
+allowed = SHEAR_RATIO * YIELD_STRENGTH / SAFETY_FACTOR
+d_strength = (16 * torque / (pi * allowed)) ** (1 / 3)
+d_stiffness = (32 * torque / (pi * SHEAR_MODULUS * TWIST_LIMIT)) ** 0.25
+diameter = DIAMETER_STEP * ceil(max(d_strength, d_stiffness) / DIAMETER_STEP)
+max_shear = 16 * torque / (pi * diameter**3)
+twist = torque / (SHEAR_MODULUS * pi * diameter**4 / 32) * 180 / pi * 1000  # °/m
+print(f"P = {fr(power, 0)} W ; ω = {fr(omega, 2)} rad/s ; Mt = {fr(torque / 1000)} N·m")
+print(f"d ≥ {fr(d_strength, 2)} mm (résistance), {fr(d_stiffness, 2)} mm (rigidité) : d = {diameter} mm")
+print(f"τ max = {fr(max_shear)} MPa ; θ = {fr(twist, 3)} °/m")
+key_force = 2 * torque / diameter
+key_length = next(length for length in KEY_LENGTHS if key_force / (KEY_WIDTH * length) <= KEY_ALLOWED_SHEAR)
+print(f"T = {fr(key_force, 0)} N ; ℓ min = {fr(key_force / (KEY_WIDTH * KEY_ALLOWED_SHEAR))} mm")
+print(f"clavette 12 × 8 × {key_length} : τ = {fr(key_force / (KEY_WIDTH * key_length))} MPa")
+```
+
+![Exercice 7 : diamètre minimal de l'arbre de sortie selon le critère, pour Mt ≈ 247,6 N·m : résistance ≈ 24,57 mm, rigidité à 1 °/m ≈ 36,57 mm ; diamètre retenu 40 mm (τ ≈ 19,7 MPa, θ ≈ 0,699 °/m) ; clavette 12 × 8 × 18 mm à ≈ 57,3 MPa](img/trs-reducteur-choix.svg)
+
+**Sur le schéma.**
+
+- **Barre bleue.** La résistance seule demanderait un arbre de 24,57 mm.
+- **Barre orange.** La rigidité, 1 °/m, en demande 36,57 mm : c'est elle qui fixe le diamètre.
+- **Trait vert.** Le diamètre retenu, 40 mm, premier multiple de 5 au-dessus des deux barres.
+- **Interprétation.** Dans un arbre dimensionné en rigidité, la contrainte reste faible (19,7 MPa) ; la pièce la plus sollicitée devient la clavette.
+
 # Ce qu'il faut retenir
 
 - En torsion simple, le torseur de cohésion se réduit au moment de torsion $M_t$ ; les sections tournent sans se déformer.
@@ -713,12 +1052,15 @@ print(f"theta = {theta_deg_m:.3f} °/m, angle total = {theta_deg_m * length_m:.3
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Trouver le moment de torsion d'un moteur | $M_t = P/\omega$, $\omega = 2\pi N/60$ | Exercice 1 |
-| Calculer la contrainte maximale | $\tau_{\max} = 16\,M_t/(\pi d^3)$ | Les formules |
-| Calculer l'angle de torsion | $\theta = M_t/(G\,I_0)$, puis $\varphi = \theta\,L$ | Exercice 3 |
+| Trouver le moment de torsion d'un moteur | $M_t = P/\omega$, $\omega = 2\pi N/60$ | Exercice 2 |
+| Calculer la contrainte maximale | $\tau_{\max} = 16\,M_t/(\pi d^3)$ | Exercice 1 |
+| Calculer l'angle de torsion | $\theta = M_t/(G\,I_0)$, puis $\varphi = \theta\,L$ | Exercice 6 |
+| Traiter un arbre étagé | angles des tronçons additionnés | Exercice 4 |
+| Tracer le moment le long d'un arbre | $M_t$ = puissance qui traverse la coupure divisée par $\omega$ | Exercice 5 |
 | Dimensionner en résistance | $d \geq \sqrt[3]{16\,M_t/(\pi R_{pg})}$ | Exemple travaillé |
 | Dimensionner en rigidité | $d \geq \sqrt[4]{32\,M_t/(\pi G \theta_{\lim})}$ | Exemple travaillé |
-| Alléger un arbre | arbre creux, $D^3(1 - k^4) = d_0^3$ | Exercice 2 |
+| Alléger un arbre | arbre creux, $D^3(1 - k^4) = d_0^3$ | Exercice 3 |
+| Enchaîner réducteur, arbre et clavette | $P_s = \eta P$, $d$ en torsion, puis $T = 2M_t/d$ sur la clavette | Exercice 7 |
 | Convertir rad/mm en °/m | multiplier par $180/\pi$ puis par 1 000 | Les formules |
 
 # Ressources et liens
