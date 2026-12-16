@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 550" width="920" height="550" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : essieu tournant du chariot de transfert, à l&#x27;échelle 0,6 px/mm. En haut : roues de 200 mm calées aux deux bouts, à 1 000 mm, réactions des rails P = 9 810 N vers le haut ; paliers du châssis à c = 60 mm à l&#x27;intérieur des roues, charges P = 9 810 N vers le bas ; portées de diamètre d, corps central D = d + 10 mm, congé r = 3 mm au pied de chaque épaulement (points rouges). En bas : diagramme exact du moment fléchissant, nul aux roues, croissant jusqu&#x27;à 588,6 N·m aux paliers, constant à 588,6 N·m entre eux</title>
+<rect x="1" y="1" width="918" height="548" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : essieu tournant du chariot de transfert</text>
+<rect x="146.0" y="135.0" width="28" height="120" rx="4" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<rect x="130.0" y="255.0" width="60.0" height="10.0" fill="#6b7280" fill-opacity="0.5" stroke="#6b7280" stroke-width="2"/>
+<rect x="746.0" y="135.0" width="28" height="120" rx="4" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+<rect x="730.0" y="255.0" width="60.0" height="10.0" fill="#6b7280" fill-opacity="0.5" stroke="#6b7280" stroke-width="2"/>
+<rect x="140.0" y="178.5" width="640.0" height="33.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="208.0" y="175.5" width="504.0" height="39.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="184.0" y="164.5" width="24.0" height="14.0" fill="#ea580c" fill-opacity="0.6" stroke="#ea580c" stroke-width="2"/>
+<rect x="184.0" y="211.5" width="24.0" height="14.0" fill="#ea580c" fill-opacity="0.6" stroke="#ea580c" stroke-width="2"/>
+<rect x="712.0" y="164.5" width="24.0" height="14.0" fill="#ea580c" fill-opacity="0.6" stroke="#ea580c" stroke-width="2"/>
+<rect x="712.0" y="211.5" width="24.0" height="14.0" fill="#ea580c" fill-opacity="0.6" stroke="#ea580c" stroke-width="2"/>
+<circle cx="208.0" cy="214.5" r="5" fill="#dc2626"/>
+<circle cx="712.0" cy="214.5" r="5" fill="#dc2626"/>
+<line x1="160.0" y1="305.0" x2="160.0" y2="276.0" stroke="#059669" stroke-width="3"/>
+<polygon points="160.0,267.0 155.0,276.0 165.0,276.0" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="323.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">P = 9 810 N</text>
+<line x1="760.0" y1="305.0" x2="760.0" y2="276.0" stroke="#059669" stroke-width="3"/>
+<polygon points="760.0,267.0 755.0,276.0 765.0,276.0" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760.0" y="323.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">P = 9 810 N</text>
+<line x1="196.0" y1="90.0" x2="196.0" y2="151.5" stroke="#dc2626" stroke-width="3"/>
+<polygon points="196.0,160.5 191.0,151.5 201.0,151.5" fill="#dc2626"/>
+<line x1="724.0" y1="90.0" x2="724.0" y2="151.5" stroke="#dc2626" stroke-width="3"/>
+<polygon points="724.0,160.5 719.0,151.5 729.0,151.5" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="204.0" y="85.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">P = 9 810 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="85.0" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold">P = 9 810 N</text>
+<line x1="160.0" y1="120.0" x2="196.0" y2="120.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="178.0" y="113.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">c = 60</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="165.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">corps D = d + 10 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="216.0" y="236.5" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">congé r = 3 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="136.0" y="125.0" font-size="12" fill="#1f2937" text-anchor="end" font-weight="bold">roue Ø 200</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="196.0" y="241.5" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">palier</text>
+<line x1="160.0" y1="345.0" x2="760.0" y2="345.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="340.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">1 000 mm entre roues</text>
+<polygon points="160,485 196.0,395 724.0,395 760.0,485" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.5"/>
+<line x1="140.0" y1="485.0" x2="790.0" y2="485.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="387.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">Mf = P c = 588,6 N·m, constant entre les paliers</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="794.0" y="489.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">x</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="136.0" y="440.0" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">Mf</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="528.0" font-size="12" fill="#6b7280" text-anchor="middle">échelle 0,6 px/mm ; moment exact, nul aux roues</text>
+</svg>

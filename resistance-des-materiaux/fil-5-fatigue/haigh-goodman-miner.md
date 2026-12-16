@@ -203,7 +203,7 @@ $$D = \sum_i \frac{n_i}{N_i} \qquad \text{rupture attendue pour} \qquad D = 1$$
 
 **Ce que cela représente.**
 
-- **Données.** Éprouvette polie en C45 : $N_1 \approx 15\,120$ cycles à 450 MPa et $N_2 \approx 110\,300$ cycles à 380 MPa (exercice 2) ; $n_1 = 5\,000$ et $n_2 = 50\,000$.
+- **Données.** Éprouvette polie en C45 : $N_1 \approx 15\,120$ cycles à 450 MPa et $N_2 \approx 110\,300$ cycles à 380 MPa (exercice 3) ; $n_1 = 5\,000$ et $n_2 = 50\,000$.
 - **Méthode.** $D = n_1/N_1 + n_2/N_2 = 5\,000/15\,120 + 50\,000/110\,300$.
 - **Résultat.** $D \approx 0{,}331 + 0{,}453 = 0{,}784 < 1$.
 - **Interprétation.** Il reste en principe $1 - D \approx 0{,}216$ de la vie ; la durée de vie restante se calcule au niveau qui suit.
@@ -444,7 +444,7 @@ print(f"Goodman {goodman:.2f} ; Soderberg {soderberg:.2f} ;"
 - **Point orange P.** Le point de fonctionnement est dans la zone verte, près de l'origine, décalé vers la droite par la torsion.
 - **Tirets orange.** Le rayon de charge coupe Soderberg, puis Goodman, puis Gerber, dans l'ordre des coefficients 2,28, 2,45 et 2,87.
 - **Ligne rouge.** Langer est bien plus loin sur ce rayon : $s_y \approx 4{,}51$.
-- **Interprétation.** Sous la pleine charge permanente, l'arbre ne garde plus la marge de 3 demandée au cours sur la courbe de Wöhler ; l'exercice 1 et l'exercice pivot cherchent la décision.
+- **Interprétation.** Sous la pleine charge permanente, l'arbre ne garde plus la marge de 3 demandée au cours sur la courbe de Wöhler ; l'exercice 2 et l'exercice 6 cherchent la décision.
 
 # Pièges classiques
 
@@ -458,7 +458,88 @@ print(f"Goodman {goodman:.2f} ; Soderberg {soderberg:.2f} ;"
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Un arbre plus gros
+## Exercice 1 — Le tirant de la presse pneumatique
+
+**Difficulté : 1/5**
+
+Le tirant d'une presse pneumatique reste tendu en permanence ; à chaque coup, sa contrainte va de $\sigma_{\min} = 100$ MPa à $\sigma_{\max} = 200$ MPa. L'acier a $R_e = 400$ MPa et $R_m = 600$ MPa, et la limite d'endurance du tirant, facteurs de Marin compris, vaut $\sigma_D = 120$ MPa.
+
+1. Calculer $\sigma_m$, $\sigma_a$ et $R$.
+2. Calculer le coefficient de sécurité de Goodman.
+3. Calculer la marge de Langer $s_y = R_e/\sigma_{\max}$. Le tirant convient-il pour $s \geq 1{,}5$ ?
+
+**Solution**
+
+1. **Cycle.** $\sigma_m = 150$ MPa, $\sigma_a = 50$ MPa, $R = 0{,}5$ : cycle ondulé.
+2. **Goodman.** $1/s = 50/120 + 150/600 \approx 0{,}667$, d'où $s = 1{,}50$.
+3. **Langer.** $s_y = 400/200 = 2{,}00$. Le tirant convient, tout juste en fatigue ($s = 1{,}50$).
+
+::: demonstration
+
+**Données.** $\sigma_{\min} = 100$ MPa ; $\sigma_{\max} = 200$ MPa ; $R_e = 400$ MPa ; $R_m = 600$ MPa ; $\sigma_D = 120$ MPa ; $s \geq 1{,}5$.
+
+**On cherche.** $\sigma_m$, $\sigma_a$, $R$, puis le coefficient de Goodman $s$ et la marge de Langer $s_y$.
+
+**Raisonnement.** Démonstration directe : on applique les définitions du cycle, puis la formule du rayon de charge établie dans « Les formules ».
+
+:::: calcul Tirant en cycle ondulé
+- [3] Paramètres du cycle :
+
+  $$\sigma_m = \frac{200 + 100}{2} = 150 \text{ MPa} \qquad \sigma_a = \frac{200 - 100}{2} = 50 \text{ MPa}$$
+
+- [4] Rapport de charge : $R = 100/200 = 0{,}5$, entre 0 et 1 : cycle ondulé.
+- [3] Coefficient de Goodman sur le rayon de charge :
+
+  $$\frac{1}{s} = \frac{\sigma_a}{\sigma_D} + \frac{\sigma_m}{R_m} = \frac{50}{120} + \frac{150}{600} \approx 0{,}4167 + 0{,}25 = 0{,}6667$$
+
+- [4] On passe à l'inverse : $s = 1/0{,}6667 = 1{,}50$.
+- [4] Marge de Langer : $s_y = R_e/(\sigma_m + \sigma_a) = 400/200 = 2{,}00$.
+- [1] Résultat :
+
+  $$s = 1{,}50 \qquad s_y = 2{,}00$$
+
+::::
+
+**Conclusion.** Le cycle a $\sigma_m = 150$ MPa, $\sigma_a = 50$ MPa et $R = 0{,}5$. Goodman donne $s = 1{,}50$ et Langer $s_y = 2{,}00$ : le tirant convient, juste au seuil demandé.
+
+:::
+
+```python run
+SIGMA_MIN = 100.0       # MPa
+SIGMA_MAX = 200.0       # MPa
+RE = 400.0              # MPa
+RM = 600.0              # MPa
+SIGMA_D = 120.0         # MPa, limite d'endurance du tirant
+REQUIRED = 1.5
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+sigma_m = (SIGMA_MAX + SIGMA_MIN) / 2
+sigma_a = (SIGMA_MAX - SIGMA_MIN) / 2
+ratio = SIGMA_MIN / SIGMA_MAX
+goodman = 1 / (sigma_a / SIGMA_D + sigma_m / RM)
+langer = RE / (sigma_m + sigma_a)
+print(f"sigma m = {fr(sigma_m, 0)} MPa, sigma a = {fr(sigma_a, 0)} MPa, R = {fr(ratio, 1)}")
+print(f"Goodman : s = {fr(goodman)} ; Langer : sy = {fr(langer)}")
+verdict = "convient" if round(min(goodman, langer), 2) >= REQUIRED else "ne convient pas"
+print(f"pour s >= {fr(REQUIRED, 1)} : le tirant {verdict}")
+```
+
+![Exercice 1 : diagramme de Haigh exact du tirant, même échelle sur les deux axes : droite de Goodman de σD = 120 MPa à Rm = 600 MPa (bleu), droite de Langer σa + σm = Re = 400 MPa (rouge, tirets) ; point P (150 ; 50) ; le rayon de charge OP coupe Goodman en G (225 ; 75) : s = OG/OP = 1,50](img/hgm-tirant-haigh.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** Goodman, de 120 MPa sur l'axe des amplitudes à 600 MPa sur l'axe des moyennes.
+- **Point P.** Le cycle du tirant, (150 ; 50), sous la droite.
+- **Rayon de charge.** La demi-droite $OP$ coupe Goodman en $G$ (225 ; 75) : $OG$ vaut 1,5 fois $OP$.
+- **Interprétation.** La contrainte moyenne de 150 MPa consomme un quart de la marge ; sans elle, la même amplitude de 50 MPa donnerait $s = 2{,}4$.
+
+## Exercice 2 — Un arbre plus gros
+
+**Difficulté : 2/5**
 
 Pour retrouver $s \geq 3$ sous pleine charge permanente, on grossit l'arbre : $d = 50$ mm, $D = 60$ mm, même congé de 3 mm, même acier 42CrMo4 usiné ($R_e = 650$ MPa, $R_m = 900$ MPa, fiabilité 99 %).
 
@@ -576,7 +657,7 @@ print(f"Gerber : s = {gerber:.2f}")
 print(f"Langer : s = {langer:.2f}")
 ```
 
-![Exercice 1, diagramme de Haigh exact, même échelle sur les deux axes : point P de l'arbre 45/55 mm (69,8 ; 74,4) et point P′ de l'arbre 50/60 mm (51,5 ; 55,1), congé de 3 mm ; courbes de l'arbre de 50 mm, Goodman de σD = 222,2 MPa à Rm = 900 MPa ; le rayon de charge de P′ coupe Goodman en (168,8 ; 180,5) : s = 3,28 (Goodman), 3,05 (Soderberg), 3,84 (Gerber), Langer 6,09](img/hgm-graphe-ex1.svg)
+![Exercice 2, diagramme de Haigh exact, même échelle sur les deux axes : point P de l'arbre 45/55 mm (69,8 ; 74,4) et point P′ de l'arbre 50/60 mm (51,5 ; 55,1), congé de 3 mm ; courbes de l'arbre de 50 mm, Goodman de σD = 222,2 MPa à Rm = 900 MPa ; le rayon de charge de P′ coupe Goodman en (168,8 ; 180,5) : s = 3,28 (Goodman), 3,05 (Soderberg), 3,84 (Gerber), Langer 6,09](img/hgm-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -585,7 +666,9 @@ print(f"Langer : s = {langer:.2f}")
 - **Point bleu.** Le rayon de charge de P′ coupe Goodman en $(168{,}8\,;\,180{,}5)$, à 3,28 fois P′.
 - **Interprétation.** Grossir l'arbre de 5 mm suffit à retrouver la marge de 3, même sous pleine charge permanente.
 
-## Exercice 2 — Essai par blocs et ordre des charges
+## Exercice 3 — Essai par blocs et ordre des charges
+
+**Difficulté : 3/5**
 
 Une éprouvette polie en C45 ($R_m = 630$ MPa, $\sigma'_D = 315$ MPa) est essayée en flexion rotative (cycle alterné). Sa courbe de Wöhler est la droite de Basquin de $(10^3\,;\,0{,}9\,R_m)$ à $(10^6\,;\,\sigma'_D)$, comme au cours sur la [courbe de Wöhler](fatigue-wohler.md). On applique 5 000 cycles à 450 MPa, puis on poursuit à 380 MPa jusqu'à rupture.
 
@@ -674,7 +757,7 @@ print(f"cycles à 380 MPa : {round_to(remaining, 100)}")
 print(f"total : {round_to(total, 100)} cycles")
 ```
 
-![Exercice 2, dommage de Miner D en fonction du nombre total de cycles n, graphe exact : 5 000 cycles à 450 MPa (pente 1/15 120) portent D à 0,331 ; puis à 380 MPa (pente 1/110 300), D atteint 1 après 73 800 cycles de plus, soit 78 800 cycles en tout](img/hgm-graphe-ex2.svg)
+![Exercice 3, dommage de Miner D en fonction du nombre total de cycles n, graphe exact : 5 000 cycles à 450 MPa (pente 1/15 120) portent D à 0,331 ; puis à 380 MPa (pente 1/110 300), D atteint 1 après 73 800 cycles de plus, soit 78 800 cycles en tout](img/hgm-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -683,13 +766,203 @@ print(f"total : {round_to(total, 100)} cycles")
 - **Tirets rouges.** La rupture est prévue à $D = 1$.
 - **Interprétation.** Miner trace des segments de droite : le dommage n'y garde aucune mémoire de l'ordre, d'où sa limite.
 
-## Exercice 3 — Le palan sur sa durée de service (exercice pivot : cumul du dommage de Miner)
+## Exercice 4 — La bielle de la presse à découper
+
+**Difficulté : 3/5**
+
+La bielle d'une presse à découper donne 60 coups par minute. Au point le plus chargé, sa contrainte va de $-130$ MPa à $+330$ MPa à chaque coup. L'acier a $R_e = 600$ MPa et $R_m = 800$ MPa ; la limite d'endurance de la bielle, facteurs de Marin compris, vaut $\sigma_D = 200$ MPa.
+
+Sa courbe de Wöhler est la droite de Basquin de $(10^3\,;\,0{,}9\,R_m)$ à $(10^6\,;\,\sigma_D)$, comme au cours sur la [courbe de Wöhler](fatigue-wohler.md).
+
+1. Calculer $\sigma_m$ et $\sigma_a$, puis vérifier Langer.
+2. Calculer l'amplitude alternée équivalente $\sigma_{ar}$ (Goodman) et la comparer à $\sigma_D$.
+3. Calculer la pente $k$ de la droite de Basquin, la durée de vie $N$ et la durée de service en heures.
+
+**Solution**
+
+1. **Cycle.** $\sigma_m = 100$ MPa, $\sigma_a = 230$ MPa ; $\sigma_{\max} = 330 < R_e = 600$ MPa : pas de plastification.
+2. **Amplitude équivalente.** $\sigma_{ar} = 230/(1 - 100/800) \approx 262{,}9$ MPa $> \sigma_D$ : vie limitée.
+3. **Durée de vie.** $k \approx 5{,}39$ ; $N \approx 2{,}29 \cdot 10^5$ coups, soit environ 64 h à 60 coups par minute.
+
+::: demonstration
+
+**Données.** $\sigma_{\min} = -130$ MPa ; $\sigma_{\max} = 330$ MPa ; $R_e = 600$ MPa ; $R_m = 800$ MPa ; $\sigma_D = 200$ MPa ; 60 coups par minute.
+
+**On cherche.** $\sigma_m$, $\sigma_a$, $\sigma_{ar}$, la pente $k$, la durée de vie $N$ et la durée en heures.
+
+**Raisonnement.** Démonstration directe : on ramène le cycle à un cycle alterné de même dommage par Goodman, puis on lit sa durée de vie sur la droite de Basquin de la bielle.
+
+:::: calcul Durée de vie de la bielle
+- [3] Paramètres du cycle :
+
+  $$\sigma_m = \frac{330 - 130}{2} = 100 \text{ MPa} \qquad \sigma_a = \frac{330 + 130}{2} = 230 \text{ MPa}$$
+
+- [4] Langer : $\sigma_{\max} = 330$ MPa $< R_e = 600$ MPa, le premier coup ne plastifie pas la bielle.
+- [3] Amplitude alternée équivalente, sur la droite de Goodman qui passe par le point :
+
+  $$\sigma_{ar} = \frac{\sigma_a}{1 - \sigma_m/R_m} = \frac{230}{1 - 100/800} = \frac{230}{0{,}875} \approx 262{,}9 \text{ MPa}$$
+
+- [4] $262{,}9 > \sigma_D = 200$ MPa : la bielle est en endurance limitée.
+- [3] Pente de la droite de Basquin, avec $0{,}9\,R_m = 720$ MPa :
+
+  $$k = \frac{3}{\log_{10}(720/200)} = \frac{3}{0{,}5563} \approx 5{,}393$$
+
+- [3] Durée de vie sous l'amplitude équivalente :
+
+  $$N = 10^6 \left(\frac{200}{262{,}9}\right)^{5{,}393} \approx 2{,}29 \cdot 10^5 \text{ coups}$$
+
+- [4] À 60 coups par minute, soit 3 600 coups par heure : $2{,}29 \cdot 10^5/3\,600 \approx 64$ h.
+- [1] Résultat :
+
+  $$\sigma_{ar} \approx 262{,}9 \text{ MPa} \qquad N \approx 2{,}29 \cdot 10^5 \text{ coups} \qquad t \approx 64 \text{ h}$$
+
+::::
+
+**Conclusion.** La contrainte moyenne de 100 MPa porte l'amplitude équivalente de 230 à 262,9 MPa, au-dessus de la limite d'endurance. La bielle casserait après environ $2{,}29 \cdot 10^5$ coups, soit 64 h de marche : il faut la redimensionner.
+
+:::
+
+```python run
+import math
+
+SIGMA_MIN = -130.0          # MPa
+SIGMA_MAX = 330.0           # MPa
+RE = 600.0                  # MPa
+RM = 800.0                  # MPa
+SIGMA_D = 200.0             # MPa, limite d'endurance de la bielle
+LOW_CYCLE_RATIO = 0.9       # 0,9 Rm à 10^3 cycles
+DECADES = 3                 # de 10^3 à 10^6 cycles
+N_ENDURANCE = 1e6           # cycles
+STROKES_PER_MINUTE = 60
+MINUTES_PER_HOUR = 60
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+sigma_m = (SIGMA_MAX + SIGMA_MIN) / 2
+sigma_a = (SIGMA_MAX - SIGMA_MIN) / 2
+print(f"sigma m = {fr(sigma_m, 0)} MPa, sigma a = {fr(sigma_a, 0)} MPa")
+print(f"Langer : sigma max = {fr(SIGMA_MAX, 0)} MPa pour Re = {fr(RE, 0)} MPa")
+sigma_ar = sigma_a / (1 - sigma_m / RM)
+slope = DECADES / math.log10(LOW_CYCLE_RATIO * RM / SIGMA_D)
+cycles = N_ENDURANCE * (SIGMA_D / sigma_ar) ** slope
+hours = cycles / (STROKES_PER_MINUTE * MINUTES_PER_HOUR)
+print(f"sigma ar = {fr(sigma_ar)} MPa, k = {fr(slope, 3)}")
+print(f"N = {fr(cycles, 0)} coups, soit {fr(hours, 0)} h")
+```
+
+![Exercice 4 : courbe de Wöhler exacte de la bielle, échelles logarithmiques : droite de Basquin de (10³ ; 720 MPa) à (10⁶ ; σD = 200 MPa), pente k ≈ 5,39, puis palier ; point rouge : amplitude alternée équivalente σar ≈ 262,9 MPa, N ≈ 2,29·10⁵ coups ; tirets : amplitude réelle σa = 230 MPa](img/hgm-bielle-wohler.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La droite de Basquin de la bielle, de 720 MPa à $10^3$ cycles jusqu'au palier de 200 MPa.
+- **Tirets orange.** L'amplitude réelle, 230 MPa : on ne l'utilise pas telle quelle, car le cycle n'est pas alterné.
+- **Point rouge.** L'amplitude équivalente, 262,9 MPa, coupe la droite à $2{,}29 \cdot 10^5$ coups.
+- **Interprétation.** Avec l'amplitude réelle, on lirait une vie environ deux fois plus longue : oublier la contrainte moyenne rend le calcul dangereux.
+
+## Exercice 5 — Le bras du banc d'essai de sièges
+
+**Difficulté : 4/5**
+
+Le bras d'un banc d'essai de sièges a la même courbe de Wöhler que la bielle de l'exercice 4 : $\sigma_D = 200$ MPa, $k \approx 5{,}393$, $N = 10^6\,(\sigma_D/\sigma)^k$. Chaque journée d'essai lui impose, en amplitudes alternées équivalentes déjà corrigées par Goodman :
+
+- 200 cycles à 300 MPa ;
+- 2 000 cycles à 240 MPa ;
+- 20 000 cycles à 160 MPa.
+
+Le bureau d'études vise $D \leq 0{,}5$ avant le contrôle du bras.
+
+1. Calculer la durée de vie $N_i$ de chaque bloc, en prolongeant la droite sous $\sigma_D$ pour le troisième (Miner élémentaire).
+2. Calculer le dommage d'une journée avec Miner pur (cycles sous $\sigma_D$ ignorés), puis avec Miner élémentaire.
+3. Au bout de combien de journées faut-il contrôler le bras ? Quel calcul retenir ?
+
+**Solution**
+
+1. **Durées de vie.** $N_1 \approx 1{,}12 \cdot 10^5$, $N_2 \approx 3{,}74 \cdot 10^5$ et $N_3 \approx 3{,}33 \cdot 10^6$ cycles.
+2. **Dommage par jour.** Miner pur : $D \approx 0{,}00178 + 0{,}00535 \approx 0{,}00713$. Miner élémentaire : on ajoute $0{,}00600$, soit $D \approx 0{,}0131$.
+3. **Contrôle.** $0{,}5/0{,}00713 \approx 70$ jours avec Miner pur, mais $0{,}5/0{,}0131 \approx 38$ jours avec Miner élémentaire. On retient 38 jours.
+
+::: demonstration
+
+**Données.** $\sigma_D = 200$ MPa ; $k = 5{,}393$ ; blocs $(n_i\,;\,\sigma_i)$ par jour : $(200\,;\,300)$, $(2\,000\,;\,240)$, $(20\,000\,;\,160)$ MPa ; $D \leq 0{,}5$.
+
+**On cherche.** Les durées de vie $N_i$, le dommage d'une journée selon les deux variantes, et le nombre de journées avant le contrôle.
+
+**Raisonnement.** Démonstration directe : on lit chaque $N_i$ sur la droite de Basquin, on additionne les dommages $n_i/N_i$ par la règle de Palmgren-Miner, puis on divise le dommage admis par le dommage d'une journée.
+
+:::: calcul Dommage journalier du bras
+- [3] Durée de vie du premier bloc, sur la droite de Basquin :
+
+  $$N_1 = 10^6 \left(\frac{200}{300}\right)^{5{,}393} \approx 1{,}12 \cdot 10^5 \text{ cycles}$$
+
+- [4] De même : $N_2 = 10^6 \times (200/240)^{5{,}393} \approx 3{,}74 \cdot 10^5$ cycles.
+- [4] Le troisième bloc est sous $\sigma_D$ : Miner pur lui donne une vie infinie ; Miner élémentaire prolonge la droite, $N_3 = 10^6 \times (200/160)^{5{,}393} \approx 3{,}33 \cdot 10^6$ cycles.
+- [3] Dommage d'une journée, Miner pur :
+
+  $$D_{\text{pur}} = \frac{200}{1{,}12 \cdot 10^5} + \frac{2\,000}{3{,}74 \cdot 10^5} \approx 0{,}00178 + 0{,}00535 \approx 0{,}00713$$
+
+- [4] Miner élémentaire ajoute $20\,000/3{,}33 \cdot 10^6 \approx 0{,}00600$ : $D_{\text{él}} \approx 0{,}0131$.
+- [3] Nombre de journées avant d'atteindre $D = 0{,}5$, dommage proportionnel au nombre de jours :
+
+  $$j_{\text{pur}} = \frac{0{,}5}{0{,}00713} \approx 70 \qquad j_{\text{él}} = \frac{0{,}5}{0{,}0131} \approx 38$$
+
+- [4] Le bras est déjà endommagé par les gros cycles : les petits cycles, sous $\sigma_D$, deviennent nocifs ; on retient le calcul prudent.
+- [1] Résultat :
+
+  $$D_{\text{él}} \approx 0{,}0131 \text{ par jour} \qquad \text{contrôle au bout de } 38 \text{ jours}$$
+
+::::
+
+**Conclusion.** Les 20 000 petits cycles, que Miner pur ignore, comptent pour près de la moitié du dommage d'une journée. On programme le contrôle du bras après 38 journées d'essai, et non 70.
+
+:::
+
+```python run
+SIGMA_D = 200.0             # MPa
+SLOPE = 5.393               # pente k de la droite de Basquin
+N_ENDURANCE = 1e6           # cycles
+BLOCKS = [(200, 300.0), (2000, 240.0), (20000, 160.0)]   # (cycles par jour, MPa)
+DAMAGE_LIMIT = 0.5
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+pure = 0.0
+elementary = 0.0
+for cycles, amplitude in BLOCKS:
+    life = N_ENDURANCE * (SIGMA_D / amplitude) ** SLOPE
+    damage = cycles / life
+    elementary += damage
+    if amplitude > SIGMA_D:
+        pure += damage
+    print(f"{fr(amplitude, 0)} MPa : N = {fr(life, 0)} cycles, dommage = {fr(damage, 5)}")
+print(f"Miner pur : D = {fr(pure, 5)} par jour, contrôle après {fr(DAMAGE_LIMIT / pure, 0)} jours")
+print(f"Miner élémentaire : D = {fr(elementary, 4)} par jour,"
+      f" contrôle après {fr(DAMAGE_LIMIT / elementary, 0)} jours")
+```
+
+![Exercice 5 : dommage cumulé D du bras en fonction du nombre de journées d'essai, graphes exacts de 0 à 80 jours : Miner pur, pente 0,00713 par jour (bleu), atteint D = 0,5 après 70 jours ; Miner élémentaire, pente 0,0131 par jour (rouge), l'atteint après 38 jours ; tirets : seuil D = 0,5](img/hgm-banc-dommage.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** Miner pur : seuls les blocs de 300 et 240 MPa comptent, le seuil arrive à 70 jours.
+- **Droite rouge.** Miner élémentaire : avec les 20 000 cycles à 160 MPa, la pente presque double.
+- **Tirets.** Le seuil $D = 0{,}5$ du bureau d'études.
+- **Interprétation.** Négliger les cycles sous la limite d'endurance ferait contrôler le bras 32 jours trop tard.
+
+## Exercice 6 — Le palan sur sa durée de service
+
+**Difficulté : 4/5**
 
 On reprend l'arbre de 45 mm de l'exemple travaillé : au pied du congé et à pleine charge, $\sigma_a = 74{,}4$ MPa et $\sigma_{m,\text{éq}} = 69{,}8$ MPa ; $\sigma_D \approx 224{,}7$ MPa, $R_m = 900$ MPa. Le tambour tourne à 30 tr/min pendant 20 000 h, comme au cours sur la [courbe de Wöhler](fatigue-wohler.md).
 
 Le spectre de charges du palan est une hypothèse du bureau d'études : 25 % de 500 kg pendant 50 % du temps, 50 % pendant 30 % et 100 % pendant 20 %. Les contraintes sont proportionnelles à la charge levée.
 
-![Montage de l'exercice pivot, arbre dessiné à l'échelle (1,2 px/mm) : arbre du tambour en 42CrMo4 entre les paliers O et B distants de 300 mm, diamètre d = 45 mm puis épaulement à D = 55 mm avec un congé de 3 mm au point A, juste à gauche du tambour ; câble F ; tambour à 30 tr/min pendant 20 000 h ; à droite, le spectre de charges du palan : 25 % de 500 kg pendant 50 % du temps, 50 % pendant 30 %, 100 % pendant 20 %](img/hgm-montage-ex3.svg)
+![Exercice 6, montage, arbre dessiné à l'échelle (1,2 px/mm) : arbre du tambour en 42CrMo4 entre les paliers O et B distants de 300 mm, diamètre d = 45 mm puis épaulement à D = 55 mm avec un congé de 3 mm au point A, juste à gauche du tambour ; câble F ; tambour à 30 tr/min pendant 20 000 h ; à droite, le spectre de charges du palan : 25 % de 500 kg pendant 50 % du temps, 50 % pendant 30 %, 100 % pendant 20 %](img/hgm-montage-ex3.svg)
 
 1. Calculer le nombre total de cycles de flexion, puis le nombre de cycles de chaque bloc.
 2. Calculer l'amplitude alternée équivalente $\sigma_{ar}$ de chaque bloc (Goodman) et la comparer à $\sigma_D$.
@@ -776,7 +1049,7 @@ print(f"D en {HOURS} h = {damage:.3f}")
 print(f"durée de vie prévue = {round(life_hours, -3):.0f} h")
 ```
 
-![Exercice pivot, courbe de Wöhler de l'arbre en 42CrMo4 au pied du congé, échelles logarithmiques : droite de Basquin de (10³ ; 810 MPa) à (10⁶ ; σD = 224,7 MPa), prolongée en tirets sous σD (Miner élémentaire, pente k = 5,39) ; amplitudes équivalentes des trois blocs : 80,7 MPa (100 %), N ≈ 2,50 × 10⁸ ; 38,7 MPa (50 %), N ≈ 1,30 × 10¹⁰ ; 19,0 MPa (25 %), N ≈ 6,08 × 10¹¹](img/hgm-graphe-ex3.svg)
+![Exercice 6, courbe de Wöhler de l'arbre en 42CrMo4 au pied du congé, échelles logarithmiques : droite de Basquin de (10³ ; 810 MPa) à (10⁶ ; σD = 224,7 MPa), prolongée en tirets sous σD (Miner élémentaire, pente k = 5,39) ; amplitudes équivalentes des trois blocs : 80,7 MPa (100 %), N ≈ 2,50 × 10⁸ ; 38,7 MPa (50 %), N ≈ 1,30 × 10¹⁰ ; 19,0 MPa (25 %), N ≈ 6,08 × 10¹¹](img/hgm-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -785,7 +1058,145 @@ print(f"durée de vie prévue = {round(life_hours, -3):.0f} h")
 - **Points orange.** Seul le bloc à pleine charge pèse : il fait 97 % du dommage.
 - **Interprétation.** Le spectre réel ménage l'arbre : le dommage reste très faible, alors que la pleine charge permanente donnait $s \approx 2{,}45$.
 
-**Décision : l'arbre de 45 mm en 42CrMo4, congé de 3 mm, convient en fatigue pour 20 000 h si le spectre de charges est garanti ($D \approx 0{,}030$ avec Miner élémentaire). Si le cahier des charges impose $s \geq 3$ sous pleine charge permanente, ou si le spectre n'est pas connu, on retient l'arbre de 50 mm de l'exercice 1 ($s \approx 3{,}28$ avec Goodman).**
+**Décision : l'arbre de 45 mm en 42CrMo4, congé de 3 mm, convient en fatigue pour 20 000 h si le spectre de charges est garanti ($D \approx 0{,}030$ avec Miner élémentaire). Si le cahier des charges impose $s \geq 3$ sous pleine charge permanente, ou si le spectre n'est pas connu, on retient l'arbre de 50 mm de l'exercice 2 ($s \approx 3{,}28$ avec Goodman).**
+
+## Exercice 7 — L'arbre du motoréducteur de convoyeur (exercice pivot : diamètre d'un arbre fléchi et tordu en fatigue)
+
+**Difficulté : 5/5**
+
+Un motoréducteur entraîne un convoyeur à bande. Son arbre de sortie transmet $P = 5{,}5$ kW à $n = 140$ tr/min, sans à-coups. Une poulie, montée en porte-à-faux, tire sur l'arbre avec un effort radial $F = 4$ kN, fixe dans l'espace, à 80 mm de l'épaulement voisin du roulement.
+
+- **Arbre.** Acier C45 trempé et revenu, $R_e = 370$ MPa, $R_m = 630$ MPa, usiné ; 20 °C, fiabilité 99 %.
+- **Épaulement.** Congé $r = 2$ mm ; dans les proportions retenues, $K_t \approx 1{,}9$ en flexion et $K_{ts} \approx 1{,}5$ en torsion, quel que soit $d$. En torsion, la longueur de Peterson est 0,6 fois celle de la flexion, comme à l'exemple travaillé.
+- **Exigence.** Vie illimitée avec $s \geq 2$ (Goodman), et marge de Langer $s_y \geq 1{,}5$.
+
+1. Calculer le couple $M_t$ et le moment de flexion $M_f$ au pied du congé ; décrire le cycle de chaque contrainte.
+2. Calculer $K_f$ et $K_{fs}$.
+3. Calculer $s$ et $s_y$ pour $d = 35$, 40 et 45 mm, puis choisir.
+
+![Exercice 7 : arbre de sortie du motoréducteur, à l'échelle 1,5 px/mm : réducteur à gauche, roulement, épaulement de diamètre d avec un congé de 2 mm (point rouge A), poulie en porte-à-faux à 80 mm de l'épaulement ; effort radial de la courroie F = 4 kN vers le bas ; couple transmis Mt = 375,2 N·m ; l'arbre tourne à 140 tr/min : au point A, flexion alternée, torsion constante](img/hgm-reducteur-montage.svg)
+
+**Rappel.** [Puissance et rendement](../../physique/fil-3-energie-puissance/puissance-rendement.md) : un arbre qui tourne à la vitesse angulaire $\omega$ en transmettant le couple $C$ fournit la puissance $P = C\,\omega$, avec $\omega = 2\pi n/60$ en rad/s pour $n$ en tr/min.
+
+**Rappel.** [Torsion des arbres circulaires](../fil-1-bases/torsion.md) : un arbre plein de diamètre $d$ soumis au couple $M_t$ a une contrainte tangentielle maximale $\tau = 16\,M_t/(\pi d^3)$, à sa surface.
+
+**Solution**
+
+1. **Efforts.** $\omega \approx 14{,}66$ rad/s, d'où $M_t = 5\,500/14{,}66 \approx 375{,}2$ N·m ; $M_f = 4\,000 \times 0{,}08 = 320$ N·m. L'arbre tourne sous un effort fixe : flexion alternée ($\sigma_m = 0$) ; le couple est constant : torsion constante ($\tau_a = 0$).
+2. **Entaille.** $a \approx 0{,}213$ mm, $q \approx 0{,}904$, $K_f \approx 1{,}81$ ; $a_s \approx 0{,}128$ mm, $q_s \approx 0{,}940$, $K_{fs} \approx 1{,}47$.
+3. **Choix.** $d = 35$ mm : $s \approx 1{,}05$ ; $d = 40$ mm : $s \approx 1{,}54$ ; $d = 45$ mm : $\sigma_D \approx 172{,}9$ MPa, $s \approx 2{,}17$ et $s_y \approx 3{,}13$.
+
+**Décision : on retient un arbre de 45 mm au pied de l'épaulement, en C45 usiné avec un congé de 2 mm ($s \approx 2{,}17$ avec Goodman, $s_y \approx 3{,}13$). L'arbre de 40 mm, avec $s \approx 1{,}54$, ne tient pas la marge de 2.**
+
+::: demonstration
+
+**Données.** $P = 5\,500$ W ; $n = 140$ tr/min ; $F = 4\,000$ N à 80 mm ; $R_e = 370$ MPa ; $R_m = 630$ MPa ; usiné, 99 % ; $r = 2$ mm ; $K_t = 1{,}9$ ; $K_{ts} = 1{,}5$ ; $s \geq 2$ ; $s_y \geq 1{,}5$.
+
+**On cherche.** $M_t$, $M_f$, $K_f$, $K_{fs}$, puis $s$ et $s_y$ pour $d = 35$, 40 et 45 mm.
+
+**Raisonnement.** Démonstration directe : on tire le couple de la puissance, on applique les coefficients effectifs aux contraintes nominales, on combine flexion alternée et torsion constante par von Mises, puis on calcule Goodman sur le rayon de charge.
+
+:::: calcul Arbre du motoréducteur fléchi et tordu
+- [3] Vitesse angulaire et couple transmis :
+
+  $$\omega = \frac{2\pi \times 140}{60} \approx 14{,}66 \text{ rad/s} \qquad M_t = \frac{P}{\omega} = \frac{5\,500}{14{,}66} \approx 375{,}2 \text{ N·m}$$
+
+- [4] Moment au pied du congé : $M_f = F \times 0{,}08 = 320$ N·m ; l'arbre tourne sous l'effort fixe, la flexion est alternée en $A$.
+- [3] Sensibilités de Peterson pour le C45 et $r = 2$ mm, avec $a_s = 0{,}6\,a$ en torsion :
+
+  $$a = 0{,}025 \left(\frac{2\,070}{630}\right)^{1{,}8} \approx 0{,}213 \text{ mm} \qquad q = \frac{1}{1 + 0{,}213/2} \approx 0{,}904$$
+
+- [4] En torsion : $a_s = 0{,}6 \times 0{,}213 \approx 0{,}128$ mm et $q_s = 1/(1 + 0{,}128/2) \approx 0{,}940$.
+
+- [4] Coefficients effectifs : $K_f = 1 + 0{,}904 \times 0{,}9 \approx 1{,}813$ et $K_{fs} = 1 + 0{,}940 \times 0{,}5 = 1{,}470$.
+- [3] Pour $d = 45$ mm, amplitude de la flexion au pied du congé :
+
+  $$\sigma_a = K_f\,\frac{32\,M_f}{\pi d^3} \approx 1{,}813 \times 35{,}77 \approx 64{,}9 \text{ MPa}$$
+
+- [3] Torsion moyenne au même point :
+
+  $$\tau_m = K_{fs}\,\frac{16\,M_t}{\pi d^3} \approx 1{,}470 \times 20{,}97 \approx 30{,}8 \text{ MPa}$$
+
+- [4] Von Mises sur les moyennes : $\sigma_{m,\text{éq}} = \sqrt{3} \times 30{,}8 \approx 53{,}4$ MPa ; sur les amplitudes, $\sigma_{a,\text{éq}} = 64{,}9$ MPa.
+- [4] Limite d'endurance pour $d = 45$ mm : $k_a \approx 0{,}817$, $k_b \approx 0{,}825$, $\sigma_D = 0{,}817 \times 0{,}825 \times 0{,}814 \times 315 \approx 172{,}9$ MPa.
+- [2] Coefficient de Goodman sur le rayon de charge :
+
+  $$\frac{1}{s} = \frac{64{,}9}{172{,}9} + \frac{53{,}4}{630} \approx 0{,}375 + 0{,}085 = 0{,}460 \qquad s \approx 2{,}17$$
+
+- [4] Langer : $s_y = 370/(64{,}9 + 53{,}4) \approx 3{,}13$.
+- [4] Mêmes calculs pour $d = 40$ mm ($\sigma_D \approx 175{,}1$ MPa, $\sigma_a \approx 92{,}4$ MPa, $\sigma_{m,\text{éq}} \approx 76{,}0$ MPa) : $s \approx 1{,}54$ ; pour $d = 35$ mm : $s \approx 1{,}05$.
+- [1] Résultat :
+
+  $$s(35) \approx 1{,}05 \qquad s(40) \approx 1{,}54 \qquad s(45) \approx 2{,}17 \geq 2$$
+
+::::
+
+**Conclusion.** La flexion alternée de 320 N·m et la torsion constante de 375,2 N·m donnent, au pied du congé de l'arbre de 45 mm, $\sigma_a \approx 64{,}9$ MPa et $\sigma_{m,\text{éq}} \approx 53{,}4$ MPa.
+
+Goodman donne $s \approx 2{,}17$ et Langer $s_y \approx 3{,}13$ : le diamètre de 45 mm est le premier de la série qui convient.
+
+:::
+
+```python run
+import math
+
+POWER = 5500.0              # W
+SPEED = 140.0               # tr/min
+RADIAL_FORCE = 4000.0       # N, tension de la courroie
+OVERHANG = 80.0             # mm, de la poulie à l'épaulement
+SECONDS_PER_MINUTE = 60
+RE, RM = 370.0, 630.0       # MPa, C45 +QT
+FILLET = 2.0                # mm
+KT, KTS = 1.9, 1.5          # flexion, torsion
+SURFACE_A, SURFACE_B = 4.51, -0.265   # Marin, surface usinée
+SIZE_A, SIZE_B = 1.24, -0.107         # Marin, taille (2,79 à 51 mm)
+K_C, K_D, K_E = 1.0, 1.0, 0.814       # flexion, 20 °C, fiabilité 99 %
+ENDURANCE_RATIO = 0.5       # sigma'D = 0,5 Rm
+PETERSON_CONSTANT = 0.025   # mm, flexion
+TORSION_FACTOR = 0.6        # longueur de Peterson en torsion
+PETERSON_RM = 2070.0        # MPa
+PETERSON_EXPONENT = 1.8
+DIAMETERS = (35.0, 40.0, 45.0)   # mm
+REQUIRED, REQUIRED_YIELD = 2.0, 1.5
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+omega = 2 * math.pi * SPEED / SECONDS_PER_MINUTE
+torque = POWER / omega * 1000                # N.mm
+bending = RADIAL_FORCE * OVERHANG            # N.mm
+print(f"omega = {fr(omega, 2)} rad/s, Mt = {fr(torque / 1000)} N·m, Mf = {fr(bending / 1000, 0)} N·m")
+length = PETERSON_CONSTANT * (PETERSON_RM / RM) ** PETERSON_EXPONENT
+q = 1 / (1 + length / FILLET)
+q_s = 1 / (1 + TORSION_FACTOR * length / FILLET)
+kf = 1 + q * (KT - 1)
+kfs = 1 + q_s * (KTS - 1)
+print(f"q = {fr(q, 3)}, qs = {fr(q_s, 3)}, Kf = {fr(kf, 3)}, Kfs = {fr(kfs, 3)}")
+k_a = SURFACE_A * RM ** SURFACE_B
+for d in DIAMETERS:
+    k_b = SIZE_A * d ** SIZE_B
+    sigma_d = k_a * k_b * K_C * K_D * K_E * ENDURANCE_RATIO * RM
+    sigma_a = kf * 32 * bending / (math.pi * d ** 3)
+    tau_m = kfs * 16 * torque / (math.pi * d ** 3)
+    sigma_m = math.sqrt(3) * tau_m
+    safety = 1 / (sigma_a / sigma_d + sigma_m / RM)
+    yield_margin = RE / (sigma_a + sigma_m)
+    ok = safety >= REQUIRED and yield_margin >= REQUIRED_YIELD
+    print(f"d = {fr(d, 0)} mm : sigma D = {fr(sigma_d)}, sigma a = {fr(sigma_a)},"
+          f" sigma m éq = {fr(sigma_m)} MPa")
+    print(f"  s = {fr(safety, 2)}, sy = {fr(yield_margin, 2)} ({'convient' if ok else 'insuffisant'})")
+```
+
+![Exercice 7 : graphe exact du coefficient de sécurité de Goodman s(d) de l'arbre du motoréducteur en C45 en fonction du diamètre d au pied de l'épaulement, de 30 à 50 mm, avec Mf = 320 N·m alterné et Mt = 375,2 N·m constant ; tirets rouges : s = 2 ; points : d = 35 mm, s ≈ 1,05 ; d = 40 mm, s ≈ 1,54 ; d = 45 mm, s ≈ 2,17 (choix) ; la courbe coupe s = 2 vers d ≈ 43,7 mm](img/hgm-reducteur-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Le coefficient $s$ croît à peu près comme $d^3$ : les deux contraintes baissent ensemble quand l'arbre grossit.
+- **Tirets rouges.** Le seuil $s = 2$, franchi vers 43,7 mm.
+- **Points.** 35 et 40 mm restent sous le seuil ; 45 mm le dépasse avec $s \approx 2{,}17$.
+- **Interprétation.** Le seuil tombe entre deux diamètres de la série : on prend le diamètre supérieur, 45 mm.
 
 # Ce qu'il faut retenir
 
@@ -814,10 +1225,14 @@ print(f"durée de vie prévue = {round(life_hours, -3):.0f} h")
 | Vérifier la plastification | Langer : $s_y = R_e/(\sigma_a + \sigma_m)$ | Exemple travaillé |
 | Traiter flexion et torsion | von Mises sur amplitudes et sur moyennes | Exemple travaillé |
 | Tenir compte d'un épaulement | $K_f$ avec $q$, $K_{fs}$ avec $q_s$ (constante de Peterson × 0,6), sur les contraintes nominales | Exemple travaillé |
-| Redimensionner un arbre | Marin, $K_f$, puis Goodman | Exercice 1 |
-| Calculer une durée de vie | Basquin $N = 10^6 (\sigma_D/\sigma)^k$ | Exercice 2 |
-| Cumuler des blocs de charge | Miner $D = \sum n_i/N_i$ | Exercices 2 et 3 |
-| Ramener un cycle à un cycle alterné | $\sigma_{ar} = \sigma_a/(1 - \sigma_m/R_m)$ | Exercice 3 |
+| Redimensionner un arbre | Marin, $K_f$, puis Goodman | Exercice 2 |
+| Calculer une durée de vie | Basquin $N = 10^6 (\sigma_D/\sigma)^k$ | Exercice 3 |
+| Cumuler des blocs de charge | Miner $D = \sum n_i/N_i$ | Exercices 3 et 6 |
+| Ramener un cycle à un cycle alterné | $\sigma_{ar} = \sigma_a/(1 - \sigma_m/R_m)$ | Exercice 6 |
+| Juger un cycle ondulé | $1/s = \sigma_a/\sigma_D + \sigma_m/R_m$, $s_y = R_e/\sigma_{\max}$ | Exercice 1 |
+| Durée de vie d'un cycle à moyenne non nulle | $\sigma_{ar}$ puis $N = 10^6 (\sigma_D/\sigma_{ar})^k$ | Exercice 4 |
+| Comparer Miner pur et Miner élémentaire | $D$ avec ou sans les cycles sous $\sigma_D$ | Exercice 5 |
+| Dimensionner un arbre fléchi et tordu | $P = M_t\,\omega$, von Mises, Goodman | Exercice 7 |
 | Vérifier un assemblage soudé | catégorie de détail, NF EN 1993-1-9 | Les formules |
 
 # Ressources et liens
