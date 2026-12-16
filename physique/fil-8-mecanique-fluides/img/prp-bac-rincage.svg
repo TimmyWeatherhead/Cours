@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : bac de rinçage de 0,6 m d&#x27;eau ; sur le fond, la pression est uniforme, 5 886 Pa, et la force vaut ≈ 5 651 N ; sur la grande paroi, la pression forme un triangle de 0 à 5 886 Pa et la force, ≈ 2 119 N, s&#x27;applique à 0,4 m de profondeur</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : le bac de rinçage</text>
+<rect x="200.0" y="110.0" width="300.0" height="150.0" fill="#2563eb" fill-opacity="0.18"/>
+<line x1="200.0" y1="80.0" x2="200.0" y2="260.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="500.0" y1="80.0" x2="500.0" y2="260.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="200.0" y1="260.0" x2="500.0" y2="260.0" stroke="#1f2937" stroke-width="4"/>
+<line x1="200.0" y1="110.0" x2="500.0" y2="110.0" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350.0" y="180.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">eau, 0,6 m</text>
+<polygon points="504.0,110.0 504.0,260.0 624.0,260.0" fill="#ea580c" fill-opacity="0.25" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="282.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">5 886 Pa</text>
+<line x1="506.0" y1="210.0" x2="690.0" y2="210.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="705.0" y="180.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">paroi : F ≈ 2 119 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="705.0" y="200.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">à 0,4 m de profondeur</text>
+<rect x="200.0" y="264.0" width="300.0" height="40.0" fill="#ea580c" fill-opacity="0.25" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350.0" y="289.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">5 886 Pa partout</text>
+<line x1="260.0" y1="308.0" x2="260.0" y2="350.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="350.0" y1="308.0" x2="350.0" y2="350.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="440.0" y1="308.0" x2="440.0" y2="350.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350.0" y="378.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">fond : F ≈ 5 651 N</text>
+<line x1="160.0" y1="110.0" x2="160.0" y2="260.0" stroke="#6b7280" stroke-width="1.5" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="190.0" font-size="13" fill="#6b7280" text-anchor="end" font-weight="bold">0,6 m</text>
+</svg>

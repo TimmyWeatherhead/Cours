@@ -100,13 +100,13 @@ Prenons la plaque de l'exemple du cours : 0,6 m de large et 0,8 m de haut, verti
 
 Cette force ne s'applique pourtant pas en $G$. Pensez à une porte : une même force la fait d'autant plus tourner qu'elle pousse loin des gonds. Si la plaque était une trappe tenue en haut par une charnière, les poussées du bas, à la fois plus fortes et plus loin de la charnière, la feraient tourner davantage que celles du haut. La force unique qui produit le même effet doit donc s'appliquer **plus bas** que $G$, en un point $P$ appelé **centre de poussée** : ici à ≈ 0,959 m de profondeur, ≈ 5,9 cm sous $G$. Cet effet de rotation d'une force s'appelle son **moment** ; il n'est pas au programme de physique-chimie de Première générale : il est étudié en Terminale STI2D et sert à placer $P$ dans ce cours de BAC+1.
 
-Plus la plaque est profonde, plus la pression y est presque la même du haut en bas, et plus $P$ se rapproche de $G$ : pour le hublot de 300 mm de diamètre de l'exercice 1, centré à 2 m de profondeur, l'écart n'est que de ≈ 2,81 mm.
+Plus la plaque est profonde, plus la pression y est presque la même du haut en bas, et plus $P$ se rapproche de $G$ : pour le hublot de 300 mm de diamètre de l'exercice 2, centré à 2 m de profondeur, l'écart n'est que de ≈ 2,81 mm.
 :::
 
 ::: niveau Terminale
 Sur une plaque immergée, le bas est plus poussé que le haut. Pour la plaque de l'exemple du cours, 0,6 m sur 0,8 m, son bord haut à 0,5 m sous la surface, la pression relative va de 4 905 Pa en haut à 12 753 Pa en bas. La pression étant une fonction affine de la profondeur, la force totale vaut la pression du centre de gravité $G$, à 0,9 m, fois l'aire : $F = \rho \, g \, h_G \, S = 1\,000 \times 9{,}81 \times 0{,}9 \times 0{,}48 \approx 4\,238$ N.
 
-Pour l'effet de rotation autour d'une charnière, les forces du bas, plus grandes et plus éloignées d'une charnière placée en haut, comptent davantage : la force unique équivalente s'applique **plus bas** que $G$, en un point $P$ appelé **centre de poussée**, ici à ≈ 0,959 m de profondeur, ≈ 5,9 cm sous $G$. Cet effet se mesure par le **moment** d'une force, au programme de physique-chimie de Terminale STI2D mais pas de Terminale générale ; ce cours de BAC+1 l'utilise pour placer $P$. Plus la plaque est profonde, plus la pression y est uniforme, et plus $P$ se rapproche de $G$ : ≈ 2,81 mm d'écart seulement pour le hublot de l'exercice 1, à 2 m de profondeur.
+Pour l'effet de rotation autour d'une charnière, les forces du bas, plus grandes et plus éloignées d'une charnière placée en haut, comptent davantage : la force unique équivalente s'applique **plus bas** que $G$, en un point $P$ appelé **centre de poussée**, ici à ≈ 0,959 m de profondeur, ≈ 5,9 cm sous $G$. Cet effet se mesure par le **moment** d'une force, au programme de physique-chimie de Terminale STI2D mais pas de Terminale générale ; ce cours de BAC+1 l'utilise pour placer $P$. Plus la plaque est profonde, plus la pression y est uniforme, et plus $P$ se rapproche de $G$ : ≈ 2,81 mm d'écart seulement pour le hublot de l'exercice 2, à 2 m de profondeur.
 :::
 
 ::: niveau BAC+1
@@ -233,17 +233,85 @@ La force s'applique à 1 m sous la surface, soit à 0,5 m du fond : on retrouve 
 
 # Pièges classiques
 
-> **Piège classique** : appliquer la force en $G$. Le centre de poussée est toujours plus profond que $G$. Pour la trappe de l'exercice 3, prendre $G$ au lieu de $P$ donnerait ≈ 1 238 N au verrou au lieu de ≈ 1 309 N : ≈ 5 % de moins, du mauvais côté de la sécurité.
+> **Piège classique** : appliquer la force en $G$. Le centre de poussée est toujours plus profond que $G$. Pour la trappe de l'exercice 6, prendre $G$ au lieu de $P$ donnerait ≈ 1 238 N au verrou au lieu de ≈ 1 309 N : ≈ 5 % de moins, du mauvais côté de la sécurité.
 
 > **Piège n°2** : compter la pression atmosphérique d'un seul côté. Si l'air agit sur la face sèche, la pression atmosphérique s'annule : on travaille en pression relative. Ajouter 1 bar sur la face mouillée de la trappe de 0,2 m² ajouterait à tort 20 kN.
 
-> **Piège n°3** : prendre la profondeur du bord au lieu de celle du centre de gravité. Sur la trappe de l'exercice 3, $h = 1{,}2$ m au lieu de $h_G = 1{,}45$ m sous-estime la force de ≈ 17 %.
+> **Piège n°3** : prendre la profondeur du bord au lieu de celle du centre de gravité. Sur la trappe de l'exercice 6, $h = 1{,}2$ m au lieu de $h_G = 1{,}45$ m sous-estime la force de ≈ 17 %.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le hublot d'une cuve de lavage
+## Exercice 1 — Le fond et la paroi d'un bac de rinçage
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un bac de rinçage ouvert, de 1,2 m de long et 0,8 m de large, contient 0,6 m d'eau ($\rho = 1\,000$ kg/m³, $g = 9{,}81$ N/kg).
+
+1. Calculer la pression relative de l'eau sur le fond, puis la force sur le fond.
+2. Calculer la force de l'eau sur la grande paroi verticale, de 1,2 m de long.
+3. À quelle profondeur s'applique cette force ?
+
+**Solution**
+
+1. **Fond.** La pression y est la même partout : $p = 1\,000 \times 9{,}81 \times 0{,}6 = 5\,886$ Pa. La force vaut $F_{\text{fond}} = p \, S = 5\,886 \times 0{,}96 \approx 5\,651$ N.
+2. **Paroi.** La pression croît de 0 à 5 886 Pa ; on prend celle du milieu, à $h_G = 0{,}3$ m : $F = 1\,000 \times 9{,}81 \times 0{,}3 \times 0{,}72 \approx 2\,119$ N.
+3. **Point d'application.** Pour un rectangle qui affleure la surface, la force passe au tiers de la hauteur en partant du fond, soit à $2H/3 = 0{,}4$ m de profondeur.
+
+::: demonstration
+
+**Données.** $L = 1{,}2$ m ; $\ell = 0{,}8$ m ; $H = 0{,}6$ m ; $\rho = 1\,000$ kg/m³ ; $g = 9{,}81$ N/kg.
+
+**On cherche.** Les forces de l'eau sur le fond et sur la grande paroi, et le point d'application de la seconde.
+
+**Raisonnement.** Démonstration directe : sur une paroi plane, la force vaut la pression du centre de gravité fois l'aire, $F = \rho \, g \, h_G \, S$ ; sur le fond horizontal, $h_G = H$.
+
+**Étape 1, fond.** $p = \rho \, g \, H = 1\,000 \times 9{,}81 \times 0{,}6 = 5\,886$ Pa, sur $S = 1{,}2 \times 0{,}8 = 0{,}96$ m², donc $F_{\text{fond}} \approx 5\,651$ N.
+
+**Étape 2, paroi.** Avec $h_G = H/2$ et $S = L \, H$, on retrouve la formule du cours :
+
+$$F = \rho \, g \, \frac{H}{2} \, L \, H = \frac{\rho \, g \, L \, H^2}{2}$$
+
+Ici, $F = 1\,000 \times 9{,}81 \times 1{,}2 \times 0{,}36 / 2 \approx 2\,119$ N.
+
+**Étape 3, centre de poussée.** $h_P = h_G + I_G / (h_G \, S)$ avec $I_G = L H^3 / 12$, d'où $h_P = H/2 + H/6 = 2H/3 = 0{,}4$ m.
+
+**Conclusion.** Le fond reçoit ≈ 5 651 N et la grande paroi ≈ 2 119 N, appliqués à 0,4 m de profondeur, au tiers de la hauteur en partant du fond.
+
+:::
+
+```python run
+WATER_DENSITY = 1000  # kg/m³
+GRAVITY = 9.81  # N/kg
+TANK_LENGTH = 1.2  # m
+TANK_WIDTH = 0.8  # m
+WATER_HEIGHT = 0.6  # m
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+bottom_pressure = WATER_DENSITY * GRAVITY * WATER_HEIGHT
+bottom_force = bottom_pressure * TANK_LENGTH * TANK_WIDTH
+wall_force = WATER_DENSITY * GRAVITY * TANK_LENGTH * WATER_HEIGHT**2 / 2
+pressure_centre_depth = 2 * WATER_HEIGHT / 3
+print(f"pression au fond : {fr(bottom_pressure)} Pa ; force sur le fond : {fr(bottom_force)} N")
+print(f"force sur la paroi : {fr(wall_force)} N, à {fr(pressure_centre_depth, 1)} m de profondeur")
+```
+
+![Exercice 1 : bac de rinçage de 0,6 m d'eau ; sur le fond, la pression est uniforme, 5 886 Pa, et la force vaut ≈ 5 651 N ; sur la grande paroi, la pression forme un triangle de 0 à 5 886 Pa et la force, ≈ 2 119 N, s'applique à 0,4 m de profondeur](img/prp-bac-rincage.svg)
+
+**Sur le schéma.**
+
+- **Le rectangle orange.** Sous le fond, la pression est la même partout : 5 886 Pa.
+- **Le triangle orange.** Sur la paroi, elle croît de 0 en surface à 5 886 Pa au fond.
+- **Interprétation.** La force sur la paroi s'applique au centre de gravité du triangle, à 0,4 m de profondeur, plus bas que le milieu de la paroi.
+
+## Exercice 2 — Le hublot d'une cuve de lavage
+
+**Difficulté : 2/5**
 
 Une cuve de lavage pleine d'eau porte, sur sa paroi verticale, un hublot circulaire de diamètre 300 mm, dont le centre est à 2 m sous la surface. Le hublot est tenu par 6 vis.
 
@@ -316,7 +384,9 @@ print(f"F = {force:.0f} N, écart P-G = {offset_mm:.2f} mm, "
 - **Le point rouge.** À 2 m, il ne vaut que ≈ 2,81 mm.
 - **Interprétation.** Pour une petite surface profonde, on peut appliquer la force au centre ; pour une grande surface près de la surface libre, jamais.
 
-## Exercice 2 — La trappe inclinée d'une goulotte
+## Exercice 3 — La trappe inclinée d'une goulotte
+
+**Difficulté : 3/5**
 
 Une trappe rectangulaire de 1 m de long et 0,8 m de large ferme le fond incliné d'une goulotte d'eau. Elle fait 60° avec l'horizontale, et son bord haut affleure la surface de l'eau.
 
@@ -383,7 +453,164 @@ print(f"h_G = {h_g:.3f} m, F = {force:.0f} N, y_P = {y_p:.3f} m")
 - **La flèche rouge.** La force est perpendiculaire à la trappe et passe aux deux tiers de sa longueur.
 - **Interprétation.** L'inclinaison change la force, par $\sin\alpha$, mais pas la position relative du centre de poussée.
 
-## Exercice 3 — La trappe de vidange de la cuve de trempe (exercice pivot : choisir le verrou)
+## Exercice 4 — Le coin arrondi d'une cuve de dégraissage
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une cuve de dégraissage de 1,5 m de large contient 1,6 m d'eau. Pour faciliter le nettoyage, le coin entre la paroi verticale et le fond est arrondi : c'est un quart de cylindre de rayon $R = 0{,}6$ m, dont l'axe est dans l'eau, à 1,0 m de profondeur. L'eau est donc au-dessus et à l'intérieur de l'arrondi.
+
+1. Calculer la composante horizontale de la force de l'eau sur l'arrondi.
+2. Calculer le volume d'eau situé au-dessus de l'arrondi, puis la composante verticale de la force.
+3. Calculer la force résultante et son angle avec l'horizontale. Par quel point passe-t-elle ?
+
+**Solution**
+
+1. **Horizontale.** C'est la force sur la projection verticale de l'arrondi, un rectangle de 0,6 m de haut et 1,5 m de large, de centre à $h_G = 1{,}3$ m : $F_H = 1\,000 \times 9{,}81 \times 1{,}3 \times 0{,}9 \approx 11\,478$ N.
+2. **Verticale.** Au-dessus de l'arrondi, la section d'eau est un rectangle de $0{,}6 \times 1{,}0$ m² plus un quart de disque : $A = 0{,}6 + \pi \times 0{,}36 / 4 \approx 0{,}8827$ m². Volume : $V \approx 1{,}324$ m³ ; $F_V = 9\,810 \times 1{,}324 \approx 12\,990$ N, vers le bas.
+3. **Résultante.** $F = \sqrt{F_H^2 + F_V^2} \approx 17\,334$ N, à ≈ 48,5° sous l'horizontale. Chaque force élémentaire de pression est normale à l'arrondi, donc passe par l'axe du cylindre : la résultante aussi.
+
+::: demonstration
+
+**Données.** $b = 1{,}5$ m ; $H = 1{,}6$ m ; $R = 0{,}6$ m ; axe à $H - R = 1{,}0$ m de profondeur ; $\rho = 1\,000$ kg/m³ ; $g = 9{,}81$ N/kg.
+
+**On cherche.** Les composantes $F_H$ et $F_V$, la résultante et sa direction.
+
+**Raisonnement.** Démonstration directe : on applique les deux règles des parois courbes du cours, puis on compose les deux composantes, perpendiculaires.
+
+**Étape 1, composante horizontale.** La projection verticale est un rectangle $R \times b$, centré à $h_G = H - R/2$ :
+
+$$F_H = \rho \, g \, \left(H - \frac{R}{2}\right) R \, b$$
+
+Ici, $F_H = 1\,000 \times 9{,}81 \times 1{,}3 \times 0{,}6 \times 1{,}5 \approx 11\,478$ N.
+
+**Étape 2, composante verticale.** Elle vaut le poids de l'eau au-dessus de l'arrondi, jusqu'à la surface libre :
+
+$$F_V = \rho \, g \, b \left(R \, (H - R) + \frac{\pi R^2}{4}\right)$$
+
+Ici, la section vaut $0{,}6 + 0{,}2827 \approx 0{,}8827$ m², le volume ≈ 1,324 m³ et $F_V \approx 12\,990$ N.
+
+**Étape 3, résultante.** $F = \sqrt{11\,478^2 + 12\,990^2} \approx 17\,334$ N ; $\tan\alpha = F_V / F_H \approx 1{,}132$, donc $\alpha \approx 48{,}5°$.
+
+**Conclusion.** L'eau pousse l'arrondi avec ≈ 17 334 N, inclinés de ≈ 48,5° sous l'horizontale ; cette force passe par l'axe du quart de cylindre.
+
+:::
+
+```python run
+from math import atan2, degrees, hypot, pi
+
+WATER_DENSITY = 1000  # kg/m³
+GRAVITY = 9.81  # N/kg
+TANK_WIDTH = 1.5  # m
+WATER_HEIGHT = 1.6  # m
+FILLET_RADIUS = 0.6  # m
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+specific_weight = WATER_DENSITY * GRAVITY
+centre_depth = WATER_HEIGHT - FILLET_RADIUS / 2
+horizontal = specific_weight * centre_depth * FILLET_RADIUS * TANK_WIDTH
+section = FILLET_RADIUS * (WATER_HEIGHT - FILLET_RADIUS) + pi * FILLET_RADIUS**2 / 4
+volume = section * TANK_WIDTH
+vertical = specific_weight * volume
+resultant = hypot(horizontal, vertical)
+angle = degrees(atan2(vertical, horizontal))
+print(f"F_H = {fr(horizontal)} N ; section {fr(section, 4)} m², volume {fr(volume, 3)} m³")
+print(f"F_V = {fr(vertical)} N ; F = {fr(resultant)} N à {fr(angle, 1)}° sous l'horizontale")
+```
+
+![Exercice 4 : coin arrondi d'une cuve de dégraissage, quart de cylindre de rayon 0,6 m sous 1,6 m d'eau ; composante horizontale ≈ 11 478 N, sur la projection verticale ; composante verticale ≈ 12 990 N, poids de l'eau au-dessus ; résultante ≈ 17 334 N à ≈ 48,5° sous l'horizontale, qui passe par l'axe de l'arrondi](img/prp-coin-arrondi.svg)
+
+**Sur le schéma.**
+
+- **La zone bleue hachurée.** C'est l'eau au-dessus de l'arrondi : son poids donne $F_V \approx 12\,990$ N.
+- **Le trait vertical orange.** C'est la projection verticale de l'arrondi, qui reçoit $F_H \approx 11\,478$ N.
+- **Interprétation.** La résultante, ≈ 17 334 N, passe par l'axe du cylindre : les forces de pression, toutes normales à l'arrondi, ne le font pas tourner autour de cet axe.
+
+## Exercice 5 — La porte de visite d'une cuve sous pression
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une cuve fermée contient 1,2 m d'eau. Au-dessus, de l'air comprimé est à une pression relative de 0,3 bar. Une porte de visite rectangulaire, verticale, de 0,5 m de large et 0,6 m de haut, a son bord haut à 0,5 m sous la surface de l'eau. Dehors, l'air est à la pression atmosphérique.
+
+1. Calculer la force de l'eau sur la porte sans l'air comprimé, puis avec.
+2. Quelle hauteur d'eau donnerait la même pression que l'air comprimé ? En déduire la profondeur « équivalente » du centre de gravité de la porte.
+3. Calculer l'écart entre le centre de poussée et le centre de gravité, avec et sans l'air comprimé. Commenter.
+
+**Solution**
+
+1. **Forces.** $h_G = 0{,}5 + 0{,}3 = 0{,}8$ m et $S = 0{,}3$ m². Sans l'air : $F_0 = 9\,810 \times 0{,}8 \times 0{,}3 \approx 2\,354$ N. Avec : $F = (30\,000 + 9\,810 \times 0{,}8) \times 0{,}3 \approx 11\,354$ N.
+2. **Surface libre équivalente.** $h_{\text{éq}} = 30\,000 / 9\,810 \approx 3{,}058$ m. Tout se passe comme si la surface de l'eau était 3,058 m plus haut : $h'_G \approx 3{,}858$ m.
+3. **Centre de poussée.** Pour un rectangle, l'écart vaut $h^2 / (12 \, h_G)$. Sans l'air : $0{,}36 / 9{,}6 = 0{,}0375$ m. Avec : $0{,}36 / (12 \times 3{,}858) \approx 0{,}0078$ m. La pression de l'air est uniforme : elle quintuple presque la force mais rapproche le centre de poussée du centre de gravité.
+
+::: demonstration
+
+**Données.** $p_{\text{air}} = 0{,}3$ bar $= 30\,000$ Pa ; $b = 0{,}5$ m ; $h = 0{,}6$ m ; bord haut à 0,5 m ; $\rho \, g = 9\,810$ N/m³.
+
+**On cherche.** La force sur la porte et la position du centre de poussée, avec et sans l'air comprimé.
+
+**Raisonnement.** Démonstration directe : on ajoute la pression uniforme de l'air à la pression de l'eau, puis on la remplace par une hauteur d'eau fictive pour réutiliser les formules du cours.
+
+**Étape 1, force.** La pression au centre de gravité vaut $p_G = p_{\text{air}} + \rho \, g \, h_G$, donc :
+
+$$F = \left(p_{\text{air}} + \rho \, g \, h_G\right) b \, h$$
+
+Ici, $F = (30\,000 + 7\,848) \times 0{,}3 \approx 11\,354$ N, contre $F_0 \approx 2\,354$ N sans l'air.
+
+**Étape 2, hauteur équivalente.** $p_{\text{air}} = \rho \, g \, h_{\text{éq}}$ donne $h_{\text{éq}} = 30\,000 / 9\,810 \approx 3{,}058$ m, d'où $h'_G = h_G + h_{\text{éq}} \approx 3{,}858$ m.
+
+**Étape 3, centre de poussée.** Avec $I_G = b \, h^3 / 12$ et $S = b \, h$ :
+
+$$h_P - h_G = \frac{I_G}{h'_G \, S} = \frac{h^2}{12 \, h'_G}$$
+
+Ici, l'écart vaut ≈ 0,0078 m avec l'air, contre 0,0375 m sans l'air.
+
+**Conclusion.** L'air comprimé porte la force de ≈ 2 354 N à ≈ 11 354 N ; le centre de poussée n'est plus qu'à ≈ 7,8 mm sous le centre de la porte, au lieu de 37,5 mm.
+
+:::
+
+```python run
+AIR_PRESSURE = 30_000  # Pa, gauge
+WATER_DENSITY = 1000  # kg/m³
+GRAVITY = 9.81  # N/kg
+DOOR_WIDTH = 0.5  # m
+DOOR_HEIGHT = 0.6  # m
+TOP_EDGE_DEPTH = 0.5  # m
+MILLIMETRES_PER_METRE = 1000
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+specific_weight = WATER_DENSITY * GRAVITY
+area = DOOR_WIDTH * DOOR_HEIGHT
+centre_depth = TOP_EDGE_DEPTH + DOOR_HEIGHT / 2
+force_without_air = specific_weight * centre_depth * area
+force_with_air = (AIR_PRESSURE + specific_weight * centre_depth) * area
+equivalent_height = AIR_PRESSURE / specific_weight
+equivalent_depth = centre_depth + equivalent_height
+offset_without_air = DOOR_HEIGHT**2 / (12 * centre_depth)
+offset_with_air = DOOR_HEIGHT**2 / (12 * equivalent_depth)
+print(f"F sans air : {fr(force_without_air)} N ; F avec air : {fr(force_with_air)} N")
+print(f"hauteur équivalente : {fr(equivalent_height, 3)} m ; h'_G = {fr(equivalent_depth, 3)} m")
+print(f"écart P-G : {fr(MILLIMETRES_PER_METRE * offset_without_air, 1)} mm sans air, "
+      f"{fr(MILLIMETRES_PER_METRE * offset_with_air, 1)} mm avec air")
+```
+
+![Exercice 5 : répartition de la pression sur la porte de visite de 0,6 m de haut ; sans air comprimé, trapèze de 4 905 à 10 791 Pa, force ≈ 2 354 N, centre de poussée 37,5 mm sous G ; avec 0,3 bar d'air, on ajoute 30 000 Pa partout, force ≈ 11 354 N, écart ≈ 7,8 mm](img/prp-porte-pression.svg)
+
+**Sur le schéma.**
+
+- **Le trapèze orange.** C'est la pression de l'eau seule, de 4 905 Pa en haut de la porte à 10 791 Pa en bas.
+- **La bande bleue.** L'air ajoute 30 000 Pa partout, la même valeur du haut en bas.
+- **Interprétation.** Plus la part uniforme de la pression est grande, plus la répartition ressemble à un rectangle et plus la force s'applique près du centre de la porte.
+
+## Exercice 6 — La trappe de vidange de la cuve de trempe
+
+**Difficulté : 4/5**
 
 La cuve de trempe contient 1,7 m d'huile de masse volumique 870 kg/m³. Sa paroi verticale porte une trappe de vidange de 0,4 m de large et 0,5 m de haut, articulée par une charnière sur son bord haut, à 1,2 m sous la surface. Un verrou la tient fermée sur son bord bas. L'atelier dispose de verrous de 1,6 kN et de 2,5 kN, et applique un coefficient de sécurité de 1,5.
 
@@ -469,6 +696,116 @@ print(f"verrou {latch_force:.0f} N, charnière {hinge_force:.0f} N, "
 - **Les trois flèches.** L'huile pousse avec ≈ 2 475 N ; le verrou et la charnière retiennent ≈ 1 309 N et ≈ 1 166 N.
 - **Interprétation.** Le centre de poussée est sous le milieu de la trappe : le verrou, en bas, reprend plus de la moitié de la force.
 
+## Exercice 7 — Le clapet de trop-plein du bassin de décantation (exercice pivot : placer l'axe pour qu'il s'ouvre seul)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Le bassin de décantation des eaux de lavage de l'atelier se vide par un clapet rectangulaire vertical, de 1 m de haut et 0,8 m de large, dont le bord bas est au fond du bassin. Le clapet tourne autour d'un axe horizontal placé à la hauteur $a$ au-dessus du fond. Une butée, en aval, retient son bord bas. Tant que le centre de poussée est sous l'axe, l'eau plaque le clapet sur sa butée ; dès qu'il passe au-dessus, le clapet bascule et vide le bassin. Le niveau normal est de 1,2 m ; le bassin déborde à 1,6 m. Le support de l'axe a trois perçages : $a = 0{,}35$ m, 0,40 m ou 0,45 m. On néglige le poids du clapet et les frottements.
+
+![Exercice 7 : bassin de décantation et clapet de trop-plein, de 1 m de haut et 0,8 m de large, articulé sur un axe à la hauteur a au-dessus du fond ; butée en aval sur le bord bas ; niveau normal 1,2 m, débordement à 1,6 m ; perçages possibles de l'axe à 0,35, 0,40 ou 0,45 m](img/prp-clapet.svg)
+
+**Rappel.** [Intégrales](../../mathematiques/fil-1-linearite/integrales.md) : une intégrale additionne une grandeur qui varie ; ici, les petites forces de pression $\rho \, g \, (H - y) \, b \, \mathrm{d}y$ et leurs moments, de $y = 0$ à $y = 1$ m.
+
+**Rappel.** [Fonctions de référence](../../mathematiques/fil-1-linearite/fonctions-reference-second-degre.md) : la fonction inverse $x \mapsto 1/x$ est décroissante sur $]0 \,; +\infty[$ ; son opposée est donc croissante.
+
+1. Pour un niveau $H \geq 1$ m, montrer par intégration que le centre de poussée est à la hauteur $y_P = 0{,}5 - \dfrac{1}{12 \, (H - 0{,}5)}$ au-dessus du fond.
+2. Montrer que $y_P$ croît avec $H$ et ne dépasse jamais 0,5 m.
+3. Pour chaque perçage, calculer le niveau d'ouverture du clapet.
+4. Pour le perçage retenu, calculer la force de l'eau au moment de l'ouverture et la force sur la butée au niveau normal. Conclure.
+
+**Solution**
+
+1. **Centre de poussée.** Force : $F = \int_0^1 \rho \, g \, (H - y) \, b \, \mathrm{d}y = \rho \, g \, b \, (H - 0{,}5)$. Moment par rapport au fond : $M = \int_0^1 \rho \, g \, (H - y) \, y \, b \, \mathrm{d}y = \rho \, g \, b \, (H/2 - 1/3)$. Donc $y_P = M / F = (H/2 - 1/3) / (H - 0{,}5) = 0{,}5 - 1 / (12 \, (H - 0{,}5))$.
+2. **Variation.** $H - 0{,}5 > 0$ croît avec $H$, donc son inverse décroît et $y_P$ croît. Le terme retranché reste positif : $y_P < 0{,}5$ m.
+3. **Niveaux d'ouverture.** Le clapet s'ouvre quand $y_P = a$, soit $H = 0{,}5 + 1 / (12 \, (0{,}5 - a))$. Pour $a = 0{,}35$ m : $H \approx 1{,}056$ m, sous le niveau normal, le bassin se viderait sans cesse. Pour $a = 0{,}40$ m : $H \approx 1{,}333$ m. Pour $a = 0{,}45$ m : $H \approx 2{,}167$ m, le bassin déborderait avant.
+4. **Forces.** À l'ouverture, $F = 9\,810 \times 0{,}8 \times 0{,}8333 \approx 6\,540$ N. Au niveau normal, $F \approx 5\,494$ N, $y_P \approx 0{,}381$ m ; moments autour de l'axe : $F_{\text{butée}} \times 0{,}40 = 5\,494 \times (0{,}40 - 0{,}381)$, d'où $F_{\text{butée}} \approx 262$ N.
+
+**Décision : axe au perçage de 0,40 m ; le clapet s'ouvre seul à ≈ 1,333 m d'eau, entre le niveau normal de 1,2 m et le débordement à 1,6 m.**
+
+::: demonstration
+
+**Données.** Clapet de hauteur 1 m et de largeur $b = 0{,}8$ m, bord bas au fond ; niveau $H \geq 1$ m ; $\rho \, g = 9\,810$ N/m³ ; axe à la hauteur $a$.
+
+**On cherche.** La hauteur $y_P$ du centre de poussée, le niveau d'ouverture pour chaque perçage et les forces sur le clapet.
+
+**Raisonnement.** Démonstration directe : on découpe le clapet en bandes horizontales de hauteur $\mathrm{d}y$, à la profondeur $H - y$ ; on intègre les forces et leurs moments, puis on écrit l'équilibre des moments autour de l'axe.
+
+**Étape 1, force et moment.** On intègre de $y = 0$ à $y = 1$ :
+
+$$F = \rho \, g \, b \int_0^1 (H - y) \, \mathrm{d}y = \rho \, g \, b \left(H - \frac{1}{2}\right)$$
+
+Le moment par rapport au fond s'obtient de la même façon :
+
+$$M = \rho \, g \, b \int_0^1 (H - y) \, y \, \mathrm{d}y = \rho \, g \, b \left(\frac{H}{2} - \frac{1}{3}\right)$$
+
+**Étape 2, hauteur du centre de poussée.** On divise le moment par la force, puis on simplifie :
+
+$$y_P = \frac{M}{F} = \frac{H/2 - 1/3}{H - 1/2} = \frac{1}{2} - \frac{1}{12 \, (H - 1/2)}$$
+
+Cette expression retrouve celle du cours : $h_P - h_G = 1 / (12 \, h_G)$ avec $h_G = H - 0{,}5$.
+
+**Étape 3, sens de variation.** Pour $H \geq 1$, $H - 0{,}5$ est positif et croît ; la fonction inverse étant décroissante, $1/(12 \, (H - 0{,}5))$ décroît, donc $y_P$ croît, en restant sous 0,5 m.
+
+**Étape 4, ouverture.** $y_P = a$ donne $H = 0{,}5 + 1 / (12 \, (0{,}5 - a))$ : ≈ 1,056 m, ≈ 1,333 m et ≈ 2,167 m pour les trois perçages. Seul $a = 0{,}40$ m donne un niveau entre 1,2 m et 1,6 m.
+
+**Étape 5, forces.** À $H \approx 1{,}333$ m, $F = 9\,810 \times 0{,}8 \times 0{,}8333 \approx 6\,540$ N. À $H = 1{,}2$ m, $F \approx 5\,494$ N et $y_P \approx 0{,}381$ m ; la butée, à 0,40 m sous l'axe, équilibre le moment : $F_{\text{butée}} = F \, (a - y_P) / a \approx 262$ N.
+
+**Conclusion.** Avec l'axe à 0,40 m, le clapet reste fermé au niveau normal, plaqué sur sa butée par ≈ 262 N, et bascule seul à ≈ 1,333 m d'eau, sous ≈ 6 540 N, avant le débordement.
+
+:::
+
+```python run
+GATE_HEIGHT = 1.0  # m
+GATE_WIDTH = 0.8  # m
+SPECIFIC_WEIGHT = 9810  # N/m³, water
+NORMAL_LEVEL = 1.2  # m
+OVERFLOW_LEVEL = 1.6  # m
+HOLE_HEIGHTS = (0.35, 0.40, 0.45)  # m above the bottom
+STRIP_COUNT = 100_000
+
+
+def fr(value, digits=3):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def pressure_centre_height(level):
+    """Height of the centre of pressure, by a sum of thin strips."""
+    step = GATE_HEIGHT / STRIP_COUNT
+    force = moment = 0.0
+    for index in range(STRIP_COUNT):
+        y = (index + 0.5) * step
+        strip_force = SPECIFIC_WEIGHT * (level - y) * GATE_WIDTH * step
+        force += strip_force
+        moment += strip_force * y
+    return force, moment / force
+
+
+def opening_level(axis_height):
+    return GATE_HEIGHT / 2 + GATE_HEIGHT**2 / (12 * (GATE_HEIGHT / 2 - axis_height))
+
+
+for axis in HOLE_HEIGHTS:
+    level = opening_level(axis)
+    fits = NORMAL_LEVEL < level < OVERFLOW_LEVEL
+    print(f"axe à {fr(axis, 2)} m : ouverture à {fr(level)} m -> {'convient' if fits else 'ne convient pas'}")
+
+chosen_axis = 0.40
+opening_force, check_height = pressure_centre_height(opening_level(chosen_axis))
+normal_force, normal_height = pressure_centre_height(NORMAL_LEVEL)
+stop_force = normal_force * (chosen_axis - normal_height) / chosen_axis
+print(f"à l'ouverture : F = {fr(opening_force, 0)} N, y_P = {fr(check_height)} m")
+print(f"niveau normal : F = {fr(normal_force, 0)} N, y_P = {fr(normal_height)} m, butée {fr(stop_force, 0)} N")
+```
+
+![Exercice 7 : hauteur du centre de poussée du clapet en fonction du niveau d'eau, y_P = 0,5 − 1 / (12 (H − 0,5)) ; la courbe croît vers 0,5 m ; elle coupe l'axe à 0,35 m vers ≈ 1,056 m, l'axe à 0,40 m vers ≈ 1,333 m et l'axe à 0,45 m vers ≈ 2,167 m ; seul le perçage de 0,40 m s'ouvre entre le niveau normal, 1,2 m, et le débordement, 1,6 m](img/prp-clapet-graphe.svg)
+
+**Sur le graphe.**
+
+- **La courbe bleue.** Le centre de poussée monte avec le niveau et s'approche de 0,5 m sans l'atteindre.
+- **Les trois droites horizontales.** Ce sont les trois perçages ; le clapet s'ouvre là où la courbe les coupe.
+- **La bande verte.** C'est la plage admise, de 1,2 m à 1,6 m : seule la droite de 0,40 m y coupe la courbe, à ≈ 1,333 m.
+- **Interprétation.** Le clapet est un capteur de niveau sans électricité : la seule position de l'axe règle le niveau d'ouverture.
+
 # Ce qu'il faut retenir
 
 - Sur une paroi plane, la force vaut la pression du centre de gravité fois l'aire.
@@ -486,11 +823,14 @@ print(f"verrou {latch_force:.0f} N, charnière {hinge_force:.0f} N, "
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Force sur une paroi de cuve | $F = \rho g b H^2 / 2$, au tiers de la hauteur | Exemple travaillé |
-| Force sur un hublot ou une plaque | $F = \rho g h_G S$ | Exercice 1 |
-| Placer la force | $h_P = h_G + I_G / (h_G S)$ | Exercice 3 |
-| Paroi inclinée | $h_G = y_G \sin\alpha$, $y_P = y_G + I_G / (y_G S)$ | Exercice 2 |
-| Dimensionner un verrou | moments autour de la charnière | Exercice 3 |
-| Paroi courbe | $F_H$ sur la projection, $F_V$ = poids au-dessus | Les formules |
+| Force sur un fond horizontal | $F = \rho g H S$, pression uniforme | Exercice 1 |
+| Force sur un hublot ou une plaque | $F = \rho g h_G S$ | Exercice 2 |
+| Placer la force | $h_P = h_G + I_G / (h_G S)$ | Exercice 6 |
+| Paroi inclinée | $h_G = y_G \sin\alpha$, $y_P = y_G + I_G / (y_G S)$ | Exercice 3 |
+| Dimensionner un verrou | moments autour de la charnière | Exercice 6 |
+| Paroi courbe | $F_H$ sur la projection, $F_V$ = poids au-dessus | Exercice 4 |
+| Cuve fermée sous pression de gaz | $p_G = p_{\text{gaz}} + \rho g h_G$, hauteur équivalente $p_{\text{gaz}} / (\rho g)$ | Exercice 5 |
+| Régler un clapet qui s'ouvre seul | $y_P = M / F$ par intégration, clapet ouvert quand $y_P$ passe l'axe | Exercice 7 |
 
 # Ressources et liens
 
