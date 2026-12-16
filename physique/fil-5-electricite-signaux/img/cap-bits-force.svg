@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : résolution en force du capteur de 0 à 2000 N selon le nombre de bits du convertisseur ; 9,77 N à 8 bits, 2,44 N à 10 bits, 1,22 N à 11 bits, 0,61 N à 12 bits ; objectif 1 N</title>
+<rect x="1" y="1" width="858" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="110.0" y1="290.9" x2="620.0" y2="290.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="241.8" x2="620.0" y2="241.8" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="192.7" x2="620.0" y2="192.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="143.6" x2="620.0" y2="143.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="94.5" x2="620.0" y2="94.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="106.0" y1="340.0" x2="634.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="344.0" x2="110.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="636.0" y="345.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">bits</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="64.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">q_F (N)</text>
+<line x1="182.9" y1="337.0" x2="182.9" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="182.9" y="358.0" font-size="12" fill="#374151" text-anchor="middle">8</text>
+<line x1="255.7" y1="337.0" x2="255.7" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="255.7" y="358.0" font-size="12" fill="#374151" text-anchor="middle">9</text>
+<line x1="328.6" y1="337.0" x2="328.6" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="328.6" y="358.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="401.4" y1="337.0" x2="401.4" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="401.4" y="358.0" font-size="12" fill="#374151" text-anchor="middle">11</text>
+<line x1="474.3" y1="337.0" x2="474.3" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="474.3" y="358.0" font-size="12" fill="#374151" text-anchor="middle">12</text>
+<line x1="547.1" y1="337.0" x2="547.1" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="547.1" y="358.0" font-size="12" fill="#374151" text-anchor="middle">13</text>
+<line x1="107.0" y1="290.9" x2="113.0" y2="290.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="294.9" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="107.0" y1="241.8" x2="113.0" y2="241.8" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="245.8" font-size="12" fill="#374151" text-anchor="end">4</text>
+<line x1="107.0" y1="192.7" x2="113.0" y2="192.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="196.7" font-size="12" fill="#374151" text-anchor="end">6</text>
+<line x1="107.0" y1="143.6" x2="113.0" y2="143.6" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="147.6" font-size="12" fill="#374151" text-anchor="end">8</text>
+<line x1="107.0" y1="94.5" x2="113.0" y2="94.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="98.5" font-size="12" fill="#374151" text-anchor="end">10</text>
+<rect x="160.9" y="100.3" width="44" height="239.7" fill="#ea580c" fill-opacity="0.45" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="182.9" y="92.3" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">9,77</text>
+<rect x="233.7" y="220.1" width="44" height="119.9" fill="#ea580c" fill-opacity="0.45" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="255.7" y="212.1" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">4,88</text>
+<rect x="306.6" y="280.1" width="44" height="59.9" fill="#ea580c" fill-opacity="0.45" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="328.6" y="272.1" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">2,44</text>
+<rect x="379.4" y="310.0" width="44" height="30.0" fill="#ea580c" fill-opacity="0.45" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="401.4" y="292.7" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">1,22</text>
+<rect x="452.3" y="325.0" width="44" height="15.0" fill="#059669" fill-opacity="0.45" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="474.3" y="292.7" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">0,61</text>
+<rect x="525.1" y="332.5" width="44" height="7.5" fill="#059669" fill-opacity="0.45" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="547.1" y="292.7" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">0,31</text>
+<line x1="131.9" y1="315.5" x2="590.9" y2="315.5" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="596.9" y="319.5" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">1 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : chaque bit divise la marche par 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">q_F = 2500 / 2ⁿ N ; 12 bits : 0,61 N</text>
+</svg>

@@ -263,7 +263,71 @@ La résolution, ≈ 0,15 N, est plus fine que la dispersion des serrages, ≈ 0,
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La résolution d'un capteur de position
+## Exercice 1 — Lire un capteur de température
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un capteur de température de bain d'huile délivre 0 V à 0 °C et 1 V à 100 °C ; sa droite d'étalonnage passe par l'origine.
+
+1. Calculer la sensibilité du capteur, en V/°C.
+2. Le capteur délivre 0,72 V. Quelle est la température du bain ?
+3. Quelle tension délivre-t-il à 45 °C ?
+
+**Solution**
+
+1. **Sensibilité.** $a = 1 / 100 = 0{,}01$ V/°C, soit 10 mV par degré.
+2. **Lecture.** $T = 0{,}72 / 0{,}01 = 72$ °C.
+3. **Tension.** $U = 0{,}01 \times 45 = 0{,}45$ V.
+
+::: demonstration
+
+**Données.** Points d'étalonnage (0 °C ; 0 V) et (100 °C ; 1 V) ; tension lue 0,72 V.
+
+**On cherche.** La sensibilité $a$, la température lue et la tension à 45 °C.
+
+**Raisonnement.** Démonstration directe : la droite d'étalonnage passe par l'origine, donc $U = a \times T$ ; la pente se calcule avec deux points, puis on lit la droite dans un sens ou dans l'autre.
+
+**Étape 1, sensibilité.**
+
+$$a = \frac{\Delta U}{\Delta T} = \frac{1 - 0}{100 - 0} = 0{,}01 \text{ V/°C}$$
+
+**Étape 2, lecture de la température.** On inverse la droite :
+
+$$T = \frac{U}{a} = \frac{0{,}72}{0{,}01} = 72 \text{ °C}$$
+
+**Étape 3, tension à 45 °C.** $U = 0{,}01 \times 45 = 0{,}45$ V.
+
+**Conclusion.** Le capteur donne 10 mV par degré : 0,72 V correspondent à 72 °C, et 45 °C donnent 0,45 V.
+
+:::
+
+```python run
+U_AT_100_C = 1.0
+READ_VOLTAGE_V = 0.72
+CHECK_TEMPERATURE_C = 45
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+sensitivity = U_AT_100_C / 100
+print(f"sensibilité : {fr(sensitivity)} V/°C")
+print(f"température lue : {fr(READ_VOLTAGE_V / sensitivity, 0)} °C")
+print(f"tension à {CHECK_TEMPERATURE_C} °C : {fr(sensitivity * CHECK_TEMPERATURE_C)} V")
+```
+
+![Exercice 1 : droite d'étalonnage U = 0,01 × T d'un capteur de température, de 0 à 100 °C ; 0,72 V correspondent à 72 °C ; 45 °C donnent 0,45 V](img/cap-huile.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** Elle relie (0 °C ; 0 V) à (100 °C ; 1 V) : la pente vaut 0,01 V/°C.
+- **Le point orange.** On part de 0,72 V sur l'axe vertical et on lit 72 °C.
+- **Interprétation.** Le point vert fait le chemin inverse : de 45 °C à 0,45 V.
+
+## Exercice 2 — La résolution d'un capteur de position
+
+**Difficulté : 2/5**
 
 Un capteur de position mesure de 0 à 100 mm. Le convertisseur de l'automate fonctionne sur 10 bits ; on envisage une carte sur 12 bits.
 
@@ -334,7 +398,9 @@ for bit_count in BIT_COUNTS:
 - **L'escalier bleu.** Sur 12 bits, les marches sont 4 fois plus petites et suivent mieux la position réelle.
 - **Interprétation.** La résolution fixe le plus petit déplacement que l'automate peut voir.
 
-## Exercice 2 — Huit palpations d'une même cote
+## Exercice 3 — Huit palpations d'une même cote
+
+**Difficulté : 3/5**
 
 Un palpeur de machine à commande numérique mesure huit fois la même cote. Il trouve, en mm : 25,012 ; 25,008 ; 25,010 ; 25,014 ; 25,009 ; 25,011 ; 25,010 ; 25,010.
 
@@ -425,7 +491,151 @@ print("conforme" if is_conform else "non conforme")
 - **La bande verte.** Elle couvre la moyenne plus ou moins un écart type : la plupart des mesures y tombent.
 - **Interprétation.** Une seule palpation aurait pu donner 25,014 mm ; la moyenne de huit mesures est bien plus sûre.
 
-## Exercice 3 — Choisir le capteur d'un four (exercice pivot : précision et tolérance)
+## Exercice 4 — Un capteur de pression à zéro décalé
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un capteur de pression d'air délivre 1 V à 0 bar et 5 V à 10 bar ; sa réponse est affine. Le fabricant a choisi de ne pas délivrer 0 V à 0 bar : une tension nulle signale ainsi un fil coupé.
+
+1. Calculer la sensibilité $a$ et le décalage $b$ de la droite $U = a \times p + b$.
+2. Le capteur délivre 3,2 V. Calculer la pression.
+3. L'automate lit 0,6 V. Que peut-on en conclure ?
+4. Quelle tension correspond à la pression de service de 6 bar ?
+
+**Solution**
+
+1. **Droite.** $a = (5 - 1) / (10 - 0) = 0{,}4$ V/bar ; $b = 1$ V.
+2. **Pression.** $p = (3{,}2 - 1) / 0{,}4 = 5{,}5$ bar.
+3. **Défaut.** 0,6 V est sous 1 V, qui correspond à 0 bar : aucune pression ne donne cette tension, il y a un défaut de câblage ou de capteur.
+4. **6 bar.** $U = 0{,}4 \times 6 + 1 = 3{,}4$ V.
+
+::: demonstration
+
+**Données.** Points (0 bar ; 1 V) et (10 bar ; 5 V) ; réponse affine ; lectures 3,2 V et 0,6 V.
+
+**On cherche.** La droite d'étalonnage, la pression lue et le sens d'une tension trop basse.
+
+**Raisonnement.** Démonstration directe : deux points déterminent une droite ; on calcule la pente, on lit l'ordonnée à l'origine, puis on inverse la relation.
+
+**Étape 1, pente et décalage.**
+
+$$a = \frac{5 - 1}{10 - 0} = 0{,}4 \text{ V/bar}$$
+
+À 0 bar, $U = b = 1$ V. La droite s'écrit $U = 0{,}4 \times p + 1$.
+
+**Étape 2, lecture.** On isole $p$ : $p = (U - b) / a$.
+
+$$p = \frac{3{,}2 - 1}{0{,}4} = \frac{2{,}2}{0{,}4} = 5{,}5 \text{ bar}$$
+
+**Étape 3, tension anormale.** $p = (0{,}6 - 1) / 0{,}4 = -1$ bar : une pression relative de −1 bar serait le vide parfait, impossible dans un réseau d'air. La lecture signale un défaut.
+
+**Étape 4, 6 bar.** $U = 0{,}4 \times 6 + 1 = 3{,}4$ V.
+
+**Conclusion.** La droite $U = 0{,}4 \, p + 1$ donne 5,5 bar pour 3,2 V ; toute tension sous 1 V doit déclencher une alarme.
+
+:::
+
+```python run
+U_AT_0_BAR = 1.0
+U_AT_10_BAR = 5.0
+READINGS_V = (3.2, 0.6)
+SERVICE_BAR = 6
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+slope = (U_AT_10_BAR - U_AT_0_BAR) / 10
+offset = U_AT_0_BAR
+print(f"sensibilité : {fr(slope, 1)} V/bar ; décalage : {fr(offset, 0)} V")
+for voltage in READINGS_V:
+    pressure = (voltage - offset) / slope
+    status = "mesure valide" if voltage >= offset else "défaut : tension sous le zéro du capteur"
+    print(f"{fr(voltage, 1)} V → {fr(pressure, 1)} bar ({status})")
+print(f"tension à {SERVICE_BAR} bar : {fr(slope * SERVICE_BAR + offset, 1)} V")
+```
+
+![Exercice 4 : droite d'étalonnage affine U = 0,4 × p + 1 d'un capteur de pression, de 0 à 10 bar ; 3,2 V correspondent à 5,5 bar ; 6 bar donnent 3,4 V ; sous 1 V, zone de défaut](img/cap-pression.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** Elle ne part pas de l'origine : elle coupe l'axe des tensions à 1 V.
+- **La bande rouge.** Sous 1 V, aucune pression ne correspond : c'est la zone de défaut.
+- **Interprétation.** Le zéro décalé permet de distinguer « pression nulle » (1 V) et « fil coupé » (0 V).
+
+## Exercice 5 — Combien de bits pour une résolution de 1 N ?
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un capteur de force mesure de 0 à 2 000 N et délivre de 0 à 4 V, proportionnellement à la force. Sa tension est numérisée par un convertisseur dont l'étendue va de 0 à 5 V. On veut distinguer deux forces qui diffèrent de 1 N.
+
+1. Calculer la sensibilité du capteur.
+2. Exprimer la résolution en force $q_F$ en fonction du nombre de bits $n$.
+3. Calculer $q_F$ pour 10 bits. Est-ce suffisant ?
+4. Quel est le plus petit nombre de bits qui convient ? Calculer la résolution obtenue.
+
+**Solution**
+
+1. **Sensibilité.** $a = 4 / 2\,000 = 0{,}002$ V/N, soit 2 mV/N.
+2. **Expression.** $q = 5 / 2^n$ en volts, donc $q_F = q / a = 2\,500 / 2^n$ en newtons.
+3. **10 bits.** $q_F = 2\,500 / 1\,024 \approx 2{,}44$ N : plus que 1 N, insuffisant.
+4. **Choix.** Il faut $2^n \geq 2\,500$ : $2^{11} = 2\,048$ ne suffit pas, $2^{12} = 4\,096$ convient ; $q_F \approx 0{,}61$ N.
+
+::: demonstration
+
+**Données.** Capteur : 0 à 2 000 N pour 0 à 4 V ; convertisseur : étendue 5 V sur $n$ bits ; résolution voulue : 1 N au plus.
+
+**On cherche.** Le plus petit nombre de bits $n$ tel que $q_F \leq 1$ N.
+
+**Raisonnement.** Démonstration directe : on calcule la marche du convertisseur en volts, on la traduit en newtons avec la sensibilité, puis on teste les puissances de 2.
+
+**Étape 1, sensibilité.**
+
+$$a = \frac{4 - 0}{2\,000 - 0} = 0{,}002 \text{ V/N}$$
+
+**Étape 2, résolution en force.** Le convertisseur découpe 5 V en $2^n$ marches de $q = 5 / 2^n$ volts. Une marche correspond à une force :
+
+$$q_F = \frac{q}{a} = \frac{5}{0{,}002 \times 2^n} = \frac{2\,500}{2^n} \text{ N}$$
+
+**Étape 3, 10 bits.** $2^{10} = 1\,024$, donc $q_F = 2\,500 / 1\,024 \approx 2{,}44$ N.
+
+**Étape 4, condition.** $q_F \leq 1$ équivaut à $2^n \geq 2\,500$. On essaie : $2^{11} = 2\,048 < 2\,500$ et $2^{12} = 4\,096 \geq 2\,500$. Avec 12 bits, $q_F = 2\,500 / 4\,096 \approx 0{,}61$ N.
+
+**Conclusion.** Il faut un convertisseur de 12 bits au moins ; il distingue alors des écarts d'environ 0,61 N.
+
+:::
+
+```python run
+FORCE_RANGE_N = 2000
+SENSOR_MAX_V = 4
+CONVERTER_RANGE_V = 5
+WANTED_RESOLUTION_N = 1
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+sensitivity = SENSOR_MAX_V / FORCE_RANGE_N
+print(f"sensibilité : {fr(sensitivity * 1000, 0)} mV/N")
+for bits in range(8, 15):
+    step_n = CONVERTER_RANGE_V / 2 ** bits / sensitivity
+    mark = "← convient" if step_n <= WANTED_RESOLUTION_N else ""
+    print(f"{bits} bits : {2 ** bits} marches, q_F = {fr(step_n)} N {mark}")
+```
+
+![Exercice 5 : résolution en force du capteur de 0 à 2000 N selon le nombre de bits du convertisseur ; 9,77 N à 8 bits, 2,44 N à 10 bits, 1,22 N à 11 bits, 0,61 N à 12 bits ; objectif 1 N](img/cap-bits-force.svg)
+
+**Sur le graphe.**
+
+- **Les barres.** Chaque bit de plus divise la résolution par 2.
+- **La ligne rouge.** L'objectif de 1 N n'est atteint qu'à partir de 12 bits.
+- **Interprétation.** Le capteur n'utilise que 4 V sur les 5 V du convertisseur : une partie des marches est perdue, ce qui coûte un peu de résolution.
+
+## Exercice 6 — Choisir le capteur d'un four
+
+**Difficulté : 4/5**
 
 Un four de trempe doit être régulé à 850 °C, à ± 5 °C près. Le régulateur compare la mesure du capteur à la consigne et commande les résistances chauffantes. Deux capteurs sont proposés :
 
@@ -515,6 +725,93 @@ for name, accuracy in SENSOR_ACCURACIES.items():
 - **Le segment bleu.** Le capteur B reste dans la bande.
 - **Interprétation.** Pour régler une machine, c'est la précision du capteur qui compte, pas le nombre de décimales affichées : la régulation ne peut pas être meilleure que sa mesure.
 
+## Exercice 7 — Déclarer une cote conforme (exercice pivot : la mesure doit être meilleure que la tolérance)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une bague doit mesurer 12,00 mm à ± 0,02 mm près. Le service qualité ne déclare une pièce conforme que si l'intervalle $[\bar{x} - 2u \,; \bar{x} + 2u]$ tient entièrement dans la tolérance, où $u = s / \sqrt{N}$ est l'incertitude-type sur la moyenne de $N$ mesures. On mesure la même bague 5 fois avec deux instruments.
+
+- Comparateur numérique A, résolution 0,01 mm, lectures en mm : 12,02 ; 12,01 ; 12,02 ; 12,02 ; 12,01.
+- Capteur inductif B, réglé à 0 mV pour 12,000 mm, sensibilité 400 mV/mm, lectures en mV : 6,4 ; 5,6 ; 6,8 ; 6,4 ; 6,0.
+
+![Exercice 7 : bague de 12,00 ± 0,02 mm contrôlée par un comparateur numérique A (résolution 0,01 mm) et par un capteur inductif B (400 mV/mm, 0 mV à 12,000 mm)](img/cap-bague.svg)
+
+**Rappel.** [La moyenne et l'écart type](../../mathematiques/fil-4-statistiques/statistiques-descriptives.md) résument une série : l'écart type mesure la dispersion des valeurs autour de la moyenne.
+
+**Rappel.** [Une fonction affine](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) $U = a \, (x - x_0)$ s'inverse en $x = x_0 + U / a$.
+
+1. Calculer la moyenne et l'écart type expérimental des mesures de A, puis l'intervalle $\bar{x} \pm 2u$. Peut-on déclarer la bague conforme ?
+2. Convertir les lectures de B en millimètres.
+3. Même question qu'en 1 avec les mesures de B.
+4. Quel instrument faut-il employer pour ce contrôle ?
+
+**Solution**
+
+1. **Comparateur A.** $\bar{x} = 12{,}016$ mm, $s \approx 0{,}0055$ mm, $u \approx 0{,}0024$ mm : intervalle de 12,0111 à 12,0209 mm. Il dépasse 12,02 mm : on ne peut pas déclarer la bague conforme.
+2. **Conversion.** $x = 12 + U / 400$ : 12,0160 ; 12,0140 ; 12,0170 ; 12,0160 ; 12,0150 mm.
+3. **Capteur B.** $\bar{x} = 12{,}0156$ mm, $s \approx 0{,}0011$ mm, $u \approx 0{,}0005$ mm : intervalle de 12,0146 à 12,0166 mm, dans la tolérance : bague conforme.
+4. **Choix.** Le comparateur A, trop grossier pour une tolérance de ± 0,02 mm, laisse un doute ; le capteur B tranche.
+
+**Décision : contrôler la bague avec le capteur inductif B ; avec le comparateur A, une pièce bonne serait mise en doute.**
+
+::: demonstration
+
+**Données.** Tolérance : 11,98 à 12,02 mm ; $N = 5$ mesures par instrument ; lectures de A en mm ; lectures de B en mV, avec $U = 400 \, (x - 12)$.
+
+**On cherche.** Pour chaque instrument, l'intervalle $\bar{x} \pm 2u$ et la décision de conformité.
+
+**Raisonnement.** Démonstration directe : on calcule la moyenne et l'écart type de chaque série, on en déduit $u = s / \sqrt{N}$, puis on compare l'intervalle à la tolérance.
+
+**Étape 1, comparateur A.** Somme : 60,08 mm, donc $\bar{x} = 60{,}08 / 5 = 12{,}016$ mm. Écarts à la moyenne : +0,004 (trois fois) et −0,006 (deux fois). Écart type expérimental, avec $N - 1 = 4$ :
+
+$$s = \sqrt{\frac{3 \times 0{,}004^2 + 2 \times 0{,}006^2}{4}} = \sqrt{0{,}00003} \approx 0{,}0055 \text{ mm}$$
+
+$u = 0{,}0055 / \sqrt{5} \approx 0{,}00245$ mm et $2u \approx 0{,}0049$ mm. L'intervalle va de 12,0111 à 12,0209 mm : sa borne haute dépasse 12,02 mm.
+
+**Étape 2, conversion de B.** On inverse la droite : $x = 12 + U / 400$, avec $U$ en mV. Par exemple, $6{,}4$ mV donnent $12 + 0{,}016 = 12{,}016$ mm.
+
+**Étape 3, capteur B.** $\bar{x} = 60{,}078 / 5 = 12{,}0156$ mm. La calculatrice donne $s \approx 0{,}00114$ mm, donc $u \approx 0{,}00051$ mm et $2u \approx 0{,}0010$ mm. L'intervalle va de 12,0146 à 12,0166 mm : il tient entre 11,98 et 12,02 mm.
+
+**Conclusion.** Les deux moyennes sont proches, mais seul l'instrument B est assez fidèle pour conclure : la bague est conforme.
+
+:::
+
+```python run
+from math import sqrt
+from statistics import mean, stdev
+
+NOMINAL_MM = 12.0
+TOLERANCE_MM = 0.02
+COVERAGE = 2
+GAUGE_A_MM = (12.02, 12.01, 12.02, 12.02, 12.01)
+PROBE_B_MV = (6.4, 5.6, 6.8, 6.4, 6.0)
+PROBE_SENSITIVITY_MV_PER_MM = 400
+
+
+def fr(value, digits=4):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+probe_b_mm = [NOMINAL_MM + reading / PROBE_SENSITIVITY_MV_PER_MM for reading in PROBE_B_MV]
+print("B en mm : " + " ; ".join(fr(x) for x in probe_b_mm))
+low_limit, high_limit = NOMINAL_MM - TOLERANCE_MM, NOMINAL_MM + TOLERANCE_MM
+for name, values in (("A", GAUGE_A_MM), ("B", probe_b_mm)):
+    average = mean(values)
+    spread = stdev(values)
+    expanded = COVERAGE * spread / sqrt(len(values))
+    low, high = average - expanded, average + expanded
+    verdict = "conforme" if low_limit <= low and high <= high_limit else "doute : on ne peut pas conclure"
+    print(f"{name} : moyenne {fr(average)} mm ; s = {fr(spread)} mm ; intervalle [{fr(low)} ; {fr(high)}] → {verdict}")
+```
+
+![Exercice 7 : tolérance de 11,98 à 12,02 mm ; intervalle de A de 12,0111 à 12,0209 mm, qui dépasse 12,02 mm ; intervalle de B de 12,0146 à 12,0166 mm, dans la tolérance](img/cap-bague-graphe.svg)
+
+**Sur le graphe.**
+
+- **La bande verte.** C'est la tolérance, de 11,98 à 12,02 mm.
+- **Le segment orange.** L'intervalle de A, large, déborde au-dessus de 12,02 mm.
+- **Interprétation.** Le segment bleu de B, étroit, tient dans la bande : un instrument plus fidèle réduit le doute et permet de conclure.
+
 # Ce qu'il faut retenir
 
 - Une chaîne de mesure traduit une grandeur physique en nombre : capteur, conditionneur, convertisseur, automate. Chaque étage ajoute une erreur.
@@ -530,12 +827,15 @@ for name, accuracy in SENSOR_ACCURACIES.items():
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Trouver la sensibilité | $a = \Delta U / \Delta x$ | Les formules |
-| Lire une grandeur | $x = (U - b) / a$ | Exemple travaillé |
-| Calculer une résolution | étendue / $2^n$ | Exercice 1 |
-| Résumer une série de mesures | moyenne et $u = s / \sqrt{N}$ | Exercice 2 |
-| Vérifier une conformité | moyenne dans l'intervalle de tolérance | Exercice 2 |
-| Choisir un capteur | intervalle de précision dans la tolérance | Exercice 3 |
+| Trouver la sensibilité | $a = \Delta U / \Delta x$ | Les formules, exercice 1 |
+| Lire une grandeur | $x = (U - b) / a$ | Exemple travaillé, exercice 4 |
+| Repérer un défaut de câblage | tension sous le zéro décalé du capteur | Exercice 4 |
+| Calculer une résolution | étendue / $2^n$ | Exercice 2 |
+| Choisir un nombre de bits | $q / a$ sous la résolution voulue | Exercice 5 |
+| Résumer une série de mesures | moyenne et $u = s / \sqrt{N}$ | Exercices 3 et 7 |
+| Vérifier une conformité | moyenne dans l'intervalle de tolérance | Exercice 3 |
+| Déclarer conforme sans doute | $\bar{x} \pm 2u$ dans la tolérance | Exercice 7 |
+| Choisir un capteur | intervalle de précision dans la tolérance | Exercice 6 |
 
 # Ressources et liens
 
