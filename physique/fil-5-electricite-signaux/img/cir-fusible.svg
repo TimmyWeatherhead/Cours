@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : alimentation de 24 V, fusible de 1 A dans la branche principale ; trois branches en dérivation sous 24 V : voyant 0,05 A, capteur 0,2 A, électrovanne 0,5 A ; 0,75 A dans le fusible</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : trois branches derrière un fusible</text>
+<line x1="140.0" y1="200.0" x2="140.0" y2="90.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="140.0" y1="90.0" x2="720.0" y2="90.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="720.0" y1="330.0" x2="140.0" y2="330.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="140.0" y1="330.0" x2="140.0" y2="220.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="118.0" y1="205.0" x2="162.0" y2="205.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="128.0" y1="215.0" x2="152.0" y2="215.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="215.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">24 V</text>
+<rect x="220.0" y="81.0" width="56.0" height="18.0" fill="#dc2626" fill-opacity="0.25" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="248.0" y="72.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">fusible 1 A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="248.0" y="122.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">0,75 A</text>
+<line x1="400.0" y1="90.0" x2="400.0" y2="330.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="400.0" cy="90.0" r="4" fill="#1f2937"/>
+<circle cx="400.0" cy="330.0" r="4" fill="#1f2937"/>
+<rect x="382.0" y="192.0" width="36.0" height="36.0" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="424.0" y="196.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">voyant</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="424.0" y="218.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">0,05 A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="424.0" y="240.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">24 V</text>
+<line x1="560.0" y1="90.0" x2="560.0" y2="330.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="560.0" cy="90.0" r="4" fill="#1f2937"/>
+<circle cx="560.0" cy="330.0" r="4" fill="#1f2937"/>
+<rect x="542.0" y="192.0" width="36.0" height="36.0" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="584.0" y="196.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">capteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="584.0" y="218.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">0,2 A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="584.0" y="240.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">24 V</text>
+<line x1="720.0" y1="90.0" x2="720.0" y2="330.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="720.0" cy="90.0" r="4" fill="#1f2937"/>
+<circle cx="720.0" cy="330.0" r="4" fill="#1f2937"/>
+<rect x="702.0" y="192.0" width="36.0" height="36.0" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="744.0" y="196.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">électrovanne</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="744.0" y="218.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">0,5 A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="744.0" y="240.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">24 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="375.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">0,05 + 0,2 + 0,5 = 0,75 A dans la branche principale</text>
+</svg>

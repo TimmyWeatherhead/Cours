@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : circuit mixte sous 24 V ; L1 dans la branche principale, 9 V et 0,6 A ; L2 et L3 en dérivation, 15 V chacune ; 0,25 A dans L2 et 0,35 A dans L3</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : L1 en série avec deux branches</text>
+<line x1="160.0" y1="200.0" x2="160.0" y2="100.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="160.0" y1="100.0" x2="560.0" y2="100.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="560.0" y1="320.0" x2="160.0" y2="320.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="160.0" y1="320.0" x2="160.0" y2="220.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="138.0" y1="205.0" x2="182.0" y2="205.0" stroke="#1f2937" stroke-width="3"/>
+<line x1="148.0" y1="215.0" x2="172.0" y2="215.0" stroke="#1f2937" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="215.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">24 V</text>
+<circle cx="320.0" cy="100.0" r="16.0" fill="white" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="308.8" y1="88.8" x2="331.2" y2="111.2" stroke="#ea580c" stroke-width="2"/>
+<line x1="308.8" y1="111.2" x2="331.2" y2="88.8" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="74.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">L1 : 9 V ; 0,6 A</text>
+<line x1="560.0" y1="100.0" x2="560.0" y2="320.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="560.0" cy="210.0" r="16.0" fill="white" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="548.8" y1="198.8" x2="571.2" y2="221.2" stroke="#2563eb" stroke-width="2"/>
+<line x1="548.8" y1="221.2" x2="571.2" y2="198.8" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="584.0" y="204.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">L2 : 15 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="584.0" y="226.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">0,25 A</text>
+<line x1="760.0" y1="100.0" x2="760.0" y2="320.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="760.0" cy="210.0" r="16.0" fill="white" stroke="#2563eb" stroke-width="2.5"/>
+<line x1="748.8" y1="198.8" x2="771.2" y2="221.2" stroke="#2563eb" stroke-width="2"/>
+<line x1="748.8" y1="221.2" x2="771.2" y2="198.8" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="784.0" y="204.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">L3 : 15 V</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="784.0" y="226.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">0,35 A</text>
+<line x1="560.0" y1="100.0" x2="760.0" y2="100.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="560.0" y1="320.0" x2="760.0" y2="320.0" stroke="#1f2937" stroke-width="2"/>
+<circle cx="560.0" cy="100.0" r="4" fill="#1f2937"/>
+<circle cx="560.0" cy="320.0" r="4" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="360.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">24 − 9 = 15 V pour le bloc ; 0,6 − 0,25 = 0,35 A dans L3</text>
+</svg>

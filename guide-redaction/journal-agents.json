@@ -58784,6 +58784,16 @@
         "fingerprint": "21a324048f22",
         "invariants": "77c87e2a9d7f",
         "drawings": "6966a96b02df"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-16",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 exercices de difficulté 1 à 5 relus",
+        "fingerprint": "c16c73dd34c4",
+        "invariants": "27987c54f03c",
+        "drawings": "1914fd5d7bd9"
       }
     ],
     "physique/fil-5-electricite-signaux/tension-courant-ohm.md": [
