@@ -18,7 +18,7 @@ resume: Le travail d'une force constante, W = F⃗ · AB⃗ = F × AB × cos θ,
 ::: niveau 3ème
 En 3e, on modélise une action mécanique par une **force**, qui a une direction, un sens et une valeur en newtons (N). On sait aussi que l'énergie, exprimée en joules (J), passe d'un objet à un autre et change de forme sans disparaître. Ce cours apprend à calculer **combien** d'énergie une force donne à un objet en le déplaçant. Quand un opérateur tire un chariot, quand un vérin pousse une pièce, quand le câble d'un pont roulant soulève une charge, la force déplace l'endroit où elle s'applique, et de l'énergie passe à l'objet. Cette énergie s'appelle le **travail** de la force ; elle s'exprime en joules. Le travail d'une force n'est pas au programme de 3e : il est défini en Première.
 
-Exemple du cours (exercice 2) : un opérateur monte une caisse de 40 kg de 1,5 m, à vitesse constante. Le poids de la caisse vaut $P = m \times g = 40 \times 9{,}81 = 392{,}4$ N ; pour la monter sans à-coup, l'opérateur exerce vers le haut une force de même valeur. Il donne à la caisse $392{,}4 \times 1{,}5 = 588{,}6$ J : c'est le travail de sa force.
+Exemple du cours (exercice 3) : un opérateur monte une caisse de 40 kg de 1,5 m, à vitesse constante. Le poids de la caisse vaut $P = m \times g = 40 \times 9{,}81 = 392{,}4$ N ; pour la monter sans à-coup, l'opérateur exerce vers le haut une force de même valeur. Il donne à la caisse $392{,}4 \times 1{,}5 = 588{,}6$ J : c'est le travail de sa force.
 
 Une force ne travaille que si l'objet se déplace : le poids d'une pièce posée sur une étagère ne travaille pas, car rien ne bouge. Et la force ne travaille pas toujours en entier : seule compte sa part **dans le sens du déplacement** (partie suivante).
 :::
@@ -26,7 +26,7 @@ Une force ne travaille que si l'objet se déplace : le poids d'une pièce posée
 ::: niveau Seconde
 En Seconde, une action mécanique est modélisée par une force, représentée par un vecteur, et l'on a vu avec le principe d'inertie comment les forces agissent sur le mouvement. L'énergie, en joules (J), est connue depuis le collège sous plusieurs formes. Ce cours de Première apprend à calculer **combien** d'énergie une force transfère. Quand un opérateur tire un chariot, quand un vérin pousse une pièce, quand le câble d'un pont roulant soulève une charge, la force déplace son point d'application et transfère de l'énergie au système. Cette énergie s'appelle le **travail** de la force ; elle s'exprime en joules. Le travail n'est pas au programme de Seconde : il est défini en Première, dans la partie consacrée aux aspects énergétiques des phénomènes mécaniques.
 
-Exemple du cours (exercice 2) : un opérateur monte une caisse de 40 kg de 1,5 m, à vitesse constante. D'après le principe d'inertie, sa force compense le poids $P = m \times g = 40 \times 9{,}81 = 392{,}4$ N : elle est verticale, vers le haut, de valeur 392,4 N. Elle transfère à la caisse $392{,}4 \times 1{,}5 = 588{,}6$ J.
+Exemple du cours (exercice 3) : un opérateur monte une caisse de 40 kg de 1,5 m, à vitesse constante. D'après le principe d'inertie, sa force compense le poids $P = m \times g = 40 \times 9{,}81 = 392{,}4$ N : elle est verticale, vers le haut, de valeur 392,4 N. Elle transfère à la caisse $392{,}4 \times 1{,}5 = 588{,}6$ J.
 
 Une force ne travaille que si son point d'application se déplace : le poids d'une pièce posée sur une étagère ne travaille pas, car rien ne bouge. Et la force ne travaille pas toujours entièrement : seule compte sa part **le long du déplacement**.
 :::
@@ -48,7 +48,7 @@ Si l'objet reste immobile, le travail de la force est nul.
 
 <!-- zone-niveau composante-utile : 3ème → Première -->
 ::: niveau 3ème
-Exemple du cours (exercice 1) : un opérateur tire un chariot sur un sol horizontal, sur 5,0 m, avec une sangle inclinée de 30° au-dessus de l'horizontale. Sa force vaut 150 N, mais elle tire à la fois **vers l'avant** et **vers le haut**. On peut la remplacer par deux forces qui, ensemble, ont le même effet :
+Exemple du cours (exercice 2) : un opérateur tire un chariot sur un sol horizontal, sur 5,0 m, avec une sangle inclinée de 30° au-dessus de l'horizontale. Sa force vaut 150 N, mais elle tire à la fois **vers l'avant** et **vers le haut**. On peut la remplacer par deux forces qui, ensemble, ont le même effet :
 
 - une force horizontale, dans le sens du déplacement, de valeur ≈ 129,9 N : elle fait avancer le chariot, elle travaille ;
 - une force verticale, de valeur 75 N : elle soulage le sol mais ne fait pas avancer le chariot, elle ne travaille pas.
@@ -62,7 +62,7 @@ Un opérateur tire un chariot avec une sangle inclinée d'un angle $\theta$ au-d
 - la composante **le long du déplacement**, horizontale : dans le triangle rectangle qu'elle forme avec $\vec{F}$, elle est le côté adjacent à l'angle $\theta$, de valeur $F \cos \theta$ ; elle fait avancer le chariot, elle travaille ;
 - la composante **perpendiculaire au déplacement**, verticale : côté opposé à $\theta$, de valeur $F \sin \theta$ ; elle soulage le sol mais ne fait pas avancer le chariot, elle ne travaille pas.
 
-Exemple du cours (exercice 1) : avec $F = 150$ N et $\theta = 30°$, la composante utile vaut $150 \times \cos 30° \approx 129{,}9$ N et la composante perpendiculaire $150 \times \sin 30° = 75$ N. Sur un déplacement de 5,0 m, le travail vaut la composante utile multipliée par la longueur : $129{,}9 \times 5{,}0 \approx 649{,}5$ J, contre 750 J pour une traction horizontale. Ce calcul, composante utile multipliée par la longueur, donne le [produit scalaire](../../mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md) du vecteur force par le vecteur déplacement $\overrightarrow{AB}$ : cet outil n'est pas au programme de Seconde, il est étudié en mathématiques en Première, en même temps que le travail en physique-chimie.
+Exemple du cours (exercice 2) : avec $F = 150$ N et $\theta = 30°$, la composante utile vaut $150 \times \cos 30° \approx 129{,}9$ N et la composante perpendiculaire $150 \times \sin 30° = 75$ N. Sur un déplacement de 5,0 m, le travail vaut la composante utile multipliée par la longueur : $129{,}9 \times 5{,}0 \approx 649{,}5$ J, contre 750 J pour une traction horizontale. Ce calcul, composante utile multipliée par la longueur, donne le [produit scalaire](../../mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md) du vecteur force par le vecteur déplacement $\overrightarrow{AB}$ : cet outil n'est pas au programme de Seconde, il est étudié en mathématiques en Première, en même temps que le travail en physique-chimie.
 :::
 
 ::: niveau Première
@@ -93,7 +93,7 @@ Le travail d'une force peut être positif, nul ou négatif. Tout dépend de l'an
 - si l'angle est **droit** (90°), la force tire sur le côté : elle ne donne ni ne retire d'énergie, son travail est **nul** ;
 - si l'angle est **obtus** (plus de 90°), la force freine le mouvement : elle retire de l'énergie à l'objet, son travail est **résistant**, négatif.
 
-Le vérin qui pousse une pièce a un travail moteur. La réaction d'un sol horizontal, perpendiculaire au déplacement, a un travail nul. Exemple du cours (exercice 3) : une pièce glisse sur 3,0 m le long d'une rampe, et un frottement de 20 N la freine ; le frottement retire à la pièce $20 \times 3{,}0 = 60$ J, son travail vaut −60 J. Cette énergie n'est pas perdue : elle est convertie en énergie thermique, la pièce et la rampe chauffent un peu. Les mots « moteur » et « résistant » ne sont pas au programme de 3e : ils sont employés en Première.
+Le vérin qui pousse une pièce a un travail moteur. La réaction d'un sol horizontal, perpendiculaire au déplacement, a un travail nul. Exemple du cours (exercice 6) : une pièce glisse sur 3,0 m le long d'une rampe, et un frottement de 20 N la freine ; le frottement retire à la pièce $20 \times 3{,}0 = 60$ J, son travail vaut −60 J. Cette énergie n'est pas perdue : elle est convertie en énergie thermique, la pièce et la rampe chauffent un peu. Les mots « moteur » et « résistant » ne sont pas au programme de 3e : ils sont employés en Première.
 :::
 
 ::: niveau Seconde
@@ -103,7 +103,7 @@ Le signe du travail dépend de l'angle $\theta$ entre la force et le déplacemen
 - si $\theta = 90°$, la force est perpendiculaire au déplacement, cette composante est nulle : le travail est **nul** ;
 - si $\theta > 90°$, cette composante est de sens opposé au déplacement, la force s'oppose au mouvement : le travail est **résistant**, négatif.
 
-Le vérin qui pousse une pièce a un travail moteur. La réaction normale d'un sol horizontal a un travail nul. Exemple du cours (exercice 3) : une pièce glisse sur une rampe, de $A$ à $B$, sur 3,0 m, freinée par un frottement de 20 N parallèle à la rampe et de sens opposé au mouvement ($\theta = 180°$) ; son travail vaut $-20 \times 3{,}0 = -60$ J : les frottements retirent de l'énergie au système. En Première, ce signe est donné directement par le produit scalaire.
+Le vérin qui pousse une pièce a un travail moteur. La réaction normale d'un sol horizontal a un travail nul. Exemple du cours (exercice 6) : une pièce glisse sur une rampe, de $A$ à $B$, sur 3,0 m, freinée par un frottement de 20 N parallèle à la rampe et de sens opposé au mouvement ($\theta = 180°$) ; son travail vaut $-20 \times 3{,}0 = -60$ J : les frottements retirent de l'énergie au système. En Première, ce signe est donné directement par le produit scalaire.
 :::
 
 ::: niveau Première
@@ -292,7 +292,70 @@ On a bien $\Delta E_{pp} = -(W_1 + W_2)$ ✓ : l'énergie que le câble a dû fo
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le chariot tiré par une sangle inclinée
+## Exercice 1 — Le travail d'un vérin pousseur
+
+**Difficulté : 1/5**
+
+**Énoncé.** Sur un convoyeur, un vérin pousse une pièce horizontalement sur 0,15 m, avec une force constante de 300 N dirigée dans le sens du déplacement. La pièce glisse sur une table horizontale.
+
+1. Calculer le travail de la force du vérin. Est-il moteur ou résistant ?
+2. Quel est le travail de la réaction normale de la table ? Justifier.
+
+**Solution**
+
+1. **Vérin.** La force et le déplacement ont le même sens : $\theta = 0°$ et $W = 300 \times 0{,}15 \times \cos 0° = 45$ J. Le travail est moteur.
+2. **Réaction normale.** Elle est verticale, perpendiculaire au déplacement horizontal : $\cos 90° = 0$, son travail est nul.
+
+::: demonstration
+
+**Données.** $F = 300$ N ; $AB = 0{,}15$ m ; force parallèle au déplacement et de même sens ; réaction normale verticale.
+
+**On cherche.** Le travail de chaque force.
+
+**Raisonnement.** Démonstration directe : on applique $W = F \times AB \times \cos \theta$, avec l'angle $\theta$ entre la force et le déplacement.
+
+**Étape 1, force du vérin.** $\theta = 0°$, donc $\cos \theta = 1$ :
+
+$$W(\vec{F}) = 300 \times 0{,}15 \times 1 = 45 \text{ J}$$
+
+Le travail est positif : il est moteur.
+
+**Étape 2, réaction normale.** $\theta = 90°$, donc $\cos \theta = 0$ :
+
+$$W(\vec{R}_N) = R_N \times 0{,}15 \times 0 = 0 \text{ J}$$
+
+**Conclusion.** Le vérin transfère 45 J à la pièce ; la réaction normale ne travaille pas.
+
+:::
+
+```python run
+from math import cos, radians
+
+PUSH_FORCE_N = 300
+STROKE_M = 0.15
+
+
+def work(force, distance, angle_deg):
+    """Travail d'une force constante : F × AB × cos θ, en J."""
+    return force * distance * cos(radians(angle_deg))
+
+
+cylinder_work = work(PUSH_FORCE_N, STROKE_M, 0)
+print(f"travail du vérin : {cylinder_work:.0f} J (moteur)")
+print(f"travail de la réaction normale : {abs(work(1, STROKE_M, 90)):.0f} J")
+```
+
+![Exercice 1 : vérin poussant une pièce horizontalement sur 0,15 m avec une force de 300 N parallèle au déplacement ; travail moteur de 45 J ; la réaction normale, verticale, a un travail nul](img/trv-verin.svg)
+
+**Sur le schéma.**
+
+- **Flèche bleue.** La force du vérin, 300 N, dans le sens du déplacement de 0,15 m.
+- **Flèche verte.** La réaction normale, verticale : elle ne travaille pas.
+- **Interprétation.** Seule la composante d'une force le long du déplacement transfère de l'énergie.
+
+## Exercice 2 — Le chariot tiré par une sangle inclinée
+
+**Difficulté : 2/5**
 
 Un opérateur tire un chariot sur un sol horizontal, sur une distance de 5,0 m, avec une force constante de 150 N inclinée de 30° au-dessus de l'horizontale.
 
@@ -376,7 +439,9 @@ print(f"écart : {W_horizontal - W:.1f} J ; composante verticale : {F * sin(radi
 - **Les points bleus.** 750 J à 0°, ≈ 649,5 J à 30°, 0 J à 90° : la traction verticale ne fait pas avancer le chariot.
 - **Interprétation.** La courbe descend lentement au début : une sangle un peu inclinée ne coûte presque rien. Au-delà de 45°, la perte devient forte.
 
-## Exercice 2 — La caisse montée sur une plate-forme
+## Exercice 3 — La caisse montée sur une plate-forme
+
+**Difficulté : 3/5**
 
 Un opérateur monte verticalement une caisse de 40 kg du sol jusqu'à une plate-forme située 1,5 m plus haut. La montée se fait à vitesse constante ; on néglige l'action de l'air : la caisse ne subit que son poids et la force de l'opérateur. L'axe $z$ est vertical, vers le haut, avec l'origine au sol.
 
@@ -450,7 +515,149 @@ print(f"variation de Epp : {dEpp:.1f} J")
 - **Flèche violette.** Le poids s'oppose à la montée : travail résistant, −588,6 J.
 - **Interprétation.** La somme des travaux est nulle, et la vitesse reste constante. Le cours suivant montre que ce n'est pas un hasard : c'est le [théorème de l'énergie cinétique](energie-cinetique-potentielle.md).
 
-## Exercice 3 — La rampe de chargement (exercice pivot : travail sur une pente)
+## Exercice 4 — Par l'escalier ou par le monte-charge
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une caisse de 30 kg est descendue d'une mezzanine, à 3 m au-dessus du sol, jusqu'au sol de l'atelier. Deux chemins sont possibles : l'escalier, qui fait des allers-retours sur 12 m de long, ou le monte-charge, qui descend verticalement. On prend l'origine des altitudes au sol, l'axe $z$ vers le haut, et $g = 9{,}81$ N/kg.
+
+1. Calculer l'énergie potentielle de pesanteur de la caisse sur la mezzanine, puis au sol.
+2. Calculer le travail du poids pour la descente par le monte-charge.
+3. Le travail du poids est-il différent par l'escalier ? Justifier.
+
+**Solution**
+
+1. **Énergies potentielles.** $E_{pp} = 30 \times 9{,}81 \times 3 = 882{,}9$ J sur la mezzanine, et 0 J au sol.
+2. **Monte-charge.** $W(\vec{P}) = m \, g \, (z_A - z_B) = 30 \times 9{,}81 \times (3 - 0) = 882{,}9$ J : le travail est moteur.
+3. **Escalier.** Le travail du poids ne dépend que des altitudes de départ et d'arrivée : il vaut encore 882,9 J, quelle que soit la longueur du chemin.
+
+::: demonstration
+
+**Données.** $m = 30$ kg ; $z_A = 3$ m ; $z_B = 0$ ; $g = 9{,}81$ N/kg.
+
+**On cherche.** Le travail du poids sur chacun des deux chemins.
+
+**Raisonnement.** Démonstration directe : on découpe un chemin quelconque en petits déplacements ; seule leur partie verticale fait travailler le poids, et ces parties s'ajoutent pour donner la différence d'altitude.
+
+**Étape 1, énergies potentielles.**
+
+$$E_{pp}(A) = m \, g \, z_A = 30 \times 9{,}81 \times 3 = 882{,}9 \text{ J} \qquad E_{pp}(B) = 0 \text{ J}$$
+
+**Étape 2, monte-charge.** Le déplacement est vertical, vers le bas, comme le poids : $\theta = 0°$ et :
+
+$$W(\vec{P}) = m \, g \times AB = 30 \times 9{,}81 \times 3 = 882{,}9 \text{ J}$$
+
+**Étape 3, escalier.** Sur chaque petit déplacement de composantes $(\Delta x \,;\, \Delta z)$, le travail du poids $(0 \,;\, -m \, g)$ vaut $-m \, g \, \Delta z$ : les parties horizontales ne comptent pas. La somme des $\Delta z$ sur tout le chemin vaut $z_B - z_A$, d'où :
+
+$$W(\vec{P}) = -m \, g \, (z_B - z_A) = m \, g \, (z_A - z_B) = 882{,}9 \text{ J}$$
+
+**Conclusion.** Par les deux chemins, le poids travaille de 882,9 J, ce qui est aussi la baisse d'énergie potentielle : le poids est une force conservative.
+
+:::
+
+```python run
+MASS_KG = 30
+GRAVITY = 9.81            # N/kg
+START_ALTITUDE_M = 3
+END_ALTITUDE_M = 0
+# escalier : paliers successifs (déplacement horizontal en m, variation d'altitude en m)
+STAIR_STEPS = [(3, -0.75), (-3, -0.75), (3, -0.75), (-3, -0.75)]
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+lift_work = MASS_KG * GRAVITY * (START_ALTITUDE_M - END_ALTITUDE_M)
+stair_work = sum(-MASS_KG * GRAVITY * dz for dx, dz in STAIR_STEPS)    # P · Δ = 0 × Δx − m g Δz
+print(f"Epp sur la mezzanine : {fr(MASS_KG * GRAVITY * START_ALTITUDE_M)} J")
+print(f"travail du poids, monte-charge : {fr(lift_work)} J")
+print(f"travail du poids, escalier : {fr(stair_work)} J")
+```
+
+![Exercice 4 : caisse de 30 kg descendue de 3 m, par le monte-charge (trajet vertical) ou par l'escalier (allers-retours de 12 m) ; le travail du poids vaut 882,9 J sur les deux chemins](img/trv-escalier.svg)
+
+**Sur le schéma.**
+
+- **Trajet violet.** Le monte-charge descend tout droit de 3 m.
+- **Trajet orange.** L'escalier fait quatre volées de 3 m de long, soit 12 m en plan, pour la même descente de 3 m.
+- **Interprétation.** Le poids ne « voit » que la différence d'altitude : 882,9 J dans les deux cas.
+
+## Exercice 5 — Un treuil qui tire un wagonnet sur une pente
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un treuil tire un wagonnet de 150 kg sur un rail incliné de 10° sur l'horizontale, sur 8 m vers le haut. Le câble exerce une force constante de 400 N, inclinée de 15° au-dessus de la direction du rail. Le long du rail, un frottement constant de 60 N s'oppose au mouvement ; $g = 9{,}81$ N/kg.
+
+1. Faire l'inventaire des forces et donner le signe du travail de chacune.
+2. Calculer le travail de chaque force sur les 8 m.
+3. Calculer la somme des travaux. Que peut-on dire de la vitesse du wagonnet ?
+
+**Solution**
+
+1. **Signes.** Câble : moteur ; poids : résistant, le wagonnet monte ; frottement : résistant ; réaction normale : nul.
+2. **Travaux.** $W(\vec{T}) = 400 \times 8 \times \cos 15° \approx 3091$ J ; $W(\vec{P}) = -150 \times 9{,}81 \times 8 \sin 10° \approx -2044$ J ; $W(\vec{f}) = -60 \times 8 = -480$ J ; $W(\vec{R}_N) = 0$.
+3. **Somme.** $3091 - 2044 - 480 \approx 567$ J : la somme est positive, le wagonnet gagne de l'énergie cinétique, il accélère.
+
+::: demonstration
+
+**Données.** $m = 150$ kg ; pente $\alpha = 10°$ ; $AB = 8$ m vers le haut ; $T = 400$ N à 15° du rail ; $f = 60$ N ; $g = 9{,}81$ N/kg.
+
+**On cherche.** Le travail de chaque force, puis leur somme.
+
+**Raisonnement.** Démonstration directe : pour chaque force, on repère l'angle entre la force et le déplacement, ou on utilise la différence d'altitude pour le poids, puis on additionne.
+
+**Étape 1, câble.** L'angle entre la force et le déplacement vaut 15° :
+
+$$W(\vec{T}) = T \times AB \times \cos 15° = 400 \times 8 \times 0{,}966 \approx 3091 \text{ J}$$
+
+**Étape 2, poids.** Le wagonnet monte de $8 \sin 10° \approx 1{,}389$ m ; avec $z_B - z_A = 1{,}389$ m :
+
+$$W(\vec{P}) = m \, g \, (z_A - z_B) \approx 150 \times 9{,}81 \times (-1{,}389) \approx -2044 \text{ J}$$
+
+**Étape 3, frottement et réaction.** Le frottement est opposé au déplacement, $\theta = 180°$ : $W(\vec{f}) = -60 \times 8 = -480$ J. La réaction normale est perpendiculaire au rail : $W(\vec{R}_N) = 0$.
+
+**Étape 4, somme.**
+
+$$\sum W \approx 3091 - 2044 - 480 + 0 \approx 567 \text{ J}$$
+
+**Conclusion.** La somme des travaux vaut 567 J, positive : le wagonnet accélère pendant la montée.
+
+:::
+
+```python run
+from math import cos, radians, sin
+
+MASS_KG = 150
+GRAVITY = 9.81            # N/kg
+SLOPE_DEG = 10
+DISTANCE_M = 8
+CABLE_FORCE_N = 400
+CABLE_ANGLE_DEG = 15      # angle entre le câble et le rail
+FRICTION_N = 60
+
+works = {
+    "câble": CABLE_FORCE_N * DISTANCE_M * cos(radians(CABLE_ANGLE_DEG)),
+    "poids": -MASS_KG * GRAVITY * DISTANCE_M * sin(radians(SLOPE_DEG)),
+    "frottement": -FRICTION_N * DISTANCE_M,
+    "réaction normale": 0,
+}
+for name, value in works.items():
+    print(f"{name} : {value:.0f} J")
+print(f"somme des travaux : {sum(works.values()):.0f} J")
+```
+
+![Exercice 5 : wagonnet de 150 kg tiré sur 8 m le long d'un rail incliné de 10° ; câble de 400 N à 15° du rail (≈ 3091 J), poids (≈ −2044 J), frottement de 60 N (−480 J), réaction normale (0 J) ; somme ≈ 567 J](img/trv-wagonnet.svg)
+
+**Sur le schéma.**
+
+- **Flèche bleue.** La force du câble, 400 N, un peu relevée par rapport au rail : seule sa composante le long du rail travaille.
+- **Flèches rouge et orange.** Le frottement et le poids freinent la montée.
+- **Interprétation.** Le câble fournit plus que ce que prennent le poids et le frottement : les 567 J restants font accélérer le wagonnet.
+
+## Exercice 6 — La rampe de chargement
+
+**Difficulté : 4/5**
 
 Une pièce de 12 kg glisse sur une rampe de chargement, de son sommet $A$ jusqu'à son pied $B$. La rampe est inclinée de 25° sur l'horizontale et mesure $AB = 3{,}0$ m. Le long de la rampe, une force de frottement constante de 20 N s'oppose au mouvement.
 
@@ -556,6 +763,108 @@ print(f"W(f) = {W_f:.1f} J ; somme : {W_produit + W_f:.1f} J")
 - **Flèche rouge.** Le frottement remonte la pente : travail résistant, −60 J.
 - **Interprétation.** Le travail du poids ne dépend que de la hauteur $h$ : une rampe plus longue et moins inclinée, de même hauteur, donnerait le même travail du poids, mais plus de frottement.
 
+## Exercice 7 — La trajectoire d'un robot de transfert (exercice pivot : économiser l'énergie)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un robot transfère une pièce de 4 kg d'un poste $A$ à un poste $C$, dans un plan vertical muni d'un repère $(O \,;\, x, z)$, en mètres, l'axe $z$ étant vertical vers le haut : $A(0{,}2 \,;\, 0{,}8)$ et $C(1{,}5 \,;\, 0{,}9)$. Le programme actuel passe par un point de dégagement $B(1{,}1 \,;\, 0{,}3)$. Une autre trajectoire va directement de $A$ à $C$. Les moteurs du robot fournissent le travail nécessaire pour monter la pièce ; quand elle descend, l'énergie libérée est perdue dans les freins. Le robot fait 2000 cycles par jour ; $g = 9{,}81$ N/kg.
+
+![Exercice 7 : trajectoires du robot dans le plan vertical ; A(0,2 ; 0,8), B(1,1 ; 0,3), C(1,5 ; 0,9) en mètres ; trajet actuel A → B → C, trajet direct A → C ; poids de la pièce 39,24 N vers le bas](img/trv-robot.svg)
+
+**Rappel.** [Les coordonnées d'un vecteur](../../mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md) $\overrightarrow{AB}$ sont $(x_B - x_A \,;\, z_B - z_A)$.
+
+**Rappel.** [Le produit scalaire en coordonnées](../../mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md) : si $\vec{u}(a \,;\, b)$ et $\vec{v}(c \,;\, d)$ dans un repère orthonormé, alors $\vec{u} \cdot \vec{v} = a \, c + b \, d$.
+
+1. Donner les coordonnées du poids $\vec{P}$ de la pièce et des vecteurs $\overrightarrow{AB}$, $\overrightarrow{BC}$ et $\overrightarrow{AC}$.
+2. Calculer, avec le produit scalaire, le travail du poids sur $AB$, sur $BC$ et sur $AC$. Vérifier avec $m \, g \, (z_{\text{départ}} - z_{\text{arrivée}})$.
+3. Quelle énergie les moteurs fournissent-ils pour lever la pièce à chaque cycle, sur chaque trajectoire ?
+4. Quelle énergie économise-t-on par jour avec la trajectoire directe ? Conclure.
+
+**Solution**
+
+1. **Coordonnées.** $\vec{P}(0 \,;\, -39{,}24)$ N ; $\overrightarrow{AB}(0{,}9 \,;\, -0{,}5)$, $\overrightarrow{BC}(0{,}4 \,;\, 0{,}6)$ et $\overrightarrow{AC}(1{,}3 \,;\, 0{,}1)$, en m.
+2. **Travaux.** $W_{AB} = 0 \times 0{,}9 + (-39{,}24) \times (-0{,}5) = 19{,}62$ J ; $W_{BC} = -39{,}24 \times 0{,}6 \approx -23{,}54$ J ; $W_{AC} = -39{,}24 \times 0{,}1 \approx -3{,}92$ J. La différence d'altitude donne les mêmes valeurs.
+3. **Énergie des moteurs.** Seules les montées coûtent : 23,54 J par cycle en passant par $B$, 3,92 J en trajet direct. Les 19,62 J libérés de $A$ à $B$ sont perdus dans les freins.
+4. **Économie.** $(23{,}54 - 3{,}92) \times 2000 \approx 39\,240$ J par jour, six fois moins d'énergie pour lever la pièce.
+
+**Décision : programmer la trajectoire directe A → C, si l'espace de travail le permet ; elle demande 3,92 J par cycle au lieu de 23,54 J, soit environ 39 240 J économisés par jour.**
+
+::: demonstration
+
+**Données.** $m = 4$ kg ; $g = 9{,}81$ N/kg ; $A(0{,}2 \,;\, 0{,}8)$, $B(1{,}1 \,;\, 0{,}3)$, $C(1{,}5 \,;\, 0{,}9)$ ; 2000 cycles par jour ; énergie des descentes perdue.
+
+**On cherche.** Le travail du poids sur chaque segment, puis l'énergie fournie par les moteurs sur chaque trajectoire.
+
+**Raisonnement.** Démonstration directe : le poids est une force constante, donc son travail sur un segment est le produit scalaire du poids et du vecteur déplacement ; on le calcule en coordonnées, puis on additionne ce que les moteurs doivent fournir sur les montées.
+
+**Étape 1, coordonnées.** $P = m \, g = 4 \times 9{,}81 = 39{,}24$ N, vertical vers le bas, donc $\vec{P}(0 \,;\, -39{,}24)$. Les déplacements :
+
+$$\overrightarrow{AB}(1{,}1 - 0{,}2 \,;\, 0{,}3 - 0{,}8) = (0{,}9 \,;\, -0{,}5) \qquad \overrightarrow{BC}(0{,}4 \,;\, 0{,}6) \qquad \overrightarrow{AC}(1{,}3 \,;\, 0{,}1)$$
+
+**Étape 2, travaux du poids.**
+
+$$W_{AB} = \vec{P} \cdot \overrightarrow{AB} = 0 \times 0{,}9 + (-39{,}24) \times (-0{,}5) = 19{,}62 \text{ J}$$
+
+$$W_{BC} = 0 \times 0{,}4 + (-39{,}24) \times 0{,}6 \approx -23{,}54 \text{ J} \qquad W_{AC} = (-39{,}24) \times 0{,}1 \approx -3{,}92 \text{ J}$$
+
+**Étape 3, contrôle par les altitudes.** De $A$ à $B$ : $m \, g \, (z_A - z_B) = 39{,}24 \times 0{,}5 = 19{,}62$ J ; de $B$ à $C$ : $39{,}24 \times (-0{,}6) \approx -23{,}54$ J. La somme, $-3{,}92$ J, égale $W_{AC}$ : le travail du poids ne dépend pas du chemin.
+
+**Étape 4, énergie des moteurs.** Sur une montée, les moteurs fournissent l'opposé du travail du poids ; sur une descente, rien n'est récupéré. Par $B$ : 23,54 J par cycle ; en direct : 3,92 J.
+
+**Étape 5, sur une journée.**
+
+$$(23{,}54 - 3{,}92) \times 2000 \approx 39\,240 \text{ J}$$
+
+**Conclusion.** Le trajet par $B$ coûte six fois plus d'énergie de levage, parce que les 19,62 J libérés en descendant vers $B$ sont perdus dans les freins.
+
+:::
+
+```python run
+MASS_KG = 4
+GRAVITY = 9.81            # N/kg
+CYCLES_PER_DAY = 2000
+A, B, C = (0.2, 0.8), (1.1, 0.3), (1.5, 0.9)    # coordonnées (x ; z), en m
+WEIGHT = (0.0, -MASS_KG * GRAVITY)               # poids (0 ; −m g), en N
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def vector(start, end):
+    return (end[0] - start[0], end[1] - start[1])
+
+
+def dot(u, v):
+    return u[0] * v[0] + u[1] * v[1]
+
+
+def lifting_energy(path):
+    """Énergie fournie par les moteurs : somme des −W(P) sur les segments où la pièce monte."""
+    total = 0.0
+    for start, end in zip(path, path[1:]):
+        weight_work = dot(WEIGHT, vector(start, end))
+        print(f"  travail du poids : {fr(weight_work)} J")
+        total += max(0.0, -weight_work)
+    return total
+
+
+via_b = lifting_energy([A, B, C])
+print(f"trajet A → B → C : {fr(via_b)} J par cycle")
+direct = lifting_energy([A, C])
+print(f"trajet direct A → C : {fr(direct)} J par cycle")
+daily_saving = (via_b - direct) * CYCLES_PER_DAY
+print(f"économie par jour : {daily_saving:,.0f} J".replace(",", " "))
+```
+
+![Exercice 7 : travail du poids et énergie de levage par cycle ; trajet A → B → C : 19,62 J puis −23,54 J, soit 23,54 J fournis par les moteurs ; trajet direct A → C : −3,92 J, soit 3,92 J fournis ; économie de 39 240 J par jour pour 2000 cycles](img/trv-robot-graphe.svg)
+
+**Sur le graphe.**
+
+- **Barres vertes.** Le travail du poids sur chaque segment : positif quand la pièce descend, négatif quand elle monte.
+- **Barres orange.** L'énergie de levage fournie par les moteurs : 23,54 J en passant par $B$, 3,92 J en direct.
+- **Interprétation.** Le travail du poids ne dépend que des altitudes, mais l'énergie consommée dépend du chemin dès que la descente n'est pas récupérée.
+
 # Ce qu'il faut retenir
 
 - Le travail d'une force est l'énergie qu'elle transfère le long d'un déplacement, en joules.
@@ -576,8 +885,12 @@ print(f"W(f) = {W_f:.1f} J ; somme : {W_produit + W_f:.1f} J")
 | Calculer le travail du poids | $W = m \, g \, (z_A - z_B)$, axe vers le haut | Les formules |
 | Calculer une énergie potentielle | $E_{pp} = m \, g \, z$ | Les formules |
 | Traiter un déplacement horizontal | le poids ne travaille pas | Exemple travaillé |
-| Travail d'un frottement constant | $W = -f \times AB$ | Exercice 3 |
-| Faire un bilan de travaux | somme des travaux de toutes les forces | Exercice 3 |
+| Travail d'une force parallèle au déplacement | $W = F \times AB$ | Exercice 1 |
+| Comparer deux chemins | le travail du poids ne dépend que de $z_A - z_B$ | Exercice 4 |
+| Travail d'une force inclinée sur une pente | angle entre la force et le rail | Exercice 5 |
+| Travail d'un frottement constant | $W = -f \times AB$ | Exercice 6 |
+| Faire un bilan de travaux | somme des travaux de toutes les forces | Exercice 6 |
+| Travail en coordonnées | $W = \vec{F} \cdot \overrightarrow{AB} = F_x \, \Delta x + F_z \, \Delta z$ | Exercice 7 |
 
 # Ressources et liens
 

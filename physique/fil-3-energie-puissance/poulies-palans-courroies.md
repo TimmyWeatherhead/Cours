@@ -283,7 +283,75 @@ $$F = \frac{3\,924}{0{,}96 + 0{,}9216 + 0{,}8847 + 0{,}8493} \approx \frac{3\,92
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Compter les brins
+## Exercice 1 — Un palan idéal à quatre brins
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un opérateur lève un moteur de 200 kg de 1,5 m avec un palan à 4 brins porteurs. On suppose le palan idéal : poulies sans frottement, corde sans masse ; $g = 9{,}81$ N/kg.
+
+1. Calculer l'effort que l'opérateur exerce sur la corde.
+2. Quelle longueur de corde doit-il tirer ?
+3. Vérifier que le travail de l'opérateur est égal au travail nécessaire pour lever la charge.
+
+**Solution**
+
+1. **Effort.** $P = 200 \times 9{,}81 = 1962$ N, partagé entre 4 brins : $F = 1962 / 4 = 490{,}5$ N.
+2. **Corde.** Chaque brin raccourcit de 1,5 m : $L = 4 \times 1{,}5 = 6$ m.
+3. **Travail.** $490{,}5 \times 6 = 2943$ J et $1962 \times 1{,}5 = 2943$ J : le palan divise l'effort, pas le travail.
+
+::: demonstration
+
+**Données.** $m = 200$ kg ; $h = 1{,}5$ m ; $n = 4$ brins ; palan idéal ; $g = 9{,}81$ N/kg.
+
+**On cherche.** L'effort $F$, la longueur tirée $L$, puis les deux travaux.
+
+**Raisonnement.** Démonstration directe : à l'équilibre, la moufle est tenue par 4 brins de même tension ; la longueur tirée vient de la géométrie, et on compare les deux travaux.
+
+**Étape 1, effort.** Sur la moufle, les 4 tensions $F$ équilibrent le poids :
+
+$$4 \, F = m \, g \qquad F = \frac{200 \times 9{,}81}{4} = 490{,}5 \text{ N}$$
+
+**Étape 2, longueur.** Quand la charge monte de $h$, chacun des 4 brins raccourcit de $h$ :
+
+$$L = n \, h = 4 \times 1{,}5 = 6 \text{ m}$$
+
+**Étape 3, travaux.**
+
+$$F \times L = 490{,}5 \times 6 = 2943 \text{ J} \qquad m \, g \, h = 1962 \times 1{,}5 = 2943 \text{ J}$$
+
+**Conclusion.** L'opérateur tire 490,5 N sur 6 m ; il fournit 2943 J, exactement le travail de levage.
+
+:::
+
+```python run
+LOAD_KG = 200
+GRAVITY = 9.81            # N/kg
+LIFT_M = 1.5
+ROPE_FALLS = 4            # brins porteurs
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+weight = LOAD_KG * GRAVITY
+pull = weight / ROPE_FALLS
+rope_length = ROPE_FALLS * LIFT_M
+print(f"effort : {fr(pull)} N ; corde tirée : {fr(rope_length)} m")
+print(f"travail de l'opérateur : {fr(pull * rope_length, 0)} J ; travail de levage : {fr(weight * LIFT_M, 0)} J")
+```
+
+![Exercice 1 : palan idéal à 4 brins portant un moteur de 200 kg (1962 N) ; chaque brin tire 490,5 N ; pour lever de 1,5 m, l'opérateur tire 6 m de corde ; 490,5 × 6 = 1962 × 1,5 = 2943 J](img/pou-quatre-brins.svg)
+
+**Sur le schéma.**
+
+- **Les quatre brins.** Ils portent chacun le quart du poids, 490,5 N.
+- **La corde tirée.** L'opérateur en tire 6 m pour une montée de 1,5 m.
+- **Interprétation.** Ce que l'on gagne en effort, on le perd en longueur : le travail reste 2943 J.
+
+## Exercice 2 — Compter les brins
+
+**Difficulté : 2/5**
 
 Un opérateur doit lever une caisse de 600 N de 0,5 m. Il dispose de quatre palans à 1, 2, 3 et 4 brins, dont les poulies ont un rendement de 0,96. La norme d'ergonomie de l'atelier limite l'effort de traction à 250 N.
 
@@ -346,7 +414,9 @@ for brins in range(1, 5):
 - **Les barres orange.** Le frottement des poulies ajoute d'environ 4 % à environ 11 % à l'effort.
 - **La ligne rouge.** Seuls les palans à 3 et 4 brins passent sous 250 N.
 
-## Exercice 2 — La courroie de la perceuse à colonne
+## Exercice 3 — La courroie de la perceuse à colonne
+
+**Difficulté : 3/5**
 
 Le moteur d'une perceuse à colonne fournit 1 500 W à 1 450 tr/min. Sa poulie de 80 mm entraîne, par une courroie plate, la poulie de broche de 200 mm ; l'entraxe vaut 400 mm. La courroie a un rendement de 0,96 et un coefficient d'adhérence $f = 0{,}3$.
 
@@ -426,7 +496,166 @@ print(f"theta = {theta:.3f} rad, T1 = {t2 + difference:.0f} N, T2 = {t2:.0f} N")
 - **L'arc vert.** La courroie n'enveloppe que ≈ 162,7° de la petite poulie : c'est elle qui glisserait la première.
 - **Interprétation.** Un entraxe plus grand ou un galet tendeur augmentent θ, donc le couple transmissible.
 
-## Exercice 3 — Le palan électrique de l'atelier (exercice pivot : choisir le moteur)
+## Exercice 4 — Une transmission par courroie qui double le couple
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un moteur de 3 kW tourne à 1450 tr/min. Sa poulie de 125 mm entraîne, par une courroie trapézoïdale de rendement 0,96, une poulie menée de 250 mm.
+
+1. Calculer la fréquence de rotation de la poulie menée.
+2. Calculer la vitesse linéaire de la courroie.
+3. Calculer le couple sur l'arbre moteur, puis sur l'arbre mené.
+
+**Solution**
+
+1. **Fréquence.** $N_2 = 1450 \times 125 / 250 = 725$ tr/min.
+2. **Courroie.** $v = \pi \, d_1 \, N_1 / 60 = \pi \times 0{,}125 \times 1450 / 60 \approx 9{,}49$ m/s.
+3. **Couples.** $C_1 = 3000 / \omega_1 \approx 19{,}8$ N·m ; $C_2 = 0{,}96 \times 3000 / \omega_2 \approx 37{,}9$ N·m : le couple double presque, la vitesse est divisée par 2.
+
+::: demonstration
+
+**Données.** $P_1 = 3$ kW ; $N_1 = 1450$ tr/min ; $d_1 = 125$ mm ; $d_2 = 250$ mm ; $\eta = 0{,}96$.
+
+**On cherche.** $N_2$, la vitesse de la courroie et les couples $C_1$ et $C_2$.
+
+**Raisonnement.** Démonstration directe : la courroie, sans glissement, impose la même vitesse linéaire aux deux poulies ; la puissance de sortie vaut celle d'entrée multipliée par le rendement, et $P = C \, \omega$ donne les couples.
+
+**Étape 1, rapport de transmission.** Même vitesse de courroie sur les deux poulies : $\pi \, d_1 \, N_1 = \pi \, d_2 \, N_2$, d'où :
+
+$$N_2 = N_1 \, \frac{d_1}{d_2} = 1450 \times \frac{125}{250} = 725 \text{ tr/min}$$
+
+**Étape 2, vitesse de la courroie.**
+
+$$v = \frac{\pi \, d_1 \, N_1}{60} = \frac{\pi \times 0{,}125 \times 1450}{60} \approx 9{,}49 \text{ m/s}$$
+
+**Étape 3, couple moteur.** $\omega_1 = 2 \pi \times 1450 / 60 \approx 151{,}8$ rad/s :
+
+$$C_1 = \frac{P_1}{\omega_1} \approx \frac{3000}{151{,}8} \approx 19{,}8 \text{ N·m}$$
+
+**Étape 4, couple mené.** $P_2 = 0{,}96 \times 3000 = 2880$ W et $\omega_2 = 2 \pi \times 725 / 60 \approx 75{,}9$ rad/s :
+
+$$C_2 = \frac{P_2}{\omega_2} \approx \frac{2880}{75{,}9} \approx 37{,}9 \text{ N·m}$$
+
+**Conclusion.** La poulie menée tourne à 725 tr/min avec 37,9 N·m, contre 19,8 N·m sur l'arbre moteur ; la courroie défile à 9,49 m/s.
+
+:::
+
+```python run
+from math import pi
+
+MOTOR_POWER_W = 3000
+MOTOR_RPM = 1450
+DRIVER_DIAMETER_M = 0.125
+DRIVEN_DIAMETER_M = 0.250
+BELT_EFFICIENCY = 0.96
+SECONDS_PER_MINUTE = 60
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def omega(rpm):
+    return 2 * pi * rpm / SECONDS_PER_MINUTE
+
+
+driven_rpm = MOTOR_RPM * DRIVER_DIAMETER_M / DRIVEN_DIAMETER_M
+belt_speed = pi * DRIVER_DIAMETER_M * MOTOR_RPM / SECONDS_PER_MINUTE
+motor_torque = MOTOR_POWER_W / omega(MOTOR_RPM)
+driven_torque = BELT_EFFICIENCY * MOTOR_POWER_W / omega(driven_rpm)
+print(f"poulie menée : {fr(driven_rpm, 0)} tr/min ; courroie : {fr(belt_speed, 2)} m/s")
+print(f"couple moteur : {fr(motor_torque)} N·m ; couple mené : {fr(driven_torque)} N·m")
+```
+
+![Exercice 4 : courroie entre une poulie motrice de 125 mm à 1450 tr/min (couple ≈ 19,8 N·m) et une poulie menée de 250 mm à 725 tr/min (couple ≈ 37,9 N·m) ; courroie à ≈ 9,49 m/s ; rendement 0,96](img/pou-reduction.svg)
+
+**Sur le schéma.**
+
+- **Petite poulie.** Elle tourne vite, 1450 tr/min, avec un petit couple, 19,8 N·m.
+- **Grande poulie.** Deux fois plus grande, elle tourne deux fois moins vite, avec presque deux fois plus de couple.
+- **Interprétation.** Sans le rendement de 0,96, le couple doublerait exactement ; les pertes de la courroie en prennent 4 %.
+
+## Exercice 5 — Le rendement d'un palan réel
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un palan à 4 brins lève une charge de 300 kg à 0,05 m/s. Chaque poulie a un rendement de 0,95 : la tension d'un brin vaut 0,95 fois celle du brin qui la précède, du côté de l'opérateur ; $g = 9{,}81$ N/kg.
+
+1. Le brin tiré a une tension $F$. Exprimer les tensions des 4 brins porteurs en fonction de $F$.
+2. En déduire l'effort $F$ et le comparer à l'effort du palan idéal.
+3. Calculer le rendement du palan, puis vérifier par un bilan de puissance.
+
+**Solution**
+
+1. **Tensions.** $0{,}95 \, F$, $0{,}95^2 \, F$, $0{,}95^3 \, F$ et $0{,}95^4 \, F$.
+2. **Effort.** Leur somme équilibre le poids : $F \times 3{,}524 = 2943$, d'où $F \approx 835$ N, contre 735,75 N pour le palan idéal.
+3. **Rendement.** $\eta = 3{,}524 / 4 \approx 0{,}881$. Puissance fournie : $835 \times 0{,}2 \approx 167$ W ; puissance utile : $2943 \times 0{,}05 \approx 147$ W ; $147 / 167 \approx 0{,}881$.
+
+::: demonstration
+
+**Données.** $m = 300$ kg ; $v = 0{,}05$ m/s ; $n = 4$ brins ; rendement par poulie $\eta_p = 0{,}95$ ; $g = 9{,}81$ N/kg.
+
+**On cherche.** L'effort $F$ et le rendement du palan.
+
+**Raisonnement.** Démonstration directe : on suit la tension de poulie en poulie, on écrit l'équilibre de la moufle, puis on compare puissance utile et puissance fournie.
+
+**Étape 1, tensions.** Chaque poulie multiplie la tension par 0,95 : les brins porteurs ont pour tensions $\eta_p \, F$, $\eta_p^2 \, F$, $\eta_p^3 \, F$ et $\eta_p^4 \, F$.
+
+**Étape 2, équilibre de la moufle.**
+
+$$F \, (\eta_p + \eta_p^2 + \eta_p^3 + \eta_p^4) = m \, g$$
+
+La somme vaut $0{,}95 + 0{,}9025 + 0{,}857 + 0{,}815 \approx 3{,}524$ :
+
+$$F \approx \frac{2943}{3{,}524} \approx 835 \text{ N}$$
+
+**Étape 3, rendement.** Le palan idéal demanderait $2943 / 4 = 735{,}75$ N. Le rendement est le rapport des deux efforts pour une même longueur tirée :
+
+$$\eta = \frac{735{,}75}{835} = \frac{3{,}524}{4} \approx 0{,}881$$
+
+**Étape 4, bilan de puissance.** La corde défile à $4 \times 0{,}05 = 0{,}2$ m/s :
+
+$$P_{\text{fournie}} = 835 \times 0{,}2 \approx 167 \text{ W} \qquad P_u = 2943 \times 0{,}05 \approx 147{,}2 \text{ W} \qquad \frac{147{,}2}{167} \approx 0{,}881$$
+
+**Conclusion.** Il faut tirer 835 N au lieu de 735,75 N ; le palan a un rendement de 0,881.
+
+:::
+
+```python run
+LOAD_KG = 300
+GRAVITY = 9.81            # N/kg
+LIFT_SPEED = 0.05         # m/s
+ROPE_FALLS = 4
+PULLEY_EFFICIENCY = 0.95
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+weight = LOAD_KG * GRAVITY
+factors = [PULLEY_EFFICIENCY ** k for k in range(1, ROPE_FALLS + 1)]
+pull = weight / sum(factors)
+ideal_pull = weight / ROPE_FALLS
+efficiency = sum(factors) / ROPE_FALLS
+print("tensions des brins : " + " ; ".join(f"{fr(k * pull, 0)} N" for k in factors))
+print(f"effort réel : {fr(pull)} N ; effort idéal : {fr(ideal_pull, 2)} N ; rendement : {fr(efficiency, 3)}")
+supplied = pull * ROPE_FALLS * LIFT_SPEED
+useful = weight * LIFT_SPEED
+print(f"puissance fournie : {fr(supplied)} W ; utile : {fr(useful)} W ; rapport : {fr(useful / supplied, 3)}")
+```
+
+![Exercice 5 : tensions des 4 brins porteurs d'un palan réel, rendement 0,95 par poulie, effort F ≈ 835 N ; brins à ≈ 793, 754, 716 et 680 N, dont la somme équilibre 2943 N ; palan idéal à 735,75 N par brin ; rendement ≈ 0,881](img/pou-palan-reel.svg)
+
+**Sur le graphe.**
+
+- **Barres bleues.** Les tensions des brins porteurs diminuent de 5 % d'une poulie à la suivante.
+- **Ligne grise.** Le palan idéal aurait 4 brins égaux à 735,75 N.
+- **Interprétation.** Plus on ajoute de brins, plus le dernier porte peu : au-delà d'un certain nombre, un brin de plus ne réduit presque plus l'effort.
+
+## Exercice 6 — Le palan électrique de l'atelier
+
+**Difficulté : 4/5**
 
 L'atelier installe un palan électrique pour lever des moules de 500 kg à 6 m/min. Un motoréducteur, de rendement 0,90, sort à 75 tr/min. Une courroie, de rendement 0,96, relie sa poulie de 100 mm à une poulie calée sur le tambour de Ø 160 mm. Le câble passe sur une poulie de renvoi, puis forme un palan à 2 brins ; chaque poulie a un rendement de 0,96. On prend $g = 9{,}81$ N/kg.
 
@@ -508,6 +737,98 @@ print(f"levage {60 * v_cable / 2:.2f} m/min, moteur {moteur:.0f} W, rendement {m
 - **La plus grosse perte.** Le réducteur perd ≈ 60 W, plus que la courroie et le palan réunis.
 - **Interprétation.** Le moteur de 0,55 kW serait surchargé d'environ 9 % ; celui de 0,75 kW fournit environ 25 % de plus que les ≈ 602 W nécessaires, une marge pour les démarrages.
 
+## Exercice 7 — La tension de pose d'une courroie plate (exercice pivot : éviter le patinage)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Une courroie plate relie une poulie motrice de diamètre 100 mm à une poulie menée de diamètre 300 mm. Elle doit transmettre un couple de 15 N·m sur la petite poulie. Le coefficient de frottement entre la courroie et les poulies vaut $f = 0{,}3$. Le bureau d'études hésite entre deux entraxes, 500 mm et 350 mm. À la limite du patinage, les tensions des brins tendu et mou vérifient $T_1 / T_2 = e^{f \theta}$, où $\theta$ est l'angle d'enroulement sur la petite poulie, en radians. On règle la courroie par sa tension de pose $T_0 = (T_1 + T_2) / 2$.
+
+![Exercice 7 : courroie plate ouverte entre une poulie de 100 mm et une poulie de 300 mm, entraxe e ; l'angle d'enroulement θ sur la petite poulie vaut π − 2β, avec sin β = (R₂ − R₁) / e ; brin tendu T₁ et brin mou T₂](img/pou-enroulement.svg)
+
+**Rappel.** [Dans un triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md), si l'on connaît le sinus d'un angle aigu, la touche $\sin^{-1}$ de la calculatrice donne cet angle.
+
+**Rappel.** [La fonction exponentielle](../../mathematiques/fil-1-linearite/exponentielle-logarithme.md) est strictement croissante : un angle d'enroulement plus petit donne un rapport $e^{f \theta}$ plus petit.
+
+1. Montrer que l'angle d'enroulement sur la petite poulie vaut $\theta = \pi - 2 \beta$, avec $\sin \beta = (R_2 - R_1) / e$. Le calculer pour les deux entraxes.
+2. Calculer la différence des tensions $T_1 - T_2$ imposée par le couple.
+3. Pour chaque entraxe, calculer $T_1$ et $T_2$ à la limite du patinage, puis la tension de pose minimale.
+4. Choisir l'entraxe et la tension de pose.
+
+**Solution**
+
+1. **Angle.** Pour 500 mm : $\sin \beta = 0{,}1 / 0{,}5 = 0{,}2$, $\beta \approx 0{,}201$ rad, $\theta \approx 2{,}739$ rad (≈ 156,9°). Pour 350 mm : $\beta \approx 0{,}290$ rad, $\theta \approx 2{,}562$ rad (≈ 146,8°).
+2. **Couple.** $C = (T_1 - T_2) \, R_1$, donc $T_1 - T_2 = 15 / 0{,}05 = 300$ N.
+3. **Tensions.** À 500 mm, $e^{0{,}3 \times 2{,}739} \approx 2{,}274$ : $T_2 \approx 300 / 1{,}274 \approx 235$ N, $T_1 \approx 535$ N, $T_0 \approx 385$ N. À 350 mm, $e^{f \theta} \approx 2{,}157$ : $T_2 \approx 259$ N, $T_1 \approx 559$ N, $T_0 \approx 409$ N.
+4. **Choix.** L'entraxe de 500 mm enroule mieux la courroie : il demande une tension de pose plus faible, donc moins d'effort sur les roulements.
+
+**Décision : retenir l'entraxe de 500 mm et régler la tension de pose à 385 N au moins ; à 350 mm, il faudrait 409 N, et des paliers plus chargés.**
+
+::: demonstration
+
+**Données.** $R_1 = 0{,}05$ m ; $R_2 = 0{,}15$ m ; $C = 15$ N·m sur la petite poulie ; $f = 0{,}3$ ; entraxes $e = 0{,}5$ m ou $0{,}35$ m ; à la limite, $T_1 = T_2 \, e^{f \theta}$.
+
+**On cherche.** L'angle d'enroulement, les tensions et la tension de pose minimale pour chaque entraxe.
+
+**Raisonnement.** Démonstration directe : un triangle rectangle donne l'inclinaison $\beta$ des brins ; on en déduit $\theta$, puis on résout le système formé par la relation du couple et la limite d'adhérence.
+
+**Étape 1, géométrie.** Le brin est tangent aux deux poulies. En le translatant de $R_1$ vers le centre de la grande poulie, on forme un triangle rectangle d'hypoténuse $e$ et de côté opposé $R_2 - R_1$ : $\sin \beta = (R_2 - R_1) / e$. Chaque brin est incliné de $\beta$ : la petite poulie perd $2 \beta$ d'enroulement par rapport à un demi-tour, d'où $\theta = \pi - 2 \beta$.
+
+$$\beta = \sin^{-1}(0{,}2) \approx 0{,}2014 \text{ rad} \qquad \theta \approx \pi - 0{,}4027 \approx 2{,}739 \text{ rad}$$
+
+Pour $e = 0{,}35$ m : $\beta = \sin^{-1}(0{,}1 / 0{,}35) \approx 0{,}2898$ rad et $\theta \approx 2{,}562$ rad.
+
+**Étape 2, couple.** Le couple transmis vient de la différence des tensions :
+
+$$T_1 - T_2 = \frac{C}{R_1} = \frac{15}{0{,}05} = 300 \text{ N}$$
+
+**Étape 3, limite d'adhérence.** On remplace $T_1$ par $T_2 \, e^{f \theta}$ dans l'étape 2, puis on factorise $T_2$ :
+
+$$T_2 \, (e^{f \theta} - 1) = 300 \qquad T_2 = \frac{300}{e^{f \theta} - 1}$$
+
+À 500 mm, $e^{0{,}3 \times 2{,}739} \approx 2{,}274$ :
+
+$$T_2 \approx \frac{300}{1{,}274} \approx 235{,}4 \text{ N} \qquad T_1 \approx 535{,}4 \text{ N} \qquad T_0 \approx \frac{535{,}4 + 235{,}4}{2} \approx 385{,}4 \text{ N}$$
+
+**Étape 4, entraxe de 350 mm.** $e^{0{,}3 \times 2{,}562} \approx 2{,}157$, d'où $T_2 \approx 259{,}3$ N, $T_1 \approx 559{,}3$ N et $T_0 \approx 409{,}3$ N.
+
+**Conclusion.** Un entraxe plus grand augmente l'enroulement et le rapport $e^{f \theta}$ : la tension de pose minimale passe de 409 N à 385 N.
+
+:::
+
+```python run
+from math import asin, degrees, exp, pi
+
+SMALL_RADIUS_M = 0.05
+LARGE_RADIUS_M = 0.15
+TORQUE_NM = 15
+FRICTION = 0.3
+CENTRE_DISTANCES_M = (0.50, 0.35)
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+tension_difference = TORQUE_NM / SMALL_RADIUS_M
+print(f"T1 − T2 = {fr(tension_difference, 0)} N")
+for centre_distance in CENTRE_DISTANCES_M:
+    beta = asin((LARGE_RADIUS_M - SMALL_RADIUS_M) / centre_distance)
+    wrap = pi - 2 * beta
+    ratio = exp(FRICTION * wrap)
+    slack = tension_difference / (ratio - 1)
+    tight = slack + tension_difference
+    print(f"entraxe {fr(centre_distance * 1000, 0)} mm : θ = {fr(wrap, 3)} rad ({fr(degrees(wrap))}°), "
+          f"e^(fθ) = {fr(ratio, 3)}, T1 = {fr(tight)} N, T2 = {fr(slack)} N, T0 = {fr((tight + slack) / 2)} N")
+```
+
+![Exercice 7 : tension de pose minimale en fonction de l'entraxe, de 250 à 800 mm, pour transmettre 15 N·m avec f = 0,3 ; ≈ 409 N à 350 mm et ≈ 385 N à 500 mm ; la tension baisse quand l'entraxe augmente, car l'angle d'enroulement grandit](img/pou-enroulement-graphe.svg)
+
+**Sur le graphe.**
+
+- **La courbe bleue.** La tension de pose minimale diminue quand l'entraxe augmente, de plus en plus lentement.
+- **Les deux points.** 409 N à 350 mm, 385 N à 500 mm.
+- **Interprétation.** Au-delà de 500 mm, le gain devient faible, alors que la machine s'allonge : 500 mm est un bon compromis.
+
 # Ce qu'il faut retenir
 
 - Un palan idéal divise l'effort par le nombre de brins et multiplie la corde tirée d'autant.
@@ -527,12 +848,16 @@ print(f"levage {60 * v_cable / 2:.2f} m/min, moteur {moteur:.0f} W, rendement {m
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Choisir un nombre de brins | $F = P / (\eta + \cdots + \eta^n)$ sous la limite d'effort | Exercice 1 |
+| Effort et corde d'un palan idéal | $F = P / n$, $L = n \, h$ | Exercice 1 |
+| Choisir un nombre de brins | $F = P / (\eta + \cdots + \eta^n)$ sous la limite d'effort | Exercice 2 |
 | Calculer la corde à tirer | $L = n \, h$ | Les formules |
-| Trouver une vitesse de broche | $N_2 = N_1 \, d_1 / d_2$ | Exercice 2 |
-| Vérifier qu'une courroie ne patine pas | $T_1 / T_2 \le e^{f \theta}$ | Exercice 2 |
-| Choisir un diamètre de poulie | $d_2 = d_1 \, N_1 / N_2$, puis diamètre normalisé | Exercice 3 |
-| Choisir le moteur d'un palan | $P_{\text{moteur}} = F \, v_{\text{câble}} / (\eta_c \, \eta_r)$ | Exercice 3 |
+| Trouver une vitesse de broche | $N_2 = N_1 \, d_1 / d_2$ | Exercice 3 |
+| Vérifier qu'une courroie ne patine pas | $T_1 / T_2 \le e^{f \theta}$ | Exercice 3 |
+| Couple après une courroie | $C_2 = \eta \, P_1 / \omega_2$ | Exercice 4 |
+| Rendement d'un palan réel | $(\eta + \eta^2 + \cdots + \eta^n) / n$ | Exercice 5 |
+| Choisir un diamètre de poulie | $d_2 = d_1 \, N_1 / N_2$, puis diamètre normalisé | Exercice 6 |
+| Choisir le moteur d'un palan | $P_{\text{moteur}} = F \, v_{\text{câble}} / (\eta_c \, \eta_r)$ | Exercice 6 |
+| Régler la tension de pose | $\theta = \pi - 2 \beta$, $T_2 = (T_1 - T_2) / (e^{f \theta} - 1)$ | Exercice 7 |
 
 # Ressources et liens
 

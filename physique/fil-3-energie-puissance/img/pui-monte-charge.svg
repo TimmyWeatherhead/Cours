@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : monte-charge levant une palette de 500 kg de 6 m en 20 s ; travail 29 430 J ; puissance moyenne utile ≈ 1 471,5 W</title>
+<rect x="1" y="1" width="858" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="110.0" y1="301.4" x2="660.0" y2="301.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="262.9" x2="660.0" y2="262.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="224.3" x2="660.0" y2="224.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="185.7" x2="660.0" y2="185.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="147.1" x2="660.0" y2="147.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="108.6" x2="660.0" y2="108.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="70.0" x2="660.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="220.0" y1="340.0" x2="220.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="330.0" y1="340.0" x2="330.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="440.0" y1="340.0" x2="440.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="550.0" y1="340.0" x2="550.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="660.0" y1="340.0" x2="660.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="106.0" y1="340.0" x2="674.0" y2="340.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="344.0" x2="110.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="676.0" y="345.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">t (s)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="64.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">énergie transférée (J)</text>
+<line x1="220.0" y1="337.0" x2="220.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="220.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="330.0" y1="337.0" x2="330.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="440.0" y1="337.0" x2="440.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">15</text>
+<line x1="550.0" y1="337.0" x2="550.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<line x1="660.0" y1="337.0" x2="660.0" y2="343.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="358.0" font-size="12" fill="#374151" text-anchor="middle">25</text>
+<line x1="107.0" y1="262.9" x2="113.0" y2="262.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="266.9" font-size="12" fill="#374151" text-anchor="end">10 000</text>
+<line x1="107.0" y1="185.7" x2="113.0" y2="185.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="189.7" font-size="12" fill="#374151" text-anchor="end">20 000</text>
+<line x1="107.0" y1="108.6" x2="113.0" y2="108.6" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="112.6" font-size="12" fill="#374151" text-anchor="end">30 000</text>
+<polyline points="110.0,340.0 112.2,338.9 114.4,337.7 116.6,336.6 118.8,335.5 121.0,334.3 123.2,333.2 125.4,332.1 127.6,330.9 129.8,329.8 132.0,328.6 134.2,327.5 136.4,326.4 138.6,325.2 140.8,324.1 143.0,323.0 145.2,321.8 147.4,320.7 149.6,319.6 151.8,318.4 154.0,317.3 156.2,316.2 158.4,315.0 160.6,313.9 162.8,312.8 165.0,311.6 167.2,310.5 169.4,309.4 171.6,308.2 173.8,307.1 176.0,305.9 178.2,304.8 180.4,303.7 182.6,302.5 184.8,301.4 187.0,300.3 189.2,299.1 191.4,298.0 193.6,296.9 195.8,295.7 198.0,294.6 200.2,293.5 202.4,292.3 204.6,291.2 206.8,290.1 209.0,288.9 211.2,287.8 213.4,286.6 215.6,285.5 217.8,284.4 220.0,283.2 222.2,282.1 224.4,281.0 226.6,279.8 228.8,278.7 231.0,277.6 233.2,276.4 235.4,275.3 237.6,274.2 239.8,273.0 242.0,271.9 244.2,270.8 246.4,269.6 248.6,268.5 250.8,267.3 253.0,266.2 255.2,265.1 257.4,263.9 259.6,262.8 261.8,261.7 264.0,260.5 266.2,259.4 268.4,258.3 270.6,257.1 272.8,256.0 275.0,254.9 277.2,253.7 279.4,252.6 281.6,251.5 283.8,250.3 286.0,249.2 288.2,248.1 290.4,246.9 292.6,245.8 294.8,244.6 297.0,243.5 299.2,242.4 301.4,241.2 303.6,240.1 305.8,239.0 308.0,237.8 310.2,236.7 312.4,235.6 314.6,234.4 316.8,233.3 319.0,232.2 321.2,231.0 323.4,229.9 325.6,228.8 327.8,227.6 330.0,226.5 332.2,225.3 334.4,224.2 336.6,223.1 338.8,221.9 341.0,220.8 343.2,219.7 345.4,218.5 347.6,217.4 349.8,216.3 352.0,215.1 354.2,214.0 356.4,212.9 358.6,211.7 360.8,210.6 363.0,209.5 365.2,208.3 367.4,207.2 369.6,206.1 371.8,204.9 374.0,203.8 376.2,202.6 378.4,201.5 380.6,200.4 382.8,199.2 385.0,198.1 387.2,197.0 389.4,195.8 391.6,194.7 393.8,193.6 396.0,192.4 398.2,191.3 400.4,190.2 402.6,189.0 404.8,187.9 407.0,186.8 409.2,185.6 411.4,184.5 413.6,183.3 415.8,182.2 418.0,181.1 420.2,179.9 422.4,178.8 424.6,177.7 426.8,176.5 429.0,175.4 431.2,174.3 433.4,173.1 435.6,172.0 437.8,170.9 440.0,169.7 442.2,168.6 444.4,167.5 446.6,166.3 448.8,165.2 451.0,164.1 453.2,162.9 455.4,161.8 457.6,160.6 459.8,159.5 462.0,158.4 464.2,157.2 466.4,156.1 468.6,155.0 470.8,153.8 473.0,152.7 475.2,151.6 477.4,150.4 479.6,149.3 481.8,148.2 484.0,147.0 486.2,145.9 488.4,144.8 490.6,143.6 492.8,142.5 495.0,141.3 497.2,140.2 499.4,139.1 501.6,137.9 503.8,136.8 506.0,135.7 508.2,134.5 510.4,133.4 512.6,132.3 514.8,131.1 517.0,130.0 519.2,128.9 521.4,127.7 523.6,126.6 525.8,125.5 528.0,124.3 530.2,123.2 532.4,122.0 534.6,120.9 536.8,119.8 539.0,118.6 541.2,117.5 543.4,116.4 545.6,115.2 547.8,114.1 550.0,113.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="352.0" y="255.1" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">pente : 1 471,5 W</text>
+<line x1="110.0" y1="113.0" x2="550.0" y2="113.0" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="550.0" y1="113.0" x2="550.0" y2="340.0" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="550.0" cy="113.0" r="6" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="538.0" y="101.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">29 430 J en 20 s</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : le monte-charge lève la palette</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="400.0" font-size="13" fill="#374151" text-anchor="middle">W = 500 × 9,81 × 6 = 29 430 J ; P = 29 430 / 20 = 1 471,5 W</text>
+</svg>
