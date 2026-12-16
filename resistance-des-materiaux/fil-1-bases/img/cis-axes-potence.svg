@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : potence murale, flèche AB de 2 m articulée en A, tirant de B à C, 1 m au-dessus de A ; F = 4 905 N en B ; zoom sur une chape : axe lisse dans deux joues et une patte, deux plans cisaillés</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : les axes de la potence à tirant</text>
+<rect x="90.0" y="70.0" width="30.0" height="300.0" fill="#6b7280" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="105.0" y="395.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">mur</text>
+<line x1="120.0" y1="300.0" x2="520.0" y2="300.0" stroke="#1f2937" stroke-width="8"/>
+<line x1="120.0" y1="100.0" x2="520.0" y2="300.0" stroke="#ea580c" stroke-width="3"/>
+<circle cx="120" cy="300" r="7" fill="#1f2937" fill-opacity="1" stroke="#1f2937" stroke-width="2"/>
+<circle cx="120" cy="100" r="7" fill="#1f2937" fill-opacity="1" stroke="#1f2937" stroke-width="2"/>
+<circle cx="520" cy="300" r="7" fill="#1f2937" fill-opacity="1" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="134.0" y="326.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="134.0" y="90.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="524.0" y="284.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<line x1="520.0" y1="310.0" x2="520.0" y2="380.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="370.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="320.0" y="328.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">flèche 2 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310.0" y="186.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">tirant</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="204.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">1 m</text>
+<line x1="86.0" y1="100.0" x2="86.0" y2="300.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<rect x="610.0" y="140.0" width="40.0" height="140.0" fill="#6b7280" fill-opacity="0.4" stroke="#6b7280" stroke-width="2"/>
+<rect x="750.0" y="140.0" width="40.0" height="140.0" fill="#6b7280" fill-opacity="0.4" stroke="#6b7280" stroke-width="2"/>
+<rect x="670.0" y="160.0" width="60.0" height="100.0" fill="#ea580c" fill-opacity="0.35" stroke="#ea580c" stroke-width="2"/>
+<rect x="590.0" y="198.0" width="220.0" height="24.0" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<line x1="660.0" y1="184.0" x2="660.0" y2="236.0" stroke="#dc2626" stroke-width="3"/>
+<line x1="740.0" y1="184.0" x2="740.0" y2="236.0" stroke="#dc2626" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="128.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">joue</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770.0" y="128.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">joue</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="280.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">patte</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="320.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">axe lisse : 2 plans cisaillés (rouge)</text>
+</svg>

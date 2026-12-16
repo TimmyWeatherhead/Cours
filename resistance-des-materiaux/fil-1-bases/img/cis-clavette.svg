@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : arbre de Ø 30 mm et moyeu de poulie liés par une clavette de 8 mm × 40 mm ; le couple C = 120 N·m donne T = 8 000 N au rayon 15 mm ; plan cisaillé de 320 mm², τ = 25 MPa pour 60 MPa admis</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : la clavette de la poulie</text>
+<circle cx="300" cy="230" r="150" fill="#6b7280" fill-opacity="0.2" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="400.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">moyeu de la poulie</text>
+<circle cx="300" cy="230" r="90" fill="#2563eb" fill-opacity="0.25" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="270.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">arbre Ø 30 mm</text>
+<rect x="280.0" y="100.0" width="40.0" height="80.0" fill="#ea580c" fill-opacity="0.5" stroke="#ea580c" stroke-width="2"/>
+<line x1="268.0" y1="140.0" x2="332.0" y2="140.0" stroke="#dc2626" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="340.0" y="144.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">plan cisaillé</text>
+<line x1="220.0" y1="118.0" x2="274.0" y2="118.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="214.0" y="114.0" font-size="12" fill="#1f2937" text-anchor="end" font-weight="bold">moyeu → 8 000 N</text>
+<line x1="380.0" y1="160.0" x2="326.0" y2="160.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="386.0" y="176.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">arbre → 8 000 N</text>
+<line x1="300.0" y1="230.0" x2="300.0" y2="142.0" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="308.0" y="200.0" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">15 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="120.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">C = 120 N·m ; T = 2C / D = 8 000 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="160.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">clavette 8 mm × 40 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="184.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">S = 320 mm²</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="240.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">τ = 8 000 / 320 = 25 MPa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="270.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">admis : 60 MPa</text>
+</svg>
