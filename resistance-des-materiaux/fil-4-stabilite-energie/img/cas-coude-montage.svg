@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : bras coudé en perspective, à l&#x27;échelle : tronçon AB de 400 mm suivant x, encastré dans le bâti en A ; tronçon BC de 300 mm suivant y ; charge F = 200 N vers le bas en C ; AB est fléchi (F a en A) et tordu (Mt = F b) ; BC est seulement fléchi (F b en B) ; flèche de C pour d = 30 mm : 0,73 mm de flexion et 1,12 mm de torsion, soit 1,85 mm</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : le bras coudé du support de capteur</text>
+<rect x="120.0" y="210.0" width="30.0" height="140.0" fill="#6b7280" fill-opacity="0.4" stroke="#6b7280" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="135.0" y="370.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">bâti</text>
+<line x1="150.0" y1="280.0" x2="470.0" y2="280.0" stroke="#2563eb" stroke-width="9"/>
+<line x1="470.0" y1="280.0" x2="573.9" y2="220.0" stroke="#7c3aed" stroke-width="9"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="160.0" y="266.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476.0" y="304.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="583.9" y="212.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310.0" y="308.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">AB : a = 400 mm (suivant x)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="538.0" y="272.0" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">BC : b = 300 mm (suivant y)</text>
+<line x1="573.9" y1="140.0" x2="573.9" y2="205.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="573.9,214.0 568.9,205.0 578.9,205.0" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="565.9" y="160.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">F = 200 N</text>
+<line x1="80.0" y1="400.0" x2="120.0" y2="400.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="126.0" y="404.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">x</text>
+<line x1="80.0" y1="400.0" x2="114.6" y2="380.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="120.6" y="380.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">y</text>
+<line x1="80.0" y1="400.0" x2="80.0" y2="360.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="86.0" y="360.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">z</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="300.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">AB : flexion F a = 80 N·m en A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="320.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">       torsion Mt = F b = 60 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="340.0" font-size="12" fill="#7c3aed" text-anchor="start" font-weight="bold">BC : flexion F b = 60 N·m en B</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="370.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">d = 30 mm : flèche de C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="600.0" y="390.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">0,73 (flexion) + 1,12 (torsion) = 1,85 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="428.0" font-size="12" fill="#6b7280" text-anchor="middle">perspective cavalière, profondeur réduite de moitié</text>
+</svg>
