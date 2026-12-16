@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : les deux sections de même aire S = 490,9 mm², à l&#x27;échelle : rond plein, de 25 mm (I ≈ 19 175 mm⁴, i = 6,25 mm, λ = 240) et tube de 50 mm, intérieur 43,30 mm, épaisseur 3,35 mm (I ≈ 134 223 mm⁴, 7 fois plus, i ≈ 16,54 mm, λ ≈ 90,7) ; barres : P_cr du rond plein 17,7 kN sous s P = 18 kN (refusé) ; tube : pièce courte, σ = 12,2 MPa sous R_pe = 78,3 MPa</title>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : rond plein ou tube, à masse égale (S = 490,9 mm²)</text>
+<circle cx="150.0" cy="175.0" r="37.5" fill="#dc2626" fill-opacity="0.3" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="238.5" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">rond plein 25 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="258.5" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">I ≈ 19 175 mm⁴</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="276.5" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">i = 6,25 mm ; λ = 240</text>
+<path d="M 285.0 175 a 75.0 75.0 0 1 0 150.0 0 a 75.0 75.0 0 1 0 -150.0 0 Z M 295.0 175 a 65.0 65.0 0 1 1 129.9 0 a 65.0 65.0 0 1 1 -129.9 0 Z" fill="#2563eb" fill-opacity="0.3" fill-rule="evenodd" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="276.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">tube 50, intérieur 43,30 (e = 3,35)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="296.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">I ≈ 134 223 mm⁴ (× 7)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="314.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">i ≈ 16,54 mm ; λ ≈ 90,7</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="90.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">rond plein : flambement</text>
+<rect x="540.0" y="104.0" width="264.9" height="26.0" fill="#dc2626" fill-opacity="0.35" stroke="#dc2626" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.0" y="122.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">P_cr = 17,7 kN</text>
+<line x1="810.0" y1="96.0" x2="810.0" y2="140.0" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="810.0" y="158.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">s P = 18 kN : refusé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="540.0" y="222.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">tube : pièce courte, compression</text>
+<rect x="540.0" y="236.0" width="41.5" height="26.0" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="589.5" y="254.0" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">σ = 12,2 MPa</text>
+<line x1="806.3" y1="228.0" x2="806.3" y2="272.0" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="806.3" y="290.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">R_pe = 78,3 MPa : vérifié</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="400.0" font-size="12" fill="#6b7280" text-anchor="middle">sections à l&#x27;échelle (3 px par mm) ; L = 1,5 m articulée, P = 6 kN, s = 3</text>
+</svg>

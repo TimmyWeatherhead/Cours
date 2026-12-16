@@ -290,7 +290,7 @@ La suite garde la même démarche. Les [éléments finis de poutre](elements-fin
 
 # Exemple travaillé
 
-**On reprend la console murale du poste de soudage, exercice 1 du cours sur les [treillis plans](../fil-4-stabilite-energie/treillis-plans.md) : tirant horizontal $AB$ de 1,2 m, bielle $CB$ de 1,5 m, $C$ à 0,9 m sous $A$, $P = 300 \times 9{,}81 = 2\,943$ N au nœud $B$.**
+**On reprend la console murale du poste de soudage, exercice 2 du cours sur les [treillis plans](../fil-4-stabilite-energie/treillis-plans.md) : tirant horizontal $AB$ de 1,2 m, bielle $CB$ de 1,5 m, $C$ à 0,9 m sous $A$, $P = 300 \times 9{,}81 = 2\,943$ N au nœud $B$.**
 
 **Les deux barres sont en tube carré 40 × 40 × 2,6. Calculer par éléments finis le déplacement de $B$, les efforts et les réactions.**
 

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : convoyeur aérien à l&#x27;échelle, poutre IPE 220 de 6 m sur trois poteaux de 3 m, A et B aux bouts, C au milieu, q = 0,5 kN/m ; le poteau C, tube 42,4 × 3,2, est chauffé par le four de Δθ = 30 °C et s&#x27;allonge de 1,08 mm ; à 30 °C, RC ≈ 3,13 kN et RA = RB ≈ −0,06 kN : les bouts de la poutre se soulèvent</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : le convoyeur aérien près du four</text>
+<line x1="150.0" y1="110.0" x2="750.0" y2="110.0" stroke="#1f2937" stroke-width="7"/>
+<line x1="150.0" y1="79.0" x2="150.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="150.0,104.0 145.0,95.0 155.0,95.0" fill="#1f2937"/>
+<line x1="180.0" y1="79.0" x2="180.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="180.0,104.0 175.0,95.0 185.0,95.0" fill="#1f2937"/>
+<line x1="210.0" y1="79.0" x2="210.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="210.0,104.0 205.0,95.0 215.0,95.0" fill="#1f2937"/>
+<line x1="240.0" y1="79.0" x2="240.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="240.0,104.0 235.0,95.0 245.0,95.0" fill="#1f2937"/>
+<line x1="270.0" y1="79.0" x2="270.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="270.0,104.0 265.0,95.0 275.0,95.0" fill="#1f2937"/>
+<line x1="300.0" y1="79.0" x2="300.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="300.0,104.0 295.0,95.0 305.0,95.0" fill="#1f2937"/>
+<line x1="330.0" y1="79.0" x2="330.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="330.0,104.0 325.0,95.0 335.0,95.0" fill="#1f2937"/>
+<line x1="360.0" y1="79.0" x2="360.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="360.0,104.0 355.0,95.0 365.0,95.0" fill="#1f2937"/>
+<line x1="390.0" y1="79.0" x2="390.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="390.0,104.0 385.0,95.0 395.0,95.0" fill="#1f2937"/>
+<line x1="420.0" y1="79.0" x2="420.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="420.0,104.0 415.0,95.0 425.0,95.0" fill="#1f2937"/>
+<line x1="450.0" y1="79.0" x2="450.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="450.0,104.0 445.0,95.0 455.0,95.0" fill="#1f2937"/>
+<line x1="480.0" y1="79.0" x2="480.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="480.0,104.0 475.0,95.0 485.0,95.0" fill="#1f2937"/>
+<line x1="510.0" y1="79.0" x2="510.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="510.0,104.0 505.0,95.0 515.0,95.0" fill="#1f2937"/>
+<line x1="540.0" y1="79.0" x2="540.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="540.0,104.0 535.0,95.0 545.0,95.0" fill="#1f2937"/>
+<line x1="570.0" y1="79.0" x2="570.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="570.0,104.0 565.0,95.0 575.0,95.0" fill="#1f2937"/>
+<line x1="600.0" y1="79.0" x2="600.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="600.0,104.0 595.0,95.0 605.0,95.0" fill="#1f2937"/>
+<line x1="630.0" y1="79.0" x2="630.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="630.0,104.0 625.0,95.0 635.0,95.0" fill="#1f2937"/>
+<line x1="660.0" y1="79.0" x2="660.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="660.0,104.0 655.0,95.0 665.0,95.0" fill="#1f2937"/>
+<line x1="690.0" y1="79.0" x2="690.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="690.0,104.0 685.0,95.0 695.0,95.0" fill="#1f2937"/>
+<line x1="720.0" y1="79.0" x2="720.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="720.0,104.0 715.0,95.0 725.0,95.0" fill="#1f2937"/>
+<line x1="750.0" y1="79.0" x2="750.0" y2="95.0" stroke="#1f2937" stroke-width="1.8"/>
+<polygon points="750.0,104.0 745.0,95.0 755.0,95.0" fill="#1f2937"/>
+<line x1="150.0" y1="79.0" x2="750.0" y2="79.0" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="70.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">IPE 220, L = 6 m, q = 0,5 kN/m</text>
+<rect x="480.0" y="250.0" width="90.0" height="150.0" fill="#ea580c" fill-opacity="0.3" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="525.0" y="330.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">four</text>
+<line x1="150.0" y1="114.0" x2="150.0" y2="410.0" stroke="#6b7280" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="136.0" y="134.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<line x1="132.0" y1="410.0" x2="168.0" y2="410.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="450.0" y1="114.0" x2="450.0" y2="410.0" stroke="#dc2626" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="436.0" y="134.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">C</text>
+<line x1="432.0" y1="410.0" x2="468.0" y2="410.0" stroke="#1f2937" stroke-width="2"/>
+<line x1="750.0" y1="114.0" x2="750.0" y2="410.0" stroke="#6b7280" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="736.0" y="134.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">B</text>
+<line x1="732.0" y1="410.0" x2="768.0" y2="410.0" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="462.0" y="220.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">tube 42,4 × 3,2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="462.0" y="240.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">Δθ = 30 °C : +1,08 mm</text>
+<line x1="110.0" y1="110.0" x2="110.0" y2="410.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="260.0" font-size="12" fill="#6b7280" text-anchor="end" font-weight="bold">h = 3 m</text>
+<line x1="450.0" y1="170.0" x2="450.0" y2="129.0" stroke="#2563eb" stroke-width="3"/>
+<polygon points="450.0,120.0 445.0,129.0 455.0,129.0" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="160.0" font-size="12" fill="#2563eb" text-anchor="end" font-weight="bold">R_C ≈ 3,13 kN</text>
+<line x1="162.0" y1="122.0" x2="162.0" y2="153.0" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="162.0,162.0 157.0,153.0 167.0,153.0" fill="#dc2626"/>
+<line x1="762.0" y1="122.0" x2="762.0" y2="153.0" stroke="#dc2626" stroke-width="2.5"/>
+<polygon points="762.0,162.0 757.0,153.0 767.0,153.0" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="156.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">R_A ≈ −0,06 kN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="738.0" y="156.0" font-size="12" fill="#dc2626" text-anchor="end" font-weight="bold">R_B ≈ −0,06 kN</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="432.0" font-size="12" fill="#6b7280" text-anchor="middle">les bouts de la poutre se soulèvent : il faudrait les retenir vers le bas</text>
+</svg>

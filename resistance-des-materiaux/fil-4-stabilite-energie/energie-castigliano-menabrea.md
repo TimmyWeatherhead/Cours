@@ -100,7 +100,7 @@ Pour une structure de plusieurs poutres, on additionne les intégrales de chaque
 - **Résultat.** $U = 4\,905^2 \times 2\,000^3 / (6 \times 2{,}766 \times 10^{12}) \approx 11\,600$ N·mm, soit $U \approx 11{,}6$ J.
 - **Interprétation.** Les efforts sont au carré : leur signe ne compte pas, et doubler la charge multiplie l'énergie par 4.
 
-Les deux autres termes se lisent de la même façon. Le tirant de l'exercice pivot, rond de 16 mm et de 2 236 mm, tendu par $N = 8\,495$ N, stocke $N^2 \ell / (2 E S) \approx 1{,}91$ J. L'arbre du tambour du treuil du fil 3 ($M_t = 490{,}5$ N·m, $d = 40$ mm, 300 mm entre paliers) stocke $M_t^2 \ell / (2 G I_0) \approx 1{,}78$ J.
+Les deux autres termes se lisent de la même façon. Le tirant de l'exercice 6, rond de 16 mm et de 2 236 mm, tendu par $N = 8\,495$ N, stocke $N^2 \ell / (2 E S) \approx 1{,}91$ J. L'arbre du tambour du treuil du fil 3 ($M_t = 490{,}5$ N·m, $d = 40$ mm, 300 mm entre paliers) stocke $M_t^2 \ell / (2 G I_0) \approx 1{,}78$ J.
 
 ::: demonstration
 
@@ -284,7 +284,7 @@ Le déplacement $u$ est compté positif dans le sens choisi pour $Q$, la rotatio
 
   $$u_C = \int_0^H \frac{F\,L\,(H - x)}{E\,I_{\text{pot}}}\,dx = \frac{F\,L\,H^2}{2\,E\,I_{\text{pot}}}$$
 
-- **Résultat.** $u_C = 9{,}81 \times 10^6 \times 3\,000^2 / (2 \times 3{,}129 \times 10^{12}) \approx 14{,}1$ mm, vers la droite (exercice 1).
+- **Résultat.** $u_C = 9{,}81 \times 10^6 \times 3\,000^2 / (2 \times 3{,}129 \times 10^{12}) \approx 14{,}1$ mm, vers la droite (exercice 2).
 - **Interprétation.** Le bout du bras ne fait pas que descendre : il s'écarte du poteau, parce que la tête du poteau fléchit.
 
 ## Le théorème de Ménabréa
@@ -297,7 +297,7 @@ Pour un degré $h$, on écrit une équation par inconnue $X_1, \dots, X_h$ : un 
 
 **Ce que cela représente.**
 
-- **Données.** Poutre encastrée en A et posée sur un appui simple en B, charge uniforme $q$ (exercice 2) ; inconnue $X$, réaction en B.
+- **Données.** Poutre encastrée en A et posée sur un appui simple en B, charge uniforme $q$ (exercice 3) ; inconnue $X$, réaction en B.
 - **Méthode.** $M_{fz}(x) = X (L - x) - q (L - x)^2/2$ ; on dérive $U$ par rapport à $X$ et on égale à 0 :
 
   $$\int_0^L \frac{M_{fz}}{E\,I_{Gz}}\,(L - x)\,dx = 0$$
@@ -338,7 +338,7 @@ Pour un degré $h$, on écrit une équation par inconnue $X_1, \dots, X_h$ : un 
 
 :::
 
-Si l'appui n'est pas fixe (un appui qui tasse de $d$, un tirant qui s'allonge), on écrit $\partial U / \partial X = -d$, ou l'on met l'énergie de l'élément souple dans $U$, comme le tirant de l'exercice pivot.
+Si l'appui n'est pas fixe (un appui qui tasse de $d$, un tirant qui s'allonge), on écrit $\partial U / \partial X = -d$, ou l'on met l'énergie de l'élément souple dans $U$, comme le tirant de l'exercice 6.
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -441,7 +441,7 @@ $$W = \frac{1}{2}\,F\,\delta_C = \frac{1}{2} \times 4\,905 \times 23{,}56 \appro
 
 **Étape 6, interpréter.** Le bras seul, encastré sur un poteau infiniment raide, donnait 4,73 mm. La potence réelle descend de **23,56 mm, cinq fois plus**, soit $L/85$.
 
-Avec la limite $L/250 = 8$ mm choisie au fil 2 par le bureau d'études, la potence ne convient pas. C'est le poteau qu'il faut raidir : sous l'accroche d'un tirant, il porte toujours le moment $F\,L$ ; le tirant de l'exercice pivot ne soulage que le bras.
+Avec la limite $L/250 = 8$ mm choisie au fil 2 par le bureau d'études, la potence ne convient pas. C'est le poteau qu'il faut raidir : sous l'accroche d'un tirant, il porte toujours le moment $F\,L$ ; le tirant de l'exercice 6 ne soulage que le bras.
 
 # Pièges classiques
 
@@ -455,7 +455,85 @@ Avec la limite $L/250 = 8$ mm choisie au fil 2 par le bureau d'études, la poten
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Déplacement horizontal et rotation du bout du bras
+## Exercice 1 — La lame de rappel d'un poussoir
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un poussoir est rappelé par une lame d'acier plate, encastrée à un bout : longueur $L = 500$ mm, section rectangulaire $b \times h = 40 \times 10$ mm, $E = 210\,000$ MPa. Le poussoir appuie sur le bout libre avec $F = 100$ N, perpendiculairement à la lame. On ne garde que l'énergie de flexion.
+
+1. Écrire $M_{fz}(x)$, avec $x$ mesuré depuis l'encastrement, puis l'énergie de déformation $U$ de la lame.
+2. Par le théorème de Castigliano, calculer la flèche $\delta$ du bout.
+3. Vérifier le résultat par le théorème de Clapeyron.
+
+**Solution**
+
+1. **Énergie.** $M_{fz}(x) = -F\,(L - x)$ et $I_{Gz} = b\,h^3/12 \approx 3\,333$ mm⁴ ; $U = F^2 L^3/(6\,E\,I_{Gz}) \approx 297{,}6$ N·mm.
+2. **Castigliano.** $\delta = \partial U/\partial F = F\,L^3/(3\,E\,I_{Gz}) \approx 5{,}95$ mm.
+3. **Clapeyron.** $F\,\delta/2 = 0{,}5 \times 100 \times 5{,}952 \approx 297{,}6$ N·mm $= U$ ✓.
+
+::: demonstration
+
+**Données.** $L = 500$ mm ; $b = 40$ mm ; $h = 10$ mm ; $E = 210\,000$ MPa ; $F = 100$ N au bout libre ; flexion seule.
+
+**On cherche.** $U$, puis la flèche $\delta$ du bout et le contrôle par Clapeyron.
+
+**Raisonnement.** Démonstration directe : on écrit le moment fléchissant, on intègre l'énergie, on dérive par rapport à $F$ (Castigliano), puis on compare au travail de $F$ (Clapeyron).
+
+:::: calcul Lame encastrée par Castigliano
+- [3] Moment quadratique de la section rectangulaire, la lame fléchissant sur sa faible épaisseur :
+
+  $$I_{Gz} = \frac{b\,h^3}{12} = \frac{40 \times 10^3}{12} \approx 3\,333 \text{ mm}^4$$
+
+- [4] Par la droite de la coupe, seule $F$ agit : $M_{fz}(x) = -F\,(L - x)$, et $\int_0^L (L - x)^2\,dx = L^3/3$.
+- [3] Énergie de flexion :
+
+  $$U = \int_0^L \frac{F^2 (L - x)^2}{2\,E\,I_{Gz}}\,dx = \frac{F^2 L^3}{6\,E\,I_{Gz}} = \frac{100^2 \times 500^3}{6 \times 210\,000 \times 3\,333} \approx 297{,}6 \text{ N·mm}$$
+
+- [4] Castigliano : on dérive par rapport à $F$, $\delta = 2\,F\,L^3/(6\,E\,I_{Gz}) = F\,L^3/(3\,E\,I_{Gz})$.
+- [4] Application numérique : $\delta = 100 \times 500^3/(3 \times 210\,000 \times 3\,333) \approx 5{,}95$ mm.
+- [4] Clapeyron : $F\,\delta/2 = 0{,}5 \times 100 \times 5{,}952 \approx 297{,}6$ N·mm, égal à $U$.
+- [1] Résultat :
+
+  $$U \approx 297{,}6 \text{ N·mm} \qquad \delta = \frac{F\,L^3}{3\,E\,I_{Gz}} \approx 5{,}95 \text{ mm}$$
+
+::::
+
+**Conclusion.** La lame stocke 297,6 N·mm (0,30 J) et son bout recule de 5,95 mm. Le travail de la force, $F\,\delta/2$, retrouve exactement l'énergie : le calcul est cohérent.
+
+:::
+
+```python run
+YOUNG = 210000      # MPa
+LENGTH = 500        # mm
+WIDTH = 40          # mm
+THICKNESS = 10      # mm
+FORCE = 100         # N
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+inertia = WIDTH * THICKNESS ** 3 / 12
+energy = FORCE ** 2 * LENGTH ** 3 / (6 * YOUNG * inertia)
+deflection = FORCE * LENGTH ** 3 / (3 * YOUNG * inertia)
+print(f"I = {fr(inertia)} mm4, U = {fr(energy)} N·mm")
+print(f"flèche (Castigliano) = {fr(deflection, 2)} mm")
+print(f"Clapeyron : F delta / 2 = {fr(FORCE * deflection / 2)} N·mm")
+```
+
+![Exercice 1 : graphe exact de l'énergie de déformation U = F² L³ / (6 E I) de la lame en fonction de la force F de 0 à 150 N (L = 500 mm, I ≈ 3 333 mm⁴) : parabole ; en F = 100 N, U ≈ 297,6 N·mm ; la tangente en ce point a pour pente δ = ∂U/∂F ≈ 5,95 mm](img/cas-lame.svg)
+
+**Sur le graphe.**
+
+- **Parabole bleue.** $U$ croît comme $F^2$ : doubler l'effort quadruple l'énergie stockée.
+- **Point orange.** $F = 100$ N, $U \approx 297{,}6$ N·mm.
+- **Tangente rouge.** Sa pente est $\partial U/\partial F \approx 5{,}95$ N·mm par N, soit 5,95 mm : c'est la flèche.
+- **Interprétation.** Castigliano se lit sur le graphe : le déplacement est la pente de la courbe d'énergie.
+
+## Exercice 2 — Déplacement horizontal et rotation du bout du bras
+
+**Difficulté : 2/5**
 
 On reprend la potence complète de l'exemple travaillé : poteau de $H = 3$ m ($E\,I_{\text{pot}} = 3{,}129 \times 10^{12}$ N·mm²), bras de $L = 2$ m ($E\,I_{\text{bras}} = 2{,}766 \times 10^{12}$ N·mm²), $F = 4\,905$ N vers le bas en C.
 
@@ -548,7 +626,7 @@ print(f"pente de U(Q) en 0 = {slope:.2f} mm")
 print(f"U(0) = {energy(0) / 1000:.2f} J")
 ```
 
-![Exercice 1, graphe exact de l'énergie de déformation U de la potence en fonction de la force fictive horizontale Q en C, pour Q de −3 à 3 kN (F = 4 905 N fixe) : parabole U(Q) = 57,77 + 14,11 Q + 1,44 Q² (U en J, Q en kN) ; en Q = 0, U = 57,77 J et la tangente (tirets) a pour pente 14,1 J/kN, c'est-à-dire 14,1 mm : le déplacement horizontal de C](img/cas-graphe-ex1.svg)
+![Exercice 2, graphe exact de l'énergie de déformation U de la potence en fonction de la force fictive horizontale Q en C, pour Q de −3 à 3 kN (F = 4 905 N fixe) : parabole U(Q) = 57,77 + 14,11 Q + 1,44 Q² (U en J, Q en kN) ; en Q = 0, U = 57,77 J et la tangente (tirets) a pour pente 14,1 J/kN, c'est-à-dire 14,1 mm : le déplacement horizontal de C](img/cas-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -557,7 +635,9 @@ print(f"U(0) = {energy(0) / 1000:.2f} J")
 - **Tangente en tirets.** Sa pente vaut 14,1 J/kN, et 1 J/kN = 1 mm : c'est $u_C$.
 - **Interprétation.** La force fictive ne change pas la potence : elle sert seulement à mesurer une pente, prise en $Q = 0$.
 
-## Exercice 2 — Réaction d'une poutre encastrée et posée
+## Exercice 3 — Réaction d'une poutre encastrée et posée
+
+**Difficulté : 3/5**
 
 Une passerelle d'atelier est un IPE 180 ($E\,I_{Gz} = 2{,}766 \times 10^{12}$ N·mm²) de $L = 4$ m, encastré en A ($x = 0$) dans un mur et posé sur un appui simple en B ($x = L$). Elle porte une charge uniforme $q = 3$ kN/m, soit 3 N/mm, vers le bas.
 
@@ -638,7 +718,7 @@ m_a = x_best * SPAN - Q_LOAD * SPAN ** 2 / 2
 print(f"M_A = {m_a / 1e6:.1f} kN·m")
 ```
 
-![Exercice 2, graphe exact de l'énergie de déformation U de la poutre encastrée en A et posée en B (IPE 180, L = 4 m, q = 3 kN/m) en fonction de l'inconnue X, réaction de l'appui B, pour X de 0 à 9 kN : parabole ; U(0) = 83,3 J (console sans appui), minimum U = 5,21 J en X = 3 q L/8 = 4,5 kN, où la tangente est horizontale (Ménabréa : ∂U/∂X = 0)](img/cas-graphe-ex2.svg)
+![Exercice 3, graphe exact de l'énergie de déformation U de la poutre encastrée en A et posée en B (IPE 180, L = 4 m, q = 3 kN/m) en fonction de l'inconnue X, réaction de l'appui B, pour X de 0 à 9 kN : parabole ; U(0) = 83,3 J (console sans appui), minimum U = 5,21 J en X = 3 q L/8 = 4,5 kN, où la tangente est horizontale (Ménabréa : ∂U/∂X = 0)](img/cas-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -647,7 +727,185 @@ print(f"M_A = {m_a / 1e6:.1f} kN·m")
 - **Tangente violette.** Horizontale au minimum : c'est $\partial U / \partial X = 0$.
 - **Interprétation.** Parmi toutes les réactions qui respectent l'équilibre, la vraie est celle qui coûte le moins d'énergie ; le cours sur les [poutres hyperstatiques](poutres-hyperstatiques.md) trouve la même valeur par compatibilité des flèches.
 
-## Exercice 3 — Le tirant de la potence (exercice pivot : lever l'hyperstatisme par Ménabréa)
+## Exercice 4 — Le bras courbe d'un équilibreur d'outil
+
+**Difficulté : 3/5**
+
+**Énoncé.** Un équilibreur d'outil est suspendu au bout d'un bras courbe en quart de cercle, en rond plein d'acier de $d = 20$ mm ($E = 210\,000$ MPa).
+
+La fibre moyenne a pour centre $O$ et pour rayon $R = 200$ mm ; on repère une section par l'angle $\theta$, de $\theta = 0$ en $A$, l'encastrement, à $\theta = \pi/2$ en $B$, le bout libre. Avec $O$ pour origine, $A = (R\,;\,0)$ et $B = (0\,;\,R)$.
+
+L'outil tire $B$ vers le bas avec $F = 500$ N. On ne garde que l'énergie de flexion, et l'on écrit $ds = R\,d\theta$.
+
+1. Montrer que $M_{fz}(\theta) = F\,R\cos\theta$.
+2. Par Castigliano, calculer le déplacement vertical $v_B$ du bout.
+3. Avec une force fictive horizontale $Q$ en $B$, vers $+\vec{x}$, calculer le déplacement horizontal $u_B$.
+
+**Solution**
+
+1. **Moment.** Le bras de levier de $F$ par rapport à la section $\theta$ est la distance horizontale $R\cos\theta$ : $M_{fz}(\theta) = F\,R\cos\theta$, maximal à l'encastrement.
+2. **Vertical.** $v_B = \pi\,F\,R^3/(4\,E\,I_{Gz}) \approx 1{,}90$ mm vers le bas, avec $I_{Gz} = \pi d^4/64 \approx 7\,854$ mm⁴.
+3. **Horizontal.** $M_{fz} = F\,R\cos\theta - Q\,R\,(1 - \sin\theta)$, d'où $u_B = -F\,R^3/(2\,E\,I_{Gz}) \approx -1{,}21$ mm : le bout part aussi de 1,21 mm vers $-\vec{x}$.
+
+::: demonstration
+
+**Données.** $R = 200$ mm ; $d = 20$ mm ; $E = 210\,000$ MPa ; $F = 500$ N vers le bas en $B$ ; encastrement en $A$ ; section courante $P(\theta) = (R\cos\theta\,;\,R\sin\theta)$.
+
+**On cherche.** $M_{fz}(\theta)$, puis les déplacements $v_B$ et $u_B$ du bout.
+
+**Raisonnement.** Démonstration directe : on calcule le moment de $F$ (et de $Q$) en $P(\theta)$ par le produit vectoriel, puis on applique Castigliano sous forme intégrale le long de l'arc, et l'on annule $Q$ après la dérivation.
+
+:::: calcul Bras en quart de cercle par Castigliano
+- [3] Moment en $P$ des forces appliquées en $B$, avec $\overrightarrow{PB} = (-R\cos\theta\,;\,R(1 - \sin\theta))$, $\vec{F} = (0\,;\,-F)$ et $\vec{Q} = (Q\,;\,0)$ :
+
+  $$M_{fz}(\theta) = F\,R\cos\theta - Q\,R\,(1 - \sin\theta)$$
+
+- [4] Dérivées : $\partial M_{fz}/\partial F = R\cos\theta$ et $\partial M_{fz}/\partial Q = -R\,(1 - \sin\theta)$ ; moment quadratique $I_{Gz} = \pi \times 20^4/64 \approx 7\,854$ mm⁴.
+- [3] Déplacement vertical, avec $Q = 0$ et $\int_0^{\pi/2} \cos^2\theta\,d\theta = \pi/4$ :
+
+  $$v_B = \int_0^{\pi/2} \frac{F\,R\cos\theta \times R\cos\theta}{E\,I_{Gz}}\,R\,d\theta = \frac{\pi\,F\,R^3}{4\,E\,I_{Gz}} \approx 1{,}90 \text{ mm}$$
+
+- [4] Déplacement horizontal : $\int_0^{\pi/2} \cos\theta\,(1 - \sin\theta)\,d\theta = 1 - 1/2 = 1/2$.
+- [3] Avec $Q = 0$ après la dérivation :
+
+  $$u_B = -\frac{F\,R^3}{E\,I_{Gz}} \times \frac{1}{2} = -\frac{500 \times 200^3}{2 \times 210\,000 \times 7\,854} \approx -1{,}21 \text{ mm}$$
+
+- [4] Le signe moins dit que le bout se déplace vers $-\vec{x}$, dans le sens opposé à $Q$.
+- [1] Résultat :
+
+  $$v_B = \frac{\pi\,F\,R^3}{4\,E\,I_{Gz}} \approx 1{,}90 \text{ mm} \qquad u_B = -\frac{F\,R^3}{2\,E\,I_{Gz}} \approx -1{,}21 \text{ mm}$$
+
+::::
+
+**Conclusion.** Sous l'outil, le bout du bras courbe descend de 1,90 mm et se déplace aussi de 1,21 mm vers $-\vec{x}$ : une force verticale sur un arc produit un déplacement oblique. La force fictive $Q$ a donné la composante que le chargement seul ne montrait pas.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000      # MPa
+RADIUS = 200        # mm
+DIAMETER = 20       # mm
+FORCE = 500         # N
+STEPS = 2000        # intégration numérique de contrôle
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+inertia = math.pi * DIAMETER ** 4 / 64
+vertical = math.pi * FORCE * RADIUS ** 3 / (4 * YOUNG * inertia)
+horizontal = -FORCE * RADIUS ** 3 / (2 * YOUNG * inertia)
+step = (math.pi / 2) / STEPS
+check_v = check_u = 0.0
+for k in range(STEPS):
+    theta = (k + 0.5) * step
+    moment = FORCE * RADIUS * math.cos(theta)
+    check_v += moment * RADIUS * math.cos(theta) * RADIUS * step / (YOUNG * inertia)
+    check_u += moment * (-RADIUS * (1 - math.sin(theta))) * RADIUS * step / (YOUNG * inertia)
+print(f"I = {fr(inertia, 0)} mm4")
+print(f"vB = {fr(vertical)} mm (intégrale numérique : {fr(check_v)} mm)")
+print(f"uB = {fr(horizontal)} mm (intégrale numérique : {fr(check_u)} mm)")
+```
+
+![Exercice 4 : bras en quart de cercle à l'échelle, rayon R = 200 mm, rond plein, de 20 mm, encastré en A = (R ; 0), bout libre B = (0 ; R) ; F = 500 N vers le bas en B ; force fictive Q horizontale en B ; déformée exacte, déplacements multipliés par 20 (tirets violets) : B descend de vB ≈ 1,90 mm et se déplace de 1,21 mm vers −x](img/cas-arc.svg)
+
+**Sur le schéma.**
+
+- **Arc bleu.** Le bras au repos, encastré en $A$ ; le moment $F\,R\cos\theta$ est maximal en $A$ et nul en $B$.
+- **Flèche grise.** La force fictive $Q$ : elle sert seulement à calculer $u_B$, on l'annule ensuite.
+- **Tirets violets.** La déformée exacte, agrandie 20 fois : le bout part en bas et vers la gauche.
+- **Interprétation.** Pour une pièce courbe, la force et le déplacement ne sont pas parallèles : Castigliano donne chaque composante, une force (réelle ou fictive) à la fois.
+
+## Exercice 5 — L'anneau de levage pincé
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un anneau de levage fermé, en rond d'acier S355 de $d = 16$ mm, a une fibre moyenne circulaire de rayon $R = 50$ mm. Il est tiré par deux forces opposées de $F = 2$ kN, appliquées aux points haut et bas du diamètre vertical. On ne garde que l'énergie de flexion, avec $ds = R\,d\theta$.
+
+Par symétrie, on étudie un quart d'anneau : de la section horizontale $H$ ($\theta = 0$) à la section haute $K$ ($\theta = \pi/2$), où agit $F/2$ par moitié d'anneau. En $H$, l'effort normal vaut $F/2$ ; le moment $M_0$ y est inconnu.
+
+1. Pourquoi l'anneau fermé est-il hyperstatique ? Pourquoi une seule inconnue suffit-elle ici ?
+2. Écrire $M_{fz}(\theta)$ en fonction de $M_0$ ; par le théorème de Ménabréa, calculer $M_0$.
+3. En déduire le moment en $K$ et la contrainte maximale ; quel est le coefficient de sécurité vis-à-vis de $R_e = 355$ MPa ?
+
+**Solution**
+
+1. **Hyperstatisme.** Une boucle fermée a 3 inconnues internes de trop. La double symétrie annule l'effort tranchant en $H$ et fixe $N = F/2$ : il reste $M_0$, degré 1.
+2. **Ménabréa.** $M_{fz}(\theta) = M_0 - (F R/2)\,(1 - \cos\theta)$ ; la section $H$ ne tourne pas, donc $\partial U/\partial M_0 = 0$ : $M_0 = (F R/2)\,(1 - 2/\pi) \approx 18\,169$ N·mm.
+3. **Maximum.** $M_{fz}(K) = M_0 - F R/2 = -F R/\pi \approx -31\,831$ N·mm ; $\sigma = 31\,831/402{,}1 \approx 79{,}2$ MPa, soit $s \approx 4{,}48$.
+
+::: demonstration
+
+**Données.** $R = 50$ mm ; $d = 16$ mm ; $F = 2\,000$ N ; $R_e = 355$ MPa ; flexion seule ; quart d'anneau de $H$ ($\theta = 0$) à $K$ ($\theta = \pi/2$).
+
+**On cherche.** $M_0$, puis le moment maximal, la contrainte maximale et le coefficient de sécurité.
+
+**Raisonnement.** Démonstration directe : on écrit le moment dans le quart d'anneau en fonction de $M_0$, puis le théorème de Ménabréa, car la section de symétrie $H$ ne tourne pas.
+
+:::: calcul Anneau fermé par Ménabréa
+- [3] En $H = (R\,;\,0)$ agissent $M_0$ et la force $F/2$, verticale ; son bras de levier par rapport à la section $\theta$ vaut $R - R\cos\theta$ :
+
+  $$M_{fz}(\theta) = M_0 - \frac{F\,R}{2}\,(1 - \cos\theta)$$
+
+- [4] Ménabréa, avec $\partial M_{fz}/\partial M_0 = 1$ : $\int_0^{\pi/2} M_{fz}(\theta)\,R\,d\theta/(E\,I) = 0$, et l'on simplifie par $R/(E\,I)$, non nul.
+- [3] Avec $\int_0^{\pi/2} (1 - \cos\theta)\,d\theta = \pi/2 - 1$, on obtient :
+
+  $$M_0\,\frac{\pi}{2} - \frac{F\,R}{2}\left(\frac{\pi}{2} - 1\right) = 0 \qquad M_0 = \frac{F\,R}{2}\left(1 - \frac{2}{\pi}\right)$$
+
+- [4] Application numérique : $M_0 = 50\,000 \times 0{,}363\,4 \approx 18\,169$ N·mm.
+- [4] En $K$ ($\theta = \pi/2$) : $M_{fz} = M_0 - F R/2 = -F R/\pi \approx -31\,831$ N·mm, la plus grande valeur absolue.
+- [4] Module de flexion du rond : $W = \pi d^3/32 \approx 402{,}1$ mm³ ; en $K$, l'effort normal est nul, donc $\sigma = 31\,831/402{,}1 \approx 79{,}2$ MPa, et $s = 355/79{,}2 \approx 4{,}48$.
+- [1] Résultat :
+
+  $$M_0 \approx 18\,169 \text{ N·mm} \qquad \lvert M_{fz}(K) \rvert = \frac{F\,R}{\pi} \approx 31\,831 \text{ N·mm} \qquad \sigma_{\max} \approx 79{,}2 \text{ MPa}$$
+
+::::
+
+**Conclusion.** Le moment change de signe le long du quart d'anneau : $+18\,169$ N·mm sur le diamètre horizontal, $-31\,831$ N·mm sous les forces. La section la plus chargée est sous la force, à 79,2 MPa : l'anneau a une sécurité de 4,48 sur la limite élastique.
+
+:::
+
+```python run
+import math
+
+RADIUS = 50         # mm
+DIAMETER = 16       # mm
+FORCE = 2000        # N
+YIELD = 355         # MPa
+STEPS = 2000        # contrôle numérique de Ménabréa
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+half_moment = FORCE * RADIUS / 2
+moment_h = half_moment * (1 - 2 / math.pi)
+moment_k = moment_h - half_moment
+step = (math.pi / 2) / STEPS
+mean = sum(moment_h - half_moment * (1 - math.cos((k + 0.5) * step))
+           for k in range(STEPS)) * step
+modulus = math.pi * DIAMETER ** 3 / 32
+stress = abs(moment_k) / modulus
+print(f"M0 = {fr(moment_h)} N·mm (contrôle : intégrale de M = {fr(mean, 3)})")
+print(f"M(K) = {fr(moment_k)} N·mm = −F R / pi = {fr(-FORCE * RADIUS / math.pi)} N·mm")
+print(f"W = {fr(modulus, 1)} mm3, sigma = {fr(stress, 1)} MPa, s = {fr(YIELD / stress, 2)}")
+```
+
+![Exercice 5 : anneau de levage de rayon moyen R = 50 mm, rond de 16 mm, tiré par F = 2 kN en haut et en bas ; à droite, graphe exact du moment Mfz(θ) = M0 − (F R / 2)(1 − cos θ) sur le quart d'anneau, de θ = 0 (section H) à 90° (section K) : +18 169 N·mm en H, nul vers 50,5°, −31 831 N·mm en K, sous la force](img/cas-anneau.svg)
+
+**Sur le schéma.**
+
+- **Anneau.** Les deux forces étirent l'anneau en ovale ; par symétrie, $H$ ne tourne pas.
+- **Courbe orange.** Le moment part de $+18\,169$ N·mm en $H$, s'annule vers 50,5°, puis atteint $-31\,831$ N·mm en $K$.
+- **Interprétation.** L'inconnue $M_0$ rend l'énergie minimale : elle répartit le moment pour que l'aire sous la courbe soit nulle sur le quart.
+
+## Exercice 6 — Le tirant de la potence
+
+**Difficulté : 4/5**
 
 Pour réduire la flèche, on soutient le bras de la potence (IPE 180, $L = 2$ m) par un tirant : une barre ronde pleine de 16 mm en S235.
 
@@ -655,7 +913,7 @@ Dans cet exercice, on reprend les lettres du cours sur les [poutres hyperstatiqu
 
 On suppose ici le poteau rigide, pour isoler l'effet du tirant sur le bras. $F = 4\,905$ N vers le bas en $B$ ; $s = 3$, donc $R_{pe} = 235/3 \approx 78{,}3$ MPa.
 
-![Montage de l'exercice pivot, à l'échelle (même échelle sur x et y) : le bras AB en IPE 180 de L = 2 m, encastré en A sur le poteau supposé rigide, est soutenu par un tirant BD, barre ronde pleine de 16 mm en S235, accroché au poteau en D, 1 m au-dessus de A ; longueur du tirant 2,236 m, angle α avec le bras, tan α = 1/2 ; charge F = 4 905 N vers le bas en B ; l'effort T dans le tirant est l'inconnue hyperstatique, comptée positive en traction](img/cas-montage-ex3.svg)
+![Exercice 6, montage, à l'échelle (même échelle sur x et y) : le bras AB en IPE 180 de L = 2 m, encastré en A sur le poteau supposé rigide, est soutenu par un tirant BD, barre ronde pleine de 16 mm en S235, accroché au poteau en D, 1 m au-dessus de A ; longueur du tirant 2,236 m, angle α avec le bras, tan α = 1/2 ; charge F = 4 905 N vers le bas en B ; l'effort T dans le tirant est l'inconnue hyperstatique, comptée positive en traction](img/cas-montage-ex3.svg)
 
 1. Montrer que la structure est hyperstatique de degré 1 et exprimer, en fonction de l'effort $T$ du tirant, les efforts intérieurs du bras.
 2. Écrire l'énergie $U(T)$ du bras et du tirant, puis calculer $T$ par le théorème de Ménabréa.
@@ -755,7 +1013,7 @@ print(f"T pour {THIN_DIAMETER} mm = {tie_force(THIN_DIAMETER):.0f} N")
 print(f"limite F / sin(alpha) = {F / sin_a:.0f} N")
 ```
 
-![Exercice pivot, graphes exacts en fonction du diamètre d du tirant, de 8 à 30 mm. 1. Effort T dans le tirant (Ménabréa) : 5,19 kN pour 8 mm, 8,49 kN pour 16 mm, vers 10,97 kN = F/sin α (tirant infiniment raide, tirets). 2. Flèche du bout B : 1,07 mm pour 16 mm, contre 4,73 mm pour le bras seul sans tirant (tirets)](img/cas-graphe-ex3.svg)
+![Exercice 6, graphes exacts en fonction du diamètre d du tirant, de 8 à 30 mm. 1. Effort T dans le tirant (Ménabréa) : 5,19 kN pour 8 mm, 8,49 kN pour 16 mm, vers 10,97 kN = F/sin α (tirant infiniment raide, tirets). 2. Flèche du bout B : 1,07 mm pour 16 mm, contre 4,73 mm pour le bras seul sans tirant (tirets)](img/cas-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -763,6 +1021,111 @@ print(f"limite F / sin(alpha) = {F / sin_a:.0f} N")
 - **Tirets rouges, panneau 1.** Un tirant infiniment raide porterait toute la charge verticale : $T = F/\sin\alpha \approx 10{,}97$ kN.
 - **Courbe verte.** La flèche baisse avec $d$ ; à 16 mm, elle vaut 1,07 mm, quatre fois moins que le bras seul.
 - **Interprétation.** Dans une structure hyperstatique, les efforts se partagent selon les raideurs : on ne trouve $T$ qu'avec les déformations, ici par l'énergie.
+
+## Exercice 7 — Le bras coudé du support de capteur (exercice pivot : flexion et torsion par Castigliano)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un capteur de mesure est porté par un bras coudé à angle droit, dans un plan horizontal, en rond plein d'acier ($E = 210\,000$ MPa, $G = 80\,800$ MPa). Le tronçon $AB$, de longueur $a = 400$ mm suivant $\vec{x}$, est encastré dans le bâti en $A$ ; le tronçon $BC$, de longueur $b = 300$ mm suivant $\vec{y}$, porte en $C$ une charge verticale $F = 200$ N.
+
+Le capteur exige que $C$ ne descende pas de plus de 2 mm. On hésite entre les diamètres 20, 25 et 30 mm ; l'acier admet $R_{pe} = 150$ MPa.
+
+1. Donner les efforts intérieurs dans chaque tronçon : moment fléchissant et moment de torsion.
+2. Écrire l'énergie de déformation du bras, flexion et torsion, puis la flèche $\delta_C$ par Castigliano.
+3. Calculer $\delta_C$ pour chaque diamètre et choisir le plus petit qui convient. Quelle part de la flèche vient de la torsion ?
+4. Vérifier la section $A$ avec le moment idéal de Tresca.
+
+![Exercice 7 : bras coudé en perspective, à l'échelle : tronçon AB de 400 mm suivant x, encastré dans le bâti en A ; tronçon BC de 300 mm suivant y ; charge F = 200 N vers le bas en C ; AB est fléchi (F a en A) et tordu (Mt = F b) ; BC est seulement fléchi (F b en B) ; flèche de C pour d = 30 mm : 0,73 mm de flexion et 1,12 mm de torsion, soit 1,85 mm](img/cas-coude-montage.svg)
+
+**Rappel.** [Torsion](../fil-1-bases/torsion.md) : un arbre circulaire plein de diamètre $d$ a pour moment quadratique polaire $I_0 = \pi d^4/32$ ; sous le moment $M_t$, il tourne de $\theta = M_t/(G\,I_0)$ par unité de longueur.
+
+**Rappel.** [Flexion et torsion des arbres](../fil-3-composees/flexion-torsion-arbres.md) : une section ronde fléchie et tordue se vérifie avec le moment idéal de Tresca, $M_i = \sqrt{M_f^2 + M_t^2}$, et la condition $32\,M_i/(\pi d^3) \leq R_{pe}$.
+
+**Solution**
+
+1. **Efforts.** Dans $BC$, à la distance $s$ de $C$ : flexion $F\,s$, pas de torsion. Dans $AB$, à la distance $t$ de $B$ : flexion $F\,t$ et torsion constante $M_t = F\,b$.
+2. **Castigliano.** $U = F^2 b^3/(6EI) + F^2 a^3/(6EI) + F^2 b^2 a/(2 G I_0)$, d'où $\delta_C = F(a^3 + b^3)/(3EI) + F\,b^2 a/(G I_0)$.
+3. **Choix.** $\delta_C \approx 9{,}35$ mm pour 20 mm, 3,83 mm pour 25 mm, 1,85 mm pour 30 mm. On retient 30 mm ; la torsion donne 1,12 mm sur 1,85 mm, soit 61 %.
+4. **Résistance.** En $A$ : $M_f = F\,a = 80$ N·m, $M_t = F\,b = 60$ N·m, $M_i = 100$ N·m ; $\sigma_{eq} \approx 37{,}7$ MPa $\leq 150$ MPa.
+
+**Décision : on retient le rond plein de 30 mm ; le capteur descend de 1,85 mm (moins de 2 mm), dont 61 % viennent de la torsion de AB, et la section A travaille à 37,7 MPa : c'est la rigidité, pas la résistance, qui fixe le diamètre.**
+
+::: demonstration
+
+**Données.** $a = 400$ mm ; $b = 300$ mm ; $F = 200$ N ; $E = 210\,000$ MPa ; $G = 80\,800$ MPa ; $I = \pi d^4/64$ et $I_0 = \pi d^4/32 = 2\,I$ ; $d \in \{20\,;\,25\,;\,30\}$ mm ; flèche admise 2 mm ; $R_{pe} = 150$ MPa.
+
+**On cherche.** L'énergie $U(F)$, la flèche $\delta_C$ pour chaque diamètre, la part de la torsion et la contrainte en $A$.
+
+**Raisonnement.** Démonstration directe : on écrit les efforts intérieurs par tronçon, on additionne les énergies de flexion et de torsion, on dérive par rapport à $F$ (Castigliano), puis on applique le critère de Tresca à l'encastrement.
+
+:::: calcul Bras coudé par Castigliano
+- [3] Énergie, en intégrant $M^2/(2EI)$ sur $BC$ et sur $AB$, et $M_t^2/(2GI_0)$, constant, sur $AB$ :
+
+  $$U = \int_0^b \frac{F^2 s^2}{2\,E\,I}\,ds + \int_0^a \frac{F^2 t^2}{2\,E\,I}\,dt + \frac{F^2 b^2\,a}{2\,G\,I_0}$$
+
+- [4] Primitives de $s^2$ et $t^2$ : $b^3/3$ et $a^3/3$ ; donc $U = F^2 (a^3 + b^3)/(6EI) + F^2 b^2 a/(2GI_0)$.
+- [3] Castigliano, en dérivant par rapport à $F$ :
+
+  $$\delta_C = \frac{\partial U}{\partial F} = \frac{F\,(a^3 + b^3)}{3\,E\,I} + \frac{F\,b^2\,a}{G\,I_0}$$
+
+- [4] Pour $d = 30$ mm : $I \approx 39\,761$ mm⁴, $I_0 \approx 79\,522$ mm⁴ ; flexion $200 \times 9{,}1 \times 10^7/(3 \times 210\,000 \times 39\,761) \approx 0{,}727$ mm.
+- [4] Torsion : $200 \times 300^2 \times 400/(80\,800 \times 79\,522) \approx 1{,}121$ mm ; total $\approx 1{,}85$ mm, dont $1{,}121/1{,}847 \approx 61$ %.
+- [4] La flèche varie comme $1/d^4$ : $1{,}847 \times (30/25)^4 \approx 3{,}83$ mm pour 25 mm et $1{,}847 \times (30/20)^4 \approx 9{,}35$ mm pour 20 mm, refusés.
+- [3] Section $A$, moment idéal de Tresca, avec $M_f = 200 \times 400 = 80\,000$ N·mm et $M_t = 200 \times 300 = 60\,000$ N·mm :
+
+  $$\sigma_{eq} = \frac{32\,\sqrt{80\,000^2 + 60\,000^2}}{\pi \times 30^3} = \frac{32 \times 100\,000}{84\,823} \approx 37{,}7 \text{ MPa}$$
+
+- [1] Résultat :
+
+  $$d = 30 \text{ mm} \qquad \delta_C \approx 0{,}727 + 1{,}121 = 1{,}85 \text{ mm} \qquad \sigma_{eq} \approx 37{,}7 \text{ MPa}$$
+
+::::
+
+**Conclusion.** Le bras de 30 mm convient : le capteur descend de 1,85 mm, sous les 2 mm admis. La torsion du tronçon $AB$ en donne 61 %, plus que toute la flexion. La contrainte en $A$, 37,7 MPa, reste loin de 150 MPa.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000          # MPa
+SHEAR = 80800           # MPa
+ARM_A = 400             # mm, tronçon AB (fléchi et tordu)
+ARM_B = 300             # mm, tronçon BC (fléchi)
+FORCE = 200             # N
+LIMIT = 2.0             # mm
+ALLOWED = 150           # MPa
+DIAMETERS = [20, 25, 30]    # mm
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+for diameter in DIAMETERS:
+    inertia = math.pi * diameter ** 4 / 64
+    polar = 2 * inertia
+    bending = FORCE * (ARM_A ** 3 + ARM_B ** 3) / (3 * YOUNG * inertia)
+    twisting = FORCE * ARM_B ** 2 * ARM_A / (SHEAR * polar)
+    total = bending + twisting
+    verdict = "convient" if total <= LIMIT else "refusé"
+    print(f"d = {diameter} mm : flexion {fr(bending, 3)} + torsion {fr(twisting, 3)} "
+          f"= {fr(total)} mm ({verdict}), part de la torsion {fr(100 * twisting / total, 0)} %")
+chosen = DIAMETERS[-1]
+ideal = math.hypot(FORCE * ARM_A, FORCE * ARM_B)
+stress = 32 * ideal / (math.pi * chosen ** 3)
+print(f"section A, d = {chosen} mm : Mi = {fr(ideal / 1000, 0)} N·m, "
+      f"sigma eq = {fr(stress, 1)} MPa <= {ALLOWED} MPa")
+```
+
+![Exercice 7 : graphe exact de la flèche δC du bout du bras coudé en fonction du diamètre d de 18 à 34 mm, en échelle linéaire : flexion seule (tirets bleus), torsion seule (tirets violets) et total (rouge) ; tirets verts : limite 2 mm ; total 9,35 mm pour 20 mm, 3,83 mm pour 25 mm, 1,85 mm pour 30 mm ; le total passe sous 2 mm vers 29,4 mm](img/cas-coude-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe rouge.** La flèche totale décroît comme $1/d^4$ : de 9,35 mm à 20 mm, elle tombe à 1,85 mm à 30 mm.
+- **Tirets violets et bleus.** La torsion pèse toujours 61 % de la flèche, quel que soit $d$, car les deux termes varient en $1/d^4$.
+- **Tirets verts.** La limite de 2 mm est franchie vers 29,4 mm : 30 mm est le premier diamètre courant au-dessus.
+- **Interprétation.** Dans un bras coudé, on oublie souvent la torsion : ici, elle compte plus que toute la flexion.
 
 # Ce qu'il faut retenir
 
@@ -785,10 +1148,14 @@ print(f"limite F / sin(alpha) = {F / sin_a:.0f} N")
 | Calculer l'énergie d'une structure | $U = \sum \int (N^2/2ES + M_{fz}^2/2EI + M_t^2/2GI_0)\,dx$ | Les formules |
 | Vérifier un calcul d'énergie | Clapeyron : $U = \frac{1}{2} F \delta$ | Exemple travaillé |
 | Trouver le déplacement sous une force | $\delta = \int (M_{fz}/EI)\,(\partial M_{fz}/\partial F)\,dx + \dots$ | Exemple travaillé |
-| Trouver un déplacement sans force | force fictive $Q$, puis $Q = 0$ | Exercice 1 |
-| Trouver une rotation | couple fictif $\Gamma$, puis $\Gamma = 0$ | Exercice 1 |
-| Calculer une réaction hyperstatique | $\partial U / \partial X = 0$ | Exercice 2 |
-| Calculer l'effort dans un tirant | Ménabréa avec l'énergie du tirant $T^2 \ell/(2ES_t)$ | Exercice 3 |
+| Trouver un déplacement sans force | force fictive $Q$, puis $Q = 0$ | Exercices 2 et 4 |
+| Trouver une rotation | couple fictif $\Gamma$, puis $\Gamma = 0$ | Exercice 2 |
+| Calculer une réaction hyperstatique | $\partial U / \partial X = 0$ | Exercices 3 et 5 |
+| Calculer l'effort dans un tirant | Ménabréa avec l'énergie du tirant $T^2 \ell/(2ES_t)$ | Exercice 6 |
+| Contrôler un calcul d'énergie sur une console | $U = F^2 L^3/(6EI)$, puis $\delta = \partial U/\partial F$ et $U = F\,\delta/2$ | Exercice 1 |
+| Déplacer le bout d'une pièce courbe | $ds = R\,d\theta$, $\delta = \int (M/EI)(\partial M/\partial F)\,R\,d\theta$ | Exercice 4 |
+| Lever l'hyperstatisme d'un anneau fermé | symétrie, puis $\partial U/\partial M_0 = 0$ : $\lvert M \rvert_{\max} = F R/\pi$ | Exercice 5 |
+| Flèche d'un bras coudé fléchi et tordu | $\delta = F(a^3 + b^3)/(3EI) + F b^2 a/(G I_0)$ | Exercice 7 |
 | Savoir si l'on néglige le cisaillement | $\delta_T/\delta_M = 3EI/(GA_vL^2)$, petit si $L > 10\,h$ | Les formules |
 
 # Ressources et liens

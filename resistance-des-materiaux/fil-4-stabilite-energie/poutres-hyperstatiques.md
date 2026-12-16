@@ -310,7 +310,7 @@ $$\sigma = -E\,\alpha\,\Delta T$$
 |---|---|---|
 | $h$ | degré d'hyperstatisme | poutre sur trois appuis : $h = 1$ |
 | $r$ | nombre d'inconnues de liaison | encastrement 3, articulation 2, appui simple 1 |
-| $X$ | inconnue hyperstatique (N ou N·mm) | $R_C = 1{,}875$ kN ; moment sur appui $X = 3{,}375$ kN·m (exercice 3) |
+| $X$ | inconnue hyperstatique (N ou N·mm) | $R_C = 1{,}875$ kN ; moment sur appui $X = 3{,}375$ kN·m (exercice 6) |
 | $y_0$, $y_X$ | déplacements dus aux charges seules et à $X$ seule (mm) | $\pm 1{,}449$ mm en $C$ |
 | $R_C$ | réaction de l'appui central (N) | $5\,q\,L/8 = 1{,}875$ kN |
 | $\delta$ | tassement d'un appui (mm) | 1,449 mm annule $R_C$ |
@@ -474,7 +474,86 @@ print(f"sigma tirant = {tension / AREA_TIE:.1f} MPa, "
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Poutre encastrée-appuyée sous charge uniforme
+## Exercice 1 — La tablette d'établi sur trois tréteaux
+
+**Difficulté : 1/5**
+
+**Énoncé.** Une tablette d'établi de $L = 2$ m repose sur trois tréteaux : une articulation en $A$ ($x = 0$), un appui simple en $C$ au milieu et un appui simple en $B$ ($x = L$). Elle porte une charge uniforme $q = 1{,}2$ kN/m.
+
+1. Calculer le degré d'hyperstatisme $h$.
+2. À l'aide des résultats du cours, calculer $R_C$, $R_A$ et $R_B$.
+3. Calculer le moment fléchissant sur l'appui $C$, puis le comparer au moment maximal de la même tablette posée sur deux tréteaux seulement.
+
+**Solution**
+
+1. **Degré.** $r = 2 + 1 + 1 = 4$, $h = r - 3\,p + m = 4 - 3 = 1$.
+2. **Réactions.** $R_C = 5\,q\,L/8 = 1{,}5$ kN ; $R_A = R_B = 3\,q\,L/16 = 0{,}45$ kN ; la somme fait bien $q\,L = 2{,}4$ kN.
+3. **Moments.** $M_{fz}(C) = -q\,L^2/32 = -0{,}15$ kN·m. Sur deux tréteaux : $q\,L^2/8 = 0{,}6$ kN·m, quatre fois plus.
+
+::: demonstration
+
+**Données.** $L = 2$ m ; $q = 1{,}2$ kN/m ; articulation en $A$, appuis simples en $C$ ($x = L/2$) et en $B$.
+
+**On cherche.** $h$, les trois réactions, $M_{fz}(C)$ et le moment maximal sans l'appui central.
+
+**Raisonnement.** Démonstration directe : on compte les inconnues de liaison, puis on applique les formules démontrées dans le cours pour la poutre sur trois appuis.
+
+:::: calcul Tablette sur trois appuis
+- [3] Degré d'hyperstatisme, avec une seule pièce ($p = 1$) et aucune mobilité ($m = 0$) :
+
+  $$h = r - 3\,p + m = (2 + 1 + 1) - 3 + 0 = 1$$
+
+- [3] Réaction de l'appui central, avec $q\,L = 1{,}2 \times 2 = 2{,}4$ kN :
+
+  $$R_C = \frac{5\,q\,L}{8} = \frac{5 \times 2{,}4}{8} = 1{,}5 \text{ kN}$$
+
+- [4] Appuis d'extrémité : $R_A = R_B = 3 \times 2{,}4/16 = 0{,}45$ kN, et $0{,}45 + 1{,}5 + 0{,}45 = 2{,}4$ kN ✓.
+- [4] Moment sur l'appui central : $M_{fz}(C) = -q\,L^2/32 = -1{,}2 \times 4/32 = -0{,}15$ kN·m.
+- [4] Sur deux tréteaux, le moment maximal vaut $q\,L^2/8 = 1{,}2 \times 4/8 = 0{,}6$ kN·m, au milieu.
+- [1] Résultat :
+
+  $$R_C = 1{,}5 \text{ kN} \qquad R_A = R_B = 0{,}45 \text{ kN} \qquad \lvert M_{fz}(C) \rvert = 0{,}15 \text{ kN·m}$$
+
+::::
+
+**Conclusion.** La tablette est hyperstatique de degré 1. Le tréteau du milieu porte 1,5 kN, ceux des bouts 0,45 kN chacun. Le plus grand moment n'est plus que 0,15 kN·m, contre 0,6 kN·m sur deux tréteaux : quatre fois moins.
+
+:::
+
+```python run
+LENGTH = 2.0            # m
+LOAD = 1.2              # kN/m
+UNKNOWNS = 2 + 1 + 1    # articulation + deux appuis simples
+EQUATIONS = 3
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+total = LOAD * LENGTH
+r_c = 5 * total / 8
+r_a = 3 * total / 16
+support_moment = -LOAD * LENGTH ** 2 / 32
+simple_moment = LOAD * LENGTH ** 2 / 8
+print(f"h = {UNKNOWNS - EQUATIONS}")
+print(f"RC = {fr(r_c)} kN, RA = RB = {fr(r_a)} kN, somme = {fr(r_c + 2 * r_a)} kN")
+print(f"Mfz(C) = {fr(support_moment)} kN·m ; sur deux tréteaux : {fr(simple_moment)} kN·m")
+print(f"rapport = {fr(simple_moment / abs(support_moment), 1)}")
+```
+
+![Exercice 1 : tablette d'établi de 2 m sur trois tréteaux A, C, B sous q = 1,2 kN/m ; réactions RA = RB = 0,45 kN et RC = 1,5 kN ; dessous, diagramme exact du moment fléchissant : maximum 0,0844 kN·m en x = 0,375 m et 1,625 m, −0,15 kN·m sur C ; en tirets, la tablette sur deux tréteaux, 0,6 kN·m au milieu](img/hyp-etabli.svg)
+
+**Sur le schéma.**
+
+- **Flèches vertes.** Les réactions : le tréteau du milieu porte 62,5 % de la charge.
+- **Courbe orange.** Le moment change de signe : positif dans chaque travée, négatif sur l'appui central.
+- **Tirets gris.** La même tablette sur deux tréteaux : une seule parabole qui monte à 0,6 kN·m.
+- **Interprétation.** Un appui de plus coupe la portée en deux : le moment, en $L^2$, devient quatre fois plus petit.
+
+## Exercice 2 — Poutre encastrée-appuyée sous charge uniforme
+
+**Difficulté : 2/5**
 
 La passerelle d'atelier du fil 2 (IPE 180, $E\,I = 2{,}766 \times 10^{12}$ N·mm², $L = 4$ m, $q = 3$ kN/m) est maintenant encastrée en $A$ ($x = 0$) dans un voile de béton, et posée en $B$ ($x = L$) sur un appui simple.
 
@@ -564,7 +643,9 @@ print(f"deux appuis : {5 * LOAD * SPAN**4 / (384 * EI):.2f} mm")
 - **Tirets gris.** La poutre sur deux appuis atteint 6 kN·m au milieu.
 - **Interprétation.** Le plus grand $|M_{fz}|$ ne baisse pas (6 kN·m), il change de place ; la flèche, elle, est divisée par 2,4.
 
-## Exercice 2 — Tassement de l'appui central
+## Exercice 3 — Tassement de l'appui central
+
+**Difficulté : 3/5**
 
 La poutre du pont roulant (IPE 220, $E\,I = 5{,}821 \times 10^{12}$ N·mm², $L = 6$ m) repose sur trois appuis $A$, $C$, $B$, palan garé hors de la poutre ; elle ne porte que $q = 0{,}5$ kN/m. Le poteau du milieu, mal fondé, s'enfonce d'un tassement $\delta$.
 
@@ -638,13 +719,182 @@ print(f"sigma thermique = {-YOUNG * ALPHA * DELTA_T:.1f} MPa")
 - **Au-delà de 1,449 mm.** $R_C$ deviendrait négative : un appui simple ne tire pas, la poutre décolle de $C$ et redevient isostatique.
 - **Interprétation.** Un tassement d'un millimètre et demi, invisible à l'œil, change complètement la répartition des charges.
 
-## Exercice 3 — Poutre monorail sur trois appuis (exercice pivot : poutre continue contre poutre isostatique)
+## Exercice 4 — La passerelle encastrée à ses deux bouts
+
+**Difficulté : 3/5**
+
+**Énoncé.** La passerelle d'atelier de l'exercice 2 (IPE 180, $E\,I = 2{,}766 \times 10^{12}$ N·mm², $L = 4$ m, $q = 3$ kN/m) est maintenant encastrée à ses deux bouts $A$ et $B$ dans deux voiles de béton. On néglige l'effort normal.
+
+On coupe les deux encastrements par des articulations : il reste une poutre sur deux appuis, chargée par $q$ et par deux moments d'encastrement égaux, de valeur absolue $X$ (symétrie). D'après le cours, un moment $X$ appliqué à un bout fait tourner ce bout de $X\,L/(3\,E\,I)$ et l'autre bout de $X\,L/(6\,E\,I)$, et soulève le milieu de $X\,L^2/(16\,E\,I)$.
+
+1. Écrire que la rotation en $A$ est nulle ; en déduire $X = q\,L^2/12$.
+2. Calculer le moment sur les encastrements et le moment au milieu.
+3. Calculer la flèche au milieu par superposition.
+4. Comparer à la poutre sur deux appuis (6 kN·m, 3,62 mm) et à la poutre encastrée-appuyée.
+
+**Solution**
+
+1. **Compatibilité.** $q\,L^3/(24\,E\,I) = X\,L/(3\,E\,I) + X\,L/(6\,E\,I) = X\,L/(2\,E\,I)$, d'où $X = q\,L^2/12$.
+2. **Moments.** $M_{fz}(0) = M_{fz}(L) = -q\,L^2/12 = -4$ kN·m ; au milieu, $q\,L^2/8 - q\,L^2/12 = q\,L^2/24 = 2$ kN·m.
+3. **Flèche.** $5\,q\,L^4/(384\,E\,I) - 2 \times X\,L^2/(16\,E\,I) = q\,L^4/(384\,E\,I) \approx 0{,}723$ mm.
+4. **Comparaison.** Le plus grand moment passe de 6 à 4 kN·m, la flèche de 3,62 à 0,723 mm, cinq fois moins ; encastrée-appuyée, on avait 6 kN·m et environ 1,50 mm.
+
+::: demonstration
+
+**Données.** $L = 4\,000$ mm ; $q = 3$ N/mm ; $E\,I = 2{,}766 \times 10^{12}$ N·mm² ; deux encastrements ; formulaire : rotation d'appui sous $q$, $q\,L^3/(24\,E\,I)$, et flèche au milieu, $5\,q\,L^4/(384\,E\,I)$.
+
+**On cherche.** Le moment d'encastrement $X$, le moment au milieu et la flèche au milieu.
+
+**Raisonnement.** Démonstration directe : on libère les rotations des deux bouts, on superpose la poutre sous $q$ et la poutre sous les deux moments $X$, puis on écrit que la rotation en $A$ est nulle.
+
+:::: calcul Poutre encastrée à ses deux bouts
+- [3] En $A$, la charge $q$ fait tourner la section d'un angle que les deux moments doivent annuler :
+
+  $$\frac{q\,L^3}{24\,E\,I} = \frac{X\,L}{3\,E\,I} + \frac{X\,L}{6\,E\,I} = \frac{X\,L}{2\,E\,I}$$
+
+- [4] On multiplie par $2\,E\,I/L$, non nul : $X = q\,L^2/12$.
+- [4] Application numérique : $X = 3 \times 4\,000^2/12 = 4 \times 10^6$ N·mm, soit $-4$ kN·m de moment fléchissant aux deux bouts.
+- [4] Au milieu, le moment isostatique $q\,L^2/8 = 6$ kN·m diminue de $X$ : il reste $6 - 4 = 2$ kN·m.
+- [3] Flèche au milieu : la charge $q$ fait descendre, les deux moments font remonter :
+
+  $$f = \frac{5\,q\,L^4}{384\,E\,I} - 2 \times \frac{X\,L^2}{16\,E\,I} = \frac{5\,q\,L^4 - 4\,q\,L^4}{384\,E\,I} = \frac{q\,L^4}{384\,E\,I}$$
+
+- [4] Application numérique : $3 \times 4\,000^4/(384 \times 2{,}766 \times 10^{12}) \approx 0{,}723$ mm.
+- [1] Résultat :
+
+  $$M_{fz}(0) = -\frac{q\,L^2}{12} = -4 \text{ kN·m} \qquad M_{fz}\left(\frac{L}{2}\right) = \frac{q\,L^2}{24} = 2 \text{ kN·m} \qquad f \approx 0{,}723 \text{ mm}$$
+
+::::
+
+**Conclusion.** Encastrée aux deux bouts, la passerelle a un moment de $-4$ kN·m aux encastrements et de 2 kN·m au milieu. Sa flèche tombe à 0,723 mm, cinq fois moins que sur deux appuis.
+
+:::
+
+```python run
+LENGTH = 4000           # mm
+LOAD = 3.0              # N/mm
+STIFFNESS = 2.766e12    # E I, N·mm2
+SIMPLE_DEFLECTION = 5 / 384     # q L^4 / (E I), poutre sur deux appuis
+MOMENT_LIFT = 1 / 16            # X L^2 / (E I), milieu soulevé par un moment
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+end_moment = LOAD * LENGTH ** 2 / 12
+mid_moment = LOAD * LENGTH ** 2 / 8 - end_moment
+sag = SIMPLE_DEFLECTION * LOAD * LENGTH ** 4 / STIFFNESS
+lift = 2 * MOMENT_LIFT * end_moment * LENGTH ** 2 / STIFFNESS
+print(f"Mfz aux encastrements = {fr(-end_moment / 1e6)} kN·m, au milieu = {fr(mid_moment / 1e6)} kN·m")
+print(f"flèche = {fr(sag)} − {fr(lift)} = {fr(sag - lift, 3)} mm")
+print(f"rapport à la poutre sur deux appuis : {fr(sag / (sag - lift), 1)}")
+```
+
+![Exercice 4 : passerelle IPE 180 de 4 m encastrée à ses deux bouts, q = 3 kN/m ; diagramme exact du moment fléchissant Mfz(x) = −4 + 6 x − 1,5 x² (kN·m, x en m) : −4 kN·m aux encastrements, nul en x ≈ 0,845 m et 3,155 m, 2 kN·m au milieu ; en tirets gris, la poutre sur deux appuis : 6 kN·m au milieu ; flèche 0,723 mm au lieu de 3,62 mm](img/hyp-biencastree.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La même parabole que sur deux appuis, descendue de 4 kN·m : c'est l'effet des deux moments d'encastrement.
+- **Points rouges.** $-4$ kN·m aux encastrements : c'est là que la poutre travaille le plus.
+- **Point vert.** 2 kN·m au milieu, contre 6 kN·m pour la poutre sur deux appuis (tirets).
+- **Interprétation.** Encastrer les deux bouts répartit le moment entre appuis et travée : le maximum baisse d'un tiers et la flèche est divisée par 5.
+
+## Exercice 5 — Deux poutres croisées sous un treuil
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un treuil de levage est suspendu au croisement de deux poutres posées l'une sur l'autre, chacune sur deux appuis simples et croisées en leur milieu $O$ :
+
+- la poutre 1, un IPE 180 de $L_1 = 4$ m ($E\,I_1 = 2{,}766 \times 10^{12}$ N·mm², $W_{el} = 146{,}3$ cm³) ;
+- la poutre 2, un IPE 220 de $L_2 = 6$ m ($E\,I_2 = 5{,}821 \times 10^{12}$ N·mm², $W_{el} = 252$ cm³).
+
+Le treuil applique $P = 20$ kN en $O$ ; on néglige le poids des poutres. La part $P_1$ portée par la poutre 1 et la part $P_2$ portée par la poutre 2 sont inconnues.
+
+1. Pourquoi la statique seule ne suffit-elle pas ? Quel est le degré d'hyperstatisme ?
+2. Écrire la compatibilité au point $O$ ; en déduire $P_1$ et $P_2$.
+3. Calculer la flèche en $O$, puis la contrainte maximale dans chaque poutre.
+4. Comparer avec le cas où l'IPE 180 porterait seul le treuil.
+
+**Solution**
+
+1. **Degré.** Une seule équation utile, $P_1 + P_2 = P$, pour deux inconnues : $h = 1$.
+2. **Partage.** Les deux poutres descendent de la même flèche en $O$ : chacune prend une part proportionnelle à sa raideur $k = 48\,E\,I/L^3$. $k_1 \approx 2\,074{,}5$ N/mm, $k_2 \approx 1\,293{,}6$ N/mm, d'où $P_1 \approx 12{,}32$ kN et $P_2 \approx 7{,}68$ kN.
+3. **Flèche et contraintes.** $f = P/(k_1 + k_2) \approx 5{,}94$ mm ; $M_1 = P_1 L_1/4 \approx 12{,}32$ kN·m, $\sigma_1 \approx 84{,}2$ MPa ; $M_2 \approx 11{,}52$ kN·m, $\sigma_2 \approx 45{,}7$ MPa.
+4. **Seul.** L'IPE 180 seul aurait $\sigma \approx 136{,}7$ MPa : le croisement le soulage de 38 %.
+
+::: demonstration
+
+**Données.** $P = 20\,000$ N ; $L_1 = 4\,000$ mm, $E\,I_1 = 2{,}766 \times 10^{12}$ N·mm², $W_1 = 146\,300$ mm³ ; $L_2 = 6\,000$ mm, $E\,I_2 = 5{,}821 \times 10^{12}$ N·mm², $W_2 = 252\,000$ mm³ ; formulaire : flèche au milieu sous une force centrée, $F\,L^3/(48\,E\,I)$.
+
+**On cherche.** $P_1$, $P_2$, la flèche commune en $O$ et les contraintes maximales.
+
+**Raisonnement.** Démonstration directe : on isole le treuil (PFS), on écrit que les deux poutres ont la même flèche en $O$ (compatibilité), puis on résout le système de deux équations linéaires.
+
+:::: calcul Partage de la charge entre deux poutres croisées
+- [3] Raideur de chaque poutre au milieu, inverse de la flèche sous une force unité :
+
+  $$k_1 = \frac{48\,E\,I_1}{L_1^3} = \frac{48 \times 2{,}766 \times 10^{12}}{4\,000^3} \approx 2\,074{,}5 \text{ N/mm}$$
+
+- [4] De même, $k_2 = 48 \times 5{,}821 \times 10^{12}/6\,000^3 \approx 1\,293{,}6$ N/mm.
+- [3] Compatibilité, $P_1/k_1 = P_2/k_2 = f$, et PFS, $P_1 + P_2 = P$ ; on additionne :
+
+  $$f = \frac{P}{k_1 + k_2} = \frac{20\,000}{3\,368{,}1} \approx 5{,}94 \text{ mm}$$
+
+- [4] Donc $P_1 = k_1\,f \approx 12\,319$ N et $P_2 = k_2\,f \approx 7\,681$ N.
+- [4] Moments au milieu : $M_1 = P_1\,L_1/4 \approx 12{,}32 \times 10^6$ N·mm et $M_2 = P_2\,L_2/4 \approx 11{,}52 \times 10^6$ N·mm.
+- [4] Contraintes : $\sigma_1 = 12{,}32 \times 10^6/146\,300 \approx 84{,}2$ MPa et $\sigma_2 = 11{,}52 \times 10^6/252\,000 \approx 45{,}7$ MPa ; seul, l'IPE 180 aurait $20\,000 \times 1\,000/146\,300 \approx 136{,}7$ MPa.
+- [1] Résultat :
+
+  $$P_1 \approx 12{,}32 \text{ kN} \qquad P_2 \approx 7{,}68 \text{ kN} \qquad f \approx 5{,}94 \text{ mm}$$
+
+::::
+
+**Conclusion.** La poutre courte, la plus raide, prend 12,32 kN, la longue 7,68 kN, et le croisement descend de 5,94 mm. L'IPE 180 travaille à 84,2 MPa au lieu de 136,7 MPa s'il était seul.
+
+:::
+
+```python run
+LOAD = 20000            # N
+BEAMS = [("IPE 180", 4000, 2.766e12, 146300),    # nom, L (mm), E I (N·mm2), Wel (mm3)
+         ("IPE 220", 6000, 5.821e12, 252000)]
+MIDSPAN = 48            # flèche au milieu : F L^3 / (48 E I)
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+stiffness = [MIDSPAN * ei / length ** 3 for _, length, ei, _ in BEAMS]
+deflection = LOAD / sum(stiffness)
+print(f"k1 = {fr(stiffness[0])} N/mm, k2 = {fr(stiffness[1])} N/mm, f = {fr(deflection, 2)} mm")
+for (name, length, _, modulus), k in zip(BEAMS, stiffness):
+    share = k * deflection
+    moment = share * length / 4
+    print(f"{name} : P = {fr(share / 1000, 2)} kN, M = {fr(moment / 1e6, 2)} kN·m, "
+          f"sigma = {fr(moment / modulus)} MPa")
+name, length, _, modulus = BEAMS[0]
+print(f"{name} seul : sigma = {fr(LOAD * length / 4 / modulus)} MPa")
+```
+
+![Exercice 5 : deux poutres croisées en leur milieu O, vues de dessus à l'échelle : poutre 1, IPE 180 de 4 m, et poutre 2, IPE 220 de 6 m, sur appuis simples ; treuil P = 20 kN en O ; à droite, modèle de deux ressorts en parallèle : k1 ≈ 2 074,5 N/mm prend P1 ≈ 12,32 kN, k2 ≈ 1 293,6 N/mm prend P2 ≈ 7,68 kN, flèche commune f ≈ 5,94 mm ; contraintes 84,2 MPa et 45,7 MPa](img/hyp-croisees.svg)
+
+**Sur le schéma.**
+
+- **Vue de dessus.** Les deux poutres se touchent en $O$ seulement : c'est là qu'elles se partagent le treuil.
+- **Ressorts.** Deux ressorts en parallèle ont le même déplacement : chacun prend une part proportionnelle à sa raideur.
+- **Barres.** La poutre courte porte 62 % de la charge, bien qu'elle soit la plus petite.
+- **Interprétation.** Dans une structure hyperstatique, la charge va vers ce qui est raide : une poutre courte, en $1/L^3$, attire l'effort.
+
+## Exercice 6 — Poutre monorail sur trois appuis
+
+**Difficulté : 4/5**
 
 La poutre du pont roulant du fil 2 ($L = 6$ m, $P = 10$ kN, $q = 0{,}5$ kN/m) a demandé un IPE 220 en rigidité ($f = 9{,}18$ mm $\le L/500 = 12$ mm), alors que l'IPE 180 suffisait en résistance (17,25 kN·m, 117,9 MPa).
 
 On la réalise ici en **poutre monorail fixe**, boulonnée sur trois appuis $A$, $C$ (au milieu) et $B$, qui la retiennent vers le haut comme vers le bas. On étudie le palan au milieu de la travée $AC$, en $x = 1{,}5$ m. Acier S235, $s = 1{,}5$, $R_{pe} \approx 156{,}7$ MPa.
 
-![Montage de l'exercice pivot : poutre monorail de 6 m boulonnée sur trois appuis A, C, B, deux travées de 3 m, charge répartie q = 0,5 kN/m, palan P = 10 kN au milieu de la travée AC, en x = 1,5 m](img/hyp2-montage-ex3.svg)
+![Exercice 6, montage : poutre monorail de 6 m boulonnée sur trois appuis A, C, B, deux travées de 3 m, charge répartie q = 0,5 kN/m, palan P = 10 kN au milieu de la travée AC, en x = 1,5 m](img/hyp2-montage-ex3.svg)
 
 1. Prendre comme inconnue le moment sur l'appui $C$ et écrire la compatibilité des rotations ; calculer $X$.
 2. En déduire les réactions et les diagrammes ; comparer le moment maximal à 17,25 kN·m.
@@ -754,7 +1004,7 @@ for i in range(1, POSITIONS):
 print(f"palan déplacé dans AC : |Mfz| max = {worst / 1e6:.2f} kN·m")
 ```
 
-![Exercice pivot, graphes exacts : Ty de −4,625 kN en A, saut de 10 kN sous le palan, saut de −8,75 kN sur C, −0,375 kN en B ; Mfz 6,375 kN·m sous le palan et −3,375 kN·m sur C, contre 17,25 kN·m pour la poutre isostatique ; déformée en IPE 180, −1,54 mm sous le palan, +0,50 mm au milieu de CB, contre −9,18 mm pour la poutre isostatique en IPE 220](img/hyp2-graphe-ex3.svg)
+![Exercice 6, graphes exacts : Ty de −4,625 kN en A, saut de 10 kN sous le palan, saut de −8,75 kN sur C, −0,375 kN en B ; Mfz 6,375 kN·m sous le palan et −3,375 kN·m sur C, contre 17,25 kN·m pour la poutre isostatique ; déformée en IPE 180, −1,54 mm sous le palan, +0,50 mm au milieu de CB, contre −9,18 mm pour la poutre isostatique en IPE 220](img/hyp2-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -766,6 +1016,118 @@ print(f"palan déplacé dans AC : |Mfz| max = {worst / 1e6:.2f} kN·m")
 **Décision : avec un troisième appui boulonné, l'IPE 180 suffit (43,6 MPa, 1,54 mm), au lieu de l'IPE 220 de la poutre isostatique ; on économise 7,4 kg/m, soit 44 kg sur 6 m.**
 
 **En échange, il faut un poteau de plus, des appuis qui retiennent la poutre vers le haut, et un poteau central qui ne tasse pas : en IPE 180, un tassement de 2 mm retire déjà $48\,E\,I\,\delta/L^3 \approx 1{,}23$ kN à $R_C$.**
+
+## Exercice 7 — Le convoyeur aérien près du four (exercice pivot : poteau central chauffé et soulèvement des appuis)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Le rail d'un convoyeur aérien est une poutre IPE 220 de $L = 6$ m ($E\,I = 5{,}821 \times 10^{12}$ N·mm²), sous une charge répartie $q = 0{,}5$ kN/m. Elle repose sur trois poteaux de $h = 3$ m : $A$ et $B$ aux bouts, $C$ au milieu. Les appuis $A$ et $B$ sont simplement posés.
+
+Le poteau central, articulé à ses deux bouts, est un tube rond 42,4 × 3,2 en S235 ($S = 394$ mm², $I = 76\,200$ mm⁴). Il est voisin d'un four : il chauffe de $\Delta\theta$, alors que la poutre et les deux autres poteaux restent froids. On prend $E = 210\,000$ MPa et $\alpha = 12 \times 10^{-6}$ par °C ; les poteaux $A$ et $B$ sont supposés indéformables.
+
+1. Le haut du poteau $C$ monte de sa dilatation et descend de son raccourcissement élastique sous $R_C$. Écrire la compatibilité en $C$ et en tirer $R_C$.
+2. Calculer $R_C$, puis $R_A = R_B$, à froid et pour $\Delta\theta = 30$ °C.
+3. À partir de quel échauffement les appuis $A$ et $B$ se soulèvent-ils ?
+4. Vérifier le poteau central au flambement à 30 °C, avec $s = 3$.
+
+![Exercice 7 : convoyeur aérien à l'échelle, poutre IPE 220 de 6 m sur trois poteaux de 3 m, A et B aux bouts, C au milieu, q = 0,5 kN/m ; le poteau C, tube 42,4 × 3,2, est chauffé par le four de Δθ = 30 °C et s'allonge de 1,08 mm ; à 30 °C, RC ≈ 3,13 kN et RA = RB ≈ −0,06 kN : les bouts de la poutre se soulèvent](img/hyp-convoyeur-montage.svg)
+
+**Rappel.** [Dilatation thermique](../../physique/fil-6-thermique/dilatation-thermique.md) : une barre de longueur $L$ chauffée de $\Delta\theta$ s'allonge, si rien ne la retient, de $\Delta L = \alpha\,L\,\Delta\theta$.
+
+**Rappel.** [Flambement](flambement.md) : une barre comprimée articulée à ses deux bouts, de longueur $L$, flambe sous $P_{cr} = \pi^2 E I/L^2$ ; la formule vaut si l'élancement $\lambda = L/i$ dépasse 93,9 pour le S235.
+
+**Solution**
+
+1. **Compatibilité.** $R_C\,L^3/(48\,E\,I) - 5\,q\,L^4/(384\,E\,I) = \alpha\,h\,\Delta\theta - R_C\,h/(E\,S)$, d'où $R_C = (5\,q\,L^4/(384\,E\,I) + \alpha\,h\,\Delta\theta)/(L^3/(48\,E\,I) + h/(E\,S))$.
+2. **Réactions.** À froid : $R_C \approx 1\,791$ N, $R_A = R_B \approx 604{,}5$ N. À 30 °C, le poteau s'allonge de 1,08 mm : $R_C \approx 3\,125$ N et $R_A = R_B \approx -62{,}7$ N.
+3. **Soulèvement.** $R_A = 0$ quand $R_C = q\,L = 3\,000$ N, soit pour $\Delta\theta \approx 27{,}2$ °C.
+4. **Flambement.** $P_{cr} = \pi^2 E I/h^2 \approx 17\,548$ N, soit 5,61 fois $R_C$ ; $\lambda \approx 215{,}7 \geq 93{,}9$ : Euler s'applique, le poteau tient.
+
+**Décision : le poteau central résiste (5,61 fois l'effort au flambement), mais dès 27,2 °C d'échauffement la poutre se soulève de ses appuis d'extrémité ; on boulonne la poutre sur les poteaux A et B, ou l'on protège le poteau C du four.**
+
+::: demonstration
+
+**Données.** $L = 6\,000$ mm ; $q = 0{,}5$ N/mm ; $E\,I = 5{,}821 \times 10^{12}$ N·mm² ; $h = 3\,000$ mm ; $S = 394$ mm² ; $I = 76\,200$ mm⁴ ; $E = 210\,000$ MPa ; $\alpha = 12 \times 10^{-6}$ par °C ; $\Delta\theta = 30$ °C ; $s = 3$.
+
+**On cherche.** $R_C(\Delta\theta)$, $R_A = R_B$, l'échauffement de soulèvement et la sécurité au flambement du poteau $C$.
+
+**Raisonnement.** Démonstration directe : on écrit que le haut du poteau et le point $C$ de la poutre ont le même déplacement vertical, chaque déplacement étant obtenu par superposition ; puis on applique le PFS et la formule d'Euler.
+
+:::: calcul Poutre sur trois appuis avec poteau central chauffé
+- [3] Point $C$ de la poutre (vers le haut positif) et haut du poteau, qui s'allonge et se raccourcit sous $R_C$ :
+
+  $$y_C = \frac{R_C\,L^3}{48\,E\,I} - \frac{5\,q\,L^4}{384\,E\,I} \qquad y_C = \alpha\,h\,\Delta\theta - \frac{R_C\,h}{E\,S}$$
+
+- [4] Souplesses : $L^3/(48\,E\,I) \approx 7{,}731 \times 10^{-4}$ mm/N et $h/(E\,S) \approx 0{,}363 \times 10^{-4}$ mm/N, de somme $8{,}093 \times 10^{-4}$ mm/N ; flèche isostatique $5\,q\,L^4/(384\,E\,I) \approx 1{,}449$ mm.
+- [3] On égale les deux expressions et on isole $R_C$, pour $\Delta\theta = 30$ °C ($\alpha\,h\,\Delta\theta = 1{,}08$ mm) :
+
+  $$R_C = \frac{1{,}449 + 1{,}08}{8{,}093 \times 10^{-4}} \approx 3\,125 \text{ N}$$
+
+- [4] À froid, $R_C = 1{,}449/(8{,}093 \times 10^{-4}) \approx 1\,791$ N ; le PFS donne $R_A = R_B = (q\,L - R_C)/2$, soit 604,5 N à froid et $(3\,000 - 3\,125)/2 \approx -62{,}7$ N à 30 °C.
+- [4] Soulèvement quand $R_C = 3\,000$ N : $\alpha\,h\,\Delta\theta = 3\,000 \times 8{,}093 \times 10^{-4} - 1{,}449 \approx 0{,}978$ mm, donc $\Delta\theta \approx 0{,}978/0{,}036 \approx 27{,}2$ °C.
+- [3] Poteau articulé aux deux bouts, $L_f = h$ :
+
+  $$P_{cr} = \frac{\pi^2 \times 210\,000 \times 76\,200}{3\,000^2} \approx 17\,548 \text{ N}$$
+
+- [4] Sécurité : $17\,548/3\,125 \approx 5{,}61 \geq 3$ ; $i = \sqrt{76\,200/394} \approx 13{,}91$ mm et $\lambda = 3\,000/13{,}91 \approx 215{,}7 \geq 93{,}9$.
+- [1] Résultat :
+
+  $$R_C \approx 3\,125 \text{ N} \qquad R_A = R_B \approx -62{,}7 \text{ N} \qquad \Delta\theta_{\text{soulèvement}} \approx 27{,}2 \text{ °C}$$
+
+::::
+
+**Conclusion.** À froid, le poteau central porte 1 791 N et chaque bout 604,5 N.
+
+Chauffé de 30 °C, il s'allonge de 1,08 mm et soulève la poutre : $R_C$ passe à 3 125 N et les bouts devraient tirer la poutre vers le bas ($-62{,}7$ N). Le soulèvement commence à 27,2 °C ; le poteau, lui, garde une sécurité de 5,61 au flambement.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000          # MPa
+BEAM_STIFFNESS = 5.821e12   # E I de l'IPE 220, N·mm2
+SPAN = 6000             # mm
+LOAD = 0.5              # N/mm
+POST_HEIGHT = 3000      # mm
+POST_AREA = 394         # mm2, tube 42,4 × 3,2
+POST_INERTIA = 76200    # mm4
+EXPANSION = 12e-6       # par °C
+HEATING = 30            # °C
+SAFETY = 3
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+beam_flex = SPAN ** 3 / (48 * BEAM_STIFFNESS)
+post_flex = POST_HEIGHT / (YOUNG * POST_AREA)
+sag = 5 * LOAD * SPAN ** 4 / (384 * BEAM_STIFFNESS)
+total = LOAD * SPAN
+for rise in (0, HEATING):
+    growth = EXPANSION * POST_HEIGHT * rise
+    r_c = (sag + growth) / (beam_flex + post_flex)
+    r_a = (total - r_c) / 2
+    print(f"échauffement {rise} °C : allongement {fr(growth, 2)} mm, "
+          f"RC = {fr(r_c)} N, RA = RB = {fr(r_a, 1)} N")
+lift_off = (total * (beam_flex + post_flex) - sag) / (EXPANSION * POST_HEIGHT)
+print(f"soulèvement des bouts à partir de {fr(lift_off, 1)} °C")
+r_c = (sag + EXPANSION * POST_HEIGHT * HEATING) / (beam_flex + post_flex)
+critical = math.pi ** 2 * YOUNG * POST_INERTIA / POST_HEIGHT ** 2
+slenderness = POST_HEIGHT / math.sqrt(POST_INERTIA / POST_AREA)
+print(f"poteau : Pcr = {fr(critical)} N, sécurité = {fr(critical / r_c, 2)} "
+      f"(il faut {SAFETY}), lambda = {fr(slenderness, 1)}")
+```
+
+![Exercice 7 : graphe exact des réactions en fonction de l'échauffement Δθ du poteau central, de 0 à 40 °C : RC (bleu) monte de 1 791 N à froid à 3 125 N à 30 °C ; RA = RB (rouge) descend de 604,5 N à −62,7 N et s'annule à 27,2 °C ; au-delà, zone grisée : les bouts de la poutre se soulèvent](img/hyp-convoyeur-graphe.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** $R_C$ croît de 44,5 N par degré : chaque degré allonge le poteau de 0,036 mm.
+- **Droite rouge.** $R_A = R_B$ baisse de moitié moins vite, car la charge totale reste 3 kN.
+- **Zone grisée.** Au-delà de 27,2 °C, $R_A$ devient négatif : un appui simplement posé ne peut pas tirer, la poutre décolle.
+- **Interprétation.** Une poutre hyperstatique ressent le moindre déplacement d'appui : 1 mm de dilatation suffit à changer tout le partage des charges.
 
 # Ce qu'il faut retenir
 
@@ -792,12 +1154,16 @@ print(f"palan déplacé dans AC : |Mfz| max = {worst / 1e6:.2f} kN·m")
 |---|---|---|
 | Savoir si la statique suffit | $h = r - 3\,p + m$ | Les formules |
 | Lever un hyperstatisme de degré 1 | supprimer un appui, $y_0 + y_X = 0$ | Les formules |
-| Poutre encastrée-appuyée | $R_B = 3\,q\,L/8$, $M_{fz}(0) = -q\,L^2/8$ | Exercice 1 |
+| Poutre encastrée-appuyée | $R_B = 3\,q\,L/8$, $M_{fz}(0) = -q\,L^2/8$ | Exercice 2 |
 | Poutre sur trois appuis | $R_C = 5\,q\,L/8$, $R_A = R_B = 3\,q\,L/16$ | Les formules |
-| Poutre continue avec une charge ponctuelle | moment sur appui, $2\,X\,\ell/3 = \sum$ rotations $\times E\,I$ | Exercice 3 |
+| Poutre continue avec une charge ponctuelle | moment sur appui, $2\,X\,\ell/3 = \sum$ rotations $\times E\,I$ | Exercice 6 |
 | Bras soutenu par un tirant | $T = F\,c_b\,\sin\alpha / (c_t + c_b\,\sin^2\alpha + c_a\,\cos^2\alpha)$ | Exemple travaillé |
-| Effet d'un tassement | $R_C = 5\,q\,L/8 - 48\,E\,I\,\delta/L^3$ | Exercice 2 |
+| Effet d'un tassement | $R_C = 5\,q\,L/8 - 48\,E\,I\,\delta/L^3$ | Exercice 3 |
 | Dilatation empêchée | $\sigma = -E\,\alpha\,\Delta T$ | Les formules |
+| Appliquer les formules de la poutre sur trois appuis | $R_C = 5\,q\,L/8$, $M_{fz}(C) = -q\,L^2/32$ | Exercice 1 |
+| Poutre encastrée à ses deux bouts | rotation nulle aux bouts : $M_{fz}(0) = -q\,L^2/12$, flèche $q\,L^4/(384\,E\,I)$ | Exercice 4 |
+| Partager une charge entre deux poutres croisées | même flèche : part proportionnelle à la raideur $48\,E\,I/L^3$ | Exercice 5 |
+| Appui qui se dilate ou s'écrase | compatibilité avec $\alpha\,h\,\Delta\theta - R\,h/(E\,S)$, puis contrôle du soulèvement | Exercice 7 |
 
 # Ressources et liens
 
