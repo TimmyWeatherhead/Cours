@@ -18,7 +18,7 @@ resume: Le moteur électrique convertit la puissance électrique, P = √3 U I c
 ::: niveau Première
 Une machine de production se lit comme une **chaîne d'énergie** : une suite d'appareils, des convertisseurs, dont chacun reçoit de l'énergie du précédent et la transmet au suivant, sous la même forme ou sous une autre. Le réseau fournit l'énergie électrique. Le variateur règle la fréquence du courant qui alimente le moteur, c'est-à-dire le nombre de cycles qu'il effectue chaque seconde, comme pour les signaux périodiques vus en Seconde. Le moteur convertit l'énergie électrique en énergie mécanique : il fait tourner un arbre. Le réducteur, un train d'engrenages, ralentit cette rotation et rend l'effort de rotation plus grand. Au bout, le tambour d'un convoyeur ou la broche d'une machine fait le travail utile.
 
-En Première, on a fait le bilan de puissance d'un circuit et défini le **rendement** d'un convertisseur, $\eta = \dfrac{P_{\text{utile}}}{P_{\text{absorbée}}}$ (lettre grecque « êta »). Chaque bloc perd une part de la puissance qu'il reçoit, presque toujours en chaleur : par effet Joule dans les fils de cuivre des bobinages du moteur, par frottement dans les engrenages. Exemple du cours (exercice 3) : le moteur du convoyeur absorbe ≈ 5 889 W et en fournit ≈ 5 300 W à son arbre, $\eta_1 = 0{,}9$ ; il perd ≈ 589 W. Le réducteur reçoit ces ≈ 5 300 W et en fournit ≈ 5 035 W au tambour, $\eta_2 = 0{,}95$. Comme chaque bloc reçoit la puissance utile du précédent, le rendement des deux blocs ensemble s'écrit :
+En Première, on a fait le bilan de puissance d'un circuit et défini le **rendement** d'un convertisseur, $\eta = \dfrac{P_{\text{utile}}}{P_{\text{absorbée}}}$ (lettre grecque « êta »). Chaque bloc perd une part de la puissance qu'il reçoit, presque toujours en chaleur : par effet Joule dans les fils de cuivre des bobinages du moteur, par frottement dans les engrenages. Exemple du cours (exercice 6) : le moteur du convoyeur absorbe ≈ 5 889 W et en fournit ≈ 5 300 W à son arbre, $\eta_1 = 0{,}9$ ; il perd ≈ 589 W. Le réducteur reçoit ces ≈ 5 300 W et en fournit ≈ 5 035 W au tambour, $\eta_2 = 0{,}95$. Comme chaque bloc reçoit la puissance utile du précédent, le rendement des deux blocs ensemble s'écrit :
 
 $$\eta = \frac{P_{\text{tambour}}}{P_{\text{absorbée}}} = \frac{P_{\text{tambour}}}{P_{\text{arbre}}} \times \frac{P_{\text{arbre}}}{P_{\text{absorbée}}} = \eta_2 \times \eta_1 = 0{,}95 \times 0{,}9 = 0{,}855$$
 
@@ -28,7 +28,7 @@ On vérifie : $5\,035 \div 5\,889 \approx 0{,}855$. Le rendement de la chaîne e
 ::: niveau Terminale
 Une machine de production se lit comme une **chaîne d'énergie**, ou chaîne de puissance : chaque bloc convertit ou transmet la puissance qu'il reçoit du précédent. Le réseau fournit la puissance électrique. Le variateur règle la fréquence de la tension qui alimente le moteur. Le moteur convertit la puissance électrique en puissance mécanique de rotation. Le réducteur ralentit cette rotation et augmente le **couple**, l'effet de rotation exercé sur l'arbre, défini plus bas. Au bout, le tambour d'un convoyeur ou la broche d'une machine fait le travail utile.
 
-Chaque bloc a un rendement $\eta = P_{\text{utile}} / P_{\text{absorbée}}$ inférieur à 1 : la différence est dissipée, presque toujours en chaleur, par effet Joule dans les bobinages et par frottement dans les engrenages. Comme chaque bloc reçoit la puissance utile du précédent, les rendements se multiplient. Exemple du cours (exercice 3) : le moteur du convoyeur, $\eta_1 = 0{,}9$, est suivi de son réducteur, $\eta_2 = 0{,}95$ ; ensemble, $\eta = 0{,}9 \times 0{,}95 = 0{,}855$ : des ≈ 5 889 W absorbés au réseau, ≈ 5 035 W arrivent au tambour. Le couple n'est pas au programme de physique-chimie de Terminale générale : il l'est en Terminale STI2D (moment d'un couple) et en sciences de l'ingénieur.
+Chaque bloc a un rendement $\eta = P_{\text{utile}} / P_{\text{absorbée}}$ inférieur à 1 : la différence est dissipée, presque toujours en chaleur, par effet Joule dans les bobinages et par frottement dans les engrenages. Comme chaque bloc reçoit la puissance utile du précédent, les rendements se multiplient. Exemple du cours (exercice 6) : le moteur du convoyeur, $\eta_1 = 0{,}9$, est suivi de son réducteur, $\eta_2 = 0{,}95$ ; ensemble, $\eta = 0{,}9 \times 0{,}95 = 0{,}855$ : des ≈ 5 889 W absorbés au réseau, ≈ 5 035 W arrivent au tambour. Le couple n'est pas au programme de physique-chimie de Terminale générale : il l'est en Terminale STI2D (moment d'un couple) et en sciences de l'ingénieur.
 :::
 
 ::: niveau BAC+1
@@ -112,19 +112,19 @@ Cette petite différence s'appelle le **glissement**.
 
 <!-- zone-niveau couple-courant : Première → BAC+1 -->
 ::: niveau Première
-Pour faire tourner un arbre, la valeur de la force ne suffit pas : la distance entre la force et l'axe compte aussi, comme avec une clé plus ou moins longue. Une force $F$, tangente au tambour du convoyeur, appliquée à la distance $r$ de son axe, exerce un effet de rotation mesuré par le **couple** $C = F \times r$, en newtons-mètres (N·m). Exemple du cours (exercice 3) : la bande tire ≈ 3 316 N sur le tambour de rayon 0,2 m, ce qui correspond à un couple ≈ 663 N·m. La vitesse de rotation se mesure par la **vitesse angulaire** $\omega$ (lettre grecque « oméga ») : l'angle, en radians, dont l'arbre tourne chaque seconde. Un tour vaut $2\pi$ radians, donc à 1 450 tr/min, $\omega = 2\pi \times 1\,450 \div 60 \approx 151{,}8$ rad/s. Le couple et la vitesse angulaire ne sont pas au programme de physique-chimie de Première générale : ils sont étudiés en sciences de l'ingénieur dès la Première et en physique-chimie de Terminale STI2D ; le radian est vu en mathématiques en Première. La partie [la puissance d'une rotation](../fil-3-energie-puissance/puissance-rendement.md) du fil 3 en donne le détail.
+Pour faire tourner un arbre, la valeur de la force ne suffit pas : la distance entre la force et l'axe compte aussi, comme avec une clé plus ou moins longue. Une force $F$, tangente au tambour du convoyeur, appliquée à la distance $r$ de son axe, exerce un effet de rotation mesuré par le **couple** $C = F \times r$, en newtons-mètres (N·m). Exemple du cours (exercice 6) : la bande tire ≈ 3 316 N sur le tambour de rayon 0,2 m, ce qui correspond à un couple ≈ 663 N·m. La vitesse de rotation se mesure par la **vitesse angulaire** $\omega$ (lettre grecque « oméga ») : l'angle, en radians, dont l'arbre tourne chaque seconde. Un tour vaut $2\pi$ radians, donc à 1 450 tr/min, $\omega = 2\pi \times 1\,450 \div 60 \approx 151{,}8$ rad/s. Le couple et la vitesse angulaire ne sont pas au programme de physique-chimie de Première générale : ils sont étudiés en sciences de l'ingénieur dès la Première et en physique-chimie de Terminale STI2D ; le radian est vu en mathématiques en Première. La partie [la puissance d'une rotation](../fil-3-energie-puissance/puissance-rendement.md) du fil 3 en donne le détail.
 
 La puissance mécanique sur l'arbre vaut $P = C \times \omega$. On la retrouve avec les outils de Première : la puissance est l'énergie transférée chaque seconde, et une force qui pousse dans le sens du mouvement, à la vitesse $v$, transfère chaque seconde le travail $F \times v$ ; la bande, qui tire ≈ 3 316 N à ≈ 1,52 m/s, reçoit ainsi ≈ 5 035 W. Pour une même puissance, un arbre lent exerce un grand couple et un arbre rapide un petit couple. Le moteur fournit ≈ 5 300 W à ≈ 151,8 rad/s, soit $5\,300 \div 151{,}8 \approx 35$ N·m ; le tambour reçoit presque autant, ≈ 5 035 W, mais tourne 20 fois moins vite : son couple vaut ≈ 663 N·m. C'est pourquoi on place un réducteur après le moteur : il divise la vitesse par 20 et multiplie le couple par $20 \times 0{,}95 = 19$ seulement, à cause de ses pertes.
 
-Dans un moteur à courant continu, le couple est proportionnel à l'intensité du courant : $C = k \times I$. Exemple du cours (exercice 2) : avec $k = 0{,}6$ N·m/A, un courant de 9 A donne $0{,}6 \times 9 = 5{,}4$ N·m. Mesurer l'intensité, c'est donc mesurer l'effort que la machine demande au moteur. Le moteur n'est pas au programme de physique-chimie de la voie générale ; en Première STI2D, le modèle du moteur à courant continu est proposé comme exemple de mini-projet.
+Dans un moteur à courant continu, le couple est proportionnel à l'intensité du courant : $C = k \times I$. Exemple du cours (exercice 3) : avec $k = 0{,}6$ N·m/A, un courant de 9 A donne $0{,}6 \times 9 = 5{,}4$ N·m. Mesurer l'intensité, c'est donc mesurer l'effort que la machine demande au moteur. Le moteur n'est pas au programme de physique-chimie de la voie générale ; en Première STI2D, le modèle du moteur à courant continu est proposé comme exemple de mini-projet.
 :::
 
 ::: niveau Terminale
 La puissance mécanique sur l'arbre s'écrit $P = C \omega$, comme dans le [fil 3](../fil-3-energie-puissance/puissance-rendement.md) : $C$ est le **couple** sur l'arbre, en N·m, et $\omega$ la **vitesse angulaire**, en rad/s. Une force $F$ tangente au tambour, à la distance $r$ de l'axe, exerce le couple $C = F \times r$. Ni le couple ni la vitesse angulaire ne sont au programme de physique-chimie de Terminale générale ; la Terminale STI2D les étudie (moment d'un couple, relation entre vitesse linéaire et vitesse angulaire), ainsi que la caractéristique mécanique d'un moteur.
 
-À puissance égale, un moteur lent donne un grand couple et un moteur rapide un petit couple. Exemple du cours (exercice 3) : le moteur fournit ≈ 5 300 W à ≈ 151,8 rad/s, soit ≈ 35 N·m ; le tambour reçoit ≈ 5 035 W mais tourne 20 fois moins vite, à ≈ 7,59 rad/s, soit ≈ 663 N·m. C'est pourquoi on place un réducteur après le moteur : il divise la vitesse et multiplie le couple, aux pertes près.
+À puissance égale, un moteur lent donne un grand couple et un moteur rapide un petit couple. Exemple du cours (exercice 6) : le moteur fournit ≈ 5 300 W à ≈ 151,8 rad/s, soit ≈ 35 N·m ; le tambour reçoit ≈ 5 035 W mais tourne 20 fois moins vite, à ≈ 7,59 rad/s, soit ≈ 663 N·m. C'est pourquoi on place un réducteur après le moteur : il divise la vitesse et multiplie le couple, aux pertes près.
 
-Dans un moteur à courant continu, le couple est proportionnel à l'intensité du courant, $C = k I$ : avec $k = 0{,}6$ N·m/A, 9 A donnent 5,4 N·m (exercice 2). Mesurer le courant, c'est mesurer l'effort que la machine demande au moteur. Ce modèle de moteur n'est pas au programme de physique-chimie de Terminale générale.
+Dans un moteur à courant continu, le couple est proportionnel à l'intensité du courant, $C = k I$ : avec $k = 0{,}6$ N·m/A, 9 A donnent 5,4 N·m (exercice 3). Mesurer le courant, c'est mesurer l'effort que la machine demande au moteur. Ce modèle de moteur n'est pas au programme de physique-chimie de Terminale générale.
 :::
 
 ::: niveau BAC+1
@@ -266,7 +266,75 @@ Le glissement vaut 5 % : une valeur courante pour un petit moteur.
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La chaîne d'un axe de fraiseuse
+## Exercice 1 — Lire la plaque d'un moteur asynchrone
+
+**Difficulté : 1/5**
+
+**Énoncé.** La plaque signalétique d'un moteur asynchrone de perceuse à colonne indique : 4 pôles, 50 Hz, 1 440 tr/min.
+
+1. Combien le moteur a-t-il de paires de pôles ? Calculer sa vitesse de synchronisme.
+2. Calculer son glissement.
+3. Le même moteur est exporté au Canada, où le réseau est à 60 Hz. Calculer sa nouvelle vitesse de synchronisme.
+
+**Solution**
+
+1. **Synchronisme.** 4 pôles font 2 paires : $p = 2$, donc $n_s = 60 \times 50 / 2 = 1\,500$ tr/min.
+2. **Glissement.** $g = (1\,500 - 1\,440) / 1\,500 = 0{,}04$, soit 4 %.
+3. **À 60 Hz.** $n_s = 60 \times 60 / 2 = 1\,800$ tr/min.
+
+::: demonstration
+
+**Données.** 4 pôles, soit $p = 2$ ; $f = 50$ Hz, puis 60 Hz ; $n = 1\,440$ tr/min.
+
+**On cherche.** La vitesse de synchronisme $n_s$ à 50 Hz et à 60 Hz, et le glissement $g$ à 50 Hz.
+
+**Raisonnement.** Démonstration directe : on applique les deux formules du cours, $n_s = 60 f / p$ puis $g = (n_s - n) / n_s$.
+
+**Étape 1, vitesse du champ.**
+
+$$n_s = \frac{60 \, f}{p} = \frac{60 \times 50}{2} = 1\,500 \text{ tr/min}$$
+
+**Étape 2, glissement.** Le rotor tourne 60 tr/min moins vite que le champ :
+
+$$g = \frac{n_s - n}{n_s} = \frac{1\,500 - 1\,440}{1\,500} = 0{,}04$$
+
+**Étape 3, réseau à 60 Hz.**
+
+$$n_s = \frac{60 \times 60}{2} = 1\,800 \text{ tr/min}$$
+
+**Conclusion.** Le champ tourne à 1 500 tr/min à 50 Hz, le rotor glisse de 4 % ; sur un réseau à 60 Hz, le champ tourne à 1 800 tr/min.
+
+:::
+
+```python run
+POLES = 4
+SPEED_RPM = 1440
+FREQUENCIES_HZ = (50, 60)
+
+
+def fr(value, digits=0):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+pole_pairs = POLES // 2
+for frequency in FREQUENCIES_HZ:
+    print(f"{frequency} Hz : vitesse de synchronisme {fr(60 * frequency / pole_pairs)} tr/min")
+sync_speed = 60 * FREQUENCIES_HZ[0] / pole_pairs
+slip = (sync_speed - SPEED_RPM) / sync_speed
+print(f"glissement à 50 Hz : {fr(slip * 100, 1)} %")
+```
+
+![Exercice 1 : vitesse de synchronisme d'un moteur à 2 paires de pôles, n s = 30 × f ; 1 500 tr/min à 50 Hz et 1 800 tr/min à 60 Hz ; le rotor tourne à 1 440 tr/min, glissement 4 %](img/mot-plaque.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** La vitesse du champ est proportionnelle à la fréquence : 30 tr/min par hertz.
+- **Le point rouge.** Le rotor tourne à 1 440 tr/min, juste sous les 1 500 tr/min du champ.
+- **Interprétation.** Le glissement de 4 % est l'écart qui permet au champ d'induire des courants dans le rotor, donc de créer le couple.
+
+## Exercice 2 — La chaîne d'un axe de fraiseuse
+
+**Difficulté : 2/5**
 
 L'axe d'une fraiseuse à commande numérique est entraîné par un variateur ($\eta = 0{,}97$), un moteur ($\eta = 0{,}88$), un réducteur ($\eta = 0{,}95$) et une vis à billes ($\eta = 0{,}9$). L'outil a besoin de 2 500 W.
 
@@ -342,7 +410,9 @@ for nom, eta in rendements.items():
 - **Les flèches rouges.** Ce sont les pertes de chaque bloc ; la plus grosse est celle du moteur.
 - **Interprétation.** Pour descendre la chaîne, on multiplie par les rendements ; pour la remonter, on divise.
 
-## Exercice 2 — Surveiller la charge par le courant
+## Exercice 3 — Surveiller la charge par le courant
+
+**Difficulté : 3/5**
 
 Un axe est entraîné par un moteur à courant continu de constante de couple $k = 0{,}6$ N·m/A. À vide, il absorbe 2 A ; en coupe, 9 A. L'automate déclenche une alarme de surcharge à 12 A.
 
@@ -399,7 +469,163 @@ print(f"seuil : {k * seuil:.1f} N·m")
 - **La zone rouge.** Au-delà de 12 A, l'automate arrête l'axe.
 - **Interprétation.** Le courant du moteur sert de capteur de couple : c'est le principe de la surveillance de charge des machines à commande numérique.
 
-## Exercice 3 — Le moteur d'un convoyeur (exercice pivot : de la prise au tambour)
+## Exercice 4 — Ralentir un ventilateur d'aspiration
+
+**Difficulté : 3/5**
+
+**Énoncé.** Le moteur asynchrone de l'aspiration d'un îlot de soudage a 2 paires de pôles. Sur le réseau à 50 Hz, il tourne à 1 450 tr/min et fournit un couple de 35 N·m. On l'alimente par un variateur. On admet que, à couple égal, le variateur garde le même écart de vitesse entre le champ et le rotor, ici 50 tr/min.
+
+1. Le variateur règle la fréquence à 30 Hz. Calculer la vitesse de synchronisme, la vitesse du rotor et le glissement.
+2. Calculer la puissance utile à 50 Hz et à 30 Hz, avec un couple de 35 N·m.
+3. Quelle fréquence faut-il régler pour que le rotor tourne à 1 200 tr/min ?
+
+**Solution**
+
+1. **À 30 Hz.** $n_s = 60 \times 30 / 2 = 900$ tr/min, $n = 900 - 50 = 850$ tr/min et $g = 50 / 900 \approx 5{,}6$ %.
+2. **Puissances.** À 50 Hz, $\omega \approx 151{,}8$ rad/s et $P_u = 35 \, \omega \approx 5\,315$ W. À 30 Hz, $\omega \approx 89{,}0$ rad/s et $P_u \approx 3\,115$ W.
+3. **Réglage.** Il faut $n_s = 1\,200 + 50 = 1\,250$ tr/min, donc $f = 1\,250 \times 2 / 60 \approx 41{,}7$ Hz.
+
+::: demonstration
+
+**Données.** $p = 2$ ; écart $n_s - n = 50$ tr/min ; $C = 35$ N·m ; fréquences 50 Hz et 30 Hz ; vitesse visée 1 200 tr/min.
+
+**On cherche.** La vitesse et le glissement à 30 Hz, la puissance utile aux deux fréquences, puis la fréquence qui donne 1 200 tr/min.
+
+**Raisonnement.** Démonstration directe : on calcule la vitesse du champ, on retranche l'écart constant, puis on applique $P_u = C \, \omega$ ; pour la dernière question, on remonte la formule $n_s = 60 f / p$.
+
+**Étape 1, vitesse à 30 Hz.** La vitesse du champ vaut $n_s = 60 \times 30 / 2 = 900$ tr/min. Le rotor tourne à $n = 850$ tr/min, et le glissement vaut :
+
+$$g = \frac{n_s - n}{n_s} = \frac{50}{900} \approx 0{,}056$$
+
+**Étape 2, puissance utile.** On convertit la vitesse en radians par seconde, $\omega = 2\pi n / 60$, puis on multiplie par le couple :
+
+$$P_{u,50} = 35 \times \frac{2\pi \times 1\,450}{60} \approx 5\,315 \text{ W}$$
+
+À 30 Hz, le même calcul avec 850 tr/min donne :
+
+$$P_{u,30} = 35 \times \frac{2\pi \times 850}{60} \approx 3\,115 \text{ W}$$
+
+**Étape 3, fréquence à régler.** On isole $f$ dans $n_s = 60 f / p$ :
+
+$$f = \frac{p \, n_s}{60} = \frac{2 \times 1\,250}{60} \approx 41{,}7 \text{ Hz}$$
+
+**Conclusion.** À 30 Hz, le rotor tourne à 850 tr/min avec un glissement d'environ 5,6 % et la puissance utile tombe à environ 3 115 W ; pour 1 200 tr/min, il faut régler environ 41,7 Hz.
+
+:::
+
+```python run
+from math import pi
+
+POLE_PAIRS = 2
+SPEED_GAP_RPM = 50
+TORQUE_NM = 35
+TARGET_RPM = 1200
+
+
+def fr(value, digits=0):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+for frequency in (50, 30):
+    sync_speed = 60 * frequency / POLE_PAIRS
+    speed = sync_speed - SPEED_GAP_RPM
+    useful_power = TORQUE_NM * 2 * pi * speed / 60
+    print(f"{frequency} Hz : n s = {fr(sync_speed)} tr/min ; n = {fr(speed)} tr/min ; "
+          f"g = {fr(SPEED_GAP_RPM / sync_speed * 100, 1)} % ; P u = {fr(useful_power)} W")
+needed_frequency = POLE_PAIRS * (TARGET_RPM + SPEED_GAP_RPM) / 60
+print(f"pour {TARGET_RPM} tr/min : f = {fr(needed_frequency, 1)} Hz")
+```
+
+![Exercice 4 : caractéristiques couple-vitesse du moteur à 50 Hz et à 30 Hz, deux droites parallèles qui coupent l'axe des vitesses à 1 500 et à 900 tr/min ; au couple de 35 N·m, le rotor tourne à 1 450 et à 850 tr/min](img/mot-ventilateur.svg)
+
+**Sur le graphe.**
+
+- **Les deux droites.** Près du point de fonctionnement, le couple croît comme l'écart entre le champ et le rotor ; le variateur décale la droite sans changer sa pente.
+- **La ligne pointillée.** Le couple de 35 N·m coupe les droites à 1 450 tr/min et à 850 tr/min.
+- **Interprétation.** Le variateur déplace la vitesse du champ ; le rotor suit, toujours 50 tr/min en dessous.
+
+## Exercice 5 — Le moteur à courant continu d'un tapis d'évacuation
+
+**Difficulté : 4/5**
+
+**Énoncé.** Un tapis d'évacuation des copeaux est entraîné par un moteur à courant continu alimenté sous $U = 48$ V. Son induit a une résistance $R = 1{,}5$ Ω et sa constante vaut $k = 0{,}8$ N·m/A, ou V·s/rad. On utilise le modèle suivant : $U = R I + E$, avec la force électromotrice $E = k \, \omega$ et le couple $C = k \, I$. On néglige les pertes mécaniques.
+
+1. Le tapis demande un couple de 4 N·m. Calculer le courant, la force électromotrice et la vitesse du moteur en tr/min.
+2. Calculer la puissance absorbée, la puissance utile $C \, \omega$, les pertes par effet Joule et le rendement.
+3. Des copeaux s'accumulent : le couple double. Calculer la nouvelle vitesse et dire de combien elle baisse.
+
+**Solution**
+
+1. **Point de marche.** $I = 4 / 0{,}8 = 5$ A, $E = 48 - 1{,}5 \times 5 = 40{,}5$ V, $\omega = 40{,}5 / 0{,}8 \approx 50{,}6$ rad/s, soit ≈ 483 tr/min.
+2. **Bilan.** $P_{\text{abs}} = 48 \times 5 = 240$ W ; $P_u = 4 \times 50{,}625 = 202{,}5$ W ; Joule : $1{,}5 \times 5^2 = 37{,}5$ W ; $\eta \approx 0{,}84$.
+3. **Couple doublé.** $I = 10$ A, $E = 33$ V, $\omega = 41{,}25$ rad/s, soit ≈ 394 tr/min : la vitesse baisse d'environ 18,5 %.
+
+::: demonstration
+
+**Données.** $U = 48$ V ; $R = 1{,}5$ Ω ; $k = 0{,}8$ N·m/A ; $C = 4$ N·m, puis 8 N·m.
+
+**On cherche.** Le courant, la vitesse, le bilan de puissance et le rendement, puis la baisse de vitesse quand le couple double.
+
+**Raisonnement.** Démonstration directe : le couple donne le courant, la loi des mailles donne la force électromotrice, la force électromotrice donne la vitesse ; on vérifie ensuite que la puissance se conserve.
+
+**Étape 1, courant et vitesse.** De $C = k I$, on tire $I = C / k = 5$ A. La loi des mailles de l'induit donne :
+
+$$E = U - R I = 48 - 1{,}5 \times 5 = 40{,}5 \text{ V}$$
+
+Puis $\omega = E / k \approx 50{,}6$ rad/s, et $n = 60 \, \omega / (2\pi) \approx 483$ tr/min.
+
+**Étape 2, bilan de puissance.** On multiplie la loi des mailles par $I$ :
+
+$$U I = R I^2 + E I$$
+
+Comme $E I = k \omega I = C \omega$, la puissance absorbée $U I = 240$ W se partage entre les pertes Joule $R I^2 = 37{,}5$ W et la puissance utile $C \omega = 202{,}5$ W. Le rendement vaut $202{,}5 / 240 \approx 0{,}844$.
+
+**Étape 3, couple doublé.** $I = 8 / 0{,}8 = 10$ A, donc $E = 48 - 15 = 33$ V et $\omega = 33 / 0{,}8 = 41{,}25$ rad/s, soit ≈ 394 tr/min. La baisse relative vaut $(50{,}625 - 41{,}25) / 50{,}625 \approx 0{,}185$.
+
+**Conclusion.** Le moteur tourne à environ 483 tr/min avec un rendement d'environ 84 % ; si le couple double, il ralentit d'environ 18,5 % et chauffe 4 fois plus, car les pertes Joule passent à 150 W.
+
+:::
+
+```python run
+from math import pi
+
+SUPPLY_V = 48
+RESISTANCE_OHM = 1.5
+MOTOR_CONSTANT = 0.8        # N·m/A, ou V·s/rad
+TORQUES_NM = (4, 8)
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+speeds = []
+for torque in TORQUES_NM:
+    current = torque / MOTOR_CONSTANT
+    emf = SUPPLY_V - RESISTANCE_OHM * current
+    omega = emf / MOTOR_CONSTANT
+    speeds.append(omega)
+    absorbed = SUPPLY_V * current
+    joule = RESISTANCE_OHM * current ** 2
+    useful = torque * omega
+    print(f"C = {torque} N·m : I = {fr(current)} A ; E = {fr(emf)} V ; "
+          f"n = {fr(omega * 60 / (2 * pi), 0)} tr/min")
+    print(f"   absorbée {fr(absorbed)} W = Joule {fr(joule)} W + utile {fr(useful)} W ; "
+          f"rendement {fr(useful / absorbed, 3)}")
+print(f"baisse de vitesse : {fr((speeds[0] - speeds[1]) / speeds[0] * 100)} %")
+```
+
+![Exercice 5 : vitesse du moteur à courant continu en fonction du couple, droite qui part de 573 tr/min à vide ; à 4 N·m, 483 tr/min ; à 8 N·m, 394 tr/min](img/mot-courant-continu.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** La vitesse baisse quand le couple monte, car la chute de tension $R I$ dans l'induit grandit.
+- **Le point de départ.** À vide, $E = 48$ V et la vitesse vaut $48 / 0{,}8 = 60$ rad/s, soit ≈ 573 tr/min.
+- **Interprétation.** Doubler le couple fait perdre environ 89 tr/min : le moteur à courant continu ralentit sous la charge, ce que corrige un asservissement de vitesse.
+
+## Exercice 6 — Le moteur d'un convoyeur
+
+**Difficulté : 4/5**
 
 Un convoyeur est entraîné par un moteur asynchrone triphasé : 400 V, 10 A, $\cos \varphi = 0{,}85$, rendement 0,9, 1 450 tr/min, 2 paires de pôles, sur 50 Hz. Un réducteur de rapport $1/20$ et de rendement 0,95 fait tourner un tambour de rayon 0,2 m.
 
@@ -521,6 +747,106 @@ print(f"bande : {c_t / rayon:.0f} N à {omega_t * rayon:.2f} m/s")
 - **Les nombres violets.** Le réducteur divise la vitesse par 20 et multiplie le couple par $20 \times 0{,}95 = 19$ : ≈ 35 N·m deviennent ≈ 663 N·m.
 - **Interprétation.** La puissance se conserve aux pertes près ; seul le partage entre couple et vitesse change d'un bloc à l'autre.
 
+## Exercice 7 — Motoriser un palan d'atelier (exercice pivot : choisir le moteur et le réducteur)
+
+**Difficulté : 5/5**
+
+**Énoncé.** On motorise un palan qui lève une charge de 500 kg à la vitesse de 0,25 m/s. Le câble s'enroule sur un tambour de diamètre 200 mm. On prend une accélération de la pesanteur de 9,81 m/s². Entre le moteur et le tambour, un réducteur a un rendement de 0,9. Le catalogue propose des moteurs asynchrones à 4 pôles, 1 430 tr/min, de puissances 1,1 kW, 1,5 kW et 2,2 kW, et des réducteurs de rapports 1/40, 1/50 et 1/60.
+
+![Exercice 7 : palan d'atelier ; le moteur à 1 430 tr/min entraîne un réducteur de rendement 0,9, qui fait tourner le tambour de diamètre 200 mm ; le câble lève une charge de 500 kg à 0,25 m/s](img/mot-palan.svg)
+
+**Rappel.** [Proportionnalité](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) : un réducteur de rapport $1/60$ divise la vitesse par 60 ; la vitesse de sortie est proportionnelle à la vitesse d'entrée.
+
+**Rappel.** [Radians et vitesse périphérique](../../mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md) : $\omega = 2\pi N / 60$, en rad/s, et un point à la distance $r$ de l'axe avance à $v = r \, \omega$.
+
+1. Calculer la puissance mécanique nécessaire pour lever la charge, puis la puissance que le moteur doit fournir. Choisir le moteur.
+2. Calculer la vitesse de rotation du tambour en tr/min. Choisir le réducteur et calculer la vitesse de levage obtenue.
+3. Calculer le couple sur le tambour, puis le couple demandé au moteur. Le comparer au couple nominal du moteur choisi.
+
+**Solution**
+
+1. **Puissance.** Poids $F = 500 \times 9{,}81 = 4\,905$ N ; $P_{\text{charge}} = 4\,905 \times 0{,}25 = 1\,226{,}25$ W ; le moteur doit fournir $1\,226{,}25 / 0{,}9 \approx 1\,362{,}5$ W : le moteur de 1,1 kW est trop faible, on prend **1,5 kW**.
+2. **Réducteur.** $\omega_t = 0{,}25 / 0{,}1 = 2{,}5$ rad/s, soit ≈ 23,9 tr/min ; $1\,430 / 23{,}9 \approx 59{,}9$ : on prend le rapport **1/60**, qui donne ≈ 0,250 m/s.
+3. **Couples.** $C_t = 4\,905 \times 0{,}1 = 490{,}5$ N·m ; $C_m = 490{,}5 / (60 \times 0{,}9) \approx 9{,}08$ N·m, sous le couple nominal $1\,500 / 149{,}7 \approx 10{,}0$ N·m.
+
+**Décision : moteur de 1,5 kW à 1 430 tr/min et réducteur 1/60 ; la charge monte à 0,250 m/s et le moteur travaille à environ 91 % de son couple nominal.**
+
+::: demonstration
+
+**Données.** $m = 500$ kg ; $v = 0{,}25$ m/s ; tambour de rayon $r = 0{,}1$ m ; $\eta = 0{,}9$ ; moteur à 1 430 tr/min ; catalogue 1,1 kW, 1,5 kW, 2,2 kW ; rapports 1/40, 1/50, 1/60.
+
+**On cherche.** La puissance et le rapport de réduction à choisir, puis la marge de couple du moteur.
+
+**Raisonnement.** Démonstration directe : on part de la charge et on remonte la chaîne d'énergie jusqu'au moteur, en passant de la vitesse linéaire du câble à la vitesse angulaire du tambour.
+
+**Étape 1, puissance.** Le câble tire le poids de la charge à vitesse constante :
+
+$$P_{\text{charge}} = F \, v = 500 \times 9{,}81 \times 0{,}25 = 1\,226{,}25 \text{ W}$$
+
+Le réducteur ne transmet que 90 % de ce qu'il reçoit, donc le moteur doit fournir $P_m = P_{\text{charge}} / \eta \approx 1\,362{,}5$ W. Le premier moteur du catalogue qui dépasse cette valeur est celui de 1,5 kW.
+
+**Étape 2, vitesse du tambour.** De $v = r \, \omega$, on tire :
+
+$$\omega_t = \frac{v}{r} = \frac{0{,}25}{0{,}1} = 2{,}5 \text{ rad/s}$$
+
+Soit $N_t = 60 \, \omega_t / (2\pi) \approx 23{,}9$ tr/min. Le rapport idéal vaut $1\,430 / 23{,}9 \approx 59{,}9$ : le réducteur 1/60 est le plus proche. Le tambour tourne alors à $1\,430 / 60 \approx 23{,}8$ tr/min, et la charge monte à $0{,}1 \times 2\pi \times 23{,}8 / 60 \approx 0{,}250$ m/s.
+
+**Étape 3, couples.** Sur le tambour, $C_t = F \, r = 490{,}5$ N·m. Le réducteur divise ce couple par 60 et le moteur doit fournir en plus les pertes :
+
+$$C_m = \frac{C_t}{60 \times \eta} = \frac{490{,}5}{60 \times 0{,}9} \approx 9{,}08 \text{ N·m}$$
+
+Le couple nominal du moteur vaut $P_n / \omega_n = 1\,500 / 149{,}7 \approx 10{,}0$ N·m.
+
+**Conclusion.** Le moteur de 1,5 kW associé au réducteur 1/60 lève la charge à 0,250 m/s en fournissant environ 9,08 N·m, soit environ 91 % de son couple nominal : le choix est juste et garde une petite marge.
+
+:::
+
+```python run
+from math import pi
+
+MASS_KG = 500
+GRAVITY = 9.81
+LIFT_SPEED = 0.25          # m/s
+DRUM_RADIUS = 0.1          # m
+GEAR_EFFICIENCY = 0.9
+MOTOR_RPM = 1430
+CATALOGUE_KW = (1.1, 1.5, 2.2)
+RATIOS = (40, 50, 60)
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+weight = MASS_KG * GRAVITY
+load_power = weight * LIFT_SPEED
+motor_power = load_power / GEAR_EFFICIENCY
+chosen_kw = min(p for p in CATALOGUE_KW if p * 1000 >= motor_power)
+print(f"puissance de levage : {fr(load_power, 2)} W ; à fournir par le moteur : {fr(motor_power)} W")
+print(f"moteur choisi : {fr(chosen_kw)} kW")
+
+drum_rpm = LIFT_SPEED / DRUM_RADIUS * 60 / (2 * pi)
+ideal_ratio = MOTOR_RPM / drum_rpm
+ratio = min(RATIOS, key=lambda r: abs(r - ideal_ratio))
+real_speed = DRUM_RADIUS * 2 * pi * MOTOR_RPM / ratio / 60
+print(f"tambour : {fr(drum_rpm)} tr/min ; rapport idéal {fr(ideal_ratio)} -> réducteur 1/{ratio}")
+print(f"vitesse de levage obtenue : {fr(real_speed, 3)} m/s")
+
+drum_torque = weight * DRUM_RADIUS
+motor_torque = drum_torque / (ratio * GEAR_EFFICIENCY)
+nominal_torque = chosen_kw * 1000 / (2 * pi * MOTOR_RPM / 60)
+print(f"couple tambour {fr(drum_torque)} N·m ; couple moteur {fr(motor_torque, 2)} N·m ; "
+      f"nominal {fr(nominal_torque, 2)} N·m ({fr(motor_torque / nominal_torque * 100, 0)} %)")
+```
+
+![Exercice 7 : puissance que le moteur doit fournir en fonction de la masse levée à 0,25 m/s, droite qui passe par 1 362,5 W à 500 kg ; paliers du catalogue à 1 100, 1 500 et 2 200 W ; le moteur de 1,1 kW suffit jusqu'à environ 404 kg, celui de 1,5 kW jusqu'à environ 550 kg](img/mot-palan-graphe.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** La puissance à fournir est proportionnelle à la masse : $P_m = m \times 9{,}81 \times 0{,}25 / 0{,}9$.
+- **Les lignes pointillées.** Chaque moteur du catalogue couvre les masses jusqu'au croisement de sa ligne avec la droite.
+- **Interprétation.** À 500 kg, il faut environ 1 362,5 W : le moteur de 1,5 kW, qui va jusqu'à environ 550 kg, est le plus petit qui convienne.
+
 # Ce qu'il faut retenir
 
 - La puissance électrique absorbée se calcule côté réseau, en monophasé puis en triphasé.
@@ -540,12 +866,16 @@ print(f"bande : {c_t / rayon:.0f} N à {omega_t * rayon:.2f} m/s")
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer une puissance en triphasé | $P = \sqrt{3} \, U I \cos \varphi$ | Exercice 3 |
+| Lire la plaque d'un moteur asynchrone | $n_s = 60 f / p$, $g = (n_s - n) / n_s$ | Exercice 1 |
+| Calculer une puissance en triphasé | $P = \sqrt{3} \, U I \cos \varphi$ | Exercice 6 |
 | Passer de la puissance au couple | $C = P_u / \omega$, $\omega = 2\pi N / 60$ | Exemple travaillé |
 | Trouver la vitesse d'un moteur asynchrone | $n_s = 60 f / p$, puis $g$ | Les formules |
-| Remonter une chaîne d'énergie | $P = P_u / \eta_{\text{total}}$ | Exercice 1 |
-| Surveiller la charge d'un axe | $C = k I$ et seuil de courant | Exercice 2 |
-| Passer du tambour à la bande | $F = C / r$, $v = \omega r$ | Exercice 3 |
+| Remonter une chaîne d'énergie | $P = P_u / \eta_{\text{total}}$ | Exercice 2 |
+| Surveiller la charge d'un axe | $C = k I$ et seuil de courant | Exercice 3 |
+| Régler la vitesse par un variateur | $f = p \, n_s / 60$, écart $n_s - n$ constant | Exercice 4 |
+| Prévoir la vitesse d'un moteur à courant continu | $U = R I + E$, $E = k \omega$, $C = k I$ | Exercice 5 |
+| Passer du tambour à la bande | $F = C / r$, $v = \omega r$ | Exercice 6 |
+| Choisir un moteur et un réducteur | $P_m = F v / \eta$, rapport $\approx N_m / N_t$ | Exercice 7 |
 
 # Ressources et liens
 
