@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : 1. potence, bras de 2 m encastré en haut du poteau, palan au bout avec F = 4 905 N, poids propre q(t) réparti sur le bras ; 2. section du bras : tube rectangulaire 200 × 100 d&#x27;épaisseur t, axe z par G, v = 100 mm</title>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : le bras en tube de la potence neuve</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="66.0" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">1. potence</text>
+<rect x="96.0" y="122.0" width="22.0" height="270.0" fill="#6b7280" fill-opacity="0.5" stroke="#6b7280" stroke-width="2"/>
+<line x1="70.0" y1="392.0" x2="150.0" y2="392.0" stroke="#1f2937" stroke-width="4"/>
+<rect x="118.0" y="138.0" width="360.0" height="24.0" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<line x1="163.0" y1="100.0" x2="163.0" y2="124.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="163.0,135.0 157.0,124.0 169.0,124.0" fill="#ea580c"/>
+<line x1="208.0" y1="100.0" x2="208.0" y2="124.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="208.0,135.0 202.0,124.0 214.0,124.0" fill="#ea580c"/>
+<line x1="253.0" y1="100.0" x2="253.0" y2="124.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="253.0,135.0 247.0,124.0 259.0,124.0" fill="#ea580c"/>
+<line x1="298.0" y1="100.0" x2="298.0" y2="124.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="298.0,135.0 292.0,124.0 304.0,124.0" fill="#ea580c"/>
+<line x1="343.0" y1="100.0" x2="343.0" y2="124.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="343.0,135.0 337.0,124.0 349.0,124.0" fill="#ea580c"/>
+<line x1="388.0" y1="100.0" x2="388.0" y2="124.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="388.0,135.0 382.0,124.0 394.0,124.0" fill="#ea580c"/>
+<line x1="433.0" y1="100.0" x2="433.0" y2="124.0" stroke="#ea580c" stroke-width="2"/>
+<polygon points="433.0,135.0 427.0,124.0 439.0,124.0" fill="#ea580c"/>
+<line x1="138.0" y1="100.0" x2="458.0" y2="100.0" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="92.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">poids propre q(t)</text>
+<line x1="468.0" y1="162.0" x2="468.0" y2="200.0" stroke="#1f2937" stroke-width="2"/>
+<rect x="446.0" y="200.0" width="44.0" height="30.0" fill="#6b7280" fill-opacity="0.5" stroke="#6b7280" stroke-width="2"/>
+<line x1="468.0" y1="234.0" x2="468.0" y2="289.0" stroke="#dc2626" stroke-width="3"/>
+<polygon points="468.0,300.0 462.0,289.0 474.0,289.0" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="468.0" y="322.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">F = 4 905 N</text>
+<line x1="118.0" y1="355.0" x2="478.0" y2="355.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="298.0" y="347.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">L = 2 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="168.0" y="190.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">encastrement</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="66.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">2. section du bras</text>
+<rect x="680.0" y="135.0" width="100.0" height="200.0" fill="#2563eb" fill-opacity="0.5" stroke="#2563eb" stroke-width="2"/>
+<rect x="694.0" y="149.0" width="72.0" height="172.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<line x1="650.0" y1="235.0" x2="820.0" y2="235.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="832.0" y="240.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">z</text>
+<circle cx="730.0" cy="235.0" r="5" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="744.0" y="227.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">G</text>
+<line x1="640.0" y1="135.0" x2="640.0" y2="335.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="632.0" y="285.0" font-size="12" fill="#6b7280" text-anchor="end" font-weight="bold">200</text>
+<line x1="680.0" y1="357.0" x2="780.0" y2="357.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="375.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">100</text>
+<line x1="800.0" y1="135.0" x2="800.0" y2="235.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="808.0" y="185.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">v = 100 mm</text>
+<line x1="694.0" y1="175.0" x2="720.0" y2="175.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="680.0" y1="175.0" x2="666.0" y2="175.0" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="724.0" y="180.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">t</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="401.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">épaisseur t exagérée</text>
+</svg>
