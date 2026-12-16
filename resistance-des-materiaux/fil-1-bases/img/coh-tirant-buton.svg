@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : tirant de 2 m tiré par 8 000 N à chaque bout, N = 8 000 N (traction) ; buton de 2 m poussé par 8 000 N à chaque bout, N = −8 000 N (compression) ; coupure en G à x = 0,8 m</title>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : tirant et buton</text>
+<line x1="260.0" y1="130.0" x2="660.0" y2="130.0" stroke="#1f2937" stroke-width="8"/>
+<circle cx="260.0" cy="130.0" r="6" fill="#1f2937"/>
+<circle cx="660.0" cy="130.0" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="160.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="160.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<line x1="250.0" y1="130.0" x2="150.0" y2="130.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="670.0" y1="130.0" x2="770.0" y2="130.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="116.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">8 000 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="116.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">8 000 N</text>
+<line x1="420.0" y1="104.0" x2="420.0" y2="156.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="174.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">G, x = 0,8 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="104.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">tirant</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="174.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">N = 8 000 N : traction</text>
+<line x1="260.0" y1="290.0" x2="660.0" y2="290.0" stroke="#1f2937" stroke-width="8"/>
+<circle cx="260.0" cy="290.0" r="6" fill="#1f2937"/>
+<circle cx="660.0" cy="290.0" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="320.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="320.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<line x1="150.0" y1="290.0" x2="248.0" y2="290.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="770.0" y1="290.0" x2="672.0" y2="290.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="276.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">8 000 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="276.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">8 000 N</text>
+<line x1="420.0" y1="264.0" x2="420.0" y2="316.0" stroke="#7c3aed" stroke-width="2" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="334.0" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">G, x = 0,8 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="264.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">buton</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="560.0" y="334.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">N = −8 000 N : compression</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="370.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">longueur 2 m ; actions aux seuls bouts, le long de l&#x27;axe</text>
+</svg>

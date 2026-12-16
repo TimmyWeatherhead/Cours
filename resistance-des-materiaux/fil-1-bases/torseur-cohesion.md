@@ -314,7 +314,74 @@ L'effort tranchant est l'opposé de $Y_A$ : $T_y = -F$. Les deux côtés donnent
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Poutre sur deux appuis chargée au milieu
+## Exercice 1 — Le tirant et le buton d'un rayonnage
+
+**Difficulté : 1/5**
+
+**Énoncé.** Deux barres droites de 2 m contreventent un rayonnage. Chacune est articulée à ses deux bouts $A$ ($x = 0$) et $B$ ($x = 2$ m) et ne reçoit des actions qu'à ses bouts, le long de son axe.
+
+Le **tirant** est tiré par $8\,000$ N à chaque bout ; le **buton** est poussé par $8\,000$ N à chaque bout. On coupe chaque barre en $G$, à $x = 0{,}8$ m.
+
+1. Écrire le torseur de cohésion du tirant en $G$, par la droite.
+2. Le vérifier par la gauche.
+3. Écrire celui du buton et nommer la sollicitation de chaque barre.
+
+**Solution**
+
+1. **Tirant, par la droite.** La partie II ne porte que la force en $B$, $+8\,000\,\vec{x}$, qui passe par l'axe : $N = 8\,000$ N, toutes les autres composantes sont nulles.
+2. **Par la gauche.** La partie I porte $-8\,000\,\vec{x}$ en $A$ ; on prend l'opposé : $N = 8\,000$ N, le même résultat.
+3. **Buton.** Les forces changent de sens : $N = -8\,000$ N. Le tirant est en **traction**, le buton en **compression**.
+
+::: demonstration
+
+**Données.** Barres de 2 m ; forces de $8\,000$ N le long de l'axe $\vec{x}$, en $A$ et en $B$ ; coupure en $G$, $x = 0{,}8$ m.
+
+**On cherche.** Le torseur de cohésion en $G$ de chaque barre.
+
+**Raisonnement.** Démonstration directe : on applique la définition du torseur de cohésion d'un côté, puis de l'autre pour vérifier.
+
+**Étape 1, tirant par la droite.** Le torseur de cohésion est égal aux actions sur II :
+
+$$N = +8\,000 \text{ N} \qquad T_y = T_z = 0$$
+
+La force passe par $B$ et par $G$, sur l'axe : son moment en $G$ est nul, donc $M_t = M_{fy} = M_{fz} = 0$.
+
+**Étape 2, tirant par la gauche.** La force en $A$ vaut $-8\,000\,\vec{x}$. Le torseur de cohésion est l'opposé des actions sur I : $N = +8\,000$ N, comme par la droite.
+
+**Étape 3, buton.** Les deux forces sont retournées : en $B$, la force vaut $-8\,000\,\vec{x}$, donc $N = -8\,000$ N, et le reste est nul.
+
+**Conclusion.** Tirant : $N = 8\,000$ N, traction ; buton : $N = -8\,000$ N, compression. Le résultat ne dépend pas de la position de $G$.
+
+:::
+
+```python run
+END_FORCE = 8000  # N, along the bar axis
+CUT = 0.8  # m from A
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+tie_from_right = END_FORCE  # force on part II, at B, towards +x
+tie_from_left = -(-END_FORCE)  # opposite of the force on part I, at A
+strut_from_right = -END_FORCE
+print(f"Coupure à x = {fr(CUT, 1)} m")
+print(f"tirant : N = {fr(tie_from_right)} N par la droite, {fr(tie_from_left)} N par la gauche")
+print(f"buton : N = {fr(strut_from_right)} N")
+```
+
+![Exercice 1 : tirant de 2 m tiré par 8 000 N à chaque bout, N = 8 000 N (traction) ; buton de 2 m poussé par 8 000 N à chaque bout, N = −8 000 N (compression) ; coupure en G à x = 0,8 m](img/coh-tirant-buton.svg)
+
+**Sur le schéma.**
+
+- **Tirant, en haut.** Les flèches rouges s'écartent : la coupure en $G$ est tirée, $N = 8\,000$ N.
+- **Buton, en bas.** Les flèches rouges se rapprochent : la coupure est poussée, $N = -8\,000$ N.
+- **Interprétation.** Une barre articulée chargée à ses seuls bouts ne connaît que l'effort normal : son signe dit traction ou compression.
+
+## Exercice 2 — Poutre sur deux appuis chargée au milieu
+
+**Difficulté : 2/5**
 
 Une poutre de 4 m repose sur une articulation en $A$ ($x = 0$) et un appui simple en $B$ ($x = 4$ m). Une charge de 10 kN vers le bas s'applique en $C$, au milieu ($x = 2$ m).
 
@@ -411,7 +478,9 @@ for x in (0.0, 1.0, 2.0, 3.0, 4.0):
 - **Diagramme orange.** $M_{fz}$ est un triangle, de 0 aux appuis à 10 kN·m au milieu.
 - **Interprétation.** Le moment est maximal là où $T_y$ change de signe : c'est la section à dimensionner.
 
-## Exercice 2 — Reconnaître la sollicitation de trois pièces du palan
+## Exercice 3 — Reconnaître la sollicitation de trois pièces du palan
+
+**Difficulté : 3/5**
 
 Pour chaque pièce, écrire le torseur de cohésion dans la section indiquée et nommer la sollicitation. On néglige le poids des pièces ; $F = 4\,905$ N.
 
@@ -475,7 +544,178 @@ print(f"arbre : Mt = {F * r:.1f} N·m (torsion)")
 - **Arbre.** Les paliers gris reprennent $F$ ; entre le palier de droite et le moteur, seul le moment $M_t$ passe.
 - **Interprétation.** Trois pièces, trois sollicitations simples : chacune aura son cours et sa formule de dimensionnement.
 
-## Exercice 3 — Le poteau de la potence (exercice pivot : sollicitations composées de la potence)
+## Exercice 4 — La poutre de plancher sous charge répartie
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une poutre de plancher de mezzanine, de 4 m, repose sur une articulation en $A$ ($x = 0$) et un appui simple en $B$ ($x = 4$ m). Le plancher la charge uniformément : $q = 3$ kN/m vers le bas, sur toute la longueur.
+
+1. Calculer les réactions en $A$ et en $B$.
+2. Écrire $T_y(x)$ et $M_{fz}(x)$ par la gauche, pour $0 \le x \le 4$ m.
+3. Où le moment fléchissant est-il maximal ? Que vaut-il ? Que vaut $T_y$ à cet endroit ?
+
+**Solution**
+
+1. **Réactions.** La charge totale vaut $q\,L = 12$ kN, au milieu ; par symétrie, $Y_A = Y_B = 6$ kN.
+2. **Par la gauche.** La partie I porte $Y_A$ en $A$ et la charge $q\,x$ au milieu de $[0\,;\,x]$ : $T_y(x) = 3\,x - 6$ kN et $M_{fz}(x) = 6\,x - 1{,}5\,x^2$ kN·m.
+3. **Maximum.** $T_y$ s'annule en $x = 2$ m ; là, $M_{fz} = 6$ kN·m, le maximum.
+
+::: demonstration
+
+**Données.** Poutre de $L = 4$ m ; charge répartie $q = 3$ kN/m vers le bas ; articulation en $A$, appui simple en $B$.
+
+**On cherche.** $Y_A$, $Y_B$, puis $T_y(x)$, $M_{fz}(x)$ et le moment maximal.
+
+**Raisonnement.** Démonstration directe : PFS sur toute la poutre, puis définition du torseur de cohésion par la gauche, la charge de la partie I étant remplacée par sa résultante.
+
+**Étape 1, les réactions.** La résultante $q\,L = 12$ kN agit au milieu. Moments en $A$ : $4\,Y_B - 12 \times 2 = 0$, donc $Y_B = 6$ kN, puis $Y_A = 12 - 6 = 6$ kN.
+
+**Étape 2, les actions sur I.** Coupée en $G$ d'abscisse $x$, la partie I porte $Y_A\,\vec{y}$ en $A$ et la charge de $[0\,;\,x]$, de résultante $q\,x$, appliquée en $x/2$.
+
+:::: calcul Effort tranchant et moment fléchissant par la gauche
+- [3] Résultante des actions sur I, puis opposé :
+
+  $$T_y(x) = -(Y_A - q\,x) = q\,x - Y_A$$
+
+- [4] Avec $q = 3$ kN/m et $Y_A = 6$ kN : $T_y(x) = 3\,x - 6$, en kN.
+- [3] Moments en $G$ : $\vec{GA} = -x\,\vec{x}$ pour $Y_A$, et un bras de $x/2$ vers la gauche pour la résultante $q\,x$ :
+
+  $$\vec{M}_{G,\,\text{ext} \to \text{I}} = \left(-Y_A\,x + q\,\frac{x^2}{2}\right)\vec{z}$$
+
+- [4] On prend l'opposé, puis on remplace : $M_{fz}(x) = Y_A\,x - q\,x^2/2 = 6\,x - 1{,}5\,x^2$, en kN·m.
+- [3] $T_y$ s'annule pour $3\,x - 6 = 0$, soit $x = 2$ m ; à cet endroit, la parabole $M_{fz}$ atteint son sommet.
+- [4] On remplace $x$ par 2 : $6 \times 2 - 1{,}5 \times 4 = 12 - 6 = 6$.
+- [1] Résultat, en $x = 2$ m :
+
+  $$M_{fz,\max} = 6 \text{ kN·m} \quad \text{et} \quad T_y = 0$$
+
+::::
+
+**Conclusion.** $Y_A = Y_B = 6$ kN ; $T_y(x) = 3\,x - 6$ kN, droite de $-6$ à $+6$ kN ; $M_{fz}(x) = 6\,x - 1{,}5\,x^2$, parabole de sommet 6 kN·m au milieu, où $T_y = 0$.
+
+:::
+
+```python run
+LINE_LOAD = 3.0  # kN/m
+SPAN = 4.0  # m
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
+
+reaction_a = LINE_LOAD * SPAN / 2
+print(f"Y_A = Y_B = {fr(reaction_a)} kN")
+for x in (0.0, 1.0, 2.0, 3.0, 4.0):
+    shear = LINE_LOAD * x - reaction_a
+    moment = reaction_a * x - LINE_LOAD * x**2 / 2
+    print(f"x = {fr(x)} m : Ty = {fr(shear)} kN, Mfz = {fr(moment)} kN·m")
+```
+
+![Exercice 4 : diagrammes exacts de la poutre de plancher de 4 m sous q = 3 kN/m ; Ty(x) = 3x − 6, droite de −6 à +6 kN, nulle en x = 2 m ; Mfz(x) = 6x − 1,5x², parabole de sommet 6 kN·m en x = 2 m](img/coh-plancher.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** $T_y$ monte régulièrement de $-6$ kN en $A$ à $+6$ kN en $B$ ; sa pente vaut $q = 3$ kN/m.
+- **Parabole orange.** $M_{fz}$ part de 0, culmine à 6 kN·m au milieu, revient à 0 en $B$.
+- **Interprétation.** Le moment est maximal là où l'effort tranchant s'annule, en $x = 2$ m : c'est la section à dimensionner.
+
+## Exercice 5 — La poutre en porte-à-faux d'un auvent : trois tronçons
+
+**Difficulté : 4/5**
+
+**Énoncé.** La poutre d'un auvent d'atelier mesure 4 m. Elle repose sur une articulation en $A$ ($x = 0$) et un appui simple en $B$ ($x = 3$ m) ; le dernier mètre, de $B$ à $C$ ($x = 4$ m), est en porte-à-faux. Elle porte $P = 6$ kN en $D$ ($x = 1{,}5$ m) et $F = 3$ kN au bout $C$, toutes deux vers le bas.
+
+1. Calculer les réactions en $A$ et en $B$.
+2. Écrire $T_y(x)$ et $M_{fz}(x)$ sur les trois tronçons, en choisissant chaque fois le côté le plus simple.
+3. Où le moment fléchissant change-t-il de signe ? Où sa valeur absolue est-elle maximale ?
+
+**Solution**
+
+1. **Réactions.** Moments en $A$ : $3\,Y_B = 6 \times 1{,}5 + 3 \times 4 = 21$, donc $Y_B = 7$ kN ; puis $Y_A = 9 - 7 = 2$ kN.
+2. **Tronçons.** Sur $[0\,;\,1{,}5[$, par la gauche : $T_y = -2$ kN, $M_{fz} = 2\,x$. Sur $]1{,}5\,;\,3[$, par la gauche : $T_y = 4$ kN, $M_{fz} = 9 - 4\,x$. Sur $]3\,;\,4]$, par la droite : $T_y = -3$ kN, $M_{fz} = -3\,(4 - x)$.
+3. **Signe.** $M_{fz}$ s'annule en $x = 2{,}25$ m. Sa valeur absolue culmine à 3 kN·m, deux fois : $+3$ kN·m sous $P$, $-3$ kN·m sur l'appui $B$.
+
+::: demonstration
+
+**Données.** $A$ en $x = 0$, $D$ en 1,5 m, $B$ en 3 m, $C$ en 4 m ; $P = 6$ kN en $D$, $F = 3$ kN en $C$, vers le bas ; articulation en $A$, appui simple en $B$.
+
+**On cherche.** $Y_A$, $Y_B$, puis $T_y(x)$ et $M_{fz}(x)$ sur chaque tronçon.
+
+**Raisonnement.** Démonstration directe : PFS sur toute la poutre, puis définition du torseur de cohésion sur trois tronçons, l'un après l'autre.
+
+**Étape 1, les réactions.** Moments en $A$ : $3\,Y_B - 6 \times 1{,}5 - 3 \times 4 = 0$, d'où $Y_B = 7$ kN. Forces : $Y_A = 6 + 3 - 7 = 2$ kN.
+
+**Étape 2, les trois tronçons.**
+
+:::: calcul Effort tranchant et moment fléchissant sur les trois tronçons
+- [3] Sur $[0\,;\,1{,}5[$, la partie I ne porte que $Y_A$. On prend l'opposé : $T_y = -2$ kN et
+
+  $$M_{fz}(x) = 2\,x$$
+
+- [3] Sur $]1{,}5\,;\,3[$, la partie I porte $Y_A$ et $P$. Résultante $2 - 6 = -4$, d'où $T_y = 4$ kN.
+- [4] Moment en $G$ : $-2\,x$ pour $Y_A$ ; pour $P$, $(1{,}5 - x)\,\vec{x} \wedge (-6\,\vec{y}) = (6\,x - 9)\,\vec{z}$. Somme $4\,x - 9$, dont on prend l'opposé :
+
+  $$M_{fz}(x) = 9 - 4\,x$$
+
+- [3] Sur $]3\,;\,4]$, la partie II ne porte que $F$ : $T_y = -3$ kN, et le transport du moment donne
+
+  $$M_{fz}(x) = -3\,(4 - x)$$
+
+- [4] Raccords : en $x = 1{,}5$, $2 \times 1{,}5 = 3$ et $9 - 6 = 3$ ; en $x = 3$, $9 - 12 = -3$ et $-3 \times 1 = -3$.
+- [4] Zéro du tronçon central : $9 - 4\,x = 0$ pour $x = 9/4 = 2{,}25$ m.
+- [1] Résultat : $M_{fz}$ s'annule en $x = 2{,}25$ m et
+
+  $$|M_{fz}|_{\max} = 3 \text{ kN·m, en } x = 1{,}5 \text{ m et en } x = 3 \text{ m}$$
+
+::::
+
+**Conclusion.** $Y_A = 2$ kN, $Y_B = 7$ kN. $M_{fz}$ vaut $+3$ kN·m sous $P$, s'annule en $x = 2{,}25$ m, puis vaut $-3$ kN·m sur l'appui $B$ : la poutre fléchit dans un sens, puis dans l'autre.
+
+:::
+
+```python run
+POINT_LOAD = 6.0  # kN at D
+POINT_LOAD_X = 1.5  # m
+END_LOAD = 3.0  # kN at C
+SUPPORT_B_X = 3.0  # m
+LENGTH = 4.0  # m
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
+
+reaction_b = (POINT_LOAD * POINT_LOAD_X + END_LOAD * LENGTH) / SUPPORT_B_X
+reaction_a = POINT_LOAD + END_LOAD - reaction_b
+
+
+def bending_moment(x):
+    if x <= POINT_LOAD_X:
+        return reaction_a * x
+    if x <= SUPPORT_B_X:
+        return reaction_a * x - POINT_LOAD * (x - POINT_LOAD_X)
+    return END_LOAD * (x - LENGTH)
+
+
+zero = (POINT_LOAD * POINT_LOAD_X) / (POINT_LOAD - reaction_a)
+print(f"Y_A = {fr(reaction_a, 0)} kN ; Y_B = {fr(reaction_b, 0)} kN")
+for x in (0.0, 1.5, 2.25, 3.0, 4.0):
+    print(f"x = {fr(x)} m : Mfz = {fr(bending_moment(x) + 0.0, 1)} kN·m")
+print(f"Mfz s'annule en x = {fr(zero)} m")
+```
+
+![Exercice 5 : poutre d'auvent de 4 m, articulation en A, appui en B à 3 m, porte-à-faux jusqu'à C ; P = 6 kN à 1,5 m, F = 3 kN en C ; Y_A = 2 kN, Y_B = 7 kN ; Mfz exact : +3 kN·m sous P, nul en x = 2,25 m, −3 kN·m sur B, 0 en C](img/coh-auvent.svg)
+
+**Sur le graphe.**
+
+- **En haut.** La poutre, ses deux charges et ses deux réactions, à l'échelle des abscisses du diagramme.
+- **Ligne brisée orange.** $M_{fz}$ monte à $+3$ kN·m sous $P$, descend en ligne droite jusqu'à $-3$ kN·m sur $B$, puis remonte à 0 au bout.
+- **Interprétation.** Deux sections sont aussi sollicitées l'une que l'autre, sous $P$ et sur l'appui $B$ ; entre elles, en $x = 2{,}25$ m, la courbure change de sens.
+
+## Exercice 6 — Le poteau de la potence
+
+**Difficulté : 4/5**
 
 Le poteau de la potence mesure 3 m ; il est encastré dans le sol. Son axe $\vec{x}$ part du sol ($x = 0$) et monte ; $\vec{y}$ pointe vers la gauche, $\vec{z}$ vers vous. En haut, il porte la flèche de $L = 2$ m chargée au bout par $F = 4\,905$ N.
 
@@ -557,6 +797,118 @@ for x in (0.0, 1.5, 3.0):
 
 **Décision : le poteau ne se dimensionne pas comme une simple colonne comprimée. Le moment de 9 810 N·m, présent à toutes les hauteurs, domine ; on le dimensionnera en flexion et compression combinées (fil 3), et l'encastrement au sol devra reprendre ce moment.**
 
+## Exercice 7 — Le bras incliné d'une potence pivotante (exercice pivot : projeter la charge, puis choisir le bras)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Pour gagner de la hauteur sous crochet, on propose de remplacer la flèche horizontale d'une potence par un bras incliné. Le bras $AB$ mesure $L = 2{,}5$ m ; il est encastré dans le fût en $A$ et monte à $\theta = 30°$ au-dessus de l'horizontale. Le palan exerce en $B$ la charge $F = 4\,905$ N, verticale, vers le bas.
+
+On néglige le poids du bras.
+
+Le repère est lié au bras : $\vec{x}$ va de $A$ vers $B$, $\vec{y}$ lui est perpendiculaire, vers le haut, et $\vec{z}$ pointe vers vous.
+
+![Exercice 7 : bras AB de 2,5 m encastré en A, incliné de 30° ; charge verticale F = 4 905 N en B ; repère du bras x le long de AB, y perpendiculaire ; portée horizontale 2,165 m ; composantes −2 452,5 N selon x et ≈ −4 247,9 N selon y](img/coh-bras-incline.svg)
+
+**Rappel.** [Trigonométrie dans le triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) : dans un triangle rectangle d'angle $\theta$, le côté adjacent vaut hypoténuse × $\cos\theta$ et le côté opposé hypoténuse × $\sin\theta$.
+
+**Rappel.** [Torseurs et statique](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md) : le moment d'une force en un autre point se transporte par $\vec{M}_G = \vec{M}_B + \vec{GB} \wedge \vec{R}$.
+
+1. Écrire $\vec{F}$ dans le repère $(\vec{x}, \vec{y})$ du bras.
+2. Calculer par la droite le torseur de cohésion en $G$, d'abscisse $x$ le long du bras.
+3. Donner ses valeurs à l'encastrement et nommer la sollicitation.
+4. Comparer avec une flèche horizontale de même portée, puis décider.
+
+**Solution**
+
+1. **Projection.** La verticale vers le haut s'écrit $\sin 30°\,\vec{x} + \cos 30°\,\vec{y}$. Donc $\vec{F} = -2\,452{,}5\,\vec{x} - 4\,247{,}9\,\vec{y}$, en N.
+2. **Torseur.** La partie II ne porte que $\vec{F}$ : $N = -2\,452{,}5$ N, $T_y \approx -4\,247{,}9$ N et $M_{fz}(x) = -4\,247{,}9\,(2{,}5 - x)$ N·m.
+3. **Encastrement.** En $x = 0$ : $M_{fz} \approx -10\,619{,}6$ N·m. Le bras est comprimé et fléchi : sollicitation **composée**.
+4. **Comparaison.** Une flèche horizontale de même portée, $2{,}5 \cos 30° \approx 2{,}165$ m, donne $N = 0$, $T_y = -4\,905$ N et le même moment, $-10\,619{,}6$ N·m.
+
+**Décision : incliner le bras ne soulage pas l'encastrement ; le moment y reste ≈ 10 619,6 N·m, comme pour une flèche horizontale de même portée, et le bras subit en plus une compression de 2 452,5 N. On ne retient le bras incliné que si la hauteur sous crochet l'exige, et on le dimensionne en flexion et compression combinées.**
+
+::: demonstration
+
+**Données.** $L = 2{,}5$ m ; $\theta = 30°$ ; $F = 4\,905$ N verticale, vers le bas, en $B$ ; encastrement en $A$ ; repère $(\vec{x}, \vec{y}, \vec{z})$ lié au bras.
+
+**On cherche.** Les composantes de $\vec{F}$ dans ce repère, le torseur de cohésion en $G$, sa valeur en $A$, et la comparaison avec un bras horizontal.
+
+**Raisonnement.** Démonstration directe : on projette la charge sur les axes du bras par la trigonométrie, puis on réduit en $G$ l'action sur la partie II par le transport des moments.
+
+**Étape 1, projeter la charge.** Le vecteur unitaire vertical vers le haut fait l'angle $\theta$ avec $\vec{y}$ ; ses projections sont $\sin\theta$ sur $\vec{x}$ et $\cos\theta$ sur $\vec{y}$ :
+
+$$\vec{F} = -F\sin\theta\,\vec{x} - F\cos\theta\,\vec{y}$$
+
+:::: calcul Composantes de la charge dans le repère du bras
+- [3] Valeurs exactes de l'angle de 30° :
+
+  $$\sin 30° = \frac{1}{2} \qquad \cos 30° = \frac{\sqrt{3}}{2}$$
+
+- [4] Selon $\vec{x}$ : $-4\,905 \times 0{,}5 = -2\,452{,}5$ N.
+- [4] Selon $\vec{y}$ : $-4\,905 \times 0{,}8660 \approx -4\,247{,}9$ N.
+- [1] Résultat :
+
+  $$\vec{F} \approx -2\,452{,}5\,\vec{x} - 4\,247{,}9\,\vec{y} \quad \text{(N)}$$
+
+::::
+
+**Étape 2, réduire en G.** Par la droite, le torseur de cohésion est égal à l'action sur II. Sa résultante donne $N$ et $T_y$ ; son moment se transporte de $B$, où il est nul, en $G$.
+
+:::: calcul Torseur de cohésion du bras par la droite
+- [3] Résultante : $N = -F\sin\theta$ et
+
+  $$T_y = -F\cos\theta$$
+
+- [3] Transport du moment, avec $\vec{GB} = (L - x)\,\vec{x}$ :
+
+  $$\vec{M}_G = (L - x)\,\vec{x} \wedge (-F\sin\theta\,\vec{x} - F\cos\theta\,\vec{y})$$
+
+- [4] Comme $\vec{x} \wedge \vec{x} = \vec{0}$ et $\vec{x} \wedge \vec{y} = \vec{z}$, seul le terme en $\vec{y}$ reste : $M_{fz}(x) = -F\cos\theta\,(L - x)$.
+- [4] En $A$, $x = 0$ : $-4\,247{,}9 \times 2{,}5 \approx -10\,619{,}6$ N·m.
+- [1] Résultat, à l'encastrement :
+
+  $$N = -2\,452{,}5 \text{ N} \quad T_y \approx -4\,247{,}9 \text{ N} \quad M_{fz} \approx -10\,619{,}6 \text{ N·m}$$
+
+::::
+
+**Étape 3, comparer.** $F\cos\theta \times L = F \times L\cos\theta$ : le moment à l'encastrement est la charge fois la **portée horizontale**, $L\cos\theta \approx 2{,}165$ m. Une flèche horizontale de 2,165 m donne donc le même moment, sans effort normal.
+
+**Conclusion.** Le bras incliné est comprimé ($N = -2\,452{,}5$ N) et fléchi ($|M_{fz}| \approx 10\,619{,}6$ N·m en $A$) : sollicitation composée. À portée égale, le moment d'encastrement ne change pas.
+
+:::
+
+```python run
+from math import cos, radians, sin
+
+LOAD = 4905  # N, vertical, downwards
+ARM_LENGTH = 2.5  # m
+ANGLE = radians(30)  # above the horizontal
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+normal_force = -LOAD * sin(ANGLE)
+shear_force = -LOAD * cos(ANGLE)
+root_moment = shear_force * ARM_LENGTH
+reach = ARM_LENGTH * cos(ANGLE)
+horizontal_root_moment = -LOAD * reach
+print(f"bras incliné : N = {fr(normal_force)} N, Ty = {fr(shear_force)} N")
+print(f"Mfz à l'encastrement = {fr(root_moment)} N·m")
+print(f"portée horizontale = {fr(reach, 3)} m")
+print(f"flèche horizontale : N = 0, Ty = {fr(-LOAD)} N, Mfz = {fr(horizontal_root_moment)} N·m")
+```
+
+![Exercice 7 : diagrammes exacts le long du bras incliné (x de 0 à 2,5 m) : N = −2 452,5 N constant ; Ty ≈ −4 247,9 N constant ; Mfz(x) = −4 247,9 (2,5 − x), de ≈ −10 619,6 N·m à l'encastrement à 0 en B](img/coh-bras-diagrammes.svg)
+
+**Sur le graphe.**
+
+- **Droite verte.** $N = -2\,452{,}5$ N tout le long : le bras est comprimé d'un bout à l'autre.
+- **Droite bleue.** $T_y \approx -4\,247{,}9$ N, constant : il manque au bras incliné la part de $F$ passée dans $N$.
+- **Droite orange.** $M_{fz}$ monte de $-10\,619{,}6$ N·m en $A$ à 0 en $B$, comme pour la flèche horizontale de même portée.
+- **Interprétation.** L'encastrement $A$ reste la section la plus sollicitée ; l'inclinaison ajoute une compression sans réduire le moment.
+
 # Ce qu'il faut retenir
 
 - Le torseur de cohésion, ce sont les actions de II (droite) sur I (gauche), réduites en $G$ :
@@ -581,10 +933,14 @@ for x in (0.0, 1.5, 3.0):
 | Choisir le côté de calcul | le côté qui a le moins d'actions | Exemple travaillé |
 | Calculer par la gauche | $-\{\mathcal{T}_{\text{ext} \to \text{I}}\}_G$ | Exemple travaillé |
 | Calculer par la droite | $\{\mathcal{T}_{\text{ext} \to \text{II}}\}_G$ | Exemple travaillé |
-| Traiter une poutre avec une charge au milieu | un tronçon de chaque côté de la charge | Exercice 1 |
-| Nommer la sollicitation | composantes non nulles, tableau des sollicitations simples | Exercice 2 |
-| Trouver la section la plus sollicitée | diagrammes de $N$, $T_y$, $M_{fz}$ | Exemple travaillé, exercice 1 |
-| Reconnaître une sollicitation composée | plusieurs sortes de composantes non nulles | Exercice 3 |
+| Lire le signe de l'effort normal | $N > 0$ traction, $N < 0$ compression | Exercice 1 |
+| Traiter une poutre avec une charge au milieu | un tronçon de chaque côté de la charge | Exercice 2 |
+| Nommer la sollicitation | composantes non nulles, tableau des sollicitations simples | Exercice 3 |
+| Traiter une charge répartie | résultante $q\,x$ en $x/2$ ; $M_{fz}$ parabolique, maximal où $T_y = 0$ | Exercice 4 |
+| Découper en tronçons avec porte-à-faux | un tronçon par intervalle, côté le plus simple | Exercice 5 |
+| Trouver la section la plus sollicitée | diagrammes de $N$, $T_y$, $M_{fz}$ | Exemple travaillé, exercice 2 |
+| Reconnaître une sollicitation composée | plusieurs sortes de composantes non nulles | Exercice 6 |
+| Traiter une poutre inclinée | projeter les charges sur $\vec{x}$ et $\vec{y}$ de la poutre | Exercice 7 |
 
 # Ressources et liens
 
