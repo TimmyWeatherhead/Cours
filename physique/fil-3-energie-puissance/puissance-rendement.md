@@ -257,7 +257,68 @@ $$C = \frac{P}{\omega} = \frac{3\,600}{151{,}8} \approx 23{,}7 \text{ N·m}$$
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La puissance d'un vérin
+## Exercice 1 — La puissance d'un monte-charge
+
+**Difficulté : 1/5**
+
+**Énoncé.** Un monte-charge soulève une palette de 500 kg de 6 m, à vitesse constante, en 20 s ; $g = 9{,}81$ N/kg.
+
+1. Calculer le travail que le monte-charge fournit pour soulever la palette.
+2. Calculer la puissance moyenne utile du monte-charge.
+
+**Solution**
+
+1. **Travail.** À vitesse constante, la force du monte-charge compense le poids : $W = m \, g \, h = 500 \times 9{,}81 \times 6 = 29\,430$ J.
+2. **Puissance.** $P = W / \Delta t = 29\,430 / 20 \approx 1472$ W, soit environ 1,5 kW.
+
+::: demonstration
+
+**Données.** $m = 500$ kg ; $h = 6$ m ; $\Delta t = 20$ s ; $g = 9{,}81$ N/kg.
+
+**On cherche.** Le travail fourni, puis la puissance moyenne utile.
+
+**Raisonnement.** Démonstration directe : à vitesse constante, la force de levage est opposée au poids ; on calcule son travail sur la montée, puis on le divise par la durée.
+
+**Étape 1, travail.** La force de levage vaut $m \, g$, verticale vers le haut, comme le déplacement :
+
+$$W = m \, g \, h = 500 \times 9{,}81 \times 6 = 29\,430 \text{ J}$$
+
+**Étape 2, puissance moyenne.**
+
+$$P = \frac{W}{\Delta t} = \frac{29\,430}{20} = 1\,471{,}5 \text{ W}$$
+
+**Conclusion.** Le monte-charge fournit 29 430 J en 20 s, soit une puissance utile d'environ 1,47 kW.
+
+:::
+
+```python run
+MASS_KG = 500
+GRAVITY = 9.81            # N/kg
+HEIGHT_M = 6
+DURATION_S = 20
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+work = MASS_KG * GRAVITY * HEIGHT_M
+power = work / DURATION_S
+print(f"travail : {fr(work, 0)} J")
+print(f"puissance moyenne utile : {fr(power)} W")
+```
+
+![Exercice 1 : monte-charge levant une palette de 500 kg de 6 m en 20 s ; travail 29 430 J ; puissance moyenne utile ≈ 1 471,5 W](img/pui-monte-charge.svg)
+
+**Sur le graphe.**
+
+- **La droite bleue.** L'énergie transférée à la palette croît régulièrement pendant les 20 s de la montée.
+- **La pente.** Elle vaut 1 471,5 J par seconde : c'est la puissance.
+- **Interprétation.** Monter la même palette en 10 s demanderait le même travail, mais une puissance double.
+
+## Exercice 2 — La puissance d'un vérin
+
+**Difficulté : 2/5**
 
 Un vérin pneumatique pousse une pièce avec une force constante de 1 200 N, dans le sens du déplacement, sur une course de 0,25 m. La course dure 0,5 s, à vitesse constante.
 
@@ -334,7 +395,9 @@ print(f"v = {v:.2f} m/s ; P = F × v = {P_from_speed:.0f} W")
 - **Son aire.** Elle vaut $600 \times 0{,}5 = 300$ J : c'est le travail fourni.
 - **Interprétation.** Quand la puissance varie au cours du temps, le travail reste l'aire sous la courbe ; on la calcule alors avec une intégrale, notion du programme de mathématiques de Terminale.
 
-## Exercice 2 — Le couple d'une broche
+## Exercice 3 — Le couple d'une broche
+
+**Difficulté : 3/5**
 
 La broche d'un centre d'usinage développe une puissance mécanique de 3 kW.
 
@@ -407,7 +470,152 @@ for N in (6000, 1500):   # fréquences de rotation, en tr/min
 - **Les deux points.** De 1 500 à 6 000 tr/min, la fréquence est multipliée par 4 et le couple divisé par 4.
 - **Interprétation.** La finition, qui enlève peu de matière, se fait à haute fréquence de rotation ; l'ébauche, à basse fréquence, là où le couple est grand.
 
-## Exercice 3 — Le convoyeur de l'atelier (exercice pivot : chaîne de puissance et coût)
+## Exercice 4 — Les pertes d'un moteur sur une année
+
+**Difficulté : 3/5**
+
+**Énoncé.** Le moteur électrique d'une machine absorbe une puissance de 5,5 kW ; son rendement vaut 0,88. La machine tourne 7 h par jour, 220 jours par an.
+
+1. Calculer la puissance utile du moteur et la puissance perdue.
+2. Sous quelle forme cette puissance est-elle perdue ?
+3. Calculer l'énergie absorbée en un an, en kWh, et l'énergie perdue.
+
+**Solution**
+
+1. **Puissances.** $P_u = 0{,}88 \times 5{,}5 = 4{,}84$ kW ; pertes : $5{,}5 - 4{,}84 = 0{,}66$ kW.
+2. **Forme.** Essentiellement en chaleur : effet Joule dans les bobinages, frottements dans les roulements, échauffement du fer.
+3. **Énergies.** Durée annuelle : $7 \times 220 = 1540$ h. Absorbée : $5{,}5 \times 1540 = 8470$ kWh ; perdue : $0{,}66 \times 1540 \approx 1016$ kWh.
+
+::: demonstration
+
+**Données.** $P_a = 5{,}5$ kW ; $\eta = 0{,}88$ ; 7 h par jour ; 220 jours par an.
+
+**On cherche.** La puissance utile, la puissance perdue et les énergies annuelles.
+
+**Raisonnement.** Démonstration directe : on applique la définition du rendement, puis $E = P \times \Delta t$ avec la durée de fonctionnement annuelle.
+
+**Étape 1, puissance utile.** $\eta = P_u / P_a$ ; on multiplie les deux membres par $P_a$ :
+
+$$P_u = \eta \times P_a = 0{,}88 \times 5{,}5 = 4{,}84 \text{ kW}$$
+
+**Étape 2, puissance perdue.**
+
+$$P_{\text{pertes}} = P_a - P_u = 5{,}5 - 4{,}84 = 0{,}66 \text{ kW}$$
+
+**Étape 3, durée annuelle.** $\Delta t = 7 \times 220 = 1540$ h.
+
+**Étape 4, énergies.** Avec $P$ en kW et $\Delta t$ en h, l'énergie est en kWh :
+
+$$E_a = 5{,}5 \times 1540 = 8470 \text{ kWh} \qquad E_{\text{pertes}} = 0{,}66 \times 1540 \approx 1016 \text{ kWh}$$
+
+**Conclusion.** Le moteur fournit 4,84 kW et en perd 0,66 ; sur un an, il absorbe 8470 kWh, dont environ 1016 kWh partent en chaleur.
+
+:::
+
+```python run
+ABSORBED_KW = 5.5
+EFFICIENCY = 0.88
+HOURS_PER_DAY = 7
+DAYS_PER_YEAR = 220
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+useful_kw = EFFICIENCY * ABSORBED_KW
+losses_kw = ABSORBED_KW - useful_kw
+hours = HOURS_PER_DAY * DAYS_PER_YEAR
+print(f"puissance utile : {fr(useful_kw)} kW ; pertes : {fr(losses_kw)} kW")
+print(f"durée annuelle : {hours} h")
+print(f"énergie absorbée : {fr(ABSORBED_KW * hours, 0)} kWh ; perdue : {fr(losses_kw * hours, 0)} kWh")
+```
+
+![Exercice 4 : bilan de puissance du moteur ; 5,5 kW absorbés, 4,84 kW utiles (rendement 0,88), 0,66 kW de pertes en chaleur ; sur 1540 h par an, 8470 kWh absorbés dont ≈ 1016 kWh perdus](img/pui-moteur-annee.svg)
+
+**Sur le schéma.**
+
+- **La bande bleue.** 5,5 kW entrent ; 4,84 kW sortent sur l'arbre.
+- **La flèche rouge.** 0,66 kW partent en chaleur, à chaque instant de fonctionnement.
+- **Interprétation.** Une petite puissance perdue, multipliée par 1540 h, devient plus de 1000 kWh par an.
+
+## Exercice 5 — Le levage d'un pont roulant
+
+**Difficulté : 4/5**
+
+**Énoncé.** Le treuil d'un pont roulant lève une charge de 2000 kg à la vitesse constante de 0,1 m/s. Le câble s'enroule sur un tambour de rayon 0,15 m. Le réducteur et le tambour ont un rendement de 0,85, le moteur un rendement de 0,90 ; $g = 9{,}81$ N/kg.
+
+1. Calculer la puissance utile fournie à la charge.
+2. Calculer la vitesse angulaire et le couple du tambour.
+3. Calculer le rendement de la chaîne, puis la puissance électrique absorbée par le moteur.
+
+**Solution**
+
+1. **Puissance utile.** À vitesse constante, la tension du câble vaut $m \, g = 19\,620$ N, d'où $P_u = 19\,620 \times 0{,}1 = 1962$ W.
+2. **Tambour.** $\omega = v / R = 0{,}1 / 0{,}15 \approx 0{,}667$ rad/s ; $C = P_u / \omega = 1962 / 0{,}667 \approx 2943$ N·m, soit aussi $19\,620 \times 0{,}15$.
+3. **Chaîne.** $\eta = 0{,}90 \times 0{,}85 = 0{,}765$ ; $P_a = 1962 / 0{,}765 \approx 2565$ W.
+
+::: demonstration
+
+**Données.** $m = 2000$ kg ; $v = 0{,}1$ m/s ; $R = 0{,}15$ m ; $\eta_r = 0{,}85$ ; $\eta_m = 0{,}90$ ; $g = 9{,}81$ N/kg.
+
+**On cherche.** La puissance utile, le couple du tambour et la puissance absorbée.
+
+**Raisonnement.** Démonstration directe : on écrit la puissance de la force du câble en translation, puis la même puissance en rotation sur le tambour, et on remonte la chaîne avec les rendements.
+
+**Étape 1, tension et puissance utile.** La vitesse est constante, donc la tension compense le poids : $T = m \, g = 2000 \times 9{,}81 = 19\,620$ N.
+
+$$P_u = T \times v = 19\,620 \times 0{,}1 = 1962 \text{ W}$$
+
+**Étape 2, tambour.** Le câble s'enroule sans glisser, donc $v = R \, \omega$ :
+
+$$\omega = \frac{v}{R} = \frac{0{,}1}{0{,}15} \approx 0{,}667 \text{ rad/s} \qquad C = \frac{P_u}{\omega} \approx \frac{1962}{0{,}667} \approx 2943 \text{ N·m}$$
+
+Contrôle : $C = T \times R = 19\,620 \times 0{,}15 = 2943$ N·m.
+
+**Étape 3, chaîne de puissance.** Les rendements se multiplient :
+
+$$\eta = \eta_m \times \eta_r = 0{,}90 \times 0{,}85 = 0{,}765 \qquad P_a = \frac{P_u}{\eta} = \frac{1962}{0{,}765} \approx 2565 \text{ W}$$
+
+**Conclusion.** La charge reçoit 1962 W ; le tambour exerce 2943 N·m ; le moteur absorbe environ 2,56 kW.
+
+:::
+
+```python run
+LOAD_KG = 2000
+GRAVITY = 9.81            # N/kg
+LIFT_SPEED = 0.1          # m/s
+DRUM_RADIUS = 0.15        # m
+GEARBOX_EFFICIENCY = 0.85
+MOTOR_EFFICIENCY = 0.90
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+tension = LOAD_KG * GRAVITY
+useful_power = tension * LIFT_SPEED
+omega = LIFT_SPEED / DRUM_RADIUS
+torque = useful_power / omega
+chain_efficiency = MOTOR_EFFICIENCY * GEARBOX_EFFICIENCY
+absorbed_power = useful_power / chain_efficiency
+print(f"puissance utile : {fr(useful_power)} W")
+print(f"tambour : ω = {fr(omega, 3)} rad/s ; C = {fr(torque)} N·m")
+print(f"rendement de la chaîne : {fr(chain_efficiency, 3)} ; puissance absorbée : {fr(absorbed_power)} W")
+```
+
+![Exercice 5 : chaîne de puissance du levage ; moteur (rendement 0,90) puis réducteur et tambour (0,85) ; ≈ 2565 W absorbés, 1962 W utiles pour lever 2000 kg à 0,1 m/s ; tambour de rayon 0,15 m, couple ≈ 2943 N·m](img/pui-levage.svg)
+
+**Sur le schéma.**
+
+- **Les deux blocs.** Le moteur garde 90 % de ce qu'il reçoit, le réducteur 85 % : la chaîne garde 76,5 %.
+- **Le tambour.** Il tourne lentement, 0,667 rad/s, mais avec un très grand couple, 2943 N·m.
+- **Interprétation.** Le réducteur échange de la vitesse contre du couple ; la puissance, elle, ne fait que diminuer le long de la chaîne.
+
+## Exercice 6 — Le convoyeur de l'atelier
+
+**Difficulté : 4/5**
 
 Le moteur du convoyeur de l'exemple absorbe 4 kW, avec un rendement de 0,90, et tourne à 1 450 tr/min. Il entraîne un réducteur de rapport $\dfrac{1}{20}$ et de rendement 0,95, dont l'arbre de sortie entraîne le tambour du tapis. Le convoyeur fonctionne 2,5 h ; le kilowattheure coûte 0,25 €.
 
@@ -524,6 +732,104 @@ print(f"E = {E:.1f} kWh ; coût = {cost:.2f} € ; pertes = {E_losses:.2f} kWh, 
 - **La partie rouge.** 1,45 kWh partent en chaleur, soit environ 0,36 € sur 2,50 €.
 - **Interprétation.** Sur une séance, la perte paraît faible. Sur 4 000 h de fonctionnement par an, elle atteint 2 320 kWh : c'est l'enjeu du [bilan énergétique](energetique-bilans-puissance.md) au BUT.
 
+## Exercice 7 — Rentabiliser un moteur à haut rendement (exercice pivot : temps de retour)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Un ventilateur d'extraction demande 15 kW sur son arbre, 4000 h par an. Son moteur standard a un rendement de 0,90. Un moteur à haut rendement, de rendement 0,94, coûte 1500 € de plus à l'achat. L'électricité coûte 0,20 € par kWh la première année, et on prévoit une hausse de 5 % par an.
+
+![Exercice 7 : deux moteurs pour un ventilateur qui demande 15 kW sur l'arbre, 4000 h par an ; moteur standard de rendement 0,90 et moteur à haut rendement de rendement 0,94, 1500 € plus cher ; électricité à 0,20 €/kWh, en hausse de 5 % par an](img/pui-ventilateur.svg)
+
+**Rappel.** [Somme des termes d'une suite géométrique](../../mathematiques/fil-1-linearite/suites-limites.md) : si $u_k = u_0 \times q^k$ avec $q \neq 1$, alors $u_0 + u_1 + \dots + u_{n-1} = u_0 \times \dfrac{q^n - 1}{q - 1}$.
+
+**Rappel.** [Le logarithme népérien](../../mathematiques/fil-1-linearite/exponentielle-logarithme.md) est strictement croissant : pour $q > 1$, $q^n \geq a$ équivaut à $n \geq \ln a / \ln q$.
+
+1. Calculer la puissance absorbée par chaque moteur, puis l'énergie économisée en un an avec le moteur à haut rendement.
+2. Quelle est l'économie de la première année ? Sans hausse de prix, en combien d'années le surcoût serait-il remboursé ?
+3. Avec la hausse de 5 % par an, l'économie de l'année $k$ vaut $u_k = u_0 \times 1{,}05^k$. Exprimer l'économie cumulée sur $n$ années.
+4. Trouver le plus petit nombre d'années $n$ pour lequel l'économie cumulée dépasse 1500 €. Conclure.
+
+**Solution**
+
+1. **Puissances.** $15 / 0{,}90 \approx 16{,}67$ kW et $15 / 0{,}94 \approx 15{,}96$ kW ; l'écart, 0,709 kW, sur 4000 h, fait environ 2837 kWh par an.
+2. **Première année.** $2837 \times 0{,}20 \approx 567$ € ; sans hausse, $1500 / 567 \approx 2{,}64$ ans.
+3. **Cumul.** $S_n = 567 \times (1{,}05^n - 1) / 0{,}05$.
+4. **Retour.** $S_n \geq 1500$ équivaut à $1{,}05^n \geq 1{,}132$, soit $n \geq \ln 1{,}132 / \ln 1{,}05 \approx 2{,}54$ : le surcoût est remboursé au cours de la troisième année, et l'économie cumulée sur 3 ans atteint 1789 €.
+
+**Décision : acheter le moteur à haut rendement ; ses 1500 € de surcoût sont remboursés en moins de 3 ans, puis il fait économiser plus de 600 € par an.**
+
+::: demonstration
+
+**Données.** $P_u = 15$ kW ; 4000 h par an ; $\eta_1 = 0{,}90$, $\eta_2 = 0{,}94$ ; surcoût 1500 € ; prix 0,20 €/kWh la première année, puis hausse de 5 % par an.
+
+**On cherche.** Le plus petit nombre d'années $n$ pour lequel l'économie cumulée atteint 1500 €.
+
+**Raisonnement.** Démonstration directe : on calcule l'énergie économisée chaque année, on écrit l'économie annuelle comme une suite géométrique de raison 1,05, on somme ses termes, puis on résout l'inéquation avec le logarithme.
+
+**Étape 1, puissances absorbées.** $P_a = P_u / \eta$ :
+
+$$P_{a1} = \frac{15}{0{,}90} \approx 16{,}667 \text{ kW} \qquad P_{a2} = \frac{15}{0{,}94} \approx 15{,}957 \text{ kW}$$
+
+**Étape 2, économie de la première année.**
+
+$$\Delta E \approx (16{,}667 - 15{,}957) \times 4000 \approx 2837 \text{ kWh} \qquad u_0 \approx 2837 \times 0{,}20 \approx 567{,}4 \text{ €}$$
+
+**Étape 3, cumul.** L'économie de l'année $k$ vaut $u_k = u_0 \times 1{,}05^k$, suite géométrique de raison $q = 1{,}05$. Sur $n$ années :
+
+$$S_n = u_0 \times \frac{1{,}05^n - 1}{1{,}05 - 1} = u_0 \times \frac{1{,}05^n - 1}{0{,}05}$$
+
+**Étape 4, inéquation.** $S_n \geq 1500$ équivaut, en multipliant par $0{,}05 / u_0 > 0$, à :
+
+$$1{,}05^n - 1 \geq \frac{1500 \times 0{,}05}{567{,}4} \approx 0{,}132 \qquad 1{,}05^n \geq 1{,}132$$
+
+La fonction $\ln$ est strictement croissante, et $\ln 1{,}05 > 0$ :
+
+$$n \geq \frac{\ln 1{,}132}{\ln 1{,}05} \approx 2{,}54$$
+
+**Étape 5, contrôle.** $S_2 \approx 567{,}4 + 595{,}7 \approx 1163$ €, encore insuffisant ; $S_3 \approx 1163 + 625{,}5 \approx 1789$ €, au-dessus de 1500 €.
+
+**Conclusion.** Le plus petit entier est $n = 3$ : le surcoût est remboursé pendant la troisième année.
+
+:::
+
+```python run
+from math import ceil, log
+
+SHAFT_POWER_KW = 15
+HOURS_PER_YEAR = 4000
+STANDARD_EFFICIENCY = 0.90
+HIGH_EFFICIENCY = 0.94
+EXTRA_COST_EUR = 1500
+PRICE_EUR_PER_KWH = 0.20
+PRICE_GROWTH = 1.05       # hausse de 5 % par an
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+saved_kwh = (SHAFT_POWER_KW / STANDARD_EFFICIENCY - SHAFT_POWER_KW / HIGH_EFFICIENCY) * HOURS_PER_YEAR
+first_year_saving = saved_kwh * PRICE_EUR_PER_KWH
+print(f"énergie économisée : {fr(saved_kwh, 0)} kWh par an ; économie la 1re année : {fr(first_year_saving)} €")
+print(f"sans hausse : retour en {fr(EXTRA_COST_EUR / first_year_saving)} ans")
+
+threshold = 1 + EXTRA_COST_EUR * (PRICE_GROWTH - 1) / first_year_saving
+n_real = log(threshold) / log(PRICE_GROWTH)
+print(f"avec hausse : n ≥ {fr(n_real)} donc {ceil(n_real)} ans")
+cumulated = 0.0
+for year in range(1, 4):
+    cumulated += first_year_saving * PRICE_GROWTH ** (year - 1)
+    print(f"cumul après {year} an(s) : {fr(cumulated, 0)} €")
+```
+
+![Exercice 7 : économie cumulée du moteur à haut rendement, année après année, avec une hausse du prix de 5 % par an ; ≈ 567 € après 1 an, ≈ 1163 € après 2 ans, ≈ 1789 € après 3 ans ; le surcoût de 1500 € est dépassé pendant la troisième année, vers n ≈ 2,54](img/pui-ventilateur-graphe.svg)
+
+**Sur le graphe.**
+
+- **Les barres vertes.** L'économie cumulée à la fin de chaque année : 567 €, 1163 €, 1789 €…
+- **La droite rouge.** Le surcoût de 1500 €, franchi pendant la troisième année.
+- **Interprétation.** La hausse du prix de l'électricité raccourcit le temps de retour : chaque année rapporte un peu plus que la précédente.
+
 # Ce qu'il faut retenir
 
 - La puissance mesure le rythme du transfert d'énergie, en watts.
@@ -543,12 +849,14 @@ print(f"E = {E:.1f} kWh ; coût = {cost:.2f} € ; pertes = {E_losses:.2f} kWh, 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Calculer une puissance moyenne | $P = W / \Delta t$ | Exercice 1 |
-| Puissance d'une force constante | $P = F \times v$ | Exercice 1 |
+| Puissance d'une force constante | $P = F \times v$ | Exercice 2 |
 | Convertir tr/min en rad/s | $\omega = 2 \pi N / 60$ | Exemple travaillé |
-| Puissance en rotation, couple | $P = C \times \omega$, $C = P / \omega$ | Exercice 2 |
-| Rendement d'une chaîne | $\eta_{\text{total}} = \eta_1 \times \eta_2$ | Exemple travaillé |
-| Couple après un réducteur | $C_s = P_u / \omega_s$ | Exercice 3 |
-| Énergie consommée et coût | $E = P \times \Delta t$, en kWh | Exercice 3 |
+| Puissance en rotation, couple | $P = C \times \omega$, $C = P / \omega$ | Exercice 3 |
+| Pertes d'un moteur sur une année | $P_u = \eta \, P_a$, puis $E = P \times \Delta t$ | Exercice 4 |
+| Rendement d'une chaîne | $\eta_{\text{total}} = \eta_1 \times \eta_2$ | Exercice 5 |
+| Couple après un réducteur | $C_s = P_u / \omega_s$ | Exercice 6 |
+| Énergie consommée et coût | $E = P \times \Delta t$, en kWh | Exercice 6 |
+| Temps de retour d'un investissement | somme géométrique, puis logarithme | Exercice 7 |
 
 # Ressources et liens
 

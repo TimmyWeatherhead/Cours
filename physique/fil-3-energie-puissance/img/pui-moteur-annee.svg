@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4 : bilan de puissance du moteur ; 5,5 kW absorbés, 4,84 kW utiles (rendement 0,88), 0,66 kW de pertes en chaleur ; sur 1540 h par an, 8470 kWh absorbés dont ≈ 1016 kWh perdus</title>
+<rect x="1" y="1" width="918" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : ce que perd un moteur en un an</text>
+<rect x="330.0" y="110.0" width="220.0" height="80.0" fill="#ea580c" fill-opacity="0.15" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="145.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">moteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="165.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">rendement 0,88</text>
+<line x1="90.0" y1="150.0" x2="326.0" y2="150.0" stroke="#2563eb" stroke-width="22"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="200.0" y="132.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">5,5 kW absorbés</text>
+<line x1="554.0" y1="150.0" x2="760.0" y2="150.0" stroke="#2563eb" stroke-width="19"/>
+<line x1="760.0" y1="150.0" x2="800.0" y2="150.0" stroke="#2563eb" stroke-width="3" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="132.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">4,84 kW utiles</text>
+<line x1="440.0" y1="194.0" x2="440.0" y2="260.0" stroke="#dc2626" stroke-width="4" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="462.0" y="230.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">0,66 kW de chaleur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="300.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">1540 h par an : 8470 kWh absorbés, ≈ 1016 kWh perdus</text>
+</svg>
