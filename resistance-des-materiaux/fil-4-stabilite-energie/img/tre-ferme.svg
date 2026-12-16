@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : ferme triangulaire à l&#x27;échelle, entrait AB de 4 m, faîte C à 1 m au-dessus du milieu ; F = 10 kN vers le bas en C ; réactions 5 kN vers le haut en A (pivot) et en B (appui simple) ; arbalétriers AC et BC comprimés à −11,18 kN (rouge), entrait AB tendu à +10 kN (bleu)</title>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : la ferme triangulaire de l&#x27;appentis</text>
+<line x1="160.0" y1="260.0" x2="460.0" y2="110.0" stroke="#dc2626" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="179.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">−11,18</text>
+<line x1="760.0" y1="260.0" x2="460.0" y2="110.0" stroke="#dc2626" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="179.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">−11,18</text>
+<line x1="160.0" y1="260.0" x2="760.0" y2="260.0" stroke="#2563eb" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="250.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">+10</text>
+<circle cx="160.0" cy="260.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="142.0" y="264.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
+<circle cx="760.0" cy="260.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="778.0" y="264.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">B</text>
+<circle cx="460.0" cy="110.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="474.0" y="102.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">C</text>
+<line x1="460.0" y1="40.0" x2="460.0" y2="93.0" stroke="#1f2937" stroke-width="3"/>
+<polygon points="460.0,102.0 455.0,93.0 465.0,93.0" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="54.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">F = 10 kN</text>
+<polygon points="160.0,266 148.0,284 172.0,284" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<line x1="144.0" y1="286" x2="176.0" y2="286" stroke="#1f2937" stroke-width="2"/>
+<polygon points="760.0,266 748.0,284 772.0,284" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="754.0" cy="288" r="3.5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="766.0" cy="288" r="3.5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<line x1="744.0" y1="293" x2="776.0" y2="293" stroke="#1f2937" stroke-width="2"/>
+<line x1="120.0" y1="330.0" x2="120.0" y2="279.0" stroke="#059669" stroke-width="3"/>
+<polygon points="120.0,270.0 115.0,279.0 125.0,279.0" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="112.0" y="322.0" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">5 kN</text>
+<line x1="800.0" y1="330.0" x2="800.0" y2="279.0" stroke="#059669" stroke-width="3"/>
+<polygon points="800.0,270.0 795.0,279.0 805.0,279.0" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="808.0" y="322.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">5 kN</text>
+<line x1="160.0" y1="320.0" x2="760.0" y2="320.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="340.0" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">4 m</text>
+<line x1="520.0" y1="110.0" x2="520.0" y2="260.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="526.0" y="189.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">1 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="60.0" y="368.0" font-size="12" fill="#6b7280" text-anchor="start">bleu : tendu ; rouge : comprimé ; efforts en kN</text>
+</svg>

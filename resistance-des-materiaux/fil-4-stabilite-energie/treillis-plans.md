@@ -460,7 +460,85 @@ print(f"moment about B0: {PANEL * -x_h0 - ARM_LENGTH * F:.0f} N.m")
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La console murale du poste de soudage
+## Exercice 1 — La ferme triangulaire d'un appentis
+
+**Difficulté : 1/5**
+
+**Énoncé.** La ferme d'un appentis est un triangle $ABC$ : l'entrait $AB$ horizontal de 4 m, et deux arbalétriers $AC$ et $BC$ qui se rejoignent au faîte $C$, 1 m au-dessus du milieu de $AB$. $A$ est un pivot, $B$ un appui simple. La couverture apporte $F = 10$ kN vers le bas au nœud $C$.
+
+1. Vérifier que la ferme est isostatique.
+2. Calculer les réactions en $A$ et en $B$.
+3. Par la méthode des nœuds en $A$, calculer $N_{AC}$ et $N_{AB}$. Quelle barre est tendue ?
+
+**Solution**
+
+1. **Comptage.** $n = 3$, $b = 3$, $r = 2 + 1 = 3$ : $b + r = 6 = 2n$, la ferme est isostatique.
+2. **Réactions.** Par symétrie, $Y_A = Y_B = F/2 = 5$ kN vers le haut, et $X_A = 0$.
+3. **Nœud A.** L'arbalétrier fait $\alpha$ avec $\tan\alpha = 1/2$, soit $\alpha \approx 26{,}57°$ ; $N_{AC} = -Y_A/\sin\alpha \approx -11{,}18$ kN (comprimé) et $N_{AB} = -N_{AC}\cos\alpha = 10$ kN (tendu).
+
+::: demonstration
+
+**Données.** $AB = 4$ m ; hauteur 1 m ; $F = 10$ kN en $C$ ; pivot en $A$, appui simple en $B$.
+
+**On cherche.** Le degré d'isostatisme, les réactions, $N_{AC}$ et $N_{AB}$.
+
+**Raisonnement.** Démonstration directe : on compte les inconnues, on écrit l'équilibre de la ferme entière, puis celui du nœud $A$ en projection sur $\vec{x}$ et $\vec{y}$, efforts comptés positifs en traction.
+
+:::: calcul Ferme triangulaire par la méthode des nœuds
+- [3] Isostatisme :
+
+  $$b + r = 3 + 3 = 6 = 2 \times 3 = 2n$$
+
+- [4] Équilibre de la ferme : la somme des moments en $A$ donne $Y_B \times 4 = 10 \times 2$, donc $Y_B = 5$ kN, puis $Y_A = 10 - 5 = 5$ kN ; aucune force horizontale, $X_A = 0$.
+- [4] Angle de l'arbalétrier : $\tan\alpha = 1/2$, d'où $\sin\alpha \approx 0{,}447\,2$ et $\cos\alpha \approx 0{,}894\,4$.
+- [3] Nœud $A$, la barre $AC$ tire $A$ vers $C$ quand elle est tendue ; projection sur $\vec{y}$ :
+
+  $$Y_A + N_{AC}\sin\alpha = 0 \qquad N_{AC} = -\frac{5}{0{,}447\,2} \approx -11{,}18 \text{ kN}$$
+
+- [4] Projection sur $\vec{x}$ : $N_{AB} + N_{AC}\cos\alpha = 0$, donc $N_{AB} = 11{,}18 \times 0{,}894\,4 \approx 10{,}0$ kN.
+- [1] Résultat :
+
+  $$N_{AC} = N_{BC} \approx -11{,}18 \text{ kN (comprimés)} \qquad N_{AB} = 10 \text{ kN (tendu)}$$
+
+::::
+
+**Conclusion.** La ferme est isostatique ; $Y_A = Y_B = 5$ kN. Les arbalétriers sont comprimés à 11,18 kN, l'entrait est tendu à 10 kN : il empêche les arbalétriers de s'écarter.
+
+:::
+
+```python run
+import math
+
+SPAN = 4.0      # m
+RISE = 1.0      # m
+LOAD = 10.0     # kN, au faîte
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+nodes, bars, reactions = 3, 3, 3
+print(f"b + r = {bars + reactions}, 2n = {2 * nodes}")
+support = LOAD / 2
+angle = math.atan2(RISE, SPAN / 2)
+rafter = -support / math.sin(angle)
+tie = -rafter * math.cos(angle)
+print(f"YA = YB = {fr(support)} kN, α = {fr(math.degrees(angle), 2)}°")
+print(f"N_AC = N_BC = {fr(rafter, 2)} kN, N_AB = {fr(tie, 2)} kN")
+```
+
+![Exercice 1 : ferme triangulaire à l'échelle, entrait AB de 4 m, faîte C à 1 m au-dessus du milieu ; F = 10 kN vers le bas en C ; réactions 5 kN vers le haut en A (pivot) et en B (appui simple) ; arbalétriers AC et BC comprimés à −11,18 kN (rouge), entrait AB tendu à +10 kN (bleu)](img/tre-ferme.svg)
+
+**Sur le schéma.**
+
+- **Arbalétriers rouges.** Comprimés à 11,18 kN : plus que la charge, parce qu'ils sont peu inclinés.
+- **Entrait bleu.** Tendu à 10 kN : il retient le pied des arbalétriers.
+- **Interprétation.** Plus la ferme est plate, plus ses barres sont chargées : avec $\alpha$ petit, $1/\sin\alpha$ devient grand.
+
+## Exercice 2 — La console murale du poste de soudage
+
+**Difficulté : 2/5**
 
 Une console murale porte un petit palan de 300 kg. Elle est faite d'un tirant horizontal $AB$ de 1,2 m et d'une bielle $CB$ ; $A$ et $C$ sont articulés au mur, $C$ étant 0,9 m sous $A$. La charge $P = 300 \times 9{,}81 = 2\,943$ N est appliquée au nœud $B$.
 
@@ -546,7 +624,7 @@ print(f"N_AB = {n_ab:.0f} N (tirant tendu)")
 print(f"S min du tirant = {n_ab / RPE:.1f} mm²")
 ```
 
-![Exercice 1, console murale : 1. le tirant AB horizontal de 1,2 m (tendu, +3 924 N) et la bielle CB (comprimée, −4 905 N), articulés au mur en A et en C, 0,9 m sous A ; P = 2 943 N en B ; 2. le polygone des forces au nœud B, un triangle 3-4-5 : 2 943 N, 3 924 N, 4 905 N](img/tre-ex1-console.svg)
+![Exercice 2, console murale : 1. le tirant AB horizontal de 1,2 m (tendu, +3 924 N) et la bielle CB (comprimée, −4 905 N), articulés au mur en A et en C, 0,9 m sous A ; P = 2 943 N en B ; 2. le polygone des forces au nœud B, un triangle 3-4-5 : 2 943 N, 3 924 N, 4 905 N](img/tre-ex1-console.svg)
 
 **Sur le graphe.**
 
@@ -555,7 +633,9 @@ print(f"S min du tirant = {n_ab / RPE:.1f} mm²")
 - **Côtés.** $2\,943 : 3\,924 : 4\,905 = 3 : 4 : 5$, les proportions du triangle $ACB$.
 - **Interprétation.** Le polygone des forces est semblable à la console : la bielle, la plus longue, porte le plus grand effort.
 
-## Exercice 2 — La poutre treillis de la toiture (méthode de Ritter)
+## Exercice 3 — La poutre treillis de la toiture (méthode de Ritter)
+
+**Difficulté : 3/5**
 
 La toiture de l'atelier repose sur des poutres treillis de 12 m, à membrures parallèles : 6 panneaux de 2 m, hauteur 1,5 m, montants à chaque nœud, diagonales tendues vers le milieu. Chaque nœud haut $T_1$ à $T_5$ reçoit 6 kN des pannes. Pivot en $B_0$, appui simple en $B_6$.
 
@@ -639,7 +719,7 @@ print(f"N T2T3 = {n_top:+.0f} kN")
 print(f"N T2B3 = {n_diag:+.0f} kN")
 ```
 
-![Exercice 2, poutre treillis de la toiture : 6 panneaux de 2 m (12 m), hauteur 1,5 m, 6 kN à chacun des nœuds hauts T1 à T5, pivot en B0 et appui simple en B6, réactions de 15 kN ; efforts en kN, bleu tendu, rouge comprimé ; la coupure de Ritter dans le 3e panneau coupe T2T3 (−36), T2B3 (+5) et B2B3 (+32)](img/tre-ex2-ferme.svg)
+![Exercice 3, poutre treillis de la toiture : 6 panneaux de 2 m (12 m), hauteur 1,5 m, 6 kN à chacun des nœuds hauts T1 à T5, pivot en B0 et appui simple en B6, réactions de 15 kN ; efforts en kN, bleu tendu, rouge comprimé ; la coupure de Ritter dans le 3e panneau coupe T2T3 (−36), T2B3 (+5) et B2B3 (+32)](img/tre-ex2-ferme.svg)
 
 **Sur le graphe.**
 
@@ -649,13 +729,192 @@ print(f"N T2B3 = {n_diag:+.0f} kN")
 - **Coupure violette.** Elle traverse $T_2T_3$, $T_2B_3$ et $B_2B_3$ : les trois valeurs calculées.
 - **Interprétation.** Les membrures portent le moment fléchissant, maximal au milieu ; les diagonales portent l'effort tranchant, maximal près des appuis.
 
-## Exercice 3 — Dimensionner le bras en treillis (exercice pivot : bras de potence en treillis)
+## Exercice 4 — La passerelle en treillis Warren
+
+**Difficulté : 3/5**
+
+**Énoncé.** Une passerelle d'atelier est portée par deux poutres treillis de type Warren, sans montants.
+
+Chaque poutre a 4 panneaux de 2 m (8 m en tout) et 1,5 m de haut : nœuds bas $B_0$ à $B_4$ en $x = 0, 2, 4, 6, 8$ m ; nœuds hauts $T_0$ à $T_3$ en $x = 1, 3, 5, 7$ m ; les diagonales vont en zigzag $B_0T_0B_1T_1B_2\ldots B_4$.
+
+Pivot en $B_0$, appui simple en $B_4$. Le plancher apporte 8 kN à chacun des nœuds $B_1$, $B_2$ et $B_3$.
+
+1. Vérifier l'isostatisme et calculer les réactions.
+2. Par une coupure de Ritter verticale en $x = 3{,}5$ m, calculer $N_{B_1B_2}$, $N_{T_1T_2}$ et $N_{T_1B_2}$.
+3. Calculer l'effort dans la première diagonale $B_0T_0$. Quelles barres sont les plus chargées ?
+
+**Solution**
+
+1. **Isostatisme.** $n = 9$, $b = 4 + 3 + 8 = 15$, $r = 3$ : $b + r = 18 = 2n$. Réactions : 12 kN en $B_0$ et en $B_4$.
+2. **Ritter.** Moment en $T_1$ : $N_{B_1B_2} = 28/1{,}5 \approx 18{,}67$ kN (tendue). Moment en $B_2$ : $N_{T_1T_2} = -32/1{,}5 \approx -21{,}33$ kN (comprimée). Forces verticales : $N_{T_1B_2} \approx 4{,}81$ kN (tendue).
+3. **Diagonale d'about.** Au nœud $B_0$ : $N_{B_0T_0} = -12/\sin\beta \approx -14{,}42$ kN, avec $\sin\beta \approx 0{,}832$. Les membrures du milieu sont les plus chargées : $-21{,}33$ kN en haut, $18{,}67$ kN en bas ; les diagonales d'about viennent ensuite.
+
+::: demonstration
+
+**Données.** Panneaux de 2 m ; hauteur $h = 1{,}5$ m ; 8 kN en $B_1$, $B_2$, $B_3$ ; diagonale de pente $\tan\beta = 1{,}5/1$, donc $\sin\beta = 1{,}5/\sqrt{3{,}25} \approx 0{,}832$.
+
+**On cherche.** Les réactions, $N_{B_1B_2}$, $N_{T_1T_2}$, $N_{T_1B_2}$ et $N_{B_0T_0}$.
+
+**Raisonnement.** Démonstration directe : on écrit l'équilibre de la poutre, puis celui de la partie gauche d'une coupure qui coupe trois barres ; chaque moment est pris au point où concourent les deux autres barres.
+
+:::: calcul Passerelle Warren par la méthode de Ritter
+- [3] Isostatisme, puis réactions par symétrie :
+
+  $$b + r = 15 + 3 = 18 = 2 \times 9 \qquad Y_{B_0} = Y_{B_4} = \frac{3 \times 8}{2} = 12 \text{ kN}$$
+
+- [4] La coupure en $x = 3{,}5$ m coupe $T_1T_2$, $T_1B_2$ et $B_1B_2$ ; on garde la partie gauche, qui porte 12 kN en $B_0$ et 8 kN en $B_1$.
+- [3] Moments en $T_1$ ($x = 3$ m, $y = 1{,}5$ m), où concourent $T_1T_2$ et $T_1B_2$ ; la membrure basse tendue tire vers la droite, à 1,5 m sous $T_1$ :
+
+  $$N_{B_1B_2} \times 1{,}5 = 12 \times 3 - 8 \times 1 = 28 \qquad N_{B_1B_2} \approx 18{,}67 \text{ kN}$$
+
+- [4] Moments en $B_2$ ($x = 4$ m) : $12 \times 4 - 8 \times 2 = 32 = -N_{T_1T_2} \times 1{,}5$, donc $N_{T_1T_2} \approx -21{,}33$ kN.
+- [4] Forces verticales : la diagonale $T_1B_2$ tendue tire la partie gauche vers le bas de $0{,}832\,N$ : $12 - 8 - 0{,}832\,N_{T_1B_2} = 0$, d'où $N_{T_1B_2} \approx 4{,}81$ kN.
+- [4] Nœud $B_0$, projection verticale : $12 + N_{B_0T_0} \times 0{,}832 = 0$, d'où $N_{B_0T_0} \approx -14{,}42$ kN.
+- [1] Résultat :
+
+  $$N_{B_1B_2} \approx 18{,}67 \text{ kN} \qquad N_{T_1T_2} \approx -21{,}33 \text{ kN} \qquad N_{T_1B_2} \approx 4{,}81 \text{ kN} \qquad N_{B_0T_0} \approx -14{,}42 \text{ kN}$$
+
+::::
+
+**Conclusion.** Réactions de 12 kN ; au milieu, la membrure haute est comprimée à 21,33 kN et la membrure basse tendue à 18,67 kN, comme dans une poutre fléchie. Les diagonales portent l'effort tranchant : 14,42 kN aux abouts, 4,81 kN au milieu.
+
+:::
+
+```python run
+import math
+
+PANEL = 2.0       # m
+HEIGHT = 1.5      # m
+NODE_LOAD = 8.0   # kN en B1, B2, B3
+LOADED_NODES = 3
+T1_X = 1.5 * PANEL   # m, abscisse du nœud T1
+B1_X = PANEL         # m
+B2_X = 2 * PANEL     # m
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+support = LOADED_NODES * NODE_LOAD / 2
+sine = HEIGHT / math.hypot(PANEL / 2, HEIGHT)
+bottom = (support * T1_X - NODE_LOAD * (T1_X - B1_X)) / HEIGHT
+top = -(support * B2_X - NODE_LOAD * (B2_X - B1_X)) / HEIGHT
+diagonal = (support - NODE_LOAD) / sine
+end_diagonal = -support / sine
+print(f"réactions : {fr(support)} kN ; sin β = {fr(sine, 3)}")
+print(f"N_B1B2 = {fr(bottom, 2)} kN, N_T1T2 = {fr(top, 2)} kN, N_T1B2 = {fr(diagonal, 2)} kN")
+print(f"N_B0T0 = {fr(end_diagonal, 2)} kN")
+```
+
+![Exercice 4 : passerelle Warren à l'échelle, 4 panneaux de 2 m, hauteur 1,5 m, 8 kN vers le bas en B1, B2 et B3, réactions 12 kN ; efforts en kN, barres tendues en bleu, comprimées en rouge : membrure basse +8 ; +18,67 ; +18,67 ; +8 ; membrure haute −16 ; −21,33 ; −16 ; diagonales −14,42 ; +14,42 ; −4,81 ; +4,81 ; +4,81 ; −4,81 ; +14,42 ; −14,42 ; coupure de Ritter en x = 3,5 m en tirets](img/tre-warren.svg)
+
+**Sur le schéma.**
+
+- **Membrures.** La haute est comprimée, la basse tendue ; elles sont le plus chargées au milieu, là où le moment fléchissant est maximal.
+- **Diagonales.** Elles alternent traction et compression ; elles sont le plus chargées aux abouts, là où l'effort tranchant est maximal.
+- **Tirets.** La coupure de Ritter traverse trois barres seulement.
+- **Interprétation.** Un treillis fonctionne comme une poutre : les membrures reprennent le moment, les diagonales l'effort tranchant.
+
+## Exercice 5 — L'angle le plus léger pour une console
+
+**Difficulté : 4/5**
+
+**Énoncé.** Une console porte $P = 5$ kN au nœud $B$, à $L = 1$ m du mur. Le tirant $AB$ est horizontal ; la bielle $CB$ part du point $C$ du mur, sous $A$, et fait l'angle $\theta$ avec l'horizontale.
+
+On choisit librement $\theta$, donc la hauteur $AC = L\tan\theta$. Chaque barre est en acier S235 ($R_{pe} \approx 78{,}3$ MPa) et reçoit juste la section nécessaire, $S = |N|/R_{pe}$ ; on suppose la bielle assez trapue pour ne pas flamber.
+
+1. Exprimer $N_{AB}$ et $N_{CB}$ en fonction de $P$ et de $\theta$.
+2. Montrer que le volume d'acier vaut $V = (P\,L/R_{pe})\,g(\theta)$ avec $g = 2/\tan\theta + \tan\theta$.
+3. Pour quel angle la console est-elle la plus légère ? Quelle masse d'acier ($\rho = 7\,850$ kg/m³) ? Comparer avec $\theta = 30°$ et $45°$.
+
+**Solution**
+
+1. **Efforts.** Au nœud $B$ : $N_{CB} = -P/\sin\theta$ (bielle comprimée) et $N_{AB} = P/\tan\theta$ (tirant tendu).
+2. **Volume.** $V = (|N_{AB}|\,L + |N_{CB}|\,L/\cos\theta)/R_{pe} = (P\,L/R_{pe})\,(1/\tan\theta + 1/(\sin\theta\cos\theta))$, et $1/(\sin\theta\cos\theta) = (1 + \tan^2\theta)/\tan\theta$ donne $g = 2/\tan\theta + \tan\theta$.
+3. **Optimum.** $g$ est minimal pour $\tan\theta = \sqrt{2}$, soit $\theta \approx 54{,}7°$ et $g = 2\sqrt{2} \approx 2{,}83$ : $V \approx 180\,538$ mm³, soit 1,42 kg. À 45°, 1,50 kg (+6 %) ; à 30°, 2,03 kg (+43 %).
+
+::: demonstration
+
+**Données.** $P = 5\,000$ N ; $L = 1\,000$ mm ; $R_{pe} = 235/3 \approx 78{,}33$ MPa ; $\rho = 7{,}85 \times 10^{-6}$ kg/mm³.
+
+**On cherche.** $N_{AB}(\theta)$, $N_{CB}(\theta)$, $V(\theta)$ et son minimum.
+
+**Raisonnement.** Démonstration directe : l'équilibre du nœud $B$ donne les efforts ; on écrit le volume en fonction de $t = \tan\theta$, puis on étudie le signe de la dérivée.
+
+:::: calcul Console de masse minimale
+- [3] Nœud $B$, projections verticale puis horizontale ; la bielle fait l'angle $\theta$ :
+
+  $$N_{CB}\sin\theta + P = 0 \qquad N_{AB} + N_{CB}\cos\theta = 0$$
+
+- [4] Donc $N_{CB} = -P/\sin\theta$ et $N_{AB} = P\cos\theta/\sin\theta = P/\tan\theta$.
+- [4] Longueurs : $L$ pour le tirant, $L/\cos\theta$ pour la bielle ; volume $V = (P\,L/R_{pe})\,(1/\tan\theta + 1/(\sin\theta\cos\theta))$.
+- [4] Avec $t = \tan\theta$ : $\sin\theta\cos\theta = t/(1 + t^2)$, d'où $1/(\sin\theta\cos\theta) = 1/t + t$ et $g(t) = 2/t + t$.
+- [3] Dérivée sur $t > 0$ :
+
+  $$g'(t) = -\frac{2}{t^2} + 1 = \frac{t^2 - 2}{t^2}$$
+
+- [4] $g'$ est négative pour $t < \sqrt{2}$ et positive après : $g$ est minimale en $t = \sqrt{2}$, $\theta \approx 54{,}74°$, avec $g = 2/\sqrt{2} + \sqrt{2} = 2\sqrt{2}$.
+- [4] $V = 5\,000 \times 1\,000/78{,}33 \times 2{,}828 \approx 180\,538$ mm³, soit $1{,}42$ kg ; à 45°, $g = 3$ et 1,50 kg ; à 30°, $g \approx 4{,}04$ et 2,03 kg.
+- [1] Résultat :
+
+  $$\tan\theta = \sqrt{2} \qquad \theta \approx 54{,}7° \qquad m_{\min} \approx 1{,}42 \text{ kg}$$
+
+::::
+
+**Conclusion.** $N_{AB} = P/\tan\theta$ et $N_{CB} = -P/\sin\theta$ ; la console la plus légère a sa bielle à 54,7°, avec 1,42 kg d'acier. À 45°, on ne perd que 6 % ; à 30°, 43 %.
+
+:::
+
+```python run
+import math
+
+LOAD = 5000.0          # N
+REACH = 1000.0         # mm, du mur au nœud B
+ALLOWED = 235 / 3      # MPa
+DENSITY = 7.85e-6      # kg/mm³
+ANGLES_DEG = (30.0, 45.0)
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+def shape(t):
+    return 2 / t + t
+
+
+def mass(t):
+    return LOAD * REACH / ALLOWED * shape(t) * DENSITY
+
+
+best = math.sqrt(2)
+volume = LOAD * REACH / ALLOWED * shape(best)
+print(f"optimum : θ = {fr(math.degrees(math.atan(best)), 2)}°, g = {fr(shape(best), 3)}")
+print(f"V = {fr(volume)} mm³, m = {fr(mass(best), 2)} kg")
+for angle in ANGLES_DEG:
+    t = math.tan(math.radians(angle))
+    extra = 100 * (shape(t) / shape(best) - 1)
+    print(f"θ = {fr(angle)}° : g = {fr(shape(t), 3)}, m = {fr(mass(t), 2)} kg (+{fr(extra)} %)")
+```
+
+![Exercice 5 : graphe exact de g(θ) = 2 / tan θ + tan θ, proportionnel à la masse d'acier de la console, pour θ de 20 à 80° ; minimum 2,83 en θ = 54,7° (tan θ = √2), soit 1,42 kg ; g = 3 à 45° (1,50 kg) et g = 4,04 à 30° (2,03 kg)](img/tre-console-optimum.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Une bielle trop plate est très chargée ; une bielle trop raide est très longue : entre les deux, un minimum.
+- **Point violet.** $\theta \approx 54{,}7°$, $g = 2\sqrt{2}$ : 1,42 kg.
+- **Interprétation.** Le fond de la courbe est plat : entre 45° et 62°, la masse change de 6 % au plus, on choisit l'angle qui arrange le montage.
+
+## Exercice 6 — Dimensionner le bras en treillis
+
+**Difficulté : 4/5**
 
 On reprend le bras de l'exemple travaillé : 2 m de long, 0,5 m de haut, 4 panneaux, palan de 500 kg au nœud $B_4$ ($F = 4\,905$ N). Toutes les barres sont dans le même tube carré, pour simplifier la fabrication, en acier S235 ; appareil de levage, $s = 3$.
 
 Le catalogue des tubes finis à chaud EN 10210-2 donne pour le plus petit tube carré de 40 mm, le **40 × 40 × 2,6** : $S = 3{,}82$ cm², $I = 8{,}80$ cm⁴, masse 3,00 kg/m (valeurs relevées dans les tables de profils creux EN 10210-2 d'AmesWeb et de BeamDimensions).
 
-![Exercice pivot, la potence d'atelier avec un bras en treillis : 1. poteau de 3 m, bras de 2 m de long et 0,5 m de haut en 4 panneaux, articulé sur le poteau en H0 et B0, palan de 500 kg au nœud B4, F = 4 905 N ; 2. section du tube carré EN 10210 40 × 40 × 2,6 : S = 382 mm², I = 8,80 cm⁴, i = 15,2 mm, 3,00 kg/m](img/tre-ex3-montage.svg)
+![Exercice 6, la potence d'atelier avec un bras en treillis : 1. poteau de 3 m, bras de 2 m de long et 0,5 m de haut en 4 panneaux, articulé sur le poteau en H0 et B0, palan de 500 kg au nœud B4, F = 4 905 N ; 2. section du tube carré EN 10210 40 × 40 × 2,6 : S = 382 mm², I = 8,80 cm⁴, i = 15,2 mm, 3,00 kg/m](img/tre-ex3-montage.svg)
 
 1. Donner la barre la plus tendue et la barre la plus comprimée, avec leur effort.
 2. Calculer la section minimale demandée par chacune.
@@ -726,7 +985,7 @@ Le catalogue des tubes finis à chaud EN 10210-2 donne pour le plus petit tube c
 
 ::::
 
-Le domaine d'Euler commencerait à $\ell = \lambda_{\lim}\,i \approx 93{,}9 \times 15{,}18 \approx 1\,425$ mm : avec des panneaux de 0,5 m, on en est loin. À l'inverse, la jambe de force de 2,5 m de l'exercice 2 du cours de [flambement](flambement.md) a $\lambda \approx 179{,}8$ : là, c'est le flambement qui choisit le tube. Ce même cours présente, en approfondissement, l'Eurocode 3, qui traite aussi les barres courtes.
+Le domaine d'Euler commencerait à $\ell = \lambda_{\lim}\,i \approx 93{,}9 \times 15{,}18 \approx 1\,425$ mm : avec des panneaux de 0,5 m, on en est loin. À l'inverse, la jambe de force de 2,5 m de l'exercice 3 du cours de [flambement](flambement.md) a $\lambda \approx 179{,}8$ : là, c'est le flambement qui choisit le tube. Ce même cours présente, en approfondissement, l'Eurocode 3, qui traite aussi les barres courtes.
 
 **Étape 3, la masse.** Longueur totale : 8 membrures et 4 montants de 0,5 m, 4 diagonales de $0{,}5\sqrt{2} \approx 0{,}707$ m.
 
@@ -776,7 +1035,7 @@ print(f"longueur = {length:.2f} m, masse = {length * MASS:.1f} kg")
 print(f"IPE 180 : {ARM_LENGTH * IPE_MASS:.1f} kg")
 ```
 
-![Exercice pivot, flambement des barres comprimées : contrainte critique d'Euler σcr = π² E / λ² en fonction de l'élancement λ ; limite d'Euler λlim = 93,9 où σcr = Re = 235 MPa ; résistance pratique 78,3 MPa ; les barres comprimées du bras ont λ = 32,9 : membrure B0B1 à 51,4 MPa, montant à 12,8 MPa, loin sous la courbe (σcr ≈ 1 910 MPa)](img/tre-ex3-flambement.svg)
+![Exercice 6, flambement des barres comprimées : contrainte critique d'Euler σcr = π² E / λ² en fonction de l'élancement λ ; limite d'Euler λlim = 93,9 où σcr = Re = 235 MPa ; résistance pratique 78,3 MPa ; les barres comprimées du bras ont λ = 32,9 : membrure B0B1 à 51,4 MPa, montant à 12,8 MPa, loin sous la courbe (σcr ≈ 1 910 MPa)](img/tre-ex3-flambement.svg)
 
 **Sur le graphe.**
 
@@ -787,6 +1046,116 @@ print(f"IPE 180 : {ARM_LENGTH * IPE_MASS:.1f} kg")
 - **Interprétation.** Les barres comprimées sont à gauche de $\lambda_{\lim}$ : la résistance décide, pas le flambement.
 
 **Décision : un bras en treillis de tubes carrés 40 × 40 × 2,6 en S235 ; la membrure basse, la plus chargée, travaille à 51,4 MPa sans risque de flambement, et le bras pèse 26,5 kg au lieu de 37,6 kg.**
+
+## Exercice 7 — La potence murale du quai de chargement (exercice pivot : dimensionner une console puis calculer le déplacement de son nœud)
+
+**Difficulté : 5/5**
+
+**Énoncé.** Sur le quai de chargement, une potence murale porte un palan : $P = 10$ kN au nœud $B$. Le tirant $AB$ est horizontal, de 1,5 m ; la bielle $CB$ part du point $C$ du mur, 1 m sous $A$. Les deux barres sont en acier S235 ($E = 210\,000$ MPa, $R_{pe} \approx 78{,}3$ MPa avec $s = 3$).
+
+Le tirant est un rond plein ; on hésite entre 14 et 16 mm de diamètre. La bielle est un tube de 40 × 3 mm. Le palan exige que le nœud $B$ ne descende pas de plus de $L/300 = 5$ mm.
+
+1. Calculer $N_{AB}$ et $N_{CB}$.
+2. Choisir le diamètre du tirant ; vérifier la bielle en résistance.
+3. Calculer l'allongement de chaque barre, puis le déplacement $(u\,;\,v)$ du nœud $B$. La condition de flèche est-elle respectée ?
+
+![Exercice 7 : potence murale du quai, à l'échelle : tirant AB horizontal de 1,5 m, rond plein, articulé au mur en A ; bielle CB, tube 40 × 3, articulée en C, 1 m sous A ; palan P = 10 kN en B ; vecteurs unitaires e_AB = (1 ; 0) et e_CB = (0,832 ; 0,555) ; déplacement de B très agrandi : u vers la droite, v vers le bas](img/tre-potence-quai.svg)
+
+**Rappel.** [Traction et compression](../fil-1-bases/traction-compression.md) : une barre de longueur $L$, de section $S$ et de module $E$, soumise à l'effort normal $N$, s'allonge de $\Delta L = N\,L/(E\,S)$ ; elle raccourcit si $N < 0$.
+
+**Rappel.** [Produit scalaire](../../mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md) : la projection d'un vecteur $\vec{\delta}$ sur une direction de vecteur unitaire $\vec{e}$ vaut $\vec{\delta} \cdot \vec{e}$. Pour une petite déformation, l'allongement d'une barre est la projection, sur sa direction, du déplacement de son bout libre.
+
+**Solution**
+
+1. **Efforts.** $CB \approx 1{,}803$ m, $\sin\alpha \approx 0{,}555$, $\cos\alpha \approx 0{,}832$ : $N_{CB} = -P/\sin\alpha \approx -18{,}03$ kN, $N_{AB} = 15$ kN.
+2. **Sections.** Tirant de 14 mm : 97,4 MPa, refusé ; de 16 mm : 74,6 MPa $\leq 78{,}3$ MPa. Bielle : $S \approx 348{,}7$ mm², $|\sigma| \approx 51{,}7$ MPa.
+3. **Déplacement.** $\Delta L_{AB} \approx 0{,}533$ mm, $\Delta L_{CB} \approx -0{,}444$ mm ; $u = 0{,}533$ mm, $v \approx -1{,}60$ mm : le nœud descend de 1,60 mm, sous les 5 mm admis.
+
+**Décision : on retient le tirant rond de 16 mm et la bielle en tube 40 × 3 ; le tirant travaille à 74,6 MPa et le nœud B ne descend que de 1,60 mm ; la bielle comprimée devra encore être vérifiée au flambement.**
+
+::: demonstration
+
+**Données.** $P = 10\,000$ N ; $L_{AB} = 1\,500$ mm ; $AC = 1\,000$ mm ; $E = 210\,000$ MPa ; $R_{pe} \approx 78{,}33$ MPa ; tirant $\varnothing$ 14 ou 16 mm ; bielle tube 40 × 3.
+
+**On cherche.** $N_{AB}$, $N_{CB}$, le diamètre du tirant, puis $u$ et $v$ en $B$.
+
+**Raisonnement.** Démonstration directe : l'équilibre du nœud $B$ donne les efforts ; la condition $N/S \leq R_{pe}$ choisit le tirant ; la loi de Hooke donne les allongements ; deux projections du déplacement $\vec{\delta} = (u\,;\,v)$ sur les directions des barres donnent un système de deux équations.
+
+:::: calcul Efforts et déplacement du nœud de la potence
+- [3] Géométrie et équilibre du nœud $B$, avec $\alpha$ l'angle de la bielle :
+
+  $$CB = \sqrt{1\,500^2 + 1\,000^2} \approx 1\,802{,}8 \text{ mm} \qquad N_{CB} = -\frac{P}{\sin\alpha} = -\frac{10\,000}{0{,}554\,7} \approx -18\,028 \text{ N}$$
+
+- [4] Projection horizontale : $N_{AB} = -N_{CB}\cos\alpha \approx 18\,028 \times 0{,}832\,1 \approx 15\,000$ N.
+- [4] Tirant : $\pi \times 14^2/4 \approx 153{,}9$ mm² donne 97,4 MPa ; $\pi \times 16^2/4 \approx 201{,}1$ mm² donne 74,6 MPa. Bielle : $\pi\,(40^2 - 34^2)/4 \approx 348{,}7$ mm², 51,7 MPa.
+- [3] Allongements par la loi de Hooke :
+
+  $$\Delta L_{AB} = \frac{15\,000 \times 1\,500}{210\,000 \times 201{,}1} \approx 0{,}533 \text{ mm} \qquad \Delta L_{CB} = \frac{-18\,028 \times 1\,802{,}8}{210\,000 \times 348{,}7} \approx -0{,}444 \text{ mm}$$
+
+- [3] Projections du déplacement de $B$ sur $\vec{e}_{AB} = (1\,;\,0)$ et $\vec{e}_{CB} = (0{,}832\,;\,0{,}555)$ :
+
+  $$u = \Delta L_{AB} \qquad 0{,}832\,u + 0{,}555\,v = \Delta L_{CB}$$
+
+- [4] Donc $u \approx 0{,}533$ mm et $v = (-0{,}444 - 0{,}832 \times 0{,}533)/0{,}555 \approx -1{,}60$ mm.
+- [1] Résultat :
+
+  $$\varnothing_{\text{tirant}} = 16 \text{ mm} \qquad u \approx 0{,}533 \text{ mm} \qquad v \approx -1{,}60 \text{ mm}$$
+
+::::
+
+**Conclusion.** $N_{AB} = 15$ kN (tendu) et $N_{CB} \approx -18{,}03$ kN (comprimée). Le tirant de 16 mm travaille à 74,6 MPa ; celui de 14 mm dépasserait $R_{pe}$.
+
+Le nœud $B$ s'éloigne du mur de 0,533 mm et descend de 1,60 mm, bien sous les 5 mm admis.
+
+:::
+
+```python run
+import math
+
+LOAD = 10_000.0          # N
+TIE_LENGTH = 1500.0      # mm
+DROP = 1000.0            # mm, de A à C
+YOUNG = 210_000.0        # MPa
+ALLOWED = 235 / 3        # MPa
+TIE_DIAMETERS = (14.0, 16.0)       # mm
+TUBE_OUT, TUBE_IN = 40.0, 34.0     # mm
+DEFLECTION_RATIO = 300          # flèche admise : L/300
+DEFLECTION_LIMIT = TIE_LENGTH / DEFLECTION_RATIO
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+
+
+strut_length = math.hypot(TIE_LENGTH, DROP)
+cos_a, sin_a = TIE_LENGTH / strut_length, DROP / strut_length
+strut = -LOAD / sin_a
+tie = -strut * cos_a
+print(f"N_AB = {fr(tie)} N, N_CB = {fr(strut)} N")
+chosen = None
+for d in TIE_DIAMETERS:
+    stress = tie / (math.pi * d ** 2 / 4)
+    print(f"tirant de {fr(d)} mm : {fr(stress, 1)} MPa")
+    if chosen is None and stress <= ALLOWED:
+        chosen = d
+tie_area = math.pi * chosen ** 2 / 4
+strut_area = math.pi * (TUBE_OUT ** 2 - TUBE_IN ** 2) / 4
+print(f"bielle : {fr(abs(strut) / strut_area, 1)} MPa")
+stretch_tie = tie * TIE_LENGTH / (YOUNG * tie_area)
+stretch_strut = strut * strut_length / (YOUNG * strut_area)
+u = stretch_tie
+v = (stretch_strut - cos_a * u) / sin_a
+print(f"ΔL_AB = {fr(stretch_tie, 3)} mm, ΔL_CB = {fr(stretch_strut, 3)} mm")
+print(f"u = {fr(u, 3)} mm, v = {fr(v, 2)} mm (limite {fr(DEFLECTION_LIMIT)} mm)")
+```
+
+![Exercice 7 : graphe exact du déplacement vertical v du nœud B en fonction du diamètre du tirant, de 12 à 24 mm, bielle 40 × 3 fixée : v passe de −2,22 mm (12 mm) à −1,60 mm (16 mm) puis −1,16 mm (24 mm) ; limite −5 mm en tirets ; zone où le tirant dépasse R_pe (diamètre sous 15,6 mm) grisée](img/tre-potence-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Un tirant plus gros s'allonge moins, et le nœud descend moins.
+- **Zone grise.** Sous 15,6 mm, le tirant dépasse $R_{pe}$ : c'est la résistance, et non la flèche, qui impose 16 mm.
+- **Interprétation.** Avec deux barres, la flèche se lit sans formule nouvelle : la loi de Hooke donne les allongements, deux projections donnent le déplacement.
 
 # Ce qu'il faut retenir
 
@@ -815,11 +1184,15 @@ print(f"IPE 180 : {ARM_LENGTH * IPE_MASS:.1f} kg")
 |---|---|---|
 | Savoir si la statique suffit | $b + r = 2n$ et panneaux triangulés | Les formules, exemple travaillé |
 | Trouver tous les efforts | méthode des nœuds, en partant d'un nœud à deux inconnues | Exemple travaillé |
-| Trouver l'effort dans une barre du milieu | coupure de Ritter, moment au point de concours de deux barres coupées | Exercice 2 |
-| Contrôler un nœud graphiquement | polygone des forces fermé | Exercice 1 |
+| Trouver l'effort dans une barre du milieu | coupure de Ritter, moment au point de concours de deux barres coupées | Exercice 3 |
+| Contrôler un nœud graphiquement | polygone des forces fermé | Exercice 2 |
 | Repérer une barre à effort nul | nœud non chargé à deux barres non alignées | Exemple travaillé, étape 2 |
-| Vérifier une barre tendue | $N/S \leq R_{pe}$ | Exercice 3 |
-| Vérifier une barre comprimée | $\lvert N \rvert/S \leq R_{pe}$, $\lambda = L_f/i$, $P_{cr} = \pi^2 EI/L_f^2$ | Exercice 3 |
+| Vérifier une barre tendue | $N/S \leq R_{pe}$ | Exercices 6 et 7 |
+| Vérifier une barre comprimée | $\lvert N \rvert/S \leq R_{pe}$, $\lambda = L_f/i$, $P_{cr} = \pi^2 EI/L_f^2$ | Exercice 6 |
+| Résoudre une ferme à trois barres | équilibre des nœuds, $\sum \vec{F} = \vec{0}$ | Exercice 1 |
+| Traiter une poutre Warren | méthode des nœuds puis coupure de Ritter | Exercice 4 |
+| Choisir l'angle le plus léger d'une console | masse $\propto 2/\tan\theta + \tan\theta$, minimale pour $\tan\theta = \sqrt{2}$ | Exercice 5 |
+| Calculer le déplacement d'un nœud | $\Delta L = NL/(ES)$, projeté sur la direction de chaque barre | Exercice 7 |
 
 # Ressources et liens
 
