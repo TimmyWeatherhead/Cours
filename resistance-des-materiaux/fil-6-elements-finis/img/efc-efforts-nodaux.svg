@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 500" width="860" height="500" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : triangle à l&#x27;échelle de nœuds 1 (0 ; 0), 2 (40 ; 0), 3 (0 ; 30), en mm, épaisseur 10 mm ; efforts nodaux en bleu, à l&#x27;échelle 1 mm pour 500 N : nœud 1 (−7 298 ; 3 310) N, nœud 2 (7 096 ; 151) N, nœud 3 (202 ; −3 462) N ; ils s&#x27;équilibrent ; contraintes σxx = 47,31, σyy = −17,31, σxy = 1,01 MPa</title>
+<rect x="1" y="1" width="858" height="498" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<polygon points="330.0,330.0 610.0,330.0 330.0,120.0" fill="#ea580c" fill-opacity="0.12" stroke="#ea580c" stroke-width="2.5"/>
+<line x1="330.0" y1="330.0" x2="236.9" y2="287.8" stroke="#2563eb" stroke-width="3"/>
+<polygon points="227.8,283.7 239.0,283.2 234.9,292.3" fill="#2563eb"/>
+<circle cx="330.0" cy="330.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<line x1="610.0" y1="330.0" x2="699.3" y2="328.1" stroke="#2563eb" stroke-width="3"/>
+<polygon points="709.3,327.9 699.5,333.1 699.2,323.1" fill="#2563eb"/>
+<circle cx="610.0" cy="330.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<line x1="334.0" y1="120.0" x2="336.2" y2="158.5" stroke="#2563eb" stroke-width="3"/>
+<polygon points="336.8,168.5 331.3,158.8 341.2,158.2" fill="#2563eb"/>
+<circle cx="330.0" cy="120.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="360.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">nœud 1 : (−7 298 ; 3 310) N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="620.0" y="300.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">nœud 2 : (7 096 ; 151) N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="350.0" y="100.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">nœud 3 : (202 ; −3 462) N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="427.3" y="264.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">σxx = 47,31</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="427.3" y="282.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">σyy = −17,31</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="427.3" y="300.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">σxy = 1,01</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : efforts nodaux du triangle déformé</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="480.0" font-size="12" fill="#6b7280" text-anchor="middle">t = 10 mm ; flèches à l&#x27;échelle 1 mm pour 500 N ; leur somme est nulle</text>
+</svg>

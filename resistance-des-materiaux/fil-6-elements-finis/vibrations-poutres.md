@@ -185,7 +185,7 @@ Le numérateur est deux fois l'énergie de déformation de [flexion](../fil-4-st
 - **Données.** La forme statique $\varphi(\xi) = \xi^2(3 - \xi)/2$ du bras, et la charge $M_0$ au bout.
 - **Méthode.** Le quotient se calcule terme à terme : $R(\varphi) = k/m_{\text{eq}}$.
 - **Résultat.** Le modèle à un degré de liberté est exactement le quotient de Rayleigh de la forme statique : $\omega_0^2 = 3EI/(L^3\,m_{\text{eq}})$.
-- **Interprétation.** La fréquence de ce modèle est un majorant de la vraie première fréquence ; l'exercice 1 mesure l'écart.
+- **Interprétation.** La fréquence de ce modèle est un majorant de la vraie première fréquence ; l'exercice 2 mesure l'écart.
 
 ## La matrice de masse d'un élément de poutre
 
@@ -309,7 +309,7 @@ Ce cours s'appuie sur cinq acquis :
 
 Ce cours sert ensuite au cours [au-delà du linéaire](au-dela-lineaire.md) :
 
-- l'arrêt brusque du palan (exercice 2) augmente la contrainte de 62 % : c'est le genre de surcharge qui peut faire sortir du domaine élastique ;
+- l'arrêt brusque du palan (exercice 3) augmente la contrainte de 62 % : c'est le genre de surcharge qui peut faire sortir du domaine élastique ;
 - la méthode de Newton-Raphson y résout, comme ici l'itération inverse, un problème matriciel pas à pas.
 
 # Exemple travaillé
@@ -369,7 +369,80 @@ L'écart est de 0,9 % : la masse du bras compte peu devant la charge.
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le bras seul, pendant le montage
+## Exercice 1 — Le capteur qui vibre au bout de sa patte
+
+**Difficulté : 1/5**
+
+Le capteur de 100 N de l'exercice 1 du cours sur les [éléments finis de poutre](elements-finis-poutres.md) est vissé au bout de sa patte en plat 60 × 10, encastrée, de 500 mm. Sous son poids, la patte fléchit de $\delta_{\text{st}} = 3{,}97$ mm ; sa raideur au bout vaut $k = 3 E I/\ell^3 = 25\,200$ N/m. On néglige la masse de la patte.
+
+1. Calculer la masse du capteur, puis la pulsation propre $\omega_0$, la fréquence $f_0$ et la période $T$.
+2. Retrouver $f_0$ par la flèche statique.
+
+**Solution**
+
+1. **Oscillateur.** $m = 100/9{,}81 \approx 10{,}19$ kg ; $\omega_0 = \sqrt{k/m} \approx 49{,}72$ rad/s ; $f_0 \approx 7{,}91$ Hz ; $T \approx 0{,}126$ s.
+2. **Contrôle.** $\sqrt{g/\delta_{\text{st}}}/(2\pi) = \sqrt{9{,}81/0{,}00397}/(2\pi) \approx 7{,}91$ Hz, la même valeur.
+
+::: demonstration
+
+**Données.** $k = 25\,200$ N/m ; poids $P = 100$ N ; $g = 9{,}81$ m/s² ; $\delta_{\text{st}} = 3{,}97 \times 10^{-3}$ m ; masse de la patte négligée.
+
+**On cherche.** La pulsation $\omega_0$, la fréquence $f_0$ et la période $T$ du capteur sur sa patte.
+
+**Raisonnement.** Démonstration directe : le capteur sur la patte est un oscillateur à un degré de liberté, $m\,u'' + k\,u = 0$.
+
+:::: calcul Le capteur sur sa patte
+- [4] Masse du capteur : $m = P/g = 100/9{,}81 \approx 10{,}19$ kg.
+- [3] Pulsation propre de l'oscillateur :
+
+  $$\omega_0 = \sqrt{\frac{k}{m}} = \sqrt{\frac{25\,200}{10{,}19}} \approx 49{,}72 \text{ rad/s}$$
+
+- [4] Fréquence et période : $f_0 = \omega_0/(2\pi) \approx 7{,}91$ Hz et $T = 1/f_0 \approx 0{,}126$ s.
+- [4] Le poids tend la patte jusqu'à l'équilibre, $k\,\delta_{\text{st}} = m\,g$, donc $k/m = g/\delta_{\text{st}}$.
+- [1] Résultat :
+
+  $$f_0 = \frac{1}{2\pi}\sqrt{\frac{g}{\delta_{\text{st}}}} = \frac{1}{2\pi}\sqrt{\frac{9{,}81}{3{,}97 \times 10^{-3}}} \approx 7{,}91 \text{ Hz}$$
+
+::::
+
+**Conclusion.** Le capteur vibre à 7,91 Hz, soit une oscillation toutes les 0,126 s. La flèche statique de 3,97 mm suffit à le prévoir, sans connaître ni $E$ ni $I$.
+
+:::
+
+```python run
+import math
+
+STIFFNESS = 25200.0     # N/m, 3 E I / l³ de la patte
+WEIGHT = 100.0          # N, poids du capteur
+GRAVITY = 9.81          # m/s²
+STATIC = 3.97e-3        # m, flèche statique
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+mass = WEIGHT / GRAVITY
+omega = math.sqrt(STIFFNESS / mass)
+frequency = omega / (2 * math.pi)
+check = math.sqrt(GRAVITY / STATIC) / (2 * math.pi)
+print(f"m = {fr(mass)} kg, omega0 = {fr(omega)} rad/s")
+print(f"f0 = {fr(frequency)} Hz, T = {fr(1 / frequency, 3)} s")
+print(f"par la flèche statique : f0 = {fr(check)} Hz")
+```
+
+![Exercice 1 : graphe exact de l'oscillation libre u(t) (mm) du capteur lâché à 1 mm de son équilibre, u = cos(ω0 t) avec ω0 = 49,72 rad/s, de 0 à 0,4 s : sinusoïde de période T = 0,126 s (trois périodes et un peu plus), fréquence f0 = 7,91 Hz ; repères aux instants T, 2T et 3T](img/vib-capteur.svg)
+
+**Sur le graphe.**
+
+- **Sinusoïde.** Sans amortissement, l'amplitude reste de 1 mm.
+- **Repères.** Une oscillation dure $T = 0{,}126$ s.
+- **Fréquence.** Un peu moins de 8 oscillations par seconde : $f_0 = 7{,}91$ Hz.
+- **Interprétation.** Une machine qui tourne près de 475 tr/min (7,91 Hz) ferait entrer la patte en résonance.
+
+## Exercice 2 — Le bras seul, pendant le montage
+
+**Difficulté : 2/5**
 
 Pendant le montage de la potence, le bras en IPE 180 ($L = 2$ m, $\mu = 18{,}8$ kg/m, $E I = 2{,}766 \cdot 10^{6}$ N·m²) est fixé sur le poteau, sans palan ni charge.
 
@@ -453,7 +526,7 @@ for name, omega in (("Rayleigh 33/140", omega_rayleigh),
     print(f"{name} : f = {freq:.2f} Hz, écart = {gap:+.1f} %")
 ```
 
-![Exercice 1, bras seul sans charge (IPE 180, L = 2 m, μ = 18,8 kg/m) : première fréquence propre selon le modèle, barres depuis 0 Hz ; solution exacte de la console 53,66 Hz (tirets rouges) ; un degré de liberté avec 33/140 de la masse, Rayleigh, 54,44 Hz ; moitié de la masse au bout 37,38 Hz](img/vib-graphe-ex1.svg)
+![Exercice 2, bras seul sans charge (IPE 180, L = 2 m, μ = 18,8 kg/m) : première fréquence propre selon le modèle, barres depuis 0 Hz ; solution exacte de la console 53,66 Hz (tirets rouges) ; un degré de liberté avec 33/140 de la masse, Rayleigh, 54,44 Hz ; moitié de la masse au bout 37,38 Hz](img/vib-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -462,7 +535,9 @@ for name, omega in (("Rayleigh 33/140", omega_rayleigh),
 - **Barre orange.** La moitié de la masse au bout, 37,38 Hz : bien trop courte.
 - **Interprétation.** La forme choisie compte plus que le calcul : une forme proche du vrai mode donne une fréquence juste à quelques pourcents.
 
-## Exercice 2 — Balancement de la charge et vitesse du palan
+## Exercice 3 — Balancement de la charge et vitesse du palan
+
+**Difficulté : 3/5**
 
 Le palan électrique à chaîne de la potence lève à deux vitesses, 8 m/min et 2 m/min (valeurs d'un palan de 500 kg du commerce, GIS LP 500, à 50 Hz). La charge de 500 kg pend 1,5 m sous le crochet (hypothèse).
 
@@ -546,7 +621,7 @@ for name, speed in SPEEDS.items():
     print(f"  sigma max = {stress:.1f} MPa, Re/sigma = {YIELD / stress:.2f}")
 ```
 
-![Exercice 2, graphe exact du déplacement du bout B après un arrêt brusque de la descente, chaîne supposée rigide, sans amortissement : v(t) = −4,73 − (V/ω₀) sin(ω₀t) en mm ; à 8 m/min (orange), minimum −7,68 mm à t = T/4 = 0,035 s ; en petite vitesse 2 m/min (vert), minimum −5,47 mm ; limite de flèche L/250 = 8 mm en tirets rouges](img/vib-graphe-ex2.svg)
+![Exercice 3, graphe exact du déplacement du bout B après un arrêt brusque de la descente, chaîne supposée rigide, sans amortissement : v(t) = −4,73 − (V/ω₀) sin(ω₀t) en mm ; à 8 m/min (orange), minimum −7,68 mm à t = T/4 = 0,035 s ; en petite vitesse 2 m/min (vert), minimum −5,47 mm ; limite de flèche L/250 = 8 mm en tirets rouges](img/vib-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -557,11 +632,183 @@ for name, speed in SPEEDS.items():
 
 Ce modèle majore l'effet : la chaîne s'allonge un peu et amortit le choc. La norme des appareils de levage, NF EN 13001-2, en tient compte par un coefficient dynamique de levage $\varphi_2$, qui croît avec la vitesse de levage.
 
-## Exercice 3 — La fréquence propre du bras chargé (exercice pivot : un élément de poutre et sa matrice de masse)
+## Exercice 4 — Le ventilateur au bout d'une console
+
+**Difficulté : 3/5**
+
+Un ventilateur de 60 kg est posé au bout d'une console en IPE 120 de $L = 1{,}2$ m, encastrée dans un mur ($E I = 210 \cdot 10^{9} \times 3{,}178 \cdot 10^{-6} \approx 6{,}674 \cdot 10^{5}$ N·m², $\mu = 10{,}4$ kg/m, catalogue STAD). Son rotor, un peu balourdé, tourne à 1 450 tr/min.
+
+1. Calculer la raideur au bout, la masse équivalente et la fréquence propre $f_0$ de la console.
+2. Calculer le rapport $r = f_{\text{exc}}/f_0$ et le facteur d'amplification sans amortissement $1/|1 - r^2|$.
+3. On veut $f_0 \geq 1{,}25\,f_{\text{exc}}$. Un IPE 160 ($I = 869{,}3$ cm⁴, $\mu = 15{,}8$ kg/m) convient-il ?
+
+**Solution**
+
+1. **Fréquence.** $k \approx 1{,}159 \cdot 10^{6}$ N/m, $m_{\text{eq}} \approx 62{,}94$ kg, $f_0 \approx 21{,}59$ Hz.
+2. **Résonance.** $f_{\text{exc}} = 24{,}17$ Hz, $r \approx 1{,}12$, amplification $\approx 3{,}96$ : la console vibre près de la résonance.
+3. **IPE 160.** $f_0 \approx 35{,}29$ Hz $\geq 30{,}21$ Hz : il convient, avec $r \approx 0{,}68$ et une amplification de 1,88.
+
+::: demonstration
+
+**Données.** $L = 1{,}2$ m ; $M_0 = 60$ kg ; IPE 120 : $E I \approx 6{,}674 \cdot 10^{5}$ N·m², $\mu = 10{,}4$ kg/m ; IPE 160 : $E I \approx 1{,}826 \cdot 10^{6}$ N·m², $\mu = 15{,}8$ kg/m ; $N = 1\,450$ tr/min.
+
+**On cherche.** La fréquence propre de la console, le rapport à la fréquence du rotor et l'amplification, puis le profilé qui éloigne la résonance.
+
+**Raisonnement.** Démonstration directe : console à un degré de liberté avec masse équivalente, puis comparaison des fréquences.
+
+:::: calcul Le ventilateur sur sa console
+- [4] Raideur au bout : $k = 3 E I/L^3 = 3 \times 6{,}674 \cdot 10^{5}/1{,}728 \approx 1{,}159 \cdot 10^{6}$ N/m.
+- [4] Masse équivalente, avec $\mu L = 12{,}48$ kg : $m_{\text{eq}} = M_0 + 0{,}2357\,\mu L = 60 + 0{,}2357 \times 12{,}48 \approx 62{,}94$ kg, où $0{,}2357 = 33/140$.
+- [3] Fréquence propre :
+
+  $$f_0 = \frac{1}{2\pi}\sqrt{\frac{k}{m_{\text{eq}}}} = \frac{1}{2\pi}\sqrt{\frac{1{,}159 \cdot 10^{6}}{62{,}94}} \approx 21{,}59 \text{ Hz}$$
+
+- [4] Excitation : $f_{\text{exc}} = 1\,450/60 \approx 24{,}17$ Hz, donc $r = 24{,}17/21{,}59 \approx 1{,}119$.
+- [3] Amplification d'un oscillateur non amorti forcé à la pulsation $r\,\omega_0$ :
+
+  $$A = \frac{1}{|1 - r^2|} = \frac{1}{|1 - 1{,}119^2|} \approx 3{,}96$$
+
+- [4] IPE 160 : $k \approx 3{,}169 \cdot 10^{6}$ N/m, $m_{\text{eq}} \approx 64{,}47$ kg.
+- [1] Résultat :
+
+  $$f_0 \approx 35{,}29 \text{ Hz} \geq 1{,}25 \times 24{,}17 \approx 30{,}21 \text{ Hz}$$
+
+::::
+
+**Conclusion.** Avec l'IPE 120, la console vibre à 21,59 Hz, juste sous les 24,17 Hz du rotor : le balourd est amplifié près de 4 fois. L'IPE 160 monte la fréquence à 35,29 Hz et ramène l'amplification à 1,88.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210e9             # Pa
+LENGTH = 1.2              # m
+FAN_MASS = 60.0           # kg
+SPEED = 1450.0            # tr/min
+MARGIN = 1.25             # f0 >= 1,25 f_exc
+EQUIVALENT_SHARE = 33 / 140
+PROFILES = {"IPE 120": (3.178e-6, 10.4), "IPE 160": (8.693e-6, 15.8)}   # I (m4), mu (kg/m)
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+excitation = SPEED / 60
+print(f"f_exc = {fr(excitation)} Hz, objectif f0 >= {fr(MARGIN * excitation)} Hz")
+for name, (inertia, mu) in PROFILES.items():
+    stiffness = 3 * YOUNG * inertia / LENGTH ** 3
+    mass = FAN_MASS + EQUIVALENT_SHARE * mu * LENGTH
+    f0 = math.sqrt(stiffness / mass) / (2 * math.pi)
+    ratio = excitation / f0
+    gain = 1 / abs(1 - ratio ** 2)
+    print(f"{name} : k = {fr(stiffness, 0)} N/m, m_eq = {fr(mass)} kg, f0 = {fr(f0)} Hz,"
+          f" r = {fr(ratio, 3)}, amplification = {fr(gain)}")
+```
+
+![Exercice 4 : graphe exact du facteur d'amplification 1/|1 − r²| d'un oscillateur non amorti en fonction de r = f_exc/f0, de 0 à 2 : 1 en r = 0, infini en r = 1 (résonance), puis décroissant ; IPE 120 : r = 1,119, amplification 3,96 (point rouge) ; IPE 160 : r = 0,685, amplification 1,88 (point vert) ; zone à éviter 0,8 ≤ r ≤ 1,25 en rouge clair](img/vib-ventilateur.svg)
+
+**Sur le graphe.**
+
+- **Pic.** L'amplification devient infinie en $r = 1$, sans amortissement.
+- **Point rouge.** L'IPE 120, à $r = 1{,}119$, est dans la zone à éviter : amplification 3,96.
+- **Point vert.** L'IPE 160, à $r = 0{,}685$, en sort : amplification 1,88.
+- **Interprétation.** On ne combat pas une résonance en renforçant au hasard : on déplace la fréquence propre loin de celle de la machine.
+
+## Exercice 5 — La lisse posée sur deux appuis : Rayleigh avec une parabole
+
+**Difficulté : 4/5**
+
+Une lisse en IPE 120 de $L = 3$ m, simplement posée à ses deux bouts, ne porte que son poids ($E I \approx 6{,}674 \cdot 10^{5}$ N·m², $\mu = 10{,}4$ kg/m). On cherche sa première fréquence propre avec le quotient de Rayleigh et la forme approchée $\varphi(x) = x\,(L - x)$, nulle sur les deux appuis.
+
+1. Calculer $\int_0^L E I\,\varphi''^2\,dx$ et $\int_0^L \mu\,\varphi^2\,dx$, puis le majorant de $\omega_1$.
+2. Comparer à la solution exacte de la poutre sur deux appuis, $\omega_1 = (\pi^2/L^2)\sqrt{E I/\mu}$.
+3. Pourquoi la parabole donne-t-elle une fréquence trop haute ?
+
+**Solution**
+
+1. **Rayleigh.** $\varphi'' = -2$ : numérateur $4 E I L$, dénominateur $\mu L^5/30$ ; $\omega_1^2 \leq 120\,E I/(\mu L^4)$, soit $\omega_1 \leq 308{,}3$ rad/s, $f_1 \leq 49{,}07$ Hz.
+2. **Exacte.** $\omega_1 \approx 277{,}8$ rad/s, $f_1 \approx 44{,}21$ Hz : la parabole surestime de 11,0 %.
+3. **Raison.** La parabole a une courbure constante, même sur les appuis, où la vraie déformée n'est pas courbée : elle force une énergie de flexion en trop.
+
+::: demonstration
+
+**Données.** $L = 3$ m ; $E I \approx 6{,}674 \cdot 10^{5}$ N·m² ; $\mu = 10{,}4$ kg/m ; $\varphi(x) = x\,(L - x)$.
+
+**On cherche.** Le majorant de Rayleigh de $\omega_1$ et son écart à la valeur exacte.
+
+**Raisonnement.** Démonstration directe : on calcule les deux intégrales du quotient de Rayleigh, puis on compare à la solution exacte.
+
+:::: calcul Rayleigh pour la lisse
+- [4] Dérivées : $\varphi' = L - 2x$, $\varphi'' = -2$, constante.
+- [3] Numérateur, l'intégrale d'une constante :
+
+  $$\int_0^L E I\,\varphi''^2\,dx = 4 E I L$$
+
+- [3] Dénominateur, on développe $x^2 (L - x)^2 = L^2 x^2 - 2 L x^3 + x^4$ et on intègre terme à terme :
+
+  $$\int_0^L \mu\,x^2 (L - x)^2\,dx = \mu\left(\frac{L^5}{3} - \frac{L^5}{2} + \frac{L^5}{5}\right) = \frac{\mu L^5}{30}$$
+
+- [4] Quotient : $\omega_1^2 \leq 4 E I L \times 30/(\mu L^5) = 120\,E I/(\mu L^4)$.
+- [4] Application : $\sqrt{E I/\mu} = \sqrt{6{,}674 \cdot 10^{5}/10{,}4} \approx 253{,}3$ m²/s, d'où $\omega_1 \leq \sqrt{120} \times 253{,}3/9 \approx 308{,}3$ rad/s.
+- [4] Exacte : $\omega_1 = \pi^2 \times 253{,}3/9 \approx 277{,}8$ rad/s ; le rapport vaut $\sqrt{120}/\pi^2 \approx 1{,}110$.
+- [1] Résultat :
+
+  $$f_1 \leq \frac{308{,}3}{2\pi} \approx 49{,}07 \text{ Hz} \qquad f_1 = \frac{277{,}8}{2\pi} \approx 44{,}21 \text{ Hz}$$
+
+::::
+
+**Conclusion.** La parabole donne 49,07 Hz, 11,0 % au-dessus des 44,21 Hz exacts. Rayleigh majore toujours : une forme plus proche de la vraie, comme la déformée statique sous le poids, réduirait l'écart.
+
+:::
+
+```python run
+import math
+
+FLEXURAL = 210e9 * 3.178e-6   # N·m², IPE 120
+MU = 10.4                     # kg/m
+LENGTH = 3.0                  # m
+STEPS = 3000                  # pas de l'intégration numérique (méthode du point milieu)
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def shape(x):
+    return x * (LENGTH - x)
+
+
+SECOND_DERIVATIVE = -2.0
+dx = LENGTH / STEPS
+middles = [(i + 0.5) * dx for i in range(STEPS)]
+numerator = sum(FLEXURAL * SECOND_DERIVATIVE ** 2 * dx for _ in middles)
+denominator = sum(MU * shape(x) ** 2 * dx for x in middles)
+rayleigh = math.sqrt(numerator / denominator)
+exact = math.pi ** 2 / LENGTH ** 2 * math.sqrt(FLEXURAL / MU)
+print(f"numérateur = {fr(numerator, 0)}, dénominateur = {fr(denominator, 2)}")
+print(f"Rayleigh : omega <= {fr(rayleigh, 1)} rad/s, f <= {fr(rayleigh / (2 * math.pi))} Hz")
+print(f"exacte : omega = {fr(exact, 1)} rad/s, f = {fr(exact / (2 * math.pi))} Hz,"
+      f" écart = {fr(100 * (rayleigh / exact - 1), 1)} %")
+```
+
+![Exercice 5 : graphes exacts des formes normées à 1 au milieu de la lisse de 3 m posée sur deux appuis : vraie forme du premier mode sin(πx/L) (orange) et parabole 4x(L − x)/L² (bleu), presque confondues ; en dessous, leurs courbures normées : constante pour la parabole (8/L² ≈ 0,889 m⁻²), sinusoïdale et nulle aux appuis pour le mode (π²/L² ≈ 1,097 m⁻² au milieu) ; f1 = 44,21 Hz exacte, 49,07 Hz par Rayleigh](img/vib-rayleigh-parabole.svg)
+
+**Sur le graphe.**
+
+- **Formes.** La parabole et la sinusoïde se superposent presque.
+- **Courbures.** Celle de la parabole reste à 0,889 m⁻² jusqu'aux appuis, celle du mode y tombe à zéro.
+- **Fréquences.** 49,07 Hz par Rayleigh, 44,21 Hz exacte.
+- **Interprétation.** Deux formes proches à l'œil peuvent avoir des courbures très différentes : Rayleigh, qui pèse la courbure au carré, sent cette différence.
+
+## Exercice 6 — La fréquence propre du bras chargé
+
+**Difficulté : 4/5**
 
 On reprend le bras de la potence chargé, cette fois par éléments finis. Le bras en IPE 180 est **un seul élément** de poutre entre le nœud 1, en $A$, encastré, et le nœud 2, en $B$. La charge $M_0 = 500$ kg est une masse ponctuelle sur $v_2$ ; on néglige son inertie de rotation, car elle pend à une chaîne.
 
-![Exercice pivot, potence dessinée à l'échelle (même échelle sur x et y) : poteau de 3 m encastré au sol, bras IPE 180 de L = 2 m modélisé par un seul élément (carré 1) entre le nœud 1, en A, encastré en haut du poteau supposé rigide, et le nœud 2, en B ; degrés de liberté libres v₂ (vers le haut) et θ₂ (sens trigonométrique) ; charge de 500 kg pendue en B, μ = 18,8 kg/m](img/vib-montage-ex3.svg)
+![Exercice 6, potence dessinée à l'échelle (même échelle sur x et y) : poteau de 3 m encastré au sol, bras IPE 180 de L = 2 m modélisé par un seul élément (carré 1) entre le nœud 1, en A, encastré en haut du poteau supposé rigide, et le nœud 2, en B ; degrés de liberté libres v₂ (vers le haut) et θ₂ (sens trigonométrique) ; charge de 500 kg pendue en B, μ = 18,8 kg/m](img/vib-montage-ex3.svg)
 
 1. Écrivez les matrices réduites $[K]$ et $[M]$ (masse consistante), en N, m, kg.
 2. Résolvez $\det([K] - \lambda[M]) = 0$ et déduisez-en la première fréquence propre.
@@ -727,7 +974,7 @@ for count in (1, 2, 4):
               f" écart = {gap:+.3f} %")
 ```
 
-![Exercice pivot, première fréquence propre du bras chargé de 500 kg selon le modèle, sur une échelle de 7 à 7,3 Hz (zoom) : solution analytique de la console avec masse en bout 7,185 Hz (tirets verts) ; un degré de liberté 7,185 Hz ; un élément, masse consistante 7,185 Hz ; un élément, masse concentrée 7,116 Hz ; sans la masse du bras 7,249 Hz](img/vib-graphe-ex3.svg)
+![Exercice 6, première fréquence propre du bras chargé de 500 kg selon le modèle, sur une échelle de 7 à 7,3 Hz (zoom) : solution analytique de la console avec masse en bout 7,185 Hz (tirets verts) ; un degré de liberté 7,185 Hz ; un élément, masse consistante 7,185 Hz ; un élément, masse concentrée 7,116 Hz ; sans la masse du bras 7,249 Hz](img/vib-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -738,6 +985,105 @@ for count in (1, 2, 4):
 - **Interprétation.** Quand une grosse masse est au bout, le premier mode ressemble à la déformée statique : tous les modèles bien construits s'accordent.
 
 **Décision : le bras chargé vibre à 7,19 Hz, loin du balancement de la charge (0,41 Hz) ; aucun moteur ni aucune machine de l'atelier tournant près de 431 tr/min ($7{,}19 \times 60$) ne doit être fixé sur la potence. L'arrêt brusque du palan reste le cas dimensionnant : on freine en petite vitesse, 2 m/min.**
+
+## Exercice 7 — Le bras haubané freiné en pleine descente (exercice pivot : fréquence, choc et contraintes)
+
+**Difficulté : 5/5**
+
+Le bras de la potence a reçu le hauban Ø 12 de l'exercice 7 du cours sur les éléments finis de poutre : sous la charge de 500 kg ($F = 4\,905$ N), son bout descend de $\delta_{\text{st}} = 1{,}586$ mm, le hauban porte $T = 7\,289$ N ($S = 113{,}1$ mm²) et le moment d'encastrement du bras vaut $3{,}29 \cdot 10^{6}$ N·mm ($W_{el} = 146{,}3$ cm³).
+
+En descente à 8 m/min, le frein du palan bloque la chaîne d'un coup, comme à l'exercice 3 ; on garde la masse équivalente $m_{\text{eq}} = 508{,}9$ kg de l'exemple travaillé.
+
+1. Calculer la raideur du bras haubané au bout, puis sa fréquence propre.
+2. Calculer l'amplitude $V/\omega_0$, la flèche maximale et le coefficient dynamique, et les comparer au bras sans hauban (7,68 mm, coefficient 1,624).
+3. Calculer les contraintes maximales dans le hauban et dans le bras, et conclure avec $R_e = 235$ MPa.
+
+![Exercice 7 : le bras haubané au moment du freinage : bras IPE 180 de 2 m encastré sur le poteau, hauban Ø 12 du poteau (1 m au-dessus du bras) au bout ; charge de 500 kg pendue à la chaîne du palan au bout, qui descendait à V = 8 m/min quand le frein bloque la chaîne ; le bout du bras oscille autour de sa position d'équilibre, flèche statique 1,586 mm](img/vib-hauban-montage.svg)
+
+**Rappel.** [Éléments finis de poutre](elements-finis-poutres.md) : avec le hauban, le système à trois inconnues donne $v_2 = -1{,}586$ mm sous $F = 4\,905$ N, $T = 7\,289$ N et un moment d'encastrement de $3{,}29 \cdot 10^{6}$ N·mm ; tous ces efforts sont proportionnels à la charge.
+
+**Rappel.** [Énergie cinétique et énergie potentielle](../../physique/fil-3-energie-puissance/energie-cinetique-potentielle.md) : sans frottement, l'énergie mécanique se conserve ; une masse $m$ lancée à la vitesse $V$ sur un ressort de raideur $k$ le comprime de $a$ tel que $\frac{1}{2} m V^2 = \frac{1}{2} k a^2$.
+
+**Solution**
+
+1. **Fréquence.** $k = F/\delta_{\text{st}} \approx 3{,}093 \cdot 10^{6}$ N/m, trois fois la raideur sans hauban ; $\omega_0 \approx 77{,}96$ rad/s, $f_0 \approx 12{,}41$ Hz.
+2. **Choc.** $V/\omega_0 \approx 1{,}71$ mm ; flèche maximale $1{,}586 + 1{,}71 \approx 3{,}30$ mm, contre 7,68 mm ; coefficient $\varphi_{\text{dyn}} \approx 2{,}078$, plus grand que 1,624.
+3. **Contraintes.** Hauban : $\approx 133{,}9$ MPa, $R_e/\sigma \approx 1{,}75$ ; bras : $\approx 46{,}7$ MPa, contre 109,0 MPa sans hauban.
+
+**Décision : le hauban est validé, même au freinage brutal : la flèche maximale tombe de 7,68 à 3,30 mm et la contrainte du bras de 109 à 46,7 MPa. Le hauban devient la pièce la plus chargée (133,9 MPa, marge 1,75) : on impose l'approche en petite vitesse, qui le ramène à 81,8 MPa.**
+
+::: demonstration
+
+**Données.** $F = 4\,905$ N ; $\delta_{\text{st}} = 1{,}586 \times 10^{-3}$ m ; $m_{\text{eq}} = 508{,}9$ kg ; $V = 8$ m/min $= 0{,}1333$ m/s ; $T = 7\,289$ N ; $S = 113{,}1$ mm² ; $M = 3{,}29 \cdot 10^{6}$ N·mm ; $W_{el} = 146{,}3 \cdot 10^{3}$ mm³ ; $R_e = 235$ MPa.
+
+**On cherche.** La fréquence propre du bras haubané, la flèche maximale après l'arrêt, le coefficient dynamique et les contraintes maximales.
+
+**Raisonnement.** Démonstration directe : la raideur vient du calcul statique par éléments finis, l'amplitude de la conservation de l'énergie, puis tous les efforts sont multipliés par le coefficient dynamique.
+
+:::: calcul Le freinage du bras haubané
+- [4] Raideur au bout, tirée du calcul statique : $k = F/\delta_{\text{st}} = 4\,905/1{,}586 \cdot 10^{-3} \approx 3{,}093 \cdot 10^{6}$ N/m.
+- [3] Pulsation et fréquence propres :
+
+  $$\omega_0 = \sqrt{\frac{k}{m_{\text{eq}}}} = \sqrt{\frac{3{,}093 \cdot 10^{6}}{508{,}9}} \approx 77{,}96 \text{ rad/s} \qquad f_0 = \frac{\omega_0}{2\pi} \approx 12{,}41 \text{ Hz}$$
+
+- [4] À l'arrêt de la chaîne, la masse part de l'équilibre avec la vitesse $V$ ; l'énergie se conserve : $\frac{1}{2} m_{\text{eq}} V^2 = \frac{1}{2} k a^2$, d'où $a = V/\omega_0$.
+- [3] Amplitude et flèche maximale :
+
+  $$a = \frac{V}{\omega_0} = \frac{0{,}1333}{77{,}96} \approx 1{,}71 \cdot 10^{-3} \text{ m} \qquad \delta_{\max} = 1{,}586 + 1{,}71 \approx 3{,}30 \text{ mm}$$
+
+- [4] Coefficient dynamique : $\varphi_{\text{dyn}} = \delta_{\max}/\delta_{\text{st}} = 1 + a/\delta_{\text{st}} \approx 2{,}078$ ; plus grand qu'au bras seul, car la flèche statique est plus petite.
+- [4] Hauban : $T_{\max} = 2{,}078 \times 7\,289 \approx 15\,148$ N, $\sigma = 15\,148/113{,}1 \approx 133{,}9$ MPa.
+- [4] Bras : $\sigma = 2{,}078 \times 3{,}29 \cdot 10^{6}/146{,}3 \cdot 10^{3} \approx 46{,}7$ MPa ; sans hauban, $1{,}624 \times 67{,}1 \approx 109{,}0$ MPa.
+- [4] Petite vitesse, 2 m/min : $a \approx 0{,}43$ mm, $\varphi_{\text{dyn}} \approx 1{,}270$, hauban à $81{,}8$ MPa.
+- [1] Résultat :
+
+  $$\delta_{\max} \approx 3{,}30 \text{ mm} \qquad \sigma_{\text{hauban}} \approx 133{,}9 \text{ MPa} \qquad \frac{R_e}{\sigma_{\text{hauban}}} \approx 1{,}75$$
+
+::::
+
+**Conclusion.** Le hauban triple la raideur et porte la fréquence de 7,19 à 12,41 Hz. Au freinage, le coefficient dynamique monte à 2,078, mais la flèche et la contrainte du bras restent bien plus faibles qu'avant. Seul le hauban s'approche de la limite, avec une marge de 1,75.
+
+:::
+
+```python run
+import math
+
+LOAD = 4905.0                  # N
+STATIC = 1.586e-3              # m, flèche du bras haubané (éléments finis)
+MASS = 508.9                   # kg, masse équivalente
+SPEEDS = {"grande vitesse": 8 / 60, "petite vitesse": 2 / 60}   # m/s
+TIE_FORCE = 7289.0             # N
+TIE_AREA = 113.1               # mm²
+ARM_MOMENT = 3.29e6            # N.mm
+ARM_MODULUS = 146.3e3          # mm3
+YIELD = 235.0                  # MPa
+
+
+def fr(value, digits=2):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+stiffness = LOAD / STATIC
+omega = math.sqrt(stiffness / MASS)
+print(f"k = {fr(stiffness, 0)} N/m, omega0 = {fr(omega)} rad/s, f0 = {fr(omega / (2 * math.pi))} Hz")
+for name, speed in SPEEDS.items():
+    amplitude = speed / omega
+    factor = 1 + amplitude / STATIC
+    tie_stress = factor * TIE_FORCE / TIE_AREA
+    arm_stress = factor * ARM_MOMENT / ARM_MODULUS
+    print(f"{name} : a = {fr(amplitude * 1000)} mm, flèche max = {fr((STATIC + amplitude) * 1000)} mm,"
+          f" coefficient = {fr(factor, 3)}")
+    print(f"  hauban {fr(tie_stress, 1)} MPa (Re/sigma = {fr(YIELD / tie_stress)}), bras {fr(arm_stress, 1)} MPa")
+```
+
+![Exercice 7 : graphes exacts de la flèche du bout du bras v(t) (mm) après le blocage du frein en grande vitesse, de 0 à 0,4 s, vers le bas compté positif : sans hauban (orange), oscillation de 4,73 ± 2,95 mm, jusqu'à 7,68 mm, période 0,139 s ; avec hauban (bleu), oscillation de 1,586 ± 1,71 mm, jusqu'à 3,30 mm, période 0,081 s ; tirets : flèches statiques 4,73 et 1,586 mm](img/vib-hauban-choc.svg)
+
+**Sur le graphe.**
+
+- **Courbe orange.** Sans hauban, le bout oscille autour de 4,73 mm et descend jusqu'à 7,68 mm.
+- **Courbe bleue.** Avec hauban, il oscille plus vite, autour de 1,586 mm, et ne dépasse pas 3,30 mm.
+- **Tirets.** Les flèches statiques de chaque montage.
+- **Interprétation.** Le coefficient dynamique grandit avec la raideur, mais la flèche et les efforts du bras baissent : il faut juger sur les valeurs maximales, pas sur le coefficient seul.
 
 # Ce qu'il faut retenir
 
@@ -765,10 +1111,14 @@ for count in (1, 2, 4):
 | Raideur d'une console au bout | $k = 3EI/L^3$, ou $F/\delta$ du fil 2 | Exemple travaillé |
 | Tenir compte de la masse de la poutre | $m_{\text{eq}} = M_0 + \frac{33}{140}\mu L$ | Exemple travaillé |
 | Contrôler vite une fréquence | $f_0 \approx \sqrt{g/\delta_{\text{st}}}/(2\pi)$ | Exemple travaillé |
-| Majorer la première fréquence | quotient de Rayleigh $R(\varphi)$ | Exercice 1 |
-| Calculer l'effet d'un arrêt brusque | amplitude $V/\omega_0$, coefficient $1 + V/(\omega_0\,\delta_{\text{st}})$ | Exercice 2 |
-| Fréquences par éléments finis | $[M_e]$ consistante, $\det([K] - \lambda[M]) = 0$ | Exercice 3 |
-| Référence exacte d'une console avec masse | équation aux fréquences en $\beta L$, dichotomie | Exercice 3 |
+| Majorer la première fréquence | quotient de Rayleigh $R(\varphi)$ | Exercice 2 |
+| Calculer l'effet d'un arrêt brusque | amplitude $V/\omega_0$, coefficient $1 + V/(\omega_0\,\delta_{\text{st}})$ | Exercice 3 |
+| Fréquences par éléments finis | $[M_e]$ consistante, $\det([K] - \lambda[M]) = 0$ | Exercice 6 |
+| Référence exacte d'une console avec masse | équation aux fréquences en $\beta L$, dichotomie | Exercice 6 |
+| Trouver la fréquence d'une masse sur une console | $f_0 = \sqrt{g/\delta_{\text{st}}}/(2\pi)$ | Exercice 1 |
+| Éviter une résonance | $r = f_{\text{exc}}/f_0$ hors de 0,8 à 1,25, amplification $1/\lvert 1 - r^2 \rvert$ | Exercice 4 |
+| Estimer une fréquence avec une forme simple | Rayleigh, $\varphi = x(L - x)$ : $\omega_1^2 \leq 120 E I/(\mu L^4)$ | Exercice 5 |
+| Juger un choc sur une structure raidie | $\varphi_{\text{dyn}} = 1 + V/(\omega_0\,\delta_{\text{st}})$, comparer les maxima | Exercice 7 |
 
 # Ressources et liens
 

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 650" width="860" height="650" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5 : cercles de Mohr exacts des trois contraintes principales de la semelle, σ (MPa) vers la droite et τ (MPa) vers le haut, même échelle. En bleu, déformation plane : contraintes principales −120, −48 et −40 MPa, grand cercle de rayon 40 MPa, von Mises 76,3 MPa. En rouge, tirets, contrainte plane : −120, −40 et 0 MPa, grand cercle de rayon 60 MPa, von Mises 105,8 MPa</title>
+<rect x="1" y="1" width="858" height="648" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="180.0" y1="567.0" x2="684.0" y2="567.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="180.0" y1="495.0" x2="684.0" y2="495.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="180.0" y1="422.9" x2="684.0" y2="422.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="180.0" y1="350.9" x2="684.0" y2="350.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="180.0" y1="278.9" x2="684.0" y2="278.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="180.0" y1="206.9" x2="684.0" y2="206.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="180.0" y1="134.8" x2="684.0" y2="134.8" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="216.0" y1="585.0" x2="216.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="288.0" y1="585.0" x2="288.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="360.0" y1="585.0" x2="360.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="432.0" y1="585.0" x2="432.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="504.0" y1="585.0" x2="504.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="576.0" y1="585.0" x2="576.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="648.0" y1="585.0" x2="648.0" y2="70.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="176.0" y1="585.0" x2="698.0" y2="585.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="180.0" y1="589.0" x2="180.0" y2="58.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="590.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">σ (MPa)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="188.0" y="64.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">τ (MPa)</text>
+<line x1="216.0" y1="582.0" x2="216.0" y2="588.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="216.0" y="603.0" font-size="12" fill="#374151" text-anchor="middle">−120</text>
+<line x1="288.0" y1="582.0" x2="288.0" y2="588.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="288.0" y="603.0" font-size="12" fill="#374151" text-anchor="middle">−100</text>
+<line x1="360.0" y1="582.0" x2="360.0" y2="588.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="603.0" font-size="12" fill="#374151" text-anchor="middle">−80</text>
+<line x1="432.0" y1="582.0" x2="432.0" y2="588.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="432.0" y="603.0" font-size="12" fill="#374151" text-anchor="middle">−60</text>
+<line x1="504.0" y1="582.0" x2="504.0" y2="588.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="504.0" y="603.0" font-size="12" fill="#374151" text-anchor="middle">−40</text>
+<line x1="576.0" y1="582.0" x2="576.0" y2="588.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576.0" y="603.0" font-size="12" fill="#374151" text-anchor="middle">−20</text>
+<line x1="648.0" y1="582.0" x2="648.0" y2="588.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="648.0" y="603.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="177.0" y1="567.0" x2="183.0" y2="567.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="571.0" font-size="12" fill="#374151" text-anchor="end">−60</text>
+<line x1="177.0" y1="495.0" x2="183.0" y2="495.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="499.0" font-size="12" fill="#374151" text-anchor="end">−40</text>
+<line x1="177.0" y1="422.9" x2="183.0" y2="422.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="426.9" font-size="12" fill="#374151" text-anchor="end">−20</text>
+<line x1="177.0" y1="350.9" x2="183.0" y2="350.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="354.9" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="177.0" y1="278.9" x2="183.0" y2="278.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="282.9" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="177.0" y1="206.9" x2="183.0" y2="206.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="210.9" font-size="12" fill="#374151" text-anchor="end">40</text>
+<line x1="177.0" y1="134.8" x2="183.0" y2="134.8" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="174.0" y="138.8" font-size="12" fill="#374151" text-anchor="end">60</text>
+<line x1="180.0" y1="350.9" x2="684.0" y2="350.9" stroke="#1f2937" stroke-width="1"/>
+<ellipse cx="360.0" cy="350.9" rx="144.0" ry="144.1" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<ellipse cx="345.6" cy="350.9" rx="129.6" ry="129.7" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<ellipse cx="489.6" cy="350.9" rx="14.4" ry="14.4" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<ellipse cx="432.0" cy="350.9" rx="216.0" ry="216.1" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+<ellipse cx="360.0" cy="350.9" rx="144.0" ry="144.1" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+<ellipse cx="576.0" cy="350.9" rx="72.0" ry="72.0" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+<circle cx="216.0" cy="350.9" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="216.0" y="372.9" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">−120</text>
+<circle cx="475.2" cy="350.9" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="469.2" y="372.9" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">−48</text>
+<circle cx="504.0" cy="350.9" r="6" fill="#1f2937"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.0" y="372.9" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">−40</text>
+<circle cx="648.0" cy="350.9" r="6" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="648.0" y="372.9" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="432.0" y="113.2" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">déformation plane : R = 40, VM 76,3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="432.0" y="88.0" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">contrainte plane : R = 60, VM 105,8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : cercles de Mohr de la semelle</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="630.0" font-size="13" fill="#374151" text-anchor="middle">même échelle sur les deux axes ; σzz = −48 MPa ou 0</text>
+</svg>

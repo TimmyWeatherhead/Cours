@@ -214,7 +214,7 @@ $$\{F_{\text{éq}}\} = \begin{Bmatrix} p\,\ell/2 \\ p\,\ell^2/12 \\ p\,\ell/2 \\
   $$\frac{q\,\ell}{2} = \frac{0{,}1844 \times 2\,000}{2} \approx 184{,}4 \text{ N} \qquad \frac{q\,\ell^2}{12} = \frac{0{,}1844 \times 2\,000^2}{12} \approx 61\,476 \text{ N·mm}$$
 
 - **Résultat.** $\{F_{\text{éq}}\} = \{-184{,}4 \text{ N} ; -61\,476 \text{ N·mm} ; -184{,}4 \text{ N} ; +61\,476 \text{ N·mm}\}$.
-- **Interprétation.** La moitié du poids va à chaque nœud, comme on s'y attend, mais il faut aussi deux couples opposés : sans eux, la flèche est fausse (exercice 2).
+- **Interprétation.** La moitié du poids va à chaque nœud, comme on s'y attend, mais il faut aussi deux couples opposés : sans eux, la flèche est fausse (exercice 3).
 
 ::: demonstration
 
@@ -256,7 +256,7 @@ Au nœud 1, $\{f_e\}$ donne l'action du nœud sur l'élément ; le [torseur de c
   $$M_{fz}(0) = E\,I_{Gz} \left( \frac{6\,v_2}{L^2} - \frac{2\,\theta_2}{L} \right) = E\,I_{Gz} \left( -\frac{2\,F L}{E\,I_{Gz}} + \frac{F L}{E\,I_{Gz}} \right) = -2\,F L + F L$$
 
 - **Résultat.** $M_{fz}(0) = -F\,L = -9{,}81$ kN·m, la valeur de la RDM à l'encastrement.
-- **Interprétation.** Sans charge entre les nœuds, les deux chemins donnent le même moment. Avec une charge répartie, seul $\{f_e\}$ est exact aux nœuds (exercice 2).
+- **Interprétation.** Sans charge entre les nœuds, les deux chemins donnent le même moment. Avec une charge répartie, seul $\{f_e\}$ est exact aux nœuds (exercice 3).
 
 ## L'élément de portique et le changement de repère
 
@@ -380,7 +380,90 @@ L'encastrement pousse vers le haut de 4 905 N et exerce un couple de 9,81 kN·m 
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le palan au milieu du bras, deux éléments
+## Exercice 1 — La patte de fixation en plat, un seul élément
+
+**Difficulté : 1/5**
+
+Une patte de fixation en plat d'acier de 60 × 10 mm ($E = 210\,000$ MPa), posée à plat, sort de 500 mm d'un bâti où elle est encastrée. Un capteur de 100 N est vissé à son bout. On la modélise par un seul élément de poutre : nœud 1 à l'encastrement, nœud 2 au bout.
+
+1. Calculer $I_{Gz}$ de la section posée à plat, puis le facteur $E\,I_{Gz}/\ell^3$.
+2. Écrire le système réduit au nœud 2 et le résoudre.
+3. Comparer la flèche à la formule de la console, $F\ell^3/(3 E I_{Gz})$.
+
+**Solution**
+
+1. **Rigidité.** $I_{Gz} = 60 \times 10^3/12 = 5\,000$ mm⁴, $E\,I_{Gz} = 1{,}05 \times 10^{9}$ N·mm², $E\,I_{Gz}/\ell^3 = 8{,}4$ N/mm.
+2. **Déplacements.** $v_2 \approx -3{,}97$ mm et $\theta_2 \approx -11{,}9$ mrad.
+3. **Comparaison.** $F\ell^3/(3 E I_{Gz}) \approx 3{,}97$ mm : l'élément de poutre donne la flèche exacte.
+
+::: demonstration
+
+**Données.** $b = 60$ mm ; $h = 10$ mm ; $\ell = 500$ mm ; $E = 210\,000$ MPa ; $F = 100$ N vers le bas au nœud 2 ; $v_1 = \theta_1 = 0$.
+
+**On cherche.** La flèche $v_2$ et la rotation $\theta_2$ du bout.
+
+**Raisonnement.** Démonstration directe : on garde le bloc du nœud libre dans la matrice de l'élément, puis on résout le système 2 × 2.
+
+:::: calcul La patte à un élément
+- [3] Moment quadratique du plat posé à plat, la flexion se faisant dans l'épaisseur :
+
+  $$I_{Gz} = \frac{b\,h^3}{12} = \frac{60 \times 10^3}{12} = 5\,000 \text{ mm}^4$$
+
+- [4] Facteur de la matrice : $k = E\,I_{Gz}/\ell^3 = 1{,}05 \times 10^{9}/500^3 = 8{,}4$ N/mm.
+- [4] Nœud 1 encastré : on garde les lignes et colonnes de $v_2$ et $\theta_2$, comme dans l'exemple travaillé.
+- [3] Système réduit, avec la charge vers le bas :
+
+  $$k \begin{bmatrix} 12 & -6\ell \\ -6\ell & 4\ell^2 \end{bmatrix} \begin{Bmatrix} v_2 \\ \theta_2 \end{Bmatrix} = \begin{Bmatrix} -F \\ 0 \end{Bmatrix}$$
+
+- [4] La deuxième ligne donne $\theta_2 = 3 v_2/(2\ell)$ ; dans la première, $k\,(12 - 9)\,v_2 = -F$, soit $v_2 = -F/(3k)$.
+- [1] Résultat :
+
+  $$v_2 = -\frac{F\,\ell^3}{3 E I_{Gz}} \approx -3{,}97 \text{ mm} \qquad \theta_2 = -\frac{F\,\ell^2}{2 E I_{Gz}} \approx -11{,}9 \text{ mrad}$$
+
+::::
+
+**Conclusion.** Le bout de la patte descend de 3,97 mm et tourne de 11,9 mrad. C'est exactement la flèche de la console du fil 2 : sous une force au nœud, la cubique d'Hermite est la vraie déformée.
+
+:::
+
+```python run
+YOUNG = 210000.0     # MPa
+WIDTH = 60.0         # mm
+THICKNESS = 10.0     # mm, la flexion se fait dans l'épaisseur
+LENGTH = 500.0       # mm
+LOAD = 100.0         # N, vers le bas au nœud 2
+MILLI = 1000.0       # mrad par rad
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+inertia = WIDTH * THICKNESS ** 3 / 12
+factor = YOUNG * inertia / LENGTH ** 3
+# reduced system k [[12, -6L], [-6L, 4L²]] {v2, theta2} = {-F, 0}
+a, b, d = 12 * factor, -6 * LENGTH * factor, 4 * LENGTH ** 2 * factor
+det = a * d - b * b
+v2 = (-LOAD * d) / det
+theta2 = (a * 0.0 - b * -LOAD) / det
+formula = LOAD * LENGTH ** 3 / (3 * YOUNG * inertia)
+print(f"I = {fr(inertia)} mm4, EI/L3 = {fr(factor, 1)} N/mm")
+print(f"v2 = {fr(v2, 2)} mm, theta2 = {fr(theta2 * MILLI, 1)} mrad")
+print(f"formule de la console : {fr(formula, 2)} mm")
+```
+
+![Exercice 1 : graphe exact de la déformée v(x) (mm) de la patte en plat 60 × 10 de 500 mm encastrée en x = 0, sous F = 100 N au bout : cubique d'Hermite v = −F x²(3ℓ − x)/(6 E I), de 0 à l'encastrement à −3,97 mm au bout (nœud 2) ; tangente au bout de pente θ2 = −11,9 mrad](img/efp-patte.svg)
+
+**Sur le graphe.**
+
+- **Courbe.** La déformée part à l'horizontale de l'encastrement : $v_1 = \theta_1 = 0$.
+- **Nœud 2.** Le bout descend de 3,97 mm.
+- **Tangente.** Sa pente vaut $\theta_2 = -11{,}9$ mrad.
+- **Interprétation.** Avec deux inconnues seulement, l'élément donne toute la courbe, parce que la vraie déformée d'une console chargée au bout est un polynôme de degré 3.
+
+## Exercice 2 — Le palan au milieu du bras, deux éléments
+
+**Difficulté : 2/5**
 
 On accroche le palan au milieu du bras ($F = 4\,905$ N vers le bas en $x = 1$ m). Le bras (IPE 180, $L = 2$ m, $E\,I_{Gz} = 2{,}766 \times 10^{12}$ N·mm²) est maillé en deux éléments de $\ell = 1$ m : nœud 1 en A (encastré), nœud 2 au milieu, nœud 3 au bout.
 
@@ -508,7 +591,7 @@ print(f"fil 2, milieu sous F au bout : {y_mid_tip_load:.3f} mm")
 print(f"écart : {gap:.1f} %")
 ```
 
-![Exercice 1, graphes exacts du bras maillé en deux éléments de 1 m (nœuds 1, 2, 3). En bleu, déformée sous F = 4 905 N au milieu (nœud 2) : v₂ = −0,591 mm, puis droite jusqu'au bout, v₃ = −1,478 mm. En tirets gris, déformée sous F au bout (exemple travaillé) : −1,478 mm au milieu, −4,73 mm au bout. Les deux points rouges ont la même ordonnée : réciprocité de Maxwell-Betti](img/efp-graphe-ex1.svg)
+![Exercice 2, graphes exacts du bras maillé en deux éléments de 1 m (nœuds 1, 2, 3). En bleu, déformée sous F = 4 905 N au milieu (nœud 2) : v₂ = −0,591 mm, puis droite jusqu'au bout, v₃ = −1,478 mm. En tirets gris, déformée sous F au bout (exemple travaillé) : −1,478 mm au milieu, −4,73 mm au bout. Les deux points rouges ont la même ordonnée : réciprocité de Maxwell-Betti](img/efp-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -517,7 +600,9 @@ print(f"écart : {gap:.1f} %")
 - **Points rouges.** Le bout sous la charge au milieu et le milieu sous la charge au bout sont à la même hauteur, $-1{,}478$ mm.
 - **Interprétation.** La matrice de rigidité est symétrique ; son inverse, la matrice des coefficients d'influence, l'est aussi : c'est Maxwell-Betti.
 
-## Exercice 2 — Le poids propre du bras, charges nodales équivalentes
+## Exercice 3 — Le poids propre du bras, charges nodales équivalentes
+
+**Difficulté : 3/5**
 
 On reprend le bras (IPE 180, $L = 2$ m, un seul élément) sous son seul poids propre. Le catalogue STAD donne une masse linéique de 18,8 kg/m.
 
@@ -610,7 +695,7 @@ print(f"écart de E I v'' : {gap:.1f} %")
 print(f"charge q L/2 seule : v2 = {v2_lumped:.3f} mm")
 ```
 
-![Exercice 2, poids propre du bras (q = 0,1844 N/mm), un seul élément avec les charges nodales équivalentes, graphes exacts. 1. Déformée : élément fini (bleu, cubique) et RDM (orange, polynôme de degré 4) égales aux nœuds, −0,133 mm au bout ; le point rouge, −0,178 mm, est le résultat faux de la charge concentrée q L/2 au bout. 2. Moment fléchissant : RDM −q (L − x)²/2 (orange, parabole, −368,9 N·m en A) ; E I v'' de l'élément (bleu, droite, de −307,4 N·m en A à +61,5 N·m en B) ; [K]{U} − {F} redonne −368,9 N·m au nœud 1 (point vert)](img/efp-graphe-ex2.svg)
+![Exercice 3, poids propre du bras (q = 0,1844 N/mm), un seul élément avec les charges nodales équivalentes, graphes exacts. 1. Déformée : élément fini (bleu, cubique) et RDM (orange, polynôme de degré 4) égales aux nœuds, −0,133 mm au bout ; le point rouge, −0,178 mm, est le résultat faux de la charge concentrée q L/2 au bout. 2. Moment fléchissant : RDM −q (L − x)²/2 (orange, parabole, −368,9 N·m en A) ; E I v'' de l'élément (bleu, droite, de −307,4 N·m en A à +61,5 N·m en B) ; [K]{U} − {F} redonne −368,9 N·m au nœud 1 (point vert)](img/efp-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -619,13 +704,214 @@ print(f"charge q L/2 seule : v2 = {v2_lumped:.3f} mm")
 - **Panneau 2.** La droite bleue $E I_{Gz} v''$ coupe la parabole orange ; elle vaut $-307{,}4$ N·m en A et $+61{,}5$ N·m en B, où le vrai moment est nul.
 - **Interprétation.** Aux nœuds, les déplacements et les efforts $[K_e]\{u_e\} - \{F_{\text{éq}}\}$ sont exacts ; à l'intérieur d'un élément chargé, il faut raffiner le maillage.
 
-## Exercice 3 — La potence complète en deux éléments de portique (exercice pivot : retrouver Castigliano)
+## Exercice 4 — La lisse encastrée-appuyée sous charge répartie
+
+**Difficulté : 3/5**
+
+Une lisse de bardage en IPE 120 ($I_{Gz} = 317{,}8$ cm⁴, catalogue STAD ; $E = 210\,000$ MPa) de $L = 3$ m est encastrée dans un poteau en $x = 0$ et simplement posée sur un appui en $x = L$. Elle porte une charge uniforme $q = 2$ N/mm vers le bas. On la modélise par un seul élément.
+
+1. Écrire les charges nodales équivalentes et les conditions aux limites. Quelle inconnue reste-t-il ?
+2. Calculer $\theta_2$, puis la réaction de l'appui et le moment d'encastrement.
+3. Comparer la déformée de l'élément à la déformée exacte au milieu de la travée. Qu'en conclure ?
+
+**Solution**
+
+1. **Une inconnue.** $\{F_{\text{éq}}\} = \{-3\,000 \text{ N} ; -1{,}5 \times 10^{6} \text{ N·mm} ; -3\,000 \text{ N} ; +1{,}5 \times 10^{6} \text{ N·mm}\}$ ; $v_1 = \theta_1 = v_2 = 0$, il reste $\theta_2$.
+2. **Résultats.** $\theta_2 = q L^3/(48 E I_{Gz}) \approx 1{,}686$ mrad ; $R_2 = 3qL/8 = 2\,250$ N ; $M_1 = qL^2/8 = 2{,}25 \times 10^{6}$ N·mm.
+3. **Entre les nœuds.** L'élément donne $|v| \le 0{,}749$ mm, la vraie flèche maximale vaut 1,315 mm : les valeurs aux nœuds sont exactes, pas la courbe entre eux.
+
+::: demonstration
+
+**Données.** $L = 3\,000$ mm ; $E\,I_{Gz} = 210\,000 \times 3{,}178 \times 10^{6} \approx 6{,}674 \times 10^{11}$ N·mm² ; $q = 2$ N/mm vers le bas, donc $p = -q$ ; $v_1 = \theta_1 = v_2 = 0$.
+
+**On cherche.** La rotation $\theta_2$, la réaction $R_2$, le moment $M_1$ et l'écart de la déformée entre les nœuds.
+
+**Raisonnement.** Démonstration directe : on garde la seule ligne de $\theta_2$, puis on lit les réactions par $[K_e]\{u_e\} - \{F_{\text{éq}}\}$.
+
+:::: calcul La lisse à un élément
+- [4] Facteur : $k = E\,I_{Gz}/L^3 \approx 24{,}72$ N/mm ; charges équivalentes : $qL/2 = 3\,000$ N et $qL^2/12 = 1{,}5 \times 10^{6}$ N·mm.
+- [4] Ligne de $\theta_2$, seuls ses termes restent : $4L^2 k\,\theta_2 = +qL^2/12$.
+- [3] On isole la rotation :
+
+  $$\theta_2 = \frac{q L^2/12}{4 L^2 k} = \frac{q L^3}{48 E I_{Gz}} = \frac{2 \times 3\,000^3}{48 \times 6{,}674 \times 10^{11}} \approx 1{,}686 \times 10^{-3} \text{ rad}$$
+
+- [4] Ligne de $v_2$ : $R_2 = -6Lk\,\theta_2 + qL/2 = -qL/8 + qL/2 = 3qL/8 = 2\,250$ N ; l'encastrement porte $5qL/8 = 3\,750$ N.
+- [4] Ligne de $\theta_1$ : $M_1 = 2L^2 k\,\theta_2 + qL^2/12 = qL^2/24 + qL^2/12 = qL^2/8 = 2{,}25 \times 10^{6}$ N·mm.
+- [3] Entre les nœuds, l'élément ne voit que $\theta_2$ : $v(x) = \theta_2\,(x^3/L^2 - x^2/L)$, minimale en $x = 2L/3$ :
+
+  $$v_{\text{EF}}(2L/3) = -\frac{4 L\,\theta_2}{27} \approx -0{,}749 \text{ mm}$$
+
+- [4] La déformée exacte, polynôme de degré 4, atteint $-1{,}315$ mm en $x \approx 1\,735$ mm.
+- [1] Résultat :
+
+  $$R_2 = \frac{3 q L}{8} = 2\,250 \text{ N} \qquad M_1 = \frac{q L^2}{8} = 2{,}25 \times 10^{6} \text{ N·mm}$$
+
+::::
+
+**Conclusion.** Un seul élément suffit pour les réactions et le moment d'encastrement : $R_2 = 2\,250$ N, $M_1 = 2{,}25 \times 10^{6}$ N·mm, les valeurs de la RDM. Mais la flèche entre les nœuds est sous-estimée de 43 % : pour la flèche maximale, il faut mailler plus fin.
+
+:::
+
+```python run
+YOUNG = 210000.0       # MPa
+INERTIA = 3.178e6      # mm4, IPE 120 (catalogue STAD)
+LENGTH = 3000.0        # mm
+LOAD = 2.0             # N/mm, vers le bas
+SAMPLES = 3000         # points pour chercher la flèche exacte maximale
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+flexural = YOUNG * INERTIA
+factor = flexural / LENGTH ** 3
+nodal_moment = LOAD * LENGTH ** 2 / 12
+theta2 = nodal_moment / (4 * LENGTH ** 2 * factor)
+support = -6 * LENGTH * factor * theta2 + LOAD * LENGTH / 2
+clamp_moment = 2 * LENGTH ** 2 * factor * theta2 + nodal_moment
+fe_mid = theta2 * ((2 * LENGTH / 3) ** 3 / LENGTH ** 2 - (2 * LENGTH / 3) ** 2 / LENGTH)
+
+
+def exact(x):
+    return -LOAD * x ** 2 * (3 * LENGTH ** 2 - 5 * LENGTH * x + 2 * x ** 2) / (48 * flexural)
+
+
+x_max = min((LENGTH * i / SAMPLES for i in range(SAMPLES + 1)), key=exact)
+print(f"theta2 = {fr(theta2 * 1000, 3)} mrad, R2 = {fr(support)} N, M1 = {fr(clamp_moment)} N.mm")
+print(f"élément fini : v min = {fr(fe_mid, 3)} mm en x = {fr(2 * LENGTH / 3)} mm")
+print(f"exact : v min = {fr(exact(x_max), 3)} mm en x = {fr(x_max)} mm")
+```
+
+![Exercice 4 : graphes exacts de la déformée v(x) (mm) de la lisse IPE 120 de 3 m, encastrée en x = 0 et posée en x = 3 000 mm, sous q = 2 N/mm : déformée exacte (orange, degré 4), minimum −1,315 mm en x ≈ 1 735 mm ; déformée d'un seul élément (bleu, cubique d'Hermite), minimum −0,749 mm en x = 2 000 mm ; les deux courbes coïncident aux nœuds, avec la même pente θ2 = 1,686 mrad à l'appui](img/efp-lisse.svg)
+
+**Sur le graphe.**
+
+- **Courbe orange.** La vraie déformée descend jusqu'à −1,315 mm.
+- **Courbe bleue.** L'élément, qui n'a que $\theta_2$ pour inconnue, ne descend qu'à −0,749 mm.
+- **Nœuds.** Aux deux bouts, déplacements et pentes sont exacts.
+- **Interprétation.** Les charges nodales équivalentes rendent les nœuds exacts, pas l'intérieur : la flèche d'une travée chargée demande au moins deux éléments.
+
+## Exercice 5 — La poutre continue sur trois appuis
+
+**Difficulté : 4/5**
+
+La même lisse IPE 120 ($E\,I_{Gz} \approx 6{,}674 \times 10^{11}$ N·mm²) devient une poutre continue posée sur trois appuis simples : nœud 1 en $x = 0$, nœud 2 en $x = 3\,000$ mm, nœud 3 en $x = 5\,000$ mm. Elle porte $q = 2$ N/mm vers le bas sur ses deux travées, de $L_1 = 3$ m et $L_2 = 2$ m. Un élément par travée.
+
+1. Écrire les conditions aux limites et le système réduit aux rotations $\theta_1$, $\theta_2$, $\theta_3$.
+2. Résoudre, puis calculer les trois réactions.
+3. Calculer le moment sur l'appui du milieu et le comparer au théorème des trois moments.
+
+**Solution**
+
+1. **Système.** $v_1 = v_2 = v_3 = 0$ : il reste trois rotations ; le terme diagonal de $\theta_2$ additionne $4 L_1^2 k_1$ et $4 L_2^2 k_2$.
+2. **Résultats.** $\theta_1 \approx -2{,}060$ mrad, $\theta_2 \approx +0{,}749$ mrad, $\theta_3 \approx +0{,}125$ mrad ; $R_1 \approx 2\,417$ N, $R_2 \approx 6\,458$ N, $R_3 = 1\,125$ N, pour $10\,000$ N de charge.
+3. **Moment sur appui.** $M_2 = -1{,}75 \times 10^{6}$ N·mm, exactement la valeur des trois moments.
+
+::: demonstration
+
+**Données.** $L_1 = 3\,000$ mm ; $L_2 = 2\,000$ mm ; $E\,I_{Gz} \approx 6{,}674 \times 10^{11}$ N·mm² ; $q = 2$ N/mm vers le bas ; $v_1 = v_2 = v_3 = 0$.
+
+**On cherche.** Les rotations, les réactions et le moment sur l'appui 2.
+
+**Raisonnement.** Démonstration directe : on assemble les deux éléments, on ne garde que les rotations, on résout le système 3 × 3, puis on lit les efforts aux nœuds par $[K_e]\{u_e\} - \{F_{\text{éq}}\}$.
+
+:::: calcul La poutre continue à deux éléments
+- [4] Facteurs : $k_1 = E\,I_{Gz}/L_1^3 \approx 24{,}72$ N/mm, $k_2 = E\,I_{Gz}/L_2^3 \approx 83{,}42$ N/mm.
+- [4] Seconds membres des rotations : $-qL_1^2/12 = -1{,}5 \times 10^{6}$ au nœud 1 ; $+qL_1^2/12 - qL_2^2/12 \approx 0{,}833 \times 10^{6}$ au nœud 2 ; $+qL_2^2/12 \approx 0{,}667 \times 10^{6}$ N·mm au nœud 3.
+- [3] Le bloc des rotations, en N·mm par rad :
+
+  $$\begin{bmatrix} 4L_1^2 k_1 & 2L_1^2 k_1 & 0 \\ 2L_1^2 k_1 & 4L_1^2 k_1 + 4L_2^2 k_2 & 2L_2^2 k_2 \\ 0 & 2L_2^2 k_2 & 4L_2^2 k_2 \end{bmatrix} \approx 10^{8} \begin{bmatrix} 8{,}898 & 4{,}449 & 0 \\ 4{,}449 & 22{,}246 & 6{,}674 \\ 0 & 6{,}674 & 13{,}348 \end{bmatrix}$$
+
+- [4] Résolution par élimination de Gauss : $\theta_1 \approx -2{,}060 \times 10^{-3}$, $\theta_2 \approx 0{,}749 \times 10^{-3}$, $\theta_3 \approx 0{,}125 \times 10^{-3}$ rad.
+- [4] Lignes des déplacements bloqués : $R_1 \approx 2\,417$ N, $R_2 \approx 6\,458$ N, $R_3 = 1\,125$ N ; leur somme vaut $q\,(L_1 + L_2) = 10\,000$ N.
+- [4] Moment au bout droit de l'élément 1 : $M_2 = 2L_1^2 k_1\,\theta_1 + 4L_1^2 k_1\,\theta_2 - qL_1^2/12 \approx -1{,}75 \times 10^{6}$ N·mm.
+- [3] Théorème des trois moments, appuis 1 et 3 sans moment :
+
+  $$M_2 = -\frac{q\,(L_1^3 + L_2^3)}{8\,(L_1 + L_2)} = -\frac{2 \times (2{,}7 + 0{,}8) \times 10^{10}}{8 \times 5\,000} = -1{,}75 \times 10^{6} \text{ N·mm}$$
+
+- [1] Résultat :
+
+  $$R_2 \approx 6\,458 \text{ N} \qquad M_2 = -1{,}75 \times 10^{6} \text{ N·mm}$$
+
+::::
+
+**Conclusion.** L'appui du milieu porte 6 458 N, près des deux tiers de la charge, et la poutre y est tendue en dessus, $M_2 = -1{,}75 \times 10^{6}$ N·mm. Deux éléments retrouvent exactement le théorème des trois moments : les efforts aux nœuds sont exacts.
+
+:::
+
+```python run
+YOUNG = 210000.0                 # MPa
+INERTIA = 3.178e6                # mm4, IPE 120
+LOAD = 2.0                       # N/mm, vers le bas
+SPANS = [3000.0, 2000.0]         # mm, travées 1 et 2
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def element_matrix(length):
+    k = YOUNG * INERTIA / length ** 3
+    l = length
+    return [[12 * k, 6 * l * k, -12 * k, 6 * l * k],
+            [6 * l * k, 4 * l * l * k, -6 * l * k, 2 * l * l * k],
+            [-12 * k, -6 * l * k, 12 * k, -6 * l * k],
+            [6 * l * k, 2 * l * l * k, -6 * l * k, 4 * l * l * k]]
+
+
+def nodal_loads(length):
+    return [-LOAD * length / 2, -LOAD * length ** 2 / 12, -LOAD * length / 2, LOAD * length ** 2 / 12]
+
+
+size = 2 * (len(SPANS) + 1)      # (v, theta) per node
+stiffness = [[0.0] * size for _ in range(size)]
+loads = [0.0] * size
+for e, length in enumerate(SPANS):
+    dofs = [2 * e, 2 * e + 1, 2 * e + 2, 2 * e + 3]
+    ke, fe = element_matrix(length), nodal_loads(length)
+    for a in range(4):
+        loads[dofs[a]] += fe[a]
+        for b in range(4):
+            stiffness[dofs[a]][dofs[b]] += ke[a][b]
+free = [1, 3, 5]                 # the three rotations
+rows = [[stiffness[i][j] for j in free] + [loads[i]] for i in free]
+for col in range(3):             # Gauss elimination
+    for row in range(col + 1, 3):
+        factor = rows[row][col] / rows[col][col]
+        rows[row] = [x - factor * y for x, y in zip(rows[row], rows[col])]
+theta = [0.0] * 3
+for i in (2, 1, 0):
+    theta[i] = (rows[i][3] - sum(rows[i][j] * theta[j] for j in range(i + 1, 3))) / rows[i][i]
+u = [0.0] * size
+for i, value in zip(free, theta):
+    u[i] = value
+reactions = [sum(stiffness[i][j] * u[j] for j in range(size)) - loads[i] for i in (0, 2, 4)]
+end = [sum(element_matrix(SPANS[0])[3][b] * u[b] for b in range(4)) - nodal_loads(SPANS[0])[3]]
+three_moments = -LOAD * (SPANS[0] ** 3 + SPANS[1] ** 3) / (8 * sum(SPANS))
+print("theta (mrad) =", ", ".join(fr(t * 1000, 3) for t in theta))
+print("réactions (N) =", ", ".join(fr(r) for r in reactions), f"; somme = {fr(sum(reactions))} N")
+print(f"M2 éléments finis = {fr(end[0])} N.mm, trois moments = {fr(three_moments)} N.mm")
+```
+
+![Exercice 5 : la poutre continue IPE 120 sur trois appuis simples, nœuds 1 (x = 0), 2 (x = 3 000 mm) et 3 (x = 5 000 mm), sous q = 2 N/mm ; en dessous, graphe exact du moment fléchissant Mfz(x) (10⁶ N·mm) : paraboles de chaque travée, −1,75 × 10⁶ N·mm sur l'appui 2, maximum positif 1,46 × 10⁶ N·mm en x ≈ 1 208 mm dans la travée 1 ; réactions R1 = 2 417 N, R2 = 6 458 N, R3 = 1 125 N](img/efp-continue.svg)
+
+**Sur le graphe.**
+
+- **Appui 2.** Le moment y descend à $-1{,}75 \times 10^{6}$ N·mm : la poutre est tendue en dessus.
+- **Travée 1.** Le moment positif culmine à $1{,}46 \times 10^{6}$ N·mm, vers $x = 1\,208$ mm.
+- **Réactions.** L'appui du milieu porte 6 458 N, les appuis de rive 2 417 et 1 125 N.
+- **Interprétation.** La travée courte « retient » la longue : c'est la continuité, absente de deux poutres posées côte à côte, qui fait naître le moment sur l'appui.
+
+## Exercice 6 — La potence complète en deux éléments de portique
+
+**Difficulté : 4/5**
 
 On modélise toute la potence : poteau AB de $H = 3$ m en tube EN 10210 150 × 150 × 8, encastré au sol en A ; bras BC de $L = 2$ m en IPE 180, encastré en haut du poteau ; $F = 4\,905$ N vers le bas en C.
 
 Le cours sur l'[énergie](../fil-4-stabilite-energie/energie-castigliano-menabrea.md) a trouvé par Castigliano $\delta_C = 23{,}56$ mm, $u_C = 14{,}1$ mm et $\theta_C = 12{,}95$ mrad.
 
-![Montage de l'exercice pivot, à l'échelle (même échelle sur x et y) : potence complète maillée par deux éléments de portique. Élément 1 : poteau, tube 150 × 150 × 8 de H = 3 m, du nœud 1 (A, encastré au sol) au nœud 2 (B) ; élément 2 : bras IPE 180 de L = 2 m, du nœud 2 au nœud 3 (C). Repère global (x, y) en A ; flèches brunes x' : axe local de chaque élément, du premier nœud au second. Charge F = 4 905 N vers le bas au nœud 3 (sens réel). 6 degrés de liberté libres : u, v, θ aux nœuds 2 et 3](img/efp-montage-ex3.svg)
+![Exercice 6, montage à l'échelle (même échelle sur x et y) : potence complète maillée par deux éléments de portique. Élément 1 : poteau, tube 150 × 150 × 8 de H = 3 m, du nœud 1 (A, encastré au sol) au nœud 2 (B) ; élément 2 : bras IPE 180 de L = 2 m, du nœud 2 au nœud 3 (C). Repère global (x, y) en A ; flèches brunes x' : axe local de chaque élément, du premier nœud au second. Charge F = 4 905 N vers le bas au nœud 3 (sens réel). 6 degrés de liberté libres : u, v, θ aux nœuds 2 et 3](img/efp-montage-ex3.svg)
 
 1. Décrire le maillage, le tableau de localisation et les conditions aux limites.
 2. Résoudre $[K]\{U\} = \{F\}$ sur les six degrés de liberté libres.
@@ -802,7 +1088,7 @@ print(f"réactions en A : X = {shown(reactions[0]):.0f} N, "
       f"M = {reactions[2] / N_MM_PER_KN_M:.2f} kN·m")
 ```
 
-![Exercice pivot, graphe exact de la déformée de la potence calculée par éléments finis (bleu) et position initiale (tirets gris), même échelle sur x et y, déplacements multipliés par 20 ; chaque élément est tracé avec ses fonctions d'Hermite. Nœud 2 (B) : u₂ = 14,11 mm vers la droite, θ₂ = −9,41 mrad (sens horaire) ; nœud 3 (C) : u₃ = 14,11 mm, v₃ = −23,56 mm, θ₃ = −12,95 mrad. Tableau : les mêmes valeurs que Castigliano (fil 4), écart 0 %](img/efp-deformee-ex3.svg)
+![Exercice 6, graphe exact de la déformée de la potence calculée par éléments finis (bleu) et position initiale (tirets gris), même échelle sur x et y, déplacements multipliés par 20 ; chaque élément est tracé avec ses fonctions d'Hermite. Nœud 2 (B) : u₂ = 14,11 mm vers la droite, θ₂ = −9,41 mrad (sens horaire) ; nœud 3 (C) : u₃ = 14,11 mm, v₃ = −23,56 mm, θ₃ = −12,95 mrad. Tableau : les mêmes valeurs que Castigliano (fil 4), écart 0 %](img/efp-deformee-ex3.svg)
 
 **Sur le graphe.**
 
@@ -810,6 +1096,129 @@ print(f"réactions en A : X = {shown(reactions[0]):.0f} N, "
 - **Bras.** Il suit la rotation de la tête, comme un levier de 2 m ($2\,000 \times 9{,}41 \times 10^{-3} \approx 18{,}8$ mm), et fléchit en plus de 4,73 mm : C descend de 23,56 mm.
 - **Tableau.** Les quatre valeurs des éléments finis sont celles de Castigliano.
 - **Interprétation.** Deux éléments suffisent pour la potence : la méthode est exacte aux nœuds tant que les charges sont aux nœuds. Avec 23,56 mm, au-delà de $L/250 = 8$ mm, c'est le poteau qu'il faut raidir.
+
+## Exercice 7 — Le bras haubané, poutre et barre dans un même modèle (exercice pivot : réduire la flèche de la potence)
+
+**Difficulté : 5/5**
+
+La flèche de 4,73 mm du bras gêne le positionnement des pièces.
+
+On ajoute un hauban : un rond de 12 mm en acier ($S \approx 113{,}1$ mm²), articulé sur le poteau au nœud 3, 1 m au-dessus de l'encastrement du bras, et au bout du bras. Le bras reste l'IPE 180 de 2 m ($S_{\text{bras}} = 2\,395$ mm², $I_{Gz} = 1\,317$ cm⁴, $W_{el} = 146{,}3$ cm³), encastré au nœud 1 ; $F = 4\,905$ N au nœud 2.
+
+En mm : nœud 1 (0 ; 0), nœud 2 (2 000 ; 0), nœud 3 (0 ; 1 000). On suppose le poteau infiniment raide.
+
+1. Choisir les éléments et écrire le système réduit aux ddl $u_2$, $v_2$, $\theta_2$.
+2. Résoudre, puis calculer l'effort dans le hauban, l'effort normal et le moment d'encastrement du bras.
+3. Vérifier l'effort du hauban par une équation de compatibilité, puis conclure sur le gain et la résistance.
+
+![Exercice 7 : le bras haubané à l'échelle : bras IPE 180 de 2 000 mm encastré au nœud 1 (0 ; 0), élément de poutre (bleu) ; hauban Ø 12 mm de 2 236 mm du nœud 3 (0 ; 1 000), sur le poteau, au nœud 2, élément de barre (vert), incliné de 26,6° ; F = 4 905 N vers le bas au nœud 2 ; ddl libres u2, v2, θ2](img/efp-hauban-montage.svg)
+
+**Rappel.** [Éléments finis de barre](elements-finis-barres.md) : une barre de $i$ vers $j$, de cosinus directeurs $c$ et $s$, ajoute $k\,c^2$, $k\,c\,s$ et $k\,s^2$ au bloc $(u, v)$ de son nœud libre, avec $k = E S/\ell$, et porte $N = k\,(c\,\Delta u + s\,\Delta v)$.
+
+**Rappel.** [Poutres hyperstatiques](../fil-4-stabilite-energie/poutres-hyperstatiques.md) : pour une structure hyperstatique de degré 1, on coupe la liaison en trop, on écrit que le déplacement au point coupé est compatible avec l'allongement de cette liaison, et on en tire l'effort inconnu.
+
+**Solution**
+
+1. **Modèle.** Un élément de poutre pour le bras (6 ddl, axe $x$), un élément de barre pour le hauban : $\ell_h \approx 2\,236$ mm, $c \approx 0{,}894$, $s \approx -0{,}447$, $k_h \approx 10\,622$ N/mm. Le hauban ne touche que le bloc $(u_2, v_2)$.
+2. **Résultats.** $u_2 \approx -0{,}026$ mm, $v_2 \approx -1{,}586$ mm, $\theta_2 \approx -1{,}190$ mrad ; hauban $T \approx 7\,289$ N, $\sigma \approx 64{,}4$ MPa ; bras comprimé à $-6\,519$ N ; $M_1 \approx 3{,}29 \times 10^{6}$ N·mm.
+3. **Compatibilité.** $T = |s|\,F\,\delta_1/(1/k_h + c^2/a + s^2 \delta_1) \approx 7\,289$ N, la même valeur. La flèche et le moment d'encastrement sont divisés par 3.
+
+**Décision : on pose le hauban Ø 12. La flèche du bout passe de 4,73 à 1,59 mm, le moment d'encastrement de 9,81 à 3,29 × 10⁶ N·mm, et le hauban travaille à 64,4 MPa, sous les 156,7 MPa admis en S235 (235/1,5).**
+
+::: demonstration
+
+**Données.** $E = 210\,000$ MPa ; bras : $L = 2\,000$ mm, $S_{\text{bras}} = 2\,395$ mm², $I_{Gz} = 13{,}17 \times 10^{6}$ mm⁴ ; hauban : $S = 113{,}1$ mm², du nœud 3 (0 ; 1 000) au nœud 2 (2 000 ; 0) ; $F = 4\,905$ N vers le bas ; nœuds 1 et 3 bloqués.
+
+**On cherche.** Les déplacements du nœud 2, l'effort $T$ du hauban, l'effort normal et le moment d'encastrement du bras.
+
+**Raisonnement.** Démonstration directe : on additionne au nœud 2 le bloc de l'élément de poutre et celui de l'élément de barre, on résout le système 3 × 3, puis on contrôle $T$ par la méthode des compatibilités.
+
+:::: calcul Le bras haubané
+- [4] Bras horizontal : $a = E S_{\text{bras}}/L \approx 251\,475$ N/mm en traction-compression, $k = E\,I_{Gz}/L^3 \approx 345{,}7$ N/mm en flexion.
+- [4] Hauban : $\ell_h = \sqrt{2\,000^2 + 1\,000^2} \approx 2\,236$ mm, $c = 2\,000/\ell_h \approx 0{,}894$, $s = -1\,000/\ell_h \approx -0{,}447$, $k_h = E S/\ell_h \approx 10\,622$ N/mm.
+- [3] Bloc du nœud 2, poutre plus barre, en N/mm et N :
+
+  $$\begin{bmatrix} a + c^2 k_h & c s\,k_h & 0 \\ c s\,k_h & 12k + s^2 k_h & -6Lk \\ 0 & -6Lk & 4L^2 k \end{bmatrix} \begin{Bmatrix} u_2 \\ v_2 \\ \theta_2 \end{Bmatrix} = \begin{Bmatrix} 0 \\ -F \\ 0 \end{Bmatrix}$$
+
+- [4] Valeurs : $a + c^2 k_h \approx 259\,972$ ; $c s\,k_h \approx -4\,249$ ; $12k + s^2 k_h \approx 6\,273$ ; $6Lk \approx 4{,}149 \times 10^{6}$ ; $4L^2 k \approx 5{,}531 \times 10^{9}$.
+- [4] Résolution : $u_2 \approx -0{,}0259$ mm, $v_2 \approx -1{,}586$ mm, $\theta_2 \approx -1{,}190 \times 10^{-3}$ rad.
+- [4] Efforts : $T = k_h\,(c\,u_2 + s\,v_2) \approx 7\,289$ N ; $N_{\text{bras}} = a\,u_2 \approx -6\,519$ N ; $M_1 = -6Lk\,v_2 + 2L^2 k\,\theta_2 \approx 3{,}29 \times 10^{6}$ N·mm, soit $(F - T|s|)\,L$.
+- [3] Compatibilité : la console sous $F - T|s|$ fléchit de $(F - T|s|)\,\delta_1$, avec $\delta_1 = L^3/(3 E I_{Gz})$ ; le bras raccourcit de $T c/a$ ; l'allongement du hauban vaut $T/k_h$.
+
+  $$\frac{T}{k_h} = |s|\,(F - T|s|)\,\delta_1 - c\,\frac{T c}{a}$$
+
+- [3] On regroupe les termes en $T$ dans le premier membre, puis on divise par leur coefficient :
+
+  $$T = \frac{|s|\,F\,\delta_1}{1/k_h + c^2/a + s^2 \delta_1} \approx 7\,289 \text{ N}$$
+
+- [4] Contraintes : hauban $T/S \approx 64{,}4$ MPa ; bras $M_1/W_{el} \approx 22{,}5$ MPa en flexion, plus 2,7 MPa de compression.
+- [1] Résultat :
+
+  $$v_2 \approx -1{,}586 \text{ mm} \qquad T \approx 7\,289 \text{ N} \qquad M_1 \approx 3{,}29 \times 10^{6} \text{ N·mm}$$
+
+::::
+
+**Conclusion.** Le hauban reprend 3 260 N de la charge verticale et presse le bras contre le poteau avec 6 519 N. La flèche tombe de 4,73 à 1,59 mm, et le calcul par compatibilité retrouve l'effort des éléments finis au newton près.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000.0            # MPa
+ARM_LENGTH = 2000.0         # mm
+ARM_AREA = 2395.0           # mm², IPE 180
+ARM_INERTIA = 13.17e6       # mm4, IPE 180
+ARM_MODULUS = 146.3e3       # mm3, W_el de l'IPE 180
+TIE_DIAMETER = 12.0         # mm
+TIE_TOP = (0.0, 1000.0)     # nœud 3, sur le poteau
+TIP = (2000.0, 0.0)         # nœud 2
+LOAD = 4905.0               # N, vers le bas au nœud 2
+ALLOWED = 235.0 / 1.5       # MPa, S235
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+axial = YOUNG * ARM_AREA / ARM_LENGTH
+bending = YOUNG * ARM_INERTIA / ARM_LENGTH ** 3
+tie_area = math.pi * TIE_DIAMETER ** 2 / 4
+tie_length = math.hypot(TIP[0] - TIE_TOP[0], TIP[1] - TIE_TOP[1])
+c = (TIP[0] - TIE_TOP[0]) / tie_length
+s = (TIP[1] - TIE_TOP[1]) / tie_length
+tie = YOUNG * tie_area / tie_length
+L = ARM_LENGTH
+matrix = [[axial + c * c * tie, c * s * tie, 0.0, 0.0],
+          [c * s * tie, 12 * bending + s * s * tie, -6 * L * bending, -LOAD],
+          [0.0, -6 * L * bending, 4 * L * L * bending, 0.0]]
+for col in range(3):                       # Gauss elimination
+    for row in range(col + 1, 3):
+        factor = matrix[row][col] / matrix[col][col]
+        matrix[row] = [x - factor * y for x, y in zip(matrix[row], matrix[col])]
+u = [0.0] * 3
+for i in (2, 1, 0):
+    u[i] = (matrix[i][3] - sum(matrix[i][j] * u[j] for j in range(i + 1, 3))) / matrix[i][i]
+u2, v2, theta2 = u
+tension = tie * (c * u2 + s * v2)
+arm_force = axial * u2
+clamp = -6 * L * bending * v2 + 2 * L * L * bending * theta2
+delta1 = L ** 3 / (3 * YOUNG * ARM_INERTIA)
+compat = abs(s) * LOAD * delta1 / (1 / tie + c * c / axial + s * s * delta1)
+print(f"u2 = {fr(u2, 4)} mm, v2 = {fr(v2, 3)} mm, theta2 = {fr(theta2 * 1000, 3)} mrad")
+print(f"hauban T = {fr(tension)} N (compatibilité : {fr(compat)} N), sigma = {fr(tension / tie_area, 1)} MPa")
+print(f"bras N = {fr(arm_force)} N, M1 = {fr(clamp)} N.mm, sigma = {fr(clamp / ARM_MODULUS, 1)} MPa")
+print(f"sans hauban : v2 = {fr(-LOAD * delta1, 2)} mm ; admis {fr(ALLOWED, 1)} MPa")
+```
+
+![Exercice 7 : graphes exacts de la déformée v(x) (mm) du bras IPE 180 de 2 m, encastré en x = 0 : sans hauban (orange), cubique jusqu'à −4,73 mm au bout ; avec hauban (bleu), cubique d'Hermite des ddl v2 = −1,586 mm et θ2 = −1,190 mrad ; hauban T = 7 289 N, flèche divisée par 3](img/efp-hauban-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe orange.** Le bras seul, en console : 4,73 mm au bout.
+- **Courbe bleue.** Le bras haubané : 1,59 mm au bout.
+- **Bout.** La pente au bout passe de −3,55 à −1,19 mrad.
+- **Interprétation.** Le hauban ajoute une raideur de barre au nœud du bout : un seul élément de chaque type suffit, et la flèche est divisée par 3 sans changer le profilé.
 
 # Ce qu'il faut retenir
 
@@ -831,10 +1240,14 @@ print(f"réactions en A : X = {shown(reactions[0]):.0f} N, "
 | Interpoler la déformée d'un élément | fonctions d'Hermite $N_1, \dots, N_4$ en $\xi = x/\ell$ | Les formules |
 | Écrire la rigidité d'un élément de poutre | $[K_e] = \frac{E I_{Gz}}{\ell^3}[12, 6\ell, \dots]$ | Les formules |
 | Calculer flèche et rotation d'une console | un élément, bloc $2 \times 2$ du nœud libre | Exemple travaillé |
-| Assembler plusieurs éléments | tableau de localisation, blocs additionnés au nœud commun | Exercice 1 |
-| Traiter une charge répartie | $\{F_{\text{éq}}\} = \int [N]^T p\,dx$ : $p\ell/2$ et $\pm p\ell^2/12$ | Exercice 2 |
-| Lire le moment fléchissant | $[K_e]\{u_e\} - \{F_{\text{éq}}\}$ aux nœuds | Exercice 2 |
-| Calculer un portique | élément à 6 degrés de liberté, $[T]^T [K'_e] [T]$ | Exercice 3 |
+| Assembler plusieurs éléments | tableau de localisation, blocs additionnés au nœud commun | Exercice 2 |
+| Traiter une charge répartie | $\{F_{\text{éq}}\} = \int [N]^T p\,dx$ : $p\ell/2$ et $\pm p\ell^2/12$ | Exercice 3 |
+| Lire le moment fléchissant | $[K_e]\{u_e\} - \{F_{\text{éq}}\}$ aux nœuds | Exercice 3 |
+| Calculer un portique | élément à 6 degrés de liberté, $[T]^T [K'_e] [T]$ | Exercice 6 |
+| Calculer une console à un élément | $v_2 = -F\ell^3/(3 E I_{Gz})$, exact | Exercice 1 |
+| Traiter une poutre encastrée-appuyée | une seule inconnue $\theta_2$, réactions par $[K_e]\{u_e\} - \{F_{\text{éq}}\}$ | Exercice 4 |
+| Calculer une poutre continue | une rotation par appui, moment sur appui exact | Exercice 5 |
+| Combiner poutre et barre | blocs additionnés au nœud commun, contrôle par compatibilité | Exercice 7 |
 
 # Ressources et liens
 

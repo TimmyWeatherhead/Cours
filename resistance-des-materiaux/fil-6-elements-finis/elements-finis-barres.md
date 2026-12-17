@@ -421,7 +421,92 @@ print(f"contrôle : u2 = {u2_check:.5f} mm, v2 = {v2_check:.5f} mm")
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La tige de suspension étagée
+## Exercice 1 — Le tirant rond vu comme un ressort
+
+**Difficulté : 1/5**
+
+Un tirant rond de 12 mm de diamètre et de 1 500 mm de long, en acier ($E = 210\,000$ MPa), est fixé en haut. On le modélise par un seul élément de barre, du nœud 1 (en haut) au nœud 2 (en bas). Le nœud 2 porte $F = 4\,905$ N dans l'axe du tirant.
+
+1. Calculer la section $S$ et la raideur $k = E S/\ell$ de l'élément.
+2. Écrire la matrice élémentaire 2 × 2, imposer $u_1 = 0$ et trouver le déplacement $u_2$.
+3. Calculer l'effort normal et la contrainte dans le tirant.
+
+**Solution**
+
+1. **Raideur.** $S = \pi \times 12^2/4 \approx 113{,}1$ mm², $k \approx 15\,834$ N/mm.
+2. **Déplacement.** Il reste la seule équation $k\,u_2 = F$ : $u_2 \approx 0{,}310$ mm.
+3. **Effort.** $N = k\,(u_2 - u_1) = 4\,905$ N en traction, $\sigma = N/S \approx 43{,}4$ MPa.
+
+::: demonstration
+
+**Données.** $d = 12$ mm ; $\ell = 1\,500$ mm ; $E = 210\,000$ MPa ; $F = 4\,905$ N ; $u_1 = 0$.
+
+**On cherche.** La raideur $k$, le déplacement $u_2$, l'effort $N$ et la contrainte $\sigma$.
+
+**Raisonnement.** Démonstration directe : on écrit la matrice de l'élément de barre, on supprime la ligne et la colonne du ddl bloqué, puis on revient à l'effort par l'allongement.
+
+:::: calcul Le tirant à un seul élément
+- [3] Section du rond, puis raideur de l'élément :
+
+  $$S = \frac{\pi d^2}{4} = \frac{\pi \times 144}{4} \approx 113{,}1 \text{ mm}^2$$
+
+- [3] La raideur suit, en N/mm puisque $E$ est en MPa et $\ell$ en mm :
+
+  $$k = \frac{E S}{\ell} = \frac{210\,000 \times 113{,}1}{1\,500} \approx 15\,834 \text{ N/mm}$$
+
+- [4] Matrice élémentaire : $k \begin{bmatrix} 1 & -1 \\ -1 & 1 \end{bmatrix} \begin{Bmatrix} u_1 \\ u_2 \end{Bmatrix} = \begin{Bmatrix} R_1 \\ F \end{Bmatrix}$, avec $R_1$ la réaction inconnue du nœud 1.
+- [4] $u_1 = 0$ : on supprime la première ligne et la première colonne, il reste $k\,u_2 = F$.
+- [3] On isole le déplacement :
+
+  $$u_2 = \frac{F}{k} = \frac{4\,905}{15\,834} \approx 0{,}310 \text{ mm}$$
+
+- [4] Effort normal : $N = k\,(u_2 - u_1) = F = 4\,905$ N ; la première ligne donne $R_1 = -k\,u_2 = -4\,905$ N.
+- [1] Résultat :
+
+  $$u_2 \approx 0{,}310 \text{ mm} \qquad \sigma = \frac{N}{S} \approx 43{,}4 \text{ MPa}$$
+
+::::
+
+**Conclusion.** Le tirant se comporte comme un ressort de 15 834 N/mm : il s'allonge de 0,310 mm sous 4 905 N et travaille à 43,4 MPa. C'est la formule $\Delta\ell = F\ell/(ES)$ de la traction simple, écrite sous forme de matrice.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000.0      # MPa
+DIAMETER = 12.0       # mm
+LENGTH = 1500.0       # mm
+LOAD = 4905.0         # N, au nœud 2
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+area = math.pi * DIAMETER ** 2 / 4
+stiffness = YOUNG * area / LENGTH
+# u1 = 0: only the row of node 2 is left, k u2 = F
+u2 = LOAD / stiffness
+normal_force = stiffness * (u2 - 0.0)
+reaction = -stiffness * u2
+print(f"S = {fr(area, 1)} mm², k = {fr(stiffness)} N/mm")
+print(f"u2 = {fr(u2, 3)} mm, N = {fr(normal_force)} N, R1 = {fr(reaction)} N")
+print(f"sigma = {fr(normal_force / area, 1)} MPa")
+```
+
+![Exercice 1 : graphe exact de l'effort F (N) en fonction du déplacement u2 (mm) du bas du tirant Ø 12 mm de 1 500 mm : droite de pente k = 15 834 N/mm ; point de fonctionnement (0,310 mm ; 4 905 N) ; à gauche, le modèle : élément 1 du nœud 1 fixé en haut au nœud 2 chargé](img/efb-tirant-ressort.svg)
+
+**Sur le graphe.**
+
+- **Modèle.** Un seul élément, nœud 1 bloqué en haut, $F$ au nœud 2.
+- **Droite.** L'effort croît avec le déplacement, de pente $k = 15\,834$ N/mm.
+- **Point.** Sous 4 905 N, le bas du tirant descend de 0,310 mm.
+- **Interprétation.** Un élément de barre n'est qu'un ressort : toute la méthode consiste à assembler des ressorts comme celui-ci.
+
+## Exercice 2 — La tige de suspension étagée
+
+**Difficulté : 2/5**
 
 Le crochet du palan pend sous le bras par une tige verticale en acier S235, fixée en haut. Elle a deux tronçons de 400 mm : en haut, un rond de 20 mm de diamètre ; en bas, un rond de 16 mm. La charge $F = 4\,905$ N est appliquée au bout bas. L'axe $x$ suit la tige, vers le bas.
 
@@ -516,7 +601,7 @@ print(f"sigma1 = {stress_1:.1f} MPa, sigma2 = {stress_2:.1f} MPa")
 print(f"RDM : allongement = {elongation_rdm:.4f} mm")
 ```
 
-![Exercice 1, tige de suspension étagée, à gauche le modèle : tige verticale fixée en haut (nœud 1), tronçon haut Ø 20 mm de 400 mm (élément 1), tronçon bas Ø 16 mm de 400 mm (élément 2), F = 4 905 N vers le bas au nœud 3 ; à droite, graphe exact du déplacement u(x) le long de la tige, x vers le bas : 0 au nœud 1, 0,0297 mm au nœud 2, 0,0762 mm au nœud 3, linéaire dans chaque élément, pente plus forte dans le tronçon fin](img/efb-ex1-tige.svg)
+![Exercice 2, tige de suspension étagée, à gauche le modèle : tige verticale fixée en haut (nœud 1), tronçon haut Ø 20 mm de 400 mm (élément 1), tronçon bas Ø 16 mm de 400 mm (élément 2), F = 4 905 N vers le bas au nœud 3 ; à droite, graphe exact du déplacement u(x) le long de la tige, x vers le bas : 0 au nœud 1, 0,0297 mm au nœud 2, 0,0762 mm au nœud 3, linéaire dans chaque élément, pente plus forte dans le tronçon fin](img/efb-ex1-tige.svg)
 
 **Sur le graphe.**
 
@@ -525,7 +610,9 @@ print(f"RDM : allongement = {elongation_rdm:.4f} mm")
 - **Pente.** Elle vaut la déformation $\varepsilon = N/(E S)$ : plus forte dans le tronçon de 16 mm, plus fin.
 - **Interprétation.** Le déplacement aux nœuds est exact : la RDM donne la même droite brisée.
 
-## Exercice 2 — Un nœud tenu par trois tiges (treillis hyperstatique)
+## Exercice 3 — Un nœud tenu par trois tiges (treillis hyperstatique)
+
+**Difficulté : 3/5**
 
 Une poulie de renvoi est accrochée à un nœud 4, tenu au plafond de l'atelier par trois tiges rondes de 16 mm en acier S235.
 
@@ -612,7 +699,7 @@ print(f"N2 = {n_mid:.0f} N, N1 = N3 = {n_side:.0f} N")
 print(f"compatibilité : N2 = {n_mid_compat:.0f} N, écart = {gap:.2f} %")
 ```
 
-![Exercice 2, nœud tenu par trois tiges Ø 16 mm, à l'échelle : nœuds 1, 2, 3 articulés au plafond, à 1 m l'un de l'autre, nœud 4 à 1 m sous le nœud 2 ; élément 2 vertical, éléments 1 et 3 inclinés à 45° ; F = 4 905 N vers le bas au nœud 4 ; tiges tendues (bleu) : N1 = N3 = +1 437 N, N2 = +2 873 N ; position déplacée du nœud 4 (tirets, × 1000) : v4 = −0,0681 mm, u4 = 0 par symétrie](img/efb-ex2-trois-barres.svg)
+![Exercice 3, nœud tenu par trois tiges Ø 16 mm, à l'échelle : nœuds 1, 2, 3 articulés au plafond, à 1 m l'un de l'autre, nœud 4 à 1 m sous le nœud 2 ; élément 2 vertical, éléments 1 et 3 inclinés à 45° ; F = 4 905 N vers le bas au nœud 4 ; tiges tendues (bleu) : N1 = N3 = +1 437 N, N2 = +2 873 N ; position déplacée du nœud 4 (tirets, × 1000) : v4 = −0,0681 mm, u4 = 0 par symétrie](img/efb-ex2-trois-barres.svg)
 
 **Sur le graphe.**
 
@@ -621,13 +708,198 @@ print(f"compatibilité : N2 = {n_mid_compat:.0f} N, écart = {gap:.2f} %")
 - **Flèche orange.** La charge, en vrai sens.
 - **Interprétation.** Les efforts se partagent selon les raideurs ; les éléments finis le font sans équation de compatibilité à écrire.
 
-## Exercice 3 — Le bras en treillis recalculé (exercice pivot : bras de potence en treillis)
+## Exercice 4 — La barre tenue entre deux murs
+
+**Difficulté : 3/5**
+
+Une entretoise ronde de 20 mm de diamètre, en acier ($E = 210\,000$ MPa), est soudée entre deux murs rigides distants de 1 000 mm. Un support y est fixé à 300 mm du mur de gauche et pousse dans l'axe, vers la droite, avec $F = 10\,000$ N.
+
+On maille l'entretoise avec 3 nœuds : nœud 1 au mur de gauche, nœud 2 au support, nœud 3 au mur de droite.
+
+1. Calculer les raideurs $k_1$ et $k_2$ des deux éléments, puis assembler la matrice 3 × 3.
+2. Imposer $u_1 = u_3 = 0$ et calculer $u_2$.
+3. Calculer les efforts dans les deux tronçons et les réactions des murs.
+
+**Solution**
+
+1. **Raideurs.** $S \approx 314{,}2$ mm², $k_1 \approx 219\,911$ N/mm, $k_2 \approx 94\,248$ N/mm ; la matrice assemblée porte $k_1 + k_2$ au milieu de la diagonale.
+2. **Déplacement.** $(k_1 + k_2)\,u_2 = F$ : $u_2 \approx 0{,}0318$ mm.
+3. **Efforts.** $N_1 = +7\,000$ N (traction), $N_2 = -3\,000$ N (compression) ; $R_1 = -7\,000$ N et $R_3 = -3\,000$ N.
+
+::: demonstration
+
+**Données.** $d = 20$ mm ; $\ell_1 = 300$ mm ; $\ell_2 = 700$ mm ; $E = 210\,000$ MPa ; $F = 10\,000$ N au nœud 2 ; $u_1 = u_3 = 0$.
+
+**On cherche.** Le déplacement $u_2$, les efforts $N_1$, $N_2$ et les réactions $R_1$, $R_3$.
+
+**Raisonnement.** Démonstration directe : on assemble deux matrices élémentaires, on supprime les ddl bloqués, on résout, puis on revient aux efforts et aux réactions par les lignes supprimées.
+
+:::: calcul L'entretoise entre deux murs
+- [4] Raideurs : $S = \pi \times 20^2/4 \approx 314{,}2$ mm², $k_1 = E S/300 \approx 219\,911$ N/mm et $k_2 = E S/700 \approx 94\,248$ N/mm.
+- [3] Le nœud 2 appartient aux deux éléments : son terme diagonal reçoit les deux raideurs.
+
+  $$\begin{bmatrix} k_1 & -k_1 & 0 \\ -k_1 & k_1 + k_2 & -k_2 \\ 0 & -k_2 & k_2 \end{bmatrix} \begin{Bmatrix} u_1 \\ u_2 \\ u_3 \end{Bmatrix} = \begin{Bmatrix} R_1 \\ F \\ R_3 \end{Bmatrix}$$
+
+- [4] $u_1 = u_3 = 0$ : on garde la seule ligne 2, $(k_1 + k_2)\,u_2 = F$.
+- [3] On isole le déplacement :
+
+  $$u_2 = \frac{F}{k_1 + k_2} = \frac{10\,000}{314\,159} \approx 0{,}0318 \text{ mm}$$
+
+- [4] Efforts : $N_1 = k_1\,(u_2 - u_1) \approx 7\,000$ N et $N_2 = k_2\,(u_3 - u_2) \approx -3\,000$ N.
+- [4] Réactions par les lignes 1 et 3 : $R_1 = -k_1\,u_2 \approx -7\,000$ N et $R_3 = -k_2\,u_2 \approx -3\,000$ N ; leur somme équilibre bien $F$.
+- [1] Résultat :
+
+  $$N_1 = +7\,000 \text{ N} \qquad N_2 = -3\,000 \text{ N}$$
+
+::::
+
+**Conclusion.** Le mur le plus proche reprend 70 % de la charge : le tronçon court de 300 mm, plus raide, tire avec 7 000 N, et le tronçon long pousse avec 3 000 N. Le partage suit les raideurs, $N_1/N_2 = \ell_2/\ell_1$, sans aucune équation de compatibilité écrite à part.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000.0       # MPa
+DIAMETER = 20.0        # mm
+LEFT_LENGTH = 300.0    # mm, élément 1
+RIGHT_LENGTH = 700.0   # mm, élément 2
+LOAD = 10000.0         # N, au nœud 2
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+area = math.pi * DIAMETER ** 2 / 4
+k1 = YOUNG * area / LEFT_LENGTH
+k2 = YOUNG * area / RIGHT_LENGTH
+stiffness = [[k1, -k1, 0.0], [-k1, k1 + k2, -k2], [0.0, -k2, k2]]
+# u1 = u3 = 0: keep row and column 2 only
+u2 = LOAD / stiffness[1][1]
+displacements = [0.0, u2, 0.0]
+n1 = k1 * (displacements[1] - displacements[0])
+n2 = k2 * (displacements[2] - displacements[1])
+r1 = sum(stiffness[0][j] * displacements[j] for j in range(3))
+r3 = sum(stiffness[2][j] * displacements[j] for j in range(3))
+print(f"k1 = {fr(k1)} N/mm, k2 = {fr(k2)} N/mm, u2 = {fr(u2, 4)} mm")
+print(f"N1 = {fr(n1)} N, N2 = {fr(n2)} N")
+print(f"R1 = {fr(r1)} N, R3 = {fr(r3)} N, somme + F = {fr(r1 + r3 + LOAD)} N")
+```
+
+![Exercice 4 : en haut, l'entretoise Ø 20 mm de 1 000 mm soudée entre deux murs, nœud 1 au mur de gauche, nœud 2 à 300 mm portant F = 10 000 N vers la droite, nœud 3 au mur de droite ; en dessous, graphe exact du déplacement u(x) (mm) le long de l'entretoise : 0 en x = 0, 0,0318 mm en x = 300 mm, 0 en x = 1 000 mm, linéaire dans chaque élément ; tronçon 1 tendu N1 = +7 000 N, tronçon 2 comprimé N2 = −3 000 N](img/efb-entretoise.svg)
+
+**Sur le graphe.**
+
+- **Montée.** De 0 à 300 mm, le tronçon 1 s'allonge de 0,0318 mm : il est tendu, $N_1 = +7\,000$ N.
+- **Descente.** De 300 à 1 000 mm, le tronçon 2 se raccourcit d'autant : il est comprimé, $N_2 = -3\,000$ N.
+- **Pentes.** La pente de $u(x)$ est la déformation $N/(E S)$ : plus forte à gauche, là où l'effort est plus grand.
+- **Interprétation.** Une structure hyperstatique se calcule comme une isostatique : on bloque deux ddl au lieu d'un, et le partage des efforts sort de la résolution.
+
+## Exercice 5 — La suspente en V dissymétrique
+
+**Difficulté : 4/5**
+
+Un moteur de 500 kg, soit $P = 4\,905$ N, pend à un nœud 2 tenu par deux barres en tube carré 40 × 40 × 2,6 ($S = 382$ mm², $E = 210\,000$ MPa), articulées au plafond.
+
+En mm : nœud 1 (0 ; 0), nœud 3 (1 400 ; 0), nœud 2 (800 ; −600). L'élément 1 va du nœud 1 au nœud 2, l'élément 2 du nœud 3 au nœud 2.
+
+1. Calculer, pour chaque élément, la longueur, les cosinus directeurs $c$ et $s$ et la raideur $k = E S/\ell$.
+2. Assembler la matrice réduite aux ddl $u_2$, $v_2$ et résoudre par les formules de Cramer.
+3. Calculer les efforts normaux, puis les comparer à la méthode des nœuds.
+
+**Solution**
+
+1. **Éléments.** Élément 1 : $\ell_1 = 1\,000$ mm, $c = 0{,}8$, $s = -0{,}6$, $k_1 = 80\,220$ N/mm. Élément 2 : $\ell_2 \approx 848{,}5$ mm, $c = s \approx -0{,}7071$, $k_2 \approx 94\,540$ N/mm.
+2. **Déplacements.** $K_{11} \approx 98\,611$, $K_{12} \approx 8\,764$, $K_{22} \approx 76\,149$ N/mm ; $u_2 \approx +0{,}0058$ mm et $v_2 \approx -0{,}0651$ mm.
+3. **Efforts.** $N_1 \approx +3\,504$ N et $N_2 \approx +3\,964$ N, deux barres tendues ; la méthode des nœuds donne $N_1 = P/1{,}4 \approx 3\,504$ N, la même valeur.
+
+::: demonstration
+
+**Données.** Nœuds 1 (0 ; 0), 2 (800 ; −600), 3 (1 400 ; 0) en mm ; $S = 382$ mm² ; $E = 210\,000$ MPa ; $P = 4\,905$ N vers le bas au nœud 2 ; nœuds 1 et 3 bloqués.
+
+**On cherche.** Les déplacements $u_2$, $v_2$ et les efforts $N_1$, $N_2$.
+
+**Raisonnement.** Démonstration directe : on passe chaque matrice en repère global par $c$ et $s$, on assemble le bloc du nœud 2, on résout le système 2 × 2, puis on contrôle par l'équilibre du nœud.
+
+:::: calcul La suspente en V
+- [4] Élément 1 : $\ell_1 = \sqrt{800^2 + 600^2} = 1\,000$ mm, $c = 0{,}8$, $s = -0{,}6$, $k_1 = 80\,220\,000/1\,000 = 80\,220$ N/mm.
+- [4] Élément 2 : $\ell_2 = \sqrt{600^2 + 600^2} \approx 848{,}5$ mm, $c = s \approx -0{,}7071$, $k_2 \approx 94\,540$ N/mm.
+- [3] Le bloc du nœud 2 reçoit les termes $c^2 k$, $c s\,k$ et $s^2 k$ des deux éléments :
+
+  $$K_{11} = 0{,}64\,k_1 + 0{,}5\,k_2 \approx 98\,611 \qquad K_{12} = -0{,}48\,k_1 + 0{,}5\,k_2 \approx 8\,764 \qquad K_{22} = 0{,}36\,k_1 + 0{,}5\,k_2 \approx 76\,149$$
+
+- [4] Déterminant : $\Delta = K_{11} K_{22} - K_{12}^2 \approx 7{,}432 \times 10^{9}$, non nul car les barres ne sont pas alignées.
+- [3] Formules de Cramer, avec le second membre $(0\,;\,-P)$ :
+
+  $$u_2 = \frac{K_{12}\,P}{\Delta} \approx 0{,}0058 \text{ mm} \qquad v_2 = -\frac{K_{11}\,P}{\Delta} \approx -0{,}0651 \text{ mm}$$
+
+- [4] Efforts par l'allongement projeté : $N_1 = k_1\,(c\,u_2 + s\,v_2) \approx 3\,504$ N et $N_2 = k_2\,(c\,u_2 + s\,v_2) \approx 3\,964$ N.
+- [4] Contrôle par la méthode des nœuds : horizontalement, $0{,}8\,N_1 = 0{,}7071\,N_2$ ; verticalement, $0{,}6\,N_1 + 0{,}7071\,N_2 = P$, d'où $1{,}4\,N_1 = P$.
+- [1] Résultat :
+
+  $$N_1 = \frac{P}{1{,}4} \approx 3\,504 \text{ N} \qquad N_2 \approx 3\,964 \text{ N}$$
+
+::::
+
+**Conclusion.** Le nœud descend de 0,0651 mm et part de 0,0058 mm vers la droite. La barre la plus raide et la plus verticale, l'élément 2, porte le plus : 3 964 N contre 3 504 N. Les éléments finis retrouvent l'équilibre du nœud au newton près, comme attendu pour un treillis isostatique chargé aux nœuds.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000.0                   # MPa
+AREA = 382.0                       # mm², tube 40 x 40 x 2,6
+LOAD = 4905.0                      # N, vers le bas au nœud 2
+NODES = {1: (0.0, 0.0), 2: (800.0, -600.0), 3: (1400.0, 0.0)}
+ELEMENTS = [(1, 2), (3, 2)]        # du nœud i au nœud j
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+k11 = k12 = k22 = 0.0
+geometry = []
+for i, j in ELEMENTS:
+    dx = NODES[j][0] - NODES[i][0]
+    dy = NODES[j][1] - NODES[i][1]
+    length = math.hypot(dx, dy)
+    c, s = dx / length, dy / length
+    k = YOUNG * AREA / length
+    geometry.append((c, s, k))
+    k11 += c * c * k
+    k12 += c * s * k
+    k22 += s * s * k
+det = k11 * k22 - k12 ** 2
+u2 = k12 * LOAD / det
+v2 = -k11 * LOAD / det
+forces = [k * (c * u2 + s * v2) for c, s, k in geometry]
+print(f"K11 = {fr(k11)}, K12 = {fr(k12)}, K22 = {fr(k22)} N/mm")
+print(f"u2 = {fr(u2, 4)} mm, v2 = {fr(v2, 4)} mm")
+print(f"N1 = {fr(forces[0])} N, N2 = {fr(forces[1])} N")
+print(f"méthode des nœuds : N1 = P / 1,4 = {fr(LOAD / 1.4)} N")
+```
+
+![Exercice 5 : la suspente en V à l'échelle : nœuds 1 (0 ; 0) et 3 (1 400 ; 0) articulés au plafond, nœud 2 (800 ; −600) portant P = 4 905 N vers le bas ; élément 1 de 1 000 mm (c = 0,8, s = −0,6), élément 2 de 848,5 mm (c = s = −0,7071) ; deux barres tendues en bleu, N1 = 3 504 N et N2 = 3 964 N ; position déplacée du nœud 2 en tirets, déplacements × 1 000 : u2 = +0,0058 mm, v2 = −0,0651 mm](img/efb-suspente-v.svg)
+
+**Sur le graphe.**
+
+- **Barres bleues.** Les deux barres sont tendues : 3 504 N à gauche, 3 964 N à droite.
+- **Tirets.** Le nœud déplacé, à l'échelle × 1 000 : il descend surtout, et glisse un peu vers la droite.
+- **Angles.** L'élément 2, à 45°, est plus proche de la verticale que l'élément 1, à 36,9° de l'horizontale : il porte davantage.
+- **Interprétation.** Le petit $u_2$ positif vient du couplage $K_{12}$ : une charge verticale déplace aussi le nœud de côté dès que la suspente n'est pas symétrique.
+
+## Exercice 6 — Le bras en treillis recalculé
+
+**Difficulté : 4/5**
 
 On reprend le bras en treillis du cours sur les [treillis plans](../fil-4-stabilite-energie/treillis-plans.md) : 2 m de long, 0,5 m de haut, 4 panneaux carrés, nœuds $H_0$ à $H_4$ en haut et $B_0$ à $B_4$ en bas, $H_0$ et $B_0$ articulés sur le poteau, palan de 500 kg en $B_4$, $F = 4\,905$ N.
 
 Toutes les barres sont en tube carré 40 × 40 × 2,6 en acier S235, le tube retenu au cours sur les treillis. Les tables de profils creux EN 10210-2 d'AmesWeb donnent $S = 3{,}82$ cm², $I = 8{,}80$ cm⁴, $i = 1{,}52$ cm et 3,00 kg/m ; la fiche de BeamDimensions donne les mêmes $S$ et $I$.
 
-![Exercice pivot, maillage du bras en treillis à l'échelle : 10 nœuds numérotés dans des cercles, H0 à H4 = nœuds 1, 3, 5, 7, 9 en haut, B0 à B4 = nœuds 2, 4, 6, 8, 10 en bas ; 16 éléments de barre numérotés dans des carrés : membrure haute 1 à 4, membrure basse 5 à 8, montants 9 à 12, diagonales 13 à 16 ; nœuds 1 et 2 articulés sur le poteau ; F = 4 905 N vers le bas au nœud 10 (ddl v10) ; toutes les barres en tube carré EN 10210 40 × 40 × 2,6, S = 382 mm²](img/efb-ex3-maillage.svg)
+![Exercice 6, maillage du bras en treillis à l'échelle : 10 nœuds numérotés dans des cercles, H0 à H4 = nœuds 1, 3, 5, 7, 9 en haut, B0 à B4 = nœuds 2, 4, 6, 8, 10 en bas ; 16 éléments de barre numérotés dans des carrés : membrure haute 1 à 4, membrure basse 5 à 8, montants 9 à 12, diagonales 13 à 16 ; nœuds 1 et 2 articulés sur le poteau ; F = 4 905 N vers le bas au nœud 10 (ddl v10) ; toutes les barres en tube carré EN 10210 40 × 40 × 2,6, S = 382 mm²](img/efb-ex3-maillage.svg)
 
 1. Discrétiser : nombre de nœuds, d'éléments, de ddl ; ddl bloqués.
 2. Donner les trois matrices élémentaires globales (membrure, montant, diagonale).
@@ -831,7 +1103,7 @@ print(f"Castigliano : {castigliano:.3f} mm, écart = {gap:.2f} %")
 print(f"IPE 180 / treillis = {IPE_DEFLECTION / -tip_v:.2f}")
 ```
 
-![Exercice pivot, résultats exacts du calcul par éléments finis : 1. bras initial en tirets gris et bras déformé en couleur, déplacements multipliés par 100 ; barres tendues en bleu, comprimées en rouge, à effort nul en gris ; le nœud 10 (B4) descend de 1,783 mm et part de 0,306 mm vers le poteau. 2. Flèche du bout du bras : 1,783 mm par éléments finis, 1,783 mm par Castigliano (écart 0 %), contre 4,73 mm pour le bras plein IPE 180 du fil 2](img/efb-ex3-deformee.svg)
+![Exercice 6, résultats exacts du calcul par éléments finis : 1. bras initial en tirets gris et bras déformé en couleur, déplacements multipliés par 100 ; barres tendues en bleu, comprimées en rouge, à effort nul en gris ; le nœud 10 (B4) descend de 1,783 mm et part de 0,306 mm vers le poteau. 2. Flèche du bout du bras : 1,783 mm par éléments finis, 1,783 mm par Castigliano (écart 0 %), contre 4,73 mm pour le bras plein IPE 180 du fil 2](img/efb-ex3-deformee.svg)
 
 **Sur le graphe.**
 
@@ -842,6 +1114,138 @@ print(f"IPE 180 / treillis = {IPE_DEFLECTION / -tip_v:.2f}")
 - **Interprétation.** Les membrures, écartées de 500 mm, portent la flexion avec un grand bras de levier : le treillis est raide pour sa masse.
 
 **Décision : le bras en treillis de tubes 40 × 40 × 2,6 descend de 1,78 mm sous 500 kg, moins que les 8 mm admis au fil 2 ; le modèle à 16 éléments de barre est exact et servira de référence pour le modèle en poutres.**
+
+## Exercice 7 — Le nœud aux trois tiges près du four (exercice pivot : charge, dilatation et flambement)
+
+**Difficulté : 5/5**
+
+On reprend le nœud 4 de l'exercice 3 : nœuds 1 (0 ; 0), 2 (1 000 ; 0) et 3 (2 000 ; 0) articulés au plafond, nœud 4 (1 000 ; −1 000) en mm, trois tiges rondes de 16 mm en acier S235 ($E = 210\,000$ MPa, $\alpha = 12 \times 10^{-6}$ K⁻¹), $F = 4\,905$ N vers le bas au nœud 4.
+
+Un four est installé sous la tige verticale (élément 2, du nœud 2 au nœud 4) : elle s'échauffe de $\Delta T = 30$ K, les deux tiges inclinées restent froides.
+
+1. Calculer la force nodale équivalente à la dilatation de l'élément 2, puis le déplacement $v_4$ sous la charge et la dilatation réunies.
+2. Calculer les efforts dans les trois tiges. Que devient la tige du milieu ?
+3. Vérifier la tige du milieu au flambement par Euler. Jusqu'à quel échauffement le nœud reste-t-il sûr ?
+
+![Exercice 7 : le nœud aux trois tiges à l'échelle : nœuds 1, 2, 3 articulés au plafond, à 1 000 mm l'un de l'autre ; nœud 4 à 1 000 mm sous le nœud 2, portant F = 4 905 N vers le bas ; tiges Ø 16 mm, éléments 1 et 3 inclinés à 45° (froids, bleus), élément 2 vertical chauffé de 30 K par un four (rouge)](img/efb-four-montage.svg)
+
+**Rappel.** [Dilatation thermique](../../physique/fil-6-thermique/dilatation-thermique.md) : une tige libre de longueur $\ell$ qui s'échauffe de $\Delta T$ s'allonge de $\alpha\,\ell\,\Delta T$ sans contrainte ; seule la part de l'allongement qui n'est pas thermique crée un effort, $N = (E S/\ell)\,(\Delta\ell - \alpha\,\ell\,\Delta T)$.
+
+**Rappel.** [Flambement](../fil-4-stabilite-energie/flambement.md) : une barre articulée à ses deux bouts, comprimée, flambe sous la charge critique d'Euler $P_{cr} = \pi^2 E I/L_f^2$, avec $L_f = \ell$, valable si son élancement dépasse $\lambda_{\lim} \approx 93{,}9$ pour le S235.
+
+**Solution**
+
+1. **Déplacement.** $F_{th} = E S\,\alpha\,\Delta T \approx 15\,200$ N, vers le bas au nœud 4 ; $K = k_2 + 2 \times 0{,}5\,k_1 \approx 72\,079$ N/mm, d'où $v_4 \approx -0{,}2789$ mm.
+2. **Efforts.** $N_1 = N_3 \approx +5\,889$ N ; $N_2 \approx -3\,423$ N : la tige du milieu, gênée dans sa dilatation, est maintenant comprimée.
+3. **Flambement.** $I \approx 3\,217$ mm⁴, $\lambda = 250$, $P_{cr} \approx 6\,668$ N : marge 1,95 à 30 K. La tige flambe dès $\Delta T \approx 45{,}5$ K.
+
+**Décision : à 30 K le nœud tient, mais la tige du milieu, comprimée à 3 423 N, n'a qu'une marge de 1,95 au flambement. Au-delà de 45 K elle flambe : on pose un écran thermique entre le four et la tige, ou un rond de 20 mm.**
+
+::: demonstration
+
+**Données.** $d = 16$ mm ; $\ell_2 = 1\,000$ mm ; $\ell_1 = \ell_3 \approx 1\,414{,}2$ mm ; $E = 210\,000$ MPa ; $\alpha = 12 \times 10^{-6}$ K⁻¹ ; $\Delta T = 30$ K sur l'élément 2 ; $F = 4\,905$ N ; $u_4 = 0$ par symétrie.
+
+**On cherche.** Le déplacement $v_4$, les efforts $N_1$, $N_2$, $N_3$, la charge critique de la tige du milieu et l'échauffement limite.
+
+**Raisonnement.** Démonstration directe : la dilatation devient une force nodale équivalente, on résout le système réduit, on retire la part thermique de l'allongement pour trouver les efforts, puis on compare la compression à la charge d'Euler.
+
+:::: calcul La tige chauffée du nœud 4
+- [4] Raideurs : $S \approx 201{,}1$ mm², $k_2 = E S/1\,000 \approx 42\,223$ N/mm et $k_1 = k_3 = E S/1\,414{,}2 \approx 29\,856$ N/mm.
+- [3] La dilatation empêchée équivaut à une force $E S\,\alpha\,\Delta T$ appliquée aux nœuds de l'élément, dans le sens de son allongement libre :
+
+  $$F_{th} = E S\,\alpha\,\Delta T = 210\,000 \times 201{,}1 \times 12 \times 10^{-6} \times 30 \approx 15\,200 \text{ N}$$
+
+- [4] L'élément 2 va du nœud 2 au nœud 4 ($c = 0$, $s = -1$) : au nœud 4, $F_{th}$ pousse vers le bas, comme $F$.
+- [3] Ligne de $v_4$ : la tige verticale apporte $k_2$, chaque tige à 45° apporte $s^2 k_1 = 0{,}5\,k_1$.
+
+  $$v_4 = -\frac{F + F_{th}}{k_2 + k_1} = -\frac{4\,905 + 15\,200}{72\,079} \approx -0{,}2789 \text{ mm}$$
+
+- [4] Tige du milieu : $\Delta\ell_2 = 0{,}2789$ mm, dont $\alpha\,\ell_2\,\Delta T = 0{,}360$ mm de dilatation libre ; $N_2 = 42\,223 \times (0{,}2789 - 0{,}360) \approx -3\,423$ N.
+- [4] Tiges inclinées : $\Delta\ell_1 = 0{,}7071 \times 0{,}2789 \approx 0{,}1972$ mm, $N_1 = N_3 \approx 5\,889$ N ; contrôle : $2 \times 0{,}7071 \times 5\,889 - 3\,423 \approx 4\,905$ N.
+- [3] Euler pour la tige du milieu, articulée aux deux bouts, avec $I = \pi d^4/64 \approx 3\,217$ mm⁴ :
+
+  $$P_{cr} = \frac{\pi^2 E I}{\ell_2^2} = \frac{9{,}870 \times 210\,000 \times 3\,217}{1\,000^2} \approx 6\,668 \text{ N}$$
+
+- [4] Élancement : $i = d/4 = 4$ mm, $\lambda = 1\,000/4 = 250 > 93{,}9$ : Euler s'applique. Marge : $6\,668/3\,423 \approx 1{,}95$.
+- [4] L'effort de la tige du milieu baisse de $k_2 k_1/(k_2 + k_1) \times \alpha\,\ell_2 \approx 209{,}9$ N par kelvin, à partir de 2 873 N.
+- [1] Résultat, échauffement qui amène $N_2$ à $-P_{cr}$ :
+
+  $$\Delta T_{\lim} = \frac{2\,873 + 6\,668}{209{,}9} \approx 45{,}5 \text{ K}$$
+
+::::
+
+**Conclusion.** Chauffée de 30 K, la tige du milieu ne porte plus la charge : les tiges inclinées la reprennent (5 889 N chacune) et la retiennent, si bien qu'elle est comprimée à 3 423 N. Le nœud tient tant que l'échauffement reste sous 45,5 K.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000.0          # MPa
+EXPANSION = 12e-6         # 1/K, acier
+DIAMETER = 16.0           # mm
+LOAD = 4905.0             # N, vers le bas au nœud 4
+HEATING = 30.0            # K, sur l'élément 2 seulement
+SLENDERNESS_LIMIT = 93.9  # S235, limite d'Euler
+NODES = {1: (0.0, 0.0), 2: (1000.0, 0.0), 3: (2000.0, 0.0), 4: (1000.0, -1000.0)}
+ELEMENTS = [(1, 4, 0.0), (2, 4, HEATING), (3, 4, 0.0)]   # i, j, échauffement
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+area = math.pi * DIAMETER ** 2 / 4
+inertia = math.pi * DIAMETER ** 4 / 64
+
+
+def element(i, j):
+    dx = NODES[j][0] - NODES[i][0]
+    dy = NODES[j][1] - NODES[i][1]
+    length = math.hypot(dx, dy)
+    return dx / length, dy / length, length
+
+
+def solve(heating_of_middle):
+    """Only v4 is free (u4 = 0 by symmetry): one equation K v4 = F_v."""
+    stiffness, force = 0.0, -LOAD
+    for i, j, heat in ELEMENTS:
+        heat = heating_of_middle if heat else 0.0
+        c, s, length = element(i, j)
+        k = YOUNG * area / length
+        stiffness += s * s * k
+        force += YOUNG * area * EXPANSION * heat * s   # thermal nodal force at j
+    v4 = force / stiffness
+    forces = []
+    for i, j, heat in ELEMENTS:
+        heat = heating_of_middle if heat else 0.0
+        c, s, length = element(i, j)
+        elongation = s * v4
+        forces.append(YOUNG * area / length * (elongation - EXPANSION * length * heat))
+    return v4, forces
+
+
+v4, (n1, n2, n3) = solve(HEATING)
+middle_length = element(2, 4)[2]
+critical = math.pi ** 2 * YOUNG * inertia / middle_length ** 2
+slenderness = middle_length / (DIAMETER / 4)
+cold_force = solve(0.0)[1][1]
+drop_per_kelvin = (solve(0.0)[1][1] - solve(1.0)[1][1])
+limit = (cold_force + critical) / drop_per_kelvin
+print(f"v4 = {fr(v4, 4)} mm")
+print(f"N1 = N3 = {fr(n1)} N, N2 = {fr(n2)} N (à froid : {fr(cold_force)} N)")
+print(f"P_cr = {fr(critical)} N, élancement = {fr(slenderness)} > {fr(SLENDERNESS_LIMIT, 1)}, marge = {fr(critical / -n2, 2)}")
+print(f"baisse de N2 = {fr(drop_per_kelvin, 1)} N/K, échauffement limite = {fr(limit, 1)} K")
+```
+
+![Exercice 7 : graphes exacts des efforts normaux (N) en fonction de l'échauffement ΔT (K) de la tige du milieu, de 0 à 50 K : tige du milieu (rouge) de +2 873 N à froid, en baisse de 209,9 N/K, nulle vers 13,7 K, −3 423 N à 30 K ; tiges inclinées (bleu) de +1 437 N à froid à +5 889 N à 30 K ; limite de flambement −6 668 N (tirets) atteinte à ΔT = 45,5 K](img/efb-four-efforts.svg)
+
+**Sur le graphe.**
+
+- **Droite rouge.** La tige du milieu perd 209,9 N par kelvin : tendue à froid, elle passe en compression vers 13,7 K.
+- **Droite bleue.** Les tiges inclinées reprennent la charge et montent à 5 889 N à 30 K.
+- **Tirets.** La limite d'Euler, −6 668 N, est atteinte à 45,5 K.
+- **Interprétation.** Une barre hyperstatique chauffée se met en compression même sous une charge qui la tirait : c'est la dilatation, pas la charge, qui la fait flamber.
 
 # Ce qu'il faut retenir
 
@@ -866,11 +1270,15 @@ print(f"IPE 180 / treillis = {IPE_DEFLECTION / -tip_v:.2f}")
 | Passer en repère global | $c$, $s$ de $i$ vers $j$ ; $[k] = [T]^{T}[k'][T]$ | Les formules |
 | Assembler la structure | tableau de localisation, $K_{pq} = \sum_e k^e_{pq}$ | Exemple travaillé |
 | Imposer les appuis | supprimer lignes et colonnes des ddl bloqués | Exemple travaillé |
-| Résoudre | Cramer à la main (2 × 2), Gauss avec pivot partiel en Python | Exercice 3 |
+| Résoudre | Cramer à la main (2 × 2), Gauss avec pivot partiel en Python | Exercice 6 |
 | Trouver les efforts | $N = (E S/\ell)[c\,\Delta u + s\,\Delta v]$, $\sigma = N/S$ | Exemple travaillé |
-| Trouver les réactions | $\{R\} = [K_{AL}]\{U_L\} - \{F_A^{\text{ch}}\}$ | Exercice 3 |
-| Calculer un treillis hyperstatique | même démarche, sans équation de compatibilité | Exercice 2 |
-| Vérifier un déplacement | Castigliano, $\delta = (F/ES)\sum n^2 \ell$ | Exercice 3 |
+| Trouver les réactions | $\{R\} = [K_{AL}]\{U_L\} - \{F_A^{\text{ch}}\}$ | Exercice 6 |
+| Calculer un treillis hyperstatique | même démarche, sans équation de compatibilité | Exercice 3 |
+| Vérifier un déplacement | Castigliano, $\delta = (F/ES)\sum n^2 \ell$ | Exercice 6 |
+| Voir une barre comme un ressort | $k = E S/\ell$, $u_2 = F/k$ | Exercice 1 |
+| Calculer une barre entre deux appuis | bloquer deux ddl, $N_1/N_2 = \ell_2/\ell_1$ | Exercice 4 |
+| Résoudre un nœud à deux barres inclinées | bloc $2 \times 2$ en $c^2 k$, $c s\,k$, $s^2 k$, Cramer | Exercice 5 |
+| Ajouter une dilatation | force nodale $E S\,\alpha\,\Delta T$, $N = k(\Delta\ell - \alpha\,\ell\,\Delta T)$ | Exercice 7 |
 
 # Ressources et liens
 
