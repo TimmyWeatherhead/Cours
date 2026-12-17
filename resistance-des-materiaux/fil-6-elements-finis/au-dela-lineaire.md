@@ -170,7 +170,7 @@ $$f = \frac{M_{pl}}{M_{el}} = \frac{W_{pl}}{W_{el}}$$
 
 **Ce que cela représente.**
 
-- **Données.** IPE 180 : $W_{pl} = 166{,}4$ cm³, $W_{el} = 146{,}3$ cm³ ; rectangle : $W_{pl} = b\,h^2/4$, $W_{el} = b\,h^2/6$ (exercice 1).
+- **Données.** IPE 180 : $W_{pl} = 166{,}4$ cm³, $W_{el} = 146{,}3$ cm³ ; rectangle : $W_{pl} = b\,h^2/4$, $W_{el} = b\,h^2/6$ (exercice 2).
 - **Méthode.** IPE : $f = 166{,}4/146{,}3$ ; rectangle : $f = (b h^2/4)/(b h^2/6) = 6/4$.
 - **Résultat.** $f \approx 1{,}137$ pour l'IPE 180 ; $f = 1{,}5$ pour le rectangle.
 - **Interprétation.** L'IPE met sa matière loin de l'axe : elle travaille déjà beaucoup en élastique, et il reste peu de réserve plastique.
@@ -242,7 +242,7 @@ $$\delta \approx \frac{\delta_0}{1 - P/P_{cr}} \qquad M_A = P\,(a + \delta) \ \t
 
 - **Données.** Poteau : $\delta_0 = F\,a\,H^2/(2\,E\,I) \approx 14{,}11$ mm ; $P = F = 4\,905$ N ; $P_{cr} \approx 857\,833$ N ([flambement](../fil-4-stabilite-energie/flambement.md)).
 - **Méthode.** $P/P_{cr} = 4\,905/857\,833 \approx 0{,}0057$, puis $\delta \approx 14{,}11/(1 - 0{,}0057)$.
-- **Résultat.** $\delta \approx 14{,}19$ mm, soit 0,6 % de plus qu'au premier ordre ; la formule exacte (exercice 2) donne aussi 14,19 mm.
+- **Résultat.** $\delta \approx 14{,}19$ mm, soit 0,6 % de plus qu'au premier ordre ; la formule exacte (exercice 3) donne aussi 14,19 mm.
 - **Interprétation.** Le facteur $1/(1 - P/P_{cr})$ explose quand $P$ approche $P_{cr}$ : le flambement est la limite de l'effet P-Δ.
 
 ![Effet P-Δ sur le poteau de la potence, géométrie à l'échelle, déplacements multipliés par 20 : poteau AB de H = 3 m encastré en A, bras de a = 2 m, F = 4 905 N au bout ; position initiale en tirets ; la tête B se déplace de δ ≈ 14,19 mm vers le bras ; le bras de levier de F au pied passe de a à a + δ, d'où M_A = F (a + δ)](img/nl-pdelta.svg)
@@ -302,7 +302,7 @@ $$u_{i+1} = u_i - \frac{R(u_i)}{K_t(u_i)}$$
 | $F_{pl}$ | charge limite (N) | 19,55 kN au bout du bras |
 | $\delta_0$, $\delta$ | déplacement de tête au premier ordre et avec l'effet P-Δ (mm) | 14,11 et 14,19 mm pour le poteau |
 | $P_{cr}$ | charge critique d'Euler (N) | 857,8 kN pour le poteau |
-| $R(u)$, $K_t$ | résidu et raideur tangente | $k_\theta\,\theta - F(a\cos\theta + H\sin\theta)$, exercice 3 |
+| $R(u)$, $K_t$ | résidu et raideur tangente | $k_\theta\,\theta - F(a\cos\theta + H\sin\theta)$, exercice 6 |
 
 # Le lien dans le fil rouge
 
@@ -386,7 +386,88 @@ $$x \leq 2\,000 \times \left(1 - \frac{146{,}3}{166{,}4}\right) \approx 241{,}6 
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Le facteur de forme calculé à la main
+## Exercice 1 — Tirer une tige au-delà de la limite élastique, puis la relâcher
+
+**Difficulté : 1/5**
+
+Une tige d'essai en acier S235 ($E = 210\,000$ MPa, $R_e = 235$ MPa), longue de $\ell = 1\,000$ mm, suit la loi élastique parfaitement plastique. On la tire jusqu'à un allongement de 3 mm, puis on la relâche complètement.
+
+1. Calculer la déformation à la limite élastique $\varepsilon_e$.
+2. Donner la contrainte pour $\varepsilon = 0{,}5$ ‰, puis pour $\varepsilon = 3$ ‰.
+3. Calculer l'allongement permanent après le relâchement.
+
+**Solution**
+
+1. **Limite élastique.** $\varepsilon_e = R_e/E \approx 1{,}119$ ‰, soit un allongement de 1,119 mm.
+2. **Contraintes.** À 0,5 ‰, on est sur la droite de Hooke : $\sigma = 105$ MPa. À 3 ‰, on est sur le palier : $\sigma = 235$ MPa.
+3. **Relâchement.** La décharge suit une droite de pente $E$ : la tige rend 1,119 ‰ et garde $\varepsilon_p \approx 1{,}881$ ‰, soit 1,88 mm d'allongement permanent.
+
+::: demonstration
+
+**Données.** $E = 210\,000$ MPa ; $R_e = 235$ MPa ; $\ell = 1\,000$ mm ; allongement maximal 3 mm, donc $\varepsilon_{\max} = 3$ ‰.
+
+**On cherche.** $\varepsilon_e$, la contrainte en deux points de la courbe et la déformation permanente.
+
+**Raisonnement.** Démonstration directe : on lit la loi élastique parfaitement plastique sur chacune de ses deux droites, puis on décharge par une droite parallèle à la droite de Hooke.
+
+:::: calcul La tige tirée puis relâchée
+- [4] Limite élastique : $\varepsilon_e = 235/210\,000 \approx 1{,}119 \times 10^{-3}$ ; sur 1 000 mm, la tige s'allonge de 1,119 mm avant de plastifier.
+- [4] À $\varepsilon = 0{,}5$ ‰ $< \varepsilon_e$, la loi de Hooke s'applique : $\sigma = 210\,000 \times 0{,}5 \times 10^{-3} = 105$ MPa.
+- [4] À $\varepsilon = 3$ ‰ $> \varepsilon_e$, on est sur le palier : $\sigma = R_e = 235$ MPa.
+- [3] Au relâchement, la contrainte retombe de 235 MPa à 0 le long d'une droite de pente $E$ ; la déformation rendue est donc élastique :
+
+  $$\Delta\varepsilon = \frac{R_e}{E} = \varepsilon_e \approx 1{,}119 \text{ ‰}$$
+
+- [4] Il reste $\varepsilon_p = 3 - 1{,}119 \approx 1{,}881$ ‰, soit $1{,}881 \times 10^{-3} \times 1\,000 \approx 1{,}88$ mm.
+- [1] Résultat :
+
+  $$\varepsilon_p = \varepsilon_{\max} - \varepsilon_e \approx 1{,}881 \text{ ‰}$$
+
+::::
+
+**Conclusion.** La tige plastifie dès 1,119 ‰ ; tirée à 3 ‰, elle porte 235 MPa et garde 1,88 mm d'allongement permanent une fois relâchée.
+
+:::
+
+```python run
+YOUNG = 210000.0       # MPa
+YIELD = 235.0          # MPa
+LENGTH = 1000.0        # mm
+MAX_ELONGATION = 3.0   # mm
+SMALL_STRAIN = 0.5e-3
+
+
+def fr(value, digits):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def stress(strain):
+    """Elastic perfectly plastic law (MPa)."""
+    return max(-YIELD, min(YIELD, YOUNG * strain))
+
+
+yield_strain = YIELD / YOUNG
+max_strain = MAX_ELONGATION / LENGTH
+permanent = max_strain - stress(max_strain) / YOUNG
+print(f"epsilon_e = {fr(1000 * yield_strain, 3)} pour mille")
+print(f"sigma(0,5 pour mille) = {fr(stress(SMALL_STRAIN), 0)} MPa")
+print(f"sigma(3 pour mille) = {fr(stress(max_strain), 0)} MPa")
+print(f"déformation permanente = {fr(1000 * permanent, 3)} pour mille")
+print(f"allongement permanent = {fr(permanent * LENGTH, 2)} mm")
+```
+
+![Exercice 1, graphe exact de σ en MPa en fonction de ε en ‰ pour le S235 : droite de Hooke jusqu'à ε_e ≈ 1,119 ‰ et 235 MPa ; point à 0,5 ‰ et 105 MPa ; palier jusqu'à 3 ‰ ; décharge en tirets violets parallèle à la droite de Hooke, qui coupe l'axe en ε_p ≈ 1,881 ‰](img/nl-tige-decharge.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** La tige suit Hooke jusqu'à 1,119 ‰ ; le point à 0,5 ‰ porte 105 MPa.
+- **Palier.** De 1,119 à 3 ‰, la contrainte reste à 235 MPa : la tige s'allonge sans effort supplémentaire.
+- **Tirets violets.** La décharge est parallèle à la droite de Hooke et laisse 1,881 ‰.
+- **Interprétation.** Ce qui dépasse $\varepsilon_e$ ne revient pas : c'est l'allongement permanent mesuré après un essai de surcharge.
+
+## Exercice 2 — Le facteur de forme calculé à la main
+
+**Difficulté : 2/5**
 
 On modélise l'IPE 180 sans ses congés de raccordement : hauteur $h = 180$ mm, largeur $b = 91$ mm, âme $t_w = 5{,}3$ mm, semelles $t_f = 8$ mm.
 
@@ -463,7 +544,7 @@ print(f"écarts : Wel {100 * (1 - w_el / W_EL_CATALOGUE):.1f} %, "
       f"Wpl {100 * (1 - w_pl / W_PL_CATALOGUE):.1f} %")
 ```
 
-![Exercice 1, diagramme exact du facteur de forme f = W_pl / W_el : rond plein 16 / (3 π) ≈ 1,698 ; rectangle 1,5 ; IPE 180 sans congés 160,9 / 141,4 ≈ 1,138 ; IPE 180 du catalogue 166,4 / 146,3 ≈ 1,137 ; tirets rouges f = 1, aucune réserve plastique](img/nl-graphe-ex1.svg)
+![Exercice 2, diagramme exact du facteur de forme f = W_pl / W_el : rond plein 16 / (3 π) ≈ 1,698 ; rectangle 1,5 ; IPE 180 sans congés 160,9 / 141,4 ≈ 1,138 ; IPE 180 du catalogue 166,4 / 146,3 ≈ 1,137 ; tirets rouges f = 1, aucune réserve plastique](img/nl-graphe-ex1.svg)
 
 **Sur le graphe.**
 
@@ -471,7 +552,9 @@ print(f"écarts : Wel {100 * (1 - w_el / W_EL_CATALOGUE):.1f} %, "
 - **Barres bleue et orange.** Les deux IPE sont à 1,138 et 1,137 : les congés changent les modules, presque pas leur rapport.
 - **Interprétation.** Plus une section est efficace en élastique, plus sa réserve plastique est faible.
 
-## Exercice 2 — L'effet P-Δ sur le poteau de la potence
+## Exercice 3 — L'effet P-Δ sur le poteau de la potence
+
+**Difficulté : 3/5**
 
 Le poteau de la potence est un tube 150 × 150 × 8 ($S = 4\,480$ mm², $I = 1\,490$ cm⁴, $v = 75$ mm) de $H = 3$ m, encastré en pied A. En tête B, le bras de $a = 2$ m porte $F = 4\,905$ N au bout C. On néglige le raccourcissement du poteau et la flexion du bras.
 
@@ -552,7 +635,7 @@ for name, moment in (("premier ordre", FORCE * ARM),
     print(f"{name} : sigma max = {sigma:.1f} MPa")
 ```
 
-![Exercice 2, graphe exact du déplacement de tête δ du poteau en mm en fonction de la compression P en kN de 0 à 800 kN, moment en tête fixé à M₀ = 9,81 kN·m : premier ordre 14,11 mm (tirets gris) ; pour P = F = 4,9 kN, δ ≈ 14,19 mm (point orange) ; pour P = 428,9 kN, la moitié de P_cr, δ ≈ 28,6 mm ; asymptote en P_cr = 857,8 kN (tirets rouges)](img/nl-graphe-ex2.svg)
+![Exercice 3, graphe exact du déplacement de tête δ du poteau en mm en fonction de la compression P en kN de 0 à 800 kN, moment en tête fixé à M₀ = 9,81 kN·m : premier ordre 14,11 mm (tirets gris) ; pour P = F = 4,9 kN, δ ≈ 14,19 mm (point orange) ; pour P = 428,9 kN, la moitié de P_cr, δ ≈ 28,6 mm ; asymptote en P_cr = 857,8 kN (tirets rouges)](img/nl-graphe-ex2.svg)
 
 **Sur le graphe.**
 
@@ -561,18 +644,190 @@ for name, moment in (("premier ordre", FORCE * ARM),
 - **Tirets rouges.** À $P_{cr} = 857{,}8$ kN, le déplacement tend vers l'infini : c'est le flambement.
 - **Interprétation.** L'effet P-Δ et le flambement sont le même phénomène, vu loin et près de la charge critique.
 
-## Exercice 3 — Newton-Raphson sur un modèle à un degré de liberté (exercice pivot : résoudre un équilibre non linéaire)
+## Exercice 4 — La charge limite d'une lisse encastrée et appuyée
+
+**Difficulté : 3/5**
+
+Une lisse d'atelier en IPE 180 de classe 1, en S235, de portée $L = 4$ m, est encastrée en A sur un poteau et simplement appuyée en B. Une charge $F$ est suspendue au milieu C. On prend les modules du catalogue : $M_{el} = 34{,}38$ kN·m et $M_{pl} = 39{,}10$ kN·m.
+
+En élasticité, le calcul hyperstatique donne $|M_A| = 3\,F\,L/16$ à l'encastrement et $M_C = 5\,F\,L/32$ sous la charge.
+
+1. Calculer la charge $F_{el}$ de première plastification.
+2. Choisir le mécanisme d'effondrement et calculer la charge limite $F_{pl}$ par la méthode cinématique.
+3. Vérifier par l'équilibre que le moment ne dépasse $M_{pl}$ nulle part, puis comparer $F_{pl}/F_{el}$ au facteur de forme.
+
+**Solution**
+
+1. **Première plastification.** Le moment est maximal en A ; $3\,F\,L/16 = M_{el}$ donne $F_{el} = 16\,M_{el}/(3\,L) \approx 45{,}84$ kN.
+2. **Mécanisme.** Il faut deux rotules, en A et en C, car la poutre est hyperstatique de degré 1 : $F_{pl} = 6\,M_{pl}/L \approx 58{,}66$ kN.
+3. **Vérification.** Sous $F_{pl}$, $M_A = -M_{pl}$ et $M_C = +M_{pl}$, et le moment varie linéairement entre les appuis : il ne dépasse $M_{pl}$ nulle part. $F_{pl}/F_{el} \approx 1{,}280$, contre 1,137 pour le facteur de forme : la redistribution des moments ajoute 12,5 %.
+
+::: demonstration
+
+**Données.** $L = 4\,000$ mm ; $M_{el} = 34\,380\,500$ N·mm ; $M_{pl} = 39\,104\,000$ N·mm ; A encastré, B sur appui simple, $F$ au milieu.
+
+**On cherche.** $F_{el}$, $F_{pl}$ et le rapport des deux.
+
+**Raisonnement.** Démonstration directe : on égale le plus grand moment élastique à $M_{el}$, puis on écrit le théorème des travaux virtuels sur le mécanisme à deux rotules, et on le contrôle par l'équilibre.
+
+:::: calcul Charge limite de la lisse
+- [4] Première plastification en A : $3\,F_{el}\,L/16 = M_{el}$, donc $F_{el} = 16 \times 34\,380\,500/(3 \times 4\,000) \approx 45\,841$ N.
+- [4] Sous $F_{el}$, le moment en C vaut $5\,F_{el}\,L/32 \approx 28{,}65$ kN·m, encore sous $M_{el}$ : A plastifie seul.
+- [4] Une rotule en A rend la poutre isostatique, pas mécanisme ; il en faut une seconde, là où le moment est maximal ensuite, sous la charge en C.
+- [3] Mécanisme : A tourne de $\theta$, C descend de $L\,\theta/2$, la rotule C s'ouvre de $2\,\theta$ ; B, articulé, ne dissipe rien. Travail de la charge égal au travail des rotules :
+
+  $$F_{pl}\,\frac{L\,\theta}{2} = M_{pl}\,\theta + M_{pl}\,2\,\theta = 3\,M_{pl}\,\theta$$
+
+- [4] On divise par $L\,\theta/2 > 0$ : $F_{pl} = 6\,M_{pl}/L = 6 \times 39\,104\,000/4\,000 = 58\,656$ N.
+- [3] Contrôle par l'équilibre : sur la poutre isostatique associée, le moment en C vaut $F\,L/4$, diminué de la moitié du moment d'encastrement :
+
+  $$M_C = \frac{F_{pl}\,L}{4} - \frac{M_{pl}}{2} = \frac{3}{2}\,M_{pl} - \frac{1}{2}\,M_{pl} = M_{pl}$$
+
+- [4] Entre A ($-M_{pl}$), C ($+M_{pl}$) et B (0), le moment est affine par morceaux : $|M| \leq M_{pl}$ partout, le mécanisme est le bon.
+- [1] Résultat :
+
+  $$F_{pl} = \frac{6\,M_{pl}}{L} \approx 58{,}66 \text{ kN} \qquad \frac{F_{pl}}{F_{el}} \approx 1{,}280$$
+
+::::
+
+**Conclusion.** La lisse plastifie en A sous 45,84 kN et s'effondre sous 58,66 kN, avec deux rotules en A et en C. La réserve de 28 % vient du facteur de forme (1,137) et de la redistribution du moment de A vers C (1,125).
+
+:::
+
+```python run
+MOMENT_ELASTIC = 34.38e6     # N.mm
+MOMENT_PLASTIC = 39.104e6    # N.mm
+SPAN = 4000.0                # mm
+
+
+def fr(value, digits):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+force_elastic = 16 * MOMENT_ELASTIC / (3 * SPAN)
+force_plastic = 6 * MOMENT_PLASTIC / SPAN
+moment_mid = force_plastic * SPAN / 4 - MOMENT_PLASTIC / 2
+print(f"F_el = {fr(force_elastic / 1000, 2)} kN")
+print(f"M_C sous F_el = {fr(5 * force_elastic * SPAN / 32 / 1e6, 2)} kN.m")
+print(f"F_pl = {fr(force_plastic / 1000, 2)} kN")
+print(f"M_C sous F_pl = {fr(moment_mid / 1e6, 2)} kN.m (M_pl = 39,10)")
+print(f"réserve F_pl / F_el = {fr(force_plastic / force_elastic, 3)}")
+print(f"facteur de forme = {fr(MOMENT_PLASTIC / MOMENT_ELASTIC, 3)}")
+```
+
+![Exercice 4 : 1. la lisse à l'échelle, encastrée en A, appuyée en B, F au milieu C ; mécanisme agrandi, rotules plastiques en A (θ) et en C (2θ), C descend de Lθ/2 ; 2. graphe exact du moment fléchissant en kN·m le long de la lisse : sous F_el = 45,84 kN (tirets orange), −34,38 en A et 28,65 en C ; sous F_pl = 58,66 kN (bleu), −39,10 en A et +39,10 en C ; tirets rouges ±M_pl](img/nl-lisse-mecanisme.svg)
+
+**Sur le graphe.**
+
+- **Tirets orange.** Sous $F_{el}$, A atteint $M_{el}$ alors que C n'est qu'à 28,65 kN·m : il reste de la réserve en travée.
+- **Ligne bleue.** Sous $F_{pl}$, le moment touche $-M_{pl}$ en A et $+M_{pl}$ en C : les deux rotules sont formées.
+- **Mécanisme.** La rotule C tourne deux fois plus que la rotule A, d'où le terme $2\,\theta$.
+- **Interprétation.** Une poutre hyperstatique garde de la réserve après sa première rotule : le calcul élastique ne la voit pas.
+
+## Exercice 5 — Le retour élastique d'un plat cintré
+
+**Difficulté : 4/5**
+
+On cintre un plat en S235 ($E = 210\,000$ MPa, $R_e = 235$ MPa) de section rectangulaire : hauteur $h = 60$ mm dans le plan de flexion, largeur $b = 10$ mm. On le fléchit sous un moment constant $M = 1{,}4\,M_{el}$, puis on relâche.
+
+1. Calculer $M_{el}$, $M_{pl}$ et la courbure $\kappa_{el}$ de début de plastification.
+2. Sous $M$, calculer la demi-hauteur $y_e$ du cœur élastique et la courbure $\kappa$, puis le rayon de cintrage.
+3. Au relâchement, la section décharge élastiquement. Calculer la courbure résiduelle, le rayon final et la contrainte résiduelle sur la fibre extrême et en $y = y_e$.
+
+**Solution**
+
+1. **Seuils.** $M_{el} = b\,h^2\,R_e/6 = 1{,}410$ kN·m, $M_{pl} = 2{,}115$ kN·m ; $\kappa_{el} = 2\,\varepsilon_e/h \approx 3{,}730 \times 10^{-5}$ mm⁻¹, soit un rayon de 26,81 m.
+2. **Sous charge.** $(\kappa_{el}/\kappa)^2 = 3\,(1 - M/M_{pl}) = 0{,}2$, d'où $y_e \approx 13{,}42$ mm et $\kappa \approx 8{,}341 \times 10^{-5}$ mm⁻¹, rayon 11,99 m.
+3. **Après relâchement.** Le plat rend $M/(E\,I) = 1{,}4\,\kappa_{el}$ : il garde $\kappa_r \approx 0{,}836\,\kappa_{el} \approx 3{,}119 \times 10^{-5}$ mm⁻¹, rayon 32,06 m. Contraintes résiduelles : $-94$ MPa sur la fibre extrême tendue, $+87{,}9$ MPa en $y = y_e$.
+
+::: demonstration
+
+**Données.** $b = 10$ mm ; $h = 60$ mm ; $E = 210\,000$ MPa ; $R_e = 235$ MPa ; $M = 1{,}4\,M_{el}$ ; relation moment-courbure du rectangle établie dans les formules.
+
+**On cherche.** Les rayons sous charge et après relâchement, et les contraintes résiduelles.
+
+**Raisonnement.** Démonstration directe : on inverse la relation moment-courbure pour trouver $\kappa$, puis on superpose une décharge élastique de moment $-M$, qui retire $M/(E\,I)$ à la courbure et $M\,y/I$ à la contrainte.
+
+:::: calcul Cintrage et retour élastique
+- [4] Seuils : $M_{el} = 10 \times 60^2 \times 235/6 = 1\,410\,000$ N·mm ; $M_{pl} = 1{,}5\,M_{el} = 2\,115\,000$ N·mm ; $\varepsilon_e \approx 1{,}119 \times 10^{-3}$.
+- [4] $\kappa_{el} = 2 \times 1{,}119 \times 10^{-3}/60 \approx 3{,}730 \times 10^{-5}$ mm⁻¹, rayon $1/\kappa_{el} \approx 26\,809$ mm.
+- [3] On inverse la relation moment-courbure, avec $M/M_{pl} = 1{,}4/1{,}5$ :
+
+  $$\left(\frac{\kappa_{el}}{\kappa}\right)^2 = 3\left(1 - \frac{M}{M_{pl}}\right) = 3 \times \left(1 - \frac{1{,}4}{1{,}5}\right) = 0{,}2$$
+
+- [4] $\kappa_{el}/\kappa = \sqrt{0{,}2} \approx 0{,}4472$ ; $y_e = 30 \times 0{,}4472 \approx 13{,}42$ mm ; $\kappa = \kappa_{el}/0{,}4472 \approx 8{,}341 \times 10^{-5}$ mm⁻¹, rayon 11 989 mm.
+- [3] Décharge élastique : moment $-M$, avec $I = b\,h^3/12 = 180\,000$ mm⁴. La courbure rendue vaut :
+
+  $$\frac{M}{E\,I} = \frac{1{,}4\,M_{el}}{E\,I} = 1{,}4\,\kappa_{el} \approx 5{,}222 \times 10^{-5} \text{ mm}^{-1}$$
+
+- [4] Courbure résiduelle : $\kappa_r = 8{,}341 \times 10^{-5} - 5{,}222 \times 10^{-5} \approx 3{,}119 \times 10^{-5}$ mm⁻¹, soit $0{,}836\,\kappa_{el}$ ; rayon 32 065 mm.
+- [4] Fibre extrême tendue : $\sigma_r = R_e - M\,v/I = 235 - 1{,}4 \times 235 = -94$ MPa.
+- [4] En $y = y_e$ : $\sigma_r = 235 - 1{,}4 \times 235 \times 13{,}42/30 \approx 87{,}9$ MPa ; au centre, $\sigma_r = 0$.
+- [1] Résultat :
+
+  $$\rho \approx 11{,}99 \text{ m sous charge} \qquad \rho_r \approx 32{,}06 \text{ m après relâchement}$$
+
+::::
+
+**Conclusion.** Cintré à 11,99 m sous $1{,}4\,M_{el}$, le plat revient à 32,06 m : il rend 63 % de sa courbure. Il garde des contraintes résiduelles de $-94$ MPa en peau et $+87{,}9$ MPa au bord du cœur élastique, qui s'équilibrent sans moment.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000.0     # MPa
+YIELD = 235.0        # MPa
+WIDTH = 10.0         # mm
+HEIGHT = 60.0        # mm
+LOAD_RATIO = 1.4     # M / M_el
+
+
+def fr(value, digits):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+inertia = WIDTH * HEIGHT ** 3 / 12
+moment_elastic = WIDTH * HEIGHT ** 2 * YIELD / 6
+moment_plastic = 1.5 * moment_elastic
+moment = LOAD_RATIO * moment_elastic
+curvature_elastic = 2 * (YIELD / YOUNG) / HEIGHT
+ratio = math.sqrt(3 * (1 - moment / moment_plastic))     # kappa_el / kappa
+core = HEIGHT / 2 * ratio
+curvature = curvature_elastic / ratio
+residual = curvature - moment / (YOUNG * inertia)
+print(f"M_el = {fr(moment_elastic / 1e6, 3)} kN.m, "
+      f"M_pl = {fr(moment_plastic / 1e6, 3)} kN.m")
+print(f"y_e = {fr(core, 2)} mm, rayon sous charge = {fr(1 / curvature / 1000, 2)} m")
+print(f"courbure résiduelle = {fr(residual / curvature_elastic, 3)} kappa_el, "
+      f"rayon final = {fr(1 / residual / 1000, 2)} m")
+for label, y in (("fibre extrême", HEIGHT / 2), ("y = y_e", core)):
+    print(f"contrainte résiduelle, {label} : {fr(YIELD - moment * y / inertia, 1)} MPa")
+```
+
+![Exercice 5, contraintes exactes dans la hauteur du plat de 60 mm, en MPa, même échelle verticale : 1. sous M = 1,4 M_el, cœur élastique jusqu'à y_e = ±13,42 mm, palier à ±235 MPa au-delà ; 2. décharge élastique, droite de ±329 MPa en peau ; 3. contraintes résiduelles, somme des deux : −94 MPa en peau tendue, +87,9 MPa en y = y_e, 0 au centre, rayon passé de 11,99 m à 32,06 m](img/nl-plat-cintre.svg)
+
+**Sur le graphe.**
+
+- **Diagramme 1.** Sous charge, la contrainte est linéaire dans le cœur de ±13,42 mm, puis plafonne à 235 MPa.
+- **Diagramme 2.** Le relâchement retire une droite qui atteint $1{,}4 \times 235 = 329$ MPa en peau.
+- **Diagramme 3.** La différence laisse $-94$ MPa en peau et $+87{,}9$ MPa au bord du cœur : la peau tendue finit comprimée.
+- **Interprétation.** Pour obtenir un rayon donné, la plieuse doit cintrer plus fort que la cote visée, puis compter sur le retour élastique.
+
+## Exercice 6 — Newton-Raphson sur un modèle à un degré de liberté
+
+**Difficulté : 4/5**
 
 On remplace le poteau souple par un modèle à **un degré de liberté** : poteau AB et bras BC rigides, soudés en B, articulés au pied A sur un ressort de rotation de raideur $k_\theta$. L'inconnue est la rotation $\theta$ de l'ensemble, en sens horaire.
 
-![Exercice pivot, montage du modèle à un degré de liberté, à l'échelle : poteau rigide de H = 3 m et bras rigide de a = 2 m soudés en B, articulés en A sur un ressort de rotation k_θ = 2 E I / H ≈ 2,086 × 10⁹ N·mm/rad ; F = 4 905 N au bout C ; l'ensemble tourne de θ en sens horaire (agrandi ici à 6°)](img/nl-montage-ex3.svg)
+![Exercice 6, montage du modèle à un degré de liberté, à l'échelle : poteau rigide de H = 3 m et bras rigide de a = 2 m soudés en B, articulés en A sur un ressort de rotation k_θ = 2 E I / H ≈ 2,086 × 10⁹ N·mm/rad ; F = 4 905 N au bout C ; l'ensemble tourne de θ en sens horaire (agrandi ici à 6°)](img/nl-montage-ex3.svg)
 
 On choisit $k_\theta = 2\,E\,I/H$, avec $E\,I = 3{,}129 \times 10^{12}$ N·mm², pour que le modèle ait le même déplacement de tête au premier ordre que le vrai poteau, 14,11 mm.
 
 1. Écrire l'équilibre en grande rotation, le résidu $R(\theta)$ et la raideur tangente $K_t(\theta)$.
 2. Donner la solution linéaire (petits déplacements, sans effet P-Δ).
 3. Faire deux itérations de Newton-Raphson depuis $\theta_0 = 0$ ; donner les résidus et le déplacement de tête $H\sin\theta$.
-4. Comparer à l'exercice 2 et à la charge critique du flambement.
+4. Comparer à l'exercice 3 et à la charge critique du flambement.
 
 **Solution**
 
@@ -690,7 +945,7 @@ print(f"tête : {HEIGHT * math.sin(theta):.2f} mm")
 print(f"charge critique du modèle = {SPRING / HEIGHT / 1000:.1f} kN")
 ```
 
-![Exercice pivot, convergence de Newton-Raphson, diagramme exact en échelle logarithmique de |R| en N·mm : itération 0, 9,81 × 10⁶ N·mm ; itération 1, 110,3 N·mm ; itération 2, moins de 10⁻⁶ N·mm (arrondi de la machine) ; points violets : l'exemple des formules, de 0,1 à 7,1 × 10⁻⁷ en trois itérations](img/nl-graphe-ex3.svg)
+![Exercice 6, convergence de Newton-Raphson, diagramme exact en échelle logarithmique de |R| en N·mm : itération 0, 9,81 × 10⁶ N·mm ; itération 1, 110,3 N·mm ; itération 2, moins de 10⁻⁶ N·mm (arrondi de la machine) ; points violets : l'exemple des formules, de 0,1 à 7,1 × 10⁻⁷ en trois itérations](img/nl-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -701,6 +956,144 @@ print(f"charge critique du modèle = {SPRING / HEIGHT / 1000:.1f} kN")
 - **Interprétation.** La convergence quadratique fait de Newton-Raphson la méthode des logiciels d'éléments finis non linéaires.
 
 **Décision : pour la potence, l'effet P-Δ et la non-linéarité géométrique sont négligeables (moins de 1 %), et le bras garde une réserve de 3,99 avant l'effondrement plastique. Les méthodes de ce cours servent pour les structures élancées et pour les états limites ultimes, où l'on accepte la plasticité.**
+
+## Exercice 7 — Le nœud aux trois tiges après une surcharge d'essai (exercice pivot : plastifier, relâcher, flamber)
+
+**Difficulté : 5/5**
+
+On reprend le nœud aux trois tiges du cours sur les éléments finis de barres : nœuds 1 (0 ; 0), 2 (1 000 ; 0) et 3 (2 000 ; 0) articulés au plafond, nœud 4 (1 000 ; −1 000) en mm.
+
+Les trois tiges sont des ronds de 16 mm en S235 ($E = 210\,000$ MPa, $R_e = 235$ MPa), à loi élastique parfaitement plastique ; les tiges 1 et 3 sont inclinées à 45°, la tige 2 est verticale.
+
+Lors d'un essai, un vérin mal réglé tire le nœud 4 vers le bas jusqu'à $F = 100$ kN, puis relâche complètement.
+
+1. Calculer la charge $F_{el}$ de première plastification et la charge limite $F_{pl}$ du nœud.
+2. Écrire le résidu $R(v)$ et la raideur tangente $K_t(v)$, puis résoudre $R(v) = 100$ kN par Newton-Raphson depuis $v_0 = 0$.
+3. Calculer le déplacement résiduel et les efforts résiduels après le relâchement. La tige du milieu tient-elle ?
+
+![Exercice 7 : le nœud aux trois tiges à l'échelle : nœuds 1, 2, 3 articulés au plafond, à 1 000 mm l'un de l'autre ; nœud 4 à 1 000 mm sous le nœud 2, tiré vers le bas par un vérin jusqu'à F = 100 kN ; tiges Ø 16 mm en S235, tiges 1 et 3 inclinées à 45° (longueur 1 414,2 mm), tige 2 verticale (1 000 mm) ; v, déplacement vertical du nœud 4](img/nl-noeud-montage.svg)
+
+**Rappel.** [Éléments finis, barres](elements-finis-barres.md) : une barre de raideur $k = E S/\ell$, inclinée d'un angle $\alpha$ sur la verticale, apporte $k\cos^2\alpha$ à la raideur verticale du nœud ; son allongement vaut $v\cos\alpha$ et son effort $N = k\,v\cos\alpha$.
+
+**Rappel.** [Flambement](../fil-4-stabilite-energie/flambement.md) : une barre articulée à ses deux bouts, comprimée, flambe sous la charge critique d'Euler $P_{cr} = \pi^2 E I/\ell^2$ ; pour le rond de 16 mm de 1 000 mm, $P_{cr} \approx 6\,668$ N.
+
+**Solution**
+
+1. **Seuils.** La tige 2, la plus raide en déformation, plastifie la première : $F_{el} \approx 80{,}66$ kN pour $v = 1{,}119$ mm. Les tiges 1 et 3 plastifient à $v = 2{,}238$ mm : $F_{pl} = R_e S\,(1 + 2\cos 45°) \approx 114{,}07$ kN.
+2. **Newton-Raphson.** $K_t(0) \approx 72\,079$ N/mm donne $v_1 \approx 1{,}3874$ mm, mais la tige 2 y est plastifiée : $R(v_1) \approx -11\,329$ N. Avec $K_t(v_1) \approx 29\,856$ N/mm, $v_2 \approx 1{,}7668$ mm et le résidu est nul. Efforts : $N_2 = 47\,250$ N (palier), $N_1 = N_3 \approx 37\,300$ N.
+3. **Relâchement.** La décharge est élastique, de raideur 72 079 N/mm : le nœud remonte de 1,3874 mm et reste à $v_r \approx 0{,}379$ mm. Efforts résiduels : $N_2 \approx -11\,329$ N, $N_1 = N_3 \approx +8\,011$ N. La tige 2, allongée de 0,648 mm pour de bon, est comprimée par les deux autres à 1,70 fois sa charge d'Euler : elle flambe.
+
+**Décision : après cette surcharge, on remplace la tige du milieu, qui a flambé au relâchement, et l'on contrôle les tiges 1 et 3, restées élastiques. Pour les essais suivants, on règle le vérin sous $F_{el} = 80{,}66$ kN : en dessous, tout revient à zéro.**
+
+::: demonstration
+
+**Données.** $S = \pi \times 16^2/4 \approx 201{,}1$ mm² ; $\ell_2 = 1\,000$ mm ; $\ell_1 = \ell_3 \approx 1\,414{,}2$ mm ; $\alpha = 45°$ ; $E = 210\,000$ MPa ; $R_e = 235$ MPa ; $F = 100\,000$ N ; $u_4 = 0$ par symétrie.
+
+**On cherche.** $F_{el}$, $F_{pl}$, le déplacement $v$ sous 100 kN, puis l'état résiduel après relâchement.
+
+**Raisonnement.** Démonstration directe : on écrit l'équilibre vertical du nœud avec la loi élastique parfaitement plastique dans chaque tige, on le résout par Newton-Raphson, puis on superpose une décharge élastique de $-F$.
+
+:::: calcul Le nœud plastifié puis relâché
+- [4] Raideurs : $k_2 = E S/1\,000 \approx 42\,223$ N/mm et $k_1 = k_3 = E S/1\,414{,}2 \approx 29\,856$ N/mm ; effort de plastification $N_y = R_e S \approx 47\,250$ N.
+- [4] Déformations : $\varepsilon_2 = v/1\,000$ et $\varepsilon_1 = v\cos 45°/1\,414{,}2 = v/2\,000$ ; la tige 2 atteint $\varepsilon_e$ la première, à $v = 1{,}119$ mm.
+- [4] Raideur verticale élastique : $K = k_2 + 2\,k_1\cos^2 45° = 42\,223 + 29\,856 = 72\,079$ N/mm, donc $F_{el} = 72\,079 \times 1{,}119 \approx 80\,660$ N.
+- [4] Charge limite : les trois tiges au palier, $F_{pl} = N_y\,(1 + 2\cos 45°) = 47\,250 \times 2{,}414 \approx 114\,070$ N, atteinte à $v = 2{,}238$ mm.
+- [3] Résidu et raideur tangente, avec $N_i$ bornés à $\pm N_y$ par la loi de comportement :
+
+  $$R(v) = N_2(v) + 2\,N_1(v)\cos 45° - F \qquad K_t = \frac{dR}{dv}$$
+
+- [4] $K_t = 72\,079$ N/mm tant que tout est élastique, $29\,856$ N/mm quand la tige 2 est au palier : la tige plastifiée n'apporte plus de raideur.
+- [4] Itération 1 : $v_1 = 0 + 100\,000/72\,079 \approx 1{,}3874$ mm ; la tige 2 est au palier, $R(v_1) = 47\,250 + 29\,856 \times 1{,}3874 - 100\,000 \approx -11\,329$ N.
+- [4] Itération 2 : $v_2 = 1{,}3874 + 11\,329/29\,856 \approx 1{,}7668$ mm ; $R$ est affine sur cette branche, donc $R(v_2) = 0$ exactement.
+- [4] Efforts sous charge : $N_2 = 47\,250$ N ; $N_1 = 29\,856 \times 0{,}7071 \times 1{,}7668 \approx 37\,300$ N, soit 185,5 MPa, encore élastique.
+- [4] Décharge élastique de $-F$ : $\Delta v = -100\,000/72\,079 \approx -1{,}3874$ mm, donc $v_r \approx 0{,}379$ mm.
+- [4] Efforts résiduels : $N_2 = 47\,250 - 42\,223 \times 1{,}3874 \approx -11\,329$ N et $N_1 = 37\,300 - 29\,856 \times 0{,}7071 \times 1{,}3874 \approx +8\,011$ N ; contrôle : $-11\,329 + 2 \times 8\,011 \times 0{,}7071 \approx 0$.
+- [4] Comparaison à Euler : $11\,329/6\,668 \approx 1{,}70 > 1$, la tige 2 flambe au relâchement.
+- [1] Résultat :
+
+  $$v \approx 1{,}7668 \text{ mm sous 100 kN} \qquad N_{2,r} \approx -11\,329 \text{ N} > P_{cr} \approx 6\,668 \text{ N en valeur absolue}$$
+
+::::
+
+**Conclusion.** Newton-Raphson converge en deux itérations, parce que le résidu est affine par morceaux. Sous 100 kN, soit 88 % de la charge limite, le nœud tient ; mais la tige du milieu, plastifiée, garde 0,648 mm d'allongement permanent. Au relâchement, les tiges inclinées la compriment à 11,3 kN, 1,70 fois sa charge d'Euler : elle flambe.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000.0        # MPa
+YIELD = 235.0           # MPa
+DIAMETER = 16.0         # mm
+LENGTH_MIDDLE = 1000.0  # mm
+ANGLE = math.radians(45)
+LOAD = 100000.0         # N
+TOLERANCE = 1e-6        # N
+MAX_ITERATIONS = 10
+
+
+def fr(value, digits):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+area = math.pi * DIAMETER ** 2 / 4
+length_side = LENGTH_MIDDLE / math.cos(ANGLE)
+stiff_middle = YOUNG * area / LENGTH_MIDDLE
+stiff_side = YOUNG * area / length_side
+yield_force = YIELD * area
+cos = math.cos(ANGLE)
+
+
+def forces(v):
+    """Axial forces (side, middle) in N, elastic perfectly plastic."""
+    side = max(-yield_force, min(yield_force, stiff_side * v * cos))
+    middle = max(-yield_force, min(yield_force, stiff_middle * v))
+    return side, middle
+
+
+def residual(v):
+    side, middle = forces(v)
+    return middle + 2 * side * cos - LOAD
+
+
+def tangent(v):
+    stiffness = 0.0
+    if abs(stiff_middle * v) < yield_force:
+        stiffness += stiff_middle
+    if abs(stiff_side * v * cos) < yield_force:
+        stiffness += 2 * stiff_side * cos ** 2
+    return stiffness
+
+
+elastic = stiff_middle + 2 * stiff_side * cos ** 2
+print(f"F_el = {fr(elastic * yield_force / stiff_middle / 1000, 2)} kN, "
+      f"F_pl = {fr(yield_force * (1 + 2 * cos) / 1000, 2)} kN")
+v = 0.0
+for i in range(MAX_ITERATIONS):
+    r = residual(v)
+    print(f"itération {i} : v = {fr(v, 4)} mm, R = {fr(r, 0)} N")
+    if abs(r) < TOLERANCE:
+        break
+    v -= r / tangent(v)
+side, middle = forces(v)
+print(f"sous charge : N2 = {fr(middle, 0)} N, N1 = N3 = {fr(side, 0)} N")
+drop = LOAD / elastic
+middle_res = middle - stiff_middle * drop
+side_res = side - stiff_side * cos * drop
+critical = math.pi ** 2 * YOUNG * math.pi * DIAMETER ** 4 / 64 / LENGTH_MIDDLE ** 2
+print(f"résiduel : v = {fr(v - drop, 3)} mm, N2 = {fr(middle_res, 0)} N, "
+      f"N1 = N3 = {fr(side_res, 0)} N")
+print(f"P_cr = {fr(critical, 0)} N, rapport = {fr(-middle_res / critical, 2)}")
+```
+
+![Exercice 7, graphe exact de la force F en kN en fonction du déplacement v du nœud 4 en mm : droite élastique de pente 72 079 N/mm jusqu'à F_el = 80,66 kN (v = 1,119 mm), puis pente 29 856 N/mm jusqu'à F_pl = 114,07 kN (v = 2,238 mm), palier au-delà ; itérations de Newton-Raphson en orange, v₁ = 1,3874 mm puis v₂ = 1,7668 mm sous 100 kN ; décharge en tirets violets parallèle à la droite élastique, jusqu'à v_r = 0,379 mm ; tiges en encart : N₂ résiduel −11 329 N, P_cr = 6 668 N](img/nl-noeud-graphe.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Elle se casse deux fois : à 80,66 kN quand la tige 2 plastifie, à 114,07 kN quand les tiges 1 et 3 suivent.
+- **Tirets orange.** La première tangente vise trop court, à 1,3874 mm ; la seconde, sur la bonne branche, tombe juste à 1,7668 mm.
+- **Tirets violets.** La décharge garde la pente élastique et laisse 0,379 mm.
+- **Interprétation.** Une surcharge entre $F_{el}$ et $F_{pl}$ ne casse rien sur le moment, mais elle laisse des efforts résiduels qu'il faut vérifier, ici au flambement.
 
 # Ce qu'il faut retenir
 
@@ -726,10 +1119,14 @@ print(f"charge critique du modèle = {SPRING / HEIGHT / 1000:.1f} kN")
 |---|---|---|
 | Trouver la charge de première plastification | $M_{el} = W_{el}\,R_e$, puis $F_{el} = M_{el}/L$ | Exemple travaillé |
 | Trouver la charge limite d'une console | $M_{pl} = W_{pl}\,R_e$, puis $F_{pl} = M_{pl}/L$ | Exemple travaillé |
-| Calculer le module plastique d'un I | $W_{pl} = b\,t_f\,(h - t_f) + t_w\,(h - 2 t_f)^2/4$ | Exercice 1 |
-| Estimer l'effet P-Δ | $\delta \approx \delta_0/(1 - P/P_{cr})$ | Les formules, exercice 2 |
-| Calculer exactement la tête d'un poteau | $\delta = a\,(1/\cos kH - 1)$, $k^2 = P/(E\,I)$ | Exercice 2 |
-| Résoudre $R(u) = 0$ | $u_{i+1} = u_i - R(u_i)/K_t(u_i)$ | Exercice 3 |
+| Calculer le module plastique d'un I | $W_{pl} = b\,t_f\,(h - t_f) + t_w\,(h - 2 t_f)^2/4$ | Exercice 2 |
+| Estimer l'effet P-Δ | $\delta \approx \delta_0/(1 - P/P_{cr})$ | Les formules, exercice 3 |
+| Calculer exactement la tête d'un poteau | $\delta = a\,(1/\cos kH - 1)$, $k^2 = P/(E\,I)$ | Exercice 3 |
+| Résoudre $R(u) = 0$ | $u_{i+1} = u_i - R(u_i)/K_t(u_i)$ | Exercice 6 |
+| Calculer une déformation permanente | $\varepsilon_p = \varepsilon_{\max} - R_e/E$ | Exercice 1 |
+| Trouver la charge limite d'une poutre hyperstatique | travaux virtuels sur le mécanisme, $F_{pl} = 6\,M_{pl}/L$ pour la lisse | Exercice 4 |
+| Calculer le retour élastique d'un cintrage | $\kappa_r = \kappa - M/(E\,I)$, $\sigma_r = \sigma - M\,y/I$ | Exercice 5 |
+| Vérifier une structure après une surcharge | Newton-Raphson, puis décharge élastique et efforts résiduels | Exercice 7 |
 
 # Ressources et liens
 
