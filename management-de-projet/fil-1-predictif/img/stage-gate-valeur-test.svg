@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7, barres exactes des valeurs espérées des trois stratégies à la porte G3, en k€ : kill 0, go immédiat 240, test puis décision 382 avant le prix du test et 352 après ; l&#x27;écart de 142 k€ est le prix maximal du test</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="100.0" y1="370.0" x2="720.0" y2="370.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="338.9" x2="720.0" y2="338.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="307.8" x2="720.0" y2="307.8" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="276.7" x2="720.0" y2="276.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="245.6" x2="720.0" y2="245.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="214.4" x2="720.0" y2="214.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="183.3" x2="720.0" y2="183.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="152.2" x2="720.0" y2="152.2" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="121.1" x2="720.0" y2="121.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="90.0" x2="720.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="96.0" y1="370.0" x2="734.0" y2="370.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="374.0" x2="100.0" y2="78.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="736.0" y="375.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="84.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">k€</text>
+<line x1="97.0" y1="370.0" x2="103.0" y2="370.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="374.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="97.0" y1="307.8" x2="103.0" y2="307.8" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="311.8" font-size="12" fill="#374151" text-anchor="end">100</text>
+<line x1="97.0" y1="245.6" x2="103.0" y2="245.6" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="249.6" font-size="12" fill="#374151" text-anchor="end">200</text>
+<line x1="97.0" y1="183.3" x2="103.0" y2="183.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="187.3" font-size="12" fill="#374151" text-anchor="end">300</text>
+<line x1="97.0" y1="121.1" x2="103.0" y2="121.1" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="125.1" font-size="12" fill="#374151" text-anchor="end">400</text>
+<rect x="363.5" y="220.7" width="93.0" height="149.3" fill="#ea580c" fill-opacity="0.3" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="226.9" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">240</text>
+<rect x="518.5" y="151.0" width="93.0" height="219.0" fill="#059669" fill-opacity="0.3" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="565.0" y="157.2" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold"></text>
+<line x1="208.5" y1="370.0" x2="301.5" y2="370.0" stroke="#6b7280" stroke-width="5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="255.0" y="360.7" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">0</text>
+<rect x="518.5" y="132.3" width="93.0" height="18.7" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="565.0" y="126.1" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">382 avant le test</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="565.0" y="170.9" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">352 net</text>
+<line x1="479.8" y1="220.7" x2="479.8" y2="132.3" stroke="#7c3aed" stroke-width="2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="487.5" y="183.3" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">142</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="255.0" y="385.6" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">kill</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="385.6" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">go immédiat</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="565.0" y="385.6" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">test puis décision</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : valeur espérée des trois stratégies</text>
+</svg>

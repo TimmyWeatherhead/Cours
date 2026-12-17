@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1, barres exactes de l&#x27;entonnoir de l&#x27;équipementier : 80 idées présentées à G1, 28 à G2, 14 à G3, 9 à G4 et 6 lancements ; taux de survie 0,35, 0,50, 0,64 et 0,67 ; 7,5 % des idées lancées</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="100.0" y1="370.0" x2="720.0" y2="370.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="338.9" x2="720.0" y2="338.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="307.8" x2="720.0" y2="307.8" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="276.7" x2="720.0" y2="276.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="245.6" x2="720.0" y2="245.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="214.4" x2="720.0" y2="214.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="183.3" x2="720.0" y2="183.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="152.2" x2="720.0" y2="152.2" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="121.1" x2="720.0" y2="121.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="90.0" x2="720.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="96.0" y1="370.0" x2="734.0" y2="370.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="374.0" x2="100.0" y2="78.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="736.0" y="375.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="84.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">dossiers</text>
+<line x1="97.0" y1="370.0" x2="103.0" y2="370.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="374.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="97.0" y1="307.8" x2="103.0" y2="307.8" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="311.8" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="97.0" y1="245.6" x2="103.0" y2="245.6" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="249.6" font-size="12" fill="#374151" text-anchor="end">40</text>
+<line x1="97.0" y1="183.3" x2="103.0" y2="183.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="187.3" font-size="12" fill="#374151" text-anchor="end">60</text>
+<line x1="97.0" y1="121.1" x2="103.0" y2="121.1" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="125.1" font-size="12" fill="#374151" text-anchor="end">80</text>
+<rect x="172.3" y="121.1" width="62.0" height="248.9" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="203.3" y="152.2" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">80</text>
+<rect x="275.7" y="282.9" width="62.0" height="87.1" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="306.7" y="314.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">28</text>
+<rect x="379.0" y="326.4" width="62.0" height="43.6" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="357.6" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">14</text>
+<rect x="482.3" y="342.0" width="62.0" height="28.0" fill="#2563eb" fill-opacity="0.3" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="513.3" y="373.1" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold"></text>
+<rect x="585.7" y="351.3" width="62.0" height="18.7" fill="#059669" fill-opacity="0.3" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="616.7" y="382.4" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="513.3" y="332.7" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">9</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="616.7" y="342.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="203.3" y="398.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">G1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="306.7" y="398.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">G2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="398.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">G3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="513.3" y="398.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">G4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="616.7" y="398.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">lancés</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="306.7" y="214.4" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">× 0,35</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="214.4" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">× 0,50</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="513.3" y="214.4" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">× 0,64</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="616.7" y="214.4" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">× 0,67</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="616.7" y="276.7" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">7,5 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="255.0" y="177.1" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">taux de survie de la porte qui précède</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : entonnoir et taux de survie de l&#x27;équipementier</text>
+</svg>
