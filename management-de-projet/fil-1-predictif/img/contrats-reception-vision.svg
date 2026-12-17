@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : la réception du module de vision ; série d&#x27;essai de 5 000 pièces dont 4 968 bien triées, critère du contrat : borne basse de l&#x27;intervalle de confiance à 95 % au moins égale à 99,2 % ; jalon de réception 48 k€ ; pénalités 3,2 k€ par semaine</title>
+<rect x="1" y="1" width="898" height="338" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : réception du module de vision</text>
+<rect x="40" y="70" width="250" height="150" rx="10" fill="#2563eb" fill-opacity="0.10" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165.0" y="100.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">série d&#x27;essai</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165.0" y="132.0" font-size="13" fill="#1f2937" text-anchor="middle">5 000 pièces</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165.0" y="158.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">4 968 bien triées</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="165.0" y="184.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">32 erreurs</text>
+<line x1="300.0" y1="145.0" x2="350.0" y2="145.0" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="360.0,145.0 350.0,150.0 350.0,140.0" fill="#6b7280"/>
+<rect x="370" y="70" width="250" height="150" rx="10" fill="#ea580c" fill-opacity="0.12" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="495.0" y="100.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">critère du contrat</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="495.0" y="132.0" font-size="13" fill="#1f2937" text-anchor="middle">borne basse de l&#x27;intervalle</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="495.0" y="154.0" font-size="13" fill="#1f2937" text-anchor="middle">de confiance à 95 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="495.0" y="184.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">≥ 99,2 %</text>
+<line x1="630.0" y1="145.0" x2="680.0" y2="145.0" stroke="#6b7280" stroke-width="2.5"/>
+<polygon points="690.0,145.0 680.0,150.0 680.0,140.0" fill="#6b7280"/>
+<rect x="700" y="70" width="170" height="150" rx="10" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="785.0" y="100.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">jalon de réception</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="785.0" y="140.0" font-size="18" fill="#059669" text-anchor="middle" font-weight="bold">48 k€</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="785.0" y="175.0" font-size="12" fill="#1f2937" text-anchor="middle">15 % de 320 k€</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="270.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">réception refusée : pénalités de 3,2 k€ par semaine pour le prestataire</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="300.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">le prestataire annonce 99,36 % : est-ce démontré ?</text>
+</svg>
