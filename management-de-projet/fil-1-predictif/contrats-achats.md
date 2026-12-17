@@ -354,7 +354,70 @@ Au pire, le client paie 330 k€, bien moins que les 380 k€ de la régie de r�
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Décomposer le prix d'un forfait et vérifier sa prime de risque
+## Exercice 1 — Échelonner les paiements d'un forfait
+
+**Difficulté : 1/5**
+
+Un forfait de 200 k€ pour un banc de test suit la cascade du cours : 10 % à la commande, 15 % aux spécifications validées, 25 % au prototype, 30 % à la qualification, 15 % à la réception et 5 % à la fin de la garantie.
+
+1. Calculer le montant de chaque jalon.
+2. Combien le client a-t-il payé une fois la qualification validée ? Quelle part du contrat cela représente-t-il ?
+3. Quel montant reste bloqué pendant la garantie ?
+
+**Solution.**
+
+1. **Jalons.** $0{,}10 \times 200 = 20$ ; $0{,}15 \times 200 = 30$ ; $0{,}25 \times 200 = 50$ ; $0{,}30 \times 200 = 60$ ; $0{,}15 \times 200 = 30$ ; $0{,}05 \times 200 = 10$ k€.
+
+2. **Après la qualification.** $20 + 30 + 50 + 60 = 160$ k€, soit 80 % du contrat.
+
+3. **Garantie.** 10 k€ restent bloqués jusqu'à la fin de la garantie.
+
+::: demonstration
+
+**Données.** Prix $P = 200$ k€ ; parts $t = (0{,}10\,;\,0{,}15\,;\,0{,}25\,;\,0{,}30\,;\,0{,}15\,;\,0{,}05)$.
+
+**On cherche.** Les montants $J_k = t_k \times P$, le cumul après la qualification et le dernier jalon.
+
+**Raisonnement.** Démonstration directe : on applique $J_k = t_k \times P$ à chaque jalon, puis on additionne les quatre premiers.
+
+Le jalon de qualification, par exemple, vaut :
+
+$$J_4 = 0{,}30 \times 200 = 60$$
+
+Le cumul des quatre premiers jalons vaut :
+
+$$20 + 30 + 50 + 60 = 160 = 0{,}80 \times 200$$
+
+**Conclusion.** Après la qualification, 160 k€ sont payés, soit 80 % du contrat ; 10 k€ restent bloqués pendant la garantie.
+
+:::
+
+```python run
+PRICE = 200   # k€
+SHARES = {"commande": 0.10, "spécifications": 0.15, "prototype": 0.25,
+          "qualification": 0.30, "réception": 0.15, "garantie": 0.05}
+
+paid = 0
+for milestone, share in SHARES.items():
+    amount = share * PRICE
+    paid += amount
+    print(f"{milestone} : {amount:.0f} k€, cumul {paid:.0f} k€")
+    if milestone == "qualification":
+        after_qualification = paid
+print(f"après la qualification : {after_qualification:.0f} k€, soit {100 * after_qualification / PRICE:.0f} %")
+```
+
+![Exercice 1, escalier exact des paiements cumulés du forfait de 200 k€ : 20 k€ à la commande, 50 aux spécifications, 100 au prototype, 160 à la qualification (80 %), 190 à la réception et 200 à la fin de la garantie ; les 10 k€ de la dernière marche restent bloqués pendant la garantie](img/contrats-cascade-banc.svg)
+
+**Sur le graphe.**
+
+- **Marches.** Chacune correspond à un livrable validé : la plus haute, 60 k€, est celle de la qualification.
+- **Après la qualification.** Le cumul atteint 160 k€, soit 80 % du prix.
+- **Interprétation.** Le client garde 40 k€ de levier pour la réception et la garantie : c'est ce qui rend ces deux jalons crédibles.
+
+## Exercice 2 — Décomposer le prix d'un forfait et vérifier sa prime de risque
+
+**Difficulté : 2/5**
 
 Un prestataire propose un forfait de 250 k€ pour la refonte d'un pupitre de commande. Le même périmètre est estimé à 210 k€ en régie. Le forfait comprend 12 k€ de gestion et 9 k€ de marge. Deux risques sont transférés au prestataire :
 
@@ -416,7 +479,7 @@ print(f"recomposition : {work + management + premium + margin:.0f} k€ pour une
 print(f"part de la prime : {premium / offer:.1%}")
 ```
 
-![Graphe — Exercice 1 : le prix forfait de 250 k€ empile travail 210, gestion 12, prime de risque 19 et marge 9 k€ ; la prime (orange) est l'EMV des risques transférés](img/contrats-exo1-graphe.svg)
+![Graphe — Exercice 2 : le prix forfait de 250 k€ empile travail 210, gestion 12, prime de risque 19 et marge 9 k€ ; la prime (orange) est l'EMV des risques transférés](img/contrats-exo1-graphe.svg)
 
 **Sur le graphe.**
 
@@ -424,7 +487,9 @@ print(f"part de la prime : {premium / offer:.1%}")
 - **Couche orange.** La prime paraît mince face au travail : 7,6 % du prix.
 - **Interprétation.** Tant que les probabilités sont honnêtes, transférer ces risques coûte peu.
 
-## Exercice 2 — Les pénalités de retard, du premier jour au plafond
+## Exercice 3 — Les pénalités de retard, du premier jour au plafond
+
+**Difficulté : 3/5**
 
 Un contrat de 500 k€ prévoit des pénalités de 0,5 % par semaine de retard, plafonnées à 5 % du contrat. Le livrable arrive avec 14 semaines de retard. Pendant l'arrêt qui en résulte, la ligne du client perd 12 k€ de marge par jour ouvré, sur 70 jours ouvrés.
 
@@ -487,7 +552,7 @@ print(f"plafond atteint à la semaine {cap_rate / weekly_rate:.0f}")
 print(f"pénalité totale : {cumulative[-1]:g} k€ pour {damage} k€ de préjudice ({cumulative[-1] / damage:.1%})")
 ```
 
-![Graphe — Exercice 2 : cumul des pénalités en escalier, 2,5 k€ par semaine jusqu'à 25 k€ à la semaine 10, gelé ensuite (barres grises) ; le plafond couvre 3 % des 840 k€ de préjudice](img/contrats-exo2-graphe.svg)
+![Graphe — Exercice 3 : cumul des pénalités en escalier, 2,5 k€ par semaine jusqu'à 25 k€ à la semaine 10, gelé ensuite (barres grises) ; le plafond couvre 3 % des 840 k€ de préjudice](img/contrats-exo2-graphe.svg)
 
 **Sur le graphe.**
 
@@ -495,9 +560,164 @@ print(f"pénalité totale : {cumulative[-1]:g} k€ pour {damage} k€ de préju
 - **Barres grises.** Les semaines 11 à 14 ont la même hauteur : elles ne coûtent rien de plus au prestataire.
 - **Interprétation.** Ces mêmes semaines coûtent $5 \times 12 = 60$ k€ chacune au client : c'est tout l'argument des clauses complémentaires.
 
-## Exercice 3 — Choisir le mode contractuel d'un pupitre (exercice pivot : décision)
+## Exercice 4 — Les petits avenants qui s'additionnent
 
-La refonte du pupitre de l'exercice 1 part en consultation. Estimation en régie : 210 k€. Deux offres sont en concurrence : un forfait à 250 k€ et un forfait plafonné à 240 k€, avec un taux majoré de 3 %.
+**Difficulté : 3/5**
+
+Un contrat de 450 k€ applique la règle d'avenant du cours : tout avenant de plus de 2 % du contrat passe au comité, et le sponsor est saisi quand le cumul des avenants dépasse 10 % du contrat. Au fil des mois, sept avenants sont signés : 6, 8, 12, 7, 5, 4 et 6 k€.
+
+1. Calculer les deux seuils. Quels avenants passent au comité ?
+2. Calculer le cumul après chaque avenant. Lequel déclenche l'alerte du sponsor ?
+3. Quelle part du cumul final le comité a-t-il examinée ?
+
+**Solution.**
+
+1. **Seuils.** Matérialité $0{,}02 \times 450 = 9$ k€ ; alerte $0{,}10 \times 450 = 45$ k€. Seul l'avenant de 12 k€ dépasse 9 k€ : il est le seul à passer au comité.
+
+2. **Cumul.** 6 ; 14 ; 26 ; 33 ; 38 ; 42 ; 48 k€. Le septième avenant porte le cumul de 42 à 48 k€, au-delà de 45 : c'est lui qui déclenche l'alerte.
+
+3. **Part examinée.** $12 / 48 = 25\ \%$ : les trois quarts de la dérive sont passés sans examen.
+
+::: demonstration
+
+**Données.** Contrat 450 k€ ; seuils 2 % et 10 % ; avenants $a = (6\,;\,8\,;\,12\,;\,7\,;\,5\,;\,4\,;\,6)$ k€.
+
+**On cherche.** Les seuils $S_m$ et $S_a$, le premier rang $k$ tel que $a_1 + \dots + a_k > S_a$, et la part examinée.
+
+**Raisonnement.** Démonstration directe : on calcule les seuils, on compare chaque avenant à $S_m$, puis on suit le cumul jusqu'à ce qu'il dépasse $S_a$.
+
+Les deux seuils valent :
+
+$$S_m = 0{,}02 \times 450 = 9 \qquad S_a = 0{,}10 \times 450 = 45$$
+
+Après six avenants, le cumul reste sous l'alerte ; le septième la franchit :
+
+$$6 + 8 + 12 + 7 + 5 + 4 = 42 \leq 45 \qquad 42 + 6 = 48 > 45$$
+
+La part du cumul examinée par le comité vaut :
+
+$$\frac{12}{48} = 0{,}25$$
+
+**Conclusion.** Un seul avenant, 12 k€, passe au comité ; le septième porte le cumul à 48 k€ et déclenche l'alerte ; le comité n'a vu que 25 % de la dérive.
+
+:::
+
+```python run
+CONTRACT = 450                 # k€
+MATERIALITY, ALERT = 0.02, 0.10
+AMENDMENTS = [6, 8, 12, 7, 5, 4, 6]   # k€
+
+materiality = MATERIALITY * CONTRACT
+alert = ALERT * CONTRACT
+print(f"seuils : {materiality:.0f} k€ (comité) et {alert:.0f} k€ (sponsor)")
+reviewed, total, alerted = 0, 0, None
+for rank, amount in enumerate(AMENDMENTS, start=1):
+    total += amount
+    if amount > materiality:
+        reviewed += amount
+    if alerted is None and total > alert:
+        alerted = rank
+    print(f"avenant {rank} : {amount} k€, cumul {total} k€")
+print(f"alerte déclenchée par l'avenant {alerted}")
+print(f"part examinée par le comité : {100 * reviewed / total:.0f} %")
+```
+
+![Exercice 4, escalier exact du cumul des sept avenants du contrat de 450 k€ : 6, 14, 26, 33, 38, 42 puis 48 k€ ; seul l'avenant de 12 k€ dépasse le seuil de comité de 9 k€ ; le septième fait passer le cumul au-delà du seuil d'alerte de 45 k€ en tirets rouges](img/contrats-cumul-avenants.svg)
+
+**Sur le graphe.**
+
+- **Escalier.** Chaque marche est un avenant ; une seule, en orange, est assez haute pour passer au comité.
+- **Ligne rouge.** Le cumul franchit 45 k€ au septième avenant, pour un montant de 6 k€.
+- **Interprétation.** Le seuil de matérialité regarde chaque avenant ; seul le seuil d'alerte regarde la somme. Les deux sont nécessaires.
+
+## Exercice 5 — Négocier le plafond d'un forfait plafonné
+
+**Difficulté : 4/5**
+
+Une cellule de soudage robotisée est estimée à 300 k€ au périmètre initial. Le facteur de périmètre $f$ suit la loi : 0,9 avec la probabilité 0,2 ; 1,0 avec 0,4 ; 1,2 avec 0,3 ; 1,5 avec 0,1. En régie, le client paie $300\,f$.
+
+Le prestataire propose un forfait plafonné : jours payés au taux majoré de 5 %, plafond $L = 340$ k€. Le client paie donc $\min(1{,}05 \times 300\,f,\ L)$.
+
+1. Calculer le coût espéré de la régie.
+2. Calculer ce que paie le client dans chaque scénario du forfait plafonné, puis son coût espéré, et la dérive espérée que le prestataire absorbe.
+3. Le prestataire demande un plafond plus haut. Jusqu'à quel plafond le forfait plafonné reste-t-il, en espérance, moins cher que la régie ?
+
+**Solution.**
+
+1. **Régie.** L'espérance du facteur vaut $0{,}2 \times 0{,}9 + 0{,}4 \times 1{,}0 + 0{,}3 \times 1{,}2 + 0{,}1 \times 1{,}5 = 1{,}09$ : la régie coûte en moyenne $300 \times 1{,}09 = 327$ k€.
+
+2. **Plafonné.** Coûts majorés : 283,5 ; 315 ; 378 et 472,5 k€. Le client paie 283,5, 315, puis 340 dans les deux derniers cas. Espérance : $56{,}7 + 126 + 102 + 34 = 318{,}7$ k€. Le prestataire absorbe 38 k€ dans le troisième cas et 132,5 k€ dans le quatrième, soit $0{,}3 \times 38 + 0{,}1 \times 132{,}5 = 24{,}65$ k€ en moyenne.
+
+3. **Plafond limite.** Pour $L$ entre 315 et 378 k€, le coût espéré vaut $182{,}7 + 0{,}4\,L$. Il reste sous 327 k€ tant que $L < 360{,}75$ k€ : au-delà, le client paierait plus cher qu'en régie.
+
+::: demonstration
+
+**Données.** Base 300 k€ ; loi de $f$ : (0,9 ; 0,2), (1,0 ; 0,4), (1,2 ; 0,3), (1,5 ; 0,1) ; taux majoré 1,05 ; plafond 340 k€.
+
+**On cherche.** Le coût espéré de la régie, celui du plafonné, la part absorbée par le prestataire, et le plafond $L$ qui égalise les deux coûts espérés.
+
+**Raisonnement.** Démonstration directe : on calcule l'espérance de chaque coût, scénario par scénario, en appliquant le plafond ; pour le plafond limite, on écrit l'égalité des espérances et l'on résout une équation du premier degré.
+
+L'espérance du facteur et le coût espéré de la régie valent :
+
+$$0{,}18 + 0{,}40 + 0{,}36 + 0{,}15 = 1{,}09 \qquad 300 \times 1{,}09 = 327$$
+
+Avec le plafond de 340 k€, les deux derniers scénarios sont plafonnés :
+
+$$0{,}2 \times 283{,}5 + 0{,}4 \times 315 + (0{,}3 + 0{,}1) \times 340 = 318{,}7$$
+
+La part que le prestataire absorbe, en moyenne, vaut :
+
+$$0{,}3 \times (378 - 340) + 0{,}1 \times (472{,}5 - 340) = 11{,}4 + 13{,}25 = 24{,}65$$
+
+Pour un plafond $L$ compris entre 315 et 378 k€, on écrit l'égalité avec la régie :
+
+$$56{,}7 + 126 + 0{,}4\,L = 327$$
+
+On retranche 182,7 aux deux membres, puis on divise par 0,4 :
+
+$$L = \frac{144{,}3}{0{,}4} = 360{,}75$$
+
+**Conclusion.** La régie coûte en moyenne 327 k€, le plafonné à 340 k€ coûte 318,7 k€ et fait absorber 24,65 k€ au prestataire ; le plafonné reste moins cher en espérance tant que le plafond est sous 360,75 k€.
+
+:::
+
+```python run
+BASE = 300                     # k€
+SCENARIOS = [(0.9, 0.2), (1.0, 0.4), (1.2, 0.3), (1.5, 0.1)]   # (facteur, probabilité)
+MARKUP = 1.05
+CEILING = 340                  # k€
+
+
+def fr(value, digits):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+regie = sum(p * BASE * f for f, p in SCENARIOS)
+capped = sum(p * min(MARKUP * BASE * f, CEILING) for f, p in SCENARIOS)
+absorbed = sum(p * max(MARKUP * BASE * f - CEILING, 0) for f, p in SCENARIOS)
+print(f"régie : {fr(regie, 1)} k€ ; plafonné : {fr(capped, 1)} k€")
+print(f"dérive absorbée par le prestataire : {fr(absorbed, 2)} k€")
+below = sum(p * MARKUP * BASE * f for f, p in SCENARIOS if MARKUP * BASE * f <= CEILING)
+capped_share = sum(p for f, p in SCENARIOS if MARKUP * BASE * f > CEILING)
+limit = (regie - below) / capped_share
+print(f"plafond limite : {fr(limit, 2)} k€")
+```
+
+![Exercice 5, graphe exact du coût espéré du forfait plafonné en fonction du plafond L, de 280 à 480 k€ : il monte par segments jusqu'à 343,35 k€, croise le coût espéré de la régie, 327 k€ en tirets orange, à L = 360,75 k€ ; au plafond proposé de 340 k€ il vaut 318,7 k€](img/contrats-plafond-limite.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Plus le plafond monte, plus le client paie en moyenne : la courbe s'aplatit à 343,35 k€ quand plus aucun scénario n'est plafonné.
+- **Point bleu.** Le plafond proposé, 340 k€, donne 318,7 k€, sous la régie.
+- **Point rouge.** Au-delà de 360,75 k€, le plafonné coûte plus cher que la régie en moyenne.
+- **Interprétation.** Le plafond n'est pas un détail : c'est le prix du transfert de la queue de risque, et il a une valeur limite calculable.
+
+## Exercice 6 — Choisir le mode contractuel d'un pupitre
+
+**Difficulté : 4/5**
+
+La refonte du pupitre de l'exercice 2 part en consultation. Estimation en régie : 210 k€. Deux offres sont en concurrence : un forfait à 250 k€ et un forfait plafonné à 240 k€, avec un taux majoré de 3 %.
 
 La loi du périmètre est la même que dans l'exemple : 20 % à $f = 1{,}00$, 40 % à $1{,}10$, 30 % à $1{,}20$, 10 % à $1{,}30$. Le périmètre est mouvant : les retours des opérateurs pendant les essais modifieront l'ergonomie, c'est presque certain.
 
@@ -505,7 +725,7 @@ La loi du périmètre est la même que dans l'exemple : 20 % à $f = 1{,}00$, 40
 2. Pour chaque mode, chiffrer le pire cas pour le client et dire qui porte le risque au-delà.
 3. Quel mode retenir, et quelles clauses y ajouter ?
 
-![Dessin — Exercice 3 : trois cartes de décision — régie (espéré 237,3 k€, pire cas 273 k€, tout chez le client), forfait (250 k€ fixe mais flexibilité facturée), plafonné à 240 k€ (espéré 234,4 k€, pire cas borné) — la carte C est retenue](img/contrats-exo3-decision.svg)
+![Dessin — Exercice 6 : trois cartes de décision — régie (espéré 237,3 k€, pire cas 273 k€, tout chez le client), forfait (250 k€ fixe mais flexibilité facturée), plafonné à 240 k€ (espéré 234,4 k€, pire cas borné) — la carte C est retenue](img/contrats-exo3-decision.svg)
 
 **Solution.**
 
@@ -599,6 +819,106 @@ print(f"plafonné : espéré {capped:.1f} k€, pire cas {ceiling:.1f} k€, "
 - **Pire cas du client.** 273, 250 et 240 k€.
 - **Interprétation.** La carte C gagne sur les deux axes : de peu sur l'espérance, de 33 k€ sur le pire cas face à la régie. Sans plafond, le client achète tous les risques du projet.
 
+## Exercice 7 — Prononcer la réception sur une précision démontrée (exercice pivot : réception et intervalle de confiance)
+
+**Difficulté : 5/5**
+
+Le forfait du module de vision (320 k€) fixe un critère de réception écrit avec soin : la précision est **démontrée** si la borne basse de son intervalle de confiance à 95 % atteint 99,2 %. Le jalon de réception vaut 15 % du prix.
+
+Les pénalités de retard sont de 1 % du prix par semaine, imputables au prestataire si la réception est refusée.
+
+Sur la série d'essai de 5 000 pièces, le module trie correctement 4 968 pièces. Le prestataire demande la réception : « 99,36 %, c'est au-dessus de 99,2 % ».
+
+1. Calculer la précision mesurée $f$, puis l'intervalle de confiance à 95 %.
+2. Le critère de réception est-il atteint ? Quel montant est en jeu au jalon ?
+3. Si la précision mesurée reste à 99,36 %, quelle taille de série faut-il pour démontrer le critère ? Une série complémentaire de 5 000 pièces suffit-elle, et que coûtent les 2 semaines qu'elle demande ?
+
+![Exercice 7 : la réception du module de vision ; série d'essai de 5 000 pièces dont 4 968 bien triées, critère du contrat : borne basse de l'intervalle de confiance à 95 % au moins égale à 99,2 % ; jalon de réception 48 k€ ; pénalités 3,2 k€ par semaine](img/contrats-reception-vision.svg)
+
+**Rappel.** [Estimation et tests d'hypothèse](../../mathematiques/fil-4-statistiques/estimation-tests-hypothese.md) : à 95 %, une fréquence $f$ mesurée sur $n$ essais encadre la proportion vraie par $f \pm 1{,}96\sqrt{f(1-f)/n}$.
+
+**Rappel.** [Cycle en V](cycle-en-v.md) : chaque exigence a son essai de réception, et un procès-verbal ne déclare une exigence satisfaite que si la mesure la prouve, pas si elle la frôle.
+
+**Solution.**
+
+1. **Mesure.** $f = 4\,968 / 5\,000 = 0{,}993\,6$. La demi-largeur vaut $1{,}96\sqrt{0{,}993\,6 \times 0{,}006\,4 / 5\,000} \approx 0{,}002\,2$ : l'intervalle va de 99,14 % à 99,58 %.
+
+2. **Critère.** Non : la borne basse, 99,14 %, reste sous 99,2 %. La mesure dépasse le seuil, mais la série est trop courte pour le prouver. Le jalon de réception, $0{,}15 \times 320 = 48$ k€, n'est pas dû.
+
+3. **Série nécessaire.** Il faut $n \geq 1{,}96^2 \times 0{,}993\,6 \times 0{,}006\,4 / 0{,}001\,6^2 \approx 9\,543$ pièces. Avec 5 000 pièces de plus (10 000 en tout) et la même précision, la borne basse vaut 99,204 % : le critère est démontré. Les 2 semaines coûtent au prestataire $2 \times 0{,}01 \times 320 = 6{,}4$ k€ de pénalités.
+
+**Décision : le client refuse la réception en l'état et demande une série complémentaire de 5 000 pièces. Le jalon de 48 k€ attend le nouveau procès-verbal, et les 6,4 k€ de pénalités restent dus par le prestataire.**
+
+::: demonstration
+
+**Données.** $n = 5\,000$ ; 4 968 pièces bien triées ; seuil 0,992 ; coefficient 1,96 ; prix 320 k€ ; jalon 15 % ; pénalité 1 % par semaine ; 2 semaines.
+
+**On cherche.** L'intervalle de confiance, la comparaison de sa borne basse au seuil, la taille minimale de série, le montant du jalon et les pénalités.
+
+**Raisonnement.** Démonstration directe : on calcule la fréquence et la demi-largeur, on compare la borne basse au seuil, puis on résout en $n$ l'inéquation « borne basse ≥ 0,992 ».
+
+La fréquence et la demi-largeur valent :
+
+$$f = \frac{4\,968}{5\,000} = 0{,}993\,6 \qquad h = 1{,}96\sqrt{\frac{0{,}993\,6 \times 0{,}006\,4}{5\,000}} \approx 0{,}002\,21$$
+
+La borne basse vaut donc $0{,}993\,6 - 0{,}002\,21 \approx 0{,}991\,4 < 0{,}992$ : le critère n'est pas atteint. Pour une fréquence inchangée, la borne basse atteint le seuil si :
+
+$$1{,}96\sqrt{\frac{0{,}993\,6 \times 0{,}006\,4}{n}} \leq 0{,}993\,6 - 0{,}992 = 0{,}001\,6$$
+
+On élève au carré les deux membres, positifs, puis on isole $n$ :
+
+$$n \geq \frac{1{,}96^2 \times 0{,}993\,6 \times 0{,}006\,4}{0{,}001\,6^2} \approx 9\,543$$
+
+Le jalon et les pénalités de 2 semaines valent :
+
+$$0{,}15 \times 320 = 48 \qquad 2 \times 0{,}01 \times 320 = 6{,}4$$
+
+**Conclusion.** La borne basse, 99,14 %, est sous 99,2 % : la réception est refusée et les 48 k€ attendent ; une série d'au moins 9 543 pièces, donc 10 000 avec le complément, démontre le critère, et les 2 semaines coûtent 6,4 k€ de pénalités au prestataire.
+
+:::
+
+```python run
+import math
+
+PIECES, CORRECT = 5000, 4968
+THRESHOLD = 0.992
+Z = 1.96
+PRICE = 320                    # k€
+RECEPTION_SHARE = 0.15
+PENALTY_RATE, WEEKS = 0.01, 2
+EXTRA = 5000                   # pièces de la série complémentaire
+
+
+def fr(value, digits):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def lower_bound(freq, n):
+    return freq - Z * math.sqrt(freq * (1 - freq) / n)
+
+
+freq = CORRECT / PIECES
+half = Z * math.sqrt(freq * (1 - freq) / PIECES)
+print(f"précision mesurée : {fr(100 * freq, 2)} %")
+print(f"intervalle à 95 % : [{fr(100 * (freq - half), 2)} % ; {fr(100 * (freq + half), 2)} %]")
+print(f"critère démontré : {'oui' if lower_bound(freq, PIECES) >= THRESHOLD else 'non'}")
+print(f"jalon en jeu : {fr(RECEPTION_SHARE * PRICE, 0)} k€")
+needed = math.ceil(Z ** 2 * freq * (1 - freq) / (freq - THRESHOLD) ** 2)
+print(f"série nécessaire : {needed:,} pièces".replace(",", " "))
+total = PIECES + EXTRA
+print(f"avec {total:,} pièces : borne basse {fr(100 * lower_bound(freq, total), 3)} %".replace(",", " ", 1))
+print(f"pénalités : {fr(WEEKS * PENALTY_RATE * PRICE, 1)} k€")
+```
+
+![Exercice 7, graphe exact de la borne basse de l'intervalle de confiance à 95 % en fonction de la taille de la série, de 2 000 à 16 000 pièces, pour une précision mesurée de 99,36 % : 99,14 % à 5 000 pièces, sous le seuil de 99,2 % en tirets rouges ; le seuil est atteint à 9 543 pièces ; 99,204 % à 10 000 pièces](img/contrats-borne-reception.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La borne basse monte avec la taille de la série, car l'incertitude diminue comme $1/\sqrt{n}$.
+- **Point rouge.** À 5 000 pièces, elle vaut 99,14 %, sous le seuil.
+- **Point vert.** À 10 000 pièces, elle atteint 99,204 % : le critère est démontré.
+- **Interprétation.** Un critère de réception écrit sur la borne basse protège le client d'une mesure chanceuse ; il dit aussi au prestataire, dès la signature, quelle taille de série prévoir.
+
 # Ce qu'il faut retenir
 
 - Un contrat ne supprime pas un risque : il le déplace entre client et prestataire, et le déplacement se paie.
@@ -640,6 +960,10 @@ print(f"plafonné : espéré {capped:.1f} k€, pire cas {ceiling:.1f} k€, "
 | Éviter les avenants invisibles | Seuil 2 %, alerte 10 %, cumul au tableau de bord | Gouvernance du contrat |
 | Comparer les coûts espérés | Facteur de périmètre espéré × base, min() pour le plafonné | Exemple travaillé |
 | Résister au moins-disant | Matrice de conformité chiffrée : 240 + 80 = 320 | Pièges classiques |
+| Échelonner les paiements | $J_k = t_k \times P$, cumul après la qualification : 80 % | Exercice 1 |
+| Voir la dérive des petits avenants | Cumul comparé au seuil d'alerte, ex. 48 > 45 k€ au septième avenant | Exercice 4 |
+| Négocier un plafond | Coût espéré du plafonné selon $L$, comparé à la régie : $L < 360{,}75$ k€ | Exercice 5 |
+| Écrire et appliquer un critère de réception | Borne basse $f - 1{,}96\sqrt{f(1-f)/n} \geq$ seuil ; taille de série minimale | Exercice 7 |
 
 # Ressources et liens
 

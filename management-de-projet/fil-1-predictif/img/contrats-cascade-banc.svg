@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1, escalier exact des paiements cumulés du forfait de 200 k€ : 20 k€ à la commande, 50 aux spécifications, 100 au prototype, 160 à la qualification (80 %), 190 à la réception et 200 à la fin de la garantie ; les 10 k€ de la dernière marche restent bloqués pendant la garantie</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="100.0" y1="370.0" x2="720.0" y2="370.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="344.5" x2="720.0" y2="344.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="319.1" x2="720.0" y2="319.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="293.6" x2="720.0" y2="293.6" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="268.2" x2="720.0" y2="268.2" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="242.7" x2="720.0" y2="242.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="217.3" x2="720.0" y2="217.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="191.8" x2="720.0" y2="191.8" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="166.4" x2="720.0" y2="166.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="140.9" x2="720.0" y2="140.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="115.5" x2="720.0" y2="115.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="90.0" x2="720.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="96.0" y1="370.0" x2="734.0" y2="370.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="374.0" x2="100.0" y2="78.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="736.0" y="375.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold"></text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="84.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">k€</text>
+<line x1="97.0" y1="370.0" x2="103.0" y2="370.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="374.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="97.0" y1="319.1" x2="103.0" y2="319.1" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="323.1" font-size="12" fill="#374151" text-anchor="end">40</text>
+<line x1="97.0" y1="268.2" x2="103.0" y2="268.2" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="272.2" font-size="12" fill="#374151" text-anchor="end">80</text>
+<line x1="97.0" y1="217.3" x2="103.0" y2="217.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="221.3" font-size="12" fill="#374151" text-anchor="end">120</text>
+<line x1="97.0" y1="166.4" x2="103.0" y2="166.4" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="170.4" font-size="12" fill="#374151" text-anchor="end">160</text>
+<line x1="97.0" y1="115.5" x2="103.0" y2="115.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="119.5" font-size="12" fill="#374151" text-anchor="end">200</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="188.6" y="336.9" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">20</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="188.6" y="385.3" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">commande</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="277.1" y="298.7" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">50</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="277.1" y="385.3" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">spécif.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="365.7" y="235.1" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">100</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="365.7" y="385.3" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">prototype</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="454.3" y="158.7" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">160</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="454.3" y="385.3" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">qualif.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="542.9" y="120.5" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">190</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="542.9" y="385.3" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">réception</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="631.4" y="107.8" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">200</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="631.4" y="385.3" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">garantie</text>
+<polyline points="144.3,370.0 144.3,344.5 232.9,344.5 232.9,344.5 232.9,306.4 321.4,306.4 321.4,306.4 321.4,242.7 410.0,242.7 410.0,242.7 410.0,166.4 498.6,166.4 498.6,166.4 498.6,128.2 587.1,128.2 587.1,128.2 587.1,115.5 675.7,115.5" fill="none" stroke="#2563eb" stroke-width="3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="441.0" y="204.5" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">+60</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="503.0" y="151.1" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">80 %</text>
+<rect x="587.1" y="115.5" width="88.6" height="12.7" fill="#ea580c" fill-opacity="0.35"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="631.4" y="151.1" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">10 bloqués</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : paiements cumulés du forfait de 200 k€</text>
+</svg>

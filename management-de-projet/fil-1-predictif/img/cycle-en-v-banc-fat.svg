@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5, graphe exact des heures de banc cumulées en fonction de la semaine, de S0 à S14 : charge de 480 h en tirets rouges ; jour seul en bleu, 35 h par semaine, qui atteint 480 h en S13,71 ; avec trois semaines de nuit de S10 à S12, en violet, pente de 60 h par semaine, 480 h atteintes en S11,75, avant S12 ; ligne verte à S12, date contractuelle</title>
+<rect x="1" y="1" width="858" height="458" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="100.0" y1="390.0" x2="720.0" y2="390.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="334.4" x2="720.0" y2="334.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="278.9" x2="720.0" y2="278.9" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="223.3" x2="720.0" y2="223.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="167.8" x2="720.0" y2="167.8" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="112.2" x2="720.0" y2="112.2" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="390.0" x2="100.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="188.6" y1="390.0" x2="188.6" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="277.1" y1="390.0" x2="277.1" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="365.7" y1="390.0" x2="365.7" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="454.3" y1="390.0" x2="454.3" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="542.9" y1="390.0" x2="542.9" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="631.4" y1="390.0" x2="631.4" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="720.0" y1="390.0" x2="720.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="96.0" y1="390.0" x2="734.0" y2="390.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="394.0" x2="100.0" y2="78.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="736.0" y="395.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">semaine</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="84.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">heures de banc cumulées</text>
+<line x1="100.0" y1="387.0" x2="100.0" y2="393.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="408.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="188.6" y1="387.0" x2="188.6" y2="393.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="188.6" y="408.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="277.1" y1="387.0" x2="277.1" y2="393.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="277.1" y="408.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="365.7" y1="387.0" x2="365.7" y2="393.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="365.7" y="408.0" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<line x1="454.3" y1="387.0" x2="454.3" y2="393.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="454.3" y="408.0" font-size="12" fill="#374151" text-anchor="middle">8</text>
+<line x1="542.9" y1="387.0" x2="542.9" y2="393.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="542.9" y="408.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="631.4" y1="387.0" x2="631.4" y2="393.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="631.4" y="408.0" font-size="12" fill="#374151" text-anchor="middle">12</text>
+<line x1="720.0" y1="387.0" x2="720.0" y2="393.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="408.0" font-size="12" fill="#374151" text-anchor="middle">14</text>
+<line x1="97.0" y1="390.0" x2="103.0" y2="390.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="394.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="97.0" y1="334.4" x2="103.0" y2="334.4" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="338.4" font-size="12" fill="#374151" text-anchor="end">100</text>
+<line x1="97.0" y1="278.9" x2="103.0" y2="278.9" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="282.9" font-size="12" fill="#374151" text-anchor="end">200</text>
+<line x1="97.0" y1="223.3" x2="103.0" y2="223.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="227.3" font-size="12" fill="#374151" text-anchor="end">300</text>
+<line x1="97.0" y1="167.8" x2="103.0" y2="167.8" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="171.8" font-size="12" fill="#374151" text-anchor="end">400</text>
+<line x1="97.0" y1="112.2" x2="103.0" y2="112.2" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="116.2" font-size="12" fill="#374151" text-anchor="end">500</text>
+<line x1="100.0" y1="123.3" x2="720.0" y2="123.3" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="113.3" y="115.6" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">charge : 480 h</text>
+<polyline points="100.0,390.0 103.0,388.7 106.1,387.3 109.1,386.0 112.1,384.7 115.2,383.3 118.2,382.0 121.3,380.7 124.3,379.3 127.3,378.0 130.4,376.7 133.4,375.3 136.4,374.0 139.5,372.7 142.5,371.3 145.6,370.0 148.6,368.7 151.6,367.3 154.7,366.0 157.7,364.7 160.7,363.3 163.8,362.0 166.8,360.7 169.8,359.3 172.9,358.0 175.9,356.7 179.0,355.3 182.0,354.0 185.0,352.7 188.1,351.3 191.1,350.0 194.1,348.7 197.2,347.3 200.2,346.0 203.2,344.7 206.3,343.3 209.3,342.0 212.4,340.7 215.4,339.3 218.4,338.0 221.5,336.7 224.5,335.3 227.5,334.0 230.6,332.7 233.6,331.3 236.7,330.0 239.7,328.7 242.7,327.3 245.8,326.0 248.8,324.7 251.8,323.3 254.9,322.0 257.9,320.7 260.9,319.3 264.0,318.0 267.0,316.7 270.1,315.3 273.1,314.0 276.1,312.7 279.2,311.3 282.2,310.0 285.2,308.7 288.3,307.3 291.3,306.0 294.4,304.7 297.4,303.3 300.4,302.0 303.5,300.7 306.5,299.3 309.5,298.0 312.6,296.7 315.6,295.3 318.6,294.0 321.7,292.7 324.7,291.3 327.8,290.0 330.8,288.7 333.8,287.3 336.9,286.0 339.9,284.7 342.9,283.3 346.0,282.0 349.0,280.7 352.0,279.3 355.1,278.0 358.1,276.7 361.2,275.3 364.2,274.0 367.2,272.7 370.3,271.3 373.3,270.0 376.3,268.7 379.4,267.3 382.4,266.0 385.5,264.7 388.5,263.3 391.5,262.0 394.6,260.7 397.6,259.3 400.6,258.0 403.7,256.7 406.7,255.3 409.7,254.0 412.8,252.7 415.8,251.3 418.9,250.0 421.9,248.7 424.9,247.3 428.0,246.0 431.0,244.7 434.0,243.3 437.1,242.0 440.1,240.7 443.2,239.3 446.2,238.0 449.2,236.7 452.3,235.3 455.3,234.0 458.3,232.7 461.4,231.3 464.4,230.0 467.4,228.7 470.5,227.3 473.5,226.0 476.6,224.7 479.6,223.3 482.6,222.0 485.7,220.7 488.7,219.3 491.7,218.0 494.8,216.7 497.8,215.3 500.8,214.0 503.9,212.7 506.9,211.3 510.0,210.0 513.0,208.7 516.0,207.3 519.1,206.0 522.1,204.7 525.1,203.3 528.2,202.0 531.2,200.7 534.3,199.3 537.3,198.0 540.3,196.7 543.4,195.3 546.4,194.0 549.4,192.7 552.5,191.3 555.5,190.0 558.5,188.7 561.6,187.3 564.6,186.0 567.7,184.7 570.7,183.3 573.7,182.0 576.8,180.7 579.8,179.3 582.8,178.0 585.9,176.7 588.9,175.3 592.0,174.0 595.0,172.7 598.0,171.3 601.1,170.0 604.1,168.7 607.1,167.3 610.2,166.0 613.2,164.7 616.2,163.3 619.3,162.0 622.3,160.7 625.4,159.3 628.4,158.0 631.4,156.7 634.5,155.3 637.5,154.0 640.5,152.7 643.6,151.3 646.6,150.0 649.6,148.7 652.7,147.3 655.7,146.0 658.8,144.7 661.8,143.3 664.8,142.0 667.9,140.7 670.9,139.3 673.9,138.0 677.0,136.7 680.0,135.3 683.1,134.0 686.1,132.7 689.1,131.3 692.2,130.0 695.2,128.7 698.2,127.3 701.3,126.0 704.3,124.7 707.3,123.3" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="498.6,215.0 499.2,214.5 499.8,214.1 500.4,213.6 501.0,213.2 501.6,212.7 502.2,212.2 502.8,211.8 503.4,211.3 504.1,210.9 504.7,210.4 505.3,210.0 505.9,209.5 506.5,209.0 507.1,208.6 507.7,208.1 508.3,207.7 508.9,207.2 509.5,206.8 510.1,206.3 510.8,205.8 511.4,205.4 512.0,204.9 512.6,204.5 513.2,204.0 513.8,203.5 514.4,203.1 515.0,202.6 515.6,202.2 516.2,201.7 516.8,201.2 517.4,200.8 518.1,200.3 518.7,199.9 519.3,199.4 519.9,199.0 520.5,198.5 521.1,198.0 521.7,197.6 522.3,197.1 522.9,196.7 523.5,196.2 524.1,195.7 524.8,195.3 525.4,194.8 526.0,194.4 526.6,193.9 527.2,193.5 527.8,193.0 528.4,192.5 529.0,192.1 529.6,191.6 530.2,191.2 530.8,190.7 531.5,190.3 532.1,189.8 532.7,189.3 533.3,188.9 533.9,188.4 534.5,188.0 535.1,187.5 535.7,187.0 536.3,186.6 536.9,186.1 537.5,185.7 538.2,185.2 538.8,184.8 539.4,184.3 540.0,183.8 540.6,183.4 541.2,182.9 541.8,182.5 542.4,182.0 543.0,181.5 543.6,181.1 544.2,180.6 544.9,180.2 545.5,179.7 546.1,179.2 546.7,178.8 547.3,178.3 547.9,177.9 548.5,177.4 549.1,177.0 549.7,176.5 550.3,176.0 550.9,175.6 551.5,175.1 552.2,174.7 552.8,174.2 553.4,173.7 554.0,173.3 554.6,172.8 555.2,172.4 555.8,171.9 556.4,171.5 557.0,171.0 557.6,170.5 558.2,170.1 558.9,169.6 559.5,169.2 560.1,168.7 560.7,168.2 561.3,167.8 561.9,167.3 562.5,166.9 563.1,166.4 563.7,166.0 564.3,165.5 564.9,165.0 565.6,164.6 566.2,164.1 566.8,163.7 567.4,163.2 568.0,162.8 568.6,162.3 569.2,161.8 569.8,161.4 570.4,160.9 571.0,160.5 571.6,160.0 572.3,159.5 572.9,159.1 573.5,158.6 574.1,158.2 574.7,157.7 575.3,157.3 575.9,156.8 576.5,156.3 577.1,155.9 577.7,155.4 578.3,155.0 579.0,154.5 579.6,154.0 580.2,153.6 580.8,153.1 581.4,152.7 582.0,152.2 582.6,151.8 583.2,151.3 583.8,150.8 584.4,150.4 585.0,149.9 585.6,149.5 586.3,149.0 586.9,148.5 587.5,148.1 588.1,147.6 588.7,147.2 589.3,146.7 589.9,146.2 590.5,145.8 591.1,145.3 591.7,144.9 592.3,144.4 593.0,144.0 593.6,143.5 594.2,143.0 594.8,142.6 595.4,142.1 596.0,141.7 596.6,141.2 597.2,140.8 597.8,140.3 598.4,139.8 599.0,139.4 599.7,138.9 600.3,138.5 600.9,138.0 601.5,137.5 602.1,137.1 602.7,136.6 603.3,136.2 603.9,135.7 604.5,135.2 605.1,134.8 605.7,134.3 606.4,133.9 607.0,133.4 607.6,133.0 608.2,132.5 608.8,132.0 609.4,131.6 610.0,131.1 610.6,130.7 611.2,130.2 611.8,129.8 612.4,129.3 613.0,128.8 613.7,128.4 614.3,127.9 614.9,127.5 615.5,127.0 616.1,126.5 616.7,126.1 617.3,125.6 617.9,125.2 618.5,124.7 619.1,124.2 619.7,123.8 620.4,123.3" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<circle cx="620.4" cy="123.3" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="610.4" y="111.3" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">S11,75</text>
+<line x1="631.4" y1="390" x2="631.4" y2="90" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="631.4" y="96.7" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">S12</text>
+<circle cx="707.3" cy="123.3" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="717.3" y="147.3" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">S13,71</text>
+<circle cx="498.6" cy="215.0" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="486.6" y="203.0" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">S9 : 315 h, nuit dès S10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="321.4" y="312.2" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">jour : 35 h/sem.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="569.4" y="206.7" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">jour + nuit : 60 h/sem.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : heures de banc FAT</text>
+</svg>

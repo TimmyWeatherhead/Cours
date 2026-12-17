@@ -275,7 +275,78 @@ Le jalon « bilan signé » clôt le projet à M11.
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Reconnaître phases, jalons et livrables
+## Exercice 1 — Le taux de jalons tenus d'une cellule de soudage
+
+**Difficulté : 1/5**
+
+La rénovation d'une cellule de soudage compte cinq jalons. Le chef de projet relève, en semaines, la date prévue et la date réelle de chacun :
+
+| Jalon | Prévu | Réel |
+|---|---|---|
+| GO / NO-GO | S6 | S6 |
+| Plan approuvé | S12 | S14 |
+| Commande du robot | S16 | S16 |
+| Réception de la cellule | S30 | S30 |
+| Bilan signé | S34 | S35 |
+
+1. Calculer l'écart, en semaines, de chaque jalon.
+2. Calculer le taux de jalons tenus.
+3. Le retard du plan approuvé a-t-il décalé la réception ? Que montre ce relevé ?
+
+**Solution.**
+
+1. Écarts : 0, +2, 0, 0 et +1 semaine.
+
+2. Trois jalons sur cinq sont à l'heure : le taux de jalons tenus vaut $3/5 = 60$ %.
+
+3. Non : la réception tombe à S30, comme prévu. Le retard de deux semaines du plan a été rattrapé avant la commande du robot. Le relevé montre un cadre tenu sur les jalons qui engagent de l'argent, et deux glissements sur les jalons de papier.
+
+::: demonstration
+
+**Données.** Dates prévues 6, 12, 16, 30, 34 ; dates réelles 6, 14, 16, 30, 35 (semaines).
+
+**On cherche.** Les écarts et le taux de jalons tenus.
+
+**Raisonnement.** Démonstration directe : l'écart d'un jalon est sa date réelle moins sa date prévue ; un jalon est tenu si son écart est nul ou négatif.
+
+Les écarts, jalon par jalon :
+
+$$6 - 6 = 0 \qquad 14 - 12 = 2 \qquad 16 - 16 = 0 \qquad 30 - 30 = 0 \qquad 35 - 34 = 1$$
+
+Trois écarts sont nuls, sur cinq jalons franchis, d'où le taux :
+
+$$\text{Taux de jalons tenus} = \frac{3}{5} = 0{,}6$$
+
+**Conclusion.** Trois jalons sur cinq sont tenus, soit un taux de 60 % ; les deux retards (+2 et +1 semaine) n'ont pas décalé la réception.
+
+:::
+
+```python run
+PLANNED = {"GO / NO-GO": 6, "plan approuvé": 12, "commande du robot": 16,
+           "réception": 30, "bilan": 34}
+ACTUAL = {"GO / NO-GO": 6, "plan approuvé": 14, "commande du robot": 16,
+          "réception": 30, "bilan": 35}
+
+on_time = 0
+for milestone, planned in PLANNED.items():
+    gap = ACTUAL[milestone] - planned
+    on_time += gap <= 0
+    shown = f"{gap:+d}" if gap else "0"
+    print(f"{milestone} : écart {shown} semaine(s)")
+print(f"taux de jalons tenus : {on_time}/{len(PLANNED)} = {100 * on_time / len(PLANNED):.0f} %")
+```
+
+![Exercice 1, frise exacte des cinq jalons de S0 à S36 : losanges creux aux dates prévues (S6, S12, S16, S30, S34), losanges pleins aux dates réelles ; GO, commande et réception verts (tenus), plan approuvé orange à S14 (+2 semaines) et bilan orange à S35 (+1 semaine) ; taux de jalons tenus 3 / 5 = 60 %](img/cycle-de-vie-jalons-tenus.svg)
+
+**Sur le graphe.**
+
+- **Losanges verts.** Le GO, la commande et la réception tombent sur leur date prévue.
+- **Losanges orange.** Le plan approuvé glisse de deux semaines, le bilan d'une.
+- **Interprétation.** Un taux de 60 % ne dit pas tout : il faut regarder quels jalons glissent. Ici, aucun n'a décalé la réception.
+
+## Exercice 2 — Reconnaître phases, jalons et livrables
+
+**Difficulté : 2/5**
 
 Le projet « magasin d'outillage » d'une usine va de la semaine S1 à la semaine S33. On relève :
 
@@ -333,7 +404,7 @@ print(f"durées des phases : {durations} semaines ; total = {sum(durations)}")
 print(f"part de l'étude coupée par un GO à S7 : {(9 - 7) / durations[0]:.0%}")
 ```
 
-![Correction de l'exercice 1 : les quatre phases en bandes bleues sur 32 semaines (8 + 5 + 16 + 3), jalons violets GO / NO-GO à S9, plan approuvé à S14, réception à S30 et bilan à S33](img/cycle-de-vie-ex1-phases.svg)
+![Correction de l'exercice 2 : les quatre phases en bandes bleues sur 32 semaines (8 + 5 + 16 + 3), jalons violets GO / NO-GO à S9, plan approuvé à S14, réception à S30 et bilan à S33](img/cycle-de-vie-ex1-phases.svg)
 
 **Sur le graphe.**
 
@@ -341,7 +412,9 @@ print(f"part de l'étude coupée par un GO à S7 : {(9 - 7) / durations[0]:.0%}"
 - **Jalon GO.** Il tombe 8 semaines après le début de l'étude.
 - **Interprétation.** Avancer le GO à S7 couperait 25 % de l'étude, précisément la part où se détectent les erreurs de besoin.
 
-## Exercice 2 — Le pouvoir de décision au fil des jalons
+## Exercice 3 — Le pouvoir de décision au fil des jalons
+
+**Difficulté : 3/5**
 
 On reprend le projet Technoplast : budget de 480 k€, réparti en 75, 60, 315 et 30 k€ sur les quatre phases.
 
@@ -399,7 +472,7 @@ for milestone, amount in phases.items():
 print(f"reste à engager au plan approuvé : {BUDGET - 135} k€ ; rapport 3000/75 = {3000 / 75:.0f}")
 ```
 
-![Correction de l'exercice 2 : barres bleues des budgets de phase (75, 60, 315, 30 k€) et ligne orange du budget engagé cumulé aux jalons (75 k€ soit 15,6 %, 135 k€ soit 28,1 %, 450 k€ soit 93,8 %, 480 k€ soit 100 %)](img/cycle-de-vie-ex2-budget.svg)
+![Correction de l'exercice 3 : barres bleues des budgets de phase (75, 60, 315, 30 k€) et ligne orange du budget engagé cumulé aux jalons (75 k€ soit 15,6 %, 135 k€ soit 28,1 %, 450 k€ soit 93,8 %, 480 k€ soit 100 %)](img/cycle-de-vie-ex2-budget.svg)
 
 **Sur le graphe.**
 
@@ -407,7 +480,173 @@ print(f"reste à engager au plan approuvé : {BUDGET - 135} k€ ; rapport 3000/
 - **Part de la phase 3.** $315/480 \approx 65{,}6\,\%$ du budget s'engage pendant cette seule phase.
 - **Interprétation.** La pente est le portrait du pouvoir de décision : douce avant M5, presque verticale ensuite. Un comité qui veut garder la main arbitre avant la montée.
 
-## Exercice 3 — Trancher une porte GO / NO-GO (exercice pivot : décision)
+## Exercice 4 — Payer une revue de besoin pour éviter la règle 1-10-100
+
+**Difficulté : 3/5**
+
+Sur le projet Technoplast, l'ingénieur méthodes estime à $p = 0{,}3$ la probabilité que le besoin contienne une erreur du type « pics saisonniers oubliés ». D'après la règle 2, cette erreur coûte 3 k€ si on la corrige en phase 1 et 300 k€ si on la découvre en phase 3.
+
+Le chef de projet propose une revue de besoin en phase 1, avec deux utilisateurs extérieurs : elle coûte 6 k€ et détecte l'erreur, si elle existe, dans 80 % des cas.
+
+1. Calculer le coût espéré de l'erreur sans revue, si elle n'est découverte qu'en phase 3.
+2. Calculer le coût espéré avec la revue, revue comprise.
+3. À partir de quel taux de détection la revue devient-elle rentable ?
+
+**Solution.**
+
+1. **Sans revue.** $0{,}3 \times 300 = 90$ k€ espérés.
+
+2. **Avec revue.** On paie la revue, puis on corrige à 3 k€ les erreurs trouvées et à 300 k€ celles qui passent : $6 + 0{,}3 \times 0{,}8 \times 3 + 0{,}3 \times 0{,}2 \times 300 = 6 + 0{,}72 + 18 = 24{,}72$ k€. La revue fait gagner 65,28 k€ espérés.
+
+3. **Seuil.** Avec un taux de détection $d$, la revue est rentable dès que $6 + 0{,}9\,d + 90\,(1 - d) \leq 90$, soit $d \geq 6/89{,}1 \approx 6{,}7$ %. Même une revue médiocre se paie.
+
+::: demonstration
+
+**Données.** $p = 0{,}3$ ; $C_1 = 3$ k€ ; $C_3 = 300$ k€ ; coût de la revue $c = 6$ k€ ; taux de détection $d = 0{,}8$.
+
+**On cherche.** Les coûts espérés sans et avec revue, et le taux de détection minimal.
+
+**Raisonnement.** Démonstration directe : le coût espéré est la somme, sur chaque issue, du coût multiplié par sa probabilité ; une erreur existe avec la probabilité $p$, puis elle est trouvée avec la probabilité $d$ ou passe avec $1 - d$.
+
+Sans revue, l'erreur éventuelle est toujours découverte en phase 3 :
+
+$$E_0 = p \times C_3 = 0{,}3 \times 300 = 90$$
+
+Avec la revue, on ajoute son coût certain aux deux issues possibles de l'erreur :
+
+$$E_d = c + p\,d\,C_1 + p\,(1 - d)\,C_3 = 6 + 0{,}72 + 18 = 24{,}72$$
+
+On cherche ensuite le $d$ pour lequel $E_d \leq E_0$. On développe $p\,(1 - d)\,C_3 = 90 - 90\,d$, puis on simplifie les 90 des deux membres :
+
+$$6 + 0{,}9\,d - 90\,d \leq 0 \qquad d \geq \frac{6}{89{,}1} \approx 0{,}067$$
+
+**Conclusion.** La revue ramène le coût espéré de 90 à 24,72 k€ ; elle est rentable dès qu'elle détecte 6,7 % des erreurs.
+
+:::
+
+```python run
+ERROR_PROBABILITY = 0.3
+COST_PHASE_1 = 3.0      # k€
+COST_PHASE_3 = 300.0    # k€
+REVIEW_COST = 6.0       # k€
+DETECTION = 0.8
+
+
+def expected_cost(detection, review):
+    found = ERROR_PROBABILITY * detection * COST_PHASE_1
+    missed = ERROR_PROBABILITY * (1 - detection) * COST_PHASE_3
+    return review + found + missed
+
+
+def fr(value, digits):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+without = expected_cost(0.0, 0.0)
+with_review = expected_cost(DETECTION, REVIEW_COST)
+threshold = REVIEW_COST / (ERROR_PROBABILITY * (COST_PHASE_3 - COST_PHASE_1))
+print(f"sans revue : {fr(without, 2)} k€")
+print(f"avec revue : {fr(with_review, 2)} k€, gain {fr(without - with_review, 2)} k€")
+print(f"rentable dès d = {fr(100 * threshold, 1)} %")
+```
+
+![Exercice 4, graphe exact du coût espéré en k€ en fonction du taux de détection d de la revue, de 0 à 100 % : droite bleue avec revue, de 96 k€ à d = 0 à 6,9 k€ à d = 100 % ; tirets rouges sans revue à 90 k€ ; croisement à d ≈ 6,7 % ; point vert à d = 80 %, 24,72 k€](img/cycle-de-vie-revue-besoin.svg)
+
+**Sur le graphe.**
+
+- **Tirets rouges.** Sans revue, le coût espéré reste à 90 k€.
+- **Droite bleue.** Chaque point de détection gagné retire 0,891 k€ ; à $d = 80$ %, on tombe à 24,72 k€.
+- **Croisement.** Au-delà de 6,7 % de détection, la revue est moins chère que l'absence de revue.
+- **Interprétation.** La règle 1-10-100 rend la phase 1 presque toujours rentable à renforcer : c'est le facteur 100 entre $C_1$ et $C_3$ qui décide.
+
+## Exercice 5 — Ce que coûte une équipe en plateau
+
+**Difficulté : 4/5**
+
+Un projet de cellule d'usinage dure 11 mois. Le chef de projet écrit la ligne de vie de l'équipe, phase par phase :
+
+| Phase | Durée (mois) | Effectif |
+|---|---|---|
+| 1 — Cadrage | 2 | 2 |
+| 2 — Planification | 2 | 5 |
+| 3 — Réalisation | 6 | 9 |
+| 4 — Clôture | 1 | 3 |
+
+Une personne coûte 5 k€ par mois. Le directeur d'usine propose, « pour la simplicité », d'affecter les 9 personnes du pic pendant les 11 mois.
+
+1. Calculer la charge de la ligne de vie en cloche, en personnes-mois, et son coût.
+2. Calculer la charge et le coût de l'équipe en plateau ; en déduire le gaspillage et le taux d'occupation du plateau.
+3. Dans la cloche, le bureau d'études (2 des 9 personnes de la phase 3) reste rattaché toute la phase, alors que les plans sont gelés après 2 mois. Combien coûte cet oubli de sortie ?
+
+**Solution.**
+
+1. **Cloche.** $2 \times 2 + 2 \times 5 + 6 \times 9 + 1 \times 3 = 71$ personnes-mois, soit $71 \times 5 = 355$ k€.
+
+2. **Plateau.** $9 \times 11 = 99$ personnes-mois, soit 495 k€ : 140 k€ de plus, +39,4 %. Le plateau n'est occupé qu'à $71/99 \approx 71{,}7$ % : plus d'un quart du temps payé ne sert à rien.
+
+3. **Sortie oubliée.** 2 personnes pendant les 4 derniers mois de la phase 3 : 8 personnes-mois, soit 40 k€ inutiles.
+
+::: demonstration
+
+**Données.** Durées $d = (2, 2, 6, 1)$ mois ; effectifs $n = (2, 5, 9, 3)$ ; coût unitaire 5 k€ par personne et par mois ; pic de 9 personnes.
+
+**On cherche.** Les charges en cloche et en plateau, leur écart, le taux d'occupation et le coût de la sortie oubliée.
+
+**Raisonnement.** Démonstration directe : la charge d'une phase est son effectif multiplié par sa durée ; la charge du projet est la somme des charges des phases.
+
+Charge de la cloche, phase par phase :
+
+$$Q = \sum d_i\,n_i = 4 + 10 + 54 + 3 = 71 \text{ personnes-mois}$$
+
+Le plateau garde le pic pendant toute la durée :
+
+$$Q_p = 9 \times 11 = 99 \text{ personnes-mois}$$
+
+L'écart vaut $99 - 71 = 28$ personnes-mois, soit $28 \times 5 = 140$ k€. Rapporté à la cloche, il donne $28/71 \approx 39{,}4$ % ; le taux d'occupation du plateau est le rapport des charges :
+
+$$\frac{Q}{Q_p} = \frac{71}{99} \approx 0{,}717$$
+
+Le bureau d'études reste $6 - 2 = 4$ mois de trop, à 2 personnes : $2 \times 4 \times 5 = 40$ k€.
+
+**Conclusion.** La cloche coûte 355 k€, le plateau 495 k€ (+140 k€, occupation 71,7 %) ; une seule sortie oubliée coûte déjà 40 k€.
+
+:::
+
+```python run
+DURATIONS = [2, 2, 6, 1]        # mois
+HEADCOUNTS = [2, 5, 9, 3]       # personnes
+MONTHLY_COST = 5.0              # k€ par personne et par mois
+DESIGN_OFFICE = 2               # personnes
+FROZEN_AFTER = 2                # mois de phase 3
+
+
+def fr(value, digits):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+bell = sum(d * n for d, n in zip(DURATIONS, HEADCOUNTS))
+plateau = max(HEADCOUNTS) * sum(DURATIONS)
+print(f"cloche : {bell} personnes-mois, {fr(bell * MONTHLY_COST, 0)} k€")
+print(f"plateau : {plateau} personnes-mois, {fr(plateau * MONTHLY_COST, 0)} k€")
+print(f"gaspillage : {fr((plateau - bell) * MONTHLY_COST, 0)} k€ "
+      f"(+{fr(100 * (plateau - bell) / bell, 1)} %)")
+print(f"occupation du plateau : {fr(100 * bell / plateau, 1)} %")
+late = DESIGN_OFFICE * (DURATIONS[2] - FROZEN_AFTER) * MONTHLY_COST
+print(f"sortie oubliée du bureau d'études : {fr(late, 0)} k€")
+```
+
+![Exercice 5, graphe exact de l'effectif en personnes en fonction du mois, de M0 à M11 : marches bleues de la cloche (2, 5, 9 puis 3 personnes), aire de 71 personnes-mois ; tirets rouges du plateau à 9 personnes, aire de 99 personnes-mois ; zone orange entre les deux, 28 personnes-mois soit 140 k€ ; bande violette de M6 à M10, 2 personnes du bureau d'études restées, 40 k€](img/cycle-de-vie-plateau.svg)
+
+**Sur le graphe.**
+
+- **Marches bleues.** L'aire sous la cloche vaut 71 personnes-mois : c'est ce que le projet consomme vraiment.
+- **Zone orange.** Entre la cloche et le plateau, 28 personnes-mois payées pour attendre.
+- **Bande violette.** Même dans la cloche, le bureau d'études resté de M6 à M10 coûte 40 k€.
+- **Interprétation.** La ligne de vie écrite est un outil de coût, pas seulement d'organisation : chaque entrée et chaque sortie datées valent de l'argent.
+
+## Exercice 6 — Trancher une porte GO / NO-GO
+
+**Difficulté : 4/5**
 
 Au jalon GO / NO-GO de M3, l'étude de faisabilité de Technoplast révèle un risque : le seul prestataire WMS du marché est surchargé et peut retarder la bascule. Trois options sont sur la table :
 
@@ -419,7 +658,7 @@ Au jalon GO / NO-GO de M3, l'étude de faisabilité de Technoplast révèle un r
 2. Calculer le coût espéré et le retard espéré de l'option B.
 3. Recommander une option au comité de pilotage, et préciser ce qui reste non négociable.
 
-![Situation de décision de l'exercice 3 : le jalon GO / NO-GO de M3 ouvre trois portes — option A, GO immédiat avec un risque à p = 0,45 de +90 k€ et +3 mois ; option B, recadrer pour +25 k€ certains avec un risque résiduel p = 0,05 ; option C, NO-GO avec 45 k€ de dédits](img/cycle-de-vie-ex3-decision.svg)
+![Situation de décision de l'exercice 6 : le jalon GO / NO-GO de M3 ouvre trois portes — option A, GO immédiat avec un risque à p = 0,45 de +90 k€ et +3 mois ; option B, recadrer pour +25 k€ certains avec un risque résiduel p = 0,05 ; option C, NO-GO avec 45 k€ de dédits](img/cycle-de-vie-ex3-decision.svg)
 
 **Solution.**
 
@@ -482,7 +721,7 @@ for name, (certain, p) in options.items():
 print("C (NO-GO) : coût certain 45 k€, projet abandonné")
 ```
 
-![Correction de l'exercice 3 : coût espéré de 40,5 k€ pour l'option A, 29,5 k€ pour la B et 45 k€ pour la C ; retard espéré de 1,35 mois pour A, 0,15 mois pour B et projet annulé pour C](img/cycle-de-vie-ex3-couts.svg)
+![Correction de l'exercice 6 : coût espéré de 40,5 k€ pour l'option A, 29,5 k€ pour la B et 45 k€ pour la C ; retard espéré de 1,35 mois pour A, 0,15 mois pour B et projet annulé pour C](img/cycle-de-vie-ex3-couts.svg)
 
 **Sur le graphe.**
 
@@ -490,6 +729,111 @@ print("C (NO-GO) : coût certain 45 k€, projet abandonné")
 - **Barres bleues (B).** $25 + 0{,}05 \times 90 = 29{,}5$ k€ et $0{,}05 \times 3 = 0{,}15$ mois.
 - **Barre grise (C).** 45 k€ certains, sans retard puisque le projet est abandonné.
 - **Interprétation.** Les écarts A/B (11 k€) et B/C (15,5 k€) sont du même ordre : la décision repose sur la qualité de l'estimation $p = 0{,}45$. D'où l'exigence de la faire estimer par le chef de projet, pas par l'optimisme du sponsor.
+
+## Exercice 7 — Rattraper un mois au jalon « plan approuvé » (exercice pivot : chemin critique et coût espéré)
+
+**Difficulté : 5/5**
+
+Au jalon « plan approuvé » de M5, le planning de Technoplast montre une bascule à M11, alors que la direction l'attend à M10. Chaque mois de retard coûte 20 k€ de manque à gagner. Trois tâches restent, à partir de M5 :
+
+- **R — Pose des rayonnages.** 4 mois, à partir de M5.
+- **P — Paramétrage du WMS.** 3 mois, à partir de M5.
+- **E — Essais intégrés et formation.** 2 mois, après la fin de R et de P.
+
+Le comité de pilotage a trois options :
+
+- **A — Accepter.** On garde le planning et on bascule à M11.
+- **B — Chevaucher.** On commence E un mois avant la fin de R, zone par zone. Avec une probabilité $p = 0{,}3$, un défaut de pose oblige à reprendre une zone : 40 k€ de reprise et un demi-mois de retard.
+- **C — Renforcer.** Deux poseurs de plus pendant 3 mois, à 6 k€ par personne et par mois, ramènent R à 3 mois.
+
+1. Trouver le chemin critique et la date de bascule de chaque option, sans aléa.
+2. Calculer le coût espéré de chaque option.
+3. Recommander une option, et dire jusqu'à quelle probabilité $p$ elle reste la meilleure.
+
+![Exercice 7 : réseau des tâches restantes à partir du jalon de M5, à l'échelle des mois : R, pose des rayonnages, 4 mois (M5 → M9) ; P, paramétrage du WMS, 3 mois (M5 → M8) ; E, essais intégrés, 2 mois après R et P (M9 → M11) ; chemin critique R → E en rouge, marge de 1 mois sur P ; bascule attendue M10 en tirets verts](img/cycle-de-vie-rattrapage-reseau.svg)
+
+**Rappel.** [Waterfall et chemin critique](waterfall-chemin-critique.md) : le chemin critique est la chaîne de dépendances la plus longue du réseau ; il fixe la durée du projet, et seul le raccourcir avance la date de fin.
+
+**Rappel.** [Probabilités conditionnelles et loi binomiale](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : l'espérance d'une variable aléatoire est la moyenne de ses valeurs pondérées par leurs probabilités.
+
+**Solution.**
+
+1. **Chemins.** Sans changement, R → E dure $4 + 2 = 6$ mois et P → E 5 mois : le chemin critique est R → E, bascule à M11.
+
+   B ramène R → E à $4 + 2 - 1 = 5$ mois : M10. C ramène R à 3 mois ; R → E et P → E durent alors tous deux 5 mois : M10, avec deux chemins critiques.
+
+2. **Coûts espérés.** A : 20 k€ certains. B : $0{,}3 \times (40 + 0{,}5 \times 20) = 15$ k€. C : $2 \times 3 \times 6 = 36$ k€ certains.
+
+3. **Choix.** B est la moins chère en moyenne. Elle reste meilleure que A tant que $p \times 50 < 20$, soit $p < 0{,}4$ ; C n'est jamais intéressante ici.
+
+**Décision : on choisit B, le chevauchement, à condition de contrôler chaque zone posée avant d'y lancer les essais. Si les premières zones montrent un taux de reprise au-delà de 40 %, on revient à A et l'on annonce M11 : un mois de retard annoncé coûte moins qu'une suite de reprises.**
+
+::: demonstration
+
+**Données.** Durées R = 4, P = 3, E = 2 mois ; départ M5 ; coût du retard 20 k€ par mois ; reprise 40 k€ et 0,5 mois avec $p = 0{,}3$ ; renfort 2 personnes × 3 mois × 6 k€.
+
+**On cherche.** Les dates de bascule et les coûts espérés des trois options, puis le seuil de $p$.
+
+**Raisonnement.** Démonstration directe : la date de fin est le départ plus la longueur du plus long chemin ; le coût espéré d'une option est son coût certain plus la probabilité de l'aléa multipliée par son coût.
+
+Longueur des chemins, sans changement puis avec chevauchement :
+
+$$\max(4 + 2\,;\,3 + 2) = 6 \text{ mois} \qquad \max(4 + 2 - 1\,;\,3 + 2) = 5 \text{ mois}$$
+
+Avec le renfort, R passe à 3 mois, et les deux chemins sont égaux :
+
+$$\max(3 + 2\,;\,3 + 2) = 5 \text{ mois}$$
+
+Le coût de l'aléa de B est la reprise plus le demi-mois de retard, $40 + 0{,}5 \times 20 = 50$ k€. Coûts espérés :
+
+$$E_A = 20 \qquad E_B = 0{,}3 \times 50 = 15 \qquad E_C = 2 \times 3 \times 6 = 36$$
+
+B reste meilleure que A tant que $50\,p < 20$ ; on divise par 50 :
+
+$$p < \frac{20}{50} = 0{,}4$$
+
+**Conclusion.** Le chemin critique R → E fixe la bascule à M11 ; B et C la ramènent à M10. B coûte 15 k€ espérés, A 20 k€ et C 36 k€ : on choisit B tant que la probabilité de reprise reste sous 0,4.
+
+:::
+
+```python run
+START = 5                     # mois
+DURATIONS = {"R": 4, "P": 3, "E": 2}
+DELAY_COST = 20.0             # k€ par mois de retard
+REWORK_PROBABILITY = 0.3
+REWORK_COST = 40.0            # k€
+REWORK_DELAY = 0.5            # mois
+EXTRA_PEOPLE, EXTRA_MONTHS, MONTHLY_COST = 2, 3, 6.0
+
+
+def fr(value, digits):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def finish(r, p, e, overlap=0):
+    return START + max(r + e - overlap, p + e)
+
+
+r, p, e = DURATIONS["R"], DURATIONS["P"], DURATIONS["E"]
+print(f"A : bascule M{finish(r, p, e)}")
+print(f"B : bascule M{finish(r, p, e, overlap=1)}")
+print(f"C : bascule M{finish(r - 1, p, e)}")
+hazard = REWORK_COST + REWORK_DELAY * DELAY_COST
+costs = {"A": DELAY_COST, "B": REWORK_PROBABILITY * hazard,
+         "C": EXTRA_PEOPLE * EXTRA_MONTHS * MONTHLY_COST}
+for name, cost in costs.items():
+    print(f"coût espéré {name} : {fr(cost, 0)} k€")
+print(f"B reste meilleure que A tant que p < {fr(DELAY_COST / hazard, 1)}")
+```
+
+![Exercice 7, graphe exact du coût espéré en k€ en fonction de la probabilité de reprise p, de 0 à 1 : droite bleue de l'option B, 50 p, de 0 à 50 k€ ; tirets orange de l'option A à 20 k€ ; tirets violets de l'option C à 36 k€ ; point vert à p = 0,3, 15 k€ ; croisement A / B à p = 0,4](img/cycle-de-vie-rattrapage-couts.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** Le coût espéré de B croît de 50 k€ par unité de probabilité ; à $p = 0{,}3$, il vaut 15 k€.
+- **Tirets orange.** A coûte 20 k€ quoi qu'il arrive ; la droite bleue la croise à $p = 0{,}4$.
+- **Tirets violets.** C, à 36 k€, reste toujours au-dessus de A : elle n'est jamais la moins chère.
+- **Interprétation.** La décision dépend d'un seul nombre, $p$ : c'est lui qu'il faut mesurer sur les premières zones, plutôt que de débattre des options.
 
 # Ce qu'il faut retenir
 
@@ -532,7 +876,11 @@ print("C (NO-GO) : coût certain 45 k€, projet abandonné")
 | Organiser les entrées et les sorties d'équipe | ligne de vie en cloche, écrite phase par phase | Règle 3 |
 | Mesurer la liberté de décision restante | Budget engagé = somme des phases terminées | Indicateurs |
 | Mesurer la tenue du cadre de gouvernance | Taux de jalons tenus = jalons à l'heure / jalons franchis | Indicateurs |
-| Trancher une porte GO / NO-GO | coût espéré = p(échec) × coût + coûts certains ; GO, recadrer ou NO-GO | Exercice 3 |
+| Trancher une porte GO / NO-GO | coût espéré = p(échec) × coût + coûts certains ; GO, recadrer ou NO-GO | Exercice 6 |
+| Mesurer la tenue des jalons | écart = date réelle − date prévue ; taux = jalons tenus / jalons franchis | Exercice 1 |
+| Décider d'une revue de besoin | coût espéré = revue + p d C₁ + p (1 − d) C₃ | Exercice 4 |
+| Chiffrer une ligne de vie | charge = Σ durée × effectif, en personnes-mois | Exercice 5 |
+| Rattraper un retard à un jalon | raccourcir le chemin critique, puis comparer les coûts espérés | Exercice 7 |
 
 # Ressources et liens
 

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : la machine d&#x27;ensachage sur le banc FAT et les deux PV à signer : EX-014, cadence ≥ 60 sachets/min, 36 lots d&#x27;une minute, moyenne 61,4, écart type 1,8 ; EX-021, rebut ≤ 1 %, 9 rebuts sur 1 200 sachets</title>
+<rect x="1" y="1" width="898" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : deux PV à signer à la FAT</text>
+<rect x="60" y="80" width="300" height="200" rx="10" fill="#6b7280" fill-opacity="0.12" stroke="#1f2937" stroke-width="2"/>
+<rect x="90" y="120" width="120" height="110" rx="6" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<rect x="230" y="190" width="110" height="40" rx="4" fill="#ea580c" fill-opacity="0.25" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="150.0" y="180.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">ensacheuse</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="285.0" y="215.0" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">convoyeur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="262.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">banc FAT, atelier du fournisseur</text>
+<rect x="420" y="80" width="420" height="90" rx="8" fill="#2563eb" fill-opacity="0.1" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="106.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">PV EX-014 : cadence ≥ 60 sachets/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="130.0" font-size="13" fill="#1f2937" text-anchor="start">36 lots d&#x27;une minute</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="152.0" font-size="13" fill="#1f2937" text-anchor="start">x̄ = 61,4 ; s = 1,8</text>
+<rect x="420" y="190" width="420" height="90" rx="8" fill="#7c3aed" fill-opacity="0.1" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="216.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">PV EX-021 : rebut ≤ 1 %</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="240.0" font-size="13" fill="#1f2937" text-anchor="start">1 200 sachets</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="262.0" font-size="13" fill="#1f2937" text-anchor="start">9 rebuts</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="330.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">accepté si l&#x27;intervalle de confiance à 95 % est du bon côté du seuil</text>
+</svg>

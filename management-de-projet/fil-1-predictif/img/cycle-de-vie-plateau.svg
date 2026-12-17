@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 5, graphe exact de l&#x27;effectif en personnes en fonction du mois, de M0 à M11 : marches bleues de la cloche (2, 5, 9 puis 3 personnes), aire de 71 personnes-mois ; tirets rouges du plateau à 9 personnes, aire de 99 personnes-mois ; zone orange entre les deux, 28 personnes-mois soit 140 k€ ; bande violette de M6 à M10, 2 personnes du bureau d&#x27;études restées, 40 k€</title>
+<rect x="1" y="1" width="858" height="458" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="100.0" y1="380.0" x2="720.0" y2="380.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="327.3" x2="720.0" y2="327.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="274.5" x2="720.0" y2="274.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="221.8" x2="720.0" y2="221.8" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="169.1" x2="720.0" y2="169.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="116.4" x2="720.0" y2="116.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="380.0" x2="100.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="156.4" y1="380.0" x2="156.4" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="212.7" y1="380.0" x2="212.7" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="269.1" y1="380.0" x2="269.1" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="325.5" y1="380.0" x2="325.5" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="381.8" y1="380.0" x2="381.8" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="438.2" y1="380.0" x2="438.2" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="494.5" y1="380.0" x2="494.5" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="550.9" y1="380.0" x2="550.9" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="607.3" y1="380.0" x2="607.3" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="663.6" y1="380.0" x2="663.6" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="720.0" y1="380.0" x2="720.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="96.0" y1="380.0" x2="734.0" y2="380.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="384.0" x2="100.0" y2="78.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="736.0" y="385.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">mois</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="84.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">effectif (personnes)</text>
+<line x1="100.0" y1="377.0" x2="100.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="156.4" y1="377.0" x2="156.4" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="156.4" y="398.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="212.7" y1="377.0" x2="212.7" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="212.7" y="398.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="269.1" y1="377.0" x2="269.1" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="269.1" y="398.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<line x1="325.5" y1="377.0" x2="325.5" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="325.5" y="398.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="381.8" y1="377.0" x2="381.8" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="381.8" y="398.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="438.2" y1="377.0" x2="438.2" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="438.2" y="398.0" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<line x1="494.5" y1="377.0" x2="494.5" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="494.5" y="398.0" font-size="12" fill="#374151" text-anchor="middle">7</text>
+<line x1="550.9" y1="377.0" x2="550.9" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.9" y="398.0" font-size="12" fill="#374151" text-anchor="middle">8</text>
+<line x1="607.3" y1="377.0" x2="607.3" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="607.3" y="398.0" font-size="12" fill="#374151" text-anchor="middle">9</text>
+<line x1="663.6" y1="377.0" x2="663.6" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="663.6" y="398.0" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<line x1="720.0" y1="377.0" x2="720.0" y2="383.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="398.0" font-size="12" fill="#374151" text-anchor="middle">11</text>
+<line x1="97.0" y1="380.0" x2="103.0" y2="380.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="384.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="97.0" y1="327.3" x2="103.0" y2="327.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="331.3" font-size="12" fill="#374151" text-anchor="end">2</text>
+<line x1="97.0" y1="274.5" x2="103.0" y2="274.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="278.5" font-size="12" fill="#374151" text-anchor="end">4</text>
+<line x1="97.0" y1="221.8" x2="103.0" y2="221.8" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="225.8" font-size="12" fill="#374151" text-anchor="end">6</text>
+<line x1="97.0" y1="169.1" x2="103.0" y2="169.1" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="173.1" font-size="12" fill="#374151" text-anchor="end">8</text>
+<line x1="97.0" y1="116.4" x2="103.0" y2="116.4" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="120.4" font-size="12" fill="#374151" text-anchor="end">10</text>
+<polygon points="100.0,142.7 720.0,142.7 720.0,300.9 663.6,300.9 663.6,142.7 325.5,142.7 325.5,248.2 212.7,248.2 212.7,327.3 100.0,327.3" fill="#ea580c" fill-opacity="0.22" stroke="none"/>
+<polygon points="100.0,380.0 100.0,327.3 212.7,327.3 212.7,248.2 325.5,248.2 325.5,142.7 663.6,142.7 663.6,300.9 720.0,300.9 720.0,380.0" fill="#2563eb" fill-opacity="0.15" stroke="#2563eb" stroke-width="3"/>
+<rect x="438.2" y="142.7" width="225.5" height="52.7" fill="#7c3aed" fill-opacity="0.35" stroke="#7c3aed" stroke-width="1.5"/>
+<line x1="100.0" y1="142.7" x2="720.0" y2="142.7" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="725.6" y="132.2" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">plateau : 9</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="156.4" y="358.9" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="269.1" y="300.9" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="691.8" y="332.5" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="522.7" y="258.7" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">cloche : 71 personnes-mois</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="522.7" y="279.8" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">355 k€</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.2" y="195.5" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">écart : 28 p.-m.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190.2" y="216.5" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">140 k€</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="550.9" y="179.6" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">bureau d&#x27;études : 40 k€</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : ligne de vie en cloche et équipe en plateau</text>
+</svg>

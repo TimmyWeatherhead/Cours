@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380" font-family="Arial, sans-serif">
-  <title>Graphe — Exercice 2 : barres PV, EV, AC au pointage et jauge des seuils ligne de base, budget total, EAC</title>
+  <title>Graphe — Exercice 3 : barres PV, EV, AC au pointage et jauge des seuils ligne de base, budget total, EAC</title>
   <rect x="4" y="4" width="912" height="372" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 2 — Le pointage EVM et les trois seuils de coût</text>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 3 — Le pointage EVM et les trois seuils de coût</text>
   <text x="30" y="66" text-anchor="start" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Panneau 1 — Pointage : PV 400, EV 360, AC 405 k€</text>
   <line x1="60" y1="300" x2="520" y2="300" stroke="#374151" stroke-width="2"/>
   <rect x="80" y="100" width="110" height="200" fill="#dbeafe" stroke="#2563eb"/>

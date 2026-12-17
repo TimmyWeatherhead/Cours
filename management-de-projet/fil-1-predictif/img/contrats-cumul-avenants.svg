@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4, escalier exact du cumul des sept avenants du contrat de 450 k€ : 6, 14, 26, 33, 38, 42 puis 48 k€ ; seul l&#x27;avenant de 12 k€ dépasse le seuil de comité de 9 k€ ; le septième fait passer le cumul au-delà du seuil d&#x27;alerte de 45 k€ en tirets rouges</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="100.0" y1="370.0" x2="720.0" y2="370.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="346.7" x2="720.0" y2="346.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="323.3" x2="720.0" y2="323.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="300.0" x2="720.0" y2="300.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="276.7" x2="720.0" y2="276.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="253.3" x2="720.0" y2="253.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="230.0" x2="720.0" y2="230.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="206.7" x2="720.0" y2="206.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="183.3" x2="720.0" y2="183.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="160.0" x2="720.0" y2="160.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="136.7" x2="720.0" y2="136.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="113.3" x2="720.0" y2="113.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="100.0" y1="90.0" x2="720.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="96.0" y1="370.0" x2="734.0" y2="370.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="100.0" y1="374.0" x2="100.0" y2="78.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="736.0" y="375.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">avenant</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108.0" y="84.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">k€</text>
+<line x1="97.0" y1="370.0" x2="103.0" y2="370.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="374.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="97.0" y1="323.3" x2="103.0" y2="323.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="327.3" font-size="12" fill="#374151" text-anchor="end">10</text>
+<line x1="97.0" y1="276.7" x2="103.0" y2="276.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="280.7" font-size="12" fill="#374151" text-anchor="end">20</text>
+<line x1="97.0" y1="230.0" x2="103.0" y2="230.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="234.0" font-size="12" fill="#374151" text-anchor="end">30</text>
+<line x1="97.0" y1="183.3" x2="103.0" y2="183.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="187.3" font-size="12" fill="#374151" text-anchor="end">40</text>
+<line x1="97.0" y1="136.7" x2="103.0" y2="136.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="140.7" font-size="12" fill="#374151" text-anchor="end">50</text>
+<line x1="97.0" y1="90.0" x2="103.0" y2="90.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="94.0" y="94.0" font-size="12" fill="#374151" text-anchor="end">60</text>
+<rect x="154.2" y="342.0" width="46.5" height="28.0" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="177.5" y="330.3" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="177.5" y="388.7" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<rect x="231.8" y="304.7" width="46.5" height="37.3" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<line x1="200.8" y1="342.0" x2="231.8" y2="342.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="255.0" y="293.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">14</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="255.0" y="388.7" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<rect x="309.2" y="248.7" width="46.5" height="56.0" fill="#ea580c" fill-opacity="0.35" stroke="#ea580c" stroke-width="2"/>
+<line x1="278.2" y1="304.7" x2="309.2" y2="304.7" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="332.5" y="237.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">26</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="332.5" y="388.7" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<rect x="386.8" y="216.0" width="46.5" height="32.7" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<line x1="355.8" y1="248.7" x2="386.8" y2="248.7" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="204.3" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">33</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="388.7" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<rect x="464.2" y="192.7" width="46.5" height="23.3" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<line x1="433.2" y1="216.0" x2="464.2" y2="216.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="487.5" y="181.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">38</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="487.5" y="388.7" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">5</text>
+<rect x="541.8" y="174.0" width="46.5" height="18.7" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
+<line x1="510.8" y1="192.7" x2="541.8" y2="192.7" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="538.7" y="188.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">42</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="565.0" y="388.7" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">6</text>
+<rect x="619.2" y="146.0" width="46.5" height="28.0" fill="#dc2626" fill-opacity="0.35" stroke="#dc2626" stroke-width="2"/>
+<line x1="588.2" y1="174.0" x2="619.2" y2="174.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="642.5" y="134.3" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">48</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="642.5" y="388.7" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">7</text>
+<line x1="100.0" y1="160.0" x2="720.0" y2="160.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="123.2" y="153.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">alerte sponsor : 45</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="305.4" y="267.3" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">12 &gt; 9 : comité</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : cumul des avenants du contrat de 450 k€</text>
+</svg>

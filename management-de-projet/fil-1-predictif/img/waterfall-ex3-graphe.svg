@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" font-family="Arial, Helvetica, sans-serif">
-  <title>Exercice 3 : escalier de la durée du chemin critique, de 70 à 60 jours, cible de 60 jours atteinte au troisième levier, option à 58 jours en pointillés</title>
+  <title>Exercice 6 : escalier de la durée du chemin critique, de 70 à 60 jours, cible de 60 jours atteinte au troisième levier, option à 58 jours en pointillés</title>
   <rect x="2" y="2" width="916" height="416" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
-  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">8. Exercice 3 — la durée critique descend au fil des leviers</text>
+  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">8. Exercice 6 — la durée critique descend au fil des leviers</text>
 
   <!-- échelle : 20 px par jour, 70 j à y = 100 -->
   <line x1="100" y1="300" x2="860" y2="300" stroke="#dc2626" stroke-width="2" stroke-dasharray="7,5"/>

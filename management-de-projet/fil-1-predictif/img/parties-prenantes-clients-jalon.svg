@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : cinq cartes de clients pilotes devant le jalon de lancement, chacune avec sa probabilité de signature 0,8 sans atelier et 0,95 avec atelier à 4 k€ ; règle du jalon : au moins 4 signatures sur 5, sinon 180 k€ de retard</title>
+<rect x="1" y="1" width="898" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : cinq clients pilotes devant le jalon</text>
+<rect x="70" y="70" width="120" height="96" rx="8" fill="#2563eb" fill-opacity="0.10" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="96.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">client 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="124.0" font-size="12" fill="#1f2937" text-anchor="middle">sans atelier : 0,8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="148.0" font-size="12" fill="#059669" text-anchor="middle">atelier : 0,95</text>
+<line x1="130.0" y1="172.0" x2="360.2" y2="220.0" stroke="#6b7280" stroke-width="2"/>
+<polygon points="370.0,222.0 359.2,224.9 361.2,215.1" fill="#6b7280"/>
+<rect x="220" y="70" width="120" height="96" rx="8" fill="#2563eb" fill-opacity="0.10" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="96.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">client 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="124.0" font-size="12" fill="#1f2937" text-anchor="middle">sans atelier : 0,8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="280.0" y="148.0" font-size="12" fill="#059669" text-anchor="middle">atelier : 0,95</text>
+<line x1="280.0" y1="172.0" x2="398.2" y2="218.3" stroke="#6b7280" stroke-width="2"/>
+<polygon points="407.5,222.0 396.4,223.0 400.0,213.7" fill="#6b7280"/>
+<rect x="370" y="70" width="120" height="96" rx="8" fill="#2563eb" fill-opacity="0.10" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="96.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">client 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="124.0" font-size="12" fill="#1f2937" text-anchor="middle">sans atelier : 0,8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="148.0" font-size="12" fill="#059669" text-anchor="middle">atelier : 0,95</text>
+<line x1="430.0" y1="172.0" x2="442.1" y2="212.4" stroke="#6b7280" stroke-width="2"/>
+<polygon points="445.0,222.0 437.3,213.9 446.9,211.0" fill="#6b7280"/>
+<rect x="520" y="70" width="120" height="96" rx="8" fill="#2563eb" fill-opacity="0.10" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="96.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">client 4</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="124.0" font-size="12" fill="#1f2937" text-anchor="middle">sans atelier : 0,8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="148.0" font-size="12" fill="#059669" text-anchor="middle">atelier : 0,95</text>
+<line x1="580.0" y1="172.0" x2="491.4" y2="217.4" stroke="#6b7280" stroke-width="2"/>
+<polygon points="482.5,222.0 489.1,213.0 493.7,221.9" fill="#6b7280"/>
+<rect x="670" y="70" width="120" height="96" rx="8" fill="#2563eb" fill-opacity="0.10" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="96.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">client 5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="124.0" font-size="12" fill="#1f2937" text-anchor="middle">sans atelier : 0,8</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="730.0" y="148.0" font-size="12" fill="#059669" text-anchor="middle">atelier : 0,95</text>
+<line x1="730.0" y1="172.0" x2="529.7" y2="219.7" stroke="#6b7280" stroke-width="2"/>
+<polygon points="520.0,222.0 528.6,214.8 530.9,224.5" fill="#6b7280"/>
+<rect x="300" y="226" width="300" height="44" rx="8" fill="#ea580c" fill-opacity="0.18" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="254.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">jalon : au moins 4 signatures sur 5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="300.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">atelier : 4 k€ par client ; jalon bloqué : 180 k€ de retard</text>
+</svg>
