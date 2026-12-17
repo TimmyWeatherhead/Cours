@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="Arial, sans-serif">
-  <title>Dessin — Exercice 3 : situation des réserves, risques résiduels et trois options de décision</title>
+  <title>Dessin — Exercice 6 : situation des réserves, risques résiduels et trois options de décision</title>
   <rect x="4" y="4" width="912" height="462" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 3 — Décider à 3 mois de la fin : réserve presque vide, risques résiduels</text>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 6 — Décider à 3 mois de la fin : réserve presque vide, risques résiduels</text>
   <rect x="60" y="52" width="108" height="30" fill="#ffedd5" stroke="#ea580c"/>
   <text x="176" y="72" text-anchor="start" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">réserve pour imprévus restante : 60 k€ (chef de projet)</text>
   <rect x="60" y="92" width="108" height="30" fill="#ede9fe" stroke="#7c3aed"/>
