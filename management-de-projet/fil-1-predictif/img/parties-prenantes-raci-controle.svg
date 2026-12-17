@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1, grille RACI des quatre livrables : cahier des charges et PV de réception avec un seul A, en vert ; plan d&#x27;implantation avec deux A (direction et production) et dossier de formation sans A, en rouge ; 2 lignes sur 4 à corriger, soit 50 %</title>
+<rect x="1" y="1" width="858" height="328" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : contrôle du RACI, un seul A par ligne</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="70.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">Chef de projet</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="70.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">Direction</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="70.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">HSE</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="70.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">Qualité</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="70.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">Production</text>
+<rect x="20" y="80" width="820" height="40" rx="5" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="106.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">Cahier des charges</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="106.0" font-size="13" fill="#1f2937" text-anchor="middle">R</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="106.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="106.0" font-size="13" fill="#1f2937" text-anchor="middle">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="106.0" font-size="13" fill="#1f2937" text-anchor="middle">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="106.0" font-size="13" fill="#1f2937" text-anchor="middle">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="106.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">1 A</text>
+<rect x="20" y="126" width="820" height="40" rx="5" fill="#dc2626" fill-opacity="0.12" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="152.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">Plan d&#x27;implantation</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="152.0" font-size="13" fill="#1f2937" text-anchor="middle">R</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="152.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="152.0" font-size="13" fill="#1f2937" text-anchor="middle">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="152.0" font-size="13" fill="#1f2937" text-anchor="middle">I</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="152.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="152.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">2 A</text>
+<rect x="20" y="172" width="820" height="40" rx="5" fill="#dc2626" fill-opacity="0.12" stroke="#dc2626" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="198.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">Dossier de formation</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="198.0" font-size="13" fill="#1f2937" text-anchor="middle">R</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="198.0" font-size="13" fill="#1f2937" text-anchor="middle">I</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="198.0" font-size="13" fill="#1f2937" text-anchor="middle">I</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="198.0" font-size="13" fill="#1f2937" text-anchor="middle">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="198.0" font-size="13" fill="#1f2937" text-anchor="middle">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="198.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">0 A</text>
+<rect x="20" y="218" width="820" height="40" rx="5" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="210.0" y="244.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">PV de réception</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.0" y="244.0" font-size="13" fill="#1f2937" text-anchor="middle">R</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="244.0" font-size="13" fill="#1f2937" text-anchor="middle">I</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="244.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="570.0" y="244.0" font-size="13" fill="#1f2937" text-anchor="middle">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="244.0" font-size="13" fill="#1f2937" text-anchor="middle">C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="244.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">1 A</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="300.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">2 lignes sur 4 à corriger : 50 %</text>
+</svg>

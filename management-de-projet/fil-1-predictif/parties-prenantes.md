@@ -316,7 +316,79 @@ La contre-épreuve vient d'une usine sœur : l'avis HSE n'y avait jamais été d
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Registre et canaux d'une ligne d'embouteillage
+## Exercice 1 — Vérifier un RACI
+
+**Difficulté : 1/5**
+
+Sur le projet de nouvelle ligne, le chef de projet présente ce RACI de quatre livrables :
+
+| Livrable | Chef de projet | Direction | HSE | Qualité | Production |
+|---|---|---|---|---|---|
+| Cahier des charges | R | A | C | C | C |
+| Plan d'implantation | R | A | C | I | A |
+| Dossier de formation | R | I | I | C | C |
+| PV de réception | R | I | A | C | C |
+
+1. Compter les A de chaque ligne.
+2. Quelles lignes ne respectent pas la règle du RACI, et quelle part des livrables cela représente-t-il ?
+3. Proposer une correction pour chacune.
+
+**Solution.**
+
+1. **Comptage.** Cahier des charges : 1 A ; plan d'implantation : 2 A ; dossier de formation : 0 A ; PV de réception : 1 A.
+
+2. **Lignes fautives.** Le plan d'implantation (deux approbateurs, donc plus de décideur) et le dossier de formation (aucun approbateur, donc pas de validation opposable) : 2 livrables sur 4, soit 50 %.
+
+3. **Corrections.** Plan d'implantation : la direction garde le A, la production passe en C. Dossier de formation : la production, qui forme ses opérateurs, devient A.
+
+::: demonstration
+
+**Données.** Quatre lignes ; nombre de A par ligne : 1, 2, 0, 1.
+
+**On cherche.** Les lignes qui n'ont pas exactement un A, et leur part.
+
+**Raisonnement.** Démonstration directe : la règle exige un A et un seul par ligne ; on compare chaque compte à 1.
+
+Deux comptes diffèrent de 1 : celui du plan d'implantation (2) et celui du dossier de formation (0). Leur part vaut :
+
+$$\frac{2}{4} = 0{,}5$$
+
+Après correction, chaque ligne compte un A, et le total des A égale le nombre de livrables :
+
+$$1 + 1 + 1 + 1 = 4$$
+
+**Conclusion.** Deux livrables sur quatre, soit 50 %, violent la règle ; après correction, il y a 4 A pour 4 livrables.
+
+:::
+
+```python run
+RACI = {
+    "cahier des charges": "RACCC",
+    "plan d'implantation": "RACIA",
+    "dossier de formation": "RIICC",
+    "PV de réception": "RIACC",
+}
+
+faulty = 0
+for deliverable, letters in RACI.items():
+    approvers = letters.count("A")
+    status = "conforme" if approvers == 1 else "à corriger"
+    faulty += approvers != 1
+    print(f"{deliverable} : {approvers} A, {status}")
+print(f"livrables à corriger : {faulty} sur {len(RACI)}, soit {100 * faulty / len(RACI):.0f} %")
+```
+
+![Exercice 1, grille RACI des quatre livrables : cahier des charges et PV de réception avec un seul A, en vert ; plan d'implantation avec deux A (direction et production) et dossier de formation sans A, en rouge ; 2 lignes sur 4 à corriger, soit 50 %](img/parties-prenantes-raci-controle.svg)
+
+**Sur le schéma.**
+
+- **Lignes vertes.** Un seul A : la validation a un responsable.
+- **Lignes rouges.** Deux A sur le plan d'implantation, aucun sur le dossier de formation.
+- **Interprétation.** On contrôle un RACI ligne par ligne, en comptant les A : c'est mécanique, et cela évite les livrables que chacun croit validés par un autre.
+
+## Exercice 2 — Registre et canaux d'une ligne d'embouteillage
+
+**Difficulté : 2/5**
 
 Un projet de nouvelle ligne d'embouteillage a identifié 9 parties prenantes. Deux acteurs apparaissent en phase d'études : le bureau de contrôle (valideur réglementaire) et une association de riverains. Chaque canal coûte, comme dans le cours, 2 h par mois à 60 € de l'heure.
 
@@ -392,7 +464,7 @@ print(f"augmentation : {after - before} canaux, {(after - before) * cost_per_cha
 print(f"hausse relative : {(after - before) / before:.0%} pour {2 / 9:.0%} d'acteurs en plus")
 ```
 
-![Graphe — Exercice 1 : les canaux passent de 36 à 9 acteurs, à 55 à 11 et à 78 à 13 ; deux acteurs de plus créent 19 canaux supplémentaires](img/parties-prenantes-exo1-graphe.svg)
+![Graphe — Exercice 2 : les canaux passent de 36 à 9 acteurs, à 55 à 11 et à 78 à 13 ; deux acteurs de plus créent 19 canaux supplémentaires](img/parties-prenantes-exo1-graphe.svg)
 
 **Sur le graphe.**
 
@@ -400,7 +472,9 @@ print(f"hausse relative : {(after - before) / before:.0%} pour {2 / 9:.0%} d'act
 - **Écart.** De la première à la deuxième barre, +19 canaux : plus de la moitié de la première barre.
 - **Interprétation.** La croissance en $n^2$ surprend toujours : +22 % d'acteurs donnent +53 % de canaux.
 
-## Exercice 2 — Le circuit de validation qui fait glisser le projet
+## Exercice 3 — Le circuit de validation qui fait glisser le projet
+
+**Difficulté : 3/5**
 
 Le dossier de qualification d'un produit est relu par 6 valideurs, qui rendent chacun en 4 jours. Aujourd'hui, la relecture est séquentielle (chacun relit la version retouchée par le précédent) et le dossier passe par 3 versions. Un jour de retard au lancement coûte 8 k€ de marge.
 
@@ -457,7 +531,7 @@ print(f"jours gagnés : {sequential - parallel} ; valeur : {(sequential - parall
 print(f"rapport des durées : {sequential // parallel}")
 ```
 
-![Graphe — Exercice 2 : 72 jours de validation séquentielle contre 12 jours en RACI, 60 jours gagnés, soit 480 k€ à 8 k€ par jour](img/parties-prenantes-exo2-graphe.svg)
+![Graphe — Exercice 3 : 72 jours de validation séquentielle contre 12 jours en RACI, 60 jours gagnés, soit 480 k€ à 8 k€ par jour](img/parties-prenantes-exo2-graphe.svg)
 
 **Sur le graphe.**
 
@@ -465,7 +539,187 @@ print(f"rapport des durées : {sequential // parallel}")
 - **Barre verte.** 12 jours : $4 \times 3$.
 - **Interprétation.** $72 / 12 = 6$, le nombre de valideurs : en séquentiel chaque valideur ajouté allonge la durée, en parallèle il ne change rien.
 
-## Exercice 3 — Le client pilote qui menace de bloquer (exercice pivot : décision)
+## Exercice 4 — Le plan de communication tient-il dans l'agenda ?
+
+**Difficulté : 3/5**
+
+Le chef de projet dispose d'un jour par semaine pour communiquer, soit 7 h par semaine et 28 h par mois (4 semaines, 20 jours ouvrés). Il émet lui-même toutes les communications suivantes :
+
+| Acteur | Fréquence | Durée par communication (préparation comprise) |
+|---|---|---|
+| Production | quotidienne | 15 min |
+| Achats | hebdomadaire | 1 h |
+| Fournisseurs | hebdomadaire | 1 h 30 |
+| Maintenance | deux fois par mois | 1 h 30 |
+| Direction | mensuelle | 4 h |
+| Qualité | 4 jalons en 9 mois | 4 h 30 |
+| HSE | 5 livrables en 9 mois | 3 h 36 |
+| Clients pilotes | 4 campagnes en 9 mois | 9 h |
+
+1. Calculer la charge mensuelle de chaque ligne, puis le total.
+2. Le plan tient-il dans les 28 h ? De combien dépasse-t-il ?
+3. Le plan du cours confie les fournisseurs aux achats. Que devient la charge du chef de projet ?
+
+**Solution.**
+
+1. **Charges.** Production $20 \times 0{,}25 = 5$ h ; achats $4 \times 1 = 4$ h ; fournisseurs $4 \times 1{,}5 = 6$ h ; maintenance $2 \times 1{,}5 = 3$ h ; direction 4 h ; qualité $4 \times 4{,}5 / 9 = 2$ h ; HSE $5 \times 3{,}6 / 9 = 2$ h ; clients pilotes $4 \times 9 / 9 = 4$ h. Total : 30 h par mois.
+
+2. **Dépassement.** Non : 30 h pour 28 h disponibles, soit 2 h de trop chaque mois. Un plan qui ne tient pas dans l'agenda sera abandonné en route, en commençant par les acteurs les moins visibles.
+
+3. **Délégation.** Les 6 h des fournisseurs passent aux achats : la charge tombe à 24 h, avec 4 h de marge.
+
+::: demonstration
+
+**Données.** Huit lignes (fréquence, durée) ; 20 jours ouvrés et 4 semaines par mois ; disponibilité 28 h par mois.
+
+**On cherche.** La charge mensuelle totale $Q$, son écart aux 28 h, puis la charge après délégation des fournisseurs.
+
+**Raisonnement.** Démonstration directe : la charge d'une ligne est le nombre de communications par mois multiplié par leur durée ; les fréquences données sur 9 mois sont ramenées au mois.
+
+Les lignes à rythme mensuel ou plus fréquent donnent, en heures :
+
+$$5 + 4 + 6 + 3 + 4 = 22$$
+
+Les lignes données sur 9 mois sont ramenées au mois :
+
+$$\frac{4 \times 4{,}5}{9} + \frac{5 \times 3{,}6}{9} + \frac{4 \times 9}{9} = 2 + 2 + 4 = 8$$
+
+La charge totale vaut $Q = 22 + 8 = 30$ h, soit $30 - 28 = 2$ h de trop. Après délégation des fournisseurs :
+
+$$Q' = 30 - 6 = 24 \leq 28$$
+
+**Conclusion.** Le plan demande 30 h par mois pour 28 h disponibles ; confier les fournisseurs aux achats ramène la charge à 24 h.
+
+:::
+
+```python run
+WORKING_DAYS, WEEKS = 20, 4      # par mois
+AVAILABLE = 28                   # h par mois
+PROJECT_MONTHS = 9
+
+# communications par mois et durée (h)
+LINES = {
+    "production": (WORKING_DAYS, 0.25),
+    "achats": (WEEKS, 1.0),
+    "fournisseurs": (WEEKS, 1.5),
+    "maintenance": (2, 1.5),
+    "direction": (1, 4.0),
+    "qualité": (4 / PROJECT_MONTHS, 4.5),
+    "HSE": (5 / PROJECT_MONTHS, 3.6),
+    "clients pilotes": (4 / PROJECT_MONTHS, 9.0),
+}
+
+
+def fr(value):
+    return f"{value:.1f}".replace(".", ",").replace(",0", "")
+
+
+load = {name: n * hours for name, (n, hours) in LINES.items()}
+for name, hours in load.items():
+    print(f"{name} : {fr(hours)} h")
+total = sum(load.values())
+print(f"total : {fr(total)} h pour {AVAILABLE} h, écart {fr(total - AVAILABLE)} h")
+print(f"après délégation des fournisseurs : {fr(total - load['fournisseurs'])} h")
+```
+
+![Exercice 4, barre exacte empilée de la charge mensuelle de communication du chef de projet, en heures : production 5, achats 4, fournisseurs 6, maintenance 3, direction 4, qualité 2, HSE 2, clients pilotes 4, total 30 h au-delà de la limite de 28 h ; après délégation des fournisseurs aux achats, 24 h](img/parties-prenantes-charge-com.svg)
+
+**Sur le graphe.**
+
+- **Barre du haut.** Les huit charges s'empilent jusqu'à 30 h et dépassent de 2 h la limite rouge.
+- **Barre du bas.** Sans les fournisseurs, elle s'arrête à 24 h.
+- **Interprétation.** Le choix de l'émetteur règle le problème de charge : déléguer une ligne entière vaut mieux que raccourcir toutes les autres.
+
+## Exercice 5 — Organiser les canaux plutôt que les subir
+
+**Difficulté : 4/5**
+
+Le projet compte 11 acteurs. Si chacun parle à tous, il y a $\dfrac{11 \times 10}{2} = 55$ canaux, à 2 h par mois et 60 € de l'heure chacun.
+
+Le chef de projet propose une organisation en cercles : un noyau de 5 acteurs (chef de projet, direction, production, HSE, qualité) échange en réseau complet ; chacun des 6 autres acteurs n'a qu'un canal, vers son interlocuteur du noyau.
+
+1. Calculer le nombre de canaux de l'organisation en cercles.
+2. Calculer l'économie mensuelle, puis sur les 9 mois du projet.
+3. Le projet doit s'étendre à de nouveaux acteurs. À partir de combien d'acteurs un réseau complet dépasse-t-il 100 canaux ?
+
+**Solution.**
+
+1. **Cercles.** Le noyau compte $\dfrac{5 \times 4}{2} = 10$ canaux, plus 6 canaux vers l'extérieur : 16 canaux au lieu de 55.
+
+2. **Économie.** Un canal coûte $2 \times 60 = 120$ € par mois. On passe de $55 \times 120 = 6\,600$ € à $16 \times 120 = 1\,920$ € par mois : 4 680 € par mois, soit 42 120 € sur 9 mois.
+
+3. **Seuil de 100 canaux.** Il faut $n(n-1) > 200$. Pour $n = 14$, $14 \times 13 = 182$ ; pour $n = 15$, $15 \times 14 = 210$. Le réseau complet dépasse 100 canaux dès 15 acteurs (105 canaux).
+
+::: demonstration
+
+**Données.** $n = 11$ acteurs ; noyau de 5 ; 6 acteurs extérieurs ; un canal coûte $2 \times 60 = 120$ € par mois ; projet de 9 mois.
+
+**On cherche.** Le nombre de canaux en cercles, l'économie, et le plus petit entier $n$ tel que $\dfrac{n(n-1)}{2} > 100$.
+
+**Raisonnement.** Démonstration directe pour les canaux et l'économie ; pour le seuil, on résout une inéquation du second degré, puis on retient le premier entier qui la vérifie.
+
+Le nombre de canaux en cercles vaut :
+
+$$\frac{5 \times 4}{2} + 6 = 16$$
+
+L'économie mensuelle, puis sur 9 mois, vaut :
+
+$$(55 - 16) \times 120 = 4\,680 \qquad 4\,680 \times 9 = 42\,120$$
+
+On multiplie les deux membres de $\dfrac{n(n-1)}{2} > 100$ par 2, puis on développe :
+
+$$n^2 - n - 200 > 0$$
+
+Le discriminant vaut $\Delta = 1 + 800 = 801$. La racine positive du trinôme est :
+
+$$n_0 = \frac{1 + \sqrt{801}}{2} \approx 14{,}65$$
+
+Le trinôme est positif au-delà de $n_0$ : le premier entier qui convient est 15, et $\dfrac{15 \times 14}{2} = 105$.
+
+**Conclusion.** L'organisation en cercles ramène les canaux de 55 à 16 et économise 42 120 € sur 9 mois ; un réseau complet dépasse 100 canaux dès 15 acteurs.
+
+:::
+
+```python run
+import math
+
+ACTORS = 11
+CORE = 5
+HOURS_PER_CHANNEL, HOURLY_RATE = 2, 60   # h par mois, € de l'heure
+MONTHS = 9
+LIMIT = 100
+
+
+def channels(n):
+    return n * (n - 1) // 2
+
+
+def euros(value):
+    return f"{value:,} €".replace(",", " ")
+
+
+full = channels(ACTORS)
+circles = channels(CORE) + (ACTORS - CORE)
+cost = HOURS_PER_CHANNEL * HOURLY_RATE
+print(f"réseau complet : {full} canaux ; en cercles : {circles} canaux")
+print(f"économie : {euros((full - circles) * cost)} par mois, "
+      f"{euros((full - circles) * cost * MONTHS)} sur {MONTHS} mois")
+root = (1 + math.sqrt(1 + 8 * LIMIT)) / 2
+first = math.floor(root) + 1
+print(f"racine : {root:.2f}".replace(".", ",") + f" ; dès {first} acteurs : {channels(first)} canaux")
+```
+
+![Exercice 5, graphe exact du nombre de canaux n(n − 1)/2 d'un réseau complet, de 2 à 16 acteurs : 55 canaux à 11 acteurs, 105 à 15 au-delà de la limite de 100 en tirets rouges ; l'organisation en cercles ramène 11 acteurs à 16 canaux](img/parties-prenantes-cercles.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** Le réseau complet grimpe comme $n^2$ : 55 canaux à 11 acteurs, 105 à 15.
+- **Point vert.** Les cercles ramènent les 11 acteurs à 16 canaux, sous la courbe.
+- **Interprétation.** Organiser qui parle à qui coupe la croissance en $n^2$ ; c'est la même idée que le RACI, appliquée à toute la communication.
+
+## Exercice 6 — Le client pilote qui menace de bloquer
+
+**Difficulté : 4/5**
 
 Le jalon de lancement en série est dans 4 semaines. Le client pilote clé (30 % du volume) n'a pas signé le plan de qualification, et son doute est connu. S'il bloque au jalon : 15 jours ouvrés de retard à 12 k€ par jour, soit 180 k€.
 
@@ -479,7 +733,7 @@ Trois options :
 2. Classer les options et choisir.
 3. Qui doit décider, et à quel moment ?
 
-![Dessin — Exercice 3 : trois cartes d'options, A 120 k€ certains, B 15 k€ attendus avec badge décision retenue, C 54 k€ attendus avec un pire cas à 180 k€](img/parties-prenantes-exo3-decision.svg)
+![Dessin — Exercice 6 : trois cartes d'options, A 120 k€ certains, B 15 k€ attendus avec badge décision retenue, C 54 k€ attendus avec un pire cas à 180 k€](img/parties-prenantes-exo3-decision.svg)
 
 **Solution.**
 
@@ -538,6 +792,101 @@ for option, value in sorted(expected.items(), key=lambda item: item[1]):
 - **Carte C.** 54 k€ attendus, mais un pire cas de 180 k€ en dernière ligne.
 - **Interprétation.** On lit les cartes sur deux axes, dépense attendue et date de la décision, jamais sur un seul chiffre.
 
+## Exercice 7 — Faire signer quatre clients pilotes sur cinq (exercice pivot : loi binomiale)
+
+**Difficulté : 5/5**
+
+Le jalon de lancement en série exige qu'au moins 4 des 5 clients pilotes signent le plan de qualification. Sans action, chaque client signe avec la probabilité 0,8, indépendamment des autres. Si le jalon est bloqué, le retard coûte 180 k€.
+
+Un atelier individuel avec un client coûte 4 k€ et porte sa probabilité de signature à 0,95. Le comité hésite entre trois options : aucun atelier, des ateliers avec les 3 clients les plus gros, ou des ateliers avec les 5 clients.
+
+1. Sans atelier, on note $X$ le nombre de clients qui signent. Donner sa loi, puis calculer $P(X \geq 4)$ et le coût espéré du blocage.
+2. Avec les 5 ateliers, calculer la probabilité de passer le jalon, puis le coût espéré total.
+3. Avec 3 ateliers seulement, calculer la probabilité de passer le jalon et le coût espéré total. Quelle option retenir ?
+
+![Exercice 7 : cinq cartes de clients pilotes devant le jalon de lancement, chacune avec sa probabilité de signature 0,8 sans atelier et 0,95 avec atelier à 4 k€ ; règle du jalon : au moins 4 signatures sur 5, sinon 180 k€ de retard](img/parties-prenantes-clients-jalon.svg)
+
+**Rappel.** [Probabilités conditionnelles et loi binomiale](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : le nombre de succès dans $n$ épreuves indépendantes de même probabilité $p$ suit la loi binomiale $\mathcal{B}(n\,;\,p)$, avec $P(X = k) = \binom{n}{k} p^k (1 - p)^{n - k}$.
+
+**Rappel.** [PMBOK](pmbok.md) : la valeur monétaire espérée (EMV) d'un risque est sa probabilité multipliée par son impact ; on l'ajoute au coût certain d'une option pour la comparer aux autres.
+
+**Solution.**
+
+1. **Sans atelier.** $X$ suit la loi $\mathcal{B}(5\,;\,0{,}8)$. $P(X = 5) = 0{,}8^5 \approx 0{,}328$ et $P(X = 4) = 5 \times 0{,}8^4 \times 0{,}2 \approx 0{,}410$, d'où $P(X \geq 4) \approx 0{,}737$. Le jalon est bloqué avec la probabilité 0,263 : coût espéré $0{,}263 \times 180 \approx 47{,}3$ k€.
+
+2. **Cinq ateliers.** Avec $p = 0{,}95$ : $0{,}95^5 + 5 \times 0{,}95^4 \times 0{,}05 \approx 0{,}977$. Coût espéré : $20 + 0{,}023 \times 180 \approx 24{,}1$ k€.
+
+3. **Trois ateliers.** La loi n'est plus binomiale : 3 clients à 0,95, 2 à 0,8. Tous signent avec la probabilité $0{,}95^3 \times 0{,}8^2 \approx 0{,}549$ ; un seul refuse avec la probabilité $0{,}087 + 0{,}274 = 0{,}361$. Le jalon passe avec la probabilité 0,910 : coût espéré $12 + 0{,}090 \times 180 \approx 28{,}3$ k€.
+
+**Décision : le comité finance les 5 ateliers (20 k€). Leur coût espéré, 24,1 k€, est le plus bas des trois options, et le jalon passe 98 fois sur 100.**
+
+::: demonstration
+
+**Données.** 5 clients indépendants ; probabilité de signature 0,8 sans atelier, 0,95 avec ; atelier 4 k€ ; seuil de 4 signatures ; blocage 180 k€.
+
+**On cherche.** $P(X \geq 4)$ dans les trois options, puis le coût espéré total de chacune.
+
+**Raisonnement.** Démonstration directe : on calcule $P(X \geq 4) = P(X = 4) + P(X = 5)$ par la loi binomiale, ou par les produits de probabilités indépendantes quand les clients n'ont pas la même probabilité ; le coût espéré additionne les ateliers et la probabilité de blocage multipliée par 180 k€.
+
+Sans atelier, avec la loi $\mathcal{B}(5\,;\,0{,}8)$ :
+
+$$P(X \geq 4) = 5 \times 0{,}8^4 \times 0{,}2 + 0{,}8^5 = 0{,}409\,6 + 0{,}327\,68 = 0{,}737\,28$$
+
+Le coût espéré vaut alors $(1 - 0{,}737\,28) \times 180 \approx 47{,}3$ k€. Avec les 5 ateliers, la loi devient $\mathcal{B}(5\,;\,0{,}95)$ :
+
+$$P(X \geq 4) = 5 \times 0{,}95^4 \times 0{,}05 + 0{,}95^5 \approx 0{,}203\,6 + 0{,}773\,8 = 0{,}977\,4$$
+
+Le coût espéré vaut $20 + 0{,}022\,6 \times 180 \approx 24{,}1$ k€. Avec 3 ateliers, on additionne les cas « tous signent », « un client avec atelier refuse » et « un client sans atelier refuse » :
+
+$$0{,}95^3 \times 0{,}8^2 + 3 \times 0{,}05 \times 0{,}95^2 \times 0{,}8^2 + 2 \times 0{,}2 \times 0{,}8 \times 0{,}95^3 \approx 0{,}548\,7 + 0{,}086\,6 + 0{,}274\,4 = 0{,}909\,7$$
+
+Le coût espéré vaut $12 + 0{,}090\,3 \times 180 \approx 28{,}3$ k€.
+
+**Conclusion.** Les coûts espérés valent 47,3 k€ sans atelier, 28,3 k€ avec 3 ateliers et 24,1 k€ avec 5 ateliers : les 5 ateliers sont la meilleure option.
+
+:::
+
+```python run
+from itertools import product
+
+N_CLIENTS = 5
+P_BASE, P_WORKSHOP = 0.8, 0.95
+WORKSHOP_COST = 4      # k€ par client
+REQUIRED = 4           # signatures
+BLOCK_COST = 180       # k€
+
+
+def fr(value, digits):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def p_pass(probabilities):
+    """Probability that at least REQUIRED independent clients sign."""
+    total = 0.0
+    for outcome in product([False, True], repeat=len(probabilities)):
+        if sum(outcome) >= REQUIRED:
+            weight = 1.0
+            for p, signs in zip(probabilities, outcome):
+                weight *= p if signs else 1 - p
+            total += weight
+    return total
+
+
+for workshops in (0, 3, 5):
+    probs = [P_WORKSHOP] * workshops + [P_BASE] * (N_CLIENTS - workshops)
+    passing = p_pass(probs)
+    expected = workshops * WORKSHOP_COST + (1 - passing) * BLOCK_COST
+    print(f"{workshops} atelier(s) : P(jalon) = {fr(passing, 4)}, coût espéré {fr(expected, 1)} k€")
+```
+
+![Exercice 7, barres exactes de la loi du nombre de signatures sur 5 clients : sans atelier, loi binomiale de paramètre 0,8, P(X = 4) = 0,410 et P(X = 5) = 0,328 ; avec 5 ateliers, paramètre 0,95, P(X = 4) = 0,204 et P(X = 5) = 0,774 ; zone du jalon franchi à partir de 4 signatures ; probabilités de passer 0,737 et 0,977](img/parties-prenantes-loi-signatures.svg)
+
+**Sur le graphe.**
+
+- **Barres bleues.** Sans atelier, la loi est étalée : 4 et 5 signatures totalisent 0,737, et il reste 0,263 de blocage.
+- **Barres vertes.** Avec 5 ateliers, presque toute la masse est à 5 signatures : 0,977 de chances de passer.
+- **Interprétation.** Le risque de blocage vient de l'addition de petites incertitudes indépendantes ; on le réduit en traitant chaque client, pas seulement le plus gros.
+
 # Ce qu'il faut retenir
 
 - Le registre des parties prenantes ferme la liste des acteurs avec la question « qui peut empêcher la mise en service ? » — pas avec la liste des gens qu'on connaît.
@@ -579,7 +928,11 @@ for option, value in sorted(expected.items(), key=lambda item: item[1]):
 | Chiffrer le risque d'un oubli | Jours de retard × marge/jour + correctifs | Coût du silencieux |
 | Dimensionner la coordination | Canaux $c(n) = n(n-1)/2$ | Dessin 3 |
 | Couper une consultation qui dérape | Validation > 2 × temps de rédaction → RACI | Piège n°3 |
-| Choisir face à un influenceur | Espérance de chaque option, avant le jalon | Exercice 3 |
+| Choisir face à un influenceur | Espérance de chaque option, avant le jalon | Exercice 6 |
+| Contrôler un RACI | Compter les A de chaque ligne : exactement 1 | Exercice 1 |
+| Vérifier qu'un plan de communication est tenable | Charge = fréquence × durée, ramenée au mois, comparée au temps disponible | Exercice 4 |
+| Réduire les canaux | Noyau en réseau complet + un canal par acteur extérieur, ex. 55 → 16 | Exercice 5 |
+| Chiffrer le risque d'un vote « au moins k sur n » | Loi binomiale $P(X \geq k)$, puis coût espéré de chaque option | Exercice 7 |
 
 # Ressources et liens
 

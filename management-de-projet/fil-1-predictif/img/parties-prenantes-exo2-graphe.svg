@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380" font-family="Arial, sans-serif">
-  <title>Graphe — Exercice 2 : validation séquentielle 72 jours contre validation parallèle 12 jours</title>
+  <title>Graphe — Exercice 3 : validation séquentielle 72 jours contre validation parallèle 12 jours</title>
   <rect x="4" y="4" width="912" height="372" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 2 — Validation séquentielle contre validation organisée</text>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 3 — Validation séquentielle contre validation organisée</text>
   <text x="460" y="52" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Dossier de qualification relu par 6 valideurs (4 jours chacun), 3 versions du dossier</text>
   <!-- axe -->
   <line x1="110" y1="310" x2="880" y2="310" stroke="#374151" stroke-width="2"/>
