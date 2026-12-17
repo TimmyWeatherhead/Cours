@@ -1129,7 +1129,7 @@ def check_exercise_levels(course: Course, report: Report) -> None:
 
 
 def check_course_size(course: Course, report: Report) -> None:
-    """A course weighs 45 to 70 Ko (asked by Timmy, 2026-12-17): an error in course_size.folders, a warning elsewhere."""
+    """A course weighs 45 to 100 Ko (asked by Timmy, 2026-12-17): an error in course_size.folders, a warning elsewhere."""
     for finding in course_size.review(course.name, course.path.stat().st_size, COURSE_SIZE):
         add = report.error if finding.blocking else report.warning
         add(finding.code, course.name, 1, finding.message)
