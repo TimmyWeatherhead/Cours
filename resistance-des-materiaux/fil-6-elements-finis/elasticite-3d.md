@@ -426,7 +426,84 @@ L'écart vaut $(48{,}30 - 48{,}28)/48{,}28 \approx 0{,}03$ %, sous la résolutio
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La cale d'acier dans une matrice rigide
+## Exercice 1 — Les deux constantes d'un alliage d'aluminium
+
+**Difficulté : 1/5**
+
+Un bras de robot est en alliage d'aluminium : $E = 70\,000$ MPa et $\nu = 0{,}33$. Un essai de traction simple sur une éprouvette de ce bras donne, sur une jauge collée dans l'axe, $\varepsilon_{xx} = 500$ µm/m.
+
+1. Calculer les coefficients de Lamé $\lambda$ et $\mu$.
+2. Calculer la contrainte $\sigma_{xx}$ dans l'éprouvette.
+3. Calculer les déformations transversales $\varepsilon_{yy}$ et $\varepsilon_{zz}$.
+
+**Solution**
+
+1. **Lamé.** $\lambda \approx 51\,084$ MPa et $\mu = G \approx 26\,316$ MPa.
+2. **Contrainte.** En traction simple, $\sigma_{xx} = E\,\varepsilon_{xx} = 70\,000 \times 500 \times 10^{-6} = 35$ MPa.
+3. **Effet Poisson.** $\varepsilon_{yy} = \varepsilon_{zz} = -\nu\,\varepsilon_{xx} = -165$ µm/m.
+
+::: demonstration
+
+**Données.** $E = 70\,000$ MPa ; $\nu = 0{,}33$ ; traction simple suivant $\vec{x}$ ; $\varepsilon_{xx} = 500 \times 10^{-6}$.
+
+**On cherche.** $\lambda$, $\mu$, $\sigma_{xx}$, $\varepsilon_{yy}$ et $\varepsilon_{zz}$.
+
+**Raisonnement.** Démonstration directe : on applique les formules de Lamé, puis la loi de Hooke en trois dimensions avec une seule contrainte non nulle.
+
+:::: calcul Constantes et traction simple de l'aluminium
+- [3] Coefficient $\lambda$ de Lamé :
+
+  $$\lambda = \frac{E\,\nu}{(1 + \nu)(1 - 2\nu)} = \frac{70\,000 \times 0{,}33}{1{,}33 \times 0{,}34} \approx 51\,084 \text{ MPa}$$
+
+- [4] Module de cisaillement : $\mu = G = 70\,000/(2 \times 1{,}33) \approx 26\,316$ MPa.
+- [4] En traction simple, seule $\sigma_{xx}$ est non nulle : la loi de Hooke donne $\varepsilon_{xx} = \sigma_{xx}/E$.
+- [3] On isole la contrainte :
+
+  $$\sigma_{xx} = E\,\varepsilon_{xx} = 70\,000 \times 500 \times 10^{-6} = 35 \text{ MPa}$$
+
+- [4] Les composantes $yy$ et $zz$ de la loi donnent $\varepsilon_{yy} = \varepsilon_{zz} = -\nu\,\sigma_{xx}/E = -\nu\,\varepsilon_{xx}$.
+- [1] Résultat :
+
+  $$\sigma_{xx} = 35 \text{ MPa} \qquad \varepsilon_{yy} = \varepsilon_{zz} = -0{,}33 \times 500 = -165 \text{ µm/m}$$
+
+::::
+
+**Conclusion.** L'aluminium a $\lambda \approx 51\,084$ MPa et $\mu \approx 26\,316$ MPa. La jauge lit 500 µm/m pour 35 MPa, trois fois moins de contrainte que l'acier au même allongement ; la section se contracte : $\varepsilon_{yy} = \varepsilon_{zz} = -165$ µm/m.
+
+:::
+
+```python run
+YOUNG = 70000.0           # MPa, alliage d'aluminium
+POISSON = 0.33
+STRAIN_XX = 500e-6        # lecture de la jauge axiale
+MICRO = 1e6               # µm/m par unité de déformation
+
+
+def fr(value, digits=0):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+lame = YOUNG * POISSON / ((1 + POISSON) * (1 - 2 * POISSON))
+shear = YOUNG / (2 * (1 + POISSON))
+stress = YOUNG * STRAIN_XX
+transverse = -POISSON * STRAIN_XX
+print(f"lambda = {fr(lame)} MPa, mu = {fr(shear)} MPa")
+print(f"sigma xx = {fr(stress)} MPa")
+print(f"eps yy = eps zz = {fr(transverse * MICRO)} µm/m")
+```
+
+![Exercice 1 : graphes exacts de la contrainte de traction σxx (MPa) en fonction de l'allongement εxx (µm/m), de 0 à 600 µm/m : acier, pente E = 210 000 MPa (gris) ; aluminium, pente E = 70 000 MPa (bleu) ; point de mesure (500 µm/m ; 35 MPa) sur la droite de l'aluminium, à comparer à 105 MPa pour l'acier ; contraction transversale −165 µm/m](img/ela-alu-constantes.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** L'aluminium : 35 MPa pour 500 µm/m.
+- **Droite grise.** L'acier, trois fois plus raide : 105 MPa pour le même allongement.
+- **Point.** La lecture de la jauge, sur la droite de l'aluminium.
+- **Interprétation.** Une jauge mesure un allongement : la contrainte qu'on en tire dépend du matériau, par $E$ et $\nu$.
+
+## Exercice 2 — La cale d'acier dans une matrice rigide
+
+**Difficulté : 2/5**
 
 Pour caler la platine du poteau, on essaie à la presse d'atelier une cale d'acier S235 de 40 × 40 mm et de hauteur 20 mm, sous $\sigma_{zz} = -100$ MPa. On compare deux montages : la cale **libre** sur ses côtés, puis la cale enfoncée dans une **matrice rigide** qui empêche $\varepsilon_{xx}$ et $\varepsilon_{yy}$.
 
@@ -517,7 +594,7 @@ print(f"pression latérale = {sigma_side:.1f} MPa, "
       f"von Mises = {von_mises_die:.1f} MPa")
 ```
 
-![Exercice 1, graphes exacts de la compression −σzz (MPa) en fonction du raccourcissement −εzz (µm/m) d'une cale d'acier : cale libre sur ses côtés, pente E = 210 000 MPa, 476,2 µm/m sous 100 MPa ; cale dans une matrice rigide, pente λ + 2μ = 282 692 MPa, 353,7 µm/m sous 100 MPa, avec une pression latérale σxx = σyy = −42,9 MPa](img/ela-ex1.svg)
+![Exercice 2, graphes exacts de la compression −σzz (MPa) en fonction du raccourcissement −εzz (µm/m) d'une cale d'acier : cale libre sur ses côtés, pente E = 210 000 MPa, 476,2 µm/m sous 100 MPa ; cale dans une matrice rigide, pente λ + 2μ = 282 692 MPa, 353,7 µm/m sous 100 MPa, avec une pression latérale σxx = σyy = −42,9 MPa](img/ela-ex1.svg)
 
 **Sur le graphe.**
 
@@ -525,7 +602,9 @@ print(f"pression latérale = {sigma_side:.1f} MPa, "
 - **Droite rouge.** En matrice, la pente devient $\lambda + 2\mu$, 35 % plus raide : 353,7 µm/m seulement.
 - **Interprétation.** Empêcher l'effet Poisson raidit la cale et la soulage en von Mises : la pression latérale de 42,9 MPa est une contrainte « gratuite ».
 
-## Exercice 2 — L'énergie stockée dans le bras de la potence
+## Exercice 3 — L'énergie stockée dans le bras de la potence
+
+**Difficulté : 3/5**
 
 Le bras est un IPE 180 de $L = 2$ m encastré dans le poteau, chargé de $F = 4\,905$ N au bout ($I_{Gz} = 1\,317$ cm⁴, catalogue du fil 2). On repère un point par $x$, depuis l'encastrement. On néglige l'énergie due à l'effort tranchant (2,3 % de la flexion d'après le cours de Castigliano).
 
@@ -611,7 +690,7 @@ print(f"flèche f = 2U/F = {deflection:.2f} mm")
 print(f"formule du fil 2 : {beam_formula:.2f} mm, écart {abs(gap):.2f} %")
 ```
 
-![Exercice 2, graphe exact de l'énergie de déformation par unité de longueur du bras IPE 180, dU/dx = Mfz(x)²/(2 E IGz), en N·mm/mm, de l'encastrement (x = 0) au bout (x = 2 000 mm) : 17,4 N·mm/mm à l'encastrement, 0 au bout ; l'aire sous la courbe est U = 11 599 N·mm, soit 11,6 J ; flèche 2U/F = 4,73 mm](img/ela-ex2.svg)
+![Exercice 3, graphe exact de l'énergie de déformation par unité de longueur du bras IPE 180, dU/dx = Mfz(x)²/(2 E IGz), en N·mm/mm, de l'encastrement (x = 0) au bout (x = 2 000 mm) : 17,4 N·mm/mm à l'encastrement, 0 au bout ; l'aire sous la courbe est U = 11 599 N·mm, soit 11,6 J ; flèche 2U/F = 4,73 mm](img/ela-ex2.svg)
 
 **Sur le graphe.**
 
@@ -619,13 +698,213 @@ print(f"formule du fil 2 : {beam_formula:.2f} mm, écart {abs(gap):.2f} %")
 - **Aire bleue.** Elle vaut $U \approx 11\,599$ N·mm : les 7/8 sont stockés dans la première moitié du bras.
 - **Interprétation.** L'énergie se loge là où le moment est grand ; c'est elle que les éléments finis rendent minimale.
 
-## Exercice 3 — La rosette du poteau quand l'opérateur pousse (exercice pivot : des allongements mesurés à la contrainte de von Mises)
+## Exercice 4 — La rosette rectangulaire du bâti de presse
+
+**Difficulté : 3/5**
+
+Sur la surface libre d'un bâti de presse en acier ($E = 210\,000$ MPa, $\nu = 0{,}3$), une rosette rectangulaire donne, presse fermée : $\varepsilon_a = 400$ µm/m à 0°, $\varepsilon_b = 300$ µm/m à 45° et $\varepsilon_c = -100$ µm/m à 90°. L'acier a une résistance pratique $R_{pe} = 157$ MPa.
+
+1. Calculer $\varepsilon_{xx}$, $\varepsilon_{yy}$ et $\gamma_{xy}$.
+2. Calculer $\sigma_{xx}$, $\sigma_{yy}$ et $\sigma_{xy}$ en contrainte plane.
+3. Calculer les contraintes principales et la contrainte de von Mises. Le bâti tient-il ?
+
+**Solution**
+
+1. **Déformations.** $\varepsilon_{xx} = 400$ µm/m, $\varepsilon_{yy} = -100$ µm/m, $\gamma_{xy} = 2 \times 300 - 400 + 100 = 300$ µm/m.
+2. **Contraintes.** $\sigma_{xx} \approx 85{,}4$ MPa, $\sigma_{yy} \approx 4{,}6$ MPa, $\sigma_{xy} \approx 24{,}2$ MPa.
+3. **Principales.** Centre 45,0 MPa, rayon 47,1 MPa : $\sigma_1 \approx 92{,}1$ MPa, $\sigma_2 \approx -2{,}1$ MPa ; $\sigma_{\text{éq,VM}} \approx 93{,}2$ MPa $\leq 157$ MPa : le bâti tient.
+
+::: demonstration
+
+**Données.** $\varepsilon_a = 400$, $\varepsilon_b = 300$, $\varepsilon_c = -100$ µm/m ; rosette à 0°, 45°, 90° ; $E = 210\,000$ MPa ; $\nu = 0{,}3$ ; $R_{pe} = 157$ MPa.
+
+**On cherche.** Les déformations, les contraintes en contrainte plane, les contraintes principales et $\sigma_{\text{éq,VM}}$.
+
+**Raisonnement.** Démonstration directe : on inverse la rosette rectangulaire, on applique la matrice de Hooke en contrainte plane, puis le cercle de Mohr et le critère de von Mises.
+
+:::: calcul Dépouillement de la rosette du bâti
+- [3] Rosette rectangulaire : les jauges a et c donnent les deux allongements, la jauge b la distorsion :
+
+  $$\gamma_{xy} = 2\varepsilon_b - \varepsilon_a - \varepsilon_c = 600 - 400 + 100 = 300 \text{ µm/m}$$
+
+- [4] Surface libre : contrainte plane, avec $E/(1 - \nu^2) \approx 230\,769$ MPa et $G \approx 80\,769$ MPa.
+- [3] Contraintes normales, première et deuxième lignes de la matrice $[D]$ :
+
+  $$\sigma_{xx} = 230\,769 \times (400 - 30) \times 10^{-6} \approx 85{,}4 \text{ MPa} \qquad \sigma_{yy} = 230\,769 \times (-100 + 120) \times 10^{-6} \approx 4{,}6 \text{ MPa}$$
+
+- [4] Cisaillement : $\sigma_{xy} = G\,\gamma_{xy} = 80\,769 \times 300 \times 10^{-6} \approx 24{,}2$ MPa.
+- [3] Cercle de Mohr : centre $(\sigma_{xx} + \sigma_{yy})/2 = 45{,}0$ MPa, rayon :
+
+  $$R = \sqrt{\left(\frac{\sigma_{xx} - \sigma_{yy}}{2}\right)^2 + \sigma_{xy}^2} = \sqrt{40{,}4^2 + 24{,}2^2} \approx 47{,}1 \text{ MPa}$$
+
+- [4] Contraintes principales : $\sigma_1 = 45{,}0 + 47{,}1 \approx 92{,}1$ MPa et $\sigma_2 = 45{,}0 - 47{,}1 \approx -2{,}1$ MPa ; la troisième, normale à la surface libre, est nulle.
+- [3] Von Mises en contrainte plane :
+
+  $$\sigma_{\text{éq,VM}} = \sqrt{\sigma_1^2 - \sigma_1\,\sigma_2 + \sigma_2^2} = \sqrt{92{,}1^2 + 92{,}1 \times 2{,}1 + 2{,}1^2} \approx 93{,}2 \text{ MPa}$$
+
+- [4] $93{,}2 \leq R_{pe} = 157$ MPa : le critère est vérifié.
+- [1] Résultat :
+
+  $$\sigma_1 \approx 92{,}1 \text{ MPa} \qquad \sigma_2 \approx -2{,}1 \text{ MPa} \qquad \sigma_{\text{éq,VM}} \approx 93{,}2 \text{ MPa}$$
+
+::::
+
+**Conclusion.** Les trois lectures donnent $\sigma_{xx} \approx 85{,}4$ MPa, $\sigma_{yy} \approx 4{,}6$ MPa et $\sigma_{xy} \approx 24{,}2$ MPa. La contrainte de von Mises vaut 93,2 MPa, sous les 157 MPa admis : le bâti tient, avec une marge de 1,7.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000.0          # MPa
+POISSON = 0.3
+GAUGE_A, GAUGE_B, GAUGE_C = 400e-6, 300e-6, -100e-6   # rosette 0°, 45°, 90°
+ALLOWED = 157.0           # MPa, résistance pratique
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+plane = YOUNG / (1 - POISSON ** 2)
+shear_modulus = YOUNG / (2 * (1 + POISSON))
+gamma = 2 * GAUGE_B - GAUGE_A - GAUGE_C
+sigma_xx = plane * (GAUGE_A + POISSON * GAUGE_C)
+sigma_yy = plane * (GAUGE_C + POISSON * GAUGE_A)
+sigma_xy = shear_modulus * gamma
+centre = (sigma_xx + sigma_yy) / 2
+radius = math.hypot((sigma_xx - sigma_yy) / 2, sigma_xy)
+s1, s2 = centre + radius, centre - radius
+von_mises = math.sqrt(s1 ** 2 - s1 * s2 + s2 ** 2)
+print(f"gamma xy = {fr(gamma * 1e6, 0)} µm/m")
+print(f"sigma xx = {fr(sigma_xx)}, sigma yy = {fr(sigma_yy)}, sigma xy = {fr(sigma_xy)} MPa")
+print(f"centre = {fr(centre)}, rayon = {fr(radius)}, sigma 1 = {fr(s1)}, sigma 2 = {fr(s2)} MPa")
+print(f"von Mises = {fr(von_mises)} MPa pour {fr(ALLOWED, 0)} MPa,"
+      f" marge = {fr(ALLOWED / von_mises, 2)}")
+```
+
+![Exercice 4 : cercle de Mohr exact des contraintes du bâti, σ (MPa) vers la droite et τ (MPa) vers le haut, même échelle : point X (85,4 ; 24,2) de la facette de normale x, point Y (4,6 ; −24,2) de la facette de normale y ; centre 45,0 MPa, rayon 47,1 MPa ; contraintes principales σ1 = 92,1 MPa et σ2 = −2,1 MPa ; von Mises 93,2 MPa](img/ela-rosette-bati.svg)
+
+**Sur le graphe.**
+
+- **Points X et Y.** Les facettes de normales $\vec{x}$ et $\vec{y}$, aux deux bouts d'un diamètre.
+- **Cercle.** Centre 45,0 MPa, rayon 47,1 MPa.
+- **Axe σ.** Le cercle coupe l'axe en $\sigma_1 = 92{,}1$ MPa et $\sigma_2 = -2{,}1$ MPa.
+- **Interprétation.** La jauge b a révélé un cisaillement de 24,2 MPa, qui fait monter la contrainte principale de 85,4 à 92,1 MPa : sans elle, on sous-estimerait le pic.
+
+## Exercice 5 — La semelle de glissière : contrainte plane ou déformation plane ?
+
+**Difficulté : 4/5**
+
+Une semelle de glissière en acier ($E = 210\,000$ MPa, $\nu = 0{,}3$) est comprimée par le chariot. Dans sa section, au point le plus chargé, le calcul donne $\sigma_{xx} = -120$ MPa et $\sigma_{yy} = -40$ MPa, sans cisaillement. Selon le montage, deux modèles sont possibles :
+
+- **semelle longue**, bloquée à ses deux bouts suivant $\vec{z}$ : déformation plane, $\varepsilon_{zz} = 0$ ;
+- **semelle mince**, libre sur ses faces suivant $\vec{z}$ : contrainte plane, $\sigma_{zz} = 0$.
+
+1. En déformation plane, calculer $\sigma_{zz}$, puis $\varepsilon_{xx}$ et $\varepsilon_{yy}$.
+2. En contrainte plane, calculer $\varepsilon_{xx}$, $\varepsilon_{yy}$ et $\varepsilon_{zz}$.
+3. Calculer la contrainte de von Mises dans chaque cas. Quel modèle est le plus sévère, et pourquoi ?
+
+**Solution**
+
+1. **Déformation plane.** $\sigma_{zz} = \nu\,(\sigma_{xx} + \sigma_{yy}) = -48$ MPa ; $\varepsilon_{xx} \approx -445{,}7$ µm/m et $\varepsilon_{yy} \approx 49{,}5$ µm/m.
+2. **Contrainte plane.** $\varepsilon_{xx} \approx -514{,}3$ µm/m, $\varepsilon_{yy} \approx -19{,}0$ µm/m, $\varepsilon_{zz} \approx 228{,}6$ µm/m.
+3. **Von Mises.** 76,3 MPa en déformation plane, 105,8 MPa en contrainte plane : la semelle mince est la plus chargée, car sans $\sigma_{zz}$ l'état de contrainte est plus éloigné d'une compression uniforme.
+
+::: demonstration
+
+**Données.** $\sigma_{xx} = -120$ MPa ; $\sigma_{yy} = -40$ MPa ; cisaillements nuls ; $E = 210\,000$ MPa ; $\nu = 0{,}3$.
+
+**On cherche.** $\sigma_{zz}$ et les déformations dans chaque modèle, puis les deux contraintes de von Mises.
+
+**Raisonnement.** Démonstration directe : on écrit la loi de Hooke en trois dimensions, composante par composante ; l'hypothèse du modèle fixe $\sigma_{zz}$ ou $\varepsilon_{zz}$, puis on applique von Mises aux trois contraintes principales.
+
+:::: calcul Deux modèles plans pour la même semelle
+- [3] Composante $zz$ de la loi de Hooke, nulle en déformation plane :
+
+  $$\varepsilon_{zz} = \frac{1}{E}\left(\sigma_{zz} - \nu\,(\sigma_{xx} + \sigma_{yy})\right) = 0 \qquad \sigma_{zz} = 0{,}3 \times (-160) = -48 \text{ MPa}$$
+
+- [3] Composantes $xx$ et $yy$, avec $\sigma_{zz} = -48$ MPa :
+
+  $$\varepsilon_{xx} = \frac{-120 - 0{,}3 \times (-88)}{210\,000} \approx -445{,}7 \text{ µm/m} \qquad \varepsilon_{yy} = \frac{-40 - 0{,}3 \times (-168)}{210\,000} \approx 49{,}5 \text{ µm/m}$$
+
+- [3] En contrainte plane, $\sigma_{zz} = 0$ ; la loi de Hooke donne :
+
+  $$\varepsilon_{xx} = \frac{-120 + 0{,}3 \times 40}{210\,000} \approx -514{,}3 \text{ µm/m} \qquad \varepsilon_{yy} = \frac{-40 + 0{,}3 \times 120}{210\,000} \approx -19{,}0 \text{ µm/m}$$
+
+- [4] Et $\varepsilon_{zz} = -\nu\,(\sigma_{xx} + \sigma_{yy})/E = 0{,}3 \times 160/210\,000 \approx 228{,}6$ µm/m : la semelle mince gonfle en épaisseur.
+- [3] Sans cisaillement, les trois contraintes normales sont principales. Von Mises en déformation plane, avec $-120$, $-40$ et $-48$ MPa :
+
+  $$\sigma_{\text{éq,VM}} = \sqrt{\frac{(-120 + 40)^2 + (-40 + 48)^2 + (-48 + 120)^2}{2}} = \sqrt{5\,824} \approx 76{,}3 \text{ MPa}$$
+
+- [4] En contrainte plane, avec $-120$, $-40$ et 0 MPa : $\sigma_{\text{éq,VM}} = \sqrt{(80^2 + 40^2 + 120^2)/2} = \sqrt{11\,200} \approx 105{,}8$ MPa.
+- [4] Von Mises ne mesure que l'écart des contraintes principales entre elles : $\sigma_{zz} = -48$ MPa les rapproche et fait baisser la contrainte équivalente.
+- [1] Résultat :
+
+  $$\sigma_{\text{éq,VM}}^{\text{déf. plane}} \approx 76{,}3 \text{ MPa} \qquad \sigma_{\text{éq,VM}}^{\text{contr. plane}} \approx 105{,}8 \text{ MPa}$$
+
+::::
+
+**Conclusion.** Bloquer la semelle en $z$ y fait naître $\sigma_{zz} = -48$ MPa, et la contrainte de von Mises tombe de 105,8 à 76,3 MPa.
+
+Le modèle en contrainte plane est le plus sévère, environ 39 % au-dessus : faute de savoir comment la semelle est tenue, c'est lui qu'on garde.
+
+:::
+
+```python run
+import math
+
+YOUNG = 210000.0          # MPa
+POISSON = 0.3
+SIGMA_XX, SIGMA_YY = -120.0, -40.0   # MPa, sans cisaillement
+MICRO = 1e6               # µm/m par unité de déformation
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def strains(sxx, syy, szz):
+    """Loi de Hooke en trois dimensions, contraintes principales."""
+    exx = (sxx - POISSON * (syy + szz)) / YOUNG
+    eyy = (syy - POISSON * (sxx + szz)) / YOUNG
+    ezz = (szz - POISSON * (sxx + syy)) / YOUNG
+    return exx * MICRO, eyy * MICRO, ezz * MICRO
+
+
+def von_mises(a, b, c):
+    return math.sqrt(((a - b) ** 2 + (b - c) ** 2 + (c - a) ** 2) / 2)
+
+
+models = {
+    "déformation plane": POISSON * (SIGMA_XX + SIGMA_YY),
+    "contrainte plane": 0.0,
+}
+for name, sigma_zz in models.items():
+    exx, eyy, ezz = strains(SIGMA_XX, SIGMA_YY, sigma_zz)
+    vm = von_mises(SIGMA_XX, SIGMA_YY, sigma_zz)
+    print(f"{name} : sigma zz = {fr(sigma_zz)} MPa, von Mises = {fr(vm)} MPa")
+    print(f"  eps xx = {fr(exx)}, eps yy = {fr(eyy)}, eps zz = {fr(ezz)} µm/m")
+```
+
+![Exercice 5 : cercles de Mohr exacts des trois contraintes principales de la semelle, σ (MPa) vers la droite et τ (MPa) vers le haut, même échelle. En bleu, déformation plane : contraintes principales −120, −48 et −40 MPa, grand cercle de rayon 40 MPa, von Mises 76,3 MPa. En rouge, tirets, contrainte plane : −120, −40 et 0 MPa, grand cercle de rayon 60 MPa, von Mises 105,8 MPa](img/ela-semelle-mohr.svg)
+
+**Sur le graphe.**
+
+- **Cercles bleus.** Déformation plane : les trois contraintes principales tiennent entre −120 et −40 MPa.
+- **Cercles rouges.** Contrainte plane : la troisième contrainte, nulle, élargit le grand cercle jusqu'à 0.
+- **Rayons.** 40 MPa contre 60 MPa : le cisaillement maximal croît de moitié.
+- **Interprétation.** Une contrainte de compression supplémentaire peut soulager la matière : seule compte la différence entre les contraintes principales.
+
+## Exercice 6 — La rosette du poteau quand l'opérateur pousse
+
+**Difficulté : 4/5**
 
 On remplace la rosette de l'exemple par une **rosette en delta** (jauges a, b, c à 0°, 60°, 120° de $\vec{x}$, vers $\vec{z}$), au même endroit. La rosette lit $\varepsilon_a = 230$, $\varepsilon_b = 14$ et $\varepsilon_c = -2$ µm/m.
 
 L'opérateur pousse la charge avec $H = 0{,}05\,F \approx 245$ N, horizontalement, vers l'arrière de la figure, suivant $-\vec{z}$ dans le repère du poteau : c'est la poussée suivant $+\vec{z}$ du repère du bras du [cours de flexion déviée](../fil-3-composees/flexion-traction-deviee.md), car $\vec{z}_{\text{bras}} = -\vec{z}_{\text{poteau}}$.
 
-![Montage de l'exercice pivot, à l'échelle : potence d'atelier vue de côté, poteau tube 150 × 150 × 8 de 3 m encastré au sol, bras IPE 180 de 2 m ; au bout, F = 4 905 N vers le bas et la poussée de l'opérateur H = 245 N (vers l'arrière, −z du poteau, soit +z du bras) ; rosette en delta collée à 500 mm du sol sur la face tendue, opposée au bras ; en encart, la face vue depuis −y, z vers la gauche : jauge a à 0° (axe x du poteau), b à 60°, c à 120°, θ compté de x vers z](img/ela-montage.svg)
+![Exercice 6, montage à l'échelle : potence d'atelier vue de côté, poteau tube 150 × 150 × 8 de 3 m encastré au sol, bras IPE 180 de 2 m ; au bout, F = 4 905 N vers le bas et la poussée de l'opérateur H = 245 N (vers l'arrière, −z du poteau, soit +z du bras) ; rosette en delta collée à 500 mm du sol sur la face tendue, opposée au bras ; en encart, la face vue depuis −y, z vers la gauche : jauge a à 0° (axe x du poteau), b à 60°, c à 120°, θ compté de x vers z](img/ela-montage.svg)
 
 1. Trouver $\varepsilon_{xx}$, $\varepsilon_{zz}$ et $\gamma_{xz}$ en résolvant le système des trois jauges.
 2. En déduire $\sigma_{xx}$, $\sigma_{zz}$, $\sigma_{xz}$, puis les contraintes principales et la contrainte de von Mises.
@@ -780,7 +1059,7 @@ print(f"écart von Mises = {gap_von_mises:.3f} %")
 print(f"écart tau = {gap_tau:.1f} %")
 ```
 
-![Exercice pivot, cercle de Mohr exact des déformations de la face tendue du poteau, ε (µm/m) vers la droite et γ/2 (µm/m) vers le haut, même échelle : centre 80,7 µm/m, rayon 149,6 µm/m ; point A de la jauge a (230 ; 9,2), B de la jauge b (14 ; −133,9) à 120° de A en sens horaire, C de la jauge c (−2 ; 124,7) à 240° ; déformations principales ε1 = 230,3 et ε2 = −69,0 µm/m](img/ela-mohr-ex3.svg)
+![Exercice 6, cercle de Mohr exact des déformations de la face tendue du poteau, ε (µm/m) vers la droite et γ/2 (µm/m) vers le haut, même échelle : centre 80,7 µm/m, rayon 149,6 µm/m ; point A de la jauge a (230 ; 9,2), B de la jauge b (14 ; −133,9) à 120° de A en sens horaire, C de la jauge c (−2 ; 124,7) à 240° ; déformations principales ε1 = 230,3 et ε2 = −69,0 µm/m](img/ela-mohr-ex3.svg)
 
 **Sur le graphe.**
 
@@ -790,6 +1069,136 @@ print(f"écart tau = {gap_tau:.1f} %")
 - **Interprétation.** A est à peine au-dessus de l'axe : $\gamma_{xz}/2 = 9{,}2$ µm/m révèle la torsion de 1,5 MPa.
 
 **Décision : la rosette mesure la torsion de 1,5 MPa due à la poussée, à 2 % près ; von Mises ne gagne que 0,07 MPa. Le poteau 150 × 150 × 8 reste à 48,4 MPa pour $R_{pe} = 78{,}3$ MPa : on garde le tube.**
+
+## Exercice 7 — Le réservoir instrumenté qui chauffe (exercice pivot : des jauges à la pression, avec la dilatation)
+
+**Difficulté : 5/5**
+
+Un réservoir d'air comprimé d'atelier, cylindre fermé de diamètre $D = 600$ mm et d'épaisseur $e = 5$ mm, est en acier S235 : $E = 210\,000$ MPa, $\nu = 0{,}3$, coefficient de dilatation $\alpha = 12 \times 10^{-6}$ K⁻¹. Loin des fonds, on colle sur sa paroi une rosette rectangulaire : jauge a suivant l'axe $\vec{x}$, jauge b à 45°, jauge c sur le tour, suivant $\vec{y}$.
+
+On fait le zéro des jauges réservoir vide, à 20 °C. Réservoir en service, elles lisent $\varepsilon_a = 200$ µm/m, $\varepsilon_b = 330$ µm/m et $\varepsilon_c = 460$ µm/m. Les jauges ne sont pas compensées en température, et la paroi est alors à 30 °C.
+
+1. Sans tenir compte de la température, calculer $\gamma_{xy}$, $\sigma_{xx}$ et $\sigma_{yy}$ ; en déduire la pression par la contrainte circonférentielle, puis par la contrainte axiale. Que constate-t-on ?
+2. Retirer la dilatation libre des lectures et refaire le calcul.
+3. Vérifier la paroi par von Mises avec la résistance pratique $f = 235/1{,}5 \approx 156{,}7$ MPa.
+
+![Exercice 7 : réservoir cylindrique d'air comprimé, D = 600 mm, e = 5 mm, en S235, vu de côté ; rosette rectangulaire collée sur la paroi loin des fonds : jauge a suivant l'axe x, b à 45°, c sur le tour (y) ; contraintes de la paroi σx = p D/(4e) le long de l'axe et σθ = p D/(2e) sur le tour ; paroi à 30 °C, zéro des jauges fait à 20 °C](img/ela-reservoir-montage.svg)
+
+**Rappel.** [Critères de Tresca et de von Mises](../fil-3-composees/criteres-tresca-von-mises.md) : loin des fonds, la paroi mince d'un réservoir sous la pression $p$ porte $\sigma_\theta = p\,D/(2e)$ sur le tour et $\sigma_x = p\,D/(4e)$ le long de l'axe, et $\sigma_{\text{éq,VM}} = (\sqrt{3}/2)\,\sigma_\theta$.
+
+**Rappel.** [Dilatation thermique](../../physique/fil-6-thermique/dilatation-thermique.md) : une pièce libre qui s'échauffe de $\Delta T$ s'allonge de $\Delta L = \alpha\,L_0\,\Delta T$ dans toutes les directions, soit une déformation $\alpha\,\Delta T$ sans aucune contrainte.
+
+**Solution**
+
+1. **Lecture brute.** $\gamma_{xy} = 0$ ; $\sigma_{xx} \approx 78{,}0$ MPa et $\sigma_{yy} \approx 120{,}0$ MPa. Le tour donne $p \approx 2{,}00$ MPa, l'axe $p \approx 2{,}60$ MPa : les deux ne s'accordent pas, et $\sigma_{yy}$ devrait valoir le double de $\sigma_{xx}$.
+2. **Lecture corrigée.** $\alpha\,\Delta T = 120$ µm/m : $\varepsilon_{xx} \approx 80$ et $\varepsilon_{yy} \approx 340$ µm/m, d'où $\sigma_{xx} = 42{,}0$ MPa et $\sigma_{yy} = 84{,}0$ MPa. Les deux voies donnent $p = 1{,}40$ MPa, soit 14 bar.
+3. **Von Mises.** $\sigma_{\text{éq,VM}} = (\sqrt{3}/2) \times 84{,}0 \approx 72{,}7$ MPa $\leq 156{,}7$ MPa.
+
+**Décision : le réservoir travaille à 1,40 MPa (14 bar) et sa paroi tient largement ($\sigma_{\text{éq,VM}} \approx 72{,}7$ MPa, marge 2,15). La lecture brute, faussée de 43 à 86 % par l'échauffement, aurait fait croire à 2,0 ou 2,6 MPa : on corrige la dilatation avant toute conclusion.**
+
+::: demonstration
+
+**Données.** $D = 600$ mm ; $e = 5$ mm ; $E = 210\,000$ MPa ; $\nu = 0{,}3$ ; $\alpha = 12 \times 10^{-6}$ K⁻¹ ; $\Delta T = 10$ K ; $\varepsilon_a = 200$, $\varepsilon_b = 330$, $\varepsilon_c = 460$ µm/m ; $f = 156{,}7$ MPa.
+
+**On cherche.** Les contraintes et la pression, d'abord sur les lectures brutes, puis après correction thermique ; la contrainte de von Mises.
+
+**Raisonnement.** Démonstration directe : on dépouille la rosette, on applique Hooke en contrainte plane, puis on inverse les formules du réservoir mince ; le désaccord des deux pressions révèle la part thermique, que l'on retire.
+
+:::: calcul Rosette du réservoir avec correction thermique
+- [3] Rosette rectangulaire, lectures brutes :
+
+  $$\gamma_{xy} = 2\varepsilon_b - \varepsilon_a - \varepsilon_c = 660 - 200 - 460 = 0$$
+
+- [4] Pas de cisaillement : $\vec{x}$ et $\vec{y}$ sont principales, comme le veut la symétrie du réservoir.
+- [3] Hooke en contrainte plane sur les lectures brutes, avec $E/(1 - \nu^2) \approx 230\,769$ MPa :
+
+  $$\sigma_{xx} = 230\,769 \times (200 + 0{,}3 \times 460) \times 10^{-6} \approx 78{,}0 \text{ MPa}$$
+
+- [4] De même, $\sigma_{yy} = 230\,769 \times (460 + 0{,}3 \times 200) \times 10^{-6} \approx 120{,}0$ MPa.
+- [3] On inverse les formules du réservoir : $p = 2e\,\sigma_\theta/D$ par le tour, $p = 4e\,\sigma_x/D$ par l'axe :
+
+  $$p_\theta = \frac{10 \times 120{,}0}{600} = 2{,}00 \text{ MPa} \qquad p_x = \frac{20 \times 78{,}0}{600} = 2{,}60 \text{ MPa}$$
+
+- [4] Les deux valeurs diffèrent : les lectures contiennent autre chose que l'effet de la pression.
+- [3] Dilatation libre de la paroi, identique dans toutes les directions et sans contrainte :
+
+  $$\varepsilon_{\text{th}} = \alpha\,\Delta T = 12 \times 10^{-6} \times 10 = 120 \text{ µm/m}$$
+
+- [4] Part mécanique : $\varepsilon_{xx} = 200 - 120 = 80$ µm/m et $\varepsilon_{yy} = 460 - 120 = 340$ µm/m ; $\gamma_{xy}$ reste nul.
+- [3] Hooke en contrainte plane sur la part mécanique :
+
+  $$\sigma_{xx} = 230\,769 \times (80 + 0{,}3 \times 340) \times 10^{-6} \approx 42{,}0 \text{ MPa} \qquad \sigma_{yy} \approx 84{,}0 \text{ MPa}$$
+
+- [4] Pressions : $p_\theta = 10 \times 84{,}0/600 = 1{,}40$ MPa et $p_x = 20 \times 42{,}0/600 = 1{,}40$ MPa : elles s'accordent.
+- [2] Von Mises dans la paroi :
+
+  $$\sigma_{\text{éq,VM}} = \frac{\sqrt{3}}{2}\,\sigma_\theta = 0{,}866 \times 84{,}0 \approx 72{,}7 \text{ MPa}$$
+
+- [1] Résultat :
+
+  $$p = 1{,}40 \text{ MPa} \qquad \sigma_{\text{éq,VM}} \approx 72{,}7 \text{ MPa} \leq f = 156{,}7 \text{ MPa}$$
+
+::::
+
+**Conclusion.** Corrigées des 120 µm/m de dilatation libre, les jauges donnent $\sigma_x = 42{,}0$ MPa et $\sigma_\theta = 84{,}0$ MPa, dans le rapport 1 à 2 du réservoir mince.
+
+La pression vaut 1,40 MPa par les deux voies. La paroi a une contrainte de von Mises de 72,7 MPa, 2,15 fois sous la résistance pratique.
+
+:::
+
+```python run
+import math
+
+DIAMETER = 600.0          # mm
+THICKNESS = 5.0           # mm
+YOUNG = 210000.0          # MPa, S235
+POISSON = 0.3
+EXPANSION = 12e-6         # K^-1
+HEATING = 10.0            # K, de 20 à 30 °C
+GAUGE_A, GAUGE_B, GAUGE_C = 200e-6, 330e-6, 460e-6   # axe, 45°, tour
+ALLOWED = 235 / 1.5       # MPa, résistance pratique
+MICRO = 1e6
+
+
+def fr(value, digits=1):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def pressures(eps_x, eps_y):
+    """Hooke en contrainte plane, puis formules du réservoir mince."""
+    plane = YOUNG / (1 - POISSON ** 2)
+    sigma_x = plane * (eps_x + POISSON * eps_y)
+    sigma_y = plane * (eps_y + POISSON * eps_x)
+    hoop = 2 * THICKNESS * sigma_y / DIAMETER
+    axial = 4 * THICKNESS * sigma_x / DIAMETER
+    return sigma_x, sigma_y, hoop, axial
+
+
+gamma = 2 * GAUGE_B - GAUGE_A - GAUGE_C
+print(f"gamma xy = {fr(abs(gamma) * MICRO)} µm/m")
+thermal = EXPANSION * HEATING
+readings = {
+    "brut": (GAUGE_A, GAUGE_C),
+    "corrigé": (GAUGE_A - thermal, GAUGE_C - thermal),
+}
+for name, (eps_x, eps_y) in readings.items():
+    sx, sy, p_hoop, p_axial = pressures(eps_x, eps_y)
+    print(f"{name} : sigma x = {fr(sx)}, sigma y = {fr(sy)} MPa,"
+          f" p tour = {fr(p_hoop, 2)}, p axe = {fr(p_axial, 2)} MPa")
+_, sigma_hoop, _, _ = pressures(GAUGE_A - thermal, GAUGE_C - thermal)
+von_mises = math.sqrt(3) / 2 * sigma_hoop
+print(f"dilatation libre = {fr(thermal * MICRO, 0)} µm/m ; von Mises = {fr(von_mises)} MPa"
+      f" pour {fr(ALLOWED)} MPa")
+```
+
+![Exercice 7 : graphes exacts de la pression déduite des jauges en fonction de l'échauffement ΔT supposé (de 0 à 15 K) : par la contrainte circonférentielle (bleu), de 2,00 MPa à ΔT = 0 ; par la contrainte axiale (orange), de 2,60 MPa à ΔT = 0 ; les deux droites se coupent en ΔT = 10 K, p = 1,40 MPa (point vert), l'échauffement mesuré](img/ela-reservoir-graphe.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** La pression tirée du tour baisse quand on retire plus de dilatation.
+- **Droite orange.** Celle tirée de l'axe baisse deux fois plus vite, car la contrainte axiale est deux fois plus petite.
+- **Point vert.** Les deux droites se croisent à $\Delta T = 10$ K et $p = 1{,}40$ MPa : la seule correction cohérente est l'échauffement réel.
+- **Interprétation.** Deux mesures indépendantes de la même pression servent de contrôle : leur accord valide la correction thermique.
 
 # Ce qu'il faut retenir
 
@@ -814,12 +1223,16 @@ print(f"écart tau = {gap_tau:.1f} %")
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Passer des déplacements aux déformations | $\varepsilon_{xx} = \partial u/\partial x$, $\gamma_{xy} = \partial u/\partial y + \partial v/\partial x$ | Les formules |
-| Passer des déformations aux contraintes | $\boldsymbol{\sigma} = \lambda\operatorname{tr}(\boldsymbol{\varepsilon})\boldsymbol{I} + 2\mu\boldsymbol{\varepsilon}$ | Exercice 1 |
+| Passer des déformations aux contraintes | $\boldsymbol{\sigma} = \lambda\operatorname{tr}(\boldsymbol{\varepsilon})\boldsymbol{I} + 2\mu\boldsymbol{\varepsilon}$ | Exercice 2 |
 | Calculer une surface libre ou une plaque mince | contrainte plane, $[D] = \frac{E}{1 - \nu^2}(\dots)$ | Exemple travaillé |
-| Dépouiller une rosette | $\varepsilon(\theta)$ en $2\theta$, système de trois jauges | Exercice 3 |
+| Dépouiller une rosette | $\varepsilon(\theta)$ en $2\theta$, système de trois jauges | Exercice 6 |
 | Vérifier un champ de contraintes | $\operatorname{div}\boldsymbol{\sigma} + \vec{f} = \vec{0}$, $\boldsymbol{\sigma}\vec{n} = \vec{t}_d$ | Les formules |
-| Calculer l'énergie stockée | $w = \frac{1}{2}\boldsymbol{\sigma} : \boldsymbol{\varepsilon}$, $U = \int w\,dV$ | Exercice 2 |
-| Conclure sur la résistance | $\sigma_{\text{éq,VM}} \leq R_{pe}$ | Exercice 3 |
+| Calculer l'énergie stockée | $w = \frac{1}{2}\boldsymbol{\sigma} : \boldsymbol{\varepsilon}$, $U = \int w\,dV$ | Exercice 3 |
+| Conclure sur la résistance | $\sigma_{\text{éq,VM}} \leq R_{pe}$ | Exercice 6 |
+| Tirer λ et μ de E et ν | $\lambda = \frac{E\nu}{(1 + \nu)(1 - 2\nu)}$, $\mu = \frac{E}{2(1 + \nu)}$ | Exercice 1 |
+| Dépouiller une rosette rectangulaire | $\gamma_{xy} = 2\varepsilon_b - \varepsilon_a - \varepsilon_c$, cercle de Mohr | Exercice 4 |
+| Choisir contrainte plane ou déformation plane | $\sigma_{zz} = \nu(\sigma_{xx} + \sigma_{yy})$ si $\varepsilon_{zz} = 0$ | Exercice 5 |
+| Corriger des jauges de la dilatation | $\varepsilon_{\text{méca}} = \varepsilon_{\text{lu}} - \alpha\,\Delta T$ | Exercice 7 |
 
 # Ressources et liens
 
