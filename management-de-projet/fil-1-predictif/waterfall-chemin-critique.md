@@ -330,7 +330,74 @@ C'est toute la différence entre du bruit et une alerte.
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Calculer un chemin critique sur un petit réseau
+## Exercice 1 — Les dates au plus tôt d'un changement d'outil
+
+**Difficulté : 1/5**
+
+Le changement d'outil d'une presse compte quatre tâches :
+
+- A Démontage, 3 h ;
+- B Réglage du nouvel outil, 5 h, après A ;
+- C Nettoyage de la table, 2 h, après A ;
+- D Essais, 4 h, après B et C.
+
+1. Calculer les dates de début et de fin au plus tôt de chaque tâche.
+2. Donner la durée du changement d'outil et son chemin critique.
+3. De combien d'heures le nettoyage C peut-il glisser sans retarder les essais ?
+
+**Solution.**
+
+1. **Dates au plus tôt.** A : 0 → 3 ; B : 3 → 8 ; C : 3 → 5 ; D démarre au plus grand des deux, $\max(8\,;\,5) = 8$, et finit à 12.
+
+2. **Durée.** 12 h, par le chemin critique A → B → D : $3 + 5 + 4 = 12$.
+
+3. **Marge de C.** C finit à 5 h et D attend 8 h : C peut glisser de 3 h.
+
+::: demonstration
+
+**Données.** Durées A = 3, B = 5, C = 2, D = 4 h ; liens A → B, A → C, B → D, C → D.
+
+**On cherche.** Les dates au plus tôt, la durée et la marge de C.
+
+**Raisonnement.** Démonstration directe : une tâche démarre au plus tôt à la plus grande des fins au plus tôt de ses prédécesseurs (règle du max) ; elle finit à son début plus sa durée.
+
+Début et fin de B et de C, qui suivent tous deux A :
+
+$$ES_B = ES_C = EF_A = 3 \qquad EF_B = 3 + 5 = 8 \qquad EF_C = 3 + 2 = 5$$
+
+Jonction en D, règle du max :
+
+$$ES_D = \max(8\,;\,5) = 8 \qquad EF_D = 8 + 4 = 12$$
+
+La marge de C est l'écart entre le début de D et la fin de C : $8 - 5 = 3$ h.
+
+**Conclusion.** Le changement d'outil dure 12 h, par le chemin critique A → B → D ; le nettoyage C a 3 h de marge.
+
+:::
+
+```python run
+TASKS = {"A": (3, []), "B": (5, ["A"]), "C": (2, ["A"]), "D": (4, ["B", "C"])}
+
+finish = {}
+for name, (duration, before) in TASKS.items():   # ordre déjà topologique
+    start = max((finish[p] for p in before), default=0)
+    finish[name] = start + duration
+    print(f"{name} : début {start} h, fin {finish[name]} h")
+print(f"durée totale : {max(finish.values())} h")
+print(f"marge de C : {finish['D'] - TASKS['D'][0] - finish['C']} h")
+```
+
+![Exercice 1, Gantt exact du changement d'outil de 0 à 12 h : A de 0 à 3 h, B de 3 à 8 h et D de 8 à 12 h en rouge (chemin critique) ; C de 3 à 5 h en bleu, suivi de 3 h de marge hachurée jusqu'à 8 h](img/waterfall-changement-outil.svg)
+
+**Sur le graphe.**
+
+- **Barres rouges.** A, B et D s'enchaînent sans trou : c'est le chemin critique de 12 h.
+- **Barre bleue.** C finit à 5 h ; la zone hachurée montre ses 3 h de marge avant les essais.
+- **Interprétation.** Accélérer le nettoyage ne sert à rien : seul le réglage B, critique, raccourcit l'arrêt de la presse.
+
+## Exercice 2 — Calculer un chemin critique sur un petit réseau
+
+**Difficulté : 2/5**
 
 On installe un convoyeur entre deux ateliers. Les tâches sont :
 
@@ -408,7 +475,7 @@ for task in durations:
     print(f"{task} : marge totale {margin} j{' (critique)' if margin == 0 else ''}")
 ```
 
-![Gantt de l'exercice 1 : convoyeur en 20 jours, chemin critique B → D → E → F en rouge, tranchée et câble en bleu avec 6 jours de marge hachurée](img/waterfall-ex1-gantt.svg)
+![Gantt de l'exercice 2 : convoyeur en 20 jours, chemin critique B → D → E → F en rouge, tranchée et câble en bleu avec 6 jours de marge hachurée](img/waterfall-ex1-gantt.svg)
 
 **Sur le schéma.**
 
@@ -416,7 +483,9 @@ for task in durations:
 - **Barres bleues.** La tranchée et le câble sont suivis de 6 jours hachurés avant le raccordement.
 - **Interprétation.** La somme $8 + 6 + 2 + 4 = 20$ jours retrouve la durée du projet.
 
-## Exercice 2 — Suivre la consommation des marges
+## Exercice 3 — Suivre la consommation des marges
+
+**Difficulté : 3/5**
 
 Sur le chantier de conditionnement (70 jours), le câblage F démarre au jour 45 avec 4 jours de marge. Le câblage prend 2 jours de retard, puis l'automatisme G, critique, en prend 1.
 
@@ -473,7 +542,7 @@ print(f"marge restante du câblage avant le retard de G : {remaining_margin} j")
 print(f"mise en production : jour {planned_end + start_setup - early_finish_automation}")
 ```
 
-![Graphe de l'exercice 2 : marges restantes des tâches F et G au fil des jours, la marge du câblage qui descend de 4 à 2 jours sans effet projet, puis le retard critique de l'automatisme qui décale la fin de 1 jour](img/waterfall-ex2-graphe.svg)
+![Graphe de l'exercice 3 : marges restantes des tâches F et G au fil des jours, la marge du câblage qui descend de 4 à 2 jours sans effet projet, puis le retard critique de l'automatisme qui décale la fin de 1 jour](img/waterfall-ex2-graphe.svg)
 
 **Sur le graphe.**
 
@@ -481,7 +550,169 @@ print(f"mise en production : jour {planned_end + start_setup - early_finish_auto
 - **Ligne rouge.** La marge de l'automatisme est nulle dès le départ : le retard du jour 57 n'a rien pour l'absorber.
 - **Interprétation.** $4 - 2 = 2$ jours de marge restent au câblage ; le projet glisse de $0 + 1 = 1$ jour.
 
-## Exercice 3 — Tenir une date imposée (exercice pivot : décision)
+## Exercice 4 — Qui paie le retard ? Marge totale et marge libre
+
+**Difficulté : 3/5**
+
+Un réseau de cinq tâches, en jours :
+
+- A Plans, 4 j ; B Approvisionnement, 12 j ;
+- C Usinage, 3 j, après A ; D Contrôle, 2 j, après C ;
+- E Montage, 5 j, après B et D.
+
+1. Calculer les dates au plus tôt, la durée et les dates au plus tard.
+2. Calculer la marge totale et la marge libre de A, C et D.
+3. A prend 2 jours de retard : qui en subit l'effet ? Et si C en prend 4 ?
+
+**Solution.**
+
+1. **Dates.** Au plus tôt : A 0 → 4, C 4 → 7, D 7 → 9, B 0 → 12, E $\max(12\,;\,9) = 12$ → 17. Durée 17 jours, chemin critique B → E. Au plus tard : E 12 → 17, D 10 → 12, C 7 → 10, A 3 → 7.
+
+2. **Marges.** Marges totales : 3 jours pour A, C et D, une marge **partagée** par la branche. Marges libres : 0 pour A, 0 pour C, 3 pour D.
+
+3. **Retards.** Avec 2 jours de retard, A décale C et D, mais pas E : la branche consomme 2 de ses 3 jours. Avec 4 jours de retard, C dépasse la marge totale d'un jour : E et le projet glissent d'un jour, à 18 jours.
+
+::: demonstration
+
+**Données.** A = 4, B = 12, C = 3, D = 2, E = 5 jours ; liens A → C → D → E et B → E.
+
+**On cherche.** Les dates, les marges totales $MT = LS - ES$ et les marges libres $ML = \min(ES_{\text{successeurs}}) - EF$.
+
+**Raisonnement.** Démonstration directe : passe aller avec la règle du max, passe retour avec la règle du min, puis formules des marges.
+
+Passe aller, puis jonction en E :
+
+$$EF_D = 4 + 3 + 2 = 9 \qquad ES_E = \max(12\,;\,9) = 12 \qquad EF_E = 17$$
+
+Passe retour depuis $LF_E = 17$ : $LS_E = 12$, puis $LS_D = 12 - 2 = 10$, $LS_C = 10 - 3 = 7$ et $LS_A = 7 - 4 = 3$.
+
+Marges totales, toutes égales sur la branche :
+
+$$MT_A = 3 - 0 = 3 \qquad MT_C = 7 - 4 = 3 \qquad MT_D = 10 - 7 = 3$$
+
+Marges libres : $ML_A = ES_C - EF_A = 4 - 4 = 0$, $ML_C = ES_D - EF_C = 7 - 7 = 0$ et $ML_D = ES_E - EF_D = 12 - 9 = 3$.
+
+**Conclusion.** Le projet dure 17 jours ; A, C et D partagent 3 jours de marge totale, que seule D possède en marge libre : un retard de A ou de C se reporte sur la suite de la branche.
+
+:::
+
+```python run
+TASKS = {"A": (4, []), "B": (12, []), "C": (3, ["A"]), "D": (2, ["C"]),
+         "E": (5, ["B", "D"])}
+successors = {t: [s for s, (_, before) in TASKS.items() if t in before] for t in TASKS}
+
+early = {}
+for name, (duration, before) in TASKS.items():
+    early[name] = max((early[p] + TASKS[p][0] for p in before), default=0)
+end = max(early[t] + TASKS[t][0] for t in TASKS)
+late = {}
+for name in reversed(list(TASKS)):
+    finish = min((late[s] for s in successors[name]), default=end)
+    late[name] = finish - TASKS[name][0]
+print(f"durée : {end} jours")
+for name in "ACD":
+    free = min(early[s] for s in successors[name]) - early[name] - TASKS[name][0]
+    print(f"{name} : marge totale {late[name] - early[name]} j, marge libre {free} j")
+```
+
+![Exercice 4, Gantt exact du réseau de 0 à 18 jours : B de 0 à 12 et E de 12 à 17 en rouge (chemin critique) ; A de 0 à 4, C de 4 à 7 et D de 7 à 9 en bleu, puis 3 jours de marge hachurée de 9 à 12, placés après D ; en orange, C retardé de 4 jours finit à 11, D à 13 et E glisse à 18](img/waterfall-marge-partagee.svg)
+
+**Sur le graphe.**
+
+- **Hachures.** Les 3 jours de marge sont tous au bout de la branche, après D : c'est la seule tâche qui les a en marge libre.
+- **Barres orange.** Un retard de 4 jours sur C pousse D au-delà du jour 12 et décale E d'un jour.
+- **Interprétation.** La marge totale appartient à la branche, pas à chaque tâche : celui qui la consomme en premier la prend aux suivants.
+
+## Exercice 5 — Comprimer jusqu'à ce que deux chemins soient critiques
+
+**Difficulté : 4/5**
+
+On reprend le convoyeur de l'exercice 2, mais la pose du câble demande 4 jours : A Tranchée 5 j ; B Commande 8 j ; C Câble 4 j, après A ; D Montage 6 j, après B ; E Raccordement 2 j, après C et D ; F Essais 4 j, après E.
+
+Le client veut le convoyeur en 13 jours. Quatre leviers sont chiffrés :
+
+- commande expresse B : de 8 à 5 jours, 400 € par jour gagné ;
+- montage doublé D : de 6 à 4 jours, 600 € par jour ;
+- essais en deux équipes F : de 4 à 3 jours, 900 € par jour ;
+- raccordement préparé E : de 2 à 1 jour, 1 500 € par jour.
+
+1. Calculer la durée initiale et la longueur de la branche A → C → E → F.
+2. Comprimer au moindre coût, en recalculant les chemins après chaque levier, jusqu'à 13 jours. Quel est le coût ?
+3. Pourquoi est-il impossible de descendre à 12 jours avec ces leviers ?
+
+**Solution.**
+
+1. **Départ.** B → D → E → F dure $8 + 6 + 2 + 4 = 20$ jours ; A → C → E → F en dure $5 + 4 + 2 + 4 = 15$.
+
+2. **Compression.** On prend les leviers dans l'ordre des coûts. B (−3 j, 1 200 €) : 17 jours.
+
+   D (−2 j, 1 200 €) : 15 jours ; les deux branches valent alors 9 jours avant E, et toutes deux sont critiques. F (−1 j, 900 €) : 14 jours. E (−1 j, 1 500 €) : 13 jours. Coût total : 4 800 €.
+
+3. **Plancher.** À 13 jours, B, D, E et F sont au bout de leurs leviers. Pour gagner un jour de plus, il faudrait raccourcir les deux branches à la fois ; or A et C n'ont aucun levier.
+
+::: demonstration
+
+**Données.** Durées A = 5, B = 8, C = 4, D = 6, E = 2, F = 4 jours ; leviers B −3 (400 €/j), D −2 (600 €/j), F −1 (900 €/j), E −1 (1 500 €/j) ; objectif 13 jours.
+
+**On cherche.** La suite des compressions, leur coût, et le plancher atteignable.
+
+**Raisonnement.** Démonstration directe : la durée est le maximum des deux branches avant E, plus E et F ; on comprime la tâche critique la moins chère, puis on recalcule.
+
+Durée initiale :
+
+$$\max(5 + 4\,;\,8 + 6) + 2 + 4 = 14 + 6 = 20$$
+
+Après B (−3) puis D (−2), les deux branches sont égales :
+
+$$\max(9\,;\,5 + 4) + 2 + 4 = 15$$
+
+Gagner encore un jour sur la seule branche B → D ne servirait plus à rien. On comprime donc les tâches communes F puis E :
+
+$$9 + 1 + 3 = 13 \qquad 3 \times 400 + 2 \times 600 + 900 + 1\,500 = 4\,800 \text{ €}$$
+
+**Conclusion.** Le convoyeur tient 13 jours pour 4 800 € ; au-delà, les deux branches sont critiques et la branche A → C, sans levier, fixe le plancher.
+
+:::
+
+```python run
+DURATIONS = {"A": 5, "B": 8, "C": 4, "D": 6, "E": 2, "F": 4}
+LEVERS = [("B", 3, 400), ("D", 2, 600), ("F", 1, 900), ("E", 1, 1500)]   # tâche, jours, €/jour
+TARGET = 13
+
+
+def length(d):
+    return max(d["A"] + d["C"], d["B"] + d["D"]) + d["E"] + d["F"]
+
+
+durations = dict(DURATIONS)
+cost = 0
+print(f"départ : {length(durations)} jours")
+for task, days, price in sorted(LEVERS, key=lambda lever: lever[2]):
+    for _ in range(days):
+        if length(durations) <= TARGET:
+            break
+        before = length(durations)
+        durations[task] -= 1
+        if length(durations) == before:    # jour sans effet : on annule
+            durations[task] += 1
+            break
+        cost += price
+    shown = f"{cost:,}".replace(",", " ")
+    print(f"après {task} : {length(durations)} jours, coût cumulé {shown} €")
+```
+
+![Exercice 5, graphe exact de la durée du projet en jours en fonction du coût cumulé de compression en euros, de 0 à 5 000 € : 20 jours au départ ; 17 après B (1 200 €) ; 15 après D (2 400 €), où les deux branches deviennent critiques (point violet) ; 14 après F (3 300 €) ; 13 après E (4 800 €) ; objectif 13 jours en tirets verts](img/waterfall-compression-convoyeur.svg)
+
+**Sur le graphe.**
+
+- **Premiers segments.** B puis D font gagner 5 jours pour 2 400 € : la pente est forte, les jours sont bon marché.
+- **Point violet.** À 15 jours, les deux branches sont critiques ; chaque jour coûte désormais plus cher.
+- **Derniers segments.** F et E gagnent les deux derniers jours pour 2 400 € de plus.
+- **Interprétation.** Le coût d'un jour gagné croît toujours avec la compression : chaque nouvelle demande du client doit être rechiffrée, pas extrapolée.
+
+## Exercice 6 — Tenir une date imposée
+
+**Difficulté : 4/5**
 
 La direction commerciale a promis la première production au **jour 60**. Le réseau initial donne 70 jours. Quatre leviers sont chiffrés :
 
@@ -552,7 +783,7 @@ for name, unit_cost, max_days in sorted(levers, key=lambda lever: lever[1]):
 print(f"réserve de 2 jours en plus sur E : {2 * 3500} €")
 ```
 
-![Situation de l'exercice 3 : les quatre leviers de raccourcissement classés par coût par jour gagné, les choix B, G puis un seul jour de E cochés pour 10 jours gagnés à 23 900 euros, et le chemin critique recalculé à 60 jours, sans réserve](img/waterfall-ex3-situation.svg)
+![Situation de l'exercice 6 : les quatre leviers de raccourcissement classés par coût par jour gagné, les choix B, G puis un seul jour de E cochés pour 10 jours gagnés à 23 900 euros, et le chemin critique recalculé à 60 jours, sans réserve](img/waterfall-ex3-situation.svg)
 
 **Sur le schéma.**
 
@@ -560,13 +791,117 @@ print(f"réserve de 2 jours en plus sur E : {2 * 3500} €")
 - **Coût.** $12\,000 + 8\,400 + 3\,500 = 23\,900$ €.
 - **Interprétation.** Le levier J, le plus cher, et les 2 jours restants de E forment la seule réserve disponible en cas d'imprévu (dessin 8).
 
-![Graphe de l'exercice 3 : durées du chemin critique au fil des compressions, 70 jours au départ, 64 après B, 61 après B et G, 60 après un jour de E, la ligne cible à 60 jours atteinte au troisième levier et l'option à 58 jours en pointillés](img/waterfall-ex3-graphe.svg)
+![Graphe de l'exercice 6 : durées du chemin critique au fil des compressions, 70 jours au départ, 64 après B, 61 après B et G, 60 après un jour de E, la ligne cible à 60 jours atteinte au troisième levier et l'option à 58 jours en pointillés](img/waterfall-ex3-graphe.svg)
 
 **Sur le graphe.**
 
 - **Escalier bleu.** La durée descend de 70 à 64, puis 61, puis 60 jours : $70 - 6 = 64$ ; $64 - 3 = 61$ ; $61 - 1 = 60$.
 - **Ligne rouge.** La cible de 60 jours est atteinte au troisième cran.
 - **Interprétation.** Les pointillés montrent l'option à 58 jours : 2 jours de réserve, payés 7 000 € de plus.
+
+## Exercice 7 — Sur quelle date s'engager pour le chantier de conditionnement ? (exercice pivot : chemin critique et loi normale)
+
+**Difficulté : 5/5**
+
+Le chemin critique du chantier de conditionnement compte 8 tâches, pour 70 jours en durées probables. Le chef de projet fait estimer chacune en trois points, optimiste $a$, probable $m$ et pessimiste $b$ :
+
+| Tâche | $a$ | $m$ | $b$ |
+|---|---|---|---|
+| B Commande | 26 | 30 | 40 |
+| C Réception | 4 | 5 | 6 |
+| E Montage | 8 | 10 | 14 |
+| G Automatisme | 10 | 12 | 20 |
+| H Paramétrage | 3 | 4 | 5 |
+| I QI | 3 | 3 | 3 |
+| J QO | 4 | 5 | 8 |
+| L Lancement | 1 | 1 | 1 |
+
+On estime la durée moyenne d'une tâche par $\mu = (a + 4m + b)/6$ et son écart type par $\sigma = (b - a)/6$. On admet que les tâches sont indépendantes, que la durée $T$ du chemin critique suit une loi normale, de moyenne la somme des $\mu$ et de variance la somme des $\sigma^2$, et que les autres branches restent sans effet.
+
+1. Calculer la moyenne et l'écart type de $T$.
+2. Quelle est la probabilité de finir en 70 jours ou moins ?
+3. Sur quelle date s'engager pour tenir dans 90 % des cas ? Comparer à la réserve de 7 à 10 % du piège n° 2.
+
+![Exercice 7 : chemin critique du chantier, à l'échelle des durées probables : B 30 j, C 5 j, E 10 j, G 12 j, H 4 j, I 3 j, J 5 j, L 1 j, soit 70 jours ; sous chaque tâche, ses estimations optimiste et pessimiste ; B (26 à 40) et G (10 à 20) ont les plus larges fourchettes](img/waterfall-chemin-incertain.svg)
+
+**Rappel.** [Loi normale et échantillonnage](../../mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md) : si $T$ suit $\mathcal{N}(\mu, \sigma^2)$, alors $Z = (T - \mu)/\sigma$ suit la loi normale centrée réduite ; $P(Z \leq 1{,}28) \approx 0{,}90$.
+
+**Rappel.** [Probabilités conditionnelles et loi binomiale](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : l'espérance d'une somme de variables aléatoires est la somme de leurs espérances.
+
+**Solution.**
+
+1. **Moyenne et écart type.** $\mu_T = 31 + 5 + 10{,}33 + 13 + 4 + 3 + 5{,}33 + 1 \approx 72{,}67$ jours. Variance : $9{,}89$, d'où $\sigma_T \approx 3{,}14$ jours. Les fourchettes dissymétriques de B, G et J poussent la moyenne 2,67 jours au-delà de 70.
+
+2. **70 jours.** $Z = (70 - 72{,}67)/3{,}14 \approx -0{,}85$ : $P(T \leq 70) \approx 0{,}20$. Annoncer 70 jours, c'est perdre son engagement quatre fois sur cinq.
+
+3. **Engagement.** $72{,}67 + 1{,}28 \times 3{,}14 \approx 76{,}7$ : on s'engage au **jour 77**, avec une probabilité de 0,92 de tenir. C'est une réserve de 7 jours, 10 % de 70 : le haut de la fourchette du piège n° 2.
+
+**Décision : on s'engage auprès de la production sur le jour 77, avec une réserve de 7 jours placée en fin de réseau, et pas sur le jour 70. On suit en priorité la commande B et l'automatisme G, qui portent 83 % de la variance : réduire leur incertitude, c'est rapprocher la date d'engagement.**
+
+::: demonstration
+
+**Données.** Les 8 triplets $(a, m, b)$ du tableau ; $\mu = (a + 4m + b)/6$ ; $\sigma = (b - a)/6$ ; $T$ normale ; quantile à 90 % : 1,28.
+
+**On cherche.** $\mu_T$, $\sigma_T$, $P(T \leq 70)$ et la date tenue dans 90 % des cas.
+
+**Raisonnement.** Démonstration directe : on somme les moyennes et les variances des tâches, on centre et on réduit $T$, puis on inverse la relation pour le quantile.
+
+Moyennes des tâches, puis leur somme :
+
+$$\mu_T = 31 + 5 + 10{,}33 + 13 + 4 + 3 + 5{,}33 + 1 \approx 72{,}67$$
+
+Les variances viennent surtout de B, $(14/6)^2 \approx 5{,}44$, et de G, $(10/6)^2 \approx 2{,}78$ ; leur somme avec celles des autres tâches donne :
+
+$$\sigma_T^2 \approx 9{,}89 \qquad \sigma_T \approx 3{,}14$$
+
+On centre et on réduit 70 jours :
+
+$$Z = \frac{70 - 72{,}67}{3{,}14} \approx -0{,}85 \qquad P(T \leq 70) \approx 0{,}20$$
+
+On inverse pour 90 % : $t = \mu_T + 1{,}28\,\sigma_T \approx 76{,}7$, arrondi par excès au jour 77. B et G pèsent $(5{,}44 + 2{,}78)/9{,}89 \approx 83$ % de la variance.
+
+**Conclusion.** La durée du chemin critique vaut 72,67 jours en moyenne, avec un écart type de 3,14 jours ; 70 jours n'est tenu qu'une fois sur cinq, et le jour 77 est tenu dans 90 % des cas.
+
+:::
+
+```python run
+import math
+
+ESTIMATES = {"B": (26, 30, 40), "C": (4, 5, 6), "E": (8, 10, 14),
+             "G": (10, 12, 20), "H": (3, 4, 5), "I": (3, 3, 3),
+             "J": (4, 5, 8), "L": (1, 1, 1)}
+PROMISE = 70          # jours
+Z_90 = 1.2816
+
+
+def fr(value, digits):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def normal_cdf(z):
+    return 0.5 * (1 + math.erf(z / math.sqrt(2)))
+
+
+mean = sum((a + 4 * m + b) / 6 for a, m, b in ESTIMATES.values())
+variance = sum(((b - a) / 6) ** 2 for a, m, b in ESTIMATES.values())
+std = math.sqrt(variance)
+print(f"moyenne {fr(mean, 2)} j, écart type {fr(std, 2)} j")
+print(f"P(T <= {PROMISE}) = {fr(normal_cdf((PROMISE - mean) / std), 2)}")
+commitment = math.ceil(mean + Z_90 * std)
+print(f"engagement à 90 % : jour {commitment}, "
+      f"P = {fr(normal_cdf((commitment - mean) / std), 2)}")
+heavy = sum(((b - a) / 6) ** 2 for a, m, b in (ESTIMATES["B"], ESTIMATES["G"]))
+print(f"part de B et G dans la variance : {fr(100 * heavy / variance, 0)} %")
+```
+
+![Exercice 7, densité exacte de la loi normale de la durée T du chemin critique, moyenne 72,67 jours, écart type 3,14 jours, de 60 à 86 jours : aire bleue à gauche de 70 jours, 0,20 ; tirets rouges à 70 jours, durée probable ; tirets verts au jour 77, engagement, 92 % de l'aire à sa gauche ; réserve de 7 jours entre les deux](img/waterfall-engagement.svg)
+
+**Sur le graphe.**
+
+- **Aire bleue.** À gauche de 70 jours, il n'y a que 20 % de l'aire : la date probable n'est pas une date sûre.
+- **Tirets verts.** Le jour 77 laisse 92 % de l'aire à sa gauche.
+- **Écart entre les deux.** Les 7 jours de réserve achètent 72 points de probabilité.
+- **Interprétation.** Additionner les durées probables donne la date la plus optimiste ; l'engagement se lit sur la loi de la somme.
 
 # Ce qu'il faut retenir
 
@@ -602,6 +937,10 @@ print(f"réserve de 2 jours en plus sur E : {2 * 3500} €")
 | Chevaucher deux tâches critiques | Chevauchement, si la reprise est réversible | Les règles |
 | Protéger une date d'engagement | Réserve projet en fin de réseau (7 à 10 %) | Piège n°2 |
 | Savoir si le chantier dérive | Suivre les marges restantes, pas seulement les dates | Exemple travaillé |
+| Dater un petit réseau | règle du max aux jonctions ; durée = fin de la dernière tâche | Exercice 1 |
+| Savoir qui paie un retard | marge totale partagée par la branche, marge libre en bout de branche | Exercice 4 |
+| Comprimer quand deux chemins sont critiques | comprimer les tâches communes, ou les deux branches à la fois | Exercice 5 |
+| Choisir une date d'engagement | $\mu_T + 1{,}28\,\sigma_T$, avec $\mu = (a + 4m + b)/6$ et $\sigma = (b - a)/6$ | Exercice 7 |
 
 # Ressources et liens
 

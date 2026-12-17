@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440" font-family="Arial, Helvetica, sans-serif">
-  <title>Exercice 2 : marge du câblage qui descend de 4 à 2 jours au jour 53, retard critique de l'automatisme au jour 57 qui décale la fin de 70 à 71 jours</title>
+  <title>Exercice 3 : marge du câblage qui descend de 4 à 2 jours au jour 53, retard critique de l'automatisme au jour 57 qui décale la fin de 70 à 71 jours</title>
   <rect x="2" y="2" width="916" height="436" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
-  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">6. Exercice 2 — la marge absorbe, la critique décale</text>
+  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">6. Exercice 3 — la marge absorbe, la critique décale</text>
 
   <!-- échelle : jour 45 à x = 100, 50,667 px par jour ; marge 0 j à y = 380, 60 px par jour -->
   <line x1="100" y1="140" x2="860" y2="140" stroke="#f3f4f6" stroke-width="1"/>
