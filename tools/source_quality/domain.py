@@ -10,7 +10,8 @@ enough alone; a refused tier (forums, questions and answers) is never cited,
 and the agents read the web only on the tiers marked for reading.
 
 The directory lists trusted sites by field (aeronautics, logistics…); the tier
-of each site comes from the policy, never from the directory itself.
+of each site comes from the policy, never from the directory itself. The code
+quality references (BEM for CSS…) are a directory too, by language.
 """
 
 from __future__ import annotations
@@ -97,13 +98,15 @@ class SourceDirectory:
 
 @dataclass(frozen=True)
 class SourcePolicy:
-    """The tiers in order of preference, the guidance given to every agent, and the directory of sites."""
+    """The tiers in order of preference, the guidance given to every agent, the directory of sites and the
+    code quality references by language."""
 
     tiers: tuple[SourceTier, ...]
     criteria: tuple[str, ...]
     excluded: tuple[str, ...]
     search_order: tuple[str, ...]
     directory: SourceDirectory = SourceDirectory()
+    code_quality: SourceDirectory = SourceDirectory()
 
     def tier_of(self, url: str) -> SourceTier | None:
         """The first tier that holds the address's host; None for an unknown site."""

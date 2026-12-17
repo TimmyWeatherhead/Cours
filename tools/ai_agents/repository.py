@@ -34,6 +34,7 @@ def parse_agent(entry: dict) -> AgentProfile:
         tool=entry.get('tool'),
         subjects=tuple(entry.get('subjects', [])),
         directory=entry.get('directory', False),
+        code_quality=entry.get('code_quality', False),
     )
 
 

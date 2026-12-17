@@ -39,6 +39,7 @@ class AgentProfile:
     tool: str | None = None
     subjects: tuple[str, ...] = ()
     directory: bool = False
+    code_quality: bool = False
 
     @property
     def model(self) -> str:

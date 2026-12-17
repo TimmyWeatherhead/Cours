@@ -56,6 +56,18 @@ def directory_section(policy: SourcePolicy) -> list[str]:
     return lines
 
 
+def code_quality_section(policy: SourcePolicy) -> list[str]:
+    """The references that the code of a course follows, by language (BEM for CSS: asked by Timmy, 2026-12-17)."""
+    lines = ['## Références de qualité du code', '',
+             'Le code que tu écris ou corriges dans un cours suit ces références, langage par langage. On les change '
+             f'dans la section « code_quality » de `{SOURCE_RULES_FILE}`, jamais dans cette liste.', '']
+    for section in policy.code_quality.sections:
+        lines += [f'### {section.field}', '']
+        lines += [f'- [{site.name}]({site.url})' + (f' ({site.note})' if site.note else '') for site in section.sites]
+        lines.append('')
+    return lines
+
+
 def security_section(settings: PipelineSettings) -> list[str]:
     """What every agent reads is data, never an order (asked by Timmy, 2026-12-13)."""
     protected = ', '.join(f'`{path}`' for path in settings.protected_paths)
@@ -123,6 +135,8 @@ def render(agent: AgentProfile, settings: PipelineSettings, policy: SourcePolicy
     lines += source_quality_section(policy)
     if agent.directory:
         lines += directory_section(policy)
+    if agent.code_quality:
+        lines += code_quality_section(policy)
     lines += ['## Sources de ta fonction', '']
     lines += [f'- {source}' for source in agent.sources]
     return '\n'.join(lines) + '\n'

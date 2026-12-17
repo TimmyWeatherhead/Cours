@@ -43,7 +43,7 @@
       "id": "professionnelle",
       "label": "Organisme professionnel ou constructeur (complément)",
       "domains": [
-        "developer.mozilla.org", "github.com", "ardupilot.org", "px4.io", "gifas.asso.fr", "aerospace-valley.com",
+        "developer.mozilla.org", "bem.info", "github.com", "ardupilot.org", "px4.io", "gifas.asso.fr", "aerospace-valley.com",
         "airemploi.fr", "airbus.com", "safran-group.com", "safran-helicopter-engines.com", "dassault-aviation.com", "atr-aircraft.com",
         "dji.com", "spacex.com", "ariane.group", "rocketlab.com", "blueorigin.com", "arianespace.com",
         "iafastro.org", "cetim.fr", "cetiat.fr", "instituts-carnot.fr", "symop.com", "cecimo.eu",
@@ -354,6 +354,17 @@
         {"name": "Blog Hardis Group", "url": "https://blog.hardis-group.com"},
         {"name": "Supply Chain Dive", "url": "https://www.supplychaindive.com"},
         {"name": "Reddit r/logistics", "url": "https://www.reddit.com/r/logistics"}
+        ]
+      }
+    ]
+  },
+  "code_quality": {
+    "$comment": "Références de qualité du code des cours, par langage (demande de Timmy, 2026-12-17 : BEM pour le CSS). Le niveau de chaque référence vient des catégories « tiers » ci-dessus, sans doublon (tests/test_source_quality.py). Rendu dans le fichier des agents marqués « code_quality » de tools/agents.json.",
+    "sections": [
+      {
+        "field": "CSS",
+        "sites": [
+          {"name": "BEM, méthodologie CSS", "url": "https://en.bem.info/methodology/css/", "note": "sélecteurs de classe seulement, sans balise ni identifiant ; élément bloc__element, modificateur bloc_cle_valeur ; sélecteurs combinés et imbriqués évités"}
         ]
       }
     ]
