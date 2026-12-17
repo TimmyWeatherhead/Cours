@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1 : graphe exact de l&#x27;effort F (N) en fonction du déplacement u2 (mm) du bas du tirant Ø 12 mm de 1 500 mm : droite de pente k = 15 834 N/mm ; point de fonctionnement (0,310 mm ; 4 905 N) ; à gauche, le modèle : élément 1 du nœud 1 fixé en haut au nœud 2 chargé</title>
+<rect x="1" y="1" width="858" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="330.0" y1="360.0" x2="780.0" y2="360.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="330.0" y1="313.3" x2="780.0" y2="313.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="330.0" y1="266.7" x2="780.0" y2="266.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="330.0" y1="220.0" x2="780.0" y2="220.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="330.0" y1="173.3" x2="780.0" y2="173.3" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="330.0" y1="126.7" x2="780.0" y2="126.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="330.0" y1="80.0" x2="780.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="330.0" y1="360.0" x2="330.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="442.5" y1="360.0" x2="442.5" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="555.0" y1="360.0" x2="555.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="667.5" y1="360.0" x2="667.5" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="780.0" y1="360.0" x2="780.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="326.0" y1="360.0" x2="794.0" y2="360.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="330.0" y1="364.0" x2="330.0" y2="68.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="796.0" y="365.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">u2 (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="338.0" y="74.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">F (N)</text>
+<line x1="330.0" y1="357.0" x2="330.0" y2="363.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="330.0" y="378.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="442.5" y1="357.0" x2="442.5" y2="363.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="442.5" y="378.0" font-size="12" fill="#374151" text-anchor="middle">0,1</text>
+<line x1="555.0" y1="357.0" x2="555.0" y2="363.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="555.0" y="378.0" font-size="12" fill="#374151" text-anchor="middle">0,2</text>
+<line x1="667.5" y1="357.0" x2="667.5" y2="363.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="667.5" y="378.0" font-size="12" fill="#374151" text-anchor="middle">0,3</text>
+<line x1="780.0" y1="357.0" x2="780.0" y2="363.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="780.0" y="378.0" font-size="12" fill="#374151" text-anchor="middle">0,4</text>
+<line x1="327.0" y1="360.0" x2="333.0" y2="360.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="324.0" y="364.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="327.0" y1="313.3" x2="333.0" y2="313.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="324.0" y="317.3" font-size="12" fill="#374151" text-anchor="end">1 000</text>
+<line x1="327.0" y1="266.7" x2="333.0" y2="266.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="324.0" y="270.7" font-size="12" fill="#374151" text-anchor="end">2 000</text>
+<line x1="327.0" y1="220.0" x2="333.0" y2="220.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="324.0" y="224.0" font-size="12" fill="#374151" text-anchor="end">3 000</text>
+<line x1="327.0" y1="173.3" x2="333.0" y2="173.3" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="324.0" y="177.3" font-size="12" fill="#374151" text-anchor="end">4 000</text>
+<line x1="327.0" y1="126.7" x2="333.0" y2="126.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="324.0" y="130.7" font-size="12" fill="#374151" text-anchor="end">5 000</text>
+<line x1="327.0" y1="80.0" x2="333.0" y2="80.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="324.0" y="84.0" font-size="12" fill="#374151" text-anchor="end">6 000</text>
+<polyline points="330.0,360.0 332.1,358.6 334.3,357.2 336.4,355.8 338.5,354.4 340.7,353.0 342.8,351.6 344.9,350.2 347.1,348.8 349.2,347.4 351.3,346.0 353.4,344.6 355.6,343.2 357.7,341.8 359.8,340.4 362.0,339.0 364.1,337.6 366.2,336.2 368.4,334.8 370.5,333.4 372.6,332.0 374.8,330.6 376.9,329.2 379.0,327.8 381.2,326.4 383.3,325.0 385.4,323.6 387.6,322.2 389.7,320.8 391.8,319.4 393.9,318.0 396.1,316.6 398.2,315.2 400.3,313.8 402.5,312.4 404.6,311.0 406.7,309.6 408.9,308.2 411.0,306.8 413.1,305.4 415.3,304.0 417.4,302.6 419.5,301.2 421.7,299.8 423.8,298.4 425.9,297.0 428.1,295.6 430.2,294.2 432.3,292.8 434.4,291.4 436.6,290.0 438.7,288.6 440.8,287.2 443.0,285.8 445.1,284.4 447.2,283.0 449.4,281.6 451.5,280.2 453.6,278.8 455.8,277.4 457.9,276.0 460.0,274.6 462.2,273.2 464.3,271.8 466.4,270.4 468.6,269.0 470.7,267.6 472.8,266.2 474.9,264.8 477.1,263.4 479.2,262.0 481.3,260.6 483.5,259.2 485.6,257.8 487.7,256.4 489.9,255.0 492.0,253.6 494.1,252.2 496.3,250.8 498.4,249.4 500.5,248.0 502.7,246.6 504.8,245.2 506.9,243.8 509.0,242.4 511.2,241.0 513.3,239.6 515.4,238.2 517.6,236.8 519.7,235.4 521.8,234.0 524.0,232.6 526.1,231.2 528.2,229.8 530.4,228.4 532.5,227.0 534.6,225.6 536.8,224.2 538.9,222.8 541.0,221.4 543.2,220.0 545.3,218.6 547.4,217.2 549.5,215.8 551.7,214.4 553.8,213.0 555.9,211.6 558.1,210.2 560.2,208.8 562.3,207.4 564.5,206.0 566.6,204.6 568.7,203.2 570.9,201.8 573.0,200.4 575.1,199.0 577.3,197.6 579.4,196.2 581.5,194.8 583.7,193.4 585.8,192.0 587.9,190.6 590.0,189.2 592.2,187.8 594.3,186.4 596.4,185.0 598.6,183.6 600.7,182.2 602.8,180.8 605.0,179.4 607.1,178.0 609.2,176.6 611.4,175.2 613.5,173.8 615.6,172.4 617.8,171.0 619.9,169.6 622.0,168.2 624.2,166.8 626.3,165.4 628.4,164.0 630.5,162.6 632.7,161.2 634.8,159.8 636.9,158.4 639.1,157.0 641.2,155.6 643.3,154.2 645.5,152.8 647.6,151.4 649.7,150.0 651.9,148.6 654.0,147.2 656.1,145.8 658.3,144.4 660.4,143.0 662.5,141.6 664.7,140.2 666.8,138.8 668.9,137.4 671.0,136.0 673.2,134.6 675.3,133.2 677.4,131.8 679.6,130.4 681.7,129.0 683.8,127.6 686.0,126.2 688.1,124.8 690.2,123.4 692.4,122.0 694.5,120.6 696.6,119.2 698.8,117.8 700.9,116.4 703.0,115.0 705.2,113.6 707.3,112.2 709.4,110.8 711.5,109.4 713.7,108.0 715.8,106.6 717.9,105.2 720.1,103.8 722.2,102.4 724.3,101.0 726.5,99.6 728.6,98.2 730.7,96.8 732.9,95.4 735.0,94.0 737.1,92.6 739.3,91.2 741.4,89.8 743.5,88.4 745.7,87.0 747.8,85.6 749.9,84.2 752.0,82.8 754.2,81.4 756.3,80.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="330.0" y1="131.1" x2="678.5" y2="131.1" stroke="#059669" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="678.5" y1="131.1" x2="678.5" y2="360.0" stroke="#059669" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="678.5" cy="131.1" r="6" fill="#059669"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="666.5" y="119.1" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">(0,310 mm ; 4 905 N)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="735.0" y="126.7" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">k = 15 834 N/mm</text>
+<line x1="110" y1="100" x2="190" y2="100" stroke="#1f2937" stroke-width="3"/>
+<line x1="116" y1="100" x2="106" y2="90" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="132" y1="100" x2="122" y2="90" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="148" y1="100" x2="138" y2="90" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="164" y1="100" x2="154" y2="90" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="180" y1="100" x2="170" y2="90" stroke="#1f2937" stroke-width="1.3"/>
+<line x1="150" y1="100" x2="150" y2="300" stroke="#2563eb" stroke-width="5"/>
+<circle cx="150.0" cy="100.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="150.0" cy="300.0" r="5" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.0" y="122.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">nœud 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.0" y="304.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">nœud 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.0" y="205.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">élément 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.0" y="225.0" font-size="12" fill="#6b7280" text-anchor="start">Ø 12, ℓ = 1 500 mm</text>
+<line x1="150.0" y1="306.0" x2="150.0" y2="353.0" stroke="#dc2626" stroke-width="3"/>
+<polygon points="150.0,362.0 145.0,353.0 155.0,353.0" fill="#dc2626"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.0" y="352.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">F = 4 905 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : le tirant, un ressort de raideur E S / ℓ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="420.0" font-size="13" fill="#374151" text-anchor="middle">F = k u2, avec u1 = 0 au nœud 1</text>
+</svg>

@@ -537,7 +537,7 @@ Le cours sur l'[interpolation](../fil-5-algorithmique/polynomes-interpolation-aj
 
 # Exemple travaillé
 
-**La tige de suspension étagée vue comme deux ressorts.** On reprend l'exercice 1 du cours sur les [éléments finis de barre](../../resistance-des-materiaux/fil-6-elements-finis/elements-finis-barres.md). Une tige d'acier verticale est fixée au plafond. Elle a un tronçon Ø 20 mm puis un tronçon Ø 16 mm, de 400 mm chacun, et porte $F = 4\,905$ N à son extrémité.
+**La tige de suspension étagée vue comme deux ressorts.** On reprend l'exercice 2 du cours sur les [éléments finis de barre](../../resistance-des-materiaux/fil-6-elements-finis/elements-finis-barres.md). Une tige d'acier verticale est fixée au plafond. Elle a un tronçon Ø 20 mm puis un tronçon Ø 16 mm, de 400 mm chacun, et porte $F = 4\,905$ N à son extrémité.
 
 On cherche l'équilibre comme le minimum d'un polynôme de degré 2 en deux variables, et on vérifie qu'il est stable.
 
