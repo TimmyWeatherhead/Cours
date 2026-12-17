@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7, graphe exact du coût espéré de A en fonction de la probabilité de dépassement p, droite 3,74 + 0,15 p de 0 à 1 : à p = 0,40 elle vaut 3,80 M€ ; elle croise le coût certain de B, 3,83 M€, à p = 0,60 ; plafond du projet 3,85 M€ en tirets rouges, atteint seulement par le pire cas de A, 3,89 M€</title>
+<rect x="1" y="1" width="858" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="110.0" y1="370.0" x2="720.0" y2="370.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="306.4" x2="720.0" y2="306.4" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="242.7" x2="720.0" y2="242.7" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="179.1" x2="720.0" y2="179.1" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="115.5" x2="720.0" y2="115.5" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="370.0" x2="110.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="171.0" y1="370.0" x2="171.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="232.0" y1="370.0" x2="232.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="293.0" y1="370.0" x2="293.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="354.0" y1="370.0" x2="354.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="415.0" y1="370.0" x2="415.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="476.0" y1="370.0" x2="476.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="537.0" y1="370.0" x2="537.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="598.0" y1="370.0" x2="598.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="659.0" y1="370.0" x2="659.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="720.0" y1="370.0" x2="720.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="106.0" y1="370.0" x2="734.0" y2="370.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="374.0" x2="110.0" y2="78.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="736.0" y="375.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">p</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="84.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">M€</text>
+<line x1="110.0" y1="367.0" x2="110.0" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="388.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="232.0" y1="367.0" x2="232.0" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="232.0" y="388.0" font-size="12" fill="#374151" text-anchor="middle">0,2</text>
+<line x1="354.0" y1="367.0" x2="354.0" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="354.0" y="388.0" font-size="12" fill="#374151" text-anchor="middle">0,4</text>
+<line x1="476.0" y1="367.0" x2="476.0" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="476.0" y="388.0" font-size="12" fill="#374151" text-anchor="middle">0,6</text>
+<line x1="598.0" y1="367.0" x2="598.0" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="598.0" y="388.0" font-size="12" fill="#374151" text-anchor="middle">0,8</text>
+<line x1="720.0" y1="367.0" x2="720.0" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="720.0" y="388.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="107.0" y1="370.0" x2="113.0" y2="370.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="374.0" font-size="12" fill="#374151" text-anchor="end">3,7</text>
+<line x1="107.0" y1="306.4" x2="113.0" y2="306.4" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="310.4" font-size="12" fill="#374151" text-anchor="end">3,75</text>
+<line x1="107.0" y1="242.7" x2="113.0" y2="242.7" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="246.7" font-size="12" fill="#374151" text-anchor="end">3,8</text>
+<line x1="107.0" y1="179.1" x2="113.0" y2="179.1" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="183.1" font-size="12" fill="#374151" text-anchor="end">3,85</text>
+<line x1="107.0" y1="115.5" x2="113.0" y2="115.5" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="119.5" font-size="12" fill="#374151" text-anchor="end">3,9</text>
+<polyline points="110.0,319.1 113.0,318.1 116.1,317.2 119.2,316.2 122.2,315.3 125.2,314.3 128.3,313.4 131.3,312.4 134.4,311.5 137.4,310.5 140.5,309.5 143.6,308.6 146.6,307.6 149.7,306.7 152.7,305.7 155.8,304.8 158.8,303.8 161.8,302.9 164.9,301.9 167.9,301.0 171.0,300.0 174.1,299.0 177.1,298.1 180.2,297.1 183.2,296.2 186.2,295.2 189.3,294.3 192.4,293.3 195.4,292.4 198.4,291.4 201.5,290.5 204.6,289.5 207.6,288.5 210.7,287.6 213.7,286.6 216.8,285.7 219.8,284.7 222.8,283.8 225.9,282.8 228.9,281.9 232.0,280.9 235.1,280.0 238.1,279.0 241.2,278.0 244.2,277.1 247.2,276.1 250.3,275.2 253.3,274.2 256.4,273.3 259.4,272.3 262.5,271.4 265.6,270.4 268.6,269.5 271.6,268.5 274.7,267.5 277.8,266.6 280.8,265.6 283.9,264.7 286.9,263.7 289.9,262.8 293.0,261.8 296.0,260.9 299.1,259.9 302.1,259.0 305.2,258.0 308.2,257.0 311.3,256.1 314.4,255.1 317.4,254.2 320.4,253.2 323.5,252.3 326.5,251.3 329.6,250.4 332.6,249.4 335.7,248.5 338.8,247.5 341.8,246.5 344.9,245.6 347.9,244.6 351.0,243.7 354.0,242.7 357.1,241.8 360.1,240.8 363.1,239.9 366.2,238.9 369.2,238.0 372.3,237.0 375.4,236.0 378.4,235.1 381.4,234.1 384.5,233.2 387.6,232.2 390.6,231.3 393.7,230.3 396.7,229.4 399.8,228.4 402.8,227.5 405.8,226.5 408.9,225.5 411.9,224.6 415.0,223.6 418.1,222.7 421.1,221.7 424.2,220.8 427.2,219.8 430.2,218.9 433.3,217.9 436.4,217.0 439.4,216.0 442.5,215.0 445.5,214.1 448.6,213.1 451.6,212.2 454.6,211.2 457.7,210.3 460.8,209.3 463.8,208.4 466.8,207.4 469.9,206.5 472.9,205.5 476.0,204.5 479.1,203.6 482.1,202.6 485.1,201.7 488.2,200.7 491.2,199.8 494.3,198.8 497.4,197.9 500.4,196.9 503.4,196.0 506.5,195.0 509.6,194.0 512.6,193.1 515.7,192.1 518.7,191.2 521.8,190.2 524.8,189.3 527.9,188.3 530.9,187.4 534.0,186.4 537.0,185.5 540.0,184.5 543.1,183.5 546.1,182.6 549.2,181.6 552.2,180.7 555.3,179.7 558.3,178.8 561.4,177.8 564.5,176.9 567.5,175.9 570.5,175.0 573.6,174.0 576.7,173.0 579.7,172.1 582.8,171.1 585.8,170.2 588.9,169.2 591.9,168.3 595.0,167.3 598.0,166.4 601.0,165.4 604.1,164.5 607.1,163.5 610.2,162.5 613.2,161.6 616.3,160.6 619.3,159.7 622.4,158.7 625.4,157.8 628.5,156.8 631.5,155.9 634.6,154.9 637.6,154.0 640.7,153.0 643.8,152.0 646.8,151.1 649.9,150.1 652.9,149.2 656.0,148.2 659.0,147.3 662.1,146.3 665.1,145.4 668.1,144.4 671.2,143.5 674.2,142.5 677.3,141.5 680.4,140.6 683.4,139.6 686.4,138.7 689.5,137.7 692.5,136.8 695.6,135.8 698.6,134.9 701.7,133.9 704.8,133.0 707.8,132.0 710.9,131.0 713.9,130.1 717.0,129.1 720.0,128.2" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="110.0,204.5 113.0,204.5 116.1,204.5 119.2,204.5 122.2,204.5 125.2,204.5 128.3,204.5 131.3,204.5 134.4,204.5 137.4,204.5 140.5,204.5 143.6,204.5 146.6,204.5 149.7,204.5 152.7,204.5 155.8,204.5 158.8,204.5 161.8,204.5 164.9,204.5 167.9,204.5 171.0,204.5 174.1,204.5 177.1,204.5 180.2,204.5 183.2,204.5 186.2,204.5 189.3,204.5 192.4,204.5 195.4,204.5 198.4,204.5 201.5,204.5 204.6,204.5 207.6,204.5 210.7,204.5 213.7,204.5 216.8,204.5 219.8,204.5 222.8,204.5 225.9,204.5 228.9,204.5 232.0,204.5 235.1,204.5 238.1,204.5 241.2,204.5 244.2,204.5 247.2,204.5 250.3,204.5 253.3,204.5 256.4,204.5 259.4,204.5 262.5,204.5 265.6,204.5 268.6,204.5 271.6,204.5 274.7,204.5 277.8,204.5 280.8,204.5 283.9,204.5 286.9,204.5 289.9,204.5 293.0,204.5 296.0,204.5 299.1,204.5 302.1,204.5 305.2,204.5 308.2,204.5 311.3,204.5 314.4,204.5 317.4,204.5 320.4,204.5 323.5,204.5 326.5,204.5 329.6,204.5 332.6,204.5 335.7,204.5 338.8,204.5 341.8,204.5 344.9,204.5 347.9,204.5 351.0,204.5 354.0,204.5 357.1,204.5 360.1,204.5 363.1,204.5 366.2,204.5 369.2,204.5 372.3,204.5 375.4,204.5 378.4,204.5 381.4,204.5 384.5,204.5 387.6,204.5 390.6,204.5 393.7,204.5 396.7,204.5 399.8,204.5 402.8,204.5 405.8,204.5 408.9,204.5 411.9,204.5 415.0,204.5 418.1,204.5 421.1,204.5 424.2,204.5 427.2,204.5 430.2,204.5 433.3,204.5 436.4,204.5 439.4,204.5 442.5,204.5 445.5,204.5 448.6,204.5 451.6,204.5 454.6,204.5 457.7,204.5 460.8,204.5 463.8,204.5 466.8,204.5 469.9,204.5 472.9,204.5 476.0,204.5 479.1,204.5 482.1,204.5 485.1,204.5 488.2,204.5 491.2,204.5 494.3,204.5 497.4,204.5 500.4,204.5 503.4,204.5 506.5,204.5 509.6,204.5 512.6,204.5 515.7,204.5 518.7,204.5 521.8,204.5 524.8,204.5 527.9,204.5 530.9,204.5 534.0,204.5 537.0,204.5 540.0,204.5 543.1,204.5 546.1,204.5 549.2,204.5 552.2,204.5 555.3,204.5 558.3,204.5 561.4,204.5 564.5,204.5 567.5,204.5 570.5,204.5 573.6,204.5 576.7,204.5 579.7,204.5 582.8,204.5 585.8,204.5 588.9,204.5 591.9,204.5 595.0,204.5 598.0,204.5 601.0,204.5 604.1,204.5 607.1,204.5 610.2,204.5 613.2,204.5 616.3,204.5 619.3,204.5 622.4,204.5 625.4,204.5 628.5,204.5 631.5,204.5 634.6,204.5 637.6,204.5 640.7,204.5 643.8,204.5 646.8,204.5 649.9,204.5 652.9,204.5 656.0,204.5 659.0,204.5 662.1,204.5 665.1,204.5 668.1,204.5 671.2,204.5 674.2,204.5 677.3,204.5 680.4,204.5 683.4,204.5 686.4,204.5 689.5,204.5 692.5,204.5 695.6,204.5 698.6,204.5 701.7,204.5 704.8,204.5 707.8,204.5 710.9,204.5 713.9,204.5 717.0,204.5 720.0,204.5" fill="none" stroke="#ea580c" stroke-width="3"/>
+<line x1="110.0" y1="179.1" x2="720.0" y2="179.1" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="122.2" y="170.2" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">plafond 3,85</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="122.2" y="219.8" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">B : 3,83</text>
+<line x1="110.0" y1="242.7" x2="354.0" y2="242.7" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="354.0" y1="242.7" x2="354.0" y2="370.0" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="354.0" cy="242.7" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="364.0" y="264.7" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">p = 0,40 : 3,80</text>
+<line x1="110.0" y1="204.5" x2="476.0" y2="204.5" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="476.0" y1="204.5" x2="476.0" y2="370.0" stroke="#7c3aed" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="476.0" cy="204.5" r="6" fill="#7c3aed"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="466.0" y="192.5" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">p = 0,60</text>
+<circle cx="720.0" cy="128.2" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710.0" y="116.2" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">pire cas 3,89</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="659.0" y="300.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">E(A) = 3,74 + 0,15 p</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : coût espéré de A selon la probabilité de dépassement</text>
+</svg>

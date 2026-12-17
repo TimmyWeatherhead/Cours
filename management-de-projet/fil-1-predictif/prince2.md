@@ -303,7 +303,69 @@ print(f"après décision : CAPEX = {0.15 + 1.08 + 1.49 + 1.00:.2f} M€")
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Calculer un plafond de tolérance
+## Exercice 1 — Calculer un délai de récupération
+
+**Difficulté : 1/5**
+
+Pour le contrôle des pièces de la ligne d'assemblage, le chef de projet propose une cellule de contrôle par vision. Son CAPEX est de 240 k€ ; elle fait gagner 64 k€ par an (rebuts et retouches évités). L'entreprise investit si le délai de récupération ne dépasse pas 4 ans.
+
+1. Calculer le délai de récupération $T$.
+2. Le business case est-il justifié ?
+3. Quelle marge reste-t-il avant le seuil, en mois ?
+
+**Solution.**
+
+1. **Délai.** $T = 240 / 64 = 3{,}75$ ans.
+
+2. **Justification.** Oui : $3{,}75 \leq 4$, le projet peut être lancé.
+
+3. **Marge.** $4 - 3{,}75 = 0{,}25$ an, soit $0{,}25 \times 12 = 3$ mois.
+
+::: demonstration
+
+**Données.** CAPEX = 240 k€ ; $G = 64$ k€ par an ; seuil 4 ans.
+
+**On cherche.** Le délai $T$, sa comparaison au seuil et la marge en mois.
+
+**Raisonnement.** Démonstration directe : on applique la définition du délai de récupération, puis on compare.
+
+Le délai de récupération vaut :
+
+$$T = \frac{\text{CAPEX}}{G} = \frac{240}{64} = 3{,}75$$
+
+La marge avant le seuil, convertie en mois, vaut :
+
+$$(4 - 3{,}75) \times 12 = 3$$
+
+**Conclusion.** $T = 3{,}75$ ans, sous le seuil de 4 ans, avec 3 mois de marge : le business case est justifié.
+
+:::
+
+```python run
+CAPEX = 240            # k€
+ANNUAL_GAIN = 64       # k€ par an
+THRESHOLD = 4          # ans
+MONTHS_PER_YEAR = 12
+
+payback = CAPEX / ANNUAL_GAIN
+margin_months = (THRESHOLD - payback) * MONTHS_PER_YEAR
+verdict = "justifié" if payback <= THRESHOLD else "non justifié"
+print(f"délai de récupération : {payback:.2f} ans".replace(".", ","))
+print(f"business case : {verdict}")
+print(f"marge avant le seuil : {margin_months:.0f} mois")
+```
+
+![Exercice 1, graphe exact des gains cumulés de la cellule de vision, 64 k€ par an de 0 à 6 ans : la droite croise le CAPEX de 240 k€ à 3,75 ans, avant le seuil de 4 ans en tirets rouges ; 3 mois de marge](img/prince2-delai-vision.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** Les gains cumulés montent de 64 k€ chaque année.
+- **Croisement.** Ils atteignent le CAPEX, 240 k€, à 3,75 ans : l'investissement est remboursé.
+- **Interprétation.** Le croisement tombe 3 mois avant le seuil de 4 ans : le projet est justifié, mais une baisse de gains de quelques k€ par an suffirait à le faire basculer.
+
+## Exercice 2 — Calculer un plafond de tolérance
+
+**Difficulté : 2/5**
 
 Une étape d'installation de quatre robots a un budget de 850 k€, avec une tolérance de ±8 %. En semaine 6, le coût réalisé vaut 540 k€ et l'équipe estime le coût restant à 385 k€.
 
@@ -357,7 +419,7 @@ print(f"prévision : {forecast} k€ ; écart au plafond : {forecast - ceiling:.
 print(f"dépassement du budget : {(forecast - budget) / budget:.3f}")
 ```
 
-![Graphe — barre de tolérance de l'exercice 1 : zone verte jusqu'à 850 k€, zone orange jusqu'au plafond 918 k€, prévision rouge à 925 k€](img/prince2-exo1-graphe.svg)
+![Graphe — barre de tolérance de l'exercice 2 : zone verte jusqu'à 850 k€, zone orange jusqu'au plafond 918 k€, prévision rouge à 925 k€](img/prince2-exo1-graphe.svg)
 
 **Sur le graphe.**
 
@@ -365,7 +427,9 @@ print(f"dépassement du budget : {(forecast - budget) / budget:.3f}")
 - **Point rouge.** La prévision, 925 k€, se lit 7 k€ à droite du plafond.
 - **Interprétation.** Le réalisé de la semaine 6 ne dit rien d'inquiétant ; seule la prévision montre la sortie de tolérance.
 
-## Exercice 2 — Tolérance de délai : le seuil se franchit sur la prévision
+## Exercice 3 — Tolérance de délai : le seuil se franchit sur la prévision
+
+**Difficulté : 3/5**
 
 Une étape doit se terminer au jour J100, avec une tolérance de +14 jours. Au jalon de mi-étape (J50), l'avancement est de 44 % contre 50 % prévu. Le retard constaté sur le chemin critique est de 3 jours, et l'équipe projette un retard final de 18 jours.
 
@@ -416,7 +480,7 @@ print(f"fin prévue : J{planned_end + projected_delay}, soit {planned_end + proj
 print(f"avec le seul retard constaté : J{planned_end + observed_delay}")
 ```
 
-![Graphe — frise de l'exercice 2 : jalon mi-étape à J50, fin prévue J100, zone orange de tolérance jusqu'à J114, prévision rouge à J118](img/prince2-exo2-graphe.svg)
+![Graphe — frise de l'exercice 3 : jalon mi-étape à J50, fin prévue J100, zone orange de tolérance jusqu'à J114, prévision rouge à J118](img/prince2-exo2-graphe.svg)
 
 **Sur le graphe.**
 
@@ -424,7 +488,172 @@ print(f"avec le seul retard constaté : J{planned_end + observed_delay}")
 - **Point rouge.** J118 se place 4 jours au-delà du plafond.
 - **Interprétation.** L'alerte part à J50, soit $114 - 50 = 64$ jours avant le plafond, quand il reste des options.
 
-## Exercice 3 — Décision au comité (exercice pivot : décision)
+## Exercice 4 — Découper la tolérance du projet sans l'empiler
+
+**Difficulté : 3/5**
+
+Le projet de modernisation d'usine a un budget de 3 740 k€ : initialisation 150 k€ (déjà dépensée, sans écart), étapes 1, 2 et 3 de 1 100, 1 400 et 1 090 k€. La direction accorde au projet une tolérance de coût de +10 %.
+
+Le comité propose des tolérances d'étape croissantes avec le risque : +8 % pour l'étape 1, +12 % pour l'étape 2, +15 % pour l'étape 3.
+
+1. Calculer la tolérance du projet en k€, puis la somme des tolérances d'étape proposées. La proposition est-elle acceptable ?
+2. Quel taux uniforme $t$, appliqué aux trois étapes, consomme exactement la tolérance du projet ?
+3. L'étape 1 se termine à 1 160 k€. Quel taux uniforme reste possible pour les étapes 2 et 3 ?
+
+**Solution.**
+
+1. **Empilement.** La tolérance du projet vaut $3\,740 \times 0{,}10 = 374$ k€. Les tolérances d'étape font $88 + 168 + 163{,}5 = 419{,}5$ k€, soit 45,5 k€ de trop : si chaque étape use sa tolérance, le projet sort de la sienne sans qu'aucune alerte d'étape ne parte.
+
+2. **Taux uniforme.** Les trois étapes pèsent $1\,100 + 1\,400 + 1\,090 = 3\,590$ k€, d'où $t = 374 / 3\,590 \approx 10{,}4\ \%$.
+
+3. **Après l'étape 1.** Elle a consommé 60 k€ de tolérance. Il reste $374 - 60 = 314$ k€ pour $1\,400 + 1\,090 = 2\,490$ k€, soit $t \leq 314 / 2\,490 \approx 12{,}6\ \%$.
+
+::: demonstration
+
+**Données.** Budgets d'étape $B_1 = 1\,100$, $B_2 = 1\,400$, $B_3 = 1\,090$ k€ ; budget du projet 3 740 k€, tolérance projet 10 % ; taux proposés 8, 12 et 15 % ; coût final de l'étape 1 : 1 160 k€.
+
+**On cherche.** La somme des tolérances proposées comparée à celle du projet, puis le plus grand taux uniforme avant et après l'étape 1.
+
+**Raisonnement.** Démonstration directe : la règle anti-empilement impose $\sum t_i B_i \leq$ tolérance du projet ; on l'écrit avec un taux commun $t$ et on résout.
+
+La tolérance du projet et la somme proposée valent :
+
+$$3\,740 \times 0{,}10 = 374 \qquad 0{,}08 \times 1\,100 + 0{,}12 \times 1\,400 + 0{,}15 \times 1\,090 = 419{,}5$$
+
+Avec un taux commun, la condition devient une inéquation du premier degré :
+
+$$t \times 3\,590 \leq 374$$
+
+On divise les deux membres par 3 590 :
+
+$$t \leq \frac{374}{3\,590} \approx 0{,}104$$
+
+Après l'étape 1, on retire les 60 k€ consommés et l'on raisonne sur les deux étapes restantes :
+
+$$t \times 2\,490 \leq 374 - 60 = 314$$
+
+On divise les deux membres par 2 490 :
+
+$$t \leq \frac{314}{2\,490} \approx 0{,}126$$
+
+**Conclusion.** La proposition empile 419,5 k€ pour 374 k€ permis : elle est refusée. Le taux uniforme vaut au plus 10,4 % au départ, puis 12,6 % pour les étapes 2 et 3.
+
+:::
+
+```python run
+STAGE_BUDGETS = {"étape 1": 1100, "étape 2": 1400, "étape 3": 1090}   # k€
+PROJECT_BUDGET = 3740      # k€
+PROJECT_TOLERANCE = 0.10
+PROPOSED_RATES = {"étape 1": 0.08, "étape 2": 0.12, "étape 3": 0.15}
+STAGE_1_FINAL = 1100 + 60  # k€
+
+
+def fr(value, digits):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+allowed = PROJECT_BUDGET * PROJECT_TOLERANCE
+stacked = sum(PROPOSED_RATES[s] * b for s, b in STAGE_BUDGETS.items())
+print(f"tolérance du projet : {fr(allowed, 0)} k€ ; somme proposée : {fr(stacked, 1)} k€")
+print(f"excès : {fr(stacked - allowed, 1)} k€")
+uniform = allowed / sum(STAGE_BUDGETS.values())
+print(f"taux uniforme maximal : {fr(100 * uniform, 1)} %")
+used = STAGE_1_FINAL - STAGE_BUDGETS["étape 1"]
+remaining = STAGE_BUDGETS["étape 2"] + STAGE_BUDGETS["étape 3"]
+print(f"après l'étape 1 : {fr(100 * (allowed - used) / remaining, 1)} %")
+```
+
+![Exercice 4, barres exactes empilées des tolérances d'étape en k€ : proposition 88 + 168 + 163,5 = 419,5, au-delà de la tolérance du projet de 374 k€ en tirets rouges ; taux uniforme de 10,4 % : 114,6 + 145,9 + 113,6 = 374](img/prince2-empilement.svg)
+
+**Sur le graphe.**
+
+- **Barre du haut.** Les trois tolérances proposées s'empilent jusqu'à 419,5 k€ et dépassent de 45,5 k€ la ligne rouge du projet.
+- **Barre du bas.** Avec 10,4 % partout, l'empilement s'arrête juste sur la ligne : 374 k€.
+- **Interprétation.** Une tolérance d'étape se dimensionne depuis celle du projet ; un comité qui veut plus de marge sur l'étape 3 doit en reprendre aux autres.
+
+## Exercice 5 — Une prévision trop optimiste masque l'exception
+
+**Difficulté : 4/5**
+
+L'étape 3 (intégration et mise en service) a un budget $B = 1\,090$ k€ et une tolérance de coût de +5 %. En semaine 4, le travail réellement fait vaut $\text{EV} = 400$ k€ au prix du plan, pour un coût réalisé $AC = 440$ k€.
+
+Le chef de projet estime le restant au prix du plan, $R = B - \text{EV}$, et conclut que tout va bien. L'assurance projet recalcule le restant au rythme constaté, $R' = (B - \text{EV}) / \text{CPI}$, avec $\text{CPI} = \text{EV} / AC$.
+
+1. Calculer le plafond de l'étape et la prévision du chef de projet. Y a-t-il exception ?
+2. Calculer le CPI, puis la prévision de l'assurance projet. Y a-t-il exception ?
+3. Quel CPI faudrait-il tenir sur le travail restant pour finir juste au plafond ?
+
+**Solution.**
+
+1. **Prévision au prix du plan.** Plafond : $1\,090 \times 1{,}05 = 1\,144{,}5$ k€. Restant $1\,090 - 400 = 690$ k€, d'où $F = 440 + 690 = 1\,130$ k€ : sous le plafond, pas d'exception.
+
+2. **Prévision au rythme constaté.** $\text{CPI} = 400 / 440 \approx 0{,}909$. Restant $690 / 0{,}909 = 759$ k€, d'où $F' = 440 + 759 = 1\,199$ k€ : 54,5 k€ au-dessus du plafond. Il faut déclarer l'exception dès la semaine 4.
+
+3. **CPI à tenir.** Le restant ne doit pas dépasser $1\,144{,}5 - 440 = 704{,}5$ k€, donc $\text{CPI} \geq 690 / 704{,}5 \approx 0{,}979$ : l'équipe devrait gagner 7 points d'efficacité sur le reste de l'étape.
+
+::: demonstration
+
+**Données.** $B = 1\,090$ k€, $t = 0{,}05$, $\text{EV} = 400$ k€, $AC = 440$ k€.
+
+**On cherche.** Le plafond $P$, les prévisions $F$ et $F'$, et le CPI minimal sur le restant.
+
+**Raisonnement.** Démonstration directe : on calcule chaque prévision avec sa définition, on la compare au plafond, puis on résout l'inéquation $AC + (B - \text{EV})/c \leq P$ en $c$.
+
+Le plafond et la prévision au prix du plan valent :
+
+$$P = 1\,090 \times 1{,}05 = 1\,144{,}5 \qquad F = 440 + (1\,090 - 400) = 1\,130$$
+
+L'indice de performance des coûts vaut $\text{CPI} = 400 / 440 = 10/11$, d'où la prévision au rythme constaté :
+
+$$F' = 440 + 690 \times \frac{11}{10} = 1\,199 > 1\,144{,}5$$
+
+Pour un CPI $c$ tenu sur le restant, la condition $F \leq P$ s'écrit :
+
+$$440 + \frac{690}{c} \leq 1\,144{,}5$$
+
+On retranche 440 aux deux membres, puis on multiplie par $c/704{,}5$, qui est positif :
+
+$$c \geq \frac{690}{704{,}5} \approx 0{,}979$$
+
+**Conclusion.** Au prix du plan, $F = 1\,130$ k€ reste sous le plafond ; au rythme constaté, $F' = 1\,199$ k€ le dépasse de 54,5 k€ : l'exception est due. Pour l'éviter, il faudrait un CPI d'au moins 0,979 sur le restant.
+
+:::
+
+```python run
+BUDGET = 1090          # k€
+TOLERANCE = 0.05
+EARNED = 400           # k€, EV
+ACTUAL = 440           # k€, AC
+
+
+def fr(value, digits):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+ceiling = BUDGET * (1 + TOLERANCE)
+remaining_plan = BUDGET - EARNED
+forecast_plan = ACTUAL + remaining_plan
+cpi = EARNED / ACTUAL
+forecast_trend = ACTUAL + remaining_plan / cpi
+required_cpi = remaining_plan / (ceiling - ACTUAL)
+print(f"plafond : {fr(ceiling, 1)} k€")
+print(f"prévision au prix du plan : {fr(forecast_plan, 0)} k€")
+print(f"CPI : {fr(cpi, 3)} ; prévision au rythme constaté : {fr(forecast_trend, 0)} k€")
+print(f"dépassement du plafond : {fr(forecast_trend - ceiling, 1)} k€")
+print(f"CPI à tenir sur le restant : {fr(required_cpi, 3)}")
+```
+
+![Exercice 5, barre exacte de tolérance de l'étape 3 de 1 000 à 1 250 k€ : zone verte jusqu'au budget 1 090 k€, zone orange jusqu'au plafond 1 144,5 k€ ; prévision au prix du plan 1 130 k€ en bleu dans la zone orange, prévision au rythme constaté 1 199 k€ en rouge au-delà, 54,5 k€ de dépassement](img/prince2-prevision-cpi.svg)
+
+**Sur le graphe.**
+
+- **Point bleu.** La prévision du chef de projet, 1 130 k€, tombe dans la zone orange : rien ne semble à signaler.
+- **Point rouge.** Au rythme constaté, la prévision passe à 1 199 k€, 54,5 k€ au-delà du plafond.
+- **Interprétation.** Une prévision qui suppose que le reste ira au prix du plan cache la dérive déjà mesurée ; l'assurance projet sert à recalculer avant que l'exception ne devienne un fait accompli.
+
+## Exercice 6 — Décision au comité
+
+**Difficulté : 4/5**
 
 Vous êtes l'exécutif. Le rapport d'exception de l'étape 2 du projet d'usine arrive avec un CAPEX prévisionnel de 3,72 M€ et des gains révisés à 610 k€ par an. Le seuil est un délai de récupération d'au plus 6,5 ans ; l'objectif de capacité est 48 300 unités par an (+15 % sur 42 000).
 
@@ -498,6 +727,111 @@ for name, (capex, gains, growth) in options.items():
 - **Capacité.** B rate la cible de $48\,300 - 46\,200 = 2\,100$ unités par an.
 - **Interprétation.** B paraît moins cher, mais seule l'option A tient la tolérance **et** le business case complet.
 
+## Exercice 7 — Dérogation ou plan d'exception ? (exercice pivot : exception sous incertitude)
+
+**Difficulté : 5/5**
+
+Vous êtes l'exécutif du projet de modernisation d'usine. L'initialisation et l'étape 1 ont coûté 1,25 M€. Le rapport d'exception de l'étape 2 annonce une prévision de 1,49 M€, au-delà du plafond de 1,47 M€.
+
+Le projet a déjà 4 semaines de retard. Ses tolérances sont un coût final d'au plus 3,85 M€ et un retard d'au plus 6 semaines ; les gains attendus valent 610 k€ par an, pour un délai de récupération d'au plus 6,5 ans.
+
+Le chef de projet présente deux options :
+
+- **A**, plan d'exception : étape 3 resserrée de 1,09 à 1,00 M€. Deux risques indépendants s'y attachent : dépassement de 0,15 M€ (probabilité 0,40) et retard de 3 semaines (probabilité 0,25) ;
+- **B**, dérogation : l'étape 2 reçoit une tolérance portée à +90 k€, l'étape 3 garde son plan validé de 1,09 M€, sans risque nouveau.
+
+1. Calculer le coût final de B, les deux coûts finaux possibles de A et le coût espéré de A.
+2. Calculer la probabilité que A reste dans les deux tolérances du projet.
+3. Calculer le délai de récupération de B et celui de A dans le pire cas. Pour quelle probabilité de dépassement les deux options auraient-elles le même coût espéré ?
+
+![Exercice 7 : arbre des deux options ; B mène à un seul cas, 3,83 M€ et 4 semaines de retard ; A se partage en quatre cas selon le dépassement (0,40) et le retard (0,25) : 3,74 M€ et 4 semaines (0,45), 3,74 M€ et 7 semaines (0,15), 3,89 M€ et 4 semaines (0,30), 3,89 M€ et 7 semaines (0,10) ; seul le premier cas de A reste dans les tolérances de 3,85 M€ et 6 semaines](img/prince2-arbre-options.svg)
+
+**Rappel.** [Probabilités conditionnelles et loi binomiale](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : si deux événements sont indépendants, la probabilité qu'ils se produisent ensemble est le produit de leurs probabilités, et l'événement contraire de $E$ a la probabilité $1 - P(E)$.
+
+**Rappel.** [PMBOK](pmbok.md) : la valeur monétaire espérée d'un risque (EMV) est sa probabilité multipliée par son impact ; on l'ajoute au coût certain pour obtenir le coût espéré d'une option.
+
+**Solution.**
+
+1. **Coûts.** B : $1{,}25 + 1{,}49 + 1{,}09 = 3{,}83$ M€, certain. A : $1{,}25 + 1{,}49 + 1{,}00 = 3{,}74$ M€ sans dépassement, $3{,}89$ M€ avec. Coût espéré de A : $3{,}74 + 0{,}40 \times 0{,}15 = 3{,}80$ M€.
+
+2. **Tolérances.** A sort du coût si le dépassement survient ($3{,}89 > 3{,}85$), et du délai si le retard survient ($4 + 3 = 7 > 6$ semaines). A reste dans les deux avec la probabilité $0{,}60 \times 0{,}75 = 0{,}45$ ; dans 55 % des cas, il faudra rendre la main à la direction.
+
+3. **Rentabilité et seuil.** B : $3{,}83 / 0{,}610 \approx 6{,}28$ ans ; A dans le pire cas : $3{,}89 / 0{,}610 \approx 6{,}38$ ans ; les deux restent sous 6,5 ans. Les coûts espérés seraient égaux si $3{,}74 + 0{,}15\,p = 3{,}83$, soit $p = 0{,}60$.
+
+**Décision : l'exécutif retient B, la dérogation. Elle coûte 30 k€ de plus en moyenne, mais elle reste sûrement dans les tolérances du projet, alors que A aurait 55 % de chances de déclencher une exception de projet.**
+
+::: demonstration
+
+**Données.** Coût engagé 1,25 M€ ; étape 2 à 1,49 M€ ; étape 3 : 1,09 M€ (B) ou 1,00 M€ (A) ; dépassement $D$ de 0,15 M€ avec $P(D) = 0{,}40$ ; retard $R$ de 3 semaines avec $P(R) = 0{,}25$, $D$ et $R$ indépendants ; tolérances 3,85 M€ et 6 semaines ; retard actuel 4 semaines ; gains 0,610 M€ par an.
+
+**On cherche.** Les coûts de A et B, le coût espéré de A, $P(\overline{D} \cap \overline{R})$, les délais de récupération et la probabilité $p$ qui égalise les coûts espérés.
+
+**Raisonnement.** Démonstration directe : on additionne les coûts de chaque branche, on calcule l'espérance par l'EMV, puis la probabilité de rester dans les tolérances par indépendance ; enfin, on résout une équation du premier degré en $p$.
+
+Le coût de B et le coût espéré de A valent :
+
+$$C_B = 1{,}25 + 1{,}49 + 1{,}09 = 3{,}83 \qquad E(C_A) = 3{,}74 + 0{,}40 \times 0{,}15 = 3{,}80$$
+
+Comme $3{,}74 \leq 3{,}85 < 3{,}89$ et $4 \leq 6 < 7$, A reste dans les tolérances seulement si ni $D$ ni $R$ ne surviennent. Les contraires d'événements indépendants sont indépendants :
+
+$$P(\overline{D} \cap \overline{R}) = (1 - 0{,}40) \times (1 - 0{,}25) = 0{,}45$$
+
+Les délais de récupération de B et de A dans le pire cas valent :
+
+$$T_B = \frac{3{,}83}{0{,}610} \approx 6{,}28 \qquad T_A^{\max} = \frac{3{,}89}{0{,}610} \approx 6{,}38$$
+
+L'égalité des coûts espérés donne enfin :
+
+$$3{,}74 + 0{,}15\,p = 3{,}83$$
+
+On retranche 3,74 aux deux membres, puis on divise par 0,15 :
+
+$$p = \frac{0{,}09}{0{,}15} = 0{,}60$$
+
+**Conclusion.** $C_B = 3{,}83$ M€ contre $E(C_A) = 3{,}80$ M€ ; A ne reste dans les deux tolérances qu'avec la probabilité 0,45 ; les deux délais restent sous 6,5 ans ; l'égalité des coûts espérés aurait lieu pour $p = 0{,}60$.
+
+:::
+
+```python run
+SPENT = 1.25                 # M€, initialisation + étape 1
+STAGE_2 = 1.49               # M€, prévision de l'étape 2
+STAGE_3_PLAN = 1.09          # M€, option B
+STAGE_3_TIGHT = 1.00         # M€, option A
+OVERRUN, P_OVERRUN = 0.15, 0.40
+SLIP_WEEKS, P_SLIP = 3, 0.25
+CURRENT_DELAY = 4            # semaines
+COST_LIMIT, DELAY_LIMIT = 3.85, 6
+ANNUAL_GAIN = 0.610          # M€ par an
+PAYBACK_LIMIT = 6.5          # ans
+
+
+def fr(value, digits):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+cost_b = SPENT + STAGE_2 + STAGE_3_PLAN
+cost_a = SPENT + STAGE_2 + STAGE_3_TIGHT
+expected_a = cost_a + P_OVERRUN * OVERRUN
+print(f"B : {fr(cost_b, 2)} M€ ; A : {fr(cost_a, 2)} ou {fr(cost_a + OVERRUN, 2)} M€")
+print(f"coût espéré de A : {fr(expected_a, 2)} M€")
+cost_ok = cost_a + OVERRUN <= COST_LIMIT
+delay_ok = CURRENT_DELAY + SLIP_WEEKS <= DELAY_LIMIT
+p_inside = (1 if cost_ok else 1 - P_OVERRUN) * (1 if delay_ok else 1 - P_SLIP)
+print(f"P(A dans les deux tolérances) = {fr(p_inside, 2)}")
+print(f"délai B : {fr(cost_b / ANNUAL_GAIN, 2)} ans ; "
+      f"A au pire : {fr((cost_a + OVERRUN) / ANNUAL_GAIN, 2)} ans (seuil {fr(PAYBACK_LIMIT, 1)})")
+print(f"probabilité d'égalité des coûts espérés : {fr((cost_b - cost_a) / OVERRUN, 2)}")
+```
+
+![Exercice 7, graphe exact du coût espéré de A en fonction de la probabilité de dépassement p, droite 3,74 + 0,15 p de 0 à 1 : à p = 0,40 elle vaut 3,80 M€ ; elle croise le coût certain de B, 3,83 M€, à p = 0,60 ; plafond du projet 3,85 M€ en tirets rouges, atteint seulement par le pire cas de A, 3,89 M€](img/prince2-cout-espere.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** Le coût espéré de A monte de 3,74 à 3,89 M€ quand $p$ va de 0 à 1 ; à $p = 0{,}40$, il vaut 3,80 M€.
+- **Droite orange.** B coûte 3,83 M€ quel que soit $p$ ; les deux droites se croisent à $p = 0{,}60$.
+- **Tirets rouges.** Le plafond de 3,85 M€ passe au-dessus de B mais sous le pire cas de A.
+- **Interprétation.** A n'est moins cher qu'en moyenne ; le comité qui tient à ses tolérances paie 30 k€ pour la certitude de B.
+
 # Ce qu'il faut retenir
 
 - Un projet PRINCE2 n'existe que tant que son business case tient, et il est recalculé à chaque porte.
@@ -535,7 +869,11 @@ for name, (capex, gains, growth) in options.items():
 | Savoir quand escalader | Prévision $F = AC + R$, comparée au plafond | Les tolérances |
 | Réagir à une exception | Rapport d'exception + options : dérogation, réduire, arrêter | Le comité de pilotage |
 | Éviter l'empilement de tolérances | Somme des tolérances d'étape ≤ tolérance projet | Pièges classiques |
-| Décider au comité | Business case complet (délai, capacité, objectifs), pas un seul chiffre | Exercice 3 |
+| Décider au comité | Business case complet (délai, capacité, objectifs), pas un seul chiffre | Exercice 6 |
+| Juger un investissement d'un coup d'œil | $T = \text{CAPEX} / G$, ex. 240 / 64 = 3,75 ans ≤ 4 ans | Exercice 1 |
+| Découper la tolérance du projet | $\sum t_i B_i \leq$ tolérance projet ; taux uniforme 374 / 3 590 ≈ 10,4 % | Exercice 4 |
+| Prévoir au rythme constaté | $F' = AC + (B - \text{EV}) / \text{CPI}$, ex. 1 199 k€ contre 1 130 k€ au prix du plan | Exercice 5 |
+| Choisir entre dérogation et plan d'exception | Coût espéré (EMV) et probabilité de rester dans les tolérances, ex. 3,80 M€ mais 0,45 | Exercice 7 |
 
 # Ressources et liens
 

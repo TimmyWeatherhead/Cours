@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 1, graphe exact des gains cumulés de la cellule de vision, 64 k€ par an de 0 à 6 ans : la droite croise le CAPEX de 240 k€ à 3,75 ans, avant le seuil de 4 ans en tirets rouges ; 3 mois de marge</title>
+<rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<line x1="110.0" y1="370.0" x2="700.0" y2="370.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="335.0" x2="700.0" y2="335.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="300.0" x2="700.0" y2="300.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="265.0" x2="700.0" y2="265.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="230.0" x2="700.0" y2="230.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="195.0" x2="700.0" y2="195.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="160.0" x2="700.0" y2="160.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="125.0" x2="700.0" y2="125.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="90.0" x2="700.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="110.0" y1="370.0" x2="110.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="208.3" y1="370.0" x2="208.3" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="306.7" y1="370.0" x2="306.7" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="405.0" y1="370.0" x2="405.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="503.3" y1="370.0" x2="503.3" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="601.7" y1="370.0" x2="601.7" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="700.0" y1="370.0" x2="700.0" y2="90.0" stroke="#e5e7eb" stroke-width="1"/>
+<line x1="106.0" y1="370.0" x2="714.0" y2="370.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<line x1="110.0" y1="374.0" x2="110.0" y2="78.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="375.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">années</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="118.0" y="84.0" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">k€</text>
+<line x1="110.0" y1="367.0" x2="110.0" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="388.0" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<line x1="208.3" y1="367.0" x2="208.3" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="208.3" y="388.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<line x1="306.7" y1="367.0" x2="306.7" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="306.7" y="388.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<line x1="405.0" y1="367.0" x2="405.0" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="405.0" y="388.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
+<line x1="503.3" y1="367.0" x2="503.3" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="503.3" y="388.0" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<line x1="601.7" y1="367.0" x2="601.7" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="601.7" y="388.0" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<line x1="700.0" y1="367.0" x2="700.0" y2="373.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="388.0" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<line x1="107.0" y1="370.0" x2="113.0" y2="370.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="374.0" font-size="12" fill="#374151" text-anchor="end">0</text>
+<line x1="107.0" y1="300.0" x2="113.0" y2="300.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="304.0" font-size="12" fill="#374151" text-anchor="end">100</text>
+<line x1="107.0" y1="230.0" x2="113.0" y2="230.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="234.0" font-size="12" fill="#374151" text-anchor="end">200</text>
+<line x1="107.0" y1="160.0" x2="113.0" y2="160.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="164.0" font-size="12" fill="#374151" text-anchor="end">300</text>
+<line x1="107.0" y1="90.0" x2="113.0" y2="90.0" stroke="#1f2937" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="104.0" y="94.0" font-size="12" fill="#374151" text-anchor="end">400</text>
+<polyline points="110.0,370.0 113.0,368.7 115.9,367.3 118.8,366.0 121.8,364.6 124.8,363.3 127.7,361.9 130.7,360.6 133.6,359.2 136.6,357.9 139.5,356.6 142.4,355.2 145.4,353.9 148.3,352.5 151.3,351.2 154.2,349.8 157.2,348.5 160.2,347.2 163.1,345.8 166.0,344.5 169.0,343.1 171.9,341.8 174.9,340.4 177.8,339.1 180.8,337.7 183.8,336.4 186.7,335.1 189.7,333.7 192.6,332.4 195.6,331.0 198.5,329.7 201.4,328.3 204.4,327.0 207.4,325.6 210.3,324.3 213.2,323.0 216.2,321.6 219.2,320.3 222.1,318.9 225.0,317.6 228.0,316.2 230.9,314.9 233.9,313.6 236.8,312.2 239.8,310.9 242.8,309.5 245.7,308.2 248.7,306.8 251.6,305.5 254.6,304.1 257.5,302.8 260.4,301.5 263.4,300.1 266.4,298.8 269.3,297.4 272.2,296.1 275.2,294.7 278.1,293.4 281.1,292.0 284.0,290.7 287.0,289.4 289.9,288.0 292.9,286.7 295.9,285.3 298.8,284.0 301.8,282.6 304.7,281.3 307.6,280.0 310.6,278.6 313.5,277.3 316.5,275.9 319.4,274.6 322.4,273.2 325.4,271.9 328.3,270.5 331.2,269.2 334.2,267.9 337.1,266.5 340.1,265.2 343.1,263.8 346.0,262.5 349.0,261.1 351.9,259.8 354.9,258.4 357.8,257.1 360.8,255.8 363.7,254.4 366.6,253.1 369.6,251.7 372.6,250.4 375.5,249.0 378.4,247.7 381.4,246.4 384.4,245.0 387.3,243.7 390.2,242.3 393.2,241.0 396.2,239.6 399.1,238.3 402.1,236.9 405.0,235.6 407.9,234.3 410.9,232.9 413.9,231.6 416.8,230.2 419.8,228.9 422.7,227.5 425.7,226.2 428.6,224.8 431.6,223.5 434.5,222.2 437.5,220.8 440.4,219.5 443.4,218.1 446.3,216.8 449.3,215.4 452.2,214.1 455.1,212.8 458.1,211.4 461.1,210.1 464.0,208.7 466.9,207.4 469.9,206.0 472.9,204.7 475.8,203.3 478.8,202.0 481.7,200.7 484.6,199.3 487.6,198.0 490.6,196.6 493.5,195.3 496.4,193.9 499.4,192.6 502.4,191.2 505.3,189.9 508.2,188.6 511.2,187.2 514.2,185.9 517.1,184.5 520.0,183.2 523.0,181.8 526.0,180.5 528.9,179.2 531.8,177.8 534.8,176.5 537.8,175.1 540.7,173.8 543.6,172.4 546.6,171.1 549.5,169.7 552.5,168.4 555.5,167.1 558.4,165.7 561.4,164.4 564.3,163.0 567.2,161.7 570.2,160.3 573.2,159.0 576.1,157.6 579.0,156.3 582.0,155.0 585.0,153.6 587.9,152.3 590.8,150.9 593.8,149.6 596.8,148.2 599.7,146.9 602.6,145.6 605.6,144.2 608.6,142.9 611.5,141.5 614.5,140.2 617.4,138.8 620.4,137.5 623.3,136.1 626.2,134.8 629.2,133.5 632.1,132.1 635.1,130.8 638.0,129.4 641.0,128.1 643.9,126.7 646.9,125.4 649.9,124.0 652.8,122.7 655.8,121.4 658.7,120.0 661.6,118.7 664.6,117.3 667.5,116.0 670.5,114.6 673.5,113.3 676.4,112.0 679.4,110.6 682.3,109.3 685.2,107.9 688.2,106.6 691.1,105.2 694.1,103.9 697.0,102.5 700.0,101.2" fill="none" stroke="#2563eb" stroke-width="3"/>
+<line x1="110.0" y1="202.0" x2="700.0" y2="202.0" stroke="#6b7280" stroke-width="2" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="124.8" y="193.6" font-size="13" fill="#6b7280" text-anchor="start" font-weight="bold">CAPEX 240 k€</text>
+<line x1="503.3" y1="370" x2="503.3" y2="90" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="511.2" y="104.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">seuil 4 ans</text>
+<line x1="110.0" y1="202.0" x2="478.8" y2="202.0" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="478.8" y1="202.0" x2="478.8" y2="370.0" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="5 4"/>
+<circle cx="478.8" cy="202.0" r="6" fill="#2563eb"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="468.8" y="190.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">T = 3,75 ans</text>
+<line x1="478.8" y1="349.0" x2="503.3" y2="349.0" stroke="#7c3aed" stroke-width="2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="511.2" y="353.2" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">3 mois de marge</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="641.0" y="139.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">64 k€ par an</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : gains cumulés de la cellule de vision</text>
+</svg>

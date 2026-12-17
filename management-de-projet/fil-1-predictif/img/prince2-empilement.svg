@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 4, barres exactes empilées des tolérances d&#x27;étape en k€ : proposition 88 + 168 + 163,5 = 419,5, au-delà de la tolérance du projet de 374 k€ en tirets rouges ; taux uniforme de 10,4 % : 114,6 + 145,9 + 113,6 = 374</title>
+<rect x="1" y="1" width="898" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : empilement des tolérances d&#x27;étape (k€)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="178.0" y="116.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">8 / 12 / 15 %</text>
+<rect x="190.0" y="90" width="123.2" height="40" fill="#2563eb" fill-opacity="0.28" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="251.6" y="115.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">88</text>
+<rect x="313.2" y="90" width="235.2" height="40" fill="#7c3aed" fill-opacity="0.28" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.8" y="115.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">168</text>
+<rect x="548.4" y="90" width="228.9" height="40" fill="#ea580c" fill-opacity="0.28" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="662.8" y="115.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">163,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="787.3" y="115.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">419,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="178.0" y="226.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">uniforme 10,4 %</text>
+<rect x="190.0" y="200" width="160.4" height="40" fill="#2563eb" fill-opacity="0.28" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="270.2" y="225.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">114,6</text>
+<rect x="350.4" y="200" width="204.3" height="40" fill="#7c3aed" fill-opacity="0.28" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="452.6" y="225.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">145,9</text>
+<rect x="554.7" y="200" width="159.0" height="40" fill="#ea580c" fill-opacity="0.28" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="634.2" y="225.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">113,6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="729.7" y="226.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">374</text>
+<line x1="713.6" y1="70" x2="713.6" y2="270" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="713.6" y="292.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">tolérance du projet : 374</text>
+<line x1="713.6" y1="160" x2="777.3" y2="160" stroke="#dc2626" stroke-width="2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="745.5" y="180.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">+45,5</text>
+<rect x="260" y="330" width="16" height="16" fill="#2563eb" fill-opacity="0.28" stroke="#2563eb" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="284.0" y="343.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">étape 1</text>
+<rect x="420" y="330" width="16" height="16" fill="#7c3aed" fill-opacity="0.28" stroke="#7c3aed" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="444.0" y="343.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">étape 2</text>
+<rect x="580" y="330" width="16" height="16" fill="#ea580c" fill-opacity="0.28" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="604.0" y="343.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">étape 3</text>
+</svg>
