@@ -49,6 +49,7 @@ from source_quality.domain import proof_findings
 from prompt_library import expected_prompts, load_rules as load_prompt_rules, read_library, repository_files, review as review_prompts
 from tracks import CourseCard, load_catalog, progression_by_track, render_progression
 import course_ids
+import course_size
 import exercise_levels
 import level_text
 import figure_reading
@@ -203,6 +204,7 @@ LEVEL_TEXT = RULES['level_text']
 EXERCISE_LEVELS = exercise_levels.load_rules(RULES['exercise_levels'])
 EXERCISE_LEVEL_FOLDERS = RULES['exercise_levels']['folders']
 COURSE_IDS = course_ids.load_rules(RULES['course_ids'])
+COURSE_SIZE = course_size.load_rules(RULES['course_size'])
 ZONE_MARKER = level_text.ZoneMarker(**{k: v for k, v in LEVEL_TEXT['zone_marker'].items() if not k.startswith('$')})
 ROOT_INDEX = READING['root_index']
 GRADES_FIELD = READING['grades_field']
@@ -1126,6 +1128,13 @@ def check_exercise_levels(course: Course, report: Report) -> None:
         report.error(finding.code, course.name, finding.line, finding.message)
 
 
+def check_course_size(course: Course, report: Report) -> None:
+    """A course weighs 45 to 70 Ko (asked by Timmy, 2026-12-17): an error in course_size.folders, a warning elsewhere."""
+    for finding in course_size.review(course.name, course.path.stat().st_size, COURSE_SIZE):
+        add = report.error if finding.blocking else report.warning
+        add(finding.code, course.name, 1, finding.message)
+
+
 def check_course_ids(root: Path, report: Report) -> None:
     """Every course has its catalogue id, in the shared format, never used twice (asked by Timmy, 2026-12-16)."""
     entries = []
@@ -1946,6 +1955,8 @@ def check(root: Path) -> Report:
         check_easy_read(course, report)
         check_level_text(course, scale, report)
         check_exercise_levels(course, report)
+        if course.header.get(COURSE_IDS.field):
+            check_course_size(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
         elif relative.parts[0] in MODEL_FOLDERS:
