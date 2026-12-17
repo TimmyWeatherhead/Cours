@@ -30,7 +30,7 @@ def parse_policy(data: dict, authorities: tuple[str, ...]) -> SourcePolicy:
         )
         for entry in data['tiers'])
     return SourcePolicy(tiers, tuple(data['criteria']), tuple(data['excluded']), tuple(data['search_order']),
-                        parse_directory(data.get('directory', {})))
+                        parse_directory(data.get('directory', {})), parse_directory(data.get('code_quality', {})))
 
 
 def parse_directory(data: dict) -> SourceDirectory:

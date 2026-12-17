@@ -78,6 +78,7 @@
         "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours."
       ],
       "folders_from": "writing",
+      "code_quality": true,
       "sources": [
         "https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A",
         "https://www.education.gouv.fr/bo/2026/Hebdo14",
@@ -546,6 +547,7 @@
         "Passe 1, rédaction au modèle du chapitre (mathematiques/parcours/modele-chapitre.md)."
       ],
       "folders_from": null,
+      "code_quality": true,
       "sources": [
         "mathematiques/parcours/prompt-redaction-cours.md",
         "mathematiques/parcours/modele-chapitre.md",

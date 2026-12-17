@@ -154,6 +154,15 @@ class TestRepository(unittest.TestCase):
         self.assertEqual([site.url for site in real.unclassified(real.directory)], [])
         self.assertEqual(real.directory.duplicates(), [])
 
+    def test_real_code_quality_has_bem_for_css(self):
+        """qualité du code : la méthodologie BEM est la référence de qualité du CSS, classée et sans doublon (demande de Timmy, 2026-12-17)."""
+        real = repository.load_policy(ROOT)
+        css = next(section for section in real.code_quality.sections if section.field == 'CSS')
+        self.assertIn('https://en.bem.info/methodology/css/', [site.url for site in css.sites])
+        self.assertEqual([site.url for site in real.unclassified(real.code_quality)], [])
+        self.assertEqual(real.code_quality.duplicates(), [])
+        self.assertTrue(real.tier_of('https://en.bem.info/methodology/css/').web_reading)
+
     def test_real_forums_are_refused(self):
         """annuaire : les forums et sites de questions-réponses de l'annuaire (Reddit, Stack Overflow…) sont exclus."""
         real = repository.load_policy(ROOT)

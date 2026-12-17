@@ -134,6 +134,25 @@ class TestRender(unittest.TestCase):
         self.assertIn('Site exclu', section)
         self.assertNotIn('## Annuaire des sites par domaine', ad.render(entry(), CONFIG, policy))
 
+    def test_code_quality_only_for_agents_that_ask_for_it(self):
+        """qualité du code : seul un agent marqué « code_quality » reçoit les références de qualité du code par langage (BEM pour le CSS)."""
+        policy = SourcePolicy(
+            tiers=(SourceTier('professionnelle', 'Organisme professionnel', ('bem.info',), (), False),),
+            criteria=(), excluded=(), search_order=(),
+            code_quality=SourceDirectory((DirectorySection('CSS', (
+                DirectorySite('BEM, méthodologie CSS', 'https://en.bem.info/methodology/css/', 'classes seulement'),)),)))
+        text = ad.render(entry(code_quality=True), CONFIG, policy)
+        section = text[text.index('## Références de qualité du code'):text.index('## Sources de ta fonction')]
+        self.assertIn('### CSS', section)
+        self.assertIn('[BEM, méthodologie CSS](https://en.bem.info/methodology/css/) (classes seulement)', section)
+        self.assertNotIn('## Références de qualité du code', ad.render(entry(), CONFIG, policy))
+
+    def test_real_code_writers_get_code_quality(self):
+        """qualité du code : les agents qui écrivent le code des cours (prof, rédacteur) reçoivent les références de qualité du code."""
+        root = Path(__file__).resolve().parent.parent
+        marked = {agent.identifier for agent in repository.load_agents(root) if agent.code_quality}
+        self.assertTrue({'prof', 'redacteur'} <= marked, marked)
+
     def test_sources_listed(self):
         """chaque source de la fonction de l'agent est listée."""
         text = ad.render(entry(), CONFIG, POLICY)

@@ -70,6 +70,14 @@ Jamais comme source :
 
 Une démonstration de formule se replie dans un bloc `::: demonstration <titre>` et cite sa source sur une ligne `**Source.** [auteur, titre, établissement](adresse)` (contrôle `source-demonstration` de `tools/check_format.py`).
 
+## Références de qualité du code
+
+Le code que tu écris ou corriges dans un cours suit ces références, langage par langage. On les change dans la section « code_quality » de `tools/source-quality.json`, jamais dans cette liste.
+
+### CSS
+
+- [BEM, méthodologie CSS](https://en.bem.info/methodology/css/) (sélecteurs de classe seulement, sans balise ni identifiant ; élément bloc__element, modificateur bloc_cle_valeur ; sélecteurs combinés et imbriqués évités)
+
 ## Sources de ta fonction
 
 - mathematiques/parcours/prompt-redaction-cours.md
