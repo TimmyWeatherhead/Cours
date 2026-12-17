@@ -262,7 +262,7 @@ Entre deux lignes `---`, en tête du fichier (code `en-tete-absent` s'il manque)
 
 Le texte ne recommence pas par `# Titre` : le site affiche déjà le titre (code `titre-repete`). Un champ obligatoire absent ou vide donne `en-tete-champ`.
 
-**Taille d'un cours.** Le fichier `.md` d'un cours pèse de **45 à 70 Ko** (1 Ko = 1 024 octets, comme l'Explorateur de Windows ; demande de Timmy, 2026-12-17). Trop court : code `taille-petite` ; trop long : code `taille-grande`, à découper en deux cours ou à alléger. C'est une erreur dans les dossiers de `course_size.folders`, un avertissement ailleurs, le temps de remettre les cours existants dans les bornes.
+**Taille d'un cours.** Le fichier `.md` d'un cours pèse de **45 à 100 Ko** (1 Ko = 1 024 octets, comme l'Explorateur de Windows ; demande de Timmy, 2026-12-17, borne haute relevée de 70 à 100 Ko le même jour). Trop court : code `taille-petite` ; trop long : code `taille-grande`, à découper en deux cours ou à alléger. C'est une erreur dans les dossiers de `course_size.folders`, un avertissement ailleurs, le temps de remettre les cours existants dans les bornes.
 
 ## 4. Le chapeau : les lignes avant le premier titre
 

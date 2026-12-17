@@ -1704,7 +1704,7 @@
   "course_size": {
     "$comment": "Demande de Timmy (2026-12-17) : un cours pèse de « lowest_kb » à « highest_kb » Ko (1 Ko = « bytes_per_kb » octets, comme l'Explorateur de Windows), mesurés sur son fichier .md. Seuls les cours (fichiers avec un « id ») sont mesurés. Hors des bornes : erreur dans les dossiers ou fichiers de « folders », avertissement ailleurs ; un dossier y entre quand ses cours sont remis dans les bornes. Codes : taille-petite, taille-grande (tools/course_size/).",
     "lowest_kb": 45,
-    "highest_kb": 70,
+    "highest_kb": 100,
     "bytes_per_kb": 1024,
     "folders": []
   },

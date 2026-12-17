@@ -1030,11 +1030,11 @@ Après la PR Cours #153 (protection du Python des cours) : modules du navigateur
 
 # 1 quaterdecies. Dépôt Cours : la taille des cours (5)
 
-`tests/test_course_size.py` : paquet `tools/course_size/` (conception par le domaine : le domaine ne lit aucun fichier), appelé par `check_format.py` sur chaque cours. Un cours pèse 45 à 70 Ko (1 Ko = 1 024 octets) : erreur dans les dossiers de `course_size.folders`, avertissement ailleurs.
+`tests/test_course_size.py` : paquet `tools/course_size/` (conception par le domaine : le domaine ne lit aucun fichier), appelé par `check_format.py` sur chaque cours. Un cours pèse 45 à 100 Ko (1 Ko = 1 024 octets) : erreur dans les dossiers de `course_size.folders`, avertissement ailleurs.
 
-- format-rules.json fixe 45 à 70 Ko (1 Ko = 1 024 octets).
-- un cours de 45, 60 ou 70 Ko ne déclenche rien.
-- un cours sous 45 Ko ou au-dessus de 70 Ko est signalé, avec sa taille.
+- format-rules.json fixe 45 à 100 Ko (1 Ko = 1 024 octets).
+- un cours de 45, 70 ou 100 Ko ne déclenche rien.
+- un cours sous 45 Ko ou au-dessus de 100 Ko est signalé, avec sa taille.
 - l'écart bloque dans un dossier inscrit, il n'est qu'un avertissement ailleurs.
 - check_format.py signale un cours trop court en erreur s'il est inscrit, en avertissement sinon.
 
