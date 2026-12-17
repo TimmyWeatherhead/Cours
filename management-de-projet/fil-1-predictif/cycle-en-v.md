@@ -237,7 +237,65 @@ Le chef de projet installe alors un second poste d'essais la nuit, et la campagn
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Couvrir les exigences d'essais
+## Exercice 1 — Répartir les exigences sur les niveaux du V
+
+**Difficulté : 1/5**
+
+Le dossier de spécification de la machine d'ensachage compte 240 exigences : 62 du client, 28 réglementaires et 150 internes. Le plan de vérification les prouve à trois niveaux du V : 32 aux essais unitaires, 48 aux essais d'intégration et 160 à la FAT.
+
+1. Vérifier que les deux répartitions totalisent bien 240 exigences.
+2. Calculer la part de chaque niveau d'essai, en pourcentage.
+3. Quelle part des exigences le client ne verra-t-il jamais prouvée sous ses yeux à la FAT ?
+
+**Solution.**
+
+1. **Totaux.** $62 + 28 + 150 = 240$ et $32 + 48 + 160 = 240$ : les deux comptes sont justes.
+
+2. **Parts.** Unitaires $32/240 \approx 13{,}3$ % ; intégration $48/240 = 20$ % ; FAT $160/240 \approx 66{,}7$ %.
+
+3. **Hors FAT.** $32 + 48 = 80$ exigences, soit un tiers, sont prouvées en interne : le client ne les voit que par leurs PV signés. C'est pourquoi chaque niveau se clôt par des PV avant de remonter le V.
+
+::: demonstration
+
+**Données.** Origines 62, 28, 150 ; niveaux d'essai 32, 48, 160 ; total annoncé 240.
+
+**On cherche.** Les deux totaux et la part de chaque niveau.
+
+**Raisonnement.** Démonstration directe : on additionne chaque répartition, puis on divise chaque effectif par le total.
+
+Les deux sommes donnent le même total :
+
+$$62 + 28 + 150 = 240 \qquad 32 + 48 + 160 = 240$$
+
+La part d'un niveau est son effectif divisé par 240 :
+
+$$\frac{32}{240} \approx 0{,}133 \qquad \frac{48}{240} = 0{,}2 \qquad \frac{160}{240} \approx 0{,}667$$
+
+**Conclusion.** Les essais unitaires prouvent 13,3 % des exigences, l'intégration 20 % et la FAT 66,7 % ; un tiers des exigences n'est prouvé que par des PV internes.
+
+:::
+
+```python run
+ORIGINS = {"client": 62, "réglementaires": 28, "internes": 150}
+LEVELS = {"unitaires": 32, "intégration": 48, "FAT": 160}
+
+total = sum(ORIGINS.values())
+print(f"total par origine : {total}, par niveau : {sum(LEVELS.values())}")
+for level, count in LEVELS.items():
+    print(f"{level} : {count} exigences, {100 * count / total:.1f} %".replace(".", ","))
+```
+
+![Exercice 1, barre empilée exacte des 240 exigences par niveau d'essai : unitaires 32 (13,3 %) en bleu, intégration 48 (20 %) en violet, FAT 160 (66,7 %) en orange ; au-dessus, la même barre par origine : client 62, réglementaires 28, internes 150](img/cycle-en-v-repartition.svg)
+
+**Sur le graphe.**
+
+- **Barre du haut.** Les trois origines remplissent les 240 exigences.
+- **Barre du bas.** Les trois niveaux d'essai remplissent la même longueur : rien n'est oublié.
+- **Interprétation.** Deux tiers des preuves se font devant le client à la FAT ; le tiers restant repose sur la discipline des PV internes.
+
+## Exercice 2 — Couvrir les exigences d'essais
+
+**Difficulté : 2/5**
 
 Le plan de vérification d'une machine de palettisation retient 120 exigences pour la campagne FAT, en trois domaines : mécanique 60, automatisme 40, sécurité 20. Les essais planifiés couvrent 54 exigences mécaniques, 34 d'automatisme et 8 de sécurité.
 
@@ -298,7 +356,7 @@ for name, (n, c) in domains.items():
     print(f"{name} : {c}/{n} = {c / n:.2f} ; sans essai : {n - c}")
 ```
 
-![Graphe exact de l'exercice 1 : pour chaque domaine, exigences couvertes en bleu et sans essai en orange, avec l'alerte sécurité à 40 % de couverture](img/cycle-en-v-ex1-couverture.svg)
+![Graphe exact de l'exercice 2 : pour chaque domaine, exigences couvertes en bleu et sans essai en orange, avec l'alerte sécurité à 40 % de couverture](img/cycle-en-v-ex1-couverture.svg)
 
 **Sur le graphe.**
 
@@ -306,7 +364,9 @@ for name, (n, c) in domains.items():
 - **Barre orange de la sécurité.** 12 exigences sans essai : la plus grande de toutes.
 - **Interprétation.** C'est le trou dans le filet que l'on doit voir avant la FAT, pas après.
 
-## Exercice 2 — Suivre la campagne d'essais
+## Exercice 3 — Suivre la campagne d'essais
+
+**Difficulté : 3/5**
 
 La campagne FAT d'un projet frère suit ce plan cumulé sur 8 semaines (120 exigences) : 10, 25, 45, 70, 90, 108, 118, 120. À la fin de S4, le réalisé cumulé vaut 8, 20, 36 puis 58 exigences.
 
@@ -366,7 +426,7 @@ best = max(b - a for a, b in zip([0] + real, real))
 print(f"cadence nécessaire en S5 = {plan[4] - real[3]} ; meilleure semaine réalisée = {best}")
 ```
 
-![Graphe exact de l'exercice 2 : plan cumulé sur 8 semaines en bleu, réalisé sur 4 semaines en orange, écart de 12 exigences en S4 marqué par un crochet](img/cycle-en-v-ex2-plan-realise.svg)
+![Graphe exact de l'exercice 3 : plan cumulé sur 8 semaines en bleu, réalisé sur 4 semaines en orange, écart de 12 exigences en S4 marqué par un crochet](img/cycle-en-v-ex2-plan-realise.svg)
 
 **Sur le graphe.**
 
@@ -374,11 +434,170 @@ print(f"cadence nécessaire en S5 = {plan[4] - real[3]} ; meilleure semaine réa
 - **Ratio.** $58/70 \approx 0{,}83$ se lit comme l'épaisseur entre les deux courbes, rapportée au plan.
 - **Interprétation.** Chaque semaine d'écart non traitée se reporte sur la date de fin, calée sur S8.
 
-## Exercice 3 — Choisir la bonne forme de V (exercice pivot : décision)
+## Exercice 4 — Un poste de nuit contre les pénalités
+
+**Difficulté : 3/5**
+
+Une campagne FAT doit clôturer 200 exigences en 10 semaines, soit 20 par semaine. La pénalité de retard du contrat vaut 8 k€ par semaine entamée. À la fin de S4, seules 60 exigences sont clôturées : la cadence réelle est de 15 par semaine.
+
+Le chef de projet peut ouvrir, dès S5, un poste de nuit qui ajoute 6 exigences par semaine, pour 3 k€ par semaine entamée.
+
+1. Calculer le ratio d'avancement en S4 et la date de fin si la cadence reste à 15 par semaine.
+2. Calculer la date de fin avec le poste de nuit.
+3. Comparer les deux coûts, pénalités comprises, et conclure.
+
+**Solution.**
+
+1. **Sans action.** Le plan prévoit 80 exigences en S4 : ratio $60/80 = 0{,}75$. À 15 par semaine, la campagne finit après $200/15 \approx 13{,}33$ semaines : 3,33 semaines de retard, donc 4 semaines entamées et 32 k€ de pénalités.
+
+2. **Avec le poste de nuit.** Il reste 140 exigences à 21 par semaine : $140/21 \approx 6{,}67$ semaines, fin à $4 + 6{,}67 = 10{,}67$ semaines. Le retard tombe à 0,67 semaine : une semaine entamée, 8 k€.
+
+3. **Coûts.** Le poste de nuit dure 7 semaines entamées, $7 \times 3 = 21$ k€ ; total $21 + 8 = 29$ k€, contre 32 k€ sans action. L'écart est faible, mais le poste de nuit livre aussi presque trois semaines plus tôt au client : on l'ouvre.
+
+::: demonstration
+
+**Données.** 200 exigences ; plan 20 par semaine ; réalisé 60 en S4 ; cadence 15 par semaine ; poste de nuit +6 par semaine pour 3 k€ ; pénalité 8 k€ par semaine entamée.
+
+**On cherche.** Le ratio, les dates de fin et les coûts des deux options.
+
+**Raisonnement.** Démonstration directe : durée = exigences restantes / cadence ; une semaine entamée compte pour une semaine entière.
+
+Ratio en S4, puis fin sans action :
+
+$$\frac{60}{4 \times 20} = 0{,}75 \qquad \frac{200}{15} \approx 13{,}33 \text{ semaines}$$
+
+Avec le poste de nuit, il reste $200 - 60 = 140$ exigences à $15 + 6 = 21$ par semaine :
+
+$$4 + \frac{140}{21} \approx 10{,}67 \text{ semaines}$$
+
+Les retards, 3,33 et 0,67 semaine, entament 4 et 1 semaines. Coûts totaux :
+
+$$4 \times 8 = 32 \text{ k€} \qquad 7 \times 3 + 1 \times 8 = 29 \text{ k€}$$
+
+**Conclusion.** Sans action, la campagne finit à 13,33 semaines pour 32 k€ de pénalités ; avec le poste de nuit, à 10,67 semaines pour 29 k€ au total.
+
+:::
+
+```python run
+import math
+
+REQUIREMENTS = 200
+PLANNED_WEEKS = 10
+DONE_WEEK_4 = 60
+RATE = 15            # exigences par semaine
+NIGHT_RATE = 6       # exigences par semaine en plus
+NIGHT_COST = 3.0     # k€ par semaine entamée
+PENALTY = 8.0        # k€ par semaine entamée
+
+
+def fr(value, digits):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+ratio = DONE_WEEK_4 / (4 * REQUIREMENTS / PLANNED_WEEKS)
+end_as_is = REQUIREMENTS / RATE
+end_night = 4 + (REQUIREMENTS - DONE_WEEK_4) / (RATE + NIGHT_RATE)
+cost_as_is = math.ceil(end_as_is - PLANNED_WEEKS) * PENALTY
+cost_night = (math.ceil(end_night - 4) * NIGHT_COST
+              + math.ceil(end_night - PLANNED_WEEKS) * PENALTY)
+print(f"ratio en S4 : {fr(ratio, 2)}")
+print(f"sans action : fin à {fr(end_as_is, 2)} semaines, {fr(cost_as_is, 0)} k€")
+print(f"poste de nuit : fin à {fr(end_night, 2)} semaines, {fr(cost_night, 0)} k€")
+```
+
+![Exercice 4, graphe exact du réalisé cumulé en exigences en fonction de la semaine, de S0 à S14 : plan en tirets gris, 20 par semaine jusqu'à 200 en S10 ; réalisé bleu, 60 en S4 ; prolongement à 15 par semaine en tirets orange jusqu'à 200 en S13,33 ; poste de nuit violet à 21 par semaine jusqu'à 200 en S10,67 ; ligne rouge verticale à S10, date contractuelle](img/cycle-en-v-poste-nuit.svg)
+
+**Sur le graphe.**
+
+- **Tirets gris.** Le plan atteint 200 exigences en S10.
+- **Tirets orange.** À 15 par semaine, la campagne ne finit qu'en S13,33 : 4 semaines de pénalités.
+- **Droite violette.** Le poste de nuit raidit la pente à 21 par semaine et ramène la fin à S10,67.
+- **Interprétation.** Un ratio de 0,75 en S4 annonce un retard d'un tiers de la durée : c'est le bon moment pour agir, pas en S9.
+
+## Exercice 5 — Dimensionner le banc de la FAT
+
+**Difficulté : 4/5**
+
+La FAT de la machine d'ensachage doit prouver 160 exigences en 12 semaines. Un essai occupe le banc 3 h en moyenne par exigence, PV compris. Le banc est disponible 35 h par semaine en journée.
+
+Un poste de nuit peut ajouter 25 h de banc par semaine, pour 70 € de l'heure. La pénalité de retard vaut 8 k€ par semaine entamée.
+
+1. Calculer la charge de la campagne en heures et sa durée avec le seul poste de jour. Quelle pénalité ?
+2. Combien de semaines de poste de nuit faut-il au minimum pour finir en 12 semaines ? Au plus tard, quand faut-il l'ouvrir ?
+3. Comparer le coût du poste de nuit à la pénalité évitée, puis dire pourquoi on l'ouvre plus tôt en pratique.
+
+**Solution.**
+
+1. **Charge.** $160 \times 3 = 480$ h. De jour seul : $480/35 \approx 13{,}71$ semaines, soit 1,71 semaine de retard, 2 semaines entamées et 16 k€ de pénalités.
+
+2. **Poste de nuit.** Le jour offre $35 \times 12 = 420$ h ; il manque 60 h. À 25 h par semaine, il faut $60/25 = 2{,}4$, donc 3 semaines de nuit : au plus tard de S10 à S12.
+
+3. **Coûts.** $3 \times 25 \times 70 = 5\,250$ € contre 16 000 € de pénalités : le poste de nuit est trois fois moins cher. Ouvert en S10, il ne laisse aucune marge pour refaire un essai raté ; on l'ouvre donc plus tôt, dès que le ratio d'avancement passe sous 1.
+
+::: demonstration
+
+**Données.** 160 exigences ; 3 h par exigence ; 35 h de jour par semaine ; 12 semaines ; poste de nuit 25 h par semaine à 70 € l'heure ; pénalité 8 k€ par semaine entamée.
+
+**On cherche.** La durée de jour seul, le nombre minimal de semaines de nuit et la comparaison des coûts.
+
+**Raisonnement.** Démonstration directe : charge = nombre d'exigences × durée d'essai ; durée = charge / capacité ; un nombre de semaines se compte par excès.
+
+Charge, puis durée avec le seul poste de jour :
+
+$$160 \times 3 = 480 \text{ h} \qquad \frac{480}{35} \approx 13{,}71 \text{ semaines}$$
+
+Heures manquantes en 12 semaines, puis semaines de nuit nécessaires :
+
+$$480 - 35 \times 12 = 60 \text{ h} \qquad \frac{60}{25} = 2{,}4$$
+
+On arrondit par excès à 3 semaines. Le coût du poste de nuit est $3 \times 25 \times 70 = 5\,250$ €.
+
+**Conclusion.** De jour seul, la FAT dure 13,71 semaines et coûte 16 k€ de pénalités ; trois semaines de nuit, au plus tard de S10 à S12, la ramènent à 12 semaines pour 5 250 €.
+
+:::
+
+```python run
+import math
+
+REQUIREMENTS = 160
+HOURS_PER_REQUIREMENT = 3
+DAY_HOURS = 35          # h par semaine
+WEEKS = 12
+NIGHT_HOURS = 25        # h par semaine
+NIGHT_RATE = 70         # € par heure
+PENALTY = 8000          # € par semaine entamée
+
+
+def fr(value, digits):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+load = REQUIREMENTS * HOURS_PER_REQUIREMENT
+day_only = load / DAY_HOURS
+penalty = math.ceil(day_only - WEEKS) * PENALTY
+missing = load - DAY_HOURS * WEEKS
+night_weeks = math.ceil(missing / NIGHT_HOURS)
+print(f"charge : {load} h, jour seul : {fr(day_only, 2)} semaines, pénalité {fr(penalty, 0)} €")
+print(f"heures manquantes : {missing} h, semaines de nuit : {night_weeks}")
+print(f"ouvrir au plus tard en S{WEEKS - night_weeks + 1}")
+print(f"coût du poste de nuit : {fr(night_weeks * NIGHT_HOURS * NIGHT_RATE, 0)} €")
+```
+
+![Exercice 5, graphe exact des heures de banc cumulées en fonction de la semaine, de S0 à S14 : charge de 480 h en tirets rouges ; jour seul en bleu, 35 h par semaine, qui atteint 480 h en S13,71 ; avec trois semaines de nuit de S10 à S12, en violet, pente de 60 h par semaine, 480 h atteintes en S11,75, avant S12 ; ligne verte à S12, date contractuelle](img/cycle-en-v-banc-fat.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** Le seul poste de jour atteint 480 h en S13,71 : trop tard.
+- **Ligne violette.** À partir de S10, la pente passe de 35 à 60 h par semaine et touche 480 h en S11,75, juste avant S12.
+- **Interprétation.** Ouvrir le poste de nuit au dernier moment ne laisse aucune réserve : le calcul donne la date limite, pas la bonne date.
+
+## Exercice 6 — Choisir la bonne forme de V
+
+**Difficulté : 4/5**
 
 Votre bureau d'études doit équiper un client d'une machine d'assemblage à préhension innovante : budget 900 k€, livraison visée à M14. Deux options sont chiffrées.
 
-![Situation de décision de l'exercice 3 : option A, V complet avec exigences gelées à M0 et risque de refonte à la FAT ; option B, prototype de préhension avant le gel, puis V par sous-ensembles](img/cycle-en-v-ex3-decision.svg)
+![Situation de décision de l'exercice 6 : option A, V complet avec exigences gelées à M0 et risque de refonte à la FAT ; option B, prototype de préhension avant le gel, puis V par sous-ensembles](img/cycle-en-v-ex3-decision.svg)
 
 - **Option A — V complet.** Exigences gelées à M0, FAT à M10, réception à M14. Si la préhension ne tient pas (probabilité estimée à 40 %), l'impossibilité est découverte à la FAT : refonte de 270 k€ (30 % du budget) et 5 mois de retard.
 - **Option B — prototype d'abord.** Essai de principe de la préhension (60 k€, 2 mois), puis V par sous-ensembles ; FAT à M12, livraison à M14. Si le prototype échoue (même probabilité), on redéfinit la préhension : 40 k€ et 2 mois de plus, sans machine à démonter.
@@ -456,6 +675,100 @@ print(f"seuil de probabilité où A redevient préférable : {60 / (270 - 40):.2
 - **Sensibilité.** Avec une probabilité d'échec de 15 %, A ne coûterait que $0{,}15 \times 270 \approx 41$ k€, contre $60 + 6 = 66$ k€ pour B.
 - **Interprétation.** C'est le chiffre, pas le principe, qui tranche : la décision dépend entièrement de la probabilité d'échec estimée.
 
+## Exercice 7 — Signer ou non les PV de deux exigences à la FAT (exercice pivot : preuve statistique)
+
+**Difficulté : 5/5**
+
+À la FAT de la machine d'ensachage, le client doit signer les PV de deux exigences :
+
+- **EX-014.** Cadence d'au moins 60 sachets par minute. On a mesuré 36 lots d'une minute : moyenne $\bar{x} = 61{,}4$ sachets par minute, écart type $s = 1{,}8$.
+- **EX-021.** Taux de rebut d'au plus 1 %. Sur 1 200 sachets, 9 sont rebutés.
+
+Le client accepte une exigence si l'intervalle de confiance à 95 % de la grandeur mesurée est entièrement du bon côté du seuil.
+
+1. EX-014 est-elle prouvée ?
+2. EX-021 est-elle prouvée ?
+3. Si la fréquence de rebut reste à 0,75 %, combien de sachets faut-il pour prouver EX-021, et combien de temps d'essai en plus à 60 sachets par minute ?
+
+![Exercice 7 : la machine d'ensachage sur le banc FAT et les deux PV à signer : EX-014, cadence ≥ 60 sachets/min, 36 lots d'une minute, moyenne 61,4, écart type 1,8 ; EX-021, rebut ≤ 1 %, 9 rebuts sur 1 200 sachets](img/cycle-en-v-pv-fat.svg)
+
+**Rappel.** [Estimation et tests d'hypothèse](../../mathematiques/fil-4-statistiques/estimation-tests-hypothese.md) : à 95 %, une moyenne est encadrée par $\bar{x} \pm 1{,}96\,s/\sqrt{n}$ pour $n \geq 30$, et une fréquence $f$ par $f \pm 1{,}96\sqrt{f(1-f)/n}$.
+
+**Rappel.** [Loi normale et échantillonnage](../../mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md) : la moyenne de $n$ mesures fluctue $\sqrt{n}$ fois moins qu'une mesure seule ; pour diviser la demi-largeur d'un intervalle par 2, il faut 4 fois plus de mesures.
+
+**Solution.**
+
+1. **EX-014.** Demi-largeur $1{,}96 \times 1{,}8/6 \approx 0{,}59$ : l'intervalle va de 60,81 à 61,99 sachets par minute, entièrement au-dessus de 60. L'exigence est prouvée.
+
+2. **EX-021.** $f = 9/1\,200 = 0{,}75$ % ; demi-largeur $1{,}96\sqrt{0{,}0075 \times 0{,}9925/1\,200} \approx 0{,}49$ %. La borne haute vaut 1,24 % : au-dessus de 1 %. Le taux mesuré est bon, mais il n'est pas prouvé.
+
+3. **Essai prolongé.** Il faut une demi-largeur d'au plus $1 - 0{,}75 = 0{,}25$ % : $n \geq (1{,}96/0{,}0025)^2 \times 0{,}0075 \times 0{,}9925 \approx 4\,575{,}3$, soit 4 576 sachets. Il en manque 3 376, environ 56 minutes à 60 sachets par minute.
+
+**Décision : on signe le PV d'EX-014. Pour EX-021, on ne refuse pas la machine et on ne signe pas sur une impression : on prolonge l'essai d'une heure, jusqu'à 4 576 sachets, et le PV se signera si la borne haute passe sous 1 %.**
+
+::: demonstration
+
+**Données.** EX-014 : $n = 36$, $\bar{x} = 61{,}4$, $s = 1{,}8$, seuil 60. EX-021 : $n = 1\,200$, 9 rebuts, seuil 1 %. Coefficient 1,96 ; cadence d'essai 60 sachets par minute.
+
+**On cherche.** Les deux intervalles de confiance et l'effectif qui prouverait EX-021.
+
+**Raisonnement.** Démonstration directe : on calcule chaque intervalle et on le compare au seuil ; pour l'effectif, on impose que la demi-largeur ne dépasse pas l'écart entre la fréquence et le seuil, puis on isole $n$.
+
+Intervalle de la cadence, avec $\sqrt{36} = 6$ :
+
+$$61{,}4 - 1{,}96 \times \frac{1{,}8}{6} \approx 60{,}81 \geq 60$$
+
+Intervalle du rebut, avec $f = 0{,}0075$ :
+
+$$0{,}0075 + 1{,}96\sqrt{\frac{0{,}0075 \times 0{,}9925}{1\,200}} \approx 0{,}0124 > 0{,}01$$
+
+On veut $1{,}96\sqrt{f(1-f)/n} \leq 0{,}0025$. Les deux membres sont positifs : on élève au carré, puis on isole $n$ :
+
+$$n \geq \left(\frac{1{,}96}{0{,}0025}\right)^2 \times 0{,}0075 \times 0{,}9925 \approx 4\,575{,}3$$
+
+Il manque $4\,576 - 1\,200 = 3\,376$ sachets, soit $3\,376/60 \approx 56$ minutes.
+
+**Conclusion.** EX-014 est prouvée (borne basse 60,81 sachets par minute) ; EX-021 ne l'est pas encore (borne haute 1,24 %) et demande 4 576 sachets, environ 56 minutes d'essai en plus.
+
+:::
+
+```python run
+import math
+
+Z = 1.96
+RATE_LOTS, RATE_MEAN, RATE_STD, RATE_MIN = 36, 61.4, 1.8, 60.0
+BAGS, REJECTS, REJECT_MAX = 1200, 9, 0.01
+TEST_SPEED = 60          # sachets par minute
+
+
+def fr(value, digits):
+    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+
+
+def yes_no(flag):
+    return "oui" if flag else "non"
+
+
+low = RATE_MEAN - Z * RATE_STD / math.sqrt(RATE_LOTS)
+print(f"EX-014 : borne basse {fr(low, 2)} sachets/min, prouvée : {yes_no(low >= RATE_MIN)}")
+f = REJECTS / BAGS
+high = f + Z * math.sqrt(f * (1 - f) / BAGS)
+print(f"EX-021 : f = {fr(100 * f, 2)} %, borne haute {fr(100 * high, 2)} %, "
+      f"prouvée : {yes_no(high <= REJECT_MAX)}")
+needed = math.ceil((Z / (REJECT_MAX - f)) ** 2 * f * (1 - f))
+print(f"sachets nécessaires : {fr(needed, 0)}, "
+      f"temps en plus : {fr((needed - BAGS) / TEST_SPEED, 0)} min")
+```
+
+![Exercice 7, graphe exact de la borne haute à 95 % du taux de rebut en % en fonction du nombre de sachets essayés, de 500 à 6 000, pour une fréquence de 0,75 % : courbe bleue décroissante ; 1,24 % à 1 200 sachets (point orange) ; seuil de 1 % en tirets rouges, atteint à 4 576 sachets (point vert) ; fréquence 0,75 % en tirets gris](img/cycle-en-v-borne-rebut.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** La borne haute descend vers 0,75 % quand le nombre de sachets grandit, comme $1/\sqrt{n}$.
+- **Point orange.** À 1 200 sachets, elle vaut encore 1,24 % : le PV ne peut pas être signé.
+- **Point vert.** Elle passe sous 1 % à 4 576 sachets, environ une heure d'essai de plus.
+- **Interprétation.** À la remontée du V, une exigence n'est prouvée que si l'essai est assez long pour que le hasard ne puisse plus expliquer le résultat.
+
 # Ce qu'il faut retenir
 
 - Le cycle en V relie chaque niveau de description à son niveau de preuve : la descente décompose, la remontée prouve.
@@ -490,7 +803,11 @@ print(f"seuil de probabilité où A redevient préférable : {60 / (270 - 40):.2
 | Décider quand geler la spécification | jalon de gel, revue croisée spécification/plan d'essais | Règle 3 |
 | Remonter le V sans empiler les défauts | miroir : unitaires → intégration → FAT → SAT, PV signés | Règle 2 |
 | Suivre une campagne d'essais | Écart = plan − réalisé ; Ratio = réalisé/plan | Indicateurs |
-| Choisir entre V complet et V assoupli | surcoût espéré = p(échec) × coût de refonte | Exercice 3 |
+| Choisir entre V complet et V assoupli | surcoût espéré = p(échec) × coût de refonte | Exercice 6 |
+| Vérifier la répartition des preuves | part d'un niveau = exigences prouvées à ce niveau / exigences totales | Exercice 1 |
+| Rattraper une campagne en retard | fin = exigences restantes / cadence ; coût = renfort + pénalités | Exercice 4 |
+| Dimensionner un banc d'essai | charge = exigences × durée d'essai ; semaines de renfort arrondies par excès | Exercice 5 |
+| Prouver une exigence chiffrée | intervalle de confiance à 95 % entièrement du bon côté du seuil | Exercice 7 |
 | Détecter un V rétrofité ou une cascade figée | dates de signature, revue de conception, pièges | Pièges |
 
 # Ressources et liens
