@@ -1039,6 +1039,12 @@ print(f"reprogrammer ({PROGRAMMER} €) est rentable dès le premier jour : {'ou
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Mathieu Sablik, *Graphe et langage*, université de Toulouse](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf) : preuves « La matrice est symétrique et ses lignes donnent les degrés », « Pourquoi M² compte les chaînes de longueur 2 », « Pourquoi un sommet traversé a un degré pair ».
+
+## Vidéos et liens
+
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Chaînes dans un graphe](https://youtu.be/88D9yWJAYYk)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Chaîne eulérienne](https://youtu.be/5Pe7LegHvBc)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Appliquer le théorème d'Euler](https://youtu.be/DFqQUcINSa8)

@@ -1171,6 +1171,12 @@ print(f"stock de sécurité retenu : {best}, commande lancée à {MEAN_LEAD + be
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Ian Schindler, *La gestion des stocks*, université de Toulouse, 2018](https://www.math.univ-toulouse.fr/~schindle/cours/gestion_stocks.pdf) : preuves « Le stock moyen et le nombre de commandes », « D'où vient le coût de gestion », « La formule de Wilson ».
+
+## Vidéos et liens
+
 - [Vidéos : formule de Wilson, quantité économique de commande (YouTube)](https://www.youtube.com/results?search_query=formule+de+Wilson+quantit%C3%A9+%C3%A9conomique+de+commande)
 - [Vidéos : gestion des stocks, exercice corrigé Wilson (YouTube)](https://www.youtube.com/results?search_query=gestion+des+stocks+Wilson+exercice+corrig%C3%A9)
 - [Vidéos : SMED, réduire les temps de changement de série (YouTube)](https://www.youtube.com/results?search_query=SMED+changement+de+s%C3%A9rie)

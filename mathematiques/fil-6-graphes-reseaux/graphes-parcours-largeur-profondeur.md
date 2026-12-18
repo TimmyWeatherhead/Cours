@@ -1156,6 +1156,12 @@ print(f"remboursé en {fr(DEPLACEMENT / gain_euros)} jours")
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Anne Benoit, *Algorithmique 2*, ENS de Lyon](https://graal.ens-lyon.fr/~abenoit/algo2/PolyAlgo2AB.pdf) : preuves « Le parcours en largeur donne les vraies distances », « Compter les opérations d'un parcours », « Le parcours repère la connexité et les cycles ».
+
+## Vidéos et liens
+
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Chaînes dans un graphe](https://youtu.be/88D9yWJAYYk)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Matrice d'adjacence associée à un graphe](https://youtu.be/JMBCVKiVsic)
 - [Vidéos : parcours en largeur et en profondeur d'un graphe, NSI terminale (YouTube)](https://www.youtube.com/results?search_query=parcours+en+largeur+profondeur+graphe+NSI+terminale)

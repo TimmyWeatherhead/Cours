@@ -21,6 +21,7 @@ TOOL_TOO_HIGH = 'reprise-demo-niveau'
 ARROW = 'reprise-fleche'
 WRONG_SI_PART = 'reprise-si'
 RECAP_CALCULATION = 'reprise-antiseche'
+SOURCE_LIST = 'reprise-sources'
 
 _SECTION = '# '
 _PART = '## '
@@ -38,6 +39,8 @@ _OPERATION = re.compile(r'\d\s*(?:\\times|\\cdot|\\div|[-+/*])\s*\d|\\[dt]?frac\
 _PRODUCT = re.compile(r'\d\s*(?:\\times|\\cdot|\\div)\s*\d')
 _COMMAND = re.compile(r'\\([a-zA-Z]+)')
 _LETTER = re.compile(r'[a-zA-Z]')
+_WEB_LINK = re.compile(r'\]\((https?://[^)\s]+)\)')
+_BULLET = '- '
 _GREEK = frozenset('alpha beta gamma delta epsilon varepsilon zeta eta theta vartheta kappa lambda mu nu xi rho sigma tau phi varphi chi psi omega Delta Gamma Theta Lambda Sigma Phi Psi Omega ell'.split())
 
 Lines = tuple[tuple[int, str], ...]
@@ -59,6 +62,16 @@ class SystemRules:
     title: str
     section: str
     link: str
+
+
+@dataclass(frozen=True)
+class SourceRules:
+    """The list that gathers, at the end of the course, the sources cited under its proofs."""
+
+    section: str
+    title: str
+    links_title: str  # the part that follows the list: videos and other links
+    marker: str  # opens the line that cites a source under a proof
 
 
 @dataclass(frozen=True)
@@ -94,6 +107,7 @@ class RevisionRules:
     arrows: tuple[str, ...]
     system: SystemRules
     recap: str  # title of the section that sums the course up in a table
+    sources: SourceRules
     tips: TipsRules
 
 
@@ -316,3 +330,33 @@ def review_recap(page: CoursePage, rules: RevisionRules) -> list[Finding]:
             if done is not None:
                 findings.append(Finding(RECAP_CALCULATION, number, f'calcul tout fait « ${done}$ » dans l\'antisèche : écrire la méthode ou la formule en symboles, qui servira à un autre problème'))
     return findings
+
+def cited_sources(page: CoursePage, rules: RevisionRules) -> list[str]:
+    """The addresses of the sources cited under the proofs, each once, in reading order."""
+    lines = (text for _n, text in page.lines if text.strip().startswith(rules.sources.marker))
+    return list(dict.fromkeys(address for text in lines for address in _WEB_LINK.findall(text)))
+
+
+def review_source_list(page: CoursePage, rules: RevisionRules) -> list[Finding]:
+    """The last section opens with one entry per source cited in the course; the videos and the other links follow, in their own part."""
+    cited = cited_sources(page, rules)
+    if not cited:
+        return []
+    expected = rules.sources
+    start = next((i for i, (_n, text) in enumerate(page.lines) if text.strip() == _SECTION + expected.section), None)
+    if start is None:
+        return [Finding(SOURCE_LIST, 1, f'« {expected.title} » : section « {expected.section} » absente')]
+    parts: list[tuple[int, str, list[str]]] = []
+    for number, text in page.lines[start + 1:]:
+        if text.startswith(_SECTION):
+            break
+        if text.startswith(_PART):
+            parts.append((number, text.strip()[len(_PART):], []))
+        elif parts and text.startswith(_BULLET):
+            parts[-1][2].extend(_WEB_LINK.findall(text))
+    if [title for _n, title, _a in parts] != [expected.title, expected.links_title]:
+        return [Finding(SOURCE_LIST, page.lines[start][0], f'« {expected.section} » a deux parties : « ## {expected.title} », puis « ## {expected.links_title} »')]
+    line, _title, listed = parts[0]
+    missing = [f'source citée sous une preuve mais absente de « {expected.title} » : {address}' for address in cited if address not in listed]
+    repeated = [f'source répétée dans « {expected.title} » : {address}' for address in dict.fromkeys(listed) if listed.count(address) > 1]
+    return [Finding(SOURCE_LIST, line, message) for message in (*missing, *repeated)]

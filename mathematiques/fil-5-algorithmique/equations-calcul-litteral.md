@@ -960,6 +960,12 @@ print(f"plaque doublée : {fr(laser_plate(2 * SIDE_A, 2 * SIDE_B))} € au lieu 
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Exemples pour la mise en œuvre des programmes, cycle 4, mathématiques*, 2026](https://eduscol.education.gouv.fr/sites/default/files/document/exemple-mise-en-oeuvre-c4-mathematiques0pdf-126080.pdf) : preuves des deux équations du premier degré et de la vitesse de coupe.
+
+## Vidéos et liens
+
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Utiliser une expression littérale](https://youtu.be/FOSVfFdDi7w)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Réduire une expression](https://youtu.be/qEUb4IU-HiY)
 - [YouTube — équations du premier degré, 3ème, cours et exemples](https://www.youtube.com/results?search_query=%C3%A9quations+premier+degr%C3%A9+3%C3%A8me+cours)

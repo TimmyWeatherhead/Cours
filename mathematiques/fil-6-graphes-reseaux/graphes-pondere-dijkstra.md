@@ -1150,6 +1150,13 @@ print(f"gain par jour : {fr(round(TRIPS_PER_DAY * (via_b - best_time), 6))} s")
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Anne Benoit, *Algorithmique 2*, ENS de Lyon](https://graal.ens-lyon.fr/~abenoit/algo2/PolyAlgo2AB.pdf) : preuves « La mise à jour garde le meilleur chemin connu », « Pourquoi le sommet le moins cher est définitif », « Remonter les prédécesseurs donne bien un plus court chemin ».
+- [*Introduction to Artificial Intelligence*, cours CS 188, université de Californie à Berkeley, 2022 (en anglais)](https://inst.eecs.berkeley.edu/~cs188/archive/fa22/assets/notes/cs188-fa22-note02.pdf) : preuve « Pourquoi A* trouve le plus court chemin ».
+
+## Vidéos et liens
+
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Graphes pondérés](https://youtu.be/ZEiOWcqX7S4)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Trouver le plus court chemin avec l'algorithme de Dijkstra](https://youtu.be/rHylCtXtdNs)
 - [Vidéos : algorithme de Dijkstra pas à pas, tableau (YouTube)](https://www.youtube.com/results?search_query=algorithme+de+dijkstra+tableau+pas+%C3%A0+pas)

@@ -1216,6 +1216,12 @@ print(f"μ = {service} : C = {cost(service):g} € par heure, retard {fr(late_sh
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Ana Busic, *Processus de Markov et les files d'attente*, Inria Paris et ENS, cours 9, 2018](https://www.di.ens.fr/~busic/mar/cours/MAR_2018_cours9.pdf) : preuves « L'occupation et la condition de stabilité », « De L à Lq », « La loi de Little et les temps d'attente ».
+
+## Vidéos et liens
+
 - [Vidéos : files d'attente M/M/1, temps d'attente (YouTube)](https://www.youtube.com/results?search_query=file+d%27attente+M%2FM%2F1+temps+d%27attente)
 - [Vidéos : loi de Little, explication (YouTube)](https://www.youtube.com/results?search_query=loi+de+Little+file+d%27attente)
 - [Vidéos : goulot d'étranglement, théorie des contraintes (YouTube)](https://www.youtube.com/results?search_query=goulot+d%27%C3%A9tranglement+th%C3%A9orie+des+contraintes)

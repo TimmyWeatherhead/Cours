@@ -241,6 +241,12 @@ Oui : quand la courbe passe sous l'axe, l'aire compte en négatif.
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Auteur, *Titre*, établissement](https://…) : « titre de la preuve »
+
+## Vidéos et liens
+
 - [Vidéo — Auteur : sujet](https://youtu.be/…)
 - [YouTube — intégrale, terminale](https://www.youtube.com/results?search_query=…)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
@@ -363,6 +369,7 @@ Un tableau dont l'en-tête est exactement `| Ce que je veux faire | Outil / form
 
 ### 5.9 Ressources et liens
 
+- Deux parties : `## Sources du cours`, puis `## Vidéos et liens`. La première reprend les sources citées sous les preuves (§ 5.11) ; un cours sans source citée garde une seule liste.
 - Au moins une **vidéo choisie** : `- [Vidéo — Auteur : sujet](https://youtu.be/…)` (YouTube ou Exo7 sur Lille.Pod, code `maths-video-choisie`, avertissement), en plus des recherches `- [YouTube — sujet](https://www.youtube.com/results?search_query=…)`.
 - Les vidéos ne vont **que** dans cette section, en liens, jamais intégrées (`<iframe>`, `<video>` : code `maths-video`).
 - La **dernière ligne** est le lien vers l'annuaire de la matière, par exemple `- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)` (code `maths-ressources`).
@@ -399,6 +406,7 @@ Demande de Timmy, 18 décembre 2026 : les règles des prompts de cours qui n'ava
   - chaque lettre se comprend sans rouvrir l'exercice : on écrit ce qu'elle compte ou mesure ;
   - un nombre n'y figure que s'il est à retenir : constante, seuil, conversion ;
   - test : en cachant la colonne « Section », la ligne aide encore à résoudre un autre problème.
+- **Sources du cours** (code `reprise-sources`) : la ligne `**Source.**` reste sous chaque preuve. En plus, « Ressources et liens » commence par `## Sources du cours`, qui reprend **une seule fois** chaque document cité : `- [Auteur, *Titre*, établissement](adresse) : « titre de la preuve »`. Les vidéos et les autres liens suivent dans `## Vidéos et liens`, qui finit par l'annuaire.
 - **Fiches Tips** (code `reprise-tips`) : titre en « Tips … », étiquettes `tips` et `astuces` après la classe, un seul schéma, 55 à 100 lignes. Chaque notion a 2 à 4 puces, dont un « Réflexe » avec son lien et un « Contrôle ». La fiche finit par « Contrôles express avant de rendre », puis « Ressources et liens ».
 
 ## 6. Le cours vu sur le site

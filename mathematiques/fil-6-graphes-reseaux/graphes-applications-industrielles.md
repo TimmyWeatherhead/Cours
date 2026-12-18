@@ -1005,6 +1005,13 @@ print(f"économie : {fr(star * CABLE - cost)} €")
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Mathieu Sablik, *Graphe et langage*, université de Toulouse](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf) : preuves « Pourquoi un arbre à n sommets a n − 1 arêtes », « Les deux bornes du nombre chromatique ».
+- [Frédéric Havet, *Matching in Graphs*, Inria Sophia Antipolis (en anglais)](https://www-sop.inria.fr/members/Frederic.Havet/Cours/matching.pdf) : preuve « Inverser une chaîne alternée gagne une arête ».
+
+## Vidéos et liens
+
 - [Vidéos : arbre couvrant minimal, algorithme de Kruskal (YouTube)](https://www.youtube.com/results?search_query=arbre+couvrant+minimal+algorithme+de+kruskal)
 - [Vidéos : coloration de graphe, algorithme de Welsh-Powell (YouTube)](https://www.youtube.com/results?search_query=coloration+graphe+welsh+powell)
 - [Vidéos : couplage maximum et chaînes alternées (YouTube)](https://www.youtube.com/results?search_query=couplage+maximum+graphe+biparti+cha%C3%AEne+altern%C3%A9e)

@@ -1303,6 +1303,12 @@ print(f"le plan change dès une hausse de {float(threshold) * 100:g} %")
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Jean-François Scheid, *Recherche opérationnelle, chapitre 1 : Programmation linéaire*, université de Lorraine, 2025-2026](https://scheid.perso.math.cnrs.fr/Enseignement/IMSD/chap1PL_2026.pdf) : preuves « Pourquoi tester un seul point suffit », « Les coordonnées d'un sommet », « Pourquoi un sommet est toujours optimal », « Pourquoi le prix dual est constant ».
+
+## Vidéos et liens
+
 - [Vidéos : programmation linéaire, méthode graphique (YouTube)](https://www.youtube.com/results?search_query=programmation+lin%C3%A9aire+m%C3%A9thode+graphique)
 - [Vidéos : programmation linéaire, exercice corrigé de production (YouTube)](https://www.youtube.com/results?search_query=programmation+lin%C3%A9aire+exercice+corrig%C3%A9+production)
 - [Vidéos : prix dual et analyse de sensibilité (YouTube)](https://www.youtube.com/results?search_query=prix+dual+programmation+lin%C3%A9aire)
