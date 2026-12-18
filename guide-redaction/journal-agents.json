@@ -57383,6 +57383,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "ad12ed1eadba",
         "invariants": "8847da035f60"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Sources de l'Eurocode 3 remplacées dans le texte. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "55a0d6b1cf8f",
+        "invariants": "f5131bf97515",
+        "drawings": "952496d5e93e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Source steelcalculator retirée. Formules de χ et Φ et 93,9 lus dans R. Simões (JRC, 2014) ; cinq α lus dans Saufnay et Demonceau (Liège, 2024) ; courbe a et α = 0,21 pour un tube fini à chaud S355 lus dans SCI P374. Exercice 6 recalculé : λ̄ 1,108, χ 0,591, 621,8 kN.",
+        "fingerprint": "55a0d6b1cf8f",
+        "invariants": "f5131bf97515"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Aucun bloc Python modifié ; blocs du cours relancés.",
+        "fingerprint": "55a0d6b1cf8f",
+        "invariants": "f5131bf97515"
       }
     ],
     "resistance-des-materiaux/fil-4-stabilite-energie/treillis-plans.md": [
