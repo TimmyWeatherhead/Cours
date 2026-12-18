@@ -13,8 +13,7 @@ L'original est dans le dépôt Cours (`guide-redaction/gestionnaire-des-prompts-
 | `guides/README.md` | le guide de rédaction : programmes officiels par classe, ton du professeur, vocabulaire, démonstrations, sources, agents | avant d'écrire, et pour chaque agent de la chaîne |
 | `guides/<agent>/README.md` | le guide propre à un agent (humaniseur, texte français, lecture, RDM, éléments finis) | quand on passe cet agent |
 | `agents/*.md` | les agents de Claude Code (un fichier par agent, à copier dans `.claude/agents/` d'un projet) | pour appeler un agent comme sous-agent |
-| `redaction/maths/prompt-redaction-cours.md`, `modele-chapitre.md` | le prompt de rédaction des cours en fils rouges et le gabarit à remplir | pour écrire un cours de maths, de physique ou de RDM |
-| `redaction/management/prompt-redaction-cours.md` | le prompt de rédaction du management de projet | pour écrire un cours de management |
+| `..\redaction\REDIGER-UN-COURS.md` (dossier voisin, commun à toutes les IA) | le point d'entrée unique des prompts de rédaction : règles communes, matières, niveaux, fils rouges | pour écrire un cours, quelle que soit la matière |
 | `redaction/site-en-une-requete/` | le prompt qui recrée le site | jamais pour écrire un cours |
 | `registre-prompts-cours.md` | la copie de `prompts.md`, registre des prompts du dépôt | pour savoir quels prompts le dépôt connaît |
 
@@ -25,7 +24,6 @@ Les copies, et l'original de chacune dans le dépôt Cours :
 |---|---|---|
 | `agents/` | `.claude/agents/` | `*.md` |
 | `guides/` | `guide-redaction/` | `README.md`, `*/README.md`, `humaniseur/fr.md` |
-| `redaction/maths/` | `mathematiques/parcours/` | `prompt-redaction-cours.md`, `modele-chapitre.md` |
 | `registre-prompts-cours.md` | `prompts.md` | le fichier |
 | `ordonnancement-structure-cours-pour-affichage-web.md` | `guide-redaction/ordonnancement-structure-cours-pour-affichage-web.md` | le fichier |
 | `gestionnaire-des-prompts-cours.md` | `guide-redaction/gestionnaire-des-prompts-cours.md` | le fichier |
@@ -36,7 +34,7 @@ Les prompts qui n'existent que dans le dossier local :
 <!-- debut:locaux -->
 | Dans `claude-code` | Rôle |
 |---|---|
-| `redaction/management/prompt-redaction-cours.md` | Prompt complet pour écrire un cours de management de projet dans ses fils rouges (règles de mise en page, dessins, graphes exacts), à coller en premier message d'une IA ; le cours « Scrum » du fil 2 sert d'exemple. |
+| `../redaction/REDIGER-UN-COURS.md` | Point d'entrée unique pour écrire un cours, quelle que soit la matière et quelle que soit l'IA : il renvoie vers les règles communes, la matière, le niveau et le fil rouge. |
 | `redaction/site-en-une-requete/site-cours-en-une-requete.md` | Modèle à remplir (12 zones {{…}}) qui recrée tout le site de cours en une seule requête ; ne sert pas à écrire un cours. |
 <!-- fin:locaux -->
 
@@ -55,7 +53,7 @@ Les prompts qui n'existent que dans le dossier local :
 |---|---|---|---|
 | 1. Situer le cours | vous, ou l'agent rédacteur | la matière, le fil rouge, la classe visée | dossier `<matière>/<chapitre>/`, place (`ordre`), classe (`classe`), filière (`filiere`) |
 | 2. Trouver le programme | agent `sources` | la classe et la notion | la ligne `> **Programme officiel** · …` citée exactement comme dans le registre, texte qui s'applique aujourd'hui |
-| 3. Écrire | agent `redacteur` (fils rouges), `redacteur-rdm` (résistance des matériaux), `elements-finis` (éléments finis), ou le prompt de `redaction/` collé dans une IA | `redaction/maths/prompt-redaction-cours.md` + `modele-chapitre.md` (ou le prompt du management) + `ordonnancement-structure-cours-pour-affichage-web.md` | le fichier `.md` complet, avec ses **7 exercices de difficulté 1 à 5** (§ 5.6 de l'ordonnancement : 5 = très difficile pour la classe, mêlant une à deux notions d'autres cours, avec rappel et lien), et seulement si le cours en a besoin ses **parties facultatives** (§ 5.10 : bonnes pratiques, étude de cas, mise en œuvre, comparatif, FAQ, glossaire, pour aller plus loin, veille, projet guidé), ses dessins SVG dans `img/` |
+| 3. Écrire | agent `redacteur` (fils rouges), `redacteur-rdm` (résistance des matériaux), `elements-finis` (éléments finis), ou une autre IA qui suit `mes-agents\redaction\` | `mes-agents\redaction\REDIGER-UN-COURS.md` + `ordonnancement-structure-cours-pour-affichage-web.md` | le fichier `.md` complet, avec ses **7 exercices de difficulté 1 à 5** (§ 5.6 de l'ordonnancement : 5 = très difficile pour la classe, mêlant une à deux notions d'autres cours, avec rappel et lien), et seulement si le cours en a besoin ses **parties facultatives** (§ 5.10 : bonnes pratiques, étude de cas, mise en œuvre, comparatif, FAQ, glossaire, pour aller plus loin, veille, projet guidé), ses dessins SVG dans `img/` |
 | 4. Faire relire par la chaîne | les agents du § 6, dans l'ordre | le cours écrit | chaque passe enregistrée par `python3 tools/agent_pass.py <agent> <cours.md> "<constats>"` |
 | 5. Contrôler | vous ou Claude | le cours relu | `python3 tools/check_format.py .` à 0 erreur ; `python3 tools/agent_pipeline.py verify origin/main` sans problème |
 | 6. Publier | PR sur le dépôt Cours | la branche | fusion dès la CI verte ; le site se republie seul |
@@ -114,7 +112,7 @@ Le dossier `mes-agents\ollama` permet de confier aux modèles de l'ordinateur le
 
 1. **L'interrupteur** : `ollama\agents-ollama-desactives-pour-claude.txt` vaut `false` (Claude peut utiliser Ollama) ou `true` (tout revient à Claude). Le lire avant toute tâche locale.
 2. **Le pipeline** : `python "G:\Dev2026\ClaudeCode\Repot Timmy\mes-agents\ollama\pipeline\lancer.py" <tâche> <fichiers…>`, mode d'emploi dans `ollama\pipeline\README.md`. Tâches : `resumer`, `extraire`, `trier_erreurs` (sortie de `check_format.py`), `relire_francais`, `rediger_brouillon`, `controler_figure`, `lot`, `etat`. Code de sortie 3 : la tâche revient à Claude.
-3. **Les prompts locaux** : `ollama\prompts\` (rédiger un chapitre, exercices, vérifier les calculs, relire la structure, blocs `::: facile`, audit des figures SVG), avec leur référentiel `ATTENDUS-COURS.md`, résumé de `tools/format-rules.json` (en cas d'écart, le JSON gagne).
+3. **Les prompts locaux** : `redaction\ollama\` (rédiger un chapitre, exercices, vérifier les calculs, relire la structure, blocs `::: facile`, audit des figures SVG), avec leur référentiel `ATTENDUS-COURS.md`, résumé de `tools/format-rules.json` (en cas d'écart, le JSON gagne).
 4. **Les réglages** : `ollama\PARAMETRAGE-OLLAMA.md` (modèle par tâche, découpage des demandes, une demande simple par appel, ordonnancement par modèle).
 
 ## 8. Garder ce gestionnaire et les copies à jour
