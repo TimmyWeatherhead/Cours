@@ -1692,7 +1692,8 @@
         "python-",
         "exercice-",
         "id-",
-        "taille-"
+        "taille-",
+        "reprise-"
       ],
       "exact": [
         "calcul",
@@ -1727,6 +1728,143 @@
     "pattern": "Timmy-[A-Z0-9]+(?:-[A-Z0-9]+)*-[0-9]{3}",
     "example": "Timmy-RDM-FAT-FWOH-001",
     "exempt_folder_names": ["parcours", "tips"]
+  },
+  "course_revision": {
+    "$comment": "Règles des prompts de cours sans contrôle avant le 18 décembre 2026 (demande de Timmy, même jour). Elles bloquent seulement les cours de « folders » (dossier ou fichier) : un fil y entre quand tous ses cours passent « python3 tools/review_courses.py <dossier> ». « subjects » : matières hors du modèle de maths, avec leurs premières étiquettes (par classe, sinon « * ») et les titres des sections 1 et 2 (expressions régulières) ; les sections suivantes sont celles de « maths.sections ». « demonstration » : symboles d'abord, chiffres à la fin ; « constants » sont les entiers qui restent des coefficients (bh³/12, 60 000…) ; « tool » annonce un outil et sa classe, au plus « years_above » classes au-dessus du cours. « system » : partie facultative, contrôlée si elle est là. « tips » : plan des fiches Tips. Codes : reprise-etiquette, reprise-sections, reprise-demo-chiffres, reprise-demo-niveau, reprise-fleche, reprise-si, reprise-tips (tools/course_revision/).",
+    "folders": [],
+    "ordinary_folders": [
+      "parcours"
+    ],
+    "subjects": {
+      "conception-industrielle": {
+        "first_tags": {
+          "*": [
+            "but-gmp",
+            "ingenieur"
+          ]
+        },
+        "first_titles": [
+          "Ce que la (?:notion|méthode) représente",
+          "Les règles et les outils"
+        ],
+        "shown_titles": [
+          "Ce que la notion (ou la méthode) représente",
+          "Les règles et les outils"
+        ]
+      },
+      "informatique": {
+        "first_tags": {
+          "Terminale": [
+            "terminale"
+          ],
+          "*": [
+            "but-informatique",
+            "but-gmp"
+          ]
+        },
+        "first_titles": [
+          "Ce que la (?:notion|méthode) représente",
+          "Les règles et les outils|Le langage \\S.*"
+        ],
+        "shown_titles": [
+          "Ce que la notion (ou la méthode) représente",
+          "Les règles et les outils » ou « Le langage …"
+        ]
+      },
+      "management-de-projet": {
+        "first_tags": {
+          "*": [
+            "informatique",
+            "industrie",
+            "transversal"
+          ]
+        },
+        "first_titles": [
+          "Ce que la (?:notion|méthode) représente",
+          "Les règles et les (?:indicateurs|outils)"
+        ],
+        "shown_titles": [
+          "Ce que la notion (ou la méthode) représente",
+          "Les règles et les indicateurs"
+        ]
+      }
+    },
+    "demonstration": {
+      "opening": "::: demonstration",
+      "closing": ":::",
+      "formulas": "Les formules",
+      "constants": [
+        10,
+        12,
+        15,
+        16,
+        18,
+        20,
+        24,
+        30,
+        32,
+        36,
+        45,
+        48,
+        60,
+        64,
+        90,
+        100,
+        180,
+        360,
+        384,
+        1000,
+        3600,
+        60000,
+        1000000
+      ],
+      "tool": "^\\*\\*Outil \\((?P<grade>[^()]+)\\)\\.\\*\\*",
+      "years_above": 2,
+      "arrows": [
+        "\\Longrightarrow",
+        "\\Rightarrow",
+        "\\implies",
+        "\\iff",
+        "\\Leftrightarrow",
+        "\\Longleftrightarrow",
+        "⟹",
+        "⇒",
+        "⇔"
+      ]
+    },
+    "system": {
+      "title": "Le regard du Système international",
+      "section": "Les formules",
+      "link": "bipm.org"
+    },
+    "tips": {
+      "folder": "tips",
+      "index": "index.md",
+      "title": "Tips ",
+      "tags": [
+        "tips",
+        "astuces"
+      ],
+      "last_sections": [
+        "Contrôles express avant de rendre",
+        "Ressources et liens"
+      ],
+      "reflex": "**Réflexe**",
+      "control": "**Contrôle**",
+      "link": "→ [",
+      "bullets": [
+        2,
+        4
+      ],
+      "height": [
+        55,
+        100
+      ],
+      "forbidden": [
+        "**Fil rouge",
+        "**Programme officiel**"
+      ]
+    }
   },
   "course_traps": {
     "$comment": "Demande de Timmy (2026-12-18) : un cours a 5 pièges, nommés « titles » dans cet ordre. Contrôlé dans les cours de « folders » (chapitre ou fichier) : un cours y entre quand ses pièges sont repris ; les autres cours de maths, de physique et de résistance des matériaux gardent les 3 pièges de « maths.trap_titles » ; ceux des autres matières (conception, informatique, management) ne sont pas contrôlés avant d'être repris. Code : maths-pieges (tools/course_traps/).",

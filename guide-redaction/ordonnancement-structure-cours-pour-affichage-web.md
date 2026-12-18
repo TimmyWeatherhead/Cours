@@ -384,6 +384,18 @@ Un tableau dont l'en-tête est exactement `| Ce que je veux faire | Outil / form
 
 « Ressources et liens » reste **toujours la dernière** section (code `maths-ressources`). Les sous-parties `##` gardent les règles du § 7.1 (titres numérotés par le site, pas de saut de niveau).
 
+### 5.11 Les règles de la reprise des cours
+
+Demande de Timmy, 18 décembre 2026 : les règles des prompts de cours qui n'avaient pas de contrôle en ont un. Elles **ne bloquent que les cours inscrits** dans `course_revision.folders` de `tools/format-rules.json`. Avant cela, `python3 tools/review_courses.py <dossier>` montre ce qu'il reste à reprendre, avec les règles plus anciennes (pièges, exercices, taille, démonstrations), sans rien modifier. Un fil s'inscrit quand tous ses cours passent.
+
+- **Première étiquette** (code `reprise-etiquette`) : `but-gmp` ou `ingenieur` en conception, `terminale`, `but-informatique` ou `but-gmp` en informatique, le secteur (`informatique`, `industrie`, `transversal`) en management.
+- **Sections** (code `reprise-sections`) : en conception, en informatique et en management, les 9 sections dans l'ordre. La première peut s'appeler « Ce que la méthode représente ». La deuxième s'appelle « Les règles et les outils », « Les règles et les indicateurs » en management, ou « Le langage … » en informatique.
+- **Symboles d'abord** (code `reprise-demo-chiffres`) : une démonstration écrit la formule littérale, puis remplace une seule fois, à la fin. Sous une formule du cours, elle reste en symboles.
+- **Niveau des outils** (code `reprise-demo-niveau`) : un outil au-dessus de la classe s'annonce par `**Outil (Terminale).** …` dans la démonstration. Sa classe est au plus deux classes au-dessus de celle du cours. Un outil non annoncé n'est pas vu par le contrôle : c'est au relecteur de le repérer.
+- **Flèches** (code `reprise-fleche`) : aucune flèche ⟹, ⇒ ou ⇔ dans une démonstration, même au milieu d'une phrase.
+- **Système international** (code `reprise-si`) : la partie `## Le regard du Système international` est facultative. Si elle est là, elle finit « Les formules », avec un tableau et un lien vers le BIPM. Son utilité n'est pas contrôlée.
+- **Fiches Tips** (code `reprise-tips`) : titre en « Tips … », étiquettes `tips` et `astuces` après la classe, un seul schéma, 55 à 100 lignes. Chaque notion a 2 à 4 puces, dont un « Réflexe » avec son lien et un « Contrôle ». La fiche finit par « Contrôles express avant de rendre », puis « Ressources et liens ».
+
 ## 6. Le cours vu sur le site
 
 Ce que le visiteur voit, de haut en bas : le fil d'Ariane (matière › chapitre), le titre, le résumé, le niveau, la classe, le temps de lecture et la date de mise à jour ; la barre `$ réviser` (progression, ☆ Favori, impression) ; les listes « Lire au niveau » et « Détail des calculs » quand le cours a des zones de niveau ou des calculs ; le sommaire (à droite sur grand écran, replié sous « Sommaire » sur petit écran) ; puis le texte, section par section ; le bouton « Remonter en haut de la page » ; le nuage de mots du glossaire.

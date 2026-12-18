@@ -2,7 +2,7 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1909 tests**, tous verts le 2026-12-17 (les 8 tests des pièges : le 2026-12-18). Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1931 tests**, tous verts le 2026-12-17 (les 8 tests des pièges et les 22 tests de la reprise : le 2026-12-18). Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt      | Suite                                                                                                                                   | Tests                                                                                                                                                                                                                                        | Lancer                                                                                         | En CI                                                                                                                                                       |
 | ---------- | --------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -28,6 +28,7 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 | Cours      | identifiants des cours `tests/test_course_ids.py` | 6 | même commande | `check-format.yml` (`check_format.py`, codes `id-absent`, `id-format`, `id-doublon`) |
 | Cours      | taille des cours `tests/test_course_size.py` | 5 | même commande | `check-format.yml` (`check_format.py`, codes `taille-petite`, `taille-grande`) |
 | Cours      | pièges des cours `tests/test_course_traps.py` | 8 | même commande | `check-format.yml` (`check_format.py`, code `maths-pieges`) |
+| Cours      | reprise des cours `tests/test_course_revision.py` | 22 | même commande | les tests oui ; les règles `reprise-…` seulement pour les cours de `course_revision.folders` (aucun au 2026-12-18) |
 | Cours      | relevé des sources officielles `tools/check_sources.py`                                                                                 | tous les textes du registre                                                                                                                                                                                                                  | `python3 tools/check_sources.py .`                                                             | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier »)                                                                                 |
 | Cours      | liens externes `tools/check_links.py`                                                                                                   | tous les liens web                                                                                                                                                                                                                           | `python3 tools/check_links.py .` (`--repair` le lundi)                                         | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket)                                                                                     |
 | Cours      | vérification des cours `tools/check_format.py`                                                                                          | tous les cours et leurs dessins (règles dans `tools/format-rules.json`)                                                                                                                                                                      | `python3 tools/check_format.py .`                                                              | `check-format.yml`                                                                                                                                          |
@@ -1054,6 +1055,33 @@ Après la PR Cours #153 (protection du Python des cours) : modules du navigateur
 - check_format.py refuse 3 pièges dans un fil inscrit et en accepte 5 dans un cours inscrit par son fichier.
 - check_format.py accepte 3 pièges et refuse 5 dans un fil non inscrit.
 - hors maths, physique et RDM, un cours inscrit avec 3 pièges ou sans section est signalé, avec 5 il passe ; non inscrit, il n'est pas contrôlé.
+
+# 1 sexdecies. Dépôt Cours : la reprise des cours (22)
+
+`tests/test_course_revision.py` : paquet `tools/course_revision/` (conception par le domaine : le domaine ne lit aucun fichier) et rapport local `tools/review_courses.py`. Les règles des prompts sans contrôle avant le 2026-12-18 ne bloquent que les cours de `course_revision.folders` (demande de Timmy).
+
+- étiquette : en management, « industrie » passe et « but-gmp » est signalé.
+- étiquette : en informatique, « terminale » vaut pour la Terminale, « but-informatique » ou « but-gmp » après le bac ; une notion en tête est signalée.
+- étiquette : en maths, physique et RDM, la règle reste celle de « maths-classe ».
+- sections : « Les règles et les outils » passe en conception, « Les règles et les indicateurs » en management, « Le langage SQL » en informatique.
+- sections : une section absente, déplacée ou inconnue est signalée.
+- sections : une page de parcours n'est pas un cours, elle n'est pas contrôlée.
+- sections : une section facultative du modèle est acceptée.
+- démonstration : une formule littérale puis l'application numérique passe, les données chiffrées aussi.
+- démonstration : des chiffres sans formule littérale avant, ou une formule littérale après les chiffres, sont signalés une seule fois.
+- démonstration : sous une formule du cours, toute valeur chiffrée est signalée ; un coefficient comme 12 ou 60 000 ne l'est pas.
+- démonstration : une fonction donnée par ses coefficients (« v(t) = 150t − 75t² ») n'est pas une application numérique.
+- démonstration : « U = R I = 47 × 0,5 » écrit la formule avant les valeurs et passe ; une seconde formule littérale derrière est signalée.
+- démonstration : un indice, un exposant ou une unité ne compte pas comme un chiffre.
+- démonstration : dans un cours de Première, un outil de BAC+1 passe, un outil de BAC+2 est signalé.
+- démonstration : un outil dont la classe n'existe pas est signalé.
+- flèches : une flèche au milieu d'une phrase d'une démonstration est signalée ; ailleurs dans le cours, elle est acceptée.
+- Système international : un cours sans cette partie passe.
+- Système international : à la fin de « Les formules », avec un tableau et le lien du BIPM, la partie passe ; sans tableau, sans lien ou suivie d'une autre partie, elle est signalée.
+- Tips : une fiche complète passe ; le sommaire du dossier n'est pas une fiche.
+- Tips : un réflexe sans lien, un contrôle absent, une section finale absente, un mauvais titre, une étiquette absente, deux schémas ou une fiche trop courte sont signalés.
+- inscription : check_format.py ne dit rien d'un cours non inscrit et refuse le même cours une fois son dossier inscrit.
+- rapport : review_courses.py montre les nouvelles règles et les anciennes (pièges, exercices, taille) sur un cours non inscrit, et sort en échec ; un dossier sans cours est refusé.
 
 # 2. Dépôt site-cours : les tests du site (1258)
 
