@@ -20,6 +20,7 @@ NUMBERS_TOO_EARLY = 'reprise-demo-chiffres'
 TOOL_TOO_HIGH = 'reprise-demo-niveau'
 ARROW = 'reprise-fleche'
 WRONG_SI_PART = 'reprise-si'
+RECAP_CALCULATION = 'reprise-antiseche'
 
 _SECTION = '# '
 _PART = '## '
@@ -33,6 +34,7 @@ _INDICES = re.compile(r'[_^](?:\{[^{}]*\}|\\?\w)')
 _THOUSANDS = re.compile(r'(?<=\d)\\[,;](?=\d{3})')
 _DECIMAL = re.compile(r'\d\{,\}\d')
 _INTEGER = re.compile(r'\d+')
+_OPERATION = re.compile(r'\d\s*(?:\\times|\\cdot|\\div|[-+/*])\s*\d|\\[dt]?frac\{[\d.,{}]+\}\{[\d.,{}]+\}')
 _PRODUCT = re.compile(r'\d\s*(?:\\times|\\cdot|\\div)\s*\d')
 _COMMAND = re.compile(r'\\([a-zA-Z]+)')
 _LETTER = re.compile(r'[a-zA-Z]')
@@ -91,6 +93,7 @@ class RevisionRules:
     years_above: int
     arrows: tuple[str, ...]
     system: SystemRules
+    recap: str  # title of the section that sums the course up in a table
     tips: TipsRules
 
 
@@ -290,3 +293,26 @@ def review_system_part(page: CoursePage, rules: RevisionRules) -> list[Finding]:
     if not any(rules.system.link in text for text in body):
         missing.append(f'avec un lien vers {rules.system.link}')
     return [Finding(WRONG_SI_PART, page.lines[start][0], f'« {rules.system.title} » va ' + ', '.join(missing))] if missing else []
+
+
+def is_worked_out(formula: str) -> bool:
+    """An operation on numbers given with its result: « 3 × 3 + 2 = 11 ». A conversion, « 1 L ≈ 10⁻³ m³ », is none."""
+    for equality in _segments(formula):
+        values = [bool(re.search(r'\d', side)) and not _letters(side) for side in equality]
+        for (left, right), (first, second) in zip(zip(equality, equality[1:]), zip(values, values[1:])):
+            if first and second and (_OPERATION.search(left) or _OPERATION.search(right)):
+                return True
+    return False
+
+
+def review_recap(page: CoursePage, rules: RevisionRules) -> list[Finding]:
+    """A row of the recap table gives a tool for the next problem, not the calculation of an exercise already solved."""
+    findings, inside = [], False
+    for number, text in page.lines:
+        if text.startswith(_SECTION):
+            inside = text.strip() == _SECTION + rules.recap
+        elif inside and text.startswith('|'):
+            done = next((formula for formula in _INLINE_FORMULA.findall(text) if is_worked_out(formula)), None)
+            if done is not None:
+                findings.append(Finding(RECAP_CALCULATION, number, f'calcul tout fait « ${done}$ » dans l\'antisèche : écrire la méthode ou la formule en symboles, qui servira à un autre problème'))
+    return findings

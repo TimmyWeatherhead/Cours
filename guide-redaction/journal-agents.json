@@ -41794,6 +41794,24 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (« Solution. » devient « Solution » seul sur sa ligne) : comparaison automatique, les 6 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "777ea9a348d2",
         "invariants": "d47c993f9006"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée à une ligne de l'antisèche (18 décembre 2026) : le calcul d'un exercice est remplacé par la méthode ; reste du cours et code non modifiés, non relus.",
+        "fingerprint": "603936b23842",
+        "invariants": "1ca2de606d80"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée à une ligne de l'antisèche (18 décembre 2026) : le calcul d'un exercice est remplacé par la méthode ; reste du cours et code non modifiés, non relus.",
+        "fingerprint": "603936b23842",
+        "invariants": "1ca2de606d80"
       }
     ],
     "management-de-projet/fil-2-agilite/scrumban.md": [
@@ -66084,6 +66102,24 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (« Solution. » devient « Solution » seul sur sa ligne) : comparaison automatique, les 12 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "5405524f8ed2",
         "invariants": "76bf63726741"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée à une ligne de l'antisèche (18 décembre 2026) : le calcul d'un exercice est remplacé par la méthode ; reste du cours et code non modifiés, non relus.",
+        "fingerprint": "f57ecb6c69ef",
+        "invariants": "88ab22b40d6a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée à une ligne de l'antisèche (18 décembre 2026) : le calcul d'un exercice est remplacé par la méthode ; reste du cours et code non modifiés, non relus.",
+        "fingerprint": "f57ecb6c69ef",
+        "invariants": "88ab22b40d6a"
       }
     ],
     "informatique/analyse-du-besoin/diagramme-cas-utilisation-scenario.md": [

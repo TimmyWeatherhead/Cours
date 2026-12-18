@@ -394,6 +394,11 @@ Demande de Timmy, 18 décembre 2026 : les règles des prompts de cours qui n'ava
 - **Niveau des outils** (code `reprise-demo-niveau`) : un outil au-dessus de la classe s'annonce par `**Outil (Terminale).** …` dans la démonstration. Sa classe est au plus deux classes au-dessus de celle du cours. Un outil non annoncé n'est pas vu par le contrôle : c'est au relecteur de le repérer.
 - **Flèches** (code `reprise-fleche`) : aucune flèche ⟹, ⇒ ou ⇔ dans une démonstration, même au milieu d'une phrase.
 - **Système international** (code `reprise-si`) : la partie `## Le regard du Système international` est facultative. Si elle est là, elle finit « Les formules », avec un tableau et un lien vers le BIPM. Son utilité n'est pas contrôlée.
+- **Antisèche** (code `reprise-antiseche`) : une ligne du tableau donne un **outil pour le prochain problème**, jamais le calcul d'un exercice déjà résolu. `$N = 3 \times 3 + 2 = 11$` est refusé ; « pour chaque branche : passages × messages, puis additionner » est accepté. Le contrôle ne voit que les calculs tout faits ; les règles qui suivent sont à relire :
+  - la case « Outil / formule » contient une méthode, une formule en symboles, un critère ou une commande ;
+  - chaque lettre se comprend sans rouvrir l'exercice : on écrit ce qu'elle compte ou mesure ;
+  - un nombre n'y figure que s'il est à retenir : constante, seuil, conversion ;
+  - test : en cachant la colonne « Section », la ligne aide encore à résoudre un autre problème.
 - **Fiches Tips** (code `reprise-tips`) : titre en « Tips … », étiquettes `tips` et `astuces` après la classe, un seul schéma, 55 à 100 lignes. Chaque notion a 2 à 4 puces, dont un « Réflexe » avec son lien et un « Contrôle ». La fiche finit par « Contrôles express avant de rendre », puis « Ressources et liens ».
 
 ## 6. Le cours vu sur le site

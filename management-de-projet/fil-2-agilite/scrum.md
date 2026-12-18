@@ -690,7 +690,7 @@ print(f"Points restants à réordonner : {left_points}")
 | Trier ce qu'on fait en premier | Backlog produit unique, strictement ordonné (dessin 3) | Le backlog produit ordonné |
 | Définir « fini » sans discuter | Definition of Done, porte à cases à cocher | La Definition of Done |
 | Planifier un sprint réaliste | Vélocité moyenne et capacité : 34 points pour 300 h | La vélocité |
-| Prévoir la fin du projet | $N = \lceil \text{backlog} / \bar{V} \rceil$ : $204 / 34 = 6$ | Exemple travaillé |
+| Prévoir la fin du projet | nombre de sprints $N = \lceil \text{backlog} / \bar{V} \rceil$ : points restants divisés par la vélocité moyenne, arrondi au sprint supérieur | Exemple travaillé |
 | Voir si le sprint tient | Burndown, écart réel − idéal : 7 points à J5 | Exemple travaillé |
 | Réagir à un retard | Rythme requis comparé au maximum observé, sinon découpe | Exercice 2 |
 | Reprendre un faux Scrum | Délai « Terminé → production », Water-Scrum-Fall | Piège classique, exercice 3 |

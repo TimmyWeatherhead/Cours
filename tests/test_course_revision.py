@@ -220,6 +220,25 @@ class TestTips(unittest.TestCase):
             self.assertEqual(self.check(self.SHEET, **fields), ['reprise-tips'])
 
 
+class TestRecap(unittest.TestCase):
+    """L'antisèche donne un outil pour le prochain problème, pas le résultat d'un exercice."""
+
+    def check(self, tool: str, section: str = 'Récapitulatif / antisèche') -> list[str]:
+        table = f'# {section}\n\n| Ce que je veux faire | Outil / formule | Section |\n|---|---|---|\n| Compter | {tool} | Exercice 2 |'
+        return [code for code in found(page(table)) if code == 'reprise-antiseche']
+
+    def test_worked_out_calculation_is_reported(self):
+        """Reprise, antisèche : « N = 3 × 3 + 2 = 11 », « 204 / 34 = 6 » ou une fraction de nombres avec son résultat sont signalés."""
+        for tool in (r'$N = 3 \times 3 + 2 = 11$', r'$N = \lceil B / V \rceil$ : $204 / 34 = 6$', r'$x = \dfrac{12{,}5}{5} = 2{,}5$'):
+            self.assertEqual(self.check(tool), ['reprise-antiseche'], tool)
+
+    def test_reusable_tool_passes(self):
+        """Reprise, antisèche : une méthode, une formule en symboles, une valeur à connaître ou une conversion passent ; un calcul ailleurs dans le cours aussi."""
+        for tool in ('passages × messages par branche', r'$N = n_1 m_1 + n_2 m_2$', r'$i^2 = -1$', r'$g \approx 9{,}81$ m/s²', r'1 L/min $\approx 1{,}667 \times 10^{-5}$ m³/s', r'$f / f_0 > \sqrt{2}$'):
+            self.assertEqual(self.check(tool), [], tool)
+        self.assertEqual(self.check(r'$3 \times 3 + 2 = 11$', section='Exemple travaillé'), [])
+
+
 class TestEnrolment(fake.BaseTest):
     """Ces règles ne bloquent que les cours inscrits ; le rapport local les montre partout."""
 

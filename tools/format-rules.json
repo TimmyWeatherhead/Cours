@@ -1731,7 +1731,7 @@
     "exempt_folder_names": ["parcours", "tips"]
   },
   "course_revision": {
-    "$comment": "Règles des prompts de cours sans contrôle avant le 18 décembre 2026 (demande de Timmy, même jour). Elles bloquent seulement les cours de « folders » (dossier ou fichier) : un fil y entre quand tous ses cours passent « python3 tools/review_courses.py <dossier> ». « subjects » : matières hors du modèle de maths, avec leurs premières étiquettes (par classe, sinon « * ») et les titres des sections 1 et 2 (expressions régulières) ; les sections suivantes sont celles de « maths.sections ». « demonstration » : symboles d'abord, chiffres à la fin ; « constants » sont les entiers qui restent des coefficients (bh³/12, 60 000…) ; « tool » annonce un outil et sa classe, au plus « years_above » classes au-dessus du cours. « system » : partie facultative, contrôlée si elle est là. « tips » : plan des fiches Tips. Codes : reprise-etiquette, reprise-sections, reprise-demo-chiffres, reprise-demo-niveau, reprise-fleche, reprise-si, reprise-tips (tools/course_revision/).",
+    "$comment": "Règles des prompts de cours sans contrôle avant le 18 décembre 2026 (demande de Timmy, même jour). Elles bloquent seulement les cours de « folders » (dossier ou fichier) : un fil y entre quand tous ses cours passent « python3 tools/review_courses.py <dossier> ». « subjects » : matières hors du modèle de maths, avec leurs premières étiquettes (par classe, sinon « * ») et les titres des sections 1 et 2 (expressions régulières) ; les sections suivantes sont celles de « maths.sections ». « demonstration » : symboles d'abord, chiffres à la fin ; « constants » sont les entiers qui restent des coefficients (bh³/12, 60 000…) ; « tool » annonce un outil et sa classe, au plus « years_above » classes au-dessus du cours. « system » : partie facultative, contrôlée si elle est là. « recap » : section dont le tableau ne contient aucun calcul tout fait. « tips » : plan des fiches Tips. Codes : reprise-etiquette, reprise-sections, reprise-demo-chiffres, reprise-demo-niveau, reprise-fleche, reprise-si, reprise-antiseche, reprise-tips (tools/course_revision/).",
     "folders": ["mathematiques/fil-5-algorithmique"],
     "ordinary_folders": [
       "parcours"
@@ -1838,6 +1838,7 @@
       "section": "Les formules",
       "link": "bipm.org"
     },
+    "recap": "Récapitulatif / antisèche",
     "tips": {
       "folder": "tips",
       "index": "index.md",

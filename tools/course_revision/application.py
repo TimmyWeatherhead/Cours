@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from .domain import (
-    CoursePage, Finding, RevisionRules, demonstrations, review_arrows, review_first_tag, review_sections,
+    CoursePage, Finding, RevisionRules, demonstrations, review_arrows, review_first_tag, review_recap, review_sections,
     review_symbols_first, review_system_part, review_tools,
 )
 from .tips import is_sheet, review_sheet
@@ -16,7 +16,7 @@ def review(page: CoursePage, grades: tuple[str, ...], rules: RevisionRules) -> l
         return review_sheet(page, rules) if is_sheet(page, rules) else []
     if any(folder in rules.ordinary_folders for folder in folders):
         return []
-    findings = [*review_first_tag(page, rules), *review_sections(page, rules), *review_system_part(page, rules)]
+    findings = [*review_first_tag(page, rules), *review_sections(page, rules), *review_system_part(page, rules), *review_recap(page, rules)]
     for demonstration in demonstrations(page, rules):
         findings += review_symbols_first(demonstration, rules)
         findings += review_tools(demonstration, page, grades, rules)

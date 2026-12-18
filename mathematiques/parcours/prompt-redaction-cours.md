@@ -117,7 +117,7 @@ Les grandes sections sont des titres `#` (le site les numérote) ; les sous-part
 5. `# Pièges classiques` : trois citations `> **Piège classique** : …`, `> **Piège n°2** : …`, `> **Piège n°3** : …`. Chacune : l'erreur, sa conséquence, un moyen de la détecter (souvent un contre-exemple chiffré).
 6. `# Exercices corrigés` : la phrase « Mettez en pratique. Essayez chaque exercice avant de regarder la solution. », puis trois exercices `## Exercice N — Titre`. Énoncé, questions numérotées, **Solution** complète. Le **dernier est l'exercice pivot** : `## Exercice 3 — Titre (exercice pivot : discipline)`, avec un **vrai dessin** de la pièce ou du montage. **Chaque correction** se termine par un graphe exact et un paragraphe « Sur le graphe. »
 7. `# Ce qu'il faut retenir` : une puce par idée, en phrase, et sous chaque puce la ou les formules **en gras**, une par ligne (voir section 6).
-8. `# Récapitulatif / antisèche` : tableau « Ce que je veux faire | Outil / formule | Section ».
+8. `# Récapitulatif / antisèche` : tableau « Ce que je veux faire | Outil / formule | Section ». Chaque ligne donne un outil qui sert à un autre problème : méthode, formule en symboles, critère. Jamais le calcul d'un exercice (« N = 3 × 3 + 2 = 11 »).
 9. `# Ressources et liens` : liens de recherche YouTube ciblés, puis en dernière ligne `[Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)`.
 
 # Règles de mise en page des formules

@@ -30,5 +30,6 @@ def load_rules(section: dict, maths: dict) -> RevisionRules:
         years_above=demonstration['years_above'],
         arrows=tuple(demonstration['arrows']),
         system=SystemRules(title=system['title'], section=system['section'], link=system['link']),
+        recap=section['recap'],
         tips=TipsRules(**{key: tuple(value) if isinstance(value, list) else value for key, value in tips.items()}),
     )
