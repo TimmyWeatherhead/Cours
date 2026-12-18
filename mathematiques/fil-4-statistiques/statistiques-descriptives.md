@@ -13,6 +13,18 @@ resume: Décrire une série de mesures par quelques nombres : le centre (moyenne
 
 > **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · organisation et gestion de données : moyenne, médiane, étendue ; les effectifs cumulés, les quartiles et la boîte à moustaches sont au programme de 3e à partir de la rentrée 2028 ; l'écart type est au programme de seconde
 
+**À la fin de ce cours, vous saurez :**
+
+- calculer une moyenne et une médiane, même dans un tableau d'effectifs (exercices 1, 3, 4 et 5) ;
+- mesurer la dispersion d'une série avec l'étendue et les quartiles (exercices 1, 3, 4 et 6) ;
+- repérer une valeur suspecte et comparer deux productions (exercices 2 et 6).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Commencez par les [cinq questions](#cinq-questions-pour-verifier), puis lisez [L'essentiel](#l-essentiel). Ne relisez que les passages ratés.
+
 # Ce que la notion représente
 
 ## Résumer une série par deux idées
@@ -423,41 +435,9 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Solution**
 
-1. **Moyenne.** La somme vaut 12,06 mm, et $12{,}06 / 6 = 2{,}01$ mm.
+1. **Moyenne.** On additionne les six mesures : $2{,}03 + 2{,}00 + 1{,}98 + 2{,}01 + 2{,}05 + 1{,}99 = 12{,}06$ mm. On divise par 6 : $12{,}06 / 6 = 2{,}01$ mm.
 2. **Médiane.** Rangées : 1,98 · 1,99 · **2,00** · **2,01** · 2,03 · 2,05. L'effectif est pair : la médiane est la moyenne des deux valeurs du milieu, 2,005 mm.
 3. **Étendue.** $2{,}05 - 1{,}98 = 0{,}07$ mm.
-
-::: demonstration
-
-**Données.** Six épaisseurs, en mm : 2,03 ; 2,00 ; 1,98 ; 2,01 ; 2,05 ; 1,99.
-
-**On cherche.** La moyenne $\bar{x}$, la médiane et l'étendue.
-
-**Raisonnement.** Démonstration directe : on applique les définitions de la moyenne, de la médiane et de l'étendue.
-
-**Étape 1, les formules.** La moyenne est la somme des $n$ mesures divisée par leur nombre :
-
-$$\bar{x} = \frac{x_1 + x_2 + \cdots + x_n}{n}$$
-
-Ici $n$ est pair. Une fois les valeurs rangées, la médiane est la moyenne des deux valeurs du milieu, de rangs $\frac{n}{2}$ et $\frac{n}{2} + 1$. L'étendue est l'écart entre les valeurs extrêmes :
-
-$$e = x_{\max} - x_{\min}$$
-
-**Étape 2, la moyenne en nombres.** On additionne les six mesures et on divise par 6 :
-
-$$\frac{2{,}03 + 2{,}00 + 1{,}98 + 2{,}01 + 2{,}05 + 1{,}99}{6} = \frac{12{,}06}{6} = 2{,}01 \text{ mm}$$
-
-**Étape 3, la médiane en nombres.** On range : 1,98 ; 1,99 ; 2,00 ; 2,01 ; 2,03 ; 2,05. Les rangs du milieu sont 3 et 4 :
-
-$$\frac{2{,}00 + 2{,}01}{2} = 2{,}005 \text{ mm}$$
-
-**Étape 4, l'étendue en nombres.**
-
-$$2{,}05 - 1{,}98 = 0{,}07 \text{ mm}$$
-
-**Conclusion.** Moyenne 2,01 mm, médiane 2,005 mm, étendue 0,07 mm.
-
-:::
 
 ```python run
 from statistics import mean, median
@@ -509,40 +489,6 @@ Une visseuse produit des couples de serrage mesurés (N·m) : 8,2 · 7,9 · 8,1 
 
    L'étendue tombe à $8{,}2 - 7{,}9 = 0{,}3$ N·m. Une seule valeur aberrante a fait dérailler la moyenne (8,94 au lieu de 8,05) et l'étendue (4,6 au lieu de 0,3), alors que la médiane n'a presque pas bougé (8,1 au lieu de 8,05). **Un grand écart entre moyenne et médiane signale une valeur à vérifier.**
 
-::: demonstration
-
-**Données.** Les couples 8,2 ; 7,9 ; 8,1 ; 12,5 ; 8,0 N·m ; la valeur 12,5 est une erreur de saisie.
-
-**On cherche.** La moyenne, la médiane et l'étendue, avec puis sans 12,5.
-
-**Raisonnement.** Démonstration directe : on calcule les trois indicateurs avec puis sans la valeur aberrante, et on compare.
-
-**Étape 1, les formules.** Les deux séries se traitent avec les mêmes définitions :
-
-$$\bar{x} = \frac{x_1 + x_2 + \cdots + x_n}{n} \qquad e = x_{\max} - x_{\min}$$
-
-La médiane est la valeur de rang $\frac{n + 1}{2}$ si $n$ est impair, et la moyenne des deux valeurs du milieu si $n$ est pair.
-
-**Étape 2, avec les cinq valeurs.** La somme vaut 44,7 N·m :
-
-$$\frac{44{,}7}{5} = 8{,}94 \text{ N·m}$$
-
-Rangées : 7,9 ; 8,0 ; 8,1 ; 8,2 ; 12,5. L'effectif est impair, la médiane est la 3e valeur : 8,1 N·m. L'étendue vaut $12{,}5 - 7{,}9 = 4{,}6$ N·m.
-
-**Étape 3, sans 12,5.** Il reste quatre valeurs, de somme 32,2 N·m :
-
-$$\frac{32{,}2}{4} = 8{,}05 \text{ N·m}$$
-
-L'effectif est pair, la médiane est la moyenne des 2e et 3e valeurs :
-
-$$\frac{8{,}0 + 8{,}1}{2} = 8{,}05 \text{ N·m}$$
-
-L'étendue vaut $8{,}2 - 7{,}9 = 0{,}3$ N·m.
-
-**Conclusion.** La valeur aberrante fait passer la moyenne de 8,05 à 8,94 N·m et l'étendue de 0,3 à 4,6 N·m, alors que la médiane passe seulement de 8,05 à 8,1 N·m.
-
-:::
-
 ```python run
 from statistics import mean, median
 avec = [8.2, 7.9, 8.1, 12.5, 8.0]
@@ -576,7 +522,7 @@ On a mesuré 20 diamètres et regroupé les résultats :
 
 **Solution**
 
-1. **Moyenne.** Chaque valeur compte autant de fois que son effectif. En écart à 25,00, en centièmes :
+1. **Moyenne.** Chaque valeur compte autant de fois que son effectif. Pour calculer plus vite, on retire 25,00 à chaque mesure : la moyenne baisse aussi de 25,00, on le rajoutera à la fin. En centièmes :
 
    $$1 \times (-3) + 2 \times (-2) + 4 \times (-1) + 6 \times 0 + 4 \times 1 + 2 \times 2 + 1 \times 3 = 0$$
 
@@ -607,40 +553,6 @@ dedans = sum(e for d, e in zip(diam, eff) if abs(d - m) <= s)
 print(f"n = {n}, moyenne = {m:.3f} mm, écart type = {s:.4f} mm".replace(".", ","))
 print(f"entre x̄ − σ et x̄ + σ : {dedans} pièces sur {n} ({dedans / n:.0%})")
 ```
-
-::: demonstration
-
-**Données.** Vingt diamètres : 24,97 (effectif 1) ; 24,98 (2) ; 24,99 (4) ; 25,00 (6) ; 25,01 (4) ; 25,02 (2) ; 25,03 (1).
-
-**On cherche.** La moyenne, la médiane, les quartiles, puis l'écart type.
-
-**Raisonnement.** Démonstration directe : les écarts à une valeur centrale simplifient la moyenne, les effectifs cumulés donnent la médiane et les quartiles.
-
-**Étape 1, la moyenne avec les écarts.** On choisit une valeur $c$ et on pose $d_i = x_i - c$, d'effectif $n_i$. Chaque mesure vaut $c + d_i$, donc :
-
-$$\bar{x} = c + \frac{n_1 d_1 + n_2 d_2 + \cdots + n_k d_k}{n}$$
-
-**Étape 2, l'écart type avec les écarts.** Si $\bar{x} = c$, les $d_i$ sont les écarts à la moyenne :
-
-$$\sigma = \sqrt{\frac{n_1 d_1^2 + n_2 d_2^2 + \cdots + n_k d_k^2}{n}}$$
-
-**Étape 3, la moyenne en nombres.** On prend 25,00 pour valeur centrale. En centièmes, la somme pondérée des écarts vaut :
-
-$$-3 - 4 - 4 + 0 + 4 + 4 + 3 = 0$$
-
-La moyenne est donc la valeur centrale, 25,00 mm.
-
-**Étape 4, la médiane et les quartiles en nombres.** Les effectifs cumulés croissants sont 1 ; 3 ; 7 ; 13 ; 17 ; 19 ; 20. Les 10e et 11e valeurs valent 25,00 : la médiane est 25,00 mm.
-
-Le quart de 20 est 5 et la 5e valeur est 24,99 : $Q_1 = 24{,}99$ mm. Les trois quarts de 20 font 15 et la 15e valeur est 25,01 : $Q_3 = 25{,}01$ mm. L'écart interquartile vaut 0,02 mm.
-
-**Étape 5, l'écart type en nombres.** La somme pondérée des carrés des écarts vaut 42 centièmes au carré :
-
-$$\sqrt{\frac{42}{20}} \approx 1{,}45 \text{ centième}$$
-
-**Conclusion.** $\bar{x} = 25{,}00$ mm, médiane 25,00 mm, $Q_1 = 24{,}99$ mm, $Q_3 = 25{,}01$ mm, et $\sigma \approx 0{,}0145$ mm ; 14 pièces sur 20 sont entre $\bar{x} - \sigma$ et $\bar{x} + \sigma$.
-
-:::
 
 ```python run
 import math
@@ -681,42 +593,11 @@ print(f"médiane {mediane:.2f} ; Q1 {q1:.2f} ; Q3 {q3:.2f} ; écart interquartil
 **Solution**
 
 1. **Moyenne.** Il y a $0 \times 5 + 1 \times 7 + 2 \times 4 + 3 \times 3 + 4 \times 1 = 28$ défauts en 20 jours : $28 / 20 = 1{,}4$ défaut par jour.
-2. **Effectifs cumulés.** 5 ; 12 ; 16 ; 19 ; 20. La médiane est la moyenne des valeurs de rangs 10 et 11, toutes deux égales à 1 : médiane 1. Le rang de $Q_1$ est $20 / 4 = 5$, donc $Q_1 = 0$ ; celui de $Q_3$ est 15, donc $Q_3 = 2$.
+2. **Effectifs cumulés.** 5 ; 12 ; 16 ; 19 ; 20.
+   - **Médiane.** C'est la moyenne des valeurs de rangs 10 et 11, toutes deux égales à 1 : médiane 1.
+   - **Premier quartile.** Son rang est $20 / 4 = 5$. Les rangs 1 à 5 valent 0 : $Q_1 = 0$.
+   - **Troisième quartile.** Son rang est 15. Les rangs 13 à 16 valent 2 : $Q_3 = 2$.
 3. **Objectif.** Il y a eu au plus un défaut pendant 12 jours sur 20, soit 60 %. C'est moins que 75 % : l'objectif n'est pas atteint.
-
-::: demonstration
-
-**Données.** Série de 20 jours : 0 défaut (5 jours), 1 (7 jours), 2 (4 jours), 3 (3 jours), 4 (1 jour).
-
-**On cherche.** La moyenne, la médiane, $Q_1$, $Q_3$, puis la part des jours avec au plus un défaut.
-
-**Raisonnement.** Démonstration directe : moyenne pondérée par les effectifs, puis lecture des rangs dans les effectifs cumulés.
-
-**Étape 1, les formules.** Chaque valeur $v_i$ compte autant de fois que son effectif $n_i$ :
-
-$$\bar{x} = \frac{n_1 v_1 + n_2 v_2 + \cdots + n_k v_k}{n}$$
-
-La part des jours qui ont au plus $v$ défauts est l'effectif cumulé $N_v$ divisé par l'effectif total :
-
-$$f = \frac{N_v}{n}$$
-
-**Étape 2, la moyenne en nombres.** On remplace les valeurs et les effectifs :
-
-$$\frac{0 \times 5 + 1 \times 7 + 2 \times 4 + 3 \times 3 + 4 \times 1}{20} = \frac{28}{20} = 1{,}4$$
-
-**Étape 3, les effectifs cumulés.** On additionne les effectifs de gauche à droite : 5, puis $5 + 7 = 12$, puis 16, 19 et 20.
-
-**Étape 4, la médiane.** L'effectif 20 est pair : la médiane est la moyenne des valeurs de rangs 10 et 11. Les rangs 6 à 12 valent 1, donc la médiane vaut 1.
-
-**Étape 5, les quartiles.** Le quart de 20 est 5 : $Q_1$ est la valeur de rang 5, qui vaut 0 (rangs 1 à 5). Les trois quarts de 20 font 15 : $Q_3$ est la valeur de rang 15, qui vaut 2 (rangs 13 à 16).
-
-**Étape 6, l'objectif.** Les jours à 0 ou 1 défaut sont au nombre de 12, l'effectif cumulé sous la valeur 1 :
-
-$$\frac{12}{20} = 0{,}6 = 60\ \%$$
-
-**Conclusion.** Moyenne 1,4 défaut par jour, médiane 1, $Q_1 = 0$, $Q_3 = 2$ ; 60 % des jours ont au plus un défaut, moins que les 75 % visés.
-
-:::
 
 ```python run
 DEFECTS = [0, 1, 2, 3, 4]
@@ -885,40 +766,6 @@ for nom, x in machines.items():
     print(f"{nom} : moyenne {m:.3f}, σ {s:.4f}, ±3σ de {bas:.3f} à {haut:.3f} -> {'dans' if ok else 'hors'} tolérance".replace(".", ","))
 ```
 
-::: demonstration
-
-**Données.** A : 40,02 ; 39,97 ; 40,01 ; 39,99 ; 40,01 mm. B : 40,09 ; 39,92 ; 40,05 ; 39,98 ; 40,06 mm. Tolérance : de 39,90 à 40,10 mm.
-
-**On cherche.** Les indicateurs de chaque machine et la machine à choisir.
-
-**Raisonnement.** Démonstration directe : on calcule les mêmes indicateurs pour les deux machines, puis on compare leur dispersion à la tolérance.
-
-**Étape 1, les formules.** Pour chaque machine, la moyenne et l'étendue sont :
-
-$$\bar{x} = \frac{x_1 + x_2 + \cdots + x_n}{n} \qquad e = x_{\max} - x_{\min}$$
-
-L'écart type (seconde) mesure la dispersion avec toutes les valeurs :
-
-$$\sigma = \sqrt{\frac{(x_1 - \bar{x})^2 + \cdots + (x_n - \bar{x})^2}{n}}$$
-
-Presque toutes les pièces sont entre $\bar{x} - 3\sigma$ et $\bar{x} + 3\sigma$. On compare cette zone à la tolérance.
-
-**Étape 2, les moyennes en nombres.** Les sommes valent 200,00 mm pour A et 200,10 mm pour B :
-
-$$\frac{200{,}00}{5} = 40{,}00 \text{ mm} \qquad \frac{200{,}10}{5} = 40{,}02 \text{ mm}$$
-
-**Étape 3, les rangs en nombres.** Le quart de 5 vaut 1,25, arrondi à l'entier supérieur : rang 2 pour $Q_1$. Les trois quarts de 5 valent 3,75 : rang 4 pour $Q_3$. La médiane est au rang 3.
-
-Pour A : $Q_1 = 39{,}99$, médiane 40,01, $Q_3 = 40{,}01$. Pour B : $Q_1 = 39{,}98$, médiane 40,05, $Q_3 = 40{,}06$.
-
-**Étape 4, la dispersion en nombres.** Étendues : $40{,}02 - 39{,}97 = 0{,}05$ mm pour A et $40{,}09 - 39{,}92 = 0{,}17$ mm pour B. Écarts interquartiles : 0,02 mm pour A et 0,08 mm pour B.
-
-**Étape 5, les écarts types en nombres (seconde).** On trouve environ 0,018 mm pour A et $\sqrt{0{,}0038} \approx 0{,}062$ mm pour B. Les zones sont $40{,}00 \pm 0{,}054$ et $40{,}02 \pm 0{,}185$ mm ; seule celle de A est entre 39,90 et 40,10.
-
-**Conclusion.** Les deux machines ont presque la même moyenne, mais B est trois à quatre fois plus dispersée : on usine la cote serrée sur la machine A.
-
-:::
-
 ```python run
 import math
 from statistics import mean, pstdev
@@ -1056,6 +903,26 @@ print(f"la plus grosse pièce atteint {fr(UPPER)} mm à t = {fr(limit, 1)} h")
 **Décision : on recentre l'outil toutes les 4 heures, à chaque prélèvement de 4 h, pour ramener la moyenne à 19,98 mm ; les pièces ne dépassent jamais 20,04 mm.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. On mesure 4 · 9 · 5 · 30 · 7. Une élève annonce : « la médiane est 5 ». Quelle est son erreur ? Quelle est la bonne réponse ?
+2. Dans cette série, on remplace 30 par 60. Parmi la moyenne, la médiane et l'étendue, lesquelles changent ? Répondez d'abord sans calculer.
+3. Un groupe de 10 élèves a 12 de moyenne, un groupe de 20 élèves a 15 de moyenne. Quelle est la moyenne des 30 élèves ?
+4. Huit temps d'attente au poste A, en minutes : 3 · 5 · 6 · 8 · 9 · 11 · 12 · 15. Au poste B, la médiane est la même, avec un premier quartile de 8 et un troisième quartile de 9. Trouvez $Q_1$ et $Q_3$ au poste A. Quel poste est le plus régulier ?
+5. Question d'un autre cours : 15 % des 40 pièces d'un lot sont à refaire. Combien de pièces cela fait-il ?
+
+**Solution**
+
+1. **Médiane 7.** Elle a pris la valeur du milieu sans ranger la liste. Rangées, les valeurs sont 4 · 5 · **7** · 9 · 30. À revoir : « La médiane ».
+2. **La moyenne et l'étendue changent, pas la médiane.** La moyenne passe de 11 (55 divisé par 5) à 17 (85 divisé par 5), l'étendue de 26 à 56. La valeur du milieu reste 7. À revoir : « La médiane, la valeur du milieu ».
+3. **Moyenne 14.** On compte chaque groupe autant de fois que son effectif : 10 fois 12 plus 20 fois 15 font 420, et 420 divisé par 30 donne 14. La réponse 13,5 oublie les effectifs. À revoir : le piège n°4.
+4. **Quartiles 5 et 11 minutes ; le poste B est le plus régulier.** Le quart de 8 est 2 et les trois quarts font 6 : on lit les 2e et 6e valeurs. L'écart interquartile vaut 6 minutes au poste A et 1 minute au poste B. À revoir : « L'étendue, les quartiles et la boîte à moustaches ».
+5. **6 pièces.** 15 % de 40, c'est 0,15 fois 40, soit 6. À revoir : [proportionnalité](../fil-1-linearite/proportionnalite-fonctions.md).
+
+## L'essentiel
 
 - Le centre d'une série :
   - $\boldsymbol{\bar{x} = \dfrac{x_1 + \cdots + x_n}{n}}$
