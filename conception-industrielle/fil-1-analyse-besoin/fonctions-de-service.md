@@ -350,7 +350,7 @@ Un stagiaire propose cinq fonctions pour le moyen de palettisation.
 2. Le groupe veut trier les treize fonctions de la règle 2. Combien de comparaisons faut-il ?
 3. Chaque comparaison demande 2 minutes de discussion. Quelle durée faut-il prévoir ?
 
-**Solution.**
+**Solution**
 
 - **a.** Elle contient une solution, la pince à ventouses. Écriture correcte : FP1, « Constituer des palettes EUR à partir des cartons de la ligne 3 ».
 - **b.** Elle contient une négation et décrit une performance, pas une action. On ne la réécrit pas en fonction : la disponibilité deviendra un critère de FP1 au cours suivant.
@@ -424,7 +424,7 @@ Les comparaisons donnent les résultats suivants. FP1 l'emporte sur FC1 (note 2)
 2. Calculez le total et le poids de chaque fonction, arrondi au dixième.
 3. Vérifiez la somme des poids.
 
-**Solution.**
+**Solution**
 
 Avec $n = 4$, il faut $\dfrac{4 \times 3}{2} = 6$ comparaisons : l'énoncé en donne bien 6.
 
@@ -556,7 +556,7 @@ Le groupe de travail d'AeroRive élargit le tri croisé à six fonctions : FP1, 
 3. Tracez l'histogramme des poids.
 4. Quelles fonctions méritent le plus d'attention dans le cahier des charges ? Justifiez.
 
-**Solution.**
+**Solution**
 
 Avec $n = 6$, il faut $\dfrac{6 \times 5}{2} = 15$ comparaisons : le tableau en contient bien 15.
 

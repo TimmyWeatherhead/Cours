@@ -10,6 +10,8 @@ resume: Dans un liquide au repos, la pression grandit avec la profondeur, p = p0
 
 > **Fil rouge 7 (fluides et hydraulique)** · **Vient de** : [pression d'un gaz et force d'un vérin](../fil-4-matiere-contrainte/pression-fluides.md) (2nde) · outil maths : [proportionnalité](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) · **Sert à** : [débit et continuité](debit-continuite.md) (Tle), puis la [puissance hydraulique et les vérins](puissance-hydraulique-verins.md) (BUT), et les [forces de pression sur les parois](../fil-8-mecanique-fluides/forces-pression-parois.md) (BUT)
 
+> **Programme officiel** · Programme de spécialité physique-chimie de première générale (BO spécial n° 1 du 22 janvier 2019) · « Mouvement et interactions », partie « Description d'un fluide au repos » : pression, forces pressantes F = P × S, loi fondamentale de la statique des fluides
+
 # Ce que la notion représente
 
 **Place dans les programmes.** Dans la voie générale, le programme de physique-chimie de Première (partie « Description d'un fluide au repos ») étudie la masse volumique, la pression, les forces pressantes, $F = P \times S$ pour une surface plane, et la loi fondamentale de la statique des fluides, $P_2 - P_1 = \rho \, g \, (z_1 - z_2)$ pour un fluide incompressible au repos ; le programme note $P$ la pression et $z$ l'altitude, ce cours note $p$ la pression et $h$ la profondeur. Le principe de Pascal n'est pas nommé dans les programmes de physique-chimie du lycée : ce cours le présente comme une conséquence de cette loi. La poussée d'Archimède est au programme de Terminale de la voie générale, qui en explique l'origine qualitativement : ce cours en emploie la formule en avance.

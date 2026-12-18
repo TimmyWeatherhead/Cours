@@ -802,7 +802,7 @@ La navette d'un magasin automatique va vers un emplacement, le dépasse, puis re
 
 **Raisonnement.** Démonstration directe : le signe de $v$, une primitive, puis la relation de Chasles là où $v$ change de signe.
 
-**Étape 1.** $v(t) = 0 \iff t = 3$ ; $v$ est positive sur $[0 \,; 3]$ et négative sur $[3 \,; 5]$.
+**Étape 1.** $v(t) = 0$ équivaut à $t = 3$ ; $v$ est positive sur $[0 \,; 3]$ et négative sur $[3 \,; 5]$.
 
 **Étape 2.** $X(t) = 30t - 5t^2$ est une primitive de $v$, donc :
 

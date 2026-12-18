@@ -4,7 +4,7 @@ titre: AMDEC du moyen neuf, chantier et réception
 niveau: avance
 classe: BAC+3
 filiere: [BUT, ingénieur]
-tags: [amdec, moyen-industriel, machine-neuve, chantier, reception, reglement-machines]
+tags: [but-gmp, amdec, moyen-industriel, machine-neuve, chantier, reception, reglement-machines]
 ordre: 1
 resume: Le contexte d'intégration AeroRive reçoit l'offre retenue, la configuration de référence et les besoins du procédé, puis suit la préparation du site, le chantier, les essais, les réserves, le transfert et la clôture. Il distingue la réception contractuelle de la conformité réglementaire applicable aux moyens neufs à partir du 20 janvier 2027.
 ---

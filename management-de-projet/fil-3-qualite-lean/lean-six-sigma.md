@@ -609,7 +609,7 @@ Un atelier de câblage réalise 5 000 connexions par semaine, chacune avec une s
 3. Un chantier Kaizen de standardisation ramène les défauts à 8 par semaine. Calculer le nouveau DPMO et le nouveau niveau sigma.
 4. Calculer le gain hebdomadaire et le facteur de réduction des défauts.
 
-**Solution.**
+**Solution**
 
 1. $\text{DPU} = 75 / 5\,000 = 0{,}015$ et $\text{DPMO} = 0{,}015 \times 1\,000\,000 = 15\,000$.
 
@@ -715,7 +715,7 @@ Une rectification produit un arbre à la cote 25,000 ± 0,020 mm : LSI = 24,980 
 3. Calculer la part de pièces hors tolérance attendue ($z$ à chaque limite), puis les DPMO.
 4. Le client exige $\text{Cpk} \geq 1{,}33$ : le recentrage seul suffit-il ?
 
-**Solution.**
+**Solution**
 
 1. $\text{Cp} = 0{,}040 / 0{,}036 \approx 1{,}11$.
 
@@ -833,7 +833,7 @@ Le directeur industriel ne peut financer qu'une option ce trimestre.
 3. Calculer le délai de remboursement de chaque option avec le coût de non-qualité de 1 228 € par semaine.
 4. Décider : quelle option recommander, et que dire de l'autre ?
 
-**Solution.**
+**Solution**
 
 1. Option A : $\text{Cp} = 0{,}060 / 0{,}042 \approx 1{,}43$ ; distances 0,028 et 0,032 mm ; $\text{Cpk} = 0{,}028 / 0{,}021 \approx 1{,}33$ : la cible est atteinte.
 

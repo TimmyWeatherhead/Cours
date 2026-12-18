@@ -10,6 +10,8 @@ resume: Quand la variation de vitesse est la même à chaque seconde, le mouveme
 
 > **Fil rouge 2 (mouvement)** · **Vient de** : [vitesse instantanée et vecteur vitesse](mouvement-vitesse-instantanee.md) (2nde) · outil maths : [la dérivée, vitesse d'une fonction](../../mathematiques/fil-1-linearite/derivation-vitesse.md) (même classe) · **Sert à** : [mouvement dans le champ de pesanteur et sur un plan incliné](mouvement-parabolique-plan-incline.md) (Tle), [cinématique du point et du solide](cinematique-point-solide.md) (BUT)
 
+> **Programme officiel** · Programme de spécialité physique-chimie de première générale (BO spécial n° 1 du 22 janvier 2019) · « Mouvement et interactions », partie « Mouvement d'un système » : vecteur variation de vitesse et somme des forces ; l'accélération est étudiée en terminale générale, ce cours l'emploie en avance
+
 # Ce que la notion représente
 
 **Place dans les programmes.** En Première STI2D, l'accélération est au programme de physique-chimie : elle y est définie comme la dérivée de la vitesse par rapport au temps. Dans la voie générale, le programme de physique-chimie de Première s'en tient au vecteur variation de vitesse et à la forme approchée de la deuxième loi de Newton : ce cours y emploie en avance l'accélération et le mouvement rectiligne uniformément accéléré, que la Terminale étudie.
@@ -798,7 +800,11 @@ $$T = 2\,\frac{v}{a} + \frac{d}{v} - \frac{v}{a} = \frac{d}{v} + \frac{v}{a}$$
 
 **Étape 4, les contraintes.** Pour la durée, on écrit :
 
-$$\frac{0{,}4}{0{,}8} + \frac{0{,}8}{a} \leq 0{,}75 \iff \frac{0{,}8}{a} \leq 0{,}25 \iff a \geq 3{,}2 \text{ m/s}^2$$
+$$\frac{0{,}4}{0{,}8} + \frac{0{,}8}{a} \leq 0{,}75$$
+
+ce qui équivaut à :
+
+$$\frac{0{,}8}{a} \leq 0{,}25 \quad \text{soit} \quad a \geq 3{,}2 \text{ m/s}^2$$
 
 Pour la force, la deuxième loi donne $m\,a \leq 240$, donc $a \leq 4$ m/s². Sur cette plage, $v^2 / a \leq 0{,}2$ m, moins que 0,4 m : le palier existe bien.
 

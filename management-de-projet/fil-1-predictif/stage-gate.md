@@ -241,7 +241,7 @@ Sur un an, le portefeuille d'un équipementier compte 80 idées présentées à 
 2. Quelle porte filtre le plus ?
 3. Calculer la part des idées de départ qui arrivent au lancement.
 
-**Solution.**
+**Solution**
 
 1. **Taux.** $S_1 = 28/80 = 0{,}35$ ; $S_2 = 14/28 = 0{,}50$ ; $S_3 = 9/14 \approx 0{,}64$ ; $S_4 = 6/9 \approx 0{,}67$.
 
@@ -301,7 +301,7 @@ Un portefeuille suit le plan de coûts du dessin 3 : stages de 20, 40, 180, 450 
 2. Le projet est finalement arrêté à G4. Combien aurait coûté son arrêt à G1, et quelle économie a-t-on manquée ?
 3. Où l'effort de rigueur doit-il porter en priorité ?
 
-**Solution.**
+**Solution**
 
 1. Chaque part est le cumul divisé par le budget total : 2 % à G1, 6 % à G2, 24 % à G3, 69 % à G4 et 100 % à G5.
 
@@ -364,7 +364,7 @@ La porte G2 s'appuie sur cinq critères pondérés : adéquation au marché (30 
 2. Le projet passe-t-il ?
 3. L'équipe peut améliorer un seul critère d'un point avant la revue. Lesquels suffisent, et lequel choisir ?
 
-**Solution.**
+**Solution**
 
 1. On multiplie chaque note par son poids, puis on additionne : le score vaut 3,30.
 
@@ -433,7 +433,7 @@ Le portefeuille du dessin 1 fait entrer 60 idées au stage 1, 24 projets au stag
 2. Calculer le coût du portefeuille par produit lancé, et le comparer au coût d'un seul projet mené à son terme.
 3. Le comité rend G3 plus sévère : 4 projets seulement entrent au stage 4, et les 3 lancements sont conservés. Quel est le nouveau coût par produit lancé ?
 
-**Solution.**
+**Solution**
 
 1. **Dépense par stage.** $60 \times 20 = 1\,200$ ; $24 \times 40 = 960$ ; $12 \times 180 = 2\,160$ ; $6 \times 450 = 2\,700$ ; $3 \times 310 = 930$ k€. Total : 7 950 k€.
 
@@ -505,7 +505,7 @@ La valeur espérée d'une option est la somme de ses gains et pertes, chacun pon
 2. Un membre du comité veut retrancher les 267 k€ déjà dépensés. Cela change-t-il la décision ?
 3. À partir de quelle probabilité $p$ le go cesse-t-il d'être intéressant ?
 
-**Solution.**
+**Solution**
 
 1. **Valeur du go.** $E = -450 + 0{,}6 \times (2\,000 - 310) = -450 + 1\,014 = 564$ k€. Le kill vaut 0 : on dit go.
 
@@ -588,7 +588,7 @@ print(f"seuil de probabilité : {threshold:.2f}".replace(".", ","))
 
 ![Dessin 5 : trois cartes de projets A, B et C devant la porte G2 avec coûts 180, 180 et 240 k€, valeurs 950, 400 et 1 400 k€, scores 4,1, 3,2 et 4,6, sous un budget de 500 k€](img/stage-gate-portefeuille.svg)
 
-**Solution.**
+**Solution**
 
 1. Les ratios valent $R_A \approx 5{,}28$, $R_B \approx 2{,}22$ et $R_C \approx 5{,}83$.
 
@@ -673,7 +673,7 @@ Plutôt que de trancher tout de suite, le comité peut prononcer **recycle** et 
 
 **Rappel.** [PMBOK](pmbok.md) : la valeur monétaire espérée (EMV) d'une option est la somme de ses issues pondérées par leurs probabilités ; on compare les options sur cette valeur.
 
-**Solution.**
+**Solution**
 
 1. **Sans test.** $E_0 = 0{,}5 \times 2\,000 - 760 = 240$ k€ : un go immédiat vaut mieux qu'un kill.
 

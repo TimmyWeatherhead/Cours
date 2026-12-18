@@ -10,6 +10,8 @@ resume: L'énergie cinétique Ec = ½ m v² varie de la somme des travaux des fo
 
 > **Fil rouge 3 (énergie & puissance)** · **Vient de** : [travail d'une force et énergie potentielle](travail-energie.md) (1ère), [mouvement rectiligne uniformément accéléré et chute libre](../fil-2-mouvement/mrua-chute-libre.md) (fil 2) · outil maths : [racine carrée et second degré](../../mathematiques/fil-1-linearite/fonctions-reference-second-degre.md) · **Sert à** : [puissance et rendement](puissance-rendement.md) (Tle), [dynamique du solide](../fil-2-mouvement/dynamique-solide.md) (BUT)
 
+> **Programme officiel** · Programme de spécialité physique-chimie de première générale (BO spécial n° 1 du 22 janvier 2019) · « L'énergie : conversions et transferts », partie « Aspects énergétiques des phénomènes mécaniques » : énergie cinétique, énergie potentielle de pesanteur, énergie mécanique, théorème de l'énergie cinétique
+
 # Ce que la notion représente
 
 ## L'énergie cinétique, l'énergie du mouvement

@@ -10,6 +10,8 @@ resume: Le bilan de puissance part du besoin de l'outil et remonte la chaîne en
 
 > **Fil rouge 3 (énergie & puissance)** · **Vient de** : [puissance et rendement](puissance-rendement.md) (Tle), [poulies, palans et courroies](poulies-palans-courroies.md) (BUT), [dynamique du solide](../fil-2-mouvement/dynamique-solide.md) (BUT) · outil maths : [intégrales](../../mathematiques/fil-1-linearite/integrales.md) · **Sert à** : choix des motorisations, audit énergétique d'un atelier, coût de revient d'une pièce
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R4.05 « Ingénierie de construction mécanique » : transmission de puissance, calculs de puissance et rendements
+
 # Ce que la notion représente
 
 ## Un bilan qui se lit dans les deux sens

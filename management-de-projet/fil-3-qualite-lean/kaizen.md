@@ -410,7 +410,7 @@ Une ligne de montage de bouchons dispose de 440 minutes par jour ; la demande cl
 2. Comparer au temps de cycle de chaque station.
 3. Chiffrer le déficit journalier et proposer le pas de kaizen prioritaire.
 
-**Solution.**
+**Solution**
 
 1. $\text{Takt} = \dfrac{440 \times 60}{800} = \dfrac{26\,400}{800} = 33$ s par pièce.
 
@@ -482,7 +482,7 @@ Un changement de série sur presse dure 38 minutes : débridage 8, recherche de 
 2. Calculer le nouveau temps d'arrêt, sans investir.
 3. Calculer les pièces récupérées si la presse produit 1 pièce par minute et change de série 2 fois par jour.
 
-**Solution.**
+**Solution**
 
 1. Internes, car elles exigent la presse arrêtée : débridage 8, montage 12, réglage 7 et essais 5 min, soit 32 min. Externe : la recherche de l'outillage, 6 min, faisable pendant la série en cours.
 
@@ -554,7 +554,7 @@ L'équipe dispose de 5 JH de méthodes sur le mois. Dans quel ordre lancer les p
 2. Rapporter chaque coût aux jours-homme de résolution.
 3. Décider l'ordre et justifier ce qu'on ne fait pas ce mois-ci.
 
-**Solution.**
+**Solution**
 
 1. A : 160 min par mois, soit 120 € ; B : 32 min par mois, soit 24 € ; C : 400 pièces rebutées par mois, soit 1 200 €.
 

@@ -502,7 +502,7 @@ La GMAO contient quatre couples de classes :
 1. Pour chaque couple, choisissez la relation : héritage, composition, ou protocole satisfait.
 2. Vérifiez en Python les deux relations d'héritage avec `issubclass`.
 
-**Solution.**
+**Solution**
 
 `BudgetExceededError` **est une** `DomainError`, et `CorrectiveIntervention` **est une** `Intervention` : héritage. `WorkOrder` **a des** interventions : composition.
 
@@ -581,7 +581,7 @@ Un collègue propose `class WorkOrder(list)`, avec une méthode `add_interventio
 2. Démontrez que cette conception ne peut pas garantir l'invariant $T \leq B$.
 3. Réécrivez le bon par composition et vérifiez que les 180 min sont refusées.
 
-**Solution.**
+**Solution**
 
 La classe hérite de `list`, donc de `append`, qui ne vérifie rien. `order.append(180)` porte le total à 540 min, au-delà des 480 min. L'invariant est donc violable, quelle que soit la qualité d'`add_intervention`.
 
@@ -662,7 +662,7 @@ Le service `RecordIntervention` reçoit un `WorkOrderRepository` par son constru
 2. Écrivez trois tests : total de 360 min après trois ajouts ; refus de 180 min sans enregistrement ; trois enregistrements en tout.
 3. Démontrez que le service fonctionne avec **n'importe quel** objet qui satisfait le protocole.
 
-**Solution.**
+**Solution**
 
 Le faux dépôt garde les bons dans un dictionnaire et augmente un compteur à chaque `save`. Après 90, 150 et 120 min, le total vaut 360 min et le compteur 3.
 

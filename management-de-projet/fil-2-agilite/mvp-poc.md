@@ -320,7 +320,7 @@ Une équipe envisage une PoC sur un moteur de classement automatique des demande
 3. Quelle part ce coût représente-t-il de la construction directe ($90 \times 640$ €) ?
 4. La probabilité que l'approche échoue vaut 0,25. On suppose que la PoC détecte toujours l'échec, et qu'une construction ratée est entièrement perdue. La PoC est-elle rentable en espérance ?
 
-**Solution.**
+**Solution**
 
 1. La charge s'additionne quel que soit le profil : $10 + 8 = 18$ JH.
 
@@ -409,7 +409,7 @@ Un portail interne de gestion des absences part en pilote avec 40 utilisateurs. 
 3. Quel est le nombre moyen d'actifs sur les 4 semaines, et le taux moyen ?
 4. Le seuil est-il atteint durablement ? Que décidez-vous ?
 
-**Solution.**
+**Solution**
 
 1. Le seuil en effectif vaut $0{,}70 \times 40 = 28$ utilisateurs actifs par semaine.
 
@@ -492,7 +492,7 @@ Le socle MVP contient un module d'aide à la décision dont la faisabilité est 
 3. Quels sont les pires cas de chaque option ?
 4. Quelle option retenir, et pourquoi ?
 
-**Solution.**
+**Solution**
 
 1. On pondère le surcoût par sa probabilité : $60 + 0{,}5 \times 25 = 72{,}5$ JH.
 

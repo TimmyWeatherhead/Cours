@@ -10,6 +10,8 @@ resume: Une cote se définit à 20 °C. Mesurée plus chaud, une pièce en acier
 
 > **Fil rouge 6 (thermique)** · **Vient de** : [dilatation thermique](dilatation-thermique.md) (Tle) et [chaleur et transferts](chaleur-transferts.md) (BUT) · outil maths : [budget d'incertitude](../../mathematiques/fil-7-dimensionnel/incertitude-gum-budget.md) · **Sert à** : la [décision de conformité](../../mathematiques/fil-7-dimensionnel/decision-conformite-capabilite-mesure.md) du fil 7 de mathématiques
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R2.08 « Métrologie » (incertitude de mesure, conformité), vue en 1re année, et R3.07 « Métrologie » (protocole de mesure)
+
 # Ce que la notion représente
 
 **Place dans les programmes.** Les programmes de physique-chimie de la voie générale (2019) traitent l'incertitude-type dès la Seconde, par une approche statistique (évaluation de type A) ; la Première ajoute l'évaluation par une autre approche que statistique (type B), et la Terminale les incertitudes-types composées, à l'aide d'une formule fournie. La Terminale étudie aussi les transferts thermiques, la capacité thermique et la loi phénoménologique de Newton, qui servent à l'exercice 3. Ces programmes ne traitent ni la dilatation thermique, ni la loi rectangulaire $u = a / \sqrt{3}$, ni l'incertitude élargie, ni la décision de conformité : ce cours de 2e année de BUT GMP les présente ; la dilatation est vue en avance dans le cours [dilatation thermique](dilatation-thermique.md) de ce site, rangé en Terminale.

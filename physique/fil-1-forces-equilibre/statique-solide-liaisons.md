@@ -10,6 +10,8 @@ resume: On isole un solide, on modélise chaque liaison par ses inconnues statiq
 
 > **Fil rouge 1 (forces & équilibre)** · **Vient de** : [frottement et adhérence](frottement-adherence.md) (Tle), [lois de Newton et équilibre](lois-newton-equilibre.md) (1ère) · outil maths : [torseurs et statique](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md) (produit vectoriel, transport des moments), [algèbre linéaire](../../mathematiques/fil-2-geometrie-vecteurs/algebre-lineaire.md) (systèmes d'équations) · **Sert à** : RDM, dimensionnement des montages d'usinage, dynamique du solide
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R1.01 « Mécanique » : force et moment, modélisation des liaisons, torseurs, principe fondamental de la statique
+
 # Ce que la notion représente
 
 ## Du point matériel au solide
@@ -866,9 +868,19 @@ $$Y_B = 200 + 1\,500\,x \qquad Y_A = 3\,400 - Y_B = 3\,200 - 1\,500\,x$$
 
 **Étape 3, les inéquations.** $Y_B$ croît avec $x$ et $Y_A$ décroît :
 
-$$200 + 1\,500\,x \leq 3\,000 \iff x \leq \frac{2\,800}{1\,500} \approx 1{,}87 \text{ m}$$
+$$200 + 1\,500\,x \leq 3\,000$$
 
-$$3\,200 - 1\,500\,x \leq 3\,000 \iff x \geq \frac{200}{1\,500} \approx 0{,}13 \text{ m}$$
+ce qui équivaut à :
+
+$$x \leq \frac{2\,800}{1\,500} \approx 1{,}87 \text{ m}$$
+
+Pour l'autre support :
+
+$$3\,200 - 1\,500\,x \leq 3\,000$$
+
+ce qui équivaut à :
+
+$$x \geq \frac{200}{1\,500} \approx 0{,}13 \text{ m}$$
 
 **Étape 4, les butées.** On les place à l'intérieur de la plage : en $x = 0{,}15$ m, $Y_A = 3\,200 - 225 = 2\,975$ N ; en $x = 1{,}85$ m, $Y_B = 200 + 2\,775 = 2\,975$ N.
 

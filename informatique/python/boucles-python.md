@@ -3,7 +3,7 @@ id: Timmy-INF-PYT-BPYT-001
 titre: Les boucles en Python
 niveau: debutant
 classe: BAC+1
-tags: [python, algorithmique, boucles, for, while, range, BUT GMP]
+tags: [but-gmp, python, algorithmique, boucles, for, while, range, BUT GMP]
 ordre: 0
 resume: Répéter des instructions en Python avec la boucle bornée for (et range) et la boucle non bornée while, puis cumuler une somme dans une boucle, sur des exemples d'atelier.
 ---

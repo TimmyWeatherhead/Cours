@@ -342,7 +342,7 @@ Reprenez le moyen de vissage des carters du cours précédent. En production nor
 2. On ajoute un 9e élément, le poste de contrôle voisin. Combien de paires de plus ?
 3. Montrez qu'en général, ajouter un élément à une liste de $n$ ajoute $n$ paires.
 
-**Solution.**
+**Solution**
 
 Avec 8 éléments, $N_p = \dfrac{8 \times 7}{2} = 28$ paires. Avec 9, $N_p = \dfrac{9 \times 8}{2} = 36$ paires, soit 8 de plus : le nouvel élément forme une paire avec chacun des 8 anciens.
 
@@ -415,7 +415,7 @@ Dans deux ans, la ligne 3 passera du carton de 12 kg au carton de 8 kg, avec des
 2. Combien de paires l'élève a-t-il examinées en trop ?
 3. Le changement de format dure 10 min, à la cadence actuelle de 30 palettes par heure. Combien de palettes et de cartons ne sont pas produits ?
 
-**Solution.**
+**Solution**
 
 Les deux formats sont la même matière, les cartons, dans deux états. Le produit ne les voit jamais ensemble pendant la production. On fusionne : $n = 5$ éléments.
 
@@ -508,7 +508,7 @@ Le bureau des méthodes prépare la pieuvre de la situation production normale d
 2. Tracez la pieuvre : trouvez les fonctions principales et les fonctions contraintes.
 3. Contrôlez l'exhaustivité et le décompte, puis décidez si la pieuvre est prête pour le cours suivant.
 
-**Solution.**
+**Solution**
 
 On écarte deux candidats. Le technicien de maintenance n'intervient pas en production : il appartient à la situation maintenance. Le service des achats ne touche jamais le produit. Il reste $n = 11$ éléments, donc 55 paires au lieu de 78 : le tri en évite 23.
 

@@ -429,7 +429,7 @@ Le premier projet de CdCF du moyen de palettisation contient 10 critères. Le re
 2. Calculez le taux de couverture $\tau$ de ce projet.
 3. Après correction, combien d'essais se feront en usine et combien sur site ?
 
-**Solution.**
+**Solution**
 
 Les critères 5 et 7 sont invérifiables. On les réécrit : « au plus 2 arrêts par poste de 7 h, F1 » et « nettoyage complet en 20 min au plus, par un opérateur, sans outil, F2 ». Le critère 9 est mesurable mais n'a pas d'essai : on ajoute « site : observation d'un poste complet ».
 
@@ -503,7 +503,7 @@ Chez AeroRive, un premier dépouillement simplifié compare deux architectures p
 2. Calculez la valeur de chaque offre. Laquelle retenir ?
 3. Jusqu'à quel coût global l'offre Y devrait-elle descendre pour égaler la valeur de X ?
 
-**Solution.**
+**Solution**
 
 Les satisfactions valent $S_X = 2{,}88 / 4 = 0{,}72$ et $S_Y = 3{,}20 / 4 = 0{,}80$. Les coûts globaux valent $C_X = 120 + 5 \times 12 = 180$ k€ $= 0{,}180$ M€ et $C_Y = 165 + 5 \times 15 = 240$ k€ $= 0{,}240$ M€.
 
@@ -607,7 +607,7 @@ AeroRive a envoyé son CdCF à trois fournisseurs. L'amortissement se fait sur 7
 3. Calculez leur valeur $V = S / C$, avec $C$ en millions d'euros, et argumentez le choix.
 4. De combien l'offre perdante devrait-elle baisser son coût global pour égaler l'autre ?
 
-**Solution.**
+**Solution**
 
 L'offre C plafonne à 18 palettes/h, sous le niveau F0 de 24 : elle est éliminée sans être notée. Les offres A et B passent, avec la note 4 sur C1.
 

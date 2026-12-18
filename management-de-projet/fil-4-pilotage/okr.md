@@ -396,7 +396,7 @@ Au T3, le pointage donne : KR2.1 (marge brute, 24 % → 28 %) réalisé à 26,8 
 2. Calculez le score de O2 au T3.
 3. Comparez-le à la cible linéaire du trimestre : vert, orange ou rouge ?
 
-**Solution.**
+**Solution**
 
 1. Le KR2.1 a parcouru $26{,}8 - 24 = 2{,}8$ points sur les 4 attendus :
 
@@ -469,7 +469,7 @@ Le PMO d'une division sœur relève les taux de réussite moyens des OKR sur six
 2. La baisse à 0,89 au T4 éteint-elle l'alerte pour de bon ?
 3. Que recommande le PMO au prochain cadrage ?
 
-**Solution.**
+**Solution**
 
 1. T1 est à 0,87 (sous le seuil), T2 à 0,91 (premier trimestre au-dessus), T3 à 0,93 (deuxième consécutif) : **l'alerte se déclenche au T3**.
 
@@ -534,7 +534,7 @@ Le vivier du portefeuille peut aussi recevoir la capacité.
 
 ![Exercice 3 : la décision du comité — situation fin T2 (O3 à 0,35, E à 480 j-h et 0 KR) et trois options : continuer (O3 prévu 0,71), geler et réallouer vers C et G (O3 prévu 0,88, choix retenu), arrêter vers le vivier (O3 prévu 0,71, l'équipe se disperse)](img/okr-pivot-decision.svg)
 
-**Solution.**
+**Solution**
 
 1. L'indice additionne, pour chaque KR vedette porté, la part du besoin couverte :
 

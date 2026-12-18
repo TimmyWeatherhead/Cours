@@ -359,7 +359,7 @@ Un fournisseur déclare être au niveau de maturité 2. Sur huit programmes clos
 3. Combien d'erreurs tiennent dans ±25 % ? Et dans ±10 %, l'ordre de grandeur de ce cours pour un niveau 4 ?
 4. La déclaration « niveau 2 » est-elle cohérente avec ces données ?
 
-**Solution.**
+**Solution**
 
 1. L'écart signé vaut $e_i = \dfrac{d_i - \hat{d}_i}{\hat{d}_i}$. P1 : $\dfrac{25 - 20}{20} = +25{,}0\ \%$ ; P2 : $-18{,}8\ \%$ ; P3 : $+42{,}9\ \%$ ; P4 : $-11{,}5\ \%$ ; P5 : $+33{,}3\ \%$ ; P6 : $+20{,}0\ \%$ ; P7 : $-20{,}8\ \%$ ; P8 : $+13{,}3\ \%$.
 
@@ -457,7 +457,7 @@ Le diagnostic donne : EST 2, RDM 1, MPM 2, VV 2, CAR 3, PLAN 1. L'effort est est
 2. Calculez l'effort total en jours-homme.
 3. Quelles aires traiter en premier, et quelle part de l'effort représentent-elles ?
 
-**Solution.**
+**Solution**
 
 1. L'écart vaut $\text{écart} = 3 - \text{constaté}$ : EST 1 ; RDM 2 ; MPM 1 ; VV 1 ; CAR 0 ; PLAN 2.
 
@@ -538,7 +538,7 @@ L'appel d'offres exige le niveau 3. La marge espérée est de 1 200 k€, la pro
 2. Calculez la probabilité de gain en dessous de laquelle l'évaluation n'est plus rentable.
 3. Décidez, et testez la robustesse de la décision.
 
-**Solution.**
+**Solution**
 
 1. Option A, évaluation puis offre : $\text{EMV}_A = 605$ k€. Option B, offre sans niveau 3 : $\text{EMV}_B = -30$ k€. Option C, ne pas répondre : $\text{EMV}_C = 0$ k€.
 

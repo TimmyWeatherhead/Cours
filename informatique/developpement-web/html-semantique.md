@@ -418,7 +418,7 @@ Un stagiaire a écrit la page du bon avec cinq titres, dans cet ordre : `<h1>` �
 1. Pour chaque passage d'un titre au suivant, dites s'il est permis.
 2. Comptez les fautes et proposez une correction.
 
-**Solution.**
+**Solution**
 
 Sur les quatre passages, deux sont des sauts interdits : de `<h1>` à `<h3>`, et de `<h2>` à `<h4>`. On corrige en changeant « Interventions » en `<h2>` et « Aide à la saisie » en `<h3>`. Le plan devient h1, h2, h2, h3, h2.
 
@@ -508,7 +508,7 @@ Un utilisateur malveillant saisit ce commentaire dans le formulaire du bon : `<s
 2. Calculez sa longueur, en caractères, à partir de celle du texte saisi.
 3. Expliquez pourquoi le navigateur n'exécute plus rien.
 
-**Solution.**
+**Solution**
 
 Le texte échappé est `&lt;script&gt;alert(&quot;WO&quot;)&lt;/script&gt;`. Il compte 50 caractères, contre 28 pour la saisie. Il ne contient plus aucun chevron : le navigateur n'y voit aucune balise et affiche le texte tel que l'utilisateur l'a tapé.
 
@@ -568,7 +568,7 @@ On écrit l'adaptateur qui rend la page du bon `WO-2026-014` (budget 480 min, in
 1. Écrivez trois tests sans navigateur. Le premier vérifie le total 360 min, le reste 120 min et les 3 lignes du tableau. Le deuxième vérifie que chaque champ a une étiquette reliée. Le troisième vérifie qu'un commentaire `<script>` est échappé.
 2. Démontrez que la page rendue n'a aucun champ sans étiquette, quel que soit le bon affiché.
 
-**Solution.**
+**Solution**
 
 Les trois tests passent : la page affiche « Total : 360 min. Reste : 120 min. », compte 2 champs et 2 étiquettes reliées, et ne contient aucune balise `<script>`.
 

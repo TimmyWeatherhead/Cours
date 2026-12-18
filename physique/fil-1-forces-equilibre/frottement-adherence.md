@@ -10,6 +10,8 @@ resume: La composante tangentielle de la réaction d'un contact s'adapte à l'é
 
 > **Fil rouge 1 (forces & équilibre)** · **Vient de** : [lois de Newton et équilibre d'un solide](lois-newton-equilibre.md) (1ère) · outil maths : [trigonométrie](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) (tangente d'un angle), [fonctions de référence](../../mathematiques/fil-1-linearite/fonctions-reference-second-degre.md) · **Sert à** : [statique du solide](statique-solide-liaisons.md) (BUT : liaisons avec frottement, vérification d'un bridage), [plan incliné](../fil-2-mouvement/mouvement-parabolique-plan-incline.md) (même classe)
 
+> **Programme officiel** · Programme de spécialité physique-chimie de terminale générale (BO spécial n° 8 du 25 juillet 2019) · « Mouvement et interactions » : deuxième loi de Newton, équilibre d'un système ; le modèle de Coulomb n'est pas dans ce programme, il est étudié dans la spécialité sciences de l'ingénieur
+
 # Ce que la notion représente
 
 ## Les deux composantes de la réaction d'un support

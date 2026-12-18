@@ -10,6 +10,8 @@ resume: Dans le référentiel terrestre, un système soumis à des forces qui se
 
 > **Fil rouge 1 (forces & équilibre)** · **Vient de** : [forces, poids et équilibre](forces-poids-equilibre.md) (3ème) · outil maths : [repères et vecteurs](../../mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md), [trigonométrie du triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) · **Sert à** : [lois de Newton et équilibre d'un solide](lois-newton-equilibre.md) (1ère), [vitesse instantanée et vecteur vitesse](../fil-2-mouvement/mouvement-vitesse-instantanee.md) (même classe)
 
+> **Programme officiel** · Programme de physique-chimie de seconde générale et technologique (BO spécial n° 1 du 22 janvier 2019) · « Mouvement et interactions » : modéliser une action par une force, principe des actions réciproques, principe d'inertie
+
 # Ce que la notion représente
 
 ## Système, référentiel et vecteur vitesse

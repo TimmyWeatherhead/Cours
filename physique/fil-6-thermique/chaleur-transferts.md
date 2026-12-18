@@ -10,6 +10,8 @@ resume: La chaleur est de l'énergie qui voyage d'un corps chaud vers un corps f
 
 > **Fil rouge 6 (thermique)** · **Vient de** : [dilatation thermique](dilatation-thermique.md) (Tle) et [bilans de puissance](../fil-3-energie-puissance/energetique-bilans-puissance.md) (fil 3) · outil maths : [équations différentielles](../../mathematiques/fil-1-linearite/equations-differentielles.md) et [exponentielle](../../mathematiques/fil-1-linearite/exponentielle-logarithme.md) · **Sert à** : [incertitude thermique de mesure](incertitude-thermique-mesure.md) (BUT)
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · complément à la ressource R1.08 « Ingénierie des systèmes cyberphysiques » (énergie électrique, actionneurs) : les transferts thermiques ne sont pas nommés dans ce programme
+
 # Ce que la notion représente
 
 ## Chaleur et température

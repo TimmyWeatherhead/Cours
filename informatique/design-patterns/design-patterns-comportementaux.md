@@ -467,7 +467,7 @@ Pour chaque besoin de la GMAO, nommez le patron comportemental qui convient.
 4. Un bon clos refuse tout ajout qu'un bon ouvert accepterait.
 5. Une demande d'intervention passe du technicien au chef d'atelier.
 
-**Solution.**
+**Solution**
 
 1 est une Stratégie : l'algorithme varie et se choisit de l'extérieur. 2 est un Observateur : un fait, plusieurs abonnés. 3 est une Commande, avec un Mémento pour revenir en arrière.
 
@@ -530,7 +530,7 @@ Le bon `WO-2026-014` en est à $T = 360$ min pour un budget $B = 480$ min. La ch
 1. Qui répond à trois demandes faites chacune à partir de 360 min : 30, 120 et 180 min ?
 2. Démontrez que toute demande reçoit une réponse, accord ou refus.
 
-**Solution.**
+**Solution**
 
 30 min est accordée par le technicien : $30 \leq 60$ et $360 + 30 = 390 \leq 480$. 120 min dépasse 60 min, donc passe au chef, qui l'accorde : $360 + 120 = 480 \leq 480$. 180 min arrive au refus : $360 + 180 = 540 > 480$.
 
@@ -630,7 +630,7 @@ Le bon `WO-2026-014` est ouvert, à $T = 360$ min sur $B = 480$ min. Le magasin 
 2. Une intervention de 30 min arrive ensuite. Que se passe-t-il, alors que $360 + 30 \leq 480$ ?
 3. Démontrez qu'un bon clos ne peut plus recevoir d'intervention.
 
-**Solution.**
+**Solution**
 
 La clôture fait passer l'état à Clos et publie un seul événement : bon `WO-2026-014`, 360 min, clos le 7 décembre 2026. Le magasin sort les pièces ; le tableau de bord affiche 360 min.
 

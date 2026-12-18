@@ -364,7 +364,7 @@ Un forfait de 200 k€ pour un banc de test suit la cascade du cours : 10 % à l
 2. Combien le client a-t-il payé une fois la qualification validée ? Quelle part du contrat cela représente-t-il ?
 3. Quel montant reste bloqué pendant la garantie ?
 
-**Solution.**
+**Solution**
 
 1. **Jalons.** $0{,}10 \times 200 = 20$ ; $0{,}15 \times 200 = 30$ ; $0{,}25 \times 200 = 50$ ; $0{,}30 \times 200 = 60$ ; $0{,}15 \times 200 = 30$ ; $0{,}05 \times 200 = 10$ k€.
 
@@ -428,7 +428,7 @@ Un prestataire propose un forfait de 250 k€ pour la refonte d'un pupitre de co
 2. Recomposer le prix du forfait et vérifier sa cohérence.
 3. Que faut-il négocier : le niveau de la prime, ou autre chose ?
 
-**Solution.**
+**Solution**
 
 1. Les EMV valent 10 et 9 k€ ; la prime de risque vaut 19 k€.
 
@@ -497,7 +497,7 @@ Un contrat de 500 k€ prévoit des pénalités de 0,5 % par semaine de retard, 
 2. À quelle semaine le plafond est-il atteint, et quelle est la pénalité totale ?
 3. Que couvre la pénalité, que ne couvre-t-elle pas, et quelles clauses complètent le dispositif ?
 
-**Solution.**
+**Solution**
 
 1. La pénalité vaut 2,5 k€ par semaine ; le cumul monte de 2,5 en 2,5 k€ : 2,5 ; 5 ; 7,5…
 
@@ -570,7 +570,7 @@ Un contrat de 450 k€ applique la règle d'avenant du cours : tout avenant de p
 2. Calculer le cumul après chaque avenant. Lequel déclenche l'alerte du sponsor ?
 3. Quelle part du cumul final le comité a-t-il examinée ?
 
-**Solution.**
+**Solution**
 
 1. **Seuils.** Matérialité $0{,}02 \times 450 = 9$ k€ ; alerte $0{,}10 \times 450 = 45$ k€. Seul l'avenant de 12 k€ dépasse 9 k€ : il est le seul à passer au comité.
 
@@ -642,7 +642,7 @@ Le prestataire propose un forfait plafonné : jours payés au taux majoré de 5 
 2. Calculer ce que paie le client dans chaque scénario du forfait plafonné, puis son coût espéré, et la dérive espérée que le prestataire absorbe.
 3. Le prestataire demande un plafond plus haut. Jusqu'à quel plafond le forfait plafonné reste-t-il, en espérance, moins cher que la régie ?
 
-**Solution.**
+**Solution**
 
 1. **Régie.** L'espérance du facteur vaut $0{,}2 \times 0{,}9 + 0{,}4 \times 1{,}0 + 0{,}3 \times 1{,}2 + 0{,}1 \times 1{,}5 = 1{,}09$ : la régie coûte en moyenne $300 \times 1{,}09 = 327$ k€.
 
@@ -727,7 +727,7 @@ La loi du périmètre est la même que dans l'exemple : 20 % à $f = 1{,}00$, 40
 
 ![Dessin — Exercice 6 : trois cartes de décision — régie (espéré 237,3 k€, pire cas 273 k€, tout chez le client), forfait (250 k€ fixe mais flexibilité facturée), plafonné à 240 k€ (espéré 234,4 k€, pire cas borné) — la carte C est retenue](img/contrats-exo3-decision.svg)
 
-**Solution.**
+**Solution**
 
 1. Avec $E(f) = 1{,}13$, la régie coûte en moyenne 237,3 k€ et le forfait plafonné 234,4 k€.
 
@@ -839,7 +839,7 @@ Sur la série d'essai de 5 000 pièces, le module trie correctement 4 968 pièce
 
 **Rappel.** [Cycle en V](cycle-en-v.md) : chaque exigence a son essai de réception, et un procès-verbal ne déclare une exigence satisfaite que si la mesure la prouve, pas si elle la frôle.
 
-**Solution.**
+**Solution**
 
 1. **Mesure.** $f = 4\,968 / 5\,000 = 0{,}993\,6$. La demi-largeur vaut $1{,}96\sqrt{0{,}993\,6 \times 0{,}006\,4 / 5\,000} \approx 0{,}002\,2$ : l'intervalle va de 99,14 % à 99,58 %.
 

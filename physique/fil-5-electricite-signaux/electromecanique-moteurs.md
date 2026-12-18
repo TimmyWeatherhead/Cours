@@ -10,6 +10,8 @@ resume: Le moteur électrique convertit la puissance électrique, P = √3 U I c
 
 > **Fil rouge 5 (électricité et signaux)** · **Vient de** : [signaux sinusoïdaux](signaux-sinusoidaux.md) (Tle) et [puissance et rendement](../fil-3-energie-puissance/puissance-rendement.md) (fil 3) · outil maths : [transmissions et engrenages](../../mathematiques/fil-3-trigonometrie/transmissions-engrenages-vibrations.md) · **Sert à** : [asservissements](asservissements.md) (BUT)
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R1.08 « Ingénierie des systèmes cyberphysiques » : bases de l'électricité, énergie électrique, actionneurs électriques
+
 # Ce que la notion représente
 
 ## La chaîne d'énergie

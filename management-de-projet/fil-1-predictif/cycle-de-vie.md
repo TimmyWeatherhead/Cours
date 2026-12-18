@@ -293,7 +293,7 @@ La rénovation d'une cellule de soudage compte cinq jalons. Le chef de projet re
 2. Calculer le taux de jalons tenus.
 3. Le retard du plan approuvé a-t-il décalé la réception ? Que montre ce relevé ?
 
-**Solution.**
+**Solution**
 
 1. Écarts : 0, +2, 0, 0 et +1 semaine.
 
@@ -361,7 +361,7 @@ Le projet « magasin d'outillage » d'une usine va de la semaine S1 à la semain
 2. Classer chaque élément de la liste : phase, jalon ou livrable.
 3. La direction propose de prononcer le GO à S7 pour gagner deux semaines, sans attendre la fin de l'étude. Qu'en dire ?
 
-**Solution.**
+**Solution**
 
 1. Phase 1 : S1 → S9, 8 semaines ; phase 2 : S9 → S14, 5 semaines ; phase 3 : S14 → S30, 16 semaines ; phase 4 : S30 → S33, 3 semaines. Contrôle : $8 + 5 + 16 + 3 = 32 = 33 - 1$ semaines.
 
@@ -422,7 +422,7 @@ On reprend le projet Technoplast : budget de 480 k€, réparti en 75, 60, 315 e
 2. Que reste-t-il à décider au jalon « plan approuvé », sachant le montant engagé à ce point ?
 3. Un NO-GO à M3 coûte 75 k€ ; la même erreur de besoin découverte après la bascule coûte 3 000 k€ (règle 2). Combien de fois plus cher ?
 
-**Solution.**
+**Solution**
 
 1. Engagé cumulé : 75 k€ au GO (15,6 %) ; $75 + 60 = 135$ k€ au plan approuvé (28,1 %) ; $135 + 315 = 450$ k€ à la bascule (93,8 %) ; 480 k€ au bilan (100 %).
 
@@ -492,7 +492,7 @@ Le chef de projet propose une revue de besoin en phase 1, avec deux utilisateurs
 2. Calculer le coût espéré avec la revue, revue comprise.
 3. À partir de quel taux de détection la revue devient-elle rentable ?
 
-**Solution.**
+**Solution**
 
 1. **Sans revue.** $0{,}3 \times 300 = 90$ k€ espérés.
 
@@ -578,7 +578,7 @@ Une personne coûte 5 k€ par mois. Le directeur d'usine propose, « pour la si
 2. Calculer la charge et le coût de l'équipe en plateau ; en déduire le gaspillage et le taux d'occupation du plateau.
 3. Dans la cloche, le bureau d'études (2 des 9 personnes de la phase 3) reste rattaché toute la phase, alors que les plans sont gelés après 2 mois. Combien coûte cet oubli de sortie ?
 
-**Solution.**
+**Solution**
 
 1. **Cloche.** $2 \times 2 + 2 \times 5 + 6 \times 9 + 1 \times 3 = 71$ personnes-mois, soit $71 \times 5 = 355$ k€.
 
@@ -660,7 +660,7 @@ Au jalon GO / NO-GO de M3, l'étude de faisabilité de Technoplast révèle un r
 
 ![Situation de décision de l'exercice 6 : le jalon GO / NO-GO de M3 ouvre trois portes — option A, GO immédiat avec un risque à p = 0,45 de +90 k€ et +3 mois ; option B, recadrer pour +25 k€ certains avec un risque résiduel p = 0,05 ; option C, NO-GO avec 45 k€ de dédits](img/cycle-de-vie-ex3-decision.svg)
 
-**Solution.**
+**Solution**
 
 1. Le coût espéré de A est la probabilité du risque multipliée par son coût ; de même pour le retard :
 
@@ -756,7 +756,7 @@ Le comité de pilotage a trois options :
 
 **Rappel.** [Probabilités conditionnelles et loi binomiale](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : l'espérance d'une variable aléatoire est la moyenne de ses valeurs pondérées par leurs probabilités.
 
-**Solution.**
+**Solution**
 
 1. **Chemins.** Sans changement, R → E dure $4 + 2 = 6$ mois et P → E 5 mois : le chemin critique est R → E, bascule à M11.
 

@@ -3,7 +3,7 @@ id: Timmy-INF-BDD-GCON-001
 titre: Graphes de connaissance : ontologie, triplets RDF et inférence
 niveau: avance
 classe: BAC+3
-tags: [graphe de connaissance, ontologie, RDF, triplet, SPARQL, OWL, inférence, intelligence artificielle]
+tags: [but-informatique, graphe de connaissance, ontologie, RDF, triplet, SPARQL, OWL, inférence, intelligence artificielle]
 ordre: 3
 resume: Un graphe de connaissance relie des concepts par des relations qui ont un sens, décrit par une ontologie. Il réunit des sources variées et en déduit des faits nouveaux. Moteurs de recherche, assistants et recommandations s'en servent.
 ---

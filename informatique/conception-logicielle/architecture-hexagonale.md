@@ -357,7 +357,7 @@ Ses `import` donnent neuf dépendances : `work_order` → `duration` ; `reposito
 1. Classez chaque dépendance : vers le centre, dans la même couche, ou vers l'extérieur.
 2. Comptez les dépendances interdites et proposez une correction.
 
-**Solution.**
+**Solution**
 
 Cinq dépendances vont vers le centre et deux restent dans la même couche : ces sept dépendances sont permises. Deux vont vers l'extérieur et sont interdites : `work_order` → `sql_repository` et `record_intervention` → `memory_repository`.
 
@@ -445,7 +445,7 @@ On veut préparer l'adaptateur SQL. Avant de brancher une vraie base, on écrit 
 2. Rejouez les interventions de 90, 150 et 120 min sur `WO-2026-014` avec chacun des deux adaptateurs, et comparez le reste.
 3. Comptez les lignes gardées par l'adaptateur en lignes.
 
-**Solution.**
+**Solution**
 
 Les deux adaptateurs donnent un total de 360 min et un reste de 120 min. L'adaptateur en lignes garde une ligne de `work_order` et trois lignes d'`intervention`, soit 4 lignes. Ni `WorkOrder` ni `RecordIntervention` n'ont changé d'un caractère.
 
@@ -591,7 +591,7 @@ On assemble toute la chaîne : route web, service `RecordIntervention`, agrégat
 1. Écrivez trois tests sans base de données. Le premier vérifie qu'une intervention de 120 min est acceptée, avec le code 201 et un reste de 0 min. Le deuxième attend un refus de 180 min (code 422). Le troisième clôt le bon, puis attend le refus de 30 min.
 2. Démontrez que, quel que soit l'adaptateur primaire, aucun bon enregistré ne dépasse son budget.
 
-**Solution.**
+**Solution**
 
 Les trois tests passent avec le dépôt en mémoire. Le refus de 180 min vient du domaine : $360 + 180 = 540 > 480$ min. La clôture émet `WorkOrderClosed` avec un total de 360 min, puis tout ajout est refusé.
 

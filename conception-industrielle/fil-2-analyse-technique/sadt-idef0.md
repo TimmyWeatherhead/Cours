@@ -339,7 +339,7 @@ Un poste de 7 h s'achève. Les comptes rendus O3 de l'automate donnent 8 400 car
 2. Calculez le nombre de cartons écartés et leur part des cartons entrés.
 3. Calculez le débit moyen de palettes pleines du poste.
 
-**Solution.**
+**Solution**
 
 Le bilan s'écrit : cartons entrés = cartons sur les palettes pleines + cartons sur la palette en cours + cartons écartés. On trouve $r = 8\,400 - 208 \times 40 - 25 = 55$ cartons écartés, soit $55 / 8\,400 \approx 0{,}65\,\%$ des cartons entrés.
 
@@ -424,7 +424,7 @@ Sur le diagramme A0, la boîte A2 reçoit le carton en butée, les contrôles C1
 2. Combien de flèches frontières le diagramme A2 doit-il porter ?
 3. Vérifiez que le cycle du robot vaut 2,2 s et calculez la marge par carton à 24 cartons/min.
 
-**Solution.**
+**Solution**
 
 Les boîtes s'appellent A21 « positionner le préhenseur », A22 « créer le vide et contrôler la prise », A23 « transférer le carton ». La flèche O2, cartons écartés, sort de A22 : c'est le vacuostat qui détecte une prise ratée.
 
@@ -510,7 +510,7 @@ Sur le bord de son diagramme, on lit I1, I2, C1 à C4, O1, O2, O3 et M1.
 3. Calculez le taux de charge de A2. La boîte tient-elle la cadence ?
 4. Quelle décomposition retenez-vous ?
 
-**Solution.**
+**Solution**
 
 Le bord porte 10 flèches au lieu de 11 : la flèche O4, les pertes, a disparu. Le bilan des cartons tient : $24 \times 60 = 1\,440$ cartons/h entrent, et 24 palettes/h de 60 cartons emportent $24 \times 60 + 0 = 1\,440$ cartons/h.
 

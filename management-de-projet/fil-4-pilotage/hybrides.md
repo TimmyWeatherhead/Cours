@@ -256,7 +256,7 @@ L'équipe Aster a un backlog restant de 168 points, une vélocité moyenne de 42
 2. Calculer le nombre de sprints nécessaires.
 3. Déterminer la réduction de périmètre cible.
 
-**Solution.**
+**Solution**
 
 1. Capacité : $42 \times 4 = 168$ points, exactement égale au restant. La dispersion est symétrique autour de la moyenne : la probabilité de tenir vaut 50 %.
 
@@ -338,7 +338,7 @@ Le programme Valram+ comprend six lots. Pour chacun, dire prédictif ou agile, a
 2. Justifier par les trois axes (incertitude, réglementaire, flux).
 3. Dire qui décide de quoi pour chaque lot.
 
-**Solution.**
+**Solution**
 
 1. Prédictif : a, d, f. Agile : c, e. Hybride au sens strict : b, avec un cadre prédictif pour la certification et un contenu en sprints.
 
@@ -389,7 +389,7 @@ L'équipe logicielle a 3 sprints de travail non bloqué dans le backlog. Le serv
 2. Évaluer les trois options : glisser la R3, remplir les sprints de travail non bloqué, décomposer la R3.
 3. Décider selon la gouvernance double et annoncer le plan.
 
-**Solution.**
+**Solution**
 
 1. Un retard de 12 semaines vaut 3 sprints de 4 semaines. Les tests d'intégration finaux attendent le matériel : si rien ne change, la R3 glisse de 3 sprints, au sprint $12 + 3 = 15$.
 

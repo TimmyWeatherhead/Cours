@@ -358,7 +358,7 @@ Au point du mois 3 d'un sous-projet de rénovation d'un pont roulant, on relève
 2. Calculer le CPI et le SPI.
 3. Rédiger en une phrase l'état du projet pour le comité.
 
-**Solution.**
+**Solution**
 
 1. **Écarts.** $\text{CV} = 100 - 125 = -25$ k€ ; $\text{SV} = 100 - 120 = -20$ k€.
 
@@ -424,7 +424,7 @@ La règle de l'entreprise fixe la réserve de gestion à 5 % de la ligne de base
 2. Calculer la ligne de base, puis le budget total.
 3. Qui décide de quoi, et sur quelle couche ?
 
-**Solution.**
+**Solution**
 
 1. Les EMV valent 30, 45, 60 et 65 k€ ; la réserve pour imprévus vaut 200 k€.
 
@@ -494,7 +494,7 @@ Les travaux d'un sous-projet sont estimés à 900 k€ : c'est le BAC sur lequel
 2. Calculer l'EAC, à CPI constant.
 3. L'EAC tient-il dans le budget total ?
 
-**Solution.**
+**Solution**
 
 1. $\text{CPI} \approx 0{,}89$ et $\text{SPI} = 0{,}90$.
 
@@ -566,7 +566,7 @@ Le dépassement vient d'une panne de compresseur, réparée et qui ne se reprodu
 2. Calculer l'EAC si l'écart est accidentel : le reste du travail coûte son budget, $\text{EAC} = \text{AC} + (\text{BAC} - \text{EV})$.
 3. On appelle TCPI le rendement nécessaire sur le travail restant pour finir au BAC : $\text{TCPI} = (\text{BAC} - \text{EV})/(\text{BAC} - \text{AC})$. Le calculer et conclure.
 
-**Solution.**
+**Solution**
 
 1. **Rendement constant.** $\text{CPI} = 240/300 = 0{,}80$ ; $\text{EAC} = 600/0{,}80 = 750$ k€.
 
@@ -639,7 +639,7 @@ On reprend l'atelier d'usinage de l'exercice 2 : estimation 2 300 k€, réserve
 2. Calculer l'EMV des risques encore ouverts et le déficit de couverture.
 3. Qui doit combler ce déficit, et avec quelle réserve ? Que reste-t-il ensuite en réserve de gestion ?
 
-**Solution.**
+**Solution**
 
 1. **Réserve restante.** $200 - 150 = 50$ k€ : la grève a consommé cinq fois son EMV de 30 k€.
 
@@ -718,7 +718,7 @@ Trois options :
 
 ![Dessin — Exercice 6 : réserve restante 60 k€, risques résiduels 70 + 15 = 85 k€, et les trois options A (85 k€ attendus), B (70 k€ attendus, décision retenue) et C (15 k€ mais −180 k€ de périmètre)](img/pmbok-exo3-decision.svg)
 
-**Solution.**
+**Solution**
 
 1. Les risques restants valent 85 k€ d'EMV, pour 60 k€ de réserve : il manque 25 k€, qu'il faudrait demander sur la réserve de gestion.
 
@@ -792,7 +792,7 @@ Le directeur demande : « Avec ces deux réserves, quelle est la probabilité de
 
 **Rappel.** [Cycle de vie](cycle-de-vie.md) : le coût espéré d'une option est son coût certain plus la probabilité de l'aléa multipliée par son coût ; c'est une moyenne, pas une garantie.
 
-**Solution.**
+**Solution**
 
 1. **Au plus 200 k€.** Aucun risque : $0{,}8 \times 0{,}7 \times 0{,}85 \times 0{,}75 \approx 0{,}357$. Grève seule : $0{,}2 \times 0{,}7 \times 0{,}85 \times 0{,}75 \approx 0{,}089$. Capteurs seuls : $0{,}8 \times 0{,}3 \times 0{,}85 \times 0{,}75 = 0{,}153$. Toute autre combinaison dépasse 200 k€ : $P(\text{coût} \leq 200) \approx 0{,}599$.
 

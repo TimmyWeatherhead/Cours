@@ -489,7 +489,7 @@ On reprend la liste des tests de la règle 1 pour l'objet-valeur `Duration`.
 1. Écrivez les trois tests, au plan Préparer, Agir, Vérifier : l'addition, l'égalité par valeur et le refus d'une durée négative.
 2. Ajoutez un test qui vérifie que la somme des trois interventions du bon `WO-2026-014` vaut 360 min.
 
-**Solution.**
+**Solution**
 
 Le test d'addition attend $90 + 150 = 240$ min. Le test d'égalité crée deux `Duration(120)` distinctes et vérifie qu'elles sont égales : un objet-valeur se compare par sa valeur, pas par son identité. Le test de refus attend `ValueError` pour $-15$ min.
 
@@ -612,7 +612,7 @@ Le bon `WO-2026-014` porte déjà 360 min d'interventions, pour un budget de 480
 1. Quelle est la plus grande intervention que l'on peut encore ajouter ?
 2. Quel test distingue les deux écritures ? Montrez qu'un test à 180 min ne suffit pas.
 
-**Solution.**
+**Solution**
 
 Le reste vaut $480 - 360 = 120$ min. Une intervention de 120 min amène le total à 480 min, et l'invariant « total inférieur ou égal au budget » l'accepte. C'est la plus grande intervention possible.
 
@@ -709,7 +709,7 @@ Le faux dépôt `InMemoryWorkOrderRepository` range les bons dans un dictionnair
 2. Écrivez un test qui enregistre ensuite 180 min et vérifie que rien n'est sauvegardé.
 3. Écrivez un test qui vérifie le refus sur un bon clôturé.
 
-**Solution.**
+**Solution**
 
 Après l'ajout de 120 min, le total vaut $90 + 150 + 120 = 360$ min et le dépôt a reçu un appel à `save`. L'ajout de 180 min ferait 540 min : `BudgetExceeded` est levée avant `save`, donc le compteur ne bouge pas et le bon garde 360 min.
 

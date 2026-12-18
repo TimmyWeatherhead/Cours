@@ -345,7 +345,7 @@ Le changement d'outil d'une presse compte quatre tâches :
 2. Donner la durée du changement d'outil et son chemin critique.
 3. De combien d'heures le nettoyage C peut-il glisser sans retarder les essais ?
 
-**Solution.**
+**Solution**
 
 1. **Dates au plus tôt.** A : 0 → 3 ; B : 3 → 8 ; C : 3 → 5 ; D démarre au plus grand des deux, $\max(8\,;\,5) = 8$, et finit à 12.
 
@@ -409,7 +409,7 @@ On installe un convoyeur entre deux ateliers. Les tâches sont :
 2. Calculer les dates au plus tard et les marges totales.
 3. Identifier le chemin critique et le vérifier par la somme des durées.
 
-**Solution.**
+**Solution**
 
 1. Au plus tôt : A 0 → 5 ; B 0 → 8 ; C 5 → 8 ; D 8 → 14. E attend le dernier : $\max(8,\ 14) = 14$, donc 14 → 16. F : 16 → 20. Le projet dure 20 jours.
 
@@ -493,7 +493,7 @@ Sur le chantier de conditionnement (70 jours), le câblage F démarre au jour 45
 2. Quel est l'effet du retard de l'automatisme ?
 3. Conclure sur la date de mise en production.
 
-**Solution.**
+**Solution**
 
 1. Le câblage finit au jour $53 + 2 = 55$, avant la fin de l'automatisme au jour 57. Le paramétrage démarre toujours au jour 57 ; il reste 2 jours de marge au câblage.
 
@@ -564,7 +564,7 @@ Un réseau de cinq tâches, en jours :
 2. Calculer la marge totale et la marge libre de A, C et D.
 3. A prend 2 jours de retard : qui en subit l'effet ? Et si C en prend 4 ?
 
-**Solution.**
+**Solution**
 
 1. **Dates.** Au plus tôt : A 0 → 4, C 4 → 7, D 7 → 9, B 0 → 12, E $\max(12\,;\,9) = 12$ → 17. Durée 17 jours, chemin critique B → E. Au plus tard : E 12 → 17, D 10 → 12, C 7 → 10, A 3 → 7.
 
@@ -640,7 +640,7 @@ Le client veut le convoyeur en 13 jours. Quatre leviers sont chiffrés :
 2. Comprimer au moindre coût, en recalculant les chemins après chaque levier, jusqu'à 13 jours. Quel est le coût ?
 3. Pourquoi est-il impossible de descendre à 12 jours avec ces leviers ?
 
-**Solution.**
+**Solution**
 
 1. **Départ.** B → D → E → F dure $8 + 6 + 2 + 4 = 20$ jours ; A → C → E → F en dure $5 + 4 + 2 + 4 = 15$.
 
@@ -725,7 +725,7 @@ La direction commerciale a promis la première production au **jour 60**. Le ré
 2. Classer les leviers par coût par jour gagné et les cumuler jusqu'à l'objectif.
 3. Décider, chiffrer, et vérifier que le chemin critique recalculé tient 60 jours (dessin 7).
 
-**Solution.**
+**Solution**
 
 1. Il faut gagner $70 - 60 = 10$ jours sur le chemin critique B → C → E → G → H → I → J → L.
 
@@ -828,7 +828,7 @@ On estime la durée moyenne d'une tâche par $\mu = (a + 4m + b)/6$ et son écar
 
 **Rappel.** [Probabilités conditionnelles et loi binomiale](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : l'espérance d'une somme de variables aléatoires est la somme de leurs espérances.
 
-**Solution.**
+**Solution**
 
 1. **Moyenne et écart type.** $\mu_T = 31 + 5 + 10{,}33 + 13 + 4 + 3 + 5{,}33 + 1 \approx 72{,}67$ jours. Variance : $9{,}89$, d'où $\sigma_T \approx 3{,}14$ jours. Les fourchettes dissymétriques de B, G et J poussent la moyenne 2,67 jours au-delà de 70.
 

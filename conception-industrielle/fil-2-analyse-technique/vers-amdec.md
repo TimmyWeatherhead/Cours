@@ -481,7 +481,7 @@ Au bout du convoyeur d'accumulation, une butée montée sur un vérin arrête ch
 2. Calculez la criticité de chaque mode.
 3. Quels modes demandent une action, et dans quel ordre ?
 
-**Solution.**
+**Solution**
 
 Le premier mode est une perte de fonction : la butée n'arrête plus le carton. Le deuxième est une dégradation : la butée arrête le carton, mais au mauvais endroit. Le troisième est une fonction intempestive : la butée monte sans qu'un carton l'attende.
 
@@ -553,7 +553,7 @@ Le bloc « convoyeur » compte trois constituants en série, de taux constants :
 2. Calculez la probabilité que le bloc passe l'essai de 140 h sans panne franche.
 3. La cellule de ce fournisseur tient-elle la disponibilité d'au moins 95 % ? Sinon, quel temps moyen de réparation faudrait-il ?
 
-**Solution.**
+**Solution**
 
 Les taux s'additionnent : $\lambda = 2{,}3 \times 10^{-4}$ par heure, donc $\text{MTBF} \approx 4\,348$ h. Sur l'essai, $R(140) = e^{-0{,}032\,2} \approx 0{,}968$.
 
@@ -697,7 +697,7 @@ Quatre actions sont chiffrées ; le budget est de 6 000 €.
 2. Quelles actions financer avec 6 000 € ? Justifiez l'ordre de choix.
 3. Calculez les nouvelles criticités et dites quelle ligne reste ouverte.
 
-**Solution.**
+**Solution**
 
 Les criticités valent $C_{M1} = 24$, $C_{M2} = 16$, $C_{M3} = 24$, $C_{M4} = 6$ et $C_{M5} = 18$. M3 passe en tête, à égalité de criticité avec M1, car sa gravité vaut 4. Le classement est M3, M1, M5, M2, M4 ; seul M4 reste sous le seuil.
 
