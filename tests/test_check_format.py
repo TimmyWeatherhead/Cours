@@ -12,6 +12,7 @@ Run: python3 -m unittest discover -s tests -v
 from __future__ import annotations
 
 import contextlib
+import dataclasses
 import io
 import json
 import sys
@@ -42,6 +43,8 @@ _exercise_levels = mock.patch.object(cf, 'EXERCISE_LEVEL_FOLDERS', [])
 _course_ids = mock.patch.object(cf, 'check_course_ids', lambda root, report: None)
 #: The fake courses are small: the size is tested in test_course_size.py.
 _course_size = mock.patch.object(cf, 'check_course_size', lambda course, report: None)
+#: The fake chapters keep 3 traps: the 5 traps are tested in test_course_traps.py.
+_course_traps = mock.patch.object(cf, 'COURSE_TRAPS', dataclasses.replace(cf.COURSE_TRAPS, folders=()))
 
 
 def setUpModule() -> None:
@@ -52,11 +55,13 @@ def setUpModule() -> None:
     _exercise_levels.start()
     _course_ids.start()
     _course_size.start()
+    _course_traps.start()
 
 
 def tearDownModule() -> None:
     _course_ids.stop()
     _course_size.stop()
+    _course_traps.stop()
     _exercise_levels.stop()
     _formula_proofs.stop()
     _track_pages.stop()

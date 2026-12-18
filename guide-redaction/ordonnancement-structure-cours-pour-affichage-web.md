@@ -166,6 +166,10 @@ Facultatif : un tableau qui compare deux façons de faire.
 
 > **Piège n°3** : …
 
+> **Piège n°4** : …
+
+> **Piège n°5** : …
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -308,7 +312,9 @@ Une situation d'atelier résolue **par étapes nommées en gras** : `**Étape 1,
 
 ### 5.5 Pièges classiques
 
-Exactement trois citations, dans cet ordre : `> **Piège classique** : …`, `> **Piège n°2** : …`, `> **Piège n°3** : …` (code `maths-pieges`). Sur le site : trois encadrés.
+**Cinq pièges** (demande de Timmy, 18 décembre 2026) : exactement cinq citations, dans cet ordre : `> **Piège classique** : …`, `> **Piège n°2** : …`, `> **Piège n°3** : …`, `> **Piège n°4** : …`, `> **Piège n°5** : …` (code `maths-pieges`). Sur le site : un encadré par piège.
+
+Ce contrôle s'applique aux cours de `course_traps.folders` de `tools/format-rules.json` : un cours ou un chapitre y entre quand ses pièges sont repris. Les autres cours gardent exactement les trois premiers.
 
 ### 5.6 Exercices corrigés
 
@@ -457,7 +463,7 @@ Tableaux Markdown `| … |`. Sur le site : ils défilent dans leur cadre sur un 
 
 ### 7.14 Citations
 
-Seules six citations `>` sont permises : la ligne du fil rouge, la ligne « Programme officiel », « À retenir » et les trois pièges (`maths-citation`).
+Seules ces citations `>` sont permises : la ligne du fil rouge, la ligne « Programme officiel », « À retenir » et les pièges du § 5.5 (`maths-citation`).
 
 ## 8. Ce que le site ajoute à partir d'autres fichiers
 

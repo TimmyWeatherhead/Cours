@@ -50,6 +50,7 @@ from prompt_library import expected_prompts, load_rules as load_prompt_rules, re
 from tracks import CourseCard, load_catalog, progression_by_track, render_progression
 import course_ids
 import course_size
+import course_traps
 import exercise_levels
 import level_text
 import figure_reading
@@ -93,7 +94,6 @@ def section_place(title: str, order: list[dict]) -> int | None:
 SECTION = dict(zip(MATHS['section_keys'], MATHS_SECTIONS))
 LEVEL_BY_CLASS = MATHS['level_by_class']
 EXERCISES_SENTENCE = MATHS['exercises_sentence']
-TRAP_TITLES = MATHS['trap_titles']
 CHEAT_SHEET_HEADER = MATHS['cheat_sheet_header']
 DIRECTORY_LINKS = MATHS['directory_links']
 #: A chosen video of « Ressources et liens », in addition to the YouTube searches.
@@ -205,6 +205,7 @@ EXERCISE_LEVELS = exercise_levels.load_rules(RULES['exercise_levels'])
 EXERCISE_LEVEL_FOLDERS = RULES['exercise_levels']['folders']
 COURSE_IDS = course_ids.load_rules(RULES['course_ids'])
 COURSE_SIZE = course_size.load_rules(RULES['course_size'])
+COURSE_TRAPS = course_traps.load_rules(MATHS['trap_titles'], RULES['course_traps'])
 ZONE_MARKER = level_text.ZoneMarker(**{k: v for k, v in LEVEL_TEXT['zone_marker'].items() if not k.startswith('$')})
 ROOT_INDEX = READING['root_index']
 GRADES_FIELD = READING['grades_field']
@@ -766,7 +767,7 @@ class MathsChapter:
         self.error('maths-sections', line, 'sections « # » ' + ' ; '.join(detail))
 
     def check_quotes(self) -> None:
-        """Quotes: the chapter line, one key point, three traps, nothing else."""
+        """Quotes: the chapter line, one key point, the traps, nothing else."""
         every = quotes(self.course.text)
         key_points = [q for q in every if q[1].startswith(MARK['key_point'])]
         traps = [q for q in every if q[1].startswith(MARK['trap'])]
@@ -779,7 +780,7 @@ class MathsChapter:
         elif bounds and not bounds[0] < key_points[0][0] < bounds[1]:
             self.error('maths-a-retenir', key_points[0][0], '« À retenir » doit être dans « Ce que la notion représente »')
         for n, _ in others:
-            self.error('maths-citation', n, 'citation non prévue : seules la ligne fil rouge, la ligne « Programme officiel », « À retenir » et les trois pièges sont des citations')
+            self.error('maths-citation', n, 'citation non prévue : seules la ligne fil rouge, la ligne « Programme officiel », « À retenir » et les pièges sont des citations')
 
     def check_representation(self) -> None:
         """Section 1: sub-parts and a Mermaid diagram."""
@@ -822,14 +823,14 @@ class MathsChapter:
             self.error('maths-exemple', n, 'l\'exemple travaillé doit avoir un paragraphe « **Sur le graphe.** »')
 
     def check_traps(self) -> None:
-        """Section 5: three named trap quotes."""
+        """Section 5: named trap quotes, five in the enrolled courses, three elsewhere (asked by Timmy, 2026-12-18)."""
         if not (s := self.section('traps')):
             return
         n, lines = s
         found = [l for _, l in quotes(lines) if l.startswith(MARK['trap'])]
         names = [m.group(1).strip() if (m := TRAP_NAME.match(l)) else l for l in found]
-        if names != TRAP_TITLES:
-            self.error('maths-pieges', n, f'il faut trois pièges « {" », « ".join(TRAP_TITLES)} », trouvé : {names}')
+        for finding in course_traps.review(Path(self.name).as_posix(), names, COURSE_TRAPS):
+            self.error(finding.code, n, finding.message)
 
     def check_exercises(self) -> None:
         """Section 6: the sentence, three exercises, the pivot, graphs."""
