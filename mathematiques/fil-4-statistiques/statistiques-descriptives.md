@@ -108,6 +108,52 @@ On additionne toutes les valeurs, puis on divise par l'**effectif total** $n$. Q
 
 ![Cinq diamètres posés sur une règle en équilibre sur un triangle placé en 25,00 ; les écarts −0,03 et −0,01 à gauche compensent +0,02, +0,01 et +0,01 à droite](img/desc-equilibre.svg)
 
+::: demonstration La moyenne équilibre les écarts
+
+**Données.** $n$ mesures $x_1, x_2, \ldots, x_n$, de moyenne $\bar{x}$.
+
+**On cherche.** À montrer que la somme des écarts $x_i - \bar{x}$ est nulle, et que $\bar{x}$ est la seule valeur qui a cette propriété.
+
+**Raisonnement.** Démonstration directe : on additionne les $n$ écarts à un nombre $m$ quelconque, puis on cherche quand cette somme est nulle.
+
+**Étape 1, la somme des écarts à un nombre $m$.** On regroupe les mesures d'un côté ; le nombre $m$ est retiré $n$ fois :
+
+$$(x_1 - m) + (x_2 - m) + \cdots + (x_n - m) = (x_1 + x_2 + \cdots + x_n) - n\,m$$
+
+**Étape 2, la somme nulle.** Cette somme est nulle quand les deux termes sont égaux :
+
+$$n\,m = x_1 + x_2 + \cdots + x_n$$
+
+On divise les deux membres par $n$, qui n'est pas nul :
+
+$$m = \frac{x_1 + x_2 + \cdots + x_n}{n}$$
+
+C'est exactement la définition de $\bar{x}$.
+
+**Conclusion.** La moyenne est le seul nombre autour duquel les écarts se compensent. Elle a la même unité que les mesures, par exemple le millimètre.
+
+**Source.** [J.-P. Lenoir, *Statistique descriptive*, cours de probabilités et statistiques, université Paris-Saclay, partie « La moyenne », analogue d'un centre de gravité](https://www.imo.universite-paris-saclay.fr/~pierre.pansu/web_ifips/Statistique_descriptive_ch1.pdf)
+
+:::
+
+::: demonstration La moyenne avec les effectifs
+
+**Données.** Des valeurs différentes $v_1, v_2, \ldots, v_k$, d'effectifs $n_1, n_2, \ldots, n_k$ ; l'effectif total $n = n_1 + n_2 + \cdots + n_k$.
+
+**On cherche.** La moyenne de la série avec les valeurs et les effectifs.
+
+**Raisonnement.** Démonstration directe : on additionne les mesures par paquets de valeurs égales.
+
+**Étape unique, additionner par paquets.** La valeur $v_1$ apparaît $n_1$ fois. Ces $n_1$ mesures ont pour somme $n_1\,v_1$. On fait de même avec les autres valeurs, puis on divise la somme totale par l'effectif total :
+
+$$\bar{x} = \frac{n_1 v_1 + n_2 v_2 + \cdots + n_k v_k}{n}$$
+
+**Conclusion.** Multiplier chaque valeur par son effectif donne la même moyenne que l'addition de toutes les mesures, dans la même unité.
+
+**Source.** [J.-P. Lenoir, *Statistique descriptive*, cours de probabilités et statistiques, université Paris-Saclay, partie « La moyenne », observations groupées](https://www.imo.universite-paris-saclay.fr/~pierre.pansu/web_ifips/Statistique_descriptive_ch1.pdf)
+
+:::
+
 ## La médiane
 
 On **range** les $n$ valeurs dans l'ordre croissant :
@@ -126,6 +172,30 @@ On **range** les $n$ valeurs dans l'ordre croissant :
 - **Interprétation.** La valeur 12,5, très éloignée, tire la moyenne vers le haut ; la médiane, elle, reste au milieu du paquet.
 
 ![Les cinq couples rangés dans des cases, de 7,9 à 12,5, la case du rang 3 (8,1) en évidence ; sur une droite graduée, la médiane 8,1 reste au milieu du paquet, la moyenne 8,94 est tirée vers la valeur aberrante 12,5](img/desc-mediane.svg)
+
+::: demonstration La médiane coupe la série en deux
+
+**Données.** $n$ valeurs rangées dans l'ordre croissant, $x_1 \leq x_2 \leq \ldots \leq x_n$.
+
+**On cherche.** À montrer qu'il y a autant de valeurs avant la médiane qu'après.
+
+**Raisonnement.** Démonstration directe : on traite séparément $n$ impair, puis $n$ pair.
+
+**Étape 1, $n$ impair.** On écrit $n = 2k + 1$. Le rang du milieu est :
+
+$$\frac{n + 1}{2} = \frac{2k + 2}{2} = k + 1$$
+
+Avant ce rang, il y a $k$ valeurs. Après, il en reste $2k + 1 - (k + 1) = k$ : c'est le même nombre.
+
+**Étape 2, $n$ pair.** On écrit $n = 2k$. Les deux valeurs du milieu ont les rangs $k$ et $k + 1$. Les $k$ premières valeurs sont au plus égales à $x_k$, les $k$ dernières au moins égales à $x_{k+1}$.
+
+La moyenne de $x_k$ et $x_{k+1}$ est entre ces deux valeurs. Elle sépare donc la série en deux groupes de $k$ valeurs.
+
+**Conclusion.** Dans les deux cas, la moitié des valeurs au moins est inférieure ou égale à la médiane, et la moitié au moins lui est supérieure ou égale. La médiane a l'unité des mesures.
+
+**Source.** [J.-P. Lenoir, *Statistique descriptive*, cours de probabilités et statistiques, université Paris-Saclay, partie « La médiane »](https://www.imo.universite-paris-saclay.fr/~pierre.pansu/web_ifips/Statistique_descriptive_ch1.pdf)
+
+:::
 
 ## L'étendue, les quartiles et la boîte à moustaches
 
@@ -152,6 +222,38 @@ L'**écart interquartile** $Q_3 - Q_1$ mesure l'étalement de la moitié central
 - **Interprétation.** La boîte à moustaches résume ces nombres (dessin). La boîte est étroite (4 s) : la moitié des cycles sont réguliers. La moustache de droite est longue : deux cycles lents, 49 et 52 s, sont à expliquer.
 
 ![Les 12 temps de cycle en points au-dessus d'une droite graduée de 40 à 54 s, et leur boîte à moustaches : minimum 41, Q1 = 42, médiane 44,5, Q3 = 46, maximum 52 ; écart interquartile 4 s et étendue 11 s](img/desc-boite.svg)
+
+::: demonstration Le rang des quartiles
+
+**Données.** $n$ valeurs rangées dans l'ordre croissant, $x_1 \leq x_2 \leq \ldots \leq x_n$.
+
+**On cherche.** Le plus petit rang $k$ pour lequel au moins un quart des valeurs sont inférieures ou égales à $x_k$, puis la même chose avec trois quarts.
+
+**Raisonnement.** Démonstration directe : on compte les valeurs jusqu'au rang $k$, puis on compare leur part à un quart.
+
+**Étape 1, la part des valeurs jusqu'au rang $k$.** Les valeurs $x_1$ à $x_k$ sont inférieures ou égales à $x_k$. Elles sont $k$ parmi $n$. Leur part vaut :
+
+$$\frac{k}{n}$$
+
+**Étape 2, la condition sur le rang.** On veut que cette part soit au moins un quart :
+
+$$\frac{k}{n} \geq \frac{1}{4}$$
+
+On multiplie les deux membres par $n$, qui est positif :
+
+$$k \geq \frac{n}{4}$$
+
+Un rang est un nombre entier. Le plus petit qui convient est $n / 4$ s'il est entier, sinon l'entier juste au-dessus.
+
+**Étape 3, le troisième quartile.** Avec trois quarts à la place d'un quart, la condition devient :
+
+$$k \geq \frac{3n}{4}$$
+
+**Conclusion.** $Q_1$ et $Q_3$ sont les valeurs de rangs $n/4$ et $3n/4$, arrondis à l'entier supérieur si besoin. Ce sont des valeurs de la série, avec la même unité ; l'étendue et l'écart interquartile aussi.
+
+**Source.** [J.-P. Lenoir, *Statistique descriptive*, cours de probabilités et statistiques, université Paris-Saclay, parties « Quantiles » et « Caractéristiques de dispersion »](https://www.imo.universite-paris-saclay.fr/~pierre.pansu/web_ifips/Statistique_descriptive_ch1.pdf)
+
+:::
 
 ## Approfondissement : l'écart type (classe de seconde)
 
@@ -189,6 +291,38 @@ On calcule l'écart de chaque mesure à la moyenne, on l'élève au carré (pour
 - **Interprétation.** Le cadre de $\bar{x} - \sigma$ à $\bar{x} + \sigma$ est dix fois plus large pour B.
 
 ![Lot A (24,98 ; 25,00 ; 25,02) et lot B (24,80 ; 25,00 ; 25,20) sur la même droite graduée : même moyenne 25,00, cadre de x̄ − σ à x̄ + σ dix fois plus large pour B (σ ≈ 0,163 mm contre 0,016 mm)](img/desc-lots.svg)
+
+::: demonstration La variance par les carrés
+
+**Données.** $n$ mesures $x_1, \ldots, x_n$, de moyenne $\bar{x}$ et de variance $V$.
+
+**On cherche.** Une écriture de $V$ plus rapide à calculer.
+
+**Raisonnement.** Démonstration directe : on développe chaque carré, puis on additionne terme à terme.
+
+**Étape 1, développer un carré.** L'identité remarquable du carré d'une différence donne, pour chaque mesure :
+
+$$(x_i - \bar{x})^2 = x_i^2 - 2\,\bar{x}\,x_i + \bar{x}^2$$
+
+**Étape 2, faire la moyenne.** On fait la moyenne des $n$ égalités, en trois morceaux :
+
+- la moyenne des $x_i^2$ reste telle quelle ;
+- la moyenne des $2\,\bar{x}\,x_i$ vaut $2\,\bar{x}$ fois la moyenne des $x_i$, donc $2\,\bar{x}^2$ ;
+- la moyenne de $n$ termes tous égaux à $\bar{x}^2$ vaut $\bar{x}^2$.
+
+**Étape 3, regrouper.** On obtient :
+
+$$V = \frac{x_1^2 + x_2^2 + \cdots + x_n^2}{n} - 2\,\bar{x}^2 + \bar{x}^2$$
+
+Les deux derniers termes se regroupent :
+
+$$V = \frac{x_1^2 + x_2^2 + \cdots + x_n^2}{n} - \bar{x}^2$$
+
+**Conclusion.** La variance est la moyenne des carrés, moins le carré de la moyenne. Elle est positive, car c'est une moyenne de carrés, donc $\sigma = \sqrt{V}$ existe. $V$ est en millimètres carrés quand les mesures sont en millimètres ; $\sigma$ revient au millimètre.
+
+**Source.** [J.-P. Lenoir, *Statistique descriptive*, cours de probabilités et statistiques, université Paris-Saclay, partie « La variance », théorème de Koenig](https://www.imo.universite-paris-saclay.fr/~pierre.pansu/web_ifips/Statistique_descriptive_ch1.pdf)
+
+:::
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -269,6 +403,10 @@ $$\sigma = \sqrt{\frac{0{,}0016}{5}} = \sqrt{0{,}00032} \approx 0{,}0179 \text{ 
 >
 > C'est une **valeur de la série** : celle dont le rang est le quart de $n$, arrondi à l'entier supérieur, une fois les valeurs rangées. Pour les 12 temps de cycle, $Q_1 = 42$ s, et non 42,75 s (milieu de 41 et 44,5).
 
+> **Piège n°4** : faire la moyenne des moyennes de groupes d'effectifs différents. Une équipe a produit 120 axes de moyenne 25,02 mm, une autre 80 axes de moyenne 24,97 mm. La moyenne des 200 axes est 25,00 mm, et non 24,995 mm. Chaque moyenne compte autant de fois que son effectif.
+
+> **Piège n°5** : lire une médiane dans un tableau sans regarder les effectifs. Le milieu de la liste des valeurs 0, 1, 2, 3, 4 est 2. Pourtant, si les effectifs sont 5, 7, 4, 3 et 1, la médiane est 1. Il faut chercher le rang du milieu dans les effectifs cumulés.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -297,15 +435,23 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Raisonnement.** Démonstration directe : on applique les définitions de la moyenne, de la médiane et de l'étendue.
 
-**Étape 1, la moyenne.** On additionne les six mesures et on divise par 6 :
+**Étape 1, les formules.** La moyenne est la somme des $n$ mesures divisée par leur nombre :
 
-$$\bar{x} = \frac{2{,}03 + 2{,}00 + 1{,}98 + 2{,}01 + 2{,}05 + 1{,}99}{6} = \frac{12{,}06}{6} = 2{,}01 \text{ mm}$$
+$$\bar{x} = \frac{x_1 + x_2 + \cdots + x_n}{n}$$
 
-**Étape 2, la médiane.** On range : 1,98 ; 1,99 ; 2,00 ; 2,01 ; 2,03 ; 2,05. Comme $n = 6$ est pair, la médiane est la moyenne des valeurs de rangs 3 et 4 :
+Ici $n$ est pair. Une fois les valeurs rangées, la médiane est la moyenne des deux valeurs du milieu, de rangs $\frac{n}{2}$ et $\frac{n}{2} + 1$. L'étendue est l'écart entre les valeurs extrêmes :
 
-$$\text{Me} = \frac{2{,}00 + 2{,}01}{2} = 2{,}005 \text{ mm}$$
+$$e = x_{\max} - x_{\min}$$
 
-**Étape 3, l'étendue.** C'est l'écart entre la plus grande et la plus petite valeur :
+**Étape 2, la moyenne en nombres.** On additionne les six mesures et on divise par 6 :
+
+$$\frac{2{,}03 + 2{,}00 + 1{,}98 + 2{,}01 + 2{,}05 + 1{,}99}{6} = \frac{12{,}06}{6} = 2{,}01 \text{ mm}$$
+
+**Étape 3, la médiane en nombres.** On range : 1,98 ; 1,99 ; 2,00 ; 2,01 ; 2,03 ; 2,05. Les rangs du milieu sont 3 et 4 :
+
+$$\frac{2{,}00 + 2{,}01}{2} = 2{,}005 \text{ mm}$$
+
+**Étape 4, l'étendue en nombres.**
 
 $$2{,}05 - 1{,}98 = 0{,}07 \text{ mm}$$
 
@@ -371,15 +517,21 @@ Une visseuse produit des couples de serrage mesurés (N·m) : 8,2 · 7,9 · 8,1 
 
 **Raisonnement.** Démonstration directe : on calcule les trois indicateurs avec puis sans la valeur aberrante, et on compare.
 
-**Étape 1.** Avec les cinq valeurs :
+**Étape 1, les formules.** Les deux séries se traitent avec les mêmes définitions :
 
-$$\bar{x} = \frac{44{,}7}{5} = 8{,}94 \text{ N·m}$$
+$$\bar{x} = \frac{x_1 + x_2 + \cdots + x_n}{n} \qquad e = x_{\max} - x_{\min}$$
+
+La médiane est la valeur de rang $\frac{n + 1}{2}$ si $n$ est impair, et la moyenne des deux valeurs du milieu si $n$ est pair.
+
+**Étape 2, avec les cinq valeurs.** La somme vaut 44,7 N·m :
+
+$$\frac{44{,}7}{5} = 8{,}94 \text{ N·m}$$
 
 Rangées : 7,9 ; 8,0 ; 8,1 ; 8,2 ; 12,5. L'effectif est impair, la médiane est la 3e valeur : 8,1 N·m. L'étendue vaut $12{,}5 - 7{,}9 = 4{,}6$ N·m.
 
-**Étape 2.** Sans 12,5 :
+**Étape 3, sans 12,5.** Il reste quatre valeurs, de somme 32,2 N·m :
 
-$$\bar{x} = \frac{32{,}2}{4} = 8{,}05 \text{ N·m}$$
+$$\frac{32{,}2}{4} = 8{,}05 \text{ N·m}$$
 
 L'effectif est pair, la médiane est la moyenne des 2e et 3e valeurs :
 
@@ -462,21 +614,29 @@ print(f"entre x̄ − σ et x̄ + σ : {dedans} pièces sur {n} ({dedans / n:.0%
 
 **On cherche.** La moyenne, la médiane, les quartiles, puis l'écart type.
 
-**Raisonnement.** Démonstration directe : les écarts à 25,00 simplifient la moyenne, les effectifs cumulés donnent la médiane et les quartiles.
+**Raisonnement.** Démonstration directe : les écarts à une valeur centrale simplifient la moyenne, les effectifs cumulés donnent la médiane et les quartiles.
 
-**Étape 1.** En écarts à 25,00, en centièmes, la somme pondérée vaut :
+**Étape 1, la moyenne avec les écarts.** On choisit une valeur $c$ et on pose $d_i = x_i - c$, d'effectif $n_i$. Chaque mesure vaut $c + d_i$, donc :
+
+$$\bar{x} = c + \frac{n_1 d_1 + n_2 d_2 + \cdots + n_k d_k}{n}$$
+
+**Étape 2, l'écart type avec les écarts.** Si $\bar{x} = c$, les $d_i$ sont les écarts à la moyenne :
+
+$$\sigma = \sqrt{\frac{n_1 d_1^2 + n_2 d_2^2 + \cdots + n_k d_k^2}{n}}$$
+
+**Étape 3, la moyenne en nombres.** On prend 25,00 pour valeur centrale. En centièmes, la somme pondérée des écarts vaut :
 
 $$-3 - 4 - 4 + 0 + 4 + 4 + 3 = 0$$
 
-donc $\bar{x} = 25{,}00$ mm.
+La moyenne est donc la valeur centrale, 25,00 mm.
 
-**Étape 2.** Les effectifs cumulés croissants sont 1 ; 3 ; 7 ; 13 ; 17 ; 19 ; 20. Les 10e et 11e valeurs valent 25,00 : la médiane est 25,00 mm.
+**Étape 4, la médiane et les quartiles en nombres.** Les effectifs cumulés croissants sont 1 ; 3 ; 7 ; 13 ; 17 ; 19 ; 20. Les 10e et 11e valeurs valent 25,00 : la médiane est 25,00 mm.
 
-**Étape 3.** Le quart de 20 est 5 et la 5e valeur est 24,99 : $Q_1 = 24{,}99$ mm. Les trois quarts de 20 font 15 et la 15e valeur est 25,01 : $Q_3 = 25{,}01$ mm. L'écart interquartile vaut 0,02 mm.
+Le quart de 20 est 5 et la 5e valeur est 24,99 : $Q_1 = 24{,}99$ mm. Les trois quarts de 20 font 15 et la 15e valeur est 25,01 : $Q_3 = 25{,}01$ mm. L'écart interquartile vaut 0,02 mm.
 
-**Étape 4.** La somme pondérée des carrés des écarts vaut 42 centièmes au carré, donc :
+**Étape 5, l'écart type en nombres.** La somme pondérée des carrés des écarts vaut 42 centièmes au carré :
 
-$$\sigma = \sqrt{\frac{42}{20}} \approx 1{,}45 \text{ centième}$$
+$$\sqrt{\frac{42}{20}} \approx 1{,}45 \text{ centième}$$
 
 **Conclusion.** $\bar{x} = 25{,}00$ mm, médiane 25,00 mm, $Q_1 = 24{,}99$ mm, $Q_3 = 25{,}01$ mm, et $\sigma \approx 0{,}0145$ mm ; 14 pièces sur 20 sont entre $\bar{x} - \sigma$ et $\bar{x} + \sigma$.
 
@@ -532,17 +692,25 @@ print(f"médiane {mediane:.2f} ; Q1 {q1:.2f} ; Q3 {q3:.2f} ; écart interquartil
 
 **Raisonnement.** Démonstration directe : moyenne pondérée par les effectifs, puis lecture des rangs dans les effectifs cumulés.
 
-**Étape 1, la moyenne.** Chaque valeur compte autant de fois que son effectif :
+**Étape 1, les formules.** Chaque valeur $v_i$ compte autant de fois que son effectif $n_i$ :
 
-$$\bar{x} = \frac{0 \times 5 + 1 \times 7 + 2 \times 4 + 3 \times 3 + 4 \times 1}{20} = \frac{28}{20} = 1{,}4$$
+$$\bar{x} = \frac{n_1 v_1 + n_2 v_2 + \cdots + n_k v_k}{n}$$
 
-**Étape 2, les effectifs cumulés.** On additionne les effectifs de gauche à droite : 5, puis $5 + 7 = 12$, puis 16, 19 et 20.
+La part des jours qui ont au plus $v$ défauts est l'effectif cumulé $N_v$ divisé par l'effectif total :
 
-**Étape 3, la médiane.** $n = 20$ est pair : la médiane est la moyenne des valeurs de rangs 10 et 11. Les rangs 6 à 12 valent 1, donc la médiane vaut 1.
+$$f = \frac{N_v}{n}$$
 
-**Étape 4, les quartiles.** Le quart de 20 est 5 : $Q_1$ est la valeur de rang 5, qui vaut 0 (rangs 1 à 5). Les trois quarts de 20 font 15 : $Q_3$ est la valeur de rang 15, qui vaut 2 (rangs 13 à 16).
+**Étape 2, la moyenne en nombres.** On remplace les valeurs et les effectifs :
 
-**Étape 5, l'objectif.** Les jours à 0 ou 1 défaut sont au nombre de 12, l'effectif cumulé sous la valeur 1 :
+$$\frac{0 \times 5 + 1 \times 7 + 2 \times 4 + 3 \times 3 + 4 \times 1}{20} = \frac{28}{20} = 1{,}4$$
+
+**Étape 3, les effectifs cumulés.** On additionne les effectifs de gauche à droite : 5, puis $5 + 7 = 12$, puis 16, 19 et 20.
+
+**Étape 4, la médiane.** L'effectif 20 est pair : la médiane est la moyenne des valeurs de rangs 10 et 11. Les rangs 6 à 12 valent 1, donc la médiane vaut 1.
+
+**Étape 5, les quartiles.** Le quart de 20 est 5 : $Q_1$ est la valeur de rang 5, qui vaut 0 (rangs 1 à 5). Les trois quarts de 20 font 15 : $Q_3$ est la valeur de rang 15, qui vaut 2 (rangs 13 à 16).
+
+**Étape 6, l'objectif.** Les jours à 0 ou 1 défaut sont au nombre de 12, l'effectif cumulé sous la valeur 1 :
 
 $$\frac{12}{20} = 0{,}6 = 60\ \%$$
 
@@ -601,23 +769,27 @@ print(f"au plus un défaut : {fr(100 * share, 0)} % des jours ; objectif atteint
 
 **Raisonnement.** Démonstration directe : une moyenne multipliée par son effectif redonne la somme des valeurs ; on additionne les sommes, puis on divise par l'effectif total.
 
-**Étape 1, les sommes.** La somme des diamètres d'une équipe est son effectif fois sa moyenne :
+**Étape 1, la moyenne de deux groupes.** On note $n_1$ et $n_2$ les effectifs, $\bar{x}_1$ et $\bar{x}_2$ les moyennes. La somme des valeurs d'un groupe est son effectif fois sa moyenne :
 
-$$120 \times 25{,}02 = 3\,002{,}4 \text{ mm} \qquad 80 \times 24{,}97 = 1\,997{,}6 \text{ mm}$$
+$$\bar{x} = \frac{n_1\bar{x}_1 + n_2\bar{x}_2}{n_1 + n_2}$$
 
-**Étape 2, la moyenne des 200 axes.** On divise la somme totale par l'effectif total :
+**Étape 2, la moyenne du troisième groupe.** On veut la moyenne $M$ sur les trois groupes, avec $n_3$ axes de nuit. On écrit l'égalité des sommes :
 
-$$\bar{x} = \frac{3\,002{,}4 + 1\,997{,}6}{200} = \frac{5\,000}{200} = 25{,}00 \text{ mm}$$
+$$n_1\bar{x}_1 + n_2\bar{x}_2 + n_3 m = (n_1 + n_2 + n_3)M$$
+
+On retranche la somme des deux premiers groupes, puis on divise par $n_3$ :
+
+$$m = \frac{(n_1 + n_2 + n_3)M - (n_1\bar{x}_1 + n_2\bar{x}_2)}{n_3}$$
+
+**Étape 3, les 200 axes en nombres.** Les sommes valent $120 \times 25{,}02 = 3\,002{,}4$ mm et $80 \times 24{,}97 = 1\,997{,}6$ mm :
+
+$$\frac{3\,002{,}4 + 1\,997{,}6}{200} = \frac{5\,000}{200} = 25{,}00 \text{ mm}$$
 
 La demi-somme 24,995 mm donnerait autant de poids aux 80 axes qu'aux 120 : elle est fausse.
 
-**Étape 3, la nuit.** On veut une moyenne de 25,01 mm sur 250 axes, donc une somme de $250 \times 25{,}01 = 6\,252{,}5$ mm. On écrit l'égalité des sommes :
+**Étape 4, la nuit en nombres.** La somme voulue sur 250 axes est $250 \times 25{,}01 = 6\,252{,}5$ mm :
 
-$$5\,000 + 50\,m = 6\,252{,}5$$
-
-On retranche 5 000 aux deux membres, puis on divise par 50 :
-
-$$m = \frac{1\,252{,}5}{50} = 25{,}05 \text{ mm}$$
+$$\frac{6\,252{,}5 - 5\,000}{50} = \frac{1\,252{,}5}{50} = 25{,}05 \text{ mm}$$
 
 **Conclusion.** Les 200 premiers axes ont une moyenne de 25,00 mm ; l'équipe de nuit doit obtenir 25,05 mm de moyenne pour que la journée soit à 25,01 mm.
 
@@ -721,19 +893,27 @@ for nom, x in machines.items():
 
 **Raisonnement.** Démonstration directe : on calcule les mêmes indicateurs pour les deux machines, puis on compare leur dispersion à la tolérance.
 
-**Étape 1.** Moyennes :
+**Étape 1, les formules.** Pour chaque machine, la moyenne et l'étendue sont :
 
-$$\bar{x}_A = \frac{200{,}00}{5} = 40{,}00 \text{ mm}$$
+$$\bar{x} = \frac{x_1 + x_2 + \cdots + x_n}{n} \qquad e = x_{\max} - x_{\min}$$
 
-De même pour la machine B :
+L'écart type (seconde) mesure la dispersion avec toutes les valeurs :
 
-$$\bar{x}_B = \frac{200{,}10}{5} = 40{,}02 \text{ mm}$$
+$$\sigma = \sqrt{\frac{(x_1 - \bar{x})^2 + \cdots + (x_n - \bar{x})^2}{n}}$$
 
-**Étape 2.** Séries rangées et rangs : le quart de 5 vaut 1,25, arrondi à l'entier supérieur : rang 2 pour $Q_1$ ; les trois quarts de 5 valent 3,75, arrondis à l'entier supérieur : rang 4 pour $Q_3$ ; la médiane est au rang 3. Pour A : $Q_1 = 39{,}99$, médiane 40,01, $Q_3 = 40{,}01$. Pour B : $Q_1 = 39{,}98$, médiane 40,05, $Q_3 = 40{,}06$.
+Presque toutes les pièces sont entre $\bar{x} - 3\sigma$ et $\bar{x} + 3\sigma$. On compare cette zone à la tolérance.
 
-**Étape 3.** Étendues : $40{,}02 - 39{,}97 = 0{,}05$ mm pour A et $40{,}09 - 39{,}92 = 0{,}17$ mm pour B. Écarts interquartiles : 0,02 mm pour A et 0,08 mm pour B.
+**Étape 2, les moyennes en nombres.** Les sommes valent 200,00 mm pour A et 200,10 mm pour B :
 
-**Étape 4 (seconde).** $\sigma_A \approx 0{,}018$ mm et $\sigma_B = \sqrt{0{,}0038} \approx 0{,}062$ mm, d'où les zones $40{,}00 \pm 0{,}054$ et $40{,}02 \pm 0{,}185$ mm ; seule celle de A est entre 39,90 et 40,10.
+$$\frac{200{,}00}{5} = 40{,}00 \text{ mm} \qquad \frac{200{,}10}{5} = 40{,}02 \text{ mm}$$
+
+**Étape 3, les rangs en nombres.** Le quart de 5 vaut 1,25, arrondi à l'entier supérieur : rang 2 pour $Q_1$. Les trois quarts de 5 valent 3,75 : rang 4 pour $Q_3$. La médiane est au rang 3.
+
+Pour A : $Q_1 = 39{,}99$, médiane 40,01, $Q_3 = 40{,}01$. Pour B : $Q_1 = 39{,}98$, médiane 40,05, $Q_3 = 40{,}06$.
+
+**Étape 4, la dispersion en nombres.** Étendues : $40{,}02 - 39{,}97 = 0{,}05$ mm pour A et $40{,}09 - 39{,}92 = 0{,}17$ mm pour B. Écarts interquartiles : 0,02 mm pour A et 0,08 mm pour B.
+
+**Étape 5, les écarts types en nombres (seconde).** On trouve environ 0,018 mm pour A et $\sqrt{0{,}0038} \approx 0{,}062$ mm pour B. Les zones sont $40{,}00 \pm 0{,}054$ et $40{,}02 \pm 0{,}185$ mm ; seule celle de A est entre 39,90 et 40,10.
 
 **Conclusion.** Les deux machines ont presque la même moyenne, mais B est trois à quatre fois plus dispersée : on usine la cote serrée sur la machine A.
 
@@ -799,29 +979,40 @@ for nom, x in machines.items():
 
 **Raisonnement.** Démonstration directe : on calcule les moyennes, on vérifie que leurs accroissements sont constants, puis on résout une équation du premier degré.
 
-**Étape 1, les moyennes.** On additionne les 5 mesures de chaque heure et on divise par 5 :
+**Étape 1, la fonction affine.** Si la moyenne augmente toujours de la même valeur $a$ d'une heure à la suivante, c'est une fonction affine du temps, d'ordonnée à l'origine $b = m(0)$ :
+
+$$m(t) = a\,t + b$$
+
+**Étape 2, l'instant limite.** On note $d$ l'écart maximal d'une pièce à la moyenne et $L$ la cote maximale.
+
+:::: calcul L'heure où la plus grosse pièce atteint la limite
+- [3] La plus grosse pièce mesure au plus $m(t) + d$. Elle atteint la limite quand :
+
+  $$a\,t + b + d = L$$
+
+- [4] On retranche $b + d$ aux deux membres :
+
+  $$a\,t = L - b - d$$
+
+- [1] On divise par $a$, qui n'est pas nul :
+
+  $$t = \frac{L - b - d}{a}$$
+
+::::
+
+**Étape 3, les moyennes en nombres.** On additionne les 5 mesures de chaque heure et on divise par 5 :
 
 $$\frac{99{,}90}{5} = 19{,}98 \qquad \frac{99{,}95}{5} = 19{,}99 \qquad \frac{100{,}00}{5} = 20{,}00 \qquad \frac{100{,}05}{5} = 20{,}01 \qquad \frac{100{,}10}{5} = 20{,}02$$
 
 Chaque étendue vaut 0,04 mm : par exemple, à 0 h, $20{,}00 - 19{,}96 = 0{,}04$. La plus petite mesure est 19,96 mm et la plus grande 20,04 mm, toutes deux entre 19,95 et 20,05 mm.
 
-**Étape 2, la fonction affine.** D'une heure à la suivante, la moyenne augmente toujours de 0,01 mm. Les accroissements sont égaux, donc $m$ est affine, de coefficient $a = 0{,}01$ mm/h et d'ordonnée à l'origine $b = m(0) = 19{,}98$ mm :
+**Étape 4, la fonction en nombres.** D'une heure à la suivante, la moyenne augmente toujours de 0,01 mm. Le coefficient vaut donc 0,01 mm/h et l'ordonnée à l'origine 19,98 mm.
 
-$$m(t) = 19{,}98 + 0{,}01\,t$$
+**Étape 5, l'instant limite en nombres.** On remplace dans la formule :
 
-**Étape 3, l'instant limite.** La plus grosse pièce mesure au plus $m(t) + 0{,}02$. Elle atteint le maxi quand :
+$$\frac{20{,}05 - 19{,}98 - 0{,}02}{0{,}01} = \frac{0{,}05}{0{,}01} = 5 \text{ h}$$
 
-$$19{,}98 + 0{,}01\,t + 0{,}02 = 20{,}05$$
-
-On retranche 20,00 aux deux membres :
-
-$$0{,}01\,t = 0{,}05$$
-
-On divise par 0,01 :
-
-$$t = 5 \text{ h}$$
-
-**Étape 4, le recentrage.** Un recentrage ramène $m$ à 19,98 mm, donc la plus petite pièce à 19,96 mm, au-dessus du mini. Les pièces restent conformes tant que $t < 5$ h après chaque recentrage ; en recentrant toutes les 4 heures, on garde une heure de marge.
+**Étape 6, le recentrage.** Un recentrage ramène la moyenne à 19,98 mm, donc la plus petite pièce à 19,96 mm, au-dessus du mini. Les pièces restent conformes pendant 5 h après chaque recentrage ; en recentrant toutes les 4 heures, on garde une heure de marge.
 
 **Conclusion.** $m(t) = 19{,}98 + 0{,}01\,t$ ; la plus grosse pièce atteindrait 20,05 mm à $t = 5$ h. Le régleur recentre l'outil toutes les 4 heures, à chaque mesure de 4 h.
 
@@ -894,6 +1085,12 @@ print(f"la plus grosse pièce atteint {fr(UPPER)} mm à t = {fr(limit, 1)} h")
 | Suivre l'usure d'un outil | moyennes horaires sur une droite affine | Exercice 7 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [J.-P. Lenoir, *Statistique descriptive*, université Paris-Saclay](https://www.imo.universite-paris-saclay.fr/~pierre.pansu/web_ifips/Statistique_descriptive_ch1.pdf) : preuves « La moyenne équilibre les écarts », « La moyenne avec les effectifs », « La médiane coupe la série en deux », « Le rang des quartiles », « La variance par les carrés ».
+
+## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Statistiques : tout le cours en vidéo](https://youtu.be/DtJAwfouGfY)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer et interpréter une moyenne](https://youtu.be/a-RRUlS_CR8)

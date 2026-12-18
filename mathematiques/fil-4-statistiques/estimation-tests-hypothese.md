@@ -139,6 +139,32 @@ Le nombre 1,96 vient de la loi $\mathcal{N}(0 \,; 1)$ : $P(-1{,}96 \leq Z \leq 1
 
 ![Vingt intervalles de confiance horizontaux, un par échantillon de 36 pièces, autour du vrai réglage μ = 25,000 en trait vert ; dix-neuf le traversent, le n° 9 (x̄ = 25,0049, en rouge) est entièrement à droite](img/est-ic.svg)
 
+::: demonstration D'où vient l'intervalle de confiance
+
+**Données.** $n$ pièces indépendantes de loi $\mathcal{N}(\mu \,; \sigma^2)$, avec $\sigma$ connu ; leur moyenne $\bar{X}$ ; un nombre $u$ tel que $P(-u \leq Z \leq u) = 1 - \alpha$ pour $Z \sim \mathcal{N}(0 \,; 1)$.
+
+**On cherche.** Un intervalle calculé sur l'échantillon, qui contient $\mu$ avec la probabilité $1 - \alpha$.
+
+**Raisonnement.** Démonstration directe : on standardise la moyenne, puis on isole $\mu$ dans la double inégalité.
+
+**Étape 1, la moyenne standardisée.** $\bar{X}$ suit la loi normale de moyenne $\mu$ et d'écart type $\frac{\sigma}{\sqrt{n}}$. Donc :
+
+$$P\left(-u \leq \frac{\bar{X} - \mu}{\sigma / \sqrt{n}} \leq u\right) = 1 - \alpha$$
+
+**Étape 2, isoler $\mu$.** On multiplie les trois membres par $\frac{\sigma}{\sqrt{n}}$, positif :
+
+$$-u\,\frac{\sigma}{\sqrt{n}} \leq \bar{X} - \mu \leq u\,\frac{\sigma}{\sqrt{n}}$$
+
+On retranche $\bar{X}$, puis on multiplie par $-1$, ce qui change le sens des inégalités :
+
+$$\bar{X} - u\,\frac{\sigma}{\sqrt{n}} \leq \mu \leq \bar{X} + u\,\frac{\sigma}{\sqrt{n}}$$
+
+**Conclusion.** L'intervalle de centre $\bar{X}$ et de demi-largeur $u\,\frac{\sigma}{\sqrt{n}}$ contient $\mu$ avec la probabilité $1 - \alpha$. Pour 95 %, $u$ vaut 1,96 environ. Ses bornes ont l'unité de la cote, par exemple le millimètre.
+
+**Source.** [Stéphane Ducay, *Estimation, intervalle de confiance, test statistique*, université de Picardie, 2011-2012, partie « Intervalle de confiance pour une moyenne »](https://www.lamfa.u-picardie.fr/ducay/Statistiques%2020112012/Cours%208.pdf)
+
+:::
+
 ## Estimer la variance : diviser par n − 1
 
 $$s^2 = \frac{1}{n-1}\sum_{i=1}^{n}\left(x_i - \bar{x}\right)^2$$
@@ -158,6 +184,32 @@ Les écarts sont mesurés par rapport à $\bar{x}$, qui est calculée sur les m�
 
 ![Deux barres : diviser par n donne en moyenne ≈ 0,795, sous la vraie variance 1 ; diviser par n − 1 donne ≈ 0,994, au niveau de la vraie variance](img/est-variance.svg)
 
+::: demonstration Pourquoi n − 1
+
+**Données.** $n$ mesures indépendantes $X_1, \ldots, X_n$, de moyenne $\mu$ et de variance $\sigma^2$ ; leur moyenne $\bar{X}$.
+
+**On cherche.** L'espérance de la somme $S = (X_1 - \bar{X})^2 + \cdots + (X_n - \bar{X})^2$.
+
+**Raisonnement.** Démonstration directe : on fait apparaître la vraie moyenne $\mu$, puis on prend l'espérance.
+
+**Étape 1, comparer à $\mu$.** On écrit $X_i - \mu = (X_i - \bar{X}) + (\bar{X} - \mu)$. On élève au carré et on additionne. La somme des $X_i - \bar{X}$ est nulle, donc le double produit disparaît :
+
+$$\sum_{i=1}^{n}(X_i - \mu)^2 = S + n\,(\bar{X} - \mu)^2$$
+
+**Étape 2, prendre l'espérance.** L'espérance de $(X_i - \mu)^2$ est la variance $\sigma^2$. Celle de $(\bar{X} - \mu)^2$ est la variance de la moyenne, $\frac{\sigma^2}{n}$ :
+
+$$n\,\sigma^2 = E(S) + n \times \frac{\sigma^2}{n}$$
+
+**Étape 3, isoler.** On retranche $\sigma^2$ aux deux membres :
+
+$$E(S) = (n - 1)\,\sigma^2$$
+
+**Conclusion.** En moyenne, $\frac{S}{n}$ vaut $\frac{n - 1}{n}\sigma^2$, un peu trop petit, alors que $\frac{S}{n - 1}$ vaut exactement $\sigma^2$. C'est pourquoi $s^2$ se divise par $n - 1$ ; son unité est le carré de celle de la cote.
+
+**Source.** [Stéphane Ducay, *Estimation, intervalle de confiance, test statistique*, université de Picardie, 2011-2012, partie « Moyenne et variance d'échantillon »](https://www.lamfa.u-picardie.fr/ducay/Statistiques%2020112012/Cours%208.pdf)
+
+:::
+
 ## L'intervalle de confiance d'une fréquence
 
 Sur $n$ pièces dont une proportion $f$ est défectueuse, le vrai taux de rebut $p$ est encadré à 95 % par
@@ -165,6 +217,32 @@ Sur $n$ pièces dont une proportion $f$ est défectueuse, le vrai taux de rebut 
 $$IC_{95} = \left[f - 1{,}96\sqrt{\frac{f(1-f)}{n}} \ ;\ f + 1{,}96\sqrt{\frac{f(1-f)}{n}}\right]$$
 
 C'est la même formule que pour une moyenne : l'écart type d'un nombre de défectueuses $\sqrt{np(1-p)}$ (loi binomiale), divisé par $n$, donne celui d'une fréquence. L'exercice 2 en trace la demi-largeur en fonction de $n$.
+
+::: demonstration L'écart type d'une fréquence
+
+**Données.** $n$ pièces indépendantes, chacune défectueuse avec la probabilité $p$ ; $X$ est le nombre de défectueuses et $F = \frac{X}{n}$ leur fréquence.
+
+**On cherche.** La moyenne et l'écart type de $F$, puis l'intervalle de confiance de $p$.
+
+**Raisonnement.** Démonstration directe : on divise par $n$ les résultats de la loi binomiale.
+
+**Étape 1, la loi binomiale.** Le nombre $X$ suit $\mathcal{B}(n \,; p)$ : sa moyenne est $np$, sa variance $np(1 - p)$.
+
+**Étape 2, la fréquence.** Diviser par $n$ divise la moyenne par $n$ et la variance par $n^2$ :
+
+$$E(F) = p \qquad V(F) = \frac{n\,p(1 - p)}{n^2} = \frac{p(1 - p)}{n}$$
+
+L'écart type de $F$ est la racine carrée de $V(F)$.
+
+**Étape 3, l'intervalle.** Quand $n$ est grand, la loi binomiale est proche d'une loi normale. On refait alors le calcul de l'intervalle d'une moyenne. On ne connaît pas $p$ dans l'écart type : on le remplace par la fréquence observée $f$ :
+
+$$f - u\sqrt{\frac{f(1 - f)}{n}} \leq p \leq f + u\sqrt{\frac{f(1 - f)}{n}}$$
+
+**Conclusion.** C'est l'intervalle annoncé, avec $u$ égal à 1,96 environ pour 95 %. Il est approché, et demande $n$ grand. Ses bornes sont des proportions, sans unité.
+
+**Source.** [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014, parties « Loi binomiale » et « Théorème central limite »](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf)
+
+:::
 
 ## Le test sur une moyenne
 
@@ -182,6 +260,32 @@ Si $|Z| \leq 1{,}96$, on garde $H_0$. Si $|Z| > 1{,}96$, on rejette $H_0$ au seu
 - **Interprétation.** On ne rejette à tort une machine correcte que dans 5 % des cas : c'est le **seuil** du test.
 
 ![Courbe N(0 ; 1) : zone d'acceptation verte de 95 % entre −1,96 et 1,96, deux zones de rejet rouges de 2,5 % chacune au-delà](img/est-test.svg)
+
+::: demonstration Le risque de rejeter à tort
+
+**Données.** $\bar{X}$ suit la loi normale de moyenne $\mu$ et d'écart type $\frac{\sigma}{\sqrt{n}}$ ; hypothèse $H_0 : \mu = \mu_0$ ; on rejette $H_0$ si $|Z| > u$.
+
+**On cherche.** La probabilité de rejeter $H_0$ alors qu'elle est vraie.
+
+**Raisonnement.** Démonstration directe : on suppose $H_0$ vraie, et on calcule l'aire des deux queues.
+
+**Étape 1, la loi de $Z$ sous $H_0$.** Si $\mu = \mu_0$, retrancher $\mu_0$ et diviser par l'écart type standardise la moyenne :
+
+$$Z = \frac{\bar{X} - \mu_0}{\sigma / \sqrt{n}} \sim \mathcal{N}(0 \,; 1)$$
+
+**Étape 2, les deux queues.** L'événement $|Z| > u$ est le contraire de $-u \leq Z \leq u$ :
+
+$$P(|Z| > u) = 1 - P(-u \leq Z \leq u) = \alpha$$
+
+**Étape 3, le lien avec l'intervalle.** La condition $|Z| \leq u$ s'écrit aussi :
+
+$$\bar{X} - u\,\frac{\sigma}{\sqrt{n}} \leq \mu_0 \leq \bar{X} + u\,\frac{\sigma}{\sqrt{n}}$$
+
+**Conclusion.** Le risque de fausse alerte est exactement le seuil $\alpha$ choisi : 5 % pour $u$ égal à 1,96 environ. On garde $H_0$ quand la cible $\mu_0$ est dans l'intervalle de confiance. $Z$ est un nombre sans unité.
+
+**Source.** [Stéphane Ducay, *Estimation, intervalle de confiance, test statistique*, université de Picardie, 2011-2012, partie « Test de conformité pour une moyenne »](https://www.lamfa.u-picardie.fr/ducay/Statistiques%2020112012/Cours%208.pdf)
+
+:::
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -262,6 +366,10 @@ print(f"Z = {(xbar - target) / e:.1f}".replace(".", ","))
 >
 > Et « garder $H_0$ » ne prouve pas que la machine est centrée : l'échantillon ne permet seulement pas d'affirmer le contraire.
 
+> **Piège n°4** : confondre un écart « significatif » et un écart important. Sur 10 000 pièces avec $\sigma = 0{,}012$ mm, un décalage de 0,0003 mm donne $Z = 2{,}5$ : le test rejette $H_0$. Pourtant, ce décalage ne gêne personne. Après le test, on compare toujours l'écart à la tolérance.
+
+> **Piège n°5** : utiliser la formule d'une fréquence avec trop peu de défauts. Avec 1 pièce défectueuse sur 50, la formule donne un intervalle de −0,019 à 0,059. Un taux de rebut négatif n'existe pas. Il faut au moins 5 pièces défectueuses et 5 bonnes dans l'échantillon.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -290,15 +398,21 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Raisonnement.** Démonstration directe : on applique la formule de l'intervalle de confiance d'une moyenne, $\sigma$ étant connu.
 
-**Étape 1, l'écart type de la moyenne.** On divise $\sigma$ par la racine de l'effectif :
+**Étape 1, la formule.** Avec $u$ la borne de la loi $\mathcal{N}(0 \,; 1)$ au niveau choisi, la demi-largeur est :
 
-$$\frac{\sigma}{\sqrt{n}} = \frac{0{,}018}{\sqrt{36}} = \frac{0{,}018}{6} = 0{,}003 \text{ mm}$$
+$$d = u\,\frac{\sigma}{\sqrt{n}}$$
 
-**Étape 2, l'intervalle.** La demi-largeur vaut $1{,}96 \times 0{,}003 = 0{,}00588$ mm :
+L'intervalle va de $\bar{x} - d$ à $\bar{x} + d$.
 
-$$IC_{95} = [40{,}012 - 0{,}00588 \,;\, 40{,}012 + 0{,}00588] \approx [40{,}0061 \,;\, 40{,}0179]$$
+**Étape 2, l'écart type de la moyenne en nombres.**
 
-**Étape 3, la cible.** $40{,}000 < 40{,}0061$ : la cible est sous la borne basse.
+$$\frac{0{,}018}{\sqrt{36}} = \frac{0{,}018}{6} = 0{,}003 \text{ mm}$$
+
+**Étape 3, l'intervalle en nombres.** À 95 %, la borne vaut 1,96, donc la demi-largeur vaut $1{,}96 \times 0{,}003 = 0{,}00588$ mm :
+
+$$40{,}012 - 0{,}00588 \approx 40{,}0061 \qquad 40{,}012 + 0{,}00588 \approx 40{,}0179$$
+
+**Étape 4, la cible.** $40{,}000 < 40{,}0061$ : la cible est sous la borne basse.
 
 **Conclusion.** $IC_{95} \approx [40{,}0061 \,; 40{,}0179]$ mm ne contient pas 40,000 mm : au niveau de 95 %, la machine est décalée vers le haut.
 
@@ -370,21 +484,35 @@ Sur 400 pièces contrôlées, 28 sont défectueuses.
 
 **Raisonnement.** Démonstration directe : la formule de l'intervalle de confiance, puis une inéquation en $n$.
 
-**Étape 1.** Fréquence observée :
+**Étape 1, la demi-largeur.** On note $k$ le nombre de défectueuses et $f = \frac{k}{n}$ leur fréquence. Au niveau choisi, de borne $u$ :
 
-$$f = \frac{28}{400} = 0{,}07$$
+$$d = u\sqrt{\frac{f(1 - f)}{n}}$$
 
-**Étape 2.** Avec $n \geq 30$, $nf \geq 5$ et $n(1 - f) \geq 5$, l'intervalle de confiance à 95 % est $f \pm 1{,}96\sqrt{\frac{f(1-f)}{n}}$, de demi-largeur
+**Étape 2, la taille de l'échantillon.** On veut $d \leq e$. On élève au carré, les deux membres étant positifs :
+
+$$\frac{u^2 f(1 - f)}{n} \leq e^2$$
+
+On multiplie par $n$ et on divise par $e^2$, positifs :
+
+$$n \geq \frac{u^2 f(1 - f)}{e^2}$$
+
+**Étape 3, la fréquence en nombres.**
+
+$$\frac{28}{400} = 0{,}07$$
+
+Il y a 28 défectueuses et 372 bonnes, plus de 5 de chaque : la formule s'applique.
+
+**Étape 4, l'intervalle en nombres.**
 
 $$1{,}96 \times \sqrt{\frac{0{,}07 \times 0{,}93}{400}} \approx 0{,}025$$
 
-d'où $IC_{95} = [0{,}045 \,; 0{,}095]$.
+L'intervalle va donc de 0,045 à 0,095.
 
-**Étape 3.** On résout $1{,}96\sqrt{\frac{0{,}0651}{n}} \leq 0{,}0125$ :
+**Étape 5, la taille en nombres.** On a $0{,}07 \times 0{,}93 = 0{,}0651$ :
 
-$$n \geq \frac{1{,}96^2 \times 0{,}0651}{0{,}0125^2} \approx 1600{,}6$$
+$$\frac{1{,}96^2 \times 0{,}0651}{0{,}0125^2} \approx 1\,600{,}6$$
 
-**Conclusion.** $f = 0{,}07$, $IC_{95} = [0{,}045 \,; 0{,}095]$, et il faut contrôler au moins 1601 pièces (environ quatre fois plus) pour une demi-largeur de 0,0125.
+**Conclusion.** $f = 0{,}07$, $IC_{95} = [0{,}045 \,; 0{,}095]$, et il faut contrôler au moins 1 601 pièces (environ quatre fois plus) pour une demi-largeur de 0,0125.
 
 :::
 
@@ -442,15 +570,23 @@ print(f"Z = {Z:.2f}, probabilité bilatérale = {p:.4f}".replace(".", ","))
 
 **Raisonnement.** Démonstration directe : sous $H_0$, on calcule la statistique du test, puis on applique la règle de décision.
 
-**Étape 1.** Sous $H_0$, $\bar{X}$ suit $\mathcal{N}\left(12{,}000 \,; \frac{\sigma^2}{n}\right)$, d'écart type
+**Étape 1, la statistique du test.** Sous $H_0$, la moyenne $\bar{X}$ est normale, de moyenne $\mu_0$ et d'écart type $\frac{\sigma}{\sqrt{n}}$. On standardise :
+
+$$Z = \frac{\bar{x} - \mu_0}{\sigma / \sqrt{n}}$$
+
+**Étape 2, la règle de décision.** Le test est bilatéral : on rejette $H_0$ si $|Z| > u$. La probabilité critique est l'aire des deux queues au-delà de $|Z|$ :
+
+$$p_c = 2\,\big(1 - \Phi(|Z|)\big)$$
+
+**Étape 3, l'écart type de la moyenne en nombres.**
 
 $$\frac{0{,}008}{\sqrt{16}} = 0{,}002 \text{ mm}$$
 
-**Étape 2.** Statistique du test :
+**Étape 4, la statistique en nombres.**
 
-$$Z = \frac{12{,}005 - 12{,}000}{0{,}002} = 2{,}5$$
+$$\frac{12{,}005 - 12{,}000}{0{,}002} = 2{,}5$$
 
-**Étape 3.** Règle de décision au seuil 5 % (test bilatéral) : on rejette $H_0$ si $|Z| > 1{,}96$. Ici $2{,}5 > 1{,}96$. La probabilité critique vaut $2 \times (1 - \Phi(2{,}5)) \approx 0{,}0124$.
+**Étape 5, la décision.** Au seuil de 5 %, la borne vaut 1,96, et $2{,}5 > 1{,}96$. La probabilité critique vaut environ 0,0124, sous 0,05.
 
 **Conclusion.** Comme $Z = 2{,}5 > 1{,}96$, on rejette $H_0$ au seuil de 5 % : le réglage a bougé, on le corrige de −0,005 mm.
 
@@ -496,19 +632,25 @@ print(f"Z = {round(Z, 2)} ; rejet : {'oui' if abs(Z) > 1.96 else 'non'} ; probab
 
 **Raisonnement.** Démonstration directe : on applique la formule de l'intervalle de confiance d'une fréquence et on regarde où tombe 2 %.
 
-**Étape 1, la fréquence.** On divise le nombre de défectueux par l'effectif :
+**Étape 1, les formules.** Avec $k$ défectueux sur $n$ joints, la fréquence est $f = \frac{k}{n}$. La demi-largeur de l'intervalle est :
 
-$$f = \frac{17}{500} = 0{,}034$$
+$$d = u\sqrt{\frac{f(1 - f)}{n}}$$
 
-**Étape 2, l'intervalle.** On calcule la demi-largeur :
+Si $n$ double et que $f$ reste la même, $d$ est divisée par $\sqrt{2}$.
+
+**Étape 2, la fréquence en nombres.**
+
+$$\frac{17}{500} = 0{,}034$$
+
+**Étape 3, l'intervalle en nombres.**
 
 $$1{,}96\sqrt{\frac{0{,}034 \times 0{,}966}{500}} \approx 1{,}96 \times 0{,}00810 \approx 0{,}0159$$
 
-D'où $IC_{95} \approx [0{,}034 - 0{,}0159 \,; 0{,}034 + 0{,}0159] = [0{,}0181 \,; 0{,}0499]$.
+L'intervalle va de $0{,}034 - 0{,}0159 = 0{,}0181$ à $0{,}034 + 0{,}0159 = 0{,}0499$.
 
-**Étape 3, la position de 2 %.** $0{,}0181 \leq 0{,}02 \leq 0{,}0499$ : le taux annoncé est compatible avec l'échantillon.
+**Étape 4, la position de 2 %.** $0{,}0181 \leq 0{,}02 \leq 0{,}0499$ : le taux annoncé est compatible avec l'échantillon.
 
-**Étape 4, avec 1 000 joints.** La fréquence reste $34 / 1\,000 = 0{,}034$, et l'effectif double :
+**Étape 5, avec 1 000 joints.** La fréquence reste $34 / 1\,000 = 0{,}034$, et l'effectif double :
 
 $$1{,}96\sqrt{\frac{0{,}034 \times 0{,}966}{1\,000}} \approx 0{,}0112$$
 
@@ -569,23 +711,33 @@ for defective, size in SAMPLES:
 
 **On cherche.** $\bar{x}$, $s$, la statistique $Z$ et la décision.
 
-**Raisonnement.** Démonstration directe : estimation de la moyenne et de la variance, puis test sur une moyenne avec $s$ à la place de $\sigma$, licite car $n \geq 30$.
+**Raisonnement.** Démonstration directe : estimation de la moyenne et de la variance, puis test sur une moyenne avec $s$ à la place de $\sigma$, permis car $n \geq 30$.
 
-**Étape 1, la moyenne.** On divise la somme par l'effectif :
+**Étape 1, les estimations.** On note $S$ la somme des carrés des écarts :
 
-$$\bar{x} = \frac{480{,}200}{40} = 12{,}005 \text{ mm}$$
+$$\bar{x} = \frac{x_1 + x_2 + \cdots + x_n}{n} \qquad s = \sqrt{\frac{S}{n - 1}}$$
 
-**Étape 2, l'écart type.** On divise la somme des carrés des écarts par $n - 1 = 39$ :
+**Étape 2, la statistique du test.** Sous $H_0 : \mu = \mu_0$, on compte l'écart en écarts types de la moyenne :
 
-$$s^2 = \frac{0{,}00312}{39} = 0{,}00008 \qquad s = \sqrt{0{,}00008} \approx 0{,}00894 \text{ mm}$$
+$$Z = \frac{\bar{x} - \mu_0}{s / \sqrt{n}}$$
 
-**Étape 3, la statistique du test.** L'écart type de la moyenne vaut $s / \sqrt{40} \approx 0{,}001414$ mm :
+On rejette $H_0$ si $|Z|$ dépasse la borne $u$ du seuil choisi.
 
-$$Z = \frac{\bar{x} - \mu_0}{s / \sqrt{n}} = \frac{12{,}005 - 12{,}000}{0{,}001414} \approx 3{,}54$$
+**Étape 3, la moyenne en nombres.**
 
-**Étape 4, la décision.** $|Z| \approx 3{,}54 > 1{,}96$ : on rejette $H_0$ au seuil de 5 %. La probabilité critique vaut $2\,P(Z > 3{,}54) \approx 0{,}0004$.
+$$\frac{480{,}200}{40} = 12{,}005 \text{ mm}$$
 
-**Étape 5, la division par $n$.** $\sqrt{0{,}00312 / 40} \approx 0{,}00883$ mm, d'où $Z \approx 3{,}58$, toujours au-delà de 1,96.
+**Étape 4, l'écart type en nombres.** On divise par $40 - 1 = 39$ :
+
+$$\sqrt{\frac{0{,}00312}{39}} = \sqrt{0{,}00008} \approx 0{,}00894 \text{ mm}$$
+
+**Étape 5, la statistique en nombres.** L'écart type de la moyenne vaut $0{,}00894 / \sqrt{40} \approx 0{,}001414$ mm :
+
+$$\frac{12{,}005 - 12{,}000}{0{,}001414} \approx 3{,}54$$
+
+**Étape 6, la décision.** $3{,}54 > 1{,}96$ : on rejette $H_0$ au seuil de 5 %. La probabilité critique vaut environ 0,0004.
+
+**Étape 7, la division par 40.** On aurait $\sqrt{0{,}00312 / 40} \approx 0{,}00883$ mm, et une statistique de 3,58 environ, toujours au-delà de 1,96.
 
 **Conclusion.** $\bar{x} = 12{,}005$ mm, $s \approx 0{,}00894$ mm, $Z \approx 3{,}54$ : le réglage a bougé, et la décision ne dépend pas de la division par $n$ ou par $n - 1$.
 
@@ -681,13 +833,23 @@ for name, m, s in (("X", 18.002, 0.010), ("Y", 18.012, 0.006)):
 
 **Raisonnement.** Démonstration directe : les intervalles de confiance jugent le centrage, puis $6s$ comparé à la tolérance juge la dispersion.
 
-**Étape 1.** Avec $n = 50$ grand, l'intervalle de confiance à 95 % de la moyenne est $\bar{x} \pm 1{,}96 \frac{s}{\sqrt{n}}$ :
+**Étape 1, le centrage.** L'effectif $n$ est grand : on remplace $\sigma$ par $s$ dans la demi-largeur de l'intervalle :
 
-$$IC_X = [17{,}9992 \,; 18{,}0048] \qquad IC_Y = [18{,}0103 \,; 18{,}0137]$$
+$$d = u\,\frac{s}{\sqrt{n}}$$
 
-**Étape 2.** 18,000 appartient à $IC_X$ ($Z_X \approx 1{,}41$) mais pas à $IC_Y$ ($Z_Y \approx 14{,}1$) : X est centrée, Y est décentrée d'environ +0,012 mm.
+La machine est dite centrée si le milieu $m$ de la tolérance est entre $\bar{x} - d$ et $\bar{x} + d$.
 
-**Étape 3.** Dispersions comparées à l'intervalle de tolérance, de largeur 0,060 mm : $6s_X = 0{,}060$ mm et $6s_Y = 0{,}036$ mm.
+**Étape 2, la dispersion.** Presque toutes les pièces sont à moins de $3\sigma$ du réglage : elles occupent une largeur $6s$ environ. Elle doit rester plus petite que l'intervalle de tolérance.
+
+**Étape 3, les demi-largeurs en nombres.** Pour X, puis pour Y :
+
+$$1{,}96 \times \frac{0{,}010}{\sqrt{50}} \approx 0{,}0028 \text{ mm} \qquad 1{,}96 \times \frac{0{,}006}{\sqrt{50}} \approx 0{,}0017 \text{ mm}$$
+
+Les intervalles sont $[17{,}9992 \,; 18{,}0048]$ pour X et $[18{,}0103 \,; 18{,}0137]$ pour Y.
+
+**Étape 4, le centrage en nombres.** 18,000 est dans l'intervalle de X, à 1,41 écart type de la moyenne. Il n'est pas dans celui de Y, à 14,1 écarts types. X est centrée, Y est décentrée d'environ +0,012 mm.
+
+**Étape 5, la dispersion en nombres.** La tolérance a une largeur de 0,060 mm. Les pièces occupent $6 \times 0{,}010 = 0{,}060$ mm pour X et $6 \times 0{,}006 = 0{,}036$ mm pour Y.
 
 **Conclusion.** Y est plus précise ($6s_Y = 0{,}036$ mm contre $6s_X = 0{,}060$ mm) mais décentrée de +0,012 mm, ce qui se corrige par un décalage d'origine ; X est centrée mais sa dispersion remplit toute la tolérance : on choisit Y.
 
@@ -740,31 +902,49 @@ for name, m, s in (("X", 18.002, 0.010), ("Y", 18.012, 0.006)):
 
 **On cherche.** La zone d'acceptation pour $n = 16$, la probabilité d'alerte si $\mu = \mu_1$, la probabilité de détection en deux contrôles, puis le plus petit $n$ qui tient l'exigence.
 
-**Raisonnement.** Démonstration directe : loi de la moyenne sous le réglage décalé, standardisation, événement contraire sur deux épreuves indépendantes, puis résolution d'une inéquation en $\sqrt{n}$.
+**Raisonnement.** Démonstration directe : loi de la moyenne sous le réglage décalé, standardisation, événement contraire sur deux contrôles indépendants, puis résolution d'une inéquation en $\sqrt{n}$.
 
-**Étape 1, la zone d'acceptation.** Avec $n = 16$, $\sigma / \sqrt{n} = 0{,}008 / 4 = 0{,}002$ mm, et la demi-largeur vaut $1{,}96 \times 0{,}002 = 0{,}00392$ mm :
+**Étape 1, la zone d'acceptation.** Avec $u$ la borne du test, la limite haute est :
+
+$$L = \mu_0 + u\,\frac{\sigma}{\sqrt{n}}$$
+
+**Étape 2, la probabilité d'alerte.** On note $\delta = \mu_1 - \mu_0$ le décalage. Sous le réglage $\mu_1$, on standardise la limite haute :
+
+$$P(\bar{X} > L) = P\left(Z > u - \frac{\delta\sqrt{n}}{\sigma}\right)$$
+
+La limite basse est beaucoup plus loin de $\mu_1$ : sa probabilité est négligeable.
+
+**Étape 3, deux contrôles.** On note $a$ la probabilité d'alerte à un contrôle. Le décalage échappe à deux contrôles indépendants avec la probabilité $(1 - a)^2$. La probabilité de le détecter est donc :
+
+$$P_2 = 1 - (1 - a)^2$$
+
+**Étape 4, la taille minimale.** On note $v$ la borne telle que $P(Z > -v)$ soit l'exigence. Il faut :
+
+$$u - \frac{\delta\sqrt{n}}{\sigma} \leq -v$$
+
+On isole $\sqrt{n}$, puis on élève au carré, tout étant positif :
+
+$$n \geq \left(\frac{(u + v)\,\sigma}{\delta}\right)^2$$
+
+**Étape 5, la zone d'acceptation en nombres.** L'écart type de la moyenne vaut $0{,}008 / 4 = 0{,}002$ mm, et la demi-largeur $1{,}96 \times 0{,}002 = 0{,}00392$ mm :
 
 $$11{,}99608 \leq \bar{x} \leq 12{,}00392$$
 
-**Étape 2, la probabilité d'alerte.** Si $\mu = 12{,}006$, $\bar{x} \sim \mathcal{N}(12{,}006 \,; 0{,}002^2)$. On standardise la borne haute :
+**Étape 6, la probabilité d'alerte en nombres.** La limite haute est à :
 
-$$z = \frac{12{,}00392 - 12{,}006}{0{,}002} = -1{,}04$$
+$$\frac{12{,}00392 - 12{,}006}{0{,}002} = -1{,}04$$
 
-Donc $P(\bar{x} > 12{,}00392) = P(Z > -1{,}04) = P(Z < 1{,}04) \approx 0{,}851$. La borne basse est à $z = (11{,}99608 - 12{,}006) / 0{,}002 = -4{,}96$, de probabilité négligeable.
+L'aire à droite de $-1{,}04$ vaut environ 0,851. La limite basse est à $-4{,}96$ écarts types : négligeable.
 
-**Étape 3, deux contrôles.** Le décalage échappe à un contrôle avec la probabilité $1 - 0{,}851 = 0{,}149$. Les contrôles portent sur des axes différents, donc ils sont indépendants :
+**Étape 7, deux contrôles en nombres.**
 
-$$P(\text{détection en au plus 2 contrôles}) = 1 - 0{,}149^2 \approx 0{,}978$$
+$$1 - (1 - 0{,}851)^2 = 1 - 0{,}149^2 \approx 0{,}978$$
 
-**Étape 4, la taille minimale.** La borne haute vaut $12 + 1{,}96\,\sigma / \sqrt{n}$. En standardisant sous $\mu_1$, l'alerte haute a pour probabilité :
+**Étape 8, la taille en nombres.**
 
-$$P\left(Z > 1{,}96 - \frac{0{,}006\sqrt{n}}{0{,}008}\right)$$
+$$\left(\frac{(1{,}96 + 1{,}2816) \times 0{,}008}{0{,}006}\right)^2 \approx 4{,}322^2 \approx 18{,}68$$
 
-Elle vaut au moins 0,90 quand $1{,}96 - 0{,}006\sqrt{n} / 0{,}008 \leq -1{,}2816$. On isole $\sqrt{n}$ :
-
-$$\sqrt{n} \geq \frac{(1{,}96 + 1{,}2816) \times 0{,}008}{0{,}006} \approx 4{,}322$$
-
-On élève au carré, les deux membres étant positifs : $n \geq 18{,}68$. Le plus petit entier est 19. Contrôle : $P(Z > 1{,}96 - 0{,}006\sqrt{19} / 0{,}008) = P(Z > -1{,}309) \approx 0{,}905$.
+Le plus petit entier est 19. Contrôle : avec 19 axes, la limite haute est à $-1{,}309$ écart type, et l'alerte a une probabilité d'environ 0,905.
 
 **Conclusion.** Avec 16 axes, l'alerte n'a que 0,851 de chances de se déclencher au premier contrôle, et 0,978 en deux contrôles. Pour tenir 0,90 dès le premier contrôle, il faut mesurer 19 axes par heure.
 
@@ -839,6 +1019,13 @@ print(f"√n ≥ {fr(root)} ; n ≥ {fr(root ** 2, 2)} : n = {n_min}, alerte ≈
 | Recevoir une machine | centrage par IC, dispersion par $6s$ | Exercice 6 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Stéphane Ducay, *Estimation, intervalle de confiance, test statistique*, université de Picardie, 2011-2012](https://www.lamfa.u-picardie.fr/ducay/Statistiques%2020112012/Cours%208.pdf) : preuves « D'où vient l'intervalle de confiance », « Pourquoi n − 1 », « Le risque de rejeter à tort ».
+- [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf) : preuve « L'écart type d'une fréquence ».
+
+## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Estimer une proportion par un intervalle de confiance](https://youtu.be/cU5cJlCVAM8)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Taille d'échantillon suffisante pour estimer une proportion](https://youtu.be/ogmMVpkBVgs)

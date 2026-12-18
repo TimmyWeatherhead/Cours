@@ -192,6 +192,40 @@ $$P(A) = P(B) \times P_B(A) + P(\bar{B}) \times P_{\bar{B}}(A)$$
 
 ![1. Un carré d'aire 1 partagé en deux colonnes de largeurs 0,6 (A) et 0,4 (B), avec une fine bande rouge en bas de chacune : aires 0,012 et 0,020. 2. Les bandes rouges agrandies dix fois en hauteur ; la part de B dans l'aire rouge vaut 0,020 / 0,032 = 0,625](img/bin-aires.svg)
 
+::: demonstration La probabilité conditionnelle et les probabilités totales
+
+**Données.** $N$ pièces de même chance ; $b$ pièces réalisent $B$, avec $b \neq 0$ ; $c$ pièces réalisent $A$ et $B$ à la fois.
+
+**On cherche.** Les formules de $P_B(A)$, de $P(A \cap B)$ et de $P(A)$.
+
+**Raisonnement.** Démonstration directe : savoir que $B$ est réalisé, c'est compter seulement parmi les pièces de $B$.
+
+**Étape 1, compter parmi les pièces de $B$.** Si l'on sait que $B$ est réalisé, il reste $b$ pièces possibles. Parmi elles, $c$ réalisent $A$ :
+
+$$P_B(A) = \frac{c}{b}$$
+
+**Étape 2, revenir aux probabilités.** On divise le numérateur et le dénominateur par $N$ :
+
+$$P_B(A) = \frac{c / N}{b / N} = \frac{P(A \cap B)}{P(B)}$$
+
+**Étape 3, le chemin de l'arbre.** On multiplie les deux membres par $P(B)$ :
+
+$$P(A \cap B) = P(B) \times P_B(A)$$
+
+**Étape 4, les probabilités totales.** Une pièce qui réalise $A$ est soit dans $B$, soit dans $\bar{B}$, jamais dans les deux. Ces deux cas sont incompatibles, donc leurs probabilités s'additionnent :
+
+$$P(A) = P(A \cap B) + P(A \cap \bar{B})$$
+
+On remplace chaque terme par le produit des branches :
+
+$$P(A) = P(B) \times P_B(A) + P(\bar{B}) \times P_{\bar{B}}(A)$$
+
+**Conclusion.** On multiplie le long d'un chemin et on additionne les chemins différents. Toutes ces probabilités sont des nombres sans unité.
+
+**Source.** [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014, première partie, « Probabilités conditionnelles »](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf)
+
+:::
+
 ## Répétition d'épreuves indépendantes
 
 Quand on répète $n$ fois, de façon indépendante, une épreuve de Bernoulli de paramètre $p$, chaque chemin de l'arbre a pour probabilité le produit de ses branches. En particulier, le chemin « aucun succès » a pour probabilité :
@@ -203,6 +237,30 @@ et, par l'événement contraire :
 $$P(X \geq 1) = 1 - (1 - p)^n$$
 
 L'**espérance** de $X$ est la moyenne de ses valeurs pondérées par leurs probabilités, $E(X) = 0 \times P(X = 0) + 1 \times P(X = 1) + \cdots$ : c'est le nombre moyen de succès.
+
+::: demonstration Aucun succès, puis au moins un succès
+
+**Données.** $n$ épreuves indépendantes ; chacune réussit avec la probabilité $p$ ; $X$ est le nombre de succès.
+
+**On cherche.** $P(X = 0)$, puis $P(X \geq 1)$.
+
+**Raisonnement.** Démonstration directe : on suit le seul chemin sans succès, puis on passe au contraire.
+
+**Étape 1, une épreuve.** L'échec est le contraire du succès. Sa probabilité est $1 - p$.
+
+**Étape 2, le chemin sans succès.** Les épreuves sont indépendantes : les branches portent toujours la même probabilité. Le chemin « $n$ échecs » est un produit de $n$ facteurs égaux :
+
+$$P(X = 0) = (1 - p) \times (1 - p) \times \cdots \times (1 - p) = (1 - p)^n$$
+
+**Étape 3, au moins un succès.** « Au moins un succès » est le contraire de « aucun succès » :
+
+$$P(X \geq 1) = 1 - P(X = 0) = 1 - (1 - p)^n$$
+
+**Conclusion.** Un seul chemin suffit pour calculer $P(X \geq 1)$, au lieu d'additionner tous les autres. Le résultat est un nombre sans unité, entre 0 et 1.
+
+**Source.** [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014, première partie, « Événements indépendants »](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf)
+
+:::
 
 ## Approfondissement : la loi binomiale (classe de terminale)
 
@@ -239,6 +297,62 @@ $$E(X) = np \qquad \sigma(X) = \sqrt{np(1-p)}$$
 - **Interprétation.** Environ trois échantillons sur quatre contiennent 1 à 3 pièces défectueuses.
 
 ![Diagramme en bâtons de la loi B(10 ; 0,2) : ≈ 0,107, 0,268, 0,302, 0,201, 0,088, 0,026, 0,006 pour k = 0 à 6 ; espérance 2 en pointillé violet ; bande E ± σ de ≈ 0,74 à ≈ 3,26](img/bin-loi.svg)
+
+::: demonstration La probabilité de k succès
+
+**Données.** $n$ épreuves indépendantes ; chacune réussit avec la probabilité $p$ ; $X$ est le nombre de succès.
+
+**On cherche.** $P(X = k)$, pour $k$ entre 0 et $n$.
+
+**Raisonnement.** Démonstration directe : on calcule la probabilité d'un chemin, puis on compte les chemins.
+
+**Étape 1, un chemin.** Un chemin avec $k$ succès contient aussi $n - k$ échecs. Dans quelque ordre qu'ils arrivent, le produit des branches est le même :
+
+$$p^k\,(1 - p)^{n - k}$$
+
+**Étape 2, le nombre de chemins.** Choisir un chemin, c'est choisir les $k$ places des succès parmi les $n$ épreuves. Ce nombre est noté $\binom{n}{k}$.
+
+**Étape 3, additionner.** Les chemins sont incompatibles deux à deux et ont tous la même probabilité. On multiplie :
+
+$$P(X = k) = \binom{n}{k}\,p^k\,(1 - p)^{n - k}$$
+
+**Conclusion.** C'est la loi binomiale : le nombre de chemins, fois la probabilité d'un chemin. $P(X = k)$ est un nombre sans unité.
+
+**Source.** [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014, première partie, « Comptage d'événements indépendants réalisés »](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf)
+
+:::
+
+::: demonstration L'espérance et l'écart type de la loi binomiale
+
+**Données.** $X = X_1 + X_2 + \cdots + X_n$, où $X_i$ vaut 1 si l'épreuve $i$ réussit et 0 sinon ; les $X_i$ sont indépendantes.
+
+**On cherche.** $E(X)$ et $\sigma(X)$.
+
+**Raisonnement.** Démonstration directe : on traite une épreuve, puis on additionne.
+
+**Outil (Terminale).** L'espérance d'une somme est la somme des espérances. Si les variables sont indépendantes, la variance d'une somme est aussi la somme des variances.
+
+**Étape 1, l'espérance d'une épreuve.** On pondère les deux valeurs par leurs probabilités :
+
+$$E(X_i) = 1 \times p + 0 \times (1 - p) = p$$
+
+**Étape 2, la variance d'une épreuve.** Comme $X_i$ vaut 0 ou 1, son carré est égal à $X_i$. La variance est la moyenne du carré moins le carré de la moyenne :
+
+$$V(X_i) = p - p^2 = p(1 - p)$$
+
+**Étape 3, la somme des $n$ épreuves.** On additionne $n$ termes égaux :
+
+$$E(X) = n\,p \qquad V(X) = n\,p(1 - p)$$
+
+**Étape 4, l'écart type.** C'est la racine carrée de la variance :
+
+$$\sigma(X) = \sqrt{n\,p(1 - p)}$$
+
+**Conclusion.** $E(X) = np$ est le nombre moyen de succès ; $\sigma(X)$ mesure l'écart habituel à cette moyenne. Les deux se lisent en nombre de succès.
+
+**Source.** [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014, partie « Lois usuelles », loi binomiale](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf)
+
+:::
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -316,6 +430,10 @@ print(f"E(X) = {n * p}")
 >
 > C'est un peu plus que $P(X = 1) \approx 0{,}092$ : la différence vient des cas à 2, 3, 4 ou 5 défectueuses. Ces calculs supposent des tirages **indépendants** de même $p$, ce que ne vérifie pas exactement un prélèvement sans remise dans un petit lot.
 
+> **Piège n°4** : oublier le coefficient binomial. Pour exactement une défectueuse parmi 10, le produit $0{,}04 \times 0{,}96^9 \approx 0{,}028$ est la probabilité d'un seul chemin. La pièce défectueuse peut être à 10 places différentes : la bonne réponse est environ 0,277.
+
+> **Piège n°5** : prendre l'espérance pour le résultat le plus sûr. Avec $n = 10$ et $p = 0{,}2$, l'espérance vaut 2. Pourtant, on ne trouve exactement 2 défectueuses que dans 30 % des échantillons environ. L'espérance est une moyenne sur un grand nombre d'échantillons.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -342,21 +460,29 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **On cherche.** $P(A)$, $P(A \cap D)$, $P_A(D)$ et $P_{\bar{A}}(D)$.
 
-**Raisonnement.** Démonstration directe : on applique la définition $P_A(D) = P(A \cap D) / P(A)$.
+**Raisonnement.** Démonstration directe : on compte les pièces, puis on applique la définition de la probabilité conditionnelle.
 
-**Étape 1, les probabilités simples.** Les 300 pièces sont équiprobables :
+**Étape 1, les formules.** Les pièces sont équiprobables : une probabilité est un nombre de pièces divisé par $N$. Comme $P(A) \neq 0$ :
 
-$$P(A) = \frac{180}{300} = 0{,}6 \qquad P(A \cap D) = \frac{9}{300} = 0{,}03$$
+$$P_A(D) = \frac{P(A \cap D)}{P(A)}$$
 
-**Étape 2, la probabilité conditionnelle.** Comme $P(A) \neq 0$ :
+Les pièces en aluminium réalisent $\bar{A}$, de probabilité $1 - P(A)$ :
 
-$$P_A(D) = \frac{P(A \cap D)}{P(A)} = \frac{0{,}03}{0{,}6} = 0{,}05$$
+$$P_{\bar{A}}(D) = \frac{P(\bar{A} \cap D)}{P(\bar{A})}$$
+
+**Étape 2, les probabilités simples en nombres.** Pour $A$, puis pour $A \cap D$ :
+
+$$\frac{180}{300} = 0{,}6 \qquad \frac{9}{300} = 0{,}03$$
+
+**Étape 3, l'acier en nombres.** On divise la seconde par la première :
+
+$$\frac{0{,}03}{0{,}6} = 0{,}05$$
 
 C'est la proportion de défectueuses parmi les pièces en acier : $9 / 180 = 0{,}05$.
 
-**Étape 3, l'aluminium.** De même, avec $P(\bar{A}) = 0{,}4$ et $P(\bar{A} \cap D) = 3 / 300 = 0{,}01$ :
+**Étape 4, l'aluminium en nombres.** Les pièces en aluminium représentent 0,4 de la production, et $3 / 300 = 0{,}01$ :
 
-$$P_{\bar{A}}(D) = \frac{0{,}01}{0{,}4} = 0{,}025$$
+$$\frac{0{,}01}{0{,}4} = 0{,}025$$
 
 **Conclusion.** $P(A) = 0{,}6$, $P(A \cap D) = 0{,}03$, $P_A(D) = 0{,}05$ et $P_{\bar{A}}(D) = 0{,}025$ : l'acier a deux fois plus de défauts, en proportion.
 
@@ -419,21 +545,21 @@ L'atelier a deux tours : T1 fait 60 % de la production avec 3 % de rebut, T2 fai
 
 **Raisonnement.** Démonstration directe : la formule des probabilités totales, puis la définition de la probabilité conditionnelle.
 
-**Étape 1.** $T_1$ et $T_2$ forment une partition de la production. D'après la formule des probabilités totales :
+**Étape 1, les probabilités totales.** Chaque pièce vient de $T_1$ ou de $T_2$, jamais des deux :
 
 $$P(R) = P(T_1) \times P_{T_1}(R) + P(T_2) \times P_{T_2}(R)$$
 
-On calcule chaque produit : $0{,}6 \times 0{,}03 = 0{,}018$ et $0{,}4 \times 0{,}05 = 0{,}020$ ; on les additionne :
+**Étape 2, la probabilité inverse.** Par définition, avec $P(R) \neq 0$ :
 
-$$P(R) = 0{,}018 + 0{,}020 = 0{,}038$$
+$$P_R(T_2) = \frac{P(T_2 \cap R)}{P(R)} = \frac{P(T_2) \times P_{T_2}(R)}{P(R)}$$
 
-**Étape 2.** Par définition de la probabilité conditionnelle, avec $P(R) \neq 0$ :
+**Étape 3, le rebut en nombres.** On calcule chaque produit, puis la somme :
 
-$$P_R(T_2) = \frac{P(T_2 \cap R)}{P(R)} = \frac{0{,}020}{0{,}038}$$
+$$0{,}6 \times 0{,}03 + 0{,}4 \times 0{,}05 = 0{,}018 + 0{,}020 = 0{,}038$$
 
-On effectue la division et on arrondit au centième :
+**Étape 4, l'origine du rebut en nombres.** On divise le chemin de $T_2$ par le total, et on arrondit au centième :
 
-$$P_R(T_2) \approx 0{,}53$$
+$$\frac{0{,}020}{0{,}038} \approx 0{,}53$$
 
 **Conclusion.** $P(R) = 0{,}038$ et $P_R(T_2) \approx 0{,}53$ : plus de la moitié des rebuts viennent de T2.
 
@@ -485,17 +611,36 @@ Une production a 2 % de pièces défectueuses. On prélève $n$ pièces.
 
 **On cherche.** $P(X \geq 1)$ en fonction de $n$, puis le plus petit $n$ tel que $P(X \geq 1) \geq 0{,}5$.
 
-**Raisonnement.** Démonstration directe : l'événement contraire donne $P(X \geq 1)$, puis la décroissance de $(0{,}98^n)$ justifie la recherche du seuil.
+**Raisonnement.** Démonstration directe : l'événement contraire donne $P(X \geq 1)$, puis la décroissance d'une suite géométrique justifie la recherche du seuil.
 
-**Étape 1.** Le chemin « aucune défectueuse » a pour probabilité $0{,}98^n$ (épreuves indépendantes). Par l'événement contraire :
+**Étape 1, la formule.** On note $p$ la probabilité d'une défectueuse.
 
-$$P(X \geq 1) = 1 - 0{,}98^n$$
+:::: calcul La probabilité d'au moins une défectueuse
+- [3] Le chemin « aucune défectueuse » est un produit de $n$ branches égales à $1 - p$ :
 
-Pour $n = 5$ :
+  $$P(X = 0) = (1 - p)^n$$
+
+- [4] « Au moins une » est le contraire de « aucune » :
+
+  $$P(X \geq 1) = 1 - P(X = 0)$$
+
+- [1] On remplace :
+
+  $$P(X \geq 1) = 1 - (1 - p)^n$$
+
+::::
+
+**Étape 2, le sens de variation.** La suite de terme général $(1 - p)^n$ est géométrique, de raison $1 - p$ entre 0 et 1 : elle décroît. Donc $P(X \geq 1)$ augmente avec $n$, et il suffit de trouver le premier $n$ qui dépasse le seuil.
+
+**Étape 3, cinq pièces en nombres.** Une pièce est bonne avec la probabilité 0,98 :
 
 $$1 - 0{,}98^5 \approx 0{,}096$$
 
-**Étape 2.** La suite $(0{,}98^n)$ est géométrique de raison $0{,}98 < 1$, donc décroissante : $1 - 0{,}98^n$ croît avec $n$. On calcule $1 - 0{,}98^{34} \approx 0{,}497 < 0{,}5$ et $1 - 0{,}98^{35} \approx 0{,}507 \geq 0{,}5$.
+**Étape 4, le seuil en nombres.** On essaie des valeurs de $n$ de plus en plus grandes :
+
+$$1 - 0{,}98^{34} \approx 0{,}497 \qquad 1 - 0{,}98^{35} \approx 0{,}507$$
+
+La première est sous 0,5, la seconde au-dessus.
 
 **Conclusion.** $P(X \geq 1) = 1 - 0{,}98^n$, environ 0,096 pour 5 pièces ; il faut prélever au moins 35 pièces.
 
@@ -552,21 +697,33 @@ print(f"{round(p_at_least_one(n - 1), 3)} puis {round(p_at_least_one(n), 3)}".re
 
 **Raisonnement.** Démonstration directe : l'espérance est la moyenne des valeurs pondérées par leurs probabilités.
 
-**Étape 1, la loi.** Les trois cas sont incompatibles et couvrent toutes les pièces : $0{,}94 + 0{,}05 + 0{,}01 = 1$.
+**Étape 1, l'espérance.** On note $c_1$ et $c_2$ les coûts d'une retouche et d'un rebut, $p_1$ et $p_2$ leurs probabilités. Une pièce conforme ne coûte rien :
 
-**Étape 2, l'espérance.** On pondère chaque valeur par sa probabilité :
+$$E(C) = 0 \times (1 - p_1 - p_2) + c_1\,p_1 + c_2\,p_2 = c_1\,p_1 + c_2\,p_2$$
 
-$$E(C) = 0 \times 0{,}94 + 4 \times 0{,}05 + 30 \times 0{,}01 = 0 + 0{,}2 + 0{,}3 = 0{,}5$$
+**Étape 2, le budget.** Sur $N$ pièces, avec $N$ grand, la moyenne des coûts est proche de $E(C)$ :
 
-**Étape 3, le budget.** Sur un grand nombre de pièces, la moyenne des coûts est proche de $E(C)$ :
+$$B = N \times E(C)$$
+
+**Étape 3, l'amélioration.** Une part $\delta$ des pièces passe du rebut à la retouche. Les probabilités deviennent $p_1 + \delta$ et $p_2 - \delta$ :
+
+$$E(C') = c_1\,(p_1 + \delta) + c_2\,(p_2 - \delta)$$
+
+**Étape 4, la loi en nombres.** Les trois cas sont incompatibles et couvrent toutes les pièces : $0{,}94 + 0{,}05 + 0{,}01 = 1$.
+
+**Étape 5, l'espérance et le budget en nombres.**
+
+$$4 \times 0{,}05 + 30 \times 0{,}01 = 0{,}2 + 0{,}3 = 0{,}5 \text{ €}$$
+
+Pour 2 000 pièces :
 
 $$2\,000 \times 0{,}5 = 1\,000 \text{ €}$$
 
-**Étape 4, l'amélioration.** La moitié du rebut, 0,005, passe en retouche : la retouche monte à $0{,}05 + 0{,}005 = 0{,}055$.
+**Étape 6, l'amélioration en nombres.** La moitié du rebut, 0,005, passe en retouche :
 
-$$E(C) = 4 \times 0{,}055 + 30 \times 0{,}005 = 0{,}22 + 0{,}15 = 0{,}37$$
+$$4 \times 0{,}055 + 30 \times 0{,}005 = 0{,}22 + 0{,}15 = 0{,}37 \text{ €}$$
 
-**Conclusion.** $E(C) = 0{,}50$ € par pièce, soit 1 000 € par semaine ; après l'amélioration, $E(C) = 0{,}37$ € par pièce.
+**Conclusion.** $E(C) = 0{,}50$ € par pièce, soit 1 000 € par semaine ; après l'amélioration, l'espérance est de 0,37 € par pièce.
 
 :::
 
@@ -624,17 +781,25 @@ print(f"après l'amélioration : E(C) = {fr(expectation(improved))} €")
 
 **Raisonnement.** Démonstration directe : formule des probabilités totales sur l'arbre, puis définition de la probabilité conditionnelle.
 
-**Étape 1, les deux chemins vers $R$.** La probabilité d'un chemin est le produit de ses branches :
+**Étape 1, les probabilités totales.** $D$ et $\bar{D}$ séparent toute la production. Deux chemins mènent au rejet :
 
-$$P(D \cap R) = 0{,}02 \times 0{,}98 = 0{,}0196 \qquad P(\bar{D} \cap R) = 0{,}98 \times 0{,}03 = 0{,}0294$$
+$$P(R) = P(D) \times P_D(R) + P(\bar{D}) \times P_{\bar{D}}(R)$$
 
-**Étape 2, les probabilités totales.** $D$ et $\bar{D}$ séparent toute la production :
+**Étape 2, la probabilité inverse.** Comme $P(R) \neq 0$ :
 
-$$P(R) = 0{,}0196 + 0{,}0294 = 0{,}049$$
+$$P_R(D) = \frac{P(D \cap R)}{P(R)} = \frac{P(D) \times P_D(R)}{P(R)}$$
 
-**Étape 3, la probabilité inverse.** Comme $P(R) \neq 0$ :
+**Étape 3, les deux chemins en nombres.** Une pièce est bonne avec la probabilité $1 - 0{,}02 = 0{,}98$ :
 
-$$P_R(D) = \frac{P(D \cap R)}{P(R)} = \frac{0{,}0196}{0{,}049} = 0{,}4$$
+$$0{,}02 \times 0{,}98 = 0{,}0196 \qquad 0{,}98 \times 0{,}03 = 0{,}0294$$
+
+**Étape 4, le rejet en nombres.**
+
+$$0{,}0196 + 0{,}0294 = 0{,}049$$
+
+**Étape 5, la probabilité inverse en nombres.**
+
+$$\frac{0{,}0196}{0{,}049} = 0{,}4$$
 
 **Conclusion.** $P(R) = 0{,}049$ et $P_R(D) = 0{,}4$ : 60 % des pièces rejetées sont bonnes, car les pièces bonnes sont beaucoup plus nombreuses.
 
@@ -730,23 +895,31 @@ for p in (0.04, 0.20):
 
 **On cherche.** Les probabilités de refus des deux règles, et la règle à choisir.
 
-**Raisonnement.** Raisonnement par disjonction de cas : on étudie le lot normal, puis le lot dégradé.
+**Raisonnement.** Démonstration directe : on écrit les deux probabilités de refus pour un taux $p$ quelconque, puis on remplace $p$ par les deux valeurs.
 
-**Étape 1.** Lot normal : $P(X = 0) = 0{,}96^{10} \approx 0{,}665$. La règle 1 refuse dès que $X \geq 1$ :
+**Étape 1, la règle 1.** Elle refuse dès la première défectueuse, $X \geq 1$ :
 
-$$P(X \geq 1) \approx 1 - 0{,}665 = 0{,}335$$
+$$P(X \geq 1) = 1 - (1 - p)^n$$
 
-**Étape 2.** Il y a 10 chemins avec exactement une défectueuse, donc :
+**Étape 2, la règle 2.** Elle accepte avec 0 ou 1 défectueuse. Il y a $n$ chemins avec exactement une défectueuse, une place possible par pièce :
 
-$$P(X = 1) = 10 \times 0{,}04 \times 0{,}96^9 \approx 0{,}277$$
+$$P(X = 1) = n\,p\,(1 - p)^{n - 1}$$
 
-La règle 2 accepte avec la probabilité $\approx 0{,}665 + 0{,}277 = 0{,}942$ et refuse un lot normal avec la probabilité ≈ 0,058.
+La règle 2 refuse quand $X \geq 2$, le contraire de $X \leq 1$ :
 
-**Étape 3.** Lot dégradé :
+$$P(X \geq 2) = 1 - (1 - p)^n - n\,p\,(1 - p)^{n - 1}$$
 
-$$P(X \leq 1) = 0{,}8^{10} + 10 \times 0{,}2 \times 0{,}8^9 \approx 0{,}376$$
+**Étape 3, le lot normal en nombres.** On calcule les deux probabilités utiles :
 
-donc la règle 2 le refuse avec la probabilité ≈ 0,624.
+$$0{,}96^{10} \approx 0{,}665 \qquad 10 \times 0{,}04 \times 0{,}96^9 \approx 0{,}277$$
+
+La règle 1 refuse avec la probabilité $1 - 0{,}665 = 0{,}335$. La règle 2 accepte avec la probabilité $0{,}665 + 0{,}277 = 0{,}942$, donc refuse avec la probabilité 0,058 environ.
+
+**Étape 4, le lot dégradé en nombres.** La règle 2 l'accepte avec la probabilité :
+
+$$0{,}8^{10} + 10 \times 0{,}2 \times 0{,}8^9 \approx 0{,}376$$
+
+Elle le refuse donc avec la probabilité 0,624 environ.
 
 **Conclusion.** La règle 1 refuse ≈ 33,5 % des lots normaux ; la règle 2 n'en refuse que ≈ 5,8 % et refuse encore ≈ 62,4 % des lots dégradés : on choisit la règle 2.
 
@@ -801,33 +974,54 @@ for p in (0.04, 0.2):
 
 **On cherche.** $E(G)$, $g(v)$, $g(70)$, la cadence qui maximise $g$, puis la probabilité d'au moins une défectueuse dans un échantillon de 4 pièces.
 
-**Raisonnement.** Démonstration directe : espérance d'une variable à deux valeurs, étude du signe de la dérivée, puis événement contraire sur 4 épreuves de Bernoulli.
+**Raisonnement.** Démonstration directe : espérance d'une variable à deux valeurs, étude du signe de la dérivée, puis événement contraire sur les pièces de l'échantillon.
 
-**Étape 1, l'espérance de $G$.** On pondère les deux valeurs par leurs probabilités :
+**Étape 1, l'espérance de $G$.** On note $a$ le gain d'une pièce bonne, $b$ la perte d'une défectueuse et $q = k\,v$ la probabilité d'une défectueuse :
 
-$$E(G) = 0{,}40 \times (1 - 0{,}002\,v) + (-1{,}60) \times 0{,}002\,v$$
+$$E(G) = a\,(1 - k\,v) - b\,k\,v = a - (a + b)\,k\,v$$
 
-On développe, puis on regroupe les termes en $v$ :
+**Étape 2, le gain par minute.** On produit $v$ pièces par minute, et chacune apporte en moyenne $E(G)$ :
 
-$$E(G) = 0{,}40 - 0{,}0008\,v - 0{,}0032\,v = 0{,}40 - 0{,}004\,v$$
+$$g(v) = v \times E(G) = a\,v - (a + b)\,k\,v^2$$
 
-**Étape 2, le gain par minute.** Chaque pièce apporte en moyenne $E(G)$ ; on en produit $v$ par minute :
+**Étape 3, la meilleure cadence.** On cherche où la dérivée change de signe.
 
-$$g(v) = v \times E(G) = 0{,}40\,v - 0{,}004\,v^2$$
+:::: calcul La cadence qui annule la dérivée
+- [3] On dérive le polynôme $g$ :
 
-Application numérique : $g(70) = 0{,}40 \times 70 - 0{,}004 \times 4\,900 = 28 - 19{,}6 = 8{,}4$.
+  $$g'(v) = a - 2\,(a + b)\,k\,v$$
 
-**Étape 3, les variations.** On dérive :
+- [4] La dérivée s'annule quand :
 
-$$g'(v) = 0{,}40 - 0{,}008\,v$$
+  $$2\,(a + b)\,k\,v = a$$
 
-$g'(v) > 0$ pour $v < 50$ et $g'(v) < 0$ pour $v > 50$ : $g$ est croissante puis décroissante, et atteint son maximum en $v = 50$. Le sommet de la parabole donne la même valeur : $-0{,}40 / (2 \times (-0{,}004)) = 50$.
+- [1] On divise par $2\,(a + b)\,k$, qui est positif :
 
-$$g(50) = 0{,}40 \times 50 - 0{,}004 \times 2\,500 = 20 - 10 = 10$$
+  $$v = \frac{a}{2\,(a + b)\,k}$$
 
-**Étape 4, l'échantillon.** À $v = 50$, $q = 0{,}002 \times 50 = 0{,}1$. Les 4 pièces sont indépendantes ; le chemin « 4 bonnes » a pour probabilité $0{,}9^4 = 0{,}6561$. Par l'événement contraire :
+::::
 
-$$P(\text{au moins une défectueuse}) = 1 - 0{,}9^4 = 0{,}3439$$
+Avant cette cadence, $g'$ est positive et $g$ augmente ; après, $g'$ est négative et $g$ diminue. C'est donc un maximum.
+
+**Étape 4, l'échantillon.** Sur $n$ pièces indépendantes, le chemin « toutes bonnes » a la probabilité $(1 - q)^n$. Par l'événement contraire :
+
+$$P(X \geq 1) = 1 - (1 - q)^n$$
+
+**Étape 5, les fonctions en nombres.** Le coefficient de $v$ vaut $(0{,}40 + 1{,}60) \times 0{,}002 = 0{,}004$. Donc $E(G) = 0{,}40 - 0{,}004\,v$ et $g(v) = 0{,}40\,v - 0{,}004\,v^2$. À 70 pièces par minute :
+
+$$0{,}40 \times 70 - 0{,}004 \times 4\,900 = 28 - 19{,}6 = 8{,}4 \text{ €}$$
+
+**Étape 6, la meilleure cadence en nombres.**
+
+$$\frac{0{,}40}{2 \times 0{,}004} = 50 \text{ pièces par minute}$$
+
+Le gain à cette cadence vaut :
+
+$$0{,}40 \times 50 - 0{,}004 \times 2\,500 = 20 - 10 = 10 \text{ €}$$
+
+**Étape 7, l'échantillon en nombres.** À 50 pièces par minute, une pièce est défectueuse avec la probabilité $0{,}002 \times 50 = 0{,}1$ :
+
+$$1 - 0{,}9^4 = 1 - 0{,}6561 = 0{,}3439$$
 
 **Conclusion.** $E(G) = 0{,}40 - 0{,}004\,v$ et $g(v) = 0{,}40\,v - 0{,}004\,v^2$ ; $g(70) = 8{,}4$ € par minute, et le maximum, 10 € par minute, est atteint pour $v = 50$. À cette cadence, un échantillon de 4 pièces contient au moins une défectueuse avec la probabilité 0,3439.
 
@@ -901,6 +1095,12 @@ print(f"q = {fr(q_best, 1)} ; au moins une défectueuse sur {SAMPLE} : {fr(1 - (
 | Régler une cadence | gain moyen $v\,E(G)$, maximum par la dérivée | Exercice 7 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf) : preuves « La probabilité conditionnelle et les probabilités totales », « Aucun succès, puis au moins un succès », « La probabilité de k succès », « L'espérance et l'écart type de la loi binomiale ».
+
+## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Probabilités conditionnelles : tout le cours en vidéo](https://youtu.be/5oBnmZVrOXE)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer une probabilité conditionnelle avec la formule](https://youtu.be/SWmkdKxXf_I)

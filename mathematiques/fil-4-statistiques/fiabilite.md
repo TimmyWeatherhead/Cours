@@ -161,6 +161,45 @@ $R(t)$ est la probabilité de fonctionner **encore** à l'instant $t$ ; $F(t)$, 
 
 ![R(t) = e^(−0,0001 t) de 0 à 30 000 h : zone verte sous la courbe (en marche), zone rouge au-dessus (en panne) ; à 10 000 h, R ≈ 0,37 et F ≈ 0,63](img/fia-R.svg)
 
+::: demonstration Un taux constant donne une exponentielle
+
+**Données.** $R(t)$ est la probabilité de fonctionner encore à l'instant $t$, avec $R(0) = 1$ ; le taux de défaillance est $\lambda(t) = -\frac{R'(t)}{R(t)}$ ; en vie utile, il est constant, égal à $\lambda$.
+
+**On cherche.** L'expression de $R(t)$, puis celle de $F(t)$.
+
+**Raisonnement.** Démonstration directe : on cherche une fonction de dérivée nulle, donc constante.
+
+**Étape 1, la fiabilité.** Le taux constant donne l'équation $R'(t) = -\lambda\,R(t)$.
+
+:::: calcul La fonction R
+- [3] On pose $g(t) = R(t)\,e^{\lambda t}$ et on dérive ce produit :
+
+  $$g'(t) = R'(t)\,e^{\lambda t} + \lambda\,R(t)\,e^{\lambda t}$$
+
+- [4] On remplace $R'(t)$ par $-\lambda\,R(t)$ ; les deux termes s'annulent :
+
+  $$g'(t) = -\lambda\,R(t)\,e^{\lambda t} + \lambda\,R(t)\,e^{\lambda t} = 0$$
+
+- [4] La fonction $g$ est constante, donc égale à sa valeur en 0 :
+
+  $$R(t)\,e^{\lambda t} = g(0) = R(0) = 1$$
+
+- [1] On multiplie les deux membres par $e^{-\lambda t}$ :
+
+  $$R(t) = e^{-\lambda t}$$
+
+::::
+
+**Étape 2, la défaillance.** « Être déjà en panne » est le contraire de « fonctionner encore » :
+
+$$F(t) = 1 - R(t) = 1 - e^{-\lambda t}$$
+
+**Conclusion.** Avec un taux constant, la fiabilité est une exponentielle décroissante. Le produit $\lambda t$ est sans unité, car $\lambda$ est en pannes par heure et $t$ en heures ; $R$ et $F$ sont des probabilités.
+
+**Source.** [Larry Leemis, *Probability Models and Statistical Methods in Reliability*, College of William and Mary, 2000 (en anglais), partie 4, loi exponentielle](https://www.cs.wm.edu/~andreas/umsa/lectures/m-rel.pdf)
+
+:::
+
 ## La MTBF, une aire
 
 La **MTBF** (*mean time between failures*) est la durée moyenne de bon fonctionnement. C'est l'aire sous la courbe de fiabilité, une intégrale impropre (fiche F211) :
@@ -188,6 +227,39 @@ et à cet instant, $R(\text{MTBF}) = e^{-1} \approx 0{,}37$.
 
 ![Aire bleue sous R(t) = e^(−0,0001 t) de 0 à 40 000 h, et rectangle orange pointillé de hauteur 1 et de largeur 10 000 h, de même aire](img/fia-mtbf.svg)
 
+::: demonstration La durée moyenne est l'aire sous la fiabilité
+
+**Données.** $T$ est la durée de bon fonctionnement, de densité $f(t) = -R'(t)$ ; on suppose que $A\,R(A)$ tend vers 0 quand $A$ tend vers $+\infty$.
+
+**On cherche.** L'espérance de $T$, puis sa valeur en vie utile.
+
+**Raisonnement.** Démonstration directe : une intégration par parties, puis une limite.
+
+**Étape 1, l'espérance et l'aire.** L'espérance est la moyenne des durées, pondérée par la densité.
+
+:::: calcul De l'espérance à l'aire
+- [3] On s'arrête d'abord à une durée $A > 0$, et on intègre par parties :
+
+  $$\int_0^A t\,f(t)\,\mathrm{d}t = \Big[-t\,R(t)\Big]_0^A + \int_0^A R(t)\,\mathrm{d}t$$
+
+- [4] Le crochet vaut $-A\,R(A)$, qui tend vers 0. On fait tendre $A$ vers $+\infty$ :
+
+  $$E(T) = \int_0^{+\infty} R(t)\,\mathrm{d}t$$
+
+- [1] En vie utile, une primitive de $e^{-\lambda t}$ est $-\frac{1}{\lambda}e^{-\lambda t}$ :
+
+  $$E(T) = \lim_{A \to +\infty} \frac{1 - e^{-\lambda A}}{\lambda} = \frac{1}{\lambda}$$
+
+::::
+
+**Étape 2, l'hypothèse en vie utile.** L'exponentielle l'emporte sur $A$ : $A\,e^{-\lambda A}$ tend bien vers 0.
+
+**Conclusion.** La MTBF est l'aire sous la courbe de fiabilité. En vie utile, elle vaut $\frac{1}{\lambda}$, en heures.
+
+**Source.** [Larry Leemis, *Probability Models and Statistical Methods in Reliability*, College of William and Mary, 2000 (en anglais), partie 3, moyenne (MTTF ou MTBF)](https://www.cs.wm.edu/~andreas/umsa/lectures/m-rel.pdf)
+
+:::
+
 ## La loi de Weibull
 
 Quand le taux varie avec le temps, on utilise la loi de Weibull, de paramètre d'échelle $\eta$ (en heures) et de forme $\beta$ :
@@ -204,6 +276,43 @@ Si $\beta < 1$, le taux décroît (jeunesse) ; si $\beta = 1$, il est constant e
 - **Interprétation.** Avec $\beta = 3$, presque rien ne casse avant 2 000 h, puis tout casse vite : le taux monte. Avec $\beta = 0{,}5$, beaucoup cassent tout de suite et les survivants durent : le taux descend.
 
 ![1. R(t) pour β = 0,5, 1 et 3, η = 5 000 h, toutes égales à e⁻¹ ≈ 0,37 en t = 5 000. 2. Taux λ(t) : décroissant pour β = 0,5, constant 0,0002 pour β = 1, croissant pour β = 3](img/fia-weibull.svg)
+
+::: demonstration Le taux de défaillance d'une loi de Weibull
+
+**Données.** $R(t) = e^{-(t/\eta)^{\beta}}$ pour $t > 0$, avec $\eta > 0$ et $\beta > 0$ ; le taux est $\lambda(t) = -\frac{R'(t)}{R(t)}$.
+
+**On cherche.** $\lambda(t)$, puis son sens de variation.
+
+**Raisonnement.** Démonstration directe : on dérive une fonction composée, puis on regarde le signe de l'exposant.
+
+**Étape 1, le taux.** On dérive $R$, puis on divise par $R$.
+
+:::: calcul Le taux de défaillance
+- [3] La dérivée de $\left(\frac{t}{\eta}\right)^{\beta}$ est $\frac{\beta}{\eta}\left(\frac{t}{\eta}\right)^{\beta - 1}$. La dérivée de l'exponentielle composée est donc :
+
+  $$R'(t) = -\frac{\beta}{\eta}\left(\frac{t}{\eta}\right)^{\beta - 1} R(t)$$
+
+- [4] On change le signe :
+
+  $$-R'(t) = \frac{\beta}{\eta}\left(\frac{t}{\eta}\right)^{\beta - 1} R(t)$$
+
+- [1] On divise par $R(t)$, qui n'est jamais nul :
+
+  $$\lambda(t) = \frac{\beta}{\eta}\left(\frac{t}{\eta}\right)^{\beta - 1}$$
+
+::::
+
+**Étape 2, le sens de variation.** Le taux est une puissance de $t$, d'exposant $\beta - 1$ :
+
+- si $\beta < 1$, l'exposant est négatif : le taux diminue ;
+- si $\beta = 1$, l'exposant est nul : le taux est constant, égal à $\frac{1}{\eta}$ ;
+- si $\beta > 1$, l'exposant est positif : le taux augmente.
+
+**Conclusion.** Le seul signe de $\beta - 1$ dit dans quelle partie de la baignoire on se trouve. Le taux s'exprime en pannes par heure, car $\eta$ est en heures et $\beta$ sans unité.
+
+**Source.** [Chong Ma, *Reliability and Lifetime Distributions*, université de Caroline du Sud, 2017 (en anglais), partie « Reliability Functions »](https://people.stat.sc.edu/chongm/STAT509/STAT509_Lecture%204.pdf)
+
+:::
 
 ## Un système en série
 
@@ -226,6 +335,43 @@ $$e^{-\lambda_1 t} \times e^{-\lambda_2 t} = e^{-(\lambda_1 + \lambda_2) t} \qqu
 - **Interprétation.** La courbe violette passe sous les deux autres : chaque composant ajouté rend la chaîne moins fiable.
 
 ![Deux blocs en série, λ₁ = 0,0001 et λ₂ = 0,0002 ; courbes R₁ (bleu), R₂ (orange) et système (violet, λ = 0,0003) ; à 5 000 h, ≈ 0,607, ≈ 0,368 et ≈ 0,223](img/fia-serie.svg)
+
+::: demonstration Les fiabilités se multiplient, les taux s'additionnent
+
+**Données.** $n$ composants en série, indépendants, de fiabilités $R_1, \ldots, R_n$ et de durées de vie $T_1, \ldots, T_n$.
+
+**On cherche.** La fiabilité du système, puis son taux en vie utile.
+
+**Raisonnement.** Démonstration directe : on traduit « en série » par une intersection d'événements indépendants.
+
+**Étape 1, la fiabilité.** Le système fonctionne encore à l'instant $t$ si tous les composants durent plus que $t$. Les événements sont indépendants, donc on multiplie :
+
+$$R_{\text{sys}}(t) = P(T_1 > t) \times \cdots \times P(T_n > t) = R_1(t) \times \cdots \times R_n(t)$$
+
+**Étape 2, le taux en vie utile.** Chaque facteur est une exponentielle.
+
+:::: calcul Le taux du système
+- [3] On remplace chaque fiabilité par son expression :
+
+  $$R_{\text{sys}}(t) = e^{-\lambda_1 t} \times \cdots \times e^{-\lambda_n t}$$
+
+- [4] Un produit d'exponentielles additionne les exposants :
+
+  $$R_{\text{sys}}(t) = e^{-\lambda_1 t - \cdots - \lambda_n t}$$
+
+- [1] On met $-t$ en facteur :
+
+  $$R_{\text{sys}}(t) = e^{-(\lambda_1 + \cdots + \lambda_n)\,t}$$
+
+::::
+
+On reconnaît une loi exponentielle, de taux $\lambda_{\text{sys}} = \lambda_1 + \cdots + \lambda_n$.
+
+**Conclusion.** Chaque fiabilité est au plus égale à 1 : la chaîne est toujours moins fiable que son plus faible composant. Les taux, en pannes par heure, s'additionnent.
+
+**Source.** [Larry Leemis, *Probability Models and Statistical Methods in Reliability*, College of William and Mary, 2000 (en anglais), partie 2, systèmes en série](https://www.cs.wm.edu/~andreas/umsa/lectures/m-rel.pdf)
+
+:::
 
 | Symbole | Signification | Remarque |
 |---|---|---|
@@ -297,6 +443,10 @@ for t in (1000, 5000):
 
 > **Piège n°3** : appliquer $R(t) = e^{-\lambda t}$ en période d'usure. Le taux constant ne vaut qu'en vie utile, le fond plat de la baignoire. Pour l'usure, il faut la loi de Weibull avec $\beta > 1$, dont on estime $\beta$ et $\eta$ sur des durées de vie relevées. Et en vie utile, changer une pièce qui marche ne réduit pas le risque.
 
+> **Piège n°4** : mélanger les unités de temps. Avec un taux de 0,0001 par **heure**, la fiabilité sur un an continu se calcule avec 8 760 h, et vaut environ 0,42. Avec 365 à la place, en jours, on trouve 0,96 : le résultat paraît excellent, mais il est faux.
+
+> **Piège n°5** : estimer la MTBF avec les seules pièces cassées. Dix pompes tournent 5 000 h ; deux cassent, à 2 000 h et à 3 000 h. La moyenne des deux donne 2 500 h. Il faut compter toutes les heures : 45 000 h pour 2 pannes, soit 22 500 h.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -325,17 +475,34 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Raisonnement.** Démonstration directe : on estime le taux par le quotient des pannes sur les heures, puis on applique les formules de la loi exponentielle.
 
-**Étape 1, le taux.** Le taux est un nombre de pannes par heure de fonctionnement :
+**Étape 1, les formules.** On note $k$ le nombre de pannes et $H$ les heures cumulées. Le taux est un nombre de pannes par heure, $\lambda = \frac{k}{H}$.
 
-$$\lambda = \frac{6}{60\,000} = 0{,}0001 \text{ par heure}$$
+:::: calcul La MTBF et la fiabilité
+- [3] En vie utile, la MTBF est l'aire sous $R$, l'inverse du taux :
 
-**Étape 2, la MTBF.** En vie utile, la MTBF est l'inverse du taux :
+  $$\text{MTBF} = \int_0^{+\infty} e^{-\lambda t}\,\mathrm{d}t = \frac{1}{\lambda}$$
 
-$$\text{MTBF} = \frac{1}{0{,}0001} = 10\,000 \text{ h}$$
+- [4] On remplace $\lambda$ par $\frac{k}{H}$ :
 
-**Étape 3, la fiabilité.** Avec $R(t) = e^{-\lambda t}$ :
+  $$\text{MTBF} = \frac{H}{k}$$
 
-$$R(1\,000) = e^{-0{,}1} \approx 0{,}905$$
+- [1] La fiabilité à l'instant $t$ est :
+
+  $$R(t) = e^{-\lambda t}$$
+
+::::
+
+**Étape 2, le taux en nombres.**
+
+$$\frac{6}{60\,000} = 0{,}0001 \text{ par heure}$$
+
+**Étape 3, la MTBF en nombres.**
+
+$$\frac{60\,000}{6} = 10\,000 \text{ h}$$
+
+**Étape 4, la fiabilité en nombres.** L'exposant vaut $-0{,}0001 \times 1\,000 = -0{,}1$ :
+
+$$e^{-0{,}1} \approx 0{,}905$$
 
 **Conclusion.** $\lambda = 0{,}0001$ par heure, MTBF $= 10\,000$ h et $R(1\,000) \approx 0{,}905$.
 
@@ -400,19 +567,34 @@ Un capteur a un taux de défaillance $\lambda = 0{,}00005$ par heure.
 
 **Raisonnement.** Démonstration directe : la loi exponentielle donne $R$, le complément donne $F$, puis une intégrale et sa limite donnent la MTBF.
 
-**Étape 1.** Pour une loi exponentielle, $R(t) = e^{-\lambda t}$ :
+**Étape 1, la fiabilité et son contraire.** Le taux est constant :
 
-$$R(2\,000) = e^{-0{,}1} \approx 0{,}905$$
+$$R(t) = e^{-\lambda t} \qquad F(t) = 1 - e^{-\lambda t}$$
 
-**Étape 2.** La probabilité de défaillance est le complément : $F(2\,000) = 1 - R(2\,000) \approx 0{,}095$.
+**Étape 2, la MTBF.** C'est l'aire sous la courbe de fiabilité.
 
-**Étape 3.** La MTBF est l'aire sous la courbe de fiabilité. Pour $A > 0$ :
+:::: calcul L'aire sous la fiabilité
+- [3] On intègre de 0 à $A$, avec $A > 0$ ; une primitive de $e^{-\lambda t}$ est $-\frac{1}{\lambda}e^{-\lambda t}$ :
 
-$$\int_0^A e^{-\lambda t}\,\mathrm{d}t = \frac{1 - e^{-\lambda A}}{\lambda}$$
+  $$\int_0^A e^{-\lambda t}\,\mathrm{d}t = \left[-\frac{1}{\lambda}e^{-\lambda t}\right]_0^A$$
 
-et $e^{-\lambda A}$ tend vers 0 quand $A$ tend vers $+\infty$, donc la MTBF vaut :
+- [4] On remplace les bornes :
 
-$$\text{MTBF} = \frac{1}{\lambda} = 20\,000 \text{ h}$$
+  $$\int_0^A e^{-\lambda t}\,\mathrm{d}t = \frac{1 - e^{-\lambda A}}{\lambda}$$
+
+- [1] Le terme $e^{-\lambda A}$ tend vers 0 quand $A$ tend vers $+\infty$ :
+
+  $$\text{MTBF} = \frac{1}{\lambda}$$
+
+::::
+
+**Étape 3, la mission en nombres.** L'exposant vaut $-5 \times 10^{-5} \times 2\,000 = -0{,}1$ :
+
+$$e^{-0{,}1} \approx 0{,}905 \qquad 1 - 0{,}905 = 0{,}095$$
+
+**Étape 4, la MTBF en nombres.**
+
+$$\frac{1}{5 \times 10^{-5}} = 20\,000 \text{ h}$$
 
 **Conclusion.** $R(2\,000) \approx 0{,}905$, $F(2\,000) \approx 0{,}095$ et MTBF $= 20\,000$ h.
 
@@ -479,17 +661,38 @@ for name, rate in lams.items():
 
 **Raisonnement.** Démonstration directe : l'indépendance des éléments en série additionne les taux, d'où la MTBF, la fiabilité et la part de chaque élément.
 
-**Étape 1.** En série, la cellule fonctionne si les trois fonctionnent ; par indépendance, $R(t) = e^{-\lambda_1 t}\,e^{-\lambda_2 t}\,e^{-\lambda_3 t} = e^{-(\lambda_1 + \lambda_2 + \lambda_3)t}$, d'où :
+**Étape 1, la fiabilité de la cellule.** En série, la cellule fonctionne si les trois éléments fonctionnent.
 
-$$\lambda = 10^{-4} \text{ par heure}$$
+:::: calcul Le taux de la cellule
+- [3] Les éléments sont indépendants, donc les fiabilités se multiplient :
 
-et :
+  $$R(t) = e^{-\lambda_1 t} \times e^{-\lambda_2 t} \times e^{-\lambda_3 t}$$
 
-$$\text{MTBF} = \frac{1}{\lambda} = 10\,000 \text{ h}$$
+- [4] Un produit d'exponentielles additionne les exposants :
 
-**Étape 2.** $R(1\,000) = e^{-0{,}1} \approx 0{,}905$.
+  $$R(t) = e^{-(\lambda_1 + \lambda_2 + \lambda_3)\,t}$$
 
-**Étape 3.** Part du capteur dans le taux de la cellule :
+- [1] C'est une loi exponentielle, de taux :
+
+  $$\lambda = \lambda_1 + \lambda_2 + \lambda_3$$
+
+::::
+
+**Étape 2, la MTBF et les parts.** La MTBF est l'inverse du taux. La part de l'élément $i$ est son taux divisé par le total :
+
+$$\text{MTBF} = \frac{1}{\lambda} \qquad s_i = \frac{\lambda_i}{\lambda}$$
+
+**Étape 3, le taux en nombres.**
+
+$$4 \times 10^{-5} + 1 \times 10^{-5} + 5 \times 10^{-5} = 10^{-4} \text{ par heure}$$
+
+Son inverse donne une MTBF de 10 000 h.
+
+**Étape 4, la fiabilité en nombres.** L'exposant vaut $-10^{-4} \times 1\,000 = -0{,}1$ :
+
+$$e^{-0{,}1} \approx 0{,}905$$
+
+**Étape 5, la part du capteur en nombres.**
 
 $$\frac{5 \times 10^{-5}}{10^{-4}} = 0{,}5$$
 
@@ -534,29 +737,46 @@ print(f"λ = {lam:g}  MTBF = {1 / lam:,.0f} h  R(1 000) = {exp(-lam * 1000):.3f}
 
 **On cherche.** $R_1(2\,000)$, la fiabilité du circuit $R(2\,000)$ et sa MTBF.
 
-**Raisonnement.** Démonstration directe : le circuit est en panne si et seulement si les deux pompes le sont ; on multiplie les probabilités de panne, puis on intègre la fiabilité.
+**Raisonnement.** Démonstration directe : le circuit est en panne si les deux pompes le sont, et seulement dans ce cas ; on multiplie les probabilités de panne, puis on intègre la fiabilité.
 
-**Étape 1, une pompe.** $R_1(2\,000) = e^{-0{,}4} \approx 0{,}6703$, donc $F_1(2\,000) \approx 0{,}3297$.
-
-**Étape 2, le circuit.** Par indépendance, la probabilité que les deux pompes soient en panne est le produit :
+**Étape 1, le circuit.** Pour une pompe, $R_1(t) = e^{-\lambda t}$ et $F_1(t) = 1 - e^{-\lambda t}$. Par indépendance, les deux pompes sont en panne avec la probabilité :
 
 $$F(t) = F_1(t)^2$$
 
-On l'applique à 2 000 h :
+**Étape 2, la fiabilité et la MTBF.** On passe au contraire, puis on intègre.
 
-$$R(2\,000) = 1 - 0{,}3297^2 \approx 1 - 0{,}1087 = 0{,}891$$
+:::: calcul La fiabilité du circuit et son aire
+- [3] Le circuit fonctionne quand les deux pompes ne sont pas en panne ensemble :
 
-**Étape 3, la fiabilité en fonction du temps.** On développe le carré :
+  $$R(t) = 1 - \left(1 - e^{-\lambda t}\right)^2$$
 
-$$R(t) = 1 - \left(1 - e^{-\lambda t}\right)^2 = 2e^{-\lambda t} - e^{-2\lambda t}$$
+- [4] On développe le carré et on réduit :
 
-**Étape 4, la MTBF.** On intègre chaque terme comme une loi exponentielle :
+  $$R(t) = 2e^{-\lambda t} - e^{-2\lambda t}$$
 
-$$\text{MTBF} = \int_0^{+\infty} \left(2e^{-\lambda t} - e^{-2\lambda t}\right) \mathrm{d}t = \frac{2}{\lambda} - \frac{1}{2\lambda} = \frac{3}{2\lambda}$$
+- [4] On intègre chaque terme comme une loi exponentielle, de taux $\lambda$ puis $2\lambda$ :
 
-Application numérique :
+  $$\text{MTBF} = \int_0^{+\infty} R(t)\,\mathrm{d}t = \frac{2}{\lambda} - \frac{1}{2\lambda}$$
 
-$$\text{MTBF} = \frac{3}{2 \times 0{,}0002} = 7\,500 \text{ h}$$
+- [1] On réduit au même dénominateur :
+
+  $$\text{MTBF} = \frac{3}{2\lambda}$$
+
+::::
+
+**Étape 3, une pompe en nombres.** L'exposant vaut $-0{,}0002 \times 2\,000 = -0{,}4$ :
+
+$$e^{-0{,}4} \approx 0{,}6703 \qquad 1 - 0{,}6703 = 0{,}3297$$
+
+**Étape 4, le circuit en nombres.**
+
+$$1 - 0{,}3297^2 \approx 1 - 0{,}1087 \approx 0{,}891$$
+
+**Étape 5, la MTBF en nombres.**
+
+$$\frac{3}{2 \times 0{,}0002} = 7\,500 \text{ h}$$
+
+Pour une pompe seule, elle valait $1 / 0{,}0002 = 5\,000$ h.
 
 **Conclusion.** Sur 2 000 h, la fiabilité passe de 0,670 à 0,891 ; la MTBF passe de 5 000 h à 7 500 h.
 
@@ -611,25 +831,40 @@ print(f"MTBF : {fr(1 / RATE, 0)} h seule, {fr(3 / (2 * RATE), 0)} h en parallèl
 
 **Raisonnement.** Démonstration directe : on applique la formule, puis le logarithme pour inverser l'exponentielle, puis la définition d'une probabilité conditionnelle.
 
-**Étape 1.** $(5\,000 / 10\,000)^2 = 0{,}25$, donc $R(5\,000) = e^{-0{,}25} \approx 0{,}779$.
+**Étape 1, la durée pour une fiabilité donnée.** On note $r$ la fiabilité voulue.
 
-**Étape 2, on écrit l'équation.**
+:::: calcul La durée qui donne la fiabilité r
+- [3] On écrit l'équation :
 
-$$e^{-(t/\eta)^2} = 0{,}9$$
+  $$e^{-(t/\eta)^{\beta}} = r$$
 
-**Étape 3, on prend le logarithme.** La fonction $\ln$ est strictement croissante :
+- [4] On prend le logarithme des deux membres, puis on change de signe :
 
-$$\left(\frac{t}{\eta}\right)^2 = -\ln 0{,}9 \approx 0{,}1054$$
+  $$\left(\frac{t}{\eta}\right)^{\beta} = -\ln r$$
 
-**Étape 4, on prend la racine positive.**
+- [1] On élève à la puissance $\frac{1}{\beta}$, les deux membres étant positifs, et on multiplie par $\eta$ :
 
-$$L_{10} = 10\,000 \times \sqrt{0{,}1054} \approx 3\,246 \text{ h}$$
+  $$t = \eta\,(-\ln r)^{1/\beta}$$
 
-**Étape 5, la probabilité conditionnelle.** L'événement « tenir 7 000 h » est inclus dans « tenir 5 000 h », donc :
+::::
 
-$$P(T > 7\,000 \mid T > 5\,000) = \frac{R(7\,000)}{R(5\,000)} = e^{-0{,}49 + 0{,}25} = e^{-0{,}24} \approx 0{,}787$$
+**Étape 2, la probabilité conditionnelle.** « Tenir $b$ heures » est inclus dans « tenir $a$ heures » quand $b > a$. La définition donne :
 
-**Étape 6, la comparaison.** Pour un roulement neuf, $R(2\,000) = e^{-0{,}04} \approx 0{,}961$, plus grand que 0,787.
+$$P(T > b \mid T > a) = \frac{R(b)}{R(a)} = e^{(a/\eta)^{\beta} - (b/\eta)^{\beta}}$$
+
+**Étape 3, la fiabilité en nombres.** On a $(5\,000 / 10\,000)^2 = 0{,}25$ :
+
+$$e^{-0{,}25} \approx 0{,}779$$
+
+**Étape 4, la durée en nombres.** Le logarithme de 0,9 vaut environ $-0{,}1054$, et la puissance $\frac{1}{2}$ est une racine carrée :
+
+$$10\,000 \times \sqrt{0{,}1054} \approx 3\,246 \text{ h}$$
+
+**Étape 5, la probabilité conditionnelle en nombres.** On a $(7\,000 / 10\,000)^2 = 0{,}49$ :
+
+$$e^{0{,}25 - 0{,}49} = e^{-0{,}24} \approx 0{,}787$$
+
+**Étape 6, la comparaison.** Un roulement neuf tient 2 000 h avec la probabilité $e^{-0{,}04} \approx 0{,}961$, plus grande que 0,787.
 
 **Conclusion.** $R(5\,000) \approx 0{,}779$, $L_{10} \approx 3\,246$ h, et un roulement de 5 000 h n'a plus que 78,7 % de chances de tenir 2 000 h, contre 96,1 % s'il était neuf.
 
@@ -742,23 +977,44 @@ print(f"optimum : T = {T:,} h ; {C(T):.3f} €/h".replace(",", " ").replace(".",
 
 **On cherche.** $F(4\,000)$, $F(2\,000)$, $C(2\,000)$ et le coût sans préventif.
 
-**Raisonnement.** Raisonnement par disjonction de cas : avec un préventif à 2 000 h, puis sans préventif.
+**Raisonnement.** Démonstration directe : on écrit le coût moyen d'un cycle et sa durée moyenne, puis on compare les deux politiques.
 
-**Étape 1.** $F(t) = 1 - R(t)$ :
+**Étape 1, la probabilité de casse.** C'est le contraire de la fiabilité :
 
-$$F(4\,000) = 1 - e^{-0{,}8^3} = 1 - e^{-0{,}512} \approx 0{,}40$$
+$$F(t) = 1 - e^{-(t/\eta)^\beta}$$
 
-De même à 2 000 h, avec $2\,000 / 5\,000 = 0{,}4$ :
+**Étape 2, le coût par heure avec préventif.** On change la courroie à la casse, ou à l'âge $T$ si elle a tenu. On note $c_p$ le prix du préventif et $c_c$ celui d'une casse.
 
-$$F(2\,000) = 1 - e^{-0{,}4^3} = 1 - e^{-0{,}064} \approx 0{,}062$$
+:::: calcul Le coût moyen par heure
+- [3] Un cycle coûte $c_p$ avec la probabilité $R(T)$, et $c_c$ avec la probabilité $F(T)$. En moyenne :
 
-**Étape 2.** Un cycle coûte 500 € avec la probabilité $R(T)$ et 8 000 € avec la probabilité $F(T)$ ; sa durée moyenne est $\int_0^T R(t)\,\mathrm{d}t$, calculée numériquement : ≈ 1 969 h pour $T = 2\,000$ h. D'où :
+  $$c_p\,R(T) + c_c\,F(T)$$
 
-$$C(2\,000) \approx \frac{500 \times 0{,}938 + 8\,000 \times 0{,}062}{1\,969} \approx 0{,}49 \text{ €/h}$$
+- [4] Sa durée moyenne est l'aire sous la fiabilité, arrêtée à $T$ :
 
-**Étape 3.** Sans préventif, chaque cycle finit par une casse, après une durée moyenne d'environ 4 465 h :
+  $$D(T) = \int_0^T R(t)\,\mathrm{d}t$$
 
-$$C \approx \frac{8\,000}{4\,465} \approx 1{,}79 \text{ €/h}$$
+- [1] On divise le coût moyen par la durée moyenne :
+
+  $$C(T) = \frac{c_p\,R(T) + c_c\,F(T)}{D(T)}$$
+
+::::
+
+**Étape 3, le coût sans préventif.** Chaque cycle finit par une casse, après une durée moyenne égale à la MTBF :
+
+$$C_{\infty} = \frac{c_c}{\text{MTBF}}$$
+
+**Étape 4, les probabilités de casse en nombres.** À 4 000 h, puis à 2 000 h :
+
+$$1 - e^{-0{,}8^3} = 1 - e^{-0{,}512} \approx 0{,}40 \qquad 1 - e^{-0{,}4^3} = 1 - e^{-0{,}064} \approx 0{,}062$$
+
+**Étape 5, le préventif à 2 000 h en nombres.** L'aire, calculée numériquement, vaut environ 1 969 h :
+
+$$\frac{500 \times 0{,}938 + 8\,000 \times 0{,}062}{1\,969} \approx 0{,}49 \text{ € par heure}$$
+
+**Étape 6, sans préventif en nombres.** La MTBF, calculée numériquement, vaut environ 4 465 h :
+
+$$\frac{8\,000}{4\,465} \approx 1{,}79 \text{ € par heure}$$
 
 **Conclusion.** $F(4\,000) \approx 0{,}40$, $F(2\,000) \approx 0{,}062$ ; le préventif à 2 000 h coûte environ 0,49 €/h contre ≈ 1,79 €/h sans préventif, et l'optimum est vers 1 600 h (≈ 0,47 €/h).
 
@@ -833,35 +1089,56 @@ Chaque presse a un taux de défaillance constant $\lambda = 0{,}0002$ par heure,
 
 **Raisonnement.** Démonstration directe : loi exponentielle pour une presse, loi binomiale pour le parc, espérance du coût, puis inversion par le logarithme.
 
-**Étape 1, une presse.** Sans réparation, une presse tombe en panne pendant la campagne avec la probabilité :
+**Étape 1, une presse.** Sans réparation, une presse tombe en panne pendant une campagne de durée $t$ avec la probabilité :
 
-$$p = F(1\,000) = 1 - e^{-0{,}0002 \times 1\,000} = 1 - e^{-0{,}2} \approx 0{,}1813$$
+$$p = 1 - e^{-\lambda t}$$
 
-**Étape 2, le parc.** Les 10 presses sont indépendantes et ont la même probabilité $p$ : $X \sim \mathcal{B}(10 \,; 0{,}1813)$. La commande est tenue si $X \leq 2$ :
+**Étape 2, le parc.** Les $n$ presses sont indépendantes et ont la même probabilité $p$. Le nombre $X$ de pannes suit la loi binomiale $\mathcal{B}(n \,; p)$. La commande est tenue s'il y a au plus $m$ pannes :
 
-$$P(X \leq 2) = 0{,}8187^{10} + 10 \times 0{,}1813 \times 0{,}8187^{9} + 45 \times 0{,}1813^2 \times 0{,}8187^{8}$$
+$$P(X \leq m) = \sum_{k=0}^{m} \binom{n}{k}\,p^k\,(1 - p)^{n - k}$$
 
-La somme vaut $0{,}1353 + 0{,}2996 + 0{,}2985 \approx 0{,}7335$. Le coût moyen est la pénalité fois la probabilité de la payer : $60\,000 \times 0{,}2665 \approx 15\,990$ €.
+**Étape 3, le coût moyen.** On paie le prix $A$ de l'option, plus la pénalité $K$ quand la commande n'est pas tenue :
 
-**Étape 3, la révision.** Avec $\lambda = 10^{-4}$, on a $p = 1 - e^{-0{,}1} \approx 0{,}0952$ et :
+$$E = A + K\,\big(1 - P(X \leq m)\big)$$
 
-$$P(X \leq 2) \approx 0{,}3679 + 0{,}3869 + 0{,}1831 = 0{,}9379$$
+**Étape 4, le taux visé.** La probabilité $P(X \leq m)$ diminue quand $p$ augmente. On trouve d'abord par dichotomie la valeur limite de $p$, puis on revient au taux.
 
-Le coût moyen vaut $10 \times 1\,200 + 60\,000 \times 0{,}0621 \approx 15\,730$ €.
+:::: calcul Le taux qui donne la probabilité p
+- [3] On isole l'exponentielle dans $p = 1 - e^{-\lambda t}$ :
 
-**Étape 4, la location.** Avec 11 presses, $X \sim \mathcal{B}(11 \,; 0{,}1813)$ et la commande est tenue si $X \leq 3$ :
+  $$e^{-\lambda t} = 1 - p$$
 
-$$P(X \leq 3) \approx 0{,}1108 + 0{,}2699 + 0{,}2987 + 0{,}1984 = 0{,}8778$$
+- [4] On prend le logarithme des deux membres, positifs :
 
-Le coût moyen vaut $3\,000 + 60\,000 \times 0{,}1222 \approx 10\,330$ €.
+  $$-\lambda t = \ln(1 - p)$$
 
-**Étape 5, le taux visé.** La probabilité $P(X \leq 2)$ décroît quand $p$ augmente ; on cherche par dichotomie la valeur de $p$ qui donne 0,95 : $p \approx 0{,}0873$. Puis on inverse $p = 1 - e^{-1\,000\lambda}$ :
+- [1] On divise par $-t$ :
 
-$$e^{-1\,000\lambda} = 1 - p \approx 0{,}9127$$
+  $$\lambda = -\frac{\ln(1 - p)}{t}$$
 
-La fonction $\ln$ est strictement croissante :
+::::
 
-$$\lambda = \frac{-\ln 0{,}9127}{1\,000} \approx 9{,}13 \times 10^{-5} \text{ par heure}$$
+**Étape 5, le parc actuel en nombres.** Une presse tombe en panne avec la probabilité $1 - e^{-0{,}2} \approx 0{,}1813$. Pour 10 presses et au plus 2 pannes :
+
+$$0{,}8187^{10} + 10 \times 0{,}1813 \times 0{,}8187^{9} + 45 \times 0{,}1813^2 \times 0{,}8187^{8} \approx 0{,}7335$$
+
+Le coût moyen est $60\,000 \times 0{,}2665 \approx 15\,990$ €.
+
+**Étape 6, la révision en nombres.** Une presse tombe en panne avec la probabilité $1 - e^{-0{,}1} \approx 0{,}0952$ :
+
+$$0{,}3679 + 0{,}3869 + 0{,}1831 = 0{,}9379$$
+
+Le coût moyen est $10 \times 1\,200 + 60\,000 \times 0{,}0621 \approx 15\,730$ €.
+
+**Étape 7, la location en nombres.** Avec 11 presses, on accepte 3 pannes :
+
+$$0{,}1108 + 0{,}2699 + 0{,}2987 + 0{,}1984 = 0{,}8778$$
+
+Le coût moyen est $3\,000 + 60\,000 \times 0{,}1222 \approx 10\,330$ €.
+
+**Étape 8, le taux visé en nombres.** La dichotomie donne une probabilité de panne de 0,0873 environ, dont le complément est 0,9127 :
+
+$$\frac{-\ln 0{,}9127}{1\,000} \approx 9{,}13 \times 10^{-5} \text{ par heure}$$
 
 **Conclusion.** Probabilité de tenir la commande : 0,734 sans rien faire, 0,938 avec la révision, 0,878 avec une 11e presse. Coûts moyens : 15 990 €, 15 727 € et 10 332 €. Pour atteindre 0,95 avec 10 presses, il faudrait $\lambda \leq 9{,}13 \times 10^{-5}$ par heure.
 
@@ -954,6 +1231,13 @@ print(f"p max ≈ {fr(low, 4)} ; λ max ≈ {fr(-log(1 - low) / CAMPAIGN * 1e5, 
 | Probabilité de garder $k$ machines sur $n$ | loi binomiale de paramètre $p = F(t)$ | Exercice 7 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Larry Leemis, *Probability Models and Statistical Methods in Reliability*, College of William and Mary, 2000 (en anglais)](https://www.cs.wm.edu/~andreas/umsa/lectures/m-rel.pdf) : preuves « Un taux constant donne une exponentielle », « La durée moyenne est l'aire sous la fiabilité », « Les fiabilités se multiplient, les taux s'additionnent ».
+- [Chong Ma, *Reliability and Lifetime Distributions*, université de Caroline du Sud, 2017 (en anglais)](https://people.stat.sc.edu/chongm/STAT509/STAT509_Lecture%204.pdf) : preuve « Le taux de défaillance d'une loi de Weibull ».
+
+## Vidéos et liens
 
 - [YouTube — fiabilité MTBF loi exponentielle](https://www.youtube.com/results?search_query=fiabilit%C3%A9+MTBF+loi+exponentielle+cours)
 - [YouTube — loi de Weibull maintenance](https://www.youtube.com/results?search_query=loi+de+Weibull+maintenance+fiabilit%C3%A9)

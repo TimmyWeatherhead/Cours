@@ -139,6 +139,45 @@ L'exigence usuelle de l'industrie mécanique est $C_p \geq 1{,}33$, c'est-à-dir
 
 ![Trois cloches centrées sur 25 dans la même tolérance 24,95 à 25,05 : Cp ≈ 0,67 (6σ = 0,150, ≈ 4,55 % de rebut), Cp = 1 (6σ = 0,100, ≈ 0,27 %), Cp ≈ 1,33 (6σ = 0,075, ≈ 63 pièces par million)](img/msp-cp.svg)
 
+::: demonstration Ce que dit Cp quand la machine est centrée
+
+**Données.** Une cote $X \sim \mathcal{N}(\mu \,; \sigma^2)$ ; un intervalle de tolérance de largeur $\text{IT}$, dont le milieu est $\mu$.
+
+**On cherche.** La proportion de pièces conformes en fonction de $C_p$.
+
+**Raisonnement.** Démonstration directe : on compte la demi-tolérance en écarts types, puis on lit l'aire sous la cloche.
+
+**Étape 1, la demi-tolérance en écarts types.** La définition donne $\text{IT} = 6\sigma\,C_p$. Chaque limite est à une demi-tolérance du centre :
+
+$$\frac{\text{IT}}{2} = 3\,C_p\,\sigma$$
+
+**Étape 2, la proportion conforme.** On note $\Phi$ la répartition de la loi normale centrée réduite.
+
+:::: calcul La proportion de pièces conformes
+- [3] On standardise les deux limites : elles sont à $-3\,C_p$ et $3\,C_p$ écarts types :
+
+  $$P(\text{conforme}) = P(-3\,C_p \leq Z \leq 3\,C_p)$$
+
+- [4] C'est une différence de deux aires à gauche :
+
+  $$P(\text{conforme}) = \Phi(3\,C_p) - \Phi(-3\,C_p)$$
+
+- [1] Par symétrie, $\Phi(-3\,C_p) = 1 - \Phi(3\,C_p)$ :
+
+  $$P(\text{conforme}) = 2\,\Phi(3\,C_p) - 1$$
+
+::::
+
+**Étape 3, l'exigence.** L'exigence 1,33 est l'arrondi de $\frac{4}{3}$. On multiplie par $6\sigma$, positif :
+
+$$\text{IT} \geq \frac{4}{3} \times 6\,\sigma = 8\,\sigma$$
+
+**Conclusion.** $C_p$ compte combien de fois la dispersion $6\sigma$ tient dans la tolérance ; c'est un nombre sans unité. Si $C_p = 1$, les limites sont à $\pm 3\sigma$ ; à 1,33, elles sont à $\pm 4\sigma$.
+
+**Source.** [*Process Capability and Alternative SPC Methods*, MIT OpenCourseWare, 2008 (en anglais), partie « Process Capability »](https://www.ocw.mit.edu/courses/2-830j-control-of-manufacturing-processes-sma-6303-spring-2008/cb5692efa21913d47ae6d639da04edbf_lecture8.pdf)
+
+:::
+
 ## La capabilité réelle Cpk
 
 $$C_{pk} = \min\left(\frac{\text{IT}_{\max} - \mu}{3\sigma} \ ;\ \frac{\mu - \text{IT}_{\min}}{3\sigma}\right)$$
@@ -156,6 +195,32 @@ $C_{pk}$ mesure la distance du réglage $\mu$ à la limite **la plus proche**, e
 - **Interprétation.** La machine est assez précise, mais mal réglée : la queue au-dessus de l'IT max vaut ≈ 0,135 %.
 
 ![Cloche de réglage μ = 1σ dans une tolérance de −4σ à 4σ ; flèche violette de 3σ jusqu'à l'IT max (Cpk = 1), flèche grise de 5σ jusqu'à l'IT min (≈ 1,67)](img/msp-cpk.svg)
+
+::: demonstration Cpk ne dépasse jamais Cp
+
+**Données.** $m$ est le milieu de la tolérance, $\text{IT}$ sa largeur ; le réglage $\mu$ est entre les deux limites.
+
+**On cherche.** Le lien entre $C_{pk}$, $C_p$ et le décentrage $|\mu - m|$.
+
+**Raisonnement.** Démonstration directe : on écrit la distance à la limite la plus proche avec le décentrage.
+
+**Étape 1, les deux distances.** Les limites sont $m + \frac{\text{IT}}{2}$ et $m - \frac{\text{IT}}{2}$. Les distances du réglage à chaque limite sont :
+
+$$\text{IT}_{\max} - \mu = \frac{\text{IT}}{2} - (\mu - m) \qquad \mu - \text{IT}_{\min} = \frac{\text{IT}}{2} + (\mu - m)$$
+
+**Étape 2, la plus petite.** L'une retranche l'écart $\mu - m$, l'autre l'ajoute. La plus petite retranche donc sa valeur absolue :
+
+$$\frac{\text{IT}}{2} - |\mu - m|$$
+
+**Étape 3, diviser par $3\sigma$.** On sépare la fraction en deux, et on reconnaît $C_p$ :
+
+$$C_{pk} = \frac{\text{IT}}{6\sigma} - \frac{|\mu - m|}{3\sigma} = C_p - \frac{|\mu - m|}{3\sigma}$$
+
+**Conclusion.** On retranche un nombre positif ou nul : $C_{pk} \leq C_p$, avec égalité si $\mu = m$. Décaler le réglage de $\sigma$ coûte un tiers de point de $C_{pk}$. Les deux indices sont sans unité.
+
+**Source.** [*Process Capability and Alternative SPC Methods*, MIT OpenCourseWare, 2008 (en anglais), partie « Process Capability »](https://www.ocw.mit.edu/courses/2-830j-control-of-manufacturing-processes-sma-6303-spring-2008/cb5692efa21913d47ae6d639da04edbf_lecture8.pdf)
+
+:::
 
 ## Les limites de la carte de contrôle
 
@@ -176,6 +241,36 @@ $CL$ est la ligne centrale, $UCL$ et $LCL$ les limites haute et basse de contrô
 - **Interprétation.** La cloche couchée est la loi de $\bar{X}$ : ≈ 99,73 % de son aire est entre les limites. Les vingt points ne sortent pas et n'ont pas de tendance : le procédé est **sous contrôle**.
 
 ![Carte de contrôle de vingt moyennes autour de CL = 30,00, toutes entre LCL ≈ 29,946 et UCL ≈ 30,054 ; à droite, la cloche des moyennes couchée, ≈ 99,73 % entre les limites](img/msp-carte.svg)
+
+::: demonstration Des limites à trois écarts types de la moyenne
+
+**Données.** Des prélèvements de $n$ pièces indépendantes d'un procédé stable $\mathcal{N}(\mu \,; \sigma^2)$ ; leur moyenne $\bar{X}$.
+
+**On cherche.** La probabilité qu'un point sorte des limites alors que le procédé est bien réglé.
+
+**Raisonnement.** Démonstration directe : on part de la loi de la moyenne, puis on standardise les limites.
+
+**Étape 1, la dispersion de la moyenne.** Les variances de pièces indépendantes s'additionnent, et diviser par $n$ divise la variance par $n^2$ :
+
+$$V(\bar{X}) = \frac{n\,\sigma^2}{n^2} = \frac{\sigma^2}{n}$$
+
+L'écart type de la moyenne est donc $\frac{\sigma}{\sqrt{n}}$.
+
+**Étape 2, les limites en écarts types.** $\bar{X}$ est normale, de moyenne $\mu$. On standardise la limite haute :
+
+$$\frac{UCL - \mu}{\sigma / \sqrt{n}} = 3$$
+
+La limite basse est à $-3$, par symétrie.
+
+**Étape 3, la fausse alerte.** Un point sort des limites avec la probabilité :
+
+$$P(|Z| > 3) = 1 - P(-3 \leq Z \leq 3)$$
+
+**Conclusion.** Un procédé bien réglé donne environ 27 fausses alertes pour 10 000 points : un point dehors signale presque toujours un vrai changement. $UCL$ et $LCL$ ont l'unité de la cote.
+
+**Source.** [*Process Capability and Alternative SPC Methods*, MIT OpenCourseWare, 2008 (en anglais), rappels sur les cartes de contrôle](https://www.ocw.mit.edu/courses/2-830j-control-of-manufacturing-processes-sma-6303-spring-2008/cb5692efa21913d47ae6d639da04edbf_lecture8.pdf)
+
+:::
 
 | Symbole | Signification | Remarque |
 |---|---|---|
@@ -254,6 +349,10 @@ print(f"recentrée : Cpk = {min(itmax - mu, mu - itmin) / (3 * s):.2f}".replace(
 
 > **Piège n°3** : calculer une capabilité sur un procédé **instable**. Si la carte montre des points hors limites ou une tendance, $\mu$ et $\sigma$ changent dans le temps et ne veulent plus rien dire. On élimine d'abord la cause de dérive, puis on mesure : la capabilité suppose la stabilité.
 
+> **Piège n°4** : calculer une capabilité sur trop peu de pièces. Avec 10 pièces, l'écart type estimé vaut entre 0,55 et 1,45 fois le vrai, au niveau de 95 %. Un $C_p$ calculé à 1,33 peut alors cacher une valeur réelle de 0,73. On mesure au moins 50 pièces.
+
+> **Piège n°5** : corriger la machine à chaque petit écart. Dans les limites, les points bougent par hasard. Si on recale la machine de l'écart lu après chaque pièce, on ajoute le hasard d'une pièce à celui de la suivante : la dispersion est multipliée par $\sqrt{2} \approx 1{,}41$.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -282,15 +381,25 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Raisonnement.** Démonstration directe : on applique les définitions de $C_p$ et de $C_{pk}$.
 
-**Étape 1, $C_p$.** On divise l'intervalle de tolérance par $6\sigma$ :
+**Étape 1, les formules.** $C_p$ compare la tolérance à $6\sigma$ :
 
-$$C_p = \frac{12{,}02 - 11{,}98}{6 \times 0{,}004} = \frac{0{,}04}{0{,}024} \approx 1{,}67$$
+$$C_p = \frac{\text{IT}_{\max} - \text{IT}_{\min}}{6\sigma}$$
 
-**Étape 2, $C_{pk}$.** On mesure la distance du réglage à chaque limite, en unités de $3\sigma = 0{,}012$ mm :
+$C_{pk}$ mesure la distance à la limite la plus proche, en unités de $3\sigma$ :
 
-$$C_{pk} = \min\left(\frac{12{,}02 - 12{,}005}{0{,}012} \ ;\ \frac{12{,}005 - 11{,}98}{0{,}012}\right) = \min(1{,}25 \ ;\ 2{,}08) = 1{,}25$$
+$$C_{pk} = \min\left(\frac{\text{IT}_{\max} - \mu}{3\sigma} \ ;\ \frac{\mu - \text{IT}_{\min}}{3\sigma}\right)$$
 
-**Étape 3, le recentrage.** Réglée sur 12,000 mm, la machine est à 0,02 mm des deux limites : $C_{pk} = 0{,}02 / 0{,}012 \approx 1{,}67 = C_p$.
+**Étape 2, $C_p$ en nombres.**
+
+$$\frac{12{,}02 - 11{,}98}{6 \times 0{,}004} = \frac{0{,}04}{0{,}024} \approx 1{,}67$$
+
+**Étape 3, $C_{pk}$ en nombres.** On a $3 \times 0{,}004 = 0{,}012$ mm :
+
+$$\frac{12{,}02 - 12{,}005}{0{,}012} = 1{,}25 \qquad \frac{12{,}005 - 11{,}98}{0{,}012} \approx 2{,}08$$
+
+La plus petite valeur est 1,25.
+
+**Étape 4, le recentrage.** Réglée sur 12,000 mm, la machine est à 0,02 mm des deux limites. $C_{pk}$ devient $0{,}02 / 0{,}012 \approx 1{,}67$, comme $C_p$.
 
 **Conclusion.** $C_p \approx 1{,}67$ mais $C_{pk} = 1{,}25 < 1{,}33$ ; un simple recentrage rend la machine capable.
 
@@ -351,19 +460,21 @@ Sur une carte des moyennes ($n = 5$, $\mu = 30{,}00$ mm, $\sigma = 0{,}04$ mm), 
 
 **Raisonnement.** Démonstration directe : l'écart type de la moyenne donne les limites, puis on compare chaque point.
 
-**Étape 1.** La moyenne d'un prélèvement de 5 pièces a pour écart type :
+**Étape 1, les limites.** La moyenne de $n$ pièces a pour écart type $\frac{\sigma}{\sqrt{n}}$. Les limites de contrôle sont à trois écarts types :
 
-$$\frac{\sigma}{\sqrt{n}} = \frac{0{,}04}{\sqrt{5}} \approx 0{,}0179 \text{ mm}$$
+$$UCL = \mu + 3\,\frac{\sigma}{\sqrt{n}} \qquad LCL = \mu - 3\,\frac{\sigma}{\sqrt{n}}$$
 
-**Étape 2.** Les limites de contrôle sont à $\pm 3\frac{\sigma}{\sqrt{n}}$ de $\mu$ :
+La limite de surveillance est à deux écarts types, $\mu + 2\,\frac{\sigma}{\sqrt{n}}$.
 
-$$UCL = 30{,}00 + 3 \times 0{,}0179 \approx 30{,}054 \text{ mm}$$
+**Étape 2, l'écart type de la moyenne en nombres.**
 
-La limite basse est symétrique :
+$$\frac{0{,}04}{\sqrt{5}} \approx 0{,}0179 \text{ mm}$$
 
-$$LCL = 30{,}00 - 3 \times 0{,}0179 \approx 29{,}946 \text{ mm}$$
+**Étape 3, les limites en nombres.** La haute, puis la basse :
 
-**Étape 3.** On compare chaque point : seul 30,08 dépasse $UCL$. Le point 5, 30,05, dépasse déjà la limite de surveillance $\mu + 2\frac{\sigma}{\sqrt{n}} \approx 30{,}036$ mm, après trois hausses de suite.
+$$30{,}00 + 3 \times 0{,}0179 \approx 30{,}054 \text{ mm} \qquad 30{,}00 - 3 \times 0{,}0179 \approx 29{,}946 \text{ mm}$$
+
+**Étape 4, les points.** Seul 30,08 dépasse la limite haute. Le point 5, à 30,05, dépasse déjà la limite de surveillance, environ 30,036 mm, après trois hausses de suite.
 
 **Conclusion.** $UCL \approx 30{,}054$ mm et $LCL \approx 29{,}946$ mm ; le point 6 impose l'action, et la montée régulière des points 3 à 5 annonçait déjà une dérive.
 
@@ -427,23 +538,27 @@ for mu in (25.01, 25.00):
 
 **On cherche.** Les proportions de pièces hors tolérance, en pièces par million (ppm).
 
-**Raisonnement.** Raisonnement par disjonction de cas : réglage à 25,01 mm, puis réglage à 25,00 mm.
+**Raisonnement.** Démonstration directe : on standardise les deux limites pour un réglage quelconque, puis on remplace par les deux réglages.
 
-**Étape 1.** Pour $\mu = 25{,}01$ : la limite haute est à
+**Étape 1, les deux rebuts.** On note $a$ et $b$ les limites de tolérance. Les pièces trop grandes et trop petites ont pour proportions :
 
-$$z = \frac{25{,}05 - 25{,}01}{0{,}012} = \frac{10}{3} \approx 3{,}33$$
+$$P(X > b) = 1 - \Phi\left(\frac{b - \mu}{\sigma}\right) \qquad P(X < a) = \Phi\left(\frac{a - \mu}{\sigma}\right)$$
 
-donc :
+**Étape 2, le réglage centré.** Si $\mu$ est au milieu, avec une demi-tolérance $h$, les deux proportions sont égales par symétrie. Le rebut total vaut :
 
-$$1 - \Phi\left(\frac{10}{3}\right) \approx 0{,}000429$$
+$$P(\text{rebut}) = 2\left(1 - \Phi\left(\frac{h}{\sigma}\right)\right)$$
 
-soit ≈ 429 ppm. La limite basse est à $z = -5$ : $\Phi(-5) \approx 3 \times 10^{-7}$, soit ≈ 0,3 ppm.
+**Étape 3, le réglage à 25,01 mm en nombres.** La limite haute est à :
 
-**Étape 2.** Pour $\mu = 25{,}00$ : les deux limites sont à $z = \pm \frac{25}{6} \approx \pm 4{,}17$ et, par symétrie :
+$$\frac{25{,}05 - 25{,}01}{0{,}012} \approx 3{,}33$$
 
-$$2\left(1 - \Phi\left(\frac{25}{6}\right)\right) \approx 0{,}000031$$
+L'aire au-delà vaut environ 0,000429, soit 429 ppm. La limite basse est à $-5$ écarts types : environ $3 \times 10^{-7}$, soit 0,3 ppm.
 
-soit ≈ 31 ppm.
+**Étape 4, le réglage à 25,00 mm en nombres.** Les deux limites sont à :
+
+$$\frac{0{,}05}{0{,}012} \approx 4{,}17$$
+
+L'aire des deux queues vaut environ 0,000031, soit 31 ppm.
 
 **Conclusion.** Réglée sur 25,01 mm, la machine donne ≈ 429 ppm au-dessus et ≈ 0,3 ppm en dessous ; recentrée, ≈ 31 ppm en tout, environ 14 fois moins.
 
@@ -489,21 +604,29 @@ print(f"décentrée : ≈ {haut * 1e6:.0f} ppm au-dessus ; recentrée : ≈ {cen
 
 **Raisonnement.** Démonstration directe : estimation de $\sigma$ par l'étendue moyenne, puis application des formules de capabilité et des limites de contrôle.
 
-**Étape 1, l'écart type.** On divise l'étendue moyenne par $d_2$ :
+**Étape 1, l'écart type.** L'étendue moyenne de petits échantillons vaut $d_2$ écarts types ; $d_2$ se lit dans une table :
 
-$$\hat{\sigma} = \frac{\bar{R}}{d_2} = \frac{0{,}0186}{2{,}326} \approx 0{,}0080 \text{ mm}$$
+$$\hat{\sigma} = \frac{\bar{R}}{d_2}$$
 
-**Étape 2, $C_p$.** L'intervalle de tolérance vaut 0,08 mm :
+**Étape 2, les capabilités.** On note $e$ la distance du réglage $\bar{\bar{x}}$ à la limite la plus proche :
 
-$$C_p = \frac{0{,}08}{6 \times 0{,}0080} \approx 1{,}67$$
+$$C_p = \frac{\text{IT}}{6\hat{\sigma}} \qquad C_{pk} = \frac{e}{3\hat{\sigma}}$$
 
-**Étape 3, $C_{pk}$.** Le réglage est à $50{,}04 - 50{,}003 = 0{,}037$ mm de la limite haute et à 0,043 mm de la limite basse. Avec $3\hat{\sigma} \approx 0{,}024$ mm :
+**Étape 3, les limites de la carte.** Elles sont à trois écarts types de la moyenne :
 
-$$C_{pk} = \min\left(\frac{0{,}037}{0{,}024} \ ;\ \frac{0{,}043}{0{,}024}\right) \approx \min(1{,}54 \ ;\ 1{,}79) = 1{,}54$$
+$$UCL = \bar{\bar{x}} + 3\,\frac{\hat{\sigma}}{\sqrt{n}} \qquad LCL = \bar{\bar{x}} - 3\,\frac{\hat{\sigma}}{\sqrt{n}}$$
 
-**Étape 4, les limites de la carte.** L'écart type d'une moyenne de 5 pièces vaut $\hat{\sigma} / \sqrt{5} \approx 0{,}00358$ mm :
+**Étape 4, l'écart type en nombres.**
 
-$$UCL = 50{,}003 + 3 \times 0{,}00358 \approx 50{,}0137 \qquad LCL \approx 49{,}9923$$
+$$\frac{0{,}0186}{2{,}326} \approx 0{,}0080 \text{ mm}$$
+
+**Étape 5, les capabilités en nombres.** L'intervalle de tolérance vaut 0,08 mm. La limite haute est la plus proche, à $50{,}04 - 50{,}003 = 0{,}037$ mm, contre 0,043 mm en bas :
+
+$$\frac{0{,}08}{6 \times 0{,}0080} \approx 1{,}67 \qquad \frac{0{,}037}{0{,}024} \approx 1{,}54$$
+
+**Étape 6, les limites en nombres.** L'écart type d'une moyenne de 5 pièces vaut $0{,}0080 / \sqrt{5} \approx 0{,}00358$ mm :
+
+$$50{,}003 + 3 \times 0{,}00358 \approx 50{,}0137 \qquad 50{,}003 - 3 \times 0{,}00358 \approx 49{,}9923$$
 
 **Conclusion.** $\hat{\sigma} \approx 0{,}0080$ mm, $C_p \approx 1{,}67$ et $C_{pk} \approx 1{,}54$ : la machine est capable ; on surveille la suite avec $LCL \approx 49{,}9923$ mm et $UCL \approx 50{,}0137$ mm.
 
@@ -564,35 +687,46 @@ print(f"carte : LCL ≈ {fr(GRAND_MEAN - half)} mm, UCL ≈ {fr(GRAND_MEAN + hal
 
 **Raisonnement.** Démonstration directe : on écrit $C_{pk}$ en fonction de $\delta$, on résout l'inéquation, puis on lit les queues de la loi normale.
 
-**Étape 1, les capabilités.** L'intervalle de tolérance vaut 0,10 mm et $3\sigma = 0{,}03$ mm :
+**Étape 1, les capabilités.** On note $h$ la demi-tolérance. La limite la plus proche est à $h - |\delta|$ du réglage :
 
-$$C_p = \frac{0{,}10}{0{,}06} \approx 1{,}67 \qquad C_{pk}(\delta) = \frac{0{,}05 - |\delta|}{0{,}03}$$
+$$C_p = \frac{h}{3\sigma} \qquad C_{pk}(\delta) = \frac{h - |\delta|}{3\sigma}$$
 
-**Étape 2, l'inéquation.** On veut :
+**Étape 2, le décentrage permis.** On note $c$ la capabilité exigée.
 
-$$\frac{0{,}05 - |\delta|}{0{,}03} \geq \frac{4}{3}$$
+:::: calcul Le décentrage maximal
+- [3] On veut :
 
-On multiplie les deux membres par 0,03, qui est positif :
+  $$\frac{h - |\delta|}{3\sigma} \geq c$$
 
-$$0{,}05 - |\delta| \geq 0{,}04$$
+- [4] On multiplie les deux membres par $3\sigma$, qui est positif :
 
-On ajoute $|\delta| - 0{,}04$ aux deux membres :
+  $$h - |\delta| \geq 3\,c\,\sigma$$
 
-$$|\delta| \leq 0{,}010$$
+- [1] On ajoute $|\delta|$ et on retranche $3\,c\,\sigma$ aux deux membres :
 
-**Étape 3, le rebut.** Pour $\delta = 0{,}010$, la limite haute est à $0{,}04 = 4\sigma$ et la limite basse à $0{,}06 = 6\sigma$ :
+  $$|\delta| \leq h - 3\,c\,\sigma$$
 
-$$P(Z > 4) + P(Z > 6) \approx 31{,}7 \times 10^{-6} + 0{,}001 \times 10^{-6}$$
+::::
 
-Soit environ 32 pièces par million.
+**Étape 3, l'écart type nécessaire.** La même inéquation se résout en $\sigma$, pour un décentrage donné. On divise par $3\,c$, positif :
 
-**Étape 4, l'écart type nécessaire.** Avec $|\delta| = 0{,}015$, la marge la plus courte vaut $0{,}035$ mm ; elle doit valoir au moins $3\sigma \times 4/3 = 4\sigma$ :
+$$\sigma \leq \frac{h - |\delta|}{3\,c}$$
 
-$$4\sigma \leq 0{,}035$$
+**Étape 4, les capabilités en nombres.** On a $3 \times 0{,}010 = 0{,}03$ mm :
 
-On divise les deux membres par 4 :
+$$\frac{0{,}05}{0{,}03} \approx 1{,}67$$
 
-$$\sigma \leq 0{,}00875 \text{ mm}$$
+Et $C_{pk}(\delta) = \frac{0{,}05 - |\delta|}{0{,}03}$.
+
+**Étape 5, le décentrage en nombres.** Avec l'exigence $\frac{4}{3}$, le produit $3\,c\,\sigma$ vaut 0,04 mm :
+
+$$0{,}05 - 0{,}04 = 0{,}010 \text{ mm}$$
+
+**Étape 6, le rebut en nombres.** Au décentrage limite, la limite haute est à 4 écarts types et la basse à 6. Les queues valent $31{,}7 \times 10^{-6}$ et $0{,}001 \times 10^{-6}$ environ, soit 32 pièces par million en tout.
+
+**Étape 7, l'écart type en nombres.** Pour une dérive de 0,015 mm, et $3\,c = 4$ :
+
+$$\frac{0{,}05 - 0{,}015}{4} = 0{,}00875 \text{ mm}$$
 
 **Conclusion.** $C_p \approx 1{,}67$ ; le réglage peut s'écarter de 0,010 mm au plus, et le rebut est alors d'environ 32 ppm. Pour tolérer une dérive de 0,015 mm, il faudrait $\sigma \leq 0{,}00875$ mm.
 
@@ -680,21 +814,29 @@ for depart in (40.00, lo):
 
 **Raisonnement.** Démonstration directe : la définition de $C_{pk}$ donne la zone de réglage, puis la dérive donne le nombre de pièces.
 
-**Étape 1.** Capabilité potentielle :
+**Étape 1, la capabilité potentielle.** On compare la tolérance à $6\sigma$ :
 
-$$C_p = \frac{\text{IT}}{6\sigma} = \frac{0{,}06}{0{,}03} = 2$$
+$$C_p = \frac{\text{IT}}{6\sigma}$$
 
-**Étape 2.** $C_{pk} = \min\left(\frac{\text{IT}_{\max} - \mu}{3\sigma} \ ;\ \frac{\mu - \text{IT}_{\min}}{3\sigma}\right) \geq \frac{4}{3}$ équivaut à une distance d'au moins $4\sigma = 0{,}020$ mm à chaque limite, donc $39{,}99 \leq \mu \leq 40{,}01$.
+**Étape 2, la zone de réglage.** On note $c$ la capabilité exigée. Chaque distance à une limite doit valoir au moins $3\,c\,\sigma$ :
 
-**Étape 3.** La dérive vaut 0,00002 mm par pièce. Depuis 40,00 :
+$$\text{IT}_{\min} + 3\,c\,\sigma \leq \mu \leq \text{IT}_{\max} - 3\,c\,\sigma$$
 
-$$\frac{40{,}01 - 40{,}00}{0{,}00002} = 500 \text{ pièces}$$
+**Étape 3, le nombre de pièces.** On note $r$ la dérive par pièce, $\mu_d$ le réglage de départ et $\mu_f$ la borne haute de la zone :
 
-Depuis 39,99 :
+$$N = \frac{\mu_f - \mu_d}{r}$$
 
-$$\frac{40{,}01 - 39{,}99}{0{,}00002} = 1000 \text{ pièces}$$
+**Étape 4, la capabilité en nombres.**
 
-**Conclusion.** $C_p = 2$ ; le réglage doit rester entre 39,99 et 40,01 mm ; réglé à 39,99 mm, l'outil tient 1000 pièces au lieu de 500.
+$$\frac{0{,}06}{6 \times 0{,}005} = \frac{0{,}06}{0{,}03} = 2$$
+
+**Étape 5, la zone en nombres.** Avec l'exigence $\frac{4}{3}$, la distance minimale vaut $4 \times 0{,}005 = 0{,}020$ mm. Le réglage reste donc entre $39{,}97 + 0{,}02 = 39{,}99$ mm et $40{,}03 - 0{,}02 = 40{,}01$ mm.
+
+**Étape 6, les pièces en nombres.** La dérive vaut 0,00002 mm par pièce. Depuis 40,00 mm, puis depuis 39,99 mm :
+
+$$\frac{40{,}01 - 40{,}00}{0{,}00002} = 500 \qquad \frac{40{,}01 - 39{,}99}{0{,}00002} = 1\,000$$
+
+**Conclusion.** $C_p = 2$ ; le réglage doit rester entre 39,99 et 40,01 mm ; réglé à 39,99 mm, l'outil tient 1 000 pièces au lieu de 500.
 
 :::
 
@@ -748,37 +890,62 @@ print(f"pièces depuis 40,00 : {round((haut - 40.00) / derive)} ; depuis 39,99 :
 
 **Raisonnement.** Démonstration directe : standardisation des limites, lecture des queues de la loi normale, puis somme des termes d'une suite géométrique et résolution par le logarithme.
 
-**Étape 1, la machine actuelle.** On calcule les capabilités, avec $6\sigma = 0{,}072$ mm et $3\sigma = 0{,}036$ mm :
+**Étape 1, les capabilités.** On note $a$ et $b$ les limites de tolérance :
 
-$$C_p = \frac{0{,}06}{0{,}072} \approx 0{,}83 \qquad C_{pk} = \frac{40{,}03 - 40{,}004}{0{,}036} \approx 0{,}72$$
+$$C_p = \frac{b - a}{6\sigma} \qquad C_{pk} = \min\left(\frac{b - \mu}{3\sigma} \ ;\ \frac{\mu - a}{3\sigma}\right)$$
 
-On standardise les limites : $(40{,}03 - 40{,}004) / 0{,}012 \approx 2{,}17$ et $(39{,}97 - 40{,}004) / 0{,}012 \approx -2{,}83$.
+**Étape 2, le rebut.** On standardise chaque limite et on additionne les deux queues :
 
-$$P(\text{hors tolérance}) = P(Z > 2{,}17) + P(Z < -2{,}83) \approx 0{,}0151 + 0{,}0023 = 0{,}0174$$
+$$q = P\left(Z > \frac{b - \mu}{\sigma}\right) + P\left(Z < \frac{a - \mu}{\sigma}\right)$$
 
-**Étape 2, le recentrage.** Réglée sur 40,000 mm, la machine a ses limites à $\pm 0{,}03 / 0{,}012 = \pm 2{,}5$ écarts types :
+**Étape 3, l'économie.** On fabrique $N$ axes la première année, au prix $w$ par rebut. Passer du rebut $q$ au rebut $q'$ économise :
 
-$$P(\text{hors tolérance}) = 2\,P(Z > 2{,}5) \approx 2 \times 0{,}00621 = 0{,}0124$$
+$$G = N\,(q - q')\,w$$
 
-Et $C_{pk} = C_p \approx 0{,}83 < 1{,}33$ : la dispersion seule est trop grande.
+La production, donc l'économie, est multipliée par $r$ chaque année. Après $k$ années, la somme géométrique vaut :
 
-**Étape 3, la nouvelle machine.** Ses limites sont à $\pm 0{,}03 / 0{,}006 = \pm 5$ écarts types : $2\,P(Z > 5) \approx 5{,}7 \times 10^{-7}$. Le gain par axe vaut donc presque tout le rebut de la machine recentrée :
+$$S_k = G \times \frac{r^k - 1}{r - 1}$$
+
+**Étape 4, l'année du remboursement.** On cherche le premier $k$ pour lequel $S_k$ atteint le prix $I$ de la machine.
+
+:::: calcul Le nombre d'années
+- [3] On écrit la condition :
+
+  $$G \times \frac{r^k - 1}{r - 1} \geq I$$
+
+- [4] On multiplie par $r - 1$ et on divise par $G$, positifs, puis on ajoute 1 :
+
+  $$r^k \geq 1 + \frac{I\,(r - 1)}{G}$$
+
+- [1] La fonction $\ln$ est croissante, et $\ln r$ est positif car $r > 1$ :
+
+  $$k \geq \frac{1}{\ln r}\,\ln\left(1 + \frac{I\,(r - 1)}{G}\right)$$
+
+::::
+
+**Étape 5, la machine actuelle en nombres.** On a $6\sigma = 0{,}072$ mm et $3\sigma = 0{,}036$ mm. La limite la plus proche est la haute :
+
+$$\frac{0{,}06}{0{,}072} \approx 0{,}83 \qquad \frac{40{,}03 - 40{,}004}{0{,}036} \approx 0{,}72$$
+
+Les limites sont à 2,17 et $-2{,}83$ écarts types. Le rebut vaut :
+
+$$0{,}0151 + 0{,}0023 = 0{,}0174$$
+
+**Étape 6, le recentrage en nombres.** Réglée sur 40,000 mm, la machine a ses limites à $\pm 2{,}5$ écarts types :
+
+$$2 \times 0{,}00621 = 0{,}0124$$
+
+Sa capabilité réelle monte à 0,83, toujours sous 1,33 : la dispersion seule est trop grande.
+
+**Étape 7, la nouvelle machine en nombres.** Ses limites sont à $\pm 0{,}03 / 0{,}006 = \pm 5$ écarts types : son $C_{pk}$ vaut 1,67 et son rebut $5{,}7 \times 10^{-7}$. Par rapport à la machine recentrée, elle économise la première année :
 
 $$200\,000 \times (0{,}012419 - 0{,}0000006) \times 3{,}50 \approx 8\,693 \text{ €}$$
 
-**Étape 4, les économies cumulées.** La production est multipliée par 1,05 chaque année, l'économie aussi : $u_k = 8\,693 \times 1{,}05^k$. Après $k$ années :
+**Étape 8, le remboursement en nombres.**
 
-$$S_k = 8\,693 \times \frac{1{,}05^k - 1}{1{,}05 - 1}$$
+$$1 + \frac{30\,000 \times 0{,}05}{8\,693} \approx 1{,}1726 \qquad \frac{\ln 1{,}1726}{\ln 1{,}05} \approx 3{,}26$$
 
-On cherche $S_k \geq 30\,000$. On multiplie par 0,05 et on divise par 8 693 :
-
-$$1{,}05^k \geq 1 + \frac{30\,000 \times 0{,}05}{8\,693} \approx 1{,}1726$$
-
-La fonction $\ln$ est croissante :
-
-$$k \geq \frac{\ln 1{,}1726}{\ln 1{,}05} \approx 3{,}26$$
-
-Contrôle : $S_3 \approx 27\,405$ € et $S_4 \approx 37\,468$ €.
+Contrôle : les économies cumulées valent 27 405 € après trois ans et 37 468 € après quatre ans.
 
 **Conclusion.** Recentrer fait passer le rebut de 1,74 % à 1,24 %, sans rendre la machine capable. La nouvelle machine supprime presque tout le rebut, économise 8 693 € la première année, et elle est remboursée pendant la quatrième année.
 
@@ -857,6 +1024,12 @@ print(f"k ≈ {fr(k)} : remboursée pendant l'année {ceil(k)}")
 | Justifier un investissement | économie annuelle, somme géométrique | Exercice 7 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [*Process Capability and Alternative SPC Methods*, MIT OpenCourseWare, 2008 (en anglais)](https://www.ocw.mit.edu/courses/2-830j-control-of-manufacturing-processes-sma-6303-spring-2008/cb5692efa21913d47ae6d639da04edbf_lecture8.pdf) : preuves « Ce que dit Cp quand la machine est centrée », « Cpk ne dépasse jamais Cp », « Des limites à trois écarts types de la moyenne ».
+
+## Vidéos et liens
 
 - [YouTube — capabilité Cp Cpk](https://www.youtube.com/results?search_query=capabilit%C3%A9+Cp+Cpk+msp+qualit%C3%A9)
 - [YouTube — carte de contrôle MSP](https://www.youtube.com/results?search_query=carte+de+contr%C3%B4le+msp+tutoriel)

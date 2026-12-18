@@ -6066,6 +6066,34 @@
         "findings": "Blocs Python exécutés en isolation (passe 3) : sorties en français, valeurs égales au texte",
         "fingerprint": "38b83ee631cd",
         "invariants": "744b1c72e0f4"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte des preuves et des pièges, sans dessin ajouté. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "c75518834928",
+        "invariants": "7bdd0a6023a4",
+        "drawings": "c0c47dbfb77d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Reprise : preuves sourcées sous les formules, pièges n°4 et n°5, démonstrations des 7 exercices écrites en symboles puis en nombres, liste « Sources du cours ». Résultats des exercices inchangés, valeurs principales recalculées, formules KaTeX compilées.",
+        "fingerprint": "c75518834928",
+        "invariants": "7bdd0a6023a4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
+        "fingerprint": "c75518834928",
+        "invariants": "7bdd0a6023a4"
       }
     ],
     "mathematiques/fil-4-statistiques/fiabilite.md": [
@@ -6762,6 +6790,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "cdfdadc3c7ed",
         "invariants": "000e54518971"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte des preuves et des pièges, sans dessin ajouté. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "74170cc1b12c",
+        "invariants": "59d03bebc6ff",
+        "drawings": "999e7fdd3678"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Reprise : preuves sourcées sous les formules, pièges n°4 et n°5, démonstrations des 7 exercices écrites en symboles puis en nombres, liste « Sources du cours ». Résultats des exercices inchangés, valeurs principales recalculées, formules KaTeX compilées.",
+        "fingerprint": "74170cc1b12c",
+        "invariants": "59d03bebc6ff"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
+        "fingerprint": "74170cc1b12c",
+        "invariants": "59d03bebc6ff"
       }
     ],
     "mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md": [
@@ -7413,6 +7469,34 @@
         "findings": "Blocs Python exécutés en isolation (passe 3) : NormalDist, sorties en français, valeurs égales au texte",
         "fingerprint": "0e4af834b30e",
         "invariants": "f5ec8a199e4a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte des preuves et des pièges, sans dessin ajouté. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "d9e75b9f8bc9",
+        "invariants": "da1ebf470e5c",
+        "drawings": "7908d7df3714"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Reprise : preuves sourcées sous les formules, pièges n°4 et n°5, démonstrations des 7 exercices écrites en symboles puis en nombres, liste « Sources du cours ». Résultats des exercices inchangés, valeurs principales recalculées, formules KaTeX compilées.",
+        "fingerprint": "d9e75b9f8bc9",
+        "invariants": "da1ebf470e5c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
+        "fingerprint": "d9e75b9f8bc9",
+        "invariants": "da1ebf470e5c"
       }
     ],
     "mathematiques/fil-4-statistiques/msp-capabilite.md": [
@@ -8192,6 +8276,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "3011407ee7b4",
         "invariants": "05b7947193be"
+      },
+      {
+        "agent": "schemas",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte des preuves et des pièges, sans dessin ajouté. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "bdac3e68aabf",
+        "invariants": "30384a9076f8",
+        "drawings": "77e776cbed3c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Reprise : preuves sourcées sous les formules, pièges n°4 et n°5, démonstrations des 7 exercices écrites en symboles puis en nombres, liste « Sources du cours ». Résultats des exercices inchangés, valeurs principales recalculées, formules KaTeX compilées.",
+        "fingerprint": "bdac3e68aabf",
+        "invariants": "30384a9076f8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
+        "fingerprint": "bdac3e68aabf",
+        "invariants": "30384a9076f8"
       }
     ],
     "mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md": [
@@ -8665,6 +8777,34 @@
         "findings": "Blocs Python exécutés en isolation (passe 3) : sorties en français, valeurs égales au texte",
         "fingerprint": "9bfaf0a94376",
         "invariants": "e15100c5f215"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte des preuves et des pièges, sans dessin ajouté. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "96671ca0eae2",
+        "invariants": "0d00822b503f",
+        "drawings": "a60fa36ccfa5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Reprise : preuves sourcées sous les formules, pièges n°4 et n°5, démonstrations des 7 exercices écrites en symboles puis en nombres, liste « Sources du cours ». Résultats des exercices inchangés, valeurs principales recalculées, formules KaTeX compilées.",
+        "fingerprint": "96671ca0eae2",
+        "invariants": "0d00822b503f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
+        "fingerprint": "96671ca0eae2",
+        "invariants": "0d00822b503f"
       }
     ],
     "mathematiques/fil-4-statistiques/probabilites-simples.md": [
@@ -9101,6 +9241,34 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 : code non modifié, donc non relu ; les constats de la série précédente restent valables.",
         "fingerprint": "0d75b53ea3ab",
         "invariants": "a5178428c042"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte des preuves et des pièges, sans dessin ajouté. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "dce2d000c2ab",
+        "invariants": "da6a32323d2f",
+        "drawings": "45831caf9f57"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Reprise : preuves sourcées sous les formules, pièges n°4 et n°5, démonstrations des 7 exercices écrites en symboles puis en nombres, liste « Sources du cours ». Résultats des exercices inchangés, valeurs principales recalculées, formules KaTeX compilées.",
+        "fingerprint": "dce2d000c2ab",
+        "invariants": "da6a32323d2f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
+        "fingerprint": "dce2d000c2ab",
+        "invariants": "da6a32323d2f"
       }
     ],
     "mathematiques/fil-4-statistiques/statistiques-descriptives.md": [
@@ -9537,6 +9705,34 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 : code non modifié, donc non relu ; les constats de la série précédente restent valables.",
         "fingerprint": "ca8f054b95b9",
         "invariants": "859f7a620b9d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte des preuves et des pièges, sans dessin ajouté. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "f9c9d647f92b",
+        "invariants": "28e8a91d3c16",
+        "drawings": "52ccfa582d58"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Reprise : preuves sourcées sous les formules, pièges n°4 et n°5, démonstrations des 7 exercices écrites en symboles puis en nombres, liste « Sources du cours ». Résultats des exercices inchangés, valeurs principales recalculées, formules KaTeX compilées.",
+        "fingerprint": "f9c9d647f92b",
+        "invariants": "28e8a91d3c16"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
+        "fingerprint": "f9c9d647f92b",
+        "invariants": "28e8a91d3c16"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
