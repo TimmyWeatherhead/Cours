@@ -357,7 +357,13 @@ La **résistance au flambement** d'une telle section vaut alors $N_{b,Rd} = \chi
 
 ![Courbes de flambement de l'Eurocode 3, graphe exact de χ en fonction de λ̄ de 0 à 3, pour α = 0,13 (a0), 0,21 (a), 0,34 (b), 0,49 (c) et 0,76 (d) ; tirets gris : Euler seul χ = 1/λ̄², plafonné à 1 ; χ = 1 jusqu'à λ̄ = 0,2 ; les tubes finis à chaud S235 à S420 suivent la courbe a](img/flb-courbes-ec3.svg)
 
-Prudence : ces valeurs sont relevées dans des documents techniques qui citent la norme ([steelcalculator](https://steelcalculator-dev.pages.dev/reference/uk-column-buckling/), [université de Liège](https://orbi.uliege.be/bitstream/2268/320174/1/_78-Flexural%20buckling%20of%20mild%20and%20high-strength%20steel%20hot-rolled%20sections.pdf)). Pour un vrai projet, on lit le tableau `6.2` de la norme et son annexe nationale française.
+Ces valeurs viennent de trois documents qui citent la norme :
+
+- les formules de $\chi$ et de $\Phi$, et le nombre 93,9 : [R. Simões, *Design of Members*, Commission européenne (JRC), 2014](https://eurocodes.jrc.ec.europa.eu/sites/default/files/2022-06/05_Eurocodes_Steel_Workshop_SIMOES.pdf) ;
+- les cinq facteurs $\alpha$ : [L. Saufnay et J.-F. Demonceau, université de Liège, 2024](https://orbi.uliege.be/bitstream/2268/320174/1/_78-Flexural%20buckling%20of%20mild%20and%20high-strength%20steel%20hot-rolled%20sections.pdf) ;
+- la courbe $a$ et $\alpha = 0{,}21$ pour un tube fini à chaud, en S355 : [*Worked Examples – Hollow Sections*, The Steel Construction Institute, P374](https://www.steelconstruction.info/images/6/6b/SCI_P374.pdf).
+
+Pour un vrai projet, on lit le tableau `6.2` de la norme, dans son édition en vigueur, et son annexe nationale française.
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -1157,5 +1163,7 @@ print(f"lambda lim = {fr(limit, 1)} ; tige de {chosen} mm : sortie maxi = "
 - [YouTube — flambement Eurocode 3, coefficient de réduction χ](https://www.youtube.com/results?search_query=flambement+eurocode+3+coefficient+chi)
 - [Tata Steel — Blue Book, tubes carrés EN 10210 (S, I, i)](https://tatasteeleurope.com/construction/products/tube/structural-hollow-sections/blue-book/shs/celsius-s460nh)
 - [Tata Steel — Blue Book, tubes ronds EN 10210 (S, I, i)](https://www.tatasteeluk.com/construction/products/tube/structural-hollow-sections/blue-book/chs/celsius-s460nh)
+- [Commission européenne, JRC — R. Simões, *Design of Members* : flambement selon l'Eurocode 3 (en anglais)](https://eurocodes.jrc.ec.europa.eu/sites/default/files/2022-06/05_Eurocodes_Steel_Workshop_SIMOES.pdf)
+- [The Steel Construction Institute — P374, exemples de calcul de tubes selon l'Eurocode 3 (en anglais)](https://www.steelconstruction.info/images/6/6b/SCI_P374.pdf)
 - [Université de Liège — flambement des profils laminés, courbes de l'Eurocode 3](https://orbi.uliege.be/bitstream/2268/320174/1/_78-Flexural%20buckling%20of%20mild%20and%20high-strength%20steel%20hot-rolled%20sections.pdf)
 - [Annuaire des sites de résistance des matériaux (cours, exercices, formulaires)](../parcours/ressources.md)
