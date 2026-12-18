@@ -415,20 +415,24 @@
     "programme_marker": "> **Programme officiel**",
     "programmes_by_grade": {
       "3ème": [
-        "Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026)"
+        "Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026)",
+        "Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020)"
       ],
       "Seconde": [
-        "Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026)"
+        "Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026)",
+        "Programme de physique-chimie de seconde générale et technologique (BO spécial n° 1 du 22 janvier 2019)"
       ],
       "Première": [
         "Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026)",
         "Programme de mathématiques de première technologique (BO n° 14 du 2 avril 2026)",
-        "Programme de physique-chimie et mathématiques de première STI2D (BO spécial n° 1 du 22 janvier 2019)"
+        "Programme de physique-chimie et mathématiques de première STI2D (BO spécial n° 1 du 22 janvier 2019)",
+        "Programme de spécialité physique-chimie de première générale (BO spécial n° 1 du 22 janvier 2019)"
       ],
       "Terminale": [
         "Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019)",
         "Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019)",
         "Programme de physique-chimie et mathématiques de terminale STI2D (BO spécial n° 8 du 25 juillet 2019)",
+        "Programme de spécialité physique-chimie de terminale générale (BO spécial n° 8 du 25 juillet 2019)",
         "Programme de numérique et sciences informatiques de terminale générale (BO spécial n° 8 du 25 juillet 2019)"
       ],
       "BAC+1": [
@@ -1466,7 +1470,8 @@
           "3ème"
         ],
         "programmes": [
-          "Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026)"
+          "Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026)",
+          "Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020)"
         ]
       },
       {
@@ -1479,12 +1484,15 @@
         ],
         "programmes": [
           "Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026)",
+          "Programme de physique-chimie de seconde générale et technologique (BO spécial n° 1 du 22 janvier 2019)",
           "Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026)",
           "Programme de mathématiques de première technologique (BO n° 14 du 2 avril 2026)",
           "Programme de physique-chimie et mathématiques de première STI2D (BO spécial n° 1 du 22 janvier 2019)",
+          "Programme de spécialité physique-chimie de première générale (BO spécial n° 1 du 22 janvier 2019)",
           "Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019)",
           "Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019)",
           "Programme de physique-chimie et mathématiques de terminale STI2D (BO spécial n° 8 du 25 juillet 2019)",
+          "Programme de spécialité physique-chimie de terminale générale (BO spécial n° 8 du 25 juillet 2019)",
           "Programme de numérique et sciences informatiques de terminale générale (BO spécial n° 8 du 25 juillet 2019)"
         ]
       },
