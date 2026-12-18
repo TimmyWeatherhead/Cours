@@ -191,6 +191,41 @@ Exemple avec les trois points $(0 \,;\, 1)$, $(1 \,;\, 3)$, $(2 \,;\, 2)$.
 
 ![1. La base de Lagrange pour les abscisses 0, 1, 2 : L₀ = (x − 1)(x − 2)/2, L₁ = −x(x − 2), L₂ = x(x − 1)/2 valent 1 en leur abscisse et 0 aux deux autres. 2. Les pointillés 1·L₀, 3·L₁, 2·L₂ et leur somme P(x) = 1 + 3,5x − 1,5x², qui passe par (0 ; 1), (1 ; 3), (2 ; 2)](img/polyi-lagrange.svg)
 
+::: demonstration La formule des polynômes de base
+
+**Données.** $n + 1$ abscisses $x_0, \dots, x_n$ deux à deux distinctes, et un indice $i$ fixé.
+
+**On cherche.** Le polynôme $L_i$ de degré au plus $n$ qui vaut 1 en $x_i$ et 0 en toutes les autres abscisses.
+
+**Raisonnement.** Démonstration directe : les zéros imposés donnent les facteurs, la valeur 1 donne le coefficient.
+
+**Étape 1, les facteurs.** Le polynôme $L_i$ s'annule en chaque $x_j$ avec $j \neq i$. Il est donc divisible par chaque $x - x_j$. Cela fait $n$ facteurs, et le degré est au plus $n$ : il ne reste qu'une constante $C$ devant le produit.
+
+$$L_i(x) = C \prod_{j \neq i} (x - x_j)$$
+
+**Étape 2, le coefficient.**
+
+:::: calcul La constante C
+- [3] On impose $L_i(x_i) = 1$ :
+
+  $$C \prod_{j \neq i} (x_i - x_j) = 1$$
+
+- [4] Les abscisses sont distinctes, donc aucun facteur $x_i - x_j$ n'est nul : on peut diviser par le produit.
+
+  $$C = \frac{1}{\prod_{j \neq i} (x_i - x_j)}$$
+
+- [1] On remplace $C$ et on range les facteurs deux par deux :
+
+  $$L_i(x) = \prod_{j \neq i} \frac{x - x_j}{x_i - x_j}$$
+
+::::
+
+**Conclusion.** Il n'existe qu'un seul polynôme $L_i$ qui convient, et c'est celui de la formule. Chaque facteur est un quotient de deux longueurs : $L_i(x)$ n'a pas d'unité, et $P(x)$ a l'unité des $y_i$.
+
+**Source.** [Jean-Paul Calvi, *Analyse numérique*, université de Toulouse, chapitre I « Interpolation de Lagrange », théorème 1 et polynômes fondamentaux de Lagrange](https://www.math.univ-toulouse.fr/~calvi/NumericalAnalysis/JPC_LAnaNum_0_7_0.pdf)
+
+:::
+
 ## Existence et unicité du polynôme d'interpolation
 
 **Théorème.** Soit $n + 1$ réels $x_0, \dots, x_n$ deux à deux distincts et $n + 1$ réels $y_0, \dots, y_n$. Il existe un **unique** polynôme $P$ de degré au plus $n$ tel que $P(x_i) = y_i$ pour tout $i$.
@@ -316,6 +351,43 @@ Il n'est pas nul quand les abscisses sont distinctes : le système a une solutio
 
 ![1. Les trois conditions P(0) = 1, P(1) = 3, P(2) = 2 sur P(x) = a + bx + cx², une couleur par point. 2. Le système de Vandermonde : lignes (1, 0, 0), (1, 1, 1), (1, 2, 4), second membre (1, 3, 2), déterminant (1 − 0)(2 − 0)(2 − 1) = 2, solution a = 1, b = 3,5, c = −1,5](img/polyi-vandermonde.svg)
 
+::: demonstration Le déterminant de Vandermonde
+
+**Données.** Des abscisses $x_0, x_1, \dots$ ; on note $V_n$ le déterminant de la matrice de lignes $(1, x_i, x_i^2, \dots, x_i^n)$, pour $i$ de 0 à $n$.
+
+**On cherche.** La valeur de $V_n$, et le cas où il est nul.
+
+**Raisonnement.** Démonstration par récurrence sur $n$ : on regarde le déterminant comme un polynôme en la dernière abscisse.
+
+**Étape 1, initialisation.** Pour $n = 1$, la matrice a deux lignes, $(1, x_0)$ et $(1, x_1)$ :
+
+$$V_1 = x_1 - x_0$$
+
+La formule est vraie.
+
+**Étape 2, hérédité.** On suppose la formule vraie pour $V_{n-1}$. Si deux des abscisses $x_0, \dots, x_{n-1}$ sont égales, deux lignes sont égales : les deux membres sont nuls. On les suppose donc distinctes.
+
+:::: calcul De V_{n−1} à V_n
+- [3] On remplace la dernière abscisse $x_n$ par une variable $t$, et on note $R(t)$ le déterminant obtenu. En le développant selon sa dernière ligne, $R$ est un polynôme de degré au plus $n$ en $t$.
+- [4] Le coefficient de $t^n$ est le déterminant formé avec les $n$ premières lignes et les $n$ premières colonnes : c'est $V_{n-1}$.
+- [4] Pour $t = x_j$ avec $j < n$, deux lignes sont égales, donc $R(x_j) = 0$. On connaît ainsi $n$ racines distinctes de $R$ :
+
+  $$R(t) = V_{n-1} \prod_{j=0}^{n-1} (t - x_j)$$
+
+- [1] On remplace $t$ par $x_n$ :
+
+  $$V_n = V_{n-1} \prod_{j=0}^{n-1} (x_n - x_j)$$
+
+::::
+
+Le produit $V_{n-1}$ contient tous les écarts entre les $n$ premières abscisses ; le nouveau facteur ajoute tous ceux qui contiennent $x_n$. La formule est donc vraie pour $V_n$.
+
+**Conclusion.** Pour tout $n \geq 1$, $V_n = \prod_{i < j} (x_j - x_i)$. Un produit est nul quand un de ses facteurs est nul : $V_n \neq 0$ exactement quand les abscisses sont deux à deux distinctes. Le système a alors une solution unique. Les équations gardent l'unité des $y_i$.
+
+**Source.** [Jean-Paul Calvi, *Analyse numérique*, université de Toulouse, chapitre I « Interpolation de Lagrange », exercice 43 « Déterminant de Vandermonde et interpolation de Lagrange »](https://www.math.univ-toulouse.fr/~calvi/NumericalAnalysis/JPC_LAnaNum_0_7_0.pdf)
+
+:::
+
 ## La limite de l'interpolation : le phénomène de Runge
 
 On pourrait croire qu'en prenant plus de points, le polynôme d'interpolation colle mieux à la courbe. C'est faux en général. Le mathématicien Carl Runge l'a montré en 1901 avec la fonction
@@ -335,6 +407,59 @@ sur $[-1 \,;\, 1]$, interpolée en des points équidistants. Plus le degré mont
 - **Interprétation.** Monter le degré a multiplié l'erreur par plus de quatre. On interpole donc avec un **petit degré**, ou on choisit d'autres abscisses ([interpolation de Tchebychev](https://www.bibmath.net/dico/index.php?action=affiche&quoi=.%2Fi%2Finterpolationtchebychev.html)).
 
 ![Phénomène de Runge pour f(x) = 1/(1 + 25x²) sur [−1 ; 1]. 1. Avec 5 points équidistants, P₄ s'écarte de f d'au plus ≈ 0,44. 2. Avec 11 points équidistants, P₁₀ monte à ≈ 1,96 près de x = ±0,94, où f vaut ≈ 0,04](img/polyi-runge.svg)
+
+D'où vient cette erreur ? Pour une fonction $f$ qui a $n + 1$ dérivées sur $[a \,;\, b]$, on sait l'écrire. Pour chaque $x$, il existe un nombre $\xi$ de $]a \,;\, b[$ tel que :
+
+$$f(x) - P(x) = \frac{f^{(n+1)}(\xi)}{(n+1)!}\,(x - x_0)(x - x_1) \cdots (x - x_n)$$
+
+L'erreur a donc deux causes. Le produit des écarts est grand près des bords quand les points sont équidistants. La dérivée d'ordre $n + 1$ peut grandir plus vite que $(n+1)!$ : c'est ce qui arrive avec la fonction de Runge.
+
+::: demonstration L'erreur d'interpolation
+
+**Données.** Une fonction $f$ dérivable $n + 1$ fois sur $[a \,;\, b]$, des abscisses distinctes $x_0, \dots, x_n$ de cet intervalle et le polynôme d'interpolation $P$. On note $w(t) = (t - x_0) \cdots (t - x_n)$.
+
+**On cherche.** Une expression de l'erreur $f(x) - P(x)$.
+
+**Raisonnement.** Démonstration directe : on fabrique une fonction qui s'annule en $n + 2$ points, puis on applique plusieurs fois le théorème de Rolle.
+
+**Étape 1, le cas simple.** Si $x$ est une des abscisses $x_i$, les deux membres sont nuls. On suppose maintenant que $x$ n'est pas une de ces abscisses, donc $w(x) \neq 0$.
+
+**Étape 2, la fonction auxiliaire.** On pose, pour $t$ dans $[a \,;\, b]$ :
+
+$$g(t) = f(t) - P(t) - K\,w(t)$$
+
+On choisit la constante $K$ pour que $g(x) = 0$ :
+
+$$K = \frac{f(x) - P(x)}{w(x)}$$
+
+La fonction $g$ s'annule en $x$ et en chaque $x_i$ : cela fait $n + 2$ points distincts.
+
+**Étape 3, le théorème de Rolle.** Entre deux zéros d'une fonction dérivable, sa dérivée s'annule au moins une fois. Donc $g'$ a au moins $n + 1$ zéros, $g''$ au moins $n$, et ainsi de suite. La dérivée d'ordre $n + 1$ a au moins un zéro, noté $\xi$.
+
+**Étape 4, exploiter ce zéro.**
+
+:::: calcul La dérivée d'ordre n + 1 de g
+- [3] Le polynôme $P$ est de degré au plus $n$ : sa dérivée d'ordre $n + 1$ est nulle.
+- [4] Le polynôme $w$ est de degré $n + 1$ et de coefficient dominant 1 : sa dérivée d'ordre $n + 1$ est la constante $(n+1)!$.
+- [3] On écrit que $g^{(n+1)}(\xi) = 0$ :
+
+  $$f^{(n+1)}(\xi) - K\,(n+1)! = 0$$
+
+- [4] On isole $K$, puis on le remplace par sa définition :
+
+  $$\frac{f(x) - P(x)}{w(x)} = \frac{f^{(n+1)}(\xi)}{(n+1)!}$$
+
+- [1] On multiplie par $w(x)$ :
+
+  $$f(x) - P(x) = \frac{f^{(n+1)}(\xi)}{(n+1)!}\,w(x)$$
+
+::::
+
+**Conclusion.** L'erreur est le produit d'une dérivée de $f$ et des écarts aux abscisses, et elle a l'unité de $f(x)$. Ajouter des points ne la réduit que si la dérivée ne grandit pas trop vite. Cette formule explique le phénomène de Runge, mais elle ne démontre pas à elle seule que l'erreur tend vers l'infini.
+
+**Source.** [Jean-Paul Calvi, *Analyse numérique*, université de Toulouse, chapitre I « Interpolation de Lagrange », théorème 9 (erreur) et théorème 11 (Rolle généralisé)](https://www.math.univ-toulouse.fr/~calvi/NumericalAnalysis/JPC_LAnaNum_0_7_0.pdf)
+
+:::
 
 ## L'ajustement par un polynôme de degré 2
 
@@ -390,6 +515,8 @@ $$\Big(\sum x_i^2\Big)\,b = \sum x_i\,s_i$$
 On remplace $s_i$ et on regroupe : c'est la deuxième équation normale. Le même calcul en $c$, avec le coefficient $\sum x_i^4$, donne la troisième.
 
 **Conclusion.** Si $S$ atteint son minimum en $(a \,;\, b \,;\, c)$, ces trois nombres vérifient les trois équations normales. On admet que, dès qu'il y a au moins trois abscisses distinctes, ce système a une solution unique, qui donne bien le minimum.
+
+**Source.** [Jean-Jacques Ruch, *Régression linéaire*, préparation à l'agrégation, université Bordeaux 1, 2013-2014, partie 6 « Régression linéaire multiple »](https://www.math.u-bordeaux.fr/~mchabano/ProbaAgreg1314-COURS4-RegressLin.pdf) (l'auteur emploie une projection orthogonale ; on emploie ici le sommet d'une parabole)
 
 :::
 
@@ -602,6 +729,10 @@ print(f"aire sous la rampe : ≈ {fr(area)} mm²")
 
 > **Piège n°3** : écrire les équations normales avec des abscisses grandes et non centrées. Pour sept temps de 0 à 30 min, $\sum t_i^4 = 1\,421\,875$ côtoie $N = 7$ dans le même système, et les arrondis faussent la solution. On pose d'abord $u = (t - 15)/5$, de 0 en 15 min : $\sum u_i = \sum u_i^3 = 0$ et $\sum u_i^4 = 196$.
 
+> **Piège n°4** : garder deux points de même abscisse. Le dénominateur $x_i - x_j$ devient nul, la formule de Lagrange divise par zéro et le déterminant de Vandermonde vaut 0. Deux mesures faites au même endroit se remplacent par leur moyenne, ou bien on passe à un ajustement.
+
+> **Piège n°5** : se servir du polynôme en dehors des points. Le profil de came $P(x) = 0{,}4x - 0{,}005x^2$ est bon entre 0 et 40 mm. En $x = 60$ mm, il donne $24 - 18 = 6$ mm, alors que le palier reste à 8 mm. On note toujours l'intervalle de validité à côté de la formule.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -624,27 +755,40 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ::: demonstration
 
-**Données.** Les points $(0 \,;\, 2)$, $(1 \,;\, 3)$, $(2 \,;\, 6)$, d'abscisses distinctes.
+**Données.** Trois points $(0 \,;\, y_0)$, $(1 \,;\, y_1)$, $(2 \,;\, y_2)$, d'abscisses distinctes, avec $y_0 = 2$ V, $y_1 = 3$ V et $y_2 = 6$ V.
 
 **On cherche.** Le polynôme $P(x) = a + bx + cx^2$ qui passe par ces points, puis $P(1{,}5)$.
 
-**Raisonnement.** Démonstration directe : chaque point donne une équation linéaire en $a$, $b$, $c$ ; on résout par substitution et combinaison.
+**Raisonnement.** Démonstration directe : chaque point donne une équation linéaire en $a$, $b$, $c$ ; on résout avec des lettres, puis on remplace.
 
-**Étape 1, le système.** On écrit $P(x_i) = y_i$ pour chaque point :
+**Étape 1, le système et sa résolution.**
 
-$$a = 2 \qquad a + b + c = 3 \qquad a + 2b + 4c = 6$$
+:::: calcul Les trois coefficients
+- [3] On écrit que $P$ prend la valeur $y_i$ en chaque abscisse :
 
-**Étape 2, on remplace $a$ par 2.**
+  $$a = y_0 \qquad a + b + c = y_1 \qquad a + 2b + 4c = y_2$$
 
-$$b + c = 1 \qquad 2b + 4c = 4$$
+- [4] On remplace $a$ par $y_0$ et on le fait passer à droite :
 
-**Étape 3, on retranche deux fois la première équation à la seconde.**
+  $$b + c = y_1 - y_0 \qquad 2b + 4c = y_2 - y_0$$
 
-$$2c = 2$$
+- [4] On retranche deux fois la première équation à la seconde, puis on divise par 2 :
 
-donc $c = 1$, puis $b = 1 - 1 = 0$.
+  $$c = \frac{y_0 - 2y_1 + y_2}{2}$$
 
-**Étape 4, la valeur en 1,5.**
+- [1] On en déduit $b$ :
+
+  $$b = y_1 - y_0 - c$$
+
+::::
+
+**Étape 2, application aux coefficients.** On a $a = 2$, puis :
+
+$$c = \frac{2 - 2 \times 3 + 6}{2} = 1$$
+
+et $b = 3 - 2 - 1 = 0$.
+
+**Étape 3, application en 1,5.**
 
 $$P(1{,}5) = 2 + 1{,}5^2 = 4{,}25$$
 
@@ -709,58 +853,60 @@ On cherche le polynôme $P$ de degré au plus 3 qui passe par les points $(0 \,;
 
 ::: demonstration
 
-**Données.** Les points $(0 \,;\, 1)$, $(1 \,;\, 0)$, $(2 \,;\, 1)$, $(3 \,;\, 10)$, d'abscisses distinctes.
+**Données.** Quatre points $(x_i \,;\, y_i)$ : les abscisses sont 0, 1, 2, 3 et les ordonnées 1, 0, 1, 10.
 
-**On cherche.** La base de Lagrange, la valeur $P(1{,}5)$ et les coefficients du polynôme $P(x) = a_0 + a_1x + a_2x^2 + a_3x^3$.
+**On cherche.** La valeur $P(1{,}5)$ et les coefficients du polynôme $P(x) = a_0 + a_1x + a_2x^2 + a_3x^3$.
 
-**Raisonnement.** Démonstration directe : la formule de Lagrange donne la valeur en 1,5, puis le pivot de Gauss résout le système de Vandermonde.
+**Raisonnement.** Démonstration directe : on écrit la formule de Lagrange et la solution du système de Vandermonde avec des lettres, puis on remplace.
 
-**Étape 1, les poids en 1,5.**
+**Étape 1, la formule de Lagrange.** La valeur en $x$ est une somme pondérée des ordonnées :
 
-:::: calcul Les quatre valeurs L_i(1,5)
-- [3] Les écarts $1{,}5 - x_j$ valent $1{,}5$ ; $0{,}5$ ; $-0{,}5$ ; $-1{,}5$ pour $x_j = 0, 1, 2, 3$.
-- [4] Pour $L_0$, on multiplie les écarts aux abscisses 1, 2, 3 et on divise par $(0 - 1)(0 - 2)(0 - 3) = -6$ :
-
-  $$L_0(1{,}5) = \frac{0{,}5 \times (-0{,}5) \times (-1{,}5)}{-6} = -0{,}0625$$
-
-- [4] Pour $L_1$, le dénominateur vaut $(1 - 0)(1 - 2)(1 - 3) = 2$ :
-
-  $$L_1(1{,}5) = \frac{1{,}5 \times (-0{,}5) \times (-1{,}5)}{2} = 0{,}5625$$
-
-- [4] Pour $L_2$ et $L_3$, les dénominateurs valent $-2$ et $6$ :
-
-  $$L_2(1{,}5) = \frac{1{,}5 \times 0{,}5 \times (-1{,}5)}{-2} = 0{,}5625 \qquad L_3(1{,}5) = \frac{1{,}5 \times 0{,}5 \times (-0{,}5)}{6} = -0{,}0625$$
-
-- [3] Contrôle : la somme des poids vaut 1, car le polynôme constant 1 est son propre interpolé.
-- [1] Valeur interpolée :
-
-  $$P(1{,}5) = 1 \times (-0{,}0625) + 0 + 1 \times 0{,}5625 + 10 \times (-0{,}0625) = -0{,}125$$
-
-::::
+$$P(x) = \sum_{i=0}^{3} y_i\,L_i(x) \qquad L_i(x) = \prod_{j \neq i} \frac{x - x_j}{x_i - x_j}$$
 
 **Étape 2, le système de Vandermonde.**
 
-:::: calcul Coefficients de P
-- [3] Le point $(0 \,;\, 1)$ donne $a_0 = 1$. Les trois autres points donnent, après avoir retiré 1 :
+:::: calcul Coefficients de P pour les abscisses 0, 1, 2, 3
+- [3] Le point d'abscisse 0 donne $a_0 = y_0$. On pose $d_i = y_i - y_0$. Les trois autres points donnent :
 
-  $$a_1 + a_2 + a_3 = -1 \qquad 2a_1 + 4a_2 + 8a_3 = 0 \qquad 3a_1 + 9a_2 + 27a_3 = 9$$
+  $$a_1 + a_2 + a_3 = d_1 \qquad 2a_1 + 4a_2 + 8a_3 = d_2 \qquad 3a_1 + 9a_2 + 27a_3 = d_3$$
 
-- [4] On retranche deux fois la première équation à la deuxième, puis on divise par 2 :
+- [4] On retranche deux fois la première équation à la deuxième, et trois fois à la troisième :
 
-  $$a_2 + 3a_3 = 1$$
+  $$2a_2 + 6a_3 = d_2 - 2d_1 \qquad 6a_2 + 24a_3 = d_3 - 3d_1$$
 
-- [4] On retranche trois fois la première équation à la troisième, puis on divise par 6 :
+- [4] On retranche trois fois la première de ces équations à la seconde, puis on divise par 6 :
 
-  $$a_2 + 4a_3 = 2$$
+  $$a_3 = \frac{d_3 - 3d_2 + 3d_1}{6}$$
 
-- [4] On retranche ces deux équations : $a_3 = 1$. Alors $a_2 = 1 - 3 = -2$ et $a_1 = -1 + 2 - 1 = 0$.
-- [1] Le polynôme d'interpolation :
+- [1] On remonte pour trouver les deux derniers coefficients :
 
-  $$P(x) = x^3 - 2x^2 + 1$$
+  $$a_2 = \frac{d_2 - 2d_1}{2} - 3a_3 \qquad a_1 = d_1 - a_2 - a_3$$
 
 ::::
 
-**Étape 3, contrôle.** On remplace $x$ par 1,5 dans la forme développée :
+**Étape 3, application aux poids en 1,5.** Les écarts $1{,}5 - x_j$ valent $1{,}5$ ; $0{,}5$ ; $-0{,}5$ ; $-1{,}5$. Les deux premiers poids :
+
+$$L_0(1{,}5) = \frac{0{,}5 \times (-0{,}5) \times (-1{,}5)}{-6} = -0{,}0625 \qquad L_1(1{,}5) = \frac{1{,}5 \times (-0{,}5) \times (-1{,}5)}{2} = 0{,}5625$$
+
+Les deux derniers :
+
+$$L_2(1{,}5) = \frac{1{,}5 \times 0{,}5 \times (-1{,}5)}{-2} = 0{,}5625 \qquad L_3(1{,}5) = \frac{1{,}5 \times 0{,}5 \times (-0{,}5)}{6} = -0{,}0625$$
+
+Leur somme vaut 1, car le polynôme constant 1 est son propre interpolé.
+
+**Étape 4, application à la valeur interpolée.**
+
+$$P(1{,}5) = 1 \times (-0{,}0625) + 0 + 1 \times 0{,}5625 + 10 \times (-0{,}0625) = -0{,}125$$
+
+**Étape 5, application aux coefficients.** On a $a_0 = 1$, puis $d_1 = -1$, $d_2 = 0$ et $d_3 = 9$ :
+
+$$a_3 = \frac{9 - 0 - 3}{6} = 1$$
+
+On en déduit les deux autres :
+
+$$a_2 = \frac{0 + 2}{2} - 3 = -2 \qquad a_1 = -1 + 2 - 1 = 0$$
+
+Ainsi $P(x) = x^3 - 2x^2 + 1$. Contrôle :
 
 $$P(1{,}5) = 3{,}375 - 4{,}5 + 1 = -0{,}125$$
 
@@ -831,57 +977,58 @@ On veut prolonger le profil jusqu'à $x = 3$ mm, où la cote nominale vaut $1 + 
 
 ::: demonstration
 
-**Données.** Abscisses $-2, -1, 0, 1, 2$ ; mesures $4{,}99$ ; $1{,}91$ ; $1{,}18$ ; $1{,}85$ ; $5{,}07$ ; cote nominale en 3 : 10 mm.
+**Données.** $N = 5$ points d'abscisses $-2, -1, 0, 1, 2$ ; mesures $4{,}99$ ; $1{,}91$ ; $1{,}18$ ; $1{,}85$ ; $5{,}07$ mm ; cote nominale en 3 : 10 mm.
 
-**On cherche.** $P_4(3)$, la parabole des moindres carrés et sa valeur en 3.
+**On cherche.** $P_4(3)$, la parabole des moindres carrés $y = a + bx + cx^2$ et sa valeur en 3.
 
-**Raisonnement.** Démonstration directe : la formule de Lagrange donne $P_4(3)$ ; les équations normales, simplifiées par la symétrie des abscisses, donnent la parabole ajustée.
+**Raisonnement.** Démonstration directe : on écrit la formule de Lagrange et la solution des équations normales avec des lettres, puis on remplace.
 
-**Étape 1, les poids de Lagrange en 3.**
+**Étape 1, la valeur interpolée.** On note $L_i$ le poids du point d'abscisse $x_i$ :
 
-:::: calcul Les cinq valeurs L_i(3)
-- [3] Les écarts $3 - x_j$ valent 5, 4, 3, 2, 1 pour $x_j = -2, -1, 0, 1, 2$.
-- [4] Pour $L_{-2}$, on multiplie les écarts aux quatre autres abscisses et on divise par les écarts entre abscisses :
+$$P_4(x) = \sum_i y_i\,L_i(x) \qquad L_i(x) = \prod_{j \neq i} \frac{x - x_j}{x_i - x_j}$$
 
-  $$L_{-2}(3) = \frac{4 \times 3 \times 2 \times 1}{(-1)(-2)(-3)(-4)} = \frac{24}{24} = 1$$
-
-- [4] De même pour $L_{-1}$ et $L_0$ :
-
-  $$L_{-1}(3) = \frac{5 \times 3 \times 2 \times 1}{1 \times (-1)(-2)(-3)} = \frac{30}{-6} = -5 \qquad L_0(3) = \frac{5 \times 4 \times 2 \times 1}{2 \times 1 \times (-1)(-2)} = 10$$
-
-- [4] Puis pour $L_1$ et $L_2$ :
-
-  $$L_1(3) = \frac{5 \times 4 \times 3 \times 1}{3 \times 2 \times 1 \times (-1)} = -10 \qquad L_2(3) = \frac{5 \times 4 \times 3 \times 2}{4 \times 3 \times 2 \times 1} = 5$$
-
-- [3] Contrôle : $1 - 5 + 10 - 10 + 5 = 1$.
-- [1] Valeur interpolée :
-
-  $$P_4(3) = 4{,}99 - 9{,}55 + 11{,}8 - 18{,}5 + 25{,}35 = 14{,}09$$
-
-::::
-
-**Étape 2, la parabole ajustée.**
+**Étape 2, la parabole ajustée.** On note $S_2 = \sum x_i^2$, $S_4 = \sum x_i^4$, $T_0 = \sum y_i$, $T_1 = \sum x_i\,y_i$ et $T_2 = \sum x_i^2\,y_i$.
 
 :::: calcul Équations normales symétriques
-- [3] Les sommes de puissances valent $N = 5$, $\sum x_i = 0$, $\sum x_i^2 = 10$, $\sum x_i^3 = 0$, $\sum x_i^4 = 34$.
-- [4] Les seconds membres valent :
+- [3] Les abscisses sont symétriques, donc $\sum x_i = \sum x_i^3 = 0$. Les équations normales se réduisent à :
 
-  $$\sum y_i = 15 \qquad \sum x_i\,y_i = 0{,}1 \qquad \sum x_i^2\,y_i = 44$$
+  $$N\,a + S_2\,c = T_0 \qquad S_2\,b = T_1 \qquad S_2\,a + S_4\,c = T_2$$
 
-- [3] Les équations normales se réduisent à :
+- [4] On multiplie la troisième équation par $N$, la première par $S_2$, et on les retranche : $a$ disparaît.
 
-  $$5a + 10c = 15 \qquad 10b = 0{,}1 \qquad 10a + 34c = 44$$
+  $$(N\,S_4 - S_2^2)\,c = N\,T_2 - S_2\,T_0$$
 
-- [4] On retranche deux fois la première à la troisième : $14c = 44 - 30 = 14$, donc $c = 1$. Puis $5a = 15 - 10$ donne $a = 1$, et $b = 0{,}01$.
-- [1] La parabole des moindres carrés :
+- [4] On divise par $N\,S_4 - S_2^2$, qui n'est pas nul :
 
-  $$y = 1 + 0{,}01x + x^2$$
+  $$c = \frac{N\,T_2 - S_2\,T_0}{N\,S_4 - S_2^2}$$
+
+- [1] Les deux autres coefficients :
+
+  $$a = \frac{T_0 - S_2\,c}{N} \qquad b = \frac{T_1}{S_2}$$
 
 ::::
 
-**Étape 3, la valeur en 3.** On remplace $x$ par 3 :
+**Étape 3, application aux poids en 3.** Les écarts $3 - x_j$ valent 5, 4, 3, 2, 1. Les deux premiers poids :
 
-$$y(3) = 1 + 0{,}03 + 9 = 10{,}03$$
+$$L_{-2}(3) = \frac{4 \times 3 \times 2 \times 1}{(-1)(-2)(-3)(-4)} = 1 \qquad L_{-1}(3) = \frac{5 \times 3 \times 2 \times 1}{1 \times (-1)(-2)(-3)} = -5$$
+
+Les trois derniers se calculent de même : $L_0(3) = 10$, $L_1(3) = -10$ et $L_2(3) = 5$. Contrôle : $1 - 5 + 10 - 10 + 5 = 1$.
+
+**Étape 4, application à la valeur interpolée.**
+
+$$P_4(3) = 4{,}99 - 9{,}55 + 11{,}8 - 18{,}5 + 25{,}35 = 14{,}09$$
+
+**Étape 5, application à la parabole.** On a $S_2 = 10$, $S_4 = 34$, $T_0 = 15$, $T_1 = 0{,}1$ et $T_2 = 44$ :
+
+$$c = \frac{5 \times 44 - 10 \times 15}{5 \times 34 - 10^2} = \frac{70}{70} = 1$$
+
+On en déduit les deux autres :
+
+$$a = \frac{15 - 10}{5} = 1 \qquad b = \frac{0{,}1}{10} = 0{,}01$$
+
+La valeur en 3 :
+
+$$1 + 0{,}01 \times 3 + 3^2 = 10{,}03$$
 
 **Conclusion.** $P_4(3) = 14{,}09$ mm, à 4,09 mm de la cote nominale ; la parabole ajustée $y = 1 + 0{,}01x + x^2$ donne 10,03 mm, à 0,03 mm. On retient l'ajustement.
 
@@ -942,31 +1089,71 @@ print(f"ajustement : y = {fr(a)} + {fr(b)} x + {fr(c)} x², valeur en 3 : {fr(a 
 
 ::: demonstration
 
-**Données.** Points $(1 \,;\, 80)$, $(2 \,;\, 100)$, $(4 \,;\, 90)$.
+**Données.** Trois points $(x_i \,;\, y_i)$ : $(1 \,;\, 80)$, $(2 \,;\, 100)$, $(4 \,;\, 90)$, avec $x$ en milliers de tr/min et $y$ en N·m.
 
-**On cherche.** $P(3)$, les coefficients de $P$ et son maximum.
+**On cherche.** $P(3)$, les coefficients de $P(x) = a + bx + cx^2$ et son maximum.
 
-**Raisonnement.** Démonstration directe : formule de Lagrange en 3, système de Vandermonde, puis étude du signe de la dérivée d'un polynôme du second degré.
+**Raisonnement.** Démonstration directe : on écrit avec des lettres la formule de Lagrange, les coefficients et l'abscisse du maximum, puis on remplace.
 
-**Étape 1, les poids.** Les écarts $3 - x_j$ valent 2, 1 et $-1$. On applique la formule de chaque poids :
+**Étape 1, la valeur interpolée.**
 
-$$L_0(3) = \frac{(3 - 2)(3 - 4)}{(1 - 2)(1 - 4)} = -\frac{1}{3} \qquad L_1(3) = \frac{(3 - 1)(3 - 4)}{(2 - 1)(2 - 4)} = 1$$
+$$P(x) = y_0\,L_0(x) + y_1\,L_1(x) + y_2\,L_2(x)$$
 
-Le troisième poids :
+**Étape 2, les coefficients.** On note $p$ la pente entre les deux premiers points et $q$ la pente entre les deux derniers :
 
-$$L_2(3) = \frac{(3 - 1)(3 - 2)}{(4 - 1)(4 - 2)} = \frac{1}{3}$$
+$$p = \frac{y_1 - y_0}{x_1 - x_0} \qquad q = \frac{y_2 - y_1}{x_2 - x_1}$$
 
-**Étape 2, la valeur interpolée.**
+:::: calcul Des pentes aux coefficients
+- [3] On retranche les équations des deux premiers points : $a$ disparaît.
+
+  $$y_1 - y_0 = b\,(x_1 - x_0) + c\,(x_1^2 - x_0^2)$$
+
+- [4] On divise par $x_1 - x_0$, avec $x_1^2 - x_0^2 = (x_1 - x_0)(x_1 + x_0)$. On fait de même avec les deux derniers points :
+
+  $$p = b + c\,(x_0 + x_1) \qquad q = b + c\,(x_1 + x_2)$$
+
+- [4] On retranche ces deux égalités : $q - p = c\,(x_2 - x_0)$.
+- [1] Les trois coefficients :
+
+  $$c = \frac{q - p}{x_2 - x_0} \qquad b = p - c\,(x_0 + x_1) \qquad a = y_0 - b\,x_0 - c\,x_0^2$$
+
+::::
+
+**Étape 3, le maximum.**
+
+:::: calcul Le signe de la dérivée
+- [3] On dérive $P$ :
+
+  $$P'(x) = b + 2cx$$
+
+- [4] Si $c < 0$, la dérivée est positive avant son zéro et négative après : $P$ monte, puis descend.
+- [1] Le maximum est atteint en :
+
+  $$x^* = -\frac{b}{2c}$$
+
+::::
+
+**Étape 4, application en 3.** Les trois poids :
+
+$$L_0(3) = \frac{(3 - 2)(3 - 4)}{(1 - 2)(1 - 4)} = -\frac{1}{3} \qquad L_1(3) = \frac{(3 - 1)(3 - 4)}{(2 - 1)(2 - 4)} = 1 \qquad L_2(3) = \frac{(3 - 1)(3 - 2)}{(4 - 1)(4 - 2)} = \frac{1}{3}$$
+
+La valeur interpolée :
 
 $$P(3) = 80 \times \left(-\frac{1}{3}\right) + 100 \times 1 + 90 \times \frac{1}{3} = \frac{310}{3} \approx 103{,}33$$
 
-**Étape 3, le système.** $a + b + c = 80$, $a + 2b + 4c = 100$, $a + 4b + 16c = 90$. On retranche la première à la deuxième, puis la deuxième à la troisième :
+**Étape 5, application aux coefficients.** Les pentes valent $p = 20$ et $q = -5$ :
 
-$$b + 3c = 20 \qquad 2b + 12c = -10$$
+$$c = \frac{-5 - 20}{4 - 1} = -\frac{25}{3}$$
 
-**Étape 4, la résolution.** On retranche deux fois la première à la seconde : $6c = -50$, donc $c = -\frac{25}{3}$. Puis $b = 20 + 25 = 45$ et $a = 80 - 45 + \frac{25}{3} = \frac{130}{3}$.
+On en déduit les deux autres :
 
-**Étape 5, le maximum.** $P'(x) = 45 - \frac{50}{3}x$ est positive avant 2,7 et négative après :
+$$b = 20 + \frac{25}{3} \times 3 = 45 \qquad a = 80 - 45 + \frac{25}{3} = \frac{130}{3}$$
+
+**Étape 6, application au maximum.** Ici $c < 0$, donc le maximum existe :
+
+$$x^* = \frac{45 \times 3}{2 \times 25} = 2{,}7$$
+
+Le couple y vaut :
 
 $$P(2{,}7) = \frac{130}{3} + 121{,}5 - 60{,}75 \approx 104{,}08$$
 
@@ -1029,27 +1216,57 @@ print("contrôle des points :", " ; ".join(fr(a + b * x + c * x * x, 0) for x in
 
 ::: demonstration
 
-**Données.** Levée 8 mm sur 40° ; $Q(s) = a + bs + cs^2 + ds^3$ avec $Q(0) = 0$, $Q'(0) = 0$, $Q(1) = 1$, $Q'(1) = 0$.
+**Données.** Levée totale $H = 8$ mm sur un angle $\alpha = 40$° ; $P(\theta) = H\,Q(s)$ avec $s = \frac{\theta}{\alpha}$ et $Q(s) = a + bs + cs^2 + ds^3$ ; conditions $Q(0) = 0$, $Q'(0) = 0$, $Q(1) = 1$, $Q'(1) = 0$.
 
 **On cherche.** Les coefficients de $Q$, la levée en 10° et la pente maximale.
 
-**Raisonnement.** Démonstration directe : quatre conditions donnent un système linéaire à quatre inconnues ; puis on étudie la dérivée.
+**Raisonnement.** Démonstration directe : quatre conditions donnent un système linéaire à quatre inconnues ; puis on étudie la dérivée, et on remplace à la fin.
 
-**Étape 1, les conditions.** $Q'(s) = b + 2cs + 3ds^2$. Les deux conditions en 0 donnent $a = 0$ et $b = 0$. Les deux conditions en 1 donnent :
+**Étape 1, les coefficients.**
 
-$$c + d = 1 \qquad 2c + 3d = 0$$
+:::: calcul Les quatre conditions
+- [3] On dérive $Q$ :
 
-**Étape 2, la résolution.** On retranche deux fois la première équation à la seconde : $d = -2$, puis $c = 3$.
+  $$Q'(s) = b + 2cs + 3ds^2$$
 
-$$Q(s) = 3s^2 - 2s^3$$
+- [4] Les deux conditions en 0 donnent $a = 0$ et $b = 0$. Les deux conditions en 1 donnent alors :
 
-**Étape 3, la levée en 10°.** $s = 10 / 40 = 0{,}25$ :
+  $$c + d = 1 \qquad 2c + 3d = 0$$
+
+- [4] On retranche deux fois la première équation à la seconde : $d = -2$, puis $c = 3$.
+- [1] Le polynôme de raccordement :
+
+  $$Q(s) = 3s^2 - 2s^3$$
+
+::::
+
+**Étape 2, la pente maximale.**
+
+:::: calcul La pente de la levée
+- [3] On dérive la fonction composée $P(\theta) = H\,Q\left(\frac{\theta}{\alpha}\right)$ :
+
+  $$\frac{\mathrm{d}P}{\mathrm{d}\theta} = \frac{H}{\alpha}\,Q'(s) = \frac{6H}{\alpha}\,s(1 - s)$$
+
+- [4] On met $s(1 - s)$ sous forme canonique :
+
+  $$s(1 - s) = \frac{1}{4} - \left(s - \frac{1}{2}\right)^2$$
+
+- [4] Un carré est positif ou nul : $s(1 - s)$ vaut au plus $\frac{1}{4}$, valeur atteinte en $s = \frac{1}{2}$.
+- [1] La pente maximale, à mi-course :
+
+  $$\max \frac{\mathrm{d}P}{\mathrm{d}\theta} = \frac{3H}{2\alpha}$$
+
+::::
+
+**Étape 3, application à la levée en 10°.** On a $s = 10/40 = 0{,}25$ :
 
 $$P(10) = 8\left(3 \times 0{,}0625 - 2 \times 0{,}015625\right) = 8 \times 0{,}15625 = 1{,}25 \text{ mm}$$
 
-**Étape 4, la pente.** Par dérivation d'une fonction composée, $\frac{\mathrm{d}P}{\mathrm{d}\theta} = \frac{8}{40}\,Q'(s) = 0{,}2 \times 6s(1 - s)$. Le produit $s(1 - s)$ est maximal en $s = 0{,}5$, où il vaut 0,25 :
+**Étape 4, application à la pente.**
 
-$$\max \frac{\mathrm{d}P}{\mathrm{d}\theta} = 0{,}2 \times 6 \times 0{,}25 = 0{,}3 \text{ mm par degré}$$
+$$\frac{3 \times 8}{2 \times 40} = 0{,}3 \text{ mm par degré}$$
+
+Elle est atteinte en $s = 0{,}5$, c'est-à-dire en 20°.
 
 **Conclusion.** $Q(s) = 3s^2 - 2s^3$ ; la levée vaut 1,25 mm en 10° et la pente maximale 0,3 mm par degré, atteinte en 20°.
 
@@ -1130,73 +1347,86 @@ On pose $u = \dfrac{t - 15}{5}$, qui vaut $-3, -2, \dots, 3$.
 
 ::: demonstration
 
-**Données.** Sept couples $(t_i \,;\, VB_i)$ ; changement de variable $u = (t - 15)/5$ ; critère $VB = 0{,}3$ mm.
+**Données.** $N = 7$ couples $(t_i \,;\, VB_i)$ ; changement de variable $u = \frac{t - m}{h}$ avec $m = 15$ min et $h = 5$ min ; critère $VB = S$ avec $S = 0{,}3$ mm.
 
 **On cherche.** Les résidus de la droite, la parabole $VB = a + bu + cu^2$ des moindres carrés, son expression en $t$, la durée de vie $T$ et la vitesse d'usure.
 
-**Raisonnement.** Démonstration directe : on écrit les équations normales en $u$, on les résout, on revient à $t$ par substitution, puis on résout une équation du second degré.
+**Raisonnement.** Démonstration directe : on résout les équations normales en $u$, on revient à $t$ par substitution, puis on résout une équation du second degré. Tout se fait avec des lettres avant de remplacer.
 
-**Étape 1, les résidus de la droite.** Pour $u = -3$, la droite donne $0{,}17 - 0{,}165 = 0{,}005$, d'où un résidu $0{,}02 - 0{,}005 = 0{,}015$. Le même calcul aux six autres points donne $0{,}01$ ; $-0{,}005$ ; $-0{,}02$ ; $-0{,}025$ ; $-0{,}01$ ; $0{,}035$ : signes $+, +, -, -, -, -, +$, en arc.
+**Étape 1, les équations normales.** On note $S_2 = \sum u_i^2$, $S_4 = \sum u_i^4$, $T_0 = \sum VB_i$, $T_1 = \sum u_i\,VB_i$ et $T_2 = \sum u_i^2\,VB_i$.
 
-**Étape 2, les équations normales.**
+:::: calcul La parabole en u
+- [3] Les $u_i$ sont symétriques, donc $\sum u_i = \sum u_i^3 = 0$. Les équations normales se réduisent à :
 
-:::: calcul Sommes et résolution en u
-- [3] Les puissances de $u = -3, \dots, 3$ donnent $\sum u_i^2 = 2 \times (9 + 4 + 1) = 28$ et $\sum u_i^4 = 2 \times (81 + 16 + 1) = 196$.
-- [4] On additionne les mesures dans l'ordre :
+  $$N\,a + S_2\,c = T_0 \qquad S_2\,b = T_1 \qquad S_2\,a + S_4\,c = T_2$$
 
-  $$\sum VB_i = 0{,}02 + 0{,}07 + 0{,}11 + 0{,}15 + 0{,}20 + 0{,}27 + 0{,}37 = 1{,}19$$
+- [4] On multiplie la troisième par $N$, la première par $S_2$, on les retranche, puis on divise par $N\,S_4 - S_2^2$ :
 
-  On multiplie chaque mesure par $u_i$, puis on additionne :
+  $$c = \frac{N\,T_2 - S_2\,T_0}{N\,S_4 - S_2^2}$$
 
-  $$\sum u_i\,VB_i = -0{,}06 - 0{,}14 - 0{,}11 + 0 + 0{,}20 + 0{,}54 + 1{,}11 = 1{,}54$$
+- [1] Les deux autres coefficients :
 
-  On multiplie chaque mesure par $u_i^2$, puis on additionne :
-
-  $$\sum u_i^2\,VB_i = 0{,}18 + 0{,}28 + 0{,}11 + 0 + 0{,}20 + 1{,}08 + 3{,}33 = 5{,}18$$
-
-- [3] La deuxième équation normale donne directement $b$ :
-
-  $$b = \frac{1{,}54}{28} = 0{,}055$$
-
-- [4] On retranche quatre fois la première équation, $28a + 112c = 4{,}76$, à la troisième :
-
-  $$84c = 5{,}18 - 4{,}76 = 0{,}42$$
-
-- [4] Donc $c = 0{,}005$. La première équation donne $7a = 1{,}19 - 28 \times 0{,}005 = 1{,}05$, donc $a = 0{,}15$.
-- [1] La parabole des moindres carrés en $u$ :
-
-  $$VB = 0{,}15 + 0{,}055u + 0{,}005u^2$$
+  $$a = \frac{T_0 - S_2\,c}{N} \qquad b = \frac{T_1}{S_2}$$
 
 ::::
 
-**Étape 3, retour à $t$ et durée de vie.**
+**Étape 2, retour à $t$ et durée de vie.**
 
-:::: calcul La fonction VB(t) et l'équation VB(T) = 0,3
-- [3] On remplace $u$ par $\dfrac{t - 15}{5}$ ; on a $0{,}055u = 0{,}011(t - 15)$ et $0{,}005u^2 = 0{,}0002(t - 15)^2$.
-- [4] On développe $(t - 15)^2 = t^2 - 30t + 225$ et on regroupe :
+:::: calcul La fonction VB(t) et l'équation VB(T) = S
+- [3] On remplace $u$ par $\frac{t - m}{h}$ et on développe. On obtient $VB(t) = \alpha + \beta t + \gamma t^2$ avec :
 
-  $$VB(t) = 0{,}15 - 0{,}165 + 0{,}045 + (0{,}011 - 0{,}006)\,t + 0{,}0002t^2$$
+  $$\gamma = \frac{c}{h^2} \qquad \beta = \frac{b}{h} - \frac{2cm}{h^2} \qquad \alpha = a - \frac{bm}{h} + \frac{cm^2}{h^2}$$
 
-- [3] On obtient $VB(t) = 0{,}03 + 0{,}005t + 0{,}0002t^2$. On écrit $VB(T) = 0{,}3$ et on retranche 0,3 aux deux membres :
+- [4] On écrit $VB(T) = S$ et on retranche $S$ aux deux membres :
 
-  $$0{,}0002T^2 + 0{,}005T - 0{,}27 = 0$$
+  $$\gamma T^2 + \beta T + (\alpha - S) = 0$$
 
-- [4] On multiplie les deux membres par 5000, nombre positif non nul :
-
-  $$T^2 + 25T - 1350 = 0$$
-
-- [4] Le discriminant vaut $\Delta = 25^2 + 4 \times 1350 = 6025$, et $\sqrt{6025} \approx 77{,}62$. La racine négative n'a pas de sens pour un temps.
+- [4] Avec $\gamma > 0$ et $\alpha < S$, le discriminant $\beta^2 - 4\gamma(\alpha - S)$ est positif, et une seule racine est positive.
 - [1] Durée de vie :
 
-  $$T = \frac{-25 + \sqrt{6025}}{2} \approx 26{,}3 \text{ min}$$
+  $$T = \frac{-\beta + \sqrt{\beta^2 + 4\gamma(S - \alpha)}}{2\gamma}$$
 
 ::::
 
-**Étape 4, vitesse d'usure.** La dérivée de $VB$ est $VB'(t) = 0{,}005 + 0{,}0004t$. On l'évalue au début et à la fin :
+**Étape 3, la vitesse d'usure.** C'est la dérivée de $VB$ :
+
+$$VB'(t) = \beta + 2\gamma t$$
+
+**Étape 4, application aux résidus de la droite.** Pour $u = -3$, la droite donne $0{,}17 - 0{,}165 = 0{,}005$, d'où un résidu $0{,}02 - 0{,}005 = 0{,}015$. Les six autres valent $0{,}01$ ; $-0{,}005$ ; $-0{,}02$ ; $-0{,}025$ ; $-0{,}01$ ; $0{,}035$ : signes $+, +, -, -, -, -, +$, en arc.
+
+**Étape 5, application aux sommes.** On a $S_2 = 2 \times (9 + 4 + 1) = 28$ et $S_4 = 2 \times (81 + 16 + 1) = 196$. On additionne les mesures :
+
+$$T_0 = 0{,}02 + 0{,}07 + 0{,}11 + 0{,}15 + 0{,}20 + 0{,}27 + 0{,}37 = 1{,}19$$
+
+On pondère chaque mesure par $u_i$ :
+
+$$T_1 = -0{,}06 - 0{,}14 - 0{,}11 + 0 + 0{,}20 + 0{,}54 + 1{,}11 = 1{,}54$$
+
+Puis par $u_i^2$ :
+
+$$T_2 = 0{,}18 + 0{,}28 + 0{,}11 + 0 + 0{,}20 + 1{,}08 + 3{,}33 = 5{,}18$$
+
+**Étape 6, application à la parabole.**
+
+$$c = \frac{7 \times 5{,}18 - 28 \times 1{,}19}{7 \times 196 - 28^2} = \frac{2{,}94}{588} = 0{,}005$$
+
+On en déduit les deux autres :
+
+$$a = \frac{1{,}19 - 0{,}14}{7} = 0{,}15 \qquad b = \frac{1{,}54}{28} = 0{,}055$$
+
+En $t$, avec les formules de l'étape 2 :
+
+$$VB(t) = 0{,}03 + 0{,}005t + 0{,}0002t^2$$
+
+**Étape 7, application à la durée de vie.** On multiplie l'équation $0{,}0002T^2 + 0{,}005T - 0{,}27 = 0$ par 5000 : $T^2 + 25T - 1350 = 0$, de discriminant 6025.
+
+$$T = \frac{-25 + \sqrt{6025}}{2} \approx 26{,}3 \text{ min}$$
+
+**Étape 8, application à la vitesse et à la décision.**
 
 $$VB'(0) = 0{,}005 \text{ mm/min} \qquad VB'(26{,}3) \approx 0{,}0155 \text{ mm/min}$$
 
-On contrôle la périodicité de changement proposée, 25 min :
+Pour un changement toutes les 25 min :
 
 $$VB(25) = 0{,}03 + 0{,}125 + 0{,}125 = 0{,}28 \text{ mm}$$
 
@@ -1282,41 +1512,82 @@ Le réseau demande une hauteur $H_r = 10 + 0{,}01\,Q^2$ : 10 m de dénivelé et 
 
 ::: demonstration
 
-**Données.** Cinq mesures $(Q_i \,;\, H_i)$ ; réseau $H_r = s + 0{,}01Q^2$ avec $s = 10$ m ; débit exigé 35 m³/h.
+**Données.** $N = 5$ mesures $(Q_i \,;\, H_i)$ ; $u = \frac{Q - m}{h}$ avec $m = 20$ et $h = 10$ m³/h ; réseau $H_r = s + RQ^2$ avec $s = 10$ m et $R = 0{,}01$ ; débit exigé $Q_0 = 35$ m³/h.
 
 **On cherche.** La parabole des moindres carrés, le point de fonctionnement et la valeur maximale de $s$.
 
-**Raisonnement.** Démonstration directe : équations normales en variable centrée, retour à $Q$, puis résolution d'une équation du second degré sans terme du premier degré.
+**Raisonnement.** Démonstration directe : équations normales en variable centrée, retour à $Q$, puis résolution d'une équation du second degré sans terme du premier degré. On remplace à la fin.
 
-**Étape 1, les sommes.** Les $u_i$ sont symétriques : $\sum u_i = \sum u_i^3 = 0$. On calcule les seconds membres :
+**Étape 1, les équations normales.** On note $S_2 = \sum u_i^2$, $S_4 = \sum u_i^4$, $T_0 = \sum H_i$, $T_1 = \sum u_i H_i$ et $T_2 = \sum u_i^2 H_i$.
 
-$$\sum H_i = 170 \qquad \sum u_i H_i = -2 \times 39{,}9 - 39{,}2 + 30{,}8 + 2 \times 24{,}1 = -40$$
+:::: calcul La parabole en u
+- [3] Les $u_i$ sont symétriques, donc $\sum u_i = \sum u_i^3 = 0$. Les équations normales se réduisent à :
 
-Le dernier, en pondérant par $u_i^2$ :
+  $$N\,a + S_2\,c = T_0 \qquad S_2\,b = T_1 \qquad S_2\,a + S_4\,c = T_2$$
 
-$$\sum u_i^2 H_i = 4 \times 39{,}9 + 39{,}2 + 30{,}8 + 4 \times 24{,}1 = 326$$
+- [4] On multiplie la troisième par $N$, la première par $S_2$, on les retranche, puis on divise par $N\,S_4 - S_2^2$ :
 
-**Étape 2, les équations normales.**
+  $$c = \frac{N\,T_2 - S_2\,T_0}{N\,S_4 - S_2^2}$$
 
-$$5a + 10c = 170 \qquad 10b = -40 \qquad 10a + 34c = 326$$
+- [1] Les deux autres coefficients :
 
-On retranche deux fois la première à la troisième : $14c = -14$, donc $c = -1$. Puis $5a = 180$ donne $a = 36$, et $b = -4$.
+  $$a = \frac{T_0 - S_2\,c}{N} \qquad b = \frac{T_1}{S_2}$$
 
-**Étape 3, retour à $Q$.** On remplace $u$ par $(Q - 20)/10$ :
+::::
+
+**Étape 2, le point de fonctionnement.** Le calcul de l'étape 4 montrera que le terme en $Q$ disparaît : la pompe suit $H = A - BQ^2$.
+
+:::: calcul Le débit et la marge
+- [3] On égale la hauteur de la pompe et celle du réseau :
+
+  $$A - BQ^2 = s + RQ^2$$
+
+- [4] On regroupe les termes en $Q^2$ à droite, puis on divise par $B + R$, qui est positif :
+
+  $$Q^2 = \frac{A - s}{B + R}$$
+
+- [3] Un débit est positif :
+
+  $$Q = \sqrt{\frac{A - s}{B + R}}$$
+
+- [4] Le débit atteint au moins $Q_0$ si la pompe fournit, à ce débit, au moins ce que demande le réseau : $A - BQ_0^2 \geq s + RQ_0^2$.
+- [1] On isole $s$ :
+
+  $$s \leq A - (B + R)\,Q_0^2$$
+
+::::
+
+**Étape 3, application aux coefficients.** On a $S_2 = 10$, $S_4 = 34$ et $T_0 = 170$. Les deux autres sommes :
+
+$$T_1 = -2 \times 39{,}9 - 39{,}2 + 30{,}8 + 2 \times 24{,}1 = -40$$
+
+En pondérant par $u_i^2$ :
+
+$$T_2 = 4 \times 39{,}9 + 39{,}2 + 30{,}8 + 4 \times 24{,}1 = 326$$
+
+Le premier coefficient :
+
+$$c = \frac{5 \times 326 - 10 \times 170}{5 \times 34 - 10^2} = \frac{-70}{70} = -1$$
+
+On en déduit les deux autres :
+
+$$a = \frac{170 + 10}{5} = 36 \qquad b = \frac{-40}{10} = -4$$
+
+**Étape 4, application à la courbe de la pompe.** On remplace $u$ par $(Q - 20)/10$ :
 
 $$H = 36 - 0{,}4(Q - 20) - 0{,}01(Q - 20)^2 = 40 - 0{,}01Q^2$$
 
-**Étape 4, le point de fonctionnement.** On égale la hauteur de la pompe et celle du réseau :
+Le terme en $Q$ a bien disparu : $A = 40$ m et $B = 0{,}01$.
 
-$$40 - 0{,}01Q^2 = 10 + 0{,}01Q^2$$
+**Étape 5, application au point de fonctionnement.**
 
-d'où $0{,}02Q^2 = 30$, soit $Q^2 = 1\,500$ et $Q = \sqrt{1\,500} \approx 38{,}73$ m³/h ; alors $H = 40 - 15 = 25$ m.
+$$Q = \sqrt{\frac{40 - 10}{0{,}01 + 0{,}01}} = \sqrt{1\,500} \approx 38{,}73 \text{ m³/h}$$
 
-**Étape 5, la marge.** Le débit reste au moins égal à 35 m³/h tant que la pompe fournit, à 35 m³/h, au moins ce que demande le réseau :
+Alors $H = 40 - 15 = 25$ m.
 
-$$40 - 12{,}25 \geq s + 12{,}25$$
+**Étape 6, application à la marge.**
 
-donc $s \leq 15{,}5$ m.
+$$s \leq 40 - 0{,}02 \times 35^2 = 15{,}5 \text{ m}$$
 
 **Conclusion.** La pompe suit $H = 40 - 0{,}01Q^2$ ; elle débite environ 38,73 m³/h sur le réseau propre, et reste suffisante tant que le dénivelé équivalent ne dépasse pas 15,5 m.
 
