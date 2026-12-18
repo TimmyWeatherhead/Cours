@@ -101,6 +101,94 @@ $$x = \frac{8}{2} = 4$$
 
 ![La droite y = 2x + 5 et la ligne y = 13 se croisent au point (4 ; 13) : la solution de 2x + 5 = 13 est x = 4](img/equations-droite.svg)
 
+::: demonstration La solution de ax + b = c
+
+**Données.** Trois nombres connus $a$, $b$ et $c$, avec $a \neq 0$.
+
+**On cherche.** Tous les nombres $x$ tels que $ax + b = c$.
+
+**Raisonnement.** Démonstration directe : on suppose que $x$ est une solution et on trouve sa seule valeur possible ; puis on vérifie que cette valeur convient.
+
+**Étape 1, retirer $b$.** Si deux nombres sont égaux, ils restent égaux quand on leur retire le même nombre :
+
+$$ax + b - b = c - b$$
+
+À gauche, $b - b = 0$. Il reste :
+
+$$ax = c - b$$
+
+**Étape 2, diviser par $a$.** Le nombre $a$ n'est pas nul, donc on peut diviser les deux membres par $a$ :
+
+$$\frac{ax}{a} = \frac{c - b}{a}$$
+
+À gauche, la multiplication par $a$ et la division par $a$ se défont :
+
+$$x = \frac{c - b}{a}$$
+
+Une solution, s'il y en a une, a donc forcément cette valeur.
+
+**Étape 3, vérifier.** On remplace $x$ par cette valeur dans le membre de gauche :
+
+$$a \times \frac{c - b}{a} + b = c - b + b = c$$
+
+L'égalité est vraie : cette valeur est bien une solution.
+
+**Conclusion.** L'équation $ax + b = c$ a une seule solution, $x = \frac{c - b}{a}$. La condition $a \neq 0$ est indispensable, car on ne divise jamais par 0.
+
+**Source.** [Ministère de l'Éducation nationale, *Exemples pour la mise en œuvre des programmes, cycle 4, mathématiques*, 2026, « Résoudre une équation du premier degré du type ax + b = c » et « Pratiquer un raisonnement par analyse-synthèse »](https://eduscol.education.gouv.fr/sites/default/files/document/exemple-mise-en-oeuvre-c4-mathematiques0pdf-126080.pdf)
+
+:::
+
+## L'inconnue des deux côtés
+
+Comparer deux devis ou deux machines mène souvent à une équation où $x$ figure dans **les deux membres**. Si $a \neq c$ :
+
+$$ax + b = cx + d$$
+
+La solution est alors :
+
+$$x = \frac{d - b}{a - c}$$
+
+**Ce que cela représente.**
+
+- **Données.** Deux droites, $y = ax + b$ et $y = cx + d$ : par exemple deux tarifs, avec des frais fixes $b$ et $d$, et un prix par pièce $a$ et $c$.
+- **Méthode.** On cherche l'abscisse où les deux droites ont la même hauteur, $ax + b = cx + d$.
+- **Résultat.** Pour $8x + 120 = 6x + 200$, on obtient :
+
+  $$x = \frac{200 - 120}{8 - 6} = 40$$
+
+- **Interprétation.** L'écart de départ, $d - b$, est rattrapé de $a - c$ à chaque pièce : on divise l'un par l'autre. L'exercice 4 dessine ces deux droites.
+
+::: demonstration La solution de ax + b = cx + d
+
+**Données.** Quatre nombres connus $a$, $b$, $c$ et $d$, avec $a \neq c$.
+
+**On cherche.** Tous les nombres $x$ tels que $ax + b = cx + d$.
+
+**Raisonnement.** Démonstration directe : on regroupe les $x$ d'un seul côté pour retrouver l'équation de la partie précédente.
+
+**Étape 1, retirer $cx$.** On retire le même nombre $cx$ aux deux membres :
+
+$$ax - cx + b = d$$
+
+**Étape 2, mettre $x$ en facteur.** La distributivité donne $ax - cx = (a - c)\,x$, donc :
+
+$$(a - c)\,x + b = d$$
+
+**Étape 3, reconnaître une équation connue.** Le nombre $a - c$ n'est pas nul, car $a \neq c$. On retire $b$, puis on divise par $a - c$ :
+
+$$x = \frac{d - b}{a - c}$$
+
+**Étape 4, vérifier.** Pour cette valeur, $(a - c)\,x = d - b$. On ajoute $cx + b$ aux deux membres, et on retrouve l'équation de départ :
+
+$$ax + b = cx + d$$
+
+**Conclusion.** Si $a \neq c$, il y a une seule solution. Si $a = c$, les deux droites sont parallèles : il n'y a aucune solution quand $b \neq d$, et tous les nombres conviennent quand $b = d$.
+
+**Source.** [Ministère de l'Éducation nationale, *Exemples pour la mise en œuvre des programmes, cycle 4, mathématiques*, 2026, « Résoudre une équation du premier degré du type ax + b = c » et « Pratiquer un raisonnement par analyse-synthèse »](https://eduscol.education.gouv.fr/sites/default/files/document/exemple-mise-en-oeuvre-c4-mathematiques0pdf-126080.pdf)
+
+:::
+
 ## Inverser une formule à plusieurs lettres
 
 Une formule d'atelier relie plusieurs grandeurs. On peut l'inverser pour **n'importe laquelle** d'entre elles, avec la même méthode. Partant de $V_c = \frac{\pi D N}{1000}$, on multiplie les deux côtés par 1000, puis on divise par ce qui accompagne la lettre cherchée :
@@ -121,6 +209,36 @@ $$D = \frac{1000 \times V_c}{\pi \times N}$$
 
 ![La courbe N = 180 000 / (π D) pour D de 10 à 100 mm, à Vc = 180 m/min : 2865 tr/min pour D = 20 mm, 1146 tr/min pour D = 50 mm](img/equations-hyperbole.svg)
 
+::: demonstration Isoler N, puis D, dans la vitesse de coupe
+
+**Données.** La formule $V_c = \frac{\pi \times D \times N}{1000}$, avec un diamètre $D$ et une fréquence $N$ strictement positifs.
+
+**On cherche.** Une formule qui donne $N$ quand on connaît $V_c$ et $D$, puis une formule qui donne $D$ quand on connaît $V_c$ et $N$.
+
+**Raisonnement.** Démonstration directe : on traite la lettre cherchée comme l'inconnue, et toutes les autres comme des nombres connus.
+
+**Étape 1, défaire la division par 1000.** On multiplie les deux membres par 1000 :
+
+$$1000 \times V_c = \pi \times D \times N$$
+
+**Étape 2, isoler $N$.** Le produit $\pi \times D$ n'est pas nul, car $D > 0$. On divise les deux membres par ce produit :
+
+$$N = \frac{1000 \times V_c}{\pi \times D}$$
+
+**Étape 3, isoler $D$.** On repart de l'égalité de l'étape 1. Le produit $\pi \times N$ n'est pas nul, car $N > 0$. On divise les deux membres par ce produit :
+
+$$D = \frac{1000 \times V_c}{\pi \times N}$$
+
+**Étape 4, vérifier en avant.** On remplace $N$ par son expression dans la formule de départ. Les facteurs $\pi \times D$ et 1000 se simplifient :
+
+$$\frac{\pi \times D}{1000} \times \frac{1000 \times V_c}{\pi \times D} = V_c$$
+
+**Conclusion.** Les deux formules viennent de la même égalité, $\pi \times D \times N = 1000 \times V_c$. Avec $V_c$ en m/min et $D$ en mm, la fréquence $N$ est en tr/min.
+
+**Source.** [Ministère de l'Éducation nationale, *Exemples pour la mise en œuvre des programmes, cycle 4, mathématiques*, 2026, « Résoudre une équation du premier degré du type ax + b = c » et « Pratiquer un raisonnement par analyse-synthèse »](https://eduscol.education.gouv.fr/sites/default/files/document/exemple-mise-en-oeuvre-c4-mathematiques0pdf-126080.pdf)
+
+:::
+
 | Je connais | Je cherche | Je fais |
 |---|---|---|
 | $D$ et $N$ | $V_c$ | calcul direct, $V_c = \frac{\pi D N}{1000}$ |
@@ -134,6 +252,23 @@ $$D = \frac{1000 \times V_c}{\pi \times N}$$
 | $V_c$ | vitesse de coupe (m/min) | 180 m/min pour un acier |
 | $N$ | fréquence de rotation (tr/min) | 1200 tr/min au mandrin |
 | $D$ | diamètre (mm) | diamètre de la pièce ou de la fraise |
+
+## Le regard du Système international
+
+D'où vient le 1000 de la formule ? Des unités. À l'atelier, le diamètre se lit en millimètres et la vitesse de coupe en mètres par minute. Les unités de base du Système international (SI) sont le mètre et la seconde. La minute n'est pas une unité SI, mais son usage avec le SI est accepté.
+
+| Grandeur | Unité d'atelier | Unité SI | Passage |
+|---|---|---|---|
+| diamètre $D$ | mm | m | diviser par 1000 |
+| fréquence de rotation $N$ | tr/min | tr/s, noté s⁻¹ | diviser par 60 |
+| vitesse de coupe $V_c$ | m/min | m/s | diviser par 60 |
+| produit $\pi \times D \times N$ | mm/min | m/s | diviser par 1000, puis par 60 |
+
+- **Contrôle des unités.** Le nombre $\pi$ et le tour n'ont pas d'unité. Le produit d'une longueur par une fréquence donne donc une longueur par durée : c'est bien une vitesse.
+- **Sans facteur en unités SI.** Avec $D$ en mètres et $N$ en tours par seconde, la formule devient simplement $V_c = \pi \times D \times N$, en m/s.
+- **Exemple.** Une vitesse de 180 m/min vaut $180 / 60 = 3$ m/s : la vitesse d'un coureur à pied tranquille.
+
+Les unités et leurs usages sont définis dans la [brochure sur le SI du Bureau international des poids et mesures](https://www.bipm.org/fr/publications/si-brochure).
 
 # Le lien dans le fil rouge
 
@@ -152,6 +287,14 @@ Mais certaines équations ne se défont pas à la main. La suite du fil répond 
 - **[Boucles](algorithmique-boucles.md).** Elles essaient des valeurs une à une.
 - **[Dichotomie](dichotomie.md).** Elle encadre la solution en coupant l'intervalle en deux.
 - **[Moindres carrés](moindres-carres.md).** Ils trouvent les paramètres d'un modèle à partir de mesures.
+
+# Bonnes pratiques
+
+- **Nommer l'inconnue avec son unité.** Écrire « $D$, diamètre en mm » avant de commencer : la moitié des erreurs vient d'une unité oubliée.
+- **Garder les lettres le plus longtemps possible.** On isole d'abord la lettre cherchée, on remplace par les valeurs ensuite, une seule fois. Si une donnée change, la formule reste bonne.
+- **Écrire une opération par ligne.** On note à côté ce qu'on fait des deux côtés : « − 6 », « ÷ 4 ». Une erreur se retrouve alors d'un coup d'œil.
+- **Arrondir à la fin.** Un arrondi au milieu du calcul se répercute sur tout le reste.
+- **Recalculer en avant.** Remettre la valeur trouvée dans la formule de départ prend 10 secondes et détecte presque toutes les fautes.
 
 # Exemple travaillé
 
@@ -204,6 +347,10 @@ print(f"vérification : Vc = {math.pi * D * N / 1000:.1f} m/min".replace(".", ",
 
 > **Piège n°3** : se tromper d'unités en remontant. $V_c$ est en m/min et $D$ en mm : c'est le facteur 1000 qui fait le pont. Si on l'oublie, on trouve $D \approx 0{,}048$, un diamètre en mètres pris pour des millimètres. Le contrôle : recalculer en avant, comme à l'étape 4.
 
+> **Piège n°4** : perdre un signe ou une parenthèse. Dans $5(x + 3) = 40$, écrire $5x + 3 = 40$ donne $x = 7{,}4$ au lieu de 5. Le 5 multiplie **toute** la parenthèse : on développe en $5x + 15 = 40$, ou on divise d'abord les deux côtés par 5.
+
+> **Piège n°5** : croire que tout double. Une pièce facturée $4x + 6$ euros coûte 30 € pour 6 minutes, mais 54 € pour 12 minutes, et non 60 €. Les 6 € de matière ne se paient qu'une fois. On ne fait une règle de trois que si la formule n'a pas de terme ajouté, comme $V_c$ en fonction de $D$.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -226,23 +373,27 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ::: demonstration
 
-**Données.** 6 € de matière ; 4 € par minute ; facture de 30 €.
+**Données.** Prix de la matière $b = 6$ € ; prix d'une minute d'usinage $a = 4$ € ; facture $P = 30$ €.
 
 **On cherche.** La durée $x$ d'usinage, en minutes.
 
-**Raisonnement.** Démonstration directe : on traduit la facture par une équation, puis on fait la même opération des deux côtés.
+**Raisonnement.** Démonstration directe : on traduit la facture par une équation avec des lettres, on isole $x$, puis on remplace les lettres par leurs valeurs.
 
-**Étape 1, l'équation.** Le prix est la matière plus 4 € fois la durée :
+**Étape 1, l'équation.** La facture est la matière plus le prix d'une minute fois la durée :
 
-$$4x + 6 = 30$$
+$$ax + b = P$$
 
-**Étape 2, on retire 6 des deux côtés.**
+**Étape 2, on retire $b$ des deux côtés.**
 
-$$4x = 30 - 6 = 24$$
+$$ax = P - b$$
 
-**Étape 3, on divise les deux côtés par 4.**
+**Étape 3, on divise les deux côtés par $a$, qui n'est pas nul.**
 
-$$x = \frac{24}{4} = 6$$
+$$x = \frac{P - b}{a}$$
+
+**Étape 4, application numérique.**
+
+$$x = \frac{30 - 6}{4} = \frac{24}{4} = 6$$
 
 **Conclusion.** L'usinage a duré 6 minutes.
 
@@ -302,47 +453,43 @@ Résoudre :
 
 ::: demonstration
 
-**Données.** Les trois équations de l'énoncé.
+**Données.** Les équations 1, 2 et 3 de l'énoncé, de la forme $ax - b = c$, $\frac{x}{a} + b = c$ et $a(x + b) = c$, avec $a \neq 0$.
 
 **On cherche.** La solution de chaque équation.
 
-**Raisonnement.** Démonstration directe : on applique la même opération aux deux membres jusqu'à isoler $x$.
+**Raisonnement.** Démonstration directe : on résout chaque forme avec des lettres, en faisant la même opération aux deux membres, puis on remplace les lettres.
 
-**Étape 1, première équation.** On part de l'équation de l'énoncé :
+**Étape 1, la forme $ax - b = c$.** On ajoute $b$ aux deux membres, puis on les divise par $a$ :
 
-$$3x - 7 = 14$$
+$$x = \frac{c + b}{a}$$
 
-On ajoute 7 aux deux membres :
+**Étape 2, la forme $\frac{x}{a} + b = c$.** On soustrait $b$ aux deux membres :
 
-$$3x = 14 + 7 = 21$$
+$$\frac{x}{a} = c - b$$
 
-On divise les deux membres par 3 :
+On multiplie ensuite les deux membres par $a$ :
 
-$$x = \frac{21}{3} = 7$$
+$$x = a \times (c - b)$$
 
-**Étape 2, deuxième équation.** On part de l'équation de l'énoncé :
+**Étape 3, la forme $a(x + b) = c$.** La multiplication par $a$ est la dernière opération faite, donc la première défaite. On divise les deux membres par $a$ :
 
-$$\frac{x}{4} + 2 = 9$$
+$$x + b = \frac{c}{a}$$
 
-On soustrait 2 aux deux membres :
+On soustrait ensuite $b$ aux deux membres :
 
-$$\frac{x}{4} = 9 - 2 = 7$$
+$$x = \frac{c}{a} - b$$
 
-On multiplie les deux membres par 4 :
+**Étape 4, application numérique.** Pour $3x - 7 = 14$, on a $a = 3$, $b = 7$ et $c = 14$ :
 
-$$x = 4 \times 7 = 28$$
+$$x = \frac{14 + 7}{3} = \frac{21}{3} = 7$$
 
-**Étape 3, troisième équation.** On part de l'équation de l'énoncé :
+Pour l'équation où $x$ est divisé par 4, puis augmenté de 2 pour donner 9, on a $a = 4$, $b = 2$ et $c = 9$ :
 
-$$5(x + 3) = 40$$
+$$x = 4 \times (9 - 2) = 4 \times 7 = 28$$
 
-On divise les deux membres par 5 :
+Pour $5(x + 3) = 40$, on a $a = 5$, $b = 3$ et $c = 40$ :
 
-$$x + 3 = \frac{40}{5} = 8$$
-
-On soustrait 3 aux deux membres :
-
-$$x = 8 - 3 = 5$$
+$$x = \frac{40}{5} - 3 = 8 - 3 = 5$$
 
 **Conclusion.** Les solutions sont respectivement 7, 28 et 5.
 
@@ -393,25 +540,29 @@ Un ressort suit la loi $F = k \times x$, avec une raideur $k = 25$ N/mm. On mesu
 
 **On cherche.** L'allongement $x$, puis le débattement $d$.
 
-**Raisonnement.** Démonstration directe : on isole $x$ dans la loi du ressort, puis $d$ dans la relation du levier.
+**Raisonnement.** Démonstration directe : on isole $x$ dans la loi du ressort, puis $d$ dans la relation du levier, avant de remplacer.
 
-**Étape 1, l'allongement.** On divise les deux membres de $F = k \times x$ par $k$, qui n'est pas nul :
+**Étape 1, isoler l'allongement.** On divise les deux membres de $F = k \times x$ par $k$, qui n'est pas nul :
 
 $$x = \frac{F}{k}$$
 
-Application numérique, avec $F = 180$ N et $k = 25$ N/mm :
-
-$$x = \frac{180}{25} = 7{,}2 \text{ mm}$$
-
-**Étape 2, le débattement.** On multiplie les deux membres de $x = \frac{d}{4}$ par 4 :
+**Étape 2, isoler le débattement.** On multiplie les deux membres de $x = \frac{d}{4}$ par 4 :
 
 $$d = 4 \times x$$
 
-On remplace $x$ par la valeur trouvée à l'étape 1 :
+On remplace $x$ par l'expression de l'étape 1 :
 
-$$d = 4 \times 7{,}2 = 28{,}8 \text{ mm}$$
+$$d = \frac{4 \times F}{k}$$
 
-**Conclusion.** L'allongement vaut 7,2 mm et le débattement de la pédale 28,8 mm.
+**Étape 3, application numérique.** On calcule l'allongement :
+
+$$x = \frac{180}{25} = 7{,}2 \text{ mm}$$
+
+puis le débattement :
+
+$$d = \frac{4 \times 180}{25} = 28{,}8 \text{ mm}$$
+
+**Conclusion.** L'allongement vaut 7,2 mm et le débattement de la pédale 28,8 mm. L'unité est bonne : des newtons divisés par des newtons par millimètre donnent des millimètres.
 
 :::
 
@@ -448,27 +599,27 @@ print(f"x = {x:g} mm ; d = {d:.1f} mm ; contrôle : F = {k * d / 4:g} N".replace
 
 ::: demonstration
 
-**Données.** A : 120 € plus 8 € par pièce ; B : 200 € plus 6 € par pièce.
+**Données.** Sous-traitant A : frais fixes $f_A = 120$ €, prix d'une pièce $p_A = 8$ €. Sous-traitant B : frais fixes $f_B = 200$ €, prix d'une pièce $p_B = 6$ €.
 
 **On cherche.** Le nombre $n$ de pièces pour lequel les prix sont égaux, puis le meilleur choix pour 25 et 60 pièces.
 
-**Raisonnement.** Démonstration directe : on écrit l'égalité des deux prix et on regroupe les $n$ d'un seul côté.
+**Raisonnement.** Démonstration directe : on écrit l'égalité des deux prix avec des lettres et on regroupe les $n$ d'un seul côté.
 
 **Étape 1, l'équation.**
 
-$$120 + 8n = 200 + 6n$$
+$$f_A + p_A\,n = f_B + p_B\,n$$
 
-**Étape 2, on retire $6n$ des deux côtés.**
+**Étape 2, on retire $p_B\,n$, puis $f_A$ des deux côtés.**
 
-$$120 + 2n = 200$$
+$$(p_A - p_B)\,n = f_B - f_A$$
 
-**Étape 3, on retire 120 des deux côtés.**
+**Étape 3, on divise par $p_A - p_B$, qui n'est pas nul.**
 
-$$2n = 80$$
+$$n = \frac{f_B - f_A}{p_A - p_B}$$
 
-**Étape 4, on divise les deux côtés par 2.**
+**Étape 4, application numérique.**
 
-$$n = 40$$
+$$n = \frac{200 - 120}{8 - 6} = \frac{80}{2} = 40$$
 
 Contrôle : $120 + 8 \times 40 = 440$ et $200 + 6 \times 40 = 440$.
 
@@ -518,23 +669,27 @@ for parts in (25, 60):
 
 ::: demonstration
 
-**Données.** Longueur 240 mm ; durée 15 s ; $z = 3$ ; $N = 6\,400$ tr/min ; avance par dent conseillée : au plus 0,08 mm.
+**Données.** Longueur $\ell = 240$ mm ; durée $t = 15$ s ; $z = 3$ dents ; $N = 6\,400$ tr/min ; avance par dent conseillée : au plus 0,08 mm.
 
 **On cherche.** $V_f$, puis $f_z$.
 
 **Raisonnement.** Démonstration directe : une vitesse est une longueur divisée par une durée ; puis on isole $f_z$ en divisant les deux membres par le même nombre non nul.
 
-**Étape 1, la durée en minutes.** Une minute compte 60 secondes : $15 / 60 = 0{,}25$ min.
+**Étape 1, la vitesse d'avance.** La fraise parcourt la longueur $\ell$ pendant la durée $t$ :
 
-**Étape 2, la vitesse d'avance.**
+$$V_f = \frac{\ell}{t}$$
 
-$$V_f = \frac{240}{0{,}25} = 960 \text{ mm/min}$$
-
-**Étape 3, isoler $f_z$.** On divise les deux membres de $V_f = f_z \times z \times N$ par $z \times N$, qui n'est pas nul :
+**Étape 2, isoler $f_z$.** On divise les deux membres de $V_f = f_z \times z \times N$ par $z \times N$, qui n'est pas nul :
 
 $$f_z = \frac{V_f}{z \times N}$$
 
-**Étape 4, l'application numérique.**
+**Étape 3, l'unité de durée.** $V_f$ est en mm/min, donc $t$ doit être en minutes. Une minute compte 60 secondes : $15 / 60 = 0{,}25$ min.
+
+**Étape 4, application numérique.**
+
+$$V_f = \frac{240}{0{,}25} = 960 \text{ mm/min}$$
+
+On remplace dans la formule de $f_z$ :
 
 $$f_z = \frac{960}{3 \times 6\,400} = \frac{960}{19\,200} = 0{,}05 \text{ mm}$$
 
@@ -606,31 +761,31 @@ print(f"réglage possible : {'oui' if tooth_feed <= MAX_FEED else 'non'}")
 
 ::: demonstration
 
-**Données.** $V_c = 250$ m/min ; $D = 12$ mm, puis $D = 11$ mm ; $N_{\max} = 8000$ tr/min.
+**Données.** $V_c = 250$ m/min ; $D_1 = 12$ mm, puis $D_2 = 11$ mm ; $N_{\max} = 8000$ tr/min.
 
 **On cherche.** La fréquence $N$ pour chaque diamètre, puis le diamètre minimal.
 
-**Raisonnement.** Démonstration directe : on isole $N$ dans la formule de la vitesse de coupe, puis $D$.
+**Raisonnement.** Démonstration directe : on isole $N$, puis $D$, dans la formule de la vitesse de coupe, avant de remplacer.
 
 **Étape 1, isoler $N$.** On multiplie les deux membres de $V_c = \frac{\pi D N}{1000}$ par 1000, puis on les divise par $\pi D$ :
 
 $$N = \frac{1000 \times V_c}{\pi \times D}$$
 
-**Étape 2, fraise neuve.**
+**Étape 2, isoler $D$.** On divise cette fois les deux membres par $\pi N$. Le plus petit diamètre correspond à la plus grande fréquence :
 
-$$N = \frac{250\,000}{\pi \times 12} \approx 6631 \text{ tr/min}$$
+$$D_{\min} = \frac{1000 \times V_c}{\pi \times N_{\max}}$$
 
-**Étape 3, fraise réaffûtée.**
+**Étape 3, application numérique pour la fraise neuve.**
 
-$$N = \frac{250\,000}{\pi \times 11} \approx 7234 \text{ tr/min}$$
+$$N_1 = \frac{1000 \times 250}{\pi \times 12} \approx 6631 \text{ tr/min}$$
 
-**Étape 4, diamètre minimal.** On isole $D$ de la même façon et on prend $N = 8000$ :
+**Étape 4, application numérique pour la fraise réaffûtée.**
 
-$$D = \frac{1000 \times V_c}{\pi \times N}$$
+$$N_2 = \frac{1000 \times 250}{\pi \times 11} \approx 7234 \text{ tr/min}$$
 
-Application numérique, avec $1000 \times V_c = 250\,000$ :
+**Étape 5, application numérique pour le diamètre minimal.**
 
-$$D = \frac{250\,000}{\pi \times 8000} \approx 9{,}95 \text{ mm}$$
+$$D_{\min} = \frac{1000 \times 250}{\pi \times 8000} \approx 9{,}95 \text{ mm}$$
 
 **Conclusion.** Il faut 6631 tr/min avec la fraise neuve et 7234 tr/min avec la fraise de 11 mm ; on peut la réaffûter jusqu'à environ 10 mm.
 
@@ -683,41 +838,49 @@ Deux procédés sont possibles. La découpe laser coûte 60 € de mise en route
 
 ::: demonstration
 
-**Données.** Triangle rectangle de côtés 30 cm et 40 cm ; laser : 60 € de mise en route, 2 € par plaque, 5 € par mètre ; poinçonnage : 300 € d'outil, 3 € par plaque.
+**Données.** Côtés de l'angle droit $a = 30$ cm et $b = 40$ cm. Laser : mise en route $f_L = 60$ €, $m = 2$ € par plaque, $q = 5$ € par mètre. Poinçonnage : outil $f_P = 300$ €, $p_P = 3$ € par plaque.
 
 **On cherche.** La longueur découpée, les coûts totaux, le nombre de plaques à coût égal, le meilleur procédé pour 100 plaques, et l'effet d'un doublement des côtés.
 
-**Raisonnement.** Démonstration directe : le théorème de Pythagore donne l'hypoténuse ; on écrit deux expressions du coût ; on résout l'équation de leur égalité.
+**Raisonnement.** Démonstration directe : le théorème de Pythagore donne l'hypoténuse ; on écrit deux expressions du coût ; on résout l'équation de leur égalité ; on remplace à la fin.
 
-**Étape 1, l'hypoténuse.** On note $c$ l'hypoténuse. Le triangle est rectangle :
+**Étape 1, l'hypoténuse.** On note $c$ l'hypoténuse. Le triangle est rectangle, et $c$ est positive :
 
-$$c^2 = 30^2 + 40^2 = 900 + 1\,600 = 2\,500$$
+$$c = \sqrt{a^2 + b^2}$$
 
-La longueur $c$ est positive, donc $c = \sqrt{2\,500} = 50$ cm.
+**Étape 2, la longueur découpée.** Le laser suit les trois côtés. On note $P$ leur somme :
 
-**Étape 2, la longueur découpée.** Le laser suit les trois côtés : $30 + 40 + 50 = 120$ cm, soit 1,2 m.
+$$P = a + b + c$$
 
-**Étape 3, le prix laser d'une plaque.**
+**Étape 3, le prix laser d'une plaque.** On ajoute la part fixe et la part de découpe :
 
-$$2 + 5 \times 1{,}2 = 2 + 6 = 8 \text{ €}$$
+$$p_L = m + q \times P$$
 
-**Étape 4, l'équation.** Le coût laser de $n$ plaques est $60 + 8n$, celui du poinçonnage $300 + 3n$ :
+**Étape 4, l'équation.** Les deux coûts totaux sont égaux quand :
 
-$$60 + 8n = 300 + 3n$$
+$$f_L + p_L\,n = f_P + p_P\,n$$
 
-**Étape 5, on retire $3n$ et 60 des deux côtés.**
+**Étape 5, isoler $n$.** On retire $p_P\,n$ et $f_L$ des deux côtés, puis on divise par $p_L - p_P$, qui n'est pas nul :
 
-$$5n = 240$$
+$$n = \frac{f_P - f_L}{p_L - p_P}$$
 
-**Étape 6, on divise par 5.**
+**Étape 6, application numérique pour une plaque.** On calcule l'hypoténuse :
 
-$$n = 48$$
+$$c = \sqrt{30^2 + 40^2} = \sqrt{2\,500} = 50 \text{ cm}$$
+
+Le tour mesure $30 + 40 + 50 = 120$ cm, soit 1,2 m. Le prix laser d'une plaque vaut :
+
+$$p_L = 2 + 5 \times 1{,}2 = 8 \text{ €}$$
+
+**Étape 7, application numérique pour la commande.**
+
+$$n = \frac{300 - 60}{8 - 3} = \frac{240}{5} = 48$$
 
 Contrôle : $60 + 8 \times 48 = 444$ et $300 + 3 \times 48 = 444$.
 
-**Étape 7, 100 plaques.** Laser : $60 + 8 \times 100 = 860$ €. Poinçonnage : $300 + 3 \times 100 = 600$ €.
+**Étape 8, 100 plaques.** Laser : $60 + 8 \times 100 = 860$ €. Poinçonnage : $300 + 3 \times 100 = 600$ €.
 
-**Étape 8, la plaque doublée.** Les trois côtés doublent, le tour aussi : 2,4 m. Le prix laser vaut $2 + 5 \times 2{,}4 = 14$ €, alors que le double de 8 € fait 16 €.
+**Étape 9, la plaque doublée.** Les trois côtés doublent, donc $P$ double aussi : 2,4 m. Le prix laser vaut $2 + 5 \times 2{,}4 = 14$ €, alors que le double de 8 € fait 16 €.
 
 **Conclusion.** Les procédés coûtent autant pour 48 plaques ; pour 100 plaques, le poinçonnage coûte 600 € contre 860 € au laser. Doubler la plaque fait passer son prix laser de 8 € à 14 €, pas à 16 €.
 
@@ -770,6 +933,9 @@ print(f"plaque doublée : {fr(laser_plate(2 * SIDE_A, 2 * SIDE_B))} € au lieu 
 
 - Résoudre, c'est défaire le calcul, opération par opération, dans l'ordre inverse :
   - $\boldsymbol{ax + b = c \iff x = \dfrac{c - b}{a}}$
+- Avec l'inconnue des deux côtés et des coefficients $a$ et $c$ différents, on regroupe d'abord les termes en $x$ :
+  - $\boldsymbol{ax + b = cx + d}$
+  - $\boldsymbol{x = \dfrac{d - b}{a - c}}$
 - Une équation est une balance : toute opération se fait des deux côtés.
 - Une formule s'inverse pour chacune de ses lettres :
   - $\boldsymbol{V_c = \dfrac{\pi D N}{1000}}$
@@ -787,7 +953,7 @@ print(f"plaque doublée : {fr(laser_plate(2 * SIDE_A, 2 * SIDE_B))} € au lieu 
 | Résoudre $ax + b = c$ | $x = \frac{c - b}{a}$ | Les formules, exercice 2 |
 | Trouver un diamètre à $V_c$ et $N$ donnés | $D = \frac{1000\,V_c}{\pi N}$ | Exemple travaillé |
 | Remonter une chaîne de formules | inverser étage par étage, en commençant par le dernier | Exercice 3 |
-| Résoudre une équation avec $x$ des deux côtés | regrouper les $x$ d'un seul côté | Exercice 4 |
+| Résoudre une équation avec $x$ des deux côtés | $x = \frac{d - b}{a - c}$ si $a \neq c$ | Les formules, exercice 4 |
 | Isoler une lettre dans un produit | diviser par le produit des autres lettres | Exercice 5 |
 | Trouver $N$ à $V_c$ imposée | $N = \frac{1000\,V_c}{\pi D}$ | Exercice 6 |
 | Comparer deux devis | égalité de deux expressions affines | Exercice 7 |

@@ -149,6 +149,62 @@ Le numérateur, divisé par $n$, est la **covariance** de $x$ et $y$ ; le dénom
 
 ![Les quatre points autour du point moyen (2,5 ; 5,05) : ils sont tous dans les quarts en haut à droite et en bas à gauche, où le produit des écarts est positif ; produits 4,575 ; 0,475 ; 0,425 ; 4,725](img/mc-centre.svg)
 
+::: demonstration La pente et l'ordonnée à l'origine
+
+**Données.** $n$ points $(x_i \,;\, y_i)$, dont les abscisses ne sont pas toutes égales, et la somme des carrés des résidus $S(a, b) = \sum (y_i - a\,x_i - b)^2$.
+
+**On cherche.** Les nombres $a$ et $b$ qui rendent $S(a, b)$ minimale.
+
+**Raisonnement.** Démonstration directe : on écrit tout avec les écarts aux moyennes, pour séparer $S$ en deux morceaux qu'on minimise l'un après l'autre.
+
+**Étape 1, les écarts aux moyennes.** On pose $X_i = x_i - \bar{x}$ et $Y_i = y_i - \bar{y}$. La somme des écarts à une moyenne est nulle : $\sum X_i = 0$ et $\sum Y_i = 0$. On note aussi $d = \bar{y} - a\,\bar{x} - b$.
+
+:::: calcul Séparer S en deux morceaux
+- [3] On remplace $x_i$ par $X_i + \bar{x}$ et $y_i$ par $Y_i + \bar{y}$ dans un résidu :
+
+  $$y_i - a\,x_i - b = (Y_i - a\,X_i) + d$$
+
+- [4] On développe le carré, puis on additionne les $n$ points :
+
+  $$S(a, b) = \sum (Y_i - a\,X_i)^2 + 2d \sum (Y_i - a\,X_i) + n\,d^2$$
+
+- [4] La somme du milieu est nulle, car $\sum Y_i = 0$ et $\sum X_i = 0$.
+- [1] Il reste deux morceaux positifs ou nuls :
+
+  $$S(a, b) = \sum (Y_i - a\,X_i)^2 + n\,d^2$$
+
+::::
+
+**Étape 2, choisir $b$.** Seul le second morceau dépend de $b$. Il est le plus petit possible quand $d = 0$, c'est-à-dire :
+
+$$b = \bar{y} - a\,\bar{x}$$
+
+La droite passe donc par le point moyen.
+
+**Étape 3, choisir $a$.** Il reste à minimiser le premier morceau.
+
+:::: calcul Le minimum en a
+- [3] On développe, et on range selon les puissances de $a$ :
+
+  $$\sum (Y_i - a\,X_i)^2 = a^2 \sum X_i^2 - 2a \sum X_i Y_i + \sum Y_i^2$$
+
+- [4] C'est un polynôme du second degré en $a$. Son coefficient dominant, $\sum X_i^2$, est strictement positif, car les abscisses ne sont pas toutes égales : la parabole est tournée vers le haut.
+- [4] Son minimum est au sommet, d'abscisse $-\frac{B}{2A}$ avec $A = \sum X_i^2$ et $B = -2\sum X_i Y_i$ :
+
+  $$a = \frac{2\sum X_i Y_i}{2\sum X_i^2}$$
+
+- [1] On simplifie par 2 et on revient aux écarts :
+
+  $$a = \frac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2}$$
+
+::::
+
+**Conclusion.** Il existe une seule droite des moindres carrés, et ses coefficients sont ceux de la formule. La pente $a$ a l'unité de $y$ divisée par celle de $x$ ; $b$ a l'unité de $y$.
+
+**Source.** [Jean-Jacques Ruch, *Régression linéaire*, préparation à l'agrégation, université Bordeaux 1, 2013-2014, partie 2, « ajustement du modèle sur des données »](https://www.math.u-bordeaux.fr/~mchabano/ProbaAgreg1314-COURS4-RegressLin.pdf) (l'auteur annule les dérivées partielles ; on emploie ici le sommet d'une parabole, outil de Première)
+
+:::
+
 ## Pourquoi c'est un minimum : une parabole
 
 Si on fait passer la droite par le point moyen et qu'on fait varier sa pente $a$, la somme des carrés des résidus $S(a)$ est un **polynôme du second degré** en $a$. Pour les quatre points ci-dessus :
@@ -164,6 +220,39 @@ $$S(a) = 0{,}042 + 5\,(a - 2{,}04)^2$$
 
 ![La somme des carrés S(a) = 0,042 + 5 (a − 2,04)² pour a de 1,4 à 2,7 : une parabole de sommet (2,04 ; 0,042) ; S(2) = 0,05 et S(2,5) = 1,1](img/mc-parabole.svg)
 
+::: demonstration La forme canonique de S(a)
+
+**Données.** Une droite de pente $a$ qui passe par le point moyen ; $X_i = x_i - \bar{x}$, $Y_i = y_i - \bar{y}$ ; la pente des moindres carrés $\hat{a} = \frac{\sum X_i Y_i}{\sum X_i^2}$.
+
+**On cherche.** Une écriture de $S(a)$ qui montre son minimum.
+
+**Raisonnement.** Démonstration directe : on écrit chaque résidu à partir de celui de la meilleure droite, puis on développe.
+
+**Étape 1, écrire le résidu autrement.** On ajoute et on retire $\hat{a}\,X_i$ :
+
+$$Y_i - a\,X_i = (Y_i - \hat{a}\,X_i) - (a - \hat{a})\,X_i$$
+
+**Étape 2, développer la somme des carrés.**
+
+:::: calcul La forme canonique
+- [3] On développe chaque carré, puis on additionne :
+
+  $$S(a) = \sum (Y_i - \hat{a}\,X_i)^2 - 2(a - \hat{a})\sum X_i(Y_i - \hat{a}\,X_i) + (a - \hat{a})^2 \sum X_i^2$$
+
+- [4] La somme du milieu vaut $\sum X_i Y_i - \hat{a}\sum X_i^2$. Elle est nulle, par définition de $\hat{a}$.
+- [4] La première somme est la valeur de $S$ en $\hat{a}$.
+- [1] Il reste :
+
+  $$S(a) = S(\hat{a}) + (a - \hat{a})^2 \sum X_i^2$$
+
+::::
+
+**Conclusion.** Le second terme est un carré multiplié par un nombre positif : $S(a) \geq S(\hat{a})$, avec égalité seulement pour $a = \hat{a}$. Dans l'exemple, les trois nombres de la formule sont $S(\hat{a})$, $\sum X_i^2$ et $\hat{a}$.
+
+**Source.** [Jean-Jacques Ruch, *Régression linéaire*, préparation à l'agrégation, université Bordeaux 1, 2013-2014, partie 2, « ajustement du modèle sur des données », pour la droite qui rend la somme minimale](https://www.math.u-bordeaux.fr/~mchabano/ProbaAgreg1314-COURS4-RegressLin.pdf)
+
+:::
+
 ## La qualité de l'ajustement
 
 On compare ce que la droite n'explique pas (la somme des carrés des résidus) à la dispersion totale des $y_i$ autour de leur moyenne. C'est le **coefficient de détermination** :
@@ -171,6 +260,50 @@ On compare ce que la droite n'explique pas (la somme des carrés des résidus) �
 $$r^2 = 1 - \frac{\sum \big(y_i - (a x_i + b)\big)^2}{\sum (y_i - \bar{y})^2}$$
 
 Il est compris entre 0 et 1. Plus il est proche de 1, plus les points sont proches de la droite.
+
+**Ce que cela représente.**
+
+- **Données.** La dispersion totale des $y_i$, et la part que la droite laisse dans les résidus.
+- **Méthode.** On retire de 1 la part non expliquée : $r^2 = 1 - \frac{S(\hat{a})}{\sum (y_i - \bar{y})^2}$.
+- **Résultat.** Pour les quatre points du cours, $S(\hat{a}) = 0{,}042$ et $\sum (y_i - \bar{y})^2 = 20{,}85$, donc $r^2 \approx 0{,}998$.
+- **Interprétation.** La droite explique 99,8 % de la dispersion des ordonnées ; les résidus gardent le reste.
+
+::: demonstration Le coefficient r² est compris entre 0 et 1
+
+**Données.** $X_i = x_i - \bar{x}$, $Y_i = y_i - \bar{y}$, la droite des moindres carrés de pente $a = \frac{\sum X_i Y_i}{\sum X_i^2}$ ; les $y_i$ ne sont pas tous égaux.
+
+**On cherche.** Une autre écriture de $r^2$, qui donne ses valeurs possibles.
+
+**Raisonnement.** Démonstration directe : on calcule la somme des carrés des résidus de la meilleure droite, puis on la compare à la dispersion totale.
+
+**Étape 1, la somme des carrés des résidus.** La droite passe par le point moyen, donc le résidu du point $i$ vaut $Y_i - a\,X_i$.
+
+:::: calcul Les résidus de la meilleure droite
+- [3] On développe la somme des carrés :
+
+  $$\sum (Y_i - a\,X_i)^2 = \sum Y_i^2 - 2a \sum X_i Y_i + a^2 \sum X_i^2$$
+
+- [4] Par définition de la pente, $\sum X_i Y_i = a \sum X_i^2$. On remplace dans le terme du milieu :
+
+  $$\sum (Y_i - a\,X_i)^2 = \sum Y_i^2 - 2a^2 \sum X_i^2 + a^2 \sum X_i^2$$
+
+- [1] On regroupe les deux derniers termes :
+
+  $$\sum (Y_i - a\,X_i)^2 = \sum Y_i^2 - a^2 \sum X_i^2$$
+
+::::
+
+**Étape 2, remplacer dans la définition.** On divise par $\sum Y_i^2$, qui n'est pas nul, et on retire le résultat de 1 :
+
+$$r^2 = \frac{a^2 \sum X_i^2}{\sum Y_i^2}$$
+
+**Étape 3, encadrer.** Cette écriture est un quotient de nombres positifs ou nuls, donc $r^2 \geq 0$. La définition retire de 1 un quotient lui aussi positif ou nul, donc $r^2 \leq 1$.
+
+**Conclusion.** On a $0 \leq r^2 \leq 1$. La valeur 1 correspond à des résidus tous nuls : les points sont alignés. Le numérateur et le dénominateur ont la même unité, donc $r^2$ n'a pas d'unité.
+
+**Source.** [Jean-Jacques Ruch, *Régression linéaire*, préparation à l'agrégation, université Bordeaux 1, 2013-2014, partie 4, « Tests dans le modèle linéaire gaussien », pour la somme des carrés résiduelle (1 − r²) fois la somme totale](https://www.math.u-bordeaux.fr/~mchabano/ProbaAgreg1314-COURS4-RegressLin.pdf)
+
+:::
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -273,6 +406,10 @@ négligeable ici. L'exercice 6 montre un capteur où il ne l'est plus.
 
 > **Piège n°3** : forcer $b = 0$. Un capteur n'a jamais exactement 0 V à vide. Imposer une droite qui passe par l'origine, « parce que c'est plus simple », reporte ce décalage dans la pente et fausse **toutes** les mesures. On laisse les moindres carrés calculer $b$, puis on décide s'il est négligeable.
 
+> **Piège n°4** : juger sur $r^2$ seul. Les points $(0 \,;\, 0)$, $(1 \,;\, 1)$, $(2 \,;\, 4)$, $(3 \,;\, 9)$, $(4 \,;\, 16)$ suivent $y = x^2$, une parabole. Leur droite des moindres carrés, $y = 4x - 2$, a pourtant $r^2 \approx 0{,}92$. Ses résidus, $2$ ; $-1$ ; $-2$ ; $-1$ ; $2$, dessinent un arc : on regarde toujours le graphe des résidus.
+
+> **Piège n°5** : garder un point aberrant sans le voir. Les écarts sont mis au carré, donc un point très éloigné pèse énormément. Une faute de frappe, 15,2 au lieu de 1,52, fait basculer toute la droite. On trace le nuage avant de calculer, et on ne supprime un point que si on en connaît la cause.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -299,27 +436,31 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ::: demonstration
 
-**Données.** Les points $(1 \,;\, 3)$, $(2 \,;\, 5)$, $(3 \,;\, 6)$, $(4 \,;\, 8)$.
+**Données.** Les $n = 4$ points $(1 \,;\, 3)$, $(2 \,;\, 5)$, $(3 \,;\, 6)$, $(4 \,;\, 8)$.
 
 **On cherche.** La droite des moindres carrés $E = ax + b$.
 
-**Raisonnement.** Démonstration directe : on applique les formules du cours : la pente est la somme des produits des écarts divisée par la somme des carrés des écarts de $x$, puis $b = \bar{E} - a\bar{x}$.
+**Raisonnement.** Démonstration directe : on écrit les formules du cours pour ces deux grandeurs, puis on remplace.
 
-**Étape 1, le point moyen.**
+**Étape 1, les formules.** La pente est la somme des produits des écarts divisée par la somme des carrés des écarts de $x$ :
+
+$$a = \frac{\sum (x_i - \bar{x})(E_i - \bar{E})}{\sum (x_i - \bar{x})^2}$$
+
+La droite passe par le point moyen :
+
+$$b = \bar{E} - a\,\bar{x}$$
+
+**Étape 2, application au point moyen.**
 
 $$\bar{x} = \frac{1 + 2 + 3 + 4}{4} = 2{,}5 \qquad \bar{E} = \frac{3 + 5 + 6 + 8}{4} = 5{,}5$$
 
-**Étape 2, les sommes.** On fait la somme des produits des écarts :
+**Étape 3, application aux sommes.** La somme des produits des écarts vaut $3{,}75 + 0{,}25 + 0{,}25 + 3{,}75 = 8$. La somme des carrés des écarts de $x$ vaut $2{,}25 + 0{,}25 + 0{,}25 + 2{,}25 = 5$.
 
-$$3{,}75 + 0{,}25 + 0{,}25 + 3{,}75 = 8$$
-
-La somme des carrés des écarts de $x$ vaut $2{,}25 + 0{,}25 + 0{,}25 + 2{,}25 = 5$.
-
-**Étape 3, les coefficients.**
+**Étape 4, application aux coefficients.**
 
 $$a = \frac{8}{5} = 1{,}6 \qquad b = 5{,}5 - 1{,}6 \times 2{,}5 = 1{,}5$$
 
-**Conclusion.** La droite des moindres carrés est $E = 1{,}6x + 1{,}5$ ; ses résidus valent $-0{,}1$ ; $0{,}3$ ; $-0{,}3$ ; $0{,}1$.
+**Conclusion.** La droite des moindres carrés est $E = 1{,}6x + 1{,}5$, avec $a$ en kWh par heure et $b$ en kWh ; ses résidus valent $-0{,}1$ ; $0{,}3$ ; $-0{,}3$ ; $0{,}1$.
 
 :::
 
@@ -380,23 +521,31 @@ On a relevé les points $(1 ; 2)$, $(2 ; 4{,}1)$, $(3 ; 5{,}9)$, $(4 ; 8{,}2)$.
 
 ::: demonstration
 
-**Données.** Les points $(1 ; 2)$, $(2 ; 4{,}1)$, $(3 ; 5{,}9)$, $(4 ; 8{,}2)$.
+**Données.** Les points $(1 \,;\, 2)$, $(2 \,;\, 4{,}1)$, $(3 \,;\, 5{,}9)$, $(4 \,;\, 8{,}2)$.
 
 **On cherche.** La droite d'ajustement $y = ax + b$ par la méthode des moindres carrés.
 
-**Raisonnement.** Démonstration directe : le point moyen et les sommes des écarts donnent $a$, puis $b$.
+**Raisonnement.** Démonstration directe : on rappelle les deux formules, puis le point moyen et les sommes des écarts donnent $a$ et $b$.
 
-**Étape 1.** Le point moyen a pour coordonnées $\bar{x} = 2{,}5$ et :
+**Étape 1, les formules.**
+
+$$a = \frac{\sum (x_i - \bar{x})(y_i - \bar{y})}{\sum (x_i - \bar{x})^2}$$
+
+La droite passe par le point moyen :
+
+$$b = \bar{y} - a\,\bar{x}$$
+
+**Étape 2, application au point moyen.** On a $\bar{x} = 2{,}5$ et :
 
 $$\bar{y} = \frac{2 + 4{,}1 + 5{,}9 + 8{,}2}{4} = 5{,}05$$
 
-**Étape 2.** $\sum (x_i - \bar{x})(y_i - \bar{y}) = 4{,}575 + 0{,}475 + 0{,}425 + 4{,}725 = 10{,}2$ et $\sum (x_i - \bar{x})^2 = 5$, donc :
+**Étape 3, application à la pente.** La somme des produits des écarts vaut $4{,}575 + 0{,}475 + 0{,}425 + 4{,}725 = 10{,}2$, et celle des carrés des écarts de $x$ vaut 5 :
 
 $$a = \frac{10{,}2}{5} = 2{,}04$$
 
-**Étape 3.** La droite passe par le point moyen :
+**Étape 4, application à l'ordonnée à l'origine.**
 
-$$b = \bar{y} - a\bar{x} = 5{,}05 - 5{,}1 = -0{,}05$$
+$$b = 5{,}05 - 2{,}04 \times 2{,}5 = -0{,}05$$
 
 **Conclusion.** La droite des moindres carrés a pour équation $y = 2{,}04x - 0{,}05$.
 
@@ -453,19 +602,27 @@ On reprend le capteur de l'exemple travaillé, dont la droite est $U = 0{,}01521
 
 ::: demonstration
 
-**Données.** Les mesures $(0 ; 0)$, $(100 ; 1{,}52)$, $(200 ; 3{,}05)$, $(300 ; 4{,}56)$ ($F$ en N, $U$ en V) et la droite $U = 0{,}01521\,F + 0{,}001$.
+**Données.** Les mesures $(0 \,;\, 0)$, $(100 \,;\, 1{,}52)$, $(200 \,;\, 3{,}05)$, $(300 \,;\, 4{,}56)$ ($F$ en N, $U$ en V) et la droite $U = aF + b$ avec $a = 0{,}01521$ V/N et $b = 0{,}001$ V.
 
 **On cherche.** Les résidus, leur somme et le coefficient de détermination $r^2$.
 
-**Raisonnement.** Démonstration directe : on calcule chaque résidu, puis la somme de leurs carrés donne $r^2$.
+**Raisonnement.** Démonstration directe : on écrit un résidu et sa somme avec des lettres, puis on remplace.
 
-**Étape 1.** Le résidu est $e_i = U_i - (0{,}01521\,F_i + 0{,}001)$, soit $-0{,}001$ ; $-0{,}002$ ; $+0{,}007$ ; $-0{,}004$ V. Leur somme est nulle, car la droite passe par le point moyen.
+**Étape 1, la somme des résidus.** Le résidu est $e_i = U_i - (a\,F_i + b)$. On additionne les $n$ points et on fait apparaître les moyennes :
 
-**Étape 2.** La somme des carrés des résidus vaut :
+$$\sum e_i = n\,(\bar{U} - a\,\bar{F} - b) = 0$$
 
-$$\sum e_i^2 = (1 + 4 + 49 + 16) \times 10^{-6} = 7 \times 10^{-5} \text{ V}^2$$
+Elle est nulle, car la droite passe par le point moyen.
 
-**Étape 3.** Avec $\sum (U_i - \bar{U})^2 \approx 11{,}567$ V² :
+**Étape 2, le coefficient de détermination.**
+
+$$r^2 = 1 - \frac{\sum e_i^2}{\sum (U_i - \bar{U})^2}$$
+
+**Étape 3, application aux résidus.** On trouve $-0{,}001$ ; $-0{,}002$ ; $+0{,}007$ ; $-0{,}004$ V, de somme nulle. La somme de leurs carrés, en V², vaut :
+
+$$(1 + 4 + 49 + 16) \times 10^{-6} = 7 \times 10^{-5}$$
+
+**Étape 4, application à $r^2$.** La dispersion totale vaut environ 11,567 V² :
 
 $$r^2 = 1 - \frac{7 \times 10^{-5}}{11{,}567} \approx 0{,}999994$$
 
@@ -519,23 +676,31 @@ La loi de Hooke impose $F = kx$ : la droite doit passer par l'origine.
 
 **On cherche.** La valeur de $k$ qui rend minimale $S(k) = \sum (F_i - kx_i)^2$.
 
-**Raisonnement.** Démonstration directe : $S$ est une fonction du second degré en $k$ ; on étudie le signe de sa dérivée.
+**Raisonnement.** Démonstration directe : $S$ est une fonction du second degré en $k$ ; on étudie le signe de sa dérivée, puis on remplace.
 
-**Étape 1, la dérivée.** On dérive chaque carré par rapport à $k$ :
+**Étape 1, la dérivée et son signe.**
 
-$$S'(k) = \sum 2(F_i - kx_i)(-x_i) = -2\sum x_i F_i + 2k\sum x_i^2$$
+:::: calcul La dérivée de S et son signe
+- [3] Chaque terme est un carré $u^2$ avec $u = F_i - kx_i$, de dérivée $-x_i$ par rapport à $k$. On applique $(u^2)' = 2uu'$ :
 
-**Étape 2, le signe.** $\sum x_i^2 > 0$, donc $S'(k)$ est négative puis positive, et s'annule pour :
+  $$S'(k) = \sum 2(F_i - kx_i)(-x_i)$$
 
-$$k = \frac{\sum x_i F_i}{\sum x_i^2}$$
+- [4] On développe et on sépare les deux sommes :
 
-$S$ y atteint son minimum.
+  $$S'(k) = -2\sum x_i F_i + 2k\sum x_i^2$$
 
-**Étape 3, les sommes.**
+- [4] C'est une fonction affine de $k$, de coefficient directeur $2\sum x_i^2 > 0$ : elle est négative, puis positive.
+- [1] Elle s'annule en un seul point, où $S$ atteint son minimum :
+
+  $$k = \frac{\sum x_i F_i}{\sum x_i^2}$$
+
+::::
+
+**Étape 2, application aux sommes.**
 
 $$\sum x_i F_i = 82 + 316 + 732 + 1\,264 = 2\,394 \qquad \sum x_i^2 = 4 + 16 + 36 + 64 = 120$$
 
-**Étape 4, la raideur.**
+**Étape 3, application à la raideur.**
 
 $$k = \frac{2\,394}{120} = 19{,}95 \text{ N/mm}$$
 
@@ -600,21 +765,38 @@ On cherche une loi de Taylor $T = C\,V^{-n}$.
 
 **Raisonnement.** Démonstration directe : le logarithme transforme la puissance en relation affine ; on applique les formules de la droite des moindres carrés, puis on revient au modèle par l'exponentielle.
 
-**Étape 1, la linéarisation.** $\ln$ transforme un produit en somme et une puissance en produit :
+**Étape 1, les formules littérales.**
 
-$$\ln T = \ln C + \ln V^{-n} = \ln C - n\ln V$$
+:::: calcul Linéariser, puis isoler la vitesse
+- [3] $\ln$ transforme un produit en somme et une puissance en produit :
 
-**Étape 2, les points transformés.** $X_i = \ln V_i \approx 4{,}605$ ; $5{,}011$ ; $5{,}298$ ; $5{,}704$ et $Y_i = \ln T_i \approx 4{,}585$ ; $3{,}401$ ; $2{,}565$ ; $1{,}281$.
+  $$\ln T = \ln C + \ln V^{-n} = \ln C - n\ln V$$
 
-**Étape 3, la droite.** Les formules du cours, appliquées aux $(X_i \,;\, Y_i)$, donnent $\alpha \approx -3{,}001$ et $\beta = \bar{Y} - \alpha\bar{X} \approx 18{,}427$. On identifie $n = -\alpha \approx 3{,}00$ et $\ln C = \beta$, d'où $C = e^{18{,}427} \approx 1{,}006 \times 10^8$.
+- [4] On pose $X = \ln V$ et $Y = \ln T$. La droite $Y = \alpha X + \beta$ a pour coefficients $\alpha = -n$ et $\beta = \ln C$, donc :
 
-**Étape 4, la prévision à 250 m/min.**
+  $$n = -\alpha \qquad C = e^{\beta}$$
+
+- [4] Pour trouver $V$ quand $T$ est imposée, on multiplie $T = C\,V^{-n}$ par $V^n$, puis on divise par $T$ :
+
+  $$V^n = \frac{C}{T}$$
+
+- [1] On élève à la puissance $\frac{1}{n}$ :
+
+  $$V = \left(\frac{C}{T}\right)^{1/n}$$
+
+::::
+
+**Étape 2, les points transformés.** $X_i \approx 4{,}605$ ; $5{,}011$ ; $5{,}298$ ; $5{,}704$ et $Y_i \approx 4{,}585$ ; $3{,}401$ ; $2{,}565$ ; $1{,}281$.
+
+**Étape 3, application à la droite.** Les formules du cours, appliquées aux $(X_i \,;\, Y_i)$, donnent $\alpha \approx -3{,}001$ et $\beta = \bar{Y} - \alpha\bar{X} \approx 18{,}427$. Donc $n \approx 3{,}00$ et $C = e^{18{,}427} \approx 1{,}006 \times 10^8$.
+
+**Étape 4, application à la prévision.** À 250 m/min :
 
 $$T(250) = C \times 250^{-3{,}001} \approx 6{,}4 \text{ min}$$
 
-**Étape 5, la vitesse pour 15 min.** On isole $V$ dans $15 = C\,V^{-n}$ :
+**Étape 5, application à la vitesse.** Pour une durée de vie de 15 min :
 
-$$V = \left(\frac{C}{15}\right)^{1/n} \approx 188 \text{ m/min}$$
+$$V = \left(\frac{1{,}006 \times 10^8}{15}\right)^{1/3{,}001} \approx 188 \text{ m/min}$$
 
 **Conclusion.** La loi ajustée est $T \approx 1{,}006 \times 10^8\,V^{-3}$ ; elle prévoit 6,4 min à 250 m/min, et une durée de 15 min à environ 188 m/min.
 
@@ -710,35 +892,47 @@ Le cahier des charges impose une **erreur de linéarité** (le plus grand résid
 
 ::: demonstration
 
-**Données.** $F$ (N) : 0 ; 250 ; 500 ; 750 et $U$ (V) : 0,02 ; 2,03 ; 4,01 ; 6,04 ; erreur de linéarité admise : 0,5 % de 750 N.
+**Données.** $F$ (N) : 0 ; 250 ; 500 ; 750 et $U$ (V) : 0,02 ; 2,03 ; 4,01 ; 6,04 ; étendue de mesure $E = 750$ N ; erreur de linéarité admise : 0,5 % de $E$.
 
 **On cherche.** La droite $U = aF + b$, la force lue pour 3,10 V, le décalage à vide et l'erreur de linéarité.
 
-**Raisonnement.** Démonstration directe : la droite des moindres carrés, puis sa lecture inverse et son plus grand résidu.
+**Raisonnement.** Démonstration directe : on écrit les quatre résultats avec des lettres, puis on remplace.
 
-**Étape 1.** $\bar{F} = 375$ N, $\bar{U} = 3{,}025$ V, $\sum (F_i - \bar{F})(U_i - \bar{U}) = 2505$ et $\sum (F_i - \bar{F})^2 = 312\,500$, donc :
+**Étape 1, la droite.**
+
+$$a = \frac{\sum (F_i - \bar{F})(U_i - \bar{U})}{\sum (F_i - \bar{F})^2}$$
+
+Elle passe par le point moyen :
+
+$$b = \bar{U} - a\,\bar{F}$$
+
+**Étape 2, la lecture inverse.** On retire $b$ aux deux membres de $U = aF + b$, puis on divise par $a$, qui n'est pas nul :
+
+$$F = \frac{U - b}{a}$$
+
+**Étape 3, les écarts en newtons.** Une tension se convertit en force en la divisant par $a$. Le décalage à vide vaut donc $\frac{b}{a}$. Avec $e_{\max}$ le plus grand résidu en valeur absolue, l'erreur de linéarité relative vaut :
+
+$$\lambda = \frac{e_{\max}}{a\,E}$$
+
+**Étape 4, application à la droite.** On a $\bar{F} = 375$ N et $\bar{U} = 3{,}025$ V ; la somme des produits vaut 2505 et celle des carrés $312\,500$ :
 
 $$a = \frac{2505}{312\,500} = 0{,}008016 \text{ V/N}$$
 
-La droite passe par le point moyen, donc $b = \bar{U} - a\,\bar{F}$ :
+puis :
 
 $$b = 3{,}025 - 0{,}008016 \times 375 = 0{,}019 \text{ V}$$
 
-**Étape 2.** Pour $U = 3{,}10$ V :
+**Étape 5, application à la lecture.** Pour 3,10 V :
 
-$$F = \frac{U - b}{a} = \frac{3{,}081}{0{,}008016} \approx 384{,}4 \text{ N}$$
+$$F = \frac{3{,}10 - 0{,}019}{0{,}008016} \approx 384{,}4 \text{ N}$$
 
-**Étape 3.** À vide, le décalage vaut :
+Le décalage à vide vaut :
 
-$$\frac{b}{a} = \frac{0{,}019}{0{,}008016} \approx 2{,}4 \text{ N}$$
+$$\frac{0{,}019}{0{,}008016} \approx 2{,}4 \text{ N}$$
 
-**Étape 4.** Le plus grand résidu, en valeur absolue, vaut 0,017 V (à 500 N), soit :
+**Étape 6, application à la linéarité.** Le plus grand résidu vaut 0,017 V, à 500 N :
 
-$$\frac{0{,}017}{0{,}008016} \approx 2{,}12 \text{ N}$$
-
-On divise par l'étendue de mesure, 750 N, pour obtenir l'erreur de linéarité relative :
-
-$$\frac{2{,}12}{750} \approx 0{,}0028$$
+$$\lambda = \frac{0{,}017}{0{,}008016 \times 750} \approx 0{,}0028$$
 
 c'est-à-dire ≈ 0,28 % de la pleine échelle, inférieur à 0,5 %.
 
@@ -804,35 +998,65 @@ La procédure qualité impose de réétalonner le capteur avant que le décalage
 
 ::: demonstration
 
-**Données.** Six couples $(t_i \,;\, y_i)$ ; limite 4,5 mV ; niveau 97,5 %.
+**Données.** $n = 6$ couples $(t_i \,;\, y_i)$ ; limite $L = 4{,}5$ mV ; niveau 97,5 %, qui correspond à $z = 1{,}96$ ; mois étudié $t = 6$.
 
 **On cherche.** La droite de dérive, l'écart type des résidus, le risque au mois 6 et le dernier mois sûr.
 
-**Raisonnement.** Démonstration directe : moindres carrés, puis estimation de la dispersion, puis calcul d'une probabilité normale et résolution d'une inéquation.
+**Raisonnement.** Démonstration directe : moindres carrés, estimation de la dispersion, probabilité normale et résolution d'une inéquation, avec des lettres ; puis on remplace.
 
-**Étape 1, les sommes.** Les écarts de $t$ valent $-2{,}5$ à $2{,}5$, de carrés de somme 17,5. Les écarts de $y$ valent $-1{,}65$ ; $-1{,}15$ ; $-0{,}45$ ; $0{,}45$ ; $1{,}05$ ; $1{,}75$, et la somme des produits des écarts vaut :
+**Étape 1, la droite.** Les formules du cours donnent :
+
+$$a = \frac{\sum (t_i - \bar{t})(y_i - \bar{y})}{\sum (t_i - \bar{t})^2} \qquad b = \bar{y} - a\,\bar{t}$$
+
+**Étape 2, l'écart type.** On note $e_i$ les résidus. Le modèle a 2 coefficients :
+
+$$s = \sqrt{\frac{\sum e_i^2}{n - 2}}$$
+
+**Étape 3, le risque au mois $t$.** Le décalage $Y$ suit la loi normale de moyenne $a\,t + b$ et d'écart type $s$. On centre et on réduit :
+
+$$P(Y > L) = P\left(Z > \frac{L - a\,t - b}{s}\right)$$
+
+**Étape 4, le dernier mois sûr.**
+
+:::: calcul Isoler t dans la condition de sécurité
+- [3] On veut $P(Y \leq L) \geq P(Z \leq z)$, donc la limite doit être au moins $z$ écarts types au-dessus de la moyenne :
+
+  $$\frac{L - a\,t - b}{s} \geq z$$
+
+- [4] On multiplie par $s$, qui est positif :
+
+  $$L - a\,t - b \geq z\,s$$
+
+- [4] On ajoute $a\,t$ aux deux membres et on leur retire $z\,s$, puis on divise par $a$, qui est positif.
+- [1] La limite de temps :
+
+  $$t \leq \frac{L - b - z\,s}{a}$$
+
+::::
+
+**Étape 5, application à la droite.** On a $\bar{t} = 2{,}5$ et $\bar{y} = 1{,}95$. La somme des carrés des écarts de $t$ vaut 17,5, et celle des produits :
 
 $$4{,}125 + 1{,}725 + 0{,}225 + 0{,}225 + 1{,}575 + 4{,}375 = 12{,}25$$
 
-**Étape 2, les coefficients.**
+Donc :
 
 $$a = \frac{12{,}25}{17{,}5} = 0{,}7 \qquad b = 1{,}95 - 0{,}7 \times 2{,}5 = 0{,}2$$
 
-**Étape 3, l'écart type.** Les résidus valent $0{,}1$ ; $-0{,}1$ ; $-0{,}1$ ; $0{,}1$ ; 0 ; 0. Avec 6 points et 2 coefficients :
+**Étape 6, application à l'écart type.** Les résidus valent $0{,}1$ ; $-0{,}1$ ; $-0{,}1$ ; $0{,}1$ ; 0 ; 0 :
 
 $$s = \sqrt{\frac{4 \times 0{,}01}{6 - 2}} = 0{,}1 \text{ mV}$$
 
-**Étape 4, le risque au mois 6.** On centre et on réduit :
+**Étape 7, application au mois 6.** La moyenne vaut $0{,}7 \times 6 + 0{,}2 = 4{,}4$ mV :
 
 $$P(Y > 4{,}5) = P\left(Z > \frac{4{,}5 - 4{,}4}{0{,}1}\right) = P(Z > 1) \approx 0{,}159$$
 
-**Étape 5, le dernier mois sûr.** On veut $P(Y \leq 4{,}5) \geq 0{,}975$, soit $\frac{4{,}5 - (0{,}7t + 0{,}2)}{0{,}1} \geq 1{,}96$ :
+**Étape 8, application au dernier mois sûr.**
 
-$$0{,}7t \leq 4{,}5 - 0{,}2 - 0{,}196 = 4{,}104$$
+$$t \leq \frac{4{,}5 - 0{,}2 - 0{,}196}{0{,}7} \approx 5{,}86$$
 
-d'où $t \leq 5{,}86$ mois.
+Sans la dispersion, la droite seule atteint la limite plus tard :
 
-**Étape 6, sans la dispersion.** La droite seule atteint 4,5 mV pour $0{,}7t = 4{,}3$, soit $t \approx 6{,}14$ mois.
+$$\frac{4{,}5 - 0{,}2}{0{,}7} \approx 6{,}14$$
 
 **Conclusion.** La dérive vaut 0,7 mV par mois, avec $s = 0{,}1$ mV. Au mois 6, le risque de dépasser la limite est d'environ 16 % ; il faut réétalonner au plus tard au mois 5.
 

@@ -3281,6 +3281,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "c08b4121b8ab",
         "invariants": "f183fbae97cc"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : aucun dessin ajouté ni modifié ; dessins non relus un par un.",
+        "fingerprint": "13a701de4005",
+        "invariants": "537fef525f54",
+        "drawings": "3426c65138e0"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : preuves sous les formules, démonstrations d'exercices réécrites en symboles puis en chiffres, 5 pièges ; résultats numériques nouveaux recalculés par un script.",
+        "fingerprint": "13a701de4005",
+        "invariants": "537fef525f54"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : tous les blocs exécutés sans erreur sous Python, pas sous Pyodide.",
+        "fingerprint": "13a701de4005",
+        "invariants": "537fef525f54"
       }
     ],
     "mathematiques/fil-5-algorithmique/dichotomie.md": [
@@ -3799,6 +3827,62 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "fc9770a617d8",
         "invariants": "11440a2a2c8a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : aucun dessin ajouté ni modifié ; dessins non relus un par un.",
+        "fingerprint": "e6c49d93e7a2",
+        "invariants": "f5b86e94d6dc",
+        "drawings": "b37362cf0574"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : preuves sous les formules, démonstrations d'exercices réécrites en symboles puis en chiffres, 5 pièges ; résultats numériques nouveaux recalculés par un script.",
+        "fingerprint": "e6c49d93e7a2",
+        "invariants": "f5b86e94d6dc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : tous les blocs exécutés sans erreur sous Python, pas sous Pyodide.",
+        "fingerprint": "e6c49d93e7a2",
+        "invariants": "f5b86e94d6dc"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée à la mise en page de quelques calculs (fractions sorties des phrases) ; nombres inchangés, dessins et code non modifiés.",
+        "fingerprint": "5f1dfb9f4f76",
+        "invariants": "9ceaa742ed9f",
+        "drawings": "f882e8ae7900"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée à la mise en page de quelques calculs (fractions sorties des phrases) ; nombres inchangés, dessins et code non modifiés.",
+        "fingerprint": "5f1dfb9f4f76",
+        "invariants": "9ceaa742ed9f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée à la mise en page de quelques calculs (fractions sorties des phrases) ; nombres inchangés, dessins et code non modifiés.",
+        "fingerprint": "5f1dfb9f4f76",
+        "invariants": "9ceaa742ed9f"
       }
     ],
     "mathematiques/fil-5-algorithmique/equations-calcul-litteral.md": [
@@ -4235,6 +4319,62 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 : code non modifié, donc non relu ; les constats de la série précédente restent valables.",
         "fingerprint": "798dc371f8c5",
         "invariants": "5906e268a9c8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : aucun dessin ajouté ni modifié ; dessins non relus un par un.",
+        "fingerprint": "5745a8ecf23f",
+        "invariants": "c22421f2c505",
+        "drawings": "90dc91e32c8f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : preuves sous les formules, démonstrations d'exercices réécrites en symboles puis en chiffres, 5 pièges ; résultats numériques nouveaux recalculés par un script.",
+        "fingerprint": "5745a8ecf23f",
+        "invariants": "c22421f2c505"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : tous les blocs exécutés sans erreur sous Python, pas sous Pyodide.",
+        "fingerprint": "5745a8ecf23f",
+        "invariants": "c22421f2c505"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée à la mise en page de quelques calculs (fractions sorties des phrases) ; nombres inchangés, dessins et code non modifiés.",
+        "fingerprint": "1d6ce0594241",
+        "invariants": "774378f1e9c6",
+        "drawings": "8837ec3977f2"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée à la mise en page de quelques calculs (fractions sorties des phrases) ; nombres inchangés, dessins et code non modifiés.",
+        "fingerprint": "1d6ce0594241",
+        "invariants": "774378f1e9c6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée à la mise en page de quelques calculs (fractions sorties des phrases) ; nombres inchangés, dessins et code non modifiés.",
+        "fingerprint": "1d6ce0594241",
+        "invariants": "774378f1e9c6"
       }
     ],
     "mathematiques/fil-5-algorithmique/moindres-carres.md": [
@@ -5014,6 +5154,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "4aeec0a0051a",
         "invariants": "66bc119446d5"
+      },
+      {
+        "agent": "schemas",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : aucun dessin ajouté ni modifié ; dessins non relus un par un.",
+        "fingerprint": "14837fd77fc2",
+        "invariants": "e32fb4fd9584",
+        "drawings": "0cf99293d064"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 20,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : preuves sous les formules, démonstrations d'exercices réécrites en symboles puis en chiffres, 5 pièges ; résultats numériques nouveaux recalculés par un script.",
+        "fingerprint": "14837fd77fc2",
+        "invariants": "e32fb4fd9584"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 23,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : tous les blocs exécutés sans erreur sous Python, pas sous Pyodide.",
+        "fingerprint": "14837fd77fc2",
+        "invariants": "e32fb4fd9584"
       }
     ],
     "mathematiques/fil-4-statistiques/estimation-tests-hypothese.md": [
@@ -64693,6 +64861,62 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "ebe65f311828",
         "invariants": "3183710718f4"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : aucun dessin ajouté ni modifié ; dessins non relus un par un.",
+        "fingerprint": "2dbc7f08549d",
+        "invariants": "9a97b9fd19e4",
+        "drawings": "e661d929024e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : preuves sous les formules, démonstrations d'exercices réécrites en symboles puis en chiffres, 5 pièges ; résultats numériques nouveaux recalculés par un script.",
+        "fingerprint": "2dbc7f08549d",
+        "invariants": "9a97b9fd19e4"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée à la reprise du 18 décembre 2026 : tous les blocs exécutés sans erreur sous Python, pas sous Pyodide.",
+        "fingerprint": "2dbc7f08549d",
+        "invariants": "9a97b9fd19e4"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée à la mise en page de quelques calculs (fractions sorties des phrases) ; nombres inchangés, dessins et code non modifiés.",
+        "fingerprint": "fdb555cc7a80",
+        "invariants": "b96edb85dc82",
+        "drawings": "8c21331f468a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée à la mise en page de quelques calculs (fractions sorties des phrases) ; nombres inchangés, dessins et code non modifiés.",
+        "fingerprint": "fdb555cc7a80",
+        "invariants": "b96edb85dc82"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée à la mise en page de quelques calculs (fractions sorties des phrases) ; nombres inchangés, dessins et code non modifiés.",
+        "fingerprint": "fdb555cc7a80",
+        "invariants": "b96edb85dc82"
       }
     ],
     "mathematiques/fil-1-linearite/polynomes-formes-quadratiques-elements-finis.md": [

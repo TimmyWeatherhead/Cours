@@ -144,6 +144,49 @@ alors l'équation $f(x) = 0$ a **au moins une** solution dans $[a ; b]$. Si de p
 
 ![1. Une courbe continue avec f(a) < 0 et f(b) > 0 coupe l'axe entre a et b. 2. Une fonction avec un saut passe de −2 à +1 sans couper l'axe : pas de solution](img/dicho-tvi.svg)
 
+::: demonstration Le théorème des valeurs intermédiaires, par dichotomie
+
+**Données.** Une fonction $f$ continue sur $[a \,;\, b]$, avec $f(a) < 0$ et $f(b) > 0$. Si les signes sont dans l'autre sens, on raisonne sur $-f$.
+
+**On cherche.** Un nombre $c$ de $[a \,;\, b]$ tel que $f(c) = 0$, puis son unicité quand $f$ est strictement monotone.
+
+**Raisonnement.** Démonstration directe : on construit des intervalles de plus en plus petits qui gardent le changement de signe, puis on montre que leurs bornes se rejoignent en une solution.
+
+**Outil (BAC+1).** Deux suites sont **adjacentes** si l'une est croissante, l'autre décroissante, et si leur écart tend vers 0. On admet que deux suites adjacentes ont la même limite.
+
+**Étape 1, construire les intervalles.** On pose $a_0 = a$ et $b_0 = b$. À chaque tour, on prend le milieu de l'intervalle $[a_n \,;\, b_n]$ :
+
+$$m_n = \frac{a_n + b_n}{2}$$
+
+Si $f(m_n) \geq 0$, on garde la moitié gauche $[a_n \,;\, m_n]$. Sinon, on garde la moitié droite $[m_n \,;\, b_n]$. Dans les deux cas, on a toujours $f(a_n) \leq 0$ et $f(b_n) \geq 0$.
+
+**Étape 2, les bornes se rejoignent.** La suite $(a_n)$ ne recule jamais : elle est croissante. La suite $(b_n)$ est décroissante. L'écart $b_n - a_n$ est divisé par 2 à chaque tour, donc il tend vers 0. Les deux suites sont adjacentes : elles ont une même limite $c$, située dans $[a \,;\, b]$.
+
+**Étape 3, la limite est une solution.**
+
+:::: calcul La valeur de f en c
+- [3] La fonction $f$ est continue et $(a_n)$ tend vers $c$, donc $f(a_n)$ tend vers $f(c)$. Tous les $f(a_n)$ sont négatifs ou nuls, donc leur limite l'est aussi :
+
+  $$f(c) \leq 0$$
+
+- [4] De même, $(b_n)$ tend vers $c$, donc $f(b_n)$ tend vers $f(c)$. Tous les $f(b_n)$ sont positifs ou nuls :
+
+  $$f(c) \geq 0$$
+
+- [1] Un nombre à la fois négatif ou nul et positif ou nul est nul :
+
+  $$f(c) = 0$$
+
+::::
+
+**Étape 4, l'unicité.** Si $f$ est strictement monotone, deux nombres différents ont deux images différentes. Deux solutions différentes ne peuvent donc pas avoir toutes les deux l'image 0.
+
+**Conclusion.** L'équation $f(x) = 0$ a au moins une solution dans $[a \,;\, b]$, et une seule si $f$ est strictement monotone. La démonstration est l'algorithme du cours lui-même : c'est pour cela qu'il marche toujours.
+
+**Source.** [Daniel Perrin, *Deux démonstrations par dichotomie*, université Paris-Saclay, partie 2, « Le théorème des valeurs intermédiaires »](https://imo.universite-paris-saclay.fr/~daniel.perrin/CAPES/analyse/fonctions/Dichotomies.pdf)
+
+:::
+
 ## La largeur de l'intervalle après n tours
 
 Au départ, l'intervalle a la largeur $b - a$. Chaque tour la divise par 2. Après $n$ tours :
@@ -165,6 +208,52 @@ où $\log_2$ est le logarithme de base 2 ($\log_2 x = \frac{\ln x}{\ln 2}$).
   $$\frac{1}{2^5} = \frac{1}{32} \approx 0{,}031$$
 
 - **Interprétation.** Comme $2^{10} = 1024$, dix tours divisent la largeur par environ 1000.
+
+::: demonstration La largeur après n tours et le nombre de tours
+
+**Données.** Un intervalle de départ $[a \,;\, b]$, coupé en deux à chaque tour, et une précision $\varepsilon > 0$. On note $\ell_n$ la largeur après $n$ tours.
+
+**On cherche.** L'expression de $\ell_n$, puis les entiers $n$ tels que $\ell_n \leq \varepsilon$.
+
+**Raisonnement.** Démonstration par récurrence pour la largeur, puis résolution d'une inéquation avec le logarithme.
+
+**Étape 1, initialisation.** Avant le premier tour, la largeur est celle de l'intervalle de départ. Comme $2^0 = 1$ :
+
+$$\ell_0 = b - a = \frac{b - a}{2^0}$$
+
+**Étape 2, hérédité.** On suppose la formule vraie après $n$ tours. Le tour suivant divise la largeur par 2 :
+
+$$\ell_{n+1} = \frac{\ell_n}{2} = \frac{b - a}{2^n \times 2} = \frac{b - a}{2^{n+1}}$$
+
+La formule est donc vraie après $n + 1$ tours. Par récurrence, elle est vraie pour tout entier $n$.
+
+**Étape 3, la précision.**
+
+:::: calcul De la largeur au nombre de tours
+- [3] On veut une largeur au plus égale à $\varepsilon$ :
+
+  $$\frac{b - a}{2^n} \leq \varepsilon$$
+
+- [4] On multiplie les deux membres par $2^n$, qui est positif, puis on les divise par $\varepsilon$, positif aussi :
+
+  $$2^n \geq \frac{b - a}{\varepsilon}$$
+
+- [3] La fonction $\ln$ est strictement croissante, donc elle garde l'ordre, et $\ln(2^n) = n \ln 2$ :
+
+  $$n \ln 2 \geq \ln\left(\frac{b - a}{\varepsilon}\right)$$
+
+- [4] On divise par $\ln 2$, qui est positif car $2 > 1$. Par définition, $\log_2 x = \frac{\ln x}{\ln 2}$.
+- [1] Le nombre de tours :
+
+  $$n \geq \log_2\left(\frac{b - a}{\varepsilon}\right)$$
+
+::::
+
+**Conclusion.** Après $n$ tours, la largeur vaut $\frac{b - a}{2^n}$. On prend le premier entier $n$ au moins égal à $\log_2\left(\frac{b - a}{\varepsilon}\right)$. Les grandeurs $b - a$ et $\varepsilon$ sont dans la même unité : leur quotient n'a pas d'unité, comme un nombre de tours.
+
+**Source.** [Daniel Perrin, *Deux démonstrations par dichotomie*, université Paris-Saclay, partie 1, pour la largeur](https://imo.universite-paris-saclay.fr/~daniel.perrin/CAPES/analyse/fonctions/Dichotomies.pdf)
+
+:::
 
 | Tours $n$ | Largeur restante (départ : 1) |
 |---|---|
@@ -267,6 +356,10 @@ print(f"{tours} tours : {a:.3f} ≤ x ≤ {b:.3f}".replace(".", ","))
 
 > **Piège n°3** : tester `f(m) == 0`. En machine, les calculs sont arrondis : $f(m)$ ne vaut presque jamais 0 exactement, et la boucle ne s'arrêterait pas. On teste le **signe** du produit `f(a) * f(m)`, et on s'arrête sur la **largeur** de l'intervalle : `while b - a > 0.01`.
 
+> **Piège n°4** : lancer sans vérifier le changement de signe. Si $f(a)$ et $f(b)$ ont le même signe, l'algorithme tourne quand même et rend un intervalle sans solution. Pour $f(x) = x^2 - 2$ sur $[2 \,;\, 3]$, il se resserre vers 3, où $f$ vaut 7. On teste d'abord `f(a) * f(b) < 0`.
+
+> **Piège n°5** : confondre la précision sur $x$ et la précision sur $f(x)$. Un intervalle de largeur 0,001 dit que $x$ est connu à 0,001 près, pas que $f(x)$ vaut 0 à 0,001 près. Si la courbe est très raide, $f(x)$ peut encore être grand. On choisit $\varepsilon$ d'après la cote ou la durée à régler.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -292,19 +385,37 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ::: demonstration
 
-**Données.** $f(x) = x^2 - 2$, continue sur $[1 ; 2]$.
+**Données.** $f(x) = x^2 - c$ avec $c = 2$, continue et strictement croissante sur $[1 \,;\, 2]$.
 
 **On cherche.** Un encadrement de la solution de $f(x) = 0$ après trois tours.
 
 **Raisonnement.** Démonstration directe : à chaque tour, on garde la moitié aux bornes de laquelle $f$ change de signe ; le théorème des valeurs intermédiaires garantit que la solution y reste.
 
-**Étape 1.** $f(1) = -1$ et $f(2) = 2$ sont de signes contraires, et $f$ est continue : une solution existe dans $[1 ; 2]$.
+**Étape 1, la solution existe.** $f(1) = -1$ et $f(2) = 2$ sont de signes contraires, et $f$ est continue : une solution existe dans $[1 \,;\, 2]$. Elle est positive et son carré vaut $c$ : c'est $\sqrt{c} = \sqrt{2}$.
 
-**Étape 2.** $f(1{,}5) = 2{,}25 - 2 = 0{,}25 > 0$ : le changement de signe est entre 1 et 1,5.
+**Étape 2, la règle du tour.** On calcule le milieu, puis le signe de $f$ en ce milieu :
 
-**Étape 3.** $f(1{,}25) = 1{,}5625 - 2 = -0{,}4375 < 0$ : il est entre 1,25 et 1,5.
+$$m = \frac{a + b}{2}$$
 
-**Étape 4.** $f(1{,}375) = 1{,}890625 - 2 = -0{,}109375 < 0$ : il est entre 1,375 et 1,5.
+Comme $f$ est croissante, $f(m) > 0$ place la solution à gauche de $m$, et $f(m) < 0$ la place à droite.
+
+**Étape 3, les trois tours.**
+
+:::: calcul Les signes de f aux trois milieux
+- [3] Tour 1, sur $[1 \,;\, 2]$ : la solution est à gauche de 1,5.
+
+  $$f(1{,}5) = 2{,}25 - 2 = 0{,}25 > 0$$
+
+- [4] Tour 2, sur $[1 \,;\, 1{,}5]$ : la solution est à droite de 1,25.
+
+  $$f(1{,}25) = 1{,}5625 - 2 = -0{,}4375 < 0$$
+
+- [4] Tour 3, sur $[1{,}25 \,;\, 1{,}5]$ : la solution est à droite de 1,375.
+
+  $$f(1{,}375) = 1{,}890625 - 2 = -0{,}109375 < 0$$
+
+- [1] Il reste l'intervalle $[1{,}375 \,;\, 1{,}5]$.
+::::
 
 **Conclusion.** Après trois tours, $1{,}375 \leq \sqrt{2} \leq 1{,}5$, intervalle de largeur 0,125.
 
@@ -367,29 +478,39 @@ On part d'un intervalle de largeur 1.
 
 ::: demonstration
 
-**Données.** Un intervalle de départ de largeur 1 ; après $n$ tours, la largeur vaut $\frac{1}{2^n}$.
+**Données.** Un intervalle de départ de largeur 1 ; après $n$ tours, la largeur vaut $\frac{1}{2^n}$ ; deux précisions, $\varepsilon = 0{,}001$ puis $\varepsilon = 10^{-6}$.
 
-**On cherche.** Le plus petit entier $n$ tel que $\frac{1}{2^n} \leq 0{,}001$, puis tel que $\frac{1}{2^n} \leq 10^{-6}$.
+**On cherche.** Le plus petit entier $n$ tel que $\frac{1}{2^n} \leq \varepsilon$, pour chaque précision.
 
-**Raisonnement.** Démonstration directe : la stricte croissance de $\ln$ transforme chaque inégalité sur $2^n$ en inégalité sur $n$.
+**Raisonnement.** Démonstration directe : la stricte croissance de $\ln$ transforme l'inégalité sur $2^n$ en inégalité sur $n$ ; on remplace $\varepsilon$ à la fin.
 
-**Étape 1.** $\frac{1}{2^n} \leq 0{,}001$ équivaut à $2^n \geq 1000$. La fonction $\ln$ est strictement croissante sur $]0 ; +\infty[$, donc cette inégalité équivaut à $n \ln 2 \geq \ln 1000$, c'est-à-dire, puisque $\ln 2 > 0$ :
+**Étape 1, isoler $n$.**
 
-$$n \geq \frac{\ln 1000}{\ln 2}$$
+:::: calcul Le nombre de tours en fonction de la précision
+- [3] Les deux membres sont positifs : en prenant les inverses, on change le sens de l'inégalité.
 
-La calculatrice donne la valeur approchée du quotient :
+  $$2^n \geq \frac{1}{\varepsilon}$$
 
-$$n \geq 9{,}97 \text{ (valeur arrondie)}$$
+- [4] La fonction $\ln$ est strictement croissante sur $]0 \,;\, +\infty[$, et $\ln(2^n) = n \ln 2$ :
+
+  $$n \ln 2 \geq \ln\left(\frac{1}{\varepsilon}\right)$$
+
+- [4] On divise les deux membres par $\ln 2$, qui est positif :
+
+  $$n \geq \frac{\ln(1/\varepsilon)}{\ln 2}$$
+
+- [1] On prend le premier entier qui convient.
+::::
+
+**Étape 2, application à 0,001.** On a $1/\varepsilon = 1000$ :
+
+$$\frac{\ln 1000}{\ln 2} \approx 9{,}97$$
 
 Le plus petit entier qui convient est $n = 10$.
 
-**Étape 2.** De même, $2^n \geq 10^6$ équivaut à :
+**Étape 3, application à $10^{-6}$.** On a $1/\varepsilon = 10^6$ :
 
-$$n \geq \frac{\ln 10^6}{\ln 2}$$
-
-La calculatrice donne la valeur approchée du quotient :
-
-$$n \geq 19{,}93 \text{ (valeur arrondie)}$$
+$$\frac{\ln 10^6}{\ln 2} \approx 19{,}93$$
 
 Le plus petit entier qui convient est $n = 20$.
 
@@ -442,19 +563,34 @@ On cherche la solution de $x^3 = 20$ dans $[2 ; 3]$.
 
 ::: demonstration
 
-**Données.** On cherche la solution de $x^3 = 20$ dans $[2 ; 3]$, intervalle de largeur 1.
+**Données.** On cherche la solution de $x^3 = 20$ dans $[2 \,;\, 3]$, intervalle de largeur 1.
 
 **On cherche.** Le nombre de tests, au pire, du pas fixe et de la dichotomie pour $\varepsilon = 0{,}01$ et $\varepsilon = 0{,}0001$.
 
-**Raisonnement.** Démonstration directe : on compte les tests au pire pour chaque méthode, puis on compare.
+**Raisonnement.** Démonstration directe : on compte les tests au pire pour chaque méthode avec des lettres, puis on remplace et on compare.
 
-**Étape 1, pas fixe.** On teste $2$, $2 + \varepsilon$, $2 + 2\varepsilon$… : au pire, on parcourt tout l'intervalle, soit $\frac{1}{\varepsilon}$ tests, donc 100 tests pour $\varepsilon = 0{,}01$ et $10\,000$ tests pour $\varepsilon = 0{,}0001$.
+**Étape 1, les deux comptes.**
 
-**Étape 2, dichotomie.** Il faut le plus petit entier $n$ tel que $2^n \geq \frac{1}{\varepsilon}$, soit $n \geq \frac{\ln(1/\varepsilon)}{\ln 2}$. Pour $\varepsilon = 0{,}01$ :
+:::: calcul Nombre de tests au pire pour une précision ε
+- [3] Le pas fixe teste $2 + \varepsilon$, $2 + 2\varepsilon$, et ainsi de suite. Au pire, il parcourt toute la largeur, 1, par pas de $\varepsilon$ :
+
+  $$N_{\text{pas}} = \frac{1}{\varepsilon}$$
+
+- [4] La dichotomie s'arrête quand sa largeur $\frac{1}{2^n}$ est au plus $\varepsilon$, c'est-à-dire quand $2^n \geq \frac{1}{\varepsilon}$.
+- [4] On prend le logarithme, fonction strictement croissante, puis on divise par $\ln 2 > 0$ :
+
+  $$n \geq \frac{\ln(1/\varepsilon)}{\ln 2}$$
+
+- [1] Le nombre de tours est le premier entier qui convient.
+::::
+
+**Étape 2, application à $\varepsilon = 0{,}01$.** Le pas fixe fait 100 tests. Pour la dichotomie :
 
 $$\frac{\ln 100}{\ln 2} \approx 6{,}64$$
 
-donc $n = 7$. Pour $\varepsilon = 0{,}0001$ :
+donc $n = 7$.
+
+**Étape 3, application à $\varepsilon = 0{,}0001$.** Le pas fixe fait $10\,000$ tests. Pour la dichotomie :
 
 $$\frac{\ln 10\,000}{\ln 2} \approx 13{,}29$$
 
@@ -504,31 +640,49 @@ print("pas fixe, tests réels pour 0,01 :", k)
 
 ::: demonstration
 
-**Données.** $T(t) = 20 + 180e^{-0{,}05t}$ ; seuil de 60 °C ; intervalle $[0 ; 60]$ ; précision 0,1 min.
+**Données.** $T(t) = T_a + A\,e^{-kt}$ avec $T_a = 20$ °C, $A = 180$ °C et $k = 0{,}05$ par minute ; seuil $T_s = 60$ °C ; intervalle $[0 \,;\, 60]$, de largeur $\ell = 60$ min ; précision $\varepsilon = 0{,}1$ min.
 
-**On cherche.** L'instant $t$ tel que $T(t) = 60$.
+**On cherche.** L'instant $t$ tel que $T(t) = T_s$.
 
 **Raisonnement.** Démonstration directe : le théorème des valeurs intermédiaires donne l'existence, la stricte monotonie l'unicité ; puis on compte les tours et on résout exactement pour contrôler.
 
-**Étape 1, la monotonie.** $T'(t) = -9e^{-0{,}05t} < 0$ : $T$ est strictement décroissante et continue sur $[0 ; 60]$.
+**Étape 1, la monotonie.** On dérive, avec $A > 0$ et $k > 0$ :
 
-**Étape 2, les bornes.** $T(0) = 200$ et $T(60) = 20 + 180e^{-3} \approx 28{,}96$ : 60 est entre les deux, donc l'équation a une unique solution.
+$$T'(t) = -k\,A\,e^{-kt} < 0$$
 
-**Étape 3, le nombre de tours.** Il faut $\frac{60}{2^n} \leq 0{,}1$, soit $2^n \geq 600$ :
+La fonction $T$ est donc continue et strictement décroissante.
 
-$$n \geq \frac{\ln 600}{\ln 2} \approx 9{,}23$$
+**Étape 2, la résolution exacte.**
 
-donc 10 tours, qui laissent $[30{,}059 ; 30{,}117]$ (valeurs arrondies).
+:::: calcul Isoler t dans T(t) = T_s
+- [3] On retire $T_a$ aux deux membres, puis on les divise par $A$ :
 
-**Étape 4, la résolution exacte.** On isole l'exponentielle :
+  $$e^{-kt} = \frac{T_s - T_a}{A}$$
 
-$$e^{-0{,}05t} = \frac{60 - 20}{180} = \frac{2}{9}$$
+- [4] On prend le logarithme des deux membres, qui sont strictement positifs :
 
-On prend le logarithme, fonction strictement croissante :
+  $$-kt = \ln\left(\frac{T_s - T_a}{A}\right)$$
 
-$$-0{,}05t = \ln\frac{2}{9}$$
+- [4] On divise par $-k$. L'opposé d'un logarithme est le logarithme de l'inverse :
 
-D'où :
+  $$t = \frac{1}{k}\ln\left(\frac{A}{T_s - T_a}\right)$$
+
+- [1] L'instant cherché est connu par une formule exacte.
+::::
+
+**Étape 3, les bornes.** $T(0) = 200$ et $T(60) = 20 + 180e^{-3} \approx 28{,}96$. La valeur 60 est entre les deux, donc l'équation a une unique solution dans $[0 \,;\, 60]$.
+
+**Étape 4, application au nombre de tours.** Il faut $\frac{\ell}{2^n} \leq \varepsilon$, soit $2^n \geq 600$ :
+
+$$\frac{\ln 600}{\ln 2} \approx 9{,}23$$
+
+donc 10 tours, qui laissent $[30{,}059 \,;\, 30{,}117]$ (valeurs arrondies).
+
+**Étape 5, application à la formule exacte.** On calcule d'abord les deux quotients :
+
+$$\frac{180}{60 - 20} = 4{,}5 \qquad \frac{1}{0{,}05} = 20$$
+
+On les place dans la formule :
 
 $$t = 20\ln 4{,}5 \approx 30{,}08 \text{ min}$$
 
@@ -593,31 +747,40 @@ print(f"valeur exacte : 20 ln 4,5 ≈ {fr(exact)} min")
 
 ::: demonstration
 
-**Données.** $f(T) = 0{,}5(T - 293) + 5{,}67 \times 10^{-10}(T^4 - 293^4) - 50$ sur $[293 ; 400]$ ; précision 0,1 K.
+**Données.** $f(T) = h(T - T_a) + \sigma(T^4 - T_a^4) - P$ avec $h = 0{,}5$ W/K, $\sigma = 5{,}67 \times 10^{-10}$ W/K⁴, $T_a = 293$ K et $P = 50$ W ; intervalle $[293 \,;\, 400]$ ; précision 0,1 K.
 
 **On cherche.** La solution de $f(T) = 0$, à 0,1 K près.
 
 **Raisonnement.** Démonstration directe : la dérivée prouve la stricte croissance, le théorème des valeurs intermédiaires donne l'unique solution, la dichotomie l'encadre.
 
-**Étape 1, la dérivée.**
+**Étape 1, la monotonie.**
 
-$$f'(T) = 0{,}5 + 4 \times 5{,}67 \times 10^{-10}\,T^3$$
+:::: calcul La dérivée de f et son signe
+- [3] Les termes constants $-h\,T_a$, $-\sigma\,T_a^4$ et $-P$ ont une dérivée nulle.
+- [4] La dérivée de $h\,T$ est $h$, et celle de $\sigma\,T^4$ est $4\,\sigma\,T^3$ :
 
-Pour $T > 0$, les deux termes sont positifs : $f'(T) > 0$, donc $f$ est strictement croissante.
+  $$f'(T) = h + 4\,\sigma\,T^3$$
 
-**Étape 2, les bornes.** $f(293) = -50$. En $T = 400$, la convection vaut 53,5 W et le rayonnement environ 10,3 W :
+- [4] Les nombres $h$ et $\sigma$ sont positifs, et $T^3 > 0$ pour une température en kelvins.
+- [1] La dérivée est positive, donc $f$ est strictement croissante :
+
+  $$f'(T) > 0$$
+
+::::
+
+**Étape 2, les bornes.** En $T_a$, les deux pertes sont nulles : $f(293) = -50$. En 400 K, la convection vaut 53,5 W et le rayonnement environ 10,3 W :
 
 $$f(400) \approx 53{,}5 + 10{,}3 - 50 = 13{,}8 > 0$$
 
-**Étape 3, l'unique solution.** $f$ est continue, strictement croissante, et change de signe : l'équation a une unique solution dans $[293 ; 400]$.
+**Étape 3, l'unique solution.** $f$ est continue, strictement croissante, et change de signe : l'équation a une unique solution dans $[293 \,;\, 400]$.
 
-**Étape 4, le nombre de tours.** Il faut $\frac{107}{2^n} \leq 0{,}1$, soit $2^n \geq 1\,070$ :
+**Étape 4, le nombre de tours.** L'intervalle mesure 107 K. Il faut $\frac{107}{2^n} \leq 0{,}1$, soit $2^n \geq 1\,070$ :
 
-$$n \geq \frac{\ln 1\,070}{\ln 2} \approx 10{,}06$$
+$$\frac{\ln 1\,070}{\ln 2} \approx 10{,}06$$
 
 donc 11 tours.
 
-**Étape 5, le résultat.** Les 11 tours laissent $[378{,}16 ; 378{,}21]$. On retire 273,15 pour passer en degrés Celsius : $378{,}2 - 273{,}15 \approx 105$ °C.
+**Étape 5, le résultat.** Les 11 tours laissent $[378{,}16 \,;\, 378{,}21]$. On retire 273,15 pour passer en degrés Celsius : $378{,}2 - 273{,}15 \approx 105$ °C.
 
 **Conclusion.** La résistance se stabilise vers 378,2 K, soit environ 105 °C.
 
@@ -729,31 +892,45 @@ Ici, $\arccos u$ désigne l'angle, en radians, compris entre 0 et $\pi$, dont le
 
 ::: demonstration
 
-**Données.** $V(h) = L\left[R^2 \arccos\left(\frac{R - h}{R}\right) - (R - h)\sqrt{2Rh - h^2}\right]$ avec $R = 0{,}5$ m et $L = 2$ m ; $V$ est continue et strictement croissante sur $[0 ; 1]$.
+**Données.** $V(h) = L\left[R^2 \arccos\left(\frac{R - h}{R}\right) - (R - h)\sqrt{2Rh - h^2}\right]$ avec $R = 0{,}5$ m et $L = 2$ m ; $V$ est continue et strictement croissante sur $[0 \,;\, 2R]$ ; volume cherché $V_0 = 1$ m³ ; précision $\varepsilon = 0{,}001$ m.
 
-**On cherche.** La hauteur $h$ telle que $V(h) = 1$ m³, à 0,001 m près.
+**On cherche.** La hauteur $h$ telle que $V(h) = V_0$, à 0,001 m près.
 
-**Raisonnement.** Démonstration directe : le théorème des valeurs intermédiaires garantit une solution unique, puis la dichotomie l'encadre.
+**Raisonnement.** Démonstration directe : on calcule le volume à mi-hauteur et plein, le théorème des valeurs intermédiaires garantit une solution unique, puis la dichotomie l'encadre.
 
-**Étape 1.** On pose $f(h) = V(h) - 1$. Pour $h = 0{,}5$, $\arccos 0 = \frac{\pi}{2}$ et le second terme est nul :
+**Étape 1, deux volumes remarquables.**
 
-$$V(0{,}5) = 2 \times 0{,}25 \times \frac{\pi}{2} \approx 0{,}785$$
+:::: calcul V à mi-hauteur et V cuve pleine
+- [3] À mi-hauteur, $h = R$, donc $R - h = 0$ : le second terme est nul.
+- [4] Il reste $\arccos 0 = \frac{\pi}{2}$ :
 
-Pour $h = 1$, $\arccos(-1) = \pi$ et le second terme est nul :
+  $$V(R) = \frac{\pi R^2 L}{2}$$
 
-$$V(1) = 2 \times 0{,}25 \times \pi \approx 1{,}571$$
+- [3] Cuve pleine, $h = 2R$, donc $2Rh - h^2 = 0$ : le second terme est encore nul.
+- [4] Il reste $\arccos(-1) = \pi$ :
 
-donc $f(0{,}5) < 0$ et $f(1) > 0$.
+  $$V(2R) = \pi R^2 L$$
 
-**Étape 2.** $f$ est continue et strictement croissante sur $[0{,}5 ; 1]$ : d'après le théorème des valeurs intermédiaires, l'équation $f(h) = 0$ a une unique solution dans cet intervalle.
+- [1] La demi-cuve contient bien la moitié de la cuve pleine : la formule est cohérente.
+::::
 
-**Étape 3.** Il faut $\frac{0{,}5}{2^n} \leq 0{,}001$, soit $2^n \geq 500$, donc :
+**Étape 2, l'encadrement de départ.** On pose $f(h) = V(h) - V_0$. Application numérique :
 
-$$n \geq \frac{\ln 500}{\ln 2} \approx 8{,}97$$
+$$V(0{,}5) = \frac{\pi \times 0{,}25 \times 2}{2} \approx 0{,}785$$
+
+et, pour la cuve pleine :
+
+$$V(1) = \pi \times 0{,}25 \times 2 \approx 1{,}571$$
+
+Donc $f(0{,}5) < 0$ et $f(1) > 0$. La fonction $f$ est continue et strictement croissante : l'équation $f(h) = 0$ a une unique solution dans $[0{,}5 \,;\, 1]$.
+
+**Étape 3, le nombre de tours.** Il faut $\frac{0{,}5}{2^n} \leq 0{,}001$, soit $2^n \geq 500$ :
+
+$$\frac{\ln 500}{\ln 2} \approx 8{,}97$$
 
 soit $n = 9$ tours.
 
-**Étape 4.** Les 9 tours (tableau) laissent l'intervalle $[0{,}607421875 ; 0{,}6083984375]$, soit environ $[0{,}607422 ; 0{,}608398]$, de largeur inférieure à 0,001.
+**Étape 4, le résultat.** Les 9 tours (tableau) laissent l'intervalle $[0{,}607421875 \,;\, 0{,}6083984375]$, soit environ $[0{,}607422 \,;\, 0{,}608398]$, de largeur inférieure à 0,001.
 
 **Conclusion.** La hauteur cherchée vaut environ 0,608 m : le repère 1000 L se place à 608 mm du fond.
 
@@ -813,39 +990,47 @@ print(f"h entre {a:.6f} et {b:.6f} m".replace(".", ","))
 
 ::: demonstration
 
-**Données.** Cadence $v$ ; rebut $r(v) = 0{,}01e^{0{,}1v}$ ; 1 € de matière par pièce ; 1,20 € par bonne pièce.
+**Données.** Cadence $v$ ; rebut $r(v) = r_0\,e^{kv}$ avec $r_0 = 0{,}01$ et $k = 0{,}1$ ; matière $m = 1$ € par pièce ; prix $p = 1{,}20$ € par bonne pièce.
 
 **On cherche.** La cadence $v^*$ qui rend la marge maximale, à 0,1 près, et la marge correspondante.
 
 **Raisonnement.** Démonstration directe : on dérive la marge, on étudie le signe de la dérivée avec le théorème des valeurs intermédiaires, puis on localise son zéro par dichotomie.
 
-**Étape 1, la marge.** Les recettes valent $1{,}2\,v(1 - r(v))$ et la matière coûte $v$ :
+**Étape 1, la marge.** Les recettes valent $p\,v\,(1 - r(v))$ et la matière coûte $m\,v$ :
 
-$$B(v) = 1{,}2\,v - 1{,}2\,v\,r(v) - v = 0{,}2v - 0{,}012\,v\,e^{0{,}1v}$$
+$$B(v) = (p - m)\,v - p\,r_0\,v\,e^{kv}$$
 
-Application numérique : $B(24) = 4{,}8 - 0{,}288\,e^{2{,}4} \approx 1{,}63$.
+**Étape 2, la dérivée.**
 
-**Étape 2, la dérivée.** On dérive le produit $v\,e^{0{,}1v}$ :
+:::: calcul La dérivée de B
+- [3] Le terme $v\,e^{kv}$ est un produit : on applique $(uw)' = u'w + uw'$ avec $u = v$ et $w = e^{kv}$.
+- [4] On a $u' = 1$ et $w' = k\,e^{kv}$ :
 
-$$\left(v\,e^{0{,}1v}\right)' = e^{0{,}1v} + 0{,}1v\,e^{0{,}1v} = e^{0{,}1v}(1 + 0{,}1v)$$
+  $$\left(v\,e^{kv}\right)' = e^{kv} + v\,k\,e^{kv}$$
 
-donc :
+- [4] On met $e^{kv}$ en facteur :
 
-$$B'(v) = 0{,}2 - 0{,}012\,e^{0{,}1v}(1 + 0{,}1v)$$
+  $$\left(v\,e^{kv}\right)' = e^{kv}(1 + kv)$$
 
-**Étape 3, la monotonie de $B'$.** Pour $v \geq 0$, $e^{0{,}1v}$ et $1 + 0{,}1v$ sont positifs et strictement croissants : leur produit l'est aussi. Donc $B'$ est strictement décroissante et continue.
+- [1] La dérivée de la marge :
 
-**Étape 4, l'unique zéro.** $B'(10) = 0{,}2 - 0{,}024e \approx 0{,}135 > 0$ et $B'(30) = 0{,}2 - 0{,}048e^{3} \approx -0{,}764 < 0$. D'après le théorème des valeurs intermédiaires, $B'$ s'annule en un unique $v^*$ de $[10 ; 30]$ : $B$ croît avant $v^*$ et décroît après.
+  $$B'(v) = (p - m) - p\,r_0\,e^{kv}(1 + kv)$$
+
+::::
+
+**Étape 3, la monotonie de $B'$.** Pour $v \geq 0$, $e^{kv}$ et $1 + kv$ sont positifs et strictement croissants : leur produit l'est aussi. Donc $B'$ est strictement décroissante et continue.
+
+**Étape 4, l'unique zéro.** Application numérique : $B'(v) = 0{,}2 - 0{,}012\,e^{0{,}1v}(1 + 0{,}1v)$. Alors $B'(10) \approx 0{,}135 > 0$ et $B'(30) \approx -0{,}764 < 0$. D'après le théorème des valeurs intermédiaires, $B'$ s'annule en un unique $v^*$ de $[10 \,;\, 30]$ : $B$ croît avant $v^*$ et décroît après.
 
 **Étape 5, le nombre de tours.** Il faut $\frac{20}{2^n} \leq 0{,}1$, soit $2^n \geq 200$ :
 
-$$n \geq \frac{\ln 200}{\ln 2} \approx 7{,}64$$
+$$\frac{\ln 200}{\ln 2} \approx 7{,}64$$
 
 donc 8 tours.
 
-**Étape 6, les tours.** Les milieux successifs sont 20 ($B' < 0$), 15 ($B' > 0$), 17,5 ($B' > 0$), 18,75 ($B' < 0$), 18,125 ($B' < 0$), 17,8125 ($B' > 0$), 17,96875 ($B' < 0$) et 17,890625 ($B' < 0$). Il reste $[17{,}8125 ; 17{,}890625]$.
+**Étape 6, les tours.** Les milieux successifs sont 20 ($B' < 0$), 15 ($B' > 0$), 17,5 ($B' > 0$), 18,75 ($B' < 0$), 18,125 ($B' < 0$), 17,8125 ($B' > 0$), 17,96875 ($B' < 0$) et 17,890625 ($B' < 0$). Il reste $[17{,}8125 \,;\, 17{,}890625]$.
 
-**Étape 7, la marge maximale.** Au milieu, $v \approx 17{,}85$ : $B(17{,}85) \approx 2{,}29$ € par minute, avec un rebut de $0{,}01e^{1{,}785} \approx 6{,}0$ %.
+**Étape 7, les marges.** À la cadence actuelle, $B(24) = 4{,}8 - 0{,}288\,e^{2{,}4} \approx 1{,}63$ € par minute. Au milieu de l'intervalle, $v \approx 17{,}85$ : $B(17{,}85) \approx 2{,}29$ € par minute, avec un rebut de $0{,}01e^{1{,}785} \approx 6{,}0$ %.
 
 **Conclusion.** La marge est maximale pour $v^* \approx 17{,}85$ pièces par minute, où elle vaut environ 2,29 € par minute, contre 1,63 € à 24 pièces par minute.
 

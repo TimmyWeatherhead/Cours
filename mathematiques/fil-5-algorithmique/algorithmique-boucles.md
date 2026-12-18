@@ -195,6 +195,15 @@ Le cours sur les [équations](equations-calcul-litteral.md) remontait une formul
 
 La suite rend la boucle plus maligne. La [dichotomie](dichotomie.md) garde la même boucle `while`, mais au lieu d'avancer à petits pas, elle coupe l'intervalle en deux à chaque tour : 20 tours suffisent là où il en faudrait des milliers. Les [moindres carrés](moindres-carres.md) utilisent des boucles pour ajuster un modèle à des mesures.
 
+# Bonnes pratiques
+
+- **Écrire l'algorithme en français d'abord.** On le traduit en Python ensuite. Si la phrase n'est pas claire, le programme ne le sera pas non plus.
+- **Choisir la boucle par une question.** « Est-ce que je connais le nombre de tours avant de commencer ? » Oui : `for`. Non : `while`.
+- **Prévoir l'arrêt avant de lancer.** Pour un `while`, on nomme la variable qui change à chaque tour et qui finit par rendre la condition fausse.
+- **Tester sur un petit cas.** On déroule 2 ou 3 tours à la main dans un tableau d'état, puis on compare avec le programme.
+- **Donner des noms du métier.** `conformes` et `rebuts` se relisent sans effort ; `a` et `b` demandent de deviner.
+- **Ajouter une sécurité sur une machine.** Un compteur de tours avec une limite évite qu'une erreur fasse tourner la broche sans fin.
+
 # Exemple travaillé
 
 **Temps de cycle d'une platine.** Une platine reçoit 40 trous. Le perçage d'un trou dure 12 s, et le déplacement vers le trou suivant 3 s. Combien de temps dure le cycle complet ?
@@ -231,6 +240,33 @@ $$\frac{3}{15} = 20\,\%$$
 
 du cycle. Optimiser l'ordre de perçage pour raccourcir les déplacements est un vrai levier de productivité.
 
+## Comparatif : une formule, une boucle `for` ou une boucle `while` ?
+
+La platine de 40 trous peut se traiter de trois façons. Aucune n'est toujours la meilleure.
+
+| Critère | Formule | Boucle `for` | Boucle `while` |
+|---|---|---|---|
+| Nombre de tours connu d'avance | nécessaire | nécessaire | inutile |
+| Durées différentes d'un trou à l'autre | ne marche plus | marche, avec une liste | marche, avec une liste |
+| Question posée | « combien en tout ? » | « combien en tout, et après chaque trou ? » | « combien de trous avant la pause ? » |
+| Risque principal | formule mal choisie | décalage d'un tour | boucle infinie |
+
+La troisième question change le problème : l'opérateur dispose de 8 minutes, soit 480 s, avant la pause. Combien de trous entiers peut-il percer ? On ne connaît pas le nombre de tours, c'est donc une boucle `while`.
+
+```python run
+TIME_PER_HOLE = 15    # s
+AVAILABLE = 480       # s
+
+elapsed = 0
+holes = 0
+while elapsed + TIME_PER_HOLE <= AVAILABLE:
+    elapsed = elapsed + TIME_PER_HOLE
+    holes = holes + 1
+print(f"trous percés : {holes} ; temps utilisé : {elapsed} s")
+```
+
+Le programme affiche 32 trous et 480 s. La condition teste le temps **après** le trou suivant : on ne commence un trou que s'il peut être fini.
+
 # Pièges classiques
 
 > **Piège classique** : la boucle infinie. Dans un `while`, si rien ne change la condition, la boucle ne s'arrête jamais.
@@ -240,6 +276,10 @@ du cycle. Optimiser l'ordre de perçage pour raccourcir les déplacements est un
 > **Piège n°2** : le décalage d'un tour. `for i in range(40)` fait **40** tours, avec `i` de 0 à 39. Croire qu'il en fait 39 ou 41 fausse le compte. Pour vérifier, on fait tourner l'algorithme à la main avec `range(2)` ou `range(3)`.
 
 > **Piège n°3** : initialiser au mauvais endroit. Si `temps = 0` est écrit **dans** la boucle, le compteur est remis à zéro à chaque tour, et le programme affiche 15 au lieu de 600. Règle : initialiser **avant**, cumuler **dedans**, lire **après**.
+
+> **Piège n°4** : confondre `=` et `==`. Un seul signe, `temps = 0`, **range** la valeur 0 dans la variable. Deux signes, `temps == 0`, **posent la question** « est-ce égal à 0 ? ». Écrire `if n = 3:` provoque une erreur de syntaxe en Python.
+
+> **Piège n°5** : mal décaler une ligne. En Python, c'est le décalage qui dit ce qui est dans la boucle. Si `print(temps)` est décalé sous le `for`, le programme affiche 40 lignes au lieu d'une. Si `temps = temps + 15` n'est pas décalé, il ne s'exécute qu'une fois.
 
 # Exercices corrigés
 
@@ -269,19 +309,27 @@ for i in range(12):
 
 ::: demonstration
 
-**Données.** $t \leftarrow 10$, puis 12 fois $t \leftarrow t + 4$.
+**Données.** Durée de mise en place $t_0 = 10$ s ; durée par vis $p = 4$ s ; nombre de vis $n = 12$. Le programme : $t \leftarrow t_0$, puis $n$ fois $t \leftarrow t + p$.
 
 **On cherche.** La valeur de $t$ en fin de programme.
 
-**Raisonnement.** Démonstration directe : on suit la variable tour par tour, puis on regroupe les ajouts.
+**Raisonnement.** Démonstration directe : on suit la variable tour par tour avec des lettres, on regroupe les ajouts, puis on remplace.
 
-**Étape 1.** La boucle bornée fait un tour pour chaque valeur $i = 0, 1, \ldots, 11$, soit 12 tours.
+**Étape 1, le nombre de tours.** La boucle bornée fait un tour pour chaque valeur $i = 0, 1, \ldots, n - 1$, soit $n$ tours.
 
-**Étape 2.** Après $k$ tours, on a ajouté $k$ fois 4 : $t = 10 + 4k$. Pour $k = 1$ et $k = 2$, on trouve 14 et 18.
+**Étape 2, après $k$ tours.** On a ajouté $k$ fois $p$ à la valeur de départ :
 
-**Étape 3.** Après les 12 tours :
+$$t = t_0 + k \times p$$
 
-$$t = 10 + 4 \times 12 = 10 + 48 = 58$$
+**Étape 3, à la fin.** Le dernier tour est le tour numéro $n$, donc $k = n$ :
+
+$$t = t_0 + n \times p$$
+
+**Étape 4, application numérique.**
+
+$$t = 10 + 12 \times 4 = 10 + 48 = 58$$
+
+Pour $k = 1$ et $k = 2$, la formule de l'étape 2 donne bien 14 et 18.
 
 **Conclusion.** Le vissage complet dure 58 s.
 
@@ -402,35 +450,44 @@ while x**2 < 10:
 
 ::: demonstration
 
-**Données.** $x \leftarrow 0$, puis tant que $x^2 < 10$, $x \leftarrow x + 0{,}5$.
+**Données.** Pas $p = 0{,}5$ ; cible $c = 10$. Le programme : $x \leftarrow 0$, puis tant que $x^2 < c$, $x \leftarrow x + p$.
 
 **On cherche.** La valeur finale de $x$ et le nombre de tours.
 
-**Raisonnement.** Démonstration directe : on exprime $x$ après $k$ tours, puis on teste la condition aux deux tours qui encadrent l'arrêt.
+**Raisonnement.** Démonstration directe : on exprime $x$ après $k$ tours, on trouve la condition d'arrêt avec des lettres, puis on remplace.
 
-**Étape 1.** Après $k$ tours, $x = 0{,}5k$. La boucle continue tant que $(0{,}5k)^2 < 10$.
+**Étape 1, après $k$ tours.** On a ajouté $k$ fois le pas :
 
-**Étape 2.** Pour $k = 6$ :
+$$x = k \times p$$
 
-$$x = 3$$
+**Étape 2, l'arrêt.** La boucle s'arrête au premier $k$ qui rend la condition fausse :
 
-On calcule son carré et on le compare à 10 :
+$$(k \times p)^2 \geq c$$
 
-$$x^2 = 9 < 10$$
+**Étape 3, encadrer la solution.** On détaille le passage des carrés aux nombres.
 
-la boucle fait donc un tour de plus.
+:::: calcul De l'encadrement des carrés à celui de la solution
+- [3] Au tour numéro $k$, le carré atteint $c$ ; au tour précédent, il était encore plus petit :
 
-**Étape 3.** Pour $k = 7$ :
+  $$\big((k - 1) \times p\big)^2 < c \leq (k \times p)^2$$
 
-$$x = 3{,}5$$
+- [4] La fonction carré est croissante sur $[0 \,;\, +\infty[$ : des nombres positifs se rangent dans le même ordre que leurs carrés.
+- [4] Le nombre positif de carré $c$ est $\sqrt{c}$, donc :
 
-On calcule son carré et on le compare à 10 :
+  $$(k - 1) \times p < \sqrt{c} \leq k \times p$$
 
-$$x^2 = 12{,}25 \geq 10$$
+- [1] La solution est dans le dernier pas fait par la boucle, de largeur $p$.
+::::
 
-la condition est fausse, la boucle s'arrête.
+**Étape 4, application numérique.** Pour $k = 6$, $x = 3$ et on teste :
 
-**Étape 4.** Comme $9 < 10 < 12{,}25$ et que la fonction carré est croissante sur $[0 ; +\infty[$, on a $3 < \sqrt{10} < 3{,}5$.
+$$3^2 = 9 < 10$$
+
+La boucle continue. Pour $k = 7$, $x = 3{,}5$ et on teste :
+
+$$3{,}5^2 = 12{,}25 \geq 10$$
+
+La boucle s'arrête, et $3 < \sqrt{10} \leq 3{,}5$.
 
 **Conclusion.** La boucle s'arrête avec $x = 3{,}5$ après 7 tours ; cette valeur dépasse $\sqrt{10}$ d'au plus un pas de 0,5.
 
@@ -481,29 +538,37 @@ while d >= 250:
 
 ::: demonstration
 
-**Données.** $d \leftarrow 300$, $n \leftarrow 0$ ; tant que $d \geq 250$ : $d \leftarrow d - 0{,}8$ et $n \leftarrow n + 1$.
+**Données.** Diamètre neuf $D_0 = 300$ mm ; perte par dressage $p = 0{,}8$ mm ; limite $L = 250$ mm. Le programme : $d \leftarrow D_0$, $n \leftarrow 0$ ; tant que $d \geq L$ : $d \leftarrow d - p$ et $n \leftarrow n + 1$.
 
 **On cherche.** Les valeurs de $n$ et de $d$ à la sortie de la boucle.
 
-**Raisonnement.** Démonstration directe : on exprime $d$ après $n$ tours, puis on résout l'inéquation qui arrête la boucle.
+**Raisonnement.** Démonstration directe : on exprime $d$ après $n$ tours, on résout avec des lettres l'inéquation qui arrête la boucle, puis on remplace.
 
-**Étape 1.** Chaque tour retire 0,8 et ajoute 1 à $n$, donc après $n$ tours :
+**Étape 1, après $n$ tours.** Chaque tour retire $p$ :
 
-$$d = 300 - 0{,}8n$$
+$$d = D_0 - p\,n$$
 
-**Étape 2.** La boucle s'arrête dès que $d < 250$ :
+**Étape 2, l'arrêt.** La boucle s'arrête dès que $d < L$ :
 
-$$300 - 0{,}8n < 250$$
+$$D_0 - p\,n < L$$
 
-**Étape 3.** On retire 300 des deux membres :
+**Étape 3, isoler $n$.** On ajoute $p\,n$ aux deux membres, puis on leur retire $L$ :
 
-$$-0{,}8n < -50$$
+$$D_0 - L < p\,n$$
 
-**Étape 4.** On divise par $-0{,}8$, qui est négatif : le sens de l'inégalité change.
+On divise par $p$, qui est positif : le sens de l'inégalité ne change pas.
 
-$$n > 62{,}5$$
+$$n > \frac{D_0 - L}{p}$$
 
-**Étape 5.** $n$ est entier : le premier entier qui convient est 63. Contrôle : pour $n = 62$, $d = 250{,}4 \geq 250$ ; pour $n = 63$, $d = 249{,}6 < 250$.
+**Étape 4, application numérique.**
+
+$$n > \frac{300 - 250}{0{,}8} = 62{,}5$$
+
+Le nombre $n$ est entier : le premier entier qui convient est 63. On remplace dans la formule de $d$ :
+
+$$d = 300 - 0{,}8 \times 63 = 249{,}6$$
+
+Contrôle : pour $n = 62$, $d = 250{,}4 \geq 250$, donc la boucle continuait.
 
 **Conclusion.** La boucle s'arrête avec $n = 63$ et $d = 249{,}6$ mm.
 
@@ -554,23 +619,31 @@ print(f"n = {n} dressages ; d = {d:.1f} mm".replace(".", ","))
 
 ::: demonstration
 
-**Données.** Les 12 durées de la liste.
+**Données.** Les $n = 12$ durées $t_1, t_2, \ldots, t_n$ de la liste, et le seuil de 60 s.
 
 **On cherche.** La moyenne, le maximum et sa position, le nombre de durées strictement supérieures à 60.
 
-**Raisonnement.** Démonstration directe : on déroule la boucle en tenant à jour une somme, un compteur et le plus grand élément vu.
+**Raisonnement.** Démonstration directe : on dit ce que contient chaque variable après $k$ tours, puis on déroule la boucle sur la liste.
 
-**Étape 1, la somme.** On additionne les 12 durées :
+**Étape 1, la somme.** Au départ, la somme vaut 0. Chaque tour lui ajoute une durée, donc après $k$ tours :
 
-$$58 + 61 + 57 + 63 + 59 + 60 + 66 + 58 + 57 + 62 + 59 + 60 = 720$$
+$$S_k = t_1 + t_2 + \ldots + t_k$$
 
-**Étape 2, la moyenne.**
+**Étape 2, la moyenne.** Après le dernier tour, on divise par le nombre de durées :
+
+$$\bar{t} = \frac{S_n}{n}$$
+
+**Étape 3, le maximum.** On note $M_k$ la plus grande des $k$ premières durées. Si $t_{k+1} > M_k$, la nouvelle durée devient le maximum ; sinon, il ne change pas. Après le dernier tour, $M_n$ est donc le maximum de toute la liste.
+
+**Étape 4, application numérique de la moyenne.** On additionne les 12 durées :
+
+$$S_n = 58 + 61 + 57 + 63 + 59 + 60 + 66 + 58 + 57 + 62 + 59 + 60 = 720$$
+
+On divise par leur nombre :
 
 $$\bar{t} = \frac{720}{12} = 60 \text{ s}$$
 
-**Étape 3, le maximum.** Le maximum provisoire passe de 58 à 61 (cycle 2), à 63 (cycle 4), puis à 66 (cycle 7) ; aucune durée suivante ne dépasse 66.
-
-**Étape 4, le compteur.** Les durées strictement supérieures à 60 sont 61, 63, 66 et 62 : le compteur vaut 4. Les deux durées égales à 60 ne comptent pas.
+**Étape 5, application au maximum et au compteur.** Le maximum provisoire passe de 58 à 61 (cycle 2), à 63 (cycle 4), puis à 66 (cycle 7). Les durées strictement supérieures à 60 sont 61, 63, 66 et 62 : le compteur vaut 4. Les deux durées égales à 60 ne comptent pas.
 
 **Conclusion.** Moyenne 60 s, maximum 66 s au cycle 7, et 4 cycles de plus de 60 s.
 
@@ -654,27 +727,33 @@ print(f"cycles de plus de {THRESHOLD} s : {slow}")
 
 ::: demonstration
 
-**Données.** Dix cotes en mm ; une cote est conforme si $24{,}8 \leq c \leq 25{,}2$ ; le lot est accepté si au moins 90 % des pièces sont conformes.
+**Données.** Les $n = 10$ cotes $c$ de la liste, en mm ; cote demandée $c_0 = 25$ mm ; écart admis $e = 0{,}2$ mm, bornes comprises ; le lot est accepté si au moins 90 % des pièces sont conformes.
 
 **On cherche.** Le taux de conformité et la décision.
 
 **Raisonnement.** Raisonnement par disjonction de cas : bornes comprises, puis bornes exclues, avant de comparer au seuil.
 
-**Étape 1.** On teste chaque cote. Sont hors tolérance $25{,}3 > 25{,}2$ et $24{,}7 < 24{,}8$. Les 8 autres vérifient la double inégalité, y compris $25{,}2$ et $24{,}8$, car les bornes sont comprises.
+**Étape 1, la condition.** Une pièce est conforme quand sa cote vérifie :
 
-**Étape 2.** Le taux de conformité est :
+$$c_0 - e \leq c \leq c_0 + e$$
 
-$$\frac{8}{10} = 0{,}8$$
+**Étape 2, le taux.** On note $k$ le nombre de pièces conformes. Le taux est la part des pièces conformes dans le lot :
+
+$$\tau = \frac{k}{n}$$
+
+**Étape 3, application, bornes comprises.** La tolérance va de 24,8 à 25,2 mm. Seules $25{,}3$ et $24{,}7$ en sortent, donc $k = 8$ :
+
+$$\tau = \frac{8}{10} = 0{,}8$$
 
 soit 80 %.
 
-**Étape 3.** Avec des inégalités strictes, 25,2 et 24,8 seraient refusées et le taux serait :
+**Étape 4, application, bornes exclues.** Les pièces à 25,2 et 24,8 seraient refusées, donc $k = 6$ :
 
-$$\frac{6}{10} = 0{,}6$$
+$$\tau = \frac{6}{10} = 0{,}6$$
 
 soit 60 %.
 
-**Étape 4.** On compare au seuil : $80\,\% < 90\,\%$.
+**Étape 5, comparer au seuil.** Dans les deux cas, le taux est inférieur à 90 %.
 
 **Conclusion.** Le taux de conformité est de 80 % : le lot est refusé.
 
@@ -730,33 +809,43 @@ Le régleur recentre la machine dès qu'une pièce mesurée dépasse un seuil $S
 
 ::: demonstration
 
-**Données.** Cote de la pièce $k$ : $24{,}85 + 0{,}013k$ mm ; tolérance $[24{,}8 \,;\, 25{,}2]$ ; seuil $S = 25{,}15$ ou $25{,}19$ mm ; 1 min par pièce, 5 min par réglage.
+**Données.** Cote de réglage $c_0 = 24{,}85$ mm ; usure par pièce $u = 0{,}013$ mm ; cote de la pièce $k$ : $c_k = c_0 + u\,k$. Tolérance $[24{,}8 \,;\, 25{,}2]$ ; seuil $S = 25{,}15$ ou $25{,}19$ mm ; durée d'une pièce $t_p = 1$ min, d'un réglage $t_r = 5$ min.
 
 **On cherche.** La pièce qui déclenche le réglage, la moyenne d'un cycle et le rendement pour chaque seuil.
 
-**Raisonnement.** Démonstration directe : on résout l'inéquation d'arrêt de la boucle, on calcule une moyenne, puis on compare deux rendements.
+**Raisonnement.** Démonstration directe : on résout l'inéquation d'arrêt de la boucle, on exprime une moyenne et un rendement avec des lettres, puis on remplace.
 
-**Étape 1, l'inéquation.** La boucle s'arrête à la première pièce qui vérifie :
+**Étape 1, l'arrêt.** La boucle s'arrête à la première pièce qui vérifie $c_0 + u\,k > S$. On retire $c_0$, puis on divise par $u$, qui est positif :
 
-$$24{,}85 + 0{,}013k > 25{,}15$$
+$$k > \frac{S - c_0}{u}$$
 
-**Étape 2, on retire 24,85 des deux côtés.**
+On note $n$ le premier entier qui convient : le cycle compte $n$ pièces.
 
-$$0{,}013k > 0{,}3$$
+**Étape 2, la moyenne.** On groupe la première et la dernière pièce, la deuxième et l'avant-dernière, et ainsi de suite. Chaque paire a la même somme, car une cote gagne $u$ quand l'autre le perd. La moyenne est donc celle des deux extrêmes :
 
-**Étape 3, on divise par 0,013, qui est positif.**
+$$\bar{c} = \frac{c_1 + c_n}{2}$$
 
-$$k > 23{,}08$$
+**Étape 3, le rendement.** Un cycle dure $n\,t_p + t_r$ minutes et donne $n$ pièces. Par heure, soit 60 minutes :
 
-Le premier entier qui convient est $k = 24$, de cote $24{,}85 + 0{,}013 \times 24 = 25{,}162$ mm.
+$$R = \frac{60\,n}{n\,t_p + t_r}$$
 
-**Étape 4, la moyenne.** On groupe la 1re et la 24e pièce, la 2e et la 23e, et ainsi de suite : chaque paire a la même somme, $24{,}863 + 25{,}162 = 50{,}025$. Les 12 paires donnent une somme de $12 \times 50{,}025 = 600{,}3$ mm, d'où la moyenne :
+**Étape 4, application au seuil de 25,15 mm.**
 
-$$\frac{600{,}3}{24} = 25{,}0125 \text{ mm}$$
+$$k > \frac{25{,}15 - 24{,}85}{0{,}013} \approx 23{,}08$$
 
-**Étape 5, le rendement à 25,15 mm.** Un cycle dure $24 + 5 = 29$ min pour 24 pièces : $24 / 29 \times 60 \approx 49{,}7$ pièces par heure.
+Donc $n = 24$, et la dernière pièce mesure $24{,}85 + 0{,}013 \times 24 = 25{,}162$ mm. La moyenne vaut :
 
-**Étape 6, le seuil à 25,19 mm.** Le même calcul donne $0{,}013k > 0{,}34$, soit $k > 26{,}15$ : $k = 27$. Le cycle dure 32 min pour 27 pièces, soit environ 50,6 pièces par heure. La 27e pièce mesure $24{,}85 + 0{,}013 \times 27 = 25{,}201$ mm, au-dessus de 25,2 mm.
+$$\bar{c} = \frac{24{,}863 + 25{,}162}{2} = 25{,}0125 \text{ mm}$$
+
+Le rendement vaut :
+
+$$R = \frac{60 \times 24}{24 + 5} \approx 49{,}7 \text{ pièces par heure}$$
+
+**Étape 5, application au seuil de 25,19 mm.**
+
+$$k > \frac{25{,}19 - 24{,}85}{0{,}013} \approx 26{,}15$$
+
+Donc $n = 27$. Le cycle dure 32 min, soit un rendement d'environ 50,6 pièces par heure. La 27e pièce mesure $24{,}85 + 0{,}013 \times 27 = 25{,}201$ mm, au-dessus de 25,2 mm.
 
 **Conclusion.** Avec $S = 25{,}15$ mm, la 24e pièce déclenche le réglage, la moyenne vaut 25,0125 mm et toutes les pièces sont bonnes. Le seuil de 25,19 mm ne gagne qu'environ 0,9 pièce par heure et produit une pièce hors tolérance à chaque cycle.
 
@@ -826,6 +915,22 @@ for threshold in (25.15, 25.19):
 | Moyenne, maximum et compteur en un passage | préparer les variables avant la boucle | Exercice 5 |
 | Compter des pièces conformes | boucle + condition + compteur | Exercice 6 |
 | Éviter la boucle infinie | une condition qui finit par devenir fausse, `<` plutôt que `!=` | Piège classique |
+
+# Questions fréquentes (FAQ)
+
+**Pourquoi `range(40)` commence-t-il à 0 ?** Parce que Python compte les tours déjà faits : au premier tour, on en a fait 0. Il y a bien 40 valeurs, de 0 à 39.
+
+**Peut-on toujours remplacer un `for` par un `while` ?** Oui : on crée un compteur, on l'augmente à chaque tour et on s'arrête quand il atteint $n$. L'inverse n'est pas vrai, car un `for` doit connaître son nombre de tours.
+
+**Mon programme ne s'arrête plus : que faire ?** On l'interrompt (Ctrl + C dans un terminal, bouton d'arrêt dans un éditeur). Puis on cherche la variable de la condition : change-t-elle à chaque tour, et dans le bon sens ?
+
+**Pourquoi `0.1 + 0.2` ne donne-t-il pas exactement 0,3 ?** La machine écrit les nombres en base 2 et arrondit. C'est pour cela qu'on ne teste pas une égalité exacte entre deux nombres à virgule.
+
+**Faut-il apprendre Python par cœur ?** Non. Ce qui compte, c'est de reconnaître les trois briques et de savoir les suivre à la main. La syntaxe se retrouve dans une fiche ; le raisonnement, lui, sert dans tous les langages, y compris celui des machines-outils.
+
+**Comment vérifier un programme sans l'exécuter ?** On remplit un tableau d'état : une colonne par variable, une ligne par tour. Si la dernière ligne donne le résultat attendu sur un petit cas, la boucle est bien écrite.
+
+**Une machine à commande numérique utilise-t-elle des boucles ?** Oui : un cycle de perçage répété sur une grille de trous est une boucle bornée, et une reprise d'ébauche « jusqu'à la cote » suit l'idée d'une boucle non bornée.
 
 # Ressources et liens
 
