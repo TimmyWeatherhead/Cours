@@ -66120,6 +66120,34 @@
         "findings": "Passe limitée à une ligne de l'antisèche (18 décembre 2026) : le calcul d'un exercice est remplacé par la méthode ; reste du cours et code non modifiés, non relus.",
         "fingerprint": "f57ecb6c69ef",
         "invariants": "88ab22b40d6a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au schéma du cycle de vie d'un bon de travail (18 décembre 2026) : retour à la ligne avant « / T = T + d » ; image redessinée et regardée. Reste du cours et code non modifiés, non relus.",
+        "fingerprint": "f7a6f191f4b8",
+        "invariants": "3e0d0fcada64",
+        "drawings": "f7a6f191f4b8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au schéma du cycle de vie d'un bon de travail (18 décembre 2026) : retour à la ligne avant « / T = T + d » ; image redessinée et regardée. Reste du cours et code non modifiés, non relus.",
+        "fingerprint": "f7a6f191f4b8",
+        "invariants": "3e0d0fcada64"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au schéma du cycle de vie d'un bon de travail (18 décembre 2026) : retour à la ligne avant « / T = T + d » ; image redessinée et regardée. Reste du cours et code non modifiés, non relus.",
+        "fingerprint": "f7a6f191f4b8",
+        "invariants": "3e0d0fcada64"
       }
     ],
     "informatique/analyse-du-besoin/diagramme-cas-utilisation-scenario.md": [

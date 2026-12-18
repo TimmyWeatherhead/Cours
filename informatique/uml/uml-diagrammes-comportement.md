@@ -352,7 +352,7 @@ stateDiagram-v2
     [*] --> Open : ouvrir
     Open --> InProgress : ajouter(d) [d ≤ B] / T = d
     Open --> Cancelled : annuler
-    InProgress --> InProgress : ajouter(d) [T + d ≤ B] / T = T + d
+    InProgress --> InProgress : ajouter(d) [T + d ≤ B]<br/>/ T = T + d
     InProgress --> Closed : clore / publier WorkOrderClosed
     Closed --> [*]
     Cancelled --> [*]
