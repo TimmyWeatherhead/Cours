@@ -827,9 +827,7 @@ class MathsChapter:
         if not (s := self.section('traps')):
             return
         n, lines = s
-        found = [l for _, l in quotes(lines) if l.startswith(MARK['trap'])]
-        names = [m.group(1).strip() if (m := TRAP_NAME.match(l)) else l for l in found]
-        for finding in course_traps.review(Path(self.name).as_posix(), names, COURSE_TRAPS):
+        for finding in course_traps.review(Path(self.name).as_posix(), trap_names(lines), COURSE_TRAPS):
             self.error(finding.code, n, finding.message)
 
     def check_exercises(self) -> None:
@@ -985,6 +983,12 @@ class MathsChapter:
                     self.error('svg-absent', k, f'dessin introuvable : {target}')
 
 
+def trap_names(lines: Lines) -> list[str]:
+    """The bold names of the trap quotes; the whole line when its name is not well written."""
+    found = [l for _, l in quotes(lines) if l.startswith(MARK['trap'])]
+    return [m.group(1).strip() if (m := TRAP_NAME.match(l)) else l for l in found]
+
+
 def contains(lines: Lines, marker: str) -> bool:
     return any(marker in l for _, l in lines)
 
@@ -1127,6 +1131,17 @@ def check_exercise_levels(course: Course, report: Report) -> None:
         return
     for finding in exercise_levels.review(course.text, EXERCISE_LEVELS):
         report.error(finding.code, course.name, finding.line, finding.message)
+
+
+def check_reworked_traps(course: Course, report: Report) -> None:
+    """The five traps in a reworked course outside the maths model (design, computing, management; asked by Timmy, 2026-12-18)."""
+    name = Path(course.name).as_posix()
+    if not course_traps.is_enrolled(name, COURSE_TRAPS):
+        return
+    section = course_traps.traps_section(course.text, SECTION['traps'])
+    line = section[0][0] if section else 1
+    for finding in course_traps.review(name, trap_names(section), COURSE_TRAPS):
+        report.error(finding.code, course.name, line, finding.message)
 
 
 def check_course_size(course: Course, report: Report) -> None:
@@ -1960,9 +1975,11 @@ def check(root: Path) -> Report:
             check_course_size(course, report)
         if is_maths_chapter(path, root):
             check_maths(course, report)
-        elif relative.parts[0] in MODEL_FOLDERS:
-            for block in (b for b in course.blocks if b.language == 'mermaid'):
-                check_mermaid(block, course.name, report)
+        else:
+            check_reworked_traps(course, report)
+            if relative.parts[0] in MODEL_FOLDERS:
+                for block in (b for b in course.blocks if b.language == 'mermaid'):
+                    check_mermaid(block, course.name, report)
         # The drawings of every course follow the same rules.
         for _n, line in course.text:
             for target in SVG_IMAGE.findall(line):
