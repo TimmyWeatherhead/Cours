@@ -1739,9 +1739,12 @@ def course_drawings(root: Path, name: str) -> list[tuple[str, Path]]:
 
 
 def drawings_fingerprint(root: Path, name: str) -> str:
-    """A short fingerprint of a course and of its drawings: it changes as soon as the text or one drawing changes."""
+    """A short fingerprint of a course and of its drawings: it changes as soon as the text or one drawing changes.
+
+    The drawings are sorted by the characters of their path: Windows ignores the case when it compares two paths.
+    """
     digest = hashlib.sha256(without_ignored_fields((root / name).read_bytes()))
-    for drawing in sorted({path for _, path in course_drawings(root, name)}):
+    for drawing in sorted({path for _, path in course_drawings(root, name)}, key=lambda path: path.parts):
         digest.update(drawing.read_bytes())
     return digest.hexdigest()[:FINGERPRINT_LENGTH]
 
