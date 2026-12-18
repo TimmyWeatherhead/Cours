@@ -153,6 +153,47 @@ Le nombre de commandes par an est la demande divisée par le lot :
 
 $$N = \frac{D}{Q}$$
 
+::: demonstration Le stock moyen et le nombre de commandes
+
+**Données.** Des lots de taille $Q$, livrés quand le stock arrive à 0 ; une demande régulière de $D$ pièces par an. On note $\tau$ la durée d'un cycle, en années.
+
+**On cherche.** Le stock moyen et le nombre $N$ de commandes par an.
+
+**Raisonnement.** Démonstration directe : la valeur moyenne du stock est l'aire sous sa courbe pendant un cycle, divisée par la durée du cycle.
+
+**Étape 1, la valeur moyenne.**
+
+:::: calcul La moyenne du stock sur un cycle
+- [3] Le stock part de $Q$ et descend en ligne droite jusqu'à 0 à la date $\tau$ :
+
+  $$S(x) = Q \left(1 - \frac{x}{\tau}\right)$$
+
+- [4] Sous cette droite, l'aire $A$ est celle d'un triangle rectangle de côtés $\tau$ et $Q$ :
+
+  $$A = \frac{Q \, \tau}{2}$$
+
+- [1] On divise par la durée $\tau$ du cycle :
+
+  $$\bar{S} = \frac{A}{\tau} = \frac{Q}{2}$$
+
+::::
+
+Tous les cycles sont identiques : la moyenne de l'année est celle d'un cycle.
+
+**Étape 2, le nombre de commandes.** Les $N$ lots de l'année couvrent exactement la demande :
+
+$$N \, Q = D$$
+
+On divise par $Q$ :
+
+$$N = \frac{D}{Q}$$
+
+**Conclusion.** Le stock vaut en moyenne un demi-lot, et on commande $D / Q$ fois par an.
+
+**Source.** [Ian Schindler, *La gestion des stocks*, université de Toulouse, 2018, proposition 1, points 1 et 3](https://www.math.univ-toulouse.fr/~schindle/cours/gestion_stocks.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Des lots de $Q = 300$ roulements pour $D = 2\,400$ roulements par an (dessin des dents de scie).
@@ -167,6 +208,39 @@ Une pièce de prix $p_u$ coûte $p_u \times t$ par an quand elle reste au magasi
 $$C(Q) = \underbrace{\frac{D}{Q} \, C_L}_{\text{passation}} + \underbrace{\frac{Q}{2} \, p_u \, t}_{\text{possession}}$$
 
 La passation est une fonction **inverse** de $Q$ : elle chute quand $Q$ grandit. La possession est une fonction **linéaire** : elle monte en droite. Ce coût ne comprend pas le prix d'achat des pièces, qui vaut $D \times p_u$ quelle que soit la taille des lots.
+
+::: demonstration D'où vient le coût de gestion
+
+**Données.** Une demande $D$ par an, des lots de taille $Q$, un coût $C_L$ par commande, un prix $p_u$ par pièce, un taux de possession $t$ par an.
+
+**On cherche.** Le coût de gestion annuel $C(Q)$.
+
+**Raisonnement.** Démonstration directe : on écrit chaque coût comme une quantité multipliée par un prix unitaire, puis on additionne.
+
+**Étape 1, le coût annuel.**
+
+:::: calcul Passation plus possession
+- [3] On passe $N$ commandes par an, à $C_L$ chacune, avec $N = D / Q$ :
+
+  $$C_1(Q) = N \, C_L = \frac{D}{Q} \, C_L$$
+
+- [4] Garder une pièce un an coûte $p_u \, t$. Le magasin contient en moyenne $Q / 2$ pièces :
+
+  $$C_2(Q) = \frac{Q}{2} \, p_u \, t$$
+
+- [1] On additionne :
+
+  $$C(Q) = \frac{D}{Q} \, C_L + \frac{Q}{2} \, p_u \, t$$
+
+::::
+
+**Étape 2, ce que le coût ne contient pas.** L'achat des pièces coûte $D \, p_u$ par an. Ce terme ne dépend pas de $Q$ : il ne change pas le meilleur lot, tant que le prix ne dépend pas de la quantité.
+
+**Conclusion.** Le coût de gestion est la somme d'une fonction inverse et d'une fonction linéaire de $Q$.
+
+**Source.** [Ian Schindler, *La gestion des stocks*, université de Toulouse, 2018, proposition 1, point 4](https://www.math.univ-toulouse.fr/~schindle/cours/gestion_stocks.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -191,39 +265,53 @@ Le nombre de commandes par an vaut alors $N^* = D / Q^*$.
 
 **Données.** $C(Q) = \dfrac{D \, C_L}{Q} + \dfrac{p_u \, t}{2} \, Q$ pour $Q > 0$ ; $D$, $C_L$, $p_u$, $t$ positifs.
 
+**On cherche.** Le lot $Q^*$ de coût minimal, et ce coût.
+
 **Raisonnement.** Démonstration directe : la dérivée du coût s'annule en $Q^*$ et change de signe : c'est un minimum.
 
-La dérivée de $1/Q$ est $-1/Q^2$, celle de $Q$ est 1. On dérive chaque terme :
+**Étape 1, le lot où la dérivée s'annule.**
 
-$$C'(Q) = -\frac{D \, C_L}{Q^2} + \frac{p_u \, t}{2}$$
+:::: calcul Le lot économique
+- [3] La dérivée de $\dfrac{1}{Q}$ est $-\dfrac{1}{Q^2}$, celle de $Q$ est 1. On dérive chaque terme :
 
-On cherche où la dérivée s'annule :
+  $$C'(Q) = -\frac{D \, C_L}{Q^2} + \frac{p_u \, t}{2}$$
 
-$$-\frac{D \, C_L}{Q^2} + \frac{p_u \, t}{2} = 0$$
+- [3] On cherche où la dérivée s'annule :
 
-On fait passer le premier terme à droite :
+  $$\frac{p_u \, t}{2} = \frac{D \, C_L}{Q^2}$$
 
-$$\frac{p_u \, t}{2} = \frac{D \, C_L}{Q^2}$$
+- [4] On multiplie par $2Q^2$ et on divise par $p_u \, t$ :
 
-On multiplie par $2Q^2$ et on divise par $p_u \, t$ :
+  $$Q^2 = \frac{2 \, D \, C_L}{p_u \, t}$$
 
-$$Q^2 = \frac{2 \, D \, C_L}{p_u \, t}$$
+- [1] $Q$ est positif, on prend la racine carrée :
 
-$Q$ est positif, on prend la racine carrée :
+  $$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t}}$$
 
-$$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t}}$$
+::::
 
-Avant $Q^*$, pour $0 < Q < Q^*$, on a $Q^2 < Q^{*2}$, donc le terme $D C_L / Q^2$ est plus grand que $D C_L / Q^{*2} = p_u t / 2$ : $C'(Q) < 0$ et le coût baisse. Après $Q^*$, pour $Q > Q^*$, l'inégalité s'inverse : $C'(Q) > 0$ et le coût monte. C'est bien un minimum.
+**Étape 2, le signe de la dérivée.** Pour $Q < Q^*$, le terme $\dfrac{D \, C_L}{Q^2}$ est plus grand qu'en $Q^*$ : la dérivée est négative et le coût baisse. Pour $Q > Q^*$, c'est l'inverse : le coût monte. C'est bien un minimum.
 
-En $Q^*$, l'égalité $\frac{p_u t}{2} = \frac{D C_L}{Q^{*2}}$, multipliée par $Q^*$, montre que les deux termes du coût sont égaux :
+**Étape 3, le coût minimal.**
 
-$$\frac{D \, C_L}{Q^*} = \frac{p_u \, t}{2} \, Q^*$$
+:::: calcul Le coût au lot économique
+- [3] L'égalité de l'étape 1, multipliée par $Q^*$, montre que les deux termes du coût sont égaux :
 
-Le coût vaut donc deux fois l'un d'eux :
+  $$\frac{D \, C_L}{Q^*} = \frac{p_u \, t}{2} \, Q^*$$
 
-$$C(Q^*) = 2 \times \frac{p_u \, t}{2} \, Q^* = p_u \, t \, \sqrt{\frac{2 \, D \, C_L}{p_u \, t}} = \sqrt{2 \, D \, C_L \, p_u \, t}$$
+- [4] Le coût vaut donc deux fois le second terme :
+
+  $$C(Q^*) = p_u \, t \, Q^* = p_u \, t \, \sqrt{\frac{2 \, D \, C_L}{p_u \, t}}$$
+
+- [1] On fait entrer $p_u \, t$ sous la racine, au carré, et on simplifie :
+
+  $$C(Q^*) = \sqrt{2 \, D \, C_L \, p_u \, t}$$
+
+::::
 
 **Conclusion.** Le coût de gestion est minimal pour $Q^* = \sqrt{2 D C_L / (p_u t)}$ ; à ce lot, passation et possession sont égales et le coût vaut $\sqrt{2 D C_L p_u t}$.
+
+**Source.** [Ian Schindler, *La gestion des stocks*, université de Toulouse, 2018, modèle de Wilson, équations 10 à 12](https://www.math.univ-toulouse.fr/~schindle/cours/gestion_stocks.pdf)
 
 :::
 
@@ -313,6 +401,10 @@ C'est environ quatre fois le coût minimal : le lot économique fait gagner plus
 
 > **Piège n°3** : mélanger les unités de temps. $D$ et $t$ doivent être sur la même période. Avec une demande de 200 roulements **par mois** et un taux de 20 % **par an**, il faut d'abord écrire $D = 2\,400$ par an (ou $t = 20/12$ % par mois). Sinon, $Q^*$ est faux d'un facteur $\sqrt{12} \approx 3{,}5$.
 
+> **Piège n°4** : croire qu'un lancement deux fois moins cher divise le lot par deux. $C_L$ est sous une racine carrée. Avec $C_L = 22{,}50$ € au lieu de 45 €, le lot passe de 300 à $\sqrt{45\,000} \approx 212$ roulements, pas à 150. Pour diviser le lot par 2, il faut diviser le coût de lancement par **4**.
+
+> **Piège n°5** : commander quand le magasin est vide. La livraison n'est pas immédiate. Dans l'exercice 7, l'atelier consomme en moyenne 100 roulements pendant le délai : en commandant à 0, il s'arrête à chaque fois. Wilson dit **combien** commander ; le point de commande, demande du délai plus stock de sécurité, dit **quand**.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -341,19 +433,27 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Raisonnement.** Démonstration directe : on applique la formule de Wilson, puis le coût de gestion au lot trouvé.
 
-**Étape 1, le loyer d'un filtre.**
+**Étape 1, les formules.** Le lot économique est :
+
+$$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t}}$$
+
+Le nombre de commandes et le coût de gestion s'en déduisent :
+
+$$N^* = \frac{D}{Q^*} \qquad C(Q^*) = N^* \, C_L + \frac{Q^*}{2} \, p_u \, t$$
+
+**Étape 2, le loyer d'un filtre.**
 
 $$p_u \, t = 4 \times 0{,}25 = 1$$
 
-**Étape 2, le lot économique.**
+**Étape 3, le lot économique.**
 
-$$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t}} = \sqrt{\frac{2 \times 3\,600 \times 50}{1}} = \sqrt{360\,000} = 600$$
+$$Q^* = \sqrt{\frac{2 \times 3\,600 \times 50}{1}} = \sqrt{360\,000} = 600$$
 
-**Étape 3, le nombre de commandes.**
+**Étape 4, le nombre de commandes.**
 
-$$N^* = \frac{D}{Q^*} = \frac{3\,600}{600} = 6$$
+$$N^* = \frac{3\,600}{600} = 6$$
 
-**Étape 4, le coût de gestion.**
+**Étape 5, le coût de gestion.**
 
 $$C(600) = 6 \times 50 + \frac{600}{2} \times 1 = 300 + 300 = 600$$
 
@@ -416,6 +516,14 @@ Un atelier consomme 12 000 vis par an, à 0,50 € la vis. Une commande coûte 1
 **Données.** $D = 12\,000$ vis par an, $p_u = 0{,}50$ €, $C_L = 15$ €, $t = 0{,}25$.
 
 **Raisonnement.** Démonstration directe : on applique la formule de Wilson, puis celle du coût minimal.
+
+Le lot économique et le coût minimal sont :
+
+$$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t}}$$
+
+Au même lot :
+
+$$C(Q^*) = \sqrt{2 \, D \, C_L \, p_u \, t}$$
 
 Le loyer d'une vis vaut :
 
@@ -504,7 +612,19 @@ On reprend les roulements de l'exemple : $Q^* = 300$, coût de gestion 720 € p
 
 **Raisonnement.** Raisonnement par disjonction de cas : sans remise, avec remise, puis avec un coût de lancement réduit.
 
-Sans remise, au lot de 300, le coût total est l'achat plus la gestion :
+Le coût total additionne l'achat, la passation et la possession :
+
+$$T(Q) = D \, p_u + \frac{D}{Q} \, C_L + \frac{Q}{2} \, p_u \, t$$
+
+Le lot économique et son coût de gestion sont :
+
+$$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t}}$$
+
+Au même lot :
+
+$$C(Q^*) = \sqrt{2 \, D \, C_L \, p_u \, t}$$
+
+Sans remise, au lot de 300, l'achat et la gestion donnent :
 
 $$2\,400 \times 12 + 720 = 29\,520$$
 
@@ -599,17 +719,29 @@ print(f"C_L = {REDUCED_ORDER_COST} € : Q* = {economic_lot:.0f}, "
 
 **Raisonnement.** Démonstration directe : le coût $C(Q)$ décroît avant $Q^*$ et croît après ; le meilleur lot permis est donc l'un des deux multiples de 500 qui encadrent $Q^*$, et on les compare.
 
-**Étape 1, le lot idéal.**
+**Étape 1, les formules.** Le coût de gestion d'un lot $Q$ est :
+
+$$C(Q) = \frac{D}{Q} \, C_L + \frac{Q}{2} \, p_u \, t$$
+
+Il est minimal au lot économique :
+
+$$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t}}$$
+
+Sa valeur y est :
+
+$$C(Q^*) = \sqrt{2 \, D \, C_L \, p_u \, t}$$
+
+**Étape 2, le lot idéal.**
 
 $$Q^* = \sqrt{\frac{2 \times 6\,000 \times 75}{1{,}5}} = \sqrt{600\,000} \approx 774{,}6$$
 
 On a $500 < 774{,}6 < 1\,000$ : seuls ces deux lots sont candidats.
 
-**Étape 2, le coût minimal.**
+**Étape 3, le coût minimal.**
 
 $$C(Q^*) = \sqrt{2 \times 6\,000 \times 75 \times 1{,}5} = \sqrt{1\,350\,000} \approx 1\,161{,}9$$
 
-**Étape 3, les deux candidats.**
+**Étape 4, les deux candidats.**
 
 $$C(500) = \frac{6\,000}{500} \times 75 + \frac{500}{2} \times 1{,}5 = 900 + 375 = 1\,275$$
 
@@ -617,7 +749,7 @@ Avec deux cartons, il y a 6 commandes par an :
 
 $$C(1\,000) = \frac{6\,000}{1\,000} \times 75 + \frac{1\,000}{2} \times 1{,}5 = 450 + 750 = 1\,200$$
 
-**Étape 4, l'écart au minimum.**
+**Étape 5, l'écart au minimum.**
 
 $$\frac{1\,200}{1\,161{,}9} \approx 1{,}033$$
 
@@ -680,23 +812,36 @@ for boxes in (1, 2):
 
 ::: demonstration
 
-**Données.** $D = 9\,600$ pièces par an ; $p_u = 25$ € ; $t = 0{,}20$ par an ; réglage de 2,5 h à 60 € de l'heure ; lot visé $Q = 240$.
+**Données.** $D = 9\,600$ pièces par an ; $p_u = 25$ € ; $t = 0{,}20$ par an, donc un loyer de 5 € ; réglage de 2,5 h à 60 € de l'heure, soit 150 € ; lot visé $Q = 240$.
 
 **On cherche.** Le coût de lancement $C_L$ qui fait de 240 le lot économique, puis le coût et le stock qui en résultent.
 
 **Raisonnement.** Démonstration directe : on inverse la formule de Wilson pour exprimer $C_L$ en fonction de $Q^*$, puis on remplace.
 
-**Étape 1, la situation actuelle.**
+**Étape 1, isoler $C_L$.**
+
+:::: calcul Le coût de lancement visé
+- [3] On part de la formule de Wilson :
+
+  $$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t}}$$
+
+- [4] Les deux membres sont positifs ; on les élève au carré :
+
+  $$Q^{*2} = \frac{2 \, D \, C_L}{p_u \, t}$$
+
+- [1] On multiplie par $p_u \, t$ et on divise par $2D$ :
+
+  $$C_L = \frac{Q^{*2} \, p_u \, t}{2 \, D}$$
+
+::::
+
+Le coût de gestion minimal reste $C(Q^*) = \sqrt{2 \, D \, C_L \, p_u \, t}$.
+
+**Étape 2, la situation actuelle.** Avec $C_L = 150$ € :
 
 $$Q^* = \sqrt{\frac{2 \times 9\,600 \times 150}{5}} = \sqrt{576\,000} \approx 758{,}9$$
 
-**Étape 2, isoler $C_L$.** On élève la formule de Wilson au carré :
-
-$$Q^{*2} = \frac{2 \, D \, C_L}{p_u \, t}$$
-
-On multiplie par $p_u \, t$ et on divise par $2D$ :
-
-$$C_L = \frac{Q^{*2} \, p_u \, t}{2 \, D}$$
+Le coût vaut $\sqrt{2 \times 9\,600 \times 150 \times 5} = \sqrt{14\,400\,000} \approx 3\,795$ € par an.
 
 **Étape 3, le coût de lancement visé.**
 
@@ -708,7 +853,7 @@ $$C_L = \frac{240^2 \times 5}{2 \times 9\,600} = \frac{288\,000}{19\,200} = 15$$
 
 $$C(240) = \sqrt{2 \times 9\,600 \times 15 \times 5} = \sqrt{1\,440\,000} = 1\,200$$
 
-**Étape 5, les stocks moyens.** Avant, $758{,}9 / 2 \approx 379$ pièces ; après, $240 / 2 = 120$ pièces.
+**Étape 5, les stocks moyens.** Un demi-lot donne environ 379 pièces avant, et 120 pièces après.
 
 **Conclusion.** Il faut ramener le réglage de 2 h 30 à 15 minutes ; le lot passe à 240 pièces, le coût de gestion de 3 795 € à 1 200 € par an et le stock moyen de 379 à 120 pièces.
 
@@ -796,33 +941,46 @@ La demande est de 4 800 pistons par an, un lancement (réglage du tour) coûte 1
 
 **Données.** Production $p = 50$ par jour, consommation $d = 20$ par jour, $D = 4\,800$, $C_L = 120$ €, $p_u = 30$ €, $t = 0{,}18$.
 
+**On cherche.** Le stock maximal, le lot économique, et la durée de la campagne et du cycle.
+
 **Raisonnement.** Démonstration directe : le stock maximal d'une campagne donne le facteur $1 - d/p$, puis la formule de Wilson adaptée.
 
-Pendant la campagne, le stock gagne chaque jour :
+**Étape 1, le lot économique en symboles.**
 
-$$p - d = 50 - 20 = 30$$
+:::: calcul Le facteur de la fabrication sur place
+- [3] Le stock gagne $p - d$ pièces par jour, pendant les $Q / p$ jours de la campagne :
 
-La campagne dure $Q / p$ jours. Le stock maximal vaut :
+  $$S_{\max} = (p - d) \, \frac{Q}{p}$$
 
-$$(p - d) \times \frac{Q}{p} = Q \left(1 - \frac{d}{p}\right) = 0{,}6 \, Q$$
+- [4] On fait entrer $\dfrac{1}{p}$ dans la parenthèse :
 
-Le stock moyen est la moitié du stock maximal : $0{,}3 \, Q$. Le coût de gestion s'écrit donc :
+  $$S_{\max} = Q \left(1 - \frac{d}{p}\right)$$
 
-$$C(Q) = \frac{D}{Q} \, C_L + \frac{Q}{2} \left(1 - \frac{d}{p}\right) p_u \, t$$
+- [3] Le stock moyen est la moitié du stock maximal. Le coût de gestion s'écrit :
 
-C'est le coût de Wilson où $p_u t$ est multiplié par $1 - d/p$ ; la même démonstration donne :
+  $$C(Q) = \frac{D}{Q} \, C_L + \frac{Q}{2} \left(1 - \frac{d}{p}\right) p_u \, t$$
 
-$$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t \, (1 - d/p)}} = \sqrt{\frac{2 \times 4\,800 \times 120}{30 \times 0{,}18 \times 0{,}6}}$$
+- [1] C'est le coût de Wilson, où $p_u \, t$ est multiplié par $1 - d/p$. La même démonstration donne :
 
-On calcule le dénominateur puis le quotient :
+  $$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t \, (1 - d/p)}}$$
 
-$$Q^* = \sqrt{\frac{1\,152\,000}{3{,}24}} \approx 596$$
+::::
 
-Pour un lot de 600, la campagne et le cycle durent :
+**Étape 2, le facteur.** Avec $d = 20$ et $p = 50$ :
+
+$$1 - \frac{20}{50} = 0{,}6$$
+
+Le stock maximal vaut donc 0,6 fois le lot, et le stock moyen 0,3 fois le lot.
+
+**Étape 3, le lot économique.**
+
+$$Q^* = \sqrt{\frac{2 \times 4\,800 \times 120}{30 \times 0{,}18 \times 0{,}6}} = \sqrt{\frac{1\,152\,000}{3{,}24}} \approx 596$$
+
+**Étape 4, les durées.** Pour un lot de 600, la campagne et le cycle durent :
 
 $$\frac{600}{50} = 12 \text{ jours} \qquad \frac{600}{20} = 30 \text{ jours}$$
 
-**Conclusion.** Le stock maximal vaut $0{,}6 \, Q$, le lot économique environ 600 pistons ; la campagne dure 12 jours sur un cycle de 30.
+**Conclusion.** Le stock maximal vaut 60 % du lot, le lot économique environ 600 pistons ; la campagne dure 12 jours sur un cycle de 30.
 
 :::
 
@@ -899,13 +1057,21 @@ print(f"lancements {setups:.0f} €, possession {holding:.0f} €")
 
 **Raisonnement.** Démonstration directe : pour chaque $S$, la loi normale donne la probabilité de rupture à une commande ; l'espérance donne le nombre moyen de ruptures par an ; on ajoute la possession du stock de sécurité et on compare.
 
-**Étape 1, le lot économique.**
+**Étape 1, les formules.** Le lot économique est :
+
+$$Q^* = \sqrt{\frac{2 \, D \, C_L}{p_u \, t}}$$
+
+On note $q$ la probabilité de rupture à une commande, $N$ le nombre de commandes par an et $K$ le coût d'une rupture. La sécurité coûte par an :
+
+$$T(S) = S \, p_u \, t + N \, q \, K$$
+
+**Étape 2, le lot économique.**
 
 $$Q^* = \sqrt{\frac{2 \times 4\,800 \times 96}{4}} = \sqrt{230\,400} = 480$$
 
 Il y a donc $4\,800 / 480 = 10$ commandes par an.
 
-**Étape 2, la probabilité de rupture.** Avec un stock de sécurité $S$, il y a rupture quand la demande $X$ pendant le délai dépasse $100 + S$. Pour $S = 2\sigma$, par symétrie de la cloche :
+**Étape 3, la probabilité de rupture.** Avec un stock de sécurité $S$, il y a rupture quand la demande $X$ pendant le délai dépasse $100 + S$. Pour $S = 2\sigma$, par symétrie de la cloche :
 
 $$P(X > \mu + 2\sigma) = \frac{1 - 0{,}954}{2} = 0{,}023$$
 
@@ -915,15 +1081,15 @@ $$P(X > \mu + 3\sigma) = \frac{1 - 0{,}997}{2} = 0{,}0015$$
 
 Pour $S = 0$, la moitié de la cloche est au-dessus de la moyenne : la probabilité vaut 0,5.
 
-**Étape 3, le coût des ruptures.** Sur 10 commandes indépendantes de probabilité $p$, on attend $10 \, p$ ruptures, à 600 € chacune :
+**Étape 4, le coût des ruptures.** Sur 10 commandes, on attend en moyenne $10 \, q$ ruptures, à 600 € chacune :
 
 $$10 \times 0{,}5 \times 600 = 3\,000 \qquad 10 \times 0{,}023 \times 600 = 138 \qquad 10 \times 0{,}0015 \times 600 = 9$$
 
-**Étape 4, la possession du stock de sécurité.** Les $S$ roulements restent toute l'année, à 4 € chacun :
+**Étape 5, la possession du stock de sécurité.** Les $S$ roulements restent toute l'année, à 4 € chacun :
 
 $$30 \times 4 = 120 \qquad 45 \times 4 = 180$$
 
-**Étape 5, les totaux.**
+**Étape 6, les totaux.**
 
 $$0 + 3\,000 = 3\,000 \qquad 120 + 138 = 258 \qquad 180 + 9 = 189$$
 

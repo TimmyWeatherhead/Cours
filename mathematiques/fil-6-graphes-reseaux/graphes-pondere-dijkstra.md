@@ -180,6 +180,32 @@ $$\text{coût}(V) \leftarrow \min\big(\text{coût}(V) \,;\, \text{coût}(S) + w(
 
 La flèche $\leftarrow$ veut dire « prend la valeur », comme une affectation en Python. Si le minimum a changé, le **prédécesseur** de $V$ devient $S$ : on note d'où vient le meilleur chemin.
 
+::: demonstration La mise à jour garde le meilleur chemin connu
+
+**Données.** Un graphe à poids positifs ou nuls, un départ $M$. On note $c(V)$ le coût provisoire de $V$ : c'est le coût d'un chemin connu de $M$ à $V$, ou $\infty$ si on n'en connaît aucun. On note $\delta(V)$ le coût du plus court chemin.
+
+**On cherche.** À montrer que la mise à jour ne perd jamais un bon chemin et n'annonce jamais un coût impossible.
+
+**Raisonnement.** Démonstration directe : on compare les deux seuls chemins connus vers $V$, l'ancien et celui qui passe par $S$.
+
+**Étape 1, le chemin par $S$.** On suit le chemin connu de $M$ à $S$, puis l'arête de $S$ à $V$. Les poids s'additionnent :
+
+$$c_S(V) = c(S) + w(S, V)$$
+
+**Étape 2, on garde le moins cher.** L'ancien chemin coûte $c(V)$, le nouveau $c_S(V)$. Le nouveau coût provisoire $c'(V)$ est le plus petit des deux :
+
+$$c'(V) = \min\big(c(V) \,;\, c(S) + w(S, V)\big)$$
+
+**Étape 3, le coût reste celui d'un vrai chemin.** Dans les deux cas, $c'(V)$ est le coût d'un chemin qui existe. Or aucun chemin ne coûte moins que le plus court :
+
+$$\delta(V) \leq c'(V) \leq c(V)$$
+
+**Conclusion.** Un coût provisoire ne peut que baisser, et il ne descend jamais sous la vraie valeur $\delta(V)$. S'il l'atteint, il ne change plus.
+
+**Source.** [Anne Benoit, *Algorithmique 2*, ENS de Lyon, partie 2.4.2, « Relaxation » et « Propriété du majorant »](https://graal.ens-lyon.fr/~abenoit/algo2/PolyAlgo2AB.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** S est visité avec le coût 5 ; V a le coût provisoire 8 par un autre chemin ; l'arête S–V pèse 1.
@@ -219,6 +245,8 @@ $$c_C + r \geq c_B + 0 = c_B$$
 
 **Conclusion.** Aucun chemin ne coûte moins que $c_B$ : le coût de B est définitif.
 
+**Source.** [Anne Benoit, *Algorithmique 2*, ENS de Lyon, partie 2.4.2, « Dijkstra », paragraphe « Correction »](https://graal.ens-lyon.fr/~abenoit/algo2/PolyAlgo2AB.pdf)
+
 :::
 
 **Ce que cela représente.**
@@ -237,6 +265,39 @@ C'est aussi pourquoi un poids **négatif** casse tout : une arête négative pou
 À la fin, chaque sommet $V$ a un prédécesseur $p(V)$. Le plus court chemin du départ $M$ à $V$ se lit **à l'envers** :
 
 $$V \leftarrow p(V) \leftarrow p\big(p(V)\big) \leftarrow \cdots \leftarrow M$$
+
+::: demonstration Remonter les prédécesseurs donne bien un plus court chemin
+
+**Données.** Le tableau final de Dijkstra depuis $M$, avec des poids positifs ou nuls. On note $c(V)$ le coût définitif de $V$, et $p(V)$ le sommet marqué lors de la dernière amélioration de $c(V)$.
+
+**On cherche.** À montrer que la remontée depuis $V$ s'arrête en $M$, et que le chemin lu coûte $c(V)$.
+
+**Raisonnement.** Démonstration directe : on suit l'ordre dans lequel les sommets ont été marqués, puis on additionne les poids.
+
+**Étape 1, la remontée s'arrête.** Quand $p(V)$ améliore $V$, $p(V)$ vient d'être marqué, et $V$ ne l'est pas encore. Chaque pas mène donc à un sommet marqué plus tôt. Les sommets sont en nombre fini, et seul $M$ n'a pas de prédécesseur : la remontée finit en $M$, sans repasser deux fois au même endroit.
+
+**Étape 2, le coût du chemin lu.** On écrit une égalité par arête, puis on additionne.
+
+:::: calcul Du coût définitif à la somme des poids
+- [3] La dernière amélioration de $V$ a utilisé le coût de $p(V)$, déjà définitif :
+
+  $$c(V) = c\big(p(V)\big) + w\big(p(V), V\big)$$
+
+- [4] On recommence avec $U = p(V)$ : son coût se décompose de la même façon.
+
+  $$c(V) = c\big(p(U)\big) + w\big(p(U), U\big) + w(U, V)$$
+
+- [1] On continue jusqu'à $M$, dont le coût est nul. Il reste la somme des poids des arêtes $e$ du chemin :
+
+  $$c(V) = \sum_{e} w(e)$$
+
+::::
+
+**Conclusion.** Le chemin lu à l'envers va de $M$ à $V$ et son coût est $c(V)$, le plus petit possible : c'est un plus court chemin.
+
+**Source.** [Anne Benoit, *Algorithmique 2*, ENS de Lyon, partie 2.4.2, « Propriété de sous-graphe prédécesseur »](https://graal.ens-lyon.fr/~abenoit/algo2/PolyAlgo2AB.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -258,7 +319,46 @@ Le sommet choisi par A\* à chaque tour est celui qui rend le plus petit :
 
 $$\text{coût}(V) + h(V)$$
 
-Avec $h(V) = 0$ pour tout sommet, A\* redevient exactement Dijkstra. Pour que A\* trouve bien le plus court chemin, l'estimation $h(V)$ ne doit jamais dépasser le coût réel du reste du trajet.
+Avec $h(V) = 0$ pour tout sommet, A\* redevient exactement Dijkstra. Pour que A\* trouve bien le plus court chemin, il faut deux conditions. L'estimation $h(V)$ ne doit jamais dépasser le coût réel du reste du trajet. Et un sommet déjà visité doit pouvoir être repris si son coût baisse.
+
+::: demonstration Pourquoi A* trouve le plus court chemin
+
+**Données.** Des poids positifs ou nuls, un départ $M$, un but $B$. On note $c(V)$ le coût provisoire, $r(V)$ le coût réel du meilleur trajet de $V$ à $B$, et $h(V)$ l'estimation, avec $0 \leq h(V) \leq r(V)$. Un sommet dont le coût baisse redevient « à visiter ».
+
+**On cherche.** À montrer que, quand A\* choisit $B$, son coût $c(B)$ est le plus petit possible, noté $c^*$.
+
+**Raisonnement.** Démonstration par l'absurde : on suppose que A\* choisit $B$ avec un coût trop grand, $c(B) > c^*$.
+
+**Étape 1, un sommet oublié.** On suit un plus court chemin de $M$ à $B$. On prend son premier sommet $V$ encore à visiter. Les sommets qui le précèdent ont été visités avec leur coût exact, donc la mise à jour a donné à $V$ son coût exact.
+
+**Étape 2, les deux priorités.** On compare ce que A\* calcule pour $V$ et pour $B$.
+
+:::: calcul La priorité de V et celle du but
+- [3] Le coût exact de $V$ et le reste du chemin redonnent le plus petit coût :
+
+  $$c(V) + r(V) = c^*$$
+
+- [4] L'estimation ne dépasse pas le reste réel :
+
+  $$c(V) + h(V) \leq c(V) + r(V) = c^*$$
+
+- [3] Au but, il ne reste rien à parcourir : $r(B) = 0$, donc $h(B) = 0$.
+
+  $$c(B) + h(B) = c(B)$$
+
+- [1] Par hypothèse, $c(B)$ dépasse $c^*$ :
+
+  $$c(V) + h(V) < c(B) + h(B)$$
+
+::::
+
+**Étape 3, la contradiction.** La priorité de $V$ est plus petite que celle de $B$ : A\* aurait choisi $V$ avant $B$.
+
+**Conclusion.** Quand A\* choisit le but, son coût est le plus petit possible. Une estimation trop grande, elle, peut cacher le bon chemin.
+
+**Source.** [*Introduction to Artificial Intelligence*, cours CS 188, université de Californie à Berkeley, note 2, théorème d'optimalité de A\* (en anglais)](https://inst.eecs.berkeley.edu/~cs188/archive/fa22/assets/notes/cs188-fa22-note02.pdf)
+
+:::
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -365,6 +465,10 @@ Le programme affiche les coûts M 0, A 3, B 5, C 6, D 9, K 8 et le chemin `M -> 
 > **Piège n°2** : oublier un voisin qui a déjà un coût. Au tour 2, B vaut déjà 6 ; sans la comparaison à 3 + 2 = 5, B reste à 6, puis C passe à 7 au lieu de 6 et K à 9 au lieu de 8. On examine **tous** les voisins non visités.
 
 > **Piège n°3** : appliquer Dijkstra avec des poids négatifs. Un sommet déclaré définitif pourrait encore baisser, et l'algorithme le rate (exercice 3). Un temps ou une distance n'est jamais négatif ; un coût avec une remise peut l'être, et il faut alors un autre algorithme (Bellman-Ford).
+
+> **Piège n°4** : s'arrêter dès que le but reçoit un coût. Dans l'exercice 6, le point P reçoit 9 s au tour 2, mais ce coût est provisoire : il descend à 6 s au tour suivant. On s'arrête quand le but est **marqué**, pas quand il apparaît dans le tableau.
+
+> **Piège n°5** : prendre à chaque pas l'arête la moins chère. Dans l'exercice 6, en partant de O, cette règle donne O → B → A → C → P, soit 7 s, alors que O → B → A → P ne prend que 6 s. Dijkstra compare des coûts **depuis le départ**, pas des arêtes isolées.
 
 # Exercices corrigés
 
@@ -626,7 +730,11 @@ print("chemin S -> B -> A :", 3 + (-2))
 
 **Raisonnement.** Démonstration directe : on applique la mise à jour de Dijkstra tour par tour, puis on contrôle chaque résultat en additionnant les poids du chemin.
 
-**Étape 1, avec B–C.** Les mises à jour qui comptent sont :
+**Étape 1, la formule.** Quand on marque $S$, le coût de son voisin $V$ devient :
+
+$$c'(V) = \min\big(c(V) \,;\, c(S) + w(S, V)\big)$$
+
+**Étape 2, avec B–C.** Les mises à jour qui comptent sont :
 
 $$\text{coût}(B) = \min(5 \,;\, 2 + 2) = 4 \qquad \text{coût}(C) = \min(8 \,;\, 4 + 3) = 7$$
 
@@ -634,7 +742,7 @@ Puis D s'améliore par C :
 
 $$\text{coût}(D) = \min(11 \,;\, 7 + 2) = 9$$
 
-**Étape 2, sans B–C.** C ne peut être atteint que par A :
+**Étape 3, sans B–C.** C ne peut être atteint que par A :
 
 $$\text{coût}(C) = 2 + 6 = 8$$
 
@@ -642,7 +750,7 @@ Puis D se calcule par C ou par B :
 
 $$\text{coût}(D) = \min(4 + 7 \,;\, 8 + 2) = 10$$
 
-**Étape 3, le contrôle.** M → A → C → D vaut $2 + 6 + 2 = 10$ min ; M → A → B → D vaut $2 + 2 + 7 = 11$ min.
+**Étape 4, le contrôle.** M → A → C → D vaut $2 + 6 + 2 = 10$ min ; M → A → B → D vaut $2 + 2 + 7 = 11$ min.
 
 **Conclusion.** Le trajet passe de 9 min à 10 min : la fermeture de B–C coûte 1 min par trajet.
 
@@ -814,6 +922,10 @@ Une fraiseuse à commande numérique doit aller de l'origine O au point de contr
 
 **Raisonnement.** Démonstration directe : on compare les coûts des chemins concurrents vers A puis vers P.
 
+Chaque comparaison applique la mise à jour du cours :
+
+$$c'(V) = \min\big(c(V) \,;\, c(S) + w(S, V)\big)$$
+
 On compare les deux façons d'atteindre A :
 
 $$\min(4 \,;\, 2 + 1) = 3$$
@@ -906,15 +1018,23 @@ Sur le trajet B–C, une porte coupe-feu est fermée 3 fois sur 10 ; quand elle 
 
 **Raisonnement.** Démonstration directe : on remplace la durée aléatoire de B–C par son espérance, ce qui donne des poids positifs ; Dijkstra s'applique alors, et l'inéquation compare les deux meilleurs trajets.
 
-**Étape 1, Dijkstra sans la porte.** Les mises à jour décisives sont :
+**Étape 1, les formules.** Le coût d'un voisin $V$ du sommet marqué $S$ suit la mise à jour du cours. La durée de B–C vaut $t$ si la porte est ouverte, et $t + a$ si elle est fermée, avec la probabilité $p$ :
+
+$$c'(V) = \min\big(c(V) \,;\, c(S) + w(S, V)\big)$$
+
+L'espérance de cette durée $X$ vaut :
+
+$$E(X) = t(1 - p) + (t + a)p = t + a \, p$$
+
+**Étape 2, Dijkstra sans la porte.** Les mises à jour décisives sont :
 
 $$\text{coût}(C) = \min(30 + 20 \,;\, 40 + 15) = 50 \qquad \text{coût}(P) = \min(40 + 45 \,;\, 50 + 25) = 75$$
 
-**Étape 2, l'espérance de $X$.** $X$ prend deux valeurs, $20$ et $20 + 60 = 80$ :
+**Étape 3, l'espérance de $X$.** $X$ prend deux valeurs, $20$ et $20 + 60 = 80$ :
 
 $$E(X) = 20 \times 0{,}7 + 80 \times 0{,}3 = 14 + 24 = 38 \text{ s}$$
 
-**Étape 3, Dijkstra avec 38 s sur B–C.** C est mis à jour par A :
+**Étape 4, Dijkstra avec 38 s sur B–C.** C est mis à jour par A :
 
 $$\text{coût}(C) = \min(30 + 38 \,;\, 40 + 15) = 55$$
 
@@ -922,11 +1042,11 @@ Puis P :
 
 $$\text{coût}(P) = \min(40 + 45 \,;\, 55 + 25) = 80$$
 
-**Étape 4, la moyenne du trajet par B.** Par linéarité de la moyenne :
+**Étape 5, la moyenne du trajet par B.** Par linéarité de la moyenne :
 
 $$30 + 38 + 25 = 93 \text{ s}$$
 
-**Étape 5, le seuil.** Pour une probabilité $p$, la durée moyenne par B vaut $30 + (20 + 60p) + 25 = 75 + 60p$. Elle ne dépasse pas les 80 s du trajet par A si :
+**Étape 6, le seuil.** Pour une probabilité $p$, la durée moyenne par B vaut $30 + (20 + 60p) + 25 = 75 + 60p$. Elle ne dépasse pas les 80 s du trajet par A si :
 
 $$75 + 60p \leqslant 80 \quad \text{soit} \quad 60p \leqslant 5$$
 
@@ -934,7 +1054,7 @@ On divise par 60, un nombre positif :
 
 $$p \leqslant \frac{5}{60} = \frac{1}{12} \approx 0{,}083$$
 
-**Étape 6, le gain.** Avec $p = 0{,}3$, on gagne $93 - 80 = 13$ s par trajet :
+**Étape 7, le gain.** Avec $p = 0{,}3$, on gagne $93 - 80 = 13$ s par trajet :
 
 $$40 \times 13 = 520 \text{ s} \approx 8{,}7 \text{ min par jour}$$
 

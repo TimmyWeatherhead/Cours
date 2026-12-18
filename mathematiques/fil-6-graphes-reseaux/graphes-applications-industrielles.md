@@ -201,6 +201,8 @@ $$a = n - 1$$
 
 **Conclusion.** Un arbre à $n$ sommets a $n - 1$ arêtes ; une arête de plus fermerait un cycle, une de moins laisserait deux morceaux.
 
+**Source.** [Mathieu Sablik, *Graphe et langage*, université de Toulouse, propositions III.1 et III.3](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf)
+
 :::
 
 **Ce que cela représente.**
@@ -257,6 +259,8 @@ $$\chi(G) \le \Delta + 1$$
 
 **Conclusion.** $k_{\text{clique}} \le \chi(G) \le \Delta + 1$ : si une coloration utilise autant de couleurs que la plus grande clique, elle est minimale.
 
+**Source.** [Mathieu Sablik, *Graphe et langage*, université de Toulouse, chapitre IV, coloriage : clique et proposition IV.2](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf)
+
 :::
 
 **Ce que cela représente.**
@@ -285,6 +289,30 @@ On cherche alors une **chaîne alternée** : elle part d'un sommet libre, altern
 $$|C'| = |C| + 1$$
 
 où $|C|$ est le nombre d'arêtes du couplage. Le mathématicien Claude Berge a montré en 1957 qu'un couplage est maximum exactement quand il n'existe plus de chaîne alternée.
+
+::: demonstration Inverser une chaîne alternée gagne une arête
+
+**Données.** Un couplage $C$ : un ensemble d'arêtes où chaque sommet sert au plus une fois. On note $|C|$ son nombre d'arêtes.
+
+**On cherche.** L'effet d'une chaîne alternée entre deux sommets libres, et ce qui se passe quand il n'y en a plus.
+
+**Raisonnement.** Raisonnement par disjonction de cas : on suppose d'abord qu'une chaîne alternée existe, puis qu'aucune n'existe.
+
+**Cas 1, une chaîne existe.** Elle commence et finit par une arête hors du couplage, puisque ses deux bouts sont libres. Les arêtes alternent : s'il y en a $m$ dans le couplage, il y en a $m + 1$ en dehors.
+
+On inverse la chaîne. Un sommet intérieur touchait une arête du couplage, il en touche toujours une seule : il change juste de partenaire. Les deux bouts étaient libres, ils servent maintenant une fois. Le résultat $C'$ est donc un couplage :
+
+$$|C'| = |C| - m + (m + 1) = |C| + 1$$
+
+**Cas 2, un couplage plus grand existe.** Soit $D$ un couplage avec plus d'arêtes que $C$. On garde les arêtes qui sont dans un seul des deux. Chaque sommet en touche au plus deux, une de chaque : elles forment des chaînes et des cycles où $C$ et $D$ alternent.
+
+Un cycle contient autant d'arêtes de $C$ que de $D$. Comme $D$ en a plus au total, une chaîne contient plus d'arêtes de $D$ que de $C$. Elle commence et finit par une arête de $D$ : ses bouts sont libres pour $C$. C'est une chaîne alternée.
+
+**Conclusion.** Une chaîne alternée gagne une arête. Et s'il n'en reste aucune, aucun couplage ne fait mieux : $C$ est maximum.
+
+**Source.** [Frédéric Havet, *Matching in Graphs*, Inria Sophia Antipolis, chapitre 6, théorème de Berge (1957) (en anglais)](https://www-sop.inria.fr/members/Frederic.Havet/Cours/matching.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -360,6 +388,10 @@ $$2 + 3 + 3 + 4 = 12 \text{ k€}$$
 > **Piège n°2** : croire que Welsh-Powell donne toujours le minimum. C'est une méthode rapide, pas une garantie : sur un graphe en « couronne » (deux rangées reliées en zigzag), un ordre malheureux donne 3 couleurs alors que 2 suffisent. Si l'on a autant de couleurs que la plus grande clique, on ne peut pas faire mieux.
 
 > **Piège n°3** : s'arrêter quand l'affectation gloutonne bloque. Donner F à O1 et T à O2 laisse O3 sans machine, mais ce n'est pas le maximum. Une chaîne alternée (exercice 3) réaffecte O1 sur une autre machine et libère F pour O3. Un couplage n'est maximum que lorsqu'il n'y a plus de chaîne alternée.
+
+> **Piège n°4** : relier chaque poste à son voisin le moins cher, et s'arrêter là. Dans l'exemple, cela donne B–C, A–C et D–E : trois liaisons bon marché, mais deux morceaux, {A, B, C} et {D, E}, sans courant de l'un à l'autre. On compte les arêtes : il en faut $n - 1$, ici 4.
+
+> **Piège n°5** : croire que l'arbre couvrant minimal donne les trajets les plus courts. Il rend minimal le **total** des liaisons. Dans l'exemple, l'arbre relie A à B par C, pour un coût de 5, alors que la liaison directe coûte 4. Pour le trajet entre deux postes, il faut [Dijkstra](graphes-pondere-dijkstra.md).
 
 # Exercices corrigés
 
@@ -542,6 +574,10 @@ On reprend l'exemple, mais la liaison C–E est interdite : elle traverserait un
 **Données.** Liaisons sans C–E : B–C 2, A–C 3, D–E 3, A–B 4, B–D 5, C–D 6 ; 5 postes.
 
 **Raisonnement.** Démonstration directe : l'algorithme de Kruskal sans l'arête interdite, puis on compare au réseau sans contrainte.
+
+On note $w_e$ le coût d'une arête $e$. Le coût d'un arbre $A$, et le prix de la contrainte entre l'arbre libre $A$ et l'arbre contraint $A'$, valent :
+
+$$W_A = \sum_{e \in A} w_e \qquad \Delta W = W_{A'} - W_A$$
 
 Un arbre couvrant a $5 - 1 = 4$ arêtes. Kruskal garde B–C, A–C, D–E, refuse A–B qui ferme le cycle A, B, C, puis garde B–D. Le coût vaut :
 
@@ -856,25 +892,33 @@ Deux solutions sont possibles. L'**étoile** tire un câble de G vers chaque mac
 
 **Raisonnement.** Démonstration directe : la formule de la distance donne le poids de chaque liaison ; Kruskal donne l'arbre de longueur minimale ; les degrés donnent le nombre de boîtes.
 
-**Étape 1, deux distances de l'étoile.**
+**Étape 1, les formules.** La distance entre deux machines $M$ et $N$ suit le théorème de Pythagore :
+
+$$MN = \sqrt{(x_N - x_M)^2 + (y_N - y_M)^2}$$
+
+Un réseau de longueur $L$ avec $b$ boîtes, à $p$ euros le mètre et $q$ euros la boîte, coûte :
+
+$$K = p \, L + q \, b$$
+
+**Étape 2, deux distances de l'étoile.**
 
 $$GB = \sqrt{9^2 + 4^2} = \sqrt{97} \approx 9{,}85 \qquad GE = \sqrt{15^2 + 12^2} = \sqrt{369} \approx 19{,}21$$
 
 Avec $GA = 5$, $GC = \sqrt{81 + 144} = 15$ et $GD = 12$, l'étoile mesure $5 + 9{,}85 + 15 + 12 + 19{,}21 \approx 61{,}06$ m.
 
-**Étape 2, le tri des liaisons.** Parmi les 15 paires, les plus courtes sont :
+**Étape 3, le tri des liaisons.** Parmi les 15 paires, les plus courtes sont, en mètres : GA 5, AB 6, CE 6, BC 8, AD 8,54 et CD 9. Pour AD, le calcul est :
 
-$$GA = 5 \le AB = 6 = CE \le BC = 8 \le AD = \sqrt{3^2 + 8^2} \approx 8{,}54 \le CD = 9$$
+$$\sqrt{(0 - 3)^2 + (12 - 4)^2} = \sqrt{73} \approx 8{,}54$$
 
-**Étape 3, Kruskal.** GA, AB et CE ne ferment aucun cycle. BC relie {G, A, B} à {C, E}. AD ajoute D. On a $6 - 1 = 5$ arêtes : on s'arrête.
+**Étape 4, Kruskal.** GA, AB et CE ne ferment aucun cycle. BC relie {G, A, B} à {C, E}. AD ajoute D. On a $6 - 1 = 5$ arêtes : on s'arrête.
 
-**Étape 4, la longueur de l'arbre.**
+**Étape 5, la longueur de l'arbre.**
 
 $$5 + 6 + 6 + 8 + \sqrt{73} \approx 33{,}54 \text{ m}$$
 
-**Étape 5, les boîtes.** Une machine de degré 2 ou plus dans l'arbre renvoie le courant : A (degré 3), B (degré 2) et C (degré 2). D et E sont des feuilles. Il faut 3 boîtes.
+**Étape 6, les boîtes.** Une machine de degré 2 ou plus dans l'arbre renvoie le courant : A (degré 3), B (degré 2) et C (degré 2). D et E sont des feuilles. Il faut 3 boîtes.
 
-**Étape 6, les coûts.**
+**Étape 7, les coûts.**
 
 $$33{,}54 \times 45 + 3 \times 150 \approx 1\,509{,}48 + 450 = 1\,959{,}48 \text{ €}$$
 

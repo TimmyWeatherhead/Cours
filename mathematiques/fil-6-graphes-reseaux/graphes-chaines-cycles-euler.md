@@ -159,6 +159,28 @@ $$m_{ij} = \begin{cases} 1 & \text{si les sommets } i \text{ et } j \text{ sont 
 
 ![1. Graphe A, B, C, D avec les arêtes A-B, A-C, B-C, C-D. 2. Sa matrice d'adjacence, lignes A (0, 1, 1, 0), B (1, 0, 1, 0), C (1, 1, 0, 1), D (0, 0, 1, 0) ; sommes des lignes 2, 2, 3, 1, égales aux degrés](img/eul-matrice.svg)
 
+::: demonstration La matrice est symétrique et ses lignes donnent les degrés
+
+**Données.** Un graphe non orienté à $p$ sommets, sans boucle, avec au plus une arête entre deux sommets ; sa matrice d'adjacence $M$, de coefficients $m_{ij}$.
+
+**On cherche.** Le lien entre $m_{ij}$ et $m_{ji}$, et la somme des coefficients d'une ligne.
+
+**Raisonnement.** Démonstration directe : on revient à la définition de $m_{ij}$, qui vaut 1 quand $i$ et $j$ sont adjacents et 0 sinon.
+
+**Étape 1, la symétrie.** L'arête entre $i$ et $j$ est la même que l'arête entre $j$ et $i$. Les deux coefficients valent donc 1 ensemble, ou 0 ensemble :
+
+$$m_{ij} = m_{ji}$$
+
+**Étape 2, la somme d'une ligne.** Dans la ligne $i$, chaque voisin de $i$ apporte 1, et chaque autre sommet apporte 0. La somme compte donc les voisins de $i$ :
+
+$$\sum_{j} m_{ij} = \deg(i)$$
+
+**Conclusion.** La matrice d'adjacence est symétrique, et la somme de la ligne $i$ est le degré du sommet $i$. C'est un contrôle rapide d'une matrice écrite à la main.
+
+**Source.** [Mathieu Sablik, *Graphe et langage*, université de Toulouse, partie I.3.4, « Matrices d'adjacence », et partie I.2.3 pour le degré](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Dessin 1 : un graphe à 4 sommets ; dessin 2 : sa matrice $M$.
@@ -203,6 +225,8 @@ $$\left(M^n\right)_{ij} = \sum_{k} \left(M^{n-1}\right)_{ik} \, m_{kj}$$
 Par hypothèse de récurrence, $\left(M^{n-1}\right)_{ik}$ est le nombre de chaînes de longueur $n - 1$ de $i$ à $k$. Multiplié par $m_{kj}$, il compte celles que l'on prolonge par l'arête de $k$ à $j$. Toute chaîne de longueur $n$ de $i$ à $j$ s'obtient ainsi d'une seule façon, avec pour $k$ son avant-dernier sommet.
 
 **Conclusion.** $\left(M^2\right)_{ij}$ est le nombre de chaînes de longueur 2 de $i$ à $j$, et de proche en proche $\left(M^n\right)_{ij}$ est le nombre de chaînes de longueur $n$.
+
+**Source.** [Mathieu Sablik, *Graphe et langage*, université de Toulouse, proposition II.1](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf)
 
 :::
 
@@ -269,6 +293,8 @@ $$\deg(\text{arrivée}) = 2p'' + 1$$
 Ce sont les seuls sommets qui peuvent être impairs. Si la chaîne est fermée, le départ et l'arrivée se confondent et leurs deux arêtes « en plus » s'ajoutent : le degré est pair.
 
 **Conclusion.** Un graphe qui a une chaîne eulérienne a 0 ou 2 sommets de degré impair. La réciproque (la chaîne existe dès que le graphe est connexe avec 0 ou 2 sommets impairs) est le théorème d'Euler, admis ici.
+
+**Source.** [Mathieu Sablik, *Graphe et langage*, université de Toulouse, théorème II.4](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf)
 
 :::
 
@@ -372,6 +398,10 @@ Elle emprunte 8 travées : les 6 du parc, plus A–B et C–D une seconde fois.
 
 > **Piège n°3** : compter les sommets au lieu des arêtes. La chaîne A → B → C passe par 3 sommets mais sa longueur est 2. C'est cette longueur que donne l'exposant $n$ de $M^n$.
 
+> **Piège n°4** : croire que $M^n$ compte des trajets sans retour en arrière. Dans le triangle de l'exercice 3, $M^3$ annonce 3 chaînes de A à B, et A → B → A → B en fait partie : elle repasse sur la même arête. $M^n$ compte **toutes** les chaînes de longueur exactement $n$, même celles qui tournent en rond.
+
+> **Piège n°5** : partir de n'importe quel sommet. Avec 2 sommets impairs, la chaîne eulérienne commence forcément à l'un et finit à l'autre. Dans l'exercice 1, partir de B, de degré 2, mène toujours à une impasse avant d'avoir pris les 5 arêtes. Le départ est libre seulement quand tous les degrés sont pairs.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -402,7 +432,11 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Étape 1, la longueur.** La chaîne A → B → C → D emprunte 3 arêtes : sa longueur vaut 3.
 
-**Étape 2, les degrés.** On contrôle par la formule des degrés, avec 5 arêtes :
+**Étape 2, les degrés.** On contrôle par la formule des degrés, où $a$ est le nombre d'arêtes :
+
+$$\sum_{v} \deg(v) = 2a$$
+
+Ici, $a = 5$ :
 
 $$3 + 2 + 3 + 2 = 10 = 2 \times 5$$
 
@@ -460,7 +494,11 @@ On reprend le graphe des sept ponts : A et C sont reliés par deux ponts, B et C
 
 **Raisonnement.** Raisonnement par disjonction de cas : avec sept ponts, puis avec le huitième pont, on compte les sommets de degré impair.
 
-On contrôle les degrés par la formule des degrés, avec 7 arêtes :
+On contrôle par la formule des degrés, où $a$ est le nombre de ponts :
+
+$$\sum_{v} \deg(v) = 2a$$
+
+Avec 7 ponts, la somme des degrés vaut :
 
 $$3 + 3 + 5 + 3 = 14$$
 
@@ -539,31 +577,25 @@ On reprend le triangle A–B, B–C, A–C.
 
 **Raisonnement.** Démonstration directe : on calcule $M^2$ puis $M^3$ coefficient par coefficient, en utilisant la symétrie du triangle.
 
+La règle du produit donne les coefficients de $M^2$, puis ceux de $M^3 = M^2 \times M$ :
+
+$$\left(M^2\right)_{ij} = \sum_k m_{ik} \, m_{kj} \qquad \left(M^3\right)_{ij} = \sum_k \left(M^2\right)_{ik} \, m_{kj}$$
+
 Chaque sommet est adjacent aux deux autres :
 
 $$M = \begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 1 \\ 1 & 1 & 0 \end{pmatrix}$$
 
-Le coefficient $(A, A)$ de $M^2$ est le produit de la ligne A par la colonne A :
+**Le carré.** Les trois sommets jouent le même rôle : il suffit de deux coefficients.
 
-$$0 \times 0 + 1 \times 1 + 1 \times 1 = 2$$
-
-Le coefficient $(A, B)$ est le produit de la ligne A par la colonne B :
-
-$$0 \times 1 + 1 \times 0 + 1 \times 1 = 1$$
-
-Les trois sommets jouent le même rôle, donc les autres coefficients suivent :
+- Ligne A par colonne A : $0 \times 0 + 1 \times 1 + 1 \times 1 = 2$. La diagonale vaut 2.
+- Ligne A par colonne B : $0 \times 1 + 1 \times 0 + 1 \times 1 = 1$. Les autres coefficients valent 1.
 
 $$M^2 = \begin{pmatrix} 2 & 1 & 1 \\ 1 & 2 & 1 \\ 1 & 1 & 2 \end{pmatrix}$$
 
-On calcule $M^3 = M^2 \times M$. Le coefficient $(A, B)$ est le produit de la ligne A de $M^2$ par la colonne B de $M$ :
+**Le cube.** On multiplie les lignes de $M^2$ par les colonnes de $M$ :
 
-$$2 \times 1 + 1 \times 0 + 1 \times 1 = 3$$
-
-Le coefficient $(A, A)$ est le produit de la ligne A de $M^2$ par la colonne A de $M$ :
-
-$$2 \times 0 + 1 \times 1 + 1 \times 1 = 2$$
-
-Par la même symétrie :
+- Ligne A par colonne A : $2 \times 0 + 1 \times 1 + 1 \times 1 = 2$. La diagonale vaut 2.
+- Ligne A par colonne B : $2 \times 1 + 1 \times 0 + 1 \times 1 = 3$. Les autres coefficients valent 3.
 
 $$M^3 = \begin{pmatrix} 2 & 3 & 3 \\ 3 & 2 & 3 \\ 3 & 3 & 2 \end{pmatrix}$$
 
@@ -626,15 +658,15 @@ print("chaînes de longueur 3 de A à B :", M3[0][1])
 
 **Raisonnement.** Démonstration directe : on applique la règle du produit, $\left(M^2\right)_{ij} = \sum_k m_{ik} m_{kj}$, puis la propriété du cours sur les chaînes de longueur 2.
 
-**Étape 1, le coefficient $(A, D)$.** On multiplie la ligne de A par la colonne de D :
+**Étape 1, un coefficient de la diagonale.** Pour un sommet $i$, on a $m_{ki} = m_{ik}$ et $m_{ik}^2 = m_{ik}$, car $m_{ik}$ vaut 0 ou 1 :
+
+$$\left(M^2\right)_{ii} = \sum_k m_{ik} \, m_{ki} = \sum_k m_{ik} = \deg(i)$$
+
+**Étape 2, le coefficient $(A, D)$.** On multiplie la ligne de A par la colonne de D :
 
 $$\left(M^2\right)_{AD} = 0 \times 0 + 1 \times 0 + 1 \times 1 + 0 \times 0 = 1$$
 
 Le seul produit non nul passe par $k = C$ : la chaîne A → C → D.
-
-**Étape 2, un coefficient de la diagonale.** Pour un sommet $i$, on a $m_{ki} = m_{ik}$ et $m_{ik}^2 = m_{ik}$, car $m_{ik}$ vaut 0 ou 1 :
-
-$$\left(M^2\right)_{ii} = \sum_k m_{ik} \, m_{ki} = \sum_k m_{ik} = \deg(i)$$
 
 **Étape 3, les valeurs.** La diagonale vaut donc $\deg(A) = 2$, $\deg(B) = 2$, $\deg(C) = 3$, $\deg(D) = 1$.
 
@@ -700,11 +732,15 @@ print(f"diagonale : {[m2[i][i] for i in range(4)]} ; degrés : {[sum(l) for l in
 
 **Raisonnement.** Démonstration directe : une tournée fermée demande des degrés tous pairs ; reprendre un chemin de A à C ajoute 1 au degré de A et de C, et 2 aux sommets intermédiaires ; on choisit le chemin le plus court.
 
-**Étape 1, la longueur des allées.**
+**Étape 1, la formule.** On note $L$ la longueur de toutes les allées et $D$ celle du chemin repris. La tournée fermée mesure :
+
+$$T = L + D$$
+
+La longueur des allées vaut :
 
 $$20 + 30 + 20 + 30 + 40 = 140 \text{ m}$$
 
-**Étape 2, les sommets impairs.** $\deg(A) = 3$ et $\deg(C) = 3$ ; M et B ont le degré 2 :
+**Étape 2, les sommets impairs.** On a $\deg(A) = 3$ et $\deg(C) = 3$ ; M et B ont le degré 2 :
 
 $$N_{\text{impairs}} = 2$$
 
@@ -774,7 +810,11 @@ Le parc de l'exemple a été réaménagé : une nouvelle travée relie la zone D
 
 **Raisonnement.** Raisonnement par disjonction de cas : avec la travée D–M, puis sans la travée A–B, on compte les sommets de degré impair.
 
-Avec D–M, il y a 7 travées. On contrôle les degrés de M, A, B, C, D :
+On contrôle par la formule des degrés, où $a$ est le nombre de travées :
+
+$$\sum_{v} \deg(v) = 2a$$
+
+Avec D–M, il y a 7 travées. Les degrés de M, A, B, C, D donnent :
 
 $$3 + 3 + 3 + 3 + 2 = 14$$
 
@@ -872,35 +912,39 @@ La découpe avance à 2 000 mm/min, le déplacement à vide à 10 000 mm/min. Un
 
 **Raisonnement.** Démonstration directe : la condition d'Euler sur les degrés donne le nombre de traits ; Pythagore donne la distance à vide en biais ; la proportionnalité entre durée et longueur donne les temps.
 
-**Étape 1, les degrés.** Chaque milieu touche deux demi-côtés et une barre : degré 3. Le centre touche les quatre demi-barres : degré 4. Contrôle par la formule des degrés, avec 12 traits :
+**Étape 1, les formules.** Pour un motif de $a$ traits, la somme des degrés est connue. Le temps par pièce additionne la découpe $L$ à la vitesse $v$, le trajet à vide $L_0$ à la vitesse $v_0$, et $k$ amorçages de durée $t_a$ :
+
+$$\sum_{s} \deg(s) = 2a \qquad T = \frac{L}{v} + \frac{L_0}{v_0} + k \, t_a$$
+
+**Étape 2, les degrés.** Chaque milieu touche deux demi-côtés et une barre : degré 3. Le centre touche les quatre demi-barres : degré 4. Contrôle par la formule des degrés, avec 12 traits :
 
 $$4 \times 2 + 4 + 4 \times 3 = 24 = 2 \times 12$$
 
-**Étape 2, un seul trait est impossible.** Le motif a quatre points impairs :
+**Étape 3, un seul trait est impossible.** Le motif a quatre points impairs :
 
 $$N_{\text{impairs}} = 4$$
 
 La condition d'Euler n'est pas remplie.
 
-**Étape 3, deux traits suffisent.** Un déplacement à vide de N à S ajoute 1 au degré de N et de S, qui passent à 4. Il reste O et E impairs :
+**Étape 4, deux traits suffisent.** Un déplacement à vide de N à S ajoute 1 au degré de N et de S, qui passent à 4. Il reste O et E impairs :
 
 $$N_{\text{impairs}} = 2$$
 
 Une chaîne de O à E prend chaque trait une fois, plus le passage à vide : elle se coupe en deux traits de torche. Le programme de la question 2 utilise les 12 traits, chacun une fois.
 
-**Étape 4, les longueurs à vide.** De S (120 ; 0) à O (0 ; 50), le trajet est l'hypoténuse d'un triangle rectangle de côtés 120 mm et 50 mm :
+**Étape 5, les longueurs à vide.** De S (120 ; 0) à O (0 ; 50), le trajet est l'hypoténuse d'un triangle rectangle de côtés 120 mm et 50 mm :
 
 $$d^2 = 120^2 + 50^2 = 14\,400 + 2\,500 = 16\,900$$
 
 D'où $d = 130$ mm. Programme actuel : $120 + 130 = 250$ mm. Programme d'Euler : 100 mm.
 
-**Étape 5, les durées.** La longueur découpée vaut $2 \times 240 + 2 \times 100 + 100 + 240 = 1\,020$ mm. Avec $t = L / v$ :
+**Étape 6, les durées.** La longueur découpée vaut $2 \times 240 + 2 \times 100 + 100 + 240 = 1\,020$ mm. Avec $t = L / v$ :
 
 $$t_{\text{découpe}} = \frac{1\,020}{2\,000} \text{ min} = 0{,}51 \text{ min} = 30{,}6 \text{ s}$$
 
 À vide : $250 / 10\,000 = 0{,}025$ min, soit 1,5 s ; et $100 / 10\,000 = 0{,}01$ min, soit 0,6 s.
 
-**Étape 6, le temps par pièce.** Avec trois amorçages :
+**Étape 7, le temps par pièce.** Avec trois amorçages :
 
 $$T_{\text{actuel}} = 30{,}6 + 1{,}5 + 12 = 44{,}1 \text{ s}$$
 
@@ -908,7 +952,7 @@ Avec deux amorçages seulement :
 
 $$T_{\text{Euler}} = 30{,}6 + 0{,}6 + 8 = 39{,}2 \text{ s}$$
 
-**Étape 7, le gain par jour.** Le gain vaut $44{,}1 - 39{,}2 = 4{,}9$ s par pièce. Pour 600 pièces : $600 \times 4{,}9 = 2\,940$ s, soit 49 min. À 1,50 € la minute :
+**Étape 8, le gain par jour.** Le gain vaut $44{,}1 - 39{,}2 = 4{,}9$ s par pièce. Pour 600 pièces : $600 \times 4{,}9 = 2\,940$ s, soit 49 min. À 1,50 € la minute :
 
 $$49 \times 1{,}50 = 73{,}50 \text{ €}$$
 

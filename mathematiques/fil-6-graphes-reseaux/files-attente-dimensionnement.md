@@ -185,6 +185,34 @@ $$\rho < 1 \quad \text{(condition de stabilité)}$$
 
 Si $\rho \geq 1$, il arrive plus de travail que le poste ne peut en faire : la file grandit d'heure en heure et ne se vide jamais.
 
+::: demonstration L'occupation et la condition de stabilité
+
+**Données.** Des pièces arrivent à la cadence moyenne $\lambda$ ; un serveur traite $\mu$ pièces par heure quand il travaille. On observe le poste pendant une longue durée $t$.
+
+**On cherche.** La part du temps où le serveur travaille, et ce qui se passe quand il arrive trop de travail.
+
+**Raisonnement.** Démonstration directe : on compte les heures de travail qui arrivent pendant $t$, puis on les compare à $t$.
+
+**Étape 1, le travail qui arrive.** Pendant $t$, il arrive en moyenne $\lambda t$ pièces. Chacune demande $1 / \mu$ heure. Le travail apporté vaut :
+
+$$H = \lambda t \times \frac{1}{\mu}$$
+
+**Étape 2, la part du temps.** Si le poste suit, il fait tout ce travail. On divise par la durée observée :
+
+$$\rho = \frac{H}{t} = \frac{\lambda}{\mu}$$
+
+**Étape 3, le poste débordé.** Le serveur ne peut pas travailler plus de $t$ heures. Le travail qui reste vaut au moins :
+
+$$H - t = (\rho - 1) \, t$$
+
+Si $\rho > 1$, ce reste grandit sans limite avec $t$ : la file ne se stabilise jamais.
+
+**Conclusion.** L'occupation vaut $\rho = \lambda / \mu$, et un poste qui tient a forcément $\rho \leq 1$. Pour des arrivées et des services au hasard, on admet que le cas $\rho = 1$ déborde aussi : il faut $\rho < 1$.
+
+**Source.** [Ana Busic, *Processus de Markov et les files d'attente*, Inria Paris et ENS, cours 9, exemple M/M/1, « Utilisation » et condition de stabilité](https://www.di.ens.fr/~busic/mar/cours/MAR_2018_cours9.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Au poste de contrôle, $\lambda = 8$ et $\mu = 10$ pièces par heure.
@@ -206,35 +234,57 @@ $$L_q = L - \rho = \frac{\rho^2}{1 - \rho}$$
 
 ::: demonstration De L à Lq
 
-**Données.** $P(n) = (1 - \rho) \rho^n$ pour $n = 0, 1, 2, \dots$, avec $0 < \rho < 1$.
+**Données.** $P(n) = (1 - \rho) \, \rho^n$ pour $n = 0, 1, 2, \dots$, avec $0 < \rho < 1$.
+
+**On cherche.** Le nombre moyen $L$ de pièces au poste, puis le nombre moyen $L_q$ de pièces qui attendent.
 
 **Raisonnement.** Démonstration directe : la moyenne de la loi géométrique donne $L$, puis on retire la pièce en cours de service.
 
-Le nombre moyen de pièces au poste est l'espérance de $n$ :
+**Outil (BAC+1).** Pour $0 < \rho < 1$, la somme $1 + \rho + \rho^2 + \dots$ vaut $\dfrac{1}{1 - \rho}$. On admet qu'on peut la dériver terme à terme.
 
-$$L = \sum_{n \geq 0} n \, (1 - \rho) \, \rho^n$$
+**Étape 1, les pièces au poste.**
 
-Pour $0 < \rho < 1$, la dérivée de la série géométrique $\sum_{n \geq 0} \rho^n = \dfrac{1}{1 - \rho}$ donne $\sum_{n \geq 1} n \, \rho^{n-1} = \dfrac{1}{(1 - \rho)^2}$, donc :
+:::: calcul La moyenne L
+- [3] $L$ est l'espérance de $n$ :
 
-$$L = (1 - \rho) \, \rho \times \frac{1}{(1 - \rho)^2} = \frac{\rho}{1 - \rho}$$
+  $$L = \sum_{n \geq 0} n \, (1 - \rho) \, \rho^n$$
 
-Le serveur contient une pièce quand il travaille, ce qui arrive avec la probabilité $P(n \geq 1) = 1 - P(0) = \rho$ : il contient donc $\rho$ pièce en moyenne. La file seule contient le reste :
+- [4] On sort les facteurs qui ne dépendent pas de $n$ ; le terme $n = 0$ est nul :
 
-$$L_q = L - \rho$$
+  $$L = (1 - \rho) \, \rho \sum_{n \geq 1} n \, \rho^{n-1}$$
 
-On remplace $L$ :
+- [4] La somme restante est la dérivée de $\dfrac{1}{1 - \rho}$ :
 
-$$L_q = \frac{\rho}{1 - \rho} - \rho$$
+  $$\sum_{n \geq 1} n \, \rho^{n-1} = \frac{1}{(1 - \rho)^2}$$
 
-On réduit au même dénominateur :
+- [1] On remplace et on simplifie par $1 - \rho$ :
 
-$$L_q = \frac{\rho - \rho (1 - \rho)}{1 - \rho}$$
+  $$L = \frac{\rho}{1 - \rho}$$
 
-On développe le numérateur :
+::::
 
-$$L_q = \frac{\rho^2}{1 - \rho}$$
+**Étape 2, la pièce en service.** Le serveur contient une pièce quand il travaille, ce qui arrive avec la probabilité $1 - P(0) = \rho$. Il contient donc $\rho$ pièce en moyenne.
 
-**Conclusion.** Le nombre moyen de pièces en attente vaut $L_q = \rho^2 / (1 - \rho)$.
+**Étape 3, la file seule.**
+
+:::: calcul La moyenne Lq
+- [3] On retire la pièce en service :
+
+  $$L_q = L - \rho = \frac{\rho}{1 - \rho} - \rho$$
+
+- [4] On réduit au même dénominateur :
+
+  $$L_q = \frac{\rho - \rho (1 - \rho)}{1 - \rho}$$
+
+- [1] On développe le numérateur :
+
+  $$L_q = \frac{\rho^2}{1 - \rho}$$
+
+::::
+
+**Conclusion.** Le nombre moyen de pièces au poste vaut $\rho / (1 - \rho)$, et celui des pièces en attente $L_q = \rho^2 / (1 - \rho)$.
+
+**Source.** [Ana Busic, *Processus de Markov et les files d'attente*, Inria Paris et ENS, cours 9, exemple M/M/1, calcul du nombre moyen](https://www.di.ens.fr/~busic/mar/cours/MAR_2018_cours9.pdf)
 
 :::
 
@@ -260,6 +310,42 @@ On en tire les temps, en utilisant $\lambda = \rho \mu$, d'où $\lambda (1 - \rh
 $$W_q = \frac{L_q}{\lambda} = \frac{\rho^2}{\lambda (1 - \rho)} = \frac{\rho}{\mu - \lambda}$$
 
 $$W = \frac{L}{\lambda} = \frac{\rho}{\lambda (1 - \rho)} = \frac{1}{\mu - \lambda}$$
+
+::: demonstration La loi de Little et les temps d'attente
+
+**Données.** On observe un poste pendant une longue durée $t$, vide au début et à la fin. Il reçoit $A$ pièces ; la pièce $i$ y passe le temps $T_i$.
+
+**On cherche.** Le lien entre le nombre moyen $L$ de pièces, la cadence $\lambda$ et le temps moyen $W$, puis les formules des temps.
+
+**Raisonnement.** Démonstration directe : on compte de deux façons le même total d'heures de présence, noté $S$.
+
+**Étape 1, pièce par pièce.** On additionne les temps de présence, dont la moyenne est $W$ :
+
+$$S = \sum_{i} T_i = A \, W$$
+
+**Étape 2, heure par heure.** Le poste contient en moyenne $L$ pièces pendant la durée $t$ :
+
+$$S = L \, t$$
+
+**Étape 3, la loi de Little.** Les deux totaux sont égaux, et $A / t$ est la cadence d'arrivée :
+
+$$L = \frac{A}{t} \, W = \lambda \, W$$
+
+Rien ne dépend du poste choisi. Le même comptage, fait sur la file seule, donne $L_q = \lambda \, W_q$.
+
+**Étape 4, les temps d'une file M/M/1.** Comme $\lambda = \rho \mu$, on a $\lambda (1 - \rho) = \rho (\mu - \lambda)$. On divise $L$ puis $L_q$ par $\lambda$ :
+
+$$W = \frac{\rho}{\lambda (1 - \rho)} = \frac{1}{\mu - \lambda}$$
+
+La file seule donne de même :
+
+$$W_q = \frac{\rho^2}{\lambda (1 - \rho)} = \frac{\rho}{\mu - \lambda}$$
+
+**Conclusion.** Le nombre moyen est la cadence d'arrivée fois le temps moyen. Quand le poste n'est pas vide aux deux bouts, l'écart ne porte que sur quelques pièces : il devient négligeable sur une longue durée.
+
+**Source.** [Ana Busic, *Processus de Markov et les files d'attente*, Inria Paris et ENS, cours 9, « Formule de Little » et exemple M/M/1](https://www.di.ens.fr/~busic/mar/cours/MAR_2018_cours9.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -352,6 +438,10 @@ $$W_q = \frac{L_q}{\lambda} \approx \frac{0{,}152}{8} \approx 0{,}019 \text{ h} 
 
 > **Piège n°3** : appliquer M/M/1 à une ligne cadencée. Le modèle suppose des arrivées au hasard. Si une ligne synchronisée envoie une pièce toutes les 7,5 minutes pile et que le contrôle dure toujours 6 minutes, il n'y a jamais de file. Les formules chiffrent le hasard ; elles surestiment l'attente quand les arrivées et les services sont réguliers.
 
+> **Piège n°4** : croire que l'attente dépend seulement de l'occupation. Avec $\lambda = 8$ et $\mu = 10$, on attend 24 minutes. Avec $\lambda = 16$ et $\mu = 20$, l'occupation est la même, 0,8, mais $W_q = 0{,}8 / 4 = 0{,}2$ h, soit 12 minutes. À occupation égale, un poste deux fois plus rapide fait attendre deux fois moins.
+
+> **Piège n°5** : confondre $W_q$ et $W$. $W_q$ est le temps passé dans la file, $W$ ajoute la durée du service. Au poste de contrôle, une pièce attend 24 minutes, mais elle ressort au bout de 30 minutes. Pour promettre un délai à un client, c'est $W$ qu'il faut.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -378,21 +468,29 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Raisonnement.** Démonstration directe : on convertit la durée de mesure en cadence, puis on applique les formules de la file M/M/1.
 
-**Étape 1, la cadence de service.** Une mesure dure 12 min, soit 12/60 h :
+**Étape 1, les formules.** On part de $\lambda$ et de $\mu$ :
+
+$$\rho = \frac{\lambda}{\mu} \qquad L_q = \frac{\rho^2}{1 - \rho}$$
+
+Les temps se calculent avec l'avance du poste, $\mu - \lambda$ :
+
+$$W_q = \frac{\rho}{\mu - \lambda} \qquad W = \frac{1}{\mu - \lambda}$$
+
+**Étape 2, la cadence de service.** Une mesure dure 12 min, soit 12/60 h :
 
 $$\mu = \frac{60}{12} = 5$$
 
-**Étape 2, l'occupation.**
+**Étape 3, l'occupation.**
 
-$$\rho = \frac{\lambda}{\mu} = \frac{4}{5} = 0{,}8$$
+$$\rho = \frac{4}{5} = 0{,}8$$
 
-**Étape 3, la file.**
+**Étape 4, la file.**
 
-$$L_q = \frac{\rho^2}{1 - \rho} = \frac{0{,}64}{0{,}2} = 3{,}2$$
+$$L_q = \frac{0{,}8^2}{1 - 0{,}8} = \frac{0{,}64}{0{,}2} = 3{,}2$$
 
-**Étape 4, les temps.**
+**Étape 5, les temps.**
 
-$$W_q = \frac{\rho}{\mu - \lambda} = \frac{0{,}8}{1} = 0{,}8 \qquad W = \frac{1}{\mu - \lambda} = 1$$
+$$W_q = \frac{0{,}8}{5 - 4} = 0{,}8 \qquad W = \frac{1}{5 - 4} = 1$$
 
 La loi de Little le confirme : $\lambda \, W_q = 4 \times 0{,}8 = 3{,}2 = L_q$.
 
@@ -556,9 +654,11 @@ Sans formation, l'atelier s'enfonce ; avec elle, la montée en cadence passe. La
 
 **Raisonnement.** Raisonnement par disjonction de cas : sans puis avec formation, à la cadence actuelle puis à la cadence augmentée.
 
-Le coût horaire de l'attente est le coût unitaire fois la file :
+Le coût horaire $K$ de l'attente est le coût $k$ d'une pièce en file, par heure, fois la file :
 
-$$K = 25 \, L_q = 25 \, \frac{\rho^2}{1 - \rho}$$
+$$K = k \, L_q = k \, \frac{\rho^2}{1 - \rho}$$
+
+Ici, $k = 25$ €.
 
 À $\lambda = 8$ sans formation, $\rho = 0{,}8$ :
 
@@ -633,35 +733,50 @@ for arrival_rate in (8, 9.5):
 
 ::: demonstration
 
-**Données.** $\mu = 12$ pièces par heure ; attente maximale $W_q = 10$ min $= 1/6$ h ; file M/M/1, donc $\lambda < \mu$.
+**Données.** $\mu = 12$ pièces par heure ; attente maximale $w = 10$ min $= 1/6$ h ; file M/M/1, donc $\lambda < \mu$.
 
-**On cherche.** La plus grande cadence $\lambda$ pour laquelle $W_q \leq 1/6$ h.
+**On cherche.** La plus grande cadence $\lambda$ pour laquelle $W_q \leq w$.
 
 **Raisonnement.** Démonstration directe : on écrit $W_q$ en fonction de $\lambda$, puis on résout l'inéquation en multipliant par un nombre positif, ce qui garde le sens.
 
-**Étape 1, l'attente en fonction de $\lambda$.**
+**Étape 1, la résolution en symboles.**
 
-$$W_q = \frac{\rho}{\mu - \lambda} = \frac{\lambda}{12 \, (12 - \lambda)}$$
+:::: calcul La cadence maximale
+- [3] On remplace $\rho$ par $\lambda / \mu$ dans la formule de l'attente :
 
-**Étape 2, l'inéquation.** Pour $0 \leq \lambda < 12$, on veut :
+  $$W_q = \frac{\rho}{\mu - \lambda} = \frac{\lambda}{\mu (\mu - \lambda)}$$
 
-$$\frac{\lambda}{12 \, (12 - \lambda)} \leq \frac{1}{6}$$
+- [3] On veut que cette attente ne dépasse pas $w$ :
 
-On multiplie les deux membres par $12(12 - \lambda) > 0$ :
+  $$\frac{\lambda}{\mu (\mu - \lambda)} \leq w$$
 
-$$\lambda \leq 2 \, (12 - \lambda)$$
+- [4] On multiplie les deux membres par $\mu (\mu - \lambda)$, qui est positif :
 
-On développe et on regroupe les termes en $\lambda$ :
+  $$\lambda \leq w \mu^2 - w \mu \lambda$$
 
-$$3\lambda \leq 24 \qquad \lambda \leq 8$$
+- [4] On regroupe les termes en $\lambda$ :
 
-**Étape 3, la vérification.** À $\lambda = 8$, $\rho = 8/12 \approx 0{,}67$ et :
+  $$\lambda (1 + w \mu) \leq w \mu^2$$
+
+- [1] On divise par $1 + w \mu$, qui est positif :
+
+  $$\lambda \leq \frac{w \mu^2}{1 + w \mu}$$
+
+::::
+
+**Étape 2, la file.** La loi de Little donne $L_q = \lambda \, W_q$.
+
+**Étape 3, les valeurs.** Avec $w = 1/6$ et $\mu = 12$, $w \mu = 2$ et $w \mu^2 = 24$ :
+
+$$\lambda_{\max} = \frac{24}{1 + 2} = 8$$
+
+À cette cadence, l'attente vaut bien la limite :
 
 $$W_q = \frac{8}{12 \times 4} = \frac{1}{6} \text{ h} = 10 \text{ min}$$
 
-**Étape 4, la file.** La loi de Little donne :
+La file compte alors :
 
-$$L_q = \lambda \, W_q = 8 \times \frac{1}{6} \approx 1{,}33$$
+$$L_q = 8 \times \frac{1}{6} \approx 1{,}33$$
 
 **Conclusion.** Le poste accepte au plus 8 pièces par heure, soit une occupation d'environ 67 % ; il y a alors 1,33 pièce en attente en moyenne.
 
@@ -723,7 +838,19 @@ print(f"à 9 par heure : Wq = {wait(9) * MINUTES_PER_HOUR} min")
 
 **Raisonnement.** Démonstration directe : on applique la formule M/M/1 à A et la formule M/M/2 admise dans le cours à B, puis la loi de Little ; le temps au poste ajoute la durée moyenne du service, $1/\mu$.
 
-**Étape 1, la machine rapide.**
+**Étape 1, les formules.** Pour A, un seul serveur :
+
+$$\rho = \frac{\lambda}{\mu} \qquad L_q = \frac{\rho^2}{1 - \rho}$$
+
+Pour B, chaque machine reçoit la moitié du flux :
+
+$$\rho = \frac{\lambda}{2\mu} \qquad L_q = \frac{2\rho^3}{1 - \rho^2}$$
+
+Pour les deux, la loi de Little donne l'attente, et on ajoute la durée du service :
+
+$$W_q = \frac{L_q}{\lambda} \qquad W = W_q + \frac{1}{\mu}$$
+
+**Étape 2, la machine rapide.**
 
 $$\rho = \frac{9}{12} = 0{,}75 \qquad L_q = \frac{0{,}75^2}{1 - 0{,}75} = \frac{0{,}5625}{0{,}25} = 2{,}25$$
 
@@ -731,7 +858,7 @@ La loi de Little donne l'attente, puis on ajoute le marquage, de durée $1/12$ h
 
 $$W_q = \frac{2{,}25}{9} = 0{,}25 \text{ h} \qquad W = 0{,}25 + \frac{1}{12} \approx 0{,}333 \text{ h} = 20 \text{ min}$$
 
-**Étape 2, les deux machines lentes.** Chaque machine reçoit la moitié du flux :
+**Étape 3, les deux machines lentes.** Chaque machine reçoit la moitié du flux :
 
 $$\rho = \frac{9}{2 \times 6} = 0{,}75 \qquad L_q = \frac{2 \times 0{,}75^3}{1 - 0{,}75^2} = \frac{0{,}84375}{0{,}4375} \approx 1{,}929$$
 
@@ -739,7 +866,7 @@ On en déduit l'attente, puis on ajoute le marquage, de durée $1/6$ h :
 
 $$W_q = \frac{1{,}929}{9} \approx 0{,}214 \text{ h} \qquad W \approx 0{,}214 + \frac{1}{6} \approx 0{,}381 \text{ h} \approx 22{,}9 \text{ min}$$
 
-**Étape 3, la comparaison.** B attend $15 - 12{,}9 = 2{,}1$ min de moins, mais marque $10 - 5 = 5$ min de plus.
+**Étape 4, la comparaison.** B attend $15 - 12{,}9 = 2{,}1$ min de moins, mais marque $10 - 5 = 5$ min de plus.
 
 **Conclusion.** Les deux solutions ont la même occupation, 0,75. B a moins de pièces en file (1,93 contre 2,25), mais A rend chaque pièce en 20 minutes contre 22,9 : à prix égal, la machine rapide livre plus vite.
 
@@ -947,43 +1074,69 @@ On admet que le temps $W$ passé au poste suit la [loi exponentielle](../fil-4-s
 
 ::: demonstration
 
-**Données.** $\lambda = 10$ par heure ; capacité $6\mu$ € par heure ; encours 15 € par pièce et par heure ; $P(W > t) = e^{-(\mu - 10) t}$ ; exigence $P(W > 0{,}5) \leq 0{,}05$.
+**Données.** $\lambda = 10$ par heure ; capacité $c = 6$ € par unité de cadence et par heure ; encours $k = 15$ € par pièce et par heure ; $P(W > t) = e^{-(\mu - \lambda) t}$ ; exigence $P(W > t_0) \leq \alpha$, avec $t_0 = 0{,}5$ h et $\alpha = 0{,}05$.
 
 **On cherche.** La cadence $\mu$ de coût minimal, puis la plus petite cadence entière qui respecte l'exigence, et leurs coûts.
 
 **Raisonnement.** Démonstration directe : on écrit le coût comme une fonction de $\mu$, on étudie le signe de sa dérivée, puis on résout l'inéquation exponentielle avec le logarithme.
 
-**Étape 1, le coût horaire.** Le nombre moyen de pièces au poste est $L = \rho / (1 - \rho) = \lambda / (\mu - \lambda)$. Donc :
+**Étape 1, la cadence de coût minimal.**
 
-$$C(\mu) = 6\mu + 15 \times \frac{10}{\mu - 10} = 6\mu + \frac{150}{\mu - 10}$$
+:::: calcul Le minimum du coût
+- [3] Le poste contient en moyenne $L = \dfrac{\lambda}{\mu - \lambda}$ pièces. Pour $\mu > \lambda$, le coût horaire vaut :
 
-**Étape 2, la dérivée.** Pour $\mu > 10$ :
+  $$C(\mu) = c \, \mu + \frac{k \lambda}{\mu - \lambda}$$
 
-$$C'(\mu) = 6 - \frac{150}{(\mu - 10)^2}$$
+- [3] On dérive ; la dérivée de $\dfrac{1}{u}$ est $-\dfrac{u'}{u^2}$ :
 
-On cherche où elle s'annule :
+  $$C'(\mu) = c - \frac{k \lambda}{(\mu - \lambda)^2}$$
 
-$$(\mu - 10)^2 = \frac{150}{6} = 25$$
+- [4] On cherche où elle s'annule :
 
-Comme $\mu - 10 > 0$, on garde la racine positive : $\mu - 10 = 5$, soit $\mu = 15$. La dérivée est négative avant 15 et positive après : c'est un minimum.
+  $$(\mu - \lambda)^2 = \frac{k \lambda}{c}$$
 
-**Étape 3, le coût minimal.**
+- [1] Comme $\mu - \lambda > 0$, on garde la racine positive :
+
+  $$\mu^* = \lambda + \sqrt{\frac{k \lambda}{c}}$$
+
+::::
+
+La dérivée est négative avant $\mu^*$ et positive après : c'est un minimum.
+
+**Étape 2, l'exigence du client.**
+
+:::: calcul La cadence qui tient l'engagement
+- [3] On écrit l'exigence :
+
+  $$e^{-(\mu - \lambda) t_0} \leq \alpha$$
+
+- [4] On prend le logarithme, qui est croissant :
+
+  $$-(\mu - \lambda) \, t_0 \leq \ln \alpha$$
+
+- [4] On divise par $-t_0$, négatif : le sens change.
+
+  $$\mu - \lambda \geq -\frac{\ln \alpha}{t_0}$$
+
+- [1] On isole $\mu$ :
+
+  $$\mu \geq \lambda - \frac{\ln \alpha}{t_0}$$
+
+::::
+
+**Étape 3, le coût minimal.** On remplace :
+
+$$\mu^* = 10 + \sqrt{\frac{15 \times 10}{6}} = 10 + 5 = 15$$
+
+Le coût vaut alors :
 
 $$C(15) = 6 \times 15 + \frac{150}{5} = 90 + 30 = 120$$
 
-**Étape 4, l'exigence du client.** On veut :
+**Étape 4, la cadence entière.** L'exigence donne :
 
-$$e^{-(\mu - 10) \times 0{,}5} \leq 0{,}05$$
+$$\mu \geq 10 - \frac{\ln 0{,}05}{0{,}5} \approx 15{,}99$$
 
-On prend le logarithme, qui est croissant :
-
-$$0{,}5 \, (\mu - 10) \geq -\ln 0{,}05 = \ln 20 \approx 2{,}996$$
-
-On multiplie par 2 et on ajoute 10 :
-
-$$\mu \geq 10 + 2 \ln 20 \approx 15{,}99$$
-
-**Étape 5, la cadence entière et son coût.** À $\mu = 15$, $e^{-2{,}5} \approx 0{,}082$ dépasse 0,05. À $\mu = 16$, $e^{-3} \approx 0{,}0498$ convient :
+À $\mu = 15$, $e^{-2{,}5} \approx 0{,}082$ dépasse 0,05. À $\mu = 16$, $e^{-3} \approx 0{,}0498$ convient :
 
 $$C(16) = 6 \times 16 + \frac{150}{6} = 96 + 25 = 121$$
 

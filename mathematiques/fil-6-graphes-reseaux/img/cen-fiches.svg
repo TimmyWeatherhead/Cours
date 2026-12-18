@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 5 : 1. fiches F1 vers F2 et F3 (1/2 chacun), F2 vers F3, F3 vers F1, nouvelle fiche F4 vers F2 ; aucun lien vers F4. 2. PageRank avec amortissement 0,85 : F1 0,360 ; F2 0,223 ; F3 0,380 ; F4 0,0375</title>
+<title id="t">Exercice 5 : 1. fiches F1 vers F2 et F3 (1/2 chacun), F2 vers F3, F3 vers F1, nouvelle fiche F4 vers F2 ; aucun lien vers F4. 2. PageRank avec amortissement 0,85 : F1 0,360 ; F2 0,222 ; F3 0,380 ; F4 0,0375</title>
 <rect x="1" y="1" width="898" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
 <line x1="136.0" y1="120.0" x2="301.0" y2="120.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
@@ -27,7 +27,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="558.0" y="105.8" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">0,360</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="558.0" y="352.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">F1</text>
 <rect x="612" y="196.5" width="56" height="133.5" fill="#2563eb" fill-opacity="0.85"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="188.5" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">0,223</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="188.5" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">0,222</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="640.0" y="352.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">F2</text>
 <rect x="694" y="102.2" width="56" height="227.8" fill="#2563eb" fill-opacity="0.85"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="722.0" y="94.2" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">0,380</text>
