@@ -154,7 +154,7 @@ $$z^n - a^n = (z - a)\left(z^{n-1} + a\,z^{n-2} + a^2 z^{n-3} + \dots + a^{n-2} 
 
 Le second facteur est une somme de $n$ termes $a^k z^{n-1-k}$, pour $k$ de 0 à $n - 1$. Dans chaque terme, les exposants de $a$ et de $z$ ont pour somme $n - 1$. C'est la première démonstration exigée par le programme.
 
-::: demonstration
+::: demonstration La factorisation de zⁿ − aⁿ
 
 **Données.** Un entier $n \ge 1$ et deux nombres complexes $z$ et $a$. On note $S = z^{n-1} + a\,z^{n-2} + \dots + a^{n-2} z + a^{n-1}$.
 
@@ -188,6 +188,8 @@ Le second facteur est une somme de $n$ termes $a^k z^{n-1-k}$, pour $k$ de 0 à 
 **Étape 2, la racine $a$.** En prenant $z = a$, le membre de gauche vaut $a^n - a^n = 0$. Le facteur $z - a$ s'annule bien en $a$.
 
 **Conclusion.** Pour tout entier $n \ge 1$ et tous complexes $z$ et $a$, $z^n - a^n = (z - a)\left(z^{n-1} + a\,z^{n-2} + \dots + a^{n-1}\right)$.
+
+**Source.** [Programme de mathématiques expertes de terminale générale, Éduscol, 2019, équations polynomiales, première démonstration](https://eduscol.education.gouv.fr/sites/default/files/document/spe264annexe1158825pdf-84165.pdf)
 
 :::
 
@@ -223,7 +225,7 @@ Le programme affiche un écart nul pour trois choix de $z$, $a$ et $n$ : les deu
 
 L'identité précédente donne la propriété centrale du cours. Soit $P$ un polynôme de degré $n \ge 1$. **Si $P(a) = 0$, il existe un polynôme $Q$ de degré $n - 1$ tel que $P(z) = (z - a)\,Q(z)$ pour tout complexe $z$.** C'est la seconde démonstration exigée.
 
-::: demonstration
+::: demonstration Une racine donne un facteur
 
 **Données.** $P(z) = a_n z^n + \dots + a_1 z + a_0$, de degré $n \ge 1$, avec $a_n \neq 0$, et un complexe $a$ tel que $P(a) = 0$.
 
@@ -257,6 +259,8 @@ L'identité précédente donne la propriété centrale du cours. Soit $P$ un pol
 **Étape 2, le degré de $Q$.** Dans $Q(z)$, seul le terme $a_n S_n(z)$ contient $z^{n-1}$, avec le coefficient $a_n$. Les autres termes sont de degré au plus $n - 2$. Or $a_n \neq 0$, donc $Q$ est de degré $n - 1$, de coefficient dominant $a_n$.
 
 **Conclusion.** Si $P$ est de degré $n \ge 1$ et $P(a) = 0$, alors $P(z) = (z - a)\,Q(z)$ pour tout complexe $z$, où $Q$ est un polynôme de degré $n - 1$ qui a le même coefficient dominant que $P$.
+
+**Source.** [Arnaud Bodin, *Polynômes*, Exo7, troisième partie, proposition 7](https://exo7.emath.fr/cours/ch_polynomes.pdf)
 
 :::
 
@@ -296,7 +300,7 @@ En pratique, on ne refait pas la démonstration : on trouve $Q$ par **identifica
 
 Le programme demande de démontrer que **le nombre de solutions d'une équation polynomiale est inférieur ou égal à son degré**. On s'appuie sur une propriété de $\mathbb{C}$ : un produit est nul si et seulement si l'un de ses facteurs est nul. Elle se démontre avec l'inverse : si $u \neq 0$ et $uv = 0$, alors $v = u^{-1} \times 0 = 0$.
 
-::: demonstration
+::: demonstration Le nombre de racines ne dépasse pas le degré
 
 **Données.** Pour tout entier $n \ge 1$, la propriété $\mathcal{P}(n)$ : « tout polynôme de degré $n$ a au plus $n$ racines ».
 
@@ -332,6 +336,8 @@ $$P(z) = 0 \quad \text{si et seulement si} \quad z = a \ \text{ou} \ Q(z) = 0$$
 Les racines de $P$ sont donc $a$ et les racines de $Q$. Or $Q$ a au plus $k$ racines, d'après $\mathcal{P}(k)$. Ainsi $P$ a au plus $k + 1$ racines : $\mathcal{P}(k + 1)$ est vraie.
 
 **Conclusion.** Par récurrence, pour tout entier $n \ge 1$, un polynôme de degré $n$ a au plus $n$ racines : l'équation $P(z) = 0$ a au plus $n$ solutions.
+
+**Source.** [Programme de mathématiques expertes de terminale générale, Éduscol, 2019, équations polynomiales, seconde démonstration](https://eduscol.education.gouv.fr/sites/default/files/document/spe264annexe1158825pdf-84165.pdf)
 
 :::
 
@@ -383,11 +389,60 @@ Leur somme et leur produit sont réels, comme en première : $z_1 + z_2 = -\dfra
 
 - **Interprétation.** Leur produit vaut $(1 + i)(1 - i) = 1 + 1 = 2 = \dfrac{c}{a}$ : c'est le carré du module, $|1 + i|^2 = 2$.
 
+::: demonstration Les deux racines, leur somme et leur produit
+
+**Données.** $az^2 + bz + c = 0$, avec $a$, $b$, $c$ réels, $a \neq 0$ et $\Delta = b^2 - 4ac < 0$.
+
+**On cherche.** Les deux solutions, puis leur somme et leur produit.
+
+**Raisonnement.** Démonstration directe : la forme canonique, une différence de deux carrés, puis un calcul avec les deux solutions.
+
+**Étape 1, les deux solutions.**
+
+:::: calcul De la forme canonique aux racines
+- [3] On met $a$ en facteur et on fait apparaître un carré :
+
+  $$az^2 + bz + c = a\left[\left(z + \frac{b}{2a}\right)^2 - \frac{\Delta}{4a^2}\right]$$
+
+- [4] $-\Delta$ est un réel positif et $i^2 = -1$, donc $\Delta$ est le carré de $i\sqrt{-\Delta}$.
+- [3] Le crochet est nul quand les deux carrés sont égaux, donc quand les deux nombres sont égaux ou opposés :
+
+  $$z + \frac{b}{2a} = \pm\frac{i\sqrt{-\Delta}}{2a}$$
+
+- [1] On retire $\dfrac{b}{2a}$ aux deux membres :
+
+  $$z_1 = \frac{-b + i\sqrt{-\Delta}}{2a} \qquad z_2 = \frac{-b - i\sqrt{-\Delta}}{2a}$$
+
+::::
+
+**Étape 2, la somme et le produit.**
+
+:::: calcul Additionner et multiplier les deux racines
+- [3] Dans la somme, les termes en $i$ s'éliminent :
+
+  $$z_1 + z_2 = \frac{-2b}{2a} = -\frac{b}{a}$$
+
+- [4] Le produit est de la forme $(u + v)(u - v) = u^2 - v^2$, avec $u = -b$ et $v = i\sqrt{-\Delta}$ :
+
+  $$z_1 z_2 = \frac{b^2 - \Delta}{4a^2}$$
+
+- [1] On remplace $\Delta$ par $b^2 - 4ac$, puis on simplifie par $4a$ :
+
+  $$z_1 z_2 = \frac{4ac}{4a^2} = \frac{c}{a}$$
+
+::::
+
+**Conclusion.** Les deux racines sont conjuguées ; leur somme vaut $-\dfrac{b}{a}$ et leur produit $\dfrac{c}{a}$, deux réels sans unité.
+
+**Source.** [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7, deuxième partie, proposition 4 et corollaire 1](https://exo7.emath.fr/cours/ch_complexes.pdf)
+
+:::
+
 ## Polynôme à coefficients réels : les racines non réelles sont conjuguées
 
 Le programme de point de vue algébrique démontre que le conjugué d'une somme est la somme des conjugués, et de même pour un produit et une puissance entière. Appliquées à un polynôme, ces règles donnent : **si $P$ est à coefficients réels et si $P(z_0) = 0$, alors $P(\overline{z_0}) = 0$.**
 
-::: demonstration
+::: demonstration Le conjugué d'une racine est racine
 
 **Données.** $P(z) = a_n z^n + \dots + a_1 z + a_0$, avec des coefficients $a_k$ **réels**, et un complexe $z_0$ tel que $P(z_0) = 0$.
 
@@ -419,6 +474,8 @@ Le programme de point de vue algébrique démontre que le conjugué d'une somme 
 $$P(\overline{z_0}) = \overline{P(z_0)} = \overline{0} = 0$$
 
 **Conclusion.** Si $P$ est à coefficients réels, le conjugué d'une racine est encore une racine : les racines non réelles de $P$ vont par paires conjuguées.
+
+**Source.** [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7, première partie, conjugué](https://exo7.emath.fr/cours/ch_complexes.pdf)
 
 :::
 
@@ -463,7 +520,7 @@ Les **racines $n$-ièmes de l'unité** sont les solutions de $z^n = 1$ ; leur en
 
 $$\mathbb{U}_n = \left\{ e^{\frac{2ik\pi}{n}} \ ;\ k = 0, 1, \dots, n - 1 \right\}$$
 
-::: demonstration
+::: demonstration Les n solutions de zⁿ = 1
 
 **Données.** Un entier $n \ge 1$ et l'équation $z^n = 1$.
 
@@ -491,6 +548,8 @@ $$\mathbb{U}_n = \left\{ e^{\frac{2ik\pi}{n}} \ ;\ k = 0, 1, \dots, n - 1 \right
 **Étape 2, compter les solutions.** Pour $k = 0, 1, \dots, n - 1$, les arguments $\dfrac{2k\pi}{n}$ sont dans $[0 \,;\, 2\pi[$ et distincts : on obtient $n$ points distincts du cercle. Or $z^n - 1$ a au plus $n$ racines. Il n'y en a donc pas d'autre : changer $k$ de $n$ fait un tour complet.
 
 **Conclusion.** $\mathbb{U}_n$ compte exactement $n$ éléments, les nombres $e^{\frac{2ik\pi}{n}}$ pour $k = 0, 1, \dots, n - 1$, tous de module 1.
+
+**Source.** [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7, troisième partie, proposition 6](https://exo7.emath.fr/cours/ch_complexes.pdf)
 
 :::
 
@@ -541,6 +600,42 @@ $$z_1 + z_2 + z_3 = -\frac{b}{a} \qquad z_1 z_2 z_3 = -\frac{d}{a}$$
 
 - **Résultat.** Le produit vaut $1 \times (1 + i)(1 - i) = 2 = -\dfrac{-2}{1}$.
 - **Interprétation.** Comme en première, la somme et le produit des racines servent à **contrôler** une résolution.
+
+::: demonstration La somme et le produit des trois racines
+
+**Données.** $P(z) = az^3 + bz^2 + cz + d$, avec $a \neq 0$, de racines $z_1$, $z_2$, $z_3$.
+
+**On cherche.** La somme et le produit des racines, avec les coefficients de $P$.
+
+**Raisonnement.** Démonstration directe : on développe la forme factorisée, puis on identifie les coefficients.
+
+**Étape unique, développer et identifier.**
+
+:::: calcul De la forme factorisée aux coefficients
+- [3] On part de la forme factorisée :
+
+  $$P(z) = a(z - z_1)(z - z_2)(z - z_3)$$
+
+- [4] On développe les deux premières parenthèses :
+
+  $$(z - z_1)(z - z_2) = z^2 - (z_1 + z_2)z + z_1 z_2$$
+
+- [4] On multiplie par $z - z_3$. Le coefficient de $z^2$ est $-(z_1 + z_2 + z_3)$ et le terme constant est $-z_1 z_2 z_3$.
+- [3] On multiplie par $a$, puis on égale aux coefficients de $P$ :
+
+  $$b = -a(z_1 + z_2 + z_3) \qquad d = -a\,z_1 z_2 z_3$$
+
+- [1] On divise par $-a$, qui n'est pas nul :
+
+  $$z_1 + z_2 + z_3 = -\frac{b}{a} \qquad z_1 z_2 z_3 = -\frac{d}{a}$$
+
+::::
+
+**Conclusion.** Les coefficients donnent la somme et le produit des racines, des nombres sans unité, sans résoudre l'équation.
+
+**Source.** [Arnaud Bodin, *Polynômes*, Exo7, troisième partie, théorème 6 (forme factorisée)](https://exo7.emath.fr/cours/ch_polynomes.pdf)
+
+:::
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -623,6 +718,10 @@ $$2 \times (1 + 2i)(1 - 2i) = 2 \times 5 = 10 = -\frac{-10}{1} \;✓$$
 
 > **Piège n°3** : affirmer qu'un polynôme de degré $n$ a exactement $n$ racines distinctes. Le théorème dit « au plus » : $z^3 - 3z + 2 = (z - 1)^2(z + 2)$ n'a que deux racines, 1 et $-2$. Et pour une racine $-2$, le facteur est $z + 2$, pas $z - 2$.
 
+> **Piège n°4** : perdre des solutions en prenant une racine. De $z^4 = 16$, on ne tire pas seulement $z = 2$ : dans $\mathbb{C}$, il y a aussi $-2$, $2i$ et $-2i$. Comptez les solutions trouvées et comparez avec le degré avant de conclure.
+
+> **Piège n°5** : diviser par un facteur qui peut être nul. Dans $z(z - 3) = 2z$, diviser par $z$ fait disparaître la solution $z = 0$. On ramène tout dans un membre et on factorise : $z(z - 5) = 0$, donc $z = 0$ ou $z = 5$.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -655,21 +754,38 @@ On pose $P(z) = z^3 + z^2 + z + 1$.
 
 **Raisonnement.** Démonstration directe : calcul de $P(i)$ et de $P(-1)$, propriété des racines conjuguées, puis développement.
 
-**Étape 1, $P(i)$.** On calcule les puissances de $i$ : $i^2 = -1$ et $i^3 = i^2 \times i = -i$. Donc :
+**Étape 1, les trois racines.**
 
-$$P(i) = -i + (-1) + i + 1 = 0$$
+:::: calcul P calculé en i, en −i et en −1
+- [3] On calcule les puissances de $i$ : $i^2 = -1$ et $i^3 = i^2 \times i = -i$. Donc :
 
-**Étape 2, la racine conjuguée.** Pour un polynôme à coefficients réels, $\overline{P(z)} = P(\overline{z})$. Comme $P(i) = 0$, on obtient $P(-i) = \overline{0} = 0$.
+  $$P(i) = -i + (-1) + i + 1 = 0$$
 
-**Étape 3, la racine réelle.** On remplace $z$ par $-1$ :
+- [4] Les coefficients sont réels, donc le conjugué de $P(i)$ est $P(-i)$. Le conjugué de 0 est 0 :
 
-$$P(-1) = (-1)^3 + (-1)^2 + (-1) + 1 = -1 + 1 - 1 + 1 = 0$$
+  $$P(-i) = \overline{P(i)} = 0$$
 
-**Étape 4, la factorisation.** On développe le produit proposé, puis on range par degrés décroissants :
+- [1] On remplace $z$ par $-1$ :
 
-$$(z + 1)(z^2 + 1) = z^3 + z^2 + z + 1 = P(z)$$
+  $$P(-1) = -1 + 1 - 1 + 1 = 0$$
 
-**Conclusion.** $i$, $-i$ et $-1$ sont racines de $P$, et $P(z) = (z + 1)(z^2 + 1)$.
+::::
+
+**Étape 2, la factorisation.**
+
+:::: calcul Développer le produit proposé
+- [3] On multiplie $z^2 + 1$ par $z$, puis par 1 :
+
+  $$(z + 1)(z^2 + 1) = z^3 + z + z^2 + 1$$
+
+- [4] On range par degrés décroissants et on reconnaît $P(z)$.
+- [1] La factorisation :
+
+  $$P(z) = (z + 1)(z^2 + 1)$$
+
+::::
+
+**Conclusion.** $i$, $-i$ et $-1$ sont racines de $P$, et $P(z) = (z + 1)(z^2 + 1)$. Le degré est 3 : il n'y a pas d'autre racine.
 
 :::
 
@@ -993,27 +1109,44 @@ Chaque racine $-\lambda + i\omega$ correspond à un mouvement en $e^{-\lambda t}
 
 **Raisonnement.** Démonstration directe : calcul de $P(2i)$, racine conjuguée, factorisation par identification, second degré à discriminant négatif.
 
-**Étape 1, la racine $2i$.** On calcule les puissances de $2i$, puis on remplace :
+**Étape 1, les racines $2i$ et $-2i$.**
 
-$$P(2i) = 16 + 4(-8i) + 9(-4) + 16(2i) + 20 = 16 - 32i - 36 + 32i + 20 = 0$$
+:::: calcul P calculé en 2i
+- [3] On calcule les puissances de $2i$ : son carré vaut $-4$, son cube $-8i$ et sa puissance quatrième 16.
+- [4] On remplace dans $P$ :
 
-$P$ est à coefficients réels, donc le conjugué $-2i$ est aussi racine.
+  $$P(2i) = 16 - 32i - 36 + 32i + 20$$
 
-**Étape 2, le facteur du second degré.** $2i$ et $-2i$ sont racines, donc $P$ se factorise par :
+- [3] Les parties réelles ont pour somme 0, les parties imaginaires aussi.
+- [1] Le nombre $2i$ est racine, et son conjugué $-2i$ aussi, car les coefficients sont réels :
 
-$$(z - 2i)(z + 2i) = z^2 - (2i)^2 = z^2 + 4$$
+  $$P(2i) = P(-2i) = 0$$
 
-**Étape 3, l'identification.** On écrit $P(z) = (z^2 + 4)(z^2 + bz + c)$ et on développe :
+::::
 
-$$(z^2 + 4)(z^2 + bz + c) = z^4 + bz^3 + (c + 4)z^2 + 4bz + 4c$$
+**Étape 2, la factorisation.**
 
-On identifie avec $P$ : $b = 4$, puis $c + 4 = 9$ donne $c = 5$ ; contrôles : $4b = 16$ et $4c = 20$.
+:::: calcul Un facteur du second degré, puis l'autre
+- [3] Les racines $2i$ et $-2i$ donnent le facteur :
 
-**Étape 4, le second facteur.** $z^2 + 4z + 5$ a pour discriminant $\Delta = 16 - 20 = -4 < 0$ :
+  $$(z - 2i)(z + 2i) = z^2 + 4$$
+
+- [3] On écrit $P(z) = (z^2 + 4)(z^2 + bz + c)$ et on développe :
+
+  $$P(z) = z^4 + bz^3 + (c + 4)z^2 + 4bz + 4c$$
+
+- [4] On identifie : $b = 4$, puis $c + 4 = 9$ donne $c = 5$. Contrôles : $4b = 16$ et $4c = 20$.
+- [1] La factorisation :
+
+  $$P(z) = (z^2 + 4)(z^2 + 4z + 5)$$
+
+::::
+
+**Étape 3, le second facteur.** $z^2 + 4z + 5$ a pour discriminant $\Delta = 16 - 20 = -4 < 0$ :
 
 $$z = \frac{-4 \pm 2i}{2} = -2 \pm i$$
 
-**Étape 5, la stabilité.** Les racines $-2 \pm i$ ont une partie réelle $-2 < 0$. Les racines $\pm 2i$ ont une partie réelle nulle : le critère n'est pas vérifié. Le mouvement associé, $\cos(2t)$, a une pulsation de 2 rad/s ; sa période vaut $2\pi / 2 = \pi$ s.
+**Étape 4, la stabilité.** Les racines $-2 \pm i$ ont une partie réelle $-2 < 0$. Les racines $\pm 2i$ ont une partie réelle nulle : le critère n'est pas vérifié. Le mouvement associé, $\cos(2t)$, a une pulsation de 2 rad/s ; sa période vaut $2\pi / 2 = \pi$ s.
 
 **Conclusion.** $P(z) = (z^2 + 4)(z^2 + 4z + 5)$, de racines $\pm 2i$ et $-2 \pm i$. L'axe n'est pas stable : une oscillation de période $\pi \approx 3{,}14$ s ne s'éteint pas.
 
@@ -1094,68 +1227,76 @@ Si les racines sont $r = -\lambda \pm i\omega$, la pompe **vibre** à la pulsati
 
 **On cherche.** Les racines, $\lambda$, $\omega$, $T$ et $|r|$ ; puis les valeurs de $c$ qui donnent des racines réelles.
 
-**Raisonnement.** Démonstration directe : on résout l'équation du second degré à coefficients réels, on lit les parties réelle et imaginaire, puis on étudie le signe du discriminant en fonction de $c$.
+**Raisonnement.** Démonstration directe : on résout l'équation du second degré avec les symboles, on lit les parties réelle et imaginaire, on étudie le signe du discriminant, puis on remplace.
 
-**Étape 1, résoudre l'équation.**
+**Étape 1, les racines avec les symboles.**
 
-:::: calcul Racines de 20r² + 560r + 50 000 = 0
-- [3] On divise les deux membres par $m = 20$, non nul :
+:::: calcul Racines de m r² + c r + k = 0
+- [3] Le discriminant de l'équation est :
 
-  $$r^2 + 28r + 2\,500 = 0$$
+  $$\Delta = c^2 - 4mk$$
 
-- [3] Discriminant :
+- [4] S'il est négatif, les coefficients étant réels, les racines sont conjuguées :
 
-  $$\Delta = 28^2 - 4 \times 1 \times 2\,500 = 784 - 10\,000 = -9\,216$$
+  $$r = \frac{-c \pm i\sqrt{-\Delta}}{2m}$$
 
-- [4] $\Delta < 0$ et $-\Delta = 9\,216 = 96^2$, donc $\sqrt{-\Delta} = 96$.
-- [4] Les coefficients sont réels : les racines sont conjuguées, $r = \dfrac{-b \pm i\sqrt{-\Delta}}{2a}$ avec $a = 1$ et $b = 28$.
-- [1] Racines :
+- [3] On identifie avec $r = -\lambda \pm i\omega$ :
 
-  $$r = \frac{-28 \pm 96i}{2} = -14 \pm 48i$$
+  $$\lambda = \frac{c}{2m} \qquad \omega = \frac{\sqrt{-\Delta}}{2m}$$
+
+- [1] La période est la durée d'un tour de $2\pi$ rad à la pulsation $\omega$ :
+
+  $$T = \frac{2\pi}{\omega}$$
 
 ::::
 
-**Étape 2, amortissement, pulsation et module.**
+**Étape 2, le module des racines.**
 
-:::: calcul Lecture des racines
-- [3] On identifie $r = -\lambda \pm i\omega$ avec $-14 \pm 48i$ : $\lambda = 14$ et $\omega = 48$.
-- [4] La période est l'inverse de la fréquence $f$, et la pulsation vaut $\omega = 2\pi f$ ; donc $T = \dfrac{1}{f} = \dfrac{2\pi}{\omega}$. On remplace $\omega$ par 48 :
+:::: calcul Le module avec m et k
+- [3] Le produit de deux racines conjuguées est le carré de leur module.
+- [4] Ce produit est le quotient du terme constant par le coefficient dominant :
 
-  $$T = \frac{2\pi}{\omega} = \frac{2\pi}{48} \approx 0{,}131 \text{ s}$$
+  $$|r|^2 = \frac{k}{m}$$
 
-- [3] Le module des racines :
+- [1] Un module est positif :
 
-  $$|r| = \sqrt{14^2 + 48^2} = \sqrt{196 + 2\,304} = \sqrt{2\,500}$$
-
-- [4] Le produit de deux racines conjuguées est le carré de leur module. Pour l'équation divisée par $m$, ce produit est le terme constant :
-
-  $$\frac{k}{m} = \frac{50\,000}{20} = 2\,500$$
-
-- [1] Résultat :
-
-  $$|r| = 50 = \sqrt{\frac{k}{m}}$$
+  $$|r| = \sqrt{\frac{k}{m}}$$
 
 ::::
 
 **Étape 3, la condition sans oscillation.**
 
 :::: calcul Signe du discriminant en fonction de c
-- [3] Le discriminant de $m r^2 + c r + k$ est $\Delta = c^2 - 4mk$.
-- [4] Application numérique :
+- [3] Les racines sont réelles quand le discriminant est positif ou nul :
 
-  $$4mk = 4 \times 20 \times 50\,000 = 4\,000\,000$$
+  $$c^2 \ge 4mk$$
 
-- [3] Les racines sont réelles quand $\Delta \ge 0$, soit $c^2 \ge 4\,000\,000$.
-- [4] $c$ est positif et la fonction racine carrée est croissante sur $[0 \,;\, +\infty[$ : $c \ge \sqrt{4\,000\,000} = 2\,000$.
-- [3] Pour $c = 1\,200$, on divise par 20, $r^2 + 60r + 2\,500 = 0$, et :
+- [4] $c$ est positif et la fonction racine carrée est croissante sur $[0 \,;\, +\infty[$.
+- [1] La condition sur l'amortissement :
 
-  $$\Delta = 60^2 - 10\,000 = -6\,400 = -80^2$$
-
-- [1] Racines pour $c = 1\,200$ :
-
-  $$r = \frac{-60 \pm 80i}{2} = -30 \pm 40i$$
+  $$c \ge 2\sqrt{mk}$$
 
 ::::
+
+**Étape 4, les racines en nombres.** Le produit $4mk$ vaut $4 \times 20 \times 50\,000 = 4\,000\,000$. Le discriminant :
+
+$$560^2 - 4\,000\,000 = -3\,686\,400$$
+
+Sa valeur opposée est le carré de 1 920. Les racines ont pour partie réelle $-560 / 40 = -14$ et pour partie imaginaire $\pm 1\,920 / 40 = \pm 48$. La période :
+
+$$\frac{2\pi}{48} \approx 0{,}131 \text{ s}$$
+
+Le module :
+
+$$\sqrt{\frac{50\,000}{20}} = \sqrt{2\,500} = 50$$
+
+Contrôle : $\sqrt{14^2 + 48^2} = \sqrt{2\,500} = 50$.
+
+**Étape 5, la condition en nombres.** La limite vaut :
+
+$$2\sqrt{20 \times 50\,000} = 2\,000 \text{ N·s/m}$$
+
+Avec 1 200 N·s/m, le discriminant $1\,200^2 - 4\,000\,000 = -2\,560\,000$ est négatif, et 2 560 000 est le carré de 1 600. Les racines sont $-30 \pm 40i$ : la pompe oscille encore.
 
 **Conclusion.** Les racines sont $-14 \pm 48i$ : amortissement 14 s⁻¹, pulsation 48 rad/s, période $T \approx 0{,}131$ s, module $50 = \sqrt{k/m}$. La pompe revient sans osciller seulement si $c \ge 2\,000$ N·s/m ; avec $c = 1\,200$ N·s/m, elle oscille encore.
 
@@ -1217,45 +1358,60 @@ Le bac doit contenir **exactement 8 litres** ($8\,000$ cm³), et l'atelier deman
 
 ::: demonstration
 
-**Données.** Tôle de 60 × 40 cm ; carrés de côté $x$ aux coins, avec $0 < x < 20$ ; volume voulu 8 000 cm³ ; hauteur d'au moins 8 cm.
+**Données.** Tôle de longueur $L = 60$ cm et de largeur $\ell = 40$ cm ; carrés de côté $x$ aux coins, avec $0 < x < 20$ ; volume voulu $V_0 = 8\,000$ cm³ ; hauteur d'au moins 8 cm.
 
 **On cherche.** L'équation du problème, ses solutions, le volume maximal, puis la découpe à choisir.
 
-**Raisonnement.** Démonstration directe : mise en équation, racine évidente et factorisation par $x - 10$, second degré, puis étude du signe de la dérivée.
+**Raisonnement.** Démonstration directe : mise en équation avec les symboles, factorisation par une racine évidente, second degré, puis étude du signe de la dérivée.
 
-**Étape 1, le volume.** Après découpe et pliage, le fond mesure $60 - 2x$ par $40 - 2x$ et la hauteur vaut $x$. On développe d'abord le produit des deux longueurs :
+**Étape 1, le volume et sa dérivée.** Après découpe et pliage, le fond mesure $L - 2x$ par $\ell - 2x$ et la hauteur vaut $x$.
 
-$$(60 - 2x)(40 - 2x) = 2\,400 - 200x + 4x^2$$
+:::: calcul Le volume en fonction de x
+- [3] Le volume est le produit des trois dimensions :
 
-Donc $V(x) = 4x^3 - 200x^2 + 2\,400x$. On écrit $V(x) = 8\,000$, puis on divise par 4 :
+  $$V(x) = x(L - 2x)(\ell - 2x)$$
+
+- [4] On développe les deux parenthèses, puis on multiplie par $x$ :
+
+  $$V(x) = 4x^3 - 2(L + \ell)x^2 + L\ell\,x$$
+
+- [1] On dérive terme à terme :
+
+  $$V'(x) = 12x^2 - 4(L + \ell)x + L\ell$$
+
+::::
+
+**Étape 2, la forme de la factorisation.** Si $x_0$ est une solution de l'équation $x^3 + px^2 + qx + s = 0$, le premier membre se factorise par $x - x_0$.
+
+:::: calcul Identifier les coefficients du quotient
+- [3] On développe la forme cherchée :
+
+  $$(x - x_0)(x^2 + bx + c) = x^3 + (b - x_0)x^2 + (c - b\,x_0)x - c\,x_0$$
+
+- [4] On égale les coefficients de $x^2$ : $b - x_0 = p$. On égale les coefficients de $x$ : $c - b\,x_0 = q$.
+- [1] Les coefficients du second facteur :
+
+  $$b = p + x_0 \qquad c = q + b\,x_0$$
+
+::::
+
+**Étape 3, l'équation en nombres.** On remplace $L$, $\ell$ et le volume voulu, puis on divise par 4 :
 
 $$x^3 - 50x^2 + 600x - 2\,000 = 0$$
 
-**Étape 2, la racine évidente.** On remplace $x$ par 10 :
+Pour $x = 10$, le premier membre vaut $1\,000 - 5\,000 + 6\,000 - 2\,000$, soit 0 : 10 est solution.
 
-$$1\,000 - 5\,000 + 6\,000 - 2\,000 = 0$$
+**Étape 4, les autres solutions.** Le second facteur a pour coefficients $-50 + 10 = -40$ et $600 - 400 = 200$, soit $x^2 - 40x + 200$. Son discriminant vaut $1\,600 - 800 = 800$, et ses racines sont :
 
-**Étape 3, la factorisation.** 10 est racine, donc le polynôme s'écrit $(x - 10)(x^2 + bx + c)$. On développe :
+$$\frac{40 \pm \sqrt{800}}{2}$$
 
-$$(x - 10)(x^2 + bx + c) = x^3 + (b - 10)x^2 + (c - 10b)x - 10c$$
+On trouve $20 + 10\sqrt{2} \approx 34{,}14$, écartée car supérieure à 20, et $20 - 10\sqrt{2} \approx 5{,}86$.
 
-On identifie : $b - 10 = -50$ donne $b = -40$, et $-10c = -2\,000$ donne $c = 200$ ; contrôle : $c - 10b = 200 + 400 = 600$.
+**Étape 5, le maximum.** La dérivée est $12x^2 - 400x + 2\,400$, soit $4(3x^2 - 100x + 600)$. Le trinôme entre parenthèses a pour discriminant $10\,000 - 7\,200 = 2\,800$. Sa plus petite racine :
 
-**Étape 4, le second facteur.** $x^2 - 40x + 200$ a pour discriminant $\Delta = 1\,600 - 800 = 800 > 0$ :
+$$\frac{100 - \sqrt{2\,800}}{6} \approx 7{,}85$$
 
-$$x = \frac{40 \pm \sqrt{800}}{2} = 20 \pm 10\sqrt{2}$$
-
-Or $20 + 10\sqrt{2} \approx 34{,}14 > 20$ : on l'écarte. Il reste $x = 10$ et $x = 20 - 10\sqrt{2} \approx 5{,}86$.
-
-**Étape 5, le maximum.** On dérive $V$ :
-
-$$V'(x) = 12x^2 - 400x + 2\,400 = 4(3x^2 - 100x + 600)$$
-
-Le trinôme a pour discriminant $10\,000 - 7\,200 = 2\,800$. Sa plus petite racine vaut :
-
-$$x_m = \frac{100 - \sqrt{2\,800}}{6} \approx 7{,}85$$
-
-L'autre racine, environ 25,5, est hors de $]0 ; 20[$. Sur $]0 ; 20[$, $V'$ est positive avant $x_m$ et négative après : $V$ y atteint son maximum, $V(x_m) \approx 8\,450$ cm³.
+L'autre racine, environ 25,5, est hors de l'intervalle. Entre 0 et 20, la dérivée est positive avant 7,85 et négative après : le volume y atteint son maximum, environ 8 450 cm³.
 
 **Étape 6, le choix.** La hauteur doit être d'au moins 8 cm : $5{,}86 < 8$ est écartée, $10 \geq 8$ convient.
 
@@ -1332,6 +1488,14 @@ print(f"bac retenu : {fr(LENGTH - 20, 0)} × {fr(WIDTH - 20, 0)} × 10 cm")
 | Lire une vibration | racines $-\lambda \pm i\omega$ ; $T = \frac{2\pi}{\omega}$ | Exercice 6 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Programme de mathématiques expertes de terminale générale, Éduscol, 2019](https://eduscol.education.gouv.fr/sites/default/files/document/spe264annexe1158825pdf-84165.pdf) : preuves « La factorisation de zⁿ − aⁿ », « Le nombre de racines ne dépasse pas le degré ».
+- [Arnaud Bodin, *Polynômes*, Exo7](https://exo7.emath.fr/cours/ch_polynomes.pdf) : preuves « Une racine donne un facteur », « La somme et le produit des trois racines ».
+- [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7](https://exo7.emath.fr/cours/ch_complexes.pdf) : preuves « Les deux racines, leur somme et leur produit », « Le conjugué d'une racine est racine », « Les n solutions de zⁿ = 1 ».
+
+## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Résoudre une équation du second degré dans ℂ](https://youtu.be/KCnorHy5FE4)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Factoriser un polynôme dont une racine est connue](https://youtu.be/1Y-JtI6nNXU)

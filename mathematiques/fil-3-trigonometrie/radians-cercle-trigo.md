@@ -183,6 +183,43 @@ $$\frac{180}{\pi} \approx 57{,}3°$$
 - **Résultat.** Arc de longueur $r$ : $\theta = 1$ rad (dessin du début, panneau 1) ; demi-tour : $\theta = \pi \approx 3{,}14$ ; tour complet : $\theta = 2\pi \approx 6{,}28$.
 - **Interprétation.** Le radian mesure l'angle par une longueur, sans unité de degré.
 
+::: demonstration La règle de conversion des degrés en radians
+
+**Données.** Un angle au centre, mesuré par $\theta_{\text{deg}}$ en degrés et par $\theta_{\text{rad}}$ en radians. Sur le cercle de rayon 1, la mesure en radians est la longueur de l'arc.
+
+**On cherche.** Le lien entre les deux mesures.
+
+**Raisonnement.** Démonstration directe : les deux mesures sont proportionnelles, et le demi-tour donne le coefficient.
+
+**Étape 1, deux mesures proportionnelles.** Mettre deux angles bout à bout ajoute les degrés et ajoute aussi les longueurs d'arc. Un angle deux fois plus grand a donc un arc deux fois plus long : les deux mesures sont proportionnelles.
+
+**Étape 2, le coefficient.**
+
+:::: calcul Le coefficient donné par le demi-tour
+- [3] On note $k$ le coefficient de proportionnalité :
+
+  $$\theta_{\text{rad}} = k \times \theta_{\text{deg}}$$
+
+- [4] Le cercle de rayon 1 a pour longueur $2\pi$, donc le demi-tour a un arc de longueur $\pi$ :
+
+  $$\pi = k \times 180$$
+
+- [3] On divise les deux membres par 180 :
+
+  $$k = \frac{\pi}{180}$$
+
+- [1] On remplace $k$ dans la première égalité :
+
+  $$\theta_{\text{rad}} = \theta_{\text{deg}} \times \frac{\pi}{180}$$
+
+::::
+
+**Conclusion.** On passe des degrés aux radians en multipliant par $\dfrac{\pi}{180}$, et des radians aux degrés en divisant par ce même nombre.
+
+**Source.** [Daniel Perrin, *Longueur d'arc, aire de secteur, fonctions trigonométriques*, université Paris-Saclay, deuxième partie, angles et polygones réguliers](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/CAPES/geometrie/trigo.pdf)
+
+:::
+
 ## Longueur d'arc
 
 En retournant la définition $\theta = \frac{\ell}{r}$, on obtient la longueur de l'arc :
@@ -190,6 +227,31 @@ En retournant la définition $\theta = \frac{\ell}{r}$, on obtient la longueur d
 $$\ell = r\,\theta \qquad (\theta \text{ en radians})$$
 
 C'est la formule qui justifie le radian : en degrés, il faudrait écrire $\ell = r\,\theta \times \frac{\pi}{180}$.
+
+::: demonstration La longueur d'un arc de rayon r
+
+**Données.** Un angle au centre de $\theta$ radians, qui découpe un arc de longueur $\theta$ sur le cercle de rayon 1 et un arc de longueur $\ell$ sur le cercle de rayon $r$, de même centre.
+
+**On cherche.** L'expression de $\ell$ avec $r$ et $\theta$.
+
+**Raisonnement.** Démonstration directe : le cercle de rayon $r$ est un agrandissement du cercle de rayon 1.
+
+**Étape unique, l'agrandissement.**
+
+:::: calcul Du cercle de rayon 1 au cercle de rayon r
+- [3] L'agrandissement de centre $O$ qui transforme le rayon 1 en $r$ a pour coefficient $r$. Il conserve les angles.
+- [4] Un agrandissement multiplie toutes les longueurs par son coefficient, celle d'un arc aussi.
+- [1] L'arc de longueur $\theta$ devient l'arc de longueur :
+
+  $$\ell = r\,\theta$$
+
+::::
+
+**Conclusion.** La longueur de l'arc est le rayon multiplié par l'angle en radians. Elle a la même unité que le rayon : mètre ou millimètre.
+
+**Source.** [Daniel Perrin, *Longueur d'arc, aire de secteur, fonctions trigonométriques*, université Paris-Saclay, deuxième partie, longueur d'un arc de cercle](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/CAPES/geometrie/trigo.pdf)
+
+:::
 
 ## Vitesse angulaire et vitesse périphérique
 
@@ -209,6 +271,48 @@ $$v = r\,\omega$$
 - **Interprétation.** La vitesse de coupe dépend du diamètre de l'outil, et elle est nulle au centre.
 
 ![Une fraise de rayon 10 mm qui tourne à 3000 tr/min : en 1 ms, elle tourne de 0,314 rad (18°) ; le point A de la périphérie parcourt un arc de 3,14 mm, le point B à 5 mm du centre un arc de 1,57 mm ; leurs vitesses sont tangentes au cercle](img/radians-vitesse.svg)
+
+::: demonstration De la fréquence de rotation à la vitesse périphérique
+
+**Données.** Une broche qui tourne régulièrement à $N$ tours par minute ; un point situé à la distance $r$ de l'axe.
+
+**On cherche.** La vitesse angulaire $\omega$, puis la vitesse $v$ du point.
+
+**Raisonnement.** Démonstration directe : une vitesse est une grandeur parcourue divisée par la durée, pour un angle comme pour une longueur.
+
+**Étape 1, la vitesse angulaire.**
+
+:::: calcul L'angle parcouru en une seconde
+- [3] En une minute, la broche fait $N$ tours de $2\pi$ rad, donc elle tourne de l'angle $2\pi N$.
+- [4] Une minute dure 60 s : on divise l'angle par 60 pour obtenir l'angle parcouru en une seconde.
+- [1] La vitesse angulaire, en radians par seconde :
+
+  $$\omega = \frac{2\pi N}{60}$$
+
+::::
+
+**Étape 2, la vitesse du point.**
+
+:::: calcul L'arc parcouru divisé par la durée
+- [3] Pendant la durée $t$, l'angle parcouru est $\theta = \omega\,t$. L'arc parcouru vaut donc :
+
+  $$\ell = r\,\omega\,t$$
+
+- [4] La vitesse est la longueur parcourue divisée par la durée :
+
+  $$v = \frac{\ell}{t} = \frac{r\,\omega\,t}{t}$$
+
+- [1] On simplifie par $t$, qui n'est pas nul :
+
+  $$v = r\,\omega$$
+
+::::
+
+**Conclusion.** $\omega = \dfrac{2\pi N}{60}$ est en radians par seconde, et $v = r\,\omega$ est en mètres par seconde si $r$ est en mètres.
+
+**Source.** [Daniel Perrin, *Longueur d'arc, aire de secteur, fonctions trigonométriques*, université Paris-Saclay, deuxième partie, longueur d'un arc de cercle](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/CAPES/geometrie/trigo.pdf)
+
+:::
 
 ## La relation fondamentale et les angles associés
 
@@ -240,6 +344,43 @@ $$\cos(\pi + \theta) = -\cos\theta \qquad \sin(\pi + \theta) = -\sin\theta$$
 | $\omega$ (rad/s) | vitesse angulaire | $\omega = 100\pi \approx 314$ rad/s |
 | $v = r\,\omega$ | vitesse périphérique | vitesse de coupe d'une fraise, vitesse d'une courroie |
 | $\cos\theta$, $\sin\theta$ | coordonnées du point sur le cercle de rayon 1 | position d'un trou sur un cercle de perçage |
+
+::: demonstration La relation fondamentale et les trois symétries
+
+**Données.** Le cercle de centre $O$ et de rayon 1 ; le point $M$ image du réel $\theta$, de coordonnées $(x\,;\,y)$ avec $x = \cos\theta$ et $y = \sin\theta$.
+
+**On cherche.** La relation entre $\cos\theta$ et $\sin\theta$, puis les coordonnées des points images de $-\theta$, $\pi - \theta$ et $\pi + \theta$.
+
+**Raisonnement.** Démonstration directe : le théorème de Pythagore dans un repère orthonormé, puis les symétries du cercle.
+
+**Étape 1, la relation fondamentale.**
+
+:::: calcul La distance de O à M
+- [3] Dans un repère orthonormé, le théorème de Pythagore donne :
+
+  $$OM^2 = x^2 + y^2$$
+
+- [4] $M$ est sur le cercle de rayon 1, donc $OM = 1$ :
+
+  $$x^2 + y^2 = 1$$
+
+- [1] On remplace $x$ par $\cos\theta$ et $y$ par $\sin\theta$ :
+
+  $$\cos^2\theta + \sin^2\theta = 1$$
+
+::::
+
+**Étape 2, l'image de $-\theta$.** On parcourt le même arc dans l'autre sens. Le point obtenu est le symétrique de $M$ par rapport à l'axe des abscisses, de coordonnées $(x\,;\,-y)$. Le cosinus est conservé, le sinus change de signe.
+
+**Étape 3, l'image de $\pi - \theta$.** On part du point opposé, à l'angle $\pi$, et on recule de $\theta$. Le point obtenu est le symétrique de $M$ par rapport à l'axe des ordonnées, de coordonnées $(-x\,;\,y)$. Le cosinus change de signe, le sinus est conservé.
+
+**Étape 4, l'image de $\pi + \theta$.** Ajouter $\pi$, c'est faire un demi-tour de plus. Le point obtenu est le symétrique de $M$ par rapport à $O$, de coordonnées $(-x\,;\,-y)$. Les deux changent de signe.
+
+**Conclusion.** Pour tout réel, la somme des carrés du cosinus et du sinus vaut 1. Les angles associés ont le même cosinus et le même sinus, au signe près.
+
+**Source.** [Préparation au CAPES, *Leçon 9, Trigonométrie : applications, démonstrations*, université Lyon 1, diapositives 8 et 9](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L9_DEMO_Trigo_Applications.pdf)
+
+:::
 
 # Le lien dans le fil rouge
 
@@ -326,6 +467,10 @@ print(f"un tour dure {turn_duration_ms:.0f} ms".replace(".", ","))
 
 > **Piège n°3** : appliquer $\cos^2 + \sin^2 = 1$ à deux angles différents. $\cos^2 30° + \sin^2 60° = 0{,}75 + 0{,}75 = 1{,}5$, pas 1. La relation vient d'**un seul** point du cercle : elle n'est vraie que pour le même réel.
 
+> **Piège n°4** : utiliser $\ell = r\,\theta$ avec un angle en degrés. Pour $r = 50$ mm et 120°, on trouverait 6 000 mm, soit 6 m de courroie. Il faut d'abord convertir l'angle en radians : l'arc mesure environ 104,7 mm.
+
+> **Piège n°5** : prendre le diamètre pour le rayon. Les plans cotent le diamètre $D$, la formule $v = r\,\omega$ demande le rayon, $r = D / 2$. Avec le diamètre, la vitesse trouvée est deux fois trop grande. Écrivez toujours $r$ dans les données avant de calculer.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -357,17 +502,21 @@ Une courroie s'enroule sur une poulie de diamètre 100 mm, sur un angle de $\fra
 
 **Raisonnement.** Démonstration directe : la correspondance $\pi$ rad $= 180°$, puis la définition du radian.
 
-**Étape 1, la conversion.** Les mesures en radians et en degrés sont proportionnelles, avec $\pi$ rad $= 180°$ :
+**Étape 1, les formules.** Les mesures en radians et en degrés sont proportionnelles :
 
-$$\theta = \frac{2 \times 180}{3} = 120°$$
+$$\theta_{\text{deg}} = \theta \times \frac{180}{\pi}$$
 
-**Étape 2, la longueur d'arc.** Par définition du radian, un angle de $\theta$ rad intercepte sur un cercle de rayon $r$ un arc de longueur :
+Par définition du radian, un angle de $\theta$ rad intercepte sur un cercle de rayon $r$ un arc de longueur :
 
 $$\ell = r\,\theta$$
 
-Application numérique :
+**Étape 2, l'angle en degrés.** On remplace $\theta$, puis on simplifie par $\pi$ :
 
-$$\ell = 50 \times \frac{2\pi}{3} \approx 104{,}7 \text{ mm}$$
+$$\frac{2\pi}{3} \times \frac{180}{\pi} = \frac{2 \times 180}{3} = 120°$$
+
+**Étape 3, la longueur d'arc.** On remplace $r$ et l'angle en radians :
+
+$$50 \times \frac{2\pi}{3} \approx 104{,}7 \text{ mm}$$
 
 **Conclusion.** La courroie s'enroule sur 120° et touche la poulie sur environ 104,7 mm.
 
@@ -425,31 +574,31 @@ print(f"longueur au contact : {fr(RADIUS * WRAP_ANGLE)} mm")
 
 **On cherche.** 90° en radians, $\frac{5\pi}{6}$ rad en degrés, 0,75 tour en radians.
 
-**Raisonnement.** Démonstration directe : la proportionnalité entre degrés et radians donne les trois conversions.
+**Raisonnement.** Démonstration directe : la proportionnalité entre degrés, radians et tours donne les trois conversions.
 
-**Étape 1, 90° en radians.** Les mesures en degrés et en radians sont proportionnelles, de coefficient $\frac{\pi}{180}$ :
+**Étape 1, les formules.** Les mesures en degrés et en radians sont proportionnelles :
 
-$$\theta = 90 \times \frac{\pi}{180}$$
+$$\theta_{\text{rad}} = \theta_{\text{deg}} \times \frac{\pi}{180}$$
 
-On simplifie la fraction par 90 :
+Dans l'autre sens, on multiplie par le quotient inverse :
 
-$$\theta = \frac{\pi}{2} \approx 1{,}571 \text{ rad}$$
+$$\theta_{\text{deg}} = \theta_{\text{rad}} \times \frac{180}{\pi}$$
 
-**Étape 2, $\frac{5\pi}{6}$ rad en degrés.** On remplace $\pi$ rad par 180° :
+Pour un nombre de tours $n$, chaque tour compte $2\pi$ rad :
 
-$$\frac{5\pi}{6} \text{ rad} = \frac{5 \times 180}{6} \text{ degrés}$$
+$$\theta_{\text{rad}} = n \times 2\pi$$
 
-On calcule $5 \times 180 = 900$, puis $900 \div 6 = 150$ :
+**Étape 2, 90° en radians.** On remplace, puis on simplifie la fraction par 90 :
 
-$$\frac{5\pi}{6} \text{ rad} = 150°$$
+$$90 \times \frac{\pi}{180} = \frac{\pi}{2} \approx 1{,}571 \text{ rad}$$
 
-**Étape 3, 0,75 tour en radians.**
+**Étape 3, $\frac{5\pi}{6}$ rad en degrés.** On remplace, puis on simplifie par $\pi$ :
 
-$$\theta = 0{,}75 \times 2\pi$$
+$$\frac{5\pi}{6} \times \frac{180}{\pi} = \frac{5 \times 180}{6} = 150°$$
 
-On calcule $0{,}75 \times 2 = 1{,}5$ :
+**Étape 4, 0,75 tour en radians.** On calcule $0{,}75 \times 2 = 1{,}5$ :
 
-$$\theta = 1{,}5\pi \approx 4{,}712 \text{ rad}$$
+$$0{,}75 \times 2\pi = 1{,}5\pi \approx 4{,}712 \text{ rad}$$
 
 **Conclusion.** $90° = \frac{\pi}{2}$ rad, $\frac{5\pi}{6}$ rad $= 150°$ et 0,75 tour $= \frac{3\pi}{2}$ rad $\approx 4{,}712$ rad.
 
@@ -516,31 +665,44 @@ Une bride porte 6 trous régulièrement répartis sur un cercle de perçage de d
 
 ::: demonstration
 
-**Données.** 6 trous régulièrement répartis ; cercle de perçage de diamètre 80 mm, donc de rayon $R = 40$ mm, centré à l'origine ; trou 0 sur l'axe X.
+**Données.** $n = 6$ trous régulièrement répartis ; cercle de perçage de diamètre 80 mm, donc de rayon $R = 40$ mm, centré à l'origine ; trou 0 sur l'axe X.
 
 **On cherche.** L'angle entre deux trous voisins et les coordonnées des six trous.
 
 **Raisonnement.** Démonstration directe : le partage du tour donne l'angle, le cosinus et le sinus donnent les coordonnées.
 
-**Étape 1, l'angle.** Le tour complet, $2\pi$ rad, est partagé en 6 angles égaux :
+**Étape 1, les formules.**
+
+:::: calcul La position du trou numéro k
+- [3] Le tour complet, $2\pi$ rad, est partagé en $n$ angles égaux :
+
+  $$\alpha = \frac{2\pi}{n}$$
+
+- [3] Le trou $k$ est à l'angle $k\,\alpha$. Sur le cercle de rayon 1, son point image a pour coordonnées $\cos(k\,\alpha)$ et $\sin(k\,\alpha)$.
+- [4] Le cercle de perçage est un agrandissement de coefficient $R$ : on multiplie les deux coordonnées par $R$.
+- [1] Les coordonnées du trou $k$ :
+
+  $$X_k = R\cos(k\,\alpha) \qquad Y_k = R\sin(k\,\alpha)$$
+
+::::
+
+**Étape 2, l'angle.** On remplace $n$ par 6 :
 
 $$\frac{2\pi}{6} = \frac{\pi}{3} \text{ rad} = 60°$$
 
-**Étape 2, le point image sur le cercle trigonométrique.** Le trou $k$ est l'image du réel $k\frac{\pi}{3}$. Sur le cercle de rayon 1, ses coordonnées sont $\left(\cos k\frac{\pi}{3}\,;\,\sin k\frac{\pi}{3}\right)$. Le cercle de perçage est 40 fois plus grand, donc :
+**Étape 3, le trou 1.** Le cosinus de 60° vaut $\frac{1}{2}$ et son sinus $\frac{\sqrt{3}}{2}$. L'abscisse :
 
-$$X_k = 40\cos\left(k\frac{\pi}{3}\right) \qquad Y_k = 40\sin\left(k\frac{\pi}{3}\right)$$
-
-**Étape 3, le trou 1.** Avec les valeurs remarquables $\cos\frac{\pi}{3} = \frac{1}{2}$ et $\sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}$ :
-
-$$X_1 = 40 \times \frac{1}{2} = 20 \text{ mm}$$
+$$40 \times \frac{1}{2} = 20 \text{ mm}$$
 
 De même pour l'ordonnée, avec le sinus :
 
-$$Y_1 = 40 \times \frac{\sqrt{3}}{2} = 20\sqrt{3} \approx 34{,}64 \text{ mm}$$
+$$40 \times \frac{\sqrt{3}}{2} = 20\sqrt{3} \approx 34{,}64 \text{ mm}$$
 
-**Étape 4, les autres trous par les angles associés.** $\frac{2\pi}{3} = \pi - \frac{\pi}{3}$, donc $\cos\frac{2\pi}{3} = -\cos\frac{\pi}{3}$ et $\sin\frac{2\pi}{3} = \sin\frac{\pi}{3}$ : le trou 2 est en $(-20\,;\,34{,}64)$. De même, $\frac{4\pi}{3} = \pi + \frac{\pi}{3}$ donne $(-20\,;\,-34{,}64)$ et $\frac{5\pi}{3} = 2\pi - \frac{\pi}{3}$ donne $(20\,;\,-34{,}64)$. Les trous 0 et 3 sont en $(40\,;\,0)$ et $(-40\,;\,0)$.
+**Étape 4, les autres trous par les angles associés.** L'angle $\frac{2\pi}{3}$ est $\pi - \frac{\pi}{3}$ : l'abscisse change de signe, et le trou 2 est en $(-20\,;\,34{,}64)$.
 
-**Conclusion.** Deux trous voisins sont séparés de $\frac{\pi}{3}$ rad (60°) ; les coordonnées sont celles du tableau, avec $Y = \pm 20\sqrt{3} \approx \pm 34{,}64$ mm.
+L'angle $\frac{4\pi}{3}$ est $\pi + \frac{\pi}{3}$ : le trou 4 est en $(-20\,;\,-34{,}64)$. L'angle $\frac{5\pi}{3}$ donne le même point que $-\frac{\pi}{3}$ : le trou 5 est en $(20\,;\,-34{,}64)$. Les trous 0 et 3 sont en $(40\,;\,0)$ et $(-40\,;\,0)$.
+
+**Conclusion.** Deux trous voisins sont séparés de $\frac{\pi}{3}$ rad (60°) ; les coordonnées sont celles du tableau, avec $Y = \pm 20\sqrt{3} \approx \pm 34{,}64$ mm pour les trous 1, 2, 4 et 5.
 
 :::
 
@@ -595,27 +757,43 @@ Un bras de robot de 250 mm tourne autour de l'origine d'un repère orthonormé. 
 
 **Raisonnement.** Démonstration directe : la relation fondamentale, le signe donné, puis les angles associés.
 
-**Étape 1, le sinus.** Pour tout réel $\theta$, $\cos^2\theta + \sin^2\theta = 1$. On isole $\sin^2\theta$ :
+**Étape 1, les formules.**
 
-$$\sin^2\theta = 1 - \cos^2\theta = 1 - 0{,}36 = 0{,}64$$
+:::: calcul Le sinus, la position et l'angle
+- [3] Pour tout réel $\theta$, $\cos^2\theta + \sin^2\theta = 1$. On isole $\sin^2\theta$ :
 
-Les deux nombres de carré 0,64 sont 0,8 et −0,8. Comme $\sin\theta < 0$, on garde $\sin\theta = -0{,}8$.
+  $$\sin^2\theta = 1 - \cos^2\theta$$
 
-**Étape 2, les coordonnées.** Le point image de $\theta$ sur le cercle trigonométrique a pour coordonnées $(\cos\theta ; \sin\theta)$. Le bras est 250 fois plus long, donc :
+- [4] Le sinus est négatif, donc on prend l'opposé de la racine carrée :
 
-$$X = 250\cos\theta = -150 \text{ mm} \qquad Y = 250\sin\theta = -200 \text{ mm}$$
+  $$\sin\theta = -\sqrt{1 - \cos^2\theta}$$
 
-**Étape 3, une mesure de l'angle.** Soit $\alpha$ dans $[0 ; \frac{\pi}{2}]$ tel que $\cos\alpha = 0{,}6$ ; la calculatrice donne $\alpha \approx 0{,}927$ rad. Par les angles associés, $\cos(\pi + \alpha) = -\cos\alpha = -0{,}6$ et $\sin(\pi + \alpha) = -\sin\alpha = -0{,}8$. Ce sont les valeurs cherchées, donc :
+- [3] Le bras est un agrandissement de coefficient $L$ du cercle de rayon 1 :
 
-$$\theta = \pi + \alpha \approx 4{,}069 \text{ rad}$$
+  $$X = L\cos\theta \qquad Y = L\sin\theta$$
 
-**Étape 4, le demi-tour.** Un demi-tour ajoute $\pi$ à l'angle. Par les angles associés :
+- [4] Soit $\alpha$ l'angle aigu dont le cosinus est l'opposé de $\cos\theta$. Son sinus, positif, est l'opposé de $\sin\theta$, d'après la relation fondamentale.
+- [1] Les angles associés donnent $\cos(\pi + \alpha) = -\cos\alpha$ et $\sin(\pi + \alpha) = -\sin\alpha$, donc :
 
-$$\cos(\theta + \pi) = -\cos\theta = 0{,}6 \qquad \sin(\theta + \pi) = -\sin\theta = 0{,}8$$
+  $$\theta = \pi + \alpha$$
 
-Les nouvelles coordonnées sont donc $(250 \times 0{,}6 ; 250 \times 0{,}8) = (150 ; 200)$.
+::::
 
-**Conclusion.** $\sin\theta = -0{,}8$ ; le bout du bras est en $(-150 ; -200)$, pour $\theta \approx 4{,}069$ rad ; après un demi-tour, il est en $(150 ; 200)$, symétrique par rapport à l'origine.
+**Étape 2, le demi-tour.** Ajouter $\pi$ change le signe du cosinus et du sinus : les deux coordonnées changent de signe.
+
+**Étape 3, le sinus et la position en nombres.** On remplace le cosinus par $-0{,}6$ :
+
+$$-\sqrt{1 - 0{,}36} = -\sqrt{0{,}64} = -0{,}8$$
+
+Les coordonnées de $P$ sont donc $250 \times (-0{,}6) = -150$ mm et $250 \times (-0{,}8) = -200$ mm.
+
+**Étape 4, l'angle et le demi-tour en nombres.** La touche Arccos, en mode radians, donne 0,927 rad pour un cosinus de 0,6. On ajoute $\pi$ :
+
+$$\pi + 0{,}927 \approx 4{,}069 \text{ rad}$$
+
+Après un demi-tour, les coordonnées sont $(150\,;\,200)$.
+
+**Conclusion.** $\sin\theta = -0{,}8$ ; le bout du bras est en $(-150 ; -200)$, en mm, pour $\theta \approx 4{,}069$ rad ; après un demi-tour, il est en $(150 ; 200)$, symétrique par rapport à l'origine.
 
 :::
 
@@ -671,35 +849,51 @@ Chaque poste travaille 2 s pendant que le plateau est arrêté.
 
 ::: demonstration
 
-**Données.** 8 postes ; rayon $r = 0{,}4$ m ; durée annoncée du pas $t = 0{,}5$ s ; vitesse maximale $v_{\max} = 0{,}5$ m/s ; travail de 2 s par poste.
+**Données.** $n = 8$ postes ; rayon $r = 0{,}4$ m ; durée annoncée du pas $t = 0{,}5$ s ; vitesse maximale $v_{\max} = 0{,}5$ m/s ; travail $t_w = 2$ s par poste.
 
 **On cherche.** L'angle $\Delta\theta$ d'un pas, la vitesse angulaire $\omega$, la vitesse $v$ d'une pièce, la durée minimale $t_{\min}$ du pas et les deux cadences.
 
-**Raisonnement.** Démonstration directe : partage du tour, définition de la vitesse angulaire, relation $v = r\,\omega$, longueur d'arc $\ell = r\,\theta$.
+**Raisonnement.** Démonstration directe : partage du tour, définition de la vitesse angulaire, relation $v = r\,\omega$, longueur d'arc $\ell = r\,\Delta\theta$.
 
-**Étape 1, l'angle d'un pas.** Un tour vaut $2\pi$ rad, partagé en 8 angles égaux :
+**Étape 1, l'angle et les vitesses.** Un tour vaut $2\pi$ rad, partagé en $n$ angles égaux :
 
-$$\Delta\theta = \frac{2\pi}{8} = \frac{\pi}{4} \approx 0{,}785 \text{ rad}$$
+$$\Delta\theta = \frac{2\pi}{n}$$
 
-**Étape 2, la vitesse angulaire moyenne.** C'est l'angle parcouru divisé par la durée :
+La vitesse angulaire moyenne est l'angle parcouru divisé par la durée :
 
-$$\omega = \frac{\Delta\theta}{t} = \frac{\pi}{4 \times 0{,}5} = \frac{\pi}{2} \approx 1{,}571 \text{ rad/s}$$
+$$\omega = \frac{\Delta\theta}{t}$$
 
-**Étape 3, la vitesse d'une pièce.** Une pièce à la distance $r$ de l'axe a pour vitesse $v = r\,\omega$. Application numérique :
+Une pièce à la distance $r$ de l'axe a pour vitesse :
 
-$$v \approx 0{,}4 \times 1{,}571 \approx 0{,}628 \text{ m/s}$$
+$$v = r\,\omega$$
+
+**Étape 2, la durée minimale et la cadence.** Pendant un pas, une pièce parcourt l'arc $r\,\Delta\theta$. Sa vitesse moyenne reste sous $v_{\max}$ si la durée est au moins :
+
+$$t_{\min} = \frac{r\,\Delta\theta}{v_{\max}}$$
+
+Une pièce sort à chaque cycle de travail et de pas. En une durée $T_h$ d'une heure, le nombre de pièces est :
+
+$$c = \frac{T_h}{t_w + t}$$
+
+**Étape 3, l'angle et les vitesses en nombres.** L'angle d'un pas :
+
+$$\frac{2\pi}{8} = \frac{\pi}{4} \approx 0{,}785 \text{ rad}$$
+
+La vitesse angulaire :
+
+$$\frac{\pi}{4 \times 0{,}5} = \frac{\pi}{2} \approx 1{,}571 \text{ rad/s}$$
+
+La vitesse d'une pièce :
+
+$$0{,}4 \times 1{,}571 \approx 0{,}628 \text{ m/s}$$
 
 Or $0{,}628 > 0{,}5$ : les pièces glissent.
 
-**Étape 4, la durée minimale.** Pendant un pas, une pièce parcourt l'arc $\ell = r\,\Delta\theta$ :
+**Étape 4, la durée minimale en nombres.** L'arc mesure $0{,}4 \times \frac{\pi}{4} = 0{,}1\pi$ m, soit environ 0,314 m :
 
-$$\ell = 0{,}4 \times \frac{\pi}{4} = 0{,}1\pi \approx 0{,}314 \text{ m}$$
+$$\frac{0{,}1\pi}{0{,}5} = 0{,}2\pi \approx 0{,}628 \text{ s}$$
 
-Sa vitesse moyenne vaut $\ell / t$ ; elle reste sous $v_{\max}$ si $t \geq \ell / v_{\max}$ :
-
-$$t_{\min} = \frac{0{,}1\pi}{0{,}5} = 0{,}2\pi \approx 0{,}628 \text{ s}$$
-
-**Étape 5, les cadences.** Une pièce sort à chaque cycle de travail et de pas, et une heure dure 3 600 s. Avec le pas annoncé, $3\,600 / 2{,}5 = 1\,440$ pièces par heure. Avec le pas minimal, $3\,600 / 2{,}628 \approx 1\,369$ pièces par heure (arrondi par défaut, car une pièce entamée ne compte pas).
+**Étape 5, les cadences en nombres.** Une heure dure 3 600 s. Avec le pas annoncé, $3\,600 / 2{,}5 = 1\,440$ pièces par heure. Avec le pas minimal, $3\,600 / 2{,}628 \approx 1\,369$ pièces par heure (arrondi par défaut, car une pièce entamée ne compte pas).
 
 **Conclusion.** Le pas fait $\frac{\pi}{4}$ rad ; en 0,5 s, les pièces vont à 0,628 m/s et glissent. Il faut un pas d'au moins 0,628 s, et la cadence passe de 1 440 à 1 369 pièces par heure.
 
@@ -799,41 +993,53 @@ La broche porte une fraise de diamètre 63 mm ; le fabricant conseille une vites
 
 **Données.** $N_m = 1450$ tr/min ; poulie motrice $D_1 = 80$ mm ; poulie de broche $D_2 = 200$ mm ; courroie sans glissement ; fraise $D = 63$ mm ; vitesse de coupe conseillée de 100 à 140 m/min.
 
-**On cherche.** $\omega_m$, la vitesse $v$ de la courroie, la fréquence $N_b$ de la broche, puis la vitesse de coupe $V_c$.
+**On cherche.** $\omega_m$, la vitesse $v$ de la courroie, la fréquence $N_b$ de la broche, puis la vitesse de coupe $V_c$ et les fraises qui conviennent.
 
 **Raisonnement.** Démonstration directe : de la vitesse angulaire du moteur à la vitesse de coupe, par la vitesse commune de la courroie.
 
-**Étape 1, vitesse angulaire du moteur.** Un tour vaut $2\pi$ rad et une minute 60 s :
+**Étape 1, de la poulie motrice à la courroie.** Un tour vaut $2\pi$ rad et une minute 60 s :
 
 $$\omega_m = \frac{2\pi N_m}{60}$$
 
-Application numérique, avec $N_m = 1450$ tr/min :
-
-$$\omega_m = \frac{2\pi \times 1450}{60} \approx 151{,}8 \text{ rad/s}$$
-
-**Étape 2, vitesse de la courroie.** Elle est égale à la vitesse périphérique de la poulie motrice, de rayon $r_1 = 0{,}040$ m :
+La courroie a la vitesse périphérique de la poulie motrice, de rayon $r_1$ :
 
 $$v = r_1\,\omega_m$$
 
-Application numérique :
+**Étape 2, de la courroie à la broche.** Sans glissement, la poulie de broche, de rayon $r_2$, a la même vitesse périphérique :
 
-$$v \approx 0{,}040 \times 151{,}8 \approx 6{,}07 \text{ m/s}$$
+$$\omega_b = \frac{v}{r_2}$$
 
-**Étape 3, vitesse de la broche.** Sans glissement, la poulie de broche, de rayon $r_2 = 0{,}100$ m, a la même vitesse périphérique :
+On repasse en tours par minute :
 
-$$\omega_b = \frac{v}{r_2} \approx \frac{6{,}07}{0{,}100} \approx 60{,}7 \text{ rad/s}$$
+$$N_b = \frac{60\,\omega_b}{2\pi}$$
 
-On repasse en tours par minute : un tour vaut $2\pi$ rad et une minute 60 s.
-
-$$N_b = \frac{60\,\omega_b}{2\pi} \approx 580 \text{ tr/min}$$
-
-**Étape 4, vitesse de coupe.**
+**Étape 3, la vitesse de coupe.** Un point de la fraise parcourt $\pi D$ à chaque tour. Avec $D$ en millimètres et $V_c$ en mètres par minute :
 
 $$V_c = \frac{\pi D N_b}{1000}$$
 
-Application numérique, avec $D = 63$ mm et $N_b \approx 580$ tr/min :
+On isole $D$ pour trouver le diamètre qui donne une vitesse voulue :
 
-$$V_c \approx \frac{\pi \times 63 \times 580}{1000} \approx 114{,}8 \text{ m/min}$$
+$$D = \frac{1000\,V_c}{\pi N_b}$$
+
+**Étape 4, la courroie et la broche en nombres.** La vitesse angulaire du moteur :
+
+$$\frac{2\pi \times 1450}{60} \approx 151{,}8 \text{ rad/s}$$
+
+La vitesse de la courroie, avec un rayon de 0,040 m :
+
+$$0{,}040 \times 151{,}8 \approx 6{,}07 \text{ m/s}$$
+
+La vitesse angulaire de la broche, avec un rayon de 0,100 m :
+
+$$\frac{6{,}07}{0{,}100} \approx 60{,}7 \text{ rad/s}$$
+
+En tours par minute, sans arrondi intermédiaire, on trouve $1450 \times 80 / 200 = 580$ tr/min.
+
+**Étape 5, la coupe en nombres.** Pour la fraise de 63 mm :
+
+$$\frac{\pi \times 63 \times 580}{1000} \approx 114{,}8 \text{ m/min}$$
+
+Les vitesses de 100 et 140 m/min correspondent à des diamètres d'environ 54,9 mm et 76,8 mm.
 
 **Conclusion.** La broche tourne à environ 580 tr/min (rapport $0{,}4$) et la fraise de 63 mm coupe à environ 114,8 m/min, dans la plage conseillée ; les fraises d'environ 54,9 à 76,8 mm conviennent.
 
@@ -914,47 +1120,72 @@ L'automate doit déclencher un jet de lubrifiant quand le coulisseau passe au **
 
 **On cherche.** L'expression de $x(\theta)$, les points morts, $x\left(\frac{\pi}{2}\right)$, puis l'angle et l'instant du milieu de course.
 
-**Raisonnement.** Démonstration directe : coordonnées du point $A$ sur le cercle, théorème de Pythagore dans le triangle $AHB$, puis résolution d'une équation en $\cos\theta$, avec vérification après l'élévation au carré.
+**Raisonnement.** Démonstration directe : coordonnées du point $A$ sur le cercle, théorème de Pythagore dans le triangle $AHB$, puis résolution d'une équation en $\cos\theta$.
 
-**Étape 1, l'expression de $x$.** Dans le repère d'origine $O$ et d'axe l'axe du coulisseau, $A$ a pour coordonnées $(r\cos\theta ; r\sin\theta)$. Son projeté $H$ sur l'axe vérifie $OH = r\cos\theta$ (mesure algébrique) et $AH = r\lvert\sin\theta\rvert$. Le triangle $AHB$ est rectangle en $H$ ; d'après le théorème de Pythagore :
+**Étape 1, l'expression de $x$.** Dans le repère d'origine $O$ et d'axe l'axe du coulisseau, $A$ a pour coordonnées $(r\cos\theta ; r\sin\theta)$.
 
-$$HB^2 = L^2 - AH^2 = L^2 - r^2\sin^2\theta$$
+:::: calcul La position du coulisseau
+- [3] Le projeté $H$ de $A$ sur l'axe vérifie $OH = r\cos\theta$ (mesure algébrique) et $AH = r\lvert\sin\theta\rvert$.
+- [3] Le triangle $AHB$ est rectangle en $H$. D'après le théorème de Pythagore :
 
-$B$ est du côté des $x$ positifs par rapport à $H$, car $L > r$. Donc :
+  $$HB^2 = L^2 - AH^2$$
 
-$$x(\theta) = r\cos\theta + \sqrt{L^2 - r^2\sin^2\theta} = 50\cos\theta + \sqrt{40\,000 - 2\,500\sin^2\theta}$$
+- [4] On remplace $AH^2$ par $r^2\sin^2\theta$ :
 
-**Étape 2, les points morts.** Avec $\sin 0 = \sin\pi = 0$, $\cos 0 = 1$ et $\cos\pi = -1$ :
+  $$HB^2 = L^2 - r^2\sin^2\theta$$
 
-$$x(0) = 50 + 200 = 250 \text{ mm} \qquad x(\pi) = -50 + 200 = 150 \text{ mm}$$
+- [1] $B$ est du côté des $x$ positifs par rapport à $H$, car $L > r$ :
 
-La course vaut $250 - 150 = 100$ mm et le milieu est à $x_m = 200$ mm.
+  $$x(\theta) = r\cos\theta + \sqrt{L^2 - r^2\sin^2\theta}$$
 
-**Étape 3, à $\frac{\pi}{2}$.** Le cosinus de $\frac{\pi}{2}$ vaut 0 et son sinus vaut 1 :
+::::
 
-$$x\left(\frac{\pi}{2}\right) = \sqrt{40\,000 - 2\,500} = \sqrt{37\,500} \approx 193{,}65 \text{ mm}$$
+**Étape 2, les positions particulières.** Le sinus est nul en $0$ et en $\pi$ ; le cosinus y vaut 1 et $-1$ :
+
+$$x(0) = L + r \qquad x(\pi) = L - r$$
+
+Le milieu de la course est donc à la distance $L$ de $O$. En $\frac{\pi}{2}$, le cosinus est nul et le sinus vaut 1 :
+
+$$x\left(\frac{\pi}{2}\right) = \sqrt{L^2 - r^2}$$
+
+**Étape 3, l'équation du milieu.** On pose $u = \cos\theta$.
+
+:::: calcul Résoudre x(θ) = L
+- [3] On isole la racine carrée, avec $\sin^2\theta = 1 - u^2$ :
+
+  $$\sqrt{L^2 - r^2(1 - u^2)} = L - r\,u$$
+
+- [4] Le membre de droite est positif, car $u \leq 1$ et $r < L$. Deux nombres positifs sont égaux quand leurs carrés le sont :
+
+  $$L^2 - r^2 + r^2 u^2 = L^2 - 2L\,r\,u + r^2 u^2$$
+
+- [4] On retire $L^2$ et $r^2 u^2$ aux deux membres :
+
+  $$-r^2 = -2L\,r\,u$$
+
+- [1] On divise par $-2L\,r$, qui n'est pas nul :
+
+  $$\cos\theta = \frac{r}{2L}$$
+
+::::
+
+La manivelle fait un tour, $2\pi$ rad, pendant la période $T$. La durée est proportionnelle à l'angle :
+
+$$t = \frac{\theta}{2\pi} \times T$$
+
+**Étape 4, les positions en nombres.** Les points morts sont à $200 + 50 = 250$ mm et à $200 - 50 = 150$ mm. La course vaut 100 mm et son milieu est à 200 mm. En $\frac{\pi}{2}$ :
+
+$$\sqrt{40\,000 - 2\,500} = \sqrt{37\,500} \approx 193{,}65 \text{ mm}$$
 
 Or $193{,}65 < 200$ : en descente, le coulisseau a déjà passé le milieu, de $200 - 193{,}65 = 6{,}35$ mm.
 
-**Étape 4, l'équation du milieu.** On pose $c = \cos\theta$, avec $\sin^2\theta = 1 - c^2$. L'équation $x(\theta) = 200$ s'écrit :
+**Étape 5, l'angle et l'instant en nombres.** Le cosinus cherché vaut :
 
-$$\sqrt{40\,000 - 2\,500(1 - c^2)} = 200 - 50c$$
+$$\frac{50}{2 \times 200} = 0{,}125$$
 
-Le membre de droite est positif, car $c \leq 1$. Deux nombres positifs sont égaux si et seulement si leurs carrés le sont :
+Sur $[0 ; \pi]$, un seul réel convient. La touche Arccos, en mode radians, donne 1,445 rad, soit environ 82,8°. À 60 coups par minute, un tour dure 1 s :
 
-$$37\,500 + 2\,500c^2 = 40\,000 - 20\,000c + 2\,500c^2$$
-
-Les termes en $c^2$ s'éliminent : $20\,000c = 2\,500$, donc $c = 0{,}125$.
-
-**Étape 5, l'angle.** Sur $[0 ; \pi]$, un seul réel a pour cosinus 0,125. La touche Arccos, en mode radians, donne :
-
-$$\theta \approx 1{,}445 \text{ rad}$$
-
-En degrés, on multiplie par $180 / \pi$ et on trouve environ 82,8°.
-
-**Étape 6, l'instant.** À 60 coups par minute, la manivelle fait un tour, soit $2\pi$ rad, par seconde. La durée depuis le point mort haut est proportionnelle à l'angle :
-
-$$t = \frac{1{,}445}{2\pi} \approx 0{,}230 \text{ s}$$
+$$\frac{1{,}445}{2\pi} \approx 0{,}230 \text{ s}$$
 
 **Conclusion.** Le milieu de la course (200 mm) est atteint à $\theta \approx 1{,}445$ rad (82,8°), soit 0,230 s après le point mort haut ; à $\frac{\pi}{2}$, le coulisseau est à 193,65 mm, déjà 6,35 mm plus bas.
 
@@ -995,7 +1226,7 @@ print(f"jet à {fr(theta / (2 * pi) * period, 3)} s après le PMH ; contrôle x(
 - **Courbe bleue.** La position du coulisseau sur un tour : elle descend du point mort haut (250 mm) au point mort bas (150 mm), puis remonte.
 - **Ligne verte.** Le milieu de la course, 200 mm.
 - **Point rouge.** À $\frac{\pi}{2}$, la courbe est déjà sous la ligne verte : 193,65 mm.
-- **Points violets.** La courbe coupe la ligne verte en 1,445 rad à la descente, et en $2\pi - 1{,}445 pprox 4{,}838$ rad à la remontée.
+- **Points violets.** La courbe coupe la ligne verte en 1,445 rad à la descente, et en $2\pi - 1{,}445 \approx 4{,}838$ rad à la remontée.
 - **Interprétation.** La courbe n'est pas une sinusoïde parfaite : l'inclinaison de la bielle fait passer le milieu de la course avant le quart de tour.
 
 **Décision : on règle le jet de lubrifiant à θ ≈ 82,8° (1,445 rad), soit 0,230 s après le point mort haut, et non à 90° : à 90°, le coulisseau a déjà dépassé le milieu de 6,35 mm.**
@@ -1029,6 +1260,13 @@ print(f"jet à {fr(theta / (2 * pi) * period, 3)} s après le PMH ; contrôle x(
 | Déduire un angle d'un autre | symétries du cercle | Les formules |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Daniel Perrin, *Longueur d'arc, aire de secteur, fonctions trigonométriques*, université Paris-Saclay](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/CAPES/geometrie/trigo.pdf) : preuves « La règle de conversion des degrés en radians », « La longueur d'un arc de rayon r », « De la fréquence de rotation à la vitesse périphérique ».
+- [Préparation au CAPES, *Leçon 9, Trigonométrie : applications, démonstrations*, université Lyon 1](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L9_DEMO_Trigo_Applications.pdf) : preuve « La relation fondamentale et les trois symétries ».
+
+## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Cercle trigonométrique : tout le cours en vidéo](https://youtu.be/wJjb3CSS3cg)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Passer des degrés aux radians et réciproquement](https://youtu.be/-fu9bSBKM00)
