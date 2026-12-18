@@ -176,6 +176,39 @@ $$P(\mu - 3\sigma \leq X \leq \mu + 3\sigma) \approx 0{,}997$$
 
 ![La courbe en cloche avec trois bandes emboîtées autour de μ : de μ − σ à μ + σ, ≈ 68,27 % de l'aire ; de μ − 2σ à μ + 2σ, ≈ 95,45 % ; de μ − 3σ à μ + 3σ, ≈ 99,73 %](img/norm-cloche.svg)
 
+::: demonstration Les repères sont les mêmes pour toutes les cloches
+
+**Données.** $X \sim \mathcal{N}(\mu \,; \sigma^2)$, de densité $f$ ; un nombre $k > 0$.
+
+**On cherche.** À montrer que $P(\mu - k\sigma \leq X \leq \mu + k\sigma)$ ne dépend ni de $\mu$ ni de $\sigma$.
+
+**Raisonnement.** Démonstration directe : on change de variable dans l'intégrale de la densité.
+
+**Outil (BAC+1).** Le changement de variable dans une intégrale : on remplace $x$, $dx$ et les bornes.
+
+**Étape unique, compter en écarts types.** On pose $t = \frac{x - \mu}{\sigma}$.
+
+:::: calcul L'aire entre deux bornes symétriques
+- [3] La probabilité est l'aire sous la densité :
+
+  $$P(\mu - k\sigma \leq X \leq \mu + k\sigma) = \int_{\mu - k\sigma}^{\mu + k\sigma} \frac{1}{\sigma\sqrt{2\pi}}\,e^{-\frac{1}{2}\left(\frac{x - \mu}{\sigma}\right)^2}dx$$
+
+- [4] On a $x = \mu + \sigma t$, donc $dx = \sigma\,dt$. Les bornes deviennent $-k$ et $k$, et $\sigma$ se simplifie :
+
+  $$P(\mu - k\sigma \leq X \leq \mu + k\sigma) = \int_{-k}^{k} \frac{1}{\sqrt{2\pi}}\,e^{-\frac{t^2}{2}}dt$$
+
+- [1] La fonction $t \mapsto e^{-t^2/2}$ est paire, donc les deux moitiés ont la même aire :
+
+  $$P(\mu - k\sigma \leq X \leq \mu + k\sigma) = \frac{2}{\sqrt{2\pi}}\int_0^k e^{-\frac{t^2}{2}}dt$$
+
+::::
+
+**Conclusion.** Le résultat ne contient plus que $k$ : c'est un nombre sans unité, le même pour toutes les machines. Cette intégrale n'a pas d'expression simple ; un calcul numérique donne les trois repères pour $k$ égal à 1, 2 et 3.
+
+**Source.** [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014, partie « Lois usuelles », loi normale](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf)
+
+:::
+
 ## La standardisation
 
 Toute loi normale se ramène à la loi normale **centrée réduite** $\mathcal{N}(0 \,; 1)$ :
@@ -198,6 +231,43 @@ $Z$ mesure l'écart à la moyenne **en nombre d'écarts types**. Les probabilit�
 
 ![1. La cloche de X ~ N(25 ; 0,01²) en mm, aire à gauche de 25,015. 2. La cloche de Z ~ N(0 ; 1), aire à gauche de 1,5 ; les deux aires valent ≈ 0,9332](img/norm-standard.svg)
 
+::: demonstration Centrer et réduire
+
+**Données.** $X \sim \mathcal{N}(\mu \,; \sigma^2)$, avec $\sigma > 0$, et $Z = \frac{X - \mu}{\sigma}$.
+
+**On cherche.** La loi de $Z$, puis l'égalité entre $P(X \leq a)$ et une probabilité de $Z$.
+
+**Raisonnement.** Démonstration directe : on calcule $P(Z \leq z)$, puis on reconnaît une densité.
+
+**Étape 1, la loi de $Z$.** Comme $\sigma$ est positif, $Z \leq z$ équivaut à $X \leq \mu + \sigma z$.
+
+:::: calcul La fonction de répartition de Z
+- [3] On écrit l'aire sous la densité de $X$ :
+
+  $$P(Z \leq z) = \int_{-\infty}^{\mu + \sigma z} \frac{1}{\sigma\sqrt{2\pi}}\,e^{-\frac{1}{2}\left(\frac{x - \mu}{\sigma}\right)^2}dx$$
+
+- [4] On pose $t = \frac{x - \mu}{\sigma}$, donc $dx = \sigma\,dt$. La borne haute devient $z$ :
+
+  $$\frac{(\mu + \sigma z) - \mu}{\sigma} = z$$
+
+- [1] On remplace, et $\sigma$ se simplifie :
+
+  $$P(Z \leq z) = \int_{-\infty}^{z} \frac{1}{\sqrt{2\pi}}\,e^{-\frac{t^2}{2}}dt$$
+
+::::
+
+La fonction sous l'intégrale est la densité pour $\mu = 0$ et $\sigma = 1$. Donc $Z \sim \mathcal{N}(0 \,; 1)$.
+
+**Étape 2, une probabilité de $X$.** On retranche $\mu$ puis on divise par $\sigma$, positif : l'ordre est conservé. Les deux événements sont les mêmes :
+
+$$P(X \leq a) = P\left(\frac{X - \mu}{\sigma} \leq \frac{a - \mu}{\sigma}\right) = P\left(Z \leq \frac{a - \mu}{\sigma}\right)$$
+
+**Conclusion.** Une seule table, celle de $\mathcal{N}(0 \,; 1)$, suffit pour toutes les lois normales. $Z$ est sans unité : les millimètres de $X - \mu$ se simplifient avec ceux de $\sigma$.
+
+**Source.** [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014, parties « Variance » et « Loi normale »](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf)
+
+:::
+
 ## Approfondissement : d'où vient la cloche (la binomiale quand n est grand)
 
 Quand $n$ est grand, la loi binomiale $\mathcal{B}(n \,; p)$ est très proche de la loi normale de même moyenne et de même écart type :
@@ -212,6 +282,41 @@ $$\mu = np \qquad \sigma = \sqrt{np(1-p)}$$
 - **Interprétation.** La cloche passe presque au sommet de chaque bâton : pour $n$ grand, on peut calculer avec la loi normale.
 
 ![Les bâtons de la loi B(100 ; 0,2), de k = 4 à 36, et la cloche N(20 ; 4²) qui passe par leurs sommets ; en 20, bâton ≈ 0,0993 et cloche ≈ 0,0997](img/norm-binomiale.svg)
+
+::: demonstration La cloche qui approche la loi binomiale
+
+**Données.** $S = X_1 + X_2 + \cdots + X_n$, où les $X_i$ sont indépendantes et valent 1 avec la probabilité $p$, 0 sinon ; $S \sim \mathcal{B}(n \,; p)$.
+
+**On cherche.** La moyenne et l'écart type de $S$, puis la loi normale qui l'approche.
+
+**Raisonnement.** Démonstration directe : on calcule la moyenne et la variance d'une somme, puis on applique le théorème central limite.
+
+**Étape 1, la moyenne et l'écart type.** On part d'une épreuve, puis on additionne.
+
+:::: calcul La moyenne et l'écart type de la somme
+- [3] La moyenne de $X_i$ vaut $p$. Son carré est égal à $X_i$, donc sa variance vaut :
+
+  $$V(X_i) = p - p^2 = p(1 - p)$$
+
+- [4] Les variances s'additionnent, car les $X_i$ sont indépendantes :
+
+  $$V(S) = n\,p(1 - p)$$
+
+- [1] Les moyennes s'additionnent aussi ; l'écart type est la racine carrée de la variance :
+
+  $$\mu = n\,p \qquad \sigma = \sqrt{n\,p(1 - p)}$$
+
+::::
+
+**Étape 2, la forme de la cloche.** Le théorème central limite est admis ici. Il dit que la somme de $n$ variables indépendantes de même loi, une fois centrée et réduite, a une loi qui se rapproche de $\mathcal{N}(0 \,; 1)$ :
+
+$$P\left(\frac{S - n\,p}{\sqrt{n\,p(1 - p)}} \leq z\right) \longrightarrow P(Z \leq z) \quad \text{quand } n \to +\infty$$
+
+**Conclusion.** Pour $n$ grand, la loi binomiale se calcule avec la cloche de même moyenne et de même écart type. Les deux paramètres se lisent en nombre de pièces.
+
+**Source.** [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014, parties « Loi binomiale » et « Théorème central limite »](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf)
+
+:::
 
 ## L'échantillonnage
 
@@ -234,6 +339,34 @@ $$\sigma_{\bar{X}} = \frac{\sigma}{\sqrt{n}}$$
 - **Interprétation.** Une moyenne de plusieurs pièces varie beaucoup moins qu'une pièce seule.
 
 ![Trois cloches centrées en 20,00 mm : une pièce (σ = 0,02, hauteur ≈ 20), moyenne de 4 pièces (σ = 0,01, hauteur ≈ 40), moyenne de 16 pièces (σ = 0,005, hauteur ≈ 80)](img/norm-moyennes.svg)
+
+::: demonstration La moyenne de n pièces varie moins qu'une pièce
+
+**Données.** $n$ pièces indépendantes $X_1, \ldots, X_n$, toutes de loi $\mathcal{N}(\mu \,; \sigma^2)$ ; leur moyenne $\bar{X}$.
+
+**On cherche.** La loi de $\bar{X}$.
+
+**Raisonnement.** Démonstration directe : on calcule l'espérance et la variance d'une somme, puis on divise par $n$.
+
+**Étape 1, l'espérance.** L'espérance d'une somme est la somme des espérances :
+
+$$E(\bar{X}) = \frac{E(X_1) + \cdots + E(X_n)}{n} = \frac{n\,\mu}{n} = \mu$$
+
+**Étape 2, la variance.** Les pièces sont indépendantes, donc les variances s'additionnent. Diviser une variable par $n$ divise sa variance par $n^2$ :
+
+$$V(\bar{X}) = \frac{V(X_1) + \cdots + V(X_n)}{n^2} = \frac{n\,\sigma^2}{n^2} = \frac{\sigma^2}{n}$$
+
+**Étape 3, l'écart type.** On prend la racine carrée :
+
+$$\sigma_{\bar{X}} = \frac{\sigma}{\sqrt{n}}$$
+
+**Étape 4, la forme de la loi.** Une somme de variables normales indépendantes est encore une variable normale ; ce résultat est admis. $\bar{X}$ est donc normale, avec la moyenne et la variance trouvées.
+
+**Conclusion.** $\bar{X} \sim \mathcal{N}\left(\mu \,; \frac{\sigma^2}{n}\right)$. La moyenne reste centrée sur $\mu$, et son écart type, dans l'unité de la cote, est divisé par $\sqrt{n}$.
+
+**Source.** [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014, parties « Loi faible des grands nombres » et « Loi normale »](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf)
+
+:::
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -305,6 +438,10 @@ print(f"hors tolérance sur 10 000 : {10000 * (1 - p_ok):.0f}")
 >
 > Et la loi normale suppose un processus **stable** : une machine qui dérive ne suit pas une cloche fixe. C'est justement ce que la MSP cherche à détecter.
 
+> **Piège n°4** : lire $\mathcal{N}(20 \,; 0{,}02^2)$ en prenant le second nombre pour l'écart type. Ce nombre est la **variance**, $0{,}0004$ mm². L'écart type est sa racine carrée, 0,02 mm. Certains logiciels demandent l'écart type, d'autres la variance : il faut lire leur notice.
+
+> **Piège n°5** : croire que quatre fois plus de mesures donnent quatre fois plus de précision. L'écart type de la moyenne est divisé par $\sqrt{n}$. Avec 4 fois plus de pièces, la précision est seulement 2 fois meilleure ; pour 10 fois mieux, il faut 100 fois plus de pièces.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -331,17 +468,23 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Raisonnement.** Démonstration directe : on écrit les bornes en nombre d'écarts types, puis on utilise les repères de la loi normale et sa symétrie.
 
-**Étape 1, les bornes en écarts types.** On standardise :
+**Étape 1, compter en écarts types.** Une borne $a$ devient :
 
-$$z = \frac{492 - 500}{4} = -2 \qquad z = \frac{508 - 500}{4} = 2 \qquad z = \frac{512 - 500}{4} = 3$$
+$$z = \frac{a - \mu}{\sigma}$$
 
-**Étape 2, entre 492 et 508 g.** C'est le repère à deux écarts types :
+**Étape 2, une queue de la cloche.** La cloche est symétrique : les deux queues au-delà de $\pm z$ ont la même aire. Ensemble, elles complètent la partie centrale à 1 :
 
-$$P(492 \leq X \leq 508) = P(-2 \leq Z \leq 2) \approx 0{,}954$$
+$$P(Z > z) = \frac{1 - P(-z \leq Z \leq z)}{2}$$
 
-**Étape 3, plus de 512 g.** La cloche est symétrique : les deux queues au-delà de $\pm 3\sigma$ ont la même aire.
+**Étape 3, les bornes en nombres.** Pour 492, 508 et 512 g :
 
-$$P(X > 512) = \frac{1 - P(-3 \leq Z \leq 3)}{2} \approx \frac{1 - 0{,}9973}{2} \approx 0{,}0013$$
+$$\frac{492 - 500}{4} = -2 \qquad \frac{508 - 500}{4} = 2 \qquad \frac{512 - 500}{4} = 3$$
+
+**Étape 4, entre 492 et 508 g.** C'est le repère à deux écarts types : la probabilité vaut environ 0,954.
+
+**Étape 5, plus de 512 g.** On part du repère à trois écarts types, environ 0,9973 :
+
+$$\frac{1 - 0{,}9973}{2} \approx 0{,}0013$$
 
 **Conclusion.** Environ 95,4 % des sachets pèsent entre 492 et 508 g, et environ 0,13 % pèsent plus de 512 g.
 
@@ -397,25 +540,42 @@ $X \sim \mathcal{N}(100 \,; 4^2)$. Calculer $P(X \leq 108)$ et $P(96 \leq X \leq
 
 ::: demonstration
 
-**Données.** $X \sim \mathcal{N}(100 \,; 4^2)$.
+**Données.** $X \sim \mathcal{N}(100 \,; 4^2)$ ; on note $\Phi(z) = P(Z \leq z)$ pour $Z \sim \mathcal{N}(0 \,; 1)$.
 
 **On cherche.** $P(X \leq 108)$ et $P(96 \leq X \leq 104)$.
 
 **Raisonnement.** Démonstration directe : on centre et on réduit, puis la symétrie de la loi normale centrée réduite donne l'intervalle.
 
-**Étape 1.** On pose $Z = \frac{X - 100}{4}$, qui suit $\mathcal{N}(0 \,; 1)$. Pour $x = 108$ :
+**Étape 1, une seule borne.** On standardise la borne $a$ :
 
-$$z = \frac{108 - 100}{4} = 2$$
+$$P(X \leq a) = \Phi\left(\frac{a - \mu}{\sigma}\right)$$
 
-donc $P(X \leq 108) = P(Z \leq 2) = \Phi(2) \approx 0{,}977$, où $\Phi$ est la fonction de répartition de $\mathcal{N}(0 \,; 1)$.
+**Étape 2, un intervalle centré.** On cherche l'aire entre $-z$ et $z$.
 
-**Étape 2.** Les bornes 96 et 104 donnent $z = -1$ et $z = 1$. Par symétrie de la loi, $\Phi(-1) = 1 - \Phi(1)$, d'où :
+:::: calcul L'aire entre deux bornes symétriques
+- [3] C'est une différence de deux aires à gauche :
 
-$$P(-1 \leq Z \leq 1) = 2\,\Phi(1) - 1$$
+  $$P(-z \leq Z \leq z) = \Phi(z) - \Phi(-z)$$
 
-La table (ou la calculatrice) donne $\Phi(1) \approx 0{,}8413$ :
+- [4] Par symétrie de la cloche, l'aire à gauche de $-z$ est égale à l'aire à droite de $z$ :
 
-$$P(-1 \leq Z \leq 1) \approx 2 \times 0{,}8413 - 1 \approx 0{,}683$$
+  $$\Phi(-z) = 1 - \Phi(z)$$
+
+- [1] On remplace et on réduit :
+
+  $$P(-z \leq Z \leq z) = 2\,\Phi(z) - 1$$
+
+::::
+
+**Étape 3, la première probabilité en nombres.** On standardise 108 :
+
+$$\frac{108 - 100}{4} = 2$$
+
+La table donne $\Phi(2) \approx 0{,}977$.
+
+**Étape 4, l'intervalle en nombres.** Les bornes 96 et 104 sont à $-1$ et $1$ écart type. La table donne $\Phi(1) \approx 0{,}8413$ :
+
+$$2 \times 0{,}8413 - 1 \approx 0{,}683$$
 
 **Conclusion.** $P(X \leq 108) \approx 0{,}977$ et $P(96 \leq X \leq 104) \approx 0{,}683$.
 
@@ -470,23 +630,31 @@ Une machine produit des arbres $X \sim \mathcal{N}(20{,}00 \,; 0{,}02^2)$. Toute
 
 **On cherche.** $\sigma_{\bar{X}}$, la probabilité de fausse alerte, puis la probabilité d'alerte quand $\mu = 20{,}04$.
 
-**Raisonnement.** Démonstration directe, menée pour chacun des deux réglages : machine centrée, puis machine réglée à 20,04 mm.
+**Raisonnement.** Démonstration directe : on écrit la probabilité d'alerte pour un réglage $\mu$ quelconque, puis on remplace $\mu$ par les deux réglages.
 
-**Étape 1.** La moyenne de $n$ variables indépendantes de même loi normale suit $\mathcal{N}\left(\mu \,; \frac{\sigma^2}{n}\right)$ :
+**Étape 1, la dispersion de la moyenne.** La moyenne de $n$ pièces indépendantes de loi normale est normale, de même centre, d'écart type :
 
-$$\sigma_{\bar{X}} = \frac{0{,}02}{\sqrt{4}} = 0{,}01 \text{ mm}$$
+$$\sigma_{\bar{X}} = \frac{\sigma}{\sqrt{n}}$$
 
-**Étape 2.** Machine centrée :
+**Étape 2, la probabilité d'alerte.** On standardise la limite $L$ avec l'écart type de la moyenne :
 
-$$z = \frac{20{,}03 - 20{,}00}{0{,}01} = 3$$
+$$P(\bar{X} > L) = P\left(Z > \frac{L - \mu}{\sigma_{\bar{X}}}\right)$$
 
-donc $P(\bar{X} > 20{,}03) = 1 - \Phi(3) \approx 0{,}00135$.
+**Étape 3, la dispersion en nombres.**
 
-**Étape 3.** Machine réglée à 20,04 mm :
+$$\frac{0{,}02}{\sqrt{4}} = 0{,}01 \text{ mm}$$
 
-$$z = \frac{20{,}03 - 20{,}04}{0{,}01} = -1$$
+**Étape 4, la machine centrée en nombres.** La limite est à :
 
-donc $P(\bar{X} > 20{,}03) = 1 - \Phi(-1) = \Phi(1) \approx 0{,}841$.
+$$\frac{20{,}03 - 20{,}00}{0{,}01} = 3$$
+
+L'aire au-delà de 3 écarts types vaut environ 0,00135.
+
+**Étape 5, la machine à 20,04 mm en nombres.** La limite est à :
+
+$$\frac{20{,}03 - 20{,}04}{0{,}01} = -1$$
+
+Par symétrie, l'aire à droite de $-1$ est égale à l'aire à gauche de 1 : environ 0,841.
 
 **Conclusion.** $\sigma_{\bar{X}} = 0{,}01$ mm, la limite est à $3\sigma_{\bar{X}}$, la probabilité de fausse alerte vaut environ 0,00135, et un décalage à 20,04 mm est détecté avec une probabilité $\approx 0{,}841$.
 
@@ -532,27 +700,40 @@ print(f"avec une pièce isolée : {round(1 - NormalDist(20.04, 0.02).cdf(20.03),
 
 **On cherche.** L'écart type maximal $\sigma_{\max}$, puis la proportion conforme de la machine réelle.
 
-**Raisonnement.** Démonstration directe : on standardise, on utilise la symétrie de la cloche, puis on inverse la fonction de répartition de $Z$.
+**Raisonnement.** Démonstration directe : on standardise, on utilise la symétrie de la cloche, puis on cherche la borne qui donne la proportion voulue.
 
-**Étape 1, la standardisation.** Les limites deviennent :
+**Étape 1, la proportion conforme.** On note $h$ la demi-tolérance. Les limites $\mu - h$ et $\mu + h$ sont à $-\frac{h}{\sigma}$ et $\frac{h}{\sigma}$ écarts types. Par symétrie :
 
-$$z = \frac{49{,}97 - 50}{\sigma} = -\frac{0{,}03}{\sigma} \qquad z = \frac{50{,}03 - 50}{\sigma} = \frac{0{,}03}{\sigma}$$
+$$P(\mu - h \leq X \leq \mu + h) = 2\,P\left(Z \leq \frac{h}{\sigma}\right) - 1$$
 
-**Étape 2, le seuil $u$.** Par symétrie, $P(-u \leq Z \leq u) = 2\,P(Z \leq u) - 1$. On veut cette probabilité égale à 0,99 :
+**Étape 2, l'écart type maximal.** On note $c$ la proportion voulue et $u$ la borne qui la donne.
 
-$$2\,P(Z \leq u) - 1 = 0{,}99$$
+:::: calcul La borne u, puis l'écart type
+- [3] La borne $u$ vérifie :
 
-On ajoute 1 aux deux membres, puis on divise par 2 :
+  $$2\,P(Z \leq u) - 1 = c$$
 
-$$P(Z \leq u) = 0{,}995 \quad \text{d'où} \quad u \approx 2{,}576$$
+- [4] On ajoute 1 aux deux membres, puis on divise par 2 :
 
-**Étape 3, l'écart type maximal.** La proportion conforme croît avec $0{,}03 / \sigma$ ; il faut donc $0{,}03 / \sigma \geq 2{,}576$ :
+  $$P(Z \leq u) = \frac{1 + c}{2}$$
 
-$$\sigma \leq \frac{0{,}03}{2{,}576} \approx 0{,}0116 \text{ mm}$$
+- [1] La proportion augmente quand $\frac{h}{\sigma}$ augmente : il faut $\frac{h}{\sigma} \geq u$. On multiplie par $\sigma$ et on divise par $u$, positifs :
 
-**Étape 4, la machine réelle.** Avec $\sigma = 0{,}013$ mm, les limites sont à $0{,}03 / 0{,}013 \approx 2{,}31$ écarts types :
+  $$\sigma \leq \frac{h}{u}$$
 
-$$P(-2{,}31 \leq Z \leq 2{,}31) = 2\,P(Z \leq 2{,}31) - 1 \approx 0{,}979$$
+::::
+
+**Étape 3, l'écart type maximal en nombres.** La moitié de 1,99 vaut 0,995. La calculatrice donne la borne 2,576 :
+
+$$\frac{0{,}03}{2{,}576} \approx 0{,}0116 \text{ mm}$$
+
+**Étape 4, la machine réelle en nombres.** Ses limites sont à :
+
+$$\frac{0{,}03}{0{,}013} \approx 2{,}31 \text{ écarts types}$$
+
+La calculatrice donne une aire de 0,9895 à gauche de 2,31 :
+
+$$2 \times 0{,}9895 - 1 = 0{,}979$$
 
 **Conclusion.** Il faut $\sigma \leq 0{,}0116$ mm ; avec $\sigma = 0{,}013$ mm, la machine ne fait qu'environ 97,9 % de pièces conformes : l'objectif n'est pas atteint.
 
@@ -613,23 +794,29 @@ print(f"objectif atteint : {'oui' if conforming >= TARGET else 'non'}")
 
 **Raisonnement.** Démonstration directe : loi de la moyenne d'un échantillon, standardisation, puis résolution d'une inéquation.
 
-**Étape 1, la loi de $\bar{X}$.** La moyenne de $n$ pièces indépendantes d'un processus normal suit :
+**Étape 1, la précision au niveau voulu.** On note $u$ la borne du niveau choisi. La moyenne $\bar{X}$ est normale, d'écart type $\frac{\sigma}{\sqrt{n}}$. Au niveau voulu, elle est à moins de $d$ de $\mu$, avec :
 
-$$\bar{X} \sim \mathcal{N}\left(\mu \,;\, \frac{0{,}02^2}{n}\right) \qquad \sigma_{\bar{X}} = \frac{0{,}02}{\sqrt{n}}$$
+$$d = \frac{u\,\sigma}{\sqrt{n}}$$
 
-**Étape 2, la condition.** On standardise : $Z = (\bar{X} - \mu) / \sigma_{\bar{X}}$. L'événement $|\bar{X} - \mu| \leq 1{,}96\,\sigma_{\bar{X}}$ a pour probabilité 0,95. Il faut donc :
+**Étape 2, le nombre de pièces.** On veut que $d$ ne dépasse pas la précision $e$ :
 
-$$1{,}96 \times \frac{0{,}02}{\sqrt{n}} \leq 0{,}005$$
+$$\frac{u\,\sigma}{\sqrt{n}} \leq e$$
 
-**Étape 3, la résolution.** On multiplie les deux membres par $\sqrt{n} / 0{,}005$, qui est positif :
+On multiplie par $\sqrt{n}$ et on divise par $e$, positifs :
 
-$$\sqrt{n} \geq \frac{1{,}96 \times 0{,}02}{0{,}005} = 7{,}84$$
+$$\sqrt{n} \geq \frac{u\,\sigma}{e}$$
 
 On élève au carré, les deux membres étant positifs :
 
-$$n \geq 7{,}84^2 = 61{,}4656$$
+$$n \geq \left(\frac{u\,\sigma}{e}\right)^2$$
 
-**Étape 4, avec 4 arbres.** On remplace $n$ par 4 :
+**Étape 3, le nombre de pièces en nombres.**
+
+$$\left(\frac{1{,}96 \times 0{,}02}{0{,}005}\right)^2 = 7{,}84^2 = 61{,}4656$$
+
+Le plus petit entier qui convient est 62.
+
+**Étape 4, la précision avec 4 arbres.**
 
 $$1{,}96 \times \frac{0{,}02}{\sqrt{4}} = 0{,}0196 \text{ mm}$$
 
@@ -721,23 +908,39 @@ print(f"décalage pour 1 % de rebut : {delta:.3f} mm".replace(".", ","))
 
 **On cherche.** La proportion conforme pour $\mu = 20{,}00$ et $\mu = 20{,}04$, et le décalage $\delta$ qui donne 1 % de rebut.
 
-**Raisonnement.** Démonstration directe, menée pour chaque réglage : réglage centré, réglage à 20,04 mm, puis décalage cherché par le quantile de $\mathcal{N}(0 \,; 1)$.
+**Raisonnement.** Démonstration directe : on écrit la proportion conforme pour un réglage $\mu$ quelconque, puis on cherche le décalage qui donne le rebut voulu.
 
-**Étape 1.** Pour $\mu = 20{,}00$, les limites sont à $z = \pm 3$ :
+**Étape 1, la proportion conforme.** On note $a$ et $b$ les limites de tolérance, $z_a$ et $z_b$ leurs valeurs en écarts types :
 
-$$P(-3 \leq Z \leq 3) = 2\,\Phi(3) - 1 \approx 0{,}9973$$
+$$z_a = \frac{a - \mu}{\sigma} \qquad z_b = \frac{b - \mu}{\sigma}$$
 
-soit $5\,000 \times 0{,}0027 = 13{,}5$ rebuts par semaine en moyenne.
+La proportion conforme est l'aire entre les deux :
 
-**Étape 2.** Pour $\mu = 20{,}04$, les limites sont à $z = -5$ et $z = 1$ :
+$$P(a \leq X \leq b) = P(Z \leq z_b) - P(Z \leq z_a)$$
 
-$$P(-5 \leq Z \leq 1) = \Phi(1) - \Phi(-5) \approx 0{,}841$$
+**Étape 2, le décalage.** Le réglage est au milieu de la tolérance, plus un décalage $\delta > 0$ ; $h$ est la demi-tolérance. La queue basse devient négligeable. On note $u$ la borne telle que $P(Z > u)$ soit le rebut voulu. La limite haute doit être à $u$ écarts types :
 
-soit $5\,000 \times 0{,}15866 \approx 793$ rebuts par semaine.
+$$\frac{h - \delta}{\sigma} = u$$
 
-**Étape 3.** Pour un décalage $\delta > 0$, la queue basse est négligeable ; on cherche $\delta$ tel que la limite haute soit au quantile 0,99 de $\mathcal{N}(0 \,; 1)$, c'est-à-dire $\Phi^{-1}(0{,}99) \approx 2{,}326$ écarts types au-dessus du réglage :
+On multiplie par $\sigma$, puis on isole $\delta$ :
 
-$$\delta = 0{,}06 - 0{,}02 \times 2{,}326 \approx 0{,}013 \text{ mm}$$
+$$\delta = h - u\,\sigma$$
+
+**Étape 3, la machine centrée en nombres.** Les limites sont à $-3$ et $3$ écarts types : la proportion conforme est 0,9973 environ. Le rebut hebdomadaire moyen vaut :
+
+$$5\,000 \times 0{,}0027 = 13{,}5 \text{ arbres}$$
+
+**Étape 4, la machine à 20,04 mm en nombres.** Les limites sont à :
+
+$$\frac{19{,}94 - 20{,}04}{0{,}02} = -5 \qquad \frac{20{,}06 - 20{,}04}{0{,}02} = 1$$
+
+L'aire entre les deux vaut environ 0,841, et l'aire au-delà de 1 vaut 0,15866 :
+
+$$5\,000 \times 0{,}15866 \approx 793 \text{ arbres}$$
+
+**Étape 5, le décalage en nombres.** Pour 1 % de rebut, la borne vaut environ 2,326 :
+
+$$0{,}06 - 2{,}326 \times 0{,}02 \approx 0{,}013 \text{ mm}$$
 
 **Conclusion.** Centrée, la machine donne ≈ 99,73 % de conformes (≈ 13,5 rebuts par semaine en moyenne) ; décalée à 20,04 mm, ≈ 84,1 % (≈ 793 rebuts par semaine) ; un décalage d'environ 0,013 mm suffit pour atteindre 1 % de rebut.
 
@@ -796,37 +999,62 @@ Un alésage trop petit se reprend à l'alésoir pour 2 € ; un alésage trop gr
 
 **Raisonnement.** Démonstration directe : espérance d'un coût à trois valeurs, dérivation d'une composée, puis résolution d'une équation grâce au logarithme.
 
-**Étape 1, le coût moyen.** Le coût vaut 2 € avec la probabilité $P(X < 30)$, 20 € avec $P(X > 30{,}10)$, et 0 € sinon. On standardise les deux limites :
+**Étape 1, le coût moyen.** On note $r$ le prix d'une retouche, $R$ celui d'un rebut, $a$ et $b$ les limites, $z_1 = \frac{a - \mu}{\sigma}$ et $z_2 = \frac{b - \mu}{\sigma}$. Un alésage trop petit se retouche, un trop grand est perdu :
 
-$$C(\mu) = 2\,\Phi(z_1) + 20\,\big(1 - \Phi(z_2)\big)$$
+$$C(\mu) = r\,\Phi(z_1) + R\,\big(1 - \Phi(z_2)\big)$$
 
-Au réglage centré, $z_1 = -2{,}5$ et $z_2 = 2{,}5$. Par symétrie, $1 - \Phi(2{,}5) = \Phi(-2{,}5) \approx 0{,}00621$ :
+**Étape 2, la dérivée.** La dérivée de $\Phi$ est la densité $\varphi$ de $\mathcal{N}(0 \,; 1)$. Les fonctions $z_1$ et $z_2$ de $\mu$ sont affines, de coefficient $-\frac{1}{\sigma}$ :
 
-$$C(30{,}05) = 22 \times 0{,}00621 \approx 0{,}1366 \text{ €}$$
+$$C'(\mu) = \frac{R\,\varphi(z_2) - r\,\varphi(z_1)}{\sigma}$$
 
-**Étape 2, la dérivée.** $\Phi' = \varphi$, et $z_1$, $z_2$ sont des fonctions affines de $\mu$ de coefficient $-50$. La dérivée de $\Phi(z_1)$ est donc $-50\,\varphi(z_1)$ :
+**Étape 3, le réglage optimal.** On note $w = z_2 - z_1 = \frac{b - a}{\sigma}$ la largeur de la tolérance, en écarts types.
 
-$$C'(\mu) = -100\,\varphi(z_1) + 1\,000\,\varphi(z_2) = 50\,\big(20\,\varphi(z_2) - 2\,\varphi(z_1)\big)$$
+:::: calcul Le réglage qui annule la dérivée
+- [3] La dérivée s'annule quand $R\,\varphi(z_2) = r\,\varphi(z_1)$. On écrit le quotient des densités :
 
-**Étape 3, l'équation.** $C'(\mu) = 0$ équivaut à $20\,\varphi(z_2) = 2\,\varphi(z_1)$. On écrit le quotient des densités :
+  $$\frac{\varphi(z_1)}{\varphi(z_2)} = e^{\frac{z_2^2 - z_1^2}{2}} = \frac{R}{r}$$
 
-$$\frac{\varphi(z_1)}{\varphi(z_2)} = e^{(z_2^2 - z_1^2)/2} = 10$$
+- [4] On passe au logarithme, et on multiplie par 2 :
 
-On passe au logarithme, puis on factorise $z_2^2 - z_1^2 = (z_2 - z_1)(z_2 + z_1)$, avec $z_2 - z_1 = 5$ :
+  $$z_2^2 - z_1^2 = 2\ln\frac{R}{r}$$
 
-$$5\,(2 z_1 + 5) = 2 \ln 10$$
+- [4] On factorise la différence de carrés, avec $z_2 = z_1 + w$ :
 
-On isole $z_1$ :
+  $$w\,(2 z_1 + w) = 2\ln\frac{R}{r}$$
 
-$$z_1 = \frac{1}{2}\left(\frac{2 \ln 10}{5} - 5\right) \approx -2{,}0395$$
+- [4] On divise par $w$, puis on isole $z_1$ :
 
-Donc $\mu = 30 - 0{,}02\,z_1 \approx 30{,}0408$ mm. Pour $\mu$ plus petit, $C' < 0$ ; pour $\mu$ plus grand, $C' > 0$ : c'est un minimum.
+  $$z_1 = \frac{1}{w}\ln\frac{R}{r} - \frac{w}{2}$$
 
-**Étape 4, le coût optimal.** Avec $z_1 \approx -2{,}0395$ et $z_2 \approx 2{,}9605$ :
+- [1] On revient au réglage avec la définition de $z_1$ :
 
-$$C(30{,}0408) \approx 2 \times 0{,}0207 + 20 \times 0{,}00154 \approx 0{,}0721 \text{ €}$$
+  $$\mu = a - \sigma\,z_1$$
 
-L'économie vaut $(0{,}1366 - 0{,}0721) \times 10\,000 \approx 645$ € par semaine.
+::::
+
+Avant ce réglage, $C'$ est négative ; après, elle est positive : c'est un minimum.
+
+**Étape 4, le réglage centré en nombres.** Les limites sont à $-2{,}5$ et $2{,}5$ écarts types. Par symétrie, les deux queues ont la même aire, environ 0,00621 :
+
+$$2 \times 0{,}00621 + 20 \times 0{,}00621 = 22 \times 0{,}00621 \approx 0{,}1366 \text{ €}$$
+
+**Étape 5, la dérivée en nombres.** Avec $\sigma = 0{,}02$, diviser par $\sigma$ revient à multiplier par 50. Donc $C'(\mu) = 50\,\big(20\,\varphi(z_2) - 2\,\varphi(z_1)\big)$.
+
+**Étape 6, le réglage optimal en nombres.** La largeur vaut $0{,}10 / 0{,}02 = 5$ écarts types, et le rapport des prix vaut 10 :
+
+$$\frac{\ln 10}{5} - 2{,}5 \approx -2{,}0395$$
+
+Le réglage vaut donc :
+
+$$30 + 0{,}02 \times 2{,}0395 \approx 30{,}0408 \text{ mm}$$
+
+**Étape 7, le coût optimal en nombres.** Les limites sont à $-2{,}0395$ et $2{,}9605$ écarts types. Les queues valent 0,0207 et 0,00154 :
+
+$$2 \times 0{,}0207 + 20 \times 0{,}00154 \approx 0{,}0721 \text{ €}$$
+
+L'économie hebdomadaire vaut :
+
+$$(0{,}1366 - 0{,}0721) \times 10\,000 \approx 645 \text{ €}$$
 
 **Conclusion.** Le réglage optimal est $\mu \approx 30{,}041$ mm, sous le milieu de la tolérance ; le coût moyen passe de 0,1366 € à 0,0721 € par alésage, soit environ 645 € d'économie par semaine.
 
@@ -901,6 +1129,12 @@ print(f"économie ≈ {fr((cost(CENTRED) - cost(best)) * PER_WEEK, 0)} € par s
 | Approcher une binomiale | $\mu = np$, $\sigma = \sqrt{np(1-p)}$ | Les formules |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf) : preuves « Les repères sont les mêmes pour toutes les cloches », « Centrer et réduire », « La cloche qui approche la loi binomiale », « La moyenne de n pièces varie moins qu'une pièce ».
+
+## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Intervalle de fluctuation asymptotique](https://youtu.be/k_Q2FN07jQ0)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Prendre une décision avec un intervalle de fluctuation](https://youtu.be/QZ0YFthGI0Y)
