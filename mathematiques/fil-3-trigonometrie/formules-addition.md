@@ -165,6 +165,56 @@ Le signe **moins** dans le cosinus vient du vecteur $(-\sin b \,; \cos b)$ : en 
 
 - **Interprétation.** $0{,}259 < \cos 30° \approx 0{,}866$ : le point a reculé vers l'axe vertical. C'est le « moins » de la formule qui le fait reculer.
 
+::: demonstration Les formules d'addition par le produit scalaire
+
+**Données.** Deux réels $a$ et $b$ ; sur le cercle trigonométrique de centre $O$, le point $A$ à l'angle $a$ et le point $B$ à l'angle $-b$.
+
+**On cherche.** $\cos(a + b)$, puis $\sin(a + b)$.
+
+**Raisonnement.** Démonstration directe : on calcule de deux façons le produit scalaire de $\overrightarrow{OA}$ et $\overrightarrow{OB}$. C'est un autre chemin que la rotation, avec le même résultat.
+
+**Étape 1, le cosinus de la somme.**
+
+:::: calcul Deux écritures du même produit scalaire
+- [3] De $B$ à $A$, on tourne de $a - (-b) = a + b$. Les deux vecteurs ont pour longueur 1, donc :
+
+  $$\overrightarrow{OA} \cdot \overrightarrow{OB} = \cos(a + b)$$
+
+- [4] Les coordonnées de $A$ sont $\cos a$ et $\sin a$. Celles de $B$ sont $\cos(-b) = \cos b$ et $\sin(-b) = -\sin b$.
+- [3] Avec les coordonnées, le même produit scalaire vaut :
+
+  $$\overrightarrow{OA} \cdot \overrightarrow{OB} = \cos a\cos b + \sin a \times (-\sin b)$$
+
+- [1] Les deux écritures sont égales :
+
+  $$\cos(a + b) = \cos a\cos b - \sin a\sin b$$
+
+::::
+
+**Étape 2, le sinus de la somme.**
+
+:::: calcul Du cosinus au sinus
+- [3] Le sinus d'un angle est le cosinus de son complément à $\dfrac{\pi}{2}$ :
+
+  $$\sin(a + b) = \cos\left(\left(\frac{\pi}{2} - a\right) + (-b)\right)$$
+
+- [3] On applique la formule de l'étape 1 à $\dfrac{\pi}{2} - a$ et $-b$ :
+
+  $$\sin(a + b) = \cos\left(\frac{\pi}{2} - a\right)\cos(-b) - \sin\left(\frac{\pi}{2} - a\right)\sin(-b)$$
+
+- [4] On remplace : le cosinus du complément de $a$ est $\sin a$, son sinus est $\cos a$, et $\sin(-b) = -\sin b$.
+- [1] On obtient :
+
+  $$\sin(a + b) = \sin a\cos b + \cos a\sin b$$
+
+::::
+
+**Conclusion.** Les deux formules d'addition sont vraies pour tous les réels $a$ et $b$ ; un cosinus et un sinus n'ont pas d'unité.
+
+**Source.** [Préparation au CAPES, *Leçon 9, Trigonométrie : applications, démonstrations*, université Lyon 1, diapositive 10](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L9_DEMO_Trigo_Applications.pdf)
+
+:::
+
 ## Soustraction
 
 Tourner de $-b$, c'est tourner de $b$ dans l'autre sens. Comme $\cos(-b) = \cos b$ et $\sin(-b) = -\sin b$, il suffit de changer le signe des termes qui contiennent $\sin b$ :
@@ -172,6 +222,41 @@ Tourner de $-b$, c'est tourner de $b$ dans l'autre sens. Comme $\cos(-b) = \cos 
 $$\cos(a - b) = \cos a \cos b + \sin a \sin b$$
 
 $$\sin(a - b) = \sin a \cos b - \cos a \sin b$$
+
+::: demonstration Les formules de soustraction
+
+**Données.** Les formules d'addition, vraies pour tous les réels ; deux réels $a$ et $b$.
+
+**On cherche.** $\cos(a - b)$ et $\sin(a - b)$.
+
+**Raisonnement.** Démonstration directe : une différence est la somme avec l'opposé.
+
+**Étape unique, remplacer $b$ par $-b$.**
+
+:::: calcul La différence écrite comme une somme
+- [3] On écrit $a - b = a + (-b)$ et on applique la formule d'addition du cosinus :
+
+  $$\cos(a - b) = \cos a\cos(-b) - \sin a\sin(-b)$$
+
+- [4] Les symétries du cercle donnent $\cos(-b) = \cos b$ et $\sin(-b) = -\sin b$ :
+
+  $$\cos(a - b) = \cos a\cos b + \sin a\sin b$$
+
+- [3] On fait de même avec le sinus :
+
+  $$\sin(a - b) = \sin a\cos(-b) + \cos a\sin(-b)$$
+
+- [1] On remplace encore :
+
+  $$\sin(a - b) = \sin a\cos b - \cos a\sin b$$
+
+::::
+
+**Conclusion.** Passer de la somme à la différence change seulement le signe du terme qui contient $\sin b$. Les valeurs restent sans unité.
+
+**Source.** [Préparation au CAPES, *Leçon 9, Trigonométrie : applications, démonstrations*, université Lyon 1, diapositive 10](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L9_DEMO_Trigo_Applications.pdf)
+
+:::
 
 ## Duplication
 
@@ -195,6 +280,62 @@ $$\cos^2 a = \frac{1 + \cos 2a}{2}$$
 - **Méthode.** Un carré est positif : $0 \leq \cos^2 a \leq 1$ ; la courbe oscille deux fois par tour autour de $\dfrac{1}{2}$.
 - **Résultat.** La courbe orange se pose exactement sur la bleue : $\cos^2 a = \dfrac{1 + \cos 2a}{2}$, la même fonction écrite sans carré.
 - **Interprétation.** La valeur moyenne, $\dfrac{1}{2}$, se lit directement : c'est elle qui donne la puissance moyenne d'un signal.
+
+::: demonstration De l'addition à la duplication, puis à la linéarisation
+
+**Données.** Les formules d'addition et la relation $\cos^2 a + \sin^2 a = 1$ ; un réel $a$.
+
+**On cherche.** $\sin 2a$, les trois écritures de $\cos 2a$, puis $\cos^2 a$ sans carré.
+
+**Raisonnement.** Démonstration directe : on prend deux angles égaux dans les formules d'addition.
+
+**Étape 1, la duplication.**
+
+:::: calcul Deux angles égaux
+- [3] On écrit $2a = a + a$ dans la formule du sinus :
+
+  $$\sin 2a = \sin a\cos a + \cos a\sin a$$
+
+- [4] Les deux termes sont égaux :
+
+  $$\sin 2a = 2\sin a\cos a$$
+
+- [1] La formule du cosinus donne de même :
+
+  $$\cos 2a = \cos^2 a - \sin^2 a$$
+
+::::
+
+**Étape 2, les autres écritures du cosinus.**
+
+:::: calcul Remplacer un carré par l'autre
+- [3] On remplace $\sin^2 a$ par $1 - \cos^2 a$ :
+
+  $$\cos 2a = \cos^2 a - (1 - \cos^2 a)$$
+
+- [4] On enlève les parenthèses et on regroupe :
+
+  $$\cos 2a = 2\cos^2 a - 1$$
+
+- [3] On remplace plutôt $\cos^2 a$ par $1 - \sin^2 a$ :
+
+  $$\cos 2a = 1 - 2\sin^2 a$$
+
+- [4] On ajoute 1 aux deux membres de $\cos 2a = 2\cos^2 a - 1$ :
+
+  $$1 + \cos 2a = 2\cos^2 a$$
+
+- [1] On divise par 2 :
+
+  $$\cos^2 a = \frac{1 + \cos 2a}{2}$$
+
+::::
+
+**Conclusion.** Les formules de duplication et de linéarisation sont vraies pour tout réel $a$ ; elles relient des nombres sans unité.
+
+**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, proposition 1, formules d'addition](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf)
+
+:::
 
 ## Somme de deux sinusoïdes de même pulsation
 
@@ -232,6 +373,59 @@ Image à garder : chaque vibration est une **flèche** (longueur = amplitude, di
 | somme de sinusoïdes | deux vibrations → une seule | amplitude réelle d'une machine |
 
 En Terminale, ces formules sont au programme de l'option **mathématiques expertes** et de la voie **STI2D** ; elles ne font pas partie de la spécialité seule. Elles reviennent au BUT avec les fonctions trigonométriques (fiche F111) et les vibrations.
+
+::: demonstration Une seule sinusoïde pour en remplacer deux
+
+**Données.** $A$ et $B$, deux réels qui ne sont pas tous les deux nuls ; une pulsation $\omega$.
+
+**On cherche.** $R > 0$ et $\varphi$ tels que $A\cos(\omega t) + B\sin(\omega t) = R\cos(\omega t - \varphi)$ à chaque instant $t$.
+
+**Raisonnement.** Démonstration directe : on met $R$ en facteur, on place un point sur le cercle trigonométrique, puis on reconnaît une formule de soustraction.
+
+**Étape 1, un point sur le cercle.** On pose $R = \sqrt{A^2 + B^2}$, qui est strictement positif.
+
+:::: calcul Les coordonnées A/R et B/R
+- [3] On calcule la somme des carrés des deux quotients :
+
+  $$\left(\frac{A}{R}\right)^2 + \left(\frac{B}{R}\right)^2 = \frac{A^2 + B^2}{R^2}$$
+
+- [4] Par définition, $R^2 = A^2 + B^2$, donc cette somme vaut 1.
+- [1] Le point de coordonnées $\dfrac{A}{R}$ et $\dfrac{B}{R}$ est sur le cercle trigonométrique. Il a donc un angle $\varphi$ :
+
+  $$\cos\varphi = \frac{A}{R} \qquad \sin\varphi = \frac{B}{R}$$
+
+::::
+
+**Étape 2, reconnaître la formule de soustraction.**
+
+:::: calcul De deux termes à un seul
+- [3] On remplace $A$ par $R\cos\varphi$ et $B$ par $R\sin\varphi$ :
+
+  $$A\cos(\omega t) + B\sin(\omega t) = R\cos\varphi\cos(\omega t) + R\sin\varphi\sin(\omega t)$$
+
+- [4] On met $R$ en facteur :
+
+  $$R\left(\cos(\omega t)\cos\varphi + \sin(\omega t)\sin\varphi\right)$$
+
+- [1] La parenthèse est $\cos(\omega t - \varphi)$ :
+
+  $$A\cos(\omega t) + B\sin(\omega t) = R\cos(\omega t - \varphi)$$
+
+::::
+
+**Conclusion.** La somme est une sinusoïde de même pulsation, d'amplitude $R = \sqrt{A^2 + B^2}$. L'amplitude a l'unité de $A$ et de $B$, par exemple le micromètre ; $\varphi$ est un angle.
+
+**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, proposition 1 et théorème 2](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf)
+
+:::
+
+| Symbole | Signification | Exemple GMP |
+|---|---|---|
+| $a$, $b$ | deux angles, en radians ou en degrés | l'angle de départ d'un trou et l'angle dont on tourne la pièce |
+| $\omega$ | pulsation, en rad/s | $\omega = 2\pi N / 60$ pour une broche à $N$ tr/min |
+| $A$, $B$ | coefficients du cosinus et du sinus | deux vibrations, en µm |
+| $R$ | amplitude de la somme, positive | vibration mesurée par le capteur, en µm |
+| $\varphi$ | déphasage, un angle | retard de la vibration sur le repère de l'arbre |
 
 # Le lien dans le fil rouge
 
@@ -290,6 +484,10 @@ et $\cos 15° \approx 0{,}9659$ ✓. Contrôle de bon sens : 15° est un petit a
 
 > **Piège n°3** : croire que $\sin 2a = 2 \sin a$. Le sinus double seulement pour de tout petits angles : $\sin 60° \approx 0{,}87$, alors que $2 \sin 30° = 1$. La vraie formule est $\sin 2a = 2 \sin a \cos a$.
 
+> **Piège n°4** : additionner les amplitudes de deux vibrations. $3\cos(\omega t) + 4\sin(\omega t)$ a pour amplitude 5, pas 7. Les amplitudes s'ajoutent seulement quand les deux vibrations sont en phase. Réflexe : dessiner les deux flèches bout à bout et mesurer la résultante.
+
+> **Piège n°5** : réduire deux sinusoïdes de pulsations différentes en une seule. La formule $R\cos(\omega t - \varphi)$ demande la **même** pulsation $\omega$ dans les deux termes. Avec deux moteurs qui ne tournent pas à la même vitesse, les flèches ne tournent plus ensemble : on observe un battement.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -325,19 +523,36 @@ Calculer $\cos(a + b)$ et $\sin(a + b)$. Que vaut $a + b$ ?
 
 **Raisonnement.** Démonstration directe : les formules d'addition, puis la lecture du point sur le cercle trigonométrique.
 
-**Étape 1, le cosinus.** D'après la formule d'addition :
+**Étape 1, les formules.** Ici, les deux angles s'échangent leur cosinus et leur sinus : $\cos b = \sin a$ et $\sin b = \cos a$.
 
-$$\cos(a + b) = \cos a \cos b - \sin a \sin b$$
+:::: calcul Cosinus et sinus de la somme
+- [3] La formule d'addition du cosinus s'écrit :
 
-On remplace par les valeurs données :
+  $$\cos(a + b) = \cos a\cos b - \sin a\sin b$$
 
-$$\cos(a + b) = 0{,}48 - 0{,}48 = 0$$
+- [4] On remplace $\cos b$ par $\sin a$ et $\sin b$ par $\cos a$ ; les deux produits sont égaux :
 
-**Étape 2, le sinus.** De même :
+  $$\cos(a + b) = \cos a\sin a - \sin a\cos a$$
 
-$$\sin(a + b) = \sin a \cos b + \cos a \sin b = 0{,}64 + 0{,}36 = 1$$
+- [3] La formule du sinus s'écrit :
 
-**Étape 3, l'angle.** $a$ et $b$ sont aigus, donc $a + b$ est entre 0° et 180°. Sur cet intervalle, le seul angle de cosinus 0 et de sinus 1 est 90°.
+  $$\sin(a + b) = \sin a\cos b + \cos a\sin b$$
+
+- [1] Le même remplacement donne :
+
+  $$\sin(a + b) = \sin^2 a + \cos^2 a$$
+
+::::
+
+**Étape 2, les valeurs.** On remplace par les nombres de l'énoncé. Pour le cosinus :
+
+$$0{,}6 \times 0{,}8 - 0{,}8 \times 0{,}6 = 0{,}48 - 0{,}48 = 0$$
+
+Pour le sinus :
+
+$$0{,}8 \times 0{,}8 + 0{,}6 \times 0{,}6 = 0{,}64 + 0{,}36 = 1$$
+
+**Étape 3, l'angle.** $a$ et $b$ sont aigus, donc leur somme est entre 0° et 180°. Sur cet intervalle, le seul angle de cosinus 0 et de sinus 1 est 90°.
 
 **Conclusion.** $\cos(a + b) = 0$ et $\sin(a + b) = 1$, donc $a + b = 90°$.
 
@@ -402,25 +617,40 @@ On décompose : $75° = 45° + 30°$, une somme, donc on prend les formules d'ad
 
 **Étape 1, décomposer l'angle.** $75° = 45° + 30°$, somme de deux angles dont on connaît les valeurs exactes.
 
-**Étape 2, le sinus.** D'après la formule d'addition $\sin(a + b) = \sin a \cos b + \cos a \sin b$ ([sa démonstration](https://www.demonstrations-mathematiques.com/formules-des-operations-trigonometriques/)) :
+**Étape 2, le sinus.**
 
-$$\sin 75° = \sin 45° \cos 30° + \cos 45° \sin 30°$$
+:::: calcul Valeur exacte du sinus de 75°
+- [3] La formule d'addition $\sin(a + b) = \sin a\cos b + \cos a\sin b$ donne :
 
-On remplace par les valeurs remarquables $\sin 45° = \cos 45° = \dfrac{\sqrt{2}}{2}$, $\cos 30° = \dfrac{\sqrt{3}}{2}$ et $\sin 30° = \dfrac{1}{2}$ :
+  $$\sin 75° = \sin 45° \cos 30° + \cos 45° \sin 30°$$
 
-$$\sin 75° = \frac{\sqrt{2}}{2} \times \frac{\sqrt{3}}{2} + \frac{\sqrt{2}}{2} \times \frac{1}{2}$$
+- [3] On remplace par les valeurs remarquables :
 
-On multiplie les fractions : $\sqrt{2} \times \sqrt{3} = \sqrt{6}$ et $2 \times 2 = 4$ ; puis on met au même dénominateur.
+  $$\sin 75° = \frac{\sqrt{2}}{2} \times \frac{\sqrt{3}}{2} + \frac{\sqrt{2}}{2} \times \frac{1}{2}$$
 
-$$\sin 75° = \frac{\sqrt{6}}{4} + \frac{\sqrt{2}}{4} = \frac{\sqrt{6} + \sqrt{2}}{4}$$
+- [4] On multiplie les fractions : $\sqrt{2} \times \sqrt{3} = \sqrt{6}$ et $2 \times 2 = 4$.
+- [1] Les deux fractions ont le même dénominateur :
 
-**Étape 3, le cosinus.** D'après la formule $\cos(a + b) = \cos a \cos b - \sin a \sin b$ :
+  $$\sin 75° = \frac{\sqrt{6} + \sqrt{2}}{4}$$
 
-$$\cos 75° = \cos 45° \cos 30° - \sin 45° \sin 30°$$
+::::
 
-On remplace par les mêmes valeurs remarquables, puis on multiplie les fractions :
+**Étape 3, le cosinus.**
 
-$$\cos 75° = \frac{\sqrt{6}}{4} - \frac{\sqrt{2}}{4} = \frac{\sqrt{6} - \sqrt{2}}{4}$$
+:::: calcul Valeur exacte du cosinus de 75°
+- [3] La formule $\cos(a + b) = \cos a\cos b - \sin a\sin b$ donne :
+
+  $$\cos 75° = \cos 45° \cos 30° - \sin 45° \sin 30°$$
+
+- [4] Les produits sont les mêmes que pour le sinus, avec un signe moins entre les deux :
+
+  $$\cos 75° = \frac{\sqrt{6}}{4} - \frac{\sqrt{2}}{4}$$
+
+- [1] On regroupe :
+
+  $$\cos 75° = \frac{\sqrt{6} - \sqrt{2}}{4}$$
+
+::::
 
 **Conclusion.** Les valeurs exactes sont :
 
@@ -486,33 +716,38 @@ On remarque que $\sin 2a = 0{,}96$ n'est pas le double de $\sin a = 0{,}6$ : le 
 
 **Raisonnement.** Démonstration directe : la relation $\cos^2 a + \sin^2 a = 1$ donne le sinus, puis les formules de duplication donnent $\sin 2a$ et $\cos 2a$.
 
-**Étape 1, le sinus.** Pour tout réel $a$, $\cos^2 a + \sin^2 a = 1$, donc :
+**Étape 1, les formules.**
 
-$$\sin^2 a = 1 - \cos^2 a$$
+:::: calcul Tout exprimer avec cos a
+- [3] Pour tout réel $a$, $\cos^2 a + \sin^2 a = 1$, donc :
 
-On remplace $\cos^2 a$ par $0{,}8^2 = 0{,}64$ :
+  $$\sin^2 a = 1 - \cos^2 a$$
 
-$$\sin^2 a = 1 - 0{,}64 = 0{,}36$$
+- [4] L'angle $a$ est aigu, donc son sinus est positif :
 
-L'angle $a$ est aigu, donc $\sin a > 0$ et :
+  $$\sin a = \sqrt{1 - \cos^2 a}$$
 
-$$\sin a = \sqrt{0{,}36} = 0{,}6$$
+- [3] La formule de duplication du sinus :
 
-**Étape 2, le sinus double.** D'après la formule de duplication ([sa démonstration](https://www.demonstrations-mathematiques.com/formules-des-operations-trigonometriques/)) :
+  $$\sin 2a = 2\sin a\cos a$$
 
-$$\sin 2a = 2 \sin a \cos a$$
+- [1] La formule de duplication du cosinus :
 
-On remplace $\sin a$ et $\cos a$ par leurs valeurs :
+  $$\cos 2a = \cos^2 a - \sin^2 a$$
 
-$$\sin 2a = 2 \times 0{,}6 \times 0{,}8 = 0{,}96$$
+::::
 
-**Étape 3, le cosinus double.** D'après la formule de duplication :
+**Étape 2, le sinus en nombres.** On remplace le cosinus par 0,8 :
 
-$$\cos 2a = \cos^2 a - \sin^2 a$$
+$$\sqrt{1 - 0{,}64} = \sqrt{0{,}36} = 0{,}6$$
 
-On remplace $\cos^2 a$ et $\sin^2 a$ par leurs valeurs :
+**Étape 3, l'angle double en nombres.** Le sinus :
 
-$$\cos 2a = 0{,}64 - 0{,}36 = 0{,}28$$
+$$2 \times 0{,}6 \times 0{,}8 = 0{,}96$$
+
+Le cosinus :
+
+$$0{,}64 - 0{,}36 = 0{,}28$$
 
 **Conclusion.** $\sin a = 0{,}6$, $\sin 2a = 0{,}96$ et $\cos 2a = 0{,}28$.
 
@@ -557,39 +792,54 @@ $$h(\theta) = 10\,(1 - \cos\theta)$$
 
 ::: demonstration
 
-**Données.** $h(\theta) = 10(1 - \cos\theta)$, en mm ; $\theta$ entre 0° et 180° pour la question 3.
+**Données.** $h(\theta) = e\,(1 - \cos\theta)$, avec $e = 10$ mm ; $\theta$ entre 0° et 180° pour la question 3.
 
-**On cherche.** Une écriture de $h$ avec un carré de sinus, $h(60°)$, puis l'angle où $h = 15$ mm.
+**On cherche.** Une écriture de $h$ avec un carré de sinus, $h(60°)$, puis l'angle où la levée vaut 15 mm.
 
 **Raisonnement.** Démonstration directe : la formule de duplication $\cos 2x = 1 - 2\sin^2 x$, puis une équation en $\sin\frac{\theta}{2}$.
 
-**Étape 1, la duplication.** Pour tout réel $x$ :
+**Étape 1, la levée avec un carré.**
 
-$$\cos 2x = 1 - 2\sin^2 x$$
+:::: calcul De 1 − cos θ à un carré de sinus
+- [3] Pour tout réel $x$, la formule de duplication donne :
 
-On l'applique à $x = \frac{\theta}{2}$, pour lequel $2x = \theta$, puis on isole $1 - \cos\theta$ :
+  $$\cos 2x = 1 - 2\sin^2 x$$
 
-$$1 - \cos\theta = 2\sin^2\left(\frac{\theta}{2}\right)$$
+- [4] On l'applique à $x = \dfrac{\theta}{2}$, pour lequel $2x = \theta$, puis on isole $1 - \cos\theta$ :
 
-On multiplie par 10 :
+  $$1 - \cos\theta = 2\sin^2\left(\frac{\theta}{2}\right)$$
 
-$$h(\theta) = 20\sin^2\left(\frac{\theta}{2}\right)$$
+- [1] On multiplie par $e$ :
 
-**Étape 2, à 60°.** La moitié de 60° est 30°, et $\sin 30° = 0{,}5$ :
+  $$h(\theta) = 2e\sin^2\left(\frac{\theta}{2}\right)$$
 
-$$h(60°) = 20 \times 0{,}5^2 = 20 \times 0{,}25 = 5 \text{ mm}$$
+::::
 
-**Étape 3, la levée de 15 mm.** On résout l'équation $h(\theta) = 15$, puis on divise par 20 :
+**Étape 2, l'angle d'une levée donnée.**
 
-$$\sin^2\left(\frac{\theta}{2}\right) = 0{,}75$$
+:::: calcul Isoler le sinus du demi-angle
+- [3] On divise les deux membres par $2e$, qui n'est pas nul :
 
-L'angle $\theta / 2$ est entre 0° et 90°, donc son sinus est positif :
+  $$\sin^2\left(\frac{\theta}{2}\right) = \frac{h}{2e}$$
 
-$$\sin\left(\frac{\theta}{2}\right) = \sqrt{0{,}75} = \frac{\sqrt{3}}{2}$$
+- [4] L'angle $\dfrac{\theta}{2}$ est entre 0° et 90°, donc son sinus est positif.
+- [1] On prend la racine carrée :
 
-Sur cet intervalle, la seule solution est $\theta / 2 = 60°$, donc $\theta = 120°$.
+  $$\sin\left(\frac{\theta}{2}\right) = \sqrt{\frac{h}{2e}}$$
 
-**Conclusion.** $h(\theta) = 20\sin^2(\theta / 2)$ ; la levée vaut 5 mm à 60° et atteint 15 mm à $\theta = 120°$.
+::::
+
+**Étape 3, à 60°.** La moitié de 60° est 30°, de sinus 0,5 :
+
+$$20 \times 0{,}5^2 = 20 \times 0{,}25 = 5 \text{ mm}$$
+
+**Étape 4, la levée de 15 mm.** Le sinus du demi-angle vaut :
+
+$$\sqrt{\frac{15}{20}} = \sqrt{0{,}75} = \frac{\sqrt{3}}{2}$$
+
+Entre 0° et 90°, la seule solution est 60° pour le demi-angle, donc 120° pour $\theta$.
+
+**Conclusion.** $h(\theta) = 20\sin^2(\theta / 2)$, en mm ; la levée vaut 5 mm à 60° et atteint 15 mm à $\theta = 120°$.
 
 :::
 
@@ -645,27 +895,44 @@ Une rainure droite va de $A(40 ; 10)$ à $B(40 ; -10)$, en millimètres, dans le
 
 **Raisonnement.** Démonstration directe : coordonnées polaires, formules d'addition, puis application numérique.
 
-**Étape 1, l'abscisse de l'image.** La rotation conserve la distance à $O$ et ajoute $\beta$ à l'angle, donc $X' = \rho\cos(\alpha + \beta)$. D'après la formule d'addition :
+**Étape 1, les formules de la rotation.** Un point à la distance $\rho$ de $O$, à l'angle $\alpha$, a pour coordonnées $X = \rho\cos\alpha$ et $Y = \rho\sin\alpha$.
 
-$$X' = \rho\cos\alpha\cos\beta - \rho\sin\alpha\sin\beta$$
+:::: calcul Les coordonnées de l'image
+- [3] La rotation conserve la distance à $O$ et ajoute $\beta$ à l'angle :
 
-On reconnaît $X = \rho\cos\alpha$ et $Y = \rho\sin\alpha$ :
+  $$X' = \rho\cos(\alpha + \beta)$$
 
-$$X' = X\cos\beta - Y\sin\beta$$
+- [3] D'après la formule d'addition :
 
-**Étape 2, l'ordonnée de l'image.** De même, $Y' = \rho\sin(\alpha + \beta)$, et la formule d'addition du sinus donne :
+  $$X' = \rho\cos\alpha\cos\beta - \rho\sin\alpha\sin\beta$$
 
-$$Y' = \rho\sin\alpha\cos\beta + \rho\cos\alpha\sin\beta = X\sin\beta + Y\cos\beta$$
+- [4] On reconnaît $X = \rho\cos\alpha$ et $Y = \rho\sin\alpha$ :
 
-**Étape 3, le point $A'$.** Avec $\cos 30° = \sqrt{3} / 2 \approx 0{,}866$ et $\sin 30° = 0{,}5$ :
+  $$X' = X\cos\beta - Y\sin\beta$$
 
-$$X_{A'} = 40 \times 0{,}866 - 10 \times 0{,}5 \approx 29{,}64 \qquad Y_{A'} = 40 \times 0{,}5 + 10 \times 0{,}866 \approx 28{,}66$$
+- [1] La formule d'addition du sinus donne de même :
 
-**Étape 4, le point $B'$.** On remplace $Y = 10$ par $Y = -10$ :
+  $$Y' = X\sin\beta + Y\cos\beta$$
 
-$$X_{B'} \approx 34{,}64 + 5 = 39{,}64 \qquad Y_{B'} \approx 20 - 8{,}66 = 11{,}34$$
+::::
 
-**Étape 5, le contrôle.** Une rotation conserve les distances. $OA^2 = 40^2 + 10^2 = 1\,700$ et $29{,}64^2 + 28{,}66^2 \approx 1\,700$ : la distance $OA' \approx 41{,}23$ mm est bien conservée.
+**Étape 2, le point $A'$.** Le cosinus de 30° vaut environ 0,866 et son sinus 0,5. L'abscisse :
+
+$$40 \times 0{,}866 - 10 \times 0{,}5 \approx 29{,}64$$
+
+L'ordonnée :
+
+$$40 \times 0{,}5 + 10 \times 0{,}866 \approx 28{,}66$$
+
+**Étape 3, le point $B'$.** Seul le signe de l'ordonnée de départ change. L'abscisse :
+
+$$40 \times 0{,}866 + 10 \times 0{,}5 \approx 39{,}64$$
+
+L'ordonnée :
+
+$$40 \times 0{,}5 - 10 \times 0{,}866 \approx 11{,}34$$
+
+**Étape 4, le contrôle.** Une rotation conserve les distances. $40^2 + 10^2 = 1\,700$ et $29{,}64^2 + 28{,}66^2 \approx 1\,700$ : la distance de $O$ au point, environ 41,23 mm, est bien conservée.
 
 **Conclusion.** $A'(29{,}64 ; 28{,}66)$ et $B'(39{,}64 ; 11{,}34)$ ; le plus grand $X$ vaut 39,64 mm : l'axe reste sous le bord à 40 mm, à 0,36 mm.
 
@@ -750,33 +1017,38 @@ print(f"plus grand X : {fr(largest_x)} mm ; axe dans la pièce : {'oui' if large
 
 ::: demonstration
 
-**Données.** $x_1(t) = 3\cos(\omega t)$ et $x_2(t) = 4\sin(\omega t)$, en µm.
+**Données.** $x_1(t) = A\cos(\omega t)$ et $x_2(t) = B\sin(\omega t)$, avec $A = 3$ µm et $B = 4$ µm.
 
 **On cherche.** $R > 0$ et $\varphi$ tels que $x_1(t) + x_2(t) = R\cos(\omega t - \varphi)$ pour tout $t$.
 
 **Raisonnement.** Démonstration directe : on développe la forme cherchée, puis on identifie les coefficients de $\cos(\omega t)$ et de $\sin(\omega t)$.
 
-**Étape 1, développer la forme cherchée.** D'après la formule $\cos(a - b) = \cos a \cos b + \sin a \sin b$ :
+**Étape 1, les formules de l'amplitude et de la phase.**
 
-$$R\cos(\omega t - \varphi) = R\cos\varphi\,\cos(\omega t) + R\sin\varphi\,\sin(\omega t)$$
+:::: calcul Identifier les deux écritures
+- [3] D'après la formule $\cos(a - b) = \cos a\cos b + \sin a\sin b$ :
 
-**Étape 2, identifier les coefficients.** L'égalité doit être vraie pour tout $t$, donc :
+  $$R\cos(\omega t - \varphi) = R\cos\varphi\,\cos(\omega t) + R\sin\varphi\,\sin(\omega t)$$
 
-$$R\cos\varphi = 3 \qquad R\sin\varphi = 4$$
+- [3] L'égalité doit être vraie pour tout $t$, donc les coefficients sont égaux :
 
-**Étape 3, l'amplitude.** On élève au carré et on additionne, puis on utilise $\cos^2\varphi + \sin^2\varphi = 1$ :
+  $$R\cos\varphi = A \qquad R\sin\varphi = B$$
 
-$$R^2 = 3^2 + 4^2 = 25$$
+- [4] On élève au carré et on additionne. Comme $\cos^2\varphi + \sin^2\varphi = 1$ :
 
-$R$ est une amplitude, donc positive : on prend la racine carrée, $\sqrt{25} = 5$.
+  $$R^2 = A^2 + B^2$$
 
-$$R = 5$$
+- [1] $R$ est une amplitude, donc positive :
 
-**Étape 4, la phase.**
+  $$R = \sqrt{A^2 + B^2}$$
 
-$$\cos\varphi = \frac{3}{5} = 0{,}6 \qquad \sin\varphi = \frac{4}{5} = 0{,}8$$
+::::
 
-Le sinus est positif, donc $\varphi$ est entre 0° et 180° ; la calculatrice donne $\varphi \approx 53{,}1°$.
+**Étape 2, l'amplitude en nombres.** On remplace $A$ et $B$ :
+
+$$\sqrt{3^2 + 4^2} = \sqrt{25} = 5 \text{ µm}$$
+
+**Étape 3, la phase en nombres.** Le cosinus de $\varphi$ vaut $3 / 5 = 0{,}6$ et son sinus $4 / 5 = 0{,}8$. Le sinus est positif, donc $\varphi$ est entre 0° et 180° ; la calculatrice donne environ 53,1°.
 
 **Conclusion.** $x(t) \approx 5\cos(\omega t - 53{,}1°)$ : le capteur mesure une amplitude de 5 µm, et non 7 µm.
 
@@ -833,37 +1105,65 @@ Le courant est en retard sur la tension, avec $\cos\varphi = 0{,}8$. La puissanc
 
 ::: demonstration
 
-**Données.** $u(t) = 230\sqrt{2}\cos(\omega t)$ ; $i(t) = 10\sqrt{2}\cos(\omega t - \varphi)$ ; $\omega = 100\pi$ rad/s ; $T = 0{,}02$ s ; $\cos\varphi = 0{,}8$ ; seuil du règlement 0,93.
+**Données.** $u(t) = U\sqrt{2}\cos(\omega t)$ et $i(t) = I\sqrt{2}\cos(\omega t - \varphi)$, avec $U = 230$ V et $I = 10$ A ; $\omega = 100\pi$ rad/s ; $T = 0{,}02$ s ; $\cos\varphi = 0{,}8$ ; seuil du règlement 0,93.
 
 **On cherche.** L'expression de $p(t)$, sa valeur moyenne $P$, ses valeurs extrêmes, la part du temps où elle est négative, puis la conformité.
 
 **Raisonnement.** Démonstration directe : formules d'addition, valeur moyenne par une primitive, puis étude du signe d'un cosinus sur le cercle trigonométrique.
 
-**Étape 1, le produit de deux cosinus.** On écrit les deux formules d'addition, puis on les additionne membre à membre :
+**Étape 1, l'expression de $p$.**
 
-$$\cos(A + B) + \cos(A - B) = 2\cos A\cos B$$
+:::: calcul Du produit de deux cosinus à une somme
+- [3] On additionne membre à membre les formules de $\cos(a + b)$ et de $\cos(a - b)$ :
 
-**Étape 2, l'expression de $p$.** On multiplie les deux amplitudes : $230\sqrt{2} \times 10\sqrt{2} = 230 \times 10 \times 2 = 4\,600$. Donc $p(t) = 4\,600\cos(\omega t)\cos(\omega t - \varphi)$, et l'étape 1 avec $A = \omega t$ et $B = \omega t - \varphi$ donne :
+  $$\cos(a + b) + \cos(a - b) = 2\cos a\cos b$$
 
-$$p(t) = 2\,300\left[\cos(2\omega t - \varphi) + \cos\varphi\right]$$
+- [3] La puissance est le produit $u(t) \times i(t)$, et $\sqrt{2} \times \sqrt{2} = 2$ :
 
-**Étape 3, la valeur moyenne.** Une primitive de $\cos(2\omega t - \varphi)$ est $\sin(2\omega t - \varphi) / (2\omega)$. Or $2\omega T = 4\pi$, donc le sinus reprend la même valeur en $0$ et en $T$ :
+  $$p(t) = 2\,U I\cos(\omega t)\cos(\omega t - \varphi)$$
 
-$$\int_0^T \cos(2\omega t - \varphi)\,\mathrm{d}t = \frac{\sin(4\pi - \varphi) - \sin(-\varphi)}{2\omega} = 0$$
+- [4] On prend $a = \omega t$ et $b = \omega t - \varphi$ : la somme vaut $2\omega t - \varphi$ et la différence $\varphi$.
+- [1] La puissance instantanée :
 
-Il reste la moyenne de la constante $2\,300\cos\varphi$ :
+  $$p(t) = U I\left[\cos(2\omega t - \varphi) + \cos\varphi\right]$$
 
-$$P = 2\,300 \times 0{,}8 = 1\,840 \text{ W}$$
+::::
 
-**Étape 4, les valeurs extrêmes.** Pour tout réel $\theta$, $-1 \leq \cos\theta \leq 1$, et les deux bornes sont atteintes pendant une période. Donc $p$ varie entre $2\,300 \times (0{,}8 - 1) = -460$ W et $2\,300 \times (0{,}8 + 1) = 4\,140$ W.
+**Étape 2, la valeur moyenne.**
 
-**Étape 5, la part du temps où $p < 0$.** $p(t) < 0$ équivaut à $\cos\theta < -0{,}8$, avec $\theta = 2\omega t - \varphi$. Sur un tour, avec $\alpha = \arccos 0{,}8 \approx 0{,}6435$ rad, cela arrive pour $\theta$ entre $\pi - \alpha$ et $\pi + \alpha$, soit un arc de $2\alpha$. Comme $\theta$ tourne à vitesse constante, la part du temps est :
+:::: calcul La moyenne sur une période
+- [3] Une primitive de $\cos(2\omega t - \varphi)$ est $\sin(2\omega t - \varphi) / (2\omega)$ :
 
-$$\frac{2\alpha}{2\pi} \approx \frac{1{,}287}{6{,}283} \approx 0{,}205$$
+  $$\int_0^T \cos(2\omega t - \varphi)\,\mathrm{d}t = \frac{\sin(2\omega T - \varphi) - \sin(-\varphi)}{2\omega}$$
 
-**Étape 6, le règlement.** $\cos\varphi = 0{,}8$ et $0{,}8 < 0{,}93$.
+- [4] La période vérifie $\omega T = 2\pi$, donc $2\omega T = 4\pi$. Le sinus reprend la même valeur : l'intégrale est nulle.
+- [1] Il reste la moyenne de la constante $U I\cos\varphi$ :
 
-**Conclusion.** $p(t) = 2\,300[0{,}8 + \cos(2\omega t - \varphi)]$ ; le compteur facture 1 840 W ; la puissance varie de −460 W à 4 140 W et elle est négative environ 20,5 % du temps. Avec $\cos\varphi = 0{,}8 < 0{,}93$, le moteur ne respecte pas le règlement.
+  $$P = U I\cos\varphi$$
+
+::::
+
+**Étape 3, les extrêmes et le signe.** Un cosinus varie entre $-1$ et 1, et les deux bornes sont atteintes pendant une période. Donc :
+
+$$p_{\min} = U I(\cos\varphi - 1) \qquad p_{\max} = U I(\cos\varphi + 1)$$
+
+La puissance est négative quand $\cos\theta < -\cos\varphi$, avec $\theta = 2\omega t - \varphi$. Sur un tour, c'est vrai entre $\pi - \varphi$ et $\pi + \varphi$, un arc de $2\varphi$. Comme $\theta$ tourne à vitesse constante, la part du temps $\tau$ est :
+
+$$\tau = \frac{2\varphi}{2\pi} = \frac{\varphi}{\pi}$$
+
+**Étape 4, les puissances en nombres.** Le produit $230 \times 10$ vaut 2 300. La puissance moyenne :
+
+$$2\,300 \times 0{,}8 = 1\,840 \text{ W}$$
+
+La plus petite et la plus grande valeur sont $2\,300 \times (0{,}8 - 1) = -460$ W et $2\,300 \times (0{,}8 + 1) = 4\,140$ W.
+
+**Étape 5, la part du temps en nombres.** La touche Arccos, en radians, donne 0,6435 pour un cosinus de 0,8 :
+
+$$\frac{0{,}6435}{\pi} \approx 0{,}205$$
+
+**Étape 6, le règlement.** Le facteur de puissance, 0,8, est inférieur à 0,93.
+
+**Conclusion.** $p(t) = 2\,300[0{,}8 + \cos(2\omega t - \varphi)]$ ; le compteur facture 1 840 W ; la puissance varie de −460 W à 4 140 W et elle est négative environ 20,5 % du temps. Avec un facteur de puissance de 0,8, le moteur ne respecte pas le règlement.
 
 :::
 
@@ -939,6 +1239,13 @@ print(f"règlement respecté : {'oui' if POWER_FACTOR >= RULE else 'non'}")
 | Contrôler une formule | tester $a = b = 0$ ou $a = b = 45°$ | Pièges classiques |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Préparation au CAPES, *Leçon 9, Trigonométrie : applications, démonstrations*, université Lyon 1](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L9_DEMO_Trigo_Applications.pdf) : preuves « Les formules d'addition par le produit scalaire », « Les formules de soustraction ».
+- [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf) : preuves « De l'addition à la duplication, puis à la linéarisation », « Une seule sinusoïde pour en remplacer deux ».
+
+## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer des valeurs de cos et sin avec les formules d'addition](https://youtu.be/WcTWAazcXds)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer des valeurs de cos et sin avec les formules de duplication](https://youtu.be/RPtAUl3oLco)

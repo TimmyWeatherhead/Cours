@@ -181,6 +181,39 @@ L'indice $e$ désigne la roue d'entrée (menante), $s$ la roue de sortie (menée
 
 - **Interprétation.** La grande roue tourne trois fois moins vite : c'est un réducteur.
 
+::: demonstration Le rapport des vitesses et le nombre de dents
+
+**Données.** Une roue menante ($r_e$, $Z_e$, $\omega_e$) et une roue menée ($r_s$, $Z_s$, $\omega_s$), de même module $m$ ; leurs cercles primitifs roulent sans glisser.
+
+**On cherche.** Le rapport de réduction $i = \dfrac{N_e}{N_s}$ avec les nombres de dents.
+
+**Raisonnement.** Démonstration directe : au point de contact, les deux roues ont la même vitesse.
+
+**Étape unique, de la vitesse commune aux dents.**
+
+:::: calcul L'égalité des vitesses au contact
+- [3] Sans glissement, les deux cercles ont la même vitesse au point de contact :
+
+  $$r_e\,\omega_e = r_s\,\omega_s$$
+
+- [3] On divise par $r_e\,\omega_s$, qui n'est pas nul :
+
+  $$\frac{\omega_e}{\omega_s} = \frac{r_s}{r_e}$$
+
+- [4] Le rayon primitif est la moitié du diamètre $m\,Z$, donc $r_e = m\,Z_e / 2$ et $r_s = m\,Z_s / 2$. Le module et le 2 se simplifient.
+- [4] Les fréquences $N$ sont proportionnelles aux vitesses angulaires, avec le même coefficient, donc leur quotient est le même.
+- [1] On obtient :
+
+  $$i = \frac{N_e}{N_s} = \frac{Z_s}{Z_e}$$
+
+::::
+
+**Conclusion.** Le rapport de réduction est le quotient des nombres de dents, roue menée sur roue menante. C'est un nombre sans unité.
+
+**Source.** [*Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais), « The Gear Train », équations 14 à 16](https://stuff.mit.edu/afs/athena/course/2/2.151/www/Handouts/TwoPorts.pdf)
+
+:::
+
 ## Train d'engrenages, couple et puissance
 
 Dans un train, la sortie d'un étage est l'entrée du suivant. Les rapports se multiplient :
@@ -199,6 +232,56 @@ $$C_s = \eta \times i \times C_e$$
 - **Méthode.** La vitesse est divisée par 3 et le couple multiplié par 3 à chaque étage : $i = i_1 \times i_2 = 9$.
 - **Résultat.** Vitesses : $960$, puis $960/3 = 320$, puis $320/3 \approx 106{,}7$ tr/min.
 - **Interprétation.** Le produit vitesse × couple, la puissance $P = C\,\omega$, ne change pas (aux pertes près).
+
+::: demonstration Rapports multipliés, couple augmenté
+
+**Données.** Un train de deux étages, de rapports $i_1$ et $i_2$, avec un arbre intermédiaire à $N_1$ ; un étage de rapport $i$, de rendement $\eta$, de couples $C_e$ et $C_s$.
+
+**On cherche.** Le rapport global du train, puis le couple de sortie d'un étage.
+
+**Raisonnement.** Démonstration directe : on écrit le rapport global comme un produit de deux quotients, puis on compare les puissances d'entrée et de sortie.
+
+**Étape 1, le rapport global.**
+
+:::: calcul Passer par l'arbre intermédiaire
+- [3] Le rapport global compare l'entrée et la sortie :
+
+  $$i = \frac{N_e}{N_s}$$
+
+- [4] On multiplie en haut et en bas par $N_1$ :
+
+  $$i = \frac{N_e}{N_1} \times \frac{N_1}{N_s}$$
+
+- [1] On reconnaît les rapports des deux étages :
+
+  $$i = i_1 \times i_2$$
+
+::::
+
+Un étage de plus ajoute un quotient de plus au produit.
+
+**Étape 2, le couple de sortie.**
+
+:::: calcul Le bilan des puissances
+- [3] La puissance de sortie est la part $\eta$ de la puissance d'entrée, et $P = C\,\omega$ :
+
+  $$C_s\,\omega_s = \eta\,C_e\,\omega_e$$
+
+- [4] On divise par $\omega_s$, qui n'est pas nul :
+
+  $$C_s = \eta\,C_e\,\frac{\omega_e}{\omega_s}$$
+
+- [1] Le quotient des vitesses est le rapport $i$ :
+
+  $$C_s = \eta\,i\,C_e$$
+
+::::
+
+**Conclusion.** Les rapports d'un train se multiplient. Le couple de sortie, en newtons-mètres, est le couple d'entrée multiplié par le rapport et par le rendement.
+
+**Source.** [*Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais), « The Gear Train », équations 17 et 18, sans pertes](https://stuff.mit.edu/afs/athena/course/2/2.151/www/Handouts/TwoPorts.pdf)
+
+:::
 
 ## Vibration d'un élément tournant
 
@@ -225,6 +308,48 @@ $$f_{\text{eng}} = \frac{N \times Z}{60}$$
   La sinusoïde se répète toutes les 10 ms ; son point le plus haut est à la hauteur $A$.
 - **Interprétation.** Une vibration de 100 Hz « est » un défaut qui revient une fois par tour d'un arbre tournant à $100 \times 60 = 6000$ tr/min.
 
+::: demonstration De la rotation à la sinusoïde et aux fréquences
+
+**Données.** Un point qui tourne à la vitesse angulaire constante $\omega$ sur un cercle de centre $O$ et de rayon $A$ ; à l'instant 0, son angle est $\varphi$. L'arbre tourne à $N$ tours par minute et porte une roue de $Z$ dents.
+
+**On cherche.** La hauteur $x(t)$ du point, la fréquence de rotation et la fréquence d'engrènement.
+
+**Raisonnement.** Démonstration directe : on lit la hauteur sur le cercle, puis on compte les tours et les dents par seconde.
+
+**Étape 1, la hauteur du point.**
+
+:::: calcul L'ordonnée d'un point qui tourne
+- [3] À vitesse constante, l'angle à l'instant $t$ est l'angle de départ plus l'angle parcouru :
+
+  $$\theta(t) = \omega t + \varphi$$
+
+- [4] Sur le cercle de rayon 1, l'ordonnée du point à l'angle $\theta$ est $\sin\theta$. Sur le cercle de rayon $A$, elle est $A$ fois plus grande.
+- [1] La hauteur du point :
+
+  $$x(t) = A\sin(\omega t + \varphi)$$
+
+::::
+
+**Étape 2, les fréquences.**
+
+:::: calcul Compter par seconde
+- [3] L'arbre fait $N$ tours en 60 s, donc le nombre de tours par seconde est :
+
+  $$f_{\text{rot}} = \frac{N}{60}$$
+
+- [4] À chaque tour, les $Z$ dents passent une fois au point de contact : le nombre de dents par seconde est $Z$ fois plus grand.
+- [1] La fréquence d'engrènement :
+
+  $$f_{\text{eng}} = Z\,f_{\text{rot}} = \frac{N \times Z}{60}$$
+
+::::
+
+**Conclusion.** Un défaut qui revient à chaque tour donne une sinusoïde d'amplitude $A$. Les fréquences de rotation et d'engrènement sont en hertz.
+
+**Source.** [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7, troisième partie, argument : point du cercle à l'angle θ](https://exo7.emath.fr/cours/ch_complexes.pdf)
+
+:::
+
 ## Courbe de Bézier cubique
 
 Avec quatre points de contrôle $P_0$, $P_1$, $P_2$, $P_3$, le point de la courbe au paramètre $t$ (entre 0 et 1) est une **moyenne pondérée** des quatre points :
@@ -248,6 +373,40 @@ Les quatre poids sont positifs et leur somme vaut toujours 1, car c'est le déve
 - **Interprétation.** La construction par milieux et la formule donnent le même point $(25 \,; 22{,}5)$.
 
 ![1. La construction de B(0,5) pour l'arche P0(0;0), P1(10;30), P2(40;30), P3(50;0) : milieux des côtés, puis milieux des milieux, jusqu'au point (25 ; 22,5) de la courbe. 2. Les quatre poids (1−t)³, 3(1−t)²t, 3(1−t)t², t³ en fonction de t : en t = 0,5, ils valent 1/8, 3/8, 3/8, 1/8](img/transmissions-bezier.svg)
+
+::: demonstration Les extrémités et les tangentes de la courbe
+
+**Données.** $B(t) = (1-t)^3 P_0 + 3(1-t)^2 t\,P_1 + 3(1-t)\,t^2 P_2 + t^3 P_3$, pour $t$ entre 0 et 1.
+
+**On cherche.** Les points de départ et d'arrivée, puis la direction de la courbe en ces deux points.
+
+**Raisonnement.** Démonstration directe : on calcule $B$ et sa dérivée en 0 et en 1.
+
+**Étape 1, les extrémités.** En $t = 0$, les trois derniers poids sont nuls et le premier vaut 1, donc $B(0) = P_0$. En $t = 1$, seul le dernier poids n'est pas nul, donc $B(1) = P_3$.
+
+**Étape 2, les tangentes.**
+
+:::: calcul La dérivée en 0 et en 1
+- [3] On dérive les quatre poids :
+
+  $$-3(1-t)^2 \qquad 3(1-t)^2 - 6(1-t)t \qquad 6(1-t)t - 3t^2 \qquad 3t^2$$
+
+- [4] En $t = 0$, ils valent $-3$, 3, 0 et 0. En $t = 1$, ils valent 0, 0, $-3$ et 3.
+- [3] Le vecteur dérivé au départ est donc $-3P_0 + 3P_1$ :
+
+  $$B'(0) = 3\,\overrightarrow{P_0P_1}$$
+
+- [1] À l'arrivée, on obtient de même :
+
+  $$B'(1) = 3\,\overrightarrow{P_2P_3}$$
+
+::::
+
+**Conclusion.** La courbe part de $P_0$ vers $P_1$ et arrive en $P_3$ en venant de $P_2$. Les points de la courbe ont l'unité des points de contrôle, par exemple le millimètre.
+
+**Source.** [Daniel Perrin, *Les courbes de Bézier*, université Paris-Saclay, deuxième partie, théorème sur les extrémités et les tangentes](https://www.imo.universite-paris-saclay.fr/~perrin/CAPES/geometrie/BezierDP.pdf)
+
+:::
 
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
@@ -332,6 +491,10 @@ $$P_e = 5 \times 100{,}5 \approx 503 \text{ W} \qquad P_s = 45 \times 11{,}17 \a
 
 > **Piège n°3** : confondre hertz et radians par seconde. Une broche à 6000 tr/min tourne à $f = 100$ Hz, mais à $\omega = 2\pi \times 100 \approx 628$ rad/s. Dans $\sin(\omega t)$, il faut $\omega$ en rad/s ; sinon la sinusoïde tracée a une période $2\pi \approx 6{,}28$ fois trop longue.
 
+> **Piège n°4** : oublier le rendement de chaque étage. Deux étages à 0,97 donnent $0{,}97^2 \approx 0{,}94$, pas 0,97. Le couple de sortie annoncé serait trop grand d'environ 3 %. Les rendements se multiplient, comme les rapports.
+
+> **Piège n°5** : croire que la courbe de Bézier passe par tous ses points de contrôle. Elle passe par $P_0$ et $P_3$ seulement ; $P_1$ et $P_2$ l'attirent et donnent la direction des tangentes. Pour imposer un point de passage, on raccorde deux courbes en ce point.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -360,17 +523,29 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Raisonnement.** Démonstration directe : on applique $d = m\,Z$, puis la loi des engrenages.
 
-**Étape 1, les diamètres.** Le diamètre primitif vaut le module fois le nombre de dents :
+**Étape 1, les formules.** Le diamètre primitif vaut le module fois le nombre de dents :
 
-$$d_e = m\,Z_e = 2 \times 18 = 36 \text{ mm} \qquad d_s = m\,Z_s = 2 \times 54 = 108 \text{ mm}$$
+$$d_e = m\,Z_e \qquad d_s = m\,Z_s$$
 
-**Étape 2, l'entraxe.** Les deux cercles primitifs sont tangents au point de contact. La distance des centres est donc la somme des rayons :
+Les deux cercles primitifs sont tangents au point de contact. La distance des centres est donc la somme des rayons :
 
-$$a = \frac{d_e + d_s}{2} = \frac{36 + 108}{2} = 72 \text{ mm}$$
+$$a = \frac{d_e + d_s}{2}$$
 
-**Étape 3, le rapport et la vitesse.** Le rapport de réduction est le quotient des nombres de dents :
+Le rapport de réduction est le quotient des nombres de dents, et il divise la vitesse :
 
-$$i = \frac{Z_s}{Z_e} = \frac{54}{18} = 3 \qquad N_s = \frac{N_e}{i} = \frac{1\,500}{3} = 500 \text{ tr/min}$$
+$$i = \frac{Z_s}{Z_e} \qquad N_s = \frac{N_e}{i}$$
+
+**Étape 2, la géométrie en nombres.** Les diamètres valent $2 \times 18 = 36$ mm et $2 \times 54 = 108$ mm. L'entraxe :
+
+$$\frac{36 + 108}{2} = 72 \text{ mm}$$
+
+**Étape 3, le rapport et la vitesse en nombres.** Le rapport :
+
+$$\frac{54}{18} = 3$$
+
+La vitesse de la roue :
+
+$$\frac{1\,500}{3} = 500 \text{ tr/min}$$
 
 **Conclusion.** Les diamètres primitifs valent 36 mm et 108 mm, l'entraxe 72 mm ; la roue tourne à 500 tr/min, avec $i = 3$.
 
@@ -463,37 +638,41 @@ Un moteur tourne à 1450 tr/min avec un couple de 4 N·m. Il entraîne un réduc
 
 **Raisonnement.** Démonstration directe : le rapport des nombres de dents donne la vitesse de sortie, d'où le couple, la vitesse du tapis et les fréquences.
 
-**Étape 1, rapport et vitesse de sortie.** Les cercles primitifs roulent sans glisser, donc :
+**Étape 1, les formules du réducteur.** Les cercles primitifs roulent sans glisser, et la sortie tourne $i$ fois moins vite que l'entrée :
 
-$$i = \frac{Z_s}{Z_e} = \frac{68}{17} = 4$$
+$$i = \frac{Z_s}{Z_e} \qquad N_s = \frac{N_e}{i}$$
 
-La sortie tourne $i$ fois moins vite que l'entrée :
-
-$$N_s = \frac{N_e}{i} = \frac{1450}{4} = 362{,}5 \text{ tr/min}$$
-
-**Étape 2, couple de sortie.** La puissance de sortie vaut $\eta$ fois la puissance d'entrée : $C_s\,\omega_s = \eta\,C_e\,\omega_e$, et $\omega_e = i\,\omega_s$, donc :
+La puissance de sortie vaut $\eta$ fois la puissance d'entrée, $C_s\,\omega_s = \eta\,C_e\,\omega_e$, et $\omega_e = i\,\omega_s$, donc :
 
 $$C_s = \eta \, i \, C_e$$
 
-Application numérique :
-
-$$C_s = 0{,}95 \times 4 \times 4 = 15{,}2 \text{ N·m}$$
-
-**Étape 3, vitesse du tapis.** C'est la vitesse périphérique du tambour, $v = r\,\omega_s$ :
+**Étape 2, les formules du tapis et des fréquences.** La vitesse du tapis est la vitesse périphérique du tambour :
 
 $$v = \frac{\pi \, d \, N_s}{60}$$
 
-Application numérique, avec $d$ en mètres :
+Une fréquence de rotation en hertz est le nombre de tours par seconde, et la fréquence d'engrènement le nombre de dents en prise par seconde :
 
-$$v = \frac{\pi \times 0{,}200 \times 362{,}5}{60} \approx 3{,}80 \text{ m/s}$$
+$$f_e = \frac{N_e}{60} \qquad f_s = \frac{N_s}{60} \qquad f_{\text{eng}} = f_e \times Z_e$$
 
-**Étape 4, fréquences.** Une fréquence de rotation en hertz est le nombre de tours par seconde, et la fréquence d'engrènement le nombre de dents en prise par seconde :
+**Étape 3, le réducteur en nombres.** Le rapport vaut $68 / 17 = 4$. La vitesse de sortie :
 
-$$f_e = \frac{1450}{60} \approx 24{,}2 \text{ Hz} \qquad f_s = \frac{362{,}5}{60} \approx 6{,}04 \text{ Hz}$$
+$$\frac{1450}{4} = 362{,}5 \text{ tr/min}$$
 
-Il passe $Z_e = 17$ dents du pignon à chaque tour d'entrée :
+Le couple de sortie :
 
-$$f_{\text{eng}} = f_e \times Z_e = \frac{1450 \times 17}{60} \approx 410{,}8 \text{ Hz}$$
+$$0{,}95 \times 4 \times 4 = 15{,}2 \text{ N·m}$$
+
+**Étape 4, le tapis et les fréquences en nombres.** La vitesse du tapis, avec le diamètre en mètres :
+
+$$\frac{\pi \times 0{,}200 \times 362{,}5}{60} \approx 3{,}80 \text{ m/s}$$
+
+Les fréquences de rotation, en entrée puis en sortie :
+
+$$\frac{1450}{60} \approx 24{,}2 \text{ Hz} \qquad \frac{362{,}5}{60} \approx 6{,}04 \text{ Hz}$$
+
+La fréquence d'engrènement :
+
+$$\frac{1450 \times 17}{60} \approx 410{,}8 \text{ Hz}$$
 
 **Conclusion.** $i = 4$, $N_s = 362{,}5$ tr/min, $C_s = 15{,}2$ N·m, $v \approx 3{,}80$ m/s ; le spectre doit montrer des raies à ≈ 6,04 Hz, ≈ 24,2 Hz et ≈ 410,8 Hz.
 
@@ -563,29 +742,43 @@ Le profil d'une poignée est une courbe de Bézier cubique de points de contrôl
 
 **Raisonnement.** Démonstration directe : on applique la définition de la courbe de Bézier pour chaque valeur de $t$, puis sa dérivée aux extrémités.
 
-**Étape 1, la définition.** La courbe de Bézier cubique est définie, pour $t \in [0\,;\,1]$, par :
+**Étape 1, les formules.**
 
-$$B(t) = (1-t)^3 P_0 + 3(1-t)^2 t \, P_1 + 3(1-t) t^2 \, P_2 + t^3 P_3$$
+:::: calcul La courbe et ses tangentes
+- [3] La courbe de Bézier cubique est définie, pour $t \in [0\,;\,1]$, par :
 
-**Étape 2, $t = 0{,}5$.** Les poids valent $\frac{1}{8}$, $\frac{3}{8}$, $\frac{3}{8}$ et $\frac{1}{8}$ :
+  $$B(t) = (1-t)^3 P_0 + 3(1-t)^2 t \, P_1 + 3(1-t) t^2 \, P_2 + t^3 P_3$$
 
-$$x = \frac{0 + 3 \times 20 + 3 \times 20 + 50}{8} = \frac{170}{8} = 21{,}25$$
+- [4] La même formule s'applique aux abscisses, puis aux ordonnées.
+- [3] La dérivée donne la direction au départ :
+
+  $$B'(0) = 3\,\overrightarrow{P_0P_1}$$
+
+- [1] Et la direction à l'arrivée :
+
+  $$B'(1) = 3\,\overrightarrow{P_2P_3}$$
+
+::::
+
+**Étape 2, $t = 0{,}5$.** Les poids valent $\frac{1}{8}$, $\frac{3}{8}$, $\frac{3}{8}$ et $\frac{1}{8}$. L'abscisse :
+
+$$\frac{0 + 3 \times 20 + 3 \times 20 + 50}{8} = \frac{170}{8} = 21{,}25$$
 
 Même calcul avec les ordonnées :
 
-$$y = \frac{0 + 0 + 3 \times 30 + 30}{8} = \frac{120}{8} = 15$$
+$$\frac{0 + 0 + 3 \times 30 + 30}{8} = \frac{120}{8} = 15$$
 
-**Étape 3, $t = 0{,}25$.** Les poids valent $\frac{27}{64}$, $\frac{27}{64}$, $\frac{9}{64}$ et $\frac{1}{64}$ :
+**Étape 3, $t = 0{,}25$.** Les poids valent $\frac{27}{64}$, $\frac{27}{64}$, $\frac{9}{64}$ et $\frac{1}{64}$. L'abscisse :
 
-$$x = \frac{27 \times 20 + 9 \times 20 + 50}{64} = \frac{770}{64} \approx 12{,}03$$
+$$\frac{27 \times 20 + 9 \times 20 + 50}{64} = \frac{770}{64} \approx 12{,}03$$
 
 Même calcul avec les ordonnées :
 
-$$y = \frac{9 \times 30 + 30}{64} = \frac{300}{64} \approx 4{,}69$$
+$$\frac{9 \times 30 + 30}{64} = \frac{300}{64} \approx 4{,}69$$
 
-**Étape 4, les tangentes.** En dérivant, $B'(0) = 3\,\overrightarrow{P_0P_1}$ et $B'(1) = 3\,\overrightarrow{P_2P_3}$. Or $\overrightarrow{P_0P_1}(20\,;\,0)$ et $\overrightarrow{P_2P_3}(30\,;\,0)$ sont horizontaux.
+**Étape 4, les tangentes.** De $P_0$ à $P_1$, l'ordonnée ne change pas ; de $P_2$ à $P_3$ non plus. Les deux vecteurs sont horizontaux, de longueurs 20 mm et 30 mm.
 
-**Conclusion.** $B(0{,}5) = (21{,}25\,;\,15)$, $B(0{,}25) \approx (12{,}03\,;\,4{,}69)$, et la courbe part et arrive horizontalement.
+**Conclusion.** $B(0{,}5) = (21{,}25\,;\,15)$, $B(0{,}25) \approx (12{,}03\,;\,4{,}69)$, en mm, et la courbe part et arrive horizontalement.
 
 :::
 
@@ -721,21 +914,48 @@ $$\sin p + \sin q = 2 \sin\left(\frac{p + q}{2}\right) \cos\left(\frac{p - q}{2}
 
 **Raisonnement.** Démonstration directe : on transforme la somme en produit, puis on lit l'enveloppe.
 
-**Étape 1, les fréquences.** Une fréquence en hertz est un nombre de tours par seconde :
+**Étape 1, la somme écrite en produit.**
 
-$$f_1 = \frac{1\,480}{60} \approx 24{,}67 \text{ Hz} \qquad f_2 = \frac{1\,500}{60} = 25 \text{ Hz}$$
+:::: calcul De la somme au produit
+- [3] On pose $p = 2\pi f_1 t$ et $q = 2\pi f_2 t$. La formule de la somme de deux sinus donne :
 
-**Étape 2, le produit.** On pose $p = 2\pi f_1 t$ et $q = 2\pi f_2 t$. Alors $(p + q) / 2 = \pi (f_1 + f_2) t$ et $(p - q) / 2 = -\pi (f_2 - f_1) t$. Le cosinus est pair, donc :
+  $$\sin p + \sin q = 2\cos\left(\frac{p - q}{2}\right)\sin\left(\frac{p + q}{2}\right)$$
 
-$$x(t) = 2 \cos\big(\pi (f_2 - f_1) t\big) \times \sin\big(\pi (f_1 + f_2) t\big)$$
+- [4] La demi-somme vaut $\pi(f_1 + f_2)t$ et la demi-différence $-\pi(f_2 - f_1)t$. Le cosinus est pair : le signe moins disparaît.
+- [1] La vibration totale :
 
-**Étape 3, l'enveloppe.** Le sinus oscille vite, à $(f_1 + f_2) / 2 \approx 24{,}83$ Hz, entre $-1$ et 1. Le facteur $E(t) = 2 \cos\big(\pi (f_2 - f_1) t\big)$ varie lentement : il fixe l'amplitude, au plus 2 µm. Il s'annule quand $\pi (f_2 - f_1) t = \pi / 2 + k\pi$ :
+  $$x(t) = 2 \cos\big(\pi (f_2 - f_1) t\big) \times \sin\big(\pi (f_1 + f_2) t\big)$$
 
-$$t = \frac{1}{2(f_2 - f_1)} + \frac{k}{f_2 - f_1} = 1{,}5 + 3k \text{ s}$$
+::::
 
-**Étape 4, la durée entre deux silences.** Deux annulations successives sont séparées de $1 / (f_2 - f_1)$, avec $f_2 - f_1 = 20 / 60 \approx 0{,}333$ Hz :
+**Étape 2, les silences.** Le sinus oscille vite entre $-1$ et 1. Le cosinus varie lentement : il fixe l'amplitude, au plus 2 fois celle d'un moteur.
 
-$$\frac{1}{f_2 - f_1} = \frac{60}{20} = 3 \text{ s}$$
+:::: calcul La durée entre deux annulations
+- [3] Le cosinus s'annule, pour $k$ entier, quand :
+
+  $$\pi (f_2 - f_1) t = \frac{\pi}{2} + k\pi$$
+
+- [4] On divise par $\pi(f_2 - f_1)$, qui n'est pas nul :
+
+  $$t = \frac{1}{2(f_2 - f_1)} + \frac{k}{f_2 - f_1}$$
+
+- [1] Deux annulations qui se suivent sont séparées de :
+
+  $$\Delta t = \frac{1}{f_2 - f_1}$$
+
+::::
+
+**Étape 3, les fréquences en nombres.** Une fréquence en hertz est un nombre de tours par seconde :
+
+$$\frac{1\,480}{60} \approx 24{,}67 \text{ Hz} \qquad \frac{1\,500}{60} = 25 \text{ Hz}$$
+
+Le sinus rapide oscille à la moyenne des deux, environ 24,83 Hz.
+
+**Étape 4, les silences en nombres.** L'écart des fréquences vaut $20 / 60$ Hz, soit environ 0,333 Hz. La durée entre deux silences :
+
+$$\frac{60}{20} = 3 \text{ s}$$
+
+Le premier silence arrive à la moitié de cette durée, 1,5 s.
 
 **Conclusion.** $x(t) = 2 \cos\big(\pi (f_2 - f_1) t\big) \sin\big(\pi (f_1 + f_2) t\big)$ : la vibration atteint 2 µm et s'éteint toutes les 3 s. C'est un battement, pas un défaut.
 
@@ -825,23 +1045,39 @@ print(f"somme et produit égaux à t = {fr(t)} s : {'oui' if abs(total - product
 
 **Raisonnement.** Démonstration directe : on calcule les trois fréquences possibles, puis on compare le pic mesuré à chacune.
 
-**Étape 1, rotation de la broche.**
+**Étape 1, les formules.** La fréquence de rotation de la broche est le nombre de tours par seconde :
 
-$$f_{\text{rot}} = \frac{N}{60} = \frac{6000}{60} = 100 \text{ Hz}$$
+$$f_{\text{rot}} = \frac{N}{60}$$
 
-**Étape 2, engrènement.** Le pignon fait passer $Z_p$ dents par tour :
+Le pignon fait passer $Z_p$ dents par tour :
 
-$$f_{\text{eng}} = Z_p \, f_{\text{rot}} = 30 \times 100 = 3000 \text{ Hz}$$
+$$f_{\text{eng}} = Z_p \, f_{\text{rot}}$$
 
-Contrôle côté roue, qui tourne à $\frac{Z_p}{Z_r} f_{\text{rot}} = \frac{100}{3}$ Hz :
+Chaque dent de la fraise attaque la matière une fois par tour :
 
-$$f_{\text{eng}} = 90 \times \frac{100}{3} = 3000 \text{ Hz}$$
+$$f_{\text{dents}} = z \, f_{\text{rot}}$$
 
-**Étape 3, passage des dents de la fraise.** Chaque dent attaque la matière une fois par tour :
+La roue tourne $Z_r / Z_p$ fois moins vite que le pignon :
 
-$$f_{\text{dents}} = z \, f_{\text{rot}} = 5 \times 100 = 500 \text{ Hz}$$
+$$f_{\text{roue}} = \frac{Z_p}{Z_r} \, f_{\text{rot}}$$
 
-**Étape 4, comparaison.** Le pic mesuré vaut $500 \text{ Hz} = 5 \times f_{\text{rot}} = f_{\text{dents}}$, et $500 \neq 3000$.
+**Étape 2, la rotation en nombres.**
+
+$$\frac{6000}{60} = 100 \text{ Hz}$$
+
+**Étape 3, l'engrènement en nombres.** Du côté du pignon :
+
+$$30 \times 100 = 3000 \text{ Hz}$$
+
+Contrôle du côté de la roue, qui tourne à $100 / 3$ Hz :
+
+$$90 \times \frac{100}{3} = 3000 \text{ Hz}$$
+
+**Étape 4, le passage des dents de la fraise en nombres.**
+
+$$5 \times 100 = 500 \text{ Hz}$$
+
+**Étape 5, la comparaison.** Le pic mesuré, 500 Hz, est la fréquence de passage des dents de la fraise. Il est loin de 3 000 Hz, la fréquence d'engrènement.
 
 **Conclusion.** Le pic à 500 Hz est la fréquence de passage des dents de la fraise : il est normal pendant la coupe, et c'est son amplitude qu'il faut suivre dans le temps.
 
@@ -904,7 +1140,7 @@ Ici $f$ est la fréquence de la secousse et $f_0$ la fréquence propre du châss
 
 ::: demonstration
 
-**Données.** Moteur à $N_m = 1\,450$ tr/min ; poulies de Ø 100 mm et Ø 160 mm ; masse $m = 120$ kg ; raideur actuelle $k = 1{,}2 \times 10^6$ N/m ; facteur $T = 1 / |1 - r^2|$, avec $r = f / f_0$.
+**Données.** Moteur à $N_m = 1\,450$ tr/min ; poulies $D_m = 100$ mm et $D_v = 160$ mm ; masse $m = 120$ kg ; raideur actuelle $k = 1{,}2 \times 10^6$ N/m ; facteur $T = 1 / |1 - r^2|$, avec $r = f / f_0$.
 
 **On cherche.** Les fréquences d'excitation, la fréquence propre $f_0$, les facteurs $T$, la raideur maximale qui isole, puis le contrôle des plots proposés.
 
@@ -912,47 +1148,81 @@ Ici $f$ est la fréquence de la secousse et $f_0$ la fréquence propre du châss
 
 **Étape 1, les fréquences d'excitation.** La courroie ne glisse pas : les vitesses de rotation sont inversement proportionnelles aux diamètres.
 
-$$N_v = 1\,450 \times \frac{100}{160} = 906{,}25 \text{ tr/min}$$
+$$N_v = N_m \times \frac{D_m}{D_v}$$
 
 On divise par 60 pour passer en hertz :
 
-$$f_m = \frac{1\,450}{60} \approx 24{,}17 \text{ Hz} \qquad f_v = \frac{906{,}25}{60} \approx 15{,}10 \text{ Hz}$$
+$$f_m = \frac{N_m}{60} \qquad f_v = \frac{N_v}{60}$$
 
-**Étape 2, la fréquence propre.** On cherche $x = e^{rt}$ dans $m\,x'' + k\,x = 0$. On obtient $(m\,r^2 + k)\,e^{rt} = 0$, et l'exponentielle ne s'annule pas :
+**Étape 2, la fréquence propre.**
 
-$$m\,r^2 + k = 0$$
+:::: calcul L'équation caractéristique du châssis
+- [3] On cherche $x(t) = e^{st}$ dans $m\,x'' + k\,x = 0$ :
 
-On divise par $m$, qui n'est pas nul :
+  $$(m\,s^2 + k)\,e^{st} = 0$$
 
-$$r^2 = -\frac{k}{m}$$
+- [4] L'exponentielle ne s'annule pas et $m$ n'est pas nul, donc :
 
-Un nombre négatif a deux racines carrées complexes conjuguées :
+  $$s^2 = -\frac{k}{m}$$
 
-$$r = \pm i\,\omega_0 \quad \text{avec } \omega_0 = \sqrt{\frac{k}{m}}$$
+- [3] Un nombre négatif a deux racines carrées complexes conjuguées :
 
-Les solutions réelles sont $x(t) = A\cos(\omega_0 t) + B\sin(\omega_0 t)$ : le châssis oscille à la pulsation $\omega_0$. Application numérique :
+  $$s = \pm i\,\omega_0 \qquad \omega_0 = \sqrt{\frac{k}{m}}$$
 
-$$\omega_0 = \sqrt{\frac{1{,}2 \times 10^6}{120}} = \sqrt{10\,000} = 100 \text{ rad/s} \qquad f_0 = \frac{\omega_0}{2\pi} \approx 15{,}92 \text{ Hz}$$
+- [4] Les solutions réelles sont $x(t) = A\cos(\omega_0 t) + B\sin(\omega_0 t)$ : le châssis oscille à la pulsation $\omega_0$.
+- [1] La fréquence propre :
 
-**Étape 3, les facteurs d'amplification.** Pour le ventilateur, $r = 15{,}10 / 15{,}92 \approx 0{,}949$ :
+  $$f_0 = \frac{1}{2\pi}\sqrt{\frac{k}{m}}$$
 
-$$T_v = \frac{1}{|1 - 0{,}949^2|} \approx 10{,}06$$
+::::
 
-Pour le moteur, $r = 24{,}17 / 15{,}92 \approx 1{,}518$ et $T_m = 1 / |1 - 1{,}518^2| \approx 0{,}77$. Le ventilateur excite le châssis presque à sa fréquence propre : c'est une quasi-résonance.
+**Étape 3, la raideur maximale.**
 
-**Étape 4, la raideur maximale.** Il faut $r > \sqrt{2}$ pour chaque machine, soit $f_0 < f / \sqrt{2}$. La condition la plus sévère vient de la plus petite fréquence, $f_v$ :
+:::: calcul La condition d'isolation
+- [3] On isole une machine quand $T < 1$, donc quand $r^2 - 1 > 1$ :
 
-$$f_0 \leq \frac{15{,}10}{\sqrt{2}} \approx 10{,}68 \text{ Hz}$$
+  $$r > \sqrt{2}$$
 
-Or $f_0 = \sqrt{k / m} / (2\pi)$, donc $k = m\,(2\pi f_0)^2$, qui croît avec $f_0$ :
+- [4] Comme $r = f / f_0$, il faut $f_0 < f / \sqrt{2}$. La condition la plus sévère vient de la plus petite fréquence, $f_v$.
+- [3] On isole la raideur dans la formule de $f_0$ :
 
-$$k \leq 120 \times (2\pi \times 10{,}68)^2 \approx 540\,387 \text{ N/m}$$
+  $$k = m\,(2\pi f_0)^2$$
 
-**Étape 5, les plots proposés.** Quatre plots en parallèle additionnent leurs raideurs : $k = 4 \times 125\,000 = 500\,000$ N/m, sous la limite.
+- [1] Elle croît avec $f_0$, donc la limite est :
 
-$$\omega_0 = \sqrt{\frac{500\,000}{120}} \approx 64{,}55 \text{ rad/s} \qquad f_0 \approx 10{,}27 \text{ Hz}$$
+  $$k_{\max} = m\left(\frac{2\pi f_v}{\sqrt{2}}\right)^2$$
 
-Pour le ventilateur, $r \approx 1{,}470$ et $T_v \approx 0{,}86$ ; pour le moteur, $r \approx 2{,}352$ et $T_m \approx 0{,}22$. Les deux facteurs sont inférieurs à 1.
+::::
+
+**Étape 4, les fréquences en nombres.** Le ventilateur tourne à :
+
+$$1\,450 \times \frac{100}{160} = 906{,}25 \text{ tr/min}$$
+
+En hertz, le moteur puis le ventilateur :
+
+$$\frac{1\,450}{60} \approx 24{,}17 \text{ Hz} \qquad \frac{906{,}25}{60} \approx 15{,}10 \text{ Hz}$$
+
+La pulsation propre du châssis :
+
+$$\sqrt{\frac{1{,}2 \times 10^6}{120}} = \sqrt{10\,000} = 100 \text{ rad/s}$$
+
+On divise par $2\pi$ : la fréquence propre vaut environ 15,92 Hz.
+
+**Étape 5, les facteurs d'amplification en nombres.** Pour le ventilateur, le quotient des fréquences vaut $15{,}10 / 15{,}92 \approx 0{,}949$ :
+
+$$\frac{1}{|1 - 0{,}949^2|} \approx 10{,}06$$
+
+Pour le moteur, le quotient vaut environ 1,518 et le facteur 0,77. Le ventilateur excite le châssis presque à sa fréquence propre : c'est une quasi-résonance.
+
+**Étape 6, la raideur en nombres.** La fréquence propre doit rester sous $15{,}10 / \sqrt{2} \approx 10{,}68$ Hz :
+
+$$120 \times (2\pi \times 10{,}68)^2 \approx 540\,387 \text{ N/m}$$
+
+Quatre plots en parallèle additionnent leurs raideurs : $4 \times 125\,000 = 500\,000$ N/m, sous la limite. La nouvelle pulsation propre :
+
+$$\sqrt{\frac{500\,000}{120}} \approx 64{,}55 \text{ rad/s}$$
+
+La fréquence propre vaut environ 10,27 Hz. Les quotients valent 1,470 pour le ventilateur et 2,352 pour le moteur, et les facteurs 0,86 et 0,22. Les deux facteurs sont inférieurs à 1.
 
 **Conclusion.** Les plots actuels placent la fréquence propre à 15,92 Hz, tout près des 15,10 Hz du ventilateur : la secousse est amplifiée environ 10 fois. Une raideur totale d'au plus 540 kN/m isole les deux machines ; les plots de 500 kN/m au total conviennent.
 
@@ -1034,6 +1304,14 @@ print(f"raideur maximale ≈ {fr(k_max, 0)} N/m")
 | Calculer un point d'une courbe de Bézier | poids $(1-t)^3$, $3(1-t)^2t$, $3(1-t)t^2$, $t^3$ | Exercice 3 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [*Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais)](https://stuff.mit.edu/afs/athena/course/2/2.151/www/Handouts/TwoPorts.pdf) : preuves « Le rapport des vitesses et le nombre de dents », « Rapports multipliés, couple augmenté ».
+- [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7](https://exo7.emath.fr/cours/ch_complexes.pdf) : preuve « De la rotation à la sinusoïde et aux fréquences ».
+- [Daniel Perrin, *Les courbes de Bézier*, université Paris-Saclay](https://www.imo.universite-paris-saclay.fr/~perrin/CAPES/geometrie/BezierDP.pdf) : preuve « Les extrémités et les tangentes de la courbe ».
+
+## Vidéos et liens
 
 - [YouTube — engrenages et rapport de réduction, cours et exemples](https://www.youtube.com/results?search_query=engrenage+rapport+de+r%C3%A9duction+train+d%27engrenages)
 - [YouTube — analyse vibratoire, spectre et défauts des machines tournantes](https://www.youtube.com/results?search_query=analyse+vibratoire+spectre+machines+tournantes)

@@ -98,6 +98,39 @@ $$AB = AC \times \cos \widehat{BAC}$$
 
 Pour une force de valeur $F$ inclinée d'un angle $\theta$ sur la direction voulue, la part utile vaut donc $F \times \cos\theta$.
 
+::: demonstration Le cosinus ne dépend que de l'angle
+
+**Données.** $ABC$ et $AB'C'$, deux triangles rectangles en $B$ et en $B'$, qui ont le même angle aigu $\widehat{A}$ ; $B'$ est sur $[AB)$ et $C'$ sur $[AC)$.
+
+**On cherche.** À montrer que le quotient du côté adjacent par l'hypoténuse est le même dans les deux triangles.
+
+**Raisonnement.** Démonstration directe : les côtés opposés à $\widehat{A}$ sont parallèles, donc le théorème de Thalès s'applique.
+
+**Étape 1, deux droites parallèles.** $(BC)$ et $(B'C')$ sont toutes les deux perpendiculaires à $(AB)$. Deux droites perpendiculaires à une même droite sont parallèles.
+
+**Étape 2, l'égalité des quotients.**
+
+:::: calcul Le même quotient dans les deux triangles
+- [3] Le théorème de Thalès, avec $(BC)$ parallèle à $(B'C')$, donne :
+
+  $$\frac{AB'}{AB} = \frac{AC'}{AC}$$
+
+- [4] On multiplie les deux membres par $AB$, qui n'est pas nul :
+
+  $$AB' = \frac{AC' \times AB}{AC}$$
+
+- [1] On divise les deux membres par $AC'$, qui n'est pas nul :
+
+  $$\frac{AB'}{AC'} = \frac{AB}{AC}$$
+
+::::
+
+**Conclusion.** Le quotient ne change pas quand on agrandit le triangle : il ne dépend que de l'angle. On peut donc lui donner un nom, $\cos \widehat{A}$ ; c'est un nombre sans unité.
+
+**Source.** [Daniel Perrin, *Autour du théorème de Thalès*, université Paris-Saclay, première partie, théorème-définition du cosinus](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/Conferences/ThalesDP.pdf)
+
+:::
+
 ## Le sinus : la part perpendiculaire
 
 $$\sin \widehat{BAC} = \frac{\text{côté opposé à } \widehat{BAC}}{\text{hypoténuse}} = \frac{BC}{AC}$$
@@ -113,6 +146,37 @@ De même, $BC = AC \times \sin \widehat{BAC}$, et la part perpendiculaire d'une 
 
 ![1. Un triangle rectangle d'hypoténuse 1 et d'angle 30° : le côté adjacent mesure cos 30° ≈ 0,87, le côté opposé sin 30° = 0,5. 2. Le même triangle pour 10°, 30°, 50° et 70° : plus l'angle augmente, plus le côté adjacent (cosinus) raccourcit et plus le côté opposé (sinus) s'allonge](img/trigo-triangle-unite.svg)
 
+::: demonstration Le sinus ne dépend que de l'angle
+
+**Données.** Les deux triangles précédents : $ABC$ rectangle en $B$, $AB'C'$ rectangle en $B'$, avec le même angle aigu $\widehat{A}$ et $(BC)$ parallèle à $(B'C')$.
+
+**On cherche.** À montrer que le quotient du côté opposé par l'hypoténuse est le même dans les deux triangles.
+
+**Raisonnement.** Démonstration directe : on utilise le troisième quotient du théorème de Thalès, celui des côtés parallèles.
+
+**Étape unique, l'égalité des quotients.**
+
+:::: calcul Le côté opposé et l'hypoténuse
+- [3] Le théorème de Thalès donne aussi :
+
+  $$\frac{B'C'}{BC} = \frac{AC'}{AC}$$
+
+- [4] On multiplie les deux membres par $BC$, qui n'est pas nul :
+
+  $$B'C' = \frac{AC' \times BC}{AC}$$
+
+- [1] On divise les deux membres par $AC'$, qui n'est pas nul :
+
+  $$\frac{B'C'}{AC'} = \frac{BC}{AC}$$
+
+::::
+
+**Conclusion.** Le quotient du côté opposé par l'hypoténuse ne dépend que de l'angle : c'est $\sin \widehat{A}$, un nombre sans unité.
+
+**Source.** [Daniel Perrin, *Autour du théorème de Thalès*, université Paris-Saclay, première partie, rapport d'homothétie](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/Conferences/ThalesDP.pdf)
+
+:::
+
 ## La tangente : la pente
 
 $$\tan \widehat{BAC} = \frac{\text{côté opposé à } \widehat{BAC}}{\text{côté adjacent à } \widehat{BAC}} = \frac{BC}{AB}$$
@@ -127,6 +191,37 @@ La tangente compare les deux côtés de l'angle droit : c'est une **pente**, la 
 - **Interprétation.** Plus l'angle se rapproche de 90°, plus la rampe est raide et plus la tangente est grande (dessin).
 
 ![Une rampe : on avance de 1 et on monte de tan A. Pour 20°, la montée vaut 0,36 ; pour 45°, elle vaut 1 ; pour 60°, elle vaut 1,73](img/trigo-triangle-tangente.svg)
+
+::: demonstration La tangente est le quotient du sinus par le cosinus
+
+**Données.** Un triangle $ABC$ rectangle en $B$, d'hypoténuse $AC$.
+
+**On cherche.** Un lien entre $\tan \widehat{A}$, $\sin \widehat{A}$ et $\cos \widehat{A}$.
+
+**Raisonnement.** Démonstration directe : on écrit les deux côtés de l'angle droit avec l'hypoténuse, puis on simplifie.
+
+**Étape unique, le quotient.**
+
+:::: calcul De la définition au quotient
+- [3] On part de la définition de la tangente :
+
+  $$\tan \widehat{A} = \frac{BC}{AB}$$
+
+- [4] On remplace $BC$ par $AC \times \sin \widehat{A}$ et $AB$ par $AC \times \cos \widehat{A}$ :
+
+  $$\tan \widehat{A} = \frac{AC \times \sin \widehat{A}}{AC \times \cos \widehat{A}}$$
+
+- [1] On simplifie par $AC$, qui n'est pas nul :
+
+  $$\tan \widehat{A} = \frac{\sin \widehat{A}}{\cos \widehat{A}}$$
+
+::::
+
+**Conclusion.** La tangente est le quotient du sinus par le cosinus. Comme eux, elle ne dépend que de l'angle et n'a pas d'unité.
+
+**Source.** [Préparation au CAPES, *Leçon 9, Trigonométrie : applications, démonstrations*, université Lyon 1, diapositive 5](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L9_DEMO_Trigo_Applications.pdf)
+
+:::
 
 ## Retrouver un angle à la calculatrice
 
@@ -148,6 +243,36 @@ Quelques valeurs approchées à reconnaître :
 | $\sin \widehat{A}$ | part **perpendiculaire** | force reprise par le guidage |
 | $\tan \widehat{A}$ | pente : montée pour une avancée de 1 | chanfrein, fraisure, rampe |
 
+::: demonstration Une tangente donnée correspond à un seul angle aigu
+
+**Données.** Un nombre positif $q$.
+
+**On cherche.** À montrer qu'il existe un angle aigu de tangente $q$, et un seul.
+
+**Raisonnement.** Démonstration directe : on construit une rampe d'avancée 1, puis on compare deux rampes.
+
+**Étape 1, un angle existe.**
+
+:::: calcul La rampe de montée q
+- [3] On trace un triangle $ABC$ rectangle en $B$, avec $AB = 1$ et $BC = q$.
+- [4] La tangente est le quotient du côté opposé par le côté adjacent :
+
+  $$\tan \widehat{A} = \frac{BC}{AB} = \frac{q}{1}$$
+
+- [1] L'angle $\widehat{A}$ convient :
+
+  $$\tan \widehat{A} = q$$
+
+::::
+
+**Étape 2, il n'y en a qu'un.** Gardons $A$, $B$ et l'avancée $AB = 1$. Si l'angle augmente, la rampe passe au-dessus de la précédente et coupe la verticale de $B$ plus haut. La montée, donc la tangente, est plus grande. Deux angles aigus différents ont donc deux tangentes différentes.
+
+**Conclusion.** À chaque nombre positif $q$ correspond un seul angle aigu : c'est lui que donne la touche Arctan, en degrés.
+
+**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, § 1.0.6, proposition 3](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf)
+
+:::
+
 ## Approfondissement : cos² + sin² = 1 et les valeurs exactes
 
 Dans le triangle d'hypoténuse 1, les côtés de l'angle droit mesurent $\cos \widehat{A}$ et $\sin \widehat{A}$. Le théorème de Pythagore ([sa démonstration](https://www.demonstrations-mathematiques.com/theoreme-de-pythagore/)) donne donc une égalité vraie pour tout angle aigu :
@@ -159,6 +284,41 @@ Par exemple, avec $\cos 30° \approx 0{,}866$ et $\sin 30° = 0{,}5$ :
 $$0{,}866^2 + 0{,}5^2 \approx 0{,}75 + 0{,}25 = 1$$
 
 Les valeurs exactes $\cos 30° = \dfrac{\sqrt{3}}{2}$ et $\cos 45° = \dfrac{\sqrt{2}}{2}$ s'obtiennent avec le triangle équilatéral et le carré ; elles seront utilisées en Première, avec le cercle trigonométrique.
+
+::: demonstration La somme des carrés du cosinus et du sinus
+
+**Données.** Un triangle $ABC$ rectangle en $B$.
+
+**On cherche.** La valeur de $\cos^2 \widehat{A} + \sin^2 \widehat{A}$.
+
+**Raisonnement.** Démonstration directe : on divise l'égalité de Pythagore par le carré de l'hypoténuse.
+
+**Étape unique, de Pythagore à la relation.**
+
+:::: calcul Diviser par le carré de l'hypoténuse
+- [3] Le triangle est rectangle en $B$, donc d'après le théorème de Pythagore :
+
+  $$AB^2 + BC^2 = AC^2$$
+
+- [3] On divise chaque terme par $AC^2$, qui n'est pas nul :
+
+  $$\frac{AB^2}{AC^2} + \frac{BC^2}{AC^2} = 1$$
+
+- [4] Un quotient de carrés est le carré du quotient :
+
+  $$\left(\frac{AB}{AC}\right)^2 + \left(\frac{BC}{AC}\right)^2 = 1$$
+
+- [1] On reconnaît le cosinus et le sinus de $\widehat{A}$ :
+
+  $$\cos^2 \widehat{A} + \sin^2 \widehat{A} = 1$$
+
+::::
+
+**Conclusion.** Pour tout angle aigu, la somme des carrés du cosinus et du sinus vaut 1, un nombre sans unité.
+
+**Source.** [Préparation au CAPES, *Leçon 9, Trigonométrie : applications, démonstrations*, université Lyon 1, diapositive 5](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L9_DEMO_Trigo_Applications.pdf)
+
+:::
 
 # Le lien dans le fil rouge
 
@@ -217,6 +377,10 @@ On retrouve bien la valeur de la force.
 
 > **Piège n°3** : calculer avec une calculatrice réglée en radians. En mode radians, $\cos 30$ donne $0{,}154$ au lieu de $0{,}866$. Contrôle rapide : en degrés, $\cos 60$ doit donner exactement $0{,}5$.
 
+> **Piège n°4** : utiliser le cosinus, le sinus ou la tangente dans un triangle qui n'est pas rectangle. Ces quotients n'ont de sens qu'avec un angle droit. Sans angle droit, tracez d'abord une hauteur : elle coupe le triangle en deux triangles rectangles.
+
+> **Piège n°5** : croire qu'un angle deux fois plus grand donne une pente deux fois plus grande. $\tan 30° \approx 0{,}58$, mais $\tan 60° \approx 1{,}73$, soit trois fois plus. La hauteur et l'angle ne sont pas proportionnels : il faut refaire le calcul.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -245,17 +409,34 @@ L'échelle, le mur et le sol forment un triangle rectangle ; l'échelle en est l
 
 **On cherche.** La hauteur $h$ atteinte sur le mur et la distance $d$ du pied au mur.
 
-**Raisonnement.** Démonstration directe : on nomme les côtés pour l'angle de 70°, puis on applique le sinus et le cosinus.
+**Raisonnement.** Démonstration directe : on nomme les côtés pour l'angle $\alpha$, puis on applique le sinus et le cosinus.
 
-**Étape 1, la hauteur.** $h$ est le côté opposé à $\alpha$, donc :
+**Étape 1, les formules.**
 
-$$\sin\alpha = \frac{h}{L}$$
+:::: calcul La hauteur et la distance en fonction de L
+- [3] $h$ est le côté opposé à $\alpha$ et $L$ l'hypoténuse :
 
-On multiplie les deux membres par $L$ :
+  $$\sin\alpha = \frac{h}{L}$$
 
-$$h = L \times \sin\alpha = 3 \times \sin 70° \approx 2{,}82 \text{ m}$$
+- [4] On multiplie les deux membres par $L$ :
 
-**Étape 2, la distance.** $d$ est le côté adjacent à $\alpha$, donc $d = L \times \cos\alpha$. Application numérique :
+  $$h = L \times \sin\alpha$$
+
+- [3] $d$ est le côté adjacent à $\alpha$ :
+
+  $$\cos\alpha = \frac{d}{L}$$
+
+- [1] On multiplie les deux membres par $L$ :
+
+  $$d = L \times \cos\alpha$$
+
+::::
+
+**Étape 2, application numérique.** La calculatrice est en degrés :
+
+$$h = 3 \times \sin 70° \approx 2{,}82 \text{ m}$$
+
+Pour la distance, on remplace de même :
 
 $$d = 3 \times \cos 70° \approx 1{,}03 \text{ m}$$
 
@@ -318,27 +499,28 @@ Une fraisure est le logement conique d'une vis à tête fraisée. Son demi-angle
 
 **Raisonnement.** Démonstration directe : de la définition de la tangente à la valeur de $e$.
 
-**Étape 1, la ligne trigonométrique.** Dans le triangle rectangle de la coupe, $p$ est le côté adjacent à $\alpha$ et $e$ le côté opposé. On utilise donc la tangente :
+**Étape 1, la formule.**
 
-$$\tan\alpha = \frac{e}{p}$$
+:::: calcul L'élargissement en fonction de la profondeur
+- [3] Dans le triangle rectangle de la coupe, $p$ est le côté adjacent à $\alpha$ et $e$ le côté opposé :
 
-On multiplie les deux membres par $p$, qui n'est pas nul :
+  $$\tan\alpha = \frac{e}{p}$$
 
-$$e = p \times \tan\alpha$$
+- [4] On multiplie les deux membres par $p$, qui n'est pas nul :
 
-**Étape 2, demi-angle de 45°.**
+  $$\tan\alpha \times p = e$$
 
-$$e = 3 \times \tan 45°$$
+- [1] On obtient l'élargissement :
 
-On remplace $\tan 45°$ par sa valeur, 1 :
+  $$e = p \times \tan\alpha$$
 
-$$e = 3 \times 1 = 3 \text{ mm}$$
+::::
 
-**Étape 3, demi-angle de 30°.**
+**Étape 2, demi-angle de 45°.** La tangente de 45° vaut 1 :
 
-$$e = 3 \times \tan 30°$$
+$$e = 3 \times \tan 45° = 3 \text{ mm}$$
 
-La calculatrice, en mode degrés, donne $\tan 30° \approx 0{,}577$ :
+**Étape 3, demi-angle de 30°.** La calculatrice, en mode degrés, donne $\tan 30° \approx 0{,}577$ :
 
 $$e \approx 3 \times 0{,}577 \approx 1{,}73 \text{ mm}$$
 
@@ -401,29 +583,33 @@ Une rampe permet de monter un chariot sur un quai de 1,2 m de haut. Elle commenc
 
 **Raisonnement.** Démonstration directe : la tangente donne l'angle, le théorème de Pythagore la longueur.
 
-**Étape 1, l'angle.** On connaît le côté opposé et le côté adjacent, donc on utilise la tangente :
+**Étape 1, les formules.**
 
-$$\tan\alpha = \frac{h}{d}$$
+:::: calcul L'angle et la longueur avec h et d
+- [3] On connaît le côté opposé et le côté adjacent :
 
-On remplace par les longueurs de l'énoncé, en mètres :
+  $$\tan\alpha = \frac{h}{d}$$
+
+- [3] Le triangle est rectangle, donc d'après le théorème de Pythagore :
+
+  $$L^2 = d^2 + h^2$$
+
+- [4] $L$ est une longueur, donc positive : on prend la racine carrée.
+- [1] La longueur de la rampe :
+
+  $$L = \sqrt{d^2 + h^2}$$
+
+::::
+
+**Étape 2, l'angle.** On remplace par les longueurs de l'énoncé, en mètres :
 
 $$\tan\alpha = \frac{1{,}2}{4} = 0{,}3$$
 
-À la calculatrice (touche Arctan, en degrés) : $\alpha \approx 16{,}7°$.
+À la calculatrice (touche Arctan, en degrés), l'angle mesure environ 16,7°. Or $16{,}7° < 20°$.
 
-**Étape 2, la longueur.** Le triangle est rectangle, donc d'après le théorème de Pythagore :
+**Étape 3, la longueur.** On remplace de même :
 
-$$L^2 = d^2 + h^2$$
-
-On remplace par les longueurs de l'énoncé :
-
-$$L^2 = 4^2 + 1{,}2^2 = 16 + 1{,}44 = 17{,}44$$
-
-$L$ est une longueur, donc positive : on prend la racine carrée.
-
-$$L = \sqrt{17{,}44} \approx 4{,}18 \text{ m}$$
-
-**Étape 3, la comparaison.** $16{,}7° < 20°$.
+$$L = \sqrt{4^2 + 1{,}2^2} = \sqrt{17{,}44} \approx 4{,}18 \text{ m}$$
 
 **Conclusion.** La rampe fait un angle d'environ 16,7° avec le sol et mesure environ 4,18 m ; elle convient aux chariots de l'atelier.
 
@@ -479,27 +665,42 @@ Pour vérifier la hauteur d'un silo, un technicien se place à 25 m de sa paroi,
 
 **Raisonnement.** Démonstration directe : la tangente dans le triangle rectangle de visée, puis l'Arctan.
 
-**Étape 1, le triangle de visée.** L'horizontale de l'œil est perpendiculaire à la paroi verticale. Le triangle formé par l'œil, le pied de cette horizontale sur la paroi et le sommet est donc rectangle. Pour l'angle $\alpha$, $D$ est le côté adjacent et la partie $u$ du silo au-dessus de l'œil est le côté opposé :
+**Étape 1, le triangle de visée.** L'horizontale de l'œil est perpendiculaire à la paroi verticale. Le triangle formé par l'œil, le pied de cette horizontale sur la paroi et le sommet est donc rectangle. Pour l'angle $\alpha$, $D$ est le côté adjacent et la partie $u$ du silo au-dessus de l'œil est le côté opposé.
 
-$$\tan\alpha = \frac{u}{D}$$
+**Étape 2, les formules.**
 
-On multiplie les deux membres par $D$ :
+:::: calcul La hauteur du silo et le second angle
+- [3] On applique la tangente dans le triangle de visée :
 
-$$u = D \times \tan\alpha = 25 \times \tan 38° \approx 19{,}53 \text{ m}$$
+  $$\tan\alpha = \frac{u}{D}$$
 
-**Étape 2, la hauteur du silo.** L'œil est à 1,6 m du sol, donc on ajoute cette hauteur :
+- [4] On multiplie les deux membres par $D$ :
 
-$$H = e + u \approx 1{,}6 + 19{,}53 \approx 21{,}13 \text{ m}$$
+  $$u = D \times \tan\alpha$$
 
-**Étape 3, l'angle à 40 m.** Dans le nouveau triangle de visée, le côté opposé vaut toujours $u$ et le côté adjacent vaut $D'$ :
+- [3] L'œil est à la hauteur $e$ du sol, donc on l'ajoute :
 
-$$\tan\beta = \frac{u}{D'}$$
+  $$H = e + D \times \tan\alpha$$
 
-Application numérique :
+- [1] À la distance $D'$, le côté opposé vaut toujours $u$ :
+
+  $$\tan\beta = \frac{u}{D'}$$
+
+::::
+
+**Étape 3, la hauteur du silo.** On remplace par les valeurs :
+
+$$u = 25 \times \tan 38° \approx 19{,}53 \text{ m}$$
+
+On ajoute la hauteur de l'œil :
+
+$$H \approx 1{,}6 + 19{,}53 \approx 21{,}13 \text{ m}$$
+
+**Étape 4, l'angle à 40 m.** On remplace dans la dernière formule :
 
 $$\tan\beta \approx \frac{19{,}53}{40} \approx 0{,}488$$
 
-La touche Arctan donne $\beta \approx 26{,}0°$.
+La touche Arctan donne environ 26,0°.
 
 **Conclusion.** Le silo mesure environ 21,13 m ; à 40 m, le collègue doit lire un angle d'environ 26,0°.
 
@@ -567,41 +768,54 @@ Un convoyeur à bande droit doit monter des cartons du sol jusqu'à une mezzanin
 
 **Données.** Hauteur à monter $h = 2{,}5$ m ; place au sol $D = 7$ m ; angle maximal $\alpha_{\max} = 18°$.
 
-**On cherche.** L'angle avec 7 m d'avancée, l'avancée $d$ et la longueur $L$ à 18°, puis la hauteur maximale avec 7 m.
+**On cherche.** L'angle avec 7 m d'avancée, l'avancée $d$ et la longueur $L$ à 18°, puis la hauteur maximale $h_{\max}$ avec 7 m.
 
 **Raisonnement.** Démonstration directe : dans le triangle rectangle du convoyeur, la tangente relie hauteur et avancée, le sinus relie hauteur et longueur de bande.
 
-**Étape 1, l'angle avec 7 m.** La hauteur est le côté opposé à $\alpha$ et l'avancée le côté adjacent :
+**Étape 1, les formules.**
 
-$$\tan\alpha = \frac{h}{D}$$
+:::: calcul Angle, avancée, longueur et hauteur
+- [3] La hauteur est le côté opposé à $\alpha$ et la place au sol $D$ le côté adjacent :
 
-On remplace par les longueurs de l'énoncé :
+  $$\tan\alpha = \frac{h}{D}$$
+
+- [3] À l'angle maximal, avec l'avancée $d$, la même égalité s'écrit :
+
+  $$\tan\alpha_{\max} = \frac{h}{d}$$
+
+- [4] On multiplie par $d$, puis on divise par $\tan\alpha_{\max}$ :
+
+  $$d = \frac{h}{\tan\alpha_{\max}}$$
+
+- [4] La bande est l'hypoténuse : $\sin\alpha_{\max} = h / L$. On isole $L$ de la même façon :
+
+  $$L = \frac{h}{\sin\alpha_{\max}}$$
+
+- [1] Avec toute la place au sol et l'angle maximal, le côté opposé vaut :
+
+  $$h_{\max} = D \times \tan\alpha_{\max}$$
+
+::::
+
+**Étape 2, l'angle avec 7 m.** On remplace par les longueurs de l'énoncé :
 
 $$\tan\alpha = \frac{2{,}5}{7} \approx 0{,}357$$
 
-La touche Arctan donne $\alpha \approx 19{,}7°$. Or $19{,}7° > 18°$ : cette installation ne convient pas.
+La touche Arctan donne environ 19,7°. Or $19{,}7° > 18°$ : cette installation ne convient pas.
 
-**Étape 2, l'avancée minimale.** À l'angle $\alpha_{\max}$, on part de la même égalité, puis on isole $d$ :
-
-$$\tan\alpha_{\max} = \frac{h}{d} \qquad \text{donc} \qquad d = \frac{h}{\tan\alpha_{\max}}$$
-
-Application numérique :
+**Étape 3, l'installation à 18°.** L'avancée d'abord, la longueur de bande ensuite :
 
 $$d = \frac{2{,}5}{\tan 18°} \approx 7{,}69 \text{ m}$$
 
-**Étape 3, la longueur de bande.** La bande est l'hypoténuse et $h$ le côté opposé, donc :
-
-$$\sin\alpha_{\max} = \frac{h}{L} \qquad \text{donc} \qquad L = \frac{h}{\sin\alpha_{\max}}$$
-
-On remplace par les valeurs :
+La bande mesure :
 
 $$L = \frac{2{,}5}{\sin 18°} \approx 8{,}09 \text{ m}$$
 
 Contrôle par le théorème de Pythagore : $7{,}69^2 + 2{,}5^2 \approx 59{,}14 + 6{,}25 = 65{,}39$ et $8{,}09^2 \approx 65{,}45$, égalité à l'arrondi près.
 
-**Étape 4, la hauteur maximale.** Avec $D = 7$ m et $\alpha_{\max} = 18°$, le côté opposé vaut $D \times \tan\alpha_{\max}$ :
+**Étape 4, la hauteur maximale.** Dans 7 m, à 18° :
 
-$$7 \times \tan 18° \approx 2{,}27 \text{ m}$$
+$$h_{\max} = 7 \times \tan 18° \approx 2{,}27 \text{ m}$$
 
 **Conclusion.** Avec 7 m, le convoyeur serait incliné de 19,7° : trop raide. Pour 18°, il faut 7,69 m au sol et une bande de 8,09 m ; dans 7 m, on ne monte qu'à 2,27 m.
 
@@ -669,43 +883,63 @@ print(f"hauteur maximale avec {FLOOR} m : {fr(max_height)} m")
 
 ::: demonstration
 
-**Données.** Poids $P = 200$ N, vertical ; plan incliné de 20° sur l'horizontale ; vérin de 100 N parallèle au plan.
+**Données.** Poids $P = 200$ N, vertical ; plan incliné de $\alpha = 20°$ sur l'horizontale ; vérin de force maximale $F_{\max} = 100$ N, parallèle au plan.
 
 **On cherche.** Les parts du poids le long du plan et perpendiculairement au plan, puis l'angle limite.
 
-**Raisonnement.** Démonstration directe : la somme des angles d'un triangle donne l'angle de 20°, puis le sinus et le cosinus donnent les deux parts.
+**Raisonnement.** Démonstration directe : la somme des angles d'un triangle place l'angle $\alpha$ dans le triangle des forces, puis le sinus et le cosinus donnent les deux parts.
 
 **Étape 1, l'angle entre le poids et la perpendiculaire au plan.** On nomme $O$ le pied du plan incliné. La verticale qui passe par le chariot coupe le sol en $H$ et le plan en $K$ (points à ajouter au dessin).
 
-Le triangle $OHK$ a un angle de 20° en $O$ et un angle droit en $H$. La somme des angles d'un triangle vaut 180°, donc :
+:::: calcul L'angle α dans le triangle des forces
+- [3] Le triangle $OHK$ a un angle $\alpha$ en $O$ et un angle droit en $H$. La somme de ses angles vaut 180°, donc :
 
-$$\widehat{OKH} = 180° - 90° - 20° = 70°$$
+  $$\widehat{OKH} = 90° - \alpha$$
 
-La perpendiculaire au plan fait un angle de 90° avec le plan, donc l'angle entre la verticale et cette perpendiculaire mesure :
+- [4] La perpendiculaire au plan fait 90° avec le plan. On retire $\widehat{OKH}$ pour obtenir l'angle $\theta$ entre elle et la verticale :
 
-$$90° - 70° = 20°$$
+  $$\theta = 90° - (90° - \alpha)$$
 
-**Étape 2, la part le long du plan.** Dans le triangle rectangle des forces, le poids est l'hypoténuse et la part le long du plan est le côté opposé à l'angle de 20° :
+- [1] L'angle cherché est celui du plan :
 
-$$F_{\text{vérin}} = P \times \sin 20°$$
+  $$\theta = \alpha$$
 
-Application numérique, avec $\sin 20° \approx 0{,}342$ :
+::::
+
+**Étape 2, les deux parts du poids.** Dans le triangle rectangle des forces, le poids est l'hypoténuse.
+
+:::: calcul La part du vérin et celle des roulements
+- [3] La part le long du plan est le côté opposé à $\alpha$ :
+
+  $$\sin\alpha = \frac{F_{\text{vérin}}}{P}$$
+
+- [4] On multiplie les deux membres par $P$ :
+
+  $$F_{\text{vérin}} = P \times \sin\alpha$$
+
+- [3] La part perpendiculaire est le côté adjacent :
+
+  $$F_{\text{roulements}} = P \times \cos\alpha$$
+
+- [1] Le vérin tient jusqu'à l'angle limite $\alpha_{\lim}$, où sa part atteint $F_{\max}$ :
+
+  $$\sin\alpha_{\lim} = \frac{F_{\max}}{P}$$
+
+::::
+
+**Étape 3, application numérique.** Avec $\sin 20° \approx 0{,}342$ :
 
 $$F_{\text{vérin}} \approx 200 \times 0{,}342 \approx 68{,}4 \text{ N}$$
 
-**Étape 3, la part perpendiculaire au plan.** C'est le côté adjacent :
-
-$$F_{\text{roulements}} = P \times \cos 20°$$
-
-Application numérique, avec $\cos 20° \approx 0{,}9397$ :
+Avec $\cos 20° \approx 0{,}9397$ :
 
 $$F_{\text{roulements}} \approx 200 \times 0{,}9397 \approx 187{,}9 \text{ N}$$
 
-**Étape 4, l'angle limite.** Le vérin tient tant que $200 \times \sin\alpha \leq 100$. À la limite :
+**Étape 4, l'angle limite.** On remplace les deux forces :
 
-$$\sin\alpha = \frac{100}{200} = 0{,}5$$
+$$\sin\alpha_{\lim} = \frac{100}{200} = 0{,}5$$
 
-À la calculatrice (touche Arcsin) : $\alpha = 30°$.
+À la calculatrice (touche Arcsin), l'angle limite mesure 30°.
 
 **Conclusion.** Le vérin retient 68,4 N et les roulements portent 187,9 N ; le vérin de 100 N convient jusqu'à 30°, sans marge à cet angle.
 
@@ -767,41 +1001,72 @@ Les granulés ne s'écoulent bien que si chaque paroi fait **au moins 60°** ave
 
 **Raisonnement.** Démonstration directe : la tangente donne l'angle, le théorème de Pythagore la longueur de paroi, le théorème de Thalès la position du capteur, le sinus le report sur la tôle.
 
-**Étape 1, l'avancée d'une paroi.** La trémie est symétrique, donc chaque paroi avance de la moitié de la différence des largeurs :
+**Étape 1, l'angle et la longueur de paroi.**
 
-$$a = \frac{B - b}{2} = \frac{1{,}2 - 0{,}3}{2} = 0{,}45 \text{ m}$$
+:::: calcul La paroi en fonction de B, b et H
+- [3] La trémie est symétrique : chaque paroi avance de la moitié de la différence des largeurs.
 
-**Étape 2, l'angle.** Sous la paroi, le triangle rectangle a pour côté opposé à $\alpha$ la hauteur $H$ et pour côté adjacent l'avancée $a$ :
+  $$a = \frac{B - b}{2}$$
 
-$$\tan\alpha = \frac{H}{a} = \frac{0{,}9}{0{,}45} = 2$$
+- [3] Sous la paroi, le triangle rectangle a pour côté opposé à $\alpha$ la hauteur $H$ et pour côté adjacent l'avancée $a$ :
 
-La touche Arctan donne $\alpha \approx 63{,}4°$. Or $63{,}4° \geq 60°$ : les granulés s'écoulent.
+  $$\tan\alpha = \frac{H}{a}$$
 
-**Étape 3, la longueur de paroi.** La paroi est l'hypoténuse de ce triangle. D'après le théorème de Pythagore :
+- [4] La paroi est l'hypoténuse de ce triangle. D'après le théorème de Pythagore, $p^2 = H^2 + a^2$, et $p$ est positive.
+- [1] La longueur de la paroi :
 
-$$p^2 = H^2 + a^2 = 0{,}81 + 0{,}2025 = 1{,}0125$$
+  $$p = \sqrt{H^2 + a^2}$$
 
-Une longueur est positive :
+::::
 
-$$p = \sqrt{1{,}0125} \approx 1{,}006 \text{ m}$$
+**Étape 2, le point $S$ et le capteur.** La sortie, la largeur $\ell$ et l'ouverture sont horizontales, donc parallèles. Le théorème de Thalès s'applique dans les triangles de sommet $S$.
 
-**Étape 4, le point $S$.** La sortie et l'ouverture sont horizontales, donc parallèles. Dans le triangle de sommet $S$, le théorème de Thalès donne :
+:::: calcul Les hauteurs comptées depuis S
+- [3] Le théorème de Thalès relie la sortie et l'ouverture :
 
-$$\frac{s}{s + H} = \frac{b}{B} = \frac{0{,}3}{1{,}2} = \frac{1}{4}$$
+  $$\frac{s}{s + H} = \frac{b}{B}$$
 
-On fait le produit en croix : $4s = s + 0{,}9$, donc $3s = 0{,}9$ et $s = 0{,}3$ m.
+- [4] On fait le produit en croix, $B\,s = b\,s + b\,H$, puis on regroupe les termes en $s$ :
 
-**Étape 5, la hauteur du capteur.** La largeur $\ell$ est elle aussi horizontale. Le théorème de Thalès, avec la largeur $B$ placée à $s + H = 1{,}2$ m de $S$, donne la distance $x$ de $S$ à cette largeur :
+  $$s = \frac{b\,H}{B - b}$$
 
-$$\frac{x}{1{,}2} = \frac{\ell}{B} = \frac{0{,}6}{1{,}2} = 0{,}5$$
+- [3] Le même théorème donne la distance $x$ de $S$ à la largeur $\ell$ :
 
-Donc $x = 0{,}6$ m, et le capteur est à $h_C = x - s = 0{,}6 - 0{,}3 = 0{,}3$ m au-dessus de la sortie.
+  $$x = \frac{\ell}{B} \times (s + H)$$
 
-**Étape 6, le report sur la tôle.** Entre le bord bas et le capteur, la tôle est l'hypoténuse d'un petit triangle rectangle dont le côté opposé à $\alpha$ vaut $h_C$ :
+- [4] Le capteur est à la hauteur $h_C$ au-dessus de la sortie :
 
-$$\sin\alpha = \frac{h_C}{c} \qquad \text{donc} \qquad c = \frac{h_C}{\sin\alpha}$$
+  $$h_C = x - s$$
 
-Application numérique, avec $\sin\alpha \approx 0{,}894$ :
+- [1] Le long de la tôle, $c$ est l'hypoténuse du petit triangle de côté opposé $h_C$, donc $\sin\alpha = h_C / c$ et :
+
+  $$c = \frac{h_C}{\sin\alpha}$$
+
+::::
+
+**Étape 3, l'angle et la paroi en nombres.** L'avancée d'abord :
+
+$$a = \frac{1{,}2 - 0{,}3}{2} = 0{,}45 \text{ m}$$
+
+La tangente de l'angle :
+
+$$\tan\alpha = \frac{0{,}9}{0{,}45} = 2$$
+
+La touche Arctan donne environ 63,4°. Or $63{,}4° \geq 60°$ : les granulés s'écoulent. La longueur de paroi :
+
+$$p = \sqrt{0{,}9^2 + 0{,}45^2} = \sqrt{1{,}0125} \approx 1{,}006 \text{ m}$$
+
+**Étape 4, le point $S$ et le capteur en nombres.** La distance de $S$ à la sortie :
+
+$$s = \frac{0{,}3 \times 0{,}9}{1{,}2 - 0{,}3} = 0{,}3 \text{ m}$$
+
+La distance de $S$ au capteur :
+
+$$x = \frac{0{,}6}{1{,}2} \times (0{,}3 + 0{,}9) = 0{,}6 \text{ m}$$
+
+Le capteur est donc à $0{,}6 - 0{,}3 = 0{,}3$ m au-dessus de la sortie.
+
+**Étape 5, le report sur la tôle.** Avec un sinus d'environ 0,894 :
 
 $$c \approx \frac{0{,}3}{0{,}894} \approx 0{,}335 \text{ m}$$
 
@@ -876,6 +1141,14 @@ print(f"perçage à {round(drill * 1000)} mm du bord bas, le long de la tôle")
 | Tracer une pièce en tôle inclinée | tangente, Pythagore, Thalès, report $h / \sin\alpha$ | Exercice 7 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Daniel Perrin, *Autour du théorème de Thalès*, université Paris-Saclay](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/Conferences/ThalesDP.pdf) : preuves « Le cosinus ne dépend que de l'angle », « Le sinus ne dépend que de l'angle ».
+- [Préparation au CAPES, *Leçon 9, Trigonométrie : applications, démonstrations*, université Lyon 1](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L9_DEMO_Trigo_Applications.pdf) : preuves « La tangente est le quotient du sinus par le cosinus », « La somme des carrés du cosinus et du sinus ».
+- [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf) : preuve « Une tangente donnée correspond à un seul angle aigu ».
+
+## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Trigonométrie : tout le cours en vidéo](https://youtu.be/DfgUYXB5_jg)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer un angle avec cosinus, sinus ou tangente](https://youtu.be/md7hgVVKVI0)

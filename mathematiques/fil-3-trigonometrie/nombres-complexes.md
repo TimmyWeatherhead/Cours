@@ -166,6 +166,37 @@ Pour le produit, on développe, puis $i \cdot i = -1$ fait passer le terme $bd$ 
 
 $$(a + ib)(c + id) = ac + iad + ibc + i^2 bd = (ac - bd) + i(ad + bc)$$
 
+::: demonstration Multiplier deux complexes
+
+**Données.** $z = a + ib$ et $z' = c + id$, avec $a$, $b$, $c$, $d$ réels et $i^2 = -1$.
+
+**On cherche.** La forme algébrique du produit $z z'$.
+
+**Raisonnement.** Démonstration directe : on développe comme avec des nombres réels, puis on remplace $i^2$.
+
+**Étape unique, développer et regrouper.**
+
+:::: calcul Le produit terme à terme
+- [3] On multiplie chaque terme du premier facteur par chaque terme du second :
+
+  $$z z' = ac + iad + ibc + i^2 bd$$
+
+- [4] On remplace $i^2$ par $-1$ :
+
+  $$z z' = ac + iad + ibc - bd$$
+
+- [1] On regroupe les termes réels, puis les termes qui contiennent $i$ :
+
+  $$z z' = (ac - bd) + i(ad + bc)$$
+
+::::
+
+**Conclusion.** Le produit est un nombre complexe, de partie réelle $ac - bd$ et de partie imaginaire $ad + bc$, sans unité.
+
+**Source.** [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7, première partie, opérations](https://exo7.emath.fr/cours/ch_complexes.pdf)
+
+:::
+
 ## Le conjugué, pour diviser
 
 Le **conjugué** de $z = a + ib$ est son symétrique par rapport à l'axe horizontal, $\bar{z} = a - ib$. Son intérêt : un complexe multiplié par son conjugué donne un nombre **réel**, le carré de la longueur :
@@ -187,6 +218,41 @@ $$z\,\bar{z} = (a + ib)(a - ib) = a^2 - i^2 b^2 = a^2 + b^2$$
 Pour diviser, on multiplie en haut et en bas par le conjugué du dénominateur. Le bas devient réel, et on sait diviser par un réel :
 
 $$\frac{z_1}{z_2} = \frac{z_1\,\bar{z_2}}{z_2\,\bar{z_2}} = \frac{z_1\,\bar{z_2}}{|z_2|^2}$$
+
+::: demonstration Diviser avec le conjugué
+
+**Données.** $z_1$ et $z_2 = a + ib$, deux nombres complexes, avec $z_2 \neq 0$.
+
+**On cherche.** Le produit $z_2\,\bar{z_2}$, puis une écriture de $\dfrac{z_1}{z_2}$ dont le dénominateur est réel.
+
+**Raisonnement.** Démonstration directe : une identité remarquable, puis la multiplication en haut et en bas par un même nombre non nul.
+
+**Étape unique, rendre le dénominateur réel.**
+
+:::: calcul Du produit au quotient
+- [3] L'identité $(u + v)(u - v) = u^2 - v^2$, avec $u = a$ et $v = ib$, donne :
+
+  $$z_2\,\bar{z_2} = a^2 - i^2 b^2$$
+
+- [4] Comme $i^2 = -1$, on obtient un réel, le carré du module :
+
+  $$z_2\,\bar{z_2} = a^2 + b^2 = |z_2|^2$$
+
+- [3] $z_2$ n'est pas nul, donc son conjugué non plus. On multiplie en haut et en bas par $\bar{z_2}$ :
+
+  $$\frac{z_1}{z_2} = \frac{z_1\,\bar{z_2}}{z_2\,\bar{z_2}}$$
+
+- [1] On remplace le dénominateur :
+
+  $$\frac{z_1}{z_2} = \frac{z_1\,\bar{z_2}}{|z_2|^2}$$
+
+::::
+
+**Conclusion.** Diviser par $z_2$ revient à multiplier par son conjugué, puis à diviser par le réel positif $|z_2|^2$, sans unité.
+
+**Source.** [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7, première partie, conjugué et module](https://exo7.emath.fr/cours/ch_complexes.pdf)
+
+:::
 
 ## Module, argument, forme exponentielle
 
@@ -212,6 +278,41 @@ La forme exponentielle rassemble les deux, et la relation d'Euler fait le lien a
 
 $$z = r\,e^{i\theta} = r(\cos\theta + i\sin\theta)$$
 
+::: demonstration La forme exponentielle
+
+**Données.** $z = a + ib$, non nul, et $r = \sqrt{a^2 + b^2}$.
+
+**On cherche.** Un angle $\theta$ tel que $z = r(\cos\theta + i\sin\theta)$.
+
+**Raisonnement.** Démonstration directe : on divise $z$ par son module pour se placer sur le cercle de rayon 1.
+
+**Étape unique, se ramener au cercle.**
+
+:::: calcul Diviser par le module
+- [3] $z$ n'est pas nul, donc $r > 0$. On met $r$ en facteur :
+
+  $$z = r\left(\frac{a}{r} + i\,\frac{b}{r}\right)$$
+
+- [4] Le point de coordonnées $\dfrac{a}{r}$ et $\dfrac{b}{r}$ est sur le cercle de rayon 1 :
+
+  $$\left(\frac{a}{r}\right)^2 + \left(\frac{b}{r}\right)^2 = \frac{a^2 + b^2}{r^2} = 1$$
+
+- [3] Ce point a donc un angle $\theta$, défini à $2\pi$ près :
+
+  $$\cos\theta = \frac{a}{r} \qquad \sin\theta = \frac{b}{r}$$
+
+- [1] On remplace, et on note $e^{i\theta}$ le nombre $\cos\theta + i\sin\theta$ :
+
+  $$z = r(\cos\theta + i\sin\theta) = r\,e^{i\theta}$$
+
+::::
+
+**Conclusion.** Tout complexe non nul s'écrit avec une longueur $r$ et un angle $\theta$, en radians, défini à $2\pi$ près.
+
+**Source.** [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7, troisième partie, argument et notation exponentielle](https://exo7.emath.fr/cours/ch_complexes.pdf)
+
+:::
+
 ## Multiplier et élever à une puissance
 
 En forme exponentielle, le produit se lit directement : longueurs multipliées, angles additionnés.
@@ -223,6 +324,51 @@ Pourquoi est-ce vrai ? En développant $(\cos a + i\sin a)(\cos b + i\sin b)$, l
 Une puissance $n$, c'est $n$ fois le même produit : la longueur est élevée à la puissance $n$, l'angle est multiplié par $n$ (formule de Moivre).
 
 $$\left(r e^{i\theta}\right)^n = r^n e^{in\theta}$$
+
+::: demonstration La formule de Moivre
+
+**Données.** $z_1 = r_1 e^{i\theta_1}$, $z_2 = r_2 e^{i\theta_2}$ et $z = r\,e^{i\theta}$ ; un entier $n \ge 1$.
+
+**On cherche.** $z_1 z_2$, puis $z^n$, sous forme exponentielle.
+
+**Raisonnement.** Démonstration directe pour le produit, avec les formules d'addition, puis par récurrence pour la puissance.
+
+**Étape 1, le produit.**
+
+:::: calcul Modules multipliés, angles additionnés
+- [3] On développe le produit des deux parenthèses avec $i^2 = -1$ :
+
+  $$e^{i\theta_1} e^{i\theta_2} = (\cos\theta_1\cos\theta_2 - \sin\theta_1\sin\theta_2) + i(\sin\theta_1\cos\theta_2 + \cos\theta_1\sin\theta_2)$$
+
+- [4] Ce sont les formules d'addition du cosinus et du sinus :
+
+  $$e^{i\theta_1} e^{i\theta_2} = \cos(\theta_1 + \theta_2) + i\sin(\theta_1 + \theta_2)$$
+
+- [1] On multiplie par $r_1 r_2$ :
+
+  $$z_1 z_2 = r_1 r_2\,e^{i(\theta_1 + \theta_2)}$$
+
+::::
+
+**Étape 2, la puissance.** Pour $n = 1$, l'égalité $z^n = r^n e^{in\theta}$ est évidente. On la suppose vraie pour un entier $n$ et on passe à $n + 1$.
+
+:::: calcul Un facteur de plus
+- [3] On multiplie $z^n$ par $z$ :
+
+  $$z^{n+1} = r^n e^{in\theta} \times r\,e^{i\theta}$$
+
+- [4] D'après l'étape 1, les modules se multiplient et les angles s'additionnent : $n\theta + \theta = (n + 1)\theta$.
+- [1] L'égalité est vraie pour $n + 1$ :
+
+  $$z^{n+1} = r^{n+1} e^{i(n+1)\theta}$$
+
+::::
+
+**Conclusion.** Pour tout entier $n \ge 1$, la longueur est élevée à la puissance $n$ et l'angle, en radians, est multiplié par $n$.
+
+**Source.** [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7, troisième partie, proposition 5 et formule de Moivre](https://exo7.emath.fr/cours/ch_complexes.pdf)
+
+:::
 
 ## Le second degré quand Δ < 0
 
@@ -248,6 +394,51 @@ $$z_{1,2} = \frac{-b \pm i\sqrt{-\Delta}}{2a}$$
 | $e^{i\theta}$ | rotation de $\theta$ | changement de repère, rotation d'une pièce |
 
 En classe : les complexes sont au programme de l'enseignement optionnel **mathématiques expertes** de terminale, puis du BUT (électricité, vibrations, repères).
+
+::: demonstration Les racines conjuguées
+
+**Données.** L'équation $az^2 + bz + c = 0$, avec $a$, $b$, $c$ réels, $a \neq 0$ et $\Delta = b^2 - 4ac < 0$.
+
+**On cherche.** Ses solutions dans $\mathbb{C}$.
+
+**Raisonnement.** Démonstration directe : la forme canonique, puis une différence de deux carrés.
+
+**Étape unique, factoriser.**
+
+:::: calcul De la forme canonique aux racines
+- [3] On met $a$ en facteur et on fait apparaître un carré :
+
+  $$az^2 + bz + c = a\left[\left(z + \frac{b}{2a}\right)^2 - \frac{\Delta}{4a^2}\right]$$
+
+- [4] $\Delta$ est négatif, donc $-\Delta$ est positif et $\Delta$ est le carré d'un nombre complexe :
+
+  $$\Delta = \left(i\sqrt{-\Delta}\right)^2$$
+
+- [3] Le crochet est une différence de deux carrés. On la factorise :
+
+  $$a\left(z + \frac{b - i\sqrt{-\Delta}}{2a}\right)\left(z + \frac{b + i\sqrt{-\Delta}}{2a}\right) = 0$$
+
+- [4] Un produit est nul si et seulement si l'un de ses facteurs est nul, et $a \neq 0$.
+- [1] Les deux solutions :
+
+  $$z_1 = \frac{-b + i\sqrt{-\Delta}}{2a} \qquad z_2 = \frac{-b - i\sqrt{-\Delta}}{2a}$$
+
+::::
+
+**Conclusion.** L'équation a deux solutions, sans unité. Elles ont la même partie réelle et des parties imaginaires opposées : elles sont conjuguées.
+
+**Source.** [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7, deuxième partie, proposition 4 et corollaire 1](https://exo7.emath.fr/cours/ch_complexes.pdf)
+
+:::
+
+| Symbole | Signification | Exemple GMP |
+|---|---|---|
+| $i$ | nombre dont le carré vaut $-1$ | un quart de tour dans le plan |
+| $z = a + ib$ | nombre complexe, de parties réelle $a$ et imaginaire $b$ | un trou aux coordonnées $X = a$ et $Y = b$, en mm |
+| $\bar z$ | conjugué, $a - ib$ | le trou symétrique par rapport à l'axe X |
+| $\lvert z\rvert$ ou $r$ | module, une longueur positive | le rayon de perçage, ou l'amplitude d'une vibration |
+| $\theta$ | argument, un angle en radians | l'angle du trou, ou la phase d'une vibration |
+| $e^{i\theta}$ | nombre de module 1 et d'argument $\theta$ | une rotation d'angle $\theta$ |
 
 # Le lien dans le fil rouge
 
@@ -321,6 +512,10 @@ Les modules se sont bien multipliés, comme les longueurs des flèches.
 > **Piège n°2** : calculer l'argument avec la seule tangente $\frac{b}{a}$ quand $a < 0$. Pour $z = -2 + 2i$, le quotient $b / a$ vaut $-1$ et la touche Arctan donne $-45°$, alors que le vecteur pointe en haut à gauche : un argument est $135°$. On lit l'angle avec $\cos\theta = a/r$ **et** $\sin\theta = b/r$, et on vérifie le quadrant sur un dessin.
 
 > **Piège n°3** : écrire $|a + ib| = a + b$. Le module est une longueur (théorème de Pythagore) : $|3 + 4i| = 5$, pas 7.
+
+> **Piège n°4** : prendre $ib$ pour la partie imaginaire. La partie imaginaire de $3 + 4i$ est le **réel** 4, pas $4i$. Avec $4i$, le module deviendrait $\sqrt{3^2 + (4i)^2} = \sqrt{9 - 16}$, la racine d'un nombre négatif. Une longueur se calcule avec des réels.
+
+> **Piège n°5** : additionner des nombres complexes en forme exponentielle. Ni les angles ni les modules ne s'ajoutent. Par exemple, $3 + 4e^{i\pi/2}$ est le nombre $3 + 4i$, dont le module vaut 5, pas 7. Pour **additionner**, passez en forme algébrique ; pour **multiplier**, gardez la forme exponentielle.
 
 # Exercices corrigés
 
@@ -435,31 +630,31 @@ On lit $a = 1$, $b = 2$, $c = 5$.
 
 **Raisonnement.** Démonstration directe : le signe du discriminant donne la forme des solutions, puis on vérifie en remplaçant.
 
-**Étape 1, le discriminant.**
+**Étape 1, les formules.** Le discriminant d'une équation du second degré est :
 
 $$\Delta = b^2 - 4ac$$
 
-On remplace $a$, $b$ et $c$ par leurs valeurs :
-
-$$\Delta = 2^2 - 4 \times 1 \times 5 = 4 - 20 = -16$$
-
-**Étape 2, les solutions.** $\Delta < 0$, donc l'équation a deux solutions complexes conjuguées :
+S'il est négatif, l'équation a deux solutions complexes conjuguées :
 
 $$z_1 = \frac{-b + i\sqrt{-\Delta}}{2a} \qquad z_2 = \frac{-b - i\sqrt{-\Delta}}{2a}$$
 
-Comme $-\Delta = 16$, on a $\sqrt{-\Delta} = 4$ ; on remplace et on simplifie par 2 :
+**Étape 2, le discriminant en nombres.** On remplace $a$, $b$ et $c$ par leurs valeurs :
 
-$$z_1 = \frac{-2 + 4i}{2} = -1 + 2i \qquad z_2 = \frac{-2 - 4i}{2} = -1 - 2i$$
+$$2^2 - 4 \times 1 \times 5 = 4 - 20 = -16$$
 
-**Étape 3, la vérification pour $z_1$.**
+Il est négatif, et la racine carrée de 16 vaut 4.
 
-On développe le carré avec $(u + v)^2 = u^2 + 2uv + v^2$, puis on remplace $i^2$ par $-1$ :
+**Étape 3, les solutions en nombres.** On remplace :
 
-$$z_1^2 = (-1 + 2i)^2 = 1 - 4i + 4i^2 = 1 - 4i - 4 = -3 - 4i$$
+$$\frac{-2 \pm 4i}{2}$$
 
-On remplace dans le membre de gauche, puis on regroupe parties réelles et parties imaginaires :
+On simplifie par 2 et on trouve $-1 + 2i$ et $-1 - 2i$.
 
-$$z_1^2 + 2z_1 + 5 = (-3 - 4i) + (-2 + 4i) + 5 = (-3 - 2 + 5) + i(-4 + 4) = 0$$
+**Étape 4, la vérification pour $-1 + 2i$.** On développe le carré, puis on remplace $i^2$ par $-1$ : le carré vaut $1 - 4i - 4$, soit $-3 - 4i$. On remplace dans le membre de gauche de l'équation :
+
+$$(-3 - 4i) + (-2 + 4i) + 5 = 0$$
+
+Les parties réelles donnent $-3 - 2 + 5 = 0$ et les parties imaginaires $-4 + 4 = 0$.
 
 **Conclusion.** L'ensemble des solutions dans $\mathbb{C}$ est $\{-1 + 2i \,;\, -1 - 2i\}$.
 
@@ -523,35 +718,42 @@ Soit $z = -2 + 2i$.
 
 ::: demonstration
 
-**Données.** $z = -2 + 2i$.
+**Données.** $z = a + ib$, avec $a = -2$ et $b = 2$.
 
 **On cherche.** Le module, un argument et la forme exponentielle de $z$, puis $z^3$.
 
 **Raisonnement.** Démonstration directe : le module et un argument donnent la forme exponentielle, puis la formule de Moivre donne $z^3$.
 
-**Étape 1, le module.**
+**Étape 1, les formules.**
 
-$$|z| = \sqrt{(-2)^2 + 2^2} = \sqrt{8} = 2\sqrt{2}$$
+:::: calcul Forme exponentielle et cube
+- [3] Le module est la longueur du vecteur :
 
-**Étape 2, un argument.** Un argument $\theta$ vérifie :
+  $$r = \sqrt{a^2 + b^2}$$
 
-$$\cos\theta = \frac{-2}{2\sqrt{2}} = -\frac{\sqrt{2}}{2} \qquad \sin\theta = \frac{2}{2\sqrt{2}} = \frac{\sqrt{2}}{2}$$
+- [3] Un argument $\theta$ vérifie :
 
-Ce sont le cosinus et le sinus de $\frac{3\pi}{4}$, donc $\theta = \frac{3\pi}{4}$ convient et :
+  $$\cos\theta = \frac{a}{r} \qquad \sin\theta = \frac{b}{r}$$
 
-$$z = 2\sqrt{2}\,e^{i\frac{3\pi}{4}}$$
+- [4] La formule de Moivre, avec $n = 3$, élève le module au cube et multiplie l'angle par 3 :
 
-**Étape 3, la puissance.** D'après la formule de Moivre ([sa démonstration](https://www.demonstrations-mathematiques.com/formule-de-moivre/)), $\left(r e^{i\theta}\right)^3 = r^3 e^{3i\theta}$ :
+  $$z^3 = r^3 e^{3i\theta}$$
 
-$$z^3 = \left(2\sqrt{2}\right)^3 e^{i\frac{9\pi}{4}} = 16\sqrt{2}\,e^{i\frac{9\pi}{4}}$$
+- [1] On revient à la forme algébrique :
 
-Comme $\frac{9\pi}{4} = 2\pi + \frac{\pi}{4}$ et qu'un argument est défini à $2\pi$ près :
+  $$z^3 = r^3\left(\cos 3\theta + i\sin 3\theta\right)$$
 
-$$z^3 = 16\sqrt{2}\,e^{i\frac{\pi}{4}}$$
+::::
 
-**Étape 4, la forme algébrique.**
+**Étape 2, le module et l'argument en nombres.** Le module :
 
-$$z^3 = 16\sqrt{2}\left(\cos\frac{\pi}{4} + i\sin\frac{\pi}{4}\right) = 16\sqrt{2} \times \frac{\sqrt{2}}{2}(1 + i) = 16 + 16i$$
+$$\sqrt{(-2)^2 + 2^2} = \sqrt{8} = 2\sqrt{2}$$
+
+Le cosinus vaut $-2 / (2\sqrt{2}) = -\sqrt{2} / 2$ et le sinus $\sqrt{2} / 2$ : c'est l'angle $\frac{3\pi}{4}$.
+
+**Étape 3, le cube en nombres.** Le module du cube est $(2\sqrt{2})^3 = 16\sqrt{2}$. Son angle est $3 \times \frac{3\pi}{4} = \frac{9\pi}{4}$, soit un tour complet plus $\frac{\pi}{4}$. Il reste donc $\frac{\pi}{4}$ :
+
+$$16\sqrt{2} \times \frac{\sqrt{2}}{2}(1 + i) = 16 + 16i$$
 
 **Conclusion.** $z = 2\sqrt{2}\,e^{i\frac{3\pi}{4}}$ et $z^3 = 16\sqrt{2}\,e^{i\frac{\pi}{4}} = 16 + 16i$.
 
@@ -672,35 +874,55 @@ Une bride tournante porte six trous identiques, régulièrement répartis sur un
 
 ::: demonstration
 
-**Données.** Six trous sur un cercle de rayon 40 mm ; $z_0 = 40\,e^{i\pi/12}$ ; $w = e^{i\pi/3}$.
+**Données.** $n = 6$ trous sur un cercle de rayon $R = 40$ mm ; premier trou à l'angle $\theta_0 = \frac{\pi}{12}$ ; $w = e^{2i\pi/n} = e^{i\pi/3}$.
 
 **On cherche.** La forme algébrique de $z_0$, l'expression de $z_k$, puis la somme $S$.
 
 **Raisonnement.** Démonstration directe : forme exponentielle, produit d'exponentielles, somme des termes d'une suite géométrique.
 
-**Étape 1, la forme algébrique.** Par définition, $e^{i\theta} = \cos\theta + i\sin\theta$. Avec $\cos 15° \approx 0{,}9659$ et $\sin 15° \approx 0{,}2588$ :
+**Étape 1, les affixes des trous.**
 
-$$z_0 = 40\cos 15° + 40i\sin 15° \approx 38{,}64 + 10{,}35i$$
+:::: calcul Le trou numéro k
+- [3] Le premier trou a pour module $R$ et pour argument $\theta_0$ :
 
-**Étape 2, les trous suivants.** Le trou $k$ est sur le même cercle, à l'angle $\pi / 12 + k\pi / 3$. Comme $e^{ia}e^{ib} = e^{i(a + b)}$ :
+  $$z_0 = R\,e^{i\theta_0} = R\cos\theta_0 + i\,R\sin\theta_0$$
 
-$$z_k = 40\,e^{i(\pi/12 + k\pi/3)} = 40\,e^{i\pi/12} \times \left(e^{i\pi/3}\right)^k = z_0\,w^k$$
+- [3] Le trou $k$ est sur le même cercle, $k$ pas plus loin :
 
-De même, $w^6 = e^{6i\pi/3} = e^{2i\pi} = \cos 2\pi + i\sin 2\pi = 1$.
+  $$z_k = R\,e^{i(\theta_0 + 2k\pi/n)}$$
 
-**Étape 3, la somme.** On met $z_0$ en facteur :
+- [4] On sépare le produit avec $e^{ia}e^{ib} = e^{i(a + b)}$, puis on reconnaît la puissance $k$ de $w$.
+- [1] On obtient :
 
-$$S = z_0\,(1 + w + w^2 + w^3 + w^4 + w^5)$$
+  $$z_k = z_0\,w^k$$
 
-Comme $w \neq 1$, la somme des six premiers termes de la suite géométrique de raison $w$ vaut :
+::::
 
-$$1 + w + \dots + w^5 = \frac{1 - w^6}{1 - w}$$
+**Étape 2, la somme.**
 
-Or $w^6 = 1$, donc cette somme est nulle, et $S = 0$.
+:::: calcul La somme des n affixes
+- [3] On met $z_0$ en facteur :
 
-**Étape 4, l'équilibrage.** Les six trous ont la même masse enlevée. Leur centre de gravité a pour affixe $S / 6 = 0$ : c'est le centre de la bride.
+  $$S = z_0\,(1 + w + \dots + w^{n-1})$$
 
-**Conclusion.** $z_0 \approx 38{,}64 + 10{,}35i$, $z_k = z_0\,w^k$ et $S = 0$ : les six trous ne déplacent pas le centre de gravité, et la bride reste équilibrée.
+- [3] Comme $w \neq 1$, la somme des termes de la suite géométrique de raison $w$ vaut :
+
+  $$1 + w + \dots + w^{n-1} = \frac{1 - w^n}{1 - w}$$
+
+- [4] Or $w^n = e^{2i\pi} = \cos 2\pi + i\sin 2\pi = 1$ : le numérateur est nul.
+- [1] La somme est nulle :
+
+  $$S = 0$$
+
+::::
+
+**Étape 3, l'équilibrage.** Les trous ont la même masse enlevée. Leur centre de gravité a pour affixe $S / n$, donc 0 : c'est le centre de la bride.
+
+**Étape 4, le premier trou en nombres.** L'angle $\frac{\pi}{12}$ mesure 15°, de cosinus 0,9659 et de sinus 0,2588. Les parties réelle et imaginaire :
+
+$$40 \times 0{,}9659 \approx 38{,}64 \qquad 40 \times 0{,}2588 \approx 10{,}35$$
+
+**Conclusion.** $z_0 \approx 38{,}64 + 10{,}35i$, en mm, $z_k = z_0\,w^k$ et $S = 0$ : les six trous ne déplacent pas le centre de gravité, et la bride reste équilibrée.
 
 :::
 
@@ -772,33 +994,56 @@ Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'un
 
 ::: demonstration
 
-**Données.** $x_1(t) = 3\cos(\omega t)$ et $x_2(t) = 4\sin(\omega t) = 4\cos\left(\omega t - \frac{\pi}{2}\right)$, en µm.
+**Données.** $x_1(t) = A\cos(\omega t)$ et $x_2(t) = B\sin(\omega t)$, avec $A = 3$ µm et $B = 4$ µm.
 
 **On cherche.** L'amplitude $R$ et la phase $\varphi$ de $x = x_1 + x_2 = R\cos(\omega t + \varphi)$.
 
 **Raisonnement.** Démonstration directe : on associe à chaque vibration son amplitude complexe, on les additionne, puis le module et l'argument donnent $R$ et $\varphi$.
 
-**Étape 1, les amplitudes complexes.** À une vibration $R\cos(\omega t + \varphi)$, on associe le complexe $R\,e^{i\varphi}$ :
+**Étape 1, les amplitudes complexes.** À une vibration $R\cos(\omega t + \varphi)$, on associe le complexe $R\,e^{i\varphi}$.
 
-$$\underline{X_1} = 3\,e^{i0} = 3$$
+:::: calcul Les deux flèches
+- [3] La première vibration a une phase nulle :
 
-Pour $x_2$, la phase vaut $-\dfrac{\pi}{2}$ ; on développe avec $e^{-i\theta} = \cos\theta - i\sin\theta$ :
+  $$\underline{X_1} = A$$
 
-$$\underline{X_2} = 4\,e^{-i\frac{\pi}{2}} = 4\left(\cos\frac{\pi}{2} - i\sin\frac{\pi}{2}\right) = -4i$$
+- [3] La seconde est en retard d'un quart de tour, car $\sin(\omega t) = \cos\left(\omega t - \dfrac{\pi}{2}\right)$ :
 
-**Étape 2, la somme.** Les vibrations ont la même pulsation : $x_1(t) + x_2(t) = \mathrm{Re}\big(\underline{X_1}\,e^{i\omega t}\big) + \mathrm{Re}\big(\underline{X_2}\,e^{i\omega t}\big) = \mathrm{Re}\big((\underline{X_1} + \underline{X_2})\,e^{i\omega t}\big)$, car la partie réelle d'une somme est la somme des parties réelles. L'amplitude complexe de la somme est donc la somme des amplitudes complexes :
+  $$\underline{X_2} = B\,e^{-i\frac{\pi}{2}}$$
 
-$$\underline{X} = 3 - 4i$$
+- [4] Le cosinus de $\dfrac{\pi}{2}$ est nul et son sinus vaut 1, donc $e^{-i\frac{\pi}{2}} = -i$.
+- [1] La seconde amplitude complexe :
 
-**Étape 3, module et argument.**
+  $$\underline{X_2} = -iB$$
 
-$$R = |3 - 4i| = \sqrt{3^2 + (-4)^2} = \sqrt{25} = 5$$
+::::
 
-L'argument se lit avec le cosinus et le sinus, $\cos\varphi = \dfrac{a}{R}$ et $\sin\varphi = \dfrac{b}{R}$ :
+**Étape 2, la somme.** Chaque vibration est la partie réelle de son amplitude complexe multipliée par $e^{i\omega t}$.
 
-$$\cos\varphi = \frac{3}{5} \qquad \sin\varphi = -\frac{4}{5}$$
+:::: calcul Additionner, puis lire le module et l'argument
+- [3] La partie réelle d'une somme est la somme des parties réelles :
 
-La calculatrice donne $\varphi \approx -53{,}1°$.
+  $$x_1(t) + x_2(t) = \mathrm{Re}\big((\underline{X_1} + \underline{X_2})\,e^{i\omega t}\big)$$
+
+- [3] L'amplitude complexe de la somme est donc :
+
+  $$\underline{X} = A - iB$$
+
+- [4] Son module donne l'amplitude :
+
+  $$R = \sqrt{A^2 + B^2}$$
+
+- [1] Son argument donne la phase :
+
+  $$\cos\varphi = \frac{A}{R} \qquad \sin\varphi = -\frac{B}{R}$$
+
+::::
+
+**Étape 3, application numérique.** L'amplitude :
+
+$$\sqrt{3^2 + 4^2} = \sqrt{25} = 5 \text{ µm}$$
+
+Le cosinus de la phase vaut $3 / 5$ et son sinus $-4 / 5$. La calculatrice donne environ $-53{,}1°$.
 
 **Conclusion.** $x(t) \approx 5\cos(\omega t - 53{,}1°)$ : amplitude 5 µm, comme avec les formules d'addition.
 
@@ -864,41 +1109,62 @@ Le rotor est linéaire. Une masse $m$ posée à l'angle $\theta$ est représent�
 
 **Données.** $V_0 = 3 + 4i$ ; $V_1 = -1 + 6i$ avec $M_e = 10$ g à l'angle 0 ; modèle linéaire $V = V_0 + \alpha M$ ; jante de rayon $r = 120$ mm ; seuil 0,5 µm.
 
-**On cherche.** $\alpha$, puis $M_c$ (masse et angle), la distance le long de la jante et la vibration restante avec 11 g à 80°.
+**On cherche.** $\alpha$, puis $M_c$ (masse et angle), la distance $\ell$ le long de la jante et la vibration restante $V_r$ avec 11 g à 80°.
 
-**Raisonnement.** Démonstration directe : le modèle linéaire donne $\alpha$, puis $M_c$ par une division avec le conjugué. La forme exponentielle donne la masse et l'angle, la longueur d'arc donne la position. On contrôle enfin la solution arrondie.
+**Raisonnement.** Démonstration directe : le modèle linéaire donne $\alpha$, puis $M_c$ par une division avec le conjugué. Le module et l'argument donnent la masse et l'angle. On contrôle enfin la solution arrondie.
 
-**Étape 1, le coefficient d'influence.** Avec la masse d'essai, $V_1 = V_0 + \alpha M_e$. On isole $\alpha$ :
+**Étape 1, les formules.**
 
-$$\alpha = \frac{V_1 - V_0}{M_e} = \frac{-4 + 2i}{10} = -0{,}4 + 0{,}2i$$
+:::: calcul La masse qui annule la vibration
+- [3] Avec la masse d'essai, $V_1 = V_0 + \alpha M_e$. On isole $\alpha$ :
 
-**Étape 2, la masse de correction.** On veut une vibration nulle : $V_0 + \alpha M_c = 0$, soit $M_c = -V_0 / \alpha$. On multiplie en haut et en bas par $\overline{\alpha} = -0{,}4 - 0{,}2i$ ; en bas, $\alpha\overline{\alpha} = 0{,}16 + 0{,}04 = 0{,}2$. En haut :
+  $$\alpha = \frac{V_1 - V_0}{M_e}$$
+
+- [3] On veut une vibration nulle, $V_0 + \alpha M_c = 0$ :
+
+  $$M_c = -\frac{V_0}{\alpha}$$
+
+- [4] On multiplie en haut et en bas par le conjugué de $\alpha$ pour rendre le dénominateur réel :
+
+  $$M_c = -\frac{V_0\,\overline{\alpha}}{|\alpha|^2}$$
+
+- [3] L'argument $\theta$ de $M_c$, en radians, donne la position sur la jante :
+
+  $$\ell = r\,\theta$$
+
+- [1] Avec une masse $M$ quelconque, il reste la vibration :
+
+  $$V_r = V_0 + \alpha M$$
+
+::::
+
+**Étape 2, le coefficient d'influence en nombres.** On soustrait, puis on divise par 10 :
+
+$$\frac{-4 + 2i}{10} = -0{,}4 + 0{,}2i$$
+
+**Étape 3, la masse de correction en nombres.** Le carré du module du coefficient vaut $0{,}16 + 0{,}04 = 0{,}2$. Le numérateur :
 
 $$-(3 + 4i)(-0{,}4 - 0{,}2i) = 1{,}2 + 0{,}6i + 1{,}6i + 0{,}8i^2 = 0{,}4 + 2{,}2i$$
 
-On divise par 0,2 :
+On divise par 0,2 et on trouve $2 + 11i$. Son module est la masse :
 
-$$M_c = 2 + 11i$$
+$$\sqrt{2^2 + 11^2} = \sqrt{125} \approx 11{,}18 \text{ g}$$
 
-**Étape 3, la masse et l'angle.** Le module donne la masse, l'argument donne l'angle :
+Les parties réelle et imaginaire sont positives, donc l'angle est aigu, de cosinus $2 / \sqrt{125}$. La touche Arccos donne environ 79,7°.
 
-$$\lvert M_c \rvert = \sqrt{2^2 + 11^2} = \sqrt{125} \approx 11{,}18 \text{ g}$$
+**Étape 4, la position sur la jante en nombres.** On convertit l'angle en radians :
 
-Les parties réelle et imaginaire sont positives, donc $\theta$ est aigu, avec $\cos\theta = 2 / \sqrt{125}$. La touche Arccos donne $\theta \approx 79{,}7°$.
+$$120 \times 79{,}7 \times \frac{\pi}{180} \approx 120 \times 1{,}391 \approx 166{,}9 \text{ mm}$$
 
-**Étape 4, la position sur la jante.** On convertit l'angle en radians, puis on applique $\ell = r\,\theta$ :
-
-$$\ell \approx 120 \times 79{,}7 \times \frac{\pi}{180} \approx 120 \times 1{,}391 \approx 166{,}9 \text{ mm}$$
-
-**Étape 5, le contrôle avec 11 g à 80°.** On écrit la masse arrondie sous forme algébrique, avec $\cos 80° \approx 0{,}1736$ et $\sin 80° \approx 0{,}9848$ :
+**Étape 5, le contrôle avec 11 g à 80°.** Le cosinus de 80° vaut environ 0,1736 et son sinus 0,9848 :
 
 $$11e^{i80°} \approx 1{,}910 + 10{,}833i$$
 
-On la multiplie par $\alpha$, en remplaçant $i^2$ par $-1$ :
+On multiplie par le coefficient d'influence, en remplaçant $i^2$ par $-1$ :
 
-$$\alpha \times 11e^{i80°} \approx -2{,}931 - 3{,}951i$$
+$$(-0{,}4 + 0{,}2i)(1{,}910 + 10{,}833i) \approx -2{,}931 - 3{,}951i$$
 
-On ajoute $V_0$ : la vibration restante vaut environ $0{,}069 + 0{,}049i$, de module $\sqrt{0{,}069^2 + 0{,}049^2} \approx 0{,}08$ µm.
+On ajoute $3 + 4i$ : il reste environ $0{,}069 + 0{,}049i$, de module $\sqrt{0{,}069^2 + 0{,}049^2} \approx 0{,}08$ µm.
 
 **Conclusion.** $\alpha = -0{,}4 + 0{,}2i$ ; $M_c = 2 + 11i$, soit 11,18 g à 79,7°, à 166,9 mm du repère le long de la jante. Avec 11 g à 80°, il reste environ 0,08 µm, sous les 0,5 µm demandés.
 
@@ -971,6 +1237,12 @@ print(f"sous {fr(LIMIT, 1)} µm : {'oui' if abs(residual) < LIMIT else 'non'}")
 | Équilibrer un rotor | $\alpha = \frac{V_1 - V_0}{M_e}$, $M_c = -\frac{V_0}{\alpha}$ | Exercice 7 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7](https://exo7.emath.fr/cours/ch_complexes.pdf) : preuves « Multiplier deux complexes », « Diviser avec le conjugué », « La forme exponentielle », « La formule de Moivre », « Les racines conjuguées ».
+
+## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Nombres complexes et géométrie : tout le cours en vidéo](https://youtu.be/ABo2m52oEYw)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer le module d'un nombre complexe](https://youtu.be/Hu0jjS5O2u4)

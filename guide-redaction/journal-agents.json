@@ -434,6 +434,34 @@
         "findings": "7 exercices de difficulté 1 à 5 : équerre 3-4-5, came excentrique, rainure tournée, puissance d'un moteur (valeur moyenne par l'intégrale) ; sorties Python des anciens exercices en français",
         "fingerprint": "d16bba4731c8",
         "invariants": "53e4a0085aac"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte des preuves et des pièges, sans dessin ajouté. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "aac573e039c4",
+        "invariants": "03b2d9c3072e",
+        "drawings": "45907e0bfd04"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Reprise : preuves sourcées sous les formules, pièges n°4 et n°5, démonstrations des 7 exercices écrites en symboles puis en nombres, liste « Sources du cours ». Résultats des exercices inchangés, valeurs principales recalculées, formules KaTeX compilées.",
+        "fingerprint": "aac573e039c4",
+        "invariants": "03b2d9c3072e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
+        "fingerprint": "aac573e039c4",
+        "invariants": "03b2d9c3072e"
       }
     ],
     "mathematiques/fil-3-trigonometrie/nombres-complexes.md": [
@@ -1149,6 +1177,34 @@
         "findings": "7 exercices de difficulté 1 à 5 : calculs algébriques, gabarit à angle droit, six trous équilibrés (suite géométrique), équilibrage d'un rotor par masse d'essai (longueur d'arc) ; renvoi vers l'exercice 6 des formules d'addition ; sorties Python en français",
         "fingerprint": "4f46e18ebee7",
         "invariants": "9705b454c4f4"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte des preuves et des pièges, sans dessin ajouté. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "d43710188f84",
+        "invariants": "14da29f5ca94",
+        "drawings": "a47b8fdadb85"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Reprise : preuves sourcées sous les formules, pièges n°4 et n°5, démonstrations des 7 exercices écrites en symboles puis en nombres, liste « Sources du cours ». Résultats des exercices inchangés, valeurs principales recalculées, formules KaTeX compilées.",
+        "fingerprint": "d43710188f84",
+        "invariants": "14da29f5ca94"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
+        "fingerprint": "d43710188f84",
+        "invariants": "14da29f5ca94"
       }
     ],
     "mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md": [
@@ -1612,6 +1668,34 @@
         "findings": "7 exercices de difficulté 1 à 5 : courroie, bras de robot, plateau tournant, presse à bielle-manivelle (Pythagore et triangle rectangle) ; sorties Python des anciens exercices en français",
         "fingerprint": "5d3a25b697ed",
         "invariants": "9882c856dd20"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte des preuves et des pièges, sans dessin ajouté. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "55abe224e8d1",
+        "invariants": "13bd5ffd0a1e",
+        "drawings": "fe7ffa108a5f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Reprise : preuves sourcées sous les formules, pièges n°4 et n°5, démonstrations des 7 exercices écrites en symboles puis en nombres, liste « Sources du cours ». Résultats des exercices inchangés, valeurs principales recalculées, formules KaTeX compilées.",
+        "fingerprint": "55abe224e8d1",
+        "invariants": "13bd5ffd0a1e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
+        "fingerprint": "55abe224e8d1",
+        "invariants": "13bd5ffd0a1e"
       }
     ],
     "mathematiques/fil-3-trigonometrie/transmissions-engrenages-vibrations.md": [
@@ -2372,6 +2456,34 @@
         "findings": "7 blocs Python exécutés en isolation (passe 3) : constantes nommées, sorties en français, valeurs égales au texte",
         "fingerprint": "fb10a903c8fa",
         "invariants": "95245d4a3ddd"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte des preuves et des pièges, sans dessin ajouté. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "ca07dd1d6493",
+        "invariants": "4f05102091b9",
+        "drawings": "757e4ce1b636"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 20,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Reprise : preuves sourcées sous les formules, pièges n°4 et n°5, démonstrations des 7 exercices écrites en symboles puis en nombres, liste « Sources du cours ». Résultats des exercices inchangés, valeurs principales recalculées, formules KaTeX compilées.",
+        "fingerprint": "ca07dd1d6493",
+        "invariants": "4f05102091b9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 24,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
+        "fingerprint": "ca07dd1d6493",
+        "invariants": "4f05102091b9"
       }
     ],
     "mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md": [
@@ -2781,6 +2893,34 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 : code non modifié, donc non relu ; les constats de la série précédente restent valables.",
         "fingerprint": "bfa2d36f0724",
         "invariants": "309246d8efc8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte des preuves et des pièges, sans dessin ajouté. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "d16aadfe5302",
+        "invariants": "988c4719a4de",
+        "drawings": "0917de3cefd5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Reprise : preuves sourcées sous les formules, pièges n°4 et n°5, démonstrations des 7 exercices écrites en symboles puis en nombres, liste « Sources du cours ». Résultats des exercices inchangés, valeurs principales recalculées, formules KaTeX compilées.",
+        "fingerprint": "d16aadfe5302",
+        "invariants": "988c4719a4de"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
+        "fingerprint": "d16aadfe5302",
+        "invariants": "988c4719a4de"
       }
     ],
     "mathematiques/fil-5-algorithmique/algorithmique-boucles.md": [
@@ -65039,6 +65179,34 @@
         "findings": "7 exercices de difficulté 1 à 5 : racines conjuguées, trois trous à 120° (z³ = 8), stabilité d'un axe asservi, bac à copeaux de 8 litres (second degré et dérivation) ; renvois vers l'exercice 6 ; sorties Python en français",
         "fingerprint": "afb17c9c6c81",
         "invariants": "bbe2d6b19a6e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 4,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte des preuves et des pièges, sans dessin ajouté. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "3223f813872c",
+        "invariants": "22837b905e50",
+        "drawings": "168fa9f82b90"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Reprise : preuves sourcées sous les formules, pièges n°4 et n°5, démonstrations des 7 exercices écrites en symboles puis en nombres, liste « Sources du cours ». Résultats des exercices inchangés, valeurs principales recalculées, formules KaTeX compilées.",
+        "fingerprint": "3223f813872c",
+        "invariants": "22837b905e50"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
+        "fingerprint": "3223f813872c",
+        "invariants": "22837b905e50"
       }
     ],
     "mathematiques/fil-5-algorithmique/polynomes-interpolation-ajustement.md": [
