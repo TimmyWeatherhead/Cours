@@ -11,7 +11,7 @@ resume: Calculer la probabilité d'un événement à partir d'un décompte (taux
 
 > **Fil rouge 4 (incertitude & statistiques)** · **Vient de** : [statistiques descriptives](statistiques-descriptives.md) · **Sert à** : [probabilités conditionnelles et loi binomiale](probabilites-conditionnelles-binomiale.md), [estimation et tests](estimation-tests-hypothese.md), [fiabilité](fiabilite.md)
 
-> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) · probabilités : expérience aléatoire, issue, événement, événement contraire, relation P(A ∪ B) + P(A ∩ B) = P(A) + P(B), fréquence et simulation
+> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · probabilités : expérience aléatoire, issue, événement, événement contraire, fréquence et simulation ; la relation P(A ∪ B) + P(A ∩ B) = P(A) + P(B) est au programme de 3e à partir de la rentrée 2028
 
 # Ce que la notion représente
 
@@ -114,7 +114,7 @@ $$P(\bar{A}) = 1 - P(A)$$
 
 ## Probabilité de « A ou B »
 
-Le programme l'écrit sous la forme :
+Le programme de 3e de la rentrée 2028 l'écrit sous la forme :
 
 $$P(A \cup B) + P(A \cap B) = P(A) + P(B)$$
 

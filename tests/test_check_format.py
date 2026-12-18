@@ -1212,7 +1212,7 @@ class TestWritingGuide(BaseTest):
 
     def test_programme_of_another_grade(self):
         """Guide de rédaction : programme cité qui n'est pas celui de la classe du cours."""
-        chapter = self.replace_in_written(BUT_PROGRAMME, 'Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026)')
+        chapter = self.replace_in_written(BUT_PROGRAMME, 'Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020)')
         self.assertOnly(self.check(chapter), 'programme', 'filiere-programme')
 
     def test_term_to_avoid(self):

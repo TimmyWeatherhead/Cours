@@ -240,7 +240,7 @@ class TestWeeklyScript(unittest.TestCase):
 
     def test_strict_mode_fails_when_a_text_is_due(self):
         """Sources officielles : avec --strict, le relevé échoue quand un texte est à revérifier."""
-        self.assertEqual(self.run_script('2027-01-03', '--strict')[0], 1)
+        self.assertEqual(self.run_script('2030-01-01', '--strict')[0], 1)
 
 
 if __name__ == '__main__':

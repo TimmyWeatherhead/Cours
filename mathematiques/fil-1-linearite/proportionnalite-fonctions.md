@@ -11,7 +11,7 @@ resume: Le coefficient de proportionnalité est la première machine mathématiq
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Point de départ du fil** · **Sert à** : [fonctions de référence et second degré](fonctions-reference-second-degre.md) → [dérivation](derivation-vitesse.md) → [suites](suites-limites.md), [équations](../fil-5-algorithmique/equations-calcul-litteral.md) (fil 5), [moindres carrés](../fil-5-algorithmique/moindres-carres.md) (fil 5), lecture de plans, chiffrage
 
-> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) · proportionnalité et fonctions : coefficient de proportionnalité, pourcentages, échelles, fonctions linéaires et affines (coefficient directeur, ordonnée à l'origine), résolution graphique d'équations
+> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · proportionnalité et fonctions : coefficient de proportionnalité, pourcentages, échelles, fonctions linéaires et affines (coefficient directeur, ordonnée à l'origine), résolution graphique d'équations
 
 # Ce que la notion représente
 
