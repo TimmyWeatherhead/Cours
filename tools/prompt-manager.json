@@ -4,13 +4,12 @@
   "copies": [
     {"local": "agents/", "source": ".claude/agents/", "patterns": ["*.md"]},
     {"local": "guides/", "source": "guide-redaction/", "patterns": ["README.md", "*/README.md", "humaniseur/fr.md"]},
-    {"local": "redaction/maths/", "source": "mathematiques/parcours/", "patterns": ["prompt-redaction-cours.md", "modele-chapitre.md"]},
     {"local": "registre-prompts-cours.md", "source": "prompts.md"},
     {"local": "ordonnancement-structure-cours-pour-affichage-web.md", "source": "guide-redaction/ordonnancement-structure-cours-pour-affichage-web.md"},
     {"local": "gestionnaire-des-prompts-cours.md", "source": "guide-redaction/gestionnaire-des-prompts-cours.md"}
   ],
   "local_only": [
-    {"local": "redaction/management/prompt-redaction-cours.md", "role": "Prompt complet pour écrire un cours de management de projet dans ses fils rouges (règles de mise en page, dessins, graphes exacts), à coller en premier message d'une IA ; le cours « Scrum » du fil 2 sert d'exemple."},
+    {"local": "../redaction/REDIGER-UN-COURS.md", "role": "Point d'entrée unique pour écrire un cours, quelle que soit la matière et quelle que soit l'IA : il renvoie vers les règles communes, la matière, le niveau et le fil rouge."},
     {"local": "redaction/site-en-une-requete/site-cours-en-une-requete.md", "role": "Modèle à remplir (12 zones {{…}}) qui recrée tout le site de cours en une seule requête ; ne sert pas à écrire un cours."}
   ]
 }
