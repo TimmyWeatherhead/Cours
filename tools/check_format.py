@@ -49,6 +49,7 @@ from source_quality.domain import proof_findings
 from prompt_library import expected_prompts, load_rules as load_prompt_rules, read_library, repository_files, review as review_prompts
 from tracks import CourseCard, load_catalog, progression_by_track, render_progression
 import course_ids
+import course_revision
 import course_size
 import course_traps
 import exercise_levels
@@ -205,6 +206,7 @@ EXERCISE_LEVELS = exercise_levels.load_rules(RULES['exercise_levels'])
 EXERCISE_LEVEL_FOLDERS = RULES['exercise_levels']['folders']
 COURSE_IDS = course_ids.load_rules(RULES['course_ids'])
 COURSE_SIZE = course_size.load_rules(RULES['course_size'])
+COURSE_REVISION = course_revision.load_rules(RULES['course_revision'], MATHS)
 COURSE_TRAPS = course_traps.load_rules(MATHS['trap_titles'], RULES['course_traps'])
 ZONE_MARKER = level_text.ZoneMarker(**{k: v for k, v in LEVEL_TEXT['zone_marker'].items() if not k.startswith('$')})
 ROOT_INDEX = READING['root_index']
@@ -1144,6 +1146,21 @@ def check_reworked_traps(course: Course, report: Report) -> None:
         report.error(finding.code, course.name, line, finding.message)
 
 
+def check_course_revision(course: Course, scale: level_text.GradeScale, report: Report) -> None:
+    """The rules of the rework of the published courses (tools/course_revision/; asked by Timmy, 2026-12-18)."""
+    page = course_revision.CoursePage(
+        name=Path(course.name).as_posix(),
+        title=course.header.get(FIELDS['title'], ''),
+        grade=course.header.get(GRADE_FIELD, ''),
+        tags=tuple(yaml_list(course.header.get(FIELDS['tags'], ''))),
+        lines=tuple(course.text),
+        diagrams=sum(block.language == 'mermaid' for block in course.blocks),
+        height=len(course.path.read_text(encoding='utf-8').splitlines()),
+    )
+    for finding in course_revision.review(page, scale.names, COURSE_REVISION):
+        report.error(finding.code, course.name, finding.line, finding.message)
+
+
 def check_course_size(course: Course, report: Report) -> None:
     """A course weighs 45 to 100 Ko (asked by Timmy, 2026-12-17): an error in course_size.folders, a warning elsewhere."""
     for finding in course_size.review(course.name, course.path.stat().st_size, COURSE_SIZE):
@@ -1971,6 +1988,8 @@ def check(root: Path) -> Report:
         check_easy_read(course, report)
         check_level_text(course, scale, report)
         check_exercise_levels(course, report)
+        if in_folders(course.name, COURSE_REVISION.folders):
+            check_course_revision(course, scale, report)
         if course.header.get(COURSE_IDS.field):
             check_course_size(course, report)
         if is_maths_chapter(path, root):
