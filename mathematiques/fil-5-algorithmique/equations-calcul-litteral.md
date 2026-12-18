@@ -11,7 +11,7 @@ resume: Une formule se lit dans les deux sens : dans l'un elle calcule, dans l'a
 
 > **Fil rouge 5 (logique & algorithmique)** · **Point de départ du fil** · **Vient de** : [proportionnalité et fonctions](../fil-1-linearite/proportionnalite-fonctions.md) (fil 1) · **Sert à** : [boucles et organigrammes](algorithmique-boucles.md) → [dichotomie](dichotomie.md) → [moindres carrés](moindres-carres.md), réglage des machines
 
-> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) · calcul littéral, équations du premier degré, formules littérales
+> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · calcul littéral, équations du premier degré, formules littérales
 
 # Ce que la notion représente
 

@@ -2699,6 +2699,88 @@
         "findings": "7 exercices de difficulté 1 à 5 : échelle, silo, convoyeur incliné, trémie (Pythagore et Thalès) ; sorties Python des anciens exercices en français",
         "fingerprint": "de2cd4620296",
         "invariants": "e2f7fa100dca"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-18",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne). Programme cité remplacé : le BO n° 10 du 5 mars 2026 ne s'applique en 3e qu'à la rentrée 2028 ; jusqu'au 31 août 2028, le texte en vigueur est le BO n° 31 du 30 juillet 2020 (registre : cycle4-2020). Dates relevées sur les extraits officiels donnés par la recherche ; l'annexe de 2020 n'a pas été lue en entier.",
+        "fingerprint": "bfa2d36f0724",
+        "invariants": "309246d8efc8"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : ligne « Programme officiel » relue, claire pour un élève de 3e. Le reste du cours est identique et n'a pas été relu.",
+        "fingerprint": "bfa2d36f0724",
+        "invariants": "309246d8efc8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucun dessin, schéma ni légende ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "bfa2d36f0724",
+        "invariants": "309246d8efc8",
+        "drawings": "8eac3b132b58"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucune formule ni aucun calcul du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "bfa2d36f0724",
+        "invariants": "309246d8efc8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucun bloc Python ne change ; tous les blocs du cours exécutés par check_format.py, sans erreur.",
+        "fingerprint": "bfa2d36f0724",
+        "invariants": "309246d8efc8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : comparaison automatique avec la version précédente, les 364 expressions mathématiques sont identiques. Elles n'ont pas été recalculées.",
+        "fingerprint": "bfa2d36f0724",
+        "invariants": "309246d8efc8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : la correction ne touche ni donnée, ni résultat, ni unité ; les vérifications de la série précédente restent valables. Cours non relu en entier.",
+        "fingerprint": "bfa2d36f0724",
+        "invariants": "309246d8efc8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : comparaison automatique avec la version précédente, les 7 blocs Python sont identiques.",
+        "fingerprint": "bfa2d36f0724",
+        "invariants": "309246d8efc8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : code non modifié, donc non relu ; les constats de la série précédente restent valables.",
+        "fingerprint": "bfa2d36f0724",
+        "invariants": "309246d8efc8"
       }
     ],
     "mathematiques/fil-5-algorithmique/algorithmique-boucles.md": [
@@ -4071,6 +4153,88 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "0151099e59ff",
         "invariants": "d808f8a3d6ce"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-18",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne). Programme cité remplacé : le BO n° 10 du 5 mars 2026 ne s'applique en 3e qu'à la rentrée 2028 ; jusqu'au 31 août 2028, le texte en vigueur est le BO n° 31 du 30 juillet 2020 (registre : cycle4-2020). Dates relevées sur les extraits officiels donnés par la recherche ; l'annexe de 2020 n'a pas été lue en entier.",
+        "fingerprint": "798dc371f8c5",
+        "invariants": "5906e268a9c8"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : ligne « Programme officiel » relue, claire pour un élève de 3e. Le reste du cours est identique et n'a pas été relu.",
+        "fingerprint": "798dc371f8c5",
+        "invariants": "5906e268a9c8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucun dessin, schéma ni légende ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "798dc371f8c5",
+        "invariants": "5906e268a9c8",
+        "drawings": "32c398939a5d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucune formule ni aucun calcul du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "798dc371f8c5",
+        "invariants": "5906e268a9c8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucun bloc Python ne change ; tous les blocs du cours exécutés par check_format.py, sans erreur.",
+        "fingerprint": "798dc371f8c5",
+        "invariants": "5906e268a9c8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : comparaison automatique avec la version précédente, les 297 expressions mathématiques sont identiques. Elles n'ont pas été recalculées.",
+        "fingerprint": "798dc371f8c5",
+        "invariants": "5906e268a9c8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : la correction ne touche ni donnée, ni résultat, ni unité ; les vérifications de la série précédente restent valables. Cours non relu en entier.",
+        "fingerprint": "798dc371f8c5",
+        "invariants": "5906e268a9c8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : comparaison automatique avec la version précédente, les 8 blocs Python sont identiques.",
+        "fingerprint": "798dc371f8c5",
+        "invariants": "5906e268a9c8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : code non modifié, donc non relu ; les constats de la série précédente restent valables.",
+        "fingerprint": "798dc371f8c5",
+        "invariants": "5906e268a9c8"
       }
     ],
     "mathematiques/fil-5-algorithmique/moindres-carres.md": [
@@ -8463,6 +8627,88 @@
         "findings": "Blocs Python exécutés en isolation (passe 3) : fractions exactes, sorties en français, valeurs égales au texte",
         "fingerprint": "3506d562d4ad",
         "invariants": "23d747260bdd"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-18",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 2 lignes). Programme cité remplacé : le BO n° 10 du 5 mars 2026 ne s'applique en 3e qu'à la rentrée 2028 ; jusqu'au 31 août 2028, le texte en vigueur est le BO n° 31 du 30 juillet 2020 (registre : cycle4-2020) ; la relation P(A ∪ B) + P(A ∩ B) = P(A) + P(B) est annoncée pour la 3e à partir de la rentrée 2028, sur cette ligne et dans « Probabilité de A ou B ». Dates relevées sur les extraits officiels donnés par la recherche ; l'annexe de 2020 n'a pas été lue en entier.",
+        "fingerprint": "0d75b53ea3ab",
+        "invariants": "a5178428c042"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 2 lignes) : ligne « Programme officiel » relue, claire pour un élève de 3e ; la relation P(A ∪ B) + P(A ∩ B) = P(A) + P(B) est annoncée pour la 3e à partir de la rentrée 2028, sur cette ligne et dans « Probabilité de A ou B ». Le reste du cours est identique et n'a pas été relu.",
+        "fingerprint": "0d75b53ea3ab",
+        "invariants": "a5178428c042"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 2 lignes) : aucun dessin, schéma ni légende ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "0d75b53ea3ab",
+        "invariants": "a5178428c042",
+        "drawings": "9f594d125f7f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 2 lignes) : aucune formule ni aucun calcul du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "0d75b53ea3ab",
+        "invariants": "a5178428c042"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 2 lignes) : aucun bloc Python ne change ; tous les blocs du cours exécutés par check_format.py, sans erreur.",
+        "fingerprint": "0d75b53ea3ab",
+        "invariants": "a5178428c042"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : comparaison automatique avec la version précédente, les 223 expressions mathématiques sont identiques. Elles n'ont pas été recalculées.",
+        "fingerprint": "0d75b53ea3ab",
+        "invariants": "a5178428c042"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : la correction ne touche ni donnée, ni résultat, ni unité ; les vérifications de la série précédente restent valables. Cours non relu en entier.",
+        "fingerprint": "0d75b53ea3ab",
+        "invariants": "a5178428c042"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : comparaison automatique avec la version précédente, les 9 blocs Python sont identiques.",
+        "fingerprint": "0d75b53ea3ab",
+        "invariants": "a5178428c042"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : code non modifié, donc non relu ; les constats de la série précédente restent valables.",
+        "fingerprint": "0d75b53ea3ab",
+        "invariants": "a5178428c042"
       }
     ],
     "mathematiques/fil-4-statistiques/statistiques-descriptives.md": [
@@ -8817,6 +9063,88 @@
         "findings": "Blocs Python exécutés en isolation (passe 3) : sorties en français, valeurs égales au texte",
         "fingerprint": "4091e58bedbc",
         "invariants": "7eb94b6ad0e9"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-18",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne). Programme cité remplacé : le BO n° 10 du 5 mars 2026 ne s'applique en 3e qu'à la rentrée 2028 ; jusqu'au 31 août 2028, le texte en vigueur est le BO n° 31 du 30 juillet 2020 (registre : cycle4-2020) ; effectifs cumulés, quartiles et boîte à moustaches annoncés pour la 3e à partir de la rentrée 2028. Dates relevées sur les extraits officiels donnés par la recherche ; l'annexe de 2020 n'a pas été lue en entier.",
+        "fingerprint": "ca8f054b95b9",
+        "invariants": "859f7a620b9d"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : ligne « Programme officiel » relue, claire pour un élève de 3e ; effectifs cumulés, quartiles et boîte à moustaches annoncés pour la 3e à partir de la rentrée 2028. Le reste du cours est identique et n'a pas été relu.",
+        "fingerprint": "ca8f054b95b9",
+        "invariants": "859f7a620b9d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucun dessin, schéma ni légende ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "ca8f054b95b9",
+        "invariants": "859f7a620b9d",
+        "drawings": "10b52230d490"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucune formule ni aucun calcul du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "ca8f054b95b9",
+        "invariants": "859f7a620b9d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucun bloc Python ne change ; tous les blocs du cours exécutés par check_format.py, sans erreur.",
+        "fingerprint": "ca8f054b95b9",
+        "invariants": "859f7a620b9d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 11,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : comparaison automatique avec la version précédente, les 222 expressions mathématiques sont identiques. Elles n'ont pas été recalculées.",
+        "fingerprint": "ca8f054b95b9",
+        "invariants": "859f7a620b9d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 12,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : la correction ne touche ni donnée, ni résultat, ni unité ; les vérifications de la série précédente restent valables. Cours non relu en entier.",
+        "fingerprint": "ca8f054b95b9",
+        "invariants": "859f7a620b9d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : comparaison automatique avec la version précédente, les 9 blocs Python sont identiques.",
+        "fingerprint": "ca8f054b95b9",
+        "invariants": "859f7a620b9d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : code non modifié, donc non relu ; les constats de la série précédente restent valables.",
+        "fingerprint": "ca8f054b95b9",
+        "invariants": "859f7a620b9d"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
@@ -9271,6 +9599,88 @@
         "findings": "Passe 3/3 après correction : le dessin de l'exercice 6 (droites des fournisseurs) avait été écrasé par celui du nouvel exercice 3 ; il est rétabli sous le nom prop-graphe-ex6.svg et le texte de l'exercice 6 pointe vers lui ; blocs inchangés, réexécutés.",
         "fingerprint": "fe38ee2a8869",
         "invariants": "6ba88f5245d4"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-18",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne). Programme cité remplacé : le BO n° 10 du 5 mars 2026 ne s'applique en 3e qu'à la rentrée 2028 ; jusqu'au 31 août 2028, le texte en vigueur est le BO n° 31 du 30 juillet 2020 (registre : cycle4-2020). Dates relevées sur les extraits officiels donnés par la recherche ; l'annexe de 2020 n'a pas été lue en entier.",
+        "fingerprint": "d1e7b971ac82",
+        "invariants": "a4a1cfa5c743"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : ligne « Programme officiel » relue, claire pour un élève de 3e. Le reste du cours est identique et n'a pas été relu.",
+        "fingerprint": "d1e7b971ac82",
+        "invariants": "a4a1cfa5c743"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucun dessin, schéma ni légende ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "d1e7b971ac82",
+        "invariants": "a4a1cfa5c743",
+        "drawings": "ea73ed40aac9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucune formule ni aucun calcul du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "d1e7b971ac82",
+        "invariants": "a4a1cfa5c743"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucun bloc Python ne change ; tous les blocs du cours exécutés par check_format.py, sans erreur.",
+        "fingerprint": "d1e7b971ac82",
+        "invariants": "a4a1cfa5c743"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : comparaison automatique avec la version précédente, les 337 expressions mathématiques sont identiques. Elles n'ont pas été recalculées.",
+        "fingerprint": "d1e7b971ac82",
+        "invariants": "a4a1cfa5c743"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : la correction ne touche ni donnée, ni résultat, ni unité ; les vérifications de la série précédente restent valables. Cours non relu en entier.",
+        "fingerprint": "d1e7b971ac82",
+        "invariants": "a4a1cfa5c743"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : comparaison automatique avec la version précédente, les 7 blocs Python sont identiques.",
+        "fingerprint": "d1e7b971ac82",
+        "invariants": "a4a1cfa5c743"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : code non modifié, donc non relu ; les constats de la série précédente restent valables.",
+        "fingerprint": "d1e7b971ac82",
+        "invariants": "a4a1cfa5c743"
       }
     ],
     "mathematiques/fil-1-linearite/fonctions-reference-second-degre.md": [
@@ -19967,6 +20377,88 @@
         "findings": "blocs exécutés, passe 3",
         "fingerprint": "0197eb3fb66f",
         "invariants": "8f5348b8fd94"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-18",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne). Programme cité remplacé : le BO n° 10 du 5 mars 2026 ne s'applique en 3e qu'à la rentrée 2028 ; jusqu'au 31 août 2028, le texte en vigueur est le BO n° 31 du 30 juillet 2020 (registre : cycle4-2020). Dates relevées sur les extraits officiels donnés par la recherche ; l'annexe de 2020 n'a pas été lue en entier.",
+        "fingerprint": "9844e1743328",
+        "invariants": "f97a0932712b"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : ligne « Programme officiel » relue, claire pour un élève de 3e. Le reste du cours est identique et n'a pas été relu.",
+        "fingerprint": "9844e1743328",
+        "invariants": "f97a0932712b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucun dessin, schéma ni légende ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "9844e1743328",
+        "invariants": "f97a0932712b",
+        "drawings": "6c24e364ae0d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucune formule ni aucun calcul du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "9844e1743328",
+        "invariants": "f97a0932712b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucun bloc Python ne change ; tous les blocs du cours exécutés par check_format.py, sans erreur.",
+        "fingerprint": "9844e1743328",
+        "invariants": "f97a0932712b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : comparaison automatique avec la version précédente, les 255 expressions mathématiques sont identiques. Elles n'ont pas été recalculées.",
+        "fingerprint": "9844e1743328",
+        "invariants": "f97a0932712b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : la correction ne touche ni donnée, ni résultat, ni unité ; les vérifications de la série précédente restent valables. Cours non relu en entier.",
+        "fingerprint": "9844e1743328",
+        "invariants": "f97a0932712b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : comparaison automatique avec la version précédente, les 7 blocs Python sont identiques.",
+        "fingerprint": "9844e1743328",
+        "invariants": "f97a0932712b"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : code non modifié, donc non relu ; les constats de la série précédente restent valables.",
+        "fingerprint": "9844e1743328",
+        "invariants": "f97a0932712b"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md": [
@@ -20762,6 +21254,88 @@
         "findings": "blocs exécutés, passe 3",
         "fingerprint": "5f375770c8c9",
         "invariants": "6f23bd911881"
+      },
+      {
+        "agent": "sources",
+        "pass": 4,
+        "date": "2026-12-18",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne). Programme cité remplacé : le BO n° 10 du 5 mars 2026 ne s'applique en 3e qu'à la rentrée 2028 ; jusqu'au 31 août 2028, le texte en vigueur est le BO n° 31 du 30 juillet 2020 (registre : cycle4-2020). Dates relevées sur les extraits officiels donnés par la recherche ; l'annexe de 2020 n'a pas été lue en entier.",
+        "fingerprint": "7ebf22c073bd",
+        "invariants": "d81ceaba8e0e"
+      },
+      {
+        "agent": "prof",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : ligne « Programme officiel » relue, claire pour un élève de 3e. Le reste du cours est identique et n'a pas été relu.",
+        "fingerprint": "7ebf22c073bd",
+        "invariants": "d81ceaba8e0e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucun dessin, schéma ni légende ne change. Les dessins n'ont pas été relus.",
+        "fingerprint": "7ebf22c073bd",
+        "invariants": "d81ceaba8e0e",
+        "drawings": "e1ff115af015"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucune formule ni aucun calcul du cours ne change. Les calculs n'ont pas été refaits.",
+        "fingerprint": "7ebf22c073bd",
+        "invariants": "d81ceaba8e0e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 (git diff : 1 ligne) : aucun bloc Python ne change ; tous les blocs du cours exécutés par check_format.py, sans erreur.",
+        "fingerprint": "7ebf22c073bd",
+        "invariants": "d81ceaba8e0e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : comparaison automatique avec la version précédente, les 398 expressions mathématiques sont identiques. Elles n'ont pas été recalculées.",
+        "fingerprint": "7ebf22c073bd",
+        "invariants": "d81ceaba8e0e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : la correction ne touche ni donnée, ni résultat, ni unité ; les vérifications de la série précédente restent valables. Cours non relu en entier.",
+        "fingerprint": "7ebf22c073bd",
+        "invariants": "d81ceaba8e0e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : comparaison automatique avec la version précédente, les 7 blocs Python sont identiques.",
+        "fingerprint": "7ebf22c073bd",
+        "invariants": "d81ceaba8e0e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Passe limitée au changement du 18 décembre 2026 : code non modifié, donc non relu ; les constats de la série précédente restent valables.",
+        "fingerprint": "7ebf22c073bd",
+        "invariants": "d81ceaba8e0e"
       }
     ],
     "mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md": [

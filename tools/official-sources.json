@@ -57,8 +57,8 @@
       "applies_from": "2020-09-01",
       "applies_until": "2028-08-31",
       "replaced_by": "cycle4-2026",
-      "verified": "2026-12-13",
-      "note": "Arrêté du 17 juillet 2020 (JO du 28 juillet 2020, BO n° 31 du 30 juillet 2020, NOR MENE2018714A) : remplace les annexes de l'arrêté du 9 novembre 2015 (annexe 3 : programme du cycle 4, dont les mathématiques), applicable à la rentrée 2020. L'arrêté du 18 février 2026 supprime la partie mathématiques de l'annexe 3 classe par classe : la 3e garde ce programme jusqu'à la fin de l'année 2027-2028. Ajouté le 13 décembre 2026 pour la correction des cours de 3e (voir cycle4-2026), pas encore cité. Le 13 décembre 2026 (produit-scalaire.md, zones 3ème) : la partie mathématiques de l'annexe 3 n'est pas lisible automatiquement (texte tronqué avant les mathématiques) ; la ressource Éduscol « Espace et géométrie » du cycle 4 confirme Pythagore et les rapports trigonométriques dans le triangle rectangle comme outils de calcul, sans le mot « vecteur ». Le 13 décembre 2026 (algorithmique-boucles.md, zones 3ème) : les repères annuels de progression Éduscol du cycle 4 (non datés) donnent, sous « Écrire, mettre au point, exécuter un programme », des blocs Scratch, les boucles « répéter … fois » et « répéter jusqu'à … », l'instruction « si … alors », les variables et les programmes déclenchés par des événements ; annexe 3 toujours illisible automatiquement. 13/12/2026 (algorithmique-boucles.md, passe sources) : 4 zones 3ème conformes (Scratch, répéter n fois / jusqu'à, si alors sinon, variables)."
+      "verified": "2026-12-18",
+      "note": "Arrêté du 17 juillet 2020 (JO du 28 juillet 2020, BO n° 31 du 30 juillet 2020, NOR MENE2018714A) : remplace les annexes de l'arrêté du 9 novembre 2015 (annexe 3 : programme du cycle 4, dont les mathématiques), applicable à la rentrée 2020. L'arrêté du 18 février 2026 supprime la partie mathématiques de l'annexe 3 classe par classe : la 3e garde ce programme jusqu'à la fin de l'année 2027-2028. Ajouté le 13 décembre 2026 pour la correction des cours de 3e (voir cycle4-2026), cité par ces cours depuis le 18 décembre 2026. Le 13 décembre 2026 (produit-scalaire.md, zones 3ème) : la partie mathématiques de l'annexe 3 n'est pas lisible automatiquement (texte tronqué avant les mathématiques) ; la ressource Éduscol « Espace et géométrie » du cycle 4 confirme Pythagore et les rapports trigonométriques dans le triangle rectangle comme outils de calcul, sans le mot « vecteur ». Le 13 décembre 2026 (algorithmique-boucles.md, zones 3ème) : les repères annuels de progression Éduscol du cycle 4 (non datés) donnent, sous « Écrire, mettre au point, exécuter un programme », des blocs Scratch, les boucles « répéter … fois » et « répéter jusqu'à … », l'instruction « si … alors », les variables et les programmes déclenchés par des événements ; annexe 3 toujours illisible automatiquement. 13/12/2026 (algorithmique-boucles.md, passe sources) : 4 zones 3ème conformes (Scratch, répéter n fois / jusqu'à, si alors sinon, variables)."
     },
     {
       "id": "cycle4-2026",
@@ -66,11 +66,11 @@
       "authority": "france",
       "url": "https://www.education.gouv.fr/bo/2026/Hebdo10/MENE2602912A",
       "status": "en vigueur",
-      "applies_from": "2026-09-01",
+      "applies_from": "2028-09-01",
       "applies_until": null,
       "replaced_by": null,
-      "verified": "2026-12-06",
-      "note": "Classe de 3e à la rentrée 2026."
+      "verified": "2026-12-18",
+      "note": "Arrêté du 18 février 2026 (NOR MENE2602912A, JO du 4 mars 2026, BO n° 10 du 5 mars 2026) : applicable en 5e à la rentrée 2026-2027, en 4e à la rentrée 2027-2028 et en 3e à la rentrée 2028-2029. Corrigé le 18 décembre 2026 (demande de Timmy) : la date d'application était celle de la 5e ; jusqu'au 31 août 2028, la 3e suit cycle4-2020. Dates et contenus relevés sur les extraits officiels donnés par la recherche (la page du BO refuse la lecture automatique) : effectifs cumulés, quartiles, boîte à moustaches et relation P(A ∪ B) + P(A ∩ B) = P(A) + P(B) entrent en 3e avec ce programme."
     },
     {
       "id": "physique-chimie-cycle4-2020",

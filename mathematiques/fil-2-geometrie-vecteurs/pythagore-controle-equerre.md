@@ -11,7 +11,7 @@ resume: Dans un triangle rectangle, le carré de l'hypoténuse vaut la somme des
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Point de départ du fil** · **Sert à** : [Thalès et mise à l'échelle](thales-mise-a-lechelle.md), [repères et vecteurs](reperes-vecteurs.md) (distance entre deux points), [produit scalaire](produit-scalaire.md), [géométrie dans l'espace](geometrie-espace.md), [torseurs et statique](torseurs-statique.md)
 
-> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) · espace et géométrie : théorème de Pythagore et sa réciproque (vus en 4e, réinvestis en 3e), lignes trigonométriques dans le triangle rectangle
+> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · espace et géométrie : théorème de Pythagore et sa réciproque (vus en 4e, réinvestis en 3e), lignes trigonométriques dans le triangle rectangle
 
 # Ce que la notion représente
 

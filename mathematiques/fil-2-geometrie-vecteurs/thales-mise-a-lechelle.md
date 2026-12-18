@@ -11,7 +11,7 @@ resume: Deux droites parallèles découpent des triangles emboîtés dont tous l
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [Pythagore](pythagore-controle-equerre.md) · [proportionnalité](../fil-1-linearite/proportionnalite-fonctions.md) (fil 1) · **Sert à** : [repères et vecteurs](reperes-vecteurs.md) (colinéarité), [produit scalaire](produit-scalaire.md) (projection), [géométrie dans l'espace](geometrie-espace.md), [torseurs et statique](torseurs-statique.md)
 
-> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) · espace et géométrie : théorème de Thalès et sa réciproque, triangles semblables, agrandissement et réduction (effet sur les longueurs, les aires et les volumes)
+> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · espace et géométrie : théorème de Thalès et sa réciproque, triangles semblables, agrandissement et réduction (effet sur les longueurs, les aires et les volumes)
 
 # Ce que la notion représente
 

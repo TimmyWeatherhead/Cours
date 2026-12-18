@@ -12,7 +12,7 @@ resume: Les cours de mathématiques rangés par filière (collège, lycée, BUT,
 
 | Filière | Classes | Texte officiel |
 |---|---|---|
-| Collège | 3e | Programme du cycle 4 (BO n° 10 du 5 mars 2026) |
+| Collège | 3e | Programme du cycle 4 (BO n° 31 du 30 juillet 2020) ; nouveau programme (BO n° 10 du 5 mars 2026) en 3e à la rentrée 2028 |
 | Lycée | seconde, première, terminale | Programmes de seconde et de première (BO n° 14 du 2 avril 2026 ; première STI2D : BO spécial n° 1 du 22 janvier 2019) ; programmes de terminale (BO spécial n° 8 du 25 juillet 2019) |
 | BUT | BAC+1 à BAC+3 | Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) |
 | Classes préparatoires | BAC+1 et BAC+2 | Programmes de première année MPSI et MP2I (BO spécial n° 1 du 11 février 2021) ; programme de MP et MPI (BO n° 31 du 26 août 2021) |

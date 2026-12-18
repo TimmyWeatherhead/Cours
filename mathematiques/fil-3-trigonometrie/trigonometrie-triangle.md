@@ -11,7 +11,7 @@ resume: Dans un triangle rectangle, le cosinus, le sinus et la tangente d'un ang
 
 > **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [Pythagore](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md) (fil 2) · **Sert à** : [radians et cercle trigonométrique](radians-cercle-trigo.md) → [formules d'addition](formules-addition.md) → [nombres complexes](nombres-complexes.md) → [transmissions et vibrations](transmissions-engrenages-vibrations.md) · sert aussi au [produit scalaire](../fil-2-geometrie-vecteurs/produit-scalaire.md) (fil 2)
 
-> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) · lignes trigonométriques (cosinus, sinus, tangente) dans le triangle rectangle
+> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · lignes trigonométriques (cosinus, sinus, tangente) dans le triangle rectangle
 
 # Ce que la notion représente
 

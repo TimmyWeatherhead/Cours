@@ -11,7 +11,7 @@ resume: Décrire une série de mesures par quelques nombres : le centre (moyenne
 
 > **Fil rouge 4 (incertitude & statistiques)** · **Point de départ du fil** · **Sert à** : [probabilités simples](probabilites-simples.md), [loi normale](loi-normale-echantillonnage.md) (l'écart type devient son paramètre σ), [estimation et tests](estimation-tests-hypothese.md), [MSP et capabilité](msp-capabilite.md), [budget d'incertitude](../fil-7-dimensionnel/incertitude-gum-budget.md) (fil 7)
 
-> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 10 du 5 mars 2026) · organisation et gestion de données : moyenne, médiane, effectifs cumulés, quartiles, boîte à moustaches, étendue ; l'écart type est au programme de seconde
+> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · organisation et gestion de données : moyenne, médiane, étendue ; les effectifs cumulés, les quartiles et la boîte à moustaches sont au programme de 3e à partir de la rentrée 2028 ; l'écart type est au programme de seconde
 
 # Ce que la notion représente
 
