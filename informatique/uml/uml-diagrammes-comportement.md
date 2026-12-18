@@ -783,7 +783,7 @@ print(f"État final : {order.state}, T = {order.total_minutes} min, "
 | La vie d'un objet | états-transitions | état, `événement [garde] / effet` | Règle 4 |
 | Le bon diagramme | démarche de Roques | une question, un diagramme | Règle 5 |
 | Vérifier le sens d'une flèche | disjonction de cas | `«include»` ou `«extend»` | Exercice 1 |
-| Compter les messages d'une boucle | démonstration directe | $N = 3 \times 3 + 2 = 11$ | Exercice 2 |
+| Compter les messages d'une boucle | séquence | pour chaque branche du `alt` : passages × messages ; puis additionner les branches | Exercice 2 |
 | Prouver qu'un état est définitif | démonstration par l'absurde | aucune transition sortante | Exercice 3 |
 
 # Ressources et liens
