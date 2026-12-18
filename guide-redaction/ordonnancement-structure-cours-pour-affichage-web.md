@@ -314,7 +314,7 @@ Une situation d'atelier résolue **par étapes nommées en gras** : `**Étape 1,
 
 **Cinq pièges** (demande de Timmy, 18 décembre 2026) : exactement cinq citations, dans cet ordre : `> **Piège classique** : …`, `> **Piège n°2** : …`, `> **Piège n°3** : …`, `> **Piège n°4** : …`, `> **Piège n°5** : …` (code `maths-pieges`). Sur le site : un encadré par piège.
 
-Ce contrôle s'applique aux cours de `course_traps.folders` de `tools/format-rules.json` : un cours ou un chapitre y entre quand ses pièges sont repris. Les autres cours gardent exactement les trois premiers.
+Ce contrôle s'applique aux cours de `course_traps.folders` de `tools/format-rules.json` : un cours ou un chapitre y entre quand ses pièges sont repris. Les autres cours de maths, de physique et de résistance des matériaux gardent exactement les trois premiers. En conception industrielle, en informatique et en management de projet, rien n'est contrôlé avant que le cours soit repris.
 
 ### 5.6 Exercices corrigés
 

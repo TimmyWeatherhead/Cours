@@ -1729,7 +1729,7 @@
     "exempt_folder_names": ["parcours", "tips"]
   },
   "course_traps": {
-    "$comment": "Demande de Timmy (2026-12-18) : un cours a 5 pièges, nommés « titles » dans cet ordre. Contrôlé dans les cours de « folders » (chapitre ou fichier) : un cours y entre quand ses pièges sont repris ; les autres gardent les 3 pièges de « maths.trap_titles ». Code : maths-pieges (tools/course_traps/).",
+    "$comment": "Demande de Timmy (2026-12-18) : un cours a 5 pièges, nommés « titles » dans cet ordre. Contrôlé dans les cours de « folders » (chapitre ou fichier) : un cours y entre quand ses pièges sont repris ; les autres cours de maths, de physique et de résistance des matériaux gardent les 3 pièges de « maths.trap_titles » ; ceux des autres matières (conception, informatique, management) ne sont pas contrôlés avant d'être repris. Code : maths-pieges (tools/course_traps/).",
     "titles": ["Piège classique", "Piège n°2", "Piège n°3", "Piège n°4", "Piège n°5"],
     "folders": []
   },
