@@ -154,6 +154,32 @@ $$t_{\text{tôt}}(Y) = \max_{X \to Y} \big( t_{\text{tôt}}(X) + d(X) \big)$$
 
 Les tâches sans prédécesseur commencent à 0. On calcule de gauche à droite, dans l'ordre des flèches. La date de fin du projet est la plus grande fin de tâche.
 
+::: demonstration Pourquoi le max donne la date au plus tôt
+
+**Données.** Des tâches de durées $d(X)$ et des arcs $X \to Y$, sans circuit. On appelle calendrier **possible** une liste de dates de début $s(X) \geq 0$ qui respecte tous les arcs.
+
+**On cherche.** La plus petite date de début de chaque tâche.
+
+**Raisonnement.** Démonstration par récurrence : sans circuit, on peut ranger les tâches pour que chacune vienne après celles qui la précèdent ; on avance dans cet ordre.
+
+**Étape 1, les premières tâches.** Une tâche sans prédécesseur peut commencer à 0, et jamais avant : sa date au plus tôt est 0.
+
+**Étape 2, aucune date ne fait mieux.** On suppose le résultat vrai pour toutes les tâches $X$ qui précèdent $Y$. Dans un calendrier possible, $Y$ attend la fin de chaque $X$ :
+
+$$s(Y) \geq s(X) + d(X) \geq t_{\text{tôt}}(X) + d(X)$$
+
+C'est vrai pour chaque $X$, donc aussi pour la plus grande de ces fins :
+
+$$s(Y) \geq \max_{X \to Y} \big( t_{\text{tôt}}(X) + d(X) \big)$$
+
+**Étape 3, cette date convient.** Si $Y$ commence exactement à ce maximum, toutes les tâches qui la précèdent sont finies. La date est possible, donc c'est la plus petite.
+
+**Conclusion.** La date au plus tôt de $Y$ est la plus grande fin des tâches qui la précèdent. De proche en proche, c'est la durée du plus long chemin qui mène à $Y$.
+
+**Source.** [Lucas Létocart, *Algorithmique de graphes*, université Paris 13, partie 8.1.1, « Calendrier au plus tôt »](https://lipn.univ-paris13.fr/~toulouse/doc/SupGalilee_INFO/Cours_Algo_Graphes.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** L'assemblage E attend A (fin à 1), C (fin à 4) et D (fin à 8).
@@ -170,6 +196,34 @@ On part maintenant de la date de fin et on recule. Une tâche $X$ doit être fin
 $$t_{\text{tard}}(X) = \min_{X \to Y} \big( t_{\text{tard}}(Y) \big) - d(X)$$
 
 Les tâches sans suivante doivent finir à la date de fin du projet.
+
+::: demonstration Pourquoi le min donne la date au plus tard
+
+**Données.** Les mêmes tâches et les mêmes arcs, et une date de fin $T$ que le projet ne doit pas dépasser.
+
+**On cherche.** La plus grande date de début de chaque tâche qui permet encore de finir à $T$.
+
+**Raisonnement.** Démonstration par récurrence : on range les tâches comme pour les dates au plus tôt, et on recule depuis la dernière.
+
+**Étape 1, les dernières tâches.** Une tâche $X$ sans suivante doit finir à $T$ au plus tard :
+
+$$t_{\text{tard}}(X) = T - d(X)$$
+
+**Étape 2, aucune date ne fait mieux.** On suppose le résultat vrai pour toutes les suivantes $Y$ de $X$. Dans un calendrier qui finit à $T$, $X$ est finie quand $Y$ commence :
+
+$$s(X) + d(X) \leq s(Y) \leq t_{\text{tard}}(Y)$$
+
+C'est vrai pour chaque $Y$, donc aussi pour la plus pressée. On isole $s(X)$ :
+
+$$s(X) \leq \min_{X \to Y} \big( t_{\text{tard}}(Y) \big) - d(X)$$
+
+**Étape 3, cette date convient.** Si $X$ commence exactement à cette date, elle finit au plus tard quand sa suivante la plus pressée doit commencer. Le projet finit encore à $T$.
+
+**Conclusion.** La date au plus tard de $X$ est la plus petite date au plus tard de ses suivantes, moins sa durée.
+
+**Source.** [Lucas Létocart, *Algorithmique de graphes*, université Paris 13, partie 8.1.2, « Calendrier au plus tard »](https://lipn.univ-paris13.fr/~toulouse/doc/SupGalilee_INFO/Cours_Algo_Graphes.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -189,6 +243,38 @@ $$m(X) = t_{\text{tard}}(X) - t_{\text{tôt}}(X)$$
 C'est le nombre de jours dont la tâche peut glisser sans retarder la fin du projet (si les autres tâches restent à l'heure). Le chemin critique est formé des tâches de marge nulle :
 
 $$\text{chemin critique} = \{X : m(X) = 0\}$$
+
+::: demonstration La marge et l'enchaînement des tâches critiques
+
+**Données.** Les dates au plus tôt et au plus tard d'un projet qui finit à $T$, la plus petite fin possible.
+
+**On cherche.** Le plus grand retard permis sur une tâche, et la preuve que des tâches de marge nulle s'enchaînent du début à la fin.
+
+**Raisonnement.** Démonstration directe : on écrit la condition sur le retard, puis on remonte le projet depuis sa dernière tâche.
+
+**Étape 1, le retard permis.** La tâche $X$ commence avec un retard $r$. Le projet finit encore à $T$ tant que ce début ne dépasse pas la date au plus tard :
+
+$$t_{\text{tôt}}(X) + r \leq t_{\text{tard}}(X)$$
+
+On isole $r$, et on reconnaît la marge :
+
+$$r \leq t_{\text{tard}}(X) - t_{\text{tôt}}(X) = m(X)$$
+
+**Étape 2, la dernière tâche.** Une tâche qui finit à $T$ au plus tôt doit aussi finir à $T$ au plus tard : sa marge est nulle.
+
+**Étape 3, on remonte d'une tâche.** Soit $Y$ une tâche de marge nulle, qui ne commence pas à 0. On choisit $X$, celle dont la fin donne le maximum : $t_{\text{tôt}}(Y) = t_{\text{tôt}}(X) + d(X)$. La règle du min donne :
+
+$$t_{\text{tard}}(X) \leq t_{\text{tard}}(Y) - d(X) = t_{\text{tôt}}(Y) - d(X) = t_{\text{tôt}}(X)$$
+
+Une date au plus tard n'est jamais avant la date au plus tôt. Les deux dates de $X$ sont donc égales :
+
+$$m(X) = 0$$
+
+**Conclusion.** La marge est le plus grand retard sans effet sur la fin. En remontant ainsi jusqu'à la date 0, on trouve toujours un chemin de tâches critiques sans trou : c'est le chemin critique.
+
+**Source.** [Lucas Létocart, *Algorithmique de graphes*, université Paris 13, chapitre 8, définitions 5 à 7](https://lipn.univ-paris13.fr/~toulouse/doc/SupGalilee_INFO/Cours_Algo_Graphes.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -298,6 +384,10 @@ On vérifie que c'est le plus long chemin : A → E → F dure 1 + 3 + 1 = 5 jou
 > **Piège n°2** : confondre le chemin le plus long en durée et en nombre de tâches. C'est la **somme des durées** qui compte. Trois contrôles d'un jour, en parallèle de B et D, dureraient 3 jours, moins que les 8 jours de B → D : cette chaîne ne serait pas critique malgré ses 3 tâches.
 
 > **Piège n°3** : croire que deux tâches qui se suivent ont chacune leur marge. Si X puis Y, sur une branche non critique, ont chacune 4 jours de marge, ce sont **les mêmes** 4 jours. Si X prend 4 jours de retard, Y n'a plus aucune marge. Après chaque retard, on refait le calcul des dates.
+
+> **Piège n°4** : additionner toutes les durées. Dans l'exemple, la somme vaut $1 + 6 + 4 + 2 + 3 + 1 = 17$ jours, alors que le projet en dure 12 : A et C avancent pendant l'usinage du carter. La durée du projet est celle du **plus long chemin**, pas le total du travail.
+
+> **Piège n°5** : accélérer une tâche qui a de la marge. Ramener C de 4 à 2 jours ne change pas la livraison : l'assemblage attend toujours le carter jusqu'au jour 8. On dépense pour rien. Seule une tâche critique raccourcit le projet, et il faut refaire les dates ensuite, car le chemin critique peut changer.
 
 # Exercices corrigés
 
@@ -460,6 +550,14 @@ Dans le réducteur de l'exemple, deux incidents sont possibles.
 
 **Raisonnement.** Raisonnement par disjonction de cas : un retard sur la tâche critique B, puis un retard sur la tâche C qui a de la marge.
 
+L'assemblage E attend les trois branches :
+
+$$t_{\text{tôt}}(E) = \max\big(d(A) \,;\, d(C) \,;\, d(B) + d(D)\big)$$
+
+$T$ ajoute les durées de E et de F, et un retard $r$ réduit la marge de C :
+
+$$T = t_{\text{tôt}}(E) + d(E) + d(F) \qquad m'(C) = m(C) - r$$
+
 Avec B à 7 jours, D commence à 7. E attend A, C et D :
 
 $$t_{\text{tôt}}(E) = \max(0 + 1 \,;\, 0 + 4 \,;\, 7 + 2) = 9$$
@@ -478,7 +576,7 @@ $$8 + 3 + 1 = 12$$
 
 Le retard de C, de $7 - 4 = 3$ jours, consomme une partie de sa marge $m(C) = 4$ :
 
-$$m'(C) = m(C) - (7 - 4) = 4 - 3 = 1$$
+$$m'(C) = 4 - 3 = 1$$
 
 **Conclusion.** Un jour de retard sur B, critique, retarde la livraison à 13 jours ; trois jours de retard sur C sont absorbés et la livraison reste à 12 jours.
 
@@ -698,6 +796,10 @@ La durée du projet est celle de la plus longue branche avant E, plus E et F :
 
 $$T = \max\big(d(A) \,;\, d(C) \,;\, d(B) + d(D)\big) + d(E) + d(F)$$
 
+Tant que la branche du carter reste la plus longue, la marge de C est l'écart entre les deux branches :
+
+$$m(C) = d(B) + d(D) - d(C)$$
+
 Pour gagner 2 jours, il faut que $d(B) + d(D)$ passe de 8 à 6 jours, puisque A (1 jour) et C (4 jours) restent en dessous. D ne peut gagner qu'un jour : il n'y a que deux plans, D et un jour sur B, ou deux jours sur B.
 
 Avec D réduit à 1 jour et B réduit à 5 jours :
@@ -724,9 +826,9 @@ Le coût passe à :
 
 $$400 + 2 \times 800 = 2\,000 \text{ €}$$
 
-La marge de C devient l'écart entre les deux branches :
+La marge de C devient :
 
-$$m(C) = \big(d(B) + d(D)\big) - d(C) = (4 + 1) - 4 = 1$$
+$$m(C) = (4 + 1) - 4 = 1$$
 
 **Conclusion.** Le plan le moins cher pour 10 jours coûte 1 200 € (D puis un jour sur B) ; 9 jours coûtent 2 000 €, et C n'a plus qu'1 jour de marge.
 
@@ -786,11 +888,23 @@ La méthode PERT probabiliste estime la durée moyenne d'une tâche par $\mu = (
 
 **Raisonnement.** Démonstration directe : on additionne les moyennes et les variances le long du chemin critique ; on centre et on réduit pour lire la probabilité ; la pénalité vaut 2 000 € avec cette probabilité, 0 sinon.
 
-**Étape 1, la tâche B.**
+**Étape 1, les formules.** Une tâche de durées optimiste $a$, probable $m$ et pessimiste $b$ a pour moyenne et pour écart type :
+
+$$\mu = \frac{a + 4m + b}{6} \qquad \sigma = \frac{b - a}{6}$$
+
+Le long du chemin critique, les moyennes s'additionnent, et les variances aussi si les tâches sont indépendantes :
+
+$$\mu_T = \sum \mu \qquad \sigma_T^2 = \sum \sigma^2$$
+
+Pour un délai $t$ et une pénalité $K$, on centre et on réduit, puis on calcule la pénalité moyenne :
+
+$$z = \frac{t - \mu_T}{\sigma_T} \qquad E = K \, P(T > t) = K \, \big(1 - \Phi(z)\big)$$
+
+**Étape 2, la tâche B.**
 
 $$\mu_B = \frac{5 + 4 \times 6 + 9}{6} = \frac{38}{6} \approx 6{,}33 \qquad \sigma_B = \frac{9 - 5}{6} = \frac{2}{3}$$
 
-**Étape 2, le chemin critique.** On additionne les moyennes :
+**Étape 3, le chemin critique.** On additionne les moyennes :
 
 $$\mu_T = \frac{38}{6} + 2 + 3 + 1 = \frac{37}{3} \approx 12{,}33$$
 
@@ -798,21 +912,21 @@ Puis les variances :
 
 $$\sigma_T^2 = \frac{4}{9} + \frac{1}{9} + \frac{1}{9} + 0 = \frac{2}{3} \qquad \sigma_T \approx 0{,}816$$
 
-**Étape 3, la probabilité de retard.** On centre et on réduit :
+**Étape 4, la probabilité de retard.** On centre et on réduit :
 
 $$z = \frac{13 - 37/3}{0{,}816} \approx 0{,}82 \qquad P(T > 13) = 1 - \Phi(0{,}82) \approx 0{,}21$$
 
-**Étape 4, l'espérance de la pénalité.** La pénalité vaut 2 000 € avec la probabilité 0,207, et 0 sinon :
+**Étape 5, l'espérance de la pénalité.** La pénalité vaut 2 000 € avec la probabilité 0,207, et 0 sinon :
 
 $$E = 2\,000 \times 0{,}207 \approx 414 \text{ €}$$
 
-**Étape 5, avec heures supplémentaires.** $\mu_B$ perd 1 jour et $\sigma_B$ ne change pas :
+**Étape 6, avec heures supplémentaires.** $\mu_B$ perd 1 jour et $\sigma_B$ ne change pas :
 
 $$\mu_T = \frac{34}{3} \approx 11{,}33 \qquad z = \frac{13 - 34/3}{0{,}816} \approx 2{,}04 \qquad P(T > 13) \approx 0{,}021$$
 
 La pénalité moyenne tombe à $2\,000 \times 0{,}021 \approx 41$ €.
 
-**Étape 6, les coûts moyens.** Sans heures supplémentaires : 414 €. Avec : $800 + 41 = 841$ €.
+**Étape 7, les coûts moyens.** Sans heures supplémentaires : 414 €. Avec : $800 + 41 = 841$ €.
 
 **Conclusion.** Le risque de retard passe de 21 % à 2 %, mais le coût moyen passe de 414 € à 841 € : les heures supplémentaires ne valent pas leur prix.
 

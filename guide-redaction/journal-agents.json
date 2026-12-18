@@ -22812,6 +22812,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "d06fdc6a8ba7",
         "invariants": "adbbe77a03ac"
+      },
+      {
+        "agent": "schemas",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte autour des dessins : aucun dessin modifié, conclusions et valeurs des exercices inchangées, donc toujours conformes aux dessins ; dessins non réaffichés.",
+        "fingerprint": "fccc59715439",
+        "invariants": "55548bd4ff93",
+        "drawings": "b45cabecae75"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Reprise du 18 décembre 2026 : preuve sourcée sous chaque formule (documents universitaires lus avant d'être cités), pièges n°4 et n°5. Relecture des démonstrations réécrites : formules en symboles avant les valeurs, étapes justifiées ; valeurs des passages repris recalculées ; affichage KaTeX sans erreur.",
+        "fingerprint": "fccc59715439",
+        "invariants": "55548bd4ff93"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
+        "fingerprint": "fccc59715439",
+        "invariants": "55548bd4ff93"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/gestion-stocks-wilson.md": [
@@ -23607,6 +23635,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "3fe0e54b0165",
         "invariants": "158e6d4a3763"
+      },
+      {
+        "agent": "schemas",
+        "pass": 11,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte autour des dessins : aucun dessin modifié, conclusions et valeurs des exercices inchangées, donc toujours conformes aux dessins ; dessins non réaffichés.",
+        "fingerprint": "83451fdc5a2a",
+        "invariants": "8a20915e797e",
+        "drawings": "09349585c985"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 20,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Reprise du 18 décembre 2026 : preuve sourcée sous chaque formule (documents universitaires lus avant d'être cités), pièges n°4 et n°5. Relecture des démonstrations réécrites : formules en symboles avant les valeurs, étapes justifiées ; valeurs des passages repris recalculées ; affichage KaTeX sans erreur.",
+        "fingerprint": "83451fdc5a2a",
+        "invariants": "8a20915e797e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 23,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
+        "fingerprint": "83451fdc5a2a",
+        "invariants": "8a20915e797e"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-applications-industrielles.md": [
@@ -24284,6 +24340,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "7f686b423104",
         "invariants": "17a7c2e16262"
+      },
+      {
+        "agent": "schemas",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte autour des dessins : aucun dessin modifié, conclusions et valeurs des exercices inchangées, donc toujours conformes aux dessins ; dessins non réaffichés.",
+        "fingerprint": "c8114e2f5a03",
+        "invariants": "6a39fc3ebfb6",
+        "drawings": "79daab6e6c76"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Reprise du 18 décembre 2026 : preuve sourcée sous chaque formule (documents universitaires lus avant d'être cités), pièges n°4 et n°5. Relecture des démonstrations réécrites : formules en symboles avant les valeurs, étapes justifiées ; valeurs des passages repris recalculées ; affichage KaTeX sans erreur.",
+        "fingerprint": "c8114e2f5a03",
+        "invariants": "6a39fc3ebfb6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
+        "fingerprint": "c8114e2f5a03",
+        "invariants": "6a39fc3ebfb6"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-chaines-cycles-euler.md": [
@@ -24896,6 +24980,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "a5fc29b4ba98",
         "invariants": "5975f04cbdd5"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte autour des dessins : aucun dessin modifié, conclusions et valeurs des exercices inchangées, donc toujours conformes aux dessins ; dessins non réaffichés.",
+        "fingerprint": "051015e64c3f",
+        "invariants": "047aba62ce8a",
+        "drawings": "a9ed365bdd25"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Reprise du 18 décembre 2026 : preuve sourcée sous chaque formule (documents universitaires lus avant d'être cités), pièges n°4 et n°5. Relecture des démonstrations réécrites : formules en symboles avant les valeurs, étapes justifiées ; valeurs des passages repris recalculées ; affichage KaTeX sans erreur.",
+        "fingerprint": "051015e64c3f",
+        "invariants": "047aba62ce8a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
+        "fingerprint": "051015e64c3f",
+        "invariants": "047aba62ce8a"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-modeles-relations.md": [
@@ -25481,6 +25593,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "d78f6a83eec3",
         "invariants": "6278decd1841"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte autour des dessins : aucun dessin modifié, conclusions et valeurs des exercices inchangées, donc toujours conformes aux dessins ; dessins non réaffichés.",
+        "fingerprint": "64206d3237d2",
+        "invariants": "8078f33f7f74",
+        "drawings": "63958219c78a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Reprise du 18 décembre 2026 : preuve sourcée sous chaque formule (documents universitaires lus avant d'être cités), pièges n°4 et n°5. Relecture des démonstrations réécrites : formules en symboles avant les valeurs, étapes justifiées ; valeurs des passages repris recalculées ; affichage KaTeX sans erreur.",
+        "fingerprint": "64206d3237d2",
+        "invariants": "8078f33f7f74"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
+        "fingerprint": "64206d3237d2",
+        "invariants": "8078f33f7f74"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-ordonnancement-pert.md": [
@@ -26158,6 +26298,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "4b61add9f535",
         "invariants": "cf7b18131261"
+      },
+      {
+        "agent": "schemas",
+        "pass": 10,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte autour des dessins : aucun dessin modifié, conclusions et valeurs des exercices inchangées, donc toujours conformes aux dessins ; dessins non réaffichés.",
+        "fingerprint": "20d707c96a34",
+        "invariants": "548a7b236408",
+        "drawings": "9ee37796dc06"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Reprise du 18 décembre 2026 : preuve sourcée sous chaque formule (documents universitaires lus avant d'être cités), pièges n°4 et n°5. Relecture des démonstrations réécrites : formules en symboles avant les valeurs, étapes justifiées ; valeurs des passages repris recalculées ; affichage KaTeX sans erreur.",
+        "fingerprint": "20d707c96a34",
+        "invariants": "548a7b236408"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
+        "fingerprint": "20d707c96a34",
+        "invariants": "548a7b236408"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-pondere-dijkstra.md": [
@@ -26827,6 +26995,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "61fba80b3335",
         "invariants": "c8de252f3cf6"
+      },
+      {
+        "agent": "schemas",
+        "pass": 11,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte autour des dessins : aucun dessin modifié, conclusions et valeurs des exercices inchangées, donc toujours conformes aux dessins ; dessins non réaffichés.",
+        "fingerprint": "21f4d91a2366",
+        "invariants": "609e966d28a1",
+        "drawings": "818436c7c6a4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Reprise du 18 décembre 2026 : preuve sourcée sous chaque formule (documents universitaires lus avant d'être cités), pièges n°4 et n°5. Relecture des démonstrations réécrites : formules en symboles avant les valeurs, étapes justifiées ; valeurs des passages repris recalculées ; affichage KaTeX sans erreur.",
+        "fingerprint": "21f4d91a2366",
+        "invariants": "609e966d28a1"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
+        "fingerprint": "21f4d91a2366",
+        "invariants": "609e966d28a1"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/programmation-lineaire.md": [
@@ -27758,6 +27954,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "5cfb1768bc2e",
         "invariants": "4fb9d1e5bc0f"
+      },
+      {
+        "agent": "schemas",
+        "pass": 12,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte autour des dessins : aucun dessin modifié, conclusions et valeurs des exercices inchangées, donc toujours conformes aux dessins ; dessins non réaffichés.",
+        "fingerprint": "4fff8ad3f577",
+        "invariants": "6f9efa23b506",
+        "drawings": "6163a1f2df50"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 23,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Reprise du 18 décembre 2026 : preuve sourcée sous chaque formule (documents universitaires lus avant d'être cités), pièges n°4 et n°5. Relecture des démonstrations réécrites : formules en symboles avant les valeurs, étapes justifiées ; valeurs des passages repris recalculées ; affichage KaTeX sans erreur.",
+        "fingerprint": "4fff8ad3f577",
+        "invariants": "6f9efa23b506"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 26,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
+        "fingerprint": "4fff8ad3f577",
+        "invariants": "6f9efa23b506"
       }
     ],
     "mathematiques/fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md": [
@@ -37137,6 +37361,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "c256685751fe",
         "invariants": "3877eca3df76"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte autour des dessins : aucun dessin modifié, conclusions et valeurs des exercices inchangées, donc toujours conformes aux dessins ; dessins non réaffichés.",
+        "fingerprint": "859d5c8e7798",
+        "invariants": "401596de41a7",
+        "drawings": "30c9e032d0b8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Reprise du 18 décembre 2026 : preuve sourcée sous chaque formule (documents universitaires lus avant d'être cités), pièges n°4 et n°5. Relecture des démonstrations réécrites : formules en symboles avant les valeurs, étapes justifiées ; valeurs des passages repris recalculées ; affichage KaTeX sans erreur.",
+        "fingerprint": "859d5c8e7798",
+        "invariants": "401596de41a7"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
+        "fingerprint": "859d5c8e7798",
+        "invariants": "401596de41a7"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-centralite-pagerank.md": [
@@ -37594,6 +37846,34 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "538cedacbcf1",
         "invariants": "5227f330f643"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Reprise du texte autour des dessins. Seul cen-fiches.svg change : part de F2 0,222 au lieu de 0,223 (valeur calculée 0,2225) ; dessin affiché et relu.",
+        "fingerprint": "88e1e76ec372",
+        "invariants": "62779a9d00b3",
+        "drawings": "08c5cef26566"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Reprise du 18 décembre 2026 : preuve sourcée sous chaque formule (documents universitaires lus avant d'être cités), pièges n°4 et n°5. Relecture des démonstrations réécrites : formules en symboles avant les valeurs, étapes justifiées ; valeurs des passages repris recalculées ; affichage KaTeX sans erreur.",
+        "fingerprint": "88e1e76ec372",
+        "invariants": "62779a9d00b3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-18",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
+        "fingerprint": "88e1e76ec372",
+        "invariants": "62779a9d00b3"
       }
     ],
     "management-de-projet/fil-1-predictif/contrats-achats.md": [

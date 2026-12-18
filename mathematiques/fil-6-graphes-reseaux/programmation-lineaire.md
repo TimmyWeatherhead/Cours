@@ -175,6 +175,45 @@ $$\max \; Z = 30x + 20y \quad \text{sous} \quad 2x + y \leq 100 \,;\; x + y \leq
 
 Pour tracer une contrainte, on trace sa **frontière**, la droite où l'inéquation devient une égalité, puis on cherche le bon côté. Le test le plus simple est l'origine $O(0 \,;\, 0)$ : si elle vérifie l'inéquation, son côté est autorisé.
 
+::: demonstration Pourquoi tester un seul point suffit
+
+**Données.** Une contrainte $a x + b y \leq c$, où $a$ et $b$ ne sont pas tous les deux nuls, et sa frontière, la droite $a x + b y = c$.
+
+**On cherche.** À montrer que tous les points d'un même côté de la droite se comportent de la même façon.
+
+**Raisonnement.** Démonstration par l'absurde : on suppose que deux points du même côté donnent des réponses opposées.
+
+**Étape 1, l'écart à la frontière.** Pour un point $M(x \,;\, y)$, on pose :
+
+$$e(M) = a x + b y - c$$
+
+Le point est sur la frontière quand $e(M) = 0$, et il vérifie la contrainte quand $e(M) \leq 0$.
+
+**Étape 2, deux points opposés.** On suppose que $M$ et $N$ sont du même côté, avec $e(M) < 0$ et $e(N) > 0$. On va de $M$ à $N$ en ligne droite.
+
+:::: calcul L'écart le long du segment
+- [3] Un point $R$ du segment a pour coordonnées celles de $M$ et de $N$, mélangées avec un nombre $s$ entre 0 et 1 :
+
+  $$R = (1 - s) \, M + s \, N$$
+
+- [4] On remplace dans l'écart, et on regroupe les termes de $M$ et ceux de $N$ :
+
+  $$e(R) = (1 - s) \, e(M) + s \, e(N)$$
+
+- [1] C'est une fonction affine de $s$, négative en 0 et positive en 1. Elle s'annule donc entre les deux :
+
+  $$s_0 = \frac{-e(M)}{e(N) - e(M)}$$
+
+::::
+
+**Étape 3, la contradiction.** Le point obtenu pour $s_0$ est sur la frontière : le segment la traverse. $M$ et $N$ ne sont donc pas du même côté.
+
+**Conclusion.** Tous les points d'un même côté donnent la même réponse. Un seul test, par exemple celui de l'origine quand elle n'est pas sur la droite, désigne le bon côté.
+
+**Source.** [Jean-François Scheid, *Recherche opérationnelle, chapitre 1 : Programmation linéaire*, université de Lorraine, partie I, pour la forme générale du problème](https://scheid.perso.math.cnrs.fr/Enseignement/IMSD/chap1PL_2026.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** La frontière bleue $2x + y = 100$ passe par $(0 \,;\, 100)$ et $(50 \,;\, 0)$.
@@ -198,6 +237,37 @@ $$y = 60 - 40 = 20$$
 
 Les autres sommets sont sur les axes : $O(0 \,;\, 0)$, $P(0 \,;\, 60)$ où la frontière de la matière coupe l'axe des $y$, et $Q(50 \,;\, 0)$ où la frontière du tour coupe l'axe des $x$. Il faut vérifier chaque sommet dans **toutes** les contraintes : $(0 \,;\, 100)$, croisement du tour avec l'axe des $y$, demande 100 kg de matière, il est hors de la région.
 
+::: demonstration Les coordonnées d'un sommet
+
+**Données.** Deux frontières $a_{11} x + a_{12} y = b_1$ et $a_{21} x + a_{22} y = b_2$. On note $\delta = a_{11} a_{22} - a_{12} a_{21}$.
+
+**On cherche.** Leur point commun, quand il existe et qu'il est unique.
+
+**Raisonnement.** Démonstration directe : on élimine une inconnue, puis l'autre, par combinaison des deux équations.
+
+:::: calcul Résoudre le système en symboles
+- [3] On multiplie la première équation par $a_{22}$ et la seconde par $a_{12}$, puis on soustrait. Les termes en $y$ s'annulent :
+
+  $$(a_{11} a_{22} - a_{12} a_{21}) \, x = b_1 a_{22} - b_2 a_{12}$$
+
+- [4] On multiplie la seconde par $a_{11}$ et la première par $a_{21}$, puis on soustrait. Les termes en $x$ s'annulent :
+
+  $$(a_{11} a_{22} - a_{12} a_{21}) \, y = b_2 a_{11} - b_1 a_{21}$$
+
+- [1] Si $\delta \neq 0$, on divise :
+
+  $$x = \frac{b_1 a_{22} - b_2 a_{12}}{\delta} \qquad y = \frac{b_2 a_{11} - b_1 a_{21}}{\delta}$$
+
+::::
+
+Si $\delta = 0$, les deux droites sont parallèles : elles ne donnent aucun sommet.
+
+**Conclusion.** Deux frontières non parallèles se croisent en un seul point. C'est un sommet de la région s'il vérifie aussi **toutes** les autres contraintes.
+
+**Source.** [Jean-François Scheid, *Recherche opérationnelle, chapitre 1 : Programmation linéaire*, université de Lorraine, partie III, théorème sur les solutions de base et les sommets](https://scheid.perso.math.cnrs.fr/Enseignement/IMSD/chap1PL_2026.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** La région verte est le quadrilatère $OPSQ$.
@@ -218,6 +288,41 @@ Sa pente est :
 $$-\frac{30}{20} = -1{,}5$$
 
 Toutes ces droites sont parallèles ; quand $k$ augmente, la droite s'éloigne de l'origine. Le maximum est atteint au dernier point de la région touché. Comme la pente de la droite de profit ($-1{,}5$) est entre celle de la matière ($-1$) et celle du tour ($-2$), ce dernier point est le sommet où ces deux frontières se croisent, $S$.
+
+::: demonstration Pourquoi un sommet est toujours optimal
+
+**Données.** Un objectif $Z = c_1 x + c_2 y$ et une région polygonale bornée, intérieur et bords compris.
+
+**On cherche.** À montrer que le maximum de $Z$ est atteint en un sommet.
+
+**Raisonnement.** Démonstration directe : on part d'un point quelconque de la région, et on avance sans jamais perdre de profit.
+
+**Étape 1, le profit sur un segment.**
+
+:::: calcul Le meilleur point d'un segment est un de ses bouts
+- [3] Un point $R$ du segment $[MN]$ s'écrit avec un nombre $s$ entre 0 et 1 :
+
+  $$R = (1 - s) \, M + s \, N$$
+
+- [4] Le profit se mélange de la même façon, car $Z$ ne contient ni carré ni produit de $x$ et $y$ :
+
+  $$Z(R) = (1 - s) \, Z(M) + s \, Z(N)$$
+
+- [1] Cette moyenne pondérée ne dépasse pas le plus grand des deux profits :
+
+  $$Z(R) \leq \max\big(Z(M) \,;\, Z(N)\big)$$
+
+::::
+
+**Étape 2, de l'intérieur au bord.** Par un point de la région, on trace une droite. Elle coupe la région selon un segment dont les bouts sont sur le bord. L'un des deux bouts fait au moins aussi bien.
+
+**Étape 3, du bord au sommet.** Ce bout est sur une arête, dont les extrémités sont des sommets. L'un des deux fait encore au moins aussi bien.
+
+**Conclusion.** Pour tout plan possible, un sommet rapporte au moins autant. Les sommets sont en nombre fini : il suffit de calculer $Z$ à chacun et de garder le meilleur.
+
+**Source.** [Jean-François Scheid, *Recherche opérationnelle, chapitre 1 : Programmation linéaire*, université de Lorraine, partie III, théorème, point 2](https://scheid.perso.math.cnrs.fr/Enseignement/IMSD/chap1PL_2026.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -243,6 +348,39 @@ $$x = 110 - 60 = 50 \qquad y = 60 - 50 = 10$$
 $$Z = 30 \times 50 + 20 \times 10 = 1\,700 \text{ €}$$
 
 $$\text{prix dual du tour} = \frac{1\,700 - 1\,600}{110 - 100} = 10 \text{ € par heure}$$
+
+::: demonstration Pourquoi le prix dual est constant
+
+**Données.** Un objectif $Z = c_1 x + c_2 y$, un sommet optimal au croisement de deux frontières de seconds membres $b_1$ et $b_2$, et $\delta = a_{11} a_{22} - a_{12} a_{21}$, non nul.
+
+**On cherche.** La variation de $Z$ quand la première ressource passe de $b_1$ à $b_1 + h$.
+
+**Raisonnement.** Démonstration directe : on suit le déplacement du sommet, puis celui du profit, tant que le sommet reste le croisement des deux mêmes frontières.
+
+:::: calcul Du déplacement du sommet au gain
+- [3] Dans les formules du sommet, seul $b_1$ change. Les coordonnées varient de :
+
+  $$\Delta x = \frac{a_{22}}{\delta} \, h \qquad \Delta y = -\frac{a_{21}}{\delta} \, h$$
+
+- [4] Le profit varie de $c_1$ fois la première, plus $c_2$ fois la seconde :
+
+  $$\Delta Z = c_1 \, \Delta x + c_2 \, \Delta y$$
+
+- [4] On remplace et on met $h$ en facteur :
+
+  $$\Delta Z = \frac{c_1 a_{22} - c_2 a_{21}}{\delta} \, h$$
+
+- [1] On divise par $\Delta b = h$ :
+
+  $$\frac{\Delta Z}{\Delta b} = \frac{c_1 a_{22} - c_2 a_{21}}{\delta}$$
+
+::::
+
+**Conclusion.** Le prix dual ne dépend pas de $h$ : chaque unité ajoutée rapporte la même somme, tant que le sommet optimal reste le croisement des deux mêmes frontières.
+
+**Source.** [Jean-François Scheid, *Recherche opérationnelle, chapitre 1 : Programmation linéaire*, université de Lorraine, partie IV, « Dualité », pour le problème dual et ses prix](https://scheid.perso.math.cnrs.fr/Enseignement/IMSD/chap1PL_2026.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -371,6 +509,10 @@ print(f"meilleur plan : {best[0]:g} pièces A et {best[1]:g} pièces B")
 > **Piège n°2** : oublier $x \geq 0$ et $y \geq 0$. Ce sont des contraintes à part entière : on ne fabrique pas $-10$ pièces. Sans elles, la « région » s'étend dans les quantités négatives, et le sommet $Q(50 \,;\, 0)$, qui est sur l'axe des $x$, n'existerait pas.
 
 > **Piège n°3** : choisir la pièce la plus rentable sur une seule ressource. Par heure de tour, B rapporte 20 € et A 15 €. Mais 60 kg de matière ne donnent que 60 pièces B, pour 1 200 €, avec 40 heures de tour vides. Seul le calcul aux sommets donne le bon plan.
+
+> **Piège n°4** : arrondir un sommet sans vérifier. Avec $2x + y \leq 100$ et $x + 2y \leq 100$, le croisement donne environ 33,3 pièces de chaque. Le plan $(34 \,;\, 34)$ demande $2 \times 34 + 34 = 102$ : il est impossible. On essaie les points entiers voisins **dans** la région, ici $(33 \,;\, 33)$, $(34 \,;\, 32)$ ou $(32 \,;\, 34)$, et on compare $Z$.
+
+> **Piège n°5** : utiliser le prix dual trop loin. Dans l'exercice 3, une heure de tour rapporte 10 €, mais seulement jusqu'à 20 heures de plus. Pour 40 heures, on gagne 200 €, pas 400 € : la matière manque, et le sommet optimal change. Un prix dual s'annonce toujours avec sa plage de validité.
 
 # Exercices corrigés
 
@@ -595,31 +737,42 @@ Dans l'atelier de l'exemple, le plan optimal est 40 A et 20 B, pour 1 600 €. U
 
 **Données.** Frontières $2x + y = 100 + h$ et $x + y = 60$ ; profit $Z = 30x + 20y$ ; heure achetée 12 €.
 
+**On cherche.** Le gain apporté par $h$ heures de tour, sa limite, et le bilan d'une heure achetée.
+
 **Raisonnement.** Démonstration directe : on résout le système des deux frontières en fonction de $h$, puis on reporte dans le profit.
 
-On soustrait la seconde frontière à la première :
+**Étape 1, le profit en fonction de $h$.**
 
-$$x = 100 + h - 60 = 40 + h$$
+:::: calcul Le sommet déplacé et son profit
+- [3] On soustrait la seconde frontière à la première :
 
-On en déduit $y$ :
+  $$x = 100 + h - 60 = 40 + h$$
 
-$$y = 60 - (40 + h) = 20 - h$$
+- [3] On en déduit $y$ :
 
-On remplace dans le profit :
+  $$y = 60 - (40 + h) = 20 - h$$
 
-$$Z = 30(40 + h) + 20(20 - h)$$
+- [4] On remplace dans le profit :
 
-On développe et on regroupe :
+  $$Z = 30(40 + h) + 20(20 - h)$$
 
-$$Z = 1\,600 + 10h$$
+- [4] On développe :
 
-Le plan reste possible tant que $y \geq 0$ :
+  $$Z = 1\,200 + 30h + 400 - 20h$$
+
+- [1] On regroupe :
+
+  $$Z = 1\,600 + 10h$$
+
+::::
+
+**Étape 2, la limite.** Le plan reste possible tant que $y \geq 0$ :
 
 $$20 - h \geq 0, \quad \text{soit} \quad h \leq 20$$
 
 Les pentes ne dépendent pas de $h$ : celle du profit, $-1{,}5$, reste entre celle de la matière, $-1$, et celle du tour, $-2$. Tant qu'il existe, ce croisement reste donc le sommet optimal.
 
-Le bilan d'une heure achetée vaut :
+**Étape 3, le bilan.** Une heure achetée rapporte 10 € et coûte 12 € :
 
 $$10 - 12 = -2$$
 
@@ -1016,7 +1169,15 @@ for market in (50, 70):
 
 **Raisonnement.** Démonstration directe : on calcule les sommets une fois, car la hausse ne touche pas aux heures ; seul l'objectif change, et on compare l'objectif aux sommets.
 
-**Étape 1, le sommet entre les deux frontières.** On soustrait la seconde équation de la première :
+**Étape 1, les formules.** Un produit $j$ vendu $P_j$, avec $A_j$ euros d'acier et une hausse $t$, laisse la marge $m_j$. Le profit additionne les deux marges :
+
+$$m_j = P_j - A_j (1 + t) \qquad Z = m_1 \, x + m_2 \, y$$
+
+Les deux marges sont égales pour la hausse :
+
+$$t_0 = \frac{(P_1 - A_1) - (P_2 - A_2)}{A_1 - A_2}$$
+
+**Étape 2, le sommet entre les deux frontières.** On soustrait la seconde équation de la première :
 
 $$(2x + y) - (x + y) = 80 - 50$$
 
@@ -1024,29 +1185,29 @@ On trouve $x$, puis $y$ :
 
 $$x = 30 \qquad y = 50 - 30 = 20$$
 
-**Étape 2, le profit avant la hausse.**
+**Étape 3, le profit avant la hausse.**
 
 $$Z(30 \,;\, 20) = 200 \times 30 + 150 \times 20 = 9\,000$$
 
 Les autres sommets donnent $150 \times 50 = 7\,500$ et $200 \times 40 = 8\,000$, plus petits.
 
-**Étape 3, les marges après la hausse.** On multiplie le coût de l'acier par 1,25 :
+**Étape 4, les marges après la hausse.** On multiplie le coût de l'acier par 1,25 :
 
 $$550 - 350 \times 1{,}25 = 112{,}5 \qquad 250 - 100 \times 1{,}25 = 125$$
 
-**Étape 4, le profit après la hausse.**
+**Étape 5, le profit après la hausse.**
 
 $$Z(0 \,;\, 50) = 125 \times 50 = 6\,250 \qquad Z(30 \,;\, 20) = 112{,}5 \times 30 + 125 \times 20 = 5\,875$$
 
 Le sommet $(40 \,;\, 0)$ donne $112{,}5 \times 40 = 4\,500$. La perte en gardant l'ancien plan vaut $6\,250 - 5\,875 = 375$ €.
 
-**Étape 5, le seuil.** Les deux plans se valent quand $30a + 20b = 50b$, c'est-à-dire quand les marges $a$ du portail et $b$ de la grille sont égales :
+**Étape 6, le seuil.** Les deux plans se valent quand $30a + 20b = 50b$, c'est-à-dire quand les marges $a$ du portail et $b$ de la grille sont égales :
 
 $$200 - 350t = 150 - 100t$$
 
-On regroupe les termes en $t$ :
+La formule de l'étape 1 donne :
 
-$$50 = 250t \qquad t = 0{,}2$$
+$$t_0 = \frac{200 - 150}{350 - 100} = 0{,}2$$
 
 Pour $t > 0{,}2$, la marge d'un portail est plus petite que celle d'une grille, et $(0 \,;\, 50)$ devient le meilleur sommet.
 

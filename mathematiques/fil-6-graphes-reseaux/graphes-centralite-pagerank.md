@@ -174,6 +174,45 @@ La proximité utilise les distances $d(v, w)$ données par le [parcours en large
 
 $$C_P(v) = \frac{n - 1}{\displaystyle\sum_{w \ne v} d(v, w)}$$
 
+::: demonstration Pourquoi ces deux centralités restent entre 0 et 1
+
+**Données.** Un graphe connexe à $n$ sommets, avec $n \geq 2$ et au plus une liaison entre deux sommets.
+
+**On cherche.** Les valeurs possibles de $C_D(v)$ et de $C_P(v)$, et le sens de $C_P(v)$.
+
+**Raisonnement.** Démonstration directe : on encadre le degré, puis la somme des distances.
+
+**Étape 1, le degré.** Le graphe est connexe, donc $v$ a au moins un voisin ; il en a au plus $n - 1$, tous les autres :
+
+$$0 < \deg(v) \leq n - 1$$
+
+On divise par $n - 1$ : la centralité de degré est entre 0 et 1.
+
+$$0 < C_D(v) \leq 1$$
+
+**Étape 2, la proximité.** On note $\bar{d}(v)$ la moyenne des distances de $v$ aux $n - 1$ autres sommets.
+
+:::: calcul La proximité est l'inverse de la distance moyenne
+- [3] La distance moyenne est la somme des distances divisée par leur nombre :
+
+  $$\bar{d}(v) = \frac{1}{n - 1} \sum_{w \ne v} d(v, w)$$
+
+- [4] On prend l'inverse et on reconnaît la proximité :
+
+  $$\frac{1}{\bar{d}(v)} = \frac{n - 1}{\sum_{w \ne v} d(v, w)} = C_P(v)$$
+
+- [1] Deux sommets différents sont au moins à une liaison l'un de l'autre : $\bar{d}(v) \geq 1$. Donc :
+
+  $$0 < C_P(v) \leq 1$$
+
+::::
+
+**Conclusion.** Les deux centralités sont entre 0 et 1. Elles valent 1 ensemble, exactement quand $v$ est voisin de tous les autres.
+
+**Source.** [Lada Adamic, *Centrality*, cours CS224W, université Stanford, diapositives sur le degré et la proximité normalisés, pour les définitions (en anglais)](https://snap.stanford.edu/class/cs224w-2015/slides/02-centrality.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Un graphe connexe à $n$ sommets ; les distances de $v$ aux $n - 1$ autres.
@@ -193,21 +232,32 @@ Quand chaque paire n'a qu'un plus court chemin, $B(v)$ compte simplement les pai
 
 **Données.** Un graphe connexe ; pour chaque paire $\{s, t\}$, ses $\sigma_{st}$ plus courts chemins, tous de longueur $d(s, t)$.
 
-**Raisonnement.** Démonstration directe : on compte de deux façons les sommets intermédiaires.
+**On cherche.** La somme des intermédiarités de tous les sommets.
 
-Un plus court chemin de longueur $d(s, t)$ passe par $d(s, t) + 1$ sommets. Sans ses deux bouts, il compte :
+**Raisonnement.** Démonstration directe : on compte de deux façons les sommets intermédiaires, paire par paire, puis sommet par sommet.
 
-$$d(s, t) + 1 - 2 = d(s, t) - 1 \text{ sommets intermédiaires}$$
+**Étape 1, une paire.** Un plus court chemin de longueur $d(s, t)$ passe par $d(s, t) + 1$ sommets. Sans ses deux bouts, il en reste $d(s, t) - 1$.
 
-Chaque chemin de la paire pèse $\dfrac{1}{\sigma_{st}}$ dans la formule de $B$. Ensemble, les $\sigma_{st}$ chemins apportent :
+**Étape 2, le double comptage.**
 
-$$\sigma_{st} \times \frac{1}{\sigma_{st}} \times \big(d(s, t) - 1\big) = d(s, t) - 1$$
+:::: calcul Du total par paire au total par sommet
+- [3] Pour une paire, on additionne sur tous les sommets $v$ le nombre de chemins qui passent par $v$. Chaque chemin est compté une fois par sommet intermédiaire :
 
-On additionne sur toutes les paires. Le même total, rangé sommet par sommet, est la somme des intermédiarités :
+  $$\sum_{v} \sigma_{st}(v) = \sigma_{st} \, \big(d(s, t) - 1\big)$$
 
-$$\sum_{v} B(v) = \sum_{\{s, t\}} \big(d(s, t) - 1\big)$$
+- [4] On divise par $\sigma_{st}$, qui n'est pas nul :
+
+  $$\sum_{v} \frac{\sigma_{st}(v)}{\sigma_{st}} = d(s, t) - 1$$
+
+- [1] On additionne sur toutes les paires. Rangé sommet par sommet, le membre de gauche est la somme des intermédiarités :
+
+  $$\sum_{v} B(v) = \sum_{\{s, t\}} \big(d(s, t) - 1\big)$$
+
+::::
 
 **Conclusion.** La somme des intermédiarités de tous les sommets est égale à la somme, sur toutes les paires, de leur distance moins 1 : c'est un contrôle rapide d'un calcul à la main.
+
+**Source.** [Lada Adamic, *Centrality*, cours CS224W, université Stanford, diapositive « Betweenness: definition », pour la définition (en anglais)](https://snap.stanford.edu/class/cs224w-2015/slides/02-centrality.pdf)
 
 :::
 
@@ -228,6 +278,53 @@ $$\pi = \pi \, P$$
 Les moteurs ajoutent un **facteur d'amortissement** $d$, souvent $0{,}85$. À chaque étape, le lecteur suit un lien avec la probabilité $d$, ou saute sur une page quelconque :
 
 $$\pi = \frac{1 - d}{n} + d \, \pi \, P$$
+
+::: demonstration La marche au hasard et son équilibre
+
+**Données.** Un graphe orienté à $n$ pages, où chaque page $i$ a $\ell_i \geq 1$ liens sortants ; sa matrice de transition $P$ ; un facteur $d$ avec $0 \leq d < 1$. Pour éviter la confusion avec $n$, on note $k$ le numéro de l'étape.
+
+**On cherche.** À justifier $\pi_{k+1} = \pi_k \, P$, et à montrer que l'équation avec amortissement a au plus une solution.
+
+**Raisonnement.** Démonstration directe : les probabilités totales donnent une étape de la marche, puis on compare deux solutions de l'équation.
+
+**Étape 1, les lignes de $P$.** La ligne $i$ contient $\ell_i$ coefficients égaux à $\dfrac{1}{\ell_i}$ :
+
+$$\sum_{j} p_{ij} = \ell_i \times \frac{1}{\ell_i} = 1$$
+
+**Étape 2, une étape de la marche.** Pour être sur $j$ à l'étape $k + 1$, le lecteur était sur une page $i$, puis a suivi le lien vers $j$. La formule des probabilités totales donne :
+
+$$\pi_{k+1}(j) = \sum_{i} \pi_k(i) \, p_{ij}$$
+
+C'est le coefficient $j$ du produit $\pi_k \, P$. Si la marche se stabilise, la ligne limite vérifie $\pi = \pi \, P$.
+
+**Étape 3, l'amortissement.** On suppose que deux lignes $\pi$ et $\pi'$ vérifient l'équation avec amortissement.
+
+:::: calcul Deux solutions sont forcément égales
+- [3] On soustrait les deux équations ; le terme $\dfrac{1 - d}{n}$ disparaît :
+
+  $$\pi - \pi' = d \, (\pi - \pi') \, P$$
+
+- [4] On note $e_i$ l'écart $|\pi(i) - \pi'(i)|$. La valeur absolue d'une somme ne dépasse pas la somme des valeurs absolues :
+
+  $$e_j \leq d \sum_{i} e_i \, p_{ij}$$
+
+- [4] On additionne sur $j$. Chaque ligne de $P$ a pour somme 1 :
+
+  $$\sum_{j} e_j \leq d \sum_{i} e_i$$
+
+- [1] Les deux sommes sont le même nombre $E$, positif ou nul. Comme $d < 1$ :
+
+  $$(1 - d) \, E \leq 0 \quad \text{donc} \quad E = 0$$
+
+::::
+
+Le même calcul montre qu'à chaque étape l'écart à l'équilibre est multiplié par $d$ au plus : la marche avec amortissement converge.
+
+**Conclusion.** $P$ fait passer d'une étape à la suivante, et le facteur d'amortissement garantit un seul équilibre : le classement ne dépend pas de la page de départ.
+
+**Source.** [Ana Busic, *PageRank et les chaînes de Markov*, Inria Paris et ENS, cours 3, « Algorithme PageRank »](https://www.di.ens.fr/~busic/mar/cours/MAR_2018_cours3.pdf)
+
+:::
 
 ![1. Trois fiches techniques liées : F1 renvoie vers F2 et F3 (probabilité 1/2 chacune), F2 vers F3 (1), F3 vers F1 (1). 2. Part du temps passé par le lecteur au hasard sur chaque fiche : F1 0,4 ; F2 0,2 ; F3 0,4](img/cen-marcheur.svg)
 
@@ -337,6 +434,10 @@ for poste in "MABCDEK":
 
 > **Piège n°3** : oublier qu'une ligne de la matrice de transition a pour somme 1. Une page avec trois liens donne $\frac{1}{3}$ à chacun, pas 1 : sinon le lecteur au hasard « se multiplie » à chaque clic.
 
+> **Piège n°4** : oublier les pages sans lien sortant. Leur ligne dans $P$ serait nulle, et la somme des probabilités baisserait à chaque étape : le lecteur « disparaît ». On remplace cette ligne par $\frac{1}{n}$ partout : arrivé dans une impasse, le lecteur repart d'une page au hasard.
+
+> **Piège n°5** : comparer les intermédiarités de deux réseaux de tailles différentes. $B(v)$ grandit avec le nombre de paires. On divise d'abord par le nombre de paires qui ne contiennent pas $v$, soit $\frac{(n-1)(n-2)}{2}$ : on obtient la part des trajets, entre 0 et 1.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -441,15 +542,28 @@ Cinq postes sont en ligne : P1–P2, P2–P3, P3–P4 et P4–P5.
 
 **Raisonnement.** Démonstration directe : on compte les paires, puis on contrôle avec la somme des intermédiarités.
 
-Les intermédiarités de la ligne s'additionnent :
+**Étape 1, le contrôle.** On range les paires de la ligne selon leur distance $k$ : il y en a $m_k$ à la distance $k$.
+
+:::: calcul La somme des intermédiarités de la ligne
+- [3] On part de la formule du cours :
+
+  $$\sum_{v} B(v) = \sum_{\{s, t\}} \big(d(s, t) - 1\big)$$
+
+- [4] Les $m_k$ paires à la distance $k$ apportent chacune $k - 1$ :
+
+  $$\sum_{v} B(v) = \sum_{k} m_k \, (k - 1)$$
+
+- [1] La ligne a 4 paires à distance 1, 3 à distance 2, 2 à distance 3 et 1 à distance 4 :
+
+  $$4 \times 0 + 3 \times 1 + 2 \times 2 + 1 \times 3 = 10$$
+
+::::
+
+Les intermédiarités trouvées donnent bien le même total :
 
 $$0 + 3 + 4 + 3 + 0 = 10$$
 
-Sur la ligne, 4 paires sont à distance 1, 3 à distance 2, 2 à distance 3 et 1 à distance 4. La somme des distances moins 1 vaut :
-
-$$4 \times 0 + 3 \times 1 + 2 \times 2 + 1 \times 3 = 10 \quad ✓$$
-
-Avec la liaison P2–P4, le trajet de P2 à P4 a pour longueur 1 au lieu de 2. Aucun sommet n'est entre P2 et P4 :
+**Étape 2, la liaison en plus.** Avec la liaison P2–P4, le trajet de P2 à P4 a pour longueur 1 au lieu de 2. Aucun sommet n'est entre P2 et P4 :
 
 $$\sigma_{P2\,P4}(P3) = 0$$
 
@@ -529,31 +643,38 @@ Un intranet de maintenance compte trois fiches. F1 renvoie vers F2 et F3, F2 ren
 
 **Données.** La matrice $P$ ; on cherche $\pi = (a \,;\, b \,;\, c)$ avec $\pi = \pi P$ et $a + b + c = 1$.
 
+**On cherche.** La distribution invariante $\pi$.
+
 **Raisonnement.** Démonstration directe : on écrit le système, on exprime $b$ et $c$ en fonction de $a$, puis on utilise la somme.
 
-La première colonne de $P$ donne la première coordonnée de $\pi P$ :
+**Étape 1, les équations.** Seule F3 renvoie vers F1, et F2 ne reçoit que la moitié des visites de F1.
 
-$$a = 0 \times a + 0 \times b + 1 \times c = c$$
+:::: calcul Les trois coordonnées
+- [3] La première colonne de $P$ donne la première coordonnée :
 
-La deuxième colonne donne :
+  $$a = c$$
 
-$$b = \frac{1}{2} \, a$$
+- [3] La deuxième colonne donne :
 
-La somme des coordonnées vaut 1. On remplace $b$ et $c$ :
+  $$b = \frac{1}{2} \, a$$
 
-$$a + \frac{1}{2} \, a + a = 1$$
+- [4] La somme des coordonnées vaut 1. On remplace $b$ et $c$ :
 
-On regroupe les termes en $a$ :
+  $$a + \frac{1}{2} \, a + a = 1$$
 
-$$\frac{5}{2} \, a = 1$$
+- [4] On regroupe les termes en $a$ :
 
-On divise par $\frac{5}{2}$ :
+  $$\frac{5}{2} \, a = 1$$
 
-$$a = \frac{2}{5} = 0{,}4$$
+- [1] On divise par $\dfrac{5}{2}$, puis on en déduit $b$ et $c$ :
 
-On en déduit $c = a = 0{,}4$ et $b = 0{,}2$. On vérifie la troisième colonne :
+  $$a = \frac{2}{5} = 0{,}4 \qquad b = 0{,}2 \qquad c = 0{,}4$$
 
-$$\frac{1}{2} \times 0{,}4 + 1 \times 0{,}2 = 0{,}4 = c \quad ✓$$
+::::
+
+**Étape 2, la vérification.** La troisième colonne redonne $c$ :
+
+$$\frac{1}{2} \times 0{,}4 + 1 \times 0{,}2 = 0{,}4$$
 
 **Conclusion.** La distribution invariante est $\pi = (0{,}4 \,;\, 0{,}2 \,;\, 0{,}4)$ : à long terme, le lecteur passe 40 % du temps sur F1, 20 % sur F2 et 40 % sur F3.
 
@@ -625,23 +746,42 @@ Avec l'amortissement $d = 0{,}85$, le programme donne $\pi \approx (0{,}39 \,;\,
 
 **On cherche.** $B(v)$ pour chaque poste.
 
-**Raisonnement.** Démonstration directe : on applique $B(v) = \sum \sigma_{st}(v) / \sigma_{st}$ paire par paire, puis on contrôle avec $\sum B(v) = \sum \big(d(s, t) - 1\big)$.
+**Raisonnement.** Démonstration directe : on partage chaque paire entre ses plus courts chemins, puis on contrôle avec la somme des distances moins 1.
 
-**Étape 1, les paires voisines.** A–B, B–C, C–D, D–A et C–E sont des arêtes : ces paires n'ont pas de sommet intermédiaire.
+**Étape 1, les paires.** Les paires voisines n'ont pas de sommet intermédiaire. {A, C}, {B, D} et {A, E} ont deux plus courts chemins. {B, E} et {D, E} n'en ont qu'un, qui passe par C.
 
-**Étape 2, les paires à deux chemins.** Pour {A, C}, {B, D} et {A, E}, on a $\sigma_{st} = 2$. Chaque chemin pèse :
+**Étape 2, l'intermédiarité de C.**
 
-$$\frac{1}{\sigma_{st}} = \frac{1}{2}$$
+:::: calcul Les quatre paires qui passent par C
+- [3] On additionne la part de chaque paire :
 
-**Étape 3, les paires à un chemin.** {B, E} passe par C seul, {D, E} aussi : chacune donne 1 à C.
+  $$B(C) = \sum_{\{s, t\}} \frac{\sigma_{st}(C)}{\sigma_{st}}$$
 
-**Étape 4, l'intermédiarité de C.** C reçoit 0,5 de {B, D}, et 1 de chacune des paires {A, E}, {B, E}, {D, E}, car les deux chemins de {A, E} passent par C :
+- [3] Pour {B, D}, un chemin sur deux passe par C :
 
-$$B(C) = 0{,}5 + 1 + 1 + 1 = 3{,}5$$
+  $$\frac{\sigma_{BD}(C)}{\sigma_{BD}} = \frac{1}{2}$$
 
-**Étape 5, le contrôle.** Les distances moins 1 donnent :
+- [4] Pour {A, E}, les deux chemins passent par C :
 
-$$\sum \big(d(s, t) - 1\big) = 4 \times 1 + 1 \times 2 = 6 = 0{,}5 + 1 + 3{,}5 + 1 + 0$$
+  $$\frac{\sigma_{AE}(C)}{\sigma_{AE}} = \frac{2}{2} = 1$$
+
+- [1] {B, E} et {D, E} donnent 1 chacune :
+
+  $$B(C) = 0{,}5 + 1 + 1 + 1 = 3{,}5$$
+
+::::
+
+**Étape 3, les autres postes.** A reçoit la moitié de {B, D}. B et D reçoivent chacun la moitié de {A, C} et la moitié de {A, E}. E n'est jamais intermédiaire.
+
+$$B(A) = 0{,}5 \qquad B(B) = 0{,}5 + 0{,}5 = 1 \qquad B(D) = 0{,}5 + 0{,}5 = 1$$
+
+**Étape 4, le contrôle.** Quatre paires sont à distance 2 et une à distance 3. La somme des distances moins 1 vaut :
+
+$$4 \times 1 + 1 \times 2 = 6$$
+
+Les intermédiarités donnent le même total :
+
+$$0{,}5 + 1 + 3{,}5 + 1 + 0 = 6$$
 
 **Conclusion.** Les intermédiarités valent A 0,5, B 1, C 3,5, D 1 et E 0 ; C, seul passage vers E, est le poste le plus traversé.
 
@@ -712,42 +852,61 @@ print(f"somme {sum(inter.values()):g} ; somme des d - 1 : {controle}")
    $$P = \begin{pmatrix} 0 & 0{,}5 & 0{,}5 & 0 \\ 0 & 0 & 1 & 0 \\ 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \end{pmatrix}$$
 
 2. **Sans amortissement.** Aucun lien n'arrive sur F4 : la colonne 4 de $P$ est nulle, donc $\pi_4 = 0$. Les trois autres fiches retrouvent la distribution de l'exercice 3 : $\pi = (0{,}4 \,;\, 0{,}2 \,;\, 0{,}4 \,;\, 0)$.
-3. **Avec amortissement.** Chaque fiche reçoit d'abord $(1 - 0{,}85) / 4 = 0{,}0375$, puis 0,85 fois ce que lui envoient ses liens. On trouve $\pi \approx (0{,}360 \,;\, 0{,}223 \,;\, 0{,}380 \,;\, 0{,}0375)$.
+3. **Avec amortissement.** Chaque fiche reçoit d'abord $(1 - 0{,}85) / 4 = 0{,}0375$, puis 0,85 fois ce que lui envoient ses liens. On trouve $\pi \approx (0{,}360 \,;\, 0{,}222 \,;\, 0{,}380 \,;\, 0{,}0375)$.
 4. **Les classements.** F3 passe devant F1, et F2 gagne un peu grâce au lien de F4. F4 n'a que la part du saut au hasard, mais elle n'est plus nulle.
 
 ::: demonstration
 
 **Données.** La matrice $P$ ci-dessus ; $n = 4$ ; $d = 0{,}85$.
 
-**On cherche.** La distribution $\pi$ qui vérifie $\pi = (1 - d)/n + d \, \pi P$.
+**On cherche.** La distribution $\pi$ qui vérifie l'équation avec amortissement.
 
 **Raisonnement.** Démonstration directe : on écrit une équation par fiche, on exprime $\pi_2$ et $\pi_3$ en fonction de $\pi_1$, puis on résout.
 
-**Étape 1, la part de F4.** Aucune colonne ne l'alimente :
+**Étape 1, une équation par fiche.** On note $r = \dfrac{1 - d}{n}$ la part du saut au hasard. Aucun lien n'arrive sur F4. F2 reçoit la moitié de F1 et tout F4, F3 la moitié de F1 et tout F2, F1 tout F3.
 
-$$\pi_4 = \frac{1 - 0{,}85}{4} = 0{,}0375$$
+:::: calcul La part de F1
+- [3] Les équations de F4 et de F2 donnent :
 
-**Étape 2, les trois autres équations.** F2 reçoit la moitié de F1 et tout F4 ; F3 la moitié de F1 et tout F2 ; F1 tout F3 :
+  $$\pi_4 = r \qquad \pi_2 = r + d \left(\frac{\pi_1}{2} + \pi_4\right)$$
 
-$$\pi_2 = 0{,}0375 + 0{,}85\,(0{,}5\,\pi_1 + \pi_4) = 0{,}069375 + 0{,}425\,\pi_1$$
+- [4] On remplace $\pi_4$ par $r$ :
 
-On remplace $\pi_2$ dans l'équation de F3 :
+  $$\pi_2 = r (1 + d) + \frac{d}{2} \, \pi_1$$
 
-$$\pi_3 = 0{,}0375 + 0{,}85\,(0{,}5\,\pi_1 + \pi_2) \approx 0{,}09647 + 0{,}78625\,\pi_1$$
+- [3] L'équation de F3 est :
 
-**Étape 3, l'équation de F1.** On remplace $\pi_3$ dans $\pi_1 = 0{,}0375 + 0{,}85\,\pi_3$ :
+  $$\pi_3 = r + d \left(\frac{\pi_1}{2} + \pi_2\right)$$
 
-$$\pi_1 \approx 0{,}11950 + 0{,}66831\,\pi_1$$
+- [4] On remplace $\pi_2$ et on regroupe :
 
-On regroupe les termes en $\pi_1$, puis on divise :
+  $$\pi_3 = r (1 + d + d^2) + \frac{d (1 + d)}{2} \, \pi_1$$
 
-$$\pi_1 \approx \frac{0{,}11950}{0{,}33169} \approx 0{,}360$$
+- [4] On reporte dans l'équation de F1, $\pi_1 = r + d \, \pi_3$ :
 
-**Étape 4, les autres parts.** $\pi_2 \approx 0{,}069375 + 0{,}425 \times 0{,}360 \approx 0{,}223$ et $\pi_3 \approx 0{,}09647 + 0{,}78625 \times 0{,}360 \approx 0{,}380$.
+  $$\pi_1 = r (1 + d + d^2 + d^3) + \frac{d^2 (1 + d)}{2} \, \pi_1$$
 
-**Étape 5, le contrôle.** $0{,}360 + 0{,}223 + 0{,}380 + 0{,}0375 \approx 1$.
+- [1] On regroupe les termes en $\pi_1$, puis on divise :
 
-**Conclusion.** Avec amortissement, $\pi \approx (0{,}360 \,;\, 0{,}223 \,;\, 0{,}380 \,;\, 0{,}0375)$ : F4 n'est plus à zéro, et son lien fait monter F2.
+  $$\pi_1 = \frac{r (1 + d + d^2 + d^3)}{1 - \frac{d^2 (1 + d)}{2}}$$
+
+::::
+
+**Étape 2, les valeurs.** On calcule d'abord $r$ :
+
+$$r = \frac{1 - 0{,}85}{4} = 0{,}0375$$
+
+Le numérateur vaut environ 0,1195 et le dénominateur environ 0,3317 :
+
+$$\pi_1 \approx \frac{0{,}1195}{0{,}3317} \approx 0{,}360$$
+
+Les autres parts suivent :
+
+$$\pi_2 \approx 0{,}0694 + 0{,}425 \times 0{,}360 \approx 0{,}222 \qquad \pi_3 \approx 0{,}0965 + 0{,}786 \times 0{,}360 \approx 0{,}380$$
+
+**Étape 3, le contrôle.** $0{,}360 + 0{,}222 + 0{,}380 + 0{,}0375 \approx 1$.
+
+**Conclusion.** Avec amortissement, $\pi \approx (0{,}360 \,;\, 0{,}222 \,;\, 0{,}380 \,;\, 0{,}0375)$ : F4 n'est plus à zéro, et son lien fait monter F2.
 
 :::
 
@@ -775,12 +934,12 @@ print("avec amortissement :", " ; ".join(f"{f} {v:.4f}".replace(".", ",") for f,
 print(f"somme : {sum(pi.values()):.4f}".replace(".", ","))
 ```
 
-![Exercice 5 : 1. fiches F1 vers F2 et F3 (1/2 chacun), F2 vers F3, F3 vers F1, nouvelle fiche F4 vers F2 ; aucun lien vers F4. 2. PageRank avec amortissement 0,85 : F1 0,360 ; F2 0,223 ; F3 0,380 ; F4 0,0375](img/cen-fiches.svg)
+![Exercice 5 : 1. fiches F1 vers F2 et F3 (1/2 chacun), F2 vers F3, F3 vers F1, nouvelle fiche F4 vers F2 ; aucun lien vers F4. 2. PageRank avec amortissement 0,85 : F1 0,360 ; F2 0,222 ; F3 0,380 ; F4 0,0375](img/cen-fiches.svg)
 
 **Sur le graphe.**
 
 - **Flèche orange.** Le seul lien de F4 part vers F2 ; aucune flèche n'arrive sur F4.
-- **Barres bleues.** F3 dépasse F1, et F2 monte à 0,223 au lieu de 0,2.
+- **Barres bleues.** F3 dépasse F1, et F2 monte à 0,222 au lieu de 0,2.
 - **Barre orange.** F4 garde 0,0375, la part du saut au hasard.
 - **Interprétation.** Le facteur d'amortissement donne une petite part à chaque fiche, même à celle que personne ne cite.
 
@@ -813,13 +972,13 @@ Retirer X coupe le réseau en deux morceaux, l'îlot A et l'îlot B. Tout trajet
 
 $$\frac{\sigma_{st}(X)}{\sigma_{st}} = 1$$
 
-Le nombre de ces paires est le produit des tailles des îlots :
+Le nombre de ces paires est le produit des tailles $a$ et $b$ des îlots. Une paire de machines du même îlot a un trajet plus court sans quitter son îlot : elle ne passe pas par X. Donc :
 
-$$N_{\text{paires}} = 4 \times 3 = 12$$
+$$B(X) = a \, b$$
 
-Une paire de machines du même îlot a un trajet plus court sans quitter son îlot : elle ne passe pas par X. Donc :
+Avec 4 machines d'un côté et 3 de l'autre :
 
-$$B(X) = 12$$
+$$B(X) = 4 \times 3 = 12$$
 
 Pour A2, le programme donne $B(A2) = 6{,}5$. On compare :
 
@@ -917,27 +1076,33 @@ Chaque mois, H tombe en panne avec la probabilité 0,02, X avec 0,05 et Y avec 0
 
 **Raisonnement.** Démonstration directe : on compte les paires dont le trajet passe par chaque aiguillage ; la panne est une épreuve de Bernoulli, et l'espérance du nombre de paires coupées vaut $p \times B$.
 
-**Étape 1, l'intermédiarité de X.** Retirer X sépare le réseau en {A, B, H} et {Y, Z, W}. Tout trajet d'un groupe à l'autre passe par X :
+**Étape 1, les formules.** Si un aiguillage sépare le réseau en deux groupes de $a$ et $b$ postes, il est sur toutes les paires d'un groupe à l'autre :
+
+$$B = a \, b$$
+
+Le nombre $N$ de paires coupées vaut $B$ avec la probabilité $p$, et 0 sinon. À $k$ euros la paire, le coût moyen $K$ par mois et le délai $J$ de remboursement d'un investissement $I$ valent :
+
+$$E(N) = p \, B \qquad K = k \, E(N) \qquad J = \frac{I}{K}$$
+
+**Étape 2, l'intermédiarité de X.** Retirer X sépare le réseau en {A, B, H} et {Y, Z, W}. Tout trajet d'un groupe à l'autre passe par X :
 
 $$B(X) = 3 \times 3 = 9$$
 
-**Étape 2, celles de H et de Y.** H est sur les trajets de A et de B vers X, Y, Z, W, soit $2 \times 4 = 8$. Y est sur les trajets de A, B, H, X vers Z et W, soit $4 \times 2 = 8$, plus {Z, W} :
+**Étape 3, celles de H et de Y.** H est sur les trajets de A et de B vers X, Y, Z, W, soit $2 \times 4 = 8$. Y est sur les trajets de A, B, H, X vers Z et W, soit $4 \times 2 = 8$, plus {Z, W} :
 
 $$B(H) = 8 \qquad B(Y) = 8 + 1 = 9$$
 
-**Étape 3, le contrôle.** Les 21 paires se répartissent par distance : 7 à distance 1, 6 à distance 2, 4 à distance 3 et 4 à distance 4. La formule du cours donne :
+**Étape 4, le contrôle.** Les 21 paires se répartissent par distance : 7 à distance 1, 6 à distance 2, 4 à distance 3 et 4 à distance 4. La formule du cours donne :
 
 $$\sum \big(d(s, t) - 1\big) = 7 \times 0 + 6 \times 1 + 4 \times 2 + 4 \times 3 = 26$$
 
 On retrouve $B(H) + B(X) + B(Y) = 8 + 9 + 9 = 26$, car A, B, Z et W ne sont jamais intermédiaires.
 
-**Étape 4, l'espérance.** La variable $N$ vaut $B$ avec la probabilité $p$, et 0 avec la probabilité $1 - p$ :
+**Étape 5, l'espérance.** Pour X, puis pour Y et H :
 
-$$E(N) = p \times B + (1 - p) \times 0 = p \times B$$
+$$0{,}05 \times 9 = 0{,}45 \qquad 0{,}03 \times 9 = 0{,}27 \qquad 0{,}02 \times 8 = 0{,}16$$
 
-Pour X : $E(N) = 0{,}05 \times 9 = 0{,}45$.
-
-**Étape 5, le coût et le remboursement.**
+**Étape 6, le coût et le remboursement.**
 
 $$0{,}45 \times 400 = 180 \text{ € par mois} \qquad \frac{2\,700}{180} = 15 \text{ mois}$$
 

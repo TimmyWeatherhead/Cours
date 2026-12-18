@@ -189,6 +189,32 @@ $$\sum_{\text{sommets}} \deg(v) = 2 \times \text{nombre d'arêtes}$$
 
 Le symbole $\sum$ (« somme ») veut dire qu'on additionne $\deg(v)$ pour tous les sommets $v$ du graphe.
 
+::: demonstration La somme des degrés vaut deux fois le nombre d'arêtes
+
+**Données.** Un graphe sans boucle, de sommets $v$ et à $a$ arêtes. On appelle **bout** l'endroit où une arête touche un sommet, et $B$ le nombre total de bouts.
+
+**On cherche.** Le lien entre la somme des degrés et $a$.
+
+**Raisonnement.** Démonstration directe : on compte les bouts de deux façons, sommet par sommet, puis arête par arête.
+
+**Étape 1, sommet par sommet.** Le sommet $v$ porte $\deg(v)$ bouts, un par arête qui le touche. En additionnant sur tous les sommets :
+
+$$B = \sum_{v} \deg(v)$$
+
+**Étape 2, arête par arête.** Chaque arête relie deux sommets différents : elle a deux bouts. Les $a$ arêtes donnent :
+
+$$B = 2a$$
+
+**Étape 3, on rapproche.** Les deux comptages portent sur les mêmes bouts :
+
+$$\sum_{v} \deg(v) = 2a$$
+
+**Conclusion.** Dans tout graphe sans boucle, la somme des degrés est égale au double du nombre d'arêtes.
+
+**Source.** [Mathieu Sablik, *Graphe et langage*, université de Toulouse, théorème I.1, « Lemme de la poignée de main »](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Dessin 1 : un graphe à 6 arêtes ; chaque bout d'arête est marqué d'un point orange.
@@ -212,6 +238,36 @@ La somme des degrés vaut $2 \times$ (nombre d'arêtes) : c'est un nombre **pair
 
 $$\text{nombre de sommets de degré impair} = \text{nombre pair}$$
 
+::: demonstration Pourquoi les sommets de degré impair vont par deux
+
+**Données.** Un graphe à $a$ arêtes ; $N$ sommets ont un degré impair, les autres un degré pair.
+
+**On cherche.** La parité de $N$.
+
+**Raisonnement.** Démonstration directe : on sépare la somme des degrés en deux parties, puis on compare leurs parités.
+
+**Étape 1, deux parties.** On note $S_p$ la somme des degrés pairs et $S_i$ la somme des degrés impairs. La formule des degrés donne :
+
+$$S_p + S_i = 2a$$
+
+**Étape 2, la partie impaire est paire.** Une somme de nombres pairs est paire : on écrit $S_p = 2k$. On isole $S_i$ :
+
+$$S_i = 2a - 2k = 2(a - k)$$
+
+**Étape 3, on compte les termes impairs.** Chaque degré impair s'écrit « deux fois un entier, plus 1 ». On additionne les $N$ degrés impairs, et on note $m$ la somme de ces entiers :
+
+$$S_i = 2m + N$$
+
+**Étape 4, on isole $N$.** Les deux écritures de $S_i$ donnent :
+
+$$N = 2(a - k) - 2m = 2(a - k - m)$$
+
+**Conclusion.** $N$ est le double d'un entier : le nombre de sommets de degré impair est toujours pair.
+
+**Source.** [Mathieu Sablik, *Graphe et langage*, université de Toulouse, corollaire I.2](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Dessin 1 : on ajoute l'arête orange U–V. Dessin 2 : on demande les degrés 1, 2, 2, 2.
@@ -230,6 +286,36 @@ Dans un graphe complet à $n$ sommets, chaque sommet est relié aux $n - 1$ autr
 $$\text{arêtes} = \frac{n(n-1)}{2}$$
 
 On divise par 2 parce que l'arête P1–P2 a été comptée deux fois : une fois depuis P1, une fois depuis P2.
+
+::: demonstration Compter les arêtes d'un graphe complet
+
+**Données.** Un graphe complet à $n$ sommets : deux sommets différents sont toujours reliés par une seule arête.
+
+**On cherche.** Son nombre d'arêtes $a$.
+
+**Raisonnement.** Démonstration directe : on applique la formule des degrés, déjà démontrée, à des degrés tous égaux.
+
+**Étape 1, le degré d'un sommet.** Un sommet est relié à tous les autres, mais pas à lui-même :
+
+$$\deg(v) = n - 1$$
+
+**Étape 2, la somme des degrés.** Elle contient $n$ termes égaux :
+
+$$\sum_{v} \deg(v) = n(n - 1)$$
+
+**Étape 3, la formule des degrés.** Cette somme vaut aussi $2a$ :
+
+$$2a = n(n - 1)$$
+
+On divise par 2 :
+
+$$a = \frac{n(n - 1)}{2}$$
+
+**Conclusion.** Un graphe complet à $n$ sommets a $\dfrac{n(n-1)}{2}$ arêtes. Ce nombre est toujours entier : de deux entiers qui se suivent, l'un est pair.
+
+**Source.** [Mathieu Sablik, *Graphe et langage*, université de Toulouse, partie I.4.3 pour la définition du graphe complet et théorème I.1 pour la somme des degrés](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -311,6 +397,10 @@ Le comptage est juste. La somme est paire, et il y a 4 sommets de degré impair 
 
 > **Piège n°3** : compter deux fois les arêtes d'un graphe complet. Pour 6 postes, « chacun se relie à 5 autres » donne $6 \times 5 = 30$, mais l'arête P1–P2 est comptée depuis P1 et depuis P2. Le bon nombre est $30 / 2 = 15$. Contrôle rapide avec 3 postes : un triangle a 3 arêtes, et $3 \times 2 / 2 = 3$ ✓.
 
+> **Piège n°4** : croire qu'une somme de degrés paire suffit. Avec 4 postes, les degrés 3, 3, 1 et 1 ont une somme paire, 8. Pourtant les deux postes de degré 3 touchent tous les autres : chacun a au moins 2 voisins, et le degré 1 est impossible. La parité écarte des cas, rien de plus.
+
+> **Piège n°5** : oublier un sommet isolé. Un poste relié à personne n'apparaît dans aucune liaison, mais il fait partie du graphe : son degré vaut 0. Si on construit la liste des sommets à partir des liaisons, on le perd, et le nombre $n$ de sommets est faux. On écrit d'abord la liste des sommets, puis celle des arêtes.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -341,17 +431,21 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Raisonnement.** Démonstration directe : on compte les arêtes qui touchent chaque sommet, puis on compare la somme au double du nombre d'arêtes.
 
-**Étape 1, les degrés.**
+**Étape 1, la formule du contrôle.** La somme des degrés vaut le double du nombre $a$ d'arêtes :
+
+$$\sum_{v} \deg(v) = 2a$$
+
+**Étape 2, les degrés.**
 
 $$\deg(A) = 2 \qquad \deg(B) = 2 \qquad \deg(C) = 3 \qquad \deg(D) = 1$$
 
-**Étape 2, la somme.**
+**Étape 3, les deux côtés.** La somme des degrés vaut :
 
 $$2 + 2 + 3 + 1 = 8$$
 
-**Étape 3, la formule des degrés.** Le double du nombre d'arêtes vaut :
+Le double du nombre d'arêtes vaut :
 
-$$2a = 2 \times 4 = 8$$
+$$2 \times 4 = 8$$
 
 Les deux nombres sont égaux : le comptage est juste.
 
@@ -705,6 +799,10 @@ Un ensemble se monte à partir de cinq pièces : le carter S1, l'arbre S2, les r
 
 **Raisonnement.** Démonstration directe : on compte les degrés, on contrôle par la formule des degrés, puis le degré maximal 3 désigne la pièce pivot $S_2$, et le degré 1 de $S_4$ montre que $S_4$ est isolée si on retire $S_2$.
 
+Le contrôle repose sur la formule des degrés :
+
+$$\sum_{v} \deg(v) = 2a$$
+
 On compte les degrés sommet par sommet :
 
 $$\deg(S_1) = 2 \qquad \deg(S_2) = 3 \qquad \deg(S_3) = 2 \qquad \deg(S_4) = 1 \qquad \deg(S_5) = 2$$
@@ -769,53 +867,64 @@ print("voisins de S4 sans l'arbre :", [a for a in sans_arbre if "S4" in a])
 
 ::: demonstration
 
-**Données.** $n$ armoires ; câble posé 150 € ; commutateur 900 €.
+**Données.** $n$ armoires ; un câble posé coûte $c = 150$ € ; un commutateur coûte $K = 900$ €.
 
 **On cherche.** Le coût de chaque plan, le nombre d'armoires à coût égal, l'effet d'une panne de S et le coût du commutateur doublé.
 
-**Raisonnement.** Démonstration directe : la formule du graphe complet et la formule des degrés comptent les câbles ; on écrit les coûts, puis on résout l'équation du second degré de leur égalité.
+**Raisonnement.** Démonstration directe : on compte les câbles avec les formules du cours, on écrit les coûts en symboles, on résout l'équation de leur égalité, puis on remplace.
 
-**Étape 1, le plan 1.** Le graphe complet à $n$ sommets a $\dfrac{n(n-1)}{2}$ arêtes. Son coût vaut :
+**Étape 1, les coûts.** Le plan 1 est un graphe complet : il a $\dfrac{n(n-1)}{2}$ câbles. Le plan 2 a un commutateur et un câble par armoire. Le plan doublé a deux commutateurs et deux câbles par armoire :
 
-$$C_1(n) = 150 \times \frac{n(n-1)}{2} = 75n(n-1)$$
+$$C_1(n) = c \, \frac{n(n-1)}{2}$$
 
-Pour $n = 6$ : $C_1(6) = 75 \times 6 \times 5 = 2\,250$ €.
+Les deux plans en étoile donnent des fonctions affines :
 
-**Étape 2, le plan 2.** Le graphe a $n + 1$ sommets et $n$ arêtes. Contrôle par les degrés pour $n = 6$ :
+$$C_2(n) = K + c \, n \qquad C_3(n) = 2K + 2c \, n$$
 
-$$\deg(S) + 6 \times 1 = 6 + 6 = 12 = 2 \times 6$$
+**Étape 2, l'égalité des coûts.**
 
-Le coût est une fonction affine de $n$ :
+:::: calcul Le nombre d'armoires à coût égal
+- [3] On écrit que les deux coûts sont égaux :
 
-$$C_2(n) = 900 + 150n$$
+  $$c \, \frac{n(n-1)}{2} = K + c \, n$$
 
-Pour $n = 6$ : $C_2(6) = 900 + 900 = 1\,800$ €.
+- [4] On multiplie les deux membres par $\dfrac{2}{c}$, qui est positif :
 
-**Étape 3, l'égalité des coûts.** On écrit $C_1(n) = C_2(n)$ :
+  $$n^2 - n = \frac{2K}{c} + 2n$$
 
-$$75n^2 - 75n = 900 + 150n$$
+- [3] On regroupe tout à gauche :
 
-On regroupe tout à gauche, puis on divise par 75 :
+  $$n^2 - 3n - \frac{2K}{c} = 0$$
 
-$$n^2 - 3n - 12 = 0$$
+- [4] Le discriminant est positif :
 
-**Étape 4, le discriminant.**
+  $$\Delta = (-3)^2 + 4 \times \frac{2K}{c} = 9 + \frac{8K}{c}$$
 
-$$\Delta = (-3)^2 - 4 \times 1 \times (-12) = 9 + 48 = 57$$
+- [1] Le produit des racines est négatif : une seule est positive.
 
-La solution positive vaut :
+  $$n_0 = \frac{3 + \sqrt{\Delta}}{2}$$
 
-$$n = \frac{3 + \sqrt{57}}{2} \approx 5{,}27$$
+::::
 
-Le coefficient de $n^2$ est positif : $C_1 - C_2$ est négatif entre les racines. Pour $2 \leqslant n \leqslant 5$, le plan 1 coûte moins ; dès $n = 6$, il coûte plus.
+La différence $C_1(n) - C_2(n)$ est un trinôme dont le coefficient de $n^2$ est positif. Elle est négative entre les racines : le plan 1 coûte moins tant que $n < n_0$.
+
+**Étape 3, les valeurs.** Avec $c = 150$ € et $K = 900$ €, $\Delta = 9 + 48 = 57$ :
+
+$$n_0 = \frac{3 + \sqrt{57}}{2} \approx 5{,}27$$
+
+Le plan 1 coûte moins jusqu'à 5 armoires ; dès 6, il coûte plus. Pour 6 armoires :
+
+$$C_1(6) = 150 \times 15 = 2\,250 \text{ €} \qquad C_2(6) = 900 + 900 = 1\,800 \text{ €}$$
+
+Le commutateur doublé coûte :
+
+$$C_3(6) = 1\,800 + 1\,800 = 3\,600 \text{ €}$$
+
+**Étape 4, le contrôle par les degrés.** Dans le plan 2, S a le degré 6 et chaque armoire le degré 1. La somme des degrés vaut bien le double des 6 câbles :
+
+$$6 + 6 \times 1 = 12$$
 
 **Étape 5, la panne de S.** Toutes les arêtes du plan 2 touchent S. Retirer S retire les 6 arêtes : chaque armoire passe au degré 0.
-
-**Étape 6, le commutateur doublé.** Deux commutateurs et deux câbles par armoire :
-
-$$C_3(n) = 2 \times 900 + 2 \times 150n = 1\,800 + 300n$$
-
-Pour $n = 6$ : $C_3(6) = 1\,800 + 1\,800 = 3\,600$ €.
 
 **Conclusion.** Pour 6 armoires : 2 250 € en graphe complet, 1 800 € en étoile, 3 600 € en étoile doublée. L'étoile simple tombe entière avec son commutateur ; dans le graphe complet, une panne d'armoire ou de câble ne coupe aucune autre liaison.
 
@@ -886,7 +995,7 @@ print(f"étoile doublée : {fr(star_cost(CABINETS, switches=2))} €")
 | Savoir si tous les sommets peuvent avoir le même degré $k$ | $n \times k$ doit être pair | Exercice 5 |
 | Repérer l'élément central | degré maximal, seul passage vers d'autres | Exemple travaillé |
 | Modéliser un montage | une arête par contact entre pièces | Exercice 6 |
-| Choisir entre graphe complet et étoile | coûts $75n(n-1)$ et $900 + 150n$, panne du centre | Exercice 7 |
+| Choisir entre graphe complet et étoile | $c$ le prix d'un câble, $K$ celui du centre : comparer $c\,\frac{n(n-1)}{2}$ et $K + c\,n$, puis la panne du centre | Exercice 7 |
 | Représenter une relation à sens unique ou chiffrée | arc (flèche), poids sur la liaison | Orienter et pondérer |
 
 # Ressources et liens

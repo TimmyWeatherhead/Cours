@@ -249,27 +249,38 @@ Le sommet $u$ devient le **prédécesseur** de $v$. Comme pour [Dijkstra](graphe
 
 ::: demonstration Le parcours en largeur donne les vraies distances
 
-**Données.** Un graphe, un départ $M$, la file du parcours en largeur.
+**Données.** Un graphe connexe, un départ $M$ et la file du parcours en largeur. On note $\delta(v)$ la vraie distance de $M$ à $v$, c'est-à-dire le plus petit nombre de liaisons, et $d(v)$ la valeur notée par le parcours.
 
-**Raisonnement.** Démonstration directe : on suit l'ordre de la file, couche par couche.
+**On cherche.** À montrer que $d(v) = \delta(v)$ pour tout sommet $v$.
 
-Le départ est seul dans la file au début. Sa distance est nulle :
+**Raisonnement.** Démonstration par récurrence : on avance d'une couche à la suivante. La propriété au rang $k$ est : « à un moment, les sommets vus sont ceux de distance au plus $k$, leur valeur $d$ est juste, et la file contient exactement ceux de distance $k$ ».
 
-$$d(M) = 0$$
+**Étape 1, le départ.** Au début, seul $M$ est vu, il est seul dans la file, et $d(M) = \delta(M) = 0$. La propriété est vraie au rang 0.
 
-Les voisins de $M$ entrent ensuite dans la file. Ils sont à une liaison de $M$ :
+**Étape 2, un sommet découvert est bien placé.** On suppose la propriété vraie au rang $k$. La file sert le plus ancien d'abord : tous les sommets de distance $k$ sortent avant les nouveaux. L'un d'eux, $u$, fait entrer un voisin $v$ jamais vu.
 
-$$d(v) = 0 + 1 = 1$$
+:::: calcul La distance du sommet découvert
+- [3] $v$ n'est pas encore vu, donc sa distance dépasse $k$ :
 
-Quand ces sommets sortent, ils font entrer leurs voisins encore jamais vus. Ces nouveaux sommets ne sont pas à distance 0 ou 1, sinon ils auraient déjà été vus. Une liaison les relie à un sommet de distance 1 :
+  $$\delta(v) \geq k + 1$$
 
-$$d(w) = 1 + 1 = 2$$
+- [4] On peut aller de $M$ à $u$, puis prendre la liaison de $u$ à $v$ :
 
-La file reçoit tous les sommets de distance 1 avant le premier de distance 2. Elle les rend dans le même ordre, parce qu'une file sert le plus ancien d'abord.
+  $$\delta(v) \leq \delta(u) + 1 = k + 1$$
 
-On recommence couche par couche : un sommet découvert depuis la couche $k$, et jamais vu avant, est à la distance $k + 1$.
+- [1] Les deux inégalités donnent l'égalité, et c'est la valeur notée :
+
+  $$\delta(v) = k + 1 = d(u) + 1 = d(v)$$
+
+::::
+
+**Étape 3, aucun sommet n'est oublié.** Soit $w$ un sommet de distance $k + 1$. Sur un plus court trajet de $M$ à $w$, l'avant-dernier sommet est à la distance $k$ : il était dans la file. Quand il sort, il fait entrer $w$, si $w$ n'est pas déjà vu.
+
+La file contient alors exactement les sommets de distance $k + 1$ : la propriété passe au rang suivant.
 
 **Conclusion.** Le parcours en largeur traite les sommets par distance croissante, et la valeur $d(v) = d(u) + 1$ qu'il note est bien le plus petit nombre de liaisons de $M$ à $v$.
+
+**Source.** [Anne Benoit, *Algorithmique 2*, ENS de Lyon, partie 2.2.2, théorème « Validité de BFS »](https://graal.ens-lyon.fr/~abenoit/algo2/PolyAlgo2AB.pdf)
 
 :::
 
@@ -280,6 +291,30 @@ Chaque sommet atteignable entre une seule fois en attente, puisqu'on ne remet ja
 La [formule des degrés](graphes-modeles-relations.md) donne la somme des degrés. Pour un graphe connexe à $n$ sommets et $a$ arêtes, le nombre d'opérations élémentaires vaut :
 
 $$N_{\text{opérations}} = n + 2a$$
+
+::: demonstration Compter les opérations d'un parcours
+
+**Données.** Un graphe connexe à $n$ sommets et $a$ arêtes, rangé en listes de voisins.
+
+**On cherche.** Le nombre $N$ d'opérations élémentaires : un retrait par sommet, un examen par voisin.
+
+**Raisonnement.** Démonstration directe : on compte le travail fait pour un sommet, puis on additionne.
+
+**Étape 1, un sommet.** Le sommet $v$ est marqué à son entrée : il n'entre qu'une fois, donc il ne sort qu'une fois. À sa sortie, on examine ses $\deg(v)$ voisins. Son travail vaut $1 + \deg(v)$.
+
+**Étape 2, tous les sommets.** Le graphe est connexe, donc chacun des $n$ sommets est atteint. On additionne, en séparant les deux termes :
+
+$$N = \sum_{v} \big(1 + \deg(v)\big) = n + \sum_{v} \deg(v)$$
+
+**Étape 3, la formule des degrés.** La somme des degrés vaut le double du nombre d'arêtes :
+
+$$N = n + 2a$$
+
+**Conclusion.** Un parcours complet demande $n + 2a$ opérations élémentaires : son travail est proportionnel à la taille du graphe.
+
+**Source.** [Anne Benoit, *Algorithmique 2*, ENS de Lyon, partie 2.2.2, « Complexité linéaire »](https://graal.ens-lyon.fr/~abenoit/algo2/PolyAlgo2AB.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -306,6 +341,30 @@ Deux usages du parcours reviennent sans cesse :
 Pour la connexité, on compare le nombre de sommets vus au nombre total :
 
 $$N_{\text{vus}} = n$$
+
+::: demonstration Le parcours repère la connexité et les cycles
+
+**Données.** Un graphe non orienté à $n$ sommets, avec au plus une liaison entre deux sommets, et un parcours lancé depuis $M$. Chaque sommet vu, sauf $M$, a un prédécesseur : celui qui l'a fait découvrir.
+
+**On cherche.** À justifier les deux tests : la connexité et la présence d'un cycle.
+
+**Raisonnement.** Raisonnement par disjonction de cas : on traite la connexité, puis le cycle dans les deux sens.
+
+**Cas 1, la connexité.** Le parcours voit tous les sommets reliés à $M$ par une chaîne, et seulement eux. S'il en voit $n$, deux sommets quelconques sont reliés en passant par $M$ : le graphe est connexe. S'il en voit moins, un sommet n'a aucune chaîne vers $M$ :
+
+$$N_{\text{vus}} < n$$
+
+Le graphe n'est alors pas connexe.
+
+**Cas 2, une liaison vers un sommet déjà vu.** On est en $x$, et une liaison mène à $y$, déjà vu, sans que l'un soit le prédécesseur de l'autre. En remontant les prédécesseurs, $x$ et $y$ sont déjà reliés par une chaîne qui n'utilise pas cette liaison. La chaîne et la liaison forment un cycle.
+
+**Cas 3, un cycle est toujours repéré.** On prend un cycle parmi les sommets vus, et $x$ son dernier sommet découvert. Ses deux voisins dans le cycle ont été vus avant lui. Un seul au plus est son prédécesseur : l'autre est relié à $x$ par une liaison du cas 2.
+
+**Conclusion.** Le graphe est connexe exactement quand le parcours voit ses $n$ sommets ; il a un cycle, parmi les sommets vus, exactement quand une liaison mène à un sommet déjà vu qui n'est ni le prédécesseur ni un sommet découvert depuis là.
+
+**Source.** [Anne Benoit, *Algorithmique 2*, ENS de Lyon, partie 2.2.4, « Applications des parcours »](https://graal.ens-lyon.fr/~abenoit/algo2/PolyAlgo2AB.pdf)
+
+:::
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -409,6 +468,10 @@ print("postes vus :", len(distance), "sur", len(voisins))
 
 > **Piège n°3** : appliquer le parcours en largeur à des liaisons de longueurs différentes. Il compte des liaisons, pas des mètres. Dès que les allées n'ont pas la même longueur, il faut l'algorithme de [Dijkstra](graphes-pondere-dijkstra.md).
 
+> **Piège n°4** : lire l'ordre de visite comme un trajet. Dans l'exercice 1, l'ordre est M, A, B, C, D, mais aucune allée ne relie A à B : le chariot ne peut pas suivre cette liste. Le trajet se lit en remontant les **prédécesseurs** depuis l'arrivée : D, C, A, M.
+
+> **Piège n°5** : confondre la file et la pile. Une file sert le plus ancien d'abord, une pile le plus récent. Le même programme donne un parcours en largeur avec une file, et un parcours en profondeur avec une pile : un seul mot changé, et les distances deviennent fausses.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
@@ -437,21 +500,32 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Raisonnement.** Démonstration directe : on déroule la file et on note $d(v) = d(u) + 1$ à chaque découverte, puis on remonte les prédécesseurs.
 
-**Étape 1, la couche 0.** $d(M) = 0$.
+**Étape 1, les découvertes.** Le départ est à la distance $d(M) = 0$.
 
-**Étape 2, la couche 1.** M découvre A et B :
+:::: calcul Les distances, couche par couche
+- [3] M découvre A et B :
 
-$$d(A) = d(B) = 0 + 1 = 1$$
+  $$d(A) = d(B) = d(M) + 1$$
 
-**Étape 3, la couche 2.** A découvre C ; B ne découvre rien :
+- [3] A découvre C ; B ne découvre rien, car C est déjà vu :
 
-$$d(C) = 1 + 1 = 2$$
+  $$d(C) = d(A) + 1$$
 
-**Étape 4, la couche 3.** C découvre D :
+- [4] On remplace $d(A)$ par son expression :
 
-$$d(D) = 2 + 1 = 3$$
+  $$d(C) = d(M) + 2$$
 
-**Étape 5, les prédécesseurs.** $D \leftarrow C \leftarrow A \leftarrow M$.
+- [3] C découvre D :
+
+  $$d(D) = d(C) + 1 = d(M) + 3$$
+
+- [1] Avec $d(M) = 0$, on lit les distances :
+
+  $$d(A) = d(B) = 1 \qquad d(C) = 2 \qquad d(D) = 3$$
+
+::::
+
+**Étape 2, les prédécesseurs.** D a été découvert par C, C par A, et A par M.
 
 **Conclusion.** Le plus court trajet de M à D compte 3 allées : M → A → C → D.
 
@@ -668,23 +742,32 @@ print("depuis 6 :", vues_depuis(6, sans_47_56))
 
 **Raisonnement.** Démonstration directe : le parcours en largeur donne les vraies distances, $d(v) = d(u) + 1$ ; la formule du travail donne le nombre d'opérations.
 
-**Étape 1, les couches.** $d(1) = 0$, puis $d(2) = d(3) = 1$. Le capteur 2 découvre 4 et le capteur 3 découvre 6 :
+**Étape 1, les couches.** Le capteur 1 découvre 2 et 3. Le capteur 2 découvre 4, et le capteur 3 découvre 6. Le capteur 4 découvre 5.
 
-$$d(4) = d(6) = 1 + 1 = 2$$
+:::: calcul Les distances depuis le capteur 1
+- [3] Le départ donne la première couche :
 
-Le capteur 4 découvre 5 :
+  $$d(2) = d(3) = d(1) + 1$$
 
-$$d(5) = 2 + 1 = 3$$
+- [4] La couche suivante part de 2 et de 3 :
 
-**Étape 2, le travail.**
+  $$d(4) = d(2) + 1 \qquad d(6) = d(3) + 1$$
 
-$$N_{\text{opérations}} = n + 2a = 6 + 14 = 20$$
+- [3] Le capteur 5 est découvert par 4 :
 
-**Étape 3, la liaison 3–5.** Le capteur 3 sort de la file avant le capteur 4, et 5 est son voisin :
+  $$d(5) = d(4) + 1$$
 
-$$d(5) = d(3) + 1 = 2$$
+- [1] Avec $d(1) = 0$ :
 
-Les autres distances ne changent pas, car aucune n'empruntait le capteur 5.
+  $$d(2) = d(3) = 1 \qquad d(4) = d(6) = 2 \qquad d(5) = 3$$
+
+::::
+
+**Étape 2, la liaison 3–5.** Le capteur 3 sort de la file avant le capteur 4, et 5 devient son voisin. La nouvelle distance de 5 vaut $d(3) + 1$, soit 2. Les autres distances ne changent pas, car aucune n'empruntait le capteur 5.
+
+**Étape 3, le travail, sans la liaison 3–5.**
+
+$$N_{\text{opérations}} = n + 2a = 6 + 2 \times 7 = 20$$
 
 **Conclusion.** Sans la liaison 3–5, le capteur 5 est à 3 sauts et le cahier des charges n'est pas tenu ; avec elle, le plus loin est à 2 sauts.
 
@@ -835,31 +918,34 @@ Le chariot part de la case S, en bas à gauche, et doit livrer la case T, en hau
 
 ::: demonstration
 
-**Données.** Une grille de 6 × 4 cases de 2 m, 6 cases occupées, le départ S et l'arrivée T.
+**Données.** Une grille de 6 × 4 cases de côté $\ell = 2$ m, 6 cases occupées, le départ S et l'arrivée T, à 5 cases en ligne et 3 en colonne.
+
+**On cherche.** La longueur du trajet, le détour imposé par les machines, et l'effet de la palette.
 
 **Raisonnement.** Démonstration directe : le parcours en largeur donne la distance en déplacements, puis on convertit en mètres.
 
-Le parcours note, pour chaque case découverte depuis la case $u$ :
+**Étape 1, les formules.** On note $x$ et $y$ les écarts entre S et T, en cases.
 
-$$d(v) = d(u) + 1$$
+:::: calcul La longueur et le détour
+- [3] Pour chaque case $v$ découverte depuis la case $u$, le parcours note :
 
-Il atteint T avec la valeur :
+  $$d(v) = d(u) + 1$$
 
-$$d(T) = 14$$
+- [4] Chaque déplacement mesure $\ell$. La longueur du trajet vaut :
 
-Chaque déplacement fait 2 m. La distance parcourue vaut :
+  $$L = \ell \, d(T)$$
 
-$$L = 14 \times 2 = 28 \text{ m}$$
+- [3] Sans machines, un trajet en ligne et en colonne demande $x + y$ déplacements. Le détour vaut :
 
-Sans machines, il faudrait 5 déplacements en ligne et 3 en colonne :
+  $$e = d(T) - (x + y)$$
 
-$$5 + 3 = 8$$
+- [1] Le parcours atteint T avec $d(T) = 14$. On remplace :
 
-Le détour vaut donc :
+  $$L = 2 \times 14 = 28 \text{ m} \qquad e = 14 - (5 + 3) = 6$$
 
-$$14 - 8 = 6$$
+::::
 
-Avec la palette, les cases libres sont $24 - 6 - 1 = 17$, mais le parcours n'en voit que 8 :
+**Étape 2, la palette.** Il reste $24 - 6 - 1 = 17$ cases libres, mais le parcours n'en voit que 8 :
 
 $$N_{\text{vus}} = 8 < 17$$
 
@@ -930,37 +1016,56 @@ Le chariot roule à 1 m/s, et une heure de chariot coûte 40 €. Déplacer le d
 
 ::: demonstration
 
-**Données.** Allées de 15 m ; livraisons par jour $n_v$ : M 6, A 10, B 6, C 12, D 4, E 8, K 10 ; chariot à 1 m/s ; 40 € l'heure ; déplacement 2 400 €.
+**Données.** Allées de $\ell = 15$ m ; livraisons par jour $n_v$ : M 6, A 10, B 6, C 12, D 4, E 8, K 10 ; chariot à $v_c = 1$ m/s ; main-d'œuvre $h = 40$ € l'heure ; déplacement $I = 2\,400$ €.
 
 **On cherche.** La distance parcourue par jour pour chaque dépôt, le gain du meilleur et le temps de remboursement.
 
 **Raisonnement.** Démonstration directe : le parcours en largeur donne les vraies distances $d(v)$ ; la distance par jour est une somme pondérée par les livraisons ; durée et coût sont proportionnels à la distance.
 
-**Étape 1, les distances depuis C.** C découvre A, B et E ; A découvre M, B découvre D, E découvre K :
+**Étape 1, les formules.**
+
+:::: calcul De la distance en allées au remboursement
+- [3] Pour un dépôt donné, on compte les allées livraison par livraison, et on divise par le nombre de livraisons pour la moyenne :
+
+  $$S = \sum_v n_v \, d(v) \qquad \bar{d} = \frac{S}{\sum_v n_v}$$
+
+- [4] Chaque allée est faite à l'aller et au retour :
+
+  $$D = 2 \ell \, S$$
+
+- [3] Passer du dépôt M au dépôt C économise une distance, donc un temps :
+
+  $$t = \frac{D_M - D_C}{v_c}$$
+
+- [1] Le gain par jour et le nombre de jours de remboursement valent :
+
+  $$G = h \, t \qquad J = \frac{I}{G}$$
+
+::::
+
+**Étape 2, les distances depuis C.** C découvre A, B et E ; A découvre M, B découvre D, E découvre K :
 
 $$d(A) = d(B) = d(E) = 1 \qquad d(M) = d(D) = d(K) = 2$$
 
-**Étape 2, la somme pondérée depuis C.** On note $S = \sum n_v \, d(v)$ :
+**Étape 3, la somme pondérée depuis C.**
 
 $$S_C = 6 \times 2 + 10 \times 1 + 6 \times 1 + 12 \times 0 + 4 \times 2 + 8 \times 1 + 10 \times 2 = 64$$
 
-Le même calcul donne $S_M = 112$ et $S_E = 76$.
-
-**Étape 3, la moyenne.** Le total des livraisons vaut $6 + 10 + 6 + 12 + 4 + 8 + 10 = 56$ :
+Le même calcul donne $S_M = 112$ et $S_E = 76$. Il y a 56 livraisons par jour, donc la moyenne depuis C vaut :
 
 $$\bar{d}_C = \frac{64}{56} \approx 1{,}14 \text{ allée}$$
 
-**Étape 4, la distance par jour.** Chaque allée est faite à l'aller et au retour, soit $2 \times 15 = 30$ m :
+**Étape 4, la distance par jour.**
 
 $$D_M = 30 \times 112 = 3\,360 \text{ m} \qquad D_C = 30 \times 64 = 1\,920 \text{ m}$$
 
-**Étape 5, le gain.** Le chariot économise $3\,360 - 1\,920 = 1\,440$ m. À 1 m/s, cela fait 1 440 s, soit 24 min, ou 0,4 h :
+**Étape 5, le gain.** Le chariot économise 1 440 m. À 1 m/s, cela fait 1 440 s, soit 24 min, ou 0,4 h :
 
-$$0{,}4 \times 40 = 16 \text{ € par jour}$$
+$$G = 40 \times 0{,}4 = 16 \text{ € par jour}$$
 
 **Étape 6, le remboursement.**
 
-$$\frac{2\,400}{16} = 150 \text{ jours}$$
+$$J = \frac{2\,400}{16} = 150 \text{ jours}$$
 
 **Conclusion.** Le dépôt en C réduit la distance de 3 360 m à 1 920 m par jour ; il fait gagner 24 min et 16 € par jour, et le déplacement est remboursé en 150 jours.
 

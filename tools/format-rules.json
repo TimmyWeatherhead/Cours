@@ -380,7 +380,8 @@
     "source_marker": "**Source.**",
     "folders": [
       "mathematiques/fil-1-linearite/integrales.md",
-      "mathematiques/fil-5-algorithmique"
+      "mathematiques/fil-5-algorithmique",
+      "mathematiques/fil-6-graphes-reseaux"
     ]
   },
   "writing": {
@@ -1721,7 +1722,7 @@
     "lowest_kb": 45,
     "highest_kb": 100,
     "bytes_per_kb": 1024,
-    "folders": ["mathematiques/fil-5-algorithmique"]
+    "folders": ["mathematiques/fil-5-algorithmique", "mathematiques/fil-6-graphes-reseaux"]
   },
   "course_ids": {
     "$comment": "Demande de Timmy (2026-12-16) : chaque cours a son identifiant de catalogue dans le champ « field » de son en-tête, au format « pattern » (exemple « example »), et deux documents n'ont jamais le même. Les pages des dossiers « exempt_folder_names » (parcours, tips) ne sont pas des cours : l'id y est facultatif, mais s'il est là il suit les mêmes règles. Contrôlé par check_format.py dans tous les fichiers qu'il vérifie (tools/course_ids/). Codes : id-absent, id-format, id-doublon.",
@@ -1732,7 +1733,7 @@
   },
   "course_revision": {
     "$comment": "Règles des prompts de cours sans contrôle avant le 18 décembre 2026 (demande de Timmy, même jour). Elles bloquent seulement les cours de « folders » (dossier ou fichier) : un fil y entre quand tous ses cours passent « python3 tools/review_courses.py <dossier> ». « subjects » : matières hors du modèle de maths, avec leurs premières étiquettes (par classe, sinon « * ») et les titres des sections 1 et 2 (expressions régulières) ; les sections suivantes sont celles de « maths.sections ». « demonstration » : symboles d'abord, chiffres à la fin ; « constants » sont les entiers qui restent des coefficients (bh³/12, 60 000…) ; « tool » annonce un outil et sa classe, au plus « years_above » classes au-dessus du cours. « system » : partie facultative, contrôlée si elle est là. « recap » : section dont le tableau ne contient aucun calcul tout fait. « tips » : plan des fiches Tips. Codes : reprise-etiquette, reprise-sections, reprise-demo-chiffres, reprise-demo-niveau, reprise-fleche, reprise-si, reprise-antiseche, reprise-tips (tools/course_revision/).",
-    "folders": ["mathematiques/fil-5-algorithmique"],
+    "folders": ["mathematiques/fil-5-algorithmique", "mathematiques/fil-6-graphes-reseaux"],
     "ordinary_folders": [
       "parcours"
     ],
@@ -1871,7 +1872,7 @@
   "course_traps": {
     "$comment": "Demande de Timmy (2026-12-18) : un cours a 5 pièges, nommés « titles » dans cet ordre. Contrôlé dans les cours de « folders » (chapitre ou fichier) : un cours y entre quand ses pièges sont repris ; les autres cours de maths, de physique et de résistance des matériaux gardent les 3 pièges de « maths.trap_titles » ; ceux des autres matières (conception, informatique, management) ne sont pas contrôlés avant d'être repris. Code : maths-pieges (tools/course_traps/).",
     "titles": ["Piège classique", "Piège n°2", "Piège n°3", "Piège n°4", "Piège n°5"],
-    "folders": ["mathematiques/fil-5-algorithmique"]
+    "folders": ["mathematiques/fil-5-algorithmique", "mathematiques/fil-6-graphes-reseaux"]
   },
   "exercise_levels": {
     "$comment": "Demande de Timmy (2026-12-14) : 7 exercices par cours, de difficulté 1 à 5 par rapport à la classe du cours (1 = facile pour la classe, 5 = très difficile et mêlant une à deux notions d'autres cours, avec un rappel et un lien vers l'autre cours). Chaque exercice de la section « section » a, juste sous son titre, la ligne « marker » ; difficultés de « lowest » à « highest », jamais en baisse, chacune au moins une fois ; un exercice de difficulté « mixed_from » ou plus a un paragraphe « recall_marker » et un lien vers un autre cours du dépôt (.md). Contrôlé dans les cours de « folders » (chapitre ou fichier) : un cours y entre quand ses exercices sont repris. Codes : exercice-nombre, exercice-difficulte, exercice-progression, exercice-rappel.",
