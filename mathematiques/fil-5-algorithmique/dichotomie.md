@@ -1119,6 +1119,12 @@ print(f"réglage à {SET_SPEED} pièces/min : {fr(margin(SET_SPEED))} €/min, s
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Daniel Perrin, *Deux démonstrations par dichotomie*, université Paris-Saclay](https://imo.universite-paris-saclay.fr/~daniel.perrin/CAPES/analyse/fonctions/Dichotomies.pdf) : preuves « Le théorème des valeurs intermédiaires, par dichotomie », « La largeur après n tours et le nombre de tours ».
+
+## Vidéos et liens
+
 - [Vidéo — Exo7 (Université de Lille) : Zéros des fonctions, partie 2 : méthode de la sécante](https://pod.univ-lille.fr/exo7/video/1667-zeros-des-fonctions-partie-2-methode-de-la-secante/)
 - [YouTube — théorème des valeurs intermédiaires, terminale](https://www.youtube.com/results?search_query=th%C3%A9or%C3%A8me+des+valeurs+interm%C3%A9diaires+terminale)
 - [YouTube — algorithme de dichotomie en Python](https://www.youtube.com/results?search_query=algorithme+dichotomie+python+terminale)

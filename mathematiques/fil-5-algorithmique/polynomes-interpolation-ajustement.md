@@ -1675,6 +1675,14 @@ print(f"dénivelé maximal pour {REQUIRED} m³/h : {fr(limit)} m")
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Jean-Paul Calvi, *Analyse numérique*, université de Toulouse](https://www.math.univ-toulouse.fr/~calvi/NumericalAnalysis/JPC_LAnaNum_0_7_0.pdf) : preuves « La formule des polynômes de base », « Le déterminant de Vandermonde », « L'erreur d'interpolation ».
+- [Programme de mathématiques MPSI et MP2I, BO spécial n° 1 du 11 février 2021](https://www.education.gouv.fr/bo/21/Special1/ESRS2035779A.htm) : preuve « Existence et unicité du polynôme d'interpolation de Lagrange ».
+- [Jean-Jacques Ruch, *Régression linéaire*, préparation à l'agrégation, université Bordeaux 1, 2013-2014](https://www.math.u-bordeaux.fr/~mchabano/ProbaAgreg1314-COURS4-RegressLin.pdf) : preuve « L'ajustement par un polynôme de degré 2 ».
+
+## Vidéos et liens
+
 - [Vidéo — Exo7 (Université de Lille) : Polynômes, partie 1 : définitions](https://pod.univ-lille.fr/exo7/polynomes/video/1517-polynomes-partie-1-definitions/)
 - [Vidéo — Exo7 (Université de Lille) : Polynômes, partie 3 : racine d'un polynôme, factorisation](https://pod.univ-lille.fr/exo7/polynomes/video/1519-polynomes-partie-3-racine-dun-polynome-factorisation/)
 - [YouTube — polynôme d'interpolation de Lagrange, cours et exemple](https://www.youtube.com/results?search_query=polyn%C3%B4me+interpolation+Lagrange+cours)

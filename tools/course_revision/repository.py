@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import re
 
-from .domain import RevisionRules, SubjectRules, SystemRules, TipsRules
+from .domain import RevisionRules, SourceRules, SubjectRules, SystemRules, TipsRules
 
 
 def load_rules(section: dict, maths: dict) -> RevisionRules:
@@ -31,5 +31,6 @@ def load_rules(section: dict, maths: dict) -> RevisionRules:
         arrows=tuple(demonstration['arrows']),
         system=SystemRules(title=system['title'], section=system['section'], link=system['link']),
         recap=section['recap'],
+        sources=SourceRules(**section['sources']),
         tips=TipsRules(**{key: tuple(value) if isinstance(value, list) else value for key, value in tips.items()}),
     )

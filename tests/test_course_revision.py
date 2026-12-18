@@ -239,6 +239,41 @@ class TestRecap(unittest.TestCase):
         self.assertEqual(self.check(r'$3 \times 3 + 2 = 11$', section='Exemple travaillé'), [])
 
 
+class TestSourceList(unittest.TestCase):
+    """La fin du cours reprend une fois chaque source citée sous une preuve, avant les vidéos et les autres liens."""
+
+    PROOF = '**Source.** [Auteur, *Titre*, partie {}](https://www.math.univ-x.fr/{}.pdf)'
+    VIDEOS = '## Vidéos et liens\n\n- [Vidéo — Auteur : sujet](https://youtu.be/a)'
+
+    def check(self, end: str, *sources: str) -> list[str]:
+        proofs = '\n'.join(self.PROOF.format(rank, source) for rank, source in enumerate(sources, start=1))
+        return [code for code in found(page(f'# Les formules\n\n{proofs}\n\n{end}')) if code == 'reprise-sources']
+
+    def listed(self, *sources: str) -> str:
+        entries = '\n'.join(f'- [Auteur, *Titre*](https://www.math.univ-x.fr/{source}.pdf)' for source in sources)
+        return f'# Ressources et liens\n\n## Sources du cours\n\n{entries}\n\n{self.VIDEOS}'
+
+    def test_each_source_once(self):
+        """Reprise, sources : chaque source citée sous une preuve figure une seule fois dans « Sources du cours », même citée deux fois."""
+        self.assertEqual(self.check(self.listed('a', 'b'), 'a', 'b', 'a'), [])
+
+    def test_missing_or_repeated_source(self):
+        """Reprise, sources : une source oubliée dans la liste, ou écrite deux fois, est signalée."""
+        self.assertEqual(self.check(self.listed('a'), 'a', 'b'), ['reprise-sources'])
+        self.assertEqual(self.check(self.listed('a', 'a'), 'a'), ['reprise-sources'])
+
+    def test_parts_of_the_last_section(self):
+        """Reprise, sources : sans la liste, sans la partie « Vidéos et liens » après elle, ou dans l'ordre inverse, la section est signalée."""
+        first, after = self.listed('a').split('\n\n' + self.VIDEOS)[0], self.VIDEOS
+        title, part = first.split('\n\n', 1)
+        for end in (f'{title}\n\n{after}', first, f'{title}\n\n{after}\n\n{part}', after):
+            self.assertEqual(self.check(end, 'a'), ['reprise-sources'], end)
+
+    def test_course_without_source(self):
+        """Reprise, sources : un cours dont aucune preuve ne cite de source n'a pas besoin de la liste."""
+        self.assertEqual(self.check('# Ressources et liens\n\n- [Vidéo — Auteur : sujet](https://youtu.be/a)'), [])
+
+
 class TestEnrolment(fake.BaseTest):
     """Ces règles ne bloquent que les cours inscrits ; le rapport local les montre partout."""
 

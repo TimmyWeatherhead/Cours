@@ -1133,6 +1133,12 @@ print(f"sans dispersion : t ≤ {fr(naive, 2)}, soit le mois {floor(naive)}")
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Jean-Jacques Ruch, *Régression linéaire*, préparation à l'agrégation, université Bordeaux 1, 2013-2014](https://www.math.u-bordeaux.fr/~mchabano/ProbaAgreg1314-COURS4-RegressLin.pdf) : preuves « La pente et l'ordonnée à l'origine », « La forme canonique de S(a) », « Le coefficient r² est compris entre 0 et 1 ».
+
+## Vidéos et liens
+
 - [YouTube — méthode des moindres carrés, ajustement affine](https://www.youtube.com/results?search_query=m%C3%A9thode+des+moindres+carr%C3%A9s+ajustement+affine)
 - [YouTube — étalonnage d'un capteur, droite d'étalonnage](https://www.youtube.com/results?search_query=%C3%A9talonnage+capteur+droite+d%27%C3%A9talonnage)
 - [Revisetonbut.fr — GMP](https://revisetonbut.fr/gmp)

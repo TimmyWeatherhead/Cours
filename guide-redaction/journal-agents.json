@@ -3883,6 +3883,34 @@
         "findings": "Passe limitée à la mise en page de quelques calculs (fractions sorties des phrases) ; nombres inchangés, dessins et code non modifiés.",
         "fingerprint": "5f1dfb9f4f76",
         "invariants": "9ceaa742ed9f"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, sans dessin. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "03856153c4cf",
+        "invariants": "3df30f13020c",
+        "drawings": "94efaf2df622"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, une entrée par document, adresses identiques à celles des lignes « Source » des preuves. Aucune formule ni valeur modifiée.",
+        "fingerprint": "03856153c4cf",
+        "invariants": "3df30f13020c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
+        "fingerprint": "03856153c4cf",
+        "invariants": "3df30f13020c"
       }
     ],
     "mathematiques/fil-5-algorithmique/equations-calcul-litteral.md": [
@@ -4375,6 +4403,34 @@
         "findings": "Passe limitée à la mise en page de quelques calculs (fractions sorties des phrases) ; nombres inchangés, dessins et code non modifiés.",
         "fingerprint": "1d6ce0594241",
         "invariants": "774378f1e9c6"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, sans dessin. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "26328ed6f429",
+        "invariants": "6a4084230c40",
+        "drawings": "2b01847c5375"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, une entrée par document, adresses identiques à celles des lignes « Source » des preuves. Aucune formule ni valeur modifiée.",
+        "fingerprint": "26328ed6f429",
+        "invariants": "6a4084230c40"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
+        "fingerprint": "26328ed6f429",
+        "invariants": "6a4084230c40"
       }
     ],
     "mathematiques/fil-5-algorithmique/moindres-carres.md": [
@@ -5182,6 +5238,34 @@
         "findings": "Passe limitée à la reprise du 18 décembre 2026 : tous les blocs exécutés sans erreur sous Python, pas sous Pyodide.",
         "fingerprint": "14837fd77fc2",
         "invariants": "e32fb4fd9584"
+      },
+      {
+        "agent": "schemas",
+        "pass": 11,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, sans dessin. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "c8917f890606",
+        "invariants": "417a3320464d",
+        "drawings": "e06aef6dce29"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 21,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, une entrée par document, adresses identiques à celles des lignes « Source » des preuves. Aucune formule ni valeur modifiée.",
+        "fingerprint": "c8917f890606",
+        "invariants": "417a3320464d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 24,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
+        "fingerprint": "c8917f890606",
+        "invariants": "417a3320464d"
       }
     ],
     "mathematiques/fil-4-statistiques/estimation-tests-hypothese.md": [
@@ -22840,6 +22924,34 @@
         "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
         "fingerprint": "fccc59715439",
         "invariants": "55548bd4ff93"
+      },
+      {
+        "agent": "schemas",
+        "pass": 11,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, sans dessin. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "a9cd8594c0b2",
+        "invariants": "8c39d11aa348",
+        "drawings": "cd0e50aa1adc"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, une entrée par document, adresses identiques à celles des lignes « Source » des preuves. Aucune formule ni valeur modifiée.",
+        "fingerprint": "a9cd8594c0b2",
+        "invariants": "8c39d11aa348"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
+        "fingerprint": "a9cd8594c0b2",
+        "invariants": "8c39d11aa348"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/gestion-stocks-wilson.md": [
@@ -23663,6 +23775,34 @@
         "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
         "fingerprint": "83451fdc5a2a",
         "invariants": "8a20915e797e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 12,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, sans dessin. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "29b9843482df",
+        "invariants": "e8bb031ccbc2",
+        "drawings": "05fd5aa4d387"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 21,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, une entrée par document, adresses identiques à celles des lignes « Source » des preuves. Aucune formule ni valeur modifiée.",
+        "fingerprint": "29b9843482df",
+        "invariants": "e8bb031ccbc2"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 24,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
+        "fingerprint": "29b9843482df",
+        "invariants": "e8bb031ccbc2"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-applications-industrielles.md": [
@@ -24368,6 +24508,34 @@
         "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
         "fingerprint": "c8114e2f5a03",
         "invariants": "6a39fc3ebfb6"
+      },
+      {
+        "agent": "schemas",
+        "pass": 11,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, sans dessin. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "70afb80ace44",
+        "invariants": "f467e3f50083",
+        "drawings": "352f0df94fb0"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, une entrée par document, adresses identiques à celles des lignes « Source » des preuves. Aucune formule ni valeur modifiée.",
+        "fingerprint": "70afb80ace44",
+        "invariants": "f467e3f50083"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
+        "fingerprint": "70afb80ace44",
+        "invariants": "f467e3f50083"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-chaines-cycles-euler.md": [
@@ -25008,6 +25176,34 @@
         "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
         "fingerprint": "051015e64c3f",
         "invariants": "047aba62ce8a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, sans dessin. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "dec0e4b6d2a4",
+        "invariants": "3e5916f9b103",
+        "drawings": "34e18fe981fe"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, une entrée par document, adresses identiques à celles des lignes « Source » des preuves. Aucune formule ni valeur modifiée.",
+        "fingerprint": "dec0e4b6d2a4",
+        "invariants": "3e5916f9b103"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
+        "fingerprint": "dec0e4b6d2a4",
+        "invariants": "3e5916f9b103"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-modeles-relations.md": [
@@ -25621,6 +25817,34 @@
         "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
         "fingerprint": "64206d3237d2",
         "invariants": "8078f33f7f74"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, sans dessin. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "47607dc7104b",
+        "invariants": "65621edc9679",
+        "drawings": "e95db6a39665"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, une entrée par document, adresses identiques à celles des lignes « Source » des preuves. Aucune formule ni valeur modifiée.",
+        "fingerprint": "47607dc7104b",
+        "invariants": "65621edc9679"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
+        "fingerprint": "47607dc7104b",
+        "invariants": "65621edc9679"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-ordonnancement-pert.md": [
@@ -26326,6 +26550,34 @@
         "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
         "fingerprint": "20d707c96a34",
         "invariants": "548a7b236408"
+      },
+      {
+        "agent": "schemas",
+        "pass": 11,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, sans dessin. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "83e3150cd876",
+        "invariants": "f6f5061b3c8d",
+        "drawings": "e64a0b00220a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, une entrée par document, adresses identiques à celles des lignes « Source » des preuves. Aucune formule ni valeur modifiée.",
+        "fingerprint": "83e3150cd876",
+        "invariants": "f6f5061b3c8d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
+        "fingerprint": "83e3150cd876",
+        "invariants": "f6f5061b3c8d"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-pondere-dijkstra.md": [
@@ -27023,6 +27275,34 @@
         "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
         "fingerprint": "21f4d91a2366",
         "invariants": "609e966d28a1"
+      },
+      {
+        "agent": "schemas",
+        "pass": 12,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, sans dessin. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "87557d4a8f21",
+        "invariants": "a3ca51016e5d",
+        "drawings": "756c1e6647a1"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, une entrée par document, adresses identiques à celles des lignes « Source » des preuves. Aucune formule ni valeur modifiée.",
+        "fingerprint": "87557d4a8f21",
+        "invariants": "a3ca51016e5d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
+        "fingerprint": "87557d4a8f21",
+        "invariants": "a3ca51016e5d"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/programmation-lineaire.md": [
@@ -27982,6 +28262,34 @@
         "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
         "fingerprint": "4fff8ad3f577",
         "invariants": "6f9efa23b506"
+      },
+      {
+        "agent": "schemas",
+        "pass": 13,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, sans dessin. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "686f5e9c80dc",
+        "invariants": "e8c1063d993d",
+        "drawings": "90292a5a6b5f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 24,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, une entrée par document, adresses identiques à celles des lignes « Source » des preuves. Aucune formule ni valeur modifiée.",
+        "fingerprint": "686f5e9c80dc",
+        "invariants": "e8c1063d993d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 27,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
+        "fingerprint": "686f5e9c80dc",
+        "invariants": "e8c1063d993d"
       }
     ],
     "mathematiques/fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md": [
@@ -37389,6 +37697,34 @@
         "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
         "fingerprint": "859d5c8e7798",
         "invariants": "401596de41a7"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, sans dessin. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "9b217dedd650",
+        "invariants": "7ddb537f273e",
+        "drawings": "cfdfc7f9b93f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, une entrée par document, adresses identiques à celles des lignes « Source » des preuves. Aucune formule ni valeur modifiée.",
+        "fingerprint": "9b217dedd650",
+        "invariants": "7ddb537f273e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
+        "fingerprint": "9b217dedd650",
+        "invariants": "7ddb537f273e"
       }
     ],
     "mathematiques/fil-6-graphes-reseaux/graphes-centralite-pagerank.md": [
@@ -37874,6 +38210,34 @@
         "findings": "Tous les blocs exécutés avec Python 3 : aucune erreur ; code inchangé.",
         "fingerprint": "88e1e76ec372",
         "invariants": "62779a9d00b3"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, sans dessin. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "273bea548b3f",
+        "invariants": "78b9e3f973f6",
+        "drawings": "cafc62428a44"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-18",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, une entrée par document, adresses identiques à celles des lignes « Source » des preuves. Aucune formule ni valeur modifiée.",
+        "fingerprint": "273bea548b3f",
+        "invariants": "78b9e3f973f6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-18",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
+        "fingerprint": "273bea548b3f",
+        "invariants": "78b9e3f973f6"
       }
     ],
     "management-de-projet/fil-1-predictif/contrats-achats.md": [
@@ -65215,6 +65579,34 @@
         "findings": "Passe limitée à la mise en page de quelques calculs (fractions sorties des phrases) ; nombres inchangés, dessins et code non modifiés.",
         "fingerprint": "fdb555cc7a80",
         "invariants": "b96edb85dc82"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-18",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, sans dessin. Aucun dessin modifié ni réaffiché.",
+        "fingerprint": "60db44f925c0",
+        "invariants": "90e33633483d",
+        "drawings": "16d012dc652b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-18",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Seule la fin du cours change : liste « Sources du cours » ajoutée, une entrée par document, adresses identiques à celles des lignes « Source » des preuves. Aucune formule ni valeur modifiée.",
+        "fingerprint": "60db44f925c0",
+        "invariants": "90e33633483d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-18",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
+        "fingerprint": "60db44f925c0",
+        "invariants": "90e33633483d"
       }
     ],
     "mathematiques/fil-1-linearite/polynomes-formes-quadratiques-elements-finis.md": [

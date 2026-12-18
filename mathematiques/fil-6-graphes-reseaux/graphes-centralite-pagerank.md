@@ -1195,6 +1195,13 @@ print(f"à doubler : {best} ; {monthly:g} € par mois ; remboursé en {DOUBLING
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Lada Adamic, *Centrality*, cours CS224W, université Stanford, 2015 (en anglais)](https://snap.stanford.edu/class/cs224w-2015/slides/02-centrality.pdf) : preuves « Pourquoi ces deux centralités restent entre 0 et 1 », « La somme des intermédiarités ».
+- [Ana Busic, *PageRank et les chaînes de Markov*, Inria Paris et ENS, cours 3, 2018](https://www.di.ens.fr/~busic/mar/cours/MAR_2018_cours3.pdf) : preuve « La marche au hasard et son équilibre ».
+
+## Vidéos et liens
+
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Matrice de transition d'un graphe probabiliste](https://youtu.be/KRi0C_zOsHs)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer un état stable](https://youtu.be/PS756B-M0Dw)
 - [Vidéos : chaînes de Markov et distribution invariante, maths expertes (YouTube)](https://www.youtube.com/results?search_query=cha%C3%AEne+de+Markov+distribution+invariante+maths+expertes)

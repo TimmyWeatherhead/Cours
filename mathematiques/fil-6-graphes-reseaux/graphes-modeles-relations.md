@@ -1000,6 +1000,12 @@ print(f"étoile doublée : {fr(star_cost(CABINETS, switches=2))} €")
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Mathieu Sablik, *Graphe et langage*, université de Toulouse](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf) : preuves « La somme des degrés vaut deux fois le nombre d'arêtes », « Pourquoi les sommets de degré impair vont par deux », « Compter les arêtes d'un graphe complet ».
+
+## Vidéos et liens
+
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Appliquer la propriété de la somme des degrés](https://youtu.be/gznmzmzjBsQ)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Matrice d'adjacence associée à un graphe](https://youtu.be/JMBCVKiVsic)
 - [Vidéos : introduction aux graphes, sommets, arêtes et degrés (YouTube)](https://www.youtube.com/results?search_query=graphe+sommet+ar%C3%AAte+degr%C3%A9+cours)

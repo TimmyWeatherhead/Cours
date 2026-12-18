@@ -1002,6 +1002,12 @@ for label, tasks, extra in (("sans heures sup.", CRITICAL, 0), ("avec heures sup
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Lucas Létocart, *Algorithmique de graphes*, université Paris 13](https://lipn.univ-paris13.fr/~toulouse/doc/SupGalilee_INFO/Cours_Algo_Graphes.pdf) : preuves « Pourquoi le max donne la date au plus tôt », « Pourquoi le min donne la date au plus tard », « La marge et l'enchaînement des tâches critiques ».
+
+## Vidéos et liens
+
 - [Vidéos : méthode PERT, dates au plus tôt et au plus tard (YouTube)](https://www.youtube.com/results?search_query=m%C3%A9thode+PERT+date+au+plus+t%C3%B4t+au+plus+tard)
 - [Vidéos : chemin critique et marges, exercice corrigé (YouTube)](https://www.youtube.com/results?search_query=chemin+critique+marge+totale+exercice+corrig%C3%A9)
 - [Vidéos : diagramme de Gantt et ordonnancement d'atelier (YouTube)](https://www.youtube.com/results?search_query=diagramme+de+gantt+ordonnancement+atelier)
