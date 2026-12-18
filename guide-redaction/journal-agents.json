@@ -9733,6 +9733,34 @@
         "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
         "fingerprint": "f9c9d647f92b",
         "invariants": "28e8a91d3c16"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Essai : aucun dessin modifié ; les figures des exercices 1 à 7 relues avec les solutions, les valeurs citées sont les mêmes.",
+        "fingerprint": "abe2da7e5649",
+        "invariants": "4edd6c738943",
+        "drawings": "97fd0ee95f9f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Essai : moyennes, médianes, étendues et quartiles des cinq questions recalculés (7 ; 11 et 17 ; 26 et 56 ; 14 ; 5 et 11 ; 6) ; démonstrations des exercices 1, 2, 3, 4 et 6 retirées car elles répétaient la solution, règle non respectée volontairement pour l'essai.",
+        "fingerprint": "abe2da7e5649",
+        "invariants": "4edd6c738943"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Essai : aucun bloc Python modifié ; les blocs sont exécutés par le contrôle de mise en forme.",
+        "fingerprint": "abe2da7e5649",
+        "invariants": "4edd6c738943"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
