@@ -331,7 +331,7 @@ Le robot peut s'arrêter jusqu'à 30 s, le temps que l'opérateur réarme un dé
 1. Classez les cases en fonctions et en solutions, puis tracez la branche FT1.
 2. Calculez la longueur d'accumulation que le convoyeur doit offrir.
 
-**Solution.**
+**Solution**
 
 Les fonctions sont les trois cases qui commencent par un verbe : FT11 accumuler les cartons, FT12 arrêter le carton, FT13 détecter le carton. Les solutions, dans le même ordre, sont le convoyeur d'accumulation à rouleaux, la butée et le capteur de présence.
 
@@ -390,7 +390,7 @@ Le préhenseur porte 4 ventouses de diamètre 50 mm. Le vacuostat de FT23 (contr
 1. Calculez la dépression minimale $\Delta p_{\min}$ qui tient encore le carton.
 2. Proposez un seuil de réglage pour le vacuostat, sachant que la dépression nominale vaut 0,6 bar.
 
-**Solution.**
+**Solution**
 
 Il faut $4 \times \Delta p \times S \geq 355{,}4$ N, avec $S \approx 1{,}963 \times 10^{-3}$ m². On en tire $\Delta p_{\min} \approx 45\,260$ Pa, soit environ 0,45 bar.
 
@@ -483,7 +483,7 @@ Dans les deux cas, le déplacement prend 0,60 s à l'aller et 0,60 s au retour.
 2. Calculez, pour chaque option, la charge portée par le robot et le temps de cycle.
 3. Choisissez une option et justifiez par les chiffres.
 
-**Solution.**
+**Solution**
 
 ![FAST de la fonction FT2, saisir le carton, avec deux alternatives : maintenir le carton par le dessus (générateur de vide Venturi, 4 ventouses de 50 mm, vacuostat ; préhenseur de 15 kg, cycle 2,2 s) ou porter le carton par le dessous (fourche à dents, presseur à vérin, capteur dans la pince ; préhenseur de 24 kg, cycle 2,9 s, au-dessus de 2,5 s)](img/fast-pivot.svg)
 

@@ -346,7 +346,7 @@ Un sous-projet d'automatisation d'un atelier d'usinage a un budget BAC = 120 k�
 3. Calculez EAC et ETC.
 4. Traduisez l'état du sous-projet en une phrase pour un sponsor.
 
-**Solution.**
+**Solution**
 
 $$\text{CV} = 48 - 55 = -7\ \text{ k€} \qquad \text{SV} = 48 - 60 = -12\ \text{ k€}$$
 
@@ -417,7 +417,7 @@ Un contrat de maintenance d'un parc de machines a un budget BAC = 260 k€. À m
 2. Calculez EAC et ETC.
 3. L'EAC tient-il dans le budget majoré de la réserve ?
 
-**Solution.**
+**Solution**
 
 $$\text{CPI} = \frac{110}{128} \approx 0{,}86 \qquad \text{SPI} = \frac{110}{130} \approx 0{,}85$$
 
@@ -485,7 +485,7 @@ On revient au chantier de la ligne de production au pointage du mois 4 : CPI = 0
 3. Quel CPI faudrait-il sur le reste du projet pour finir exactement au budget (TCPI) ? Est-ce réaliste ?
 4. Choisissez et justifiez une stratégie parmi : (a) demander un avenant de budget, (b) plan de rattrapage sur les causes, (c) réduire le périmètre (reporter des essais optionnels).
 
-**Solution.**
+**Solution**
 
 1. Le point (0,92 ; 0,85) est sous 1,00 sur les deux axes : zone « coût et délai dégradés ». C'est la zone qui exige une décision, pas seulement un suivi renforcé.
 2. EAC = 480/0,92 ≈ 522 k€, soit +42 k€.

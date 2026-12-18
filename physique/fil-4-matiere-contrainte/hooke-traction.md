@@ -10,6 +10,8 @@ resume: Un ressort s'allonge proportionnellement à la force, F = k × ΔL. Une 
 
 > **Fil rouge 4 (matière sous contrainte)** · **Vient de** : [pression d'un gaz et force d'un vérin](pression-fluides.md) (2nde) · outil maths : [proportionnalité et fonctions linéaires](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) · **Sert à** : [contrainte, déformation et essai de traction](../../resistance-des-materiaux/fil-1-bases/contrainte-deformation-essai-traction.md) puis [traction et compression](../../resistance-des-materiaux/fil-1-bases/traction-compression.md) en résistance des matériaux (BUT)
 
+> **Programme officiel** · Programme de spécialité physique-chimie de première générale (BO spécial n° 1 du 22 janvier 2019) · « Mouvement et interactions », partie « Description d'un fluide au repos » : relation F = P × S ; la loi de Hooke, la contrainte et la déformation ne sont pas dans ce programme, ce cours les présente en plus
+
 # Ce que la notion représente
 
 **Place dans les programmes.** Dans la voie générale, le programme de physique-chimie de Première étudie la pression et les forces pressantes, $P = F / S$, mais ni la loi de Hooke, ni la contrainte, ni la déformation, ni l'essai de traction. Ces notions figurent dans l'enseignement technologique de la série STI2D : contrainte normale, déformation et loi de Hooke en traction simple, module d'Young, limite élastique. Ce cours les présente en avance pour la voie générale ; la résistance des matériaux du BUT les reprend.

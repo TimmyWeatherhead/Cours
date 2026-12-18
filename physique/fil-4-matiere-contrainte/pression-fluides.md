@@ -10,6 +10,8 @@ resume: Un gaz sous pression pousse sur toutes les parois qu'il touche, perpendi
 
 > **Fil rouge 4 (matière sous contrainte)** · **Vient de** : [pression, appuis et écrasement](pression-appuis.md) (3ème) · outil maths : [proportionnalité et racine carrée](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) · **Sert à** : [loi de Hooke et traction](hooke-traction.md) et la [statique des fluides](../fil-7-fluides/pression-statique-fluides.md) (1ère), puis la [traction et la compression en résistance des matériaux](../../resistance-des-materiaux/fil-1-bases/traction-compression.md) (BUT)
 
+> **Programme officiel** · Programme de physique-chimie de seconde générale et technologique (BO spécial n° 1 du 22 janvier 2019) · « Mouvement et interactions » : modéliser une action par une force ; la pression d'un fluide n'est pas au programme de seconde, ce cours la présente en avance sur la première
+
 # Ce que la notion représente
 
 **Place dans les programmes.** Le programme de physique-chimie de Seconde (2019) modélise une action par une force, représentée par un vecteur, mais ne traite pas la pression d'un gaz. La pression d'un fluide, son interprétation par les chocs des molécules et les forces pressantes, avec la relation $F = P \times S$, sont au programme de l'enseignement de spécialité de physique-chimie de Première générale (partie « Description d'un fluide au repos ») : ce cours les emploie en avance, pour l'air comprimé de l'atelier.

@@ -10,6 +10,8 @@ resume: La pression relie une force à la surface sur laquelle elle appuie, p = 
 
 > **Fil rouge 4 (matière sous contrainte)** · **Point de départ du fil** · **Vient de** : [forces, poids et équilibre](../fil-1-forces-equilibre/forces-poids-equilibre.md) (fil 1) · outil maths : [proportionnalité et produit en croix](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) · **Sert à** : [pression dans les fluides](pression-fluides.md) (2nde), [loi de Hooke et traction](hooke-traction.md) (1ère), puis la [contrainte en résistance des matériaux](../../resistance-des-materiaux/fil-1-bases/contrainte-deformation-essai-traction.md) (BUT)
 
+> **Programme officiel** · Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · « Mouvement et interactions » : actions de contact modélisées par des forces ; la relation p = F / S n'est pas au programme de 3e, ce cours la présente en avance sur la première
+
 # Ce que la notion représente
 
 ## Une même force, deux effets

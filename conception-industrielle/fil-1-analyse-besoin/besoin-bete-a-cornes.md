@@ -298,7 +298,7 @@ Un équipementier automobile visse à la main 4 vis par carter de boîte de vite
 2. Écrivez l'énoncé du besoin.
 3. Calculez le nombre de vissages par heure que le produit devra réaliser.
 
-**Solution.**
+**Solution**
 
 Le produit s'appelle « moyen de vissage des carters ». Il rend service à l'atelier d'assemblage ; il agit sur les vis et les carters ; son but est d'assembler les carters avec 4 vis serrées au couple, sans effort pour l'opérateur.
 
@@ -350,7 +350,7 @@ Une fonderie veut acheter un moyen d'ébavurage de carters en aluminium, amorti 
 2. Le besoin est-il validé ?
 3. Quelle probabilité annuelle maximale permettrait d'atteindre le seuil ?
 
-**Solution.**
+**Solution**
 
 $P_6 = (1 - 0{,}10)^6 = 0{,}9^6 \approx 0{,}53$. C'est moins que 0,60 : le besoin n'est pas validé sur 6 ans.
 
@@ -429,7 +429,7 @@ Reprenez le cas AeroRive. La direction annonce que la cadence passera à 24 cart
 2. Le changement fait-il disparaître le besoin ? Justifiez avec la masse manutentionnée.
 3. Le besoin reste-t-il validé ?
 
-**Solution.**
+**Solution**
 
 Après le changement, $n_c = 6 \times 10 = 60$ cartons par palette, donc $c_p = \dfrac{24 \times 60}{60} = 24$ palettes par heure. La masse manutentionnée vaut $m_h = 24 \times 60 \times 8 = 11\,520$ kg/h.
 

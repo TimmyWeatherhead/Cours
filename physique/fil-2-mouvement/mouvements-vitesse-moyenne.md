@@ -10,6 +10,8 @@ resume: Pour décrire un mouvement, on précise l'objet de référence, la traje
 
 > **Fil rouge 2 (mouvement)** · **Point de départ du fil** · outil maths : [proportionnalité](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) (à vitesse constante, la distance est proportionnelle à la durée) · **Sert à** : [vitesse instantanée et vecteur vitesse](mouvement-vitesse-instantanee.md) (2nde), [mouvement uniformément accéléré et chute libre](mrua-chute-libre.md) (1ère)
 
+> **Programme officiel** · Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · « Mouvement et interactions » : caractériser un mouvement, relation entre vitesse, distance et durée dans un mouvement uniforme
+
 # Ce que la notion représente
 
 ## Un mouvement se décrit par rapport à un objet de référence

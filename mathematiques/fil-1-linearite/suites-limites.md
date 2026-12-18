@@ -765,7 +765,7 @@ $(v_n)$ est géométrique de raison 0,96 et de premier terme $v_0 = 125$, donc $
 
 **Étape 2.** Comme $0 < 0{,}96 < 1$, $0{,}96^n \to 0$, donc $\lim\limits_{n \to +\infty} u_n = 375$.
 
-**Étape 3.** $u_n < 400 \iff 125 \times 0{,}96^n < 25 \iff 0{,}96^n < 0{,}2$, et comme $\ln(0{,}96) < 0$ :
+**Étape 3.** $u_n < 400$ équivaut à $125 \times 0{,}96^n < 25$, donc à $0{,}96^n < 0{,}2$, et comme $\ln(0{,}96) < 0$ :
 
 $$n > \frac{\ln(0{,}2)}{\ln(0{,}96)} \approx 39{,}4$$
 

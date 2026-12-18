@@ -303,7 +303,7 @@ Pour les lots L1 (8, 12, 20), L4 (10, 16, 28) et L7 (10, 15, 24) : calculer $t_e
 2. Sommer les espérances et les variances.
 3. Comparer l'incertitude du groupe de 3 lots à celle d'un lot seul : par quel facteur a-t-elle grandi ?
 
-**Solution.**
+**Solution**
 
 1. Pour chaque lot :
    - L1 : $t_e = \frac{8 + 48 + 20}{6} \approx 12{,}67$ j-h et $\sigma = \frac{20 - 8}{6} = 2{,}00$ ;
@@ -371,7 +371,7 @@ Sur les 12 lots du module de paie : calculer la somme des $b$ (pires cas), la co
 2. Calculer le surcoût du budget pires cas par rapport au P90.
 3. Un concurrent propose un budget à la somme des $m$ (130) et un autre au P90 (144) : quel risque chacun prend-il ?
 
-**Solution.**
+**Solution**
 
 1. $\sum b = 20 + 30 + 16 + 28 + 12 + 18 + 24 + 15 + 9 + 11 + 20 + 8 = 211$ j-h.
 2. $211 - 144 = 67$ j-h de plus que le P90, soit $+47\,\%$ : un budget presque certain, mais 47 % plus cher que le budget honnête à 90 %.
@@ -440,7 +440,7 @@ La direction finance la refonte à 140 j-h. Le P90 du périmètre complet vaut 1
 2. Calculer le nouveau P90. L'option B tient-elle dans l'enveloppe de 140 j-h ?
 3. Que perd-on concrètement en sortant L12 et en rognant L8 ? Le choix est-il purement budgétaire ?
 
-**Solution.**
+**Solution**
 
 1. Nouveau L8 : $t_e = \frac{4 + 28 + 9}{6} \approx 6{,}83$ j-h (au lieu de 9,50) et $\sigma = \frac{9 - 4}{6} \approx 0{,}83$ (au lieu de 1,50). Nouvelles sommes : $\sum t_e = 136{,}0 - 2{,}67 - 5{,}17 = 128{,}17$ j-h et $\sum \sigma^2 = 40{,}75$, d'où $\sigma_{\text{total}} \approx 6{,}38$ j-h.
 2. $\text{P90} = 128{,}17 + 1{,}28 \times 6{,}38 \approx 136{,}3$ j-h : l'option B tient dans l'enveloppe de 140, avec 3,7 j-h de marge. ✓

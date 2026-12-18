@@ -456,7 +456,7 @@ On reprend le diagramme de l'exemple travaillé. Pour chaque situation, dites si
 3. Karim Diallo (`T-12`) est membre de deux équipes.
 4. L'équipe « Presses » n'a plus aucun membre.
 
-**Solution.**
+**Solution**
 
 La situation 1 est autorisée : côté `Intervention`, la multiplicité `0..*` admet zéro. La situation 2 est interdite : côté `Technician`, la multiplicité `1` exige exactement un intervenant.
 
@@ -529,7 +529,7 @@ Le magasin de l'atelier gère les pièces détachées (`SparePart`). On hésite 
 
 Pour chaque lien, choisissez le symbole et justifiez-le. Vérifiez ensuite en Python ce qui reste après la suppression du bon et la dissolution de l'équipe.
 
-**Solution.**
+**Solution**
 
 Le lien 1 est une composition, losange noir : l'intervention n'existe que dans son bon. Le lien 2 est une agrégation, losange blanc : le technicien survit à l'équipe.
 
@@ -602,7 +602,7 @@ On part du diagramme de classes de l'exemple travaillé. Le matin, Alice (`T-07`
 2. Construisez le diagramme d'objets de fin de matinée et vérifiez ses multiplicités.
 3. Montrez que la demande de 180 min est refusée, et donnez le total et le reste.
 
-**Solution.**
+**Solution**
 
 `Duration` est un objet-valeur figé ; `Intervention` aussi, avec une durée et le badge de son intervenant. `WorkOrder` crée ses interventions, les garde dans une liste privée et vérifie le budget avant tout ajout.
 

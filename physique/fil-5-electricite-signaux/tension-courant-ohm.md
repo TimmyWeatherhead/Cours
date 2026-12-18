@@ -10,6 +10,8 @@ resume: Une résistance freine le courant. Pour un conducteur ohmique, la tensio
 
 > **Fil rouge 5 (électricité et signaux)** · **Vient de** : [circuits électriques simples](circuits-electriques-simples.md) (3ème) · outil maths : [équations et calcul littéral](../../mathematiques/fil-5-algorithmique/equations-calcul-litteral.md) · **Sert à** : [capteurs et mesure](capteurs-mesure.md) (1ère), puis les [moteurs électriques](electromecanique-moteurs.md) (BUT)
 
+> **Programme officiel** · Programme de physique-chimie de seconde générale et technologique (BO spécial n° 1 du 22 janvier 2019) · « Ondes et signaux », partie « Signaux et capteurs » : loi des nœuds, loi des mailles, caractéristique tension-courant d'un dipôle, loi d'Ohm
+
 # Ce que la notion représente
 
 **Place dans les programmes.** Le programme de physique-chimie de Seconde (2019), partie « Signaux et capteurs », étudie la caractéristique tension-courant d'un dipôle, la résistance, les systèmes à comportement de type ohmique (ce cours dit « conducteur ohmique ») et la loi d'Ohm. La puissance et l'énergie électriques n'y sont pas des notions nouvelles : ce programme les range parmi les notions abordées au collège, où le cycle 4 étudie la relation $P = U \times I$ et la relation entre l'énergie, la puissance et la durée. Ce cours les rappelle pour les appliquer à l'atelier ; dans la voie générale, l'enseignement de spécialité de physique-chimie de Première les reprend (bilan de puissance dans un circuit, effet Joule, rendement).

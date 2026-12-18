@@ -10,6 +10,8 @@ resume: Un circuit électrique est une boucle fermée. L'intensité du courant s
 
 > **Fil rouge 5 (électricité et signaux)** · **Point de départ du fil** · outil maths : [équations et calcul littéral](../../mathematiques/fil-5-algorithmique/equations-calcul-litteral.md) · **Sert à** : [tension, courant et loi d'Ohm](tension-courant-ohm.md) (2nde), puis les [capteurs](capteurs-mesure.md) (1ère)
 
+> **Programme officiel** · Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · « L'énergie, ses transferts et ses conversions » : réaliser des circuits électriques simples et exploiter les lois de l'électricité (additivité des tensions et des intensités, loi d'Ohm, puissance P = UI)
+
 # Ce que la notion représente
 
 ## Une boucle fermée

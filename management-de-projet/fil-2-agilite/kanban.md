@@ -418,7 +418,7 @@ Sur le board de l'équipe support, on relève 60 tickets livrés en 15 jours ouv
 3. L'équipe pose une limite de WIP à 10 (7 en « En cours », 3 en « Validation ») et garde le même débit. Calculer le nouveau temps de cycle et la baisse du délai en pourcentage.
 4. Pour descendre à la limite, l'équipe finit des tickets sans en démarrer, à 4 par jour ; les arrivées attendent en « À faire ». Combien de jours faut-il pour que le WIP soit au plus de 10 ?
 
-**Solution.**
+**Solution**
 
 1. Le débit vaut $60 / 15 = 4$ tickets par jour ouvré.
 
@@ -523,7 +523,7 @@ Mardi à 9 h, une place se libère en « En cours ». Quatre tickets attendent :
 3. Pour T2, comparer deux scénarios : démarrage immédiat, ou démarrage dans 5 jours. Quelle marge reste-t-il avant l'échéance dans chaque cas ?
 4. Que fait-on de T3 et de T4 ?
 
-**Solution.**
+**Solution**
 
 1. Les classes :
 
@@ -594,7 +594,7 @@ Le directeur des opérations voit des tickets en « À faire » et demande de «
 3. Le débit change-t-il ? Combien de tickets les deux régimes livrent-ils en 20 jours ?
 4. Trois options : (A) suivre le directeur ; (B) tenir la limite et traiter la file à la source, sachant que 30 % des demandes sont redondantes ; (C) tenir la limite et ajouter un développeur, ce qui porte le débit à 6 par jour. Laquelle recommandez-vous ?
 
-**Solution.**
+**Solution**
 
 1. Avec la limite, $12 / 5 = 2{,}4$ jours ; sans limite, $24 / 5 = 4{,}8$ jours.
 

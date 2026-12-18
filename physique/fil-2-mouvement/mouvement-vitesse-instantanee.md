@@ -10,6 +10,8 @@ resume: La vitesse instantanée s'obtient en calculant une vitesse moyenne sur u
 
 > **Fil rouge 2 (mouvement)** · **Vient de** : [mouvements et vitesse moyenne](mouvements-vitesse-moyenne.md) (3ème) · outil maths : [repères et vecteurs](../../mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md), [la dérivée, vitesse d'une fonction](../../mathematiques/fil-1-linearite/derivation-vitesse.md) (en Première) · **Sert à** : [mouvement uniformément accéléré et chute libre](mrua-chute-libre.md) (1ère), [principe d'inertie](../fil-1-forces-equilibre/principe-inertie-forces.md) (même classe)
 
+> **Programme officiel** · Programme de physique-chimie de seconde générale et technologique (BO spécial n° 1 du 22 janvier 2019) · « Mouvement et interactions » : décrire un mouvement, vecteur vitesse d'un point, mouvement rectiligne
+
 # Ce que la notion représente
 
 ## Système, référentiel, point matériel

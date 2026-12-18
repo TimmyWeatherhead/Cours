@@ -10,6 +10,8 @@ resume: En écoulement permanent, la somme des forces extérieures sur un volume
 
 > **Fil rouge 8 (mécanique des fluides)** · **Vient de** : [fluides réels et pertes de charge](pertes-de-charge-fluides-reels.md) (BUT), [Bernoulli](bernoulli-fluide-parfait.md) (BUT), [principe fondamental de la dynamique](../fil-2-mouvement/dynamique-solide.md) (BUT) · outil maths : [vecteurs](../../mathematiques/fil-2-geometrie-vecteurs/reperes-vecteurs.md) · **Sert à** : le dimensionnement des supports de tuyauterie, le choix et le réglage d'une pompe, [les équations de Navier-Stokes](navier-stokes-poiseuille-couche-limite.md) (BAC+4)
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R5.05 « Ingénierie de construction mécanique » (« Notions élémentaires d'hydraulique industrielle ») ; le théorème d'Euler et les pompes centrifuges n'y sont pas nommés, ce cours les présente en plus
+
 # Ce que la notion représente
 
 ## Un fluide qui change de vitesse pousse sur ce qui le dévie

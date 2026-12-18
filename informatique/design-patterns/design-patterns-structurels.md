@@ -556,7 +556,7 @@ La pointeuse exporte, pour le bon `WO-2026-014`, quatre lignes : « 1,5 », « 2
 2. Dites quelles lignes l'adaptateur accepte, et pourquoi.
 3. Donnez le total des lignes acceptées et le reste sur le budget de 480 min.
 
-**Solution.**
+**Solution**
 
 Les trois premières lignes donnent 90, 150 et 120 min. La dernière donne $0{,}01 \times 60 = 0{,}6$ min, qui n'est pas un nombre entier de minutes : l'adaptateur la refuse et la signale.
 
@@ -642,7 +642,7 @@ La GMAO doit envoyer trois messages (avis de clôture, alerte de budget, rappel 
 2. Démontrez que, pour $m \geq 2$ messages et $n \geq 2$ canaux, le pont ne demande jamais plus de classes : $m + n \leq m \times n$.
 3. On ajoute un cinquième canal. Combien de classes nouvelles dans chaque solution ?
 
-**Solution.**
+**Solution**
 
 Sans pont, il faut $3 \times 4 = 12$ sous-classes ; avec un pont, $3 + 4 = 7$ classes. Un cinquième canal coûte 3 nouvelles sous-classes sans pont, une par message, et 1 seule classe avec le pont.
 
@@ -740,7 +740,7 @@ Le bon `WO-2026-014` reçoit la gamme de révision de la règle 4 : groupe « Ci
 2. Calculez la durée de la révision, puis celle du graissage.
 3. La racine `WorkOrder` accepte-t-elle le graissage ? Écrivez trois tests.
 
-**Solution.**
+**Solution**
 
 La révision dure 360 min et le graissage 180 min. La racine compare $360 + 180 = 540$ min au budget de 480 min : elle refuse le graissage, et le bon reste à 360 min.
 

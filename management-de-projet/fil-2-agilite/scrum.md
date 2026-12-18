@@ -381,7 +381,7 @@ Les vélocités des sprints 5, 6 et 7 valaient 37, 34 et 33 points. Après le sp
 2. Que vaut la moyenne des sprints 5 à 8 avec ce compte, et que vaudrait-elle si l'on comptait aussi C et D ?
 3. Chaque compte annonce une fin différente. Quel est l'écart de promesse, en sprints et en semaines ?
 
-**Solution.**
+**Solution**
 
 1. La DoD est une porte : C échoue sur les tests, D sur la revue de code. Aucune des deux n'est Terminée, la vélocité honnête vaut $8 + 5 = 13$ points.
 
@@ -476,7 +476,7 @@ Le sprint 9 dure 10 jours ouvrés et contient 40 points. Les relevés du soir so
 2. Quel est l'écart entre le réel et l'idéal à J7, et quel rythme faudrait-il pour finir sans rien changer ?
 3. Ce rythme est-il atteignable ? Que proposez-vous, chiffres à l'appui ?
 
-**Solution.**
+**Solution**
 
 1. La ligne idéale descend de $40 / 10 = 4$ points par jour : à J7, il devrait rester $40 - 4 \times 7 = 12$ points.
 
@@ -577,7 +577,7 @@ Un prestataire développe l'application congés pour la DRH « en Scrum ». Fait
 3. Quelle fraction du travail produit est perdue en reprise ?
 4. **Décision** : quels sont les trois premiers changements à imposer, et dans quel ordre ?
 
-**Solution.**
+**Solution**
 
 1. Existent : des sprints à cadence fixe, une vélocité, sans doute Planning, Daily Scrum et rétrospective. Manquent : un incrément qui atteint la production, une Review avec le client, un backlog réordonné (il est gelé), une DoD qui va jusqu'à la production. C'est du Water-Scrum-Fall : des sprints entre deux cascades.
 

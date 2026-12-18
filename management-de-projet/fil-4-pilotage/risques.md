@@ -422,7 +422,7 @@ Le sous-projet « voirie et réseaux » du chantier a identifié quatre risques 
 2. Classez-les et dites lesquels exigent une réponse planifiée (criticité ≥ 10 k€).
 3. Calculez l'EMV cumulé et proposez la réserve pour imprévus du sous-projet.
 
-**Solution.**
+**Solution**
 
 $$A = 0{,}30 \times 40 = 12\ \text{ k€} \qquad B = 0{,}20 \times 60 = 12\ \text{ k€}$$
 
@@ -498,7 +498,7 @@ Le pont roulant du chantier (risque R7 dans une version antérieure du registre)
 2. Calculez le coût espéré des options (b) et (c).
 3. Quelle option retenez-vous ? Que reste-t-il comme risque résiduel ?
 
-**Solution.**
+**Solution**
 
 $$\text{(a) accepter : } \text{EMV} = 0{,}25 \times 200 = 50\ \text{ k€}$$
 
@@ -568,7 +568,7 @@ La simulation donne, après réponses : P90 ≈ 108 k€ (risques supposés ind�
 2. La couverture actuelle tient-elle au P90 indépendant ? au P90 corrélé ? au P99 ?
 3. Décidez : garder 65 k€ de gestion, les ramener à 45 k€, ou les monter ; et dites ce que les réserves ne couvriront jamais.
 
-**Solution.**
+**Solution**
 
 1. Aujourd'hui, la couverture vaut $55 + 65 = 120$ k€. Avec une gestion à 45 k€, elle tomberait à $55 + 45 = 100$ k€.
 2. Au P90 indépendant (≈ 108 k€), la couverture actuelle tient avec 12 k€ de marge ; la version à 100 k€ ne tient pas (découvert de 8 k€). Au P90 corrélé (≈ 120 k€), la couverture actuelle tombe *juste*, sans marge. Au P99 (≈ 150 k€), aucune des deux ne tient.

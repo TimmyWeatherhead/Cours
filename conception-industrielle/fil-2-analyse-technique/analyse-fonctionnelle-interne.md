@@ -372,7 +372,7 @@ Le dossier de la cellule contient six phrases. Classez chacune en fonction de se
 1. Classez les six phrases.
 2. Comptez les fonctions de service et les fonctions techniques.
 
-**Solution.**
+**Solution**
 
 Les phrases a) et c) citent un élément du milieu extérieur, le cariste et l'ambiance : ce sont les fonctions de service FP2 et FC5. Les phrases b), d), e) et f) ne citent que des constituants ou le carton : ce sont FT21, FT12, FT23 et FT4.
 
@@ -442,7 +442,7 @@ L'intégrateur propose une variante : un préhenseur double de 19 kg, au lieu du
 2. Au nouveau format, calculez le temps par carton et la marge relative sur le temps.
 3. La variante tient-elle les niveaux pour les deux formats ?
 
-**Solution.**
+**Solution**
 
 Avec deux cartons de 12 kg, la masse portée vaut $2 \times 12 + 19 = 43$ kg, au-delà des 40 kg. Avec deux cartons de 8 kg, elle vaut $2 \times 8 + 19 = 35$ kg : elle est acceptée.
 
@@ -562,7 +562,7 @@ Dans son offre détaillée, l'intégrateur a ajouté une **étiqueteuse de palet
 3. Comment assurer FC9 sans ajouter de constituant ?
 4. Donnez les taux et le nombre de contributions après décision.
 
-**Solution.**
+**Solution**
 
 L'offre couvre 12 fonctions sur 13, donc $\tau_F = 12/13 \approx 92{,}3\,\%$. Elle compte 9 constituants utiles sur 10, donc $\tau_C = 9/10 = 90\,\%$.
 

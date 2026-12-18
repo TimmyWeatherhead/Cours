@@ -3,7 +3,7 @@ id: Timmy-INF-BDD-BORI-001
 titre: Bases orientées graphe : nœuds, relations et requêtes Cypher
 niveau: intermediaire
 classe: BAC+2
-tags: [base de données, base orientée graphe, Neo4j, Cypher, GQL, graphe de propriétés, SGBD]
+tags: [but-informatique, base de données, base orientée graphe, Neo4j, Cypher, GQL, graphe de propriétés, SGBD]
 ordre: 2
 resume: Une base orientée graphe range les relations elles-mêmes, et non des clés à recoller. Elle répond vite aux questions de parcours (amis d'amis, chaînes d'approvisionnement, fraude), mais ne remplace pas une base relationnelle pour les calculs sur toute une table.
 ---

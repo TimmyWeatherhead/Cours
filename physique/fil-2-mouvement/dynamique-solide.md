@@ -10,6 +10,8 @@ resume: Le principe fondamental de la dynamique relie les actions mécaniques au
 
 > **Fil rouge 2 (mouvement)** · **Vient de** : [cinématique du point et du solide](cinematique-point-solide.md) (BUT), [statique du solide](../fil-1-forces-equilibre/statique-solide-liaisons.md) (BUT) · outil maths : [dérivées et différentielles](../../mathematiques/fil-1-linearite/derivees-differentielles.md), [intégrales](../../mathematiques/fil-1-linearite/integrales.md) (moment d'inertie) · **Sert à** : choix des motorisations, dimensionnement des guidages, équilibrage des rotors
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R3.01 « Mécanique » : géométrie des masses, principe fondamental de la dynamique pour des mouvements simples ; cette ressource est en 2e année, ce cours la prépare
+
 # Ce que la notion représente
 
 ## Du mouvement à ses causes

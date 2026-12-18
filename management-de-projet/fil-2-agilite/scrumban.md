@@ -361,7 +361,7 @@ L'équipe Éclipse, 6 développeurs, a une vélocité moyenne de 30 points par s
 2. Vérifier que le buffer couvre le pire cas mesuré.
 3. Une urgence de 7 points arrive le jour 2 : l'engagement tient-il ?
 
-**Solution.**
+**Solution**
 
 1. Engagement : $0{,}8 \times 30 = 24$ points. Buffer : $0{,}2 \times 30 = 6$ points. On vérifie : $24 + 6 = 30 = C$.
 
@@ -443,7 +443,7 @@ Le board de l'équipe Éclipse montre un débit de 4 cartes par jour. Le WIP est
 2. Calculer le WIP maximal qui tient 2,5 jours.
 3. Conclure et proposer la limite à afficher.
 
-**Solution.**
+**Solution**
 
 1. $T = \dfrac{\text{WIP}}{D} = \dfrac{8}{4} = 2$ jours : la limite actuelle fait mieux que la cible.
 
@@ -521,7 +521,7 @@ Un client majeur signale un bug actif en production, de classe « Expédier », 
 
 ![Dessin 8 : situation de l'exercice 3 à mi-sprint ; engagement 13 sur 27, buffer 5 sur 7, file d'urgences pleine à 3 cartes, et la nouvelle urgence de 4 points fractionnée en un correctif minimal de 2 points, qui entre dans le buffer, et une suite de 2 points renvoyée au sprint 16](img/scrumban-ex3-situation.svg)
 
-**Solution.**
+**Solution**
 
 1. Buffer restant : $7 - 5 = 2$ points. L'engagement a encore $27 - 13 = 14$ points à livrer en 5 jours : il n'a pas de marge.
 

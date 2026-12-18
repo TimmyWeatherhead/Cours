@@ -247,7 +247,7 @@ Le dossier de spécification de la machine d'ensachage compte 240 exigences : 62
 2. Calculer la part de chaque niveau d'essai, en pourcentage.
 3. Quelle part des exigences le client ne verra-t-il jamais prouvée sous ses yeux à la FAT ?
 
-**Solution.**
+**Solution**
 
 1. **Totaux.** $62 + 28 + 150 = 240$ et $32 + 48 + 160 = 240$ : les deux comptes sont justes.
 
@@ -303,7 +303,7 @@ Le plan de vérification d'une machine de palettisation retient 120 exigences po
 2. Calculer le taux de couverture de chaque domaine.
 3. Quel domaine traiter en priorité avant le jalon FAT, et pourquoi ?
 
-**Solution.**
+**Solution**
 
 1. La couverture globale compte les exigences couvertes, $54 + 34 + 8 = 96$, sur 120 :
 
@@ -374,7 +374,7 @@ La campagne FAT d'un projet frère suit ce plan cumulé sur 8 semaines (120 exig
 2. Calculer le ratio d'avancement de la campagne.
 3. Quelle cadence faudrait-il en S5 pour tenir le plan (90 exigences) ? Est-ce plausible sans action ?
 
-**Solution.**
+**Solution**
 
 1. L'écart en S4 vaut $70 - 58 = 12$ exigences, soit $12/120 = 10\,\%$ du total.
 
@@ -446,7 +446,7 @@ Le chef de projet peut ouvrir, dès S5, un poste de nuit qui ajoute 6 exigences 
 2. Calculer la date de fin avec le poste de nuit.
 3. Comparer les deux coûts, pénalités comprises, et conclure.
 
-**Solution.**
+**Solution**
 
 1. **Sans action.** Le plan prévoit 80 exigences en S4 : ratio $60/80 = 0{,}75$. À 15 par semaine, la campagne finit après $200/15 \approx 13{,}33$ semaines : 3,33 semaines de retard, donc 4 semaines entamées et 32 k€ de pénalités.
 
@@ -526,7 +526,7 @@ Un poste de nuit peut ajouter 25 h de banc par semaine, pour 70 € de l'heure. 
 2. Combien de semaines de poste de nuit faut-il au minimum pour finir en 12 semaines ? Au plus tard, quand faut-il l'ouvrir ?
 3. Comparer le coût du poste de nuit à la pénalité évitée, puis dire pourquoi on l'ouvre plus tôt en pratique.
 
-**Solution.**
+**Solution**
 
 1. **Charge.** $160 \times 3 = 480$ h. De jour seul : $480/35 \approx 13{,}71$ semaines, soit 1,71 semaine de retard, 2 semaines entamées et 16 k€ de pénalités.
 
@@ -606,7 +606,7 @@ Votre bureau d'études doit équiper un client d'une machine d'assemblage à pr�
 2. Calculer le surcoût espéré et le retard espéré de l'option B.
 3. Recommander une option au comité de pilotage et préciser quelles parties du V restent non négociables dans les deux cas.
 
-**Solution.**
+**Solution**
 
 1. Pour A, le surcoût espéré est la probabilité d'échec multipliée par son coût :
 
@@ -696,7 +696,7 @@ Le client accepte une exigence si l'intervalle de confiance à 95 % de la grande
 
 **Rappel.** [Loi normale et échantillonnage](../../mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md) : la moyenne de $n$ mesures fluctue $\sqrt{n}$ fois moins qu'une mesure seule ; pour diviser la demi-largeur d'un intervalle par 2, il faut 4 fois plus de mesures.
 
-**Solution.**
+**Solution**
 
 1. **EX-014.** Demi-largeur $1{,}96 \times 1{,}8/6 \approx 0{,}59$ : l'intervalle va de 60,81 à 61,99 sachets par minute, entièrement au-dessus de 60. L'exigence est prouvée.
 

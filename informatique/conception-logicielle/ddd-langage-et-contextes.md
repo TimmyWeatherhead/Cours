@@ -412,7 +412,7 @@ Le compte rendu d'entretien contient les termes suivants : bon de travail, inter
 1. Rangez chaque terme dans son contexte : Maintenance, Magasin ou Planification.
 2. Comptez les entrées du glossaire, et les mots qui ont deux sens.
 
-**Solution.**
+**Solution**
 
 La Maintenance reçoit 4 termes : bon de travail, intervention (réparation), technicien, machine. Le Magasin en reçoit 2 : pièce détachée, niveau de stock. La Planification en reçoit 3 : créneau, intervention (créneau réservé), ressource.
 
@@ -483,7 +483,7 @@ La Planification envoie à la Maintenance un créneau réalisé sur la ressource
 1. Traduisez le créneau en durée de la Maintenance.
 2. Le bon peut-il l'accepter ? Combien de minutes restera-t-il ?
 
-**Solution.**
+**Solution**
 
 La couche anticorruption retire le préfixe `R-` et convertit l'écart des heures en minutes : 120 min sur la machine `PRESSE-03`. Le total passe à $360 + 120 = 480$ min, égal au budget : l'intervention est acceptée, et il reste 0 min.
 
@@ -582,7 +582,7 @@ Un développeur propose une seule classe `Intervention`, partagée par la Mainte
 2. Montrez que ce modèle unique contredit la règle de l'expert.
 3. Dites quel découpage et quelle relation de la carte des contextes corrigent le problème.
 
-**Solution.**
+**Solution**
 
 Avec le modèle unique, le bon additionne tout ce qui s'appelle « intervention » : $90 + 150 + 120 + 180 = 540$ min. Il se croit au-delà du budget de 480 min, alors que seules 360 min ont été travaillées.
 

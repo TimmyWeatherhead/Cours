@@ -411,7 +411,7 @@ form button[type="submit"] { background: var(--color-alert); }
 1. Calculez la spécificité de chaque sélecteur.
 2. Dites quelle couleur prend le bouton, puis comment obtenir l'accent `#2563EB` sans `!important`.
 
-**Solution.**
+**Solution**
 
 Les spécificités valent $(1\,;\,0\,;\,1)$, $(0\,;\,0\,;\,1)$, $(0\,;\,2\,;\,0)$ et $(0\,;\,1\,;\,2)$. Le premier sélecteur a seul un identifiant : il gagne, et le bouton prend la couleur du texte `#1F2937`.
 
@@ -502,7 +502,7 @@ La rangée du formulaire mesure 496 px. Elle contient le champ durée (128 px da
 1. Calculez la largeur occupée par le bouton, avec et sans `box-sizing: border-box`.
 2. Déduisez-en la largeur du champ commentaire dans les deux cas.
 
-**Solution.**
+**Solution**
 
 En `content-box`, le bouton occupe $144 + 32 + 4 = 180$ px, et le commentaire $496 - 128 - 180 - 32 = 156$ px. En `border-box`, le bouton occupe 144 px et le commentaire 192 px. L'oubli de `border-box` coûte 36 px au champ de saisie.
 
@@ -583,7 +583,7 @@ La page `.work-order-page` a une marge interne de `1rem` de chaque côté. Elle 
 2. Vérifiez la contrainte de l'encadré sur la tablette.
 3. Écrivez trois tests Python de ces résultats.
 
-**Solution.**
+**Solution**
 
 Sur le téléphone, $360 < 600$ : une seule colonne de $360 - 32 = 328$ px. Sur la tablette, $800 \geq 600$ : deux colonnes de 496 px et 248 px. L'encadré exige $15 \times 16 = 240$ px, et $248 \geq 240$ : la contrainte est tenue, avec 8 px de marge.
 

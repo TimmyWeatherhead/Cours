@@ -313,7 +313,7 @@ Pour le contrôle des pièces de la ligne d'assemblage, le chef de projet propos
 2. Le business case est-il justifié ?
 3. Quelle marge reste-t-il avant le seuil, en mois ?
 
-**Solution.**
+**Solution**
 
 1. **Délai.** $T = 240 / 64 = 3{,}75$ ans.
 
@@ -373,7 +373,7 @@ Une étape d'installation de quatre robots a un budget de 850 k€, avec une tol
 2. Quelle est la prévision de fin d'étape ?
 3. Faut-il déclarer une exception ?
 
-**Solution.**
+**Solution**
 
 1. La tolérance vaut $850 \times 0{,}08 = 68$ k€. Les bornes sont $850 - 68 = 782$ k€ et $850 + 68 = 918$ k€.
 
@@ -437,7 +437,7 @@ Une étape doit se terminer au jour J100, avec une tolérance de +14 jours. Au j
 2. L'exception est-elle déclenchée à J50 ?
 3. De combien la prévision dépasse-t-elle le plafond ?
 
-**Solution.**
+**Solution**
 
 1. Le plafond est J100 + 14 = J114.
 
@@ -500,7 +500,7 @@ Le comité propose des tolérances d'étape croissantes avec le risque : +8 % po
 2. Quel taux uniforme $t$, appliqué aux trois étapes, consomme exactement la tolérance du projet ?
 3. L'étape 1 se termine à 1 160 k€. Quel taux uniforme reste possible pour les étapes 2 et 3 ?
 
-**Solution.**
+**Solution**
 
 1. **Empilement.** La tolérance du projet vaut $3\,740 \times 0{,}10 = 374$ k€. Les tolérances d'étape font $88 + 168 + 163{,}5 = 419{,}5$ k€, soit 45,5 k€ de trop : si chaque étape use sa tolérance, le projet sort de la sienne sans qu'aucune alerte d'étape ne parte.
 
@@ -583,7 +583,7 @@ Le chef de projet estime le restant au prix du plan, $R = B - \text{EV}$, et con
 2. Calculer le CPI, puis la prévision de l'assurance projet. Y a-t-il exception ?
 3. Quel CPI faudrait-il tenir sur le travail restant pour finir juste au plafond ?
 
-**Solution.**
+**Solution**
 
 1. **Prévision au prix du plan.** Plafond : $1\,090 \times 1{,}05 = 1\,144{,}5$ k€. Restant $1\,090 - 400 = 690$ k€, d'où $F = 440 + 690 = 1\,130$ k€ : sous le plafond, pas d'exception.
 
@@ -669,7 +669,7 @@ Trois options sont sur la table :
 2. Quelle option tient à la fois le business case et l'objectif de capacité ?
 3. Pourquoi l'option B, malgré un délai conforme, peut-elle être rejetée ?
 
-**Solution.**
+**Solution**
 
 1. A : $3{,}72 / 0{,}610 \approx 6{,}10$ ans. B : CAPEX $3{,}72 - 0{,}45 = 3{,}27$ M€ et gains $610 - 90 = 520$ k€ par an, soit $3{,}27 / 0{,}520 \approx 6{,}29$ ans.
 
@@ -750,7 +750,7 @@ Le chef de projet présente deux options :
 
 **Rappel.** [PMBOK](pmbok.md) : la valeur monétaire espérée d'un risque (EMV) est sa probabilité multipliée par son impact ; on l'ajoute au coût certain pour obtenir le coût espéré d'une option.
 
-**Solution.**
+**Solution**
 
 1. **Coûts.** B : $1{,}25 + 1{,}49 + 1{,}09 = 3{,}83$ M€, certain. A : $1{,}25 + 1{,}49 + 1{,}00 = 3{,}74$ M€ sans dépassement, $3{,}89$ M€ avec. Coût espéré de A : $3{,}74 + 0{,}40 \times 0{,}15 = 3{,}80$ M€.
 

@@ -320,7 +320,7 @@ On isole le circuit de vide de la cellule. Il compte quatre blocs : le distribut
 2. Listez les liens internes et les liens qui traversent la frontière du circuit, avec leur nature.
 3. Combien d'interfaces faut-il spécifier ?
 
-**Solution.**
+**Solution**
 
 Avec $n = 4$ blocs, il y a $\dfrac{4 \times 3}{2} = 6$ paires.
 
@@ -390,7 +390,7 @@ Le convoyeur d'accumulation tourne en continu, deux postes de 7 h, 220 jours par
 1. Calculez le rendement de la chaîne et la puissance absorbée.
 2. On remplace le réducteur par un réducteur à engrenages parallèles de rendement 0,95. Quelle énergie AeroRive économise-t-elle par an ?
 
-**Solution.**
+**Solution**
 
 $\eta = 0{,}97 \times 0{,}80 \times 0{,}65 \times 0{,}95 \approx 0{,}479$, donc $P_a = 0{,}25 / 0{,}479 \approx 0{,}522$ kW.
 
@@ -476,7 +476,7 @@ Le fournisseur propose de supprimer le pré-vide : l'automate ouvre le distribut
 2. Faites le bilan d'énergie électrique du robot et le bilan d'air sur une heure.
 3. Faut-il acheter un compresseur plus gros, ou accepter la proposition du fournisseur ?
 
-**Solution.**
+**Solution**
 
 Le diagramme compte 9 blocs et 22 interfaces : 8 d'énergie, 5 de matière, 9 d'information.
 

@@ -10,6 +10,8 @@ resume: Une poulie fixe change la direction d'un effort ; un palan à n brins di
 
 > **Fil rouge 3 (énergie & puissance)** · **Vient de** : [puissance et rendement](puissance-rendement.md) (Tle), [travail d'une force](travail-energie.md) (1ère), [cinématique du point et du solide](../fil-2-mouvement/cinematique-point-solide.md) (BUT) · outil maths : [suites](../../mathematiques/fil-1-linearite/suites-limites.md) (somme géométrique), [exponentielle](../../mathematiques/fil-1-linearite/exponentielle-logarithme.md) · **Sert à** : [bilans de puissance et choix d'un moteur](energetique-bilans-puissance.md) (BUT)
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R1.01 « Mécanique » (statique) ; les poulies, les courroies et le rendement sont repris en 2e année, ressource R4.05 « Ingénierie de construction mécanique »
+
 # Ce que la notion représente
 
 ## La poulie fixe change la direction

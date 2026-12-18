@@ -451,7 +451,7 @@ La GMAO manipule quatre notions :
 1. Classez chaque notion : entité ou objet-valeur ?
 2. Vérifiez en Python deux cas : deux durées de 90 min, puis deux techniciens nommés Alice Martin, de badges `T-07` et `T-12`.
 
-**Solution.**
+**Solution**
 
 La durée et la quantité sont des objets-valeurs : on ne suit pas « cette durée-là », seule sa valeur compte. Le technicien et la machine sont des entités : on les suit dans le temps par leur badge ou leur numéro.
 
@@ -524,7 +524,7 @@ Le bon `WO-2026-014` a un budget $B = 480$ min et part vide. On lui demande, dan
 2. Donnez le total après chaque demande, puis le reste.
 3. Écrivez trois tests de l'invariant, sans base de données.
 
-**Solution.**
+**Solution**
 
 Le total vaut 90, puis 240, puis 360 min. La demande de 180 min mènerait à 540 min, donc elle est refusée : le total reste 360 min et le reste vaut 120 min.
 
@@ -641,7 +641,7 @@ Le bon `WO-2026-014` de `PRESSE-03` en est à 360 min sur 480 min. En fin de jou
 2. Donnez le contenu de l'événement `WorkOrderClosed`.
 3. Démontrez qu'aucune intervention ne peut être ajoutée après la clôture.
 
-**Solution.**
+**Solution**
 
 La demande de 180 min est refusée, car $360 + 180 = 540 > 480$. Celle de 120 min est acceptée : $360 + 120 = 480$, et $480 \leq 480$. Le budget est atteint, sans être dépassé.
 

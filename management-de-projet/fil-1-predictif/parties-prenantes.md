@@ -333,7 +333,7 @@ Sur le projet de nouvelle ligne, le chef de projet présente ce RACI de quatre l
 2. Quelles lignes ne respectent pas la règle du RACI, et quelle part des livrables cela représente-t-il ?
 3. Proposer une correction pour chacune.
 
-**Solution.**
+**Solution**
 
 1. **Comptage.** Cahier des charges : 1 A ; plan d'implantation : 2 A ; dossier de formation : 0 A ; PV de réception : 1 A.
 
@@ -396,7 +396,7 @@ Un projet de nouvelle ligne d'embouteillage a identifié 9 parties prenantes. De
 2. Calculer l'augmentation, en canaux et en euros par mois.
 3. Quel rôle du registre aurait dû faire identifier le bureau de contrôle dès le départ ?
 
-**Solution.**
+**Solution**
 
 1. On trouve 36 canaux à 9 acteurs et 55 canaux à 11 acteurs.
 
@@ -482,7 +482,7 @@ Le dossier de qualification d'un produit est relu par 6 valideurs, qui rendent c
 2. Calculer les jours gagnés et leur valeur.
 3. Quelle règle du RACI explique l'écart ?
 
-**Solution.**
+**Solution**
 
 1. En séquentiel, la validation dure 72 jours ; avec le RACI, 12 jours.
 
@@ -560,7 +560,7 @@ Le chef de projet dispose d'un jour par semaine pour communiquer, soit 7 h par s
 2. Le plan tient-il dans les 28 h ? De combien dépasse-t-il ?
 3. Le plan du cours confie les fournisseurs aux achats. Que devient la charge du chef de projet ?
 
-**Solution.**
+**Solution**
 
 1. **Charges.** Production $20 \times 0{,}25 = 5$ h ; achats $4 \times 1 = 4$ h ; fournisseurs $4 \times 1{,}5 = 6$ h ; maintenance $2 \times 1{,}5 = 3$ h ; direction 4 h ; qualité $4 \times 4{,}5 / 9 = 2$ h ; HSE $5 \times 3{,}6 / 9 = 2$ h ; clients pilotes $4 \times 9 / 9 = 4$ h. Total : 30 h par mois.
 
@@ -642,7 +642,7 @@ Le chef de projet propose une organisation en cercles : un noyau de 5 acteurs (c
 2. Calculer l'économie mensuelle, puis sur les 9 mois du projet.
 3. Le projet doit s'étendre à de nouveaux acteurs. À partir de combien d'acteurs un réseau complet dépasse-t-il 100 canaux ?
 
-**Solution.**
+**Solution**
 
 1. **Cercles.** Le noyau compte $\dfrac{5 \times 4}{2} = 10$ canaux, plus 6 canaux vers l'extérieur : 16 canaux au lieu de 55.
 
@@ -735,7 +735,7 @@ Trois options :
 
 ![Dessin — Exercice 6 : trois cartes d'options, A 120 k€ certains, B 15 k€ attendus avec badge décision retenue, C 54 k€ attendus avec un pire cas à 180 k€](img/parties-prenantes-exo3-decision.svg)
 
-**Solution.**
+**Solution**
 
 1. A coûte 120 k€ certains, B 15 k€ attendus, C 54 k€ attendus.
 
@@ -810,7 +810,7 @@ Un atelier individuel avec un client coûte 4 k€ et porte sa probabilité de s
 
 **Rappel.** [PMBOK](pmbok.md) : la valeur monétaire espérée (EMV) d'un risque est sa probabilité multipliée par son impact ; on l'ajoute au coût certain d'une option pour la comparer aux autres.
 
-**Solution.**
+**Solution**
 
 1. **Sans atelier.** $X$ suit la loi $\mathcal{B}(5\,;\,0{,}8)$. $P(X = 5) = 0{,}8^5 \approx 0{,}328$ et $P(X = 4) = 5 \times 0{,}8^4 \times 0{,}2 \approx 0{,}410$, d'où $P(X \geq 4) \approx 0{,}737$. Le jalon est bloqué avec la probabilité 0,263 : coût espéré $0{,}263 \times 180 \approx 47{,}3$ k€.
 

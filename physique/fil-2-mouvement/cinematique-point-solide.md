@@ -10,6 +10,8 @@ resume: La cinématique décrit le mouvement sans en chercher la cause. Pour un 
 
 > **Fil rouge 2 (mouvement)** · **Vient de** : [mouvement dans le champ de pesanteur et sur un plan incliné](mouvement-parabolique-plan-incline.md) (Tle) · outil maths : [dérivées et différentielles](../../mathematiques/fil-1-linearite/derivees-differentielles.md), [torseurs](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md) (produit vectoriel, transport), [radians et cercle trigonométrique](../../mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md) · **Sert à** : [dynamique du solide](dynamique-solide.md) (BUT), analyse des mécanismes, lois entrée-sortie
 
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.01 « Mécanique » : cinématique du solide, vitesse et accélération, introduction aux mécanismes
+
 # Ce que la notion représente
 
 ## Décrire avant d'expliquer

@@ -547,7 +547,7 @@ L'équipe de la GMAO a quatre besoins de création :
 1. Associez un patron de création à chaque besoin.
 2. Écrivez une fonction de choix qui retrouve ces quatre réponses.
 
-**Solution.**
+**Solution**
 
 Le besoin a relève de la fabrique, le besoin b de la fabrique abstraite, le besoin c du monteur et le besoin d du prototype. Aucun besoin ne demande une instance unique : le singleton n'est pas retenu.
 
@@ -609,7 +609,7 @@ Le `WorkOrder` de l'exercice n'a pas de clôture. Son contrat dit : il accepte t
 1. Démontrez que `ArchivedWorkOrder` viole le principe de Liskov.
 2. Proposez une correction.
 
-**Solution.**
+**Solution**
 
 `top_up` réussit sur un `WorkOrder` : $360 + 120 = 480 \leq 480$. Elle échoue sur un `ArchivedWorkOrder` dans le même état. Le sous-type ne peut donc pas remplacer son type.
 
@@ -690,7 +690,7 @@ On rejoue la journée du 7 décembre 2026. La numérotation injectée part de la
 2. Démontrez que le monteur ne rend jamais un bon sans machine ou de budget nul.
 3. Écrivez trois tests, sans base de données ni singleton.
 
-**Solution.**
+**Solution**
 
 Le bon reçoit le numéro `WO-2026-014`. Les trois premières interventions donnent 360 min ; celle de 180 min est refusée, car $360 + 180 = 540 > 480$. Il reste 120 min.
 

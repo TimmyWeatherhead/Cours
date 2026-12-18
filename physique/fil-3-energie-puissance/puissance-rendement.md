@@ -10,6 +10,8 @@ resume: La puissance P = W / Δt mesure le rythme du transfert d'énergie, en wa
 
 > **Fil rouge 3 (énergie & puissance)** · **Vient de** : [énergie cinétique et énergie mécanique](energie-cinetique-potentielle.md) (1ère), [travail d'une force](travail-energie.md) (1ère) · outil maths : [radians et cercle trigonométrique](../../mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md) · **Sert à** : [poulies, palans et courroies](poulies-palans-courroies.md) (BUT), [bilans de puissance et choix d'un moteur](energetique-bilans-puissance.md) (BUT)
 
+> **Programme officiel** · Programme de physique-chimie et mathématiques de terminale STI2D (BO spécial n° 8 du 25 juillet 2019) · mouvement de rotation : moment d'un couple, relation entre vitesse linéaire et vitesse angulaire, puissance
+
 # Ce que la notion représente
 
 **Place dans les programmes.** Dans la voie générale, la puissance, le bilan de puissance et le rendement d'un convertisseur sont au programme de physique-chimie de Première, à propos des phénomènes électriques ; le programme de Terminale y ajoute le flux thermique, une puissance exprimée en watts, et le rendement d'une cellule photovoltaïque. Le couple et la vitesse angulaire n'y figurent pas : ils sont au programme de physique-chimie de Terminale STI2D (mouvement de rotation, moment d'un couple), qui définit aussi la puissance instantanée comme la dérivée de l'énergie par rapport au temps. Dans la voie générale, l'enseignement de sciences de l'ingénieur aborde dès la Première le couple, avec les torseurs d'actions mécaniques, et la vitesse angulaire. Ce cours les emploie pour les machines de l'atelier.

@@ -327,7 +327,7 @@ Sous le champ « Durée (min) », une aide indique « Budget restant : 120 min �
 2. Calculez le rapport de contraste avec le blanc, et concluez pour le critère `3.2`.
 3. Le gris `#6B7280` a une luminance $L \approx 0{,}1672$. Convient-il ?
 
-**Solution.**
+**Solution**
 
 La luminance vaut $L \approx 0{,}3636$ et le rapport $C \approx 2{,}54$. Or $2{,}54 < 4{,}5$ : l'aide n'est pas conforme. Elle échouerait même en grand texte, car $2{,}54 < 3$.
 
@@ -445,7 +445,7 @@ Par page, l'auditeur a compté 30 critères applicables à l'accueil, 48 au bon 
 1. Calculez le taux de conformité global et donnez l'état de conformité.
 2. Calculez le taux moyen et comparez-le au taux global.
 
-**Solution.**
+**Solution**
 
 Le taux global vaut $\dfrac{46}{50} = 92$ % : la GMAO est partiellement conforme. Le taux moyen vaut environ 97,2 %. Il est plus élevé, car les quatre échecs ne pèsent que sur une page sur trois.
 
@@ -539,7 +539,7 @@ La version actuelle de la page a un pictogramme sans `alt`, un champ `comment` s
 1. Écrivez trois tests : la page actuelle a trois constats automatiques ; la page corrigée n'en a aucun ; le taux passe de 92 % à 100 %.
 2. Démontrez que la page corrigée est totalement conforme sur ses 50 critères applicables.
 
-**Solution.**
+**Solution**
 
 La page actuelle donne trois constats automatiques, sur les critères `1.1`, `11.1` et `3.2`, plus le critère `10.7` vu à la main : $\dfrac{46}{50} = 92$ %. On ajoute l'alternative, l'étiquette, le gris `#6B7280` et le contour du focus.
 

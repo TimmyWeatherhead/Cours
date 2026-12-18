@@ -10,6 +10,8 @@ resume: Avec la deuxième loi de Newton, ΣF = m a, on obtient le vecteur accél
 
 > **Fil rouge 2 (mouvement)** · **Vient de** : [mouvement uniformément accéléré et chute libre](mrua-chute-libre.md) (1ère) · outil maths : [la dérivée, vitesse d'une fonction](../../mathematiques/fil-1-linearite/derivation-vitesse.md), [trigonométrie](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) · **Sert à** : [cinématique du point et du solide](cinematique-point-solide.md) (BUT), [dynamique du solide](dynamique-solide.md) (BUT)
 
+> **Programme officiel** · Programme de spécialité physique-chimie de terminale générale (BO spécial n° 8 du 25 juillet 2019) · « Mouvement et interactions » : vecteurs position, vitesse et accélération, deuxième loi de Newton, mouvement dans un champ uniforme
+
 # Ce que la notion représente
 
 ## Position, vitesse, accélération

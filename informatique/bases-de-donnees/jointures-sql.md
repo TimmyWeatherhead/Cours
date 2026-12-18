@@ -298,7 +298,7 @@ On veut la liste des ordres de fabrication avec le nom de leur machine.
 1. Combien de lignes rend `ordres_fabrication AS o INNER JOIN machines_cnc AS m ON o.machine_id = m.id` ? Quel ordre manque ?
 2. Écrivez une requête qui garde tous les ordres, et donnez son nombre de lignes.
 
-**Solution.**
+**Solution**
 
 1. La jointure interne rend 4 lignes ; l'ordre 105 manque, car il n'a pas de machine.
 2. On garde la table des ordres à gauche d'un `LEFT JOIN` :
@@ -361,7 +361,7 @@ Le planificateur cherche les machines qui n'ont reçu aucun ordre.
 1. Écrivez cette anti-jointure avec `LEFT JOIN … IS NULL`.
 2. Un collègue écrit `SELECT nom FROM machines_cnc WHERE id NOT IN (SELECT machine_id FROM ordres_fabrication);`. Combien de lignes obtient-il ? Pourquoi ?
 
-**Solution.**
+**Solution**
 
 1. On garde les lignes seules du `LEFT JOIN` :
 
@@ -450,7 +450,7 @@ LEFT JOIN ordres_fabrication AS o ON o.machine_id = m.id
 WHERE o.quantite >= 30;
 ```
 
-**Solution.**
+**Solution**
 
 1. Avec le test dans `WHERE`, la requête rend 2 lignes : le tour T1 avec les ordres 101 (40 pièces) et 104 (60 pièces).
 2. Avec le test dans `ON`, elle rend 5 lignes : les 2 paires du tour T1, puis la fraiseuse F1, le centre C1 et la rectifieuse R1, chacun avec `NULL`.
@@ -543,7 +543,7 @@ L'atelier A reçoit deux machines de plus : il compte maintenant $k = 4$ machine
 1. Combien de binômes rend l'auto-jointure du cours, avec `m1.id < m2.id` ?
 2. Combien de lignes rendrait-elle avec `m1.id <> m2.id`, puis sans aucun test sur les `id` ?
 
-**Solution.**
+**Solution**
 
 1. L'auto-jointure rend 7 binômes : 6 dans l'atelier A et 1 dans l'atelier B.
 2. Avec `<>`, chaque binôme apparaît dans les deux sens : 14 lignes. Sans test sur les `id`, s'ajoutent les 6 paires d'une machine avec elle-même : 20 lignes.

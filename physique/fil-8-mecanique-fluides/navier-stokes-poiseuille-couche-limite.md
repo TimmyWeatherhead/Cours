@@ -10,6 +10,8 @@ resume: Les équations de Navier-Stokes écrivent le principe fondamental de la 
 
 > **Fil rouge 8 (mécanique des fluides)** · **Vient de** : [quantité de mouvement, pompe et réseau](quantite-mouvement-pompes-reseau.md) (BUT), [fluides réels et pertes de charge](pertes-de-charge-fluides-reels.md) (BUT) · outil maths : [équations différentielles](../../mathematiques/fil-1-linearite/equations-differentielles.md), [intégrales](../../mathematiques/fil-1-linearite/integrales.md) · **Sert à** : la lubrification des guidages et des paliers, les fuites des composants hydrauliques, la simulation numérique des écoulements
 
+> **Programme officiel** · Master Mécanique, fiche nationale RNCP38682 (France compétences) · bloc RNCP38682BC05 « Résoudre des problèmes complexes en mobilisant les concepts fondamentaux de mécanique » (compétence « Mobiliser les connaissances théoriques approfondies dans les domaines de la mécanique (fluides, solides) »)
+
 # Ce que la notion représente
 
 ## La viscosité, un frottement entre couches

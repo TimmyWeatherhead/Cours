@@ -404,7 +404,7 @@ Un neuvième dossier arrive au comité : T, des capteurs connectés (IoT) pour l
 2. Quel critère rapporterait le plus d'être amélioré d'un point ?
 3. Le comité rééquilibre les poids : urgence 0,20 → 0,10, maîtrise 0,15 → 0,25. Recalculez le score et concluez.
 
-**Solution.**
+**Solution**
 
 1. On multiplie chaque note par son poids et on fait la somme :
 
@@ -487,7 +487,7 @@ Un portefeuille de quatre sous-projets est pointé :
 2. Calculez le CPI pondéré du portefeuille et comparez-le à la moyenne simple des CPI.
 3. Calculez l'EAC du portefeuille et le dépassement prévu.
 
-**Solution.**
+**Solution**
 
 1. $\text{CPI}_1 = 450/500 = 0{,}90$ ; $\text{CPI}_2 = 330/300 = 1{,}10$ ; $\text{CPI}_3 = 190/200 = 0{,}95$ ; $\text{CPI}_4 = 55/70 \approx 0{,}79$.
 
@@ -569,7 +569,7 @@ Le client vient de reporter son besoin d'un an : la valeur attendue retombe à 6
 
 ![Exercice 3 : le projet R (BAC 750 k€, 465 k€ déjà dépensés, CPI 0,56) face à ses deux issues — continuer (−876 k€ puis +600 k€, solde −276 k€) ou arrêter (−50 k€ puis +120 k€, solde +70 k€)](img/portefeuille-exo3-decision.svg)
 
-**Solution.**
+**Solution**
 
 1. Le rendement constaté est mauvais :
 

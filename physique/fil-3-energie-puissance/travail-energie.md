@@ -10,6 +10,8 @@ resume: Le travail d'une force constante, W = F⃗ · AB⃗ = F × AB × cos θ,
 
 > **Fil rouge 3 (énergie & puissance)** · **Vient de** : [formes d'énergie et conversions](energies-conversions.md) (3ème) · outil maths : [produit scalaire](../../mathematiques/fil-2-geometrie-vecteurs/produit-scalaire.md) · **Sert à** : [énergie cinétique et énergie mécanique](energie-cinetique-potentielle.md) (1ère), [puissance et rendement](puissance-rendement.md) (Tle)
 
+> **Programme officiel** · Programme de spécialité physique-chimie de première générale (BO spécial n° 1 du 22 janvier 2019) · « L'énergie : conversions et transferts », partie « Aspects énergétiques des phénomènes mécaniques » : travail d'une force constante, forces conservatives et non conservatives, énergie potentielle de pesanteur
+
 # Ce que la notion représente
 
 ## Le travail, une énergie transférée par une force

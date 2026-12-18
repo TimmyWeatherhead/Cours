@@ -381,7 +381,7 @@ Un autre département d'Aurora Bank prépare son premier PI de 10 semaines : 6 �
 2. Calculez la capacité du PI.
 3. Calculez l'engagement du PI, et le nombre de points que la réserve protège.
 
-**Solution.**
+**Solution**
 
 1. On additionne les capacités : 200 points par itération, soit environ 33 points par équipe, un ordre de grandeur plausible.
 2. Quatre itérations de développement donnent $200 \times 4 = 800$ points.
@@ -465,7 +465,7 @@ Le même département mesure trois PI : PI-1 engagé 680, réalisé 646 ; PI-2 e
 2. Un PI sort-il de la cible de 80 à 100 % ?
 3. Traduisez le manque du PI-2 en itérations perdues. Que faut-il examiner en priorité ?
 
-**Solution.**
+**Solution**
 
 1. Les prévisibilités valent 95 %, 86 % et 93 %.
 2. Aucun PI ne descend sous 80 %, mais le PI-2, à 86 %, est nettement le plus bas des trois.
@@ -557,7 +557,7 @@ Début du PI Planning du PI-4 du portail client. Le Product Management demande 9
 
 ![Dessin 9 : demande de 900 points contre engagement possible de 755 points, puis trois options, décaler 145 points (755, tient), ajouter une 7e équipe (857, déficit 43), allonger le PI à 12 semaines avec 5 itérations de développement (944, marge 44), comparées au besoin de 900 points](img/safe-ex3-decision.svg)
 
-**Solution.**
+**Solution**
 
 1. L'engagement possible vaut 755 points ; le déficit vaut 145 points, soit 16,1 % de la demande. Le statu quo ne tient pas.
 2. **Option A, décaler.** On ramène le périmètre à 755 points en décalant 145 points (environ 2 features) au PI-5. Elle tient, à condition que la réglementation ne soit pas dans la partie décalée.

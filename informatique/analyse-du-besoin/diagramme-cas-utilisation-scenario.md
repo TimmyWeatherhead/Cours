@@ -394,7 +394,7 @@ Un stagiaire a écrit le scénario nominal du cas « Clore un bon de travail ».
 
 Relevez les défauts selon la règle 2, puis réécrivez le scénario.
 
-**Solution.**
+**Solution**
 
 L'étape 1 décrit l'interface : « clique sur le bouton rouge ». L'étape 2 contient deux actions reliées par « et » : vérifier, puis clore. L'étape 3 n'a pas de sujet actif : c'est une postcondition, pas une étape. Enfin, l'étape 2 applique RG-05 sans la citer.
 
@@ -477,7 +477,7 @@ Le chef d'atelier a dicté cinq phrases pour le cas « Sortir une pièce détach
 
 Classez chaque phrase : exigence fonctionnelle, règle de gestion ou exigence non fonctionnelle. Rendez mesurable celle qui ne l'est pas. Appliquez la règle de stock à une sortie de 5 joints, quand 12 sont en stock.
 
-**Solution.**
+**Solution**
 
 Les phrases 1 et 5 sont des exigences fonctionnelles : des services que le système rend. La phrase 2 est une règle de gestion, déjà vraie sur le papier : RG-04, $q \leq S$, avec $q$ la quantité sortie et $S$ le stock.
 
@@ -552,7 +552,7 @@ Le bon `WO-2026-014` a un budget $B = 480$ min et un total $T = 360$ min. Trois 
 2. Démontrez que ces trois scénarios couvrent toutes les demandes possibles, et que la postcondition garantie $T \leq B$ tient dans chacun.
 3. Écrivez les trois tests d'acceptation en Python.
 
-**Solution.**
+**Solution**
 
 La demande de 180 min suit A2 : $360 + 180 = 540 > 480$, elle est refusée. Celle de 120 min suit le nominal : $360 + 120 = 480 \leq 480$, le total passe à 480 min. Celle de 30 min suit E1 : le bon est clos.
 

@@ -10,6 +10,8 @@ resume: Une action mécanique se modélise par une force, que l'on représente p
 
 > **Fil rouge 1 (forces & équilibre)** · **Point de départ du fil** · outil maths : [proportionnalité](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) (le poids est proportionnel à la masse) · **Sert à** : [principe d'inertie et schéma des forces](principe-inertie-forces.md) (2nde), [lois de Newton et équilibre](lois-newton-equilibre.md) (1ère)
 
+> **Programme officiel** · Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · « Mouvement et interactions » : actions de contact et à distance modélisées par des forces, force de pesanteur P = mg, situations d'équilibre statique
+
 # Ce que la notion représente
 
 ## Actions mécaniques et forces

@@ -10,6 +10,8 @@ resume: L'énergie prend plusieurs formes et passe de l'une à l'autre sans disp
 
 > **Fil rouge 3 (énergie & puissance)** · **Point de départ du fil** · **Vient de** : [mouvements et vitesse moyenne](../fil-2-mouvement/mouvements-vitesse-moyenne.md) (fil 2) · outil maths : [proportionnalité et pourcentages](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) · **Sert à** : [travail d'une force et énergie potentielle](travail-energie.md) (1ère), [puissance et rendement](puissance-rendement.md) (Tle)
 
+> **Programme officiel** · Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · « L'énergie, ses transferts et ses conversions » : formes d'énergie, transferts, conversions, conservation, énergie cinétique Ec = ½ mv²
+
 # Ce que la notion représente
 
 ## Les formes de l'énergie

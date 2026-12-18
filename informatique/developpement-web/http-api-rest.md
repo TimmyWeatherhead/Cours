@@ -379,7 +379,7 @@ Le bon `WO-2026-014` a un total de 360 min pour un budget de 480 min ; le bon `W
 1. Donnez le code d'état de chaque échange, chacun étant envoyé seul sur le bon à 360 min.
 2. Comptez les réponses de chaque classe.
 
-**Solution.**
+**Solution**
 
 Les codes sont : a 200, b 201, c 422, d 404, e 400, f 404. Deux réponses sont de classe 2 (réussite) et quatre de classe 4 (erreur du client). Aucune n'est de classe 5 : chaque cas est prévu.
 
@@ -472,7 +472,7 @@ Le technicien enregistre 120 min avec le commentaire « Joint de vérin changé 
 2. Calculez la valeur de `Content-Length`, sachant que « é » occupe 2 octets en `UTF-8` et que chaque caractère ASCII en occupe 1.
 3. Relisez le corps avec `json.loads` et vérifiez qu'on retrouve l'objet de départ.
 
-**Solution.**
+**Solution**
 
 Le corps est `{"minutes": 120, "comment": "Joint de vérin changé"}`. Il compte 52 caractères, dont 2 « é », donc 54 octets : `Content-Length: 54`. La relecture redonne le même dictionnaire.
 
@@ -529,7 +529,7 @@ On assemble l'API de bout en bout, sans réseau, et on la teste comme au cours [
 2. Écrivez trois tests : 120 min sur `WO-2026-014` donne 201 et un reste de 0 min ; 180 min donne 422 et le bon garde 360 min ; un bon inconnu donne 404.
 3. Démontrez que la réponse 201 n'est rendue que si le bon enregistré respecte son budget.
 
-**Solution.**
+**Solution**
 
 Les trois tests passent. Le gestionnaire du `POST` ne rend 201 qu'après le retour normal du service, donc après `add_intervention` et `save`. Or `add_intervention` lève `DomainError` dès que $T + d > B$.
 

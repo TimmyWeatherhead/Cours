@@ -470,7 +470,7 @@ Le client annonce une demande de 36 pièces par jour. Le temps disponible reste 
 2. Comparer chaque temps de cycle au takt : quels postes tiennent la cadence ?
 3. Combien de machines de fraisage faut-il pour suivre la demande ?
 
-**Solution.**
+**Solution**
 
 1. Le takt vaut $450 / 36 = 12{,}5$ min par pièce.
 
@@ -544,7 +544,7 @@ Le comptage physique d'une semaine donne 480 pièces de matière, 60 entre déco
 2. Calculer le ratio VA (VA = 40 min).
 3. Les stocks sont divisés par 4 : nouvelles traversée et ratio VA ?
 
-**Solution.**
+**Solution**
 
 1. Le stock total vaut 720 pièces. La loi de Little donne une traversée de 24 jours : le double de la VSM de référence, qui était optimiste.
 
@@ -618,7 +618,7 @@ Le client exige une livraison en moins de 6 jours ; la traversée actuelle est d
 2. Calculer la traversée après l'option B seule.
 3. Quelle option choisit-on, et dans quel cas l'autre redevient-elle nécessaire ?
 
-**Solution.**
+**Solution**
 
 1. Option A : les 5 tampons ne bougent pas. La traversée reste d'environ 12 jours : l'objectif est raté.
 

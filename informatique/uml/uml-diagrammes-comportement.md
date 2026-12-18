@@ -513,7 +513,7 @@ Un étudiant a dessiné, pour la GMAO, les quatre relations suivantes.
 1. Dites, pour chaque relation, si elle est juste ou fausse.
 2. Justifiez chaque réponse par la règle de sens de la flèche.
 
-**Solution.**
+**Solution**
 
 R1 et R3 sont justes ; R2 et R4 sont fausses.
 
@@ -574,7 +574,7 @@ Le technicien envoie au service `RecordIntervention` quatre demandes pour le bon
 2. Comptez les messages envoyés par le service au dépôt et au bon.
 3. Donnez le total final.
 
-**Solution.**
+**Solution**
 
 Les trois premières demandes prennent la branche `[T + d ≤ B]` ; la quatrième prend la branche `[T + d > B]`.
 
@@ -645,7 +645,7 @@ On reprend la machine à états de la règle 4. Le bon `WO-2026-014` reçoit, da
 2. Démontrez qu'une fois clos, le bon ne change plus, quels que soient les événements suivants.
 3. Écrivez trois tests de la machine à états.
 
-**Solution.**
+**Solution**
 
 Le bon passe à « En cours » avec 90 min, puis 240 et 360 min. La demande de 180 min est refusée par la garde. La clôture le fait passer à « Clos » à 360 min.
 

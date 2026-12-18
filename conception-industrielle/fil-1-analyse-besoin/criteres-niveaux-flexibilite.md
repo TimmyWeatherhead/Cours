@@ -374,7 +374,7 @@ Le fournisseur Q annonce, pour le moyen de palettisation : un changement de form
 2. Calculez $r$ et dites si chaque valeur respecte la limite d'acceptation.
 3. Notez chaque critère sur 4.
 
-**Solution.**
+**Solution**
 
 Changement de format : $e = 1/15 \approx 6{,}7\,\%$ et $r = 0{,}2$, note 3. Disponibilité : $e = -1{,}5/95 \approx -1{,}6\,\%$ et $r = 0{,}75$, note 1.
 
@@ -467,7 +467,7 @@ Un fournisseur propose de poser une feuille intercalaire de 3 mm entre deux couc
 2. La proposition est-elle acceptable ?
 3. L'atelier demande aussi une machine « facile à nettoyer ». Réécrivez ce souhait en critère caractérisé.
 
-**Solution.**
+**Solution**
 
 Entre $n$ couches, il y a $n - 1$ intercalaires. Au format actuel, $H = 144 + 5 \times 200 + 4 \times 3 = 1\,156$ mm ; au nouveau format, $H' = 144 + 6 \times 160 + 5 \times 3 = 1\,119$ mm.
 
@@ -550,7 +550,7 @@ AeroRive compare deux offres A et B sur les cinq critères de l'exemple travaill
 3. Quelle offre retenez-vous ? Calculez sa satisfaction $S$.
 4. Le fournisseur B accepte de ramener la formation à 3 jours. Que deviennent $N$ et $S$ ?
 
-**Solution.**
+**Solution**
 
 L'offre A annonce 22 palettes/h au nouveau format, sous le niveau F0 de 24 : elle est éliminée. Sa note globale, calculée pour comparaison, vaudrait pourtant $N_A = 2{,}60$, plus que celle de B.
 

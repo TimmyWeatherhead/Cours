@@ -3,7 +3,7 @@ id: Timmy-INF-PYT-POO-001
 titre: Programmation orientée objet en Python
 niveau: debutant
 classe: Terminale
-tags: [python, poo, classe, objet, attribut, methode, encapsulation, nsi, ddd]
+tags: [terminale, python, poo, classe, objet, attribut, methode, encapsulation, nsi, ddd]
 ordre: 1
 resume: Une classe décrit un type d'objet, ses attributs et ses méthodes ; chaque objet créé à partir d'elle en est une instance. Ce cours écrit le bon de travail de la GMAO de l'atelier, cache son total derrière une interface qui refuse un dépassement de budget, puis fige la durée en objet-valeur avec une classe de données.
 ---
@@ -436,7 +436,7 @@ On veut une classe `Duration` qui représente une durée en minutes entières.
 2. Écrivez une méthode `plus(other)` qui rend une nouvelle durée, somme des deux.
 3. Calculez la durée totale des interventions de 90, 150 et 120 min, puis essayez de créer une durée de $-30$ min.
 
-**Solution.**
+**Solution**
 
 Le constructeur teste la valeur avant de créer l'attribut : une durée de $-30$ min est refusée. La méthode `plus` additionne les attributs `minutes` des deux objets et rend un nouvel objet. La somme des trois interventions vaut 360 min.
 
@@ -514,7 +514,7 @@ alias = first
 1. Que valent `first is second`, `first == second` et `first is alias` ?
 2. Que vaudrait `first == second` si la classe ne définissait pas `__eq__` ?
 
-**Solution.**
+**Solution**
 
 `first` et `second` sont deux objets distincts, de même valeur : `first is second` vaut `False`, et `first == second` vaut `True` grâce à `__eq__`.
 
@@ -575,7 +575,7 @@ On reprend la classe `WorkOrder` de la règle 3. Le bon `WO-2026-014` de `PRESSE
 2. Donnez le total après chaque demande, puis le reste.
 3. Distinguez l'interface et l'implémentation de cette classe.
 
-**Solution.**
+**Solution**
 
 Le total vaut 90, puis 240, puis 360 min. La demande de 180 min mènerait à 540 min : elle est refusée, le total reste 360 min et le reste vaut 120 min.
 

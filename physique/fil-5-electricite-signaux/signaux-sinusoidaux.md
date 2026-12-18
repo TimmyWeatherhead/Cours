@@ -10,6 +10,8 @@ resume: Le point tournant mis en mouvement dessine la sinusoïde u(t) = U max si
 
 > **Fil rouge 5 (électricité et signaux)** · **Vient de** : [capteurs et mesure](capteurs-mesure.md) (1ère) · outil maths : [radians et cercle trigonométrique](../../mathematiques/fil-3-trigonometrie/radians-cercle-trigo.md), puis [nombres complexes](../../mathematiques/fil-3-trigonometrie/nombres-complexes.md) · **Sert à** : [moteurs électriques](electromecanique-moteurs.md) (BUT), puis les [asservissements](asservissements.md) (BUT)
 
+> **Programme officiel** · Programme de physique-chimie et mathématiques de terminale STI2D (BO spécial n° 8 du 25 juillet 2019) · régime sinusoïdal, puissance active, puissance apparente, facteur de puissance k = P / S
+
 # Ce que la notion représente
 
 **Place dans les programmes.** Dans la voie générale, le programme de physique-chimie de Terminale (2019) étudie des ondes progressives sinusoïdales (période, longueur d'onde, retard, vus dès la Première) et, en activité numérique, la somme de deux signaux sinusoïdaux synchrones dont on fait varier la phase à l'origine ; il ne traite ni le courant alternatif, ni la valeur efficace, ni le déphasage d'un courant sur une tension. Ces notions sont celles de la série STI2D : le programme de Première STI2D étudie les grandeurs périodiques et sinusoïdales, leur valeur moyenne et leur valeur efficace, et sa partie mathématiques les fonctions $t \mapsto A \sin(\omega t + \varphi)$ (amplitude, période, phase à l'origine) ; celui de Terminale STI2D étudie le régime sinusoïdal, la puissance active, la puissance apparente et le facteur de puissance $k = P / S$. Le mot « pulsation » n'est employé par aucun de ces programmes, qui écrivent seulement $\omega$. Ce cours emploie ces notions parce que les plaques des machines et l'oscilloscope de l'atelier les affichent.
@@ -618,11 +620,19 @@ print(f"déphasage : {fr(phase_deg)}° ; retard : {fr(delay_ms)} ms")
 
 **Étape 1, inéquation.** $230\sqrt{2} > 0$, donc on peut diviser sans changer le sens :
 
-$$230\sqrt{2} \sin(100\pi t) > 230 \iff \sin(100\pi t) > \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2}$$
+$$230\sqrt{2} \sin(100\pi t) > 230$$
+
+ce qui équivaut à :
+
+$$\sin(100\pi t) > \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2}$$
 
 **Étape 2, cercle trigonométrique.** $\sin(\pi / 4) = \sin(3\pi / 4) = \sqrt{2} / 2$, et sur $[0 \,; \pi]$ le sinus dépasse cette valeur entre ces deux angles. On pose $x = 100\pi t$ :
 
-$$\frac{\pi}{4} < 100\pi t < \frac{3\pi}{4} \iff \frac{1}{400} < t < \frac{3}{400}$$
+$$\frac{\pi}{4} < 100\pi t < \frac{3\pi}{4}$$
+
+ce qui équivaut à :
+
+$$\frac{1}{400} < t < \frac{3}{400}$$
 
 soit $t_1 = 2{,}5$ ms et $t_2 = 7{,}5$ ms.
 
