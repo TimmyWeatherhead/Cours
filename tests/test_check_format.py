@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import contextlib
 import dataclasses
+import hashlib
 import io
 import json
 import sys
@@ -2443,6 +2444,19 @@ class TestFigureAgent(BaseTest):
         name = 'mathematiques/fil-1-linearite/integrales.md'
         entry = agent_pass.record(repo.root, 'schemas', name, 'Dessins lus.')
         self.assertEqual(entry['drawings'], cf.drawings_fingerprint(repo.root, name))
+
+    def test_drawings_fingerprint_same_on_every_system(self):
+        """Agent schémas : l'empreinte ne dépend pas du système : les majuscules passent avant les minuscules, sous Windows aussi."""
+        repo = self.repo()
+        name = 'mathematiques/fil-1-linearite/integrales.md'
+        folder = repo.root / 'mathematiques/fil-1-linearite/img'
+        capital, small = folder / 'fia-R.svg', folder / 'fia-baignoire.svg'
+        capital.write_bytes(b'<svg>R</svg>')
+        small.write_bytes(b'<svg>b</svg>')
+        text = cf.without_ignored_fields((repo.root / name).read_bytes())
+        expected = hashlib.sha256(text + b'<svg>R</svg><svg>b</svg>').hexdigest()[:cf.FINGERPRINT_LENGTH]
+        with mock.patch.object(cf, 'course_drawings', return_value=[('', small), ('', capital)]):
+            self.assertEqual(cf.drawings_fingerprint(repo.root, name), expected)
 
     def test_alternative_text_with_brackets(self):
         """Agent schémas : un dessin dont le texte contient des crochets (« sur [0 ; 5] ») est bien lu avec ce texte."""
