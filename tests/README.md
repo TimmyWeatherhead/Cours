@@ -2,7 +2,7 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1901 tests**, tous verts le 2026-12-17. Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1907 tests**, tous verts le 2026-12-17 (les 6 tests des pièges : le 2026-12-18). Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt      | Suite                                                                                                                                   | Tests                                                                                                                                                                                                                                        | Lancer                                                                                         | En CI                                                                                                                                                       |
 | ---------- | --------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -27,6 +27,7 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 | Cours      | difficulté des exercices `tests/test_exercise_levels.py`                                                                                              | 14                                                                                                                                                                                                                                          | même commande                                                                                  | `check-format.yml` (`check_format.py`, cours de `exercise_levels.folders`)                                                               |
 | Cours      | identifiants des cours `tests/test_course_ids.py` | 6 | même commande | `check-format.yml` (`check_format.py`, codes `id-absent`, `id-format`, `id-doublon`) |
 | Cours      | taille des cours `tests/test_course_size.py` | 5 | même commande | `check-format.yml` (`check_format.py`, codes `taille-petite`, `taille-grande`) |
+| Cours      | pièges des cours `tests/test_course_traps.py` | 6 | même commande | `check-format.yml` (`check_format.py`, code `maths-pieges`) |
 | Cours      | relevé des sources officielles `tools/check_sources.py`                                                                                 | tous les textes du registre                                                                                                                                                                                                                  | `python3 tools/check_sources.py .`                                                             | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier »)                                                                                 |
 | Cours      | liens externes `tools/check_links.py`                                                                                                   | tous les liens web                                                                                                                                                                                                                           | `python3 tools/check_links.py .` (`--repair` le lundi)                                         | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket)                                                                                     |
 | Cours      | vérification des cours `tools/check_format.py`                                                                                          | tous les cours et leurs dessins (règles dans `tools/format-rules.json`)                                                                                                                                                                      | `python3 tools/check_format.py .`                                                              | `check-format.yml`                                                                                                                                          |
@@ -1040,6 +1041,17 @@ Après la PR Cours #153 (protection du Python des cours) : modules du navigateur
 - un cours sous 45 Ko ou au-dessus de 100 Ko est signalé, avec sa taille.
 - l'écart bloque dans un dossier inscrit, il n'est qu'un avertissement ailleurs.
 - check_format.py signale un cours trop court en erreur s'il est inscrit, en avertissement sinon.
+
+# 1 quindecies. Dépôt Cours : les pièges des cours (6)
+
+`tests/test_course_traps.py` : paquet `tools/course_traps/` (conception par le domaine : le domaine ne lit aucun fichier), appelé par `check_format.py` sur chaque cours au modèle. Un cours a 5 pièges dans les dossiers ou fichiers de `course_traps.folders`, 3 ailleurs.
+
+- format-rules.json nomme 3 pièges pour les cours non repris et 5 pour les cours repris, les 3 premiers identiques.
+- un cours d'un fil inscrit, ou inscrit par son fichier, passe avec 5 pièges et est signalé avec 3.
+- un cours non inscrit passe avec 3 pièges et est signalé avec 5 ; « fil-10 » n'est pas « fil-1 ».
+- cinq pièges dans le désordre, ou dont un nom se répète, sont signalés.
+- check_format.py refuse 3 pièges dans un fil inscrit et en accepte 5 dans un cours inscrit par son fichier.
+- check_format.py accepte 3 pièges et refuse 5 dans un fil non inscrit.
 
 # 2. Dépôt site-cours : les tests du site (1258)
 
