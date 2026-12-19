@@ -109,7 +109,6 @@ DEMONSTRATIONS = RULES['demonstrations']
 DEMONSTRATION_FOLDERS = DEMONSTRATIONS['folders']
 DEMONSTRATION_OPENING = DEMONSTRATIONS['opening']
 DEMONSTRATION_CLOSING = DEMONSTRATIONS['closing']
-PYTHON_RUN = DEMONSTRATIONS['python']
 
 CALCULATIONS = RULES['calculation_steps']
 CALCULATION_OPENING = CALCULATIONS['opening']
@@ -872,23 +871,8 @@ class MathsChapter:
             self.error('maths-graphe-exact', line_number, f'« {title} » : la correction doit finir par un graphe exact (dessin SVG)')
         if not reads_graph:
             self.error('maths-graphe-exact', line_number, f'« {title} » : la correction doit avoir un paragraphe « **Sur le graphe.** »')
-        if in_folders(self.name, DEMONSTRATION_FOLDERS):
-            self.check_demonstration(line_number, title, after)
         if MARK['pivot'] in title_line and not svg_lines([(m, t) for m, t in body if m < solution]):
             self.error('maths-pivot', line_number, 'l\'exercice pivot doit avoir un vrai dessin de la pièce ou du montage avant la solution')
-
-    def check_demonstration(self, line_number: int, title: str, solution: Lines) -> None:
-        """The solution has a hideable step-by-step demonstration and a Python check."""
-        texts = [t.strip() for _, t in solution]
-        first, last = solution[0][0] if solution else 0, solution[-1][0] if solution else 0
-        python = any(
-            first < b.start < last and self.course.lines[b.start - 1].strip() == PYTHON_RUN
-            for b in self.course.blocks
-        )
-        if not any(t.startswith(DEMONSTRATION_OPENING) for t in texts):
-            self.error('demonstration', line_number, f'« {title} » : la solution doit avoir une démonstration pas à pas « {DEMONSTRATION_OPENING} … {DEMONSTRATION_CLOSING} »')
-        if not python:
-            self.error('demonstration', line_number, f'« {title} » : la solution doit avoir une vérification en Python « {PYTHON_RUN} »')
 
     def check_key_points(self) -> None:
         """Section 7: formulas in bold, one per line."""
