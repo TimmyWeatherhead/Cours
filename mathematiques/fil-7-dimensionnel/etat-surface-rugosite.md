@@ -9,7 +9,7 @@ ordre: 7
 resume: Vue de très près, une surface usinée est un relief de sillons et de creux. Le rugosimètre en relève le profil, que l'on résume par Ra, la hauteur moyenne des écarts, et Rz, la hauteur des pics et des creux. Ces paramètres décident du frottement, de l'étanchéité et de la durée de vie, et ils imposent le procédé de finition.
 ---
 
-> **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [tolérancement géométrique ISO 1101](tolerancement-geometrique-iso-1101.md) (Tle) · [intégrales](../fil-1-linearite/integrales.md) (fil 1) · [écart type](../fil-4-statistiques/statistiques-descriptives.md) (fil 4) · **Sert à** : [contrôle géométrique sur MMT](controle-geometrique-mmt.md) (BUT)
+> **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [tolérancement géométrique ISO 1101](tolerancement-geometrique-iso-1101.md) (Tle) · [intégrales](../fil-1-linearite/integrales.md) (fil 1) · [écart type](../fil-4-statistiques/ecart-type-dispersion.md) (fil 4) · **Sert à** : [contrôle géométrique sur MMT](controle-geometrique-mmt.md) (BUT)
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources de 1re année R1.07 et R2.08 « Métrologie » et R1.03, R2.04 « Mathématiques appliquées et outils scientifiques » ; le contenu détaillé de ces fiches n'a pas été relu : la place de l'état de surface et du rugosimètre en métrologie reste à confirmer · la valeur moyenne d'une fonction est au programme de spécialité de terminale (BO spécial n° 8 du 25 juillet 2019), partie « Calcul intégral »
 
@@ -133,7 +133,7 @@ $$R_a = \frac{1}{L} \int_0^{L} |y(x)| \, \mathrm{d}x$$
 
 ## Rq, l'écart type du profil
 
-Si l'on prend la moyenne des carrés au lieu des valeurs absolues, on obtient Rq, qui est l'[écart type](../fil-4-statistiques/statistiques-descriptives.md) des hauteurs du profil :
+Si l'on prend la moyenne des carrés au lieu des valeurs absolues, on obtient Rq, qui est l'[écart type](../fil-4-statistiques/ecart-type-dispersion.md) des hauteurs du profil :
 
 $$R_q = \sqrt{\frac{1}{L} \int_0^{L} y(x)^2 \, \mathrm{d}x}$$
 
@@ -189,7 +189,7 @@ flowchart TB
     R --> M["Contrôle géométrique<br/>sur MMT (BUT)"]
 ```
 
-Après la taille ([cotes](tolerances-cotes-limites.md)) et la géométrie ([ISO 1101](tolerancement-geometrique-iso-1101.md)), l'état de surface descend à la plus petite échelle du plan. Ra est la valeur moyenne d'une fonction, calculée par une [intégrale](../fil-1-linearite/integrales.md) ; Rq est l'[écart type](../fil-4-statistiques/statistiques-descriptives.md) du profil, exactement comme pour une série de mesures.
+Après la taille ([cotes](tolerances-cotes-limites.md)) et la géométrie ([ISO 1101](tolerancement-geometrique-iso-1101.md)), l'état de surface descend à la plus petite échelle du plan. Ra est la valeur moyenne d'une fonction, calculée par une [intégrale](../fil-1-linearite/integrales.md) ; Rq est l'[écart type](../fil-4-statistiques/ecart-type-dispersion.md) du profil, exactement comme pour une série de mesures.
 
 La rugosité gêne aussi la mesure : une bille de palpeur de MMT de quelques millimètres « survole » les creux et ne voit que les sommets. Le [contrôle géométrique sur MMT](controle-geometrique-mmt.md) en tiendra compte dans le choix du palpeur et du nombre de points.
 
@@ -758,7 +758,7 @@ L'atelier tourne aujourd'hui à $f = 0{,}10$ mm/tr. Sur 8 pièces, le rugosimèt
 
 ![Exercice 7 : la portée de roulement de 30 mm, finie au tour par un outil de bec 0,8 mm qui avance de f à chaque tour ; Ra exigé 0,8 µm ; à 1 200 tr/min, une passe dure 30 / (f × 1 200) minutes](img/rug-reglage.svg)
 
-**Rappel.** [La moyenne et l'écart type](../fil-4-statistiques/statistiques-descriptives.md) d'une série : $\bar{x}$ est la somme des valeurs divisée par leur nombre ; l'écart type $\sigma$ est la racine de la moyenne des carrés des écarts à $\bar{x}$.
+**Rappel.** [La moyenne et l'écart type](../fil-4-statistiques/ecart-type-dispersion.md) d'une série : $\bar{x}$ est la somme des valeurs divisée par leur nombre ; l'écart type $\sigma$ est la racine de la moyenne des carrés des écarts à $\bar{x}$.
 
 **Rappel.** [La fonction carré](../fil-1-linearite/fonctions-reference-second-degre.md) est croissante sur $[0 \,;\, +\infty[$ : pour $f \geq 0$, $f^2 \leq k$ équivaut à $f \leq \sqrt{k}$.
 

@@ -52,13 +52,13 @@ Cette loi s'appelle la **loi normale**.
 
 <!-- zone-niveau deux-parametres : Première → BAC+1 -->
 ::: niveau Première
-La cloche est décrite par deux nombres, ceux d'une variable aléatoire : l'**espérance** $\mu$, qui place le sommet (le réglage de la machine), et l'**écart type** $\sigma$, racine carrée de la variance, qui règle la largeur (la dispersion, comme en [statistiques descriptives](statistiques-descriptives.md)).
+La cloche est décrite par deux nombres, ceux d'une variable aléatoire : l'**espérance** $\mu$, qui place le sommet (le réglage de la machine), et l'**écart type** $\sigma$, racine carrée de la variance, qui règle la largeur (la dispersion, comme dans le cours sur l'[écart type](ecart-type-dispersion.md)).
 
 Quels que soient $\mu$ et $\sigma$, environ 68 % des pièces sont à moins d'un $\sigma$ du réglage, 95 % à moins de $2\sigma$ et 99,7 % à moins de $3\sigma$.
 :::
 
 ::: niveau Terminale
-La cloche est décrite par l'**espérance** $\mu$ de la cote, qui place le sommet (le réglage), et par son **écart type** $\sigma$, qui règle la largeur (la dispersion, comme en [statistiques descriptives](statistiques-descriptives.md)).
+La cloche est décrite par l'**espérance** $\mu$ de la cote, qui place le sommet (le réglage), et par son **écart type** $\sigma$, qui règle la largeur (la dispersion, comme dans le cours sur l'[écart type](ecart-type-dispersion.md)).
 
 L'inégalité de Bienaymé-Tchebychev garantit pour toute loi au moins 75 % des pièces à moins de $2\sigma$ du réglage. Pour la cloche, c'est bien plus : environ 68 % à moins d'un $\sigma$, 95 % à moins de $2\sigma$, 99,7 % à moins de $3\sigma$.
 :::
@@ -67,7 +67,7 @@ L'inégalité de Bienaymé-Tchebychev garantit pour toute loi au moins 75 % des 
 La cloche est entièrement décrite par deux nombres :
 
 - **Moyenne $\mu$.** Elle place le sommet : c'est le réglage de la machine.
-- **Écart type $\sigma$.** Il règle la largeur : c'est la dispersion naturelle du processus, comme en [statistiques descriptives](statistiques-descriptives.md).
+- **Écart type $\sigma$.** Il règle la largeur : c'est la dispersion naturelle du processus, comme dans le cours sur l'[écart type](ecart-type-dispersion.md).
 - **Proportions.** Quels que soient $\mu$ et $\sigma$ : environ 68 % des pièces à moins d'un $\sigma$ du réglage, 95 % à moins de $2\sigma$, 99,7 % à moins de $3\sigma$.
 :::
 
@@ -390,7 +390,7 @@ flowchart TB
 
 La [binomiale](probabilites-conditionnelles-binomiale.md) **comptait** des défectueuses ; la loi normale **mesure** une cote. Le pont entre les deux est la cloche que dessinent les bâtons quand $n$ est grand.
 
-- **Statistiques.** L'écart type des [statistiques descriptives](statistiques-descriptives.md) devient le paramètre $\sigma$.
+- **Statistiques.** L'[écart type](ecart-type-dispersion.md) d'une série devient le paramètre $\sigma$.
 - **Estimation.** [L'estimation](estimation-tests-hypothese.md) utilise $\sigma/\sqrt{n}$ pour encadrer le réglage d'une machine.
 - **MSP.** La [MSP](msp-capabilite.md) place les limites de ses cartes à $\pm 3\sigma/\sqrt{n}$ et compare $6\sigma$ à la tolérance.
 
