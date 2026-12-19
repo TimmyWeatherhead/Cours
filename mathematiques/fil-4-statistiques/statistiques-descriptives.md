@@ -500,7 +500,7 @@ Une visseuse produit des couples de serrage mesurés (N·m) : 8,2 · 7,9 · 8,1 
 
    L'étendue tombe à $8{,}2 - 7{,}9 = 0{,}3$ N·m. Une seule valeur aberrante a fait dérailler la moyenne (8,94 au lieu de 8,05) et l'étendue (4,6 au lieu de 0,3), alors que la médiane n'a presque pas bougé (8,1 au lieu de 8,05). **Un grand écart entre moyenne et médiane signale une valeur à vérifier.**
 
-**Avec Python.** Remplacez 12.5 par 50, puis relancez : la moyenne s'envole, la médiane ne bouge pas.
+**Avec Python.** Dans la liste, remplacez `12.5` par `50`, puis relancez : la moyenne s'envole, la médiane ne bouge pas.
 
 ```python run
 from statistics import mean, median
@@ -852,7 +852,7 @@ $$\frac{20{,}05 - 19{,}98 - 0{,}02}{0{,}01} = \frac{0{,}05}{0{,}01} = 5 \text{ h
 
 :::
 
-**Avec Python.** Le programme avance heure par heure jusqu'à ce que la plus grosse pièce atteigne la limite. Changez l'usure de 0.01 mm par heure, puis relancez.
+**Avec Python.** Le programme avance heure par heure jusqu'à ce que la plus grosse pièce atteigne la limite. Changez la valeur de `wear`, l'usure en mm par heure, puis relancez.
 
 ```python run
 wear = 0.01        # usure, en mm par heure
