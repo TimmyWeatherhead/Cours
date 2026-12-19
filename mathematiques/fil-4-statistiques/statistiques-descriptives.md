@@ -22,7 +22,7 @@ resume: Décrire une série de mesures par quelques nombres : le centre (moyenne
 **Par où passer :**
 
 - **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
-- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
 - **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
@@ -556,11 +556,19 @@ On a mesuré 20 diamètres et regroupé les résultats :
 
 **Solution**
 
-1. **Moyenne.** Chaque valeur compte autant de fois que son effectif. Pour calculer plus vite, on retire 25,00 à chaque mesure : la moyenne baisse aussi de 25,00, on le rajoutera à la fin. En centièmes :
+1. **Moyenne.** On multiplie chaque diamètre par son effectif, puis on additionne les produits :
+
+   $$24{,}97 + 49{,}96 + 99{,}96 + 150{,}00 + 100{,}04 + 50{,}04 + 25{,}03 = 500{,}00 \text{ mm}$$
+
+   On divise par l'effectif total, 20 :
+
+   $$\bar{x} = \frac{500{,}00}{20} = 25{,}00 \text{ mm}$$
+
+   **Pour vérifier de tête.** On compte les écarts à 25,00 mm, en centièmes :
 
    $$1 \times (-3) + 2 \times (-2) + 4 \times (-1) + 6 \times 0 + 4 \times 1 + 2 \times 2 + 1 \times 3 = 0$$
 
-   La somme des écarts est nulle, donc $\bar{x} = 25{,}00$ mm.
+   Les écarts se compensent : la moyenne est bien 25,00 mm.
 
 2. **Effectifs cumulés croissants.** 1 ; 3 ; 7 ; 13 ; 17 ; 19 ; 20.
 3. **Médiane.** Avec 20 valeurs, c'est la moyenne des valeurs de rangs 10 et 11. Les rangs 8 à 13 valent 25,00, donc la médiane est 25,00 mm.
