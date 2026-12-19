@@ -223,8 +223,13 @@ $$\bar{x} = \frac{n_1 v_1 + n_2 v_2 + \cdots + n_k v_k}{n}$$
 
 On **range** les $n$ valeurs dans l'ordre croissant :
 
-- si $n$ est impair, la médiane est la valeur du rang $\frac{n+1}{2}$ ;
-- si $n$ est pair, c'est la moyenne des deux valeurs du milieu, de rangs $\frac{n}{2}$ et $\frac{n}{2} + 1$.
+- **Si $n$ est impair**, la médiane est la valeur du milieu. Son rang est :
+
+  $$\frac{n + 1}{2}$$
+
+- **Si $n$ est pair**, la médiane est la moyenne des deux valeurs du milieu. Leurs rangs sont :
+
+  $$\frac{n}{2} \qquad \text{et} \qquad \frac{n}{2} + 1$$
 
 **Ce que cela représente.**
 
@@ -438,7 +443,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 **Énoncé.** Un contrôleur mesure l'épaisseur de six plaques découpées dans la même tôle, en mm : 2,03 · 2,00 · 1,98 · 2,01 · 2,05 · 1,99.
 
 1. Calculer l'épaisseur moyenne.
-2. Ranger les valeurs et donner la médiane.
+2. Ranger les valeurs, puis donner la médiane.
 3. Calculer l'étendue.
 
 **Solution**
@@ -479,18 +484,21 @@ print("étendue :", fr(spread), "mm")
 
 Une visseuse produit des couples de serrage mesurés (N·m) : 8,2 · 7,9 · 8,1 · 12,5 · 8,0.
 
-1. Calculer la moyenne, la médiane et l'étendue.
-2. La valeur 12,5 est une erreur de saisie. Recalculer les trois indicateurs sans elle, puis dire lequel change le moins.
+1. Calculer la moyenne des cinq couples.
+2. Donner leur médiane.
+3. Calculer leur étendue.
+4. La valeur 12,5 est une erreur de saisie. Recalculer la moyenne, la médiane et l'étendue sans elle.
+5. Lequel de ces trois nombres change le moins ?
 
 **Solution**
 
-1. **Avec les cinq valeurs.**
+1. **Moyenne.**
 
    $$\bar{x} = \frac{8{,}2 + 7{,}9 + 8{,}1 + 12{,}5 + 8{,}0}{5} = \frac{44{,}7}{5} = 8{,}94 \text{ N·m}$$
 
-   Rangées : 7,9 · 8,0 · **8,1** · 8,2 · 12,5, donc médiane 8,1 N·m. Étendue : $12{,}5 - 7{,}9 = 4{,}6$ N·m.
-
-2. **Sans 12,5.**
+2. **Médiane.** Rangées : 7,9 · 8,0 · **8,1** · 8,2 · 12,5. La valeur du milieu est 8,1 N·m.
+3. **Étendue.** $12{,}5 - 7{,}9 = 4{,}6$ N·m.
+4. **Sans 12,5.**
 
    $$\bar{x} = \frac{32{,}2}{4} = 8{,}05 \text{ N·m}$$
 
@@ -498,7 +506,9 @@ Une visseuse produit des couples de serrage mesurés (N·m) : 8,2 · 7,9 · 8,1 
 
    $$\frac{8{,}0 + 8{,}1}{2} = 8{,}05 \text{ N·m}$$
 
-   L'étendue tombe à $8{,}2 - 7{,}9 = 0{,}3$ N·m. Une seule valeur aberrante a fait dérailler la moyenne (8,94 au lieu de 8,05) et l'étendue (4,6 au lieu de 0,3), alors que la médiane n'a presque pas bougé (8,1 au lieu de 8,05). **Un grand écart entre moyenne et médiane signale une valeur à vérifier.**
+   L'étendue tombe à $8{,}2 - 7{,}9 = 0{,}3$ N·m.
+
+5. **La médiane.** Elle n'a presque pas bougé : 8,05 au lieu de 8,1. La moyenne passe de 8,94 à 8,05 et l'étendue de 4,6 à 0,3. **Un grand écart entre moyenne et médiane signale une valeur à vérifier.**
 
 **Avec Python.** Dans la liste, remplacez `12.5` par `50`, puis relancez : la moyenne s'envole, la médiane ne bouge pas.
 
@@ -538,8 +548,11 @@ On a mesuré 20 diamètres et regroupé les résultats :
 |---|---|---|---|---|---|---|---|
 | Effectif | 1 | 2 | 4 | 6 | 4 | 2 | 1 |
 
-1. Calculer la moyenne et la médiane.
-2. Calculer les effectifs cumulés croissants, puis le premier quartile, le troisième quartile et l'écart interquartile.
+1. Calculer la moyenne des 20 diamètres.
+2. Calculer les effectifs cumulés croissants.
+3. Donner la médiane.
+4. Donner le premier et le troisième quartile.
+5. Calculer l'écart interquartile.
 
 **Solution**
 
@@ -547,13 +560,14 @@ On a mesuré 20 diamètres et regroupé les résultats :
 
    $$1 \times (-3) + 2 \times (-2) + 4 \times (-1) + 6 \times 0 + 4 \times 1 + 2 \times 2 + 1 \times 3 = 0$$
 
-   La somme des écarts est nulle, donc $\bar{x} = 25{,}00$ mm. **Médiane** : avec 20 valeurs, c'est la moyenne des valeurs de rangs 10 et 11. Les effectifs cumulés valent 1, 3, 7, 13… : les rangs 8 à 13 valent 25,00, donc la médiane est 25,00 mm.
+   La somme des écarts est nulle, donc $\bar{x} = 25{,}00$ mm.
 
-2. **Quartiles.** Les effectifs cumulés croissants sont 1 ; 3 ; 7 ; 13 ; 17 ; 19 ; 20.
-
+2. **Effectifs cumulés croissants.** 1 ; 3 ; 7 ; 13 ; 17 ; 19 ; 20.
+3. **Médiane.** Avec 20 valeurs, c'est la moyenne des valeurs de rangs 10 et 11. Les rangs 8 à 13 valent 25,00, donc la médiane est 25,00 mm.
+4. **Quartiles.** On calcule leur rang, puis on lit la valeur.
    - **Premier quartile.** Le quart de 20 est 5 : $Q_1$ est la 5e valeur. Les rangs 4 à 7 valent 24,99, donc $Q_1 = 24{,}99$ mm.
    - **Troisième quartile.** Les trois quarts de 20 font 15 : $Q_3$ est la 15e valeur. Les rangs 14 à 17 valent 25,01, donc $Q_3 = 25{,}01$ mm.
-   - **Interprétation.** L'écart interquartile vaut $25{,}01 - 24{,}99 = 0{,}02$ mm : la moitié centrale des pièces tient dans 2 centièmes.
+5. **Écart interquartile.** $25{,}01 - 24{,}99 = 0{,}02$ mm : la moitié centrale des pièces tient dans 2 centièmes.
 
 **Avec Python.** Le programme écrit la liste déroulée des 20 pièces, puis lit les rangs 5, 10, 11 et 15.
 
@@ -595,17 +609,22 @@ print("Q1 :", fr(parts[4]), "mm ; Q3 :", fr(parts[14]), "mm")
 | Nombre de jours | 5 | 7 | 4 | 3 | 1 |
 
 1. Calculer le nombre moyen de défauts par jour.
-2. Calculer les effectifs cumulés croissants, puis la médiane, $Q_1$ et $Q_3$.
-3. Le responsable vise « au plus un défaut par jour, au moins 3 jours sur 4 ». Calculer la fréquence, en pourcentage, des jours qui conviennent, puis dire si l'objectif est atteint.
+2. Calculer les effectifs cumulés croissants.
+3. Donner la médiane.
+4. Donner le premier et le troisième quartile.
+5. Calculer la fréquence, en pourcentage, des jours avec au plus un défaut.
+6. Le responsable veut « au plus un défaut par jour, au moins 3 jours sur 4 ». L'objectif est-il atteint ? Répondre par oui ou non, et justifier.
 
 **Solution**
 
 1. **Moyenne.** Il y a $0 \times 5 + 1 \times 7 + 2 \times 4 + 3 \times 3 + 4 \times 1 = 28$ défauts en 20 jours : $28 / 20 = 1{,}4$ défaut par jour.
 2. **Effectifs cumulés.** 5 ; 12 ; 16 ; 19 ; 20.
-   - **Médiane.** C'est la moyenne des valeurs de rangs 10 et 11, toutes deux égales à 1 : médiane 1.
+3. **Médiane.** C'est la moyenne des valeurs de rangs 10 et 11, toutes deux égales à 1 : la médiane est 1.
+4. **Quartiles.** On calcule leur rang, puis on lit la valeur.
    - **Premier quartile.** Son rang est $20 / 4 = 5$. Les rangs 1 à 5 valent 0 : $Q_1 = 0$.
    - **Troisième quartile.** Son rang est 15. Les rangs 13 à 16 valent 2 : $Q_3 = 2$.
-3. **Objectif.** Il y a eu au plus un défaut pendant 12 jours sur 20 : la fréquence est 0,6, soit 60 %. C'est moins que 75 % : l'objectif n'est pas atteint.
+5. **Fréquence.** Il y a eu au plus un défaut pendant 12 jours sur 20 : la fréquence est 0,6, soit 60 %.
+6. **Non.** 3 jours sur 4, c'est 75 % des jours. Or 60 % est plus petit que 75 %.
 
 **Avec Python.** Le programme calcule les effectifs cumulés un par un, comme dans le tableau.
 
@@ -638,13 +657,15 @@ print("moyenne :", mean, "défaut par jour")
 
 **Énoncé.** Un tour produit des axes de diamètre visé 25,00 mm. L'équipe du matin a produit 120 axes, de diamètre moyen 25,02 mm ; l'équipe de l'après-midi 80 axes, de diamètre moyen 24,97 mm.
 
-1. Un technicien annonce : « la moyenne des deux équipes vaut $(25{,}02 + 24{,}97) / 2 = 24{,}995$ mm ». C'est faux. Calculer la vraie moyenne des 200 axes, puis expliquer l'erreur du technicien.
-2. L'équipe de nuit va produire 50 axes. Quel diamètre moyen doit-elle obtenir pour que la moyenne des 250 axes de la journée vaille 25,01 mm ?
+1. Un technicien annonce : « la moyenne des deux équipes vaut $(25{,}02 + 24{,}97) / 2 = 24{,}995$ mm ». C'est faux. Calculer la vraie moyenne des 200 axes.
+2. Expliquer en une phrase l'erreur du technicien.
+3. L'équipe de nuit va produire 50 axes. Quel diamètre moyen doit-elle obtenir pour que la moyenne des 250 axes de la journée vaille 25,01 mm ?
 
 **Solution**
 
-1. **Moyenne des 200 axes.** Les deux équipes n'ont pas produit autant d'axes : chaque moyenne doit compter autant de fois que son effectif. La somme des diamètres vaut $120 \times 25{,}02 + 80 \times 24{,}97 = 5\,000$ mm, et $5\,000 / 200 = 25{,}00$ mm.
-2. **Équipe de nuit.** La journée doit totaliser $250 \times 25{,}01 = 6\,252{,}5$ mm. La nuit doit donc apporter $6\,252{,}5 - 5\,000 = 1\,252{,}5$ mm, soit une moyenne de $1\,252{,}5 / 50 = 25{,}05$ mm.
+1. **Moyenne des 200 axes.** Chaque moyenne compte autant de fois que son effectif. La somme des diamètres vaut $120 \times 25{,}02 + 80 \times 24{,}97 = 5\,000$ mm, et $5\,000 / 200 = 25{,}00$ mm.
+2. **Erreur du technicien.** Il a compté les deux équipes à égalité, alors qu'elles n'ont pas produit le même nombre d'axes.
+3. **Équipe de nuit.** La journée doit totaliser $250 \times 25{,}01 = 6\,252{,}5$ mm. La nuit doit donc apporter $6\,252{,}5 - 5\,000 = 1\,252{,}5$ mm, soit une moyenne de $1\,252{,}5 / 50 = 25{,}05$ mm.
 
 ::: demonstration
 
@@ -715,25 +736,28 @@ print("moyenne à obtenir la nuit :", fr(night_sum / night_count), "mm")
 - Machine A : 40,02 · 39,97 · 40,01 · 39,99 · 40,01 mm
 - Machine B : 40,09 · 39,92 · 40,05 · 39,98 · 40,06 mm
 
-1. Calculer la moyenne, la médiane, les quartiles et l'étendue de chaque machine, puis tracer les deux boîtes à moustaches face à la tolérance.
-2. Dire si les 10 pièces sont conformes.
-3. Choisir la machine la plus sûre pour cette cote. Justifier avec l'étendue et l'écart interquartile.
+1. Calculer la moyenne de chaque machine.
+2. Calculer l'étendue de chaque machine.
+3. Donner la médiane et les quartiles de chaque machine.
+4. Tracer les deux boîtes à moustaches, avec les limites de la tolérance.
+5. Les 10 pièces sont-elles conformes ? Répondre par oui ou non, et justifier.
+6. Choisir la machine la plus sûre pour cette cote. Justifier avec l'étendue et l'écart interquartile.
 
 ![Une cote de 40,00 ± 0,10 mm (de 39,90 à 40,10 mm), produite par deux centres d'usinage A et B ; on mesure 5 pièces sur chacun au pied à coulisse. A : 40,02 ; 39,97 ; 40,01 ; 39,99 ; 40,01. B : 40,09 ; 39,92 ; 40,05 ; 39,98 ; 40,06](img/desc-pivot.svg)
 
 **Solution**
 
-1. **Machine A.** Les mesures sont celles de l'exemple travaillé, décalées de 15 mm. Rangées : 39,97 ; 39,99 ; 40,01 ; 40,01 ; 40,02.
+1. **Moyennes.** On additionne les 5 mesures de chaque machine, puis on divise par 5 :
 
-   $$\bar{x}_A = 40{,}00 \text{ mm} \qquad \text{étendue} = 0{,}05 \text{ mm}$$
+   $$\bar{x}_A = \frac{200{,}00}{5} = 40{,}00 \text{ mm} \qquad \bar{x}_B = \frac{200{,}10}{5} = 40{,}02 \text{ mm}$$
 
-   La médiane est la 3e valeur, 40,01 mm ; $Q_1$ est la 2e valeur, 39,99 mm, et $Q_3$ la 4e, 40,01 mm.
-
-   **Machine B.** Rangées : 39,92 ; 39,98 ; 40,05 ; 40,06 ; 40,09.
-
-   $$\bar{x}_B = \frac{200{,}10}{5} = 40{,}02 \text{ mm} \qquad \text{étendue} = 40{,}09 - 39{,}92 = 0{,}17 \text{ mm}$$
-
-   La médiane vaut 40,05 mm, $Q_1 = 39{,}98$ mm et $Q_3 = 40{,}06$ mm.
+2. **Étendues.** On retire la plus petite mesure de la plus grande.
+   - **Machine A.** $40{,}02 - 39{,}97 = 0{,}05$ mm.
+   - **Machine B.** $40{,}09 - 39{,}92 = 0{,}17$ mm.
+3. **Médianes et quartiles.** Avec 5 valeurs rangées, $Q_1$ est la 2e, la médiane la 3e et $Q_3$ la 4e.
+   - **Machine A.** 39,97 ; **39,99** ; **40,01** ; **40,01** ; 40,02. Donc $Q_1 = 39{,}99$ mm, la médiane vaut 40,01 mm et $Q_3 = 40{,}01$ mm.
+   - **Machine B.** 39,92 ; **39,98** ; **40,05** ; **40,06** ; 40,09. Donc $Q_1 = 39{,}98$ mm, la médiane vaut 40,05 mm et $Q_3 = 40{,}06$ mm.
+4. **Boîtes à moustaches.** On place les cinq nombres de chaque machine sur la même droite :
 
    ![Les boîtes à moustaches des machines A et B entre les limites de tolérance 39,90 et 40,10 mm : A, de 39,97 à 40,02, boîte de 39,99 à 40,01 ; B, de 39,92 à 40,09, boîte de 39,98 à 40,06](img/desc-graphe-ex3-boites.svg)
 
@@ -744,8 +768,8 @@ print("moyenne à obtenir la nuit :", fr(night_sum / night_count), "mm")
    - **Machine B.** La boîte est quatre fois plus large (0,08 mm), et ses moustaches touchent presque les deux limites.
    - **Interprétation.** Les deux machines respectent la tolérance, mais B n'a presque plus de marge.
 
-2. **Conformité.** Les 10 pièces sont entre 39,90 et 40,10 mm : elles sont toutes conformes.
-3. **Choix : la machine A.** La conformité des 10 pièces ne suffit pas pour choisir, car celles de B frôlent les deux limites (39,92 et 40,09).
+5. **Oui.** Les 10 pièces sont entre 39,90 et 40,10 mm : elles sont toutes conformes.
+6. **Choix : la machine A.** La conformité des 10 pièces ne suffit pas pour choisir, car celles de B frôlent les deux limites (39,92 et 40,09).
 
    - **Centre.** Les moyennes sont presque égales : 40,00 et 40,02 mm.
    - **Étendue.** 0,05 mm pour A, 0,17 mm pour B.
@@ -794,17 +818,21 @@ describe("B", machine_b)
 
 **Rappel.** Une [fonction affine](../fil-1-linearite/proportionnalite-fonctions.md) s'écrit $f(t) = a\,t + b$ : quand $t$ augmente de 1, $f(t)$ augmente de $a$, et $b = f(0)$. Sa représentation graphique est une droite.
 
-1. Calculer la moyenne et l'étendue de chaque prélèvement. Toutes les pièces mesurées sont-elles conformes ?
-2. Montrer que la moyenne $m(t)$ est une fonction affine du temps, et donner son expression.
-3. Dans chaque prélèvement, les pièces restent à au plus 0,02 mm de la moyenne. En supposant que l'usure continue au même rythme, à quel instant la plus grosse pièce atteindra-t-elle 20,05 mm ?
-4. Le régleur peut **recentrer** l'outil, c'est-à-dire corriger sa position : la moyenne revient à 19,98 mm. À quelle mesure doit-il le faire pour ne jamais atteindre la limite de 20,05 mm ?
+1. Calculer la moyenne de chaque prélèvement.
+2. Calculer l'étendue de chaque prélèvement.
+3. Toutes les pièces mesurées sont-elles conformes ? Répondre par oui ou non, et justifier.
+4. Montrer que la moyenne $m(t)$ est une fonction affine du temps, puis écrire son expression.
+5. Dans chaque prélèvement, les pièces restent à au plus 0,02 mm de la moyenne. En supposant que l'usure continue au même rythme, à quel instant la plus grosse pièce atteindra-t-elle 20,05 mm ?
+6. Le régleur peut **recentrer** l'outil, c'est-à-dire corriger sa position : la moyenne revient à 19,98 mm. À quelle heure doit-il le faire pour ne jamais atteindre la limite de 20,05 mm ?
 
 **Solution**
 
-1. **Prélèvements.** Les moyennes valent 19,98 ; 19,99 ; 20,00 ; 20,01 et 20,02 mm, et chaque étendue vaut 0,04 mm. Toutes les mesures sont entre 19,96 et 20,04 mm : elles sont conformes.
-2. **Fonction affine.** La moyenne augmente de 0,01 mm chaque heure, à partir de 19,98 mm : $m(t) = 19{,}98 + 0{,}01\,t$, avec $t$ en heures.
-3. **Instant limite.** La plus grosse pièce mesure environ $m(t) + 0{,}02$. On résout $19{,}98 + 0{,}01\,t + 0{,}02 = 20{,}05$ : $t = 5$ h.
-4. **Recentrage.** À 5 h, des pièces seraient au maxi. Le régleur recentre l'outil un peu avant, à la mesure de 4 h, puis toutes les 4 heures.
+1. **Moyennes.** 19,98 ; 19,99 ; 20,00 ; 20,01 et 20,02 mm.
+2. **Étendues.** Chaque étendue vaut 0,04 mm.
+3. **Oui.** Toutes les mesures sont entre 19,96 et 20,04 mm, donc entre les limites 19,95 et 20,05 mm.
+4. **Fonction affine.** La moyenne augmente de 0,01 mm chaque heure, à partir de 19,98 mm : $m(t) = 19{,}98 + 0{,}01\,t$, avec $t$ en heures.
+5. **Instant limite.** La plus grosse pièce mesure environ $m(t) + 0{,}02$. On résout $19{,}98 + 0{,}01\,t + 0{,}02 = 20{,}05$ : $t = 5$ h.
+6. **Recentrage.** À 5 h, des pièces seraient au maxi. Le régleur recentre l'outil un peu avant, à la mesure de 4 h, puis toutes les 4 heures.
 
 ::: demonstration
 
