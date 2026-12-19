@@ -86,7 +86,7 @@ Elle porte l'unité des valeurs et mesure la **dispersion** : deux séries peuve
 
 ## Fréquence : $f_i = \dfrac{n_i}{N}$
 
-**Ce que cela représente.** La fréquence dit quelle **part** de la population porte la valeur $v_i$. Si 7 arbres sur 20 ont un diamètre entre 25,0 et 25,1 mm, la fréquence de cette classe est $7/20$ : la moitié moins trois vingtièmes. Multipliée par 100, elle donne le pourcentage. Une fréquence est toujours comprise entre 0 et 1, et la somme des fréquences vaut exactement 1 — deux contrôles automatiques à faire après chaque tableau.
+**Ce que cela représente.** La fréquence dit quelle **part** de la population porte la valeur $v_i$. Si 7 arbres sur 20 ont un diamètre entre 25,0 et 25,1 mm, la fréquence de cette classe est $7/20 = 0{,}35$. Multipliée par 100, elle donne le pourcentage : 35 %. Une fréquence est toujours comprise entre 0 et 1, et la somme des fréquences vaut exactement 1 — deux contrôles automatiques à faire après chaque tableau.
 
 **D'où elle vient.** C'est une fraction, au sens du ch. 2 : le numérateur compte une partie, le dénominateur compte le tout. Comme les deux sont des effectifs (sans unité), la fréquence est **sans unité** — un nombre pur, le seul indicateur de ce chapitre qui n'en porte pas.
 
@@ -146,13 +146,13 @@ Préfixes SI (Système international) : mm = 10⁻³ m, µm = 10⁻⁶ m.
 ::: demonstration
 **La somme des écarts à la moyenne vaut toujours 0.**
 
-Soit une série de $N$ valeurs $v_1, v_2, \ldots, v_N$ de moyenne $\bar{x}$. Posons, pour chaque rang $i$, l'écart $d_i = v_i - \bar{x}$. Chaque écart porte l'unité des valeurs, mais leur somme, elle, vaut 0 : c'est un nombre, pas une grandeur.
+Soit une série de $N$ valeurs $v_1, v_2, \ldots, v_N$ de moyenne $\bar{x}$. Posons, pour chaque rang $i$, l'écart $d_i = v_i - \bar{x}$. Chaque écart porte l'unité des valeurs, et leur somme aussi : elle vaut toujours 0 (0 mm pour des diamètres en mm).
 
 On remplace $v_i$ par $\bar{x} + d_i$ dans la définition de la moyenne :
 
 $$\bar{x} = \frac{1}{N}\sum_{i=1}^{N} v_i = \frac{1}{N}\sum_{i=1}^{N} (\bar{x} + d_i)$$
 
-On développe la somme terme à terme (distributivité, ch. 6) :
+On développe la somme terme à terme (distributivité, ch. 5) :
 
 $$\frac{1}{N}\sum_{i=1}^{N} (\bar{x} + d_i) = \frac{1}{N}\left(\underbrace{\bar{x} + \cdots + \bar{x}}_{N \text{ fois}} + \sum_{i=1}^{N} d_i\right) = \frac{1}{N}\left(N\,\bar{x} + \sum_{i=1}^{N} d_i\right)$$
 
@@ -409,7 +409,7 @@ On multiplie les deux membres par 6 (équation du ch. 6) :
 
 $$3n + 40 = 90 \iff 3n = 50 \iff n = \dfrac{50}{3} \approx 16{,}67$$
 
-Il aurait fallu $50/3\ \approx 16{,}67$ : hors barème si les notes sont entières sur 20 — donc impossible avec des notes entières.
+Il aurait fallu environ 16,67 au devoir. Avec des notes entières, 16 ne suffit pas et 17 donne un peu plus que 15 : $(51 + 40)/6 \approx 15{,}17$.
 
 ```python run
 notes = [14, 12, 16]
@@ -471,7 +471,7 @@ print("avec 45,0 : mediane (rang 5) =", t2[4], "s ; moyenne =", sum(t2) / 9)
 ::: demonstration
 **Ajouter une valeur extrême : qui bouge, qui ne bouge pas.** Soit une série triée de $N = 2p$ valeurs de médiane $\mathrm{Me}$. On ajoute une valeur $M$ **plus grande que toutes les autres**.
 
-**Médiane.** La nouvelle série a $N' = 2p + 1$ valeurs (impair) ; sa médiane est la valeur de rang $p + 1$. Or les $2p$ anciennes valeurs occupent les rangs 1 à $2p$, et la nouvelle valeur est au rang $2p+1$ : la valeur de rang $p+1$ **n'a pas changé**, donc $\mathrm{Me}' = \mathrm{Me}$. La médiane est insensible aux extrêmes.
+**Médiane.** Avant l'ajout, $\mathrm{Me} = \dfrac{v_{(p)} + v_{(p+1)}}{2}$. La nouvelle série a $2p + 1$ valeurs, et $M$ occupe le dernier rang. Les rangs 1 à $2p$ ne changent pas, donc $\mathrm{Me}' = v_{(p+1)}$. La médiane avance au plus d'un demi-écart entre les deux valeurs centrales, **quelle que soit la valeur de $M$**. Dans l'exercice, elle passe de 12,3 s à 12,4 s, que l'arrêt dure 45 s ou 450 s.
 
 **Moyenne.** Avec $S = \sum v_i$ l'ancienne somme :
 
@@ -560,7 +560,7 @@ $$\mathrm{Me} = \frac{24{,}99 + 24{,}99}{2} = 24{,}99\ \text{mm}$$
 
 Étendue : $e = 25{,}13 - 24{,}86 = 0{,}27\ \text{mm}$.
 
-**c)** Décision : 12,5 % de hors-tolérance, c'est trop pour une livraison. La moyenne (24,985) et la médiane (24,99) sont proches de la cible 25,00 : le centrage est bon. C'est la **dispersion** qui est en cause — l'étendue 0,27 mm dépasse la largeur de tolérance 0,2 mm. **Le lot n'est pas livrable en l'état** : on recale la machine pour réduire la dispersion (et on contrôle le prochain lot).
+**c)** Décision : 12,5 % de hors-tolérance, c'est trop pour une livraison. La moyenne (24,985) et la médiane (24,99) sont proches de la cible 25,00 : le centrage est bon. C'est la **dispersion** qui est en cause — l'étendue 0,27 mm dépasse la largeur de tolérance 0,2 mm. **Le lot n'est pas livrable en l'état** : on cherche d'où vient la dispersion (usure de l'outil, jeu, fixation), puis on contrôle le prochain lot.
 
 ```python run
 cotes = [24.92,24.95,24.98,25.00,25.01,24.97,25.03,24.99,25.05,24.94,
