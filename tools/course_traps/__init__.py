@@ -1,4 +1,4 @@
-"""Traps of a course: three named quotes, five in the courses already reworked (format-rules.json)."""
+"""Traps of a course: named quotes, three at least (format-rules.json)."""
 
 from .domain import Finding, TrapRules, expected_titles, is_enrolled, review, traps_section
 from .repository import load_rules

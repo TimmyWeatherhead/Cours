@@ -27,6 +27,18 @@ resume: [Une ou deux phrases : ce que couvre le cours et à quoi il sert à l'at
 
 > **Programme officiel** · [citation exacte de writing.programmes_by_grade] · [partie du programme]
 
+**À la fin de ce cours, vous saurez :**
+
+- [verbe qui se vérifie : calculer, comparer, repérer…] (exercices [1 et 2]) ;
+- […] (exercices [3 et 4]) ;
+- […] (exercices [5 à 7]).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie citée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## [Première idée, en une phrase de titre]
@@ -166,7 +178,7 @@ $$[vérification] \;✓$$
 
 > **Piège n°3** : […]
 
-> **Piège n°4** : […]
+> **Piège n°4** : [seulement s'il apporte vraiment quelque chose ; de même pour les suivants]
 
 > **Piège n°5** : […]
 
@@ -396,6 +408,26 @@ $$[égalité]$$
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. [Question qui se répond par un nombre, un mot ou une phrase.]
+2. […]
+3. […]
+4. […]
+5. [Question qui vient d'un cours précédent du fil.]
+
+**Solution**
+
+1. **[Réponse.]** [Une phrase qui explique.] À revoir : [la partie du cours, avec son lien].
+2. **[Réponse.]** […] À revoir : […].
+3. **[Réponse.]** […] À revoir : […].
+4. **[Réponse.]** […] À revoir : […].
+5. **[Réponse.]** […] À revoir : […].
+
+## L'essentiel
+
 - [Idée 1, en phrase.]
   - $\boldsymbol{[formule 1]}$
 - [Idée 2.]
@@ -435,6 +467,6 @@ $$[égalité]$$
 5. **Dessins SVG** dans `img/` : fond blanc, texte foncé (`#374151` au plus clair), panneaux numérotés, rien ne se chevauche, flèches de zoom courbes et étiquetées qui pointent vers le centre de la cible sans y entrer, toute valeur affichée calculée dans le texte.
 6. **Représentations** : chaque formule importante a son dessin et son paragraphe « Ce que cela représente. »
 7. **Graphes exacts** : dans l'exemple travaillé et dans chaque correction, tracés à partir des formules, suivis de « Sur le graphe. »
-8. **Callouts** : un `À retenir`, 5 `Piège`. 1 ou 2 vidéos au plus, en liens, en fin de cours.
+8. **Callouts** : un `À retenir`, 3 `Piège` au moins et 5 visés. 1 ou 2 vidéos au plus, en liens, en fin de cours.
 9. **Python** : blocs ` ```python run ` utiles au lecteur (autres valeurs, calcul long, méthode), annoncés par une phrase.
 10. **Exercices** : 7, de difficulté 1 à 5 sans jamais baisser. Une question demande une seule chose et dit ce qu'il faut rendre.

@@ -52,6 +52,7 @@ import course_ids
 import course_revision
 import course_size
 import course_traps
+import course_welcome
 import exercise_levels
 import level_text
 import figure_reading
@@ -206,7 +207,8 @@ EXERCISE_LEVEL_FOLDERS = RULES['exercise_levels']['folders']
 COURSE_IDS = course_ids.load_rules(RULES['course_ids'])
 COURSE_SIZE = course_size.load_rules(RULES['course_size'])
 COURSE_REVISION = course_revision.load_rules(RULES['course_revision'], MATHS)
-COURSE_TRAPS = course_traps.load_rules(MATHS['trap_titles'], RULES['course_traps'])
+COURSE_TRAPS = course_traps.load_rules(RULES['course_traps'])
+COURSE_WELCOME = course_welcome.load_rules(RULES['course_welcome'])
 ZONE_MARKER = level_text.ZoneMarker(**{k: v for k, v in LEVEL_TEXT['zone_marker'].items() if not k.startswith('$')})
 ROOT_INDEX = READING['root_index']
 GRADES_FIELD = READING['grades_field']
@@ -824,11 +826,11 @@ class MathsChapter:
             self.error('maths-exemple', n, 'l\'exemple travaillé doit avoir un paragraphe « **Sur le graphe.** »')
 
     def check_traps(self) -> None:
-        """Section 5: named trap quotes, five in the enrolled courses, three elsewhere (asked by Timmy, 2026-12-18)."""
+        """Section 5: named trap quotes, three at least (asked by Timmy, 2026-12-19)."""
         if not (s := self.section('traps')):
             return
         n, lines = s
-        for finding in course_traps.review(Path(self.name).as_posix(), trap_names(lines), COURSE_TRAPS):
+        for finding in course_traps.review(trap_names(lines), COURSE_TRAPS):
             self.error(finding.code, n, finding.message)
 
     def check_exercises(self) -> None:
@@ -1120,14 +1122,22 @@ def check_exercise_levels(course: Course, report: Report) -> None:
 
 
 def check_reworked_traps(course: Course, report: Report) -> None:
-    """The five traps in a reworked course outside the maths model (design, computing, management; asked by Timmy, 2026-12-18)."""
+    """The traps in a reworked course outside the maths model (design, computing, management; asked by Timmy, 2026-12-18)."""
     name = Path(course.name).as_posix()
     if not course_traps.is_enrolled(name, COURSE_TRAPS):
         return
     section = course_traps.traps_section(course.text, SECTION['traps'])
     line = section[0][0] if section else 1
-    for finding in course_traps.review(name, trap_names(section), COURSE_TRAPS):
+    for finding in course_traps.review(trap_names(section), COURSE_TRAPS):
         report.error(finding.code, course.name, line, finding.message)
+
+
+def check_course_welcome(course: Course, report: Report) -> None:
+    """The aims, the path and the final questions of a reworked course (asked by Timmy, 2026-12-19)."""
+    if not course_welcome.is_enrolled(Path(course.name).as_posix(), COURSE_WELCOME):
+        return
+    for finding in course_welcome.review(course.text, COURSE_WELCOME):
+        report.error(finding.code, course.name, finding.line, finding.message)
 
 
 def check_course_revision(course: Course, scale: level_text.GradeScale, report: Report) -> None:
@@ -1146,7 +1156,7 @@ def check_course_revision(course: Course, scale: level_text.GradeScale, report: 
 
 
 def check_course_size(course: Course, report: Report) -> None:
-    """A course weighs 45 to 100 Ko (asked by Timmy, 2026-12-17): an error in course_size.folders, a warning elsewhere."""
+    """A course weighs 100 Ko at most (asked by Timmy, 2026-12-17 and 2026-12-19): an error in course_size.folders, a warning elsewhere."""
     for finding in course_size.review(course.name, course.path.stat().st_size, COURSE_SIZE):
         add = report.error if finding.blocking else report.warning
         add(finding.code, course.name, 1, finding.message)
@@ -1975,6 +1985,7 @@ def check(root: Path) -> Report:
         check_easy_read(course, report)
         check_level_text(course, scale, report)
         check_exercise_levels(course, report)
+        check_course_welcome(course, report)
         if in_folders(course.name, COURSE_REVISION.folders):
             check_course_revision(course, scale, report)
         if course.header.get(COURSE_IDS.field):

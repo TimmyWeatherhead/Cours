@@ -26,8 +26,9 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 | Cours      | gestionnaire des prompts `tests/test_prompt_manager.py`                                                                                               | 14                                                                                                                                                                                                                                          | même commande                                                                                  | `check-format.yml` (`prompt_manager.py --check` : gestionnaire à jour)                                                                  |
 | Cours      | difficulté des exercices `tests/test_exercise_levels.py`                                                                                              | 14                                                                                                                                                                                                                                          | même commande                                                                                  | `check-format.yml` (`check_format.py`, cours de `exercise_levels.folders`)                                                               |
 | Cours      | identifiants des cours `tests/test_course_ids.py` | 6 | même commande | `check-format.yml` (`check_format.py`, codes `id-absent`, `id-format`, `id-doublon`) |
-| Cours      | taille des cours `tests/test_course_size.py` | 5 | même commande | `check-format.yml` (`check_format.py`, codes `taille-petite`, `taille-grande`) |
+| Cours      | taille des cours `tests/test_course_size.py` | 5 | même commande | `check-format.yml` (`check_format.py`, code `taille-grande`) |
 | Cours      | pièges des cours `tests/test_course_traps.py` | 8 | même commande | `check-format.yml` (`check_format.py`, code `maths-pieges`) |
+| Cours      | accueil du lecteur `tests/test_course_welcome.py` | 8 | même commande | `check-format.yml` (`check_format.py`, codes `reprise-objectifs`, `reprise-parcours`, `reprise-questions`) |
 | Cours      | reprise des cours `tests/test_course_revision.py` | 28 | même commande | les tests oui ; les règles `reprise-…` seulement pour les cours de `course_revision.folders` (maths fils 5 et 6 au 2026-12-18) |
 | Cours      | relevé des sources officielles `tools/check_sources.py`                                                                                 | tous les textes du registre                                                                                                                                                                                                                  | `python3 tools/check_sources.py .`                                                             | `check-sources.yml`, le lundi (ticket « Sources officielles à revérifier »)                                                                                 |
 | Cours      | liens externes `tools/check_links.py`                                                                                                   | tous les liens web                                                                                                                                                                                                                           | `python3 tools/check_links.py .` (`--repair` le lundi)                                         | `check-links.yml`, à chaque PR (rapport) et le lundi (archive + ticket)                                                                                     |
@@ -1035,26 +1036,39 @@ Après la PR Cours #153 (protection du Python des cours) : modules du navigateur
 
 # 1 quaterdecies. Dépôt Cours : la taille des cours (5)
 
-`tests/test_course_size.py` : paquet `tools/course_size/` (conception par le domaine : le domaine ne lit aucun fichier), appelé par `check_format.py` sur chaque cours. Un cours pèse 45 à 100 Ko (1 Ko = 1 024 octets) : erreur dans les dossiers de `course_size.folders`, avertissement ailleurs.
+`tests/test_course_size.py` : paquet `tools/course_size/` (conception par le domaine : le domaine ne lit aucun fichier), appelé par `check_format.py` sur chaque cours. Un cours pèse 100 Ko au plus (1 Ko = 1 024 octets) : erreur dans les dossiers de `course_size.folders`, avertissement ailleurs. Le minimum de 45 Ko a été retiré le 2026-12-19.
 
-- format-rules.json fixe 45 à 100 Ko (1 Ko = 1 024 octets).
-- un cours de 45, 70 ou 100 Ko ne déclenche rien.
-- un cours sous 45 Ko ou au-dessus de 100 Ko est signalé, avec sa taille.
+- format-rules.json fixe 100 Ko au plus (1 Ko = 1 024 octets), sans minimum.
+- un cours de 5, 45 ou 100 Ko ne déclenche rien.
+- un cours au-dessus de 100 Ko est signalé, avec sa taille.
 - l'écart bloque dans un dossier inscrit, il n'est qu'un avertissement ailleurs.
-- check_format.py signale un cours trop court en erreur s'il est inscrit, en avertissement sinon.
+- check_format.py signale un cours trop long en erreur s'il est inscrit, en avertissement sinon.
 
 # 1 quindecies. Dépôt Cours : les pièges des cours (8)
 
-`tests/test_course_traps.py` : paquet `tools/course_traps/` (conception par le domaine : le domaine ne lit aucun fichier), appelé par `check_format.py` sur chaque cours. Un cours a 5 pièges dans les dossiers ou fichiers de `course_traps.folders`, quelle que soit la matière. Ailleurs, les cours au modèle (maths, physique, RDM) en ont 3 et les autres matières ne sont pas contrôlées.
+`tests/test_course_traps.py` : paquet `tools/course_traps/` (conception par le domaine : le domaine ne lit aucun fichier), appelé par `check_format.py` sur chaque cours. Un cours a 3 pièges au moins, 5 visés, et plus si la matière le demande. Tous les cours au modèle (maths, physique, RDM) sont contrôlés ; ceux des autres matières seulement dans `course_traps.folders`.
 
-- format-rules.json nomme 3 pièges pour les cours non repris et 5 pour les cours repris, les 3 premiers identiques.
-- un cours d'un fil inscrit, ou inscrit par son fichier, passe avec 5 pièges et est signalé avec 3.
-- un cours non inscrit passe avec 3 pièges et est signalé avec 5 ; « fil-10 » n'est pas « fil-1 ».
-- cinq pièges dans le désordre, ou dont un nom se répète, sont signalés.
+- format-rules.json impose 3 pièges nommés et le nom des suivants.
+- un cours passe avec 3, 4, 5 ou 7 pièges numérotés sans trou.
+- un cours sans piège, ou avec 2 pièges, est signalé.
+- cinq pièges dans le désordre, dont un nom se répète, ou dont un numéro manque, sont signalés.
+- un cours est inscrit par son fil ou par son fichier ; « fil-10 » n'est pas « fil-1 ».
 - la section s'arrête au titre « # » suivant, pas à un sous-titre « ## » ; sans section, rien n'est lu.
-- check_format.py refuse 3 pièges dans un fil inscrit et en accepte 5 dans un cours inscrit par son fichier.
-- check_format.py accepte 3 pièges et refuse 5 dans un fil non inscrit.
-- hors maths, physique et RDM, un cours inscrit avec 3 pièges ou sans section est signalé, avec 5 il passe ; non inscrit, il n'est pas contrôlé.
+- check_format.py accepte 3 ou 5 pièges dans un cours au modèle, même non inscrit.
+- hors maths, physique et RDM, un cours inscrit avec 2 pièges ou sans section est signalé, avec 3 ou 5 il passe ; non inscrit, il n'est pas contrôlé.
+
+# 1 quindecies bis. Dépôt Cours : l'accueil du lecteur (8)
+
+`tests/test_course_welcome.py` : paquet `tools/course_welcome/` (conception par le domaine : le domaine ne lit aucun fichier), appelé par `check_format.py` sur les cours de `course_welcome.folders`.
+
+- un cours avec 3 objectifs, les 3 parcours et 5 questions corrigées ne déclenche rien ; une sous-puce compte avec sa réponse.
+- objectifs absents, trop peu nombreux ou sans exercice cité : signalés.
+- 5 objectifs passent, 6 sont signalés.
+- objectifs écrits après la première section : signalés comme absents.
+- parcours absent, incomplet ou dans le désordre : signalé.
+- questions : partie absente, sans solution, avec 4 questions ou 4 réponses : signalée.
+- une réponse qui ne dit pas quoi relire est signalée.
+- check_format.py refuse un cours inscrit sans accueil et ne dit rien du même cours non inscrit.
 
 # 1 sexdecies. Dépôt Cours : la reprise des cours (28)
 
@@ -1087,7 +1101,7 @@ Après la PR Cours #153 (protection du Python des cours) : modules du navigateur
 - sources : sans la liste, sans la partie « Vidéos et liens » après elle, ou dans l'ordre inverse, la section est signalée.
 - sources : un cours dont aucune preuve ne cite de source n'a pas besoin de la liste.
 - inscription : check_format.py ne dit rien d'un cours non inscrit et refuse le même cours une fois son dossier inscrit.
-- rapport : review_courses.py montre les nouvelles règles et les anciennes (pièges, exercices, taille) sur un cours non inscrit, et sort en échec ; un dossier sans cours est refusé.
+- rapport : review_courses.py montre les nouvelles règles et les anciennes (pièges, exercices, accueil du lecteur) sur un cours non inscrit, et sort en échec ; un dossier sans cours est refusé.
 
 # 2. Dépôt site-cours : les tests du site (1258)
 

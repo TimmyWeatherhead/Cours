@@ -11,7 +11,7 @@ resume: Le prompt à donner à une IA pour écrire un nouveau cours de maths dan
 >
 > Le prompt se suffit à lui-même : l'IA n'a besoin d'aucun autre contexte. Le gabarit du fichier à produire est dans [gabarit de chapitre](modele-chapitre.md) ; le cours « Algèbre linéaire (F212) » du fil 2 sert d'exemple complet.
 >
-> Version du 19 décembre 2026 : 7 exercices de difficulté 1 à 5, 5 pièges, démonstrations en symboles, sources reprises en fin de cours, questions claires. En cas d'écart, `tools/format-rules.json` et le [guide d'ordonnancement](../../guide-redaction/ordonnancement-structure-cours-pour-affichage-web.md) l'emportent.
+> Version du 19 décembre 2026 : 7 exercices de difficulté 1 à 5, 3 à 5 pièges (plus si la notion le demande), pas de longueur minimale, démonstrations en symboles, sources reprises en fin de cours, questions claires. En cas d'écart, `tools/format-rules.json` et le [guide d'ordonnancement](../../guide-redaction/ordonnancement-structure-cours-pour-affichage-web.md) l'emportent.
 
 ---
 
@@ -113,6 +113,13 @@ Juste après l'en-tête, deux citations d'une ligne chacune :
 
 Le premier cours d'un fil écrit **Point de départ du fil** à la place de « Vient de ».
 
+## L'accueil du lecteur
+
+Entre les deux lignes du haut et la première section, sans titre `#` :
+
+- `**À la fin de ce cours, vous saurez :**`, puis 3 à 5 objectifs. Chacun commence par un verbe qui se vérifie et cite les exercices qui l'entraînent.
+- `**Par où passer :**`, puis trois puces : `**Vous découvrez.**`, `**Vous apprenez.**`, `**Vous révisez.**`, avec des liens vers les parties du cours.
+
 ## Sections, dans cet ordre
 
 Les grandes sections sont des titres `#` (le site les numérote) ; les sous-parties sont des `##`.
@@ -121,9 +128,9 @@ Les grandes sections sont des titres `#` (le site les numérote) ; les sous-part
 2. `# Les formules` : une sous-partie `##` par formule importante. Chaque formule est **expliquée** (d'où elle vient, ce que veut dire chaque terme), suivie d'un paragraphe **« Ce que cela représente. »** et d'un dessin SVG. Elle est **démontrée** dans un bloc `::: demonstration <titre>` (voir « Démonstrations »). Un tableau des symboles en fin de section (symbole, signification, exemple GMP).
 3. `# Le lien dans le fil rouge` : un schéma Mermaid `prérequis → notion → extensions`, puis deux paragraphes qui relient la notion aux cours précédents et suivants (avec liens).
 4. `# Exemple travaillé` : un cas concret, chiffré, en étapes nommées en gras (**Étape 1, …**). Un dessin de la situation, puis le **graphe exact** des fonctions utilisées et un paragraphe **« Sur le graphe. »**
-5. `# Pièges classiques` : 5 citations, `> **Piège classique** : …`, puis `> **Piège n°2** : …` jusqu'à `> **Piège n°5** : …`. Chacune : l'erreur, sa conséquence, un moyen de la détecter (souvent un contre-exemple chiffré). Le vérificateur en exige 5 dans les cours inscrits dans `course_traps.folders`, et 3 dans les autres : signale un cours à inscrire.
+5. `# Pièges classiques` : au moins 3 citations, 5 visées : `> **Piège classique** : …`, puis `> **Piège n°2** : …`, `> **Piège n°3** : …` et la suite. N'en ajoute un que s'il apporte vraiment quelque chose ; dépasse 5 si la notion le demande. Chacune : l'erreur, sa conséquence, un moyen de la détecter (souvent un contre-exemple chiffré).
 6. `# Exercices corrigés` : la phrase « Mettez en pratique. Essayez chaque exercice avant de regarder la solution. », puis 7 exercices (voir « Les 7 exercices »). Le **dernier est l'exercice pivot** : `## Exercice 7 — Titre (exercice pivot : discipline)`, avec un **vrai dessin** de la pièce ou du montage. **Chaque correction** a un graphe exact et un paragraphe « Sur le graphe. »
-7. `# Ce qu'il faut retenir` : une puce par idée, en phrase, et sous chaque puce la ou les formules **en gras**, une par ligne (voir section 6).
+7. `# Ce qu'il faut retenir` : `## Cinq questions pour vérifier`, une ligne `**Solution**`, puis cinq réponses numérotées qui disent chacune quoi relire (« À revoir : … »). Ensuite `## L'essentiel` : une puce par idée, en phrase, et sous chaque puce la ou les formules **en gras**, une par ligne (voir section 6).
 8. `# Récapitulatif / antisèche` : tableau « Ce que je veux faire | Outil / formule | Section ». Chaque ligne donne un outil qui sert à un autre problème : méthode, formule en symboles, critère. Jamais le calcul d'un exercice (« N = 3 × 3 + 2 = 11 »).
 9. `# Ressources et liens` : `## Sources du cours`, où chaque document cité sous une preuve est repris une seule fois ; puis `## Vidéos et liens`, avec 1 ou 2 vidéos choisies si elles ont un intérêt pédagogique, les recherches ciblées, et en dernière ligne `[Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)`.
 
@@ -217,10 +224,11 @@ Un dessin est un fichier SVG autonome (pas de lien externe), sur **fond blanc** 
 
 - [ ] En-tête complet ; première étiquette = la classe ; pas de niveau dans le titre ; exposants Unicode dans `titre` et `resume`.
 - [ ] Ligne « fil rouge » avec **Vient de** et **Sert à**, liens relatifs vers des cours existants ; ligne « Programme officiel » exacte.
+- [ ] Objectifs avec leurs exercices, « Par où passer », cinq questions dont les réponses disent quoi relire.
 - [ ] « Ce que la notion représente » en sous-parties expliquées, un schéma Mermaid TB, un `À retenir`.
 - [ ] Chaque formule importante : explication, « Ce que cela représente. », dessin SVG, démonstration en symboles avec sa source, ou formule annoncée comme admise.
 - [ ] Exemple travaillé en étapes, avec graphe exact et « Sur le graphe. »
-- [ ] 5 pièges avec contre-exemple chiffré.
+- [ ] 3 pièges au moins, 5 visés, chacun avec un contre-exemple chiffré.
 - [ ] 7 exercices corrigés, de difficulté 1 à 5, aux questions claires ; le dernier est l'exercice pivot GMP avec un vrai dessin ; chaque correction a son graphe exact et « Sur le graphe. »
 - [ ] Toute valeur affichée sur un dessin est calculée dans le texte.
 - [ ] Fractions en bloc, une formule par bloc, formules espacées ; formules en gras dans « Ce qu'il faut retenir ».

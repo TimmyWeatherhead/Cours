@@ -44,7 +44,7 @@ _exercise_levels = mock.patch.object(cf, 'EXERCISE_LEVEL_FOLDERS', [])
 _course_ids = mock.patch.object(cf, 'check_course_ids', lambda root, report: None)
 #: The fake courses are small: the size is tested in test_course_size.py.
 _course_size = mock.patch.object(cf, 'check_course_size', lambda course, report: None)
-#: The fake chapters keep 3 traps: the 5 traps are tested in test_course_traps.py.
+#: The fake courses outside the maths model have no trap: they are tested in test_course_traps.py.
 _course_traps = mock.patch.object(cf, 'COURSE_TRAPS', dataclasses.replace(cf.COURSE_TRAPS, folders=()))
 
 

@@ -81,11 +81,6 @@
       "ingenieur": "expert"
     },
     "exercises_sentence": "Mettez en pratique. Essayez chaque exercice avant de regarder la solution.",
-    "trap_titles": [
-      "Piège classique",
-      "Piège n°2",
-      "Piège n°3"
-    ],
     "cheat_sheet_header": "| Ce que je veux faire | Outil / formule | Section |",
     "directory_links": {
       "mathematiques": "[Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)",
@@ -1114,12 +1109,8 @@
         "directory_links"
       ],
       [
-        "maths",
-        "trap_titles"
-      ],
-      [
         "course_traps",
-        "titles"
+        "required_titles"
       ],
       [
         "maths",
@@ -1633,7 +1624,6 @@
     "rule_paths": [
       "required_fields",
       "course_ids.field",
-      "course_size.lowest_kb",
       "course_size.highest_kb",
       "course_ids.exempt_folder_names[]",
       "fields",
@@ -1642,8 +1632,11 @@
       "tracks.field",
       "maths.sections",
       "maths.exercises_sentence",
-      "maths.trap_titles",
-      "course_traps.titles",
+      "course_traps.required_titles",
+      "course_welcome.aims.marker",
+      "course_welcome.path.marker",
+      "course_welcome.path.readers",
+      "course_welcome.questions.title",
       "maths.cheat_sheet_header",
       "maths.markers.chapter_line",
       "maths.markers.comes_from",
@@ -1721,8 +1714,7 @@
     }
   },
   "course_size": {
-    "$comment": "Demande de Timmy (2026-12-17) : un cours pèse de « lowest_kb » à « highest_kb » Ko (1 Ko = « bytes_per_kb » octets, comme l'Explorateur de Windows), mesurés sur son fichier .md. Seuls les cours (fichiers avec un « id ») sont mesurés. Hors des bornes : erreur dans les dossiers ou fichiers de « folders », avertissement ailleurs ; un dossier y entre quand ses cours sont remis dans les bornes. Codes : taille-petite, taille-grande (tools/course_size/).",
-    "lowest_kb": 45,
+    "$comment": "Demandes de Timmy : un cours pèse « highest_kb » Ko au plus (2026-12-17 ; 1 Ko = « bytes_per_kb » octets, comme l'Explorateur de Windows), mesurés sur son fichier .md. Plus de minimum depuis le 2026-12-19 : il poussait à remplir. Seuls les cours (fichiers avec un « id ») sont mesurés. Au-dessus : erreur dans les dossiers ou fichiers de « folders », avertissement ailleurs. Code : taille-grande (tools/course_size/).",
     "highest_kb": 100,
     "bytes_per_kb": 1024,
     "folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-6-graphes-reseaux"]
@@ -1879,9 +1871,31 @@
     }
   },
   "course_traps": {
-    "$comment": "Demande de Timmy (2026-12-18) : un cours a 5 pièges, nommés « titles » dans cet ordre. Contrôlé dans les cours de « folders » (chapitre ou fichier) : un cours y entre quand ses pièges sont repris ; les autres cours de maths, de physique et de résistance des matériaux gardent les 3 pièges de « maths.trap_titles » ; ceux des autres matières (conception, informatique, management) ne sont pas contrôlés avant d'être repris. Code : maths-pieges (tools/course_traps/).",
-    "titles": ["Piège classique", "Piège n°2", "Piège n°3", "Piège n°4", "Piège n°5"],
-    "folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-6-graphes-reseaux"]
+    "$comment": "Demande de Timmy (2026-12-19) : un cours a au moins les pièges de « required_titles », dans cet ordre. On en vise 5 s'ils apportent vraiment quelque chose, et plus si le domaine le demande : les suivants s'appellent « next_title », numérotés sans trou. Contrôlé dans tous les cours au modèle (maths, physique, résistance des matériaux) ; ceux des autres matières (conception, informatique, management) seulement s'ils sont dans « folders » (chapitre ou fichier), où un cours entre quand il est repris. Code : maths-pieges (tools/course_traps/).",
+    "required_titles": ["Piège classique", "Piège n°2", "Piège n°3"],
+    "next_title": "Piège n°{number}",
+    "folders": []
+  },
+  "course_welcome": {
+    "$comment": "Demande de Timmy (2026-12-19) : l'accueil du lecteur. Avant la première section, « aims » (objectifs, chacun avec l'exercice qui l'entraîne), puis « path » (par où passer : découvrir, apprendre, réviser) ; à la fin, « questions » : des questions numérotées, puis leurs réponses, qui disent quoi relire. Contrôlé dans les cours de « folders » (chapitre ou fichier) : un cours y entre quand il est repris. Codes : reprise-objectifs, reprise-parcours, reprise-questions (tools/course_welcome/).",
+    "folders": ["mathematiques/fil-4-statistiques/statistiques-descriptives.md", "mathematiques/fil-4-statistiques/ecart-type-dispersion.md"],
+    "aims": {
+      "marker": "**À la fin de ce cours, vous saurez :**",
+      "lowest": 3,
+      "highest": 5,
+      "exercise": "exercice"
+    },
+    "path": {
+      "marker": "**Par où passer :**",
+      "readers": ["**Vous découvrez.**", "**Vous apprenez.**", "**Vous révisez.**"]
+    },
+    "questions": {
+      "section": "Ce qu'il faut retenir",
+      "title": "Cinq questions pour vérifier",
+      "count": 5,
+      "solution": "**Solution**",
+      "reread": "À revoir"
+    }
   },
   "exercise_levels": {
     "$comment": "Demande de Timmy (2026-12-14) : 7 exercices par cours, de difficulté 1 à 5 par rapport à la classe du cours (1 = facile pour la classe, 5 = très difficile et mêlant une à deux notions d'autres cours, avec un rappel et un lien vers l'autre cours). Chaque exercice de la section « section » a, juste sous son titre, la ligne « marker » ; difficultés de « lowest » à « highest », jamais en baisse, chacune au moins une fois ; un exercice de difficulté « mixed_from » ou plus a un paragraphe « recall_marker » et un lien vers un autre cours du dépôt (.md). Contrôlé dans les cours de « folders » (chapitre ou fichier) : un cours y entre quand ses exercices sont repris. Codes : exercice-nombre, exercice-difficulte, exercice-progression, exercice-rappel.",
