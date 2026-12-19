@@ -9761,6 +9761,34 @@
         "findings": "Essai : aucun bloc Python modifié ; les blocs sont exécutés par le contrôle de mise en forme.",
         "fingerprint": "abe2da7e5649",
         "invariants": "4edd6c738943"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Essai, retouche du texte : aucun dessin ni aucune valeur de dessin modifié.",
+        "fingerprint": "b6e2d51edb71",
+        "invariants": "68569c1f1054",
+        "drawings": "c2f9bfc7e5bc"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Essai, retouche du texte : phrase du parcours « Vous révisez » réécrite et renvois des réponses rendus cliquables ; aucun calcul modifié.",
+        "fingerprint": "b6e2d51edb71",
+        "invariants": "68569c1f1054"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Essai, retouche du texte : aucun bloc Python modifié.",
+        "fingerprint": "b6e2d51edb71",
+        "invariants": "68569c1f1054"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
