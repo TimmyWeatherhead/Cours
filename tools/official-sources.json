@@ -73,6 +73,18 @@
       "note": "Arrêté du 18 février 2026 (NOR MENE2602912A, JO du 4 mars 2026, BO n° 10 du 5 mars 2026) : applicable en 5e à la rentrée 2026-2027, en 4e à la rentrée 2027-2028 et en 3e à la rentrée 2028-2029. Corrigé le 18 décembre 2026 (demande de Timmy) : la date d'application était celle de la 5e ; jusqu'au 31 août 2028, la 3e suit cycle4-2020. Dates et contenus relevés sur les extraits officiels donnés par la recherche (la page du BO refuse la lecture automatique) : effectifs cumulés, quartiles, boîte à moustaches et relation P(A ∪ B) + P(A ∩ B) = P(A) + P(B) entrent en 3e avec ce programme."
     },
     {
+      "id": "technologie-cycle4-2024",
+      "citation": "Programme de technologie du cycle 4, classe de 3e (BO n° 9 du 29 février 2024)",
+      "authority": "france",
+      "url": "https://www.education.gouv.fr/bo/2024/Hebdo9/MENE2402802A",
+      "status": "en vigueur",
+      "applies_from": "2026-09-01",
+      "applies_until": null,
+      "replaced_by": null,
+      "verified": "2026-12-19",
+      "note": "Ajouté le 19 décembre 2026 pour les cours officiels de 3e (demande de Timmy). Arrêté du 9 février 2024 (NOR MENE2402802A, BO n° 9 du 29 février 2024), appliqué en 3e depuis la rentrée 2026 (date relevée le 14 décembre 2026, voir capteurs-mesure.md). L'annexe a été lue le 19 décembre 2026 sur education.gouv.fr (ensel802_annexe.pdf), et les attendus de 3e dans le tableau de l'académie de Versailles. La page du BO refuse la lecture automatique (HTTP 403). À surveiller : un projet d'aménagement a été publié en juin 2025."
+    },
+    {
       "id": "physique-chimie-cycle4-2020",
       "citation": "Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020)",
       "authority": "france",
