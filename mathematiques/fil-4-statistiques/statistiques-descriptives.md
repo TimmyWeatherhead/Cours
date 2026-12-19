@@ -367,7 +367,7 @@ $$k \geq \frac{3n}{4}$$
 ```mermaid
 flowchart TB
     N["Statistiques<br/>descriptives"] --> P["Probabilités<br/>simples"]
-    P --> L["Loi normale<br/>(terminale)"]
+    P --> L["Loi normale<br/>(BUT)"]
     N --> L
     L --> C["Contrôle d'une production<br/>(BUT)"]
 ```
@@ -375,7 +375,7 @@ flowchart TB
 C'est le **premier maillon du fil rouge 4**. Il mène à un métier : contrôler une production et décider si une machine est bien réglée.
 
 - **Probabilités.** Les [probabilités](probabilites-simples.md) partent des fréquences observées pour prévoir : quelle chance a-t-on de tirer une pièce défectueuse ?
-- **Loi normale.** En terminale, la [loi normale](loi-normale-echantillonnage.md) décrit les mesures qui se regroupent autour de leur moyenne.
+- **Loi normale.** Après le bac, la [loi normale](loi-normale-echantillonnage.md) décrit les mesures qui se regroupent autour de leur moyenne.
 - **Contrôle d'une production.** Au BUT, la [maîtrise statistique des procédés](msp-capabilite.md) (MSP) surveille une machine avec quelques pièces mesurées à intervalles réguliers.
 
 # Exemple travaillé
@@ -742,6 +742,7 @@ print("moyenne à obtenir la nuit :", fr(night_sum / night_count), "mm")
    - **Traits des limites.** Ce sont les bords de la tolérance, 39,90 et 40,10 mm.
    - **Machine A.** La boîte est étroite (0,02 mm) et loin des limites.
    - **Machine B.** La boîte est quatre fois plus large (0,08 mm), et ses moustaches touchent presque les deux limites.
+   - **Interprétation.** Les deux machines respectent la tolérance, mais B n'a presque plus de marge.
 
 2. **Conformité.** Les 10 pièces sont entre 39,90 et 40,10 mm : elles sont toutes conformes.
 3. **Choix : la machine A.** La conformité des 10 pièces ne suffit pas pour choisir, car celles de B frôlent les deux limites (39,92 et 40,09).
@@ -852,7 +853,7 @@ $$\frac{20{,}05 - 19{,}98 - 0{,}02}{0{,}01} = \frac{0{,}05}{0{,}01} = 5 \text{ h
 
 :::
 
-**Avec Python.** Le programme avance heure par heure jusqu'à ce que la plus grosse pièce atteigne la limite. Changez la valeur de `wear`, l'usure en mm par heure, puis relancez.
+**Avec Python.** Le programme avance heure par heure jusqu'à ce que la plus grosse pièce atteigne la limite. Changez la valeur de `wear`, l'usure en mm par heure, en gardant un nombre plus grand que 0, puis relancez.
 
 ```python run
 wear = 0.01        # usure, en mm par heure

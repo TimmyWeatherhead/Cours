@@ -9965,6 +9965,98 @@
         "findings": "Deux phrases qui présentent un programme corrigées (point décimal dans le texte). Rien d'autre n'a changé depuis la passe précédente.",
         "fingerprint": "8fc83e663d34",
         "invariants": "3c803fdbc98c"
+      },
+      {
+        "agent": "schemas",
+        "pass": 14,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Schéma du fil rouge relu : la loi normale porte maintenant la mention BUT, comme le cours vers lequel elle mène (BAC+1). Cinq dessins nouveaux déjà vérifiés, inchangés.",
+        "fingerprint": "6bc97073c588",
+        "invariants": "c2c262833f3d",
+        "drawings": "cf7c6f0419ea"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 21,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Calculs refaits en fractions exactes : moyennes, médianes, quartiles et étendues des 26 élèves, des 12 cycles, de l'exemple et des exercices 1 à 7. Tous égaux au texte.",
+        "fingerprint": "6bc97073c588",
+        "invariants": "c2c262833f3d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 22,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Démonstrations relues : somme des fréquences, équilibre de la moyenne, effectifs, médiane, rang des quartiles, exercices 5 et 7. Chaque étape est justifiée et chaque preuve de formule a sa source.",
+        "fingerprint": "6bc97073c588",
+        "invariants": "c2c262833f3d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 23,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Contre-calcul : quartiles retrouvés par comptage des parts (25 % et 75 %) et non par le rang ; somme des écarts nulle dans chaque série ; nuit de l'exercice 5 : 25,05 mm. Rien à corriger.",
+        "fingerprint": "6bc97073c588",
+        "invariants": "c2c262833f3d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Sept blocs passés dans tools/check_python.py : aucune erreur ni avertissement. Pas d'essai dans le navigateur.",
+        "fingerprint": "6bc97073c588",
+        "invariants": "c2c262833f3d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 22,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Sorties comparées au texte : 2,005 mm, 8,94 et 8,05 N·m, 24,99 et 25,01 mm, 60 %, 25,05 mm, écarts 0,02 et 0,08 mm, 5 h. Tout concorde.",
+        "fingerprint": "6bc97073c588",
+        "invariants": "c2c262833f3d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 23,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Code relu : boucles simples au niveau de la 3ème, lignes de moins de 80 caractères. La boucle de l'exercice 7 ne s'arrête que si l'usure est positive : à ne pas mettre à 0.",
+        "fingerprint": "6bc97073c588",
+        "invariants": "c2c262833f3d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 15,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Exercice 7 : la phrase avant le programme demande une usure plus grande que 0, sinon la boucle ne s'arrête pas. Rien d'autre n'a changé.",
+        "fingerprint": "2af0f6dfeff9",
+        "invariants": "d18b0566bbd0",
+        "drawings": "1e67c552e48a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 24,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Exercice 7 : la phrase avant le programme demande une usure plus grande que 0, sinon la boucle ne s'arrête pas. Rien d'autre n'a changé.",
+        "fingerprint": "2af0f6dfeff9",
+        "invariants": "d18b0566bbd0"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 24,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Exercice 7 : la phrase avant le programme demande une usure plus grande que 0, sinon la boucle ne s'arrête pas. Rien d'autre n'a changé.",
+        "fingerprint": "2af0f6dfeff9",
+        "invariants": "d18b0566bbd0"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
