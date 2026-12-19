@@ -10139,6 +10139,88 @@
         "findings": "Phrases placées avant les programmes relues : elles correspondent encore au code.",
         "fingerprint": "a31676c0f733",
         "invariants": "cc1c437ff72f"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-19",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exercice 3 : moyenne par la somme des produits d'abord, écarts à 25,00 en vérification ; note sur les démonstrations facultatives au début. La méthode attendue au collège vient en premier.",
+        "fingerprint": "4558c92dd9d8",
+        "invariants": "e53304bd0089"
+      },
+      {
+        "agent": "sources",
+        "pass": 7,
+        "date": "2026-12-19",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Statistiques du programme 2020 et attendus de 3e relus dans les PDF officiels : histogramme à classes de même amplitude absent du cours, signalé à Timmy.",
+        "fingerprint": "4558c92dd9d8",
+        "invariants": "e53304bd0089"
+      },
+      {
+        "agent": "schemas",
+        "pass": 17,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Exercice 3 : moyenne par la somme des produits d'abord, écarts à 25,00 en vérification ; note sur les démonstrations facultatives au début. Dessins inchangés.",
+        "fingerprint": "4558c92dd9d8",
+        "invariants": "e53304bd0089",
+        "drawings": "4ea78bd837ce"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 28,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Exercice 3 : moyenne par la somme des produits d'abord, écarts à 25,00 en vérification ; note sur les démonstrations facultatives au début. Produits recalculés en fractions exactes : total 500,00, moyenne 25,00.",
+        "fingerprint": "4558c92dd9d8",
+        "invariants": "e53304bd0089"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 29,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Démonstrations inchangées ; aucun exercice ne demande d'en avoir lu une pour répondre.",
+        "fingerprint": "4558c92dd9d8",
+        "invariants": "e53304bd0089"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 30,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contre-calcul de l'exercice 3 par les écarts : somme nulle, donc 25,00, comme par les produits.",
+        "fingerprint": "4558c92dd9d8",
+        "invariants": "e53304bd0089"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 28,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Programmes inchangés ; déjà passés dans tools/check_python.py sans erreur.",
+        "fingerprint": "4558c92dd9d8",
+        "invariants": "e53304bd0089"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 29,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Programme de l'exercice 3 : moyenne 25,00, identique à la nouvelle solution.",
+        "fingerprint": "4558c92dd9d8",
+        "invariants": "e53304bd0089"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 30,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Phrase avant le programme de l'exercice 3 relue : elle correspond au code.",
+        "fingerprint": "4558c92dd9d8",
+        "invariants": "e53304bd0089"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
