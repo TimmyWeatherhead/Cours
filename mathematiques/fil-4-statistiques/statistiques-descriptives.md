@@ -218,6 +218,8 @@ Les valeurs étant **rangées dans l'ordre croissant** :
 - le **premier quartile** $Q_1$ est la plus petite valeur de la série telle qu'au moins 25 % des valeurs lui soient inférieures ou égales ;
 - le **troisième quartile** $Q_3$ est la plus petite valeur de la série telle qu'au moins 75 % des valeurs lui soient inférieures ou égales.
 
+Le **deuxième quartile** existe aussi : c'est la médiane. Ensemble, les trois quartiles servent à partager la série rangée en quatre parts.
+
 L'**écart interquartile** $Q_3 - Q_1$ mesure l'étalement de la moitié centrale des valeurs. Pour trouver les rangs, on calcule le quart et les trois quarts de l'effectif total $n$, que l'on arrondit à l'entier supérieur s'ils ne sont pas entiers ; avec un tableau d'effectifs, on s'aide des **effectifs cumulés croissants**.
 
 **Ce que cela représente.**
@@ -234,6 +236,21 @@ L'**écart interquartile** $Q_3 - Q_1$ mesure l'étalement de la moitié central
 - **Interprétation.** La boîte à moustaches résume ces nombres (dessin). La boîte est étroite (4 s) : la moitié des cycles sont réguliers. La moustache de droite est longue : deux cycles lents, 49 et 52 s, sont à expliquer.
 
 ![Les 12 temps de cycle en points au-dessus d'une droite graduée de 40 à 54 s, et leur boîte à moustaches : minimum 41, Q1 = 42, médiane 44,5, Q3 = 46, maximum 52 ; écart interquartile 4 s et étendue 11 s](img/desc-boite.svg)
+
+**Avec un tableau d'effectifs.** On demande à 26 élèves combien ils ont de frères et sœurs :
+
+| Frères et sœurs | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Nombre d'élèves | 5 | 11 | 6 | 3 | 1 |
+| Effectif cumulé | 5 | 16 | 22 | 25 | 26 |
+
+- **Premier quartile.** Le quart de 26 est 6,5, arrondi à 7. Le 7e élève est dans la colonne 1, car les rangs 6 à 16 valent 1 : $Q_1 = 1$.
+- **Troisième quartile.** Les trois quarts de 26 font 19,5, arrondi à 20. Les rangs 17 à 22 valent 2 : $Q_3 = 2$.
+- **Vérification.** 5 élèves sur 26 ont 0 frère ou sœur, soit 19 % : ce n'est pas assez. 16 élèves sur 26 en ont 0 ou 1, soit 62 % : on dépasse 25 %, donc $Q_1 = 1$ convient.
+
+**Pourquoi un tableur donne parfois un autre résultat.** Pour les 12 temps de cycle, la fonction QUARTILE.INCLURE d'un tableur donne 42,75 s et 46,25 s, au lieu de 42 s et 46 s. Elle calcule une valeur intermédiaire entre deux mesures voisines.
+
+Ce n'est pas une erreur : c'est une autre convention. Dans ce cours, un quartile est toujours une valeur de la série.
 
 ::: demonstration Le rang des quartiles
 
