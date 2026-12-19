@@ -758,7 +758,7 @@ Un carter dans la zone d'incertitude est remesuré 4 fois, soit 24 min de plus. 
 
 ![Exercice 7 : les valeurs de coaxialité de la série suivent une cloche ; la limite 0,08 et l'incertitude U définissent une zone de doute de 0,077 à 0,083 mm avec le programme A, de 0,078 à 0,082 mm avec le programme B ; chaque carter qui tombe dans cette zone est remesuré 4 fois](img/cgm-serie.svg)
 
-**Rappel.** [La moyenne et l'écart type](../fil-4-statistiques/statistiques-descriptives.md) : $\bar{x}$ est la somme des valeurs divisée par leur nombre ; pour un échantillon, $s = \sqrt{\sum (x_i - \bar{x})^2 / (n - 1)}$.
+**Rappel.** [La moyenne et l'écart type](../fil-4-statistiques/ecart-type-dispersion.md) : $\bar{x}$ est la somme des valeurs divisée par leur nombre ; pour un échantillon, $s = \sqrt{\sum (x_i - \bar{x})^2 / (n - 1)}$.
 
 **Rappel.** [La loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) : si $X$ suit $\mathcal{N}(\mu, \sigma)$, alors $P(a < X \leq b) = \Phi\big((b - \mu)/\sigma\big) - \Phi\big((a - \mu)/\sigma\big)$, où $\Phi$ est la fonction de répartition de $\mathcal{N}(0, 1)$.
 

@@ -324,7 +324,7 @@ flowchart TB
     M --> Q["MSP,<br/>métrologie"]
 ```
 
-Les cours précédents du fil **résolvaient** : [remonter une formule](equations-calcul-litteral.md) exactement, [boucler](algorithmique-boucles.md) par essais, [couper en deux](dichotomie.md). Ici, la question change : il n'y a **pas** de solution exacte, il y a un compromis optimal. Les outils viennent d'ailleurs : la moyenne et la variance des [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md), et la parabole du [second degré](../fil-1-linearite/fonctions-reference-second-degre.md).
+Les cours précédents du fil **résolvaient** : [remonter une formule](equations-calcul-litteral.md) exactement, [boucler](algorithmique-boucles.md) par essais, [couper en deux](dichotomie.md). Ici, la question change : il n'y a **pas** de solution exacte, il y a un compromis optimal. Les outils viennent d'ailleurs : la moyenne et la variance du cours sur l'[écart type](../fil-4-statistiques/ecart-type-dispersion.md), et la parabole du [second degré](../fil-1-linearite/fonctions-reference-second-degre.md).
 
 Ce cours est le point d'arrivée du fil 5 et le pont vers le fil 4. Une pente obtenue par moindres carrés est une **estimation** : l'[estimation et les tests](../fil-4-statistiques/estimation-tests-hypothese.md) diront à quel point on peut lui faire confiance. Et la [MSP](../fil-4-statistiques/msp-capabilite.md) utilise des droites de tendance pour repérer la dérive d'une machine.
 

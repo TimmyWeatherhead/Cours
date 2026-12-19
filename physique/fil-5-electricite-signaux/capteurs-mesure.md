@@ -217,7 +217,7 @@ flowchart TB
     click MC href "../../mathematiques/fil-5-algorithmique/moindres-carres.md"
 ```
 
-En Seconde, la [loi d'Ohm](tension-courant-ohm.md) décrivait des tensions et des courants. Ici, la tension devient porteuse d'**information** : elle traduit une force ou une position. La moyenne et l'écart type viennent des [statistiques descriptives](../../mathematiques/fil-4-statistiques/statistiques-descriptives.md) ; au BUT, la droite d'étalonnage se calcule sur de nombreux points par la méthode des [moindres carrés](../../mathematiques/fil-5-algorithmique/moindres-carres.md).
+En Seconde, la [loi d'Ohm](tension-courant-ohm.md) décrivait des tensions et des courants. Ici, la tension devient porteuse d'**information** : elle traduit une force ou une position. La moyenne et l'écart type viennent du cours sur l'[écart type](../../mathematiques/fil-4-statistiques/ecart-type-dispersion.md) ; au BUT, la droite d'étalonnage se calcule sur de nombreux points par la méthode des [moindres carrés](../../mathematiques/fil-5-algorithmique/moindres-carres.md).
 
 En Terminale, les [signaux sinusoïdaux](signaux-sinusoidaux.md) décrivent des grandeurs qui varient périodiquement. Au BUT, la boucle d'[asservissement](asservissements.md) corrige une machine à partir de la mesure : sans capteur fiable, pas de correction juste.
 
@@ -738,7 +738,7 @@ for name, accuracy in SENSOR_ACCURACIES.items():
 
 ![Exercice 7 : bague de 12,00 ± 0,02 mm contrôlée par un comparateur numérique A (résolution 0,01 mm) et par un capteur inductif B (400 mV/mm, 0 mV à 12,000 mm)](img/cap-bague.svg)
 
-**Rappel.** [La moyenne et l'écart type](../../mathematiques/fil-4-statistiques/statistiques-descriptives.md) résument une série : l'écart type mesure la dispersion des valeurs autour de la moyenne.
+**Rappel.** [La moyenne et l'écart type](../../mathematiques/fil-4-statistiques/ecart-type-dispersion.md) résument une série : l'écart type mesure la dispersion des valeurs autour de la moyenne.
 
 **Rappel.** [Une fonction affine](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) $U = a \, (x - x_0)$ s'inverse en $x = x_0 + U / a$.
 

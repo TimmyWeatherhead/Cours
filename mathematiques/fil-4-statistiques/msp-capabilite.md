@@ -294,7 +294,7 @@ flowchart TB
 
 C'est **l'aboutissement du fil rouge 4**. Trois cours se combinent en un outil qui tourne tous les jours sur la ligne :
 
-- **Moyenne et écart type.** Ils viennent des [statistiques descriptives](statistiques-descriptives.md).
+- **Moyenne et écart type.** Ils viennent des cours sur les [statistiques descriptives](statistiques-descriptives.md) et sur l'[écart type](ecart-type-dispersion.md).
 - **Cloche et $\sigma/\sqrt{n}$.** Ils viennent de la [loi normale](loi-normale-echantillonnage.md).
 - **Test.** Il vient de l'[estimation](estimation-tests-hypothese.md) : chaque point de carte teste « le réglage n'a pas bougé » au seuil de ≈ 0,27 %.
 - **Suite.** La [fiabilité](fiabilite.md) applique la même démarche à la durée de vie plutôt qu'à la cote.

@@ -5406,6 +5406,88 @@
         "findings": "Seule la fin du cours change : aucun bloc de code modifié.",
         "fingerprint": "c8917f890606",
         "invariants": "417a3320464d"
+      },
+      {
+        "agent": "prof",
+        "pass": 21,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Liens sur l'écart type redirigés vers le cours de seconde, phrases relues : le reste du texte n'a pas changé.",
+        "fingerprint": "a4dccf7c71e4",
+        "invariants": "26e743dc2319"
+      },
+      {
+        "agent": "sources",
+        "pass": 8,
+        "date": "2026-12-19",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée : seuls des liens internes vers le cours d'écart type ont changé.",
+        "fingerprint": "a4dccf7c71e4",
+        "invariants": "26e743dc2319"
+      },
+      {
+        "agent": "schemas",
+        "pass": 12,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Aucun dessin ni renvoi à un dessin modifié, différence relue.",
+        "fingerprint": "a4dccf7c71e4",
+        "invariants": "26e743dc2319",
+        "drawings": "e143ae5e8057"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 22,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Aucun calcul ni démonstration modifié, différence relue : seuls des liens internes ont changé.",
+        "fingerprint": "a4dccf7c71e4",
+        "invariants": "26e743dc2319"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 25,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Aucun programme modifié, différence relue.",
+        "fingerprint": "a4dccf7c71e4",
+        "invariants": "26e743dc2319"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 23,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Démonstrations inchangées, différence relue ligne à ligne.",
+        "fingerprint": "a4dccf7c71e4",
+        "invariants": "26e743dc2319"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 24,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Aucune formule ni valeur dans les lignes modifiées qui change de sens : le cours d'écart type définit bien la notion citée.",
+        "fingerprint": "a4dccf7c71e4",
+        "invariants": "26e743dc2319"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 26,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Programmes du cours relancés deux fois, avertissements comptés comme erreurs : aucune erreur, sorties identiques.",
+        "fingerprint": "a4dccf7c71e4",
+        "invariants": "26e743dc2319"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 27,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Code inchangé, rien à corriger.",
+        "fingerprint": "a4dccf7c71e4",
+        "invariants": "26e743dc2319"
       }
     ],
     "mathematiques/fil-4-statistiques/estimation-tests-hypothese.md": [
@@ -7497,6 +7579,88 @@
         "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
         "fingerprint": "d9e75b9f8bc9",
         "invariants": "da1ebf470e5c"
+      },
+      {
+        "agent": "prof",
+        "pass": 17,
+        "date": "2026-12-19",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Liens sur l'écart type redirigés vers le cours de seconde, phrases relues : le reste du texte n'a pas changé.",
+        "fingerprint": "f6796d7d3b8f",
+        "invariants": "27abeac1d057"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-19",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée : seuls des liens internes vers le cours d'écart type ont changé.",
+        "fingerprint": "f6796d7d3b8f",
+        "invariants": "27abeac1d057"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Aucun dessin ni renvoi à un dessin modifié, différence relue.",
+        "fingerprint": "f6796d7d3b8f",
+        "invariants": "27abeac1d057",
+        "drawings": "ac0612e76e1d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Aucun calcul ni démonstration modifié, différence relue : seuls des liens internes ont changé.",
+        "fingerprint": "f6796d7d3b8f",
+        "invariants": "27abeac1d057"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Aucun programme modifié, différence relue.",
+        "fingerprint": "f6796d7d3b8f",
+        "invariants": "27abeac1d057"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 19,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Démonstrations inchangées, différence relue ligne à ligne.",
+        "fingerprint": "f6796d7d3b8f",
+        "invariants": "27abeac1d057"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 20,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Aucune formule ni valeur dans les lignes modifiées qui change de sens : le cours d'écart type définit bien la notion citée.",
+        "fingerprint": "f6796d7d3b8f",
+        "invariants": "27abeac1d057"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 22,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Programmes du cours relancés deux fois, avertissements comptés comme erreurs : aucune erreur, sorties identiques.",
+        "fingerprint": "f6796d7d3b8f",
+        "invariants": "27abeac1d057"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 23,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Code inchangé, rien à corriger.",
+        "fingerprint": "f6796d7d3b8f",
+        "invariants": "27abeac1d057"
       }
     ],
     "mathematiques/fil-4-statistiques/msp-capabilite.md": [
@@ -8304,6 +8468,88 @@
         "findings": "Reprise du texte seulement : aucun bloc de code modifié, tous les blocs exécutés sans erreur.",
         "fingerprint": "bdac3e68aabf",
         "invariants": "30384a9076f8"
+      },
+      {
+        "agent": "prof",
+        "pass": 26,
+        "date": "2026-12-19",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Liens sur l'écart type redirigés vers le cours de seconde, phrases relues : le reste du texte n'a pas changé.",
+        "fingerprint": "e935a67554f1",
+        "invariants": "87c983fbb83d"
+      },
+      {
+        "agent": "sources",
+        "pass": 9,
+        "date": "2026-12-19",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée : seuls des liens internes vers le cours d'écart type ont changé.",
+        "fingerprint": "e935a67554f1",
+        "invariants": "87c983fbb83d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 11,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Aucun dessin ni renvoi à un dessin modifié, différence relue.",
+        "fingerprint": "e935a67554f1",
+        "invariants": "87c983fbb83d",
+        "drawings": "4ec9c47614ad"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Aucun calcul ni démonstration modifié, différence relue : seuls des liens internes ont changé.",
+        "fingerprint": "e935a67554f1",
+        "invariants": "87c983fbb83d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Aucun programme modifié, différence relue.",
+        "fingerprint": "e935a67554f1",
+        "invariants": "87c983fbb83d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 19,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Démonstrations inchangées, différence relue ligne à ligne.",
+        "fingerprint": "e935a67554f1",
+        "invariants": "87c983fbb83d"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 20,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Aucune formule ni valeur dans les lignes modifiées qui change de sens : le cours d'écart type définit bien la notion citée.",
+        "fingerprint": "e935a67554f1",
+        "invariants": "87c983fbb83d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 22,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Programmes du cours relancés deux fois, avertissements comptés comme erreurs : aucune erreur, sorties identiques.",
+        "fingerprint": "e935a67554f1",
+        "invariants": "87c983fbb83d"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 23,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Code inchangé, rien à corriger.",
+        "fingerprint": "e935a67554f1",
+        "invariants": "87c983fbb83d"
       }
     ],
     "mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md": [
@@ -30421,6 +30667,88 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "5cc13307fe36",
         "invariants": "7e11354c9d1f"
+      },
+      {
+        "agent": "prof",
+        "pass": 15,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Liens sur l'écart type redirigés vers le cours de seconde, phrases relues : le reste du texte n'a pas changé.",
+        "fingerprint": "8e1271189219",
+        "invariants": "393d21e27fd3"
+      },
+      {
+        "agent": "sources",
+        "pass": 7,
+        "date": "2026-12-19",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée : seuls des liens internes vers le cours d'écart type ont changé.",
+        "fingerprint": "8e1271189219",
+        "invariants": "393d21e27fd3"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Aucun dessin ni renvoi à un dessin modifié, différence relue.",
+        "fingerprint": "8e1271189219",
+        "invariants": "393d21e27fd3",
+        "drawings": "c10cb640b850"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Aucun calcul ni démonstration modifié, différence relue : seuls des liens internes ont changé.",
+        "fingerprint": "8e1271189219",
+        "invariants": "393d21e27fd3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Aucun programme modifié, différence relue.",
+        "fingerprint": "8e1271189219",
+        "invariants": "393d21e27fd3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Démonstrations inchangées, différence relue ligne à ligne.",
+        "fingerprint": "8e1271189219",
+        "invariants": "393d21e27fd3"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 19,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Aucune formule ni valeur dans les lignes modifiées qui change de sens : le cours d'écart type définit bien la notion citée.",
+        "fingerprint": "8e1271189219",
+        "invariants": "393d21e27fd3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Programmes du cours relancés deux fois, avertissements comptés comme erreurs : aucune erreur, sorties identiques.",
+        "fingerprint": "8e1271189219",
+        "invariants": "393d21e27fd3"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Code inchangé, rien à corriger.",
+        "fingerprint": "8e1271189219",
+        "invariants": "393d21e27fd3"
       }
     ],
     "mathematiques/fil-7-dimensionnel/decision-conformite-capabilite-mesure.md": [
@@ -32046,6 +32374,88 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "ca31ae9a1bd1",
         "invariants": "b7aec8e09f7b"
+      },
+      {
+        "agent": "prof",
+        "pass": 18,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Liens sur l'écart type redirigés vers le cours de seconde, phrases relues : le reste du texte n'a pas changé.",
+        "fingerprint": "3e3d8a5da6fa",
+        "invariants": "af016931b179"
+      },
+      {
+        "agent": "sources",
+        "pass": 9,
+        "date": "2026-12-19",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée : seuls des liens internes vers le cours d'écart type ont changé.",
+        "fingerprint": "3e3d8a5da6fa",
+        "invariants": "af016931b179"
+      },
+      {
+        "agent": "schemas",
+        "pass": 10,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Aucun dessin ni renvoi à un dessin modifié, différence relue.",
+        "fingerprint": "3e3d8a5da6fa",
+        "invariants": "af016931b179",
+        "drawings": "b37876fd1e55"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 20,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Aucun calcul ni démonstration modifié, différence relue : seuls des liens internes ont changé.",
+        "fingerprint": "3e3d8a5da6fa",
+        "invariants": "af016931b179"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Aucun programme modifié, différence relue.",
+        "fingerprint": "3e3d8a5da6fa",
+        "invariants": "af016931b179"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 21,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Démonstrations inchangées, différence relue ligne à ligne.",
+        "fingerprint": "3e3d8a5da6fa",
+        "invariants": "af016931b179"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 22,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Aucune formule ni valeur dans les lignes modifiées qui change de sens : le cours d'écart type définit bien la notion citée.",
+        "fingerprint": "3e3d8a5da6fa",
+        "invariants": "af016931b179"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Programmes du cours relancés deux fois, avertissements comptés comme erreurs : aucune erreur, sorties identiques.",
+        "fingerprint": "3e3d8a5da6fa",
+        "invariants": "af016931b179"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 22,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Code inchangé, rien à corriger.",
+        "fingerprint": "3e3d8a5da6fa",
+        "invariants": "af016931b179"
       }
     ],
     "mathematiques/fil-7-dimensionnel/incertitude-gum-budget.md": [
@@ -32677,6 +33087,88 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "5147bb43f6de",
         "invariants": "0ef9d57c96af"
+      },
+      {
+        "agent": "prof",
+        "pass": 17,
+        "date": "2026-12-19",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Liens sur l'écart type redirigés vers le cours de seconde, phrases relues : le reste du texte n'a pas changé.",
+        "fingerprint": "27e822ed35cd",
+        "invariants": "ca80818104fe"
+      },
+      {
+        "agent": "sources",
+        "pass": 8,
+        "date": "2026-12-19",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée : seuls des liens internes vers le cours d'écart type ont changé.",
+        "fingerprint": "27e822ed35cd",
+        "invariants": "ca80818104fe"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Aucun dessin ni renvoi à un dessin modifié, différence relue.",
+        "fingerprint": "27e822ed35cd",
+        "invariants": "ca80818104fe",
+        "drawings": "5c8a5a388622"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Aucun calcul ni démonstration modifié, différence relue : seuls des liens internes ont changé.",
+        "fingerprint": "27e822ed35cd",
+        "invariants": "ca80818104fe"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Aucun programme modifié, différence relue.",
+        "fingerprint": "27e822ed35cd",
+        "invariants": "ca80818104fe"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Démonstrations inchangées, différence relue ligne à ligne.",
+        "fingerprint": "27e822ed35cd",
+        "invariants": "ca80818104fe"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Aucune formule ni valeur dans les lignes modifiées qui change de sens : le cours d'écart type définit bien la notion citée.",
+        "fingerprint": "27e822ed35cd",
+        "invariants": "ca80818104fe"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Programmes du cours relancés deux fois, avertissements comptés comme erreurs : aucune erreur, sorties identiques.",
+        "fingerprint": "27e822ed35cd",
+        "invariants": "ca80818104fe"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 19,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Code inchangé, rien à corriger.",
+        "fingerprint": "27e822ed35cd",
+        "invariants": "ca80818104fe"
       }
     ],
     "mathematiques/fil-7-dimensionnel/mmt-incertitude-mesure.md": [
@@ -33435,6 +33927,88 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "fde83d67d13c",
         "invariants": "45a6c7419d9d"
+      },
+      {
+        "agent": "prof",
+        "pass": 20,
+        "date": "2026-12-19",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Liens sur l'écart type redirigés vers le cours de seconde, phrases relues : le reste du texte n'a pas changé.",
+        "fingerprint": "ed0d62c7f8d7",
+        "invariants": "bf04b9bb0462"
+      },
+      {
+        "agent": "sources",
+        "pass": 9,
+        "date": "2026-12-19",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée : seuls des liens internes vers le cours d'écart type ont changé.",
+        "fingerprint": "ed0d62c7f8d7",
+        "invariants": "bf04b9bb0462"
+      },
+      {
+        "agent": "schemas",
+        "pass": 10,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Aucun dessin ni renvoi à un dessin modifié, différence relue.",
+        "fingerprint": "ed0d62c7f8d7",
+        "invariants": "bf04b9bb0462",
+        "drawings": "b95b11faf628"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Aucun calcul ni démonstration modifié, différence relue : seuls des liens internes ont changé.",
+        "fingerprint": "ed0d62c7f8d7",
+        "invariants": "bf04b9bb0462"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Aucun programme modifié, différence relue.",
+        "fingerprint": "ed0d62c7f8d7",
+        "invariants": "bf04b9bb0462"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Démonstrations inchangées, différence relue ligne à ligne.",
+        "fingerprint": "ed0d62c7f8d7",
+        "invariants": "bf04b9bb0462"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 19,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Aucune formule ni valeur dans les lignes modifiées qui change de sens : le cours d'écart type définit bien la notion citée.",
+        "fingerprint": "ed0d62c7f8d7",
+        "invariants": "bf04b9bb0462"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Programmes du cours relancés deux fois, avertissements comptés comme erreurs : aucune erreur, sorties identiques.",
+        "fingerprint": "ed0d62c7f8d7",
+        "invariants": "bf04b9bb0462"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 22,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Code inchangé, rien à corriger.",
+        "fingerprint": "ed0d62c7f8d7",
+        "invariants": "bf04b9bb0462"
       }
     ],
     "mathematiques/fil-7-dimensionnel/tolerancement-geometrique-iso-1101.md": [
@@ -69603,6 +70177,88 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "c8d8519857f4",
         "invariants": "ce50f121a4f6"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-19",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Liens sur l'écart type redirigés vers le cours de seconde, phrases relues : le reste du texte n'a pas changé.",
+        "fingerprint": "a0d2ab6544e1",
+        "invariants": "55ff0dcdfad8"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-19",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Aucune source modifiée : seuls des liens internes vers le cours d'écart type ont changé.",
+        "fingerprint": "a0d2ab6544e1",
+        "invariants": "55ff0dcdfad8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Aucun dessin ni renvoi à un dessin modifié, différence relue.",
+        "fingerprint": "a0d2ab6544e1",
+        "invariants": "55ff0dcdfad8",
+        "drawings": "84986b51ad7b"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Aucun calcul ni démonstration modifié, différence relue : seuls des liens internes ont changé.",
+        "fingerprint": "a0d2ab6544e1",
+        "invariants": "55ff0dcdfad8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 11,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Aucun programme modifié, différence relue.",
+        "fingerprint": "a0d2ab6544e1",
+        "invariants": "55ff0dcdfad8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Démonstrations inchangées, différence relue ligne à ligne.",
+        "fingerprint": "a0d2ab6544e1",
+        "invariants": "55ff0dcdfad8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 10,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Aucune formule ni valeur dans les lignes modifiées qui change de sens : le cours d'écart type définit bien la notion citée.",
+        "fingerprint": "a0d2ab6544e1",
+        "invariants": "55ff0dcdfad8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 12,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Programmes du cours relancés deux fois, avertissements comptés comme erreurs : aucune erreur, sorties identiques.",
+        "fingerprint": "a0d2ab6544e1",
+        "invariants": "55ff0dcdfad8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Code inchangé, rien à corriger.",
+        "fingerprint": "a0d2ab6544e1",
+        "invariants": "55ff0dcdfad8"
       }
     ],
     "physique/fil-5-electricite-signaux/signaux-sinusoidaux.md": [

@@ -9,7 +9,7 @@ ordre: 3
 resume: Aucune mesure n'est exacte. Le GUM transforme chaque source d'erreur en une incertitude-type, les combine par la racine de la somme des carrés, puis élargit le résultat pour couvrir environ 95 % : on énonce une valeur avec son incertitude, et le budget montre où progresser.
 ---
 
-> **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [chaînes de cotes, méthode RSS](chaine-de-cotes-extremes-rss.md) (Tle) · [écart type](../fil-4-statistiques/statistiques-descriptives.md) et [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) (fil 4) · [fonctions de plusieurs variables](../fil-1-linearite/fonctions-plusieurs-variables.md) (fil 1) · **Sert à** : [incertitude sur MMT](mmt-incertitude-mesure.md), [décision de conformité](decision-conformite-capabilite-mesure.md) (BUT)
+> **Fil rouge 7 (du plan à la pièce)** · **Vient de** : [chaînes de cotes, méthode RSS](chaine-de-cotes-extremes-rss.md) (Tle) · [écart type](../fil-4-statistiques/ecart-type-dispersion.md) et [loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) (fil 4) · [fonctions de plusieurs variables](../fil-1-linearite/fonctions-plusieurs-variables.md) (fil 1) · **Sert à** : [incertitude sur MMT](mmt-incertitude-mesure.md), [décision de conformité](decision-conformite-capabilite-mesure.md) (BUT)
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R1.07 et R2.08 « Métrologie » et R1.03 « Mathématiques appliquées et outils scientifiques » (codes et intitulés relus dans la table des matières de l'annexe 10 ; le contenu des fiches, dont la place de l'incertitude de mesure, du budget d'incertitude et de la loi normale, n'a pas pu être relu)
 
@@ -215,7 +215,7 @@ $$u = \sqrt{\frac{a^2}{3}} = \frac{a}{\sqrt{3}}$$
 
 ## Type A : des mesures répétées
 
-Quand on répète la mesure $n$ fois, on calcule l'[écart type](../fil-4-statistiques/statistiques-descriptives.md) $s$ de la série. On retient la **moyenne** des mesures, et l'incertitude de cette moyenne est plus petite que $s$ :
+Quand on répète la mesure $n$ fois, on calcule l'[écart type](../fil-4-statistiques/ecart-type-dispersion.md) $s$ de la série. On retient la **moyenne** des mesures, et l'incertitude de cette moyenne est plus petite que $s$ :
 
 $$s = \sqrt{\frac{1}{n - 1} \sum_{i=1}^{n} (x_i - \bar{x})^2}$$
 
