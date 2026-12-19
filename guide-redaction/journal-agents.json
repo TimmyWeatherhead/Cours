@@ -10057,6 +10057,88 @@
         "findings": "Exercice 7 : la phrase avant le programme demande une usure plus grande que 0, sinon la boucle ne s'arrête pas. Rien d'autre n'a changé.",
         "fingerprint": "2af0f6dfeff9",
         "invariants": "d18b0566bbd0"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-19",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Questions à plusieurs demandes séparées dans les exercices 1 à 7, solutions renumérotées ; fractions de la médiane sur leur propre ligne. Chaque question a sa réponse, dans le même ordre.",
+        "fingerprint": "a31676c0f733",
+        "invariants": "cc1c437ff72f"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-19",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Questions à plusieurs demandes séparées dans les exercices 1 à 7, solutions renumérotées ; fractions de la médiane sur leur propre ligne. Aucune source ni citation du programme modifiée.",
+        "fingerprint": "a31676c0f733",
+        "invariants": "cc1c437ff72f"
+      },
+      {
+        "agent": "schemas",
+        "pass": 16,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Questions à plusieurs demandes séparées dans les exercices 1 à 7, solutions renumérotées ; fractions de la médiane sur leur propre ligne. Dessins inchangés ; leurs légendes restent d'accord avec les réponses.",
+        "fingerprint": "a31676c0f733",
+        "invariants": "cc1c437ff72f",
+        "drawings": "51f120ad010a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 25,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Questions à plusieurs demandes séparées dans les exercices 1 à 7, solutions renumérotées ; fractions de la médiane sur leur propre ligne. Les valeurs n'ont pas changé ; sommes de l'exercice 6 recalculées : 200,00 et 200,10.",
+        "fingerprint": "a31676c0f733",
+        "invariants": "cc1c437ff72f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 26,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Démonstrations inchangées depuis leur dernière relecture ; celles des exercices 5 et 7 répondent encore aux nouvelles questions.",
+        "fingerprint": "a31676c0f733",
+        "invariants": "cc1c437ff72f"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 27,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contre-calcul de ce matin en fractions exactes comparé aux solutions déplacées : 8,05, 25,00, 60 %, 25,05, 0,17 et 5 h. Rien à corriger.",
+        "fingerprint": "a31676c0f733",
+        "invariants": "cc1c437ff72f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 25,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Programmes inchangés ; déjà passés dans tools/check_python.py sans erreur.",
+        "fingerprint": "a31676c0f733",
+        "invariants": "cc1c437ff72f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 26,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Sorties comparées aux solutions réécrites des exercices 2, 3, 4, 6 et 7 : valeurs identiques.",
+        "fingerprint": "a31676c0f733",
+        "invariants": "cc1c437ff72f"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 27,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Phrases placées avant les programmes relues : elles correspondent encore au code.",
+        "fingerprint": "a31676c0f733",
+        "invariants": "cc1c437ff72f"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
