@@ -7,7 +7,7 @@ Usage:
 Reads the courses as if they were enrolled in every section of
 tools/format-rules.json: the rules of the rework (tools/course_revision/) and
 the older ones that are enrolled thread by thread (traps, exercises, size,
-proofs, programme, steps). It changes nothing and no workflow runs it: a
+welcome, proofs, programme, steps). It changes nothing and no workflow runs it: a
 thread that passes is then enrolled, and check_format.py keeps it so.
 --summary counts the findings per code instead of listing them.
 
@@ -25,6 +25,7 @@ from pathlib import Path
 import check_format as cf
 import course_size
 import course_traps
+import course_welcome
 import exercise_levels
 
 
@@ -33,12 +34,14 @@ def review_older_rules(course: cf.Course, root: Path, report: cf.Report) -> None
     name = Path(course.name).as_posix()
     section = course_traps.traps_section(course.text, cf.SECTION['traps'])
     line = section[0][0] if section else 1
-    for finding in course_traps.review(name, cf.trap_names(section), replace(cf.COURSE_TRAPS, folders=(name,))):
+    for finding in course_traps.review(cf.trap_names(section), cf.COURSE_TRAPS):
         report.error(finding.code, course.name, line, finding.message)
     for finding in exercise_levels.review(course.text, cf.EXERCISE_LEVELS):
         report.error(finding.code, course.name, finding.line, finding.message)
     for finding in course_size.review(name, course.path.stat().st_size, replace(cf.COURSE_SIZE, folders=(name,))):
         report.error(finding.code, course.name, 1, finding.message)
+    for finding in course_welcome.review(course.text, cf.COURSE_WELCOME):
+        report.error(finding.code, course.name, finding.line, finding.message)
     cf.check_writing(course, report, formulas=not cf.is_maths_chapter(course.path, root))
     cf.check_demonstration_reasoning(course, report)
     cf.check_function_demonstrations(course, report)

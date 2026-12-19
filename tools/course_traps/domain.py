@@ -1,10 +1,10 @@
-"""Domain of the traps of a course (asked by Timmy, 2026-12-18).
+"""Domain of the traps of a course (asked by Timmy, 2026-12-18, changed on 2026-12-19).
 
-The section « Pièges classiques » names its traps in an imposed order. A
-course already reworked has five of them; the other courses of the model
-(maths, physics, strength of materials) keep the three of the first model,
-so that the existing courses can be reworked thread by thread. The courses
-of the other subjects are only reviewed once reworked. This module only
+The section « Pièges classiques » names its traps in an imposed order: the
+required ones first, then as many numbered ones as the course really needs.
+Five are aimed at, but a course with three good traps is complete, and a
+subject may need more than five. The courses of the maths model are all
+reviewed; those of the other subjects only once reworked. This module only
 reads the lines and the names it is given.
 """
 
@@ -20,10 +20,10 @@ Lines = list[tuple[int, str]]
 
 @dataclass(frozen=True)
 class TrapRules:
-    """Titles of the first model (« maths.trap_titles ») and section « course_traps » of format-rules.json."""
+    """Section « course_traps » of format-rules.json."""
 
-    first_titles: tuple[str, ...]
-    reworked_titles: tuple[str, ...]
+    required_titles: tuple[str, ...]
+    next_title: str  # with « {number} »
     folders: tuple[str, ...]
 
 
@@ -47,14 +47,16 @@ def traps_section(lines: Lines, title: str) -> Lines:
     return lines[start + 1:end]
 
 
-def expected_titles(name: str, rules: TrapRules) -> tuple[str, ...]:
-    return rules.reworked_titles if is_enrolled(name, rules) else rules.first_titles
+def expected_titles(count: int, rules: TrapRules) -> tuple[str, ...]:
+    """The names of that many traps: never fewer than the required ones."""
+    required = rules.required_titles
+    return required + tuple(rules.next_title.format(number=n) for n in range(len(required) + 1, count + 1))
 
 
-def review(name: str, found: list[str], rules: TrapRules) -> list[Finding]:
-    """The finding of one course, if its traps are not the expected ones, in their order."""
-    expected = expected_titles(name, rules)
+def review(found: list[str], rules: TrapRules) -> list[Finding]:
+    """The finding of one course, if it lacks a required trap or numbers them badly."""
+    expected = expected_titles(len(found), rules)
     if tuple(found) == expected:
         return []
     titles = ' », « '.join(expected)
-    return [Finding(WRONG_TRAPS, f'il faut {len(expected)} pièges « {titles} », trouvé : {found}')]
+    return [Finding(WRONG_TRAPS, f'il faut au moins {len(rules.required_titles)} pièges, nommés dans l\'ordre « {titles} », trouvé : {found}')]

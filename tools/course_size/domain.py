@@ -1,17 +1,16 @@
 """Domain of the size of a course file (asked by Timmy, 2026-12-17).
 
-A course weighs between a lower and an upper bound, in kilobytes (« Ko »),
-measured on its Markdown file. A course outside the bounds is reported:
-as an error in the enrolled folders, as a warning elsewhere, so that the
-existing courses can be brought into the bounds folder by folder. This
-module only reads the numbers it is given.
+A course weighs an upper bound at most, in kilobytes (« Ko »), measured on
+its Markdown file. There is no lower bound any more (2026-12-19): it pushed
+to pad the courses. A course that is too long is reported as an error in the
+enrolled folders, as a warning elsewhere. This module only reads the numbers
+it is given.
 """
 
 from __future__ import annotations
 
 from dataclasses import dataclass
 
-TOO_SMALL = 'taille-petite'
 TOO_LARGE = 'taille-grande'
 
 
@@ -19,7 +18,6 @@ TOO_LARGE = 'taille-grande'
 class SizeRules:
     """Section « course_size » of format-rules.json."""
 
-    lowest_kb: float
     highest_kb: float
     bytes_per_kb: int
     folders: tuple[str, ...]
@@ -42,15 +40,12 @@ def is_enrolled(name: str, rules: SizeRules) -> bool:
 
 
 def review(name: str, size_bytes: int, rules: SizeRules) -> list[Finding]:
-    """The size finding of one course, if it is outside the bounds."""
+    """The size finding of one course, if it is too long."""
     size = kilobytes(size_bytes, rules)
-    bounds = f'{fmt(rules.lowest_kb)} à {fmt(rules.highest_kb)} Ko attendus'
-    blocking = is_enrolled(name, rules)
-    if size < rules.lowest_kb:
-        return [Finding(TOO_SMALL, f'cours de {fmt(size)} Ko, trop court ({bounds})', blocking)]
-    if size > rules.highest_kb:
-        return [Finding(TOO_LARGE, f'cours de {fmt(size)} Ko, trop long ({bounds}) : le découper ou l\'alléger', blocking)]
-    return []
+    if size <= rules.highest_kb:
+        return []
+    message = f'cours de {fmt(size)} Ko, trop long ({fmt(rules.highest_kb)} Ko au plus) : le découper ou l\'alléger'
+    return [Finding(TOO_LARGE, message, is_enrolled(name, rules))]
 
 
 def fmt(value: float) -> str:

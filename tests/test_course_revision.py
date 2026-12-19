@@ -297,7 +297,7 @@ class TestEnrolment(fake.BaseTest):
         self.assertReports(self.check(it=self.WRONG), 'reprise-etiquette')
 
     def test_local_report_reads_every_rule(self):
-        """Reprise, rapport : review_courses.py montre les nouvelles règles et les anciennes (pièges, exercices, taille) sur un cours non inscrit, et sort en échec ; un dossier sans cours est refusé."""
+        """Reprise, rapport : review_courses.py montre les nouvelles règles et les anciennes (pièges, exercices, accueil du lecteur) sur un cours non inscrit, et sort en échec ; un dossier sans cours est refusé."""
         self.enrol()
         repo = fake.FakeRepo(fake.MODEL_CHAPTER, fake.MODEL_SVG, self.WRONG, fake.GLOSSARY, fake.CAREERS)
         self.addCleanup(repo.close)
@@ -305,7 +305,7 @@ class TestEnrolment(fake.BaseTest):
         with contextlib.redirect_stdout(output):
             status = review_courses.main(['--root', str(repo.root), 'informatique'])
         self.assertEqual(status, 1)
-        for code in ('reprise-etiquette', 'reprise-sections', 'maths-pieges', 'taille-petite'):
+        for code in ('reprise-etiquette', 'reprise-sections', 'maths-pieges', 'reprise-objectifs'):
             self.assertIn(f'[{code}]', output.getvalue())
         self.assertNotIn('mathematiques', output.getvalue())
         with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):

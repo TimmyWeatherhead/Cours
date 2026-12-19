@@ -5,9 +5,9 @@ from __future__ import annotations
 from .domain import TrapRules
 
 
-def load_rules(first_titles: list[str], section: dict) -> TrapRules:
+def load_rules(section: dict) -> TrapRules:
     return TrapRules(
-        first_titles=tuple(first_titles),
-        reworked_titles=tuple(section['titles']),
+        required_titles=tuple(section['required_titles']),
+        next_title=section['next_title'],
         folders=tuple(section['folders']),
     )

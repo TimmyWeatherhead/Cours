@@ -29,6 +29,7 @@ Un cours se lit de haut en bas dans cet ordre. Les parties 0 à 2 sont avant le 
 | 0 | En-tête `--- … ---` (§ 3) | oui | titre `h1`, résumé, niveau, classe, étiquettes, temps de lecture, date de mise à jour |
 | 1 | Ligne du fil rouge `> **Fil rouge …**` (§ 4.1) | oui (matières à fils) | encadré en tête de page, liens « Vient de » et « Sert à » cliquables |
 | 2 | Ligne du programme `> **Programme officiel** · …` (§ 4.2) | oui (cours réécrits) | même encadré, icône-lien vers chaque texte officiel |
+| 2 bis | Accueil du lecteur : objectifs, puis « Par où passer » (§ 4.3) | oui (cours repris) | deux listes avant la section 1 |
 | 3 | Ce que la notion représente (§ 5.1) | oui | section 1 du sommaire |
 | 4 | Les formules (§ 5.2) | oui | section 2 |
 | 5 | Le lien dans le fil rouge (§ 5.3) | oui | section 3, schéma Mermaid |
@@ -36,7 +37,7 @@ Un cours se lit de haut en bas dans cet ordre. Les parties 0 à 2 sont avant le 
 | 6 | Exemple travaillé (§ 5.4) | oui | section 4 |
 | 7 | Pièges classiques (§ 5.5) | oui | section 5 |
 | 8 | Exercices corrigés (§ 5.6) | oui | section 6, 7 exercices de difficulté 1 à 5, solutions repliées |
-| 9 | Ce qu'il faut retenir (§ 5.7) | oui | section 7 |
+| 9 | Ce qu'il faut retenir (§ 5.7) | oui | section 7 : cinq questions, réponses repliées, puis l'essentiel |
 | 10 | Récapitulatif / antisèche (§ 5.8) | oui | section 8, tableau |
 | 10 bis | Questions fréquentes (FAQ) (§ 5.10) | **facultatif** | questions en gras, réponses dessous |
 | 10 ter | Glossaire (§ 5.10) | **facultatif** | tableau des mots du cours |
@@ -65,6 +66,18 @@ resume: L'intégrale additionne une grandeur qui varie : c'est l'aire sous la co
 > **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [dérivation](derivation-vitesse.md) · **Sert à** : [calcul intégral (F211)](calcul-integral.md)
 
 > **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · calcul intégral
+
+**À la fin de ce cours, vous saurez :**
+
+- calculer une intégrale avec une primitive (exercices 1 et 2) ;
+- choisir une unité d'aire (exercice 3) ;
+- calculer l'énergie d'un cycle (exercices 4 à 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez « Ce que la notion représente » et les blocs faciles.
+- **Vous apprenez.** Continuez avec les formules, l'exemple travaillé, puis les exercices.
+- **Vous révisez.** Répondez d'abord aux cinq questions, puis relisez les parties citées.
 
 # Ce que la notion représente
 
@@ -204,6 +217,18 @@ print(…)
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+1. Une question qui se répond par un nombre, un mot ou une phrase.
+2. …
+
+**Solution**
+
+1. **La réponse.** Une phrase qui explique. À revoir : la partie du cours.
+2. …
+
+## L'essentiel
+
 - L'intégrale se calcule avec une primitive :
   - $\boldsymbol{\int_a^b f = F(b) - F(a)}$
 
@@ -272,7 +297,7 @@ Entre deux lignes `---`, en tête du fichier (code `en-tete-absent` s'il manque)
 
 Le texte ne recommence pas par `# Titre` : le site affiche déjà le titre (code `titre-repete`). Un champ obligatoire absent ou vide donne `en-tete-champ`.
 
-**Taille d'un cours.** Le fichier `.md` d'un cours pèse de **45 à 100 Ko** (1 Ko = 1 024 octets, comme l'Explorateur de Windows ; demande de Timmy, 2026-12-17, borne haute relevée de 70 à 100 Ko le même jour). Trop court : code `taille-petite` ; trop long : code `taille-grande`, à découper en deux cours ou à alléger. C'est une erreur dans les dossiers de `course_size.folders`, un avertissement ailleurs, le temps de remettre les cours existants dans les bornes.
+**Taille d'un cours.** Le fichier `.md` d'un cours pèse **100 Ko au plus** (1 Ko = 1 024 octets, comme l'Explorateur de Windows ; demande de Timmy, 2026-12-17). Plus long : code `taille-grande`, à découper en deux cours ou à alléger. C'est une erreur dans les dossiers de `course_size.folders`, un avertissement ailleurs. Il n'y a plus de minimum depuis le 19 décembre 2026 : un cours s'arrête quand la notion est expliquée, sans remplissage.
 
 ## 4. Le chapeau : les lignes avant le premier titre
 
@@ -289,6 +314,15 @@ Sur le site : un encadré en tête de page ; « Vient de » donne aussi au nivea
 `> **Programme officiel** · <programme> · <partie du programme>`, juste sous la ligne du fil rouge (dans la même citation ou dans une citation suivante). Le programme est cité **exactement** comme dans le registre `tools/official-sources.json` et doit s'appliquer aujourd'hui (codes `programme`, `source-officielle`).
 
 Sur le site : chaque texte reconnu dans le registre reçoit une **icône-lien** (maillon violet) qui ouvre le texte officiel dans un nouvel onglet, écrite au build.
+
+### 4.3 L'accueil du lecteur
+
+Demande de Timmy, 19 décembre 2026. Entre les lignes du haut et le premier titre `#` :
+
+- **`**À la fin de ce cours, vous saurez :**`**, puis 3 à 5 objectifs. Chacun commence par un verbe qui se vérifie (calculer, comparer, repérer) et cite les exercices qui l'entraînent (code `reprise-objectifs`).
+- **`**Par où passer :**`**, puis trois puces, dans cet ordre : `**Vous découvrez.**`, `**Vous apprenez.**`, `**Vous révisez.**`, avec des liens vers les parties du cours (code `reprise-parcours`).
+
+Ce contrôle et celui des cinq questions (§ 5.7) s'appliquent aux cours de `course_welcome.folders` de `tools/format-rules.json` : un cours y entre quand il est repris.
 
 ## 5. Les sections, dans l'ordre
 
@@ -318,9 +352,9 @@ Une situation d'atelier résolue **par étapes nommées en gras** : `**Étape 1,
 
 ### 5.5 Pièges classiques
 
-**Cinq pièges** (demande de Timmy, 18 décembre 2026) : exactement cinq citations, dans cet ordre : `> **Piège classique** : …`, `> **Piège n°2** : …`, `> **Piège n°3** : …`, `> **Piège n°4** : …`, `> **Piège n°5** : …` (code `maths-pieges`). Sur le site : un encadré par piège.
+**Au moins trois pièges, cinq visés** (demande de Timmy, 19 décembre 2026) : des citations, dans cet ordre : `> **Piège classique** : …`, `> **Piège n°2** : …`, `> **Piège n°3** : …`, puis `> **Piège n°4** : …`, `> **Piège n°5** : …`, et ainsi de suite, sans trou (code `maths-pieges`). Les pièges 4 et 5 ne s'écrivent que s'ils apportent vraiment quelque chose. Une matière qui en demande plus de cinq peut en avoir plus. Sur le site : un encadré par piège.
 
-Ce contrôle s'applique aux cours de `course_traps.folders` de `tools/format-rules.json` : un cours ou un chapitre y entre quand ses pièges sont repris. Les autres cours de maths, de physique et de résistance des matériaux gardent exactement les trois premiers. En conception industrielle, en informatique et en management de projet, rien n'est contrôlé avant que le cours soit repris.
+Ce contrôle s'applique à tous les cours de maths, de physique et de résistance des matériaux. En conception industrielle, en informatique et en management de projet, il ne s'applique qu'aux cours de `course_traps.folders` de `tools/format-rules.json` : un cours ou un chapitre y entre quand il est repris.
 
 ### 5.6 Exercices corrigés
 
@@ -361,7 +395,9 @@ Sur le site : la ligne de difficulté s'affiche telle quelle en gras sous le tit
 
 ### 5.7 Ce qu'il faut retenir
 
-Une liste : une idée par puce ; chaque formule **en gras** (`$\boldsymbol{…}$`, code `maths-retenir-gras`), **seule sur sa sous-puce** (code `maths-retenir-ligne`) ; la dernière puce donne une image mentale.
+Deux parties. D'abord `## Cinq questions pour vérifier` : cinq questions numérotées, une ligne **Solution** seule en gras, puis cinq réponses numérotées. Chaque réponse dit quoi relire (« À revoir : … », code `reprise-questions`). Ensuite `## L'essentiel`.
+
+« L'essentiel » est une liste : une idée par puce ; chaque formule **en gras** (`$\boldsymbol{…}$`, code `maths-retenir-gras`), **seule sur sa sous-puce** (code `maths-retenir-ligne`) ; la dernière puce donne une image mentale.
 
 ### 5.8 Récapitulatif / antisèche
 
