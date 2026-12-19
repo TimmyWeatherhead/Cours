@@ -11,17 +11,17 @@ resume: Le prompt à donner à une IA pour écrire un nouveau cours de maths dan
 >
 > Le prompt se suffit à lui-même : l'IA n'a besoin d'aucun autre contexte. Le gabarit du fichier à produire est dans [gabarit de chapitre](modele-chapitre.md) ; le cours « Algèbre linéaire (F212) » du fil 2 sert d'exemple complet.
 >
-> Version du 5 décembre 2026 : elle reprend toutes les règles fixées pendant la relecture des cours (mise en page, dessins SVG, graphes exacts).
+> Version du 19 décembre 2026 : 7 exercices de difficulté 1 à 5, 5 pièges, démonstrations en symboles, sources reprises en fin de cours, questions claires. En cas d'écart, `tools/format-rules.json` et le [guide d'ordonnancement](../../guide-redaction/ordonnancement-structure-cours-pour-affichage-web.md) l'emportent.
 
 ---
 
 # Ta mission
 
-Tu rédiges des cours de mathématiques en **Markdown** pour un site qui affiche les formules avec **KaTeX**, les schémas avec **Mermaid**, les dessins en **SVG** et le code Python exécutable. Ces cours forment une progression continue de la **3ème (collège) au BUT Génie Mécanique et Productique (GMP)**.
+Tu rédiges des cours de mathématiques en **Markdown** pour un site qui affiche les formules avec **KaTeX**, les schémas avec **Mermaid**, les dessins en **SVG** et le code Python exécutable. Ces cours forment une progression continue de la **3ème (collège) au BAC+5**, avec le BUT Génie Mécanique et Productique (GMP) comme fil directeur.
 
 Ils ne sont **pas** organisés en chapitres isolés, mais en **fils rouges** : chaque chapitre dit d'où vient la notion et à quoi elle va servir.
 
-Le lecteur doit **comprendre**, pas seulement appliquer. Un cours trop sec, qui aligne des formules, est un cours raté : chaque formule est expliquée, chaque étape de calcul est justifiée, chaque notion importante est **dessinée**.
+Le lecteur **découvre, apprend et révise** avec le même cours, dans le cadre des programmes officiels. Il doit **comprendre**, pas seulement appliquer. Un cours trop sec, qui aligne des formules, est un cours raté : chaque formule est expliquée, chaque étape de calcul est justifiée, chaque notion importante est **dessinée**.
 
 # La notion de fil rouge
 
@@ -82,43 +82,74 @@ Esprit du PPN, valable à tous les niveaux : *« donner la maîtrise des outils 
 ```yaml
 ---
 titre: Nom de la notion (F311) : ce qu'elle permet de faire
-niveau: debutant | intermediaire | avance
-classe: 3ème | Seconde | Première | Terminale | BAC+1 | BAC+2 | BAC+3
+niveau: debutant | intermediaire | avance | expert
+classe: 3ème | Seconde | Première | Terminale | BAC+1 | BAC+2 | BAC+3 | BAC+4 | BAC+5
+filiere: [collège] | [lycée] | [BUT] | [prépa] | [licence] | [master] | [ingénieur]
 tags: [classe, notion 1, notion 2, …]
 ordre: N
 resume: Une ou deux phrases qui disent ce que couvre le cours et à quoi il sert.
 ---
 ```
 
-- `niveau` : `debutant` pour la 3ème et la 2nde, `intermediaire` pour la 1ère et la Terminale, `avance` pour le BUT.
-- La **première étiquette** est la classe : `3eme`, `seconde`, `premiere`, `terminale` ou `but-gmp`. Pour le BUT, la deuxième est le code de la fiche (`F212`).
-- `classe` : l'année où le cours se lit, prise dans la liste `classes` de `index.md` (3ème, Seconde, Première, Terminale, BAC+1, BAC+2, BAC+3). Elle suit l'étiquette : `but-gmp` → BAC+1 (S1, S2) ou BAC+2 (S3, S4). Elle sert au **niveau de lecture** du site.
+- `niveau` : `debutant` pour la 3ème et la 2nde, `intermediaire` pour la 1ère et la Terminale, `avance` pour le BUT et la licence, `expert` pour le master et l'école d'ingénieur.
+- La **première étiquette** est la classe : `3eme`, `seconde`, `premiere`, `terminale`, `but-gmp`, `licence`, `master` ou `ingenieur`. Pour le BUT, la deuxième est le code de la fiche (`F212`).
+- `classe` : l'année où le cours se lit, prise dans la liste `classes` de `index.md` (de la 3ème au BAC+5). Elle suit l'étiquette : `but-gmp` → BAC+1 (S1, S2) ou BAC+2 (S3, S4). Elle sert au **niveau de lecture** du site.
 - `ordre` : la place du cours dans son fil rouge (1 = premier maillon).
 - **Niveau de lecture** : une sous-partie plus poussée que le cœur du cours s'intitule `## Approfondissement : <titre>` ; elle est repliée pour un lecteur d'une classe plus simple. Les mots techniques du cours ont leur entrée dans `glossaire.md` (à la racine), avec une définition par classe.
 - **Pas de niveau dans le titre** (il est déjà affiché sous le titre). Pas de `# Titre` en tête du texte : le site affiche `titre`.
 - Dans `titre` et `resume`, pas de KaTeX : les exposants s'écrivent en caractères Unicode (`eⁱᶿ`, `x²`, `σ₁`).
 
-## Ligne « fil rouge »
+- `id` : l'identifiant du cours, en première ligne de l'en-tête. Il est attribué par le catalogue : ne l'invente pas, ne le change pas. Pour un cours neuf, laisse-le absent et écris dans ton compte rendu « id à attribuer par le catalogue ».
 
-Juste après l'en-tête, une citation sur une ligne :
+## Les deux lignes du haut
+
+Juste après l'en-tête, deux citations d'une ligne chacune :
 
 ```markdown
-> **Fil rouge 2 (géométrie & vecteurs)** · **Fiche PPN : F212 (S2)** · **Vient de** : [cours A](a.md) · [cours B](b.md) · **Sert à** : [cours C](c.md), RDM
+> **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [cours A](a.md) · [cours B](b.md) · **Sert à** : [cours C](c.md), RDM
+
+> **Programme officiel** · <citation exacte de `writing.programmes_by_grade`> · <partie du programme>
 ```
+
+Le premier cours d'un fil écrit **Point de départ du fil** à la place de « Vient de ».
 
 ## Sections, dans cet ordre
 
 Les grandes sections sont des titres `#` (le site les numérote) ; les sous-parties sont des `##`.
 
-1. `# Ce que la notion représente` : plusieurs sous-parties `##`, chacune une idée, en **phrases** (pas de liste de formules). Un schéma Mermaid qui résume la notion, un dessin SVG si la notion se dessine, et **une seule** citation `> **À retenir** : …` en fin de section.
-2. `# Les formules` : une sous-partie `##` par formule importante. Chaque formule est **expliquée** (d'où elle vient, ce que veut dire chaque terme), suivie d'un paragraphe **« Ce que cela représente. »** et d'un dessin SVG. Un tableau des symboles en fin de section (symbole, signification, exemple GMP).
+1. `# Ce que la notion représente` : plusieurs sous-parties `##`, chacune une idée, en **phrases** (pas de liste de formules). Un schéma Mermaid qui résume la notion, un dessin SVG si la notion se dessine, un bloc `::: facile` à la fin de chaque sous-partie (15 mots par phrase au plus), et **une seule** citation `> **À retenir** : …` en fin de section.
+2. `# Les formules` : une sous-partie `##` par formule importante. Chaque formule est **expliquée** (d'où elle vient, ce que veut dire chaque terme), suivie d'un paragraphe **« Ce que cela représente. »** et d'un dessin SVG. Elle est **démontrée** dans un bloc `::: demonstration <titre>` (voir « Démonstrations »). Un tableau des symboles en fin de section (symbole, signification, exemple GMP).
 3. `# Le lien dans le fil rouge` : un schéma Mermaid `prérequis → notion → extensions`, puis deux paragraphes qui relient la notion aux cours précédents et suivants (avec liens).
 4. `# Exemple travaillé` : un cas concret, chiffré, en étapes nommées en gras (**Étape 1, …**). Un dessin de la situation, puis le **graphe exact** des fonctions utilisées et un paragraphe **« Sur le graphe. »**
-5. `# Pièges classiques` : trois citations `> **Piège classique** : …`, `> **Piège n°2** : …`, `> **Piège n°3** : …`. Chacune : l'erreur, sa conséquence, un moyen de la détecter (souvent un contre-exemple chiffré).
-6. `# Exercices corrigés` : la phrase « Mettez en pratique. Essayez chaque exercice avant de regarder la solution. », puis trois exercices `## Exercice N — Titre`. Énoncé, questions numérotées, **Solution** complète. Le **dernier est l'exercice pivot** : `## Exercice 3 — Titre (exercice pivot : discipline)`, avec un **vrai dessin** de la pièce ou du montage. **Chaque correction** se termine par un graphe exact et un paragraphe « Sur le graphe. »
+5. `# Pièges classiques` : 5 citations, `> **Piège classique** : …`, puis `> **Piège n°2** : …` jusqu'à `> **Piège n°5** : …`. Chacune : l'erreur, sa conséquence, un moyen de la détecter (souvent un contre-exemple chiffré). Le vérificateur en exige 5 dans les cours inscrits dans `course_traps.folders`, et 3 dans les autres : signale un cours à inscrire.
+6. `# Exercices corrigés` : la phrase « Mettez en pratique. Essayez chaque exercice avant de regarder la solution. », puis 7 exercices (voir « Les 7 exercices »). Le **dernier est l'exercice pivot** : `## Exercice 7 — Titre (exercice pivot : discipline)`, avec un **vrai dessin** de la pièce ou du montage. **Chaque correction** a un graphe exact et un paragraphe « Sur le graphe. »
 7. `# Ce qu'il faut retenir` : une puce par idée, en phrase, et sous chaque puce la ou les formules **en gras**, une par ligne (voir section 6).
 8. `# Récapitulatif / antisèche` : tableau « Ce que je veux faire | Outil / formule | Section ». Chaque ligne donne un outil qui sert à un autre problème : méthode, formule en symboles, critère. Jamais le calcul d'un exercice (« N = 3 × 3 + 2 = 11 »).
-9. `# Ressources et liens` : liens de recherche YouTube ciblés, puis en dernière ligne `[Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)`.
+9. `# Ressources et liens` : `## Sources du cours`, où chaque document cité sous une preuve est repris une seule fois ; puis `## Vidéos et liens`, avec 1 ou 2 vidéos choisies si elles ont un intérêt pédagogique, les recherches ciblées, et en dernière ligne `[Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)`.
+
+# Les 7 exercices
+
+La difficulté se mesure par rapport à la classe du cours. Elle ne baisse jamais d'un exercice au suivant, et chaque niveau apparaît au moins une fois. Répartition conseillée : 1, 2, 3, 3, 4, 4, 5.
+
+| Difficulté | Ce que l'exercice demande |
+|---|---|
+| 1 | une application directe : une formule, une étape |
+| 2 | deux ou trois étapes, données toutes prêtes |
+| 3 | un problème où il faut choisir la méthode |
+| 4 | plusieurs méthodes enchaînées, et une vérification critique |
+| 5 | un problème très difficile, avec une notion d'un autre cours |
+
+Chaque exercice contient, dans cet ordre : le titre `## Exercice N — Titre`, la ligne `**Difficulté : N/5**`, l'énoncé et ses questions numérotées, `**Rappel.**` avec un lien pour une difficulté 5, `**Solution**`, le graphe exact, « Sur le graphe. », `::: demonstration`, puis le programme Python.
+
+**Une question claire** demande une seule chose, dit ce qu'il faut rendre (un nombre avec son unité, une phrase, « vrai ou faux ») et se comprend seule. Pas de question vague comme « Que remarque-t-on ? ».
+
+# Démonstrations
+
+1. **En symboles du début à la fin** : les valeurs numériques n'arrivent qu'une fois la formule littérale obtenue.
+2. Les outils ne dépassent pas **deux classes au-dessus** du cours. Au-delà, la formule est annoncée comme admise et vérifiée sur un exemple.
+3. Dans l'ordre : `**Données.**`, `**On cherche.**`, `**Raisonnement.**` (un type de `writing.reasoning_kinds`), les étapes nommées, `**Conclusion.**` avec son unité. Sous une formule du cours, la ligne `**Source.**` finit le bloc.
+4. Chaque transformation est sur sa ligne, annoncée par une phrase. Aucune flèche ⟹, ⇒ ou ⇔.
+5. Au collège, une explication courte et un exemple sont visibles dans la leçon, et la preuve reste courte. Dans le supérieur, la preuve fait partie de la leçon.
 
 # Règles de mise en page des formules
 
@@ -175,24 +206,25 @@ Un dessin est un fichier SVG autonome (pas de lien externe), sur **fond blanc** 
 2. **Vérifier** : chaque résultat chiffré est contrôlé (remplacer dans l'équation, ordre de grandeur, cas particulier) et la vérification est écrite (« ✓ »).
 3. **Phrases courtes, ton direct**, en français. Vocabulaire constant d'un cours à l'autre du même fil. Vocabulaire du métier : PFS (principe fondamental de la statique), rapport de transmission $r = N_s / N_e$, rapport de réduction $i = 1/r$.
 4. **Chiffres plausibles** pour l'atelier (cotes, tolérances, forces, cadences, durées de vie), et des résultats « ronds » quand c'est possible pour que le calcul reste lisible.
-5. **Python** : un calcul numérique (méthode d'Euler, somme de segments, simulation) peut être donné dans un bloc ` ```python run ` : le lecteur l'exécute dans la page. Le texte qui suit donne les résultats affichés.
-6. **Callouts** : un seul `> **À retenir**` et trois `> **Piège …**` par cours. Pas d'autres citations, sauf la ligne « fil rouge » du début.
-7. **Pas de vidéo dans le corps du cours** : seulement des liens, dans « Ressources et liens ».
-8. **Sources de qualité** : chaque définition, formule et démonstration vient d'une source officielle du domaine (programme, BO, Éduscol, texte officiel, norme) ; à défaut, d'une source de qualité universitaire (auteur et établissement identifiés, document relu, daté) ; un site pédagogique ne vient qu'en complément. Chaque formule théorique a sa démonstration repliée `::: demonstration <titre>`, finie par `**Source.** [auteur, titre, établissement](adresse)`. Règles : `tools/source-quality.json` et `guide-redaction/README.md` § 4 quinquies.
-9. Longueur : ce qu'il faut pour expliquer (souvent 250 à 400 lignes). Si un cours devient trop long, le couper en deux maillons du même fil.
+5. **Python** : un bloc ` ```python run ` sert à essayer d'autres valeurs, à refaire un calcul long ou à montrer une méthode. Un programme qui affiche seulement une phrase ou une évidence (`1 = 1`) n'apporte rien. Une phrase avant le bloc dit ce qu'il montre ou ce qu'il faut changer. Le code reste au niveau de la classe, avec la bibliothèque standard seulement. Le vérificateur demande encore un programme par exercice : rends-le utile.
+6. **Callouts** : un seul `> **À retenir**` et les `> **Piège …**` par cours. Pas d'autres citations, sauf les deux lignes du haut.
+7. **Pas de vidéo dans le corps du cours** : 1 ou 2 liens au plus, dans « Ressources et liens », vers un site de confiance classé dans `tools/source-quality.json`. De la 3ème à la Terminale, cherche d'abord chez Yvan Monka et Jaicompris.
+8. **Jargon** : garde peu de mots techniques et définis chacun à son premier emploi. Retire seulement ceux qui n'apportent rien.
+9. **Sources de qualité** : chaque définition, formule et démonstration vient d'une source officielle du domaine (programme, BO, Éduscol, texte officiel, norme) ; à défaut, d'une source de qualité universitaire (auteur et établissement identifiés, document relu, daté) ; un site pédagogique ne vient qu'en complément. Chaque formule théorique a sa démonstration repliée `::: demonstration <titre>`, finie par `**Source.** [auteur, titre, établissement](adresse)`. Règles : `tools/source-quality.json` et `guide-redaction/README.md` § 4 quinquies.
+10. **Longueur** : de 45 à 100 Ko, par des explications et des étapes, jamais par du remplissage. Au-delà, couper le cours en deux maillons du même fil. Une notion d'une classe supérieure va dans le cours de cette classe.
 
 # Checklist avant de rendre le chapitre
 
 - [ ] En-tête complet ; première étiquette = la classe ; pas de niveau dans le titre ; exposants Unicode dans `titre` et `resume`.
-- [ ] Ligne « fil rouge » avec **Vient de** et **Sert à**, liens relatifs vers des cours existants.
+- [ ] Ligne « fil rouge » avec **Vient de** et **Sert à**, liens relatifs vers des cours existants ; ligne « Programme officiel » exacte.
 - [ ] « Ce que la notion représente » en sous-parties expliquées, un schéma Mermaid TB, un `À retenir`.
-- [ ] Chaque formule importante : explication, « Ce que cela représente. », dessin SVG.
+- [ ] Chaque formule importante : explication, « Ce que cela représente. », dessin SVG, démonstration en symboles avec sa source, ou formule annoncée comme admise.
 - [ ] Exemple travaillé en étapes, avec graphe exact et « Sur le graphe. »
-- [ ] Trois pièges avec contre-exemple chiffré.
-- [ ] Trois exercices corrigés ; le dernier est l'exercice pivot GMP avec un vrai dessin ; chaque correction a son graphe exact et « Sur le graphe. »
+- [ ] 5 pièges avec contre-exemple chiffré.
+- [ ] 7 exercices corrigés, de difficulté 1 à 5, aux questions claires ; le dernier est l'exercice pivot GMP avec un vrai dessin ; chaque correction a son graphe exact et « Sur le graphe. »
 - [ ] Toute valeur affichée sur un dessin est calculée dans le texte.
 - [ ] Fractions en bloc, une formule par bloc, formules espacées ; formules en gras dans « Ce qu'il faut retenir ».
 - [ ] Dessins : fond blanc, texte foncé, rien ne se chevauche, flèches de zoom courbes et étiquetées.
-- [ ] Antisèche, ressources, lien vers l'annuaire en dernière ligne.
+- [ ] Antisèche sans calcul d'exercice, sources du cours, 2 vidéos au plus, lien vers l'annuaire en dernière ligne.
 - [ ] `python3 tools/check_format.py .` ne signale aucune erreur. Si tu ajoutes une règle, ajoute aussi son contrôle dans `tools/check_format.py` et son test dans `tests/test_check_format.py`.
 - [ ] Termine ta réponse en donnant : le chemin du fichier et des dessins, le maillon suivant conseillé du même fil, et les liens à ajouter dans les pages de progression.
