@@ -9845,6 +9845,34 @@
         "findings": "Aucun programme modifié par la réécriture des énoncés.",
         "fingerprint": "3d3f1ce02bb6",
         "invariants": "67e49bb37a07"
+      },
+      {
+        "agent": "schemas",
+        "pass": 11,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Aucun dessin modifié : seules les vidéos des ressources changent.",
+        "fingerprint": "3d3f1ce02bb6",
+        "invariants": "9ac341cec8c8",
+        "drawings": "7552fb0fe2ae"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 18,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Vidéos ramenées de 3 à 2 : tout le cours (Yvan Monka) et la médiane (Jaicompris, choisie par Timmy). Titre et auteur de la vidéo vérifiés ; aucun calcul modifié.",
+        "fingerprint": "3d3f1ce02bb6",
+        "invariants": "9ac341cec8c8"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 18,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Aucun programme modifié.",
+        "fingerprint": "3d3f1ce02bb6",
+        "invariants": "9ac341cec8c8"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
