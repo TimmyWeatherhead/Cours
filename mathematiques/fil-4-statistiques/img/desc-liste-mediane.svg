@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La médiane de 26 réponses : les rangs 13 et 14 valent 1</title>
+<rect x="1" y="1" width="758" height="248" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="30" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Les 26 réponses, rangées dans l’ordre croissant</text>
+<rect x="30.5" y="100" width="24" height="36" fill="#2563eb" fill-opacity="0.14" stroke="#2563eb" stroke-width="1.4"/>
+<text x="42.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">0</text>
+<text x="42.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">1</text>
+<rect x="57.5" y="100" width="24" height="36" fill="#2563eb" fill-opacity="0.14" stroke="#2563eb" stroke-width="1.4"/>
+<text x="69.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">0</text>
+<text x="69.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">2</text>
+<rect x="84.5" y="100" width="24" height="36" fill="#2563eb" fill-opacity="0.14" stroke="#2563eb" stroke-width="1.4"/>
+<text x="96.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">0</text>
+<text x="96.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">3</text>
+<rect x="111.5" y="100" width="24" height="36" fill="#2563eb" fill-opacity="0.14" stroke="#2563eb" stroke-width="1.4"/>
+<text x="123.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">0</text>
+<text x="123.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">4</text>
+<rect x="138.5" y="100" width="24" height="36" fill="#2563eb" fill-opacity="0.14" stroke="#2563eb" stroke-width="1.4"/>
+<text x="150.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">0</text>
+<text x="150.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">5</text>
+<path d="M32,164 V171 H161 V164" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="96.5" y="188" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">5 fois 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="96.5" y="206" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">cumul 5</text>
+<rect x="165.5" y="100" width="24" height="36" fill="#059669" fill-opacity="0.14" stroke="#059669" stroke-width="1.4"/>
+<text x="177.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="177.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">6</text>
+<rect x="192.5" y="100" width="24" height="36" fill="#059669" fill-opacity="0.14" stroke="#059669" stroke-width="1.4"/>
+<text x="204.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="204.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">7</text>
+<rect x="219.5" y="100" width="24" height="36" fill="#059669" fill-opacity="0.14" stroke="#059669" stroke-width="1.4"/>
+<text x="231.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="231.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">8</text>
+<rect x="246.5" y="100" width="24" height="36" fill="#059669" fill-opacity="0.14" stroke="#059669" stroke-width="1.4"/>
+<text x="258.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="258.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">9</text>
+<rect x="273.5" y="100" width="24" height="36" fill="#059669" fill-opacity="0.14" stroke="#059669" stroke-width="1.4"/>
+<text x="285.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="285.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">10</text>
+<rect x="300.5" y="100" width="24" height="36" fill="#059669" fill-opacity="0.14" stroke="#059669" stroke-width="1.4"/>
+<text x="312.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="312.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">11</text>
+<rect x="327.5" y="100" width="24" height="36" fill="#059669" fill-opacity="0.14" stroke="#059669" stroke-width="1.4"/>
+<text x="339.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="339.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">12</text>
+<rect x="354.5" y="100" width="24" height="36" fill="#ea580c" fill-opacity="0.35" stroke="#ea580c" stroke-width="2.6"/>
+<text x="366.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="366.5" y="152" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">13</text>
+<rect x="381.5" y="100" width="24" height="36" fill="#ea580c" fill-opacity="0.35" stroke="#ea580c" stroke-width="2.6"/>
+<text x="393.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="393.5" y="152" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">14</text>
+<rect x="408.5" y="100" width="24" height="36" fill="#059669" fill-opacity="0.14" stroke="#059669" stroke-width="1.4"/>
+<text x="420.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="420.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">15</text>
+<rect x="435.5" y="100" width="24" height="36" fill="#059669" fill-opacity="0.14" stroke="#059669" stroke-width="1.4"/>
+<text x="447.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="447.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">16</text>
+<path d="M167,164 V171 H458 V164" fill="none" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="312.5" y="188" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">11 fois 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="312.5" y="206" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">cumul 16</text>
+<rect x="462.5" y="100" width="24" height="36" fill="#7c3aed" fill-opacity="0.14" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="474.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<text x="474.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">17</text>
+<rect x="489.5" y="100" width="24" height="36" fill="#7c3aed" fill-opacity="0.14" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="501.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<text x="501.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">18</text>
+<rect x="516.5" y="100" width="24" height="36" fill="#7c3aed" fill-opacity="0.14" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="528.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<text x="528.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">19</text>
+<rect x="543.5" y="100" width="24" height="36" fill="#7c3aed" fill-opacity="0.14" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="555.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<text x="555.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">20</text>
+<rect x="570.5" y="100" width="24" height="36" fill="#7c3aed" fill-opacity="0.14" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="582.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<text x="582.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">21</text>
+<rect x="597.5" y="100" width="24" height="36" fill="#7c3aed" fill-opacity="0.14" stroke="#7c3aed" stroke-width="1.4"/>
+<text x="609.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<text x="609.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">22</text>
+<path d="M464,164 V171 H620 V164" fill="none" stroke="#7c3aed" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="542.0" y="188" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">6 fois 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="542.0" y="206" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">cumul 22</text>
+<rect x="624.5" y="100" width="24" height="36" fill="#ea580c" fill-opacity="0.14" stroke="#ea580c" stroke-width="1.4"/>
+<text x="636.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<text x="636.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">23</text>
+<rect x="651.5" y="100" width="24" height="36" fill="#ea580c" fill-opacity="0.14" stroke="#ea580c" stroke-width="1.4"/>
+<text x="663.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<text x="663.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">24</text>
+<rect x="678.5" y="100" width="24" height="36" fill="#ea580c" fill-opacity="0.14" stroke="#ea580c" stroke-width="1.4"/>
+<text x="690.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<text x="690.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">25</text>
+<path d="M626,164 V171 H701 V164" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="663.5" y="188" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">3 fois 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="663.5" y="206" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">25</text>
+<rect x="705.5" y="100" width="24" height="36" fill="#1f2937" fill-opacity="0.14" stroke="#1f2937" stroke-width="1.4"/>
+<text x="717.5" y="124" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<text x="717.5" y="152" font-size="12" fill="#374151" text-anchor="middle" font-weight="normal">26</text>
+<path d="M707,164 V171 H728 V164" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="715.5" y="188" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">1 fois</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="717.5" y="206" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">26</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="68" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">rangs 13 et 14 : médiane 1</text>
+<path d="M380.0,75 V92 M375.0,86 L380.0,94 L385.0,86" fill="none" stroke="#ea580c" stroke-width="2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="234" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Sous chaque case : le rang de l’élève dans la file.</text>
+</svg>

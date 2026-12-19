@@ -6,16 +6,16 @@ classe: 3ème
 filiere: [collège]
 tags: [3eme, statistiques, moyenne, médiane, quartiles, boîte à moustaches, contrôle qualité]
 ordre: 1
-resume: Décrire une série de mesures par quelques nombres : le centre (moyenne, médiane) et la dispersion (étendue, quartiles, boîte à moustaches ; l'écart type en approfondissement). C'est le premier outil du contrôle qualité, celui qui permet de comparer deux machines.
+resume: Décrire une série de mesures par quelques nombres : le centre (moyenne, médiane) et la dispersion (étendue, quartiles, boîte à moustaches). C'est le premier outil pour comparer deux classes, deux équipes ou deux machines.
 ---
 
-> **Fil rouge 4 (incertitude & statistiques)** · **Point de départ du fil** · **Sert à** : [probabilités simples](probabilites-simples.md), [loi normale](loi-normale-echantillonnage.md) (l'écart type devient son paramètre σ), [estimation et tests](estimation-tests-hypothese.md), [MSP et capabilité](msp-capabilite.md), [budget d'incertitude](../fil-7-dimensionnel/incertitude-gum-budget.md) (fil 7)
+> **Fil rouge 4 (incertitude & statistiques)** · **Point de départ du fil** · **Sert à** : [probabilités simples](probabilites-simples.md), [loi normale](loi-normale-echantillonnage.md), [estimation et tests](estimation-tests-hypothese.md), [contrôle d'une production](msp-capabilite.md), [incertitude de mesure](../fil-7-dimensionnel/incertitude-gum-budget.md) (fil 7)
 
-> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · organisation et gestion de données : moyenne, médiane, étendue ; les effectifs cumulés, les quartiles et la boîte à moustaches sont au programme de 3e à partir de la rentrée 2028 ; l'écart type est au programme de seconde
+> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · organisation et gestion de données : moyenne, médiane, étendue ; les effectifs cumulés, les quartiles et la boîte à moustaches sont au programme de 3e à partir de la rentrée 2028
 
 **À la fin de ce cours, vous saurez :**
 
-- calculer une moyenne et une médiane, même dans un tableau d'effectifs (exercices 1, 3, 4 et 5) ;
+- calculer une fréquence, une moyenne et une médiane, même dans un tableau d'effectifs (exercices 1, 3, 4 et 5) ;
 - mesurer la dispersion d'une série avec l'étendue et les quartiles (exercices 1, 3, 4 et 6) ;
 - repérer une valeur suspecte et comparer deux productions (exercices 2 et 6).
 
@@ -29,17 +29,19 @@ resume: Décrire une série de mesures par quelques nombres : le centre (moyenne
 
 ## Résumer une série par deux idées
 
-Quand on contrôle cinq pièces, on obtient cinq nombres : 25,02 · 24,97 · 25,01 · 24,99 · 25,01 mm. Ces nombres forment une **série statistique** ; chaque pièce est un **individu**, et le diamètre est le **caractère** étudié. Personne ne retient une liste. On la résume par deux idées :
+Ce trimestre, vous avez eu cinq notes : 9 · 15 · 11 · 13 · 12. Ces nombres forment une **série statistique**. Chaque contrôle est un **individu**, et la note est le **caractère** étudié.
+
+À l'atelier, c'est pareil. On mesure cinq pièces et on obtient cinq diamètres : 25,02 · 24,97 · 25,01 · 24,99 · 25,01 mm. Personne ne retient une liste. On la résume par deux idées :
 
 - **le centre** : autour de quelle valeur les mesures se regroupent-elles ? C'est le rôle de la **moyenne** et de la **médiane** ;
-- **la dispersion** : à quel point les mesures s'écartent-elles de ce centre ? C'est le rôle de l'**étendue** et des **quartiles** (puis, en seconde, de l'**écart type**).
+- **la dispersion** : à quel point les mesures s'écartent-elles de ce centre ? C'est le rôle de l'**étendue** et des **quartiles**.
 
 ::: facile
-On mesure 5 pièces : on obtient 5 nombres.
+Vous avez 5 notes : ce sont 5 nombres.
 Ces nombres forment une **série statistique**.
 On résume la série avec 2 idées.
-Le **centre** : autour de quelle valeur sont les mesures ?
-La **dispersion** : les mesures sont-elles proches les unes des autres ?
+Le **centre** : autour de quelle valeur sont les nombres ?
+La **dispersion** : les nombres sont-ils proches les uns des autres ?
 :::
 
 ## La moyenne, un point d'équilibre
@@ -67,16 +69,17 @@ Elle change beaucoup la moyenne.
 
 ## La dispersion : même moyenne ne veut pas dire même qualité
 
-Deux lots peuvent avoir la même moyenne et des qualités très différentes :
+Un **lot** est un groupe de pièces fabriquées ensemble. Deux lots peuvent avoir la même moyenne et des qualités très différentes :
 
 - **Lot A.** 24,98 · 25,00 · 25,02 mm, de moyenne 25,00 mm.
 - **Lot B.** 24,80 · 25,00 · 25,20 mm, de moyenne 25,00 mm aussi, mais dix fois plus dispersé.
 
-Trois outils mesurent cette dispersion :
+Deux outils mesurent cette dispersion :
 
 - **Étendue.** La plus grande valeur moins la plus petite : une idée rapide.
 - **Quartiles.** Ils disent où se trouve la moitié centrale des mesures.
-- **Écart type.** En seconde, il tiendra compte de toutes les valeurs.
+
+![Lot A (24,98 ; 25,00 ; 25,02) et lot B (24,80 ; 25,00 ; 25,20) sur la même droite graduée : même moyenne 25,00 ; l'étendue vaut 0,04 mm pour A et 0,40 mm pour B, dix fois plus](img/desc-lots-etendue.svg)
 
 ```mermaid
 flowchart TB
@@ -95,10 +98,54 @@ flowchart TB
 Les pièces d'un lot peuvent être plus écartées.
 L'**étendue** : la plus grande mesure moins la plus petite.
 Les **quartiles** montrent où est la moitié du milieu des mesures.
-L'**écart type** utilise toutes les mesures.
 :::
 
 # Les formules
+
+## L'effectif et la fréquence
+
+On demande à 26 élèves combien ils ont de frères et sœurs :
+
+| Frères et sœurs | 0 | 1 | 2 | 3 | 4 | Total |
+|---|---|---|---|---|---|---|
+| Nombre d'élèves (effectif) | 5 | 11 | 6 | 3 | 1 | 26 |
+| Fréquence | 0,19 | 0,42 | 0,23 | 0,12 | 0,04 | 1 |
+| Fréquence en % | 19 % | 42 % | 23 % | 12 % | 4 % | 100 % |
+
+- **Effectif.** C'est le nombre de fois où une valeur apparaît. Ici, 11 élèves ont un frère ou une sœur : l'effectif de la valeur 1 est 11.
+- **Fréquence.** C'est la part de cet effectif dans l'**effectif total** :
+
+$$\text{fréquence} = \frac{\text{effectif}}{\text{effectif total}}$$
+
+**Exemple.** Pour la valeur 1, on divise 11 par 26 :
+
+$$\frac{11}{26} \approx 0{,}42$$
+
+Donc 42 % des élèves ont un frère ou une sœur.
+
+**Vérification.** La somme des fréquences vaut 1, soit 100 %. C'est normal : tous les effectifs additionnés donnent l'effectif total.
+
+::: demonstration La somme des fréquences vaut 1
+
+**Données.** Des valeurs différentes d'effectifs $n_1, n_2, \ldots, n_k$, et l'effectif total $n$.
+
+**On cherche.** À montrer que la somme de toutes les fréquences vaut 1.
+
+**Raisonnement.** Démonstration directe : on additionne les fréquences, qui ont toutes le même dénominateur.
+
+**Étape 1, additionner les fréquences.** On additionne les numérateurs et on garde le dénominateur :
+
+$$\frac{n_1}{n} + \frac{n_2}{n} + \cdots + \frac{n_k}{n} = \frac{n_1 + n_2 + \cdots + n_k}{n}$$
+
+**Étape 2, reconnaître l'effectif total.** Chaque individu est compté une seule fois, donc la somme des effectifs est $n$ :
+
+$$\frac{n_1 + n_2 + \cdots + n_k}{n} = \frac{n}{n} = 1$$
+
+**Conclusion.** La somme des fréquences vaut 1, soit 100 %. Une fréquence n'a pas d'unité.
+
+**Source.** [J.-P. Lenoir, *Statistique descriptive*, cours de probabilités et statistiques, université Paris-Saclay, définition de l'effectif et de la fréquence](https://www.imo.universite-paris-saclay.fr/~pierre.pansu/web_ifips/Statistique_descriptive_ch1.pdf)
+
+:::
 
 ## La moyenne
 
@@ -111,14 +158,20 @@ On additionne toutes les valeurs, puis on divise par l'**effectif total** $n$. Q
 **Ce que cela représente.**
 
 - **Données.** Les cinq diamètres de l'exemple, posés sur une règle graduée.
-- **Méthode.** On calcule l'écart $x_i - \bar{x}$ de chacun à $\bar{x} = 25{,}00$ : $-0{,}03$ et $-0{,}01$ à gauche ; $+0{,}02$, $+0{,}01$ et $+0{,}01$ à droite.
+- **Méthode.** On calcule l'écart de chaque mesure à la moyenne. Pour la première, $25{,}02 - 25{,}00 = +0{,}02$. On trouve $-0{,}03$ et $-0{,}01$ à gauche ; $+0{,}02$, $+0{,}01$ et $+0{,}01$ à droite.
 - **Résultat.** La somme des écarts est nulle :
 
-  $$\sum_{i=1}^{5} (x_i - \bar{x}) = (-0{,}03 - 0{,}01) + (0{,}02 + 0{,}01 + 0{,}01) = -0{,}04 + 0{,}04 = 0$$
+  $$(-0{,}03 - 0{,}01) + (0{,}02 + 0{,}01 + 0{,}01) = -0{,}04 + 0{,}04 = 0$$
 
 - **Interprétation.** La règle tient en équilibre sur 25,00 : la moyenne est le point d'équilibre des mesures.
 
 ![Cinq diamètres posés sur une règle en équilibre sur un triangle placé en 25,00 ; les écarts −0,03 et −0,01 à gauche compensent +0,02, +0,01 et +0,01 à droite](img/desc-equilibre.svg)
+
+**Avec un tableau d'effectifs.** Pour les 26 élèves et leurs frères et sœurs, on multiplie chaque valeur par son effectif :
+
+$$\bar{x} = \frac{0 \times 5 + 1 \times 11 + 2 \times 6 + 3 \times 3 + 4 \times 1}{26} = \frac{36}{26} \approx 1{,}4$$
+
+Il y a donc en moyenne 1,4 frère ou sœur par élève. **Vérification** : 1,4 est bien entre la plus petite valeur, 0, et la plus grande, 4.
 
 ::: demonstration La moyenne équilibre les écarts
 
@@ -175,7 +228,7 @@ On **range** les $n$ valeurs dans l'ordre croissant :
 
 **Ce que cela représente.**
 
-- **Données.** Cinq couples de serrage : 8,2 · 7,9 · 8,1 · 12,5 · 8,0 N·m.
+- **Données.** Cinq couples de serrage (un couple mesure l'effort de rotation appliqué à la vis) : 8,2 · 7,9 · 8,1 · 12,5 · 8,0 N·m.
 - **Méthode.** On les range : $x_1 = 7{,}9$, $x_2 = 8{,}0$, $x_3 = 8{,}1$, $x_4 = 8{,}2$, $x_5 = 12{,}5$. Comme $n = 5$ est impair, la médiane est la valeur de rang $(n + 1)/2 = 3$.
 - **Résultat.** On obtient :
 
@@ -184,6 +237,20 @@ On **range** les $n$ valeurs dans l'ordre croissant :
 - **Interprétation.** La valeur 12,5, très éloignée, tire la moyenne vers le haut ; la médiane, elle, reste au milieu du paquet.
 
 ![Les cinq couples rangés dans des cases, de 7,9 à 12,5, la case du rang 3 (8,1) en évidence ; sur une droite graduée, la médiane 8,1 reste au milieu du paquet, la moyenne 8,94 est tirée vers la valeur aberrante 12,5](img/desc-mediane.svg)
+
+**Avec un tableau d'effectifs.** On reprend les 26 élèves et leurs frères et sœurs. L'**effectif cumulé** d'une valeur compte les élèves qui ont cette valeur **ou moins** : on additionne les effectifs de gauche à droite.
+
+| Frères et sœurs | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Nombre d'élèves | 5 | 11 | 6 | 3 | 1 |
+| Effectif cumulé | 5 | 16 | 22 | 25 | 26 |
+
+1. **Chercher les rangs du milieu.** L'effectif total est 26, un nombre pair : ce sont les rangs 13 et 14.
+2. **Lire les effectifs cumulés.** Les 5 premiers élèves ont 0 frère ou sœur. Le cumul passe ensuite de 5 à 16 : les élèves de rangs 6 à 16 en ont 1.
+3. **Conclure.** Les rangs 13 et 14 sont entre 6 et 16 : ces deux élèves en ont 1. La médiane est 1.
+4. **Vérifier.** 16 élèves sur 26 ont au plus 1 frère ou sœur, et 21 sur 26 en ont au moins 1. Chaque groupe réunit bien au moins la moitié des élèves.
+
+![Les 26 réponses rangées dans une file de 26 cases : cinq 0, onze 1, six 2, trois 3 et un 4 ; les cases de rangs 13 et 14, au milieu, contiennent toutes les deux 1 : la médiane est 1](img/desc-liste-mediane.svg)
 
 ::: demonstration La médiane coupe la série en deux
 
@@ -237,16 +304,15 @@ L'**écart interquartile** $Q_3 - Q_1$ mesure l'étalement de la moitié central
 
 ![Les 12 temps de cycle en points au-dessus d'une droite graduée de 40 à 54 s, et leur boîte à moustaches : minimum 41, Q1 = 42, médiane 44,5, Q3 = 46, maximum 52 ; écart interquartile 4 s et étendue 11 s](img/desc-boite.svg)
 
-**Avec un tableau d'effectifs.** On demande à 26 élèves combien ils ont de frères et sœurs :
+**Avec un tableau d'effectifs.** On reprend encore les 26 élèves, avec leurs effectifs cumulés 5, 16, 22, 25 et 26.
 
-| Frères et sœurs | 0 | 1 | 2 | 3 | 4 |
-|---|---|---|---|---|---|
-| Nombre d'élèves | 5 | 11 | 6 | 3 | 1 |
-| Effectif cumulé | 5 | 16 | 22 | 25 | 26 |
+- **Rang du premier quartile.** Le quart de 26 est 6,5. Un rang est un nombre entier : est-ce 6 ou 7 ? Les 6 premiers élèves font 23 % du total, moins de 25 % : ce n'est pas assez. Les 7 premiers font 27 % : c'est le rang 7.
+- **Premier quartile.** Les rangs 6 à 16 valent 1, donc le 7e élève a 1 frère ou sœur : $Q_1 = 1$.
+- **Troisième quartile.** Les trois quarts de 26 font 19,5 : on prend le rang 20. Les rangs 17 à 22 valent 2 : $Q_3 = 2$.
 
-- **Premier quartile.** Le quart de 26 est 6,5, arrondi à 7. Le 7e élève est dans la colonne 1, car les rangs 6 à 16 valent 1 : $Q_1 = 1$.
-- **Troisième quartile.** Les trois quarts de 26 font 19,5, arrondi à 20. Les rangs 17 à 22 valent 2 : $Q_3 = 2$.
-- **Vérification.** 5 élèves sur 26 ont 0 frère ou sœur, soit 19 % : ce n'est pas assez. 16 élèves sur 26 en ont 0 ou 1, soit 62 % : on dépasse 25 %, donc $Q_1 = 1$ convient.
+![Les 26 réponses rangées dans une file de 26 cases, de cinq 0 à un 4 ; le rang 7 tombe dans le groupe des 1, donc Q1 = 1 ; les rangs 13 et 14 donnent la médiane 1 ; le rang 20 tombe dans le groupe des 2, donc Q3 = 2](img/desc-liste-quartiles.svg)
+
+**Pourquoi toujours le rang au-dessus ?** Ce n'est pas l'arrondi habituel. Avec 21 élèves, le quart est 5,25 et l'on prend pourtant le rang 6 : les 5 premiers élèves feraient seulement 24 % du total. Il faut toujours **atteindre** 25 %.
 
 **Pourquoi un tableur donne parfois un autre résultat.** Pour les 12 temps de cycle, la fonction QUARTILE.INCLURE d'un tableur donne 42,75 s et 46,25 s, au lieu de 42 s et 46 s. Elle calcule une valeur intermédiaire entre deux mesures voisines.
 
@@ -284,109 +350,37 @@ $$k \geq \frac{3n}{4}$$
 
 :::
 
-## Approfondissement : l'écart type (classe de seconde)
+**Les notations du cours**
 
-En seconde, on mesure la dispersion avec **toutes** les valeurs. Pour $n$ valeurs $x_1, \ldots, x_n$ de moyenne $\bar{x}$, la **variance** $V$ et l'**écart type** $\sigma$ sont :
-
-$$V = \frac{(x_1 - \bar{x})^2 + (x_2 - \bar{x})^2 + \cdots + (x_n - \bar{x})^2}{n}$$
-
-$$\sigma = \sqrt{V}$$
-
-On calcule l'écart de chaque mesure à la moyenne, on l'élève au carré (pour que les écarts négatifs ne compensent plus les positifs), on fait la moyenne de ces carrés (c'est la variance), puis on prend la racine carrée pour revenir à l'unité des mesures.
-
-**Ce que cela représente.**
-
-- **Données.** Les écarts à la moyenne de l'exemple travaillé : +2, −3, +1, −1 et +1 centièmes de mm.
-- **Méthode.** Sur chaque écart, on construit un carré : aires 4, 9, 1, 1 et 1, soit 16 en tout. Le **carré moyen** a pour aire :
-
-  $$V = \frac{16}{5} = 3{,}2$$
-
-- **Résultat.** L'écart type est le côté de ce carré moyen :
-
-  $$\sigma = \sqrt{3{,}2} \approx 1{,}79 \text{ centième de mm} \approx 0{,}018 \text{ mm}$$
-
-- **Interprétation.** L'écart type est l'écart « typique » d'une mesure à la moyenne.
-
-![Cinq carrés construits sur les écarts +2, −3, +1, −1, +1 centièmes, d'aires 4, 9, 1, 1, 1 ; à droite, le carré moyen d'aire 16/5 = 3,2, de côté √3,2 ≈ 1,79 : c'est l'écart type](img/desc-carres.svg)
-
-**Ce que cela représente.**
-
-- **Données.** Les deux lots de même moyenne, A et B (deuxième dessin).
-- **Méthode.** Pour le lot A, les écarts sont −0,02, 0 et +0,02 :
-
-  $$\sigma_A = \sqrt{\frac{0{,}02^2 + 0 + 0{,}02^2}{3}} \approx 0{,}016 \text{ mm}$$
-
-- **Résultat.** Les écarts de B sont dix fois plus grands, donc $\sigma_B \approx 0{,}163$ mm.
-- **Interprétation.** Le cadre de $\bar{x} - \sigma$ à $\bar{x} + \sigma$ est dix fois plus large pour B.
-
-![Lot A (24,98 ; 25,00 ; 25,02) et lot B (24,80 ; 25,00 ; 25,20) sur la même droite graduée : même moyenne 25,00, cadre de x̄ − σ à x̄ + σ dix fois plus large pour B (σ ≈ 0,163 mm contre 0,016 mm)](img/desc-lots.svg)
-
-::: demonstration La variance par les carrés
-
-**Données.** $n$ mesures $x_1, \ldots, x_n$, de moyenne $\bar{x}$ et de variance $V$.
-
-**On cherche.** Une écriture de $V$ plus rapide à calculer.
-
-**Raisonnement.** Démonstration directe : on développe chaque carré, puis on additionne terme à terme.
-
-**Étape 1, développer un carré.** L'identité remarquable du carré d'une différence donne, pour chaque mesure :
-
-$$(x_i - \bar{x})^2 = x_i^2 - 2\,\bar{x}\,x_i + \bar{x}^2$$
-
-**Étape 2, faire la moyenne.** On fait la moyenne des $n$ égalités, en trois morceaux :
-
-- la moyenne des $x_i^2$ reste telle quelle ;
-- la moyenne des $2\,\bar{x}\,x_i$ vaut $2\,\bar{x}$ fois la moyenne des $x_i$, donc $2\,\bar{x}^2$ ;
-- la moyenne de $n$ termes tous égaux à $\bar{x}^2$ vaut $\bar{x}^2$.
-
-**Étape 3, regrouper.** On obtient :
-
-$$V = \frac{x_1^2 + x_2^2 + \cdots + x_n^2}{n} - 2\,\bar{x}^2 + \bar{x}^2$$
-
-Les deux derniers termes se regroupent :
-
-$$V = \frac{x_1^2 + x_2^2 + \cdots + x_n^2}{n} - \bar{x}^2$$
-
-**Conclusion.** La variance est la moyenne des carrés, moins le carré de la moyenne. Elle est positive, car c'est une moyenne de carrés, donc $\sigma = \sqrt{V}$ existe. $V$ est en millimètres carrés quand les mesures sont en millimètres ; $\sigma$ revient au millimètre.
-
-**Source.** [J.-P. Lenoir, *Statistique descriptive*, cours de probabilités et statistiques, université Paris-Saclay, partie « La variance », théorème de Koenig](https://www.imo.universite-paris-saclay.fr/~pierre.pansu/web_ifips/Statistique_descriptive_ch1.pdf)
-
-:::
-
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $x_i$ | la $i$-ème mesure | un diamètre, un couple de serrage |
 | $n$ | nombre de mesures | 5 pièces prélevées |
-| $\bar{x}$ | moyenne | la cote autour de laquelle la machine produit |
+| $\bar{x}$ | moyenne | la dimension autour de laquelle la machine produit |
 | médiane | valeur du milieu, après tri | repère qui résiste aux erreurs de saisie |
-| étendue | $x_{\max} - x_{\min}$ | dispersion rapide, cartes de contrôle |
-| $Q_1$, $Q_3$ | premier et troisième quartiles | la moitié centrale des cotes |
+| étendue | $x_{\max} - x_{\min}$ | idée rapide de la dispersion |
+| $Q_1$, $Q_3$ | premier et troisième quartiles | la moitié centrale des mesures |
 | $Q_3 - Q_1$ | écart interquartile | largeur de la boîte à moustaches |
-| $\sigma$ | écart type (seconde) | régularité de la machine |
-| $V$ | variance (seconde) | moyenne des carrés des écarts |
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
     N["Statistiques<br/>descriptives"] --> P["Probabilités<br/>simples"]
-    P --> B["Loi binomiale"]
-    N --> L["Loi normale :<br/>σ devient un paramètre"]
-    B --> L
-    L --> E["Estimation, tests<br/>(BUT)"]
-    L --> C["MSP, capabilité<br/>(BUT)"]
+    P --> L["Loi normale<br/>(terminale)"]
+    N --> L
+    L --> C["Contrôle d'une production<br/>(BUT)"]
 ```
 
-C'est le **premier maillon du fil rouge 4**, celui qui mène au cœur du métier : contrôler une production, décider si une machine est bien réglée, choisir une tolérance.
+C'est le **premier maillon du fil rouge 4**. Il mène à un métier : contrôler une production et décider si une machine est bien réglée.
 
-- **Probabilités.** Les [probabilités](probabilites-simples.md) transforment les fréquences observées en chances de tirer une pièce défectueuse.
-- **Loi normale.** La [loi normale](loi-normale-echantillonnage.md) reprend la moyenne et l'écart type comme paramètres : environ 68 % des pièces tombent entre $\bar{x} - \sigma$ et $\bar{x} + \sigma$.
-- **Estimation.** Au BUT, [l'estimation](estimation-tests-hypothese.md) dira ce qu'on peut affirmer de toute la production à partir de quelques pièces.
-- **Capabilité.** La [capabilité](msp-capabilite.md) comparera directement $6\sigma$ à l'intervalle de tolérance.
+- **Probabilités.** Les [probabilités](probabilites-simples.md) partent des fréquences observées pour prévoir : quelle chance a-t-on de tirer une pièce défectueuse ?
+- **Loi normale.** En terminale, la [loi normale](loi-normale-echantillonnage.md) décrit les mesures qui se regroupent autour de leur moyenne.
+- **Contrôle d'une production.** Au BUT, la [maîtrise statistique des procédés](msp-capabilite.md) (MSP) surveille une machine avec quelques pièces mesurées à intervalles réguliers.
 
 # Exemple travaillé
 
-**On contrôle un alésage de diamètre nominal 25 mm sur 5 pièces : 25,02 · 24,97 · 25,01 · 24,99 · 25,01 mm. Calculer la moyenne, la médiane, les quartiles et l'étendue, puis (approfondissement de seconde) l'écart type.**
+**Un alésage est un trou usiné avec précision. On veut un diamètre de 25 mm et on mesure 5 pièces : 25,02 · 24,97 · 25,01 · 24,99 · 25,01 mm. Calculer la moyenne, la médiane, les quartiles et l'étendue, puis dire si la machine est bien réglée.**
 
 **Étape 1, la moyenne.** On additionne les cinq mesures et on divise par 5 :
 
@@ -400,33 +394,22 @@ $$\bar{x} = \frac{125{,}00}{5} = 25{,}00 \text{ mm}$$
 
 $$25{,}02 - 24{,}97 = 0{,}05 \text{ mm}$$
 
-**Étape 4, l'écart type (approfondissement, seconde).** Les écarts à la moyenne sont +0,02, −0,03, +0,01, −0,01, +0,01. La somme de leurs carrés vaut
+**Étape 4, interpréter.** La machine vise juste : la moyenne est 25,00 mm. Elle est régulière : la moitié centrale des pièces tient entre 24,99 et 25,01 mm, et toute la série dans 0,05 mm.
 
-$$0{,}0004 + 0{,}0009 + 0{,}0001 + 0{,}0001 + 0{,}0001 = 0{,}0016$$
-
-donc
-
-$$\sigma = \sqrt{\frac{0{,}0016}{5}} = \sqrt{0{,}00032} \approx 0{,}0179 \text{ mm}$$
-
-**Étape 5, interpréter.** La machine vise juste (moyenne 25,00 mm) et elle est régulière : la moitié centrale des pièces tient entre 24,99 et 25,01 mm, et ses pièces s'écartent typiquement de 0,018 mm de la cote visée.
-
-![Les cinq diamètres sur une droite graduée de 24,96 à 25,03 : moyenne 25,00 (trait plein), médiane 25,01 (pointillé), cadre de x̄ − σ = 24,982 à x̄ + σ = 25,018, étendue de 24,97 à 25,02](img/desc-graphe-ex.svg)
+![Les cinq diamètres sur une droite graduée de 24,97 à 25,02 : moyenne 25,00 (trait plein), médiane 25,01 (pointillé), étendue de 24,97 à 25,02](img/desc-exemple.svg)
 
 **Sur le graphe.**
 
 - **Points.** Chaque point est une pièce ; 25,01 apparaît deux fois, les points sont empilés.
 - **Moyenne.** 25,00, au centre de gravité des points.
 - **Médiane.** 25,01, un peu à droite : trois pièces sur cinq sont au-dessus de 25,00.
-- **Cadre.** De $\bar{x} - \sigma$ à $\bar{x} + \sigma$ (24,982 à 25,018), il contient trois pièces sur cinq.
 - **Interprétation.** La flèche du bas mesure l'étendue, 0,05 mm : toute la série tient dans 5 centièmes.
-
-**Diviser par n ou par n − 1.** Ici, on divise par $n$ pour **décrire** les pièces mesurées. Au BUT, pour **estimer** l'écart type de toute la production à partir d'un échantillon, on divisera par $n - 1$ (voir [estimation et tests](estimation-tests-hypothese.md)).
 
 # Pièges classiques
 
 > **Piège classique** : calculer la médiane sans **ranger** les valeurs. La médiane de 25,02 · 24,97 · 25,01 n'est pas la deuxième valeur de la liste (24,97), mais la valeur du milieu **après tri** : 25,01.
 
-> **Piège n°2** : croire qu'une même moyenne signifie une même qualité. Deux machines peuvent produire à 25,00 mm de moyenne, l'une avec σ = 0,01 mm, l'autre avec σ = 0,10 mm : la seconde produira des rebuts que la première ne produira jamais.
+> **Piège n°2** : croire qu'une même moyenne signifie une même qualité. Deux machines peuvent produire à 25,00 mm de moyenne, l'une avec une étendue de 0,02 mm, l'autre avec une étendue de 0,20 mm. Les pièces de la seconde s'éloignent dix fois plus de ce que l'on veut.
 
 > **Piège n°3** : prendre les quartiles pour les « quarts » de l'étendue. $Q_1$ n'est pas le milieu entre le minimum et la médiane.
 >
@@ -439,6 +422,14 @@ $$\sigma = \sqrt{\frac{0{,}0016}{5}} = \sqrt{0{,}00032} \approx 0{,}0179 \text{ 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
+
+**Les mots de l'atelier** utilisés dans les exercices :
+
+- **cote** : une dimension écrite sur le plan de la pièce, par exemple 25 mm ;
+- **tolérance** : l'écart accepté autour de la cote ; « 20,00 ± 0,05 mm » accepte de 19,95 à 20,05 mm ;
+- **pièce conforme** : une pièce dont la mesure est dans la tolérance ;
+- **tour**, **centre d'usinage** : deux machines qui enlèvent du métal pour donner sa forme à la pièce ;
+- **axe**, **bague** : une pièce ronde et pleine ; une pièce ronde percée d'un trou.
 
 ## Exercice 1 — L'épaisseur de six plaques
 
@@ -456,18 +447,21 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 2. **Médiane.** Rangées : 1,98 · 1,99 · **2,00** · **2,01** · 2,03 · 2,05. L'effectif est pair : la médiane est la moyenne des deux valeurs du milieu, 2,005 mm.
 3. **Étendue.** $2{,}05 - 1{,}98 = 0{,}07$ mm.
 
+**Avec Python.** Changez une épaisseur dans la liste, puis relancez : la moyenne et la médiane changent-elles toutes les deux ?
+
 ```python run
 from statistics import mean, median
 
-THICKNESSES = [2.03, 2.00, 1.98, 2.01, 2.05, 1.99]  # mm
-
+thicknesses = [2.03, 2.00, 1.98, 2.01, 2.05, 1.99]  # mm
 
 def fr(value, digits=2):
     return f"{value:.{digits}f}".replace(".", ",")
 
-print(f"rangées : {' ; '.join(fr(x) for x in sorted(THICKNESSES))}")
-print(f"moyenne {fr(mean(THICKNESSES))} mm ; médiane {fr(median(THICKNESSES), 3)} mm")
-print(f"étendue {fr(max(THICKNESSES) - min(THICKNESSES))} mm")
+
+spread = max(thicknesses) - min(thicknesses)
+print("moyenne :", fr(mean(thicknesses)), "mm")
+print("médiane :", fr(median(thicknesses), 3), "mm")
+print("étendue :", fr(spread), "mm")
 ```
 
 ![Exercice 1 : les six épaisseurs de plaques, en mm, sur une droite graduée de 1,97 à 2,06 : 1,98 ; 1,99 ; 2,00 ; 2,01 ; 2,03 ; 2,05 ; moyenne 2,01 (trait violet) ; médiane 2,005 (pointillé orange) ; étendue 0,07 mm](img/desc-epaisseurs.svg)
@@ -506,12 +500,23 @@ Une visseuse produit des couples de serrage mesurés (N·m) : 8,2 · 7,9 · 8,1 
 
    L'étendue tombe à $8{,}2 - 7{,}9 = 0{,}3$ N·m. Une seule valeur aberrante a fait dérailler la moyenne (8,94 au lieu de 8,05) et l'étendue (4,6 au lieu de 0,3), alors que la médiane n'a presque pas bougé (8,1 au lieu de 8,05). **Un grand écart entre moyenne et médiane signale une valeur à vérifier.**
 
+**Avec Python.** Remplacez 12.5 par 50, puis relancez : la moyenne s'envole, la médiane ne bouge pas.
+
 ```python run
 from statistics import mean, median
-avec = [8.2, 7.9, 8.1, 12.5, 8.0]
-sans = [8.2, 7.9, 8.1, 8.0]
-for nom, x in (("avec 12,5", avec), ("sans 12,5", sans)):
-    print(f"{nom} : moyenne {mean(x):.2f}, médiane {median(x):.2f}, étendue {max(x) - min(x):.1f} N·m".replace(".", ","))
+
+torques = [8.2, 7.9, 8.1, 12.5, 8.0]  # N·m
+without_error = [8.2, 7.9, 8.1, 8.0]
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+print("avec la valeur suspecte")
+print("   moyenne", fr(mean(torques)), "; médiane", fr(median(torques)))
+print("sans la valeur suspecte")
+print("   moyenne", fr(mean(without_error)))
+print("   médiane", fr(median(without_error)))
 ```
 
 ![1. Les cinq couples sur une droite de 7,5 à 13 N·m : médiane 8,1, moyenne 8,94 tirée vers 12,5, étendue 4,6. 2. Les quatre couples restants, à l'échelle agrandie dix fois : moyenne et médiane confondues en 8,05, étendue 0,3](img/desc-graphe-ex1.svg)
@@ -535,7 +540,6 @@ On a mesuré 20 diamètres et regroupé les résultats :
 
 1. Calculer la moyenne et la médiane.
 2. Calculer les effectifs cumulés croissants, puis le premier quartile, le troisième quartile et l'écart interquartile.
-3. Approfondissement (seconde) : calculer l'écart type (travailler en centièmes de mm, en écart à 25,00), puis compter les pièces situées entre $\bar{x} - \sigma$ et $\bar{x} + \sigma$.
 
 **Solution**
 
@@ -551,47 +555,34 @@ On a mesuré 20 diamètres et regroupé les résultats :
    - **Troisième quartile.** Les trois quarts de 20 font 15 : $Q_3$ est la 15e valeur. Les rangs 14 à 17 valent 25,01, donc $Q_3 = 25{,}01$ mm.
    - **Interprétation.** L'écart interquartile vaut $25{,}01 - 24{,}99 = 0{,}02$ mm : la moitié centrale des pièces tient dans 2 centièmes.
 
-3. **Écart type (approfondissement).** Somme des carrés des écarts, pondérés par les effectifs :
-
-   $$1 \times 9 + 2 \times 4 + 4 \times 1 + 0 + 4 \times 1 + 2 \times 4 + 1 \times 9 = 42$$
-
-   $$\sigma = \sqrt{\frac{42}{20}} = \sqrt{2{,}1} \approx 1{,}45 \text{ centième} \approx 0{,}0145 \text{ mm}$$
-
-   **Pièces proches du centre.** L'intervalle va de 24,9855 à 25,0145 mm : il contient les valeurs 24,99, 25,00 et 25,01, soit $4 + 6 + 4 = 14$ pièces sur 20, **70 %**.
+**Avec Python.** Le programme écrit la liste déroulée des 20 pièces, puis lit les rangs 5, 10, 11 et 15.
 
 ```python run
-diam = [24.97, 24.98, 24.99, 25.00, 25.01, 25.02, 25.03]
-eff = [1, 2, 4, 6, 4, 2, 1]
-n = sum(eff)
-m = sum(d * e for d, e in zip(diam, eff)) / n
-var = sum(e * (d - m) ** 2 for d, e in zip(diam, eff)) / n
-s = var ** 0.5
-dedans = sum(e for d, e in zip(diam, eff) if abs(d - m) <= s)
-print(f"n = {n}, moyenne = {m:.3f} mm, écart type = {s:.4f} mm".replace(".", ","))
-print(f"entre x̄ − σ et x̄ + σ : {dedans} pièces sur {n} ({dedans / n:.0%})")
+diameters = [24.97, 24.98, 24.99, 25.00, 25.01, 25.02, 25.03]  # mm
+counts = [1, 2, 4, 6, 4, 2, 1]
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+# La liste déroulée : chaque diamètre est répété selon son effectif.
+parts = []
+for i in range(7):
+    parts = parts + [diameters[i]] * counts[i]
+
+# Python numérote à partir de 0 : le rang 5 est parts[4].
+print("moyenne :", fr(sum(parts) / 20), "mm")
+print("médiane :", fr((parts[9] + parts[10]) / 2), "mm")
+print("Q1 :", fr(parts[4]), "mm ; Q3 :", fr(parts[14]), "mm")
 ```
 
-```python run
-import math
-diam = [24.97, 24.98, 24.99, 25.00, 25.01, 25.02, 25.03]
-eff = [1, 2, 4, 6, 4, 2, 1]
-serie = [d for d, e in zip(diam, eff) for _ in range(e)]
-n = len(serie)
-q1 = serie[math.ceil(n / 4) - 1]
-q3 = serie[math.ceil(3 * n / 4) - 1]
-mediane = (serie[n // 2 - 1] + serie[n // 2]) / 2
-print("effectifs cumulés :", [sum(eff[:k + 1]) for k in range(len(eff))])
-print(f"médiane {mediane:.2f} ; Q1 {q1:.2f} ; Q3 {q3:.2f} ; écart interquartile {q3 - q1:.2f} mm".replace(".", ","))
-```
-
-![Histogramme des 20 diamètres de 24,97 à 25,03 mm, effectifs 1, 2, 4, 6, 4, 2, 1 ; moyenne = médiane = 25,00 ; bande de x̄ − σ = 24,9855 à x̄ + σ = 25,0145 contenant les trois barres vertes (14 pièces)](img/desc-graphe-ex2.svg)
+![Diagramme en barres des 20 diamètres de 24,97 à 25,03 mm, effectifs 1, 2, 4, 6, 4, 2, 1 ; moyenne = médiane = 25,00 ; en vert, les barres de Q1 = 24,99 à Q3 = 25,01](img/desc-vingt-pieces.svg)
 
 **Sur le graphe.**
 
-- **Forme.** L'histogramme est symétrique autour de 25,00 : moyenne et médiane sont confondues.
+- **Forme.** Le dessin est symétrique autour de 25,00 : moyenne et médiane sont confondues.
 - **Quartiles.** La 5e pièce est dans la barre 24,99 ($Q_1$), la 15e dans la barre 25,01 ($Q_3$).
-- **Bande orange.** De $\bar{x} - \sigma$ à $\bar{x} + \sigma$, elle contient trois barres vertes : 14 pièces sur 20, soit 70 %.
-- **Interprétation.** Cette forme en cloche et cette proportion proche de 68 % annoncent la [loi normale](loi-normale-echantillonnage.md).
+- **Interprétation.** Les mesures se regroupent autour du centre et deviennent rares sur les bords.
 
 ## Exercice 4 — Les pièces défectueuses de la journée
 
@@ -605,7 +596,7 @@ print(f"médiane {mediane:.2f} ; Q1 {q1:.2f} ; Q3 {q3:.2f} ; écart interquartil
 
 1. Calculer le nombre moyen de défauts par jour.
 2. Calculer les effectifs cumulés croissants, puis la médiane, $Q_1$ et $Q_3$.
-3. Le responsable vise « au plus un défaut par jour, au moins 3 jours sur 4 ». Calculer le pourcentage de jours qui conviennent, puis dire si l'objectif est atteint.
+3. Le responsable vise « au plus un défaut par jour, au moins 3 jours sur 4 ». Calculer la fréquence, en pourcentage, des jours qui conviennent, puis dire si l'objectif est atteint.
 
 **Solution**
 
@@ -614,27 +605,23 @@ print(f"médiane {mediane:.2f} ; Q1 {q1:.2f} ; Q3 {q3:.2f} ; écart interquartil
    - **Médiane.** C'est la moyenne des valeurs de rangs 10 et 11, toutes deux égales à 1 : médiane 1.
    - **Premier quartile.** Son rang est $20 / 4 = 5$. Les rangs 1 à 5 valent 0 : $Q_1 = 0$.
    - **Troisième quartile.** Son rang est 15. Les rangs 13 à 16 valent 2 : $Q_3 = 2$.
-3. **Objectif.** Il y a eu au plus un défaut pendant 12 jours sur 20, soit 60 %. C'est moins que 75 % : l'objectif n'est pas atteint.
+3. **Objectif.** Il y a eu au plus un défaut pendant 12 jours sur 20 : la fréquence est 0,6, soit 60 %. C'est moins que 75 % : l'objectif n'est pas atteint.
+
+**Avec Python.** Le programme calcule les effectifs cumulés un par un, comme dans le tableau.
 
 ```python run
-DEFECTS = [0, 1, 2, 3, 4]
-DAYS = [5, 7, 4, 3, 1]
-TARGET_SHARE = 0.75
+days = [5, 7, 4, 3, 1]  # jours avec 0, 1, 2, 3 et 4 défauts
 
+total = 0
+defects = 0
+for value in range(5):
+    total = total + days[value]
+    defects = defects + value * days[value]
+    share = round(100 * total / 20)
+    print(value, "défaut(s) ou moins :", total, "jours, soit", share, "%")
 
-def fr(value, digits=1):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-series = [d for d, n in zip(DEFECTS, DAYS) for _ in range(n)]
-size = len(series)
-cumulated = [sum(DAYS[:k + 1]) for k in range(len(DAYS))]
-median_value = (series[size // 2 - 1] + series[size // 2]) / 2
-q1 = series[-(-size // 4) - 1]
-q3 = series[-(-3 * size // 4) - 1]
-share = cumulated[1] / size
-print(f"moyenne {fr(sum(series) / size)} défaut par jour ; effectifs cumulés {cumulated}")
-print(f"médiane {fr(median_value, 0)} ; Q1 = {q1} ; Q3 = {q3}")
-print(f"au plus un défaut : {fr(100 * share, 0)} % des jours ; objectif atteint : {'oui' if share >= TARGET_SHARE else 'non'}")
+mean = str(defects / total).replace(".", ",")
+print("moyenne :", mean, "défaut par jour")
 ```
 
 ![Exercice 4 : diagramme en bâtons du nombre de pièces défectueuses par jour, sur 20 jours : 0 défaut 5 jours, 1 défaut 7 jours, 2 défauts 4 jours, 3 défauts 3 jours, 4 défauts 1 jour ; effectifs cumulés 5, 12, 16, 19, 20 ; Q1 = 0, médiane 1, Q3 = 2](img/desc-defauts.svg)
@@ -693,21 +680,21 @@ $$\frac{6\,252{,}5 - 5\,000}{50} = \frac{1\,252{,}5}{50} = 25{,}05 \text{ mm}$$
 
 :::
 
-```python run
-TEAMS = {"matin": (120, 25.02), "après-midi": (80, 24.97)}  # (axes, mean in mm)
-NIGHT_COUNT = 50
-DAY_TARGET = 25.01  # mm
+**Avec Python.** Changez le nombre d'axes de la nuit, puis relancez : avec moins d'axes, la nuit doit s'écarter davantage.
 
+```python run
+night_count = 50  # axes produits la nuit
+target = 25.01    # moyenne voulue sur la journée, en mm
 
 def fr(value, digits=2):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+    return f"{value:.{digits}f}".replace(".", ",")
 
-count = sum(n for n, _ in TEAMS.values())
-total = sum(n * m for n, m in TEAMS.values())
-naive = sum(m for _, m in TEAMS.values()) / len(TEAMS)
-print(f"demi-somme {fr(naive, 3)} mm ; vraie moyenne des {count} axes : {fr(total / count)} mm")
-night_mean = (DAY_TARGET * (count + NIGHT_COUNT) - total) / NIGHT_COUNT
-print(f"moyenne à obtenir par l'équipe de nuit : {fr(night_mean)} mm")
+
+total = 120 * 25.02 + 80 * 24.97
+print("moyenne des 200 axes :", fr(total / 200), "mm")
+
+night_sum = target * (200 + night_count) - total
+print("moyenne à obtenir la nuit :", fr(night_sum / night_count), "mm")
 ```
 
 ![Exercice 5 : la moyenne de la journée est le point d'équilibre ; chaque équipe est un poids placé à sa moyenne, de hauteur proportionnelle à son nombre de pièces : matin : 120 pièces à 25,02 mm, après-midi : 80 pièces à 24,97 mm, nuit : 50 pièces à 25,05 mm ; journée : 25,01 mm ; matin + après-midi : 25,00 mm](img/desc-equipes.svg)
@@ -729,8 +716,8 @@ print(f"moyenne à obtenir par l'équipe de nuit : {fr(night_mean)} mm")
 - Machine B : 40,09 · 39,92 · 40,05 · 39,98 · 40,06 mm
 
 1. Calculer la moyenne, la médiane, les quartiles et l'étendue de chaque machine, puis tracer les deux boîtes à moustaches face à la tolérance.
-2. Dire si les 10 pièces sont conformes, puis expliquer si ce résultat suffit pour choisir une machine.
-3. Approfondissement (seconde) : calculer l'écart type de chaque machine. En pratique, presque toutes les pièces tombent à moins de $3\sigma$ de la moyenne (on le justifiera avec la [loi normale](loi-normale-echantillonnage.md)). Calculer $\bar{x} - 3\sigma$ et $\bar{x} + 3\sigma$ pour chaque machine, puis choisir la machine qui respecte la tolérance.
+2. Dire si les 10 pièces sont conformes.
+3. Choisir la machine la plus sûre pour cette cote. Justifier avec l'étendue et l'écart interquartile.
 
 ![Une cote de 40,00 ± 0,10 mm (de 39,90 à 40,10 mm), produite par deux centres d'usinage A et B ; on mesure 5 pièces sur chacun au pied à coulisse. A : 40,02 ; 39,97 ; 40,01 ; 39,99 ; 40,01. B : 40,09 ; 39,92 ; 40,05 ; 39,98 ; 40,06](img/desc-pivot.svg)
 
@@ -750,60 +737,43 @@ print(f"moyenne à obtenir par l'équipe de nuit : {fr(night_mean)} mm")
 
    ![Les boîtes à moustaches des machines A et B entre les limites de tolérance 39,90 et 40,10 mm : A, de 39,97 à 40,02, boîte de 39,99 à 40,01 ; B, de 39,92 à 40,09, boîte de 39,98 à 40,06](img/desc-graphe-ex3-boites.svg)
 
-   La boîte de A est étroite (0,02 mm) et loin des limites ; celle de B est quatre fois plus large (0,08 mm) et ses moustaches touchent presque les deux limites.
+   **Sur le graphe.**
 
-   **Écart type (approfondissement).** Pour A, $\sigma_A \approx 0{,}018$ mm (exemple travaillé). Pour B, écarts à 40,02 : +0,07, −0,10, +0,03, −0,04, +0,04. Somme des carrés :
+   - **Traits des limites.** Ce sont les bords de la tolérance, 39,90 et 40,10 mm.
+   - **Machine A.** La boîte est étroite (0,02 mm) et loin des limites.
+   - **Machine B.** La boîte est quatre fois plus large (0,08 mm), et ses moustaches touchent presque les deux limites.
 
-   $$0{,}0049 + 0{,}0100 + 0{,}0009 + 0{,}0016 + 0{,}0016 = 0{,}0190$$
+2. **Conformité.** Les 10 pièces sont entre 39,90 et 40,10 mm : elles sont toutes conformes.
+3. **Choix : la machine A.** La conformité des 10 pièces ne suffit pas pour choisir, car celles de B frôlent les deux limites (39,92 et 40,09).
 
-   $$\sigma_B = \sqrt{\frac{0{,}0190}{5}} = \sqrt{0{,}0038} \approx 0{,}062 \text{ mm}$$
+   - **Centre.** Les moyennes sont presque égales : 40,00 et 40,02 mm.
+   - **Étendue.** 0,05 mm pour A, 0,17 mm pour B.
+   - **Écart interquartile.** 0,02 mm pour A, 0,08 mm pour B : quatre fois plus.
+   - **Interprétation.** C'est la dispersion qui fait la différence. Si B continue ainsi, une de ses prochaines pièces risque de sortir de la tolérance.
 
-2. **Conformité.** Les 10 pièces sont entre 39,90 et 40,10 : toutes conformes. Cela ne suffit pas pour choisir : les pièces de B frôlent les deux limites (39,92 et 40,09).
-
-   - **Centre.** Les moyennes sont presque égales.
-   - **Dispersion.** Étendue 0,17 mm pour B contre 0,05 mm pour A ; écart interquartile 0,08 mm contre 0,02 mm ; σ 3,5 fois plus grand pour B.
-   - **Interprétation.** C'est la dispersion qui fait la différence entre les deux machines.
-
-3. **Zone à ±3σ (approfondissement).**
-
-   $$A : 40{,}00 \pm 3 \times 0{,}018 \text{, de } 39{,}946 \text{ à } 40{,}054 \text{ mm}$$
-
-   $$B : 40{,}02 \pm 3 \times 0{,}062 \text{, de } 39{,}835 \text{ à } 40{,}205 \text{ mm}$$
-
-   La zone de A tient largement dans la tolérance. Celle de B déborde des deux côtés : sur une série, B produira des pièces trop petites **et** trop grandes, même si les 5 premières étaient bonnes.
+**Avec Python.** Le programme range les mesures, puis lit les rangs 2 et 4 : ce sont les deux quartiles.
 
 ```python run
-from statistics import mean, pstdev
-machines = {"A": [40.02, 39.97, 40.01, 39.99, 40.01],
-            "B": [40.09, 39.92, 40.05, 39.98, 40.06]}
-for nom, x in machines.items():
-    m, s = mean(x), pstdev(x)
-    bas, haut = m - 3 * s, m + 3 * s
-    ok = 39.90 <= bas and haut <= 40.10
-    print(f"{nom} : moyenne {m:.3f}, σ {s:.4f}, ±3σ de {bas:.3f} à {haut:.3f} -> {'dans' if ok else 'hors'} tolérance".replace(".", ","))
+machine_a = [40.02, 39.97, 40.01, 39.99, 40.01]  # mm
+machine_b = [40.09, 39.92, 40.05, 39.98, 40.06]
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+def describe(name, parts):
+    parts = sorted(parts)
+    spread = parts[4] - parts[0]
+    middle = parts[3] - parts[1]
+    print(name, ": moyenne", fr(sum(parts) / 5), "; étendue", fr(spread))
+    print("   Q1", fr(parts[1]), "; Q3", fr(parts[3]), "; écart", fr(middle))
+
+
+describe("A", machine_a)
+describe("B", machine_b)
 ```
 
-```python run
-import math
-from statistics import mean, pstdev
-machines = {"A": [40.02, 39.97, 40.01, 39.99, 40.01],
-            "B": [40.09, 39.92, 40.05, 39.98, 40.06]}
-for nom, x in machines.items():
-    r = sorted(x)
-    q1, me, q3 = r[math.ceil(len(r) / 4) - 1], r[len(r) // 2], r[math.ceil(3 * len(r) / 4) - 1]
-    print(f"{nom} : Q1 {q1:.2f}, médiane {me:.2f}, Q3 {q3:.2f}, écart interquartile {q3 - q1:.2f}, étendue {r[-1] - r[0]:.2f} mm".replace(".", ","))
-```
-
-![Les mesures des machines A et B sur une droite de 39,80 à 40,22 mm, avec les limites de tolérance 39,90 et 40,10 en rouge : la zone x̄ ± 3σ de A (39,946 à 40,054) est dans la tolérance, celle de B (39,835 à 40,205) déborde des deux côtés](img/desc-graphe-ex3.svg)
-
-**Sur le graphe.**
-
-- **Traits rouges.** Ce sont les limites de tolérance.
-- **Machine A.** Ses points sont groupés autour de 40,00 ; leur cadre à ±3σ reste loin des limites.
-- **Machine B.** Ses points sont étalés de 39,92 à 40,09 ; leur cadre à ±3σ traverse les deux traits rouges.
-- **Interprétation.** C'est là, hors des limites, que tomberont les futurs rebuts de B.
-
-**Décision : on usine la cote 40,00 ± 0,10 sur la machine A (zone à ±3σ de 39,946 à 40,054 mm, dans la tolérance) ; la machine B (σ ≈ 0,062 mm, zone de 39,835 à 40,205 mm) est réservée aux cotes larges et part en contrôle (jeux, usure de broche) avant toute cote serrée.**
+**Décision : on usine la cote 40,00 ± 0,10 sur la machine A ; la machine B est gardée pour des pièces moins précises, et on fait vérifier son réglage.**
 
 ## Exercice 7 — Quand changer l'outil qui s'use ? (exercice pivot : production)
 
@@ -826,7 +796,7 @@ for nom, x in machines.items():
 1. Calculer la moyenne et l'étendue de chaque prélèvement. Toutes les pièces mesurées sont-elles conformes ?
 2. Montrer que la moyenne $m(t)$ est une fonction affine du temps, et donner son expression.
 3. Dans chaque prélèvement, les pièces restent à au plus 0,02 mm de la moyenne. En supposant que l'usure continue au même rythme, à quel instant la plus grosse pièce atteindra-t-elle 20,05 mm ?
-4. Le régleur peut recentrer l'outil à tout moment, ce qui ramène la moyenne à 19,98 mm. À quelle mesure doit-il le faire pour ne jamais atteindre la limite de 20,05 mm ?
+4. Le régleur peut **recentrer** l'outil, c'est-à-dire corriger sa position : la moyenne revient à 19,98 mm. À quelle mesure doit-il le faire pour ne jamais atteindre la limite de 20,05 mm ?
 
 **Solution**
 
@@ -882,30 +852,25 @@ $$\frac{20{,}05 - 19{,}98 - 0{,}02}{0{,}01} = \frac{0{,}05}{0{,}01} = 5 \text{ h
 
 :::
 
-```python run
-SAMPLES = [
-    [19.97, 19.99, 19.98, 19.96, 20.00],
-    [19.99, 19.97, 20.01, 19.99, 19.99],
-    [20.00, 20.02, 19.98, 20.01, 19.99],
-    [20.01, 20.03, 19.99, 20.02, 20.00],
-    [20.03, 20.01, 20.02, 20.04, 20.00],
-]
-LOWER, UPPER = 19.95, 20.05  # mm, tolerance
-HALF_SPREAD = 0.02           # mm, pieces around the mean
+**Avec Python.** Le programme avance heure par heure jusqu'à ce que la plus grosse pièce atteigne la limite. Changez l'usure de 0.01 mm par heure, puis relancez.
 
+```python run
+wear = 0.01        # usure, en mm par heure
+half_width = 0.02  # écart maximal d'une pièce à la moyenne, en mm
+upper_limit = 20.05
 
 def fr(value, digits=2):
     return f"{value:.{digits}f}".replace(".", ",")
 
-means = [sum(s) / len(s) for s in SAMPLES]
-for hour, (sample, m) in enumerate(zip(SAMPLES, means)):
-    ok = all(LOWER <= x <= UPPER for x in sample)
-    print(f"{hour} h : moyenne {fr(m)} mm, étendue {fr(max(sample) - min(sample))} mm, conformes : {'oui' if ok else 'non'}")
-steps = {round(b - a, 4) for a, b in zip(means, means[1:])}
-slope, start = steps.pop(), means[0]
-print(f"accroissement constant : {'oui' if not steps else 'non'} ; m(t) = {fr(start)} + {fr(slope)} t")
-limit = (UPPER - HALF_SPREAD - start) / slope
-print(f"la plus grosse pièce atteint {fr(UPPER)} mm à t = {fr(limit, 1)} h")
+
+hour = 0
+largest = 19.98 + half_width
+while round(largest, 4) < upper_limit:
+    print(hour, "h : plus grosse pièce", fr(largest), "mm")
+    hour = hour + 1
+    largest = largest + wear
+
+print("limite de", fr(upper_limit), "mm atteinte à", hour, "h")
 ```
 
 ![Exercice 7 : moyennes horaires, de 19,98 mm à 0 h à 20,02 mm à 4 h, alignées sur la droite m(t) = 19,98 + 0,01 t ; les pièces restent à 0,02 mm au plus de la moyenne (bande bleue) ; le haut de la bande, m(t) + 0,02, atteint le maxi 20,05 mm à t = 5 h](img/desc-derive-graphe.svg)
@@ -915,7 +880,7 @@ print(f"la plus grosse pièce atteint {fr(UPPER)} mm à t = {fr(limit, 1)} h")
 - **Points violets.** Les cinq moyennes sont alignées : c'est la droite de la fonction affine $m$, prolongée en pointillé après 4 h.
 - **Bande bleue.** Elle contient les pièces, à 0,02 mm au plus de la moyenne ; son bord haut, $m(t) + 0{,}02$, monte avec l'usure.
 - **Point orange.** Le bord haut touche la limite rouge de 20,05 mm à $t = 5$ h.
-- **Interprétation.** Partir de 19,98 mm, sous la cote nominale, laisse à l'outil le temps de s'user avant de sortir de la tolérance.
+- **Interprétation.** Partir de 19,98 mm, sous la cote de 20,00 mm, laisse à l'outil le temps de s'user avant de sortir de la tolérance.
 
 **Décision : on recentre l'outil toutes les 4 heures, à chaque prélèvement de 4 h, pour ramener la moyenne à 19,98 mm ; les pièces ne dépassent jamais 20,04 mm.**
 
@@ -948,6 +913,8 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
 
 ## L'essentiel
 
+- La fréquence :
+  - $\boldsymbol{\text{fréquence} = \dfrac{\text{effectif}}{\text{effectif total}}}$
 - Le centre d'une série :
   - $\boldsymbol{\bar{x} = \dfrac{x_1 + \cdots + x_n}{n}}$
   - la moyenne est le point d'équilibre
@@ -956,30 +923,30 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
   - $\boldsymbol{\text{étendue} = x_{\max} - x_{\min}}$
   - $\boldsymbol{Q_3 - Q_1}$
   - quartiles : des valeurs de la série, au quart et aux trois quarts de la série rangée ; la boîte à moustaches les montre avec la médiane, le minimum et le maximum
-  - en seconde, l'écart type σ : le côté du carré moyen des écarts
 - Image mentale : la moyenne est le point où la règle tient en équilibre, la boîte à moustaches montre où se tient la moitié centrale des masses.
-- En GMP : décrire un lot contrôlé, repérer une erreur de saisie, comparer deux machines.
+- À quoi cela sert : décrire un lot contrôlé, repérer une erreur de saisie, comparer deux machines.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
+| Donner la part d'une valeur | fréquence = effectif ÷ effectif total | Les formules, exercice 4 |
 | Trouver le centre d'une série | $\bar{x} = \frac{x_1 + \cdots + x_n}{n}$ | Les formules, exercice 1 |
 | Trouver la valeur du milieu | médiane : trier, prendre le milieu | Les formules, exercice 1 |
 | Mesurer la dispersion rapidement | étendue = max − min | Les formules, exercice 1 |
 | Décrire la moitié centrale | quartiles $Q_1$, $Q_3$, boîte à moustaches | Les formules, exercices 3 et 4 |
-| Mesurer la dispersion finement (seconde) | écart type $\sigma$ | Approfondissement, exemple travaillé |
 | Repérer une valeur aberrante | comparer moyenne et médiane | Exercice 2 |
-| Traiter un tableau d'effectifs | pondérer chaque valeur par son effectif | Exercices 3 et 4 |
+| Calculer une moyenne dans un tableau | multiplier chaque valeur par son effectif | Les formules, exercice 4 |
+| Lire une médiane ou un quartile dans un tableau | effectifs cumulés, puis le rang | Les formules, exercices 3 et 4 |
 | Regrouper plusieurs moyennes | pondérer chaque moyenne par son effectif | Exercice 5 |
-| Choisir une machine | moyenne **et** dispersion : boîtes à moustaches, zone à ±3σ | Exercice 6 |
+| Choisir une machine | moyenne **et** dispersion : boîtes à moustaches | Exercice 6 |
 | Suivre l'usure d'un outil | moyennes horaires sur une droite affine | Exercice 7 |
 
 # Ressources et liens
 
 ## Sources du cours
 
-- [J.-P. Lenoir, *Statistique descriptive*, université Paris-Saclay](https://www.imo.universite-paris-saclay.fr/~pierre.pansu/web_ifips/Statistique_descriptive_ch1.pdf) : preuves « La moyenne équilibre les écarts », « La moyenne avec les effectifs », « La médiane coupe la série en deux », « Le rang des quartiles », « La variance par les carrés ».
+- [J.-P. Lenoir, *Statistique descriptive*, université Paris-Saclay](https://www.imo.universite-paris-saclay.fr/~pierre.pansu/web_ifips/Statistique_descriptive_ch1.pdf) : preuves « La somme des fréquences vaut 1 », « La moyenne équilibre les écarts », « La moyenne avec les effectifs », « La médiane coupe la série en deux », « Le rang des quartiles ».
 
 ## Vidéos et liens
 
@@ -987,6 +954,5 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
 - [Vidéo — Jaicompris : Calculer la médiane d'une série statistique et l'interpréter](https://www.youtube.com/watch?v=8eqc7rqGQks)
 - [YouTube — moyenne, médiane, étendue (3ème)](https://www.youtube.com/results?search_query=moyenne+m%C3%A9diane+%C3%A9tendue+3%C3%A8me+cours)
 - [YouTube — quartiles et boîte à moustaches (3ème)](https://www.youtube.com/results?search_query=quartiles+bo%C3%AEte+%C3%A0+moustaches+3%C3%A8me)
-- [YouTube — écart type et variance (seconde)](https://www.youtube.com/results?search_query=%C3%A9cart-type+variance+seconde+cours)
 - [YouTube — moyenne pondérée par les effectifs](https://www.youtube.com/results?search_query=moyenne+pond%C3%A9r%C3%A9e+effectifs+statistiques)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
