@@ -35,6 +35,7 @@
       "label": "Site pédagogique (complément)",
       "domains": [
         "bibmath.net", "demonstrations-mathematiques.com", "acadomia.fr", "mathformulas.in", "mathreference.org",
+        "maths-et-tiques.fr", "jaicompris.com", "khanacademy.org",
         "youtube.com", "freecodecamp.org", "w3schools.com", "openclassrooms.com", "roadmap.sh", "leetcode.com", "codewars.com", "zestedesavoir.com", "fun-mooc.fr", "arxiv.org"
       ],
       "sufficient": false
