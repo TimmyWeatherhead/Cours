@@ -9817,6 +9817,34 @@
         "findings": "Aucun bloc Python modifié ; valeurs du tableur retrouvées hors du cours avec statistics.quantiles, méthode inclusive.",
         "fingerprint": "9a05e195faf3",
         "invariants": "1a0433a9f1bd"
+      },
+      {
+        "agent": "schemas",
+        "pass": 10,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Aucun dessin modifié : seuls des énoncés ont été réécrits ; les figures des exercices 6 et 7 gardent les mêmes valeurs.",
+        "fingerprint": "3d3f1ce02bb6",
+        "invariants": "67e49bb37a07",
+        "drawings": "7552fb0fe2ae"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Cinq questions et énoncés 2, 4, 5, 6 et 7 réécrits pour dire ce qu'il faut rendre. Valeurs des cinq questions recalculées : médiane 7, moyennes 11 puis 17, étendues 26 puis 56, moyenne de classe 14, quartiles 5 et 11, 6 pièces.",
+        "fingerprint": "3d3f1ce02bb6",
+        "invariants": "67e49bb37a07"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Aucun programme modifié par la réécriture des énoncés.",
+        "fingerprint": "3d3f1ce02bb6",
+        "invariants": "67e49bb37a07"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [

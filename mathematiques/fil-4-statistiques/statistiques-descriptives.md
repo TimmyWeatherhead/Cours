@@ -486,7 +486,7 @@ print(f"étendue {fr(max(THICKNESSES) - min(THICKNESSES))} mm")
 Une visseuse produit des couples de serrage mesurés (N·m) : 8,2 · 7,9 · 8,1 · 12,5 · 8,0.
 
 1. Calculer la moyenne, la médiane et l'étendue.
-2. La valeur 12,5 est une erreur de saisie. Recalculer sans elle. Que remarque-t-on ?
+2. La valeur 12,5 est une erreur de saisie. Recalculer les trois indicateurs sans elle, puis dire lequel change le moins.
 
 **Solution**
 
@@ -605,7 +605,7 @@ print(f"médiane {mediane:.2f} ; Q1 {q1:.2f} ; Q3 {q3:.2f} ; écart interquartil
 
 1. Calculer le nombre moyen de défauts par jour.
 2. Calculer les effectifs cumulés croissants, puis la médiane, $Q_1$ et $Q_3$.
-3. Le responsable vise « au plus un défaut par jour, au moins 3 jours sur 4 ». L'objectif est-il atteint ?
+3. Le responsable vise « au plus un défaut par jour, au moins 3 jours sur 4 ». Calculer le pourcentage de jours qui conviennent, puis dire si l'objectif est atteint.
 
 **Solution**
 
@@ -651,7 +651,7 @@ print(f"au plus un défaut : {fr(100 * share, 0)} % des jours ; objectif atteint
 
 **Énoncé.** Un tour produit des axes de diamètre visé 25,00 mm. L'équipe du matin a produit 120 axes, de diamètre moyen 25,02 mm ; l'équipe de l'après-midi 80 axes, de diamètre moyen 24,97 mm.
 
-1. Un technicien annonce : « la moyenne des deux équipes vaut $(25{,}02 + 24{,}97) / 2 = 24{,}995$ mm ». Pourquoi est-ce faux ? Calculer la vraie moyenne des 200 axes.
+1. Un technicien annonce : « la moyenne des deux équipes vaut $(25{,}02 + 24{,}97) / 2 = 24{,}995$ mm ». C'est faux. Calculer la vraie moyenne des 200 axes, puis expliquer l'erreur du technicien.
 2. L'équipe de nuit va produire 50 axes. Quel diamètre moyen doit-elle obtenir pour que la moyenne des 250 axes de la journée vaille 25,01 mm ?
 
 **Solution**
@@ -729,8 +729,8 @@ print(f"moyenne à obtenir par l'équipe de nuit : {fr(night_mean)} mm")
 - Machine B : 40,09 · 39,92 · 40,05 · 39,98 · 40,06 mm
 
 1. Calculer la moyenne, la médiane, les quartiles et l'étendue de chaque machine, puis tracer les deux boîtes à moustaches face à la tolérance.
-2. Les 10 pièces sont-elles conformes ? Cela suffit-il à juger les machines ?
-3. Approfondissement (seconde) : calculer l'écart type de chaque machine. En pratique, presque toutes les pièces tombent à moins de $3\sigma$ de la moyenne (on le justifiera avec la [loi normale](loi-normale-echantillonnage.md)). Calculer $\bar{x} - 3\sigma$ et $\bar{x} + 3\sigma$ pour chaque machine et conclure.
+2. Dire si les 10 pièces sont conformes, puis expliquer si ce résultat suffit pour choisir une machine.
+3. Approfondissement (seconde) : calculer l'écart type de chaque machine. En pratique, presque toutes les pièces tombent à moins de $3\sigma$ de la moyenne (on le justifiera avec la [loi normale](loi-normale-echantillonnage.md)). Calculer $\bar{x} - 3\sigma$ et $\bar{x} + 3\sigma$ pour chaque machine, puis choisir la machine qui respecte la tolérance.
 
 ![Une cote de 40,00 ± 0,10 mm (de 39,90 à 40,10 mm), produite par deux centres d'usinage A et B ; on mesure 5 pièces sur chacun au pied à coulisse. A : 40,02 ; 39,97 ; 40,01 ; 39,99 ; 40,01. B : 40,09 ; 39,92 ; 40,05 ; 39,98 ; 40,06](img/desc-pivot.svg)
 
@@ -758,7 +758,7 @@ print(f"moyenne à obtenir par l'équipe de nuit : {fr(night_mean)} mm")
 
    $$\sigma_B = \sqrt{\frac{0{,}0190}{5}} = \sqrt{0{,}0038} \approx 0{,}062 \text{ mm}$$
 
-2. **Conformité.** Les 10 pièces sont entre 39,90 et 40,10 : toutes conformes. Mais les pièces de B frôlent les deux limites (39,92 et 40,09).
+2. **Conformité.** Les 10 pièces sont entre 39,90 et 40,10 : toutes conformes. Cela ne suffit pas pour choisir : les pièces de B frôlent les deux limites (39,92 et 40,09).
 
    - **Centre.** Les moyennes sont presque égales.
    - **Dispersion.** Étendue 0,17 mm pour B contre 0,05 mm pour A ; écart interquartile 0,08 mm contre 0,02 mm ; σ 3,5 fois plus grand pour B.
@@ -826,7 +826,7 @@ for nom, x in machines.items():
 1. Calculer la moyenne et l'étendue de chaque prélèvement. Toutes les pièces mesurées sont-elles conformes ?
 2. Montrer que la moyenne $m(t)$ est une fonction affine du temps, et donner son expression.
 3. Dans chaque prélèvement, les pièces restent à au plus 0,02 mm de la moyenne. En supposant que l'usure continue au même rythme, à quel instant la plus grosse pièce atteindra-t-elle 20,05 mm ?
-4. Le régleur peut recentrer l'outil à tout moment, ce qui ramène la moyenne à 19,98 mm. Quand doit-il le faire ?
+4. Le régleur peut recentrer l'outil à tout moment, ce qui ramène la moyenne à 19,98 mm. À quelle mesure doit-il le faire pour ne jamais atteindre la limite de 20,05 mm ?
 
 **Solution**
 
@@ -923,20 +923,27 @@ print(f"la plus grosse pièce atteint {fr(UPPER)} mm à t = {fr(limit, 1)} h")
 
 ## Cinq questions pour vérifier
 
-Répondez sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
 
-1. On mesure 4 · 9 · 5 · 30 · 7. Une élève annonce : « la médiane est 5 ». Quelle est son erreur ? Quelle est la bonne réponse ?
-2. Dans cette série, on remplace 30 par 60. Parmi la moyenne, la médiane et l'étendue, lesquelles changent ? Répondez d'abord sans calculer.
-3. Un groupe de 10 élèves a 12 de moyenne, un groupe de 20 élèves a 15 de moyenne. Quelle est la moyenne des 30 élèves ?
-4. Huit temps d'attente au poste A, en minutes : 3 · 5 · 6 · 8 · 9 · 11 · 12 · 15. Au poste B, la médiane est la même, avec un premier quartile de 8 et un troisième quartile de 9. Trouvez $Q_1$ et $Q_3$ au poste A. Quel poste est le plus régulier ?
-5. Question d'un autre cours : 15 % des 40 pièces d'un lot sont à refaire. Combien de pièces cela fait-il ?
+1. Cinq joueurs ont marqué 4, 9, 5, 30 et 7 points. Léa affirme : « La médiane est 5 points. » Vrai ou faux ? Justifiez en donnant la médiane.
+2. On corrige une erreur : le joueur qui avait 30 points en a en réalité 60. Pour chacun de ces nombres, écrivez « change » ou « ne change pas » : la moyenne, la médiane, l'étendue. Expliquez chaque réponse en une phrase.
+3. Dans une classe de 30 élèves, 10 élèves ont une moyenne de 12 et les 20 autres ont une moyenne de 15. Calculez la moyenne de toute la classe.
+4. On a chronométré 8 clients à la caisse A. Voici leurs temps d'attente, déjà rangés, en minutes : 3, 5, 6, 8, 9, 11, 12 et 15.
+   - **Question a.** Donnez le premier et le troisième quartile de la caisse A.
+   - **Question b.** À la caisse B, le premier quartile est 8 minutes et le troisième 9 minutes. À quelle caisse les temps d'attente sont-ils les plus réguliers ? Justifiez par un calcul.
+5. Cette question vient du cours sur la proportionnalité. Un lot contient 40 pièces, et 15 % de ces pièces sont à refaire. Combien de pièces faut-il refaire ?
 
 **Solution**
 
-1. **Médiane 7.** Elle a pris la valeur du milieu sans ranger la liste. Rangées, les valeurs sont 4 · 5 · **7** · 9 · 30. À revoir : [La médiane](#la-mediane).
-2. **La moyenne et l'étendue changent, pas la médiane.** La moyenne passe de 11 (55 divisé par 5) à 17 (85 divisé par 5), l'étendue de 26 à 56. La valeur du milieu reste 7. À revoir : [La médiane, la valeur du milieu](#la-mediane-la-valeur-du-milieu).
+1. **Faux : la médiane est 7 points.** Léa a pris la valeur du milieu sans ranger la liste. Rangées, les valeurs sont 4, 5, **7**, 9 et 30. À revoir : [La médiane](#la-mediane).
+2. **La moyenne et l'étendue changent, la médiane ne change pas.** À revoir : [La médiane, la valeur du milieu](#la-mediane-la-valeur-du-milieu).
+   - **Moyenne.** La somme augmente : la moyenne passe de 11 (55 divisé par 5) à 17 (85 divisé par 5).
+   - **Médiane.** La valeur du milieu reste 7.
+   - **Étendue.** Le maximum augmente : l'étendue passe de 26 à 56.
 3. **Moyenne 14.** On compte chaque groupe autant de fois que son effectif : 10 fois 12 plus 20 fois 15 font 420, et 420 divisé par 30 donne 14. La réponse 13,5 oublie les effectifs. À revoir : le piège n°4 dans [Pièges classiques](#pieges-classiques).
-4. **Quartiles 5 et 11 minutes ; le poste B est le plus régulier.** Le quart de 8 est 2 et les trois quarts font 6 : on lit les 2e et 6e valeurs. L'écart interquartile vaut 6 minutes au poste A et 1 minute au poste B. À revoir : [L'étendue, les quartiles et la boîte à moustaches](#l-etendue-les-quartiles-et-la-boite-a-moustaches).
+4. **Quartiles 5 et 11 minutes ; la caisse B est la plus régulière.** À revoir : [L'étendue, les quartiles et la boîte à moustaches](#l-etendue-les-quartiles-et-la-boite-a-moustaches).
+   - **Réponse a.** Le quart de 8 est 2 et les trois quarts font 6 : on lit les 2e et 6e valeurs, 5 et 11.
+   - **Réponse b.** L'écart interquartile vaut 6 minutes à la caisse A et 1 minute à la caisse B. Le plus petit écart montre les temps les plus réguliers.
 5. **6 pièces.** 15 % de 40, c'est 0,15 fois 40, soit 6. À revoir : [proportionnalité](../fil-1-linearite/proportionnalite-fonctions.md).
 
 ## L'essentiel
