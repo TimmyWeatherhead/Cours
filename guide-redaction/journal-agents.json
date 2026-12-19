@@ -10221,6 +10221,88 @@
         "findings": "Phrase avant le programme de l'exercice 3 relue : elle correspond au code.",
         "fingerprint": "4558c92dd9d8",
         "invariants": "e53304bd0089"
+      },
+      {
+        "agent": "prof",
+        "pass": 15,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Partie sur l'histogramme ajoutée avec les 26 élèves déjà connus, une seule nouveauté : la classe. Exercice 4 remplacé : largeur, borne, tracé, fréquences, classe de la médiane.",
+        "fingerprint": "7a25e5fa05cd",
+        "invariants": "50dde1efd695"
+      },
+      {
+        "agent": "sources",
+        "pass": 8,
+        "date": "2026-12-19",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ligne du programme complétée : effectifs, fréquences et histogramme sont dans le programme du cycle 4 (2020) ; « classes de même amplitude » dans les attendus de fin de 3e.",
+        "fingerprint": "7a25e5fa05cd",
+        "invariants": "50dde1efd695"
+      },
+      {
+        "agent": "schemas",
+        "pass": 18,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Deux histogrammes créés et regardés à l'écran : hauteurs 6, 10, 7, 3 et 3, 8, 12, 10, 5, 2, rectangles jointifs, bornes sous les traits, classes refusées en orange.",
+        "fingerprint": "7a25e5fa05cd",
+        "invariants": "50dde1efd695",
+        "drawings": "02115e2c1708"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 31,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Exercice 4 : 23/40 = 57,5 %, 5/40 = 12,5 %, cumuls 3, 11, 23, 33, 38, 40. Leçon : 23, 38, 27 et 12 %, total 26.",
+        "fingerprint": "7a25e5fa05cd",
+        "invariants": "50dde1efd695"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 32,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Aucune démonstration ajoutée : la partie sur l'histogramme ne contient pas de formule à prouver. Les autres sont inchangées.",
+        "fingerprint": "7a25e5fa05cd",
+        "invariants": "50dde1efd695"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 33,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contre-calcul de l'exercice 4 sur les 40 mesures une par une : mêmes fréquences, et les mesures de rangs 20 et 21 valent 19,99 mm, dans la classe annoncée.",
+        "fingerprint": "7a25e5fa05cd",
+        "invariants": "50dde1efd695"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 31,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Nouveau programme passé dans tools/check_python.py : aucune erreur ni avertissement.",
+        "fingerprint": "7a25e5fa05cd",
+        "invariants": "50dde1efd695"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 32,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Sortie comparée au tableau de l'exercice 4 : 3, 8, 12, 10, 5 et 2. Essai avec la largeur 4 : 11, 22 et 7.",
+        "fingerprint": "7a25e5fa05cd",
+        "invariants": "50dde1efd695"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 33,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Code relu : deux boucles simples, lignes de 78 caractères au plus. La largeur doit rester positive ; le texte propose 4.",
+        "fingerprint": "7a25e5fa05cd",
+        "invariants": "50dde1efd695"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [

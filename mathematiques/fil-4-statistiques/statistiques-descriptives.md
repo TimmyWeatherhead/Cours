@@ -4,19 +4,19 @@ titre: Statistiques descriptives : moyenne, médiane, quartiles
 niveau: debutant
 classe: 3ème
 filiere: [collège]
-tags: [3eme, statistiques, moyenne, médiane, quartiles, boîte à moustaches, contrôle qualité]
+tags: [3eme, statistiques, moyenne, médiane, quartiles, boîte à moustaches, histogramme, contrôle qualité]
 ordre: 1
 resume: Décrire une série de mesures par quelques nombres : le centre (moyenne, médiane) et la dispersion (étendue, quartiles, boîte à moustaches). C'est le premier outil pour comparer deux classes, deux équipes ou deux machines.
 ---
 
 > **Fil rouge 4 (incertitude & statistiques)** · **Point de départ du fil** · **Sert à** : [probabilités simples](probabilites-simples.md), [loi normale](loi-normale-echantillonnage.md), [estimation et tests](estimation-tests-hypothese.md), [contrôle d'une production](msp-capabilite.md), [incertitude de mesure](../fil-7-dimensionnel/incertitude-gum-budget.md) (fil 7)
 
-> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · organisation et gestion de données : moyenne, médiane, étendue ; les effectifs cumulés, les quartiles et la boîte à moustaches sont au programme de 3e à partir de la rentrée 2028
+> **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · organisation et gestion de données : effectifs, fréquences, histogramme, moyenne, médiane, étendue ; les effectifs cumulés, les quartiles et la boîte à moustaches sont au programme de 3e à partir de la rentrée 2028
 
 **À la fin de ce cours, vous saurez :**
 
 - calculer une fréquence, une moyenne et une médiane, même dans un tableau d'effectifs (exercices 1, 3, 4 et 5) ;
-- mesurer la dispersion d'une série avec l'étendue et les quartiles (exercices 1, 3, 4 et 6) ;
+- montrer la dispersion d'une série avec un histogramme, et la mesurer avec l'étendue et les quartiles (exercices 1, 3, 4 et 6) ;
 - repérer une valeur suspecte et comparer deux productions (exercices 2 et 6).
 
 **Par où passer :**
@@ -146,6 +146,31 @@ $$\frac{n_1 + n_2 + \cdots + n_k}{n} = \frac{n}{n} = 1$$
 **Source.** [J.-P. Lenoir, *Statistique descriptive*, cours de probabilités et statistiques, université Paris-Saclay, définition de l'effectif et de la fréquence](https://www.imo.universite-paris-saclay.fr/~pierre.pansu/web_ifips/Statistique_descriptive_ch1.pdf)
 
 :::
+
+## L'histogramme, pour des données regroupées en classes
+
+On demande maintenant aux 26 élèves leur temps de trajet. Presque toutes les réponses sont différentes : un tableau avec une colonne par valeur serait très long. On regroupe donc les temps en **classes**, c'est-à-dire en tranches de même largeur.
+
+| Temps de trajet (min) | $[0\,;\,10[$ | $[10\,;\,20[$ | $[20\,;\,30[$ | $[30\,;\,40[$ | Total |
+|---|---|---|---|---|---|
+| Nombre d'élèves (effectif) | 6 | 10 | 7 | 3 | 26 |
+| Fréquence en % | 23 % | 38 % | 27 % | 12 % | 100 % |
+
+**Lire $[10\,;\,20[$.** Cette classe va de 10 à 20 minutes. Le crochet tourné vers l'intérieur garde 10 ; le crochet tourné vers l'extérieur laisse 20 dehors. Un trajet de 20 minutes exactement se range donc dans la classe suivante, $[20\,;\,30[$.
+
+**Tracer l'histogramme.**
+
+1. Sur l'axe horizontal, on place les bornes des classes : 0, 10, 20, 30 et 40 minutes.
+2. Sur chaque classe, on dessine un rectangle. Sa hauteur est l'effectif de la classe.
+3. Les rectangles se touchent, car les classes se suivent sans trou.
+
+![Histogramme des temps de trajet de 26 élèves, par classes de 10 minutes : 6 élèves de 0 à 10, 10 élèves de 10 à 20, 7 élèves de 20 à 30 et 3 élèves de 30 à 40](img/desc-histogramme.svg)
+
+**Sur le graphe.**
+
+- **Rectangle le plus haut.** La classe $[10\,;\,20[$ réunit 10 élèves : c'est la plus fréquente.
+- **Vérification.** Les hauteurs additionnées redonnent l'effectif total : $6 + 10 + 7 + 3 = 26$.
+- **Interprétation.** On voit d'un coup d'œil où les valeurs se regroupent. En échange, on ne connaît plus le temps exact de chaque élève.
 
 ## La moyenne
 
@@ -380,7 +405,7 @@ flowchart TB
 C'est le **premier maillon du fil rouge 4**. Il mène à un métier : contrôler une production et décider si une machine est bien réglée.
 
 - **Probabilités.** Les [probabilités](probabilites-simples.md) partent des fréquences observées pour prévoir : quelle chance a-t-on de tirer une pièce défectueuse ?
-- **Loi normale.** Après le bac, la [loi normale](loi-normale-echantillonnage.md) décrit les mesures qui se regroupent autour de leur moyenne.
+- **Loi normale.** Après le bac, la [loi normale](loi-normale-echantillonnage.md) décrit les mesures qui se regroupent autour de leur moyenne. Leur histogramme a une forme de cloche.
 - **Contrôle d'une production.** Au BUT, la [maîtrise statistique des procédés](msp-capabilite.md) (MSP) surveille une machine avec quelques pièces mesurées à intervalles réguliers.
 
 # Exemple travaillé
@@ -606,58 +631,75 @@ print("Q1 :", fr(parts[4]), "mm ; Q3 :", fr(parts[14]), "mm")
 - **Quartiles.** La 5e pièce est dans la barre 24,99 ($Q_1$), la 15e dans la barre 25,01 ($Q_3$).
 - **Interprétation.** Les mesures se regroupent autour du centre et deviennent rares sur les bords.
 
-## Exercice 4 — Les pièces défectueuses de la journée
+## Exercice 4 — L'histogramme de 40 axes
 
 **Difficulté : 3/5**
 
-**Énoncé.** Pendant 20 jours, un atelier note chaque soir le nombre de pièces défectueuses sorties d'une presse.
+**Énoncé.** Un contrôleur mesure 40 axes de diamètre prévu 20,00 mm. Il regroupe ses mesures en classes.
 
-| Défauts dans la journée | 0 | 1 | 2 | 3 | 4 |
-|---|---|---|---|---|---|
-| Nombre de jours | 5 | 7 | 4 | 3 | 1 |
+| Diamètre (mm) | Effectif |
+|---|---|
+| $[19{,}94\,;\,19{,}96[$ | 3 |
+| $[19{,}96\,;\,19{,}98[$ | 8 |
+| $[19{,}98\,;\,20{,}00[$ | 12 |
+| $[20{,}00\,;\,20{,}02[$ | 10 |
+| $[20{,}02\,;\,20{,}04[$ | 5 |
+| $[20{,}04\,;\,20{,}06[$ | 2 |
+| Total | 40 |
 
-1. Calculer le nombre moyen de défauts par jour.
-2. Calculer les effectifs cumulés croissants.
-3. Donner la médiane.
-4. Donner le premier et le troisième quartile.
-5. Calculer la fréquence, en pourcentage, des jours avec au plus un défaut.
-6. Le responsable veut « au plus un défaut par jour, au moins 3 jours sur 4 ». L'objectif est-il atteint ? Répondre par oui ou non, et justifier.
+1. Calculer la largeur d'une classe, en mm.
+2. Dans quelle classe se range un axe de 20,00 mm exactement ?
+3. Tracer l'histogramme de cette série.
+4. Calculer la fréquence, en pourcentage, des axes de moins de 20,00 mm.
+5. Un axe est accepté s'il mesure au moins 19,96 mm et moins de 20,04 mm. Calculer la fréquence, en pourcentage, des axes refusés.
+6. Dans quelle classe se trouve la médiane ? Justifier avec les effectifs cumulés.
 
 **Solution**
 
-1. **Moyenne.** Il y a $0 \times 5 + 1 \times 7 + 2 \times 4 + 3 \times 3 + 4 \times 1 = 28$ défauts en 20 jours : $28 / 20 = 1{,}4$ défaut par jour.
-2. **Effectifs cumulés.** 5 ; 12 ; 16 ; 19 ; 20.
-3. **Médiane.** C'est la moyenne des valeurs de rangs 10 et 11, toutes deux égales à 1 : la médiane est 1.
-4. **Quartiles.** On calcule leur rang, puis on lit la valeur.
-   - **Premier quartile.** Son rang est $20 / 4 = 5$. Les rangs 1 à 5 valent 0 : $Q_1 = 0$.
-   - **Troisième quartile.** Son rang est 15. Les rangs 13 à 16 valent 2 : $Q_3 = 2$.
-5. **Fréquence.** Il y a eu au plus un défaut pendant 12 jours sur 20 : la fréquence est 0,6, soit 60 %.
-6. **Non.** 3 jours sur 4, c'est 75 % des jours. Or 60 % est plus petit que 75 %.
+1. **Largeur.** $19{,}96 - 19{,}94 = 0{,}02$ mm. Les autres classes ont la même largeur.
+2. **Classe $[20{,}00\,;\,20{,}02[$.** Son crochet garde 20,00. La classe précédente, $[19{,}98\,;\,20{,}00[$, laisse 20,00 dehors.
+3. **Histogramme.** On trace six rectangles de même largeur, qui se touchent, de hauteurs 3, 8, 12, 10, 5 et 2 (dessin plus bas).
+4. **Axes de moins de 20,00 mm.** Ce sont les trois premières classes : $3 + 8 + 12 = 23$ axes sur 40.
 
-**Avec Python.** Le programme calcule les effectifs cumulés un par un, comme dans le tableau.
+   $$\frac{23}{40} = 0{,}575 = 57{,}5 \ \%$$
+
+5. **Axes refusés.** Ce sont la première et la dernière classe : $3 + 2 = 5$ axes sur 40.
+
+   $$\frac{5}{40} = 0{,}125 = 12{,}5 \ \%$$
+
+6. **Classe $[19{,}98\,;\,20{,}00[$.** Avec 40 valeurs, les rangs du milieu sont 20 et 21. Les effectifs cumulés sont 3 ; 11 ; 23 ; 33 ; 38 ; 40. Les rangs 12 à 23 sont dans la troisième classe : la médiane aussi.
+
+**Avec Python.** Le programme range les 40 mesures dans les classes et dessine l'histogramme couché. Remplacez la largeur `2` par `4`, puis relancez : avec moins de classes, voit-on encore le sommet aussi bien ?
 
 ```python run
-days = [5, 7, 4, 3, 1]  # jours avec 0, 1, 2, 3 et 4 défauts
+# Centièmes de millimètre au-dessus de 19 mm : 94 veut dire 19,94 mm.
+diameters = [94, 95, 95, 96, 96, 96, 97, 97, 97, 97, 97,
+             98, 98, 98, 98, 98, 99, 99, 99, 99, 99, 99, 99,
+             100, 100, 100, 100, 100, 100, 101, 101, 101, 101,
+             102, 102, 102, 103, 103, 104, 105]
+width = 2  # largeur d'une classe, en centièmes de mm
 
-total = 0
-defects = 0
-for value in range(5):
-    total = total + days[value]
-    defects = defects + value * days[value]
-    share = round(100 * total / 20)
-    print(value, "défaut(s) ou moins :", total, "jours, soit", share, "%")
+def fr(value):
+    return f"{19 + value / 100:.2f}".replace(".", ",")
 
-mean = str(defects / total).replace(".", ",")
-print("moyenne :", mean, "défaut par jour")
+
+start = 94
+while start < 106:
+    count = 0
+    for value in diameters:
+        if start <= value < start + width:
+            count = count + 1
+    print("de", fr(start), "à", fr(start + width), "mm :", "#" * count, count)
+    start = start + width
 ```
 
-![Exercice 4 : diagramme en bâtons du nombre de pièces défectueuses par jour, sur 20 jours : 0 défaut 5 jours, 1 défaut 7 jours, 2 défauts 4 jours, 3 défauts 3 jours, 4 défauts 1 jour ; effectifs cumulés 5, 12, 16, 19, 20 ; Q1 = 0, médiane 1, Q3 = 2](img/desc-defauts.svg)
+![Exercice 4 : histogramme des diamètres de 40 axes, par classes de 0,02 mm de 19,94 à 20,06 mm ; effectifs 3, 8, 12, 10, 5 et 2 ; les deux classes extrêmes, en orange, sont refusées](img/desc-histogramme-axes.svg)
 
 **Sur le graphe.**
 
-- **Bâtons.** La hauteur de chaque bâton est le nombre de jours ; le cumul est écrit dessous.
-- **Repères.** $Q_1$, la médiane et $Q_3$ tombent sur les bâtons 0, 1 et 2 : la moitié centrale des jours compte de 0 à 2 défauts.
-- **Interprétation.** Les deux premiers bâtons ne réunissent que 12 jours sur 20 : il faudrait au moins 15 jours pour tenir l'objectif.
+- **Forme.** Les rectangles montent jusqu'à la classe $[19{,}98\,;\,20{,}00[$, puis redescendent.
+- **En orange.** Les 5 axes refusés sont aux deux bouts : 3 trop petits et 2 trop gros.
+- **Interprétation.** Les mesures se regroupent près de 20,00 mm et deviennent rares sur les bords. Plus loin dans ce fil, la [loi normale](loi-normale-echantillonnage.md) décrit cette forme.
 
 ## Exercice 5 — La moyenne de trois équipes
 
@@ -952,6 +994,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
 
 - La fréquence :
   - $\boldsymbol{\text{fréquence} = \dfrac{\text{effectif}}{\text{effectif total}}}$
+- L'histogramme : des classes de même largeur, des rectangles qui se touchent, une hauteur égale à l'effectif
 - Le centre d'une série :
   - $\boldsymbol{\bar{x} = \dfrac{x_1 + \cdots + x_n}{n}}$
   - la moyenne est le point d'équilibre
@@ -968,13 +1011,14 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Donner la part d'une valeur | fréquence = effectif ÷ effectif total | Les formules, exercice 4 |
+| Montrer beaucoup de mesures différentes | histogramme : classes de même largeur, hauteur = effectif | Les formules, exercice 4 |
 | Trouver le centre d'une série | $\bar{x} = \frac{x_1 + \cdots + x_n}{n}$ | Les formules, exercice 1 |
 | Trouver la valeur du milieu | médiane : trier, prendre le milieu | Les formules, exercice 1 |
 | Mesurer la dispersion rapidement | étendue = max − min | Les formules, exercice 1 |
-| Décrire la moitié centrale | quartiles $Q_1$, $Q_3$, boîte à moustaches | Les formules, exercices 3 et 4 |
+| Décrire la moitié centrale | quartiles $Q_1$, $Q_3$, boîte à moustaches | Les formules, exercices 3 et 6 |
 | Repérer une valeur aberrante | comparer moyenne et médiane | Exercice 2 |
-| Calculer une moyenne dans un tableau | multiplier chaque valeur par son effectif | Les formules, exercice 4 |
-| Lire une médiane ou un quartile dans un tableau | effectifs cumulés, puis le rang | Les formules, exercices 3 et 4 |
+| Calculer une moyenne dans un tableau | multiplier chaque valeur par son effectif, puis diviser par l'effectif total | Les formules, exercice 3 |
+| Lire une médiane ou un quartile dans un tableau | effectifs cumulés, puis le rang | Les formules, exercice 3 |
 | Regrouper plusieurs moyennes | pondérer chaque moyenne par son effectif | Exercice 5 |
 | Choisir une machine | moyenne **et** dispersion : boîtes à moustaches | Exercice 6 |
 | Suivre l'usure d'un outil | moyennes horaires sur une droite affine | Exercice 7 |
