@@ -23,7 +23,7 @@ resume: Décrire une série de mesures par quelques nombres : le centre (moyenne
 
 - **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
 - **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
-- **Vous révisez.** Commencez par les [cinq questions](#cinq-questions-pour-verifier), puis lisez [L'essentiel](#l-essentiel). Ne relisez que les passages ratés.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -916,10 +916,10 @@ Répondez sans relire le cours, puis ouvrez les réponses. Une calculatrice suff
 
 **Solution**
 
-1. **Médiane 7.** Elle a pris la valeur du milieu sans ranger la liste. Rangées, les valeurs sont 4 · 5 · **7** · 9 · 30. À revoir : « La médiane ».
-2. **La moyenne et l'étendue changent, pas la médiane.** La moyenne passe de 11 (55 divisé par 5) à 17 (85 divisé par 5), l'étendue de 26 à 56. La valeur du milieu reste 7. À revoir : « La médiane, la valeur du milieu ».
-3. **Moyenne 14.** On compte chaque groupe autant de fois que son effectif : 10 fois 12 plus 20 fois 15 font 420, et 420 divisé par 30 donne 14. La réponse 13,5 oublie les effectifs. À revoir : le piège n°4.
-4. **Quartiles 5 et 11 minutes ; le poste B est le plus régulier.** Le quart de 8 est 2 et les trois quarts font 6 : on lit les 2e et 6e valeurs. L'écart interquartile vaut 6 minutes au poste A et 1 minute au poste B. À revoir : « L'étendue, les quartiles et la boîte à moustaches ».
+1. **Médiane 7.** Elle a pris la valeur du milieu sans ranger la liste. Rangées, les valeurs sont 4 · 5 · **7** · 9 · 30. À revoir : [La médiane](#la-mediane).
+2. **La moyenne et l'étendue changent, pas la médiane.** La moyenne passe de 11 (55 divisé par 5) à 17 (85 divisé par 5), l'étendue de 26 à 56. La valeur du milieu reste 7. À revoir : [La médiane, la valeur du milieu](#la-mediane-la-valeur-du-milieu).
+3. **Moyenne 14.** On compte chaque groupe autant de fois que son effectif : 10 fois 12 plus 20 fois 15 font 420, et 420 divisé par 30 donne 14. La réponse 13,5 oublie les effectifs. À revoir : le piège n°4 dans [Pièges classiques](#pieges-classiques).
+4. **Quartiles 5 et 11 minutes ; le poste B est le plus régulier.** Le quart de 8 est 2 et les trois quarts font 6 : on lit les 2e et 6e valeurs. L'écart interquartile vaut 6 minutes au poste A et 1 minute au poste B. À revoir : [L'étendue, les quartiles et la boîte à moustaches](#l-etendue-les-quartiles-et-la-boite-a-moustaches).
 5. **6 pièces.** 15 % de 40, c'est 0,15 fois 40, soit 6. À revoir : [proportionnalité](../fil-1-linearite/proportionnalite-fonctions.md).
 
 ## L'essentiel
