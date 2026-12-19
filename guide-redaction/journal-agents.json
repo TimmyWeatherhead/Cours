@@ -9789,6 +9789,34 @@
         "findings": "Essai, retouche du texte : aucun bloc Python modifié.",
         "fingerprint": "b6e2d51edb71",
         "invariants": "68569c1f1054"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Boîte à moustaches des 12 temps de cycle relue avec la leçon : médiane 44,5 s présentée aussi comme deuxième quartile ; aucun dessin modifié.",
+        "fingerprint": "9a05e195faf3",
+        "invariants": "1a0433a9f1bd",
+        "drawings": "745373833a37"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Exemple des 26 élèves ajouté et recalculé : effectifs cumulés 5, 16, 22, 25, 26, rangs 7 et 20, Q1 = 1, Q3 = 2, parts 19 % et 62 % ; valeurs d'un tableur 42,75 et 46,25 retrouvées par interpolation.",
+        "fingerprint": "9a05e195faf3",
+        "invariants": "1a0433a9f1bd"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Aucun bloc Python modifié ; valeurs du tableur retrouvées hors du cours avec statistics.quantiles, méthode inclusive.",
+        "fingerprint": "9a05e195faf3",
+        "invariants": "1a0433a9f1bd"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
