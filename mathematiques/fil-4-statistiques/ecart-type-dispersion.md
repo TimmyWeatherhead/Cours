@@ -172,6 +172,10 @@ On la retient par une phrase : **la moyenne des carrés, moins le carré de la m
 
 - **Interprétation.** Avec les écarts −4, 0, 0, 0 et +4, la somme des carrés vaut 32, et 32 divisé par 5 donne aussi 6,4. Les deux écritures mènent au même résultat.
 
+**Pourquoi cela mesure la dispersion.** Si Ana marquait 10 points à chaque match, la moyenne des carrés serait 100, comme le carré de la moyenne : la différence serait nulle. Les matchs à 6 et à 14 points font monter la moyenne des carrés à 106,4. Ce qui dépasse, 6,4, vient seulement des écarts.
+
+**Ne pas confondre.** Pour la **moyenne des carrés**, on élève d'abord chaque valeur au carré. Pour le **carré de la moyenne**, on fait d'abord la moyenne. La variance ne peut pas être négative : si vous trouvez un nombre négatif, vous avez inversé les deux.
+
 ::: demonstration La moyenne des carrés moins le carré de la moyenne
 
 **Données.** $n$ valeurs $x_1, x_2, \ldots, x_n$, de moyenne $\bar{x}$ et de variance $V$.
@@ -255,7 +259,11 @@ $$\bar{y} = a\,\bar{x} + b \qquad \text{et} \qquad \sigma_y = |a|\,\sigma_x$$
 **Ce que cela représente.**
 
 - **Données.** Trois pièces : 25,02 · 24,97 · 25,01 mm.
-- **Méthode.** On retire 25 mm, puis on compte en centièmes : $y = 100\,x - 2500$. On obtient 2 · −3 · 1, des nombres faciles.
+- **Méthode.** On avance en deux temps :
+  - on retire 25 mm, la cote voulue : il reste 0,02 · −0,03 · 0,01 mm, et l'écart type ne change pas ;
+  - on multiplie par 100 pour compter en centièmes : on obtient 2 · −3 · 1, et l'écart type est multiplié par 100.
+
+  En une seule formule, $y = 100\,(x - 25)$.
 - **Résultat.** La moyenne des $y$ est 0, donc leur écart type est facile à calculer. On divise ensuite par 100 pour revenir aux millimètres :
 
   $$\sigma_y = \sqrt{\frac{4 + 9 + 1}{3}} \approx 2{,}16 \text{ centièmes}$$
@@ -310,7 +318,15 @@ Le ministère de l'Éducation nationale publie les [résultats du brevet](https:
 
 - **Deux points isolés.** Ces deux académies sur 30 suffisent à presque doubler l'écart type.
 - **Boîte des quartiles.** Elle ne change presque pas : les quartiles regardent l'ordre des valeurs, pas leur éloignement.
-- **Interprétation.** Pour une série sans valeur isolée, comme les pièces d'une machine, on utilise la moyenne et l'écart type. Quand quelques valeurs sont très éloignées, on ajoute la médiane et les quartiles.
+- **Interprétation.** Le bon résumé dépend de la forme de la série.
+
+| Ce que montre le graphique | Résumé à choisir | Pourquoi |
+|---|---|---|
+| Des valeurs réparties à peu près pareil des deux côtés, sans valeur isolée | moyenne et écart type | ils utilisent toutes les valeurs |
+| Quelques valeurs très éloignées | médiane et écart interquartile | ils bougent peu quand une valeur est extrême |
+| Des valeurs étalées d'un seul côté, comme des salaires | médiane et écart interquartile | la moyenne est tirée vers le côté étalé |
+
+On peut aussi donner les deux résumés : s'ils racontent une histoire différente, on cherche pourquoi.
 
 Attention : la moyenne de ces 30 taux, 85,0 %, n'est pas le taux de toute la France, 85,6 %. Ici, chaque académie compte autant que les autres, même si elle a beaucoup moins d'élèves.
 
@@ -329,8 +345,8 @@ Dès que la série est longue, on laisse la machine calculer. Il reste à bien e
 
 1. Ouvrez le menu des statistiques, puis une liste vide.
 2. Tapez les valeurs dans la première liste. Si vous avez un tableau, tapez les effectifs dans la deuxième.
-3. Demandez les calculs « à une variable ». Si vous avez un tableau, indiquez que la deuxième liste contient les effectifs.
-4. Vérifiez d'abord $n$, le nombre de valeurs : s'il est faux, les effectifs sont mal entrés.
+3. Demandez les calculs « à une variable ». Si vous avez un tableau, indiquez que la deuxième liste contient les effectifs. Sinon, vérifiez que le réglage des effectifs est revenu à 1 : la calculatrice garde souvent celui de l'exercice précédent.
+4. Vérifiez d'abord $n$, le nombre de valeurs : s'il est faux, ou si la calculatrice parle de dimensions différentes, le réglage des effectifs est à revoir.
 5. Lisez la moyenne $\bar{x}$, puis l'écart type $\sigma$.
 
 **Pour s'entraîner.** Entrez les points de Bruno : 6 · 6 · 10 · 14 · 14. La calculatrice doit afficher $n = 5$, une moyenne de 10, puis $\sigma \approx 3{,}58$ et $s = 4$. Si vous lisez 4, vous avez pris la ligne qui divise par $n - 1$. Si vous lisez 12,8, vous avez pris la variance.
@@ -514,6 +530,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 2. Calculer la variance, en centièmes de millimètre au carré.
 3. Calculer l'écart type, en millimètres.
 4. Calculer la part des pièces situées à moins d'un écart type de la moyenne.
+5. Calculer la part des pièces situées dans l'intervalle $[\bar{x} - 2\sigma\,;\,\bar{x} + 2\sigma]$.
 
 **Solution**
 
@@ -531,6 +548,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
    $$\sigma = \sqrt{2{,}1} \approx 1{,}45 \text{ centième} = 0{,}0145 \text{ mm}$$
 
 4. **70 %.** À moins de 1,45 centième de la moyenne, on garde les diamètres 24,99, 25,00 et 25,01 mm. Cela fait $4 + 6 + 4 = 14$ pièces sur 20.
+5. **90 %.** Deux écarts types valent environ 2,9 centièmes : l'intervalle va de 24,971 à 25,029 mm. Seuls 24,97 et 25,03 mm sont dehors. Il reste 18 pièces sur 20.
 
 **Avec Python.** Le programme calcule l'écart type à partir du tableau. Changez les effectifs pour mettre plus de pièces aux deux bouts, puis relancez : l'écart type augmente.
 
@@ -706,7 +724,9 @@ Le régleur peut corriger la machine : tous les écarts diminuent alors du même
 **Rappel.** Une [fonction du second degré](../fil-1-linearite/fonctions-reference-second-degre.md) écrite $f(r) = (r - \alpha)^2 + \beta$ a pour courbe une parabole. Son minimum est $\beta$, atteint pour $r = \alpha$.
 
 1. Calculer la moyenne et la variance des quatre écarts $x$.
-2. On note $f(r)$ la moyenne des carrés $(x - r)^2$ des quatre axes. Montrer que $f(r) = r^2 - 6r + 11{,}5$.
+2. On note $f(r)$ la moyenne des carrés $(x - r)^2$ des quatre axes.
+   - Développer $(1 - r)^2$, $(2 - r)^2$, $(4 - r)^2$ et $(5 - r)^2$.
+   - Additionner les quatre résultats, puis diviser par 4. Montrer que $f(r) = r^2 - 6r + 11{,}5$.
 3. Montrer que $f(r) = (r - 3)^2 + 2{,}5$.
 4. Quel réglage $r$ rend le coût le plus petit ?
 5. Calculer le coût moyen par axe avant le réglage, puis après.
@@ -718,9 +738,15 @@ Le régleur peut corriger la machine : tous les écarts diminuent alors du même
 
    $$V = \frac{4 + 1 + 1 + 4}{4} = 2{,}5$$
 
-2. **Expression de $f(r)$.** On développe chaque carré : $(x - r)^2 = x^2 - 2rx + r^2$. On fait la moyenne sur les quatre axes :
+2. **Expression de $f(r)$.** On développe chaque carré.
+   - $(1 - r)^2 = 1 - 2r + r^2$
+   - $(2 - r)^2 = 4 - 4r + r^2$
+   - $(4 - r)^2 = 16 - 8r + r^2$
+   - $(5 - r)^2 = 25 - 10r + r^2$
 
-   $$f(r) = \frac{1 + 4 + 16 + 25}{4} - 2r \times 3 + r^2 = r^2 - 6r + 11{,}5$$
+   On additionne les quatre lignes, puis on divise par 4 :
+
+   $$f(r) = \frac{46 - 24r + 4r^2}{4} = r^2 - 6r + 11{,}5$$
 
 3. **Autre écriture.** On développe $(r - 3)^2 + 2{,}5$ et on obtient $r^2 - 6r + 9 + 2{,}5$, donc $r^2 - 6r + 11{,}5$. C'est bien $f(r)$.
 4. **Réglage $r = 3$ centièmes.** Le carré $(r - 3)^2$ est positif ou nul, et il vaut 0 seulement pour $r = 3$. Le minimum est 2,5 : la **variance**.
@@ -835,7 +861,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
 | Changer d'unité | multiplier $\sigma$ par la valeur absolue de $a$ ; ajouter un nombre ne change rien | Exercice 4 |
 | Contrôler un résultat | $0 \leq \sigma \leq$ étendue, unité des valeurs | Les formules |
 | Tester une valeur suspecte | recalculer sans elle | Exercice 5 |
-| Résumer une série qui a des valeurs isolées | médiane et quartiles, en plus de l'écart type | Écart type ou quartiles ? |
+| Résumer une série qui a des valeurs isolées | médiane et écart interquartile | Écart type ou quartiles ? |
 | Choisir une machine | zone de trois écarts types dans la tolérance | Exercice 6 |
 | Régler une machine | corriger de la moyenne des écarts à la cote | Exercice 7 |
 
