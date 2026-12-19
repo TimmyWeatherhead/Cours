@@ -50,6 +50,7 @@ flowchart TB
 # Vidéos (référence transversale)
 
 - [Yvan Monka](https://www.youtube.com/results?search_query=yvan+monka+maths) : collège et lycée, très pédagogique — la ressource vidéo par défaut des chapitres.
+- [Jaicompris](https://jaicompris.com/) : collège, lycée et prépa, par deux professeurs agrégés ; cours en vidéo et exercices corrigés en vidéo.
 - [Khan Academy France](https://fr.khanacademy.org/) : progression continue 3ème → lycée, exercices interactifs inclus.
 
 # Pour le niveau BUT GMP
