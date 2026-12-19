@@ -134,7 +134,13 @@ La liste exacte est dans `writing.vocabulary` de `tools/format-rules.json`. Un t
 
 ## 4. La démonstration pas à pas
 
-Chaque exercice corrigé a, après sa solution, une **démonstration rédigée comme sur une copie**, repliée sous « ✎ Démonstration pas à pas », puis sa **vérification en Python**.
+Règle de Timmy (19 décembre 2026) : un exercice corrigé a une démonstration ou un programme **seulement s'ils aident à comprendre**.
+
+- **Démonstration** : utile quand la solution demande un raisonnement qu'elle ne détaille pas. Elle est **rédigée comme sur une copie**, après la solution, et repliée sous « ✎ Démonstration pas à pas ». Une solution qui détaille déjà chaque calcul n'en a pas besoin.
+- **Programme Python** : utile quand il refait un calcul long, trace, simule, ou laisse changer une valeur pour voir l'effet. Un `print` d'une phrase ou d'un résultat évident est à retirer.
+- Les formules du cours, elles, gardent toutes leur démonstration (§ 4 quinquies).
+
+Quand ils sont là, leur forme est contrôlée :
 
 ~~~markdown
 ::: demonstration
@@ -313,7 +319,7 @@ Pour les dossiers de `writing.folders` :
 | `vocabulaire` | aucun terme de `writing.vocabulary` (hors citation « … ») ; certains seulement pour certaines classes |
 | `virgule-decimale` | pas de point décimal dans le texte ni dans les formules (`maths-virgule` pour les chapitres de maths) |
 | `unite-espace` | une espace entre le nombre et son unité (`writing.units`) |
-| `demonstration` | chaque exercice a sa démonstration `::: demonstration … :::` et sa vérification ` ```python run ` ; chaque démonstration finit par `**Conclusion.**` |
+| `demonstration` | chaque bloc `::: demonstration` est refermé par `:::` et finit par `**Conclusion.**` ; le bloc reste facultatif dans un exercice (§ 4) |
 | `raisonnement` | chaque démonstration a une ligne `**Raisonnement.**` qui nomme l'un des cinq types de la page Acadomia (`writing.reasoning_kinds`), dans les fils de `writing.reasoning_folders` : un fil y entre quand il est réécrit avec cette ligne, ou quand l'agent vérificateur l'a ajoutée |
 | `agents` | chaque cours des dossiers d'un agent a toutes ses passes dans le journal (`guide-redaction/journal-agents.json`), numérotées 1, 2, 3…, chacune avec ses constats ; la dernière a l'empreinte du texte actuel ; le registre des agents est complet (nom, fonction, distribution, origine, nationalité, pile MCP, guide, sources, passes) |
 
@@ -366,7 +372,7 @@ Le registre des agents IA est dans [`tools/agents.json`](../tools/agents.json) :
 1. Relire chaque cours avec le § 3 de sa classe : termes, notations, notions hors programme (à mettre en approfondissement).
 2. Ajouter la ligne `> **Programme officiel**` ; vérifier que la partie citée existe bien dans le programme.
 3. Réécrire les explications dans le ton du § 2 ; refaire chaque calcul et chaque dessin.
-4. Ajouter à chaque exercice sa démonstration (§ 4) et sa vérification Python ; `check_format.py` lance chaque bloc Python (§ 6, agent vérificateur de Python).
+4. Ajouter aux exercices la démonstration et le programme Python qui aident à comprendre (§ 4) ; `check_format.py` lance chaque bloc Python (§ 6, agent vérificateur de Python).
 5. Ajouter le dossier à `writing.folders` et `demonstrations.folders`.
 6. Faire les 3 passes de l'agent prof (§ 6) et, quand il est en service, les 3 passes de l'agent vérificateur et les enregistrer, puis `python3 tools/check_format.py .` à 0 erreur.
 7. Une PR par fil, avec des captures, fusionnée seulement avec l'accord de Timmy.

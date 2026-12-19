@@ -1063,15 +1063,15 @@ class TestPhysics(BaseTest):
         report = self.check_physics(self.with_demonstrations(MODEL_CHAPTER))
         self.assertEqual(report.problems, [], cf.render(report))
 
-    def test_physics_exercise_needs_a_demonstration(self):
-        """Exercice de physique corrigé sans démonstration pas à pas masquable."""
+    def test_physics_exercise_without_demonstration_is_accepted(self):
+        """Exercice de physique sans démonstration pas à pas : accepté, elle est là seulement si elle est utile."""
         chapter = self.with_demonstrations(MODEL_CHAPTER).replace('::: demonstration\n\n$$R = P$$\n\n:::\n\n', '', 1)
-        self.assertOnly(self.check_physics(chapter), 'demonstration')
+        self.assertOnly(self.check_physics(chapter))
 
-    def test_physics_exercise_needs_python(self):
-        """Exercice de physique corrigé sans vérification en Python."""
+    def test_physics_exercise_without_python_is_accepted(self):
+        """Exercice de physique sans programme Python : accepté, il est là seulement s'il est utile."""
         chapter = self.with_demonstrations(MODEL_CHAPTER).replace('```python run\nprint(1)\n```\n', '', 1)
-        self.assertOnly(self.check_physics(chapter), 'demonstration')
+        self.assertOnly(self.check_physics(chapter))
 
     def test_unclosed_demonstration(self):
         """Bloc « ::: demonstration » jamais refermé par « ::: »."""
@@ -1264,15 +1264,15 @@ class TestWritingGuide(BaseTest):
         chapter = self.replace_in_written('Une tôle a un bord parabolique.', 'Une tôle de 12kg a un bord parabolique.')
         self.assertOnly(self.check(chapter), 'unite-espace')
 
-    def test_exercise_without_demonstration(self):
-        """Guide de rédaction : solution d'exercice sans « ::: demonstration »."""
+    def test_exercise_without_demonstration_is_accepted(self):
+        """Guide de rédaction : solution d'exercice sans « ::: demonstration », acceptée (Timmy, 19 décembre 2026)."""
         chapter = WRITTEN_CHAPTER.replace(demonstration('9'), '```python run\nprint(9)\n```\n\n', 1)
-        self.assertOnly(self.check(chapter), 'demonstration')
+        self.assertOnly(self.check(chapter))
 
-    def test_exercise_without_python_check(self):
-        """Guide de rédaction : solution d'exercice sans vérification « ```python run »."""
+    def test_exercise_without_python_is_accepted(self):
+        """Guide de rédaction : solution d'exercice sans « ```python run », acceptée (Timmy, 19 décembre 2026)."""
         chapter = WRITTEN_CHAPTER.replace('```python run\nprint("I =", 1 / 2)\n```\n\n', '', 1)
-        self.assertOnly(self.check(chapter), 'demonstration')
+        self.assertOnly(self.check(chapter))
 
     def test_demonstration_without_conclusion(self):
         """Guide de rédaction : démonstration qui ne finit pas par « **Conclusion.** »."""
