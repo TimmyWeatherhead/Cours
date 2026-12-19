@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Ana et Bruno : même moyenne, même étendue, écarts types différents</title>
+<rect x="1" y="1" width="758" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="32.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Les points marqués en cinq matchs</text>
+<rect x="249.3" y="112" width="261.4" height="66" fill="#ea580c" fill-opacity="0.14" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M380.0,106 V178" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<path d="M50,178 H714 M706,173 L716,178 L706,183" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+<path d="M70.0,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="70.0" y="198" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<path d="M173.3,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="173.3" y="198" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<path d="M276.7,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="276.7" y="198" font-size="12" fill="#374151" text-anchor="middle">8</text>
+<path d="M380.0,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="380.0" y="198" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<path d="M483.3,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="483.3" y="198" font-size="12" fill="#374151" text-anchor="middle">12</text>
+<path d="M586.7,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="586.7" y="198" font-size="12" fill="#374151" text-anchor="middle">14</text>
+<path d="M690.0,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="690.0" y="198" font-size="12" fill="#374151" text-anchor="middle">16</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="214.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">points</text>
+<circle cx="173.3" cy="167" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="380.0" cy="167" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="380.0" cy="152" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="380.0" cy="137" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="586.7" cy="167" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="50.0" y="86.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Ana</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="100.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">moyenne 10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="214.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">écart type 2,5</text>
+<rect x="195.2" y="282" width="369.7" height="66" fill="#ea580c" fill-opacity="0.14" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M380.0,276 V348" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<path d="M50,348 H714 M706,343 L716,348 L706,353" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+<path d="M70.0,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="70.0" y="368" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<path d="M173.3,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="173.3" y="368" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<path d="M276.7,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="276.7" y="368" font-size="12" fill="#374151" text-anchor="middle">8</text>
+<path d="M380.0,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="380.0" y="368" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<path d="M483.3,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="483.3" y="368" font-size="12" fill="#374151" text-anchor="middle">12</text>
+<path d="M586.7,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="586.7" y="368" font-size="12" fill="#374151" text-anchor="middle">14</text>
+<path d="M690.0,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="690.0" y="368" font-size="12" fill="#374151" text-anchor="middle">16</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="384.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">points</text>
+<circle cx="173.3" cy="337" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="173.3" cy="322" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="380.0" cy="337" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="586.7" cy="337" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="586.7" cy="322" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="50.0" y="256.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Bruno</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="270.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">moyenne 10</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="384.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">écart type 3,6</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="416.0" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Bande orange : un écart type de chaque côté de la moyenne.</text>
+</svg>

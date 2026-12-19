@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Cinq températures en degrés Celsius puis en degrés Fahrenheit</title>
+<rect x="1" y="1" width="758" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="32.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Les mêmes températures dans deux unités</text>
+<rect x="384.8" y="112" width="159.4" height="66" fill="#ea580c" fill-opacity="0.14" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M464.5,106 V178" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<path d="M50,178 H714 M706,173 L716,178 L706,183" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+<path d="M70.0,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="70.0" y="198" font-size="12" fill="#374151" text-anchor="middle">0</text>
+<path d="M182.7,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="182.7" y="198" font-size="12" fill="#374151" text-anchor="middle">4</text>
+<path d="M295.5,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="295.5" y="198" font-size="12" fill="#374151" text-anchor="middle">8</text>
+<path d="M408.2,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="408.2" y="198" font-size="12" fill="#374151" text-anchor="middle">12</text>
+<path d="M520.9,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="520.9" y="198" font-size="12" fill="#374151" text-anchor="middle">16</text>
+<path d="M633.6,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="633.6" y="198" font-size="12" fill="#374151" text-anchor="middle">20</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="214.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">°C</text>
+<circle cx="351.8" cy="167" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="408.2" cy="167" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="464.5" cy="167" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="520.9" cy="167" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="577.3" cy="167" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="50.0" y="86.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">En °C</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="464.5" y="100.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">moyenne 14</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="464.5" y="214.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">écart type 2,83 °C</text>
+<rect x="242.2" y="282" width="287.0" height="66" fill="#ea580c" fill-opacity="0.14" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M385.6,276 V348" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<path d="M50,348 H714 M706,343 L716,348 L706,353" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+<path d="M70.0,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="70.0" y="368" font-size="12" fill="#374151" text-anchor="middle">46</text>
+<path d="M182.7,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="182.7" y="368" font-size="12" fill="#374151" text-anchor="middle">50</text>
+<path d="M295.5,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="295.5" y="368" font-size="12" fill="#374151" text-anchor="middle">54</text>
+<path d="M408.2,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="408.2" y="368" font-size="12" fill="#374151" text-anchor="middle">58</text>
+<path d="M520.9,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="520.9" y="368" font-size="12" fill="#374151" text-anchor="middle">62</text>
+<path d="M633.6,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="633.6" y="368" font-size="12" fill="#374151" text-anchor="middle">66</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="384.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">°F</text>
+<circle cx="182.7" cy="337" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="284.2" cy="337" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="385.6" cy="337" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="487.1" cy="337" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="588.5" cy="337" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="50.0" y="256.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">En °F</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="385.6" y="270.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">moyenne 57,2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="385.6" y="384.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">écart type 5,09 °F</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="416.0" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Même échelle : un degré a la même longueur sur les deux droites.</text>
+</svg>
