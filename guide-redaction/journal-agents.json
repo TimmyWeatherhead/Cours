@@ -9919,6 +9919,52 @@
         "findings": "Sept programmes simplifiés et exécutés ; leurs sorties redonnent les valeurs du texte. Les programmes sur l'écart type sont sortis du cours.",
         "fingerprint": "b0143b4c50fd",
         "invariants": "6c21684def12"
+      },
+      {
+        "agent": "prof",
+        "pass": 12,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Deux phrases qui présentent un programme corrigées (point décimal dans le texte). Rien d'autre n'a changé depuis la passe précédente.",
+        "fingerprint": "8fc83e663d34",
+        "invariants": "3c803fdbc98c"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-19",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Deux phrases qui présentent un programme corrigées (point décimal dans le texte). Rien d'autre n'a changé depuis la passe précédente.",
+        "fingerprint": "8fc83e663d34",
+        "invariants": "3c803fdbc98c"
+      },
+      {
+        "agent": "schemas",
+        "pass": 13,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Deux phrases qui présentent un programme corrigées (point décimal dans le texte). Rien d'autre n'a changé depuis la passe précédente.",
+        "fingerprint": "8fc83e663d34",
+        "invariants": "3c803fdbc98c",
+        "drawings": "269409dd8bb5"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 20,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Deux phrases qui présentent un programme corrigées (point décimal dans le texte). Rien d'autre n'a changé depuis la passe précédente.",
+        "fingerprint": "8fc83e663d34",
+        "invariants": "3c803fdbc98c"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Deux phrases qui présentent un programme corrigées (point décimal dans le texte). Rien d'autre n'a changé depuis la passe précédente.",
+        "fingerprint": "8fc83e663d34",
+        "invariants": "3c803fdbc98c"
       }
     ],
     "mathematiques/fil-1-linearite/proportionnalite-fonctions.md": [
