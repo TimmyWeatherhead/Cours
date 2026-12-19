@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">La valeur 12,5 élargit la zone de deux écarts types et s’y cache</title>
+<rect x="1" y="1" width="758" height="428" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="32.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">La zone de deux écarts types, avec puis sans la valeur 12,5</text>
+<rect x="99.0" y="112" width="552.7" height="66" fill="#ea580c" fill-opacity="0.14" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M375.4,106 V178" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<path d="M50,178 H714 M706,173 L716,178 L706,183" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+<path d="M70.0,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="70.0" y="198" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<path d="M147.5,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="147.5" y="198" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<path d="M225.0,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="225.0" y="198" font-size="12" fill="#374151" text-anchor="middle">7</text>
+<path d="M302.5,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="302.5" y="198" font-size="12" fill="#374151" text-anchor="middle">8</text>
+<path d="M380.0,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="380.0" y="198" font-size="12" fill="#374151" text-anchor="middle">9</text>
+<path d="M457.5,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="457.5" y="198" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<path d="M535.0,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="535.0" y="198" font-size="12" fill="#374151" text-anchor="middle">11</text>
+<path d="M612.5,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="612.5" y="198" font-size="12" fill="#374151" text-anchor="middle">12</text>
+<path d="M690.0,174 V182" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="690.0" y="198" font-size="12" fill="#374151" text-anchor="middle">13</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="214.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">N·m</text>
+<circle cx="294.8" cy="167" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="302.5" cy="167" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="310.2" cy="167" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="318.0" cy="167" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="651.2" cy="167" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="50.0" y="86.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Calculée avec 12,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="375.4" y="100.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">moyenne 8,94</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="375.4" y="214.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">de 5,37 à 12,51 N·m</text>
+<rect x="289.0" y="282" width="34.7" height="66" fill="#ea580c" fill-opacity="0.14" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M306.4,276 V348" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<path d="M50,348 H714 M706,343 L716,348 L706,353" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+<path d="M70.0,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="70.0" y="368" font-size="12" fill="#374151" text-anchor="middle">5</text>
+<path d="M147.5,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="147.5" y="368" font-size="12" fill="#374151" text-anchor="middle">6</text>
+<path d="M225.0,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="225.0" y="368" font-size="12" fill="#374151" text-anchor="middle">7</text>
+<path d="M302.5,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="302.5" y="368" font-size="12" fill="#374151" text-anchor="middle">8</text>
+<path d="M380.0,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="380.0" y="368" font-size="12" fill="#374151" text-anchor="middle">9</text>
+<path d="M457.5,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="457.5" y="368" font-size="12" fill="#374151" text-anchor="middle">10</text>
+<path d="M535.0,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="535.0" y="368" font-size="12" fill="#374151" text-anchor="middle">11</text>
+<path d="M612.5,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="612.5" y="368" font-size="12" fill="#374151" text-anchor="middle">12</text>
+<path d="M690.0,344 V352" fill="none" stroke="#1f2937" stroke-width="1.3"/>
+<text x="690.0" y="368" font-size="12" fill="#374151" text-anchor="middle">13</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="384.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">N·m</text>
+<circle cx="294.8" cy="337" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="302.5" cy="337" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="310.2" cy="337" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="318.0" cy="337" r="6" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="651.2" cy="337" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="50.0" y="256.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">Calculée sans 12,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="306.4" y="270.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">moyenne 8,05</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="306.4" y="384.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">de 7,83 à 8,27 N·m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="416.0" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">En rouge, la valeur suspecte.</text>
+</svg>

@@ -44,6 +44,7 @@ Pour l'ordre de lecture à l'intérieur d'un palier, suis les pages [3e → seco
 |---|---|---|
 | Seconde | [Fonctions de référence et second degré : carré, inverse, racine, parabole](../fil-1-linearite/fonctions-reference-second-degre.md) | — |
 | Seconde | [Repères, coordonnées et vecteurs : le plan cartésien](../fil-2-geometrie-vecteurs/reperes-vecteurs.md) | — |
+| Seconde | [Écart type : mesurer la dispersion d'une série](../fil-4-statistiques/ecart-type-dispersion.md) | — |
 | Seconde | [Algorithmique et boucles : faire répéter la machine](../fil-5-algorithmique/algorithmique-boucles.md) | — |
 | Seconde | [Cotes limites et tolérances : ce que le plan promet](../fil-7-dimensionnel/tolerances-cotes-limites.md) | — |
 | Première | [La dérivation : de la vitesse moyenne à la vitesse instantanée](../fil-1-linearite/derivation-vitesse.md) | — |

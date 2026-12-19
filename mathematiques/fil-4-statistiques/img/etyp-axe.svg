@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Un axe de diamètre prévu 10,00 mm et quatre diamètres mesurés</title>
+<rect x="1" y="1" width="758" height="298" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="32.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">L’axe vu de côté et les quatre diamètres mesurés</text>
+<rect x="80" y="100" width="290" height="80" fill="#6b7280" fill-opacity="0.25" stroke="#1f2937" stroke-width="2"/>
+<path d="M60,140 H392" fill="none" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="14 4 3 4"/>
+<path d="M370,100 H428 M370,180 H428" fill="none" stroke="#1f2937" stroke-width="1"/>
+<path d="M418,102 V178 M413,112 L418,101 L423,112 M413,168 L418,179 L423,168" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="145.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">Ø 10,00</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="225.0" y="212.0" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">cote prévue : 10,00 mm</text>
+<rect x="530" y="92" width="190" height="27" rx="5" fill="#2563eb" fill-opacity="0.1" stroke="#2563eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="111.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">10,01 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="678.0" y="111.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">écart +1</text>
+<rect x="530" y="126" width="190" height="27" rx="5" fill="#2563eb" fill-opacity="0.1" stroke="#2563eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="145.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">10,02 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="678.0" y="145.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">écart +2</text>
+<rect x="530" y="160" width="190" height="27" rx="5" fill="#2563eb" fill-opacity="0.1" stroke="#2563eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="179.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">10,04 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="678.0" y="179.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">écart +4</text>
+<rect x="530" y="194" width="190" height="27" rx="5" fill="#2563eb" fill-opacity="0.1" stroke="#2563eb" stroke-width="1.2"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="213.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">10,05 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="678.0" y="213.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">écart +5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="280.0" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">Écarts à la cote, en centièmes de millimètre.</text>
+</svg>

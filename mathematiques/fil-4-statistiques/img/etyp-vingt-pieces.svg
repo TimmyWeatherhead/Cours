@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Vingt diamètres en barres et la bande d’un écart type</title>
+<rect x="1" y="1" width="758" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="32.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Les 20 diamètres et la bande d’un écart type</text>
+<rect x="265.8" y="62" width="248.4" height="258" fill="#ea580c" fill-opacity="0.14" stroke="#ea580c" stroke-width="1.2" stroke-dasharray="5 4"/>
+<rect x="108.9" y="282" width="48" height="38" fill="#2563eb" fill-opacity="0.4" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="132.9" y="275.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="132.9" y="340" font-size="12" fill="#374151" text-anchor="middle">24,97</text>
+<rect x="194.6" y="244" width="48" height="76" fill="#2563eb" fill-opacity="0.4" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="218.6" y="237.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<text x="218.6" y="340" font-size="12" fill="#374151" text-anchor="middle">24,98</text>
+<rect x="280.3" y="168" width="48" height="152" fill="#059669" fill-opacity="0.4" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="304.3" y="161.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<text x="304.3" y="340" font-size="12" fill="#374151" text-anchor="middle">24,99</text>
+<rect x="366.0" y="92" width="48" height="228" fill="#059669" fill-opacity="0.4" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="376.0" y="85.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">6</text>
+<text x="390.0" y="340" font-size="12" fill="#374151" text-anchor="middle">25,00</text>
+<rect x="451.7" y="168" width="48" height="152" fill="#059669" fill-opacity="0.4" stroke="#059669" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="475.7" y="161.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<text x="475.7" y="340" font-size="12" fill="#374151" text-anchor="middle">25,01</text>
+<rect x="537.4" y="244" width="48" height="76" fill="#2563eb" fill-opacity="0.4" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="561.4" y="237.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<text x="561.4" y="340" font-size="12" fill="#374151" text-anchor="middle">25,02</text>
+<rect x="623.1" y="282" width="48" height="38" fill="#2563eb" fill-opacity="0.4" stroke="#2563eb" stroke-width="1.8"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="647.1" y="275.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="647.1" y="340" font-size="12" fill="#374151" text-anchor="middle">25,03</text>
+<path d="M390.0,58 V320" fill="none" stroke="#7c3aed" stroke-width="2.4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="52.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">moyenne 25,00</text>
+<path d="M80,320 H714 M706,315 L716,320 L706,325" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="716.0" y="360.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">diamètre (mm)</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="390.0" y="360.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">un écart type : 0,0145 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="386.0" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">En vert, les pièces dans la bande : 4 + 6 + 4 = 14 sur 20.</text>
+</svg>

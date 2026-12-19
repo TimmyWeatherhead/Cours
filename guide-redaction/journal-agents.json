@@ -75046,6 +75046,181 @@
         "fingerprint": "f5acfb8417be",
         "invariants": "88e98c39e4d2"
       }
+    ],
+    "mathematiques/fil-4-statistiques/ecart-type-dispersion.md": [
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-19",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices et vérifications Python.",
+        "findings": "Cours écrit pour la seconde à partir du cours de la réserve et des textes sortis de la 3ème : écart type au programme, variance comme étape, loi normale et n - 1 annoncés pour après le bac.",
+        "fingerprint": "71a028aed06a",
+        "invariants": "2d75c39e6b00"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-19",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Patouille et Poix (Bordeaux) et Lenoir (Paris-Saclay) ouverts : définitions, théorème de Koenig, série classée et Y = aX retrouvés. Taux du brevet 2024 recalculés sur les données du ministère.",
+        "fingerprint": "71a028aed06a",
+        "invariants": "2d75c39e6b00"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dix dessins créés et deux repris, regardés à l'écran : points, moyennes et bandes aux bonnes abscisses. Corrigé : même échelle pour °C et °F, étiquette du minimum dégagée de la courbe.",
+        "fingerprint": "71a028aed06a",
+        "invariants": "2d75c39e6b00",
+        "drawings": "04dca855c9a8"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Moyennes, variances et écarts types des 14 séries recalculés en fractions exactes : tous conformes au texte.",
+        "fingerprint": "71a028aed06a",
+        "invariants": "2d75c39e6b00"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Les quatre démonstrations de formules et celle de l'exercice 7 relues ligne à ligne : hypothèses, étapes et unités justes.",
+        "fingerprint": "71a028aed06a",
+        "invariants": "2d75c39e6b00"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contre-calcul par la formule rapide sur chaque série : même variance. Exercice 5 : limite 12,5056, donc 12,5 reste dans la zone.",
+        "fingerprint": "71a028aed06a",
+        "invariants": "2d75c39e6b00"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Trois programmes passés dans tools/check_python.py : aucune erreur.",
+        "fingerprint": "71a028aed06a",
+        "invariants": "2d75c39e6b00"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Sorties comparées au texte : 2,10 et 0,0145 ; 1,783, 12,51, 0,112 et 8,27 ; 0,23 € et 0,05 €.",
+        "fingerprint": "71a028aed06a",
+        "invariants": "2d75c39e6b00"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Code relu : noms clairs, boucles finies, bibliothèque standard seulement, sorties en français.",
+        "fingerprint": "71a028aed06a",
+        "invariants": "2d75c39e6b00"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-19",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Page relue en entier à l'écran : ajout de la comparaison de deux séries, de l'entraînement à la calculatrice et du calcul complet du changement d'unité.",
+        "fingerprint": "6f0f5bdbf772",
+        "invariants": "c95b1837bf8e"
+      },
+      {
+        "agent": "prof",
+        "pass": 3,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Prérequis de seconde contrôlés : identités remarquables, racine, valeur absolue et forme de la parabole rappelées là où elles servent ; chaque exercice se fait sans les preuves.",
+        "fingerprint": "6f0f5bdbf772",
+        "invariants": "c95b1837bf8e"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-19",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Sources inchangées après les corrections ; liens rangés sous chaque preuve et une fois en fin de cours.",
+        "fingerprint": "6f0f5bdbf772",
+        "invariants": "c95b1837bf8e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-19",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Page rendue à 820 et 390 pixels : 14 images affichées ; formule trop large de L'essentiel raccourcie.",
+        "fingerprint": "6f0f5bdbf772",
+        "invariants": "c95b1837bf8e",
+        "drawings": "9e163117b212"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-19",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Nombres ajoutés recalculés : 2,16 centièmes et 0,022 mm ; Bruno 3,58, 4 et 12,8 ; s = 0,020 mm.",
+        "fingerprint": "6f0f5bdbf772",
+        "invariants": "c95b1837bf8e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-19",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Preuves relues sur la page rendue : aucune étape changée, unités des conclusions justes.",
+        "fingerprint": "6f0f5bdbf772",
+        "invariants": "c95b1837bf8e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-19",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contre-calcul du brevet 2024 sur les 30 taux exacts : 85,0 et 4,9 ; sans les deux plus basses 86,2 et 2,7 ; France 85,6.",
+        "fingerprint": "6f0f5bdbf772",
+        "invariants": "c95b1837bf8e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-19",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Trois programmes relancés après le nouveau libellé des réglages : aucune erreur.",
+        "fingerprint": "6f0f5bdbf772",
+        "invariants": "c95b1837bf8e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-19",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Sorties de nouveau comparées aux solutions des exercices 3, 5 et 7 : identiques.",
+        "fingerprint": "6f0f5bdbf772",
+        "invariants": "c95b1837bf8e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-19",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Code relu après correction : seul l'affichage du réglage a changé.",
+        "fingerprint": "6f0f5bdbf772",
+        "invariants": "c95b1837bf8e"
+      }
     ]
   }
 }
