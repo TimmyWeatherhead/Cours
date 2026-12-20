@@ -124,7 +124,11 @@ Deux sacs identiques, pris ensemble, sont attirés deux fois plus fort qu'un seu
 
 $$P = m \times g$$
 
-Le coefficient $g$ est l'**intensité de la pesanteur** du lieu, en newtons par kilogramme (N/kg). Sur Terre, $g \approx 9{,}81$ N/kg : chaque kilogramme est attiré avec une force de 9,81 N. La masse doit être en **kilogrammes** pour obtenir un poids en newtons.
+Le coefficient $g$ est l'**intensité de la pesanteur** du lieu, en newtons par kilogramme (N/kg). Sur Terre, $g \approx 9{,}81$ N/kg : chaque kilogramme est attiré avec une force de 9,81 N.
+
+La masse doit être en **kilogrammes** pour obtenir un poids en newtons. Si elle est donnée en grammes, on la divise d'abord par 1 000 : 500 g font 0,5 kg.
+
+Certains énoncés arrondissent $g$ à 9,8 ou à 10 N/kg. Prenez alors la valeur de l'énoncé.
 
 Par exemple, pour une pièce de 5 kg :
 
@@ -256,6 +260,7 @@ $$\frac{117{,}7}{20} \approx 5{,}9 \text{ cm}$$
 
 - **Les deux flèches.** Elles mesurent 5,9 cm : même longueur, donc même valeur, 117,7 N.
 - **Points d'application.** Le poids part du centre de gravité de la pièce, la réaction du milieu de la surface de contact.
+- **Comparer les flèches.** Elles ne commencent pas à la même hauteur : on compare leurs longueurs, pas la hauteur de leurs pointes.
 - **Interprétation.** La table n'exerce pas une force fixée à l'avance : elle s'adapte à ce qu'on pose dessus. Avec une pièce de 24 kg, la réaction serait deux fois plus grande.
 
 # Pièges classiques
@@ -395,7 +400,7 @@ $$\frac{P_T}{P_L} = \frac{9{,}81}{1{,}62} \approx 6{,}1$$
 
 :::
 
-Le programme ci-dessous fait le calcul pour trois masses. Changez la liste `MASSES_KG` pour essayer les vôtres.
+Le programme ci-dessous fait le calcul pour trois masses. Vous n'avez pas besoin de comprendre tout le code : changez seulement les nombres de la liste `MASSES_KG`, puis exécutez.
 
 ```python run
 MASSES_KG = [1, 5, 20]
@@ -464,7 +469,8 @@ On note $T_1$ la tension du câble du haut et $T_2$ celle du câble placé entre
 1. **Caisse B.** Son poids est vers le bas, $T_2$ est vers le haut. Les deux forces se compensent : $T_2 = 5 \times 9{,}81 = 49{,}05$, soit environ 49,1 N.
 2. **Caisse A.** $T_1$ est vers le haut. Son poids $P_A$ est vers le bas. Le câble du bas la tire aussi vers le bas, avec la valeur $T_2$.
 3. **Câble du haut.** $P_A = 12 \times 9{,}81 = 117{,}72$ N, donc $T_1 = 117{,}72 + 49{,}05 = 166{,}77$, soit environ 166,8 N.
-4. **Ensemble.** Le câble entre A et B est à l'intérieur du système : on ne le compte pas. La masse totale est 17 kg, donc $T_1 = 17 \times 9{,}81 = 166{,}77$ N. C'est le même résultat.
+4. **Ensemble.** Imaginez les deux caisses dans un même sac. On ne compte que ce qui agit de l'extérieur : la Terre et le câble du haut. La masse totale est 17 kg, donc $T_1 = 17 \times 9{,}81 = 166{,}77$ N. C'est le même résultat.
+   - **Pourquoi $T_2$ disparaît.** Le câble entre A et B est dans le sac. Il tire A vers le bas et B vers le haut avec la même valeur, donc ses deux effets s'annulent.
 
 ::: demonstration
 
@@ -578,12 +584,13 @@ Accrochée au peson, la pièce allonge le ressort de 8,6 cm.
 2. **Quotients.** 0,1019 ; 0,0994 ; 0,1002 ; 0,1007 ; 0,0999 cm/N.
 3. **Proportionnel.** Oui : les quotients sont presque égaux. Les petits écarts viennent de la lecture de la règle.
 4. **Coefficient.** La somme des cinq quotients vaut 0,5021, donc $k = 0{,}5021 \div 5 \approx 0{,}1004$ cm/N.
-5. **Pièce.** L'allongement vaut $k \times P$, donc $P = 8{,}6 \div 0{,}1004 \approx 85{,}7$ N. On divise par $g$ : $m = 85{,}7 \div 9{,}81 \approx 8{,}7$ kg.
+5. **Pièce.** L'allongement vaut $k \times P$. On connaît le produit, on cherche un facteur, donc on divise : $P = 8{,}6 \div 0{,}1004 \approx 85{,}7$ N. On divise ensuite par $g$ : $m = 85{,}7 \div 9{,}81 \approx 8{,}7$ kg.
+   - **Vérification.** 8,6 cm est entre 7,9 cm (8 kg) et 9,8 cm (10 kg). La masse doit être entre 8 et 10 kg : 8,7 kg convient.
 6. **Palan.** 8,7 kg dépasse la limite de 8 kg et reste sous celle de 10 kg.
 
 **Décision : lever la pièce avec le palan de 10 kg ; le palan de 8 kg serait en surcharge.**
 
-Le programme refait tout le calcul. Changez l'allongement `PART_STRETCH_CM` pour peser une autre pièce.
+Le programme refait tout le calcul. Changez seulement l'allongement `PART_STRETCH_CM` pour peser une autre pièce.
 
 ```python run
 GRAVITY = 9.81                       # N/kg
@@ -597,8 +604,12 @@ def fr(value, digits=1):
     return f"{value:.{digits}f}".replace(".", ",")
 
 
-weights = [mass * GRAVITY for mass in MASSES_KG]
-ratios = [stretch / weight for stretch, weight in zip(STRETCHES_CM, weights)]
+weights = []
+for mass in MASSES_KG:
+    weights.append(mass * GRAVITY)
+ratios = []
+for k in range(5):
+    ratios.append(STRETCHES_CM[k] / weights[k])
 # valeur retenue, au dix-millième
 coefficient = round(sum(ratios) / len(ratios), 4)
 print("quotients :", " ; ".join(fr(ratio, 4) for ratio in ratios), "cm/N")

@@ -35359,6 +35359,79 @@
         "findings": "Une seule phrase changée depuis la passe précédente (rappel de 9,81 N/kg avant les cinq questions) : les réponses 58,9 N, 20 N et 5 cm restent justes.",
         "fingerprint": "ddf9fa4102cb",
         "invariants": "f5276004912c"
+      },
+      {
+        "agent": "prof",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Cinq points de blocage d'un élève traités : grammes à convertir sous la formule, valeur arrondie de g dans certains énoncés, flèches qui ne partent pas de la même hauteur, disparition de T2 pour l'ensemble des deux caisses, division par k avec une vérification.",
+        "fingerprint": "32deeb74820e",
+        "invariants": "d2565e6a2749"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Ajouts recalculés : 500 g = 0,5 kg ; 7,9 < 8,6 < 9,8 cm donne bien une masse entre 8 et 10 kg. Les autres valeurs n'ont pas changé.",
+        "fingerprint": "32deeb74820e",
+        "invariants": "d2565e6a2749"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Les démonstrations n'ont pas changé. L'explication de T2 (effets opposés, même valeur, câble de masse négligée) s'accorde avec l'énoncé et la démonstration de l'exercice 5.",
+        "fingerprint": "32deeb74820e",
+        "invariants": "d2565e6a2749"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Contre-calcul de la pièce : 8,7 x 9,81 x 0,1004 = 8,57 cm, proche des 8,6 cm mesurés.",
+        "fingerprint": "32deeb74820e",
+        "invariants": "d2565e6a2749"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 4,
+        "date": "2026-12-20",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Programme de l'exercice 7 réécrit avec des boucles simples, vérifié seul par check_python.py : aucune erreur.",
+        "fingerprint": "32deeb74820e",
+        "invariants": "d2565e6a2749"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Sorties identiques à celles d'avant : 0,1004 cm/N, 85,7 N, 8,7 kg, palan de 10 kg.",
+        "fingerprint": "32deeb74820e",
+        "invariants": "d2565e6a2749"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : plus de zip ni de liste en compréhension, une étape par ligne. Le texte dit quelle valeur changer.",
+        "fingerprint": "32deeb74820e",
+        "invariants": "d2565e6a2749"
+      },
+      {
+        "agent": "schemas",
+        "pass": 8,
+        "date": "2026-12-20",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Aucun dessin modifié. Légende ajoutée sous l'exemple travaillé (flèches décalées en hauteur, longueurs égales) comparée à l'image du dessin : 5,9 cm pour les deux flèches, départs à deux hauteurs. Concordance.",
+        "fingerprint": "32deeb74820e",
+        "invariants": "d2565e6a2749",
+        "drawings": "fe08379efe2f"
       }
     ],
     "physique/fil-1-forces-equilibre/frottement-adherence.md": [
