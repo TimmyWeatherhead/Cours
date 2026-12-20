@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300">
-  <title>Corrigé exercice 3 : délai de traversée aujourd'hui, avec option A, avec option B</title>
+  <title>Corrigé exercice 7 : délai de traversée aujourd'hui, avec option A, avec option B</title>
   <rect x="10" y="10" width="900" height="280" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
-  <text x="30" y="40" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937">Corrigé exercice 3 — délai de traversée selon l'option (55 px par jour)</text>
+  <text x="30" y="40" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937">Corrigé exercice 7 — délai de traversée selon l'option</text>
 
   <!-- aujourd'hui : 12 j = 660 px -->
   <text x="160" y="92" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">Aujourd'hui</text>
@@ -22,5 +22,5 @@
   <line x1="500" y1="60" x2="500" y2="240" stroke="#7c3aed" stroke-width="2" stroke-dasharray="8 5"/>
   <text x="510" y="56" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#7c3aed">objectif client : 6 jours</text>
 
-  <text x="30" y="270" font-family="Arial, sans-serif" font-size="13" fill="#374151">B atteint l'objectif ; A redevient nécessaire seulement si la demande monte (takt 12,5 min, cf. exercice 1).</text>
+  <text x="30" y="270" font-family="Arial, sans-serif" font-size="13" fill="#374151">B atteint l'objectif ; A redevient nécessaire seulement si la demande monte (takt 12,5 min, voir exercice 2).</text>
 </svg>

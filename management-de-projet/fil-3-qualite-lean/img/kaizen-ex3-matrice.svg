@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460" font-family="Arial, Helvetica, sans-serif">
-  <title>Exercice 3 : les trois problèmes positionnés par coût mensuel et jours-homme, C lancé en premier, B mis en observation</title>
+  <title>Exercice 7 : les trois problèmes positionnés par coût mensuel et jours-homme, C lancé en premier, B mis en observation</title>
   <rect x="2" y="2" width="916" height="456" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
-  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">7. Exercice 3 — prioriser : coût du problème contre effort de résolution</text>
+  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">7. Exercice 7 — prioriser : coût du problème contre effort de résolution</text>
   <g stroke="#e5e7eb" stroke-width="1">
     <line x1="120" y1="260" x2="860" y2="260"/><line x1="120" y1="160" x2="860" y2="160"/>
   </g>

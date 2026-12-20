@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 5 : délai réel divisé par délai prévu, dix programmes</title>
+  <rect x="4" y="4" width="912" height="322" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : délai réel divisé par délai prévu, dix programmes</text>
+  <text x="150.0" y="280.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,9</text>
+  <text x="282.7" y="280.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1,0</text>
+  <text x="415.5" y="280.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1,1</text>
+  <text x="548.2" y="280.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1,2</text>
+  <text x="680.9" y="280.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1,3</text>
+  <text x="813.6" y="280.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1,4</text>
+  <polyline points="150.0,74.0 150.0,260.0 880.0,260.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880.0" y="302.0" font-size="12.5" fill="#6b7280" text-anchor="end">rapport réel / prévu</text>
+  <polyline points="282.7,80.0 282.7,260.0" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="282.7" y="72.0" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="bold">à l'heure</text>
+  <text x="140.0" y="139.0" font-size="15" fill="#ea580c" text-anchor="end" font-weight="bold">Delta</text>
+  <circle cx="216.4" cy="134.0" r="7" fill="#ea580c"/>
+  <circle cx="282.7" cy="134.0" r="7" fill="#ea580c"/>
+  <circle cx="309.3" cy="134.0" r="7" fill="#ea580c"/>
+  <circle cx="349.1" cy="134.0" r="7" fill="#ea580c"/>
+  <circle cx="388.9" cy="134.0" r="7" fill="#ea580c"/>
+  <circle cx="415.5" cy="134.0" r="7" fill="#ea580c"/>
+  <circle cx="442.0" cy="134.0" r="7" fill="#ea580c"/>
+  <circle cx="521.6" cy="134.0" r="7" fill="#ea580c"/>
+  <circle cx="614.5" cy="134.0" r="7" fill="#ea580c"/>
+  <circle cx="813.6" cy="134.0" r="7" fill="#ea580c"/>
+  <polyline points="521.6,116.0 521.6,152.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <text x="527.6" y="118.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">8 sur 10 : 1,18</text>
+  <text x="140.0" y="211.0" font-size="15" fill="#059669" text-anchor="end" font-weight="bold">Epsilon</text>
+  <circle cx="229.6" cy="206.0" r="7" fill="#059669"/>
+  <circle cx="256.2" cy="206.0" r="7" fill="#059669"/>
+  <circle cx="269.5" cy="206.0" r="7" fill="#059669"/>
+  <circle cx="282.7" cy="206.0" r="7" fill="#059669"/>
+  <circle cx="296.0" cy="206.0" r="7" fill="#059669"/>
+  <circle cx="309.3" cy="206.0" r="7" fill="#059669"/>
+  <circle cx="322.5" cy="206.0" r="7" fill="#059669"/>
+  <circle cx="335.8" cy="206.0" r="7" fill="#059669"/>
+  <circle cx="362.4" cy="206.0" r="7" fill="#059669"/>
+  <circle cx="402.2" cy="206.0" r="7" fill="#059669"/>
+  <polyline points="335.8,188.0 335.8,224.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <text x="341.8" y="190.0" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">8 sur 10 : 1,04</text>
+</svg>

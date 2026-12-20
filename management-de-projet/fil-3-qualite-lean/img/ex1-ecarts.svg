@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="410" viewBox="0 0 920 410">
-  <title>Écarts d'estimation signés des huit programmes de l'exercice 1, lignes de repère à plus ou moins 25 pour cent</title>
+  <title>Écarts d'estimation signés des huit programmes de l'exercice 3, lignes de repère à plus ou moins 25 pour cent</title>
   <rect x="5" y="5" width="910" height="400" rx="12" fill="#ffffff" stroke="#d1d5db"/>
-  <text x="30" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937">5. Écarts d'estimation par programme — exercice 1</text>
+  <text x="30" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937">5. Écarts d'estimation par programme — exercice 3</text>
   <text x="890" y="60" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">écart (réel − prévu) / prévu, en %</text>
 
   <!-- repères -->
@@ -28,7 +28,7 @@
   <text x="440" y="288" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke">−11,5</text>
   <text x="540" y="109" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke">+33,3</text>
   <text x="640" y="154" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke">+20,0</text>
-  <text x="740" y="320" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke">−20,8</text>
+  <text x="740" y="333" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke">−20,8</text>
   <text x="840" y="177" font-family="Arial, sans-serif" font-size="12" fill="#1f2937" text-anchor="middle" stroke="#fff" stroke-width="4" paint-order="stroke">+13,3</text>
 
   <!-- abscisses -->
