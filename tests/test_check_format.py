@@ -279,6 +279,9 @@ Une entrée par choix.
 
 - famille : Industrie
 - cours : [Design patterns](informatique/patterns/design-patterns.md)
+- cours : [Intégrales](mathematiques/fil-1-linearite/integrales.md)
+- cours : [Dérivation](mathematiques/fil-1-linearite/derivation.md)
+- cours : [Équations](mathematiques/fil-1-linearite/equations.md)
 - à venir : Bases de données, SQL
 
 ## Poste : Technicien supérieur
@@ -1053,6 +1056,8 @@ class TestPhysics(BaseTest):
         other = self.with_demonstrations(MODEL_CHAPTER).replace(self.MATHS_DIRECTORY, self.PHYSICS_DIRECTORY)
         for name in ('integrales.md', 'derivation.md', 'equations.md'):
             (chapter_dir / name).write_text(physics if name == 'integrales.md' else other, encoding='utf-8')
+        with (repo.root / 'metiers.md').open('a', encoding='utf-8') as careers:
+            careers.write(f'\n## Secteur : Énergie\n\n- cours : [Intégrales]({chapter_dir.relative_to(repo.root).as_posix()}/integrales.md)\n- cours : [Équations]({chapter_dir.relative_to(repo.root).as_posix()}/equations.md)\n')
         path_folder = repo.root / 'physique' / 'parcours'
         path_folder.mkdir(parents=True)
         (path_folder / 'ressources.md').write_text(RESOURCES, encoding='utf-8')

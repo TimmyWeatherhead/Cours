@@ -202,8 +202,10 @@
     "deep_section_title": "^#{2,3} Approfondissement : \\S"
   },
   "careers": {
-    "$comment": "Profils métier (page Métiers du site) : une entrée « ## Genre : Nom » par secteur, fonction ou poste, puis des lignes « - clé : valeur ».",
+    "$comment": "Profils métier (page Métiers du site) : une entrée « ## Genre : Nom » par secteur, fonction ou poste, puis des lignes « - clé : valeur ». Un cours rejoint aussi un métier par le champ « course_field » de son en-tête, liste de noms de ce fichier (demande de Timmy, 2026-12-20) : code metier-inconnu (erreur) ; un cours qu'aucun métier ne mène à lire, ni par ce champ, ni par ce fichier, ni par les « Vient de », donne l'avertissement metier-absent, sauf dans « exempt_subjects » (cours officiels) (tools/career_membership/).",
     "file": "metiers.md",
+    "course_field": "metiers",
+    "exempt_subjects": ["college"],
     "kinds": {
       "sector": "Secteur",
       "function": "Fonction",
@@ -719,6 +721,7 @@
     "journal": "guide-redaction/journal-agents.json",
     "fingerprint_length": 12,
     "fingerprint_ignored_fields": [
+      "metiers",
       "filiere",
       "id"
     ],

@@ -39,9 +39,10 @@ Le vérificateur contrôle la classe des cours, le format du glossaire et le tit
 
 - une entrée par choix : `## Secteur : Nom`, `## Fonction : Nom` (avec `- famille : …` et, facultatif, `- sous-famille : …`, par exemple Industrie › Acquisition ou Production) ou `## Poste : Nom` (avec `- classe visée : …` facultatif) ;
 - `- cours : [titre](chemin/du/cours.md)` pour chaque cours essentiel, `- à venir : Nom` pour un cours pas encore écrit ;
+- un cours rejoint aussi un métier tout seul, par la ligne `metiers: [Maintenance, Qualité]` de son en-tête, sans toucher `metiers.md` ;
 - un poste dont la `classe visée` est plus basse qu'un cours essentiel reçoit à la place les prérequis de ce cours.
 
-Le vérificateur contrôle ce fichier (codes `metier-*`) : genre du titre, clés permises, famille des fonctions, classe visée connue, liens vers des cours existants, entrée sans cours, doublons.
+Le vérificateur contrôle ce fichier (codes `metier-*`) : genre du titre, clés permises, famille des fonctions, classe visée connue, liens vers des cours existants, entrée sans cours, doublons. Il signale aussi un métier inconnu dans l'en-tête d'un cours (`metier-inconnu`) et avertit quand aucun métier ne mène à un cours (`metier-absent`).
 
 Les cours annoncés `- à venir : Nom` (dans `metiers.md` ou dans n'importe quel cours) sont regroupés dans [`guide-redaction/cours-a-venir.md`](guide-redaction/cours-a-venir.md) par `python3 tools/upcoming_courses.py` (ajouter `--copy-to <chemin>` pour en écrire aussi une copie, par exemple dans le dossier « nouveaux cours à valider »). La matière, la classe et les cours qui semblent déjà les traiter sont dans `tools/upcoming-courses.json` ; la CI échoue si un cours à venir n'y est pas classé, si la liste n'est pas à jour, ou si un cours annoncé « à venir » est déjà écrit (classé « written », ou cours publié du même titre avant « : ») : `python3 tools/upcoming_courses.py --link` remplace alors la ligne par un lien « cours » et retire le classement (règle de Timmy, 2026-12-14).
 

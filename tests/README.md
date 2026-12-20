@@ -2,7 +2,7 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1943 tests**, tous verts le 2026-12-17 (les 8 tests des pièges et les 28 tests de la reprise : le 2026-12-18 ; les 6 tests des types de documents : le 2026-12-20). Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1952 tests**, tous verts le 2026-12-17 (les 8 tests des pièges et les 28 tests de la reprise : le 2026-12-18 ; les 6 tests des types de documents et les 9 tests des métiers d'un cours : le 2026-12-20). Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt      | Suite                                                                                                                                   | Tests                                                                                                                                                                                                                                        | Lancer                                                                                         | En CI                                                                                                                                                       |
 | ---------- | --------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -1114,6 +1114,19 @@ Après la PR Cours #153 (protection du Python des cours) : modules du navigateur
 - un chemin écrit à la manière de Windows donne le même type.
 - dans une matière inscrite en entier, les règles d'un cours visent le cours, pas le parcours ni la fiche.
 - les dossiers sans identifiant obligatoire sont ceux des parcours et des fiches.
+
+# 1 octodecies. Dépôt Cours : les métiers d'un cours (8)
+
+`tests/test_career_membership.py` : paquet `tools/career_membership/` (conception par le domaine : le domaine ne lit aucun fichier), appelé par `check_format.py`. Un neuvième test, dans `tests/test_agent_pipeline.py`, vérifie que la consigne fait remplir le champ « metiers » du cours rangé, sans toucher `metiers.md`.
+
+- un cours qui déclare un métier connu passe, quelle que soit la casse.
+- un métier absent de `metiers.md` est une erreur.
+- un cours dans aucun métier donne un avertissement, pas une erreur.
+- un cours nommé par `metiers.md` passe, et tous ceux qu'il faut lire avant aussi, même en boucle.
+- un parcours, une fiche et un cours officiel du collège n'ont pas besoin d'un métier.
+- le champ fait entrer le cours et celui d'où il vient ; un lien « Sert à » ne compte pas.
+- sans le champ, les deux cours sont signalés.
+- ajouter le champ à un cours déjà relu ne demande pas de refaire les passes des agents.
 
 # 2. Dépôt site-cours : les tests du site (1258)
 
