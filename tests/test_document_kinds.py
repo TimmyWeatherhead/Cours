@@ -38,6 +38,11 @@ class TestDomain(unittest.TestCase):
         self.assertTrue(is_course('mathematiques/fil-6-graphes-reseaux/graphes-parcours-largeur-profondeur.md'))
         self.assertTrue(is_course('mathematiques/fil-6-graphes-reseaux/parcours.md'))
 
+    def test_careers_file(self):
+        """Types de documents : « metiers.md », à la racine, est le document des métiers ; ailleurs, ce nom est celui d'un cours."""
+        self.assertIs(kind_of('metiers.md'), DocumentKind.CAREERS)
+        self.assertIs(kind_of('physique/fil-2-mouvement/metiers.md'), DocumentKind.COURSE)
+
     def test_windows_path(self):
         """Types de documents : un chemin écrit à la manière de Windows donne le même type."""
         self.assertIs(kind_of('physique\\parcours\\progression.md'), DocumentKind.PATH)
@@ -56,7 +61,7 @@ class TestCheckFormat(unittest.TestCase):
     def test_same_kinds_as_the_ids(self):
         """Types de documents : les dossiers sans identifiant obligatoire sont ceux des parcours et des fiches."""
         rules = json.loads((TOOLS / 'format-rules.json').read_text(encoding='utf-8'))
-        folders = {kind.value for kind in DocumentKind if kind is not DocumentKind.COURSE}
+        folders = {DocumentKind.PATH.value, DocumentKind.TIPS.value}
         self.assertEqual(set(rules['course_ids']['exempt_folder_names']), folders)
 
 
