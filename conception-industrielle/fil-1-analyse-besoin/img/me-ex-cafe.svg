@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 1 : la pieuvre de la machine à café</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : la pieuvre de la machine à café</text>
+  <polyline points="406.2,181.5 150.0,103.0" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+  <polyline points="513.8,188.5 770.0,110.0" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+  <polyline points="406.2,195.5 150.0,117.0" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+  <polyline points="513.8,221.5 770.0,300.0" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+  <polyline points="406.2,212.5 150.0,134.0" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+  <polyline points="406.2,221.5 150.0,300.0" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+  <polyline points="460.0,233.0 460.0,335.0" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+  <rect x="75.0" y="88.0" width="150.0" height="44.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" rx="6"/>
+  <text x="150.0" y="115.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">utilisateur</text>
+  <rect x="695.0" y="88.0" width="150.0" height="44.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" rx="6"/>
+  <text x="770.0" y="115.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">tasse</text>
+  <rect x="695.0" y="278.0" width="150.0" height="44.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" rx="6"/>
+  <text x="770.0" y="305.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">marc</text>
+  <rect x="75.0" y="278.0" width="150.0" height="44.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" rx="6"/>
+  <text x="150.0" y="297.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">prise</text>
+  <text x="150.0" y="313.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">électrique</text>
+  <rect x="385.0" y="313.0" width="150.0" height="44.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" rx="6"/>
+  <text x="460.0" y="340.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">plan de travail</text>
+  <ellipse cx="460" cy="205" rx="95" ry="40" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.4"/>
+  <text x="460.0" y="202.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">Machine</text>
+  <text x="460.0" y="218.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">à café</text>
+  <text x="329.4" y="162.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">a</text>
+  <text x="615.9" y="161.2" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">a</text>
+  <text x="278.8" y="160.5" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">d</text>
+  <text x="615.9" y="256.8" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">d</text>
+  <text x="253.5" y="169.7" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">e</text>
+  <text x="304.1" y="256.8" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">b</text>
+  <text x="460.0" y="283.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">c</text>
+  <text x="460.0" y="385.0" font-size="13" fill="#6b7280" text-anchor="middle">Bleu : deux éléments reliés. Orange : un seul élément.</text>
+</svg>
