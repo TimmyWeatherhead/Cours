@@ -55505,6 +55505,169 @@
         "findings": "7 exercices de difficulté 1 à 5 relus",
         "fingerprint": "cd77f203eba3",
         "invariants": "34f2fffd0af2"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-20",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Cours refondu : objectifs, parcours, 5 pièges, 5 questions finales. Les formules des réactions d'une poutre sur deux appuis sont maintenant dans la leçon, les exercices 1, 4, 5 et 6 s'en servent.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-20",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exercices 5 et 6 échangés : l'ancien 5 reprenait les données du 6. L'exercice 7 garde son numéro et ses valeurs, citées par le cours sur le cisaillement.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "prof",
+        "pass": 15,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Le bras de la potence ne s'appelle plus « flèche », mot gardé pour le déplacement. Les démonstrations qui recopiaient une solution sont retirées.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "sources",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Lus : F. Golay, université de Toulon (poutre, Bernoulli, superposition, PFS) ; P. Stephan et V. Blanchot, INSA (matériau, Saint-Venant, liaisons, chargement). Programme R2.02 relu dans l'annexe du BUT GMP.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Les limites 5 et 10 du rapport L/h et la longueur de la zone de Saint-Venant sont dites ordres de grandeur, sans preuve.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Outil humanizer : 0 erreur après deux phrases coupées ; avertissement sur le mot fondamental gardé, c'est le nom du PFS.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Interprétations relues : chacune donne le sens du résultat ou la décision.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Image de la règle et de la gomme ajoutée pour l'élancement.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Contrôle du français : 0 erreur ; PFS, RDM, IPE et INSA expliqués.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Virgules décimales, espaces des milliers et unités relues dans les solutions.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 3,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Accords relus dans les puces des liaisons et des pièges.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "19 dessins regardés : pointes de flèches à la couleur du trait, vrais indices, étiquettes de la potence dégagées, cote ajoutée au convoyeur, numéro d'exercice corrigé.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e",
+        "drawings": "8ac3d42ef7cc"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 13,
+        "date": "2026-12-20",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Réactions refaites par les moments : 800 et 640 N, 400 et 600 N, 7 908,7 et 4 575,3 N, 9 408,7 et 9 075,3 N.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 14,
+        "date": "2026-12-20",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Résultante contrôlée par addition de 100 000 morceaux : 1 440 N à 0,8 m. Erreur du bras de levier recalculée : 4,5 millionièmes.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-20",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Potence à tirant refaite : 11 196 N, 10 014 N, 102 N, diamètre minimal 9,44 mm, 142,6 MPa pour 10 mm.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 13,
+        "date": "2026-12-20",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Programme de superposition : 9 408,7 N, 9 075,3 N et 18 484 N, comme dans la solution.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 14,
+        "date": "2026-12-20",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Programme du tirant : 11 196 N, puis 222,7, 142,6 et 99,0 MPa.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Deux programmes gardés, réutilisables en changeant les premières lignes ; cinq qui recopiaient un calcul sont retirés.",
+        "fingerprint": "91b4ea9c05b0",
+        "invariants": "515e647e4f9e"
       }
     ],
     "resistance-des-materiaux/fil-1-bases/torseur-cohesion.md": [

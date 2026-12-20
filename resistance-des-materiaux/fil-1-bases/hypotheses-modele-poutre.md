@@ -5,22 +5,39 @@ niveau: avance
 classe: BAC+1
 tags: [but-gmp, R2.02, poutre, hypothèses, Saint-Venant, Navier-Bernoulli, élasticité]
 ordre: 1
-resume: La statique suppose les pièces indéformables ; la résistance des matériaux les laisse se déformer, pour savoir si elles cassent ou fléchissent trop. On réduit une pièce longue à sa ligne moyenne, on pose les hypothèses (matériau élastique, petites déformations, Navier-Bernoulli, Saint-Venant), on modélise charges et liaisons, puis on applique le PFS.
+resume: La statique suppose les pièces indéformables ; la résistance des matériaux les laisse se déformer, pour savoir si elles cassent ou fléchissent trop. On réduit une pièce longue à sa ligne moyenne, on vérifie les hypothèses (matériau élastique, petites déformations, Navier-Bernoulli, Saint-Venant), on modélise charges et liaisons, puis on calcule les réactions.
 ---
 
-> **Fil rouge 1 (bases de la RDM)** · **Vient de** : [statique du solide](../../physique/fil-1-forces-equilibre/statique-solide-liaisons.md) (liaisons, PFS) · outil maths : [torseurs et statique](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md) · **Sert à** : [torseur de cohésion](torseur-cohesion.md), [traction et compression](traction-compression.md) (Saint-Venant), toute la RDM
+> **Fil rouge 1 (bases de la RDM)** · **Vient de** : [statique du solide](../../physique/fil-1-forces-equilibre/statique-solide-liaisons.md) (liaisons, principe fondamental de la statique) · outil mathématique : [torseurs et statique](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md) · **Sert à** : [torseur de cohésion](torseur-cohesion.md), [traction et compression](traction-compression.md) (Saint-Venant), toute la RDM
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.02 « Dimensionnement des structures » (hypothèses de la résistance des matériaux, modèle poutre, modélisation des charges et des liaisons) ; repère : fiche F112 « RDM » du PPN du DUT GMP 2010
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.02 « Dimensionnement des structures », point « Modéliser une structure avec les hypothèses “poutre” » ; repère : fiche F112 « RDM » du PPN du DUT GMP 2010
+
+**À la fin de ce cours, vous saurez :**
+
+- décider si une pièce se calcule comme une poutre (exercices 2 et 7) ;
+- remplacer une charge répartie par sa résultante (exercices 1 et 5) ;
+- choisir les liaisons d'une poutre et calculer ses réactions (exercices 1, 4 et 5) ;
+- additionner les effets de plusieurs charges (exercice 6) ;
+- vérifier que les hypothèses tiennent, et dire où elles ne tiennent plus (exercices 3 et 5).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations servent à approfondir : vous pouvez les passer à la première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
 ## De la statique à la résistance des matériaux
 
-En statique, vous avez traité chaque pièce comme un **solide indéformable** : le PFS donne les actions dans les liaisons, et la pièce ne change pas de forme.
+En statique, chaque pièce est un **solide indéformable**. Le principe fondamental de la statique (PFS) donne les actions dans les liaisons, et la pièce ne change pas de forme.
 
 Une potence peut pourtant être en équilibre et **casser**, ou plier tellement que le palan devient inutilisable. La statique ne voit ni l'un ni l'autre.
 
-La **résistance des matériaux** (RDM) étudie le **solide déformable**. Elle répond à deux questions : la pièce **résiste**-t-elle (pas de rupture, pas de déformation permanente) ? Est-elle assez **rigide** (sa déformation reste-t-elle acceptable) ?
+La **résistance des matériaux** (RDM) étudie le **solide déformable**. Elle répond à deux questions :
+
+- la pièce **résiste**-t-elle, sans rupture ni déformation permanente ?
+- est-elle assez **rigide**, c'est-à-dire sa déformation reste-t-elle acceptable ?
 
 ::: facile
 En statique, la pièce garde toujours sa forme.
@@ -33,11 +50,11 @@ La pièce reste assez rigide.
 
 ## Ce qu'est une poutre
 
-Une **poutre** est un solide dont une dimension, la longueur, est grande devant les deux autres. On la décrit avec trois mots :
+Une **poutre** est un solide dont la longueur est grande devant les deux autres dimensions. On la décrit avec trois mots :
 
 - la **section droite** est la coupe de la pièce perpendiculaire à sa longueur ;
 - $G$ est le **centre de gravité** de la section droite ;
-- la **ligne moyenne** est la ligne qui relie les centres de gravité $G$ de toutes les sections droites.
+- la **ligne moyenne** relie les centres de gravité $G$ de toutes les sections droites.
 
 Le repère est $(G, \vec{x}, \vec{y}, \vec{z})$ : $\vec{x}$ le long de la ligne moyenne, $\vec{y}$ vers le haut dans le plan des charges, $\vec{z}$ vers vous.
 
@@ -48,7 +65,7 @@ Le repère est $(G, \vec{x}, \vec{y}, \vec{z})$ : $\vec{x}$ le long de la ligne 
 - **Ligne rouge.** C'est la ligne moyenne : la poutre entière se dessine comme ce trait.
 - **Trait violet.** C'est une section droite, de centre $G$ ; à droite, on la voit de face.
 - **Cote h.** C'est la plus grande dimension de la section.
-- **Interprétation.** On parle de poutre quand $L$ vaut au moins 5 à 10 fois $h$ ; c'est un ordre de grandeur usuel, pas une loi.
+- **Interprétation.** Une seule longueur et une seule section suffisent à décrire la pièce : le calcul devient simple.
 
 ::: facile
 Une poutre est une pièce longue et fine.
@@ -60,28 +77,30 @@ On dessine la poutre par sa ligne moyenne.
 
 ## Les hypothèses du modèle
 
-Pour calculer simplement, la RDM pose des hypothèses. On les vérifie avant chaque calcul.
+Le modèle poutre repose sur quatre hypothèses. On les vérifie avant chaque calcul.
 
-- **Matériau.** Il est **continu** (pas de vide ni de fissure), **homogène** (le même partout), **isotrope** (les mêmes propriétés dans toutes les directions) et **élastique linéaire** (déformation proportionnelle à l'effort, retour à la forme initiale au déchargement).
+- **Matériau.** Il est **homogène** (le même partout), **isotrope** (les mêmes propriétés dans toutes les directions) et **élastique linéaire** : sa déformation est proportionnelle à l'effort et disparaît au déchargement.
 - **Petites déformations.** Les déplacements sont petits devant les dimensions : on écrit l'équilibre sur la forme **non déformée**.
 - **Navier-Bernoulli.** Une section droite plane reste plane et perpendiculaire à la ligne moyenne après déformation.
-- **Saint-Venant.** Loin des points où l'on applique les charges, leur effet ne dépend que de leur torseur, c'est-à-dire de leur résultante et de leur moment, et non de la façon dont on les applique.
+- **Saint-Venant.** Loin des points où l'on applique une charge, son effet ne dépend que de sa résultante et de son moment, pas de la façon dont on l'applique.
+
+Un acier courant respecte la première hypothèse. Le bois, dont les fibres ont une direction, n'est pas isotrope.
 
 ![Hypothèse de Navier-Bernoulli : avant chargement, sections droites planes et perpendiculaires à la ligne moyenne ; après flexion, elles restent planes et perpendiculaires à la ligne moyenne courbée](img/hyp-navier.svg)
 
 **Sur le schéma.**
 
-- **Panneau de gauche.** Avant chargement, les sections droites (en violet) sont planes et perpendiculaires à la ligne moyenne.
-- **Panneau de droite.** Après flexion, la ligne moyenne se courbe ; les sections tournent mais restent des segments droits, perpendiculaires à elle.
-- **Interprétation.** Ces sections planes permettront de calculer les contraintes dans toute la section à partir de quelques nombres.
+- **Panneau de gauche.** Avant chargement, les sections droites, en violet, sont perpendiculaires à la ligne moyenne.
+- **Panneau de droite.** Après flexion, la ligne moyenne se courbe ; les sections tournent mais restent droites et perpendiculaires à elle.
+- **Interprétation.** Grâce à ces sections planes, quelques nombres suffiront pour calculer les contraintes dans toute la section.
 
-![Principe de Saint-Venant sur une barre tendue de hauteur h : efforts perturbés sur environ h près des extrémités, où F est appliquée en un point ; efforts uniformes loin des extrémités](img/hyp-saint-venant.svg)
+![Principe de Saint-Venant sur une barre tendue de hauteur h : contraintes perturbées sur environ h près des extrémités, où F est appliquée en un point ; contraintes uniformes loin des extrémités](img/hyp-saint-venant.svg)
 
 **Sur le schéma.**
 
-- **Zones orange.** Près des extrémités, sur une longueur d'environ $h$, les efforts intérieurs dépendent de la façon dont on tire.
-- **Milieu.** Loin des bouts, les efforts sont uniformes : ils ne dépendent que de la résultante $F$.
-- **Interprétation.** Les formules de la RDM sont justes dans la zone du milieu, pas tout près d'une charge ou d'un appui.
+- **Zones orange.** Près des bouts, les flèches violettes sont inégales : la matière proche du point de traction est plus chargée.
+- **Milieu.** Loin des bouts, elles sont toutes égales.
+- **Interprétation.** Les formules de la RDM sont justes au milieu, pas tout près d'une charge ou d'un appui.
 
 ::: facile
 Le matériau est le même partout.
@@ -93,7 +112,7 @@ Loin des charges, seule compte leur somme.
 
 ## La démarche de la RDM
 
-Chaque calcul de RDM suit le même chemin, du montage réel jusqu'à la décision.
+Chaque calcul de RDM suit le même chemin, de la pièce réelle jusqu'à la décision.
 
 ```mermaid
 flowchart TB
@@ -104,9 +123,9 @@ flowchart TB
     E --> F["Vérifier résistance<br/>et rigidité"]
 ```
 
-Ce cours couvre les deux premières cases : modéliser, puis calculer les réactions. Le [torseur de cohésion](torseur-cohesion.md) ouvre la suite.
+Ce cours couvre les deux étapes qui suivent la pièce réelle : modéliser, puis calculer les réactions. Le [torseur de cohésion](torseur-cohesion.md) ouvre la suite.
 
-> **À retenir** : la RDM remplace une pièce longue par sa **ligne moyenne**, sous des hypothèses précises (matériau élastique, petites déformations, sections planes, Saint-Venant), puis applique la statique **avant** de regarder ce qui se passe à l'intérieur.
+> **À retenir** : la RDM remplace une pièce longue par sa **ligne moyenne**, sous quatre hypothèses que l'on vérifie. Elle calcule d'abord les réactions, puis regarde ce qui se passe à l'intérieur.
 
 ::: facile
 On dessine un modèle de la pièce.
@@ -120,91 +139,289 @@ On vérifie que la pièce tient.
 
 ## Le critère de la poutre
 
-Une pièce se modélise comme une poutre quand sa longueur $L$ est grande devant $h$, la plus grande dimension de sa section droite. Le critère usuel est :
+On compare la longueur $L$ à $h$, la plus grande dimension de la section droite. Le rapport $L/h$ s'appelle l'**élancement géométrique**.
 
-$$\frac{L}{h} \geq 10$$
+| Rapport $L/h$ | Décision |
+|---|---|
+| 10 ou plus | la pièce est une poutre |
+| entre 5 et 10 | modèle approché, à confirmer par un autre calcul |
+| moins de 5 | pièce trop trapue : pas de modèle poutre |
 
-**Ce que cela représente.**
-
-- **Données.** La poutre de pont roulant de l'atelier : $L = 6\,000$ mm, profilé IPE 300, donc $h = 300$ mm.
-- **Méthode.** On divise la longueur par la plus grande dimension de la section, toutes deux en mm :
-
-  $$\frac{L}{h} = \frac{6\,000}{300}$$
-
-- **Résultat.** $L/h = 20$, et $20 \geq 10$.
-- **Interprétation.** C'est une poutre. Entre 5 et 10, le modèle reste utilisable mais approché ; sous 5, la pièce est trop trapue.
-
-## Les petites déformations
-
-La **flèche** $f$ est le déplacement vertical d'un point de la ligne moyenne. Attention au double sens : sur la potence, « la flèche » est aussi le nom du bras horizontal ; $f$ désigne toujours le déplacement. L'hypothèse des petites déformations s'écrit :
-
-$$\frac{f}{L} \ll 1$$
+Ces limites sont des ordres de grandeur usuels, pas une loi qui se démontre. La théorie demande seulement que les dimensions de la section soient négligeables devant la longueur.
 
 **Ce que cela représente.**
 
-- **Données.** Le bras de la potence, $L = 2\,000$ mm, fléchit de $f = 6$ mm en bout sous $F = 4\,905$ N.
-- **Méthode.** On compare la flèche à la longueur, toutes deux en mm :
+- **Données.** La poutre de pont roulant de l'atelier : $L = 6\,000$ mm, en IPE 300, un profilé en forme de I de $h = 300$ mm de haut.
+- **Résultat.** $L/h = 6\,000/300 = 20$.
+- **Interprétation.** 20 dépasse 10 : c'est une poutre. Le rapport n'a pas d'unité, à condition de prendre les deux longueurs dans la même.
 
-  $$\frac{f}{L} = \frac{6}{2\,000}$$
+## L'erreur des petites déformations
 
-- **Résultat.** $f/L = 0{,}003$, soit 3 ‰, très petit devant 1.
-- **Interprétation.** On peut écrire le moment de $F$ avec le bras de levier $L$ de la forme non déformée ; l'exercice 3 chiffre l'erreur.
+La **flèche** $f$ est le déplacement vertical d'un point de la ligne moyenne. Quand une charge $F$ fait fléchir une poutre encastrée de longueur $L$, son bout descend de $f$. Son bras de levier devient un peu plus court que $L$.
 
-![Petites déformations : la flèche de 2 000 mm fléchit de f = 6 mm sous F = 4 905 N (déformée exagérée 15 fois) ; on écrit l'équilibre sur la forme non déformée, bras de levier L = 2 000 mm](img/hyp-petites-def.svg)
+On garde pourtant $L$ dans les calculs. L'erreur relative $e$ commise sur le moment est alors :
+
+$$e = 1 - \sqrt{1 - \left(\frac{f}{L}\right)^2} \approx \frac{1}{2}\left(\frac{f}{L}\right)^2$$
+
+**Ce que cela représente.**
+
+- **Données.** Le bras de la potence : $L = 2\,000$ mm et $f = 6$ mm au bout. C'est une valeur arrondie vers le haut : le cours sur la [flèche](../fil-2-flexion/deformee-fleche.md) calcule 4,7 mm.
+- **Résultat.** $f/L = 6/2\,000 = 0{,}003$, donc $e \approx 0{,}003^2/2 = 4{,}5 \times 10^{-6}$.
+- **Interprétation.** L'erreur est de 4,5 millionièmes : on peut l'oublier. L'hypothèse des petites déformations est vérifiée.
+
+![Petites déformations : le bras de 2 000 mm fléchit de f = 6 mm sous F = 4 905 N (déformée exagérée 15 fois) ; on écrit l'équilibre sur la forme non déformée, bras de levier L = 2 000 mm](img/hyp-petites-def.svg)
+
+**Sur le schéma.**
+
+- **Tirets gris.** La forme non déformée, celle sur laquelle on écrit le PFS.
+- **Courbe bleue.** La forme déformée, exagérée 15 fois pour être visible.
+- **Interprétation.** À l'échelle réelle, les deux tracés se confondraient.
+
+::: demonstration L'erreur sur le bras de levier
+
+**Données.** Une poutre encastrée de longueur $L$, dont le bout descend de $f$, avec $f$ inférieur à $L$. On suppose que le bout reste à la distance $L$ de l'encastrement.
+
+**On cherche.** L'erreur relative $e$ commise en prenant $L$ à la place du bras de levier réel $b$.
+
+**Raisonnement.** Démonstration directe. Le segment de longueur $L$, la descente $f$ et le bras horizontal $b$ forment un triangle rectangle.
+
+**Étape 1, l'erreur exacte.**
+
+:::: calcul Le bras de levier réel
+
+- [3] Le théorème de Pythagore donne, $L$ étant l'hypoténuse :
+
+  $$b^2 + f^2 = L^2$$
+
+- [4] On retire $f^2$ aux deux membres :
+
+  $$b^2 = L^2 - f^2$$
+
+- [3] Une longueur est positive : on prend la racine carrée, puis on met $L$ en facteur.
+
+  $$b = L\,\sqrt{1 - \left(\frac{f}{L}\right)^2}$$
+
+- [3] L'erreur relative compare l'écart $L - b$ à $L$ :
+
+  $$e = \frac{L - b}{L}$$
+
+- [1] Résultat, en remplaçant $b$ :
+
+  $$e = 1 - \sqrt{1 - \left(\frac{f}{L}\right)^2}$$
+
+::::
+
+**Étape 2, la valeur approchée.** On pose $u = (f/L)^2$.
+
+:::: calcul L'approximation pour une petite flèche
+
+- [2] L'erreur s'écrit :
+
+  $$e = 1 - \sqrt{1 - u}$$
+
+- [3] On multiplie et on divise par $1 + \sqrt{1 - u}$, qui n'est pas nul :
+
+  $$e = \frac{(1 - \sqrt{1 - u})(1 + \sqrt{1 - u})}{1 + \sqrt{1 - u}}$$
+
+- [4] Au numérateur, l'identité $(a - b)(a + b) = a^2 - b^2$ donne $1 - (1 - u)$, c'est-à-dire $u$ :
+
+  $$e = \frac{u}{1 + \sqrt{1 - u}}$$
+
+- [3] Quand $u$ est très petit, $\sqrt{1 - u}$ est proche de 1 et le dénominateur est proche de 2.
+
+- [1] Résultat, en remplaçant $u$ :
+
+  $$e \approx \frac{1}{2}\left(\frac{f}{L}\right)^2$$
+
+::::
+
+**Conclusion.** L'erreur $e$ est un nombre sans unité. Elle varie comme le carré de $f/L$ : diviser la flèche par 10 divise l'erreur par 100.
+
+**Source.** [Frédéric Golay, *Résistance des matériaux*, SeaTech, université de Toulon, hypothèse des petites perturbations, p. 25](https://freddy.univ-tln.fr/en/Doc/RDM.pdf) ; le calcul lui-même n'utilise que le théorème de Pythagore.
+
+:::
 
 ## La charge répartie et sa résultante
 
-Une **charge répartie** $q$ s'exprime en N/m : c'est la force portée par chaque mètre de poutre, comme le poids propre. Pour le PFS, une charge uniforme sur une longueur $\ell$ équivaut à sa résultante :
+Une **charge répartie** $q$ est la force portée par chaque mètre de poutre, en N/m. Le poids propre en est une. Si elle est uniforme sur une longueur $\ell$, le PFS peut la remplacer par une seule force $Q$. On la place au milieu de la zone chargée, à la distance $d_Q$ de son début :
 
-$$Q = q \, \ell$$
+$$Q = q\,\ell \qquad d_Q = \frac{\ell}{2}$$
 
 **Ce que cela représente.**
 
-- **Données.** Le poids propre de l'IPE 300 : $q = 414$ N/m, sur $\ell = 6$ m.
-- **Méthode.** On multiplie la charge par mètre par la longueur chargée : $Q = q\,\ell = 414 \times 6$.
-- **Résultat.** $Q = 2\,484$ N, appliquée au milieu de la longueur chargée, à 3 m.
-- **Interprétation.** La résultante sert au PFS de toute la poutre ; elle ne remplace pas la charge répartie à l'intérieur.
+- **Données.** L'IPE 300 pèse 42,2 kg par mètre, sur $\ell = 6$ m.
+- **Méthode.** On passe d'abord des kilogrammes aux newtons : $q = 42{,}2 \times 9{,}81 \approx 414$ N/m.
+- **Résultat.** $Q = 414 \times 6 = 2\,484$ N, à $d_Q = 6/2 = 3$ m du début.
+- **Interprétation.** Cette force unique sert au PFS de la poutre entière. Elle ne remplace pas la charge répartie quand on coupe la poutre.
 
 ![Charge ponctuelle F appliquée en un point ; charge répartie q = 414 N/m sur 6 m, équivalente pour la statique à Q = q ℓ = 2 484 N au milieu](img/hyp-charges.svg)
 
+::: demonstration La résultante d'une charge uniforme
+
+**Données.** Une charge uniforme $q$ sur une longueur $\ell$. On mesure $x$ depuis le début de la zone chargée.
+
+**On cherche.** Une force unique $Q$, à la distance $d_Q$, qui a la même somme et le même moment que la charge répartie.
+
+**Raisonnement.** Démonstration directe. On découpe la charge en petits morceaux de longueur $\mathrm{d}x$, qui portent chacun la force $q\,\mathrm{d}x$, puis on les additionne par une intégrale.
+
+**Étape 1, la somme des forces.**
+
+:::: calcul La résultante
+
+- [2] On additionne les forces de tous les morceaux :
+
+  $$Q = \int_0^{\ell} q\,\mathrm{d}x$$
+
+- [3] La charge $q$ est constante : elle sort de l'intégrale, et une primitive de 1 est $x$.
+
+  $$Q = q\,\bigl[x\bigr]_0^{\ell}$$
+
+- [4] On remplace par les bornes :
+
+  $$Q = q\,(\ell - 0)$$
+
+- [1] Résultat :
+
+  $$Q = q\,\ell$$
+
+::::
+
+**Étape 2, la somme des moments.** Autour du début de la zone, un morceau placé en $x$ a le moment $x\,q\,\mathrm{d}x$.
+
+:::: calcul La position de la résultante
+
+- [2] La force unique doit avoir le même moment que la somme des morceaux :
+
+  $$Q\,d_Q = \int_0^{\ell} q\,x\,\mathrm{d}x$$
+
+- [3] Une primitive de $x$ est $x^2/2$ :
+
+  $$Q\,d_Q = q\left[\frac{x^2}{2}\right]_0^{\ell}$$
+
+- [4] On remplace par les bornes, et $Q$ par $q\,\ell$ :
+
+  $$q\,\ell\,d_Q = \frac{q\,\ell^2}{2}$$
+
+- [1] Résultat, en divisant par $q\,\ell$, qui n'est pas nul :
+
+  $$d_Q = \frac{\ell}{2}$$
+
+::::
+
+**Conclusion.** Avec $q$ en N/m et $\ell$ en m, $Q$ est en N et $d_Q$ en m. La résultante passe par le milieu de la zone chargée.
+
+**Source.** [Pierre Stephan et Vincent Blanchot, *Résistance des matériaux*, INSA (institut national des sciences appliquées), 2017, « Le chargement », p. 6](https://moodle.luniversitenumerique.fr/pluginfile.php/830/mod_resource/content/2/INSA-Alternance-2017.pdf) pour la charge répartie ; l'intégrale est détaillée ici.
+
+:::
+
 ## La zone de Saint-Venant
 
-Près d'un point d'application de charge ou d'un appui, les formules de la RDM sont fausses. La longueur $d$ de cette zone perturbée vaut environ :
-
-$$d \approx h$$
+Près d'une charge ou d'un appui, les formules de la RDM sont fausses. Cette zone perturbée s'étend de part et d'autre sur une longueur $d$ voisine de la hauteur de la section : $d \approx h$. C'est un ordre de grandeur, admis ici : sa preuve demande la théorie de l'élasticité.
 
 **Ce que cela représente.**
 
 - **Données.** L'IPE 300 du pont roulant, $h = 300$ mm.
-- **Méthode.** La zone perturbée s'étend de part et d'autre de chaque charge et de chaque appui : $d \approx h = 300$ mm.
-- **Résultat.** Autour de chaque appui et du palan, $d \approx 0{,}3$ m.
-- **Interprétation.** Ces zones demandent un calcul local (pression de contact, ou calcul par éléments finis, vu plus tard), pas les formules de poutre.
+- **Résultat.** $d \approx h = 300$ mm, soit $300/1\,000 = 0{,}3$ m autour de chaque appui et du palan.
+- **Interprétation.** Ces zones demandent un calcul local : pression de contact, ou éléments finis, vus plus tard.
 
-## Les liaisons et le PFS en plan
+## Les liaisons et les équations du PFS
 
-Une liaison est modélisée par ses inconnues : appui simple, une force $Y$ ; articulation, $X$ et $Y$ ; encastrement, $X$, $Y$ et un moment $M$. Le PFS en plan donne trois équations :
-
-$$\sum F_x = 0 \qquad \sum F_y = 0 \qquad \sum M_O = 0$$
-
-**Ce que cela représente.**
-
-- **Données.** Une poutre posée sur une articulation et un appui simple : 3 inconnues, $X_A$, $Y_A$, $Y_B$.
-- **Méthode.** On compte les inconnues de liaison : $n_i = 2 + 1 = 3$, à comparer aux 3 équations du PFS.
-- **Résultat.** Nombre d'inconnues $n_i = 3$ et d'équations $n_e = 3$, donc $n_i - n_e = 0$ : la poutre est isostatique, le PFS suffit.
-- **Interprétation.** Une poutre encastrée à un bout (potence) a aussi 3 inconnues, $X$, $Y$, $M$ : même conclusion.
+Une liaison bloque des mouvements. À chaque mouvement bloqué correspond une inconnue : une force pour une translation, un moment pour une rotation.
 
 ![Les trois liaisons d'une poutre en plan : appui simple (Y), articulation (X, Y), encastrement (X, Y, M)](img/hyp-liaisons.svg)
 
+**Sur le schéma.**
+
+- **Appui simple.** Il empêche de descendre, et laisse la poutre s'allonger : 1 inconnue.
+- **Articulation.** Elle bloque les deux translations, et laisse tourner : 2 inconnues.
+- **Encastrement.** Il bloque tout : 3 inconnues.
+- **Interprétation.** Plus une liaison bloque la poutre, plus elle ajoute d'inconnues à trouver.
+
+Dans le plan, le PFS donne **trois équations**. La somme des forces est nulle selon $\vec{x}$ et selon $\vec{y}$. La somme des moments est nulle en un point au choix. On compte donc les inconnues avant de calculer :
+
+- **3 inconnues** : la poutre est **isostatique**, le PFS suffit ;
+- **plus de 3** : elle est **hyperstatique**, il manque des équations et il faudra les déformations ;
+- **moins de 3** : elle peut bouger.
+
+**Ce que cela représente.**
+
+- **Données.** Une poutre sur une articulation en $A$ et un appui simple en $B$.
+- **Résultat.** $2 + 1 = 3$ inconnues, $X_A$, $Y_A$ et $Y_B$, pour 3 équations.
+- **Interprétation.** Le PFS suffit. Avec deux articulations, on aurait $2 + 2 = 4$ inconnues : il manquerait une équation.
+
+## Les réactions d'une poutre sur deux appuis
+
+Une poutre de longueur $L$ repose sur une articulation en $A$ et un appui simple en $B$. Une force verticale $P$, vers le bas, agit à la distance $a$ de $A$. Les réactions verticales sont :
+
+$$R_A = P\,\frac{L - a}{L} \qquad R_B = P\,\frac{a}{L}$$
+
+La charge se partage comme sur une planche portée par deux personnes : la plus proche de la charge porte le plus.
+
+**Ce que cela représente.**
+
+- **Données.** Le pont roulant : $L = 6$ m, $P = 10\,000$ N à $a = 2$ m de $A$.
+- **Résultat.** $R_A = 10\,000 \times (6 - 2)/6 \approx 6\,667$ N et $R_B = 10\,000 \times 2/6 \approx 3\,333$ N.
+- **Interprétation.** Le total fait bien 10 000 N. L'appui $A$, deux fois plus proche, porte deux fois plus.
+
+**Plusieurs charges : la superposition.** On calcule les réactions de chaque charge seule, puis on additionne. Cela marche parce que les équations sont linéaires. La règle vaut aussi pour les contraintes et les déplacements, tant que le matériau reste élastique linéaire et les déformations petites.
+
+::: demonstration Les deux réactions
+
+**Données.** Une poutre de longueur $L$, articulée en $A$, en appui simple en $B$. Une force $P$ vers le bas à la distance $a$ de $A$. Le sens positif des moments est le sens trigonométrique.
+
+**On cherche.** Les réactions verticales $R_A$ et $R_B$, comptées vers le haut.
+
+**Raisonnement.** Démonstration directe. On écrit le PFS en choisissant le point $A$ pour les moments : $R_A$ y a un moment nul.
+
+:::: calcul Les réactions
+
+- [2] La somme des moments en $A$ est nulle :
+
+  $$R_B\,L - P\,a = 0$$
+
+- [3] On ajoute $P\,a$ aux deux membres, puis on divise par $L$ :
+
+  $$R_B = P\,\frac{a}{L}$$
+
+- [2] La somme des forces verticales est nulle :
+
+  $$R_A + R_B - P = 0$$
+
+- [3] On isole $R_A$ et on remplace $R_B$ :
+
+  $$R_A = P - P\,\frac{a}{L}$$
+
+- [4] On met $P$ en facteur, et on écrit 1 sous la forme $L/L$ :
+
+  $$R_A = P\left(\frac{L}{L} - \frac{a}{L}\right)$$
+
+- [1] Résultat :
+
+  $$R_A = P\,\frac{L - a}{L}$$
+
+::::
+
+**Conclusion.** Les réactions sont en N, comme $P$. Chacune est proportionnelle à $P$ : c'est cette proportionnalité qui permet d'additionner les charges.
+
+**Source.** [Frédéric Golay, *Résistance des matériaux*, SeaTech, université de Toulon, systèmes isostatiques et PFS, p. 51-52, et théorème de superposition, p. 24](https://freddy.univ-tln.fr/en/Doc/RDM.pdf)
+
+:::
+
+## Tableau des symboles
+
 | Symbole | Signification | Exemple GMP |
 |---|---|---|
-| $L$ | longueur de la poutre (mm ou m) | flèche de la potence, 2 m |
+| $L$ | longueur de la poutre (mm ou m) | bras de la potence : 2 m |
 | $h$ | plus grande dimension de la section droite (mm) | IPE 300 : 300 mm |
 | $G$ | centre de gravité de la section droite | point de la ligne moyenne |
-| $f$ | flèche : déplacement vertical d'un point (mm) | 6 mm en bout de potence |
+| $f$ | flèche : déplacement vertical d'un point (mm) | 6 mm au bout du bras |
+| $e$ | erreur relative sur le bras de levier | 4,5 millionièmes |
 | $q$ | charge répartie (N/m) | poids propre : 414 N/m |
-| $Q = q\,\ell$ | résultante d'une charge répartie (N) | 2 484 N sur 6 m |
-| $d \approx h$ | longueur de la zone de Saint-Venant | 0,3 m autour d'un appui |
+| $\ell$, $Q$ | longueur chargée (m), résultante (N) | 6 m et 2 484 N |
+| $d$ | longueur de la zone de Saint-Venant, voisine de $h$ | 0,3 m autour d'un appui |
 | $X$, $Y$, $M$ | inconnues de liaison (N, N, N·m) | encastrement de la potence |
+| $P$, $a$ | charge (N) et sa distance à l'appui $A$ (m) | 10 000 N à 2 m |
+| $R_A$, $R_B$ | réactions verticales des appuis (N) | 6 667 N et 3 333 N |
 
 # Le lien dans le fil rouge
 
@@ -219,163 +436,135 @@ flowchart TB
 Ce cours ouvre la résistance des matériaux. Il reprend deux outils :
 
 - la [statique du solide](../../physique/fil-1-forces-equilibre/statique-solide-liaisons.md) donne les liaisons et le PFS ;
-- les [torseurs](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md) donnent le moment d'une force et son transport d'un point à un autre.
+- les [torseurs](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md) donnent le moment d'une force en un point.
 
-La suite, le [torseur de cohésion](torseur-cohesion.md), coupe la poutre pour voir les efforts **à l'intérieur**. Toutes les sollicitations (traction, cisaillement, torsion, flexion) en découlent.
+La suite, le [torseur de cohésion](torseur-cohesion.md), coupe la poutre pour voir les efforts **à l'intérieur**. La traction, le cisaillement, la torsion et la flexion en découlent.
 
 # Exemple travaillé
 
-**Modéliser la potence de levage de l'atelier, puis calculer l'action du sol sur son pied. Le poteau mesure 3 m, la flèche 2 m ; le palan, au bout de la flèche, porte 500 kg. On néglige le poids propre de la potence.**
+La potence de levage de l'atelier suit toute la matière. Son poteau mesure 3 m et son bras 2 m. Le palan, au bout du bras, porte 500 kg. On cherche l'action du sol sur le pied. Le poids de la potence est négligé.
 
-**Étape 1, le montage réel.** On regarde la pièce telle qu'elle est.
+![La potence de levage : poteau de 3 m encastré dans le sol, bras horizontal de 2 m, palan au bout qui porte 500 kg, soit F = 4 905 N](img/hyp-potence.svg)
 
-![La potence de levage : poteau de 3 m encastré dans le sol, flèche horizontale de 2 m, palan au bout qui porte 500 kg, soit F = 4 905 N](img/hyp-potence.svg)
+**Étape 1, vérifier le modèle.** Le bras est un IPE 180 : $L/h = 2\,000/180 \approx 11{,}1$. Le poteau est un tube carré de 150 mm de côté : $L/h = 3\,000/150 = 20$. Ce sont deux poutres.
 
-La charge pèse, avec $g = 9{,}81$ m/s² :
+**Étape 2, dessiner le modèle.**
 
-$$F = m\,g = 500 \times 9{,}81 = 4\,905 \text{ N}$$
+- Le poteau devient la ligne $OB$, le bras devient la ligne $BC$.
+- Le pied, scellé dans le sol, est un **encastrement** en $O$ : 3 inconnues, $X$, $Y$ et $M$.
+- Le palan applique $F$ en $C$, au bout du bras.
 
-**Étape 2, le modèle poutre.** Le poteau mesure 3 m et la flèche 2 m, pour des sections de l'ordre de 0,1 à 0,2 m : $L/h \geq 10$, ce sont des poutres.
-
-- On réduit chacune à sa ligne moyenne : $OB$ (vertical, 3 m) et $BC$ (horizontal, 2 m).
-- Le pied, scellé dans le sol, est un **encastrement** en $O$.
-- Le palan applique $F$ en $C$, au bout de la flèche.
+Trois inconnues, trois équations : la potence est isostatique.
 
 ![Modèle poutre de la potence : lignes moyennes OB (3 m) et BC (2 m), encastrement en O, F = 4 905 N en C ; potence isolée : X = 0, Y = 4 905 N, M = 9 810 N·m en O](img/hyp-potence-modele.svg)
 
-**Étape 3, isoler et faire le bilan.** On isole la potence entière. Deux actions extérieures :
+**Étape 3, écrire le PFS.** On isole la potence entière. On note $m$ la masse portée et $L$ la longueur du bras.
 
-- le poids de la charge, $\vec{F} = (0 \,;\, -4\,905)$ N en $C(2 \,;\, 3)$ m ;
-- l'action du sol en $O(0 \,;\, 0)$ : $X$, $Y$ et un moment $M$ (encastrement).
+- **Forces selon $\vec{x}$.** Seul le sol agit horizontalement : $X = 0$.
+- **Forces selon $\vec{y}$.** $Y - F = 0$, donc $Y = F$.
+- **Moments en $O$.** $F$ fait tourner la potence vers la droite, donc dans le sens négatif : $M - F\,L = 0$, et $M = F\,L$.
 
-**Étape 4, le PFS.** Somme des forces selon $\vec{x}$ ; seul le sol agit horizontalement :
+La hauteur du poteau n'intervient pas : $F$ est verticale, et son bras de levier en $O$ est la longueur du bras.
 
-$$X = 0$$
+**Étape 4, calculer.** Le poids de la charge vaut :
 
-Somme des forces selon $\vec{y}$ ; le poids de la charge compte négativement, car il est dirigé vers le bas :
+$$F = m\,g = 500 \times 9{,}81 = 4\,905 \text{ N}$$
 
-$$Y - 4\,905 = 0$$
+Le sol pousse donc vers le haut avec $Y = 4\,905$ N, et il retient la potence avec le moment :
 
-Moment en $O$ selon $\vec{z}$ ; pour la force $\vec{F}$ appliquée en $C$, le [moment d'une force](../../mathematiques/fil-2-geometrie-vecteurs/torseurs-statique.md) en plan vaut $M_z = x_C F_y - y_C F_x$ :
+$$M = 4\,905 \times 2 = 9\,810 \text{ N·m}$$
 
-$$M + 2 \times (-4\,905) - 3 \times 0 = 0$$
-
-**Étape 5, les résultats.** On résout les trois équations une à une.
-
-:::: calcul Action du sol sur la potence
-- [3] La première équation donne directement $X = 0$.
-- [3] Dans la deuxième, on ajoute 4 905 aux deux membres :
-
-  $$Y = 4\,905 \text{ N}$$
-
-- [4] Dans l'équation des moments, $3 \times 0 = 0$ et $2 \times (-4\,905) = -9\,810$ :
-
-  $$M - 9\,810 = 0$$
-
-- [4] On ajoute 9 810 aux deux membres ; les distances sont en m et les forces en N, donc $M$ est en N·m.
-- [1] Résultat : $X = 0$, $Y = 4\,905$ N et
-
-  $$M = 9\,810 \text{ N·m}$$
-
-::::
-
-La hauteur du poteau n'intervient pas : $F$ est verticale, son bras de levier en $O$ est la longueur de la flèche.
-
-**Étape 6, faire varier la position du palan.** Si le palan roule sur la flèche, à la distance $a$ du poteau, le moment d'encastrement vaut $M = F\,a$.
+**Étape 5, chercher le cas le plus défavorable.** Si le palan roule sur le bras, à la distance $a$ du poteau, le moment devient $M = F\,a$.
 
 ![Moment d'encastrement au sol M = F a en fonction de la position a du palan, de 0 à 2 m, pour F = 4 905 N : 4 905 N·m à a = 1 m, 9 810 N·m à a = 2 m](img/hyp-graphe-ex.svg)
 
 **Sur le graphe.**
 
-- **Droite bleue.** $M = F\,a$ croît en ligne droite avec la position du palan.
-- **Lectures.** 4 905 N·m à mi-flèche, 9 810 N·m au bout.
-- **Interprétation.** Le cas le plus défavorable pour le pied est le palan au bout de la flèche : c'est celui qu'on retient.
+- **Droite bleue.** Le moment est proportionnel à la position du palan.
+- **Lectures.** 4 905 N·m au milieu du bras, 9 810 N·m au bout.
+- **Interprétation.** Le pied se calcule avec le palan au bout : c'est le cas que l'on garde pour toute la suite du fil.
 
 # Pièges classiques
 
-> **Piège classique** : appliquer le modèle poutre à une pièce trapue. Une bride de 80 mm de long et de 30 mm de haut ($L/h \approx 2{,}7$) n'est pas une poutre : les formules de RDM y donnent des résultats faux. On calcule toujours $L/h$ avant de modéliser.
+> **Piège classique** : appliquer le modèle poutre à une pièce trapue.
+>
+> **Copie fautive.** « La bride de serrage mesure 80 mm, je la calcule comme une poutre. »
+>
+> **Diagnostic.** On n'a pas regardé la section. Elle mesure 30 mm de haut : $80/30 \approx 2{,}7$, bien en dessous de 5.
+>
+> **Correction.** On calcule $L/h$ avant de modéliser. Ici, il faut un calcul local ou par éléments finis.
 
-> **Piège n°2** : remplacer une charge répartie par sa résultante, puis couper la poutre. $Q = q\,\ell$ au milieu est juste pour le PFS de la poutre **entière**. Pour un tronçon, on ne garde que la charge portée par ce tronçon, avec sa propre résultante.
+> **Piège n°2** : garder la résultante de toute la charge après avoir coupé la poutre.
+>
+> **Copie fautive.** Sur le pont roulant, on isole les 2 premiers mètres : « $Q = 2\,484$ N est à 3 m, donc ce morceau ne porte pas de poids. »
+>
+> **Diagnostic.** Le morceau a bien un poids ! La résultante au milieu ne vaut que pour la poutre **entière**.
+>
+> **Correction.** On reprend la charge portée par le morceau : $414 \times 2 = 828$ N, à 1 m du bout.
 
-> **Piège n°3** : utiliser les formules de poutre juste sous une charge ou sur un appui. Dans la zone de Saint-Venant (environ $h$ autour du point d'application), les efforts réels dépendent de la façon dont la charge est appliquée : il faut un calcul local.
+> **Piège n°3** : utiliser les formules de poutre sous une charge ou sur un appui.
+>
+> **Copie fautive.** « Les galets du palan appuient à 2 m de $A$ : je calcule la contrainte juste en dessous avec la formule de poutre. »
+>
+> **Diagnostic.** On est dans la zone de Saint-Venant, à moins de 0,3 m de la charge pour un IPE 300.
+>
+> **Correction.** La formule de poutre sert en dehors de cette zone. Sous les galets, on ajoute un calcul local.
+
+> **Piège n°4** : confondre kg/m et N/m.
+>
+> **Copie fautive.** Le catalogue donne 42,2 pour l'IPE 300. On écrit $Q = 42{,}2 \times 6 = 253$ N.
+>
+> **Diagnostic.** Le catalogue donne une masse, en kg/m. Le contrôle est rapide : 6 m d'IPE 300 pèsent plus de 250 kg, donc environ 2 500 N.
+>
+> **Correction.** On multiplie par $g$ : $42{,}2 \times 9{,}81 \approx 414$ N/m, puis $Q = 414 \times 6 = 2\,484$ N.
+
+> **Piège n°5** : mettre une articulation aux deux bouts.
+>
+> **Copie fautive.** On modélise une poutre par deux articulations, puis on cherche $X_A$ et $X_B$ avec le PFS.
+>
+> **Diagnostic.** On compte $2 + 2 = 4$ inconnues pour 3 équations : l'équation horizontale ne donne que la somme des deux forces.
+>
+> **Correction.** Si un bout peut glisser un peu, on y met un appui simple. La poutre peut alors se dilater, et le PFS suffit.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La lisse d'un rayonnage chargée sur une partie
+## Exercice 1 — La lisse d'un rayonnage
 
 **Difficulté : 1/5**
 
-**Énoncé.** La lisse d'un rayonnage de magasin mesure 1,8 m entre ses deux montants. On la modélise par une poutre $AB$ posée sur deux appuis. Des cartons y forment une charge répartie de $q = 1\,200$ N/m, de $x = 0{,}2$ m à $x = 1{,}4$ m depuis $A$.
+La lisse d'un rayonnage mesure 1,8 m entre ses deux montants. On la modélise par une poutre $AB$ sur deux appuis. Des cartons y forment une charge répartie $q = 1\,200$ N/m, de 0,2 m à 1,4 m depuis $A$.
 
-1. Calculer la résultante $Q$ de la charge répartie et son point d'application.
-2. Calculer les réactions $R_A$ et $R_B$ des montants.
+1. Calculer la résultante de la charge répartie.
+2. À quelle distance de $A$ cette résultante s'applique-t-elle ?
+3. Calculer les réactions $R_A$ et $R_B$ des montants.
 
 **Solution**
 
-1. **Résultante.** La charge s'étend sur $\ell = 1{,}4 - 0{,}2 = 1{,}2$ m : $Q = q \, \ell = 1\,200 \times 1{,}2 = 1\,440$ N, appliquée au milieu de la zone chargée, en $x = 0{,}8$ m.
-2. **Réactions.** Moments en $A$ : $R_B \times 1{,}8 = 1\,440 \times 0{,}8$, d'où $R_B = 640$ N. Forces verticales : $R_A = 1\,440 - 640 = 800$ N.
+1. La zone chargée mesure $\ell = 1{,}4 - 0{,}2 = 1{,}2$ m. Donc $Q = 1\,200 \times 1{,}2 = 1\,440$ N.
 
-::: demonstration
+2. Au milieu de la zone chargée, à $1{,}2/2 = 0{,}6$ m de son début. Depuis $A$ : $a = 0{,}2 + 0{,}6 = 0{,}8$ m.
 
-**Données.** $L = 1{,}8$ m ; $q = 1\,200$ N/m de $x = 0{,}2$ m à $x = 1{,}4$ m ; appuis simples en $A$ ($x = 0$) et en $B$ ($x = 1{,}8$ m).
+3. On applique les formules de la poutre sur deux appuis, avec $L = 1{,}8$ m :
 
-**On cherche.** La résultante $Q$, sa position $x_Q$, et les réactions $R_A$ et $R_B$.
+$$R_B = 1\,440 \times \frac{0{,}8}{1{,}8} = 640 \text{ N}$$
 
-**Raisonnement.** Démonstration directe : on remplace la charge répartie par sa résultante, appliquée au milieu de la zone chargée, puis on applique le principe fondamental de la statique à la lisse.
-
-**Étape 1, résultante.** La charge est uniforme sur $\ell = 1{,}2$ m :
-
-$$Q = q \, \ell \qquad x_Q = 0{,}2 + \frac{\ell}{2}$$
-
-Ici, $Q = 1\,440$ N et $x_Q = 0{,}8$ m.
-
-**Étape 2, moments en A.** Le moment de $R_A$ est nul en $A$ :
-
-$$R_B \, L - Q \, x_Q = 0 \qquad R_B = \frac{Q \, x_Q}{L}$$
-
-Ici, $R_B = 1\,440 \times 0{,}8 / 1{,}8 = 640$ N.
-
-**Étape 3, forces verticales.** $R_A + R_B - Q = 0$, donc $R_A = 1\,440 - 640 = 800$ N.
-
-**Conclusion.** Les cartons pèsent 1 440 N, appliqués à 0,8 m de $A$ ; le montant $A$, plus proche de la charge, reprend 800 N, et le montant $B$ 640 N.
-
-:::
-
-```python run
-LINE_LOAD = 1200  # N/m
-SPAN = 1.8  # m
-LOAD_START = 0.2  # m from A
-LOAD_END = 1.4  # m from A
-
-
-def fr(value, digits=0):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
-
-
-loaded_length = LOAD_END - LOAD_START
-resultant = LINE_LOAD * loaded_length
-resultant_position = LOAD_START + loaded_length / 2
-reaction_b = resultant * resultant_position / SPAN
-reaction_a = resultant - reaction_b
-print(f"Q = {fr(resultant)} N à x = {fr(resultant_position, 1)} m")
-print(f"R_A = {fr(reaction_a)} N ; R_B = {fr(reaction_b)} N")
-```
+Les forces verticales donnent le reste : $R_A = 1\,440 - 640 = 800$ N.
 
 ![Exercice 1 : lisse de rayonnage de 1,8 m sur deux appuis A et B ; charge répartie q = 1 200 N/m sur 1,2 m, à 0,2 m de A ; résultante Q = 1 440 N à 0,8 m de A ; réactions R_A = 800 N et R_B = 640 N](img/hyp-lisse.svg)
 
 **Sur le schéma.**
 
-- **Le rectangle orange.** C'est la charge répartie, de 0,2 m à 1,4 m.
-- **La flèche rouge.** C'est sa résultante, 1 440 N, au milieu de la zone chargée.
-- **Interprétation.** La résultante est plus près de $A$ que de $B$ : le montant $A$ porte davantage, 800 N contre 640 N.
+- **Rectangle orange.** La charge répartie, de 0,2 m à 1,4 m.
+- **Flèche rouge.** Sa résultante, au milieu de la zone chargée et non au milieu de la lisse.
+- **Interprétation.** La résultante est plus près de $A$ : ce montant porte davantage.
 
 ## Exercice 2 — Cette pièce est-elle une poutre ?
 
 **Difficulté : 2/5**
 
-Pour chaque pièce de l'atelier, on donne la longueur $L$ et la plus grande dimension $h$ de sa section droite. Dites si le modèle poutre convient : oui si $L/h \geq 10$, approché entre 5 et 10, non sous 5.
+Voici six pièces de l'atelier, avec leur longueur $L$ et la plus grande dimension $h$ de leur section droite.
 
 | Pièce | $L$ (mm) | $h$ (mm) |
 |---|---|---|
@@ -386,594 +575,461 @@ Pour chaque pièce de l'atelier, on donne la longueur $L$ et la plus grande dime
 | poutre de pont roulant, IPE 300 | 6 000 | 300 |
 | tirant, Ø 16 mm | 1 200 | 16 |
 
+1. Calculer le rapport $L/h$ de chaque pièce.
+2. Classer chaque pièce : poutre, modèle approché, ou pas une poutre.
+3. L'axe de chape est raccourci ou allongé selon la chape. À partir de quelle longueur serait-il une poutre ?
+
 **Solution**
 
-1. **Bride de serrage.** $L/h = 80 / 30 \approx 2{,}67$ : pas une poutre.
-2. **Axe de chape.** $L/h = 60 / 20 = 3$ : pas une poutre ; il se calcule au cisaillement et à la pression de contact.
-3. **Bras de manivelle.** $L/h = 150 / 25 = 6$ : modèle poutre approché, à confirmer.
-4. **Arbre, pont roulant, tirant.** $L/h = 15$, $20$ et $75$ : ce sont des poutres.
+| Pièce | $L/h$ | Décision |
+|---|---|---|
+| bride de serrage | $80/30 \approx 2{,}67$ | pas une poutre |
+| axe de chape | $60/20 = 3$ | pas une poutre |
+| bras de manivelle | $150/25 = 6$ | modèle approché |
+| arbre de transmission | $600/40 = 15$ | poutre |
+| poutre de pont roulant | $6\,000/300 = 20$ | poutre |
+| tirant | $1\,200/16 = 75$ | poutre |
 
-::: demonstration
-
-**Données.** Six pièces, de longueur $L$ et de plus grande dimension de section $h$ (tableau de l'énoncé), en mm.
-
-**Raisonnement.** Démonstration directe : on calcule le rapport $L/h$ de chaque pièce, puis on le compare aux repères 5 et 10.
-
-**Étape 1, le rapport.** Pour chaque pièce, on divise la longueur par la plus grande dimension de la section.
-
-:::: calcul Rapports L / h
-- [3] Le rapport s'écrit, avec $L$ et $h$ dans la même unité :
-
-  $$r = \frac{L}{h}$$
-
-- [4] Les deux longueurs sont en mm : le rapport n'a pas d'unité.
-- [2] Bride et axe :
-
-  $$\frac{80}{30} \approx 2{,}67 \qquad \frac{60}{20} = 3$$
-
-- [2] Manivelle et arbre :
-
-  $$\frac{150}{25} = 6 \qquad \frac{600}{40} = 15$$
-
-- [2] Pont roulant et tirant :
-
-  $$\frac{6\,000}{300} = 20 \qquad \frac{1\,200}{16} = 75$$
-
-- [1] Résultat : 2,67 ; 3 ; 6 ; 15 ; 20 ; 75.
-
-::::
-
-**Étape 2, la comparaison.** Or $2{,}67 < 5$ et $3 < 5$ : bride et axe sont trop trapus. On a $5 \leq 6 < 10$ : la manivelle est à la limite. Enfin $15$, $20$ et $75$ dépassent 10.
-
-**Conclusion.** Bride (2,67) et axe (3) ne sont pas des poutres ; la manivelle (6) l'est de façon approchée ; l'arbre (15), la poutre de pont roulant (20) et le tirant (75) sont des poutres.
-
-:::
-
-```python run
-pieces = {
-    "bride de serrage": (80, 30),
-    "axe de chape": (60, 20),
-    "bras de manivelle": (150, 25),
-    "arbre de transmission": (600, 40),
-    "poutre de pont roulant": (6000, 300),
-    "tirant": (1200, 16),
-}
-for name, (length, h) in pieces.items():
-    ratio = length / h
-    verdict = "non" if ratio < 5 else "approché" if ratio < 10 else "oui"
-    print(f"{name} : L/h = {ratio:.2f} -> {verdict}")
-```
+Pour l'axe de chape, il faut $L \geq 10\,h$, soit $L \geq 10 \times 20 = 200$ mm. À 60 mm, on le calcule au [cisaillement](cisaillement.md).
 
 ![Rapport L / h en échelle logarithmique pour six pièces : bride de serrage 2,67, axe de chape 3, bras de manivelle 6, arbre de transmission 15, poutre de pont roulant 20, tirant 75 ; zone limite entre 5 et 10](img/hyp-graphe-ex1.svg)
 
 **Sur le graphe.**
 
-- **Barres rouges.** La bride et l'axe restent sous 5 : pièces trapues.
-- **Barre orange.** La manivelle tombe dans la zone limite, entre 5 et 10.
-- **Barres vertes.** Arbre, poutre de pont roulant et tirant dépassent 10.
-- **Interprétation.** L'échelle logarithmique montre d'un coup d'œil des pièces très différentes : seul le rapport compte, pas la taille.
+- **Barres rouges.** La bride et l'axe restent sous 5.
+- **Barre orange.** La manivelle tombe dans la zone limite.
+- **Barres vertes.** L'arbre, le pont roulant et le tirant dépassent 10.
+- **Interprétation.** Seul le rapport compte, pas la taille : un tirant de 16 mm est « plus poutre » qu'un IPE 300.
 
-## Exercice 3 — Petites déformations : l'erreur sur le bras de levier
+## Exercice 3 — Jusqu'où les déformations sont-elles petites ?
 
 **Difficulté : 3/5**
 
-La flèche de la potence ($L = 2\,000$ mm) fléchit de $f = 6$ mm en bout sous $F = 4\,905$ N. On suppose que le bout de la flèche reste à 2 000 mm de l'encastrement, le long d'une corde inclinée.
+Le bras de la potence ($L = 2\,000$ mm) porte $F = 4\,905$ N à son bout. On écrit le moment avec $L$, sans tenir compte de la flèche $f$.
 
-1. Calculez le bras de levier réel $b$, horizontal, de $F$ par rapport à l'encastrement.
-2. Calculez l'écart relatif entre $L$ et $b$, puis l'écart sur le moment $F\,L$.
-3. Quelle flèche faudrait-il pour que l'erreur atteigne 5 ‰ ?
+1. Pour $f = 6$ mm, calculer le bras de levier réel, au millième de millimètre.
+2. En déduire l'erreur commise sur le moment, en N·m.
+3. Quelle flèche donnerait une erreur de 5 ‰ ?
 
 **Solution**
 
-1. **Bras de levier réel.** Par le théorème de Pythagore, $b = \sqrt{2\,000^2 - 6^2} \approx 1\,999{,}991$ mm.
-2. **Écart.** $L - b \approx 0{,}009$ mm, soit un écart relatif de $4{,}5 \times 10^{-6}$ (0,0045 ‰). Le moment passe de 9 810 N·m à 9 809,96 N·m.
-3. **Flèche pour 5 ‰.** Il faut $f \approx 199{,}7$ mm, soit environ 200 mm, un dixième de la longueur : une déformation énorme pour une potence.
+1. Par le théorème de Pythagore, $b = \sqrt{2\,000^2 - 6^2} = \sqrt{3\,999\,964} \approx 1\,999{,}991$ mm.
+
+2. Le moment calculé vaut $4\,905 \times 2 = 9\,810$ N·m. L'erreur relative est $e \approx 4{,}5 \times 10^{-6}$. L'erreur sur le moment est donc $9\,810 \times 4{,}5 \times 10^{-6} \approx 0{,}04$ N·m.
+
+3. La démonstration donne $f \approx 199{,}7$ mm, soit un dixième de la longueur. Aucune potence en service ne fléchit autant.
 
 ::: demonstration
 
-**Données.** $L = 2\,000$ mm ; $f = 6$ mm ; $F = 4\,905$ N.
+**Données.** Une erreur relative $e$, comprise entre 0 et 1, et une longueur $L$.
 
-**Raisonnement.** Démonstration directe : le théorème de Pythagore donne le bras de levier réel, puis on le compare au bras de levier $L$ de la forme non déformée.
+**On cherche.** La flèche $f$ qui produit cette erreur.
 
-**Étape 1, le bras de levier réel.** La corde de 2 000 mm, le décalage vertical $f$ et le bras horizontal $b$ forment un triangle rectangle.
+**Raisonnement.** Démonstration directe. On part de la formule exacte de l'erreur et on isole $f$.
 
-:::: calcul Bras de levier et écart relatif
-- [3] Théorème de Pythagore, l'hypoténuse est la corde $L$ :
+:::: calcul La flèche pour une erreur donnée
 
-  $$b^2 + f^2 = L^2$$
+- [2] La formule du cours s'écrit :
 
-- [4] On retranche $f^2$ aux deux membres :
+  $$e = 1 - \sqrt{1 - \left(\frac{f}{L}\right)^2}$$
 
-  $$b^2 = L^2 - f^2$$
-
-- [4] $b$ est une longueur, donc positive : on prend la racine carrée.
-
-  $$b = \sqrt{L^2 - f^2}$$
-
-- [2] Application numérique :
-
-  $$b = \sqrt{2\,000^2 - 6^2} = \sqrt{3\,999\,964} \approx 1\,999{,}991 \text{ mm}$$
-
-- [3] L'écart relatif compare l'écart à $L$ :
-
-  $$e = \frac{L - b}{L}$$
-
-- [4] Écart en longueur :
-
-  $$L - b \approx 2\,000 - 1\,999{,}991 = 0{,}009 \text{ mm}$$
-
-- [2] On divise par $L$ :
-
-  $$e \approx \frac{0{,}009}{2\,000} = 4{,}5 \times 10^{-6}$$
-
-- [1] Résultat : $b \approx 1\,999{,}991$ mm et $e \approx 4{,}5 \times 10^{-6}$, soit 0,0045 ‰.
-
-::::
-
-**Étape 2, le moment.** On passe les longueurs en m pour avoir des N·m. Avec la forme non déformée, $M = F\,L = 4\,905 \times 2 = 9\,810$ N·m. Avec la forme déformée, $M = F\,b \approx 4\,905 \times 1{,}999\,991 \approx 9\,809{,}96$ N·m.
-
-**Étape 3, la flèche pour 5 ‰.** On cherche $f$ tel que $e = 0{,}005$, avec $b = \sqrt{L^2 - f^2}$.
-
-:::: calcul Flèche qui donne 5 ‰ d'erreur
-- [3] On écrit l'écart relatif avec $b = \sqrt{L^2 - f^2}$, puis on divise $b$ par $L$ :
-
-  $$e = 1 - \frac{b}{L} = 1 - \sqrt{1 - \left(\frac{f}{L}\right)^2}$$
-
-- [4] On isole la racine : on retranche 1, puis on change les signes des deux membres.
+- [4] On isole la racine carrée :
 
   $$\sqrt{1 - \left(\frac{f}{L}\right)^2} = 1 - e$$
 
-- [4] Les deux membres sont positifs ($1 - e = 0{,}995 > 0$) : on peut les élever au carré.
+- [3] Les deux membres sont positifs : on les élève au carré.
 
   $$1 - \left(\frac{f}{L}\right)^2 = (1 - e)^2$$
 
-- [3] On isole $f/L$, positif car $f$ et $L$ sont des longueurs :
+- [4] On isole le carré de $f/L$ :
 
-  $$\frac{f}{L} = \sqrt{1 - (1 - e)^2}$$
+  $$\left(\frac{f}{L}\right)^2 = 1 - (1 - e)^2$$
 
-- [2] Application numérique, avec $(0{,}995)^2 = 0{,}990\,025$ :
+- [1] Résultat, $f$ et $L$ étant des longueurs positives :
 
-  $$f = 2\,000 \times \sqrt{0{,}009\,975} \approx 2\,000 \times 0{,}099\,87$$
-
-- [1] Résultat :
-
-  $$f \approx 199{,}7 \text{ mm}$$
+  $$f = L\,\sqrt{1 - (1 - e)^2}$$
 
 ::::
 
-Contre-calcul : pour $f$ petit devant $L$, $\sqrt{1 - u} \approx 1 - u/2$ donne $e \approx (f/L)^2/2 = 0{,}003^2/2 = 4{,}5 \times 10^{-6}$, la valeur de l'étape 1.
+On remplace maintenant par les valeurs, $L = 2\,000$ mm et $e = 0{,}005$ :
 
-On retrouve aussi la valeur arrondie : pour $f = 200$ mm, $e = 1 - \sqrt{0{,}99} \approx 0{,}005\,01$, soit 5,01 ‰.
+$$f = 2\,000 \times \sqrt{1 - 0{,}995^2} = 2\,000 \times \sqrt{0{,}009\,975} \approx 199{,}7 \text{ mm}$$
 
-**Conclusion.** Le bras de levier réel vaut environ 1 999,991 mm ; l'erreur commise en écrivant le moment sur la forme non déformée est de 0,0045 ‰ (0,04 N·m sur 9 810 N·m). Il faudrait une flèche d'environ 200 mm (199,7 mm) pour atteindre 5 ‰.
+**Conclusion.** Il faudrait une flèche d'environ 199,7 mm pour une erreur de 5 ‰.
 
 :::
-
-```python run
-import math
-L, f, F = 2000, 6, 4905
-b = math.sqrt(L**2 - f**2)
-e = (L - b) / L
-print(f"b = {b:.3f} mm, L - b = {L - b:.3f} mm")
-print(f"écart relatif = {e:.2e} soit {e * 1000:.4f} pour mille")
-print(f"M non déformé = {F * L / 1000:.0f} N·m, M déformé = {F * b / 1000:.2f} N·m")
-f_limit = L * math.sqrt(1 - (1 - 0.005)**2)
-print(f"flèche pour 5 pour mille : f = {f_limit:.1f} mm")
-print(f"f = 200 mm : {(1 - math.sqrt(1 - (200 / L)**2)) * 1000:.2f} pour mille")
-```
 
 ![Erreur relative sur le bras de levier (en ‰) en fonction de la flèche f, de 0 à 200 mm, pour la poutre de 2 000 mm : 0,0045 ‰ pour f = 6 mm, 1,25 ‰ pour f = 100 mm, 5,01 ‰ pour f = 200 mm](img/hyp-graphe-ex2.svg)
 
 **Sur le graphe.**
 
-- **Courbe bleue.** L'erreur croît comme le carré de la flèche : $e \approx (f/L)^2/2$.
-- **Point vert.** À 6 mm, l'erreur vaut 0,0045 ‰ : elle se confond avec l'axe.
-- **Points orange.** 1,25 ‰ à 100 mm, 5,01 ‰ à 200 mm.
-- **Interprétation.** L'erreur ne dépasse quelques ‰ que pour des flèches de l'ordre du dixième de la longueur : l'hypothèse des petites déformations est largement vérifiée ici.
+- **Courbe bleue.** L'erreur croît comme le carré de la flèche.
+- **Point vert.** À 6 mm, l'erreur se confond avec l'axe.
+- **Points orange.** 1,25 ‰ à 100 mm, puis 5,01 ‰ à 200 mm : deux fois plus de flèche, quatre fois plus d'erreur.
+- **Interprétation.** L'hypothèse des petites déformations est ici vérifiée avec une très large marge.
 
 ## Exercice 4 — La poutre de convoyeur tirée en biais
 
 **Difficulté : 3/5**
 
-**Énoncé.** Une poutre de convoyeur de 2,5 m repose en $A$ sur une articulation et en $B$ sur un appui simple, à rouleau. Un câble de mise en tension, fixé à 1,5 m de $A$, tire sur la poutre avec $F = 2\,000$ N, incliné de 30° sous l'horizontale, vers $B$. On néglige le poids propre.
+Une poutre de convoyeur de 2,5 m repose en $A$ sur une articulation et en $B$ sur un appui simple, à rouleau. Un câble, fixé à 1,5 m de $A$, tire sur elle avec $F = 2\,000$ N, à 30° sous l'horizontale, vers $B$. Le poids propre est négligé.
 
-1. Pourquoi met-on une articulation d'un côté et un appui simple de l'autre, plutôt que deux articulations ?
+1. Compter les inconnues de liaison et dire si la poutre est isostatique.
 2. Décomposer $F$ en une composante horizontale et une composante verticale.
 3. Calculer les réactions en $A$ et en $B$.
+4. On remplace l'appui à rouleau par une seconde articulation. Que devient la réponse à la question 1 ?
 
 **Solution**
 
-1. **Liaisons.** L'articulation bloque la poutre en translation ; l'appui à rouleau la laisse se dilater ou s'allonger librement. Avec deux articulations, la poutre serait hyperstatique et une dilatation y créerait un effort normal parasite.
-2. **Composantes.** $F_x = 2\,000 \cos 30° \approx 1\,732$ N, vers $B$ ; $F_y = 2\,000 \sin 30° = 1\,000$ N, vers le bas.
-3. **Réactions.** L'appui à rouleau ne reprend qu'un effort vertical : $X_A \approx 1\,732$ N, dirigée de $B$ vers $A$. Moments en $A$ : $R_B \times 2{,}5 = 1\,000 \times 1{,}5$, donc $R_B = 600$ N. Forces verticales : $Y_A = 1\,000 - 600 = 400$ N.
+1. L'articulation apporte 2 inconnues et l'appui simple 1 : cela fait 3, comme le nombre d'équations. La poutre est isostatique.
 
-::: demonstration
+2. $F_x = 2\,000 \cos 30° \approx 1\,732$ N, vers $B$ ; $F_y = 2\,000 \sin 30° = 1\,000$ N, vers le bas.
 
-**Données.** $L = 2{,}5$ m ; $F = 2\,000$ N en $x = 1{,}5$ m, à 30° sous l'horizontale ; articulation en $A$ ($X_A$, $Y_A$) ; appui simple en $B$ ($R_B$ vertical).
+3. L'appui à rouleau ne retient rien horizontalement. Seule l'articulation s'oppose à $F_x$ : $X_A \approx 1\,732$ N, de $B$ vers $A$. Pour les forces verticales, on applique les formules de la poutre sur deux appuis :
 
-**On cherche.** Les composantes de $F$ et les réactions $X_A$, $Y_A$ et $R_B$.
+$$R_B = 1\,000 \times \frac{1{,}5}{2{,}5} = 600 \text{ N}$$
 
-**Raisonnement.** Démonstration directe : on projette $F$ sur les axes, puis on écrit les trois équations du principe fondamental de la statique dans le plan.
+Donc $Y_A = 1\,000 - 600 = 400$ N.
 
-**Étape 1, composantes.** Dans le triangle rectangle formé par $F$ et ses projections :
-
-$$F_x = F \cos 30° \qquad F_y = F \sin 30°$$
-
-:::: calcul Composantes de la force du câble
-- [3] On remplace $F$ par 2 000 N et on lit les valeurs exactes :
-
-  $$\cos 30° = \frac{\sqrt{3}}{2} \qquad \sin 30° = \frac{1}{2}$$
-
-- [4] Composante horizontale : $2\,000 \times \sqrt{3} / 2 = 1\,000\sqrt{3}$, avec $\sqrt{3} \approx 1{,}732$.
-- [4] Composante verticale : $2\,000 \times 1/2 = 1\,000$ ; les deux sont en N, comme $F$.
-- [1] Résultat : $F_y = 1\,000$ N et
-
-  $$F_x \approx 1\,732 \text{ N}$$
-
-::::
-
-**Étape 2, forces horizontales.** Seule l'articulation reprend l'horizontale ; on oriente $X_A$ de $B$ vers $A$ : $X_A - F_x = 0$, donc $X_A \approx 1\,732$ N.
-
-**Étape 3, moments en A puis forces verticales.**
-
-$$R_B \, L - F_y \times 1{,}5 = 0 \qquad Y_A + R_B - F_y = 0$$
-
-Ici, $R_B = 600$ N et $Y_A = 400$ N.
-
-**Conclusion.** Toute la composante horizontale, ≈ 1 732 N, passe par l'articulation $A$ ; la composante verticale, 1 000 N, se partage en 400 N en $A$ et 600 N en $B$.
-
-:::
-
-```python run
-from math import cos, radians, sin
-
-FORCE = 2000  # N
-ANGLE = radians(30)  # below the horizontal
-SPAN = 2.5  # m
-FORCE_POSITION = 1.5  # m from A
-
-
-def fr(value, digits=0):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
-
-
-horizontal = FORCE * cos(ANGLE)
-vertical = FORCE * sin(ANGLE)
-reaction_x_a = horizontal
-reaction_b = vertical * FORCE_POSITION / SPAN
-reaction_y_a = vertical - reaction_b
-print(f"F_x = {fr(horizontal)} N ; F_y = {fr(vertical)} N")
-print(f"X_A = {fr(reaction_x_a)} N ; Y_A = {fr(reaction_y_a)} N ; R_B = {fr(reaction_b)} N")
-```
+4. Il y aurait 4 inconnues pour 3 équations : la poutre serait hyperstatique. De plus, elle ne pourrait plus s'allonger quand elle chauffe, et les deux articulations la comprimeraient.
 
 ![Exercice 4 : poutre de convoyeur de 2,5 m, articulation en A, appui à rouleau en B ; câble F = 2 000 N à 1,5 m de A, à 30° sous l'horizontale ; composantes ≈ 1 732 N et 1 000 N ; réactions X_A ≈ 1 732 N, Y_A = 400 N, R_B = 600 N](img/hyp-convoyeur.svg)
 
 **Sur le schéma.**
 
-- **La flèche rouge inclinée.** C'est la traction du câble, 2 000 N à 30°.
-- **Les flèches vertes.** Ce sont les réactions : l'horizontale, ≈ 1 732 N, n'apparaît qu'en $A$.
-- **Interprétation.** Le rouleau en $B$ laisse la poutre libre de s'allonger : c'est le modèle isostatique, celui que le principe fondamental de la statique résout seul.
+- **Flèche rouge.** La traction du câble, 2 000 N à 30°.
+- **Flèches vertes.** Les réactions : l'horizontale n'existe qu'en $A$.
+- **Interprétation.** C'est la liaison, et non la charge, qui décide où passe l'effort horizontal.
 
-## Exercice 5 — Deux palans sur le pont roulant : la superposition
-
-**Difficulté : 4/5**
-
-**Énoncé.** On reprend le pont roulant de l'exercice 6 : poutre IPE 300 de 6 m, articulation en $A$, appui simple en $B$, poids propre $q = 414$ N/m. On y ajoute un second palan : $P_1 = 10\,000$ N à 2 m de $A$ et $P_2 = 6\,000$ N à 4,5 m de $A$.
-
-1. Calculer séparément les réactions dues à $P_1$, à $P_2$ et au poids propre, puis les additionner.
-2. Vérifier le résultat par un PFS direct sur la poutre chargée par les trois actions.
-3. Quelle hypothèse de la RDM permet d'additionner les cas de charge pour les déformations et les contraintes, et pas seulement pour les réactions ?
-4. Où placer $P_2$ pour que les deux chemins de roulement soient également chargés ?
-
-**Solution**
-
-1. **Cas séparés.** $P_1$ : $R_A = 10\,000 \times 4 / 6 \approx 6\,666{,}7$ N et $R_B \approx 3\,333{,}3$ N. $P_2$ : $R_A = 6\,000 \times 1{,}5 / 6 = 1\,500$ N et $R_B = 4\,500$ N. Poids propre : $Q = 2\,484$ N, soit 1 242 N de chaque côté. Total : $R_A \approx 9\,408{,}7$ N et $R_B \approx 9\,075{,}3$ N.
-2. **Vérification.** Moments en $A$ : $6 \, R_B = 10\,000 \times 2 + 6\,000 \times 4{,}5 + 2\,484 \times 3 = 54\,452$, donc $R_B \approx 9\,075{,}3$ N ; $R_A = 18\,484 - 9\,075{,}3 \approx 9\,408{,}7$ N.
-3. **Hypothèse.** Le matériau reste élastique linéaire et les déformations restent petites : les équations sont linéaires, donc l'effet de plusieurs charges est la somme de leurs effets.
-4. **Équilibrage.** Avec $P_2$ en $x$ : $R_A - R_B = 3\,333{,}3 + 6\,000 (6 - 2x) / 6 = 0$, d'où $x \approx 4{,}667$ m.
-
-::: demonstration
-
-**Données.** $L = 6$ m ; $P_1 = 10\,000$ N en $x_1 = 2$ m ; $P_2 = 6\,000$ N en $x_2 = 4{,}5$ m ; $q = 414$ N/m ; articulation en $A$, appui simple en $B$.
-
-**On cherche.** Les réactions $R_A$ et $R_B$, par superposition puis directement, et la position de $P_2$ qui les égalise.
-
-**Raisonnement.** Démonstration directe : pour une charge $P$ en $x$ sur une poutre sur deux appuis, les moments en $A$ et en $B$ donnent les réactions ; on additionne les trois cas, puis on contrôle par un seul PFS.
-
-**Étape 1, une charge isolée.** Les moments en $B$ puis en $A$ donnent :
-
-$$R_A = P \, \frac{L - x}{L} \qquad R_B = P \, \frac{x}{L}$$
-
-**Étape 2, superposition.** On applique la formule à $P_1$, à $P_2$ et à $Q = q L = 2\,484$ N, placée en $x = 3$ m, puis on additionne : $R_A \approx 6\,666{,}7 + 1\,500 + 1\,242 \approx 9\,408{,}7$ N et $R_B \approx 3\,333{,}3 + 4\,500 + 1\,242 \approx 9\,075{,}3$ N.
-
-**Étape 3, PFS direct.** Moments en $A$ de toutes les actions :
-
-$$R_B \, L = P_1 \, x_1 + P_2 \, x_2 + Q \, \frac{L}{2}$$
-
-Ici, $R_B = 54\,452 / 6 \approx 9\,075{,}3$ N, comme par superposition.
-
-**Étape 4, égalité des réactions.** On écrit $R_A = R_B$ avec $P_2$ en $x$ ; le poids propre, symétrique, s'élimine :
-
-$$P_1 \, \frac{L - 2 x_1}{L} + P_2 \, \frac{L - 2x}{L} = 0 \qquad x = \frac{L}{2} + \frac{P_1 \, (L - 2 x_1)}{2 \, P_2}$$
-
-Ici, $x = 3 + 10\,000 \times 2 / 12\,000 \approx 4{,}667$ m.
-
-**Conclusion.** Les chemins reprennent ≈ 9 408,7 N en $A$ et ≈ 9 075,3 N en $B$, par superposition comme par PFS direct ; avec $P_2$ à ≈ 4,667 m de $A$, ils seraient également chargés.
-
-:::
-
-```python run
-SPAN = 6.0  # m
-LINE_LOAD = 414  # N/m, IPE 300 self-weight
-LOADS = ((10_000, 2.0), (6_000, 4.5))  # (N, m from A)
-
-
-def fr(value, digits=1):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
-
-
-def reactions(force, position):
-    return force * (SPAN - position) / SPAN, force * position / SPAN
-
-
-cases = [reactions(force, position) for force, position in LOADS]
-cases.append(reactions(LINE_LOAD * SPAN, SPAN / 2))
-reaction_a = sum(case[0] for case in cases)
-reaction_b = sum(case[1] for case in cases)
-direct_b = (sum(force * position for force, position in LOADS)
-            + LINE_LOAD * SPAN * SPAN / 2) / SPAN
-(first_force, first_position), (second_force, _) = LOADS
-balance_position = SPAN / 2 + first_force * (SPAN - 2 * first_position) / (2 * second_force)
-print(f"superposition : R_A = {fr(reaction_a)} N ; R_B = {fr(reaction_b)} N")
-print(f"PFS direct : R_B = {fr(direct_b)} N ; P2 à {fr(balance_position, 3)} m pour R_A = R_B")
-```
-
-![Exercice 5 : superposition sur le pont roulant de 6 m ; P₁ = 10 000 N à 2 m donne 6 666,7 N et 3 333,3 N ; P₂ = 6 000 N à 4,5 m donne 1 500 N et 4 500 N ; le poids propre, 2 484 N, donne 1 242 N de chaque côté ; total R_A ≈ 9 408,7 N et R_B ≈ 9 075,3 N](img/hyp-superposition.svg)
-
-**Sur le graphe.**
-
-- **Les barres empilées.** Chaque couleur est la part d'un cas de charge dans la réaction.
-- **Les deux totaux.** ≈ 9 408,7 N en $A$ et ≈ 9 075,3 N en $B$.
-- **Interprétation.** On peut calculer chaque palan seul, puis additionner : c'est ce que permet la linéarité du modèle, tant que le matériau reste élastique et les déformations petites.
-
-## Exercice 6 — Le pont roulant de l'atelier
+## Exercice 5 — Le pont roulant de l'atelier
 
 **Difficulté : 4/5**
 
-**Énoncé.** La poutre du pont roulant est un IPE 300 de 6 m de portée (42,2 kg/m). Ses chariots d'extrémité roulent sur deux chemins de roulement. Le palan, avec sa charge, pèse $P = 10\,000$ N et se trouve à 2 m du chemin de gauche.
+La poutre du pont roulant est un IPE 300 de 6 m de portée (42,2 kg/m). Elle repose sur deux chemins de roulement. Le palan, avec sa charge, pèse $P = 10\,000$ N et se trouve à 2 m du chemin de gauche, $A$.
 
 ![Le pont roulant : poutre IPE 300 de 6 m de portée posée par ses chariots d'extrémité sur deux chemins de roulement ; palan et charge P = 10 000 N à 2 m du chemin de gauche](img/hyp-pont-roulant.svg)
 
-1. Modélisez la poutre : ligne moyenne, liaisons, charges (dont le poids propre réparti).
-2. Calculez les réactions des chemins de roulement par le PFS.
-3. Dites où le principe de Saint-Venant ne s'applique pas.
+1. Justifier le modèle poutre par un rapport.
+2. Choisir les liaisons en $A$ et en $B$ pour que la poutre soit isostatique et puisse se dilater.
+3. Calculer les réactions $R_A$ et $R_B$, poids propre compris.
+4. Le palan peut aller d'un bout à l'autre. Quelle réaction maximale chaque chemin doit-il supporter ?
+5. Donner les zones où les formules de poutre ne valent pas.
 
 **Solution**
 
-1. **Modèle.** La poutre est élancée ($L/h = 6\,000 / 300 = 20$). Ligne moyenne $AB$ de 6 m. En $A$, une articulation (elle bloque la translation horizontale) ; en $B$, un appui simple (il laisse la poutre se dilater). Charges : $q = 42{,}2 \times 9{,}81 \approx 414$ N/m sur 6 m, et $P$ à 2 m de $A$.
-2. **Réactions.** $X_A = 0$, $R_B \approx 4\,575{,}3$ N et $R_A \approx 7\,908{,}7$ N.
-3. **Saint-Venant.** Les formules de poutre ne valent pas sur environ 0,3 m autour de $A$, de $B$ et des galets du palan.
+1. $L/h = 6\,000/300 = 20$ : c'est une poutre.
+
+2. Une articulation en $A$, qui empêche la poutre de glisser, et un appui simple en $B$, qui la laisse se dilater. On compte $2 + 1 = 3$ inconnues.
+
+3. On additionne deux cas.
+
+   - **Le palan.** $R_A \approx 6\,666{,}7$ N et $R_B \approx 3\,333{,}3$ N, calculés dans « Les formules ».
+   - **Le poids propre.** $Q = 414 \times 6 = 2\,484$ N au milieu, soit $2\,484/2 = 1\,242$ N de chaque côté.
+   - **Le total.** $R_A \approx 7\,908{,}7$ N et $R_B \approx 4\,575{,}3$ N.
+
+4. Quand le palan arrive sur un chemin, ce chemin porte toute la charge $P$ et la moitié du poids propre : $10\,000 + 1\,242 = 11\,242$ N.
+
+5. À moins de 0,3 m de $A$, de $B$ et du palan, donc entre 1,7 m et 2,3 m pour ce dernier.
+
+Vérification critique : la somme des réactions vaut $7\,908{,}7 + 4\,575{,}3 = 12\,484$ N. C'est bien $P + Q = 10\,000 + 2\,484$.
 
 ![Modèle du pont roulant : ligne moyenne AB de 6 m, articulation en A, appui simple en B, q = 414 N/m, P = 10 000 N à 2 m de A ; réactions R_A = 7 908,7 N et R_B = 4 575,3 N ; zones de Saint-Venant d'environ 0,3 m autour de A, de B et du palan](img/hyp-pont-modele.svg)
-
-::: demonstration
-
-**Données.** Portée $L = 6$ m ; $q \approx 414$ N/m ; $P = 10\,000$ N en $x = 2$ m ; articulation en $A$ ($x = 0$), appui simple en $B$ ($x = 6$ m) ; $h = 300$ mm.
-
-**Raisonnement.** Démonstration directe : on remplace le poids propre par sa résultante pour le PFS de la poutre entière, puis on écrit les moments en $A$ pour éliminer $X_A$ et $R_A$.
-
-**Étape 1, la résultante du poids propre.** Pour la poutre entière, $Q = q\,L$. La charge est uniforme, donc symétrique par rapport au milieu de la poutre : $Q$ s'applique au milieu, en $x = 3$ m.
-
-**Étape 2, le PFS.** Somme des forces selon $\vec{x}$ : $X_A = 0$, car aucune charge n'est horizontale. Somme des forces selon $\vec{y}$ :
-
-$$R_A + R_B - Q - P = 0$$
-
-Somme des moments en $A$ selon $\vec{z}$ ; chaque force verticale a pour bras de levier son abscisse :
-
-$$6\,R_B - 3\,Q - 2\,P = 0$$
-
-:::: calcul Réactions du pont roulant
-- [3] Résultante du poids propre, $q$ en N/m et $L$ en m :
-
-  $$Q = q\,L = 414 \times 6 = 2\,484 \text{ N}$$
-
-- [4] Le poids propre vaut $q = 42{,}2 \times 9{,}81 = 413{,}982$ N/m, arrondi à 414 N/m.
-- [3] On isole $R_B$ dans l'équation des moments, en ajoutant $3\,Q + 2\,P$ aux deux membres :
-
-  $$6\,R_B = 3\,Q + 2\,P$$
-
-- [4] On divise les deux membres par 6 :
-
-  $$R_B = \frac{3\,Q + 2\,P}{6}$$
-
-- [2] Application numérique :
-
-  $$R_B = \frac{3 \times 2\,484 + 2 \times 10\,000}{6} = \frac{27\,452}{6} \approx 4\,575{,}3 \text{ N}$$
-
-- [3] On isole $R_A$ dans la somme des forces :
-
-  $$R_A = Q + P - R_B$$
-
-- [4] Application numérique : $Q + P = 2\,484 + 10\,000 = 12\,484$ N.
-- [1] Résultat :
-
-  $$R_A \approx 12\,484 - 4\,575{,}3 = 7\,908{,}7 \text{ N}$$
-
-::::
-
-**Étape 3, les zones de Saint-Venant.** La zone perturbée mesure environ $h = 300$ mm. Elle entoure les appuis $A$ et $B$, et le point où les galets du palan appuient, entre 1,7 et 2,3 m.
-
-**Conclusion.** $X_A = 0$, $R_A \approx 7\,908{,}7$ N et $R_B \approx 4\,575{,}3$ N ; le modèle poutre ne vaut pas sur environ 0,3 m autour de $A$, de $B$ et du palan.
-
-:::
-
-```python run
-L, q, P, a = 6, 414, 10000, 2
-Q = q * L
-R_B = (Q * L / 2 + P * a) / L
-R_A = Q + P - R_B
-print(f"poids propre : q = {42.2 * 9.81:.1f} N/m, Q = {Q} N")
-print(f"R_A = {R_A:.1f} N, R_B = {R_B:.1f} N, somme = {R_A + R_B:.0f} N")
-```
 
 ![Réactions R_A et R_B en fonction de la position a du palan, de 0 à 6 m : R_A descend de 11 242 à 1 242 N, R_B monte de 1 242 à 11 242 N ; à a = 2 m, R_A = 7 908,7 N et R_B = 4 575,3 N](img/hyp-graphe-ex3.svg)
 
 **Sur le graphe.**
 
-- **Droite verte.** $R_A$ descend de 11 242 N (palan sur $A$) à 1 242 N (palan sur $B$).
-- **Droite violette.** $R_B$ fait l'inverse ; à chaque position, la somme reste 12 484 N.
-- **Lectures.** À $a = 2$ m, on lit 7 908,7 N et 4 575,3 N.
-- **Interprétation.** Le chemin de roulement le plus proche du palan porte le plus : on dimensionne chaque chemin avec le palan contre lui, soit 11 242 N.
+- **Droite verte.** $R_A$ descend de 11 242 N, palan sur $A$, à 1 242 N, palan sur $B$.
+- **Droite violette.** $R_B$ fait l'inverse ; la somme reste toujours 12 484 N.
+- **Interprétation.** Chaque chemin de roulement se dimensionne avec le palan contre lui, pas au milieu.
 
-**Décision : la poutre se calcule comme une poutre sur deux appuis, articulée en $A$ et en appui simple en $B$ ; chaque chemin de roulement doit porter au moins 11 242 N, et les zones d'appui et de galets se vérifient à part.**
+## Exercice 6 — Deux palans sur le pont roulant
 
-## Exercice 7 — La potence à tirant du poste de soudage (exercice pivot : modéliser, puis choisir le tirant)
+**Difficulté : 4/5**
 
-**Difficulté : 5/5**
+On reprend le pont roulant de l'exercice 5 : 6 m entre les appuis $A$ et $B$, poids propre $q = 414$ N/m. Il porte maintenant deux palans : $P_1 = 10\,000$ N à 2 m de $A$, et $P_2 = 6\,000$ N à 4,5 m de $A$.
 
-**Énoncé.** Une potence murale porte un palan au-dessus d'un poste de soudage. Sa flèche horizontale, un IPE 120 de 2 m (10,4 kg/m, hauteur 120 mm), est articulée au mur en $A$.
-
-Un tirant rond relie le bout de la flèche, $B$, à un point $C$ du mur situé 1 m au-dessus de $A$ ; il est articulé à ses deux bouts. Le palan et sa charge pèsent $F = 4\,905$ N, accrochés en $B$.
-
-L'atelier a des ronds de Ø 8, 10 et 12 mm, et limite la contrainte de traction du tirant à 160 MPa.
-
-![Exercice 7 : potence murale ; flèche IPE 120 de 2 m articulée au mur en A ; tirant de B à C, 1 m au-dessus de A, articulé à ses deux bouts ; palan F = 4 905 N en B ; ronds de Ø 8, 10 ou 12 mm, contrainte limite 160 MPa](img/hyp-potence-tirant.svg)
-
-**Rappel.** [Trigonométrie dans le triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) : dans le triangle $ABC$ rectangle en $A$, l'angle $\alpha$ en $B$ vérifie $\tan \alpha = AC / AB$, et l'hypoténuse vaut $BC = \sqrt{AB^2 + AC^2}$.
-
-**Rappel.** [Traction et compression](traction-compression.md) : une barre tendue par un effort normal $N$ subit la contrainte $\sigma = N / S$, à comparer à la contrainte admissible.
-
-1. Vérifier que la flèche et le tirant se modélisent comme des poutres. Quel effort transmet un tirant articulé à ses deux bouts et chargé seulement à ses bouts ?
-2. Modéliser la flèche : liaisons, charges, et calculer son poids propre $q$.
-3. Par le PFS de la flèche, calculer la tension $T$ du tirant et les réactions en $A$.
-4. Choisir le diamètre du tirant.
+1. Calculer les réactions dues à $P_2$ seul.
+2. En déduire les réactions totales, par superposition, avec les résultats de l'exercice 5.
+3. Vérifier $R_B$ par une seule équation de moments en $A$.
+4. Quelles sont les deux hypothèses qui permettent d'additionner aussi les contraintes et les flèches ?
+5. $P_1$ ne bouge pas. Où placer $P_2$ pour que les deux chemins soient également chargés ?
 
 **Solution**
 
-1. **Modèle.** Flèche : $L/h = 2\,000 / 120 \approx 16{,}7$ ; tirant : $BC = \sqrt{2^2 + 1^2} \approx 2{,}236$ m, et $2\,236 / 10 \approx 224$ pour Ø 10 : deux poutres. Le tirant, soumis à deux forces, les transmet le long de $BC$ : il est en traction pure.
-2. **Flèche.** Articulation en $A$ ; en $B$, la tension $T$ dirigée de $B$ vers $C$, et $F$ ; poids propre $q = 10{,}4 \times 9{,}81 \approx 102$ N/m, soit $Q \approx 204$ N au milieu.
-3. **Tension.** $\tan \alpha = 1 / 2$, $\alpha \approx 26{,}57°$, $\sin \alpha \approx 0{,}4472$. Moments en $A$ : $T \sin \alpha \times 2 = 4\,905 \times 2 + 204 \times 1$, d'où $T \approx 11\,196$ N. Réactions : $X_A = T \cos \alpha \approx 10\,014$ N, qui comprime la flèche ; $Y_A = 4\,905 + 204 - T \sin \alpha \approx 102$ N.
-4. **Diamètre.** Il faut $S \geq 11\,196 / 160 \approx 70{,}0$ mm². Ø 8 : 50,3 mm², trop faible ; Ø 10 : 78,5 mm², $\sigma \approx 142{,}6$ MPa. Le Ø 12 conviendrait aussi, mais le Ø 10 suffit.
+1. $R_A = 6\,000 \times (6 - 4{,}5)/6 = 1\,500$ N et $R_B = 6\,000 \times 4{,}5/6 = 4\,500$ N.
 
-**Décision : tirant en rond de Ø 10 mm ; tendu à ≈ 11 196 N, il travaille à ≈ 142,6 MPa, sous les 160 MPa admis.**
+2. $R_A \approx 7\,908{,}7 + 1\,500 = 9\,408{,}7$ N et $R_B \approx 4\,575{,}3 + 4\,500 = 9\,075{,}3$ N.
+
+3. Les moments en $A$ donnent $6\,R_B = 10\,000 \times 2 + 6\,000 \times 4{,}5 + 2\,484 \times 3 = 54\,452$. Donc $R_B = 54\,452/6 \approx 9\,075{,}3$ N : les deux méthodes s'accordent.
+
+4. Le matériau reste élastique linéaire, et les déformations restent petites.
+
+5. La démonstration donne 4,667 m de $A$, soit 17 cm plus près de $B$ que sa place actuelle.
 
 ::: demonstration
 
-**Données.** $AB = 2$ m ; $AC = 1$ m ; $F = 4\,905$ N en $B$ ; flèche IPE 120, 10,4 kg/m, $h = 120$ mm ; $g = 9{,}81$ N/kg ; $\sigma_{\text{adm}} = 160$ MPa.
+**Données.** Une poutre de longueur $L$ sur deux appuis. Une charge $P_1$ à la distance $a_1$ de $A$, une charge $P_2$ à la distance $x$. Un poids propre uniforme.
 
-**On cherche.** La tension $T$ du tirant, les réactions en $A$ et le diamètre du tirant.
+**On cherche.** La distance $x$ qui rend $R_A$ égale à $R_B$.
 
-**Raisonnement.** Démonstration directe : on vérifie le critère de la poutre, on isole le tirant (deux forces), puis la flèche, à laquelle on applique le principe fondamental de la statique ; on termine par la condition de résistance en traction.
+**Raisonnement.** Démonstration directe. Quand les réactions sont égales, chacune vaut la moitié de la charge totale. Les charges se compensent alors autour du milieu de la poutre.
 
-**Étape 1, géométrie.** Dans le triangle $ABC$ rectangle en $A$ :
+**Étape 1, les moments au milieu.** Les réactions égales ont des moments opposés autour du milieu, et le poids propre y a un moment nul. Il reste les deux palans.
 
-$$\tan \alpha = \frac{AC}{AB} = \frac{1}{2} \qquad BC = \sqrt{AB^2 + AC^2}$$
+:::: calcul La position de la seconde charge
 
-:::: calcul Angle et longueur du tirant
-- [3] L'angle est celui dont la tangente vaut 0,5 :
+- [2] Les moments des deux charges autour du milieu se compensent :
 
-  $$\alpha = \arctan 0{,}5$$
+  $$P_2\left(x - \frac{L}{2}\right) = P_1\left(\frac{L}{2} - a_1\right)$$
 
-- [4] La calculatrice, réglée en degrés, donne $\alpha \approx 26{,}57°$ ; on en tire $\sin\alpha \approx 0{,}4472$ et $\cos\alpha \approx 0{,}8944$.
-- [4] Pour l'hypoténuse : $2^2 + 1^2 = 5$, puis $\sqrt{5} \approx 2{,}236$ ; les longueurs sont en m.
-- [1] Résultat : $\alpha \approx 26{,}57°$ et
+- [3] On divise par $P_2$, qui n'est pas nul :
 
-  $$BC \approx 2{,}236 \text{ m}$$
+  $$x - \frac{L}{2} = \frac{P_1}{P_2}\left(\frac{L}{2} - a_1\right)$$
+
+- [4] On ajoute $L/2$ aux deux membres.
+
+- [1] Résultat :
+
+  $$x = \frac{L}{2} + \frac{P_1}{P_2}\left(\frac{L}{2} - a_1\right)$$
 
 ::::
 
-**Étape 2, poids propre.** $q = 10{,}4 \times 9{,}81 \approx 102$ N/m, et $Q = q \times AB \approx 204$ N, au milieu de $AB$.
+**Étape 2, remplacer par les valeurs.** Avec $L = 6$ m, $a_1 = 2$ m, $P_1 = 10\,000$ N et $P_2 = 6\,000$ N :
 
-**Étape 3, moments en A.** Seule la composante verticale de $T$, $T \sin \alpha$, a un moment autour de $A$ ; son bras de levier vaut $AB$ :
+$$x = 3 + \frac{10\,000}{6\,000} \times (3 - 2) \approx 4{,}667 \text{ m}$$
 
-$$T \sin\alpha \times AB = F \times AB + Q \times \frac{AB}{2} \qquad T = \frac{F \, AB + Q \, AB / 2}{AB \, \sin\alpha}$$
-
-Ici, $T \approx 10\,014 / 0{,}8944 \approx 11\,196$ N.
-
-**Étape 4, réactions en A.** $X_A = T \cos\alpha \approx 10\,014$ N ; $Y_A = F + Q - T \sin\alpha \approx 4\,905 + 204 - 5\,007 \approx 102$ N.
-
-**Étape 5, diamètre.** La condition $T / S \leq \sigma_{\text{adm}}$ donne $S \geq 70{,}0$ mm², soit $d \geq \sqrt{4 S / \pi} \approx 9{,}44$ mm : le Ø 10 convient, avec $\sigma = 11\,196 / 78{,}5 \approx 142{,}6$ MPa.
-
-**Conclusion.** Le tirant est tendu à ≈ 11 196 N, plus du double de la charge, car il est peu incliné ; la flèche est comprimée par ≈ 10 014 N. Le rond de Ø 10 mm suffit, à ≈ 142,6 MPa.
+**Conclusion.** Avec $P_2$ à environ 4,667 m de $A$, chaque chemin porte 9 242 N, la moitié de 18 484 N.
 
 :::
 
+Ce programme additionne autant de charges que vous voulez. Changez la liste pour votre poutre :
+
 ```python run
-from math import atan2, cos, degrees, hypot, pi, sin
+SPAN = 6.0  # m, entre A et B
+LOADS = [  # (force en N, distance à A en m)
+    (10000, 2.0),  # premier palan
+    (6000, 4.5),  # second palan
+    (414 * SPAN, SPAN / 2),  # poids propre
+]
 
-BOOM_LENGTH = 2.0  # m, AB
-TIE_HEIGHT = 1.0  # m, AC
-HOIST_LOAD = 4905  # N
-BOOM_MASS_PER_METRE = 10.4  # kg/m, IPE 120
-BOOM_DEPTH = 0.120  # m
-GRAVITY = 9.81  # N/kg
-ALLOWABLE_STRESS = 160  # MPa
-BAR_DIAMETERS = (8, 10, 12)  # mm
-SLENDER_RATIO = 10
+total_a = total_b = 0
+for force, distance in LOADS:
+    total_a += force * (SPAN - distance) / SPAN
+    total_b += force * distance / SPAN
 
-
-def fr(value, digits=1):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
-
-
-angle = atan2(TIE_HEIGHT, BOOM_LENGTH)
-tie_length = hypot(BOOM_LENGTH, TIE_HEIGHT)
-self_weight = BOOM_MASS_PER_METRE * GRAVITY * BOOM_LENGTH
-tension = (HOIST_LOAD * BOOM_LENGTH + self_weight * BOOM_LENGTH / 2) / (BOOM_LENGTH * sin(angle))
-reaction_x = tension * cos(angle)
-reaction_y = HOIST_LOAD + self_weight - tension * sin(angle)
-print(f"L/h flèche = {fr(BOOM_LENGTH / BOOM_DEPTH)} ≥ {SLENDER_RATIO} ; α = {fr(degrees(angle), 2)}°")
-print(f"T = {fr(tension, 0)} N ; X_A = {fr(reaction_x, 0)} N ; Y_A = {fr(reaction_y, 0)} N")
-for diameter in BAR_DIAMETERS:
-    stress = tension / (pi * diameter**2 / 4)
-    verdict = "convient" if stress <= ALLOWABLE_STRESS else "trop faible"
-    print(f"Ø {diameter} mm : σ = {fr(stress)} MPa -> {verdict} ; L/d = {fr(1000 * tie_length / diameter, 0)}")
+for name, value in (("R_A", total_a), ("R_B", total_b)):
+    print(f"{name} = {value:.1f} N".replace(".", ","))
+print(f"somme = {total_a + total_b:.0f} N")
 ```
 
-![Exercice 7 : flèche isolée AB de 2 m ; tension du tirant T ≈ 11 196 N, inclinée de ≈ 26,57° vers C ; charge F = 4 905 N en B et poids propre Q ≈ 204 N au milieu ; réactions en A : X_A ≈ 10 014 N et Y_A ≈ 102 N ; contrainte du tirant de Ø 10 mm ≈ 142,6 MPa](img/hyp-potence-pfs.svg)
+![Exercice 6 : superposition sur le pont roulant de 6 m ; P₁ = 10 000 N à 2 m donne 6 666,7 N et 3 333,3 N ; P₂ = 6 000 N à 4,5 m donne 1 500 N et 4 500 N ; le poids propre, 2 484 N, donne 1 242 N de chaque côté ; total R_A ≈ 9 408,7 N et R_B ≈ 9 075,3 N](img/hyp-superposition.svg)
+
+**Sur le graphe.**
+
+- **Couleurs.** Chaque couleur est la part d'une charge dans la réaction.
+- **Totaux.** 9 408,7 N en $A$ et 9 075,3 N en $B$ : l'écart n'est que de 333 N.
+- **Interprétation.** Le second palan, près de $B$, compense le premier, près de $A$.
+
+## Exercice 7 — La potence à tirant (exercice pivot : modéliser, puis choisir)
+
+**Difficulté : 5/5**
+
+Une potence murale porte un palan au-dessus d'un poste de soudage. Son bras horizontal $AB$ est un IPE 120 de 2 m (10,4 kg/m, 120 mm de haut), articulé au mur en $A$.
+
+Un tirant rond relie le bout $B$ du bras à un point $C$ du mur, situé 1 m au-dessus de $A$. Il est articulé à ses deux bouts. Le palan et sa charge pèsent $F = 4\,905$ N, accrochés en $B$.
+
+L'atelier a des ronds de Ø 8, 10 et 12 mm, et limite la contrainte de traction du tirant à 160 MPa. Le poids du tirant est négligé.
+
+![Exercice 7 : potence murale ; bras IPE 120 de 2 m articulé au mur en A ; tirant de B à C, 1 m au-dessus de A, articulé à ses deux bouts ; palan F = 4 905 N en B ; ronds de Ø 8, 10 ou 12 mm, contrainte limite 160 MPa](img/hyp-potence-tirant.svg)
+
+1. Le bras est-il une poutre ? Justifier par un rapport.
+2. Dans quelle direction le tirant tire-t-il sur le bras ?
+3. Calculer la tension $T$ du tirant.
+4. Calculer les réactions $X_A$ et $Y_A$ du mur sur le bras.
+5. Choisir le plus petit diamètre de tirant qui convient.
+
+**Rappel.** [Trigonométrie dans le triangle rectangle](../../mathematiques/fil-3-trigonometrie/trigonometrie-triangle.md) : dans le triangle $ABC$ rectangle en $A$, l'angle $\alpha$ en $B$ vérifie $\sin \alpha = AC/BC$ et $\tan \alpha = AC/AB$.
+
+**Rappel.** [Traction et compression](traction-compression.md) : une barre de section $S$ tendue par une force $T$ subit la contrainte $\sigma = T/S$, en MPa si $T$ est en N et $S$ en mm².
+
+**Solution**
+
+1. Oui : $L/h = 2\,000/120 \approx 16{,}7$, plus de 10.
+
+2. Le tirant n'est chargé qu'à ses deux bouts. Pour qu'il soit en équilibre, les deux forces doivent être opposées et portées par la même droite : $BC$. Il tire donc de $B$ vers $C$.
+
+3. Le poids propre du bras vaut $Q = 10{,}4 \times 9{,}81 \times 2 \approx 204$ N, au milieu. La longueur du tirant est $BC = \sqrt{2^2 + 1^2} \approx 2{,}236$ m, d'où $\sin \alpha = 1/2{,}236 \approx 0{,}4472$. La démonstration donne :
+
+$$T = \frac{F + Q/2}{\sin \alpha} = \frac{4\,905 + 102}{0{,}4472} \approx 11\,196 \text{ N}$$
+
+4. Les formules de la démonstration donnent :
+
+$$X_A = \frac{F + Q/2}{\tan \alpha} = \frac{5\,007}{0{,}5} \approx 10\,014 \text{ N}$$
+
+Le mur pousse donc le bras, qui est comprimé. Verticalement, $Y_A = Q/2 \approx 102$ N.
+
+5. Il faut une section d'au moins $11\,196/160 \approx 70{,}0$ mm². Le Ø 8 n'offre que 50,3 mm². Le Ø 10 offre 78,5 mm², et travaille à $11\,196/78{,}5 \approx 142{,}6$ MPa.
+
+**Décision : un tirant de Ø 10 mm.** Vérification critique : il travaille à 89 % de la limite, donc la charge ne peut plus guère augmenter. Le Ø 12 laisserait de la marge.
+
+::: demonstration
+
+**Données.** Un bras horizontal $AB$ articulé en $A$, de poids $Q$ au milieu. Une charge $F$ en $B$. Un tirant $BC$ qui fait l'angle $\alpha$ avec le bras. Une contrainte limite $\sigma_{\text{adm}}$.
+
+**On cherche.** La tension $T$, les réactions $X_A$ et $Y_A$, puis le diamètre minimal $d$.
+
+**Raisonnement.** Démonstration directe. On isole le bras et on écrit les moments en $A$ : les réactions du mur y ont un moment nul.
+
+**Étape 1, les moments en A.** Seule la partie verticale de la tension, $T \sin \alpha$, fait tourner le bras.
+
+:::: calcul La tension du tirant
+
+- [2] La somme des moments en $A$ est nulle :
+
+  $$T \sin \alpha \times AB - F \times AB - Q \times \frac{AB}{2} = 0$$
+
+- [3] On divise par $AB$, qui n'est pas nul :
+
+  $$T \sin \alpha - F - \frac{Q}{2} = 0$$
+
+- [4] On ajoute $F + Q/2$ aux deux membres :
+
+  $$T \sin \alpha = F + \frac{Q}{2}$$
+
+- [1] Résultat, en divisant par $\sin \alpha$ :
+
+  $$T = \frac{F + Q/2}{\sin \alpha}$$
+
+::::
+
+**Étape 2, les réactions.** Horizontalement, le mur équilibre la partie horizontale de la tension : $X_A = T \cos \alpha$. Avec la formule de $T$ et $\tan \alpha = \sin \alpha / \cos \alpha$ :
+
+$$X_A = \frac{F + Q/2}{\tan \alpha}$$
+
+Verticalement, $Y_A + T \sin \alpha - F - Q = 0$. On remplace $T \sin \alpha$ par $F + Q/2$ :
+
+$$Y_A = \frac{Q}{2}$$
+
+**Étape 3, le diamètre.** La section d'un rond est $S = \pi d^2/4$. La condition $T/S \leq \sigma_{\text{adm}}$ devient :
+
+:::: calcul Le diamètre minimal
+
+- [2] On remplace $S$ dans la condition de résistance :
+
+  $$\frac{4\,T}{\pi d^2} \leq \sigma_{\text{adm}}$$
+
+- [4] On multiplie par $d^2$ et on divise par $\sigma_{\text{adm}}$, tous deux positifs :
+
+  $$\frac{4\,T}{\pi\,\sigma_{\text{adm}}} \leq d^2$$
+
+- [3] La fonction racine carrée est croissante : elle garde le sens de l'inégalité.
+
+- [1] Résultat :
+
+  $$d \geq \sqrt{\frac{4\,T}{\pi\,\sigma_{\text{adm}}}}$$
+
+::::
+
+**Étape 4, remplacer par les valeurs.** Avec $T \approx 11\,196$ N et $\sigma_{\text{adm}} = 160$ MPa :
+
+$$d \geq \sqrt{\frac{4 \times 11\,196}{\pi \times 160}} \approx 9{,}44 \text{ mm}$$
+
+**Conclusion.** Le premier diamètre disponible au-dessus de 9,44 mm est 10 mm.
+
+:::
+
+Ce programme refait le choix pour votre potence. Changez la hauteur du point $C$ pour voir la tension baisser :
+
+```python run
+from math import hypot, pi
+
+ARM = 2.0  # m, longueur AB
+HEIGHT = 1.0  # m, hauteur AC
+LOAD = 4905  # N
+ARM_WEIGHT = 10.4 * 9.81 * ARM  # N
+LIMIT = 160  # MPa
+
+tie = hypot(ARM, HEIGHT)  # longueur BC
+tension = (LOAD + ARM_WEIGHT / 2) * tie / HEIGHT
+print(f"tension : {tension:.0f} N")
+for diameter in (8, 10, 12):
+    stress = tension / (pi * diameter**2 / 4)
+    verdict = "convient" if stress <= LIMIT else "trop faible"
+    value = f"{stress:.1f}".replace(".", ",")
+    print(f"diamètre {diameter} mm : {value} MPa, {verdict}")
+```
+
+![Exercice 7 : bras isolé AB de 2 m ; tension du tirant T ≈ 11 196 N, inclinée de ≈ 26,57° vers C ; charge F = 4 905 N en B et poids propre Q ≈ 204 N au milieu ; réactions en A : X_A ≈ 10 014 N et Y_A ≈ 102 N ; contrainte du tirant de Ø 10 mm ≈ 142,6 MPa](img/hyp-potence-pfs.svg)
 
 **Sur le schéma.**
 
-- **La flèche rouge inclinée.** C'est la tension du tirant, ≈ 11 196 N, dirigée vers $C$.
-- **Les flèches noires.** Ce sont les charges : 4 905 N en $B$ et ≈ 204 N au milieu.
-- **Les flèches vertes.** En $A$, le mur pousse la flèche avec ≈ 10 014 N et la porte avec ≈ 102 N.
-- **Interprétation.** Plus le tirant est couché, plus sa tension grandit : remonter $C$ de 1 m à 2 m diviserait presque la tension par 1,6.
+- **Flèche rouge.** La tension du tirant, plus du double de la charge : le tirant est très couché.
+- **Flèches vertes.** Le mur pousse fortement le bras et ne le porte presque pas.
+- **Interprétation.** Placer $C$ à 2 m au lieu de 1 m diviserait la tension par 1,6 environ : remonter l'attache vaut mieux que grossir le tirant.
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. « Une pièce de 1 m de long est toujours une poutre. » Répondez par vrai ou faux et justifiez par une phrase.
+2. Un arbre de 320 mm de long a un diamètre de 40 mm. Le modèle poutre convient-il, est-il approché, ou ne convient-il pas ?
+3. Une charge uniforme de 500 N/m s'étend sur 4 m. Calculez sa résultante, en N.
+4. Une poutre de 4 m repose sur deux appuis, $A$ et $B$. Une force de 2 000 N vers le bas agit à 1 m de $A$. Calculez la réaction en $A$, en N.
+5. Une poutre en IPE 200 mesure 200 mm de haut. Sur quelle longueur environ, autour d'un appui, les formules de poutre sont-elles fausses ?
+
+**Solution**
+
+1. **Faux : tout dépend de la section.** Avec 300 mm de haut, le rapport vaut environ 3,3 : la pièce est trop trapue. À revoir : [Le critère de la poutre](#le-critere-de-la-poutre).
+2. **Approché.** 320 ÷ 40 = 8, entre 5 et 10. À revoir : [Le critère de la poutre](#le-critere-de-la-poutre).
+3. **2 000 N.** 500 × 4 = 2 000, au milieu de la zone chargée. À revoir : [La charge répartie](#la-charge-repartie-et-sa-resultante).
+4. **1 500 N.** 2 000 × 3 ÷ 4 = 1 500 ; l'appui le plus proche porte le plus. À revoir : [Les réactions](#les-reactions-d-une-poutre-sur-deux-appuis).
+5. **Environ 200 mm**, la hauteur de la section. À revoir : [La zone de Saint-Venant](#la-zone-de-saint-venant).
+
+## L'essentiel
 
 - La RDM étudie le solide déformable : elle vérifie la résistance et la rigidité.
 - Une poutre est une pièce longue, réduite à sa ligne moyenne :
   - $\boldsymbol{L \geq 10\,h}$
-- Les hypothèses : matériau continu, homogène, isotrope, élastique linéaire ; sections planes (Navier-Bernoulli).
-- Petites déformations, équilibre écrit sur la forme non déformée :
-  - $\boldsymbol{f \ll L}$
-- Une charge répartie a pour résultante, au milieu de sa longueur :
+- Le matériau est homogène, isotrope et élastique linéaire ; les sections restent planes (Navier-Bernoulli).
+- Les déformations sont petites : on écrit l'équilibre sur la forme non déformée, avec une erreur :
+  - $\boldsymbol{e \approx \dfrac{1}{2}\left(\dfrac{f}{L}\right)^2}$
+- Une charge uniforme se remplace, pour la poutre entière, par une force au milieu de la zone chargée :
   - $\boldsymbol{Q = q\,\ell}$
-- Saint-Venant : loin des charges, seules comptent résultante et moment ; zone perturbée :
+- Près d'une charge ou d'un appui, les formules sont fausses (Saint-Venant) sur environ :
   - $\boldsymbol{d \approx h}$
-- PFS en plan, trois équations :
-  - $\boldsymbol{\sum F_x = 0}$
-  - $\boldsymbol{\sum F_y = 0}$
-  - $\boldsymbol{\sum M_O = 0}$
-- Démarche : modéliser, PFS, torseur de cohésion, contraintes et déformations, vérification.
+- Dans le plan, 3 inconnues de liaison pour 3 équations : la poutre est isostatique.
+- Une charge se partage entre deux appuis ; le plus proche porte le plus :
+  - $\boldsymbol{R_A = P\,\dfrac{L - a}{L}}$
+  - $\boldsymbol{R_B = P\,\dfrac{a}{L}}$
+- Image mentale : une règle en plastique. Longue et fine, elle plie comme un trait ; une gomme, courte et épaisse, s'écrase.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Savoir si une pièce est une poutre | $L/h \geq 10$ (entre 5 et 10 : approché) | Exercice 2 |
-| Justifier les petites déformations | $f/L \ll 1$, erreur $e \approx (f/L)^2/2$ | Exercice 3 |
-| Modéliser une charge répartie | $Q = q\,\ell$ au milieu de $\ell$ | Exercice 1 |
-| Modéliser une liaison | appui simple $Y$ ; articulation $X$, $Y$ ; encastrement $X$, $Y$, $M$ | Exercice 4 |
-| Calculer les réactions | PFS : forces, puis moments en un appui | Exemple travaillé |
-| Additionner des cas de charge | superposition : réactions de chaque charge, puis somme | Exercice 5 |
-| Repérer où le modèle ne vaut pas | zone de Saint-Venant, $d \approx h$ | Exercice 6 |
-| Isoler une pièce tenue par un tirant | effort de tirant le long du tirant, puis $\sigma = T/S$ | Exercice 7 |
+| Savoir si une pièce est une poutre | longueur ÷ plus grande dimension de la section : 10 ou plus | Le critère de la poutre |
+| Passer d'une masse par mètre à une charge | $q$ = masse par mètre (kg/m) × 9,81, en N/m | La charge répartie |
+| Remplacer une charge uniforme | $Q = q\,\ell$, au milieu de la zone chargée | La charge répartie |
+| Choisir une liaison | appui simple : 1 inconnue ; articulation : 2 ; encastrement : 3 | Les liaisons |
+| Savoir si le PFS suffit | compter les inconnues de liaison : 3 au plus dans le plan | Les liaisons |
+| Calculer deux réactions | charge × distance à l'**autre** appui ÷ longueur | Les réactions |
+| Additionner plusieurs charges | une charge à la fois, puis la somme | Exercice 6 |
+| Vérifier les petites déformations | erreur voisine de la moitié du carré de $f/L$ | L'erreur des petites déformations |
+| Repérer où le modèle ne vaut pas | une hauteur de section de part et d'autre de chaque charge et appui | La zone de Saint-Venant |
+| Isoler une barre articulée à ses deux bouts | l'effort suit la barre ; moments autour de l'autre articulation | Exercice 7 |
 
 # Ressources et liens
 
-- [YouTube — hypothèses de la résistance des matériaux](https://www.youtube.com/results?search_query=hypoth%C3%A8ses+r%C3%A9sistance+des+mat%C3%A9riaux+poutre)
-- [YouTube — principe de Saint-Venant et Navier-Bernoulli](https://www.youtube.com/results?search_query=principe+de+Saint-Venant+Navier-Bernoulli+RDM)
-- [YouTube — modélisation des poutres, appuis et charges réparties](https://www.youtube.com/results?search_query=RDM+mod%C3%A9lisation+poutre+appuis+charge+r%C3%A9partie)
-- [Wikipédia — Résistance des matériaux](https://fr.wikipedia.org/wiki/R%C3%A9sistance_des_mat%C3%A9riaux)
+## Sources du cours
+
+- [Frédéric Golay, *Résistance des matériaux*, SeaTech, université de Toulon (PDF)](https://freddy.univ-tln.fr/en/Doc/RDM.pdf) : définition d'une poutre, hypothèses de Bernoulli, superposition ; preuves « L'erreur sur le bras de levier » et « Les deux réactions ».
+- [Pierre Stephan et Vincent Blanchot, *Résistance des matériaux*, INSA, 2017 (PDF)](https://moodle.luniversitenumerique.fr/pluginfile.php/830/mod_resource/content/2/INSA-Alternance-2017.pdf) : matériau, principe de Saint-Venant, liaisons et chargements ; preuve « La résultante d'une charge uniforme ».
+
+## Vidéos et liens
+
+- [Vidéos : hypothèses de la résistance des matériaux et modèle poutre (YouTube)](https://www.youtube.com/results?search_query=hypoth%C3%A8ses+r%C3%A9sistance+des+mat%C3%A9riaux+poutre)
+- [Vidéos : réactions d'une poutre sur deux appuis, charge répartie (YouTube)](https://www.youtube.com/results?search_query=r%C3%A9actions+poutre+sur+deux+appuis+charge+r%C3%A9partie+PFS)
 - [Annuaire des sites de résistance des matériaux (cours, exercices, formulaires)](../parcours/ressources.md)

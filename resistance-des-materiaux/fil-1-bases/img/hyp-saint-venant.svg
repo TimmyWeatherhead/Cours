@@ -17,7 +17,7 @@
 <line x1="380.0" y1="170.0" x2="410.0" y2="170.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
 <line x1="380.0" y1="186.0" x2="410.0" y2="186.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
 <line x1="380.0" y1="202.0" x2="410.0" y2="202.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="386.0" y="236.0" font-size="14" fill="#7c3aed" text-anchor="middle">efforts uniformes</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="386.0" y="236.0" font-size="14" fill="#7c3aed" text-anchor="middle">contraintes uniformes</text>
 <line x1="630.0" y1="130.0" x2="630.0" y2="210.0" stroke="#7c3aed" stroke-width="2.5"/>
 <line x1="630.0" y1="138.0" x2="636.0" y2="138.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
 <line x1="630.0" y1="154.0" x2="644.0" y2="154.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
@@ -42,5 +42,5 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="218.0" y="175.0" font-size="14" fill="#1f2937" text-anchor="start">h</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="130.0" y="300.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">zone perturbée</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="300.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">zone perturbée</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="300.0" font-size="14" fill="#1f2937" text-anchor="middle">ici, seule compte la résultante</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380.0" y="300.0" font-size="14" fill="#1f2937" text-anchor="middle">ici, les formules de poutre sont justes</text>
 </svg>

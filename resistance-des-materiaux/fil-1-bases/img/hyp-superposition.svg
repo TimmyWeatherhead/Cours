@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 5 : superposition sur le pont roulant de 6 m ; P₁ = 10 000 N à 2 m donne 6 666,7 N et 3 333,3 N ; P₂ = 6 000 N à 4,5 m donne 1 500 N et 4 500 N ; le poids propre, 2 484 N, donne 1 242 N de chaque côté ; total R_A ≈ 9 408,7 N et R_B ≈ 9 075,3 N</title>
+<title id="t">Exercice 6 : superposition sur le pont roulant de 6 m ; P₁ = 10 000 N à 2 m donne 6 666,7 N et 3 333,3 N ; P₂ = 6 000 N à 4,5 m donne 1 500 N et 4 500 N ; le poids propre, 2 484 N, donne 1 242 N de chaque côté ; total R_A ≈ 9 408,7 N et R_B ≈ 9 075,3 N</title>
 <rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : les réactions par superposition</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 6 : les réactions par superposition</text>
 <rect x="260.0" y="170.0" width="110.0" height="200.0" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315.0" y="275.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">6 666,7 N</text>
 <rect x="260.0" y="125.0" width="110.0" height="45.0" fill="#ea580c" fill-opacity="0.35" stroke="#ea580c" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315.0" y="152.5" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">1 500 N</text>
 <rect x="260.0" y="87.7" width="110.0" height="37.3" fill="#6b7280" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315.0" y="111.4" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">1 242 N</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315.0" y="77.7" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">R_A ≈ 9 408,7 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315.0" y="77.7" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">R<tspan dy="4" font-size="12">A</tspan><tspan dy="-4"> ≈ 9 408,7 N</tspan></text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="315.0" y="392.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">chemin A</text>
 <rect x="520.0" y="270.0" width="110.0" height="100.0" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="575.0" y="325.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">3 333,3 N</text>
@@ -17,7 +17,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="575.0" y="207.5" font-size="12" fill="#ea580c" text-anchor="middle" font-weight="bold">4 500 N</text>
 <rect x="520.0" y="97.7" width="110.0" height="37.3" fill="#6b7280" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="575.0" y="121.4" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="bold">1 242 N</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="575.0" y="87.7" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">R_B ≈ 9 075,3 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="575.0" y="87.7" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">R<tspan dy="4" font-size="12">B</tspan><tspan dy="-4"> ≈ 9 075,3 N</tspan></text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="575.0" y="392.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">chemin B</text>
 <line x1="200.0" y1="370.0" x2="680.0" y2="370.0" stroke="#1f2937" stroke-width="2"/>
 <rect x="700.0" y="120.0" width="16.0" height="16.0" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
