@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 235" width="920" height="235" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Flux de production : la scie n° 1 alimente le tour n° 2, qui alimente la presse n° 3 ; en pointillés, le retour des pièces à reprendre de la presse vers la scie</title>
+<rect x="1" y="1" width="918" height="233" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Les flux de pièces entre les machines</text>
+<rect x="55" y="80" width="130" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="120" y="105" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Scie</text>
+<text x="120" y="126" font-size="12" fill="#1f2937" text-anchor="middle">machine n° 1</text>
+<rect x="395" y="80" width="130" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="460" y="105" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Tour</text>
+<text x="460" y="126" font-size="12" fill="#1f2937" text-anchor="middle">machine n° 2</text>
+<rect x="735" y="80" width="130" height="60" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="800" y="105" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Presse</text>
+<text x="800" y="126" font-size="12" fill="#1f2937" text-anchor="middle">machine n° 3</text>
+<line x1="187" y1="110" x2="392" y2="110" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<line x1="527" y1="110" x2="732" y2="110" stroke="#2563eb" stroke-width="2.5" marker-end="url(#ab)"/>
+<text x="290" y="100" font-size="13" fill="#2563eb" text-anchor="middle">ligne (1, 2)</text>
+<text x="630" y="100" font-size="13" fill="#2563eb" text-anchor="middle">ligne (2, 3)</text>
+<path d="M 800,142 L 800,190 L 120,190 L 120,144" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+<text x="460" y="212" font-size="13" fill="#dc2626" text-anchor="middle">question 4 : pièces à reprendre, ligne (3, 1)</text>
+</svg>
