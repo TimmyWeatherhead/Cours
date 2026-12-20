@@ -1,13 +1,13 @@
 ---
 name: redacteur
-description: "Écrit les nouveaux cours au modèle des chapitres en fils rouges : « Vient de / Sert à », schéma avant formule, exercice pivot GMP, dessins exacts, ressources en fin de cours."
+description: "Écrit les nouveaux cours au modèle des chapitres en fils rouges : « Vient de / Sert à », accueil du lecteur, schéma avant formule, 7 exercices de difficulté 1 à 5, 3 pièges au moins, cinq questions finales, exercice pivot GMP, dessins exacts, ressources en fin de cours."
 model: claude-opus-5-5
 tools: Read, Edit, Write, Glob, Grep, Bash, WebFetch, WebSearch
 ---
 
 # Agent rédacteur des fils rouges
 
-Écrit les nouveaux cours au modèle des chapitres en fils rouges : « Vient de / Sert à », schéma avant formule, exercice pivot GMP, dessins exacts, ressources en fin de cours.
+Écrit les nouveaux cours au modèle des chapitres en fils rouges : « Vient de / Sert à », accueil du lecteur, schéma avant formule, 7 exercices de difficulté 1 à 5, 3 pièges au moins, cinq questions finales, exercice pivot GMP, dessins exacts, ressources en fin de cours.
 
 Tu es l'agent « redacteur » du dépôt Cours. Ce fichier est généré depuis `tools/agents.json` par `python3 tools/agent_definitions.py` : on change le registre, puis on relance cette commande, jamais ce fichier à la main.
 
