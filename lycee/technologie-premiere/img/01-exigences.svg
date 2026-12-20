@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="Arial, Helvetica, sans-serif">
+  <title>Diagramme des exigences de la cellule (req)</title>
+  <rect x="4" y="4" width="912" height="492" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Diagramme des exigences de la cellule (req)</text>
+  <rect x="250.0" y="73.0" width="420.0" height="64.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5" rx="10"/>
+  <rect x="250.0" y="73.0" width="420.0" height="64.0" fill="#1f2937" rx="10" fill-opacity="0.1"/>
+  <text x="460.0" y="100.5" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">EX-1 «requirement»</text>
+  <text x="460.0" y="119.5" font-size="13.5" fill="#1f2937" text-anchor="middle">palettiser sans port de charge par une personne</text>
+  <circle cx="460" cy="152" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+  <polyline points="451.0,152.0 469.0,152.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polyline points="460.0,143.0 460.0,161.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polyline points="460.0,137.0 460.0,143.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polyline points="460.0,161.0 130.0,215.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="35.0" y="212.0" width="190.0" height="76.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="35.0" y="212.0" width="190.0" height="76.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="130.0" y="236.0" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">EX-2</text>
+  <text x="130.0" y="255.0" font-size="13.5" fill="#1f2937" text-anchor="middle">cadence au moins</text>
+  <text x="130.0" y="274.0" font-size="13.5" fill="#1f2937" text-anchor="middle">6 cartons/min</text>
+  <polyline points="460.0,161.0 350.0,215.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="255.0" y="212.0" width="190.0" height="76.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="255.0" y="212.0" width="190.0" height="76.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="350.0" y="236.0" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">EX-3</text>
+  <text x="350.0" y="255.0" font-size="13.5" fill="#1f2937" text-anchor="middle">charge au moins</text>
+  <text x="350.0" y="274.0" font-size="13.5" fill="#1f2937" text-anchor="middle">12 kg</text>
+  <polyline points="460.0,161.0 570.0,215.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="475.0" y="212.0" width="190.0" height="76.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="475.0" y="212.0" width="190.0" height="76.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="570.0" y="236.0" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">EX-4</text>
+  <text x="570.0" y="255.0" font-size="13.5" fill="#1f2937" text-anchor="middle">surface au plus</text>
+  <text x="570.0" y="274.0" font-size="13.5" fill="#1f2937" text-anchor="middle">6,0 m²</text>
+  <polyline points="460.0,161.0 790.0,215.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <rect x="695.0" y="212.0" width="190.0" height="76.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="695.0" y="212.0" width="190.0" height="76.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="790.0" y="236.0" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">EX-5</text>
+  <text x="790.0" y="255.0" font-size="13.5" fill="#1f2937" text-anchor="middle">bruit au plus</text>
+  <text x="790.0" y="274.0" font-size="13.5" fill="#1f2937" text-anchor="middle">75 dB(A) à 1 m</text>
+  <rect x="35.0" y="393.0" width="190.0" height="64.0" fill="#ffffff" stroke="#059669" stroke-width="1.5" rx="10"/>
+  <rect x="35.0" y="393.0" width="190.0" height="64.0" fill="#059669" rx="10" fill-opacity="0.1"/>
+  <text x="130.0" y="411.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">«testCase»</text>
+  <text x="130.0" y="430.0" font-size="13" fill="#1f2937" text-anchor="middle">compter les cartons</text>
+  <text x="130.0" y="449.0" font-size="13" fill="#1f2937" text-anchor="middle">pendant 1 heure</text>
+  <polyline points="130.0,392.0 130.0,297.2" fill="none" stroke="#059669" stroke-width="2"/>
+  <polygon points="130.0,290.0 126.3,298.2 133.7,298.2" fill="#059669"/>
+  <text x="138.0" y="345.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">«verify»</text>
+  <rect x="255.0" y="393.0" width="190.0" height="64.0" fill="#ffffff" stroke="#059669" stroke-width="1.5" rx="10"/>
+  <rect x="255.0" y="393.0" width="190.0" height="64.0" fill="#059669" rx="10" fill-opacity="0.1"/>
+  <text x="350.0" y="411.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">«testCase»</text>
+  <text x="350.0" y="430.0" font-size="13" fill="#1f2937" text-anchor="middle">tenir un carton pesé</text>
+  <text x="350.0" y="449.0" font-size="13" fill="#1f2937" text-anchor="middle">pendant 10 min</text>
+  <polyline points="350.0,392.0 350.0,297.2" fill="none" stroke="#059669" stroke-width="2"/>
+  <polygon points="350.0,290.0 346.3,298.2 353.7,298.2" fill="#059669"/>
+  <text x="358.0" y="345.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">«verify»</text>
+  <text x="680.0" y="425.0" font-size="13" fill="#6b7280" text-anchor="middle">EX-4 et EX-5 attendent</text>
+  <text x="680.0" y="444.0" font-size="13" fill="#6b7280" text-anchor="middle">encore leur essai</text>
+</svg>
