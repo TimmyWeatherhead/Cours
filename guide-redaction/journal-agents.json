@@ -48071,6 +48071,160 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (« Solution. » devient « Solution » seul sur sa ligne) : comparaison automatique, les 6 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "0d3d0940abb2",
         "invariants": "ec9d81053d6b"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-20",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Cours mis au nouveau modèle et rangé dans quatre métiers : chef de projet, PMO, qualité, qualité fournisseurs.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Énoncés comparés aux solutions : quatre exercices ajoutés, du niveau à reconnaître au prix d'une revue.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Réponses aux cinq questions refaites ; renvois vers les sections vérifiés.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Pages du CMMI Institute sur les niveaux et les évaluations relues : validité de 3 ans, trois sustainment appraisals de suite au plus ; les recherches de vidéos, qui ne menaient à aucun contenu précis, sont retirées.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Outil humanizer : 0 erreur.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Remarques de rythme relues.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Démonstrations des exercices 2, 3 et 7 réécrites : les symboles d'abord, les nombres à la fin.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 4,
+        "date": "2026-12-20",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Contrôle du français : 0 erreur.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Deux phrases de plus de 30 mots coupées.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Semaines, heures et k€ relus.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "9 dessins relus en planche ; deux dessins neufs ; une valeur cachée par une ligne de repère déplacée.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a",
+        "drawings": "d58bec840efb"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Exercice 5 : moyennes 1,115 et 1,018, délais 47,2 et 41,6 semaines recalculés.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Exercice 6 : 480, 310 et 252 h, seuil 9,5 % recalculés.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Exercice 7 : seuil écrit en symboles, 9,6 % recalculé.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Tous les programmes lancés sans erreur.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Sorties comparées au texte : MAPE 23,2 %, biais 10,4 %, 105 jours-homme, 605 k€.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Programmes gardés : le lecteur y met ses fournisseurs.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a"
       }
     ],
     "management-de-projet/fil-3-qualite-lean/kaizen.md": [
@@ -48208,6 +48362,160 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (« Solution. » devient « Solution » seul sur sa ligne) : comparaison automatique, les 8 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "65a5cf81495a",
         "invariants": "7b7e28d751fe"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-20",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Cours mis au nouveau modèle : objectifs, parcours de lecture, cinq questions dont une d'un autre cours.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Énoncés comparés aux solutions : quatre exercices ajoutés, du PDCA au stock qui baisse quand on change plus souvent.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Réponses aux cinq questions refaites ; renvois vers les sections vérifiés.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Pages de Toyota, du Lean Enterprise Institute (5 pourquoi) et du NIST (constante 1,128) relues ; les fiches ISO refusent la lecture automatique, leur contenu n'a pas été relu ; les recherches de vidéos, qui ne menaient à aucun contenu précis, sont retirées.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Outil humanizer : 0 erreur.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Remarques de rythme relues.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Démonstrations des exercices 2, 3 et 7 réécrites : les symboles d'abord, les nombres à la fin.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 4,
+        "date": "2026-12-20",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Contrôle du français : 0 erreur.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Phrases de plus de 30 mots coupées.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Minutes, pièces et jours-homme relus.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "7 dessins relus en planche ; deux dessins neufs ; sur la carte de contrôle, une ligne cachait un nombre de l'axe : corrigé.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6",
+        "drawings": "44a715590cd9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Exercice 5 : le septième point de suite est le dixième changement, le premier hors limite le onzième, recalculé.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Exercice 6 : 1 600, 800 et 457 pièces recalculées.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Exercice 7 : 120, 24 et 1 200 € recalculés.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Tous les programmes lancés sans erreur.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Sorties comparées au texte : limites 40,3 à 51,1 et 10,1 à 13,9 min.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Programmes gardés : le lecteur y met ses mesures.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6"
       }
     ],
     "management-de-projet/fil-3-qualite-lean/lean-six-sigma.md": [
@@ -48345,6 +48653,160 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (« Solution. » devient « Solution » seul sur sa ligne) : comparaison automatique, les 6 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "c6a89c15c8d8",
         "invariants": "380ee5027ed1"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-20",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Cours mis au nouveau modèle : objectifs, parcours de lecture, cinq questions dont une d'un autre cours.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Énoncés comparés aux solutions : quatre exercices ajoutés, des phases DMAIC à la taille d'un prélèvement.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Réponses aux cinq questions refaites : 1 000 DPMO, 18 min ; renvois vers les sections vérifiés.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Manuel du NIST relu pour Cp, Cpk et les cartes de contrôle ; les fiches ISO refusent la lecture automatique, leur contenu n'a pas été relu ; les recherches de vidéos, qui ne menaient à aucun contenu précis, sont retirées.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Outil humanizer : 0 erreur.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Remarques de rythme relues.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Démonstrations des exercices 2, 3 et 7 réécrites : les symboles d'abord, les nombres à la fin.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 4,
+        "date": "2026-12-20",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Contrôle du français : 0 erreur.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Cinq phrases de plus de 30 mots coupées.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Millimètres, DPMO et niveaux sigma relus.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "14 dessins relus en planche ; trois dessins neufs ; une étiquette coupée par la courbe et des textes trop longs pour leur case : corrigés.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514",
+        "drawings": "773cb5d8db95"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Exercice 4 : Cp et Cpk des trois machines recalculés.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Exercice 5 : 0,826 et 0,908 recalculés ; exercice 6 : 0,023, 0,22, 0,50 et 0,84 recalculés.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Exercice 2 : quantile précisé à 2,948, le niveau 4,4 se lit sans ambiguïté.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Tous les programmes lancés sans erreur.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Sorties comparées au texte : 47 969 et 198 DPMO, Cpk 0,56 et 1,21.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Programmes gardés : le lecteur y met ses cotes.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514"
       }
     ],
     "management-de-projet/fil-3-qualite-lean/lean.md": [
@@ -48482,6 +48944,160 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (« Solution. » devient « Solution » seul sur sa ligne) : comparaison automatique, les 8 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "c4036ef62f53",
         "invariants": "ef26237e9e99"
+      },
+      {
+        "agent": "prof",
+        "pass": 4,
+        "date": "2026-12-20",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Cours mis au nouveau modèle : objectifs, parcours de lecture, cinq questions.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "prof",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Énoncés comparés aux solutions : quatre exercices ajoutés, du gaspillage à repérer au délai d'un bureau.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "prof",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Réponses aux cinq questions refaites : 5 jours, takt de 7 min ; renvois vers les sections vérifiés.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "sources",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Page officielle de Toyota sur son système de production relue : jidoka, juste-à-temps ; les fiches ISO refusent la lecture automatique, leur contenu n'a pas été relu ; les recherches de vidéos, qui ne menaient à aucun contenu précis, sont retirées.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Outil humanizer : 0 erreur.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Explications en pixels retirées des graphes : elles ne servaient pas au lecteur.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Démonstrations des exercices 2, 3 et 7 réécrites : les symboles d'abord, les nombres à la fin.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 4,
+        "date": "2026-12-20",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Contrôle du français : 0 erreur.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Trois phrases de plus de 30 mots coupées.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Jours, minutes et pièces relus.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "12 dessins relus en planche ; trois dessins neufs ; numéros d'exercice mis à jour dans les anciens.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a",
+        "drawings": "6281aff94f83"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Exercice 5 : durées de 2 000, 1 375, 1 000, 875 et 775 min retrouvées par une simulation des quatre postes.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Exercice 4 : 9, 12 et 6 cartes recalculées.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Exercice 6 : 2,4 %, 6 et 4,4 jours recalculés.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 5,
+        "date": "2026-12-20",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Tous les programmes lancés sans erreur.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Sorties comparées au texte : 2 000 et 775 min, 12,03 et 5,03 jours.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Programmes gardés : le lecteur y met ses postes et ses stocks.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a"
       }
     ],
     "management-de-projet/fil-4-pilotage/estimation.md": [
