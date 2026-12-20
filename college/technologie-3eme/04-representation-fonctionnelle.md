@@ -153,7 +153,7 @@ Le **FAST** explique comment l'objet réalise sa fonction. C'est un arbre couch�
 - **Interprétation.** Comment saisir le carton ? Avec des ventouses. Pourquoi des ventouses ? Pour saisir le carton. Les deux lectures sont d'accord.
 
 ::: facile
-Le **FAST** est un arbre couché.
+On dessine un arbre couché.
 Vers la droite : comment ?
 Vers la gauche : pourquoi ?
 Un verbe dit une **fonction**.
