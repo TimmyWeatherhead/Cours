@@ -4,316 +4,577 @@ titre: Représenter la fonction d'un objet — pieuvre, FAST, SADT
 niveau: debutant
 classe: 3ème
 filiere: [collège]
-tags: [3eme, technologie, cycle-4, représentation fonctionnelle, diagramme pieuvre, FAST, SADT, CdCF]
+tags: [3eme, technologie, cycle-4, représentation fonctionnelle, interacteurs, croquis, schéma, diagramme pieuvre, FAST, SADT, CdCF]
 ordre: 4
-resume: Trois outils graphiques décrivent un objet avant de le fabriquer : le diagramme pieuvre (fonction principale et contraintes), le FAST (comment la réaliser) et l'actigramme SADT (entrées, sorties, contrôles, mécanismes). Chaque contrainte du CdCF se chiffre en unités SI (EUR, m, kg, cartons/min). Fil rouge : la cellule de palettisation.
+resume: Un bon dessin remplace une page de texte, à condition de choisir le bon. Ce chapitre compare cinq façons de représenter un objet, liste ce qui l'entoure et décrit ce que vit son utilisateur. Il présente ensuite trois dessins de l'analyse fonctionnelle, utiles pour un projet (la pieuvre, le FAST et l'actigramme SADT).
 ---
 
-> **Fil rouge 5 (logique & algorithmique)** · **Vient de** : [l'objet technique et le besoin](01-objet-technique-besoin-bete-a-cornes.md) · **Sert à** : [le projet technique : CdCF → maquettage](10-projet-technique-cdcf-maquettage.md)
+> **Fil rouge 5 (logique & algorithmique)** · **Vient de** : [l'objet technique et le besoin](01-objet-technique-besoin-bete-a-cornes.md) · **Sert à** : [le projet technique](10-projet-technique-cdcf-maquettage.md) · [la pieuvre en BUT](../../conception-industrielle/fil-1-analyse-besoin/milieu-exterieur-pieuvre.md) · [le FAST en BUT](../../conception-industrielle/fil-2-analyse-technique/diagramme-fast.md) · [le SADT en BUT](../../conception-industrielle/fil-2-analyse-technique/sadt-idef0.md)
 
-> **Programme officiel** · Programme de technologie du cycle 4, classe de 3e (BO n° 9 du 29 février 2024) · modes de représentation d'un objet technique : croquis, schéma, graphique, algorithme, modélisation
+> **Programme officiel** · Programme de technologie du cycle 4, classe de 3e (BO n° 9 du 29 février 2024) · décrire l'expérience de l'utilisateur d'un objet ou d'un système technique à l'aide de modes de représentation choisis ; interacteurs extérieurs ; croquis, schéma, graphique, algorithme, modélisation ; exigences issues d'un cahier des charges
 
-> **Au-delà du programme** · La pieuvre, le FAST et le SADT ne sont pas nommés par le programme de 2024. Ce sont trois modes de représentation possibles, utiles pour un projet.
+> **Au-delà du programme** · La pieuvre, le FAST et le SADT. Le programme de 3e ne les nomme pas. Les exercices 1 à 5 se font sans eux ; l'exercice 6 les utilise.
+
+**À la fin de ce cours, vous saurez :**
+
+- choisir entre croquis, schéma, graphique, algorithme et modélisation (exercice 1) ;
+- lister ce qui entoure un objet, et décrire ce que vit son utilisateur (exercices 2 et 3) ;
+- vérifier une exigence avec une marge, et un budget avec un devis (exercices 4 et 5) ;
+- comparer deux solutions avec un tableau d'exigences (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Pour le brevet, les trois premières parties suffisent.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
-## Le diagramme pieuvre (diagramme des interactions)
+## Cinq façons de montrer un objet
 
-Le **diagramme pieuvre** relie la **fonction principale (FP)** de l'objet à son environnement : à qui il rend service, sur quoi il agit, dans quel but — et les **fonctions de contrainte (FC)** imposées par le cahier des charges.
+Vous voulez expliquer votre vélo à quelqu'un qui n'en a jamais vu. Un dessin rapide montre sa forme. Il ne montre pas comment la chaîne entraîne la roue, ni à quelle vitesse vous roulez. Chaque question demande sa représentation.
 
-![Le diagramme pieuvre de la cellule : FP « palettiser les cartons » au centre ; à qui ? l'opérateur logistique ; sur quoi ? cartons et palette ; but ? empiler 12 cartons par couche ; et les contraintes FC1 à FC6 (sécurité, alimentation, cadence, masse, encombrement 2,0 m × 1,5 m, coût 15 000 EUR)](img/04-pieuvre.svg)
+| Représentation | Ce qu'elle montre | Exemple avec un vélo |
+|---|---|---|
+| **Croquis** | la forme, dessinée à main levée | le vélo vu de côté |
+| **Schéma** | les liens entre les parties, avec des symboles | pédalier, chaîne, roue |
+| **Graphique** | une grandeur qui dépend d'une autre | la distance selon le temps |
+| **Algorithme** | une suite d'actions et de conditions | que faire si le pneu est à plat |
+| **Modélisation** | l'objet en trois dimensions, ou une simulation | le vélo tourné à l'écran |
+
+Avant de dessiner, on écrit la question à laquelle le dessin doit répondre. Un dessin qui répond à deux questions à la fois devient vite illisible.
 
 ::: facile
-Au centre : la **fonction principale** (FP).
-Autour : l'utilisateur, la matière, le but.
-Sur le côté : les **contraintes (FC)** du CdCF.
-Une FC se chiffre : valeur + unité.
+Un **croquis** montre la forme.
+Un **schéma** montre les liens.
+Un **graphique** montre une grandeur qui change.
+Un **algorithme** montre les actions, une par une.
+Une **modélisation** montre l'objet sur un écran.
 :::
 
-## Le FAST : comment réaliser la fonction ?
+## Les interacteurs : ce qui entoure l'objet
 
-L'arbre **FAST** (Function Analysis System Technique) décompose la fonction principale en **fonctions techniques**, reliées par la question « comment ? ».
+Un objet n'est jamais seul. Une trottinette touche son conducteur, la route, la pluie et le chargeur. Tout ce qui agit sur l'objet, ou qui subit son action, s'appelle un **interacteur extérieur**. Le programme en donne quatre familles :
 
-![L'arbre FAST du palettiseur : la fonction « palettiser les cartons » se réalise par amener, saisir, déplacer, déposer, évacuer](img/04-fast.svg)
+- **les usagers** : toutes les personnes qui touchent l'objet ;
+- **les données** : ce que l'objet reçoit ou envoie comme information ;
+- **les autres objets** : ceux qui sont branchés, posés ou reliés ;
+- **l'environnement** : l'air, l'eau, le sol, le bruit, la lumière.
+
+Pour la cellule de palettisation du [chapitre 1](01-objet-technique-besoin-bete-a-cornes.md), on trouve huit interacteurs.
+
+![Interacteurs de la cellule de palettisation : les employés et le conducteur du chariot (usagers), les cartons, la palette, le réseau électrique et l'air comprimé (autres objets), le nombre de cartons demandé (donnée), le sol de l'atelier (environnement)](img/04-interacteurs.svg)
+
+**Sur le schéma.**
+
+- **Couleurs.** Une couleur par famille : bleu pour les usagers, orange pour les objets, violet pour la donnée, vert pour l'environnement.
+- **Traits sans flèche.** Ils disent seulement « il y a un contact ».
+- **Interprétation.** Le conducteur du chariot est facile à oublier. Sans lui, la palette pleine pourrait sortir du mauvais côté.
 
 ::: facile
-FAST (Function Analysis System Technique) = arbre « comment ? » de la fonction.
-Chaque branche répond à la question « comment ? ».
-De gauche à droite : du général au particulier.
+Un **interacteur** est ce qui touche l'objet.
+Il y a 4 familles : personnes, données, objets, environnement.
+On met l'objet au centre du dessin.
+On met les interacteurs autour.
+Un oubli coûte cher plus tard.
 :::
 
-## L'actigramme SADT
+## L'expérience de l'utilisateur
 
-L'**actigramme SADT** de niveau A-0 décrit l'activité globale comme une boîte avec quatre flèches : **entrées** (ce qui entre), **sorties** (ce qui sort), **contrôles** (ce qui pilote, en haut), **mécanismes** (ce qui réalise, en bas).
+Un objet peut marcher et rester pénible à utiliser. Décrire l'**expérience de l'utilisateur**, c'est raconter ce qu'il fait, ce qu'il voit et ce qu'il ressent, étape par étape. On choisit la représentation qui montre le mieux le problème.
 
-![Actigramme SADT A-0 : entrées (cartons, palette, énergie 230 V~) à gauche, contrôle (CdCF, sécurité) en haut, sortie (palette pleine) à droite, mécanisme (la cellule) en bas](img/04-sadt.svg)
+Voici ce que vit un employé quand la cellule s'arrête.
+
+| Étape | Ce qu'il voit | Ce qu'il ressent |
+|---|---|---|
+| La machine s'arrête | un voyant rouge, sans texte | il ne sait pas pourquoi |
+| Il cherche la cause | quatre capteurs, tous pareils | il perd du temps |
+| Il enlève un carton mal posé | rien ne change sur l'écran | il hésite à relancer |
+| Il appuie sur « marche » | la machine repart | il est soulagé, mais en retard |
+
+Ce tableau montre où améliorer l'objet : un message « carton mal posé, capteur 2 » supprimerait deux étapes. Un algorithme montre ensuite la solution :
+
+```mermaid
+flowchart TB
+    A["La machine s'arrête"] --> B{"Un carton est<br/>mal posé ?"}
+    B -->|"oui"| C["Afficher le numéro<br/>du capteur"]
+    B -->|"non"| D["Afficher<br/>« appeler la maintenance »"]
+    C --> E["L'employé enlève le carton<br/>et appuie sur marche"]
+```
 
 ::: facile
-SADT (System Analysis and Design Technique), actigramme A-0 : une boîte, quatre flèches.
-Entrées à gauche, sorties à droite.
-Contrôle en haut, mécanisme en bas.
+On raconte ce que fait l'utilisateur.
+On note ce qu'il voit, à chaque étape.
+On note aussi ce qu'il ressent.
+Les étapes pénibles se repèrent vite.
+On améliore l'objet à ces endroits.
+:::
+
+## Pour aller plus loin : la pieuvre
+
+La **pieuvre** reprend le dessin des interacteurs et ajoute ce que l'objet fait pour eux. Elle a deux sortes de traits :
+
+- une **fonction principale (FP)** relie **deux** interacteurs en passant par l'objet. C'est la raison d'être de l'objet ;
+- une **fonction contrainte (FC)** relie l'objet à **un seul** interacteur. L'objet doit s'y adapter.
+
+![Pieuvre de la cellule : FP1 relie les cartons à la palette en passant par la cellule ; FC1 vers les employés, FC2 vers le réseau électrique, FC3 vers le sol de l'atelier, FC4 vers le conducteur du chariot](img/04-pieuvre.svg)
+
+**Sur le schéma.**
+
+- **FP1, en bleu.** Ranger les **cartons** sur la **palette** : le trait traverse la cellule et relie les deux.
+- **FC1.** Ne pas blesser les employés.
+- **FC2.** Fonctionner avec la prise de l'atelier, en 230 volts (V).
+- **FC3.** Tenir sur 3,0 m² de sol au plus.
+- **FC4.** Laisser le conducteur du chariot prendre la palette pleine.
+- **Interprétation.** Chaque fonction commence par un verbe. Aucune ne cite le robot.
+
+::: facile
+La **pieuvre** place l'objet au centre.
+1 fonction principale relie 2 interacteurs.
+Exemple : ranger les cartons sur la palette.
+1 fonction contrainte touche 1 seul interacteur.
+Exemple : ne pas blesser les employés.
+:::
+
+## Pour aller plus loin : le FAST
+
+Le **FAST** explique comment l'objet réalise sa fonction. C'est un arbre couché. Son nom vient de l'anglais *Function Analysis System Technique*, une technique d'analyse des fonctions. On le lit dans les deux sens :
+
+- vers la droite, on demande **comment ?** ;
+- vers la gauche, on demande **pourquoi ?**.
+
+![FAST de la cellule : la fonction « ranger les cartons sur la palette » se réalise en amenant le carton (convoyeur), en le saisissant (ventouses), en le déplaçant (robot) et en commandant les mouvements (automate)](img/04-fast.svg)
+
+**Sur le schéma.**
+
+- **Case de gauche.** La fonction principale de la pieuvre.
+- **Colonne du milieu.** Les **fonctions techniques** : des verbes qui disent ce que la machine fait à l'intérieur.
+- **Colonne de droite.** Les **solutions** : des noms d'objets que l'on peut acheter.
+- **Interprétation.** Comment saisir le carton ? Avec des ventouses. Pourquoi des ventouses ? Pour saisir le carton. Les deux lectures sont d'accord.
+
+::: facile
+Le **FAST** est un arbre couché.
+Vers la droite : comment ?
+Vers la gauche : pourquoi ?
+Un verbe dit une **fonction**.
+Un nom dit une **solution**.
+:::
+
+## Pour aller plus loin : l'actigramme SADT
+
+L'**actigramme SADT** montre ce qui entre dans une activité et ce qui en sort. Son nom vient de l'anglais *Structured Analysis and Design Technique*, une technique d'analyse et de conception. On dessine une boîte. Chaque côté a un rôle fixé.
+
+![Actigramme de l'activité « palettiser les cartons » : à gauche entrent les cartons et la palette vide ; en haut arrivent l'énergie, les réglages et l'ordre de marche ; à droite sort la palette pleine ; en bas, la cellule réalise l'activité](img/04-sadt.svg)
+
+**Sur le schéma.**
+
+- **À gauche.** Ce que l'activité transforme : les cartons et la palette vide.
+- **À droite.** Le résultat : la palette pleine.
+- **En haut.** Ce qui commande ou alimente l'activité, sans être transformé : l'énergie, les réglages, l'ordre de marche.
+- **En bas.** Ce qui réalise l'activité : la cellule.
+- **Interprétation.** La boîte contient un verbe. Le nom de la machine reste en dessous, car une autre machine pourrait faire le même travail.
+
+::: facile
+On dessine 1 boîte avec un verbe.
+À gauche : ce qui entre.
+À droite : ce qui sort.
+En haut : les ordres et l'énergie.
+En bas : la machine qui fait le travail.
 :::
 
 # Les formules
 
-## Contraintes et marges
+## Choisir la bonne représentation
 
-Une contrainte s'écrit avec une inégalité et se vérifie par une **marge** :
+On part de la question posée :
 
-$$\text{marge} = G_{exigée} - g_{mesurée} \geq 0 \iff \text{contrainte satisfaite}$$
+| Ma question | La représentation |
+|---|---|
+| À quoi l'objet ressemble-t-il ? | croquis, ou modélisation |
+| Qui et quoi touchent l'objet ? | schéma des interacteurs, pieuvre |
+| Dans quel ordre agir ? | algorithme |
+| Comment une grandeur change-t-elle ? | graphique |
+| Comment l'objet fait-il son travail ? | FAST |
+| Qu'est-ce qui entre, qu'est-ce qui sort ? | actigramme SADT |
 
-Le **coût total** est la somme des postes ; il se compare au budget :
+## La marge d'une exigence
 
-$$C = \sum_i c_i \qquad \text{marge}_{coût} = B - C$$
+La **marge** dit de combien l'objet respecte une exigence. On la calcule toujours pour qu'elle soit **positive quand l'exigence est respectée**. Le calcul dépend donc du sens de la limite.
 
-L'**encombrement au sol** est une surface :
-
-$$S = L \times l$$
-
-## Le regard du Système international
-
-- Le mètre (m) est l'unité de base ; le mètre carré (m²) en est dérivée : $1\,m^2 = 1\,m \times 1\,m$, et $1\,m^2 = 10^4\,cm^2$ (BIPM : https://www.bipm.org/fr/measurement-units/si-base-units).
-- L'euro (EUR) n'est pas une unité SI mais l'unité usuelle des coûts de CdCF ; on peut aussi écrire $15\,kEUR = 15\,000\,EUR$.
-- Conversions avant calcul : $2{,}0\,m = 200\,cm$, donc $S = 200 \times 150 = 30\,000\,cm^2 = 3{,}0\,m^2$.
-- Tableau d'homogénéité :
-
-| Formule | Vérification | Résultat |
+| Exigence | Marge | Exemple |
 |---|---|---|
-| $S = L l$ | m × m | m² ✓ |
-| $C = \sum c_i$ | EUR + EUR + … | EUR ✓ |
-| $\text{marge} = G_{exigée} - g$ | même unité des deux côtés | unité de $G$ ✓ |
+| « au plus » une limite | limite − mesure | coût de 14 700 € pour 15 000 € au plus : marge de 300 € |
+| « au moins » une limite | mesure − limite | 13,5 kg soulevés pour 12 kg au moins : marge de 1,5 kg |
+
+- **Marge positive.** L'exigence est respectée, avec de la réserve.
+- **Marge nulle.** L'exigence est respectée, sans aucune réserve.
+- **Marge négative.** L'exigence n'est pas respectée.
+
+La marge garde l'unité de l'exigence : des euros, des kilogrammes, des secondes.
+
+## Le coût et la surface
+
+- **Coût total.** On additionne les **postes** du devis, c'est-à-dire ses lignes. La part d'un poste est son prix divisé par le total.
+- **Surface au sol.** Pour un rectangle, on multiplie la longueur par la largeur, dans la même unité.
+- **Des mètres carrés aux centimètres carrés.** Un carré de 1 m de côté contient 100 rangées de 100 petits carrés de 1 cm. Donc 1 m² vaut 10 000 cm².
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    A["Besoin (ch. 1)"] --> B["Pieuvre : FP + FC"]
-    B --> C["FAST : fonctions techniques"]
-    B --> D["SADT A-0 : entrées/sorties"]
-    C --> E["Projet : CdCF validé,<br/>maquette, essais (ch. 10)"]
+    A["Besoin et exigences<br/>chapitre 1"] --> B["Interacteurs et pieuvre<br/>ce que l'objet fait pour eux"]
+    B --> C["FAST<br/>comment il le fait"]
+    B --> D["Actigramme SADT<br/>ce qui entre et sort"]
+    C --> E["Projet technique<br/>chapitre 10"]
+    D --> E
 ```
 
-Ces trois outils servent à passer du besoin (chapitre 1) au projet (chapitre 10) : la pieuvre pose les contraintes, le FAST organise la solution, le SADT la décrit globalement.
+- **En 3e.** Le [chapitre 1](01-objet-technique-besoin-bete-a-cornes.md) pose le besoin. Les chapitres sur la [chaîne d'énergie](02-chaine-energie.md) et la [chaîne d'information](03-chaine-information.md) sont aussi des schémas : ils montrent l'intérieur de l'objet. Le [chapitre 10](10-projet-technique-cdcf-maquettage.md) réunit tout dans un projet.
+- **Après la 3e.** La [pieuvre](../../conception-industrielle/fil-1-analyse-besoin/milieu-exterieur-pieuvre.md), le [FAST](../../conception-industrielle/fil-2-analyse-technique/diagramme-fast.md) et le [SADT](../../conception-industrielle/fil-2-analyse-technique/sadt-idef0.md) ont chacun leur cours en BUT, sur une machine plus grande.
 
 # Exemple travaillé
 
-**Chiffrer les contraintes de coût et d'encombrement de la cellule.** Le devis se répartit en quatre postes : robot 2 axes $8\,000\,EUR$, convoyeur $3\,500\,EUR$, automate et capteurs $2\,500\,EUR$, structure $1\,000\,EUR$. Le budget est $B = 15\,000\,EUR$. L'encombrement est $L = 2{,}0\,m \times l = 1{,}5\,m$. Calculer le coût total, la marge, la part du robot en pourcentage, et la surface au sol en m² puis en cm².
+**La situation.** Le projet de cellule arrive en réunion. Il faut présenter l'objet, son devis et sa place dans l'atelier en trois images au plus. Le budget est de 15 000 €, et la surface de 3,0 m² au plus.
 
-**Étape 1, sommer les postes.**
+**Étape 1, choisir les représentations.** Qui touche la machine ? On montre le schéma des interacteurs. Où va l'argent ? On montre un graphique en barres. Quelle place prend-elle ? Un croquis coté suffit.
 
-$$C = 8\,000 + 3\,500 + 2\,500 + 1\,000 = 15\,000\,EUR$$
+**Étape 2, additionner les postes du devis.** Le robot coûte 8 000 €, le convoyeur 3 500 €, l'automate et les capteurs 2 500 €, la structure 1 000 € :
 
-**Étape 2, marge sur le coût.** $\text{marge} = B - C = 15\,000 - 15\,000 = 0\,EUR$ : le devis tient exactement le budget, contrainte FC6 satisfaite (marge $\geq 0$).
+$$8\,000 + 3\,500 + 2\,500 + 1\,000 = 15\,000 \text{ €}$$
 
-**Étape 3, part du robot.**
+**Étape 3, calculer la marge du coût.** La limite est « au plus 15 000 € », donc on calcule limite moins mesure :
 
-$$\frac{8\,000}{15\,000} \times 100 = 53{,}33\,\% \text{ (valeur approchée)}$$
+$$15\,000 - 15\,000 = 0 \text{ €}$$
 
-Une part d'un total, en pourcentage : [chapitre maths 1](../mathematiques-3eme/01-proportionnalite-pourcentages-fonctions-lineaires.md).
+L'exigence est respectée, sans réserve.
 
-**Étape 4, surface au sol, deux chemins.** En m² : $S = 2{,}0 \times 1{,}5 = 3{,}0\,m^2$. En cm² (chemin 2, conversions d'abord) : $2{,}0\,m = 200\,cm$ et $1{,}5\,m = 150\,cm$, donc $S = 200 \times 150 = 30\,000\,cm^2$. Contrôle : $30\,000\,cm^2 = 30\,000 \times 10^{-4} = 3{,}0\,m^2$ ✓.
+**Étape 4, calculer la part du robot.** On divise par le total :
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-postes = [8000, 3500, 2500, 1000]
-total = sum(postes)
-budget = 15000
-print("total =", format(total, ",d").replace(",", " "), "EUR ; budget =", budget, "EUR ; marge =", budget - total, "EUR")
-print("part du robot =", fr(postes[0] / total * 100, 2), "%")
-```
+$$\frac{8\,000}{15\,000} \approx 0{,}53$$
 
-![Les quatre postes du devis en barres : 8 000, 3 500, 2 500, 1 000 EUR ; total 15 000 EUR, marge 0 EUR, le robot pèse 53,33 % du coût](img/04-cout-cdcf.svg)
+Le robot représente environ 53 % du prix.
+
+**Étape 5, calculer la surface.** Le croquis donne 2,0 m sur 1,5 m :
+
+$$2{,}0 \times 1{,}5 = 3{,}0 \text{ m}^2$$
+
+La marge est nulle, là aussi.
+
+**Étape 6, conclure.** Les deux exigences sont respectées, mais le moindre imprévu les ferait rater. On cherche une économie de quelques centaines d'euros avant de commander, en commençant par le poste le plus lourd.
+
+![Les quatre postes du devis en barres : robot 8 000 €, convoyeur 3 500 €, automate et capteurs 2 500 €, structure 1 000 € ; le total atteint 15 000 €](img/04-cout-cdcf.svg)
 
 **Sur le graphe.**
 
-- **Barres.** Chaque poste a sa hauteur proportionnelle à son coût en EUR.
-- **Total.** $C = 15\,000\,EUR$, égal au budget : marge nulle, le moindre dépassement casserait FC6.
-- **Interprétation.** Le robot concentre plus de la moitié du coût : c'est le poste à surveiller dans le projet (chapitre 10).
+- **Hauteurs.** Elles sont proportionnelles aux prix.
+- **Barre orange.** Le robot coûte plus que les trois autres postes réunis.
+- **Interprétation.** Gagner 5 % sur le robot rapporte 400 €. Gagner 5 % sur la structure rapporte 50 €.
 
-**Étape 5, interpréter.** Une marge nulle est acceptable mais fragile : au chapitre 10, on gardera une marge de sécurité sur le coût.
+Ce programme calcule le total, la marge et les parts. Remplacez les postes par ceux de votre projet :
+
+```python run
+ITEMS = {"robot": 8000, "convoyeur": 3500,
+         "automate et capteurs": 2500, "structure": 1000}
+BUDGET = 15000     # euros, au plus
+
+total = sum(ITEMS.values())
+print("total :", total, "euros ; marge :", BUDGET - total, "euros")
+for name, price in ITEMS.items():
+    share = f"{100 * price / total:.1f}".replace(".", ",")
+    print(f"{name} : {share} %")
+```
 
 # Pièges classiques
 
-> **Piège 1 — Mettre une contrainte dans la fonction principale.** « Palettiser vite » n'est pas la FP : la FP est « palettiser les cartons » ; la cadence est une FC. **Détection** : la FP se formule avec un verbe à l'infinitif et un complément, sans chiffre.
+> **Piège classique** : choisir le dessin avant la question.
+>
+> **Copie fautive.** Pour expliquer comment relancer la machine, l'élève rend un beau croquis de la machine.
+>
+> **Diagnostic.** Le croquis montre la forme. Il ne dit ni par quoi commencer, ni que faire si cela rate.
+>
+> **Correction.** La question est « dans quel ordre agir ? » : on dessine un algorithme.
 
-> **Piège 2 — Oublier les contraintes dans la pieuvre.** Sans FC, le diagramme décrit un rêve, pas un cahier des charges. **Détection** : toute pieuvre doit avoir un cartouche de contraintes chiffrées.
+> **Piège n°2** : calculer toutes les marges dans le même sens.
+>
+> **Copie fautive.** « Cadence : au moins 6 cartons par minute, mesure 7. Marge = 6 − 7 = −1 : refusé. »
+>
+> **Diagnostic.** La machine va plus vite que demandé. Elle devrait être acceptée.
+>
+> **Correction.** Pour « au moins », la marge est mesure moins limite : $7 - 6 = 1$ carton par minute. L'exigence est respectée.
 
-> **Piège 3 — Inverser entrées et sorties du SADT.** Les cartons entrent (flèche vers la boîte), la palette pleine sort (flèche qui s'en va). **Détection** : suivre le sens de la flèche.
+> **Piège n°3** : oublier des interacteurs.
+>
+> **Copie fautive.** Autour d'une trottinette, l'élève place seulement le conducteur et la route.
+>
+> **Diagnostic.** Parcourez les quatre familles. Il manque les piétons, le chargeur, la pluie et l'information de vitesse.
+>
+> **Correction.** On fait une ligne par famille avant de dessiner.
 
-> **Piège 4 — Confondre contrôle et mécanisme.** Le CdCF pilote (contrôle, en haut) ; la cellule réalise (mécanisme, en bas). **Détection** : qui agit, qui décide ?
+> **Piège n°4** : convertir des mètres carrés comme des mètres.
+>
+> **Copie fautive.** « 3 m² = 300 cm², car 1 m = 100 cm. »
+>
+> **Diagnostic.** 300 cm², c'est la moitié d'une feuille de cahier. La machine n'y tient pas.
+>
+> **Correction.** On multiplie par 100 pour la longueur **et** par 100 pour la largeur : 3 m² font 30 000 cm².
 
-> **Piège 5 — Calculer une surface sans convertir.** $2 \times 1{,}5 = 3$ n'est pas $3\,cm^2$ si les longueurs étaient en m. **Détection** : convertir d'abord, ou vérifier $m^2 = 10^4\,cm^2$.
+> **Piège n°5** : mettre une machine dans la boîte du SADT.
+>
+> **Copie fautive.** La boîte contient « robot de palettisation ».
+>
+> **Diagnostic.** Un robot est un objet, pas une activité. La boîte doit contenir un verbe.
+>
+> **Correction.** On écrit « palettiser les cartons » dans la boîte, et le robot passe en dessous.
 
 # Exercices corrigés
 
 Essayez chaque exercice avant de lire la solution.
 
-## Exercice 1 (×1) — Pieuvre d'un aspirateur robot
+## Exercice 1 — Quelle représentation choisir ?
 
-Dresser les trois sommets de la bête à cornes / pieuvre d'un aspirateur robot de maison, et son but.
+**Difficulté : 1/5**
 
-**Solution.** À qui ? l'habitant de la maison. Sur quoi ? la poussière et le sol. But ? nettoyer le sol automatiquement, sans intervention. FP : « nettoyer le sol ».
+Pour chaque situation, choisir entre croquis, schéma, graphique, algorithme et modélisation. Justifier en quelques mots.
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-sommets = ["utilisateur", "matière", "but"]
-print("bête à cornes :", len(sommets), "sommets + l'objet au centre")
-```
+1. Expliquer à un ami comment réinitialiser sa montre connectée.
+2. Montrer comment la batterie d'un téléphone se vide pendant la journée.
+3. Proposer rapidement la forme d'une coque de protection, pendant une réunion.
+4. Vérifier que deux pièces s'emboîtent, avant de les imprimer en 3D.
+5. Montrer comment la lampe, la pile et l'interrupteur d'une lampe de poche sont reliés.
 
-::: demonstration
-**Données.** Un objet et son utilisateur.
-**On cherche.** Les trois sommets de la pieuvre.
-**Raisonnement.** La pieuvre a toujours trois sommets autour de la FP : utilisateur, matière d'œuvre, but.
-**Conclusion.** FP au centre + 3 sommets + FC latérales. Analyse d'unités : la FP n'a pas d'unité, les FC en ont une.
-:::
+**Solution**
 
-## Exercice 2 (×2) — FAST d'un portail coulissant
+1. **Algorithme.** Il faut un ordre d'actions, avec un « si cela ne marche pas ».
+2. **Graphique.** Une grandeur, la charge, dépend d'une autre, l'heure.
+3. **Croquis.** On cherche une forme, vite, à main levée.
+4. **Modélisation.** On peut tourner les pièces et les rapprocher à l'écran.
+5. **Schéma.** On veut voir les liens, pas la forme.
 
-Décomposer la fonction « ouvrir le portail » en trois fonctions techniques (FAST), reliées par « comment ? ».
+## Exercice 2 — Autour d'un aspirateur robot
 
-**Solution.** « Ouvrir le portail » se réalise par : (1) détecter la commande (télécommande, digicode) ; (2) alimenter et commander le moteur (variateur) ; (3) entraîner le vantail (crémaillère). Chaque flèche répond à « comment ? ».
+**Difficulté : 2/5**
 
-::: demonstration
-**Données.** Une fonction principale $F_0$.
-**On cherche.** Ses fonctions techniques.
-**Raisonnement.** Chaque fonction technique $F_i$ répond à la question « comment réaliser $F_{i-1}$ ? ».
-**Conclusion.** FAST = arbre de fonctions où chaque niveau répond à « comment ? ». Analyse d'unités : sans unité (fonctions).
-:::
+Un aspirateur robot nettoie un appartement. On le commande avec un téléphone. Il revient seul sur son chargeur.
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-ft = ["detecter la commande", "alimenter le moteur", "entrainer le vantail"]
-print("FAST du portail :", len(ft), "fonctions techniques")
-```
+1. Donner un interacteur extérieur pour chacune des quatre familles.
+2. La famille a un chat et un escalier. Ces deux interacteurs étaient-ils dans votre liste ? Que risque-t-on à les oublier ?
+3. La brosse du robot est-elle un interacteur extérieur ?
 
-## Exercice 3 (×3) — Fonction ou contrainte ?
+**Solution**
 
-Parmi : « alimenter le moteur en 230 V », « respecter la norme de sécurité », « déplacer le portail en moins de 20 s », « être de couleur grise » — lesquels sont des fonctions de contrainte FC (avec unité) ?
+1. **Usagers** : les habitants. **Données** : les horaires de nettoyage envoyés par le téléphone. **Autres objets** : le chargeur, les meubles. **Environnement** : la poussière, le sol.
 
-**Solution.** « Alimenter en 230 V » (FC, unité V), « sécurité » (FC, norme), « moins de 20 s » (FC, unité s) sont des FC. « Couleur grise » est un critère d'esthétique, souvent traité comme FC sans unité SI (critère qualitatif).
+2. Le chat peut bloquer le robot, ou avoir peur. L'escalier peut le faire tomber. Si on les oublie, on n'ajoute ni capteur de vide, ni arrêt en cas d'obstacle.
 
-::: demonstration
-**Données.** Une liste d'exigences.
-**On cherche.** Lesquelles sont des contraintes.
-**Raisonnement.** Une FC s'impose à la solution sans la définir ; elle se vérifie (valeur + unité ou critère).
-**Conclusion.** FC = exigence extérieure à la FP. Analyse d'unités : chaque FC chiffrable a une unité.
-:::
+3. Non. La brosse est une partie du robot. Un interacteur **extérieur** existe même quand le robot n'est pas là.
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-ex = ["alimenter en 230 V", "securite", "moins de 20 s", "couleur grise"]
-print("exigences :", len(ex), "dont FC chiffrables : 230 V, 20 s")
-```
+## Exercice 3 — L'expérience d'un retrait de colis
 
-## Exercice 4 (×3) — Devis d'un convoyeur
+**Difficulté : 3/5**
 
-Un convoyeur revient à : châssis $1\,200\,EUR$, motoréducteur $2\,800\,EUR$, variateur $900\,EUR$, capteurs $300\,EUR$. Budget : $5\,500\,EUR$. Calculer le coût total, la marge, et le pourcentage du poste le plus cher.
+Une consigne automatique garde des colis dans des casiers. L'utilisateur tape un code, puis un casier s'ouvre. Voici ce que raconte Inès :
 
-**Solution.** $C = 1\,200 + 2\,800 + 900 + 300 = 5\,200\,EUR$ ; marge $= 5\,500 - 5\,200 = 300\,EUR \geq 0$ ✓. Poste le plus cher : motoréducteur, $2\,800/5\,200 \times 100 \approx 53{,}85\,\%$ (valeur approchée).
+« J'ai tapé mon code, rien ne s'est passé pendant dix secondes. Je l'ai retapé. L'écran a dit que le code était déjà utilisé. Un casier était ouvert derrière moi, je ne l'avais pas vu. »
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-postes = [("châssis", 1200), ("motoréducteur", 2800), ("variateur", 900), ("capteurs", 300)]
-B = 5500
-total = sum(p for _, p in postes)
-print("total =", format(total, ",d").replace(",", " "), "EUR ; marge =", B - total, "EUR ; poste le plus cher :", max(postes, key=lambda t: t[1])[0], "=", fr(max(p for _, p in postes) / total * 100, 2), "%")
-```
+1. Faire un tableau en trois étapes : ce qu'elle fait, ce qu'elle voit, ce qu'elle ressent.
+2. Repérer les deux défauts de la consigne.
+3. Écrire un algorithme qui les corrige.
 
-::: demonstration
-**Données.** Postes $c_i$, budget $B$.
-**On cherche.** $C$, marge, pourcentage du plus gros poste.
-**Raisonnement.** $C = \sum c_i$ ; marge $= B - C$ ; $p_{max} = \dfrac{\max c_i}{C} \times 100$.
-**Conclusion.** marge $\geq 0 \iff$ budget tenu. Analyse d'unités : EUR ; % sans unité.
-:::
+**Solution**
 
-## Exercice 5 (×3) — SADT A-0 du palettiseur
+1. Les trois étapes sont :
 
-Lister, pour l'actigramme A-0 « palettiser des cartons », deux entrées, une sortie, un contrôle et le mécanisme.
+   | Ce qu'elle fait | Ce qu'elle voit | Ce qu'elle ressent |
+   |---|---|---|
+   | elle tape son code | un écran qui ne change pas | elle doute |
+   | elle retape le code | « code déjà utilisé » | elle s'inquiète pour son colis |
+   | elle se retourne | un casier ouvert | elle est soulagée, puis agacée |
 
-**Solution.** Entrées : cartons à palettiser, palette vide, énergie (230 V~, air 6 bar). Sortie : palette pleine évacuée. Contrôle : CdCF (cadence, masse, coût) et sécurité. Mécanisme : la cellule de palettisation (convoyeur + robot + M221).
+2. L'écran ne dit pas que le code est reçu. Rien ne montre quel casier s'ouvre.
 
-::: demonstration
-**Données.** Une activité $A$.
-**On cherche.** Ses quatre flèches SADT.
-**Raisonnement.** Entrées = ce que $A$ transforme ; sorties = le résultat ; contrôle = ce qui pilote ; mécanisme = ce qui réalise.
-**Conclusion.** A-0 = boîte + 4 flèches typées. Analyse d'unités : les entrées/sorties sont des flux (cartons, EUR…), le contrôle des grandeurs (s, kg).
-:::
+3. Un algorithme possible :
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-print("SADT A-0 : 2 entrees, 1 sortie, 1 controle, 1 mecanisme")
-```
+   - Attendre un code.
+   - Afficher « code reçu, un instant ».
+   - Si le code est juste : ouvrir le casier, allumer sa lampe et afficher « votre colis est dans le casier 12 ».
+   - Sinon : afficher « code inconnu, essayez encore ».
 
-## Exercice 6 (×4) — Pivot SI : l'encombrement en unités SI
+**À retenir.** Le tableau montre le problème, l'algorithme montre la solution. Les deux représentations se complètent.
 
-L'encombrement de la cellule est $2{,}0\,m \times 1{,}5\,m$. Calculer la surface en m² (unité dérivée SI), puis en cm² par deux chemins (conversion m → cm d'abord, ou m² → cm² directement). Rappeler que $1\,m^2 = 10^4\,cm^2$.
+## Exercice 4 — Les marges d'un vélo électrique
 
-**Solution.** $S = 2{,}0 \times 1{,}5 = 3{,}0\,m^2$. Chemin 1 : $S = 3{,}0 \times 10^4 = 30\,000\,cm^2$. Chemin 2 : $200\,cm \times 150\,cm = 30\,000\,cm^2$ ✓.
+**Difficulté : 3/5**
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-L, l = 2.0, 1.5
-surf = L * l
-print("surface au sol =", fr(L, 1), "m x", fr(l, 1), "m =", fr(surf, 1), "m2 =", format(int(surf * 1e4), ",d").replace(",", " "), "cm2 ; chemin 2 : 200 cm x 150 cm =", 200 * 150, "cm2")
-```
+Un club veut acheter un vélo électrique. Voici ses exigences et les mesures faites sur un modèle.
 
-::: demonstration
-**Données.** $L$ et $l$ en m.
-**On cherche.** $S$ en m² puis en cm².
-**Raisonnement.** $S = L l$ ; conversions $1\,m = 100\,cm$, $1\,m^2 = 10^4\,cm^2$.
-**Conclusion.** $S = L l$ (m²) $= 10^4 L l$ (cm²). Analyse d'unités : m × m = m² ; m² × 10⁴ = cm² ✓.
-:::
+| Exigence | Limite | Mesure |
+|---|---|---|
+| Autonomie | au moins 50 km | 62 km |
+| Masse | au plus 24 kg | 24 kg |
+| Prix | au plus 1 800 € | 1 890 € |
+| Charge transportée | au moins 110 kg | 120 kg |
 
-## Exercice 7 (×5) — Généralisation littérale : marge d'une contrainte
+1. Calculer les quatre marges, avec leur unité.
+2. Quelles exigences sont respectées ?
+3. Le vendeur accorde 8 % de remise. Le vélo convient-il maintenant ?
 
-Une contrainte s'écrit « $G \leq G_{max}$ » (ou $G \geq G_{min}$). Donner littéralement la marge $\text{marge} = G_{max} - g$ et la condition de satisfaction. Appliquer au coût ($B = 15\,000\,EUR$, $C = 14\,200\,EUR$) et à la masse ($G_{max} = 12\,kg$, $m = 12\,kg$). Ouvrir vers le chapitre 10 : ces marges deviennent les critères de validation du projet.
+**Solution**
 
-**Solution.** Contrainte satisfaite $\iff \text{marge} = G_{max} - g \geq 0$. Coût : marge $= 15\,000 - 14\,200 = 800\,EUR \geq 0$ ✓. Masse : marge $= 12 - 12 = 0\,kg \geq 0$ ✓ (limite). **Ouverture** : au chapitre 10, chaque critère du CdCF aura sa marge calculée lors des essais de recette.
+1. Les marges se calculent dans le sens de chaque limite :
 
-```python run
-def fr(x, nd=2):
-    return format(x, "." + str(nd) + "f").replace(".", ",")
-def marge(G_max, g):
-    return G_max - g
-print("marge(G_max, g) = G_max - g ; exemple : marge(15000, 14200) =", marge(15000, 14200), "EUR")
-```
+   - autonomie, « au moins » : $62 - 50 = 12$ km ;
+   - masse, « au plus » : $24 - 24 = 0$ kg ;
+   - prix, « au plus » : $1\,800 - 1\,890 = -90$ € ;
+   - charge, « au moins » : $120 - 110 = 10$ kg.
 
-::: demonstration
-**Données.** $G_{max}$, $g$ (même unité).
-**On cherche.** La marge et la condition.
-**Raisonnement.** Définition de la marge ; inégalité de satisfaction.
-**Conclusion.** marge $= G_{max} - g \geq 0$. Analyse d'unités : la marge a l'unité de $G$ (EUR, kg, s…).
-:::
+2. L'autonomie, la masse et la charge sont respectées. Le prix ne l'est pas, car sa marge est négative.
+
+3. La remise vaut $0{,}08 \times 1\,890 = 151{,}20$ €. Le prix devient $1\,890 - 151{,}20 = 1\,738{,}80$ €. La marge vaut alors $1\,800 - 1\,738{,}80 = 61{,}20$ € : le vélo convient.
+
+## Exercice 5 — Le devis d'un convoyeur
+
+**Difficulté : 4/5**
+
+Un convoyeur se compose d'un châssis à 1 200 €, d'un moteur à 2 800 €, d'un variateur à 900 € et de capteurs à 300 €. Le **variateur** règle la vitesse du moteur. Le budget est de 5 000 € au plus.
+
+1. Calculer le coût total et la marge.
+2. Quelle part du total représente le moteur ? Arrondir au dixième de pour cent.
+3. Le fabricant du moteur propose 10 % de remise. Le budget est-il tenu ? Quelle est la nouvelle marge ?
+4. Le convoyeur mesure 2,4 m sur 0,6 m. Calculer sa surface au sol en m², puis en cm².
+
+**Solution**
+
+1. $1\,200 + 2\,800 + 900 + 300 = 5\,200$ €. La marge vaut $5\,000 - 5\,200 = -200$ € : le budget est dépassé.
+
+2. $\dfrac{2\,800}{5\,200} \approx 0{,}538$, soit 53,8 %.
+
+3. La remise vaut $0{,}10 \times 2\,800 = 280$ €. Le total devient $5\,200 - 280 = 4\,920$ €. La marge vaut $5\,000 - 4\,920 = 80$ € : le budget est tenu.
+
+4. $2{,}4 \times 0{,}6 = 1{,}44$ m². On multiplie par 10 000 : 14 400 cm². On vérifie avec les longueurs en centimètres : $240 \times 60 = 14\,400$ cm².
+
+**À retenir.** Négocier le poste le plus lourd a suffi. La même remise sur les capteurs n'aurait fait gagner que 30 €.
+
+## Exercice 6 — Corriger les dessins d'un portail
+
+**Difficulté : 4/5**
+
+Cet exercice utilise la pieuvre, le FAST et le SADT. Un élève décrit un portail à moteur :
+
+- **Pieuvre.** FP1 : « utiliser la prise de 230 V ». FC1 : « permettre aux habitants de franchir le passage ».
+- **FAST.** « Comment ouvrir le portail ? En appuyant sur la télécommande. Comment appuyer sur la télécommande ? Avec un moteur. »
+- **SADT.** Dans la boîte : « moteur ». À gauche : « ordre d'ouverture ». À droite : « portail ouvert ».
+
+1. Corriger la pieuvre.
+2. Corriger le FAST, avec trois fonctions techniques et leur solution.
+3. Corriger l'actigramme SADT.
+
+**Solution**
+
+1. Les deux fonctions sont échangées. « Permettre aux habitants de franchir le passage » relie deux interacteurs, les habitants et le passage : c'est FP1. « Utiliser la prise de 230 V » ne touche que le réseau électrique : c'est FC1.
+
+2. On demande « comment ouvrir le portail ? » :
+
+   | Fonction technique | Solution |
+   |---|---|
+   | recevoir l'ordre | télécommande et récepteur |
+   | transformer l'énergie électrique en mouvement | moteur |
+   | pousser le portail | roue dentée et crémaillère |
+
+   On vérifie vers la gauche : pourquoi un moteur ? Pour transformer l'énergie en mouvement. Pourquoi ? Pour ouvrir le portail.
+
+3. La boîte contient un verbe : « ouvrir le passage ». À gauche entre le passage fermé, à droite sort le passage ouvert. L'ordre d'ouverture et l'énergie arrivent en haut. Le portail à moteur se place en bas.
+
+**À retenir.** Une **crémaillère** est une barre à dents : la roue tourne, la barre avance.
+
+## Exercice 7 — Ventouses ou pince ? (exercice pivot : décision)
+
+**Difficulté : 5/5**
+
+**Rappel.** Le [poids](../physique-chimie-3eme/03-forces-poids-equilibre.md) d'un objet de masse $m$ vaut $P = m \times g$, avec $g \approx 9{,}8$ N/kg. La force d'une [pression](../physique-chimie-3eme/07-changements-etat-pression.md) $p$ sur une surface $S$ vaut $F = p \times S$, avec $S$ en m².
+
+Le robot doit saisir des cartons de 12 kg. Les cartons se touchent sur la palette : il reste 1 cm au plus entre deux cartons. Le budget de cette partie est de 1 000 € au plus. Par sécurité, la force disponible doit valoir au moins deux fois le poids.
+
+- **Quatre ventouses, 900 €.** Elles prennent le carton par le dessus. Chaque ventouse a une surface de 10 cm². La pompe crée une différence de pression de 60 000 Pa.
+- **Une pince, 750 €.** Elle serre avec 500 N. Ses doigts demandent 8 cm de chaque côté du carton.
+
+1. Calculer la force exigée.
+2. Calculer la force des quatre ventouses.
+3. Faire le tableau des marges des deux solutions, puis choisir.
+4. Les cartons passent à 14 kg. Une ventouse de plus coûte 60 €. Combien de ventouses faut-il ? Le budget est-il tenu ?
+
+**Solution**
+
+1. Le poids vaut $12 \times 9{,}8 = 117{,}6$ N. On exige le double : $2 \times 117{,}6 = 235{,}2$ N au moins.
+
+2. On convertit la surface : 10 cm² font 0,001 m². Une ventouse donne $60\,000 \times 0{,}001 = 60$ N. Quatre ventouses donnent $4 \times 60 = 240$ N.
+
+3. Les marges sont :
+
+   | Exigence | Limite | Ventouses | Pince |
+   |---|---|---|---|
+   | Force | au moins 235,2 N | $240 - 235{,}2 = 4{,}8$ N | $500 - 235{,}2 = 264{,}8$ N |
+   | Place entre les cartons | au plus 1 cm | $1 - 0 = 1$ cm | $1 - 8 = -7$ cm |
+   | Prix | au plus 1 000 € | $1\,000 - 900 = 100$ € | $1\,000 - 750 = 250$ € |
+
+   La pince a deux belles marges, mais elle rate la place. On choisit les **ventouses**.
+
+4. Le poids vaut $14 \times 9{,}8 = 137{,}2$ N, donc la force exigée est 274,4 N. On divise par 60 : $274{,}4 \div 60 \approx 4{,}6$. Il faut **5 ventouses**. Elles donnent 300 N, avec une marge de 25,6 N. Le prix devient $900 + 60 = 960$ € : le budget est tenu, avec 40 € de marge.
+
+**À retenir.** Une seule marge négative élimine une solution. Deux grandes marges ne la rattrapent pas.
 
 # Ce qu'il faut retenir
 
-- **Pieuvre** : FP au centre, 3 sommets (à qui, sur quoi, quel but), FC chiffrées sur le côté.
-- **FAST** : chaque fonction technique répond à « comment ? ».
-- **SADT A-0** : entrées (gauche), sorties (droite), contrôle (haut), mécanisme (bas).
-- **Marge** : $\text{marge} = G_{exigée} - g \geq 0 \iff$ contrainte satisfaite ; coût $C = \sum c_i$ ; surface $S = L l$.
-- Conversions : $1\,m^2 = 10^4\,cm^2$ ; $1\,m = 100\,cm$ ; EUR unité usuelle du CdCF.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Vous devez expliquer dans quel ordre évacuer le collège en cas d'incendie. Croquis, graphique ou algorithme ? Justifiez.
+2. Donnez quatre interacteurs extérieurs d'une trousse, un par famille si possible. Quelle famille reste vide ?
+3. Un sac doit peser 1 200 g au plus. On mesure 1 150 g. Calculez la marge. L'exigence est-elle respectée ?
+4. Une lampe doit éclairer pendant au moins 8 heures. On mesure 7,5 heures. Calculez la marge et concluez.
+5. Cette question vient du chapitre 1. Un élève écrit : « Le besoin est d'avoir une pince ». Que lui répondez-vous ?
+
+**Solution**
+
+1. **Un algorithme.** La question porte sur l'ordre des actions, avec une condition : « si le couloir est enfumé, prendre l'autre escalier ». À revoir : [Cinq façons de montrer un objet](#cinq-facons-de-montrer-un-objet).
+2. **L'élève, les stylos, le sac, la pluie.** La famille des données reste vide : une trousse n'échange pas d'information. À revoir : [Les interacteurs](#les-interacteurs-ce-qui-entoure-l-objet).
+3. **50 g, exigence respectée.** La limite est « au plus » : 1 200 moins 1 150. À revoir : [La marge d'une exigence](#la-marge-d-une-exigence).
+4. **Une demi-heure de trop peu, exigence ratée.** La limite est « au moins » : 7,5 moins 8 donne un nombre négatif. À revoir : [La marge d'une exigence](#la-marge-d-une-exigence).
+5. **Une pince est une solution.** Le besoin est de saisir le carton, et des ventouses y répondent aussi. À revoir : [l'objet technique et le besoin](01-objet-technique-besoin-bete-a-cornes.md).
+
+## L'essentiel
+
+- On choisit une représentation en partant de la **question** posée.
+- Les interacteurs extérieurs : usagers, données, autres objets, environnement.
+- L'expérience de l'utilisateur : ce qu'il fait, ce qu'il voit, ce qu'il ressent.
+- La marge est positive quand l'exigence est respectée :
+  - « au plus » : **limite − mesure**
+  - « au moins » : **mesure − limite**
+- Pour aller plus loin : la pieuvre dit pour qui, le FAST dit comment, le SADT dit ce qui entre et ce qui sort.
+- Image mentale : l'objet est une maison. Le croquis montre la façade, la liste des interacteurs montre le quartier, l'algorithme montre le chemin pour y entrer.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Poser la fonction et les contraintes | pieuvre (FP + FC) | Ce que la notion représente |
-| Décomposer en fonctions techniques | FAST (« comment ? ») | Exemple |
-| Décrire l'activité globale | SADT A-0 (4 flèches) | Exemple |
-| Vérifier une contrainte | marge $= G_{exigée} - g \geq 0$ | Ex. 7 |
-| Chiffrer un coût | $C = \sum c_i$ ; comparer au budget | Exemple travaillé |
-| Calculer un encombrement | $S = L l$ (m², puis cm²) | Ex. 6 (pivot SI) |
+| Choisir un dessin | écrire la question, puis lire le tableau | Les formules, exercice 1 |
+| Ne rien oublier autour d'un objet | quatre familles d'interacteurs | Exercice 2 |
+| Trouver ce qu'il faut améliorer | tableau : ce qu'il fait, voit, ressent | Exercice 3 |
+| Vérifier une exigence | marge positive ou nulle, dans le bon sens | Les formules, exercice 4 |
+| Vérifier un devis | total des postes, puis marge | Exemple travaillé, exercice 5 |
+| Passer des m² aux cm² | multiplier par 10 000 | Les formules, exercice 5 |
+| Séparer FP et FC | compter les interacteurs reliés : deux ou un | Exercice 6 |
+| Comparer deux solutions | tableau des marges, une négative élimine | Exercice 7 |
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Programme de technologie du cycle 4*, BO n° 9 du 29 février 2024](https://www.education.gouv.fr/bo/2024/Hebdo9/MENE2402802A) : interacteurs extérieurs, modes de représentation, expérience de l'utilisateur.
+- [Fabien Audry, *La démarche d'analyse fonctionnelle*, académie de Versailles, 2010](https://sti.ac-versailles.fr/IMG/pdf/Analyse_fonctionnelle_2010.pdf) : fonctions principales, fonctions contraintes, lecture du FAST.
+- [Éduscol STI, *Cahier des charges et contraintes*, fiche de connaissances du cycle 4](https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/18030/18030-cahier-des-charges-contraintes.pdf) : contraintes et exigences.
+
+## Vidéos et liens
+
 - [Programme de technologie du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
-- [Unités dérivées du SI : m² (BIPM)](https://www.bipm.org/fr/measurement-units/si-base-units)
-- [Cours de technologie — pieuvre, FAST, SADT (recherche YouTube)](https://www.youtube.com/results?search_query=technologie+3eme+diagramme+pieuvre+FAST+SADT)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)
