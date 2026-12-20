@@ -860,6 +860,7 @@
     "guide": "guide-redaction/humaniseur/README.md",
     "folders": [
       "mathematiques/fil-3-trigonometrie/nombres-complexes.md",
+      "mathematiques/fil-6-graphes-reseaux",
       "conception-industrielle",
       "informatique/conception-logicielle",
       "informatique/analyse-du-besoin",
@@ -1094,6 +1095,7 @@
     "guide": "guide-redaction/texte-fr/README.md",
     "folders": [
       "mathematiques/fil-3-trigonometrie/nombres-complexes.md",
+      "mathematiques/fil-6-graphes-reseaux",
       "conception-industrielle",
       "informatique/conception-logicielle",
       "informatique/analyse-du-besoin",
@@ -1887,7 +1889,7 @@
   },
   "course_welcome": {
     "$comment": "Demande de Timmy (2026-12-19) : l'accueil du lecteur. Avant la première section, « aims » (objectifs, chacun avec l'exercice qui l'entraîne), puis « path » (par où passer : découvrir, apprendre, réviser) ; à la fin, « questions » : des questions numérotées, puis leurs réponses, qui disent quoi relire. Contrôlé dans les cours de « folders » (chapitre ou fichier) : un cours y entre quand il est repris. Codes : reprise-objectifs, reprise-parcours, reprise-questions (tools/course_welcome/).",
-    "folders": ["mathematiques/fil-4-statistiques/statistiques-descriptives.md", "mathematiques/fil-4-statistiques/ecart-type-dispersion.md", "management-de-projet/fil-1-predictif", "management-de-projet/fil-4-pilotage", "conception-industrielle/fil-1-analyse-besoin", "conception-industrielle/fil-2-analyse-technique", "conception-industrielle/fil-3-acquisition-et-integration"],
+    "folders": ["mathematiques/fil-6-graphes-reseaux", "mathematiques/fil-4-statistiques/statistiques-descriptives.md", "mathematiques/fil-4-statistiques/ecart-type-dispersion.md", "management-de-projet/fil-1-predictif", "management-de-projet/fil-4-pilotage", "conception-industrielle/fil-1-analyse-besoin", "conception-industrielle/fil-2-analyse-technique", "conception-industrielle/fil-3-acquisition-et-integration"],
     "aims": {
       "marker": "**À la fin de ce cours, vous saurez :**",
       "lowest": 3,
