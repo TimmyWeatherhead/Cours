@@ -95,7 +95,7 @@
   <path d="M 375 120 L 560 120 L 560 205" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="7 5"/>
   <line x1="560.0" y1="120.0" x2="560.0" y2="205.0" stroke="#2563eb" stroke-width="0.1"/>
   <polygon points="560.0,205.0 555.7,194.9 564.3,194.9" fill="#2563eb"/>
-  <text x="415.0" y="112.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">état des protections</text>
+  <text x="472.0" y="112.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#2563eb" text-anchor="middle">état des protections</text>
   <path d="M 355 335 L 355 240 L 455 240" fill="none" stroke="#ea580c" stroke-width="2.5"/>
   <line x1="355.0" y1="240.0" x2="455.0" y2="240.0" stroke="#ea580c" stroke-width="0.1"/>
   <polygon points="455.0,240.0 444.9,244.3 444.9,235.7" fill="#ea580c"/>
@@ -103,7 +103,7 @@
   <path d="M 375 370 L 423 370 A 7 7 0 0 1 437 370 L 455 370" fill="none" stroke="#ea580c" stroke-width="2.5"/>
   <line x1="375.0" y1="370.0" x2="455.0" y2="370.0" stroke="#ea580c" stroke-width="0.1"/>
   <polygon points="455.0,370.0 444.9,374.3 444.9,365.7" fill="#ea580c"/>
-  <text x="395.0" y="362.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#ea580c" text-anchor="end">400 V</text>
+  <text x="383.0" y="362.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" stroke="#ffffff" stroke-width="4" paint-order="stroke" fill="#ea580c" text-anchor="start">400 V</text>
   <path d="M 205 385 L 190 385 L 190 615 L 790 615 L 790 555" fill="none" stroke="#ea580c" stroke-width="2.5"/>
   <line x1="790.0" y1="615.0" x2="790.0" y2="555.0" stroke="#ea580c" stroke-width="0.1"/>
   <polygon points="790.0,555.0 794.3,565.1 785.7,565.1" fill="#ea580c"/>

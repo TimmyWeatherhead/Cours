@@ -9,8 +9,22 @@ resume: Le diagramme FAST relie une fonction de service aux fonctions techniques
 ---
 
 > **Fil rouge 2 (analyse fonctionnelle technique)** · **Référentiel : normes françaises (NF) reprenant des normes européennes (EN), NF EN 12973 (management par la valeur) et NF EN 1325 (vocabulaire du management par la valeur)** · **Vient de** : [De la fonction de service à la fonction technique](analyse-fonctionnelle-interne.md) · **Sert à** : [SADT (Structured Analysis and Design Technique) et IDEF0 (Integration Definition for Function Modeling)](sadt-idef0.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md)
-
+>
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Développer », niveau 1 « Proposer des solutions dans un cas simple » et niveau 2 « Proposer des solutions dans un cas complexe » ; composante essentielle « En formalisant la démarche à accomplir avec des outils pertinents » ; ressources « Ingénierie de construction mécanique » R1.04 et R2.05 (semestres 1 et 2) ; référentiel du métier : NF EN 12973 et NF EN 1325
+
+**À la fin de ce cours, vous saurez :**
+
+- distinguer une fonction technique et une solution (exercice 1) ;
+- lire un diagramme FAST dans les deux sens et trouver une case mal placée (exercice 2) ;
+- chiffrer une branche : longueur, force, réglage (exercices 3 et 4) ;
+- choisir entre deux solutions, puis gagner du temps de cycle (exercices 5 et 6) ;
+- vérifier qu'une pièce cassée ne fait pas tomber le carton (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les outils](#les-regles-et-les-outils), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
 
@@ -52,7 +66,7 @@ Le diagramme répond à deux questions opposées. Vers la droite, on demande **c
 
 Les deux lectures se contrôlent l'une l'autre. Si la réponse au « pourquoi ? » ne tombe pas sur la case de gauche, une fonction est mal placée. On retrouve cette double lecture dans la descente et la remontée du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md).
 
-![Principe du diagramme FAST : de gauche à droite, une fonction de service (violet), des fonctions techniques (bleu) et des solutions constructives (vert) ; on lit « comment ? » vers la droite, « pourquoi ? » vers la gauche et « quand ? » verticalement ; deux solutions séparées par « ou » sont des alternatives](img/fast-principe.svg)
+![Principe du diagramme FAST : de gauche à droite, une fonction de service (violet), des fonctions techniques (bleu) et des solutions constructives (vert) ; on lit « comment ? » vers la droite, « pourquoi ? » vers la gauche et « quand ? » de haut en bas ; deux solutions séparées par « ou » sont des alternatives](img/fast-principe.svg)
 
 **Sur le schéma.**
 
@@ -60,7 +74,7 @@ Les deux lectures se contrôlent l'une l'autre. Si la réponse au « pourquoi ? 
 - **Cases bleues.** Les fonctions techniques, numérotées selon leur rang : la première fonction technique (FT1), ses sous-fonctions FT11 (première) et FT12 (deuxième), puis FT2 (deuxième fonction).
 - **Cases vertes.** Les solutions constructives, désignées par un nom, toujours dans la dernière colonne.
 - **Flèches bleue et violette.** « Comment ? » se lit vers la droite, « pourquoi ? » vers la gauche.
-- **Flèche orange.** « Quand ? » relie deux fonctions de même rang, FT11 et FT12.
+- **Flèche orange.** « Quand ? » relie deux fonctions de même rang : il faut les deux, FT11 et FT12.
 - **Rond orange « ou ».** Il sépare deux solutions possibles pour la même fonction FT2.
 - **Interprétation.** Chaque branche se lit comme une chaîne de « comment », de la fonction de service jusqu'au composant.
 
@@ -71,11 +85,27 @@ Les 2 lectures doivent donner la même chaîne.
 Une case mal placée se voit tout de suite.
 :::
 
+## Quand ce diagramme aide, quand il gêne
+
+| Situation | Le diagramme FAST… | Quoi faire |
+|---|---|---|
+| On cherche plusieurs solutions | **aide** : chaque « comment ? » ouvre un choix | écrire les solutions séparées par « ou » |
+| On explique une machine existante | **aide** : chaque pièce a sa raison | partir des pièces et demander « pourquoi ? » |
+| Une pièce va être remplacée | **aide** : on voit quelle fonction est touchée | remonter vers la gauche |
+| On veut montrer l'ordre des gestes | **gêne** : il ne donne pas le temps | tracer une frise, comme à la règle 5 |
+| On veut montrer l'air, le courant, les cartons qui circulent | **gêne** : il ne montre pas les flux | passer au [cours SADT](sadt-idef0.md) |
+
+::: facile
+Ce diagramme répond à **pourquoi** et à **comment**.
+Il ne montre pas l'ordre des gestes.
+Pour le temps, on trace une frise.
+:::
+
 # Les règles et les outils
 
-## Règle 1 — Lire de gauche à droite : « comment ? » et « pourquoi ? »
+## Règle 1 : demander « comment ? », puis « pourquoi ? »
 
-On construit l'arbre en posant « comment ? » à chaque case, jusqu'à obtenir un composant. On le vérifie ensuite en posant « pourquoi ? » de droite à gauche.
+Cette règle évite les pièces que personne ne sait justifier. On construit l'arbre en posant « comment ? » à chaque case, jusqu'à obtenir un composant. On le vérifie ensuite en posant « pourquoi ? » de droite à gauche.
 
 - **Une case a un seul parent.** La réponse au « pourquoi ? » est unique : c'est la case de gauche.
 - **Une case peut avoir plusieurs enfants.** Il faut souvent plusieurs actions pour en réaliser une.
@@ -83,19 +113,22 @@ On construit l'arbre en posant « comment ? » à chaque case, jusqu'à obtenir 
 
 La profondeur n'est pas fixée. On s'arrête quand la case de droite désigne un composant qu'un fournisseur sait livrer et que l'on sait régler.
 
-## Règle 2 — Lire verticalement : « quand ? », « et », « ou »
+## Règle 2 : lire de haut en bas, « et » ou « ou »
 
-Les cases qui ont le même parent sont empilées. La lecture verticale répond à **quand ?** : ces fonctions se font-elles en même temps, ou l'une après l'autre ?
+Cette règle évite de garder deux solutions sans le dire, ou d'en oublier une. Les cases qui ont le même parent sont empilées.
 
-- **« Et ».** Les fonctions empilées sont toutes nécessaires. FT21 (créer le vide) et FT23 (contrôler la prise) se font pendant la même saisie.
-- **« Ou ».** Deux cases séparées par « ou » sont des alternatives : une seule sera retenue. On garde l'alternative écartée en pointillés, pour garder la trace du choix.
-- **Ordre vertical.** On empile les fonctions dans l'ordre où elles se produisent, quand cet ordre existe.
+- **« Et ».** C'est le cas normal : toutes les cases empilées sont nécessaires. Pour saisir le carton, il faut créer le vide **et** maintenir le carton **et** contrôler la prise.
+- **« Ou ».** Le mot est écrit sur le trait : une seule case sera retenue. On garde l'autre en pointillés, avec la raison du refus.
 
-La lecture « quand ? » prépare le calcul du temps de cycle (règle 5). Deux fonctions successives ajoutent leurs durées ; deux fonctions simultanées ne comptent que pour la plus longue.
+**Attention.** On appelle aussi cette lecture verticale « quand ? ». Le mot trompe : il ne parle pas de l'heure. Il veut dire « quand on fait l'une, il faut aussi l'autre ».
 
-## Règle 3 — Écrire les cases : un verbe, un nom, une solution par branche
+Pour manger, il faut prendre l'aliment et le porter à la bouche. Les deux gestes se suivent, mais ils ont la même importance.
 
-Les cases s'écrivent selon trois règles. L'arbre reste ainsi lisible, et chaque case se vérifie.
+L'ordre des gestes se montre sur une frise, à la règle 5.
+
+## Règle 3 : écrire un verbe pour une fonction, un nom pour une solution
+
+Cette règle évite de choisir une solution sans s'en rendre compte. Les cases s'écrivent selon trois règles. L'arbre reste ainsi lisible, et chaque case se vérifie.
 
 - **Une fonction s'écrit avec un verbe à l'infinitif.** « Détecter la présence du carton », jamais « détection » ni « capteur ».
 - **Une solution s'écrit avec un nom.** « Butée », « vacuostat », « robot polyarticulé à 4 axes ».
@@ -114,9 +147,11 @@ Appliquées à la fonction FP1 de la cellule, ces règles donnent l'arbre suivan
 - **Cases vertes.** Neuf solutions retenues, une par branche terminale ; la dernière est l'automate programmable industriel (API), avec sa recette par format.
 - **Interprétation.** Chaque solution se justifie par une chaîne de « pourquoi » jusqu'à FP1. Ni la table de sortie ni les protections n'y figurent : elles servent d'autres fonctions de service.
 
-## Règle 4 — Chiffrer une branche terminale : la force d'une ventouse
+## Règle 4 : chiffrer le bout de chaque branche
 
-Une solution n'est retenue que si ses performances chiffrées suffisent. Prenons FT22 (maintenir le carton). Une ventouse plaquée sur le carton subit, d'un côté, la pression atmosphérique et, de l'autre, une pression plus basse. La différence $\Delta p$ crée une **force de maintien**, comme la pression d'un gaz sur le piston d'un [vérin](../../physique/fil-4-matiere-contrainte/pression-fluides.md) :
+Cette règle évite un bel arbre dont une pièce ne tient pas la charge. Une solution n'est retenue que si ses performances chiffrées suffisent.
+
+Prenons FT22 (maintenir le carton). Une ventouse plaquée sur le carton subit, d'un côté, la pression atmosphérique et, de l'autre, une pression plus basse. La différence $\Delta p$ crée une **force de maintien**, comme la pression d'un gaz sur le piston d'un [vérin](../../physique/fil-4-matiere-contrainte/pression-fluides.md) :
 
 $$F = \Delta p \times S$$
 
@@ -153,9 +188,9 @@ $$n \times F \geq s \times m \times (g + a)$$
 - **Tirets cyan.** Le futur carton de 400 × 240 mm : les ventouses, qui s'étendent jusqu'à 75 + 25 = 100 mm de l'axe, restent dans ses 120 mm de demi-largeur.
 - **Interprétation.** Le même préhenseur sert aux deux formats, sans changement d'outil : FC8 (accepter les deux formats de carton) est tenue.
 
-## Règle 5 — Chiffrer le temps de cycle par branche
+## Règle 5 : ranger les gestes sur une frise
 
-Le FAST découpe aussi le cycle du robot, car chaque fonction de premier rang prend un temps. La lecture « quand ? » dit comment additionner ces temps.
+Cette règle évite d'additionner des gestes qui se font en même temps. Le FAST donne la liste des gestes, pas leur ordre. On les place donc sur une frise du temps.
 
 - **Fonctions successives.** Leurs durées s'additionnent : $T = t_1 + t_2 + \dots$
 - **Fonctions simultanées.** Seule la plus longue compte : $T = \max(t_1\,;\,t_2)$.
@@ -180,7 +215,7 @@ Le cycle doit tenir dans le **temps disponible par carton**, $t_d = 60 / c_c$, a
 - **Résultat.** La marge vaut $t_d - T = 2{,}5 - 2{,}2 = 0{,}3$ s.
 - **Interprétation.** Le cycle tient au nouveau format, mais toute fonction ajoutée en série devra durer moins de 0,3 s.
 
-## Tableau des symboles et termes
+## Tableau des symboles et des termes
 
 | Terme ou symbole | Signification | Exemple (cellule de palettisation) |
 |---|---|---|
@@ -188,7 +223,7 @@ Le cycle doit tenir dans le **temps disponible par carton**, $t_d = 60 / c_c$, a
 | Fonction technique (FT) | action interne au produit, écrite avec un verbe | FT2 saisir le carton |
 | Solution constructive | composant ou programme, écrit avec un nom | générateur de vide Venturi |
 | « Comment ? » / « pourquoi ? » | lecture vers la droite / vers la gauche | créer le vide / saisir le carton |
-| « Quand ? », « et », « ou » | lecture verticale : simultanéité, fonctions toutes nécessaires, alternatives | Venturi ou pompe à vide |
+| « Quand ? », « et », « ou » | lecture de haut en bas : toutes les cases sont nécessaires, sauf si « ou » est écrit | Venturi ou pompe à vide |
 | $\Delta p$ | dépression utile, en pascals | $60\,000$ Pa (0,6 bar) |
 | $S = \pi d^2 / 4$ | surface d'une ventouse | $1{,}963 \times 10^{-3}$ m² |
 | $F = \Delta p \times S$ | force de maintien d'une ventouse | 117,8 N |
@@ -211,33 +246,27 @@ Le cours précédent a tiré les fonctions techniques des fonctions de service. 
 
 Les branches terminales du FAST deviendront ensuite les lignes de l'analyse des modes de défaillance, de leurs effets et de leur criticité (AMDEC). Chaque solution pourra tomber en panne, et le FAST dira quelle fonction de service sera alors touchée. Les [risques](../../management-de-projet/fil-4-pilotage/risques.md) du projet s'en nourrissent aussi.
 
-## Contexte borné DDD : relier le pourquoi au comment
+## En conception logicielle : les événements du projet
 
-La conception pilotée par le domaine (DDD, de l'anglais *Domain-Driven Design*) vient du logiciel. Elle découpe un projet en **contextes bornés** : dans chacun, un responsable tient un modèle, et chaque mot n'y a qu'un sens. Le cours [Le langage omniprésent et les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) présente cette notion, appelée aussi contexte délimité.
-
-Ce cours reçoit l'`Architecture fonctionnelle interne`, publiée par le cours précédent. Il appartient au contexte borné **Conception de la cellule**. Le bureau d'études d'AeroRive y tient les liens entre fonctions de service, fonctions techniques, choix de conception et conditions d'activation.
-
-**Entrée.** `Architecture fonctionnelle interne`. **Sortie publiée.** `Architecture fonctionnelle candidate`, révisée et reliée aux codes des fonctions de service et des fonctions techniques. Elle devient une entrée du modèle SADT et IDEF0, puis de l'analyse des défaillances.
-
-**Invariant.** Un invariant est une règle qui doit rester vraie à chaque révision. Ici, chaque fonction terminale répond à un « comment ? » relié, en remontant, à un « pourquoi ? ». Une idée de solution seule ne crée pas une fonction validée.
+En conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*), ce cours reste dans le [contexte](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) **Conception de la cellule**. Il reçoit l'événement `Architecture fonctionnelle interne`. Il transmet `Architecture fonctionnelle candidate` : chaque solution, reliée à sa fonction technique et à sa fonction de service.
 
 # Exemple travaillé
 
 Le bureau des méthodes d'AeroRive construit le FAST de FP1 avant la revue de conception avec l'intégrateur du robot.
 
-**Étape 1 — Poser la fonction de service.** On recopie FP1 du cahier des charges fonctionnel : « constituer des palettes EUR à partir des cartons de la ligne 3 ». On la place seule, à gauche.
+**Étape 1, poser la fonction de service.** On recopie FP1 du cahier des charges fonctionnel : « constituer des palettes EUR à partir des cartons de la ligne 3 ». On la place seule, à gauche.
 
-**Étape 2 — Demander « comment ? ».** Le cours précédent a déjà répondu : amener le carton (FT1), le saisir (FT2), le déplacer et le déposer (FT3), fournir une palette vide (FT4), compter et piloter la palettisation (FT5).
+**Étape 2, demander « comment ? ».** Le cours précédent a déjà répondu : amener le carton (FT1), le saisir (FT2), le déplacer et le déposer (FT3), fournir une palette vide (FT4), compter et piloter la palettisation (FT5).
 
-**Étape 3 — Descendre jusqu'aux composants.** On répète « comment ? » jusqu'à une solution par branche (règle 3). On reprend les 6 fonctions de second rang du cours précédent. On compte les fonctions techniques, 5 de premier rang et 6 de second rang :
+**Étape 3, descendre jusqu'aux composants.** On répète « comment ? » jusqu'à une solution par branche (règle 3). On reprend les 6 fonctions de second rang du cours précédent. On compte les fonctions techniques, 5 de premier rang et 6 de second rang :
 
 $$5 + 6 = 11$$
 
 FT1 et FT2 ont des enfants ; les autres fonctions sont des branches terminales. Il en reste $11 - 2 = 9$, donc 9 solutions retenues, une par branche.
 
-**Étape 4 — Vérifier par « pourquoi ? ».** Pourquoi un vacuostat ? Pour contrôler la prise. Pourquoi contrôler la prise ? Pour saisir le carton. Pourquoi saisir le carton ? Pour constituer la palette. La chaîne remonte à FP1 sans rupture.
+**Étape 4, vérifier par « pourquoi ? ».** Pourquoi un vacuostat ? Pour contrôler la prise. Pourquoi contrôler la prise ? Pour saisir le carton. Pourquoi saisir le carton ? Pour constituer la palette. La chaîne remonte à FP1 sans rupture.
 
-**Étape 5 — Chiffrer les branches sensibles.** La règle 4 donne le nombre de ventouses :
+**Étape 5, chiffrer les branches sensibles.** La règle 4 donne le nombre de ventouses :
 
 $$n \geq \frac{s\,m\,(g + a)}{\Delta p \times S} = \frac{355{,}4}{117{,}8} \approx 3{,}02$$
 
@@ -250,7 +279,7 @@ On retient 4 ventouses. La règle 5 donne un cycle de 2,2 s pour 2,5 s disponibl
 - **Résultat.** 9 solutions, 4 ventouses de 50 mm, marge de cycle $2{,}5 - 2{,}2 = 0{,}3$ s.
 - **Interprétation.** Le FAST de FP1 est complet et chiffré : l'intégrateur peut lancer les plans du préhenseur.
 
-Quelques lignes de Python refont les calculs :
+Ce programme refait les calculs. Remplacez la masse, le diamètre et les durées par les vôtres :
 
 ```python run
 import math
@@ -271,10 +300,8 @@ DETECT_AND_PLAN_S = 0.15
 CARTONS_PER_MINUTE = 24
 SECONDS_PER_MINUTE = 60
 
-
 def french(value, decimals=2):
     return f"{value:.{decimals}f}".replace(".", ",")
-
 
 function_count = sum(FUNCTIONS_PER_LEVEL)
 terminal_count = function_count - PARENT_FUNCTIONS
@@ -300,311 +327,329 @@ print(f"Cycle : {french(cycle, 1)} s ; "
 
 # Pièges classiques
 
-> **Piège classique** : écrire une solution dans une case de fonction. « Ventouser le carton » ou « vacuostat » à la place de « contrôler la prise » impose la solution avant de l'avoir choisie.
+> **Piège classique** : écrire une solution dans une case de fonction.
 >
-> La pince à fourche de l'exercice 3 n'aurait jamais été comparée, et la décision n'aurait laissé aucune trace.
+> **Copie fautive.** « FT2 : ventouser le carton. »
 >
-> Moyen de détection : chaque case bleue commence par un verbe à l'infinitif et ne cite aucun composant ; chaque case verte est un nom.
+> **Diagnostic.** La case nomme déjà la ventouse. Personne ne pensera à la fourche, ni à la pince.
+>
+> **Correction.** « FT2 : saisir le carton. » Le mot « ventouse » va dans la dernière colonne.
 
-> **Piège n°2** : confondre « quand ? » et « comment ? ». Placer « déplacer le carton » à droite de « saisir le carton » en fait un moyen de la saisie.
+> **Piège n°2** : mettre à droite ce qui vient après.
 >
-> La lecture « pourquoi ? » montre l'erreur : on ne déplace pas le carton pour le saisir. Ces deux fonctions se suivent dans le temps ; elles sont empilées sous FP1, en FT2 puis FT3.
+> **Copie fautive.** « Saisir le carton » → « déplacer le carton ».
 >
-> Moyen de détection : lire chaque case de droite à gauche avec « pourquoi ? » ; une réponse absurde signale une fonction mal placée.
+> **Diagnostic.** Pourquoi déplace-t-on le carton ? Pas pour le saisir. La lecture de droite à gauche n'a pas de sens.
+>
+> **Correction.** Les deux cases sont empilées sous FP1 : FT2 et FT3.
 
-> **Piège n°3** : dimensionner la branche terminale avec le poids seul. Sans accélération ni coefficient de sécurité, on trouve $n \geq \dfrac{117{,}7}{117{,}8} \approx 1{,}0$, donc une seule ventouse.
+> **Piège n°3** : calculer la force avec le poids seul.
 >
-> Au premier départ rapide, le carton tombe. Sur un carton couvert de poussières d'emballage, un peu d'air fuit aussi, et la dépression baisse.
+> **Copie fautive.** « Le carton pèse 118 N, une ventouse tient 118 N : une ventouse suffit. »
 >
-> Moyen de détection : écrire la force à fournir sous la forme $s\,m\,(g + a)$, et vérifier le seuil du vacuostat (exercice 2).
+> **Diagnostic.** Et quand le robot démarre ? Il tire le carton vers le haut, et la force augmente de moitié.
+>
+> **Correction.** On écrit $s\,m\,(g + a)$, avec l'accélération et le coefficient de sécurité.
+
+> **Piège n°4** : additionner des durées qui se superposent.
+>
+> **Copie fautive.** « Cycle : $2{,}2 + 0{,}15 = 2{,}35$ s, avec la détection. »
+>
+> **Diagnostic.** La détection se fait pendant le retour du bras. Elle ne retarde rien.
+>
+> **Correction.** Gestes qui se suivent : on additionne. Gestes en même temps : on garde le plus long.
+
+> **Piège n°5** : effacer la solution refusée.
+>
+> **Copie fautive.** La pompe à vide disparaît du diagramme.
+>
+> **Diagnostic.** Dans deux ans, quelqu'un la proposera de nouveau, et l'on refera l'étude.
+>
+> **Correction.** On la garde en pointillés, avec une ligne : « écartée : air à 6 bar déjà présent ».
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La branche « amener les cartons » et son accumulation
+## Exercice 1 — Fonction ou solution ?
 
-On trace la branche FT1 du FAST de FP1. On dispose des cases suivantes, dans le désordre : « butée », « accumuler les cartons », « détecter le carton », « convoyeur d'accumulation à rouleaux », « arrêter le carton », « capteur de présence ».
+**Difficulté : 1/5**
 
-Le robot peut s'arrêter jusqu'à 30 s, le temps que l'opérateur réarme un défaut de prise. Pendant ce temps, la ligne 3 continue de livrer. Au nouveau format, les cartons arrivent à 24 cartons/min et mesurent 400 mm dans le sens du convoyage.
+Voici six cases de la branche « amener le carton », en désordre : « butée », « accumuler les cartons », « détecter le carton », « convoyeur à rouleaux », « arrêter le carton », « capteur de présence ».
 
-1. Classez les cases en fonctions et en solutions, puis tracez la branche FT1.
-2. Calculez la longueur d'accumulation que le convoyeur doit offrir.
-
-**Solution**
-
-Les fonctions sont les trois cases qui commencent par un verbe : FT11 accumuler les cartons, FT12 arrêter le carton, FT13 détecter le carton. Les solutions, dans le même ordre, sont le convoyeur d'accumulation à rouleaux, la butée et le capteur de présence.
-
-Pendant 30 s, il arrive $24 \times 30 / 60 = 12$ cartons. Mis bout à bout, ils occupent $12 \times 0{,}4 = 4{,}8$ m. Le convoyeur doit offrir au moins 4,8 m d'accumulation.
-
-::: demonstration
-
-**Données.** Arrêt de $t = 30$ s ; cadence $c_c = 24$ cartons/min ; longueur d'un carton $\ell = 0{,}4$ m.
-
-**On cherche.** La longueur d'accumulation $L$.
-
-**Raisonnement.** Démonstration directe : on compte les cartons arrivés pendant l'arrêt, puis on les aligne sur le convoyeur.
-
-**Étape 1, la relation.** Les cartons arrivent à cadence constante ; ils se rangent bout à bout, sans écart, sur le convoyeur d'accumulation :
-
-$$L = c_c \times \frac{t}{60} \times \ell$$
-
-**Étape 2, le calcul.** On détaille l'application numérique.
-
-:::: calcul Longueur d'accumulation
-- [2] On compte d'abord les cartons arrivés pendant l'arrêt :
-
-  $$N = c_c \times \frac{t}{60}$$
-
-- [4] La cadence est en cartons par minute et l'arrêt en secondes : on divise $t$ par 60 pour l'exprimer en minutes, $\dfrac{30}{60} = 0{,}5$ min.
-- [3] Application numérique : $N = 24 \times 0{,}5 = 12$ cartons.
-- [3] Les cartons sont bout à bout, donc la longueur est le produit du nombre de cartons par la longueur d'un carton : $L = N \times \ell$.
-- [4] Application numérique, avec $\ell = 400$ mm $= 0{,}4$ m : $L = 12 \times 0{,}4$.
-- [1] Résultat :
-
-  $$L = 4{,}8\ \text{m}$$
-
-::::
-
-**Conclusion.** Le convoyeur d'accumulation doit offrir au moins 4,8 m pour absorber un arrêt de 30 s au nouveau format.
-
-:::
-
-```python run
-STOP_S = 30
-CARTONS_PER_MINUTE = 24
-CARTON_LENGTH_M = 0.4
-SECONDS_PER_MINUTE = 60
-
-stop_minutes = STOP_S / SECONDS_PER_MINUTE
-carton_count = CARTONS_PER_MINUTE * stop_minutes
-length = carton_count * CARTON_LENGTH_M
-print(f"Cartons arrivés pendant l'arrêt : {carton_count:.0f}")
-print(f"Longueur d'accumulation : {length:.1f} m".replace(".", ","))
-```
-
-## Exercice 2 — Régler le vacuostat de la branche FT23
-
-Le préhenseur porte 4 ventouses de diamètre 50 mm. Le vacuostat de FT23 (contrôler la prise) doit arrêter le robot si la dépression devient trop faible pour tenir le carton de 12 kg. On garde $s = 2$, $g = 9{,}81$ m/s² et $a = 5$ m/s².
-
-1. Calculez la dépression minimale $\Delta p_{\min}$ qui tient encore le carton.
-2. Proposez un seuil de réglage pour le vacuostat, sachant que la dépression nominale vaut 0,6 bar.
+1. Trier les fonctions et les solutions. À quoi les reconnaît-on ?
+2. Relier chaque fonction à sa solution.
+3. Un collègue ajoute « détection ». Que lui dire ?
 
 **Solution**
 
-Il faut $4 \times \Delta p \times S \geq 355{,}4$ N, avec $S \approx 1{,}963 \times 10^{-3}$ m². On en tire $\Delta p_{\min} \approx 45\,260$ Pa, soit environ 0,45 bar.
+1. Les fonctions commencent par un verbe. Les solutions sont des noms.
 
-Contre-calcul : il ne faut que 3,02 ventouses sur 4, donc la dépression peut baisser dans le même rapport, $0{,}6 \times 3{,}02 / 4 \approx 0{,}45$ bar.
+2. Les trois branches :
 
-On règle le vacuostat à 0,5 bar. Ce seuil est au-dessus de 0,45 bar, donc le robot s'arrête avant que le carton ne glisse. Il reste sous 0,6 bar, donc une petite fuite sur un carton poussiéreux ne déclenche pas d'arrêt inutile.
+| Fonction | Solution |
+|---|---|
+| FT11 accumuler les cartons | convoyeur à rouleaux |
+| FT12 arrêter le carton | butée |
+| FT13 détecter le carton | capteur de présence |
 
-::: demonstration
+3. « Détection » n'est ni l'un ni l'autre : ce n'est pas un verbe, et l'on ne peut pas l'acheter. Il faut choisir entre l'action et la pièce.
 
-**Données.** $n = 4$ ventouses, $d = 0{,}05$ m, $m = 12$ kg, $g = 9{,}81$ m/s², $a = 5$ m/s², $s = 2$ ; dépression nominale $0{,}6$ bar.
+## Exercice 2 — Trouver la case mal placée
 
-**On cherche.** La dépression minimale $\Delta p_{\min}$, puis un seuil de réglage.
+**Difficulté : 2/5**
 
-**Raisonnement.** Démonstration directe : on écrit la condition de maintien de la règle 4, puis on isole $\Delta p$.
+Voici le FAST d'un distributeur de savon, lu de gauche à droite :
 
-**Étape 1, la condition.** Les 4 ventouses doivent fournir la force à tenir, multipliée par le coefficient de sécurité :
+- distribuer du savon **→** détecter la main **→** capteur infrarouge ;
+- distribuer du savon **→** doser le savon **→** pompe ;
+- distribuer du savon **→** stocker le savon **→** prévenir que le savon manque **→** voyant.
 
-$$n \times \Delta p \times S \geq s\,m\,(g + a)$$
-
-**Étape 2, la résolution.** On isole $\Delta p$ pas à pas.
-
-:::: calcul Dépression minimale
-- [3] Surface d'une ventouse, disque de diamètre $d$ : $S = \dfrac{\pi d^2}{4} = \dfrac{\pi \times 0{,}05^2}{4} \approx 1{,}963 \times 10^{-3}$ m².
-- [3] Force à tenir : $s\,m\,(g + a) = 2 \times 12 \times (9{,}81 + 5) = 2 \times 12 \times 14{,}81 \approx 355{,}4$ N.
-- [2] La condition devient :
-
-  $$4 \times 1{,}963 \times 10^{-3} \times \Delta p \geq 355{,}4$$
-
-- [4] On calcule le coefficient de $\Delta p$ : $4 \times 1{,}963 \times 10^{-3} = 7{,}854 \times 10^{-3}$ m².
-- [4] On divise les deux membres par $7{,}854 \times 10^{-3}$, qui est positif : le sens de l'inégalité ne change pas.
-
-  $$\Delta p \geq \frac{355{,}4}{7{,}854 \times 10^{-3}}$$
-
-- [4] Application numérique, avec la force non arrondie $355{,}44$ N : $\dfrac{355{,}44}{7{,}854 \times 10^{-3}} \approx 45\,256$ Pa, et $1$ bar $= 100\,000$ Pa.
-- [1] Résultat :
-
-  $$\Delta p_{\min} \approx 45\,260\ \text{Pa} \approx 0{,}45\ \text{bar}$$
-
-::::
-
-**Étape 3, le seuil.** Or $0{,}45 < 0{,}5 < 0{,}6$ bar : un seuil de 0,5 bar arrête le robot avant la perte de prise, sans gêner le fonctionnement nominal.
-
-**Conclusion.** La dépression minimale vaut environ 0,45 bar ; on règle le vacuostat à 0,5 bar.
-
-:::
-
-```python run
-import math
-
-CUPS = 4
-CUP_DIAMETER_M = 0.05
-CARTON_MASS_KG = 12
-GRAVITY = 9.81
-LIFT_ACCELERATION = 5
-SAFETY_FACTOR = 2
-PA_PER_BAR = 100_000
-NOMINAL_BAR = 0.6
-SWITCH_BAR = 0.5
-
-
-def french(value, decimals):
-    return f"{value:.{decimals}f}".replace(".", ",")
-
-
-cup_area = math.pi * CUP_DIAMETER_M ** 2 / 4
-needed_force = SAFETY_FACTOR * CARTON_MASS_KG * (GRAVITY + LIFT_ACCELERATION)
-total_area = CUPS * cup_area
-min_drop_pa = needed_force / total_area
-min_drop_bar = min_drop_pa / PA_PER_BAR
-threshold_ok = min_drop_bar < SWITCH_BAR < NOMINAL_BAR
-
-print(f"Dépression minimale : {min_drop_pa:,.0f} Pa".replace(",", " ")
-      + f", soit {french(min_drop_bar, 2)} bar")
-verdict = "convenable" if threshold_ok else "à revoir"
-print(f"Seuil de {french(SWITCH_BAR, 1)} bar {verdict}")
-```
-
-## Exercice 3 — Ventouses ou pince à fourche ? (exercice pivot : décision)
-
-L'intégrateur propose deux façons de réaliser FT2, « saisir le carton ». Le robot a une charge utile de 40 kg ; le carton actuel pèse 12 kg ; au nouveau format, il faut un cycle d'au plus 2,5 s.
-
-Le cahier des charges fonctionnel fixe cette cadence avec la flexibilité F0 : aucun écart n'est accepté (voir [Critères, niveaux et flexibilité](../fil-1-analyse-besoin/criteres-niveaux-flexibilite.md)).
-
-- **Option A, maintenir par le dessus.** Générateur de vide, 4 ventouses de 50 mm, vacuostat. Préhenseur de 15 kg. Saisir : 0,65 s ; déposer : 0,35 s.
-- **Option B, porter par le dessous.** Fourche à dents glissée sous le carton, presseur à vérin, capteur dans la pince. Préhenseur de 24 kg. Saisir : 1,00 s ; déposer : 0,70 s, retrait de la fourche compris.
-
-Dans les deux cas, le déplacement prend 0,60 s à l'aller et 0,60 s au retour.
-
-1. Tracez le FAST de FT2 avec les deux options séparées par « ou ».
-2. Calculez, pour chaque option, la charge portée par le robot et le temps de cycle.
-3. Choisissez une option et justifiez par les chiffres.
+1. Lire chaque branche avec « pourquoi ? ».
+2. Quelle case est mal placée ? La corriger.
+3. La pompe fait défaut. Quelle fonction est touchée ?
 
 **Solution**
 
-![FAST de la fonction FT2, saisir le carton, avec deux alternatives : maintenir le carton par le dessus (générateur de vide Venturi, 4 ventouses de 50 mm, vacuostat ; préhenseur de 15 kg, cycle 2,2 s) ou porter le carton par le dessous (fourche à dents, presseur à vérin, capteur dans la pince ; préhenseur de 24 kg, cycle 2,9 s, au-dessus de 2,5 s)](img/fast-pivot.svg)
+1. Pourquoi un capteur ? Pour détecter la main, pour distribuer du savon : cela marche. Pourquoi une pompe ? Pour doser, pour distribuer : cela marche. Pourquoi prévenir que le savon manque ? Pour le **stocker** ? Non.
+
+2. « Prévenir que le savon manque » remonte d'un rang, à côté de « stocker le savon ». Et « stocker » n'a plus de solution : il manque le réservoir.
+
+3. « Doser le savon », donc « distribuer du savon » : le distributeur ne sert plus. Si c'était le voyant, on aurait encore du savon.
+
+## Exercice 3 — Combien de cartons en attente ?
+
+**Difficulté : 2/5**
+
+Le robot peut s'arrêter 30 s, le temps de réarmer un défaut. La ligne 3 continue à 24 cartons/min. Chaque carton mesure 400 mm.
+
+1. Combien de cartons arrivent pendant l'arrêt ?
+2. Quelle longueur de convoyeur faut-il pour la branche FT11 ?
+3. Le convoyeur proposé mesure 6 m. Quelle durée d'arrêt supporte-t-il ?
+
+**Solution**
+
+1. 30 s valent une demi-minute : $24 \times 0{,}5 = 12$ cartons.
+
+2. $12 \times 0{,}4 = 4{,}8$ m.
+
+3. Il contient $6/0{,}4 = 15$ cartons, soit $15/24 = 0{,}625$ min, environ 37 s.
+
+**À retenir.** 37 s, c'est court. Si l'opérateur est souvent à l'autre bout de l'atelier, on demande un convoyeur plus long ou un signal sonore.
+
+## Exercice 4 — Régler le contrôle de la prise
+
+**Difficulté : 3/5**
+
+Le vacuostat mesure la dépression et arrête le robot si elle devient trop faible. Le préhenseur a 4 ventouses de 50 mm, de surface $S \approx 1{,}963 \times 10^{-3}$ m² chacune. La force à fournir est de 355,4 N.
+
+1. Écrire, en symboles, la dépression minimale.
+2. La calculer, en bars.
+3. La dépression normale est de 0,6 bar. Où placer le seuil ?
+4. Que se passe-t-il avec un seuil à 0,58 bar ? À 0,40 bar ?
+
+**Solution**
+
+1. Les $n$ ventouses doivent fournir la force $F_{\text{tot}}$, donc :
+
+$$\Delta p_{\min} = \frac{F_{\text{tot}}}{n\,S}$$
+
+2. $355{,}4/(4 \times 1{,}963 \times 10^{-3}) \approx 45\,260$ Pa, soit 0,45 bar.
+
+3. Entre 0,45 et 0,6 bar : **0,5 bar** laisse de la place des deux côtés.
+
+4. À 0,58 bar, la moindre fuite sur un carton poussiéreux arrête la ligne pour rien. À 0,40 bar, l'alarme arrive trop tard : le coefficient de sécurité n'est déjà plus tenu.
+
+## Exercice 5 — Ventouses ou fourche ?
+
+**Difficulté : 4/5**
+
+L'intégrateur propose deux solutions pour FT2, « saisir le carton ». Le robot porte 40 kg au plus, le carton pèse 12 kg, et le cycle doit durer au plus 2,5 s (niveau F0).
+
+| | Option A : ventouses, par le dessus | Option B : fourche, par le dessous |
+|---|---|---|
+| Masse du préhenseur | 15 kg | 24 kg |
+| Saisir | 0,65 s | 1,00 s |
+| Déposer | 0,35 s | 0,70 s |
+| Aller, puis retour | 0,60 s chacun | 0,60 s chacun |
+
+1. Calculer la masse portée et le cycle de chaque option.
+2. Laquelle choisir ?
+3. Dans quel cas la fourche deviendrait-elle intéressante ?
+
+**Solution**
+
+1. Les gestes se suivent, donc on additionne :
+
+| | Masse portée | Cycle |
+|---|---|---|
+| A | $15 + 12 = 27$ kg | $0{,}65 + 0{,}60 + 0{,}35 + 0{,}60 = 2{,}2$ s |
+| B | $24 + 12 = 36$ kg | $1{,}00 + 0{,}60 + 0{,}70 + 0{,}60 = 2{,}9$ s |
+
+2. **L'option A.** Les deux masses passent, mais B dépasse 2,5 s : elle ne ferait que $60/2{,}9 \approx 20{,}7$ cartons/min, pour 24 demandés.
+
+3. Si les cartons devenaient ouverts, troués ou très poreux : les ventouses ne tiendraient plus. On garde donc B en pointillés, avec cette raison.
+
+![FAST de FT2, saisir le carton : option A par le dessus (générateur de vide, ventouses, vacuostat, cycle 2,2 s, retenue) ou option B par le dessous (fourche, presseur, capteur, cycle 2,9 s, écartée)](img/fast-pivot.svg)
 
 **Sur le schéma.**
 
-- **Case violette.** FT2, la fonction à réaliser, placée à gauche : elle joue ici le rôle de racine.
-- **Rond orange « ou ».** Il sépare les deux options : une seule sera construite.
-- **Cases bleues et vertes.** Chaque option a trois fonctions, et une solution par fonction.
-- **Cadre bleu.** Option A : 27 kg portés, cycle de 2,2 s, retenue.
-- **Cadre rouge.** Option B : 36 kg portés, cycle de 2,9 s, écartée.
-- **Interprétation.** Les deux branches remplissent la même fonction ; seuls les chiffres les départagent.
+- **Rond orange « ou ».** Une seule des deux branches sera construite.
+- **Cadres de droite.** Les chiffres qui ont servi à choisir.
+- **Interprétation.** Le diagramme garde la trace du choix et de sa raison.
 
-Option A : le robot porte $15 + 12 = 27$ kg, soit 67,5 % de sa charge utile ; le cycle vaut 2,2 s. Option B : il porte $24 + 12 = 36$ kg, soit 90 % ; le cycle vaut 2,9 s.
+## Exercice 6 — Gagner deux dixièmes
 
-L'option B dépasse les 2,5 s du nouveau format : elle ne donnerait que $60 / 2{,}9 \approx 20{,}7$ cartons/min, au lieu de 24. On retient l'option A. Dans le FAST de FP1, l'option B restera en pointillés, avec la raison de son rejet.
+**Difficulté : 4/5**
 
-::: demonstration
+Le cycle dure 2,2 s. L'intégrateur voudrait descendre à 2,0 s. Il propose trois changements :
 
-**Données.** Charge utile $C_u = 40$ kg ; carton $m = 12$ kg ; temps disponible $t_d = 2{,}5$ s. Option A : préhenseur 15 kg, saisir 0,65 s, déposer 0,35 s. Option B : préhenseur 24 kg, saisir 1,00 s, déposer 0,70 s. Déplacement : 0,60 s à l'aller et au retour.
+- **a.** mettre le vide en route pendant la descente : « saisir » passe de 0,65 à 0,55 s ;
+- **b.** accélérer plus fort, à 8 m/s² au lieu de 5 : l'aller et le retour passent de 0,60 à 0,55 s ;
+- **c.** un capteur deux fois plus rapide : la détection passe de 0,15 à 0,07 s.
 
-**On cherche.** La charge portée et le cycle de chaque option, puis le choix.
+1. Quel changement ne sert à rien ? Pourquoi ?
+2. Le changement b est-il possible avec 4 ventouses de 117,8 N ?
+3. Quelle accélération maximale ces 4 ventouses supportent-elles ?
+4. Calculer le cycle avec a et b, puis la marge au nouveau format.
 
-**Raisonnement.** Raisonnement par disjonction de cas : l'option A, puis l'option B ; ces deux cas couvrent toutes les propositions de l'intégrateur.
+**Solution**
 
-**Étape 1, la relation.** Les branches saisir, déplacer et déposer se suivent ; le retour se fait en même temps que la détection, plus courte. On additionne donc :
+1. **Le changement c.** La détection se fait pendant le retour, qui est plus long. Elle n'est pas sur le chemin qui fixe la durée.
 
-$$T = t_{\text{saisir}} + t_{\text{aller}} + t_{\text{déposer}} + t_{\text{retour}}$$
+2. La force à fournir vaut $2 \times 12 \times (9{,}81 + 8) \approx 427$ N. Les 4 ventouses donnent $4 \times 117{,}8 \approx 471$ N. **Oui**, de justesse.
 
-**Étape 2, les deux cas.** On calcule chaque option et on la compare aux deux limites.
+3. On cherche $a$ dans $n\,F = s\,m\,(g + a)$ :
 
-:::: calcul Charge et cycle des deux options
-- [3] Cas A, charge portée : $15 + 12 = 27$ kg, et $\dfrac{27}{40} = 0{,}675$, soit 67,5 % de la charge utile.
-- [3] Cas A, cycle : $T_A = 0{,}65 + 0{,}60 + 0{,}35 + 0{,}60 = 2{,}20$ s.
-- [4] On compare au temps disponible : $2{,}20 \leq 2{,}5$ s, avec une marge de $2{,}5 - 2{,}20 = 0{,}30$ s.
-- [3] Cas B, charge portée : $24 + 12 = 36$ kg, et $\dfrac{36}{40} = 0{,}90$, soit 90 % de la charge utile.
-- [3] Cas B, cycle : $T_B = 1{,}00 + 0{,}60 + 0{,}70 + 0{,}60 = 2{,}90$ s.
-- [4] On compare : $2{,}90 > 2{,}5$ s ; la cadence possible vaut $\dfrac{60}{2{,}90} \approx 20{,}7$ cartons/min, moins que 24.
-- [4] Les deux options restent sous la charge utile, car $27 \leq 40$ et $36 \leq 40$ : la charge ne les départage pas.
-- [1] Résultat :
+$$a = \frac{n\,F}{s\,m} - g \approx 9{,}8 \text{ m/s}^2$$
 
-  $$T_A = 2{,}2\ \text{s} \leq 2{,}5\ \text{s} < T_B = 2{,}9\ \text{s}$$
+4. $0{,}55 + 0{,}55 + 0{,}35 + 0{,}55 = 2{,}0$ s. La marge passe à $2{,}5 - 2{,}0 = 0{,}5$ s, soit 20 % au lieu de 12 %.
 
-::::
+**À retenir.** Gagner du temps sur une branche coûte parfois sur une autre. Ici, le temps se paie en force de ventouse : on refait donc les **deux** calculs.
 
-**Étape 3, la décision.** Or le critère de cadence au nouveau format est de flexibilité F0, donc non négociable : l'option B est éliminée, l'option A tient le critère.
+## Exercice 7 — Et si une ventouse lâche ? (exercice pivot : fonction carré)
 
-**Conclusion.** On retient l'option A, par ventouses : 27 kg portés, cycle de 2,2 s et marge de 0,3 s ; la pince à fourche, à 2,9 s, est écartée.
+**Difficulté : 5/5**
 
-:::
+Le bord d'une ventouse se déchire : elle ne tient plus rien. Un clapet isole sa conduite, donc les autres gardent leur dépression de 0,6 bar. Le carton pèse 12 kg et le robot accélère à 5 m/s².
+
+1. Exprimer, en symboles, le coefficient de sécurité réel $s$ avec $n$ ventouses de diamètre $d$.
+2. Le calculer pour 4, 3, 2 et 1 ventouses de 50 mm.
+3. Le carton tombe-t-il avec 3 ventouses ? La règle $s = 2$ est-elle tenue ?
+4. On double le diamètre. Par combien le coefficient est-il multiplié ?
+5. Quel diamètre garde $s \geq 2$ avec une ventouse perdue ?
+6. Les ventouses du commerce font 50, 60 ou 80 mm. Laquelle choisir ? Elles sont à 75 mm de l'axe du carton, et le futur carton a une demi-largeur de 120 mm.
+
+**Rappel.** [Fonctions de référence](../../mathematiques/fil-1-linearite/fonctions-reference-second-degre.md) : la surface d'un disque varie comme le **carré** de son diamètre.
+
+**Solution**
+
+1. Le coefficient est la force disponible divisée par la force nécessaire :
+
+$$s = \frac{n\,\Delta p\,\pi d^2}{4\,m\,(g + a)}$$
+
+2. La force nécessaire vaut $12 \times 14{,}81 \approx 177{,}7$ N :
+
+| Ventouses | Force | Coefficient |
+|---|---|---|
+| 4 | 471 N | 2,65 |
+| 3 | 353 N | **1,99** |
+| 2 | 236 N | 1,33 |
+| 1 | 118 N | 0,66 |
+
+3. Non, il ne tombe pas : il faudrait passer sous 1, donc n'avoir plus qu'une ventouse. Mais la règle n'est plus tenue, de très peu.
+
+4. Par **4**, car $(2d)^2 = 4d^2$.
+
+5. On isole $d$ dans la formule, avec $n = 3$ et $s = 2$ :
+
+$$d = \sqrt{\frac{4\,s\,m\,(g + a)}{3\,\pi\,\Delta p}} \approx 50{,}1 \text{ mm}$$
+
+6. 50 mm est juste trop petit. Avec **60 mm**, on obtient 2,86 pour 3 ventouses. Le bord est à $75 + 30 = 105$ mm de l'axe : il reste sur le carton. Avec 80 mm, il serait à 115 mm, trop près du bord.
+
+**Décision.** On demande des ventouses de 60 mm. Elles coûtent à peu près le même prix, et une ventouse déchirée n'oblige plus à arrêter la ligne : on la change à la pause.
+
+Ce programme donne le coefficient de sécurité. Remplacez la masse et le diamètre par les vôtres :
 
 ```python run
-PAYLOAD_KG = 40
-CARTON_MASS_KG = 12
-SECONDS_PER_MINUTE = 60
-CARTONS_PER_MINUTE = 24
-MOVE_OUT_S = 0.60
-MOVE_BACK_S = 0.60
-PERCENT = 100
-OPTIONS = {
-    "A (ventouses)": {"gripper_kg": 15, "grasp_s": 0.65, "release_s": 0.35},
-    "B (fourche)": {"gripper_kg": 24, "grasp_s": 1.00, "release_s": 0.70},
-}
+from math import pi
 
+PRESSURE_PA = 60_000
+MASS_KG = 12
+ACCELERATION = 9.81 + 5
 
-def french(value, decimals):
-    return f"{value:.{decimals}f}".replace(".", ",")
+def safety(cups, diameter_mm):
+    """Force disponible divisée par force nécessaire."""
+    area = pi * (diameter_mm / 1000) ** 2 / 4
+    return cups * PRESSURE_PA * area / (MASS_KG * ACCELERATION)
 
-
-available = SECONDS_PER_MINUTE / CARTONS_PER_MINUTE
-for name, option in OPTIONS.items():
-    load = option["gripper_kg"] + CARTON_MASS_KG
-    load_share = load / PAYLOAD_KG * PERCENT
-    cycle = (option["grasp_s"] + MOVE_OUT_S
-             + option["release_s"] + MOVE_BACK_S)
-    rate = SECONDS_PER_MINUTE / cycle
-    kept = cycle <= available and load <= PAYLOAD_KG
-    verdict = "retenue" if kept else "écartée"
-    print(f"Option {name} : {load} kg ({french(load_share, 1)} %), "
-          f"cycle {french(cycle, 1)} s, "
-          f"{french(rate, 1)} cartons/min -> {verdict}")
+for diameter in (50, 60, 80):
+    four, three = safety(4, diameter), safety(3, diameter)
+    line = f"{diameter} mm : {four:.2f} avec 4, {three:.2f} avec 3"
+    print(line.replace(".", ","))
 ```
+
+![Exercice 7 : coefficient de sécurité selon le diamètre, avec 4 ou 3 ventouses ; à 50 mm, 3 ventouses donnent 1,99, juste sous la limite de 2 ; à 60 mm, 2,86](img/fast-ex-ventouses.svg)
+
+**Sur le graphe.**
+
+- **Courbes.** Elles montent de plus en plus vite : c'est l'effet du carré.
+- **Point rouge.** À 50 mm et 3 ventouses, on est juste sous la limite.
+- **Interprétation.** Dix millimètres de plus suffisent à supporter une ventouse perdue.
 
 # Ce qu'il faut retenir
 
-- Le diagramme FAST relie une fonction de service aux fonctions techniques, puis aux solutions constructives.
+## Cinq questions pour vérifier
 
-- On le lit « comment ? » vers la droite, « pourquoi ? » vers la gauche, « quand ? » verticalement.
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- Une fonction s'écrit avec un verbe à l'infinitif, une solution avec un nom ; une seule solution par branche terminale.
+1. Dans quel sens lit-on « comment ? » : vers la droite ou vers la gauche ?
+2. « Arrêter le carton » : fonction ou solution ?
+3. Deux cases sont empilées sous le même parent, sans le mot « ou ». Faut-il les deux ? Répondez par oui ou non et justifiez.
+4. Deux gestes durent 0,6 s et 0,2 s, en même temps. Quelle durée compte-t-on ?
+5. Le calcul donne au moins 3,02 ventouses. Combien en met-on ?
 
-- « Ou » sépare des alternatives ; on garde l'alternative écartée en pointillés, avec sa raison.
+**Solution**
 
-- Chaque branche terminale se chiffre : force de la ventouse, nombre de ventouses.
+1. **Vers la droite.** À revoir : [Règle 1](#regle-1-demander-comment-puis-pourquoi).
+2. **Une fonction.** Elle commence par un verbe. À revoir : [Règle 3](#regle-3-ecrire-un-verbe-pour-une-fonction-un-nom-pour-une-solution).
+3. **Oui.** Sans « ou », les cases empilées sont toutes nécessaires. À revoir : [Règle 2](#regle-2-lire-de-haut-en-bas-et-ou-ou).
+4. **0,6 s**, la plus longue. À revoir : [Règle 5](#regle-5-ranger-les-gestes-sur-une-frise).
+5. **4.** Trois ne suffisent pas. À revoir : [Règle 4](#regle-4-chiffrer-le-bout-de-chaque-branche).
 
-  - $\boldsymbol{F = \Delta p \times S}$
+## L'essentiel
 
-  - $\boldsymbol{n \times F \geq s\,m\,(g + a)}$
-
-- Les branches successives ajoutent leurs durées ; les simultanées ne comptent que pour la plus longue.
-
-  - $\boldsymbol{T = \sum t_i \leq t_d = \dfrac{60}{c_c}}$
+- À gauche, la fonction de service. Au milieu, les fonctions techniques. À droite, les solutions.
+- Vers la droite : comment ? Vers la gauche : pourquoi ?
+- Une fonction est un verbe, une solution est un nom.
+- Des cases empilées sont toutes nécessaires, sauf si l'on écrit « ou ».
+- On chiffre le bout de chaque branche. Pour une ventouse :
+  - $\boldsymbol{F = \Delta p \times S}$ et $\boldsymbol{n \times F \geq s\,m\,(g + a)}$
+- Image mentale : un enfant curieux. Il demande « comment ? » jusqu'à toucher une pièce, puis « pourquoi ? » jusqu'à revenir au besoin.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Descendre de la fonction de service au composant | poser « comment ? » vers la droite | Règle 1 |
-| Vérifier qu'une case est bien placée | poser « pourquoi ? » vers la gauche | Règle 1 |
-| Ranger des fonctions de même rang | « quand ? », « et », « ou » | Règle 2 |
-| Écrire une case | verbe à l'infinitif (fonction), nom (solution) | Règle 3 |
-| Repérer une fonction trop large | deux solutions sur une même branche terminale | Règle 3 |
-| Calculer la force d'une ventouse | $F = \Delta p \times S$, $S = \pi d^2 / 4$ | Règle 4 |
-| Calculer le nombre de ventouses | $n \geq s\,m\,(g + a) / F$, arrondi à l'entier supérieur | Règle 4 |
-| Vérifier le temps de cycle | somme des branches successives, comparée à $60 / c_c$ | Règle 5 |
-| Choisir entre deux alternatives | chiffrer chaque branche « ou » sur les critères F0 | Exercice 3 |
+| Aller du besoin à la pièce | répéter « comment ? » vers la droite | Règle 1 |
+| Vérifier une case | lire « pourquoi ? » vers la gauche ; réponse absurde : case mal placée | Règle 1, exercice 2 |
+| Montrer un choix | écrire « ou », garder l'option refusée en pointillés | Règle 2 |
+| Écrire une case | verbe à l'infinitif pour une fonction, nom pour une solution | Règle 3 |
+| Calculer la force d'une ventouse | dépression (Pa) × surface (m²) | Règle 4 |
+| Choisir le nombre de ventouses | sécurité × masse × (pesanteur + accélération) ÷ force d'une ventouse, puis arrondir au-dessus | Règle 4 |
+| Calculer un temps de cycle | additionner ce qui se suit, garder le plus long de ce qui se superpose | Règle 5 |
+| Gagner du temps | agir seulement sur les gestes qui fixent la durée | Exercice 6 |
+| Tester une panne | refaire le calcul avec une pièce en moins | Exercice 7 |
 
 # Ressources et liens
 
-- [Le diagramme FAST en analyse fonctionnelle](https://www.youtube.com/results?search_query=diagramme+FAST+analyse+fonctionnelle)
-- [Fonctions techniques et solutions constructives](https://www.youtube.com/results?search_query=fonction+technique+solution+constructive+FAST)
-- [Calculer la force de maintien d'une ventouse](https://www.youtube.com/results?search_query=calcul+force+ventouse+d%C3%A9pression+pr%C3%A9henseur)
-- [Générateur de vide à effet Venturi](https://www.youtube.com/results?search_query=g%C3%A9n%C3%A9rateur+de+vide+venturi+fonctionnement)
+## Sources du cours
+
+- [Fabien Audry, *La démarche d'analyse fonctionnelle*, académie de Versailles, 2010 (PDF)](https://sti.ac-versailles.fr/IMG/pdf/Analyse_fonctionnelle_2010.pdf) : fonction technique, lecture du FAST et sens du mot « quand ».
+
+## Vidéos et liens
+
+- [Vidéos : le diagramme FAST (YouTube)](https://www.youtube.com/results?search_query=diagramme+FAST+analyse+fonctionnelle)
+- [Vidéos : force de maintien d'une ventouse (YouTube)](https://www.youtube.com/results?search_query=calcul+force+ventouse+d%C3%A9pression+pr%C3%A9henseur)
 - [NF EN 12973, management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-12973/value-management/fa164076/84790)
-- [NF EN 1325, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)
+- [NF EN 1325, avril 2014, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)
