@@ -6,27 +6,41 @@ classe: BAC+1
 filiere: [BUT]
 tags: [transversal, cycle-de-vie, fondamentaux]
 ordre: 1
-resume: Les quatre phases universelles d'un projet, de la première idée au bilan de fin : ce qui s'y fait, ce qui s'y décide, qui entre et qui sort de l'équipe. Ce chapitre pose le vocabulaire (projet, programme, portefeuille, phase, jalon, livrable) sur lequel tout le fil prédictif se construit.
+resume: Les quatre phases d'un projet, du besoin au bilan, et les jalons où l'on décide de continuer, de recadrer ou d'arrêter. Le cours apprend aussi à chiffrer une équipe, une erreur trouvée tard et les options d'une décision.
 ---
 
-> **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : PMBOK (domaines de focalisation)** · **Vient de** : aucun cours — c'est le premier maillon du fil ; la différence projet / programme / portefeuille y est posée en texte, sans prérequis · **Sert à** : [Cycle en V](cycle-en-v.md), [Waterfall et chemin critique](waterfall-chemin-critique.md)
+> **Fil rouge 1 (prédictif & gouvernance)** · **Point de départ du fil** · **Sert à** : [Cycle en V](cycle-en-v.md), [Waterfall et chemin critique](waterfall-chemin-critique.md)
 >
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.09 « Organisation et pilotage industriel » (conduite de projet, phases et jalons) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025) et ISO 21502:2020
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.09 « Organisation et pilotage industriel », partie gestion de projet et indicateurs (travail en équipe, planification, ressources, charge et capacité) ; guides du métier : ISO 21502:2020 et PMBOK Guide, 8e édition (Project Management Institute, 2025)
+
+**À la fin de ce cours, vous saurez :**
+
+- distinguer une phase, un jalon et un livrable, et mesurer les jalons tenus (exercices 1 et 2) ;
+- suivre le budget engagé et dire ce qu'il reste à décider (exercice 3) ;
+- chiffrer l'intérêt de trouver une erreur tôt, et dire jusqu'où ce calcul est fiable (exercice 4) ;
+- calculer la charge d'une équipe qui grossit puis se réduit (exercice 5) ;
+- comparer les options d'un jalon avec leur coût espéré (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations servent à approfondir : vous pouvez les passer à la première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
 
-## Qu'est-ce qu'un projet — et ce qui n'en est pas un
+## Ce qui fait un projet
 
-Réapprovisionner l'entrepôt chaque lundi matin est un **fonctionnement récurrent** : la même tâche se répète, sans date de fin, avec des règles qui changent peu. Refondre entièrement cette chaîne logistique est un **projet**. La différence tient en quatre propriétés, et les quatre doivent être réunies :
+Réapprovisionner l'entrepôt chaque lundi matin est un **travail courant** : la même tâche revient, sans date de fin. Construire une nouvelle chaîne logistique est un **projet**. Quatre propriétés le montrent, et il les faut toutes :
 
-- **unicité** : le résultat n'existe pas encore et ne se reproduira pas tel quel — on ne refond pas deux fois la même chaîne logistique ;
-- **dates de début et de fin** : l'effort est borné dans le temps, alors que le réapprovisionnement hebdomadaire n'a pas de fin ;
-- **budget dédié** : des moyens chiffrés, votés pour l'occasion, séparés du budget d'exploitation ;
-- **livrable** : un résultat identifiable que l'on remet à un destinataire — ici une chaîne logistique opérationnelle et sa documentation.
+- **un résultat unique** : il n'existe pas encore, et on ne le refera pas à l'identique ;
+- **un début et une fin** : l'effort s'arrête quand le résultat est remis ;
+- **un budget à lui** : des moyens chiffrés, votés pour l'occasion ;
+- **un livrable** : un résultat précis que l'on remet à quelqu'un.
 
-Sur le terrain, ces quatre propriétés servent d'abord à refuser les faux projets. « Améliorer la logistique » n'est pas un projet : c'est un souhait, sans date, sans budget, sans livrable.
+Le travail courant a lui aussi un budget et des résultats. Ce qui lui manque, c'est le résultat unique et la date de fin.
 
-« Refondre la chaîne logistique de l'usine pour ramener le coût logistique de 14 % à 9 % du chiffre d'affaires, sur 11 mois, pour 480 k€ » en est un : unique, daté, budgété, avec un livrable nommé.
+Ces propriétés servent d'abord à repérer les faux projets. « Améliorer la logistique » est un souhait : pas de date, pas de budget, pas de livrable. « Mettre en service une nouvelle chaîne logistique en 11 mois, pour 480 k€ » est un projet.
 
 ::: facile
 Un **projet** a 4 caractères.
@@ -34,18 +48,28 @@ Son résultat est **unique**.
 Il a une date de début et une date de fin.
 Il a un **budget** à lui.
 Il donne un **livrable** : un résultat qu'on remet à quelqu'un.
-Une tâche qui se répète chaque semaine est un travail courant.
+Une tâche qui revient chaque semaine est un travail courant.
 :::
 
 ## Projet, programme, portefeuille
 
-Trois niveaux d'assemblage coexistent, et les confondre conduit à de mauvais arbitrages.
+On regroupe souvent les projets. Trois niveaux existent :
 
-- **Projet.** La refonte de la chaîne logistique : un effort unique et borné.
-- **Programme.** « Excellence supply chain » coordonne cette refonte, le renouvellement du parc de manutention et la formation des magasiniers. Seule leur coordination produit le bénéfice promis (−3 points de coût logistique) : un logiciel de gestion d'entrepôt (WMS) sans formation ne sert à rien.
-- **Portefeuille.** L'ensemble des projets et programmes que la direction finance et arbitre : le programme supply chain, la refonte du site web professionnel et l'extension de l'atelier d'usinage.
+- **Projet.** Il produit un livrable : ici, la nouvelle chaîne logistique.
+- **Programme.** Il coordonne plusieurs projets liés pour obtenir un bénéfice commun. Le programme « Excellence logistique » réunit la chaîne logistique, le parc de chariots et la formation des magasiniers.
+- **Portefeuille.** Il réunit tous les projets et les programmes entre lesquels la direction répartit l'argent et les personnes.
 
-Quand les ressources manquent, c'est au niveau du portefeuille que l'on choisit ce qui démarre, ce qui attend et ce qui est arrêté.
+Le bénéfice attendu du programme : faire passer le coût logistique de 14 % à 9 % du chiffre d'affaires. Aucun des trois projets n'y arrive seul. Un logiciel de gestion d'entrepôt (WMS, de l'anglais *warehouse management system*) ne sert à rien si personne ne sait l'utiliser.
+
+Un projet n'appartient pas forcément à un programme : la refonte du site web peut entrer directement dans le portefeuille.
+
+![Fiche d'identité du projet (budget 480 k€, durée M0 → M11, livrable : chaîne logistique basculée et dossier d'exploitation, sponsor : direction générale, chef de projet : Laurence Ferreira) et sa place dans les trois niveaux : le portefeuille de la direction contient le programme « Excellence logistique », qui coordonne le projet de refonte de la chaîne logistique, le projet de parc de manutention et le projet de formation](img/cycle-de-vie-fiche.svg)
+
+**Sur le schéma.**
+
+- **À gauche.** Les quatre propriétés du projet, remplies. M0 est le mois du départ, M11 celui du bilan.
+- **À droite.** Les trois niveaux emboîtés. Le projet de ce cours est dans le programme, qui est dans le portefeuille.
+- **Interprétation.** Quand l'argent manque, c'est au niveau du portefeuille que l'on choisit ce qui démarre, ce qui attend et ce qui s'arrête.
 
 ::: facile
 Un **projet** donne un livrable.
@@ -54,222 +78,359 @@ Un **portefeuille** regroupe tous les projets et programmes d'une entreprise.
 La direction choisit dans le portefeuille où mettre l'argent.
 :::
 
-## Les quatre phases universelles
+## Les quatre phases
 
-Tout projet traverse quatre phases, quelle que soit la méthode qui l'habillera ensuite. Chacune produit l'information qui manque à une décision.
+On ne dépense pas 480 k€ d'un coup sur une idée. On avance par morceaux, et chaque morceau apporte l'information qui manque à la décision suivante. C'est le **cycle de vie** du projet.
 
-- **Phase 1 — Initialisation, cadrage et faisabilité.** Elle transforme un malaise en problème posé : note d'intention, chef de projet nommé, études de faisabilité, scénarios chiffrés. Décision : lancer ou non l'étude détaillée.
-- **Phase 2 — Définition et planification.** Elle décompose le travail en lots, construit le planning, le budget détaillé et le plan de risques. Décision : engager les moyens, c'est-à-dire promettre un délai et un coût.
-- **Phase 3 — Réalisation et suivi.** Elle produit le livrable en mesurant l'écart entre prévu et réalisé. Décision : arbitrer les changements, car le plan ne survit jamais intact au terrain.
-- **Phase 4 — Clôture et bilan.** Elle réceptionne le livrable, le transfère à l'exploitation, chiffre les écarts et capitalise les leçons. Décision : clore ; un projet dont le bilan n'est pas signé n'est pas fini.
+- **Phase 1, cadrage.** On comprend le besoin, on vérifie que c'est faisable, on chiffre des scénarios. Décision : lancer le projet ou non.
+- **Phase 2, planification.** On découpe le travail en lots, on construit le planning, le budget détaillé et la liste des risques. Décision : promettre un délai et un coût.
+- **Phase 3, réalisation.** On produit le livrable et on mesure l'écart entre le prévu et le réel. Décision : mettre en service.
+- **Phase 4, clôture.** On remet le livrable à ceux qui vont l'utiliser, on chiffre les écarts, on note les leçons. Décision : fermer le projet.
 
-Chaque phase se termine par une **décision** prise à un **jalon**, pas par l'écoulement du calendrier :
+Chaque phase finit par un **jalon** : un point de décision. Au premier, la décision s'appelle souvent **GO / NO-GO** : on y va, ou on n'y va pas.
 
 ```mermaid
 flowchart TB
-    A["Phase 1 · Initialisation<br/>et cadrage<br/>besoin, faisabilité, chef de projet"] --> J1{"Jalon GO / NO-GO<br/>décision de la direction"}
-    J1 --> B["Phase 2 · Définition<br/>et planification<br/>lots, planning, budget, risques"]
-    B --> J2{"Jalon : plan approuvé<br/>engagement des moyens"}
-    J2 --> C["Phase 3 · Réalisation<br/>et suivi<br/>faire, mesurer, arbitrer"]
-    C --> J3{"Jalon : bascule<br/>livrable accepté"}
-    J3 --> D["Phase 4 · Clôture<br/>et bilan<br/>transfert, écarts, leçons"]
+    A["Phase 1 · Cadrage<br/>besoin, faisabilité"] --> J1{"Jalon<br/>GO / NO-GO"}
+    J1 -->|"GO"| B["Phase 2 · Planification<br/>lots, planning, budget"]
+    J1 -->|"NO-GO"| X["Arrêt du projet"]
+    B --> J2{"Jalon<br/>plan approuvé"}
+    J2 --> C["Phase 3 · Réalisation<br/>faire, mesurer, arbitrer"]
+    C --> J3{"Jalon<br/>bascule"}
+    J3 --> D["Phase 4 · Clôture<br/>transfert, écarts, leçons"]
+    D --> J4{"Jalon<br/>bilan signé"}
 ```
 
 ![Les quatre phases du projet Technoplast sur 11 mois : bandes bleues proportionnelles aux durées (M0→M3, M3→M5, M5→M10, M10→M11), jalons violets aux frontières (GO / NO-GO à M3, plan approuvé à M5, bascule à M10, bilan à M11), budget de chaque phase inscrit dedans (75, 60, 315 et 30 k€), soit un engagé cumulé de 75, 135, 450 puis 480 k€](img/cycle-de-vie-phases.svg)
 
 **Sur le schéma.**
 
-- **Bandes.** Leurs largeurs sont proportionnelles aux durées : 3, 2, 5 et 1 mois.
+- **Bandes bleues.** Leurs largeurs suivent les durées : 3, 2, 5 et 1 mois.
 - **Budgets.** $75 + 60 + 315 + 30 = 480$ k€.
-- **Interprétation.** La phase 3 est la plus longue et la plus chère : c'est avant elle que les décisions coûtent le moins.
+- **Interprétation.** La phase 3 est la plus longue et la plus chère. C'est avant elle que l'on change d'avis à bas prix.
 
-> **À retenir** : le cycle de vie n'est pas un planning, c'est une succession de décisions.
+Les noms et le nombre des phases varient d'un guide et d'un métier à l'autre : avant-projet, initialisation, déploiement… Le suivi, lui, n'est pas une phase : on mesure et on corrige du début à la fin.
+
+> **À retenir** : le cycle de vie n'est pas un planning, c'est une suite de décisions.
 >
-> Chaque phase existe pour produire l'information qui manque à la décision suivante ; un projet qui « avance » sans franchir de jalon avance peut-être en ligne droite vers un mur.
+> Chaque phase produit l'information qui manque à la décision suivante.
 
 ::: facile
-Tout projet a 4 phases.
-1. On prépare et on vérifie que c'est possible.
+Un projet a souvent 4 phases.
+1. On étudie le besoin et on vérifie que c'est possible.
 2. On planifie.
 3. On réalise.
-4. On clôture.
-À la fin de chaque phase, on prend une **décision** à un **jalon**.
+4. On termine et on fait le bilan.
+À la fin de chaque phase, on prend une **décision**.
+Ce moment s'appelle un **jalon**.
+:::
+
+## Quand ce découpage aide, quand il gêne
+
+Décider par phases suppose que l'on puisse décrire le résultat avant de le construire. Ce n'est pas toujours vrai.
+
+| Situation | Le découpage en quatre phases… | Quoi faire |
+|---|---|---|
+| Usine, bâtiment, machine : revenir en arrière coûte cher | **aide** : on vérifie avant de s'engager | garder les phases et leurs jalons |
+| Appareil soumis à des essais de conformité | **aide**, mais ne dit pas comment prouver | ajouter le [cycle en V](cycle-en-v.md) |
+| Logiciel ou produit nouveau, besoin encore flou | **gêne** : on découvre trop tard que le besoin a changé | livrer par petits morceaux avec [Scrum](../fil-2-agilite/scrum.md) |
+| Une partie connue, une partie incertaine | **aide** pour la partie connue seulement | une [approche hybride](../fil-4-pilotage/hybrides.md) |
+
+Le risque principal s'appelle l'**effet tunnel** : pendant toute la phase 3, le client ne voit rien, et découvre le résultat à la fin. On le réduit avec des jalons intermédiaires où l'on montre quelque chose qui marche.
+
+::: facile
+Les 4 phases marchent bien quand on sait décrire le résultat.
+Exemple : construire un atelier.
+Elles marchent moins bien quand le besoin change souvent.
+Exemple : une application nouvelle.
+Dans ce cas, on livre petit à petit.
+On montre souvent le résultat au client.
 :::
 
 # Les règles et les indicateurs
 
-## Règle 1 — Une phase se ferme sur une décision, pas sur une date
+## Règle 1 : une phase se ferme sur une décision, pas sur une date
 
-Cette règle prévient le jalon fantôme : la réunion où l'on annonce que « la phase est terminée parce que la date est passée », alors que rien ne prouve que le travail est complet.
+Cette règle évite le **jalon fantôme** : la réunion où l'on annonce que « la phase est finie, puisque la date est passée », alors que rien ne prouve que le travail est complet.
 
-Trois objets vivent à la frontière de phase, et les confondre cause la plupart des mauvaises surprises de fin de projet :
+Trois mots se croisent à la fin d'une phase :
 
-- **Phase.** Une plage de temps : une durée, des personnes, un budget.
-- **Livrable.** Un objet produit (document, machine, logiciel), avec un contenu que l'on peut relire et contester.
-- **Jalon.** Un point de décision : une date, des critères d'entrée (le livrable est-il complet et relu ?) et une issue (GO, recadrage, NO-GO).
-
-On franchit un jalon parce que le livrable qui le prouve est prêt, jamais parce que le calendrier arrive.
+- **Phase.** Une durée, avec des personnes et un budget.
+- **Livrable.** Un objet produit (document, machine, logiciel), que l'on peut relire et contester.
+- **Jalon.** Un point de décision, sans durée : une date, des critères et une issue (continuer, recadrer ou arrêter).
 
 ![La frontière de fin de cadrage vue trois fois : la bande bleue de la phase (M0 → M3, une durée), le livrable orange (dossier de cadrage relu et signé, un contenu), le jalon violet GO / NO-GO à M3 (une date et des critères) ; trois cartes à droite résument les trois objets](img/cycle-de-vie-jalon-livrable.svg)
 
 **Sur le schéma.**
 
-- **Même instant.** M3, vu sous trois angles : la phase qui se termine, le livrable qui la prouve, le jalon qui tranche.
+- **Même instant.** À M3, la phase se termine, le livrable la prouve, le jalon tranche.
 - **Question à poser.** « Quel livrable le prouve, et qui l'a relu ? »
-- **Interprétation.** Si la réponse est « aucun » ou « personne », le jalon est fantôme : la décision sera prise plus tard, plus cher, par quelqu'un d'autre.
+- **Interprétation.** Si la réponse est « aucun » ou « personne », la décision sera prise plus tard et plus cher.
 
-## Règle 2 — Le coût de la correction croît d'un facteur 10 par phase
+L'indicateur de cette règle est le **taux de jalons tenus**. Notons $n$ le nombre de jalons déjà franchis et $n_t$ le nombre de ceux qui l'ont été à la date prévue ou avant :
 
-Cette règle prévient l'économie de bout de chandelle : réduire l'étude de cadrage « pour démarrer vite ». Une erreur de besoin commise en phase 1, par exemple un modèle de stock qui ignore les pics saisonniers, coûte d'autant plus cher qu'on la découvre tard.
+$$T = \frac{n_t}{n}$$
 
-En phase 1, on réécrit une note : quatre jours-homme d'ingénieur méthodes à 750 € le jour.
+**Ce que cela représente.**
 
-$$C_1 = 4 \times 750 = 3\,000\ \text{€} = 3\ \text{k€}$$
+- **Données.** Par exemple, 8 jalons franchis, dont 6 à l'heure.
+- **Résultat.** $T = 6/8 = 0{,}75$, soit 75 %. C'est une proportion, sans unité : 1 veut dire que toutes les dates ont été tenues.
+- **Interprétation.** Sous le seuil fixé au départ, on refait le planning des jalons restants au lieu de promettre de rattraper. Le taux ne dit pas quels jalons glissent : il faut aussi regarder la liste.
 
-Chaque phase traversée sans la détecter multiplie ce coût par 10 :
+## Règle 2 : une erreur trouvée tard coûte plus cher
 
-$$C_n = 3 \times 10^{\,n-1}\ \text{k€}$$
+Cette règle évite de bâcler le cadrage « pour démarrer vite ». Prenons une erreur de besoin : le modèle de stock oublie les pics saisonniers. En phase 1, on corrige un document. En phase 3, le logiciel est réglé et les rayonnages sont posés : il faut les reprendre.
 
-- **Phase 2.** On refait le dossier de cadrage, le planning et le budget : 30 k€.
-- **Phase 3.** Le WMS est paramétré et les rayonnages posés : 300 k€.
-- **Phase 4.** L'erreur vit dans l'exploitation (ruptures, pénalités, reprise manuelle) : 3 000 k€.
+On cite souvent la **règle du 1-10-100** : 1 pour corriger tôt, 10 plus tard, 100 à la fin. C'est une image, pas une loi mesurée. En 2004, une équipe de la NASA a comparé trois méthodes de calcul sur des projets aérospatiaux :
 
-La règle du **1-10-100**, telle qu'on la cite d'habitude, en est la version compacte : 1 pour corriger tôt, 10 en cours de réalisation, 100 après la bascule.
-
-![Escalier du coût de correction sur deux panneaux : à l'échelle du budget de 480 k€, les barres 3 k€ et 30 k€ sont invisibles, la barre 300 k€ reste sous la ligne du budget et la barre 3 000 k€ la dépasse de loin ; à droite, un zoom sur les phases 1 et 2 montre 3 k€ puis 30 k€, multipliés par 10](img/cycle-de-vie-cout-escalier.svg)
+![Coût de correction d'une erreur de besoin selon la phase où on la trouve, d'après l'étude de la NASA de 2004, sur une échelle où chaque graduation vaut dix fois la précédente : définition du besoin 1 ; conception de 3 à 8 ; fabrication de 7 à 16 ; essais de 21 à 78 ; exploitation de 29 à plus de 1 500](img/cycle-de-vie-nasa.svg)
 
 **Sur le graphe.**
 
-- **Panneau 1, échelle réelle.** La correction en phase 3 coûte $300/480 = 62{,}5\,\%$ du budget ; en phase 4, $3\,000/480 = 625\,\%$ : on ne corrige plus un projet, on soigne une exploitation.
-- **Panneau 2, zoom.** Les deux premières barres, invisibles à l'échelle réelle : 3 k€ puis 30 k€, soit $30/480 = 6{,}25\,\%$ du budget.
-- **Interprétation.** Le message est dans la pente : payer un mois d'étude en phase 1 évite de payer des mois de reprise en phase 3.
+- **Axe.** Chaque graduation vaut dix fois la précédente : sans cela, les premières barres seraient invisibles.
+- **Barres.** L'étude donne des plages, pas des nombres exacts. En exploitation, le coût va de 29 à plus de 1 500 fois le coût initial.
+- **Interprétation.** Le sens est net : plus on attend, plus c'est cher. La valeur exacte dépend du projet.
+
+Le résultat n'est pas universel. En 2016, Tim Menzies et ses collègues ont étudié 171 projets de logiciels sans y retrouver cette hausse. Elle est forte quand corriger veut dire démonter, refondre ou réinstaller.
+
+Pour faire un calcul, on choisit un **modèle** : le coût est multiplié par un même facteur $k$ à chaque phase. Si $C_1$ est le coût en phase 1, le coût en phase $n$ vaut :
+
+$$C_n = C_1 \times k^{\,n-1}$$
+
+**Ce que cela représente.**
+
+- **Données.** $C_1$ et $C_n$ sont des coûts, en k€. Le facteur $k$ n'a pas d'unité : c'est une hypothèse, à discuter avec l'équipe.
+- **Méthode.** On multiplie par $k$ à chaque phase traversée : $C_2 = C_1 \times k$, puis $C_3 = C_2 \times k$.
+- **Résultat.** De la phase 1 à la phase 3, on a multiplié deux fois : $C_3 = C_1 \times k^2$. C'est une [suite géométrique](../../mathematiques/fil-1-linearite/suites-limites.md) de raison $k$.
+- **Interprétation.** Le coût ne monte pas d'un même montant à chaque phase : il est multiplié.
+
+Dans ce cours, on prend $k = 10$. Corriger en phase 1 demande quatre jours à un prestataire payé 750 € par jour : $C_1 = 4 \times 750 = 3\,000$ €, soit 3 k€. Le modèle donne ensuite :
+
+| Phase où l'on trouve l'erreur | Calcul | Coût | Part du budget de 480 k€ |
+|---|---|---|---|
+| 1, cadrage | $3$ | 3 k€ | 0,625 % |
+| 2, planification | $3 \times 10$ | 30 k€ | 6,25 % |
+| 3, réalisation | $3 \times 10^2$ | 300 k€ | 62,5 % |
+| 4, après la mise en service | $3 \times 10^3$ | 3 000 k€ | 625 % |
+
+Au-delà du budget, le modèle dit seulement ceci : corriger coûterait plus cher que refaire le projet. Changez `FACTOR` dans ce programme pour voir combien le résultat dépend de l'hypothèse :
 
 ```python run
-BUDGET = 480   # k€, budget total du projet Technoplast
-BASE = 3       # k€, corriger l'erreur de besoin en phase 1 (4 j-h à 750 €/j)
-FACTOR = 10    # multiplication par phase traversée
-for phase in range(2, 5):
+BUDGET = 480   # k€
+BASE = 3       # k€, correction en phase 1
+FACTOR = 10    # essayez 2, puis 4
+
+
+def fr(value):
+    return f"{value:g}".replace(".", ",")
+
+
+for phase in range(1, 5):
     cost = BASE * FACTOR ** (phase - 1)
-    print(f"Erreur détectée en phase {phase} : {cost} k€, soit {cost / BUDGET * 100:.2f} % du budget")
+    share = 100 * cost / BUDGET
+    print(f"phase {phase} : {cost} k€, soit {fr(share)} % du budget")
 ```
 
-Le calcul donne 30 k€ (6,25 % du budget) en phase 2, 300 k€ (62,5 %) en phase 3 et 3 000 k€ (625 %) en phase 4. L'ordre de grandeur tient : la phase 3 concentre 315 k€ sur 480, y refaire le travail coûte bien de l'ordre de la moitié du budget.
+## Règle 3 : l'équipe grossit, puis se réduit
 
-## Règle 3 — La ligne de vie de l'équipe suit la cloche
+Cette règle évite deux gaspillages :
 
-Cette règle prévient deux gaspillages symétriques.
+- **Tout le monde dès le premier jour.** On paie des installateurs alors qu'il n'y a rien à installer.
+- **Personne ne sort.** Le bureau d'études reste rattaché au projet alors que les plans sont terminés.
 
-- **Tout le monde dès le premier jour.** On paie des concepteurs pour assister à des formations, et des installateurs pour assister à des revues de notes.
-- **Personne ne sort.** Le bureau d'études reste rattaché au projet alors que les plans sont gelés, et son coût continue de courir.
+L'effectif suit donc une courbe en cloche : une petite équipe au cadrage, l'équipe complète en réalisation, presque plus personne à la clôture. On écrit à l'avance qui entre et qui sort : c'est la **ligne de vie** de l'équipe.
 
-La bonne ligne de vie est en cloche : l'équipe démarre petite (direction, chef de projet, quelques experts), grossit jusqu'à la réalisation, puis se vide au profit de l'exploitation pendant la clôture.
-
-![Ligne de vie de l'équipe du projet Technoplast, phase par phase : en phase 1 la direction, le chef de projet et l'ingénieur méthodes ; la phase 2 ajoute planners, acheteurs, bureau d'études et prestataire WMS ; la phase 3 entre conducteurs de travaux, formateurs et opérateurs pilotes, et sort le bureau d'études ; la phase 4 entre l'équipe d'exploitation et sort presque tout le monde, il reste le chef de projet et le contrôleur de gestion](img/cycle-de-vie-ligne-de-vie.svg)
+![Ligne de vie de l'équipe du projet Technoplast, phase par phase : en phase 1 la direction, le chef de projet, l'ingénieur méthodes et le contrôleur de gestion ; la phase 2 ajoute planificateurs, acheteurs, bureau d'études et prestataire WMS ; la phase 3 entre conducteurs de travaux, formateurs et opérateurs pilotes, et sort le bureau d'études ; la phase 4 entre l'équipe d'exploitation et sort presque tout le monde, il reste le chef de projet et le contrôleur de gestion](img/cycle-de-vie-ligne-de-vie.svg)
 
 **Sur le schéma.**
 
-- **Lecture.** De gauche à droite, comme une comptabilité des entrées et des sorties.
-- **Flèches.** Chaque flèche entre deux phases est le moment où l'on nomme, par écrit, les arrivants et les partants.
-- **Interprétation.** Une équipe sans ligne de vie écrite finit toujours en plateau : tout le monde, tout le temps, jusqu'au bout.
+- **Lecture.** De gauche à droite, phase par phase : les entrées, puis les sorties.
+- **Interprétation.** À chaque passage de phase, on nomme par écrit les arrivants et les partants. Sinon, personne ne sort.
 
-## Indicateurs : budget engagé et jalons tenus
+On mesure le travail en **personnes-mois** : une personne pendant un mois. Si la phase $i$ dure $d_i$ mois avec $n_i$ personnes, la **charge** du projet est la somme des charges des phases :
 
-Deux chiffres suffisent pour piloter un cycle de vie en comité de pilotage. Le **budget engagé** mesure ce que l'on a déjà dépensé ou contractualisé à chaque jalon : il dit combien de liberté de décision il reste.
+$$Q = \sum_i d_i \times n_i$$
 
-$$\text{Budget engagé au jalon} = \text{somme des budgets des phases terminées}$$
+Le signe $\sum$ veut dire « additionner pour toutes les phases ». Exemple : 2 mois à 3 personnes, puis 4 mois à 5 personnes. La charge vaut $2 \times 3 + 4 \times 5 = 26$ personnes-mois.
 
-$$\text{Taux de jalons tenus} = \frac{\text{jalons franchis à la date prévue}}{\text{jalons franchis}}$$
+Sur un graphe de l'effectif en fonction du temps, la charge est l'aire sous la courbe. Multipliée par le coût d'une personne-mois, elle donne le coût de l'équipe.
 
-## Tableau des symboles et termes
+Pour un travail plus court, on compte en **jours-hommes** : une personne pendant un jour. Un mois compte environ 20 jours travaillés, donc une personne-mois vaut environ 20 jours-hommes.
 
-| Terme | Signification | Exemple de terrain |
+## Règle 4 : le budget engagé dit ce qu'il reste à décider
+
+Cette règle évite de croire que l'on peut toujours revenir en arrière. Le **budget engagé** est l'argent déjà dépensé, ou promis par contrat. Il se distingue du **budget décaissé**, l'argent réellement sorti du compte. Une commande signée en mars et payée en mai est engagée dès mars, décaissée en mai.
+
+Dans ce cours, on simplifie : à un jalon, les phases terminées sont engagées en entier, les suivantes pas du tout.
+
+Notons $b_i$ le budget de la phase $i$. Au jalon qui ferme la phase $k$, le budget engagé vaut :
+
+$$E_k = b_1 + b_2 + \dots + b_k$$
+
+**Ce que cela représente.**
+
+- **Données.** Au plan approuvé, les phases 1 et 2 sont terminées. Elles ont coûté 75 et 60 k€, sur un budget total $B = 480$ k€.
+- **Résultat.** $E_2 = 75 + 60 = 135$ k€. Il reste $B - E_2 = 480 - 135 = 345$ k€ à décider.
+- **Interprétation.** Le budget engagé ne mesure pas l'avancement du travail. Pour comparer l'argent et le travail fait, il faut la [valeur acquise](../fil-4-pilotage/evm.md).
+
+## Règle 5 : comparer des options avec leur coût espéré
+
+Cette règle évite de choisir l'option la moins chère « si tout va bien ». Chaque option a un **coût certain** $c$, payé dans tous les cas. Elle a parfois aussi un **aléa** : un événement qui arrive avec la probabilité $p$ et ajoute alors un coût $I$. Le **coût espéré** de l'option vaut :
+
+$$E = c + p \times I$$
+
+**Ce que cela représente.**
+
+- **Données.** Une option coûte 10 k€, avec une chance sur cinq de payer 40 k€ de plus : $c = 10$, $p = 0{,}2$ et $I = 40$.
+- **Résultat.** $E = 10 + 0{,}2 \times 40 = 18$ k€.
+- **Interprétation.** C'est le coût moyen si l'on prenait la même décision un grand nombre de fois.
+
+On ne paiera jamais 18 k€ : ce sera 10 ou 50. Si 50 k€ mettent l'entreprise en danger, le coût espéré ne suffit pas pour choisir.
+
+Une option a parfois plus de deux issues. On dessine alors un arbre : on multiplie les probabilités le long de chaque branche, puis on ajoute au coût certain la probabilité de chaque issue multipliée par son coût. L'exercice 4 le montre.
+
+::: demonstration Le coût espéré d'une option
+
+**Données.** Une option de coût certain $c$. Un aléa de probabilité $p$, qui ajoute un coût $I$. On note $X$ le coût réel de l'option.
+
+**On cherche.** L'espérance de $X$, notée $E$.
+
+**Raisonnement.** Démonstration directe. L'espérance est la moyenne des valeurs possibles, pondérées par leurs probabilités.
+
+**Étape 1, trouver les valeurs possibles.** L'aléa arrive avec la probabilité $p$, et $X$ vaut alors $c + I$. Sinon, avec la probabilité $1 - p$, $X$ vaut $c$.
+
+**Étape 2, écrire la moyenne pondérée.** On multiplie chaque valeur par sa probabilité, puis on additionne :
+
+$$E = (1 - p) \times c + p \times (c + I)$$
+
+**Étape 3, développer.** On distribue chaque produit :
+
+$$E = c - p\,c + p\,c + p\,I$$
+
+**Étape 4, simplifier.** Les termes $-p\,c$ et $p\,c$ s'annulent :
+
+$$E = c + p\,I$$
+
+**Conclusion.** Le coût espéré est le coût certain, plus la probabilité de l'aléa multipliée par son coût. Il est en k€, comme $c$ et $I$.
+
+**Source.** [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014, partie « Espérance d'une variable aléatoire »](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf)
+
+:::
+
+## Tableau des symboles et des termes
+
+| Symbole ou terme | Signification | Exemple dans le projet Technoplast |
 |---|---|---|
-| Projet | effort unique, daté, budgété, avec livrable | refonte de la chaîne logistique, 480 k€, 11 mois |
-| Programme | ensemble coordonné de projets visant un bénéfice commun | programme « excellence supply chain » (3 projets) |
-| Portefeuille | ensemble des projets et programmes arbitrés par la direction | supply chain, site web professionnel, atelier d'usinage |
-| Phase | plage de travail avec durée, équipe et budget | phase 1 de cadrage, M0 → M3, 75 k€ |
+| Projet | effort unique, daté, avec un budget et un livrable | nouvelle chaîne logistique, 480 k€, 11 mois |
+| Programme | projets liés, coordonnés pour un bénéfice commun | « Excellence logistique », 3 projets |
+| Portefeuille | projets et programmes entre lesquels la direction arbitre | logistique, site web, atelier d'usinage |
+| Phase | durée de travail, avec une équipe et un budget | cadrage, de M0 à M3, 75 k€ |
 | Jalon | point de décision : date, critères, issue | GO / NO-GO à M3 |
-| Livrable | objet produit que l'on remet et que l'on relit | dossier de cadrage signé, WMS paramétré |
-| GO / NO-GO | décision de lancer, recadrer ou arrêter à un jalon | GO à M3 avec le scénario B |
-| Sponsor | membre de la direction qui porte le projet et arbitre | la directrice générale de Technoplast |
-| Bascule | passage de l'ancien fonctionnement au nouveau | nouvelle chaîne logistique en service à M10 |
-| Bilan | document de clôture : écarts, coûts finaux, leçons | bilan signé à M11, coût final 487 k€ |
-| Règle 1-10-100 | le coût de correction est multiplié par 10 par phase traversée | erreur à 3 k€ en cadrage, 300 k€ en réalisation |
+| Livrable | objet produit, que l'on remet et que l'on relit | dossier de cadrage signé |
+| Sponsor | membre de la direction qui porte le projet et arbitre | la directrice générale |
+| Bascule | passage de l'ancien fonctionnement au nouveau | mise en service à M10 |
+| $T$ | taux de jalons tenus, sans unité | 4 jalons sur 4 |
+| $C_n$, $k$ | coût de correction en phase $n$ (k€), facteur par phase | $C_3 = 300$ k€ avec $k = 10$ |
+| $Q$ | charge, en personnes-mois | 79 personnes-mois |
+| $E_k$ | budget engagé au jalon $k$, en k€ | $E_2 = 135$ k€ |
+| $E$ | coût espéré d'une option, en k€ | exercices 4, 6 et 7 |
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    C["Cycle de vie<br/>4 phases, jalons, décisions"] --> V["Cycle en V<br/>preuve niveau par niveau"]
-    C --> W["Waterfall + chemin critique<br/>ordonner la phase 3"]
-    W --> G["PRINCE2 · Stage-Gate<br/>gouvernance par étapes"]
+    C["Cycle de vie<br/>4 phases, jalons, décisions"] --> V["Cycle en V<br/>prouver chaque niveau"]
+    C --> W["Waterfall et chemin critique<br/>ordonner la phase 3"]
+    W --> G["PRINCE2 · Stage-Gate<br/>gouverner par étapes"]
 ```
 
-Le cycle de vie est le premier maillon du fil prédictif : il donne le cadre (quatre phases, des jalons, des décisions) que les maillons suivants habillent.
+Le cycle de vie est le premier maillon du fil prédictif : définir avant de faire, puis contrôler ce qui est défini. Les maillons suivants remplissent ce cadre.
 
-- **[Cycle en V](cycle-en-v.md).** Il ajoute la règle de preuve : chaque niveau de description est relié à l'essai qui le vérifie. Sans les phases, le V n'aurait pas de frontières où accrocher ses gels et ses revues.
-- **[Waterfall et chemin critique](waterfall-chemin-critique.md).** Ils découpent la phase 3 en réseau de tâches, pour trouver celles qui pilotent la date de fin.
-
-Plus loin, [PRINCE2](prince2.md) transforme les jalons en étapes gouvernées par un comité de pilotage, et [Stage-Gate](stage-gate.md) en fait des portes d'arbitrage. Les deux ne fonctionnent que si les phases et les livrables de preuve existent déjà : un jalon sans livrable ne protège rien, quel que soit le référentiel qui l'habille.
+- **[Cycle en V](cycle-en-v.md).** Il relie chaque niveau de description à l'essai qui le vérifie.
+- **[Waterfall et chemin critique](waterfall-chemin-critique.md).** Ils découpent la phase 3 en tâches, pour trouver celles qui fixent la date de fin.
+- **[PRINCE2](prince2.md) et [Stage-Gate](stage-gate.md).** Ils transforment les jalons en étapes contrôlées par un comité.
 
 # Exemple travaillé
 
-Technoplast, PME industrielle de 120 salariés, vit depuis deux ans avec des ruptures de stock et des surstocks simultanés. Son coût logistique atteint 14 % du chiffre d'affaires, contre 9 % chez ses concurrents. La direction lance un projet de refonte de la chaîne logistique.
+Technoplast est une entreprise industrielle inventée de 120 salariés. Elle manque de certaines pièces et en stocke trop d'autres. Sa logistique coûte 14 % du chiffre d'affaires, contre 9 % chez ses concurrents. La direction lance une nouvelle chaîne logistique, confiée à Laurence Ferreira.
 
-![Fiche d'identité du projet (budget 480 k€, durée M0 → M11, livrable : chaîne logistique basculée et dossier d'exploitation, sponsor : direction générale, chef de projet : Laurence Ferreira) et sa place dans les trois niveaux : le portefeuille de la direction contient le programme « excellence supply chain », qui coordonne le projet de refonte de la chaîne logistique, le projet de parc de manutention et le projet de formation](img/cycle-de-vie-fiche.svg)
+**Étape 1, le cadrage (M0 → M3).** Laurence Ferreira fait relever les flux, les stocks et les transporteurs, puis chiffrer trois scénarios. Le magasinier chef relit le dossier et voit que le modèle de stock oublie les pics saisonniers. La correction prend quatre jours à un prestataire, soit 3 k€, dans le budget de la phase.
 
-**Étape 1 — Phase 1 (M0 → M3) : transformer le malaise en décision.** Laurence Ferreira, qui dirige le projet, fait cartographier les flux, les stocks et les transporteurs, puis chiffrer trois scénarios, pour un budget de phase de 75 k€.
+Au jalon de M3, la direction dit GO au scénario B : nouvel entrepôt, WMS et contrats de transport renégociés, pour 480 k€. Le budget engagé est encore faible :
 
-Au jalon GO / NO-GO de M3, avec un dossier relu par le contrôleur de gestion, la direction prononce le GO sur le scénario B (nouvel entrepôt, WMS, transporteurs renégociés), pour 480 k€ au total. Seuls $75/480 \approx 15{,}6\,\%$ du budget sont engagés : la décision est encore peu coûteuse à changer.
+$$\frac{E_1}{B} = \frac{75}{480} \approx 0{,}156$$
 
-**Étape 2 — Phase 2 (M3 → M5) : promettre un plan.** Le travail est découpé en cinq lots (rayonnages, WMS, transporteurs, formation, bascule). Le budget détaillé se répartit en 75, 60, 315 et 30 k€ pour les quatre phases :
+Seuls 15,6 % du budget sont engagés : changer d'avis coûte encore peu.
 
-$$75 + 60 + 315 + 30 = 480\ \text{k€}$$
+**Étape 2, la planification (M3 → M5).** Le travail est découpé en cinq lots : rayonnages, WMS, transporteurs, formation, bascule. Une liste décrit les dix risques principaux. Au jalon « plan approuvé » :
 
-Un plan de risques liste les dix aléas majeurs. Au jalon « plan approuvé » de M5, l'engagement cumulé atteint $75 + 60 = 135$ k€, soit $135/480 \approx 28{,}1\,\%$ : le comité s'engage sur une bascule à M10.
+$$\frac{E_2}{B} = \frac{75 + 60}{480} = \frac{135}{480} \approx 0{,}281$$
 
-**Étape 3 — Phase 3 (M5 → M10) : produire et mesurer.** L'équipe fait un point hebdomadaire sur trois chiffres : jalons intermédiaires, budget consommé, risques actifs.
+Le comité de pilotage promet une bascule à M10.
 
-En M7, les portes coupe-feu exigées par la commission de sécurité coûtent 18 k€ de plus ; le comité compense par 11 k€ d'économies sur la formation. L'impact net vaut $18 - 11 = 7$ k€ : le coût final sera de $480 + 7 = 487$ k€, soit une dérive de $7/480 \approx 1{,}5\,\%$. La bascule a lieu à M10, par vagues, le temps d'un week-end.
+**Étape 3, la réalisation (M5 → M10).** L'équipe fait le point chaque semaine sur trois chiffres : jalons, budget, risques. En M7, la commission de sécurité exige des portes coupe-feu : 18 k€ de plus. Le comité regroupe des sessions de formation et gagne 11 k€. L'écart est la différence :
 
-**Étape 4 — Phase 4 (M10 → M11) : clore et apprendre.** Le magasinier chef réceptionne la chaîne, l'équipe d'exploitation reprend la main. Le bilan chiffre les écarts (coût +1,5 %, délai tenu) et écrit trois fiches de leçons, dont une sur les pics saisonniers, corrigés à temps en phase 2.
+$$18 - 11 = 7 \text{ k€}$$
 
-Le jalon « bilan signé » clôt le projet à M11.
+Le coût final sera de $480 + 7 = 487$ k€, soit $7/480 \approx 1{,}5$ % de plus que prévu. La bascule a lieu à M10, en un week-end.
 
-**Étape 5 — Suivre la ligne de vie de l'équipe.** L'effectif mensuel du projet a été relevé :
+**Étape 4, la clôture (M10 → M11).** Le magasinier chef réceptionne l'installation et l'équipe d'exploitation prend la main. Le bilan compare le prévu et le réel : coût plus élevé de 1,5 %, quatre jalons tenus sur quatre. Il contient trois leçons, dont celle-ci : toujours tester un modèle de stock sur les pics saisonniers.
+
+**Étape 5, la charge de l'équipe.** L'effectif a été relevé chaque mois. Il compte aussi des salariés prêtés par leur service, qui continue de les payer : leur salaire n'est pas dans les 480 k€.
 
 | Mois | M0 | M1 | M2 | M3 | M4 | M5 | M6 | M7 | M8 | M9 | M10 | M11 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Effectif (personnes) | 1 | 2 | 3 | 5 | 8 | 11 | 12 | 12 | 10 | 9 | 4 | 2 |
+| Personnes | 1 | 2 | 3 | 5 | 8 | 11 | 12 | 12 | 10 | 9 | 4 | 2 |
 
 ![Graphe exact de l'effectif du projet mois par mois : la courbe bleue monte de 1 personne en M0 à un pic de 12 en M6 et M7 au cœur de la réalisation, puis retombe à 4 en M10 et 2 en M11 ; les jalons GO / NO-GO, plan approuvé et bascule sont marqués sur l'axe du temps](img/cycle-de-vie-graphe-charge.svg)
 
 **Sur le graphe.**
 
-- **Pic.** 12 personnes en M6 et M7, au cœur de la phase 3.
-- **Moyenne.** Sur les 12 relevés : $(1 + 2 + 3 + 5 + 8 + 11 + 12 + 12 + 10 + 9 + 4 + 2)/12 = 79/12 \approx 6{,}6$ personnes ; le pic vaut $12/6{,}6 \approx 1{,}8$ fois la moyenne.
-- **Bascule.** L'effectif passe de 9 en M9 à 4 en M10, puis 2 en M11 : il reste le chef de projet et le contrôleur de gestion.
-- **Interprétation.** C'est la forme en cloche attendue : une équipe qui grossit pour produire, puis qui rend ses membres.
+- **Charge.** Chaque relevé compte pour un mois. On additionne les trimestres : $6 + 24 + 34 + 15 = 79$ personnes-mois.
+- **Moyenne.** $79/12 \approx 6{,}6$ personnes. Le pic, 12 personnes, vaut environ 1,8 fois la moyenne.
+- **Interprétation.** La courbe est bien en cloche. Après la bascule, l'effectif passe de 9 à 4, puis à 2 : les membres de l'équipe sont rendus à leurs services.
 
 # Pièges classiques
 
-> **Piège classique** : franchir un jalon parce que la date est passée. À M3, un comité prononce le GO « pour ne pas perdre deux semaines », sans dossier relu.
+> **Piège classique** : franchir un jalon parce que la date est passée.
 >
-> Le modèle de stock erroné passe en phase 2, puis en phase 3, où sa correction coûte 300 k€ au lieu de 3 k€ : cent fois plus cher.
+> **Copie fautive.** « Nous sommes à M3, donc le cadrage est fini : GO. » Personne n'a relu le dossier.
 >
-> Moyen de détection : à chaque jalon, demander « quel livrable le prouve, et qui l'a relu ? » ; si la réponse hésite, la décision est reportée explicitement, date comprise.
+> **Diagnostic.** L'erreur du modèle de stock passe en phase 3. Avec l'hypothèse $k = 10$, la corriger coûte 300 k€ au lieu de 3.
+>
+> **Correction.** On demande « quel livrable le prouve, et qui l'a relu ? ». Sans réponse claire, on fixe une nouvelle date de jalon et on annonce son coût.
 
-> **Piège n°2** : maintenir l'équipe complète du premier au dernier jour. Douze personnes sur les 12 mois relevés font $12 \times 12 = 144$ mois-personne, contre les 79 réellement nécessaires.
+> **Piège n°2** : garder l'équipe complète du début à la fin.
 >
-> La charge payée en trop vaut $(144 - 79)/79 \approx 82\,\%$, sans un livrable de plus.
+> **Copie fautive.** « 12 personnes pendant les 12 mois relevés, c'est plus simple » : $12 \times 12 = 144$ personnes-mois.
 >
-> Moyen de détection : tracer la courbe de charge ; un plateau qui ne descend pas après la bascule signale des personnes qui n'ont plus de rôle.
+> **Diagnostic.** Le projet en demande 79. On en paie 65 de trop, soit $65/79 \approx 82$ % de plus.
+>
+> **Correction.** On écrit la ligne de vie phase par phase, puis on trace l'effectif. Une courbe qui reste plate après la bascule montre des personnes sans rôle.
 
-> **Piège n°3** : sauter la clôture, faute de temps ou parce que l'équipe est déjà sur le projet suivant. Le bilan n'est pas écrit, les leçons non plus.
+> **Piège n°3** : sauter la clôture parce que l'équipe part sur le projet suivant.
 >
-> L'erreur de besoin qui a coûté 30 k€ en phase 2 se reproduit sur le projet frère, où elle coûte à nouveau 30 k€. Trois jours de bilan, environ 2 k€ de charge, l'auraient évitée.
+> **Copie fautive.** « L'installation marche, le projet est fini. »
 >
-> Moyen de détection : le jalon « bilan signé » a-t-il une date dans le planning initial, ou n'apparaît-il que lorsqu'on y pense ?
+> **Diagnostic.** Les leçons ne sont pas écrites. Le projet suivant refait l'erreur et la trouve en phase 2 : 30 k€.
+>
+> **Correction.** On inscrit le jalon « bilan signé » dans le planning dès le départ. Trois jours de bilan, avec un animateur payé 750 € par jour, coûtent 2,25 k€.
+
+> **Piège n°4** : prendre la règle du 1-10-100 pour une loi.
+>
+> **Copie fautive.** « Cette erreur coûtera exactement 100 fois plus cher en phase 3. »
+>
+> **Diagnostic.** Les mesures de la NASA vont de 7 à 16 en fabrication, et l'étude de 171 projets de logiciels ne retrouve pas la hausse.
+>
+> **Correction.** On écrit « avec l'hypothèse $k = 10$ », puis on refait le calcul avec un facteur plus petit. Si la décision change, on le dit.
+
+> **Piège n°5** : lire l'avancement du travail dans le budget.
+>
+> **Copie fautive.** « Nous avons dépensé 340 k€ sur 480 : le projet est fait à 71 %. »
+>
+> **Diagnostic.** Dépenser n'est pas produire. Ici, deux lots sur cinq seulement sont terminés.
+>
+> **Correction.** On regarde les livrables acceptés. La [valeur acquise](../fil-4-pilotage/evm.md) donne ensuite la mesure exacte.
 
 # Exercices corrigés
 
@@ -279,7 +440,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Difficulté : 1/5**
 
-La rénovation d'une cellule de soudage compte cinq jalons. Le chef de projet relève, en semaines, la date prévue et la date réelle de chacun :
+La rénovation d'une cellule de soudage compte cinq jalons, tous franchis. Voici leurs dates, en numéros de semaine :
 
 | Jalon | Prévu | Réel |
 |---|---|---|
@@ -289,52 +450,17 @@ La rénovation d'une cellule de soudage compte cinq jalons. Le chef de projet re
 | Réception de la cellule | S30 | S30 |
 | Bilan signé | S34 | S35 |
 
-1. Calculer l'écart, en semaines, de chaque jalon.
-2. Calculer le taux de jalons tenus.
-3. Le retard du plan approuvé a-t-il décalé la réception ? Que montre ce relevé ?
+1. Calculer le retard de chaque jalon, en semaines.
+2. Calculer le taux de jalons tenus, en pourcentage.
+3. Le retard du plan approuvé a-t-il décalé la réception ? Justifier avec une date du tableau.
 
 **Solution**
 
-1. Écarts : 0, +2, 0, 0 et +1 semaine.
+1. Le retard est la date réelle moins la date prévue : 0, puis $14 - 12 = 2$, puis 0, 0 et $35 - 34 = 1$ semaine.
 
-2. Trois jalons sur cinq sont à l'heure : le taux de jalons tenus vaut $3/5 = 60$ %.
+2. Trois jalons sur cinq sont à l'heure : $T = 3/5 = 0{,}6$, soit 60 %.
 
-3. Non : la réception tombe à S30, comme prévu. Le retard de deux semaines du plan a été rattrapé avant la commande du robot. Le relevé montre un cadre tenu sur les jalons qui engagent de l'argent, et deux glissements sur les jalons de papier.
-
-::: demonstration
-
-**Données.** Dates prévues 6, 12, 16, 30, 34 ; dates réelles 6, 14, 16, 30, 35 (semaines).
-
-**On cherche.** Les écarts et le taux de jalons tenus.
-
-**Raisonnement.** Démonstration directe : l'écart d'un jalon est sa date réelle moins sa date prévue ; un jalon est tenu si son écart est nul ou négatif.
-
-Les écarts, jalon par jalon :
-
-$$6 - 6 = 0 \qquad 14 - 12 = 2 \qquad 16 - 16 = 0 \qquad 30 - 30 = 0 \qquad 35 - 34 = 1$$
-
-Trois écarts sont nuls, sur cinq jalons franchis, d'où le taux :
-
-$$\text{Taux de jalons tenus} = \frac{3}{5} = 0{,}6$$
-
-**Conclusion.** Trois jalons sur cinq sont tenus, soit un taux de 60 % ; les deux retards (+2 et +1 semaine) n'ont pas décalé la réception.
-
-:::
-
-```python run
-PLANNED = {"GO / NO-GO": 6, "plan approuvé": 12, "commande du robot": 16,
-           "réception": 30, "bilan": 34}
-ACTUAL = {"GO / NO-GO": 6, "plan approuvé": 14, "commande du robot": 16,
-          "réception": 30, "bilan": 35}
-
-on_time = 0
-for milestone, planned in PLANNED.items():
-    gap = ACTUAL[milestone] - planned
-    on_time += gap <= 0
-    shown = f"{gap:+d}" if gap else "0"
-    print(f"{milestone} : écart {shown} semaine(s)")
-print(f"taux de jalons tenus : {on_time}/{len(PLANNED)} = {100 * on_time / len(PLANNED):.0f} %")
-```
+3. Non : la réception tombe à S30, comme prévu. La commande du robot est partie à l'heure, à S16.
 
 ![Exercice 1, frise exacte des cinq jalons de S0 à S36 : losanges creux aux dates prévues (S6, S12, S16, S30, S34), losanges pleins aux dates réelles ; GO, commande et réception verts (tenus), plan approuvé orange à S14 (+2 semaines) et bilan orange à S35 (+1 semaine) ; taux de jalons tenus 3 / 5 = 60 %](img/cycle-de-vie-jalons-tenus.svg)
 
@@ -342,7 +468,7 @@ print(f"taux de jalons tenus : {on_time}/{len(PLANNED)} = {100 * on_time / len(P
 
 - **Losanges verts.** Le GO, la commande et la réception tombent sur leur date prévue.
 - **Losanges orange.** Le plan approuvé glisse de deux semaines, le bilan d'une.
-- **Interprétation.** Un taux de 60 % ne dit pas tout : il faut regarder quels jalons glissent. Ici, aucun n'a décalé la réception.
+- **Interprétation.** Un taux de 60 % ne dit pas tout. Ici, les jalons en retard sont des documents : aucun n'a retardé la mise en service.
 
 ## Exercice 2 — Reconnaître phases, jalons et livrables
 
@@ -352,541 +478,427 @@ Le projet « magasin d'outillage » d'une usine va de la semaine S1 à la semain
 
 - l'étude de faisabilité et le chiffrage, de S1 à S9 ;
 - la décision GO / NO-GO, à S9 ;
-- le plan d'implantation, remis et relu à S14 ;
+- la préparation du plan d'implantation, de S9 à S14 ;
+- le plan d'implantation, remis et approuvé à S14 ;
 - les travaux, de S14 à S30 ;
 - la réception du magasin par le magasinier chef, à S30 ;
-- le bilan de fin de projet, à S33.
+- le document de bilan, préparé à partir de S30 et signé à S33.
 
-1. Regrouper ces éléments en quatre phases et donner la durée de chaque phase en semaines.
-2. Classer chaque élément de la liste : phase, jalon ou livrable.
-3. La direction propose de prononcer le GO à S7 pour gagner deux semaines, sans attendre la fin de l'étude. Qu'en dire ?
+1. Donner la durée de chacune des quatre phases, en semaines.
+2. Citer un élément de la liste qui est un jalon, et deux qui sont des livrables.
+3. La direction propose de dire GO à S7, avant la fin de l'étude. Quelle part de l'étude serait supprimée, en pourcentage ?
+4. Que lui répondre, en une phrase ?
 
 **Solution**
 
-1. Phase 1 : S1 → S9, 8 semaines ; phase 2 : S9 → S14, 5 semaines ; phase 3 : S14 → S30, 16 semaines ; phase 4 : S30 → S33, 3 semaines. Contrôle : $8 + 5 + 16 + 3 = 32 = 33 - 1$ semaines.
+1. Une durée est la différence entre deux dates : $9 - 1 = 8$, $14 - 9 = 5$, $30 - 14 = 16$ et $33 - 30 = 3$ semaines. Contrôle : $8 + 5 + 16 + 3 = 32$, et $33 - 1 = 32$.
 
-2. L'étude de faisabilité est un travail dans le temps : une partie de la phase 1. La décision GO / NO-GO est un jalon. Le plan d'implantation est un livrable ; son approbation est le jalon de fin de phase 2.
+2. La décision GO / NO-GO est un jalon ; la réception aussi. Le plan d'implantation et le document de bilan sont des livrables. Leur approbation ou leur signature est un jalon.
 
-Les travaux forment la phase 3. La réception est un jalon. Le bilan est un livrable, dont la signature clôt la phase 4.
+3. On supprimerait $9 - 7 = 2$ semaines sur 8, soit $2/8 = 25$ % de l'étude.
 
-3. Prononcer le GO à S7, c'est franchir un jalon sans livrable complet : l'étude tronquée laisse passer des erreurs de besoin vers les phases où elles coûtent 10 à 100 fois plus cher.
-
-La bonne réponse n'est pas « non », mais « pas à ces conditions » : garder S9, ou décaler le jalon explicitement en chiffrant le coût du délai. Jamais un jalon fictif à une date que l'on sait trop tôt.
-
-::: demonstration
-
-**Données.** Les bornes des quatre phases : S1, S9, S14, S30, S33.
-
-**On cherche.** La durée de chaque phase et le contrôle de leur somme.
-
-**Raisonnement.** Démonstration directe : la durée d'une phase est la différence entre ses bornes, et la somme des durées se télescope.
-
-La durée de chaque phase est l'écart entre ses bornes :
-
-$$d_1 = 9 - 1 = 8 \qquad d_2 = 14 - 9 = 5 \qquad d_3 = 30 - 14 = 16 \qquad d_4 = 33 - 30 = 3$$
-
-Dans la somme, chaque borne intermédiaire apparaît une fois avec le signe plus et une fois avec le signe moins :
-
-$$d_1 + d_2 + d_3 + d_4 = 33 - 1 = 32$$
-
-Avancer le GO à S7 retire deux semaines à la phase 1 :
-
-$$\frac{9 - 7}{8} = 0{,}25$$
-
-**Conclusion.** Les phases durent 8, 5, 16 et 3 semaines, soit 32 semaines ; un GO à S7 couperait 25 % de l'étude.
-
-:::
-
-```python run
-bounds = [1, 9, 14, 30, 33]   # semaines
-durations = [b - a for a, b in zip(bounds, bounds[1:])]
-print(f"durées des phases : {durations} semaines ; total = {sum(durations)}")
-print(f"part de l'étude coupée par un GO à S7 : {(9 - 7) / durations[0]:.0%}")
-```
+4. « On garde S9, ou on fixe ensemble un nouveau périmètre d'étude qui tient en six semaines ; on ne dit pas GO sur un dossier incomplet. »
 
 ![Correction de l'exercice 2 : les quatre phases en bandes bleues sur 32 semaines (8 + 5 + 16 + 3), jalons violets GO / NO-GO à S9, plan approuvé à S14, réception à S30 et bilan à S33](img/cycle-de-vie-ex1-phases.svg)
 
 **Sur le graphe.**
 
-- **Bandes.** Leurs largeurs retrouvent les durées : 8, 5, 16 et 3 semaines, de S1 à S33.
-- **Jalon GO.** Il tombe 8 semaines après le début de l'étude.
-- **Interprétation.** Avancer le GO à S7 couperait 25 % de l'étude, précisément la part où se détectent les erreurs de besoin.
+- **Bandes.** Leurs largeurs suivent les durées : 8, 5, 16 et 3 semaines.
+- **Losanges.** Un jalon n'a pas de largeur : c'est un instant.
+- **Interprétation.** Les travaux occupent la moitié du projet, 16 semaines sur 32. L'étude qui les prépare en vaut un quart.
 
-## Exercice 3 — Le pouvoir de décision au fil des jalons
+## Exercice 3 — Ce qu'il reste à décider à chaque jalon
 
 **Difficulté : 3/5**
 
-On reprend le projet Technoplast : budget de 480 k€, réparti en 75, 60, 315 et 30 k€ sur les quatre phases.
+Le projet Technoplast a un budget de 480 k€, réparti en 75, 60, 315 et 30 k€ sur les quatre phases.
 
-1. Calculer le budget engagé cumulé à chacun des quatre jalons (GO, plan approuvé, bascule, bilan) et sa part du budget en pourcentage.
-2. Que reste-t-il à décider au jalon « plan approuvé », sachant le montant engagé à ce point ?
-3. Un NO-GO à M3 coûte 75 k€ ; la même erreur de besoin découverte après la bascule coûte 3 000 k€ (règle 2). Combien de fois plus cher ?
+1. Calculer le budget engagé à chacun des quatre jalons, en k€, puis en pourcentage du budget.
+2. Quelle somme reste-t-il à décider au jalon « plan approuvé » ?
+3. On compare un arrêt au GO / NO-GO et un arrêt à la bascule. Combien de fois le second fait-il perdre plus d'argent ?
 
 **Solution**
 
-1. Engagé cumulé : 75 k€ au GO (15,6 %) ; $75 + 60 = 135$ k€ au plan approuvé (28,1 %) ; $135 + 315 = 450$ k€ à la bascule (93,8 %) ; 480 k€ au bilan (100 %).
+1. On ajoute une phase à chaque jalon :
 
-2. Au jalon « plan approuvé », il reste $480 - 135 = 345$ k€ à engager, soit 71,9 % du budget : le pouvoir d'arbitrage est encore presque total. Après ce jalon, toute décision porte sur un projet dont l'essentiel des moyens est dépensé ou contractualisé.
+| Jalon | Budget engagé | Part du budget |
+|---|---|---|
+| GO / NO-GO | 75 k€ | 15,6 % |
+| Plan approuvé | $75 + 60 = 135$ k€ | 28,1 % |
+| Bascule | $135 + 315 = 450$ k€ | 93,8 % |
+| Bilan | $450 + 30 = 480$ k€ | 100 % |
 
-3. $3\,000/75 = 40$ fois. Le GO à M3 est la décision la moins chère du projet : c'est la raison pour laquelle on ne brade jamais la phase 1.
+2. Il reste $480 - 135 = 345$ k€ à décider, soit 71,9 % du budget.
 
-::: demonstration
+3. L'arrêt à la bascule fait perdre 450 k€, l'arrêt au GO / NO-GO 75 k€ : $450/75 = 6$ fois plus.
 
-**Données.** Budgets de phase $b_1 = 75$, $b_2 = 60$, $b_3 = 315$, $b_4 = 30$ (k€), budget total $B = 480$.
-
-**On cherche.** L'engagé cumulé $E_k = b_1 + \dots + b_k$ et sa part $E_k / B$.
-
-**Raisonnement.** Démonstration directe : on cumule les budgets de phase, puis on divise par le budget total.
-
-Au GO, une seule phase est terminée :
-
-$$E_1 = 75 \qquad \frac{E_1}{B} = \frac{75}{480} \approx 0{,}156$$
-
-Au plan approuvé, on ajoute la phase 2 :
-
-$$E_2 = 75 + 60 = 135 \qquad \frac{E_2}{B} \approx 0{,}281$$
-
-À la bascule, on ajoute la phase 3 :
-
-$$E_3 = 135 + 315 = 450 \qquad \frac{E_3}{B} \approx 0{,}938$$
-
-Au bilan, les quatre phases sont terminées :
-
-$$E_4 = 450 + 30 = 480 = B$$
-
-Il reste à engager au plan approuvé :
-
-$$B - E_2 = 480 - 135 = 345$$
-
-**Conclusion.** L'engagé passe de 15,6 % à 28,1 %, 93,8 % puis 100 % ; au plan approuvé, 345 k€ restent à décider.
-
-:::
+Ce programme refait le tableau. Remplacez les montants par ceux d'un autre projet :
 
 ```python run
-BUDGET = 480
-phases = {"GO": 75, "plan approuvé": 60, "bascule": 315, "bilan": 30}
+phases = {"GO / NO-GO": 75, "plan approuvé": 60,
+          "bascule": 315, "bilan": 30}   # k€
+budget = sum(phases.values())
 engaged = 0
 for milestone, amount in phases.items():
     engaged += amount
-    print(f"{milestone} : engagé {engaged} k€ ({engaged / BUDGET:.1%})")
-print(f"reste à engager au plan approuvé : {BUDGET - 135} k€ ; rapport 3000/75 = {3000 / 75:.0f}")
+    share = f"{100 * engaged / budget:.1f}".replace(".", ",")
+    print(f"{milestone} : {engaged} k€ engagés, soit {share} %, "
+          f"reste {budget - engaged} k€")
 ```
 
 ![Correction de l'exercice 3 : barres bleues des budgets de phase (75, 60, 315, 30 k€) et ligne orange du budget engagé cumulé aux jalons (75 k€ soit 15,6 %, 135 k€ soit 28,1 %, 450 k€ soit 93,8 %, 480 k€ soit 100 %)](img/cycle-de-vie-ex2-budget.svg)
 
 **Sur le graphe.**
 
-- **Saut.** La ligne orange passe de 135 k€ à 450 k€ entre le plan approuvé et la bascule.
-- **Part de la phase 3.** $315/480 \approx 65{,}6\,\%$ du budget s'engage pendant cette seule phase.
-- **Interprétation.** La pente est le portrait du pouvoir de décision : douce avant M5, presque verticale ensuite. Un comité qui veut garder la main arbitre avant la montée.
+- **Ligne orange.** Elle passe de 135 à 450 k€ entre le plan approuvé et la bascule.
+- **Phase 3.** Elle engage à elle seule $315/480 \approx 65{,}6$ % du budget.
+- **Interprétation.** Un comité qui veut garder le choix décide avant la montée, donc au plus tard au jalon « plan approuvé ».
 
-## Exercice 4 — Payer une revue de besoin pour éviter la règle 1-10-100
+## Exercice 4 — Faut-il payer une revue de besoin ?
 
 **Difficulté : 3/5**
 
-Sur le projet Technoplast, l'ingénieur méthodes estime à $p = 0{,}3$ la probabilité que le besoin contienne une erreur du type « pics saisonniers oubliés ». D'après la règle 2, cette erreur coûte 3 k€ si on la corrige en phase 1 et 300 k€ si on la découvre en phase 3.
+Avant le GO, l'ingénieur méthodes de Technoplast estime à 0,3 la probabilité que le besoin contienne une erreur. Elle coûte 3 k€ si on la trouve en phase 1, et 300 k€ si on la découvre en phase 3, avec l'hypothèse $k = 10$.
 
-Le chef de projet propose une revue de besoin en phase 1, avec deux utilisateurs extérieurs : elle coûte 6 k€ et détecte l'erreur, si elle existe, dans 80 % des cas.
+On peut payer une revue de besoin en phase 1, avec deux utilisateurs extérieurs. Elle coûte 6 k€ et trouve l'erreur, si elle existe, dans 80 % des cas.
 
-1. Calculer le coût espéré de l'erreur sans revue, si elle n'est découverte qu'en phase 3.
-2. Calculer le coût espéré avec la revue, revue comprise.
-3. À partir de quel taux de détection la revue devient-elle rentable ?
+1. Calculer le coût espéré sans revue, si l'erreur est toujours découverte en phase 3.
+2. Calculer le coût espéré avec la revue.
+3. On n'est pas sûr des 300 k€. À partir de quel coût de correction en phase 3 la revue est-elle rentable ?
+4. D'après la NASA, corriger en fabrication coûte 7 à 16 fois le coût initial. Le résultat de la question 3 est-il atteint sur toute cette plage ?
 
 **Solution**
 
-1. **Sans revue.** $0{,}3 \times 300 = 90$ k€ espérés.
+1. **Sans revue.** $0{,}3 \times 300 = 90$ k€.
 
-2. **Avec revue.** On paie la revue, puis on corrige à 3 k€ les erreurs trouvées et à 300 k€ celles qui passent : $6 + 0{,}3 \times 0{,}8 \times 3 + 0{,}3 \times 0{,}2 \times 300 = 6 + 0{,}72 + 18 = 24{,}72$ k€. La revue fait gagner 65,28 k€ espérés.
+2. **Avec revue.** La revue coûte toujours 6 k€. Trois issues sont ensuite possibles, dessinées dans l'arbre sous la solution :
 
-3. **Seuil.** Avec un taux de détection $d$, la revue est rentable dès que $6 + 0{,}9\,d + 90\,(1 - d) \leq 90$, soit $d \geq 6/89{,}1 \approx 6{,}7$ %. Même une revue médiocre se paie.
+   - Il n'y a pas d'erreur : rien à corriger, 0 k€.
+   - L'erreur existe et on la trouve : $0{,}3 \times 0{,}8 \times 3 = 0{,}72$ k€.
+   - L'erreur existe et on la manque : $0{,}3 \times 0{,}2 \times 300 = 18$ k€.
+
+   Le total vaut $6 + 0{,}72 + 18 = 24{,}72$ k€, soit 65,28 k€ de moins.
+
+3. **Seuil.** On note $C_3$ le coût de correction en phase 3. Sans revue, le coût espéré est $0{,}3\,C_3$. Avec la revue, il vaut $6 + 0{,}72 + 0{,}06\,C_3$.
+
+   Les deux sont égaux quand $6{,}72 = 0{,}24\,C_3$, donc pour $C_3 = 6{,}72/0{,}24 = 28$ k€. Au-delà, la revue est rentable. La démonstration donne la formule générale.
+
+4. **Plage de la NASA.** Elle donne de $7 \times 3 = 21$ à $16 \times 3 = 48$ k€. Le seuil de 28 k€ est dedans : la revue est rentable dans le haut de la plage, pas dans le bas.
+
+   À 21 k€, la revue fait perdre 1,68 k€ ; à 48 k€, elle fait gagner 4,8 k€. On la paie donc, mais en sachant que le gain n'est pas garanti.
+
+```mermaid
+flowchart LR
+    R["Revue<br/>6 k€ payés"] -->|"0,7"| N["Pas d'erreur<br/>0 k€ de plus"]
+    R -->|"0,3"| E["Erreur dans<br/>le besoin"]
+    E -->|"0,8"| T["Trouvée en phase 1<br/>3 k€ de plus"]
+    E -->|"0,2"| M["Manquée, vue en phase 3<br/>300 k€ de plus"]
+```
+
+**Sur le schéma.**
+
+- **Nombres sur les flèches.** Des probabilités. Celles qui partent d'une même case ont pour somme 1.
+- **Trois issues.** Pas d'erreur : $0{,}7$. Trouvée : $0{,}3 \times 0{,}8 = 0{,}24$. Manquée : $0{,}3 \times 0{,}2 = 0{,}06$. La somme vaut bien 1.
+- **Interprétation.** L'issue la plus chère n'arrive que 6 fois sur 100, mais elle pèse 18 k€ sur un total de 24,72.
 
 ::: demonstration
 
-**Données.** $p = 0{,}3$ ; $C_1 = 3$ k€ ; $C_3 = 300$ k€ ; coût de la revue $c = 6$ k€ ; taux de détection $d = 0{,}8$.
+**Données.** Probabilité de l'erreur $p$, coût en phase 1 $C_1$, coût en phase 3 $C_3$, coût de la revue $c$, taux de détection $d$ ; $p$ et $d$ ne sont pas nuls.
 
-**On cherche.** Les coûts espérés sans et avec revue, et le taux de détection minimal.
+**On cherche.** Le coût $C_3$ à partir duquel la revue est rentable.
 
-**Raisonnement.** Démonstration directe : le coût espéré est la somme, sur chaque issue, du coût multiplié par sa probabilité ; une erreur existe avec la probabilité $p$, puis elle est trouvée avec la probabilité $d$ ou passe avec $1 - d$.
+**Raisonnement.** Démonstration directe. On écrit les deux coûts espérés, puis on cherche quand le second est le plus petit.
 
-Sans revue, l'erreur éventuelle est toujours découverte en phase 3 :
+**Étape 1, sans revue.** L'erreur existe avec la probabilité $p$ et coûte $C_3$ :
 
-$$E_0 = p \times C_3 = 0{,}3 \times 300 = 90$$
+$$E_0 = p\,C_3$$
 
-Avec la revue, on ajoute son coût certain aux deux issues possibles de l'erreur :
+**Étape 2, avec la revue.** L'erreur est trouvée avec la probabilité $p\,d$, manquée avec la probabilité $p\,(1 - d)$ :
 
-$$E_d = c + p\,d\,C_1 + p\,(1 - d)\,C_3 = 6 + 0{,}72 + 18 = 24{,}72$$
+$$E_r = c + p\,d\,C_1 + p\,(1 - d)\,C_3$$
 
-On cherche ensuite le $d$ pour lequel $E_d \leq E_0$. On développe $p\,(1 - d)\,C_3 = 90 - 90\,d$, puis on simplifie les 90 des deux membres :
+**Étape 3, comparer.** La revue est rentable quand $E_r$ ne dépasse pas $E_0$ :
 
-$$6 + 0{,}9\,d - 90\,d \leq 0 \qquad d \geq \frac{6}{89{,}1} \approx 0{,}067$$
+:::: calcul Le coût de phase 3 à partir duquel la revue est rentable
 
-**Conclusion.** La revue ramène le coût espéré de 90 à 24,72 k€ ; elle est rentable dès qu'elle détecte 6,7 % des erreurs.
+- [2] On part de la comparaison des deux coûts :
+
+  $$c + p\,d\,C_1 + p\,(1 - d)\,C_3 \leq p\,C_3$$
+
+- [4] On développe le produit du membre de gauche :
+
+  $$c + p\,d\,C_1 + p\,C_3 - p\,d\,C_3 \leq p\,C_3$$
+
+- [4] On retire $p\,C_3$ aux deux membres :
+
+  $$c + p\,d\,C_1 - p\,d\,C_3 \leq 0$$
+
+- [3] On ajoute $p\,d\,C_3$ aux deux membres :
+
+  $$c + p\,d\,C_1 \leq p\,d\,C_3$$
+
+- [3] On divise par $p\,d$, qui est positif : le sens de l'inégalité ne change pas.
+
+  $$\frac{c}{p\,d} + C_1 \leq C_3$$
+
+- [1] Résultat :
+
+  $$C_3 \geq C_1 + \frac{c}{p\,d}$$
+
+::::
+
+**Étape 4, remplacer par les valeurs.** Avec $C_1 = 3$, $c = 6$, $p = 0{,}3$ et $d = 0{,}8$ :
+
+$$C_1 + \frac{c}{p\,d} = 3 + \frac{6}{0{,}24} = 3 + 25 = 28$$
+
+**Conclusion.** La revue est rentable dès que corriger en phase 3 coûte au moins 28 k€, soit 9,3 fois le coût en phase 1.
 
 :::
 
 ```python run
-ERROR_PROBABILITY = 0.3
-COST_PHASE_1 = 3.0      # k€
-COST_PHASE_3 = 300.0    # k€
-REVIEW_COST = 6.0       # k€
-DETECTION = 0.8
+P, DETECTION = 0.3, 0.8          # probabilités
+EARLY, REVIEW = 3.0, 6.0         # k€
 
 
-def expected_cost(detection, review):
-    found = ERROR_PROBABILITY * detection * COST_PHASE_1
-    missed = ERROR_PROBABILITY * (1 - detection) * COST_PHASE_3
-    return review + found + missed
+def fr(value):
+    return f"{value:.2f}".replace(".", ",")
 
 
-def fr(value, digits):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-without = expected_cost(0.0, 0.0)
-with_review = expected_cost(DETECTION, REVIEW_COST)
-threshold = REVIEW_COST / (ERROR_PROBABILITY * (COST_PHASE_3 - COST_PHASE_1))
-print(f"sans revue : {fr(without, 2)} k€")
-print(f"avec revue : {fr(with_review, 2)} k€, gain {fr(without - with_review, 2)} k€")
-print(f"rentable dès d = {fr(100 * threshold, 1)} %")
+for late in (21, 28, 48, 300):   # k€, coût en phase 3
+    without = P * late
+    missed = P * (1 - DETECTION) * late
+    with_review = REVIEW + P * DETECTION * EARLY + missed
+    print(f"phase 3 à {late} k€ : sans revue {fr(without)}, "
+          f"avec revue {fr(with_review)}")
 ```
 
-![Exercice 4, graphe exact du coût espéré en k€ en fonction du taux de détection d de la revue, de 0 à 100 % : droite bleue avec revue, de 96 k€ à d = 0 à 6,9 k€ à d = 100 % ; tirets rouges sans revue à 90 k€ ; croisement à d ≈ 6,7 % ; point vert à d = 80 %, 24,72 k€](img/cycle-de-vie-revue-besoin.svg)
+![Exercice 4, graphe exact du coût espéré en k€ en fonction du coût de correction en phase 3, de 0 à 60 k€ : droite rouge sans revue, 0,3 fois le coût ; droite bleue avec revue, 6,72 plus 0,06 fois le coût ; croisement violet à 28 k€, pour 8,4 k€ ; bande grise de 21 à 48 k€, plage de la NASA](img/cycle-de-vie-revue-besoin.svg)
 
 **Sur le graphe.**
 
-- **Tirets rouges.** Sans revue, le coût espéré reste à 90 k€.
-- **Droite bleue.** Chaque point de détection gagné retire 0,891 k€ ; à $d = 80$ %, on tombe à 24,72 k€.
-- **Croisement.** Au-delà de 6,7 % de détection, la revue est moins chère que l'absence de revue.
-- **Interprétation.** La règle 1-10-100 rend la phase 1 presque toujours rentable à renforcer : c'est le facteur 100 entre $C_1$ et $C_3$ qui décide.
+- **Droite rouge.** Sans revue, le coût espéré vaut 0,3 fois le coût de l'erreur.
+- **Droite bleue.** Elle part de $6 + 0{,}72 = 6{,}72$ k€, puis monte cinq fois moins vite : 0,06 fois le coût de l'erreur.
+- **Croisement.** À 28 k€, les deux choix se valent : 8,4 k€ chacun.
+- **Interprétation.** La revue est une assurance. Avec $k = 10$, elle est très rentable ; avec les mesures de la NASA, elle l'est souvent, mais pas toujours. Présenter les deux calculs évite de vendre une certitude.
 
-## Exercice 5 — Ce que coûte une équipe en plateau
+## Exercice 5 — Ce que coûte une équipe qui ne se réduit pas
 
 **Difficulté : 4/5**
 
-Un projet de cellule d'usinage dure 11 mois. Le chef de projet écrit la ligne de vie de l'équipe, phase par phase :
+Un projet de cellule d'usinage dure 11 mois. Le chef de projet écrit la ligne de vie de l'équipe :
 
 | Phase | Durée (mois) | Effectif |
 |---|---|---|
-| 1 — Cadrage | 2 | 2 |
-| 2 — Planification | 2 | 5 |
-| 3 — Réalisation | 6 | 9 |
-| 4 — Clôture | 1 | 3 |
+| 1, cadrage | 2 | 2 |
+| 2, planification | 2 | 5 |
+| 3, réalisation | 6 | 9 |
+| 4, clôture | 1 | 3 |
 
-Une personne coûte 5 k€ par mois. Le directeur d'usine propose, « pour la simplicité », d'affecter les 9 personnes du pic pendant les 11 mois.
+Une personne coûte 5 k€ par mois. Le directeur propose d'affecter les 9 personnes du pic pendant les 11 mois, « pour faire simple ».
 
-1. Calculer la charge de la ligne de vie en cloche, en personnes-mois, et son coût.
-2. Calculer la charge et le coût de l'équipe en plateau ; en déduire le gaspillage et le taux d'occupation du plateau.
-3. Dans la cloche, le bureau d'études (2 des 9 personnes de la phase 3) reste rattaché toute la phase, alors que les plans sont gelés après 2 mois. Combien coûte cet oubli de sortie ?
+1. Calculer la charge de la ligne de vie, en personnes-mois, puis son coût en k€.
+2. Calculer la charge et le coût de l'équipe constante de 9 personnes.
+3. Quelle part du temps de l'équipe constante est vraiment utile, en pourcentage ?
+4. Dans la ligne de vie, 2 des 9 personnes de la phase 3 viennent du bureau d'études. Leurs plans sont terminés après 2 mois, mais le tableau les compte jusqu'à la fin de la phase : leur sortie a été oubliée. Combien coûte cet oubli, et quelle est la charge du projet une fois le tableau corrigé ?
 
 **Solution**
 
-1. **Cloche.** $2 \times 2 + 2 \times 5 + 6 \times 9 + 1 \times 3 = 71$ personnes-mois, soit $71 \times 5 = 355$ k€.
+1. **Ligne de vie.** $Q = 2 \times 2 + 2 \times 5 + 6 \times 9 + 1 \times 3 = 4 + 10 + 54 + 3 = 71$ personnes-mois. Le coût vaut $71 \times 5 = 355$ k€.
 
-2. **Plateau.** $9 \times 11 = 99$ personnes-mois, soit 495 k€ : 140 k€ de plus, +39,4 %. Le plateau n'est occupé qu'à $71/99 \approx 71{,}7$ % : plus d'un quart du temps payé ne sert à rien.
+2. **Équipe constante.** $9 \times 11 = 99$ personnes-mois, soit $99 \times 5 = 495$ k€. C'est 140 k€ de plus, soit $140/355 \approx 39{,}4$ %.
 
-3. **Sortie oubliée.** 2 personnes pendant les 4 derniers mois de la phase 3 : 8 personnes-mois, soit 40 k€ inutiles.
+3. **Part utile.** $71/99 \approx 71{,}7$ %. Plus d'un quart du temps payé ne sert à rien.
 
-::: demonstration
+4. **Sortie oubliée.** Il reste $6 - 2 = 4$ mois à 2 personnes, donc 8 personnes-mois : $8 \times 5 = 40$ k€.
 
-**Données.** Durées $d = (2, 2, 6, 1)$ mois ; effectifs $n = (2, 5, 9, 3)$ ; coût unitaire 5 k€ par personne et par mois ; pic de 9 personnes.
-
-**On cherche.** Les charges en cloche et en plateau, leur écart, le taux d'occupation et le coût de la sortie oubliée.
-
-**Raisonnement.** Démonstration directe : la charge d'une phase est son effectif multiplié par sa durée ; la charge du projet est la somme des charges des phases.
-
-Charge de la cloche, phase par phase :
-
-$$Q = \sum d_i\,n_i = 4 + 10 + 54 + 3 = 71 \text{ personnes-mois}$$
-
-Le plateau garde le pic pendant toute la durée :
-
-$$Q_p = 9 \times 11 = 99 \text{ personnes-mois}$$
-
-L'écart vaut $99 - 71 = 28$ personnes-mois, soit $28 \times 5 = 140$ k€. Rapporté à la cloche, il donne $28/71 \approx 39{,}4$ % ; le taux d'occupation du plateau est le rapport des charges :
-
-$$\frac{Q}{Q_p} = \frac{71}{99} \approx 0{,}717$$
-
-Le bureau d'études reste $6 - 2 = 4$ mois de trop, à 2 personnes : $2 \times 4 \times 5 = 40$ k€.
-
-**Conclusion.** La cloche coûte 355 k€, le plateau 495 k€ (+140 k€, occupation 71,7 %) ; une seule sortie oubliée coûte déjà 40 k€.
-
-:::
-
-```python run
-DURATIONS = [2, 2, 6, 1]        # mois
-HEADCOUNTS = [2, 5, 9, 3]       # personnes
-MONTHLY_COST = 5.0              # k€ par personne et par mois
-DESIGN_OFFICE = 2               # personnes
-FROZEN_AFTER = 2                # mois de phase 3
-
-
-def fr(value, digits):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-bell = sum(d * n for d, n in zip(DURATIONS, HEADCOUNTS))
-plateau = max(HEADCOUNTS) * sum(DURATIONS)
-print(f"cloche : {bell} personnes-mois, {fr(bell * MONTHLY_COST, 0)} k€")
-print(f"plateau : {plateau} personnes-mois, {fr(plateau * MONTHLY_COST, 0)} k€")
-print(f"gaspillage : {fr((plateau - bell) * MONTHLY_COST, 0)} k€ "
-      f"(+{fr(100 * (plateau - bell) / bell, 1)} %)")
-print(f"occupation du plateau : {fr(100 * bell / plateau, 1)} %")
-late = DESIGN_OFFICE * (DURATIONS[2] - FROZEN_AFTER) * MONTHLY_COST
-print(f"sortie oubliée du bureau d'études : {fr(late, 0)} k€")
-```
+   Le calcul de la question 1 suivait le tableau, oubli compris. Une fois le tableau corrigé, la charge descend à $71 - 8 = 63$ personnes-mois, soit 315 k€.
 
 ![Exercice 5, graphe exact de l'effectif en personnes en fonction du mois, de M0 à M11 : marches bleues de la cloche (2, 5, 9 puis 3 personnes), aire de 71 personnes-mois ; tirets rouges du plateau à 9 personnes, aire de 99 personnes-mois ; zone orange entre les deux, 28 personnes-mois soit 140 k€ ; bande violette de M6 à M10, 2 personnes du bureau d'études restées, 40 k€](img/cycle-de-vie-plateau.svg)
 
 **Sur le graphe.**
 
-- **Marches bleues.** L'aire sous la cloche vaut 71 personnes-mois : c'est ce que le projet consomme vraiment.
-- **Zone orange.** Entre la cloche et le plateau, 28 personnes-mois payées pour attendre.
-- **Bande violette.** Même dans la cloche, le bureau d'études resté de M6 à M10 coûte 40 k€.
-- **Interprétation.** La ligne de vie écrite est un outil de coût, pas seulement d'organisation : chaque entrée et chaque sortie datées valent de l'argent.
+- **Marches bleues.** L'aire sous les marches est la charge : 71 personnes-mois.
+- **Zone orange.** 28 personnes-mois payées sans travail à faire.
+- **Bande violette.** Le bureau d'études resté de M6 à M10 : 40 k€.
+- **Interprétation.** Chaque date d'entrée et de sortie vaut de l'argent. On l'écrit dans la ligne de vie, puis on la fait respecter.
 
-## Exercice 6 — Trancher une porte GO / NO-GO
+## Exercice 6 — Trois options à la porte GO / NO-GO
 
 **Difficulté : 4/5**
 
-Au jalon GO / NO-GO de M3, l'étude de faisabilité de Technoplast révèle un risque : le seul prestataire WMS du marché est surchargé et peut retarder la bascule. Trois options sont sur la table :
+Au jalon de M3, l'étude de Technoplast révèle un risque : le seul prestataire WMS disponible est surchargé. Trois options sont possibles.
 
-- **A — GO immédiat.** Si le risque se réalise (probabilité estimée à 0,45), il coûtera 90 k€ et 3 mois de bascule en plus.
-- **B — Recadrer d'abord.** Étudier un WMS de secours pendant les appels d'offres des rayonnages, pour 25 k€ certains, sans décalage si tout va bien. Le risque résiduel tombe à 0,05, à impact identique.
-- **C — NO-GO.** Arrêter, ce qui coûte 45 k€ de dédits (contrats d'études résiliés) et renonce au gain du projet.
+- **Option A, GO immédiat.** Avec une probabilité de 0,45, le prestataire est en retard : 90 k€ et 3 mois de plus.
+- **Option B, recadrer.** On prépare un WMS de secours, pour 25 k€ certains. La probabilité du retard tombe à 0,05, avec les mêmes conséquences.
+- **Option C, NO-GO.** On arrête, ce qui coûte 45 k€ d'indemnités, et le projet ne rapporte rien.
 
-1. Calculer le coût espéré et le retard espéré de l'option A.
-2. Calculer le coût espéré et le retard espéré de l'option B.
-3. Recommander une option au comité de pilotage, et préciser ce qui reste non négociable.
+![Situation de décision de l'exercice 6 : le jalon GO / NO-GO de M3 ouvre trois portes ; option A, GO immédiat avec un risque à p = 0,45 de +90 k€ et +3 mois ; option B, recadrer pour +25 k€ certains avec un risque résiduel p = 0,05 ; option C, NO-GO avec 45 k€ de dédits](img/cycle-de-vie-ex3-decision.svg)
 
-![Situation de décision de l'exercice 6 : le jalon GO / NO-GO de M3 ouvre trois portes — option A, GO immédiat avec un risque à p = 0,45 de +90 k€ et +3 mois ; option B, recadrer pour +25 k€ certains avec un risque résiduel p = 0,05 ; option C, NO-GO avec 45 k€ de dédits](img/cycle-de-vie-ex3-decision.svg)
+1. Calculer le coût espéré, en k€, des options A, B et C.
+2. Calculer le retard espéré, en mois, des options A et B.
+3. La probabilité de 0,45 est une estimation. À partir de quelle valeur l'option B coûte-t-elle moins cher que l'option A ?
+4. Recommander une option, avec une condition à respecter.
 
 **Solution**
 
-1. Le coût espéré de A est la probabilité du risque multipliée par son coût ; de même pour le retard :
+1. On applique $E = c + p\,I$ à chaque option :
 
-$$\text{Coût espéré A} = 0{,}45 \times 90 = 40{,}5\ \text{k€} \qquad \text{Retard espéré A} = 0{,}45 \times 3 = 1{,}35\ \text{mois}$$
+$$E_A = 0 + 0{,}45 \times 90 = 40{,}5 \text{ k€}$$
 
-2. Pour B, on ajoute le coût certain du recadrage à l'espérance du risque résiduel :
+Pour B, il y a un coût certain :
 
-$$\text{Coût espéré B} = 25 + 0{,}05 \times 90 = 29{,}5\ \text{k€} \qquad \text{Retard espéré B} = 0{,}05 \times 3 = 0{,}15\ \text{mois}$$
+$$E_B = 25 + 0{,}05 \times 90 = 29{,}5 \text{ k€}$$
 
-3. Recommandation : **l'option B**. Elle économise $40{,}5 - 29{,}5 = 11$ k€ de coût espéré et $1{,}35 - 0{,}15 = 1{,}2$ mois de retard espéré par rapport à A. Elle coûte aussi $45 - 29{,}5 = 15{,}5$ k€ de moins que C, tout en gardant le bénéfice du projet.
+Pour C, le coût est certain : 45 k€.
 
-Surtout, B borne le risque : au pire $25 + 90 = 115$ k€ et 3 mois, mais avec une chance sur vingt, contre près d'une chance sur deux en A.
+2. Le retard se calcule de la même façon : $0{,}45 \times 3 = 1{,}35$ mois pour A, $0{,}05 \times 3 = 0{,}15$ mois pour B.
 
-Ce qui reste non négociable :
+3. L'option A coûte $90\,p$. Elle dépasse les 29,5 k€ de B quand $p$ est supérieur à $29{,}5/90 \approx 0{,}33$. L'estimation peut donc baisser d'un quart sans changer le choix.
 
-- **Le jalon lui-même.** On ne repart pas en étude sans nouvelle décision datée : le jalon de recadrage est fixé à M4, avec les mêmes critères.
-- **Le plafond du recadrage.** Si l'étude dépasse 25 k€ ou sort de son créneau, c'est un nouveau jalon, pas une prolongation tacite.
-
-Une porte GO / NO-GO a trois sorties (GO, recadrer, NO-GO), et c'est le chiffrage espéré, pas l'impression, qui choisit.
-
-::: demonstration
-
-**Données.** Impact du risque $I = 90$ k€ et $D = 3$ mois ; probabilités $p_A = 0{,}45$ et $p_B = 0{,}05$ ; coût certain du recadrage $c_B = 25$ k€ ; dédits de C $c_C = 45$ k€.
-
-**On cherche.** Les coûts espérés $E_A$, $E_B$, $E_C$ et les retards espérés.
-
-**Raisonnement.** Démonstration directe : le coût d'une option est son coût certain plus l'espérance de son coût aléatoire, qui vaut $p \times I$ ou $0$.
-
-Pour A, il n'y a pas de coût certain :
-
-$$E_A = p_A \times I = 0{,}45 \times 90 = 40{,}5$$
-
-Pour B, on ajoute le coût certain du recadrage :
-
-$$E_B = c_B + p_B \times I = 25 + 0{,}05 \times 90 = 29{,}5$$
-
-Pour C, le coût est certain :
-
-$$E_C = 45$$
-
-On compare les trois coûts espérés :
-
-$$E_B = 29{,}5 < E_A = 40{,}5 < E_C = 45$$
-
-Le retard espéré se calcule de la même façon, avec $D$ à la place de $I$ :
-
-$$p_A \times D = 1{,}35 \qquad p_B \times D = 0{,}15$$
-
-**Conclusion.** L'option B a le plus petit coût espéré (29,5 k€) et le plus petit retard espéré (0,15 mois) : c'est elle qu'on recommande.
-
-:::
-
-```python run
-IMPACT_KEUR, DELAY_MONTHS = 90, 3
-options = {"A (GO)": (0, 0.45), "B (recadrer)": (25, 0.05)}
-for name, (certain, p) in options.items():
-    print(f"{name} : coût espéré {certain + p * IMPACT_KEUR:.1f} k€, retard espéré {p * DELAY_MONTHS:.2f} mois")
-print("C (NO-GO) : coût certain 45 k€, projet abandonné")
-```
+4. **Option B.** Elle coûte 11 k€ de moins que A en moyenne, et réduit le retard espéré. Condition : fixer tout de suite un nouveau jalon à M4, et un plafond de 25 k€ pour l'étude de secours.
 
 ![Correction de l'exercice 6 : coût espéré de 40,5 k€ pour l'option A, 29,5 k€ pour la B et 45 k€ pour la C ; retard espéré de 1,35 mois pour A, 0,15 mois pour B et projet annulé pour C](img/cycle-de-vie-ex3-couts.svg)
 
 **Sur le graphe.**
 
-- **Barres orange (A).** $0{,}45 \times 90 = 40{,}5$ k€ et $0{,}45 \times 3 = 1{,}35$ mois.
-- **Barres bleues (B).** $25 + 0{,}05 \times 90 = 29{,}5$ k€ et $0{,}05 \times 3 = 0{,}15$ mois.
-- **Barre grise (C).** 45 k€ certains, sans retard puisque le projet est abandonné.
-- **Interprétation.** Les écarts A/B (11 k€) et B/C (15,5 k€) sont du même ordre : la décision repose sur la qualité de l'estimation $p = 0{,}45$. D'où l'exigence de la faire estimer par le chef de projet, pas par l'optimisme du sponsor.
+- **À gauche.** B a le coût espéré le plus bas.
+- **À droite.** B a aussi le retard espéré le plus court. C n'a pas de retard, puisque le projet est abandonné.
+- **Interprétation.** Le pire cas compte aussi : avec B, on paie au plus $25 + 90 = 115$ k€, mais une fois sur vingt. Avec A, on paie 90 k€ presque une fois sur deux.
 
-## Exercice 7 — Rattraper un mois au jalon « plan approuvé » (exercice pivot : chemin critique et coût espéré)
+## Exercice 7 — Rattraper un mois au jalon « plan approuvé » (exercice pivot : décision)
 
 **Difficulté : 5/5**
 
-Au jalon « plan approuvé » de M5, le planning de Technoplast montre une bascule à M11, alors que la direction l'attend à M10. Chaque mois de retard coûte 20 k€ de manque à gagner. Trois tâches restent, à partir de M5 :
+Au jalon de M5, le planning de Technoplast montre une bascule à M11. La direction l'attend à M10, et un mois de retard coûte 20 k€. Trois tâches restent :
 
-- **R — Pose des rayonnages.** 4 mois, à partir de M5.
-- **P — Paramétrage du WMS.** 3 mois, à partir de M5.
-- **E — Essais intégrés et formation.** 2 mois, après la fin de R et de P.
+- **R, pose des rayonnages** : 4 mois, à partir de M5 ;
+- **P, réglage du WMS** : 3 mois, à partir de M5 ;
+- **E, essais et formation** : 2 mois, après la fin de R et de P.
 
 Le comité de pilotage a trois options :
 
-- **A — Accepter.** On garde le planning et on bascule à M11.
-- **B — Chevaucher.** On commence E un mois avant la fin de R, zone par zone. Avec une probabilité $p = 0{,}3$, un défaut de pose oblige à reprendre une zone : 40 k€ de reprise et un demi-mois de retard.
-- **C — Renforcer.** Deux poseurs de plus pendant 3 mois, à 6 k€ par personne et par mois, ramènent R à 3 mois.
+- **Option A, accepter.** On bascule à M11.
+- **Option B, chevaucher.** On commence E un mois avant la fin de R, zone par zone. Avec une probabilité $p = 0{,}3$, il faut reprendre une zone : 40 k€ et un demi-mois de retard.
+- **Option C, renforcer.** Deux poseurs de plus pendant 3 mois, à 6 k€ par personne et par mois, ramènent R à 3 mois.
 
-1. Trouver le chemin critique et la date de bascule de chaque option, sans aléa.
-2. Calculer le coût espéré de chaque option.
-3. Recommander une option, et dire jusqu'à quelle probabilité $p$ elle reste la meilleure.
+1. Trouver la date de bascule de chaque option, sans aléa.
+2. Calculer le coût espéré de chaque option, en k€.
+3. Jusqu'à quelle probabilité $p$ l'option B reste-t-elle la moins chère ?
+4. Quelle décision proposer au comité ?
 
 ![Exercice 7 : réseau des tâches restantes à partir du jalon de M5, à l'échelle des mois : R, pose des rayonnages, 4 mois (M5 → M9) ; P, paramétrage du WMS, 3 mois (M5 → M8) ; E, essais intégrés, 2 mois après R et P (M9 → M11) ; chemin critique R → E en rouge, marge de 1 mois sur P ; bascule attendue M10 en tirets verts](img/cycle-de-vie-rattrapage-reseau.svg)
 
-**Rappel.** [Waterfall et chemin critique](waterfall-chemin-critique.md) : le chemin critique est la chaîne de dépendances la plus longue du réseau ; il fixe la durée du projet, et seul le raccourcir avance la date de fin.
-
-**Rappel.** [Probabilités conditionnelles et loi binomiale](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : l'espérance d'une variable aléatoire est la moyenne de ses valeurs pondérées par leurs probabilités.
+**Rappel.** [Waterfall et chemin critique](waterfall-chemin-critique.md) : le chemin critique est la plus longue suite de tâches qui dépendent l'une de l'autre. Il fixe la date de fin.
 
 **Solution**
 
-1. **Chemins.** Sans changement, R → E dure $4 + 2 = 6$ mois et P → E 5 mois : le chemin critique est R → E, bascule à M11.
+1. **Dates.** Sans changement, la suite R puis E dure $4 + 2 = 6$ mois, la suite P puis E dure 5 mois. La plus longue fixe la fin : M11.
 
-   B ramène R → E à $4 + 2 - 1 = 5$ mois : M10. C ramène R à 3 mois ; R → E et P → E durent alors tous deux 5 mois : M10, avec deux chemins critiques.
+   Raccourcir une suite ne suffit pas : il faut vérifier que l'autre ne devient pas la plus longue. Ici, P puis E dure $3 + 2 = 5$ mois, donc la bascule ne peut pas tomber avant M10.
 
-2. **Coûts espérés.** A : 20 k€ certains. B : $0{,}3 \times (40 + 0{,}5 \times 20) = 15$ k€. C : $2 \times 3 \times 6 = 36$ k€ certains.
+   - **Option B.** R puis E dure $4 + 2 - 1 = 5$ mois. Les deux suites durent 5 mois : M10.
+   - **Option C.** R passe à 3 mois, donc R puis E dure $3 + 2 = 5$ mois. Les deux suites durent 5 mois : M10.
 
-3. **Choix.** B est la moins chère en moyenne. Elle reste meilleure que A tant que $p \times 50 < 20$, soit $p < 0{,}4$ ; C n'est jamais intéressante ici.
+2. **Coûts espérés.** L'option A coûte 20 k€ certains. L'aléa de B coûte $40 + 0{,}5 \times 20 = 50$ k€, donc B coûte $0{,}3 \times 50 = 15$ k€. L'option C coûte $2 \times 3 \times 6 = 36$ k€ certains.
 
-**Décision : on choisit B, le chevauchement, à condition de contrôler chaque zone posée avant d'y lancer les essais. Si les premières zones montrent un taux de reprise au-delà de 40 %, on revient à A et l'on annonce M11 : un mois de retard annoncé coûte moins qu'une suite de reprises.**
+3. **Seuil.** B coûte $50\,p$ et A 20 k€. B est la moins chère tant que $p$ est inférieur à $20/50 = 0{,}4$. L'option C, à 36 k€, n'est jamais la moins chère.
 
-::: demonstration
+4. **Décision : l'option B.** On contrôle chaque zone posée avant d'y lancer les essais. Si les premières zones montrent plus de 40 % de reprises, on revient à A et on annonce M11.
 
-**Données.** Durées R = 4, P = 3, E = 2 mois ; départ M5 ; coût du retard 20 k€ par mois ; reprise 40 k€ et 0,5 mois avec $p = 0{,}3$ ; renfort 2 personnes × 3 mois × 6 k€.
-
-**On cherche.** Les dates de bascule et les coûts espérés des trois options, puis le seuil de $p$.
-
-**Raisonnement.** Démonstration directe : la date de fin est le départ plus la longueur du plus long chemin ; le coût espéré d'une option est son coût certain plus la probabilité de l'aléa multipliée par son coût.
-
-Longueur des chemins, sans changement puis avec chevauchement :
-
-$$\max(4 + 2\,;\,3 + 2) = 6 \text{ mois} \qquad \max(4 + 2 - 1\,;\,3 + 2) = 5 \text{ mois}$$
-
-Avec le renfort, R passe à 3 mois, et les deux chemins sont égaux :
-
-$$\max(3 + 2\,;\,3 + 2) = 5 \text{ mois}$$
-
-Le coût de l'aléa de B est la reprise plus le demi-mois de retard, $40 + 0{,}5 \times 20 = 50$ k€. Coûts espérés :
-
-$$E_A = 20 \qquad E_B = 0{,}3 \times 50 = 15 \qquad E_C = 2 \times 3 \times 6 = 36$$
-
-B reste meilleure que A tant que $50\,p < 20$ ; on divise par 50 :
-
-$$p < \frac{20}{50} = 0{,}4$$
-
-**Conclusion.** Le chemin critique R → E fixe la bascule à M11 ; B et C la ramènent à M10. B coûte 15 k€ espérés, A 20 k€ et C 36 k€ : on choisit B tant que la probabilité de reprise reste sous 0,4.
-
-:::
+Ce programme permet d'essayer d'autres durées et d'autres coûts :
 
 ```python run
-START = 5                     # mois
-DURATIONS = {"R": 4, "P": 3, "E": 2}
-DELAY_COST = 20.0             # k€ par mois de retard
-REWORK_PROBABILITY = 0.3
-REWORK_COST = 40.0            # k€
-REWORK_DELAY = 0.5            # mois
-EXTRA_PEOPLE, EXTRA_MONTHS, MONTHLY_COST = 2, 3, 6.0
+START = 5                        # mois du jalon
+R, P_WMS, E = 4, 3, 2            # durées en mois
+DELAY_COST = 20                  # k€ par mois de retard
+REWORK = 40 + 0.5 * DELAY_COST   # k€, coût de l'aléa de B
+PROBABILITY = 0.3
 
 
-def fr(value, digits):
-    return f"{value:.{digits}f}".replace(".", ",")
+def end(r, overlap=0):
+    return START + max(r + E - overlap, P_WMS + E)
 
 
-def finish(r, p, e, overlap=0):
-    return START + max(r + e - overlap, p + e)
-
-
-r, p, e = DURATIONS["R"], DURATIONS["P"], DURATIONS["E"]
-print(f"A : bascule M{finish(r, p, e)}")
-print(f"B : bascule M{finish(r, p, e, overlap=1)}")
-print(f"C : bascule M{finish(r - 1, p, e)}")
-hazard = REWORK_COST + REWORK_DELAY * DELAY_COST
-costs = {"A": DELAY_COST, "B": REWORK_PROBABILITY * hazard,
-         "C": EXTRA_PEOPLE * EXTRA_MONTHS * MONTHLY_COST}
-for name, cost in costs.items():
-    print(f"coût espéré {name} : {fr(cost, 0)} k€")
-print(f"B reste meilleure que A tant que p < {fr(DELAY_COST / hazard, 1)}")
+print(f"A : bascule M{end(R)}, {DELAY_COST} k€")
+print(f"B : bascule M{end(R, overlap=1)}, {PROBABILITY * REWORK:.0f} k€")
+print(f"C : bascule M{end(R - 1)}, {2 * 3 * 6} k€")
+limit = f"{DELAY_COST / REWORK:.1f}".replace(".", ",")
+print(f"B est la moins chère tant que p < {limit}")
 ```
 
 ![Exercice 7, graphe exact du coût espéré en k€ en fonction de la probabilité de reprise p, de 0 à 1 : droite bleue de l'option B, 50 p, de 0 à 50 k€ ; tirets orange de l'option A à 20 k€ ; tirets violets de l'option C à 36 k€ ; point vert à p = 0,3, 15 k€ ; croisement A / B à p = 0,4](img/cycle-de-vie-rattrapage-couts.svg)
 
 **Sur le graphe.**
 
-- **Droite bleue.** Le coût espéré de B croît de 50 k€ par unité de probabilité ; à $p = 0{,}3$, il vaut 15 k€.
-- **Tirets orange.** A coûte 20 k€ quoi qu'il arrive ; la droite bleue la croise à $p = 0{,}4$.
-- **Tirets violets.** C, à 36 k€, reste toujours au-dessus de A : elle n'est jamais la moins chère.
-- **Interprétation.** La décision dépend d'un seul nombre, $p$ : c'est lui qu'il faut mesurer sur les premières zones, plutôt que de débattre des options.
+- **Droite bleue.** Le coût espéré de B monte avec $p$ : 15 k€ pour $p = 0{,}3$.
+- **Tirets.** A coûte toujours 20 k€, C toujours 36 k€.
+- **Interprétation.** Le choix entre A et B dépend d'un seul nombre, $p$. Mieux vaut le mesurer sur les premières zones que débattre des options.
 
 # Ce qu'il faut retenir
 
-- Un projet est unique, borné dans le temps, budgété et producteur d'un livrable ; le fonctionnement récurrent n'a aucune de ces quatre propriétés.
+## Cinq questions pour vérifier
 
-  - **$\boldsymbol{\text{projet} = \text{unicité} + \text{dates début/fin} + \text{budget} + \text{livrable}}$**
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- Le projet produit un livrable, le programme un bénéfice coordonné, le portefeuille des décisions d'investissement alignées sur la stratégie.
+1. Un responsable annonce : « La date du jalon est passée, donc la phase est terminée. » Vrai ou faux ? Justifiez par une phrase.
+2. Un projet a un budget de 200 k€, réparti en 20, 30, 130 et 20 k€ sur quatre phases. Quelle somme reste-t-il à décider à la fin de la phase 2 ?
+3. Une erreur coûte 2 k€ en phase 1. Avec l'hypothèse d'un coût multiplié par 5 à chaque phase, combien coûte-t-elle en phase 3 ?
+4. Une équipe compte 3 personnes pendant 2 mois, puis 6 personnes pendant 4 mois. Calculez sa charge en personnes-mois.
+5. Une option coûte 8 k€, avec une probabilité de 0,1 de payer 50 k€ de plus. Calculez son coût espéré.
 
-  - **$\boldsymbol{\text{projet} \subset \text{programme} \subset \text{portefeuille}}$**
+**Solution**
 
-- Une phase se ferme sur une décision prise à un jalon, appuyée sur un livrable complet et relu ; jamais sur la seule date du calendrier.
+1. **Faux : une phase se ferme sur une décision.** Il faut un livrable terminé et relu, qui permet de décider. À revoir : [Règle 1](#regle-1-une-phase-se-ferme-sur-une-decision-pas-sur-une-date).
+2. **150 k€.** Les phases 1 et 2 engagent $20 + 30 = 50$ k€, et $200 - 50 = 150$. À revoir : [Règle 4](#regle-4-le-budget-engage-dit-ce-qu-il-reste-a-decider).
+3. **50 k€.** On traverse deux phases : $2 \times 5^2 = 50$. À revoir : [Règle 2](#regle-2-une-erreur-trouvee-tard-coute-plus-cher).
+4. **30 personnes-mois.** $2 \times 3 + 4 \times 6 = 6 + 24 = 30$. À revoir : [Règle 3](#regle-3-l-equipe-grossit-puis-se-reduit).
+5. **13 k€.** $8 + 0{,}1 \times 50 = 13$. À revoir : [Règle 5](#regle-5-comparer-des-options-avec-leur-cout-espere).
 
-  - **$\boldsymbol{\text{jalon} = \text{date} + \text{critères} + \text{décision}}$**
+## L'essentiel
 
-- Le pouvoir de décision fond à mesure que le budget s'engage : au GO, 15,6 % du budget est engagé ; à la bascule, 93,8 %.
-
-  - **$\boldsymbol{\text{Budget engagé au jalon} = \text{somme des budgets des phases terminées}}$**
-
-- Le coût de correction d'une erreur de besoin est multiplié par 10 à chaque phase traversée.
-
-  - **$\boldsymbol{\text{coût en phase } n = 3 \times 10^{\,n-1}\ \text{k€}}$**
-
-- L'équipe suit une cloche : petite au cadrage, pleine en réalisation, réduite à la clôture ; un plateau constant coûte ici +82 % de charge.
-
-  - **$\boldsymbol{\text{Taux de jalons tenus} = \dfrac{\text{jalons franchis à l'heure}}{\text{jalons franchis}}}$**
-
-- Un projet n'est fini que lorsque le bilan est signé : sans clôture, les erreurs se payent une deuxième fois sur le projet suivant.
-
-  - **$\boldsymbol{\text{coût d'un bilan} \approx 2\ \text{k€} \ll 30\ \text{k€}}$**
+- Un projet a un résultat unique, un début et une fin, un budget et un livrable.
+- Un projet donne un livrable, un programme un bénéfice commun. Le portefeuille sert à choisir où mettre l'argent.
+- Cadrer, planifier, réaliser, clore : chaque phase se ferme sur une décision prise avec un livrable relu.
+- Le découpage en phases convient quand on sait décrire le résultat. Si le besoin bouge, on livre par petits morceaux.
+- Une erreur trouvée tard coûte plus cher. Le facteur $k$ est une hypothèse, pas une loi :
+  - $\boldsymbol{C_n = C_1 \times k^{\,n-1}}$
+- L'équipe grossit puis se réduit. Sa charge est l'aire sous la courbe de l'effectif :
+  - $\boldsymbol{Q = \sum_i d_i \times n_i}$
+- Le budget engagé à un jalon est la somme des budgets des phases terminées :
+  - $\boldsymbol{E_k = b_1 + b_2 + \dots + b_k}$
+- Pour comparer des options, on ajoute au coût certain la probabilité de l'aléa multipliée par son coût :
+  - $\boldsymbol{E = c + p \times I}$
+- Image mentale : un projet est un couloir avec des portes. On n'ouvre la suivante qu'avec le bon dossier en main.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Distinguer un projet d'un fonctionnement récurrent | unicité + dates + budget + livrable | Représente |
-| Situer un projet dans l'ensemble des initiatives | projet ⊂ programme ⊂ portefeuille | Représente |
-| Savoir quand le projet change de phase | jalon = date + critères + décision sur un livrable relu | Règle 1 |
-| Chiffrer l'intérêt de détecter tôt une erreur de besoin | règle 1-10-100 : × 10 par phase traversée | Règle 2 |
-| Organiser les entrées et les sorties d'équipe | ligne de vie en cloche, écrite phase par phase | Règle 3 |
-| Mesurer la liberté de décision restante | Budget engagé = somme des phases terminées | Indicateurs |
-| Mesurer la tenue du cadre de gouvernance | Taux de jalons tenus = jalons à l'heure / jalons franchis | Indicateurs |
-| Trancher une porte GO / NO-GO | coût espéré = p(échec) × coût + coûts certains ; GO, recadrer ou NO-GO | Exercice 6 |
-| Mesurer la tenue des jalons | écart = date réelle − date prévue ; taux = jalons tenus / jalons franchis | Exercice 1 |
-| Décider d'une revue de besoin | coût espéré = revue + p d C₁ + p (1 − d) C₃ | Exercice 4 |
-| Chiffrer une ligne de vie | charge = Σ durée × effectif, en personnes-mois | Exercice 5 |
-| Rattraper un retard à un jalon | raccourcir le chemin critique, puis comparer les coûts espérés | Exercice 7 |
+| Savoir si c'est un projet | résultat unique, dates, budget, livrable : il faut les quatre | Ce qui fait un projet |
+| Choisir entre phases et petites livraisons | résultat facile à décrire : phases ; besoin qui bouge : livraisons courtes | Quand ce découpage aide |
+| Fermer une phase | demander « quel livrable le prouve, et qui l'a relu ? » | Règle 1 |
+| Mesurer la tenue des dates | jalons à l'heure ÷ jalons franchis | Règle 1 |
+| Estimer le coût d'une erreur tardive | coût en phase 1 × facteur, une fois par phase traversée ; essayer deux facteurs | Règle 2 |
+| Chiffrer une équipe | additionner durée × effectif pour chaque phase, puis × coût d'une personne-mois | Règle 3 |
+| Savoir ce qu'il reste à décider | budget total − budgets des phases terminées | Règle 4 |
+| Comparer des options | coût certain + probabilité de l'aléa × coût de l'aléa | Règle 5 |
+| Savoir si une revue est rentable | comparer le coût tardif à : coût précoce + prix de la revue ÷ (probabilité de l'erreur × taux de détection) | Exercice 4 |
+| Tester une estimation | chercher la valeur qui rend deux options égales, puis dire si on en est loin | Exercices 6 et 7 |
+| Rattraper un retard | raccourcir la plus longue suite de tâches, puis comparer les coûts espérés | Exercice 7 |
 
 # Ressources et liens
 
-- [Vidéos : le cycle de vie d'un projet et ses phases](https://www.youtube.com/results?search_query=cycle+de+vie+d%27un+projet+phases)
-- [Vidéos : différence entre projet, programme et portefeuille](https://www.youtube.com/results?search_query=diff%C3%A9rence+projet+programme+portefeuille)
-- [Vidéos : jalon, livrable et phase, la différence](https://www.youtube.com/results?search_query=jalon+livrable+phase+projet)
-- [Vidéos : règle du 1-10-100 et coût de la non-qualité](https://www.youtube.com/results?search_query=r%C3%A8gle+1+10+100+co%C3%BBt+non+qualit%C3%A9)
+## Sources du cours
+
+- [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf) : preuve « Le coût espéré d'une option ».
+- [J. Stecklein et al., *Error Cost Escalation Through the Project Life Cycle*, NASA, 2004 (en anglais)](https://ntrs.nasa.gov/citations/20100036670) : plages de coût de la règle 2 et de l'exercice 4.
+- [T. Menzies et al., *Are Delayed Issues Harder to Resolve?*, 2016 (en anglais)](https://arxiv.org/abs/1609.04886) : étude de 171 projets de logiciels citée dans la règle 2.
+
+## Vidéos et liens
+
+- [D. Arnold et P. Corbel, Le découpage d'un projet en tâches, université Paris-Saclay et AUNEGe : les quatre temps d'un projet, puis le découpage en lots (PDF)](https://moodle.luniversitenumerique.fr/pluginfile.php/29318/mod_folder/content/0/GdP-chap-3-lecon-2-cours.pdf)
+- [Programme du BUT Génie mécanique et productique, annexe 10 : la ressource R2.09 est page 100 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
+- [Vidéos : jalon, livrable et phase, la différence (YouTube)](https://www.youtube.com/results?search_query=jalon+livrable+phase+projet)
+- [Vidéos : projet, programme et portefeuille (YouTube)](https://www.youtube.com/results?search_query=diff%C3%A9rence+projet+programme+portefeuille)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

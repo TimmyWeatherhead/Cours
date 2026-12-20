@@ -1,31 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 7 : un peson à ressort ; une masse accrochée tire le ressort avec son poids ; l&#x27;allongement mesuré sur la règle est proportionnel à cette force ; la pièce inconnue allonge le ressort de 8,6 cm</title>
-<rect x="1" y="1" width="918" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
-<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : un peson à ressort</text>
-<line x1="260.0" y1="60.0" x2="460.0" y2="60.0" stroke="#1f2937" stroke-width="4"/>
-<polyline points="360,60 346.0,68.0 374.0,78.0 346.0,88.0 374.0,98.0 346.0,108.0 374.0,118.0 346.0,128.0 374.0,138.0 346.0,148.0 374.0,158.0 346.0,168.0 374.0,178.0 346.0,188.0 374.0,198.0 360,210" fill="none" stroke="#2563eb" stroke-width="3"/>
-<rect x="320.0" y="210.0" width="80.0" height="60.0" fill="#ea580c" fill-opacity="0.25" stroke="#ea580c" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="360.0" y="246.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">pièce</text>
-<line x1="360.0" y1="270.0" x2="360.0" y2="340.0" stroke="#7c3aed" stroke-width="4" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="330.0" font-size="14" fill="#7c3aed" text-anchor="start" font-weight="bold">P</text>
-<line x1="470.0" y1="60.0" x2="470.0" y2="214.0" stroke="#1f2937" stroke-width="2"/>
-<line x1="470.0" y1="60.0" x2="480.0" y2="60.0" stroke="#1f2937" stroke-width="1"/>
-<line x1="470.0" y1="75.4" x2="480.0" y2="75.4" stroke="#1f2937" stroke-width="1"/>
-<line x1="470.0" y1="90.8" x2="480.0" y2="90.8" stroke="#1f2937" stroke-width="1"/>
-<line x1="470.0" y1="106.2" x2="480.0" y2="106.2" stroke="#1f2937" stroke-width="1"/>
-<line x1="470.0" y1="121.6" x2="480.0" y2="121.6" stroke="#1f2937" stroke-width="1"/>
-<line x1="470.0" y1="137.0" x2="480.0" y2="137.0" stroke="#1f2937" stroke-width="1"/>
-<line x1="470.0" y1="152.4" x2="480.0" y2="152.4" stroke="#1f2937" stroke-width="1"/>
-<line x1="470.0" y1="167.8" x2="480.0" y2="167.8" stroke="#1f2937" stroke-width="1"/>
-<line x1="470.0" y1="183.2" x2="480.0" y2="183.2" stroke="#1f2937" stroke-width="1"/>
-<line x1="470.0" y1="198.6" x2="480.0" y2="198.6" stroke="#1f2937" stroke-width="1"/>
-<line x1="470.0" y1="214.0" x2="480.0" y2="214.0" stroke="#1f2937" stroke-width="1"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="66.0" font-size="12" fill="#1f2937" text-anchor="start">0</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="490.0" y="214.0" font-size="12" fill="#1f2937" text-anchor="start">10 cm</text>
-<line x1="400.0" y1="192.0" x2="520.0" y2="192.0" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="530.0" y="196.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">8,6 cm</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="120.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">allongement proportionnel</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="142.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">au poids accroché</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="680.0" y="180.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">étalonné avec 2 à 10 kg</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Exercice 7 : à gauche, le ressort à vide, son extrémité est en face du zéro de la règle ; à droite, la pièce accrochée tire le ressort avec son poids P et l'allonge de 8,6 cm</title>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<defs><marker id="mv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : un peson à ressort</text>
+<line x1="140" y1="64" x2="600" y2="64" stroke="#1f2937" stroke-width="4"/>
+<polyline points="220.0,64.0 220.0,72.0 206.0,74.1 234.0,78.4 206.0,82.7 234.0,87.0 206.0,91.3 234.0,95.6 206.0,99.9 234.0,104.1 206.0,108.4 234.0,112.7 206.0,117.0 234.0,121.3 206.0,125.6 234.0,129.9 220.0,132.0 220.0,140.0" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="380.0,64.0 380.0,72.0 366.0,79.1 394.0,93.2 366.0,107.3 394.0,121.4 366.0,135.5 394.0,149.6 366.0,163.7 394.0,177.9 366.0,192.0 394.0,206.1 366.0,220.2 394.0,234.3 366.0,248.4 394.0,262.5 380.0,269.6 380.0,277.6" fill="none" stroke="#2563eb" stroke-width="3" stroke-linejoin="round"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="190" y="106" font-size="13" fill="#374151" text-anchor="end" font-weight="bold">à vide</text>
+<rect x="340" y="277.6" width="80" height="56" rx="4" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="380" y="310.6" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">pièce</text>
+<line x1="380" y1="333.6" x2="380" y2="403.6" stroke="#7c3aed" stroke-width="4" marker-end="url(#mv)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="394" y="389.6" font-size="15" fill="#7c3aed" text-anchor="start" font-weight="bold">P</text>
+<line x1="500" y1="140" x2="500" y2="300" stroke="#1f2937" stroke-width="2"/>
+<line x1="500" y1="140" x2="514" y2="140" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="500" y1="156" x2="508" y2="156" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="500" y1="172" x2="508" y2="172" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="500" y1="188" x2="508" y2="188" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="500" y1="204" x2="508" y2="204" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="500" y1="220" x2="514" y2="220" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="500" y1="236" x2="508" y2="236" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="500" y1="252" x2="508" y2="252" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="500" y1="268" x2="508" y2="268" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="500" y1="284" x2="508" y2="284" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="500" y1="300" x2="514" y2="300" stroke="#1f2937" stroke-width="1.5"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="522" y="145" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">0 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="522" y="225" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">5 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="522" y="305" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">10 cm</text>
+<line x1="220" y1="140" x2="500" y2="140" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<line x1="420" y1="277.6" x2="590" y2="277.6" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="598" y="282.6" font-size="15" fill="#ea580c" text-anchor="start" font-weight="bold">allongement : 8,6 cm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="598" y="306.6" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">proportionnel au poids P accroché</text>
 </svg>

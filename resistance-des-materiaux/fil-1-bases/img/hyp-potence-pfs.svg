@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 7 : flèche isolée AB de 2 m ; tension du tirant T ≈ 11 196 N, inclinée de ≈ 26,57° vers C ; charge F = 4 905 N en B et poids propre Q ≈ 204 N au milieu ; réactions en A : X_A ≈ 10 014 N et Y_A ≈ 102 N ; contrainte du tirant de Ø 10 mm ≈ 142,6 MPa</title>
+<title id="t">Exercice 7 : bras isolé AB de 2 m ; tension du tirant T ≈ 11 196 N, inclinée de ≈ 26,57° vers C ; charge F = 4 905 N en B et poids propre Q ≈ 204 N au milieu ; réactions en A : X_A ≈ 10 014 N et Y_A ≈ 102 N ; contrainte du tirant de Ø 10 mm ≈ 142,6 MPa</title>
 <rect x="1" y="1" width="918" height="398" rx="14" fill="#ffffff" stroke="#d1d5db"/>
-<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la flèche isolée</text>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ak-059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak-1f2937" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ak-dc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : le bras isolé</text>
 <line x1="200.0" y1="230.0" x2="680.0" y2="230.0" stroke="#1f2937" stroke-width="8"/>
-<line x1="680.0" y1="230.0" x2="527.9" y2="154.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="680.0" y1="230.0" x2="527.9" y2="154.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak-dc2626)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="517.5" y="141.7" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">T ≈ 11 196 N, α ≈ 26,57°</text>
-<line x1="680.0" y1="236.0" x2="680.0" y2="310.0" stroke="#1f2937" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="680.0" y1="236.0" x2="680.0" y2="310.0" stroke="#1f2937" stroke-width="3" marker-end="url(#ak-1f2937)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="300.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">F = 4 905 N</text>
-<line x1="440.0" y1="236.0" x2="440.0" y2="280.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak)"/>
+<line x1="440.0" y1="236.0" x2="440.0" y2="280.0" stroke="#1f2937" stroke-width="2.5" marker-end="url(#ak-1f2937)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="448.0" y="275.0" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">Q ≈ 204 N</text>
-<line x1="100.0" y1="230.0" x2="192.0" y2="230.0" stroke="#059669" stroke-width="3" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="138.0" y="252.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">X_A ≈ 10 014 N</text>
-<line x1="200.0" y1="290.0" x2="200.0" y2="238.0" stroke="#059669" stroke-width="3" marker-end="url(#ak)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="208.0" y="290.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">Y_A ≈ 102 N</text>
+<line x1="100.0" y1="230.0" x2="192.0" y2="230.0" stroke="#059669" stroke-width="3" marker-end="url(#ak-059669)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="138.0" y="252.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">X<tspan dy="4" font-size="12">A</tspan><tspan dy="-4"> ≈ 10 014 N</tspan></text>
+<line x1="200.0" y1="290.0" x2="200.0" y2="238.0" stroke="#059669" stroke-width="3" marker-end="url(#ak-059669)"/>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="208.0" y="290.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">Y<tspan dy="4" font-size="12">A</tspan><tspan dy="-4"> ≈ 102 N</tspan></text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="186.0" y="216.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="694.0" y="222.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="360.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">tirant Ø 10 mm : σ ≈ 142,6 MPa ≤ 160 MPa</text>

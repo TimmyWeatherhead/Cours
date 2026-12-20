@@ -10,7 +10,7 @@
   <rect x="540" y="90" width="300" height="90" rx="8" fill="#ea580c" opacity="0.12"/>
   <rect x="540" y="90" width="300" height="90" rx="8" fill="none" stroke="#ea580c" stroke-width="2"/>
   <text x="690.0" y="80.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle">Sur quoi le produit agit-il ?</text>
-  <text x="690.0" y="125.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">les cartons de composants</text>
+  <text x="690.0" y="125.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">les cartons de pièces</text>
   <text x="690.0" y="143.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1f2937" text-anchor="middle">(12 kg, 20 cartons par minute)</text>
   <ellipse cx="450" cy="290" rx="150" ry="48" fill="#7c3aed" opacity="0.12"/>
   <ellipse cx="450" cy="290" rx="150" ry="48" fill="none" stroke="#7c3aed" stroke-width="2.5"/>

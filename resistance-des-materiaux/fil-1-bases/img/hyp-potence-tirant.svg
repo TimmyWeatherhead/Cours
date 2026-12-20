@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 7 : potence murale ; flèche IPE 120 de 2 m articulée au mur en A ; tirant de B à C, 1 m au-dessus de A, articulé à ses deux bouts ; palan F = 4 905 N en B ; ronds de Ø 8, 10 ou 12 mm, contrainte limite 160 MPa</title>
+<title id="t">Exercice 7 : potence murale ; bras IPE 120 de 2 m articulée au mur en A ; tirant de B à C, 1 m au-dessus de A, articulé à ses deux bouts ; palan F = 4 905 N en B ; ronds de Ø 8, 10 ou 12 mm, contrainte limite 160 MPa</title>
 <rect x="1" y="1" width="918" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
-<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ak-6b7280" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><marker id="ak-dc2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la potence à tirant</text>
 <rect x="180.0" y="60.0" width="30.0" height="330.0" fill="#6b7280" fill-opacity="0.5" stroke="#6b7280" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="195.0" y="405.0" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="bold">mur</text>
@@ -13,11 +13,11 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="198.0" y="90.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">C</text>
 <circle cx="660" cy="320" r="6" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="678.0" y="310.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
-<line x1="660.0" y1="328.0" x2="660.0" y2="395.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="660.0" y1="328.0" x2="660.0" y2="395.0" stroke="#dc2626" stroke-width="3" marker-end="url(#ak-dc2626)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="670.0" y="380.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">palan F = 4 905 N</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="348.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">flèche IPE 120, 2 m, 10,4 kg/m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440.0" y="348.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">bras IPE 120, 2 m, 10,4 kg/m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="198.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">tirant rond Ø 8, 10 ou 12 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="216.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">160 MPa au plus</text>
-<line x1="250.0" y1="320.0" x2="250.0" y2="100.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak)" marker-end="url(#ak)"/>
+<line x1="250.0" y1="320.0" x2="250.0" y2="100.0" stroke="#6b7280" stroke-width="1.2" marker-start="url(#ak-6b7280)" marker-end="url(#ak-6b7280)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="258.0" y="215.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">1 m</text>
 </svg>

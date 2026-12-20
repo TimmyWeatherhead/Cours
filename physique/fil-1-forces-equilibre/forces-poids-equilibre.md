@@ -12,21 +12,36 @@ resume: Une action mécanique se modélise par une force, que l'on représente p
 
 > **Programme officiel** · Programme de physique-chimie du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · « Mouvement et interactions » : actions de contact et à distance modélisées par des forces, force de pesanteur P = mg, situations d'équilibre statique
 
+**À la fin de ce cours, vous saurez :**
+
+- faire l'inventaire des forces qui agissent sur un objet (exercices 2, 4, 5 et 6) ;
+- calculer un poids et le représenter par une flèche à l'échelle (exercices 1 et 3) ;
+- trouver une force inconnue sur un objet immobile : appui, câble ou cale (exercices 2, 4, 5 et 6) ;
+- peser un objet avec un ressort étalonné (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Actions mécaniques et forces
 
-Quand un objet agit sur un autre, on dit qu'il exerce sur lui une **action mécanique**. Une action mécanique peut mettre un objet en mouvement, modifier son mouvement, le déformer, ou au contraire le maintenir immobile. On distingue deux familles :
+Votre sac de cours tire sur votre épaule. Votre pied pousse un ballon. Un aimant attire un clou sans le toucher. À chaque fois, un objet agit sur un autre.
 
-- les **actions de contact**, qui n'existent que si les deux objets se touchent : la main qui pousse un chariot, le câble qui tient une charge, la table qui porte une pièce ;
-- les **actions à distance**, qui s'exercent sans contact : l'attraction de la Terre, l'action d'un aimant.
+On dit que le premier exerce sur le second une **action mécanique**. Une action mécanique peut mettre un objet en mouvement, modifier son mouvement, le déformer, ou au contraire le maintenir immobile. On distingue deux familles :
+
+- les **actions de contact** n'existent que si les deux objets se touchent. Exemples : le pied qui pousse le ballon, la table qui porte un livre, ou, à l'atelier, le câble qui tient une charge ;
+- les **actions à distance** s'exercent sans contact. Exemples : l'attraction de la Terre, l'action d'un aimant.
 
 Pour raisonner sur une action mécanique, le physicien la **modélise par une force**. Une force est caractérisée par quatre éléments, que l'on représente par un **segment fléché** :
 
 - son **point d'application** : l'endroit où s'exerce l'action, c'est l'origine de la flèche ;
 - sa **direction** : la droite qui porte la flèche (verticale, horizontale, inclinée) ;
 - son **sens** : vers le haut ou vers le bas, vers la gauche ou vers la droite ;
-- sa **valeur**, exprimée en **newtons** (symbole N) et mesurée avec un dynamomètre. Sur un schéma, la longueur de la flèche est proportionnelle à la valeur, selon une échelle que l'on indique toujours, par exemple 1 cm pour 20 N.
+- sa **valeur**, exprimée en **newtons** (symbole N) et mesurée avec un **dynamomètre**, un appareil à ressort. Sur un schéma, la longueur de la flèche est proportionnelle à la valeur, selon une échelle que l'on indique toujours, par exemple 1 cm pour 20 N.
 
 ![1. Une flèche de force : point d'application, direction, sens et longueur proportionnelle à la valeur. 2. Pièce posée sur une table : le poids P vers le bas, la réaction R de la table vers le haut, même longueur](img/frc-fleche.svg)
 
@@ -40,7 +55,7 @@ La valeur d'une force se mesure en **newtons**, avec le symbole N.
 
 ## Le diagramme objet-interaction
 
-Avant de dessiner la moindre flèche, on commence toujours de la même façon : on choisit le **système étudié**, c'est-à-dire l'objet dont on veut comprendre le comportement, puis on fait l'inventaire de tout ce qui agit sur lui.
+Avant de dessiner la moindre flèche, on choisit le **système étudié** : c'est l'objet dont on veut comprendre le comportement. Puis on fait l'inventaire de tout ce qui agit sur lui.
 
 Le **diagramme objet-interaction** sert à cela : on écrit le système au centre et les objets qui interagissent avec lui tout autour. On relie chaque objet au système par un trait plein pour une action de contact, en pointillés pour une action à distance.
 
@@ -63,13 +78,17 @@ Chaque trait donne une force.
 
 ## Le poids, une action à distance
 
-La Terre attire vers elle tous les objets situés à son voisinage. Cette action à distance est modélisée par une force appelée **poids**, notée $\vec{P}$.
+La Terre attire vers elle tous les objets situés à son voisinage. Cette action à distance est modélisée par une force appelée **poids**, notée $\vec{P}$. La petite flèche au-dessus de la lettre rappelle qu'une force a une direction et un sens. Sans la flèche, $P$ désigne seulement sa valeur, en newtons.
 
-Ses caractéristiques sont toujours les mêmes : le point d'application est le **centre de gravité** de l'objet, la direction est la **verticale** du lieu, le sens est **vers le bas** (vers le centre de la Terre).
+Ses caractéristiques sont toujours les mêmes :
+
+- son point d'application est le **centre de gravité** de l'objet ;
+- sa direction est la **verticale** du lieu ;
+- son sens est **vers le bas**, vers le centre de la Terre.
 
 Il ne faut pas confondre le poids et la **masse**. La masse, exprimée en kilogrammes (kg), mesure la quantité de matière qui constitue l'objet : elle se mesure avec une balance et ne dépend pas du lieu.
 
-Une pièce de 5 kg a la même masse à Paris, au sommet du mont Blanc ou sur la Lune. Le poids, exprimé en newtons, est une force : il dépend du lieu, parce que l'attraction n'est pas la même partout.
+Une pièce de 5 kg a la même masse à Paris, au sommet du mont Blanc ou sur la Lune. Le poids, exprimé en newtons, est une force : il dépend du lieu, parce que l'attraction n'est pas la même partout. Sur la Lune, il est environ six fois plus petit que sur Terre.
 
 ::: facile
 La Terre attire tous les objets.
@@ -101,44 +120,98 @@ Elles **se compensent** : la pièce reste immobile.
 
 ## Le poids est proportionnel à la masse
 
-La valeur du poids d'un objet se calcule à partir de sa masse :
+Deux sacs identiques, pris ensemble, sont attirés deux fois plus fort qu'un seul. Le poids est donc **proportionnel** à la masse :
 
 $$P = m \times g$$
 
-où $g$ est l'**intensité de la pesanteur** du lieu, exprimée en newtons par kilogramme (N/kg). Sur Terre, $g \approx 9{,}81$ N/kg : chaque kilogramme de matière est attiré avec une force de 9,81 N. Attention aux unités : la masse doit être en kilogrammes pour obtenir un poids en newtons.
+Le coefficient $g$ est l'**intensité de la pesanteur** du lieu, en newtons par kilogramme (N/kg). Sur Terre, $g \approx 9{,}81$ N/kg : chaque kilogramme est attiré avec une force de 9,81 N.
+
+La masse doit être en **kilogrammes** pour obtenir un poids en newtons. Si elle est donnée en grammes, on la divise d'abord par 1 000 : 500 g font 0,5 kg.
+
+Certains énoncés arrondissent $g$ à 9,8 ou à 10 N/kg. Prenez alors la valeur de l'énoncé.
+
+Par exemple, pour une pièce de 5 kg :
+
+$$P = 5 \times 9{,}81 = 49{,}05 \approx 49{,}1 \text{ N}$$
 
 **Ce que cela représente.**
 
 - **Données.** La masse $m$ de l'objet, en kg, et l'intensité de la pesanteur $g$, en N/kg.
-- **Résultat.** $P = m \times g$ : le poids est **proportionnel** à la masse, de coefficient $g$ ; si $m$ double, $P$ double.
-- **Interprétation.** Le graphique de $P$ en fonction de $m$ est une droite qui passe par l'origine. On y lit qu'une pièce de 5 kg pèse 49,1 N et une pièce de 12 kg, 117,7 N.
+- **Résultat.** $P = m \times g$ : si $m$ double, $P$ double.
+- **Interprétation.** Le graphique de $P$ en fonction de $m$ est une droite qui passe par l'origine. On y lit 49,1 N pour 5 kg et 117,7 N pour 12 kg.
 
 ![Droite P = 9,81 × m passant par l'origine ; 5 kg donnent 49,1 N, 12 kg donnent 117,7 N](img/frc-poids.svg)
 
-Par exemple, pour une masse de 5 kg :
+::: demonstration Du quotient P/m à la formule P = m × g
 
-$$P = 5 \times 9{,}81 = 49{,}05 \approx 49{,}1 \text{ N}$$
+**Données.** On pèse plusieurs objets au même endroit. L'expérience montre que le quotient du poids $P$ par la masse $m$ est le même pour tous. On note $g$ ce quotient.
 
-## La condition d'équilibre
+**On cherche.** L'expression de $P$, puis celle de $m$.
 
-Lorsqu'un objet posé sur un support est immobile, son poids $\vec{P}$ et la réaction $\vec{R}$ du support se compensent. On traduit cette phrase par une égalité entre **vecteurs** :
+**Raisonnement.** Démonstration directe : on part de la définition de $g$ et on multiplie les deux membres par la masse.
 
-$$\vec{P} + \vec{R} = \vec{0}$$
+**Étape 1, écrire la définition de g.** La masse n'est pas nulle, donc le quotient existe :
 
-Pour additionner deux forces sur un schéma, on place les flèches **bout à bout** : on trace la première, puis la seconde à partir de l'extrémité de la première. Si l'on revient au point de départ, la somme est le vecteur nul.
+$$g = \frac{P}{m}$$
+
+**Étape 2, isoler le poids.** On multiplie les deux membres par $m$ :
+
+$$P = m \times g$$
+
+**Étape 3, retrouver la masse.** On divise les deux membres par $g$, qui n'est pas nul :
+
+$$m = \frac{P}{g}$$
+
+**Conclusion.** Le poids, en newtons, est proportionnel à la masse, en kilogrammes. Le coefficient de proportionnalité est $g$, en N/kg.
+
+**Source.** [Ministère de l'Éducation nationale, La relation mathématique entre poids, masse et intensité de la pesanteur, Éduscol, décembre 2018](https://eduscol.education.gouv.fr/sites/default/files/document/ra18c4phchrelation-poids-masse1044112pdf-76539.pdf)
+
+:::
+
+## Un objet immobile : les forces se compensent
+
+Un objet est posé sur un support et reste immobile. Deux forces verticales agissent sur lui : son poids, vers le bas, et la réaction du support, vers le haut. Elles se compensent, donc leurs valeurs sont égales :
+
+$$R = P$$
+
+Quand il y a plus de deux forces verticales, la règle est la même : **le total vers le haut est égal au total vers le bas**.
+
+Pour le voir sur un schéma, on place les flèches **bout à bout**. On trace la première, puis la seconde à partir de la pointe de la première. Si l'on revient au point de départ, les forces se compensent.
 
 **Ce que cela représente.**
 
-- **Données.** Un objet soumis à son poids, 118 N, et à la réaction de son support.
-- **Méthode.** On place les flèches bout à bout : si l'on revient au point de départ, $\vec{P} + \vec{R} = \vec{0}$.
-- **Résultat.** Premier dessin : $R = P = 118$ N, donc $\vec{P} + \vec{R} = \vec{0}$. Second dessin : $R = 59$ N, il reste $P - R = 59$ N vers le bas.
-- **Interprétation.** Dans le premier cas, l'objet est en équilibre ; dans le second, les forces ne se compensent pas et l'objet se met en mouvement.
+- **Données.** Un objet dont le poids vaut 118 N, et la réaction de son support.
+- **Méthode.** On place les flèches bout à bout. Si l'on revient au point de départ, $R = P$.
+- **Résultat.** Premier dessin : $R = P = 118$ N, on revient au départ. Second dessin : $R = 59$ N, il reste 59 N vers le bas.
+- **Interprétation.** Dans le premier cas, l'objet reste immobile. Dans le second, le support est trop faible : l'objet se met à descendre.
 
-![1. P puis R bout à bout : on revient au départ, somme nulle. 2. R plus courte que P : il reste 59 N vers le bas, pas d'équilibre](img/frc-somme.svg)
+![1. P puis R bout à bout : on revient au départ, les forces se compensent. 2. R plus courte que P : il reste 59 N vers le bas, les forces ne se compensent pas](img/frc-somme.svg)
 
-En valeurs, pour deux forces verticales qui se compensent, la condition d'équilibre s'écrit simplement :
+::: demonstration Deux forces qui se compensent ont la même valeur
+
+**Données.** Un objet immobile, soumis seulement à son poids $\vec{P}$ et à la réaction $\vec{R}$ de son support.
+
+**On cherche.** Le lien entre les valeurs $R$ et $P$.
+
+**Raisonnement.** Démonstration directe. On utilise un outil de Seconde, la somme de deux vecteurs : additionner deux forces, c'est placer leurs flèches bout à bout. On utilise aussi la première loi de Newton : un objet qui reste immobile est soumis à des forces dont la somme est nulle.
+
+**Étape 1, écrire que la somme est nulle.** L'objet reste immobile :
+
+$$\vec{P} + \vec{R} = \vec{0}$$
+
+**Étape 2, isoler la réaction.** On ajoute à chaque membre l'opposé de $\vec{P}$ :
+
+$$\vec{R} = -\vec{P}$$
+
+**Étape 3, comparer les valeurs.** Deux vecteurs opposés ont la même direction, des sens contraires et la même longueur :
 
 $$R = P$$
+
+**Conclusion.** La réaction est verticale, vers le haut, et sa valeur en newtons est celle du poids.
+
+**Source.** [T. Pardoen, LEPL1201, cours 2 : Lois de Newton, université catholique de Louvain, 2024-2025](https://perso.uclouvain.be/vincent.legat/documents/epl1201/epl1201-cours2-dynamique.pdf)
+
+:::
 
 | Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
@@ -146,7 +219,7 @@ $$R = P$$
 | $g$ | intensité de la pesanteur, 9,81 N/kg sur Terre | la même pour toutes les pièces de l'atelier |
 | $P$ | valeur du poids, en N | 117,7 N pour la pièce de 12 kg |
 | $R$ | valeur de la réaction d'un appui, en N | la table qui porte la pièce |
-| $T$ | valeur de la tension d'un câble, en N | le câble du palan |
+| $T$ | valeur de la tension d'un câble, c'est-à-dire de la force qu'il exerce, en N | le câble d'un palan, l'appareil qui soulève les charges |
 
 # Le lien dans le fil rouge
 
@@ -165,7 +238,7 @@ En Seconde, le [principe d'inertie](principe-inertie-forces.md) montre que la m�
 
 # Exemple travaillé
 
-**Une pièce d'aluminium de masse 12 kg repose sur la table d'une fraiseuse.** On cherche les caractéristiques de la force exercée par la table sur la pièce, et on veut représenter les forces à l'échelle 1 cm pour 20 N.
+**Une pièce d'aluminium de masse 12 kg repose, immobile, sur la table d'une fraiseuse, une machine qui taille le métal.** On cherche les caractéristiques de la force exercée par la table sur la pièce, et on veut représenter les forces à l'échelle 1 cm pour 20 N.
 
 **Étape 1, faire l'inventaire des actions.** Le système étudié est la pièce. Deux objets agissent sur elle : la Terre, à distance, et la table, par contact. Le diagramme objet-interaction compte donc deux traits, et la pièce est soumise à deux forces : son poids $\vec{P}$ et la réaction $\vec{R}$ de la table.
 
@@ -173,11 +246,7 @@ En Seconde, le [principe d'inertie](principe-inertie-forces.md) montre que la m�
 
 $$P = 12 \times 9{,}81 = 117{,}72 \approx 117{,}7 \text{ N}$$
 
-**Étape 3, écrire la condition d'équilibre.** La pièce est immobile, donc les deux forces qu'elle subit se compensent :
-
-$$\vec{P} + \vec{R} = \vec{0}$$
-
-La réaction a donc la même direction que le poids (verticale), le sens opposé (vers le haut) et la même valeur :
+**Étape 3, écrire que les forces se compensent.** On sait que la pièce est immobile. Or un objet immobile est soumis à des forces qui se compensent. Donc la réaction a la même direction que le poids (verticale), le sens opposé (vers le haut) et la même valeur :
 
 $$R = P = 117{,}7 \text{ N}$$
 
@@ -191,70 +260,68 @@ $$\frac{117{,}7}{20} \approx 5{,}9 \text{ cm}$$
 
 - **Les deux flèches.** Elles mesurent 5,9 cm : même longueur, donc même valeur, 117,7 N.
 - **Points d'application.** Le poids part du centre de gravité de la pièce, la réaction du milieu de la surface de contact.
+- **Comparer les flèches.** Elles ne commencent pas à la même hauteur : on compare leurs longueurs, pas la hauteur de leurs pointes.
 - **Interprétation.** La table n'exerce pas une force fixée à l'avance : elle s'adapte à ce qu'on pose dessus. Avec une pièce de 24 kg, la réaction serait deux fois plus grande.
 
 # Pièges classiques
 
-> **Piège classique** : confondre masse et poids. Dans la vie courante, on dit « la pièce pèse 5 kg » ; en physique, on dit que sa **masse** vaut 5 kg et que son **poids** vaut $5 \times 9{,}81 = 49{,}1$ N. Une force s'exprime toujours en newtons : on convertit la masse en poids avant tout calcul de force.
-
-> **Piège n°2** : oublier une force, ou en inventer une. Sur une pièce posée, il y a au moins deux forces : le poids et la réaction de l'appui. Si un câble, une main ou un vérin touche la pièce, il faut l'ajouter.
+> **Piège classique** : confondre masse et poids.
 >
-> En revanche, « l'élan » ou « la vitesse » ne sont pas des forces. La méthode sûre est le diagramme objet-interaction : un trait par objet qui agit, une force par trait, et rien d'autre.
+> **Copie fautive.** « La pièce pèse 5 kg, donc la table pousse avec une force de 5 kg. »
+>
+> **Diagnostic.** 5 kg est une masse. Une force s'exprime toujours en newtons.
+>
+> **Correction.** Le poids vaut $5 \times 9{,}81 \approx 49{,}1$ N, donc la table pousse avec 49,1 N.
 
-> **Piège n°3** : représenter deux forces qui se compensent par des flèches de longueurs différentes. Si l'objet est immobile, les flèches opposées doivent avoir **la même longueur** à l'échelle choisie. Une flèche de 5,9 cm face à une flèche de 4 cm signale une erreur de calcul ou d'échelle.
+> **Piège n°2** : oublier de convertir les grammes.
+>
+> **Copie fautive.** « Pour une pomme de 200 g, $P = 200 \times 9{,}81 = 1\,962$ N. »
+>
+> **Diagnostic.** C'est le poids d'un objet de 200 kg : impossible pour une pomme. La masse doit être en kilogrammes.
+>
+> **Correction.** 200 g font 0,2 kg, donc $P = 0{,}2 \times 9{,}81 \approx 2{,}0$ N.
+
+> **Piège n°3** : oublier une force, ou en inventer une.
+>
+> **Copie fautive.** « Le ballon roule, donc son élan est une force. »
+>
+> **Diagnostic.** Aucun objet n'exerce « l'élan » ou « la vitesse » : ce ne sont pas des forces.
+>
+> **Correction.** On fait le diagramme objet-interaction : un trait par objet qui agit, une force par trait, et rien d'autre.
+
+> **Piège n°4** : croire qu'un appui pousse toujours avec une force égale au poids de l'objet.
+>
+> **Copie fautive.** « J'appuie avec 30 N sur une pièce dont le poids vaut 39 N. La table pousse avec 39 N. »
+>
+> **Diagnostic.** Il y a trois forces, pas deux : la main compte aussi.
+>
+> **Correction.** Le total vers le haut est égal au total vers le bas : $39 + 30 = 69$ N.
+
+> **Piège n°5** : dessiner des flèches de longueurs différentes pour deux forces qui se compensent.
+>
+> **Copie fautive.** Sur un objet immobile, une flèche de 5,9 cm vers le bas et une flèche de 4 cm vers le haut.
+>
+> **Diagnostic.** À l'échelle 1 cm pour 20 N, ces flèches veulent dire 118 N et 80 N : l'objet devrait descendre.
+>
+> **Correction.** Même valeur, donc même longueur : 5,9 cm pour les deux.
 
 # Exercices corrigés
 
-Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
+Mettez en pratique. Essayez chaque exercice avant de regarder la solution. On prend $g = 9{,}81$ N/kg sur Terre.
 
 ## Exercice 1 — Le poids d'une clé dynamométrique
 
 **Difficulté : 1/5**
 
-**Énoncé.** Une clé dynamométrique a une masse de 2,5 kg. On prend $g = 9{,}81$ N/kg.
+Une clé dynamométrique sert à serrer une vis avec la bonne force. Celle-ci a une masse de 2,5 kg.
 
-1. Calculer la valeur de son poids.
-2. Représenter ce poids par une flèche à l'échelle 1 cm pour 10 N : quelle longueur faut-il tracer ?
+1. Calculez la valeur de son poids, en newtons.
+2. On représente ce poids à l'échelle 1 cm pour 10 N. Calculez la longueur de la flèche.
 
 **Solution**
 
-1. **Poids.** $P = 2{,}5 \times 9{,}81 \approx 24{,}5$ N.
-2. **Flèche.** $24{,}5 / 10 = 2{,}45$ cm : une flèche verticale, vers le bas, partant du centre de la clé, longue d'environ 2,5 cm.
-
-::: demonstration
-
-**Données.** $m = 2{,}5$ kg ; $g = 9{,}81$ N/kg ; échelle 1 cm pour 10 N.
-
-**On cherche.** La valeur du poids et la longueur de sa flèche.
-
-**Raisonnement.** Démonstration directe : on applique $P = m \times g$, puis la règle de l'échelle.
-
-**Étape 1, le poids.** La masse est en kilogrammes :
-
-$$P = m \times g = 2{,}5 \times 9{,}81 = 24{,}525 \text{ N}$$
-
-**Étape 2, la longueur.** Chaque centimètre représente 10 N :
-
-$$\ell = \frac{24{,}525}{10} \approx 2{,}45 \text{ cm}$$
-
-**Conclusion.** Le poids vaut environ 24,5 N ; on le dessine par une flèche verticale, vers le bas, de 2,45 cm.
-
-:::
-
-```python run
-MASS_KG = 2.5
-GRAVITY = 9.81           # N/kg
-SCALE_N_PER_CM = 10
-
-
-def fr(value, digits=2):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-weight = MASS_KG * GRAVITY
-print(f"P = {fr(weight, 1)} N")
-print(f"flèche : {fr(weight / SCALE_N_PER_CM)} cm vers le bas")
-```
+1. **Poids.** La masse est en kilogrammes, on applique la formule : $P = 2{,}5 \times 9{,}81 = 24{,}525$, soit environ 24,5 N.
+2. **Flèche.** Chaque centimètre représente 10 N : $24{,}5 \div 10 = 2{,}45$ cm. La flèche est verticale, vers le bas, et part du centre de gravité de la clé.
 
 ![Exercice 1 : clé dynamométrique de 2,5 kg ; poids P = 24,5 N, flèche verticale vers le bas partant du centre de gravité, longue de 2,45 cm à l'échelle 1 cm pour 10 N](img/frc-cle.svg)
 
@@ -265,149 +332,91 @@ print(f"flèche : {fr(weight / SCALE_N_PER_CM)} cm vers le bas")
 - **Règle.** Elle rappelle l'échelle : 1 cm pour 10 N.
 - **Interprétation.** Une flèche de force donne quatre informations : point, direction, sens et valeur.
 
-## Exercice 2 — Le palan qui monte une caisse
+## Exercice 2 — La caisse suspendue au palan
 
 **Difficulté : 2/5**
 
-Un palan soulève verticalement une caisse de masse 8 kg, **à vitesse constante**.
+Un palan est un appareil qui soulève les charges avec un câble. Il tient une caisse de 8 kg, immobile au-dessus du sol. On néglige la masse du câble.
 
-1. Faire l'inventaire des actions qui s'exercent sur la caisse.
-2. Calculer la valeur du poids de la caisse.
-3. Déterminer les caractéristiques de la force exercée par le câble sur la caisse.
-4. Le dynamomètre placé sur le câble indique-t-il une autre valeur lorsque le palan s'arrête ?
+1. Citez les deux objets qui agissent sur la caisse.
+2. Calculez la valeur du poids de la caisse.
+3. Donnez la direction, le sens et la valeur de la force exercée par le câble.
+4. On accroche une seconde caisse de 8 kg à la première. Tout est immobile. Calculez la nouvelle tension du câble du palan.
 
 **Solution**
 
-1. Le système étudié est la caisse. Deux objets agissent sur elle : la Terre (action à distance, le poids $\vec{P}$) et le câble (action de contact, la tension $\vec{T}$).
+1. **Inventaire.** Le système est la caisse. La Terre agit à distance : c'est le poids $\vec{P}$. Le câble agit par contact : c'est la tension $\vec{T}$.
+2. **Poids.** $P = 8 \times 9{,}81 = 78{,}48$, soit environ 78,5 N.
+3. **Tension.** On sait que la caisse est immobile, donc les deux forces se compensent. La tension est verticale, vers le haut, et $T = P \approx 78{,}5$ N.
+4. **Deux caisses.** La masse suspendue double, donc le poids double, et la tension aussi : $T = 16 \times 9{,}81 \approx 157{,}0$ N.
 
-2. La masse est en kilogrammes, donc :
-
-   $$P = 8 \times 9{,}81 = 78{,}48 \approx 78{,}5 \text{ N}$$
-
-3. Une caisse qui monte en ligne droite à vitesse constante ne gagne ni ne perd de vitesse : les forces qu'elle subit se compensent, comme si elle était immobile (le principe d'inertie, vu en Seconde, le justifiera). La tension du câble est donc verticale, dirigée vers le haut, appliquée au point d'attache, de valeur :
-
-   $$T = P = 78{,}5 \text{ N}$$
-
-4. Non. À l'arrêt, la caisse est immobile : les forces se compensent encore, et $T = 78{,}5$ N. Le dynamomètre indique la même valeur en montée régulière, en descente régulière et à l'arrêt. Sa valeur ne change que pendant un démarrage ou un freinage, lorsque la vitesse varie.
-
-::: demonstration
-
-**Données.** $m = 8$ kg ; $g = 9{,}81$ N/kg ; mouvement rectiligne à vitesse constante.
-
-**Système.** La caisse, dans le référentiel de l'atelier.
-
-**Inventaire.** $\vec{P}$ (Terre, à distance) et $\vec{T}$ (câble, contact).
-
-**Poids.**
-
-$$P = m \times g$$
-
-Application numérique :
-
-$$P = 8 \times 9{,}81$$
-
-On effectue la multiplication :
-
-$$P = 78{,}48 \text{ N} \approx 78{,}5 \text{ N}$$
-
-**Condition d'équilibre.** La vitesse est constante, donc les forces se compensent :
-
-$$\vec{T} + \vec{P} = \vec{0}$$
-
-On isole $\vec{T}$ en retranchant $\vec{P}$ aux deux membres :
-
-$$\vec{T} = -\vec{P}$$
-
-Deux vecteurs opposés ont la même valeur et des sens contraires :
-
-$$T = P$$
-
-**Conclusion.** $T = 78{,}5$ N, verticale, vers le haut.
-
-:::
-
-```python run
-m = 8      # masse de la caisse, en kg
-g = 9.81   # intensité de la pesanteur, en N/kg
-P = m * g
-T = P      # vitesse constante : les forces se compensent
-print(f"P = {P:.2f} N, donc T = {T:.1f} N vers le haut")
-```
-
-![Palan montant une caisse de 8 kg à vitesse constante : T = 78,5 N vers le haut, P = 78,5 N vers le bas, flèches de même longueur](img/frc-graphe-ex1.svg)
+![Caisse de 8 kg suspendue, immobile, au câble du palan : T = 78,5 N vers le haut, P = 78,5 N vers le bas, flèches de même longueur](img/frc-graphe-ex1.svg)
 
 **Sur le schéma.**
 
 - **Flèches orange et violette.** La tension et le poids ont la même longueur : 78,5 N chacune.
-- **Flèche verte.** En pointillés, elle indique le sens du mouvement ; ce n'est pas une force.
-- **Interprétation.** Une vitesse ne « demande » pas de force supplémentaire : tant qu'elle reste constante, les forces se compensent.
+- **Points d'application.** La tension part du point d'attache, le poids part du centre de la caisse.
+- **Interprétation.** Le câble tire exactement autant que la Terre : c'est pour cela que la caisse ne bouge pas.
 
 ## Exercice 3 — La même pièce sur la Lune
 
 **Difficulté : 3/5**
 
-Une pièce de masse 5 kg est emportée sur la Lune, où l'intensité de la pesanteur vaut $g_{\text{Lune}} = 1{,}62$ N/kg.
+On emporte sur la Lune une pièce de masse 5 kg. Là-bas, l'intensité de la pesanteur vaut 1,62 N/kg.
 
-1. Quelle est la masse de la pièce sur la Lune ? Justifier.
-2. Calculer la valeur de son poids sur Terre, puis sur la Lune.
-3. Combien de fois la pièce est-elle plus facile à soulever sur la Lune ?
+1. Donnez la masse de la pièce sur la Lune. Justifiez par une phrase.
+2. Calculez son poids sur Terre, puis son poids sur la Lune.
+3. Par combien le poids est-il divisé quand on passe de la Terre à la Lune ?
+4. Léo affirme : « Avec une pièce de 20 kg, le poids serait divisé par un autre nombre. » Vrai ou faux ? Justifiez.
 
 **Solution**
 
-1. La masse mesure une quantité de matière : elle ne dépend pas du lieu. Sur la Lune, la masse de la pièce vaut toujours **5 kg**.
-
-2. Sur Terre :
-
-   $$P_{\text{Terre}} = 5 \times 9{,}81 = 49{,}05 \approx 49{,}1 \text{ N}$$
-
-   Sur la Lune :
-
-   $$P_{\text{Lune}} = 5 \times 1{,}62 = 8{,}1 \text{ N}$$
-
-3. On calcule le quotient des deux poids :
-
-   $$\frac{49{,}05}{8{,}1} \approx 6{,}1$$
-
-   La pièce est environ **6 fois plus facile à soulever** sur la Lune, alors que sa quantité de matière n'a pas changé.
+1. **Masse.** 5 kg. La masse mesure une quantité de matière, elle ne dépend pas du lieu.
+2. **Poids.** Sur Terre, $5 \times 9{,}81 = 49{,}05$, soit environ 49,1 N. Sur la Lune, $5 \times 1{,}62 = 8{,}1$ N.
+3. **Quotient.** $49{,}05 \div 8{,}1 \approx 6{,}1$ : le poids est divisé par environ 6,1.
+4. **Faux.** Pour 20 kg, les deux poids sont multipliés par 4, donc leur quotient ne change pas. La démonstration le montre pour toutes les masses.
 
 ::: demonstration
 
-**Données.** $m = 5$ kg ; $g_{\text{Terre}} = 9{,}81$ N/kg ; $g_{\text{Lune}} = 1{,}62$ N/kg.
+**Données.** Une masse $m$ non nulle ; $g_T$ et $g_L$, intensités de la pesanteur sur Terre et sur la Lune ; $P_T$ et $P_L$, les deux poids.
 
-**Masse.** Elle ne dépend pas du lieu : $m_{\text{Lune}} = m_{\text{Terre}} = 5$ kg.
+**On cherche.** Le quotient des deux poids, pour n'importe quelle masse.
 
-**Poids sur Terre.**
+**Raisonnement.** Démonstration directe : on remplace chaque poids par son expression, puis on simplifie la fraction.
 
-$$P_{\text{Terre}} = m \times g_{\text{Terre}} = 5 \times 9{,}81 = 49{,}05 \text{ N}$$
+**Étape 1, remplacer.** La masse est la même dans les deux lieux :
 
-**Poids sur la Lune.**
+$$\frac{P_T}{P_L} = \frac{m \times g_T}{m \times g_L}$$
 
-$$P_{\text{Lune}} = m \times g_{\text{Lune}} = 5 \times 1{,}62 = 8{,}1 \text{ N}$$
+**Étape 2, simplifier.** La masse est un facteur commun, non nul, en haut et en bas :
 
-**Comparaison.** On remplace chaque poids par son expression :
+$$\frac{P_T}{P_L} = \frac{g_T}{g_L}$$
 
-$$\frac{P_{\text{Terre}}}{P_{\text{Lune}}} = \frac{m \times g_{\text{Terre}}}{m \times g_{\text{Lune}}}$$
+**Étape 3, calculer.** On remplace par les valeurs :
 
-La masse $m$ est un facteur commun au numérateur et au dénominateur, et elle n'est pas nulle : on simplifie par $m$.
+$$\frac{P_T}{P_L} = \frac{9{,}81}{1{,}62} \approx 6{,}1$$
 
-$$\frac{P_{\text{Terre}}}{P_{\text{Lune}}} = \frac{g_{\text{Terre}}}{g_{\text{Lune}}}$$
-
-Application numérique :
-
-$$\frac{P_{\text{Terre}}}{P_{\text{Lune}}} = \frac{9{,}81}{1{,}62} \approx 6{,}1$$
-
-**Conclusion.** Le rapport ne dépend que des deux valeurs de $g$ : il serait le même pour n'importe quel objet.
+**Conclusion.** La masse a disparu : le poids de n'importe quel objet est environ 6,1 fois plus petit sur la Lune. Ce quotient n'a pas d'unité.
 
 :::
 
+Le programme ci-dessous fait le calcul pour trois masses. Vous n'avez pas besoin de comprendre tout le code : changez seulement les nombres de la liste `MASSES_KG`, puis exécutez.
+
 ```python run
-m = 5            # masse de la pièce, en kg (la même partout)
-g_terre = 9.81   # N/kg
-g_lune = 1.62    # N/kg
-P_terre = m * g_terre
-P_lune = m * g_lune
-print(f"Terre : {P_terre:.2f} N ; Lune : {P_lune:.2f} N")
-print(f"rapport : {P_terre / P_lune:.1f}")
+MASSES_KG = [1, 5, 20]
+GRAVITY_EARTH = 9.81     # N/kg
+GRAVITY_MOON = 1.62      # N/kg
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+for mass in MASSES_KG:
+    earth = mass * GRAVITY_EARTH
+    moon = mass * GRAVITY_MOON
+    print(f"{mass} kg : Terre {fr(earth, 2)} N, Lune {fr(moon, 2)} N,",
+          f"quotient {fr(earth / moon)}")
 ```
 
 ![Barres du poids de la même pièce de 5 kg : 49,1 N sur Terre, 8,1 N sur la Lune](img/frc-graphe-ex2.svg)
@@ -422,57 +431,17 @@ print(f"rapport : {P_terre / P_lune:.1f}")
 
 **Difficulté : 3/5**
 
-**Énoncé.** Une pièce de 4 kg est posée sur l'établi. Pour la tracer, un technicien appuie dessus, verticalement vers le bas, avec une force $F = 30$ N. La pièce reste immobile.
+Une pièce de 4 kg est posée sur l'établi, la table de travail de l'atelier. Pour la tenir, un technicien appuie dessus, verticalement vers le bas, avec une force de 30 N. La pièce reste immobile.
 
-1. Faire l'inventaire des actions qui s'exercent sur la pièce.
-2. Calculer le poids de la pièce.
-3. Calculer la force $R$ exercée par l'établi.
+1. Citez les trois objets qui agissent sur la pièce, avec le sens de chaque force.
+2. Calculez le poids de la pièce.
+3. Calculez la valeur $R$ de la force exercée par l'établi.
 
 **Solution**
 
-1. **Inventaire.** Trois objets agissent : la Terre (poids $\vec{P}$, vers le bas), la main (force $\vec{F}$, vers le bas) et l'établi (réaction $\vec{R}$, vers le haut).
-2. **Poids.** $P = 4 \times 9{,}81 \approx 39{,}2$ N.
-3. **Réaction.** La pièce est immobile, donc la force vers le haut compense les deux forces vers le bas : $R = P + F \approx 69{,}2$ N.
-
-::: demonstration
-
-**Données.** $m = 4$ kg ; $g = 9{,}81$ N/kg ; $F = 30$ N vers le bas ; pièce immobile.
-
-**On cherche.** $P$, puis $R$.
-
-**Raisonnement.** Démonstration directe : les trois forces sont verticales ; à l'équilibre, ce qui pousse vers le haut égale ce qui pousse vers le bas.
-
-**Étape 1, le poids.**
-
-$$P = 4 \times 9{,}81 = 39{,}24 \text{ N}$$
-
-**Étape 2, l'équilibre.** On compte positivement vers le haut :
-
-$$R - P - F = 0$$
-
-On ajoute $P$ et $F$ aux deux membres :
-
-$$R = P + F = 39{,}24 + 30 = 69{,}24 \text{ N}$$
-
-**Conclusion.** L'établi pousse vers le haut avec environ 69,2 N : plus que le poids, car il compense aussi la main.
-
-:::
-
-```python run
-MASS_KG = 4
-GRAVITY = 9.81           # N/kg
-HAND_FORCE_N = 30        # vers le bas
-
-
-def fr(value, digits=1):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-weight = MASS_KG * GRAVITY
-reaction = weight + HAND_FORCE_N    # équilibre : vers le haut = vers le bas
-print(f"P = {fr(weight)} N, F = {fr(HAND_FORCE_N)} N")
-print(f"R = {fr(reaction)} N vers le haut")
-```
+1. **Inventaire.** La Terre (poids $\vec{P}$, vers le bas), la main (force $\vec{F}$, vers le bas) et l'établi (réaction $\vec{R}$, vers le haut).
+2. **Poids.** $P = 4 \times 9{,}81 = 39{,}24$, soit environ 39,2 N.
+3. **Réaction.** On sait que la pièce est immobile. Donc le total vers le haut est égal au total vers le bas : $R = P + F = 39{,}24 + 30 = 69{,}24$, soit environ 69,2 N.
 
 ![Exercice 4 : pièce de 4 kg sur l'établi ; poids P = 39,2 N et force de la main F = 30 N vers le bas ; réaction de l'établi R = 69,2 N vers le haut, aussi longue que P et F mises bout à bout](img/frc-appui.svg)
 
@@ -486,41 +455,48 @@ print(f"R = {fr(reaction)} N vers le haut")
 
 **Difficulté : 4/5**
 
-**Énoncé.** Un palan tient, immobile, une caisse A de 12 kg. Sous la caisse A, un second câble tient une caisse B de 5 kg. On note $T_1$ la tension du câble du palan et $T_2$ celle du câble entre A et B.
+Un palan tient, immobile, une caisse A de 12 kg. Sous la caisse A, un second câble tient une caisse B de 5 kg. La masse des câbles est négligée : un câble tire alors avec la même valeur à ses deux bouts.
 
-1. En étudiant la caisse B seule, calculer $T_2$.
-2. En étudiant la caisse A seule, calculer $T_1$.
-3. Retrouver $T_1$ en étudiant l'ensemble des deux caisses.
+On note $T_1$ la tension du câble du haut et $T_2$ celle du câble placé entre A et B.
+
+1. Le système étudié est la caisse B. Calculez $T_2$.
+2. Le système étudié est la caisse A. Citez les trois forces qu'elle subit, avec leur sens.
+3. Calculez $T_1$.
+4. Retrouvez $T_1$ en prenant comme système l'ensemble des deux caisses.
 
 **Solution**
 
-1. **Caisse B.** Deux forces : son poids $P_B = 5 \times 9{,}81 \approx 49{,}1$ N vers le bas, et $T_2$ vers le haut. Donc $T_2 \approx 49{,}1$ N.
-2. **Caisse A.** Trois forces : $T_1$ vers le haut, son poids $P_A \approx 117{,}7$ N et le câble du bas, qui la tire vers le bas avec $T_2$. Donc $T_1 = P_A + T_2 \approx 166{,}8$ N.
-3. **Ensemble.** Le câble entre A et B est intérieur au système : il ne compte pas. Il reste $T_1 = P_A + P_B \approx 166{,}8$ N, le même résultat.
+1. **Caisse B.** Son poids est vers le bas, $T_2$ est vers le haut. Les deux forces se compensent : $T_2 = 5 \times 9{,}81 = 49{,}05$, soit environ 49,1 N.
+2. **Caisse A.** $T_1$ est vers le haut. Son poids $P_A$ est vers le bas. Le câble du bas la tire aussi vers le bas, avec la valeur $T_2$.
+3. **Câble du haut.** $P_A = 12 \times 9{,}81 = 117{,}72$ N, donc $T_1 = 117{,}72 + 49{,}05 = 166{,}77$, soit environ 166,8 N.
+4. **Ensemble.** Imaginez les deux caisses dans un même sac. On ne compte que ce qui agit de l'extérieur : la Terre et le câble du haut. La masse totale est 17 kg, donc $T_1 = 17 \times 9{,}81 = 166{,}77$ N. C'est le même résultat.
+   - **Pourquoi $T_2$ disparaît.** Le câble entre A et B est dans le sac. Il tire A vers le bas et B vers le haut avec la même valeur, donc ses deux effets s'annulent.
 
 ::: demonstration
 
-**Données.** $m_A = 12$ kg ; $m_B = 5$ kg ; $g = 9{,}81$ N/kg ; tout est immobile.
+**Données.** Deux masses $m_A$ et $m_B$ ; l'intensité de la pesanteur $g$ ; des câbles de masse négligée ; tout est immobile.
 
-**On cherche.** $T_2$ puis $T_1$, de deux façons.
+**On cherche.** Pourquoi les deux façons de calculer $T_1$ donnent toujours le même résultat.
 
-**Raisonnement.** Démonstration directe : on choisit un système, on fait l'inventaire des forces extérieures à ce système, puis on écrit que les forces verticales se compensent.
+**Raisonnement.** Démonstration directe : on écrit l'équilibre de chaque caisse en symboles, puis on compare avec l'équilibre de l'ensemble.
 
-**Étape 1, la caisse B.** Les forces sont $T_2$ vers le haut et $P_B$ vers le bas :
+**Étape 1, la caisse B.** Le total vers le haut est égal au total vers le bas :
 
-$$T_2 = P_B = 5 \times 9{,}81 = 49{,}05 \text{ N}$$
+$$T_2 = m_B \times g$$
 
-**Étape 2, la caisse A.** Elle subit $T_1$ vers le haut, son poids et le câble du bas vers le bas :
+**Étape 2, la caisse A.** Le câble du bas et le poids tirent vers le bas :
 
-$$T_1 = P_A + T_2 = 117{,}72 + 49{,}05 = 166{,}77 \text{ N}$$
+$$T_1 = m_A \times g + T_2$$
 
-**Étape 3, l'ensemble.** Les seules forces extérieures sont $T_1$ et les deux poids :
+**Étape 3, remplacer et factoriser.** On remplace $T_2$ par son expression, puis on met $g$ en facteur :
 
-$$T_1 = (m_A + m_B) \times g = 17 \times 9{,}81 = 166{,}77 \text{ N}$$
+$$T_1 = m_A \times g + m_B \times g = (m_A + m_B) \times g$$
 
-**Conclusion.** $T_2 \approx 49{,}1$ N et $T_1 \approx 166{,}8$ N ; le câble du haut porte les deux caisses, celui du bas la seule caisse B.
+**Conclusion.** On obtient le poids de l'ensemble, en newtons : c'est ce que donne directement le système formé des deux caisses.
 
 :::
+
+Changez les masses dans le programme : les deux calculs de $T_1$ restent toujours égaux.
 
 ```python run
 MASS_A_KG = 12
@@ -535,9 +511,9 @@ def fr(value, digits=2):
 lower_tension = MASS_B_KG * GRAVITY
 upper_tension = MASS_A_KG * GRAVITY + lower_tension
 whole_system = (MASS_A_KG + MASS_B_KG) * GRAVITY
-print(f"T2 = {fr(lower_tension)} N")
-print(f"T1 = {fr(upper_tension)} N")
-print(f"vérification avec l'ensemble : {fr(whole_system)} N")
+print(f"caisse B seule : T2 = {fr(lower_tension)} N")
+print(f"caisse A seule : T1 = {fr(upper_tension)} N")
+print(f"ensemble : T1 = {fr(whole_system)} N")
 ```
 
 ![Exercice 5 : caisse A de 12 kg sous le palan, caisse B de 5 kg sous A ; câble du haut T1 = 166,8 N, câble du bas T2 = 49,1 N ; poids P_A = 117,7 N et P_B = 49,1 N](img/frc-caisses.svg)
@@ -553,83 +529,21 @@ print(f"vérification avec l'ensemble : {fr(whole_system)} N")
 
 **Difficulté : 4/5**
 
-Au service contrôle, un carter de masse 18 kg est posé sur deux cales identiques, placées à la même distance $a$ de part et d'autre du milieu du carter.
+Un carter est une boîte en métal qui protège un mécanisme. Pour le contrôler, on pose ce carter de 18 kg sur deux cales identiques. Elles sont à la même distance $a$ de part et d'autre de son milieu.
 
 ![Carter de 18 kg posé sur deux cales identiques, à égale distance a du milieu, sur le marbre de contrôle](img/frc-montage.svg)
 
-1. Faire l'inventaire des actions qui s'exercent sur le carter.
-2. Calculer la valeur du poids du carter.
-3. Déterminer la valeur de la force exercée par chaque cale.
-4. Vérifier le résultat en plaçant les flèches bout à bout.
+1. Citez les trois objets qui agissent sur le carter, avec le sens de chaque force.
+2. Calculez la valeur du poids du carter.
+3. Calculez la force exercée par chaque cale.
+4. On remplace les deux cales par trois cales, qui portent chacune la même part. Calculez la force exercée par chaque cale.
 
 **Solution**
 
-1. Le système étudié est le carter. Trois objets agissent sur lui : la Terre (le poids $\vec{P}$, appliqué au milieu, vers le bas), la cale de gauche (la réaction $\vec{R_1}$, vers le haut) et la cale de droite (la réaction $\vec{R_2}$, vers le haut).
-
-2. La valeur du poids est :
-
-   $$P = 18 \times 9{,}81 = 176{,}58 \approx 176{,}6 \text{ N}$$
-
-3. Le carter est immobile : à elles deux, les réactions compensent le poids :
-
-   $$R_1 + R_2 = P$$
-
-   Les cales sont placées symétriquement par rapport au milieu, où s'applique le poids : aucune n'a de raison de porter plus que l'autre, donc $R_1 = R_2$ et :
-
-   $$R_1 = R_2 = \frac{176{,}6}{2} = 88{,}3 \text{ N}$$
-
-4. On trace $\vec{P}$ vers le bas, puis $\vec{R_1}$ et $\vec{R_2}$ vers le haut, bout à bout : $88{,}3 + 88{,}3 = 176{,}6$ N, on revient au point de départ, la somme est nulle ✓.
-
-::: demonstration
-
-**Données.** $m = 18$ kg ; $g = 9{,}81$ N/kg ; cales symétriques par rapport au centre de gravité.
-
-**Système.** Le carter. **Inventaire.** $\vec{P}$, $\vec{R_1}$, $\vec{R_2}$, toutes verticales.
-
-**Poids.**
-
-$$P = m \times g = 18 \times 9{,}81 = 176{,}58 \text{ N}$$
-
-**Condition d'équilibre.** Le carter est immobile :
-
-$$\vec{P} + \vec{R_1} + \vec{R_2} = \vec{0}$$
-
-Les trois forces sont verticales ; en valeurs (vers le haut compté positivement) :
-
-$$R_1 + R_2 - P = 0$$
-
-On ajoute $P$ aux deux membres :
-
-$$R_1 + R_2 = P$$
-
-**Symétrie.** Les cales sont à la même distance du centre de gravité, donc $R_1 = R_2 = R$ :
-
-On remplace $R_1$ et $R_2$ par $R$ :
-
-$$R + R = P \quad \text{soit} \quad 2 \, R = P$$
-
-On divise les deux membres par 2 :
-
-$$R = \frac{P}{2}$$
-
-Application numérique :
-
-$$R = \frac{176{,}58}{2} = 88{,}29 \text{ N} \approx 88{,}3 \text{ N}$$
-
-**Vérification.** $88{,}29 + 88{,}29 - 176{,}58 = 0$ ✓
-
-**Conclusion.** Chaque cale exerce une force verticale, vers le haut, de 88,3 N.
-
-:::
-
-```python run
-m = 18     # masse du carter, en kg
-g = 9.81   # N/kg
-P = m * g
-R = P / 2  # cales symétriques : chacune porte la moitié du poids
-print(f"P = {P:.2f} N ; R1 = R2 = {R:.2f} N")
-print(f"vérification : R1 + R2 - P = {R + R - P:.2f} N")
-```
+1. **Inventaire.** La Terre (poids $\vec{P}$, appliqué au milieu, vers le bas), la cale de gauche (réaction $\vec{R_1}$, vers le haut) et la cale de droite (réaction $\vec{R_2}$, vers le haut).
+2. **Poids.** $P = 18 \times 9{,}81 = 176{,}58$, soit environ 176,6 N.
+3. **Deux cales.** On sait que le carter est immobile, donc $R_1 + R_2 = P$. Les cales sont à la même distance du milieu : elles portent autant l'une que l'autre. Chaque cale pousse donc avec $176{,}58 \div 2 = 88{,}29$, soit environ 88,3 N.
+4. **Trois cales.** Le poids est partagé en trois : $176{,}58 \div 3 = 58{,}86$, soit environ 58,9 N.
 
 ![Le carter et ses trois forces : P = 176,6 N au milieu vers le bas, R1 = R2 = 88,3 N sous les cales vers le haut ; bout à bout, P puis R1 puis R2 reviennent au départ](img/frc-graphe-ex3.svg)
 
@@ -643,7 +557,7 @@ print(f"vérification : R1 + R2 - P = {R + R - P:.2f} N")
 
 **Difficulté : 5/5**
 
-**Énoncé.** L'atelier a deux palans : l'un porte au plus 8 kg, l'autre 10 kg. Pour peser une pièce, on se sert d'un peson à ressort qu'on étalonne d'abord avec des masses connues :
+L'atelier a deux palans : l'un porte au plus 8 kg, l'autre 10 kg. Il faut connaître la masse d'une pièce pour choisir. On utilise un peson : un ressort gradué qui s'allonge quand on y accroche un objet. On l'étalonne d'abord, c'est-à-dire qu'on note son allongement avec des masses connues :
 
 | Masse (kg) | 2 | 4 | 6 | 8 | 10 |
 |---|---|---|---|---|---|
@@ -651,59 +565,32 @@ print(f"vérification : R1 + R2 - P = {R + R - P:.2f} N")
 
 Accrochée au peson, la pièce allonge le ressort de 8,6 cm.
 
-![Exercice 7 : un peson à ressort ; une masse accrochée tire le ressort avec son poids ; l'allongement mesuré sur la règle est proportionnel à cette force ; la pièce inconnue allonge le ressort de 8,6 cm](img/frc-peson.svg)
+![Exercice 7 : à gauche, le ressort à vide, son extrémité en face du zéro de la règle ; à droite, la pièce accrochée tire le ressort avec son poids P et l'allonge de 8,6 cm](img/frc-peson.svg)
 
 **Rappel.** [Deux grandeurs proportionnelles](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md) ont un quotient constant, le coefficient de proportionnalité ; leur représentation graphique est une droite qui passe par l'origine.
 
 **Rappel.** [La moyenne d'une série](../../mathematiques/fil-4-statistiques/statistiques-descriptives.md) est la somme des valeurs divisée par leur nombre.
 
-1. Calculer le poids de chaque masse d'étalonnage.
-2. Calculer le quotient allongement / poids pour chaque mesure, puis leur moyenne $k$. L'allongement est-il proportionnel au poids ?
-3. En déduire le poids, puis la masse de la pièce.
-4. Quel palan faut-il utiliser ?
+1. Calculez le poids de chacune des cinq masses d'étalonnage.
+2. Pour chaque masse, calculez le quotient de l'allongement par le poids, au dix-millième.
+3. L'allongement est-il proportionnel au poids ? Justifiez avec les quotients.
+4. Calculez la moyenne $k$ de ces cinq quotients, au dix-millième.
+5. Calculez le poids de la pièce, puis sa masse.
+6. Quel palan faut-il utiliser ?
 
 **Solution**
 
-1. **Poids.** 19,62 ; 39,24 ; 58,86 ; 78,48 ; 98,1 N.
-2. **Quotients.** Environ 0,1019 ; 0,0994 ; 0,1002 ; 0,1007 ; 0,0999 cm/N, de moyenne $k \approx 0{,}1004$ cm/N. Les quotients sont presque égaux : l'allongement est proportionnel au poids, aux erreurs de lecture près.
-3. **Pièce.** $P = 8{,}6 / 0{,}1004 \approx 85{,}7$ N, donc $m = 85{,}7 / 9{,}81 \approx 8{,}7$ kg.
-4. **Palan.** 8,7 kg dépasse les 8 kg du petit palan : il faut celui de 10 kg.
+1. **Poids.** 19,62 N ; 39,24 N ; 58,86 N ; 78,48 N ; 98,10 N.
+2. **Quotients.** 0,1019 ; 0,0994 ; 0,1002 ; 0,1007 ; 0,0999 cm/N.
+3. **Proportionnel.** Oui : les quotients sont presque égaux. Les petits écarts viennent de la lecture de la règle.
+4. **Coefficient.** La somme des cinq quotients vaut 0,5021, donc $k = 0{,}5021 \div 5 \approx 0{,}1004$ cm/N.
+5. **Pièce.** L'allongement vaut $k \times P$. On connaît le produit, on cherche un facteur, donc on divise : $P = 8{,}6 \div 0{,}1004 \approx 85{,}7$ N. On divise ensuite par $g$ : $m = 85{,}7 \div 9{,}81 \approx 8{,}7$ kg.
+   - **Vérification.** 8,6 cm est entre 7,9 cm (8 kg) et 9,8 cm (10 kg). La masse doit être entre 8 et 10 kg : 8,7 kg convient.
+6. **Palan.** 8,7 kg dépasse la limite de 8 kg et reste sous celle de 10 kg.
 
-**Décision : lever la pièce, d'environ 8,7 kg, avec le palan de 10 kg ; le palan de 8 kg serait en surcharge.**
+**Décision : lever la pièce avec le palan de 10 kg ; le palan de 8 kg serait en surcharge.**
 
-::: demonstration
-
-**Données.** Cinq masses et leurs allongements ; allongement de la pièce 8,6 cm ; $g = 9{,}81$ N/kg ; palans de 8 et 10 kg.
-
-**On cherche.** Le coefficient $k$, le poids et la masse de la pièce, puis le palan.
-
-**Raisonnement.** Démonstration directe : on vérifie la proportionnalité par les quotients, on en prend la moyenne, puis on divise l'allongement de la pièce par ce coefficient.
-
-**Étape 1, les poids.** Chaque poids vaut $m \times 9{,}81$, par exemple pour 2 kg :
-
-$$P = 2 \times 9{,}81 = 19{,}62 \text{ N}$$
-
-**Étape 2, les quotients.** Pour la première mesure :
-
-$$\frac{2{,}0}{19{,}62} \approx 0{,}1019 \text{ cm/N}$$
-
-Les cinq quotients ont pour moyenne :
-
-$$k = \frac{0{,}1019 + 0{,}0994 + 0{,}1002 + 0{,}1007 + 0{,}0999}{5} \approx 0{,}1004 \text{ cm/N}$$
-
-**Étape 3, la pièce.** L'allongement vaut $k \times P$, donc :
-
-$$P = \frac{8{,}6}{0{,}1004} \approx 85{,}7 \text{ N}$$
-
-On divise par $g$ pour retrouver la masse :
-
-$$m = \frac{85{,}7}{9{,}81} \approx 8{,}7 \text{ kg}$$
-
-**Étape 4, le palan.** On compare aux charges maximales : $8 < 8{,}7 \leq 10$.
-
-**Conclusion.** La pièce pèse environ 85,7 N, soit 8,7 kg : seul le palan de 10 kg convient.
-
-:::
+Le programme refait tout le calcul. Changez seulement l'allongement `PART_STRETCH_CM` pour peser une autre pièce.
 
 ```python run
 GRAVITY = 9.81                       # N/kg
@@ -717,9 +604,14 @@ def fr(value, digits=1):
     return f"{value:.{digits}f}".replace(".", ",")
 
 
-weights = [mass * GRAVITY for mass in MASSES_KG]
-ratios = [stretch / weight for stretch, weight in zip(STRETCHES_CM, weights)]
-coefficient = round(sum(ratios) / len(ratios), 4)   # valeur retenue, au dix-millième
+weights = []
+for mass in MASSES_KG:
+    weights.append(mass * GRAVITY)
+ratios = []
+for k in range(5):
+    ratios.append(STRETCHES_CM[k] / weights[k])
+# valeur retenue, au dix-millième
+coefficient = round(sum(ratios) / len(ratios), 4)
 print("quotients :", " ; ".join(fr(ratio, 4) for ratio in ratios), "cm/N")
 print(f"k ≈ {fr(coefficient, 4)} cm/N")
 part_weight = PART_STRETCH_CM / coefficient
@@ -742,14 +634,40 @@ for limit in HOIST_LIMITS_KG:
 
 # Ce qu'il faut retenir
 
-- Une action mécanique se modélise par une force, représentée par une flèche : point d'application, direction, sens et valeur en newtons.
-- Le diagramme objet-interaction donne l'inventaire des actions : une force par objet qui agit sur le système.
-- Le poids est vertical, dirigé vers le bas, et proportionnel à la masse ; la masse (kg) ne dépend pas du lieu, le poids (N) dépend de $g$.
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit. Sur Terre, l'intensité de la pesanteur vaut 9,81 N/kg.
+
+1. Un livre est posé, immobile, sur une table. Citez les deux objets qui agissent sur lui.
+2. On emporte sur la Lune un outil de 3 kg. Inès affirme : « Sa masse devient plus petite. » Vrai ou faux ? Justifiez par une phrase.
+3. Calculez le poids, sur Terre, d'un sac de 6 kg.
+4. Une lampe est suspendue, immobile, à un fil. Son poids vaut 20 N.
+   - **Question a.** Donnez la valeur de la force exercée par le fil sur la lampe.
+   - **Question b.** Donnez le sens de cette force.
+5. Cette question vient du cours sur la proportionnalité. L'allongement d'un ressort est proportionnel au poids accroché. Pour 6 N, il s'allonge de 3 cm. De combien s'allonge-t-il pour 10 N ?
+
+**Solution**
+
+1. **La Terre et la table.** La Terre attire le livre à distance, la table le pousse vers le haut par contact. À revoir : [Le diagramme objet-interaction](#le-diagramme-objet-interaction).
+2. **Faux : sa masse reste 3 kg.** La quantité de matière ne change pas ; c'est le poids qui devient plus petit. À revoir : [Le poids, une action à distance](#le-poids-une-action-a-distance).
+3. **Environ 58,9 N.** On multiplie la masse par $g$ : 6 fois 9,81 font 58,86. À revoir : [Le poids est proportionnel à la masse](#le-poids-est-proportionnel-a-la-masse).
+4. **20 N, vers le haut.** À revoir : [Un objet immobile : les forces se compensent](#un-objet-immobile-les-forces-se-compensent).
+   - **Réponse a.** La lampe est immobile, donc le fil tire avec la même valeur que le poids : 20 N.
+   - **Réponse b.** Le poids est vers le bas, donc la force du fil est vers le haut.
+5. **5 cm.** Pour 1 N, l'allongement est de 0,5 cm ; pour 10 N, il est de 5 cm. À revoir : [proportionnalité](../../mathematiques/fil-1-linearite/proportionnalite-fonctions.md).
+
+## L'essentiel
+
+- Une force se dessine par une flèche : point d'application, direction, sens et valeur en newtons.
+- Pour faire l'inventaire, on choisit le système, puis on compte une force par objet qui agit sur lui.
+- Le poids est vertical, vers le bas, et proportionnel à la masse :
   - $\boldsymbol{P = m \times g}$
   - $\boldsymbol{g \approx 9{,}81 \text{ N/kg sur Terre}}$
-- Un objet immobile, ou en mouvement rectiligne à vitesse constante, est soumis à des forces qui se compensent.
-  - $\boldsymbol{\vec{P} + \vec{R} = \vec{0}}$
-- La condition d'équilibre permet de calculer une force inconnue : la réaction d'un appui, la tension d'un câble, la part portée par chaque cale.
+- La masse, en kilogrammes, est la même partout. Le poids, en newtons, dépend du lieu.
+- Un objet immobile est soumis à des forces qui se compensent. S'il est posé sur un appui :
+  - $\boldsymbol{R = P}$
+- Avec plusieurs forces verticales, le total vers le haut est égal au total vers le bas.
+- Image mentale : les flèches mises bout à bout ramènent au point de départ.
 
 # Récapitulatif / antisèche
 
@@ -757,18 +675,26 @@ for limit in HOIST_LIMITS_KG:
 |---|---|---|
 | Faire l'inventaire des forces | diagramme objet-interaction : une force par objet qui agit | Ce que la notion représente |
 | Représenter une force | flèche : point, direction, sens, longueur à l'échelle | Ce que la notion représente |
-| Calculer un poids | $P = m \times g$, $g \approx 9{,}81$ N/kg | Les formules |
-| Dessiner un poids à l'échelle | longueur = valeur / échelle | Exercice 1 |
-| Trouver la réaction d'un support | équilibre : $R = P$ | Exemple travaillé |
-| Trouver la tension d'un câble | vitesse constante ou arrêt : $T = P$ | Exercice 2 |
-| Distinguer masse et poids | masse en kg (fixe), poids en N (dépend de $g$) | Exercice 3 |
-| Équilibrer trois forces sur une même ligne | vers le haut = vers le bas : $R = P + F$ | Exercice 4 |
+| Calculer un poids | $P = m \times g$, avec $m$ en kg | Les formules |
+| Retrouver une masse | $m = \frac{P}{g}$ | Les formules, exercice 7 |
+| Dessiner un poids à l'échelle | longueur = valeur ÷ newtons par centimètre | Exercice 1 |
+| Trouver la réaction d'un support | objet immobile : $R = P$ | Exemple travaillé |
+| Trouver la tension d'un câble | charge immobile : $T = P$ | Exercice 2 |
+| Comparer deux astres | quotient des poids = quotient des $g$ | Exercice 3 |
+| Équilibrer plusieurs forces verticales | total vers le haut = total vers le bas | Exercices 4 et 6 |
 | Choisir le système étudié | ne compter que les forces extérieures | Exercice 5 |
-| Partager un poids sur deux appuis symétriques | $R_1 = R_2 = P / 2$ | Exercice 6 |
-| Peser avec un ressort étalonné | allongement proportionnel au poids : $P = x / k$ | Exercice 7 |
+| Peser avec un ressort étalonné | allongement proportionnel au poids : $P = \frac{x}{k}$ | Exercice 7 |
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *La relation mathématique entre poids, masse et intensité de la pesanteur*, Éduscol, décembre 2018](https://eduscol.education.gouv.fr/sites/default/files/document/ra18c4phchrelation-poids-masse1044112pdf-76539.pdf) : preuve « Du quotient P/m à la formule P = m × g ».
+- [T. Pardoen, *LEPL1201, cours 2 : Lois de Newton*, université catholique de Louvain, 2024-2025](https://perso.uclouvain.be/vincent.legat/documents/epl1201/epl1201-cours2-dynamique.pdf) : preuve « Deux forces qui se compensent ont la même valeur ».
+
+## Vidéos et liens
+
+- [CEA : La gravitation, vidéo avec son texte (pourquoi le poids change sur la Lune, et pas la masse)](https://www.cea.fr/multimedia/Pages/videos/culture-scientifique/physique-chimie/gravitation.aspx)
 - [Vidéos : modéliser une action par une force, 3ème (YouTube)](https://www.youtube.com/results?search_query=mod%C3%A9liser+une+action+par+une+force+3%C3%A8me)
 - [Vidéos : le diagramme objet-interaction (YouTube)](https://www.youtube.com/results?search_query=diagramme+objet+interaction+3%C3%A8me)
 - [Vidéos : la différence entre masse et poids (YouTube)](https://www.youtube.com/results?search_query=masse+et+poids+3%C3%A8me+physique)

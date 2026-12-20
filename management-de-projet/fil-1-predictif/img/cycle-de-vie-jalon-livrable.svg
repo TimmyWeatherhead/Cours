@@ -6,7 +6,7 @@
     </marker>
   </defs>
   <rect x="10" y="10" width="900" height="310" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="460" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">1. La même frontière de phase vue trois fois : phase, livrable, jalon</text>
+  <text x="460" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">La même frontière de phase vue trois fois : phase, livrable, jalon</text>
 
   <!-- mini frise -->
   <rect x="60" y="124" width="246" height="30" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
