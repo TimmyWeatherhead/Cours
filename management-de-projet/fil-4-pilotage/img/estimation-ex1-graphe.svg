@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400">
   <title>Exercice 1 : fourchettes a-b des lots L1, L4, L7 et leur somme compensée</title>
   <rect x="5" y="5" width="910" height="390" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="460.0" y="34.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 1 — trois lots, trois fourchettes, une somme compensée</text>
+  <text x="460.0" y="34.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 1 : trois lots et leur somme</text>
   <text x="76.0" y="84.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">L1</text>
   <line x1="166.0" y1="80.0" x2="280.0" y2="80.0" stroke="#2563eb" stroke-width="5"/>
   <circle cx="210.3" cy="80" r="7" fill="#2563eb"/>

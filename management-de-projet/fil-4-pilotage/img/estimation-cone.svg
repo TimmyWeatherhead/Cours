@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440">
   <title>Cône d'incertitude : de 0,25× à 4× au cadrage, de 0,8× à 1,25× au cahier des charges final</title>
   <rect x="5" y="5" width="910" height="430" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="460" y="34" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">4. Le cône d'incertitude : la plage se resserre en apprenant</text>
+  <text x="460" y="34" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Le cône d'incertitude : la plage se resserre en apprenant</text>
   <text x="460" y="56" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Échelle logarithmique : chaque graduation double ou divise par deux le facteur d'erreur</text>
   <line x1="130" y1="79.0" x2="820" y2="79.0" stroke="#e5e7eb"/>
   <text x="120" y="83.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">×4</text>

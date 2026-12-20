@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="Arial, Helvetica, sans-serif">
-  <title>Exercice 2 : projection du coût du contrat de maintenance jusqu'à l'EAC de 302,5 k€, au-dessus du BAC de 260 k€</title>
+  <title>Exercice 3 : projection du coût du contrat de maintenance jusqu'à l'EAC de 302,5 k€, au-dessus du BAC de 260 k€</title>
   <rect x="4" y="4" width="912" height="422" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">Exercice 2 — La projection de coût jusqu'à l'EAC (k€)</text>
+  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">Exercice 3 : la dépense prolongée jusqu'à la fin (k€)</text>
   <!-- grille -->
   <line x1="90" y1="370" x2="870" y2="370" stroke="#e5e7eb" stroke-width="1"/>
   <line x1="90" y1="273" x2="870" y2="273" stroke="#e5e7eb" stroke-width="1"/>
@@ -29,7 +29,7 @@
   <text x="866" y="68" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="end" stroke="#fff" stroke-width="5" paint-order="stroke">EAC ≈ 302,5 k€</text>
   <!-- pointage -->
   <line x1="480" y1="70" x2="480" y2="370" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="6 5"/>
-  <text x="486" y="82" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">pointage : mi-parcours</text>
+  <text x="486" y="82" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">mi-parcours</text>
   <circle cx="480" cy="246" r="6" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
   <text x="480" y="276" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">AC = 128 (aujourd'hui)</text>
   <!-- dépassement -->

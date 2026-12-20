@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" font-family="Arial, Helvetica, sans-serif">
   <title>Les écarts CV et SV en k€ au pointage, et les indices CPI et SPI sur l'échelle autour de 1,00</title>
   <rect x="4" y="4" width="912" height="422" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="30" y="34" font-size="16" font-weight="bold" fill="#1f2937">1. Les écarts au pointage du mois 4 (k€)</text>
+  <text x="30" y="34" font-size="16" font-weight="bold" fill="#1f2937">Les écarts à la fin du mois 4 (k€)</text>
   <!-- barres horizontales -->
   <text x="142" y="90" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="end">PV</text>
   <rect x="150" y="70" width="288" height="30" fill="#2563eb"/>
@@ -23,7 +23,7 @@
   <text x="392" y="179" text-anchor="end" font-size="12.5" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">CV = −18</text>
   <text x="30" y="258" font-size="12" fill="#374151">SV = EV − PV = 204 − 240 = −36 k€ · CV = EV − AC = 204 − 222 = −18 k€</text>
   <!-- panneau 2 -->
-  <text x="495" y="34" font-size="16" font-weight="bold" fill="#1f2937">2. Les indices autour du repère 1,00</text>
+  <text x="495" y="34" font-size="16" font-weight="bold" fill="#1f2937">Les indices autour du repère 1,00</text>
   <text x="495" y="70" font-size="13" fill="#374151">CPI = 0,92 : chaque euro dépensé</text>
   <text x="495" y="90" font-size="13" fill="#374151">ne produit que 0,92 € de valeur.</text>
   <text x="495" y="120" font-size="13" fill="#374151">SPI = 0,85 : 15 % du travail prévu</text>
@@ -45,5 +45,5 @@
   <line x1="718" y1="260" x2="718" y2="205" stroke="#ea580c" stroke-width="2.5"/>
   <circle cx="718" cy="260" r="5" fill="#ea580c"/>
   <text x="718" y="192" font-size="13" font-weight="bold" fill="#ea580c" text-anchor="middle" stroke="#fff" stroke-width="5" paint-order="stroke">CPI = 0,92</text>
-  <text x="30" y="408" font-size="12" fill="#374151">Un indice sous 1,00 se lit comme un rendement : 0,92 signifie 8 % de perte sur chaque euro (ou chaque jour).</text>
+  <text x="30" y="408" font-size="12" fill="#374151">Un indice se lit comme un rendement : 0,92 signifie 8 % de perte sur chaque euro.</text>
 </svg>

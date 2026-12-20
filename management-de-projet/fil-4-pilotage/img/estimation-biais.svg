@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="320" viewBox="0 0 920 320">
   <title>Biais d'estimation : chaque projet engagé à 100 % a coûté de 157 % à 181 % de son engagement</title>
   <rect x="5" y="5" width="910" height="310" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">1. Le biais systématique : facteur 1,5 à 2,0 observé sur l'historique</text>
+  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Cinq projets finis : 1,5 à 2 fois la charge promise</text>
   <text x="460" y="58" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Chaque projet est ramené à son engagement de départ = 100 %</text>
   <line x1="220.0" y1="76" x2="220.0" y2="250" stroke="#e5e7eb"/>
   <text x="220.0" y="270" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0 %</text>

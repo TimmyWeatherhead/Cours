@@ -6,7 +6,7 @@
   </defs>
   <title>Exercice 1 : barres PV = 60, EV = 48 et AC = 55 k€, écarts SV = −12 et CV = −7 k€</title>
   <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">Exercice 1 — PV, EV, AC au pointage (k€)</text>
+  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">Exercice 1 : prévu, acquis et dépensé (k€)</text>
   <!-- guide référence PV -->
   <line x1="230" y1="120" x2="330" y2="120" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 4"/>
   <line x1="440" y1="160" x2="570" y2="160" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 4"/>

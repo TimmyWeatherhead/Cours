@@ -6,538 +6,708 @@ classe: BAC+2
 filiere: [BUT]
 tags: [transversal, estimation, planning]
 ordre: 2
-resume: Toute estimation d'un projet se trompe dans le même sens — par défaut. Les trois points PERT, l'estimation paramétrique et le Monte Carlo transforment un chiffre unique et optimiste en une plage honnête (P50, P90) sur laquelle on peut s'engager avec une réserve calculée.
+resume: « Combien de temps faut-il ? » Répondre par un seul nombre conduit presque toujours à un retard. Le cours apprend à estimer chaque lot avec trois valeurs, à les additionner correctement, à annoncer une promesse tenue neuf fois sur dix et à la vérifier avec les projets passés.
 ---
 
-> **Fil rouge 4 (pilotage par la valeur)** · **Référentiel : PMBOK (PMI), estimation des coûts** · **Vient de** : [EVM — valeur acquise](evm.md) · **Sert à** : [Risques et incertitudes](risques.md), [Portefeuille de projets](portefeuille.md)
-
+> **Fil rouge 4 (pilotage par la valeur)** · **Vient de** : [Valeur acquise](evm.md) · **Sert à** : [Risques et incertitudes](risques.md), [Portefeuille de projets](portefeuille.md)
+>
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (planification, estimation des charges et des délais) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025), domaine « planification »
+
+**À la fin de ce cours, vous saurez :**
+
+- estimer un lot avec trois valeurs, puis additionner plusieurs lots (exercices 1 et 3) ;
+- estimer un travail à partir des projets déjà finis (exercice 2) ;
+- répondre à « vous promettez combien ? » avec un niveau de confiance (exercice 4) ;
+- voir quand les lots dépendent d'une même cause (exercice 5) ;
+- tenir une enveloppe et chiffrer un nouveau contrat (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
 
-## Le biais systématique : on se trompe toujours dans le même sens
+## On se trompe presque toujours dans le même sens
 
-Sur les derniers projets de refonte logicielle de l'entreprise, la charge réelle vaut 1,5 à 2,0 fois la charge engagée au départ. Un projet engagé pour 100 jours-homme en coûte 150 à 200.
+Vous dites : « J'arrive dans vingt minutes. » C'est vrai les jours sans bouchon. Vous avez donné la durée du trajet où tout va bien, parce que c'est celle que vous avez en tête.
 
-Ce n'est pas de la malchance, c'est un **biais**. L'humain estime à partir du scénario où tout se passe bien, parce que c'est celui qu'il a en tête quand il décrit son travail.
+Un projet fait la même erreur, en plus grand. Voici cinq projets finis d'un service informatique. Chacun a demandé de 1,5 à 2 fois le travail promis au départ. Le travail se compte en **jours-homme** (j-h) : une personne pendant une journée.
 
-![Biais d'estimation observé sur l'historique : engagement initial 100 j-h, réalisation 150 à 200 j-h](img/estimation-biais.svg)
+![Cinq projets finis, ramenés à la charge promise : ils ont demandé de 157 % à 181 % de cette charge](img/estimation-biais.svg)
 
-Trois causes se combinent :
+**Sur le schéma.**
 
-- **L'ancrage.** Le premier chiffre prononcé (celui du commercial, du manager, de la réunion) fixe la fourchette de discussion.
-- **L'optimisme.** On estime le travail qu'on connaît, pas les aléas qui l'entourent.
-- **Les tâches invisibles.** Intégration, tests, corrections, documentation : on les sait nécessaires et on les oublie, parce qu'elles n'appartiennent à personne.
+- **Trait bleu.** La charge promise au départ, la même longueur pour tous.
+- **Barre orange.** La charge réellement passée.
+- **Interprétation.** Si les erreurs venaient du hasard, certains projets finiraient plus tôt. Ici, aucun. C'est donc un **biais** : une erreur qui va toujours du même côté.
+
+Trois habitudes l'expliquent :
+
+- **l'ancrage** : le premier chiffre prononcé, souvent par le client, attire tous les autres ;
+- **l'optimisme** : on imagine la version sans ennui ;
+- **les tâches oubliées** : tests, corrections, documentation, formation.
 
 ::: facile
-On estime le travail d'un projet.
-Souvent, le vrai travail est plus long.
-On se trompe presque toujours dans le même sens.
-Le 1er chiffre entendu influence beaucoup l'estimation.
+On demande combien de temps prend un projet.
+On pense au cas où tout va bien.
+Le vrai travail est presque toujours plus long.
+On oublie aussi des tâches, comme les tests.
 :::
 
-## Estimer n'est pas s'engager
+## Estimer, puis promettre
 
-Une estimation honnête n'est pas un nombre : c'est une **plage avec un niveau de confiance**. « 136 jours-homme, avec 90 chances sur 100 de tenir 144 » est une estimation exploitable ; « 130 jours-homme » est un vœu.
+Une **estimation** décrit ce qui peut arriver : une fourchette, avec des chances. Une **promesse** est un seul nombre, choisi dans cette fourchette.
 
-L'écart entre les deux chiffres n'est pas de la prudence : il se calcule. Il devient la **réserve pour imprévus** du projet (voir [Risques et incertitudes](risques.md)).
+« Il y a une chance sur deux de finir en 136 jours, et neuf sur dix de finir en 144 » : voilà une estimation utile. « Ce sera 130 jours » est un souhait.
+
+Deux noms reviennent dans tout le cours :
+
+- **P50** : la charge que l'on a 50 chances sur 100 de ne pas dépasser ;
+- **P90** : celle que l'on a 90 chances sur 100 de ne pas dépasser.
 
 ```mermaid
 flowchart TB
-    A["Découper<br/>en lots"] --> B["Estimer chaque lot<br/>3 points ou paramètre"]
-    B --> C["Sommer : espérance<br/>et incertitude"]
-    C --> D["P50 : engagement<br/>P90 : budget"]
-    D --> E["Réserve = P90 − P50<br/>suivie par l'EVM"]
+    A["Découper en lots"] --> B["Estimer chaque lot<br/>avec trois valeurs"]
+    B --> C["Additionner<br/>moyennes et incertitudes"]
+    C --> D["Choisir la promesse<br/>P50, P90"]
+    H["Projets déjà finis"] --> V["Comparer"]
+    D --> V
+    V --> E["Recommencer<br/>à chaque étape"]
 ```
 
-> **À retenir** : une estimation sans plage ni niveau de confiance n'est pas une estimation, c'est un pari.
+> **À retenir** : on estime d'abord, on promet ensuite.
+>
+> L'écart entre P90 et P50 est la **réserve** du projet. Elle se calcule, elle ne se négocie pas.
 
 ::: facile
-Une bonne estimation donne une **fourchette**.
-Elle donne aussi une chance de réussite.
-Par exemple : 9 chances sur 10 de finir avant une date.
-Estimer et promettre sont 2 choses différentes.
+Une bonne réponse n'est pas un seul chiffre.
+Elle dit aussi combien de chances on a de réussir.
+Par exemple : 9 chances sur 10 de finir en 144 jours.
+Les jours en plus s'appellent la **réserve**.
+:::
+
+## Quand une estimation chiffrée aide, quand elle gêne
+
+| Situation | L'estimation avec une fourchette… | Quoi faire |
+|---|---|---|
+| Contrat à prix fixe | **aide** : elle dit le risque que l'on prend en signant | calculer le P90 avant de signer |
+| Travail déjà fait plusieurs fois | **aide** : les projets passés donnent un bon ratio | partir de l'historique |
+| Idée encore vague | **gêne** : la fourchette est trop large pour décider | payer une courte étude, puis estimer |
+| Petites tâches de quelques heures | **gêne** : on passe plus de temps à estimer qu'à faire | les faire, ou les grouper en un lot |
+| Date imposée par la loi ou par un salon | **aide peu** sur la date, beaucoup sur le contenu | chercher quel contenu tient dans le délai |
+
+::: facile
+Estimer aide avant de signer un contrat.
+Les projets passés aident beaucoup.
+Si l'idée est trop vague, on fait d'abord une étude.
+Pour une très petite tâche, on ne calcule pas.
 :::
 
 # Les règles et les indicateurs
 
-## Règle 1 — L'estimation en trois points (PERT)
+## Règle 1 : trois valeurs par lot, écrites avant d'en parler
 
-Chaque lot reçoit trois valeurs :
+Cette règle évite le chiffre unique, qui cache toujours le cas où tout va bien. Pour chaque lot, on demande :
 
-- l'**optimiste** $a$ : tout va bien ;
-- le **probable** $m$ : le cas le plus courant ;
-- le **pessimiste** $b$ : les aléas habituels, sans catastrophe.
+- $a$, la valeur **optimiste** : tout va bien ;
+- $m$, la valeur **probable** : le cas le plus courant ;
+- $b$, la valeur **pessimiste** : les ennuis habituels, sans catastrophe.
 
-On n'en tire pas une moyenne simple, mais l'**espérance** de la loi bêta, qui donne quatre fois plus de poids au probable :
+Chacun écrit ses valeurs sur une carte, et tout le monde montre sa carte en même temps. C'est le **planning poker** : personne ne peut s'ancrer sur le chiffre du chef. Quand deux cartes sont très différentes, on en parle : souvent, les deux personnes n'ont pas compris le même travail.
+
+La méthode **PERT** (*program evaluation and review technique*) transforme ces trois valeurs en deux nombres. La **moyenne attendue** compte quatre fois la valeur probable :
 
 $$t_e = \frac{a + 4m + b}{6}$$
 
-L'incertitude du lot se mesure par l'**écart type**, proportionnel à la largeur de la fourchette :
+L'**écart type** mesure l'incertitude. Plus la fourchette est large, plus il est grand :
 
 $$\sigma = \frac{b - a}{6}$$
 
-Sur le lot L4 « migration de données » de l'exemple du chapitre, $a = 10$, $m = 16$, $b = 28$ jours-homme :
+Ces deux formules sont une approximation pratique. Elle convient quand la valeur probable n'est pas collée à une extrémité.
 
-$$t_e = \frac{10 + 4 \times 16 + 28}{6} = \frac{102}{6} = 17 \text{ j-h} \qquad \sigma = \frac{28 - 10}{6} = 3 \text{ j-h}$$
-
-**Ce que cela représente.**
-
-- **Données.** Trois estimations du lot L4 : 10, 16 et 28 j-h.
-- **Méthode.** La loi derrière les trois points est une cloche asymétrique : $t_e = \dfrac{a + 4m + b}{6}$.
-- **Résultat.** $t_e = 17$ j-h, un peu à droite du probable $m = 16$, et $\sigma = 3$ j-h.
-- **Interprétation.** La queue des ennuis tire l'espérance vers les surcharges. Un lot à $\sigma$ grand est un lot mal compris : la largeur de la fourchette mesure la maturité du besoin.
-
-![Distribution en trois points du lot L4 : a = 10, m = 16, b = 28, espérance 17 j-h, écart type 3](img/estimation-pert.svg)
-
-La règle d'addition est le vrai cadeau du PERT : **les espérances s'additionnent, les variances aussi**, quand les lots sont indépendants. Sur 12 lots, la charge espérée est la somme des $t_e$, et l'incertitude totale est la racine de la somme des $\sigma^2$ :
-
-$$\sigma_{\text{total}} = \sqrt{\sigma_1^2 + \sigma_2^2 + \dots + \sigma_{12}^2}$$
-
-Les incertitudes se compensent en partie. Avec 12 lots de même écart type, l'incertitude totale n'est pas multipliée par 12, mais par $\sqrt{12} \approx 3{,}5$. C'est pourquoi on estime lot par lot, sans jamais additionner les pires cas.
-
-## Règle 2 — Estimation relative ou absolue : choisir selon la maturité
-
-Deux façons d'estimer coexistent :
-
-- **Absolue.** On compte des unités réelles (jours-homme, euros). Le chiffre se compare au budget, mais il fige la discussion.
-- **Relative.** On compare les lots entre eux, en points : « la migration est deux fois plus grosse que le portail ».
-
-Le **Planning Poker** fait sortir les estimations de l'équipe en parallèle : chacun révèle sa carte en même temps, et les écarts se discutent lot par lot. Il traite exactement le piège de l'ancrage. Une carte isolée à 20 contre des 8 signale un malentendu sur le périmètre, pas une lenteur d'esprit.
+![La courbe du lot de migration : optimiste 10, probable 16, pessimiste 28 ; la moyenne attendue vaut 17 jours-homme et l'écart type 3](img/estimation-pert.svg)
 
 **Ce que cela représente.**
 
-- **Données.** L'équipe a livré 40 points en 10 sprints, pour 160 j-h.
-- **Méthode.** On passe des points aux jours-homme par le ratio historique : $160 / 40 = 4$ j-h par point.
-- **Résultat.** Un lot de 5 points représente $5 \times 4 = 20$ j-h.
-- **Interprétation.** Les points mesurent l'effort, pas la durée. Le ratio historique fait le pont vers les jours-homme ; la règle suivante en donne un autre, le paramétrique.
+- **Données.** Le lot « migration de données » : $a = 10$, $m = 16$ et $b = 28$ j-h.
+- **Résultat.** $t_e = (10 + 64 + 28)/6 = 17$ j-h et $\sigma = (28 - 10)/6 = 3$ j-h.
+- **Interprétation.** La moyenne dépasse la valeur probable d'un jour, car le lot peut prendre 12 jours de trop et seulement 6 de moins. Les retards ont plus de place que les avances.
 
-## Règle 3 — L'estimation paramétrique : utiliser l'historique
+## Règle 2 : additionner les moyennes et les variances, jamais les pires cas
 
-Le moyen le plus fiable d'estimer est de ne pas repartir de zéro. Un **ratio** issu des projets passés multiplie une grandeur mesurable du besoin. L'historique des cinq derniers projets de refonte donne le coût en jours-homme par point de complexité :
+Cette règle évite le budget énorme que personne ne signe. Si les lots sont **indépendants**, un lot en retard est souvent compensé par un lot en avance. Les moyennes s'additionnent :
 
-| Projet | Points de complexité | Charge (j-h) | Ratio (j-h/point) |
+$$T = \sum_i t_{e,i}$$
+
+Pour l'incertitude, on additionne les **variances**, c'est-à-dire les carrés des écarts types, puis on prend la racine :
+
+$$\sigma_T = \sqrt{\sum_i \sigma_i^2}$$
+
+**Ce que cela représente.**
+
+- **Données.** Deux lots indépendants, d'écarts types 3 et 4 j-h.
+- **Résultat.** $\sigma_T = \sqrt{9 + 16} = 5$ j-h, et non 7.
+- **Interprétation.** Comme les deux côtés d'un triangle rectangle, les incertitudes se combinent sans s'ajouter. Le découpage en lots rend donc l'estimation plus sûre.
+
+::: demonstration L'incertitude de deux lots, liés ou non
+
+**Données.** Deux lots de charges $X$ et $Y$, de moyennes $\mu_X$ et $\mu_Y$ et d'écarts types $\sigma_X$ et $\sigma_Y$. On note $E$ la moyenne d'une quantité et $C$ la moyenne de $(X - \mu_X)(Y - \mu_Y)$.
+
+**On cherche.** L'écart type de la somme $X + Y$.
+
+**Raisonnement.** Démonstration directe : on écrit la variance de la somme, puis on développe le carré.
+
+La variance est la moyenne du carré de l'écart à la moyenne. La somme a pour moyenne $\mu_X + \mu_Y$.
+
+:::: calcul Développer la variance de la somme
+
+- [3] On regroupe les écarts de chaque lot :
+
+  $$\sigma_T^2 = E\left[\left((X - \mu_X) + (Y - \mu_Y)\right)^2\right]$$
+
+- [4] On développe le carré, et la moyenne d'une somme est la somme des moyennes :
+
+  $$\sigma_T^2 = E\left[(X - \mu_X)^2\right] + E\left[(Y - \mu_Y)^2\right] + 2\,C$$
+
+- [1] On reconnaît les deux variances :
+
+  $$\sigma_T^2 = \sigma_X^2 + \sigma_Y^2 + 2\,C$$
+
+::::
+
+**Premier cas, lots indépendants.** Les écarts de l'un ne disent rien de ceux de l'autre, donc $C = 0$. Il reste la somme des variances.
+
+**Second cas, même cause de retard.** Si les deux écarts sont toujours proportionnels et de même sens, $C = \sigma_X \sigma_Y$. On reconnaît alors un carré :
+
+$$\sigma_T^2 = (\sigma_X + \sigma_Y)^2$$
+
+**Conclusion.** Pour des lots indépendants, $\sigma_T = \sqrt{\sigma_X^2 + \sigma_Y^2}$. Pour des lots totalement liés, $\sigma_T = \sigma_X + \sigma_Y$. Les deux résultats sont en jours-homme.
+
+**Source.** [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014, partie « Variance »](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf)
+
+:::
+
+## Règle 3 : promettre avec un niveau de confiance
+
+Cette règle évite de promettre une moyenne en croyant promettre une limite. Quand on additionne assez de lots, une dizaine par exemple, la charge totale suit à peu près une [loi normale](../../mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md). On ajoute alors à la moyenne un nombre d'écarts types :
+
+$$P = T + z\,\sigma_T$$
+
+| Chances de tenir | 50 % | 84 % | 90 % | 95 % |
+|---|---|---|---|---|
+| $z$ | 0 | 1 | 1,28 | 1,645 |
+
+**Ce que cela représente.**
+
+- **Données.** Le module de paie de l'exemple : $T = 136$ j-h et $\sigma_T = 6{,}56$ j-h.
+- **Résultat.** $P_{50} = 136$ j-h et $P_{90} = 136 + 1{,}28 \times 6{,}56 \approx 144{,}4$ j-h.
+- **Interprétation.** Pour passer d'une chance sur deux à neuf sur dix, il faut 8,4 jours de plus, environ 6 %. C'est la réserve.
+
+Le chef de projet travaille avec 136 comme but. Le budget signé est 144. La réserve se suit à part, sinon elle disparaît sans que l'on sache pourquoi.
+
+## Règle 4 : vérifier avec les projets déjà finis
+
+Cette règle évite d'oublier des tâches. Un projet fini contient tout : les tests, les corrections, les réunions. On choisit une grandeur que l'on sait mesurer sur le nouveau besoin, et on calcule un **ratio** :
+
+$$r = \frac{\text{charge réelle}}{\text{taille}}$$
+
+La nouvelle charge vaut alors la taille multipliée par $r$. C'est l'estimation **paramétrique**. Le service informatique a mesuré ses cinq projets en points de complexité :
+
+| Projet | Points | Charge réelle (j-h) | Ratio (j-h par point) |
 |---|---|---|---|
-| Paie filiale A | 85 | 78 | 0,92 |
-| Paie filiale B | 120 | 125 | 1,04 |
-| Temps filiale C | 60 | 59 | 0,98 |
-| Notes de frais D | 40 | 44 | 1,10 |
+| Paie A | 85 | 78 | 0,92 |
+| Paie B | 120 | 125 | 1,04 |
+| Temps C | 60 | 59 | 0,98 |
+| Frais D | 40 | 44 | 1,10 |
 | Formation E | 105 | 100 | 0,95 |
 
-Le ratio moyen vaut :
-
-$$\frac{0{,}92 + 1{,}04 + 0{,}98 + 1{,}10 + 0{,}95}{5} = \frac{4{,}99}{5} \approx 1{,}0 \text{ j-h par point}$$
-
-Le besoin de la refonte est estimé à 130 points. La charge paramétrique vaut donc environ $130 \times 1{,}0 = 130$ j-h, à comparer aux 136 j-h du PERT. Deux méthodes indépendantes qui convergent donnent confiance dans le chiffre.
-
-![Ratios historiques j-h/point des 5 derniers projets autour de la moyenne 1,0](img/estimation-parametrique.svg)
+![Le ratio des cinq projets finis, de 0,92 à 1,10 jour-homme par point, autour d'une moyenne proche de 1](img/estimation-parametrique.svg)
 
 **Ce que cela représente.**
 
-- **Données.** Cinq ratios mesurés sur des projets finis, de 0,92 à 1,10.
-- **Méthode.** On les moyenne, puis on multiplie par la taille du besoin : $130 \times 1{,}0 = 130$.
-- **Résultat.** Charge paramétrique $\approx 130$ j-h.
-- **Interprétation.** Le ratio porte en lui tous les oublis passés (tests, intégration, corrections), car il est mesuré sur des projets finis.
+- **Données.** Cinq ratios, et un nouveau besoin de 130 points.
+- **Résultat.** Le ratio moyen vaut $4{,}99/5 \approx 1{,}0$, donc la charge vaut environ 130 j-h.
+- **Interprétation.** Le calcul lot par lot donne 136. Deux méthodes différentes arrivent à 5 % l'une de l'autre : on peut avoir confiance. Un écart de 30 % annoncerait un lot oublié.
 
-Il ne vaut que pour un périmètre comparable : le ratio d'une refonte ne s'applique pas à un projet partant de zéro.
+Le ratio ne vaut que pour des projets **semblables** et de taille comparable. Ici, il a été mesuré entre 40 et 120 points : à 130, on sort déjà un peu de ce que l'on connaît.
 
-## Règle 4 — Le cône d'incertitude : l'estimation se resserre en apprenant
+## Règle 5 : refaire l'estimation à chaque étape
 
-Au cadrage, on connaît peu. L'incertitude réelle va de $-75\,\%$ à $+300\,\%$ autour de l'estimation, de 0,25 fois à 4 fois : un facteur 4 dans chaque sens.
+Cette règle évite de garder jusqu'au bout un chiffre calculé quand on ne savait presque rien. Au départ, on peut se tromper d'un facteur 4 dans les deux sens. Puis les questions trouvent leur réponse, et la fourchette se resserre. Ce dessin s'appelle le **cône d'incertitude**.
 
-Au cahier des charges final, elle est resserrée à environ $\pm 25\,\%$, de 0,8 fois à 1,25 fois. Le projet n'élargit jamais le cône : il apprend, et chaque lot livré resserre la plage.
-
-![Cône d'incertitude : de 0,25× à 4× au cadrage, de 0,8× à 1,25× au cahier des charges final, de 0,9× à 1,1× au contrat](img/estimation-cone.svg)
+![Le cône d'incertitude : de 0,25 à 4 fois l'estimation au cadrage, de 0,8 à 1,25 fois au cahier des charges final, de 0,9 à 1,1 fois au contrat](img/estimation-cone.svg)
 
 **Ce que cela représente.**
 
-- **Données.** Une estimation de 100 j-h, faite au cadrage puis au cahier des charges.
-- **Méthode.** On applique les facteurs du cône : $100 \times 0{,}25 = 25$ et $100 \times 4 = 400$, puis $100 \times 0{,}8 = 80$ et $100 \times 1{,}25 = 125$.
-- **Résultat.** La plage passe de $25 \le C \le 400$ j-h à $80 \le C \le 125$ j-h.
-- **Interprétation.** Le cône justifie les réserves à étages du [PMBOK](../fil-1-predictif/pmbok.md), affinées à chaque jalon. Il justifie aussi le refus des engagements précoces : promettre $\pm 5\,\%$ au mois 1, c'est promettre de sortir du cône.
+- **Données.** Une première estimation de 100 j-h.
+- **Résultat.** Au cadrage, la charge réelle $C$ vérifie $25 \leq C \leq 400$ j-h. Au cahier des charges final, $80 \leq C \leq 125$ j-h.
+- **Interprétation.** Ces facteurs sont des ordres de grandeur, souvent cités pour le logiciel. Le cône ne se resserre pas tout seul : il faut décider, essayer, et répondre aux questions.
 
-## Tableau des symboles et termes
+Promettre à 5 % près le premier mois n'a donc pas de base. On propose plutôt de payer l'étude, puis de signer le reste avec une meilleure estimation. C'est le principe des portes du [Stage-Gate](../fil-1-predictif/stage-gate.md).
 
-| Symbole | Signification | Exemple GMP |
+## Tableau des symboles et des termes
+
+| Symbole ou terme | Signification | Exemple |
 |---|---|---|
-| $a$, $m$, $b$ | estimations optimiste, probable, pessimiste d'un lot | L4 migration : 10, 16, 28 j-h |
-| $t_e$ | espérance du lot, $\frac{a+4m+b}{6}$ | L4 : 17 j-h |
-| $\sigma$ | écart type du lot, $\frac{b-a}{6}$ | L4 : 3 j-h |
-| P50 | valeur médiane : une chance sur deux de passer dessous | 136 j-h |
-| P90 | valeur à 90 % de confiance : le budget honnête | 144 j-h |
-| Ratio paramétrique | j-h par unité de besoin, issu de l'historique | 1,0 j-h/point |
+| jour-homme (j-h) | travail d'une personne pendant une journée | 5 personnes pendant 4 jours : 20 j-h |
+| $a$, $m$, $b$ | valeurs optimiste, probable et pessimiste d'un lot | 10, 16 et 28 j-h |
+| $t_e$ | moyenne attendue d'un lot | 17 j-h |
+| $\sigma$ | écart type d'un lot | 3 j-h |
+| $T$, $\sigma_T$ | moyenne et écart type de tous les lots ensemble | 136 et 6,56 j-h |
+| variance | carré de l'écart type | 9 |
+| $z$ | nombre d'écarts types ajoutés à la moyenne | 1,28 pour 90 % |
+| P50, P90 | charge tenue 50 ou 90 fois sur 100 | 136 et 144 j-h |
+| $r$ | ratio mesuré sur les projets finis | 1,0 j-h par point |
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    A["EVM — valeur acquise<br/>mesurer la dérive"] --> B["Estimation<br/>chiffrer avant d'engager"]
-    B --> C["Risques et incertitudes<br/>payer l'imprévu"]
-    B --> D["Portefeuille de projets<br/>comparer des candidats"]
+    V["Valeur acquise<br/>mesurer la dérive"] --> E["Estimation<br/>bien chiffrer au départ"]
+    E --> R["Risques<br/>payer l'imprévu"]
+    E --> P["Portefeuille<br/>comparer des projets"]
 ```
 
-Cette méthode vient de [EVM — valeur acquise](evm.md). L'EVM mesure la dérive après coup (CPI, SPI) ; l'estimation cherche à ne pas la créer en amont. Les deux partagent un principe : comparer une plage à une référence, jamais un chiffre seul à un plan. Un CPI mesuré sur une estimation biaisée d'un facteur 1,5 accuse le projet à tort.
+La [valeur acquise](evm.md) compare le projet à son budget. Si ce budget était trop bas, l'indice de coût accuse l'équipe à tort. L'estimation corrige le point de départ.
 
-Elle sert ensuite à deux maillons :
+Les maillons suivants s'en servent :
 
-- **[Risques et incertitudes](risques.md).** Il dimensionne la réserve : l'écart P90 − P50 calculé ici est la matière première du registre des risques.
-- **[Portefeuille de projets](portefeuille.md).** Comparer deux candidats exige des charges estimées de la même façon, avec la même confiance : c'est le P90 qui entre dans le tableau d'arbitrage, jamais le chiffre optimiste.
+- **[Risques et incertitudes](risques.md).** La réserve calculée ici couvre les petits écarts de tous les jours. Ce cours ajoute celle des gros ennuis, un par un.
+- **[Portefeuille de projets](portefeuille.md).** Pour comparer deux projets, il faut les estimer de la même façon et avec le même niveau de confiance.
 
 # Exemple travaillé
 
-La refonte du module de paie est découpée en 12 lots. Pour chacun, l'équipe a rempli les trois points en Planning Poker (en jours-homme) :
+Une entreprise refait son module de paie. Le travail est découpé en 12 lots, et l'équipe les a estimés au planning poker (en jours-homme) :
 
 | Lot | Contenu | $a$ | $m$ | $b$ | $t_e$ | $\sigma$ |
 |---|---|---|---|---|---|---|
-| L1 | Paramétrage noyau | 8 | 12 | 20 | 12,67 | 2,00 |
+| L1 | Réglages de base | 8 | 12 | 20 | 12,67 | 2,00 |
 | L2 | Règles de calcul | 12 | 18 | 30 | 19,00 | 3,00 |
-| L3 | Interface SIRH | 6 | 10 | 16 | 10,33 | 1,67 |
+| L3 | Lien avec le fichier du personnel | 6 | 10 | 16 | 10,33 | 1,67 |
 | L4 | Migration de données | 10 | 16 | 28 | 17,00 | 3,00 |
-| L5 | Éditions de bulletins | 5 | 8 | 12 | 8,17 | 1,17 |
-| L6 | Portail salarié | 8 | 12 | 18 | 12,33 | 1,67 |
-| L7 | Tests d'intégration | 10 | 15 | 24 | 15,67 | 2,33 |
-| L8 | Reprise de l'historique | 6 | 9 | 15 | 9,50 | 1,50 |
+| L5 | Bulletins de paie | 5 | 8 | 12 | 8,17 | 1,17 |
+| L6 | Portail des salariés | 8 | 12 | 18 | 12,33 | 1,67 |
+| L7 | Tests d'ensemble | 10 | 15 | 24 | 15,67 | 2,33 |
+| L8 | Reprise des anciens bulletins | 6 | 9 | 15 | 9,50 | 1,50 |
 | L9 | Formation | 4 | 6 | 9 | 6,17 | 0,83 |
-| L10 | Bascule | 5 | 7 | 11 | 7,33 | 1,00 |
-| L11 | Stabilisation | 8 | 12 | 20 | 12,67 | 2,00 |
+| L10 | Mise en service | 5 | 7 | 11 | 7,33 | 1,00 |
+| L11 | Corrections après la mise en service | 8 | 12 | 20 | 12,67 | 2,00 |
 | L12 | Documentation | 3 | 5 | 8 | 5,17 | 0,83 |
 
-**Étape 1 — Calculer l'espérance de chaque lot.** Pour L2 : $\frac{12 + 4 \times 18 + 30}{6} = \frac{114}{6} = 19{,}0$ j-h. On vérifie sur chaque ligne que $t_e$ reste entre $a$ et $b$, et proche de $m$ : ✓.
+**Étape 1, estimer un lot.** Pour L2 : $t_e = (12 + 72 + 30)/6 = 19$ j-h et $\sigma = (30 - 12)/6 = 3$ j-h. On fait de même pour les autres.
 
-**Étape 2 — Sommer les espérances.** La charge espérée du projet est :
+**Étape 2, additionner les moyennes.** On trouve $T = 136$ j-h. La somme des valeurs probables ne donnait que 130 : elle oubliait 6 jours de petits retards.
 
-$$\sum t_e = 12{,}67 + 19{,}00 + \dots + 5{,}17 = 136{,}0 \text{ j-h}$$
+**Étape 3, additionner les variances.** Leur somme vaut 43,0, donc $\sigma_T = \sqrt{43{,}0} \approx 6{,}56$ j-h.
 
-L'estimation naïve, somme des probables, donnait $\sum m = 130$ j-h : le PERT révèle 6 j-h d'aléas oubliés, environ 5 %.
+**Étape 4, choisir la promesse.** $P_{90} = 136 + 1{,}28 \times 6{,}56 \approx 144{,}4$ j-h.
 
-**Étape 3 — Sommer les variances.** Chaque $\sigma^2$ : L1 : $2^2 = 4$, L2 : $9$, … jusqu'à L12 : $0{,}69$. La somme vaut $43{,}0$, d'où :
-
-$$\sigma_{\text{total}} = \sqrt{43{,}0} \approx 6{,}56 \text{ j-h}$$
-
-**Étape 4 — Lire les niveaux de confiance.** Avec 12 lots indépendants, la somme suit approximativement une loi normale. Le P50 vaut 136 j-h.
-
-:::: calcul Le budget à 90 % de confiance
-
-- [2] Le P90 est la moyenne augmentée de 1,28 écart type :
-
-  $$\text{P90} = \mu + 1{,}28\,\sigma$$
-
-- [4] On remplace par $\mu = 136{,}0$ et $\sigma = 6{,}56$ :
-
-  $$\text{P90} = 136{,}0 + 1{,}28 \times 6{,}56$$
-
-- [3] On calcule le produit :
-
-  $$\text{P90} = 136{,}0 + 8{,}4 = 144{,}4$$
-
-- [1] Résultat :
-
-  $$\text{P90} \approx 144 \text{ j-h}$$
-
-::::
-
-Le coefficient 1,28 est le quantile à 90 % de la loi normale centrée réduite : 90 % de l'aire se trouve à gauche de $\mu + 1{,}28\,\sigma$. Le coefficient 1,645 donnerait le P95.
-
-Vérification : l'estimation paramétrique (130 points × 1,0 j-h/point = 130 j-h) retombe sur la somme des probables. Les deux chiffres « sans aléas » se rejoignent, et le PERT y ajoute les 6 j-h d'aléas. ✓
+**Étape 5, vérifier.** L'historique donne 130 j-h, à 5 % du calcul. Une seconde vérification consiste à **tirer au hasard** la charge de chaque lot, des milliers de fois, et à regarder les totaux. C'est la méthode de **Monte-Carlo**. Remplacez la liste par vos propres lots :
 
 ```python run
-# Monte Carlo sur les 12 lots du module de paie (5000 tirages)
 import random
+
 random.seed(42)
-lots = [(8, 12, 20), (12, 18, 30), (6, 10, 16), (10, 16, 28), (5, 8, 12),
-        (8, 12, 18), (10, 15, 24), (6, 9, 15), (4, 6, 9), (5, 7, 11),
-        (8, 12, 20), (3, 5, 8)]
+lots = [(8, 12, 20), (12, 18, 30), (6, 10, 16), (10, 16, 28),
+        (5, 8, 12), (8, 12, 18), (10, 15, 24), (6, 9, 15),
+        (4, 6, 9), (5, 7, 11), (8, 12, 20), (3, 5, 8)]
 
 
-def draw_lot(a, m, b):
-    # loi bêta PERT : même espérance (a + 4m + b) / 6 que le calcul à la main
-    alpha = 1 + 4 * (m - a) / (b - a)
-    beta = 1 + 4 * (b - m) / (b - a)
-    return a + (b - a) * random.betavariate(alpha, beta)
+def draw(a, m, b):
+    """Tire une charge entre a et b, de moyenne (a + 4m + b) / 6."""
+    left = 1 + 4 * (m - a) / (b - a)
+    right = 1 + 4 * (b - m) / (b - a)
+    return a + (b - a) * random.betavariate(left, right)
 
 
-simulated = [sum(draw_lot(a, m, b) for a, m, b in lots) for _ in range(5000)]
-simulated.sort()
-p50 = simulated[2500]
-p90 = simulated[4500]
-mean = sum(simulated) / len(simulated)
-print(f"P50 Monte Carlo : {p50:.0f} j-h")
-print(f"P90 Monte Carlo : {p90:.0f} j-h")
-print(f"Moyenne         : {mean:.0f} j-h  (PERT : 136 j-h)")
+totals = sorted(sum(draw(*lot) for lot in lots) for _ in range(5000))
+under = sum(total <= 130 for total in totals) / len(totals)
+print(f"P50 : {totals[2500]:.0f} j-h")
+print(f"P90 : {totals[4500]:.0f} j-h")
+print(f"chances de tenir 130 j-h : {100 * under:.0f} %")
 ```
 
-Le tirage donne P50 ≈ 136 j-h et P90 ≈ 146 j-h. La simulation indépendante retombe sur les valeurs du calcul (136 et 144) à 1 % près. Le P90 simulé est un peu plus haut, parce que chaque lot a une queue étirée vers la droite. ✓
+Le tirage donne 136 et 146 j-h, très près du calcul à la main (136 et 144). L'écart sur le P90 vient de la formule de l'écart type, qui est une approximation.
 
-![Distribution de la charge totale : loi normale N(136 ; 6,56), engagement naïf à 130, P90 à 144](img/estimation-ex-graphe.svg)
+![La courbe de la charge totale : sommet à 136 jours-homme, promesse à 130 dépassée 82 fois sur 100, P90 à 144,4](img/estimation-ex-graphe.svg)
 
 **Sur le graphe.**
 
-- **Courbe.** C'est la densité de $\mathcal{N}(136{,}0\,;\,6{,}56^2)$, tracée à partir de sa formule. Le sommet tombe à 136,0, l'abscisse du P50.
-- **Ligne orange (130).** L'aire à sa droite est la probabilité de dépasser 130 : $\Phi\!\left(\frac{136 - 130}{6{,}56}\right) = \Phi(0{,}91) \approx 82\,\%$.
-- **Ligne violette (144,4).** La zone colorée à sa droite vaut exactement 10 % de l'aire.
-- **Interprétation.** Quatre engagements à 130 sur cinq dérapent dès le départ. L'écart 144 − 130 = 14 j-h est la réserve qui sépare un budget réel d'un budget espéré.
+- **Trait orange, 130.** C'est la somme des valeurs probables. Toute la surface à sa droite représente les cas où elle est dépassée : 82 sur 100.
+- **Trait violet, 144,4.** Il ne reste que 10 cas sur 100 à sa droite.
+- **Interprétation.** Entre les deux promesses, il y a 14 jours de travail. Sans la courbe, le chef de projet passerait pour quelqu'un de trop prudent.
+
+**Étape 6, décider.** Il propose un budget de 144 j-h, dont 8 de réserve, et montre la courbe. La direction ne veut payer que 140 : c'est l'exercice 6.
 
 # Pièges classiques
 
-> **Piège classique** : transformer l'estimation en engagement sans réserve. La direction retient 130 j-h (le chiffre bas), le projet dérape vers 144, et la dérive passe pour une faute d'exécution.
+> **Piège classique** : promettre la somme des valeurs probables.
 >
-> Contre-exemple chiffré : un projet engagé au P50 sans réserve dérape dans 50 % des cas, par définition de la médiane. Le remède : engager sur le P90, piloter sur le P50.
+> **Copie fautive.** « 12 lots, 130 jours en tout. On signe à 130. »
+>
+> **Diagnostic.** Chaque lot a plus de place pour le retard que pour l'avance. Les 130 jours sont dépassés 82 fois sur 100.
+>
+> **Correction.** On additionne les moyennes attendues, puis on ajoute la réserve : 144 jours pour 90 % de chances.
 
-> **Piège n°2** : additionner les pires cas. La somme des $b$ vaut ici 211 j-h : un budget immunisé contre tout, jamais financé, qui discrédite la démarche.
+> **Piège n°2** : additionner les pires cas pour être tranquille.
 >
-> Contre-exemple chiffré : la bonne somme des incertitudes donne $\sigma = 6{,}56$, soit P90 = 144. Additionner les pires cas surestime de 67 j-h (47 %). On additionne les espérances et les variances, jamais les bornes.
+> **Copie fautive.** « Somme des valeurs pessimistes : 211 jours. Avec ça, on est sûr. »
+>
+> **Diagnostic.** Il faudrait que les 12 lots aillent mal en même temps. Sur 5 000 tirages, le plus long demande 162 jours.
+>
+> **Correction.** On additionne les variances. Le P90 coûte 67 jours de moins.
 
-> **Piège n°3** : oublier les tâches invisibles (tests, intégration, corrections, documentation). Elles n'appartiennent à aucun lot, donc aucune estimation ne les porte.
+> **Piège n°3** : oublier les tâches qui n'ont pas de nom.
 >
-> Contre-exemple chiffré : sur l'historique, test et intégration pèsent 15 à 20 % de la charge réelle. Sur 130 j-h estimés « de mémoire », 20 à 26 j-h manquent, plus que tout l'écart P50/P90. Le remède : un lot L7 « tests d'intégration » explicite (15,67 j-h ici).
+> **Copie fautive.** « Réglages, calculs, bulletins, portail : tout y est. »
+>
+> **Diagnostic.** Il manque les tests, la formation, la mise en service, les corrections et la documentation. Dans l'exemple, ces cinq lots font 47 jours, un tiers du projet.
+>
+> **Correction.** On garde la liste des lots d'un projet fini, et on la relit avant d'estimer le suivant.
+
+> **Piège n°4** : utiliser un ratio hors de son domaine.
+>
+> **Copie fautive.** « 1 jour par point, donc 900 jours pour un besoin de 900 points. »
+>
+> **Diagnostic.** Le ratio vient de projets de 40 à 120 points. Un projet huit fois plus gros demande aussi de coordonner plusieurs équipes.
+>
+> **Correction.** On découpe le gros projet, ou l'on cherche un projet passé de cette taille.
+
+> **Piège n°5** : croire indépendants des lots qui ont la même cause de retard.
+>
+> **Copie fautive.** « Quatre lots, quatre écarts types de 3 : en tout, $\sqrt{4 \times 9} = 6$ jours. »
+>
+> **Diagnostic.** Les quatre lots attendent le même fournisseur. S'il a du retard, ils en ont tous.
+>
+> **Correction.** Pour des lots liés, on additionne les écarts types : 12 jours. L'exercice 5 compare les deux promesses.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Trois points PERT sur trois lots
+## Exercice 1 — Trois valeurs pour trois lots
 
-Pour les lots L1 (8, 12, 20), L4 (10, 16, 28) et L7 (10, 15, 24) : calculer $t_e$ et $\sigma$ de chacun, puis l'espérance et l'incertitude de l'ensemble des trois.
+**Difficulté : 1/5**
 
-1. Calculer $t_e$ et $\sigma$ pour L1, L4, L7.
-2. Sommer les espérances et les variances.
-3. Comparer l'incertitude du groupe de 3 lots à celle d'un lot seul : par quel facteur a-t-elle grandi ?
+On prend trois lots du module de paie : L1 (8, 12, 20), L4 (10, 16, 28) et L7 (10, 15, 24), en jours-homme.
+
+1. Calculer la moyenne attendue et l'écart type de chaque lot.
+2. Calculer la moyenne et l'écart type des trois lots ensemble.
+3. Lequel des trois lots faut-il étudier de plus près ? Pourquoi ?
 
 **Solution**
 
-1. Pour chaque lot :
-   - L1 : $t_e = \frac{8 + 48 + 20}{6} \approx 12{,}67$ j-h et $\sigma = \frac{20 - 8}{6} = 2{,}00$ ;
-   - L4 : $t_e = \frac{102}{6} = 17{,}00$ j-h et $\sigma = 3{,}00$ ;
-   - L7 : $t_e = \frac{10 + 60 + 24}{6} \approx 15{,}67$ j-h et $\sigma = \frac{14}{6} \approx 2{,}33$.
-2. $\sum t_e = 12{,}67 + 17{,}00 + 15{,}67 = 45{,}34$ j-h ; $\sum \sigma^2 = 4{,}00 + 9{,}00 + 5{,}44 = 18{,}44$, d'où $\sigma_{\text{groupe}} = \sqrt{18{,}44} \approx 4{,}29$ j-h.
-3. Le lot le plus incertain avait seul $\sigma = 3{,}00$. Le groupe de 3 lots a 4,29 : l'incertitude n'est multipliée que par 1,43, alors que la charge a triplé. La compensation entre lots fait croître l'incertitude comme $\sqrt{n}$, pas comme $n$. ✓
+1. On applique les deux formules :
 
-::: demonstration
+| Lot | $t_e$ | $\sigma$ | $\sigma^2$ |
+|---|---|---|---|
+| L1 | $76/6 \approx 12{,}67$ | $12/6 = 2$ | 4 |
+| L4 | $102/6 = 17$ | $18/6 = 3$ | 9 |
+| L7 | $94/6 \approx 15{,}67$ | $14/6 \approx 2{,}33$ | 5,44 |
 
-**Données.** L1 (8, 12, 20), L4 (10, 16, 28), L7 (10, 15, 24), lots indépendants.
+2. $T = 272/6 \approx 45{,}3$ j-h et $\sigma_T = \sqrt{4 + 9 + 5{,}44} \approx 4{,}29$ j-h.
 
-**On cherche.** L'espérance et l'écart type du groupe, puis le facteur de croissance de l'incertitude.
+3. L4 : il apporte la moitié de la variance totale. Une journée d'essai sur la migration réduira plus l'incertitude qu'une journée passée sur les deux autres.
 
-**Raisonnement.** Démonstration directe : on applique les formules du PERT à chaque lot, puis l'additivité des espérances et des variances.
+![Exercice 1 : les fourchettes des lots L1, L4 et L7, et leur somme ; la moyenne vaut 45,3 et la promesse à 90 % vaut 50,8, loin des 72 de la somme des pires cas](img/estimation-ex1-graphe.svg)
 
-L'espérance du groupe est la somme des espérances :
+**Sur le graphe.**
 
-$$\sum t_e = \frac{76}{6} + \frac{102}{6} + \frac{94}{6} = \frac{272}{6} \approx 45{,}33$$
+- **Trois traits de couleur.** Chaque lot va de sa valeur optimiste à sa valeur pessimiste.
+- **Trait noir du bas.** La fourchette de la somme, où tombent 8 cas sur 10.
+- **Interprétation.** Le trait noir est court par rapport au pointillé gris : les trois lots vont rarement mal ensemble.
 
-La variance du groupe est la somme des variances, car les lots sont indépendants :
+## Exercice 2 — Le devis d'un atelier de soudage
 
-$$\sigma_{\text{groupe}}^2 = 2^2 + 3^2 + \left(\frac{14}{6}\right)^2 \approx 4 + 9 + 5{,}44 = 18{,}44$$
+**Difficulté : 2/5**
 
-On prend la racine carrée :
+Un atelier soude des châssis en acier. Il a gardé les heures de quatre affaires :
 
-$$\sigma_{\text{groupe}} = \sqrt{18{,}44} \approx 4{,}29$$
+| Affaire | Masse (t) | Heures |
+|---|---|---|
+| A | 12 | 540 |
+| B | 20 | 860 |
+| C | 8 | 380 |
+| D | 15 | 660 |
 
-On compare au lot le plus incertain, par quotient :
+1. Calculer le ratio de chaque affaire, en heures par tonne.
+2. Calculer le ratio de l'ensemble : heures totales divisées par masse totale.
+3. Estimer un châssis de 18 t, avec une valeur basse et une valeur haute tirées des ratios.
+4. Un client demande un châssis de 60 t. Que répondre ?
 
-$$\frac{4{,}29}{3{,}00} \approx 1{,}43$$
+**Solution**
 
-**Conclusion.** Le groupe a une espérance d'environ 45,3 j-h et un écart type de 4,29 j-h : l'incertitude n'est multipliée que par 1,43 pour une charge triplée.
+1. 45, 43, 47,5 et 44 heures par tonne.
 
-:::
+2. $2440/55 \approx 44{,}4$ heures par tonne.
+
+3. $18 \times 44{,}4 \approx 799$ heures. La valeur basse vaut $18 \times 43 = 774$ h et la valeur haute $18 \times 47{,}5 = 855$ h.
+
+4. « Nous n'avons pas d'affaire comparable. » Le plus gros châssis connu pèse 20 t. À 60 t, il faut d'autres moyens de levage : on découpe le travail en lots et on les estime un par un.
+
+![Exercice 2 : les heures de soudage des quatre affaires en fonction de la masse, la droite de 44,4 heures par tonne, et le châssis de 18 t estimé à 799 heures](img/estimation-ratio-soudage.svg)
+
+**Sur le graphe.**
+
+- **Points orange.** Les quatre affaires sont presque alignées : la masse explique bien les heures.
+- **Pointillés gris.** Hors du domaine connu, la droite est une supposition.
+- **Interprétation.** Le petit châssis C a le plus mauvais ratio. Préparer le poste prend le même temps pour 8 t que pour 20 t.
+
+## Exercice 3 — Le prix de la tranquillité
+
+**Difficulté : 3/5**
+
+Pour le module de paie, trois budgets sont sur la table :
+
+- **X** : la somme des valeurs probables ;
+- **Y** : le P90 ;
+- **Z** : la somme des valeurs pessimistes.
+
+On rappelle que $T = 136$ et $\sigma_T = 6{,}56$ j-h.
+
+1. Calculer X et Z avec le tableau de l'exemple.
+2. Calculer le nombre $z$ d'écarts types du budget X, et en déduire ses chances d'être tenu. On donne : la surface à gauche de $-0{,}91$ vaut 0,18.
+3. Combien de jours coûte le passage de X à Y, et combien de points de chances rapporte-t-il ?
+4. Même question de Y à Z. Conclure.
+
+**Solution**
+
+1. X vaut 130 j-h et Z vaut 211 j-h.
+
+2. $z = (130 - 136)/6{,}56 \approx -0{,}91$ : X est tenu environ 18 fois sur 100.
+
+3. $144 - 130 = 14$ jours font passer de 18 à 90 %, soit 72 points. Chaque jour rapporte environ 5 points.
+
+4. $211 - 144 = 67$ jours ne rapportent que 10 points. Chaque jour rapporte 0,15 point, plus de trente fois moins. On choisit Y.
+
+![Exercice 3 : l'histogramme de 5 000 tirages, avec les budgets 130, 136 et 144 ; le pire cas de 211 n'est jamais tiré, le plus long tirage vaut 162](img/estimation-ex2-graphe.svg)
+
+**Sur le graphe.**
+
+- **Barres bleu clair.** Les tirages qui tiennent dans 130 jours, 21 sur 100. Le calcul à la main disait 18.
+- **Trait rouge.** Le budget Z est très loin de tous les tirages.
+- **Interprétation.** Une réserve bien choisie protège beaucoup pour peu d'argent. Au-delà, on paie pour des cas qui n'arrivent pas.
+
+## Exercice 4 — « Vous promettez combien ? »
+
+**Difficulté : 3/5**
+
+L'équipe d'un outillage de presse a estimé son travail : moyenne 80 j-h, écart type 5 j-h, loi normale. Le client voudrait 75. L'équipe compte 4 personnes à temps plein.
+
+1. Quelles sont les chances de tenir 75 j-h ?
+2. Quelle charge promettre pour avoir 90 chances sur 100 ? Et 95 ?
+3. Traduire la promesse à 90 % en jours de travail, arrondis au jour supérieur.
+4. Rédiger en deux phrases la réponse au client.
+
+**Solution**
+
+1. 75 est un écart type sous la moyenne. La loi est symétrique : on a 84 % de chances de tenir 85, donc 16 % de tenir 75.
+
+2. $80 + 1{,}28 \times 5 = 86{,}4$ j-h, et $80 + 1{,}645 \times 5 \approx 88{,}2$ j-h.
+
+3. $86{,}4/4 = 21{,}6$, donc 22 jours de travail.
+
+4. « Nous nous engageons sur 22 jours. En 19 jours, nous échouerions plus de quatre fois sur cinq : si cette date est obligatoire, regardons ensemble quel travail retirer. »
+
+![Exercice 4 : la courbe de charge de l'outillage ; 75 jours-homme sont tenus 16 fois sur 100, 80 une fois sur deux et 86,4 neuf fois sur dix](img/estimation-promesse.svg)
+
+**Sur le graphe.**
+
+- **Zone verte.** Les cas où 75 suffit.
+- **Zone rouge.** Les cas où même 86,4 ne suffit pas.
+- **Interprétation.** Entre la demande du client et la promesse, il y a 11 j-h, moins de trois jours pour l'équipe. Le désaccord est plus petit qu'il n'en a l'air.
+
+## Exercice 5 — Quatre lots, un seul fournisseur
+
+**Difficulté : 4/5**
+
+Quatre lots de câblage ont chacun une moyenne de 20 j-h et un écart type de 3 j-h.
+
+1. Calculer la moyenne totale et l'écart type total si les lots sont indépendants. Donner le P90.
+2. Les quatre lots attendent des câbles du même fournisseur, qui est la seule cause de retard. Calculer alors l'écart type total et le P90.
+3. De combien la réserve augmente-t-elle ?
+4. Proposer une action qui coûte moins cher que cette réserve.
+
+**Solution**
+
+1. $T = 80$ j-h et $\sigma_T = \sqrt{4 \times 9} = 6$ j-h, donc $P_{90} = 80 + 1{,}28 \times 6 \approx 87{,}7$ j-h.
+
+2. Les retards arrivent ensemble, donc les écarts types s'additionnent : $\sigma_T = 4 \times 3 = 12$ j-h et $P_{90} = 80 + 1{,}28 \times 12 \approx 95{,}4$ j-h.
+
+3. La réserve double : de 7,7 à 15,4 j-h.
+
+4. S'attaquer à la cause : commander les câbles plus tôt, ou avoir un second fournisseur. Les lots redeviennent alors presque indépendants.
+
+![Exercice 5 : la même moyenne de 80 jours-homme, avec une promesse à 87,7 pour des lots indépendants et à 95,4 pour des lots qui dépendent du même fournisseur](img/estimation-lots-lies.svg)
+
+**Sur le graphe.**
+
+- **Point noir.** La moyenne est la même : le lien entre les lots ne la change pas.
+- **Barres.** Huit cas sur dix tombent dedans. Celle des lots liés est deux fois plus longue.
+- **Interprétation.** Dans la réalité, on est souvent entre les deux. Avant de calculer, on cherche donc ce que les lots ont en commun.
+
+## Exercice 6 — Tenir dans 140 jours
+
+**Difficulté : 4/5**
+
+La direction accepte 140 j-h pour le module de paie, pas plus. Deux options :
+
+- **Option A.** Garder tout le contenu.
+- **Option B.** Ne reprendre que trois ans d'anciens bulletins, donc estimer L8 à (4, 7, 9), et sortir la documentation L12 du projet.
+
+1. Combien d'écarts types séparent 140 de la moyenne dans l'option A ? On donne : la surface à gauche de 0,61 vaut 0,73. Conclure.
+2. Calculer la moyenne, l'écart type et le P90 de l'option B.
+3. L'option B tient-elle dans 140 j-h avec 90 chances sur 100 ?
+4. Que perd-on ? À qui faut-il le demander ?
+
+**Solution**
+
+1. $z = (140 - 136)/6{,}56 \approx 0{,}61$ : l'option A tient 73 fois sur 100. Elle échoue plus d'une fois sur quatre.
+
+2. Le nouveau L8 a pour moyenne $41/6 \approx 6{,}83$ et pour variance $(5/6)^2 \approx 0{,}69$. On corrige les deux sommes :
+
+$$T = 136 - 9{,}50 - 5{,}17 + 6{,}83 \approx 128{,}17 \text{ j-h}$$
+
+$$\sigma_T = \sqrt{43{,}0 - 2{,}25 - 0{,}69 + 0{,}69} = \sqrt{40{,}75} \approx 6{,}38 \text{ j-h}$$
+
+   Donc $P_{90} = 128{,}17 + 1{,}28 \times 6{,}38 \approx 136{,}3$ j-h.
+
+3. Oui, avec 3,7 j-h de marge.
+
+4. On perd les vieux bulletins dans le nouveau logiciel, et la documentation. Le service de la paie doit dire si les archives suffisent. La documentation sera faite plus tard, sur un autre budget : on l'écrit, sinon elle ne sera jamais faite.
+
+![Exercice 6 : l'option A a un P90 de 144,4, au-dessus de l'enveloppe de 140 ; l'option B a un P90 de 136,3, en dessous](img/estimation-ex3-decision.svg)
+
+**Sur le graphe.**
+
+- **Partie foncée.** Elle s'arrête à la moyenne. La partie claire est la réserve.
+- **Ligne rouge.** L'enveloppe : elle coupe la réserve de A, et passe au-dessus de B.
+- **Interprétation.** On n'a pas baissé l'estimation pour faire plaisir. On a retiré du travail, et cela se voit.
+
+## Exercice 7 — Signer un forfait avec cinq projets d'expérience (exercice pivot : estimation statistique)
+
+**Difficulté : 5/5**
+
+Un client demande un prix fixe pour un besoin de 130 points. On a les cinq ratios de la règle 4 : 0,92, 1,04, 0,98, 1,10 et 0,95 j-h par point. On les suppose tirés d'une loi normale.
+
+1. Calculer la moyenne $\bar{r}$ et l'écart type $s$ des ratios, en divisant par $n - 1$.
+2. Encadrer le ratio **moyen** de l'entreprise à 95 %, avec le coefficient 2,78 de Student pour 5 valeurs.
+3. Encadrer le ratio **du prochain projet** à 95 %. Son écart type est $s\sqrt{1 + \frac{1}{n}}$ : expliquer pourquoi.
+4. Le commercial propose de signer à 130 j-h. Qu'en penser ?
+5. Calculer la charge tenue 9 fois sur 10, avec le coefficient 1,53. La comparer au P90 de l'exemple et décider.
+
+**Rappel.** [Estimation et tests](../../mathematiques/fil-4-statistiques/estimation-tests-hypothese.md) : l'écart type d'une moyenne de $n$ valeurs est $s/\sqrt{n}$. Avec peu de valeurs, on remplace le coefficient de la loi normale par celui de Student, plus grand.
+
+**Solution**
+
+1. $\bar{r} = 4{,}99/5 = 0{,}998$. La somme des carrés des écarts vaut 0,02088 :
+
+$$s = \sqrt{\frac{0{,}02088}{4}} \approx 0{,}0722 \text{ j-h par point}$$
+
+2. La demi-largeur vaut $2{,}78 \times 0{,}0722/\sqrt{5} \approx 0{,}090$. Le ratio moyen est entre 0,91 et 1,09.
+
+3. Deux incertitudes s'ajoutent : un projet s'écarte de la moyenne, et la moyenne elle-même est mal connue. Ce sont deux causes indépendantes, donc leurs **variances** s'additionnent (règle 2) :
+
+$$s^2 + \frac{s^2}{n} = s^2\left(1 + \frac{1}{n}\right)$$
+
+   La demi-largeur vaut $2{,}78 \times 0{,}0722 \times \sqrt{1{,}2} \approx 0{,}220$. Le prochain ratio est entre 0,78 et 1,22, soit entre 101 et 158 j-h.
+
+4. 130 est la moyenne : on perdrait de l'argent une fois sur deux.
+
+5. Le ratio vaut $0{,}998 + 1{,}53 \times 0{,}0722 \times \sqrt{1{,}2} \approx 1{,}119$, donc la charge vaut $130 \times 1{,}119 \approx 145{,}5$ j-h. Le calcul lot par lot donnait 144,4.
+
+**Décision.** Deux méthodes sans rapport entre elles donnent 144 et 146. On signe à 146 j-h. Si le client exige 130, on lui propose de réduire le contenu.
+
+Ce programme refait le calcul. Ajoutez un projet fini à la liste, et cherchez le coefficient de Student qui correspond au nouveau nombre de valeurs :
 
 ```python run
 from math import sqrt
+from statistics import mean, stdev
 
-lots = {"L1": (8, 12, 20), "L4": (10, 16, 28), "L7": (10, 15, 24)}
-sum_te, sum_var = 0, 0
-for name, (a, m, b) in lots.items():
-    te, sigma = (a + 4 * m + b) / 6, (b - a) / 6
-    sum_te += te
-    sum_var += sigma ** 2
-    print(f"{name} : te = {te:.2f} j-h ; sigma = {sigma:.2f}")
-group_sigma = sqrt(sum_var)
-print(f"groupe : te = {sum_te:.2f} j-h ; sigma = {group_sigma:.2f} ; facteur = {group_sigma / 3:.2f}")
+SIZE, STUDENT_90 = 130, 1.53          # points, coefficient pour 5 valeurs
+ratios = [0.92, 1.04, 0.98, 1.10, 0.95]
+
+
+def fr(value, digits):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+center, spread = mean(ratios), stdev(ratios)
+next_spread = spread * sqrt(1 + 1 / len(ratios))
+limit = center + STUDENT_90 * next_spread
+print(f"moyenne {fr(center, 3)}, écart type {fr(spread, 4)}")
+print(f"charge tenue 9 fois sur 10 : {fr(SIZE * limit, 1)} j-h")
 ```
 
-![Rangs a-m-b des trois lots avec les marqueurs t_e : compensation des fourchettes à la somme](img/estimation-ex1-graphe.svg)
+![Exercice 7 : les cinq ratios mesurés, l'intervalle du ratio moyen de 0,91 à 1,09 et celui du prochain projet, de 0,78 à 1,22](img/estimation-prochain-projet.svg)
 
 **Sur le graphe.**
 
-- **Trois lignes.** Chaque lot va de $a$ à $b$, avec le marqueur de $t_e$ : L1 (8 → 20, 12,67), L4 (10 → 28, 17,00), L7 (10 → 24, 15,67).
-- **Trait du bas.** Il empile les trois lots : son espérance vaut 45,34, la somme des marqueurs.
-- **P90 du groupe.** $45{,}34 + 1{,}28 \times 4{,}29 \approx 50{,}8$ j-h, loin de la somme des $b$ (72).
-- **Interprétation.** La compensation se lit dans l'écart entre la fin du trait empilé et l'extrémité droite, impossible à atteindre.
-
-## Exercice 2 — Pourquoi on n'additionne pas les pires cas
-
-Sur les 12 lots du module de paie : calculer la somme des $b$ (pires cas), la comparer au P90 = 144 j-h, puis expliquer pourquoi un budget « pires cas » est inutilisable même s'il est sûr.
-
-1. Sommer les 12 valeurs de $b$.
-2. Calculer le surcoût du budget pires cas par rapport au P90.
-3. Un concurrent propose un budget à la somme des $m$ (130) et un autre au P90 (144) : quel risque chacun prend-il ?
-
-**Solution**
-
-1. $\sum b = 20 + 30 + 16 + 28 + 12 + 18 + 24 + 15 + 9 + 11 + 20 + 8 = 211$ j-h.
-2. $211 - 144 = 67$ j-h de plus que le P90, soit $+47\,\%$ : un budget presque certain, mais 47 % plus cher que le budget honnête à 90 %.
-3. Les deux risques :
-   - le budget à 130 j-h dérape dans environ 82 % des cas, quatre projets sur cinq ;
-   - le budget à 144 j-h dérape dans 10 % des cas, par construction.
-
-   Entre les deux, 14 j-h (environ 10 % du budget) achètent 72 points de confiance : c'est le prix de la tranquillité, à négocier en connaissance de cause. ✓
-
-::: demonstration
-
-**Données.** P50 = 136 j-h, $\sigma = 6{,}56$ j-h, P90 = 144 j-h, $\sum b = 211$ j-h.
-
-**On cherche.** Le surcoût du budget pires cas, et la probabilité de dépasser 130 j-h.
-
-**Raisonnement.** Démonstration directe : on compare les budgets par différence, puis on centre et réduit pour lire la loi normale.
-
-Le surcoût du budget pires cas sur le P90 :
-
-$$211 - 144 = 67 \qquad \frac{67}{144} \approx 0{,}47$$
-
-On centre et on réduit la valeur 130 :
-
-$$z = \frac{130 - 136}{6{,}56} \approx -0{,}91$$
-
-La probabilité de dépasser 130 est l'aire à droite de $z$ :
-
-$$P(X > 130) = 1 - \Phi(-0{,}91) = \Phi(0{,}91) \approx 0{,}82$$
-
-**Conclusion.** Le budget pires cas coûte 67 j-h (47 %) de plus que le P90, et le budget à 130 j-h dérape dans environ 82 % des cas.
-
-:::
-
-```python run
-from math import erf, sqrt
-
-sum_b = 20 + 30 + 16 + 28 + 12 + 18 + 24 + 15 + 9 + 11 + 20 + 8
-mu, sigma, p90 = 136.0, 6.56, 144
-
-
-def phi(z):
-    return 0.5 * (1 + erf(z / sqrt(2)))
-
-
-print(f"somme des b = {sum_b} j-h ; surcoût = {sum_b - p90} j-h ({(sum_b - p90) / p90:.0%})")
-print(f"P(X > 130) = {1 - phi((130 - mu) / sigma):.2f}")
-```
-
-![Histogramme Monte Carlo (5000 tirages) : les trois repères 130, 136, 144 et la queue des pires cas à 211](img/estimation-ex2-graphe.svg)
-
-**Sur le graphe.**
-
-- **Histogramme.** C'est celui du programme de l'exemple (5000 tirages, lots en loi bêta PERT) : médiane à 136, P90 à 146, à 1 % près des repères du calcul.
-- **Sous 130.** Seuls 21 % des tirages y restent.
-- **Queue droite.** Elle s'arrête vers 162 j-h, loin du pire cas de 211, jamais tiré.
-- **Interprétation.** Que les 12 lots tombent tous sur $b$ est un scénario de probabilité infime. Financer 211 j-h pour s'en protéger n'a pas de sens économique.
-
-## Exercice 3 — Engager ou re-scoper sous une enveloppe de 140 j-h (exercice pivot : décision)
-
-La direction finance la refonte à 140 j-h. Le P90 du périmètre complet vaut 144 j-h : l'engagement dépasse l'enveloppe. Deux options :
-
-- **A** : engager le périmètre complet, avec la réserve tolérée par la direction ;
-- **B** : re-scoper avant d'engager. On limite la reprise d'historique aux trois dernières années (L8 passe à $a = 4$, $m = 7$, $b = 9$) et on sort la documentation L12 du périmètre.
-
-1. Recalculer $\sum t_e$ et $\sum \sigma^2$ avec le nouveau L8 (4, 7, 9) et L12 sorti.
-2. Calculer le nouveau P90. L'option B tient-elle dans l'enveloppe de 140 j-h ?
-3. Que perd-on concrètement en sortant L12 et en rognant L8 ? Le choix est-il purement budgétaire ?
-
-**Solution**
-
-1. Nouveau L8 : $t_e = \frac{4 + 28 + 9}{6} \approx 6{,}83$ j-h (au lieu de 9,50) et $\sigma = \frac{9 - 4}{6} \approx 0{,}83$ (au lieu de 1,50). Nouvelles sommes : $\sum t_e = 136{,}0 - 2{,}67 - 5{,}17 = 128{,}17$ j-h et $\sum \sigma^2 = 40{,}75$, d'où $\sigma_{\text{total}} \approx 6{,}38$ j-h.
-2. $\text{P90} = 128{,}17 + 1{,}28 \times 6{,}38 \approx 136{,}3$ j-h : l'option B tient dans l'enveloppe de 140, avec 3,7 j-h de marge. ✓
-3. On perd deux choses :
-   - la documentation (5,17 j-h), qu'il faudra financer ailleurs ou assumer comme une dette ;
-   - la reprise de l'historique ancien : au-delà de 3 ans, les anciens bulletins restent en archive consultable, hors du nouveau module.
-
-   Le choix n'est donc pas purement budgétaire : il déplace un besoin vers les utilisateurs et doit passer par les parties prenantes. C'est l'arbitrage d'une porte Stage-Gate, éclairé par des chiffres plutôt que par un rapport de force.
-
-::: demonstration
-
-**Données.** Périmètre complet : $\sum t_e = 136{,}0$ j-h, $\sum \sigma^2 = 43{,}0$. Ancien L8 : $t_e = 9{,}50$, $\sigma^2 = 2{,}25$. L12 : $t_e \approx 5{,}17$, $\sigma^2 \approx 0{,}69$. Nouveau L8 : (4, 7, 9).
-
-**On cherche.** Le P90 de l'option B, comparé à l'enveloppe de 140 j-h.
-
-**Raisonnement.** Démonstration directe : on corrige les deux sommes lot par lot, puis on calcule le P90.
-
-Le nouveau L8 :
-
-$$t_e = \frac{4 + 4 \times 7 + 9}{6} = \frac{41}{6} \approx 6{,}83 \qquad \sigma^2 = \left(\frac{9 - 4}{6}\right)^2 \approx 0{,}69$$
-
-On retire l'ancien L8 et L12 de la somme des espérances, puis on ajoute le nouveau L8 :
-
-$$\sum t_e = 136{,}0 - 9{,}50 - 5{,}17 + 6{,}83 = 128{,}16$$
-
-On fait de même pour la somme des variances :
-
-$$\sum \sigma^2 = 43{,}0 - 2{,}25 - 0{,}69 + 0{,}69 = 40{,}75$$
-
-On prend la racine carrée :
-
-$$\sigma_{\text{total}} = \sqrt{40{,}75} \approx 6{,}38$$
-
-On calcule le P90 :
-
-$$\text{P90} = 128{,}17 + 1{,}28 \times 6{,}38 \approx 136{,}3 < 140$$
-
-**Conclusion.** L'option B a un P90 d'environ 136,3 j-h : elle tient dans l'enveloppe de 140 j-h, avec 3,7 j-h de marge.
-
-:::
-
-```python run
-from math import sqrt
-
-lots = [(8, 12, 20), (12, 18, 30), (6, 10, 16), (10, 16, 28), (5, 8, 12),
-        (8, 12, 18), (10, 15, 24), (4, 7, 9), (4, 6, 9), (5, 7, 11),
-        (8, 12, 20)]
-sum_te = sum((a + 4 * m + b) / 6 for a, m, b in lots)
-sum_var = sum(((b - a) / 6) ** 2 for a, m, b in lots)
-p90 = sum_te + 1.28 * sqrt(sum_var)
-print(f"te = {sum_te:.2f} j-h ; variance = {sum_var:.2f} ; sigma = {sqrt(sum_var):.2f}")
-print(f"P90 = {p90:.1f} j-h ; marge = {140 - p90:.1f} j-h")
-```
-
-![Décision sous enveloppe : option A (P90 = 144) déborde de 4 j-h, option B (P90 = 136) tient dans les 140 j-h](img/estimation-ex3-decision.svg)
-
-**Sur le graphe.**
-
-- **Ligne rouge (140 j-h).** L'enveloppe sert de règle commune aux deux options.
-- **Barre A.** Elle monte jusqu'à son P90, 144 : la zone rouge au-dessus de l'enveloppe vaut 4 j-h de dépassement prévisible.
-- **Barre B.** Elle s'arrête à 136, sous la règle ; son P50 à 128 laisse 12 j-h entre l'engagement probable et le plafond.
-- **Interprétation.** Engager l'option A, c'est planifier une dérive. Le dessin ne montre rien que la formule ne calcule : il montre ce que la formule décide.
+- **Barre bleue.** Où se trouve la moyenne de l'entreprise.
+- **Barre violette.** Où tombera un seul projet : deux fois et demie plus large.
+- **Interprétation.** Avec cent projets d'expérience, la barre bleue deviendrait très courte. La violette resterait longue : chaque projet garde ses surprises.
 
 # Ce qu'il faut retenir
 
-- Une estimation honnête est une plage avec un niveau de confiance, pas un chiffre seul.
+## Cinq questions pour vérifier
 
-  - $\boldsymbol{t_e = \dfrac{a + 4m + b}{6}} \qquad \boldsymbol{\sigma = \dfrac{b - a}{6}}$
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- Les espérances s'additionnent, les variances aussi : l'incertitude d'un ensemble de lots croît en racine de n.
+1. Un lot est estimé à 6, 9 et 18 jours. Calculez sa moyenne attendue et son écart type.
+2. Deux lots indépendants ont des écarts types de 6 et 8 jours. Quel est l'écart type des deux ensemble ?
+3. Un projet a une moyenne de 200 jours et un écart type de 10 jours. Combien promettre pour avoir 90 chances sur 100 de tenir ?
+4. « La somme des valeurs probables donne une promesse raisonnable. » Vrai ou faux ? Justifiez par une phrase.
+5. Votre ratio vient de projets de 8 à 20 tonnes. Pouvez-vous l'utiliser pour 60 tonnes ? Pourquoi ?
 
-  - $\boldsymbol{\sigma_{\text{total}} = \sqrt{\sigma_1^2 + \sigma_2^2 + \dots + \sigma_n^2}}$
+**Solution**
 
-- On engage sur le P90 et on pilote sur le P50 : la réserve P90 − P50 est calculée, pas négociée.
+1. **10 jours et 2 jours.** $(6 + 36 + 18)/6 = 10$ et $(18 - 6)/6 = 2$. À revoir : [Règle 1](#regle-1-trois-valeurs-par-lot-ecrites-avant-d-en-parler).
+2. **10 jours.** $\sqrt{36 + 64} = 10$. À revoir : [Règle 2](#regle-2-additionner-les-moyennes-et-les-variances-jamais-les-pires-cas).
+3. **Environ 213 jours.** $200 + 1{,}28 \times 10 = 212{,}8$. À revoir : [Règle 3](#regle-3-promettre-avec-un-niveau-de-confiance).
+4. **Faux : elle est dépassée la plupart du temps**, car chaque lot a plus de place pour le retard que pour l'avance. À revoir : [Pièges classiques](#pieges-classiques).
+5. **Non.** On n'a aucun projet de cette taille, et le travail y est différent. À revoir : [Règle 4](#regle-4-verifier-avec-les-projets-deja-finis).
 
-  - $\boldsymbol{\text{P90} = \text{P50} + 1{,}28\,\sigma_{\text{total}}}$
+## L'essentiel
 
-- L'historique (ratio paramétrique) porte en lui tous les oublis passés : deux méthodes qui convergent valent mieux qu'une.
-
-- L'incertitude se resserre en apprenant (cône du facteur 4 au cadrage au facteur 1,25 au cahier des charges final) : les engagements précoces à ±5 % sont des paris.
+- Une estimation est une fourchette avec des chances. Une promesse est un nombre choisi dedans.
+- Chaque lot reçoit trois valeurs, écrites avant d'en parler :
+  - $\boldsymbol{t_e = \dfrac{a + 4m + b}{6}}$
+  - $\boldsymbol{\sigma = \dfrac{b - a}{6}}$
+- On additionne les moyennes. Pour des lots indépendants, on additionne aussi les variances :
+  - $\boldsymbol{\sigma_T = \sqrt{\sum_i \sigma_i^2}}$
+- On promet avec 90 chances sur 100 :
+  - $\boldsymbol{P_{90} = T + 1{,}28\,\sigma_T}$
+- On vérifie avec les projets finis, de même nature et de même taille.
+- Si l'enveloppe est trop petite, on retire du travail. On ne baisse pas l'estimation.
+- Image mentale : pour un train à ne pas manquer, on ne part pas à l'heure du trajet moyen. On ajoute une marge, et on sait pourquoi.
 
 # Récapitulatif / antisèche
 
-| Ce que je veux faire | Outil / formule | Section |
+| Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Estimer un lot | Trois points PERT | Règle 1 |
-| Estimer sans ancrage | Planning Poker, points relatifs | Règle 2 |
-| Utiliser l'historique | Ratio paramétrique j-h/point | Règle 3 |
-| Savoir où j'en suis dans l'incertitude | Cône d'incertitude | Règle 4 |
-| Fixer le budget à engager | P90 = P50 + 1,28 σ | Exemple travaillé |
-| Ne pas surdimensionner | Ne jamais additionner les pires cas | Piège n°2 |
-| Tenir une enveloppe serrée | Re-scoper avant d'engager | Exercice 3 |
+| Estimer un lot | trois valeurs, puis (optimiste + 4 × probable + pessimiste) ÷ 6 | Règle 1 |
+| Mesurer l'incertitude d'un lot | (pessimiste − optimiste) ÷ 6 | Règle 1 |
+| Éviter que le chef influence l'équipe | planning poker : cartes montrées en même temps | Règle 1 |
+| Additionner des lots indépendants | somme des moyennes ; racine de la somme des variances | Règle 2 |
+| Additionner des lots de même cause | somme des écarts types | Règle 2, exercice 5 |
+| Choisir une promesse | moyenne + 1,28 écart type pour 90 % ; + 1,645 pour 95 % | Règle 3 |
+| Vérifier une estimation | taille du besoin × ratio des projets finis semblables | Règle 4 |
+| Savoir si c'est le moment de promettre | cône : facteur 4 au cadrage, 1,25 au cahier des charges final | Règle 5 |
+| Tenir une enveloppe trop petite | retirer des lots, recalculer le P90, faire valider | Exercice 6 |
+| Chiffrer un prochain projet avec peu d'historique | moyenne + coefficient de Student × écart type × $\sqrt{1 + 1/n}$ | Exercice 7 |
 
 # Ressources et liens
 
-- [Recherche YouTube : estimation PERT trois points projet](https://www.youtube.com/results?search_query=estimation+projet+PERT+trois+points)
-- [Recherche YouTube : planning poker estimation scrum](https://www.youtube.com/results?search_query=planning+poker+estimation+scrum+francais)
-- [Recherche YouTube : Monte Carlo estimation projet](https://www.youtube.com/results?search_query=monte+carlo+estimation+projet+simulation)
-- [Estimation des coûts — PMBOK (PMI)](https://www.pmi.org/pmbok-guide-standards)
-- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
+## Sources du cours
+
+- [GAO, *Cost Estimating and Assessment Guide*, GAO-20-195G, 2020 (PDF en anglais)](https://www.energy.gov/sites/default/files/2024-08/gao-20-195g.pdf) : cône d'incertitude (chapitre 2), estimation paramétrique, trois valeurs, tirages au hasard et lots liés (chapitre 12).
+- [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014 (PDF)](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf) : variance d'une somme, loi normale.
+
+## Vidéos et liens
+
+- [Programme du BUT Génie mécanique et productique, annexe 10 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
+- [Vidéos : estimer un projet avec trois valeurs, méthode PERT (YouTube)](https://www.youtube.com/results?search_query=estimation+projet+PERT+trois+points)
+
+[Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)
