@@ -35258,6 +35258,107 @@
         "fingerprint": "ee51c00cc35e",
         "invariants": "f246e8dafa6f",
         "drawings": "3a27b088c4b6"
+      },
+      {
+        "agent": "prof",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Cours de 3e réécrit : accueil du lecteur, entrée par le sac de cours et le ballon, mots de l'atelier définis, condition d'équilibre donnée en valeurs (les vecteurs ne restent que dans une preuve repliée), 5 pièges, 5 questions finales. Exercice 2 ramené à une caisse immobile, car la vitesse constante relève de la Seconde. Démonstrations et programmes en double retirés (exercices 1, 2, 4 et 6).",
+        "fingerprint": "ee4e454d3d0d",
+        "invariants": "c06a45d37860"
+      },
+      {
+        "agent": "sources",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Formule du poids lue dans le document Éduscol de décembre 2018 ; somme des forces nulle lue dans le cours LEPL1201 de l'UCLouvain (première loi de Newton). Vidéo du CEA : texte lu, masse et poids bien distingués.",
+        "fingerprint": "ee4e454d3d0d",
+        "invariants": "c06a45d37860"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Planche de 13 dessins lue en image. Corrigés : ressort du peson (le zéro de la règle n'était pas à l'extrémité du ressort à vide), pointes noires mises à la couleur de la flèche, indices de T et P, étiquettes barrées par un trait (clé, flèche, droite d'étalonnage), titres sans vecteurs.",
+        "fingerprint": "ee4e454d3d0d",
+        "invariants": "c06a45d37860",
+        "drawings": "1c3ee9111380"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Toutes les valeurs du cours recalculées en Python : poids, quotients 0,1019 à 0,0999, k = 0,1004 cm/N, 85,7 N, 8,7 kg. Aucun écart avec le texte ni les dessins.",
+        "fingerprint": "ee4e454d3d0d",
+        "invariants": "c06a45d37860"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Quatre démonstrations relues : raisonnement nommé, chaque étape justifiée, conclusion avec unité. Les preuves des deux formules du cours citent leur source.",
+        "fingerprint": "ee4e454d3d0d",
+        "invariants": "c06a45d37860"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 3,
+        "date": "2026-12-20",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Contre-calcul : T1 retrouvé par l'ensemble des deux caisses (17 kg), rapport Terre-Lune retrouvé par 9,81/1,62, masse de la pièce encadrée par les masses 8 et 10 kg (7,9 < 8,6 < 9,8 cm).",
+        "fingerprint": "ee4e454d3d0d",
+        "invariants": "c06a45d37860"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Trois programmes exécutés par check_python.py, puis dans la page du site avec Pyodide : aucune erreur.",
+        "fingerprint": "ee4e454d3d0d",
+        "invariants": "c06a45d37860"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Sorties comparées au texte : 49,05 et 8,10 N, quotient 6,1 ; 49,05 et 166,77 N ; 0,1004 cm/N, 85,7 N, 8,7 kg. Concordance complète.",
+        "fingerprint": "ee4e454d3d0d",
+        "invariants": "c06a45d37860"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 3,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Lecture du code : constantes nommées avec unité, une ligne de 85 caractères coupée, aucune division par zéro avec les valeurs proposées.",
+        "fingerprint": "ee4e454d3d0d",
+        "invariants": "c06a45d37860"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Indices de l'exercice 5 passés de 10 à 12 px : lisibles, sans chevauchement, dessin revu en image.",
+        "fingerprint": "ddf9fa4102cb",
+        "invariants": "f5276004912c",
+        "drawings": "06f37443c33a"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 4,
+        "date": "2026-12-20",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Une seule phrase changée depuis la passe précédente (rappel de 9,81 N/kg avant les cinq questions) : les réponses 58,9 N, 20 N et 5 cm restent justes.",
+        "fingerprint": "ddf9fa4102cb",
+        "invariants": "f5276004912c"
       }
     ],
     "physique/fil-1-forces-equilibre/frottement-adherence.md": [
