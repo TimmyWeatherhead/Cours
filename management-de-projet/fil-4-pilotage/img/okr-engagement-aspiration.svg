@@ -1,53 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="500" viewBox="0 0 920 500" font-family="Segoe UI, Arial, sans-serif">
-  <title>Engagement, aspiration et détection du sandbagging</title>
-  <rect x="10" y="10" width="900" height="480" rx="12" fill="#ffffff" stroke="#d1d5db"/>
-  <text x="460" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 5 · Engagement, aspiration — et la détection du sandbagging</text>
-  <text x="242" y="74" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Deux régimes d'objectif</text>
-  <rect x="70" y="110" width="70" height="290" fill="#f3f4f6" stroke="#d1d5db"/>
-  <rect x="70" y="110" width="70" height="29" fill="#d1fae5" stroke="#059669"/>
-  <text x="62" y="114" text-anchor="end" font-size="12" fill="#6b7280">1,0</text>
-  <text x="62" y="143" text-anchor="end" font-size="12" fill="#6b7280">0,9</text>
-  <text x="62" y="259" text-anchor="end" font-size="12" fill="#6b7280">0,5</text>
-  <text x="62" y="404" text-anchor="end" font-size="12" fill="#6b7280">0</text>
-  <text x="150" y="122" font-size="12" font-weight="bold" fill="#059669">zone attendue :</text>
-  <text x="150" y="138" font-size="12" font-weight="bold" fill="#059669">0,9 → 1,0</text>
-  <text x="150" y="162" font-size="12" fill="#374151">un engagement</text>
-  <text x="150" y="178" font-size="12" fill="#374151">se tient ; 0,7 est</text>
-  <text x="150" y="194" font-size="12" fill="#374151">déjà un signal faible</text>
-  <rect x="300" y="110" width="70" height="290" fill="#f3f4f6" stroke="#d1d5db"/>
-  <rect x="300" y="110" width="70" height="29" fill="#ffedd5" stroke="#ea580c"/>
-  <rect x="300" y="168" width="70" height="58" fill="#d1fae5" stroke="#059669"/>
-  <text x="292" y="114" text-anchor="end" font-size="12" fill="#6b7280">1,0</text>
-  <text x="292" y="143" text-anchor="end" font-size="12" fill="#6b7280">0,9</text>
-  <text x="292" y="172" text-anchor="end" font-size="12" fill="#6b7280">0,8</text>
-  <text x="292" y="230" text-anchor="end" font-size="12" fill="#6b7280">0,6</text>
-  <text x="292" y="404" text-anchor="end" font-size="12" fill="#6b7280">0</text>
-  <text x="380" y="122" font-size="12" font-weight="bold" fill="#ea580c">au-dessus de 0,9 :</text>
-  <text x="380" y="138" font-size="12" font-weight="bold" fill="#ea580c">trop facile ?</text>
-  <text x="380" y="154" font-size="12" font-weight="bold" fill="#ea580c">(sandbagging)</text>
-  <text x="380" y="194" font-size="12" font-weight="bold" fill="#059669">0,7 réussi :</text>
-  <text x="380" y="210" font-size="12" font-weight="bold" fill="#059669">très bien</text>
-  <text x="105" y="425" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">Engagement</text>
-  <text x="335" y="425" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">Aspiration</text>
-  <text x="242" y="455" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">Ici : O1 et O2 sont des engagements, O3 est une aspiration.</text>
-  <rect x="490" y="70" width="390" height="380" rx="8" fill="#fafafa" stroke="#d1d5db"/>
-  <text x="685" y="98" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1f2937">La règle de détection du sandbagging</text>
-  <text x="685" y="128" text-anchor="middle" font-size="12" fill="#374151">Taux de réussite moyen des OKR</text>
-  <text x="685" y="148" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">&gt; 0,90 pendant 2 trimestres consécutifs</text>
-  <text x="685" y="168" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#ea580c">→ les cibles sont trop basses</text>
-  <line x1="550" y1="360" x2="860" y2="360" stroke="#9ca3af" stroke-width="1.5"/>
-  <line x1="550" y1="290" x2="860" y2="290" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="6 4"/>
-  <text x="556" y="284" font-size="12" font-weight="bold" fill="#ea580c">0,90</text>
-  <text x="556" y="354" font-size="12" fill="#6b7280">0,80</text>
-  <rect x="600" y="262" width="60" height="98" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
-  <rect x="700" y="255" width="60" height="105" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
-  <text x="630" y="254" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937">0,94</text>
-  <text x="730" y="247" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937">0,95</text>
-  <text x="630" y="378" text-anchor="middle" font-size="12" fill="#374151">T1</text>
-  <text x="730" y="378" text-anchor="middle" font-size="12" fill="#374151">T2</text>
-  <line x1="600" y1="392" x2="600" y2="397" stroke="#ea580c" stroke-width="1.5"/>
-  <line x1="600" y1="397" x2="760" y2="397" stroke="#ea580c" stroke-width="1.5"/>
-  <line x1="760" y1="392" x2="760" y2="397" stroke="#ea580c" stroke-width="1.5"/>
-  <text x="680" y="415" text-anchor="middle" font-size="12" font-weight="bold" fill="#ea580c">2 trimestres consécutifs → alerte</text>
-  <text x="685" y="440" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">Exemple du fil : T1 0,94 puis T2 0,95 — alerte immédiate.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" font-family="Arial, Helvetica, sans-serif">
+  <title>Le même score se lit de deux façons</title>
+  <rect x="4" y="4" width="912" height="322" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le même score se lit de deux façons</text>
+  <text x="150.0" y="125.0" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="bold">Engagement</text>
+  <rect x="170.0" y="100.0" width="476.0" height="40.0" fill="#fecaca"/>
+  <text x="408.0" y="125.0" font-size="13" fill="#1f2937" text-anchor="middle">manqué</text>
+  <rect x="646.0" y="100.0" width="136.0" height="40.0" fill="#fed7aa"/>
+  <text x="714.0" y="125.0" font-size="13" fill="#1f2937" text-anchor="middle">à expliquer</text>
+  <rect x="782.0" y="100.0" width="68.0" height="40.0" fill="#a7f3d0"/>
+  <text x="816.0" y="125.0" font-size="13" fill="#1f2937" text-anchor="middle">tenu</text>
+  <text x="170.0" y="158.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,0</text>
+  <text x="646.0" y="158.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,7</text>
+  <text x="782.0" y="158.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,9</text>
+  <text x="850.0" y="158.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1,0</text>
+  <text x="150.0" y="235.0" font-size="14.5" fill="#1f2937" text-anchor="end" font-weight="bold">Ambition</text>
+  <rect x="170.0" y="210.0" width="272.0" height="40.0" fill="#fecaca"/>
+  <text x="306.0" y="235.0" font-size="13" fill="#1f2937" text-anchor="middle">trop loin</text>
+  <rect x="442.0" y="210.0" width="136.0" height="40.0" fill="#fed7aa"/>
+  <text x="510.0" y="235.0" font-size="13" fill="#1f2937" text-anchor="middle">moyen</text>
+  <rect x="578.0" y="210.0" width="136.0" height="40.0" fill="#a7f3d0"/>
+  <text x="646.0" y="235.0" font-size="13" fill="#1f2937" text-anchor="middle">réussi</text>
+  <rect x="714.0" y="210.0" width="136.0" height="40.0" fill="#bfdbfe"/>
+  <text x="782.0" y="235.0" font-size="13" fill="#1f2937" text-anchor="middle">trop facile ?</text>
+  <text x="170.0" y="268.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,0</text>
+  <text x="442.0" y="268.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,4</text>
+  <text x="578.0" y="268.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,6</text>
+  <text x="714.0" y="268.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,8</text>
+  <text x="850.0" y="268.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1,0</text>
+  <text x="460.0" y="305.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">Un score de 0,7 est bon pour une ambition, mauvais pour un engagement.</text>
 </svg>

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
   <title>Cascade des réserves : coût direct 1 225 + réserve pour imprévus 55 = ligne de base 1 280, + réserve de gestion 65 = budget autorisé 1 345 k€</title>
   <rect x="5" y="5" width="910" height="410" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="460.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">5. Les deux poches du PMBOK : visibles, chiffrées, séparées</text>
-  <text x="460.0" y="58.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Cascade en k€ — axe vertical tronqué à 1 150 k€ pour rendre les réserves lisibles</text>
+  <text x="460.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Les deux réserves, l'une sur l'autre</text>
+  <text x="460.0" y="58.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">En k€ ; l'axe vertical commence à 1 150 k€</text>
   <line x1="110.0" y1="320.0" x2="880.0" y2="320.0" stroke="#374151" stroke-width="2"/>
   <line x1="110.0" y1="320.0" x2="110.0" y2="80.0" stroke="#374151" stroke-width="2"/>
   <line x1="105.0" y1="320.0" x2="110.0" y2="320.0" stroke="#374151" stroke-width="1"/>

@@ -1,72 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" font-family="Segoe UI, Arial, sans-serif">
-  <title>Cascade stratégique OKR : de la vision aux projets du portefeuille</title>
-  <defs>
-    <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/>
-    </marker>
-  </defs>
-  <rect x="10" y="10" width="900" height="520" rx="12" fill="#ffffff" stroke="#d1d5db"/>
-  <text x="460" y="42" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 1 · Cascade stratégique : vision → OKR → trimestres → projets</text>
-  <rect x="260" y="58" width="400" height="46" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
-  <text x="460" y="77" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937">Stratégie du groupe Valram</text>
-  <text x="460" y="95" text-anchor="middle" font-size="12" fill="#374151">croître par les pièces détachées : 22 % du CA aujourd'hui</text>
-  <line x1="440" y1="104" x2="165" y2="124" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
-  <line x1="460" y1="104" x2="460" y2="124" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
-  <line x1="480" y1="104" x2="755" y2="124" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
-  <rect x="25" y="128" width="280" height="96" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
-  <text x="165" y="150" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1f2937">O1 · La référence export</text>
-  <text x="165" y="170" text-anchor="middle" font-size="12" fill="#374151">KR1.1 · part du CA : 22 → 30 %</text>
-  <text x="165" y="188" text-anchor="middle" font-size="12" fill="#374151">KR1.2 · délai export : 21 → 10 j</text>
-  <text x="165" y="208" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">engagement</text>
-  <rect x="320" y="128" width="280" height="96" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
-  <text x="460" y="150" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1f2937">O2 · Rentable et fiable</text>
-  <text x="460" y="170" text-anchor="middle" font-size="12" fill="#374151">KR2.1 · marge brute : 24 → 28 %</text>
-  <text x="460" y="188" text-anchor="middle" font-size="12" fill="#374151">KR2.2 · taux de service : 81 → 93 %</text>
-  <text x="460" y="208" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">engagement</text>
-  <rect x="615" y="128" width="280" height="96" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
-  <text x="755" y="150" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1f2937">O3 · Catalogue numérique</text>
-  <text x="755" y="170" text-anchor="middle" font-size="12" fill="#374151">KR3.1 · numérisé : 41 → 90 %</text>
-  <text x="755" y="188" text-anchor="middle" font-size="12" fill="#374151">KR3.2 · devis en ligne : 12 → 35 %</text>
-  <text x="755" y="208" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">aspiration</text>
-  <line x1="165" y1="224" x2="165" y2="256" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
-  <line x1="460" y1="224" x2="460" y2="256" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
-  <line x1="755" y1="224" x2="755" y2="256" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
-  <rect x="25" y="258" width="870" height="44" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
-  <text x="460" y="285" text-anchor="middle" font-size="12.5" fill="#374151">Cibles trimestrielles — ex. KR1.1 : 24 % (T1) → 26 % (T2) → 28 % (T3) → 30 % (T4)</text>
-  <line x1="90" y1="302" x2="90" y2="342" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
-  <line x1="238" y1="302" x2="238" y2="342" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
-  <line x1="386" y1="302" x2="386" y2="342" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
-  <line x1="534" y1="302" x2="534" y2="342" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
-  <line x1="682" y1="302" x2="682" y2="342" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
-  <rect x="21" y="344" width="138" height="112" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
-  <text x="90" y="366" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">G · produit export</text>
-  <text x="90" y="384" text-anchor="middle" font-size="12" fill="#6b7280">760 j-h</text>
-  <text x="90" y="404" text-anchor="middle" font-size="12" fill="#2563eb" font-weight="bold">O1 : +8,0 pts</text>
-  <text x="90" y="422" text-anchor="middle" font-size="12" fill="#2563eb" font-weight="bold">O3 : +18 pts</text>
-  <text x="90" y="442" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">2e arbitrage</text>
-  <rect x="169" y="344" width="138" height="112" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
-  <text x="238" y="366" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">A · conditionnement</text>
-  <text x="238" y="384" text-anchor="middle" font-size="12" fill="#6b7280">620 j-h</text>
-  <text x="238" y="404" text-anchor="middle" font-size="12" fill="#2563eb" font-weight="bold">O1 : +5,0 pts</text>
-  <text x="238" y="422" text-anchor="middle" font-size="12" fill="#2563eb" font-weight="bold">O2 : +6 pts</text>
-  <rect x="317" y="344" width="138" height="112" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
-  <text x="386" y="366" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">C · traçabilité</text>
-  <text x="386" y="384" text-anchor="middle" font-size="12" fill="#6b7280">300 j-h</text>
-  <text x="386" y="404" text-anchor="middle" font-size="12" fill="#2563eb" font-weight="bold">O1 : +2,0 pts</text>
-  <text x="386" y="422" text-anchor="middle" font-size="12" fill="#2563eb" font-weight="bold">O3 : +40 pts</text>
-  <rect x="465" y="344" width="138" height="112" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
-  <text x="534" y="366" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">B · soudure</text>
-  <text x="534" y="384" text-anchor="middle" font-size="12" fill="#6b7280">540 j-h</text>
-  <text x="534" y="404" text-anchor="middle" font-size="12" fill="#2563eb" font-weight="bold">O2 : +4 pts</text>
-  <rect x="613" y="344" width="138" height="112" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
-  <text x="682" y="366" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">D · stockage</text>
-  <text x="682" y="384" text-anchor="middle" font-size="12" fill="#6b7280">420 j-h</text>
-  <text x="682" y="404" text-anchor="middle" font-size="12" fill="#2563eb" font-weight="bold">O2 : +2 pts</text>
-  <rect x="761" y="344" width="138" height="112" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
-  <text x="830" y="366" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#1f2937">E · palettisation</text>
-  <text x="830" y="384" text-anchor="middle" font-size="12" fill="#6b7280">480 j-h</text>
-  <text x="830" y="404" text-anchor="middle" font-size="12" fill="#ea580c" font-weight="bold">0 OKR</text>
-  <text x="830" y="422" text-anchor="middle" font-size="12" fill="#ea580c" font-weight="bold">candidat à l'arrêt</text>
-  <text x="460" y="492" text-anchor="middle" font-size="12" fill="#374151">Couverture des KR vedettes : O1 (8+5+2)/8 = 1,88 · O2 (6+4+2)/12 = 1,00 · O3 (40+18)/49 = 1,18</text>
-  <text x="460" y="512" text-anchor="middle" font-size="12" font-style="italic" fill="#6b7280">Sur O1, 15 points engagés rendent 9,75 ≥ 8 à 65 % de rendement ; O2 (1,00) et O3 (1,18) restent sous le plancher de 1,3.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="Arial, Helvetica, sans-serif">
+  <title>De la stratégie aux projets</title>
+  <rect x="4" y="4" width="912" height="492" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">De la stratégie aux projets</text>
+  <rect x="250.0" y="60.0" width="420.0" height="52.0" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" rx="8"/>
+  <text x="460.0" y="81.5" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">Stratégie</text>
+  <text x="460.0" y="99.5" font-size="12.5" fill="#1f2937" text-anchor="middle">vendre plus de pièces détachées</text>
+  <rect x="40.0" y="160.0" width="260.0" height="96.0" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" rx="8"/>
+  <text x="170.0" y="185.5" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">Objectif 1</text>
+  <text x="170.0" y="203.5" font-size="12.5" fill="#1f2937" text-anchor="middle">devenir la référence à l’export</text>
+  <text x="170.0" y="221.5" font-size="12.5" fill="#1f2937" text-anchor="middle">part des ventes : 22 à 30 %</text>
+  <text x="170.0" y="239.5" font-size="12.5" fill="#1f2937" text-anchor="middle">délai : 21 à 10 jours</text>
+  <polyline points="460.0,112.0 177.1,157.8" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="170.0,159.0 178.7,161.3 177.5,154.1" fill="#6b7280"/>
+  <rect x="330.0" y="160.0" width="260.0" height="96.0" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" rx="8"/>
+  <text x="460.0" y="185.5" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">Objectif 2</text>
+  <text x="460.0" y="203.5" font-size="12.5" fill="#1f2937" text-anchor="middle">être rentable et fiable</text>
+  <text x="460.0" y="221.5" font-size="12.5" fill="#1f2937" text-anchor="middle">marge : 24 à 28 %</text>
+  <text x="460.0" y="239.5" font-size="12.5" fill="#1f2937" text-anchor="middle">taux de service : 81 à 93 %</text>
+  <polyline points="460.0,112.0 460.0,151.8" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="460.0,159.0 463.7,150.8 456.3,150.8" fill="#6b7280"/>
+  <rect x="620.0" y="160.0" width="260.0" height="96.0" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" rx="8"/>
+  <text x="750.0" y="185.5" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">Objectif 3</text>
+  <text x="750.0" y="203.5" font-size="12.5" fill="#1f2937" text-anchor="middle">vendre avec le catalogue en ligne</text>
+  <text x="750.0" y="221.5" font-size="12.5" fill="#1f2937" text-anchor="middle">pièces en ligne : 41 à 90 %</text>
+  <text x="750.0" y="239.5" font-size="12.5" fill="#1f2937" text-anchor="middle">devis en ligne : 12 à 35 %</text>
+  <polyline points="460.0,112.0 742.9,157.8" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <polygon points="750.0,159.0 742.5,154.1 741.3,161.3" fill="#6b7280"/>
+  <rect x="40.0" y="390.0" width="125.0" height="62.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" rx="8"/>
+  <text x="102.5" y="416.5" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="bold">Projet G</text>
+  <text x="102.5" y="434.5" font-size="12.5" fill="#1f2937" text-anchor="middle">export</text>
+  <rect x="183.0" y="390.0" width="125.0" height="62.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" rx="8"/>
+  <text x="245.5" y="416.5" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="bold">Projet A</text>
+  <text x="245.5" y="434.5" font-size="12.5" fill="#1f2937" text-anchor="middle">conditionnement</text>
+  <rect x="326.0" y="390.0" width="125.0" height="62.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" rx="8"/>
+  <text x="388.5" y="416.5" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="bold">Projet C</text>
+  <text x="388.5" y="434.5" font-size="12.5" fill="#1f2937" text-anchor="middle">traçabilité</text>
+  <rect x="469.0" y="390.0" width="125.0" height="62.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" rx="8"/>
+  <text x="531.5" y="416.5" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="bold">Projet B</text>
+  <text x="531.5" y="434.5" font-size="12.5" fill="#1f2937" text-anchor="middle">soudure</text>
+  <rect x="612.0" y="390.0" width="125.0" height="62.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" rx="8"/>
+  <text x="674.5" y="416.5" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="bold">Projet D</text>
+  <text x="674.5" y="434.5" font-size="12.5" fill="#1f2937" text-anchor="middle">stockage</text>
+  <rect x="755.0" y="390.0" width="125.0" height="62.0" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5" rx="8"/>
+  <text x="817.5" y="416.5" font-size="13.5" fill="#ea580c" text-anchor="middle" font-weight="bold">Projet E</text>
+  <text x="817.5" y="434.5" font-size="12.5" fill="#1f2937" text-anchor="middle">palettisation</text>
+  <polyline points="102.0,390.0 170.0,256.0" fill="none" stroke="#9ca3af" stroke-width="1.6"/>
+  <polyline points="102.0,390.0 750.0,256.0" fill="none" stroke="#9ca3af" stroke-width="1.6"/>
+  <polyline points="245.0,390.0 170.0,256.0" fill="none" stroke="#9ca3af" stroke-width="1.6"/>
+  <polyline points="245.0,390.0 460.0,256.0" fill="none" stroke="#9ca3af" stroke-width="1.6"/>
+  <polyline points="388.0,390.0 170.0,256.0" fill="none" stroke="#9ca3af" stroke-width="1.6"/>
+  <polyline points="388.0,390.0 750.0,256.0" fill="none" stroke="#9ca3af" stroke-width="1.6"/>
+  <polyline points="531.0,390.0 460.0,256.0" fill="none" stroke="#9ca3af" stroke-width="1.6"/>
+  <polyline points="674.0,390.0 460.0,256.0" fill="none" stroke="#9ca3af" stroke-width="1.6"/>
+  <text x="817.0" y="478.0" font-size="12.5" fill="#ea580c" text-anchor="middle" font-weight="bold">aucun lien</text>
 </svg>

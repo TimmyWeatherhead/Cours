@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" font-family="Arial, Helvetica, sans-serif">
+  <title>Plus de réserve, plus de chances de tenir</title>
+  <rect x="4" y="4" width="912" height="432" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Plus de réserve, plus de chances de tenir</text>
+  <polyline points="90.0,380.0 880.0,380.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="384.0" font-size="12.5" fill="#6b7280" text-anchor="end">0</text>
+  <polyline points="90.0,320.0 880.0,320.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="324.0" font-size="12.5" fill="#6b7280" text-anchor="end">20</text>
+  <polyline points="90.0,260.0 880.0,260.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="264.0" font-size="12.5" fill="#6b7280" text-anchor="end">40</text>
+  <polyline points="90.0,200.0 880.0,200.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="204.0" font-size="12.5" fill="#6b7280" text-anchor="end">60</text>
+  <polyline points="90.0,140.0 880.0,140.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="144.0" font-size="12.5" fill="#6b7280" text-anchor="end">80</text>
+  <polyline points="90.0,80.0 880.0,80.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="84.0" font-size="12.5" fill="#6b7280" text-anchor="end">100</text>
+  <text x="90.0" y="400.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0</text>
+  <text x="169.0" y="400.0" font-size="12.5" fill="#6b7280" text-anchor="middle">20</text>
+  <text x="248.0" y="400.0" font-size="12.5" fill="#6b7280" text-anchor="middle">40</text>
+  <text x="327.0" y="400.0" font-size="12.5" fill="#6b7280" text-anchor="middle">60</text>
+  <text x="406.0" y="400.0" font-size="12.5" fill="#6b7280" text-anchor="middle">80</text>
+  <text x="485.0" y="400.0" font-size="12.5" fill="#6b7280" text-anchor="middle">100</text>
+  <text x="564.0" y="400.0" font-size="12.5" fill="#6b7280" text-anchor="middle">120</text>
+  <text x="643.0" y="400.0" font-size="12.5" fill="#6b7280" text-anchor="middle">140</text>
+  <text x="722.0" y="400.0" font-size="12.5" fill="#6b7280" text-anchor="middle">160</text>
+  <text x="801.0" y="400.0" font-size="12.5" fill="#6b7280" text-anchor="middle">180</text>
+  <text x="880.0" y="400.0" font-size="12.5" fill="#6b7280" text-anchor="middle">200</text>
+  <polyline points="90.0,74.0 90.0,380.0 880.0,380.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880.0" y="422.0" font-size="12.5" fill="#6b7280" text-anchor="end">réserve disponible (k€)</text>
+  <text x="86.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">chances de suffire (%)</text>
+  <polyline points="90.0,356.9 121.6,356.9 121.6,333.9 137.4,333.9 137.4,317.6 169.0,317.6 169.0,291.4 200.6,291.4 200.6,281.5 208.5,281.5 208.5,271.6 216.4,271.6 216.4,264.7 240.1,264.7 240.1,254.8 248.0,254.8 248.0,241.2 255.9,241.2 255.9,234.2 279.6,234.2 279.6,227.5 287.5,227.5 287.5,216.3 295.4,216.3 295.4,211.6 319.1,211.6 319.1,207.4 327.0,207.4 327.0,194.8 334.9,194.8 334.9,191.8 358.6,191.8 358.6,183.9 366.5,183.9 366.5,178.1 374.4,178.1 374.4,176.1 398.1,176.1 398.1,173.2 406.0,173.2 406.0,168.6 413.9,168.6 413.9,166.6 437.6,166.6 437.6,164.0 445.5,164.0 445.5,158.6 453.4,158.6 453.4,158.2 473.1,158.2 473.1,146.4 477.1,146.4 477.1,143.0 485.0,143.0 485.0,141.1 492.9,141.1 492.9,140.2 504.8,140.2 504.8,128.4 516.6,128.4 516.6,126.8 524.5,126.8 524.5,124.8 532.4,124.8 532.4,124.6 552.1,124.6 552.1,119.6 556.1,119.6 556.1,118.5 564.0,118.5 564.0,117.7 571.9,117.7 571.9,117.6 583.8,117.6 583.8,112.5 591.7,112.5 591.7,107.4 595.6,107.4 595.6,106.8 603.5,106.8 603.5,106.0 623.2,106.0 623.2,100.9 631.2,100.9 631.2,97.5 635.1,97.5 635.1,96.8 643.0,96.8 643.0,96.7 650.9,96.7 650.9,96.6 662.8,96.6 662.8,93.3 670.6,93.3 670.6,91.1 674.6,91.1 674.6,91.0 682.5,91.0 682.5,90.7 702.2,90.7 702.2,88.5 710.1,88.5 710.1,87.0 714.1,87.0 714.1,86.8 722.0,86.8 722.0,86.7 741.8,86.7 741.8,85.3 749.6,85.3 749.6,83.8 753.6,83.8 753.6,83.8 761.5,83.8 761.5,83.7 781.2,83.7 781.2,82.3 789.1,82.3 789.1,82.0 793.1,82.0 793.1,82.0 820.8,82.0 820.8,81.8 828.7,81.8 828.7,81.1 840.5,81.1 840.5,81.1 860.2,81.1 860.2,80.5 868.1,80.5 868.1,80.4 872.1,80.4 872.1,80.4 880.0,80.4" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+  <polyline points="90.0,360.3 121.6,360.3 121.6,340.6 137.4,340.6 137.4,321.0 169.0,321.0 169.0,292.8 200.6,292.8 200.6,284.4 208.5,284.4 208.5,276.0 216.4,276.0 216.4,267.5 240.1,267.5 240.1,259.1 248.0,259.1 248.0,245.0 255.9,245.0 255.9,236.6 279.6,236.6 279.6,230.9 287.5,230.9 287.5,218.9 295.4,218.9 295.4,213.2 319.1,213.2 319.1,209.6 327.0,209.6 327.0,193.1 334.9,193.1 334.9,189.5 358.6,189.5 358.6,178.6 366.5,178.6 366.5,172.6 374.4,172.6 374.4,161.7 398.1,161.7 398.1,159.3 406.0,159.3 406.0,144.4 413.9,144.4 413.9,142.0 437.6,142.0 437.6,138.0 445.5,138.0 445.5,130.9 453.4,130.9 453.4,126.9 477.1,126.9 477.1,122.3 485.0,122.3 485.0,115.7 492.9,115.7 492.9,111.0 516.6,111.0 516.6,108.4 524.5,108.4 524.5,102.1 532.4,102.1 532.4,99.5 556.1,99.5 556.1,97.8 564.0,97.8 564.0,94.1 571.9,94.1 571.9,92.4 595.6,92.4 595.6,91.4 603.5,91.4 603.5,88.5 611.4,88.5 611.4,87.5 635.1,87.5 635.1,86.4 643.0,86.4 643.0,85.2 650.9,85.2 650.9,84.1 674.6,84.1 674.6,83.9 682.5,83.9 682.5,82.4 690.4,82.4 690.4,82.2 714.1,82.2 714.1,81.7 722.0,81.7 722.0,81.5 729.9,81.5 729.9,81.1 753.6,81.1 753.6,81.0 761.5,81.0 761.5,80.5 769.4,80.5 769.4,80.4 793.1,80.4 793.1,80.3 801.0,80.3 801.0,80.3 808.9,80.3 808.9,80.2 840.5,80.2 840.5,80.1 872.1,80.1 872.1,80.1 880.0,80.1" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polyline points="307.2,380.0 307.2,213.2" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="307.2" cy="213.2" r="5" fill="#2563eb"/>
+  <circle cx="307.2" cy="211.6" r="5" fill="#ea580c"/>
+  <polyline points="564.0,380.0 564.0,94.1" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="564.0" cy="94.1" r="5" fill="#2563eb"/>
+  <circle cx="564.0" cy="117.7" r="5" fill="#ea580c"/>
+  <text x="317.2" y="248.0" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">55 k€ : 56 %</text>
+  <text x="574.0" y="188.0" font-size="13.5" fill="#2563eb" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">120 k€ : 95 %</text>
+  <text x="574.0" y="215.0" font-size="13.5" fill="#ea580c" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">ou 87 % si les risques sont liés</text>
+  <polyline points="583.8,302.0 615.4,302.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <text x="623.2" y="306.0" font-size="13" fill="#2563eb" text-anchor="start">risques indépendants</text>
+  <polyline points="583.8,332.0 615.4,332.0" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <text x="623.2" y="336.0" font-size="13" fill="#ea580c" text-anchor="start">autorisation et météo liées</text>
+</svg>

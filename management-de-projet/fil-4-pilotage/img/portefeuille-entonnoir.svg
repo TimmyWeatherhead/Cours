@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560">
-  <title>Entonnoir du vivier au portefeuille : 32 idées, 8 dossiers notés, 6 au-dessus du seuil, 5 admis dans la capacité, G reportée au pipeline</title>
+  <title>Entonnoir du vivier au portefeuille : 32 idées, 8 dossiers notés, 6 au-dessus du seuil, 5 admis dans la capacité, G en attente</title>
   <defs>
     <style>
       text{font-family:Arial,Helvetica,sans-serif;fill:#374151}
@@ -14,7 +14,7 @@
     </marker>
   </defs>
   <rect x="4" y="4" width="912" height="552" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text class="tt h" x="40" y="36">Dessin 1 · Du vivier au portefeuille : les trois filtres d'un comité d'investissement</text>
+  <text class="tt h" x="40" y="36">Du vivier au portefeuille : les trois filtres d'un comité d'investissement</text>
 
   <!-- bandes de l'entonnoir -->
   <polygon points="70,75 610,75 555,145 125,145" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
@@ -41,7 +41,7 @@
   <!-- annotations à droite -->
   <rect x="640" y="90" width="240" height="60" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.2"/>
   <text class="t h b" x="656" y="114">Notation pondérée</text>
-  <text class="s h" x="656" y="134">valeur, ROI, urgence, risque</text>
+  <text class="s h" x="656" y="134">stratégie, gain, urgence, risque</text>
   <path d="M634,120 Q605,114 585,118" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
 
   <rect x="640" y="300" width="240" height="70" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.2"/>
@@ -53,10 +53,10 @@
   <rect x="640" y="400" width="240" height="70" rx="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.2"/>
   <text class="t h b" x="656" y="424">Capacité : 2 400 j-h</text>
   <text class="s h" x="656" y="444">6 chefs × 400 j</text>
-  <text class="s h" x="656" y="460">G (760 j-h) va au pipeline</text>
+  <text class="s h" x="656" y="460">G (760 j-h) attend</text>
   <path d="M634,435 Q520,428 452,440" fill="none" stroke="#6b7280" stroke-width="1.5" marker-end="url(#fl)"/>
 
   <!-- pipeline -->
   <rect x="240" y="505" width="400" height="38" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
-  <text class="t h b" x="440" y="529" text-anchor="middle">Pipeline : G — produit export, en tête au prochain arbitrage</text>
+  <text class="t h b" x="440" y="529" text-anchor="middle">En attente : G, produit export, premier au prochain choix</text>
 </svg>

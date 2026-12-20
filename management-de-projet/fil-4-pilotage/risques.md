@@ -6,677 +6,745 @@ classe: BAC+2
 filiere: [BUT]
 tags: [transversal, risques, incertitude]
 ordre: 3
-resume: Le registre des risques chiffre chaque menace identifiée (probabilité × impact), l'espérance monétaire (EMV) dimensionne la réserve pour imprévus et les quatre réponses (éviter, réduire, transférer, accepter) font baisser l'exposition. Le cours distingue aussi les deux réserves du PMBOK et le suivi mensuel du registre.
+resume: Un fournisseur peut faire faillite, la pluie peut arrêter un chantier. Le cours apprend à lister ces risques, à leur donner un prix, à choisir une réponse moins chère que le problème et à calculer la réserve d'argent qui donne de bonnes chances de tenir le budget.
 ---
 
-> **Fil rouge 4 (pilotage par la valeur)** · **Référentiel : PMBOK (PMI), domaine « incertitude »** · **Vient de** : [Estimation](estimation.md), [EVM — valeur acquise](evm.md) · **Sert à** : [Portefeuille de projets](portefeuille.md), [PMBOK et domaines de pratique](../fil-1-predictif/pmbok.md)
+> **Fil rouge 4 (pilotage par la valeur)** · **Vient de** : [Estimation](estimation.md), [Valeur acquise](evm.md) · **Sert à** : [Portefeuille de projets](portefeuille.md), [PMBOK](../fil-1-predictif/pmbok.md)
+>
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (pilotage d'un projet industriel) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025), domaine « risques »
 
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (pilotage d'un projet industriel) ; outils de probabilités des ressources de mathématiques (espérance) ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025), domaine « risques »
+**À la fin de ce cours, vous saurez :**
+
+- donner un prix moyen à chaque risque et les classer (exercice 1) ;
+- choisir une réponse en comparant son coût à ce qu'elle évite (exercices 2 et 3) ;
+- dire si une étude préalable vaut son prix (exercice 4) ;
+- repérer deux risques qui arrivent ensemble (exercice 5) ;
+- fixer une réserve et réagir à un signal d'alerte (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
 
-## Le problème : un budget qui ne prévoit que le soleil
+## Un budget qui ne prévoit que le beau temps
 
-L'[estimation](estimation.md) chiffre ce qu'on voit : les lots, les quantités, les prix du marché. Mais un chantier de dix mois traverse aussi ce qu'on ne voit pas encore : un fournisseur qui lâche, un sol plus mou que prévu, une autorisation qui traîne.
+Vous partez une semaine à vélo avec 300 €, au centime près. Au troisième jour, un pneu éclate : 40 €. Ce n'était pas sûr, mais c'était prévisible. Vous auriez pu emporter une rustine, ou 40 € de plus.
 
-Deux erreurs opposées guettent le chef de projet :
+Sur un projet, deux erreurs opposées reviennent :
 
-- **Budget au plus juste.** Sans réserve, il casse au premier aléa.
-- **Réserve « au doigt ».** Un même pourcentage partout (5 %, par exemple) immobilise de la trésorerie sans prouver qu'il couvre les menaces réelles.
+- **aucune réserve** : le budget casse au premier ennui ;
+- **un pourcentage au hasard**, « 5 % comme d'habitude » : personne ne sait ce qu'il couvre.
 
-La gestion des risques remplace ces deux extrêmes par un chiffrage. Chaque menace identifiée reçoit une probabilité et un impact, et la somme de ces chiffrages dimensionne la réserve. C'est l'esprit du fil rouge 4 : décider avec des chiffres, pas avec des impressions.
+Gérer les risques, c'est remplacer ces deux erreurs par un calcul. On écrit ce qui peut arriver, on lui donne un prix, puis on agit ou on met de l'argent de côté.
 
 ::: facile
-Le budget compte ce qu'on voit.
-Pendant le projet, des imprévus arrivent.
-Il faut donc prévoir les **risques**.
+Un projet rencontre toujours des ennuis.
+On peut en prévoir beaucoup.
+On les écrit dans une liste.
+Puis on prévoit une action, ou de l'argent.
 :::
 
-## Risque, problème, incertitude : trois mots, trois décisions
+## Risque, problème, inconnu : trois mots, trois payeurs
 
-Le PMBOK distingue trois situations, et chacune appelle une décision différente.
+- **Le risque** peut arriver, ou non. On le connaît, on l'a écrit, et on peut encore agir.
+- **Le problème** est un risque qui est arrivé. Il faut payer et réparer.
+- **L'inconnu** n'est dans aucune liste. Personne n'y avait pensé.
 
-- **Risque.** Un événement incertain, identifié et chiffré, qui n'est pas encore arrivé. Tant qu'il n'est pas là, on a le choix : l'éviter, le réduire, le transférer ou l'accepter.
-- **Problème** (le PMBOK dit « issue »). Un risque déclenché : l'événement a eu lieu. Il reste à payer et à réagir, et c'est le rôle de la réserve pour imprévus.
-- **Incertitude.** Ce qu'on n'a pas identifié ou pas su quantifier. On n'en connaît ni la probabilité ni l'impact, donc aucune réponse planifiée ne peut la viser.
-
-Seule une réserve détenue plus haut, la réserve de gestion, peut amortir une incertitude. Cette distinction n'est pas une affaire de vocabulaire : elle décide *qui* décide et *quelle* poche d'argent paye.
+La différence compte, car l'argent ne vient pas de la même poche. Le chef de projet paie les problèmes de la liste avec sa réserve. Pour l'inconnu, il demande à la direction.
 
 ```mermaid
 flowchart TB
-    A["Identifier<br/>revue de lancement,<br/>retours d'expérience"] --> B["Évaluer<br/>probabilité × impact"]
-    B --> C["Répondre<br/>éviter, réduire,<br/>transférer, accepter"]
-    C --> D["Suivre<br/>revue mensuelle<br/>du registre"]
-    D --> E{"Déclenchement<br/>(trigger) ?"}
+    A["Écrire<br/>la liste des risques"] --> B["Chiffrer<br/>probabilité et coût"]
+    B --> C["Répondre<br/>agir ou accepter"]
+    C --> D["Surveiller<br/>chaque mois"]
+    D --> E{"Le risque<br/>arrive ?"}
     E -->|non| D
-    E -->|oui| F["Problème<br/>payé sur la réserve<br/>pour imprévus"]
-    B --> G["Incertitude<br/>ni identifiée,<br/>ni quantifiable"]
-    G --> H["Réserve de gestion<br/>détenue par la direction"]
+    E -->|oui| F["Problème payé<br/>sur la réserve du projet"]
+    G["Inconnu"] --> H["Réserve de<br/>la direction"]
 ```
 
-> **À retenir** : un risque est un événement incertain identifié et chiffré *avant* qu'il n'arrive ; un problème est un risque arrivé qu'on paye.
+> **À retenir** : un risque se traite avant, un problème se paie après.
 >
-> Une incertitude est ce qu'on n'a pas vu : seule une réserve de gestion, placée au-dessus de la ligne de base, peut l'amortir.
+> Agir avant coûte presque toujours moins cher.
 
 ::: facile
 Un **risque** peut arriver plus tard.
-On peut encore agir avant.
+On peut encore agir.
 Un **problème** est déjà arrivé.
-Une **incertitude** est une valeur mal connue.
+Il faut payer pour le réparer.
+:::
+
+## Quand cette méthode aide, quand elle gêne
+
+| Situation | La gestion des risques… | Quoi faire |
+|---|---|---|
+| Chantier, machine unique, contrat avec pénalités | **aide** : un seul ennui peut coûter cher | tenir le registre et une réserve calculée |
+| Fournisseur unique ou matière au prix variable | **aide** : on voit le danger à l'avance | chercher une réponse avant de signer |
+| Petit travail sans date ni pénalité | **gêne** : la liste coûte plus que les ennuis | garder une marge simple |
+| Probabilités inventées pour remplir le tableau | **gêne** : le calcul donne une fausse assurance | utiliser trois niveaux seulement |
+| Danger pour des personnes | **ne suffit pas** : on ne compare pas une blessure à un coût | appliquer les règles de sécurité, sans calcul de rentabilité |
+
+::: facile
+La méthode aide quand un ennui coûte cher.
+Pour un petit travail, une marge simple suffit.
+La sécurité des personnes passe avant l'argent.
 :::
 
 # Les règles et les indicateurs
 
-## Règle 1 — Le registre des risques : un tableau vivant, noté probabilité × impact
+## Règle 1 : écrire chaque risque avec sa cause et son responsable
 
-Cette règle prévient l'échec le plus banal : la « liste des risques » rédigée au lancement, rangée dans un classeur et jamais rouverte. Un registre utile est une pièce de pilotage, revue à chaque comité.
+Cette règle évite la liste rangée dans un classeur et jamais rouverte. Un **registre des risques** contient, pour chaque ligne :
 
-Chaque ligne du registre porte :
+- une phrase « si…, alors… » : « si le fournisseur de charpente fait faillite, alors le montage s'arrête deux mois » ;
+- une probabilité $P$ et un coût $I$, appelé **impact** ;
+- la réponse choisie, et le nom d'une personne qui s'en occupe.
 
-- la menace formulée (« le fournisseur unique de charpente fait faillite ») et sa cause ;
-- une probabilité $P$, un impact $I$ et une criticité ;
-- la réponse choisie, son propriétaire et son déclencheur.
+On manque souvent de mesures pour la probabilité. On choisit donc parmi trois niveaux : faible (10 %), moyenne (30 %), forte (50 %). L'ordre des risques compte plus que la précision.
 
-La probabilité et l'impact se notent sur une grille à trois niveaux, pour forcer des choix comparables d'une ligne à l'autre. La criticité est leur produit :
-
-$$\text{criticité} = P \times I$$
-
-![Grille probabilité × impact 3 × 3 : les 8 risques du chantier sont positionnés ; R1 fournisseur unique en rouge (criticité 45 k€), R2 autorisation, R3 sol, R4 météo et R5 équipe en orange (10 à 18 k€), R6 acier, R7 livraison et R8 réseaux en vert (moins de 10 k€)](img/risques-grille.svg)
+![Grille probabilité et impact : le fournisseur unique est seul en rouge à 45 k€ ; autorisation, sol, météo et équipe sont en orange, acier, pont roulant et réseaux en vert](img/risques-grille.svg)
 
 **Sur le schéma.**
 
-- **Abscisse.** L'impact : mineur (moins de 25 k€ ou 5 jours), moyen (25 à 75 k€), majeur (plus de 75 k€).
-- **Ordonnée.** La probabilité : faible (10 %), moyenne (30 %), forte (50 %).
-- **Couleurs.** Le fond passe du vert au rouge quand la criticité monte. En haut à droite, on répond obligatoirement ; en bas à gauche, on peut accepter.
-- **Calcul.** R1, le fournisseur unique, est le seul en zone rouge : $0{,}50 \times 90 = 45$ k€.
-- **Interprétation.** R6, R7 et R8 (criticité sous 10 k€) se tolèrent en l'état, jusqu'à ce qu'ils bougent : c'est ce que la règle 6 surveille.
+- **De gauche à droite.** L'impact augmente. **De bas en haut**, la probabilité.
+- **En haut à droite.** Les risques probables et chers : on y répond toujours.
+- **Interprétation.** Le sol (en bas à droite) et la météo (en haut à gauche) ont presque le même coût moyen. Pourtant, ils ne se traitent pas pareil : le premier est rare et ruineux, la seconde est fréquente et supportable.
 
-## Règle 2 — L'EMV : chiffrer la réserve risque par risque, pas au doigt
+## Règle 2 : donner un prix moyen à chaque risque
 
-Cette règle prévient la réserve « plaquée » (un pourcentage unique) et la réserve symbolique qui saute au premier arbitrage. L'espérance monétaire d'un risque (expected monetary value, EMV) est sa probabilité multipliée par son impact :
+Cette règle évite de traiter d'abord le risque qui fait le plus peur. La **valeur monétaire espérée** d'un risque, ou EMV (*expected monetary value*), est :
 
 $$\text{EMV} = P \times I$$
 
-C'est l'espérance, vue en probabilités, de la variable « coût du risque » : elle vaut $I$ avec la probabilité $P$ et $0$ sinon. On la calcule pour chaque ligne du registre, puis on fait la somme.
+C'est son coût moyen, si l'on recommençait le projet un grand nombre de fois. Pour tout le registre, on additionne :
 
-Voici le registre complet des 8 risques du chantier, photographie brute au lancement :
+$$E = \sum_i P_i \times I_i$$
 
-| # | Menace | P | Impact (k€) | Criticité = EMV (k€) |
-|---|---|---|---|---|
-| R1 | Fournisseur unique de charpente défaillant | 0,50 | 90 | 45 |
-| R2 | Autorisation d'exploitation retardée de 2 mois | 0,30 | 60 | 18 |
-| R3 | Sol porteur insuffisant découvert en excavation | 0,10 | 150 | 15 |
-| R4 | Météo défavorable sur les coulages de béton | 0,50 | 20 | 10 |
-| R5 | Départ du chef de chantier en cours de projet | 0,30 | 40 | 12 |
-| R6 | Hausse du prix de l'acier (+15 %) | 0,30 | 30 | 9 |
-| R7 | Retard de livraison du pont roulant | 0,10 | 40 | 4 |
-| R8 | Coordination des réseaux (électricité, informatique) ratée | 0,30 | 20 | 6 |
+Cette somme reste juste même si les risques sont liés entre eux, à condition que chaque impact $I_i$ ne change pas.
 
-On vérifie une ligne : l'EMV de R1 vaut $0{,}50 \times 90 = 45$ k€. Puis on fait la somme :
-
-$$\text{EMV cumulé} = 45 + 18 + 15 + 10 + 12 + 9 + 4 + 6 = 119\ \text{ k€}$$
+![Coût moyen des huit risques du chantier : 45, 18, 15, 10, 12, 9, 4 et 6 k€, pour un total de 119 k€](img/risques-emv.svg)
 
 **Ce que cela représente.**
 
-- **Données.** Les 8 lignes du registre brut, avant toute réponse.
-- **Méthode.** On additionne les espérances : $\sum \text{EMV} = 119$ k€.
-- **Résultat.** $E(\text{coût}) = 119$ k€ : en moyenne, ces 8 menaces coûteront 119 k€ au projet si rien ne change.
-- **Interprétation.** Ce n'est ni le pire (la somme des impacts vaut 450 k€) ni le meilleur (0 k€) : c'est la moyenne pondérée de tous les tirages possibles.
+- **Données.** Le fournisseur unique : $P = 0{,}5$ et $I = 90$ k€. Avec les sept autres risques, les coûts moyens vont de 4 à 45 k€.
+- **Résultat.** $\text{EMV} = 0{,}5 \times 90 = 45$ k€, et $E = 119$ k€ pour les huit.
+- **Interprétation.** Un seul risque pèse 38 % du total. C'est par lui que l'on commence.
 
-C'est sur ce registre **brut** qu'on choisit les réponses (règle 3). La réserve pour imprévus sera dimensionnée ensuite sur ce qui **reste** après les réponses (règle 5).
+::: demonstration Le coût moyen de deux risques, liés ou non
 
-![Espérance monétaire des 8 risques : barres de 45, 18, 15, 10, 12, 9, 4 et 6 k€, colorées par zone de criticité, dont la somme vaut 119 k€](img/risques-emv.svg)
+**Données.** Deux risques de probabilités $P_1$ et $P_2$, d'impacts $I_1$ et $I_2$. On note $q$ la probabilité qu'ils arrivent tous les deux.
 
-**Sur le graphe.**
+**On cherche.** Le coût moyen total $E$.
 
-- **Barres.** Chaque barre est la « facture moyenne » d'une menace.
-- **Poids de R1.** R1 pèse à lui seul 45 k€ : $45 / 119 \approx 38\,\%$ de l'exposition totale.
-- **Interprétation.** La somme des barres (119 k€) est l'exposition brute du chantier : c'est elle qu'on attaque avec les réponses, et elle justifie chaque euro de réserve demandé.
+**Raisonnement.** Raisonnement par disjonction de cas : on sépare ce qui peut arriver, puis on additionne coût × probabilité.
 
-## Règle 3 — Quatre réponses, chacune payée au prix juste
+- Les deux arrivent : probabilité $q$, coût $I_1 + I_2$.
+- Le premier seul : probabilité $P_1 - q$, coût $I_1$.
+- Le second seul : probabilité $P_2 - q$, coût $I_2$.
+- Aucun : coût nul.
 
-Cette règle prévient les réponses réflexes (« assurons tout ! ») aussi bien que l'absence de réponse (accepter par oubli). Chaque risque majeur reçoit l'une des quatre réponses. La réponse se justifie par un calcul : son coût doit rester inférieur à ce qu'elle fait économiser en espérance.
+:::: calcul Simplifier le coût moyen
 
-- **Éviter** supprime la cause. R3 (sol porteur) : une étude géotechnique anticipée fait retenir un radier dès la conception, pour 8 k€. On paye 8 k€ certains pour effacer un EMV de 15 k€ et un sinistre de 150 k€ qui aurait été ingérable.
-- **Réduire** fait baisser $P$, $I$ ou les deux. R4 (météo) : bâches et créneaux de coulage réservés, pour 3 k€ ; l'impact passe de 20 à 12 k€, l'EMV de 10 à 6 k€.
-- **Réduire**, encore. R5 (équipe) : une doublure formée au poste clé, pour 2 k€ ; la probabilité passe de 0,30 à 0,15, l'EMV de 12 à 6 k€.
-- **Transférer** fait porter le sinistre par un tiers, contre un prix connu. R1 (fournisseur unique) : une garantie de substitution coûte une prime de 12 k€, avec une franchise de 8 k€.
-- **Accepter** garde le risque, couvert par la réserve. R2, R6, R7 et R8 restent au registre : aucune réponse n'est moins chère que leur EMV, et leur criticité est sous la zone rouge.
+- [3] On additionne les trois cas qui coûtent :
 
-L'arbre de décision ci-dessous compare les deux options de R1.
+  $$E = q\,(I_1 + I_2) + (P_1 - q)\,I_1 + (P_2 - q)\,I_2$$
 
-![Arbre de décision du risque R1 : souscrire la garantie (prime 12 k€, franchise 8 k€) donne un coût espéré de 16 k€ contre 45 k€ en restant seul — la branche verte est retenue](img/risques-arbre.svg)
+- [4] On développe :
 
-**Sur le schéma.**
+  $$E = q\,I_1 + q\,I_2 + P_1 I_1 - q\,I_1 + P_2 I_2 - q\,I_2$$
 
-- **Lecture.** Le carré est la décision, les cercles sont le hasard, et chaque feuille porte son coût complet, prime incluse.
-- **Sans garantie.** $0{,}50 \times 90 + 0{,}50 \times 0 = 45$ k€.
-- **Avec garantie.** $0{,}50 \times (12 + 8) + 0{,}50 \times 12 = 16$ k€.
-- **Interprétation.** On choisit 16 contre 45 : le transfert économise 29 k€ d'espérance et remplace un sinistre de 90 k€, ingérable pour la trésorerie, par un coût connu.
+- [1] Tous les termes en $q$ s'annulent :
 
-Un transfert ne supprime pas le risque : il le déplace et le rend facturable.
+  $$E = P_1 I_1 + P_2 I_2$$
 
-## Règle 4 — Penser second ordre : les risques qui se déclenchent ensemble
+::::
 
-Cette règle prévient le calcul naïf qui additionne des EMV en supposant tous les risques indépendants. Or deux risques partagent souvent une cause : ils se déclenchent ensemble, et leurs impacts s'aggravent l'un l'autre.
+**Conclusion.** Le coût moyen total est la somme des deux EMV, en euros. La probabilité $q$ a disparu : le lien entre les risques ne change pas la moyenne. Il change les chances d'un très gros total.
 
-Exemple du chantier : si l'autorisation (R2) glisse de deux mois, les coulages de béton tombent en hiver. La météo (R4) devient alors bien plus probable, et le planning plus rigide. On mesure ce lien par une probabilité conditionnelle :
+**Source.** [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014, partie « Espérance »](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf)
 
-$$P_{\text{R2}}(\text{R4}) = 0{,}70$$
+:::
 
-La probabilité que les deux tombent ensemble se calcule par la formule des probabilités composées :
+## Règle 3 : choisir une réponse moins chère que ce qu'elle évite
 
-$$P(\text{R2} \cap \text{R4}) = P(\text{R2}) \times P_{\text{R2}}(\text{R4}) = 0{,}30 \times 0{,}70 = 0{,}21$$
+Cette règle évite deux réflexes : tout assurer, ou ne rien faire. Il y a quatre réponses possibles :
 
-En supposant l'indépendance, on aurait trouvé $0{,}30 \times 0{,}50 = 0{,}15$. L'impact combiné n'est pas non plus $60 + 12 = 72$ k€ : les 25 k€ de décompression du planning s'ajoutent dès que les deux tombent ensemble.
-
-$$I_{\text{combiné}} = 60 + 12 + 25 = 97\ \text{ k€}$$
-
-![Scénario combiné R2 × R4 : la cause commune (autorisation repoussée → coulages en hiver) porte la probabilité conjointe de 0,15 à 0,21 et l'impact combiné de 72 à 97 k€ ; l'espérance bouge peu, la queue de distribution s'épaissit](img/risques-correlation.svg)
-
-**Ce que cela représente.**
-
-- **Données.** $P(\text{R2} \cap \text{R4}) = 0{,}21$ et un impact combiné de 97 k€.
-- **Méthode.** On calcule l'espérance du scénario : $0{,}21 \times 97 \approx 20$ k€, du même ordre que la somme des EMV séparés, $18 + 6 = 24$ k€.
-- **Résultat.** La moyenne se conserve à peu près, mais le P90 simulé monte : $\text{P90} \approx 120$ k€ au lieu de $108$ k€ (exemple travaillé, étape 5).
-- **Interprétation.** Au lieu de deux sinistres séparés, on subit un sinistre unique de 97 k€.
-
-La somme des EMV dimensionne la moyenne de la réserve ; les corrélations décident de la taille de la queue, donc de la trésorerie réellement nécessaire.
-
-## Règle 5 — Deux réserves, deux lignes de base (PMBOK)
-
-Cette règle prévient la confusion qui fait prêter à la direction de l'argent du projet, ou l'inverse. Le PMBOK distingue deux poches :
-
-$$\text{ligne de base} = \text{coût direct} + \text{réserve pour imprévus}$$
-
-$$\text{budget autorisé} = \text{ligne de base} + \text{réserve de gestion}$$
-
-- **Réserve pour imprévus.** Elle couvre les risques *identifiés* du registre, après les réponses. Elle est *dans* la ligne de base, et le chef de projet la dépense sans autorisation supplémentaire.
-- **Réserve de gestion.** Elle couvre les incertitudes non identifiées et les changements. Elle est *hors* ligne de base, détenue par la direction : y toucher est une décision de gouvernance.
-
-![Cascade des réserves : coût direct 1 225 k€ + réserve pour imprévus 55 k€ = ligne de base 1 280 k€, puis + réserve de gestion 65 k€ = budget autorisé 1 345 k€ ; les réserves sont visibles, chiffrées et séparées](img/risques-cascade.svg)
-
-**Sur le graphe.**
-
-- **Coût direct.** Les réponses coûtent $8 + 12 + 3 + 2 = 25$ k€ et rejoignent le coût direct : $1\,200 + 25 = 1\,225$ k€.
-- **Réserve pour imprévus.** Le registre résiduel vaut $4 + 18 + 6 + 6 + 9 + 4 + 6 = 53$ k€, arrondi à 55 k€ : la ligne de base vaut $1\,280$ k€.
-- **Réserve de gestion.** La direction place environ 5 % au-dessus, soit 65 k€ : le budget autorisé vaut $1\,345$ k€.
-- **Interprétation.** Quand la météo déclenche R4 et coûte 12 k€ payés sur la réserve, le projet reste dans sa ligne de base : pas de CV structurel en [EVM](evm.md), pas d'avenant.
-
-Si l'argent de la gestion est touché, l'imprévu dépassait le chiffrage, et le signal remonte à ceux qui décident du budget.
-
-## Règle 6 — Suivre le registre : revue mensuelle, classement, déclencheurs
-
-Cette règle prévient le registre-musée : un risque noté au lancement ne vaut plus rien six mois plus tard si sa probabilité a changé.
-
-La revue mensuelle du registre fait quatre choses :
-
-- elle re-note $P$ et $I$ de chaque ligne ;
-- elle ferme les risques arrivés à échéance ou traités ;
-- elle ouvre les nouveaux risques ;
-- elle regarde le classement, pour retraiter un risque qui monte avant qu'il n'atteigne la zone rouge.
-
-Exemple : R6, le prix de l'acier, passe en cours de chantier de 0,30 à 0,50, et sa criticité de 9 à 15 k€. Chaque risque accepté ou surveillé porte aussi un **déclencheur** (trigger) : une borne observable et datée, qui transforme le risque en action sans nouvelle réunion.
-
-![Revue du mois 7 : R6 monte au classement (P 0,30 → 0,50, criticité 9 → 15 k€) et porte son déclencheur « indice acier +10 % → commander ferme » ; R2 et R4 restent surveillés avec leurs propres bornes](img/risques-trigger.svg)
-
-**Sur le schéma.**
-
-- **Déclencheur.** C'est un capteur placé sur la cause du risque, pas sur ses conséquences : « si l'indice acier dépasse +10 %, commander ferme le lot charpente ».
-- **Coût du contrôle.** La borne se vérifie en cinq minutes chaque mois. Attendre le sinistre coûterait l'écart entier entre le prix bloqué et le prix du marché.
-- **Interprétation.** La revue mensuelle recalcule aussi l'EMV cumulé : c'est lui qui dit si la réserve pour imprévus reste à la bonne taille.
-
-## Tableau des symboles et termes
-
-| Terme | Signification | Exemple de terrain (extension d'entrepôt) |
+| Réponse | Idée | Exemple du chantier |
 |---|---|---|
-| Risque | événement incertain identifié, pas encore arrivé | fournisseur unique défaillant |
-| Problème (« issue ») | risque déclenché, à payer et à réagir | météo : 12 k€ payés sur la réserve |
-| Incertitude | ce qu'on n'a pas identifié ni quantifié | découverte en cours de chantier |
-| Registre des risques | tableau vivant : menace, P, I, réponse, trigger, propriétaire | 8 lignes au lancement, 9 en cours |
-| $P \times I$ | criticité, en k€ ou en jours | R1 : 0,50 × 90 = 45 k€ |
-| EMV | espérance monétaire d'un risque | R2 : 0,30 × 60 = 18 k€ |
-| $P_A(B)$ | probabilité de $B$ sachant $A$ | $P_{\text{R2}}(\text{R4}) = 0{,}70$ |
-| Réserve pour imprévus | Σ des EMV résiduels, dans la ligne de base | 55 k€ sur une ligne de base de 1 280 k€ |
-| Réserve de gestion | hors ligne de base, détenue par la direction | 65 k€ (≈ 5 %) |
-| Éviter / réduire / transférer / accepter | les quatre réponses | radier / bâches / garantie / R6-R7-R8 |
-| Risque résiduel | ce qui reste après réponse | franchise de 8 k€ après transfert |
-| Déclencheur (trigger) | borne observable qui lance l'action | indice acier +10 % → commander ferme |
-| Scénario combiné | risques corrélés qui tombent ensemble | R2 × R4 : impact 97 k€ au lieu de 72 |
+| **Éviter** | supprimer la cause | étude du sol et fondation adaptée, 8 k€ |
+| **Réduire** | baisser la probabilité ou l'impact | bâches contre la pluie, 3 k€ |
+| **Transférer** | faire payer un autre, contre un prix connu | garantie sur le fournisseur, 12 k€ |
+| **Accepter** | ne rien faire, et garder une réserve | hausse du prix de l'acier |
+
+Pour comparer, on calcule le coût moyen de chaque choix. Il contient le prix de la réponse $C$, payé à coup sûr, et le coût moyen de ce qui reste :
+
+$$K = C + P' \times I'$$
+
+$P'$ et $I'$ sont la probabilité et l'impact **après** la réponse.
+
+![Arbre de décision du fournisseur unique : rester seul coûte 45 k€ en moyenne, prendre la garantie coûte 16 k€](img/risques-arbre.svg)
+
+**Ce que cela représente.**
+
+- **Données.** La garantie coûte 12 k€. Si le fournisseur fait défaut, il reste une franchise de 8 k€ à payer.
+- **Résultat.** $K = 12 + 0{,}5 \times 8 = 16$ k€, contre 45 k€ sans garantie.
+- **Interprétation.** La garantie fait gagner 29 k€ en moyenne. Surtout, le pire cas passe de 90 à 20 k€.
+
+Une réponse un peu plus chère que l'EMV peut rester un bon choix, quand elle évite un coût que l'entreprise ne pourrait pas payer. C'est la raison d'être des assurances.
+
+## Règle 4 : chercher les risques qui arrivent ensemble
+
+Cette règle évite la mauvaise surprise d'un mois où tout tombe en même temps. Deux risques sont **liés** quand ils ont une cause commune, ou quand l'un rend l'autre plus probable.
+
+Sur le chantier, si l'autorisation arrive avec deux mois de retard, le béton se coule en hiver. La pluie devient plus probable. La probabilité des deux ensemble utilise la probabilité de $B$ **sachant que** $A$ est arrivé, notée $P_A(B)$ :
+
+$$P(A \cap B) = P(A) \times P_A(B)$$
+
+![Autorisation et météo : 21 % de chances d'arriver ensemble au lieu de 15 %, et un coût de 97 k€ au lieu de 72](img/risques-correlation.svg)
+
+**Ce que cela représente.**
+
+- **Données.** $P(A) = 0{,}3$ pour l'autorisation. La météo a une probabilité de 0,5, qui monte à 0,7 si l'autorisation est en retard.
+- **Résultat.** $P(A \cap B) = 0{,}3 \times 0{,}7 = 0{,}21$, contre 0,15 si les risques étaient indépendants.
+- **Interprétation.** Les deux ennuis ensemble coûtent aussi plus que leur somme. Il faut réorganiser tout le planning : 25 k€ de plus.
+
+Pour trouver les liens, on demande pour chaque paire de gros risques : « même fournisseur, même saison, même équipe ? »
+
+## Règle 5 : séparer deux réserves, et dire leurs chances de suffire
+
+Cette règle évite de confondre l'argent du projet et celui de la direction. Le budget se construit par étages, comme dans le cours [PMBOK](../fil-1-predictif/pmbok.md) :
+
+$$\text{ligne de base} = \text{coût prévu} + \text{réserve pour imprévus}$$
+
+$$\text{budget total} = \text{ligne de base} + \text{réserve de gestion}$$
+
+- **La réserve pour imprévus** paie les risques de la liste. Le chef de projet la dépense lui-même.
+- **La réserve de gestion** est pour l'inconnu. Seule la direction l'ouvre.
+
+![Budget par étages : 1 225 k€ de coût prévu, 55 k€ de réserve pour imprévus, 65 k€ de réserve de gestion, soit 1 345 k€](img/risques-cascade.svg)
+
+**Sur le graphe.**
+
+- **Barre orange.** 55 k€ : la somme des EMV qui restent après les réponses, arrondie.
+- **Barre violette.** 65 k€, choisis par la direction : environ 5 % de la ligne de base.
+- **Interprétation.** Un ennui de la liste payé avec la réserve orange ne change pas la ligne de base. Le projet n'est pas en dépassement.
+
+La somme des EMV est une moyenne. Elle ne suffit donc qu'environ **une fois sur deux**. Pour connaître les chances d'une réserve, on examine toutes les combinaisons de risques : c'est le programme de l'exemple.
+
+## Règle 6 : surveiller un signal, pas une inquiétude
+
+Cette règle évite d'apprendre le problème quand il est là. Chaque risque accepté reçoit un **déclencheur** : un signal que l'on peut mesurer, avec une date et une action décidée d'avance.
+
+![Revue du mois 7 : le risque sur l'acier passe de 9 à 15 k€ ; son déclencheur est un indice à +10 % ; l'autorisation et la météo ont aussi le leur](img/risques-trigger.svg)
+
+**Sur le schéma.**
+
+- **À gauche.** La probabilité de la hausse de l'acier passe de 0,3 à 0,5 : son coût moyen monte à 15 k€.
+- **En violet.** Le signal : l'indice du prix de l'acier. L'action : commander tout de suite.
+- **Interprétation.** Regarder un indice prend cinq minutes par mois. La décision est déjà prise : personne ne perd deux semaines à en discuter.
+
+Une fois par mois, l'équipe relit le registre. Elle ferme les risques passés, ajoute les nouveaux, et refait la somme des EMV.
+
+## Tableau des symboles et des termes
+
+| Symbole ou terme | Signification | Exemple du chantier |
+|---|---|---|
+| Risque | ennui possible, connu et écrit | fournisseur unique |
+| Registre | liste vivante des risques, avec un responsable par ligne | 8 lignes au départ |
+| $P$, $I$ | probabilité, impact (coût si le risque arrive) | 0,5 et 90 k€ |
+| EMV | coût moyen d'un risque : $P \times I$ | 45 k€ |
+| $E$ | somme des EMV du registre | 119 k€ |
+| $C$, $K$ | prix d'une réponse, coût moyen total de ce choix | 12 et 16 k€ |
+| $P_A(B)$ | probabilité de $B$ quand $A$ est arrivé | 0,7 |
+| Franchise | part qui reste à payer malgré une garantie | 8 k€ |
+| Risque résiduel | ce qui reste après la réponse | 4 k€ pour le fournisseur |
+| Réserve pour imprévus | argent du projet pour les risques de la liste | 55 k€ |
+| Réserve de gestion | argent de la direction pour l'inconnu | 65 k€ |
+| Déclencheur | signal mesurable qui lance une action | indice de l'acier à +10 % |
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    A["Estimation<br/>coûts de base,<br/>unités chiffrées"] --> C["Risques et incertitudes<br/>registre, EMV,<br/>réserves"]
-    B["EVM — valeur acquise<br/>PV, EV, AC,<br/>EAC"] --> C
-    C --> D["Portefeuille de projets<br/>consolider les réserves,<br/>arbitrer"]
-    C --> E["PMBOK<br/>domaine « risques »"]
+    E["Estimation<br/>les petits écarts"] --> R["Risques<br/>les gros ennuis"]
+    V["Valeur acquise<br/>le suivi des coûts"] --> R
+    R --> P["Portefeuille<br/>partager les réserves"]
+    R --> B["PMBOK<br/>domaine risques"]
 ```
 
-Le chapitre s'appuie sur les deux maillons précédents. L'[estimation](estimation.md) fournit les unités et les bases de chiffrage : un impact se chiffre en k€ avec les mêmes prix que le devis. Un impact en jours se convertit en k€ avec le coût du jour de retard, pénalités comprises.
+Les deux cours précédents préparent celui-ci :
 
-L'[EVM — valeur acquise](evm.md) fournit le contrôle dans le temps. Une fois la réserve intégrée à la ligne de base, un risque déclenché et payé dessus ne crée pas de CV structurel. Si les indices CPI et SPI se dégradent *malgré* la réserve, l'exposition avait été sous-estimée.
+- **[Estimation](estimation.md).** Sa réserve couvre les petits écarts de chaque lot. Le registre ajoute les ennuis qui arrivent ou n'arrivent pas.
+- **[Valeur acquise](evm.md).** Si l'indice de coût baisse alors que la réserve est intacte, le problème n'est pas dans la liste : il faut chercher ailleurs.
 
-Dans la suite du fil, le registre devient un objet de gouvernance. Le [Portefeuille de projets](portefeuille.md) consolide les expositions : deux projets portant chacun 100 k€ d'EMV ne bloquent pas 200 k€ de trésorerie si leurs risques sont indépendants.
-
-Enfin, le [PMBOK et domaines de pratique](../fil-1-predictif/pmbok.md) rattache ce chapitre à son domaine de performance « incertitude » : le registre, les réserves et les réponses y sont des pratiques standard à adapter, pas à réciter.
+Puis les risques remontent d'un étage. Dans le [portefeuille](portefeuille.md), plusieurs projets partagent leurs réserves : ils ont rarement tous des ennuis la même année.
 
 # Exemple travaillé
 
-Chantier d'extension d'un entrepôt logistique : 10 mois, estimation de base 1 200 k€ (gros œuvre, charpente métallique, couverture, quais, réseaux). Huit risques ont été identifiés en revue de lancement : fournisseur unique de charpente, autorisation d'exploitation, sol, météo, départ du chef de chantier, prix de l'acier, livraison du pont roulant, coordination des réseaux.
+Une entreprise agrandit son entrepôt : 10 mois de chantier, 1 200 k€ de travaux.
 
-**Étape 1 — Identifier.** La revue de lancement réunit le chef de projet, la conduite de travaux, les achats et l'exploitation. Chaque menace est formulée en « si… alors… » et rattachée à sa cause (voir la grille de la règle 1).
+**Étape 1, lister et chiffrer.** Le chef de projet réunit les travaux, les achats et les futurs utilisateurs. Ils trouvent huit risques :
 
-**Étape 2 — Évaluer.** Chaque ligne reçoit $P$ et $I$ sur la grille 3 × 3, puis sa criticité $P \times I$. Le tableau de la règle 2 donne l'exposition brute : 119 k€ d'EMV cumulé, avec R1 (45 k€) largement au-dessus du lot.
+| N° | Risque | $P$ | $I$ (k€) | EMV (k€) |
+|---|---|---|---|---|
+| R1 | Fournisseur unique de charpente défaillant | 0,5 | 90 | 45 |
+| R2 | Autorisation en retard de deux mois | 0,3 | 60 | 18 |
+| R3 | Sol trop mou, découvert en creusant | 0,1 | 150 | 15 |
+| R4 | Pluie pendant le coulage du béton | 0,5 | 20 | 10 |
+| R5 | Départ du chef de chantier | 0,3 | 40 | 12 |
+| R6 | Hausse du prix de l'acier | 0,3 | 30 | 9 |
+| R7 | Pont roulant livré en retard | 0,1 | 40 | 4 |
+| R8 | Erreur dans les réseaux électriques | 0,3 | 20 | 6 |
 
-**Étape 3 — Répondre.** Les quatre réponses de la règle 3 sont posées et chiffrées :
+Le total vaut 119 k€.
 
-- éviter R3 (radier, 8 k€) ;
-- réduire R4 et R5 (bâches 3 k€, doublure 2 k€) ;
-- transférer R1 (prime 12 k€, franchise 8 k€, EMV résiduel $0{,}50 \times 8 = 4$ k€) ;
-- accepter R2, R6, R7 et R8.
+**Étape 2, répondre.** On traite les plus gros, et ceux qui ont une réponse bon marché :
 
-Le coût total des actions vaut $8 + 3 + 2 + 12 = 25$ k€. L'exposition résiduelle est la somme des EMV qui restent :
+| Risque | Réponse | Prix (k€) | Après la réponse | EMV restante (k€) |
+|---|---|---|---|---|
+| R1 | transférer : garantie | 12 | $0{,}5 \times 8$ | 4 |
+| R3 | éviter : étude et fondation adaptée | 8 | supprimé | 0 |
+| R4 | réduire l'impact : bâches | 3 | $0{,}5 \times 12$ | 6 |
+| R5 | réduire la probabilité : former un remplaçant | 2 | $0{,}15 \times 40$ | 6 |
+| R2, R6, R7, R8 | accepter et surveiller | 0 | inchangé | 37 |
 
-$$\text{EMV résiduel} = 4 + 18 + 6 + 6 + 9 + 4 + 6 = 53\ \text{ k€}$$
+Les réponses coûtent 25 k€. Le total des EMV passe de 119 à 53 k€ : on a payé 25 pour en éviter 66.
 
-**Étape 4 — Dimensionner les réserves.** La réserve pour imprévus vaut 53 k€, arrondie à 55 k€, dans la ligne de base :
+**Étape 3, fixer les réserves.** On arrondit 53 à 55 k€. La ligne de base vaut $1\,200 + 25 + 55 = 1\,280$ k€. La direction ajoute 65 k€, pour un budget total de 1 345 k€.
 
-$$\text{ligne de base} = 1\,200 + 25 + 55 = 1\,280\ \text{ k€}$$
-
-La direction place 65 k€ de réserve de gestion (environ 5 %) au-dessus de la ligne de base, comme dans la cascade de la règle 5 :
-
-$$\text{budget autorisé} = 1\,280 + 65 = 1\,345\ \text{ k€}$$
-
-**Étape 5 — Tester par la simulation.** La somme des EMV donne la moyenne. La simulation de Monte-Carlo donne la distribution, donc le besoin de trésorerie au P90 :
+**Étape 4, calculer les chances.** Après les réponses, il reste sept risques. Chacun arrive ou n'arrive pas : il y a $2^7 = 128$ combinaisons. Le programme les examine toutes, en supposant les risques indépendants. Changez la liste pour votre projet :
 
 ```python run
-import random
-random.seed(42)
+from itertools import product
 
-# Registre brut : (nom, probabilité, impact k€)
-BRUT = [("R1 fournisseur", 0.50, 90), ("R2 autorisation", 0.30, 60),
-        ("R3 sol", 0.10, 150), ("R4 météo", 0.50, 20), ("R5 équipe", 0.30, 40),
-        ("R6 acier", 0.30, 30), ("R7 livraison", 0.10, 40), ("R8 réseaux", 0.30, 20)]
-# Après réponses : R1 réduit à la franchise, R3 supprimé, R4 impact 12, R5 probabilité 0,15
-POST = [("R1 franchise", 0.50, 8), ("R2 autorisation", 0.30, 60), ("R4 météo", 0.50, 12),
-        ("R5 équipe", 0.15, 40), ("R6 acier", 0.30, 30), ("R7 livraison", 0.10, 40),
-        ("R8 réseaux", 0.30, 20)]
-DRAWS = 50000
-PLANNING_SHOCK = 25.0   # décompression du planning si R2 et R4 tombent ensemble (k€)
+# (probabilité, impact en k€) après les réponses
+risks = [(0.5, 8), (0.3, 60), (0.5, 12), (0.15, 40),
+         (0.3, 30), (0.1, 40), (0.3, 20)]
 
 
-def percentile(totals, p):
-    return totals[int(p / 100 * (len(totals) - 1))]
+def chances(reserve):
+    """Probabilité que le coût des risques reste dans la réserve."""
+    total = 0
+    for arrived in product([False, True], repeat=len(risks)):
+        weight, cost = 1, 0
+        for (p, impact), yes in zip(risks, arrived):
+            weight *= p if yes else 1 - p
+            cost += impact if yes else 0
+        if cost <= reserve:
+            total += weight
+    return total
 
 
-def simulate(risks, correlated=False):
-    totals = []
-    for _ in range(DRAWS):
-        cost = {name: (impact if random.random() < p else 0.0) for name, p, impact in risks}
-        if correlated:
-            if cost.get("R1 fournisseur", 0) > 0 and random.random() < 0.4:
-                cost["R6 acier"] = 50.0          # défaillance → marché tendu, acier +25 %
-            if cost["R2 autorisation"] > 0 and cost["R4 météo"] > 0:
-                cost["R2 autorisation"] += PLANNING_SHOCK
-        totals.append(sum(cost.values()))
-    totals.sort()
-    return (sum(totals) / DRAWS, percentile(totals, 50),
-            percentile(totals, 90), percentile(totals, 99))
-
-
-for label, risks, corr in [("Registre brut          ", BRUT, False),
-                           ("Registre brut corrélé   ", BRUT, True),
-                           ("Après réponses          ", POST, False),
-                           ("Après réponses, corrélé ", POST, True)]:
-    mean, p50, p90, p99 = simulate(risks, corr)
-    print(f"{label} EMV {mean:6.1f} | P50 {p50:6.1f} | P90 {p90:6.1f} | P99 {p99:6.1f}")
+print(f"coût moyen : {sum(p * i for p, i in risks):.0f} k€")
+for reserve in (55, 100, 120):
+    print(f"réserve {reserve} k€ : {100 * chances(reserve):.0f} %")
 ```
 
-Avec 50 000 tirages, les valeurs ne bougent que de quelques k€ d'une graine à l'autre. On obtient :
+Avec 55 k€, le chef de projet ne demandera rien à la direction dans 56 cas sur 100. Avec les deux réserves, 120 k€, les chances montent à 95 %.
 
-| Registre | Moyenne (k€) | P50 | P90 | P99 |
-|---|---|---|---|---|
-| Brut | ≈ 119 | ≈ 110 | ≈ 210 | ≈ 330 |
-| Brut, corrélé (R1 entraîne l'acier) | ≈ 131 | ≈ 130 | ≈ 245 | ≈ 350 |
-| Après réponses | ≈ 53 | ≈ 50 | ≈ 108 | ≈ 150 |
-| Après réponses, corrélé (R2 × R4) | ≈ 57 | ≈ 50 | ≈ 120 | ≈ 167 |
+**Étape 5, suivre.** Voici ce qui s'est passé :
 
-**Ce que cela représente.**
+![Frise du chantier : sol traité au mois 2, garantie au mois 3, nouveau risque au mois 4, pluie au mois 5 pour 12 k€, autorisation obtenue au mois 6, acier plus cher au mois 9 pour 18 k€](img/risques-frise.svg)
 
-- **Données.** Les registres brut et résiduel, avec ou sans corrélation, tirés 50 000 fois.
-- **Méthode.** On compare les P90 : $\text{P90}_{\text{brut}} \approx 210$ k€ contre $\text{P90}_{\text{après}} \approx 108$ k€.
-- **Résultat.** La moyenne simulée après réponses retrouve l'EMV calculé à l'étape 3 : $\approx 53$ k€.
-- **Interprétation.** Les 25 k€ d'actions divisent le P90 par deux : c'est le prix de la sérénité, rentable en espérance.
+**Sur le schéma.**
 
-La corrélation épaissit la queue (P90 de 108 à 120) en changeant peu la moyenne (de 53 à 57), comme la règle 4 l'annonçait.
+- **Mois 4.** Un risque nouveau apparaît : il manque des transporteurs. Le registre s'ouvre donc aussi en cours de route.
+- **Mois 5 et 9.** Deux risques arrivent et coûtent 12 et 18 k€.
+- **Interprétation.** La réserve a payé 30 k€ sur 55. Les 25 k€ restants sont rendus : une réserve n'est pas un budget à finir.
 
-**Étape 6 — Suivre sur dix mois.** Le registre vit avec le chantier : des réponses contractées, un risque déclenché, un nouveau risque ouvert, un classement qui bouge.
-
-![Frise des dix mois du chantier : R3 évité au mois 2, R1 transféré au mois 3, un nouveau risque (transporteurs) au mois 4, R4 météo déclenché au mois 5 (12 k€ sur la réserve), R2 clos au mois 6, R6 qui monte au mois 7, surcoût acier de 18 k€ au mois 9, réception au mois 10 avec 9 risques clos](img/risques-frise.svg)
-
-Le pointage mensuel du registre donne la série suivante : nombre de risques ouverts, nombre de risques clos depuis le lancement, EMV des risques ouverts.
-
-| Mois | M1 | M2 | M3 | M4 | M5 | M6 | M7 | M8 | M9 | M10 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Ouverts | 8 | 7 | 7 | 8 | 7 | 6 | 6 | 3 | 2 | 0 |
-| Clos (cumul) | 0 | 1 | 1 | 1 | 2 | 3 | 3 | 6 | 7 | 9 |
-| EMV ouverts (k€) | 119 | 94 | 53 | 62 | 56 | 38 | 44 | 30 | 24 | 0 |
-
-On vérifie les étapes une à une :
-
-- **Mois 2.** R3 est évité et clos, puis R4 et R5 sont réduits : $119 - 15 - 4 - 6 = 94$ k€.
-- **Mois 3.** R1 est transféré ; il reste au registre pour sa franchise : $94 - 45 + 4 = 53$ k€.
-- **Mois 4.** Un risque nouveau apparaît (tension sur les transporteurs, EMV 9 k€) : $53 + 9 = 62$ k€.
-- **Mois 5 à 7.** R4 se déclenche puis est clos ($-6$), R2 est clos ($-18$), R6 est re-noté ($+6$) : $62 - 6 - 18 + 6 = 44$ k€.
-- **Mois 8 à 10.** La charpente est montée (R1 clos), R5 et R7 sont clos, puis R8, puis R6 et les transporteurs : $44 - 4 - 6 - 4 = 30$, puis $24$, puis $0$.
-
-Le registre doit donc s'ouvrir en cours de route, pas seulement au lancement.
-
-En fin de chantier, la réserve pour imprévus a été consommée de 12 k€ (météo, mois 5) et de 18 k€ (surcoût acier, mois 9). On a dépensé $12 + 18 = 30$ k€ sur 55 : le reliquat de 25 k€ est restitué, car une réserve n'est pas un budget à dépenser.
-
-![Graphe exact du suivi des risques sur 10 mois : barres bleues des risques ouverts (8 au mois 1, 0 au mois 10), ligne verte des risques clos cumulés (0 → 9) et ligne orange de l'EMV des risques ouverts (119 → 0 k€, avec les remontées des mois 4 et 7)](img/risques-suivi-10mois.svg)
+![Le registre mois par mois : les risques ouverts passent de 8 à 0, et la somme des EMV de 119 à 0 k€, avec deux remontées aux mois 4 et 7](img/risques-suivi-10mois.svg)
 
 **Sur le graphe.**
 
-- **Ligne orange.** Elle part de 119 k€ et descend par paliers qui sont exactement les événements de la frise.
-- **Remontées.** Deux accidents sur la descente : $+9$ k€ au mois 4 (transporteurs) et $+6$ k€ au mois 7 (R6).
-- **Barres et ligne verte.** Elles racontent la même histoire par les effectifs : 8 risques ouverts au départ, 9 clos à la réception.
-- **Interprétation.** Un registre vivant se lit à sa pente : il doit descendre, et chaque remontée doit avoir une cause écrite au registre.
+- **Ligne orange.** La somme des EMV des risques encore ouverts.
+- **Deux remontées.** Le nouveau risque du mois 4 (+9 k€) et l'acier au mois 7 (+6 k€).
+- **Interprétation.** La ligne doit descendre. Si elle monte, la raison est écrite dans le registre.
 
 # Pièges classiques
 
-> **Piège classique** : chiffrer l'impact au coût direct seulement, en oubliant ce que le retard entraîne. R2, « autorisation retardée », chiffrée 60 k€ de surcoûts directs, paraît couverte par la réserve.
+> **Piège classique** : oublier ce que le retard entraîne.
 >
-> Mais le scénario combiné de la règle 4 ajoute 25 k€ de décompression du planning : le sinistre réel vaut 97 k€.
+> **Copie fautive.** « Si la pièce casse, elle coûte 12 k€. Avec une probabilité de 0,2, l'EMV vaut 2,4 k€. »
 >
-> Moyen de détection : pour chaque impact, demander « que se passe-t-il *ensuite* ? » (pénalités, décompression, équipes en attente) et chiffrer la chaîne, pas seulement le premier maillon.
+> **Diagnostic.** La pièce met 10 jours à arriver, et chaque jour d'arrêt coûte 2,5 k€. Le vrai impact vaut 37 k€, et l'EMV 7,4.
+>
+> **Correction.** Pour chaque risque, on demande : « et ensuite ? » L'exercice 3 fait le calcul.
 
-> **Piège n°2** : additionner les EMV de risques corrélés comme s'ils étaient indépendants, et croire la queue couverte. Après réponses, la somme des EMV (53 k€) donne une réserve de 55 k€.
+> **Piège n°2** : croire que la somme des EMV protège le projet.
 >
-> Mais au P90 corrélé, le besoin simulé monte à environ 120 k€ : la couverture totale ($55 + 65 = 120$ k€) tombe juste, sans marge.
+> **Copie fautive.** « La réserve couvre tous les risques : elle vaut exactement leur somme. »
 >
-> Moyen de détection : simuler, ne pas seulement sommer ; et lister les causes communes entre risques (marché, saison, même fournisseur, même équipe).
+> **Diagnostic.** 55 k€ ne suffisent que 56 fois sur 100. Le seul retard d'autorisation coûte 60 k€.
+>
+> **Correction.** On annonce la réserve avec ses chances de suffire, et on choisit le niveau avec la direction.
 
-> **Piège n°3** : traiter la réserve comme un budget à dépenser. À mi-chantier, il reste 25 k€ de réserve, et une équipe en profite pour anticiper des achats hors périmètre.
+> **Piège n°3** : dépenser la réserve parce qu'elle est là.
 >
-> Contre-exemple chiffré : un aménagement de bureaux de 15 k€ consomme $15 / 55 \approx 27\,\%$ de la provision, pour un EMV évité nul. Le jour où le scénario combiné à 97 k€ tombe, il manque exactement ces 15 k€.
+> **Copie fautive.** « Il reste 25 k€ de réserve, on en profite pour refaire les bureaux. »
 >
-> Moyen de détection : toute dépense de réserve doit citer une ligne du registre, sinon elle remonte comme alerte de gouvernance.
+> **Diagnostic.** Les bureaux ne sont pas un risque de la liste. Si l'acier monte le mois suivant, l'argent manquera.
+>
+> **Correction.** Chaque dépense de la réserve cite une ligne du registre.
+
+> **Piège n°4** : écrire une crainte au lieu d'un risque.
+>
+> **Copie fautive.** « Risque n° 3 : problèmes de qualité. »
+>
+> **Diagnostic.** On ne peut ni chiffrer, ni surveiller, ni confier cette ligne à quelqu'un.
+>
+> **Correction.** « Si le fournisseur change d'acier sans prévenir, alors les soudures fissurent et 40 pièces sont à refaire. »
+
+> **Piège n°5** : payer une réponse plus chère que le risque.
+>
+> **Copie fautive.** « Le pont roulant peut arriver en retard : on en loue un autre pour 15 k€. »
+>
+> **Diagnostic.** L'EMV vaut 4 k€ et le pire cas 40 k€, que les réserves peuvent payer. La location coûte presque quatre fois le risque.
+>
+> **Correction.** On accepte, et on surveille la date de livraison.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Noter et chiffrer un sous-registre
+## Exercice 1 — Classer quatre risques
 
-Le sous-projet « voirie et réseaux » du chantier a identifié quatre risques :
+**Difficulté : 1/5**
 
-- (A) déviation provisoire non prévue, P = 0,30, impact 40 k€ ;
-- (B) contre-ordre du gestionnaire de réseau, P = 0,20, impact 60 k€ ;
-- (C) pluies sur la couche de forme, P = 0,50, impact 10 k€ ;
-- (D) erreur de relevé des réseaux existants, P = 0,10, impact 80 k€.
+Pour les travaux de voirie, l'équipe a trouvé quatre risques :
 
-1. Calculez la criticité de chaque risque.
-2. Classez-les et dites lesquels exigent une réponse planifiée (criticité ≥ 10 k€).
-3. Calculez l'EMV cumulé et proposez la réserve pour imprévus du sous-projet.
+| Risque | $P$ | $I$ (k€) |
+|---|---|---|
+| A, déviation non prévue | 0,3 | 40 |
+| B, refus du gestionnaire de réseau | 0,2 | 60 |
+| C, pluie sur la couche de base | 0,5 | 10 |
+| D, plan des réseaux faux | 0,1 | 80 |
 
-**Solution**
-
-$$A = 0{,}30 \times 40 = 12\ \text{ k€} \qquad B = 0{,}20 \times 60 = 12\ \text{ k€}$$
-
-$$C = 0{,}50 \times 10 = 5\ \text{ k€} \qquad D = 0{,}10 \times 80 = 8\ \text{ k€}$$
-
-Classement : A et B ex æquo (12 k€), puis D (8 k€), puis C (5 k€). A et B dépassent le seuil de 10 k€ : ils exigent une réponse planifiée. Par exemple, on réserve la déviation par contrat dès le lancement, et on ouvre tout de suite le dialogue avec le gestionnaire de réseau.
-
-D et C se surveillent, avec un déclencheur chacun. L'EMV cumulé vaut :
-
-$$\text{EMV cumulé} = 12 + 12 + 5 + 8 = 37\ \text{ k€}$$
-
-Réserve proposée : 40 k€, arrondie au multiple de 5 au-dessus. Pour un sous-projet de l'ordre de 300 k€, cela représente $37 / 300 \approx 12\,\%$ : c'est élevé, mais cohérent, car la voirie concentre les aléas de réseau.
-
-::: demonstration
-
-**Données.** Quatre risques : $(P, I) = (0{,}30\,;\,40)$, $(0{,}20\,;\,60)$, $(0{,}50\,;\,10)$, $(0{,}10\,;\,80)$, en k€.
-
-**On cherche.** La criticité de chaque risque et l'EMV cumulé.
-
-**Raisonnement.** Démonstration directe : on applique la définition $\text{EMV} = P \times I$ à chaque ligne, puis on utilise la linéarité de l'espérance pour la somme.
-
-Pour A, on multiplie la probabilité par l'impact :
-
-$$\text{EMV}_A = 0{,}30 \times 40 = 12$$
-
-On fait de même pour B :
-
-$$\text{EMV}_B = 0{,}20 \times 60 = 12$$
-
-Puis pour C :
-
-$$\text{EMV}_C = 0{,}50 \times 10 = 5$$
-
-Puis pour D :
-
-$$\text{EMV}_D = 0{,}10 \times 80 = 8$$
-
-L'espérance d'une somme est la somme des espérances, même si les risques ne sont pas indépendants :
-
-$$\text{EMV}_{\text{total}} = 12 + 12 + 5 + 8 = 37$$
-
-**Conclusion.** A et B valent 12 k€ (réponse planifiée), D vaut 8 k€ et C 5 k€ (surveillance) ; l'EMV cumulé vaut 37 k€, d'où une réserve de 40 k€.
-
-:::
-
-```python run
-risks = {"A": (0.30, 40), "B": (0.20, 60), "C": (0.50, 10), "D": (0.10, 80)}
-THRESHOLD = 10  # k€
-emv = {name: p * impact for name, (p, impact) in risks.items()}
-for name, value in sorted(emv.items(), key=lambda item: -item[1]):
-    action = "réponse planifiée" if value >= THRESHOLD else "surveillance"
-    print(f"{name} : EMV = {value:.0f} k€ -> {action}")
-print(f"EMV cumulé = {sum(emv.values()):.0f} k€")
-```
-
-![Exercice 1 : barres de criticité triées — A 12 k€, B 12 k€, D 8 k€, C 5 k€ — avec le seuil de réponse planifiée à 10 k€ ; seules les barres A et B le dépassent](img/risques-ex1-graphe.svg)
-
-**Sur le graphe.**
-
-- **Barres orange.** A et B franchissent la ligne du seuil à 10 k€ : elles justifient des actions budgétées.
-- **Poids.** À elles seules, elles portent $24 / 37 \approx 65\,\%$ de l'exposition du sous-projet.
-- **Interprétation.** Les barres vertes (D et C) restent sous le seuil : on les accepte, avec un déclencheur, car une barre verte peut passer orange si $P$ ou $I$ bouge.
-
-## Exercice 2 — Transférer, réduire ou accepter un risque de pénalités
-
-Le pont roulant du chantier (risque R7 dans une version antérieure du registre) expose le projet à des pénalités de retard : P = 0,25, impact 200 k€. Trois options :
-
-- (a) accepter ;
-- (b) souscrire une assurance retard, prime 20 k€, franchise 40 k€ ;
-- (c) imposer des pénalités au fournisseur et réserver un fournisseur de secours, pour un coût fixe de 25 k€, ce qui fait tomber P à 0,05.
-
-1. Calculez l'EMV de l'option (a).
-2. Calculez le coût espéré des options (b) et (c).
-3. Quelle option retenez-vous ? Que reste-t-il comme risque résiduel ?
+1. Calculer l'EMV de chaque risque et les classer.
+2. Calculer la somme des EMV.
+3. L'entreprise prépare une réponse à partir de 10 k€ d'EMV. Pour quels risques ?
+4. Le risque D est sous ce seuil. Faut-il l'oublier ?
 
 **Solution**
 
-$$\text{(a) accepter : } \text{EMV} = 0{,}25 \times 200 = 50\ \text{ k€}$$
+1. A : 12 k€, B : 12 k€, D : 8 k€, C : 5 k€.
 
-$$\text{(b) transférer : } 20 + 0{,}25 \times 40 = 30\ \text{ k€}$$
+2. $E = 12 + 12 + 5 + 8 = 37$ k€.
 
-$$\text{(c) réduire : } 25 + 0{,}05 \times 200 = 35\ \text{ k€}$$
+3. A et B.
 
-On retient (b) : 30 k€, contre 35 k€ pour (c) et 50 k€ pour accepter. Le transfert économise 20 k€ d'espérance par rapport à l'acceptation. Surtout, il écrase le sinistre de 200 k€, qui aurait dépassé à lui seul la réserve de gestion du chantier (65 k€).
+4. Non. S'il arrive, il coûte 80 k€, plus de deux fois la somme des EMV. On le surveille, et on cherche une vérification bon marché : un sondage avant de creuser.
 
-Le risque résiduel est la franchise : 40 k€ en cas de sinistre, soit un EMV de $0{,}25 \times 40 = 10$ k€. Une ligne « R7 résiduel » reste donc au registre, couverte par la réserve pour imprévus.
-
-::: demonstration
-
-**Données.** $P = 0{,}25$, $I = 200$ k€ ; (b) prime 20, franchise 40 ; (c) coût fixe 25, nouvelle probabilité $0{,}05$.
-
-**On cherche.** Le coût espéré de chaque option.
-
-**Raisonnement.** Démonstration directe : le coût d'une option est un coût certain plus l'espérance du coût aléatoire qui reste.
-
-Pour (a), aucun coût certain ; il reste tout l'impact :
-
-$$C_a = 0{,}25 \times 200 = 50$$
-
-Pour (b), on paye la prime ; en cas de sinistre, il ne reste que la franchise :
-
-$$C_b = 20 + 0{,}25 \times 40 = 20 + 10 = 30$$
-
-Pour (c), on paye le coût fixe ; le sinistre reste entier, mais devient rare :
-
-$$C_c = 25 + 0{,}05 \times 200 = 25 + 10 = 35$$
-
-On compare les trois coûts espérés :
-
-$$C_b = 30 < C_c = 35 < C_a = 50$$
-
-**Conclusion.** L'option (b) est la moins chère en espérance (30 k€) et laisse un risque résiduel de 40 k€, d'EMV 10 k€.
-
-:::
-
-```python run
-P, IMPACT = 0.25, 200
-options = {
-    "(a) accepter": P * IMPACT,
-    "(b) transférer": 20 + P * 40,
-    "(c) réduire": 25 + 0.05 * IMPACT,
-}
-for name, cost in sorted(options.items(), key=lambda item: item[1]):
-    print(f"{name} : coût espéré = {cost:.0f} k€")
-print(f"EMV résiduel de la franchise = {P * 40:.0f} k€")
-```
-
-![Exercice 2 : comparaison des trois options — accepter 50 k€, réduire 35 k€, transférer 30 k€ ; la barre verte du transfert est la moins chère en espérance et supprime le sinistre de 200 k€](img/risques-ex2-graphe.svg)
+![Exercice 1 : les quatre risques triés, A et B à 12 k€ au-dessus du seuil de 10 k€, D à 8 k€ et C à 5 k€ en dessous](img/risques-ex1-graphe.svg)
 
 **Sur le graphe.**
 
-- **Classement.** Le transfert (30 k€, en vert) gagne contre la réduction (35 k€) et l'acceptation (50 k€).
-- **Attention.** Ces nombres sont des *espérances*, pas des coûts certains. L'option (a) coûte 0 k€ dans trois tirages sur quatre et 200 k€ sinon ; l'option (b) coûte 20 k€ à coup sûr.
-- **Interprétation.** C'est l'écart entre une moyenne et une queue de distribution, vu à la règle 4. Le sinistre de 200 k€ dépasse la capacité des réserves : cela départage le transfert, même si la réduction n'était pas loin en espérance.
+- **Barres orange.** Les deux risques qui dépassent le seuil portent 65 % du total.
+- **Interprétation.** Le seuil sert à choisir par quoi commencer. Il ne dit pas que les autres risques sont sans danger.
 
-## Exercice 3 — Arbitrer les réserves face au scénario combiné (exercice pivot : décision)
+## Exercice 2 — Accepter, transférer ou réduire
 
-Après réponses, le registre du chantier vaut 53 k€ d'EMV. La ligne de base est de 1 280 k€, dont 55 k€ de réserve pour imprévus, et la direction a placé 65 k€ de réserve de gestion.
+**Difficulté : 2/5**
 
-La simulation donne, après réponses : P90 ≈ 108 k€ (risques supposés indépendants) et P90 ≈ 120 k€ avec la corrélation R2 × R4 ; le P99 approche 150 k€. Un membre du comité propose de ramener la réserve de gestion à 45 k€ pour financer un autre projet.
+Un retard de livraison a une probabilité de 0,25 et déclencherait 200 k€ de pénalités. Trois choix :
 
-1. Quelle couverture totale offrent les deux réserves aujourd'hui ? Et si la gestion tombait à 45 k€ ?
-2. La couverture actuelle tient-elle au P90 indépendant ? au P90 corrélé ? au P99 ?
-3. Décidez : garder 65 k€ de gestion, les ramener à 45 k€, ou les monter ; et dites ce que les réserves ne couvriront jamais.
+- **(a)** accepter ;
+- **(b)** s'assurer : prime de 20 k€, franchise de 40 k€ ;
+- **(c)** réserver un second fournisseur : 25 k€, et la probabilité tombe à 0,05.
+
+1. Calculer le coût moyen de chaque choix.
+2. Calculer le pire cas de chaque choix.
+3. Que choisir ? Que reste-t-il dans le registre ?
 
 **Solution**
 
-1. Aujourd'hui, la couverture vaut $55 + 65 = 120$ k€. Avec une gestion à 45 k€, elle tomberait à $55 + 45 = 100$ k€.
-2. Au P90 indépendant (≈ 108 k€), la couverture actuelle tient avec 12 k€ de marge ; la version à 100 k€ ne tient pas (découvert de 8 k€). Au P90 corrélé (≈ 120 k€), la couverture actuelle tombe *juste*, sans marge. Au P99 (≈ 150 k€), aucune des deux ne tient.
-3. Décision : **garder les 65 k€ de gestion**, sans chercher à couvrir le P99 par de l'argent dormant.
+| Choix | Coût moyen (k€) | Pire cas (k€) |
+|---|---|---|
+| (a) | $0{,}25 \times 200 = 50$ | 200 |
+| (b) | $20 + 0{,}25 \times 40 = 30$ | $20 + 40 = 60$ |
+| (c) | $25 + 0{,}05 \times 200 = 35$ | $25 + 200 = 225$ |
 
-Monter la gestion à 85 k€ pour viser le P99 immobiliserait 20 k€ de plus en permanence, pour un événement rare. Une décision de périmètre réduit mieux le sinistre lui-même : phaser la mise en service, reporter les quais secondaires.
+On choisit **(b)** : le coût moyen le plus bas et le pire cas le moins grave. Il reste dans le registre une franchise de 40 k€, avec une probabilité de 0,25, donc une EMV de 10 k€.
 
-Le scénario combiné R2 × R4 est écrit au registre avec son déclencheur. Si l'autorisation n'est pas instruite au 15 du mois 4, le phasage est activé, et le sinistre de 97 k€ est évité à la source.
-
-La règle de gouvernance qui en sort : les réserves couvrent le P90 des risques *identifiés*. Au-delà, on décide (réduire le périmètre, phaser, renégocier), on ne provisionne pas.
-
-::: demonstration
-
-**Données.** Réserve pour imprévus $R_i = 55$ k€, réserve de gestion $R_g = 65$ k€ (ou 45), besoins simulés 108, 120 et 150 k€.
-
-**On cherche.** La marge $M = R_i + R_g - B$ pour chaque besoin $B$.
-
-**Raisonnement.** Démonstration directe : une configuration tient si et seulement si sa marge est positive ou nulle.
-
-On calcule d'abord les deux couvertures :
-
-$$R_i + R_g = 55 + 65 = 120 \qquad R_i + 45 = 100$$
-
-Au P90 indépendant, on retranche le besoin de chaque couverture :
-
-$$120 - 108 = 12 \geq 0 \qquad 100 - 108 = -8 < 0$$
-
-Au P90 corrélé, la marge de la configuration actuelle s'annule :
-
-$$120 - 120 = 0$$
-
-Au P99, la marge est négative :
-
-$$120 - 150 = -30 < 0$$
-
-**Conclusion.** La couverture de 120 k€ tient au P90, de justesse si les risques sont corrélés ; celle de 100 k€ ne tient pas ; aucune ne tient au P99, qui relève d'une décision de périmètre.
-
-:::
-
-```python run
-CONTINGENCY = 55
-needs = {"P90 indépendant": 108, "P90 corrélé": 120, "P99": 150}
-for management in (65, 45):
-    cover = CONTINGENCY + management
-    for label, need in needs.items():
-        margin = cover - need
-        verdict = "tient" if margin >= 0 else "découvert"
-        print(f"gestion {management} k€ | couverture {cover} k€ | {label} : marge {margin:+d} k€ ({verdict})")
-```
-
-![Exercice 3 : le besoin de trésorerie simulé (P90 indépendant 108 k€, P90 corrélé 120 k€, P99 150 k€) face aux couvertures — réserve pour imprévus 55 k€ seule, puis 120 k€ avec la gestion ; la zone rouge marque le découvert au P99](img/risques-ex3-decision.svg)
+![Exercice 2 : coût moyen de 50 k€ si l'on accepte, 35 k€ si l'on réduit, 30 k€ si l'on transfère](img/risques-ex2-graphe.svg)
 
 **Sur le graphe.**
 
-- **Barres bleues.** Elles mesurent les couvertures : 55 k€ pour la réserve pour imprévus seule, 120 k€ avec la gestion.
-- **Repères verticaux.** Le P90 indépendant (108) tombe sous la couverture, avec 12 k€ de marge ; le P90 corrélé (120) arrive exactement au bord.
-- **Zone rouge.** Le P99 (150) dépasse de 30 k€ : aucun montage de réserves raisonnable ne le couvre.
-- **Interprétation.** La phrase à dire au comité : « les réserves couvrent l'aléa identifié au P90 ; le scénario extrême se traite par le périmètre et par les déclencheurs, pas par de la trésorerie immobilisée ».
+- **Barre orange.** Accepter coûte 0 k€ trois fois sur quatre, et 200 k€ une fois sur quatre. Sa moyenne est 50.
+- **Interprétation.** (b) et (c) sont proches en moyenne. C'est le pire cas qui fait la différence.
+
+## Exercice 3 — Le vrai coût d'une panne
+
+**Difficulté : 3/5**
+
+Une machine a 20 % de chances de casser une pièce pendant le projet. La pièce coûte 12 k€ et met 10 jours à arriver. Chaque jour d'arrêt coûte 1 k€ d'équipe en attente et 1,5 k€ de pénalité.
+
+1. Calculer l'EMV si l'on ne compte que la pièce.
+2. Calculer le vrai impact, puis la vraie EMV.
+3. Garder une pièce en stock coûte 3 k€ et réduit l'arrêt à 2 jours. On remplace ensuite la pièce du stock, au même prix. Calculer le coût moyen de ce choix.
+4. Comparer la décision prise avec la question 1 et avec la question 2.
+
+**Solution**
+
+1. $0{,}2 \times 12 = 2{,}4$ k€.
+
+2. $I = 12 + 10 \times (1 + 1{,}5) = 37$ k€, donc $\text{EMV} = 0{,}2 \times 37 = 7{,}4$ k€.
+
+3. Après la réponse, $I' = 12 + 2 \times 2{,}5 = 17$ k€ :
+
+$$K = 3 + 0{,}2 \times 17 = 6{,}4 \text{ k€}$$
+
+4. Avec 2,4 k€, la pièce en stock paraît trop chère : on refuse. Avec 7,4 k€, elle fait gagner 1 k€ : on accepte. Oublier le retard conduit à la mauvaise décision.
+
+![Exercice 3 : 2,4 k€ sans compter le retard, 7,4 k€ avec le retard, 6,4 k€ avec la pièce en stock](img/risques-retard.svg)
+
+**Sur le graphe.**
+
+- **Barre grise.** Le calcul incomplet : le plus bas, et le seul faux.
+- **Interprétation.** Dans l'industrie, le temps d'arrêt coûte souvent plus cher que la pièce. Ici, il représente 25 k€ sur 37.
+
+## Exercice 4 — Payer pour savoir
+
+**Difficulté : 3/5**
+
+Avant de construire un hall, on ne sait pas si le sol est assez dur. La probabilité d'un sol mauvais est de 0,2. Deux choix :
+
+- **Creuser tout de suite.** Si le sol est mauvais, il faut renforcer en urgence : 120 k€.
+- **Payer une étude à 6 k€.** Elle donne la réponse avec certitude. Si le sol est mauvais, on change la fondation dès le départ : 30 k€.
+
+1. Dessiner l'arbre de décision.
+2. Calculer le coût moyen de chaque choix.
+3. Jusqu'à quel prix l'étude reste-t-elle intéressante ?
+4. Pour quelle probabilité de sol mauvais les deux choix se valent-ils ?
+
+**Solution**
+
+1. Un carré pour la décision, un rond pour le hasard, et le coût complet au bout de chaque branche : voir le schéma.
+
+2. Creuser : $0{,}2 \times 120 = 24$ k€. Étudier : $6 + 0{,}2 \times 30 = 12$ k€.
+
+3. On cherche le prix $x$ tel que $x + 6 = 24$ : l'étude est intéressante jusqu'à 18 k€.
+
+4. On cherche $p$ tel que $120\,p = 6 + 30\,p$, donc $90\,p = 6$ et $p \approx 0{,}067$. Au-dessous de 7 % environ, l'étude coûte plus qu'elle ne rapporte en moyenne.
+
+![Exercice 4 : arbre de décision, creuser sans savoir coûte 24 k€ en moyenne, payer l'étude coûte 12 k€](img/risques-etude-sol.svg)
+
+**Sur le schéma.**
+
+- **Branche orange.** Rien à payer quatre fois sur cinq, mais 120 k€ sinon.
+- **Branche verte.** Toujours au moins 6 k€, jamais plus de 36.
+- **Interprétation.** L'étude ne change pas le sol. Elle change le moment où on l'apprend : avant de creuser, la solution coûte quatre fois moins cher.
+
+## Exercice 5 — Deux ennuis qui vont ensemble
+
+**Difficulté : 4/5**
+
+On reprend le chantier après les réponses, avec deux de ses risques :
+
+- **A**, l'autorisation en retard : probabilité 0,3, impact 60 k€ ;
+- **B**, la pluie sur le béton : probabilité 0,5, impact 12 k€.
+
+Si A arrive, la probabilité de B monte à 0,7. Si les deux arrivent, il faut 25 k€ de plus pour refaire le planning.
+
+1. Calculer la probabilité que A et B arrivent ensemble, puis le coût dans ce cas.
+2. La probabilité globale de B reste 0,5. Calculer la probabilité de B quand A n'arrive pas.
+3. De combien la somme des EMV augmente-t-elle à cause du lien ?
+4. Combien coûterait au plus une action qui supprime les 25 k€ ?
+
+**Solution**
+
+1. $P(A \cap B) = 0{,}3 \times 0{,}7 = 0{,}21$. Le coût vaut $60 + 12 + 25 = 97$ k€.
+
+2. B arrive sans A avec la probabilité $0{,}5 - 0{,}21 = 0{,}29$. A n'arrive pas avec la probabilité 0,7 :
+
+$$P_{\bar{A}}(B) = \frac{0{,}29}{0{,}7} \approx 0{,}41$$
+
+3. La règle 2 dit que le lien seul ne change pas la moyenne. Il ne reste que le coût ajouté : $0{,}21 \times 25 = 5{,}25$ k€. La somme passe de 53 à 58,25 k€.
+
+4. En moyenne, 5,25 k€. L'exercice 6 montre qu'un peu plus peut se justifier.
+
+![Exercice 5 : avec le lien, les deux ennuis arrivent ensemble 21 fois sur 100 au lieu de 15, et coûtent 97 k€ au lieu de 72](img/risques-correlation.svg)
+
+**Sur le graphe.**
+
+- **À gauche.** Les deux ennuis arrivent ensemble plus souvent.
+- **À droite.** Et ils coûtent plus cher ensemble que séparés.
+- **Interprétation.** La moyenne bouge peu : 5 k€. Le danger est ailleurs : une facture de 97 k€ dépasse toute la réserve du projet.
+
+## Exercice 6 — Défendre la réserve
+
+**Difficulté : 4/5**
+
+Le chantier a 55 k€ de réserve pour imprévus et 65 k€ de réserve de gestion. La direction veut prendre 20 k€ sur la seconde pour un autre projet.
+
+Le chef de projet propose autre chose : ouvrir l'entrepôt **en deux fois** si l'autorisation tarde. Cela coûte 6 k€, pris sur les réserves, et supprime les 25 k€ de l'exercice 5.
+
+Le programme de l'exemple, complété avec le lien entre A et B, donne les chances de suffire :
+
+| Choix | Argent disponible (k€) | Chances de suffire |
+|---|---|---|
+| 1. Ne rien changer | 120 | 87 % |
+| 2. Prendre 20 k€ | 100 | 80 % |
+| 3. Ouvrir en deux fois | 114 | 93 % |
+| 4. Prendre 20 k€ et ouvrir en deux fois | 94 | 84 % |
+
+1. Combien de points de chances les 20 k€ rapportent-ils au chantier ?
+2. Et les 6 k€ de l'ouverture en deux fois ?
+3. Comparer ce que rapporte chaque millier d'euros.
+4. Que proposer à la direction ? Donner une condition.
+
+**Solution**
+
+1. $87 - 80 = 7$ points.
+
+2. $93 - 87 = 6$ points.
+
+3. La réserve rapporte $7/20 = 0{,}35$ point par millier d'euros, l'action $6/6 = 1$ point : trois fois plus.
+
+4. **Le choix 3.** Si l'autre projet a vraiment besoin des 20 k€, on propose le choix 4 : il reste presque aussi sûr qu'aujourd'hui, 84 contre 87 %. Condition : la direction accepte par écrit l'ouverture en deux fois.
+
+![Chances de suffire selon la réserve : 56 % avec 55 k€, 95 % avec 120 k€ si les risques sont indépendants, 87 % s'ils sont liés](img/risques-chances.svg)
+
+**Sur le graphe.**
+
+- **Escalier bleu.** Les risques sont indépendants. **Escalier orange** : l'autorisation et la météo sont liées.
+- **Entre 80 et 140 k€.** Les deux courbes s'écartent : le lien ne se voit que pour les gros totaux.
+- **Interprétation.** À droite, la courbe devient presque plate. Chaque euro de réserve protège de moins en moins : il vaut mieux agir sur les causes.
+
+## Exercice 7 — Que vaut un signal d'alerte ? (exercice pivot : probabilités conditionnelles)
+
+**Difficulté : 5/5**
+
+Un fournisseur a 10 % de chances de faire défaut pendant le projet. Cela coûterait 90 k€. Un signal existe : il paie ses propres factures en retard. L'historique dit que 80 % des fournisseurs qui font défaut ont montré ce signal avant, mais aussi 15 % de ceux qui ont tenu.
+
+On peut engager un second fournisseur : 10 k€, et un défaut ne coûte plus que 20 k€. On note $D$ « il fait défaut » et $S$ « le signal apparaît ».
+
+1. Sans regarder le signal, comparer le coût moyen de « ne rien faire » et de « engager le second fournisseur ».
+2. Calculer $P(S)$, puis $P_S(D)$.
+3. Le signal apparaît : que faire ?
+4. Calculer $P_{\bar{S}}(D)$. Le signal n'apparaît pas : que faire ?
+5. Calculer le coût moyen de la stratégie « attendre le signal pour agir ». Conclure.
+
+**Rappel.** [Probabilités conditionnelles](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : on additionne les chemins de l'arbre qui mènent à $S$, puis on remonte à la cause :
+
+$$P_S(D) = \frac{P(D) \times P_D(S)}{P(S)}$$
+
+**Solution**
+
+1. Ne rien faire : $0{,}1 \times 90 = 9$ k€. Engager : $10 + 0{,}1 \times 20 = 12$ k€. Sans information, on ne fait rien.
+
+2. Le signal apparaît par deux chemins :
+
+$$P(S) = 0{,}1 \times 0{,}8 + 0{,}9 \times 0{,}15 = 0{,}215$$
+
+   Donc $P_S(D) = 0{,}08/0{,}215 \approx 0{,}37$.
+
+3. Ne rien faire coûterait $0{,}372 \times 90 \approx 33{,}5$ k€ en moyenne. Engager coûte $10 + 0{,}372 \times 20 \approx 17{,}4$ k€. **On engage.**
+
+4. $P_{\bar{S}}(D) = 0{,}02/0{,}785 \approx 0{,}025$. Ne rien faire coûte 2,3 k€ en moyenne : **on attend.**
+
+5. On additionne les cas qui coûtent :
+
+| Cas | Probabilité | Coût (k€) | Produit (k€) |
+|---|---|---|---|
+| Signal : on engage | 0,215 | 10 | 2,15 |
+| Signal, puis défaut | 0,08 | 20 | 1,60 |
+| Pas de signal, mais défaut | 0,02 | 90 | 1,80 |
+
+   Le total vaut 5,55 k€, contre 9 k€ pour « ne rien faire » et 12 k€ pour « agir tout de suite ».
+
+**Décision.** On attend le signal. Il faut donc le regarder chaque mois, et avoir le contrat du second fournisseur déjà prêt. Sinon, on agit trop tard.
+
+Ce programme refait la comparaison. Changez la qualité du signal pour voir quand il cesse d'être utile :
+
+```python run
+DEFAULT, SEEN, FALSE_ALARM = 0.10, 0.80, 0.15
+LOSS, ACTION, LOSS_AFTER = 90, 10, 20            # k€
+
+
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+signal = DEFAULT * SEEN + (1 - DEFAULT) * FALSE_ALARM
+after = DEFAULT * SEEN / signal
+waiting = (signal * ACTION + DEFAULT * SEEN * LOSS_AFTER
+           + DEFAULT * (1 - SEEN) * LOSS)
+print(f"P(signal) = {fr(signal, 3)}")
+print(f"P(défaut sachant signal) = {fr(after)}")
+print(f"ne rien faire : {fr(DEFAULT * LOSS)} k€")
+print(f"agir tout de suite : {fr(ACTION + DEFAULT * LOSS_AFTER)} k€")
+print(f"attendre le signal : {fr(waiting)} k€")
+```
+
+![Exercice 7 : sur 1 000 fournisseurs, 215 montrent le signal dont 80 feront défaut, soit 37 % ; sans le signal, 20 sur 785, soit 2,5 %](img/risques-signal.svg)
+
+**Sur le schéma.**
+
+- **Cases orange.** Les 215 fournisseurs qui montrent le signal. La plupart tiendront.
+- **Cases grises.** Sans le signal, presque tous tiendront.
+- **Interprétation.** Un signal n'est pas une preuve : il se trompe ici deux fois sur trois. Il est utile quand même, car il fait passer le risque de 10 à 37 %, et cela change la décision.
 
 # Ce qu'il faut retenir
 
-- Un risque est identifié et chiffré avant d'arriver ; un problème est un risque arrivé ; une incertitude est ce qu'on n'a pas vu.
+## Cinq questions pour vérifier
 
-  - $\boldsymbol{\text{criticité} = P \times I}$
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- L'espérance monétaire chiffre chaque menace et sommée, elle dimensionne la réserve pour imprévus.
+1. Un risque a une probabilité de 0,2 et coûterait 150 k€. Quelle est son EMV ?
+2. Une assurance coûte 15 k€ et couvre tout le risque de la question 1. Est-elle intéressante en moyenne ?
+3. La réserve vaut exactement la somme des EMV. Est-on presque sûr qu'elle suffira ? Justifiez par une phrase.
+4. Qui décide d'utiliser la réserve pour imprévus ? Et la réserve de gestion ?
+5. « Risque : problèmes avec le fournisseur. » Que manque-t-il à cette ligne ? Citez deux éléments.
 
+**Solution**
+
+1. **30 k€.** $0{,}2 \times 150 = 30$. À revoir : [Règle 2](#regle-2-donner-un-prix-moyen-a-chaque-risque).
+2. **Oui.** Elle coûte 15 k€ et évite 30 k€ en moyenne. À revoir : [Règle 3](#regle-3-choisir-une-reponse-moins-chere-que-ce-qu-elle-evite).
+3. **Non : c'est une moyenne**, elle ne suffit qu'environ une fois sur deux. À revoir : [Règle 5](#regle-5-separer-deux-reserves-et-dire-leurs-chances-de-suffire).
+4. **Le chef de projet pour la première, la direction pour la seconde.** À revoir : [Règle 5](#regle-5-separer-deux-reserves-et-dire-leurs-chances-de-suffire).
+5. **Par exemple la cause et la conséquence** (« si…, alors… »), la probabilité, l'impact ou le responsable. À revoir : [Règle 1](#regle-1-ecrire-chaque-risque-avec-sa-cause-et-son-responsable).
+
+## L'essentiel
+
+- Un risque s'écrit avec une cause, une conséquence et un responsable. Son coût moyen est :
   - $\boldsymbol{\text{EMV} = P \times I}$
-
-  - $\boldsymbol{\text{réserve pour imprévus} = \sum \text{EMV des risques résiduels}}$
-
-- Chaque risque majeur reçoit l'une des quatre réponses, payée au prix juste : éviter, réduire, transférer, accepter.
-
-  - $\boldsymbol{\text{coût de la réponse} \lt \text{EMV évité}}$
-
-- Deux risques qui partagent une cause se déclenchent ensemble : l'espérance bouge peu, la queue s'épaissit.
-
-  - $\boldsymbol{P(\text{A} \cap \text{B}) = P(\text{A}) \times P(\text{B} \mid \text{A})}$
-
-- Deux réserves, deux décideurs : l'imprévu dans la ligne de base, la gestion au-dessus, à la direction.
-
-  - $\boldsymbol{\text{ligne de base} = \text{coût direct} + \text{réserve pour imprévus}}$
-
-  - $\boldsymbol{\text{budget autorisé} = \text{ligne de base} + \text{réserve de gestion}}$
-
-- La simulation donne ce que la somme ne dit pas : le besoin de trésorerie au P90.
-
-  - $\boldsymbol{P_{90} = \text{besoin couvert par l'ensemble des réserves}}$
+- Quatre réponses : éviter, réduire, transférer, accepter. On compare leurs coûts moyens, puis leurs pires cas :
+  - $\boldsymbol{K = C + P' \times I'}$
+- Deux risques peuvent arriver ensemble plus souvent qu'on ne le croit :
+  - $\boldsymbol{P(A \cap B) = P(A) \times P_A(B)}$
+- La réserve pour imprévus appartient au projet, la réserve de gestion à la direction.
+- La somme des EMV est une moyenne : on annonce toujours ses chances de suffire.
+- Un bon déclencheur est un signal mesurable, avec une action déjà décidée.
+- Image mentale : en randonnée, on regarde le ciel (le signal), on porte un imperméable (la réponse) et on garde un billet au fond du sac (la réserve).
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Distinguer risque, problème, incertitude | les trois définitions + qui décide | Ce que la méthode représente |
-| Tenir un registre utile | menace, cause, P, I, criticité, réponse, trigger, propriétaire | Règle 1 |
-| Comparer les risques | grille 3 × 3, criticité = P × I | Règle 1 |
-| Dimensionner la réserve pour imprévus | EMV = P × I, somme sur le registre résiduel | Règles 2 et 5 |
-| Traiter un risque majeur | éviter / réduire / transférer / accepter, coût vs EMV évité | Règle 3 |
-| Repérer les risques corrélés | cause commune, probabilité conditionnelle, scénario combiné | Règle 4 |
-| Séparer les poches d'argent | ligne de base = direct + imprévus ; + gestion = budget autorisé | Règle 5 |
-| Garder le registre vivant | revue mensuelle, classement, déclencheurs | Règle 6 |
-| Tester la capacité de trésorerie | simulation Monte Carlo, P90 du besoin | Exemple travaillé |
+| Bien écrire un risque | « si [cause], alors [conséquence] », probabilité, impact, responsable | Règle 1 |
+| Classer les risques | probabilité × impact, du plus grand au plus petit | Règle 2 |
+| Calculer l'impact complet | réparation + jours de retard × coût d'un jour | Exercice 3 |
+| Comparer des réponses | prix de la réponse + probabilité × impact qui restent ; puis le pire cas | Règle 3 |
+| Savoir si une étude vaut son prix | arbre de décision, coût complet au bout de chaque branche | Exercice 4 |
+| Trouver les risques liés | même fournisseur, même saison, même équipe ? | Règle 4 |
+| Calculer la réserve pour imprévus | somme des EMV après les réponses | Règle 5 |
+| Calculer ses chances de suffire | examiner toutes les combinaisons, additionner celles qui tiennent | Exemple, étape 4 |
+| Surveiller un risque accepté | signal mesurable + date + action décidée d'avance | Règle 6 |
+| Juger un signal d'alerte | part des vrais défauts parmi tous les signaux | Exercice 7 |
 
 # Ressources et liens
 
-- [Gestion des risques de projet : registre et grille probabilité-impact](https://www.youtube.com/results?search_query=gestion+des+risques+projet+registre+grille+probabilit%C3%A9+impact)
-- [Expected Monetary Value (EMV) et réserve pour imprévus — PMP](https://www.youtube.com/results?search_query=expected+monetary+value+EMV+PMP+contingency+reserve)
-- [Réserve pour imprévus vs réserve de gestion (PMBOK)](https://www.youtube.com/results?search_query=contingency+reserve+vs+management+reserve+PMBOK)
-- [Simulation Monte Carlo des risques de projet](https://www.youtube.com/results?search_query=monte+carlo+simulation+risk+management+project)
+## Sources du cours
+
+- [GAO, *Cost Estimating and Assessment Guide*, GAO-20-195G, 2020 (PDF en anglais)](https://www.energy.gov/sites/default/files/2024-08/gao-20-195g.pdf) : réserves, risques liés et niveaux de confiance (chapitre 12). Ce guide donne un autre sens à la « réserve de gestion » : le cours suit celui du PMBOK.
+- [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014 (PDF)](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf) : espérance, probabilités conditionnelles.
+
+## Vidéos et liens
+
+- [Programme du BUT Génie mécanique et productique, annexe 10 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
+- [Vidéos : registre des risques et grille probabilité-impact (YouTube)](https://www.youtube.com/results?search_query=gestion+des+risques+projet+registre+grille+probabilite+impact)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

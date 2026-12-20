@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 1 : points à faire et points faisables</title>
+  <rect x="4" y="4" width="912" height="372" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 1 : points à faire et points faisables</text>
+  <polyline points="90.0,320.0 880.0,320.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="324.0" font-size="12.5" fill="#6b7280" text-anchor="end">0</text>
+  <polyline points="90.0,260.0 880.0,260.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="264.0" font-size="12.5" fill="#6b7280" text-anchor="end">50</text>
+  <polyline points="90.0,200.0 880.0,200.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="204.0" font-size="12.5" fill="#6b7280" text-anchor="end">100</text>
+  <polyline points="90.0,140.0 880.0,140.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="144.0" font-size="12.5" fill="#6b7280" text-anchor="end">150</text>
+  <polyline points="90.0,80.0 880.0,80.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="84.0" font-size="12.5" fill="#6b7280" text-anchor="end">200</text>
+  <polyline points="90.0,74.0 90.0,320.0 880.0,320.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="86.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">points</text>
+  <rect x="155.8" y="140.0" width="131.7" height="180.0" fill="#ea580c"/>
+  <text x="221.7" y="131.0" font-size="13.5" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">150</text>
+  <text x="221.7" y="340.0" font-size="13" fill="#1f2937" text-anchor="middle">à faire</text>
+  <rect x="419.2" y="176.0" width="131.7" height="144.0" fill="#2563eb"/>
+  <text x="485.0" y="167.0" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">120</text>
+  <text x="485.0" y="340.0" font-size="13" fill="#1f2937" text-anchor="middle">faisable en 4 sprints</text>
+  <rect x="682.5" y="140.0" width="131.7" height="180.0" fill="#059669"/>
+  <text x="748.3" y="131.0" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">150</text>
+  <text x="748.3" y="340.0" font-size="13" fill="#1f2937" text-anchor="middle">faisable en 5 sprints</text>
+</svg>
