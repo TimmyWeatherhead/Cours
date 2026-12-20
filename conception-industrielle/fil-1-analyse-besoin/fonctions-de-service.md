@@ -9,8 +9,22 @@ resume: Chaque relation du diagramme pieuvre devient une fonction de service, é
 ---
 
 > **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : normes françaises (NF) reprenant des normes européennes (EN) : NF EN 16271 (expression fonctionnelle du besoin) et NF EN 1325 (vocabulaire du management par la valeur)** · **Vient de** : [Le milieu extérieur et le diagramme pieuvre](milieu-exterieur-pieuvre.md) · **Sert à** : [Critères, niveaux et flexibilité](criteres-niveaux-flexibilite.md)
-
+>
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » ; ressource R1.04 « Ingénierie de construction mécanique » ; situation d'apprentissage et d'évaluation (SAÉ) « Analyse de produit grand public » du semestre 1 ; référentiel du métier : NF EN 1325 et NF EN 16271
+
+**À la fin de ce cours, vous saurez :**
+
+- écrire une fonction de service que deux fournisseurs comprennent de la même façon (exercice 1) ;
+- reconnaître une fonction d'usage et une fonction d'estime (exercice 2) ;
+- comparer les fonctions deux à deux et calculer leur poids (exercices 3 à 5) ;
+- dire quand une décision change avec l'avis d'une seule personne (exercice 6) ;
+- vérifier que les réponses d'un groupe sont cohérentes (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les outils](#les-regles-et-les-outils), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
 
@@ -60,11 +74,28 @@ Chaque fonction reçoit un **poids** sur 100.
 Les fonctions lourdes reçoivent le plus d'attention.
 :::
 
+## Quand cette méthode aide, quand elle gêne
+
+| Situation | Le classement des fonctions… | Quoi faire |
+|---|---|---|
+| Budget limité, beaucoup d'attentes | **aide** : il montre où mettre l'argent | trier, puis soigner les premières fonctions |
+| Métiers qui ne sont pas d'accord | **aide** : chacun doit donner ses raisons, paire par paire | noter les raisons à côté des notes |
+| Trois ou quatre fonctions évidentes | **gêne** : le calcul n'apprend rien | les ranger à la main |
+| Plus de dix fonctions | **gêne** : la réunion dure des heures | trier seulement celles qui font débat |
+| Obligation de la loi, comme la sécurité | **gêne** si l'on s'en sert pour l'affaiblir | l'obligation reste entière, quel que soit son poids |
+
+::: facile
+Classer aide à choisir où dépenser.
+Avec 3 ou 4 fonctions, on range à la main.
+La loi ne se classe pas.
+On la respecte toujours.
+:::
+
 # Les règles et les outils
 
-## Règle 1 — Formuler une fonction de service : six contrôles
+## Règle 1 : écrire une fonction de service, six contrôles
 
-Une fonction mal écrite crée un malentendu avec le fournisseur. On relit chaque phrase avec six contrôles.
+Cette règle évite un malentendu avec le fournisseur.  On relit chaque phrase avec six contrôles.
 
 - **Le produit est le sujet sous-entendu.** On écrit « Constituer des palettes… », et l'on lit « Le moyen de palettisation doit constituer des palettes… ».
 - **Le verbe est à l'infinitif.** Il dit une action : constituer, protéger, résister, accepter.
@@ -75,9 +106,9 @@ Une fonction mal écrite crée un malentendu avec le fournisseur. On relit chaqu
 
 Les quantités (20 cartons/min, 12 kg) ne vont pas dans la phrase. Elles deviendront des **critères** et des **niveaux** au [cours suivant](criteres-niveaux-flexibilite.md).
 
-## Règle 2 — Fonctions principales et fonctions contraintes, repérées par des codes
+## Règle 2 : repérer chaque fonction par un code
 
-On distingue deux sortes de fonctions de service.
+Cette règle évite de citer la même fonction sous trois noms différents. On distingue d'abord deux sortes de fonctions, vues au cours précédent.
 
 - **Fonction principale (FP).** Elle relie, à travers le produit, deux éléments du milieu extérieur. C'est la raison d'être du produit : le produit agit sur l'un au profit de l'autre.
 - **Fonction contrainte (FC).** Elle relie le produit à un seul élément du milieu extérieur. Elle dit comment le produit doit s'adapter à cet élément.
@@ -114,9 +145,9 @@ FC2 résume en une phrase les trois fonctions de la pieuvre de maintenance : rem
 - **Ligne du bas.** Elle rappelle la situation de vie d'où vient chaque fonction : production normale, maintenance ou nettoyage.
 - **Interprétation.** On compte $3 + 10 = 13$ fonctions : chaque trait des pieuvres a reçu une phrase et un code.
 
-## Règle 3 — Fonctions d'usage et fonctions d'estime
+## Règle 3 : séparer l'usage et l'estime
 
-Une fonction de service peut répondre à deux sortes d'attente.
+Cette règle évite de mesurer ce qui ne se mesure pas. Une fonction de service peut répondre à deux sortes d'attente.
 
 - **Fonction d'usage.** Elle satisfait la partie rationnelle du besoin : constituer des palettes, résister à la poussière. On la mesure.
 - **Fonction d'estime.** Elle satisfait une attente subjective : plaire, rassurer, donner une image. Sur une machine à café, « plaire au regard du client » en est une.
@@ -129,9 +160,9 @@ Une fonction d'**estime** fait plaisir ou donne une belle image.
 Une machine d'usine a surtout des fonctions d'usage.
 :::
 
-## Règle 4 — Le tri croisé : comparer chaque paire de fonctions
+## Règle 4 : comparer les fonctions deux à deux
 
-Le groupe de travail compare chaque fonction à chacune des autres. Pour chaque paire, il désigne la fonction la plus importante pour le besoin et lui donne une **note** :
+Cette règle évite que la personne qui parle le plus fort décide de l'ordre. L'outil s'appelle le **tri croisé**. Le groupe de travail compare chaque fonction à chacune des autres. Pour chaque paire, il désigne la fonction la plus importante pour le besoin et lui donne une **note** :
 
 - **0** : les deux fonctions ont la même importance ; aucune ne marque de point ;
 - **1** : la gagnante est légèrement supérieure ;
@@ -142,14 +173,13 @@ Le résultat s'écrit dans une grille en escalier. Chaque case contient le code 
 
 $$C = \frac{n(n - 1)}{2}$$
 
-Chaque fonction se compare aux $n - 1$ autres, ce qui donne $n(n - 1)$ comparaisons. Mais chaque paire est alors comptée deux fois, d'où la division par 2. On reconnaît le nombre de façons de choisir 2 fonctions parmi $n$, noté $\binom{n}{2}$.
+C'est le nombre de paires, démontré au [cours précédent](milieu-exterieur-pieuvre.md#regle-4-examiner-toutes-les-paires-d-elements).
 
 **Ce que cela représente.**
 
 - **Données.** $n = 4$ fonctions dans l'exemple travaillé, $n = 13$ pour la liste complète du moyen de palettisation.
-- **Méthode.** On applique la formule : $C = \dfrac{4 \times 3}{2}$ puis $C = \dfrac{13 \times 12}{2}$.
-- **Résultat.** $C = 6$ comparaisons pour 4 fonctions, et $C = 78$ comparaisons pour 13 fonctions.
-- **Interprétation.** Le nombre de comparaisons croît à peu près comme $n^2 / 2$ : au-delà d'une dizaine de fonctions, on trie d'abord les plus discutées.
+- **Résultat.** $C = 4 \times 3/2 = 6$ comparaisons pour 4 fonctions, et $C = 13 \times 12/2 = 78$ pour 13.
+- **Interprétation.** Le nombre de comparaisons monte vite. Au-delà d'une dizaine de fonctions, on trie seulement les plus discutées.
 
 ![Tri croisé de quatre fonctions du moyen de palettisation : six comparaisons ; FP1 et FC6 totalisent 3 points chacune, FC8 2 points et FC5 0 point, sur une somme de 8, soit des poids de 37,5 %, 37,5 %, 25 % et 0 %](img/fs-tri-croise-principe.svg)
 
@@ -160,19 +190,17 @@ Chaque fonction se compare aux $n - 1$ autres, ce qui donne $n(n - 1)$ comparais
 - **Colonne Total.** On additionne les notes de chaque fonction, où qu'elles soient dans la grille : $3 + 0 + 3 + 2 = 8$ points.
 - **Interprétation.** La grille compte $\dfrac{4 \times 3}{2} = 6$ cases, une par paire de fonctions.
 
-## Règle 5 — Le poids d'une fonction et son histogramme
+## Règle 5 : calculer le poids de chaque fonction
 
-On note $N_i$ le total de points de la fonction $i$, et $S$ la somme des totaux de toutes les fonctions. Le **poids** $w_i$ de la fonction $i$, en pourcentage, vaut :
+Cette règle évite de dépenser autant pour toutes les fonctions. On note $N_i$ le total de points de la fonction $i$, et $S$ la somme des totaux de toutes les fonctions. Le **poids** $w_i$ de la fonction $i$, en pourcentage, vaut :
 
 $$w_i = \frac{N_i}{S} \times 100$$
-
-La formule suppose $S > 0$, c'est-à-dire au moins une comparaison gagnée. Si toutes les paires sont à égalité, aucun poids n'est défini.
 
 La somme des poids vaut toujours 100 %, car la somme des $N_i$ vaut $S$ :
 
 $$\sum_i w_i = \frac{\sum_i N_i}{S} \times 100 = \frac{S}{S} \times 100 = 100$$
 
-Quand on arrondit les poids, on annonce la précision. Puis on vérifie que la somme des valeurs affichées reste égale ou très proche de 100 %.
+Après un arrondi, la somme affichée peut valoir 99,9 ou 100,1 % : on écrit alors « arrondis au dixième ».
 
 On trace ensuite l'**histogramme des poids**, les fonctions rangées de la plus lourde à la plus légère. La hauteur de chaque barre est proportionnelle au poids.
 
@@ -185,7 +213,7 @@ On trace ensuite l'**histogramme des poids**, les fonctions rangées de la plus 
 - **Étiquette cyan.** FC5 reste à 0 % : elle a perdu toutes ses comparaisons.
 - **Interprétation.** Deux fonctions portent $37{,}5 + 37{,}5 = 75$ % du poids ; les critères de ces fonctions demandent le plus de soin.
 
-## Tableau des symboles et termes
+## Tableau des symboles et des termes
 
 | Terme ou symbole | Signification | Exemple (AeroRive) |
 |---|---|---|
@@ -195,7 +223,7 @@ On trace ensuite l'**histogramme des poids**, les fonctions rangées de la plus 
 | Fonction d'usage | satisfait la partie rationnelle du besoin | les treize fonctions du moyen de palettisation |
 | Fonction d'estime | satisfait une attente subjective | donner une image soignée de l'atelier |
 | Tri croisé | comparaison des fonctions deux à deux, notée de 0 à 3 | grille en escalier |
-| $n$ | nombre de fonctions comparées | 4 dans l'exemple, 6 dans l'exercice pivot |
+| $n$ | nombre de fonctions comparées | 4 dans l'exemple, 6 dans l'exercice 5 |
 | $C = n(n - 1)/2$ | nombre de comparaisons | 6 pour 4 fonctions, 15 pour 6 |
 | $N_i$ | total de points de la fonction $i$ | $N_{FP1} = 3$ dans l'exemple |
 | $S$ | somme des totaux | $S = 8$ dans l'exemple |
@@ -217,27 +245,19 @@ Le [cours suivant](criteres-niveaux-flexibilite.md) donne à chaque fonction des
 
 Le groupe de travail qui note les comparaisons réunit les [parties prenantes](../../management-de-projet/fil-1-predictif/parties-prenantes.md) du projet : production, maintenance, sécurité, achats.
 
-## Contexte borné DDD : exprimer et prioriser les fonctions
+## En conception logicielle : les événements du projet
 
-Ce passage emprunte ses mots à une méthode venue de l'informatique : la conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*). Le cours d'informatique [Le langage omniprésent et les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) la présente.
-
-Un contexte borné est une partie du projet où chaque mot garde un seul sens. Un événement, lui, est un résultat qu'un module annonce au module suivant quand son travail est fini, comme un compte rendu qu'on transmet.
-
-Ce module reçoit l'événement `Milieu décrit`, publié par le cours précédent. Il appartient au contexte borné **Besoin et consultation**. Dans ce contexte, le demandeur nomme les services attendus et les contraintes. Il garde leurs codes FP et FC, puis il note les arbitrages du tri croisé.
-
-**Entrée.** `Milieu décrit`. **Sortie publiée.** L'événement `Fonctions de service priorisées`. Il porte les fonctions, leur justification, leur poids et les cas d'usage concernés. Le contexte des critères y ajoute ensuite le critère, le niveau et la flexibilité.
-
-L'invariant est la règle qui reste vraie d'un bout à l'autre du module. Ici, chaque fonction reste écrite du point de vue du service rendu. Elle ne glisse jamais un robot, un capteur ou une autre solution.
+En conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*), ce cours reste dans le [contexte](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) **Besoin et consultation**. Il reçoit l'événement `Milieu décrit`. Il transmet l'événement `Fonctions de service priorisées` : chaque fonction, son code et son poids.
 
 # Exemple travaillé
 
 AeroRive réunit son groupe de travail : le responsable des méthodes, un opérateur de conditionnement, un technicien de maintenance et l'animateur sécurité. Ils partent du diagramme pieuvre.
 
-**Étape 1 — Écrire une fonction par trait.** Chaque relation reçoit une phrase qui passe les six contrôles de la règle 1. On obtient la liste de la règle 2 : trois fonctions principales et dix fonctions contraintes.
+**Étape 1, écrire une fonction par trait.** Chaque relation reçoit une phrase qui passe les six contrôles de la règle 1. On obtient la liste de la règle 2 : trois fonctions principales et dix fonctions contraintes.
 
-**Étape 2 — Choisir les fonctions à trier d'abord.** Le groupe commence par les quatre fonctions les plus discutées en réunion : FP1, FC5, FC6 et FC8. Le tri porte donc sur $\dfrac{4 \times 3}{2} = 6$ paires.
+**Étape 2, choisir les fonctions à trier d'abord.** Le groupe commence par les quatre fonctions les plus discutées en réunion : FP1, FC5, FC6 et FC8. Le tri porte donc sur $\dfrac{4 \times 3}{2} = 6$ paires.
 
-**Étape 3 — Noter les six paires.** Le groupe argumente chaque comparaison, puis s'accorde sur une note.
+**Étape 3, noter les six paires.** Le groupe argumente chaque comparaison, puis s'accorde sur une note.
 
 | Paire | Gagnante | Note | Argument du groupe |
 |---|---|---|---|
@@ -248,7 +268,7 @@ AeroRive réunit son groupe de travail : le responsable des méthodes, un opéra
 | FC5 et FC8 | FC8 | 2 | changer de machine dans deux ans ruinerait l'investissement |
 | FC6 et FC8 | FC6 | 1 | la sécurité passe avant l'évolution du format |
 
-**Étape 4 — Additionner et calculer les poids.** On obtient $N_{FP1} = 2 + 1 = 3$, $N_{FC5} = 0$, $N_{FC6} = 2 + 1 = 3$ et $N_{FC8} = 2$. La somme des totaux vaut :
+**Étape 4, additionner et calculer les poids.** On obtient $N_{FP1} = 2 + 1 = 3$, $N_{FC5} = 0$, $N_{FC6} = 2 + 1 = 3$ et $N_{FC8} = 2$. La somme des totaux vaut :
 
 $$S = N_{FP1} + N_{FC5} + N_{FC6} + N_{FC8} = 3 + 0 + 3 + 2 = 8$$
 
@@ -274,11 +294,10 @@ Voici le calcul des quatre poids :
 **Ce que cela représente.**
 
 - **Données.** $N_{FP1} = 3$, $N_{FC5} = 0$, $N_{FC6} = 3$, $N_{FC8} = 2$ et $S = 8$.
-- **Méthode.** On applique la règle 5 : $w_{FP1} = \dfrac{3}{8} \times 100$, et de même pour les trois autres.
 - **Résultat.** $w_{FP1} = w_{FC6} = 37{,}5$ %, $w_{FC8} = 25$ % et $w_{FC5} = 0$ %. Ces valeurs sont exactes : $37{,}5 + 37{,}5 + 25 + 0 = 100$.
 - **Interprétation.** FP1 et FC6 recevront les critères les plus détaillés. FC5 reste dans la liste : son poids nul veut dire que les autres fonctions passent avant elle. Elle n'est pas inutile pour autant.
 
-Le calcul se vérifie en quelques lignes :
+Ce programme fait le tri et le calcul. Remplacez les fonctions et les notes par les vôtres :
 
 ```python run
 FUNCTIONS = ["FP1", "FC5", "FC6", "FC8"]
@@ -314,231 +333,157 @@ print(f"Somme des totaux : {total_sum}, somme des poids : {weight_sum:g} %")
 
 # Pièges classiques
 
-> **Piège classique** : glisser une solution ou un chiffre dans la phrase. « Saisir les cartons de 12 kg par ventouses à 20 cartons par minute » mêle une solution et deux niveaux.
+> **Piège classique** : glisser une solution ou un nombre dans la phrase.
 >
-> Le fournisseur d'un palettiseur à couches, qui pousse des rangées entières, ne peut plus répondre. Les niveaux, eux, ne peuvent plus recevoir de flexibilité.
+> **Copie fautive.** « Saisir les cartons de 12 kg par ventouses à 20 cartons par minute. »
 >
-> Moyen de détection : barrer tous les nombres et tous les noms de composants ; la phrase restante doit garder son sens.
+> **Diagnostic.** Barrez les nombres et les noms de composants : il ne reste rien d'utile. Un palettiseur à couches, qui pousse des rangées entières, ne peut plus répondre.
+>
+> **Correction.** « Constituer des palettes EUR à partir des cartons de la ligne 3. » Les nombres iront dans les critères.
 
-> **Piège n°2** : supprimer une fonction parce que son poids vaut 0 %. Dans l'exemple, FC5 (résister à l'ambiance) n'a gagné aucune comparaison.
+> **Piège n°2** : supprimer une fonction de poids nul.
 >
-> Pourtant, une machine qui s'encrasse dans les poussières d'emballage s'arrêtera. Un poids nul signifie seulement que les autres fonctions passent avant.
+> **Copie fautive.** « FC5, résister à l'ambiance, a 0 % : on l'enlève. »
 >
-> Moyen de détection : vérifier que chaque fonction de la liste se retrouve dans le cahier des charges, quel que soit son poids.
+> **Diagnostic.** Que se passe-t-il si elle n'est pas remplie ? La machine s'encrasse et s'arrête.
+>
+> **Correction.** Un poids nul veut dire « après les autres ». La fonction reste dans le cahier des charges.
 
-> **Piège n°3** : présenter des poids arrondis sans le dire. Avec $S = 11$, les poids $\dfrac{7}{11}$, $\dfrac{3}{11}$ et $\dfrac{1}{11}$ ne tombent pas juste.
+> **Piège n°3** : corriger un poids pour que la somme tombe sur 100.
 >
-> Un lecteur qui additionne des valeurs arrondies trouve parfois 99,9 % ou 100,1 % et croit à une erreur de calcul.
+> **Copie fautive.** Les poids arrondis donnent 99,9 %. On ajoute 0,1 à l'un d'eux, sans le dire.
 >
-> Moyen de détection : écrire la précision (« arrondis au dixième ») et vérifier la somme des valeurs exactes, qui vaut toujours 100 %.
+> **Diagnostic.** L'écart vient des arrondis, pas du calcul. La somme des valeurs exactes vaut 100 %.
+>
+> **Correction.** On écrit « arrondis au dixième », et l'on laisse 99,9 %.
+
+> **Piège n°4** : marchander une obligation de sécurité.
+>
+> **Copie fautive.** « FC6 a seulement 10 % du poids, donc on accepte une protection moins bonne. »
+>
+> **Diagnostic.** La loi fixe un minimum. Aucun vote ne peut le baisser.
+>
+> **Correction.** Le poids dit combien d'efforts on met **au-delà** du minimum obligatoire.
+
+> **Piège n°5** : prendre le poids pour une mesure.
+>
+> **Copie fautive.** « Le calcul prouve que FP1 compte 7 fois plus que FC2. »
+>
+> **Diagnostic.** Qui a donné les notes ? Un autre groupe aurait trouvé d'autres nombres.
+>
+> **Correction.** Le poids résume l'avis d'un groupe. On note qui a voté, et l'on vérifie si une note différente change la décision (exercice 6).
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Corriger des formulations et compter les comparaisons
+## Exercice 1 — Corriger les phrases d'un stagiaire
 
-Un stagiaire propose cinq fonctions pour le moyen de palettisation.
+**Difficulté : 1/5**
 
-- a. « Saisir les cartons avec une pince à ventouses. »
-- b. « Ne pas tomber en panne. »
-- c. « Utiliser le 400 V et l'air comprimé et résister à la poussière. »
-- d. « Le robot doit protéger l'opérateur. »
-- e. « Palettisation des cartons. »
+Un stagiaire propose cinq fonctions pour le moyen de palettisation :
 
-1. Pour chaque phrase, indiquez le contrôle de la règle 1 qui n'est pas respecté, puis proposez une écriture correcte.
-2. Le groupe veut trier les treize fonctions de la règle 2. Combien de comparaisons faut-il ?
-3. Chaque comparaison demande 2 minutes de discussion. Quelle durée faut-il prévoir ?
+- **a.** « Saisir les cartons avec une pince à ventouses. »
+- **b.** « Ne pas tomber en panne. »
+- **c.** « Utiliser le 400 V et l'air comprimé et résister à la poussière. »
+- **d.** « Le robot doit protéger l'opérateur. »
+- **e.** « Palettisation des cartons. »
+
+1. Pour chaque phrase, dire quel contrôle de la règle 1 n'est pas respecté.
+2. Proposer une écriture correcte, quand c'est possible.
 
 **Solution**
 
-- **a.** Elle contient une solution, la pince à ventouses. Écriture correcte : FP1, « Constituer des palettes EUR à partir des cartons de la ligne 3 ».
-- **b.** Elle contient une négation et décrit une performance, pas une action. On ne la réécrit pas en fonction : la disponibilité deviendra un critère de FP1 au cours suivant.
-- **c.** Elle contient trois fonctions. On écrit FC4, « Utiliser l'énergie électrique 400 V triphasé », FC10, « Utiliser l'air comprimé à 6 bar », et FC5, « Résister à l'ambiance de l'atelier ».
-- **d.** Le sujet est écrit alors qu'il doit rester sous-entendu, et il nomme une solution, le robot. Écriture correcte : FC6, « Protéger les personnes présentes autour du poste ».
-- **e.** Elle n'a pas de verbe. Écriture correcte : FP1.
+| Phrase | Ce qui ne va pas | Écriture correcte |
+|---|---|---|
+| a | une solution : la pince | FP1 : constituer des palettes EUR à partir des cartons de la ligne 3 |
+| b | une négation, et un résultat chiffrable plutôt qu'une action | pas de fonction : la disponibilité sera un critère de FP1 |
+| c | trois fonctions dans une phrase | FC4, FC10 et FC5, séparées |
+| d | le sujet est écrit, et c'est une solution : le robot | FC6 : protéger les personnes présentes autour du poste |
+| e | pas de verbe | FP1 |
 
-Pour $n = 13$ fonctions, il faut $C = \dfrac{13 \times 12}{2} = 78$ comparaisons, soit $78 \times 2 = 156$ minutes de réunion, c'est-à-dire 2 h 36 min.
+**À retenir.** Les phrases **a** et **e** disaient la même chose sans que personne le voie. Bien écrites, elles se rejoignent.
 
-::: demonstration
+## Exercice 2 — Usage ou estime ?
 
-**Données.** $n = 13$ fonctions ; 2 minutes par comparaison.
+**Difficulté : 2/5**
 
-**On cherche.** Le nombre $C$ de comparaisons, puis la durée $D$ de la réunion.
+Voici six fonctions d'une machine à café de bureau :
 
-**Raisonnement.** Démonstration directe : on dénombre les paires de fonctions, puis on multiplie par la durée d'une comparaison.
+- **a.** remplir une tasse de café chaud ;
+- **b.** s'accorder avec la décoration de la salle ;
+- **c.** résister à un choc de tasse ;
+- **d.** donner une image moderne de l'entreprise ;
+- **e.** accepter les tasses et les gobelets ;
+- **f.** rassurer l'utilisateur sur la propreté de l'eau.
 
-**Étape 1, le nombre de comparaisons.** On compte les paires de fonctions distinctes :
+1. Classer chaque fonction : usage ou estime.
+2. Comment vérifier une fonction d'usage ? Une fonction d'estime ?
+3. La même machine est achetée pour un atelier. Quelles fonctions perdent leur intérêt ?
 
-:::: calcul Nombre de comparaisons pour 13 fonctions
-- [3] Chaque fonction se compare aux $n - 1 = 12$ autres, ce qui donne des paires ordonnées :
+**Solution**
 
-  $$n(n - 1) = 13 \times 12 = 156$$
+1. Usage : a, c et e. Estime : b, d et f.
 
-- [4] La paire (FP1, FC5) et la paire (FC5, FP1) sont la même comparaison : chaque paire est comptée deux fois.
-- [3] On divise donc le nombre de paires ordonnées par 2 :
+2. Une fonction d'usage se mesure : température du café, hauteur de chute, diamètre des gobelets. Une fonction d'estime se vérifie en interrogeant des utilisateurs, par exemple « 8 personnes sur 10 la trouvent rassurante ».
 
-  $$C = \frac{n(n - 1)}{2} = \frac{156}{2}$$
+3. Surtout b et d : personne ne choisit une machine d'atelier pour sa décoration. La fonction f reste utile. La propreté réelle de l'eau, elle, est une fonction d'usage à ajouter : la machine peut rassurer sans être propre.
 
-- [1] Résultat :
+## Exercice 3 — Combien de temps dure la réunion ?
 
-  $$C = 78$$
+**Difficulté : 2/5**
 
-::::
+Le groupe passe 2 minutes sur chaque comparaison.
 
-**Étape 2, la durée.** On note $d = 2$ min la durée d'une comparaison. Les comparaisons se suivent, donc leurs durées s'additionnent :
+1. Combien de temps faut-il pour comparer les 13 fonctions de la règle 2 ?
+2. La réunion ne peut pas dépasser 1 heure. Combien de fonctions peut-on trier ?
+3. Comment choisir ces fonctions ?
 
-$$D = C \times d = 78 \times 2 = 156 \text{ min}$$
+**Solution**
 
-**Étape 3, la conversion.** Une heure compte 60 minutes, et $156 = 2 \times 60 + 36$, donc la réunion dure 2 h 36 min. Contre-calcul : $156 / 60 = 2{,}6$ h, et $0{,}6 \times 60 = 36$ min.
+1. $13 \times 12/2 = 78$ comparaisons, donc $78 \times 2 = 156$ min, soit 2 h 36 min.
 
-**Conclusion.** Le tri croisé des treize fonctions demande 78 comparaisons, soit 156 minutes de réunion, ou 2 h 36 min.
+2. En 60 min, on fait 30 comparaisons. Avec 8 fonctions : $8 \times 7/2 = 28$, cela passe. Avec 9 : $9 \times 8/2 = 36$, c'est trop. On peut trier **8 fonctions**.
 
-:::
+3. On retire celles qui ne font pas débat, comme « utiliser le 400 V » : il n'y a rien à choisir. Elles restent dans la liste, sans poids. On garde celles où le groupe hésite.
 
-```python run
-FUNCTION_COUNT = 13
-MINUTES_PER_COMPARISON = 2
-MINUTES_PER_HOUR = 60
+## Exercice 4 — Le poids des fonctions d'un moyen de vissage
 
-ordered_pairs = FUNCTION_COUNT * (FUNCTION_COUNT - 1)
-comparisons = ordered_pairs // 2
-duration = comparisons * MINUTES_PER_COMPARISON
-hours, minutes = divmod(duration, MINUTES_PER_HOUR)
-print(f"Comparaisons : {comparisons}")
-print(f"Durée de la réunion : {duration} min, soit {hours} h {minutes} min")
-```
+**Difficulté : 3/5**
 
-## Exercice 2 — Tri croisé d'un moyen de vissage
-
-On reprend le moyen de vissage des carters du [premier cours du fil](besoin-bete-a-cornes.md). Le groupe retient quatre fonctions.
+Pour le moyen de vissage des carters du [premier cours](besoin-bete-a-cornes.md), le groupe retient quatre fonctions :
 
 - **FP1.** Assembler les carters avec leurs vis serrées au couple.
 - **FC1.** Soulager le poignet de l'opérateur.
 - **FC2.** Enregistrer le couple de chaque vis pour le contrôle qualité.
 - **FC3.** Accepter les deux références de carter de la ligne.
 
-Les comparaisons donnent les résultats suivants. FP1 l'emporte sur FC1 (note 2), sur FC2 (note 2) et sur FC3 (note 3). FC1 l'emporte sur FC2 (note 1) et sur FC3 (note 2). Enfin, FC2 l'emporte sur FC3 (note 1).
+FP1 l'emporte sur FC1 (note 2), sur FC2 (note 2) et sur FC3 (note 3). FC1 l'emporte sur FC2 (note 1) et sur FC3 (note 2). FC2 l'emporte sur FC3 (note 1).
 
-1. Vérifiez que le nombre de comparaisons est complet.
-2. Calculez le total et le poids de chaque fonction, arrondi au dixième.
-3. Vérifiez la somme des poids.
+1. Le nombre de comparaisons est-il complet ?
+2. Calculer le total et le poids de chaque fonction, arrondi au dixième.
+3. Vérifier la somme. Que faire de FC3 ?
 
 **Solution**
 
-Avec $n = 4$, il faut $\dfrac{4 \times 3}{2} = 6$ comparaisons : l'énoncé en donne bien 6.
+1. Oui : $4 \times 3/2 = 6$ comparaisons.
 
-Les totaux sont $N_{FP1} = 7$, $N_{FC1} = 3$, $N_{FC2} = 1$ et $N_{FC3} = 0$, d'où $S = 11$. Les poids, arrondis au dixième, valent 63,6 %, 27,3 %, 9,1 % et 0 %. Les valeurs arrondies totalisent 100,0 %, et les valeurs exactes 100 %.
+2. La somme des totaux vaut $S = 7 + 3 + 1 + 0 = 11$ :
 
-::: demonstration
+| Fonction | Total | Calcul | Poids |
+|---|---|---|---|
+| FP1 | $2 + 2 + 3 = 7$ | $7/11 \times 100$ | 63,6 % |
+| FC1 | $1 + 2 = 3$ | $3/11 \times 100$ | 27,3 % |
+| FC2 | 1 | $1/11 \times 100$ | 9,1 % |
+| FC3 | 0 | $0/11 \times 100$ | 0 % |
 
-**Données.** Six comparaisons notées ; $n = 4$ fonctions.
+3. $63{,}6 + 27{,}3 + 9{,}1 = 100$ %. FC3 reste dans la liste : si la machine n'accepte qu'un carter, la moitié de la production ne passe plus.
 
-**On cherche.** Les totaux $N_i$, la somme $S$ et les poids $w_i$.
+## Exercice 5 — Six fonctions à hiérarchiser
 
-**Raisonnement.** Démonstration directe : on additionne les notes de chaque fonction, puis on applique la formule du poids.
+**Difficulté : 4/5**
 
-**Étape 1, nombre de comparaisons.** On applique la règle 4 avec $n = 4$ :
-
-$$C = \frac{n(n - 1)}{2} = \frac{4 \times 3}{2} = 6$$
-
-L'énoncé donne six comparaisons, donc la liste est complète.
-
-**Étape 2, totaux.** FP1 gagne trois comparaisons, notées 2, 2 et 3 :
-
-$$N_{FP1} = 2 + 2 + 3 = 7$$
-
-FC1 gagne deux comparaisons, notées 1 et 2 :
-
-$$N_{FC1} = 1 + 2 = 3$$
-
-FC2 gagne une seule comparaison, donc $N_{FC2} = 1$ ; FC3 n'en gagne aucune, donc $N_{FC3} = 0$.
-
-**Étape 3, somme des totaux.** On additionne les quatre totaux :
-
-$$S = N_{FP1} + N_{FC1} + N_{FC2} + N_{FC3} = 7 + 3 + 1 + 0 = 11$$
-
-Contre-calcul : la somme des six notes de l'énoncé vaut aussi $2 + 2 + 3 + 1 + 2 + 1 = 11$.
-
-**Étape 4, poids.** On applique la formule du poids à chaque fonction, avec $S = 11$ :
-
-:::: calcul Poids des quatre fonctions du moyen de vissage
-- [3] La règle 5 donne le poids de la fonction $i$ :
-
-  $$w_i = \frac{N_i}{S} \times 100$$
-
-- [4] Ici $S = 11$ ne divise pas 100 : les poids ne tombent pas juste, et l'on arrondit au dixième en l'annonçant.
-- [3] Pour FP1, avec $N_{FP1} = 7$ :
-
-  $$w_{FP1} = \frac{7}{11} \times 100 = \frac{700}{11} \approx 63{,}6$$
-
-- [3] Pour FC1, avec $N_{FC1} = 3$ :
-
-  $$w_{FC1} = \frac{3}{11} \times 100 = \frac{300}{11} \approx 27{,}3$$
-
-- [3] Pour FC2, avec $N_{FC2} = 1$ :
-
-  $$w_{FC2} = \frac{1}{11} \times 100 = \frac{100}{11} \approx 9{,}1$$
-
-- [4] Pour FC3, le total est nul, donc $w_{FC3} = \dfrac{0}{11} \times 100 = 0$.
-- [1] Résultat, arrondi au dixième :
-
-  $$w_{FP1} \approx 63{,}6 \quad w_{FC1} \approx 27{,}3 \quad w_{FC2} \approx 9{,}1 \quad w_{FC3} = 0$$
-
-::::
-
-**Étape 5, vérification.** La somme des valeurs arrondies vaut :
-
-$$63{,}6 + 27{,}3 + 9{,}1 + 0 = 100{,}0$$
-
-Les valeurs exactes, elles, ont la même somme sans arrondi :
-
-$$\frac{700}{11} + \frac{300}{11} + \frac{100}{11} + 0 = \frac{1\,100}{11} = 100$$
-
-**Conclusion.** Les poids valent environ 63,6 % pour FP1, 27,3 % pour FC1, 9,1 % pour FC2 et 0 % pour FC3 ; ils totalisent 100 %.
-
-:::
-
-```python run
-FUNCTIONS = ["FP1", "FC1", "FC2", "FC3"]
-COMPARISONS = {
-    ("FP1", "FC1"): ("FP1", 2),
-    ("FP1", "FC2"): ("FP1", 2),
-    ("FP1", "FC3"): ("FP1", 3),
-    ("FC1", "FC2"): ("FC1", 1),
-    ("FC1", "FC3"): ("FC1", 2),
-    ("FC2", "FC3"): ("FC2", 1),
-}
-
-PERCENT = 100
-DECIMALS = 1  # weights rounded to the tenth
-
-function_count = len(FUNCTIONS)
-expected = function_count * (function_count - 1) // 2
-print(f"Comparaisons attendues : {expected}, données : {len(COMPARISONS)}")
-
-totals = {name: 0 for name in FUNCTIONS}
-for winner, mark in COMPARISONS.values():
-    if winner is not None:  # None: tie, no point for anyone
-        totals[winner] += mark
-total_sum = sum(totals.values())
-rounded = {
-    name: round(totals[name] / total_sum * PERCENT, DECIMALS)
-    for name in FUNCTIONS
-}
-
-for name in FUNCTIONS:
-    unit = "points" if totals[name] > 1 else "point"
-    line = f"{name} : {totals[name]} {unit}, poids {rounded[name]:g} %"
-    print(line.replace(".", ","))
-rounded_sum = sum(rounded.values())
-line = f"S = {total_sum}, somme des poids arrondis : {rounded_sum:.1f} %"
-print(line.replace(".", ","))
-```
-
-## Exercice 3 — Hiérarchiser six fonctions du moyen de palettisation (exercice pivot : décision)
-
-Le groupe de travail d'AeroRive élargit le tri croisé à six fonctions : FP1, FC1, FC2, FC5, FC6 et FC8. Les six comparaisons de l'exemple travaillé sont conservées. Voici l'ensemble des notes.
+Le groupe d'AeroRive compare six fonctions : FP1, FC1, FC2, FC5, FC6 et FC8. Il garde les six notes de l'exemple travaillé.
 
 | Paire | Gagnante | Note | Paire | Gagnante | Note |
 |---|---|---|---|---|---|
@@ -551,176 +496,190 @@ Le groupe de travail d'AeroRive élargit le tri croisé à six fonctions : FP1, 
 | FC1 et FC5 | FC1 | 1 | FC5 et FC8 | FC8 | 2 |
 | | | | FC6 et FC8 | FC6 | 1 |
 
-1. Vérifiez que les 15 comparaisons sont toutes présentes.
-2. Calculez le total et le poids de chaque fonction, puis vérifiez la somme des poids.
-3. Tracez l'histogramme des poids.
-4. Quelles fonctions méritent le plus d'attention dans le cahier des charges ? Justifiez.
+1. Vérifier que toutes les comparaisons sont présentes.
+2. Calculer le total et le poids de chaque fonction.
+3. Quelles fonctions méritent le plus d'attention ?
 
 **Solution**
 
-Avec $n = 6$, il faut $\dfrac{6 \times 5}{2} = 15$ comparaisons : le tableau en contient bien 15.
+1. Il en faut $6 \times 5/2 = 15$ : le tableau en contient 15.
 
-Les totaux valent $N_{FP1} = 7$, $N_{FC1} = 2$, $N_{FC2} = 1$, $N_{FC5} = 0$, $N_{FC6} = 7$ et $N_{FC8} = 3$, d'où $S = 20$. Les poids sont exacts, sans arrondi : 35 %, 10 %, 5 %, 0 %, 35 % et 15 %, de somme 100 %.
+2. La somme des totaux vaut $S = 7 + 7 + 3 + 2 + 1 + 0 = 20$. Chaque point vaut donc $100/20 = 5$ % :
+
+| Fonction | FP1 | FC6 | FC8 | FC1 | FC2 | FC5 |
+|---|---|---|---|---|---|---|
+| Total | 7 | 7 | 3 | 2 | 1 | 0 |
+| Poids | 35 % | 35 % | 15 % | 10 % | 5 % | 0 % |
 
 ![Tri croisé de six fonctions du moyen de palettisation : quinze comparaisons ; totaux FP1 7, FC1 2, FC2 1, FC5 0, FC6 7, FC8 3, somme 20 ; poids 35 %, 10 %, 5 %, 0 %, 35 % et 15 %](img/fs-tri-croise-pivot.svg)
 
 **Sur le schéma.**
 
-- **Ligne FP1, en bleu.** Quatre cases gagnées, notées 2, 2, 2 et 1, et une égalité avec FC6 : $N_{FP1} = 7$.
-- **Cases écrites en rouge.** FC6 gagne quatre comparaisons, notées 2, 2, 2 et 1 : $N_{FC6} = 7$.
-- **Cases « égal 0 », écrites en gris.** Deux égalités, FP1 contre FC6 et FC1 contre FC8 : elles ne rapportent aucun point.
-- **Interprétation.** La grille compte $\dfrac{6 \times 5}{2} = 15$ cases et la colonne Total donne $S = 20$.
+- **Cases en gris.** Deux égalités, qui ne rapportent aucun point.
+- **Colonne Total.** Pour FC6, on additionne les cases rouges de toute la grille : $2 + 2 + 2 + 1 = 7$.
+- **Interprétation.** Le total d'une fonction ne se lit pas seulement sur sa ligne : c'est l'erreur la plus fréquente.
 
-![Histogramme des poids des six fonctions de l'exercice pivot, à l'échelle : FP1 35 %, FC6 35 %, FC8 15 %, FC1 10 %, FC2 5 % et FC5 0 % ; les trois premières réunissent 85 % du poids total](img/fs-histogramme-pivot.svg)
+3. FP1, FC6 et FC8 réunissent $35 + 35 + 15 = 85$ % du poids.
+
+![Histogramme des poids des six fonctions : FP1 35 %, FC6 35 %, FC8 15 %, FC1 10 %, FC2 5 % et FC5 0 % ; les trois premières réunissent 85 % du poids](img/fs-histogramme-pivot.svg)
 
 **Sur le graphe.**
 
-- **Barres bleue et rouge.** FP1 et FC6 montent à $w = \dfrac{7}{20} \times 100 = 35$ %.
-- **Barre violette.** FC8 atteint $w = \dfrac{3}{20} \times 100 = 15$ %.
-- **Barres orange et brune.** FC1 à 10 % et FC2 à 5 % ; FC5, en cyan, reste à 0 %.
-- **Accolade verte.** FP1, FC6 et FC8 réunissent $35 + 35 + 15 = 85$ % du poids.
-- **Interprétation.** Trois fonctions sur six portent 85 % du poids : l'effort de spécification va d'abord vers elles.
+- **Accolade verte.** La moitié des fonctions porte 85 % du poids.
+- **Interprétation.** L'effort va d'abord à ces trois-là.
 
-Décision : FP1, FC6 et FC8 recevront les critères les plus détaillés, peu de flexibilité et des essais de réception propres à chacune. FC8 rappelle l'évolution du besoin vue au [premier cours](besoin-bete-a-cornes.md) : le futur carton de 8 kg doit être exigé dès l'achat. FC1, FC2 et FC5 restent au cahier des charges, avec des niveaux courants.
+**Décision.** FP1, FC6 et FC8 recevront les critères les plus détaillés et des essais propres. Le futur carton de 8 kg (FC8) doit donc être exigé dès l'achat. Les autres fonctions restent au cahier des charges, avec des exigences courantes.
 
-::: demonstration
+## Exercice 6 — Le technicien n'était pas là
 
-**Données.** Quinze comparaisons notées ; $n = 6$ fonctions.
+**Difficulté : 4/5**
 
-**On cherche.** Les totaux $N_i$, la somme $S$, les poids $w_i$, puis la part des trois fonctions les plus lourdes.
+Le technicien de maintenance était absent de la réunion de l'exercice 5. À son retour, il explique que le dernier équipement a coûté 60 heures d'arrêt, faute d'accès aux pièces. Le groupe revoit trois notes sur FC2 (permettre l'entretien du poste) :
 
-**Raisonnement.** Démonstration directe : on additionne les notes de chaque fonction, on applique la formule du poids, puis on compare les poids.
+- FC1 et FC2 : égalité ;
+- FC2 l'emporte sur FC5 avec la note 3 ;
+- FC2 l'emporte sur FC8 avec la note 2.
 
-**Étape 1, nombre de comparaisons.** On applique la règle 4 avec $n = 6$ :
+1. Calculer les nouveaux totaux.
+2. Calculer les nouveaux poids, arrondis au dixième. Que vaut leur somme ?
+3. Qu'est-ce qui change dans la décision ? Qu'est-ce qui ne change pas ?
+4. Quelle règle de réunion en tirer ?
 
-$$C = \frac{n(n - 1)}{2} = \frac{6 \times 5}{2} = 15$$
+**Solution**
 
-Le tableau compte quinze paires, toutes distinctes, donc aucune comparaison ne manque.
+1. FC2 gagne $3 + 2 = 5$ points. FC1 perd son point contre FC2 : il lui en reste 1. FC8 perd le sien : il lui en reste 2. FP1 et FC6 gardent 7, FC5 garde 0. La somme vaut $S = 7 + 7 + 5 + 2 + 1 + 0 = 22$.
 
-**Étape 2, totaux des deux fonctions de tête.** FP1 gagne contre FC1, FC2, FC5 et FC8 :
+2. FP1 et FC6 : 31,8 %. FC2 : 22,7 %. FC8 : 9,1 %. FC1 : 4,5 %. FC5 : 0 %. La somme des arrondis vaut 99,9 % : c'est normal.
 
-$$N_{FP1} = 2 + 2 + 2 + 1 = 7$$
+3. FC2 passe de la cinquième à la troisième place. Elle doit recevoir des critères détaillés, comme un temps maximal pour changer une pièce. FP1 et FC6 restent en tête : cette partie de la décision est solide.
 
-FC6 gagne contre FC1, FC2, FC5 et FC8 :
+4. On ne vote pas sans les personnes qui vivront avec la machine. Et l'on écrit, à côté de chaque poids, qui était présent.
 
-$$N_{FC6} = 2 + 2 + 2 + 1 = 7$$
+![Exercice 6 : poids avant et après l'avis du technicien ; FC2 passe de 5 à 22,7 %, FC8 de 15 à 9,1 %, FP1 et FC6 restent en tête](img/fs-ex-avis.svg)
 
-**Étape 3, totaux des autres fonctions.** FC8 gagne contre FC2 et FC5 :
+**Sur le graphe.**
 
-$$N_{FC8} = 1 + 2 = 3$$
+- **Barres de FC2.** Trois notes changées suffisent à multiplier son poids par plus de 4.
+- **Barres de FP1 et de FC6.** Elles baissent un peu, car le total des points augmente.
+- **Interprétation.** Avant de s'appuyer sur un classement, on regarde ce qui bouge quand une note change.
 
-FC1 gagne contre FC2 et FC5, donc $N_{FC1} = 1 + 1 = 2$. FC2 gagne seulement contre FC5, donc $N_{FC2} = 1$. FC5 ne gagne rien, donc $N_{FC5} = 0$.
+## Exercice 7 — Le groupe tourne-t-il en rond ? (exercice pivot : probabilités)
 
-**Étape 4, somme des totaux.** On additionne les six totaux :
+**Difficulté : 5/5**
 
-$$S = \sum_i N_i = 7 + 2 + 1 + 0 + 7 + 3 = 20$$
+Un groupe compare cinq fonctions A, B, C, D et E, sans égalité. Voici les gagnantes : A l'emporte sur les quatre autres. B l'emporte sur C et D. C l'emporte sur D et E. D l'emporte sur E. E l'emporte sur B.
 
-Contre-calcul : les quinze notes du tableau ont la même somme, $2 + 2 + 2 + 0 + 1 + 1 + 1 + 2 + 0 + 1 + 2 + 1 + 2 + 2 + 1 = 20$.
+Une **boucle** est un groupe de trois fonctions qu'on ne peut pas ranger : X avant Y, Y avant Z, et pourtant Z avant X.
 
-**Étape 5, poids.** On applique la formule du poids à chaque fonction, avec $S = 20$ :
+1. Trouver une boucle dans ces réponses. Pourquoi est-elle gênante ?
+2. Combien y a-t-il de groupes de trois fonctions parmi cinq ?
+3. Dans un groupe **sans** boucle, une fonction l'emporte sur les deux autres. En déduire que le nombre de boucles vaut :
 
-:::: calcul Poids des six fonctions du moyen de palettisation
-- [3] La règle 5 donne le poids de la fonction $i$ :
+$$T = \frac{n(n-1)(n-2)}{6} - \sum_i \frac{v_i(v_i - 1)}{2}$$
 
-  $$w_i = \frac{N_i}{S} \times 100 = N_i \times \frac{100}{20}$$
+   où $v_i$ est le nombre de victoires de la fonction $i$.
 
-- [4] Or $\dfrac{100}{20} = 5$ exactement : chaque poids vaut 5 fois le total, sans arrondi.
-- [3] Pour FP1 et FC6, avec un total de 7 : $w = 7 \times 5 = 35$.
-- [3] Pour FC8, avec un total de 3 : $w_{FC8} = 3 \times 5 = 15$.
-- [4] Pour FC1, $w_{FC1} = 2 \times 5 = 10$ ; pour FC2, $w_{FC2} = 1 \times 5 = 5$ ; pour FC5, $w_{FC5} = 0 \times 5 = 0$.
-- [1] Résultat, en pourcentage :
+4. Calculer $T$ ici.
+5. Si l'on répondait à pile ou face, quelle serait la probabilité qu'un groupe de trois soit une boucle ? Combien de boucles aurait-on en moyenne ? Comparer.
+6. Quelle comparaison faut-il rediscuter en premier ?
 
-  $$w_{FP1} = w_{FC6} = 35 \quad w_{FC8} = 15 \quad w_{FC1} = 10 \quad w_{FC2} = 5 \quad w_{FC5} = 0$$
+**Rappel.** [Probabilités simples](../../mathematiques/fil-4-statistiques/probabilites-simples.md) : quand tous les cas ont la même chance, on divise le nombre de cas favorables par le nombre de cas possibles.
 
-::::
+**Solution**
 
-**Étape 6, vérification.** La somme des poids vaut :
+1. B avant C, C avant E, E avant B. On ne peut pas ranger ces trois fonctions : chacune devrait passer devant l'autre. Leur poids ne veut plus dire grand-chose.
 
-$$\sum_i w_i = 35 + 10 + 5 + 0 + 35 + 15 = 100$$
+2. On choisit trois fonctions dans l'ordre, puis on divise par les 6 ordres possibles : $5 \times 4 \times 3/6 = 10$ groupes.
 
-**Étape 7, la décision.** Les trois fonctions les plus lourdes réunissent :
+3. Une fonction qui a $v_i$ victoires l'emporte sur $v_i(v_i - 1)/2$ paires d'autres fonctions (règle 4). Chacune de ces paires forme avec elle un groupe sans boucle. Un groupe sans boucle a une seule gagnante, donc il est compté une seule fois. Il reste les boucles.
 
-$$w_{FP1} + w_{FC6} + w_{FC8} = 35 + 35 + 15 = 85$$
+4. Victoires : A 4, B 2, C 2, D 1, E 1. La somme vaut $6 + 1 + 1 + 0 + 0 = 8$, donc $T = 10 - 8 = 2$ boucles. La seconde est B, D, E.
 
-La moitié des fonctions porte 85 % du poids. Or les poids servent à doser l'effort de spécification. Cet effort va donc d'abord vers FP1, FC6 et FC8.
+5. Trois comparaisons à pile ou face donnent $2^3 = 8$ cas. Deux sont des boucles, une dans chaque sens : la probabilité vaut $2/8 = 0{,}25$. Sur 10 groupes, on attend $10 \times 0{,}25 = 2{,}5$ boucles. Avec 2 boucles, le groupe fait **à peine mieux que le hasard**.
 
-**Conclusion.** Les poids valent 35 % pour FP1 et FC6, 15 % pour FC8, 10 % pour FC1, 5 % pour FC2 et 0 % pour FC5. FP1, FC6 et FC8 portent 85 % du poids : elles méritent le plus d'attention au cahier des charges.
+6. **E et B** : cette paire est dans les deux boucles. Si B l'emporte, il n'en reste aucune, et l'ordre devient A, B, C, D, E.
 
-:::
+**Décision.** On rediscute cette seule paire avant de calculer les poids. Souvent, une phrase n'avait pas le même sens pour tous.
+
+Ce programme cherche les boucles. Remplacez les victoires par celles de votre groupe :
 
 ```python run
-FUNCTIONS = ["FP1", "FC1", "FC2", "FC5", "FC6", "FC8"]
-COMPARISONS = {
-    ("FP1", "FC1"): ("FP1", 2), ("FP1", "FC2"): ("FP1", 2),
-    ("FP1", "FC5"): ("FP1", 2), ("FP1", "FC6"): (None, 0),
-    ("FP1", "FC8"): ("FP1", 1), ("FC1", "FC2"): ("FC1", 1),
-    ("FC1", "FC5"): ("FC1", 1), ("FC1", "FC6"): ("FC6", 2),
-    ("FC1", "FC8"): (None, 0), ("FC2", "FC5"): ("FC2", 1),
-    ("FC2", "FC6"): ("FC6", 2), ("FC2", "FC8"): ("FC8", 1),
-    ("FC5", "FC6"): ("FC6", 2), ("FC5", "FC8"): ("FC8", 2),
-    ("FC6", "FC8"): ("FC6", 1),
-}
-TOP_COUNT = 3
-PERCENT = 100
+from itertools import combinations
 
-function_count = len(FUNCTIONS)
-expected = function_count * (function_count - 1) // 2
-print(f"Comparaisons attendues : {expected}, données : {len(COMPARISONS)}")
+WINS = {"A": "BCDE", "B": "CD", "C": "DE", "D": "E", "E": "B"}
 
-totals = {name: 0 for name in FUNCTIONS}
-for winner, mark in COMPARISONS.values():
-    if winner is not None:  # None: tie, no point for anyone
-        totals[winner] += mark
-total_sum = sum(totals.values())
-weights = {name: totals[name] / total_sum * PERCENT for name in FUNCTIONS}
+def is_loop(group):
+    """Dans une boucle, chacune des trois l'emporte une fois."""
+    return all(sum(y in WINS[x] for y in group) == 1 for x in group)
 
-# Heaviest first; sorted() keeps the list order between equal weights.
-ranking = sorted(FUNCTIONS, key=weights.get, reverse=True)
-for name in ranking:
-    unit = "points" if totals[name] > 1 else "point"
-    print(f"{name} : {totals[name]} {unit}, poids {weights[name]:g} %")
-print(f"S = {total_sum}, somme des poids : {sum(weights.values()):g} %")
-
-top = ranking[:TOP_COUNT]
-top_weight = sum(weights[name] for name in top)
-print(f"Fonctions prioritaires : {', '.join(top)}, {top_weight:g} % du poids")
+loops = [group for group in combinations(WINS, 3) if is_loop(group)]
+print(f"boucles : {len(loops)}")
+for group in loops:
+    print(", ".join(group))
 ```
+
+![Exercice 7 : flèches de la gagnante vers la perdante entre les fonctions B, C, D et E ; la flèche rouge de E vers B ferme deux boucles](img/fs-ex-boucles.svg)
+
+**Sur le schéma.**
+
+- **Flèches grises.** Elles descendent toutes de B vers E : un ordre existe.
+- **Flèche rouge.** Elle remonte de E vers B et ferme les deux boucles. La fonction A, qui gagne partout, n'est pas dessinée.
+- **Interprétation.** Une seule réponse suffit à rendre un classement douteux.
 
 # Ce qu'il faut retenir
 
-- Une fonction de service est une action attendue du produit, exprimée en finalité : un verbe à l'infinitif, des compléments pris dans le milieu extérieur, aucune solution.
+## Cinq questions pour vérifier
 
-- Une fonction principale relie deux éléments du milieu extérieur à travers le produit ; une fonction contrainte adapte le produit à un seul élément.
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- On repère les fonctions par des codes FP1, FC1… et l'on distingue fonctions d'usage et fonctions d'estime.
+1. « Ne pas faire de bruit. » Pourquoi cette phrase n'est-elle pas une bonne fonction ?
+2. Une fonction relie le produit à un seul élément du milieu extérieur. Quelle est sa sorte ?
+3. On compare 7 fonctions deux à deux. Combien de comparaisons faut-il ?
+4. Une fonction a 6 points sur un total de 24. Quel est son poids ?
+5. Une fonction a un poids de 0 %. Faut-il la supprimer ? Répondez par oui ou non et justifiez.
 
-- Le tri croisé compare chaque paire de fonctions avec une note de 0 à 3.
+**Solution**
 
+1. **Elle contient une négation.** On écrit par exemple « respecter le calme de l'atelier », et le niveau de bruit devient un critère. À revoir : [Règle 1](#regle-1-ecrire-une-fonction-de-service-six-controles).
+2. **Une fonction contrainte.** À revoir : [Règle 2](#regle-2-reperer-chaque-fonction-par-un-code).
+3. **21.** $7 \times 6/2 = 21$. À revoir : [Règle 4](#regle-4-comparer-les-fonctions-deux-a-deux).
+4. **25 %.** $6/24 \times 100 = 25$. À revoir : [Règle 5](#regle-5-calculer-le-poids-de-chaque-fonction).
+5. **Non.** Elle passe après les autres, mais elle reste demandée. À revoir : [Pièges classiques](#pieges-classiques).
+
+## L'essentiel
+
+- Une fonction de service s'écrit avec un verbe à l'infinitif, sans solution, sans nombre et sans négation.
+- Deux éléments reliés : fonction principale. Un seul : fonction contrainte.
+- On compare les fonctions deux à deux, avec une note de 0 à 3 :
   - $\boldsymbol{C = \dfrac{n(n - 1)}{2}}$
-
-- Le poids d'une fonction est sa part du total des points ; la somme des poids vaut 100 %, et tout arrondi s'annonce.
-
+- Le poids est la part des points :
   - $\boldsymbol{w_i = \dfrac{N_i}{S} \times 100}$
-
-- Un poids nul ne retire pas la fonction du cahier des charges : il dit seulement qu'elle passe après les autres.
+- Un poids résume l'avis d'un groupe. Il ne supprime aucune fonction, et il ne baisse aucune obligation.
+- Image mentale : un tournoi. Chaque fonction joue contre toutes les autres, et l'on compte les points à la fin.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Écrire une fonction | verbe à l'infinitif, compléments du milieu extérieur, aucune solution | Règle 1 |
-| Repérer une solution cachée | barrer les nombres et les composants | Pièges classiques |
-| Classer une fonction | deux éléments : FP ; un seul élément : FC | Règle 2 |
-| Nommer une fonction dans les documents | codes FP1, FC1… | Règle 2 |
-| Compter les comparaisons | $C = n(n - 1)/2$ | Règle 4 |
+| Écrire une fonction | verbe à l'infinitif + éléments du milieu extérieur, sans solution ni nombre | Règle 1 |
+| Repérer une solution cachée | barrer les nombres et les composants, puis relire | Piège 1 |
+| Classer une fonction | deux éléments : FP ; un seul : FC | Règle 2 |
+| Vérifier une fonction | usage : une mesure ; estime : un avis d'utilisateurs | Règle 3, exercice 2 |
+| Compter les comparaisons | nombre de fonctions × (ce nombre − 1) ÷ 2 | Règle 4 |
 | Noter une paire | 0 égalité, 1 légèrement, 2 moyennement, 3 nettement | Règle 4 |
-| Calculer un poids | $w_i = N_i / S \times 100$ | Règle 5 |
-| Décider où porter l'effort | histogramme trié, fonctions de tête | Exercice 3 |
+| Calculer un poids | points de la fonction ÷ total des points × 100 | Règle 5 |
+| Juger si le classement est solide | changer une note et regarder si l'ordre change | Exercice 6 |
+| Trouver une réponse incohérente | chercher X avant Y, Y avant Z, Z avant X | Exercice 7 |
 
 # Ressources et liens
 
-- [Fonctions de service : fonctions principales et fonctions contraintes](https://www.youtube.com/results?search_query=fonctions+de+service+fonction+principale+fonction+contrainte)
-- [Tri croisé et hiérarchisation des fonctions](https://www.youtube.com/results?search_query=tri+crois%C3%A9+hi%C3%A9rarchisation+des+fonctions+analyse+fonctionnelle)
-- [Méthode APTE (application aux techniques d'entreprise), analyse fonctionnelle du besoin](https://www.youtube.com/results?search_query=m%C3%A9thode+APTE+analyse+fonctionnelle+du+besoin)
-- [NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel, Association française de normalisation (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
-- [NF EN 1325, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)
+## Sources du cours
+
+- [Fabien Audry, *La démarche d'analyse fonctionnelle*, académie de Versailles, 2010 (PDF)](https://sti.ac-versailles.fr/IMG/pdf/Analyse_fonctionnelle_2010.pdf) : définition et écriture des fonctions de service, fonctions principales et contraintes.
+- [*Compromis complexité, efficacité et coût*, fiche 1.1.3 de technologie, académie de Bordeaux, 2017 (PDF)](https://ent2d.ac-bordeaux.fr/disciplines/sti-lycee/wp-content/uploads/sites/41/2017/10/T.C.-1.1.3.pdf) : tableau de tri croisé, notes de 0 à 3 et poids en pourcentage.
+
+## Vidéos et liens
+
+- [Vidéos : tri croisé et hiérarchisation des fonctions (YouTube)](https://www.youtube.com/results?search_query=tri+crois%C3%A9+hi%C3%A9rarchisation+des+fonctions+analyse+fonctionnelle)
+- [NF EN 16271, février 2013, expression fonctionnelle du besoin et cahier des charges fonctionnel (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
+- [NF EN 1325, avril 2014, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)

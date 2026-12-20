@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 6 : le poids avant et après l’avis du technicien</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 6 : le poids avant et après l’avis du technicien</text>
+  <polyline points="90.0,320.0 880.0,320.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="324.0" font-size="12.5" fill="#6b7280" text-anchor="end">0</text>
+  <polyline points="90.0,257.5 880.0,257.5" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="261.5" font-size="12.5" fill="#6b7280" text-anchor="end">10</text>
+  <polyline points="90.0,195.0 880.0,195.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="199.0" font-size="12.5" fill="#6b7280" text-anchor="end">20</text>
+  <polyline points="90.0,132.5 880.0,132.5" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="136.5" font-size="12.5" fill="#6b7280" text-anchor="end">30</text>
+  <polyline points="90.0,70.0 880.0,70.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="74.0" font-size="12.5" fill="#6b7280" text-anchor="end">40</text>
+  <polyline points="90.0,64.0 90.0,320.0 880.0,320.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="86.0" y="56.0" font-size="12.5" fill="#6b7280" text-anchor="start">poids (%)</text>
+  <rect x="112.4" y="101.2" width="42.1" height="218.8" fill="#6b7280"/>
+  <text x="133.4" y="94.2" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">35</text>
+  <rect x="157.2" y="121.2" width="42.1" height="198.8" fill="#2563eb"/>
+  <text x="178.2" y="114.2" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">31,8</text>
+  <text x="155.8" y="340.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">FP1</text>
+  <rect x="244.0" y="101.2" width="42.1" height="218.8" fill="#6b7280"/>
+  <text x="265.1" y="94.2" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">35</text>
+  <rect x="288.8" y="121.2" width="42.1" height="198.8" fill="#2563eb"/>
+  <text x="309.9" y="114.2" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">31,8</text>
+  <text x="287.5" y="340.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">FC6</text>
+  <rect x="375.7" y="288.8" width="42.1" height="31.2" fill="#6b7280"/>
+  <text x="396.8" y="281.8" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">5</text>
+  <rect x="420.5" y="178.1" width="42.1" height="141.9" fill="#ea580c"/>
+  <text x="441.5" y="171.1" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">22,7</text>
+  <text x="419.2" y="340.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">FC2</text>
+  <rect x="507.4" y="226.2" width="42.1" height="93.8" fill="#6b7280"/>
+  <text x="528.5" y="219.2" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">15</text>
+  <rect x="552.1" y="263.1" width="42.1" height="56.9" fill="#2563eb"/>
+  <text x="573.2" y="256.1" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">9,1</text>
+  <text x="550.8" y="340.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">FC8</text>
+  <rect x="639.0" y="257.5" width="42.1" height="62.5" fill="#6b7280"/>
+  <text x="660.1" y="250.5" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">10</text>
+  <rect x="683.8" y="291.9" width="42.1" height="28.1" fill="#2563eb"/>
+  <text x="704.9" y="284.9" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">4,5</text>
+  <text x="682.5" y="340.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">FC1</text>
+  <rect x="770.7" y="320.0" width="42.1" height="0.0" fill="#6b7280"/>
+  <text x="791.8" y="313.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">0</text>
+  <rect x="815.5" y="320.0" width="42.1" height="0.0" fill="#2563eb"/>
+  <text x="836.5" y="313.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">0</text>
+  <text x="814.2" y="340.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">FC5</text>
+  <rect x="250.0" y="363.0" width="14.0" height="14.0" fill="#6b7280"/>
+  <text x="270.0" y="375.0" font-size="13" fill="#1f2937" text-anchor="start">avant</text>
+  <rect x="370.0" y="363.0" width="14.0" height="14.0" fill="#2563eb"/>
+  <text x="390.0" y="375.0" font-size="13" fill="#1f2937" text-anchor="start">après</text>
+  <rect x="490.0" y="363.0" width="14.0" height="14.0" fill="#ea580c"/>
+  <text x="510.0" y="375.0" font-size="13" fill="#1f2937" text-anchor="start">après, fonction FC2</text>
+</svg>
