@@ -47395,6 +47395,160 @@
         "findings": "Contrôle du code sans remarque ; sorties identiques dans la page du site.",
         "fingerprint": "f4d516e8b194",
         "invariants": "4c0146269876"
+      },
+      {
+        "agent": "prof",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Ajout demandé par Timmy : le lien entre SQL et les ensembles (union, intersection, différence, inclusion, complémentaire), un piège et une question dans l'exercice 7.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "prof",
+        "pass": 8,
+        "date": "2026-12-20",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Lois de De Morgan ajoutées à partir des notes personnelles de Timmy sur SQL ; chaque loi expliquée en une phrase et testée.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "prof",
+        "pass": 9,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Partie relue : notions hors programme annoncées, deux objectifs réunis pour rester à cinq.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "sources",
+        "pass": 3,
+        "date": "2026-12-20",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Documentation de PostgreSQL 17 lue : UNION, INTERSECT et EXCEPT retirent les doublons et demandent les mêmes colonnes. Ces mots sont absents du programme de NSI terminale, le cours le dit.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Outil humanizer : 0 remarque.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 8,
+        "date": "2026-12-20",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Partie ajoutée relue : phrases courtes, aucune à couper.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 9,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Le reste du cours est inchangé, sauf deux objectifs réunis en un seul.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Contrôle du français : 0 erreur.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 8,
+        "date": "2026-12-20",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Avertissements sur les repères et mots SQL laissés : ils sont expliqués dans le cours.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 9,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Blocs faciles inchangés depuis la série précédente.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Dessin des six opérations ajouté et regardé : zones bleues conformes à chaque opération, numéros lisibles.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc",
+        "drawings": "b01b1a2769c1"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Union 1, 2, 3 ; intersection 3 ; différence 2 ; réponse vide du piège n°6 : quatre requêtes exécutées dans SQLite.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 8,
+        "date": "2026-12-20",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Lois de De Morgan : les deux requêtes rendent l'intervention 100. Formule de l'union : 2 + 2 - 1 = 3 machines.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 9,
+        "date": "2026-12-20",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Exercice 7, question 5 exécutée dans SQLite : réponse 1, la scie. Autres requêtes du cours relancées, mêmes réponses.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Programme de la jointure relancé : 4 lignes puis 3,5 h.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 8,
+        "date": "2026-12-20",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Programme du parcours relancé : tour à 1 pas, presse à 2 pas.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 9,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Aucun programme modifié par l'ajout sur les ensembles.",
+        "fingerprint": "307886bdcf78",
+        "invariants": "88af6825effc"
       }
     ],
     "informatique/bases-de-donnees/graphes-de-connaissance.md": [

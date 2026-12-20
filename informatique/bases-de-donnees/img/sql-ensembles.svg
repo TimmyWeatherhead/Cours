@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Six dessins d&#x27;ensembles : union, machines 1, 2 et 3 ; intersection, machine 3 ; différence A privé de B, machine 2 ; différence symétrique, machines 1 et 2 ; ensembles disjoints, interventions d&#x27;Alice 100 et 102 et de Bilal 101 et 103 ; inclusion, les machines réparées 1, 2 et 3 parmi les machines 1, 2, 3 et 4</title>
+<defs><clipPath id="c0"><circle cx="197" cy="135" r="62"/></clipPath><clipPath id="c1"><circle cx="497" cy="135" r="62"/></clipPath><clipPath id="c2"><circle cx="797" cy="135" r="62"/></clipPath><clipPath id="c3"><circle cx="197" cy="400" r="62"/></clipPath></defs>
+<rect x="1" y="1" width="918" height="558" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<text x="460" y="32" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Les opérations sur les ensembles, avec les machines de l&#x27;atelier</text>
+<circle cx="123" cy="135" r="62" fill="#93c5fd" />
+<circle cx="197" cy="135" r="62" fill="#93c5fd" />
+<circle cx="123" cy="135" r="62" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<circle cx="197" cy="135" r="62" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text x="99" y="140" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<text x="160" y="140" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<text x="221" y="140" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="109" y="65" font-size="13" fill="#1f2937" text-anchor="middle">A : Alice</text>
+<text x="211" y="65" font-size="13" fill="#1f2937" text-anchor="middle">B : Bilal</text>
+<text x="160" y="227" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Union</text>
+<text x="160" y="247" font-size="15" fill="#1f2937" text-anchor="middle">A ∪ B</text>
+<text x="160" y="266" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">UNION</text>
+<circle cx="423" cy="135" r="62" fill="#93c5fd" clip-path="url(#c1)"/>
+<circle cx="423" cy="135" r="62" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<circle cx="497" cy="135" r="62" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text x="399" y="140" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<text x="460" y="140" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<text x="521" y="140" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="409" y="65" font-size="13" fill="#1f2937" text-anchor="middle">A : Alice</text>
+<text x="511" y="65" font-size="13" fill="#1f2937" text-anchor="middle">B : Bilal</text>
+<text x="460" y="227" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Intersection</text>
+<text x="460" y="247" font-size="15" fill="#1f2937" text-anchor="middle">A ∩ B</text>
+<text x="460" y="266" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">INTERSECT</text>
+<circle cx="723" cy="135" r="62" fill="#93c5fd" />
+<circle cx="797" cy="135" r="62" fill="#ffffff" />
+<circle cx="723" cy="135" r="62" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<circle cx="797" cy="135" r="62" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text x="699" y="140" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<text x="760" y="140" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<text x="821" y="140" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="709" y="65" font-size="13" fill="#1f2937" text-anchor="middle">A : Alice</text>
+<text x="811" y="65" font-size="13" fill="#1f2937" text-anchor="middle">B : Bilal</text>
+<text x="760" y="227" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Différence</text>
+<text x="760" y="247" font-size="15" fill="#1f2937" text-anchor="middle">A \ B</text>
+<text x="760" y="266" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">EXCEPT</text>
+<circle cx="123" cy="400" r="62" fill="#93c5fd" />
+<circle cx="197" cy="400" r="62" fill="#93c5fd" />
+<circle cx="123" cy="400" r="62" fill="#ffffff" clip-path="url(#c3)"/>
+<circle cx="123" cy="400" r="62" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<circle cx="197" cy="400" r="62" fill="none" stroke="#1f2937" stroke-width="1.8"/>
+<text x="99" y="405" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<text x="160" y="405" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<text x="221" y="405" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<text x="109" y="330" font-size="13" fill="#1f2937" text-anchor="middle">A : Alice</text>
+<text x="211" y="330" font-size="13" fill="#1f2937" text-anchor="middle">B : Bilal</text>
+<text x="160" y="492" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Différence symétrique</text>
+<text x="160" y="512" font-size="15" fill="#1f2937" text-anchor="middle">A Δ B</text>
+<text x="160" y="531" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">union privée de l&#x27;intersection</text>
+<circle cx="392" cy="400" r="58" fill="#93c5fd" stroke="#1f2937" stroke-width="1.8"/>
+<circle cx="528" cy="400" r="58" fill="#93c5fd" stroke="#1f2937" stroke-width="1.8"/>
+<text x="392" y="396" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">100</text>
+<text x="392" y="418" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">102</text>
+<text x="528" y="396" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">101</text>
+<text x="528" y="418" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">103</text>
+<text x="392" y="334" font-size="13" fill="#1f2937" text-anchor="middle">A : Alice</text>
+<text x="528" y="334" font-size="13" fill="#1f2937" text-anchor="middle">B : Bilal</text>
+<text x="460" y="492" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Ensembles disjoints</text>
+<text x="460" y="512" font-size="15" fill="#1f2937" text-anchor="middle">A ∩ B = ∅</text>
+<text x="460" y="531" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">aucune intervention commune</text>
+<circle cx="760" cy="400" r="70" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<circle cx="746" cy="408" r="44" fill="#93c5fd" stroke="#1f2937" stroke-width="1.8"/>
+<text x="746" y="398" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">1   2</text>
+<text x="746" y="424" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<text x="808" y="392" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<text x="746" y="324" font-size="13" fill="#1f2937" text-anchor="middle">A : réparées, B : toutes les machines</text>
+<text x="760" y="492" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Inclusion</text>
+<text x="760" y="512" font-size="15" fill="#1f2937" text-anchor="middle">A ⊂ B</text>
+<text x="760" y="531" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">clé étrangère vers clé primaire</text>
+</svg>

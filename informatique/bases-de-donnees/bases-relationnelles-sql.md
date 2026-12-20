@@ -14,10 +14,10 @@ resume: Une base relationnelle range les données dans des tables reliées par d
 
 **À la fin de ce cours, vous saurez :**
 
-- lire un schéma relationnel et y repérer les clés (exercices 3 et 4) ;
-- trouver les anomalies d'un tableau mal découpé (exercice 4) ;
+- lire un schéma relationnel, ses clés, et trouver les anomalies d'un mauvais découpage (exercices 3 et 4) ;
 - écrire une requête qui choisit, trie ou additionne des lignes (exercices 1 et 2) ;
 - recoller deux tables avec une jointure et prévoir son nombre de lignes (exercices 3, 6 et 7) ;
+- relier les requêtes à l'union et à l'intersection de deux ensembles (exercice 7) ;
 - ajouter, modifier et supprimer des lignes sans casser les liens entre les tables (exercice 5).
 
 **Par où passer :**
@@ -241,6 +241,68 @@ $$N_{\text{jointure}} = n \times 1 = n$$
 
 Une clé étrangère peut aussi rester vide : elle vaut alors `NULL`, et la ligne ne trouve aucune machine. Ce cas est traité dans [jointures SQL](jointures-sql.md).
 
+## Le lien avec les ensembles
+
+Une table sans doublon est un **ensemble** au sens des mathématiques : un ensemble de lignes. Les opérations sur les ensembles existent donc aussi en SQL.
+
+Notons $A$ l'ensemble des machines réparées par Alice et $B$ celui des machines réparées par Bilal. La base donne $A = \{2\,;\,3\}$ et $B = \{1\,;\,3\}$.
+
+![Six dessins d'ensembles : union, machines 1, 2 et 3 ; intersection, machine 3 ; différence A privé de B, machine 2 ; différence symétrique, machines 1 et 2 ; ensembles disjoints, interventions d'Alice 100 et 102 et de Bilal 101 et 103 ; inclusion, les machines réparées 1, 2 et 3 parmi les machines 1, 2, 3 et 4](img/sql-ensembles.svg)
+
+**Sur le schéma.**
+
+- **En bleu.** Les éléments que l'opération garde.
+- **Union et intersection.** La machine 3 a été réparée par les deux techniciens. L'union ne la compte qu'une fois.
+- **Ensembles disjoints.** Ils n'ont aucun élément commun. Ici, chaque intervention a un seul technicien.
+- **Inclusion.** On suppose qu'une machine neuve, la 4, vient d'arriver : elle est dans l'atelier, mais personne ne l'a encore réparée.
+- **Interprétation.** Le même dessin sert en probabilités, pour la [réunion de deux événements](../../mathematiques/fil-4-statistiques/probabilites-simples.md).
+
+| Ensembles | Se lit | Mot SQL | Réponse |
+|---|---|---|---|
+| $A \cup B$ | dans $A$ ou dans $B$ | `UNION` | 1, 2, 3 |
+| $A \cap B$ | dans $A$ et dans $B$ | `INTERSECT` | 3 |
+| $A \setminus B$ | dans $A$, pas dans $B$ | `EXCEPT` | 2 |
+
+On place le mot SQL entre deux requêtes qui ont les mêmes colonnes. Voici l'intersection, les machines réparées par Alice **et** par Bilal :
+
+```sql
+SELECT machine_id FROM Intervention WHERE technicien_id = 10
+INTERSECT
+SELECT machine_id FROM Intervention WHERE technicien_id = 11;
+```
+
+Ces trois mots dépassent le programme de terminale. L'idée, elle, est déjà partout dans le cours :
+
+- **`OR` et `AND`.** Dans un `WHERE`, `OR` fait l'union des lignes qui remplissent chaque condition, `AND` leur intersection.
+- **Clé étrangère.** L'intégrité référentielle est une **inclusion** : les valeurs de `machine_id` forment une partie des `id` de Machine, ce qui se note $\subset$.
+- **Jointure.** Ce n'est pas une intersection. Elle part du produit cartésien et garde les paires dont les clés sont égales : chaque ligne réunit les colonnes des deux tables.
+
+Le mot `NOT` donne le **complémentaire**, noté $\overline{A}$ : toutes les lignes qui ne remplissent pas la condition. Les **lois de De Morgan** disent comment il se combine avec l'union et l'intersection :
+
+$$\overline{A \cup B} = \overline{A} \cap \overline{B}$$
+
+N'être « ni dans $A$ ni dans $B$ », c'est être hors de $A$ **et** hors de $B$. De même, ne pas être dans les deux à la fois, c'est être hors de $A$ **ou** hors de $B$ :
+
+$$\overline{A \cap B} = \overline{A} \cup \overline{B}$$
+
+Ces deux conditions donnent donc la même réponse, l'intervention 100, la seule qui ne concerne ni la presse ni la scie :
+
+```sql
+SELECT id FROM Intervention
+WHERE NOT (machine_id = 3 OR machine_id = 1);
+
+SELECT id FROM Intervention
+WHERE machine_id <> 3 AND machine_id <> 1;
+```
+
+Le signe `<>` veut dire « différent de ».
+
+Pour compter une union, on retire une fois les éléments communs, sinon ils comptent double. Notons $N$ le nombre d'éléments d'un ensemble :
+
+$$N(A \cup B) = N(A) + N(B) - N(A \cap B)$$
+
+Ici, $2 + 2 - 1 = 3$ machines. La démonstration est faite dans [Probabilités simples](../../mathematiques/fil-4-statistiques/probabilites-simples.md).
+
 ## Modifier les données
 
 Trois commandes changent le contenu de la base :
@@ -437,6 +499,14 @@ print("total :", str(total).replace(".", ","), "h")
 >
 > **Correction.** On écrit `1.5`, avec un point.
 
+> **Piège n°6** : écrire `AND` pour chercher ce que deux lignes différentes ont en commun.
+>
+> **Copie fautive.** `WHERE technicien_id = 10 AND technicien_id = 11` pour trouver les machines réparées par Alice et par Bilal.
+>
+> **Diagnostic.** `AND` teste une seule ligne à la fois. Aucune intervention n'a deux techniciens : la réponse est vide.
+>
+> **Correction.** On fait l'intersection de deux requêtes avec `INTERSECT`. La réponse est la machine 3.
+
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution. Les exercices 1, 2, 3, 5 et 6 partent de la base de l'atelier, telle qu'elle est au début de l'exemple travaillé.
@@ -630,6 +700,7 @@ Une pièce passe d'une machine à l'autre. On ajoute la table **Flux**(`amont_id
 2. Écrivez la requête qui donne les machines à deux pas de la scie. Il faut lire la table Flux deux fois.
 3. Combien de jointures faut-il pour les machines à $k$ pas ?
 4. Les pièces à reprendre repartent maintenant de la presse vers la scie. Pourquoi un programme qui suit les flux doit-il noter les machines déjà vues ?
+5. On revient aux deux flux du tableau. La machine d'entrée envoie des pièces sans en recevoir. Trouvez-la avec une opération sur deux ensembles, puis écrivez la requête.
 
 **Solution**
 
@@ -652,6 +723,13 @@ WHERE f1.amont_id = 1;
 
 3. **Plusieurs pas.** Un pas demande une copie de Flux et aucune jointure. Chaque pas de plus ajoute une copie, donc une jointure : il en faut $k - 1$.
 4. **Retour.** Les flux forment une boucle : scie, tour, presse, scie. Sans mémoire des machines vues, le programme tournerait sans fin.
+5. **Machine d'entrée.** Les machines amont forment l'ensemble $\{1\,;\,2\}$, les machines aval $\{2\,;\,3\}$. La machine d'entrée est dans le premier, pas dans le second : c'est la différence, et la réponse est 1, la scie.
+
+```sql
+SELECT amont_id FROM Flux
+EXCEPT
+SELECT aval_id FROM Flux;
+```
 
 Si l'on ne connaît pas le nombre de pas, on ne sait pas combien de jointures écrire. « Tout ce qui est relié, à n'importe quelle distance » est un parcours de graphe : c'est le point fort des [bases orientées graphe](bases-orientees-graphe.md).
 
@@ -710,6 +788,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. La base e
 - `INSERT`, `UPDATE` et `DELETE` changent le contenu. Les deux derniers demandent presque toujours un `WHERE`.
 - Une jointure clé étrangère égale clé primaire rend autant de lignes que la table qui porte la clé étrangère :
   - $\boldsymbol{N_{\text{jointure}} = n}$
+- Une table sans doublon est un ensemble : `UNION`, `INTERSECT` et `EXCEPT` sont l'union, l'intersection et la différence.
 - Image mentale : la clé étrangère est une étiquette avec un numéro, la jointure va chercher la fiche qui porte ce numéro.
 
 # Récapitulatif / antisèche
@@ -722,6 +801,8 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. La base e
 | Compter, additionner, faire une moyenne | `COUNT(*)`, `SUM(…)`, `AVG(…)` | Compter et additionner |
 | Recoller deux tables | `JOIN B ON A.b_id = B.id` | La jointure |
 | Contrôler une jointure | autant de lignes que la table qui porte la clé étrangère | Nombre de lignes |
+| Réunir, croiser ou soustraire deux réponses | `UNION`, `INTERSECT`, `EXCEPT` entre deux requêtes de mêmes colonnes | Les ensembles |
+| Simplifier une condition avec `NOT` | `NOT (a OR b)` devient `NOT a AND NOT b` | Les ensembles |
 | Ajouter une ligne | `INSERT INTO … (colonnes) VALUES (…)` | Modifier les données |
 | Modifier ou supprimer sans risque | tester le `WHERE` avec un `SELECT`, puis `UPDATE` ou `DELETE` | Piège n°3 |
 | Supprimer une ligne citée ailleurs | d'abord les lignes qui la citent, ensuite la ligne | Exercice 5 |
@@ -741,5 +822,6 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. La base e
 - [Vidéos : modèle relationnel et SQL, NSI terminale (YouTube)](https://www.youtube.com/results?search_query=mod%C3%A8le+relationnel+SQL+NSI+terminale)
 - [Documentation de PostgreSQL : contraintes, clés primaires et clés étrangères](https://docs.postgresql.fr/current/ddl-constraints.html)
 - [Documentation de PostgreSQL : expressions de table, jointures et regroupements](https://docs.postgresql.fr/current/queries-table-expressions.html)
+- [Documentation de PostgreSQL : combiner des requêtes avec UNION, INTERSECT et EXCEPT](https://docs.postgresql.fr/current/queries-union.html)
 - [V. Berten, Graph DB (graph database) vs RDBMS (Smals Research, 2017)](https://www.smalsresearch.be/graph-db-vs-rdbms/)
 - [Documentation de PostgreSQL : le langage SQL](https://www.postgresql.org/docs/current/sql.html)
