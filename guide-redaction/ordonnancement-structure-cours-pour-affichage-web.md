@@ -297,6 +297,8 @@ Entre deux lignes `---`, en tête du fichier (code `en-tete-absent` s'il manque)
 
 Le texte ne recommence pas par `# Titre` : le site affiche déjà le titre (code `titre-repete`). Un champ obligatoire absent ou vide donne `en-tete-champ`.
 
+**Types de documents.** Le dossier d'une page dit son type (demande de Timmy, 2026-12-20) : une page de `parcours/` est un parcours, une page de `tips/` est une fiche, toute autre page est un cours. Les règles d'un cours (programme officiel, démonstrations, passes des agents) ne s'appliquent qu'aux cours, même quand une matière entière est inscrite (`tools/document_kinds/`).
+
 **Taille d'un cours.** Le fichier `.md` d'un cours pèse **100 Ko au plus** (1 Ko = 1 024 octets, comme l'Explorateur de Windows ; demande de Timmy, 2026-12-17). Plus long : code `taille-grande`, à découper en deux cours ou à alléger. C'est une erreur dans les dossiers de `course_size.folders`, un avertissement ailleurs. Il n'y a plus de minimum depuis le 19 décembre 2026 : un cours s'arrête quand la notion est expliquée, sans remplissage.
 
 ## 4. Le chapeau : les lignes avant le premier titre

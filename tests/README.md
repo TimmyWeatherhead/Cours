@@ -2,7 +2,7 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1937 tests**, tous verts le 2026-12-17 (les 8 tests des pièges et les 28 tests de la reprise : le 2026-12-18). Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1942 tests**, tous verts le 2026-12-17 (les 8 tests des pièges et les 28 tests de la reprise : le 2026-12-18 ; les 5 tests des types de documents : le 2026-12-20). Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt      | Suite                                                                                                                                   | Tests                                                                                                                                                                                                                                        | Lancer                                                                                         | En CI                                                                                                                                                       |
 | ---------- | --------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -26,6 +26,7 @@ Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, 
 | Cours      | gestionnaire des prompts `tests/test_prompt_manager.py`                                                                                               | 14                                                                                                                                                                                                                                          | même commande                                                                                  | `check-format.yml` (`prompt_manager.py --check` : gestionnaire à jour)                                                                  |
 | Cours      | difficulté des exercices `tests/test_exercise_levels.py`                                                                                              | 14                                                                                                                                                                                                                                          | même commande                                                                                  | `check-format.yml` (`check_format.py`, cours de `exercise_levels.folders`)                                                               |
 | Cours      | identifiants des cours `tests/test_course_ids.py` | 6 | même commande | `check-format.yml` (`check_format.py`, codes `id-absent`, `id-format`, `id-doublon`) |
+| Cours      | types de documents `tests/test_document_kinds.py` | 5 | même commande | `check-format.yml` (`check_format.py`) |
 | Cours      | taille des cours `tests/test_course_size.py` | 5 | même commande | `check-format.yml` (`check_format.py`, code `taille-grande`) |
 | Cours      | pièges des cours `tests/test_course_traps.py` | 8 | même commande | `check-format.yml` (`check_format.py`, code `maths-pieges`) |
 | Cours      | accueil du lecteur `tests/test_course_welcome.py` | 8 | même commande | `check-format.yml` (`check_format.py`, codes `reprise-objectifs`, `reprise-parcours`, `reprise-questions`) |
@@ -1102,6 +1103,16 @@ Après la PR Cours #153 (protection du Python des cours) : modules du navigateur
 - sources : un cours dont aucune preuve ne cite de source n'a pas besoin de la liste.
 - inscription : check_format.py ne dit rien d'un cours non inscrit et refuse le même cours une fois son dossier inscrit.
 - rapport : review_courses.py montre les nouvelles règles et les anciennes (pièges, exercices, accueil du lecteur) sur un cours non inscrit, et sort en échec ; un dossier sans cours est refusé.
+
+# 1 septdecies. Dépôt Cours : les types de documents (5)
+
+`tests/test_document_kinds.py` : paquet `tools/document_kinds/` (conception par le domaine : le domaine ne lit aucun fichier), appelé par `check_format.py` avant d'appliquer une règle de cours.
+
+- une page de « parcours » est un parcours, une page de « tips » est une fiche, le reste est un cours.
+- un cours dont le nom contient « parcours » reste un cours.
+- un chemin écrit à la manière de Windows donne le même type.
+- dans une matière inscrite en entier, les règles d'un cours visent le cours, pas le parcours ni la fiche.
+- les dossiers sans identifiant obligatoire sont ceux des parcours et des fiches.
 
 # 2. Dépôt site-cours : les tests du site (1258)
 

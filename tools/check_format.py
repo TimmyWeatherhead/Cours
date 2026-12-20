@@ -53,6 +53,7 @@ import course_revision
 import course_size
 import course_traps
 import course_welcome
+from document_kinds import is_course
 import exercise_levels
 import level_text
 import figure_reading
@@ -1334,9 +1335,12 @@ def check_careers(root: Path, grades: set[str], report: Report) -> None:
 
 
 def in_folders(name: str, folders: list[str]) -> bool:
-    """The course lies in one of the folders (a subject or a chapter: « physique », « mathematiques/fil-3-… »)."""
+    """The course lies in one of the folders (a subject or a chapter: « physique », « mathematiques/fil-3-… »).
+
+    A path page or a tips sheet is another kind of document: the rules of a course never apply to it.
+    """
     path = Path(name).as_posix()
-    return any(path == folder or path.startswith(folder.rstrip('/') + '/') for folder in folders)
+    return is_course(path) and any(path == folder or path.startswith(folder.rstrip('/') + '/') for folder in folders)
 
 
 def without_targets(line: str) -> str:
