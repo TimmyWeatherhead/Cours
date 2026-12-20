@@ -89,7 +89,7 @@ L'**approche processus** décrit le travail du système avec cinq mots : contrai
 Les entrées deviennent des produits par la transformation. Les ressources sont consommées ou utilisées, sans finir dans le produit. Les contraintes limitent la façon de faire.
 
 ::: facile
-CPRET veut dire : contraintes, produits, ressources, entrées, transformation.
+On retient 5 mots : contraintes, produits, ressources, entrées, transformation (CPRET).
 Les cartons isolés entrent.
 Les palettes pleines sortent.
 L'électricité aide, mais ne sort pas dans la palette.
