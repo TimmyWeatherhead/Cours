@@ -14,7 +14,7 @@
       "id": "universitaire",
       "label": "Source universitaire",
       "domains": [
-        "hal.science", "archives-ouvertes.fr", "theses.fr", "cnrs.fr", "inria.fr", "ens.fr", "ens-lyon.fr",
+        "hal.science", "archives-ouvertes.fr", "theses.fr", "cnrs.fr", "inria.fr", "inrae.fr", "ens.fr", "ens-lyon.fr",
         "ens-paris-saclay.fr", "polytechnique.edu", "polytechnique.fr", "centralesupelec.fr", "numdam.org",
         "persee.fr", "openedition.org", "exo7.emath.fr", "epfl.ch", "ethz.ch", "uclouvain.be", "ulb.ac.be", "ulb.be",
         "ams.org", "smf.emath.fr", "springer.com", "cambridge.org", "sciencedirect.com",

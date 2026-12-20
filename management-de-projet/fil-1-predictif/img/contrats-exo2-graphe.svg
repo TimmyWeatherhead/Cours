@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" font-family="Arial, sans-serif">
-  <title>Graphe — Exercice 3 : les pénalités de retard en escalier, arrêtées au plafond</title>
+  <title>Exercice 3 : les pénalités de retard en escalier, arrêtées au plafond</title>
   <rect x="4" y="4" width="912" height="412" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Graphe — Exercice 3 : les pénalités de retard en escalier, arrêtées au plafond</text>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 3 : les pénalités de retard en escalier, arrêtées au plafond</text>
   <text x="460" y="54" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">0,5 % par semaine sur un contrat de 500 k€ = 2,5 k€/semaine ; plafond 5 % = 25 k€ atteint en 10 semaines</text>
   <line x1="90" y1="330" x2="860" y2="330" stroke="#6b7280" stroke-width="1.5"/>
   <line x1="90" y1="130" x2="860" y2="130" stroke="#ea580c" stroke-width="2" stroke-dasharray="7 5"/>

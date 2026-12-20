@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" font-family="Arial, sans-serif">
-  <title>Graphe — Exercice 2 : les EMV des quatre risques et l'empilement du budget en trois couches</title>
+  <title>Exercice 2 : les EMV des quatre risques et l'empilement du budget en trois couches</title>
   <rect x="4" y="4" width="912" height="352" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 2 — Les EMV des risques et l'empilement du budget</text>
-  <text x="30" y="66" text-anchor="start" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Panneau 1 — EMV de chaque risque (probabilité × impact)</text>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 2 : Les EMV des risques et l'empilement du budget</text>
+  <text x="30" y="66" text-anchor="start" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Panneau 1 : EMV de chaque risque (probabilité × impact)</text>
   <text x="30" y="106" text-anchor="start" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Grève transport · 20 % × 150</text>
   <rect x="240" y="90" width="66" height="28" fill="#ffedd5" stroke="#ea580c"/>
   <text x="314" y="109" text-anchor="start" font-size="12" font-weight="bold" fill="#ea580c" stroke="#fff" stroke-width="5" paint-order="stroke">30</text>
@@ -32,7 +32,7 @@
   <text x="592" y="324" text-anchor="end" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">0</text>
   <text x="592" y="225" text-anchor="end" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">1 000</text>
   <text x="592" y="126" text-anchor="end" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">2 000</text>
-  <text x="745" y="52" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Panneau 2 — Budget total : 2 625 k€</text>
+  <text x="745" y="52" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Panneau 2 : Budget total : 2 625 k€</text>
   <rect x="640" y="92" width="90" height="228" fill="#dbeafe" stroke="#2563eb"/>
   <rect x="640" y="72" width="90" height="20" fill="#ffedd5" stroke="#ea580c"/>
   <rect x="640" y="60" width="90" height="12" fill="#ede9fe" stroke="#7c3aed"/>

@@ -61,7 +61,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="642.5" y="134.3" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">48</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="642.5" y="388.7" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">7</text>
 <line x1="100.0" y1="160.0" x2="720.0" y2="160.0" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="123.2" y="153.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">alerte sponsor : 45</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="123.2" y="153.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">alerte direction : 45</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="305.4" y="267.3" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">12 &gt; 9 : comité</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : cumul des avenants du contrat de 450 k€</text>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="Arial, sans-serif">
-  <title>Dessin 2 — RACI des 8 livrables du projet de conditionnement</title>
+  <title>RACI des 8 livrables du projet de conditionnement</title>
   <rect x="4" y="4" width="912" height="462" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 2 — RACI : 8 livrables, 8 acteurs, un seul R et un seul A par ligne</text>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">RACI : 8 livrables, 8 acteurs, un seul R et un seul A par ligne</text>
   <text x="460" y="52" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">R = réalise · A = approuve · C = consulté · I = informé — refonte de l'atelier de conditionnement</text>
   <!-- entete -->
   <rect x="25" y="84" width="250" height="30" fill="#1f2937"/>

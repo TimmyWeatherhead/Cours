@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380" font-family="Arial, sans-serif">
-  <title>Graphe — Exercice 3 : barres PV, EV, AC au pointage et jauge des seuils ligne de base, budget total, EAC</title>
+  <title>Exercice 3 : barres PV, EV, AC au pointage et jauge des seuils ligne de base, budget total, EAC</title>
   <rect x="4" y="4" width="912" height="372" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 3 — Le pointage EVM et les trois seuils de coût</text>
-  <text x="30" y="66" text-anchor="start" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Panneau 1 — Pointage : PV 400, EV 360, AC 405 k€</text>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 3 : Le pointage EVM et les trois seuils de coût</text>
+  <text x="30" y="66" text-anchor="start" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Panneau 1 : Pointage : PV 400, EV 360, AC 405 k€</text>
   <line x1="60" y1="300" x2="520" y2="300" stroke="#374151" stroke-width="2"/>
   <rect x="80" y="100" width="110" height="200" fill="#dbeafe" stroke="#2563eb"/>
   <rect x="230" y="120" width="110" height="180" fill="#059669" opacity="0.85"/>
@@ -27,7 +27,7 @@
   <line x1="580" y1="109" x2="880" y2="109" stroke="#dc2626" stroke-width="2"/>
   <text x="600" y="248" text-anchor="start" font-size="12" font-weight="bold" fill="#059669" stroke="#fff" stroke-width="5" paint-order="stroke">travaux estimés : 900 k€</text>
   <text x="600" y="100" text-anchor="start" font-size="12" font-weight="bold" fill="#7c3aed" stroke="#fff" stroke-width="5" paint-order="stroke">budget total : 900 + 60 + 45 = 1 005 k€</text>
-  <text x="600" y="88" text-anchor="start" font-size="12" font-weight="bold" fill="#dc2626" stroke="#fff" stroke-width="5" paint-order="stroke">EAC = 900 / 0,89 ≈ 1 012,5 k€</text>
+  <text x="600" y="82" text-anchor="start" font-size="12" font-weight="bold" fill="#dc2626" stroke="#fff" stroke-width="5" paint-order="stroke">EAC = 900 × 405 / 360 = 1 012,5 k€</text>
   <text x="600" y="146" text-anchor="start" font-size="12" fill="#dc2626" stroke="#fff" stroke-width="5" paint-order="stroke">dépassement : 7,5 k€</text>
-  <text x="680" y="352" text-anchor="middle" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="5" paint-order="stroke">Panneau 2 — les seuils : l'EAC franchit même le budget total</text>
+  <text x="680" y="352" text-anchor="middle" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="5" paint-order="stroke">Panneau 2 : les seuils : l'EAC franchit même le budget total</text>
 </svg>

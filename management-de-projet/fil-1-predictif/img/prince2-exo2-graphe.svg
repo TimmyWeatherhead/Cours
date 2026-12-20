@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" font-family="Arial, sans-serif">
-  <title>Exercice 3 — Frise de l'étape : fin prévue J100, tolérance +14 jours jusqu'à J114, prévision J118, soit 4 jours au-delà</title>
+  <title>Exercice 3 : Frise de l'étape : fin prévue J100, tolérance +14 jours jusqu'à J114, prévision J118, soit 4 jours au-delà</title>
   <rect x="4" y="4" width="912" height="292" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="32" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 3 — Tolérance de délai : l'exception se déclenche sur la prévision</text>
+  <text x="460" y="32" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 3 : Tolérance de délai : l'exception se déclenche sur la prévision</text>
   <line x1="110" y1="150" x2="820" y2="150" stroke="#6b7280" stroke-width="2"/>
   <rect x="656.2" y="142" width="76.5" height="16" fill="#fed7aa" stroke="#ea580c"/>
   <circle cx="383.1" cy="150" r="6" fill="#2563eb"/>

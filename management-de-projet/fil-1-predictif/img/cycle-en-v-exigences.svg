@@ -32,11 +32,11 @@
   <text x="525" y="136" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">EX-014 : cadence ≥ 60 sachets/min</text>
   <text x="525" y="157" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#059669">→ vérifiée par l'essai FAT-07 ✓</text>
   <rect x="510" y="180" width="350" height="58" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
-  <text x="525" y="204" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">EX-015 : MTBF ≥ 400 heures</text>
-  <text x="525" y="225" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#059669">→ vérifiée par l'essai d'endurance FAT-11 ✓</text>
+  <text x="525" y="204" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">EX-015 : changement d'outil ≤ 15 min</text>
+  <text x="525" y="225" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#059669">→ vérifiée par l'essai FAT-11 ✓</text>
   <rect x="510" y="248" width="350" height="58" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
   <text x="525" y="272" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">EX-016 : arrêt d'urgence ≤ 350 ms</text>
   <text x="525" y="293" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#059669">→ vérifiée par l'essai de sécurité INT-03 ✓</text>
-  <text x="685" y="338" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#374151">Chaque exigence est numérotée</text>
-  <text x="685" y="356" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#374151">et pointe vers son essai.</text>
+  <text x="685" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#374151">Chaque exigence est numérotée</text>
+  <text x="685" y="348" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#374151">et pointe vers son essai.</text>
 </svg>

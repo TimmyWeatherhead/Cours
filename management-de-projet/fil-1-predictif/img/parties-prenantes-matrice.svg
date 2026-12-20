@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="620" viewBox="0 0 920 620" font-family="Arial, sans-serif">
-  <title>Dessin 1 — Matrice pouvoir / intérêt des 11 parties prenantes de l'atelier de conditionnement</title>
+  <title>Matrice pouvoir / intérêt des 11 parties prenantes de l'atelier de conditionnement</title>
   <rect x="4" y="4" width="912" height="612" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 1 — Matrice pouvoir / intérêt : les 11 parties prenantes positionnées</text>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Matrice pouvoir / intérêt : les 11 parties prenantes positionnées</text>
   <text x="460" y="52" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Refonte de l'atelier de conditionnement — positions à relire à chaque jalon</text>
   <!-- quadrants -->
   <rect x="100" y="90" width="260" height="220" fill="#ffedd5" stroke="#ea580c"/>
@@ -18,8 +18,8 @@
   <polygon points="640,530 630,525 630,535" fill="#374151"/>
   <line x1="100" y1="530" x2="100" y2="80" stroke="#374151" stroke-width="2"/>
   <polygon points="100,80 95,90 105,90" fill="#374151"/>
-  <text x="370" y="556" text-anchor="middle" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Intérêt pour le projet →</text>
-  <text x="72" y="310" text-anchor="middle" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke" transform="rotate(-90 72 310)">Pouvoir (décider, bloquer, financer) →</text>
+  <text x="370" y="556" text-anchor="middle" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Intérêt →</text>
+  <text x="72" y="310" text-anchor="middle" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke" transform="rotate(-90 72 310)">Pouvoir →</text>
   <!-- acteurs : gérer de près (bleu) -->
   <circle cx="540" cy="150" r="7" fill="#2563eb"/>
   <text x="540" y="174" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Direction</text>

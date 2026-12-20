@@ -867,7 +867,8 @@
       "informatique/design-patterns",
       "informatique/python",
       "informatique/uml",
-      "informatique/developpement-web"
+      "informatique/developpement-web",
+      "management-de-projet/fil-1-predictif"
     ],
     "language_field": "langue",
     "default_language": "fr",
@@ -1099,7 +1100,8 @@
       "informatique/design-patterns",
       "informatique/python",
       "informatique/uml",
-      "informatique/developpement-web"
+      "informatique/developpement-web",
+      "management-de-projet/fil-1-predictif"
     ],
     "easy_read_block": {
       "$comment": "Bloc du texte facile à lire d'une section (choix de Timmy du 2026-12-06 : dans le même .md que le cours). Relu au profil accessible dans tous les cours ; le site l'affiche replié sous « Facile à lire ». Il n'est pas un invariant du cours (humanizer.invariants_skip_blocks).",
@@ -1406,7 +1408,8 @@
       "mathematiques",
       "physique",
       "resistance-des-materiaux",
-      "conception-industrielle"
+      "conception-industrielle",
+      "management-de-projet/fil-1-predictif"
     ],
     "reading": {
       "metrics": "figure_reading/font-metrics.json",
@@ -1720,7 +1723,7 @@
     "$comment": "Demandes de Timmy : un cours pèse « highest_kb » Ko au plus (2026-12-17 ; 1 Ko = « bytes_per_kb » octets, comme l'Explorateur de Windows), mesurés sur son fichier .md. Plus de minimum depuis le 2026-12-19 : il poussait à remplir. Seuls les cours (fichiers avec un « id ») sont mesurés. Au-dessus : erreur dans les dossiers ou fichiers de « folders », avertissement ailleurs. Code : taille-grande (tools/course_size/).",
     "highest_kb": 100,
     "bytes_per_kb": 1024,
-    "folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-6-graphes-reseaux"]
+    "folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-6-graphes-reseaux", "management-de-projet/fil-1-predictif"]
   },
   "course_ids": {
     "$comment": "Demande de Timmy (2026-12-16) : chaque cours a son identifiant de catalogue dans le champ « field » de son en-tête, au format « pattern » (exemple « example »), et deux documents n'ont jamais le même. Les pages des dossiers « exempt_folder_names » (parcours, tips) ne sont pas des cours : l'id y est facultatif, mais s'il est là il suit les mêmes règles. Contrôlé par check_format.py dans tous les fichiers qu'il vérifie (tools/course_ids/). Codes : id-absent, id-format, id-doublon.",
@@ -1731,7 +1734,7 @@
   },
   "course_revision": {
     "$comment": "Règles des prompts de cours sans contrôle avant le 18 décembre 2026 (demande de Timmy, même jour). Elles bloquent seulement les cours de « folders » (dossier ou fichier) : un fil y entre quand tous ses cours passent « python3 tools/review_courses.py <dossier> ». « subjects » : matières hors du modèle de maths, avec leurs premières étiquettes (par classe, sinon « * ») et les titres des sections 1 et 2 (expressions régulières) ; les sections suivantes sont celles de « maths.sections ». « demonstration » : symboles d'abord, chiffres à la fin ; « constants » sont les entiers qui restent des coefficients (bh³/12, 60 000…) ; « tool » annonce un outil et sa classe, au plus « years_above » classes au-dessus du cours. « system » : partie facultative, contrôlée si elle est là. « recap » : section dont le tableau ne contient aucun calcul tout fait. « sources » : liste de fin de cours qui reprend une fois chaque source citée sous une preuve, avant les vidéos et les autres liens. « tips » : plan des fiches Tips. Codes : reprise-etiquette, reprise-sections, reprise-demo-chiffres, reprise-demo-niveau, reprise-fleche, reprise-si, reprise-antiseche, reprise-sources, reprise-tips (tools/course_revision/).",
-    "folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-6-graphes-reseaux"],
+    "folders": ["mathematiques/fil-3-trigonometrie", "mathematiques/fil-4-statistiques", "mathematiques/fil-5-algorithmique", "mathematiques/fil-6-graphes-reseaux", "management-de-projet/fil-1-predictif"],
     "ordinary_folders": [
       "parcours"
     ],
@@ -1877,11 +1880,11 @@
     "$comment": "Demande de Timmy (2026-12-19) : un cours a au moins les pièges de « required_titles », dans cet ordre. On en vise 5 s'ils apportent vraiment quelque chose, et plus si le domaine le demande : les suivants s'appellent « next_title », numérotés sans trou. Contrôlé dans tous les cours au modèle (maths, physique, résistance des matériaux) ; ceux des autres matières (conception, informatique, management) seulement s'ils sont dans « folders » (chapitre ou fichier), où un cours entre quand il est repris. Code : maths-pieges (tools/course_traps/).",
     "required_titles": ["Piège classique", "Piège n°2", "Piège n°3"],
     "next_title": "Piège n°{number}",
-    "folders": []
+    "folders": ["management-de-projet/fil-1-predictif"]
   },
   "course_welcome": {
     "$comment": "Demande de Timmy (2026-12-19) : l'accueil du lecteur. Avant la première section, « aims » (objectifs, chacun avec l'exercice qui l'entraîne), puis « path » (par où passer : découvrir, apprendre, réviser) ; à la fin, « questions » : des questions numérotées, puis leurs réponses, qui disent quoi relire. Contrôlé dans les cours de « folders » (chapitre ou fichier) : un cours y entre quand il est repris. Codes : reprise-objectifs, reprise-parcours, reprise-questions (tools/course_welcome/).",
-    "folders": ["mathematiques/fil-4-statistiques/statistiques-descriptives.md", "mathematiques/fil-4-statistiques/ecart-type-dispersion.md"],
+    "folders": ["mathematiques/fil-4-statistiques/statistiques-descriptives.md", "mathematiques/fil-4-statistiques/ecart-type-dispersion.md", "management-de-projet/fil-1-predictif"],
     "aims": {
       "marker": "**À la fin de ce cours, vous saurez :**",
       "lowest": 3,

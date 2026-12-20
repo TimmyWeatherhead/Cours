@@ -49,11 +49,11 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="513.3" y="110.5" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">2 700</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="554.7" y="160.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">− 900</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="513.3" y="216.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">1 800</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="203.3" y="386.8" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">stage 1</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="306.7" y="386.8" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">stage 2</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="386.8" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">stage 3</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="513.3" y="386.8" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">stage 4</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="616.7" y="386.8" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">stage 5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="203.3" y="386.8" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">stage 0</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="306.7" y="386.8" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">stage 1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="386.8" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">stage 2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="513.3" y="386.8" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">stage 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="616.7" y="386.8" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">stage 4</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.0" y="110.5" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">total 7 950 k€ : 2 650 par lancement</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="162.0" y="131.1" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">G3 sévère : 7 050 k€ : 2 350 par lancement</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : dépense du portefeuille par stage</text>

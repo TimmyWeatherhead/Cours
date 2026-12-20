@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400" font-family="Arial, sans-serif">
-  <title>Dessin 2 — Gestion par étapes : initialisation, étapes 1 à 3, clôture, portes de décision du comité de pilotage</title>
+  <title>Gestion par étapes : initialisation, étapes 1 à 3, clôture, portes de décision du comité de pilotage</title>
   <rect x="4" y="4" width="912" height="392" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 2 — Gestion par étapes : les portes de décision</text>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Gestion par étapes : les portes de décision</text>
   <rect x="360" y="55" width="200" height="36" rx="8" fill="#ede9fe" stroke="#7c3aed"/>
   <text x="460" y="78" text-anchor="middle" font-size="12" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Comité de pilotage</text>
   <path d="M 440 91 Q 395 105 372 128" fill="none" stroke="#7c3aed" stroke-width="2"/>

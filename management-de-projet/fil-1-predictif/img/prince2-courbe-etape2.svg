@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480" font-family="Arial, sans-serif">
-  <title>Dessin 4 — Courbe des coûts réalisés de l'Étape 2 contre le budget 1 400 k€, le plafond de tolérance 1 470 k€ et la prévision 1 490 k€</title>
+  <title>Courbe des coûts réalisés de l'Étape 2 contre le budget 1 400 k€, le plafond de tolérance 1 470 k€ et la prévision 1 490 k€</title>
   <rect x="4" y="4" width="912" height="472" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exemple travaillé — Coûts cumulés de l'Étape 2 (k€) semaine par semaine</text>
+  <text x="460" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Coûts cumulés de l'Étape 2 (k€) semaine par semaine</text>
   <g stroke="#f3f4f6" stroke-width="1">
     <line x1="80" y1="420" x2="840" y2="420"/>
     <line x1="80" y1="327.5" x2="840" y2="327.5"/>

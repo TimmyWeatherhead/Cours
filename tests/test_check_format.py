@@ -1863,6 +1863,17 @@ class TestHumanizer(BaseTest):
                 entry.pop('invariants')
         self.assertOnly(self.journal_check(strip), 'sens-modifie')
 
+    def test_first_entry_of_an_older_series(self):
+        """Humaniseur : une passe placée tout au début du journal, sans rien avant elle, ne compte plus quand une série complète a suivi."""
+        def prepend(root, journal):
+            name = f'{WRITTEN_FOLDER}/integrales.md'
+            entries = journal['courses'][name]
+            oldest = {**self.entries(journal, 'humaniseur')[0], 'pass': 1, 'invariants': entries[0]['invariants']}
+            for entry in self.entries(journal, 'humaniseur'):
+                entry['pass'] += 1
+            journal['courses'][name] = [oldest] + entries
+        self.assertOnly(self.journal_check(prepend))
+
     def test_humanizer_amends_the_professor(self):
         """Humaniseur : il corrige le texte après les passes du prof sans que le prof doive repasser ; les vérificateurs corrigent après lui sans qu'il repasse."""
         def humanize(root, journal):
