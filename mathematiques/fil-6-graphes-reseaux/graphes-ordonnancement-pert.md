@@ -1056,4 +1056,4 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les quest
 ## Vidéos et liens
 
 - [Wikipédia, chemin critique](https://fr.wikipedia.org/wiki/Chemin_critique)
-- [Annuaire des sites de mathématiques (cours, exercices, annales)](../parcours/ressources.md)
+- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

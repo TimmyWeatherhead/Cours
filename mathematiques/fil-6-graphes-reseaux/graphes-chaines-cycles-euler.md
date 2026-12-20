@@ -1082,4 +1082,4 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les quest
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Chaîne eulérienne](https://youtu.be/5Pe7LegHvBc)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Appliquer le théorème d'Euler](https://youtu.be/DFqQUcINSa8)
 - [Yvan Monka, les graphes (PDF)](https://www.maths-et-tiques.fr/telech/GraphesTESL1.pdf)
-- [Annuaire des sites de mathématiques (cours, exercices, annales)](../parcours/ressources.md)
+- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

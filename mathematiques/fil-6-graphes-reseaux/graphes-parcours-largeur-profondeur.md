@@ -1206,4 +1206,4 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les quest
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Chaînes dans un graphe](https://youtu.be/88D9yWJAYYk)
 - [Programme de NSI de terminale, algorithmes sur les graphes (Éduscol, PDF)](https://eduscol.education.gouv.fr/sites/default/files/document/spe247annexe1158933pdf-89502.pdf)
 - [P. Leleux, Les technologies graphes, leurs applications et leurs outils, partie 1 (Smals Research, 2025)](https://www.smals.be/nl/content/les-technologies-graphes-leurs-applications-et-leurs-outils-un-tour-dhorizon-partie-1)
-- [Annuaire des sites de mathématiques (cours, exercices, annales)](../parcours/ressources.md)
+- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

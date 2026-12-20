@@ -1218,7 +1218,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les quest
 2. **Elle passe à 52,5 minutes.** L'occupation vaut 0,875, et l'attente 0,875 / (8 − 7) = 0,875 h. Une pièce de plus par heure fait plus que doubler l'attente. À revoir : [Le nombre de pièces en attente](#le-nombre-de-pieces-en-attente).
 3. **Le poste à 7 pièces par heure.** C'est le goulot : son occupation, 6 / 7, est la plus grande. À revoir : [Exercice 6](#exercice-6-le-goulot-de-la-ligne).
 4. **Non.** Tout est régulier, et chaque service finit avant l'arrivée suivante. À revoir : le piège n°3 dans [Pièges classiques](#pieges-classiques).
-5. **Environ 63 %.** Elle vaut $1 - e^{-1} \approx 0{,}63$ : plus d'une fois sur deux, la pièce suivante arrive avant la moyenne. À revoir : [la loi exponentielle](../fil-4-statistiques/fiabilite.md).
+5. **Environ 63 %.** Elle vaut 1 moins l'inverse du nombre $e$, soit environ 0,63 : plus d'une fois sur deux, la pièce suivante arrive avant la moyenne. À revoir : [la loi exponentielle](../fil-4-statistiques/fiabilite.md).
 
 ## L'essentiel
 
@@ -1258,4 +1258,4 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les quest
 
 - [Wikipédia, théorie des files d'attente](https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_files_d%27attente)
 - [Wikipédia, file M/M/1](https://fr.wikipedia.org/wiki/File_M/M/1)
-- [Annuaire des sites de mathématiques (cours, exercices, annales)](../parcours/ressources.md)
+- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

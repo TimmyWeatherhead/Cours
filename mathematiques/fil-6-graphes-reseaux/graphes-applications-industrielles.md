@@ -1095,4 +1095,4 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les quest
 ## Vidéos et liens
 
 - [D. Müller, introduction à la théorie des graphes : arbres, coloration, couplages (PDF)](https://www.apprendre-en-ligne.net/graphes/graphes.pdf)
-- [Annuaire des sites de mathématiques (cours, exercices, annales)](../parcours/ressources.md)
+- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

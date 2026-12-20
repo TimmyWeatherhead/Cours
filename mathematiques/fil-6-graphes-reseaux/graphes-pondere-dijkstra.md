@@ -1213,4 +1213,4 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les quest
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Trouver le plus court chemin avec l'algorithme de Dijkstra](https://youtu.be/rHylCtXtdNs)
 - [Maths-cours, algorithme de Dijkstra étape par étape](https://www.maths-cours.fr/methode/algorithme-de-dijkstra-etape-par-etape/)
 - [P. Leleux, Les technologies graphes : plus court chemin, Dijkstra, A*, Bellman-Ford (Smals Research, 2025)](https://www.smals.be/nl/content/les-technologies-graphes-leurs-applications-et-leurs-outils-un-tour-dhorizon-partie-1)
-- [Annuaire des sites de mathématiques (cours, exercices, annales)](../parcours/ressources.md)
+- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

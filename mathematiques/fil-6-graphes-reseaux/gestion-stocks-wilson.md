@@ -1214,4 +1214,4 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les quest
 ## Vidéos et liens
 
 - [Wikipédia, formule de Wilson](https://fr.wikipedia.org/wiki/Formule_de_Wilson)
-- [Annuaire des sites de mathématiques (cours, exercices, annales)](../parcours/ressources.md)
+- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

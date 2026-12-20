@@ -1293,20 +1293,22 @@ print(f"le plan change dès une hausse de {float(threshold) * 100:g} %")
 
 ## Cinq questions pour vérifier
 
-Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les questions 1 à 4 portent sur le même atelier. On fabrique $x$ pièces A et $y$ pièces B, avec $x + y \leq 10$ (heures de tour) et $2x + y \leq 16$ (matière). Le profit est $Z = 30x + 20y$, en euros.
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les questions 1 à 4 portent sur le même atelier.
+
+On fabrique $x$ pièces A et $y$ pièces B. Une pièce A prend 1 heure de tour et 2 kg de matière, et rapporte 30 €. Une pièce B prend 1 heure et 1 kg, et rapporte 20 €. On dispose de 10 heures et de 16 kg.
 
 1. Le plan $(7 \,;\, 3)$ est-il possible ? Justifiez.
 2. Quel est le sommet où les deux frontières se croisent ?
 3. Quel est le meilleur plan, et combien rapporte-t-il ?
-4. On ajoute une heure de tour : $x + y \leq 11$. Combien gagne-t-on de plus ?
+4. On ajoute une heure de tour. Combien gagne-t-on de plus ?
 5. Cette question vient du cours sur les arbres et les couplages. On veut donner une machine à chaque opérateur, sans tenir compte des coûts. Quel outil suffit ?
 
 **Solution**
 
-1. **Non.** Il demande $7 + 3 = 10$ heures, ce qui convient, mais $2 \times 7 + 3 = 17$ de matière, plus que 16. À revoir : [Chaque limite coupe le plan en deux](#chaque-limite-coupe-le-plan-en-deux).
-2. **Le point $(6 \,;\, 4)$.** On soustrait les deux équations : $x = 16 - 10 = 6$, puis $y = 10 - 6 = 4$. À revoir : [Les sommets](#les-sommets-deux-frontieres-qui-se-croisent).
+1. **Non.** Il demande 10 heures, ce qui convient, mais 14 + 3 kg de matière : 17, plus que 16. À revoir : [Chaque limite coupe le plan en deux](#chaque-limite-coupe-le-plan-en-deux).
+2. **Le point $(6 \,;\, 4)$.** On soustrait les deux équations : $x$ vaut 16 − 10, soit 6, puis $y$ vaut 10 − 6, soit 4. À revoir : [Les sommets](#les-sommets-deux-frontieres-qui-se-croisent).
 3. **6 pièces A et 4 pièces B, pour 260 €.** Les autres sommets, $(0 \,;\, 10)$ et $(8 \,;\, 0)$, rapportent 200 € et 240 €. À revoir : [Le meilleur plan est sur un sommet](#le-meilleur-plan-est-sur-un-sommet).
-4. **10 €.** Le sommet passe à $(5 \,;\, 6)$, qui rapporte $150 + 120 = 270$ €. À revoir : [Le prix dual](#le-prix-dual-ce-que-vaut-une-unite-de-ressource-en-plus).
+4. **10 €.** Le sommet passe à $(5 \,;\, 6)$, qui rapporte 150 + 120, soit 270 €. À revoir : [Le prix dual](#le-prix-dual-ce-que-vaut-une-unite-de-ressource-en-plus).
 5. **Un couplage.** On cherche celui qui a le plus d'arêtes, avec une chaîne alternée si l'on est bloqué. À revoir : [arbres couvrants, coloration, couplages](graphes-applications-industrielles.md).
 
 ## L'essentiel
@@ -1344,4 +1346,4 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les quest
 ## Vidéos et liens
 
 - [Wikipédia, optimisation linéaire](https://fr.wikipedia.org/wiki/Optimisation_lin%C3%A9aire)
-- [Annuaire des sites de mathématiques (cours, exercices, annales)](../parcours/ressources.md)
+- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
