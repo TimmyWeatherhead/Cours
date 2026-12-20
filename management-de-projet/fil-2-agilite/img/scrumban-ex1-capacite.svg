@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" font-family="Arial, Helvetica, sans-serif">
-  <title>Exercice 1 : capacité 30 points, engagement 24, buffer 6, urgence de 7 points qui dépasse le buffer d'un point</title>
+  <title>Exercice 4 : capacité 30 points, engagement 24, buffer 6, urgence de 7 points qui dépasse le buffer d'un point</title>
   <rect x="2" y="2" width="916" height="296" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
-  <text x="30" y="34" font-size="16" font-weight="bold" fill="#1f2937">6. Exercice 1 — la répartition de l'équipe Éclipse (30 points)</text>
+  <text x="30" y="34" font-size="16" font-weight="bold" fill="#1f2937">6. Exercice 4 — la répartition de l'équipe Éclipse (30 points)</text>
 
   <text x="90" y="78" font-size="12" fill="#374151" text-anchor="end">Capacité</text>
   <rect x="100" y="62" width="720" height="24" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="6,4"/>

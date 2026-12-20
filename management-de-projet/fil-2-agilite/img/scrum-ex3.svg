@@ -37,7 +37,7 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#1f2937;paint-order:stroke;stro
 <line x1="430" y1="118" x2="466" y2="118" stroke="#6b7280" stroke-width="2" marker-end="url(#fl9)"/>
 <line x1="650" y1="118" x2="686" y2="118" stroke="#6b7280" stroke-width="2" marker-end="url(#fl9)"/>
 
-<text x="30" y="196" class="n">La Product Owner de la DRH ne voit l'application qu'en recette : la review de sprint est une démo interne, sans client, sans décision.</text>
+<text x="30" y="196" class="n">La Product Owner de la DRH ne voit l'application qu'en recette : les reviews se font sans le client.</text>
 <text x="30" y="220" class="n" font-weight="bold">Délai entre « Terminé » (sprint 1, 12 avril) et « en production » (15 décembre) : environ 8 mois.</text>
 
 <text x="30" y="272" class="t">2. Le délai « terminé → production », avant et après la décision</text>

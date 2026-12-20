@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 5 : cartes en attente selon le rythme des passages</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : cartes en attente selon le rythme des passages</text>
+  <polyline points="80.0,330.0 880.0,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="334.0" font-size="12.5" fill="#6b7280" text-anchor="end">0</text>
+  <polyline points="80.0,286.5 880.0,286.5" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="290.5" font-size="12.5" fill="#6b7280" text-anchor="end">2</text>
+  <polyline points="80.0,243.0 880.0,243.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="247.0" font-size="12.5" fill="#6b7280" text-anchor="end">4</text>
+  <polyline points="80.0,199.6 880.0,199.6" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="203.6" font-size="12.5" fill="#6b7280" text-anchor="end">6</text>
+  <polyline points="80.0,156.1 880.0,156.1" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="160.1" font-size="12.5" fill="#6b7280" text-anchor="end">8</text>
+  <polyline points="80.0,112.6 880.0,112.6" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="116.6" font-size="12.5" fill="#6b7280" text-anchor="end">10</text>
+  <text x="80.0" y="350.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0</text>
+  <text x="186.7" y="350.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1</text>
+  <text x="293.3" y="350.0" font-size="12.5" fill="#6b7280" text-anchor="middle">2</text>
+  <text x="400.0" y="350.0" font-size="12.5" fill="#6b7280" text-anchor="middle">3</text>
+  <text x="506.7" y="350.0" font-size="12.5" fill="#6b7280" text-anchor="middle">4</text>
+  <text x="613.3" y="350.0" font-size="12.5" fill="#6b7280" text-anchor="middle">5</text>
+  <text x="720.0" y="350.0" font-size="12.5" fill="#6b7280" text-anchor="middle">6</text>
+  <text x="826.7" y="350.0" font-size="12.5" fill="#6b7280" text-anchor="middle">7</text>
+  <polyline points="80.0,74.0 80.0,330.0 880.0,330.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880.0" y="372.0" font-size="12.5" fill="#6b7280" text-anchor="end">jours</text>
+  <text x="76.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">cartes dans « À faire »</text>
+  <polyline points="80.0,112.6 346.7,330.0 346.7,112.6 613.3,330.0 613.3,112.6 880.0,330.0" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <polyline points="80.0,243.0 186.7,330.0 186.7,243.0 293.3,330.0 293.3,243.0 400.0,330.0 400.0,243.0 506.7,330.0 506.7,243.0 613.3,330.0 613.3,243.0 720.0,330.0 720.0,243.0 826.7,330.0" fill="none" stroke="#059669" stroke-width="2.5"/>
+  <text x="128.0" y="106.1" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">passage tous les 2,5 jours : 10 cartes</text>
+  <text x="629.3" y="106.1" font-size="14" fill="#059669" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">chaque jour : 4 cartes</text>
+</svg>

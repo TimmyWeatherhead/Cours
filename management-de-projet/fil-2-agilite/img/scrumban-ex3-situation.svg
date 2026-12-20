@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460" font-family="Arial, Helvetica, sans-serif">
-  <title>Exercice 3 : à mi-sprint 15, engagement et buffer affichés, urgence de 4 points fractionnée en correctif minimal de 2 points et suite renvoyée au sprint 16</title>
+  <title>Exercice 7 : à mi-sprint 15, engagement et buffer affichés, urgence de 4 points fractionnée en correctif minimal de 2 points et suite renvoyée au sprint 16</title>
   <rect x="2" y="2" width="916" height="456" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
-  <text x="30" y="34" font-size="16" font-weight="bold" fill="#1f2937">8. Exercice 3 — mi-sprint 15 (jour 5) : une urgence de 4 points frappe</text>
+  <text x="30" y="34" font-size="16" font-weight="bold" fill="#1f2937">8. Exercice 7 — mi-sprint 15 (jour 5) : une urgence de 4 points frappe</text>
 
   <text x="60" y="80" font-size="13" font-weight="bold" fill="#1f2937">Réservoirs au jour 5</text>
   <text x="60" y="108" font-size="12" fill="#374151">Engagement livré : 13 / 27 pts</text>
@@ -21,7 +21,7 @@
   <text x="700" y="190" font-size="13" fill="#6b7280" text-anchor="middle">approfondissement : 2 pts → sprint 16</text>
 
   <path d="M 520 140 Q 470 150 424 188" fill="none" stroke="#ea580c" stroke-width="2.5"/>
-  <text x="430" y="150" font-size="13" fill="#ea580c" font-weight="bold" text-anchor="end">fractionner</text>
+  <text x="470" y="136" font-size="13" fill="#ea580c" font-weight="bold" text-anchor="middle">fractionner</text>
   <path d="M 520 180 Q 470 260 424 240" fill="none" stroke="#6b7280" stroke-width="2.5" stroke-dasharray="7,5"/>
 
   <text x="460" y="300" font-size="13" fill="#374151" text-anchor="middle">Décision conforme aux classes de service : « Expédier » entre, mais réduite au correctif actif.</text>

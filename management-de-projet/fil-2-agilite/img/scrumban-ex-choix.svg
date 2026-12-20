@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 3 : part des urgences dans un sprint</title>
+  <rect x="4" y="4" width="912" height="322" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 3 : part des urgences dans un sprint</text>
+  <text x="130.0" y="100.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">Atlas</text>
+  <rect x="145.0" y="75.0" width="28.0" height="38.0" fill="#2563eb"/>
+  <text x="215.0" y="100.0" font-size="14.5" fill="#2563eb" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">5 %   Scrum</text>
+  <text x="130.0" y="164.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">Cassini</text>
+  <rect x="145.0" y="139.0" width="112.0" height="38.0" fill="#059669"/>
+  <text x="267.0" y="164.0" font-size="14.5" fill="#059669" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">20 %   Scrumban, car il faut livrer à date fixe</text>
+  <text x="130.0" y="228.0" font-size="15" fill="#1f2937" text-anchor="end" font-weight="bold">Boréal</text>
+  <rect x="145.0" y="203.0" width="504.0" height="38.0" fill="#7c3aed"/>
+  <text x="659.0" y="228.0" font-size="14.5" fill="#7c3aed" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">90 %   Kanban</text>
+  <polyline points="145.0,66.0 145.0,262.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <polyline points="201.0,66.0 201.0,268.0" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="201.0" y="288.0" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">repère : 10 %</text>
+</svg>

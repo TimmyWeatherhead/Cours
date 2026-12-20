@@ -13,6 +13,20 @@ resume: L'hybride qui garde la cadence et les événements de Scrum et les limit
 >
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (gestion des flux, conduite de projet) ; référentiels du métier : Guide Scrum (novembre 2020) et The Kanban Guide v2025.5 (kanbanguides.org)
 
+**À la fin de ce cours, vous saurez :**
+
+- ranger une demande : réserve d'urgence ou travail prévu (exercice 1) ;
+- calculer une limite de tâches en cours (exercice 2) ;
+- choisir entre Scrum, Kanban et Scrumban avec des mesures (exercice 3) ;
+- dimensionner une réserve d'urgence (exercices 4 et 6) ;
+- recharger la liste à temps et arbitrer une urgence (exercices 5 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la méthode représente
 
 ## Le problème que ni Scrum ni Kanban ne résout seul
@@ -333,7 +347,7 @@ for buffer in BUFFERS:
 
 > **Piège classique** : garder tous les événements Scrum et toutes les limites Kanban, sans la règle de partage de la capacité.
 >
-> L'équipe planifie 34 points d'engagement et applique les limites de WIP : les urgences n'ont nulle part où aller, des stories sont reportées en silence, et Scrumban devient un Scrum déguisé avec des colonnes en plus.
+> L'équipe planifie 34 points d'engagement et applique les limites de WIP : les urgences n'ont nulle part où aller. Des stories sont reportées en silence, et Scrumban devient un Scrum déguisé avec des colonnes en plus.
 >
 > Détection : comparer l'engagement pris en Sprint Planning à $0{,}8 \times C$. S'il atteint 100 % de la capacité, la règle du buffer n'est pas appliquée.
 
@@ -353,89 +367,37 @@ for buffer in BUFFERS:
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Dimensionner le buffer d'une équipe de 6
+## Exercice 1 — Réserve ou travail prévu ?
 
-L'équipe Éclipse, 6 développeurs, a une vélocité moyenne de 30 points par sprint de 10 jours ouvrés. Sur ses 5 derniers sprints, les urgences ont coûté 3, 5, 4, 6 et 5 points. Elle passe en Scrumban.
+**Difficulté : 1/5**
 
-1. Calculer la répartition engagement / buffer à 80 % / 20 %.
-2. Vérifier que le buffer couvre le pire cas mesuré.
-3. Une urgence de 7 points arrive le jour 2 : l'engagement tient-il ?
+Six demandes arrivent chez l'équipe Orion :
+
+- **a.** Un client ne peut plus ouvrir le logiciel.
+- **b.** Les utilisateurs aimeraient une page de statistiques.
+- **c.** Un formulaire officiel change dans trois semaines ; la loi l'impose.
+- **d.** Un vieux module est difficile à relire ; il faudrait le nettoyer.
+- **e.** Un commercial veut une nouvelle couleur de bouton, « tout de suite ».
+- **f.** Une faille de sécurité est en train d'être exploitée.
+
+Pour chacune, donner la classe de service. Dire ensuite si elle prend sa place dans la réserve d'urgence ou dans l'engagement.
 
 **Solution**
 
-1. Engagement : $0{,}8 \times 30 = 24$ points. Buffer : $0{,}2 \times 30 = 6$ points. On vérifie : $24 + 6 = 30 = C$.
+| Demande | Classe | Place prise dans… |
+|---|---|---|
+| a | Expédier | la réserve |
+| b | Standard | l'engagement d'un prochain sprint |
+| c | Délai fixe | la réserve |
+| d | Intangible | l'engagement, ou ce qui reste de la réserve en fin de sprint |
+| e | Standard | l'engagement d'un prochain sprint |
+| f | Expédier | la réserve |
 
-2. Le pire cas mesuré vaut 6 points, autant que le buffer : il est couvert tout juste. La moyenne, $\dfrac{23}{5} = 4{,}6$ points, est couverte avec de la marge.
-
-3. Non. L'urgence de 7 points déborde du buffer de $7 - 6 = 1$ point, pris sur l'engagement : $24 - 1 = 23$ points de stories livrés. Une story d'un ou deux points est reportée, et on l'annonce en Sprint Review au lieu de la masquer (dessin 6).
-
-::: demonstration
-
-**Données.** Capacité $C = 30$ points ; urgences mesurées 3, 5, 4, 6 et 5 points ; urgence nouvelle $U = 7$ points.
-
-**On cherche.** L'engagement $E$, le buffer $B$, et ce que l'urgence de 7 points laisse de l'engagement.
-
-**Raisonnement.** Démonstration directe : on applique la règle des 80 % / 20 %, puis on compare l'urgence au buffer.
-
-**Étape 1, le partage de la capacité.** La règle de Scrumban donne :
-
-$$E = 0{,}8 \times 30 = 24$$
-
-Le buffer prend le reste de la capacité :
-
-$$B = 0{,}2 \times 30 = 6$$
-
-**Étape 2, le pire cas.** La plus grande des urgences mesurées vaut 6 points, donc :
-
-$$\max(3\,;\,5\,;\,4\,;\,6\,;\,5) = 6 \leq B = 6$$
-
-**Étape 3, l'urgence de 7 points.** On compare l'urgence au buffer, puis on retire le débordement de l'engagement.
-
-:::: calcul Engagement livré après l'urgence
-
-- [3] Le débordement est la part de l'urgence qui dépasse le buffer : $d = U - B$.
-
-- [4] On remplace : $d = 7 - 6 = 1$ point, positif, donc l'urgence déborde.
-
-- [3] Le débordement est pris sur l'engagement : $E_{\text{livré}} = E - d$.
-
-- [4] On remplace : $24 - 1 = 23$.
-
-- [1] Résultat :
-
-  $$E_{\text{livré}} = 23 \text{ points}$$
-
-::::
-
-**Conclusion.** Engagement de 24 points et buffer de 6 points ; le buffer couvre le pire cas mesuré, mais l'urgence de 7 points déborde de 1 point : 23 points d'engagement livrés, à annoncer en Sprint Review.
-
-:::
-
-```python run
-CAPACITY = 30
-COMMITMENT_SHARE = 0.8
-PAST_URGENT = [3, 5, 4, 6, 5]
-NEW_URGENT = 7
-
-commitment = round(COMMITMENT_SHARE * CAPACITY)
-buffer = CAPACITY - commitment
-worst = max(PAST_URGENT)
-overflow = max(0, NEW_URGENT - buffer)
-delivered = commitment - overflow
-print(f"engagement : {commitment} points, buffer : {buffer} points")
-print(f"pire cas mesuré : {worst} points, couvert : {'oui' if worst <= buffer else 'non'}")
-print(f"débordement : {overflow} point, engagement livré : {delivered} points")
-```
-
-![Dessin 6 : barres de l'exercice 1, capacité 30 points, engagement 24, buffer 6, et l'urgence de 7 points qui dépasse le buffer de 1 point, pris sur l'engagement](img/scrumban-ex1-capacite.svg)
-
-**Sur le graphe.**
-
-- **Barre orange.** Le buffer s'arrête à 6 points, au niveau de la ligne pointillée.
-- **Barre rouge.** L'urgence, 7 points, dépasse la ligne de $7 - 6 = 1$ point.
-- **Interprétation.** Ce point est pris sur la barre bleue de 24 points : $24 - 1 = 23$ points de stories livrés.
+**À retenir.** « Tout de suite » n'est pas une classe de service. Pour la demande **e**, on demande ce qui se passe si l'on attend deux semaines : rien. Elle suit le chemin normal.
 
 ## Exercice 2 — Régler les limites de WIP avec la loi de Little
+
+**Difficulté : 2/5**
 
 Le board de l'équipe Éclipse montre un débit de 4 cartes par jour. Le WIP est limité à 8 cartes. L'équipe veut un temps de cycle moyen d'au plus 2,5 jours.
 
@@ -505,7 +467,176 @@ print(f"WIP maximal pour {TARGET_CYCLE} jours : {max_wip:.0f} cartes".replace(".
 - **Ligne grise.** La cible de 2,5 jours coupe la droite à $4 \times 2{,}5 = 10$ cartes.
 - **Interprétation.** Tout point au-dessus de la ligne grise manque la cible de délai.
 
-## Exercice 3 — Arbitrer une urgence à mi-sprint (exercice pivot : décision)
+## Exercice 3 — Quelle méthode pour quelle équipe ?
+
+**Difficulté : 3/5**
+
+Trois équipes mesurent leurs quatre derniers sprints.
+
+| Équipe | Capacité par sprint | Points d'urgence | Livraison à date régulière ? |
+|---|---|---|---|
+| Atlas, nouveau site | 40 | 2, 3, 1, 2 | oui |
+| Boréal, assistance | 30 | 27, 26, 28, 27 | non |
+| Cassini, produit en service | 30 | 6, 5, 7, 6 | oui |
+
+1. Calculer la part moyenne des urgences pour chaque équipe.
+2. Choisir une méthode pour chacune, et justifier.
+3. Le chef de Boréal veut des sprints « comme les autres équipes ». Que lui répondre ?
+4. Dans six mois, Cassini n'a plus que 2 points d'urgence par sprint. Que faire ?
+
+**Solution**
+
+1. Atlas : $2/40 = 5$ %. Boréal : $27/30 = 90$ %. Cassini : $6/30 = 20$ %.
+
+2. Atlas prend **Scrum** : une cadence, et presque pas d'urgences. Boréal prend **Kanban** : presque tout arrive sans prévenir. Cassini prend **Scrumban** : il lui faut une cadence, et les urgences reviennent à chaque sprint.
+
+3. Boréal ne peut prévoir que 3 points sur 30. Un objectif de sprint y serait cassé à chaque fois. Ses mesures à elle sont le débit et le temps de cycle.
+
+4. La part tombe à $2/30 \approx 7$ %. L'équipe peut réduire sa réserve, puis revenir à Scrum. La méthode suit les mesures, pas l'habitude.
+
+![Exercice 3 : part des urgences, 5 % pour Atlas, 20 % pour Cassini, 90 % pour Boréal, et la méthode qui en découle](img/scrumban-ex-choix.svg)
+
+**Sur le graphe.**
+
+- **Barres.** La part de chaque sprint mangée par les urgences.
+- **Trait pointillé.** Le repère de 10 % choisi dans ce cours.
+- **Interprétation.** La mesure ne suffit pas : Cassini et Boréal dépassent toutes deux 10 %. C'est le besoin de livrer à date régulière qui les sépare.
+
+## Exercice 4 — Dimensionner le buffer d'une équipe de 6
+
+**Difficulté : 3/5**
+
+L'équipe Éclipse, 6 développeurs, a une vélocité moyenne de 30 points par sprint de 10 jours ouvrés. Sur ses 5 derniers sprints, les urgences ont coûté 3, 5, 4, 6 et 5 points. Elle passe en Scrumban.
+
+1. Calculer la répartition engagement / buffer à 80 % / 20 %.
+2. Vérifier que le buffer couvre le pire cas mesuré.
+3. Une urgence de 7 points arrive le jour 2 : l'engagement tient-il ?
+
+**Solution**
+
+1. Engagement : $0{,}8 \times 30 = 24$ points. Buffer : $0{,}2 \times 30 = 6$ points. On vérifie : $24 + 6 = 30 = C$.
+
+2. Le pire cas mesuré vaut 6 points, autant que le buffer : il est couvert tout juste. La moyenne, $\dfrac{23}{5} = 4{,}6$ points, est couverte avec de la marge.
+
+3. Non. L'urgence de 7 points déborde du buffer de $7 - 6 = 1$ point, pris sur l'engagement : $24 - 1 = 23$ points de stories livrés. Une story d'un ou deux points est reportée, et on l'annonce en Sprint Review au lieu de la masquer (dessin 6).
+
+::: demonstration
+
+**Données.** Capacité $C = 30$ points ; urgences mesurées 3, 5, 4, 6 et 5 points ; urgence nouvelle $U = 7$ points.
+
+**On cherche.** L'engagement $E$, le buffer $B$, et ce que l'urgence de 7 points laisse de l'engagement.
+
+**Raisonnement.** Démonstration directe : on applique la règle des 80 % / 20 %, puis on compare l'urgence au buffer.
+
+**Étape 1, le partage de la capacité.** On note $C$ la capacité et $d$ le débordement. La règle de Scrumban donne :
+
+$$E = 0{,}8 \times C \qquad B = 0{,}2 \times C$$
+
+**Étape 2, l'urgence qui déborde.** Une urgence $U$ plus grande que la réserve prend la différence sur l'engagement :
+
+$$d = U - B \qquad E_{\text{livré}} = E - d$$
+
+**Étape 3, les nombres.** On remplace :
+
+$$E = 0{,}8 \times 30 = 24 \qquad B = 0{,}2 \times 30 = 6$$
+
+La plus grande urgence mesurée vaut 6 points : la réserve la couvre tout juste. Celle de 7 points déborde :
+
+$$d = 7 - 6 = 1 \qquad E_{\text{livré}} = 24 - 1 = 23$$
+
+**Conclusion.** Engagement de 24 points et buffer de 6 points ; le buffer couvre le pire cas mesuré. L'urgence de 7 points déborde de 1 point : on livre 23 points d'engagement, et on l'annonce en Sprint Review.
+
+:::
+
+```python run
+CAPACITY = 30
+COMMITMENT_SHARE = 0.8
+PAST_URGENT = [3, 5, 4, 6, 5]
+NEW_URGENT = 7
+
+commitment = round(COMMITMENT_SHARE * CAPACITY)
+buffer = CAPACITY - commitment
+worst = max(PAST_URGENT)
+overflow = max(0, NEW_URGENT - buffer)
+delivered = commitment - overflow
+print(f"engagement : {commitment} points, buffer : {buffer} points")
+print(f"pire cas mesuré : {worst} points, couvert : {'oui' if worst <= buffer else 'non'}")
+print(f"débordement : {overflow} point, engagement livré : {delivered} points")
+```
+
+![Dessin 6 : barres de l'exercice 4, capacité 30 points, engagement 24, buffer 6, et l'urgence de 7 points qui dépasse le buffer de 1 point, pris sur l'engagement](img/scrumban-ex1-capacite.svg)
+
+**Sur le graphe.**
+
+- **Barre orange.** Le buffer s'arrête à 6 points, au niveau de la ligne pointillée.
+- **Barre rouge.** L'urgence, 7 points, dépasse la ligne de $7 - 6 = 1$ point.
+- **Interprétation.** Ce point est pris sur la barre bleue de 24 points : $24 - 1 = 23$ points de stories livrés.
+
+## Exercice 5 — Recharger la liste à temps
+
+**Difficulté : 4/5**
+
+Une équipe finit 4 cartes par jour. Elle prend son travail dans la colonne « À faire ». Le Product Owner la recharge, mais il n'est pas toujours là.
+
+1. Il répond en une demi-journée. À combien de cartes faut-il le prévenir ?
+2. Il ne passe plus que tous les 2,5 jours. Combien de cartes faut-il dans « À faire » juste après son passage ?
+3. Par prudence, il dépose 12 cartes d'un coup. Depuis combien de jours la dernière a-t-elle été choisie quand l'équipe la prend ? Pourquoi est-ce gênant ?
+4. Proposer une solution qui garde moins de 6 cartes en attente.
+
+**Solution**
+
+1. Le seuil vaut débit × délai : $4 \times 0{,}5 = 2$ cartes.
+
+2. Il faut tenir 2,5 jours : $4 \times 2{,}5 = 10$ cartes.
+
+3. Douze cartes durent $12/4 = 3$ jours. La dernière a été choisie 3 jours plus tôt : les priorités ont pu changer entre-temps.
+
+4. Le Product Owner passe chaque matin, cinq minutes. Il faut alors $4 \times 1 = 4$ cartes, plus une de marge : **5 cartes**. Il peut aussi désigner un remplaçant.
+
+![Exercice 5 : cartes en attente selon le rythme des passages ; tous les 2,5 jours il en faut 10, chaque jour il en faut 4](img/scrumban-ex-recharge.svg)
+
+**Sur le graphe.**
+
+- **Dents orange.** Dix cartes à chaque passage, puis la colonne se vide en 2,5 jours.
+- **Dents vertes.** Quatre cartes chaque matin.
+- **Interprétation.** Plus on passe souvent, moins il faut de cartes d'avance. C'est le même dessin que pour un stock de pièces dans le cours sur le [lot de Wilson](../../mathematiques/fil-6-graphes-reseaux/gestion-stocks-wilson.md).
+
+## Exercice 6 — Quand 20 % ne suffisent pas
+
+**Difficulté : 4/5**
+
+L'équipe Polaris a une capacité de 36 points. Sur huit sprints, les urgences ont coûté 2, 9, 4, 3, 7, 5, 8 et 2 points.
+
+1. Calculer la moyenne $\bar{u}$ et l'écart type estimé $s$.
+2. Quelle réserve donne la règle des 20 % ? Combien des huit sprints aurait-elle couverts ?
+3. On modélise les urgences par une loi normale. Quelle réserve $B$ tient dans 90 % des sprints ? On prendra $z = 1{,}28$.
+4. Quel engagement reste-t-il ? Comparer avec Orion, qui se contente de 20 %.
+
+**Solution**
+
+1. La somme vaut 40, donc $\bar{u} = 5$ points. Les carrés des écarts ont pour somme 52, d'où $s = \sqrt{52/7} \approx 2{,}7$ points.
+
+2. $0{,}2 \times 36 = 7{,}2$, soit 7 points. Seuls les sprints à 9 et à 8 points débordent : 6 sprints sur 8 auraient tenu, soit 75 %.
+
+3. La réserve est la moyenne plus une marge :
+
+   $$B = \bar{u} + z\,s = 5 + 1{,}28 \times 2{,}73 \approx 8{,}5$$
+
+   On arrondit à **9 points**, un quart de la capacité.
+
+4. L'engagement passe à $36 - 9 = 27$ points. Les deux équipes ont la même moyenne de 5 points. Mais les urgences de Polaris varient deux fois plus, et sa réserve est plus grande.
+
+![Exercice 6 : deux courbes centrées sur 5 points, étroite pour Orion, large pour Polaris ; une réserve de 7 points couvre 92 % des sprints d'Orion et 77 % de ceux de Polaris](img/scrumban-ex-reserve.svg)
+
+**Sur le graphe.**
+
+- **Même centre.** Les deux équipes reçoivent autant d'urgences en moyenne.
+- **Trait rouge.** La réserve de 7 points laisse plus de surface à sa droite pour Polaris.
+- **Interprétation.** Les 20 % sont un point de départ. On règle ensuite la réserve sur ses propres mesures, et surtout sur leur variation.
+
+## Exercice 7 — Arbitrer une urgence à mi-sprint (exercice pivot : décision)
+
+**Difficulté : 5/5**
 
 Sprint 15 de l'équipe Orion, jour 5 sur 10 (dessin 8). L'état des lieux :
 
@@ -519,7 +650,9 @@ Un client majeur signale un bug actif en production, de classe « Expédier », 
 2. Évaluer l'option « tout accepter maintenant ».
 3. Proposer la décision conforme aux classes de service et chiffrer son coût.
 
-![Dessin 8 : situation de l'exercice 3 à mi-sprint ; engagement 13 sur 27, buffer 5 sur 7, file d'urgences pleine à 3 cartes, et la nouvelle urgence de 4 points fractionnée en un correctif minimal de 2 points, qui entre dans le buffer, et une suite de 2 points renvoyée au sprint 16](img/scrumban-ex3-situation.svg)
+**Rappel.** [Kanban](kanban.md) : la loi de Little donne le temps de cycle moyen, WIP divisé par débit. Une carte de plus en cours allonge donc le délai de toutes les autres.
+
+![Dessin 8 : situation de l'exercice 7 à mi-sprint ; engagement 13 sur 27, buffer 5 sur 7, file d'urgences pleine à 3 cartes, et la nouvelle urgence de 4 points fractionnée en un correctif minimal de 2 points, qui entre dans le buffer, et une suite de 2 points renvoyée au sprint 16](img/scrumban-ex3-situation.svg)
 
 **Solution**
 
@@ -539,39 +672,27 @@ Le coût annoncé en Sprint Review : le buffer est soldé, $7 - 5 - 2 = 0$ ; l'e
 
 **Raisonnement.** Raisonnement par disjonction de cas : on examine les deux options, tout accepter ou fractionner. Refuser n'est pas une option, car la classe « Expédier » impose de traiter le bug actif.
 
-**Étape 1, le buffer restant.** On retire du buffer les points déjà pris :
+**Étape 1, les formules.** On note $P$ les points déjà pris sur la réserve et $W$ le nombre de cartes en cours :
 
-$$B_{\text{restant}} = 7 - 5 = 2$$
+$$R = B - P \qquad T = \frac{W + 1}{D}$$
 
-**Étape 2, cas « tout accepter ».** Les 4 points dépassent le buffer restant, et le débordement est pris sur l'engagement.
+$R$ est la réserve qui reste. $T$ est le temps de cycle moyen avec une carte urgente de plus, par la loi de Little.
 
-:::: calcul Engagement livré si l'on accepte tout
+**Étape 2, cas « tout accepter ».** Si $U > R$, le débordement est pris sur l'engagement :
 
-- [3] Débordement : $d = U - B_{\text{restant}}$.
+$$E_{\text{livré}} = E - (U - R)$$
 
-- [4] On remplace : $d = 4 - 2 = 2$ points, positif, donc l'urgence déborde.
+**Étape 3, cas « fractionner ».** Si $m \leq R$, l'engagement reste entier :
 
-- [3] L'engagement livré vaut $E - d$.
+$$E_{\text{livré}} = E$$
 
-- [4] On remplace : $27 - 2 = 25$.
+**Étape 4, les nombres.** La réserve restante vaut $R = 7 - 5 = 2$ points. Tout accepter donne :
 
-- [1] Résultat :
+$$E_{\text{livré}} = 27 - (4 - 2) = 25$$
 
-  $$E_{\text{livré}} = 25 \text{ points}$$
+Le correctif de 2 points tient juste : l'engagement reste à 27 points et la réserve tombe à $2 - 2 = 0$. Dans les deux cas :
 
-::::
-
-**Étape 3, cas « fractionner ».** Le correctif minimal tient juste dans le buffer :
-
-$$m = 2 \leq B_{\text{restant}} = 2$$
-
-Le buffer est soldé et l'engagement reste entier :
-
-$$B_{\text{final}} = 7 - 5 - 2 = 0 \qquad E_{\text{livré}} = 27$$
-
-**Étape 4, l'effet sur le flux.** Dans les deux cas, une seule carte urgente entre « En cours ». La loi de Little donne alors :
-
-$$T = \frac{9 + 1}{3} = \frac{10}{3} \approx 3{,}3$$
+$$T = \frac{9 + 1}{3} \approx 3{,}3$$
 
 **Conclusion.** Tout accepter réduit l'engagement à 25 points ; fractionner tient les 27 points et solde le buffer à 0. Dans les deux cas, le temps de cycle moyen passe de 3 à environ 3,3 jours pendant le correctif : on fractionne.
 
@@ -615,6 +736,26 @@ print(f"temps de cycle moyen pendant le correctif : {cycle:.1f} jours".replace("
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. La capacité est de 40 points. Quels sont l'engagement et la réserve avec la règle du cours ?
+2. Le Product Owner veut mettre une petite fonction de 4 points dans la réserve. Pourquoi refuser ?
+3. Une équipe n'a presque jamais d'urgence. Faut-il prendre Scrumban ?
+4. L'équipe finit 5 cartes par jour et veut un délai moyen de 2 jours. Combien de cartes en cours au plus ?
+5. Cette question vient du cours Kanban. Une colonne est pleine et vous avez fini votre carte. Que faites-vous ?
+
+**Solution**
+
+1. **32 et 8 points.** C'est 80 % et 20 % de 40. À revoir : [L'engagement du sprint](#l-engagement-du-sprint-ne-jamais-remplir-a-100).
+2. **La première urgence casserait l'engagement.** La réserve ne sert qu'aux urgences. À revoir : le piège n°2 dans [Pièges classiques](#pieges-classiques).
+3. **Non, Scrum suffit.** Scrumban demande une cadence et des urgences régulières. À revoir : [Quand choisir Scrumban](#quand-choisir-scrumban-et-quand-ne-pas-le-choisir).
+4. **10 cartes.** $5 \times 2 = 10$, par la loi de Little. À revoir : [Les limites de WIP](#les-limites-de-wip-et-la-loi-de-little).
+5. **J'aide à vider la colonne pleine.** À revoir : [Kanban](kanban.md).
+
+## L'essentiel
+
 - Le sprint n'est jamais rempli à 100 % : une part fixe de la capacité est réservée d'avance aux interruptions.
 
   - $\boldsymbol{\text{Engagement} = 0{,}8 \times C}$
@@ -632,6 +773,8 @@ print(f"temps de cycle moyen pendant le correctif : {cycle:.1f} jours".replace("
 
   - $\boldsymbol{S = D \times L}$
 
+- Image mentale : la place de parking gardée libre devant l'hôpital. Elle semble perdue, jusqu'à l'arrivée de l'ambulance.
+
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
@@ -643,15 +786,19 @@ print(f"temps de cycle moyen pendant le correctif : {cycle:.1f} jours".replace("
 | Trier une demande entrante | Classes de service : Expédier, Délai fixe, Standard, Intangible | Les règles |
 | Savoir quand recharger « À faire » | Seuil $S = D \times L$, arrondi au-dessus | Les règles |
 | Choisir entre Scrum, Kanban et Scrumban | Matrice : cadence nécessaire ? interruptions chaque semaine ? | Ce que la méthode représente |
-| Arbitrer une urgence à mi-sprint | Fractionner selon la classe, jamais dépasser le buffer sans l'annoncer | Exercice 3 |
+| Régler la réserve sur ses mesures | Moyenne des urgences + 1,28 × écart type, pour 9 sprints sur 10 | Exercice 6 |
+| Arbitrer une urgence à mi-sprint | Fractionner selon la classe, jamais dépasser le buffer sans l'annoncer | Exercice 7 |
 
 # Ressources et liens
 
-- [Guide Scrum (novembre 2020), scrumguides.org](https://scrumguides.org/)
-- [The Kanban Guide, kanbanguides.org](https://kanbanguides.org/)
-- [Scrumban, l'essai d'origine de Corey Ladas (Agile Alliance)](https://www.agilealliance.org/tag/scrumban/)
-- [Chercher « scrumban tutorial » sur YouTube](https://www.youtube.com/results?search_query=scrumban+tutorial)
-- [Chercher « scrumban vs kanban vs scrum » sur YouTube](https://www.youtube.com/results?search_query=scrumban+vs+kanban+vs+scrum)
-- [Chercher « classes of service kanban » sur YouTube](https://www.youtube.com/results?search_query=classes+of+service+kanban)
+## Sources du cours
+
+- [Ken Schwaber et Jeff Sutherland, *Le Guide Scrum*, novembre 2020 (PDF, en français)](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-French.pdf) : sprint, événements, objectif de sprint.
+- [*The Kanban Guide*, version de mai 2025 (en anglais)](https://kanbanguides.org/the-kanban-guide/) : travail en cours, débit, âge, temps de cycle.
+- [Kanban University, *Guide de la méthode Kanban* (en anglais)](https://kanban.university/kanban-guide/) : classes de service.
+
+## Vidéos et liens
+
+- [Programme du BUT Génie mécanique et productique, annexe 10 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

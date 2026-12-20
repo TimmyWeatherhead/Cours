@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="414" viewBox="0 0 920 414">
 <title>Correction de l'exercice 1 : deux barres, capacité brute de 800 points et engagement de 680 points, séparées par la réserve de 120 points</title>
   <style>text{font-family:Arial,Helvetica,sans-serif;stroke:#fff;stroke-width:5px;paint-order:stroke;stroke-linejoin:round;}</style>
   <defs>
@@ -6,8 +6,8 @@
       <path d="M0,0 L9,4.5 L0,9 z" fill="#6b7280"/>
     </marker>
   </defs>
-  <rect x="10" y="10" width="900" height="380" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="30" y="42" font-size="17" font-weight="bold" fill="#1f2937">Exercice 1 — de la capacité brute à l'engagement du PI</text>
+  <rect x="10" y="10" width="900" height="394" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="30" y="42" font-size="17" font-weight="bold" fill="#1f2937">Exercice 2 — de la capacité brute à l'engagement du PI</text>
 
   <line x1="90" y1="80" x2="880" y2="80" stroke="#e5e7eb" stroke-width="1"/>
   <text x="80" y="84" font-size="12" fill="#6b7280" text-anchor="end">1 000</text>

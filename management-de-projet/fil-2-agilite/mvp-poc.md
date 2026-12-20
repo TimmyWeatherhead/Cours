@@ -13,6 +13,20 @@ resume: Distinguer PoC, prototype, MVP et produit, chiffrer le coût d'un appren
 >
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (conduite de projet, validation d'un besoin) ; référentiel du métier : Lean Startup (E. Ries, 2011), pratique d'entreprise sans norme officielle
 
+**À la fin de ce cours, vous saurez :**
+
+- choisir entre preuve de concept, prototype, MVP et produit (exercice 1) ;
+- calculer ce que l'on engage à chaque étage (exercice 2) ;
+- fixer un seuil de réussite avant de lancer, et lire les résultats (exercice 3) ;
+- distinguer une mesure utile d'un chiffre flatteur (exercice 4) ;
+- dire quand une preuve de concept est rentable (exercices 5 à 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la méthode représente
 
 ## Le problème : investir avant de savoir
@@ -26,7 +40,7 @@ Construire les deux coûte 75 jours-homme (JH). Un **jour-homme** est le travail
 
 Le risque n'est pas de construire mal. Le risque est de construire **avant de savoir**, puis de découvrir au déploiement que l'algorithme ne tient pas, ou que personne n'ouvre l'application.
 
-Le *test and learn* (tester, puis apprendre), popularisé par le Lean Startup d'Eric Ries, retourne le problème : chaque investissement devient une **hypothèse mesurable**, que l'on teste au prix le plus bas possible.
+Le *test and learn* (tester, puis apprendre), popularisé par le Lean Startup d'Eric Ries, retourne le problème. Chaque investissement devient une **hypothèse mesurable**, que l'on teste au prix le plus bas possible.
 
 La PoC et le MVP sont les deux instruments de ce test :
 
@@ -166,7 +180,7 @@ Le risque le plus coûteux du MVP est son succès : faute de refonte financée, 
 
 Trois ans plus tard, il faut le reprendre. Sur l'application Interventions, la reprise du socle MVP est estimée à 180 JH, soit neuf mois d'un développeur à 20 jours ouvrés par mois.
 
-La courbe des coûts explique pourquoi on apprend tôt (dessin 4) : un tour de boucle coûte 12 JH au stade PoC, 30 JH au stade MVP, 120 JH pour la première version (V1) et environ 400 JH une fois le produit déployé chez tous les utilisateurs.
+La courbe des coûts explique pourquoi on apprend tôt (dessin 4). Un tour de boucle coûte 12 JH au stade PoC, 30 JH au stade MVP et 120 JH pour la première version (V1). Une fois le produit déployé chez tous les utilisateurs, il coûte environ 400 JH.
 
 ![Dessin 4 : deux panneaux, 1. coût d'un cycle d'apprentissage selon le stade (PoC 12, MVP 30, V1 120, déploiement 400 jours-homme) ; 2. le MVP livré en 30 jours-homme qui, sans refonte financée, devient le produit de fait, avec une reprise estimée à 180 jours-homme](img/mvp-cout-iteration.svg)
 
@@ -311,7 +325,176 @@ print(f"erreur après déploiement : {DEPLOYED_LOOP_COST / POC_COST:.0f} fois le
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Chiffrer le coût d'une PoC avant de la lancer
+## Exercice 1 — Quel objet pour quelle question ?
+
+**Difficulté : 1/5**
+
+Six équipes se posent chacune une question :
+
+- **a.** Une caméra sait-elle reconnaître une pièce rayée sur le tapis ?
+- **b.** Les opérateurs comprennent-ils l'ordre des boutons de l'écran ?
+- **c.** Les chefs d'équipe ouvriront-ils le tableau de bord chaque matin ?
+- **d.** Le boîtier radio garde-t-il le contact au fond de l'atelier ?
+- **e.** L'outil sert tous les jours depuis six mois, et trois sites le demandent. Que construit-on ?
+- **f.** Les clients paieront-ils pour suivre leur commande en direct ?
+
+Pour chacune, choisir une preuve de concept, un prototype, un MVP ou un produit. Justifier en une phrase.
+
+**Solution**
+
+| Question | Objet | Pourquoi |
+|---|---|---|
+| a | preuve de concept | c'est une question technique |
+| b | prototype | une maquette suffit pour voir si l'écran se comprend |
+| c | MVP | seul un vrai usage, sur plusieurs semaines, peut répondre |
+| d | preuve de concept | c'est une question technique |
+| e | produit | l'usage est prouvé, il faut maintenant tenir la durée |
+| f | MVP | dire « je paierais » ne coûte rien ; payer est une preuve |
+
+**À retenir.** « Est-ce que ça marche ? » appelle une preuve de concept. « Est-ce que l'on comprend ? » appelle un prototype. « Est-ce que l'on s'en sert ? » appelle un MVP.
+
+## Exercice 2 — Ce que l'on a déjà engagé
+
+**Difficulté : 2/5**
+
+Une équipe veut une application de commande de pièces. Elle prévoit une preuve de concept (6 jours-homme), un prototype (4), un MVP (20) et un produit (90).
+
+1. Calculer le coût cumulé à la fin de chaque étage.
+2. Les utilisateurs boudent le MVP. Combien a-t-on dépensé, et combien a-t-on évité de dépenser ?
+3. Quelle part du budget complet a servi à apprendre ?
+4. Un directeur propose de sauter les deux premiers étages « pour gagner 10 jours ». Que répondre ?
+
+**Solution**
+
+1. Les cumuls valent 6, $6 + 4 = 10$, $10 + 20 = 30$ et $30 + 90 = 120$ jours-homme.
+
+2. On a dépensé 30 jours-homme et évité les 90 du produit.
+
+3. $30 / 120 = 0{,}25$ : un quart du budget.
+
+4. Si l'idée est irréalisable, on l'apprendra après 20 jours-homme au lieu de 6. On ne saute un étage que si sa question a déjà une réponse, par exemple quand la technique est connue.
+
+![Exercice 2 : coûts cumulés de 6, 10, 30 et 120 jours-homme ; l'arrêt après le MVP évite 90 jours-homme](img/mvp-ex-cumul.svg)
+
+**Sur le graphe.**
+
+- **Trois premières barres.** Elles restent basses : se tromper y coûte peu.
+- **Dernière barre.** Le produit multiplie la dépense par 4.
+- **Interprétation.** La décision importante se prend juste avant la grande marche.
+
+## Exercice 3 — Poser le seuil d'adoption et lire les résultats
+
+**Difficulté : 3/5**
+
+Un portail interne de gestion des absences part en pilote avec 40 utilisateurs. Le seuil, décidé avant le lancement, est une adoption hebdomadaire d'au moins 0,70 pendant 4 semaines. Utilisateurs actifs mesurés : S1 = 24, S2 = 29, S3 = 31, S4 = 28.
+
+1. Combien d'utilisateurs actifs le seuil représente-t-il ?
+2. Quel est le taux de la semaine 1 ?
+3. Quel est le nombre moyen d'actifs sur les 4 semaines, et le taux moyen ?
+4. Le seuil est-il atteint durablement ? Que décidez-vous ?
+
+**Solution**
+
+1. Le seuil en effectif vaut $0{,}70 \times 40 = 28$ utilisateurs actifs par semaine.
+
+2. $\frac{24}{40} = 0{,}60$ : la semaine 1 passe **sous** le seuil.
+
+3. La moyenne vaut $\frac{24 + 29 + 31 + 28}{4} = \frac{112}{4} = 28$ actifs, soit un taux de $\frac{28}{40} = 0{,}70$ : exactement le seuil.
+
+4. Non. Le seuil exige 0,70 **chaque** semaine, et S1 vaut 0,60 ; une moyenne pile au seuil ne laisse aucune marge. On prolonge l'observation de 4 semaines en étudiant la semaine 1 (montée en charge, formation manquée ?), et on ne valide que si chaque semaine compte au moins 28 actifs.
+
+::: demonstration
+
+**Données.** $n = 40$ pilotes, seuil $s = 0{,}70$, actifs $(24\,;\,29\,;\,31\,;\,28)$ sur les semaines S1 à S4.
+
+**On cherche.** Le seuil en effectif, les taux hebdomadaires, la moyenne, et si l'hypothèse est validée.
+
+**Raisonnement.** Raisonnement par disjonction de cas : on calcule le seuil en effectif, puis on examine chaque semaine.
+
+On note $x_i$ le nombre d'actifs de la semaine $i$. Le seuil en effectif $m$, le taux $a_i$ et la moyenne $\bar{x}$ sur $k$ semaines valent :
+
+$$m = s\,n \qquad a_i = \frac{x_i}{n} \qquad \bar{x} = \frac{x_1 + x_2 + \dots + x_k}{k}$$
+
+On remplace. Le seuil vaut :
+
+$$m = 0{,}70 \times 40 = 28$$
+
+Cas de la semaine 1 : $24 < 28$, et son taux vaut $a_1 = 24/40 = 0{,}60$.
+
+Cas des semaines 2 à 4 : 29, 31 et 28 actifs atteignent le seuil.
+
+La moyenne et son taux valent :
+
+$$\bar{x} = \frac{24 + 29 + 31 + 28}{4} = 28 \qquad \frac{28}{40} = 0{,}70$$
+
+**Conclusion.** Le seuil vaut 28 actifs, et la semaine 1 reste dessous, à 0,60. La moyenne tombe pile à 0,70, sans marge. Le seuil n'est pas atteint durablement : on prolonge l'observation de 4 semaines.
+
+:::
+
+```python run
+PILOTS = 40
+THRESHOLD = 0.70
+
+active_users = {"S1": 24, "S2": 29, "S3": 31, "S4": 28}
+threshold_users = round(THRESHOLD * PILOTS)
+print(f"seuil en effectif : {threshold_users:.0f} actifs")
+for week, active in active_users.items():
+    rate = active / PILOTS
+    verdict = "atteint" if active >= threshold_users else "non atteint"
+    print(f"{week} : {active} actifs, taux = {rate:.3f} ({verdict})")
+mean_users = sum(active_users.values()) / len(active_users)
+print(f"moyenne : {mean_users:.0f} actifs, taux moyen = {mean_users / PILOTS:.2f}")
+durable = all(active >= threshold_users for active in active_users.values())
+print("seuil atteint chaque semaine :", "oui" if durable else "non")
+```
+
+![Dessin 7 : adoption hebdomadaire du portail absences, 24, 29, 31 et 28 pilotes actifs sur 40, avec la ligne de seuil à 28 (0,70) ; la moyenne tombe exactement sur le seuil mais la semaine 1 passe dessous](img/mvp-ex2-adoption.svg)
+
+**Sur le graphe.**
+
+- **Points S2 à S4.** $\frac{29}{40} = 0{,}725$, $\frac{31}{40} = 0{,}775$ et $\frac{28}{40} = 0{,}70$ : au-dessus de la ligne verte ou dessus.
+- **Point S1.** $\frac{24}{40} = 0{,}60$ : le seul sous la ligne, à $28 - 24 = 4$ utilisateurs.
+- **Interprétation.** Ces 4 utilisateurs empêchent de valider l'hypothèse, malgré une moyenne de 28.
+
+## Exercice 4 — Le chiffre qui monte toujours
+
+**Difficulté : 3/5**
+
+Le pilote d'une application de signalement publie ses résultats chaque mois :
+
+| Mois | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Inscrits depuis le début | 40 | 70 | 95 | 115 |
+| Actifs dans le mois | 32 | 30 | 27 | 23 |
+
+Le compte rendu dit : « Le nombre d'inscrits a presque triplé, c'est un succès. »
+
+1. Pourquoi le nombre d'inscrits ne peut-il pas baisser ?
+2. Calculer la part d'actifs parmi les inscrits, chaque mois.
+3. Réécrire la phrase du compte rendu.
+4. Quelle question poser aux utilisateurs maintenant ?
+
+**Solution**
+
+1. C'est un total depuis le début : on ajoute des inscrits, on n'en retire jamais.
+
+2. $32/40 = 0{,}80$, puis $30/70 \approx 0{,}43$, $27/95 \approx 0{,}28$ et $23/115 = 0{,}20$.
+
+3. « On inscrit de nouvelles personnes, mais elles ne restent pas : au bout de quatre mois, une sur cinq utilise encore l'application. »
+
+4. On appelle ceux qui sont partis : qu'espériez-vous y trouver, et qu'utilisez-vous à la place ?
+
+![Exercice 4 : le nombre d'inscrits monte de 40 à 115 pendant que le nombre d'actifs baisse de 32 à 23](img/mvp-ex-vanite.svg)
+
+**Sur le graphe.**
+
+- **Courbe grise.** Les inscrits. Elle monte quoi qu'il arrive.
+- **Courbe orange.** Les actifs. Elle baisse tous les mois.
+- **Interprétation.** Les deux courbes décrivent la même application. Une seule aide à décider.
+
+## Exercice 5 — Chiffrer le coût d'une PoC avant de la lancer
+
+**Difficulté : 4/5**
 
 Une équipe envisage une PoC sur un moteur de classement automatique des demandes. Un développeur senior y consacrera 10 jours, un alternant 8 jours ; le taux journalier est de 640 € pour le senior et de 320 € pour l'alternant. Si la PoC est concluante, la fonctionnalité complète demandera 90 JH au tarif senior.
 
@@ -338,33 +521,23 @@ Une équipe envisage une PoC sur un moteur de classement automatique des demande
 
 **Raisonnement.** Démonstration directe : on additionne les coûts par profil, puis on compare les coûts espérés avec et sans PoC.
 
-La charge de la PoC est la somme des jours des deux profils :
+On note $n_1$ et $n_2$ les jours des deux profils, $t_1$ et $t_2$ leurs taux, et $m$ les jours de la construction directe. La charge et le coût de la PoC, puis le coût de la construction, valent :
 
-$$N = 10 + 8 = 18$$
+$$N = n_1 + n_2 \qquad C_{\text{PoC}} = n_1 t_1 + n_2 t_2 \qquad C_{\text{dir}} = m\,t_1$$
 
-Le coût de chaque profil est sa charge multipliée par son taux journalier, puis on additionne :
+Sans PoC, on paie toujours $C_{\text{dir}}$. Avec la PoC, on ne construit que si elle réussit, avec la probabilité $1 - p$. La dépense moyenne est alors $C_{\text{PoC}} + (1 - p)\,C_{\text{dir}}$.
 
-$$C_{\text{PoC}} = 10 \times 640 + 8 \times 320 = 6\,400 + 2\,560 = 8\,960$$
+L'économie moyenne est la différence des deux :
 
-La construction directe coûte :
+$$E = C_{\text{dir}} - \left(C_{\text{PoC}} + (1 - p)\,C_{\text{dir}}\right) = p\,C_{\text{dir}} - C_{\text{PoC}}$$
 
-$$C_{\text{dir}} = 90 \times 640 = 57\,600$$
+On remplace par les nombres. La charge vaut $N = 10 + 8 = 18$ JH. Les deux coûts sont :
 
-On divise le coût de la PoC par celui de la construction directe :
+$$C_{\text{PoC}} = 10 \times 640 + 8 \times 320 = 8\,960 \qquad C_{\text{dir}} = 90 \times 640 = 57\,600$$
 
-$$\frac{C_{\text{PoC}}}{C_{\text{dir}}} = \frac{8\,960}{57\,600} \approx 0{,}16$$
+La part de la PoC et l'économie moyenne valent :
 
-Sans PoC, on paie toujours la construction directe, et on la perd avec la probabilité $p$. La perte espérée vaut :
-
-$$p \times C_{\text{dir}} = 0{,}25 \times 57\,600 = 14\,400$$
-
-Avec la PoC, on paie toujours la PoC, mais on ne construit que si elle réussit, avec la probabilité $1 - p = 0{,}75$ :
-
-$$C_{\text{PoC}} + (1 - p) \times C_{\text{dir}} = 8\,960 + 0{,}75 \times 57\,600 = 52\,160$$
-
-L'économie espérée est la différence des deux coûts espérés :
-
-$$57\,600 - 52\,160 = 5\,440$$
+$$\frac{C_{\text{PoC}}}{C_{\text{dir}}} \approx 0{,}16 \qquad E = 0{,}25 \times 57\,600 - 8\,960 = 5\,440$$
 
 **Conclusion.** La PoC coûte 18 JH, soit 8 960 €, environ 16 % de la construction directe ; elle fait économiser 5 440 € en espérance : elle est rentable.
 
@@ -400,87 +573,46 @@ print(f"coût espéré avec PoC : {cost_with_poc:.0f} €, économie : {saving:.
 - **Rapport inverse.** $\frac{57\,600}{8\,960} \approx 6{,}4$.
 - **Interprétation.** On peut se permettre six PoC ratées pour le prix d'une seule construction directe ratée.
 
-## Exercice 2 — Poser le seuil d'adoption et lire les résultats
+## Exercice 6 — À partir de quel risque faut-il une preuve de concept ?
 
-Un portail interne de gestion des absences part en pilote avec 40 utilisateurs. Le seuil, décidé avant le lancement, est une adoption hebdomadaire d'au moins 0,70 pendant 4 semaines. Utilisateurs actifs mesurés : S1 = 24, S2 = 29, S3 = 31, S4 = 28.
+**Difficulté : 4/5**
 
-1. Combien d'utilisateurs actifs le seuil représente-t-il ?
-2. Quel est le taux de la semaine 1 ?
-3. Quel est le nombre moyen d'actifs sur les 4 semaines, et le taux moyen ?
-4. Le seuil est-il atteint durablement ? Que décidez-vous ?
+Construire une fonction coûte $D = 50$ jours-homme. Si l'idée est irréalisable, tout est perdu. Une preuve de concept coûte $c = 10$ jours-homme et annonce l'échec avant la construction. On note $p$ la probabilité que l'idée soit irréalisable.
+
+1. Écrire la dépense moyenne avec la preuve de concept, en fonction de $c$, $D$ et $p$.
+2. À partir de quelle valeur de $p$ la preuve de concept est-elle rentable ?
+3. En réalité, la preuve de concept ne repère que 8 échecs sur 10. Que devient ce seuil ?
+4. L'équipe estime $p$ à 0,30. Que décider ? Et si elle l'estimait à 0,15 ?
+
+**Rappel.** La dépense moyenne est une [espérance](../../mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md) : chaque dépense possible, multipliée par sa probabilité.
 
 **Solution**
 
-1. Le seuil en effectif vaut $0{,}70 \times 40 = 28$ utilisateurs actifs par semaine.
+1. On paie toujours $c$. On construit seulement si la preuve de concept réussit, avec la probabilité $1 - p$ :
 
-2. $\frac{24}{40} = 0{,}60$ : la semaine 1 passe **sous** le seuil.
+   $$C = c + (1 - p)\,D$$
 
-3. La moyenne vaut $\frac{24 + 29 + 31 + 28}{4} = \frac{112}{4} = 28$ actifs, soit un taux de $\frac{28}{40} = 0{,}70$ : exactement le seuil.
+2. Sans preuve de concept, on dépense $D$. Elle est rentable si $c + (1 - p)\,D < D$, donc si :
 
-4. Non. Le seuil exige 0,70 **chaque** semaine, et S1 vaut 0,60 ; une moyenne pile au seuil ne laisse aucune marge. On prolonge l'observation de 4 semaines en étudiant la semaine 1 (montée en charge, formation manquée ?), et on ne valide que si chaque semaine compte au moins 28 actifs.
+   $$p > \frac{c}{D} = \frac{10}{50} = 0{,}20$$
 
-::: demonstration
+3. On note $q = 0{,}8$ la part des échecs repérés. On évite la construction avec la probabilité $p\,q$, et le seuil devient :
 
-**Données.** $n = 40$ pilotes, seuil $s = 0{,}70$, actifs $(24\,;\,29\,;\,31\,;\,28)$ sur les semaines S1 à S4.
+   $$p > \frac{c}{q\,D} = \frac{10}{0{,}8 \times 50} = 0{,}25$$
 
-**On cherche.** Le seuil en effectif, les taux hebdomadaires, la moyenne, et si l'hypothèse est validée.
+4. Avec $p = 0{,}30$, on fait la preuve de concept : on dépense en moyenne $10 + 50 \times (1 - 0{,}24) = 48$ jours-homme au lieu de 50. Avec 0,15, elle coûte plus qu'elle ne rapporte. On construit directement, ou l'on cherche un essai moins cher.
 
-**Raisonnement.** Raisonnement par disjonction de cas : on calcule le seuil en effectif, puis on examine chaque semaine.
-
-Le seuil en effectif est le seuil multiplié par le nombre de pilotes :
-
-$$s \times n = 0{,}70 \times 40 = 28$$
-
-Cas de la semaine 1 : le nombre d'actifs reste sous le seuil.
-
-$$24 < 28$$
-
-Son taux vaut donc :
-
-$$a_1 = \frac{24}{40} = 0{,}60$$
-
-Cas des semaines 2 à 4 : chaque nombre d'actifs atteint le seuil.
-
-$$29 \geq 28 \qquad 31 \geq 28 \qquad 28 \geq 28$$
-
-La moyenne des actifs vaut :
-
-$$\bar{x} = \frac{24 + 29 + 31 + 28}{4} = \frac{112}{4} = 28$$
-
-Le taux moyen est la moyenne rapportée aux pilotes :
-
-$$\frac{28}{40} = 0{,}70$$
-
-**Conclusion.** Le seuil vaut 28 actifs ; la semaine 1 est à 0,60, sous le seuil, et la moyenne tombe pile à 0,70 : le seuil n'est pas atteint durablement, on prolonge l'observation de 4 semaines.
-
-:::
-
-```python run
-PILOTS = 40
-THRESHOLD = 0.70
-
-active_users = {"S1": 24, "S2": 29, "S3": 31, "S4": 28}
-threshold_users = round(THRESHOLD * PILOTS)
-print(f"seuil en effectif : {threshold_users:.0f} actifs")
-for week, active in active_users.items():
-    rate = active / PILOTS
-    verdict = "atteint" if active >= threshold_users else "non atteint"
-    print(f"{week} : {active} actifs, taux = {rate:.3f} ({verdict})")
-mean_users = sum(active_users.values()) / len(active_users)
-print(f"moyenne : {mean_users:.0f} actifs, taux moyen = {mean_users / PILOTS:.2f}")
-durable = all(active >= threshold_users for active in active_users.values())
-print("seuil atteint chaque semaine :", "oui" if durable else "non")
-```
-
-![Dessin 7 : adoption hebdomadaire du portail absences, 24, 29, 31 et 28 pilotes actifs sur 40, avec la ligne de seuil à 28 (0,70) ; la moyenne tombe exactement sur le seuil mais la semaine 1 passe dessous](img/mvp-ex2-adoption.svg)
+![Exercice 6 : dépense moyenne selon le risque ; la preuve de concept devient rentable à 0,20 si elle repère tous les échecs, à 0,25 si elle en repère huit sur dix](img/mvp-ex-risque.svg)
 
 **Sur le graphe.**
 
-- **Points S2 à S4.** $\frac{29}{40} = 0{,}725$, $\frac{31}{40} = 0{,}775$ et $\frac{28}{40} = 0{,}70$ : au-dessus de la ligne verte ou dessus.
-- **Point S1.** $\frac{24}{40} = 0{,}60$ : le seul sous la ligne, à $28 - 24 = 4$ utilisateurs.
-- **Interprétation.** Ces 4 utilisateurs empêchent de valider l'hypothèse, malgré une moyenne de 28.
+- **Droite grise.** Construire directement coûte 50 jours-homme, quel que soit le risque.
+- **Droites verte et orange.** Plus l'idée est risquée, plus la preuve de concept fait économiser.
+- **Interprétation.** À 0,30, le gain est faible, 2 jours-homme. La preuve de concept se justifie surtout si l'estimation du risque est elle-même incertaine.
 
-## Exercice 3 — PoC d'abord ou tout construire ? (exercice pivot : décision)
+## Exercice 7 — PoC d'abord ou tout construire ? (exercice pivot : décision)
+
+**Difficulté : 5/5**
 
 Le socle MVP contient un module d'aide à la décision dont la faisabilité est incertaine : sa probabilité de succès est estimée à 0,5.
 
@@ -491,6 +623,8 @@ Le socle MVP contient un module d'aide à la décision dont la faisabilité est 
 2. Quel est le coût moyen de l'option B ?
 3. Quels sont les pires cas de chaque option ?
 4. Quelle option retenir, et pourquoi ?
+
+**Rappel.** [Probabilités conditionnelles et loi binomiale](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : les probabilités des branches qui partent d'un même point font 1, et l'on calcule chaque branche séparément.
 
 **Solution**
 
@@ -510,39 +644,31 @@ Le socle MVP contient un module d'aide à la décision dont la faisabilité est 
 
 **Raisonnement.** Raisonnement par disjonction de cas : on chiffre chaque option dans le cas du succès et dans le cas de l'échec, puis on pondère par les probabilités.
 
-Cas du succès : A coûte 60 JH et B coûte la PoC plus le MVP.
-
-$$10 + 60 = 70$$
-
-Cas de l'échec : A coûte la construction plus la reprise.
-
-$$60 + 25 = 85$$
-
-Dans le même cas, B coûte la PoC plus la variante simple :
-
-$$10 + 45 = 55$$
-
-Le coût moyen pondère chaque cas par sa probabilité.
+On note $A_1$ la construction de A, $A_2$ sa reprise, $c$ la PoC, $B_1$ le MVP complet et $B_2$ la variante simple.
 
 :::: calcul Les coûts moyens des deux options
 
-- [3] Le coût moyen d'une option est la somme des coûts de chaque cas multipliés par leur probabilité : $\bar{C} = p \times C_{\text{succès}} + (1 - p) \times C_{\text{échec}}$.
+- [3] En cas de succès, A coûte $A_1$ et B coûte $c + B_1$. En cas d'échec, A coûte $A_1 + A_2$ et B coûte $c + B_2$.
 
-- [4] Les deux cas couvrent toutes les possibilités : $p + (1 - p) = 0{,}5 + 0{,}5 = 1$.
+- [3] Le coût moyen pondère chaque cas par sa probabilité :
 
-- [4] Pour A : $\bar{C}_A = 0{,}5 \times 60 + 0{,}5 \times 85 = 30 + 42{,}5$.
+  $$\bar{C}_A = A_1 + (1 - p)\,A_2 \qquad \bar{C}_B = c + p\,B_1 + (1 - p)\,B_2$$
 
-- [4] Pour B : $\bar{C}_B = 0{,}5 \times 70 + 0{,}5 \times 55 = 35 + 27{,}5$.
+- [4] On remplace pour A :
 
-- [2] On additionne, puis on compare :
+  $$\bar{C}_A = 60 + 0{,}5 \times 25 = 72{,}5$$
 
-  $$\bar{C}_A - \bar{C}_B = 72{,}5 - 62{,}5 = 10$$
+- [4] On remplace pour B :
 
-- [1] Résultat : $\bar{C}_A = 72{,}5$ JH et $\bar{C}_B = 62{,}5$ JH.
+  $$\bar{C}_B = 10 + 0{,}5 \times 60 + 0{,}5 \times 45 = 62{,}5$$
+
+- [1] Écart des deux moyennes, en jours-homme :
+
+  $$\bar{C}_A - \bar{C}_B = 10$$
 
 ::::
 
-Le pire cas de chaque option est le plus grand de ses deux coûts. Pour A et pour B :
+Le pire cas est le plus grand des deux coûts de chaque option :
 
 $$\max(60\,;\,85) = 85 \qquad \max(70\,;\,55) = 70$$
 
@@ -578,6 +704,26 @@ for name, costs in (("A", option_a), ("B", option_b)):
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. On veut savoir si un capteur peut mesurer une température à travers un capot. Quel objet construire ?
+2. On suit 25 pilotes, et le seuil d'adoption est de 0,60. Combien d'actifs faut-il chaque semaine ?
+3. Une équipe annonce « 2 000 visites depuis janvier ». Pourquoi ce chiffre n'aide-t-il pas à décider ?
+4. Le MVP atteint son seuil. Que faut-il prévoir avant de le déployer partout ?
+5. Cette question vient du fil 1. Pourquoi une erreur découverte à la fin d'un projet coûte-t-elle plus cher ?
+
+**Solution**
+
+1. **Une preuve de concept.** La question est technique. À revoir : [Quatre objets à ne pas confondre](#quatre-objets-a-ne-pas-confondre).
+2. **15 actifs.** $0{,}60 \times 25 = 15$, et cela chaque semaine. À revoir : [Règle 3](#regle-3-la-valeur-minimale-se-chiffre-avant-le-lancement).
+3. **C'est un total, il ne peut que monter.** Il faut une part d'actifs, semaine par semaine. À revoir : [Règle 4](#regle-4-apprendre-n-est-pas-vendre).
+4. **Un budget de refonte.** Le MVP a été construit pour apprendre, pas pour durer. À revoir : [Règle 5](#regle-5-le-mvp-n-est-pas-le-produit-prevoir-la-sortie).
+5. **Parce qu'il faut refaire tout ce qui a été construit dessus.** À revoir : [cycle de vie d'un projet](../fil-1-predictif/cycle-de-vie.md).
+
+## L'essentiel
+
 - Une PoC achète une réponse technique, un MVP achète une réponse d'usage ; ni l'un ni l'autre ne vend.
 
   - $\boldsymbol{\text{PoC} \rightarrow \text{faisabilité} \qquad \text{MVP} \rightarrow \text{valeur d'usage}}$
@@ -598,24 +744,30 @@ for name, costs in (("A", option_a), ("B", option_b)):
 
   - $\boldsymbol{\text{reprise} = 180 \text{ JH} = 9 \text{ mois de } 20 \text{ jours d'un développeur}}$
 
+- Image mentale : avant d'acheter des skis, on en loue une semaine.
+
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Distinguer PoC, prototype, MVP, produit | Entonnoir de la preuve, coûts cumulés 12 → 170 JH | Ce que la méthode représente |
+| Distinguer PoC, prototype, MVP, produit | Ça marche ? On comprend ? On s'en sert ? On le garde ? | Quatre objets, exercice 1 |
 | Faire tourner la boucle | Construire – mesurer – apprendre, pivoter ou persévérer | Règle 1 |
+| Savoir si une preuve de concept est rentable | risque d'échec plus grand que coût de la PoC ÷ coût de la construction | Exercice 6 |
 | Choisir quoi tester en premier | L'hypothèse la plus risquée, au stade le moins cher | Règles 1 et 2 |
 | Budgéter une PoC | $\sum \text{JH} \times \text{taux}$ ; 10 à 15 JH, code jetable | Règle 2 |
 | Fixer un seuil de valeur | $a = \text{actifs} / \text{pilotes} \geq$ seuil, avant le lancement | Règle 3 |
 | Reconnaître une fausse mesure | Métriques de vanité contre métriques d'apprentissage | Règle 4 |
-| Décider de construire ou de tester d'abord | Coût moyen $\bar{C} = \sum p_i C_i$, pire cas plafonné | Exercice 3 |
+| Décider de construire ou de tester d'abord | Coût moyen $\bar{C} = \sum p_i C_i$, pire cas plafonné | Exercice 7 |
 | Éviter le MVP définitif | Ligne de refonte dès le MVP (180 JH ici) | Règle 5, piège n°3 |
 
 # Ressources et liens
 
-- [Le cycle construire–mesurer–apprendre du Lean Startup (Eric Ries)](https://www.youtube.com/results?search_query=lean+startup+eric+ries+construire+mesurer+apprendre)
-- [MVP : exemples et contre-exemples de produits minimum viables](https://www.youtube.com/results?search_query=mvp+minimum+viable+product+exemples+fran%C3%A7ais)
-- [PoC, prototype, MVP : les différences expliquées](https://www.youtube.com/results?search_query=proof+of+concept+vs+prototype+vs+mvp+diff%C3%A9rence)
-- [Le test and learn en gestion de produit](https://www.youtube.com/results?search_query=test+and+learn+m%C3%A9thode+produit)
+## Sources du cours
+
+- [Eric Ries, *Minimum Viable Product: a guide*, 2009 (en anglais)](http://www.startuplessonslearned.com/2009/08/minimum-viable-product-guide.html) : définition du MVP et de l'apprentissage validé, par l'auteur de la méthode.
+
+## Vidéos et liens
+
+- [Programme du BUT Génie mécanique et productique, annexe 10 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

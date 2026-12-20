@@ -13,11 +13,25 @@ resume: Le cadre de gestion du flux continu : board, limites de WIP, les quatre 
 >
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (gestion des flux, amélioration continue) ; référentiels du métier : The Kanban Guide v2025.5 (kanbanguides.org) et méthode Kanban (Kanban University)
 
+**À la fin de ce cours, vous saurez :**
+
+- lire un tableau Kanban et savoir quoi faire quand une colonne est pleine (exercice 1) ;
+- ranger une demande dans la bonne classe de service (exercice 2) ;
+- calculer un délai avec la loi de Little (exercices 3 et 6) ;
+- repérer un ticket en danger avant qu'il soit en retard (exercice 4) ;
+- trouver ce qui freine le flux et choisir une décision (exercices 5 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la méthode représente
 
 ## Un cadre pour le flux continu, pas pour des lots
 
-Une équipe de support applicatif reçoit des demandes en continu : un incident de production lundi à 9 h, une anomalie du portail à 11 h, une demande d'évolution à 14 h. Rien ne s'arrête le vendredi pour recommencer un sprint le lundi.
+Une équipe de support applicatif reçoit des demandes en continu. Par exemple : un incident de production lundi à 9 h, une anomalie du portail à 11 h, une demande d'évolution à 14 h. Rien ne s'arrête le vendredi pour recommencer un sprint le lundi.
 
 Le cadre [Scrum](scrum.md) découpe le travail en sprints de durée fixe, avec un objectif de sprint. C'est efficace pour construire un produit, mais artificiel pour un flux sans début ni fin.
 
@@ -114,9 +128,11 @@ Le Kanban Guide impose quatre mesures, que l'équipe suit au minimum :
 
 Le temps passé à attendre en « À faire » ne compte pas dans le temps de cycle : le ticket n'est pas encore démarré.
 
-Pour un système **stable** (il sort en moyenne autant de tickets qu'il en entre), les moyennes de trois mesures sont reliées par la **loi de Little** (John Little, 1961, théorie des files d'attente) :
+Un système est **stable** quand il sort en moyenne autant de tickets qu'il en entre. Les moyennes de trois mesures y sont reliées par la **loi de Little** (John Little, 1961) :
 
 $$\overline{\text{WIP}} = \text{Débit} \times \overline{\text{Temps de cycle}}$$
+
+Le cours [Files d'attente](../../mathematiques/fil-6-graphes-reseaux/files-attente-dimensionnement.md) la reprend avec des arrivées au hasard.
 
 Les barres indiquent des moyennes sur la période observée. Dans la suite, on écrit simplement WIP et temps de cycle.
 
@@ -318,7 +334,6 @@ FINISH_PROBABILITY = 0.6    # chance de finir un ticket dans la journée
 CROWDED_PROBABILITY = 0.3   # même chance quand le WIP dépasse le seuil
 SEED = 3
 
-
 def poisson(rng, mean):
     """Nombre d'arrivées dans la journée (loi de Poisson, méthode de Knuth)."""
     floor = math.exp(-mean)
@@ -328,7 +343,6 @@ def poisson(rng, mean):
         count += 1
         product *= rng.random()
     return count
-
 
 def simulate(wip_limit, arrivals):
     rng = random.Random(SEED)
@@ -364,7 +378,6 @@ def simulate(wip_limit, arrivals):
         "cycle_time": cycle_total / finished,
     }
 
-
 arrival_rng = random.Random(SEED)
 arrivals = [poisson(arrival_rng, ARRIVAL_MEAN) for _ in range(DAYS)]
 print(f"arrivées : {sum(arrivals)} tickets en {DAYS} jours, {sum(arrivals) / DAYS:.1f} par jour")
@@ -383,7 +396,7 @@ for label, limit in (("sans limite", None), ("limite 12", 12)):
 - **Résultat.** Sans limite, temps de cycle mesuré $\approx 3{,}0$ jours ; avec la limite, $\approx 1{,}6$ jour, pour un débit voisin (6,1 et 6,3 par jour).
 - **Interprétation.** La limite divise presque le délai par deux sans ralentir les sorties. En échange, 2,6 tickets en moyenne attendent en « À faire » : la surcharge devient visible.
 
-Sans limite, l'écart entre 3,0 et 3,2 jours vient des tickets encore en cours au jour 60 : la loi les compte dans le WIP, la mesure ne les compte pas encore. Changez `SEED` pour voir d'autres tirages.
+Sans limite, l'écart entre 3,0 et 3,2 jours vient des tickets encore en cours au jour 60. La loi les compte dans le WIP, la mesure ne les compte pas encore. Changez `SEED` pour voir d'autres tirages.
 
 # Pièges classiques
 
@@ -393,7 +406,7 @@ Sans limite, l'écart entre 3,0 et 3,2 jours vient des tickets encore en cours a
 >
 > Détection : des colonnes en aval vides pendant que la file d'entrée gonfle.
 
-> **Piège n°2** : croire que la limite fait disparaître la file d'attente. L'équipe de l'exercice 3 reçoit 6 tickets par jour et en livre 5 : la file gagne $6 - 5 = 1$ ticket par jour, soit 20 tickets en 20 jours ouvrés.
+> **Piège n°2** : croire que la limite fait disparaître la file d'attente. L'équipe de l'exercice 7 reçoit 6 tickets par jour et en livre 5 : la file gagne $6 - 5 = 1$ ticket par jour, soit 20 tickets en 20 jours ouvrés.
 >
 > Le directeur voit ces 20 tickets et conclut que « Kanban ne marche pas ». Or la limite protège le temps de cycle des tickets démarrés, pas la longueur de la file. Seules une baisse de la demande ou une hausse du débit la font fondre.
 >
@@ -409,107 +422,36 @@ Sans limite, l'écart entre 3,0 et 3,2 jours vient des tickets encore en cours a
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Mesurer le flux et poser la première limite
+## Exercice 1 — Que faire maintenant ?
 
-Sur le board de l'équipe support, on relève 60 tickets livrés en 15 jours ouvrés. Un comptage du lundi donne 16 tickets démarrés (10 en « En cours », 6 en « Validation »).
+**Difficulté : 1/5**
 
-1. Calculer le débit de l'équipe.
-2. Calculer le temps de cycle actuel.
-3. L'équipe pose une limite de WIP à 10 (7 en « En cours », 3 en « Validation ») et garde le même débit. Calculer le nouveau temps de cycle et la baisse du délai en pourcentage.
-4. Pour descendre à la limite, l'équipe finit des tickets sans en démarrer, à 4 par jour ; les arrivées attendent en « À faire ». Combien de jours faut-il pour que le WIP soit au plus de 10 ?
+Le tableau d'une équipe montre, un mardi matin :
+
+| À faire | En cours (5 au plus) | Validation (3 au plus) | Livré |
+|---|---|---|---|
+| 9 tickets | 4 tickets | 3 tickets | 12 tickets |
+
+1. Combien de tickets sont démarrés et pas encore finis ?
+2. Léa n'a plus rien à faire. Peut-elle prendre un ticket dans « À faire » ?
+3. Karim vient de finir un ticket « En cours ». Peut-il le passer en « Validation » ?
+4. Que doit faire Karim ?
 
 **Solution**
 
-1. Le débit vaut $60 / 15 = 4$ tickets par jour ouvré.
+1. $4 + 3 = 7$ tickets. Les 9 tickets « À faire » attendent : ils ne sont pas démarrés.
 
-2. Le temps de cycle vaut $16 / 4 = 4$ jours.
+2. Oui. « En cours » compte 4 tickets pour 5 places : il en reste une.
 
-3. Le nouveau temps de cycle vaut $10 / 4 = 2{,}5$ jours. La baisse est de $4 - 2{,}5 = 1{,}5$ jour, soit $1{,}5 / 4 = 37{,}5\ \%$ de délai en moins, sans travailler plus vite.
+3. Non. « Validation » est pleine, avec 3 tickets pour 3 places.
 
-4. Après 1 jour, le WIP vaut $16 - 4 = 12$, encore au-dessus de 10 ; après 2 jours, il vaut $12 - 4 = 8$. Il faut **2 jours**. Les arrivées ne sont pas perdues : elles attendent en « À faire ».
+4. Il aide à valider un des trois tickets. Dès qu'un ticket passe en « Livré », une place se libère et il peut déposer le sien.
 
-::: demonstration
-
-**Données.** 60 tickets livrés en 15 jours ouvrés ; WIP de 16 ; nouvelle limite de 10 ; résorption à 4 tickets par jour, sans démarrage.
-
-**On cherche.** Le débit, les deux temps de cycle, la baisse relative du délai, et le nombre de jours $n$ pour que le WIP soit au plus de 10.
-
-**Raisonnement.** Démonstration directe : on applique la définition du débit, puis la loi de Little, puis on résout une inéquation.
-
-**Étape 1, le débit.** Par définition, le débit est le nombre de tickets finis divisé par la durée :
-
-$$\text{Débit} = \frac{60}{15} = 4 \text{ tickets par jour}$$
-
-**Étape 2, les temps de cycle.** La loi de Little, résolue en temps de cycle, donne avant la limite :
-
-$$T_{\text{avant}} = \frac{16}{4} = 4 \text{ jours}$$
-
-Au même débit, avec la limite de 10 :
-
-$$T_{\text{après}} = \frac{10}{4} = 2{,}5 \text{ jours}$$
-
-**Étape 3, la baisse relative.** On divise la baisse par le délai de départ :
-
-$$\frac{T_{\text{avant}} - T_{\text{après}}}{T_{\text{avant}}} = \frac{4 - 2{,}5}{4} = \frac{1{,}5}{4} = 0{,}375$$
-
-**Étape 4, la durée de résorption.** Après $n$ jours sans démarrage, le WIP vaut $16 - 4n$. On cherche le plus petit entier $n$ tel que :
-
-$$16 - 4n \le 10$$
-
-:::: calcul Résolution de l'inéquation
-
-- [3] On retranche 16 aux deux membres :
-
-  $$-4n \le -6$$
-
-- [4] On divise par $-4$, qui est négatif : le sens de l'inégalité change.
-
-  $$n \ge \frac{6}{4}$$
-
-- [4] On simplifie la fraction : $\dfrac{6}{4} = 1{,}5$.
-
-- [2] $n$ est un nombre entier de jours, au moins égal à 1,5 : on prend l'entier suivant.
-
-- [1] Résultat :
-
-  $$n = 2$$
-
-::::
-
-**Conclusion.** Le débit vaut 4 tickets par jour ; le temps de cycle passe de 4 à 2,5 jours, soit 37,5 % de délai en moins ; il faut 2 jours pour que le WIP soit au plus de 10.
-
-:::
-
-```python run
-import math
-
-DELIVERED = 60
-DAYS = 15
-WIP_BEFORE = 16
-WIP_LIMIT = 10
-DRAIN_RATE = 4
-
-throughput = DELIVERED / DAYS
-cycle_before = WIP_BEFORE / throughput
-cycle_after = WIP_LIMIT / throughput
-reduction = (cycle_before - cycle_after) / cycle_before
-drain_days = math.ceil((WIP_BEFORE - WIP_LIMIT) / DRAIN_RATE)
-print(f"débit : {throughput:.0f} tickets/jour")
-print(f"temps de cycle : {cycle_before:.1f} jours avant, {cycle_after:.1f} jours après")
-print(f"baisse du délai : {reduction:.1%}")
-print(f"jours pour descendre à {WIP_LIMIT} : {drain_days}")
-```
-
-![Dessin 8 : barres du temps de cycle, 4,0 jours avant la limite contre 2,5 jours après, gain de 1,5 jour soit 37,5 %](img/kanban-exo1-graphe.svg)
-
-**Sur le graphe.**
-
-- **Base commune.** Les deux barres partagent le même débit : 4 tickets par jour.
-- **Barres.** L'orange (WIP 16) monte à 4,0 jours ; la bleue (WIP 10) à 2,5 jours.
-- **Écart.** $\dfrac{16}{4} - \dfrac{10}{4} = \dfrac{6}{4} = 1{,}5$ jour, soit 37,5 % du délai de départ.
-- **Interprétation.** Le délai dépend du nombre de tickets démarrés, pas de l'effort fourni.
+**À retenir.** Une colonne pleine n'est pas une punition. Elle montre à toute l'équipe où il faut aider.
 
 ## Exercice 2 — Trier avec les classes de service
+
+**Difficulté : 2/5**
 
 Mardi à 9 h, une place se libère en « En cours ». Quatre tickets attendent :
 
@@ -583,7 +525,212 @@ for scenario, start in (("démarrage immédiat", 0), ("démarrage dans 5 jours",
 - **Marges hachurées.** Jusqu'à l'échéance rouge du jour 12 : $12 - 6 = 6$ jours, puis $12 - 11 = 1$ jour.
 - **Interprétation.** La date et l'estimation ne bougent pas : seule la date de démarrage décide de la marge.
 
-## Exercice 3 — « Démarrez tout, sinon les clients attendent ! » (exercice pivot : décision)
+## Exercice 3 — Mesurer le flux et poser la première limite
+
+**Difficulté : 3/5**
+
+Sur le board de l'équipe support, on relève 60 tickets livrés en 15 jours ouvrés. Un comptage du lundi donne 16 tickets démarrés (10 en « En cours », 6 en « Validation »).
+
+1. Calculer le débit de l'équipe.
+2. Calculer le temps de cycle actuel.
+3. L'équipe pose une limite de WIP à 10 (7 en « En cours », 3 en « Validation ») et garde le même débit. Calculer le nouveau temps de cycle et la baisse du délai en pourcentage.
+4. Pour descendre à la limite, l'équipe finit des tickets sans en démarrer, à 4 par jour ; les arrivées attendent en « À faire ». Combien de jours faut-il pour que le WIP soit au plus de 10 ?
+
+**Solution**
+
+1. Le débit vaut $60 / 15 = 4$ tickets par jour ouvré.
+
+2. Le temps de cycle vaut $16 / 4 = 4$ jours.
+
+3. Le nouveau temps de cycle vaut $10 / 4 = 2{,}5$ jours. La baisse est de $4 - 2{,}5 = 1{,}5$ jour, soit $1{,}5 / 4 = 37{,}5\ \%$ de délai en moins, sans travailler plus vite.
+
+4. Après 1 jour, le WIP vaut $16 - 4 = 12$, encore au-dessus de 10 ; après 2 jours, il vaut $12 - 4 = 8$. Il faut **2 jours**. Les arrivées ne sont pas perdues : elles attendent en « À faire ».
+
+::: demonstration
+
+**Données.** 60 tickets livrés en 15 jours ouvrés ; WIP de 16 ; nouvelle limite de 10 ; résorption à 4 tickets par jour, sans démarrage.
+
+**On cherche.** Le débit, les deux temps de cycle, la baisse relative du délai, et le nombre de jours $n$ pour que le WIP soit au plus de 10.
+
+**Raisonnement.** Démonstration directe : on applique la définition du débit, puis la loi de Little, puis on résout une inéquation.
+
+On note $F$ les tickets finis, $J$ le nombre de jours, $W_1$ et $W_2$ le WIP avant et après la limite.
+
+**Étape 1, les formules.** Le débit $D$ est une définition. Les temps de cycle viennent de la loi de Little :
+
+$$D = \frac{F}{J} \qquad T_1 = \frac{W_1}{D} \qquad T_2 = \frac{W_2}{D}$$
+
+**Étape 2, la baisse relative.** On divise la baisse par le délai de départ, puis on simplifie par $D$ :
+
+$$\frac{T_1 - T_2}{T_1} = \frac{W_1 - W_2}{W_1}$$
+
+À débit égal, la baisse du délai est donc la baisse du WIP.
+
+**Étape 3, les nombres.** On remplace :
+
+$$D = \frac{60}{15} = 4 \qquad T_1 = \frac{16}{4} = 4 \qquad T_2 = \frac{10}{4} = 2{,}5$$
+
+La baisse vaut $6/16 = 0{,}375$, soit 37,5 %.
+
+**Étape 4, la durée de résorption.** Après $n$ jours sans démarrage, le WIP vaut $16 - 4n$. On cherche le plus petit entier $n$ tel que :
+
+$$16 - 4n \le 10$$
+
+:::: calcul Résolution de l'inéquation
+
+- [3] On retranche 16 aux deux membres :
+
+  $$-4n \le -6$$
+
+- [4] On divise par $-4$, qui est négatif : le sens de l'inégalité change.
+
+  $$n \ge \frac{6}{4}$$
+
+- [4] On simplifie la fraction : $\dfrac{6}{4} = 1{,}5$.
+
+- [2] $n$ est un nombre entier de jours, au moins égal à 1,5 : on prend l'entier suivant.
+
+- [1] Résultat :
+
+  $$n = 2$$
+
+::::
+
+**Conclusion.** Le débit vaut 4 tickets par jour ; le temps de cycle passe de 4 à 2,5 jours, soit 37,5 % de délai en moins. Il faut 2 jours pour que le WIP soit au plus de 10.
+
+:::
+
+```python run
+import math
+
+DELIVERED = 60
+DAYS = 15
+WIP_BEFORE = 16
+WIP_LIMIT = 10
+DRAIN_RATE = 4
+
+throughput = DELIVERED / DAYS
+cycle_before = WIP_BEFORE / throughput
+cycle_after = WIP_LIMIT / throughput
+reduction = (cycle_before - cycle_after) / cycle_before
+drain_days = math.ceil((WIP_BEFORE - WIP_LIMIT) / DRAIN_RATE)
+print(f"débit : {throughput:.0f} tickets/jour")
+print(f"temps de cycle : {cycle_before:.1f} jours avant, {cycle_after:.1f} jours après")
+print(f"baisse du délai : {reduction:.1%}")
+print(f"jours pour descendre à {WIP_LIMIT} : {drain_days}")
+```
+
+![Dessin 8 : barres du temps de cycle, 4,0 jours avant la limite contre 2,5 jours après, gain de 1,5 jour soit 37,5 %](img/kanban-exo1-graphe.svg)
+
+**Sur le graphe.**
+
+- **Base commune.** Les deux barres partagent le même débit : 4 tickets par jour.
+- **Barres.** L'orange (WIP 16) monte à 4,0 jours ; la bleue (WIP 10) à 2,5 jours.
+- **Écart.** $\dfrac{16}{4} - \dfrac{10}{4} = \dfrac{6}{4} = 1{,}5$ jour, soit 37,5 % du délai de départ.
+- **Interprétation.** Le délai dépend du nombre de tickets démarrés, pas de l'effort fourni.
+
+## Exercice 4 — Le ticket qui vieillit
+
+**Difficulté : 3/5**
+
+Voici les temps de cycle des 20 derniers tickets livrés, en jours ouvrés, déjà rangés :
+
+1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 5, 6, 9.
+
+Ce matin, quatre tickets sont en cours. Leur âge est de 1 jour (A), 3 jours (B), 4 jours (C) et 5 jours (D).
+
+1. Calculer le temps de cycle moyen.
+2. En combien de jours 85 % des tickets ont-ils été finis ?
+3. Rédiger l'attente de niveau de service de l'équipe.
+4. Dans quel ordre s'occuper des tickets A, B, C et D ?
+5. Pourquoi ne pas annoncer la moyenne aux clients ?
+
+**Solution**
+
+1. La somme vaut 63, donc la moyenne est $63/20 = 3{,}15$ jours.
+
+2. $0{,}85 \times 20 = 17$ tickets. Le 17e de la liste vaut 4 : **4 jours**.
+
+3. « 85 % des tickets sont finis en 4 jours ouvrés ou moins. »
+
+4. D d'abord : il a déjà dépassé 4 jours. Puis C, qui atteint la limite aujourd'hui, puis B. A vient d'arriver.
+
+5. La moyenne cache les retards : ici, 6 tickets sur 20 ont demandé 4 jours ou plus. Une durée avec un pourcentage dit au client ce qu'il risque.
+
+![Exercice 4 : répartition des 20 temps de cycle ; 17 tickets sont finis en 4 jours ou moins, 3 ont dépassé, dont un de 9 jours](img/kanban-ex-age.svg)
+
+**Sur le graphe.**
+
+- **Barres bleues.** Les 17 tickets dans l'attente de niveau de service.
+- **Barres orange.** Les 3 tickets qui ont dépassé 4 jours.
+- **Interprétation.** Le ticket de 9 jours n'a pas surpris le dernier jour. Son âge le signalait dès le cinquième.
+
+## Exercice 5 — Trouver l'étape qui freine
+
+**Difficulté : 4/5**
+
+Trois développeurs finissent chacun 2 tickets par jour. Un seul testeur les valide, à 4 tickets par jour.
+
+1. Combien de tickets l'équipe livre-t-elle par jour ? Quelle étape freine ?
+2. Sans limite, de combien la file devant la validation grossit-elle en 10 jours ?
+3. Un quatrième développeur est proposé. Que change-t-il ?
+4. Un développeur peut aussi valider, à 3 tickets par jour. On note $x$ la part de sa journée qu'il y passe. Exprimer les tickets développés et les tickets validés par jour.
+5. Pour quelle valeur de $x$ les deux étapes vont-elles à la même vitesse ? Quel est alors le débit ?
+
+**Solution**
+
+1. Le développement fournit $3 \times 2 = 6$ tickets, la validation 4. L'équipe livre **4 tickets** : la validation freine.
+
+2. La file gagne $6 - 4 = 2$ tickets par jour, donc 20 en 10 jours.
+
+3. Rien n'est livré de plus. La file gagne 4 tickets par jour au lieu de 2.
+
+4. Le développement perd $2x$, et la validation gagne $3x$ :
+
+   $$d(x) = 6 - 2x \qquad v(x) = 4 + 3x$$
+
+5. On écrit $6 - 2x = 4 + 3x$, donc $5x = 2$ et $x = 0{,}4$. Deux jours par semaine de validation donnent $6 - 0{,}8 = 5{,}2$ tickets par jour, soit 30 % de plus sans embaucher.
+
+![Exercice 5 : le développement baisse et la validation monte quand un développeur aide à valider ; les droites se croisent à 40 % de sa journée, pour 5,2 tickets par jour](img/kanban-ex-goulot.svg)
+
+**Sur le graphe.**
+
+- **Trait épais.** L'équipe livre toujours au rythme de l'étape la plus lente.
+- **Sommet.** À 40 %, aucune étape n'attend l'autre.
+- **Interprétation.** Au-delà de 40 %, aider davantage fait baisser le débit : c'est alors le développement qui freine.
+
+## Exercice 6 — Tenir un délai promis
+
+**Difficulté : 4/5**
+
+L'équipe promet aux clients un délai moyen de 3 jours. Elle finit 5 tickets par jour. Un ticket passe en moyenne 2 jours en « En cours » et 1 jour en « Validation ».
+
+1. Quelle limite totale de WIP faut-il ?
+2. Comment la partager entre les deux colonnes ?
+3. Pendant les congés, l'équipe ne finit plus que 4 tickets par jour. Que devient le délai, si la limite ne change pas ?
+4. Quelle limite tient la promesse toute l'année ? Que perd-on le reste du temps ?
+
+**Solution**
+
+1. La loi de Little donne $5 \times 3 = 15$ tickets.
+
+2. Elle s'applique aussi à chaque colonne : $5 \times 2 = 10$ places « En cours » et $5 \times 1 = 5$ en « Validation ». On retrouve 15.
+
+3. $15 / 4 = 3{,}75$ jours : la promesse n'est plus tenue.
+
+4. $4 \times 3 = 12$ tickets. Avec 5 tickets par jour, le délai descend même à $12/5 = 2{,}4$ jours. En échange, il reste peu de tickets en réserve : si l'un d'eux bloque, une personne peut se retrouver sans travail.
+
+![Exercice 6 : délai moyen selon le débit, pour une limite de 15 et une limite de 12 ; à 4 tickets par jour, seule la limite de 12 tient les 3 jours](img/kanban-ex-delai.svg)
+
+**Sur le graphe.**
+
+- **Ligne rouge.** La promesse de 3 jours.
+- **À 4 tickets par jour.** La courbe orange passe au-dessus de la ligne, la courbe verte la touche.
+- **Interprétation.** Une limite se règle sur les semaines difficiles, pas sur les bonnes.
+
+## Exercice 7 — « Démarrez tout, sinon les clients attendent ! » (exercice pivot : décision)
+
+**Difficulté : 5/5**
 
 Le directeur des opérations voit des tickets en « À faire » et demande de « tout démarrer comme avant ». Les relevés sur 20 jours ouvrés donnent, avec la limite à 12 : 6 arrivées par jour, débit de 5 tickets par jour, WIP de 12. Avant la limite : WIP de 24, même débit.
 
@@ -592,7 +739,9 @@ Le directeur des opérations voit des tickets en « À faire » et demande de «
 1. Calculer le temps de cycle dans les deux régimes.
 2. Que devient le temps de cycle si l'équipe suit le directeur et double son WIP ?
 3. Le débit change-t-il ? Combien de tickets les deux régimes livrent-ils en 20 jours ?
-4. Trois options : (A) suivre le directeur ; (B) tenir la limite et traiter la file à la source, sachant que 30 % des demandes sont redondantes ; (C) tenir la limite et ajouter un développeur, ce qui porte le débit à 6 par jour. Laquelle recommandez-vous ?
+4. Trois options sont possibles. (A) Suivre le directeur. (B) Tenir la limite et supprimer les demandes faites deux fois, 30 % du total. (C) Tenir la limite et ajouter un développeur, pour un débit de 6 par jour. Laquelle recommandez-vous ?
+
+**Rappel.** [Files d'attente](../../mathematiques/fil-6-graphes-reseaux/files-attente-dimensionnement.md) : si les arrivées dépassent le débit, la file grandit sans s'arrêter, quelle que soit l'organisation.
 
 **Solution**
 
@@ -612,23 +761,19 @@ On lance B tout de suite (presque gratuit), puis C si la file ne fond pas assez 
 
 ::: demonstration
 
-**Données.** Arrivées $a = 6$ tickets par jour ; débit $D = 5$ tickets par jour ; WIP de 12 avec la limite, de 24 sans ; 30 % de demandes redondantes ; débit de 6 avec un développeur de plus.
+**Données.** Arrivées $a = 6$ tickets par jour ; débit $D = 5$ tickets par jour ; WIP de 12 avec la limite, de 24 sans. Il y a 30 % de demandes redondantes ; le débit passe à 6 avec un développeur de plus.
 
 **On cherche.** Les temps de cycle des deux régimes, et la variation quotidienne de la file pour chaque option.
 
 **Raisonnement.** Raisonnement par disjonction de cas : on applique la loi de Little, puis on examine les options une par une.
 
-**Étape 1, les temps de cycle.** La loi de Little, résolue en temps de cycle, donne avec la limite :
+**Étape 1, les temps de cycle.** Avec un débit $D$, la loi de Little donne $T = W/D$. Pour deux valeurs du WIP, au même débit, le rapport des délais est celui des WIP :
 
-$$T_{12} = \frac{12}{5} = 2{,}4 \text{ jours}$$
+$$\frac{T_{24}}{T_{12}} = \frac{W_{24}}{W_{12}} = \frac{24}{12} = 2$$
 
-Sans la limite, au même débit :
+On remplace par $D = 5$ :
 
-$$T_{24} = \frac{24}{5} = 4{,}8 \text{ jours}$$
-
-À débit constant, le temps de cycle est proportionnel au WIP. On le vérifie en faisant le quotient :
-
-$$\frac{T_{24}}{T_{12}} = \frac{24}{12} = 2$$
+$$T_{12} = \frac{12}{5} = 2{,}4 \text{ jours} \qquad T_{24} = \frac{24}{5} = 4{,}8 \text{ jours}$$
 
 **Étape 2, la variation de la file.** Chaque jour, la file gagne les arrivées et perd les tickets démarrés ; en régime établi, on démarre autant qu'on livre. La variation vaut donc $\Delta = a - D$.
 
@@ -694,6 +839,26 @@ print(f"option C : temps de cycle = {WIP_LIMITED / REINFORCED_THROUGHPUT:.1f} jo
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Une colonne limitée à 4 contient 4 tickets. Vous venez de finir votre travail dans la colonne d'avant. Que faites-vous ?
+2. Une équipe a 18 tickets démarrés et en finit 6 par jour. Quel est le temps de cycle moyen ?
+3. Il arrive 7 tickets par jour et l'équipe en finit 5. Que devient la file en 10 jours ?
+4. Un incident bloque toute la production. Quelle classe de service lui donner, et combien de tickets de cette classe à la fois ?
+5. Cette question vient du cours Scrum. Que choisit l'équipe au début d'un sprint, que Kanban ne demande pas ?
+
+**Solution**
+
+1. **J'aide à finir un ticket de la colonne pleine.** Je ne démarre rien. À revoir : [Le tirage](#le-tirage-on-ne-pousse-pas-on-tire).
+2. **3 jours.** $18/6 = 3$. À revoir : [la loi de Little](#indicateur-1-les-quatre-mesures-du-flux-et-la-loi-de-little).
+3. **Elle grossit de 20 tickets.** Elle gagne 2 tickets par jour. À revoir : le piège n°2 dans [Pièges classiques](#pieges-classiques).
+4. **Accéléré, un seul à la fois.** À revoir : [Règle 3](#regle-3-les-classes-de-service).
+5. **Un objectif de sprint et le travail des deux semaines.** Kanban tire les tickets un par un. À revoir : [Scrum](scrum.md).
+
+## L'essentiel
+
 - Kanban gère un flux continu par trois pratiques : définir et visualiser le flux, gérer activement les éléments, améliorer le flux.
 
   - $\boldsymbol{\text{WIP} = \text{tickets démarrés} - \text{tickets finis}}$
@@ -722,6 +887,8 @@ print(f"option C : temps de cycle = {WIP_LIMITED / REINFORCED_THROUGHPUT:.1f} jo
 
   - $\boldsymbol{\Delta_{\text{file}} = \text{arrivées} - \text{débit}}$
 
+- Image mentale : l'autoroute. Quand trop de voitures entrent, plus personne n'avance.
+
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
@@ -734,15 +901,20 @@ print(f"option C : temps de cycle = {WIP_LIMITED / REINFORCED_THROUGHPUT:.1f} jo
 | Décider qui passe devant | Classes de service : accéléré, date fixe, standard, intangible | Règle 3 |
 | Diagnostiquer le flux d'un coup d'œil | Diagramme de flux cumulé (CFD) | Indicateur 2 |
 | Tester une limite sans risque | Simulation Python avec et sans limite | Exemple travaillé |
-| Répondre à « démarrez tout ! » | Doubler le WIP double le délai, pas le débit | Exercice 3 |
+| Trouver où aider en premier | L'étape au plus petit débit ; l'équipe livre à sa vitesse | Exercice 5 |
+| Choisir une limite pour un délai promis | WIP = débit des semaines difficiles × délai promis | Exercice 6 |
+| Répondre à « démarrez tout ! » | Doubler le WIP double le délai, pas le débit | Exercice 7 |
 
 # Ressources et liens
 
-- [The Kanban Guide v2025.5 (kanbanguides.org)](https://kanbanguides.org/the-kanban-guide/)
-- [La méthode Kanban de David Anderson (recherche vidéo)](https://www.youtube.com/results?search_query=kanban+method+david+anderson+explained)
-- [Kanban board : tutoriel pas à pas (recherche vidéo)](https://www.youtube.com/results?search_query=kanban+board+tutorial+debutant)
-- [La loi de Little expliquée (recherche vidéo)](https://www.youtube.com/results?search_query=loi+de+little+kanban+little+law)
-- [Cumulative flow diagram : lecture et diagnostic (recherche vidéo)](https://www.youtube.com/results?search_query=cumulative+flow+diagram+kanban+explained)
-- [Les classes de service Kanban (recherche vidéo)](https://www.youtube.com/results?search_query=kanban+classes+of+service)
+## Sources du cours
+
+- [*The Kanban Guide*, version de mai 2025 (en anglais)](https://kanbanguides.org/the-kanban-guide/) : les trois pratiques, les quatre mesures du flux, l'attente de niveau de service.
+- [Kanban University, *Guide de la méthode Kanban* (en anglais)](https://kanban.university/kanban-guide/) : limites de travail en cours, classes de service.
+
+## Vidéos et liens
+
+- [Traductions du guide Kanban (kanbanguides.org)](https://kanbanguides.org/translations)
+- [Programme du BUT Génie mécanique et productique, annexe 10 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

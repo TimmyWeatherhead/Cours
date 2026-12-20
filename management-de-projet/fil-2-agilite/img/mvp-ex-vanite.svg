@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 4 : deux façons de compter la même application</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 4 : deux façons de compter la même application</text>
+  <polyline points="80.0,330.0 880.0,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="334.0" font-size="12.5" fill="#6b7280" text-anchor="end">0</text>
+  <polyline points="80.0,280.0 880.0,280.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="284.0" font-size="12.5" fill="#6b7280" text-anchor="end">25</text>
+  <polyline points="80.0,230.0 880.0,230.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="234.0" font-size="12.5" fill="#6b7280" text-anchor="end">50</text>
+  <polyline points="80.0,180.0 880.0,180.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="184.0" font-size="12.5" fill="#6b7280" text-anchor="end">75</text>
+  <polyline points="80.0,130.0 880.0,130.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="134.0" font-size="12.5" fill="#6b7280" text-anchor="end">100</text>
+  <polyline points="80.0,80.0 880.0,80.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="84.0" font-size="12.5" fill="#6b7280" text-anchor="end">125</text>
+  <text x="141.5" y="350.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1</text>
+  <text x="346.7" y="350.0" font-size="12.5" fill="#6b7280" text-anchor="middle">2</text>
+  <text x="551.8" y="350.0" font-size="12.5" fill="#6b7280" text-anchor="middle">3</text>
+  <text x="756.9" y="350.0" font-size="12.5" fill="#6b7280" text-anchor="middle">4</text>
+  <polyline points="80.0,74.0 80.0,330.0 880.0,330.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880.0" y="372.0" font-size="12.5" fill="#6b7280" text-anchor="end">mois</text>
+  <text x="76.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">personnes</text>
+  <polyline points="141.5,250.0 346.7,190.0 551.8,140.0 756.9,100.0" fill="none" stroke="#6b7280" stroke-width="3"/>
+  <circle cx="141.5" cy="250.0" r="5" fill="#6b7280"/>
+  <text x="141.5" y="238.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">40</text>
+  <circle cx="346.7" cy="190.0" r="5" fill="#6b7280"/>
+  <text x="346.7" y="178.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">70</text>
+  <circle cx="551.8" cy="140.0" r="5" fill="#6b7280"/>
+  <text x="551.8" y="128.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">95</text>
+  <circle cx="756.9" cy="100.0" r="5" fill="#6b7280"/>
+  <text x="756.9" y="88.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">115</text>
+  <polyline points="141.5,266.0 346.7,270.0 551.8,276.0 756.9,284.0" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <circle cx="141.5" cy="266.0" r="5" fill="#ea580c"/>
+  <text x="141.5" y="290.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">32</text>
+  <circle cx="346.7" cy="270.0" r="5" fill="#ea580c"/>
+  <text x="346.7" y="294.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">30</text>
+  <circle cx="551.8" cy="276.0" r="5" fill="#ea580c"/>
+  <text x="551.8" y="300.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">27</text>
+  <circle cx="756.9" cy="284.0" r="5" fill="#ea580c"/>
+  <text x="756.9" y="308.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">23</text>
+  <text x="551.8" y="106.0" font-size="14" fill="#6b7280" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">inscrits depuis le début</text>
+  <text x="551.8" y="250.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">actifs dans le mois</text>
+</svg>

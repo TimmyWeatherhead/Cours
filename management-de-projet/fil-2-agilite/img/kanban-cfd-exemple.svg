@@ -80,5 +80,5 @@
   <path d="M 470 232 Q 540 242 600 250" stroke="#374151" stroke-width="1.5" fill="none" marker-end="url(#fc)"/>
 
   <!-- depart -->
-  <text x="110" y="415" font-size="12" fill="#374151">8 tickets déjà en cours au départ</text>
+  <text x="110" y="335" font-size="12" fill="#374151">8 tickets déjà en cours au départ</text>
 </svg>
