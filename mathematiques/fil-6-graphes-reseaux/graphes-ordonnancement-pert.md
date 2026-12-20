@@ -13,6 +13,20 @@ resume: Quand certaines tâches doivent finir avant que d'autres commencent, le 
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · 2e année ; ressources R3.08 et R4.07 « Organisation et pilotage industriel » (semestres 3 et 4), à la suite de R2.09 (semestre 2) ; situation professionnelle « gérer une ligne de production (planification et ordonnancement) » ; repère : fiche F233 « Conduite et gestion de projet » du PPN du DUT GMP (2010)
 
+**À la fin de ce cours, vous saurez :**
+
+- calculer les dates au plus tôt et au plus tard d'un projet (exercices 1 et 2) ;
+- trouver le chemin critique et dire quel retard décale la livraison (exercice 3) ;
+- placer une tâche dans sa marge, même avec une ressource partagée (exercices 4 et 5) ;
+- raccourcir un projet au moindre coût (exercice 6) ;
+- chiffrer un risque de retard et décider (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Des flèches qui imposent un ordre
@@ -23,7 +37,7 @@ Pour livrer un réducteur, il faut usiner le carter, le traiter thermiquement, u
 ::: niveau Terminale
 On ne peut pas assembler avant d'avoir le carter traité, ni traiter le carter avant de l'avoir usiné. Ces contraintes « finir avant de commencer » vont **dans un seul sens** : on les dessine par des flèches.
 
-- **En maths expertes.** Un graphe est formé de sommets reliés par des arêtes, qui n'ont pas de sens. Des flèches n'y apparaissent que pour les chaînes de Markov, où la flèche d'un état vers un autre porte une probabilité.
+- **En mathématiques expertes.** Un graphe est formé de sommets reliés par des arêtes, qui n'ont pas de sens. Des flèches n'y apparaissent que pour les chaînes de Markov, où la flèche d'un état vers un autre porte une probabilité.
 - **Ici.** Chaque sommet est une tâche avec sa durée : la case B porte 6 jours, la case D porte 2 jours. La flèche de B vers D se lit « B doit être finie pour que D commence » ; une flèche de D vers B dirait le contraire, et serait fausse.
 - **Le mot juste.** En NSI de Terminale, un graphe dont les liaisons ont un sens s'appelle un **graphe orienté**, et ses flèches des **arcs** : c'est le vocabulaire de ce cours, repris en BUT.
 :::
@@ -67,8 +81,8 @@ Le réseau répond à trois questions, avec seulement des additions et des compa
 ::: niveau BAC+1
 Le réseau répond à trois questions :
 
-- **Date au plus tôt.** Une tâche commence quand toutes celles qui la précèdent sont finies : E attend A (fin au jour 1), C (fin au jour 4) et D (fin au jour 8), elle débute donc au jour 8. En propageant ces dates de gauche à droite, on obtient la durée minimale du projet, 12 jours.
-- **Marge.** Une tâche qui finit avant que la suite en ait besoin dispose d'une **marge** : C finit au jour 4 et E ne commence qu'au jour 8, d'où 4 jours de marge ; A en a 8 − 1 = 7.
+- **Date au plus tôt.** Une tâche commence quand toutes celles qui la précèdent sont finies. E attend A (fin au jour 1), C (fin au jour 4) et D (fin au jour 8) : elle débute au jour 8. En propageant ces dates de gauche à droite, on obtient la durée minimale du projet, 12 jours.
+- **Marge.** Une tâche qui finit avant que la suite en ait besoin dispose d'une **marge**. C finit au jour 4 et E ne commence qu'au jour 8 : C a 4 jours de marge. A en a 8 − 1 = 7.
 - **Chemin critique.** Les tâches sans marge, B, D, E et F, forment un chemin du début à la fin : le **chemin critique**. Tout retard sur l'une d'elles retarde la livraison.
 :::
 
@@ -105,7 +119,7 @@ Le cours du fil sur l'algorithme de [Dijkstra](graphes-pondere-dijkstra.md) cher
 
 - **Les trois suites.** A → E → F dure 1 + 3 + 1 = 5 jours, C → E → F dure 4 + 3 + 1 = 8 jours et B → D → E → F dure 6 + 2 + 3 + 1 = 12 jours.
 - **Le plus long.** Le projet ne peut pas finir avant 12 jours : le chemin critique est le chemin **le plus long**.
-- **Attention.** En maths expertes, la longueur d'une chaîne est son nombre d'arêtes ; ici, on additionne des durées, pas des flèches.
+- **Attention.** En mathématiques expertes, la longueur d'une chaîne est son nombre d'arêtes ; ici, on additionne des durées, pas des flèches.
 - **Sans boucle.** Aucune suite de flèches ne doit revenir à son point de départ : si D attendait E et E attendait D, aucune des deux ne pourrait commencer. Une telle boucle s'appelle un **cycle** en NSI de Terminale.
 :::
 
@@ -381,7 +395,7 @@ On vérifie que c'est le plus long chemin : A → E → F dure 1 + 3 + 1 = 5 jou
 
 > **Piège classique** : prendre le min en avançant. Une tâche commence quand **toutes** ses tâches précédentes sont finies, pas la première. Avec le min, l'assemblage commencerait au jour 1, alors que le carter ne sort du traitement qu'au jour 8 : on assemblerait sans carter. On avance avec le **max**, on recule avec le **min**.
 
-> **Piège n°2** : confondre le chemin le plus long en durée et en nombre de tâches. C'est la **somme des durées** qui compte. Trois contrôles d'un jour, en parallèle de B et D, dureraient 3 jours, moins que les 8 jours de B → D : cette chaîne ne serait pas critique malgré ses 3 tâches.
+> **Piège n°2** : confondre le chemin le plus long en durée et en nombre de tâches. C'est la **somme des durées** qui compte. Trois contrôles d'un jour, en parallèle de B et D, dureraient 3 jours, moins que les 8 jours de B → D. Cette chaîne ne serait pas critique malgré ses 3 tâches.
 
 > **Piège n°3** : croire que deux tâches qui se suivent ont chacune leur marge. Si X puis Y, sur une branche non critique, ont chacune 4 jours de marge, ce sont **les mêmes** 4 jours. Si X prend 4 jours de retard, Y n'a plus aucune marge. Après chaque retard, on refait le calcul des dates.
 
@@ -546,7 +560,7 @@ Dans le réducteur de l'exemple, deux incidents sont possibles.
 
 ::: demonstration
 
-**Données.** A 1 j, B 6 j, C 4 j, D 2 j (après B), E 3 j (après A, C, D), F 1 j (après E) ; marge de C égale à 4.
+**Données.** Durées en jours : A 1, B 6, C 4, D 2, E 3, F 1. D vient après B, E après A, C et D, F après E. La marge de C vaut 4 jours.
 
 **Raisonnement.** Raisonnement par disjonction de cas : un retard sur la tâche critique B, puis un retard sur la tâche C qui a de la marge.
 
@@ -606,7 +620,14 @@ print("C à 7 jours :", fin_projet(1, 6, 7, 2, 3, 1), "jours")
 
 **Difficulté : 3/5**
 
-**Énoncé.** Un arrêt de maintenance d'une presse compte sept tâches, en heures : A consignation (1), B démontage du moteur (3) et C vidange (2) après A, D remplacement des roulements (4) après B, E nettoyage du carter (1) après C, F remontage (2) après D et E, G essais (1) après F.
+**Énoncé.** Un arrêt de maintenance d'une presse compte sept tâches. Leurs durées sont en heures :
+
+- **A, consignation** (1) : elle commence l'arrêt.
+- **B, démontage du moteur** (3) et **C, vidange** (2) : après A.
+- **D, remplacement des roulements** (4) : après B.
+- **E, nettoyage du carter** (1) : après C.
+- **F, remontage** (2) : après D et E.
+- **G, essais** (1) : après F.
 
 1. Calculer les dates au plus tôt et la durée de l'arrêt.
 2. Calculer les dates au plus tard et les marges.
@@ -620,7 +641,10 @@ print("C à 7 jours :", fin_projet(1, 6, 7, 2, 3, 1), "jours")
 
 ::: demonstration
 
-**Données.** Durées A 1, B 3, C 2, D 4, E 1, F 2, G 1 (h) ; arcs A → B, A → C, B → D, C → E, D → F, E → F, F → G.
+**Données.**
+
+- **Durées en heures.** A 1, B 3, C 2, D 4, E 1, F 2, G 1.
+- **Arcs.** A → B, A → C, B → D, C → E, D → F, E → F, F → G.
 
 **On cherche.** Les dates, les marges, et si C peut commencer à 4 h.
 
@@ -677,7 +701,7 @@ print(f"vidange à {TEMP_START} h possible : {'oui' if early['C'] <= TEMP_START 
 
 **Difficulté : 4/5**
 
-**Énoncé.** On reprend l'arrêt de maintenance de l'exercice 4. Le démontage du moteur B et la vidange C demandent tous deux le pont roulant de l'atelier, et il n'y en a qu'un : B et C ne peuvent pas se faire en même temps.
+**Énoncé.** On reprend l'arrêt de maintenance de l'exercice 4. Le démontage du moteur B et la vidange C demandent tous deux le pont roulant de l'atelier. Il n'y en a qu'un : B et C ne peuvent pas se faire en même temps.
 
 1. Pourquoi le planning de l'exercice 4 ne tient-il plus ?
 2. On fait C après B. Donner les nouvelles dates. L'arrêt est-il allongé ?
@@ -758,7 +782,10 @@ for first, second in (("B", "C"), ("C", "B")):
 
 **Difficulté : 4/5**
 
-Le client veut son réducteur en 10 jours. Le bureau des méthodes peut sous-traiter le traitement thermique (D passe de 2 à 1 jour, pour 400 €) et faire des heures supplémentaires sur l'usinage du carter (B gagne 1 jour pour 800 €, au plus 2 jours).
+Le client veut son réducteur en 10 jours. Le bureau des méthodes a deux moyens d'aller plus vite :
+
+- **Sous-traiter le traitement thermique.** D passe de 2 à 1 jour, pour 400 €.
+- **Faire des heures supplémentaires sur le carter.** B gagne 1 jour pour 800 €, au plus 2 jours.
 
 ![Coupe du réducteur : le carter (tâches B et D), l'arbre (tâche C), les roulements et la roue reçus (tâche A) ; encadré : E assemblage 3 j, F essais au banc 1 j, délai demandé 10 jours au lieu de 12](img/pert-reducteur.svg)
 
@@ -784,7 +811,7 @@ Le client veut son réducteur en 10 jours. Le bureau des méthodes peut sous-tra
 
 3. Un second jour sur B (800 €) donne B + D = 5 jours et une fin à 9 jours, pour 2 000 € au total. C dure 4 jours : sa marge n'est plus que de 1 jour.
 
-   Gagner un jour de plus (8 jours) demanderait de raccourcir encore la branche du carter, ce que les deux options ne permettent plus : C deviendrait alors critique, à égalité avec le carter, et descendre plus bas demanderait d'accélérer aussi C. Le chemin critique se déplace quand on le comprime, et chaque jour gagné coûte de plus en plus cher.
+   Gagner un jour de plus (8 jours) demanderait de raccourcir encore la branche du carter, ce que les deux options ne permettent plus. C deviendrait alors critique, à égalité avec le carter. Descendre plus bas demanderait d'accélérer aussi C. Le chemin critique se déplace quand on le comprime, et chaque jour gagné coûte de plus en plus cher.
 
 ::: demonstration
 
@@ -886,7 +913,7 @@ La méthode PERT probabiliste estime la durée moyenne d'une tâche par $\mu = (
 
 **On cherche.** $P(T > 13)$ et l'espérance du coût, avec et sans heures supplémentaires.
 
-**Raisonnement.** Démonstration directe : on additionne les moyennes et les variances le long du chemin critique ; on centre et on réduit pour lire la probabilité ; la pénalité vaut 2 000 € avec cette probabilité, 0 sinon.
+**Raisonnement.** Démonstration directe : on additionne les moyennes et les variances le long du chemin critique, puis on centre et on réduit pour lire la probabilité. La pénalité vaut 2 000 € avec cette probabilité, 0 sinon.
 
 **Étape 1, les formules.** Une tâche de durées optimiste $a$, probable $m$ et pessimiste $b$ a pour moyenne et pour écart type :
 
@@ -976,6 +1003,26 @@ for label, tasks, extra in (("sans heures sup.", CRITICAL, 0), ("avec heures sup
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les questions 1 à 4 portent sur le même projet, en jours. P (2) et Q (5) commencent le projet, R (2) attend P, et S (4) attend Q et R.
+
+1. Quand S peut-elle commencer au plus tôt, et combien de temps dure le projet ?
+2. Quand P doit-elle commencer au plus tard ? Quelle est sa marge ?
+3. La somme des durées vaut 13 jours. Pourquoi ce nombre ne donne-t-il pas la durée du projet ?
+4. P et R ont chacune 1 jour de marge. Chacune prend 1 jour de retard. Quand le projet finit-il ?
+5. Cette question vient du cours sur Dijkstra. On y garde le plus petit coût pour chaque sommet. Pourquoi garde-t-on ici la plus grande date ?
+
+**Solution**
+
+1. **Au jour 5, et le projet dure 9 jours.** R finit à 2 + 2 = 4 et Q à 5. S attend la plus tardive, puis dure 4 jours. À revoir : [Les dates au plus tôt](#les-dates-au-plus-tot-le-max-en-avancant).
+2. **Au jour 1, avec 1 jour de marge.** S doit commencer à 5, donc R à 3 et P à 1. P peut commencer à 0. À revoir : [Les dates au plus tard](#les-dates-au-plus-tard-le-min-en-reculant).
+3. **Des tâches avancent en même temps.** P et R se font pendant Q. La durée est celle du plus long chemin, Q → S : 5 + 4 = 9 jours. À revoir : [Le chemin le plus long](#le-chemin-le-plus-long).
+4. **Au jour 10.** P et R partagent le même jour de marge. R finit alors à 6, S commence à 6 et finit à 10. À revoir : le piège n°3 dans [Pièges classiques](#pieges-classiques).
+5. **Une tâche attend toutes les précédentes.** Un trajet choisit un seul chemin, le plus court. Une tâche doit attendre la fin du chemin le plus long. À revoir : [Dijkstra](graphes-pondere-dijkstra.md).
+
+## L'essentiel
+
 - Un graphe orienté de tâches porte les contraintes « finir avant de commencer » ; il ne doit pas avoir de cycle.
 - Les dates au plus tôt se calculent en avançant avec le max.
   - $\boldsymbol{t_{\text{tôt}}(Y) = \max_{X \to Y} \big( t_{\text{tôt}}(X) + d(X) \big)}$
@@ -983,7 +1030,7 @@ for label, tasks, extra in (("sans heures sup.", CRITICAL, 0), ("avec heures sup
   - $\boldsymbol{t_{\text{tard}}(X) = \min_{X \to Y} t_{\text{tard}}(Y) - d(X)}$
 - La marge est le retard possible d'une tâche sans décaler la fin.
   - $\boldsymbol{m(X) = t_{\text{tard}}(X) - t_{\text{tôt}}(X)}$
-- Le chemin critique, plus long chemin du réseau, relie les tâches de marge nulle ; pour finir plus tôt, on raccourcit ses tâches, en commençant par la moins chère, puis on recalcule.
+- Le chemin critique est le plus long chemin du réseau ; il relie les tâches de marge nulle. Pour finir plus tôt, on raccourcit ses tâches, la moins chère d'abord, puis on recalcule.
 
 # Récapitulatif / antisèche
 
@@ -1008,8 +1055,5 @@ for label, tasks, extra in (("sans heures sup.", CRITICAL, 0), ("avec heures sup
 
 ## Vidéos et liens
 
-- [Vidéos : méthode PERT, dates au plus tôt et au plus tard (YouTube)](https://www.youtube.com/results?search_query=m%C3%A9thode+PERT+date+au+plus+t%C3%B4t+au+plus+tard)
-- [Vidéos : chemin critique et marges, exercice corrigé (YouTube)](https://www.youtube.com/results?search_query=chemin+critique+marge+totale+exercice+corrig%C3%A9)
-- [Vidéos : diagramme de Gantt et ordonnancement d'atelier (YouTube)](https://www.youtube.com/results?search_query=diagramme+de+gantt+ordonnancement+atelier)
 - [Wikipédia, chemin critique](https://fr.wikipedia.org/wiki/Chemin_critique)
-- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
+- [Annuaire des sites de mathématiques (cours, exercices, annales)](../parcours/ressources.md)

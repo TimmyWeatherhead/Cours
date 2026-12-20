@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
 <title id="t">Exercice 1 : 1. réseau A (2 j) vers B (3 j) et C (4 j), puis D (1 j) ; dates au plus tôt A 0, B 2, C 2, D 6 ; fin au jour 7 ; chemin critique A, C, D en orange. 2. Gantt : B a 1 jour de marge (pointillé)</title>
 <rect x="1" y="1" width="898" height="418" rx="14" fill="#ffffff" stroke="#d1d5db"/>
-<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Un petit projet de quatre tâches (durées en jours)</text>
 <line x1="159.0" y1="150.0" x2="237.0" y2="90.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
-<line x1="159.0" y1="150.0" x2="237.0" y2="210.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="159.0" y1="150.0" x2="237.0" y2="210.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
 <line x1="359.0" y1="90.0" x2="437.0" y2="150.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
-<line x1="359.0" y1="210.0" x2="437.0" y2="150.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="359.0" y1="210.0" x2="437.0" y2="150.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
 <rect x="41.0" y="118.0" width="118" height="64" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100.0" y="142.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A (2)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="70.0" y="170.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">tôt 0</text>

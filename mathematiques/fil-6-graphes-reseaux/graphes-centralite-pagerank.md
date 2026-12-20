@@ -6,12 +6,26 @@ classe: Terminale
 filiere: [lycée]
 tags: [terminale, maths expertes, graphes, centralité, intermédiarité, proximité, PageRank, chaîne de Markov]
 ordre: 5
+metiers: [Maintenance, Approvisionnement et logistique, Bases de données]
 resume: Quel poste placer au centre, quelle machine protéger en priorité, quelle fiche technique afficher en premier ? Trois mesures de centralité et l'idée du PageRank répondent avec des distances et une matrice.
 ---
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [parcours en largeur et en profondeur](graphes-parcours-largeur-profondeur.md) · [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md) · **Sert à** : [arbres couvrants et réseaux](graphes-applications-industrielles.md) (BUT), [bases de données orientées graphe](../../informatique/bases-de-donnees/bases-orientees-graphe.md) (informatique)
 
 > **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : graphe orienté pondéré, chaîne de Markov, matrice de transition, distribution invariante · les mesures de centralité n'y figurent pas : elles sont données en approfondissement
+
+**À la fin de ce cours, vous saurez :**
+
+- calculer le degré et la proximité d'un sommet, et choisir le poste le plus central (exercice 1) ;
+- calculer une intermédiarité et trouver un passage obligé (exercices 2, 4 et 6) ;
+- classer des fiches liées entre elles avec une matrice de transition et le PageRank (exercices 3 et 5) ;
+- choisir la machine à protéger, en croisant sa place dans le réseau et son risque de panne (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -48,7 +62,7 @@ En moyenne, C est donc à 1,5 allée de chaque poste, le plus proche de tous :
 
 $$\frac{9}{6} = 1{,}5$$
 
-En comptant toutes les paires de postes, E est le plus souvent traversé (score ≈ 5,83), juste devant C (5,5). En Terminale (maths expertes), le nombre de voisins s'appellera le **degré** et le passage obligé l'**intermédiarité**.
+En comptant toutes les paires de postes, E est le plus souvent traversé (score ≈ 5,83), juste devant C (5,5). En Terminale (mathématiques expertes), le nombre de voisins s'appellera le **degré** et le passage obligé l'**intermédiarité**.
 :::
 
 ::: niveau Première
@@ -62,7 +76,7 @@ La distance moyenne de C aux autres postes est la plus petite de l'atelier : C e
 
 $$\bar{d} = \frac{9}{6} = 1{,}5$$
 
-Avec toutes les paires, E obtient un score de passage ≈ 5,83, juste devant C (5,5). En Terminale (maths expertes), le nombre de voisins s'appelle le **degré** et le passage obligé l'**intermédiarité**.
+Avec toutes les paires, E obtient un score de passage ≈ 5,83, juste devant C (5,5). En Terminale (mathématiques expertes), le nombre de voisins s'appelle le **degré** et le passage obligé l'**intermédiarité**.
 :::
 
 ::: niveau Terminale
@@ -255,9 +269,9 @@ Quand chaque paire n'a qu'un plus court chemin, $B(v)$ compte simplement les pai
 
 ::::
 
-**Conclusion.** La somme des intermédiarités de tous les sommets est égale à la somme, sur toutes les paires, de leur distance moins 1 : c'est un contrôle rapide d'un calcul à la main.
+**Conclusion.** On additionne les intermédiarités de tous les sommets d'un côté, et la distance moins 1 de toutes les paires de l'autre. Les deux sommes sont égales : c'est un contrôle rapide d'un calcul à la main.
 
-**Source.** [Lada Adamic, *Centrality*, cours CS224W, université Stanford, diapositive « Betweenness: definition », pour la définition (en anglais)](https://snap.stanford.edu/class/cs224w-2015/slides/02-centrality.pdf)
+**Source.** [Lada Adamic, *Centrality*, cours CS224W, université Stanford, diapositive « Betweenness », pour la définition (en anglais)](https://snap.stanford.edu/class/cs224w-2015/slides/02-centrality.pdf)
 
 :::
 
@@ -267,7 +281,7 @@ Dans un graphe orienté, le lecteur sur la page $i$ suit au hasard un de ses $\e
 
 $$p_{ij} = \frac{1}{\ell_i} \text{ si la page } i \text{ renvoie vers } j, \quad p_{ij} = 0 \text{ sinon}$$
 
-La ligne $\pi_n$ donne la probabilité d'être sur chaque page à l'étape $n$. Une étape de plus revient à multiplier par $P$, comme dans le cours de [maths expertes](graphes-chaines-cycles-euler.md) sur les puissances de matrices :
+La ligne $\pi_n$ donne la probabilité d'être sur chaque page à l'étape $n$. Une étape de plus revient à multiplier par $P$, comme dans le cours de [mathématiques expertes](graphes-chaines-cycles-euler.md) sur les puissances de matrices :
 
 $$\pi_{n+1} = \pi_n \, P$$
 
@@ -1106,7 +1120,7 @@ $$0{,}05 \times 9 = 0{,}45 \qquad 0{,}03 \times 9 = 0{,}27 \qquad 0{,}02 \times 
 
 $$0{,}45 \times 400 = 180 \text{ € par mois} \qquad \frac{2\,700}{180} = 15 \text{ mois}$$
 
-**Conclusion.** L'aiguillage X, de plus petit degré, coupe en moyenne 0,45 paire par mois, plus que Y (0,27) et H (0,16) : c'est lui qu'on double, et le doublement est remboursé en 15 mois.
+**Conclusion.** L'aiguillage X, de plus petit degré, coupe en moyenne 0,45 paire par mois, plus que Y (0,27) et H (0,16). On double donc X, et le doublement est remboursé en 15 mois.
 
 :::
 
@@ -1169,6 +1183,26 @@ print(f"à doubler : {best} ; {monthly:g} € par mois ; remboursé en {DOUBLING
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Un réseau compte 5 postes. Les distances du poste A aux quatre autres sont 1, 1, 2 et 2. Calculez la proximité de A, arrondie au centième.
+2. Quatre postes sont en ligne : P1–P2, P2–P3 et P3–P4. Calculez l'intermédiarité de P2.
+3. Quatre pages A, B, C et D sont liées. La page A renvoie vers B, C et D. Écrivez la ligne de A dans la matrice de transition.
+4. Une machine n'a que deux voisines, mais sa panne coupe l'usine en deux. Quelle mesure la signale, le degré ou l'intermédiarité ? Justifiez.
+5. Cette question vient du cours sur les parcours. Pour connaître les distances d'un poste à tous les autres, fait-on un parcours en largeur ou en profondeur ?
+
+**Solution**
+
+1. **Environ 0,67.** On divise 4 par la somme des distances, qui vaut 6. À revoir : [Degré et proximité](#degre-et-proximite).
+2. **Intermédiarité 2.** P2 est sur le trajet des paires {P1, P3} et {P1, P4}. Les paires qui contiennent P2 ne comptent pas. À revoir : [L'intermédiarité](#l-intermediarite).
+3. **(0 ; 1/3 ; 1/3 ; 1/3).** Les trois liens se partagent la probabilité 1, et A ne renvoie pas vers elle-même. À revoir : [La matrice de transition et le PageRank](#la-matrice-de-transition-et-le-pagerank).
+4. **L'intermédiarité.** Tous les trajets entre les deux morceaux passent par la machine. Son degré, 2, est petit et n'alerte pas. À revoir : [Tous les sommets ne se valent pas](#tous-les-sommets-ne-se-valent-pas).
+5. **En largeur.** Il visite les sommets par distance croissante. À revoir : [parcours en largeur et en profondeur](graphes-parcours-largeur-profondeur.md).
+
+## L'essentiel
+
 - La centralité mesure l'importance d'un sommet ; il en existe plusieurs, qui ne désignent pas toujours le même sommet.
 - La proximité est l'inverse de la distance moyenne aux autres sommets.
   - $\boldsymbol{C_P(v) = \dfrac{n - 1}{\sum_{w \ne v} d(v, w)}}$
@@ -1204,8 +1238,5 @@ print(f"à doubler : {best} ; {monthly:g} € par mois ; remboursé en {DOUBLING
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Matrice de transition d'un graphe probabiliste](https://youtu.be/KRi0C_zOsHs)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer un état stable](https://youtu.be/PS756B-M0Dw)
-- [Vidéos : chaînes de Markov et distribution invariante, maths expertes (YouTube)](https://www.youtube.com/results?search_query=cha%C3%AEne+de+Markov+distribution+invariante+maths+expertes)
-- [Vidéos : l'algorithme PageRank expliqué (YouTube)](https://www.youtube.com/results?search_query=algorithme+PageRank+expliqu%C3%A9)
-- [Vidéos : centralité d'un réseau, degré, proximité, intermédiarité (YouTube)](https://www.youtube.com/results?search_query=centralit%C3%A9+interm%C3%A9diarit%C3%A9+proximit%C3%A9+graphe)
 - [P. Leleux, Les technologies graphes, leurs applications et leurs outils, partie 1 : centralités, PageRank (Smals Research, 2025)](https://www.smals.be/nl/content/les-technologies-graphes-leurs-applications-et-leurs-outils-un-tour-dhorizon-partie-1)
-- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
+- [Annuaire des sites de mathématiques (cours, exercices, annales)](../parcours/ressources.md)

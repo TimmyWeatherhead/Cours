@@ -26,7 +26,7 @@
 <polyline points="80.0,310.0 80.0,98.2 164.3,310.0 164.3,310.0 164.3,98.2 248.5,310.0 248.5,310.0 248.5,98.2 332.8,310.0 332.8,310.0 332.8,98.2 417.0,310.0 417.0,310.0 417.0,98.2 501.3,310.0 501.3,310.0 501.3,98.2 585.6,310.0 585.6,310.0 585.6,98.2 669.8,310.0 669.8,310.0 669.8,98.2 754.1,310.0" fill="none" stroke="#2563eb" stroke-width="3"/>
 <line x1="80.0" y1="204.1" x2="754.1" y2="204.1" stroke="#059669" stroke-width="2.5" stroke-dasharray="7 5"/>
 <line x1="164.25925925925924" y1="310.0" x2="164.25925925925924" y2="98.23529411764707" stroke="#ea580c" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="172.3" y="102.2" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">livraison de Q = 300</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="172.3" y="86" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">livraison de Q = 300</text>
 <line x1="248.5" y1="344.0" x2="332.8" y2="344.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.64814814814815" y="336.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.6" y="362.0" font-size="12" fill="#374151" text-anchor="middle" font-weight="bold">6,5 semaines</text>

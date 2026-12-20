@@ -6,10 +6,10 @@
 <path d="M106,200 C146,200 135.0,80 175.0,80" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
 <line x1="106.0" y1="200.0" x2="175.0" y2="200.0" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
 <path d="M106,200 C146,200 135.0,320 175.0,320" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
-<line x1="282.0" y1="200.0" x2="345.0" y2="200.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#ag2)"/>
-<path d="M282.0,80 C342.0,80 455.0,200 515.0,200" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#ag2)"/>
-<path d="M282.0,320 C342.0,320 455.0,200 515.0,200" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#ag2)"/>
-<line x1="452.0" y1="200.0" x2="515.0" y2="200.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#ag2)"/>
+<line x1="282.0" y1="200.0" x2="345.0" y2="200.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<path d="M282.0,80 C420.0,80 460.0,182 515.0,182" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<path d="M282.0,320 C420.0,320 460.0,218 515.0,218" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
+<line x1="452.0" y1="200.0" x2="515.0" y2="200.0" stroke="#7c3aed" stroke-width="2" marker-end="url(#av)"/>
 <line x1="622.0" y1="200.0" x2="675.0" y2="200.0" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
 <line x1="782.0" y1="200.0" x2="821.0" y2="200.0" stroke="#6b7280" stroke-width="2" marker-end="url(#ag2)"/>
 <rect x="34" y="180" width="72" height="40" rx="20" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
