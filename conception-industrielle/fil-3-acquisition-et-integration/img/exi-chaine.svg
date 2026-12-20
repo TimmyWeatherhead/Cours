@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" font-family="Arial, Helvetica, sans-serif">
+  <title>La ligne de ressuage va au rythme de son poste le plus lent</title>
+  <rect x="4" y="4" width="912" height="412" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La ligne de ressuage va au rythme de son poste le plus lent</text>
+  <polyline points="90.0,360.0 760.0,360.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="364.0" font-size="12.5" fill="#6b7280" text-anchor="end">0</text>
+  <polyline points="90.0,320.0 760.0,320.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="324.0" font-size="12.5" fill="#6b7280" text-anchor="end">20</text>
+  <polyline points="90.0,280.0 760.0,280.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="284.0" font-size="12.5" fill="#6b7280" text-anchor="end">40</text>
+  <polyline points="90.0,240.0 760.0,240.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="244.0" font-size="12.5" fill="#6b7280" text-anchor="end">60</text>
+  <polyline points="90.0,200.0 760.0,200.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="204.0" font-size="12.5" fill="#6b7280" text-anchor="end">80</text>
+  <polyline points="90.0,160.0 760.0,160.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="164.0" font-size="12.5" fill="#6b7280" text-anchor="end">100</text>
+  <polyline points="90.0,120.0 760.0,120.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="124.0" font-size="12.5" fill="#6b7280" text-anchor="end">120</text>
+  <polyline points="90.0,80.0 760.0,80.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="84.0" font-size="12.5" fill="#6b7280" text-anchor="end">140</text>
+  <polyline points="90.0,74.0 90.0,360.0 760.0,360.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="86.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">culasses par heure</text>
+  <rect x="145.8" y="120.0" width="111.7" height="240.0" fill="#2563eb"/>
+  <text x="201.7" y="111.0" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">120</text>
+  <text x="201.7" y="380.0" font-size="13" fill="#1f2937" text-anchor="middle">convoyeur</text>
+  <rect x="369.2" y="152.0" width="111.7" height="208.0" fill="#2563eb"/>
+  <text x="425.0" y="143.0" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">104</text>
+  <text x="425.0" y="380.0" font-size="13" fill="#1f2937" text-anchor="middle">cabine neuve</text>
+  <rect x="592.5" y="164.0" width="111.7" height="196.0" fill="#dc2626"/>
+  <text x="648.3" y="155.0" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke"></text>
+  <text x="648.3" y="380.0" font-size="13" fill="#1f2937" text-anchor="middle">contrôle visuel</text>
+  <polyline points="90.0,160.0 760.0,160.0" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="770.0" y="165.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">besoin : 100</text>
+  <text x="648.3" y="194.0" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">98</text>
+  <text x="648.3" y="216.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">goulot</text>
+</svg>

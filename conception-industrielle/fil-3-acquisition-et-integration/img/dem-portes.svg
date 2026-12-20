@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="Arial, Helvetica, sans-serif">
+  <title>Le parcours d'une demande : trois portes, deux bonnes fins</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le parcours d'une demande : trois portes, deux bonnes fins</text>
+  <rect x="25.0" y="115.0" width="140.0" height="70.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5" rx="10"/>
+  <rect x="25.0" y="115.0" width="140.0" height="70.0" fill="#1f2937" rx="10" fill-opacity="0.1"/>
+  <text x="95.0" y="145.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Courriel</text>
+  <text x="95.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle">trié</text>
+  <rect x="195.0" y="115.0" width="140.0" height="70.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="195.0" y="115.0" width="140.0" height="70.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="265.0" y="145.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Utile ?</text>
+  <text x="265.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle">le problème existe</text>
+  <polyline points="165.0,150.0 185.8,150.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="193.0,150.0 184.8,146.3 184.8,153.7" fill="#1f2937"/>
+  <polyline points="265.0,187.0 265.0,260.8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="265.0,268.0 268.7,259.8 261.3,259.8" fill="#ea580c"/>
+  <text x="273.0" y="232.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">non</text>
+  <rect x="370.0" y="115.0" width="140.0" height="70.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="370.0" y="115.0" width="140.0" height="70.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="440.0" y="145.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Faisable ?</text>
+  <text x="440.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle">une solution existe</text>
+  <polyline points="335.0,150.0 360.8,150.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="368.0,150.0 359.8,146.3 359.8,153.7" fill="#1f2937"/>
+  <polyline points="440.0,187.0 440.0,260.8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="440.0,268.0 443.7,259.8 436.3,259.8" fill="#ea580c"/>
+  <text x="448.0" y="232.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">non</text>
+  <rect x="545.0" y="115.0" width="140.0" height="70.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="545.0" y="115.0" width="140.0" height="70.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="615.0" y="145.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">Prioritaire ?</text>
+  <text x="615.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle">avant les autres</text>
+  <polyline points="510.0,150.0 535.8,150.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="543.0,150.0 534.8,146.3 534.8,153.7" fill="#1f2937"/>
+  <polyline points="615.0,187.0 615.0,260.8" fill="none" stroke="#ea580c" stroke-width="2"/>
+  <polygon points="615.0,268.0 618.7,259.8 611.3,259.8" fill="#ea580c"/>
+  <text x="623.0" y="232.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">non</text>
+  <polyline points="687.0,150.0 725.8,150.0" fill="none" stroke="#059669" stroke-width="2.5"/>
+  <polygon points="733.0,150.0 724.8,146.3 724.8,153.7" fill="#059669"/>
+  <text x="710.0" y="140.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">oui</text>
+  <rect x="740.0" y="115.0" width="150.0" height="70.0" fill="#ffffff" stroke="#059669" stroke-width="1.5" rx="10"/>
+  <rect x="740.0" y="115.0" width="150.0" height="70.0" fill="#059669" rx="10" fill-opacity="0.1"/>
+  <text x="815.0" y="145.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">Note</text>
+  <text x="815.0" y="165.0" font-size="14" fill="#1f2937" text-anchor="middle">d'opportunité</text>
+  <rect x="195.0" y="270.0" width="500.0" height="62.0" fill="#ea580c" stroke="#ea580c" stroke-width="1.5" rx="10" fill-opacity="0.1"/>
+  <text x="445.0" y="297.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Réponse écrite à l’émetteur</text>
+  <text x="445.0" y="318.0" font-size="13.5" fill="#1f2937" text-anchor="middle">refus ou report, avec la raison et une date</text>
+  <text x="815.0" y="215.0" font-size="13" fill="#6b7280" text-anchor="middle">la direction</text>
+  <text x="815.0" y="233.0" font-size="13" fill="#6b7280" text-anchor="middle">signe ou refuse</text>
+</svg>
