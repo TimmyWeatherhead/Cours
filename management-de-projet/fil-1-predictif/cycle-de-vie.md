@@ -24,7 +24,7 @@ resume: Les quatre phases d'un projet, du besoin au bilan, et les jalons où l'o
 **Par où passer :**
 
 - **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
-- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations servent à approfondir : vous pouvez les passer à la première lecture.
 - **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
@@ -204,7 +204,7 @@ $$C_n = C_1 \times k^{\,n-1}$$
 - **Résultat.** De la phase 1 à la phase 3, on a multiplié deux fois : $C_3 = C_1 \times k^2$. C'est une [suite géométrique](../../mathematiques/fil-1-linearite/suites-limites.md) de raison $k$.
 - **Interprétation.** Le coût ne monte pas d'un même montant à chaque phase : il est multiplié.
 
-Dans ce cours, on prend $k = 10$. Corriger en phase 1 demande quatre jours de travail à 750 € : $C_1 = 4 \times 750 = 3\,000$ €, soit 3 k€. Le modèle donne ensuite :
+Dans ce cours, on prend $k = 10$. Corriger en phase 1 demande quatre jours à un prestataire payé 750 € par jour : $C_1 = 4 \times 750 = 3\,000$ €, soit 3 k€. Le modèle donne ensuite :
 
 | Phase où l'on trouve l'erreur | Calcul | Coût | Part du budget de 480 k€ |
 |---|---|---|---|
@@ -255,9 +255,13 @@ Le signe $\sum$ veut dire « additionner pour toutes les phases ». Exemple : 2 
 
 Sur un graphe de l'effectif en fonction du temps, la charge est l'aire sous la courbe. Multipliée par le coût d'une personne-mois, elle donne le coût de l'équipe.
 
+Pour un travail plus court, on compte en **jours-hommes** : une personne pendant un jour. Un mois compte environ 20 jours travaillés, donc une personne-mois vaut environ 20 jours-hommes.
+
 ## Règle 4 : le budget engagé dit ce qu'il reste à décider
 
-Cette règle évite de croire que l'on peut toujours revenir en arrière. Le **budget engagé** est l'argent déjà dépensé, ou promis par contrat. Dans ce cours, on simplifie : à un jalon, les phases terminées sont engagées en entier, les suivantes pas du tout.
+Cette règle évite de croire que l'on peut toujours revenir en arrière. Le **budget engagé** est l'argent déjà dépensé, ou promis par contrat. Il se distingue du **budget décaissé**, l'argent réellement sorti du compte. Une commande signée en mars et payée en mai est engagée dès mars, décaissée en mai.
+
+Dans ce cours, on simplifie : à un jalon, les phases terminées sont engagées en entier, les suivantes pas du tout.
 
 Notons $b_i$ le budget de la phase $i$. Au jalon qui ferme la phase $k$, le budget engagé vaut :
 
@@ -282,6 +286,8 @@ $$E = c + p \times I$$
 - **Interprétation.** C'est le coût moyen si l'on prenait la même décision un grand nombre de fois.
 
 On ne paiera jamais 18 k€ : ce sera 10 ou 50. Si 50 k€ mettent l'entreprise en danger, le coût espéré ne suffit pas pour choisir.
+
+Une option a parfois plus de deux issues. On dessine alors un arbre : on multiplie les probabilités le long de chaque branche, puis on ajoute au coût certain la probabilité de chaque issue multipliée par son coût. L'exercice 4 le montre.
 
 ::: demonstration Le coût espéré d'une option
 
@@ -348,7 +354,7 @@ Le cycle de vie est le premier maillon du fil prédictif : définir avant de fai
 
 Technoplast est une entreprise industrielle inventée de 120 salariés. Elle manque de certaines pièces et en stocke trop d'autres. Sa logistique coûte 14 % du chiffre d'affaires, contre 9 % chez ses concurrents. La direction lance une nouvelle chaîne logistique, confiée à Laurence Ferreira.
 
-**Étape 1, le cadrage (M0 → M3).** Laurence Ferreira fait relever les flux, les stocks et les transporteurs, puis chiffrer trois scénarios. Le magasinier chef relit le dossier et voit que le modèle de stock oublie les pics saisonniers. La correction prend quatre jours, soit 3 k€, dans le budget de la phase.
+**Étape 1, le cadrage (M0 → M3).** Laurence Ferreira fait relever les flux, les stocks et les transporteurs, puis chiffrer trois scénarios. Le magasinier chef relit le dossier et voit que le modèle de stock oublie les pics saisonniers. La correction prend quatre jours à un prestataire, soit 3 k€, dans le budget de la phase.
 
 Au jalon de M3, la direction dit GO au scénario B : nouvel entrepôt, WMS et contrats de transport renégociés, pour 480 k€. Le budget engagé est encore faible :
 
@@ -370,7 +376,7 @@ Le coût final sera de $480 + 7 = 487$ k€, soit $7/480 \approx 1{,}5$ % de plu
 
 **Étape 4, la clôture (M10 → M11).** Le magasinier chef réceptionne l'installation et l'équipe d'exploitation prend la main. Le bilan compare le prévu et le réel : coût plus élevé de 1,5 %, quatre jalons tenus sur quatre. Il contient trois leçons, dont celle-ci : toujours tester un modèle de stock sur les pics saisonniers.
 
-**Étape 5, la charge de l'équipe.** L'effectif a été relevé chaque mois :
+**Étape 5, la charge de l'équipe.** L'effectif a été relevé chaque mois. Il compte aussi des salariés prêtés par leur service, qui continue de les payer : leur salaire n'est pas dans les 480 k€.
 
 | Mois | M0 | M1 | M2 | M3 | M4 | M5 | M6 | M7 | M8 | M9 | M10 | M11 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -408,7 +414,7 @@ Le coût final sera de $480 + 7 = 487$ k€, soit $7/480 \approx 1{,}5$ % de plu
 >
 > **Diagnostic.** Les leçons ne sont pas écrites. Le projet suivant refait l'erreur et la trouve en phase 2 : 30 k€.
 >
-> **Correction.** On inscrit le jalon « bilan signé » dans le planning dès le départ. Trois jours de bilan à 750 € coûtent 2,25 k€.
+> **Correction.** On inscrit le jalon « bilan signé » dans le planning dès le départ. Trois jours de bilan, avec un animateur payé 750 € par jour, coûtent 2,25 k€.
 
 > **Piège n°4** : prendre la règle du 1-10-100 pour une loi.
 >
@@ -565,13 +571,35 @@ On peut payer une revue de besoin en phase 1, avec deux utilisateurs extérieurs
 
 1. **Sans revue.** $0{,}3 \times 300 = 90$ k€.
 
-2. **Avec revue.** On paie 6 k€, puis deux cas s'ajoutent. L'erreur existe et on la trouve : $0{,}3 \times 0{,}8 \times 3 = 0{,}72$ k€. Elle existe et on la manque : $0{,}3 \times 0{,}2 \times 300 = 18$ k€. Le total vaut $6 + 0{,}72 + 18 = 24{,}72$ k€, soit 65,28 k€ de moins.
+2. **Avec revue.** La revue coûte toujours 6 k€. Trois issues sont ensuite possibles, dessinées dans l'arbre sous la solution :
 
-3. **Seuil.** La revue est rentable à partir de 28 k€ de correction en phase 3 : le calcul est dans la démonstration.
+   - Il n'y a pas d'erreur : rien à corriger, 0 k€.
+   - L'erreur existe et on la trouve : $0{,}3 \times 0{,}8 \times 3 = 0{,}72$ k€.
+   - L'erreur existe et on la manque : $0{,}3 \times 0{,}2 \times 300 = 18$ k€.
+
+   Le total vaut $6 + 0{,}72 + 18 = 24{,}72$ k€, soit 65,28 k€ de moins.
+
+3. **Seuil.** On note $C_3$ le coût de correction en phase 3. Sans revue, le coût espéré est $0{,}3\,C_3$. Avec la revue, il vaut $6 + 0{,}72 + 0{,}06\,C_3$.
+
+   Les deux sont égaux quand $6{,}72 = 0{,}24\,C_3$, donc pour $C_3 = 6{,}72/0{,}24 = 28$ k€. Au-delà, la revue est rentable. La démonstration donne la formule générale.
 
 4. **Plage de la NASA.** Elle donne de $7 \times 3 = 21$ à $16 \times 3 = 48$ k€. Le seuil de 28 k€ est dedans : la revue est rentable dans le haut de la plage, pas dans le bas.
 
    À 21 k€, la revue fait perdre 1,68 k€ ; à 48 k€, elle fait gagner 4,8 k€. On la paie donc, mais en sachant que le gain n'est pas garanti.
+
+```mermaid
+flowchart LR
+    R["Revue<br/>6 k€ payés"] -->|"0,7"| N["Pas d'erreur<br/>0 k€ de plus"]
+    R -->|"0,3"| E["Erreur dans<br/>le besoin"]
+    E -->|"0,8"| T["Trouvée en phase 1<br/>3 k€ de plus"]
+    E -->|"0,2"| M["Manquée, vue en phase 3<br/>300 k€ de plus"]
+```
+
+**Sur le schéma.**
+
+- **Nombres sur les flèches.** Des probabilités. Celles qui partent d'une même case ont pour somme 1.
+- **Trois issues.** Pas d'erreur : $0{,}7$. Trouvée : $0{,}3 \times 0{,}8 = 0{,}24$. Manquée : $0{,}3 \times 0{,}2 = 0{,}06$. La somme vaut bien 1.
+- **Interprétation.** L'issue la plus chère n'arrive que 6 fois sur 100, mais elle pèse 18 k€ sur un total de 24,72.
 
 ::: demonstration
 
@@ -671,7 +699,7 @@ Une personne coûte 5 k€ par mois. Le directeur propose d'affecter les 9 perso
 1. Calculer la charge de la ligne de vie, en personnes-mois, puis son coût en k€.
 2. Calculer la charge et le coût de l'équipe constante de 9 personnes.
 3. Quelle part du temps de l'équipe constante est vraiment utile, en pourcentage ?
-4. Dans la ligne de vie, 2 des 9 personnes de la phase 3 viennent du bureau d'études. Leurs plans sont terminés après 2 mois, mais elles restent jusqu'à la fin de la phase. Combien coûte cet oubli ?
+4. Dans la ligne de vie, 2 des 9 personnes de la phase 3 viennent du bureau d'études. Leurs plans sont terminés après 2 mois, mais le tableau les compte jusqu'à la fin de la phase : leur sortie a été oubliée. Combien coûte cet oubli, et quelle est la charge du projet une fois le tableau corrigé ?
 
 **Solution**
 
@@ -683,7 +711,7 @@ Une personne coûte 5 k€ par mois. Le directeur propose d'affecter les 9 perso
 
 4. **Sortie oubliée.** Il reste $6 - 2 = 4$ mois à 2 personnes, donc 8 personnes-mois : $8 \times 5 = 40$ k€.
 
-Vérification critique : les 71 personnes-mois supposent déjà cet oubli. Avec la sortie au bon moment, la charge descend à $71 - 8 = 63$ personnes-mois, soit 315 k€.
+   Le calcul de la question 1 suivait le tableau, oubli compris. Une fois le tableau corrigé, la charge descend à $71 - 8 = 63$ personnes-mois, soit 315 k€.
 
 ![Exercice 5, graphe exact de l'effectif en personnes en fonction du mois, de M0 à M11 : marches bleues de la cloche (2, 5, 9 puis 3 personnes), aire de 71 personnes-mois ; tirets rouges du plateau à 9 personnes, aire de 99 personnes-mois ; zone orange entre les deux, 28 personnes-mois soit 140 k€ ; bande violette de M6 à M10, 2 personnes du bureau d'études restées, 40 k€](img/cycle-de-vie-plateau.svg)
 
@@ -766,7 +794,10 @@ Le comité de pilotage a trois options :
 
 1. **Dates.** Sans changement, la suite R puis E dure $4 + 2 = 6$ mois, la suite P puis E dure 5 mois. La plus longue fixe la fin : M11.
 
-   Avec B, R puis E dure $4 + 2 - 1 = 5$ mois : M10. Avec C, R passe à 3 mois, et les deux suites durent 5 mois : M10.
+   Raccourcir une suite ne suffit pas : il faut vérifier que l'autre ne devient pas la plus longue. Ici, P puis E dure $3 + 2 = 5$ mois, donc la bascule ne peut pas tomber avant M10.
+
+   - **Option B.** R puis E dure $4 + 2 - 1 = 5$ mois. Les deux suites durent 5 mois : M10.
+   - **Option C.** R passe à 3 mois, donc R puis E dure $3 + 2 = 5$ mois. Les deux suites durent 5 mois : M10.
 
 2. **Coûts espérés.** L'option A coûte 20 k€ certains. L'aléa de B coûte $40 + 0{,}5 \times 20 = 50$ k€, donc B coûte $0{,}3 \times 50 = 15$ k€. L'option C coûte $2 \times 3 \times 6 = 36$ k€ certains.
 
