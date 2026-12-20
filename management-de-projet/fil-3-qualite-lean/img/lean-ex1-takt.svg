@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360">
-  <title>Exercice 1 : temps de cycle face au takt de 12,5 min quand la demande monte à 36 pièces/jour</title>
+  <title>Exercice 2 : temps de cycle face au takt de 12,5 min quand la demande monte à 36 pièces/jour</title>
   <rect x="10" y="10" width="900" height="340" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
-  <text x="30" y="40" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937">Exercice 1 — demande 36 pièces/jour : takt = 450 / 36 = 12,5 min</text>
+  <text x="30" y="40" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937">Exercice 2 — demande 36 pièces/jour : takt = 450 / 36 = 12,5 min</text>
   <text x="30" y="62" font-family="Arial, sans-serif" font-size="13" fill="#374151">Un poste au-dessus de la ligne orange plafonne le débit de tout l'atelier</text>
 
   <!-- echelle : 0 min a y = 270, 11 px par minute -->

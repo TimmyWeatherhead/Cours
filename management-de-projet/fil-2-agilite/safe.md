@@ -6,12 +6,27 @@ classe: BAC+3
 filiere: [BUT]
 tags: [informatique, safe, echelle]
 ordre: 5
+metiers: [Chef de projet, PMO, Delivery Manager, Product Owner]
 resume: Le passage de l'agilité d'une équipe à celle d'un train de 5 à 12 équipes, selon SAFe v6.0 : Planning Interval (PI) de 10 semaines, PI Planning, rôles du train (RTE, Product Management, System Architect), engagement, réserve et prévisibilité, niveaux Essential, Large Solution et Portfolio, et quand ne pas choisir SAFe.
 ---
 
 > **Fil rouge 2 (agilité)** · **Référentiel : SAFe v6.0 (Scaled Agile Framework, Scaled Agile, 2023)** · **Vient de** : [Scrum](scrum.md), [Kanban](kanban.md) · **Sert à** : le pilotage du portefeuille de projets (fil 4)
 >
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R5.08 et R6.05 « Organisation et pilotage industriel » et, dans le parcours Management de process industriel, R5.MPI.13 « Management » ; référentiel du métier : SAFe v6.0 (Scaled Agile, 2023)
+
+**À la fin de ce cours, vous saurez :**
+
+- dire qui fait quoi dans un train d'équipes (exercice 1) ;
+- calculer ce qu'un train peut promettre sur 10 semaines (exercice 2) ;
+- mesurer si les promesses sont tenues (exercice 3) ;
+- ordonner les fonctions selon le coût de leur retard (exercice 4) ;
+- chiffrer le risque des dépendances et arbitrer une demande trop grande (exercices 5 à 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
 
@@ -25,9 +40,9 @@ Chaque équipe, prise seule, fonctionne bien : itérations de deux semaines, bac
 - l'équipe E découvre à l'itération 4 que sa fonctionnalité dépend d'un socle technique que personne n'a prévu ;
 - le directeur produit ne peut prendre aucun engagement fiable à trois mois.
 
-Ce n'est pas un problème d'équipe, c'est un problème d'**échelle**. Il faut une cadence commune, un backlog partagé et des rôles dont le métier est de gérer les dépendances entre équipes.
+Le problème vient de l'**échelle**. Il faut une cadence commune, un backlog partagé et des rôles dont le métier est de gérer les dépendances entre équipes.
 
-C'est l'objet de **SAFe** (Scaled Agile Framework), dans sa version **v6.0** publiée par Scaled Agile en mars 2023 : un cadre qui fait avancer des équipes Scrum et Kanban ensemble, dans un « train ».
+C'est l'objet de **SAFe** (Scaled Agile Framework), dans sa version **v6.0** publiée par Scaled Agile en mars 2023. Ce cadre fait avancer des équipes Scrum et Kanban ensemble, dans un « train ».
 
 ::: facile
 6 équipes travaillent sur le même produit.
@@ -123,7 +138,7 @@ Les risques sont classés avec la grille **ROAM** : *Resolved* (résolu), *Owned
 **Sur le schéma.**
 
 - **Cases jaunes.** Les points planifiés par équipe et par itération : la ligne de l'équipe A porte 36, 36, 36 et 35 points.
-- **Flèche rouge.** La feature virements de B, en itération 2, attend l'API paiements que C livre en itération 3.
+- **En rouge.** La feature virements de B, en itération 2, attend l'API paiements que C livre en itération 3.
 - **Colonne verte.** Les objectifs de chaque équipe et son vote de confiance.
 - **Interprétation.** La dépendance est devenue visible au PI Planning, avant d'être une crise en cours de PI.
 
@@ -168,7 +183,7 @@ L'indicateur de suivi est la **prévisibilité**, mesurée à la fin de chaque P
 
 $$P = \frac{\text{points réalisés}}{\text{points engagés}} \times 100\ \%$$
 
-Dans SAFe v6.0, la mesure officielle (*ART predictability measure*) compare la valeur métier obtenue à la valeur métier prévue des objectifs du PI, avec une cible de 80 à 100 %. Ce cours l'applique aux points de story, pour garder un seul jeu de nombres.
+Dans SAFe v6.0, la mesure officielle (*ART predictability measure*) compare la valeur métier obtenue à la valeur métier prévue des objectifs du PI. La cible est de 80 à 100 %. Ce cours l'applique aux points de story, pour garder un seul jeu de nombres.
 
 ![Dessin 5 : capacité par équipe en points de story, A 42, B 36, C 30, D 44, E 26, F 32, soit 210 points par itération et 840 points par PI](img/safe-capacite-equipes.svg)
 
@@ -208,7 +223,7 @@ flowchart TB
 
 [Scrum](scrum.md) a donné les briques : une équipe, un Sprint, un backlog, une revue. [Kanban](kanban.md) a donné le flux : WIP limité, débit, temps de cycle.
 
-SAFe les assemble. Les équipes gardent leurs itérations ou leur flux, et le train ajoute ce qui manque : une cadence commune (le PI), un backlog partagé (l'ART Backlog) et des rôles pour les dépendances.
+SAFe les assemble. Les équipes gardent leurs itérations ou leur flux, et le train ajoute ce qui manque. C'est une cadence commune (le PI), un backlog partagé (l'ART Backlog) et des rôles pour les dépendances.
 
 SAFe organise la construction d'un produit, mais ne décide pas quels produits financer. C'est le travail du portefeuille de projets (fil 4), où les epics et les budgets Lean prennent le relais des features.
 
@@ -373,9 +388,39 @@ for pi in committed:
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Calculer l'engagement d'un PI
+## Exercice 1 — Qui s'en occupe ?
 
-Un autre département d'Aurora Bank prépare son premier PI de 10 semaines : 6 équipes, de capacités mesurées 38, 32, 28, 42, 26 et 34 points par itération, 4 itérations de développement, réserve de 15 %.
+**Difficulté : 1/5**
+
+Six sujets arrivent pendant le PI du portail client :
+
+- **a.** Choisir si les virements passent avant l'ouverture de compte.
+- **b.** Organiser les deux jours où tout le train planifie.
+- **c.** Décider que les six équipes utiliseront la même façon de se connecter.
+- **d.** Découper une fonction en tâches de deux jours.
+- **e.** Aider deux équipes qui se bloquent l'une l'autre.
+- **f.** Estimer la taille d'une tâche.
+
+Pour chacun, choisir : Product Management, RTE, System Architect ou l'équipe elle-même.
+
+**Solution**
+
+| Sujet | Qui | Pourquoi |
+|---|---|---|
+| a | Product Management | c'est l'ordre des fonctions du produit |
+| b | RTE | il anime les réunions du train |
+| c | System Architect | c'est un choix technique commun |
+| d | l'équipe | elle organise son propre travail |
+| e | RTE | il lève les obstacles entre équipes |
+| f | l'équipe | celui qui fait estime |
+
+**À retenir.** Les trois rôles du train ne s'occupent que de ce qui dépasse une équipe. Tout le reste se décide dans l'équipe.
+
+## Exercice 2 — Calculer l'engagement d'un PI
+
+**Difficulté : 2/5**
+
+Un autre département d'Aurora Bank prépare son premier PI de 10 semaines, avec 4 itérations de développement. Ses 6 équipes ont pour capacités mesurées 38, 32, 28, 42, 26 et 34 points par itération. La réserve est de 15 %.
 
 1. Calculez la capacité d'itération du train.
 2. Calculez la capacité du PI.
@@ -395,41 +440,23 @@ Un autre département d'Aurora Bank prépare son premier PI de 10 semaines : 6 �
 
 **Raisonnement.** Démonstration directe : on applique dans l'ordre les trois formules de la règle 4.
 
-**Étape 1, capacité d'itération.** La capacité du train est la somme des capacités des équipes :
+**Étape 1, les formules.** On additionne les équipes, on multiplie par les itérations, puis on garde la part $1 - r$ :
+
+$$C_{\text{PI}} = N_{\text{dev}} \sum_e \text{Capa}_e \qquad E = C_{\text{PI}}\,(1 - r)$$
+
+La réserve est l'écart entre les deux :
+
+$$C_{\text{PI}} - E = r\,C_{\text{PI}}$$
+
+**Étape 2, les nombres.** La somme des capacités donne :
 
 $$C_{\text{it}} = 38 + 32 + 28 + 42 + 26 + 34 = 200$$
 
-**Étape 2, capacité et engagement.** On multiplie, puis on retire la réserve.
+On remplace dans les formules :
 
-:::: calcul Engagement du PI
+$$C_{\text{PI}} = 4 \times 200 = 800 \qquad E = 800 \times 0{,}85 = 680$$
 
-- [3] La capacité du PI vaut $C_{\text{PI}} = C_{\text{it}} \times N_{\text{dev}}$.
-
-- [4] Application numérique :
-
-  $$C_{\text{PI}} = 200 \times 4 = 800$$
-
-- [3] L'engagement garde la part $1 - r$ de la capacité : $E = C_{\text{PI}} \times (1 - r)$.
-
-- [4] Avec $r = 0{,}15$, la part gardée vaut $1 - 0{,}15 = 0{,}85$.
-
-- [2] On remplace :
-
-  $$E = 800 \times 0{,}85$$
-
-- [1] Résultat :
-
-  $$E = 680$$
-
-::::
-
-**Étape 3, la réserve.** La réserve est l'écart entre capacité et engagement :
-
-$$C_{\text{PI}} - E = 800 - 680 = 120$$
-
-On contrôle par l'autre chemin, la part $r$ de la capacité :
-
-$$800 \times 0{,}15 = 120$$
+Contrôle par la réserve : $0{,}15 \times 800 = 120$, et $800 - 680 = 120$.
 
 **Conclusion.** La capacité d'itération vaut 200 points, la capacité du PI 800 points, l'engagement 680 points, et la réserve protège 120 points.
 
@@ -457,7 +484,9 @@ print(f"engagement : {commitment} points, réserve : {protected} points")
 - **Tireté.** La réserve de 120 points, prélevée sur la capacité.
 - **Interprétation.** On ne planifie jamais au-dessus de la barre verte.
 
-## Exercice 2 — Lire la prévisibilité et décider d'enquêter
+## Exercice 3 — Lire la prévisibilité et décider d'enquêter
+
+**Difficulté : 3/5**
 
 Le même département mesure trois PI : PI-1 engagé 680, réalisé 646 ; PI-2 engagé 680, réalisé 585 ; PI-3 engagé 700, réalisé 651. La capacité d'itération du train est de 200 points.
 
@@ -479,45 +508,19 @@ Le même département mesure trois PI : PI-1 engagé 680, réalisé 646 ; PI-2 e
 
 **Raisonnement.** Raisonnement par disjonction de cas : on calcule la prévisibilité de chaque PI, puis on la compare à la cible.
 
-:::: calcul Prévisibilité du PI-2
+**Étape 1, les formules.** On note $F$ les points finis et $E$ les points engagés. Le manque $M$ se compte aussi en itérations, $n$ :
 
-- [3] La prévisibilité rapporte le réalisé à l'engagé : $P = \dfrac{\text{réalisé}}{\text{engagé}} \times 100\ \%$.
+$$P = \frac{F}{E} \qquad M = E - F \qquad n = \frac{M}{C_{\text{it}}}$$
 
-- [4] Au PI-2, le réalisé vaut 585 points et l'engagé 680 points.
+**Étape 2, les trois cas.** On remplace :
 
-- [2] On remplace :
+$$P_1 = \frac{646}{680} = 0{,}95 \qquad P_2 = \frac{585}{680} \approx 0{,}86 \qquad P_3 = \frac{651}{700} = 0{,}93$$
 
-  $$P_2 = \frac{585}{680} \times 100\ \%$$
+Les trois valeurs sont entre 0,80 et 1 : chaque PI est dans la cible. Le deuxième est le plus bas.
 
-- [4] Le quotient vaut $585 / 680 \approx 0{,}8603$ ; on arrondit au pour cent.
+**Étape 3, le manque du PI-2.** On remplace :
 
-- [1] Résultat :
-
-  $$P_2 \approx 86\ \%$$
-
-::::
-
-**Cas du PI-1.** On applique la même formule :
-
-$$P_1 = \frac{646}{680} \times 100\ \% = 95\ \%$$
-
-Or $80\ \% \le 95\ \% \le 100\ \%$ : le PI-1 est dans la cible.
-
-**Cas du PI-2.** D'après le calcul ci-dessus, $P_2 \approx 86\ \%$, et $86\ \% \ge 80\ \%$ : le PI-2 est dans la cible, au plus bas.
-
-**Cas du PI-3.** On applique la même formule :
-
-$$P_3 = \frac{651}{700} \times 100\ \% = 93\ \%$$
-
-Or $80\ \% \le 93\ \% \le 100\ \%$ : le PI-3 est dans la cible.
-
-**Le manque du PI-2.** On soustrait le réalisé de l'engagé :
-
-$$680 - 585 = 95$$
-
-On le rapporte à la capacité d'itération du train :
-
-$$\frac{95}{200} = 0{,}475$$
+$$M = 680 - 585 = 95 \qquad n = \frac{95}{200} = 0{,}475$$
 
 **Conclusion.** Les prévisibilités valent 95 %, 86 % et 93 % : aucun PI ne sort de la cible, mais le PI-2 a manqué 95 points, soit environ une demi-itération ; c'est lui qu'il faut examiner.
 
@@ -545,7 +548,116 @@ print(f"PI-2 : {missed} points manqués, soit {missed / ITERATION_CAPACITY:.3f} 
 - **Paire du PI-2.** L'écart le plus large : $680 - 585 = 95$ points.
 - **Interprétation.** La prévisibilité reste dans la cible, mais le creux du PI-2 se voit d'un coup d'œil.
 
-## Exercice 3 — Arbitrer le PI-4 (exercice pivot : décision)
+## Exercice 4 — Dans quel ordre construire ?
+
+**Difficulté : 3/5**
+
+Le train doit construire quatre fonctions, l'une après l'autre. Le Product Management note le **coût du retard** de chacune : ce que l'on perd par semaine d'attente, en k€. Les équipes estiment sa durée, en semaines.
+
+| Fonction | Coût du retard (k€ par semaine) | Durée (semaines) |
+|---|---|---|
+| A, virements | 24 | 8 |
+| B, connexion par empreinte | 18 | 3 |
+| C, ouverture de compte | 40 | 20 |
+| D, relevés en ligne | 20 | 5 |
+
+1. Calculer le WSJF de chaque fonction, puis les classer.
+2. Un directeur veut commencer par C, « la plus importante ». Calculer le coût total du retard avec l'ordre C, A, D, B.
+3. Calculer ce coût avec l'ordre du WSJF.
+4. Pourquoi commencer par une petite fonction peut-il être plus rentable ?
+
+**Solution**
+
+1. On divise le coût du retard par la durée : A vaut $24/8 = 3$, B vaut $18/3 = 6$, C vaut $40/20 = 2$ et D vaut $20/5 = 4$. L'ordre est **B, D, A, C**.
+
+2. Chaque fonction coûte son retard jusqu'à sa livraison. Avec C, A, D, B, elles sortent aux semaines 20, 28, 33 et 36 :
+
+   $$40 \times 20 + 24 \times 28 + 20 \times 33 + 18 \times 36 = 2\,780 \text{ k€}$$
+
+3. Avec B, D, A, C, elles sortent aux semaines 3, 8, 16 et 36 :
+
+   $$18 \times 3 + 20 \times 8 + 24 \times 16 + 40 \times 36 = 2\,038 \text{ k€}$$
+
+   On économise 742 k€, soit 27 %.
+
+4. Une petite fonction ne fait attendre les autres que trois semaines, et elle cesse vite de coûter. La grande fait attendre tout le monde vingt semaines.
+
+![Exercice 4 : deux ordres de construction sur 36 semaines ; C en premier coûte 2 780 k€ de retard, l'ordre B, D, A, C coûte 2 038 k€](img/safe-ex-wsjf.svg)
+
+**Sur le graphe.**
+
+- **En haut.** Rien ne sort avant la semaine 20.
+- **En bas.** Trois fonctions sur quatre servent déjà à la semaine 16.
+- **Interprétation.** Les deux ordres finissent à la même date. Seul le moment où chaque fonction commence à rapporter a changé.
+
+## Exercice 5 — Quand cinq équipes doivent être prêtes
+
+**Difficulté : 4/5**
+
+Une fonction sort seulement si toutes les équipes qui y travaillent ont fini à temps. Chaque équipe y arrive 9 fois sur 10. On suppose que leurs retards n'ont pas de cause commune.
+
+1. Quelle est la chance de sortir à temps avec 1 équipe ? Avec 2 ?
+2. Écrire la chance $P$ pour $n$ équipes, si chacune réussit avec la probabilité $q$.
+3. Calculer $P$ pour 5 équipes.
+4. Quelle valeur de $q$ faudrait-il pour atteindre 90 % avec 5 équipes ?
+5. Une autre façon de découper la fonction ne demande plus que 2 équipes. Que choisir ?
+
+**Solution**
+
+1. 90 % avec une équipe. Avec deux, $0{,}9 \times 0{,}9 = 0{,}81$, soit 81 %.
+
+2. Les retards sont indépendants, donc on multiplie :
+
+   $$P = q^n$$
+
+3. $0{,}9^5 \approx 0{,}59$ : à peine plus d'une chance sur deux.
+
+4. Il faut $q^5 = 0{,}90$, donc $q = 0{,}90^{1/5} \approx 0{,}979$. Chaque équipe devrait réussir 98 fois sur 100.
+
+5. On redécoupe. Passer de 5 à 2 équipes fait monter les chances de 59 à 81 %, sans demander à personne de mieux travailler.
+
+![Exercice 5 : chances de sortir à temps selon le nombre d'équipes ; à 90 % par équipe, elles tombent à 59 % pour cinq équipes](img/safe-ex-dependances.svg)
+
+**Sur le graphe.**
+
+- **Courbe orange.** Des équipes qui réussissent 9 fois sur 10.
+- **Courbe verte.** Des équipes presque parfaites, à 98 %.
+- **Interprétation.** Chaque dépendance retire des chances. C'est pourquoi le PI Planning les rend visibles, et pourquoi la meilleure dépendance est celle que l'on supprime.
+
+## Exercice 6 — Le PI Planning vaut-il son prix ?
+
+**Difficulté : 4/5**
+
+Un train compte 60 personnes. Le PI Planning les réunit 2 jours. Un PI dure 10 semaines de 5 jours.
+
+1. Combien de jours-homme coûte le PI Planning ? Quelle part du PI ?
+2. Au dernier PI, préparé sans réunion commune, trois équipes de 10 personnes ont attendu une autre équipe pendant une itération de 2 semaines. Combien de jours-homme perdus ?
+3. Combien de ces blocages faut-il éviter pour que la réunion soit rentable ?
+4. Un directeur propose de la remplacer par une réunion d'une heure entre les six responsables. Que perd-on ?
+
+**Solution**
+
+1. $60 \times 2 = 120$ jours-homme. Le PI compte $60 \times 50 = 3\,000$ jours-homme : la réunion en prend **4 %**.
+
+2. Une équipe bloquée perd $10 \times 10 = 100$ jours-homme. Trois blocages font **300 jours-homme**.
+
+3. $120/100 = 1{,}2$ : il faut en éviter **deux**.
+
+4. Les responsables ne connaissent pas tous les détails. Les dépendances se découvrent quand ceux qui feront le travail se parlent. L'heure à six coûte presque rien, mais elle laisse passer les blocages de la question 2.
+
+Ce calcul suppose une équipe bloquée qui ne fait rien d'autre. Si elle avance sur un autre sujet, la perte est plus faible.
+
+![Exercice 6 : la réunion coûte 120 jours-homme, un blocage 100, deux blocages 200, trois blocages 300](img/safe-ex-planning.svg)
+
+**Sur le graphe.**
+
+- **Trait bleu.** Le prix de la réunion.
+- **Barres orange.** Le prix des blocages qu'elle évite.
+- **Interprétation.** La réunion est rentable dès le deuxième blocage évité. Si un train n'a presque aucune dépendance, elle peut être raccourcie.
+
+## Exercice 7 — Arbitrer le PI-4 (exercice pivot : décision)
+
+**Difficulté : 5/5**
 
 Début du PI Planning du PI-4 du portail client. Le Product Management demande 900 points de features : une nouvelle réglementation s'impose, à date fixe. La capacité du train est de 222 points par itération (équipe E renforcée). Le RTE doit proposer une option au comité.
 
@@ -554,6 +666,8 @@ Début du PI Planning du PI-4 du portail client. Le Product Management demande 9
 3. Évaluez l'option B : ajouter une 7e équipe de capacité 30 points par itération, prête au début du PI-4.
 4. Évaluez l'option C : allonger le PI-4 à 12 semaines, soit 5 itérations de développement et 1 itération IP (encore dans la plage de 8 à 12 semaines).
 5. Décidez : quelle option recommander au comité, et à quelle condition ?
+
+**Rappel.** [Portefeuille de projets](../fil-4-pilotage/portefeuille.md) : on compare la demande à la capacité avant de promettre. S'il manque de la place, on retire, on décale ou on ajoute des moyens.
 
 ![Dessin 9 : demande de 900 points contre engagement possible de 755 points, puis trois options, décaler 145 points (755, tient), ajouter une 7e équipe (857, déficit 43), allonger le PI à 12 semaines avec 5 itérations de développement (944, marge 44), comparées au besoin de 900 points](img/safe-ex3-decision.svg)
 
@@ -573,59 +687,29 @@ Début du PI Planning du PI-4 du portail client. Le Product Management demande 9
 
 **Raisonnement.** Raisonnement par disjonction de cas : on calcule l'engagement sans changement, puis celui de chaque option, et on le compare à la demande.
 
-**Situation de départ.** Avec 4 itérations de développement, l'engagement vaut :
+**Étape 1, les formules.** L'engagement du train et son déficit $\delta$ face à la demande sont :
 
-$$E_0 = 222 \times 4 \times 0{,}85 = 754{,}8 \approx 755$$
+$$E = C_{\text{it}} \times N_{\text{dev}} \times (1 - r) \qquad \delta = D - E$$
 
-Le déficit est l'écart entre la demande et l'engagement :
+Si $\delta$ est négatif, il reste une marge. Les options changent $D$ (option A), $C_{\text{it}}$ (option B) ou $N_{\text{dev}}$ (option C).
 
-$$D - E_0 = 900 - 755 = 145$$
+**Étape 2, sans rien changer.** On remplace, et on arrondit au point :
 
-On le rapporte à la demande :
+$$E_0 = 222 \times 4 \times 0{,}85 \approx 755 \qquad \delta_0 = 900 - 755 = 145$$
 
-$$\frac{145}{900} \approx 0{,}161$$
+Le déficit est de $145/900 \approx 16{,}1\ \%$ de la demande.
 
-**Cas de l'option A.** Le périmètre est ramené à l'engagement, donc le déficit s'annule :
+**Cas de l'option A.** La demande est ramenée à 755 points : le déficit devient nul.
 
-$$755 - 755 = 0$$
+**Cas de l'option B.** La 7e équipe ajoute $30 \times 4 \times 0{,}85 = 102$ points :
 
-**Cas de l'option B.** La 7e équipe ajoute sa capacité sur 4 itérations, réserve retirée :
+$$E_B = 755 + 102 = 857 \qquad \delta_B = 900 - 857 = 43$$
 
-$$30 \times 4 \times 0{,}85 = 102$$
+**Cas de l'option C.** Le PI compte 5 itérations de développement :
 
-On l'ajoute à l'engagement de départ :
+$$E_C = 222 \times 5 \times 0{,}85 = 943{,}5 \approx 944 \qquad \delta_C = 900 - 944 = -44$$
 
-$$E_B = 755 + 102 = 857$$
-
-Or $857 < 900$ : il reste un déficit de $900 - 857 = 43$ points.
-
-**Cas de l'option C.** On refait le calcul de l'engagement avec 5 itérations de développement.
-
-:::: calcul Engagement du PI-4 allongé
-
-- [3] La capacité du PI multiplie la capacité d'itération par le nombre d'itérations de développement : $C_{\text{PI}} = C_{\text{it}} \times N_{\text{dev}}$.
-
-- [4] Application numérique, avec $N_{\text{dev}} = 5$ :
-
-  $$C_{\text{PI}} = 222 \times 5 = 1\,110$$
-
-- [3] L'engagement garde la part $1 - r = 0{,}85$ : $E_C = C_{\text{PI}} \times 0{,}85$.
-
-- [2] On remplace :
-
-  $$E_C = 1\,110 \times 0{,}85 = 943{,}5$$
-
-- [4] On arrondit au point le plus proche, comme pour $E_0$ : $943{,}5 \approx 944$.
-
-- [1] Résultat :
-
-  $$E_C \approx 944$$
-
-::::
-
-Or $944 > 900$ : la marge vaut $944 - 900 = 44$ points.
-
-**Conclusion.** L'option A tient en réduisant le périmètre, l'option B laisse un déficit de 43 points, l'option C donne 944 points pour une demande de 900, soit une marge de 44 points : on recommande l'option C.
+**Conclusion.** L'option A tient en réduisant le périmètre, l'option B laisse un déficit de 43 points. L'option C donne 944 points pour une demande de 900, soit une marge de 44 points : on la recommande.
 
 :::
 
@@ -659,6 +743,26 @@ print(f"option C : engagement {option_c}, marge {option_c - DEMAND}")
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. À quoi sert la dernière itération d'un PI ?
+2. Un train a une capacité de 150 points par itération et 4 itérations de développement. Combien promet-il avec une réserve de 15 % ?
+3. Il a promis 500 points et en a fini 430. Quelle est sa prévisibilité ? Est-elle dans la cible ?
+4. Trois équipes travaillent sur le même produit. Faut-il SAFe ?
+5. Cette question vient du cours Scrumban. Pourquoi ne remplit-on jamais un sprint à 100 % ?
+
+**Solution**
+
+1. **À intégrer, innover et préparer la suite.** C'est la marge du train. À revoir : [Règle 1](#regle-1-une-cadence-fixe-de-10-semaines-avec-une-iteration-ip).
+2. **510 points.** $150 \times 4 \times 0{,}85 = 510$. À revoir : [Règle 4](#regle-4-on-n-engage-jamais-toute-la-capacite).
+3. **86 %, dans la cible.** $430/500 = 0{,}86$, entre 80 et 100 %. À revoir : l'étape 4 de l'[exemple travaillé](#exemple-travaille).
+4. **Non.** Jusqu'à 4 équipes, Scrum et Kanban suffisent. À revoir : [Les critiques et les alternatives](#les-critiques-et-les-alternatives).
+5. **Pour absorber les urgences sans casser l'engagement.** La réserve du train joue le même rôle. À revoir : [Scrumban](scrumban.md).
+
+## L'essentiel
+
 - Le PI est la cadence commune du train : toutes les équipes s'engagent ensemble, toutes les 8 à 12 semaines.
 
   - $\boldsymbol{C_{\text{PI}} = C_{\text{it}} \times N_{\text{dev}}}$
@@ -679,6 +783,8 @@ print(f"option C : engagement {option_c}, marge {option_c - DEMAND}")
 
   - $\boldsymbol{p_{\text{IP}} = \dfrac{1}{N} = \dfrac{1}{5} = 20\ \%}$
 
+- Image mentale : un train. Il part à l'heure, et chaque voiture sait ce qu'elle transporte.
+
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
@@ -689,16 +795,21 @@ print(f"option C : engagement {option_c}, marge {option_c - DEMAND}")
 | Fixer un engagement fiable | $E = C_{\text{PI}} \times (1 - r)$ | Règle 4 |
 | Mesurer la crédibilité du train | $P = \text{réalisé} / \text{engagé} \times 100\ \%$ | Exemple travaillé |
 | Protéger l'intégration et la dette | Itération IP et PI System Demo | Règle 1 |
-| Arbitrer un déficit entre demande et capacité | Options chiffrées : décaler, renforcer, allonger | Exercice 3 |
+| Ordonner les fonctions | WSJF : coût du retard ÷ durée, le plus grand d'abord | Règle 3, exercice 4 |
+| Chiffrer le risque des dépendances | chance d'une équipe, à la puissance du nombre d'équipes | Exercice 5 |
+| Arbitrer un déficit entre demande et capacité | Options chiffrées : décaler, renforcer, allonger | Exercice 7 |
 | Choisir entre SAFe et une alternative | LeSS, Scrum@Scale, Nexus selon la taille et la culture | Le lien dans le fil rouge |
 
 # Ressources et liens
 
-- [SAFe en français, présentation du cadre (YouTube)](https://www.youtube.com/results?search_query=SAFe+scaled+agile+framework+expliqu%C3%A9+fran%C3%A7ais)
-- [PI Planning, retours d'expérience concrets (YouTube)](https://www.youtube.com/results?search_query=SAFe+PI+planning+retour+d%27exp%C3%A9rience)
-- [SAFe, LeSS, Scrum@Scale et Nexus comparés (YouTube)](https://www.youtube.com/results?search_query=SAFe+vs+LeSS+vs+Nexus+vs+Scrum+at+Scale)
-- [Guide officiel SAFe v6.0, scaledagileframework.com](https://scaledagileframework.com)
-- [Nouveautés de SAFe v6.0 (Planning Interval, ART Backlog…)](https://scaledagileframework.com/whats-new-in-safe-6-0)
-- [State of Agile Report, adoption et retours du terrain](https://digital.ai/state-of-agile)
+## Sources du cours
+
+- [Scaled Agile, *SAFe Knowledge Base*, site officiel du cadre (en anglais)](https://framework.scaledagile.com/) : train, Planning Interval, rôles, configurations, prévisibilité.
+- [Scaled Agile, *Weighted Shortest Job First* (en anglais)](https://framework.scaledagile.com/wsjf/) : coût du retard divisé par la durée du travail.
+
+## Vidéos et liens
+
+- [LeSS, le cadre *Large-Scale Scrum* (en français)](https://less.works/less/homepage?preferred_lang=fr)
+- [Programme du BUT Génie mécanique et productique, annexe 10 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

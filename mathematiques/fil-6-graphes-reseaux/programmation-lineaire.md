@@ -13,6 +13,20 @@ resume: Combien produire de chaque pièce quand les heures machine et la matièr
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · 2e année ; ce cours prépare les ressources R3.08 et R4.07 « Organisation et pilotage industriel » (semestres 3 et 4), qui suivent R2.09 (semestre 2), et s'appuie sur les ressources de mathématiques R1.03 et R2.04 (semestres 1 et 2) ; le programme range parmi les situations professionnelles la gestion d'une ligne de production « (planification et ordonnancement) » ; le contenu détaillé de ces fiches n'a pas été relu : la place de l'optimisation linéaire dans ces ressources reste à confirmer · les inéquations du premier degré à une inconnue sont vues en seconde (BO n° 14 du 2 avril 2026), qui ne cite les « parties du plan décrites par des inégalités sur les coordonnées » qu'en approfondissement possible ; les systèmes d'équations linéaires sont résolus « dans des cas simples » en terminale (spécialité 2019) ; l'optimisation linéaire est un approfondissement
 
+**À la fin de ce cours, vous saurez :**
+
+- vérifier qu'un plan de production est possible (exercice 1) ;
+- trouver les sommets de la région et le meilleur plan (exercices 2 et 6) ;
+- calculer ce que vaut une heure de machine en plus (exercice 3) ;
+- chercher le coût le plus bas, puis arrondir sans se tromper (exercice 4) ;
+- dire à partir de quel prix le meilleur plan change (exercices 5 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Deux pièces, deux ressources limitées
@@ -45,7 +59,7 @@ Le plan $(x \,;\, y)$ consomme $2x + y$ heures de tour : il est possible seuleme
 - **Un plan impossible.** $(55 \,;\, 0)$ demande $2 \times 55 + 0 = 110$ heures, et $110 > 100$ : il dépasse.
 - **La limite.** Les plans qui utilisent exactement les 100 heures vérifient $2x + y = 100$ : c'est l'équation cartésienne d'une droite, vue en Seconde, qui passe par $(0 \,;\, 100)$ et $(50 \,;\, 0)$.
 
-Dans un repère, cette droite coupe le plan en deux parties : d'un côté tous les plans qui tiennent dans les 100 heures, comme $(30 \,;\, 30)$, de l'autre tous ceux qui les dépassent, comme $(55 \,;\, 0)$.
+Dans un repère, cette droite coupe le plan en deux parties. D'un côté, tous les plans tiennent dans les 100 heures, comme $(30 \,;\, 30)$. De l'autre, tous les dépassent, comme $(55 \,;\, 0)$.
 
 La partie gardée, droite comprise, s'appelle un **demi-plan** ; ce mot ne figure pas dans les programmes du lycée, on l'introduit ici.
 :::
@@ -157,7 +171,7 @@ On calcule donc le gain seulement aux sommets.
 | contrainte active (saturée) | respectée avec égalité au plan choisi | le tour tourne ses 100 heures |
 | prix dual | gain apporté par une unité de ressource en plus | ce que vaut une heure de tour |
 
-> **À retenir** : la programmation linéaire transforme le choix d'un plan de production en géométrie. Chaque contrainte coupe le plan en deux, les plans possibles forment un polygone, et le meilleur plan est sur un de ses sommets : on calcule l'objectif aux sommets et on garde le meilleur.
+> **À retenir** : la programmation linéaire transforme le choix d'un plan de production en géométrie. Chaque contrainte coupe le plan en deux, et les plans possibles forment un polygone. Le meilleur plan est sur un de ses sommets : on calcule l'objectif aux sommets et on garde le meilleur.
 
 # Les formules
 
@@ -287,7 +301,7 @@ Sa pente est :
 
 $$-\frac{30}{20} = -1{,}5$$
 
-Toutes ces droites sont parallèles ; quand $k$ augmente, la droite s'éloigne de l'origine. Le maximum est atteint au dernier point de la région touché. Comme la pente de la droite de profit ($-1{,}5$) est entre celle de la matière ($-1$) et celle du tour ($-2$), ce dernier point est le sommet où ces deux frontières se croisent, $S$.
+Toutes ces droites sont parallèles ; quand $k$ augmente, la droite s'éloigne de l'origine. Le maximum est atteint au dernier point de la région touché. La pente de la droite de profit ($-1{,}5$) est entre celle de la matière ($-1$) et celle du tour ($-2$). Ce dernier point est donc $S$, le sommet où ces deux frontières se croisent.
 
 ::: demonstration Pourquoi un sommet est toujours optimal
 
@@ -599,7 +613,7 @@ $$x + 2y \leq 80 \qquad 3x + y \leq 90 \qquad x \geq 0 \,;\; y \geq 0$$
 
 **Solution**
 
-1. Sur les axes : $(0 \,;\, 0)$, puis $(0 \,;\, 40)$ pour la première frontière (elle coupe l'axe des $y$ plus bas que la seconde, qui le coupe en 90) et $(30 \,;\, 0)$ pour la seconde (elle coupe l'axe des $x$ avant la première, qui le coupe en 80). Le croisement des deux frontières vient de $y = 90 - 3x$, remplacé dans la première équation :
+1. Sur l'axe des $y$, la première frontière coupe en 40 et la seconde en 90 : le sommet est $(0 \,;\, 40)$. Sur l'axe des $x$, elles coupent en 80 et en 30 : le sommet est $(30 \,;\, 0)$. L'origine est aussi un sommet. Le croisement des deux frontières vient de $y = 90 - 3x$, remplacé dans la première équation :
 
    $$x + 2(90 - 3x) = 80$$
 
@@ -1067,7 +1081,7 @@ On calcule le profit en ce sommet :
 
 $$Z(60 \,;\, 30) = 4 \times 60 + 5 \times 30 = 390$$
 
-Les autres sommets donnent 0, 250, 330 et 320, tous plus petits que 390 ; le maximum d'un objectif linéaire sur un polygone étant atteint en un sommet, 390 est le maximum. Au plan optimal, le marché garde du jeu :
+Les autres sommets donnent 0, 250, 330 et 320, tous plus petits que 390. Le maximum d'un objectif linéaire sur un polygone est atteint en un sommet : c'est donc 390. Au plan optimal, le marché garde du jeu :
 
 $$30 < 50$$
 
@@ -1211,7 +1225,7 @@ $$t_0 = \frac{200 - 150}{350 - 100} = 0{,}2$$
 
 Pour $t > 0{,}2$, la marge d'un portail est plus petite que celle d'une grille, et $(0 \,;\, 50)$ devient le meilleur sommet.
 
-**Conclusion.** Avant la hausse, 30 portails et 20 grilles rapportent 9 000 € ; avec l'acier à + 25 %, 50 grilles rapportent 6 250 €, soit 375 € de plus que l'ancien plan ; le basculement a lieu dès 20 % de hausse.
+**Conclusion.** Avant la hausse, 30 portails et 20 grilles rapportent 9 000 €. Avec l'acier à + 25 %, 50 grilles rapportent 6 250 €, soit 375 € de plus que l'ancien plan. Le basculement a lieu au-delà de 20 % de hausse.
 
 :::
 
@@ -1273,9 +1287,31 @@ print(f"le plan change dès une hausse de {float(threshold) * 100:g} %")
 - **Tableau.** Il range les profits avant et après la hausse ; la perte de 375 € est l'écart entre 6 250 € et 5 875 €.
 - **Interprétation.** Le portail porte beaucoup d'acier : une hausse de la matière le pénalise plus que la grille, jusqu'à le rendre moins rentable par heure de peinture.
 
-**Décision : dès que la hausse est confirmée, passer à 50 grilles par mois et arrêter les portails, sauf à revoir leur prix de vente ; au-delà de 20 % de hausse, garder l'ancien plan rapporte moins chaque mois.**
+**Décision : dès que la hausse est confirmée, passer à 50 grilles par mois et arrêter les portails, sauf à revoir leur prix de vente. Au-delà de 20 % de hausse, garder l'ancien plan rapporte moins chaque mois.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les questions 1 à 4 portent sur le même atelier.
+
+On fabrique $x$ pièces A et $y$ pièces B. Une pièce A prend 1 heure de tour et 2 kg de matière, et rapporte 30 €. Une pièce B prend 1 heure et 1 kg, et rapporte 20 €. On dispose de 10 heures et de 16 kg.
+
+1. Le plan $(7 \,;\, 3)$ est-il possible ? Justifiez.
+2. Quel est le sommet où les deux frontières se croisent ?
+3. Quel est le meilleur plan, et combien rapporte-t-il ?
+4. On ajoute une heure de tour. Combien gagne-t-on de plus ?
+5. Cette question vient du cours sur les arbres et les couplages. On veut donner une machine à chaque opérateur, sans tenir compte des coûts. Quel outil suffit ?
+
+**Solution**
+
+1. **Non.** Il demande 10 heures, ce qui convient, mais 14 + 3 kg de matière : 17, plus que 16. À revoir : [Chaque limite coupe le plan en deux](#chaque-limite-coupe-le-plan-en-deux).
+2. **Le point $(6 \,;\, 4)$.** On soustrait les deux équations : $x$ vaut 16 − 10, soit 6, puis $y$ vaut 10 − 6, soit 4. À revoir : [Les sommets](#les-sommets-deux-frontieres-qui-se-croisent).
+3. **6 pièces A et 4 pièces B, pour 260 €.** Les autres sommets, $(0 \,;\, 10)$ et $(8 \,;\, 0)$, rapportent 200 € et 240 €. À revoir : [Le meilleur plan est sur un sommet](#le-meilleur-plan-est-sur-un-sommet).
+4. **10 €.** Le sommet passe à $(5 \,;\, 6)$, qui rapporte 150 + 120, soit 270 €. À revoir : [Le prix dual](#le-prix-dual-ce-que-vaut-une-unite-de-ressource-en-plus).
+5. **Un couplage.** On cherche celui qui a le plus d'arêtes, avec une chaîne alternée si l'on est bloqué. À revoir : [arbres couvrants, coloration, couplages](graphes-applications-industrielles.md).
+
+## L'essentiel
 
 - Un problème de programmation linéaire a des variables de décision, un objectif linéaire et des contraintes linéaires, sans oublier la non-négativité.
   - $\boldsymbol{\max Z = c_1 x + c_2 y \text{ sous } a_{i1} x + a_{i2} y \leq b_i \,;\; x, y \geq 0}$
@@ -1309,8 +1345,5 @@ print(f"le plan change dès une hausse de {float(threshold) * 100:g} %")
 
 ## Vidéos et liens
 
-- [Vidéos : programmation linéaire, méthode graphique (YouTube)](https://www.youtube.com/results?search_query=programmation+lin%C3%A9aire+m%C3%A9thode+graphique)
-- [Vidéos : programmation linéaire, exercice corrigé de production (YouTube)](https://www.youtube.com/results?search_query=programmation+lin%C3%A9aire+exercice+corrig%C3%A9+production)
-- [Vidéos : prix dual et analyse de sensibilité (YouTube)](https://www.youtube.com/results?search_query=prix+dual+programmation+lin%C3%A9aire)
 - [Wikipédia, optimisation linéaire](https://fr.wikipedia.org/wiki/Optimisation_lin%C3%A9aire)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

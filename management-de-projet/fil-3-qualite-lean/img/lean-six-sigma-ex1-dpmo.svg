@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400">
-  <title>Exercice 1 : DPMO de l'atelier de câblage avant (15 000) et après (1 600) l'action Kaizen, échelle logarithmique</title>
+  <title>Exercice 2 : DPMO de l'atelier de câblage avant (15 000) et après (1 600) l'action Kaizen, échelle logarithmique</title>
   <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="30" y="36" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Exercice 1 : DPMO de l'atelier de câblage (échelle logarithmique)</text>
+  <text x="30" y="36" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Exercice 2 : DPMO de l'atelier de câblage (échelle logarithmique)</text>
 
   <!-- bars -->
   <rect x="200" y="81" width="160" height="259" fill="#2563eb"/>

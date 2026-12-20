@@ -6,12 +6,27 @@ classe: BAC+3
 filiere: [BUT]
 tags: [industrie, cmmi, maturite]
 ordre: 4
+metiers: [Chef de projet, PMO, Qualité, Qualité fournisseurs]
 resume: Les niveaux de maturité du CMMI V3.0 et ce qui change concrètement à chacun (estimation, revues, mesures), la différence entre niveau de capacité et niveau de maturité, l'évaluation (benchmark appraisal) et ses critiques : ce qu'un équipementier y gagne pour répondre à des appels d'offres.
 ---
 
 > **Fil rouge 3 (qualité & Lean)** · **Référentiel : CMMI V3.0 (ISACA / CMMI Institute, 2023)** · **Vient de** : [Lean Six Sigma](lean-six-sigma.md) · **Sert à** : [Portefeuille de projets](../fil-4-pilotage/portefeuille.md) et les appels d'offres, où un niveau de maturité exigé décide de la qualification d'un fournisseur
 >
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R5.08 et R6.05 « Organisation et pilotage industriel » et, dans le parcours Management de process industriel, R5.MPI.13 « Management » ; référentiel du métier : CMMI V3.0 (ISACA / CMMI Institute, avril 2023), vocabulaire officiel en anglais : *practice areas* (aires de pratique), *maturity levels* 0 à 5, *capability levels* 0 à 3, *benchmark appraisal*
+
+**À la fin de ce cours, vous saurez :**
+
+- reconnaître le niveau de maturité d'une organisation (exercice 1) ;
+- chiffrer l'effort pour atteindre un niveau (exercice 2) ;
+- mesurer la prévisibilité d'un fournisseur et annoncer un délai réaliste (exercices 3 et 5) ;
+- lire une évaluation : périmètre, date, validité (exercice 4) ;
+- décider si une revue ou une évaluation vaut son prix (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
 
@@ -49,7 +64,7 @@ Le même modèle se lit de deux façons :
 - **Niveaux de maturité** (*maturity levels*), de 0 à 5. Ils notent l'organisation entière ; ce sont eux que citent les appels d'offres, en pratique les niveaux 2 à 5.
 - **Niveaux de capacité** (*capability levels*), de 0 à 3. Ils notent une seule aire de pratique ; un bureau des projets (PMO) s'en sert pour bâtir sa feuille de route.
 
-Le niveau de capacité du CMMI n'a rien à voir avec la capabilité $C_p$ ou $C_{pk}$ de [Lean Six Sigma](lean-six-sigma.md) : le premier note des pratiques, la seconde la dispersion d'une caractéristique.
+Le niveau de capacité du CMMI n'a rien à voir avec la capabilité $C_p$ ou $C_{pk}$ de [Lean Six Sigma](lean-six-sigma.md). Le premier note des pratiques. La seconde mesure la dispersion d'une cote.
 
 Un niveau de maturité ne se « passe » pas comme un examen. Il se démontre par des preuves datées et des entretiens, sur tous les projets du périmètre évalué.
 
@@ -83,7 +98,7 @@ flowchart TB
 - **Marches 4 et 5.** Il obtient des prévisions avec un intervalle calculé, puis une tendance : les défauts baissent d'une année sur l'autre.
 - **Interprétation.** Chaque marche ajoute une clause que le client peut écrire dans son contrat.
 
-> **À retenir** : le CMMI ne note pas des documents, il note la manière stable dont une organisation produit ; à chaque niveau, ce qui change est la prévisibilité que le client peut contractuellement attendre.
+> **À retenir** : le CMMI note la manière stable dont une organisation travaille, et non ses documents. À chaque niveau, le client peut attendre un peu plus de prévisibilité, et l'écrire dans le contrat.
 
 ::: facile
 Au niveau 1, chaque projet dépend des personnes.
@@ -345,7 +360,120 @@ L'OTD de l'année suivante monte de 62 % à 85 %. Douze pour cent d'erreur sur 3
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Mesurer la prévisibilité d'un fournisseur « niveau 2 »
+## Exercice 1 — À quel niveau est cette entreprise ?
+
+**Difficulté : 1/5**
+
+Cinq entreprises décrivent leur façon de travailler :
+
+- **A.** « Chaque chef de projet suit son planning et son budget, avec sa propre méthode. »
+- **B.** « Tous nos projets suivent le même processus. Une page explique les adaptations. »
+- **C.** « Quand ça va mal, Nadia reste le soir et sauve le projet. »
+- **D.** « Nous annonçons la date de fin avec un intervalle calculé sur nos anciens projets. »
+- **E.** « Nous cherchons la cause de chaque défaut grave, nous corrigeons le standard, et les défauts baissent chaque année. »
+
+1. Donner le niveau de maturité qui ressemble le plus à chaque description.
+2. Que se passe-t-il chez C si Nadia change d'entreprise ?
+3. Ces phrases suffisent-elles pour donner un niveau ?
+
+**Solution**
+
+1. **C** ressemble au niveau 1, **A** au niveau 2, **B** au niveau 3, **D** au niveau 4 et **E** au niveau 5.
+
+2. Le savoir-faire part avec elle. C'est la faiblesse du niveau 1 : le succès dépend d'une personne.
+
+3. Non. Il faut des preuves datées, sur tous les projets du périmètre. Une phrase décrit une intention.
+
+## Exercice 2 — Choisir les aires à renforcer avant le niveau 3
+
+**Difficulté : 2/5**
+
+Avant l'évaluation, un diagnostic interne note le niveau de capacité constaté de six aires de pratique, de 0 à 3. Pour le niveau de maturité 3, chaque aire doit atteindre le niveau de capacité 3.
+
+Le diagnostic donne : EST 2, RDM 1, MPM 2, VV 2, CAR 3, PLAN 1. L'effort est estimé à 15 jours-homme par point d'écart.
+
+1. Calculez l'écart de chaque aire (capacité requise moins capacité constatée).
+2. Calculez l'effort total en jours-homme.
+3. Quelles aires traiter en premier, et quelle part de l'effort représentent-elles ?
+
+**Solution**
+
+1. L'écart vaut $\text{écart} = 3 - \text{constaté}$ : EST 1 ; RDM 2 ; MPM 1 ; VV 1 ; CAR 0 ; PLAN 2.
+
+2. L'écart total vaut 7 points, donc l'effort vaut $7 \times 15 = 105$ jours-homme.
+
+3. RDM et PLAN portent chacune un écart de 2, soit 30 jours-homme chacune, 60 au total : environ 57 % de l'effort. Elles décident de la date de l'évaluation. CAR, déjà au niveau 3, ne coûte rien.
+
+::: demonstration
+
+**Données.** Capacité requise 3 ; capacités constatées EST 2, RDM 1, MPM 2, VV 2, CAR 3, PLAN 1 ; 15 jours-homme par point d'écart.
+
+**On cherche.** L'écart de chaque aire, l'effort total, et la part des aires prioritaires.
+
+**Raisonnement.** Démonstration directe : on soustrait, on additionne, puis on multiplie par le coût d'un point.
+
+**Les formules.** On note $r$ la capacité requise, $c_i$ la capacité constatée de l'aire $i$ et $k$ le coût d'un point. L'écart et l'effort valent :
+
+$$g_i = r - c_i \qquad E = k \sum g_i$$
+
+**Étape 1, les écarts.** Pour RDM, on remplace :
+
+$$3 - 1 = 2$$
+
+De même, EST, MPM et VV donnent $3 - 2 = 1$, PLAN donne $3 - 1 = 2$ et CAR donne $3 - 3 = 0$.
+
+**Étape 2, l'effort.**
+
+:::: calcul L'effort total et la part prioritaire
+
+- [3] L'effort est proportionnel à l'écart total : $E = 15 \times \sum \text{écarts}$.
+- [4] On additionne les six écarts : $1 + 2 + 1 + 1 + 0 + 2 = 7$.
+- [2] On multiplie par le coût d'un point :
+
+  $$E = 15 \times 7 = 105 \text{ jours-homme}$$
+
+- [4] RDM et PLAN portent $2 + 2 = 4$ points, soit $15 \times 4 = 60$ jours-homme.
+- [4] Leur part vaut $\dfrac{60}{105} = 0{,}571\ldots$
+- [1] Résultat : 105 jours-homme, dont 60 (environ 57 %) pour RDM et PLAN.
+
+::::
+
+**Étape 3, la vérification par somme.** On additionne les efforts aire par aire :
+
+$$15 + 30 + 15 + 15 + 0 + 30 = 105$$
+
+**Conclusion.** L'effort total vaut 105 jours-homme ; RDM et PLAN, avec 60 jours-homme (57 %), sont à traiter en premier.
+
+:::
+
+```python run
+REQUIRED_LEVEL = 3
+DAYS_PER_POINT = 15
+observed_levels = {"EST": 2, "RDM": 1, "MPM": 2, "VV": 2, "CAR": 3, "PLAN": 1}
+
+gaps = {area: REQUIRED_LEVEL - level for area, level in observed_levels.items()}
+for area, gap in gaps.items():
+    print(f"{area} : écart {gap}, effort {gap * DAYS_PER_POINT} jours-homme")
+total_effort = DAYS_PER_POINT * sum(gaps.values())
+largest_gap = max(gaps.values())
+priority_effort = sum(DAYS_PER_POINT * gap for gap in gaps.values() if gap == largest_gap)
+print(f"effort total : {total_effort} jours-homme")
+priority_share = 100 * priority_effort / total_effort
+print(f"aires prioritaires : {priority_effort} jours-homme, soit {priority_share:.0f} %")
+```
+
+![Dessin 6 : barres horizontales des écarts de capacité pour six aires de pratique : EST 1, RDM 2, MPM 1, VV 1, CAR 0, PLAN 2 ; les barres d'écart 2 (RDM, PLAN) sont en orange et marquent la priorité, les autres en bleu ; l'effort total vaut 105 jours-homme.](img/ex2-gaps.svg)
+
+**Sur le graphe.**
+
+- **Barres orange.** RDM et PLAN, écart 2 : $2 \times 2 \times 15 = 60$ jours-homme.
+- **Barres bleues.** EST, MPM et VV, écart 1 : $3 \times 15 = 45$ jours-homme.
+- **Pas de barre.** CAR est déjà au niveau 3.
+- **Interprétation.** $60 / 105 \approx 57\ \%$ : la mise à niveau passe par les exigences et la planification, pas par l'analyse causale.
+
+## Exercice 3 — Mesurer la prévisibilité d'un fournisseur « niveau 2 »
+
+**Difficulté : 3/5**
 
 Un fournisseur déclare être au niveau de maturité 2. Sur huit programmes clos, vous relevez le délai prévu et le délai réel, en semaines :
 
@@ -377,7 +505,11 @@ Un fournisseur déclare être au niveau de maturité 2. Sur huit programmes clos
 
 **Raisonnement.** Démonstration directe : on calcule chaque écart signé, puis les deux moyennes, puis on compare chaque écart aux seuils.
 
-**Étape 1, un écart signé.** On applique la définition au programme P3 :
+**Les formules.** On note $n$ le nombre de programmes, $\hat{d}_i$ le délai prévu et $d_i$ le délai réel :
+
+$$e_i = \frac{d_i - \hat{d}_i}{\hat{d}_i} \qquad \text{MAPE} = \frac{1}{n}\sum_{i=1}^{n} |e_i| \qquad b = \frac{1}{n}\sum_{i=1}^{n} e_i$$
+
+**Étape 1, un écart signé.** On remplace pour le programme P3 :
 
 $$e_3 = \frac{20 - 14}{14} = \frac{6}{14} \approx 0{,}429$$
 
@@ -438,7 +570,7 @@ print(f"MAPE = {mape:.1f} %, biais = {bias:+.1f} %")
 print(f"dans ±25 % : {within_wide} sur 8 ; dans ±10 % : {within_narrow}")
 ```
 
-![Dessin 5 : histogramme des écarts d'estimation signés des huit programmes de l'exercice 1 : +25,0 %, −18,8 %, +42,9 %, −11,5 %, +33,3 %, +20,0 %, −20,8 %, +13,3 %, avec les lignes de repère ±25 % pointillées ; la MAPE vaut 23,2 %, le biais +10,4 %, et aucune erreur ne tient dans ±10 %.](img/ex1-ecarts.svg)
+![Dessin 5 : histogramme des écarts d'estimation signés des huit programmes de l'exercice 3 : +25,0 %, −18,8 %, +42,9 %, −11,5 %, +33,3 %, +20,0 %, −20,8 %, +13,3 %, avec les lignes de repère ±25 % pointillées ; la MAPE vaut 23,2 %, le biais +10,4 %, et aucune erreur ne tient dans ±10 %.](img/ex1-ecarts.svg)
 
 **Sur le graphe.**
 
@@ -447,88 +579,110 @@ print(f"dans ±25 % : {within_wide} sur 8 ; dans ±10 % : {within_narrow}")
 - **Lignes pointillées.** P3 et P5 dépassent $+25\ \%$ ; P1 la touche exactement.
 - **Interprétation.** Les barres penchent vers le retard ($b \approx +10{,}4\ \%$) et aucune ne reste dans ±10 % : un pilotage projet par projet, sans dispersion maîtrisée.
 
-## Exercice 2 — Choisir les aires à renforcer avant le niveau 3
+## Exercice 4 — Lire une évaluation avant de signer
 
-Avant l'évaluation, un diagnostic interne note le niveau de capacité constaté de six aires de pratique, de 0 à 3. Pour le niveau de maturité 3, chaque aire doit atteindre le niveau de capacité 3.
+**Difficulté : 3/5**
 
-Le diagnostic donne : EST 2, RDM 1, MPM 2, VV 2, CAR 3, PLAN 1. L'effort est estimé à 15 jours-homme par point d'écart.
+Un fournisseur écrit « CMMI niveau 3 » dans son offre. Vous demandez le détail :
 
-1. Calculez l'écart de chaque aire (capacité requise moins capacité constatée).
-2. Calculez l'effort total en jours-homme.
-3. Quelles aires traiter en premier, et quelle part de l'effort représentent-elles ?
+- benchmark appraisal, niveau de maturité 3, valable jusqu'au 14 mars 2027 ;
+- périmètre évalué : bureau d'études de Lyon ;
+- votre programme sera conçu à Nantes, de février 2027 à août 2029.
+
+Un sustainment appraisal prolonge le niveau de 2 ans. Chez ce fournisseur, il coûte 30 k€. Un nouveau benchmark coûte 85 k€ et vaut 3 ans.
+
+1. Le niveau annoncé couvre-t-il votre programme ? Donner deux raisons.
+2. Supposons que Nantes entre dans le périmètre. Combien de sustainment appraisals faut-il pour couvrir tout le programme ?
+3. Comparer avec un nouveau benchmark en mars 2027.
+4. Quelle clause écrire dans le contrat ?
 
 **Solution**
 
-1. L'écart vaut $\text{écart} = 3 - \text{constaté}$ : EST 1 ; RDM 2 ; MPM 1 ; VV 1 ; CAR 0 ; PLAN 2.
+1. Non. Le **périmètre** est Lyon, et le travail se fera à Nantes. La **validité** s'arrête un mois après le début du programme.
 
-2. L'écart total vaut 7 points, donc l'effort vaut $7 \times 15 = 105$ jours-homme.
+2. Un premier prolonge jusqu'en mars 2029 : il manque cinq mois. Il en faut un **deuxième**, qui mène à mars 2031. C'est permis, car on peut en enchaîner trois.
 
-3. RDM et PLAN portent chacune un écart de 2, soit 30 jours-homme chacune, 60 au total : environ 57 % de l'effort. Elles décident de la date de l'évaluation. CAR, déjà au niveau 3, ne coûte rien.
+3. Deux sustainment appraisals coûtent $2 \times 30 = 60$ k€. Un benchmark coûte 85 k€ et couvre jusqu'en mars 2030 : il suffit aussi. Ici, il a un autre intérêt : il permet d'ajouter Nantes au périmètre évalué.
 
-::: demonstration
+4. Par exemple : « Le site qui réalise les travaux garde un niveau de maturité 3 valide pendant toute la durée du contrat. Le fournisseur remet le rapport d'évaluation à chaque renouvellement. »
 
-**Données.** Capacité requise 3 ; capacités constatées EST 2, RDM 1, MPM 2, VV 2, CAR 3, PLAN 1 ; 15 jours-homme par point d'écart.
+**À retenir.** Trois questions devant un niveau affiché : pour **qui**, depuis **quand**, jusqu'à **quand** ?
 
-**On cherche.** L'écart de chaque aire, l'effort total, et la part des aires prioritaires.
+## Exercice 5 — Quel délai annoncer ?
 
-**Raisonnement.** Démonstration directe : on soustrait, on additionne, puis on multiplie par le coût d'un point.
+**Difficulté : 4/5**
 
-**Étape 1, les écarts.** Pour RDM, on soustrait la capacité constatée de la capacité requise :
+Deux fournisseurs estiment votre pièce à 40 semaines. Pour chacun, on connaît le rapport « délai réel divisé par délai prévu » de ses dix derniers programmes, rangé du plus petit au plus grand :
 
-$$3 - 1 = 2$$
+- **Delta** : 0,95 · 1,00 · 1,02 · 1,05 · 1,08 · 1,10 · 1,12 · 1,18 · 1,25 · 1,40.
+- **Epsilon** : 0,96 · 0,98 · 0,99 · 1,00 · 1,01 · 1,02 · 1,03 · 1,04 · 1,06 · 1,09.
 
-De même, EST, MPM et VV donnent $3 - 2 = 1$, PLAN donne $3 - 1 = 2$ et CAR donne $3 - 3 = 0$.
+1. Calculer le rapport moyen de chacun. Qu'en déduire ?
+2. Quel délai faut-il prévoir pour être tranquille dans 8 cas sur 10 ?
+3. Delta propose un prix plus bas de 20 k€. Une semaine de retard vous coûte 5 k€. Le choisir ?
 
-**Étape 2, l'effort.**
+**Solution**
 
-:::: calcul L'effort total et la part prioritaire
+1. Delta : $11{,}15 / 10 = 1{,}115$. Il dépasse en moyenne de 11,5 %. Epsilon : $10{,}18 / 10 = 1{,}018$, soit 1,8 %.
 
-- [3] L'effort est proportionnel à l'écart total : $E = 15 \times \sum \text{écarts}$.
-- [4] On additionne les six écarts : $1 + 2 + 1 + 1 + 0 + 2 = 7$.
-- [2] On multiplie par le coût d'un point :
+2. On prend la huitième valeur de chaque liste, puis on la multiplie par le délai estimé $\hat{d}$ :
 
-  $$E = 15 \times 7 = 105 \text{ jours-homme}$$
+   $$d_{80} = \hat{d} \times r_{(8)}$$
 
-- [4] RDM et PLAN portent $2 + 2 = 4$ points, soit $15 \times 4 = 60$ jours-homme.
-- [4] Leur part vaut $\dfrac{60}{105} = 0{,}571\ldots$
-- [1] Résultat : 105 jours-homme, dont 60 (environ 57 %) pour RDM et PLAN.
+   Delta : $40 \times 1{,}18 = 47{,}2$, soit 48 semaines. Epsilon : $40 \times 1{,}04 = 41{,}6$, soit 42 semaines.
 
-::::
+3. L'écart de prudence est de 6 semaines, soit 30 k€. C'est plus que les 20 k€ gagnés sur le prix. On choisit **Epsilon**, ou on négocie avec Delta une pénalité de retard.
 
-**Étape 3, la vérification par somme.** On additionne les efforts aire par aire :
-
-$$15 + 30 + 15 + 15 + 0 + 30 = 105$$
-
-**Conclusion.** L'effort total vaut 105 jours-homme ; RDM et PLAN, avec 60 jours-homme (57 %), sont à traiter en premier.
-
-:::
-
-```python run
-REQUIRED_LEVEL = 3
-DAYS_PER_POINT = 15
-observed_levels = {"EST": 2, "RDM": 1, "MPM": 2, "VV": 2, "CAR": 3, "PLAN": 1}
-
-gaps = {area: REQUIRED_LEVEL - level for area, level in observed_levels.items()}
-for area, gap in gaps.items():
-    print(f"{area} : écart {gap}, effort {gap * DAYS_PER_POINT} jours-homme")
-total_effort = DAYS_PER_POINT * sum(gaps.values())
-largest_gap = max(gaps.values())
-priority_effort = sum(DAYS_PER_POINT * gap for gap in gaps.values() if gap == largest_gap)
-print(f"effort total : {total_effort} jours-homme")
-priority_share = 100 * priority_effort / total_effort
-print(f"aires prioritaires : {priority_effort} jours-homme, soit {priority_share:.0f} %")
-```
-
-![Dessin 6 : barres horizontales des écarts de capacité pour six aires de pratique : EST 1, RDM 2, MPM 1, VV 1, CAR 0, PLAN 2 ; les barres d'écart 2 (RDM, PLAN) sont en orange et marquent la priorité, les autres en bleu ; l'effort total vaut 105 jours-homme.](img/ex2-gaps.svg)
+![Exercice 5 : rapports délai réel sur délai prévu ; les dix programmes de Delta s'étalent de 0,95 à 1,40, ceux d'Epsilon de 0,96 à 1,09](img/cmmi-ex-delais.svg)
 
 **Sur le graphe.**
 
-- **Barres orange.** RDM et PLAN, écart 2 : $2 \times 2 \times 15 = 60$ jours-homme.
-- **Barres bleues.** EST, MPM et VV, écart 1 : $3 \times 15 = 45$ jours-homme.
-- **Pas de barre.** CAR est déjà au niveau 3.
-- **Interprétation.** $60 / 105 \approx 57\ \%$ : la mise à niveau passe par les exigences et la planification, pas par l'analyse causale.
+- **Points orange.** Delta s'étale loin vers la droite : ses retards sont grands et imprévisibles.
+- **Points verts.** Epsilon reste groupé autour de 1.
+- **Interprétation.** Voilà ce qu'un client achète avec la maturité : une date qu'il peut croire. Dix programmes restent peu, on les complète à chaque livraison.
 
-## Exercice 3 — Faut-il investir dans l'évaluation ? (exercice pivot : décision)
+## Exercice 6 — Une revue vaut-elle son prix ?
+
+**Difficulté : 4/5**
+
+Un programme produit en moyenne 60 erreurs dans ses exigences. Trouvée en essai, une erreur coûte 8 h de correction. Trouvée en revue d'exigences, elle coûte 1 h. Cette revue demande 40 h de préparation et trouve la moitié des erreurs.
+
+1. Calculer le coût total sans revue, puis avec la revue.
+2. On ajoute une revue de conception. Elle coûte 50 h, trouve 60 % des erreurs qui restent, et chacune se corrige en 2 h. Calculer le nouveau total.
+3. Quelle part des erreurs la première revue doit-elle trouver pour être rentable ?
+4. Pourquoi le niveau 3 demande-t-il les mêmes revues dans tous les projets ?
+
+**Solution**
+
+1. Sans revue : $60 \times 8 = 480$ h. Avec la revue, 30 erreurs coûtent 1 h et 30 coûtent 8 h :
+
+   $$40 + 30 \times 1 + 30 \times 8 = 310\ \text{h}$$
+
+2. La deuxième revue trouve $0{,}6 \times 30 = 18$ erreurs ; il en reste 12 pour les essais :
+
+   $$40 + 30 + 50 + 18 \times 2 + 12 \times 8 = 252\ \text{h}$$
+
+   On gagne encore 58 h.
+
+3. On note $N$ le nombre d'erreurs, $x$ la part trouvée, $R$ le coût de la revue, $a$ et $b$ les coûts de correction tôt et tard. La revue est rentable si elle évite plus qu'elle ne coûte :
+
+   $$N \, x \, (b - a) > R$$
+
+   Donc $x > \dfrac{40}{60 \times 7} \approx 9{,}5$ %.
+
+4. Pour deux raisons. Le gain ne dépend plus du chef de projet. Et les nombres se comparent : on sait quelle revue trouve quoi, et on peut l'améliorer.
+
+![Exercice 6 : heures passées à corriger les erreurs, 480 sans revue, 310 avec une revue d'exigences, 252 avec une revue de conception en plus](img/cmmi-ex-revues.svg)
+
+**Sur le graphe.**
+
+- **Partie rouge.** Les corrections en essai : 480 h, puis 240 h, puis 96 h.
+- **Partie bleue.** Les revues et les corrections faites tôt. Elle grandit moins vite que la rouge ne baisse.
+- **Interprétation.** La deuxième revue rapporte moins que la première. On s'arrête quand une revue coûte plus que ce qu'elle évite.
+
+## Exercice 7 — Faut-il investir dans l'évaluation ? (exercice pivot : décision)
+
+**Difficulté : 5/5**
 
 AéroParts est au niveau 2 et peut tenter le benchmark appraisal : coût 85 k€, trois mois de délai. On suppose que l'évaluation réussit.
 
@@ -537,6 +691,8 @@ L'appel d'offres exige le niveau 3. La marge espérée est de 1 200 k€, la pro
 1. Calculez l'espérance de gain (EMV, *expected monetary value*) de chaque option.
 2. Calculez la probabilité de gain en dessous de laquelle l'évaluation n'est plus rentable.
 3. Décidez, et testez la robustesse de la décision.
+
+**Rappel.** [PMBOK](../fil-1-predictif/pmbok.md) : la valeur monétaire espérée multiplie un montant par sa probabilité. Ici, elle sert pour un gain.
 
 **Solution**
 
@@ -553,6 +709,10 @@ L'appel d'offres exige le niveau 3. La marge espérée est de 1 200 k€, la pro
 **On cherche.** Les trois EMV, le seuil $p^{*}$ qui annule $\text{EMV}_A$, et l'EMV de A pour $p = 0{,}20$.
 
 **Raisonnement.** Raisonnement par disjonction de cas : on calcule l'espérance de chacune des trois options, qui couvrent tous les choix possibles.
+
+**La formule.** On note $p$ la probabilité de gain, $M$ la marge, $C$ les coûts certains et $E$ l'EMV. Le seuil $p^{*}$ annule $E$ : on ajoute $C$, puis on divise par $M$, qui est positif.
+
+$$E = p \times M - C \qquad p^{*} = \frac{C}{M}$$
 
 **Cas A, évaluation puis offre.** Les coûts sont certains, la marge est pondérée par sa probabilité :
 
@@ -580,11 +740,7 @@ $$\text{EMV}_B = -30 \text{ k€}$$
 
 $$\text{EMV}_C = 0 \text{ k€}$$
 
-**Le seuil de rentabilité.** On cherche $p^{*}$ tel que $p^{*} \times 1\,200 - 115 = 0$. On ajoute 115 aux deux membres :
-
-$$p^{*} \times 1\,200 = 115$$
-
-On divise les deux membres par 1 200, qui est positif :
+**Le seuil de rentabilité.** On remplace dans la formule du seuil :
 
 $$p^{*} = \frac{115}{1\,200} \approx 0{,}096$$
 
@@ -615,7 +771,7 @@ print(f"seuil p* = {break_even:.3f}, soit {100 * break_even:.1f} %")
 print(f"EMV A avec p = 0,20 : {PRUDENT_PROBABILITY * MARGIN - total_cost:.0f} k€")
 ```
 
-![Dessin 7 : arbre de décision de l'exercice 3, le nœud « Tenter l'AO ? » porte trois branches. Faire l'appraisal (coût 115 k€) mène à un nœud chance d'espérance 605 k€ avec Gagné p = 0,60 : +1 200 k€ et Perdu p = 0,40 : 0 k€ ; répondre sans niveau 3 mène à −30 k€ ; renoncer à 0 k€.](img/ex3-arbre.svg)
+![Dessin 7 : arbre de décision de l'exercice 7, le nœud « Tenter l'AO ? » porte trois branches. Faire l'appraisal (coût 115 k€) mène à un nœud chance d'espérance 605 k€ avec Gagné p = 0,60 : +1 200 k€ et Perdu p = 0,40 : 0 k€ ; répondre sans niveau 3 mène à −30 k€ ; renoncer à 0 k€.](img/ex3-arbre.svg)
 
 **Sur le graphe.**
 
@@ -625,6 +781,26 @@ print(f"EMV A avec p = 0,20 : {PRUDENT_PROBABILITY * MARGIN - total_cost:.0f} k�
 - **Interprétation.** L'évaluation n'est pas un coût de conformité : c'est le prix d'entrée d'un marché dont la marge fait le reste.
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Une équipe excellente travaille dans une organisation de niveau 1. Le client peut-il compter sur le niveau 3 ?
+2. Un projet prévu pour 20 semaines en a pris 25. Quelle est son erreur, en pourcentage du délai prévu ?
+3. Un fournisseur dit : « nous avons été évalués niveau 3 en 2020 ». Que demander ?
+4. L'OTD passe de 64 % à 81 % juste après un changement de définition. Faut-il se réjouir ?
+5. Cette question vient du cours Lean Six Sigma. Une machine a $\text{Cp} = 0{,}8$ et $\text{Cpk} = 0{,}8$. Un réglage suffit-il ?
+
+**Solution**
+
+1. **Non.** Le niveau de maturité note toute l'organisation. À revoir : [Capacité ou maturité](#capacite-ou-maturite-deux-mesures-differentes).
+2. **25 %.** $(25 - 20)/20 = 0{,}25$. À revoir : [l'exemple travaillé](#exemple-travaille).
+3. **Une évaluation en cours de validité.** Un benchmark vaut trois ans. À revoir : [L'évaluation](#l-evaluation-de-scampi-au-benchmark-appraisal).
+4. **Non.** Aucune livraison n'est arrivée plus tôt. À revoir : le piège n°3 dans [Pièges classiques](#pieges-classiques).
+5. **Non.** Elle est centrée mais trop dispersée. À revoir : [Lean Six Sigma](lean-six-sigma.md).
+
+## L'essentiel
 
 - La maturité note l'organisation, la capacité note une aire de pratique ; une seule aire en retard bloque le niveau de maturité.
 
@@ -646,6 +822,8 @@ print(f"EMV A avec p = 0,20 : {PRUDENT_PROBABILITY * MARGIN - total_cost:.0f} k�
 
   - $\boldsymbol{p^{*} = \frac{\text{coût total}}{\text{marge}}}$
 
+- Image mentale : un restaurant. Au niveau 1, le plat dépend du cuisinier du jour. Au niveau 3, la recette est la même dans toutes les salles.
+
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
@@ -655,16 +833,23 @@ print(f"EMV A avec p = 0,20 : {PRUDENT_PROBABILITY * MARGIN - total_cost:.0f} k�
 | Distinguer capacité et maturité | Capacité 0 à 3 par aire ; maturité 0 à 5 pour l'organisation | Capacité ou maturité |
 | Préparer une évaluation opposable | Benchmark appraisal (ex-SCAMPI A) : preuves et entretiens, validité 3 ans | L'évaluation |
 | Détecter un niveau papier | Croiser l'OTD et la MAPE de terrain avec le niveau affiché | Les critiques |
-| Mesurer la prévisibilité d'un fournisseur | MAPE et biais des écarts d'estimation | Exercice 1 |
+| Mesurer la prévisibilité d'un fournisseur | MAPE et biais des écarts d'estimation | Exercice 3 |
 | Prioriser l'effort d'avant-évaluation | Écart = requis − constaté, effort = écart × coût d'un point | Exercice 2 |
-| Chiffrer la décision de se qualifier | EMV = p × marge − coût ; seuil p* = coût / marge | Exercice 3 |
+| Vérifier un niveau annoncé | Périmètre évalué, date, fin de validité | Exercice 4 |
+| Annoncer un délai tenu 8 fois sur 10 | Délai estimé × huitième rapport réel / prévu sur dix | Exercice 5 |
+| Savoir si une revue est rentable | Erreurs trouvées × (coût tard − coût tôt) > coût de la revue | Exercice 6 |
+| Chiffrer la décision de se qualifier | EMV = p × marge − coût ; seuil p* = coût / marge | Exercice 7 |
 
 # Ressources et liens
 
-- [Niveaux de maturité et de capacité, CMMI Institute (ISACA)](https://cmmiinstitute.com/learning/appraisals/levels)
-- [Types d'évaluation CMMI : benchmark, sustainment, evaluation, CMMI Institute (ISACA)](https://cmmiinstitute.com/learning/appraisals/types)
-- [CMMI maturity levels explained (YouTube)](https://www.youtube.com/results?search_query=CMMI+maturity+levels+explained)
-- [CMMI benchmark appraisal (YouTube)](https://www.youtube.com/results?search_query=CMMI+benchmark+appraisal+explained)
-- [CMMI et appels d'offres aéronautiques (YouTube)](https://www.youtube.com/results?search_query=CMMI+niveau+3+a%C3%A9ronautique+appels+d%27offres)
+## Sources du cours
+
+- [CMMI Institute (ISACA), *Levels of Capability and Performance* (en anglais)](https://cmmiinstitute.com/learning/appraisals/levels) : niveaux de capacité 0 à 3 et niveaux de maturité 0 à 5.
+- [CMMI Institute (ISACA), *Types of CMMI Appraisals* (en anglais)](https://cmmiinstitute.com/learning/appraisals/types) : benchmark, sustainment, evaluation, validité et équipe.
+
+## Vidéos et liens
+
+- [CMMI Institute (ISACA), présentation du modèle (en anglais)](https://cmmiinstitute.com/cmmi)
+- [Programme du BUT Génie mécanique et productique, annexe 10 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

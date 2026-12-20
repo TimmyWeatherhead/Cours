@@ -13,6 +13,20 @@ resume: Le cadre Scrum complet — responsabilités, événements, artefacts —
 >
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (conduite de projet) ; référentiel du métier : Guide Scrum (K. Schwaber et J. Sutherland, novembre 2020)
 
+**À la fin de ce cours, vous saurez :**
+
+- dire qui décide de quoi dans une équipe Scrum (exercice 1) ;
+- prévoir la fin d'un projet avec la vélocité (exercices 2 et 6) ;
+- compter seulement le travail fini (exercice 3) ;
+- ordonner un backlog et réagir à un retard en cours de sprint (exercices 4 et 5) ;
+- reconnaître un faux Scrum et le corriger (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la méthode représente
 
 ## Le problème que Scrum résout
@@ -23,7 +37,7 @@ En prédictif, le cahier des charges est signé, l'équipe travaille six mois, e
 
 L'échec n'est pas technique, il est organisationnel : **le retour d'expérience arrive trop tard pour servir**.
 
-Le fil 2 a montré, avec le [MVP et la PoC](mvp-poc.md), qu'on peut prouver la valeur sur un petit périmètre avant d'investir. Scrum transforme cette idée en rythme permanent :
+Le fil 2 a montré, avec le [produit minimum viable (MVP) et la preuve de concept (PoC)](mvp-poc.md), qu'on peut prouver la valeur sur un petit périmètre avant d'investir. Scrum transforme cette idée en rythme permanent :
 
 - on livre un **incrément** utilisable toutes les deux semaines ;
 - le client revoit l'ordre des priorités à chaque cycle ;
@@ -89,7 +103,7 @@ Un point de situation prédictif peut annoncer « 70 % fait ». En Scrum, il n'y
 
 Cette règle rend la vélocité, le burndown et les prévisions honnêtes. Elle distingue aussi un incrément d'une démonstration : un code non testé, non relu, non déployé n'est pas un progrès, c'est une dette.
 
-> **À retenir** : Scrum ne rend pas le travail plus rapide, il rend le retour d'expérience plus fréquent : un incrément Terminé toutes les deux semaines, discuté avec le client, et un plan qui en tient compte.
+> **À retenir** : Scrum rend le retour d'expérience plus fréquent. Toutes les deux semaines, un incrément Terminé est discuté avec le client, et le plan en tient compte.
 
 ::: facile
 Une tâche est finie, ou elle reste à faire.
@@ -141,7 +155,7 @@ La **Definition of Done** (DoD) est une liste de contrôle commune à toute l'é
 
 La règle prévient l'échec « c'est fini, sauf les tests » : un projet où 90 % des stories sont « finies à 80 % » n'a rien fini du tout.
 
-La DoD est une **porte**. D'après le Guide Scrum, un élément qui ne la passe pas ne peut ni être livré, ni être présenté en Sprint Review : il **retourne au backlog produit**, et ses points ne comptent nulle part.
+La DoD est une **porte**. D'après le Guide Scrum, un élément qui ne la passe pas ne peut ni être livré, ni être présenté en Sprint Review. Il **retourne au backlog produit**, et ses points ne comptent nulle part.
 
 **Sur le schéma.**
 
@@ -252,7 +266,7 @@ flowchart TB
     S --> SF["SAFe<br/>plusieurs équipes, à l'échelle"]
 ```
 
-Scrum prolonge le [MVP](mvp-poc.md) : le MVP prouve la valeur une fois, sur un périmètre réduit ; Scrum répète la manœuvre toutes les deux semaines, avec un client qui revoit le backlog à chaque Review.
+Scrum prolonge le [MVP](mvp-poc.md). Le MVP prouve la valeur une fois, sur un périmètre réduit. Scrum répète la manœuvre toutes les deux semaines, avec un client qui revoit le backlog à chaque Review.
 
 C'est le premier maillon « organisé » du fil 2 : avant Scrum, on apprend à livrer petit ; avec Scrum, on apprend à **livrer petit en équipe, à cadence fixe, avec des mesures**.
 
@@ -262,7 +276,7 @@ Les maillons suivants lèvent les limites de ce chapitre :
 - **entre les deux** : [Scrumban](scrumban.md) garde la cadence Scrum et ajoute les limites de WIP de Kanban ;
 - **plusieurs équipes sur un même produit** : [SAFe](safe.md) aligne 5 à 12 équipes agiles dans un même train (*Agile Release Train*).
 
-Scrum brille quand les besoins bougent et qu'un client arbitre. Il trébuche quand le travail est un flux continu, quand le périmètre est gelé par contrat (exercice 3), ou quand personne ne peut réellement tenir la responsabilité de Product Owner.
+Scrum brille quand les besoins bougent et qu'un client arbitre. Il trébuche quand le travail est un flux continu, quand le périmètre est gelé par contrat (exercice 7), ou quand personne ne peut réellement tenir la responsabilité de Product Owner.
 
 # Exemple travaillé
 
@@ -296,7 +310,7 @@ Le total vaut $8 + 13 + 5 + 3 + 5 = 34$ points, ni plus ni moins que sa vélocit
 - **Résultat.** $r = 7$ points de retard ; $v = 4{,}8$ points par jour, contre $3{,}4$ prévus.
 - **Interprétation.** Le rythme requis n'est atteignable que si l'obstacle tombe vite : le Daily Scrum doit trouver la cause aujourd'hui.
 
-Le Daily Scrum identifie la cause : US4 (workflow, 13 points) est bloquée faute d'accès à l'annuaire LDAP. Le Scrum Master obtient l'accès en 24 h.
+Le Daily Scrum identifie la cause : US4 (workflow, 13 points) est bloquée faute d'accès à l'annuaire de l'entreprise (LDAP). Le Scrum Master obtient l'accès en 24 h.
 
 **Sur le graphe.**
 
@@ -344,11 +358,11 @@ print(f"Nouvelle vélocité moyenne : {new_mean:.0f} points")
 
 # Pièges classiques
 
-> **Piège classique** : le « Scrum de nom seulement » (Water-Scrum-Fall). L'organisation fait des sprints, mais le cahier des charges est gelé avant, la recette est confiée à une équipe séparée en fin de parcours, et la mise en production a lieu une fois par an.
+> **Piège classique** : le « Scrum de nom seulement » (Water-Scrum-Fall). L'organisation fait des sprints, mais le cahier des charges est gelé avant. La recette est confiée à une équipe séparée en fin de parcours, et la mise en production a lieu une fois par an.
 >
 > Contre-exemple : le sprint 1 se termine le 12 avril, l'application n'arrive en production que le 15 décembre, soit 247 jours d'attente. La recette découvre alors 45 points à refaire sur 190 produits : $45 / 190 \approx 24\ \%$ du travail perdu.
 >
-> Détection : mesurez le délai entre « Terminé » et « en production ». S'il se compte en mois, vous êtes en Water-Scrum-Fall, même si tous les événements Scrum ont lieu (exercice 3).
+> Détection : mesurez le délai entre « Terminé » et « en production ». S'il se compte en mois, vous êtes en Water-Scrum-Fall, même si tous les événements Scrum ont lieu (exercice 7).
 
 > **Piège n°2** : la vélocité devenue objectif. Un manager exige « +10 % de vélocité par trimestre », soit une cible de $34 \times 1{,}10 \approx 37{,}4$ points.
 >
@@ -366,7 +380,66 @@ print(f"Nouvelle vélocité moyenne : {new_mean:.0f} points")
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Compter la vélocité sans tricher
+## Exercice 1 — Qui décide ?
+
+**Difficulté : 1/5**
+
+Six situations se présentent pendant un sprint de l'application congés :
+
+- **a.** Choisir si l'export des soldes passe avant les statistiques.
+- **b.** Dire que la story « notification » vaut 3 points.
+- **c.** Obtenir un accès au serveur, bloqué depuis deux jours.
+- **d.** Choisir comment organiser le code de l'écran de demande.
+- **e.** Annuler le sprint : une nouvelle loi rend son objectif inutile.
+- **f.** Ramener à 15 minutes un Daily Scrum qui en dure 40.
+
+Pour chacune, dire qui est responsable : Product Owner, Scrum Master ou Developers.
+
+**Solution**
+
+| Situation | Responsable | Pourquoi |
+|---|---|---|
+| a | Product Owner | il ordonne le backlog produit |
+| b | Developers | ceux qui font le travail l'estiment |
+| c | Scrum Master | il fait lever les obstacles |
+| d | Developers | ils décident comment travailler |
+| e | Product Owner | le Guide Scrum lui réserve l'annulation d'un sprint |
+| f | Scrum Master | il veille à la durée des événements |
+
+**À retenir.** Le Product Owner répond à « quoi d'abord ? », les Developers à « comment ? », et le Scrum Master à « qu'est-ce qui nous gêne ? ».
+
+## Exercice 2 — Tenir la date avec la vélocité
+
+**Difficulté : 2/5**
+
+Une équipe refait l'intranet d'un hôpital. Ses quatre derniers sprints ont terminé 28, 24, 32 et 28 points. Il reste 150 points. Un sprint dure 2 semaines, et l'ouverture est prévue dans 10 semaines.
+
+1. Calculer la vélocité moyenne.
+2. Combien de sprints faut-il, et combien de semaines ?
+3. Combien de points l'équipe peut-elle finir avant l'ouverture ?
+4. Que proposer au Product Owner ?
+
+**Solution**
+
+1. $\bar{V} = \dfrac{28 + 24 + 32 + 28}{4} = 28$ points par sprint.
+
+2. $150 / 28 \approx 5{,}4$. Un sprint commencé compte en entier : il en faut **6**, soit 12 semaines.
+
+3. 10 semaines font 5 sprints, donc $5 \times 28 = 140$ points.
+
+4. Il manque 10 points. On les retire en bas du backlog, ou l'on ouvre deux semaines plus tard. C'est au Product Owner de choisir, et il peut le faire dès aujourd'hui.
+
+![Exercice 2 : le reste à faire descend de 28 points par sprint ; à l'ouverture, après 5 sprints, il reste encore 10 points](img/scrum-ex-prevision.svg)
+
+**Sur le graphe.**
+
+- **Barres bleues.** Le reste à faire au début, puis à la fin de chaque sprint.
+- **Trait rouge.** La date d'ouverture, après 5 sprints.
+- **Interprétation.** Le dépassement est petit, et il se voit 10 semaines à l'avance. Retirer 10 points sur 150 ne change presque rien pour les utilisateurs.
+
+## Exercice 3 — Compter la vélocité sans tricher
+
+**Difficulté : 3/5**
 
 Au sprint 8 de l'application congés, l'équipe a travaillé sur quatre stories :
 
@@ -431,7 +504,7 @@ On corrige C au sprint 9, où elle remonte en tête du backlog produit, et on ne
 
 ::::
 
-**Conclusion.** La vélocité honnête du sprint 8 vaut 13 points ; la moyenne honnête 29,25 points annonce 5 sprints, la moyenne gonflée 33,25 points en annonce 4 : 2 semaines promises à tort.
+**Conclusion.** La vélocité honnête du sprint 8 vaut 13 points. La moyenne honnête, 29,25 points, annonce 5 sprints. La moyenne gonflée, 33,25 points, en annonce 4 : ce sont 2 semaines promises à tort.
 
 :::
 
@@ -468,7 +541,47 @@ print(f"Écart : {gap} sprint, soit {gap * WEEKS_PER_SPRINT} semaines")
 - **Barre en pointillé orange.** Un chiffre qui n'existe pas, 29 points : il fait passer la moyenne de 29,25 (ligne grise) à 33,25 (ligne orange).
 - **Interprétation.** Chaque point de moyenne gagné ainsi achète une promesse de livraison que les sprints suivants ne tiendront pas.
 
-## Exercice 2 — Réagir à un burndown à mi-sprint
+## Exercice 4 — Remplir deux sprints dans le bon ordre
+
+**Difficulté : 3/5**
+
+Le Product Owner donne une **valeur** à chaque story, de 0 à 40. L'équipe donne la taille en points. Elle termine environ 20 points par sprint.
+
+| Story | Valeur | Points | Remarque |
+|---|---|---|---|
+| A, demande en ligne | 40 | 8 | |
+| B, validation par le chef | 30 | 5 | |
+| C, rappel par courriel | 24 | 3 | a besoin de F |
+| D, planning d'équipe | 39 | 13 | |
+| E, export du solde | 10 | 2 | |
+| F, carnet d'adresses | 0 | 5 | invisible pour l'utilisateur |
+
+1. Calculer la valeur par point de A, B, C, D et E, puis les classer.
+2. Pourquoi ne peut-on pas commencer par C ?
+3. Remplir le premier sprint, sans dépasser 20 points.
+4. Que fait-on au deuxième sprint ?
+
+**Solution**
+
+1. On divise la valeur par les points : C vaut 8, B vaut 6, A et E valent 5, et D vaut 3.
+
+2. C ne marche pas sans F. Le vrai prix de C est donc $3 + 5 = 8$ points pour une valeur de 24, soit 3 par point. C n'est plus en tête.
+
+3. On prend B, A et E : $5 + 8 + 2 = 15$ points, pour une valeur de 80. Il reste 5 points de place, exactement la taille de F. F ne rapporte rien tout de suite, mais débloque C.
+
+4. On prend C, puis D : $3 + 13 = 16$ points, pour une valeur de $24 + 39 = 63$. Les 4 points de marge absorbent un imprévu.
+
+![Exercice 4 : le premier sprint contient B, A, E et F pour 20 points et une valeur de 80 ; le deuxième contient C et D pour 16 points et une valeur de 63](img/scrum-ex-ordre.svg)
+
+**Sur le schéma.**
+
+- **Case grise F.** Elle n'a pas de valeur propre, et elle passe pourtant avant D.
+- **Flèche.** C dépend de F : les deux ne peuvent pas être inversées.
+- **Interprétation.** Le calcul « valeur par point » donne un premier ordre. Les dépendances le corrigent, et le Product Owner tranche.
+
+## Exercice 5 — Réagir à un burndown à mi-sprint
+
+**Difficulté : 4/5**
 
 Le sprint 9 dure 10 jours ouvrés et contient 40 points. Les relevés du soir sont : J0 : 40, J1 : 40, J2 : 36, J3 : 33, J4 : 33, J5 : 30, J6 : 26, J7 : 26. Le rythme maximal observé depuis J0 est de 4 points brûlés en un jour.
 
@@ -562,7 +675,43 @@ print(f"Rythme requis avec découpe : {new_rate:.1f} points par jour".replace(".
 - **Trait vert pointillé.** Une pente d'environ 3,3 points par jour, qui touche 0 à J10.
 - **Interprétation.** La cause première est le plan : 40 points engagés pour une vélocité moyenne de 29,25, soit $40 - 29{,}25 = 10{,}75$ points de trop.
 
-## Exercice 3 — Détecter et traiter un Water-Scrum-Fall (exercice pivot : décision)
+## Exercice 6 — Donner une fourchette, pas une date
+
+**Difficulté : 4/5**
+
+Une équipe a terminé 26, 38, 30, 34, 28 et 36 points en six sprints. Il reste 192 points. À chaque sprint, les utilisateurs demandent en moyenne 4 points de plus.
+
+1. Calculer la vélocité moyenne. Combien de sprints annonce-t-elle, sans compter les nouvelles demandes ?
+2. Le reste baisse de $V$ points et monte de $a$ points à chaque sprint. Exprimer le nombre de sprints $N$ en fonction du reste $B$.
+3. Recalculer $N$ avec les nouvelles demandes.
+4. Calculer $N$ avec la moyenne des trois sprints les plus faibles, puis des trois plus forts.
+5. Que dire au client ?
+
+**Solution**
+
+1. $\bar{V} = 192 / 6 = 32$ points. On annonce $192 / 32 = 6$ sprints.
+
+2. Après $n$ sprints, il reste $B + a\,n - V\,n$ points. Le projet est fini quand ce reste est nul :
+
+   $$N = \frac{B}{V - a}$$
+
+3. $N = \dfrac{192}{32 - 4} \approx 6{,}9$, donc **7 sprints**.
+
+4. Les trois plus faibles, 26, 28 et 30, donnent une moyenne de 28 : $N = 192 / 24 = 8$ sprints. Les trois plus forts, 34, 36 et 38, donnent 36 : $N = 192 / 32 = 6$ sprints.
+
+5. « Entre 6 et 8 sprints, 7 le plus probable. » Si la date doit être sûre, on annonce 8 sprints, ou l'on convient qu'une demande ajoutée en retire une autre de même taille.
+
+![Exercice 6 : trois droites partent de 192 points et atteignent zéro après 6, 6,9 et 8 sprints selon la vélocité](img/scrum-ex-fourchette.svg)
+
+**Sur le graphe.**
+
+- **Droite verte, droite rouge.** Les cas favorable et défavorable.
+- **Écart sur l'axe.** Deux sprints, soit un mois d'incertitude.
+- **Interprétation.** La promesse de départ, 6 sprints, est en réalité le cas le plus favorable. Oublier les demandes nouvelles fait promettre trop tôt.
+
+## Exercice 7 — Détecter et traiter un Water-Scrum-Fall (exercice pivot : décision)
+
+**Difficulté : 5/5**
 
 Un prestataire développe l'application congés pour la DRH « en Scrum ». Faits relevés :
 
@@ -576,6 +725,8 @@ Un prestataire développe l'application congés pour la DRH « en Scrum ». Fait
 2. Quel est le délai entre « Terminé » (fin du sprint 1) et « en production » ?
 3. Quelle fraction du travail produit est perdue en reprise ?
 4. **Décision** : quels sont les trois premiers changements à imposer, et dans quel ordre ?
+
+**Rappel.** [Cycle de vie d'un projet](../fil-1-predictif/cycle-de-vie.md) : plus une erreur est découverte tard, plus elle coûte cher à corriger. Servez-vous-en pour la question 3.
 
 **Solution**
 
@@ -591,7 +742,7 @@ Un prestataire développe l'application congés pour la DRH « en Scrum ». Fait
 - **(b) La DRH à chaque Sprint Review**, avec le pouvoir de reclasser le backlog : le retour d'expérience redevient bimensuel.
 - **(c) Dégeler le backlog** : les $214 - 190 = 24$ points restants sont réordonnés par la valeur, et l'on renonce à ce qui ne vaut plus rien.
 
-Les sprints, eux, restent : ce n'est pas le rythme qui manquait, c'est la boucle de valeur.
+Les sprints, eux, restent : le rythme était bon, il manquait la boucle de valeur.
 
 ::: demonstration
 
@@ -601,25 +752,17 @@ Les sprints, eux, restent : ce n'est pas le rythme qui manquait, c'est la boucle
 
 **Raisonnement.** Démonstration directe : on compte les jours, puis on forme les rapports demandés.
 
-Le délai additionne les jours restants d'avril et les mois complets jusqu'au 15 décembre :
+On note $t_1$ la fin du sprint 1, $t_2$ la mise en production et $S$ la durée d'un sprint. Le cahier des charges compte $Q$ points, l'équipe en produit $P$ et en refait $P_r$. Les quatre grandeurs cherchées sont :
+
+$$d = t_2 - t_1 \qquad r = \frac{P_r}{P} \qquad g = \frac{d}{S} \qquad R = Q - P$$
+
+On compte les jours : 18 en avril, puis mai à novembre, puis 15 en décembre.
 
 $$d = 18 + 31 + 30 + 31 + 31 + 30 + 31 + 30 + 15 = 247 \text{ jours}$$
 
-Un mois moyen compte environ 30,4 jours, d'où la durée en mois :
+Un mois moyen compte environ 30,4 jours, donc le délai vaut environ 8,1 mois. Les trois autres grandeurs valent :
 
-$$\frac{247}{30{,}4} \approx 8{,}1 \text{ mois}$$
-
-La part de reprise est le rapport des points refaits aux points produits :
-
-$$\frac{45}{190} \approx 0{,}237$$
-
-Avec une production par sprint, le délai est au plus de 14 jours ; le rapport des délais vaut :
-
-$$\frac{247}{14} \approx 17{,}6$$
-
-Le backlog non encore produit vaut :
-
-$$214 - 190 = 24 \text{ points}$$
+$$r = \frac{45}{190} \approx 0{,}237 \qquad g = \frac{247}{14} \approx 17{,}6 \qquad R = 214 - 190 = 24$$
 
 **Conclusion.** Le délai « Terminé → production » vaut 247 jours, environ 8 mois ; 24 % du travail est refait ; une production par sprint divise le délai par environ 17,6, et 24 points restent à réordonner.
 
@@ -658,6 +801,26 @@ print(f"Points restants à réordonner : {left_points}")
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Deux directeurs demandent deux fonctions différentes. Qui choisit celle qui passe en premier ?
+2. Une story de 8 points est codée, mais ses tests ne sont pas faits. Combien de points compte-t-elle ?
+3. Il reste 100 points et la vélocité moyenne est de 30. Combien de sprints faut-il ?
+4. Un sprint compte 40 points et 10 jours. Au soir du jour 5, il reste 28 points. Quel est le retard, et quel rythme faut-il tenir ?
+5. Cette question vient du cours précédent. Que cherche-t-on à apprendre avec un MVP, et que cherche-t-on avec une PoC ?
+
+**Solution**
+
+1. **Le Product Owner.** Il est seul responsable de l'ordre du backlog. À revoir : [Trois responsabilités, une seule équipe](#trois-responsabilites-une-seule-equipe).
+2. **Zéro.** Elle ne passe pas la Definition of Done. À revoir : [La Definition of Done](#la-definition-of-done).
+3. **4 sprints.** $100 / 30 \approx 3{,}3$, et un sprint commencé compte en entier. À revoir : l'étape 1 de l'[exemple travaillé](#exemple-travaille).
+4. **8 points de retard et 5,6 points par jour.** Il devrait rester 20 points, et $28 / 5 = 5{,}6$. À revoir : [Le burndown de sprint](#le-burndown-de-sprint).
+5. **Le MVP dit si les gens s'en servent, la PoC dit si c'est faisable.** À revoir : [MVP et PoC](mvp-poc.md).
+
+## L'essentiel
+
 - L'incrément est la seule mesure : un élément est Terminé (DoD) ou ne compte pas.
 
   - $\boldsymbol{V = \sum \text{points Terminés (conformes à la DoD) dans le sprint}}$
@@ -682,26 +845,32 @@ print(f"Points restants à réordonner : {left_points}")
 
   - $\boldsymbol{d = t_{\text{production}} - t_{\text{Terminé}} \leq \text{durée d'un sprint}}$
 
+- Image mentale : le cuisinier qui goûte le plat toutes les cinq minutes, au lieu d'attendre le service.
+
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Organiser l'équipe | 3 responsabilités, le client passe par le Product Owner (dessin 2) | Trois responsabilités, une seule équipe |
-| Trier ce qu'on fait en premier | Backlog produit unique, strictement ordonné (dessin 3) | Le backlog produit ordonné |
+| Organiser l'équipe | 3 responsabilités, le client passe par le Product Owner | Trois responsabilités, exercice 1 |
+| Trier ce qu'on fait en premier | Valeur divisée par les points, corrigée par les dépendances | Le backlog produit ordonné, exercice 4 |
 | Définir « fini » sans discuter | Definition of Done, porte à cases à cocher | La Definition of Done |
-| Planifier un sprint réaliste | Vélocité moyenne et capacité : 34 points pour 300 h | La vélocité |
-| Prévoir la fin du projet | nombre de sprints $N = \lceil \text{backlog} / \bar{V} \rceil$ : points restants divisés par la vélocité moyenne, arrondi au sprint supérieur | Exemple travaillé |
-| Voir si le sprint tient | Burndown, écart réel − idéal : 7 points à J5 | Exemple travaillé |
-| Réagir à un retard | Rythme requis comparé au maximum observé, sinon découpe | Exercice 2 |
-| Reprendre un faux Scrum | Délai « Terminé → production », Water-Scrum-Fall | Piège classique, exercice 3 |
+| Planifier un sprint réaliste | Pas plus de points que la vélocité moyenne, contrôlée par la capacité en heures | La vélocité |
+| Prévoir la fin du projet | nombre de sprints $N = \lceil \text{backlog} / \bar{V} \rceil$ : points restants divisés par la vélocité moyenne, arrondi au sprint supérieur | Exemple travaillé, exercice 2 |
+| Annoncer une fin réaliste | $N = B / (V - a)$, avec les sprints faibles puis les forts ; $a$ : points ajoutés par sprint | Exercice 6 |
+| Voir si le sprint tient | Burndown : reste réel moins reste idéal, chaque soir | Le burndown de sprint |
+| Réagir à un retard | Rythme requis comparé au maximum observé, sinon découpe | Exercice 5 |
+| Reprendre un faux Scrum | Délai « Terminé → production », Water-Scrum-Fall | Piège classique, exercice 7 |
 | Choisir un autre cadre | Flux continu : [Kanban](kanban.md) ; plusieurs équipes : [SAFe](safe.md) | Le lien dans le fil rouge |
 
 # Ressources et liens
 
-- [Le Guide Scrum 2020 (scrumguides.org, en français)](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-French.pdf)
-- [Scrum Guide 2020 expliqué en français (YouTube)](https://www.youtube.com/results?search_query=scrum+guide+2020+expliqu%C3%A9+fran%C3%A7ais)
-- [La vélocité et les story points en pratique (YouTube)](https://www.youtube.com/results?search_query=v%C3%A9locit%C3%A9+scrum+story+points+estimation)
-- [Lire un burndown chart de sprint (YouTube)](https://www.youtube.com/results?search_query=burndown+chart+scrum+sprint+explication)
-- [Water-Scrum-Fall : le faux agile (YouTube)](https://www.youtube.com/results?search_query=water+scrum+fall+agile+anti+pattern)
+## Sources du cours
+
+- [Ken Schwaber et Jeff Sutherland, *Le Guide Scrum*, novembre 2020 (PDF, en français)](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-French.pdf) : responsabilités, événements, durées maximales, artefacts, Definition of Done. Les story points, la vélocité et le burndown n'y sont pas : ce sont des usages d'équipe.
+
+## Vidéos et liens
+
+- [Le Guide Scrum et ses traductions (scrumguides.org)](https://scrumguides.org/)
+- [Programme du BUT Génie mécanique et productique, annexe 10 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

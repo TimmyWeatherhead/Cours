@@ -6,7 +6,7 @@
   <!-- Axes du panneau 1 -->
   <line x1="90" y1="90" x2="90" y2="380" stroke="#6b7280" stroke-width="2"/>
   <line x1="90" y1="380" x2="560" y2="380" stroke="#6b7280" stroke-width="2"/>
-  <text transform="rotate(-90 48 235)" x="48" y="235" text-anchor="middle" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">coût d'un cycle (JH)</text>
+  <text x="60" y="78" text-anchor="start" font-size="12" fill="#6b7280" stroke="#fff" stroke-width="4" paint-order="stroke">coût d'un cycle (JH)</text>
 
   <!-- Courbe -->
   <path d="M 150 371 C 220 368 250 362 290 358 C 340 352 380 330 430 293 C 470 263 505 190 540 90" fill="none" stroke="#2563eb" stroke-width="2.5"/>

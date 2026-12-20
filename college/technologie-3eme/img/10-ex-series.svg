@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 7 : cinq séries de 50 cartons après la correction</title>
+  <rect x="4" y="4" width="912" height="422" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : cinq séries de 50 cartons après la correction</text>
+  <polyline points="80.0,360.0 880.0,360.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="364.0" font-size="12.5" fill="#6b7280" text-anchor="end">488</text>
+  <polyline points="80.0,322.7 880.0,322.7" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="326.7" font-size="12.5" fill="#6b7280" text-anchor="end">490</text>
+  <polyline points="80.0,285.3 880.0,285.3" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="289.3" font-size="12.5" fill="#6b7280" text-anchor="end">492</text>
+  <polyline points="80.0,248.0 880.0,248.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="252.0" font-size="12.5" fill="#6b7280" text-anchor="end">494</text>
+  <polyline points="80.0,210.7 880.0,210.7" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="214.7" font-size="12.5" fill="#6b7280" text-anchor="end">496</text>
+  <polyline points="80.0,173.3 880.0,173.3" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="177.3" font-size="12.5" fill="#6b7280" text-anchor="end">498</text>
+  <polyline points="80.0,136.0 880.0,136.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="140.0" font-size="12.5" fill="#6b7280" text-anchor="end">500</text>
+  <polyline points="80.0,98.7 880.0,98.7" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="102.7" font-size="12.5" fill="#6b7280" text-anchor="end">502</text>
+  <text x="172.3" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1</text>
+  <text x="326.2" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">2</text>
+  <text x="480.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">3</text>
+  <text x="633.8" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">4</text>
+  <text x="787.7" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">5</text>
+  <polyline points="80.0,74.0 80.0,360.0 880.0,360.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880.0" y="402.0" font-size="12.5" fill="#6b7280" text-anchor="end">numéro de la série</text>
+  <text x="76.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">durée (s)</text>
+  <polyline points="80.0,136.0 880.0,136.0" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="872.3" y="126.0" font-size="14.5" fill="#dc2626" text-anchor="end" font-weight="bold">limite : 500 s</text>
+  <polyline points="80.0,229.3 880.0,229.3" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="87.7" y="221.3" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">moyenne : 495 s</text>
+  <polyline points="164.6,304.0 180.0,304.0" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <polyline points="164.6,266.7 180.0,266.7" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <polyline points="172.3,304.0 172.3,266.7" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="172.3" cy="285.3" r="6" fill="#2563eb"/>
+  <text x="186.3" y="290.3" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">492 s</text>
+  <polyline points="318.5,173.3 333.8,173.3" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <polyline points="318.5,136.0 333.8,136.0" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <polyline points="326.2,173.3 326.2,136.0" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="326.2" cy="154.7" r="6" fill="#2563eb"/>
+  <text x="340.2" y="159.7" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">499 s</text>
+  <polyline points="472.3,248.0 487.7,248.0" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <polyline points="472.3,210.7 487.7,210.7" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <polyline points="480.0,248.0 480.0,210.7" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="480.0" cy="229.3" r="6" fill="#2563eb"/>
+  <text x="494.0" y="234.3" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">495 s</text>
+  <polyline points="626.2,210.7 641.5,210.7" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <polyline points="626.2,173.3 641.5,173.3" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <polyline points="633.8,210.7 633.8,173.3" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="633.8" cy="192.0" r="6" fill="#2563eb"/>
+  <text x="647.8" y="197.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">497 s</text>
+  <polyline points="780.0,304.0 795.4,304.0" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <polyline points="780.0,266.7 795.4,266.7" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <polyline points="787.7,304.0 787.7,266.7" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="787.7" cy="285.3" r="6" fill="#2563eb"/>
+  <text x="801.7" y="290.3" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">492 s</text>
+</svg>

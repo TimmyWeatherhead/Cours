@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" font-family="Arial, Helvetica, sans-serif">
+  <title>Une machine neuve passe par cinq états</title>
+  <rect x="4" y="4" width="912" height="322" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Une machine neuve passe par cinq états</text>
+  <rect x="30.0" y="80.0" width="148.0" height="52.0" fill="#e8effc" stroke="#2563eb" stroke-width="1.5" rx="6"/>
+  <text x="104.0" y="112.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">livrée</text>
+  <text x="104.0" y="158.0" font-size="13.5" fill="#1f2937" text-anchor="middle">est-elle arrivée</text>
+  <text x="104.0" y="176.0" font-size="13.5" fill="#1f2937" text-anchor="middle">entière ?</text>
+  <polyline points="180.0,106.0 195.8,106.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="203.0,106.0 194.8,102.3 194.8,109.7" fill="#1f2937"/>
+  <rect x="206.0" y="80.0" width="148.0" height="52.0" fill="#e8effc" stroke="#2563eb" stroke-width="1.5" rx="6"/>
+  <text x="280.0" y="112.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">installée</text>
+  <text x="280.0" y="158.0" font-size="13.5" fill="#1f2937" text-anchor="middle">est-elle bien posée</text>
+  <text x="280.0" y="176.0" font-size="13.5" fill="#1f2937" text-anchor="middle">et raccordée ?</text>
+  <polyline points="356.0,106.0 371.8,106.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="379.0,106.0 370.8,102.3 370.8,109.7" fill="#1f2937"/>
+  <rect x="382.0" y="80.0" width="148.0" height="52.0" fill="#e8effc" stroke="#2563eb" stroke-width="1.5" rx="6"/>
+  <text x="456.0" y="112.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">reçue</text>
+  <text x="456.0" y="158.0" font-size="13.5" fill="#1f2937" text-anchor="middle">fait-elle ce que</text>
+  <text x="456.0" y="176.0" font-size="13.5" fill="#1f2937" text-anchor="middle">le contrat demande ?</text>
+  <polyline points="532.0,106.0 547.8,106.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="555.0,106.0 546.8,102.3 546.8,109.7" fill="#1f2937"/>
+  <rect x="558.0" y="80.0" width="148.0" height="52.0" fill="#e8effc" stroke="#2563eb" stroke-width="1.5" rx="6"/>
+  <text x="632.0" y="112.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">autorisée</text>
+  <text x="632.0" y="158.0" font-size="13.5" fill="#1f2937" text-anchor="middle">les gens et les papiers</text>
+  <text x="632.0" y="176.0" font-size="13.5" fill="#1f2937" text-anchor="middle">sont-ils prêts ?</text>
+  <polyline points="708.0,106.0 723.8,106.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="731.0,106.0 722.8,102.3 722.8,109.7" fill="#1f2937"/>
+  <rect x="734.0" y="80.0" width="148.0" height="52.0" fill="#e8effc" stroke="#2563eb" stroke-width="1.5" rx="6"/>
+  <text x="808.0" y="112.0" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">chantier clos</text>
+  <text x="808.0" y="158.0" font-size="13.5" fill="#1f2937" text-anchor="middle">reste-t-il</text>
+  <text x="808.0" y="176.0" font-size="13.5" fill="#1f2937" text-anchor="middle">une réserve ?</text>
+  <rect x="400.0" y="232.0" width="486.0" height="56.0" fill="#f1ebfc" stroke="#7c3aed" stroke-width="1.5" rx="6"/>
+  <text x="643.0" y="256.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">dossier de conformité du fabricant</text>
+  <text x="643.0" y="276.0" font-size="13.5" fill="#7c3aed" text-anchor="middle">exigé avant de produire, jamais remplacé par un essai</text>
+  <polyline points="632.0,230.0 632.0,197.2" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+  <polygon points="632.0,190.0 628.3,198.2 635.7,198.2" fill="#7c3aed"/>
+</svg>

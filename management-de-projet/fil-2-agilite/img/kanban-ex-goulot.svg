@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 5 : un développeur aide à valider</title>
+  <rect x="4" y="4" width="912" height="422" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : un développeur aide à valider</text>
+  <polyline points="80.0,360.0 860.0,360.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="364.0" font-size="12.5" fill="#6b7280" text-anchor="end">3</text>
+  <polyline points="80.0,296.4 860.0,296.4" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="300.4" font-size="12.5" fill="#6b7280" text-anchor="end">4</text>
+  <polyline points="80.0,232.7 860.0,232.7" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="236.7" font-size="12.5" fill="#6b7280" text-anchor="end">5</text>
+  <polyline points="80.0,169.1 860.0,169.1" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="173.1" font-size="12.5" fill="#6b7280" text-anchor="end">6</text>
+  <polyline points="80.0,105.5 860.0,105.5" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="109.5" font-size="12.5" fill="#6b7280" text-anchor="end">7</text>
+  <text x="80.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0 %</text>
+  <text x="236.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">20 %</text>
+  <text x="392.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">40 %</text>
+  <text x="548.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">60 %</text>
+  <text x="704.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">80 %</text>
+  <text x="860.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">100 %</text>
+  <polyline points="80.0,74.0 80.0,360.0 860.0,360.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="860.0" y="402.0" font-size="12.5" fill="#6b7280" text-anchor="end">part de sa journée passée à valider</text>
+  <text x="76.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">tickets par jour</text>
+  <polyline points="80.0,169.1 860.0,296.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <polyline points="80.0,296.4 860.0,105.5" fill="none" stroke="#059669" stroke-width="2"/>
+  <polyline points="80.0,296.4 392.0,220.0 860.0,296.4" fill="none" stroke="#ea580c" stroke-width="5"/>
+  <circle cx="392.0" cy="220.0" r="7" fill="#ea580c"/>
+  <text x="392.0" y="198.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">5,2 tickets par jour</text>
+  <text x="126.8" y="159.1" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">développement</text>
+  <text x="704.0" y="121.4" font-size="14" fill="#059669" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">validation</text>
+  <text x="641.6" y="290.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">livré par l'équipe</text>
+</svg>

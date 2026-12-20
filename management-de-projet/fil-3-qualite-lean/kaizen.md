@@ -13,6 +13,20 @@ resume: La boucle d'amélioration continue par petits pas — chantier kaizen de
 >
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.06 « Production - Méthodes » et R3.08 « Organisation et pilotage industriel » (amélioration continue, PDCA (Plan, Do, Check, Act)) ; référentiel du métier : M. Imai, *Kaizen, the key to Japan's competitive success* (1986), et S. Shingo pour le SMED (1985), sans norme ISO propre au kaizen ; l'amélioration continue est une exigence d'ISO 9001:2026, et les cartes de contrôle suivent ISO 7870-2:2023
 
+**À la fin de ce cours, vous saurez :**
+
+- situer une action dans la boucle PDCA (exercice 1) ;
+- comparer un temps de cycle au takt (exercice 2) ;
+- réduire un temps d'arrêt avec la méthode SMED (exercices 3 et 6) ;
+- remonter à une cause avec les 5 pourquoi (exercice 4) ;
+- vérifier qu'un gain tient, puis choisir le pas suivant (exercices 5 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la méthode représente
 
 ## Le problème que le kaizen résout
@@ -225,14 +239,12 @@ before = [43, 48, 46, 44, 47, 45, 49, 44, 46, 45]
 after = [12, 13, 12, 11, 12, 13, 12, 12, 11, 12]
 D2 = 1.128  # constante d2 pour des étendues mobiles de 2 mesures
 
-
 def moving_range_limits(series):
     mean = sum(series) / len(series)
     ranges = [abs(series[i] - series[i - 1]) for i in range(1, len(series))]
     mean_range = sum(ranges) / len(ranges)
     sigma_hat = mean_range / D2
     return mean_range, sigma_hat, mean - 3 * sigma_hat, mean + 3 * sigma_hat
-
 
 for name, series in (("avant", before), ("après", after)):
     mean_range, sigma_hat, low, high = moving_range_limits(series)
@@ -253,7 +265,7 @@ Le kaizen exécute le diagnostic. [Lean](lean.md) apprend à voir le gaspillage 
 
 Les deux forment un seul mouvement : sans carte, le kaizen tape au hasard ; sans kaizen, la carte reste affichée au mur.
 
-Quand un pas d'amélioration demande plus qu'une semaine de chantier, par exemple une variabilité à comprendre ou une relation de cause à effet à prouver, il passe la main à [Lean Six Sigma](lean-six-sigma.md) et à sa démarche DMAIC (Define, Measure, Analyze, Improve, Control).
+Certains pas demandent plus qu'une semaine de chantier : une variabilité à comprendre, une cause à prouver. Le kaizen passe alors la main à [Lean Six Sigma](lean-six-sigma.md) et à sa démarche DMAIC (Define, Measure, Analyze, Improve, Control).
 
 Quand la discipline « standardiser, mesurer, améliorer » quitte l'atelier pour régler la façon dont toute une organisation gère ses processus, elle prend un autre nom : [CMMI](cmmi.md).
 
@@ -355,7 +367,6 @@ after = [12, 13, 12, 11, 12, 13, 12, 12, 11, 12]
 CHANGES_PER_DAY = 2
 OPENING_TIME = 2 * 8 * 60  # deux équipes de 8 h, en minutes
 
-
 def control_chart(series, name):
     mean = sum(series) / len(series)
     variance = sum((x - mean) ** 2 for x in series) / len(series)
@@ -366,7 +377,6 @@ def control_chart(series, name):
     print(f"{name} : moyenne {mean:.1f} min, sigma {sigma:.2f} min, limites {low:.1f} à {high:.1f} min")
     print(f"  points hors limites : {len(outside)}")
     return mean
-
 
 mean_before = control_chart(before, "Avant chantier")
 mean_after = control_chart(after, "Après chantier")
@@ -402,7 +412,37 @@ Il reste un pas : 12 minutes, ce n'est pas encore le « single minute » du SMED
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Calculer un takt time et repérer la surcharge
+## Exercice 1 — Quelle étape du PDCA ?
+
+**Difficulté : 1/5**
+
+Une équipe veut réduire les erreurs d'étiquetage des cartons. Voici ses actions, dans le désordre :
+
+- **a.** Elle essaie un support d'étiquettes incliné sur un seul poste, pendant un jour.
+- **b.** Elle compte les erreurs de la semaine : 18 pour 900 cartons.
+- **c.** Elle écrit la nouvelle façon de faire, la date et l'affiche aux quatre postes.
+- **d.** Elle compare le poste d'essai aux autres : 1 erreur sur 180 cartons.
+- **e.** Elle suppose que l'opérateur lit mal l'étiquette posée à plat.
+- **f.** Elle forme les équipes du matin et du soir.
+
+Donner l'étape de chaque action, puis l'ordre.
+
+**Solution**
+
+| Étape | Actions |
+|---|---|
+| Planifier | b, puis e |
+| Faire | a |
+| Vérifier | d |
+| Agir | c, puis f |
+
+Le taux d'erreur passe de $18/900 = 2$ % à $1/180 \approx 0{,}6$ % sur le poste d'essai.
+
+**À retenir.** Une journée d'essai reste une petite mesure. L'équipe étend la solution, mais elle continue à compter les erreurs sur les quatre postes.
+
+## Exercice 2 — Calculer un takt time et repérer la surcharge
+
+**Difficulté : 2/5**
 
 Une ligne de montage de bouchons dispose de 440 minutes par jour ; la demande client est de 800 pièces par jour. Les stations 1, 2 et 3 ont des temps de cycle de 31, 32 et 35 secondes.
 
@@ -426,25 +466,17 @@ Une ligne de montage de bouchons dispose de 440 minutes par jour ; la demande cl
 
 **Raisonnement.** Démonstration directe : on applique la définition du takt time, puis on compare.
 
-On convertit le temps disponible en secondes :
+On note $T_d$ le temps disponible, $d$ la demande et $c$ le temps de cycle de la station. Le takt, la surcharge $s$ par pièce et le déficit $F$ par jour valent :
 
-$$440 \times 60 = 26\,400$$
+$$\text{Takt} = \frac{T_d}{d} \qquad s = c - \text{Takt} \qquad F = d \times s$$
 
-Le takt time est le temps disponible divisé par la demande :
+On remplace, avec $440 \times 60 = 26\,400$ s :
 
-$$\text{Takt} = \frac{26\,400}{800} = 33$$
+$$\text{Takt} = \frac{26\,400}{800} = 33\ \text{s} \qquad s = 35 - 33 = 2\ \text{s}$$
 
-La surcharge de la station 3 est l'écart entre son temps de cycle et le takt :
+Sur une journée, la surcharge se répète 800 fois :
 
-$$35 - 33 = 2$$
-
-Sur une journée, cet écart se répète pour chacune des 800 pièces :
-
-$$800 \times 2 = 1\,600$$
-
-On convertit en minutes :
-
-$$\frac{1\,600}{60} \approx 26{,}7$$
+$$F = 800 \times 2 = 1\,600\ \text{s} \approx 26{,}7\ \text{min}$$
 
 **Conclusion.** Le takt time vaut 33 s ; la station 3 dépasse de 2 s par pièce, soit environ 26,7 min de déficit par jour.
 
@@ -465,7 +497,7 @@ deficit_seconds = (cycle_times["station 3"] - takt) * DEMAND
 print(f"déficit : {deficit_seconds:.0f} s, soit {deficit_seconds / 60:.1f} min par jour")
 ```
 
-![Dessin 5 : takt time de l'exercice 1 ; 440 minutes pour 800 pièces donnent 33 secondes ; les stations 1 et 2 à 31 et 32 secondes restent sous la ligne, la station 3 à 35 secondes la dépasse de 2 secondes, soit 26,7 minutes de déficit par jour](img/kaizen-ex1-takt.svg)
+![Dessin 5 : takt time de l'exercice 2 ; 440 minutes pour 800 pièces donnent 33 secondes ; les stations 1 et 2 à 31 et 32 secondes restent sous la ligne, la station 3 à 35 secondes la dépasse de 2 secondes, soit 26,7 minutes de déficit par jour](img/kaizen-ex1-takt.svg)
 
 **Sur le graphe.**
 
@@ -474,7 +506,9 @@ print(f"déficit : {deficit_seconds:.0f} s, soit {deficit_seconds / 60:.1f} min 
 - **Barre orange.** La station 3, à 35 s, la dépasse de $35 - 33 = 2$ s.
 - **Interprétation.** La station 3, et elle seule, limite le débit de la ligne : c'est là que porte le prochain chantier.
 
-## Exercice 2 — Séparer interne et externe
+## Exercice 3 — Séparer interne et externe
+
+**Difficulté : 2/5**
 
 Un changement de série sur presse dure 38 minutes : débridage 8, recherche de l'outillage 6, montage de l'outillage 12, réglage 7, essais 5. L'outillage peut être cherché et préparé pendant que la presse finit la série en cours.
 
@@ -498,21 +532,17 @@ Un changement de série sur presse dure 38 minutes : débridage 8, recherche de 
 
 **Raisonnement.** Démonstration directe : on additionne les opérations internes, puis on convertit le gain en pièces.
 
-Le temps d'arrêt après séparation est la somme des opérations internes :
+On note $I$ la somme des opérations internes, $E$ celle des opérations externes faites à l'arrêt, $v$ la cadence et $n$ le nombre de changements par jour. Avant, l'arrêt dure $I + E$. Après séparation, il dure $I$. Le gain et les pièces récupérées valent :
 
-$$8 + 12 + 7 + 5 = 32$$
+$$(I + E) - I = E \qquad P = E \times v \times n$$
 
-On vérifie que rien ne se perd : internes et externes redonnent le total.
+On remplace :
 
-$$32 + 6 = 38$$
+$$I = 8 + 12 + 7 + 5 = 32\ \text{min} \qquad E = 6\ \text{min}$$
 
-Le gain d'arrêt par changement vaut :
+On vérifie que $32 + 6 = 38$ : rien ne s'est perdu. Les pièces récupérées par jour valent :
 
-$$38 - 32 = 6$$
-
-À 1 pièce par minute et 2 changements par jour, les pièces récupérées valent :
-
-$$6 \times 1 \times 2 = 12$$
+$$P = 6 \times 1 \times 2 = 12$$
 
 **Conclusion.** Le changement passe de 38 à 32 min d'arrêt : 6 pièces récupérées par changement, 12 par jour.
 
@@ -532,7 +562,7 @@ print(f"pièces récupérées : {saved * PIECES_PER_MINUTE} par changement, "
       f"{saved * PIECES_PER_MINUTE * CHANGES_PER_DAY} par jour")
 ```
 
-![Dessin 6 : décomposition de l'exercice 2 ; barre de 38 minutes séparée en 32 minutes internes et 6 minutes externes, qui passent machine en marche ; le temps d'arrêt tombe à 32 minutes sans investissement](img/kaizen-ex2-sm.svg)
+![Dessin 6 : décomposition de l'exercice 3 ; barre de 38 minutes séparée en 32 minutes internes et 6 minutes externes, qui passent machine en marche ; le temps d'arrêt tombe à 32 minutes sans investissement](img/kaizen-ex2-sm.svg)
 
 **Sur le graphe.**
 
@@ -540,7 +570,112 @@ print(f"pièces récupérées : {saved * PIECES_PER_MINUTE} par changement, "
 - **Barre du bas.** Les 6 min passent en zone verte, presse en marche : l'arrêt dure 32 min.
 - **Interprétation.** $32 + 6 = 38$ : le travail ne change pas, seule sa place change. C'est le premier temps du SMED, avant toute conversion.
 
-## Exercice 3 — Prioriser les pas suivants (exercice pivot : décision)
+## Exercice 4 — Réparer une chaîne de pourquoi
+
+**Difficulté : 3/5**
+
+Un chariot a heurté un rayonnage. Le responsable a écrit :
+
+1. Pourquoi le choc ? Le cariste n'a pas vu le poteau.
+2. Pourquoi ? Il roulait trop vite.
+3. Pourquoi ? Il était en retard.
+4. Pourquoi ? Il ne s'organise pas bien.
+5. Contre-mesure : lui rappeler de faire attention.
+
+On relève aussi trois faits sur le terrain. Le poteau n'est ni peint ni protégé. Les trois quarts des chocs de l'année ont eu lieu entre 16 h et 17 h. À cette heure, quatre camions arrivent ensemble.
+
+1. Quels maillons parlent d'une personne et non du travail ?
+2. Réécrire la chaîne à partir des faits.
+3. Proposer deux contre-mesures, et dire comment on saura qu'elles marchent.
+
+**Solution**
+
+1. Les maillons 4 et 5. « Il ne s'organise pas bien » est un jugement, pas un fait. La contre-mesure demande de l'attention : rien ne change sur le terrain.
+
+2. Une chaîne possible, où chaque réponse se vérifie :
+
+   - Pourquoi le choc ? Le poteau se voit mal et n'est pas protégé, et le cariste allait vite.
+   - Pourquoi allait-il vite ? Quatre camions attendaient à 16 h.
+   - Pourquoi quatre à la fois ? Les transporteurs choisissent leur heure d'arrivée.
+   - Pourquoi ? Personne ne leur donne de créneau de livraison.
+
+3. Peindre et protéger les poteaux cette semaine. Donner ensuite un créneau à chaque transporteur. On suit deux nombres : les chocs par mois et le nombre de camions présents à 16 h.
+
+**À retenir.** On relit la chaîne à l'envers, avec « donc ». « Pas de créneau, donc quatre camions ensemble, donc le cariste se presse » : la phrase tient. Si elle ne tient pas, il manque un maillon.
+
+## Exercice 5 — Le gain tient-il toujours ?
+
+**Difficulté : 4/5**
+
+Trois semaines après le chantier, l'équipe chronomètre encore. Le processus de référence a pour moyenne 12,0 min et pour limites 10,1 et 13,9 min. Les onze derniers changements durent :
+
+12 · 11 · 12 · 13 · 13 · 13 · 13 · 13 · 13 · 13 · 14 minutes.
+
+1. Un point sort-il des limites ? Lequel ?
+2. Une autre règle signale une dérive : sept points de suite du même côté de la moyenne. À quel changement sonne-t-elle ?
+3. Faut-il recalculer les limites avec ces onze valeurs ?
+4. Que fait l'équipe ?
+
+**Solution**
+
+1. Oui, le onzième : 14 dépasse 13,9 min.
+
+2. Les valeurs de 13 min commencent au quatrième changement. Le septième point de suite est le **dixième** changement. La règle sonne donc un changement plus tôt, alors qu'aucun point n'est encore sorti.
+
+3. Non. Les limites décrivent le processus quand il allait bien. Les recalculer avec la dérive rendrait la dérive normale.
+
+4. Elle va voir sur place, au gemba. Les attaches rapides, par exemple, peuvent être usées. Elle corrige la cause, puis vérifie que les points reviennent autour de 12 min.
+
+![Exercice 5 : onze changements ; les points montent à 13 minutes à partir du quatrième, la règle des sept points sonne au dixième et la limite de 13,9 est franchie au onzième](img/kaizen-ex-derive.svg)
+
+**Sur le graphe.**
+
+- **Points orange.** Sept valeurs de suite au-dessus de la moyenne : le hasard seul le fait rarement.
+- **Point rouge.** Le premier hors limite, un changement plus tard.
+- **Interprétation.** La série compte autant que chaque point. Une carte se regarde, elle ne se résume pas au dernier nombre. Le cours [MSP et capabilité](../../mathematiques/fil-4-statistiques/msp-capabilite.md) explique ces règles.
+
+## Exercice 6 — Produire plus ou stocker moins ?
+
+**Difficulté : 4/5**
+
+Une ligne fabrique 8 références. Chacune se vend à 100 pièces par jour. Elle changeait de série 2 fois par jour, à 45 min le changement. Après le SMED, un changement dure 12 min.
+
+On fabrique les références à tour de rôle. Un lot couvre la demande jusqu'au prochain passage. Le stock moyen d'une référence vaut environ un demi-lot.
+
+1. Avec $n$ changements par jour, tous les combien une référence revient-elle ? En déduire la taille du lot $q$ et le stock moyen total $S$.
+2. Calculer le stock pour $n = 2$, 4 et 7, et le temps passé à changer avec 12 min.
+3. Avant le SMED, on passait 90 min par jour à changer. Combien de changements peut-on faire dans le même temps ?
+4. Le client ne demande pas plus de pièces. Que faire du gain ?
+
+**Solution**
+
+1. Une référence revient tous les $8/n$ jours. Le lot vaut $q = 100 \times 8/n = 800/n$. Pour 8 références :
+
+   $$S = 8 \times \frac{q}{2} = \frac{3\,200}{n}$$
+
+2. Les trois choix donnent :
+
+   | Changements par jour | Lot | Stock moyen | Temps de changement |
+   |---|---|---|---|
+   | 2 | 400 | 1 600 pièces | 24 min |
+   | 4 | 200 | 800 pièces | 48 min |
+   | 7 | 114 | 457 pièces | 84 min |
+
+3. $90/12 = 7{,}5$ : on peut faire 7 changements.
+
+4. Produire 66 min de plus ne sert à rien, puisque personne n'achète ces pièces. L'équipe change donc plus souvent. Avec 4 changements, elle divise le stock par deux. Elle garde encore $90 - 48 = 42$ min par jour pour l'entretien et les essais.
+
+![Exercice 6 : le stock moyen baisse quand on change plus souvent, 1 600 pièces pour 2 changements par jour, 800 pour 4, 457 pour 7](img/kaizen-ex-stock.svg)
+
+**Sur le graphe.**
+
+- **Courbe.** Elle descend vite, puis s'aplatit : les premiers changements ajoutés rapportent le plus.
+- **Trois points.** Les trois choix calculés, avec leur temps de changement.
+- **Interprétation.** Le SMED permet de produire plus, et il rend aussi les petits lots possibles. Le [lot de Wilson](../../mathematiques/fil-6-graphes-reseaux/gestion-stocks-wilson.md) donne le meilleur compromis quand on connaît les coûts.
+
+## Exercice 7 — Prioriser les pas suivants (exercice pivot : décision)
+
+**Difficulté : 5/5**
 
 Après le chantier SMED, l'équipe remonte trois problèmes ; une heure d'arrêt de la ligne coûte 45 €, et un mois compte 20 jours de production.
 
@@ -554,6 +689,8 @@ L'équipe dispose de 5 JH de méthodes sur le mois. Dans quel ordre lancer les p
 2. Rapporter chaque coût aux jours-homme de résolution.
 3. Décider l'ordre et justifier ce qu'on ne fait pas ce mois-ci.
 
+**Rappel.** [Portefeuille de projets](../fil-4-pilotage/portefeuille.md) : quand la capacité manque, on classe les candidats par gain rapporté à l'effort.
+
 **Solution**
 
 1. A : 160 min par mois, soit 120 € ; B : 32 min par mois, soit 24 € ; C : 400 pièces rebutées par mois, soit 1 200 €.
@@ -564,47 +701,35 @@ L'équipe dispose de 5 JH de méthodes sur le mois. Dans quel ordre lancer les p
 
 ::: demonstration
 
-**Données.** Coût d'arrêt 45 € par heure, 20 jours par mois, 4 semaines par mois ; A : 4 min × 2 séries par jour, 1 JH ; B : 8 min par semaine, 2 JH ; C : 4 000 pièces par jour, 1 rebut sur 200, 3 € la pièce, 3 JH ; capacité 5 JH.
+**Données.** Un arrêt coûte 45 € par heure. Un mois compte 20 jours, soit 4 semaines. La capacité est de 5 JH.
+
+- **A.** 4 min par série, 2 séries par jour, 1 JH.
+- **B.** 8 min par semaine, 2 JH.
+- **C.** 4 000 pièces par jour, 1 rebut sur 200, 3 € la pièce, 3 JH.
 
 **On cherche.** Le coût mensuel de chaque problème, son rapport aux jours-homme, et un plan qui tient dans 5 JH.
 
 **Raisonnement.** Raisonnement par disjonction de cas : on chiffre chaque problème séparément, puis on compare.
 
-Cas A : le temps perdu par mois vaut
+Pour les arrêts, on note $m$ les minutes perdues par mois et $h$ le coût d'une heure. Pour les rebuts, on note $N$ les pièces du mois, $r$ la part rebutée et $p$ le prix d'une pièce. L'effort s'écrit $e$. Un arrêt, des rebuts et une priorité se chiffrent ainsi :
 
-$$4 \times 2 \times 20 = 160$$
+$$C_{\text{arrêt}} = \frac{m}{60} \times h \qquad C_{\text{rebuts}} = N \times r \times p \qquad \text{priorité} = \frac{C}{e}$$
 
-minutes, soit en euros :
+Cas A : $m = 4 \times 2 \times 20 = 160$ min. Cas B : $m = 8 \times 4 = 32$ min. Leurs coûts valent :
 
-$$\frac{160}{60} \times 45 = 120$$
+$$\frac{160}{60} \times 45 = 120\ \text{€} \qquad \frac{32}{60} \times 45 = 24\ \text{€}$$
 
-Cas B : le temps perdu par mois vaut
+Cas C : on fabrique $4\,000 \times 20 = 80\,000$ pièces par mois.
 
-$$8 \times 4 = 32$$
+$$80\,000 \times \frac{1}{200} \times 3 = 1\,200\ \text{€}$$
 
-minutes, soit en euros :
+On divise chaque coût par son effort : C donne $1\,200/3 = 400$, A donne $120/1 = 120$ et B donne $24/2 = 12$. L'ordre est donc C, A, B.
 
-$$\frac{32}{60} \times 45 = 24$$
+Tout traiter demanderait $3 + 1 + 2 = 6$ JH, plus que les 5 disponibles. Le compteur de B prend 1 h, soit environ 0,14 JH pour une journée de 7 h. Le plan retenu demande :
 
-Cas C : les pièces rebutées par mois valent
+$$3 + 1 + 0{,}14 = 4{,}14\ \text{JH}$$
 
-$$4\,000 \times 20 \times \frac{1}{200} = 400$$
-
-soit en euros :
-
-$$400 \times 3 = 1\,200$$
-
-On rapporte chaque coût aux jours-homme : C donne $1\,200 / 3 = 400$, A donne $120 / 1 = 120$, B donne $24 / 2 = 12$. L'ordre est donc C, A, B.
-
-Tout traiter dépasse la capacité :
-
-$$3 + 1 + 2 = 6 > 5$$
-
-Le compteur de B prend 1 h, soit $\frac{1}{7} \approx 0{,}14$ JH pour une journée de 7 h. Le plan retenu demande :
-
-$$3 + 1 + 0{,}14 = 4{,}14 \le 5$$
-
-**Conclusion.** C (1 200 € par mois, 400 € par JH) passe en premier, puis A (120 € par mois) ; B (24 € par mois) reste en observation, et le plan tient en 4,14 JH sur 5.
+**Conclusion.** C (1 200 € par mois, 400 € par JH) passe en premier, puis A (120 € par mois). B (24 € par mois) reste en observation. Le plan tient en 4,14 JH sur 5.
 
 :::
 
@@ -630,7 +755,7 @@ plan = effort["C"] + effort["A"] + 1 / HOURS_PER_DAY
 print(f"plan C, A, compteur B : {plan:.2f} JH")
 ```
 
-![Dessin 7 : matrice de décision de l'exercice 3 ; C en haut (1 200 euros par mois, 3 JH) lancé en premier, A (120 euros par mois, 1 JH) ensuite, B (24 euros par mois, 2 JH, cause inconnue) mis en observation](img/kaizen-ex3-matrice.svg)
+![Dessin 7 : matrice de décision de l'exercice 7 ; C en haut (1 200 euros par mois, 3 JH) lancé en premier, A (120 euros par mois, 1 JH) ensuite, B (24 euros par mois, 2 JH, cause inconnue) mis en observation](img/kaizen-ex3-matrice.svg)
 
 **Sur le graphe.**
 
@@ -641,9 +766,31 @@ print(f"plan C, A, compteur B : {plan:.2f} JH")
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Une équipe a essayé une solution et mesuré un gain. Le pas de kaizen est-il fini ?
+2. Pendant un changement de série, on cherche un outil machine arrêtée. Que faire en premier ?
+3. La chaîne des pourquoi finit par « l'opérateur n'a pas fait attention ». Que faire ?
+4. Tous les points sont dans les limites, mais les huit derniers sont au-dessus de la moyenne. Tout va bien ?
+5. Cette question vient du cours Lean. Une ligne a 480 min par jour pour 160 pièces. Quel est le takt ?
+
+**Solution**
+
+1. **Non.** Il reste à écrire le standard et à vérifier que le gain tient. À revoir : [Le PDCA](#le-pdca-la-boucle-d-un-pas-d-amelioration).
+2. **Sortir cette recherche de l'arrêt.** On prépare l'outil pendant que la machine tourne encore. À revoir : [Le SMED](#le-smed-l-exemple-emblematique).
+3. **Continuer.** On cherche ce qui, dans le matériel ou l'organisation, a permis l'erreur. À revoir : [Les 5 pourquoi](#les-5-pourquoi-remonter-a-la-cause-pas-au-coupable).
+4. **Non.** Une telle série signale une dérive. À revoir : [l'exercice 5](#exercice-5-le-gain-tient-il-toujours).
+5. **3 min.** $480/160 = 3$. À revoir : [Lean](lean.md).
+
+## L'essentiel
+
 - Un pas d'amélioration suit la boucle PDCA, et n'est fini que standardisé et mesuré.
 
   - $\boldsymbol{\text{Plan} \to \text{Do} \to \text{Check} \to \text{Act}}$
+
+- Image mentale : une cale sous une roue en montée. Chaque pas fait avancer la roue, le standard écrit l'empêche de redescendre.
 
 - Le temps de changement se réduit en séparant interne et externe, puis en convertissant et en simplifiant.
 
@@ -668,15 +815,23 @@ print(f"plan C, A, compteur B : {plan:.2f} JH")
 | Lancer un pas d'amélioration | Chantier kaizen de 5 jours, objectif chiffré unique | Ce que la méthode représente |
 | Boucler un pas | PDCA : mesurer avant, essayer, vérifier, standardiser | Ce que la méthode représente |
 | Réduire un temps de changement | SMED : séparer, convertir, simplifier | Ce que la méthode représente |
-| Vérifier que le gain tient | Carte de contrôle $\bar{x} \pm 3\sigma$ avant et après | Les règles et les indicateurs |
+| Vérifier que le gain tient | Carte de contrôle $\bar{x} \pm 3\sigma$ : un point dehors, ou sept de suite du même côté | Exercice 5 |
+| Profiter d'un changement plus court | Changer plus souvent : stock moyen d'un demi-lot par référence | Exercice 6 |
 | Remonter à une cause réelle | 5 pourquoi, jusqu'à une contre-mesure matérielle | Les règles et les indicateurs |
-| Cibler le poste à attaquer | Takt = temps disponible / demande client | Exercice 1 |
-| Prioriser les pas suivants | Coût mensuel / jours-homme, l'incertain en observation | Exercice 3 |
+| Cibler le poste à attaquer | Takt = temps disponible / demande client | Exercice 2 |
+| Prioriser les pas suivants | Coût mensuel / jours-homme, l'incertain en observation | Exercice 7 |
 
 # Ressources et liens
 
-- [Chercher « kaizen workshop 5 days » sur YouTube](https://www.youtube.com/results?search_query=kaizen+workshop+5+days)
-- [Chercher « SMED changement de série » sur YouTube](https://www.youtube.com/results?search_query=SMED+changement+de+série)
-- [Chercher « PDCA kaizen expliqué » sur YouTube](https://www.youtube.com/results?search_query=PDCA+kaizen+expliqué)
+## Sources du cours
+
+- [Toyota, *Toyota Production System* (en anglais)](https://global.toyota/en/company/vision-and-philosophy/production-system/) : kaizen, arrêt au premier défaut, amélioration par ceux qui font.
+- [Lean Enterprise Institute, *5 Whys* (en anglais)](https://www.lean.org/lexicon-terms/5-whys/) : les 5 pourquoi, avec l'exemple de Taiichi Ohno.
+- [NIST, *Individuals Control Charts* (en anglais)](https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc322.htm) : étendue mobile et constante 1,128.
+- [ISO 7870-2:2023, *Cartes de contrôle de Shewhart* (fiche ISO)](https://www.iso.org/fr/standard/78859.html)
+
+## Vidéos et liens
+
+- [Programme du BUT Génie mécanique et productique, annexe 10 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

@@ -13,6 +13,20 @@ resume: Le Lean vu depuis un atelier d'usinage aux délais trop longs : définir
 >
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.06 « Production - Méthodes » et R3.08 « Organisation et pilotage industriel » (flux de production, amélioration continue) ; référentiel du métier : *Lean Thinking* (J. P. Womack et D. T. Jones, 1996) et norme ISO 22468:2020 « Value stream management (VSM) », confirmée en 2025
 
+**À la fin de ce cours, vous saurez :**
+
+- distinguer la valeur ajoutée du gaspillage (exercice 1) ;
+- calculer un takt time et trouver le poste qui bloque (exercice 2) ;
+- calculer un délai à partir des stocks, avec la loi de Little (exercices 3 et 6) ;
+- compter les cartes kanban d'un tampon (exercice 4) ;
+- réduire un lot et choisir entre une machine et un kanban (exercices 5 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la méthode représente
 
 ## Le problème de terrain : un atelier rapide, des délais interminables
@@ -67,7 +81,7 @@ Ce sont des **gaspillages**.
 
 ## La carte de la chaîne de valeur : voir pour croire
 
-La cartographie de la chaîne de valeur (VSM, *Value Stream Mapping*) dessine tout le chemin de la pièce : les postes, leurs temps de cycle (TC) et surtout les stocks entre eux. La norme ISO 22468:2020 en fixe la méthode et les indicateurs.
+La cartographie de la chaîne de valeur (VSM, *Value Stream Mapping*) dessine tout le chemin de la pièce. On y voit les postes, leurs temps de cycle (TC) et surtout les stocks entre eux. La norme ISO 22468:2020 en fixe la méthode et les indicateurs.
 
 On la relève sur le terrain, à la montre et à la pièce, pas depuis le bureau. Voici celle de l'atelier à carters, pour une demande client de 30 pièces par jour (dessin 1).
 
@@ -368,7 +382,9 @@ Le maillon suivant, [Kaizen](kaizen.md), donne le moteur : un rythme d'équipe p
 
 [Lean Six Sigma](lean-six-sigma.md) ajoute la rigueur statistique quand le problème n'est plus un délai mais une dispersion ; la VSM y sert de carte de départ de la phase Measure. [CMMI](cmmi.md) mesure enfin si l'organisation a institutionnalisé ces pratiques.
 
-# Exemple travaillé : faire passer les carters de 12 jours à 5 jours
+# Exemple travaillé
+
+**La situation.** L'atelier à carters doit passer de 12 jours à 5 jours de délai.
 
 Le nouveau directeur industriel fixe l'objectif : livrer les carters en moins de 6 jours. Voici la démarche, étape par étape.
 
@@ -382,12 +398,11 @@ C'est la VSM du dessin 1.
 
 **Étape 2 — Chiffrer la traversée et le WIP.** La traversée vaut $4 + 2 + 3 + 1 + 2 = 12$ jours. La loi de Little donne $\text{WIP} = 30 \times 12 = 360$ pièces, et le comptage physique retrouve 120, 60, 90, 30 et 60 pièces.
 
-![Dessin 5 : graphe exact de la traversée, 5 segments de stock (4, 2, 3, 1 et 2 jours) suivis de 2 px de valeur ajoutée ; zoom sur les 40 minutes de VA](img/lean-exemple-traversee.svg)
+![Dessin 5 : graphe exact de la traversée, 5 segments de stock (4, 2, 3, 1 et 2 jours) suivis d'un trait bleu presque invisible, les 40 minutes de VA](img/lean-exemple-traversee.svg)
 
 **Sur le graphe.**
 
-- **Échelle.** 800 px pour 12 jours, soit $\dfrac{800}{12} \approx 66{,}7$ px par jour.
-- **Segment bleu.** Les 40 min de VA mesurent $40 \times \dfrac{800}{17\,280} \approx 1{,}9$ px, arrondis à 2 px.
+- **Segment bleu.** Les 40 min de VA, tout à droite. À cette échelle, elles ne font qu'un trait.
 - **Effectifs.** Chaque segment affiche sa couverture multipliée par 30 pièces par jour : 120, 60, 90, 30 et 60, de somme 360.
 - **Interprétation.** Le segment de VA est à peine visible : c'est le ratio de 0,23 % mis en image.
 
@@ -426,7 +441,7 @@ print(f"Pièce à pièce : WIP de {max_wip} pièces au plus")
 print(f"Rapport des durées : {batch_end / last_out:.2f}")
 ```
 
-La simulation retrouve les formules : 2 000 min (33,3 h) par lot, 775 min (12,9 h) pièce à pièce, avec 3 pièces en cours au plus au lieu de 50.
+La simulation retrouve les formules : 2 000 min (33,3 h) par lot, 775 min (12,9 h) pièce à pièce. Il n'y a plus que 3 pièces en cours au plus, au lieu de 50.
 
 **Étape 5 — Tirer le flux : kanban sur chaque tampon.** Chaque tampon est plafonné à une journée de demande, soit 30 cartes. La traversée devient la somme des cinq plafonds :
 
@@ -462,7 +477,41 @@ Pour descendre sous les 5 jours, il faut passer en cellule pièce à pièce : c'
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — La demande monte : le takt casse-t-il l'atelier ?
+## Exercice 1 — Valeur ajoutée ou gaspillage ?
+
+**Difficulté : 1/5**
+
+Voici huit moments de la vie d'un carter :
+
+- **a.** Le tour enlève la matière jusqu'à la bonne cote.
+- **b.** Le carter attend deux jours devant la fraiseuse.
+- **c.** Un cariste le transporte dans le bâtiment voisin.
+- **d.** L'opérateur cherche sa clé pendant quatre minutes.
+- **e.** On polit une face que le client ne verra jamais.
+- **f.** On reprend un perçage mal placé.
+- **g.** Un contrôle exigé par la réglementation est réalisé.
+- **h.** Cinquante carters sont usinés alors que trente sont commandés.
+
+Dire lesquels créent de la valeur. Pour les autres, nommer le gaspillage.
+
+**Solution**
+
+| Moment | Valeur ajoutée ? | Gaspillage |
+|---|---|---|
+| a | oui | aucun |
+| b | non | attente |
+| c | non | transport |
+| d | non | mouvements |
+| e | non | surtraitement |
+| f | non | défauts |
+| g | non, mais obligatoire aujourd'hui | à réduire au minimum, pas à supprimer |
+| h | non pour les 20 pièces de trop | surproduction |
+
+**À retenir.** Le moment **f** transforme bien la pièce. Mais la troisième condition manque : le travail n'est pas fait bien du premier coup. Le client ne paie pas deux fois le même perçage.
+
+## Exercice 2 — La demande monte : le takt casse-t-il l'atelier ?
+
+**Difficulté : 2/5**
 
 Le client annonce une demande de 36 pièces par jour. Le temps disponible reste 450 min par jour. Les temps de cycle sont : découpe 4 min, tournage 12 min, fraisage 15 min, contrôle 9 min.
 
@@ -486,25 +535,25 @@ Le client annonce une demande de 36 pièces par jour. Le temps disponible reste 
 
 **Raisonnement.** Raisonnement par disjonction de cas : on calcule le takt, puis on compare chaque poste au takt.
 
-**Étape 1, le takt.** On divise le temps disponible par la demande :
+**Étape 1, les formules.** On note $T_d$ le temps disponible, $d$ la demande, $c$ un temps de cycle et $m$ le nombre de machines du poste :
+
+$$\text{Takt} = \frac{T_d}{d} \qquad m = \left\lceil \frac{c}{\text{Takt}} \right\rceil$$
+
+Les crochets $\lceil \; \rceil$ signifient « arrondir à l'entier supérieur » : on n'achète pas 0,2 machine. Avec $m$ machines, une pièce sort du poste toutes les $c/m$ minutes.
+
+**Étape 2, le takt.** On remplace :
 
 $$\text{Takt} = \frac{450}{36} = 12{,}5\ \text{min}$$
 
-**Étape 2, les postes sous le takt.** Cas de la découpe, du tournage et du contrôle : leurs temps de cycle sont inférieurs au takt.
+**Étape 3, les postes sous le takt.** La découpe, le tournage et le contrôle tiennent la cadence avec une seule machine :
 
 $$4 < 12{,}5 \qquad 12 < 12{,}5 \qquad 9 < 12{,}5$$
 
-**Étape 3, le poste au-dessus du takt.** Cas du fraisage : son temps de cycle dépasse le takt.
+**Étape 4, le poste au-dessus du takt.** Le fraisage dépasse de $15 - 12{,}5 = 2{,}5$ min. Il lui faut :
 
-$$15 - 12{,}5 = 2{,}5\ \text{min} > 0$$
+$$m = \left\lceil \frac{15}{12{,}5} \right\rceil = \lceil 1{,}2 \rceil = 2$$
 
-**Étape 4, le nombre de machines.** On divise le temps de cycle par le takt :
-
-$$\frac{15}{12{,}5} = 1{,}2$$
-
-Un nombre de machines est entier : on arrondit à l'entier supérieur, 2 machines. Le temps de cycle effectif devient alors :
-
-$$\frac{15}{2} = 7{,}5\ \text{min} < 12{,}5\ \text{min}$$
+Une pièce sort alors toutes les $15/2 = 7{,}5$ min, sous le takt.
 
 **Conclusion.** Le takt vaut 12,5 min ; seul le fraisage le dépasse, de 2,5 min. Il faut 2 machines de fraisage, qui ramènent le poste à 7,5 min.
 
@@ -528,15 +577,17 @@ print(f"machines de fraisage : {needed:.1f} -> {machines}")
 print(f"temps effectif : {CYCLE_TIMES['fraisage'] / machines:.1f} min")
 ```
 
-![Dessin 6 : exercice 1, barres des temps de cycle (4, 12, 15, 9 min) face au takt de 12,5 min ; le fraisage dépasse la ligne](img/lean-ex1-takt.svg)
+![Dessin 6 : exercice 2, barres des temps de cycle (4, 12, 15, 9 min) face au takt de 12,5 min ; le fraisage dépasse la ligne](img/lean-ex1-takt.svg)
 
 **Sur le graphe.**
 
-- **Échelle.** 11 px par minute : la ligne du takt est à $12{,}5 \times 11 = 137{,}5$ px au-dessus de la base.
-- **Barre orange.** Le fraisage, $15 \times 11 = 165$ px, franchit la ligne de $2{,}5 \times 11 = 27{,}5$ px.
+- **Ligne pointillée.** Le takt de 12,5 min : toute barre qui la dépasse bloque l'atelier.
+- **Barre orange.** Le fraisage, à 15 min, la franchit. Le tournage, à 12 min, passe juste en dessous.
 - **Interprétation.** Ce dépassement de 2,5 min est le déficit de capacité que la deuxième machine absorbe.
 
-## Exercice 2 — Comptage réel : que dit la loi de Little ?
+## Exercice 3 — Comptage réel : que dit la loi de Little ?
+
+**Difficulté : 3/5**
 
 Le comptage physique d'une semaine donne 480 pièces de matière, 60 entre découpe et tournage, 90 entre tournage et fraisage, 60 entre fraisage et contrôle, 30 de produits finis. La demande reste 30 pièces par jour.
 
@@ -560,27 +611,23 @@ Le comptage physique d'une semaine donne 480 pièces de matière, 60 entre déco
 
 **Raisonnement.** Démonstration directe : on applique la loi de Little, puis la définition du ratio VA.
 
-**Étape 1, le WIP.** On additionne les stocks comptés :
+**Étape 1, les formules.** On note $S_i$ les stocks comptés et $t_{\text{VA}}$ le temps de valeur ajoutée. La loi de Little, $\text{WIP} = D \times T$, donne la traversée :
 
-$$\text{WIP} = 480 + 60 + 90 + 60 + 30 = 720\ \text{pièces}$$
+$$T = \frac{\text{WIP}}{D} = \frac{\sum S_i}{D}$$
 
-**Étape 2, la traversée.** On divise les deux membres de $\text{WIP} = D \times T$ par $D$, qui est non nul :
+Le ratio s'en déduit, avec $T$ en jours de 1 440 min :
 
-$$T = \frac{\text{WIP}}{D} = \frac{720}{30} = 24\ \text{jours}$$
+$$\text{Ratio VA} = \frac{t_{\text{VA}}}{1\,440 \times T}$$
 
-**Étape 3, le ratio VA.** On convertit la traversée en minutes, puis on divise :
+**Étape 2, avant.** Le comptage donne $480 + 60 + 90 + 60 + 30 = 720$ pièces :
 
-$$\text{Ratio VA} = \frac{40}{24 \times 1\,440} = \frac{40}{34\,560} \approx 0{,}12\ \%$$
+$$T = \frac{720}{30} = 24\ \text{jours} \qquad \text{Ratio VA} = \frac{40}{34\,560} \approx 0{,}12\ \%$$
 
-**Étape 4, après division par 4.** Le stock vaut $720 / 4 = 180$ pièces, donc :
+**Étape 3, après.** Le stock divisé par 4 vaut 180 pièces :
 
-$$T = \frac{180}{30} = 6\ \text{jours}$$
+$$T = \frac{180}{30} = 6\ \text{jours} \qquad \text{Ratio VA} = \frac{40}{8\,640} \approx 0{,}46\ \%$$
 
-Le ratio VA se calcule de la même façon :
-
-$$\text{Ratio VA} = \frac{40}{6 \times 1\,440} = \frac{40}{8\,640} \approx 0{,}46\ \%$$
-
-**Conclusion.** La traversée réelle est de 24 jours, avec un ratio VA de 0,12 % ; après division des stocks par 4, elle tombe à 6 jours et le ratio monte à 0,46 %.
+**Conclusion.** La traversée réelle est de 24 jours, avec un ratio VA de 0,12 %. Après division des stocks par 4, elle tombe à 6 jours et le ratio monte à 0,46 %.
 
 :::
 
@@ -597,26 +644,139 @@ for label, wip in (("avant", sum(STOCKS)), ("après", sum(STOCKS) // REDUCTION))
     print(f"{label} : WIP {wip} pièces, traversée {lead_time:.0f} jours, ratio VA {ratio:.2%}")
 ```
 
-![Dessin 7 : exercice 2, barres de traversée avant (24 jours, 720 pièces) et après (6 jours, 180 pièces) avec les ratios VA 0,12 % et 0,46 %](img/lean-ex2-ratio.svg)
+![Dessin 7 : exercice 3, barres de traversée avant (24 jours, 720 pièces) et après (6 jours, 180 pièces) avec les ratios VA 0,12 % et 0,46 %](img/lean-ex2-ratio.svg)
 
 **Sur le graphe.**
 
-- **Échelle.** 30 px par jour : la barre avant mesure $24 \times 30 = 720$ px.
-- **Barre verte.** La barre après mesure $6 \times 30 = 180$ px, le quart exact.
+- **Barre grise.** Les 24 jours d'aujourd'hui, avec 720 pièces dans l'atelier.
+- **Barre verte.** Elle est quatre fois plus courte : 6 jours avec 180 pièces.
 - **Interprétation.** Le ratio VA quadruple sans toucher une machine : seul le stock a changé.
 
-## Exercice 3 — Choisir entre une machine et un kanban (exercice pivot : décision)
+## Exercice 4 — Combien de cartes kanban ?
+
+**Difficulté : 3/5**
+
+Un poste de montage consomme $D = 120$ vis spéciales par jour. Elles arrivent par bacs de $c = 10$, avec une carte par bac. Entre la carte libérée et le bac livré, il s'écoule $L = 0{,}5$ jour. L'atelier garde une sécurité de $s = 0{,}25$ jour.
+
+1. Écrire la formule du nombre de cartes $K$, puis la calculer.
+2. La demande passe à 160 vis par jour. Combien de cartes ?
+3. On revient à 120 vis. Le délai de livraison tombe à 0,25 jour. Combien de cartes ?
+4. Le chef ajoute trois cartes « pour être tranquille ». Que se passe-t-il ?
+
+**Solution**
+
+1. Les cartes doivent couvrir la consommation pendant le délai, plus la sécurité :
+
+   $$K = \frac{D \times (L + s)}{c} = \frac{120 \times (0{,}5 + 0{,}25)}{10} = 9$$
+
+   Si le calcul ne tombe pas juste, on arrondit à l'entier supérieur.
+
+2. $K = 160 \times 0{,}75 / 10 = 12$ cartes. Le nombre de cartes suit la demande : on le recalcule quand elle change.
+
+3. $K = 120 \times (0{,}25 + 0{,}25) / 10 = 6$ cartes. Livrer plus vite enlève un tiers du stock.
+
+4. Le plafond monte de 30 vis, soit un quart de jour de plus. Rien ne va plus vite. Le stock cache seulement un peu mieux les retards.
+
+![Exercice 4 : neuf cartes de 10 vis, six couvrent le délai de livraison d'une demi-journée et trois la sécurité d'un quart de jour](img/lean-ex-cartes.svg)
+
+**Sur le schéma.**
+
+- **Six cartes bleues.** Elles couvrent les 60 vis consommées en attendant le bac.
+- **Trois cartes orange.** Elles couvrent 30 vis de sécurité.
+- **Interprétation.** Pour retirer des cartes sans risque, on raccourcit d'abord le délai, puis on réduit la sécurité.
+
+## Exercice 5 — Réduire le lot sans déménager l'atelier
+
+**Difficulté : 4/5**
+
+On reprend les 50 carters du cours. La somme des temps de cycle vaut 40 min, le fraisage est le goulot à 15 min. Les postes sont éloignés : le pièce à pièce est impossible pour l'instant. On fait avancer les pièces par petits lots de $q$.
+
+1. Établir la durée totale $T(q)$ pour livrer les $N = 50$ pièces.
+2. La calculer pour $q = 50$, 25, 10, 5 et 1.
+3. Les trois trajets entre postes se font en chariot, une fois par petit lot. Compter les trajets dans chaque cas.
+4. Le cariste peut faire 20 trajets au plus pour cette commande. Quel lot choisir ?
+
+**Solution**
+
+1. Le premier petit lot sort après avoir passé les quatre postes. Les suivants sortent au rythme du goulot :
+
+   $$T(q) = q \sum \text{TC} + (N - q) \times \text{TC}_{\text{goulot}}$$
+
+   On vérifie les cas du cours : $q = N$ redonne le gros lot, $q = 1$ redonne le pièce à pièce.
+
+2. et 3. Il y a $N/q$ petits lots, donc $3N/q$ trajets :
+
+   | Lot $q$ | Durée $T(q)$ | Trajets |
+   |---|---|---|
+   | 50 | 2 000 min | 3 |
+   | 25 | 1 375 min | 6 |
+   | 10 | 1 000 min | 15 |
+   | 5 | 875 min | 30 |
+   | 1 | 775 min | 150 |
+
+4. Il faut $150/q \leq 20$, donc $q \geq 7{,}5$. Le plus petit lot qui divise 50 est **10 pièces** : 1 000 min, soit la moitié du gros lot.
+
+![Exercice 5 : la durée monte en ligne droite avec la taille du lot, les trajets explosent pour les petits lots ; le lot de 10 tient dans la limite de 20 trajets](img/lean-ex-lot.svg)
+
+**Sur le graphe.**
+
+- **Droite bleue.** Chaque pièce de plus dans le lot coûte 25 min.
+- **Courbe orange.** Les trajets doublent chaque fois que le lot est divisé par deux.
+- **Interprétation.** Passer de 50 à 10 gagne 1 000 min. Passer de 10 à 1 n'en gagne que 225, et demande de rapprocher les machines.
+
+## Exercice 6 — Cartographier un bureau
+
+**Difficulté : 4/5**
+
+Le Lean marche aussi sans machine. Un service traite 10 demandes de devis par jour. On suit une demande :
+
+| Étape | Travail | Attente avant l'étape |
+|---|---|---|
+| Enregistrer la demande | 10 min | 1 jour |
+| Chiffrer | 45 min | 3 jours |
+| Faire valider par le directeur | 5 min | 2 jours |
+
+Une journée de travail compte 7 h. Le travail est si court qu'on le néglige pour compter le délai en jours.
+
+1. Calculer le temps de travail, le délai et leur rapport.
+2. Combien de demandes sont en cours dans le service ?
+3. On ne fait plus valider que les devis de plus de 10 000 €, soit 1 sur 5. Quel est le nouveau délai moyen ? Et le nombre de demandes en cours ?
+4. Le directeur propose plutôt un logiciel qui chiffre deux fois plus vite. Comparer.
+
+**Solution**
+
+1. Le travail dure $10 + 45 + 5 = 60$ min. Le délai vaut $1 + 3 + 2 = 6$ jours, soit $6 \times 420 = 2\,520$ min. Le rapport vaut $60 / 2\,520 \approx 2{,}4$ %.
+
+2. La loi de Little donne $10 \times 6 = 60$ demandes.
+
+3. Quatre devis sur cinq ne passent plus par le directeur. L'attente de validation devient $0{,}2 \times 2 = 0{,}4$ jour en moyenne. Le délai moyen tombe à $1 + 3 + 0{,}4 = 4{,}4$ jours, et les demandes en cours à 44.
+
+4. Le logiciel fait gagner 22,5 min de travail par devis. À lui seul, il ne retire aucun jour d'attente : le délai reste proche de 6 jours. Il peut aider à vider la file du chiffrage, mais il faut le mesurer avant d'acheter.
+
+![Exercice 6 : délai d'un devis, 6 jours aujourd'hui, 4,4 jours en moyenne quand la validation ne concerne plus qu'un devis sur cinq](img/lean-ex-bureau.svg)
+
+**Sur le graphe.**
+
+- **Segment orange.** L'attente de validation passe de 2 jours à 0,4 jour en moyenne.
+- **Segment bleu.** L'attente avant chiffrage reste la plus longue : c'est la prochaine cible.
+- **Interprétation.** Une règle a suffi. Comme à l'atelier, le délai vient des files d'attente.
+
+## Exercice 7 — Choisir entre une machine et un kanban (exercice pivot : décision)
+
+**Difficulté : 5/5**
 
 Le client exige une livraison en moins de 6 jours ; la traversée actuelle est de 12 jours. Deux options sont sur la table :
 
 - **Option A** : acheter une deuxième machine de fraisage, environ 120 k€.
 - **Option B** : installer le kanban d'atelier, avec chaque tampon plafonné à 1 jour de demande, en flux tiré.
 
-![Dessin 8 : exercice 3, de l'atelier actuel (12 jours), deux flèches vers l'option A (2e machine de fraisage, 120 k€) et l'option B (kanban, tampons à 1 jour)](img/lean-ex3-decision.svg)
+![Dessin 8 : exercice 7, de l'atelier actuel (12 jours), deux flèches vers l'option A (2e machine de fraisage, 120 k€) et l'option B (kanban, tampons à 1 jour)](img/lean-ex3-decision.svg)
 
 1. Calculer la traversée après l'option A seule.
 2. Calculer la traversée après l'option B seule.
 3. Quelle option choisit-on, et dans quel cas l'autre redevient-elle nécessaire ?
+
+**Rappel.** [Kanban](../fil-2-agilite/kanban.md) : limiter le travail en cours raccourcit le délai, à débit égal. La même règle sert ici pour des pièces.
 
 **Solution**
 
@@ -624,7 +784,7 @@ Le client exige une livraison en moins de 6 jours ; la traversée actuelle est d
 
 2. Option B : cinq tampons de 1 jour donnent $5 + 40 / 1\,440 \approx 5{,}03$ jours. L'objectif est atteint pour le prix de cartes et d'un chantier d'organisation.
 
-3. On choisit B. L'option A redevient nécessaire si la demande monte à 36 pièces par jour (exercice 1) : le fraisage ne suit plus le takt. La machine achète du débit, le kanban achète du délai.
+3. On choisit B. L'option A redevient nécessaire si la demande monte à 36 pièces par jour (exercice 2) : le fraisage ne suit plus le takt. La machine achète du débit, le kanban achète du délai.
 
 ::: demonstration
 
@@ -634,21 +794,21 @@ Le client exige une livraison en moins de 6 jours ; la traversée actuelle est d
 
 **Raisonnement.** Raisonnement par disjonction de cas : on calcule la traversée dans le cas A, puis dans le cas B.
 
-**Étape 1, cas A.** Une machine de plus ne change aucun stock ; la traversée reste la somme des couvertures, plus la VA :
+**Étape 1, la formule.** On note $a_i$ la couverture du tampon $i$, en jours, et $t_{\text{VA}}$ le temps de valeur ajoutée, en jours aussi :
 
-$$T_A = 12 + \frac{40}{1\,440} \approx 12{,}03\ \text{jours}$$
+$$T = \sum a_i + t_{\text{VA}}$$
 
-L'objectif n'est pas atteint :
+**Étape 2, cas A.** Une machine de plus ne change aucun $a_i$ :
 
-$$12{,}03 > 6$$
+$$T_A = (4 + 2 + 3 + 1 + 2) + \frac{40}{1\,440} \approx 12{,}03\ \text{jours}$$
 
-**Étape 2, cas B.** Chacun des 5 tampons est plafonné à 1 jour :
+L'objectif de 6 jours est raté.
+
+**Étape 3, cas B.** Chaque tampon est plafonné à 1 jour, donc $a_i = 1$ pour les cinq tampons :
 
 $$T_B = 5 \times 1 + \frac{40}{1\,440} \approx 5{,}03\ \text{jours}$$
 
-L'objectif est atteint :
-
-$$5{,}03 < 6$$
+L'objectif est atteint.
 
 **Conclusion.** L'option A laisse la traversée à 12 jours ; l'option B la ramène à 5,03 jours, sous l'objectif de 6 jours : on choisit le kanban.
 
@@ -669,19 +829,41 @@ for name, lead_time in options.items():
     print(f"option {name} : {lead_time:.2f} jours, {verdict}")
 ```
 
-![Dessin 9 : corrigé de l'exercice 3, trois barres de traversée : aujourd'hui 12 jours, option A 12 jours, option B 5 jours](img/lean-ex3-corrige.svg)
+![Dessin 9 : corrigé de l'exercice 7, trois barres de traversée : aujourd'hui 12 jours, option A 12 jours, option B 5 jours](img/lean-ex3-corrige.svg)
 
 **Sur le graphe.**
 
-- **Échelle.** 55 px par jour : les barres d'aujourd'hui et de l'option A mesurent $12 \times 55 = 660$ px.
-- **Barre verte.** L'option B mesure $5 \times 55 = 275$ px, à gauche de la ligne d'objectif placée à $6 \times 55 = 330$ px.
+- **Barres grise et orange.** Aujourd'hui et avec l'option A, la traversée reste à 12 jours.
+- **Barre verte.** L'option B s'arrête à 5 jours, avant la ligne d'objectif de 6 jours.
 - **Interprétation.** La machine ne raccourcit pas la barre : le délai vit dans les stocks.
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Une pièce passe 50 min sur les machines et 10 jours dans l'usine. Où chercher le délai ?
+2. Il reste 200 pièces en cours et l'atelier en livre 40 par jour. Quel est le délai ?
+3. L'atelier dispose de 420 min par jour et le client demande 60 pièces. Un poste met 8 min. Suit-il ?
+4. Une carte kanban manque devant le poste amont. A-t-il le droit de produire ?
+5. Pourquoi une machine plus rapide raccourcit-elle rarement le délai ?
+
+**Solution**
+
+1. **Dans les stocks et les files.** Les machines ne pèsent presque rien dans les 10 jours. À revoir : [La carte de la chaîne de valeur](#la-carte-de-la-chaine-de-valeur-voir-pour-croire).
+2. **5 jours.** $200 / 40 = 5$, par la loi de Little. À revoir : [La loi de Little](#la-loi-de-little-les-stocks-c-est-du-delai).
+3. **Non.** Le takt vaut $420 / 60 = 7$ min, et 8 dépasse 7. À revoir : [Le takt time](#le-takt-time-la-cadence-imposee-par-le-client).
+4. **Non.** Sans carte, pas de production : c'est ce qui plafonne le stock. À revoir : [Le flux tiré](#le-flux-tire-et-le-kanban-d-atelier).
+5. **Elle ne vide pas les stocks.** Le délai suit le nombre de pièces en cours. À revoir : [Pièges classiques](#pieges-classiques).
+
+## L'essentiel
+
 - La valeur se définit côté client : payée, transformant la pièce, faite du premier coup. Le ratio VA mesure sa part.
 
-  - $\boldsymbol{\text{Ratio VA} = \dfrac{\text{temps de VA}}{\text{traversée}} = \dfrac{40}{17\,280} \approx 0{,}23\ \%}$
+  - $\boldsymbol{\text{Ratio VA} = \dfrac{\text{temps de VA}}{\text{traversée}}}$
+
+- Image mentale : un voyage de 12 jours dont 40 minutes de route. Tout le reste se passe dans des salles d'attente.
 
 - Le délai vient des stocks, pas des machines : la VSM les chiffre poste par poste.
 
@@ -693,17 +875,15 @@ for name, lead_time in options.items():
 
 - Le takt time est la cadence que chaque poste doit tenir : un poste au-dessus plafonne tout l'atelier.
 
-  - $\boldsymbol{\text{Takt} = \dfrac{\text{temps disponible}}{\text{demande client}} = \dfrac{450}{30} = 15\ \text{min}}$
+  - $\boldsymbol{\text{Takt} = \dfrac{\text{temps disponible}}{\text{demande client}}}$
 
 - On ne produit que ce qui est consommé : le nombre de cartes kanban plafonne le stock.
 
-  - $\boldsymbol{K = D \times \text{couverture du tampon}}$
+  - $\boldsymbol{K = \dfrac{D \times (\text{délai} + \text{sécurité})}{\text{pièces par carte}}}$
 
-- Le lot est une cause majeure de délai : 50 pièces par lot contre 50 pièces une à une.
+- Le lot est une cause majeure de délai. Pour $N$ pièces qui avancent par paquets de $q$ :
 
-  - $\boldsymbol{N \times \sum \text{TC} = 50 \times 40 = 2\,000\ \text{min}}$
-
-  - $\boldsymbol{\sum \text{TC} + (N - 1) \times \text{TC}_{\text{goulot}} = 40 + 49 \times 15 = 775\ \text{min}}$
+  - $\boldsymbol{T(q) = q \sum \text{TC} + (N - q) \times \text{TC}_{\text{goulot}}}$
 
 # Récapitulatif / antisèche
 
@@ -714,17 +894,20 @@ for name, lead_time in options.items():
 | Relier stock et délai | Loi de Little : WIP = D × T | La loi de Little |
 | Nommer les pertes en réunion | Les 8 gaspillages (muda), plus mura et muri | Les huit gaspillages |
 | Fixer la cadence de production | Takt = temps disponible / demande client | Le takt time |
-| Arrêter la surproduction | Flux tiré et kanban, tampon plafonné | Le flux tiré |
-| Réduire le délai d'un lot de 50 | One-piece flow : 775 min contre 2 000 min | One-piece flow contre gros lots |
-| Décider machine ou organisation | Comparer l'effet sur les stocks, pas sur les machines | Exercice 3 |
+| Arrêter la surproduction | Cartes : demande × (délai + sécurité) / pièces par carte | Exercice 4 |
+| Réduire le délai d'une commande | Faire avancer des petits lots : $T(q) = q \sum \text{TC} + (N - q) \times \text{TC}_{\text{goulot}}$ | Exercice 5 |
+| Raccourcir un délai de bureau | Compter les jours d'attente entre les étapes, puis en supprimer une | Exercice 6 |
+| Décider machine ou organisation | Comparer l'effet sur les stocks, pas sur les machines | Exercice 7 |
 
 # Ressources et liens
 
-- [ISO 22468:2020, Value stream management (VSM) — fiche ISO](https://www.iso.org/standard/73292.html)
-- [VSM value stream mapping expliqué (recherche YouTube)](https://www.youtube.com/results?search_query=value+stream+mapping+VSM+explic%C3%A9+atelier)
-- [Les 8 gaspillages muda du Lean (recherche YouTube)](https://www.youtube.com/results?search_query=lean+8+gaspillages+muda)
-- [Calculer un takt time (recherche YouTube)](https://www.youtube.com/results?search_query=takt+time+calcul+production)
-- [Kanban d'atelier et flux tiré (recherche YouTube)](https://www.youtube.com/results?search_query=kanban+atelier+flux+tir%C3%A9+manufacturing)
-- [One-piece flow contre production par lots (recherche YouTube)](https://www.youtube.com/results?search_query=one+piece+flow+vs+batch+production)
+## Sources du cours
+
+- [Toyota, *Toyota Production System* (en anglais)](https://global.toyota/en/company/vision-and-philosophy/production-system/) : jidoka, juste-à-temps, kanban, kaizen.
+- [ISO 22468:2020, *Value stream management (VSM)* (fiche ISO)](https://www.iso.org/standard/73292.html) : méthode et indicateurs de la carte de la chaîne de valeur.
+
+## Vidéos et liens
+
+- [Programme du BUT Génie mécanique et productique, annexe 10 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

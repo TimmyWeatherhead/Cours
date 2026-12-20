@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" font-family="Arial, Helvetica, sans-serif">
+  <title>Ce qui entoure la cellule de palettisation</title>
+  <rect x="4" y="4" width="912" height="462" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Ce qui entoure la cellule de palettisation</text>
+  <polyline points="460.0,225.0 150.0,110.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polyline points="460.0,225.0 460.0,95.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polyline points="460.0,225.0 770.0,110.0" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+  <polyline points="460.0,225.0 800.0,225.0" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+  <polyline points="460.0,225.0 770.0,340.0" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+  <polyline points="460.0,225.0 460.0,355.0" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+  <polyline points="460.0,225.0 150.0,340.0" fill="none" stroke="#059669" stroke-width="2.5"/>
+  <polyline points="460.0,225.0 120.0,225.0" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+  <rect x="60.0" y="81.0" width="180.0" height="58.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="60.0" y="81.0" width="180.0" height="58.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="150.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle">Employés</text>
+  <rect x="370.0" y="66.0" width="180.0" height="58.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="370.0" y="66.0" width="180.0" height="58.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="460.0" y="90.0" font-size="14" fill="#1f2937" text-anchor="middle">Conducteur</text>
+  <text x="460.0" y="110.0" font-size="14" fill="#1f2937" text-anchor="middle">du chariot</text>
+  <rect x="680.0" y="81.0" width="180.0" height="58.0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" rx="10"/>
+  <rect x="680.0" y="81.0" width="180.0" height="58.0" fill="#ea580c" rx="10" fill-opacity="0.1"/>
+  <text x="770.0" y="115.0" font-size="14" fill="#1f2937" text-anchor="middle">Cartons</text>
+  <rect x="710.0" y="196.0" width="180.0" height="58.0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" rx="10"/>
+  <rect x="710.0" y="196.0" width="180.0" height="58.0" fill="#ea580c" rx="10" fill-opacity="0.1"/>
+  <text x="800.0" y="230.0" font-size="14" fill="#1f2937" text-anchor="middle">Palette</text>
+  <rect x="680.0" y="311.0" width="180.0" height="58.0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" rx="10"/>
+  <rect x="680.0" y="311.0" width="180.0" height="58.0" fill="#ea580c" rx="10" fill-opacity="0.1"/>
+  <text x="770.0" y="345.0" font-size="14" fill="#1f2937" text-anchor="middle">Réseau électrique</text>
+  <rect x="370.0" y="326.0" width="180.0" height="58.0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" rx="10"/>
+  <rect x="370.0" y="326.0" width="180.0" height="58.0" fill="#ea580c" rx="10" fill-opacity="0.1"/>
+  <text x="460.0" y="360.0" font-size="14" fill="#1f2937" text-anchor="middle">Air comprimé</text>
+  <rect x="60.0" y="311.0" width="180.0" height="58.0" fill="#ffffff" stroke="#059669" stroke-width="1.5" rx="10"/>
+  <rect x="60.0" y="311.0" width="180.0" height="58.0" fill="#059669" rx="10" fill-opacity="0.1"/>
+  <text x="150.0" y="345.0" font-size="14" fill="#1f2937" text-anchor="middle">Sol de l'atelier</text>
+  <rect x="30.0" y="196.0" width="180.0" height="58.0" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5" rx="10"/>
+  <rect x="30.0" y="196.0" width="180.0" height="58.0" fill="#7c3aed" rx="10" fill-opacity="0.1"/>
+  <text x="120.0" y="220.0" font-size="14" fill="#1f2937" text-anchor="middle">Nombre de cartons</text>
+  <text x="120.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle">demandé</text>
+  <rect x="350.0" y="187.0" width="220.0" height="76.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5" rx="10"/>
+  <rect x="350.0" y="187.0" width="220.0" height="76.0" fill="#1f2937" rx="10" fill-opacity="0.1"/>
+  <text x="460.0" y="220.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">La cellule</text>
+  <text x="460.0" y="240.0" font-size="14" fill="#1f2937" text-anchor="middle">de palettisation</text>
+  <rect x="130.0" y="427.0" width="16.0" height="16.0" fill="#2563eb"/>
+  <text x="153.0" y="440.0" font-size="14" fill="#1f2937" text-anchor="start">usagers</text>
+  <rect x="315.0" y="427.0" width="16.0" height="16.0" fill="#ea580c"/>
+  <text x="338.0" y="440.0" font-size="14" fill="#1f2937" text-anchor="start">autres objets</text>
+  <rect x="500.0" y="427.0" width="16.0" height="16.0" fill="#7c3aed"/>
+  <text x="523.0" y="440.0" font-size="14" fill="#1f2937" text-anchor="start">données</text>
+  <rect x="685.0" y="427.0" width="16.0" height="16.0" fill="#059669"/>
+  <text x="708.0" y="440.0" font-size="14" fill="#1f2937" text-anchor="start">environnement</text>
+</svg>

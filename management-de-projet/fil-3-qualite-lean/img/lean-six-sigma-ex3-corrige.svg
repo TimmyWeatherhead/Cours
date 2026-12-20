@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400">
-  <title>Exercice 3, correction : Cpk de la situation actuelle (0,56), de l'option A (1,33) et de l'option B (1,80), avec la cible client à 1,33</title>
+  <title>Exercice 7, correction : Cpk de la situation actuelle (0,56), de l'option A (1,33) et de l'option B (1,80), avec la cible client à 1,33</title>
   <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="30" y="36" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Exercice 3, correction : Cpk obtenu selon l'option choisie</text>
+  <text x="30" y="36" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Exercice 7, correction : Cpk obtenu selon l'option choisie</text>
 
   <!-- target line -->
   <line x1="70" y1="130" x2="890" y2="130" stroke="#b91c1c" stroke-width="2" stroke-dasharray="9 5"/>

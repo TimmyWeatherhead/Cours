@@ -38,7 +38,7 @@
 <line x1="426.7" y1="265.0" x2="426.7" y2="330.0" stroke="#059669" stroke-width="1.6" stroke-dasharray="5 4"/>
 <circle cx="426.7" cy="265.0" r="7" fill="#059669"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="414.7" y="251.0" font-size="14" fill="#059669" text-anchor="end" font-weight="bold">λ = 8 : Wq = 10 min</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="513.3" y="96.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">attente trop longue</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="513.3" y="66" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">attente trop longue</text>
 <rect x="640" y="110" width="250" height="170" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765.0" y="142.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">μ = 12 par heure</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="765.0" y="172.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">λ = 8 : ρ ≈ 0,67</text>

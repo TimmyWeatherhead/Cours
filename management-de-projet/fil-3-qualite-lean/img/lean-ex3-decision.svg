@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380">
-  <title>Exercice 3 (pivot) : choisir entre une deuxième machine de fraisage et le kanban</title>
+  <title>Exercice 7 (pivot) : choisir entre une deuxième machine de fraisage et le kanban</title>
   <rect x="10" y="10" width="900" height="360" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
-  <text x="30" y="40" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937">Exercice 3 (pivot) — objectif client : livrer en moins de 6 jours (aujourd'hui : 12 jours)</text>
+  <text x="30" y="40" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937">Exercice 7 (pivot) — objectif client : livrer en moins de 6 jours (aujourd'hui : 12 jours)</text>
 
   <!-- situation actuelle -->
   <rect x="60" y="150" width="200" height="100" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>

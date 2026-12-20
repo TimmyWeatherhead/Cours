@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 5 : la pieuvre du nettoyage, corrigée</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : la pieuvre du nettoyage, corrigée</text>
+  <polyline points="393.5,196.0 150.0,196.0" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+  <polyline points="511.8,187.4 770.0,100.0" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+  <polyline points="393.5,214.0 150.0,214.0" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+  <polyline points="526.5,205.0 770.0,205.0" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+  <polyline points="511.8,222.6 770.0,310.0" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+  <polyline points="425.1,228.8 270.0,335.0" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+  <polyline points="482.6,231.3 580.0,345.0" fill="none" stroke="#ea580c" stroke-width="2.4"/>
+  <rect x="75.0" y="183.0" width="150.0" height="44.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" rx="6"/>
+  <text x="150.0" y="210.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">opérateur</text>
+  <rect x="695.0" y="78.0" width="150.0" height="44.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" rx="6"/>
+  <text x="770.0" y="105.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">poussières</text>
+  <rect x="695.0" y="183.0" width="150.0" height="44.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" rx="6"/>
+  <text x="770.0" y="202.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">énergie</text>
+  <text x="770.0" y="218.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">électrique</text>
+  <rect x="695.0" y="288.0" width="150.0" height="44.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" rx="6"/>
+  <text x="770.0" y="315.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">eau de lavage</text>
+  <rect x="195.0" y="313.0" width="150.0" height="44.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" rx="6"/>
+  <text x="270.0" y="332.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">règles de</text>
+  <text x="270.0" y="348.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">sécurité</text>
+  <rect x="505.0" y="323.0" width="150.0" height="44.0" fill="#f3f4f6" stroke="#6b7280" stroke-width="1.5" rx="6"/>
+  <text x="580.0" y="350.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">sol</text>
+  <ellipse cx="460" cy="205" rx="95" ry="40" fill="#ede9fe" stroke="#7c3aed" stroke-width="2.4"/>
+  <text x="460.0" y="202.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">Moyen de</text>
+  <text x="460.0" y="218.0" font-size="14" fill="#7c3aed" text-anchor="middle" font-weight="bold">palettisation</text>
+  <text x="317.4" y="200.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">N1</text>
+  <text x="614.5" y="156.7" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">N1</text>
+  <text x="272.6" y="218.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">N3</text>
+  <text x="625.0" y="209.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">N3</text>
+  <text x="614.5" y="261.3" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">N2</text>
+  <text x="377.6" y="265.4" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">N4</text>
+  <text x="536.1" y="286.8" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">N5</text>
+  <text x="150.0" y="80.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">N2 devient une fonction contrainte.</text>
+  <text x="150.0" y="100.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">N5 est ajoutée.</text>
+</svg>

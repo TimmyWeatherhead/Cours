@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 5 : cartes encore sans retouche après chaque opération</title>
+  <rect x="4" y="4" width="912" height="412" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : cartes encore sans retouche après chaque opération</text>
+  <polyline points="90.0,350.0 880.0,350.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="354.0" font-size="12.5" fill="#6b7280" text-anchor="end">0</text>
+  <polyline points="90.0,303.4 880.0,303.4" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="307.4" font-size="12.5" fill="#6b7280" text-anchor="end">20</text>
+  <polyline points="90.0,256.9 880.0,256.9" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="260.9" font-size="12.5" fill="#6b7280" text-anchor="end">40</text>
+  <polyline points="90.0,210.3 880.0,210.3" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="214.3" font-size="12.5" fill="#6b7280" text-anchor="end">60</text>
+  <polyline points="90.0,163.8 880.0,163.8" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="167.8" font-size="12.5" fill="#6b7280" text-anchor="end">80</text>
+  <polyline points="90.0,117.2 880.0,117.2" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="121.2" font-size="12.5" fill="#6b7280" text-anchor="end">100</text>
+  <polyline points="90.0,74.0 90.0,350.0 880.0,350.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="86.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">% des cartes</text>
+  <rect x="116.3" y="119.6" width="79.0" height="230.4" fill="#2563eb"/>
+  <text x="155.8" y="110.6" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">99,0 %</text>
+  <text x="155.8" y="370.0" font-size="13" fill="#1f2937" text-anchor="middle">opération 1</text>
+  <rect x="248.0" y="124.2" width="79.0" height="225.8" fill="#2563eb"/>
+  <text x="287.5" y="115.2" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">97,0 %</text>
+  <text x="287.5" y="370.0" font-size="13" fill="#1f2937" text-anchor="middle">opération 2</text>
+  <rect x="379.7" y="131.0" width="79.0" height="219.0" fill="#2563eb"/>
+  <text x="419.2" y="122.0" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">94,1 %</text>
+  <text x="419.2" y="370.0" font-size="13" fill="#1f2937" text-anchor="middle">opération 3</text>
+  <rect x="511.3" y="132.0" width="79.0" height="218.0" fill="#2563eb"/>
+  <text x="550.8" y="123.0" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">93,6 %</text>
+  <text x="550.8" y="370.0" font-size="13" fill="#1f2937" text-anchor="middle">opération 4</text>
+  <rect x="643.0" y="153.8" width="79.0" height="196.2" fill="#ea580c"/>
+  <text x="682.5" y="144.8" font-size="13.5" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">84,3 %</text>
+  <text x="682.5" y="370.0" font-size="13" fill="#1f2937" text-anchor="middle">opération 5</text>
+  <rect x="774.7" y="157.8" width="79.0" height="192.2" fill="#2563eb"/>
+  <text x="814.2" y="148.8" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">82,6 %</text>
+  <text x="814.2" y="370.0" font-size="13" fill="#1f2937" text-anchor="middle">opération 6</text>
+</svg>

@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
 <title id="t">Exercice 7 : réseau du réducteur ; estimations optimiste, probable et pessimiste en jours : A (1 ; 1 ; 1), B (5 ; 6 ; 9), C (3 ; 4 ; 7), D (1 ; 2 ; 3), E (2 ; 3 ; 4), F (1 ; 1 ; 1) ; chemin critique B, D, E, F en orange ; délai contractuel 13 jours, pénalité 2 000 €</title>
 <rect x="1" y="1" width="898" height="378" rx="14" fill="#ffffff" stroke="#d1d5db"/>
-<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Le réducteur : durées incertaines (optimiste ; probable ; pessimiste)</text>
-<line x1="159.0" y1="120.0" x2="237.0" y2="120.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ak)"/>
-<line x1="359.0" y1="120.0" x2="457.0" y2="210.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ak)"/>
-<line x1="579.0" y1="210.0" x2="667.0" y2="210.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ak)"/>
-<line x1="319.0" y1="300.0" x2="457.0" y2="210.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
-<line x1="319.0" y1="210.0" x2="457.0" y2="210.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="177.0" y1="120.0" x2="221.0" y2="120.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="377.0" y1="130.0" x2="441.0" y2="190.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="597.0" y1="210.0" x2="651.0" y2="210.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="337.0" y1="295.0" x2="441.0" y2="230.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
+<line x1="337.0" y1="210.0" x2="441.0" y2="210.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
 <rect x="185.0" y="268" width="150" height="64" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="292.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A réception</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="260.0" y="318.0" font-size="13" fill="#374151" text-anchor="middle" font-weight="bold">1 ; 1 ; 1</text>

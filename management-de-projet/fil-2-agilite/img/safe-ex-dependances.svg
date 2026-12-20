@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 5 : chances que toutes les équipes soient prêtes</title>
+  <rect x="4" y="4" width="912" height="422" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : chances que toutes les équipes soient prêtes</text>
+  <polyline points="80.0,321.1 880.0,321.1" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="325.1" font-size="12.5" fill="#6b7280" text-anchor="end">40 %</text>
+  <polyline points="80.0,243.3 880.0,243.3" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="247.3" font-size="12.5" fill="#6b7280" text-anchor="end">60 %</text>
+  <polyline points="80.0,165.6 880.0,165.6" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="169.6" font-size="12.5" fill="#6b7280" text-anchor="end">80 %</text>
+  <polyline points="80.0,87.8 880.0,87.8" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="91.8" font-size="12.5" fill="#6b7280" text-anchor="end">100 %</text>
+  <text x="121.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1</text>
+  <text x="223.6" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">2</text>
+  <text x="326.2" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">3</text>
+  <text x="428.7" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">4</text>
+  <text x="531.3" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">5</text>
+  <text x="633.8" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">6</text>
+  <text x="736.4" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">7</text>
+  <text x="839.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">8</text>
+  <polyline points="80.0,74.0 80.0,360.0 880.0,360.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880.0" y="402.0" font-size="12.5" fill="#6b7280" text-anchor="end">nombre d'équipes nécessaires</text>
+  <text x="76.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">chances</text>
+  <polyline points="121.0,126.7 223.6,161.7 326.2,193.2 428.7,221.5 531.3,247.0 633.8,270.0 736.4,290.7 839.0,309.3" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <circle cx="121.0" cy="126.7" r="5" fill="#ea580c"/>
+  <text x="121.0" y="152.7" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">90 %</text>
+  <circle cx="223.6" cy="161.7" r="5" fill="#ea580c"/>
+  <text x="223.6" y="187.7" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">81 %</text>
+  <circle cx="326.2" cy="193.2" r="5" fill="#ea580c"/>
+  <circle cx="428.7" cy="221.5" r="5" fill="#ea580c"/>
+  <circle cx="531.3" cy="247.0" r="5" fill="#ea580c"/>
+  <text x="531.3" y="273.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">59 %</text>
+  <circle cx="633.8" cy="270.0" r="5" fill="#ea580c"/>
+  <circle cx="736.4" cy="290.7" r="5" fill="#ea580c"/>
+  <circle cx="839.0" cy="309.3" r="5" fill="#ea580c"/>
+  <text x="839.0" y="335.3" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">43 %</text>
+  <polyline points="121.0,95.6 223.6,103.2 326.2,110.6 428.7,118.0 531.3,125.1 633.8,132.2 736.4,139.1 839.0,145.8" fill="none" stroke="#059669" stroke-width="3"/>
+  <circle cx="121.0" cy="95.6" r="5" fill="#059669"/>
+  <text x="121.0" y="83.6" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">98 %</text>
+  <circle cx="223.6" cy="103.2" r="5" fill="#059669"/>
+  <circle cx="326.2" cy="110.6" r="5" fill="#059669"/>
+  <circle cx="428.7" cy="118.0" r="5" fill="#059669"/>
+  <circle cx="531.3" cy="125.1" r="5" fill="#059669"/>
+  <text x="531.3" y="113.1" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">90 %</text>
+  <circle cx="633.8" cy="132.2" r="5" fill="#059669"/>
+  <circle cx="736.4" cy="139.1" r="5" fill="#059669"/>
+  <circle cx="839.0" cy="145.8" r="5" fill="#059669"/>
+  <text x="839.0" y="133.8" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">85 %</text>
+  <text x="592.8" y="235.6" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">9 fois sur 10 par équipe</text>
+  <text x="685.1" y="169.4" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">98 fois sur 100 par équipe</text>
+</svg>

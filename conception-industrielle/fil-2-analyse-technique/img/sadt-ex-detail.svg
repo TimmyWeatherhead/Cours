@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 7 : combien de diagrammes pour chaque niveau ?</title>
+  <rect x="4" y="4" width="912" height="412" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : combien de diagrammes pour chaque niveau ?</text>
+  <polyline points="90.0,340.0 880.0,340.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="344.0" font-size="12.5" fill="#6b7280" text-anchor="end">0</text>
+  <polyline points="90.0,282.2 880.0,282.2" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="286.2" font-size="12.5" fill="#6b7280" text-anchor="end">20</text>
+  <polyline points="90.0,224.4 880.0,224.4" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="228.4" font-size="12.5" fill="#6b7280" text-anchor="end">40</text>
+  <polyline points="90.0,166.7 880.0,166.7" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="170.7" font-size="12.5" fill="#6b7280" text-anchor="end">60</text>
+  <polyline points="90.0,108.9 880.0,108.9" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="112.9" font-size="12.5" fill="#6b7280" text-anchor="end">80</text>
+  <polyline points="90.0,74.0 90.0,340.0 880.0,340.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="86.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">nombre total de diagrammes</text>
+  <rect x="125.5" y="337.1" width="59.2" height="2.9" fill="#ea580c"/>
+  <text x="155.2" y="330.1" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">1</text>
+  <rect x="192.7" y="337.1" width="59.2" height="2.9" fill="#059669"/>
+  <text x="222.3" y="330.1" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">1</text>
+  <text x="188.8" y="360.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">niveau 1</text>
+  <rect x="323.0" y="325.6" width="59.2" height="14.4" fill="#ea580c"/>
+  <text x="352.7" y="318.6" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">5</text>
+  <rect x="390.2" y="334.2" width="59.2" height="5.8" fill="#059669"/>
+  <text x="419.8" y="327.2" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">2</text>
+  <text x="386.2" y="360.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">niveau 2</text>
+  <rect x="520.5" y="279.3" width="59.2" height="60.7" fill="#ea580c"/>
+  <text x="550.2" y="297.3" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">21</text>
+  <rect x="587.7" y="331.3" width="59.2" height="8.7" fill="#059669"/>
+  <text x="617.3" y="324.3" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">3</text>
+  <text x="583.8" y="360.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">niveau 3</text>
+  <rect x="718.1" y="94.4" width="59.2" height="245.6" fill="#ea580c"/>
+  <text x="747.7" y="87.4" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">85</text>
+  <rect x="785.2" y="328.4" width="59.2" height="11.6" fill="#059669"/>
+  <text x="814.8" y="321.4" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">4</text>
+  <text x="781.2" y="360.0" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">niveau 4</text>
+  <polyline points="90.0,264.9 880.0,264.9" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <text x="105.8" y="255.9" font-size="13.5" fill="#dc2626" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">budget de 40 h : 26 diagrammes</text>
+  <rect x="230.0" y="384.0" width="14.0" height="14.0" fill="#ea580c"/>
+  <text x="250.0" y="396.0" font-size="13" fill="#1f2937" text-anchor="start">détailler toutes les boîtes</text>
+  <rect x="500.0" y="384.0" width="14.0" height="14.0" fill="#059669"/>
+  <text x="520.0" y="396.0" font-size="13" fill="#1f2937" text-anchor="start">détailler une seule boîte par niveau</text>
+</svg>

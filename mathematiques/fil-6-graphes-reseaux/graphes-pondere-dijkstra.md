@@ -13,6 +13,20 @@ resume: Quand chaque liaison a une longueur, un temps ou un coût, l'algorithme 
 
 > **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : chaîne et longueur d'une chaîne (nombre d'arêtes), graphe orienté pondéré associé à une chaîne de Markov ; programme de spécialité (même BO) · algorithmique : boucle, liste · le graphe pondéré par des distances, la longueur d'une chaîne comme somme des poids, le plus court chemin et l'algorithme de Dijkstra n'y figurent pas, ni au programme de numérique et sciences informatiques (même BO), qui demande seulement de chercher un chemin : ce cours est un approfondissement, qui prépare le PERT du BUT
 
+**À la fin de ce cours, vous saurez :**
+
+- dérouler l'algorithme de Dijkstra dans un tableau et lire le chemin (exercices 1 et 2) ;
+- dire quand il se trompe, à cause d'un poids négatif (exercice 3) ;
+- refaire un trajet quand une allée ferme ou qu'un passage est imposé (exercices 4 et 5) ;
+- programmer le trajet le plus rapide d'une machine (exercice 6) ;
+- choisir un trajet quand une durée dépend du hasard (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Des arêtes qui ont un poids
@@ -82,7 +96,7 @@ On cherche le trajet le plus court.
 ::: niveau Seconde
 Sur le dessin, l'allée M–B (6 m) semble le moyen le plus rapide d'atteindre B. Pourtant le détour M → A → B ne fait que $3 + 2 = 5$ m : le chemin direct n'est pas toujours le plus court.
 
-De M à K, sans repasser deux fois par le même poste, il y a 7 trajets ; leurs longueurs vont de 8 m (M → A → B → C → K) à 16 m (M → A → C → B → D → K). Ici, on peut encore tous les écrire.
+De M à K, sans repasser deux fois par le même poste, il y a 7 trajets. Le plus court fait 8 m : M → A → B → C → K. Le plus long fait 16 m : M → A → C → B → D → K. Ici, on peut encore tous les écrire.
 
 Mais dès qu'il y a quelques postes de plus, il en existe des dizaines, puis bien davantage : les essayer tous à la main devient impossible. Il faut une **méthode**, c'est-à-dire un **algorithme**, qui trouve à coup sûr le meilleur trajet sans tout essayer.
 :::
@@ -90,7 +104,7 @@ Mais dès qu'il y a quelques postes de plus, il en existe des dizaines, puis bie
 ::: niveau Première
 Sur le dessin, l'allée M–B (6 m) semble le moyen le plus rapide d'atteindre B. Pourtant le détour M → A → B ne fait que $3 + 2 = 5$ m : le chemin direct n'est pas toujours le plus court.
 
-De M à K, sans repasser deux fois par le même poste, il y a 7 trajets ; leurs longueurs forment la liste `[8, 9, 10, 12, 13, 15, 16]` (en m), dont le plus petit élément est 8. Ici, on peut encore tous les écrire.
+De M à K, sans repasser deux fois par le même poste, il y a 7 trajets. Leurs longueurs, en mètres, forment la liste `[8, 9, 10, 12, 13, 15, 16]`. Son plus petit élément est 8. Ici, on peut encore tous les écrire.
 
 Mais le nombre de trajets grandit très vite avec le nombre de postes : les énumérer devient impossible. Il faut un **algorithme** qui trouve à coup sûr le meilleur trajet sans tout essayer.
 :::
@@ -233,7 +247,7 @@ Le coût provisoire de $C$ est au moins celui de B, sinon on aurait choisi $C$ :
 
 $$c_C \geq c_B$$
 
-La partie du chemin de M à $C$ coûte au moins $c_C$ : le sommet qui précède $C$ est visité, et quand on l'a marqué, la mise à jour a donné à $C$ un coût au plus égal à celui de ce passage.
+La partie du chemin de M à $C$ coûte au moins $c_C$. En effet, le sommet qui précède $C$ est visité. Quand on l'a marqué, la mise à jour a donné à $C$ un coût au plus égal à celui de ce passage.
 
 La suite du chemin, de $C$ à B, ajoute une somme de poids $r$ positive ou nulle :
 
@@ -385,7 +399,13 @@ Au BUT, l'[ordonnancement PERT](graphes-ordonnancement-pert.md) lit un graphe or
 
 # Exemple travaillé
 
-**Acheminer un lot du magasin au contrôle.** Dans l'atelier du dessin, les allées mesurent (en m) : M–A = 3, M–B = 6, A–B = 2, A–C = 5, B–C = 1, B–D = 4, C–K = 2, D–K = 3. Quel est le plus court trajet de M à K ?
+**Acheminer un lot du magasin au contrôle.** On reprend l'atelier du dessin, avec ses huit allées en mètres :
+
+- **Depuis M.** M–A = 3, M–B = 6.
+- **Depuis A et B.** A–B = 2, A–C = 5, B–C = 1, B–D = 4.
+- **Vers K.** C–K = 2, D–K = 3.
+
+Quel est le plus court trajet de M à K ?
 
 **Étape 1, initialiser.** Le départ M a le coût 0 ; tous les autres ont le coût $\infty$ (pas encore atteints).
 
@@ -462,7 +482,7 @@ Le programme affiche les coûts M 0, A 3, B 5, C 6, D 9, K 8 et le chemin `M -> 
 
 > **Piège classique** : marquer les sommets dans l'ordre du dessin au lieu du plus petit coût. Si l'on marque M, puis A, puis C (« sur la route »), C reste à 8 et K à 10 : on rate le passage par B qui donne 8. Le sommet marqué est **toujours** le plus petit coût non visité.
 
-> **Piège n°2** : oublier un voisin qui a déjà un coût. Au tour 2, B vaut déjà 6 ; sans la comparaison à 3 + 2 = 5, B reste à 6, puis C passe à 7 au lieu de 6 et K à 9 au lieu de 8. On examine **tous** les voisins non visités.
+> **Piège n°2** : oublier un voisin qui a déjà un coût. Au tour 2, B vaut déjà 6. Sans la comparaison à 3 + 2 = 5, B reste à 6. Ensuite, C passe à 7 au lieu de 6, et K à 9 au lieu de 8. On examine **tous** les voisins non visités.
 
 > **Piège n°3** : appliquer Dijkstra avec des poids négatifs. Un sommet déclaré définitif pourrait encore baisser, et l'algorithme le rate (exercice 3). Un temps ou une distance n'est jamais négatif ; un coût avec une remise peut l'être, et il faut alors un autre algorithme (Bellman-Ford).
 
@@ -633,7 +653,7 @@ for but in ("D", "K"):
 
 **Difficulté : 3/5**
 
-Un graphe **orienté** (chaque arête a un sens) a trois liaisons : S → A de coût 2, S → B de coût 3 et B → A de coût −2 (une remise accordée si l'on passe par B).
+Un graphe **orienté** (chaque arête a un sens) a trois liaisons : S → A de coût 2, S → B de coût 3 et B → A de coût −2. Ce coût négatif est une remise accordée si l'on passe par B.
 
 1. Appliquer Dijkstra depuis S. Quel coût trouve-t-on pour A ?
 2. Quel est le vrai plus court chemin de S à A ? Pourquoi Dijkstra se trompe-t-il ?
@@ -702,7 +722,11 @@ print("chemin S -> B -> A :", 3 + (-2))
 
 **Difficulté : 3/5**
 
-**Énoncé.** Les allées d'un atelier relient cinq postes ; leurs durées de parcours, en minutes, sont : M–A = 2, M–B = 5, A–B = 2, A–C = 6, B–C = 3, B–D = 7 et C–D = 2.
+**Énoncé.** Les allées d'un atelier relient cinq postes. Voici leurs durées de parcours, en minutes :
+
+- **Depuis M.** M–A = 2, M–B = 5.
+- **Depuis A.** A–B = 2, A–C = 6.
+- **Depuis B et C.** B–C = 3, B–D = 7, C–D = 2.
 
 1. Dérouler Dijkstra depuis M. Quel est le plus court trajet de M à D ?
 2. L'allée B–C est fermée pour travaux. Refaire le calcul. Combien de temps perd-on ?
@@ -819,7 +843,7 @@ print(f"B-C fermée : {apres[1]}, {apres[0]} min ; perte {apres[0] - avant[0]} m
 
 **On cherche.** Le plus court trajet de S à T qui passe par Q.
 
-**Raisonnement.** Démonstration directe : un trajet par Q est un trajet de S à Q suivi d'un trajet de Q à T ; sa durée est la plus petite quand chacun des deux morceaux est le plus court possible.
+**Raisonnement.** Démonstration directe : un trajet par Q est un trajet de S à Q suivi d'un trajet de Q à T. Sa durée est la plus petite quand chacun des deux morceaux est le plus court possible.
 
 **Étape 1, de S à Q.** Les deux candidats sont :
 
@@ -883,7 +907,11 @@ print(f"coût du contrôle : {par_q - depuis_s['T']} min")
 
 **Difficulté : 4/5**
 
-Une fraiseuse à commande numérique doit aller de l'origine O au point de contrôle P sans toucher les brides. Les trajets possibles et leurs durées (en secondes) sont : O–A = 4, O–B = 2, B–A = 1, A–P = 3, B–P = 7, A–C = 2 et C–P = 2.
+Une fraiseuse à commande numérique doit aller de l'origine O au point de contrôle P sans toucher les brides. Voici les trajets possibles et leurs durées, en secondes :
+
+- **Depuis O.** O–A = 4, O–B = 2.
+- **Depuis B.** B–A = 1, B–P = 7.
+- **Depuis A et C.** A–P = 3, A–C = 2, C–P = 2.
 
 ![Table de la fraiseuse vue de dessus : pièce brute bleue, deux brides hachurées, origine O, points A, B, C et point de contrôle P ; trajets en pointillé violet avec leurs durées : O-A 4 s, O-B 2 s, B-A 1 s, A-P 3 s, B-P 7 s, A-C 2 s, C-P 2 s](img/dij-cn.svg)
 
@@ -1012,7 +1040,11 @@ Sur le trajet B–C, une porte coupe-feu est fermée 3 fois sur 10 ; quand elle 
 
 ::: demonstration
 
-**Données.** Durées M–A 40, M–B 30, A–P 45, B–C 20, C–P 25, A–C 15 (s) ; porte fermée avec la probabilité $p = 0{,}3$ ; attente 60 s ; 40 trajets par jour.
+**Données.**
+
+- **Durées en secondes.** M–A 40, M–B 30, A–P 45, B–C 20, C–P 25, A–C 15.
+- **Porte.** Fermée avec la probabilité $p = 0{,}3$ ; attente $a = 60$ s.
+- **Cadence.** 40 trajets par jour.
 
 **On cherche.** Le trajet de plus petite durée moyenne, le seuil de $p$ et le gain par jour.
 
@@ -1058,7 +1090,7 @@ $$p \leqslant \frac{5}{60} = \frac{1}{12} \approx 0{,}083$$
 
 $$40 \times 13 = 520 \text{ s} \approx 8{,}7 \text{ min par jour}$$
 
-**Conclusion.** Tant que la porte est fermée plus d'une fois sur 12, le trajet M → A → C → P est le plus rapide en moyenne ; avec $p = 0{,}3$, il fait gagner 13 s par trajet et 520 s par jour.
+**Conclusion.** Dès que la porte est fermée plus d'une fois sur 12, le trajet M → A → C → P est le plus rapide en moyenne. Avec $p = 0{,}3$, il fait gagner 13 s par trajet et 520 s par jour.
 
 :::
 
@@ -1123,7 +1155,27 @@ print(f"gain par jour : {fr(round(TRIPS_PER_DAY * (via_b - best_time), 6))} s")
 
 # Ce qu'il faut retenir
 
-- Un graphe pondéré porte un poids positif sur chaque arête ; dans ce cours, la longueur d'une chaîne est la somme des poids (au programme de mathématiques expertes, c'est son nombre d'arêtes).
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les questions 1 à 3 portent sur le même réseau, en minutes : S–A = 5, S–B = 2, B–A = 1, A–T = 4 et B–T = 8.
+
+1. Quel sommet marque-t-on juste après S ? Quel coût prend alors A ?
+2. Quel est le plus court trajet de S à T, et combien de temps dure-t-il ?
+3. Après le marquage de B, T a le coût 10. Peut-on s'arrêter là ? Justifiez.
+4. Une remise donne un coût de −3 € à une liaison. Peut-on utiliser Dijkstra ? Que fait-on ?
+5. Cette question vient du cours sur les parcours. Dans quel cas un simple parcours en largeur suffit-il pour trouver le plus court trajet ?
+
+**Solution**
+
+1. **On marque B, et A passe à 3.** B a le plus petit coût, 2. Passer par B donne 2 + 1 = 3, mieux que 5. À revoir : [La mise à jour d'un voisin](#la-mise-a-jour-d-un-voisin).
+2. **S → B → A → T, en 7 minutes.** A, marqué avec le coût 3, donne à T le coût 3 + 4 = 7. À revoir : [Remonter les prédécesseurs](#remonter-les-predecesseurs).
+3. **Non.** Le coût 10 est provisoire : il descend à 7 au tour suivant. On s'arrête quand T est marqué. À revoir : le piège n°4 dans [Pièges classiques](#pieges-classiques).
+4. **Non, on prend Bellman-Ford.** Un coût négatif peut faire baisser un sommet déjà marqué. À revoir : [Les cousins de Dijkstra](#les-cousins-de-dijkstra).
+5. **Quand toutes les liaisons ont la même longueur.** Il suffit alors de compter les liaisons. À revoir : [parcours en largeur et en profondeur](graphes-parcours-largeur-profondeur.md).
+
+## L'essentiel
+
+- Un graphe pondéré porte un poids positif sur chaque arête. Dans ce cours, la longueur d'une chaîne est la somme de ses poids.
 - Dijkstra marque à chaque tour le plus petit coût non visité, puis met à jour ses voisins.
   - $\boldsymbol{\text{coût}(V) \leftarrow \min\big(\text{coût}(V) \,;\, \text{coût}(S) + w(S, V)\big)}$
 - Un sommet marqué a un coût définitif, parce que les poids sont positifs ou nuls.
@@ -1159,9 +1211,6 @@ print(f"gain par jour : {fr(round(TRIPS_PER_DAY * (via_b - best_time), 6))} s")
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Graphes pondérés](https://youtu.be/ZEiOWcqX7S4)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Trouver le plus court chemin avec l'algorithme de Dijkstra](https://youtu.be/rHylCtXtdNs)
-- [Vidéos : algorithme de Dijkstra pas à pas, tableau (YouTube)](https://www.youtube.com/results?search_query=algorithme+de+dijkstra+tableau+pas+%C3%A0+pas)
-- [Vidéos : graphe pondéré et plus court chemin, terminale (YouTube)](https://www.youtube.com/results?search_query=graphe+pond%C3%A9r%C3%A9+plus+court+chemin+terminale)
-- [Vidéos : pourquoi Dijkstra échoue avec des poids négatifs (YouTube)](https://www.youtube.com/results?search_query=dijkstra+poids+n%C3%A9gatifs+bellman+ford)
 - [Maths-cours, algorithme de Dijkstra étape par étape](https://www.maths-cours.fr/methode/algorithme-de-dijkstra-etape-par-etape/)
 - [P. Leleux, Les technologies graphes : plus court chemin, Dijkstra, A*, Bellman-Ford (Smals Research, 2025)](https://www.smals.be/nl/content/les-technologies-graphes-leurs-applications-et-leurs-outils-un-tour-dhorizon-partie-1)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

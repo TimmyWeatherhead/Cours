@@ -1,1 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="766" viewBox="0 0 1000 766" role="img" font-family="Segoe UI, Arial, sans-serif"><title>Le FAST du palettiseur : 1 fonction principale, 5 fonctions techniques</title><desc>Arbre FAST : chaque fonction technique répond à la question comment ?</desc><rect x="0" y="0" width="1000" height="766" fill="#ffffff" stroke="none" /><rect x="360.0" y="150.0" width="300.0" height="70.0" fill="#eef2ff" stroke="#7c3aed" stroke-width="1.5" rx="8.0" /><rect x="360.0" y="280.0" width="300.0" height="54.0" fill="#f0fdf4" stroke="#059669" stroke-width="1.5" rx="8.0" /><rect x="360.0" y="358.0" width="300.0" height="54.0" fill="#f0fdf4" stroke="#059669" stroke-width="1.5" rx="8.0" /><rect x="360.0" y="436.0" width="300.0" height="54.0" fill="#f0fdf4" stroke="#059669" stroke-width="1.5" rx="8.0" /><rect x="360.0" y="514.0" width="300.0" height="54.0" fill="#f0fdf4" stroke="#059669" stroke-width="1.5" rx="8.0" /><rect x="360.0" y="592.0" width="300.0" height="54.0" fill="#f0fdf4" stroke="#059669" stroke-width="1.5" rx="8.0" /><line x1="330.0" y1="185.0" x2="358.0" y2="307.0" stroke="#6b7280" stroke-width="1.6" /><polygon points="358.0,307.0 352.6,299.8 359.7,298.2" fill="#6b7280" /><line x1="330.0" y1="185.0" x2="358.0" y2="385.0" stroke="#6b7280" stroke-width="1.6" /><polygon points="358.0,385.0 353.2,377.4 360.5,376.4" fill="#6b7280" /><line x1="330.0" y1="185.0" x2="358.0" y2="463.0" stroke="#6b7280" stroke-width="1.6" /><polygon points="358.0,463.0 353.5,455.2 360.8,454.5" fill="#6b7280" /><line x1="330.0" y1="185.0" x2="358.0" y2="541.0" stroke="#6b7280" stroke-width="1.6" /><polygon points="358.0,541.0 353.7,533.1 361.0,532.5" fill="#6b7280" /><line x1="330.0" y1="185.0" x2="358.0" y2="619.0" stroke="#6b7280" stroke-width="1.6" /><polygon points="358.0,619.0 353.8,611.0 361.1,610.6" fill="#6b7280" /><text x="500.0" y="100.0" font-size="18" fill="#1f2937" text-anchor="middle">Le FAST du palettiseur : 1 fonction principale, 5 fonctions techniques</text><text x="510.0" y="188.0" font-size="14" fill="#7c3aed" text-anchor="middle">Palettiser les cartons (FP)</text><text x="510.0" y="313.0" font-size="13" fill="#059669" text-anchor="middle">Amener le carton (convoyeur)</text><text x="510.0" y="391.0" font-size="13" fill="#059669" text-anchor="middle">Saisir le carton (ventouses)</text><text x="510.0" y="469.0" font-size="13" fill="#059669" text-anchor="middle">Déplacer le carton (2 axes)</text><text x="510.0" y="547.0" font-size="13" fill="#059669" text-anchor="middle">Déposer sur la couche</text><text x="510.0" y="625.0" font-size="13" fill="#059669" text-anchor="middle">Évacuer la palette pleine</text><text x="250.0" y="300.0" font-size="13" fill="#6b7280" text-anchor="end">comment ?</text><text x="500.0" y="690.0" font-size="13" fill="#374151" text-anchor="middle">Chaque flèche répond à « comment réaliser la fonction au-dessus ? »</text><!-- id: Marklhor-RES-TEC-3EM-011 --></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" font-family="Arial, Helvetica, sans-serif">
+  <title>FAST de la cellule : de la fonction aux solutions</title>
+  <rect x="4" y="4" width="912" height="462" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">FAST de la cellule : de la fonction aux solutions</text>
+  <polyline points="230.0,78.0 682.8,78.0" fill="none" stroke="#059669" stroke-width="2.5"/>
+  <polygon points="690.0,78.0 681.8,74.3 681.8,81.7" fill="#059669"/>
+  <text x="460.0" y="68.0" font-size="14.5" fill="#059669" text-anchor="middle" font-weight="bold">comment ?</text>
+  <polyline points="690.0,440.0 237.2,440.0" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+  <polygon points="230.0,440.0 238.2,443.7 238.2,436.3" fill="#7c3aed"/>
+  <text x="460.0" y="430.0" font-size="14.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">pourquoi ?</text>
+  <polyline points="250.0,248.0 300.0,248.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polyline points="300.0,125.0 300.0,371.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polyline points="300.0,125.0 350.0,125.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polyline points="590.0,125.0 680.0,125.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <rect x="350.0" y="99.0" width="240.0" height="52.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="350.0" y="99.0" width="240.0" height="52.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="470.0" y="130.0" font-size="14" fill="#1f2937" text-anchor="middle">Amener le carton</text>
+  <rect x="680.0" y="99.0" width="200.0" height="52.0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" rx="10"/>
+  <rect x="680.0" y="99.0" width="200.0" height="52.0" fill="#ea580c" rx="10" fill-opacity="0.1"/>
+  <text x="780.0" y="130.0" font-size="14" fill="#1f2937" text-anchor="middle">Convoyeur</text>
+  <polyline points="300.0,207.0 350.0,207.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polyline points="590.0,207.0 680.0,207.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <rect x="350.0" y="181.0" width="240.0" height="52.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="350.0" y="181.0" width="240.0" height="52.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="470.0" y="212.0" font-size="14" fill="#1f2937" text-anchor="middle">Saisir le carton</text>
+  <rect x="680.0" y="181.0" width="200.0" height="52.0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" rx="10"/>
+  <rect x="680.0" y="181.0" width="200.0" height="52.0" fill="#ea580c" rx="10" fill-opacity="0.1"/>
+  <text x="780.0" y="212.0" font-size="14" fill="#1f2937" text-anchor="middle">Ventouses</text>
+  <polyline points="300.0,289.0 350.0,289.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polyline points="590.0,289.0 680.0,289.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <rect x="350.0" y="263.0" width="240.0" height="52.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="350.0" y="263.0" width="240.0" height="52.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="470.0" y="294.0" font-size="14" fill="#1f2937" text-anchor="middle">Déplacer le carton</text>
+  <rect x="680.0" y="263.0" width="200.0" height="52.0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" rx="10"/>
+  <rect x="680.0" y="263.0" width="200.0" height="52.0" fill="#ea580c" rx="10" fill-opacity="0.1"/>
+  <text x="780.0" y="294.0" font-size="14" fill="#1f2937" text-anchor="middle">Robot</text>
+  <polyline points="300.0,371.0 350.0,371.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polyline points="590.0,371.0 680.0,371.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <rect x="350.0" y="345.0" width="240.0" height="52.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="350.0" y="345.0" width="240.0" height="52.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="470.0" y="376.0" font-size="14" fill="#1f2937" text-anchor="middle">Commander les mouvements</text>
+  <rect x="680.0" y="345.0" width="200.0" height="52.0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" rx="10"/>
+  <rect x="680.0" y="345.0" width="200.0" height="52.0" fill="#ea580c" rx="10" fill-opacity="0.1"/>
+  <text x="780.0" y="376.0" font-size="14" fill="#1f2937" text-anchor="middle">Automate</text>
+  <rect x="30.0" y="206.0" width="220.0" height="84.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5" rx="10"/>
+  <rect x="30.0" y="206.0" width="220.0" height="84.0" fill="#1f2937" rx="10" fill-opacity="0.1"/>
+  <text x="140.0" y="243.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Ranger les cartons</text>
+  <text x="140.0" y="263.0" font-size="14" fill="#1f2937" text-anchor="middle">sur la palette</text>
+</svg>

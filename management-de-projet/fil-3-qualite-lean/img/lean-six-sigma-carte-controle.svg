@@ -14,7 +14,7 @@
   <line x1="80" y1="110" x2="890" y2="110" stroke="#b91c1c" stroke-width="2" stroke-dasharray="9 5"/>
   <line x1="80" y1="215" x2="890" y2="215" stroke="#059669" stroke-width="2"/>
   <line x1="80" y1="320" x2="890" y2="320" stroke="#b91c1c" stroke-width="2" stroke-dasharray="9 5"/>
-  <text x="888" y="126" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">UCL = μ + 3σ/√n (limite haute)</text>
+  <text x="88" y="127" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="start">UCL = μ + 3σ/√n (limite haute)</text>
   <text x="888" y="208" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#059669" text-anchor="end">CL = μ (moyenne)</text>
   <text x="888" y="337" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#dc2626" text-anchor="end">LCL = μ − 3σ/√n (limite basse)</text>
 

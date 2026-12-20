@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 7 : moins de tuyau, vide plus rapide</title>
+  <rect x="4" y="4" width="912" height="422" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : moins de tuyau, vide plus rapide</text>
+  <polyline points="90.0,360.0 880.0,360.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="364.0" font-size="12.5" fill="#6b7280" text-anchor="end">0,0</text>
+  <polyline points="90.0,320.0 880.0,320.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="324.0" font-size="12.5" fill="#6b7280" text-anchor="end">0,1</text>
+  <polyline points="90.0,280.0 880.0,280.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="284.0" font-size="12.5" fill="#6b7280" text-anchor="end">0,2</text>
+  <polyline points="90.0,240.0 880.0,240.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="244.0" font-size="12.5" fill="#6b7280" text-anchor="end">0,3</text>
+  <polyline points="90.0,200.0 880.0,200.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="204.0" font-size="12.5" fill="#6b7280" text-anchor="end">0,4</text>
+  <polyline points="90.0,160.0 880.0,160.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="164.0" font-size="12.5" fill="#6b7280" text-anchor="end">0,5</text>
+  <polyline points="90.0,120.0 880.0,120.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="124.0" font-size="12.5" fill="#6b7280" text-anchor="end">0,6</text>
+  <polyline points="90.0,80.0 880.0,80.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="84.0" font-size="12.5" fill="#6b7280" text-anchor="end">0,7</text>
+  <text x="90.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,0</text>
+  <text x="221.7" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,1</text>
+  <text x="353.3" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,2</text>
+  <text x="485.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,3</text>
+  <text x="616.7" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,4</text>
+  <text x="748.3" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,5</text>
+  <text x="880.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,6</text>
+  <polyline points="90.0,74.0 90.0,360.0 880.0,360.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880.0" y="402.0" font-size="12.5" fill="#6b7280" text-anchor="end">temps depuis le contact, en s</text>
+  <text x="86.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">dépression, en bar</text>
+  <polyline points="90.0,160.0 880.0,160.0" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <text x="880.0" y="180.0" font-size="13.5" fill="#dc2626" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">seuil du vacuostat : 0,5 bar</text>
+  <polyline points="90.0,360.0 96.6,352.9 103.2,346.1 109.8,339.4 116.3,333.0 122.9,326.7 129.5,320.6 136.1,314.7 142.7,309.0 149.2,303.4 155.8,298.0 162.4,292.8 169.0,287.7 175.6,282.8 182.2,278.0 188.8,273.3 195.3,268.8 201.9,264.5 208.5,260.2 215.1,256.1 221.7,252.1 228.2,248.2 234.8,244.4 241.4,240.8 248.0,237.2 254.6,233.8 261.2,230.4 267.8,227.2 274.3,224.0 280.9,220.9 287.5,218.0 294.1,215.1 300.7,212.3 307.2,209.6 313.8,206.9 320.4,204.4 327.0,201.9 333.6,199.5 340.2,197.2 346.8,194.9 353.3,192.7 359.9,190.5 366.5,188.5 373.1,186.5 379.7,184.5 386.2,182.6 392.8,180.8 399.4,179.0 406.0,177.2 412.6,175.6 419.2,173.9 425.8,172.3 432.3,170.8 438.9,169.3 445.5,167.8 452.1,166.4 458.7,165.1 465.2,163.7 471.8,162.5 478.4,161.2 485.0,160.0 491.6,158.8 498.2,157.7 504.8,156.6 511.3,155.5 517.9,154.5 524.5,153.4 531.1,152.5 537.7,151.5 544.2,150.6 550.8,149.7 557.4,148.8 564.0,148.0 570.6,147.1 577.2,146.3 583.8,145.6 590.3,144.8 596.9,144.1 603.5,143.4 610.1,142.7 616.7,142.0 623.2,141.4 629.8,140.7 636.4,140.1 643.0,139.5 649.6,139.0 656.2,138.4 662.8,137.9 669.3,137.3 675.9,136.8 682.5,136.3 689.1,135.8 695.7,135.4 702.2,134.9 708.8,134.5 715.4,134.1 722.0,133.7 728.6,133.2 735.2,132.9 741.8,132.5 748.3,132.1 754.9,131.8 761.5,131.4 768.1,131.1 774.7,130.8 781.3,130.4 787.8,130.1 794.4,129.8 801.0,129.5 807.6,129.3 814.2,129.0 820.8,128.7 827.3,128.5 833.9,128.2 840.5,128.0 847.1,127.7 853.7,127.5 860.2,127.3 866.8,127.1 873.4,126.9 880.0,126.7" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <polyline points="485.0,160.0 485.0,360.0" fill="none" stroke="#ea580c" stroke-width="1.5"/>
+  <circle cx="485.0" cy="160.0" r="5" fill="#ea580c"/>
+  <polyline points="90.0,360.0 96.6,346.7 103.2,334.1 109.8,322.2 116.3,311.0 122.9,300.4 129.5,290.4 136.1,280.9 142.7,272.0 149.2,263.6 155.8,255.6 162.4,248.1 169.0,241.0 175.6,234.3 182.2,227.9 188.8,221.9 195.3,216.3 201.9,210.9 208.5,205.9 215.1,201.1 221.7,196.6 228.2,192.4 234.8,188.4 241.4,184.6 248.0,181.0 254.6,177.6 261.2,174.4 267.8,171.4 274.3,168.5 280.9,165.8 287.5,163.3 294.1,160.9 300.7,158.6 307.2,156.5 313.8,154.5 320.4,152.5 327.0,150.7 333.6,149.0 340.2,147.4 346.8,145.9 353.3,144.5 359.9,143.1 366.5,141.8 373.1,140.6 379.7,139.5 386.2,138.4 392.8,137.4 399.4,136.4 406.0,135.5 412.6,134.6 419.2,133.8 425.8,133.1 432.3,132.3 438.9,131.6 445.5,131.0 452.1,130.4 458.7,129.8 465.2,129.3 471.8,128.8 478.4,128.3 485.0,127.8 491.6,127.4 498.2,127.0 504.8,126.6 511.3,126.2 517.9,125.9 524.5,125.5 531.1,125.2 537.7,124.9 544.2,124.7 550.8,124.4 557.4,124.2 564.0,123.9 570.6,123.7 577.2,123.5 583.8,123.3 590.3,123.1 596.9,123.0 603.5,122.8 610.1,122.6 616.7,122.5 623.2,122.4 629.8,122.2 636.4,122.1 643.0,122.0 649.6,121.9 656.2,121.8 662.8,121.7 669.3,121.6 675.9,121.5 682.5,121.4 689.1,121.3 695.7,121.3 702.2,121.2 708.8,121.1 715.4,121.1 722.0,121.0 728.6,120.9 735.2,120.9 741.8,120.8 748.3,120.8 754.9,120.8 761.5,120.7 768.1,120.7 774.7,120.6 781.3,120.6 787.8,120.6 794.4,120.5 801.0,120.5 807.6,120.5 814.2,120.4 820.8,120.4 827.3,120.4 833.9,120.4 840.5,120.4 847.1,120.3 853.7,120.3 860.2,120.3 866.8,120.3 873.4,120.3 880.0,120.3" fill="none" stroke="#059669" stroke-width="3"/>
+  <polyline points="296.6,160.0 296.6,360.0" fill="none" stroke="#059669" stroke-width="1.5"/>
+  <circle cx="296.6" cy="160.0" r="5" fill="#059669"/>
+  <text x="288.7" y="336.0" font-size="14" fill="#059669" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">0,16 s</text>
+  <text x="493.0" y="336.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">0,30 s</text>
+  <text x="201.9" y="126.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">générateur à 0,5 m</text>
+  <text x="353.3" y="224.0" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">générateur à 1,5 m</text>
+</svg>

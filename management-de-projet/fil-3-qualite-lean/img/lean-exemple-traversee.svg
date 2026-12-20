@@ -2,7 +2,7 @@
   <title>Graphe exact : traversée d'un carter, 12 jours dont 40 minutes de VA</title>
   <rect x="10" y="10" width="900" height="280" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
   <text x="30" y="40" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937">Graphe exact — traversée d'un carter : 12 jours, dont 40 min de valeur ajoutée</text>
-  <text x="30" y="62" font-family="Arial, sans-serif" font-size="12" fill="#374151">Échelle : 800 px pour 12 jours, soit 66,7 px par jour ; effectifs = jours × 30 pièces/jour</text>
+  <text x="30" y="62" font-family="Arial, sans-serif" font-size="12" fill="#374151">Nombre de pièces = jours × 30 pièces/jour</text>
 
   <!-- segments (x départ 50, 66,67 px/jour) -->
   <rect x="50" y="90" width="267" height="50" fill="#9ca3af"/>

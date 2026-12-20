@@ -13,6 +13,20 @@ resume: La démarche DMAIC appliquée à une ligne d'usinage qui produit trop de
 >
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.06 « Production - Méthodes », R3.04 « Mathématiques appliquées et outils scientifiques » (statistiques, capabilité) et R3.08 « Organisation et pilotage industriel » ; référentiel du métier : ISO 13053-1:2011 (démarche DMAIC) et ISO 13053-2:2011 (outils et techniques), confirmées en 2022, et ISO 18404:2015 (compétences Lean et Six Sigma), confirmée en 2025
 
+**À la fin de ce cours, vous saurez :**
+
+- situer une action dans la démarche DMAIC (exercice 1) ;
+- calculer des DPMO, un niveau sigma et un rendement cumulé (exercices 2 et 5) ;
+- calculer Cp et Cpk, puis choisir entre réglage et dispersion (exercices 3 et 4) ;
+- choisir la taille d'un prélèvement pour une carte de contrôle (exercice 6) ;
+- décider d'un investissement à partir du Cpk attendu (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la méthode représente
 
 ## Le problème de terrain : le processus qui produit des défauts
@@ -116,7 +130,7 @@ Six Sigma réussit quand un processus **répétitif et mesurable** produit un d�
 
 C'est pourquoi les deux démarches se combinent en **Lean Six Sigma** : le Lean fluidifie et stabilise le flux, Six Sigma réduit la variabilité.
 
-> **À retenir** : Six Sigma transforme « il y a trop de défauts » en un projet chiffré : mesurer la dispersion ($\sigma$), la comparer à la tolérance (Cp, Cpk), compter les défauts (DPMO), prouver les causes, corriger, puis verrouiller avec une carte de contrôle.
+> **À retenir** : Six Sigma transforme « il y a trop de défauts » en un projet chiffré. On mesure la dispersion ($\sigma$), on la compare à la tolérance (Cp, Cpk) et on compte les défauts (DPMO). Puis on prouve les causes, on corrige et on verrouille avec une carte de contrôle.
 
 ::: facile
 Cette méthode marche bien pour un travail répété et mesurable.
@@ -316,13 +330,13 @@ Ce cours prolonge les deux maillons précédents du fil :
 
 Un Kaizen sans mesure ne prouve rien ; une statistique sans terrain ne change rien. Le DMAIC greffe la rigueur de la mesure sur le rythme de l'amélioration continue.
 
-Vers l'aval, la démarche prépare [CMMI](cmmi.md). Les niveaux 4 et 5 de CMMI demandent des processus **gérés quantitativement** : on connaît leur $\sigma$, on suit leur capabilité, et leurs cartes de contrôle détectent les dérives avant le client.
+Vers l'aval, la démarche prépare [CMMI](cmmi.md). Les niveaux 4 et 5 de CMMI demandent des processus **gérés quantitativement**. On connaît leur $\sigma$, on suit leur capabilité. Leurs cartes de contrôle détectent les dérives avant le client.
 
-L'esprit DMAIC irrigue aussi les autres fils. Le suivi d'un planning prédictif du fil 1 et la courbe en S de la valeur acquise du fil 4 sont d'autres cartes de contrôle, appliquées au délai et au coût.
+La même idée sert dans les autres fils. Suivre un planning ou une [valeur acquise](../fil-4-pilotage/evm.md), c'est aussi comparer une mesure à une référence pour voir une dérive à temps.
 
 # Exemple travaillé
 
-**La situation.** Un atelier usine un alésage de carter à la cote nominale de 50,000 mm, avec une tolérance de ± 0,030 mm : LSI = 49,970 mm et LSS = 50,030 mm.
+**La situation.** Un atelier usine un alésage de carter à la cote nominale de 50,000 mm. La tolérance est de ± 0,030 mm : LSI = 49,970 mm et LSS = 50,030 mm.
 
 Le client a renvoyé deux lots le mois dernier. La ligne produit 3 200 pièces par semaine ; trier et retoucher une pièce défectueuse coûte 8 € en moyenne.
 
@@ -520,7 +534,6 @@ USL = 50.030   # limite de spécification supérieure (mm)
 SUBGROUP_SIZE = 5
 STANDARD = NormalDist()
 
-
 def capability(mean, std_dev):
     """Renvoie Cp, Cpk et les DPMO attendus d'une loi normale."""
     cp = (USL - LSL) / (6 * std_dev)
@@ -530,11 +543,9 @@ def capability(mean, std_dev):
     dpmo = (upper_tail + lower_tail) * 1_000_000
     return cp, cpk, dpmo
 
-
 def sigma_level(defect_share):
     """Niveau sigma : quantile de la part de bons, plus le décalage de 1,5."""
     return STANDARD.inv_cdf(1 - defect_share) + 1.5
-
 
 counted_share = 614 / 12_800
 print(f"comptage : {counted_share * 1_000_000:.0f} DPMO, niveau {sigma_level(counted_share):.1f} sigma")
@@ -592,7 +603,7 @@ L'écart restant, de 1,21 à 1,33, justifie le prochain DMAIC, centré cette foi
 
 > **Piège n°3** : calculer un Cpk sur un processus qui n'est pas sous contrôle.
 >
-> Contre-exemple : pendant la dérive de l'étape 3, un Cpk recalculé chaque semaine avec $\sigma = 0{,}012$ mm suit la moyenne (50,003 ; 50,008 ; 50,013 mm) et donne 0,75, puis 0,61, puis 0,47. Le chiffre suit la dérive, pas la capabilité.
+> Contre-exemple : pendant la dérive de l'étape 3, on recalcule le Cpk chaque semaine avec $\sigma = 0{,}012$ mm. La moyenne passe par 50,003, 50,008 puis 50,013 mm. Le Cpk donne 0,75, puis 0,61, puis 0,47. Le chiffre suit la dérive, pas la capabilité.
 >
 > Détection : imposer l'ordre des outils, la carte de contrôle d'abord (aucun signal), la capabilité ensuite.
 
@@ -600,7 +611,33 @@ L'écart restant, de 1,21 à 1,33, justifie le prochain DMAIC, centré cette foi
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Compter les défauts d'un atelier de câblage
+## Exercice 1 — Dans quelle phase est-on ?
+
+**Difficulté : 1/5**
+
+Un magasin expédie des colis. Trop de clients reçoivent le mauvais article. L'équipe mène un projet DMAIC. Voici six actions :
+
+- **a.** Vérifier que deux contrôleurs comptent les erreurs de la même façon.
+- **b.** Écrire l'objectif : passer de 2 % à 0,5 % d'erreurs en quatre mois.
+- **c.** Afficher une carte de contrôle et nommer un responsable.
+- **d.** Comparer les erreurs selon l'allée : 7 sur 10 viennent de deux articles voisins qui se ressemblent.
+- **e.** Essayer pendant deux semaines un autre rangement dans une seule allée.
+- **f.** Relever les erreurs pendant un mois, avant tout changement.
+
+1. Donner la phase de chaque action, puis l'ordre.
+2. Le chef veut commencer par **e**. Quel risque prend-il ?
+
+**Solution**
+
+1. **Define** : b. **Measure** : a, puis f. **Analyze** : d. **Improve** : e. **Control** : c.
+
+2. Il changerait le rangement sans savoir d'où viennent les erreurs. Il ne pourrait pas non plus prouver un gain, faute de mesure de départ.
+
+**À retenir.** L'action **a** passe avant **f**. Si les deux contrôleurs ne comptent pas pareil, un mois de relevés ne vaut rien.
+
+## Exercice 2 — Compter les défauts d'un atelier de câblage
+
+**Difficulté : 2/5**
 
 Un atelier de câblage réalise 5 000 connexions par semaine, chacune avec une seule opportunité de défaut. Le contrôle final relève 75 défauts par semaine. Chaque défaut coûte 22 € (recâblage et nouveau contrôle).
 
@@ -615,7 +652,7 @@ Un atelier de câblage réalise 5 000 connexions par semaine, chacune avec une s
 
 2. La part de défauts vaut 1,5 % ; la table donne $z \approx 2{,}17$, donc un niveau de $2{,}17 + 1{,}5 \approx 3{,}7\sigma$.
 
-3. $\text{DPMO} = (8 / 5\,000) \times 1\,000\,000 = 1\,600$ ; la part vaut 0,16 %, $z \approx 2{,}95$, niveau $\approx 4{,}4\sigma$.
+3. $\text{DPMO} = (8 / 5\,000) \times 1\,000\,000 = 1\,600$ ; la part vaut 0,16 %, $z \approx 2{,}948$, niveau $\approx 4{,}4\sigma$.
 
 4. Gain : $(75 - 8) \times 22 = 1\,474$ € par semaine ; les défauts sont divisés par $75 / 8 \approx 9{,}4$.
 
@@ -627,13 +664,15 @@ Un atelier de câblage réalise 5 000 connexions par semaine, chacune avec une s
 
 **Raisonnement.** Démonstration directe : on calcule la part de défauts, puis on lit le quantile de la loi normale et on ajoute le décalage de 1,5.
 
-Le DPU est le quotient des défauts par les unités :
+On note $d$ le nombre de défauts, $U$ le nombre d'unités, $o$ les opportunités par unité et $k$ le coût d'un défaut. Les formules sont :
 
-$$\text{DPU} = \frac{75}{5\,000} = 0{,}015$$
+$$u = \frac{d}{U} \qquad \text{DPMO} = \frac{d}{U \times o} \times 10^6$$
 
-Avec une opportunité par unité, on ramène au million :
+$u$ est le nombre de défauts par unité, ou DPU. Le niveau sigma ajoute ensuite 1,5 à $z$.
 
-$$\text{DPMO} = 0{,}015 \times 1\,000\,000 = 15\,000$$
+On remplace, avec une opportunité par connexion :
+
+$$u = \frac{75}{5\,000} = 0{,}015 \qquad \text{DPMO} = 0{,}015 \times 10^6 = 15\,000$$
 
 :::: calcul Niveaux sigma avant et après
 
@@ -655,11 +694,11 @@ $$\text{DPMO} = 0{,}015 \times 1\,000\,000 = 15\,000$$
 
 - [4] D'où $\Phi(z) = 1 - 0{,}0016 = 0{,}9984$, et la table donne :
 
-  $$z \approx 2{,}95$$
+  $$z \approx 2{,}948$$
 
 - [2] On ajoute le décalage :
 
-  $$2{,}95 + 1{,}5 = 4{,}45 \approx 4{,}4$$
+  $$2{,}948 + 1{,}5 = 4{,}448 \approx 4{,}4$$
 
 - [1] Résultat :
 
@@ -706,7 +745,9 @@ Le niveau après vaut 4,448σ : on l'arrondit à 4,4σ.
 - **Écart des sommets.** Il vaut presque une décade, car $\log_{10} 9{,}4 \approx 0{,}97$.
 - **Interprétation.** Le chantier Kaizen est excellent, mais 4,4σ reste sous 5σ : approcher 6σ (3,4 DPMO) demanderait un DMAIC complet.
 
-## Exercice 2 — La capabilité d'une rectification
+## Exercice 3 — La capabilité d'une rectification
+
+**Difficulté : 3/5**
 
 Une rectification produit un arbre à la cote 25,000 ± 0,020 mm : LSI = 24,980 mm et LSS = 25,020 mm. Le relevé de 100 pièces donne $\mu = 25{,}004$ mm et $\sigma = 0{,}006$ mm.
 
@@ -733,7 +774,11 @@ Une rectification produit un arbre à la cote 25,000 ± 0,020 mm : LSI = 24,980 
 
 **Raisonnement.** Démonstration directe : on applique les formules de capabilité, puis la loi normale à chaque limite.
 
-La capabilité potentielle compare les deux largeurs :
+On note $w = L_s - L_i$ la largeur de la tolérance, entre la LSI ($L_i$) et la LSS ($L_s$). La capabilité potentielle compare deux largeurs. La capabilité réelle regarde la limite la plus proche :
+
+$$\text{Cp} = \frac{w}{6\sigma} \qquad \text{Cpk} = \frac{\min(L_s - \mu\,;\,\mu - L_i)}{3\sigma}$$
+
+On remplace dans la première :
 
 $$\text{Cp} = \frac{25{,}020 - 24{,}980}{6 \times 0{,}006} = \frac{0{,}040}{0{,}036} \approx 1{,}11$$
 
@@ -790,13 +835,11 @@ NOMINAL = 25.000
 TARGET_CPK = 1.33
 STANDARD = NormalDist()
 
-
 def defect_share(mean, std_dev):
     """Part de la loi normale hors de [LSL ; USL]."""
     upper_tail = 1 - STANDARD.cdf((USL - mean) / std_dev)
     lower_tail = 1 - STANDARD.cdf((mean - LSL) / std_dev)
     return upper_tail + lower_tail
-
 
 mean, std_dev = 25.004, 0.006
 cp = (USL - LSL) / (6 * std_dev)
@@ -817,7 +860,128 @@ print(f"écart type pour Cpk = 1,33 : {(USL - NOMINAL) / (3 * TARGET_CPK):.4f} m
 - **Zone rouge.** La queue au-delà de la LSS : 0,38 % des pièces, presque tout le rebut.
 - **Interprétation.** Sur 10 000 arbres, cela fait environ 39 rebuts : la bosse « bien rangée » cache un défaut de réglage.
 
-## Exercice 3 — Choisir l'investissement (exercice pivot : décision)
+## Exercice 4 — Régler ou resserrer ?
+
+**Difficulté : 3/5**
+
+Trois machines font la même cote : 20,00 ± 0,12 mm. On a mesuré :
+
+| Machine | Moyenne $\mu$ | Écart type $\sigma$ |
+|---|---|---|
+| A | 20,06 mm | 0,020 mm |
+| B | 20,00 mm | 0,050 mm |
+| C | 20,01 mm | 0,025 mm |
+
+Le client demande $\text{Cpk} \geq 1{,}33$.
+
+1. Calculer Cp et Cpk pour chaque machine.
+2. Quelles machines tiennent la demande ?
+3. Pour chacune des autres, dire s'il faut régler ou resserrer. Chiffrer le résultat à atteindre.
+
+**Solution**
+
+1. La tolérance a une largeur de 0,24 mm.
+
+   | Machine | Cp | Limite la plus proche | Cpk |
+   |---|---|---|---|
+   | A | $0{,}24 / 0{,}12 = 2{,}00$ | à 0,06 mm | $0{,}06 / 0{,}06 = 1{,}00$ |
+   | B | $0{,}24 / 0{,}30 = 0{,}80$ | à 0,12 mm | $0{,}12 / 0{,}15 = 0{,}80$ |
+   | C | $0{,}24 / 0{,}15 = 1{,}60$ | à 0,11 mm | $0{,}11 / 0{,}075 \approx 1{,}47$ |
+
+2. Seule C tient la demande.
+
+3. A est précise mais mal centrée. Un **réglage** de 0,06 mm suffit : son Cpk monterait à 2,00. B est bien centrée mais trop dispersée. Il faut **resserrer** : $\sigma \leq 0{,}12 / (3 \times 1{,}33) \approx 0{,}030$ mm.
+
+![Exercice 4 : trois cloches dans la tolérance de 19,88 à 20,12 mm ; A étroite et décalée vers la droite, B centrée et trop large, C étroite et presque centrée](img/lean-six-sigma-ex-trois.svg)
+
+**Sur le graphe.**
+
+- **Courbe A.** Elle est étroite, mais trop près de la limite haute.
+- **Courbe B.** Elle touche les deux limites : aucun réglage ne peut la sauver.
+- **Interprétation.** Un grand écart entre Cp et Cpk demande un réglage. Deux valeurs faibles et proches demandent de réduire la dispersion.
+
+## Exercice 5 — L'usine cachée
+
+**Difficulté : 4/5**
+
+Une carte électronique passe six opérations. À chacune, on note la part de cartes bonnes **du premier coup**, avant toute retouche : 99 %, 98 %, 97 %, 99,5 %, 90 % et 98 %. Le contrôle final annonce 97 % de cartes bonnes.
+
+1. Quelle part des cartes traverse les six opérations sans aucune retouche ?
+2. Pourquoi ce nombre est-il si loin des 97 % annoncés ?
+3. On peut améliorer une seule opération et la porter à 99 %. Laquelle choisir ? Quel est le nouveau résultat ?
+4. Le directeur dit : « toutes nos étapes dépassent 90 %, c'est bien ». Que lui répondre ?
+
+**Solution**
+
+1. Si les défauts sont indépendants, les parts se multiplient. On note $r_i$ la part bonne à l'opération $i$ :
+
+   $$R = r_1 \times r_2 \times \dots \times r_6$$
+
+   $$R = 0{,}99 \times 0{,}98 \times 0{,}97 \times 0{,}995 \times 0{,}90 \times 0{,}98 \approx 0{,}826$$
+
+   Environ **83 %** des cartes passent du premier coup.
+
+2. Le contrôle final voit les cartes **après** retouche. Les autres ont été réparées en route, avec du temps et des composants que personne ne compte. On appelle cela l'usine cachée.
+
+3. La cinquième, à 90 %. Porter $r_5$ à 0,99 multiplie le résultat par $0{,}99/0{,}90 = 1{,}1$ : $R \approx 0{,}908$. La meilleure autre, à 97 %, ne le multiplierait que par 1,02.
+
+4. Les parts se multiplient, elles ne font pas une moyenne. Six étapes à 90 % ne donneraient que $0{,}9^6 \approx 53$ % de cartes sans retouche.
+
+![Exercice 5 : part des cartes encore sans retouche après chaque opération, de 99 % à 83 % ; la cinquième opération fait la plus grande chute](img/lean-six-sigma-ex-rendement.svg)
+
+**Sur le graphe.**
+
+- **Barres.** Elles descendent à chaque opération : aucune étape ne rattrape la précédente.
+- **Barre orange.** L'opération 5 fait perdre plus de 9 points à elle seule.
+- **Interprétation.** Le premier projet DMAIC porte sur cette opération, quel que soit le chiffre du contrôle final.
+
+## Exercice 6 — Combien de pièces prélever ?
+
+**Difficulté : 4/5**
+
+On surveille une cote avec une carte $\bar{X}$. Chaque jour, on prélève $n$ pièces et on porte leur moyenne. Les limites sont à trois écarts types de cette moyenne. Un matin, l'outil s'ébrèche : la moyenne du processus se décale brutalement d'un écart type $\sigma$.
+
+1. Exprimer la probabilité $P$ que le premier point sorte de la limite haute.
+2. La calculer pour $n = 1$, 5, 9 et 16. On donne $\Phi(2) \approx 0{,}977$ ; $\Phi(0{,}76) \approx 0{,}776$ ; $\Phi(0) = 0{,}5$ ; $\Phi(1) \approx 0{,}841$.
+3. Le nombre moyen de jours avant l'alerte vaut $1/P$. Le calculer.
+4. Mesurer une pièce prend 2 min. Chaque jour de dérive coûte environ 300 € de tri, et le temps de mesure coûte 0,50 € par minute. La dérive arrive environ une fois par mois de 20 jours. Quelle taille choisir ?
+
+**Solution**
+
+1. L'écart type de la moyenne vaut $\sigma/\sqrt{n}$. La limite haute est à trois de ces écarts types. Le décalage en représente $\sqrt{n}$. Il reste donc $3 - \sqrt{n}$ à franchir :
+
+   $$P = 1 - \Phi\left(3 - \sqrt{n}\right)$$
+
+   On néglige la limite basse, presque impossible à atteindre après ce décalage.
+
+2. et 3. Pour $n = 16$, on utilise $\Phi(-1) = 1 - \Phi(1)$ :
+
+   | $n$ | $3 - \sqrt{n}$ | $P$ | Jours avant l'alerte |
+   |---|---|---|---|
+   | 1 | 2 | 0,023 | environ 44 |
+   | 5 | 0,76 | 0,22 | 4,5 |
+   | 9 | 0 | 0,50 | 2 |
+   | 16 | −1 | 0,84 | 1,2 |
+
+4. La mesure coûte $n$ euros par jour, soit $20\,n$ euros par mois. La dérive coûte 300 € par jour d'attente :
+
+   - $n = 5$ : $100 + 4{,}5 \times 300 = 1\,450$ € ;
+   - $n = 9$ : $180 + 2 \times 300 = 780$ € ;
+   - $n = 16$ : $320 + 1{,}2 \times 300 = 680$ €.
+
+   Parmi ces tailles, **16 pièces** coûte le moins. Une seule pièce par jour ne détecterait presque rien avant la fin du mois.
+
+![Exercice 6 : probabilité de voir un décalage d'un écart type dès le premier point, 2 % pour une pièce, 22 % pour 5, 50 % pour 9, 84 % pour 16](img/lean-six-sigma-ex-prelevement.svg)
+
+**Sur le graphe.**
+
+- **Courbe.** Elle monte vite entre 1 et 16 pièces, puis s'aplatit.
+- **Quatre points.** Les quatre tailles calculées.
+- **Interprétation.** L'habitude des 5 pièces convient quand la dérive coûte peu. Ici, les nombres conseillent de mesurer davantage.
+
+## Exercice 7 — Choisir l'investissement (exercice pivot : décision)
+
+**Difficulté : 5/5**
 
 Revenons à la ligne d'usinage du chapitre, après la phase Measure : $\text{Cpk} \approx 0{,}56$, 48 000 DPMO, coût de non-qualité de 1 228 € par semaine. Le client exigera $\text{Cpk} \geq 1{,}33$ à la revue qualité, dans 3 mois (13 semaines). Deux options sont chiffrées :
 
@@ -832,6 +996,8 @@ Le directeur industriel ne peut financer qu'une option ce trimestre.
 2. Calculer Cp et Cpk pour l'option B.
 3. Calculer le délai de remboursement de chaque option avec le coût de non-qualité de 1 228 € par semaine.
 4. Décider : quelle option recommander, et que dire de l'autre ?
+
+**Rappel.** [MSP et capabilité](../../mathematiques/fil-4-statistiques/msp-capabilite.md) : le Cpk divise la distance à la limite la plus proche par trois écarts types. Centrer ou resserrer l'augmente.
 
 **Solution**
 
@@ -850,6 +1016,12 @@ Le directeur industriel ne peut financer qu'une option ce trimestre.
 **On cherche.** Cp et Cpk de chaque option, leurs délais de remboursement, et l'option qui atteint $\text{Cpk} \geq 1{,}33$ au moindre coût.
 
 **Raisonnement.** Raisonnement par disjonction de cas : on traite l'option A, puis l'option B, puis on compare.
+
+On note $k$ le coût de l'option et $E$ l'économie par semaine. Les formules sont, pour chaque option :
+
+$$t = \frac{k}{E} \qquad \text{Cp} = \frac{\text{LSS} - \text{LSI}}{6\sigma} \qquad \text{Cpk} = \frac{\min(\text{LSS} - \mu\,;\,\mu - \text{LSI})}{3\sigma}$$
+
+$t$ est le délai de remboursement, en semaines. On remplace.
 
 :::: calcul Capabilité des deux options
 
@@ -921,6 +1093,26 @@ print(f"coût de A rapporté à B : {12_000 / 180_000:.0%}")
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
+
+1. Une machine a $\text{Cp} = 1{,}8$ et $\text{Cpk} = 0{,}9$. Faut-il une machine plus précise ?
+2. On compte 30 défauts sur 10 000 pièces, avec 3 caractéristiques contrôlées par pièce. Combien de DPMO ?
+3. Un point sort de la limite de contrôle, mais la pièce est dans la tolérance. Faut-il réagir ?
+4. Pourquoi ne pas calculer le Cpk d'un processus qui dérive ?
+5. Cette question vient du cours Kaizen. Un changement de série dure 30 min, dont 12 min de préparation faisable machine en marche. Quel est l'arrêt après séparation ?
+
+**Solution**
+
+1. **Non, un réglage.** La dispersion est bonne, le centrage est mauvais. À revoir : [Cp et Cpk](#cp-et-cpk-la-capabilite-du-processus).
+2. **1 000 DPMO.** $30 / (10\,000 \times 3) \times 10^6 = 1\,000$. À revoir : [DPMO et niveau sigma](#dpmo-et-niveau-sigma-compter-les-defauts).
+3. **Oui.** Les limites de contrôle viennent du processus, pas du client. Le point dit que le processus a changé. À revoir : [La carte de contrôle](#la-carte-de-controle-la-voix-du-processus-dans-le-temps).
+4. **Le résultat changerait chaque semaine.** Il décrirait la dérive. À revoir : le piège n°3 dans [Pièges classiques](#pieges-classiques).
+5. **18 min.** $30 - 12 = 18$. À revoir : [Kaizen](kaizen.md).
+
+## L'essentiel
+
 - Six Sigma compare la dispersion à la tolérance, et mène chaque réduction de défauts comme un projet DMAIC (ISO 13053-1), avec un livrable par phase.
 
   - $\boldsymbol{\text{DMAIC} = \text{Define} \to \text{Measure} \to \text{Analyze} \to \text{Improve} \to \text{Control}}$
@@ -951,6 +1143,8 @@ print(f"coût de A rapporté à B : {12_000 / 180_000:.0%}")
 
   - $\boldsymbol{\text{Cpk} \geq 1{,}33}$
 
+- Image mentale : garer une voiture dans un garage. Cp dit si la voiture est assez étroite pour la porte. Cpk dit si le conducteur vise le milieu.
+
 - Les 8 gaspillages et la variabilité s'entretiennent : le Lean fluidifie, Six Sigma resserre.
 
   - $\boldsymbol{\text{DOWNTIME} = 8 \text{ gaspillages}}$
@@ -962,23 +1156,30 @@ print(f"coût de A rapporté à B : {12_000 / 180_000:.0%}")
 | Savoir si mon processus tient la tolérance | $\text{Cp} = (\text{LSS} - \text{LSI}) / 6\sigma$, puis Cpk avec le décentrage | Cp et Cpk |
 | Compter les défauts de façon lisible | DPMO = défauts / (unités × opportunités) × 1 000 000 | DPMO et niveau sigma |
 | Traduire les DPMO en niveau sigma | $1 - \Phi(z) = p$, puis $z + 1{,}5$ (table standard) | DPMO et niveau sigma |
-| Estimer les rebuts d'un processus | $z = (\text{LSS} - \mu)/\sigma$ et $(\mu - \text{LSI})/\sigma$, puis $1 - \Phi(z)$ de chaque côté | Exemple travaillé, exercice 2 |
+| Estimer les rebuts d'un processus | $z = (\text{LSS} - \mu)/\sigma$ et $(\mu - \text{LSI})/\sigma$, puis $1 - \Phi(z)$ de chaque côté | Exemple travaillé, exercice 3 |
 | Détecter une dérive avant le client | Carte $\bar{X}$, limites $\mu \pm 3\sigma/\sqrt{n}$, règles des signaux | Carte de contrôle |
 | Prouver une cause avant de corriger | Analyze : carte et croisement avec le journal de production | Exemple travaillé |
 | Chiffrer ce qui ne crée pas de valeur | Les 8 gaspillages DOWNTIME | Les 8 gaspillages |
 | Piloter la réduction des défauts | Projet DMAIC (ISO 13053-1), un livrable par phase, ceintures (ISO 18404) | DMAIC |
-| Décider d'investir en capabilité | Cpk attendu face à la cible, délai de remboursement en semaines | Exercice 3 |
+| Choisir entre régler et resserrer | Cp bien plus grand que Cpk : régler. Cp et Cpk faibles et proches : réduire $\sigma$ | Exercice 4 |
+| Trouver l'étape qui fait le plus de retouches | Multiplier les parts bonnes du premier coup, viser la plus faible | Exercice 5 |
+| Choisir la taille d'un prélèvement | $P = 1 - \Phi(3 - \sqrt{n})$ pour un décalage d'un écart type | Exercice 6 |
+| Décider d'investir en capabilité | Cpk attendu face à la cible, délai de remboursement en semaines | Exercice 7 |
 | Verrouiller le gain | Standard, carte tenue, audit Cpk mensuel | Étape 5 — Control |
 
 # Ressources et liens
 
+## Sources du cours
+
+- [NIST, *What is Process Capability?* (en anglais)](https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm) : définitions de Cp et Cpk, pour un processus sous contrôle.
+- [NIST, *What are Variables Control Charts?* (en anglais)](https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc32.htm) : cartes de contrôle de Shewhart.
 - [ISO 13053-1:2011, démarche DMAIC (fiche ISO)](https://www.iso.org/standard/52901.html)
 - [ISO 13053-2:2011, outils et techniques (fiche ISO)](https://www.iso.org/standard/52902.html)
 - [ISO 18404:2015, compétences Lean et Six Sigma (fiche ISO)](https://www.iso.org/standard/62405.html)
-- [Recherche YouTube : DMAIC expliqué en français](https://www.youtube.com/results?search_query=dmaic+six+sigma+explication+fran%C3%A7ais)
-- [Recherche YouTube : Cp et Cpk, capabilité d'un processus](https://www.youtube.com/results?search_query=cp+cpk+capabilit%C3%A9+processus+explication)
-- [Recherche YouTube : carte de contrôle et MSP](https://www.youtube.com/results?search_query=carte+de+contr%C3%B4le+ma%C3%AEtrise+statistique+des+processus)
-- [Recherche YouTube : DPMO et calcul du niveau sigma](https://www.youtube.com/results?search_query=dpmo+niveau+sigma+calcul+six+sigma)
-- [Recherche YouTube : ceintures Six Sigma, Green Belt et Black Belt](https://www.youtube.com/results?search_query=six+sigma+green+belt+black+belt+certification+fran%C3%A7ais)
+
+## Vidéos et liens
+
+- [Cours de mathématiques du même site : MSP et capabilité](../../mathematiques/fil-4-statistiques/msp-capabilite.md), pour les démonstrations.
+- [Programme du BUT Génie mécanique et productique, annexe 10 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

@@ -4,7 +4,7 @@ titre: Modéliser des relations avec des graphes : sommets, arêtes, degrés
 niveau: intermediaire
 classe: Terminale
 filiere: [lycée]
-tags: [terminale, maths expertes, graphes, sommets, arêtes, degrés, modélisation]
+tags: [terminale, mathématiques expertes, graphes, sommets, arêtes, degrés, modélisation]
 ordre: 1
 resume: Un graphe remplace de longues phrases par des points et des traits. En comptant les traits qui touchent chaque point, on repère l'élément central d'un atelier ou d'un montage, et on vérifie un comptage en deux secondes.
 ---
@@ -12,6 +12,20 @@ resume: Un graphe remplace de longues phrases par des points et des traits. En c
 > **Fil rouge 6 (graphes & réseaux)** · **Point de départ du fil** · voisin de [algorithmique et boucles](../fil-5-algorithmique/algorithmique-boucles.md) (fil 5) · **Sert à** : [chaînes, cycles et parcours eulériens](graphes-chaines-cycles-euler.md) (Tle), [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md) (Tle), [ordonnancement, PERT](graphes-ordonnancement-pert.md) (BUT)
 
 > **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : graphe, sommets, arêtes, exemple du graphe complet ; sommets adjacents, degré, ordre d'un graphe ; matrice d'adjacence d'un graphe ; graphe orienté pondéré (chaînes de Markov) ; modéliser une situation par un graphe · arcs et graphes orientés : vocabulaire du programme de NSI de terminale (BO spécial n° 8 du 25 juillet 2019) · les graphes ne figurent pas aux programmes de seconde et de première (BO n° 14 du 2 avril 2026) : ce cours ouvre donc le fil en terminale
+
+**À la fin de ce cours, vous saurez :**
+
+- transformer une liste d'échanges en graphe et compter les degrés (exercices 1 et 6) ;
+- trouver le nombre de liaisons sans dessiner, et vérifier un comptage (exercices 2 et 5) ;
+- compter les liaisons d'un graphe complet (exercice 3) ;
+- lire un réseau dans une matrice d'adjacence (exercice 4) ;
+- choisir le câblage d'un atelier entre graphe complet et étoile (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -86,7 +100,7 @@ Le degré dit l'importance d'un poste. P3, de degré 3, échange avec trois post
 :::
 
 ::: niveau Première
-Le **degré** d'un sommet est le nombre d'arêtes qui le touchent (notion de Terminale, option mathématiques expertes). Dans le dessin 2, P3 a le degré 3 (P1, P2, M), P1 et P2 ont le degré 2, M le degré 1, et P5 le degré 0 : c'est un **sommet isolé**.
+Le **degré** d'un sommet est le nombre d'arêtes qui le touchent (notion de Terminale, option mathématiques expertes). Dans le dessin 2, P3 a le degré 3, avec trois voisins : P1, P2 et M. P1 et P2 ont le degré 2, M le degré 1. P5 a le degré 0 : c'est un **sommet isolé**.
 
 Dans un graphe à 5 sommets, un sommet a au plus 4 voisins, donc un degré compris entre 0 et 4.
 
@@ -94,7 +108,7 @@ Plus le degré est grand, plus le sommet compte : si P3 s'arrête, 3 des 4 arêt
 :::
 
 ::: niveau Terminale
-Le **degré** d'un sommet est le nombre d'arêtes qui le touchent. Dans le dessin 2, P3 a le degré 3 (P1, P2, M), P1 et P2 ont le degré 2, M le degré 1, et P5 le degré 0 : c'est un **sommet isolé**.
+Le **degré** d'un sommet est le nombre d'arêtes qui le touchent. Dans le dessin 2, P3 a le degré 3, avec trois voisins : P1, P2 et M. P1 et P2 ont le degré 2, M le degré 1. P5 a le degré 0 : c'est un **sommet isolé**.
 
 Le degré mesure l'importance d'un sommet dans le système. Un poste de degré élevé échange avec beaucoup d'autres : s'il s'arrête, beaucoup de flux s'arrêtent avec lui. Un sommet de degré 1 ne tient au reste que par un seul lien : ce lien est fragile.
 :::
@@ -112,7 +126,7 @@ Dans un atelier, deux postes voisins échangent souvent dans les deux sens. Aill
 
 <!-- zone-niveau graphe-oriente-pondere : Seconde → Terminale -->
 ::: niveau Seconde
-On remplace alors le trait par une **flèche**, de P1 vers P2 pour le convoyeur : la flèche montre le seul sens possible. En Terminale, cette flèche s'appellera un **arc** (mot de la spécialité NSI), et un graphe fait de flèches un **graphe orienté** (spécialité NSI, et option mathématiques expertes pour les chaînes de Markov).
+On remplace alors le trait par une **flèche**, de P1 vers P2 pour le convoyeur : la flèche montre le seul sens possible. En Terminale, cette flèche s'appellera un **arc**, mot de la spécialité NSI. Un graphe fait de flèches sera un **graphe orienté**, en NSI comme en mathématiques expertes.
 
 On peut aussi écrire un nombre sur chaque trait, comme on écrit une probabilité sur chaque branche d'un **arbre pondéré** en Seconde. Ici, le nombre n'est pas une probabilité : c'est une distance, une durée, un coût ou un débit. On l'appelle le **poids** de la liaison, et le graphe est un **graphe pondéré**.
 :::
@@ -137,21 +151,21 @@ Les réseaux qu'étudient les entreprises sont souvent les deux à la fois. Dans
 ::: niveau Seconde
 Un logiciel ne voit pas le dessin : il range le graphe dans un tableau à double entrée, un peu comme un tableau croisé d'effectifs. Pour l'atelier, on met les 5 postes en lignes et les mêmes 5 postes en colonnes, soit $5 \times 5 = 25$ cases.
 
-On écrit 1 dans une case quand les deux postes sont reliés, 0 sinon. Chacune des 4 liaisons est écrite deux fois (ligne P1 et colonne P2, puis ligne P2 et colonne P1) : il y a 8 cases à 1 et 17 cases à 0.
+On écrit 1 dans une case quand les deux postes sont reliés, 0 sinon. Chacune des 4 liaisons est écrite deux fois. P1–P2 se trouve ligne P1 et colonne P2, puis ligne P2 et colonne P1. Il y a donc 8 cases à 1 et 17 cases à 0.
 
 Un très grand réseau compte des millions de postes, mais chacun n'a que quelques voisins : son tableau est presque entièrement rempli de 0. Les logiciels ne gardent alors que la liste des liaisons qui existent. En Terminale (option mathématiques expertes), ce tableau s'appellera une **matrice** ; les informaticiens appellent **matrice creuse** une matrice presque pleine de zéros.
 :::
 
 ::: niveau Première
-Un logiciel range le graphe dans un tableau carré, le **tableau d'adjacence** : une ligne et une colonne par sommet, et dans la case (ligne $i$, colonne $j$), 1 si les sommets $i$ et $j$ sont reliés, 0 sinon.
+Un logiciel range le graphe dans un tableau carré, le **tableau d'adjacence**, avec une ligne et une colonne par sommet. À la ligne $i$ et à la colonne $j$, il écrit 1 si les sommets $i$ et $j$ sont reliés, 0 sinon.
 
-Pour l'atelier, $5 \times 5 = 25$ cases ; chacune des 4 arêtes donne deux cases à 1, symétriques par rapport à la diagonale, soit 8 cases à 1 et 17 cases à 0, c'est-à-dire 68 % de zéros.
+L'atelier demande $5 \times 5 = 25$ cases. Chacune des 4 arêtes donne deux cases à 1, symétriques par rapport à la diagonale. Il y a 8 cases à 1 et 17 cases à 0, soit 68 % de zéros.
 
 Un très grand réseau compte des millions de sommets, mais chaque sommet n'a que quelques voisins : la part de zéros s'approche alors de 100 %. Les logiciels ne gardent que la liste des liaisons qui existent. En Terminale (option mathématiques expertes), ce tableau s'appelle la **matrice d'adjacence** ; les informaticiens appellent **matrice creuse** une matrice presque pleine de zéros.
 :::
 
 ::: niveau Terminale
-Un très grand réseau compte des millions de sommets, mais chaque sommet n'a que quelques voisins. Sa **matrice d'adjacence** (une ligne et une colonne par sommet, 1 à la ligne $i$ et à la colonne $j$ si les sommets $i$ et $j$ sont reliés, 0 sinon) est donc presque entièrement remplie de zéros.
+Un très grand réseau compte des millions de sommets, mais chaque sommet n'a que quelques voisins. Sa **matrice d'adjacence** a une ligne et une colonne par sommet. Elle porte 1 à la ligne $i$ et à la colonne $j$ si les sommets $i$ et $j$ sont reliés, 0 sinon. Elle est donc presque entièrement remplie de zéros.
 
 Les logiciels ne gardent alors que la liste des liaisons qui existent : on parle de **matrice creuse**.
 :::
@@ -183,7 +197,7 @@ Le graphe est **pondéré**.
 
 ## La formule des degrés
 
-Additionnons les degrés de tous les sommets. Chaque arête a **deux bouts**, et chaque bout est posé sur un sommet : une arête ajoute donc 1 au degré de chacun de ses deux sommets, soit 2 à la somme. D'où :
+Additionnons les degrés de tous les sommets. Chaque arête a **deux bouts**, et chaque bout est posé sur un sommet. Une arête ajoute donc 1 au degré de chacun de ses deux sommets, soit 2 à la somme. D'où :
 
 $$\sum_{\text{sommets}} \deg(v) = 2 \times \text{nombre d'arêtes}$$
 
@@ -355,7 +369,7 @@ Ce cours est le point de départ du fil 6. Il ne demande que de savoir compter, 
 
 Le [fil 5](../fil-5-algorithmique/algorithmique-boucles.md) fait tourner des calculs sur des nombres ; le fil 6 raisonne sur des liaisons. Les deux se rejoignent quand un algorithme parcourt un graphe.
 
-Toujours en terminale, les [chaînes et cycles](graphes-chaines-cycles-euler.md) suivent les arêtes les unes après les autres : le nombre de sommets de degré impair dira si une tournée de contrôle peut passer partout sans repasser. Le [plus court chemin](graphes-pondere-dijkstra.md) ajoute une longueur à chaque arête. Au BUT, l'[ordonnancement PERT](graphes-ordonnancement-pert.md) oriente les arêtes pour planifier des tâches.
+Toujours en terminale, les [chaînes et cycles](graphes-chaines-cycles-euler.md) suivent les arêtes les unes après les autres. Le nombre de sommets de degré impair dira si une tournée de contrôle peut passer partout sans repasser. Le [plus court chemin](graphes-pondere-dijkstra.md) ajoute une longueur à chaque arête. Au BUT, l'[ordonnancement PERT](graphes-ordonnancement-pert.md) oriente les arêtes pour planifier des tâches.
 
 # Exemple travaillé
 
@@ -797,7 +811,7 @@ Un ensemble se monte à partir de cinq pièces : le carter S1, l'arbre S2, les r
 
 **Données.** Pièces S1 à S5 ; contacts S1–S3, S3–S2, S2–S4, S1–S5, S5–S2, donc $a = 5$ arêtes.
 
-**Raisonnement.** Démonstration directe : on compte les degrés, on contrôle par la formule des degrés, puis le degré maximal 3 désigne la pièce pivot $S_2$, et le degré 1 de $S_4$ montre que $S_4$ est isolée si on retire $S_2$.
+**Raisonnement.** Démonstration directe : on compte les degrés et on les contrôle par la formule des degrés. Le plus grand degré désigne la pièce pivot ; un degré 1 signale une pièce tenue par une seule autre.
 
 Le contrôle repose sur la formule des degrés :
 
@@ -970,9 +984,29 @@ print(f"étoile doublée : {fr(star_cost(CABINETS, switches=2))} €")
 - **Points en $n = 6$.** 2 250 € en complet, 1 800 € en étoile, 3 600 € en étoile doublée.
 - **Interprétation.** La sûreté contre une panne coûte 450 € avec le graphe complet, contre 1 800 € en doublant le commutateur.
 
-**Décision : on câble les 6 armoires en graphe complet, pour 2 250 € ; c'est 450 € de plus que l'étoile, mais aucune panne d'un câble ou d'une armoire n'isole les autres, et c'est 1 350 € de moins que l'étoile doublée.**
+**Décision : on câble les 6 armoires en graphe complet, pour 2 250 €.** C'est 450 € de plus que l'étoile, mais la panne d'un câble ou d'une armoire n'isole pas les autres. C'est aussi 1 350 € de moins que l'étoile doublée.
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Quatre robots sont reliés par R1–R2, R1–R3, R1–R4 et R2–R3. Donnez le degré de chaque robot, puis contrôlez le total.
+2. Un réseau compte 5 postes, et chacun est relié à exactement 2 autres. Combien y a-t-il de liaisons ?
+3. Un élève dessine trois postes de degré 1 et deux postes de degré 2, sans autre poste. Son comptage est-il possible ? Justifiez.
+4. Huit armoires doivent être reliées deux à deux par un câble direct. Combien faut-il de câbles ?
+5. Un convoyeur va du poste A au poste B en 12 secondes, sans retour possible. Quels deux mots décrivent un graphe fait de telles liaisons ?
+
+**Solution**
+
+1. **Degrés 3, 2, 2 et 1.** La somme vaut 8, le double des 4 liaisons : le comptage est bon. À revoir : [La formule des degrés](#la-formule-des-degres).
+2. **5 liaisons.** La somme des degrés vaut 5 fois 2, soit 10, et on la divise par 2. À revoir : [La formule des degrés](#la-formule-des-degres).
+3. **Non.** Trois postes ont un degré impair, or leur nombre est toujours pair. La somme, 7, est d'ailleurs impaire. À revoir : [Le nombre de sommets de degré impair est pair](#le-nombre-de-sommets-de-degre-impair-est-pair).
+4. **28 câbles.** Chacune des 8 armoires touche 7 câbles, et chaque câble est compté deux fois : 56 divisé par 2. À revoir : [Le nombre d'arêtes d'un graphe complet](#le-nombre-d-aretes-d-un-graphe-complet).
+5. **Orienté et pondéré.** La liaison a un sens, et elle porte une durée. À revoir : [Orienter et pondérer les arêtes](#orienter-et-ponderer-les-aretes).
+
+## L'essentiel
 
 - Un graphe, ce sont des sommets (les objets) et des arêtes (les relations) ; la position des points n'a pas de sens.
 - Le degré d'un sommet est le nombre d'arêtes qui le touchent ; la somme des degrés vaut le double du nombre d'arêtes.
@@ -1008,9 +1042,6 @@ print(f"étoile doublée : {fr(star_cost(CABINETS, switches=2))} €")
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Appliquer la propriété de la somme des degrés](https://youtu.be/gznmzmzjBsQ)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Matrice d'adjacence associée à un graphe](https://youtu.be/JMBCVKiVsic)
-- [Vidéos : introduction aux graphes, sommets, arêtes et degrés (YouTube)](https://www.youtube.com/results?search_query=graphe+sommet+ar%C3%AAte+degr%C3%A9+cours)
-- [Vidéos : la formule des degrés, lemme des poignées de main (YouTube)](https://www.youtube.com/results?search_query=lemme+des+poign%C3%A9es+de+main+graphe)
-- [Vidéos : graphe complet et nombre d'arêtes (YouTube)](https://www.youtube.com/results?search_query=graphe+complet+nombre+d%27ar%C3%AAtes)
 - [D. Müller, Introduction à la théorie des graphes (PDF)](https://www.apprendre-en-ligne.net/graphes/graphes.pdf)
 - [P. Leleux, Les technologies graphes, leurs applications et leurs outils, partie 1 (Smals Research, 2025)](https://www.smals.be/nl/content/les-technologies-graphes-leurs-applications-et-leurs-outils-un-tour-dhorizon-partie-1)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

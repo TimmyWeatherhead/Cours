@@ -9,8 +9,22 @@ resume: Un produit vit dans un atelier, au contact de personnes, de matières, d
 ---
 
 > **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : NF EN 16271, norme française (NF) reprenant la norme européenne (EN) d'expression fonctionnelle du besoin, et NF EN 17952 (analyse fonctionnelle)** · **Vient de** : [Le besoin et sa validation : la bête à cornes](besoin-bete-a-cornes.md) · **Sert à** : [Les fonctions de service et leur hiérarchie](fonctions-de-service.md)
-
+>
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Spécifier », niveau 1 « Déterminer le besoin d'un client dans un cas simple » ; ressource R1.04 « Ingénierie de construction mécanique » ; situation d'apprentissage et d'évaluation (SAÉ) « Analyse de produit grand public » du semestre 1 ; référentiel du métier : NF EN 1325 et NF EN 16271
+
+**À la fin de ce cours, vous saurez :**
+
+- distinguer une fonction principale d'une fonction contrainte (exercice 1) ;
+- calculer le nombre de paires à examiner, et le réduire en triant la liste (exercices 2 à 4) ;
+- contrôler une pieuvre et trouver ce qui manque (exercice 5) ;
+- tracer la pieuvre complète d'une machine et décider si elle est prête (exercice 6) ;
+- estimer combien d'éléments ont été oubliés (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les outils](#les-regles-et-les-outils), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations servent à approfondir : vous pouvez les passer à la première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
 
@@ -20,7 +34,7 @@ Le besoin d'AeroRive est validé : il faut constituer des palettes de cartons sa
 
 Or une machine pensée seulement pour produire devient vite pénible au quotidien. Le carter se démonte mal pour le nettoyage. L'armoire électrique bloque l'allée du cariste, et le changement de format prend une heure. Chacun de ces défauts vient d'un oubli : on a ignoré une partie de l'environnement du produit.
 
-Ce cours répond à cet oubli en deux temps. On fait d'abord l'inventaire de tout ce qui entoure le produit, à chaque moment de sa vie. On relie ensuite cet entourage au produit par des fonctions, sur un dessin appelé diagramme pieuvre.
+Ce cours répond à cet oubli en deux temps. On liste d'abord tout ce qui entoure le produit, à chaque moment de sa vie. On relie ensuite cet entourage au produit par des fonctions, sur un dessin appelé diagramme pieuvre.
 
 ::: facile
 Une machine touche des **personnes**, des **matières** et d'autres machines.
@@ -46,7 +60,7 @@ Chaque moment s'appelle une **situation de vie**.
 
 Dans une situation de vie donnée, le **milieu extérieur** est l'ensemble de ce qui agit sur le produit ou subit son action. Chacune de ses parties est un **élément du milieu extérieur (EME)** : une personne, une matière, une autre machine, une énergie, l'ambiance, le sol, une exigence de sécurité.
 
-Le diagramme pieuvre de la méthode APTE (application aux techniques d'entreprise) place le produit au centre et ces éléments autour. Les liens entre eux sont les **fonctions de service** : ce que le produit doit faire pour son entourage. Ce sont elles que le cours suivant classera et hiérarchisera.
+Le diagramme pieuvre de la méthode APTE (application aux techniques d'entreprise) place le produit au centre et ces éléments autour. Les liens entre eux sont les **fonctions de service** : ce que le produit doit faire pour son entourage. Le cours suivant apprend à les classer.
 
 ::: facile
 Le **milieu extérieur** est tout ce qui touche la machine.
@@ -56,11 +70,27 @@ On trace des traits entre la machine et son entourage.
 Ces traits sont les **fonctions**.
 :::
 
+## Quand cette méthode aide, quand elle gêne
+
+| Situation | La pieuvre… | Quoi faire |
+|---|---|---|
+| Machine en contact avec des personnes et d'autres machines | **aide** : elle montre les contacts oubliés | une pieuvre par situation de vie importante |
+| Produit que l'on remplace à l'identique | **aide un peu** | vérifier seulement ce qui a changé autour de lui |
+| Discussion entre métiers différents | **aide** : un dessin se lit plus vite qu'un texte | la tracer en réunion, au tableau |
+| Petite pièce avec deux ou trois contacts | **gêne** : le dessin n'apprend rien | écrire la liste des fonctions |
+| Solution déjà choisie | **gêne** : la question n'est plus « quoi », mais « comment » | passer à l'[analyse interne](../fil-2-analyse-technique/analyse-fonctionnelle-interne.md) |
+
+::: facile
+La pieuvre sert à ne rien oublier.
+Elle est utile pour une machine entourée de monde.
+Pour une petite pièce, une liste suffit.
+:::
+
 # Les règles et les outils
 
-## Règle 1 — Découper le cycle de vie en situations de vie
+## Règle 1 : découper la vie du produit en situations
 
-On parcourt la vie du produit dans l'ordre chronologique. On ouvre une nouvelle situation dès que l'entourage du produit change : une autre personne intervient, une autre matière arrive, une énergie est coupée.
+Cette règle évite de ne penser qu'à la production. On parcourt la vie du produit dans l'ordre chronologique. On ouvre une nouvelle situation dès que l'entourage du produit change : une autre personne intervient, une autre matière arrive, une énergie est coupée.
 
 ![Cycle de vie du moyen de palettisation : six situations de vie, livraison et installation, puis production normale reliée au changement de format, au nettoyage et à la maintenance, puis arrêt et démantèlement ; la production normale et la maintenance sont encadrées en bleu](img/me-cycle-de-vie.svg)
 
@@ -73,9 +103,9 @@ On parcourt la vie du produit dans l'ordre chronologique. On ouvre une nouvelle 
 
 Au minimum, on trace la pieuvre de la production normale et celle de la maintenance. Les autres se tracent dès qu'elles apportent un élément nouveau, comme les poussières d'emballage au nettoyage.
 
-## Règle 2 — Lister les éléments du milieu extérieur sans solution
+## Règle 2 : lister les éléments sans citer de solution
 
-Pour chaque situation, on passe en revue sept familles d'éléments. Avec cette grille, on n'oublie rien.
+Cette règle évite deux erreurs : oublier un voisin de la machine, et cacher une solution dans la liste. Pour chaque situation, on passe en revue sept familles d'éléments.
 
 | Famille | Question à se poser | Exemples chez AeroRive |
 |---|---|---|
@@ -95,9 +125,9 @@ Un élément du milieu extérieur existe **avant** le produit et **quelle que so
 
 La masse et la cadence des cartons viennent du cours précédent : 12 kg et 20 cartons par minute. Elles accompagnent l'élément « cartons » dans la liste.
 
-## Règle 3 — Tracer la pieuvre : fonctions principales et fonctions contraintes
+## Règle 3 : tracer la pieuvre, fonctions principales et fonctions contraintes
 
-Le diagramme pieuvre relie le produit à ses éléments par deux sortes de traits.
+Cette règle évite de mélanger ce que le produit doit faire et ce qu'il doit supporter. Le diagramme pieuvre relie le produit à ses éléments par deux sortes de traits.
 
 - **Fonction principale (FP).** Elle relie **deux** éléments du milieu extérieur **par l'intermédiaire du produit**. Le produit sert de pont entre eux : c'est sa raison d'être.
 - **Fonction contrainte (FC).** Elle relie le produit à **un seul** élément. Le produit doit s'adapter à cet élément, le respecter ou lui résister.
@@ -113,36 +143,51 @@ Chaque fonction s'écrit avec un verbe à l'infinitif, sans solution, comme le b
 - **Trait bleu FP1 (fonction principale).** Il part de l'élément A, entre dans le produit et ressort vers l'élément B : les deux moitiés portent la même étiquette.
 - **Traits orange FC1 (contrainte) et FC2 (contrainte).** Chacun relie le produit à un seul élément, C ou D.
 - **Ellipse violette.** Le produit, désigné sans technologie.
-- **Interprétation.** Pour distinguer les deux sortes de fonctions, on compte les éléments touchés par le trait : deux pour une FP, un pour une FC.
+- **Interprétation.** Pour reconnaître la sorte de fonction, on compte les éléments touchés par le trait : deux pour une FP, un pour une FC.
 
-## Règle 4 — Dénombrer les paires à examiner
+## Règle 4 : examiner toutes les paires d'éléments
 
-Une fonction principale relie deux éléments. Pour n'en oublier aucune, on examine **toutes les paires** d'éléments de la situation. Pour chaque paire, on se demande : « le produit doit-il agir entre ces deux éléments ? »
+Cette règle évite d'oublier une fonction principale. Une telle fonction relie deux éléments. On prend donc les éléments **deux par deux**, et pour chaque paire on demande : « le produit doit-il agir entre ces deux éléments ? »
 
-Avec $n$ éléments, le nombre de paires est le nombre de combinaisons de 2 éléments parmi $n$, noté $\binom{n}{2}$ et lu « 2 parmi $n$ » :
+Avec $n$ éléments, le nombre de paires vaut :
 
-$$N_p = \binom{n}{2} = \frac{n(n - 1)}{2}$$
+$$N_p = \frac{n(n - 1)}{2}$$
 
-La formule se retrouve en comptant les choix un à un.
+::: demonstration Le nombre de paires
 
-:::: calcul Nombre de paires parmi n éléments
-- [3] On choisit d'abord un élément : il y a $n$ choix.
-- [3] On choisit ensuite son partenaire parmi les $n - 1$ restants.
-- [4] Un élément ne forme pas de paire avec lui-même : c'est pourquoi il reste $n - 1$ choix, et non $n$.
-- [2] On obtient $n(n - 1)$ couples ordonnés, comme (A, B) puis (B, A).
-- [4] La paire (A, B) est la même que la paire (B, A) : chaque paire est comptée deux fois.
+**Données.** Un ensemble de $n$ éléments, avec $n \geq 2$.
+
+**On cherche.** Le nombre $N_p$ de paires différentes.
+
+**Raisonnement.** Démonstration directe : on compte les choix, puis on retire les doublons.
+
+:::: calcul Compter les choix
+
+- [3] On choisit un premier élément parmi $n$, puis un second parmi les $n - 1$ autres :
+
+  $$C = n(n - 1)$$
+
+- [4] Ce nombre compte la paire (A, B), puis la paire (B, A), alors que c'est la même. Chaque paire est comptée deux fois :
+
+  $$C = 2 N_p$$
+
 - [1] On divise par 2 :
 
   $$N_p = \frac{n(n - 1)}{2}$$
 
 ::::
 
+**Conclusion.** Pour $n$ éléments, il y a $n(n-1)/2$ paires à examiner.
+
+**Source.** [Mathieu Sablik, *Graphe et langage*, université de Toulouse, partie I.4.3, nombre d'arêtes du graphe complet](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf)
+
+:::
+
 **Ce que cela représente.**
 
-- **Données.** La situation production normale compte $n = 11$ éléments après tri, et la liste brute en comptait 13.
-- **Méthode.** On applique la formule aux deux listes : $N_p = \dfrac{11 \times 10}{2}$ et $N_p = \dfrac{13 \times 12}{2}$.
-- **Résultat.** $N_p = 55$ paires après tri, contre $N_p = 78$ sur la liste brute.
-- **Interprétation.** Écarter deux éléments inutiles supprime 23 paires à examiner : le tri de la règle 2 se fait avant le dénombrement.
+- **Données.** La liste brute compte 13 éléments. Après le tri de la règle 2, il en reste 11.
+- **Résultat.** $N_p = 13 \times 12 / 2 = 78$ paires avant le tri, et $N_p = 11 \times 10 / 2 = 55$ après.
+- **Interprétation.** Écarter deux éléments inutiles évite 23 questions. On trie donc la liste **avant** d'examiner les paires.
 
 ![Nombre de paires à examiner, n(n − 1)/2, pour n = 2 à 13 éléments du milieu extérieur : 1, 3, 6, 10, 15, 21, 28, 36, 45, 55, 66 et 78 ; la barre orange n = 11 (55 paires) est la pieuvre de production normale, la barre grise n = 13 (78 paires) la liste brute](img/me-paires.svg)
 
@@ -153,44 +198,69 @@ La formule se retrouve en comptant les choix un à un.
 - **Barre grise.** La liste brute avant tri, $n = 13$ et 78 paires.
 - **Interprétation.** Le nombre de paires croît comme le carré de $n$ : doubler la liste multiplie environ par quatre le travail d'examen.
 
-## Règle 5 — Contrôler l'exhaustivité et décompter les fonctions
+## Règle 5 : contrôler la pieuvre par un double comptage
 
-Une pieuvre est **exhaustive** quand chaque élément du milieu extérieur porte au moins une fonction. Un élément sans fonction est soit inutile, soit le signe d'une fonction oubliée.
+Cette règle évite de valider un dessin faux ou incomplet. Elle tient en deux contrôles.
 
-On note $d_i$ le nombre de fonctions qui touchent l'élément $i$, $N_{FP}$ le nombre de fonctions principales et $N_{FC}$ le nombre de fonctions contraintes. Une FP touche deux éléments et une FC un seul, donc :
+**Premier contrôle : aucun élément seul.** Chaque élément porte au moins une fonction. Sinon, il est inutile, ou l'on a oublié une fonction.
 
-$$\sum_{i=1}^{n} d_i = 2N_{FP} + N_{FC}$$
+**Second contrôle : les deux comptes sont égaux.** On note $d_i$ le nombre de fonctions qui touchent l'élément $i$, $N_{FP}$ le nombre de fonctions principales et $N_{FC}$ le nombre de fonctions contraintes. On doit trouver :
 
-On obtient cette égalité en comptant deux fois les extrémités des traits.
+$$\sum_i d_i = 2N_{FP} + N_{FC}$$
 
-:::: calcul Somme des d_i
-- [3] On compte les bouts de traits qui arrivent sur les éléments, élément par élément : on trouve $\sum d_i$.
-- [3] On les compte ensuite fonction par fonction.
-- [4] Une FP a deux bouts sur des éléments, A et B : elle apporte 2 au total.
-- [4] Une FC a un bout sur le produit et un seul sur un élément : elle apporte 1.
-- [2] Fonction par fonction, le total vaut donc $2N_{FP} + N_{FC}$.
-- [1] Les deux décomptes portent sur les mêmes bouts de traits :
+::: demonstration Pourquoi les deux comptes sont égaux
 
-  $$\sum_{i=1}^{n} d_i = 2N_{FP} + N_{FC}$$
+**Données.** Une pieuvre avec $N_{FP}$ fonctions principales et $N_{FC}$ fonctions contraintes. Une fonction principale touche deux éléments, une fonction contrainte un seul.
+
+**On cherche.** La somme des nombres $d_i$.
+
+**Raisonnement.** Démonstration directe : on compte de deux façons les contacts entre une fonction et un élément.
+
+:::: calcul Compter les contacts
+
+- [3] Élément par élément, l'élément $i$ apporte $d_i$ contacts :
+
+  $$K = \sum_i d_i$$
+
+- [3] Fonction par fonction, une fonction principale apporte 2 contacts, une fonction contrainte 1 :
+
+  $$K = 2N_{FP} + N_{FC}$$
+
+- [4] On a compté les mêmes contacts, donc les deux nombres $K$ sont égaux.
+
+- [1] On obtient l'égalité cherchée :
+
+  $$\sum_i d_i = 2N_{FP} + N_{FC}$$
 
 ::::
 
-Cette égalité contrôle le décompte. Elle rappelle la somme des degrés d'un [graphe](../../mathematiques/fil-6-graphes-reseaux/graphes-modeles-relations.md), égale à deux fois le nombre d'arêtes. Le nombre total de fonctions de la situation vaut $N_F = N_{FP} + N_{FC}$.
+**Conclusion.** Si les deux comptes diffèrent, une fonction est mal classée ou mal dessinée.
 
-Une interaction se qualifie aussi par sa fréquence. À 30 palettes par heure, le temps disponible par palette vaut :
+**Source.** [Mathieu Sablik, *Graphe et langage*, université de Toulouse, théorème I.1, même double comptage pour les arêtes d'un graphe](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf)
+
+:::
+
+Attention : le second contrôle ne voit pas un élément oublié. Il faut toujours faire les deux.
+
+On retrouve ici la somme des degrés d'un [graphe](../../mathematiques/fil-6-graphes-reseaux/graphes-modeles-relations.md).
+
+## Règle 6 : dire combien de fois chaque contact se produit
+
+Cette règle évite de traiter de la même façon un contact par an et un contact toutes les deux minutes. À la cadence $c_p$, en palettes par heure, le temps disponible par palette vaut, en secondes :
 
 $$t_p = \frac{3\,600}{c_p}$$
 
+Sur un poste de durée $T$, en heures, le contact se répète $T \times c_p$ fois.
+
 **Ce que cela représente.**
 
-- **Données.** Cadence $c_p = 30$ palettes par heure, calculée dans le cours précédent ; un poste dure 7 h.
-- **Méthode.** On divise les secondes d'une heure par la cadence : $t_p = \dfrac{3\,600}{30}$. On multiplie ensuite la durée du poste $T$ par la cadence : $N_{\text{poste}} = T \times c_p$.
-- **Résultat.** $t_p = 120$ s, et $N_{\text{poste}} = 7 \times 30 = 210$ palettes par poste.
-- **Interprétation.** Le lien entre le cariste et les palettes revient 210 fois par poste : c'est une interaction forte, à garder dans la pieuvre.
+- **Données.** $c_p = 30$ palettes par heure, calculée dans le cours précédent, et un poste de 7 h.
+- **Résultat.** $t_p = 3\,600/30 = 120$ s, et $7 \times 30 = 210$ palettes par poste.
+- **Interprétation.** Le cariste vient 210 fois par poste : son passage doit être facile. Une panne rare accepte, elle, quelques vis à démonter.
 
 Ces durées ne sont pas encore des exigences. Le cours [Critères, niveaux et flexibilité](criteres-niveaux-flexibilite.md) les transformera en critères chiffrés.
 
-## Tableau des symboles et termes
+## Tableau des symboles et des termes
 
 | Terme ou symbole | Signification | Exemple (AeroRive) |
 |---|---|---|
@@ -221,31 +291,25 @@ Le [cours précédent](besoin-bete-a-cornes.md) a validé le besoin et nommé le
 
 Le cours suivant, [Les fonctions de service et leur hiérarchie](fonctions-de-service.md), reprend les fonctions de chaque pieuvre, les rédige et les classe. Les personnes de la liste sont aussi des [parties prenantes](../../management-de-projet/fil-1-predictif/parties-prenantes.md) du projet : elles valideront le cahier des charges.
 
-## Contexte borné DDD : décrire le milieu et les situations
+## En conception logicielle : les événements du projet
 
-Ce passage emprunte ses mots à une méthode venue de l'informatique : la conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*). Le cours d'informatique [Le langage omniprésent et les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) la présente.
+La conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*) découpe un projet en zones qui ont chacune leur vocabulaire : les [contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md). Ce cours reste dans le contexte **Besoin et consultation**, ouvert par la bête à cornes.
 
-Un contexte borné est une partie du projet où chaque mot garde un seul sens. Un événement, lui, est un résultat qu'un module annonce au module suivant quand son travail est fini, comme un compte rendu qu'on transmet.
-
-Ce module reçoit l'événement `Besoin qualifié`, publié par le cours précédent. Il appartient au contexte borné **Besoin et consultation**. Le groupe de travail d'AeroRive y tient le modèle des situations de vie. Ce modèle décrit les personnes, les matières, les machines, les énergies et les règles en contact avec le système à concevoir.
-
-**Entrée.** `Besoin qualifié`. **Sortie publiée.** L'événement `Milieu décrit`, avec ses frontières, ses situations et ses interlocuteurs. Le contexte suivant transforme ces relations en fonctions de service.
-
-L'invariant est la règle qui reste vraie d'un bout à l'autre du module. Ici, chaque relation importante du système avec l'extérieur reste visible dans au moins une situation. Et une pieuvre ne choisit pas encore la solution technique.
+Il reçoit l'événement `Besoin qualifié`. Il transmet l'événement `Milieu décrit` : les situations de vie, leurs éléments et les fonctions qui les relient.
 
 # Exemple travaillé
 
 AeroRive prépare la pieuvre de la situation maintenance. Le technicien de maintenance remplace les pièces d'usure pendant que la ligne 3 est arrêtée.
 
-**Étape 1 — Lister les candidats.** La grille de la règle 2 donne 7 candidats : technicien de maintenance, opérateur de conditionnement, cartons, pièces de rechange, énergie électrique, air comprimé, exigences de sécurité des machines.
+**Étape 1, lister les candidats.** La grille de la règle 2 donne 7 candidats : technicien de maintenance, opérateur de conditionnement, cartons, pièces de rechange, énergie électrique, air comprimé, exigences de sécurité des machines.
 
-**Étape 2 — Trier.** La ligne est arrêtée et vidée : les cartons sont absents. L'opérateur reste hors de la zone consignée. On garde donc 5 éléments.
+**Étape 2, trier.** La ligne est arrêtée et vidée : les cartons sont absents. L'opérateur reste hors de la zone consignée. On garde donc 5 éléments.
 
-**Étape 3 — Dénombrer les paires.** Avec $n = 5$, la règle 4 donne :
+**Étape 3, compter les paires.** Avec $n = 5$, la règle 4 donne :
 
 $$N_p = \frac{n(n - 1)}{2} = \frac{5 \times 4}{2} = 10$$
 
-**Étape 4 — Examiner les paires.** Trois paires appellent une fonction principale, toutes autour du technicien. On les repère M1 à M3, avec M pour maintenance. Les codes FP et FC sont réservés à la liste du moyen de palettisation, commune à tout le fil.
+**Étape 4, examiner les paires.** Trois paires appellent une fonction principale, toutes autour du technicien. On les repère M1 à M3, avec M pour maintenance. Les codes FP et FC sont réservés à la liste du moyen de palettisation, commune à tout le fil.
 
 - **M1 (technicien, pièces de rechange).** Permettre au technicien de remplacer les pièces d'usure.
 - **M2 (technicien, énergie électrique).** Permettre au technicien de consigner l'énergie électrique. Consigner, c'est couper l'énergie et verrouiller la coupure avant d'intervenir.
@@ -264,18 +328,17 @@ Le cours suivant résume M1 à M3 en une seule fonction de la liste commune : la
 - **Texte rouge.** Les deux candidats écartés : l'opérateur et les cartons.
 - **Interprétation.** Le technicien porte trois fonctions : la maintenance se conçoit autour de lui.
 
-**Étape 5 — Contrôler.** Le technicien porte 3 fonctions et chacun des 4 autres éléments en porte une :
+**Étape 5, contrôler.** Le technicien porte 3 fonctions et chacun des 4 autres éléments en porte une :
 
 $$\sum d_i = 3 + 1 + 1 + 1 + 1 = 7 = 2 \times 3 + 1$$
 
 **Ce que cela représente.**
 
 - **Données.** $N_{FP} = 3$, $N_{FC} = 1$, et chaque $d_i \geq 1$.
-- **Méthode.** On compare la somme des $d_i$ à $2N_{FP} + N_{FC}$, puis on additionne : $N_F = 3 + 1$.
-- **Résultat.** $\sum d_i = 7$ dans les deux calculs, et $N_F = 4$ fonctions.
-- **Interprétation.** La pieuvre est exhaustive et le décompte est juste : la situation maintenance compte 4 fonctions.
+- **Résultat.** $\sum d_i = 7$ dans les deux calculs, et $3 + 1 = 4$ fonctions.
+- **Interprétation.** Aucun élément n'est seul et les comptes sont égaux : la pieuvre de la maintenance est juste, avec 4 fonctions.
 
-Le programme refait l'examen et le contrôle :
+Le programme fait les deux contrôles. Remplacez les listes par celles de votre produit :
 
 ```python run
 from itertools import combinations
@@ -306,372 +369,368 @@ print(f"Somme des d_i : {degree_sum}, 2 FP + FC = {expected_sum}")
 if missing:
     print(f"Éléments sans fonction : {missing}")
 else:
-    print("Pieuvre exhaustive")
+    print("Chaque élément porte une fonction")
 print(f"Fonctions de la situation : {function_count}")
 ```
 
 # Pièges classiques
 
-> **Piège classique** : mettre une solution dans le milieu extérieur. « Pince à ventouses » ou « barrière immatérielle » sont des organes de machine. Aucun des deux n'existe dans l'atelier avant elle.
+> **Piège classique** : mettre une solution dans le milieu extérieur.
 >
-> La pieuvre décrit alors un robot précis, et les autres solutions disparaissent avant d'avoir été comparées.
+> **Copie fautive.** Éléments : « cartons, palettes, pince à ventouses, barrière immatérielle ».
 >
-> Moyen de détection : pour chaque élément, demander « existe-t-il déjà dans l'atelier, même sans le produit ? ». Si la réponse est non, l'élément est une solution.
+> **Diagnostic.** Demandez « existe-t-il déjà dans l'atelier, même sans la machine ? ». La pince et la barrière n'existent pas : ce sont des morceaux de la future machine.
+>
+> **Correction.** On garde « cartons » et « palettes ». La barrière devient un besoin : protéger les personnes présentes autour du poste.
 
-> **Piège n°2** : tracer une seule pieuvre pour toute la vie du produit. Le technicien, les pièces de rechange et les cartons se retrouvent sur le même dessin.
+> **Piège n°2** : tracer une seule pieuvre pour toute la vie du produit.
 >
-> Le dessin cache alors que la consignation et la production ne se font jamais en même temps. La pieuvre devient illisible.
+> **Copie fautive.** Le technicien, les pièces de rechange et les cartons sont sur le même dessin.
 >
-> Moyen de détection : si deux éléments ne sont jamais présents ensemble, ils appartiennent à deux situations de vie différentes.
+> **Diagnostic.** Demandez « sont-ils présents au même moment ? ». Pendant la maintenance, la ligne est vide.
+>
+> **Correction.** Deux situations de vie, donc deux pieuvres.
 
-> **Piège n°3** : écrire une fonction principale qui ne touche qu'un élément. « Résister aux poussières d'emballage » ne relie l'ambiance à aucun autre élément.
+> **Piège n°3** : appeler « principale » une fonction importante.
 >
-> C'est une fonction contrainte. La classer comme principale fausse le décompte et, plus tard, la hiérarchie des fonctions.
+> **Copie fautive.** « Protéger les personnes est vital, donc c'est une fonction principale. »
 >
-> Moyen de détection : vérifier l'égalité $\sum d_i = 2N_{FP} + N_{FC}$ ; une FP mal classée la rend fausse.
+> **Diagnostic.** Le mot parle du nombre d'éléments reliés, pas de l'importance. Ici, le trait touche un seul élément.
+>
+> **Correction.** C'est une fonction contrainte. Elle peut compter plus qu'une fonction principale : le [cours suivant](fonctions-de-service.md) apprend à les classer.
+
+> **Piège n°4** : écrire « la sécurité » ou « l'esthétique » comme élément.
+>
+> **Copie fautive.** Élément : « sécurité ». Fonction : « assurer la sécurité ».
+>
+> **Diagnostic.** Personne ne peut montrer du doigt la sécurité, ni vérifier cette phrase.
+>
+> **Correction.** On écrit un élément réel : les exigences de sécurité des machines, un texte que l'on peut ouvrir.
+
+> **Piège n°5** : s'arrêter quand les deux comptes sont égaux.
+>
+> **Copie fautive.** « $\sum d_i = 2N_{FP} + N_{FC}$, donc la pieuvre est complète. »
+>
+> **Diagnostic.** Un élément sans aucune fonction ajoute 0 au compte : l'égalité reste vraie.
+>
+> **Correction.** On vérifie aussi que chaque $d_i$ vaut au moins 1. Un élément absent de la liste, lui, ne se voit dans aucun calcul : on relit la grille de la règle 2.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Dénombrer les paires d'un poste de vissage
+## Exercice 1 — La pieuvre d'une machine à café
 
-Reprenez le moyen de vissage des carters du cours précédent. En production normale, on retient 8 éléments : opérateur, carters, vis, convoyeur, énergie électrique, air comprimé, ambiance, exigences de sécurité des machines.
+**Difficulté : 1/5**
 
-1. Combien de paires faut-il examiner pour trouver les fonctions principales ?
-2. On ajoute un 9e élément, le poste de contrôle voisin. Combien de paires de plus ?
-3. Montrez qu'en général, ajouter un élément à une liste de $n$ ajoute $n$ paires.
+Voici cinq fonctions d'une machine à café, en situation d'utilisation :
 
-**Solution**
+- **a.** permettre à l'utilisateur de remplir sa tasse de café ;
+- **b.** utiliser l'électricité de la prise 230 V ;
+- **c.** rester stable sur le plan de travail ;
+- **d.** permettre à l'utilisateur de jeter le marc ;
+- **e.** protéger l'utilisateur de la chaleur.
 
-Avec 8 éléments, $N_p = \dfrac{8 \times 7}{2} = 28$ paires. Avec 9, $N_p = \dfrac{9 \times 8}{2} = 36$ paires, soit 8 de plus : le nouvel élément forme une paire avec chacun des 8 anciens.
-
-::: demonstration
-
-**Données.** $n = 8$ éléments, puis $n + 1 = 9$.
-
-**On cherche.** $N_p(8)$, $N_p(9)$, puis la différence $N_p(n + 1) - N_p(n)$ pour tout $n$.
-
-**Raisonnement.** Démonstration directe : on applique la formule de la règle 4, puis on développe la différence.
-
-**Étape 1, la formule.** Le nombre de paires de $n$ éléments vaut :
-
-$$N_p(n) = \frac{n(n - 1)}{2}$$
-
-**Étape 2, application numérique.** Pour $n = 8$, puis pour $n = 9$ :
-
-$$N_p(8) = \frac{8 \times 7}{2} = 28$$
-
-On fait de même avec 9 éléments :
-
-$$N_p(9) = \frac{9 \times 8}{2} = 36$$
-
-**Étape 3, la différence générale.** On calcule $N_p(n + 1) - N_p(n)$ pour un entier $n \geq 1$ quelconque :
-
-:::: calcul Paires ajoutées par un nouvel élément
-- [2] On écrit les deux nombres de paires avec la formule de la règle 4 :
-
-  $$N_p(n + 1) - N_p(n) = \frac{(n + 1)n}{2} - \frac{n(n - 1)}{2}$$
-
-- [4] Les deux fractions ont le même dénominateur 2 : on soustrait les numérateurs.
-- [3] Le facteur $n$ est commun aux deux numérateurs : on le met en facteur.
-
-  $$N_p(n + 1) - N_p(n) = \frac{n\big((n + 1) - (n - 1)\big)}{2}$$
-
-- [4] On supprime les parenthèses : $(n + 1) - (n - 1) = n + 1 - n + 1 = 2$.
-- [3] La parenthèse vaut 2, le numérateur vaut $2n$ : $\dfrac{2n}{2} = n$.
-- [4] On simplifie par 2, ce qui est permis car $2 \neq 0$.
-- [1] Résultat :
-
-  $$N_p(n + 1) - N_p(n) = n$$
-
-::::
-
-**Étape 4, vérification.** Pour $n = 8$, la formule donne 8, et $36 - 28 = 8$.
-
-**Conclusion.** Il faut examiner 28 paires, puis 36 avec le poste de contrôle. Un 9e élément ajoute donc 8 paires ; en général, le $(n + 1)$-ième élément en ajoute $n$.
-
-:::
-
-```python run
-from math import comb
-
-ELEMENT_COUNT = 8
-
-pairs_before = comb(ELEMENT_COUNT, 2)
-pairs_after = comb(ELEMENT_COUNT + 1, 2)
-added_pairs = pairs_after - pairs_before
-
-print(f"Paires avec {ELEMENT_COUNT} éléments : {pairs_before}")
-print(f"Paires avec {ELEMENT_COUNT + 1} éléments : {pairs_after}")
-print(f"Paires ajoutées : {added_pairs}")
-```
-
-## Exercice 2 — La situation changement de format
-
-Dans deux ans, la ligne 3 passera du carton de 12 kg au carton de 8 kg, avec des palettes de 6 couches de 10 cartons. Un élève liste 6 éléments pour la situation changement de format : opérateur, cartons de 12 kg, cartons de 8 kg, palettes EUR, énergie électrique, exigences de sécurité des machines.
-
-1. Faut-il garder deux éléments pour les deux formats de carton ? Concluez sur $n$.
-2. Combien de paires l'élève a-t-il examinées en trop ?
-3. Le changement de format dure 10 min, à la cadence actuelle de 30 palettes par heure. Combien de palettes et de cartons ne sont pas produits ?
+1. Pour chaque fonction, nommer les éléments du milieu extérieur qu'elle touche.
+2. Dire s'il s'agit d'une fonction principale (FP) ou d'une fonction contrainte (FC).
+3. Vérifier le décompte avec la règle 5.
 
 **Solution**
 
-Les deux formats sont la même matière, les cartons, dans deux états. Le produit ne les voit jamais ensemble pendant la production. On fusionne : $n = 5$ éléments.
+1. et 2.
 
-Avec 6 éléments, l'élève examinait 15 paires ; avec 5, il en faut 10. Il en a examiné 5 en trop.
+| Fonction | Éléments touchés | Sorte |
+|---|---|---|
+| a | utilisateur et tasse | FP |
+| b | prise électrique | FC |
+| c | plan de travail | FC |
+| d | utilisateur et marc | FP |
+| e | utilisateur | FC |
 
-Le temps par palette vaut 120 s ; 10 min font 600 s, soit 5 palettes, donc 200 cartons non produits.
+3. L'utilisateur porte 3 fonctions (a, d et e). Les quatre autres éléments en portent une chacun : $3 + 4 = 7$. De l'autre côté, $2 \times 2 + 3 = 7$. Les deux comptes sont égaux, et aucun élément n'est seul.
 
-::: demonstration
-
-**Données.** $n = 6$ puis $n = 5$ ; $c_p = 30$ palettes par heure ; 40 cartons par palette au format actuel ; arrêt de 10 min.
-
-**On cherche.** Le bon nombre d'éléments $n$, l'écart de paires, puis le nombre de palettes et de cartons perdus.
-
-**Raisonnement.** Démonstration directe : on applique les formules des règles 4 et 5.
-
-**Étape 1, les paires.** Les deux formats de carton ne sont jamais présents ensemble : ils forment un seul élément, donc $n = 5$. On part de la liste de l'élève :
-
-$$N_p(6) = \frac{6 \times 5}{2} = 15$$
-
-La liste corrigée en compte moins :
-
-$$N_p(5) = \frac{5 \times 4}{2} = 10$$
-
-D'après l'exercice 1, l'écart vaut $n = 5$, et l'on a bien $15 - 10 = 5$.
-
-**Étape 2, le temps par palette.** La règle 5 donne :
-
-$$t_p = \frac{3\,600}{c_p} = \frac{3\,600}{30} = 120 \text{ s}$$
-
-**Étape 3, les palettes perdues.** On divise la durée de l'arrêt par le temps par palette.
-
-:::: calcul Palettes non produites pendant 10 min
-- [4] On convertit l'arrêt en secondes, l'unité de $t_p$ : $10 \times 60 = 600$ s.
-- [3] Le nombre de palettes perdues vaut la durée de l'arrêt $\Delta t$ divisée par $t_p$ : $N_{\text{pal}} = \dfrac{\Delta t}{t_p}$.
-- [2] On remplace : $\dfrac{600}{120}$.
-- [4] Les secondes se simplifient : le résultat est un nombre de palettes.
-- [1] Résultat :
-
-  $$N_{\text{pal}} = \frac{600}{120} = 5$$
-
-::::
-
-**Étape 4, les cartons perdus.** Chaque palette compte 40 cartons :
-
-$$N_{\text{cartons}} = 40 \times N_{\text{pal}} = 40 \times 5 = 200$$
-
-On retrouve ce nombre par la cadence des cartons : 20 cartons par minute pendant 10 min donnent aussi 200 cartons.
-
-**Conclusion.** On garde un seul élément « cartons » et $n = 5$ : l'élève a examiné 5 paires en trop. Le changement de format coûte 5 palettes, soit 200 cartons non produits.
-
-:::
-
-```python run
-from math import comb
-
-LISTED_ELEMENTS = 6
-KEPT_ELEMENTS = 5
-PALLETS_PER_HOUR = 30
-CARTONS_PER_PALLET = 40
-CHANGEOVER_MINUTES = 10
-SECONDS_PER_HOUR = 3600
-SECONDS_PER_MINUTE = 60
-MINUTES_PER_HOUR = 60
-
-extra_pairs = comb(LISTED_ELEMENTS, 2) - comb(KEPT_ELEMENTS, 2)
-time_per_pallet = SECONDS_PER_HOUR / PALLETS_PER_HOUR
-changeover_seconds = CHANGEOVER_MINUTES * SECONDS_PER_MINUTE
-lost_pallets = changeover_seconds / time_per_pallet
-lost_cartons = lost_pallets * CARTONS_PER_PALLET
-
-cartons_per_minute = PALLETS_PER_HOUR * CARTONS_PER_PALLET / MINUTES_PER_HOUR
-check_cartons = cartons_per_minute * CHANGEOVER_MINUTES
-
-print(f"Paires en trop : {extra_pairs}")
-print(f"Temps par palette : {time_per_pallet:.0f} s")
-print(f"Palettes perdues : {lost_pallets:.0f}, "
-      f"cartons perdus : {lost_cartons:.0f}")
-print(f"Contrôle par la cadence des cartons : {check_cartons:.0f} cartons")
-```
-
-## Exercice 3 — La pieuvre de la production normale (exercice pivot : décision)
-
-Le bureau des méthodes prépare la pieuvre de la situation production normale du moyen de palettisation. Sa liste brute compte 13 candidats.
-
-- **Personnes et services.** Opérateur de conditionnement, technicien de maintenance, cariste et transpalette électrique, service des achats.
-- **Matières et équipements.** Cartons, palettes EUR, convoyeur amont, filmeuse.
-- **Énergies et milieu.** Énergie électrique 400 V, air comprimé 6 bar, ambiance, sol de l'atelier, exigences de sécurité des machines.
-
-1. Quels candidats écarter ? Combien de paires le tri évite-t-il ?
-2. Tracez la pieuvre : trouvez les fonctions principales et les fonctions contraintes.
-3. Contrôlez l'exhaustivité et le décompte, puis décidez si la pieuvre est prête pour le cours suivant.
-
-**Solution**
-
-On écarte deux candidats. Le technicien de maintenance n'intervient pas en production : il appartient à la situation maintenance. Le service des achats ne touche jamais le produit. Il reste $n = 11$ éléments, donc 55 paires au lieu de 78 : le tri en évite 23.
-
-L'examen des 55 paires donne trois fonctions principales, toutes autour des palettes. Leurs codes sont ceux de la liste commune du fil, que le cours suivant complète.
-
-- **FP1 (cartons, palettes EUR).** Constituer des palettes EUR à partir des cartons de la ligne 3, en 5 couches de 8 cartons aujourd'hui.
-- **FP2 (cariste, palettes EUR).** Permettre au cariste d'évacuer les palettes pleines, une toutes les 120 s.
-- **FP3 (filmeuse, palettes EUR).** Transmettre les palettes pleines à la filmeuse, cartons dans l'emprise de 1 200 × 800 mm.
-
-Chaque autre élément donne une fonction contrainte. Deux codes manquent : FC2 (maintenance du poste) et FC9 (nettoyage du poste) appartiennent à d'autres situations de vie.
-
-| Fonction (élément) | Énoncé |
-|---|---|
-| FC1 (opérateur) | permettre à l'opérateur de conditionnement de conduire la palettisation |
-| FC3 (convoyeur amont) | s'adapter au convoyeur amont de la ligne 3 |
-| FC4 (énergie électrique) | utiliser l'énergie électrique 400 V triphasé |
-| FC5 (ambiance) | résister à l'ambiance de l'atelier : poussières d'emballage, 5 à 30 °C |
-| FC6 (exigences de sécurité) | protéger les personnes présentes autour du poste |
-| FC7 (sol de l'atelier) | s'implanter sur le sol existant de l'atelier |
-| FC8 (cartons) | accepter les deux formats de carton de la ligne 3, 12 kg puis 8 kg |
-| FC10 (air comprimé) | utiliser l'air comprimé à 6 bar |
-
-![Pieuvre de la situation production normale du moyen de palettisation : onze éléments du milieu extérieur gardés sur treize candidats, 55 paires examinées ; trois fonctions principales FP1 à FP3 en bleu passent par le produit, huit fonctions contraintes en orange, FC1 opérateur, FC3 convoyeur amont, FC4 énergie 400 V, FC5 ambiance, FC6 exigences de sécurité des machines, FC7 sol, FC8 deux formats de carton, FC10 air comprimé 6 bar ; technicien de maintenance et service des achats écartés](img/me-pieuvre-production.svg)
+![Exercice 1 : la machine à café au centre, reliée à l'utilisateur, à la tasse, au marc, à la prise et au plan de travail par deux fonctions principales et trois fonctions contraintes](img/me-ex-cafe.svg)
 
 **Sur le schéma.**
 
-- **Traits bleus.** FP1, FP2 et FP3 entrent dans le produit depuis les cartons, le cariste et la filmeuse, puis ressortent toutes vers les palettes EUR.
-- **Traits orange.** Huit fonctions contraintes, une par élément ; les cartons portent aussi FC8, les deux formats de carton.
-- **Texte rouge.** Les deux candidats écartés et la raison de leur retrait.
-- **Interprétation.** En production, tout passe par les palettes : elles portent les trois fonctions principales.
+- **Traits bleus.** Les fonctions a et d traversent la machine : on lit leur lettre des deux côtés.
+- **Traits orange.** Ils s'arrêtent à la machine.
+- **Interprétation.** L'utilisateur porte le plus de traits. C'est avec lui qu'il faut essayer la machine en premier.
 
-Les palettes portent 3 fonctions, les cartons 2 et les 9 autres éléments une chacun. La somme vaut $3 + 2 + 9 = 14$, égale à $2 \times 3 + 8$. Aucun élément n'est sans fonction : la pieuvre est exhaustive, avec 11 fonctions. Elle est prête pour le cours suivant.
+## Exercice 2 — Les paires d'un poste de vissage
 
-::: demonstration
+**Difficulté : 2/5**
 
-**Données.** 13 candidats, 2 écartés ; $N_{FP} = 3$, $N_{FC} = 8$ ; $d = 3$ pour les palettes, $d = 2$ pour les cartons, $d = 1$ pour les 9 autres ; $c_p = 30$ palettes par heure.
+On étudie le moyen de vissage des carters, vu dans le cours précédent. En production normale, on retient 8 éléments.
 
-**On cherche.** Le nombre de paires évitées, le contrôle du décompte, le nombre de fonctions et la fréquence de FP2.
+1. Combien de paires faut-il examiner ?
+2. On ajoute un 9e élément, le poste de contrôle voisin. Combien de paires de plus ?
+3. Montrer que l'ajout d'un élément à une liste de $n$ éléments ajoute toujours $n$ paires.
 
-**Raisonnement.** Démonstration directe : on applique les règles 4 et 5, puis on compare les deux membres de l'égalité de contrôle.
+**Solution**
 
-**Étape 1, les paires.** Avant le tri :
+1. $8 \times 7/2 = 28$ paires.
 
-$$N_p(13) = \frac{13 \times 12}{2} = 78$$
+2. $9 \times 8/2 = 36$ paires, donc 8 de plus.
 
-Après le retrait de deux candidats :
+3. Le nouvel élément forme une paire avec chacun des $n$ anciens : cela fait $n$ paires nouvelles. Les anciennes paires ne changent pas. Avec la formule, on retrouve la même chose :
 
-$$N_p(11) = \frac{11 \times 10}{2} = 55$$
+$$\frac{(n + 1)n}{2} - \frac{n(n - 1)}{2} = \frac{n\big((n + 1) - (n - 1)\big)}{2} = n$$
 
-Le tri évite donc $78 - 55 = 23$ paires.
+**À retenir.** Un élément inutile coûte d'autant plus cher que la liste est déjà longue.
 
-**Étape 2, la somme des $d_i$.** On additionne les fonctions portées par chaque élément :
+## Exercice 3 — Trier une liste trop longue
 
-$$\sum d_i = 3 + 2 + 9 \times 1 = 14$$
+**Difficulté : 2/5**
 
-**Étape 3, le contrôle.** Chaque FP touche deux éléments et chaque FC un seul :
+On garde le même moyen de vissage, en **production normale**. Un collègue propose 10 éléments :
 
-$$2N_{FP} + N_{FC} = 2 \times 3 + 8 = 14$$
+- opérateur, technicien de maintenance, comptable ;
+- carters, vis, convoyeur ;
+- air comprimé à 6 bar, ambiance de l'atelier ;
+- visseuse électrique, bras articulé.
 
-Les deux membres sont égaux, et chaque $d_i \geq 1$ : aucun élément n'est oublié.
+1. Écarter les éléments qui n'ont pas leur place, et donner la raison.
+2. Combien de paires le tri évite-t-il ?
+3. Le collègue répond : « les vis aussi sont une solution, on pourrait coller ». A-t-il raison ?
 
-**Étape 4, le décompte.** Le nombre total de fonctions vaut :
+**Solution**
 
-$$N_F = N_{FP} + N_{FC} = 3 + 8 = 11$$
+1. Quatre éléments sortent :
 
-**Étape 5, la fréquence de FP2.** Le temps disponible par palette vaut $t_p = \dfrac{3\,600}{c_p} = \dfrac{3\,600}{30} = 120$ s. Sur un poste de durée $T = 7$ h :
+   - la visseuse et le bras articulé : des solutions, qui n'existent pas sans la machine ;
+   - le technicien de maintenance : il appartient à une autre situation de vie ;
+   - le comptable : il ne touche jamais la machine.
 
-$$N_{\text{poste}} = T \times c_p = 7 \times 30 = 210$$
+2. Avant : $10 \times 9/2 = 45$ paires. Après, avec 6 éléments : $6 \times 5/2 = 15$. On en évite 30, soit les deux tiers.
 
-**Conclusion.** On garde 11 éléments sur 13, ce qui évite 23 paires sur 78. La pieuvre compte 3 fonctions principales et 8 fonctions contraintes, soit 11 fonctions. Le contrôle donne 14 des deux côtés. FP2 revient toutes les 120 s, 210 fois par poste. La pieuvre est donc prête pour le cours suivant.
+3. Non, pas ici : le plan du carter **impose** les 4 vis. Elles existent avant la machine, donc elles font partie du milieu extérieur. Sa remarque serait juste si l'on concevait aussi le carter.
 
-:::
+## Exercice 4 — Le changement de format
+
+**Difficulté : 3/5**
+
+Dans deux ans, la ligne 3 passera du carton de 12 kg au carton de 8 kg. Un élève liste 6 éléments pour la situation « changement de format » : opérateur, cartons de 12 kg, cartons de 8 kg, palettes, énergie électrique, exigences de sécurité des machines.
+
+1. Faut-il garder deux éléments pour les cartons ?
+2. Combien de paires l'élève examine-t-il en trop ?
+3. Le changement dure 10 min. La cadence est de 30 palettes par heure, à 40 cartons par palette. Combien de palettes et de cartons ne sont pas produits ?
+4. Il y aurait un changement par jour, 220 jours par an. Combien d'heures de production perdrait-on par an ? Que faut-il écrire dans la pieuvre ?
+
+**Solution**
+
+1. Non. C'est la même matière, dans deux tailles. Un seul élément suffit : « cartons, 12 kg ou 8 kg ». Donc $n = 5$.
+
+2. $6 \times 5/2 - 5 \times 4/2 = 15 - 10 = 5$ paires en trop.
+
+3. Le temps par palette vaut $3\,600/30 = 120$ s. En 10 min, soit 600 s, on perd $600/120 = 5$ palettes, donc $5 \times 40 = 200$ cartons.
+
+4. $10 \times 220 = 2\,200$ min, soit environ 37 heures par an : plus de cinq postes de 7 h. La situation mérite donc sa propre pieuvre, avec une fonction comme « permettre à l'opérateur de passer d'un carton à l'autre ».
+
+## Exercice 5 — Trouver l'erreur
+
+**Difficulté : 3/5**
+
+Un élève a tracé la pieuvre de la situation **nettoyage** du moyen de palettisation. Ses 6 éléments : opérateur, poussières, eau de lavage, énergie électrique, règles de sécurité, sol. Ses fonctions :
+
+- **N1**, principale : permettre à l'opérateur d'enlever les poussières ;
+- **N2**, principale : résister à l'eau de lavage ;
+- **N3**, principale : permettre à l'opérateur de couper l'énergie électrique ;
+- **N4**, contrainte : respecter les règles de sécurité des machines.
+
+1. Calculer les deux comptes de la règle 5. Que constate-t-on ?
+2. Trouver la fonction mal classée, et refaire le calcul.
+3. La pieuvre est-elle complète maintenant ? Proposer une fonction.
+
+**Solution**
+
+1. L'opérateur porte 2 fonctions ; les poussières, l'eau, l'énergie et les règles en portent une ; le sol aucune. La somme vaut $2 + 4 = 6$. De l'autre côté, $2 \times 3 + 1 = 7$. Les deux comptes diffèrent : il y a une erreur.
+
+2. **N2** ne touche que l'eau : c'est une fonction contrainte. On trouve alors $2 \times 2 + 2 = 6$, et les comptes sont égaux.
+
+3. Non : **le sol n'a aucune fonction**. L'égalité ne le montrait pas. On ajoute N5, « laisser le sol accessible au nettoyage ». Le compte devient $2 + 5 = 7$, égal à $2 \times 2 + 3$, et chaque élément porte au moins une fonction.
+
+![Exercice 5 : la pieuvre du nettoyage corrigée, avec deux fonctions principales N1 et N3 et trois fonctions contraintes N2, N4 et N5](img/me-ex-nettoyage.svg)
+
+**Sur le schéma.**
+
+- **Traits bleus.** N1 et N3 partent tous les deux de l'opérateur.
+- **Trait N5.** Sans lui, la machine pourrait reposer sur un grand socle creux, impossible à nettoyer dessous.
+- **Interprétation.** Chaque contrôle a trouvé une erreur différente : le compte a trouvé N2, l'élément seul a trouvé N5.
+
+## Exercice 6 — La pieuvre de la production normale
+
+**Difficulté : 4/5**
+
+Le bureau des méthodes prépare la pieuvre du moyen de palettisation en production normale. La liste brute compte 13 candidats :
+
+- **Personnes et services.** Opérateur de conditionnement, technicien de maintenance, cariste et son transpalette, service des achats.
+- **Matières et équipements.** Cartons, palettes EUR, convoyeur amont, filmeuse.
+- **Énergies et milieu.** Énergie électrique 400 V, air comprimé à 6 bar, ambiance, sol de l'atelier, exigences de sécurité des machines.
+
+1. Quels candidats écarter ? Combien de paires reste-t-il à examiner ?
+2. Trouver les fonctions principales.
+3. Donner une fonction contrainte pour chaque élément qui n'a encore rien. Les cartons en portent une aussi : laquelle ?
+4. Faire les deux contrôles. La pieuvre est-elle prête pour le cours suivant ?
+
+**Solution**
+
+1. Le technicien appartient à la situation maintenance. Le service des achats ne touche jamais la machine. Il reste $n = 11$ éléments, donc 55 paires au lieu de 78.
+
+2. Trois paires demandent une action de la machine, toutes autour des palettes. Leurs codes serviront dans tout le fil :
+
+   - **FP1 (cartons, palettes).** Constituer des palettes à partir des cartons de la ligne 3.
+   - **FP2 (cariste, palettes).** Permettre au cariste d'évacuer les palettes pleines.
+   - **FP3 (filmeuse, palettes).** Transmettre les palettes pleines à la filmeuse.
+
+3. Les codes FC2 (maintenance) et FC9 (nettoyage) manquent : ils appartiennent à d'autres situations de vie.
+
+| Fonction (élément) | Énoncé |
+|---|---|
+| FC1 (opérateur) | permettre à l'opérateur de conduire la palettisation |
+| FC3 (convoyeur amont) | s'adapter au convoyeur amont de la ligne 3 |
+| FC4 (énergie électrique) | utiliser l'énergie électrique 400 V triphasé |
+| FC5 (ambiance) | résister à l'ambiance de l'atelier : poussières, 5 à 30 °C |
+| FC6 (exigences de sécurité) | protéger les personnes présentes autour du poste |
+| FC7 (sol) | s'implanter sur le sol existant de l'atelier |
+| FC8 (cartons) | accepter les deux formats de carton, 12 kg puis 8 kg |
+| FC10 (air comprimé) | utiliser l'air comprimé à 6 bar |
+
+4. Les palettes portent 3 fonctions, les cartons 2 et les 9 autres éléments une chacun : $3 + 2 + 9 = 14$. De l'autre côté, $2 \times 3 + 8 = 14$. Aucun élément n'est seul. La pieuvre compte 11 fonctions.
+
+**Décision.** Elle est prête. On la relit une dernière fois avec l'opérateur et le cariste avant de continuer : ils voient chaque jour ce qui peut manquer.
+
+![Pieuvre de la production normale : onze éléments autour du moyen de palettisation, 55 paires examinées, trois fonctions principales en bleu et huit fonctions contraintes en orange ; technicien de maintenance et service des achats écartés](img/me-pieuvre-production.svg)
+
+**Sur le schéma.**
+
+- **Traits bleus.** FP1, FP2 et FP3 finissent tous aux palettes.
+- **Traits orange.** Huit contraintes. Les cartons portent aussi FC8.
+- **Texte rouge.** Les deux candidats écartés.
+- **Interprétation.** En production, tout passe par les palettes : c'est autour d'elles que les solutions seront comparées.
+
+## Exercice 7 — Combien d'éléments avons-nous oubliés ? (exercice pivot : probabilités)
+
+**Difficulté : 5/5**
+
+Deux groupes listent les éléments du milieu extérieur d'une même machine, chacun dans une salle, sans se parler. Le groupe A en trouve 12, le groupe B en trouve 10, et 8 éléments sont dans les deux listes.
+
+On note $N$ le nombre total d'éléments, inconnu, $a$ et $b$ les nombres trouvés par A et par B, et $m$ le nombre d'éléments communs. On suppose que les groupes travaillent de façon indépendante, et que tous les éléments sont aussi faciles à trouver.
+
+1. Combien d'éléments différents a-t-on trouvés en tout ?
+2. Quelle part des éléments de B le groupe A a-t-il aussi trouvée ? Pourquoi cette part donne-t-elle une idée de ce que A trouve dans l'ensemble ?
+3. En déduire que $N \approx \dfrac{a\,b}{m}$, puis calculer $N$ et le nombre d'oublis.
+4. Si les groupes s'étaient parlé, ils auraient pu avoir 10 éléments communs. Que donnerait la formule ? Que faut-il en conclure ?
+5. Un troisième groupe trouve chaque élément avec la probabilité 0,7. Quelle est la probabilité qu'un élément échappe aux trois groupes ?
+
+**Rappel.** [Probabilités conditionnelles](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : pour des événements indépendants, on multiplie les probabilités.
+
+**Solution**
+
+1. $12 + 10 - 8 = 14$ éléments : on retire une fois les 8 qui sont comptés deux fois.
+
+2. $8/10 = 80$ %. La liste de B est comme un sondage : A ne l'a pas vue. S'il a trouvé 80 % de ce sondage, il a sans doute trouvé environ 80 % de tout.
+
+3. A trouve une part $m/b$ de l'ensemble, donc $a \approx N \times m/b$. On isole $N$ :
+
+$$N \approx \frac{a\,b}{m}$$
+
+   Avec les nombres, $N \approx 12 \times 10/8 = 15$. On en connaît 14 : il en manque **environ un**.
+
+4. $12 \times 10/10 = 12$ : la formule annoncerait zéro oubli. En se parlant, les groupes se copient, et le calcul rassure à tort. **Il faut donc lister séparément, puis comparer.**
+
+5. A manque un élément avec la probabilité 0,2. B en trouve $8/12 \approx 0{,}67$, donc en manque un avec la probabilité 0,33. Les trois groupes le manquent avec la probabilité $0{,}2 \times 0{,}33 \times 0{,}3 \approx 0{,}02$, soit 2 %. Sur 15 éléments, cela fait 0,3 oubli en moyenne au lieu de 1.
+
+**Décision.** On fait venir une personne d'un autre métier : le cariste ou l'agent de nettoyage. Une heure de son temps coûte moins qu'un oubli découvert à l'installation.
+
+Cette estimation reste grossière. Le programme recommence l'expérience 20 000 fois avec 15 éléments, et regarde ce que la formule annonce. Changez les probabilités de chaque groupe :
 
 ```python run
-from math import comb
+import random
 
-DISCARDED = ["technicien de maintenance", "service des achats"]
-ELEMENTS = ["opérateur", "cariste", "cartons", "palettes",
-            "convoyeur amont", "filmeuse", "énergie électrique",
-            "air comprimé", "ambiance", "sol", "exigences de sécurité"]
-MAIN_FUNCTIONS = {"FP1": ("cartons", "palettes"),
-                  "FP2": ("cariste", "palettes"),
-                  "FP3": ("filmeuse", "palettes")}
-CONSTRAINTS = {"FC1": "opérateur", "FC3": "convoyeur amont",
-               "FC4": "énergie électrique", "FC5": "ambiance",
-               "FC6": "exigences de sécurité", "FC7": "sol",
-               "FC8": "cartons", "FC10": "air comprimé"}
-PALLETS_PER_HOUR = 30
-SHIFT_HOURS = 7
-SECONDS_PER_HOUR = 3600
+random.seed(3)
+TOTAL, CHANCE_A, CHANCE_B = 15, 0.8, 0.67
+TRIALS = 20000
 
-candidate_count = len(ELEMENTS) + len(DISCARDED)
-raw_pairs = comb(candidate_count, 2)
-kept_pairs = comb(len(ELEMENTS), 2)
-avoided_pairs = raw_pairs - kept_pairs
+estimates = []
+for _ in range(TRIALS):
+    found_a = {i for i in range(TOTAL) if random.random() < CHANCE_A}
+    found_b = {i for i in range(TOTAL) if random.random() < CHANCE_B}
+    common = len(found_a & found_b)
+    if common:
+        estimates.append(len(found_a) * len(found_b) / common)
 
-degree = {element: 0 for element in ELEMENTS}
-for first, second in MAIN_FUNCTIONS.values():
-    degree[first] += 1
-    degree[second] += 1
-for element in CONSTRAINTS.values():
-    degree[element] += 1
-
-degree_sum = sum(degree.values())
-expected_sum = 2 * len(MAIN_FUNCTIONS) + len(CONSTRAINTS)
-exhaustive = min(degree.values()) >= 1
-function_count = len(MAIN_FUNCTIONS) + len(CONSTRAINTS)
-
-time_per_pallet = SECONDS_PER_HOUR / PALLETS_PER_HOUR
-pallets_per_shift = PALLETS_PER_HOUR * SHIFT_HOURS
-ready = exhaustive and degree_sum == expected_sum
-
-print(f"Éléments gardés : {len(ELEMENTS)} sur {candidate_count}")
-print(f"Paires : {kept_pairs} au lieu de {raw_pairs}, "
-      f"soit {avoided_pairs} évitées")
-print(f"Somme des d_i : {degree_sum}, 2 FP + FC = {expected_sum}")
-print("Pieuvre exhaustive" if exhaustive else "Élément sans fonction")
-print(f"Fonctions : {len(MAIN_FUNCTIONS)} FP + {len(CONSTRAINTS)} FC "
-      f"= {function_count}")
-print(f"FP2 toutes les {time_per_pallet:.0f} s, "
-      f"{pallets_per_shift} fois par poste")
-print("Pieuvre prête pour le cours suivant" if ready
-      else "Pieuvre à reprendre")
+close = sum(abs(value - TOTAL) <= 1 for value in estimates)
+mean = sum(estimates) / len(estimates)
+print(f"estimation moyenne : {mean:.1f}".replace(".", ","))
+print(f"à 1 élément près : {100 * close / len(estimates):.0f} % des cas")
 ```
+
+La formule tombe à un élément près environ 6 fois sur 10. Elle dit s'il manque « presque rien » ou « beaucoup », pas un nombre exact.
+
+![Exercice 7 : deux ensembles qui se recoupent, 4 éléments trouvés par A seul, 8 par les deux groupes, 2 par B seul, et environ 1 élément oublié par tous](img/me-ex-oublis.svg)
+
+**Sur le schéma.**
+
+- **Partie commune.** Plus elle est grande, plus les listes sont complètes.
+- **Texte rouge.** L'élément que personne n'a vu. On ne connaît pas son nom, on sait seulement qu'il existe sans doute.
+- **Interprétation.** Deux listes faites séparément donnent une information de plus qu'une réunion : leur écart mesure ce qui manque.
 
 # Ce qu'il faut retenir
 
-- On découpe la vie du produit en situations de vie, et l'on trace au moins la pieuvre de la production normale et celle de la maintenance.
+## Cinq questions pour vérifier
 
-- Un élément du milieu extérieur existe avant le produit et quelle que soit la solution : personnes, matières, autres équipements, énergies, ambiance, sol, exigences de sécurité.
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- Une fonction principale relie deux éléments par l'intermédiaire du produit ; une fonction contrainte relie le produit à un seul élément.
+1. « Utiliser l'air comprimé de l'atelier » : fonction principale ou fonction contrainte ? Justifiez par une phrase.
+2. Une caméra de détection, choisie par le fabricant, fait-elle partie du milieu extérieur de la machine ? Répondez par oui ou non et justifiez.
+3. Une situation compte 7 éléments. Combien de paires faut-il examiner ?
+4. Une pieuvre a 2 fonctions principales et 5 fonctions contraintes. Combien vaut la somme des $d_i$ ?
+5. Les deux comptes sont égaux. Quel contrôle reste-t-il à faire ?
 
-- Pour trouver les fonctions principales, on examine toutes les paires d'éléments.
+**Solution**
 
+1. **Fonction contrainte.** Elle touche un seul élément, l'air comprimé. À revoir : [Règle 3](#regle-3-tracer-la-pieuvre-fonctions-principales-et-fonctions-contraintes).
+2. **Non.** Elle n'existe pas sans la machine : c'est une solution. À revoir : [Règle 2](#regle-2-lister-les-elements-sans-citer-de-solution).
+3. **21 paires.** $7 \times 6/2 = 21$. À revoir : [Règle 4](#regle-4-examiner-toutes-les-paires-d-elements).
+4. **9.** $2 \times 2 + 5 = 9$. À revoir : [Règle 5](#regle-5-controler-la-pieuvre-par-un-double-comptage).
+5. **Vérifier que chaque élément porte au moins une fonction.** À revoir : [Règle 5](#regle-5-controler-la-pieuvre-par-un-double-comptage).
+
+## L'essentiel
+
+- On découpe la vie du produit en situations, et l'on trace une pieuvre pour chaque situation importante.
+- Un élément du milieu extérieur existe avant le produit et quelle que soit la solution.
+- Une fonction principale relie deux éléments à travers le produit. Une fonction contrainte n'en touche qu'un.
+- On trie la liste, puis on examine toutes les paires :
   - $\boldsymbol{N_p = \dfrac{n(n - 1)}{2}}$
-
-- Une pieuvre est exhaustive quand chaque élément porte au moins une fonction ; le décompte se contrôle.
-
+- On contrôle par un double comptage, et l'on vérifie qu'aucun élément n'est seul :
   - $\boldsymbol{\sum d_i = 2N_{FP} + N_{FC}}$
-
-  - $\boldsymbol{N_F = N_{FP} + N_{FC}}$
-
-- La cadence qualifie la fréquence d'une interaction.
-
+- La cadence donne le temps disponible par palette, en secondes :
   - $\boldsymbol{t_p = \dfrac{3\,600}{c_p}}$
+- Image mentale : une pieuvre au milieu de l'atelier. Un bras seul tient une chose ; deux bras ensemble font passer un objet de l'une à l'autre.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Découper la vie du produit | situations de vie, de la livraison au démantèlement | Règle 1 |
-| Lister l'entourage sans oubli | grille des sept familles d'éléments | Règle 2 |
-| Repérer une solution cachée | « l'élément existe-t-il déjà dans l'atelier ? » | Pièges classiques |
-| Distinguer FP et FC | deux éléments touchés ou un seul | Règle 3 |
-| Savoir combien de paires examiner | $N_p = n(n - 1)/2$ | Règle 4 |
-| Contrôler la pieuvre | chaque $d_i \geq 1$ et $\sum d_i = 2N_{FP} + N_{FC}$ | Règle 5 |
-| Qualifier la fréquence d'un lien | $t_p = 3\,600 / c_p$ | Règle 5 |
+| Découper la vie du produit | une nouvelle situation dès que l'entourage change | Règle 1 |
+| Lister l'entourage | grille des sept familles | Règle 2 |
+| Repérer une solution cachée | « existe-t-il déjà dans l'atelier, sans le produit ? » | Règle 2 |
+| Distinguer FP et FC | deux éléments touchés : FP ; un seul : FC | Règle 3 |
+| Savoir combien de paires examiner | nombre d'éléments × (ce nombre − 1) ÷ 2 | Règle 4 |
+| Contrôler la pieuvre | somme des fonctions par élément = 2 × FP + FC, et aucun élément seul | Règle 5 |
+| Trouver le temps par palette | 3 600 ÷ cadence par heure, en secondes | Règle 6 |
+| Estimer les oublis | deux listes séparées : taille de A × taille de B ÷ éléments communs | Exercice 7 |
 
 # Ressources et liens
 
-- [Diagramme pieuvre : fonctions principales et fonctions contraintes](https://www.youtube.com/results?search_query=diagramme+pieuvre+fonction+principale+fonction+contrainte)
-- [Cycle de vie et situations de vie d'un produit (analyse fonctionnelle)](https://www.youtube.com/results?search_query=cycle+de+vie+produit+analyse+fonctionnelle+pieuvre)
-- [Méthode APTE, analyse fonctionnelle du besoin](https://www.youtube.com/results?search_query=m%C3%A9thode+APTE+analyse+fonctionnelle+du+besoin)
-- [NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel, Association française de normalisation (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
-- [NF EN 1325, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)
+## Sources du cours
+
+- [Fabien Audry, *La démarche d'analyse fonctionnelle*, académie de Versailles, 2010 (PDF)](https://sti.ac-versailles.fr/IMG/pdf/Analyse_fonctionnelle_2010.pdf) : phases de vie, éléments du milieu extérieur, fonctions principales et contraintes. Ce guide demande même une fonction contrainte pour chaque élément.
+- [Mathieu Sablik, *Graphe et langage*, université de Toulouse (PDF)](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf) : nombre de paires et double comptage.
+
+## Vidéos et liens
+
+- [Vidéos : diagramme pieuvre, fonctions principales et contraintes (YouTube)](https://www.youtube.com/results?search_query=diagramme+pieuvre+fonction+principale+fonction+contrainte)
+- [NF EN 16271, février 2013, expression fonctionnelle du besoin et cahier des charges fonctionnel (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
+- [NF EN 1325, avril 2014, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)

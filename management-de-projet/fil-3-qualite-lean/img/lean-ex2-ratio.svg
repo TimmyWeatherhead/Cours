@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="280" viewBox="0 0 920 280">
-  <title>Exercice 2 : traversée avant (24 jours) et après (6 jours) la réduction des stocks</title>
+  <title>Exercice 3 : traversée avant (24 jours) et après (6 jours) la réduction des stocks</title>
   <rect x="10" y="10" width="900" height="260" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
-  <text x="30" y="40" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937">Exercice 2 — loi de Little : traversée avant / après division des stocks par 4</text>
-  <text x="30" y="62" font-family="Arial, sans-serif" font-size="12" fill="#374151">Échelle : 30 px par jour ; débit = 30 pièces/jour ; VA = 40 min</text>
+  <text x="30" y="40" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2937">Exercice 3 — loi de Little : traversée avant / après division des stocks par 4</text>
+  <text x="30" y="62" font-family="Arial, sans-serif" font-size="12" fill="#374151">Débit = 30 pièces/jour ; VA = 40 min</text>
 
   <!-- avant : 24 j = 720 px -->
   <text x="130" y="95" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="end">Avant</text>

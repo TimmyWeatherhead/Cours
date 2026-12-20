@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" font-family="Arial, Helvetica, sans-serif">
+  <title>La cellule de palettisation vue comme un système</title>
+  <rect x="4" y="4" width="912" height="462" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La cellule de palettisation vue comme un système</text>
+  <rect x="30.0" y="60.0" width="660.0" height="390.0" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5" rx="12"/>
+  <text x="50.0" y="82.0" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="bold">sur-système : la ligne de conditionnement</text>
+  <rect x="150.0" y="110.0" width="420.0" height="210.0" fill="#2563eb" stroke="#2563eb" stroke-width="1.5" rx="14" fill-opacity="0.06" stroke-dasharray="8 6"/>
+  <text x="360.0" y="135.0" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">frontière du système d’intérêt : la cellule</text>
+  <rect x="165.0" y="162.0" width="120.0" height="46.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="165.0" y="162.0" width="120.0" height="46.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="225.0" y="190.0" font-size="13.5" fill="#1f2937" text-anchor="middle">robot</text>
+  <rect x="300.0" y="162.0" width="120.0" height="46.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="300.0" y="162.0" width="120.0" height="46.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="360.0" y="190.0" font-size="13.5" fill="#1f2937" text-anchor="middle">préhenseur</text>
+  <rect x="435.0" y="162.0" width="120.0" height="46.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="435.0" y="162.0" width="120.0" height="46.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="495.0" y="190.0" font-size="13.5" fill="#1f2937" text-anchor="middle">convoyeur</text>
+  <rect x="232.0" y="242.0" width="120.0" height="46.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="232.0" y="242.0" width="120.0" height="46.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="292.0" y="270.0" font-size="13.5" fill="#1f2937" text-anchor="middle">automate</text>
+  <rect x="367.0" y="242.0" width="120.0" height="46.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" rx="10"/>
+  <rect x="367.0" y="242.0" width="120.0" height="46.0" fill="#2563eb" rx="10" fill-opacity="0.1"/>
+  <text x="427.0" y="270.0" font-size="13.5" fill="#1f2937" text-anchor="middle">clôture</text>
+  <rect x="35.0" y="140.0" width="110.0" height="40.0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" rx="10"/>
+  <rect x="35.0" y="140.0" width="110.0" height="40.0" fill="#ea580c" rx="10" fill-opacity="0.1"/>
+  <text x="90.0" y="165.0" font-size="13" fill="#1f2937" text-anchor="middle">opérateur</text>
+  <rect x="35.0" y="270.0" width="110.0" height="40.0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" rx="10"/>
+  <rect x="35.0" y="270.0" width="110.0" height="40.0" fill="#ea580c" rx="10" fill-opacity="0.1"/>
+  <text x="90.0" y="295.0" font-size="13" fill="#1f2937" text-anchor="middle">palettes</text>
+  <rect x="575.0" y="140.0" width="110.0" height="40.0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" rx="10"/>
+  <rect x="575.0" y="140.0" width="110.0" height="40.0" fill="#ea580c" rx="10" fill-opacity="0.1"/>
+  <text x="630.0" y="165.0" font-size="13" fill="#1f2937" text-anchor="middle">électricité</text>
+  <rect x="575.0" y="270.0" width="110.0" height="40.0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" rx="10"/>
+  <rect x="575.0" y="270.0" width="110.0" height="40.0" fill="#ea580c" rx="10" fill-opacity="0.1"/>
+  <text x="630.0" y="295.0" font-size="13" fill="#1f2937" text-anchor="middle">air comprimé</text>
+  <rect x="175.0" y="375.0" width="150.0" height="40.0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" rx="10"/>
+  <rect x="175.0" y="375.0" width="150.0" height="40.0" fill="#ea580c" rx="10" fill-opacity="0.1"/>
+  <text x="250.0" y="400.0" font-size="13" fill="#1f2937" text-anchor="middle">chariot élévateur</text>
+  <rect x="395.0" y="375.0" width="150.0" height="40.0" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" rx="10"/>
+  <rect x="395.0" y="375.0" width="150.0" height="40.0" fill="#ea580c" rx="10" fill-opacity="0.1"/>
+  <text x="470.0" y="400.0" font-size="13" fill="#1f2937" text-anchor="middle">poussière, 5 à 35 °C</text>
+  <rect x="720.0" y="175.0" width="170.0" height="110.0" fill="#ffffff" stroke="#059669" stroke-width="1.5" rx="10"/>
+  <rect x="720.0" y="175.0" width="170.0" height="110.0" fill="#059669" rx="10" fill-opacity="0.1"/>
+  <text x="805.0" y="206.5" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="bold">système</text>
+  <text x="805.0" y="225.5" font-size="13.5" fill="#1f2937" text-anchor="middle">pour faire :</text>
+  <text x="805.0" y="244.5" font-size="13.5" fill="#1f2937" text-anchor="middle">atelier de</text>
+  <text x="805.0" y="263.5" font-size="13.5" fill="#1f2937" text-anchor="middle">montage</text>
+  <text x="805.0" y="315.0" font-size="12.5" fill="#6b7280" text-anchor="middle">il ne fait pas partie</text>
+  <text x="805.0" y="332.0" font-size="12.5" fill="#6b7280" text-anchor="middle">de la ligne</text>
+</svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="450" viewBox="0 0 920 450">
-  <title>Exercice 2 : distribution de la cote rectifiée (μ = 25,004 ; σ = 0,006) dans la tolérance 25,000 ± 0,020 mm</title>
+  <title>Exercice 3 : distribution de la cote rectifiée (μ = 25,004 ; σ = 0,006) dans la tolérance 25,000 ± 0,020 mm</title>
   <rect x="4" y="4" width="912" height="442" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="30" y="34" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Exercice 2 : rectification d'arbre, cote 25,000 ± 0,020 mm</text>
+  <text x="30" y="34" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Exercice 3 : rectification d'arbre, cote 25,000 ± 0,020 mm</text>
   <text x="30" y="56" font-family="Arial, sans-serif" font-size="13" fill="#374151">Mesuré : μ = 25,004 mm ; σ = 0,006 mm → Cp = 1,11 ; Cpk = 0,89</text>
 
   <!-- tolerance band -->

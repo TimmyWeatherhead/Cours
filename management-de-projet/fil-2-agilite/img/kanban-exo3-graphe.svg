@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480" font-family="Arial, Helvetica, sans-serif">
-  <title>Exercice 3 : droite du temps de cycle en fonction du WIP à débit constant de 5 par jour, points 2,4 et 4,8 jours</title>
-  <rect x="6" y="6" width="908" height="468" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
-  <text x="40" y="42" font-size="18" font-weight="bold" fill="#1f2937">Exercice 3 : temps de cycle en fonction du WIP (débit = 5 tickets/jour)</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="496" viewBox="0 0 920 496" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 7 : droite du temps de cycle en fonction du WIP à débit constant de 5 par jour, points 2,4 et 4,8 jours</title>
+  <rect x="6" y="6" width="908" height="484" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+  <text x="40" y="42" font-size="18" font-weight="bold" fill="#1f2937">Exercice 7 : temps de cycle en fonction du WIP (débit = 5 tickets/jour)</text>
 
   <!-- zone de saturation -->
   <rect x="412" y="80" width="468" height="320" fill="#ea580c" fill-opacity="0.08"/>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340" font-family="Arial, Helvetica, sans-serif">
-  <title>Exercice 1 : takt time de 33 secondes, la station 3 à 35 secondes dépasse la ligne de 2 secondes</title>
+  <title>Exercice 2 : takt time de 33 secondes, la station 3 à 35 secondes dépasse la ligne de 2 secondes</title>
   <rect x="2" y="2" width="916" height="336" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="2"/>
-  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">5. Exercice 1 — le takt time fixe la limite, la station 3 la dépasse</text>
+  <text x="30" y="32" font-size="16" font-weight="bold" fill="#1f2937">5. Exercice 2 — le takt time fixe la limite, la station 3 la dépasse</text>
 
   <line x1="160" y1="260" x2="780" y2="260" stroke="#1f2937" stroke-width="2"/>
   <line x1="90" y1="260" x2="90" y2="70" stroke="#1f2937" stroke-width="2"/>

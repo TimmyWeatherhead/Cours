@@ -7,7 +7,7 @@
     </marker>
   </defs>
   <rect x="10" y="10" width="900" height="420" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="17" font-weight="bold" fill="#1f2937">1. Les trois niveaux de SAFe 6.0 — Essential est le socle de toutes les configurations</text>
+  <text x="30" y="46" font-size="17" font-weight="bold" fill="#1f2937">1. Les trois niveaux de SAFe — Essential est le socle de toutes les configurations</text>
 
   <rect x="60" y="72" width="800" height="84" rx="8" fill="#f3e8ff" stroke="#7c3aed" stroke-width="2"/>
   <text x="80" y="102" font-size="15" font-weight="bold" fill="#7c3aed">Niveau Portefeuille</text>
@@ -26,7 +26,6 @@
   <text x="80" y="372" font-size="13" fill="#374151">Rôles : RTE · Product Management · System Architect</text>
 
   <path d="M 870 330 C 886 300 886 130 870 100" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#f1)"/>
-  <text x="898" y="215" font-size="12" fill="#6b7280" text-anchor="middle" transform="rotate(-90 898 215)">les features réalisent les épopées</text>
 
-  <text x="30" y="418" font-size="12" fill="#6b7280">Violet : décisions de financement · Orange : coordination multi-trains · Bleu : le niveau utilisé par Aurora Bank dans ce chapitre</text>
+  <text x="30" y="418" font-size="12" fill="#6b7280">Flèche : les features réalisent les épopées · Violet : financement · Orange : coordination multi-trains · Bleu : le niveau utilisé par Aurora Bank dans ce chapitre</text>
 </svg>

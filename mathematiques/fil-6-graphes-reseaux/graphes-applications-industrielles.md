@@ -13,6 +13,20 @@ resume: Trois questions d'usine, trois outils de graphes. Relier tous les postes
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (semestres 3 et 4, 2e année), à la suite de R2.09 (semestre 2) ; situations professionnelles : implantation d'une ligne de production, planification et ordonnancement · les arbres couvrants, la coloration et les couplages viennent de la recherche opérationnelle : ils outillent cette ressource et sont traités ici en approfondissement
 
+**À la fin de ce cours, vous saurez :**
+
+- relier des postes au moindre coût avec Kruskal (exercice 1) ;
+- chiffrer le prix d'une contrainte d'implantation (exercice 3) ;
+- ranger des essais ou des lots dans le moins de créneaux possible (exercices 2 et 4) ;
+- débloquer une affectation avec une chaîne alternée (exercices 5 et 6) ;
+- comparer deux câblages à partir d'un plan (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Trois questions d'usine
@@ -44,9 +58,9 @@ Un graphe aide à répondre à chaque question.
 
 <!-- zone-niveau arbre-couvrant : Terminale → BAC+2 -->
 ::: niveau Terminale
-Dans l'exemple travaillé, cinq postes A, B, C, D, E peuvent être reliés par sept liaisons, chacune avec son coût en k€ : A–B = 4, A–C = 3, B–C = 2, B–D = 5, C–D = 6, C–E = 4, D–E = 3.
+Dans l'exemple travaillé, cinq postes A, B, C, D, E peuvent être reliés par sept liaisons. Leurs coûts, en k€, sont : A–B = 4, A–C = 3, B–C = 2, B–D = 5, C–D = 6, C–E = 4, D–E = 3.
 
-On représente la situation par un graphe : un sommet par poste, une arête par liaison possible, et le coût écrit sur l'arête, appelé son **poids** (comme dans le cours sur [Dijkstra](graphes-pondere-dijkstra.md)).
+On représente la situation par un graphe : un sommet par poste, une arête par liaison possible. Le coût écrit sur l'arête s'appelle son **poids**, comme dans le cours sur [Dijkstra](graphes-pondere-dijkstra.md).
 
 Au programme de mathématiques expertes, un graphe est **connexe** quand deux sommets quelconques sont reliés par une chaîne. Le réseau construit doit être connexe : sinon un poste reste sans courant.
 
@@ -66,9 +80,9 @@ On représente le réseau par un graphe : un sommet par poste, une arête par li
 
 Le réseau retenu doit être **connexe** : depuis chaque poste, on atteint tous les autres en suivant des liaisons. Il doit aussi être **sans cycle**.
 
-Un cycle est une chaîne fermée qui ne reprend pas deux fois la même arête, comme A → B → C → A : sur ce cycle, A et B sont reliés deux fois (directement, et en passant par C), donc une liaison est payée pour rien.
+Un cycle est une chaîne fermée qui ne reprend pas deux fois la même arête, comme A → B → C → A. Sur ce cycle, A et B sont reliés directement et aussi par C : une liaison est payée pour rien.
 
-Un **arbre** est un graphe connexe sans cycle. Un **arbre couvrant** d'un graphe est un arbre qui passe par tous ses sommets en n'utilisant que ses arêtes. Ce petit réseau en a déjà 21, qui coûtent de 12 à 19 k€ ; l'**arbre couvrant minimal** est celui dont la somme des poids est la plus petite, ici 12 k€.
+Un **arbre** est un graphe connexe sans cycle. Un **arbre couvrant** d'un graphe est un arbre qui passe par tous ses sommets en n'utilisant que ses arêtes. Ce petit réseau en a déjà 21, qui coûtent de 12 à 19 k€. L'**arbre couvrant minimal** est celui dont la somme des poids est la plus petite, ici 12 k€.
 
 Le programme du BUT GMP cite, parmi les situations professionnelles, « définir l'implantation d'une ligne de production » : relier les postes au moindre coût en fait partie. La méthode qui trouve l'arbre minimal sans essayer les 21 (Kruskal) est vue dans ce cours, en 2e année.
 :::
@@ -90,7 +104,7 @@ On cherche l'arbre le moins cher : l'**arbre couvrant minimal**.
 
 <!-- zone-niveau coloration : Terminale → BAC+2 -->
 ::: niveau Terminale
-Dans l'exercice 2, cinq essais E1 à E5 doivent passer sur des bancs, et certains ne peuvent pas avoir lieu en même temps : E1 et E2, E1 et E3, E2 et E3, E3 et E4, E4 et E5.
+Dans l'exercice 2, cinq essais E1 à E5 doivent passer sur des bancs. Certains ne peuvent pas avoir lieu en même temps : E1 et E2, E1 et E3, E2 et E3, E3 et E4, E4 et E5.
 
 On dessine un sommet par essai et une arête entre deux essais incompatibles : le graphe est d'ordre 5 et a 5 arêtes.
 
@@ -98,7 +112,7 @@ On dessine un sommet par essai et une arête entre deux essais incompatibles : l
 
 E1, E2 et E3 sont adjacents deux à deux : ils forment un graphe complet à 3 sommets, et il leur faut 3 couleurs différentes. Trois couleurs suffisent : {E3, E5}, {E1, E4}, {E2}. Le plus petit nombre de couleurs possible s'appelle le **nombre chromatique**, noté $\chi(G)$ (la lettre grecque « khi ») : ici $\chi(G) = 3$.
 
-Au programme de mathématiques expertes, on trouve le graphe, ses sommets adjacents, le degré, l'ordre et le graphe complet, mais pas la coloration : ce cours la présente en 2e année de BUT GMP.
+Le programme de mathématiques expertes contient les sommets adjacents, le degré, l'ordre et le graphe complet, mais pas la coloration. Ce cours la présente en 2e année de BUT GMP.
 :::
 
 ::: niveau BAC+1
@@ -127,11 +141,11 @@ Une couleur correspond à un créneau.
 
 <!-- zone-niveau couplage : Terminale → BAC+2 -->
 ::: niveau Terminale
-Dans l'exercice 6, trois opérateurs O1, O2, O3 se partagent trois machines F, T, M. On dessine les opérateurs d'un côté, les machines de l'autre, et une arête quand un opérateur sait conduire une machine : O1–F, O1–M, O2–T, O2–M, O3–F, O3–T. Chaque opérateur a le degré 2.
+Dans l'exercice 6, trois opérateurs O1, O2, O3 se partagent trois machines F, T, M. On dessine les opérateurs d'un côté et les machines de l'autre. Une arête relie un opérateur à une machine qu'il sait conduire : O1–F, O1–M, O2–T, O2–M, O3–F, O3–T. Chaque opérateur a le degré 2.
 
 Affecter, c'est choisir des arêtes qui n'ont aucun sommet en commun : un opérateur n'a qu'une machine, une machine n'a qu'un opérateur. Un tel choix d'arêtes s'appelle un **couplage** ; on cherche celui qui a le plus d'arêtes, le **couplage maximum**.
 
-Ici, O1–M, O2–T, O3–F a 3 arêtes : tout le monde travaille. Parmi les $3! = 6$ façons de répartir les 3 opérateurs sur les 3 machines, 2 seulement respectent ce que chacun sait conduire : O1–F, O2–M, O3–T et O1–M, O2–T, O3–F.
+Ici, O1–M, O2–T, O3–F a 3 arêtes : tout le monde travaille. Parmi les $3! = 6$ façons de répartir les 3 opérateurs sur les 3 machines, 2 seulement respectent ce que chacun sait conduire. Ce sont O1–F, O2–M, O3–T et O1–M, O2–T, O3–F.
 
 Donner à chacun la première machine libre peut bloquer : O1 sur F, puis O2 sur T, laisse O3 sans machine. Les élèves de NSI y reconnaîtront un algorithme glouton (vu en Première) qui ne donne pas ici le meilleur résultat.
 
@@ -139,7 +153,7 @@ Les couplages ne sont au programme d'aucun enseignement de Terminale : ce cours 
 :::
 
 ::: niveau BAC+1
-On dessine les opérateurs d'un côté, les machines de l'autre, et une arête quand un opérateur sait conduire une machine ; chaque arête va donc d'un groupe à l'autre (on dit que le graphe est **biparti**).
+On dessine les opérateurs d'un côté, les machines de l'autre, et une arête quand un opérateur sait conduire une machine. Chaque arête va donc d'un groupe à l'autre : on dit que le graphe est **biparti**.
 
 Un **couplage** est un choix d'arêtes qui n'ont aucun sommet en commun : chaque opérateur a au plus une machine, chaque machine au plus un opérateur. On cherche le **couplage maximum**, celui qui a le plus d'arêtes.
 
@@ -160,7 +174,7 @@ On dessine les opérateurs d'un côté, les machines de l'autre, et une arête q
 | nombre chromatique $\chi$ | nombre minimal de couleurs | nombre minimal de créneaux |
 | couplage | arêtes sans sommet commun | affectations opérateur-machine |
 
-> **À retenir** : pour câbler au moindre coût, on cherche un arbre couvrant minimal (Kruskal) ; pour séparer des ressources incompatibles, on colore le graphe ; pour affecter sans conflit, on cherche un couplage maximum. Les trois remplacent l'essai de toutes les combinaisons par une méthode pas à pas.
+> **À retenir** : pour câbler au moindre coût, on cherche un arbre couvrant minimal (Kruskal). Pour séparer des ressources incompatibles, on colore le graphe. Pour affecter sans conflit, on cherche un couplage maximum. Les trois remplacent l'essai de toutes les combinaisons par une méthode pas à pas.
 
 ::: facile
 On dessine les opérateurs d'un côté.
@@ -187,7 +201,7 @@ Au départ, les $n$ postes sont isolés. Le nombre de morceaux vaut :
 
 $$N_0 = n$$
 
-Une arête qui ne crée pas de cycle relie deux morceaux différents : si ses deux bouts étaient dans le même morceau, une chaîne les relierait déjà et l'arête fermerait un cycle. Chaque arête retire donc 1 morceau ; après $a$ arêtes, il en reste :
+Une arête qui ne crée pas de cycle relie deux morceaux différents. En effet, dans un même morceau, une chaîne relierait déjà ses deux bouts, et l'arête fermerait un cycle. Chaque arête retire donc 1 morceau ; après $a$ arêtes, il en reste :
 
 $$N_a = n - a$$
 
@@ -222,7 +236,49 @@ Pour trouver l'arbre couvrant minimal, Joseph Kruskal (1956) propose une règle 
 2. les prendre dans cet ordre, et garder chaque arête qui **ne crée pas de cycle** avec celles déjà gardées ;
 3. s'arrêter dès qu'on a $n - 1$ arêtes.
 
-On peut montrer que l'arbre obtenu a le plus petit coût total possible : prendre à chaque étape la liaison la moins chère qui reste utile ne conduit jamais à une impasse.
+L'arbre obtenu a le plus petit coût total possible. Prendre à chaque étape la liaison la moins chère qui reste utile ne conduit jamais à une impasse.
+
+::: demonstration Pourquoi Kruskal donne l'arbre le moins cher
+
+**Données.** Un graphe connexe à $n$ sommets, dont chaque arête $e$ a un coût $w(e)$. Kruskal donne l'arbre $K$.
+
+**On cherche.** À montrer qu'aucun arbre couvrant ne coûte moins que $K$.
+
+**Raisonnement.** Démonstration directe : on part d'un arbre de coût minimal et on le transforme en $K$, une arête à la fois, sans jamais augmenter le coût.
+
+**Étape 1, la première différence.** Soit $M$ un arbre couvrant de coût minimal. S'il est égal à $K$, c'est fini. Sinon, on suit les choix de Kruskal jusqu'à la première arête $a$ qui n'est pas dans $M$.
+
+**Étape 2, l'arête à retirer.** On ajoute $a$ à $M$ : cela ferme un cycle. Ce cycle contient une arête $b$ qui n'est pas dans $K$, car $K$ n'a pas de cycle.
+
+**Étape 3, la comparaison.** Les arêtes gardées avant $a$ sont toutes dans $M$, comme $b$ : elles ne forment pas de cycle avec $b$. Kruskal pouvait donc prendre $b$, et il a pris $a$. Comme il trie par coût croissant :
+
+$$w(a) \le w(b)$$
+
+**Étape 4, l'échange.** On remplace $b$ par $a$ dans $M$. On coupe le cycle sans isoler personne : on garde un arbre couvrant $M'$.
+
+:::: calcul Le coût après l'échange
+
+- [3] On retire $b$ et on ajoute $a$ :
+
+  $$W(M') = W(M) - w(b) + w(a)$$
+
+- [4] L'étape 3 donne le signe de l'écart :
+
+  $$w(a) - w(b) \le 0$$
+
+- [1] Le coût n'a donc pas augmenté :
+
+  $$W(M') \le W(M)$$
+
+::::
+
+$M$ était minimal, donc $M'$ l'est aussi. Il a une arête de plus en commun avec $K$. On recommence : après au plus $n - 1$ échanges, on arrive à $K$.
+
+**Conclusion.** $K$ coûte autant qu'un arbre de coût minimal : Kruskal donne le réseau le moins cher.
+
+**Source.** [Mathieu Sablik, *Graphe et langage*, université de Toulouse, partie V.1.3, « Algorithme de Kruskal », proposition V.2](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -352,7 +408,13 @@ L'affectation des opérateurs mène à une question plus générale : répartir 
 
 # Exemple travaillé
 
-**Alimenter 5 postes en électricité au moindre coût.** Les liaisons possibles entre les postes A, B, C, D, E et leurs coûts (en k€) sont : A–B = 4, A–C = 3, B–C = 2, B–D = 5, C–D = 6, C–E = 4, D–E = 3. Quel réseau construire ?
+**Alimenter 5 postes en électricité au moindre coût.** Voici les liaisons possibles entre les postes et leurs coûts, en k€ :
+
+- **Depuis A.** A–B = 4, A–C = 3.
+- **Depuis B.** B–C = 2, B–D = 5.
+- **Depuis C et D.** C–D = 6, C–E = 4, D–E = 3.
+
+Quel réseau construire ?
 
 **Étape 1, trier les liaisons.** Par coût croissant : B–C (2), A–C (3), D–E (3), A–B (4), C–E (4), B–D (5), C–D (6).
 
@@ -559,7 +621,7 @@ On reprend l'exemple, mais la liaison C–E est interdite : elle traverserait un
 
 **Solution**
 
-1. Liste triée sans C–E : B–C (2), A–C (3), D–E (3), A–B (4), B–D (5), C–D (6). On garde B–C, A–C, D–E ; A–B ferme le cycle A, B, C, on la refuse ; B–D relie {A, B, C} à {D, E}, on la garde. On a 4 arêtes : fini.
+1. Liste triée sans C–E : B–C (2), A–C (3), D–E (3), A–B (4), B–D (5), C–D (6). On garde B–C, A–C et D–E. A–B ferme le cycle A, B, C : on la refuse. B–D relie {A, B, C} à {D, E} : on la garde. On a 4 arêtes : fini.
 
    $$2 + 3 + 3 + 5 = 13 \text{ k€}$$
 
@@ -979,6 +1041,26 @@ print(f"économie : {fr(star * CABLE - cost)} €")
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les questions 1 et 2 portent sur quatre postes. Les liaisons possibles coûtent, en k€ : A–B = 1, B–C = 2, A–C = 3, C–D = 5 et B–D = 6.
+
+1. Quelles liaisons Kruskal garde-t-il, et quel est le coût total ?
+2. Pourquoi refuse-t-il A–C, alors qu'elle coûte moins cher que C–D ?
+3. Quatre essais sont incompatibles deux à deux. Combien de créneaux faut-il au minimum ?
+4. Un opérateur reste sans machine : toutes celles qu'il sait conduire sont prises. Que cherche-t-on avant de conclure ?
+5. Cette question vient du cours sur l'ordonnancement. Deux essais demandent le même banc, et l'un des deux a de la marge. Lequel décale-t-on ?
+
+**Solution**
+
+1. **A–B, B–C et C–D, pour 1 + 2 + 5 = 8 k€.** Quatre postes demandent 4 − 1 = 3 liaisons. À revoir : [L'algorithme de Kruskal](#l-algorithme-de-kruskal).
+2. **Elle fermerait un cycle.** A et C sont déjà reliés par B. Construire A–C ne relierait aucun poste de plus. À revoir : [Un arbre à n sommets a n − 1 arêtes](#un-arbre-a-n-sommets-a-n-1-aretes).
+3. **Quatre créneaux.** Les quatre essais forment une clique : chacun a sa propre couleur. À revoir : [Les bornes du nombre chromatique](#les-bornes-du-nombre-chromatique).
+4. **Une chaîne alternée.** Elle part de l'opérateur libre et finit sur une machine libre. L'inverser donne une affectation de plus. À revoir : [Agrandir un couplage](#agrandir-un-couplage-la-chaine-alternee).
+5. **Celui qui a de la marge.** Décaler une tâche critique retarderait la fin du projet. À revoir : [ordonnancement et PERT](graphes-ordonnancement-pert.md).
+
+## L'essentiel
+
 - Un arbre est connexe et sans cycle ; un arbre à $n$ sommets a $n - 1$ arêtes.
   - $\boldsymbol{\text{arêtes} = n - 1}$
 - Kruskal trie les arêtes par poids croissant et garde chacune qui ne crée pas de cycle, jusqu'à $n - 1$ arêtes : on obtient le réseau le moins cher.
@@ -1007,13 +1089,10 @@ print(f"économie : {fr(star * CABLE - cost)} €")
 
 ## Sources du cours
 
-- [Mathieu Sablik, *Graphe et langage*, université de Toulouse](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf) : preuves « Pourquoi un arbre à n sommets a n − 1 arêtes », « Les deux bornes du nombre chromatique ».
+- [Mathieu Sablik, *Graphe et langage*, université de Toulouse](https://www.math.univ-toulouse.fr/~msablik/CoursIUT/Graphe/GrapheNotes.pdf) : preuves « Pourquoi un arbre à n sommets a n − 1 arêtes », « Pourquoi Kruskal donne l'arbre le moins cher », « Les deux bornes du nombre chromatique ».
 - [Frédéric Havet, *Matching in Graphs*, Inria Sophia Antipolis (en anglais)](https://www-sop.inria.fr/members/Frederic.Havet/Cours/matching.pdf) : preuve « Inverser une chaîne alternée gagne une arête ».
 
 ## Vidéos et liens
 
-- [Vidéos : arbre couvrant minimal, algorithme de Kruskal (YouTube)](https://www.youtube.com/results?search_query=arbre+couvrant+minimal+algorithme+de+kruskal)
-- [Vidéos : coloration de graphe, algorithme de Welsh-Powell (YouTube)](https://www.youtube.com/results?search_query=coloration+graphe+welsh+powell)
-- [Vidéos : couplage maximum et chaînes alternées (YouTube)](https://www.youtube.com/results?search_query=couplage+maximum+graphe+biparti+cha%C3%AEne+altern%C3%A9e)
 - [D. Müller, introduction à la théorie des graphes : arbres, coloration, couplages (PDF)](https://www.apprendre-en-ligne.net/graphes/graphes.pdf)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

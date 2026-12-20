@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 6 : stock moyen selon le nombre de changements par jour</title>
+  <rect x="4" y="4" width="912" height="422" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 6 : stock moyen selon le nombre de changements par jour</text>
+  <polyline points="90.0,360.0 880.0,360.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="364.0" font-size="12.5" fill="#6b7280" text-anchor="end">0</text>
+  <polyline points="90.0,296.4 880.0,296.4" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="300.4" font-size="12.5" fill="#6b7280" text-anchor="end">500</text>
+  <polyline points="90.0,232.7 880.0,232.7" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="236.7" font-size="12.5" fill="#6b7280" text-anchor="end">1 000</text>
+  <polyline points="90.0,169.1 880.0,169.1" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="173.1" font-size="12.5" fill="#6b7280" text-anchor="end">1 500</text>
+  <polyline points="90.0,105.5 880.0,105.5" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="109.5" font-size="12.5" fill="#6b7280" text-anchor="end">2 000</text>
+  <text x="147.2" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">2</text>
+  <text x="261.7" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">3</text>
+  <text x="376.2" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">4</text>
+  <text x="490.7" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">5</text>
+  <text x="605.2" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">6</text>
+  <text x="719.7" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">7</text>
+  <text x="834.2" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">8</text>
+  <polyline points="90.0,74.0 90.0,360.0 880.0,360.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880.0" y="402.0" font-size="12.5" fill="#6b7280" text-anchor="end">changements par jour</text>
+  <text x="86.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">pièces en stock</text>
+  <polyline points="95.7,97.2 101.4,105.5 107.2,113.2 112.9,120.4 118.6,127.3 124.3,133.7 130.1,139.9 135.8,145.6 141.5,151.1 147.2,156.4 153.0,161.3 158.7,166.1 164.4,170.6 170.1,174.9 175.9,179.0 181.6,182.9 187.3,186.7 193.0,190.3 198.8,193.8 204.5,197.1 210.2,200.3 215.9,203.4 221.7,206.3 227.4,209.2 233.1,211.9 238.8,214.5 244.6,217.1 250.3,219.6 256.0,221.9 261.7,224.2 267.5,226.5 273.2,228.6 278.9,230.7 284.6,232.7 290.4,234.7 296.1,236.6 301.8,238.4 307.5,240.2 313.3,241.9 319.0,243.6 324.7,245.3 330.4,246.9 336.2,248.4 341.9,249.9 347.6,251.4 353.3,252.8 359.1,254.2 364.8,255.6 370.5,256.9 376.2,258.2 382.0,259.4 387.7,260.7 393.4,261.9 399.1,263.0 404.9,264.2 410.6,265.3 416.3,266.4 422.0,267.4 427.8,268.5 433.5,269.5 439.2,270.5 444.9,271.5 450.7,272.4 456.4,273.3 462.1,274.3 467.8,275.2 473.6,276.0 479.3,276.9 485.0,277.7 490.7,278.5 496.4,279.4 502.2,280.1 507.9,280.9 513.6,281.7 519.3,282.4 525.1,283.2 530.8,283.9 536.5,284.6 542.2,285.3 548.0,286.0 553.7,286.6 559.4,287.3 565.1,287.9 570.9,288.5 576.6,289.2 582.3,289.8 588.0,290.4 593.8,291.0 599.5,291.6 605.2,292.1 610.9,292.7 616.7,293.2 622.4,293.8 628.1,294.3 633.8,294.8 639.6,295.4 645.3,295.9 651.0,296.4 656.7,296.9 662.5,297.3 668.2,297.8 673.9,298.3 679.6,298.8 685.4,299.2 691.1,299.7 696.8,300.1 702.5,300.5 708.3,301.0 714.0,301.4 719.7,301.8 725.4,302.2 731.2,302.6 736.9,303.0 742.6,303.4 748.3,303.8 754.1,304.2 759.8,304.6 765.5,305.0 771.2,305.3 777.0,305.7 782.7,306.1 788.4,306.4 794.1,306.8 799.9,307.1 805.6,307.4 811.3,307.8 817.0,308.1 822.8,308.4 828.5,308.8 834.2,309.1 839.9,309.4 845.7,309.7 851.4,310.0 857.1,310.3 862.8,310.6 868.6,310.9 874.3,311.2 880.0,311.5" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <circle cx="147.2" cy="156.4" r="7" fill="#ea580c"/>
+  <text x="159.2" y="144.4" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">1 600 pièces, 24 min de changement</text>
+  <circle cx="376.2" cy="258.2" r="7" fill="#ea580c"/>
+  <text x="388.2" y="246.2" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">800 pièces, 48 min</text>
+  <circle cx="719.7" cy="301.8" r="7" fill="#ea580c"/>
+  <text x="731.7" y="289.8" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">457 pièces, 84 min</text>
+</svg>

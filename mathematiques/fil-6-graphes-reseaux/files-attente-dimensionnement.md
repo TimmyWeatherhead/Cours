@@ -13,6 +13,20 @@ resume: Les pièces arrivent au hasard et chaque contrôle dure un temps au hasa
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (semestres 3 et 4, 2e année), à la suite de R2.09 (semestre 2) ; compétence « Exploiter », critère CE4.01 « En assurant la gestion et la traçabilité des flux physiques et de données » ; situation professionnelle « gérer une ligne de production (planification et ordonnancement) » · la théorie des files d'attente (file M/M/1, loi de Little, goulot) est un approfondissement de ces ressources ; la loi exponentielle vient du cours de fiabilité (fil 4)
 
+**À la fin de ce cours, vous saurez :**
+
+- calculer l'occupation d'un poste, la file et l'attente (exercices 1 et 2) ;
+- décider d'accélérer un poste, et à quel moment (exercice 3) ;
+- trouver la cadence maximale pour une attente fixée (exercice 4) ;
+- choisir entre une machine rapide et deux machines lentes (exercice 5) ;
+- trouver le goulot d'une ligne et régler la cadence d'un poste (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Le hasard fabrique des files
@@ -70,7 +84,7 @@ Le dessin suivant est une **simulation** : un programme a tiré au hasard quatre
 
 Sur ce tirage, 33 pièces sont arrivées, pour une espérance de $4 \times 8 = 32$. Le contrôleur a été occupé ≈ 79 % du temps : c'est une **fréquence** observée, très près de la probabilité 0,8 prévue.
 
-D'après la **loi des grands nombres**, vue en spécialité de Terminale, cette fréquence se rapproche de 0,8 quand on simule une durée de plus en plus longue. La simulation de 100 000 pièces, à la fin des exercices, le confirme pour l'attente.
+D'après la **loi des grands nombres**, vue en spécialité de Terminale, cette fréquence se rapproche de 0,8 quand on simule une durée de plus en plus longue. La simulation de 100 000 pièces, à la fin de l'exercice 6, le confirme pour l'attente.
 :::
 
 ::: niveau BAC+1
@@ -111,7 +125,7 @@ Pour un élève de spécialité seule : une durée $T$ (en heures) suit la loi e
 Le modèle le plus simple s'appelle **M/M/1** :
 
 - **Le premier M.** Les arrivées sont au hasard : le temps $T$ entre deux arrivées suit la [loi exponentielle](../fil-4-statistiques/fiabilite.md) de paramètre $\lambda$, de densité $t \mapsto \lambda e^{-\lambda t}$ sur $[0 ; +\infty[$ et d'espérance $E(T) = 1/\lambda$. Avec $\lambda = 8$ par heure, $E(T) = 7{,}5$ min.
-- **Sans mémoire.** Comme la durée de vie d'un composant en vie utile, cette loi est sans mémoire : que la dernière pièce soit arrivée il y a 1 minute ou 10 minutes, la probabilité que la suivante arrive dans les 3 minutes reste $1 - e^{-0{,}4} \approx 0{,}33$.
+- **Sans mémoire.** Comme la durée de vie d'un composant en vie utile, cette loi est sans mémoire. La dernière pièce est arrivée il y a 1 minute ou 10 minutes ? La probabilité que la suivante arrive dans les 3 minutes reste $1 - e^{-0{,}4} \approx 0{,}33$.
 - **Le second M.** La durée d'un contrôle suit aussi une loi exponentielle, de paramètre $\mu = 10$ par heure, d'espérance 6 min.
 - **Le 1.** Il y a un seul serveur (un contrôleur, une machine).
 :::
@@ -119,7 +133,7 @@ Le modèle le plus simple s'appelle **M/M/1** :
 ::: niveau BAC+2
 Le modèle le plus simple s'appelle **M/M/1** :
 
-- le premier M dit que les arrivées sont au hasard : le temps entre deux arrivées suit la [loi exponentielle](../fil-4-statistiques/fiabilite.md) de paramètre $\lambda$, comme la durée de vie d'un composant en vie utile ;
+- le premier M dit que les arrivées sont au hasard : le temps entre deux arrivées suit la [loi exponentielle](../fil-4-statistiques/fiabilite.md) de paramètre $\lambda$ ;
 - le second M dit que la durée d'un contrôle suit aussi une loi exponentielle, de paramètre $\mu$ ;
 - le 1 dit qu'il y a un seul serveur (un contrôleur, une machine).
 :::
@@ -166,7 +180,7 @@ Même avant 1, l'attente n'est pas proportionnelle à la charge. Le nombre moyen
 ::: niveau BAC+1
 **À retenir.** Tout dépend de l'occupation $\rho = \lambda / \mu$ (ici 0,8). Il faut $\rho < 1$, sinon la file grandit sans fin.
 
-Même avant 1, l'attente ne grandit pas en proportion de la charge : le nombre moyen de pièces en attente, $L_q = \rho^2 / (1 - \rho)$, vaut 3,2 à $\rho = 0{,}8$, 8,1 à $\rho = 0{,}9$, environ 18 à $\rho = 0{,}95$. Il tend vers $+\infty$ quand $\rho$ tend vers 1 par valeurs inférieures.
+Même avant 1, l'attente ne grandit pas en proportion de la charge. Le nombre moyen de pièces en attente, $L_q = \rho^2 / (1 - \rho)$, vaut 3,2 à $\rho = 0{,}8$, 8,1 à $\rho = 0{,}9$, environ 18 à $\rho = 0{,}95$. Il tend vers $+\infty$ quand $\rho$ tend vers 1 par valeurs inférieures.
 :::
 
 ::: niveau BAC+2
@@ -299,7 +313,7 @@ $$L_q = L - \rho = \frac{\rho^2}{1 - \rho}$$
 
 ## Le temps d'attente et la loi de Little
 
-La **loi de Little** relie un nombre de pièces et un temps : le nombre moyen de pièces dans un système est la cadence d'arrivée fois le temps moyen qu'elles y passent. On l'applique à la file seule, puis au poste entier :
+La **loi de Little** relie un nombre de pièces et un temps. Le nombre moyen de pièces dans un système est la cadence d'arrivée fois le temps moyen qu'elles y passent. On l'applique à la file seule, puis au poste entier :
 
 $$L_q = \lambda \, W_q$$
 
@@ -379,7 +393,7 @@ flowchart TB
 
 La [fiabilité](../fil-4-statistiques/fiabilite.md) avait introduit la loi exponentielle pour la durée de vie d'un composant sans usure. Ici, elle décrit le temps entre deux arrivées et la durée d'un contrôle.
 
-Comme pour le [lot de Wilson](gestion-stocks-wilson.md), il s'agit d'un compromis entre deux coûts : celui du moyen (un contrôleur plus rapide, une seconde borne) et celui de l'attente (pièces immobilisées, livraisons en retard).
+Comme pour le [lot de Wilson](gestion-stocks-wilson.md), il s'agit d'un compromis entre deux coûts. D'un côté, celui du moyen : un contrôleur plus rapide, une seconde borne. De l'autre, celui de l'attente : pièces immobilisées, livraisons en retard.
 
 Ce cours ferme le fil 6. Les graphes **ordonnent** les tâches ([PERT](graphes-ordonnancement-pert.md)), la [programmation linéaire](programmation-lineaire.md) **répartit** les ressources, Wilson **approvisionne** et les files d'attente **dimensionnent** les postes : quatre outils pour piloter un atelier.
 
@@ -432,7 +446,7 @@ $$W_q = \frac{L_q}{\lambda} \approx \frac{0{,}152}{8} \approx 0{,}019 \text{ h} 
 
 # Pièges classiques
 
-> **Piège classique** : croire qu'un poste chargé à 90 % « passe encore ». De 0,8 à 0,9, la file passe de 3,2 à 8,1 pièces, ≈ 2,5 fois plus ; de 0,9 à 0,95, elle est encore multipliée par ≈ 2,2, jusqu'à ≈ 18 pièces. Au-delà de 90 %, un aléa de quelques minutes devient des heures de file.
+> **Piège classique** : croire qu'un poste chargé à 90 % « passe encore ». De 0,8 à 0,9, la file passe de 3,2 à 8,1 pièces, ≈ 2,5 fois plus. De 0,9 à 0,95, elle est encore multipliée par ≈ 2,2, jusqu'à ≈ 18 pièces. Au-delà de 90 %, un aléa de quelques minutes devient des heures de file.
 
 > **Piège n°2** : mélanger une cadence et une durée. $\lambda$ et $\mu$ sont des cadences, en pièces **par heure**. Un contrôle de 6 minutes donne $\mu = 60 / 6 = 10$ par heure. Écrire $\mu = 6$ (la durée) donne $\rho = 8/6 > 1$ : on conclurait à tort que la file explose.
 
@@ -828,7 +842,7 @@ print(f"à 9 par heure : Wq = {wait(9) * MINUTES_PER_HOUR} min")
 
 1. **La file.** Pour A, $\rho = 9/12 = 0{,}75$, $L_q = 0{,}5625 / 0{,}25 = 2{,}25$ pièces et $W_q = 2{,}25 / 9 = 0{,}25$ h, soit 15 min. Pour B, $\rho = 9 / (2 \times 6) = 0{,}75$, $L_q = 2 \times 0{,}421875 / 0{,}4375 \approx 1{,}93$ pièce et $W_q \approx 0{,}214$ h, soit environ 12,9 min.
 2. **Le temps au poste.** Un marquage dure 5 min sur A et 10 min sur B. A : $W = 15 + 5 = 20$ min. B : $W \approx 12{,}9 + 10 = 22{,}9$ min.
-3. **Le bilan.** B a la file la plus courte, mais A livre les pièces le plus vite : la machine rapide gagne 5 minutes de marquage, plus que les 2,1 minutes d'attente qu'elle perd.
+3. **Le bilan.** B a la file la plus courte, mais A livre les pièces le plus vite. La machine rapide gagne 5 minutes de marquage, plus que les 2,1 minutes d'attente qu'elle perd.
 
 ::: demonstration
 
@@ -836,7 +850,7 @@ print(f"à 9 par heure : Wq = {wait(9) * MINUTES_PER_HOUR} min")
 
 **On cherche.** $L_q$, $W_q$ et $W$ pour A et pour B.
 
-**Raisonnement.** Démonstration directe : on applique la formule M/M/1 à A et la formule M/M/2 admise dans le cours à B, puis la loi de Little ; le temps au poste ajoute la durée moyenne du service, $1/\mu$.
+**Raisonnement.** Démonstration directe : on applique la formule M/M/1 à A et la formule M/M/2 admise dans le cours à B, puis la loi de Little. Le temps au poste ajoute la durée moyenne du service, $1/\mu$.
 
 **Étape 1, les formules.** Pour A, un seul serveur :
 
@@ -868,7 +882,7 @@ $$W_q = \frac{1{,}929}{9} \approx 0{,}214 \text{ h} \qquad W \approx 0{,}214 + \
 
 **Étape 4, la comparaison.** B attend $15 - 12{,}9 = 2{,}1$ min de moins, mais marque $10 - 5 = 5$ min de plus.
 
-**Conclusion.** Les deux solutions ont la même occupation, 0,75. B a moins de pièces en file (1,93 contre 2,25), mais A rend chaque pièce en 20 minutes contre 22,9 : à prix égal, la machine rapide livre plus vite.
+**Conclusion.** Les deux solutions ont la même occupation, 0,75. B a moins de pièces en file (1,93 contre 2,25), mais A rend chaque pièce en 20 minutes contre 22,9. À prix égal, la machine rapide livre plus vite.
 
 :::
 
@@ -1140,7 +1154,7 @@ $$\mu \geq 10 - \frac{\ln 0{,}05}{0{,}5} \approx 15{,}99$$
 
 $$C(16) = 6 \times 16 + \frac{150}{6} = 96 + 25 = 121$$
 
-**Conclusion.** Le coût minimal, 120 € par heure, est atteint à $\mu = 15$, mais 8,2 % des pièces y restent plus de 30 minutes ; la cadence de 16 pièces par heure ramène cette part à 4,98 % pour 121 € par heure.
+**Conclusion.** Le coût minimal, 120 € par heure, est atteint à $\mu = 15$, mais 8,2 % des pièces y restent plus de 30 minutes. La cadence de 16 pièces par heure ramène cette part à 4,98 % pour 121 € par heure.
 
 :::
 
@@ -1184,9 +1198,29 @@ print(f"μ = {service} : C = {cost(service):g} € par heure, retard {fr(late_sh
 - **Points verts.** La cadence 16 est la première à respecter l'exigence.
 - **Interprétation.** Le fond plat du coût laisse de la marge : respecter le client ne coûte presque rien.
 
-**Décision : régler le contrôle final à 16 pièces par heure, pour 121 € par heure ; l'engagement de 5 % au plus au-delà de 30 minutes est tenu, pour 1 € par heure de plus que l'optimum.**
+**Décision : régler le contrôle final à 16 pièces par heure, pour 121 € par heure. L'engagement de 5 % au plus au-delà de 30 minutes est tenu, pour 1 € par heure de plus que l'optimum.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les questions 1 et 2 portent sur un poste M/M/1 qui traite 8 pièces par heure.
+
+1. Il reçoit 6 pièces par heure. Quelle est son occupation, et combien de temps une pièce attend-elle en moyenne ?
+2. Il reçoit maintenant 7 pièces par heure. Que devient l'attente ?
+3. Une ligne reçoit 6 pièces par heure. Ses trois postes en traitent 10, 7 et 9 par heure. Lequel améliore-t-on en premier ?
+4. Une pièce arrive exactement toutes les 10 minutes, et le service dure toujours 8 minutes. Y a-t-il une file ?
+5. Cette question vient du cours de fiabilité. Le temps entre deux arrivées suit une loi exponentielle de moyenne 10 minutes. Quelle est la probabilité que la pièce suivante arrive en moins de 10 minutes ?
+
+**Solution**
+
+1. **75 % et 22,5 minutes.** L'occupation vaut 6 / 8 = 0,75, et l'attente 0,75 / (8 − 6) = 0,375 h. À revoir : [Le temps d'attente](#le-temps-d-attente-et-la-loi-de-little).
+2. **Elle passe à 52,5 minutes.** L'occupation vaut 0,875, et l'attente 0,875 / (8 − 7) = 0,875 h. Une pièce de plus par heure fait plus que doubler l'attente. À revoir : [Le nombre de pièces en attente](#le-nombre-de-pieces-en-attente).
+3. **Le poste à 7 pièces par heure.** C'est le goulot : son occupation, 6 / 7, est la plus grande. À revoir : [Exercice 6](#exercice-6-le-goulot-de-la-ligne).
+4. **Non.** Tout est régulier, et chaque service finit avant l'arrivée suivante. À revoir : le piège n°3 dans [Pièges classiques](#pieges-classiques).
+5. **Environ 63 %.** Elle vaut 1 moins l'inverse du nombre $e$, soit environ 0,63 : plus d'une fois sur deux, la pièce suivante arrive avant la moyenne. À revoir : [la loi exponentielle](../fil-4-statistiques/fiabilite.md).
+
+## L'essentiel
 
 - L'occupation du serveur décide de tout ; elle doit rester sous 1.
   - $\boldsymbol{\rho = \dfrac{\lambda}{\mu} < 1}$
@@ -1222,9 +1256,6 @@ print(f"μ = {service} : C = {cost(service):g} € par heure, retard {fr(late_sh
 
 ## Vidéos et liens
 
-- [Vidéos : files d'attente M/M/1, temps d'attente (YouTube)](https://www.youtube.com/results?search_query=file+d%27attente+M%2FM%2F1+temps+d%27attente)
-- [Vidéos : loi de Little, explication (YouTube)](https://www.youtube.com/results?search_query=loi+de+Little+file+d%27attente)
-- [Vidéos : goulot d'étranglement, théorie des contraintes (YouTube)](https://www.youtube.com/results?search_query=goulot+d%27%C3%A9tranglement+th%C3%A9orie+des+contraintes)
 - [Wikipédia, théorie des files d'attente](https://fr.wikipedia.org/wiki/Th%C3%A9orie_des_files_d%27attente)
 - [Wikipédia, file M/M/1](https://fr.wikipedia.org/wiki/File_M/M/1)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

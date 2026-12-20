@@ -2,7 +2,7 @@
   <title>Tri croisé de six fonctions du moyen de palettisation : quinze comparaisons ; totaux FP1 7, FC1 2, FC2 1, FC5 0, FC6 7, FC8 3, somme 20 ; poids 35 %, 10 %, 5 %, 0 %, 35 % et 15 %</title>
   <rect x="5" y="5" width="940" height="586" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
   <text x="475.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Tri croisé de six fonctions : 15 comparaisons</text>
-  <text x="475.0" y="64.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Exercice pivot : les six fonctions retenues par le groupe de travail</text>
+  <text x="475.0" y="64.0" font-family="Arial, sans-serif" font-size="13" fill="#374151" text-anchor="middle">Les six fonctions retenues par le groupe de travail</text>
   <text x="215.0" y="100.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ea580c" text-anchor="middle">FC1</text>
   <text x="325.0" y="100.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#b45309" text-anchor="middle">FC2</text>
   <text x="435.0" y="100.0" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0891b2" text-anchor="middle">FC5</text>

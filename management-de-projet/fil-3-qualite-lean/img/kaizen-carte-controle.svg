@@ -12,9 +12,9 @@
   <line x1="100" y1="140" x2="860" y2="140" stroke="#f3f4f6" stroke-width="1"/>
   <line x1="100" y1="70" x2="860" y2="70" stroke="#f3f4f6" stroke-width="1"/>
 
-  <line x1="80" y1="62" x2="470" y2="62" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>
-  <line x1="80" y1="100" x2="470" y2="100" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,4"/>
-  <line x1="80" y1="138" x2="470" y2="138" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <line x1="100" y1="62" x2="470" y2="62" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <line x1="100" y1="100" x2="470" y2="100" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <line x1="100" y1="138" x2="470" y2="138" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6,4"/>
   <line x1="490" y1="322.7" x2="850" y2="322.7" stroke="#059669" stroke-width="1.5" stroke-dasharray="6,4"/>
   <line x1="490" y1="336" x2="850" y2="336" stroke="#059669" stroke-width="1.5" stroke-dasharray="4,4"/>
   <line x1="490" y1="349.3" x2="850" y2="349.3" stroke="#059669" stroke-width="1.5" stroke-dasharray="6,4"/>

@@ -3,10 +3,10 @@ titre: Progression en conception industrielle, du besoin à la mise en service
 niveau: avance
 tags: [parcours, progression, conception, industrie]
 ordre: 1
-resume: Les 12 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
+resume: Les 14 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
 ---
 
-> Une seule histoire relie les cours : l'entreprise fictive **AeroRive** veut une **cellule robotisée de palettisation**. On part de son besoin, on choisit et on décrit une solution, puis on l'installe dans l'atelier.
+> Une histoire principale relie les cours : l'entreprise fictive **AeroRive** veut une **cellule robotisée de palettisation**. On part de son besoin, on choisit et on décrit une solution, puis on l'installe dans l'atelier.
 
 # Les trois fils rouges
 
@@ -43,18 +43,21 @@ La solution est choisie : on décrit comment elle marche, puis comment elle peut
 
 # Fil 3 · Acquisition et intégration d'un moyen neuf
 
-La machine arrive à l'atelier : on prépare, on installe, on essaie, on réceptionne.
+Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prépare l'arrivée de la machine, on l'essaie et on la réceptionne. Les deux premiers cours suivent une autre entreprise inventée, la fonderie **Alucast**, qui doit sécuriser un poste de contrôle.
 
 | Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
 |---|---|---|---|
-| 1 | [AMDEC du moyen neuf, chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md) | BAC+3 | Préparer le chantier, conduire les essais et prononcer la réception |
+| 1 | [Réceptionner une demande de moyen industriel](../fil-3-acquisition-et-integration/reception-demande-moyen.md) | BAC+3 | Trier une demande, vérifier sa cause et décider de lancer ou non |
+| 2 | [Consulter les fournisseurs avec des exigences vérifiables](../fil-3-acquisition-et-integration/exigences-consultation-fournisseurs.md) | BAC+3 | Écrire des exigences qu'un essai tranche et comparer les offres loyalement |
+| 3 | [AMDEC du moyen neuf, chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md) | BAC+3 | Préparer le chantier, conduire les essais et prononcer la réception |
 
 # Par où commencer
 
 | Votre question | Commencez par |
 |---|---|
 | Je découvre l'analyse fonctionnelle | [La bête à cornes](../fil-1-analyse-besoin/besoin-bete-a-cornes.md) |
-| Je dois consulter des fournisseurs | [Le cahier des charges fonctionnel](../fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md) |
+| Je reçois une demande de machine | [Réceptionner une demande](../fil-3-acquisition-et-integration/reception-demande-moyen.md) |
+| Je dois consulter des fournisseurs | [Le cahier des charges fonctionnel](../fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md), puis [Consulter les fournisseurs](../fil-3-acquisition-et-integration/exigences-consultation-fournisseurs.md) |
 | Je dois expliquer comment marche une machine | [Le diagramme FAST](../fil-2-analyse-technique/diagramme-fast.md) |
 | Je dois réduire les risques d'une fabrication | [L'AMDEC procédé](../fil-2-analyse-technique/amdec-processus-fabrication.md) |
 | Je réceptionne une machine neuve | [Chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md) |

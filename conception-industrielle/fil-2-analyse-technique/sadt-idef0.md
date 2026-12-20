@@ -9,8 +9,22 @@ resume: Le FAST dit par quelles solutions la cellule réalise ses fonctions ; la
 ---
 
 > **Fil rouge 2 (analyse fonctionnelle technique)** · **Référentiel : méthode SADT (Structured Analysis and Design Technique) et sa forme normalisée IDEF0 (Integration Definition for Function Modeling), norme `IEEE Std 1320.1-1998` de l'Institute of Electrical and Electronics Engineers (IEEE)** · **Vient de** : [Le diagramme FAST](diagramme-fast.md), méthode Function Analysis System Technique (FAST) · **Sert à** : [Le diagramme de blocs : flux et interfaces](diagramme-de-blocs.md)
-
+>
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Développer », niveau 2 « Proposer des solutions dans un cas complexe » ; composante essentielle « En formalisant la démarche à accomplir avec des outils pertinents » ; ressources R3.05 et R4.05 « Ingénierie de construction mécanique » ; référentiel du métier : modèle IDEF0, norme `IEEE Std 1320.1-1998`
+
+**À la fin de ce cours, vous saurez :**
+
+- placer une flèche du bon côté d'une boîte (exercices 1 et 3) ;
+- retrouver une matière perdue avec un bilan (exercice 2) ;
+- détailler une boîte sans perdre de flèche (exercice 4) ;
+- repérer la boîte qui ralentit la ligne (exercices 5 et 6) ;
+- décider où arrêter le détail (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les outils](#les-regles-et-les-outils), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
 
@@ -59,11 +73,26 @@ Le carton sur la palette vaut plus que le carton sur le convoyeur.
 Ce gain s'appelle la **valeur ajoutée**.
 :::
 
+## Quand cette méthode aide, quand elle gêne
+
+| Situation | La méthode SADT… | Quoi faire |
+|---|---|---|
+| Plusieurs métiers décrivent le même travail | **aide** : une boîte ne nomme pas de machine | écrire les activités ensemble |
+| On cherche où la ligne ralentit | **aide** : chaque flèche porte un débit | comparer le temps de chaque boîte au rythme demandé |
+| On veut l'ordre exact, avec des « si » | **gêne** : les flèches montrent les matières, pas les décisions | tracer un diagramme d'activité [UML](../../informatique/uml/uml2-par-la-pratique.md) |
+| On détaille tout, partout | **gêne** : les diagrammes se multiplient | détailler seulement la boîte qui pose question |
+
+::: facile
+Cette méthode montre ce qui circule.
+Elle ne montre pas les décisions.
+On détaille seulement la boîte utile.
+:::
+
 # Les règles et les outils
 
-## Règle 1 — La boîte d'activité et ses quatre côtés
+## Règle 1 : donner un rôle à chaque côté de la boîte
 
-Chaque activité se dessine dans une **boîte** rectangulaire. Le texte de la boîte est un verbe à l'infinitif suivi de la matière d'œuvre. Son numéro s'écrit en bas à droite.
+Cette règle évite les schémas que seul leur auteur comprend. Chaque activité se dessine dans une **boîte** rectangulaire. Le texte de la boîte est un verbe à l'infinitif suivi de la matière d'œuvre. Son numéro s'écrit en bas à droite.
 
 Chaque côté de la boîte a un rôle fixé. Une flèche ne change jamais de côté selon le goût de celui qui dessine.
 
@@ -91,9 +120,9 @@ IDEF0 ne connaît pas ces quatre lettres : il parle seulement de contrôles. Les
 - **Flèche violette, en bas.** Le support, c'est-à-dire le système qui réalise l'activité.
 - **Interprétation.** Le texte de la boîte ne nomme aucun constituant : le robot n'apparaît que sous la boîte, comme support.
 
-## Règle 2 — Le diagramme A-0 : le contexte de l'activité
+## Règle 2 : commencer par une seule boîte, A-0
 
-Le premier diagramme d'une étude porte une seule boîte, numérotée 0 : l'activité globale du système. On l'appelle **diagramme A-0** (« A moins zéro »). Il fixe la frontière de l'étude : tout ce qui traverse cette frontière est une **flèche frontière**.
+Cette règle évite d'étudier ce qui est hors du sujet. Le premier diagramme d'une étude porte une seule boîte, numérotée 0 : l'activité globale du système. On l'appelle **diagramme A-0** (« A moins zéro »). Il fixe la frontière de l'étude : tout ce qui traverse cette frontière est une **flèche frontière**.
 
 IDEF0 demande d'écrire aussi sur le A-0 l'**objectif** de l'étude et le **point de vue** adopté. Ici, l'objectif est de vérifier les débits et les temps ; le point de vue est celui du bureau des méthodes.
 
@@ -120,9 +149,11 @@ Ici $c_c$ est la cadence en cartons par minute. Chaque palette compte $n_c$ cart
 - **Support, en violet.** M1, la cellule robotisée, avec son convoyeur, son robot, son préhenseur, son magasin et son automate.
 - **Interprétation.** Le diagramme compte 11 flèches frontières ; chaque diagramme de détail devra les retrouver toutes.
 
-## Règle 3 — La décomposition : de 3 à 6 boîtes par diagramme
+## Règle 3 : détailler en 3 à 6 boîtes
 
-On détaille ensuite la boîte 0 dans un nouveau diagramme, appelé **A0**. Il contient de **3 à 6 boîtes**, numérotées A1, A2, A3… Avec moins de trois boîtes, on n'apprend presque rien. Au-delà de six, le diagramme ne se lit plus d'un coup d'œil et l'on perd le fil des flèches.
+Cette règle évite le schéma géant, collé au mur et jamais relu. On détaille ensuite la boîte 0 dans un nouveau diagramme, appelé **A0**. Il contient de **3 à 6 boîtes**, numérotées A1, A2, A3…
+
+Avec moins de trois boîtes, on n'apprend presque rien. Au-delà de six, le diagramme ne se lit plus d'un coup d'œil et l'on perd le fil des flèches.
 
 Les boîtes se placent **en escalier**, de la plus dominante en haut à gauche à la moins dominante en bas à droite. Une boîte domine une autre quand elle lui fournit sa matière d'œuvre ou ses contrôles.
 
@@ -135,9 +166,9 @@ Pour la cellule, le diagramme A0 compte quatre boîtes.
 - **A3, constituer la couche.** Le robot pose le carton à la place que donne le plan de palettisation ; l'automate compte cartons et couches.
 - **A4, gérer les palettes vides et pleines.** Le magasin place une palette vide au poste libre ; la table de sortie évacue la palette pleine vers la filmeuse.
 
-## Règle 4 — Les flèches se retrouvent d'un niveau à l'autre
+## Règle 4 : retrouver les mêmes flèches à chaque niveau
 
-Le diagramme A0 détaille la boîte 0 : il doit donc échanger avec l'extérieur exactement les mêmes flèches qu'elle. Chaque flèche frontière du A-0 réapparaît sur le bord du A0, avec son code ICOM. C'est la **règle de conservation des flèches**.
+Cette règle évite qu'une matière ou une information se perde entre deux dessins. Le diagramme A0 détaille la boîte 0 : il doit donc échanger avec l'extérieur exactement les mêmes flèches qu'elle. Chaque flèche frontière du A-0 réapparaît sur le bord du A0, avec son code ICOM. C'est la **règle de conservation des flèches**.
 
 On contrôle cette règle par un comptage. On note $N$ le nombre de flèches frontières d'un diagramme :
 
@@ -169,9 +200,9 @@ $$Q_c = Q_p \times n_c + Q_r$$
 - **Flèches orange et violettes.** C1 à C4 descendent du bord haut ; M1 monte du bord bas et se divise vers chaque support.
 - **Interprétation.** On retrouve les 11 codes du A-0 sur le bord ; le bilan des cartons s'écrit $1\,200 = 30 \times 40 + 0$ en marche normale.
 
-## Règle 5 — Le temps alloué à chaque boîte
+## Règle 5 : donner un temps à chaque boîte
 
-Chaque boîte doit traiter sa matière d'œuvre au rythme de la ligne. Le **temps disponible par carton** $t_d$ se déduit du débit. Le Lean appelle ce rythme imposé par le client le [*takt time*](../../management-de-projet/fil-3-qualite-lean/lean.md) :
+Cette règle évite de découvrir sur place la machine qui bloque toutes les autres. Chaque boîte doit traiter sa matière d'œuvre au rythme de la ligne. Le **temps disponible par carton** $t_d$ se déduit du débit. Le Lean appelle ce rythme imposé par le client le [*takt time*](../../management-de-projet/fil-3-qualite-lean/lean.md) :
 
 $$t_d = \frac{3\,600}{Q_c}$$
 
@@ -196,9 +227,9 @@ La boîte A4 travaille à l'échelle de la palette. Pendant qu'un poste se rempl
 - **Traits verts.** Le temps disponible par carton : 3 s aujourd'hui, 2,5 s demain.
 - **Barres rouges.** Si le robot pose aussi les palettes vides, 20 s par palette s'ajoutent, réparties sur 40 cartons aujourd'hui (0,5 s), sur 60 cartons demain (0,33 s).
 - **Dernière ligne.** $2{,}53$ s dépasse 2,5 s : la barre franchit le trait vert, la valeur s'affiche en rouge.
-- **Interprétation.** Confier les palettes au robot passe aujourd'hui, mais casse la cadence de demain : c'est l'objet de l'exercice pivot.
+- **Interprétation.** Confier les palettes au robot passe aujourd'hui, mais casse la cadence de demain : c'est l'objet de l'exercice 5.
 
-## Tableau des symboles et termes
+## Tableau des symboles et des termes
 
 | Terme ou symbole | Signification | Exemple (cellule de palettisation) |
 |---|---|---|
@@ -230,31 +261,25 @@ Le FAST a dit comment chaque fonction technique est réalisée. Ce cours a ordon
 
 Les flèches de sortie annoncent aussi la suite du fil. La flèche O2, cartons écartés, est la trace d'une défaillance : l'analyse des modes de défaillance, de leurs effets et de leur criticité (AMDEC) partira de là. Les diagrammes d'activité du langage UML (Unified Modeling Language), vus dans [UML 2 par la pratique](../../informatique/uml/uml2-par-la-pratique.md), décrivent, pour un logiciel, des enchaînements proches.
 
-## Contexte borné DDD : décrire les activités et leurs flux
+## En conception logicielle : les événements du projet
 
-La conception pilotée par le domaine (DDD, de l'anglais *Domain-Driven Design*) vient du logiciel. Elle découpe un projet en **contextes bornés** : dans chacun, un responsable tient un modèle, et chaque mot n'y a qu'un sens. Le cours [Le langage omniprésent et les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) présente cette notion, appelée aussi contexte délimité.
-
-Ce cours reçoit l'`Architecture fonctionnelle candidate` du [diagramme FAST](diagramme-fast.md) et appartient au contexte borné **Conception de la cellule**. Le bureau d'études d'AeroRive y tient le modèle des activités. Pour chaque boîte, il note les entrées, les sorties, les contrôles et les mécanismes, avec les quantités et les temps qui servent à vérifier la capacité.
-
-**Entrée.** `Architecture fonctionnelle candidate`. **Sortie publiée.** `Décomposition d'activités équilibrée`, remise au diagramme de blocs pour préciser les flux physiques et les interfaces.
-
-**Invariant.** Un invariant est une règle qui doit rester vraie à chaque révision. Ici, une décomposition conserve les entrées, les sorties et les contrôles de son parent : c'est la règle 4. Toute différence reçoit un nom : une transformation, une information supplémentaire ou une frontière changée.
+En conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*), ce cours reste dans le [contexte](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) **Conception de la cellule**. Il reçoit l'événement `Architecture fonctionnelle candidate`. Il transmet `Décomposition d'activités équilibrée` : les activités, leurs flèches, leurs débits et leurs temps.
 
 # Exemple travaillé
 
 Le bureau des méthodes d'AeroRive modélise la cellule avant la réception. Il veut vérifier que la décomposition tient les débits et les temps, aujourd'hui à 20 cartons/min.
 
-**Étape 1 — Tracer le A-0.** L'activité globale s'écrit « palettiser les cartons ». On place les 11 flèches frontières de la règle 2 : I1, I2 ; C1 à C4 ; O1 à O4 ; M1.
+**Étape 1, tracer le A-0.** L'activité globale s'écrit « palettiser les cartons ». On place les 11 flèches frontières de la règle 2 : I1, I2 ; C1 à C4 ; O1 à O4 ; M1.
 
-**Étape 2 — Chiffrer les flèches.** La règle 2 donne $Q_c = 1\,200$ cartons/h sur I1 et $Q_p = 30$ palettes/h sur I2 et sur O1.
+**Étape 2, chiffrer les flèches.** La règle 2 donne $Q_c = 1\,200$ cartons/h sur I1 et $Q_p = 30$ palettes/h sur I2 et sur O1.
 
-**Étape 3 — Décomposer.** Le diagramme A0 reçoit les quatre boîtes A1 à A4 de la règle 3, en escalier. Les flèches internes portent les débits : 1 200 cartons/h de A1 à A2 et de A2 à A3, 30 palettes/h entre A3 et A4.
+**Étape 3, décomposer.** Le diagramme A0 reçoit les quatre boîtes A1 à A4 de la règle 3, en escalier. Les flèches internes portent les débits : 1 200 cartons/h de A1 à A2 et de A2 à A3, 30 palettes/h entre A3 et A4.
 
-**Étape 4 — Vérifier la conservation.** On compte les codes du bord du A0 : $N_{A0} = 2 + 4 + 4 + 1 = 11 = N_{A\text{-}0}$. En marche normale, aucun carton n'est écarté :
+**Étape 4, vérifier la conservation.** On compte les codes du bord du A0 : $N_{A0} = 2 + 4 + 4 + 1 = 11 = N_{A\text{-}0}$. En marche normale, aucun carton n'est écarté :
 
 $$Q_p \times n_c + Q_r = 30 \times 40 + 0 = 1\,200 = Q_c$$
 
-**Étape 5 — Vérifier les temps.** Le robot porte A2 et A3 : $\rho = 2{,}2 / 3 \approx 0{,}73$. Le fournisseur annonce pour A4 un échange de palette en 45 s : 25 s pour évacuer la palette pleine, 20 s pour poser la palette vide.
+**Étape 5, vérifier les temps.** Le robot porte A2 et A3 : $\rho = 2{,}2 / 3 \approx 0{,}73$. Le fournisseur annonce pour A4 un échange de palette en 45 s : 25 s pour évacuer la palette pleine, 20 s pour poser la palette vide.
 
 $$\rho_{A4} = \frac{t_{A4}}{n_c \times t_d} = \frac{45}{40 \times 3} = \frac{45}{120} = 0{,}375$$
 
@@ -265,7 +290,7 @@ $$\rho_{A4} = \frac{t_{A4}}{n_c \times t_d} = \frac{45}{40 \times 3} = \frac{45}
 - **Résultat.** $\rho_{A4} = 0{,}375 \leq 1$.
 - **Interprétation.** Le magasin et la table de sortie ont largement le temps : la boîte A4 ne freinera pas la ligne.
 
-Le calcul se refait en Python :
+Ce programme refait les contrôles. Remplacez les débits et les temps par les vôtres :
 
 ```python run
 SECONDS_PER_HOUR = 3600
@@ -279,10 +304,8 @@ ROBOT_TIMES_S = {"A2": 1.85, "A3": 0.35}
 FULL_PALLET_REMOVAL_S = 25
 EMPTY_PALLET_PLACING_S = 20
 
-
 def fr(value, digits=2):
     return f"{value:.{digits}f}".replace(".", ",")
-
 
 cartons_per_pallet = LAYERS_PER_PALLET * CARTONS_PER_LAYER
 cartons_per_hour = CARTONS_PER_MINUTE * MINUTES_PER_HOUR
@@ -309,338 +332,320 @@ print(f"A4 : {a4_time_s} s pour {fr(a4_available_s, 0)} s, "
 
 # Pièges classiques
 
-> **Piège classique** : écrire un constituant dans la boîte. « Robot » ou « convoyeur à rouleaux » nomme un support, et sa place est sous la boîte.
+> **Piège classique** : écrire une machine dans la boîte.
 >
-> Le diagramme devient alors une liste de pièces, et l'on ne voit plus ce qui arrive aux cartons.
+> **Copie fautive.** Boîte A2 : « robot ».
 >
-> Moyen de détection : chaque boîte commence par un verbe à l'infinitif suivi d'une matière d'œuvre ; le nom d'un constituant ne figure que sous une flèche du bas.
+> **Diagnostic.** Que devient le carton ? La boîte ne le dit pas. Le diagramme est une liste de pièces.
+>
+> **Correction.** Dans la boîte : « saisir et déplacer ». Sous la boîte : « robot et préhenseur ».
 
-> **Piège n°2** : dessiner un contrôle comme une entrée. La recette du format, tracée à gauche de A3, laisse croire que la boîte transforme la recette.
+> **Piège n°2** : mettre un réglage du côté des entrées.
 >
-> L'erreur se propage au comptage : on trouve 3 entrées et 3 contrôles au lieu de 2 et 4, et la comparaison des niveaux devient fausse.
+> **Copie fautive.** La recette du format arrive à gauche de A3.
 >
-> Moyen de détection : se demander si l'activité modifie la flèche. Si elle ressort inchangée, comme une recette ou une énergie de commande, la flèche va en haut.
+> **Diagnostic.** L'activité transforme-t-elle la recette ? Non, elle la lit.
+>
+> **Correction.** Ce qui ressort inchangé va **en haut**.
 
-> **Piège n°3** : perdre une flèche en descendant d'un niveau. On oublie souvent les pertes (O4) ou les comptes rendus (O3), qui semblent secondaires.
+> **Piège n°3** : perdre une flèche en descendant d'un niveau.
 >
-> Le diagramme de détail ne décrit alors plus la même activité que son parent. Or la flèche O4, l'air détendu du générateur de vide, sert à calculer la consommation d'air.
+> **Copie fautive.** Le diagramme A0 montre 10 flèches au bord. Le A-0 en avait 11.
 >
-> Moyen de détection : lister les codes ICOM du parent, puis les cocher un à un sur le bord du diagramme de détail ; les deux comptes $N$ doivent être égaux.
+> **Diagnostic.** Cochez les codes un par un : O4, les pertes, a disparu.
+>
+> **Correction.** On la rajoute : elle servira à calculer la consommation d'air.
+
+> **Piège n°4** : additionner les temps de deux boîtes qui travaillent en parallèle.
+>
+> **Copie fautive.** « A1 dure 2 s, A2 dure 1,85 s : il faut 3,85 s par carton. »
+>
+> **Diagnostic.** Le convoyeur amène le carton suivant **pendant** que le robot porte le premier.
+>
+> **Correction.** On additionne seulement les boîtes qui ont le **même support**.
+
+> **Piège n°5** : oublier ce qui reste dans la machine.
+>
+> **Copie fautive.** « 8 400 cartons entrés, 8 320 sur palettes : 80 cartons perdus. »
+>
+> **Diagnostic.** Où est la palette commencée ?
+>
+> **Correction.** Entré = sorti + écarté + **encore dedans**. Il reste 25 cartons sur la palette en cours, donc 55 écartés.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Retrouver les cartons écartés par le bilan de flux
+## Exercice 1 — La boîte d'un lave-linge
 
-Un poste de 7 h s'achève. Les comptes rendus O3 de l'automate donnent 8 400 cartons entrés en I1 et 208 palettes pleines de 40 cartons sorties en O1. Une palette en cours porte 25 cartons.
+**Difficulté : 1/5**
 
-1. Écrivez le bilan de flux des cartons sur le poste.
-2. Calculez le nombre de cartons écartés et leur part des cartons entrés.
-3. Calculez le débit moyen de palettes pleines du poste.
+Voici huit éléments : linge sale, linge propre, lave-linge, programme choisi, électricité, bouton « marche », bruit, signal de fin.
 
-**Solution**
-
-Le bilan s'écrit : cartons entrés = cartons sur les palettes pleines + cartons sur la palette en cours + cartons écartés. On trouve $r = 8\,400 - 208 \times 40 - 25 = 55$ cartons écartés, soit $55 / 8\,400 \approx 0{,}65\,\%$ des cartons entrés.
-
-Le débit moyen vaut $208 / 7 \approx 29{,}7$ palettes par heure, un peu en dessous des 30 palettes/h nominales.
-
-::: demonstration
-
-**Données.** $E = 8\,400$ cartons entrés ; $P = 208$ palettes pleines ; $n_c = 40$ cartons par palette ; $e = 25$ cartons sur la palette en cours ; durée $T = 7$ h.
-
-**On cherche.** Le nombre $r$ de cartons écartés, la part $\tau = r / E$ et le débit moyen $Q_p = P / T$.
-
-**Raisonnement.** Démonstration directe. Hypothèse : la cellule ne contient aucun carton au début du poste. Un carton entré ne disparaît pas : il est sur une palette pleine, sur la palette en cours ou écarté.
-
-**Étape 1, le bilan.** On écrit la conservation des cartons sur le poste :
-
-$$E = P \times n_c + e + r$$
-
-**Étape 2, les cartons écartés.** On isole $r$, puis on remplace par les valeurs :
-
-:::: calcul Nombre de cartons écartés
-- [2] On part du bilan :
-
-  $$E = P \times n_c + e + r$$
-
-- [4] On retranche $P \times n_c + e$ aux deux membres : l'égalité est conservée.
-
-  $$r = E - P \times n_c - e$$
-
-- [3] Les cartons des palettes pleines valent $P \times n_c = 208 \times 40 = 8\,320$.
-- [4] On soustrait : $8\,400 - 8\,320 = 80$, puis $80 - 25 = 55$.
-- [1] Résultat :
-
-  $$r = 55$$
-
-::::
-
-**Étape 3, la part des cartons écartés.** On divise par le nombre de cartons entrés :
-
-$$\tau = \frac{r}{E} = \frac{55}{8\,400} \approx 0{,}0065$$
-
-**Étape 4, le débit moyen.** On divise les palettes pleines par la durée du poste :
-
-$$Q_p = \frac{P}{T} = \frac{208}{7} \approx 29{,}7$$
-
-**Conclusion.** Le poste a écarté 55 cartons, soit environ 0,65 % des cartons entrés ; il a sorti en moyenne 29,7 palettes pleines par heure.
-
-:::
-
-```python run
-CARTONS_IN = 8400
-FULL_PALLETS = 208
-CARTONS_PER_PALLET = 40
-CARTONS_ON_CURRENT = 25
-SHIFT_HOURS = 7
-PERCENT = 100
-
-
-def fr(value, digits=2):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-cartons_on_full = FULL_PALLETS * CARTONS_PER_PALLET
-rejected = CARTONS_IN - cartons_on_full - CARTONS_ON_CURRENT
-rejected_share = rejected / CARTONS_IN
-mean_pallets_per_hour = FULL_PALLETS / SHIFT_HOURS
-
-print(f"Cartons sur les palettes pleines : {cartons_on_full}")
-print(f"Cartons écartés : {rejected}")
-print(f"Part des cartons écartés : {fr(rejected_share * PERCENT)} %")
-print(f"Débit moyen : {fr(mean_pallets_per_hour, 1)} palettes/h")
-```
-
-## Exercice 2 — Détailler la boîte A2 et compter ses flèches
-
-On détaille la boîte A2 « saisir et déplacer » dans le diagramme A2. Le fournisseur du robot donne trois temps, tirés du cycle du FAST.
-
-Positionner le préhenseur sur le carton prend 0,85 s : retour de 0,60 s et descente de 0,25 s. Créer le vide et contrôler la prise au vacuostat prend 0,15 s. Transférer le carton au-dessus de la palette prend 0,85 s : montée de 0,25 s et aller de 0,60 s. La boîte A3 dure 0,35 s.
-
-Sur le diagramme A0, la boîte A2 reçoit le carton en butée, les contrôles C1 (W) et C3 (R), le support « robot et préhenseur ». Elle rend le carton présenté, O2 et O4.
-
-1. Numérotez les boîtes du diagramme A2.
-2. Combien de flèches frontières le diagramme A2 doit-il porter ?
-3. Vérifiez que le cycle du robot vaut 2,2 s et calculez la marge par carton à 24 cartons/min.
+1. Quel verbe et quelle matière écrire dans la boîte ?
+2. Placer chaque élément à gauche, à droite, en haut ou en bas.
+3. L'eau et la lessive : où les mettre ?
 
 **Solution**
 
-Les boîtes s'appellent A21 « positionner le préhenseur », A22 « créer le vide et contrôler la prise », A23 « transférer le carton ». La flèche O2, cartons écartés, sort de A22 : c'est le vacuostat qui détecte une prise ratée.
+1. « Laver le linge ».
 
-Le diagramme A2 porte $N = 1 + 2 + 3 + 1 = 7$ flèches frontières. Le robot travaille $0{,}85 + 0{,}15 + 0{,}85 + 0{,}35 = 2{,}2$ s par carton ; à 24 cartons/min, il dispose de 2,5 s, donc la marge vaut 0,3 s.
+2. Les huit éléments :
 
-::: demonstration
+| Côté | Éléments |
+|---|---|
+| gauche, entrée | linge sale |
+| haut, contrôle | programme (C), électricité (W), bouton « marche » (E) |
+| droite, sorties | linge propre, bruit, signal de fin |
+| bas, support | lave-linge |
 
-**Données.** Temps de A21, A22, A23 : 0,85 s, 0,15 s, 0,85 s ; temps de A3 : 0,35 s ; cadence $c_c = 24$ cartons/min. Flèches de A2 : 1 entrée, 2 contrôles, 3 sorties, 1 support.
+3. À **gauche** : elles ressortent changées, en eau sale. Il faut alors ajouter « eau sale » à droite.
 
-**On cherche.** Le nombre $N$ de flèches frontières du diagramme A2, le cycle $t_b$ du robot et la marge $m = t_d - t_b$.
+## Exercice 2 — Où sont passés les cartons ?
 
-**Raisonnement.** Démonstration directe : on applique la conservation des flèches (règle 4), puis le temps alloué (règle 5).
+**Difficulté : 2/5**
 
-**Étape 1, les flèches.** Le diagramme A2 détaille la boîte A2 : il porte les mêmes flèches qu'elle.
+À la fin d'un poste de 7 h, l'automate annonce 8 400 cartons entrés et 208 palettes pleines de 40 cartons. Une palette en cours porte 25 cartons. La cellule était vide au début.
 
-$$N = n_I + n_C + n_O + n_M = 1 + 2 + 3 + 1 = 7$$
-
-**Étape 2, le temps de A2.** Les trois boîtes du diagramme A2 s'enchaînent sur le même robot : leurs temps s'ajoutent.
-
-$$t_{A2} = t_{A21} + t_{A22} + t_{A23} = 0{,}85 + 0{,}15 + 0{,}85 = 1{,}85$$
-
-**Étape 3, le cycle et la marge.** Le robot porte aussi A3 ; on calcule le temps disponible, puis la marge.
-
-:::: calcul Marge du robot à 24 cartons/min
-- [2] Le cycle du robot additionne A2 et A3 :
-
-  $$t_b = t_{A2} + t_{A3} = 1{,}85 + 0{,}35 = 2{,}2$$
-
-- [3] Le débit de cartons vaut $Q_c = c_c \times 60 = 24 \times 60 = 1\,440$ cartons/h.
-- [4] Une heure compte 3 600 s : on divise par le débit pour obtenir le temps d'un carton.
-
-  $$t_d = \frac{3\,600}{1\,440} = 2{,}5$$
-
-- [4] La marge est la différence entre le temps disponible et le temps utilisé : $m = t_d - t_b = 2{,}5 - 2{,}2$.
-- [1] Résultat :
-
-  $$m = 0{,}3$$
-
-::::
-
-**Conclusion.** Le diagramme A2 porte 7 flèches frontières ; le robot travaille 2,2 s par carton et garde 0,3 s de marge à 24 cartons/min.
-
-:::
-
-```python run
-SECONDS_PER_HOUR = 3600
-MINUTES_PER_HOUR = 60
-SUB_TIMES_S = {"A21": 0.85, "A22": 0.15, "A23": 0.85}
-A3_TIME_S = 0.35
-CARTONS_PER_MINUTE = 24
-A2_ARROWS = {"inputs": 1, "controls": 2, "outputs": 3, "mechanisms": 1}
-
-
-def fr(value, digits=1):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-boundary_arrows = sum(A2_ARROWS.values())
-a2_time_s = sum(SUB_TIMES_S.values())
-cycle_s = a2_time_s + A3_TIME_S
-cartons_per_hour = CARTONS_PER_MINUTE * MINUTES_PER_HOUR
-available_s = SECONDS_PER_HOUR / cartons_per_hour
-margin_s = available_s - cycle_s
-
-print(f"Flèches frontières du diagramme A2 : {boundary_arrows}")
-print(f"A2 : {fr(a2_time_s, 2)} s, cycle du robot : {fr(cycle_s)} s")
-print(f"Débit : {cartons_per_hour} cartons/h")
-print(f"Temps disponible : {fr(available_s)} s, marge : {fr(margin_s)} s")
-```
-
-## Exercice 3 — Juger une décomposition proposée (exercice pivot : décision)
-
-La cadence passera demain à 24 cartons/min, avec des palettes de 6 couches de 10 cartons. Un stagiaire propose un diagramme A0 en trois boîtes.
-
-- **A1, alimenter les cartons**, sur le convoyeur d'accumulation.
-- **A2, saisir, déplacer, constituer la couche et poser les palettes vides**, par le robot. Poser une palette vide prend 20 s au robot.
-- **A3, évacuer les palettes pleines**, par la table de sortie.
-
-Sur le bord de son diagramme, on lit I1, I2, C1 à C4, O1, O2, O3 et M1.
-
-1. Les flèches du A-0 sont-elles conservées ? Laquelle manque ?
-2. Vérifiez le bilan de flux des cartons, sans carton écarté.
-3. Calculez le taux de charge de A2. La boîte tient-elle la cadence ?
-4. Quelle décomposition retenez-vous ?
+1. Écrire le bilan des cartons.
+2. Combien de cartons ont été écartés ? Quelle part cela fait-il ?
+3. Combien de palettes pleines sort-on par heure ?
 
 **Solution**
 
-Le bord porte 10 flèches au lieu de 11 : la flèche O4, les pertes, a disparu. Le bilan des cartons tient : $24 \times 60 = 1\,440$ cartons/h entrent, et 24 palettes/h de 60 cartons emportent $24 \times 60 + 0 = 1\,440$ cartons/h.
+1. Entrés = sur palettes pleines + sur la palette en cours + écartés.
 
-La boîte A2 demande $2{,}2 + 20/60 \approx 2{,}53$ s par carton pour 2,5 s disponibles : $\rho \approx 1{,}01 > 1$, elle est trop chargée. Son nom aligne aussi quatre verbes : il cache donc plusieurs activités.
+2. $8\,400 - 208 \times 40 - 25 = 55$ cartons, soit $55/8\,400 \approx 0{,}65$ %.
 
-On retient la décomposition en quatre boîtes du cours. La boîte A4, portée par le magasin et la table, gère les palettes ; le robot redescend à $\rho = 0{,}88$, avec 0,3 s de marge.
+3. $208/7 \approx 29{,}7$ palettes par heure, pour 30 demandées.
 
-::: demonstration
+**À retenir.** Si quelqu'un compte les cartons écartés à la main et en trouve 40, il manque 15 cartons. Le bilan sert à cela : il dit qu'il faut chercher.
 
-**Données.** $c_c = 24$ cartons/min ; $n_c = 6 \times 10 = 60$ cartons ; $Q_p = 24$ palettes/h. Le robot travaille 2,2 s par carton et pose une palette vide en 20 s. Flèches lues : 2 entrées, 4 contrôles, 3 sorties, 1 support.
+## Exercice 3 — Corriger un diagramme
 
-**On cherche.** Le nombre $N$ de flèches du A0 proposé, le bilan des cartons et le taux de charge $\rho$ de A2.
+**Difficulté : 2/5**
 
-**Raisonnement.** Démonstration directe pour les flèches et le bilan, puis raisonnement par disjonction de cas : le robot pose les palettes, ou la boîte A4 s'en charge.
+Un diagramme A0 de poste de peinture contient :
 
-**Étape 1, les flèches.** On compte les flèches lues sur le bord du diagramme proposé :
+- **a.** une boîte « cabine de peinture » ;
+- **b.** une boîte « sécher la pièce », avec « température du four » qui arrive à gauche ;
+- **c.** une boîte « peindre la pièce », sans aucune flèche en bas ;
+- **d.** neuf boîtes en tout.
 
-$$N = n_I + n_C + n_O + n_M = 2 + 4 + 3 + 1 = 10$$
+1. Quelle règle chaque point oublie-t-il ?
+2. Corriger chaque point.
 
-Or le A-0 en compte 11 ; la sortie qui manque est O4, les pertes.
+**Solution**
 
-**Étape 2, le bilan.** Sans carton écarté, les cartons sortent tous sur palettes :
+| Point | Règle oubliée | Correction |
+|---|---|---|
+| a | un verbe dans la boîte (règle 1) | « peindre la pièce » ; la cabine passe en bas |
+| b | un réglage va en haut (règle 1) | flèche « température du four » en haut, code R |
+| c | qui fait le travail ? (règle 1) | ajouter le support : cabine et peintre |
+| d | de 3 à 6 boîtes (règle 3) | regrouper, puis détailler au niveau suivant |
 
-$$Q_p \times n_c + Q_r = 24 \times 60 + 0 = 1\,440 = Q_c$$
+On voit que a et c parlaient de la même activité : après correction, il reste une seule boîte « peindre la pièce ».
 
-**Étape 3, cas 1 : le robot pose les palettes.** Les 20 s de la pose se répartissent sur les 60 cartons de la palette.
+## Exercice 4 — Détailler la boîte A2
 
-:::: calcul Taux de charge de A2 dans la proposition du stagiaire
-- [3] Temps de pose ramené à un carton : $\dfrac{t_v}{n_c} = \dfrac{20}{60} \approx 0{,}333$ s, avec $t_v$ le temps de pose d'une palette vide.
-- [2] Temps du robot par carton :
+**Difficulté : 3/5**
 
-  $$t_b = t_{A2} + t_{A3} + \frac{t_v}{n_c} = 2{,}2 + \frac{20}{60} \approx 2{,}533$$
+La boîte A2, « saisir et déplacer », se détaille en trois gestes :
 
-- [4] Temps disponible : $t_d = \dfrac{3\,600}{Q_c} = \dfrac{3\,600}{24 \times 60} = \dfrac{3\,600}{1\,440} = 2{,}5$ s.
-- [4] On divise le temps demandé par le temps disponible : $\rho = \dfrac{t_b}{t_d} = \dfrac{2{,}533}{2{,}5}$.
-- [1] Résultat :
+| Geste | Temps |
+|---|---|
+| positionner le préhenseur (retour et descente) | 0,85 s |
+| créer le vide et contrôler la prise | 0,15 s |
+| transférer le carton (montée et aller) | 0,85 s |
 
-  $$\rho \approx 1{,}013 > 1$$
+Sur le A0, la boîte A2 reçoit le carton en butée, les contrôles C1 et C3, et le support « robot et préhenseur ». Elle rend le carton présenté, O2 (cartons écartés) et O4 (pertes).
 
-::::
+1. Numéroter les trois boîtes.
+2. Combien de flèches le bord du diagramme A2 doit-il porter ?
+3. De quelle boîte sort la flèche O2 ?
+4. Le robot fait aussi A3, en 0,35 s. Quelle marge garde-t-il à 24 cartons/min ?
 
-La boîte A2 ne tient donc pas la cadence de demain.
+**Solution**
 
-**Étape 4, cas 2 : la boîte A4 pose les palettes.** Le robot ne garde que A2 et A3 :
+1. A21, A22 et A23.
 
-$$\rho = \frac{t_{A2} + t_{A3}}{t_d} = \frac{2{,}2}{2{,}5} = 0{,}88$$
+2. Les mêmes que la boîte A2 : $1 + 2 + 3 + 1 = 7$.
 
-Or $0{,}88 \leq 1$ : le robot tient la cadence, avec $2{,}5 - 2{,}2 = 0{,}3$ s de marge.
+3. De **A22** : c'est en contrôlant la prise que l'on découvre un carton mal tenu.
 
-**Conclusion.** Le diagramme proposé perd la flèche O4 et charge le robot à environ 101 %. On retient le A0 en quatre boîtes : A4 gère les palettes, et le robot reste chargé à 88 %.
+4. $0{,}85 + 0{,}15 + 0{,}85 + 0{,}35 = 2{,}2$ s, pour $3\,600/1\,440 = 2{,}5$ s disponibles : 0,3 s de marge.
 
-:::
+## Exercice 5 — Juger la proposition d'un stagiaire
+
+**Difficulté : 4/5**
+
+Demain, la ligne fera 24 cartons/min, avec 60 cartons par palette. Un stagiaire propose trois boîtes :
+
+- **A1**, alimenter les cartons, par le convoyeur ;
+- **A2**, saisir, déplacer, constituer la couche et poser les palettes vides, par le robot ;
+- **A3**, évacuer les palettes pleines, par la table de sortie.
+
+Le robot met 20 s pour poser une palette vide. Le bord du diagramme porte I1, I2, C1 à C4, O1, O2, O3 et M1.
+
+1. Quelle flèche manque ?
+2. Calculer le taux de charge du robot.
+3. La proposition marcherait-elle aujourd'hui, à 20 cartons/min et 40 cartons par palette ?
+4. Que répondre au stagiaire ?
+
+**Solution**
+
+1. On compte 10 flèches au lieu de 11 : **O4**, les pertes.
+
+2. Les 20 s se partagent entre 60 cartons : $2{,}2 + 20/60 \approx 2{,}53$ s par carton, pour 2,5 s disponibles. Le taux vaut **101 %** : la ligne prend du retard.
+
+3. Oui : $2{,}2 + 20/40 = 2{,}7$ s pour 3 s, soit 90 %.
+
+4. « Ta solution économise un magasin, et elle marche aujourd'hui. Elle casse dans deux ans, au nouveau format. » On garde quatre boîtes : le magasin pose les palettes, et le robot reste à $2{,}2/2{,}5 = 88$ %.
+
+**À retenir.** Une boîte avec quatre verbes cache souvent une machine trop chargée.
+
+## Exercice 6 — Vingt minutes de panne à la filmeuse
+
+**Difficulté : 4/5**
+
+Après la cellule, la filmeuse traite une palette en 90 s. La table de sortie peut garder 4 palettes pleines. Aujourd'hui, la cellule sort 30 palettes par heure.
+
+1. Calculer le taux de charge de la filmeuse.
+2. Elle tombe en panne 20 min. Au bout de combien de temps la table est-elle pleine ?
+3. Le cariste pose les palettes suivantes au sol. Combien de palettes attendent à la fin de la panne ?
+4. La filmeuse repart à pleine vitesse. En combien de temps rattrape-t-elle le retard ?
+5. Demain, la ligne est plus rapide en cartons. Le rattrapage sera-t-il plus long ?
+
+**Solution**
+
+1. La cellule sort une palette toutes les 120 s : $90/120 = 75$ %.
+
+2. $4 \times 2 = 8$ min. Sans place au sol, la ligne 3 s'arrêterait au bout de 8 min.
+
+3. En 20 min, il arrive $30 \times 20/60 = 10$ palettes.
+
+4. La filmeuse peut faire $3\,600/90 = 40$ palettes par heure, et il en arrive 30. Elle rattrape $40 - 30 = 10$ palettes par heure : il faut **1 h**.
+
+5. Non. Demain, on sort 24 palettes par heure, car chaque palette porte 60 cartons. Le retard serait de 8 palettes, rattrapé à raison de 16 par heure : **30 min**.
+
+**À retenir.** Un taux de charge de 75 % semble confortable. Il faut pourtant trois fois la durée de la panne pour s'en remettre.
+
+## Exercice 7 — Jusqu'où détailler ? (exercice pivot : suites géométriques)
+
+**Difficulté : 5/5**
+
+Le bureau des méthodes a 40 h pour tracer les diagrammes. Un diagramme demande 1 h 30. On suppose que chaque boîte se détaille en $r$ boîtes. Le diagramme A0 est le niveau 1.
+
+1. Combien de diagrammes y a-t-il au niveau 1, au niveau 2 et au niveau 3 ?
+2. Montrer que le nombre total de diagrammes jusqu'au niveau $p$ vaut :
+
+$$S = \frac{r^p - 1}{r - 1}$$
+
+3. Avec $r = 4$, calculer $S$ pour les niveaux 1 à 4.
+4. Jusqu'à quel niveau peut-on aller en 40 h ?
+5. On choisit de détailler **une seule** boîte par niveau. Combien de diagrammes pour aller au niveau 4 ?
+6. Quelle boîte choisir chez AeroRive ?
+
+**Rappel.** [Suites et limites](../../mathematiques/fil-1-linearite/suites-limites.md) : dans une suite géométrique, on passe d'un terme au suivant en multipliant toujours par le même nombre.
+
+**Solution**
+
+1. Un seul diagramme au niveau 1. Il a $r$ boîtes, donc $r$ diagrammes au niveau 2, puis $r^2$ au niveau 3.
+
+2. On écrit la somme, puis la même multipliée par $r$ :
+
+$$S = 1 + r + r^2 + \dots + r^{p-1}$$
+
+$$\text{et} \quad r\,S = r + r^2 + \dots + r^{p-1} + r^p$$
+
+   On soustrait : tous les termes du milieu s'annulent. Il reste $r\,S - S = r^p - 1$, donc $S(r - 1) = r^p - 1$. On divise par $r - 1$, qui n'est pas nul.
+
+3. $S = 1$, puis 5, puis 21, puis 85.
+
+4. 40 h donnent $40/1{,}5 \approx 26$ diagrammes. On s'arrête au **niveau 3** (21 diagrammes). Le niveau 4 demanderait 127 h.
+
+5. **4 diagrammes**, un par niveau : 6 h de travail.
+
+6. La boîte qui pose question. Ici, c'est A2 : le robot est chargé à 88 % demain. A1 et A4 ont de la marge, on ne les détaille pas.
+
+**Décision.** On trace A-0, A0 et A2. Le reste attendra une vraie question.
+
+Ce programme compte les diagrammes et les heures. Remplacez les valeurs par les vôtres :
 
 ```python run
-SECONDS_PER_HOUR = 3600
-MINUTES_PER_HOUR = 60
-CARTONS_PER_MINUTE = 24
-LAYERS_PER_PALLET = 6
-CARTONS_PER_LAYER = 10
-REJECTED_PER_HOUR = 0
-ROBOT_CYCLE_S = 2.2
-PALLET_PLACING_S = 20
-PROPOSED_ARROWS = {"inputs": 2, "controls": 4, "outputs": 3, "mechanisms": 1}
-CONTEXT_ARROWS = 11
-MAX_LOAD = 1
+BOXES_PER_DIAGRAM = 4
+HOURS_PER_DIAGRAM = 1.5
+BUDGET_H = 40
 
-
-def fr(value, digits=2):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-proposed = sum(PROPOSED_ARROWS.values())
-missing = CONTEXT_ARROWS - proposed
-cartons_per_pallet = LAYERS_PER_PALLET * CARTONS_PER_LAYER
-cartons_per_hour = CARTONS_PER_MINUTE * MINUTES_PER_HOUR
-pallets_per_hour = cartons_per_hour / cartons_per_pallet
-balance = pallets_per_hour * cartons_per_pallet + REJECTED_PER_HOUR
-placing_per_carton_s = PALLET_PLACING_S / cartons_per_pallet
-time_with_pallets_s = ROBOT_CYCLE_S + placing_per_carton_s
-available_s = SECONDS_PER_HOUR / cartons_per_hour
-load_with_pallets = time_with_pallets_s / available_s
-load_robot_only = ROBOT_CYCLE_S / available_s
-margin_s = available_s - ROBOT_CYCLE_S
-
-arrows_verdict = "une flèche manque" if missing > 0 else "complet"
-load_verdict = "trop chargé" if load_with_pallets > MAX_LOAD else "tient"
-print(f"Flèches : {proposed} sur {CONTEXT_ARROWS} -> {arrows_verdict}")
-print(f"Bilan : {fr(pallets_per_hour, 0)} x {cartons_per_pallet} "
-      f"+ {REJECTED_PER_HOUR} = {fr(balance, 0)} cartons/h")
-print(f"Robot avec palettes : {fr(time_with_pallets_s, 3)} s, "
-      f"rho = {fr(load_with_pallets, 3)} -> {load_verdict}")
-print(f"Robot seul : rho = {fr(load_robot_only)}, marge {fr(margin_s, 1)} s")
+total = 0
+for level in range(1, 5):
+    total += BOXES_PER_DIAGRAM ** (level - 1)
+    hours = total * HOURS_PER_DIAGRAM
+    verdict = "possible" if hours <= BUDGET_H else "trop long"
+    line = f"niveau {level}, total {total} : {hours:g} h, {verdict}"
+    print(line.replace(".", ","))
 ```
+
+![Exercice 7 : nombre total de diagrammes selon le niveau ; 1, 5, 21 puis 85 si l'on détaille tout, 1, 2, 3 puis 4 si l'on détaille une seule boîte ; le budget s'arrête à 26 diagrammes](img/sadt-ex-detail.svg)
+
+**Sur le graphe.**
+
+- **Barres orange.** Tout détailler : chaque niveau multiplie le travail par 4 environ.
+- **Barres vertes.** Une seule boîte par niveau : un diagramme de plus à chaque fois.
+- **Interprétation.** Le détail coûte cher quand on l'applique partout, et presque rien quand on sait ce que l'on cherche.
 
 # Ce qu'il faut retenir
 
-- La méthode SADT et sa forme normalisée IDEF0 décrivent un système par ses activités : un verbe à l'infinitif suivi d'une matière d'œuvre, dans une boîte.
+## Cinq questions pour vérifier
 
-- Chaque côté de la boîte a un rôle : entrée à gauche, sorties à droite, contrôles W, C, R, E en haut, support en bas.
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- Le diagramme A-0 fixe le contexte ; le diagramme A0 le détaille en 3 à 6 boîtes A1, A2…, placées en escalier.
+1. De quel côté de la boîte dessine-t-on l'opérateur qui réalise l'activité ?
+2. L'activité lit une recette sans la changer. De quel côté arrive la recette ?
+3. Le diagramme A-0 porte 9 flèches. Combien le bord du diagramme A0 doit-il en porter ?
+4. Il arrive 1 800 pièces par heure. De combien de secondes dispose-t-on par pièce ?
+5. Un robot est chargé à 101 %. La ligne tient-elle la cadence ? Répondez par oui ou non et justifiez.
 
-- Les flèches frontières et la matière d'œuvre se conservent d'un niveau à l'autre.
+**Solution**
 
-  - $\boldsymbol{N = n_I + n_C + n_O + n_M}$
+1. **En bas.** C'est le support. À revoir : [Règle 1](#regle-1-donner-un-role-a-chaque-cote-de-la-boite).
+2. **En haut.** C'est un contrôle. À revoir : [Règle 1](#regle-1-donner-un-role-a-chaque-cote-de-la-boite).
+3. **9.** Les flèches se conservent. À revoir : [Règle 4](#regle-4-retrouver-les-memes-fleches-a-chaque-niveau).
+4. **2 s.** $3\,600/1\,800 = 2$. À revoir : [Règle 5](#regle-5-donner-un-temps-a-chaque-boite).
+5. **Non.** Il lui faut plus de temps qu'il n'en a, et le retard grandit. À revoir : [Règle 5](#regle-5-donner-un-temps-a-chaque-boite).
 
+## L'essentiel
+
+- Une boîte = un verbe et une matière. La machine est dessous.
+- À gauche ce qui est transformé, en haut ce qui commande, à droite ce qui sort, en bas qui travaille.
+- Les flèches du bord se retrouvent à chaque niveau.
+- Rien ne disparaît :
   - $\boldsymbol{Q_c = Q_p \times n_c + Q_r}$
-
-- Chaque boîte doit tenir le rythme de la ligne ; les boîtes d'un même support additionnent leurs temps.
-
-  - $\boldsymbol{t_d = \dfrac{3\,600}{Q_c}}$
-
+- Chaque support doit suivre le rythme :
   - $\boldsymbol{\rho = \dfrac{t_b}{t_d} \leq 1}$
+- Image mentale : une carte routière. On regarde le pays entier, puis on agrandit seulement la ville où l'on va. Les routes qui touchent le bord restent les mêmes.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Nommer une activité | verbe à l'infinitif + matière d'œuvre | Règle 1 |
-| Placer une flèche | transformée : à gauche ; inchangée : en haut ; système : en bas | Règle 1 |
-| Fixer le contexte | diagramme A-0, une boîte numérotée 0 | Règle 2 |
-| Chiffrer les flèches | $Q_c = c_c \times 60$, $Q_p = Q_c / n_c$ | Règle 2 |
-| Détailler une boîte | 3 à 6 boîtes, en escalier, numéros A1, A21… | Règle 3 |
-| Contrôler un niveau | même $N$ et mêmes codes ICOM que le parent | Règle 4 |
-| Vérifier les débits | $Q_c = Q_p \times n_c + Q_r$ | Règle 4 |
-| Juger une boîte trop chargée | $\rho = t_b / t_d \leq 1$ | Règle 5 |
+| Nommer une boîte | verbe à l'infinitif + matière | Règle 1 |
+| Placer une flèche | transformé : gauche ; lu ou consommé comme énergie : haut ; résultat : droite ; qui travaille : bas | Règle 1 |
+| Commencer une étude | une seule boîte, A-0, avec son but et son point de vue | Règle 2 |
+| Détailler une boîte | de 3 à 6 boîtes, numérotées A1, puis A11 | Règle 3 |
+| Vérifier un niveau | mêmes codes au bord que la boîte du dessus | Règle 4 |
+| Chercher une perte | entré = sorti + écarté + encore dedans | Règle 4, piège 5 |
+| Trouver la boîte trop chargée | temps du support ÷ (3 600 ÷ débit horaire) ; plus de 1 : trop chargé | Règle 5 |
+| Calculer un rattrapage | retard ÷ (débit possible − débit d'arrivée) | Exercice 6 |
+| Arrêter le détail | détailler seulement la boîte qui pose une question | Exercice 7 |
 
 # Ressources et liens
 
-- [SADT : actigramme et diagramme A-0](https://www.youtube.com/results?search_query=SADT+actigramme+A-0)
-- [IDEF0 : modélisation des activités](https://www.youtube.com/results?search_query=IDEF0+mod%C3%A9lisation+activit%C3%A9s)
+## Sources du cours
+
+- [*Integration Definition for Function Modeling (IDEF0)*, FIPS 183, NIST, 1993 (PDF, en anglais)](https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub183.pdf) : quatre côtés, diagramme A-0, 3 à 6 boîtes. Publication retirée en 2008.
+
+## Vidéos et liens
+
+- [Vidéos : SADT, actigramme et diagramme A-0 (YouTube)](https://www.youtube.com/results?search_query=SADT+actigramme+A-0)
 - [`IEEE Std 1320.1-1998`, langage de modélisation fonctionnelle IDEF0 (IEEE)](https://standards.ieee.org/ieee/1320.1/2003)
-- [Publication FIPS 183, Integration Definition for Function Modeling, retirée en 2008, NIST (National Institute of Standards and Technology)](https://nvlpubs.nist.gov/nistpubs/Legacy/FIPS/fipspub183.pdf)

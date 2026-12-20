@@ -1,1 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1111" height="608" viewBox="0 0 1111 608" role="img" font-family="Segoe UI, Arial, sans-serif"><title>Planning du projet : 4 phases, 10 semaines, marge 2 semaines sur 12</title><desc>Diagramme de Gantt : étude 2 sem, conception 3 sem, prototype 3 sem, recette 2 sem</desc><rect x="0" y="0" width="1111" height="608" fill="#ffffff" stroke="none" /><line x1="330.0" y1="480.0" x2="1030.0" y2="480.0" stroke="#64748b" stroke-width="1.5" /><line x1="330.0" y1="474.0" x2="330.0" y2="486.0" stroke="#64748b" stroke-width="1.2" /><line x1="446.7" y1="474.0" x2="446.7" y2="486.0" stroke="#64748b" stroke-width="1.2" /><line x1="563.3" y1="474.0" x2="563.3" y2="486.0" stroke="#64748b" stroke-width="1.2" /><line x1="680.0" y1="474.0" x2="680.0" y2="486.0" stroke="#64748b" stroke-width="1.2" /><line x1="796.7" y1="474.0" x2="796.7" y2="486.0" stroke="#64748b" stroke-width="1.2" /><line x1="913.3" y1="474.0" x2="913.3" y2="486.0" stroke="#64748b" stroke-width="1.2" /><line x1="1030.0" y1="474.0" x2="1030.0" y2="486.0" stroke="#64748b" stroke-width="1.2" /><line x1="330.0" y1="200.0" x2="446.7" y2="200.0" stroke="#64748b" stroke-width="14.0" /><line x1="446.7" y1="270.0" x2="621.7" y2="270.0" stroke="#64748b" stroke-width="14.0" /><line x1="621.7" y1="340.0" x2="796.7" y2="340.0" stroke="#64748b" stroke-width="14.0" /><line x1="796.7" y1="410.0" x2="913.3" y2="410.0" stroke="#64748b" stroke-width="14.0" /><line x1="1030.0" y1="180.0" x2="1030.0" y2="486.0" stroke="#64748b" stroke-width="1.4" stroke-dasharray="6 4" /><text x="550.0" y="100.0" font-size="17" fill="#1f2937" text-anchor="middle">Planning du projet : 4 phases, 10 semaines, marge 2 semaines sur 12</text><text x="330.0" y="506.0" font-size="12" fill="#374151" text-anchor="middle">0</text><text x="446.7" y="506.0" font-size="12" fill="#374151" text-anchor="middle">2</text><text x="563.3" y="506.0" font-size="12" fill="#374151" text-anchor="middle">4</text><text x="680.0" y="506.0" font-size="12" fill="#374151" text-anchor="middle">6</text><text x="796.7" y="506.0" font-size="12" fill="#374151" text-anchor="middle">8</text><text x="913.3" y="506.0" font-size="12" fill="#374151" text-anchor="middle">10</text><text x="1030.0" y="506.0" font-size="12" fill="#374151" text-anchor="middle">12</text><text x="1030.0" y="532.0" font-size="12" fill="#6b7280" text-anchor="end">semaines</text><text x="318.0" y="205.0" font-size="13" fill="#1f2937" text-anchor="end">Étude (CdCF)</text><text x="388.3" y="186.0" font-size="12" fill="#7c3aed" text-anchor="middle">2 sem</text><text x="318.0" y="275.0" font-size="13" fill="#1f2937" text-anchor="end">Conception + maquette</text><text x="534.2" y="256.0" font-size="12" fill="#7c3aed" text-anchor="middle">3 sem</text><text x="318.0" y="345.0" font-size="13" fill="#1f2937" text-anchor="end">Prototype</text><text x="709.2" y="326.0" font-size="12" fill="#7c3aed" text-anchor="middle">3 sem</text><text x="318.0" y="415.0" font-size="13" fill="#1f2937" text-anchor="end">Essais de recette</text><text x="855.0" y="396.0" font-size="12" fill="#7c3aed" text-anchor="middle">2 sem</text><text x="1020.0" y="166.0" font-size="12" fill="#dc2626" text-anchor="end">fin du trimestre (12 sem) ; marge = 2 sem</text><!-- id: Marklhor-RES-TEC-3EM-031 --></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" font-family="Arial, Helvetica, sans-serif">
+  <title>Planning de la cellule de palettisation</title>
+  <rect x="4" y="4" width="912" height="372" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Planning de la cellule de palettisation</text>
+  <defs><pattern id="reserve" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><rect width="3" height="8" fill="#6b7280"/></pattern></defs>
+  <polyline points="270.0,70.0 270.0,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="270.0" y="330.0" font-size="13" fill="#6b7280" text-anchor="middle">0</text>
+  <polyline points="317.6,70.0 317.6,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="317.6" y="330.0" font-size="13" fill="#6b7280" text-anchor="middle">1</text>
+  <polyline points="365.2,70.0 365.2,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="365.2" y="330.0" font-size="13" fill="#6b7280" text-anchor="middle">2</text>
+  <polyline points="412.9,70.0 412.9,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="412.9" y="330.0" font-size="13" fill="#6b7280" text-anchor="middle">3</text>
+  <polyline points="460.5,70.0 460.5,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="460.5" y="330.0" font-size="13" fill="#6b7280" text-anchor="middle">4</text>
+  <polyline points="508.1,70.0 508.1,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="508.1" y="330.0" font-size="13" fill="#6b7280" text-anchor="middle">5</text>
+  <polyline points="555.7,70.0 555.7,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="555.7" y="330.0" font-size="13" fill="#6b7280" text-anchor="middle">6</text>
+  <polyline points="603.3,70.0 603.3,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="603.3" y="330.0" font-size="13" fill="#6b7280" text-anchor="middle">7</text>
+  <polyline points="651.0,70.0 651.0,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="651.0" y="330.0" font-size="13" fill="#6b7280" text-anchor="middle">8</text>
+  <polyline points="698.6,70.0 698.6,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="698.6" y="330.0" font-size="13" fill="#6b7280" text-anchor="middle">9</text>
+  <polyline points="746.2,70.0 746.2,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="746.2" y="330.0" font-size="13" fill="#6b7280" text-anchor="middle">10</text>
+  <polyline points="793.8,70.0 793.8,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="793.8" y="330.0" font-size="13" fill="#6b7280" text-anchor="middle">11</text>
+  <polyline points="841.4,70.0 841.4,310.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="841.4" y="330.0" font-size="13" fill="#6b7280" text-anchor="middle">12</text>
+  <text x="255.0" y="100.0" font-size="14" fill="#1f2937" text-anchor="end">A. Cahier des charges</text>
+  <rect x="270.0" y="78.0" width="95.2" height="32.0" fill="#ea580c" rx="4"/>
+  <text x="317.6" y="99.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+  <text x="255.0" y="146.0" font-size="14" fill="#1f2937" text-anchor="end">B. Dessins et maquette</text>
+  <rect x="365.2" y="124.0" width="142.9" height="32.0" fill="#2563eb" rx="4"/>
+  <text x="436.7" y="145.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+  <rect x="508.1" y="124.0" width="47.6" height="32.0" fill="url(#reserve)" stroke="#6b7280" stroke-width="1.5"/>
+  <text x="563.7" y="145.0" font-size="13.5" fill="#6b7280" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">réserve : 1</text>
+  <text x="255.0" y="192.0" font-size="14" fill="#1f2937" text-anchor="end">C. Commande du robot</text>
+  <rect x="365.2" y="170.0" width="190.5" height="32.0" fill="#ea580c" rx="4"/>
+  <text x="460.5" y="191.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+  <text x="255.0" y="238.0" font-size="14" fill="#1f2937" text-anchor="end">D. Montage</text>
+  <rect x="555.7" y="216.0" width="142.9" height="32.0" fill="#ea580c" rx="4"/>
+  <text x="627.1" y="237.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+  <text x="255.0" y="284.0" font-size="14" fill="#1f2937" text-anchor="end">E. Essais</text>
+  <rect x="698.6" y="262.0" width="47.6" height="32.0" fill="#ea580c" rx="4"/>
+  <text x="722.4" y="283.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+  <polyline points="841.4,62.0 841.4,310.0" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="833.4" y="62.0" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">limite : 12 semaines</text>
+  <text x="841.4" y="352.0" font-size="13" fill="#6b7280" text-anchor="end">semaines</text>
+</svg>

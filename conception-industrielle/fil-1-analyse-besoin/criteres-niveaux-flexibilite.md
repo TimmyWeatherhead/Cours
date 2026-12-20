@@ -9,8 +9,22 @@ resume: Une fonction de service ne se vérifie que si elle porte des chiffres. O
 ---
 
 > **Fil rouge 1 (analyse fonctionnelle du besoin)** · **Référentiel : norme française (NF) reprenant une norme européenne (EN), NF EN 16271 (expression fonctionnelle du besoin) et NF EN 1325 (vocabulaire du management par la valeur)** · **Vient de** : [Les fonctions de service et leur hiérarchie](fonctions-de-service.md) · **Sert à** : [Le cahier des charges fonctionnel](cahier-des-charges-fonctionnel.md)
-
+>
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Spécifier », niveau 2 « Déterminer le besoin d'un client dans un cas industriel en collaboration » ; composante essentielle « En déterminant les paramètres caractéristiques correspondant au besoin » ; référentiel du métier : NF EN 16271 et NF EN 1325
+
+**À la fin de ce cours, vous saurez :**
+
+- remplacer un mot vague par un critère qui se mesure (exercice 1) ;
+- fixer un niveau, sa limite et sa flexibilité (exercices 2 et 3) ;
+- situer une offre par rapport au niveau demandé (exercice 4) ;
+- comparer des offres sans vous laisser tromper par une moyenne (exercices 5 et 6) ;
+- écrire une exigence de bruit que personne ne peut contester (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les outils](#les-regles-et-les-outils), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
 
@@ -59,11 +73,27 @@ Le mot **fiable** reste trop vague pour une mesure.
 Une durée en minutes se mesure.
 :::
 
+## Quand cette méthode aide, quand elle gêne
+
+| Situation | Les critères chiffrés… | Quoi faire |
+|---|---|---|
+| On compare plusieurs offres | **aident** : toutes sont jugées avec la même règle | écrire les notes avant d'ouvrir les offres |
+| On prépare la réception | **aident** : l'essai est déjà décrit | noter l'instrument à côté du niveau |
+| On ne sait pas encore quelle valeur demander | **gênent** : un nombre inventé écarte de bonnes offres | demander aux fournisseurs ce qu'ils savent faire |
+| On veut tout classer F0 | **gênent** : plus rien ne se négocie, le prix monte | garder F0 pour ce qui arrête la ligne ou met en danger |
+| Une seule offre reste | **gênent** : la note ne compare plus rien | vérifier les limites, une par une |
+
+::: facile
+Les chiffres servent à comparer.
+Un chiffre inventé fait plus de mal que pas de chiffre.
+On demande l'impératif pour très peu de choses.
+:::
+
 # Les règles et les outils
 
-## Règle 1 — Choisir un critère mesurable pour chaque fonction
+## Règle 1 : choisir un critère mesurable
 
-Pour chaque fonction, on se demande : « À quoi verra-t-on, à la réception, qu'elle est remplie ? » La réponse est une grandeur, avec son unité et sa méthode de mesure.
+Cette règle évite une dispute le jour de la livraison. Pour chaque fonction, on se demande : « À quoi verra-t-on, à la réception, qu'elle est remplie ? » La réponse est une grandeur, avec son unité et sa méthode de mesure.
 
 - **Une grandeur, pas un adjectif.** « Rapide » devient une cadence en palettes/h ; « compact » devient une surface au sol en m².
 - **Une seule grandeur par critère.** Si la fonction se juge de deux façons, on écrit deux critères.
@@ -79,9 +109,9 @@ Pour chaque fonction, on se demande : « À quoi verra-t-on, à la réception, q
 - **Case orange.** La classe de flexibilité F0 : le niveau est impératif.
 - **Interprétation.** La fonction ne change pas ; on lui ajoute de quoi la vérifier et la négocier.
 
-## Règle 2 — Fixer le niveau et sa limite d'acceptation
+## Règle 2 : fixer le niveau et sa limite
 
-Le niveau se déduit de la production, comme dans le [premier cours du fil](besoin-bete-a-cornes.md). Il dit aussi le sens de l'exigence : **minimum** (« au moins », pour une cadence) ou **maximum** (« au plus », pour une durée ou une surface).
+Cette règle évite de refuser une bonne machine pour un écart sans importance. Le niveau se déduit de la production, comme dans le [premier cours du fil](besoin-bete-a-cornes.md). Il dit aussi le sens de l'exigence : **minimum** (« au moins », pour une cadence) ou **maximum** (« au plus », pour une durée ou une surface).
 
 La hauteur de la palette chargée en donne un exemple. Elle vaut la hauteur de la palette vide plus celle des couches de cartons :
 
@@ -92,15 +122,14 @@ Ici $h_p$ est la hauteur de la palette EUR, $n$ le nombre de couches et $h_c$ la
 **Ce que cela représente.**
 
 - **Données.** $h_p = 144$ mm ; format actuel : $n = 5$ couches et $h_c = 200$ mm ; nouveau format : $n = 6$ couches et $h_c = 160$ mm.
-- **Méthode.** On applique la formule aux deux formats : $H = 144 + 5 \times 200$ et $H' = 144 + 6 \times 160$.
-- **Résultat.** $H = 1\,144$ mm et $H' = 1\,104$ mm.
+- **Résultat.** $H = 144 + 5 \times 200 = 1\,144$ mm et $H' = 144 + 6 \times 160 = 1\,104$ mm.
 - **Interprétation.** Les clients et les camions acceptent déjà 1 144 mm : on fixe ce maximum, que le nouveau format respecte avec 40 mm de marge.
 
 La **limite d'acceptation** borne l'écart toléré. Pour un critère maximum, comme le temps de changement de format, elle est au-dessus du niveau. Pour un critère minimum, comme la disponibilité, elle est au-dessous. Quand aucun écart n'est permis, limite et niveau sont égaux. L'intervalle qui va du niveau à la limite s'appelle la **tolérance**.
 
-## Règle 3 — Classer la flexibilité de F0 à F3
+## Règle 3 : classer la flexibilité, de F0 à F3
 
-La flexibilité dit au fournisseur s'il peut proposer moins bien que le niveau. On utilise ici quatre classes, les plus courantes dans les cahiers des charges.
+Cette règle évite de payer cher une exigence dont personne n'a besoin. La flexibilité dit au fournisseur s'il peut proposer moins bien que le niveau. On utilise ici quatre classes, les plus courantes dans les cahiers des charges.
 
 | Classe | Flexibilité | Ce qu'elle dit au fournisseur | Exemple (moyen de palettisation) |
 |---|---|---|---|
@@ -138,9 +167,9 @@ Deux critères du tableau sont nouveaux. La **disponibilité** est la part du te
 
 FC5 a reçu un poids nul au tri croisé, et pourtant son critère de température de fonctionnement est classé F0. Le poids dit l'attention à donner au critère ; la flexibilité dit ce qui se négocie.
 
-## Règle 4 — Mesurer l'écart d'une offre au niveau
+## Règle 4 : situer une offre entre le niveau et la limite
 
-Une offre annonce une valeur $x$ pour chaque critère. On la compare au niveau $x_N$ par l'**écart relatif** :
+Cette règle évite de juger un écart « à l'œil ». Une offre annonce une valeur $x$ pour chaque critère. On la compare au niveau $x_N$ par l'**écart relatif** :
 
 $$e = \frac{x - x_N}{x_N}$$
 
@@ -175,8 +204,7 @@ Le rapport $r$ convient pour un minimum comme pour un maximum. Pour la disponibi
 **Ce que cela représente.**
 
 - **Données.** Temps de changement de format : niveau $x_N = 15$ min, limite $x_L = 20$ min ; l'offre P annonce $x = 17$ min.
-- **Méthode.** $e = \dfrac{17 - 15}{15} \approx 0{,}133$ et $e_L = \dfrac{20 - 15}{15} \approx 0{,}333$, donc $r = \dfrac{17 - 15}{20 - 15}$.
-- **Résultat.** $r = 0{,}4$ : l'offre est 13,3 % au-dessus du niveau et consomme 40 % de la tolérance.
+- **Résultat.** $r = (17 - 15)/(20 - 15) = 0{,}4$ : l'offre consomme 40 % de la tolérance.
 - **Interprétation.** L'offre est acceptable, mais pas au niveau visé : elle perdra des points à la notation.
 
 ![Fenêtre de tolérance du temps de changement de format : niveau 15 minutes, limite d'acceptation 20 minutes ; note 4 jusqu'à 15 min, note 3 jusqu'à 16,7 min, note 2 jusqu'à 18,3 min, note 1 jusqu'à 20 min, note 0 au-delà ; offre P à 17 min (note 2) et offre à 16 min (note 3)](img/cr-fenetre.svg)
@@ -189,9 +217,9 @@ Le rapport $r$ convient pour un minimum comme pour un maximum. Pour la disponibi
 - **Points violets.** L'offre P, à 17 min, tombe dans la bande cyan (note 2) ; une offre à 16 min tomberait dans la bande bleue (note 3).
 - **Interprétation.** La largeur de la fenêtre traduit la flexibilité : en F0, elle est nulle.
 
-## Règle 5 — Noter chaque critère, puis pondérer
+## Règle 5 : noter chaque critère, puis pondérer
 
-AeroRive note chaque critère sur 4, à partir de $r$. C'est une règle d'entreprise, fixée avant d'ouvrir les offres.
+Cette règle évite de choisir l'offre du fournisseur le plus sympathique. AeroRive note chaque critère sur 4, à partir de $r$. C'est une règle d'entreprise, fixée avant d'ouvrir les offres.
 
 | Position de l'offre | Note $n_i$ |
 |---|---|
@@ -213,11 +241,10 @@ La satisfaction $S$ va de 0 à 1. C'est le numérateur de la valeur $V = S / C$ 
 **Ce que cela représente.**
 
 - **Données.** Deux critères pesant $w_1 = 0{,}6$ et $w_2 = 0{,}4$, notés $n_1 = 4$ et $n_2 = 2$.
-- **Méthode.** On somme les produits poids × note : $N = 0{,}6 \times 4 + 0{,}4 \times 2$.
-- **Résultat.** $N = 3{,}2$ et $S = 3{,}2 / 4 = 0{,}8$.
+- **Résultat.** $N = 0{,}6 \times 4 + 0{,}4 \times 2 = 3{,}2$ et $S = 3{,}2 / 4 = 0{,}8$.
 - **Interprétation.** L'offre satisfait le besoin à 80 % au sens de cette grille ; ce chiffre ne vaut que pour comparer des offres notées de la même façon.
 
-## Tableau des symboles et termes
+## Tableau des symboles et des termes
 
 | Terme ou symbole | Signification | Exemple (AeroRive) |
 |---|---|---|
@@ -248,17 +275,13 @@ Ce cours reprend les fonctions et les poids du cours précédent. Il leur ajoute
 
 La notation des offres sert lors de la consultation des fournisseurs, traitée dans [Contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md). Chaque critère deviendra un essai de réception du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md). Un critère F0 manqué est un risque majeur du projet, à suivre dans le registre des [risques](../../management-de-projet/fil-4-pilotage/risques.md).
 
-## Contexte borné DDD : référentiel de critères
+## En conception logicielle : les événements du projet
 
-En conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*), un contexte borné a son propre vocabulaire et son responsable. Le cours sur [les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) détaille cette idée. Ce module reçoit `Fonctions de service priorisées`. Le demandeur reste propriétaire des critères, de leurs unités, valeurs, tolérances, flexibilités, poids et règles de notation.
-
-**Entrée.** `Fonctions de service priorisées`. **Sortie publiée.** `Critères d'acceptation définis`. Le [cahier des charges fonctionnel](cahier-des-charges-fonctionnel.md) (CdCF) approuvé rassemble ensuite cette référence et les réponses des offres.
-
-L'invariant est qu'une valeur attendue, comme la cadence au nouveau format, reste mesurable et liée à une fonction et à une révision du besoin. Toute exigence de classe F0 doit être satisfaite. Une exigence sans règle de décision ni méthode de vérification reste ouverte : on ne peut pas la considérer comme validée.
+En conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*), ce cours reste dans le [contexte](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) **Besoin et consultation**. Il reçoit l'événement `Fonctions de service priorisées`. Il transmet l'événement `Critères d'acceptation définis` : chaque critère, son niveau, sa limite et sa classe.
 
 # Exemple travaillé
 
-AeroRive reçoit une première offre, l'offre P. On la juge sur cinq critères, un par fonction pesée dans l'exercice pivot du cours précédent. Les poids du tri croisé y sont repris tels quels : 35 %, 35 %, 15 %, 10 % et 5 %.
+AeroRive reçoit une première offre, l'offre P. On la juge sur cinq critères, un par fonction pesée dans l'[exercice 5 du cours précédent](fonctions-de-service.md#exercice-5-six-fonctions-a-hierarchiser). Les poids du tri croisé y sont repris tels quels : 35 %, 35 %, 15 %, 10 % et 5 %.
 
 | Critère | Fonction | Niveau | Limite | Classe | Poids $w_i$ | Offre P |
 |---|---|---|---|---|---|---|
@@ -270,9 +293,9 @@ AeroRive reçoit une première offre, l'offre P. On la juge sur cinq critères, 
 
 FC5 pèse 0 % : elle ne change pas la note, mais ses critères F0 restent contrôlés.
 
-**Étape 1 — Contrôler le critère F0.** L'offre annonce 25 palettes/h pour un niveau de 24 : $25 \geq 24$. L'offre n'est pas éliminée et C1 reçoit la note 4.
+**Étape 1, contrôler le critère F0.** L'offre annonce 25 palettes/h pour un niveau de 24 : $25 \geq 24$. L'offre n'est pas éliminée et C1 reçoit la note 4.
 
-**Étape 2 — Calculer $r$ pour les autres critères.** On applique la règle 4, $r_i = (x_i - x_{N,i})/(x_{L,i} - x_{N,i})$, critère par critère :
+**Étape 2, calculer $r$ pour les autres critères.** On applique la règle 4, $r_i = (x_i - x_{N,i})/(x_{L,i} - x_{N,i})$, critère par critère :
 
 $$r_2 = \frac{76{,}5 - 75}{78 - 75} = 0{,}5 \qquad r_3 = \frac{17 - 15}{20 - 15} = 0{,}4$$
 
@@ -280,9 +303,9 @@ Les deux derniers critères donnent :
 
 $$r_4 = \frac{3 - 2}{4 - 2} = 0{,}5 \qquad r_5 = \frac{1{,}5 - 2}{3 - 2} = -0{,}5$$
 
-**Étape 3 — Noter.** La grille de la règle 5 donne $n_2 = 2$, $n_3 = 2$, $n_4 = 2$ et $n_5 = 4$, car $r_5 \leq 0$.
+**Étape 3, noter.** La grille de la règle 5 donne $n_2 = 2$, $n_3 = 2$, $n_4 = 2$ et $n_5 = 4$, car $r_5 \leq 0$.
 
-**Étape 4 — Pondérer.** On somme les produits poids × note :
+**Étape 4, pondérer.** On somme les produits poids × note :
 
 :::: calcul Note globale de l'offre P
 - [2] On applique $N = \sum_i w_i \, n_i$ aux cinq critères :
@@ -300,11 +323,10 @@ $$r_4 = \frac{3 - 2}{4 - 2} = 0{,}5 \qquad r_5 = \frac{1{,}5 - 2}{3 - 2} = -0{,}
 **Ce que cela représente.**
 
 - **Données.** Notes $4$, $2$, $2$, $2$, $4$ ; poids $0{,}35$, $0{,}35$, $0{,}15$, $0{,}10$, $0{,}05$.
-- **Méthode.** $N = \sum w_i n_i$, puis $S = N / 4$.
 - **Résultat.** $N = 2{,}80$ et $S = 2{,}80 / 4 = 0{,}70$.
 - **Interprétation.** L'offre P est recevable ; son point faible est le bruit, sur un critère qui pèse 35 % : c'est le premier sujet à négocier.
 
-On vérifie le calcul en Python :
+Ce programme note une offre. Remplacez les niveaux, les limites et l'offre par les vôtres :
 
 ```python run
 WEIGHTS = [0.35, 0.35, 0.15, 0.10, 0.05]
@@ -316,7 +338,6 @@ NOTE_MAX = 4
 # (upper bound of r, note), rule 5
 NOTE_GRID = [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]
 
-
 def grade(value, level, limit, is_minimum):
     """Return the 0-4 note, or None when a rigid (F0) criterion is missed."""
     if limit == level:
@@ -327,7 +348,6 @@ def grade(value, level, limit, is_minimum):
         if ratio <= bound:
             return note
     return 0
-
 
 criteria = zip(OFFER_P, LEVELS, LIMITS, IS_MINIMUM)
 notes = [grade(*criterion) for criterion in criteria]
@@ -344,392 +364,355 @@ else:
 
 # Pièges classiques
 
-> **Piège classique** : écrire un critère qui ne se mesure pas. « Machine facile à nettoyer » ou « fonctionnement fiable » ne disent ni la grandeur, ni l'unité, ni la méthode.
+> **Piège classique** : écrire un critère qui ne se mesure pas.
 >
-> À la réception, le fournisseur dira que la machine est facile à nettoyer, et l'atelier dira le contraire. Personne ne peut trancher.
+> **Copie fautive.** « La machine sera fiable et facile à nettoyer. »
 >
-> Moyen de détection : pour chaque critère, écrire l'instrument et le mode opératoire de l'essai de réception ; si l'on n'y arrive pas, le critère est à réécrire.
+> **Diagnostic.** Avec quel instrument le vérifie-t-on le jour de la réception ? Aucun.
+>
+> **Correction.** « Disponibilité d'au moins 95 % sur 10 jours » et « nettoyage en 20 min au plus, au chronomètre ».
 
-> **Piège n°2** : additionner les notes sans regarder les critères F0. Une offre peut obtenir la meilleure note globale et manquer la cadence imposée.
+> **Piège n°2** : additionner les notes avant de regarder les critères F0.
 >
-> La moyenne pondérée efface ce défaut : un 0 sur un critère pesant 0,35 se compense par de bonnes notes ailleurs. La machine achetée ne tiendrait pourtant pas la ligne.
+> **Copie fautive.** « L'offre A a 2,60 et l'offre B a 2,45, donc on achète A. »
 >
-> Moyen de détection : contrôler les critères F0 avant tout calcul de note, et rayer les offres qui en manquent un.
+> **Diagnostic.** L'offre A manque la cadence imposée. La moyenne a caché ce défaut.
+>
+> **Correction.** On contrôle d'abord les F0. Une offre qui en manque un sort de la comparaison.
 
-> **Piège n°3** : se tromper de sens d'exigence. Une disponibilité doit être la plus haute possible, un temps de nettoyage le plus court possible.
+> **Piège n°3** : se tromper de sens.
 >
-> Avec l'écart relatif $e$ seul, une offre à 94 % de disponibilité donne $e < 0$, que l'on prend vite pour un bon signe. Or l'offre manque le niveau.
+> **Copie fautive.** « Disponibilité : 94 % pour 95 % demandés. L'écart est négatif, donc c'est mieux. »
 >
-> Moyen de détection : utiliser $r = (x - x_N)/(x_L - x_N)$, qui tient compte du sens, et vérifier qu'une offre meilleure que le niveau donne bien $r \leq 0$.
+> **Diagnostic.** Une disponibilité se veut haute. Un écart négatif est ici un manque.
+>
+> **Correction.** On utilise $r$, qui tient compte du sens : $r = (94 - 95)/(93 - 95) = 0{,}5$. L'offre consomme la moitié de la tolérance.
+
+> **Piège n°4** : oublier les conditions de la mesure.
+>
+> **Copie fautive.** « Niveau sonore de 75 dB(A) au plus. »
+>
+> **Diagnostic.** Machine seule, ou avec le reste de l'atelier ? À vide, ou en production ? Chacun choisira ce qui l'arrange.
+>
+> **Correction.** « 75 dB(A) au plus, au poste de l'opérateur, machine en production, tout le reste de l'atelier arrêté. »
+
+> **Piège n°5** : écrire la règle de notation après avoir lu les offres.
+>
+> **Copie fautive.** Le fournisseur préféré est second. On augmente le poids du critère où il est bon.
+>
+> **Diagnostic.** La grille ne compare plus, elle justifie un choix déjà fait.
+>
+> **Correction.** Les niveaux, les limites, les poids et la grille de notes sont datés **avant** l'ouverture des offres.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Situer une offre dans la tolérance
+## Exercice 1 — Remplacer les mots vagues
 
-Le fournisseur Q annonce, pour le moyen de palettisation : un changement de format en 16 min, une disponibilité de 93,5 % et un encombrement de 30 m². Les niveaux et limites sont ceux du tableau de la règle 3.
+**Difficulté : 1/5**
 
-1. Calculez l'écart relatif $e$ de chaque valeur au niveau.
-2. Calculez $r$ et dites si chaque valeur respecte la limite d'acceptation.
-3. Notez chaque critère sur 4.
+Voici cinq souhaits de l'atelier pour un chariot qui transporte des bacs :
+
+- **a.** « Il doit être léger à pousser. »
+- **b.** « Il doit porter 150 kg. »
+- **c.** « Il doit être maniable. »
+- **d.** « Il doit être solide. »
+- **e.** « Il doit être beau. »
+
+1. Quel souhait est déjà un critère avec son niveau ?
+2. Proposer, pour a, c et d, une grandeur et un moyen de la mesurer.
+3. Que faire de e ?
 
 **Solution**
 
-Changement de format : $e = 1/15 \approx 6{,}7\,\%$ et $r = 0{,}2$, note 3. Disponibilité : $e = -1{,}5/95 \approx -1{,}6\,\%$ et $r = 0{,}75$, note 1.
+1. Le souhait **b**. Il manque seulement le sens : « au moins 150 kg ».
 
-Encombrement : $e = 5/25 = 20\,\%$ et $r = 1$, note 1. L'offre est exactement à la limite, qui est acceptée. Les trois valeurs respectent leur limite d'acceptation.
+2. Par exemple :
 
-::: demonstration
+| Souhait | Grandeur | Moyen de mesure |
+|---|---|---|
+| a. léger à pousser | effort pour démarrer, en newtons, chariot chargé | dynamomètre |
+| c. maniable | largeur de couloir pour faire demi-tour, en mètres | mètre ruban |
+| d. solide | nombre de passages sur un seuil de 10 mm sans casse | comptage |
 
-**Données.** Changement de format : $x = 16$ min, $x_N = 15$ min, $x_L = 20$ min. Disponibilité : $x = 93{,}5\,\%$, $x_N = 95\,\%$, $x_L = 93\,\%$. Encombrement : $x = 30$ m², $x_N = 25$ m², $x_L = 30$ m².
+3. C'est une fonction d'estime. On ne la mesure pas avec un instrument : on interroge les utilisateurs, ou on la retire.
 
-**On cherche.** Pour chaque critère, $e$, $r$ et la note.
+## Exercice 2 — Au moins ou au plus ?
 
-**Raisonnement.** Démonstration directe : on applique les formules de la règle 4, puis la grille de la règle 5.
+**Difficulté : 2/5**
 
-**Étape 1, les formules.** L'écart relatif s'écrit :
+Voici quatre critères d'une pompe de chantier.
 
-$$e = \frac{x - x_N}{x_N}$$
+| Critère | Niveau | Limite |
+|---|---|---|
+| débit | 12 m³/h | 11 m³/h |
+| masse | 25 kg | 28 kg |
+| autonomie | 8 h | 8 h |
+| bruit | 70 dB(A) | 66 dB(A) |
 
-La part de tolérance consommée, établie à la règle 4, vaut $r = (x - x_N)/(x_L - x_N)$, avec $x_L \neq x_N$ pour ces trois critères.
+1. Pour chaque critère, dire si le niveau est un minimum ou un maximum.
+2. Une ligne contient une erreur. Laquelle ?
+3. Quel critère est de classe F0 ? Comment le voit-on ?
 
-**Étape 2, changement de format.** Application numérique :
+**Solution**
 
-$$e = \frac{16 - 15}{15} \approx 0{,}067$$
+1. Débit et autonomie : des minimums, « au moins ». Masse et bruit : des maximums, « au plus ».
 
-On calcule ensuite la part de tolérance consommée :
+2. Le **bruit**. La limite doit être moins bonne que le niveau, donc plus bruyante. Les deux valeurs sont inversées : niveau 66 dB(A), limite 70 dB(A).
 
-$$r = \frac{16 - 15}{20 - 15} = 0{,}2$$
+3. L'**autonomie** : la limite est égale au niveau, donc aucun écart n'est permis.
 
-Or $0 < 0{,}2 \leq 1/3$, donc la note vaut 3.
+**À retenir.** Minimum : la limite est au-dessous du niveau. Maximum : elle est au-dessus.
 
-**Étape 3, disponibilité.** Application numérique :
+## Exercice 3 — Une feuille entre les couches
 
-$$e = \frac{93{,}5 - 95}{95} \approx -0{,}016$$
+**Difficulté : 2/5**
 
-Le niveau est un minimum, donc l'écart négatif est un manque. Le rapport tient compte du sens :
+Un fournisseur propose de poser une feuille de 3 mm entre deux couches de cartons, pour stabiliser la palette. La hauteur de la palette chargée est un critère F0 : 1 144 mm au plus. La palette vide mesure 144 mm.
 
-$$r = \frac{93{,}5 - 95}{93 - 95} = 0{,}75$$
-
-Or $2/3 < 0{,}75 \leq 1$, donc la note vaut 1.
-
-**Étape 4, encombrement.** Application numérique :
-
-$$e = \frac{30 - 25}{25} = 0{,}20$$
-
-La valeur annoncée est égale à la limite :
-
-$$r = \frac{30 - 25}{30 - 25} = 1$$
-
-Or $r \leq 1$, donc l'offre respecte la limite, avec la note 1.
-
-**Conclusion.** Les trois valeurs respectent leur limite d'acceptation ; les notes valent 3 pour le changement de format, 1 pour la disponibilité et 1 pour l'encombrement.
-
-:::
-
-```python run
-CRITERIA = [
-    ("changement de format", 16, 15, 20),
-    ("disponibilité", 93.5, 95, 93),
-    ("encombrement", 30, 25, 30),
-]
-
-
-# (upper bound of r, note), rule 5
-NOTE_GRID = [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]
-PERCENT = 100
-
-
-def note_from_ratio(ratio):
-    """Grid of rule 5: 4, 3, 2, 1 inside the tolerance, 0 beyond the limit."""
-    for bound, note in NOTE_GRID:
-        if ratio <= bound:
-            return note
-    return 0
-
-
-for name, value, level, limit in CRITERIA:
-    gap = (value - level) / level
-    ratio = (value - level) / (limit - level)
-    status = "dans la limite" if ratio <= 1 else "hors limite"
-    note = note_from_ratio(ratio)
-    line = (f"{name} : e = {gap * PERCENT:.1f} %, r = {ratio:.2f}, "
-            f"{status}, note {note}")
-    print(line.replace(".", ","))
-```
-
-## Exercice 2 — Un critère F0 et une feuille intercalaire
-
-Un fournisseur propose de poser une feuille intercalaire de 3 mm entre deux couches de cartons, pour stabiliser la palette. La hauteur de palette chargée est un critère F0 : niveau et limite valent 1 144 mm. La palette EUR mesure 144 mm.
-
-1. Calculez la hauteur de la palette chargée au format actuel (5 couches de 200 mm) et au nouveau format (6 couches de 160 mm), avec les intercalaires.
+1. Calculer la hauteur au format actuel (5 couches de 200 mm) et au nouveau format (6 couches de 160 mm).
 2. La proposition est-elle acceptable ?
-3. L'atelier demande aussi une machine « facile à nettoyer ». Réécrivez ce souhait en critère caractérisé.
+3. Que peut proposer le fournisseur ?
 
 **Solution**
 
-Entre $n$ couches, il y a $n - 1$ intercalaires. Au format actuel, $H = 144 + 5 \times 200 + 4 \times 3 = 1\,156$ mm ; au nouveau format, $H' = 144 + 6 \times 160 + 5 \times 3 = 1\,119$ mm.
+1. Entre $n$ couches, il y a $n - 1$ feuilles. Format actuel : $144 + 5 \times 200 + 4 \times 3 = 1\,156$ mm. Nouveau format : $144 + 6 \times 160 + 5 \times 3 = 1\,119$ mm.
 
-Le format actuel dépasse 1 144 mm de 12 mm. Le critère est F0 : la proposition est refusée telle quelle. Le fournisseur peut garder les intercalaires pour le seul nouveau format, qui laisse 25 mm de marge.
+2. Non. Le format actuel dépasse de 12 mm, et un critère F0 ne se négocie pas.
 
-Le souhait devient : critère « temps de nettoyage par poste, mesuré au chronomètre par l'opérateur » ; niveau ≤ 20 min ; limite 30 min ; classe F2.
+3. Il peut garder les feuilles pour le nouveau format, qui laisse 25 mm. Pour le format actuel, il doit stabiliser la palette autrement.
 
-::: demonstration
+**Attention.** Compter 5 feuilles pour 5 couches est l'erreur habituelle : il n'y a rien à poser au-dessus de la dernière.
 
-**Données.** $h_p = 144$ mm, $h_i = 3$ mm par intercalaire ; format actuel : $n = 5$, $h_c = 200$ mm ; nouveau format : $n' = 6$, $h'_c = 160$ mm ; niveau et limite : $1\,144$ mm, classe F0.
+## Exercice 4 — Situer une offre dans la tolérance
 
-**On cherche.** Les hauteurs $H$ et $H'$, puis la décision.
+**Difficulté : 3/5**
 
-**Raisonnement.** Démonstration directe : on établit la formule de la hauteur, on l'applique aux deux formats, puis on compare au niveau F0.
+Le fournisseur Q annonce un changement de format en 16 min, une disponibilité de 93,5 % et un encombrement de 30 m². Les niveaux et les limites sont ceux de la règle 3.
 
-**Étape 1, la formule.** Une pile de $n$ couches compte $n - 1$ séparations entre couches, donc $n - 1$ intercalaires :
+1. Calculer $r$ pour chaque critère.
+2. Chaque valeur respecte-t-elle sa limite ?
+3. Noter chaque critère sur 4.
 
-$$H = h_p + n \times h_c + (n - 1) \times h_i$$
+**Solution**
 
-**Étape 2, format actuel.** On remplace les lettres par les valeurs du format actuel :
+| Critère | Calcul de $r$ | $r$ | Note |
+|---|---|---|---|
+| changement de format | $(16 - 15)/(20 - 15)$ | 0,2 | 3 |
+| disponibilité | $(93{,}5 - 95)/(93 - 95)$ | 0,75 | 1 |
+| encombrement | $(30 - 25)/(30 - 25)$ | 1 | 1 |
 
-:::: calcul Hauteur au format actuel
-- [2] Application numérique, avec $n = 5$ :
+Les trois valeurs respectent leur limite, car aucun $r$ ne dépasse 1. L'encombrement est pile à la limite : c'est accepté.
 
-  $$H = 144 + 5 \times 200 + (5 - 1) \times 3$$
+**À retenir.** Il manque 1,5 point de disponibilité, et l'on a déjà perdu trois quarts de la tolérance. Un petit écart peut être grave si la tolérance est étroite.
 
-- [4] Entre 5 couches, il y a $5 - 1 = 4$ intercalaires.
-- [3] Les cartons font $5 \times 200 = 1\,000$ mm et les intercalaires $4 \times 3 = 12$ mm.
-- [4] On additionne les trois hauteurs : $144 + 1\,000 + 12 = 1\,156$.
-- [1] Résultat :
+## Exercice 5 — Choisir entre deux offres
 
-  $$H = 1\,156 \text{ mm}$$
+**Difficulté : 4/5**
 
-::::
-
-**Étape 3, comparaison.** Or $1\,156 > 1\,144$, et le critère est F0, donc la limite est dépassée et l'offre ne peut pas être acceptée ainsi.
-
-**Étape 4, nouveau format.** Application numérique :
-
-$$H' = 144 + 6 \times 160 + 5 \times 3 = 1\,119$$
-
-Ainsi $1\,119 \leq 1\,144$, avec une marge de $1\,144 - 1\,119 = 25$ mm.
-
-**Conclusion.** Avec intercalaires, la palette mesure 1 156 mm au format actuel, hors limite F0 : la proposition est refusée ; au nouveau format, 1 119 mm conviennent.
-
-:::
-
-```python run
-PALLET_HEIGHT_MM = 144
-SHEET_THICKNESS_MM = 3
-HEIGHT_LIMIT_MM = 1144
-FORMATS = [("format actuel", 5, 200), ("nouveau format", 6, 160)]
-
-for name, layers, carton_height in FORMATS:
-    sheets = layers - 1
-    height = (PALLET_HEIGHT_MM + layers * carton_height
-              + sheets * SHEET_THICKNESS_MM)
-    margin = HEIGHT_LIMIT_MM - height
-    if margin >= 0:
-        print(f"{name} : H = {height} mm, marge {margin} mm, conforme")
-    else:
-        print(f"{name} : H = {height} mm, dépassement {-margin} mm, "
-              "hors limite F0")
-```
-
-## Exercice 3 — Choisir entre deux offres (exercice pivot : décision)
-
-AeroRive compare deux offres A et B sur les cinq critères de l'exemple travaillé, avec les mêmes niveaux, limites, classes et poids.
+AeroRive compare deux offres, A et B, avec les critères de l'exemple travaillé.
 
 | Critère | Poids | Offre A | Offre B |
 |---|---|---|---|
-| C1 cadence au nouveau format (F0, ≥ 24 palettes/h) | 0,35 | 22 palettes/h | 26 palettes/h |
-| C2 niveau sonore au poste (F1, ≤ 75 dB(A), limite 78 dB(A)) | 0,35 | 73 dB(A) | 76,5 dB(A) |
-| C3 changement de format (F2, ≤ 15 min, limite 20 min) | 0,15 | 12 min | 19 min |
-| C4 durée de formation (F3, ≤ 2 jours, limite 4 jours) | 0,10 | 2 jours | 5 jours |
-| C5 maintenance préventive (F2, ≤ 2 h, limite 3 h par semaine) | 0,05 | 1 h | 1,5 h |
+| C1 cadence (F0, ≥ 24 palettes/h) | 0,35 | 22 | 26 |
+| C2 niveau sonore (≤ 75 dB(A), limite 78) | 0,35 | 73 | 76,5 |
+| C3 changement de format (≤ 15 min, limite 20) | 0,15 | 12 | 19 |
+| C4 formation (F3, ≤ 2 jours, limite 4) | 0,10 | 2 | 5 |
+| C5 maintenance (≤ 2 h par semaine, limite 3) | 0,05 | 1 | 1,5 |
 
-1. Contrôlez le critère F0 de chaque offre.
-2. Notez chaque critère et calculez la note globale $N$ des deux offres, comme si aucune n'était éliminée.
-3. Quelle offre retenez-vous ? Calculez sa satisfaction $S$.
-4. Le fournisseur B accepte de ramener la formation à 3 jours. Que deviennent $N$ et $S$ ?
+1. Contrôler le critère F0.
+2. Calculer la note globale des deux offres, comme si aucune n'était éliminée.
+3. Quelle offre retenir ?
+4. Le fournisseur B ramène la formation à 3 jours. Que devient sa note ?
 
 **Solution**
 
-L'offre A annonce 22 palettes/h au nouveau format, sous le niveau F0 de 24 : elle est éliminée. Sa note globale, calculée pour comparaison, vaudrait pourtant $N_A = 2{,}60$, plus que celle de B.
+1. A annonce 22 palettes/h pour 24 demandées : **éliminée**. B passe.
 
-L'offre B passe le critère F0. Ses notes valent 4, 2, 1, 0 et 4 ; la formation de 5 jours est hors limite, mais le critère est F3, donc très négociable. Ainsi $N_B = 2{,}45$ et $S_B \approx 0{,}61$.
+2. A obtient 0, 4, 4, 4 et 4, donc $N_A = 4 \times (1 - 0{,}35) = 2{,}60$. Pour B, les valeurs de $r$ sont 0,5 ; 0,8 ; 1,5 et $-0{,}5$. Les notes valent 4, 2, 1, 0 et 4 :
 
-On retient B et l'on négocie la formation. À 3 jours, $r = 0{,}5$ et la note passe à 2 : $N_B = 2{,}65$ et $S_B \approx 0{,}66$.
+$$N_B = 0{,}35 \times 4 + 0{,}35 \times 2 + 0{,}15 \times 1 + 0{,}10 \times 0 + 0{,}05 \times 4 = 2{,}45$$
 
-![Offres A et B face aux niveaux et limites des cinq critères : cadence 22 et 26 palettes/h pour un niveau de 24 (F0) ; niveau sonore 73 et 76,5 dB(A) (niveau 75, limite 78) ; changement de format 12 et 19 min (niveau 15, limite 20) ; formation 2 et 5 jours (niveau 2, limite 4) ; maintenance 1 et 1,5 h par semaine (niveau 2, limite 3)](img/cr-pivot-offres.svg)
+3. **B**, malgré sa note plus basse. La formation dépasse sa limite, mais elle est classée F3 : on négocie.
 
-**Sur le graphe.**
+4. À 3 jours, $r = 0{,}5$ et la note passe de 0 à 2. B gagne $0{,}10 \times 2 = 0{,}20$ et atteint **2,65**, soit une satisfaction de $2{,}65/4 \approx 0{,}66$.
 
-- **Trait vert.** Le niveau de chaque critère ; la bande vert pâle va jusqu'à la limite, en trait rouge pointillé.
-- **Ligne C1.** Le niveau et la limite sont confondus (F0) ; le point bleu de l'offre A, à 22, est à gauche du niveau de 24.
-- **Points orange.** L'offre B reste dans la bande pour C2 et C3, atteint le niveau en C5, mais dépasse la limite de 4 jours en C4.
-- **Points bleus.** Hors C1, l'offre A atteint le niveau ou fait mieux partout.
-- **Interprétation.** A est la meilleure sur quatre critères, mais elle manque le seul qui ne se négocie pas.
-
-![Notes globales pondérées : offre A, 2,60 sur 4 mais éliminée car sa cadence au nouveau format (22 palettes/h) est sous le niveau F0 de 24 ; offre B, 2,45 sur 4, soit une satisfaction de 0,61, retenue sous réserve de négocier la durée de formation](img/cr-pivot-notes.svg)
+![Offres A et B face aux niveaux et limites des cinq critères : cadence 22 et 26 palettes/h pour un niveau de 24 ; niveau sonore 73 et 76,5 dB(A) ; changement de format 12 et 19 min ; formation 2 et 5 jours ; maintenance 1 et 1,5 h par semaine](img/cr-pivot-offres.svg)
 
 **Sur le graphe.**
 
-- **Barre pâle encadrée de rouge.** La note de l'offre A, 2,60, calculée pour comparaison seulement : l'offre est éliminée.
-- **Barre de l'offre B.** Ses contributions 1,40 ; 0,70 ; 0,15 et 0,20 donnent $N_B = 2{,}45$ ; la formation n'apporte rien.
-- **Segment violet.** La cadence apporte 1,40 à B et rien à A : c'est la part que A ne peut pas offrir.
-- **Interprétation.** Un critère F0 manqué élimine l'offre, quelle que soit sa note globale.
+- **Bande vert pâle.** Elle va du niveau à la limite : c'est la tolérance.
+- **Ligne C1.** Pas de bande, car le critère est F0. Le point bleu est du mauvais côté.
+- **Interprétation.** A est meilleure sur quatre critères, et elle manque le seul qui ne se négocie pas.
 
-::: demonstration
+![Notes globales pondérées : offre A, 2,60 sur 4 mais éliminée ; offre B, 2,45 sur 4, retenue](img/cr-pivot-notes.svg)
 
-**Données.** Poids $w = (0{,}35\,;\,0{,}35\,;\,0{,}15\,;\,0{,}10\,;\,0{,}05)$ ; offre A : $(22\,;\,73\,;\,12\,;\,2\,;\,1)$ ; offre B : $(26\,;\,76{,}5\,;\,19\,;\,5\,;\,1{,}5)$ ; niveaux et limites du tableau.
+**Sur le graphe.**
 
-**On cherche.** L'offre à retenir, sa note globale $N$ et sa satisfaction $S$.
+- **Barre pâle.** La note de A, calculée seulement pour comparer.
+- **Segment violet.** La cadence apporte 1,40 à B et rien à A.
+- **Interprétation.** Une bonne moyenne peut cacher une machine qui ne tient pas la ligne.
 
-**Raisonnement.** Raisonnement par disjonction de cas : on sépare les offres qui manquent le critère F0 de celles qui le passent, puis on note ces dernières par une démonstration directe.
+## Exercice 6 — Cinq centièmes d'écart
 
-**Étape 1, le critère F0.** Pour A, $22 < 24$, donc A est éliminée. Pour B, $26 \geq 24$, donc B reste en lice avec $n_1 = 4$.
+**Difficulté : 4/5**
 
-**Étape 2, les rapports de B.** On applique $r = (x - x_N)/(x_L - x_N)$ :
+Une offre C arrive. Elle annonce 24 palettes/h, 75,9 dB(A), 19 min, 5 jours et 2,5 h par semaine. L'offre B, négociée, vaut 2,65.
 
-$$r_2 = \frac{76{,}5 - 75}{78 - 75} = 0{,}5 \qquad r_3 = \frac{19 - 15}{20 - 15} = 0{,}8$$
+1. Calculer la note globale de C. Quelle offre passe en tête ?
+2. Le sonomètre du fournisseur est juste à 1 dB près. Que devient la note de C si le bruit réel est de 76,9 dB(A) ?
+3. Que devient celle de B si son bruit réel est de 75,5 dB(A), et non de 76,5 ?
+4. Que dire à la réunion ?
 
-Les deux autres critères donnent :
+**Solution**
 
-$$r_4 = \frac{5 - 2}{4 - 2} = 1{,}5 \qquad r_5 = \frac{1{,}5 - 2}{3 - 2} = -0{,}5$$
+1. Les valeurs de $r$ sont 0,3 ; 0,8 ; 1,5 et 0,5. Les notes valent 4, 3, 1, 0 et 2 :
 
-**Étape 3, les notes de B.** La grille de la règle 5 donne $n_2 = 2$, $n_3 = 1$, $n_5 = 4$ ; or $r_4 > 1$ sur un critère F3, donc $n_4 = 0$ sans élimination.
+$$N_C = 1{,}40 + 1{,}05 + 0{,}15 + 0 + 0{,}10 = 2{,}70$$
 
-**Étape 4, la note globale de B.** On somme les produits poids × note :
+   C passe en tête, de 0,05.
 
-:::: calcul Note globale de l'offre B
-- [2] On applique $N = \sum_i w_i \, n_i$ aux notes de B :
+2. À 76,9 dB(A), $r \approx 0{,}63$ et la note passe de 3 à 2. Il reste $2{,}70 - 0{,}35 = 2{,}35$.
 
-  $$N_B = 0{,}35 \times 4 + 0{,}35 \times 2 + 0{,}15 \times 1 + 0{,}10 \times 0 + 0{,}05 \times 4$$
+3. À 75,5 dB(A), $r \approx 0{,}17$ et la note passe de 2 à 3 : $2{,}65 + 0{,}35 = 3{,}00$.
 
-- [3] Les cinq produits valent $1{,}40$ ; $0{,}70$ ; $0{,}15$ ; $0$ et $0{,}20$.
-- [4] La formation, notée 0, n'apporte rien : $0{,}10 \times 0 = 0$.
-- [4] On additionne de proche en proche : $1{,}40 + 0{,}70 = 2{,}10$, puis $2{,}10 + 0{,}15 = 2{,}25$, puis $2{,}25 + 0{,}20 = 2{,}45$.
-- [1] Résultat :
+4. Un seul décibel d'erreur déplace une note de 0,35, sept fois l'écart entre B et C. **La grille ne sait pas les départager.** On demande une mesure de bruit faite de la même façon chez les deux fournisseurs, puis on recalcule.
 
-  $$N_B = 2{,}45$$
+**À retenir.** Une note avec deux décimales n'est pas précise au centième. Avant de conclure, on change une donnée de son incertitude et l'on regarde si l'ordre tient.
 
-::::
+## Exercice 7 — Deux bruits qui s'ajoutent (exercice pivot : logarithme)
 
-La satisfaction s'en déduit, d'après $S = N/4$ :
+**Difficulté : 5/5**
 
-$$S_B = \frac{2{,}45}{4} \approx 0{,}61$$
+Au poste de l'opérateur, l'atelier fait déjà 75 dB(A), machine arrêtée. L'offre P annonce 76,5 dB(A) pour la machine **seule**. La limite est de 78 dB(A).
 
-**Étape 5, la note de A pour comparaison.** Ses rapports valent $r_2 \approx -0{,}67$, $r_3 = -0{,}6$, $r_4 = 0$ et $r_5 = -1$, tous $\leq 0$, donc quatre notes 4, avec 0 pour la cadence :
+Un niveau sonore se calcule avec l'intensité du son, $I$, c'est-à-dire la puissance reçue par unité de surface :
 
-$$N_A = 0{,}35 \times 0 + 0{,}35 \times 4 + 0{,}15 \times 4 + 0{,}10 \times 4 + 0{,}05 \times 4 = 2{,}60$$
+$$L = 10 \log_{10}\!\left(\frac{I}{I_0}\right)$$
 
-On le vérifie par un autre chemin : A a 4 partout sauf sur C1, donc $N_A = 4 \times (1 - 0{,}35) = 2{,}60$. Ainsi $N_A > N_B$, mais A reste éliminée par l'étape 1.
+où $I_0$ est une intensité de référence. Quand deux machines tournent, leurs **intensités** s'additionnent, pas leurs décibels.
 
-**Étape 6, la négociation.** À 3 jours, le rapport devient :
+1. Exprimer $I/I_0$ en fonction de $L$.
+2. Passer de 75 à 78 dB(A) : par combien l'intensité est-elle multipliée ? Comparer avec l'écart relatif de la règle 4.
+3. Exprimer, en symboles, le niveau total $L$ de deux bruits $L_1$ et $L_2$.
+4. Calculer le niveau au poste quand la machine P tourne. La limite est-elle tenue ?
+5. Quel bruit la machine seule peut-elle faire au plus ?
+6. Réécrire le critère.
 
-$$r_4 = \frac{3 - 2}{4 - 2} = 0{,}5$$
+**Rappel.** [Exponentielle et logarithme](../../mathematiques/fil-1-linearite/exponentielle-logarithme.md) : $\log_{10}(x) = y$ équivaut à $x = 10^{y}$.
 
-Or $1/3 < 0{,}5 \leq 2/3$, donc $n_4 = 2$. Seule $n_4$ change, donc $N_B$ augmente de $w_4 \times (2 - 0) = 0{,}10 \times 2$ :
+**Solution**
 
-$$N_B = 2{,}45 + 0{,}20 = 2{,}65$$
+1. On divise par 10, puis on prend la puissance de 10 : $I/I_0 = 10^{L/10}$.
 
-On en déduit :
+2. Le rapport des deux intensités vaut $10^{(78 - 75)/10} = 10^{0{,}3} \approx 2{,}0$. L'écart relatif, lui, vaut $3/75 = 4$ %. « 4 % de plus » cache **deux fois plus** d'intensité.
 
-$$S_B = \frac{2{,}65}{4} \approx 0{,}66$$
+3. Les intensités s'additionnent, puis on revient aux décibels :
 
-**Conclusion.** On retient l'offre B, avec $N_B = 2{,}45$ et $S_B \approx 0{,}61$ ; l'offre A, éliminée sur la cadence F0, ne peut pas être choisie malgré $N_A = 2{,}60$. Avec 3 jours de formation, B atteint $N_B = 2{,}65$ et $S_B \approx 0{,}66$.
+$$L = 10 \log_{10}\!\left(10^{L_1/10} + 10^{L_2/10}\right)$$
 
-:::
+4. Avec 75 et 76,5 :
+
+$$L = 10 \log_{10}\!\left(10^{7{,}5} + 10^{7{,}65}\right) \approx 78{,}8 \text{ dB(A)}$$
+
+   **La limite est dépassée**, alors que la machine seule la respecte.
+
+5. On cherche $L_2$ pour un total de 78 :
+
+$$L_2 = 10 \log_{10}\!\left(10^{7{,}8} - 10^{7{,}5}\right) \approx 75{,}0 \text{ dB(A)}$$
+
+   Deux bruits égaux de 75 donnent 78 : on retrouve la question 2.
+
+6. Deux écritures évitent le litige :
+
+   - « machine seule : 75 dB(A) au plus, au poste, en production » ;
+   - ou « machine et atelier ensemble : 78 dB(A) au plus, au poste ».
+
+**Décision.** AeroRive choisit la première : le fournisseur n'est responsable que de sa machine, et l'essai se fait aussi chez lui. L'offre P doit gagner 1,5 dB(A).
+
+Ce programme additionne des niveaux sonores. Remplacez les valeurs par celles de votre poste :
 
 ```python run
-WEIGHTS = [0.35, 0.35, 0.15, 0.10, 0.05]
-LEVELS = [24, 75, 15, 2, 2]
-LIMITS = [24, 78, 20, 4, 3]
-IS_MINIMUM = [True, False, False, False, False]
-OFFERS = {"A": [22, 73, 12, 2, 1], "B": [26, 76.5, 19, 5, 1.5]}
-NEGOTIATED_TRAINING_DAYS = 3
-TRAINING_INDEX = 3
-NOTE_MAX = 4
-# (upper bound of r, note), rule 5
-NOTE_GRID = [(0, 4), (1 / 3, 3), (2 / 3, 2), (1, 1)]
+from math import log10
 
+WORKSHOP_DB = 75.0
+MACHINE_DB = 76.5
+LIMIT_DB = 78.0
 
-def grade(value, level, limit, is_minimum):
-    """Return (note, eliminated) following rule 5."""
-    if limit == level:
-        reached = value >= level if is_minimum else value <= level
-        return (NOTE_MAX, False) if reached else (0, True)
-    ratio = (value - level) / (limit - level)
-    for bound, note in NOTE_GRID:
-        if ratio <= bound:
-            return note, False
-    return 0, False
+def add_levels(*levels):
+    """Additionne les intensités, puis revient aux décibels."""
+    return 10 * log10(sum(10 ** (level / 10) for level in levels))
 
-
-def evaluate(values):
-    """Return the notes, the global note N and whether an F0 is missed."""
-    criteria = zip(values, LEVELS, LIMITS, IS_MINIMUM)
-    results = [grade(*criterion) for criterion in criteria]
-    notes = [note for note, _ in results]
-    eliminated = any(missed for _, missed in results)
-    total = sum(weight * note for weight, note in zip(WEIGHTS, notes))
-    return notes, total, eliminated
-
-
-for name, values in OFFERS.items():
-    notes, total, eliminated = evaluate(values)
-    if eliminated:
-        verdict = "éliminée (critère F0 manqué)"
-    else:
-        verdict = f"S = {total / NOTE_MAX:.2f}"
-    line = f"Offre {name} : notes {notes}, N = {total:.2f}, {verdict}"
-    print(line.replace(".", ","))
-
-negotiated = list(OFFERS["B"])
-negotiated[TRAINING_INDEX] = NEGOTIATED_TRAINING_DAYS
-notes, total, _ = evaluate(negotiated)
-satisfaction = total / NOTE_MAX
-line = (f"Offre B avec {NEGOTIATED_TRAINING_DAYS} jours de formation : "
-        f"notes {notes}, N = {total:.2f}, S = {satisfaction:.2f}")
-print(line.replace(".", ","))
+total = add_levels(WORKSHOP_DB, MACHINE_DB)
+print(f"au poste : {total:.1f} dB(A)".replace(".", ","))
+allowed = 10 * log10(10 ** (LIMIT_DB / 10) - 10 ** (WORKSHOP_DB / 10))
+print(f"machine seule, au plus : {allowed:.1f} dB(A)".replace(".", ","))
 ```
+
+![Exercice 7 : niveau sonore total au poste selon le bruit de la machine seule, avec un atelier à 75 dB(A) ; la courbe atteint la limite de 78 pour une machine à 75, et 78,8 pour l'offre P à 76,5](img/cr-ex-bruit.svg)
+
+**Sur le graphe.**
+
+- **Courbe bleue.** À gauche, elle reste collée à 75 : une machine silencieuse ne change rien.
+- **Point vert.** Une machine à 75 dB(A) atteint pile la limite.
+- **Point orange.** L'offre P se trouve au-dessus du trait rouge.
+- **Interprétation.** Un niveau sans ses conditions de mesure ne veut rien dire.
 
 # Ce qu'il faut retenir
 
-- Chaque fonction de service porte un ou plusieurs critères mesurables, vérifiables le jour de la réception.
+## Cinq questions pour vérifier
 
-- Chaque critère reçoit un niveau, avec son unité et son sens, et une limite d'acceptation.
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- La flexibilité se classe de F0 (nulle, niveau impératif) à F3 (forte, très négociable).
+1. « La machine doit être compacte. » Quelle grandeur mesurer à la place ?
+2. Une disponibilité a un niveau de 95 % et une limite de 93 %. Le niveau est-il un minimum ou un maximum ?
+3. Que veut dire la classe F0 ?
+4. Niveau 10 min, limite 14 min, offre 12 min. Que vaut $r$ ?
+5. Une offre a la meilleure note, mais manque un critère F0. Peut-on la choisir ? Répondez par oui ou non et justifiez.
 
-- L'écart d'une offre se lit par rapport au niveau, puis par rapport à la tolérance.
+**Solution**
 
-  - $\boldsymbol{e = \dfrac{x - x_N}{x_N}}$
+1. **Une surface au sol, en m².** À revoir : [Règle 1](#regle-1-choisir-un-critere-mesurable).
+2. **Un minimum.** La limite est au-dessous du niveau. À revoir : [Règle 2](#regle-2-fixer-le-niveau-et-sa-limite).
+3. **Aucune marge.** La limite est égale au niveau. À revoir : [Règle 3](#regle-3-classer-la-flexibilite-de-f0-a-f3).
+4. **0,5.** $(12 - 10)/(14 - 10) = 0{,}5$. À revoir : [Règle 4](#regle-4-situer-une-offre-entre-le-niveau-et-la-limite).
+5. **Non.** La moyenne cache le défaut. À revoir : [Règle 5](#regle-5-noter-chaque-critere-puis-ponderer).
 
+## L'essentiel
+
+- Un critère est une grandeur, avec son unité, son instrument et ses conditions de mesure.
+- Le niveau dit la valeur visée. La limite dit la moins bonne valeur acceptée.
+- F0 : impératif. F3 : simple souhait.
+- La part de la tolérance consommée par une offre :
   - $\boldsymbol{r = \dfrac{x - x_N}{x_L - x_N}}$
-
-- On contrôle d'abord les critères F0 : un seul manqué élimine l'offre.
-
-- On note ensuite chaque critère sur 4, puis on pondère par les poids du tri croisé.
-
+- On contrôle les F0, puis on note, puis on pondère :
   - $\boldsymbol{N = \sum_i w_i \, n_i}$
-
-  - $\boldsymbol{S = \dfrac{N}{4}}$
+- Un petit écart entre deux notes ne départage pas deux offres.
+- Image mentale : une porte et un couloir. Le critère F0 est une porte, on passe ou on ne passe pas. Les autres sont un couloir, où l'on est plus ou moins loin de l'entrée.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Rendre une fonction vérifiable | critère : grandeur, unité, méthode de mesure | Règle 1 |
-| Fixer la valeur attendue | niveau, sens (minimum ou maximum), limite | Règle 2 |
-| Dire ce qui se négocie | classes F0, F1, F2, F3 | Règle 3 |
-| Situer une offre | $e = (x - x_N)/x_N$ et $r = (x - x_N)/(x_L - x_N)$ | Règle 4 |
-| Noter un critère | grille par tiers de tolérance, élimination F0 | Règle 5 |
-| Comparer des offres | $N = \sum w_i n_i$, puis $S = N/4$ | Règle 5 |
-| Éviter une note trompeuse | contrôler les F0 avant de pondérer | Pièges classiques |
+| Rendre une fonction vérifiable | une grandeur + une unité + un instrument + des conditions | Règle 1, piège 4 |
+| Placer la limite | minimum : au-dessous du niveau ; maximum : au-dessus | Règle 2, exercice 2 |
+| Dire ce qui se négocie | F0 impératif, F1 peu, F2 moyennement, F3 souhait | Règle 3 |
+| Situer une offre | (offre − niveau) ÷ (limite − niveau) | Règle 4 |
+| Lire ce résultat | 0 ou moins : niveau atteint ; de 0 à 1 : accepté ; plus de 1 : hors limite | Règle 4 |
+| Comparer des offres | éliminer sur les F0, puis additionner poids × note | Règle 5 |
+| Juger si l'écart est réel | changer une donnée de son incertitude et recalculer | Exercice 6 |
+| Additionner deux bruits | deux bruits égaux : 3 dB de plus ; sinon, additionner les intensités | Exercice 7 |
 
 # Ressources et liens
 
-- [Caractériser les fonctions : critère, niveau, flexibilité](https://www.youtube.com/results?search_query=crit%C3%A8re+niveau+flexibilit%C3%A9+cahier+des+charges+fonctionnel)
-- [Cahier des charges fonctionnel, méthode APTE (application aux techniques d'entreprise)](https://www.youtube.com/results?search_query=cahier+des+charges+fonctionnel+m%C3%A9thode+APTE)
-- [Comparer des offres fournisseurs par une grille pondérée](https://www.youtube.com/results?search_query=grille+de+notation+pond%C3%A9r%C3%A9e+offres+fournisseurs)
-- [NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
-- [NF EN 1325, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)
+## Sources du cours
+
+- [Fabien Audry, *La démarche d'analyse fonctionnelle*, académie de Versailles, 2010 (PDF)](https://sti.ac-versailles.fr/IMG/pdf/Analyse_fonctionnelle_2010.pdf) : tableau des fonctions, critères, niveaux et classes de flexibilité.
+- [*Bruit : définitions*, Institut national de recherche et de sécurité (INRS)](https://www.inrs.fr/risques/bruit/definitions.html) : décibel pondéré A, sonomètre et addition des niveaux sonores.
+
+## Vidéos et liens
+
+- [Vidéos : critère, niveau et flexibilité (YouTube)](https://www.youtube.com/results?search_query=crit%C3%A8re+niveau+flexibilit%C3%A9+cahier+des+charges+fonctionnel)
+- [NF EN 16271, février 2013, expression fonctionnelle du besoin et cahier des charges fonctionnel (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
+- [NF EN 1325, avril 2014, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)

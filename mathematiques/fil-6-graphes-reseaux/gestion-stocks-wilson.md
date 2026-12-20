@@ -13,6 +13,20 @@ resume: Commander gros remplit le magasin, commander petit multiplie les command
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · 2e année ; ressources R3.08 et R4.07 « Organisation et pilotage industriel » (semestres 3 et 4), à la suite de R2.09 (semestre 2) ; composante essentielle « en assurant la gestion et la traçabilité des flux physiques et de données » · outils de mathématiques du lycée (fonction inverse, dérivée, tableau de variations, minimum d'une fonction)
 
+**À la fin de ce cours, vous saurez :**
+
+- calculer un lot économique et son coût (exercices 1 et 2) ;
+- dire si une remise du fournisseur vaut la peine (exercice 3) ;
+- choisir un lot quand les cartons l'imposent (exercice 4) ;
+- relier le temps de réglage, la taille des lots et le stock (exercices 5 et 6) ;
+- fixer un stock de sécurité et un point de commande (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Deux factures opposées
@@ -49,14 +63,14 @@ Avec les outils de Terminale (dérivée, signe de la dérivée, tableau de varia
 
 Ce lot s'appelle le **lot économique**, donné par la formule de Wilson (1934) : pour les roulements, 300 pièces, pour un coût de 720 €.
 
-La gestion des stocks n'est pas au programme de Terminale : en BUT Génie mécanique et productique, elle se rattache aux ressources « Organisation et pilotage industriel » (R2.09 en 1re année, puis R3.08 et R4.07 en 2e année).
+La gestion des stocks n'est pas au programme de Terminale. En BUT Génie mécanique et productique, elle se rattache aux ressources « Organisation et pilotage industriel » : R2.09 en 1re année, puis R3.08 et R4.07 en 2e année.
 :::
 
 ::: niveau BAC+1
 - **Commander gros** : peu de commandes, peu de frais de passation, mais un magasin plein : la possession monte.
 - **Commander petit** : un magasin presque vide, mais des commandes à répétition : la passation monte.
 
-Le coût annuel est donc une fonction $C$ de la taille de lot $Q$ sur $]0 ; +\infty[$ : une partie décroissante (la passation, en $1/Q$) plus une partie croissante (la possession, proportionnelle à $Q$).
+Le coût annuel est donc une fonction $C$ de la taille de lot $Q$ sur $]0 ; +\infty[$. Elle additionne une partie décroissante (la passation, en $1/Q$) et une partie croissante (la possession, proportionnelle à $Q$).
 
 Son minimum se trouve par une étude de fonction (dérivée, tableau de variations), outil vu en Terminale. Ce lot est le **lot économique**, donné par la formule de Wilson (1934) : 300 roulements ici. Ce vocabulaire de gestion des flux se rattache à la ressource R2.09 « Organisation et pilotage industriel » du semestre 2.
 :::
@@ -104,7 +118,7 @@ Le stock moyen est la valeur moyenne de $s$ sur un cycle, $\dfrac{1}{T} \display
 :::
 
 ::: niveau BAC+2
-On suppose la consommation régulière. Si l'on commande $Q$ pièces à chaque fois, le stock monte d'un coup à $Q$ à la livraison, puis descend en ligne droite jusqu'à 0, juste au moment de la livraison suivante. Le dessin du stock dans le temps ressemble à une lame de scie.
+On suppose la consommation régulière. Si l'on commande $Q$ pièces à chaque fois, le stock monte d'un coup à $Q$ à la livraison. Il descend ensuite en ligne droite jusqu'à 0, juste au moment de la livraison suivante. Le dessin du stock dans le temps ressemble à une lame de scie.
 
 Sur chaque dent, le stock passe de $Q$ à 0 de façon régulière : en moyenne, il y a $Q/2$ pièces au magasin. C'est ce **demi-lot** qui coûte de la possession toute l'année.
 :::
@@ -348,7 +362,9 @@ La [programmation linéaire](programmation-lineaire.md) cherchait le meilleur pl
 
 Son minimum est au fond d'une vallée, là où la [dérivée](../fil-1-linearite/derivation-vitesse.md) s'annule. C'est le même geste qu'avec le sommet d'une parabole, appliqué à une [fonction inverse](../fil-1-linearite/fonctions-reference-second-degre.md) plus une droite.
 
-La formule donne aussi un argument chiffré pour le lean : si l'on divise le coût de lancement $C_L$ (par exemple avec la méthode SMED, présentée avec le [kaizen](../../management-de-projet/fil-3-qualite-lean/kaizen.md)), le lot économique baisse et le stock fond. Le maillon suivant, les [files d'attente](files-attente-dimensionnement.md), fait un autre compromis entre deux coûts : celui des postes de travail et celui de l'attente.
+La formule donne aussi un argument chiffré pour le lean : si l'on divise le coût de lancement $C_L$, le lot économique baisse et le stock fond. C'est le but de la méthode SMED, présentée avec le [kaizen](../../management-de-projet/fil-3-qualite-lean/kaizen.md).
+
+Le maillon suivant, les [files d'attente](files-attente-dimensionnement.md), fait un autre compromis entre deux coûts : celui des postes de travail et celui de l'attente.
 
 # Exemple travaillé
 
@@ -604,7 +620,7 @@ On reprend les roulements de l'exemple : $Q^* = 300$, coût de gestion 720 € p
 
    $$C(Q^*) = \sqrt{2 \times 2\,400 \times 15 \times 2{,}40} = \sqrt{172\,800} \approx 416 \text{ € par an}$$
 
-   Le stock moyen passe de 150 à environ 87 roulements et le coût de gestion baisse de ≈ 304 € par an : réduire le coût d'une commande ou d'un réglage fait fondre le stock.
+   Le stock moyen passe de 150 à environ 87 roulements et le coût de gestion baisse de ≈ 304 € par an. Réduire le coût d'une commande ou d'un réglage fait fondre le stock.
 
 ::: demonstration
 
@@ -855,7 +871,7 @@ $$C(240) = \sqrt{2 \times 9\,600 \times 15 \times 5} = \sqrt{1\,440\,000} = 1\,2
 
 **Étape 5, les stocks moyens.** Un demi-lot donne environ 379 pièces avant, et 120 pièces après.
 
-**Conclusion.** Il faut ramener le réglage de 2 h 30 à 15 minutes ; le lot passe à 240 pièces, le coût de gestion de 3 795 € à 1 200 € par an et le stock moyen de 379 à 120 pièces.
+**Conclusion.** Il faut ramener le réglage de 2 h 30 à 15 minutes pour des lots de 240 pièces. Le coût de gestion passe de 3 795 € à 1 200 € par an et le stock moyen de 379 à 120 pièces.
 
 :::
 
@@ -935,7 +951,7 @@ La demande est de 4 800 pistons par an, un lancement (réglage du tour) coûte 1
 
    Le tour travaille 12 jours sur 30 pour les pistons ; les 18 autres jours, il peut fabriquer d'autres pièces.
 
-   Avec $D / Q = 4\,800 / 600 = 8$ campagnes par an et un stock moyen de $0{,}3 \times 600 = 180$ pistons, le coût vaut $8 \times 120 = 960$ € de lancements plus $180 \times 5{,}40 = 972$ € de possession, soit $960 + 972 = 1\,932$ € par an : les deux termes sont presque égaux, comme au minimum.
+   Avec $D / Q = 4\,800 / 600 = 8$ campagnes par an et un stock moyen de $0{,}3 \times 600 = 180$ pistons, on paie $8 \times 120 = 960$ € de lancements et $180 \times 5{,}40 = 972$ € de possession. Le coût vaut $960 + 972 = 1\,932$ € par an : les deux termes sont presque égaux, comme au minimum.
 
 ::: demonstration
 
@@ -1031,7 +1047,7 @@ print(f"lancements {setups:.0f} €, possession {holding:.0f} €")
 
 ![Exercice 7 : demande pendant le délai de livraison d'une semaine, loi normale de moyenne 100 roulements et d'écart type 15 ; repères 100 + 2 × 15 = 130 et 100 + 3 × 15 = 145 ; D = 4 800 par an, C_L = 96 €, 20 € pièce, taux 20 %, rupture 600 €](img/wil-securite.svg)
 
-**Rappel.** [Loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) : environ 95,4 % des valeurs sont à moins de $2\sigma$ de la moyenne et 99,7 % à moins de $3\sigma$ ; par symétrie, il en reste la moitié du reste au-dessus de $\mu + 2\sigma$ ou de $\mu + 3\sigma$.
+**Rappel.** [Loi normale](../fil-4-statistiques/loi-normale-echantillonnage.md) : environ 95,4 % des valeurs sont à moins de $2\sigma$ de la moyenne et 99,7 % à moins de $3\sigma$. Par symétrie, la moitié du reste est au-dessus de $\mu + 2\sigma$ ou de $\mu + 3\sigma$.
 
 **Rappel.** [Espérance](../fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : sur $n$ épreuves indépendantes de probabilité $p$, le nombre moyen de succès est $n \, p$.
 
@@ -1055,7 +1071,7 @@ print(f"lancements {setups:.0f} €, possession {holding:.0f} €")
 
 **On cherche.** Le stock de sécurité $S$, parmi 0, 30 et 45, qui rend minimal le coût annuel de la sécurité et des ruptures.
 
-**Raisonnement.** Démonstration directe : pour chaque $S$, la loi normale donne la probabilité de rupture à une commande ; l'espérance donne le nombre moyen de ruptures par an ; on ajoute la possession du stock de sécurité et on compare.
+**Raisonnement.** Démonstration directe : pour chaque $S$, la loi normale donne la probabilité de rupture à une commande, et l'espérance le nombre moyen de ruptures par an. On ajoute la possession du stock de sécurité et on compare.
 
 **Étape 1, les formules.** Le lot économique est :
 
@@ -1141,9 +1157,29 @@ print(f"stock de sécurité retenu : {best}, commande lancée à {MEAN_LEAD + be
 - **Barres.** Le rouge (ruptures) fond quand $S$ grandit ; le vert (possession) monte lentement.
 - **Interprétation.** Un arrêt de ligne coûte 150 fois le loyer d'un roulement : il vaut mieux payer un peu de stock que des arrêts.
 
-**Décision : fixer le stock de sécurité à 45 roulements et lancer chaque commande de 480 quand le stock descend à 145 ; à revoir si le coût d'un arrêt ou l'écart type de la demande change.**
+**Décision : fixer le stock de sécurité à 45 roulements et lancer chaque commande de 480 quand le stock descend à 145. À revoir si le coût d'un arrêt ou l'écart type de la demande change.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les questions 1 à 4 portent sur le même article. On en consomme 1 000 par an, à 10 € pièce. Une commande coûte 20 € et le taux de possession est de 10 % par an.
+
+1. Quel est le lot économique, et combien de commandes passe-t-on par an ?
+2. Quel est le coût de gestion annuel à ce lot ? Et avec des lots de 400 ?
+3. On veut un lot économique deux fois plus petit. À combien faut-il ramener le coût d'une commande ?
+4. Le fournisseur livre en une semaine. On consomme 20 pièces par semaine et on garde 5 pièces de sécurité. À quel niveau de stock commande-t-on ?
+5. Cette question vient du cours sur la programmation linéaire. Le meilleur plan y est sur un sommet. Pourquoi cherche-t-on ici une dérivée nulle ?
+
+**Solution**
+
+1. **200 pièces, 5 fois par an.** Le loyer vaut 10 × 0,10 = 1 € par pièce et par an. Le lot est la racine carrée de 2 × 1 000 × 20 / 1 = 40 000. À revoir : [Le lot économique](#le-lot-economique-la-derivee-s-annule).
+2. **200 €, puis 250 €.** À 200 pièces, 5 × 20 + 100 × 1 = 200 €. À 400 pièces, 2,5 × 20 + 200 × 1 = 250 €. À revoir : [Le coût total](#le-cout-total-une-somme-de-deux-courbes).
+3. **À 5 €.** Le coût d'une commande est sous une racine carrée : pour diviser le lot par 2, on le divise par 4. À revoir : le piège n°4 dans [Pièges classiques](#pieges-classiques).
+4. **À 25 pièces.** Il faut tenir la semaine de livraison, 20 pièces, plus la sécurité, 5 pièces. À revoir : le piège n°5 dans [Pièges classiques](#pieges-classiques).
+5. **Le coût n'est pas linéaire.** Il contient $1/Q$ : sa courbe a un creux, où la tangente est horizontale. À revoir : [programmation linéaire](programmation-lineaire.md).
+
+## L'essentiel
 
 - Le stock d'un lot livré d'un coup descend de $Q$ à 0 : en moyenne, il vaut un demi-lot.
   - $\boldsymbol{\text{stock moyen} = \dfrac{Q}{2}}$
@@ -1177,8 +1213,5 @@ print(f"stock de sécurité retenu : {best}, commande lancée à {MEAN_LEAD + be
 
 ## Vidéos et liens
 
-- [Vidéos : formule de Wilson, quantité économique de commande (YouTube)](https://www.youtube.com/results?search_query=formule+de+Wilson+quantit%C3%A9+%C3%A9conomique+de+commande)
-- [Vidéos : gestion des stocks, exercice corrigé Wilson (YouTube)](https://www.youtube.com/results?search_query=gestion+des+stocks+Wilson+exercice+corrig%C3%A9)
-- [Vidéos : SMED, réduire les temps de changement de série (YouTube)](https://www.youtube.com/results?search_query=SMED+changement+de+s%C3%A9rie)
 - [Wikipédia, formule de Wilson](https://fr.wikipedia.org/wiki/Formule_de_Wilson)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

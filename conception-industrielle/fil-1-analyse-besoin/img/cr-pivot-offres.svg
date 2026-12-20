@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="630" viewBox="0 0 900 630">
   <title>Offres A et B face aux niveaux et limites des cinq critères : cadence 22 et 26 palettes/h pour un niveau de 24 (F0) ; niveau sonore 73 et 76,5 dB(A) (niveau 75, limite 78) ; changement de format 12 et 19 min (niveau 15, limite 20) ; formation 2 et 5 jours (niveau 2, limite 4) ; maintenance 1 et 1,5 h par semaine (niveau 2, limite 3)</title>
   <rect x="5" y="5" width="890" height="620" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="450.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice pivot : les offres A et B face aux niveaux et aux limites</text>
+  <text x="450.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 5 : les offres A et B face aux niveaux et aux limites</text>
   <circle cx="250.0" cy="70.0" r="7" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
   <text x="264.0" y="75.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#2563eb" text-anchor="start">offre A</text>
   <circle cx="370.0" cy="70.0" r="7" fill="#ea580c" stroke="#ea580c" stroke-width="2"/>

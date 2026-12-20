@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
   <title>FAST de la fonction FT2, saisir le carton, avec deux alternatives : maintenir le carton par le dessus (générateur de vide Venturi, 4 ventouses de 50 mm, vacuostat ; préhenseur de 15 kg, cycle 2,2 s) ou porter le carton par le dessous (fourche à dents, presseur à vérin, capteur dans la pince ; préhenseur de 24 kg, cycle 2,9 s, au-dessus de 2,5 s)</title>
   <rect x="5" y="5" width="1190" height="590" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="600.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice pivot : saisir le carton, par ventouses ou par fourche ?</text>
+  <text x="600.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 5 : saisir le carton, par ventouses ou par fourche ?</text>
   <rect x="40" y="266.0" width="150" height="48" rx="6" fill="#7c3aed" opacity="0.1"/>
   <rect x="40" y="266.0" width="150" height="48" rx="6" fill="none" stroke="#7c3aed" stroke-width="2"/>
   <text x="115.0" y="286.5" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1f2937" text-anchor="middle">FT2 saisir</text>

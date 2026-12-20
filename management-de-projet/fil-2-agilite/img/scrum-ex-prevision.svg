@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 2 : le reste à faire, sprint après sprint</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 2 : le reste à faire, sprint après sprint</text>
+  <polyline points="80.0,330.0 880.0,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="334.0" font-size="12.5" fill="#6b7280" text-anchor="end">0</text>
+  <polyline points="80.0,267.5 880.0,267.5" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="271.5" font-size="12.5" fill="#6b7280" text-anchor="end">40</text>
+  <polyline points="80.0,205.0 880.0,205.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="209.0" font-size="12.5" fill="#6b7280" text-anchor="end">80</text>
+  <polyline points="80.0,142.5 880.0,142.5" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="146.5" font-size="12.5" fill="#6b7280" text-anchor="end">120</text>
+  <polyline points="80.0,80.0 880.0,80.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="84.0" font-size="12.5" fill="#6b7280" text-anchor="end">160</text>
+  <polyline points="80.0,74.0 80.0,330.0 880.0,330.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="76.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">points restants</text>
+  <rect x="105.1" y="95.6" width="64.0" height="234.4" fill="#2563eb"/>
+  <text x="137.1" y="86.6" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">150</text>
+  <text x="137.1" y="352.0" font-size="13" fill="#1f2937" text-anchor="middle">départ</text>
+  <rect x="219.4" y="139.4" width="64.0" height="190.6" fill="#2563eb"/>
+  <text x="251.4" y="130.4" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">122</text>
+  <text x="251.4" y="352.0" font-size="13" fill="#1f2937" text-anchor="middle">sprint 1</text>
+  <rect x="333.7" y="183.1" width="64.0" height="146.9" fill="#2563eb"/>
+  <text x="365.7" y="174.1" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">94</text>
+  <text x="365.7" y="352.0" font-size="13" fill="#1f2937" text-anchor="middle">sprint 2</text>
+  <rect x="448.0" y="226.9" width="64.0" height="103.1" fill="#2563eb"/>
+  <text x="480.0" y="217.9" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">66</text>
+  <text x="480.0" y="352.0" font-size="13" fill="#1f2937" text-anchor="middle">sprint 3</text>
+  <rect x="562.3" y="270.6" width="64.0" height="59.4" fill="#2563eb"/>
+  <text x="594.3" y="261.6" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">38</text>
+  <text x="594.3" y="352.0" font-size="13" fill="#1f2937" text-anchor="middle">sprint 4</text>
+  <rect x="676.6" y="314.4" width="64.0" height="15.6" fill="#ea580c"/>
+  <text x="708.6" y="305.4" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">10</text>
+  <text x="708.6" y="352.0" font-size="13" fill="#1f2937" text-anchor="middle">sprint 5</text>
+  <text x="822.9" y="321.0" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">0</text>
+  <text x="822.9" y="352.0" font-size="13" fill="#1f2937" text-anchor="middle">sprint 6</text>
+  <polyline points="765.7,80.0 765.7,330.0" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="755.7" y="96.0" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">ouverture : 10 semaines</text>
+  <text x="754.3" y="282.4" font-size="13.5" fill="#ea580c" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">reste 10 points</text>
+</svg>

@@ -6,12 +6,26 @@ classe: Terminale
 filiere: [lycée]
 tags: [terminale, NSI, graphes, parcours en largeur, parcours en profondeur, file, pile, connexité, distance]
 ordre: 3
+metiers: [Approvisionnement et logistique, Automatisme, Maintenance]
 resume: Pour explorer un réseau sans rien oublier, on suit une règle simple. En largeur, on avance couche par couche et on obtient les distances ; en profondeur, on va au bout d'un chemin avant de revenir, et on repère les cycles.
 ---
 
 > **Fil rouge 6 (graphes & réseaux)** · **Vient de** : [chaînes, cycles et connexité](graphes-chaines-cycles-euler.md) · [algorithmique et boucles](../fil-5-algorithmique/algorithmique-boucles.md) (fil 5) · **Sert à** : [plus court chemin, Dijkstra](graphes-pondere-dijkstra.md) (Tle), [centralités et PageRank](graphes-centralite-pagerank.md) (Tle), [arbres couvrants et réseaux](graphes-applications-industrielles.md) (BUT)
 
 > **Programme officiel** · Programme de numérique et sciences informatiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · algorithmes sur les graphes : parcourir un graphe en profondeur d'abord, en largeur d'abord ; repérer la présence d'un cycle ; chercher un chemin · programme de mathématiques expertes (même BO) : chaîne, longueur d'une chaîne, graphe connexe
+
+**À la fin de ce cours, vous saurez :**
+
+- parcourir un réseau en largeur et lire la distance de chaque sommet au départ (exercices 1 et 4) ;
+- parcourir un réseau en profondeur et repérer ses cycles (exercices 2 et 5) ;
+- dire si un réseau est en un seul morceau, même après une coupure (exercice 3) ;
+- guider un chariot dans un atelier et choisir l'emplacement de son dépôt (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -31,7 +45,7 @@ Sur un petit dessin, l'œil suffit. Sur un réseau de mille machines, il faut un
 - **Boucle.** On prend un poste en attente et on l'efface ; on écrit à sa place les postes reliés à lui qui ne sont pas encore cochés, et on les coche.
 - **Fin.** Quand la liste d'attente est vide, tous les postes atteignables sont cochés.
 
-C'est une **boucle non bornée**, comme celles du programme de Seconde : en Python, une boucle `while` répète la règle « Boucle » tant que la liste d'attente n'est pas vide (ranger cette liste dans une liste Python est une notion de Première).
+C'est une **boucle non bornée**, comme celles du programme de Seconde. En Python, une boucle `while` répète la règle « Boucle » tant que la liste d'attente n'est pas vide. Ranger cette liste dans une liste Python est une notion de Première.
 
 On ne sait pas d'avance combien de tours elle fera ; elle s'arrête parce que chaque poste n'est écrit qu'une fois. Sur l'atelier, elle fait 7 tours, un par poste.
 
@@ -92,7 +106,7 @@ Dans le **parcours en largeur**, on reprend toujours le poste en attente **le pl
 
 Le parcours avance comme une onde autour d'un caillou jeté dans l'eau.
 
-Ici, la **distance** n'est pas une longueur en mètres, comme la distance entre deux points d'un repère : c'est le plus petit **nombre d'allées** à suivre pour aller du départ à un poste.
+Ici, la **distance** ne se compte pas en mètres, comme entre deux points d'un repère. On compte le plus petit **nombre d'allées** à suivre pour aller du départ à un poste.
 
 Sur l'atelier, A et B sont reliés directement à M : distance 1. C et D demandent 2 allées, E en demande 3 et K en demande 4, par M → A → C → E → K.
 
@@ -128,13 +142,16 @@ Dans le **parcours en profondeur**, on reprend toujours le poste en attente **le
 
 C'est la méthode de celui qui sort d'un labyrinthe en suivant un mur.
 
-Depuis M, on va toujours vers le premier poste relié pas encore visité, dans l'ordre alphabétique, et on revient en arrière quand on est bloqué : on visite M, A, C, B, D, E, K.
+Depuis M, on va toujours vers le premier poste relié pas encore visité, dans l'ordre alphabétique. Quand on est bloqué, on revient en arrière. On visite M, A, C, B, D, E, K.
 
-Pour obtenir cet ordre avec la liste d'attente, on ne coche un poste qu'au moment où on le reprend, et on écrit les postes reliés à lui du dernier au premier dans l'ordre alphabétique ; un poste déjà coché qu'on reprend est simplement effacé.
+Pour obtenir cet ordre avec la liste d'attente, on change deux habitudes :
+
+- **Cocher plus tard.** On ne coche un poste qu'au moment où on le reprend. S'il est déjà coché, on l'efface simplement.
+- **Écrire à l'envers.** On écrit les postes reliés à lui du dernier au premier, dans l'ordre alphabétique.
 
 Ce parcours ne donne pas les distances : B, relié directement à M, n'est visité qu'en 4e position.
 
-En revanche, il repère les **boucles fermées** du réseau, qu'on appellera des **cycles** en Terminale. Arrivé en B, on trouve l'allée B–M qui ramène à M, déjà coché, alors qu'on venait de C : les allées M–A, A–C, C–B et B–M forment un tour qui revient à son point de départ.
+En revanche, il repère les **boucles fermées** du réseau, qu'on appellera des **cycles** en Terminale. On arrive en B en venant de C, et l'allée B–M ramène à M, déjà coché. Les allées M–A, A–C, C–B et B–M forment donc un tour qui revient à son point de départ.
 :::
 
 ::: niveau Première
@@ -142,9 +159,9 @@ Dans le **parcours en profondeur**, on supprime toujours le **dernier** élémen
 
 C'est la méthode de celui qui sort d'un labyrinthe en suivant un mur.
 
-Depuis M, on va toujours vers le premier voisin pas encore visité, dans l'ordre alphabétique, et on revient en arrière quand on est bloqué : l'ordre de visite est M, A, C, B, D, E, K (c'est l'exercice 2).
+Depuis M, on va toujours vers le premier voisin pas encore visité, dans l'ordre alphabétique. Quand on est bloqué, on revient en arrière. L'ordre de visite est M, A, C, B, D, E, K : c'est l'exercice 2.
 
-Pour retrouver cet ordre avec la liste, on ne marque un sommet vu qu'au moment où on le supprime, et on ajoute ses voisins dans l'ordre alphabétique inverse ; un sommet déjà vu qu'on supprime est ignoré.
+Pour retrouver cet ordre avec la liste, on ne marque un sommet vu qu'au moment où on le supprime. On ajoute ses voisins dans l'ordre alphabétique inverse. Un sommet déjà vu qu'on supprime est ignoré.
 
 Ce parcours ne donne pas les distances : B est visité en 4e position alors que $d(B) = 1$.
 
@@ -199,7 +216,7 @@ Les sommets en attente sont rangés dans une **file** ou une **pile**, deux stru
 - **File.** On ajoute à la fin et on retire au début, comme à un guichet : le premier arrivé est le premier servi.
 - **Pile.** On ajoute et on retire au sommet, comme une pile d'assiettes : le dernier arrivé est le premier servi.
 
-Le fil 5 n'étudie ni file ni pile : il apporte la boucle `while` de l'[algorithmique du fil 5](../fil-5-algorithmique/algorithmique-boucles.md), qui répète la règle « Boucle » tant que la file ou la pile n'est pas vide.
+Le fil 5 n'étudie ni file ni pile. Il apporte la boucle `while` de l'[algorithmique](../fil-5-algorithmique/algorithmique-boucles.md), qui répète la règle « Boucle » tant que la file ou la pile n'est pas vide.
 
 Attention à l'ordre de visite donné par la pile :
 
@@ -360,7 +377,7 @@ Le graphe n'est alors pas connexe.
 
 **Cas 3, un cycle est toujours repéré.** On prend un cycle parmi les sommets vus, et $x$ son dernier sommet découvert. Ses deux voisins dans le cycle ont été vus avant lui. Un seul au plus est son prédécesseur : l'autre est relié à $x$ par une liaison du cas 2.
 
-**Conclusion.** Le graphe est connexe exactement quand le parcours voit ses $n$ sommets ; il a un cycle, parmi les sommets vus, exactement quand une liaison mène à un sommet déjà vu qui n'est ni le prédécesseur ni un sommet découvert depuis là.
+**Conclusion.** Le graphe est connexe exactement quand le parcours voit ses $n$ sommets. Il a un cycle, parmi les sommets vus, exactement quand une liaison mène à un sommet déjà vu. Ce sommet ne doit être ni le prédécesseur, ni un sommet découvert depuis là.
 
 **Source.** [Anne Benoit, *Algorithmique 2*, ENS de Lyon, partie 2.2.4, « Applications des parcours »](https://graal.ens-lyon.fr/~abenoit/algo2/PolyAlgo2AB.pdf)
 
@@ -602,7 +619,7 @@ Avec E–C, le trajet C → B → D → E revient en C :
 
 $$C \to B \to D \to E \to C$$
 
-**Conclusion.** L'ordre de visite est M, A, C, B, D, E, K, et les deux liaisons B–M et E–C ferment les cycles M, A, C, B et C, B, D, E.
+**Conclusion.** L'ordre de visite est M, A, C, B, D, E, K. La liaison B–M ferme le cycle M, A, C, B, et la liaison E–C ferme le cycle C, B, D, E.
 
 :::
 
@@ -677,7 +694,7 @@ $$8 - 5 = 3$$
 
 Un parcours lancé depuis 6 voit 6, 7 et 8 : c'est le second morceau.
 
-**Conclusion.** Après la coupure de 4–7, le réseau reste connexe ; après celle de 5–6, il se coupe en deux morceaux, et les machines 6, 7 et 8 sont isolées du serveur.
+**Conclusion.** Après la coupure de 4–7, le réseau reste connexe. Après celle de 5–6, il se coupe en deux morceaux : les machines 6, 7 et 8 sont isolées du serveur.
 
 :::
 
@@ -1016,7 +1033,11 @@ Le chariot roule à 1 m/s, et une heure de chariot coûte 40 €. Déplacer le d
 
 ::: demonstration
 
-**Données.** Allées de $\ell = 15$ m ; livraisons par jour $n_v$ : M 6, A 10, B 6, C 12, D 4, E 8, K 10 ; chariot à $v_c = 1$ m/s ; main-d'œuvre $h = 40$ € l'heure ; déplacement $I = 2\,400$ €.
+**Données.**
+
+- **Atelier.** Allées de $\ell = 15$ m ; chariot à $v_c = 1$ m/s.
+- **Livraisons par jour $n_v$.** M 6, A 10, B 6, C 12, D 4, E 8, K 10.
+- **Coûts.** Heure de chariot $h = 40$ € ; déplacement du dépôt $I = 2\,400$ €.
 
 **On cherche.** La distance parcourue par jour pour chaque dépôt, le gain du meilleur et le temps de remboursement.
 
@@ -1067,7 +1088,7 @@ $$G = 40 \times 0{,}4 = 16 \text{ € par jour}$$
 
 $$J = \frac{2\,400}{16} = 150 \text{ jours}$$
 
-**Conclusion.** Le dépôt en C réduit la distance de 3 360 m à 1 920 m par jour ; il fait gagner 24 min et 16 € par jour, et le déplacement est remboursé en 150 jours.
+**Conclusion.** Le dépôt en C réduit la distance de 3 360 m à 1 920 m par jour. Il fait gagner 24 min et 16 € par jour : le déplacement est remboursé en 150 jours.
 
 :::
 
@@ -1130,6 +1151,26 @@ print(f"remboursé en {fr(DEPLACEMENT / gain_euros)} jours")
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les questions 1 et 2 portent sur le même réseau : A–B, A–C, B–D, C–D et D–E. Les voisins sont rangés dans l'ordre alphabétique.
+
+1. Faites le parcours en largeur depuis A. À quelle distance de A se trouvent D et E ?
+2. Faites le parcours en profondeur depuis A, en prenant toujours le premier voisin jamais vu. Donnez l'ordre de visite.
+3. Un parcours lancé depuis le serveur voit 9 machines sur 12. Que peut-on dire du réseau, et combien de machines sont isolées du serveur ?
+4. Les allées d'un atelier mesurent de 5 à 60 mètres. Le parcours en largeur donne-t-il le trajet le plus court en mètres ? Justifiez.
+5. Cette question vient du cours sur les modèles de graphes. Quatre postes ont pour degrés 3, 2, 2 et 1. Combien y a-t-il de liaisons ?
+
+**Solution**
+
+1. **D est à 2 liaisons, E à 3.** A découvre B et C, B découvre D, puis D découvre E. À revoir : [En largeur : couche par couche](#en-largeur-couche-par-couche).
+2. **A, B, D, C, E.** Depuis D, le premier voisin jamais vu est C. C n'a rien de nouveau : on revient en D, puis on va en E. À revoir : [En profondeur : jusqu'au bout](#en-profondeur-jusqu-au-bout).
+3. **Le réseau n'est pas connexe, et 3 machines sont isolées.** Le parcours voit tout ce qui est relié au serveur, et rien d'autre. À revoir : [Repérer un cycle et la connexité](#reperer-un-cycle-et-la-connexite).
+4. **Non.** Il compte les allées, pas les mètres : deux longues allées peuvent être pires que trois courtes. À revoir : le piège n°3 dans [Pièges classiques](#pieges-classiques).
+5. **4 liaisons.** La somme des degrés vaut 8, et chaque liaison y est comptée deux fois. À revoir : [la formule des degrés](graphes-modeles-relations.md).
+
+## L'essentiel
+
 - Un parcours visite chaque sommet atteignable une seule fois : on marque un sommet comme vu dès qu'on le met en attente.
 - En largeur, une file sert le sommet le plus ancien ; on obtient les distances.
   - $\boldsymbol{d(v) = d(u) + 1}$
@@ -1163,10 +1204,6 @@ print(f"remboursé en {fr(DEPLACEMENT / gain_euros)} jours")
 ## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Chaînes dans un graphe](https://youtu.be/88D9yWJAYYk)
-- [Vidéo — Yvan Monka (« maths-et-tiques ») : Matrice d'adjacence associée à un graphe](https://youtu.be/JMBCVKiVsic)
-- [Vidéos : parcours en largeur et en profondeur d'un graphe, NSI terminale (YouTube)](https://www.youtube.com/results?search_query=parcours+en+largeur+profondeur+graphe+NSI+terminale)
-- [Vidéos : file et pile en Python (YouTube)](https://www.youtube.com/results?search_query=file+pile+python+NSI)
 - [Programme de NSI de terminale, algorithmes sur les graphes (Éduscol, PDF)](https://eduscol.education.gouv.fr/sites/default/files/document/spe247annexe1158933pdf-89502.pdf)
-- [Cours de graphes de CPGE : parcours en profondeur et en largeur, Dijkstra (SlideShare)](https://fr.slideshare.net/slideshow/cours-graphes1/94678181)
 - [P. Leleux, Les technologies graphes, leurs applications et leurs outils, partie 1 (Smals Research, 2025)](https://www.smals.be/nl/content/les-technologies-graphes-leurs-applications-et-leurs-outils-un-tour-dhorizon-partie-1)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

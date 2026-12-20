@@ -13,6 +13,20 @@ resume: Suivre les arêtes sans lever le crayon. Une règle sur les degrés impa
 
 > **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · graphes et matrices : chaîne, longueur d'une chaîne, graphe connexe, matrice d'adjacence, nombre de chemins de longueur $n$ lu dans $M^n$ (démonstration du programme) · la chaîne fermée est un complément de vocabulaire · l'« étude de graphes eulériens » n'est qu'un problème possible, hors contenus : la condition d'Euler est donnée en approfondissement, comme le cycle hamiltonien, absent du programme
 
+**À la fin de ce cours, vous saurez :**
+
+- suivre une chaîne, donner sa longueur et dire si un réseau est connexe (exercice 1) ;
+- dire si une tournée peut passer une seule fois partout, et d'où partir (exercices 1, 2 et 6) ;
+- compter des trajets avec les puissances d'une matrice (exercices 3 et 4) ;
+- fermer une tournée au plus court en reprenant les bonnes allées (exercice 5) ;
+- réduire les amorçages d'une découpe plasma (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Suivre les arêtes : chaînes et chaînes fermées
@@ -50,9 +64,9 @@ Une chaîne fermée qui n'emprunte jamais deux fois la même arête s'appelle un
 :::
 
 ::: niveau Terminale
-Ce trajet s'appelle une **chaîne**. Sa **longueur** est le nombre d'arêtes empruntées. Une chaîne qui revient à son sommet de départ s'appelle une **chaîne fermée** ; ce terme est un complément de vocabulaire, le programme de mathématiques expertes ne citant que la chaîne et sa longueur.
+Ce trajet s'appelle une **chaîne**. Sa **longueur** est le nombre d'arêtes empruntées. Une chaîne qui revient à son sommet de départ s'appelle une **chaîne fermée**. Ce terme est un complément : le programme de mathématiques expertes ne cite que la chaîne et sa longueur.
 
-Une chaîne fermée qui n'emprunte jamais deux fois la même arête s'appelle un **cycle** : P1 → P2 → P3 → P1 en est un, mais pas P1 → P2 → P1, qui reprend l'arête P1–P2. Le cycle est une notion du programme de NSI de Terminale, pas de celui de mathématiques expertes.
+Une chaîne fermée qui n'emprunte jamais deux fois la même arête s'appelle un **cycle**. P1 → P2 → P3 → P1 en est un. P1 → P2 → P1 n'en est pas un, car il reprend l'arête P1–P2. Le cycle est une notion du programme de NSI de Terminale, pas de celui de mathématiques expertes.
 :::
 
 ![1. Une chaîne P1, P2, P3, P4 de longueur 3, en orange. 2. Une chaîne fermée P1, P2, P3, P1. 3. Un graphe non connexe : le triangle P1, P2, P3 et l'arête P4-P5 ne sont pas reliés](img/eul-chaine.svg)
@@ -730,7 +744,7 @@ print(f"diagonale : {[m2[i][i] for i in range(4)]} ; degrés : {[sum(l) for l in
 
 **On cherche.** Les allées à reprendre pour une tournée fermée la plus courte possible, et sa longueur.
 
-**Raisonnement.** Démonstration directe : une tournée fermée demande des degrés tous pairs ; reprendre un chemin de A à C ajoute 1 au degré de A et de C, et 2 aux sommets intermédiaires ; on choisit le chemin le plus court.
+**Raisonnement.** Démonstration directe : une tournée fermée demande des degrés tous pairs. Reprendre un chemin de A à C ajoute 1 au degré de A et de C, et 2 aux sommets intermédiaires. On choisit le chemin le plus court.
 
 **Étape 1, la formule.** On note $L$ la longueur de toutes les allées et $D$ celle du chemin repris. La tournée fermée mesure :
 
@@ -876,7 +890,7 @@ print("chaque travée une fois :", prises == sorted(tuple(sorted(a)) for a in ou
 
 **Difficulté : 5/5**
 
-**Énoncé.** Une machine de découpe plasma découpe 600 fois par jour le motif ci-dessous : un rectangle de 240 mm sur 100 mm, partagé par une barre verticale et une barre horizontale en son milieu.
+**Énoncé.** Une machine de découpe plasma découpe 600 fois par jour le motif ci-dessous. C'est un rectangle de 240 mm sur 100 mm, partagé en son milieu par une barre verticale et une barre horizontale.
 
 À chaque fois que la torche s'allume, il faut un **amorçage** de 4 s. Entre deux traits, la torche éteinte se déplace « à vide », en ligne droite.
 
@@ -1011,6 +1025,26 @@ print(f"reprogrammer ({PROGRAMMER} €) est rentable dès le premier jour : {'ou
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Les questions 1 à 3 portent sur le même réseau : A–B, B–C, C–A et C–D.
+
+1. Quelle est la longueur de la chaîne A → B → C → D ? Est-elle fermée ?
+2. Peut-on passer une seule fois dans chaque allée, sans revenir au départ ? Si oui, d'où faut-il partir ?
+3. On range les sommets dans l'ordre A, B, C, D. Écrivez la ligne de C dans la matrice d'adjacence. Que donne sa somme ?
+4. Dans le seul triangle A–B, B–C et C–A, le coefficient de la ligne A et de la colonne B de $M^4$ vaut 5. Que compte ce nombre ?
+5. Cette question vient du cours sur les modèles de graphes. Un élève trouve trois sommets de degré impair dans un réseau. Pourquoi s'est-il trompé ?
+
+**Solution**
+
+1. **Longueur 3, non fermée.** Elle emprunte trois allées, part de A et finit en D. À revoir : [Suivre les arêtes : chaînes et chaînes fermées](#suivre-les-aretes-chaines-et-chaines-fermees).
+2. **Oui, en partant de C ou de D.** Les degrés de A, B, C et D sont 2, 2, 3 et 1. Le réseau est connexe et n'a que deux sommets impairs. À revoir : [la condition](#la-condition).
+3. **(1 ; 1 ; 0 ; 1), de somme 3.** C'est le degré de C. À revoir : [La matrice d'adjacence](#la-matrice-d-adjacence).
+4. **Les chaînes de longueur 4 qui vont de A à B.** Il y en a 5, y compris celles qui repassent par la même allée. À revoir : [Les puissances de M comptent les chaînes](#les-puissances-de-m-comptent-les-chaines).
+5. **Le nombre de sommets impairs est toujours pair.** La somme des degrés vaut le double du nombre de liaisons. À revoir : [la formule des degrés](graphes-modeles-relations.md).
+
+## L'essentiel
+
 - Une chaîne est un trajet le long des arêtes ; sa longueur est son nombre d'arêtes ; une chaîne fermée revient au départ.
 - Un graphe connexe permet d'aller de n'importe quel sommet à n'importe quel autre.
 - La matrice d'adjacence range le graphe ; ses puissances comptent les chaînes.
@@ -1045,12 +1079,7 @@ print(f"reprogrammer ({PROGRAMMER} €) est rentable dès le premier jour : {'ou
 
 ## Vidéos et liens
 
-- [Vidéo — Yvan Monka (« maths-et-tiques ») : Chaînes dans un graphe](https://youtu.be/88D9yWJAYYk)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Chaîne eulérienne](https://youtu.be/5Pe7LegHvBc)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Appliquer le théorème d'Euler](https://youtu.be/DFqQUcINSa8)
-- [Vidéos : les ponts de Königsberg et les graphes eulériens (YouTube)](https://www.youtube.com/results?search_query=ponts+de+K%C3%B6nigsberg+graphe+eul%C3%A9rien)
-- [Vidéos : chaîne eulérienne, théorème d'Euler, terminale maths expertes (YouTube)](https://www.youtube.com/results?search_query=cha%C3%AEne+eul%C3%A9rienne+th%C3%A9or%C3%A8me+euler+maths+expertes)
-- [Vidéos : matrice d'adjacence et nombre de chemins (YouTube)](https://www.youtube.com/results?search_query=matrice+d%27adjacence+nombre+de+chemins+puissance)
 - [Yvan Monka, les graphes (PDF)](https://www.maths-et-tiques.fr/telech/GraphesTESL1.pdf)
-- [Cours de graphes de CPGE : Euler, Hamilton, parcours et Dijkstra (SlideShare)](https://fr.slideshare.net/slideshow/cours-graphes1/94678181)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

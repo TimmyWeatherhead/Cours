@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
 <title id="t">Exercice 4 : arrêt de maintenance, durées en heures ; A consignation 1, B démontage 3, C vidange 2, D roulements 4, E nettoyage 1, F remontage 2, G essais 1 ; dates tôt et tard : A 0 et 0, B 1 et 1, C 1 et 5, D 4 et 4, E 3 et 7, F 8 et 8, G 10 et 10 ; fin à 11 h ; chemin critique A, B, D, F, G en orange ; C et E ont 4 h de marge</title>
 <rect x="1" y="1" width="898" height="358" rx="14" fill="#ffffff" stroke="#d1d5db"/>
-<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="32.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">L&#x27;arrêt de maintenance (durées en heures)</text>
-<line x1="139.0" y1="190.0" x2="177.0" y2="110.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="139.0" y1="190.0" x2="177.0" y2="110.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
 <line x1="139.0" y1="190.0" x2="177.0" y2="270.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
-<line x1="299.0" y1="110.0" x2="357.0" y2="110.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="299.0" y1="110.0" x2="357.0" y2="110.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
 <line x1="299.0" y1="270.0" x2="357.0" y2="270.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
-<line x1="479.0" y1="110.0" x2="537.0" y2="190.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="479.0" y1="110.0" x2="537.0" y2="190.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
 <line x1="479.0" y1="270.0" x2="537.0" y2="190.0" stroke="#1f2937" stroke-width="2" marker-end="url(#ak)"/>
-<line x1="659.0" y1="190.0" x2="717.0" y2="190.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ak)"/>
+<line x1="659.0" y1="190.0" x2="717.0" y2="190.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>
 <rect x="21.0" y="158.0" width="118" height="64" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="80.0" y="182.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">A (1)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="50.0" y="210.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">tôt 0</text>

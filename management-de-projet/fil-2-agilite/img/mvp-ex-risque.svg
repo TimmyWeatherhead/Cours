@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 6 : dépense moyenne selon le risque</title>
+  <rect x="4" y="4" width="912" height="422" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 6 : dépense moyenne selon le risque</text>
+  <polyline points="80.0,360.0 880.0,360.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="364.0" font-size="12.5" fill="#6b7280" text-anchor="end">30</text>
+  <polyline points="80.0,272.5 880.0,272.5" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="276.5" font-size="12.5" fill="#6b7280" text-anchor="end">40</text>
+  <polyline points="80.0,185.0 880.0,185.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="189.0" font-size="12.5" fill="#6b7280" text-anchor="end">50</text>
+  <polyline points="80.0,97.5 880.0,97.5" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="101.5" font-size="12.5" fill="#6b7280" text-anchor="end">60</text>
+  <text x="80.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,0</text>
+  <text x="240.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,1</text>
+  <text x="400.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,2</text>
+  <text x="560.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,3</text>
+  <text x="720.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,4</text>
+  <text x="880.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,5</text>
+  <polyline points="80.0,74.0 80.0,360.0 880.0,360.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880.0" y="402.0" font-size="12.5" fill="#6b7280" text-anchor="end">probabilité que l'idée soit irréalisable</text>
+  <text x="76.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">jours-homme</text>
+  <polyline points="80.0,185.0 880.0,185.0" fill="none" stroke="#6b7280" stroke-width="3"/>
+  <polyline points="80.0,97.5 880.0,316.2" fill="none" stroke="#059669" stroke-width="3"/>
+  <polyline points="80.0,97.5 880.0,272.5" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <circle cx="400.0" cy="185.0" r="5" fill="#059669"/>
+  <text x="394.0" y="207.0" font-size="13" fill="#059669" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">0,20</text>
+  <circle cx="480.0" cy="185.0" r="5" fill="#ea580c"/>
+  <text x="488.0" y="173.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">0,25</text>
+  <text x="112.0" y="205.0" font-size="14" fill="#6b7280" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">construire directement</text>
+  <text x="720.0" y="215.5" font-size="14" fill="#ea580c" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">repère 8 échecs sur 10</text>
+  <text x="656.0" y="281.0" font-size="14" fill="#059669" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">repère tous les échecs</text>
+</svg>

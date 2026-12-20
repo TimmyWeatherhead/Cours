@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 7 : même robot, deux hauteurs de crochet</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : même robot, deux hauteurs de crochet</text>
+  <rect x="100.0" y="255.0" width="270.0" height="72.0" fill="#e9ecf1" stroke="#6b7280" stroke-width="1.5" rx="5"/>
+  <text x="235.0" y="297.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">robot, 1 200 kg</text>
+  <polyline points="235.0,83.0 235.0,105.0" fill="none" stroke="#1f2937" stroke-width="3"/>
+  <polyline points="235.0,105.0 115.0,255.0" fill="none" stroke="#059669" stroke-width="4"/>
+  <circle cx="115.0" cy="255.0" r="4" fill="#1f2937"/>
+  <polyline points="235.0,105.0 355.0,255.0" fill="none" stroke="#059669" stroke-width="4"/>
+  <circle cx="355.0" cy="255.0" r="4" fill="#1f2937"/>
+  <polyline points="235.0,105.0 235.0,255.0" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="235.0" cy="105.0" r="5" fill="#1f2937"/>
+  <text x="227.0" y="247.0" font-size="13" fill="#6b7280" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">h = 1,00 m</text>
+  <text x="367.0" y="213.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">angle 38,7°</text>
+  <text x="367.0" y="233.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold">7 540 N</text>
+  <text x="235.0" y="358.0" font-size="17" fill="#059669" text-anchor="middle" font-weight="bold">accepté</text>
+  <rect x="550.0" y="255.0" width="270.0" height="72.0" fill="#e9ecf1" stroke="#6b7280" stroke-width="1.5" rx="5"/>
+  <text x="685.0" y="297.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">robot, 1 200 kg</text>
+  <polyline points="685.0,173.0 685.0,195.0" fill="none" stroke="#1f2937" stroke-width="3"/>
+  <polyline points="685.0,195.0 565.0,255.0" fill="none" stroke="#dc2626" stroke-width="4"/>
+  <circle cx="565.0" cy="255.0" r="4" fill="#1f2937"/>
+  <polyline points="685.0,195.0 805.0,255.0" fill="none" stroke="#dc2626" stroke-width="4"/>
+  <circle cx="805.0" cy="255.0" r="4" fill="#1f2937"/>
+  <polyline points="685.0,195.0 685.0,255.0" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="685.0" cy="195.0" r="5" fill="#1f2937"/>
+  <text x="677.0" y="247.0" font-size="13" fill="#6b7280" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">h = 0,40 m</text>
+  <text x="817.0" y="213.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">angle 63,4°</text>
+  <text x="817.0" y="233.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">13 160 N</text>
+  <text x="685.0" y="358.0" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">refusé</text>
+</svg>

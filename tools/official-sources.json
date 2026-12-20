@@ -157,6 +157,18 @@
       "note": "Enseignement de spécialité de STI2D, distinct du programme de mathématiques du tronc commun technologique. Le 13 décembre 2026 (nombres-complexes.md) : annexe 2 relue (cache.media.education.gouv.fr, spe591_annexe2_22-1_1063856.pdf), partie mathématiques « Nombres complexes » : forme algébrique, conjugué, module, affixe, argument, forme trigonométrique ; notation exponentielle renvoyée à la terminale : mention « forme algébrique dès la première » du cours exacte. Le 13 décembre 2026 (moindres-carres.md) : ni série à deux variables ni ajustement ; « statistique » seulement pour les incertitudes de mesure (type A)."
     },
     {
+      "id": "innovation-technologique-premiere-sti2d-2019",
+      "citation": "Programme d'innovation technologique et d'ingénierie et développement durable de première STI2D (BO spécial n° 1 du 22 janvier 2019)",
+      "authority": "france",
+      "url": "https://www.education.gouv.fr/bo/19/Special1/MENE1901591A.htm",
+      "status": "en vigueur",
+      "applies_from": "2019-09-01",
+      "applies_until": null,
+      "replaced_by": null,
+      "verified": "2026-12-20",
+      "note": "Ajouté le 20 décembre 2026 pour le premier cours officiel de technologie de première (demande de Timmy). Arrêté du 17 janvier 2019 (NOR MENE1901591A, BO spécial n° 1 du 22 janvier 2019), annexe 1 : « Programme d'enseignement de spécialité d'innovation technologique et d'ingénierie et développement durable de la classe de première, et d'ingénierie, innovation et développement durable de la classe terminale » ; en vigueur en première depuis la rentrée 2019. Annexe relue le 20 décembre 2026 dans le texte de l'arrêté diffusé par le SNES (arrete_sti2d_ensemble.pdf, version sans date de signature) ; ses titres concordent avec ceux de la page du BO, qui refuse la lecture automatique (HTTP 403) : partie 1.2 « Outils de l'ingénierie système » (typologie des systèmes, approche système, approche processus, cycle en V, analyse du besoin, IVVQ) et compétence CO2.1 « Décoder le cahier des charges d'un produit ». Aucun texte plus récent trouvé le 20 décembre 2026."
+    },
+    {
       "id": "physique-chimie-premiere-2019",
       "citation": "Programme de spécialité physique-chimie de première générale (BO spécial n° 1 du 22 janvier 2019)",
       "authority": "france",

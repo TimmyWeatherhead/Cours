@@ -1,1 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="903" height="520" viewBox="0 0 903 520" role="img" font-family="Segoe UI, Arial, sans-serif"><title>Masse d'une palette : 5 couches de 144 kg, total 720 kg</title><desc>Histogramme des masses par couche et masse totale</desc><rect x="0" y="0" width="903" height="520" fill="#ffffff" stroke="none" /><rect x="200.0" y="170.0" width="70.0" height="230.0" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.6" /><rect x="320.0" y="170.0" width="70.0" height="230.0" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.6" /><rect x="440.0" y="170.0" width="70.0" height="230.0" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.6" /><rect x="560.0" y="170.0" width="70.0" height="230.0" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.6" /><rect x="680.0" y="170.0" width="70.0" height="230.0" fill="#c7d2fe" stroke="#4338ca" stroke-width="1.6" /><line x1="144.0" y1="400.0" x2="156.0" y2="400.0" stroke="#64748b" stroke-width="1.2" /><line x1="144.0" y1="285.0" x2="156.0" y2="285.0" stroke="#64748b" stroke-width="1.2" /><line x1="144.0" y1="170.0" x2="156.0" y2="170.0" stroke="#64748b" stroke-width="1.2" /><line x1="150.0" y1="400.0" x2="830.0" y2="400.0" stroke="#64748b" stroke-width="1.5" /><line x1="150.0" y1="170.0" x2="150.0" y2="400.0" stroke="#374151" stroke-width="1.5" /><text x="450.0" y="105.0" font-size="18" fill="#1f2937" text-anchor="middle">Masse d'une palette : 5 couches de 144 kg, total 720 kg</text><text x="138.0" y="405.0" font-size="13" fill="#374151" text-anchor="end">0</text><text x="138.0" y="290.0" font-size="13" fill="#374151" text-anchor="end">72 kg</text><text x="138.0" y="175.0" font-size="13" fill="#374151" text-anchor="end">144 kg</text><text x="235.0" y="425.0" font-size="13" fill="#374151" text-anchor="middle">couche 1</text><text x="235.0" y="160.0" font-size="13" fill="#1f2937" text-anchor="middle">144 kg</text><text x="355.0" y="425.0" font-size="13" fill="#374151" text-anchor="middle">couche 2</text><text x="355.0" y="160.0" font-size="13" fill="#1f2937" text-anchor="middle">144 kg</text><text x="475.0" y="425.0" font-size="13" fill="#374151" text-anchor="middle">couche 3</text><text x="475.0" y="160.0" font-size="13" fill="#1f2937" text-anchor="middle">144 kg</text><text x="595.0" y="425.0" font-size="13" fill="#374151" text-anchor="middle">couche 4</text><text x="595.0" y="160.0" font-size="13" fill="#1f2937" text-anchor="middle">144 kg</text><text x="715.0" y="425.0" font-size="13" fill="#374151" text-anchor="middle">couche 5</text><text x="715.0" y="160.0" font-size="13" fill="#1f2937" text-anchor="middle">144 kg</text><text x="490.0" y="133.0" font-size="16" fill="#059669" text-anchor="middle">masse totale M = 720 kg</text><!-- id: Marklhor-RES-TEC-3EM-002 --></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" font-family="Arial, Helvetica, sans-serif">
+  <title>Une palette de 60 cartons en 10 minutes</title>
+  <rect x="4" y="4" width="912" height="422" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Une palette de 60 cartons en 10 minutes</text>
+  <polyline points="80.0,360.0 880.0,360.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="364.0" font-size="12.5" fill="#6b7280" text-anchor="end">0</text>
+  <polyline points="80.0,309.1 880.0,309.1" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="313.1" font-size="12.5" fill="#6b7280" text-anchor="end">12</text>
+  <polyline points="80.0,258.2 880.0,258.2" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="262.2" font-size="12.5" fill="#6b7280" text-anchor="end">24</text>
+  <polyline points="80.0,207.3 880.0,207.3" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="211.3" font-size="12.5" fill="#6b7280" text-anchor="end">36</text>
+  <polyline points="80.0,156.4 880.0,156.4" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="160.4" font-size="12.5" fill="#6b7280" text-anchor="end">48</text>
+  <polyline points="80.0,105.5 880.0,105.5" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="109.5" font-size="12.5" fill="#6b7280" text-anchor="end">60</text>
+  <text x="80.0" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0</text>
+  <text x="225.5" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">2</text>
+  <text x="370.9" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">4</text>
+  <text x="516.4" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">6</text>
+  <text x="661.8" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">8</text>
+  <text x="807.3" y="380.0" font-size="12.5" fill="#6b7280" text-anchor="middle">10</text>
+  <polyline points="80.0,74.0 80.0,360.0 880.0,360.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880.0" y="402.0" font-size="12.5" fill="#6b7280" text-anchor="end">temps (min)</text>
+  <text x="76.0" y="66.0" font-size="12.5" fill="#6b7280" text-anchor="start">cartons posés</text>
+  <polyline points="80.0,360.0 807.3,105.5" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <circle cx="225.5" cy="309.1" r="6" fill="#ea580c"/>
+  <text x="215.5" y="299.1" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">couche 1</text>
+  <circle cx="370.9" cy="258.2" r="6" fill="#ea580c"/>
+  <text x="360.9" y="248.2" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">couche 2</text>
+  <circle cx="516.4" cy="207.3" r="6" fill="#ea580c"/>
+  <text x="506.4" y="197.3" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">couche 3</text>
+  <circle cx="661.8" cy="156.4" r="6" fill="#ea580c"/>
+  <text x="651.8" y="146.4" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">couche 4</text>
+  <circle cx="807.3" cy="105.5" r="6" fill="#ea580c"/>
+  <text x="797.3" y="95.5" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">couche 5</text>
+  <text x="487.3" y="266.7" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">6 cartons par minute</text>
+</svg>
