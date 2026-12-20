@@ -44,7 +44,7 @@ Une méthode ne se choisit pas par mode mais par la nature du risque dominant du
 
 ```mermaid
 flowchart TB
-    A["Incertitude du besoin<br/>élevée ?"] --> B["Famille 1<br/>exploration"]
+    A["Incertitude du besoin<br/>élevée ?"] -- "oui" --> B["Famille 1<br/>exploration"]
     A -- "non" --> C["Le besoin se<br/>spécifie ?"]
     C -- "oui, réglementaire" --> D["Famille 2<br/>produit et conception<br/>cycle en V, Stage-Gate"]
     C -- "flux continu" --> E["Famille 3<br/>flux et exploitation<br/>Lean, Kanban, TPM"]

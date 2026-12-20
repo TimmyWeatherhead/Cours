@@ -3,10 +3,10 @@ titre: Progression · de la 3ème à la 2nde
 niveau: debutant
 tags: [parcours, progression, 3eme, seconde]
 ordre: 3
-resume: Palier 1 : les notions qui fondent les cinq fils rouges, avec prérequis, extensions et exercices pivots.
+resume: Palier 1 : les notions qui fondent les cinq premiers fils rouges, avec prérequis, extensions et exercices pivots.
 ---
 
-> Objectif du palier : **poser les fondations des 5 fils rouges**. C'est l'étape à ne pas brûler : chaque notion de ce palier est un prérequis direct de plusieurs maillons du lycée et du BUT.
+> Objectif du palier : **poser les fondations des cinq premiers fils rouges**. C'est l'étape à ne pas brûler : chaque notion de ce palier est un prérequis direct de plusieurs maillons du lycée et du BUT.
 >
 > Ordre conseillé : suivre les fiches dans l'ordre numéroté, en enchaînant les fils rouges plutôt que de finir un fil avant de commencer l'autre.
 
@@ -226,7 +226,7 @@ flowchart TB
 
 # P1.8 · Trigonométrie du triangle rectangle *(fil 3)*
 
-> **Cours** : [Trigonométrie du triangle rectangle : cos, sin, tan](../fil-3-trigonometrie/trigonometrie-triangle.md)
+> **Cours** : [Trigonométrie dans le triangle rectangle : cosinus, sinus, tangente](../fil-3-trigonometrie/trigonometrie-triangle.md)
 
 - **Prérequis** : Pythagore (P1.4).
 - **Extension** : radians et cercle trigonométrique (P2.9), complexes (P2.10), transmissions et vibrations (BUT).
@@ -249,9 +249,9 @@ flowchart TB
 
 ---
 
-# P1.9 · Statistiques descriptives *(fil 4, 2nde)*
+# P1.9 · Statistiques descriptives et dispersion *(fil 4, 3ème puis 2nde)*
 
-> **Cours** : [Statistiques descriptives : moyenne, médiane, écart-type](../fil-4-statistiques/statistiques-descriptives.md)
+> **Cours** : [Statistiques descriptives : moyenne, médiane, quartiles](../fil-4-statistiques/statistiques-descriptives.md) (3ème), puis [Écart type : mesurer la dispersion d'une série](../fil-4-statistiques/ecart-type-dispersion.md) (2nde)
 
 - **Prérequis** : calcul numérique.
 - **Extension** : probabilités (P1.10), loi binomiale (P2.12), loi normale (BAC+1, ressource R1.03 du BUT), **MSP et capabilité** (BUT).
@@ -272,7 +272,7 @@ flowchart TB
         direction TB
         B1["24,80 · 25,00 · 25,20<br/>moyenne 25,00 —<br/>pièces irrégulières"]
     end
-    C["Même moyenne ≠<br/>même qualité :<br/>l'écart-type mesure<br/>la dispersion"] --- LotA
+    C["Même moyenne ≠<br/>même qualité :<br/>l'écart type mesure<br/>la dispersion"] --- LotA
     C --- LotB
 ```
 
@@ -281,7 +281,7 @@ flowchart TB
 
 ---
 
-# P1.10 · Probabilités simples *(fil 4, 3ème-2nde)*
+# P1.10 · Probabilités simples *(fil 4, 3ème)*
 
 > **Cours** : [Probabilités simples : quantifier le hasard d'un lot](../fil-4-statistiques/probabilites-simples.md)
 

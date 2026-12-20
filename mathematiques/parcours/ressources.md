@@ -44,7 +44,7 @@ flowchart TB
 
 # Méthodes et fiches spécifiques
 
-- [Maths-Cours — algorithme de Dijkstra étape par étape](https://www.maths-cours.fr/methode/algorithme-de-dijkstra-etape-par-etape/) : méthode détaillée, à relier au fil rouge 5 (algorithmique).
+- [Maths-Cours — algorithme de Dijkstra étape par étape](https://www.maths-cours.fr/methode/algorithme-de-dijkstra-etape-par-etape/) : méthode détaillée, à relier au fil rouge 6 (graphes et réseaux).
 - [Mathématiques faciles — polynômes](https://www.mathematiquesfaciles.com/polynomes_2_43261.htm) : fiche pratique sur les polynômes, base du calcul des dérivées (fil rouge 1).
 
 # Vidéos (référence transversale)

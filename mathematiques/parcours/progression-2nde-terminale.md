@@ -52,6 +52,7 @@ flowchart TB
     M1 --> M15
     M12 --> M15
     click M1 href "../fil-1-linearite/fonctions-reference-second-degre.md"
+    click M2 href "../fil-1-linearite/derivation-vitesse.md"
     click M3 href "../fil-1-linearite/suites-limites.md"
     click M4 href "../fil-1-linearite/exponentielle-logarithme.md"
     click M5 href "../fil-1-linearite/integrales.md"
@@ -94,6 +95,8 @@ flowchart TB
 
 # P2.2 · Dérivation *(fil 1, 1ère)* ⭐ pivot du palier
 
+> **Cours** : [La dérivation : de la vitesse moyenne à la vitesse instantanée](../fil-1-linearite/derivation-vitesse.md)
+
 - **Prérequis** : variations (P2.1), proportionnalité locale.
 - **Extension** : intégrales (P2.5), équations différentielles (BUT : via mécanique/électricité).
 - **Application GMP** : **vitesse = dérivée de la position, accélération = dérivée de la vitesse** ; pente d'une rampe ; débit instantané.
@@ -101,7 +104,7 @@ flowchart TB
 
 $$f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h} \qquad (x^n)' = n\,x^{n-1} \qquad (uv)' = u'v + uv'$$
 
-- **Schéma à produire** (la sécante qui devient tangente) et **chapitre complet** : [La dérivation : de la vitesse moyenne à la vitesse instantanée](../fil-1-linearite/derivation-vitesse.md).
+- **Schéma à produire** (la sécante qui devient tangente) : celui du cours.
 - **Exercice pivot** : la position d'un chariot est $x(t) = 3t^2 - t$ (m, s). Vitesse à $t = 2$ s ? *Rép. : $x'(t) = 6t - 1$, soit 11 m/s.*
 - **Ressources vidéo et fiches** : [YouTube — Yvan Monka, nombre dérivé](https://www.youtube.com/results?search_query=yvan+monka+nombre+d%C3%A9riv%C3%A9+premi%C3%A8re) · [Mathématiques faciles — polynômes](https://www.mathematiquesfaciles.com/polynomes_2_43261.htm) · [XM1Math — 1ère spé](https://www.xm1math.net/premiere_spe_gen/index.html#SECTION1)
 
@@ -278,6 +281,8 @@ flowchart TB
 # P2.10 · Nombres complexes : de la forme algébrique à la forme exponentielle *(fils 2 et 3, Tle maths expertes)* ⭐ pivot vers le BUT
 
 > **Cours** : [Nombres complexes : un point du plan qu'on peut multiplier](../fil-3-trigonometrie/nombres-complexes.md) (fil 3), puis le maillon partagé avec le fil 2 : [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md)
+>
+> **Pour aller plus loin** : [Polynômes et racines complexes : factoriser par z − a](../fil-3-trigonometrie/polynomes-racines-complexes.md)
 
 - **Prérequis** : cercle trigonométrique (P2.9), repères (P1.6), exponentielle (P2.4).
 - **Extension** : **changement de base par rotation** — voir le chapitre complet [Changement de base : multiplier par eⁱᶿ, c'est tourner](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) — puis alternatif sinusoïdal, torseurs (BUT).

@@ -36,7 +36,7 @@ $$\sum F = \rho Q (v_2 - v_1)$$
 # Équations de Navier-Stokes, écoulements de Couette et de Poiseuille, couche limite *(fil 8, BAC+4)*
 
 - **Cours** : [Équations de Navier-Stokes, écoulements de Couette et de Poiseuille, couche limite](../fil-8-mecanique-fluides/navier-stokes-poiseuille-couche-limite.md)
-- **Vient de** : [quantité de mouvement, pompe et réseau](../fil-8-mecanique-fluides/quantite-mouvement-pompes-reseau.md) (BUT), [fluides réels et pertes de charge](../fil-8-mecanique-fluides/pertes-de-charge-fluides-reels.md) (BUT)
+- **Vient de** : [quantité de mouvement, pompe et réseau](../fil-8-mecanique-fluides/quantite-mouvement-pompes-reseau.md) (BAC+3), [fluides réels et pertes de charge](../fil-8-mecanique-fluides/pertes-de-charge-fluides-reels.md) (BUT)
 - **Outil maths** : [équations différentielles](../../mathematiques/fil-1-linearite/equations-differentielles.md), [intégrales](../../mathematiques/fil-1-linearite/integrales.md)
 - **Sert à** : la lubrification des guidages et des paliers, les fuites des composants hydrauliques, la simulation numérique des écoulements
 - **Formule clé** :

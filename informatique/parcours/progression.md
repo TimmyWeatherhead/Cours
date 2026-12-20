@@ -1,0 +1,105 @@
+---
+titre: Progression en informatique, de la première boucle à l'application
+niveau: avance
+tags: [parcours, progression, informatique]
+ordre: 1
+resume: Les cours d'informatique dans l'ordre de lecture, chapitre par chapitre, avec ce que chacun apprend à faire et un chemin court selon votre projet.
+---
+
+> Un même exemple revient dans la plupart des cours : la **GMAO** (gestion de la maintenance assistée par ordinateur) d'un atelier d'usinage. On la programme, on la modélise, puis on lui donne une base de données et des pages web.
+
+# Le chemin d'ensemble
+
+```mermaid
+flowchart TB
+    PY["Python<br/>programmer"] --> UML["UML<br/>dessiner le système"]
+    UML --> BES["Analyse du besoin<br/>décrire l'usage"]
+    BES --> DDD["Conception logicielle<br/>modéliser le métier"]
+    DDD --> PAT["Design patterns<br/>solutions éprouvées"]
+    DDD --> WEB["Développement web<br/>pages et API"]
+    PY --> BDD["Bases de données<br/>ranger et interroger"]
+```
+
+# Python
+
+Écrire un programme, puis l'organiser en objets.
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [Les boucles en Python](../python/boucles-python.md) | BAC+1 | Répéter une action et cumuler une somme |
+| 2 | [Programmation orientée objet en Python](../python/poo.md) | Terminale | Créer une classe et protéger ses données |
+| 3 | [Héritage, polymorphisme et protocoles en Python](../python/poo-heritage-polymorphisme.md) | BAC+1 | Réutiliser une classe sans copier son code |
+
+# UML
+
+Dessiner un logiciel avant de l'écrire.
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [UML 2 : les diagrammes de structure](../uml/uml2-par-la-pratique.md) | BAC+1 | Dessiner les classes et leurs liens |
+| 2 | [UML 2 : les diagrammes de comportement](../uml/uml-diagrammes-comportement.md) | BAC+1 | Dessiner ce que fait le système, étape par étape |
+
+# Analyse du besoin
+
+Écrire ce que l'utilisateur attend, puis le tester.
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [Décrire un cas d'utilisation : scénarios, règles de gestion et tests d'acceptation](../analyse-du-besoin/diagramme-cas-utilisation-scenario.md) | BAC+1 | Écrire un scénario et ses tests d'acceptation |
+
+# Conception logicielle
+
+Construire le logiciel autour du métier, avec la conception pilotée par le domaine (DDD, *Domain-Driven Design*).
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [Le langage omniprésent et les contextes délimités](../conception-logicielle/ddd-langage-et-contextes.md) | BAC+2 | Partager les mots du métier et découper le logiciel |
+| 2 | [Entités, objets-valeurs et agrégats](../conception-logicielle/entites-objets-valeurs-agregats.md) | BAC+2 | Modéliser les objets du métier et leurs règles |
+| 3 | [Écrire les tests d'abord : le développement piloté par les tests](../conception-logicielle/tests-d-abord.md) | BAC+2 | Écrire le test avant le code |
+| 4 | [L'architecture hexagonale : ports et adaptateurs](../conception-logicielle/architecture-hexagonale.md) | BAC+3 | Séparer le métier de la base de données et du web |
+
+# Design patterns
+
+Reconnaître un problème courant et lui appliquer une solution connue.
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [Patrons de conception : principes SOLID et patrons de création](../design-patterns/design-patterns.md) | BAC+2 | Appliquer SOLID et choisir comment créer un objet |
+| 2 | [Patrons de conception structurels](../design-patterns/design-patterns-structurels.md) | BAC+2 | Assembler des objets sans figer le code |
+| 3 | [Patrons de conception : les patrons comportementaux](../design-patterns/design-patterns-comportementaux.md) | BAC+2 | Répartir le travail entre les objets |
+
+# Bases de données
+
+Ranger les données, puis les retrouver.
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [Bases relationnelles et SQL : tables, clés et jointures](../bases-de-donnees/bases-relationnelles-sql.md) | Terminale | Créer des tables et les interroger en SQL |
+| 2 | [Jointures SQL : interne, externes, auto-jointure et anti-jointure](../bases-de-donnees/jointures-sql.md) | BAC+1 | Choisir la bonne jointure |
+| 3 | [Bases orientées graphe : nœuds, relations et requêtes Cypher](../bases-de-donnees/bases-orientees-graphe.md) | BAC+2 | Interroger des relations avec Cypher |
+| 4 | [Graphes de connaissance : ontologie, triplets RDF et inférence](../bases-de-donnees/graphes-de-connaissance.md) | BAC+3 | Relier des concepts et en déduire des faits |
+
+# Développement web
+
+Montrer l'application à l'utilisateur.
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [Le HTML sémantique : structurer une page web](../developpement-web/html-semantique.md) | BAC+1 | Structurer une page |
+| 2 | [CSS : sélecteurs, cascade et mise en page](../developpement-web/css-mise-en-page.md) | BAC+1 | Mettre la page en forme |
+| 3 | [L'accessibilité numérique et le RGAA](../developpement-web/accessibilite-rgaa.md) | BAC+2 | Rendre la page utilisable par tous |
+| 4 | [HTTP et API REST : exposer le domaine sur le web](../developpement-web/http-api-rest.md) | BAC+2 | Faire dialoguer la page et le serveur |
+
+# Un chemin court selon votre projet
+
+| Votre projet | Cours à lire, dans l'ordre |
+|---|---|
+| Débuter en programmation | [Boucles](../python/boucles-python.md), puis [objets](../python/poo.md) |
+| Interroger une base | [Bases relationnelles](../bases-de-donnees/bases-relationnelles-sql.md), puis [jointures](../bases-de-donnees/jointures-sql.md) |
+| Faire une page web | [HTML](../developpement-web/html-semantique.md), [CSS](../developpement-web/css-mise-en-page.md), puis [accessibilité](../developpement-web/accessibilite-rgaa.md) |
+| Concevoir une application | [Cas d'utilisation](../analyse-du-besoin/diagramme-cas-utilisation-scenario.md), [langage du métier](../conception-logicielle/ddd-langage-et-contextes.md), puis [architecture hexagonale](../conception-logicielle/architecture-hexagonale.md) |
+
+# Les liens avec les mathématiques
+
+- [Algorithmique et boucles](../../mathematiques/fil-5-algorithmique/algorithmique-boucles.md) prépare le premier cours de Python.
+- [Modéliser des relations avec des graphes](../../mathematiques/fil-6-graphes-reseaux/graphes-modeles-relations.md) prépare les bases orientées graphe.
