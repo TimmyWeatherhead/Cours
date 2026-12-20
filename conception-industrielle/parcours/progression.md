@@ -1,0 +1,66 @@
+---
+titre: Progression en conception industrielle, du besoin à la mise en service
+niveau: avance
+tags: [parcours, progression, conception, industrie]
+ordre: 1
+resume: Les 12 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
+---
+
+> Une seule histoire relie les cours : l'entreprise fictive **AeroRive** veut une **cellule robotisée de palettisation**. On part de son besoin, on choisit et on décrit une solution, puis on l'installe dans l'atelier.
+
+# Les trois fils rouges
+
+```mermaid
+flowchart TB
+    F1["Fil 1 · Le besoin<br/>à quoi ça doit servir"] --> F2["Fil 2 · La technique<br/>comment ça marche,<br/>comment ça peut échouer"]
+    F2 --> F3["Fil 3 · L'intégration<br/>chantier, essais,<br/>réception"]
+```
+
+# Fil 1 · Analyse fonctionnelle du besoin
+
+On décrit ce que le produit doit faire, sans parler de solution.
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [Le besoin et sa validation : la bête à cornes](../fil-1-analyse-besoin/besoin-bete-a-cornes.md) | BAC+1 | Énoncer un besoin et vérifier qu'il est réel |
+| 2 | [Le milieu extérieur et le diagramme pieuvre](../fil-1-analyse-besoin/milieu-exterieur-pieuvre.md) | BAC+1 | Lister ce qui entoure le produit, à chaque étape de sa vie |
+| 3 | [Les fonctions de service et leur hiérarchie](../fil-1-analyse-besoin/fonctions-de-service.md) | BAC+1 | Écrire les fonctions attendues et les classer par importance |
+| 4 | [Critères, niveaux et flexibilité](../fil-1-analyse-besoin/criteres-niveaux-flexibilite.md) | BAC+2 | Chiffrer chaque fonction : critère, niveau, marge de négociation |
+| 5 | [Le cahier des charges fonctionnel](../fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md) | BAC+2 | Rédiger le cahier des charges et comparer les offres |
+
+# Fil 2 · Analyse fonctionnelle technique
+
+La solution est choisie : on décrit comment elle marche, puis comment elle peut échouer.
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [De la fonction de service à la fonction technique](../fil-2-analyse-technique/analyse-fonctionnelle-interne.md) | BAC+2 | Relier chaque fonction attendue aux organes qui l'assurent |
+| 2 | [Le diagramme FAST](../fil-2-analyse-technique/diagramme-fast.md) | BAC+2 | Passer d'une fonction aux solutions, par « comment ? » et « pourquoi ? » |
+| 3 | [SADT et IDEF0 : modéliser les activités](../fil-2-analyse-technique/sadt-idef0.md) | BAC+2 | Décrire les activités d'un système et les découper |
+| 4 | [Le diagramme de blocs : flux et interfaces](../fil-2-analyse-technique/diagramme-de-blocs.md) | BAC+2 | Montrer les flux et spécifier les interfaces |
+| 5 | [Des fonctions techniques à l'AMDEC](../fil-2-analyse-technique/vers-amdec.md) | BAC+3 | Classer les défaillances d'une conception et choisir les actions |
+| 6 | [AMDEC procédé : maîtriser les risques d'une fabrication](../fil-2-analyse-technique/amdec-processus-fabrication.md) | BAC+3 | Classer les défaillances d'une fabrication et bâtir le plan de contrôle |
+
+# Fil 3 · Acquisition et intégration d'un moyen neuf
+
+La machine arrive à l'atelier : on prépare, on installe, on essaie, on réceptionne.
+
+| Ordre | Cours | Classe | Ce qu'on sait faire à la fin |
+|---|---|---|---|
+| 1 | [AMDEC du moyen neuf, chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md) | BAC+3 | Préparer le chantier, conduire les essais et prononcer la réception |
+
+# Par où commencer
+
+| Votre question | Commencez par |
+|---|---|
+| Je découvre l'analyse fonctionnelle | [La bête à cornes](../fil-1-analyse-besoin/besoin-bete-a-cornes.md) |
+| Je dois consulter des fournisseurs | [Le cahier des charges fonctionnel](../fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md) |
+| Je dois expliquer comment marche une machine | [Le diagramme FAST](../fil-2-analyse-technique/diagramme-fast.md) |
+| Je dois réduire les risques d'une fabrication | [L'AMDEC procédé](../fil-2-analyse-technique/amdec-processus-fabrication.md) |
+| Je réceptionne une machine neuve | [Chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md) |
+
+# Les liens avec les autres matières
+
+- **Piloter le projet** : [contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md), [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md), [risques](../../management-de-projet/fil-4-pilotage/risques.md).
+- **Dimensionner les pièces** : [progression en résistance des matériaux](../../resistance-des-materiaux/parcours/progression.md).
+- **Coter et contrôler** : [cotes limites et tolérances](../../mathematiques/fil-7-dimensionnel/tolerances-cotes-limites.md), premier cours du fil 7 de mathématiques.
