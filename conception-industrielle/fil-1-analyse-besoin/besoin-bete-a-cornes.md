@@ -18,7 +18,7 @@ resume: Avant de chercher une machine, on énonce le besoin qu'elle doit satisfa
 - chiffrer la cadence et la charge d'un poste, et les comparer à un repère de prévention (exercices 3 et 5) ;
 - valider un besoin sur la durée d'amortissement (exercices 4 et 5) ;
 - combiner deux risques de disparition (exercice 6) ;
-- choisir entre acheter et louer quand le besoin peut disparaître (exercice 7).
+- choisir entre deux offres, ou entre acheter et louer (exercices 5 et 7).
 
 **Par où passer :**
 
@@ -94,6 +94,8 @@ Cette règle évite de discuter d'une machine que personne n'a encore justifiée
 - **Flèche violette.** Elle mène au but, encadré en vert.
 - **Interprétation.** Aucune case ne cite une technologie : un robot, un convoyeur ou une personne pourraient atteindre le même but.
 
+Le but se trouve plus facilement en regardant la matière d'œuvre **avant** et **après** le passage dans le produit. Avant : des cartons en vrac en bout de ligne. Après : des cartons rangés sur une palette, prêts à partir. Ce changement d'état est ce que le produit apporte, sa **valeur ajoutée**.
+
 Un schéma décrit un seul service. Si le produit en rend deux, à deux utilisateurs différents, on trace deux bêtes à cornes.
 
 ## Règle 2 : énoncer le besoin en une phrase, sans solution
@@ -103,6 +105,17 @@ Cette règle évite qu'une solution se cache dans la phrase. On relit la bête �
 - **Le nom du produit est générique.** On écrit « moyen de palettisation », pas « robot six axes ».
 - **Le verbe dit un résultat.** « Constituer des palettes » est un résultat. « Saisir les cartons par ventouses » décrit déjà une solution.
 - **La phrase accepte plusieurs solutions.** On cherche deux technologies très différentes qui la respectent. Si l'on n'en trouve qu'une, une solution est cachée dans la phrase.
+
+Certains verbes nomment un procédé, donc une solution. On les remplace par le résultat attendu :
+
+| Verbe à éviter | Ce qu'il impose | Verbe de résultat |
+|---|---|---|
+| visser | des vis | assembler de façon démontable |
+| souffler | de l'air | refroidir, sécher ou nettoyer |
+| pincer, aspirer | une pince, une ventouse | prendre, tenir |
+| convoyer | un convoyeur | déplacer |
+
+Un procédé peut être imposé par un plan ou par une norme. On le garde alors, et l'on écrit d'où vient cette obligation.
 
 ![Bête à cornes du futur moyen de palettisation d'AeroRive : il rend service au service conditionnement, il agit sur les cartons de 12 kg, à 20 cartons par minute, dans le but de constituer des palettes de 40 cartons prêtes à expédier, sans port de charge](img/af-bete-palettisation.svg)
 
@@ -238,7 +251,18 @@ $$V = \frac{S}{C}$$
 - **Résultat.** $V_1 = \dfrac{16}{200} = 0{,}08$ et $V_2 = \dfrac{12}{120} = 0{,}10$ point par k€.
 - **Interprétation.** La seconde offre donne plus de satisfaction par euro. Le rapport ne suffit pas : on vérifie d'abord que chaque offre atteint le minimum exigé.
 
-C'est une définition, pas une loi à démontrer. Sans besoin énoncé, on ne peut pas donner la note $S$ : il ne reste que le prix.
+**D'où vient la note $S$ ?** On liste ce que l'utilisateur attend, et l'on donne un poids à chaque attente avec lui. On note ensuite chaque offre sur 20, puis on calcule la moyenne pondérée.
+
+| Attente | Poids | Offre 1 | Offre 2 |
+|---|---|---|---|
+| tenir la cadence | 2 | 18 | 14 |
+| supprimer le port de charge | 2 | 16 | 12 |
+| accepter deux formats de carton | 1 | 12 | 8 |
+| **Note $S$** | 5 | **16** | **12** |
+
+Pour l'offre 1, la moyenne vaut $(2 \times 18 + 2 \times 16 + 1 \times 12)/5 = 80/5 = 16$. Les notes viennent d'essais ou de documents du fournisseur, pas d'une impression.
+
+Le rapport $V$ est une définition, pas une loi à démontrer. Sans besoin énoncé, on ne peut pas donner la note $S$ : il ne reste que le prix.
 
 ## Tableau des symboles et des termes
 
@@ -366,7 +390,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Difficulté : 1/5**
 
-Dans un atelier d'assemblage, des opérateurs vissent à la main 4 vis sur chaque carter de boîte de vitesses. La ligne sort 90 carters par heure. Les opérateurs ont mal au poignet, et le contrôle final trouve des vis mal serrées. Le chef d'atelier demande « une visseuse automatique ».
+Dans un atelier d'assemblage, des opérateurs vissent à la main 4 vis sur chaque carter de boîte de vitesses. Le plan du carter impose ces vis. La ligne sort 90 carters par heure. Les opérateurs ont mal au poignet, et le contrôle final trouve des vis mal serrées. Le chef d'atelier demande « une visseuse automatique ».
 
 1. Donner au produit un nom qui ne cite pas de solution.
 2. Répondre aux trois questions de la bête à cornes.
@@ -375,7 +399,7 @@ Dans un atelier d'assemblage, des opérateurs vissent à la main 4 vis sur chaqu
 
 **Solution**
 
-1. « Moyen de vissage des carters ». Le mot « visseuse automatique » désigne déjà une machine.
+1. « Moyen de vissage des carters ». Le mot « visseuse automatique » désigne déjà une machine. On garde « vissage », car les 4 vis sont imposées par la conception du carter.
 
 2. Il rend service aux opérateurs de l'atelier d'assemblage. Il agit sur les vis et les carters. Son but : assembler chaque carter avec 4 vis serrées au bon couple, sans effort du poignet.
 
@@ -456,15 +480,17 @@ Une fonderie veut acheter un moyen d'ébavurage : il retire les bavures, ces res
 3. Quel risque annuel maximal, au dixième de pour cent, permettrait de valider sur 6 ans ?
 4. Avec 10 % par an, sur combien d'années entières au plus le besoin est-il validé ?
 
+**Rappel.** La question 4 se résout par essais, avec la touche « puissance » de la calculatrice. Le [logarithme](../../mathematiques/fil-1-linearite/exponentielle-logarithme.md) donne la réponse directement : il sert dans la démonstration, que vous pouvez passer à la première lecture.
+
 **Solution**
 
 1. $P_6 = (1 - 0{,}10)^6 = 0{,}9^6 \approx 0{,}53$.
 
 2. Non : 0,53 est inférieur à 0,60.
 
-3. La démonstration donne $1 - 0{,}60^{1/6} \approx 0{,}0816$. On arrondit vers le bas : 8,1 % par an.
+3. La démonstration donne $1 - 0{,}60^{1/6} \approx 0{,}0816$. On écrit 8,1 % par an, et non 8,2 % : c'est une limite à ne pas dépasser, donc on arrondit vers le bas (piège n°5).
 
-4. La démonstration donne $\dfrac{\ln 0{,}60}{\ln 0{,}90} \approx 4{,}85$. Le besoin est validé sur 4 ans au plus. Contrôle : $0{,}9^4 \approx 0{,}66$ dépasse le seuil, $0{,}9^5 \approx 0{,}59$ ne l'atteint pas.
+4. On essaie les années une par une : $0{,}9^4 \approx 0{,}66$ dépasse le seuil, $0{,}9^5 \approx 0{,}59$ ne l'atteint pas. Le besoin est validé sur 4 ans au plus. La démonstration retrouve ce résultat avec le logarithme : 4,85 ans, donc 4 années entières.
 
 ::: demonstration
 
@@ -557,6 +583,7 @@ Dans deux ans, la ligne 3 d'AeroRive passera à 24 cartons par minute, avec un c
 3. Le carton devient plus léger. La cause du besoin disparaît-elle ? Répondre avec le repère de l'INRS de 1,6 t/h.
 4. Calculer le risque annuel maximal, au dixième de pour cent, qui permet encore de valider sur 7 ans.
 5. Le risque de 4 % est une estimation. De combien de points peut-il monter sans changer la décision ?
+6. On reprend les deux offres de la règle 6. Elles coûtent 200 k€ et 120 k€. L'atelier exige au moins 10 sur 20 pour chaque attente. Quelle offre retenir ?
 
 **Solution**
 
@@ -569,6 +596,8 @@ Dans deux ans, la ligne 3 d'AeroRive passera à 24 cartons par minute, avec un c
 4. La formule de l'exercice 4 donne $1 - 0{,}70^{1/7} \approx 0{,}0497$. On arrondit vers le bas : 4,9 % par an.
 
 5. De $4{,}9 - 4 = 0{,}9$ point seulement.
+
+6. L'offre 1. L'offre 2 a la plus forte valeur, 0,10 contre 0,08 point par k€. Mais elle n'a que 8 sur 20 pour les deux formats de carton : elle est écartée avant la comparaison. Le nouveau carton rend cette attente indispensable.
 
 Vérification critique : le besoin reste validé, puisque $0{,}96^7 \approx 0{,}751$ dépasse 0,70. Mais la marge est mince. Une décision qui tient à moins d'un point de risque demande une meilleure estimation, par exemple une réponse écrite du client.
 
@@ -808,6 +837,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 |---|---|---|
 | Nommer le produit sans solution | un nom générique : « moyen de… » | Règle 2 |
 | Énoncer le besoin | « Le produit rend service à… en agissant sur… pour… » | Règles 1 et 2 |
+| Trouver le but | comparer la matière d'œuvre avant et après le produit | Règle 1 |
 | Repérer une solution cachée | chercher deux technologies très différentes qui respectent la phrase | Règle 2 |
 | Chiffrer la cadence | 60 × cartons par minute ÷ cartons par palette | Règle 3 |
 | Juger la charge d'un poste | 60 × pièces par minute × masse d'une pièce ÷ nombre d'opérateurs, comparé aux limites de 0,4, 1 et 1,6 t/h | Règle 3 |
@@ -816,6 +846,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 | Trouver le risque annuel maximal | 1 − seuil puissance (1 ÷ nombre d'années), arrondi vers le bas | Exercice 4 |
 | Trouver la durée maximale | ln(seuil) ÷ ln(1 − risque annuel), arrondi vers le bas | Exercice 4 |
 | Réunir deux risques indépendants | multiplier les probabilités de ne pas disparaître | Exercice 6 |
+| Noter une offre | moyenne des notes, pondérée par le poids de chaque attente ; écarter d'abord les offres sous le minimum exigé | Règle 6 |
 | Choisir entre acheter et louer | comparer le prix au coût espéré des loyers, puis tester plusieurs risques | Exercice 7 |
 
 # Ressources et liens
