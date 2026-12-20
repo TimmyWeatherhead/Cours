@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 5 : où gagner un jour ?</title>
+  <rect x="4" y="4" width="912" height="512" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : où gagner un jour ?</text>
+  <text x="30.0" y="70.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Sans préparation, réseau long</text>
+  <text x="178.0" y="99.0" font-size="13.5" fill="#1f2937" text-anchor="end">A : vider</text>
+  <rect x="190.0" y="84.0" width="86.0" height="20.0" fill="#c3c8d0" rx="3"/>
+  <text x="178.0" y="126.0" font-size="13.5" fill="#1f2937" text-anchor="end">B : ancrages</text>
+  <rect x="190.0" y="111.0" width="172.0" height="20.0" fill="#ea580c" rx="3"/>
+  <text x="178.0" y="153.0" font-size="13.5" fill="#1f2937" text-anchor="end">C : lever</text>
+  <rect x="362.0" y="138.0" width="86.0" height="20.0" fill="#ea580c" rx="3"/>
+  <text x="178.0" y="180.0" font-size="13.5" fill="#1f2937" text-anchor="end">D : énergies</text>
+  <rect x="448.0" y="165.0" width="172.0" height="20.0" fill="#c3c8d0" rx="3"/>
+  <text x="178.0" y="207.0" font-size="13.5" fill="#1f2937" text-anchor="end">E : réseau</text>
+  <rect x="448.0" y="192.0" width="258.0" height="20.0" fill="#ea580c" rx="3"/>
+  <text x="178.0" y="234.0" font-size="13.5" fill="#1f2937" text-anchor="end">F : vérifier</text>
+  <rect x="706.0" y="219.0" width="86.0" height="20.0" fill="#ea580c" rx="3"/>
+  <polyline points="706.0,76.0 706.0,246.0" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="800.0" y="234.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">fin : jour 7</text>
+  <text x="30.0" y="292.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Ancrages et réseau préparés avant</text>
+  <text x="178.0" y="321.0" font-size="13.5" fill="#1f2937" text-anchor="end">A : vider</text>
+  <rect x="190.0" y="306.0" width="86.0" height="20.0" fill="#ea580c" rx="3"/>
+  <text x="178.0" y="348.0" font-size="13.5" fill="#1f2937" text-anchor="end">C : lever</text>
+  <rect x="276.0" y="333.0" width="86.0" height="20.0" fill="#ea580c" rx="3"/>
+  <text x="178.0" y="375.0" font-size="13.5" fill="#1f2937" text-anchor="end">D : énergies</text>
+  <rect x="362.0" y="360.0" width="172.0" height="20.0" fill="#ea580c" rx="3"/>
+  <text x="178.0" y="402.0" font-size="13.5" fill="#1f2937" text-anchor="end">E : réseau</text>
+  <rect x="362.0" y="387.0" width="86.0" height="20.0" fill="#c3c8d0" rx="3"/>
+  <text x="178.0" y="429.0" font-size="13.5" fill="#1f2937" text-anchor="end">F : vérifier</text>
+  <rect x="534.0" y="414.0" width="86.0" height="20.0" fill="#ea580c" rx="3"/>
+  <polyline points="706.0,298.0 706.0,441.0" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="628.0" y="429.0" font-size="14" fill="#059669" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">fin : jour 5</text>
+  <polyline points="190.0,452.0 190.0,458.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="190.0" y="474.0" font-size="13" fill="#1f2937" text-anchor="middle">0</text>
+  <polyline points="276.0,452.0 276.0,458.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="276.0" y="474.0" font-size="13" fill="#1f2937" text-anchor="middle">1</text>
+  <polyline points="362.0,452.0 362.0,458.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="362.0" y="474.0" font-size="13" fill="#1f2937" text-anchor="middle">2</text>
+  <polyline points="448.0,452.0 448.0,458.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="448.0" y="474.0" font-size="13" fill="#1f2937" text-anchor="middle">3</text>
+  <polyline points="534.0,452.0 534.0,458.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="534.0" y="474.0" font-size="13" fill="#1f2937" text-anchor="middle">4</text>
+  <polyline points="620.0,452.0 620.0,458.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="620.0" y="474.0" font-size="13" fill="#1f2937" text-anchor="middle">5</text>
+  <polyline points="706.0,452.0 706.0,458.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="706.0" y="474.0" font-size="13" fill="#1f2937" text-anchor="middle">6</text>
+  <polyline points="792.0,452.0 792.0,458.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="792.0" y="474.0" font-size="13" fill="#1f2937" text-anchor="middle">7</text>
+  <polyline points="190.0,452.0 792.0,452.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="792.0" y="494.0" font-size="13" fill="#6b7280" text-anchor="end">jours d'arrêt</text>
+  <text x="706.0" y="494.0" font-size="14" fill="#dc2626" text-anchor="end" font-weight="bold">arrêt accordé : 6 jours</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" font-family="Arial, Helvetica, sans-serif">
+  <title>Quelles pièces bloquer ?</title>
+  <rect x="4" y="4" width="912" height="322" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Quelles pièces bloquer ?</text>
+  <rect x="55.0" y="130.0" width="40.0" height="40.0" fill="#059669" rx="4"/>
+  <text x="75.0" y="155.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">38</text>
+  <rect x="101.0" y="130.0" width="40.0" height="40.0" fill="#059669" rx="4"/>
+  <text x="121.0" y="155.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">39</text>
+  <rect x="147.0" y="130.0" width="40.0" height="40.0" fill="#059669" rx="4"/>
+  <text x="167.0" y="155.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">40</text>
+  <rect x="193.0" y="130.0" width="40.0" height="40.0" fill="#ea580c" rx="4"/>
+  <text x="213.0" y="155.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">41</text>
+  <rect x="239.0" y="130.0" width="40.0" height="40.0" fill="#ea580c" rx="4"/>
+  <text x="259.0" y="155.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">42</text>
+  <rect x="285.0" y="130.0" width="40.0" height="40.0" fill="#ea580c" rx="4"/>
+  <text x="305.0" y="155.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">43</text>
+  <rect x="331.0" y="130.0" width="40.0" height="40.0" fill="#dc2626" rx="4"/>
+  <text x="351.0" y="155.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">44</text>
+  <rect x="377.0" y="130.0" width="40.0" height="40.0" fill="#dc2626" rx="4"/>
+  <text x="397.0" y="155.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">45</text>
+  <rect x="423.0" y="130.0" width="40.0" height="40.0" fill="#dc2626" rx="4"/>
+  <text x="443.0" y="155.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">46</text>
+  <rect x="469.0" y="130.0" width="40.0" height="40.0" fill="#dc2626" rx="4"/>
+  <text x="489.0" y="155.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">47</text>
+  <rect x="515.0" y="130.0" width="40.0" height="40.0" fill="#dc2626" rx="4"/>
+  <text x="535.0" y="155.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">48</text>
+  <rect x="561.0" y="130.0" width="40.0" height="40.0" fill="#dc2626" rx="4"/>
+  <text x="581.0" y="155.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">49</text>
+  <rect x="607.0" y="130.0" width="40.0" height="40.0" fill="#dc2626" rx="4"/>
+  <text x="627.0" y="155.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">50</text>
+  <rect x="653.0" y="130.0" width="40.0" height="40.0" fill="#ffffff" stroke="#6b7280" stroke-width="1.5" rx="4" stroke-dasharray="4 3"/>
+  <text x="673.0" y="155.0" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="bold">51</text>
+  <rect x="699.0" y="130.0" width="40.0" height="40.0" fill="#ffffff" stroke="#6b7280" stroke-width="1.5" rx="4" stroke-dasharray="4 3"/>
+  <text x="719.0" y="155.0" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="bold">52</text>
+  <text x="167.0" y="84.0" font-size="14" fill="#059669" text-anchor="middle" font-weight="bold">contrôle bon</text>
+  <polyline points="167.0,94.0 167.0,116.8" fill="none" stroke="#059669" stroke-width="2"/>
+  <polygon points="167.0,124.0 170.7,115.8 163.3,115.8" fill="#059669"/>
+  <text x="351.0" y="68.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">la dérive commence,</text>
+  <polyline points="351.0,94.0 351.0,116.8" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="351.0,124.0 354.7,115.8 347.3,115.8" fill="#dc2626"/>
+  <text x="627.0" y="84.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">contrôle mauvais</text>
+  <polyline points="627.0,94.0 627.0,116.8" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <polygon points="627.0,124.0 630.7,115.8 623.3,115.8" fill="#dc2626"/>
+  <text x="351.0" y="86.0" font-size="13" fill="#dc2626" text-anchor="middle">personne ne le sait</text>
+  <polyline points="193.0,186.0 193.0,198.0 647.0,198.0 647.0,186.0" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+  <text x="420.0" y="222.0" font-size="16" fill="#7c3aed" text-anchor="middle" font-weight="bold">10 pièces à bloquer : 41 à 50</text>
+  <rect x="60.0" y="268.0" width="14.0" height="14.0" fill="#059669"/>
+  <text x="80.0" y="280.0" font-size="13.5" fill="#1f2937" text-anchor="start">sûre</text>
+  <rect x="190.0" y="268.0" width="14.0" height="14.0" fill="#ea580c"/>
+  <text x="210.0" y="280.0" font-size="13.5" fill="#1f2937" text-anchor="start">bonne, mais on ne le sait pas</text>
+  <rect x="470.0" y="268.0" width="14.0" height="14.0" fill="#dc2626"/>
+  <text x="490.0" y="280.0" font-size="13.5" fill="#1f2937" text-anchor="start">mauvaise</text>
+  <rect x="600.0" y="268.0" width="14.0" height="14.0" fill="#ffffff" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="620.0" y="280.0" font-size="13.5" fill="#1f2937" text-anchor="start">pas encore faite</text>
+</svg>
