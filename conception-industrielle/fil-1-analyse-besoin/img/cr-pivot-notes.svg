@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470">
   <title>Notes globales pondérées : offre A, 2,60 sur 4 mais éliminée car sa cadence au nouveau format (22 palettes/h) est sous le niveau F0 de 24 ; offre B, 2,45 sur 4, soit une satisfaction de 0,61, retenue sous réserve de négocier la durée de formation</title>
   <rect x="5" y="5" width="890" height="460" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="450.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice pivot : note globale N = somme des poids × notes</text>
+  <text x="450.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 5 : note globale N = somme des poids × notes</text>
   <line x1="170.0" y1="110.0" x2="170.0" y2="370.0" stroke="#e5e7eb" stroke-width="1"/>
   <text x="170.0" y="392.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0</text>
   <line x1="340.0" y1="110.0" x2="340.0" y2="370.0" stroke="#e5e7eb" stroke-width="1"/>
