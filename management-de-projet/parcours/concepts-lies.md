@@ -13,7 +13,7 @@ resume: Quatre concepts qui débordent le cadre des cours — produit contre pro
 Un **projet** a une date de fin : on construit quelque chose, puis on s'en va. Un **produit** vit tant qu'il a des utilisateurs : il évolue en continu. La confusion entre les deux est l'une des causes les plus coûteuses de mauvais pilotage.
 
 - Une **ligne de produit** se pilote par sa roadmap et ses OKR (voir [OKR](../fil-4-pilotage/okr.md)) ; les projets sont des moyens temporaires au service du produit.
-- Symptôme classique : un « projet » logiciel livré puis abandonné faute d'avoir pensé l'après. Sur un produit, le budget de maintenance cumulé dépasse typiquement 2 à 3 fois le budget de construction initiale en 5 ans.
+- Symptôme classique : un « projet » logiciel livré puis abandonné faute d'avoir pensé l'après. Sur un produit, la maintenance continue après la livraison : chiffrez-la sur plusieurs années, avec la construction, avant de décider.
 - Règle simple : si ce que vous construisez sera encore modifié dans deux ans, vous gérez un produit ; nommez un responsable produit, pas seulement un chef de projet.
 
 # Les frameworks agiles à grande échelle au-delà de SAFe
@@ -43,14 +43,14 @@ Une crise n'est pas un gros risque : c'est un événement non géré qui impose 
 Les méthodes d'amélioration ([Lean](../fil-3-qualite-lean/lean.md), [Kaizen](../fil-3-qualite-lean/kaizen.md), [Lean Six Sigma](../fil-3-qualite-lean/lean-six-sigma.md)) ont un angle mort : elles améliorent le travail, pas la manière d'améliorer. Trois pratiques pour combler ce manque :
 
 - **Mesurer l'amélioration** : chaque chantier Kaizen a un gain chiffré et une date ; sans cela, on ne sait pas si le programme d'amélioration progresse (cible usuelle : 2 à 4 % de gain annuel sur les indicateurs clés).
-un standard (le A3 du Lean, l'Analyse du Lean Six Sigma) qui reste dans un dossier ne sert qu'une fois ; une base de retour d'expérience consultable au démarrage d'un nouveau projet multiplie leur valeur.
+- **Garder ce qu'on a appris** : un standard (le A3 du Lean, l'Analyse du Lean Six Sigma) qui reste dans un dossier ne sert qu'une fois ; une base de retour d'expérience consultable au démarrage d'un nouveau projet multiplie leur valeur.
 - **Remettre en cause la méthode elle-même** : en rétrospective annuelle, demandez aussi « nos rituels nous servent-ils encore ? ». Le droit d'arrêter une réunion ou un tableau de bord devenu rituel vide fait partie de l'esprit Kaizen.
 
 # Ce qu'il faut retenir
 
 - Distinguer projet (finit) et produit (vit) : les OKR pilotent le produit, les projets sont des moyens.
 
-  - $\boldsymbol{\text{coût produit sur 5 ans} \approx 3 \times \text{coût de construction}}$
+  - $\boldsymbol{\text{coût d'un produit} = \text{construction} + \text{maintenance de chaque année}}$
 
 - Au-delà de SAFe : Nexus (léger, 3–9 équipes) et LeSS (exigeant, une seule backlog).
 
@@ -72,4 +72,4 @@ un standard (le A3 du Lean, l'Analyse du Lean Six Sigma) qui reste dans un dossi
 - [LeSS — site officiel](https://less.works/)
 - [Nexus framework — Scrum.org](https://www.scrum.org/resources/nexus-guide)
 - [Gestion de crise — Manager-Go](https://www.manager-go.com/gestion-de-projet/gestion-de-crise.htm)
-- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
+- [Annuaire des ressources de management de projet](ressources.md)

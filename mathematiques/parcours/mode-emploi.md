@@ -6,7 +6,7 @@ ordre: 1
 resume: Apprendre les maths de la 3ème au BUT GMP par sept fils rouges : le principe, la carte globale et la façon de valider une notion.
 ---
 
-Progression mathématique complète organisée en **7 fils rouges**, de la 3ème au BUT Génie Mécanique et Productique.
+Progression mathématique complète organisée en **7 fils rouges**, de la 3ème au BUT Génie Mécanique et Productique. Un dernier cours, au BAC+4, mène aux éléments finis.
 
 Chaque cours est écrit en **Markdown**, affiche les **formules en KaTeX** et les **schémas en Mermaid**.
 Chaque notion est visualisée (schéma de ce qu'elle *représente*), reliée à ses prérequis et à ses extensions, et ancrée par un **exercice pivot** concret de mécanique/productique.

@@ -19,6 +19,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - description : Pièces de sécurité, tolérances serrées, traçabilité et maintenance programmée.
 - cours : [Fiabilité](mathematiques/fil-4-statistiques/fiabilite.md)
 - cours : [Estimation et tests d'hypothèse](mathematiques/fil-4-statistiques/estimation-tests-hypothese.md)
+- cours : [Fatigue et courbe de Wöhler](resistance-des-materiaux/fil-5-fatigue/fatigue-wohler.md)
 
 ## Secteur : Automobile
 
@@ -29,6 +30,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 
 - description : Matériel roulant à longue durée de vie, maintenance et disponibilité.
 - cours : [Fiabilité](mathematiques/fil-4-statistiques/fiabilite.md)
+- cours : [Fatigue et courbe de Wöhler](resistance-des-materiaux/fil-5-fatigue/fatigue-wohler.md)
 
 ## Secteur : Énergie
 
@@ -36,6 +38,11 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Équations différentielles](mathematiques/fil-1-linearite/equations-differentielles.md)
 - cours : [Circuits électriques simples, série et dérivation](physique/fil-5-electricite-signaux/circuits-electriques-simples.md)
 - cours : [Loi d'Ohm, puissance et énergie électriques](physique/fil-5-electricite-signaux/tension-courant-ohm.md)
+- cours : [Bernoulli](physique/fil-8-mecanique-fluides/bernoulli-fluide-parfait.md)
+- cours : [Pertes de charge](physique/fil-8-mecanique-fluides/pertes-de-charge-fluides-reels.md)
+- cours : [Quantité de mouvement et pompes](physique/fil-8-mecanique-fluides/quantite-mouvement-pompes-reseau.md)
+- cours : [Chaleur et transferts thermiques](physique/fil-6-thermique/chaleur-transferts.md)
+- cours : [Moteurs électriques](physique/fil-5-electricite-signaux/electromecanique-moteurs.md)
 
 ## Secteur : Agroalimentaire
 
@@ -73,6 +80,10 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [AMDEC procédé](conception-industrielle/fil-2-analyse-technique/amdec-processus-fabrication.md)
 - à venir : Rentabilité d'un investissement (coût global, temps de retour, VAN)
 - cours : [AMDEC du moyen neuf, chantier et réception](conception-industrielle/fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md)
+- cours : [Le milieu extérieur et la pieuvre](conception-industrielle/fil-1-analyse-besoin/milieu-exterieur-pieuvre.md)
+- cours : [Fonctions de service](conception-industrielle/fil-1-analyse-besoin/fonctions-de-service.md)
+- cours : [Critères, niveaux et flexibilité](conception-industrielle/fil-1-analyse-besoin/criteres-niveaux-flexibilite.md)
+- cours : [Cycle de vie d'un projet](management-de-projet/fil-1-predictif/cycle-de-vie.md)
 
 ## Fonction : Achats industriels
 
@@ -85,6 +96,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Risques](management-de-projet/fil-4-pilotage/risques.md)
 - cours : [Statistiques descriptives](mathematiques/fil-4-statistiques/statistiques-descriptives.md)
 - à venir : Négociation et coût complet d'achat
+- cours : [Le cahier des charges fonctionnel](conception-industrielle/fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md)
 
 ## Fonction : Approvisionnement et logistique
 
@@ -112,6 +124,34 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Kaizen](management-de-projet/fil-3-qualite-lean/kaizen.md)
 - à venir : Plans d'échantillonnage pour le contrôle de réception
 
+## Fonction : Conception mécanique et calcul
+
+- famille : Industrie
+- sous-famille : Conception
+- description : Conçoit les pièces et les machines au bureau d'études, puis vérifie par le calcul qu'elles tiennent.
+- cours : [Des fonctions de service aux fonctions techniques](conception-industrielle/fil-2-analyse-technique/analyse-fonctionnelle-interne.md)
+- cours : [Diagramme FAST](conception-industrielle/fil-2-analyse-technique/diagramme-fast.md)
+- cours : [Diagramme de blocs](conception-industrielle/fil-2-analyse-technique/diagramme-de-blocs.md)
+- cours : [Des fonctions techniques à l'AMDEC](conception-industrielle/fil-2-analyse-technique/vers-amdec.md)
+- cours : [Chaînes de cotes](mathematiques/fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md)
+- cours : [Dynamique du solide](physique/fil-2-mouvement/dynamique-solide.md)
+- cours : [Bilans de puissance et choix d'un moteur](physique/fil-3-energie-puissance/energetique-bilans-puissance.md)
+- cours : [Contraintes normales en flexion](resistance-des-materiaux/fil-2-flexion/contraintes-flexion.md)
+- cours : [Cisaillement en flexion](resistance-des-materiaux/fil-2-flexion/cisaillement-flexion.md)
+- cours : [Flexion et torsion des arbres](resistance-des-materiaux/fil-3-composees/flexion-torsion-arbres.md)
+- cours : [Flexion composée et flexion déviée](resistance-des-materiaux/fil-3-composees/flexion-traction-deviee.md)
+- cours : [Treillis plans](resistance-des-materiaux/fil-4-stabilite-energie/treillis-plans.md)
+- cours : [Critères de Tresca et de von Mises](resistance-des-materiaux/fil-3-composees/criteres-tresca-von-mises.md)
+- cours : [Poutres hyperstatiques](resistance-des-materiaux/fil-4-stabilite-energie/poutres-hyperstatiques.md)
+- cours : [Flambement](resistance-des-materiaux/fil-4-stabilite-energie/flambement.md)
+- cours : [Concentrations de contraintes](resistance-des-materiaux/fil-5-fatigue/concentrations-contraintes.md)
+- cours : [Haigh, Goodman et Miner](resistance-des-materiaux/fil-5-fatigue/haigh-goodman-miner.md)
+- cours : [Éléments finis de poutre](resistance-des-materiaux/fil-6-elements-finis/elements-finis-poutres.md)
+- cours : [Éléments finis plans](resistance-des-materiaux/fil-6-elements-finis/elements-finis-plans.md)
+- cours : [Vibrations des poutres](resistance-des-materiaux/fil-6-elements-finis/vibrations-poutres.md)
+- cours : [Au-delà du linéaire](resistance-des-materiaux/fil-6-elements-finis/au-dela-lineaire.md)
+- cours : [Formes quadratiques et éléments finis](mathematiques/fil-1-linearite/polynomes-formes-quadratiques-elements-finis.md)
+
 ## Fonction : Méthodes
 
 - famille : Industrie
@@ -131,6 +171,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Chaînes de cotes](mathematiques/fil-7-dimensionnel/chaine-de-cotes-extremes-rss.md)
 - cours : [Tolérancement ISO 1101](mathematiques/fil-7-dimensionnel/tolerancement-geometrique-iso-1101.md)
 - cours : [État de surface](mathematiques/fil-7-dimensionnel/etat-surface-rugosite.md)
+- cours : [AMDEC procédé](conception-industrielle/fil-2-analyse-technique/amdec-processus-fabrication.md)
 
 ## Fonction : Maintenance
 
@@ -143,6 +184,11 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Moindres carrés](mathematiques/fil-5-algorithmique/moindres-carres.md)
 - cours : [Circuits électriques simples, série et dérivation](physique/fil-5-electricite-signaux/circuits-electriques-simples.md)
 - cours : [Loi d'Ohm, puissance et énergie électriques](physique/fil-5-electricite-signaux/tension-courant-ohm.md)
+- cours : [Capteurs et mesure](physique/fil-5-electricite-signaux/capteurs-mesure.md)
+- cours : [Moteurs électriques](physique/fil-5-electricite-signaux/electromecanique-moteurs.md)
+- cours : [Puissance hydraulique et vérins](physique/fil-7-fluides/puissance-hydraulique-verins.md)
+- cours : [Des fonctions techniques à l'AMDEC](conception-industrielle/fil-2-analyse-technique/vers-amdec.md)
+- cours : [Fatigue et courbe de Wöhler](resistance-des-materiaux/fil-5-fatigue/fatigue-wohler.md)
 
 ## Fonction : Outillage
 
@@ -155,6 +201,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Torseur de cohésion](resistance-des-materiaux/fil-1-bases/torseur-cohesion.md)
 - cours : [Contraintes normales en flexion](resistance-des-materiaux/fil-2-flexion/contraintes-flexion.md)
 - cours : [Déformée et flèche d'une poutre](resistance-des-materiaux/fil-2-flexion/deformee-fleche.md)
+- cours : [Traction et compression](resistance-des-materiaux/fil-1-bases/traction-compression.md)
+- cours : [Cisaillement](resistance-des-materiaux/fil-1-bases/cisaillement.md)
+- cours : [Frottement et adhérence](physique/fil-1-forces-equilibre/frottement-adherence.md)
 
 ## Fonction : Réglage machine
 
@@ -188,6 +237,10 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Python : objets](informatique/python/poo.md)
 - cours : [Circuits électriques simples, série et dérivation](physique/fil-5-electricite-signaux/circuits-electriques-simples.md)
 - cours : [Loi d'Ohm, puissance et énergie électriques](physique/fil-5-electricite-signaux/tension-courant-ohm.md)
+- cours : [Boucles en Python](informatique/python/boucles-python.md)
+- cours : [Capteurs et mesure](physique/fil-5-electricite-signaux/capteurs-mesure.md)
+- cours : [Moteurs électriques](physique/fil-5-electricite-signaux/electromecanique-moteurs.md)
+- cours : [Asservissements](physique/fil-5-electricite-signaux/asservissements.md)
 
 ## Fonction : Électricité
 
@@ -199,6 +252,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Équations différentielles](mathematiques/fil-1-linearite/equations-differentielles.md)
 - cours : [Circuits électriques simples, série et dérivation](physique/fil-5-electricite-signaux/circuits-electriques-simples.md)
 - cours : [Loi d'Ohm, puissance et énergie électriques](physique/fil-5-electricite-signaux/tension-courant-ohm.md)
+- cours : [Signaux sinusoïdaux](physique/fil-5-electricite-signaux/signaux-sinusoidaux.md)
+- cours : [Moteurs électriques](physique/fil-5-electricite-signaux/electromecanique-moteurs.md)
 
 ## Fonction : Qualité
 
@@ -214,6 +269,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Décision de conformité](mathematiques/fil-7-dimensionnel/decision-conformite-capabilite-mesure.md)
 - cours : [Tolérancement ISO 1101](mathematiques/fil-7-dimensionnel/tolerancement-geometrique-iso-1101.md)
 - cours : [Contrôle géométrique sur MMT](mathematiques/fil-7-dimensionnel/controle-geometrique-mmt.md)
+- cours : [Écart type](mathematiques/fil-4-statistiques/ecart-type-dispersion.md)
+- cours : [Incertitude thermique de mesure](physique/fil-6-thermique/incertitude-thermique-mesure.md)
 
 ## Fonction : Applications métier
 
@@ -228,6 +285,10 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Architecture hexagonale](informatique/conception-logicielle/architecture-hexagonale.md)
 - cours : [HTTP et API REST](informatique/developpement-web/http-api-rest.md)
 - cours : [Bases relationnelles et SQL](informatique/bases-de-donnees/bases-relationnelles-sql.md)
+- cours : [UML 2 : comportement](informatique/uml/uml-diagrammes-comportement.md)
+- cours : [Patrons structurels](informatique/design-patterns/design-patterns-structurels.md)
+- cours : [Patrons comportementaux](informatique/design-patterns/design-patterns-comportementaux.md)
+- cours : [Jointures SQL](informatique/bases-de-donnees/jointures-sql.md)
 
 ## Fonction : Web design
 
@@ -239,6 +300,7 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [CSS et mise en page](informatique/developpement-web/css-mise-en-page.md)
 - cours : [Accessibilité et RGAA](informatique/developpement-web/accessibilite-rgaa.md)
 - cours : [HTTP et API REST](informatique/developpement-web/http-api-rest.md)
+- cours : [MVP et PoC](management-de-projet/fil-2-agilite/mvp-poc.md)
 
 ## Fonction : Bases de données
 
@@ -248,6 +310,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Probabilités](mathematiques/fil-4-statistiques/probabilites-simples.md)
 - cours : [Bases relationnelles et SQL](informatique/bases-de-donnees/bases-relationnelles-sql.md)
 - cours : [Entités, objets-valeurs, agrégats](informatique/conception-logicielle/entites-objets-valeurs-agregats.md)
+- cours : [Jointures SQL](informatique/bases-de-donnees/jointures-sql.md)
+- cours : [Bases orientées graphe](informatique/bases-de-donnees/bases-orientees-graphe.md)
 
 ## Fonction : Développement avec l'IA
 
@@ -258,6 +322,8 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Architecture hexagonale](informatique/conception-logicielle/architecture-hexagonale.md)
 - cours : [Algèbre linéaire](mathematiques/fil-2-geometrie-vecteurs/algebre-lineaire.md)
 - cours : [Moindres carrés](mathematiques/fil-5-algorithmique/moindres-carres.md)
+- cours : [Boucles en Python](informatique/python/boucles-python.md)
+- cours : [Graphes de connaissance](informatique/bases-de-donnees/graphes-de-connaissance.md)
 
 ## Poste : Compagnon
 
@@ -272,27 +338,30 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 ## Poste : Ingénieur
 
 - description : Conçoit et calcule.
-- classe visée : BAC+3
+- classe visée : BAC+5
 - cours : [Fonctions de plusieurs variables](mathematiques/fil-1-linearite/fonctions-plusieurs-variables.md)
 
 ## Poste : Chef de projet
 
 - description : Pilote un projet précis : budget, planning, équipe ; au quotidien avec les équipes métiers et informatiques du client.
-- classe visée : BAC+1
+- classe visée : BAC+2
 - cours : [Chemin critique](management-de-projet/fil-1-predictif/waterfall-chemin-critique.md)
 - cours : [Risques](management-de-projet/fil-4-pilotage/risques.md)
 - cours : [Valeur acquise (EVM)](management-de-projet/fil-4-pilotage/evm.md)
 - cours : [Analyse du besoin](informatique/analyse-du-besoin/diagramme-cas-utilisation-scenario.md)
+- cours : [Cycle de vie d'un projet](management-de-projet/fil-1-predictif/cycle-de-vie.md)
+- cours : [PMBOK](management-de-projet/fil-1-predictif/pmbok.md)
 
 ## Poste : PMO
 
 - description : Project Management Officer : structure, suit et consolide l'avancement, les risques et les budgets de plusieurs projets.
-- classe visée : BAC+1
+- classe visée : BAC+2
 - cours : [Valeur acquise (EVM)](management-de-projet/fil-4-pilotage/evm.md)
 - cours : [Chemin critique](management-de-projet/fil-1-predictif/waterfall-chemin-critique.md)
 - cours : [Risques](management-de-projet/fil-4-pilotage/risques.md)
 - cours : [Portefeuille de projets](management-de-projet/fil-4-pilotage/portefeuille.md)
 - cours : [Estimation et tests d'hypothèse](mathematiques/fil-4-statistiques/estimation-tests-hypothese.md)
+- cours : [PRINCE2](management-de-projet/fil-1-predictif/prince2.md)
 
 ## Poste : Delivery Manager
 
@@ -302,11 +371,12 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Valeur acquise (EVM)](management-de-projet/fil-4-pilotage/evm.md)
 - cours : [Scrum](management-de-projet/fil-2-agilite/scrum.md)
 - cours : [Analyse du besoin](informatique/analyse-du-besoin/diagramme-cas-utilisation-scenario.md)
+- cours : [Scrumban](management-de-projet/fil-2-agilite/scrumban.md)
 
 ## Poste : Product Owner
 
 - description : Porte la vision du produit et priorise les besoins des utilisateurs.
-- classe visée : BAC+1
+- classe visée : BAC+3
 - cours : [Analyse du besoin](informatique/analyse-du-besoin/diagramme-cas-utilisation-scenario.md)
 - cours : [Scrum](management-de-projet/fil-2-agilite/scrum.md)
 - cours : [OKR](management-de-projet/fil-4-pilotage/okr.md)

@@ -28,7 +28,7 @@ Toute méthode de gestion de projet répond d'abord à une question simple. Les 
 | Quelle tâche retarde tout le projet ? | Chemin critique | [Waterfall et chemin critique](../fil-1-predictif/waterfall-chemin-critique.md) |
 | Qui valide quoi, à quelle étape ? | PRINCE2 | [PRINCE2](../fil-1-predictif/prince2.md) |
 | Faut-on continuer ou arrêter le projet ? | Stage-Gate | [Stage-Gate](../fil-1-predictif/stage-gate.md) |
-| Comment structurer tout le projet dans un référentiel ? | PMBOK | [PMBOK et domaines de performance](../fil-1-predictif/pmbok.md) |
+| Comment structurer tout le projet dans un référentiel ? | PMBOK | [PMBOK](../fil-1-predictif/pmbok.md) |
 | Qui décide, qui bloque, qui informe ? | Parties prenantes | [Parties prenantes](../fil-1-predictif/parties-prenantes.md) |
 | Forfait ou régie, et qui porte le risque ? | Contrats et achats | [Contrats et achats](../fil-1-predictif/contrats-achats.md) |
 | Comment tester une idée sans tout investir ? | MVP / PoC | [MVP et PoC](../fil-2-agilite/mvp-poc.md) |
@@ -59,8 +59,6 @@ En entreprise, on n'applique jamais une méthode seule. Les trois combinaisons l
 
 - Une méthode répond à une intention : définir, livrer petit, améliorer, ou décider. Commencez par nommer votre question, pas la méthode.
 
-  - $\boldsymbol{\text{méthode} = \text{réponse à une question, pas une étiquette}}$
-
 - Les quatre familles se combinent ; la structure du site (4 fils rouges) suit exactement ce découpage.
 
 - Pour choisir par domaine d'activité (R&amp;D, production, IT, maintenance…), passez à la [Carte des méthodes par domaine](carte-methodes.md).
@@ -78,4 +76,4 @@ En entreprise, on n'applique jamais une méthode seule. Les trois combinaisons l
 
 - [Méthodes agiles — Manager-Go](https://www.manager-go.com/gestion-de-projet/methodes-agiles.htm)
 - [Choisir sa méthode de gestion de projet — ProjectManager (en)](https://www.projectmanager.com/blog/project-management-methodologies)
-- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
+- [Annuaire des ressources de management de projet](ressources.md)

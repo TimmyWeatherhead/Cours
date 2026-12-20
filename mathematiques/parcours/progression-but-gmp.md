@@ -75,7 +75,7 @@ flowchart TB
 
 # R1.03 · Dérivées et différentielles *(S1 — fil 1 · repère F111)*
 
-> **Cours** : [Dérivées et différentielles (F111)](../fil-1-linearite/derivees-differentielles.md)
+> **Cours** : [Dérivées et différentielles (F111)](../fil-1-linearite/derivees-differentielles.md), puis [Formule de Taylor : remplacer une fonction par un polynôme](../fil-1-linearite/formule-taylor.md)
 
 - **Prérequis** : dérivation du lycée (P2.2), trigonométrie (P2.9).
 - **Extension** : calcul intégral (F211), fonctions de plusieurs variables (F311).
@@ -142,7 +142,7 @@ flowchart TB
     T -- "non" --> KO["Décision :<br/>régler, recentrer"]
 ```
 
-- **Exercice pivot** : sur 36 pièces, diamètre moyen 25,03 mm, écart-type 0,012 mm. Donner l'intervalle de confiance à 95 % de la moyenne et conclure sur la cible 25,00 mm. *Rép. : $25{,}03 \pm 1{,}96 \times 0{,}012/6 = 25{,}03 \pm 0{,}004$ → [25,026 ; 25,034], la cible 25,00 est hors intervalle : la machine est décentrée.*
+- **Exercice pivot** : sur 36 pièces, diamètre moyen 25,03 mm, écart type 0,012 mm. Donner l'intervalle de confiance à 95 % de la moyenne et conclure sur la cible 25,00 mm. *Rép. : $25{,}03 \pm 1{,}96 \times 0{,}012/6 = 25{,}03 \pm 0{,}004$ → [25,026 ; 25,034], la cible 25,00 est hors intervalle : la machine est décentrée.*
 
 # R1.03 puis R2.04 · Calcul intégral *(S1-S2 — fil 1 · repère F211)*
 
@@ -232,7 +232,7 @@ Le programme place certains outils mathématiques dans les **ressources utilisat
 
 - **Prérequis** : F212 (systèmes linéaires), produit scalaire (P2.6), espace (P2.7).
 - **Formule clé** : $\mathcal{T} = \begin{Bmatrix} \vec{R} \\ \vec{M}(O) \end{Bmatrix}_B$, PFS : $\sum \vec{R} = \vec{0}$, $\sum \vec{M}(O) = \vec{0}$.
-- **Schéma à produire** : solide avec résultante (flèche glissante) + moment (flèche tournante) ; changement de point $\vec{M}(P) = \vec{M}(O) + \vec{OP} \wedge \vec{R}$.
+- **Schéma à produire** : solide avec résultante (flèche glissante) + moment (flèche tournante) ; changement de point $\vec{M}(P) = \vec{M}(O) + \vec{PO} \wedge \vec{R}$.
 
 ## MSP et capabilité *(via métrologie-qualité — fil 4)*
 
@@ -268,7 +268,7 @@ Le programme place certains outils mathématiques dans les **ressources utilisat
 
 ## Moindres carrés et ajustement *(via métrologie — fil 5)*
 
-> **Cours** : [Moindres carrés (F115) : ajuster une droite à des mesures](../fil-5-algorithmique/moindres-carres.md)
+> **Cours** : [Moindres carrés (F115) : ajuster une droite à des mesures](../fil-5-algorithmique/moindres-carres.md), puis [Polynômes d'interpolation et d'ajustement : faire passer une courbe par des mesures](../fil-5-algorithmique/polynomes-interpolation-ajustement.md)
 
 - **Prérequis** : dichotomie (P2.13), statistiques (P1.9), estimation (F115).
 - **Formule clé** : $a = \frac{\text{cov}(x,y)}{\text{var}(x)}$, $b = \bar{y} - a\bar{x}$, $r^2$.

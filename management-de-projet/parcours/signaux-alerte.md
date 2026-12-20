@@ -20,7 +20,7 @@ Les deux indicateurs de base (voir [EVM](../fil-4-pilotage/evm.md)) : CPI = EV/A
 
 **Ce que cela représente.** Chaque zone du plan CPI/SPI est une décision déjà prise. Zone verte : rapport mensuel. CPI seul en dérive : recalculer l'EAC = BAC/CPI et rouvrir le budget. SPI seul : accélérer (crash, fast-track) ou renégocier la date. Les deux en même temps : le projet va mal sur les deux axes, c'est l'ordre du jour du comité de pilotage — plan de rattrapage chiffré, ou kill si la porte Stage-Gate l'exige.
 
-Exemple chiffré : un projet à BAC = 2 400 k€ avec CPI = 0,92 et SPI = 0,97. Le coût final prévu est EAC = 2 400 / 0,92 = 2 609 k€, soit 209 k€ de dérive. Le planning tient encore ; l'action est budgétaire, pas une renégociation de date. Si SPI passait à 0,90, la date glisserait d'environ 10 % : sur 14 mois, plus d'un mois — là, l'action devient calendaire.
+Exemple chiffré : un projet à BAC = 2 400 k€ avec CPI = 0,92 et SPI = 0,97. Le coût final prévu est EAC = 2 400 / 0,92 = 2 609 k€, soit 209 k€ de dérive. Le planning tient encore ; l'action est budgétaire, pas une renégociation de date. Si SPI passait à 0,90, la durée prévue serait 14 / 0,90 ≈ 15,6 mois, soit environ un mois et demi de retard — là, l'action devient calendaire.
 
 # Les signaux hors chiffres
 
@@ -55,4 +55,4 @@ Les chiffres arrivent avec un mois de retard ; ces signaux arrivent avant :
 
 - [Earned value management — seuils de tolérance (APM)](https://www.apm.org.uk/resources/find-a-resource/earned-value-management/)
 - [Contrôle statistique des processus — Manager-Go](https://www.manager-go.com/qualite/msp.htm)
-- [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
+- [Annuaire des ressources de management de projet](ressources.md)

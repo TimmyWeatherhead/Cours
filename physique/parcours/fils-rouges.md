@@ -1,9 +1,9 @@
 ---
-titre: Les 7 fils rouges de physique, maillon par maillon
+titre: Les 8 fils rouges de physique, maillon par maillon
 niveau: debutant-avance
 tags: [parcours, fils rouges, physique]
 ordre: 1
-resume: Chaque fil rouge de physique comme une chaîne : un cours par maillon, de la 3ème au BUT GMP, avec sa formule clé et son exercice pivot.
+resume: Chaque fil rouge de physique comme une chaîne : un cours par maillon, de la 3ème au BAC+4, avec sa formule clé et son exercice pivot.
 ---
 
 Chaque fil rouge est une **chaîne** : chaque maillon prolonge le précédent et prépare le suivant. Pour chaque maillon, le tableau donne la classe, la formule clé et l'exercice pivot du cours ; un clic sur une case du schéma ouvre le cours.
