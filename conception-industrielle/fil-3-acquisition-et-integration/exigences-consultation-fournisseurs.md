@@ -170,7 +170,9 @@ Cette règle évite de choisir d'abord et de justifier ensuite. Le dossier envoy
 - **les critères notés**, avec leur poids $w_i$, qui totalisent 1 ;
 - **la façon de noter** chaque critère, de 0 à 4.
 
-On vérifie la somme des poids avant l'envoi : une grille à 1,1 donnerait plus de 4 sur 4 à une offre parfaite. Dans les achats publics français, les critères sont annoncés, et leur pondération est obligatoire dès la procédure formalisée. Dans une entreprise privée, c'est un choix, et un bon choix : un fournisseur écarté comprend pourquoi, et l'acheteur peut le montrer.
+On vérifie la somme des poids avant l'envoi : une grille à 1,1 donnerait plus de 4 sur 4 à une offre parfaite.
+
+Dans les achats publics français, les critères sont annoncés, et leur pondération est obligatoire dès la procédure formalisée. Dans une entreprise privée, c'est un choix, et un bon choix : un fournisseur écarté comprend pourquoi, et l'acheteur peut le montrer.
 
 ## Règle 5 : écarter d'abord, noter ensuite
 
