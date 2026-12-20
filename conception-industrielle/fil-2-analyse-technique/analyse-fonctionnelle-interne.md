@@ -9,8 +9,22 @@ resume: Une fois la solution choisie, le concepteur regarde le produit de l'int�
 ---
 
 > **Fil rouge 2 (analyse fonctionnelle technique)** · **Référentiel : normes françaises (NF) reprenant des normes européennes (EN), NF EN 1325 (vocabulaire du management par la valeur) et NF EN 16271 (expression fonctionnelle du besoin)** · **Vient de** : [Le cahier des charges fonctionnel](../fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md) · **Sert à** : [Le diagramme FAST (Function Analysis System Technique)](diagramme-fast.md), [Cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md)
-
+>
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · compétence « Développer », niveau 1 « Proposer des solutions dans un cas simple » (apprentissage critique « Situer les éléments d'un système simple et leurs interactions, dans l'espace, dans le temps ») et niveau 2 « Proposer des solutions dans un cas complexe » ; composante essentielle « En respectant les exigences d'un cahier des charges » ; ressource R1.04 « Ingénierie de construction mécanique » ; référentiel du métier : NF EN 1325 et NF EN 16271
+
+**À la fin de ce cours, vous saurez :**
+
+- distinguer ce que la machine rend comme service et ce qu'elle fait à l'intérieur (exercice 1) ;
+- découper une solution et coder ses fonctions techniques (exercice 2) ;
+- repérer un besoin oublié ou une pièce inutile (exercices 3 et 4) ;
+- vérifier qu'une solution tient les niveaux demandés, avec sa marge (exercices 5 et 6) ;
+- vérifier qu'un robot atteint tous les points utiles (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les outils](#les-regles-et-les-outils), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
 
@@ -77,11 +91,26 @@ Le robot seul laisse les cartons sur le convoyeur.
 Il lui faut aussi un **préhenseur** et de l'air comprimé.
 :::
 
+## Quand cette analyse aide, quand elle gêne
+
+| Situation | L'analyse interne… | Quoi faire |
+|---|---|---|
+| On relit le dossier d'un fournisseur | **aide** : elle montre les oublis et les extras | remplir la matrice de contribution |
+| On doit réparer ou améliorer une machine | **aide** : on sait quelle pièce sert à quoi | partir de la fonction qui ne marche plus |
+| La solution n'est pas encore choisie | **gêne** : on décrit une machine qui n'existera peut-être pas | finir le cahier des charges d'abord |
+| On découpe jusqu'à la dernière vis | **gêne** : le tableau devient illisible | s'arrêter à ce que l'on achète ou dessine |
+
+::: facile
+On ouvre la machine après l'avoir choisie.
+Avant, on parle seulement du besoin.
+On s'arrête aux pièces que l'on achète.
+:::
+
 # Les règles et les outils
 
-## Règle 1 — Partir des fonctions de service du cahier des charges
+## Règle 1 : partir des fonctions de service
 
-L'analyse interne ne repart pas de zéro. Elle reprend la liste des [fonctions de service](../fil-1-analyse-besoin/fonctions-de-service.md) du CdCF, avec leurs critères et leurs niveaux. Pour la cellule, ce sont les trois fonctions principales (FP) et les dix fonctions contraintes (FC) du fil 1.
+Cette règle évite d'admirer une belle machine qui ne répond pas au besoin. L'analyse interne ne repart pas de zéro. Elle reprend la liste des [fonctions de service](../fil-1-analyse-besoin/fonctions-de-service.md) du CdCF, avec leurs critères et leurs niveaux. Pour la cellule, ce sont les trois fonctions principales (FP) et les dix fonctions contraintes (FC) du fil 1.
 
 | Code | Fonction de service (fil 1) |
 |---|---|
@@ -101,9 +130,9 @@ L'analyse interne ne repart pas de zéro. Elle reprend la liste des [fonctions d
 
 Le nombre de fonctions à couvrir vaut donc $n_F = 3 + 10 = 13$. Chacune devra trouver au moins un constituant à la règle 4.
 
-## Règle 2 — Découper la solution en constituants
+## Règle 2 : découper la solution en constituants
 
-On découpe la solution en constituants assez gros pour être lisibles, assez fins pour qu'on sache qui fait quoi. Pour la cellule, on obtient neuf lignes.
+Cette règle évite de se noyer dans les références d'un dossier de vingt pages. On découpe la solution en constituants assez gros pour être lisibles, assez fins pour qu'on sache qui fait quoi. Pour la cellule, on obtient neuf lignes.
 
 1. **Convoyeur d'accumulation à rouleaux**, en fin de ligne 3, avec sa butée et son capteur de présence carton.
 2. **Robot polyarticulé à 4 axes**, de charge utile 40 kg et de rayon d'action 2,4 m.
@@ -132,9 +161,9 @@ On découpe la solution en constituants assez gros pour être lisibles, assez fi
 - **Résultat.** $r = \sqrt{1{,}9^2 + 0{,}6^2} = \sqrt{3{,}97} \approx 1{,}99$ m, donc $r < R$.
 - **Interprétation.** Vu de dessus, le robot atteint tout le poste, coin le plus éloigné compris, avec $R - r \approx 0{,}41$ m de réserve.
 
-## Règle 3 — Écrire les fonctions techniques et les coder
+## Règle 3 : écrire et coder les fonctions techniques
 
-Pour chaque fonction de service, on se demande : « Comment la solution l'assure-t-elle ? » Chaque réponse est une fonction technique. Elle s'écrit comme une fonction de service, par un verbe à l'infinitif suivi d'un complément.
+Cette règle évite de confondre ce que fait une pièce et ce que veut le client. Pour chaque fonction de service, on se demande : « Comment la solution l'assure-t-elle ? » Chaque réponse est une fonction technique. Elle s'écrit comme une fonction de service, par un verbe à l'infinitif suivi d'un complément.
 
 On la code ensuite par niveaux.
 
@@ -154,9 +183,9 @@ On la code ensuite par niveaux.
 
 Ce découpage en arbre sera mis en forme par le diagramme FAST (Function Analysis System Technique), au [cours suivant](diagramme-fast.md).
 
-## Règle 4 — Tenir la matrice de contribution et ses deux contrôles
+## Règle 4 : croiser constituants et fonctions de service
 
-La **matrice de contribution**, ou tableau de correspondance, croise les constituants (en lignes) et les fonctions de service (en colonnes). On marque une case quand le constituant contribue à la fonction. On compte ensuite les marques de chaque ligne et de chaque colonne.
+Cette règle évite deux erreurs chères : un besoin oublié, une pièce payée pour rien. La **matrice de contribution**, ou tableau de correspondance, croise les constituants (en lignes) et les fonctions de service (en colonnes). On marque une case quand le constituant contribue à la fonction. On compte ensuite les marques de chaque ligne et de chaque colonne.
 
 Deux contrôles en découlent.
 
@@ -190,9 +219,9 @@ La solution passe les deux contrôles quand $\tau_F = \tau_C = 1$, soit 100 %.
 - **Résultat.** $\tau_F = \tau_C = 1$, soit 100 %.
 - **Interprétation.** La matrice ne montre ni oubli ni dépense inutile. Une colonne à 1, comme FC6, mérite pourtant un regard : cette fonction dépend d'un seul constituant.
 
-## Règle 5 — Vérifier les niveaux du cahier des charges par la solution
+## Règle 5 : vérifier les niveaux, avec leur marge
 
-La matrice dit qui assure chaque fonction. Elle ne dit pas si le niveau est atteint. On reprend donc les critères chiffrés du CdCF et l'on calcule ce que la solution offre.
+Cette règle évite de découvrir aux essais que la machine est juste trop lente. La matrice dit qui assure chaque fonction. Elle ne dit pas si le niveau est atteint. On reprend donc les critères chiffrés du CdCF et l'on calcule ce que la solution offre.
 
 Le premier critère est la cadence. Le **temps disponible par carton** $t_d$, en secondes, se déduit de la cadence $c_c$ en cartons par minute. Une minute dure 60 s et voit passer $c_c$ cartons ; chaque carton dispose donc de :
 
@@ -232,7 +261,7 @@ $$m_p = m_c + m_g \leq Q$$
 - **Trait rouge.** La charge utile du robot, 40 kg, loin devant les deux barres.
 - **Interprétation.** La plus petite marge, 12 % sur le temps au nouveau format, est celle qu'il faudra surveiller aux essais de réception.
 
-## Tableau des symboles et termes
+## Tableau des symboles et des termes
 
 | Terme ou symbole | Signification | Exemple (cellule de palettisation) |
 |---|---|---|
@@ -264,27 +293,21 @@ Ce cours ouvre le fil 2. Il reçoit du fil 1 les treize fonctions de service et 
 
 La matrice de contribution prépare aussi la fin du fil. Une fonction assurée par un seul constituant y est déjà visible : l'[analyse des défaillances](vers-amdec.md) regardera d'abord ce constituant. Côté projet, les niveaux vérifiés ici sont ceux que la réception contrôlera, en remontant la branche droite du [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md).
 
-## Contexte borné DDD : décomposer la solution retenue
+## En conception logicielle : les événements du projet
 
-Ce passage emprunte ses mots à une méthode venue de l'informatique : la conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*). Le cours d'informatique [Le langage omniprésent et les contextes délimités](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) la présente. Un contexte borné est une partie du projet où chaque mot garde un seul sens.
-
-Ce module appartient au contexte borné **Conception de la cellule**. Il reçoit `CdCF approuvé` et `Offre retenue`. Le bureau d'études d'AeroRive y tient le modèle fonctionnel interne : constituants, fonctions techniques et contribution à chaque fonction de service.
-
-**Entrées.** `CdCF approuvé` et `Offre retenue`. **Sortie publiée.** `Architecture fonctionnelle interne`, avec ses codes et sa matrice de contribution. Le cours sur le [diagramme FAST](diagramme-fast.md) la reprend ensuite.
-
-L'invariant est la règle qui reste vraie d'un bout à l'autre du module. Ici, aucune fonction de service prioritaire ne reste sans contribution. Aucune fonction technique ne reste sans constituant responsable. Le choix du fournisseur et le contenu du contrat restent dans leur propre contexte.
+En conception pilotée par le domaine (DDD, de l'anglais *domain-driven design*), ce cours ouvre le [contexte](../../informatique/conception-logicielle/ddd-langage-et-contextes.md) **Conception de la cellule**. Il reçoit les événements `CdCF approuvé` et `Offre retenue`. Il transmet `Architecture fonctionnelle interne` : les constituants, les fonctions techniques et la matrice de contribution.
 
 # Exemple travaillé
 
 L'intégrateur a livré le dossier de l'offre B. Le responsable des méthodes en tire l'analyse interne de la cellule, avant la revue de conception.
 
-**Étape 1 — Découper.** Le dossier compte des dizaines de références. On les range en neuf constituants (règle 2), du convoyeur aux protections.
+**Étape 1, découper.** Le dossier compte des dizaines de références. On les range en neuf constituants (règle 2), du convoyeur aux protections.
 
-**Étape 2 — Écrire les fonctions techniques de FP1.** On répond à « comment constituer les palettes ? » par cinq fonctions techniques, FT1 à FT5, puis on détaille FT1 et FT2 (règle 3). On obtient neuf fonctions techniques de dernier niveau, chacune avec son constituant.
+**Étape 2, écrire les fonctions techniques de FP1.** On répond à « comment constituer les palettes ? » par cinq fonctions techniques, FT1 à FT5, puis on détaille FT1 et FT2 (règle 3). On obtient neuf fonctions techniques de dernier niveau, chacune avec son constituant.
 
-**Étape 3 — Remplir la matrice.** On marque 29 cases (règle 4). Chaque colonne a au moins une marque, chaque ligne aussi : $\tau_F = \tau_C = 1$.
+**Étape 3, remplir la matrice.** On marque 29 cases (règle 4). Chaque colonne a au moins une marque, chaque ligne aussi : $\tau_F = \tau_C = 1$.
 
-**Étape 4 — Vérifier les niveaux.** On reprend la cadence et la masse (règle 5). La cadence demande, au nouveau format :
+**Étape 4, vérifier les niveaux.** On reprend la cadence et la masse (règle 5). La cadence demande, au nouveau format :
 
 $$t_d = \frac{60}{c_c} = \frac{60}{24} = 2{,}5\ \text{s}$$
 
@@ -311,11 +334,9 @@ COVERED_FUNCTIONS = 13
 N_PARTS = 9
 USEFUL_PARTS = 9
 
-
 def fr(value, decimals):
     """Format a number with a decimal comma, without a trailing ",0"."""
     return f"{value:.{decimals}f}".replace(".", ",").removesuffix(",0")
-
 
 for name, (rate, carton_kg) in FORMATS.items():
     available_s = SECONDS_PER_MINUTE / rate
@@ -336,380 +357,320 @@ print(f"Capacité du robot : {fr(robot_rate, 1)} cartons par minute")
 
 # Pièges classiques
 
-> **Piège classique** : écrire une fonction technique avec les mots de l'utilisateur. « Constituer des palettes » placé sous le préhenseur répète FP1 au lieu de dire ce que fait le préhenseur.
+> **Piège classique** : écrire une fonction technique avec les mots de l'utilisateur.
 >
-> L'arbre ne descend alors jamais jusqu'aux constituants, et la matrice se remplit au hasard.
+> **Copie fautive.** Sous le préhenseur : « constituer des palettes ».
 >
-> Moyen de détection : une fonction technique ne cite que des constituants ou la [matière d'œuvre](../fil-1-analyse-besoin/besoin-bete-a-cornes.md), ce que le produit modifie (ici le carton). Si elle cite le cariste, la filmeuse ou l'opérateur, c'est une fonction de service.
+> **Diagnostic.** C'est FP1, recopiée. On ne sait toujours pas ce que fait le préhenseur.
+>
+> **Correction.** « Saisir le carton » : la phrase cite le carton et le préhenseur, pas le cariste ni la filmeuse.
 
-> **Piège n°2** : oublier les fonctions contraintes dans la matrice. On ne remplit que FP1 à FP3, et la colonne FC9, le nettoyage, reste vide sans que personne le voie.
+> **Piège n°2** : oublier les fonctions contraintes dans la matrice.
 >
-> Le défaut apparaît en production : l'équipe de conditionnement ne peut pas entrer nettoyer la cellule sans couper toute la ligne.
+> **Copie fautive.** Trois colonnes, FP1 à FP3, toutes remplies. « La solution est complète. »
 >
-> Moyen de détection : la matrice a autant de colonnes que le CdCF a de fonctions, ici 13, et l'on calcule $\tau_F$.
+> **Diagnostic.** Le cahier des charges compte 13 fonctions. Où est le nettoyage ?
+>
+> **Correction.** Autant de colonnes que de fonctions de service. On compte avant de remplir.
 
-> **Piège n°3** : vérifier un niveau sans regarder sa marge. « 2,2 s est inférieur à 2,5 s, donc c'est bon » cache qu'il ne reste que 0,3 s par carton.
+> **Piège n°3** : vérifier un niveau sans regarder la marge.
 >
-> Une prise ratée sur dix, reprise en 2,2 s, ajoute 0,22 s en moyenne par carton : la marge tombe à 0,08 s.
+> **Copie fautive.** « 2,2 s, c'est moins que 2,5 s. Conforme. »
 >
-> Moyen de détection : toujours calculer la marge relative $m$ et la confronter aux aléas connus du constituant, ici les prises ratées.
+> **Diagnostic.** Il reste 0,3 s par carton. Que se passe-t-il si une prise échoue ?
+>
+> **Correction.** On écrit la marge, 12 %, et l'on cherche ce qui peut la manger (exercice 6).
+
+> **Piège n°4** : oublier la masse de l'outil.
+>
+> **Copie fautive.** « Le robot porte 40 kg, on peut prendre trois cartons de 12 kg. »
+>
+> **Diagnostic.** Le préhenseur pèse 15 kg, et le robot le porte aussi : $36 + 15 = 51$ kg.
+>
+> **Correction.** Charge utile = carton **et** outil. Un seul carton de plus demande déjà un calcul.
+
+> **Piège n°5** : croire qu'une case cochée veut dire « ça marche ».
+>
+> **Copie fautive.** « Le préhenseur contribue à FP1, donc FP1 est assurée. »
+>
+> **Diagnostic.** La matrice dit **qui** s'en occupe. Elle ne dit pas si le niveau est atteint.
+>
+> **Correction.** La matrice d'abord, puis le calcul des niveaux (règle 5).
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Fonction de service ou fonction technique ?
+## Exercice 1 — Service ou technique ?
 
-Le dossier de la cellule contient six phrases. Classez chacune en fonction de service ou en fonction technique, et donnez son code.
+**Difficulté : 1/5**
 
-- a) Permettre au cariste d'évacuer les palettes pleines.
-- b) Créer le vide dans les ventouses.
-- c) Résister à l'ambiance de l'atelier.
-- d) Arrêter le carton en position de prise.
-- e) Contrôler la prise du carton.
-- f) Fournir une palette vide au poste.
+Le dossier de la cellule contient six phrases :
 
-1. Classez les six phrases.
-2. Comptez les fonctions de service et les fonctions techniques.
+- **a.** Permettre au cariste d'évacuer les palettes pleines.
+- **b.** Créer le vide dans les ventouses.
+- **c.** Résister à l'ambiance de l'atelier.
+- **d.** Arrêter le carton en position de prise.
+- **e.** Contrôler la prise du carton.
+- **f.** Fournir une palette vide au poste.
 
-**Solution**
-
-Les phrases a) et c) citent un élément du milieu extérieur, le cariste et l'ambiance : ce sont les fonctions de service FP2 et FC5. Les phrases b), d), e) et f) ne citent que des constituants ou le carton : ce sont FT21, FT12, FT23 et FT4.
-
-On compte donc 2 fonctions de service et 4 fonctions techniques.
-
-::: demonstration
-
-**Données.** Six phrases ; le critère du piège classique : une fonction de service relie le produit au milieu extérieur, une fonction technique relie des constituants entre eux.
-
-**On cherche.** Le type et le code de chaque phrase, puis les deux effectifs.
-
-**Raisonnement.** Raisonnement par disjonction de cas : chaque phrase cite un élément du milieu extérieur, ou bien n'en cite aucun.
-
-**Étape 1, premier cas.** La phrase cite un élément du milieu extérieur. Or a) cite le cariste et c) l'ambiance de l'atelier, donc ce sont des fonctions de service : FP2 et FC5.
-
-**Étape 2, second cas.** La phrase ne cite que des constituants ou le carton. Alors b), d), e) et f) sont des fonctions techniques, codées à la règle 3 : FT21, FT12, FT23 et FT4.
-
-**Étape 3, le décompte.** On compte les phrases de chaque cas :
-
-:::: calcul Effectifs des deux sortes de fonctions
-- [3] Le premier cas contient les phrases a) et c) : $n_S = 2$ fonctions de service.
-- [3] Le second cas contient b), d), e) et f) : $n_T = 4$ fonctions techniques.
-- [4] Les deux cas s'excluent et couvrent toutes les phrases : chaque phrase est comptée une fois, et l'on vérifie la somme.
-
-  $$n_S + n_T = 2 + 4 = 6$$
-
-- [4] La somme vaut bien 6, le nombre de phrases de l'énoncé.
-- [1] Résultat :
-
-  $$n_S = 2 \qquad n_T = 4$$
-
-::::
-
-**Conclusion.** a) FP2 et c) FC5 sont des fonctions de service ; b) FT21, d) FT12, e) FT23 et f) FT4 sont des fonctions techniques : 2 et 4.
-
-:::
-
-```python run
-EXTERNAL_ELEMENTS = ("cariste", "ambiance", "opérateur", "filmeuse")
-SENTENCES = {
-    "a": "Permettre au cariste d'évacuer les palettes pleines",
-    "b": "Créer le vide dans les ventouses",
-    "c": "Résister à l'ambiance de l'atelier",
-    "d": "Arrêter le carton en position de prise",
-    "e": "Contrôler la prise du carton",
-    "f": "Fournir une palette vide au poste",
-}
-
-
-def cites_outside(sentence):
-    """True if the sentence names an element of the outside world."""
-    return any(element in sentence for element in EXTERNAL_ELEMENTS)
-
-
-service = [key for key, text in SENTENCES.items() if cites_outside(text)]
-technical = [key for key in SENTENCES if key not in service]
-print("Fonctions de service :", ", ".join(service), f"({len(service)})")
-print("Fonctions techniques :", ", ".join(technical), f"({len(technical)})")
-print("Total :", len(service) + len(technical), "phrases")
-```
-
-## Exercice 2 — Un préhenseur double tient-il les niveaux ?
-
-L'intégrateur propose une variante : un préhenseur double de 19 kg, au lieu du préhenseur simple de 15 kg, qui saisit deux cartons à la fois. Son cycle dure 2,6 s pour deux cartons, au lieu de 2,2 s pour un. La charge utile du robot reste 40 kg.
-
-1. Calculez la masse portée avec deux cartons de 12 kg, puis avec deux cartons de 8 kg.
-2. Au nouveau format, calculez le temps par carton et la marge relative sur le temps.
-3. La variante tient-elle les niveaux pour les deux formats ?
+Dire si chaque phrase est une fonction de service ou une fonction technique, et donner son code.
 
 **Solution**
 
-Avec deux cartons de 12 kg, la masse portée vaut $2 \times 12 + 19 = 43$ kg, au-delà des 40 kg. Avec deux cartons de 8 kg, elle vaut $2 \times 8 + 19 = 35$ kg : elle est acceptée.
+Les phrases **a** et **c** citent le milieu extérieur, le cariste et l'ambiance. Ce sont des fonctions de service : FP2 et FC5.
 
-Au nouveau format, le temps par carton vaut $2{,}6 / 2 = 1{,}3$ s pour 2,5 s disponibles. La marge relative vaut $(2{,}5 - 1{,}3)/2{,}5 = 0{,}48$, soit 48 %.
+Les quatre autres ne citent que des constituants ou le carton. Ce sont des fonctions techniques : b est FT21, d est FT12, e est FT23 et f est FT4.
 
-La variante ne tient la charge utile qu'au nouveau format. Au format actuel, elle devrait prendre un seul carton : $12 + 19 = 31$ kg, une masse acceptée. Dans le pire des cas, cette prise simple dure autant qu'une prise double, 2,6 s, pour 3 s disponibles : la marge vaut $(3 - 2{,}6)/3 \approx 0{,}133$, soit 13,3 %.
+**À retenir.** Une seule question suffit : la phrase cite-t-elle quelqu'un ou quelque chose d'extérieur à la machine ?
 
-La recette de l'automate doit donc changer de mode de prise selon le format (FC8).
+## Exercice 2 — L'intérieur d'une cafetière
 
-::: demonstration
+**Difficulté : 2/5**
 
-**Données.** $m_g = 19$ kg ; deux cartons par prise, de masse $m_c$ chacun ; durée d'une prise $t_2 = 2{,}6$ s ; $Q = 40$ kg ; $t_d = 3$ s au format actuel et $t_d = 2{,}5$ s au nouveau format.
+La fonction de service d'une cafetière à filtre est « fournir du café chaud à l'utilisateur ». Voici ses fonctions techniques, en désordre :
 
-**On cherche.** Les masses portées, le temps par carton, la marge, puis la décision.
+- chauffer l'eau ;
+- retenir la mouture ;
+- faire passer l'eau dans le café ;
+- garder le café chaud ;
+- contenir l'eau froide ;
+- amener l'eau chaude au-dessus du filtre.
 
-**Raisonnement.** Démonstration directe : on applique les relations de la règle 5 à la variante, format par format.
+1. Choisir trois fonctions de premier niveau, FT1, FT2 et FT3, dans l'ordre du passage de l'eau.
+2. Ranger les autres au second niveau.
+3. Donner un constituant pour chaque fonction du dernier niveau.
 
-**Étape 1, masse au format actuel.** Le robot porte deux cartons et le préhenseur, donc la relation de la règle 5 devient :
+**Solution**
 
-$$m_p = 2\,m_c + m_g = 2 \times 12 + 19 = 43\ \text{kg}$$
+| Premier niveau | Second niveau | Constituant |
+|---|---|---|
+| FT1 chauffer l'eau | FT11 contenir l'eau froide | réservoir |
+| | FT12 porter l'eau à température | résistance |
+| FT2 faire passer l'eau dans le café | FT21 amener l'eau chaude au-dessus du filtre | tube |
+| | FT22 retenir la mouture | filtre |
+| FT3 garder le café chaud | pas de second niveau | plaque chauffante |
 
-Or $43 > 40$ : la charge utile est dépassée de 3 kg.
+Une autre réponse est possible, si chaque code rappelle son parent et si l'on s'arrête à une pièce.
 
-**Étape 2, masse au nouveau format.** Avec deux cartons de 8 kg :
+**Attention.** FT12 n'était pas dans la liste. En rangeant, on s'aperçoit qu'il manque l'action de la résistance : le codage sert aussi à cela.
 
-$$m_p = 2\,m_c + m_g = 2 \times 8 + 19 = 35\ \text{kg}$$
+## Exercice 3 — Une seule pièce pour tout faire
 
-Or $35 \leq 40$ : la charge utile est respectée.
+**Difficulté : 2/5**
 
-**Étape 3, temps et marge au nouveau format.** On ramène le cycle à un carton, puis on calcule la marge relative de la règle 5, qui est une fonction du temps par carton :
+Regarder la matrice de la [règle 4](#regle-4-croiser-constituants-et-fonctions-de-service).
 
-:::: calcul Marge relative de la variante au nouveau format
-- [3] Une prise traite deux cartons en $t_2$, donc le temps par carton vaut :
+1. Quelles fonctions de service dépendent d'un seul constituant ? Lequel ?
+2. Le pupitre tombe en panne. Quelles fonctions sont touchées ? La ligne s'arrête-t-elle ?
+3. Quel constituant touche le plus de fonctions ? Qu'en déduire ?
 
-  $$t_c = \frac{t_2}{2} = \frac{2{,}6}{2} = 1{,}3\ \text{s}$$
+**Solution**
 
-- [4] On vérifie d'abord la condition de cadence : $1{,}3 \leq 2{,}5$, le robot suit la ligne.
-- [2] On applique la formule de la marge :
+1. Les colonnes de total 1 :
 
-  $$m = \frac{t_d - t_c}{t_d} = \frac{2{,}5 - 1{,}3}{2{,}5}$$
+| Fonction | Seul constituant |
+|---|---|
+| FP3, transmettre à la filmeuse | table de sortie |
+| FC1, conduire la palettisation | pupitre |
+| FC3, s'adapter au convoyeur amont | convoyeur d'accumulation |
+| FC6, protéger les personnes | protections |
+| FC10, utiliser l'air comprimé | préhenseur |
 
-- [4] Le numérateur vaut $2{,}5 - 1{,}3 = 1{,}2$ s ; on divise par 2,5 s, les secondes se simplifient.
-- [3] Application numérique : $\dfrac{1{,}2}{2{,}5} = 0{,}48$.
-- [1] Résultat :
+2. FC1 et FC8. L'opérateur ne peut plus conduire ni changer de format. Le cycle en cours, lui, peut finir : l'automate commande encore.
 
-  $$m = 0{,}48$$
+3. L'automate, avec 6 fonctions. Sa panne touche presque tout. On demande donc au fournisseur un automate courant, avec une pièce de rechange et une copie du programme.
 
-::::
+## Exercice 4 — Une étiqueteuse en trop, un nettoyage en moins
 
-**Étape 4, la prise simple au format actuel.** On revient à un carton par prise. La masse portée vaut alors :
+**Difficulté : 3/5**
 
-$$m_p = m_c + m_g = 12 + 19 = 31\ \text{kg}$$
+L'intégrateur a ajouté une étiqueteuse de palettes, en option à 9 k€. Voici la matrice de son offre.
 
-Or $31 \leq 40$ : la charge utile est respectée. On suppose, dans le pire des cas, que la prise simple dure autant que la prise double : $t_c = t_2 = 2{,}6$ s, et $2{,}6 \leq 3$. La marge relative vaut :
-
-$$m = \frac{t_d - t_2}{t_d} = \frac{3 - 2{,}6}{3} = \frac{0{,}4}{3} \approx 0{,}133$$
-
-**Étape 5, la décision.** Au format actuel, la prise double est refusée (étape 1) et la prise simple acceptée (étape 4). Au nouveau format, la prise double tient la masse et la cadence (étapes 2 et 3). Donc les deux formats tiennent les niveaux, à condition que la recette change de mode de prise selon le format (FC8).
-
-**Conclusion.** Masses portées : 43 kg (refusée) et 35 kg (acceptée) ; au nouveau format, 1,3 s par carton et 48 % de marge. Avec une prise simple au format actuel, 31 kg et au moins 13,3 % de marge : la variante convient.
-
-:::
-
-```python run
-GRIPPER_KG = 19
-PAYLOAD_KG = 40
-CARTONS_PER_PICK = 2
-CYCLE_TWO_S = 2.6  # one pick of two cartons
-SECONDS_PER_MINUTE = 60
-CURRENT_RATE = 20  # cartons/min
-NEW_RATE = 24  # cartons/min
-CURRENT_CARTON_KG = 12
-NEW_CARTON_KG = 8
-
-
-def fr(value, decimals):
-    """Format a number with a decimal comma."""
-    return f"{value:.{decimals}f}".replace(".", ",")
-
-
-# Steps 1 and 2: mass carried with a double pick
-for carton_kg in (CURRENT_CARTON_KG, NEW_CARTON_KG):
-    carried_kg = CARTONS_PER_PICK * carton_kg + GRIPPER_KG
-    verdict = "accepté" if carried_kg <= PAYLOAD_KG else "refusé"
-    print(f"Deux cartons de {carton_kg} kg : {carried_kg} kg, {verdict}")
-
-# Step 3: time per carton and margin, new format
-new_available_s = SECONDS_PER_MINUTE / NEW_RATE
-cycle_per_carton_s = CYCLE_TWO_S / CARTONS_PER_PICK
-new_margin = (new_available_s - cycle_per_carton_s) / new_available_s
-print(f"Temps par carton : {fr(cycle_per_carton_s, 1)} s, "
-      f"marge {new_margin * 100:.0f} %")
-
-# Step 4: single pick, current format, worst case = double-pick cycle
-single_kg = CURRENT_CARTON_KG + GRIPPER_KG
-current_available_s = SECONDS_PER_MINUTE / CURRENT_RATE
-single_margin = (current_available_s - CYCLE_TWO_S) / current_available_s
-print(f"Prise simple au format actuel : {single_kg} kg, "
-      f"marge au pire {fr(single_margin * 100, 1)} %")
-```
-
-## Exercice 3 — Contrôler la matrice de l'offre (exercice pivot : décision)
-
-Dans son offre détaillée, l'intégrateur a ajouté une **étiqueteuse de palettes**, en option à 9 k€. Sa matrice de contribution est dessinée ci-dessous ; FC9, le nettoyage, n'y figure dans aucune ligne.
-
-![Matrice de contribution de l'offre de l'intégrateur, avant décision : 10 constituants, dont l'étiqueteuse de palettes (ligne rouge) qui ne sert aucune fonction, et la colonne FC9, permettre le nettoyage (en rouge), qu'aucun constituant n'assure ; 27 contributions, 12 fonctions couvertes sur 13 et 9 constituants utiles sur 10.](img/ai-pivot-offre.svg)
+![Matrice de contribution de l'offre : 10 constituants ; la ligne de l'étiqueteuse est vide, la colonne FC9, permettre le nettoyage, aussi ; 27 contributions](img/ai-pivot-offre.svg)
 
 **Sur le schéma.**
 
-- **Colonne rouge.** FC9, permettre le nettoyage : son total vaut 0.
-- **Ligne rouge.** L'étiqueteuse de palettes : son total vaut 0.
-- **Case « total » en bas à droite.** 27 contributions, deux de moins que la matrice de la règle 4.
-- **Interprétation.** La matrice échoue aux deux contrôles à la fois, chacun sur une seule case de total.
+- **Colonne rouge.** FC9, le nettoyage : personne ne s'en occupe.
+- **Ligne rouge.** L'étiqueteuse : elle ne sert aucune fonction demandée.
+- **Interprétation.** Les deux défauts se lisent sur les totaux égaux à 0.
 
-1. Calculez les deux taux de couverture $\tau_F$ et $\tau_C$ de l'offre.
+1. Calculer les deux taux de couverture.
 2. Que faire de l'étiqueteuse ?
-3. Comment assurer FC9 sans ajouter de constituant ?
-4. Donnez les taux et le nombre de contributions après décision.
+3. Comment assurer FC9 sans ajouter de pièce ?
+4. Donner les taux après correction.
 
 **Solution**
 
-L'offre couvre 12 fonctions sur 13, donc $\tau_F = 12/13 \approx 92{,}3\,\%$. Elle compte 9 constituants utiles sur 10, donc $\tau_C = 9/10 = 90\,\%$.
+1. $\tau_F = 12/13 \approx 92$ % et $\tau_C = 9/10 = 90$ %.
 
-L'étiqueteuse ne sert aucune fonction du CdCF. On la retire de la commande, ce qui évite 9 k€. Si l'étiquetage devient un vrai besoin, il faudra d'abord l'écrire comme fonction de service.
+2. On la retire, et l'on évite 9 k€. Si l'étiquette est un vrai besoin, on l'écrit d'abord comme fonction de service, puis on demande un prix à tous.
 
-FC9 peut être assurée par deux constituants existants. L'automate reçoit un mode nettoyage qui met la cellule à l'arrêt sûr. Les protections donnent l'accès par le portillon. On ajoute deux contributions, et une fonction technique à coder dans le FAST.
+3. L'automate reçoit un mode nettoyage, qui arrête la cellule. Les protections donnent l'accès par le portillon. On ajoute deux contributions, sans pièce nouvelle.
 
-Après décision, $\tau_F = 13/13 = 100\,\%$, $\tau_C = 9/9 = 100\,\%$, et la matrice compte $27 + 2 = 29$ contributions, celle de la règle 4.
+4. $\tau_F = 13/13$ et $\tau_C = 9/9$ : 100 % partout. La matrice compte $27 + 2 = 29$ contributions, celle de la règle 4.
 
-![Matrice de contribution de la cellule robotisée : 9 constituants en lignes, 13 fonctions de service en colonnes (FP1 à FP3 en bleu, FC1 à FC10 en vert) ; un disque marque chaque contribution, 29 au total. Chaque ligne a au moins un disque (de 1 pour le magasin de palettes vides à 6 pour l'automate) et chaque colonne aussi (de 1 pour FP3, FC1, FC3, FC6 et FC10 à 6 pour FP1).](img/ai-matrice.svg)
+## Exercice 5 — Prendre deux cartons à la fois
+
+**Difficulté : 4/5**
+
+L'intégrateur propose un préhenseur double de 19 kg, qui saisit deux cartons en 2,6 s. La charge utile du robot reste de 40 kg.
+
+1. Calculer la masse portée avec deux cartons de 12 kg, puis de 8 kg.
+2. Au nouveau format, calculer le temps par carton et la marge.
+3. Au format actuel, le robot prend un seul carton, toujours en 2,6 s. Les niveaux sont-ils tenus ?
+4. Cette variante est-elle bonne ?
+
+**Solution**
+
+1. $2 \times 12 + 19 = 43$ kg : **refusé**. $2 \times 8 + 19 = 35$ kg : accepté.
+
+2. $2{,}6/2 = 1{,}3$ s par carton, pour 2,5 s disponibles. La marge vaut $(2{,}5 - 1{,}3)/2{,}5 = 48$ %, contre 12 % avec le préhenseur simple.
+
+3. La masse vaut $12 + 19 = 31$ kg. Le temps de 2,6 s tient dans 3 s, avec 13 % de marge. Oui.
+
+4. Elle aide là où la cellule est faible, au nouveau format. Elle affaiblit le format actuel, de 27 % à 13 %, et le programme doit changer de mode de prise selon le carton (FC8). **À retenir si** l'essai montre que deux cartons posés ensemble restent alignés.
+
+## Exercice 6 — Combien de prises ratées la marge supporte-t-elle ?
+
+**Difficulté : 4/5**
+
+Le robot met $t_c = 2{,}2$ s par prise. Une prise échoue parfois : le robot recommence, avec la même durée. On note $p$ la part des prises qui échouent.
+
+1. Sur 100 prises, combien de cartons sont posés si $p = 5$ % ? Combien de temps faut-il par carton posé ?
+2. Écrire, en symboles, le temps moyen par carton posé en fonction de $t_c$ et de $p$.
+3. Montrer que la cadence est tenue si $p$ ne dépasse pas la marge relative $m$.
+4. Conclure pour les deux formats. Que demander au fournisseur ?
+
+**Solution**
+
+1. 95 cartons en $100 \times 2{,}2 = 220$ s, donc $220/95 \approx 2{,}32$ s par carton.
+
+2. Sur $n$ prises, $n(1 - p)$ réussissent, en une durée $n\,t_c$. Le temps par carton posé vaut $t_c/(1 - p)$.
+
+3. La cadence est tenue si $t_c/(1 - p) \leq t_d$. Comme $1 - p$ est positif, cela s'écrit $1 - p \geq t_c/t_d$, donc :
+
+$$p \leq 1 - \frac{t_c}{t_d} = \frac{t_d - t_c}{t_d} = m$$
+
+4. Format actuel : jusqu'à 26,7 % de prises ratées. Nouveau format : jusqu'à **12 %**. On demande au fournisseur le taux d'échec garanti, par exemple 1 % au plus, et un essai sur 500 cartons.
+
+**À retenir.** La marge relative a un sens simple : c'est la part des prises que l'on peut rater sans ralentir la ligne.
+
+## Exercice 7 — Le robot atteint-il tous les coins ? (exercice pivot : théorème de Pythagore)
+
+**Difficulté : 5/5**
+
+Vue de dessus, la palette mesure 1,2 m sur 0,8 m. Son centre est à la distance $d$ du robot. Son grand côté est perpendiculaire à la droite qui va du robot au centre. Le bras porte à $R = 2{,}4$ m.
+
+1. Exprimer la distance $r$ du robot au coin le plus éloigné, en fonction de $d$, de la largeur $\ell$ et de la longueur $L$.
+2. Calculer $r$ pour $d = 1{,}5$ m.
+3. Le bras part d'une épaule placée à 0,9 m du sol. Pour la première couche, l'outil descend à 0,34 m. Quelle est la vraie distance à couvrir ?
+4. Jusqu'à quelle distance $d$ peut-on éloigner la palette ?
+5. On tourne la palette d'un quart de tour. Refaire la question 4. Que choisir ?
+
+**Rappel.** [Théorème de Pythagore](../../mathematiques/fil-2-geometrie-vecteurs/pythagore-controle-equerre.md) : dans un triangle rectangle, le carré du plus grand côté est la somme des carrés des deux autres.
+
+**Solution**
+
+1. Le coin est à $d + \ell/2$ devant le robot, et à $L/2$ sur le côté :
+
+$$r = \sqrt{\left(d + \frac{\ell}{2}\right)^2 + \left(\frac{L}{2}\right)^2}$$
+
+2. $r = \sqrt{1{,}9^2 + 0{,}6^2} \approx 1{,}99$ m : le robot a 0,41 m de réserve.
+
+3. L'outil est plus bas que l'épaule de $h = 0{,}9 - 0{,}34 = 0{,}56$ m. On applique Pythagore une seconde fois, dans le plan vertical :
+
+$$\sqrt{r^2 + h^2} = \sqrt{3{,}97 + 0{,}31} \approx 2{,}07 \text{ m}$$
+
+   La réserve tombe à 0,33 m. Le coin le plus difficile est **en bas et au fond**.
+
+4. On cherche $d$ pour une distance égale à $R$. On isole le carré qui contient $d$ :
+
+$$d = \sqrt{R^2 - h^2 - \left(\frac{L}{2}\right)^2} - \frac{\ell}{2} \approx 1{,}86 \text{ m}$$
+
+5. On échange $\ell$ et $L$ : $d \approx 1{,}70$ m. Tournée, la palette doit être plus près. On garde le grand côté perpendiculaire au bras.
+
+**Décision.** À 1,5 m, le robot atteint tout. On peut reculer la palette d'une trentaine de centimètres pour laisser passer un technicien, sans changer de robot.
+
+Ce programme donne la distance maximale. Remplacez les dimensions par celles de votre poste :
+
+```python run
+from math import sqrt
+
+REACH_M = 2.4
+DROP_M = 0.9 - 0.34
+
+def max_distance(depth, width):
+    """Distance maximale entre le robot et le centre de la palette."""
+    return sqrt(REACH_M**2 - DROP_M**2 - (width / 2) ** 2) - depth / 2
+
+straight = max_distance(depth=0.8, width=1.2)
+turned = max_distance(depth=1.2, width=0.8)
+print(f"grand côté perpendiculaire : {straight:.2f} m".replace(".", ","))
+print(f"palette tournée : {turned:.2f} m".replace(".", ","))
+```
+
+![Exercice 7 : vue de dessus, robot, portée de 2,4 m et palette dont le centre est à 1,5 m ; le coin le plus éloigné est à 1,99 m du robot](img/ai-ex-portee.svg)
 
 **Sur le schéma.**
 
-- **Colonne FC9.** Deux disques verts, sur les lignes de l'automate et des protections.
-- **Ligne de l'étiqueteuse.** Elle a disparu : il reste 9 lignes.
-- **Totaux.** Plus aucun 0 ; 29 contributions en bas à droite.
-- **Interprétation.** La matrice décidée passe les deux contrôles, sans constituant nouveau.
-
-::: demonstration
-
-**Données.** Matrice de l'offre : $n_F = 13$ fonctions, dont FC9 sans constituant ; $n_C = 10$ constituants, dont l'étiqueteuse sans fonction ; 27 contributions.
-
-**On cherche.** $\tau_F$ et $\tau_C$ avant et après décision, et le nombre de contributions final.
-
-**Raisonnement.** Démonstration directe : on lit les totaux de la matrice, on applique les taux de la règle 4, puis on recalcule après décision.
-
-**Étape 1, lecture des totaux.** Une seule colonne vaut 0, FC9 : $n_{F,1} = 13 - 1 = 12$. Une seule ligne vaut 0, l'étiqueteuse : $n_{C,1} = 10 - 1 = 9$.
-
-**Étape 2, taux avant décision.** On applique les formules de la règle 4 :
-
-:::: calcul Taux de couverture de l'offre
-- [3] Taux de fonctions de service couvertes :
-
-  $$\tau_F = \frac{n_{F,1}}{n_F} = \frac{12}{13}$$
-
-- [4] Avec 13 au dénominateur, la division de 12 ne tombe pas juste : on arrondit au dixième de pour cent, et on le dit.
-- [3] Application numérique : $\dfrac{12}{13} \approx 0{,}923$.
-- [3] Taux de constituants utiles : $\tau_C = \dfrac{9}{10} = 0{,}9$.
-- [4] Les deux taux sont inférieurs à 1 : chacun des deux contrôles échoue.
-- [1] Résultat :
-
-  $$\tau_F \approx 0{,}923 \qquad \tau_C = 0{,}9$$
-
-::::
-
-**Étape 3, l'étiqueteuse.** Elle ne contribue à aucune fonction du CdCF. Donc la retirer ne fait perdre aucune fonction : $n_C$ passe à 9, tous utiles, et la commande n'augmente pas de 9 k€.
-
-**Étape 4, la fonction FC9.** On la confie à l'automate et aux protections, déjà présents. FC9 était la seule colonne vide (étape 1) : $n_{F,1}$ passe à 13, et l'on ajoute 2 contributions :
-
-$$27 + 2 = 29$$
-
-**Étape 5, taux après décision.** On reprend les deux formules :
-
-$$\tau_F = \frac{13}{13} = 1$$
-
-Pour les constituants, de même :
-
-$$\tau_C = \frac{9}{9} = 1$$
-
-**Conclusion.** L'offre a $\tau_F \approx 92{,}3\,\%$ et $\tau_C = 90\,\%$. On retire l'étiqueteuse (9 k€ évités) et l'on confie FC9 à l'automate et aux protections : les deux taux passent à 100 %, avec 29 contributions.
-
-:::
-
-```python run
-FUNCTIONS = ["FP1", "FP2", "FP3"] + [f"FC{k}" for k in range(1, 11)]
-OFFER = {
-    "convoyeur d'accumulation": ["FP1", "FC3", "FC4"],
-    "robot": ["FP1", "FC4", "FC5", "FC7", "FC8"],
-    "préhenseur": ["FP1", "FC8", "FC10"],
-    "deux postes": ["FP1", "FP2"],
-    "magasin de palettes vides": ["FP1"],
-    "table de sortie": ["FP3", "FC4"],
-    "automate": ["FP1", "FC2", "FC4", "FC5", "FC8"],
-    "pupitre": ["FC1", "FC8"],
-    "protections": ["FP2", "FC2", "FC6", "FC7"],
-    "étiqueteuse": [],
-}
-LABELER = "étiqueteuse"
-LABELER_COST_KEUR = 9
-
-
-def fr(value, decimals):
-    """Format a number with a decimal comma, without a trailing ",0"."""
-    return f"{value:.{decimals}f}".replace(".", ",").removesuffix(",0")
-
-
-def coverage(matrix):
-    """Return tau_F, tau_C and the number of marks of a matrix."""
-    covered = [function for function in FUNCTIONS
-               if any(function in marks for marks in matrix.values())]
-    useful = [part for part, marks in matrix.items() if marks]
-    n_marks = sum(len(marks) for marks in matrix.values())
-    tau_f = len(covered) / len(FUNCTIONS)
-    tau_c = len(useful) / len(matrix)
-    return tau_f, tau_c, n_marks
-
-
-tau_f, tau_c, n_marks = coverage(OFFER)
-print(f"Offre : tau_F = {fr(tau_f * 100, 1)} %, "
-      f"tau_C = {fr(tau_c * 100, 1)} %, {n_marks} contributions")
-
-decided = {part: list(marks) for part, marks in OFFER.items()
-           if part != LABELER}
-decided["automate"].append("FC9")
-decided["protections"].append("FC9")
-tau_f, tau_c, n_marks = coverage(decided)
-print(f"Après décision : tau_F = {tau_f * 100:.0f} %, "
-      f"tau_C = {tau_c * 100:.0f} %, {n_marks} contributions")
-print(f"Dépense évitée : {LABELER_COST_KEUR} k€")
-```
+- **Triangle rectangle.** 1,9 m devant le robot, 0,6 m sur le côté.
+- **Trait rouge.** La distance au coin, le plus grand côté du triangle.
+- **Interprétation.** On vérifie le point le plus éloigné. S'il est atteint, tous les autres le sont.
 
 # Ce qu'il faut retenir
 
-- L'analyse externe prend le point de vue de l'utilisateur ; l'analyse interne, celui du concepteur, une fois la solution choisie.
+## Cinq questions pour vérifier
 
-- Une fonction technique est une action interne entre constituants, choisie pour assurer une fonction de service. Elle se code par niveaux : FT1, puis FT11, FT12…
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- La matrice de contribution croise constituants et fonctions de service. Aucune colonne vide, aucune ligne vide.
+1. « Détecter le carton » : fonction de service ou fonction technique ?
+2. Quelle est la fonction parente de FT23 ?
+3. Dans la matrice, une colonne est vide. Que veut-elle dire ?
+4. La ligne laisse 4 s par carton et le robot en met 3. Que vaut la marge relative ?
+5. Un robot de charge utile 20 kg porte un outil de 8 kg. Peut-il saisir une pièce de 15 kg ? Répondez par oui ou non et justifiez.
 
-  - $\boldsymbol{\tau_F = \dfrac{n_{F,1}}{n_F} = 1}$
+**Solution**
 
-  - $\boldsymbol{\tau_C = \dfrac{n_{C,1}}{n_C} = 1}$
+1. **Une fonction technique.** Elle ne cite que le carton et l'intérieur de la machine. À revoir : [Fonction technique](#fonction-technique-constituant-solution-constructive).
+2. **FT2**, saisir le carton. À revoir : [Règle 3](#regle-3-ecrire-et-coder-les-fonctions-techniques).
+3. **Une fonction oubliée** : aucune pièce ne l'assure. À revoir : [Règle 4](#regle-4-croiser-constituants-et-fonctions-de-service).
+4. **25 %.** $(4 - 3)/4 = 0{,}25$. À revoir : [Règle 5](#regle-5-verifier-les-niveaux-avec-leur-marge).
+5. **Non.** $8 + 15 = 23$ kg, plus que 20. À revoir : [Règle 5](#regle-5-verifier-les-niveaux-avec-leur-marge).
 
-- Chaque niveau du CdCF se vérifie par le calcul, avec sa marge.
+## L'essentiel
 
-  - $\boldsymbol{t_d = \dfrac{60}{c_c}}$
-
-  - $\boldsymbol{m = \dfrac{t_d - t_c}{t_d}}$
-
-  - $\boldsymbol{m_p = m_c + m_g \leq Q}$
+- Une fonction de service cite le milieu extérieur. Une fonction technique reste à l'intérieur de la machine.
+- On découpe jusqu'à une pièce que l'on achète ou que l'on dessine.
+- Aucune colonne vide, aucune ligne vide :
+  - $\boldsymbol{\tau_F = \dfrac{n_{F,1}}{n_F} = 1}$ et $\boldsymbol{\tau_C = \dfrac{n_{C,1}}{n_C} = 1}$
+- On vérifie chaque niveau avec sa marge :
+  - $\boldsymbol{m = \dfrac{t_d - t_c}{t_d}}$ et $\boldsymbol{m_p = m_c + m_g \leq Q}$
+- La marge dit combien de ratés on peut accepter.
+- Image mentale : une montre. Le client lit l'heure sur le cadran. L'horloger ouvre le boîtier et vérifie que chaque roue sert à quelque chose.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Savoir quelles fonctions couvrir | liste des fonctions de service du CdCF | Règle 1 |
-| Décrire la solution | découpage en constituants | Règle 2 |
-| Dire comment une fonction est assurée | fonctions techniques codées FT1, FT11… | Règle 3 |
-| Distinguer service et technique | la phrase cite-t-elle le milieu extérieur ? | Exercice 1 |
-| Repérer un oubli ou une dépense inutile | matrice de contribution, $\tau_F$ et $\tau_C$ | Règle 4 |
-| Vérifier la cadence | $t_d = 60 / c_c$, $m = (t_d - t_c)/t_d$ | Règle 5 |
-| Vérifier la charge du robot | $m_c + m_g \leq Q$ | Règle 5 |
+| Distinguer service et technique | chercher un élément extérieur dans la phrase | Exercice 1 |
+| Savoir quand arrêter de découper | une pièce achetée ou dessinée par action | Règle 3 |
+| Coder une fonction technique | FT2, puis FT21, FT22 : le premier chiffre est le parent | Règle 3 |
+| Trouver un oubli | colonne vide de la matrice | Règle 4 |
+| Trouver une dépense inutile | ligne vide de la matrice | Règle 4 |
+| Trouver un point fragile | colonne avec une seule marque | Exercice 3 |
+| Vérifier une cadence | temps disponible = 60 ÷ cartons par minute | Règle 5 |
+| Vérifier un robot | pièce + outil ≤ charge utile ; coin du bas et du fond ≤ portée | Règle 5, exercice 7 |
+| Juger une marge | marge relative = part des ratés supportée | Exercice 6 |
 
 # Ressources et liens
 
-- [Analyse fonctionnelle interne et fonctions techniques](https://www.youtube.com/results?search_query=analyse+fonctionnelle+interne+fonction+technique)
-- [Fonction de service et fonction technique](https://www.youtube.com/results?search_query=fonction+de+service+fonction+technique+analyse+fonctionnelle)
-- [Cellule robotisée de palettisation](https://www.youtube.com/results?search_query=cellule+robotis%C3%A9e+palettisation+cartons)
-- [NF EN 1325, vocabulaire du management par la valeur, Association française de normalisation (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)
-- [NF EN 16271, expression fonctionnelle du besoin et cahier des charges fonctionnel (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
+## Sources du cours
+
+- [Fabien Audry, *La démarche d'analyse fonctionnelle*, académie de Versailles, 2010 (PDF)](https://sti.ac-versailles.fr/IMG/pdf/Analyse_fonctionnelle_2010.pdf) : passage de l'analyse du besoin à l'analyse fonctionnelle technique.
+
+## Vidéos et liens
+
+- [Vidéos : fonction de service et fonction technique (YouTube)](https://www.youtube.com/results?search_query=fonction+de+service+fonction+technique+analyse+fonctionnelle)
+- [NF EN 1325, avril 2014, vocabulaire du management par la valeur (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-1325/value-management-vocabulary-terms-and-definitions/fa169272/43065)
+- [NF EN 16271, février 2013, expression fonctionnelle du besoin et cahier des charges fonctionnel (AFNOR)](https://www.boutique.afnor.org/fr-fr/norme/nf-en-16271/management-par-la-valeur-expression-fonctionnelle-du-besoin-et-cahier-des-charges-fonctionnel/fa164075/1322)
