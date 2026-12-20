@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="490" viewBox="0 0 920 490">
   <title>Grille probabilité × impact 3 × 3 avec les 8 risques du chantier : R1 en rouge (45 k€), R2, R3, R4, R5 en orange, R6, R7, R8 en vert</title>
   <rect x="5" y="5" width="910" height="480" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="460.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">1. La carte de chasse : probabilité × impact, 8 risques positionnés</text>
+  <text x="460.0" y="36.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Les 8 risques du chantier, placés sur la grille</text>
   <rect x="170.0" y="60.0" width="220.0" height="100.0" fill="#059669" opacity="0.18"/>
   <rect x="390.0" y="60.0" width="220.0" height="100.0" fill="#ea580c" opacity="0.18"/>
   <rect x="610.0" y="60.0" width="220.0" height="100.0" fill="#dc2626" opacity="0.25"/>
@@ -62,5 +62,5 @@
   <text x="572.0" y="212.0" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1f2937" text-anchor="middle">acier</text>
   <text x="572.0" y="227.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">0,30 × 30</text>
   <text x="572.0" y="242.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">= 9 k€</text>
-  <text x="460.0" y="466.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Fond de case = zone de la grille ; couleur du point = criticité calculée P × I : rouge ≥ 20 k€, orange 10 à 19 k€, vert &lt; 10 k€</text>
+  <text x="460.0" y="466.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Couleur du point : rouge à partir de 20 k€, orange de 10 à 19 k€, vert sous 10 k€</text>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="Arial, sans-serif">
-  <title>Dessin 2 — La dérive de la régie mois par mois, avenants compris</title>
+  <title>La dérive de la régie mois par mois, avenants compris</title>
   <rect x="4" y="4" width="912" height="462" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 2 — La dérive de la régie : le coût mensuel, extensions comprises</text>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">La dérive de la régie : le coût mensuel, extensions comprises</text>
   <text x="460" y="54" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Mois par mois : 24, 28, 36, 44, 52, 56, 56, 52 puis 32 k€ — total 380 k€ au lieu des 260 estimés</text>
   <line x1="90" y1="380" x2="860" y2="380" stroke="#6b7280" stroke-width="1.5"/>
   <rect x="95" y="277" width="56" height="103" fill="#2563eb"/>

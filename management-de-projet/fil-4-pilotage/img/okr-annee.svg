@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" font-family="Arial, Helvetica, sans-serif">
+  <title>Les scores des trois objectifs sur un an</title>
+  <rect x="4" y="4" width="912" height="432" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Les scores des trois objectifs sur un an</text>
+  <polyline points="90.0,350.0 880.0,350.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="354.0" font-size="12.5" fill="#6b7280" text-anchor="end">0,00</text>
+  <polyline points="90.0,280.0 880.0,280.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="284.0" font-size="12.5" fill="#6b7280" text-anchor="end">0,25</text>
+  <polyline points="90.0,210.0 880.0,210.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="214.0" font-size="12.5" fill="#6b7280" text-anchor="end">0,50</text>
+  <polyline points="90.0,140.0 880.0,140.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="144.0" font-size="12.5" fill="#6b7280" text-anchor="end">0,75</text>
+  <polyline points="90.0,70.0 880.0,70.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="80.0" y="74.0" font-size="12.5" fill="#6b7280" text-anchor="end">1,00</text>
+  <text x="90.0" y="370.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0</text>
+  <text x="287.5" y="370.0" font-size="12.5" fill="#6b7280" text-anchor="middle">3</text>
+  <text x="485.0" y="370.0" font-size="12.5" fill="#6b7280" text-anchor="middle">6</text>
+  <text x="682.5" y="370.0" font-size="12.5" fill="#6b7280" text-anchor="middle">9</text>
+  <text x="880.0" y="370.0" font-size="12.5" fill="#6b7280" text-anchor="middle">12</text>
+  <polyline points="90.0,64.0 90.0,350.0 880.0,350.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880.0" y="392.0" font-size="12.5" fill="#6b7280" text-anchor="end">mois</text>
+  <text x="86.0" y="56.0" font-size="12.5" fill="#6b7280" text-anchor="start">score</text>
+  <polyline points="90.0,350.0 880.0,70.0" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+  <polyline points="90.0,350.0 287.5,298.2 485.0,210.8 682.5,129.1 880.0,75.0" fill="none" stroke="#2563eb" stroke-width="2.8"/>
+  <circle cx="287.5" cy="298.2" r="4" fill="#2563eb"/>
+  <circle cx="485.0" cy="210.8" r="4" fill="#2563eb"/>
+  <circle cx="682.5" cy="129.1" r="4" fill="#2563eb"/>
+  <circle cx="880.0" cy="75.0" r="4" fill="#2563eb"/>
+  <polyline points="90.0,350.0 287.5,311.4 485.0,229.9 682.5,154.0 880.0,100.2" fill="none" stroke="#ea580c" stroke-width="2.8"/>
+  <circle cx="287.5" cy="311.4" r="4" fill="#ea580c"/>
+  <circle cx="485.0" cy="229.9" r="4" fill="#ea580c"/>
+  <circle cx="682.5" cy="154.0" r="4" fill="#ea580c"/>
+  <circle cx="880.0" cy="100.2" r="4" fill="#ea580c"/>
+  <polyline points="90.0,350.0 287.5,308.0 485.0,252.8 682.5,170.8 880.0,100.2" fill="none" stroke="#7c3aed" stroke-width="2.8"/>
+  <circle cx="287.5" cy="308.0" r="4" fill="#7c3aed"/>
+  <circle cx="485.0" cy="252.8" r="4" fill="#7c3aed"/>
+  <circle cx="682.5" cy="170.8" r="4" fill="#7c3aed"/>
+  <circle cx="880.0" cy="100.2" r="4" fill="#7c3aed"/>
+  <polyline points="485.0,70.0 485.0,350.0" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <text x="477.0" y="84.0" font-size="12.5" fill="#dc2626" text-anchor="end" font-weight="bold">réunion de mi-année</text>
+  <polyline points="60.0,412.0 86.0,412.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <text x="92.0" y="416.0" font-size="12.5" fill="#2563eb" text-anchor="start" font-weight="bold">objectif 1 : export</text>
+  <polyline points="280.0,412.0 306.0,412.0" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <text x="312.0" y="416.0" font-size="12.5" fill="#ea580c" text-anchor="start" font-weight="bold">objectif 2 : rentable et fiable</text>
+  <polyline points="500.0,412.0 526.0,412.0" fill="none" stroke="#7c3aed" stroke-width="3"/>
+  <text x="532.0" y="416.0" font-size="12.5" fill="#7c3aed" text-anchor="start" font-weight="bold">objectif 3 : catalogue</text>
+  <polyline points="720.0,412.0 746.0,412.0" fill="none" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="752.0" y="416.0" font-size="12.5" fill="#6b7280" text-anchor="start" font-weight="bold">temps écoulé</text>
+</svg>

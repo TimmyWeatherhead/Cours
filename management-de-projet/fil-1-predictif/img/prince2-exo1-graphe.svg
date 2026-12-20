@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" font-family="Arial, sans-serif">
-  <title>Exercice 2 — Barre de tolérance de l'étape : budget 850 k€, bornes 782 et 918 k€, prévision 925 k€ hors tolérance</title>
+  <title>Exercice 2 : Barre de tolérance de l'étape : budget 850 k€, bornes 782 et 918 k€, prévision 925 k€ hors tolérance</title>
   <rect x="4" y="4" width="912" height="292" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="32" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 2 — Plafond de tolérance de l'étape (échelle 0 → 1 000 k€)</text>
+  <text x="460" y="32" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 2 : Plafond de tolérance de l'étape (échelle 0 → 1 000 k€)</text>
   <rect x="110" y="120" width="595" height="50" fill="#dcfce7" stroke="#059669"/>
   <rect x="705" y="120" width="47.6" height="50" fill="#fed7aa" stroke="#ea580c"/>
   <rect x="752.6" y="120" width="57.4" height="50" fill="#fecaca" stroke="#dc2626"/>

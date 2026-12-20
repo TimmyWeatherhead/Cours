@@ -6,668 +6,688 @@ classe: BAC+3
 filiere: [BUT]
 tags: [transversal, okr, strategie]
 ordre: 6
-resume: Le dernier maillon du fil 4 : les OKR traduisent la stratégie en 3 objectifs et 6 résultats chiffrés, les 6 projets du portefeuille s'engagent sur les KR par des contributions chiffrées, et le scoring trimestriel (0,0 → 1,0) arbitre gel, réallocation et arrêt. La boucle stratégie → portefeuille → projets → chiffres → stratégie est fermée.
+resume: Une entreprise peut réussir tous ses projets sans atteindre son but. Les OKR évitent cela : un objectif clair, quelques résultats chiffrés, et chaque projet qui dit combien il apporte. Le cours apprend à écrire ces objectifs, à les noter chaque trimestre et à décider quoi faire quand l'un d'eux prend du retard.
 ---
 
-> **Fil rouge 4 (pilotage par la valeur)** · **Référentiel : Measure What Matters (J. Doerr) + Standard for Portfolio Management (PMI)** · **Vient de** : [Approches hybrides](hybrides.md), [Portefeuille de projets](portefeuille.md) · **Sert à** : dernier maillon du fil — la boucle est fermée : la stratégie redémarre le [portefeuille](portefeuille.md), qui relance les projets
-
+> **Fil rouge 4 (pilotage par la valeur)** · **Vient de** : [Approches hybrides](hybrides.md), [Portefeuille de projets](portefeuille.md) · **Sert à** : dernier cours du fil ; les objectifs de l'année servent à choisir les projets du [portefeuille](portefeuille.md)
+>
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R5.08 et R6.05 « Organisation et pilotage industriel » et, dans le parcours Management de process industriel, R5.MPI.13 « Management » (pilotage par objectifs) ; les OKR sont une pratique d'entreprise, sans norme officielle
+
+**À la fin de ce cours, vous saurez :**
+
+- distinguer un résultat clé, un projet et un indicateur de suivi (exercice 2) ;
+- calculer le score d'un objectif et dire s'il est en retard (exercices 1 et 3) ;
+- repérer des objectifs trop faciles (exercice 4) ;
+- vérifier que les projets promettent assez pour atteindre le but (exercice 5) ;
+- décider quoi faire d'un projet qui n'aide aucun objectif, et prévoir la fin de l'année (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
 
-## Le problème : des projets bons pris isolément, une stratégie qui n'avance pas
+## Des projets réussis, et un but qui n'avance pas
 
-L'arbitrage du [portefeuille](portefeuille.md) a tout chiffré : scores pondérés, seuil d'entrée, capacité en jours-homme, arrêts décidés sur les flux futurs. Mais le score mesure la valeur d'un dossier pris isolément : il ne garantit pas que l'ensemble des projets pousse la stratégie de l'année.
+« Cette année, je me remets au sport. » En décembre, avez-vous réussi ? Impossible à dire. Essayez plutôt : « je veux être en forme ; la preuve, je cours 5 km en moins de 30 minutes avant le 30 juin ». S'inscrire dans un club devient alors un moyen, pas une réussite.
 
-Le groupe industriel du fil le constate au cadrage annuel. Il veut porter la part des pièces détachées dans son chiffre d'affaires (CA) de 22 % à 30 % en douze mois.
+Une entreprise a le même problème. Le groupe industriel du fil veut vendre plus de pièces détachées : elles font 22 % de ses ventes, il en voudrait 30 %. Ses projets sont à l'heure et au bon prix. Mais à la question « de combien chaque projet fait-il monter ce chiffre ? », personne ne sait répondre.
 
-La question posée au comité est simple, et personne ne sait y répondre : *de combien chacun de nos projets fait-il bouger ce chiffre ?* Les projets sont bons, les CPI sont sains, et les 30 % ne sont portés par personne.
-
-Les OKR (*Objectives and Key Results*, objectifs et résultats clés) répondent à cette question.
-
-- **Objectif.** Une phrase qualitative et datée, sans chiffre.
-- **Résultats clés** (KR, *key results*). Trois à quatre résultats chiffrés qui disent objectivement qu'on y est.
-- **Projets.** Ce ne sont pas des OKR, mais les **moyens** qui font bouger les KR.
-
-La méthode vient d'Andy Grove, chez Intel, et a été popularisée par John Doerr. Dans un référentiel de management de projet, c'est la pratique de gouvernance qui relie le [portefeuille](portefeuille.md) à la stratégie.
+Les **OKR** (*Objectives and Key Results*, objectifs et résultats clés) répondent à cette question. La méthode est née chez Intel et Google l'a fait connaître.
 
 ```mermaid
 flowchart TB
-    S["Stratégie<br/>pièces détachées<br/>22 → 30 % du CA"] --> A["OKR annuels<br/>3 objectifs, 6 KR"]
-    A --> T["OKR trimestriels<br/>cibles T1 → T4"]
-    T --> P["Projets du portefeuille<br/>6 projets, contributions chiffrées"]
-    P --> E["Exécution<br/>jalons, EVM, sprints"]
-    E --> SC["Scoring<br/>0,0 → 1,0 par KR"]
-    SC --> R["Revue et arbitrage<br/>gel, réallocation, arrêt"]
-    R -->|"la stratégie<br/>redémarre le cycle"| S
-    R -->|"réallocation<br/>de capacité"| P
+    S["Stratégie<br/>où aller"] --> O["Objectifs de l'année<br/>et résultats clés"]
+    O --> P["Projets<br/>les moyens"]
+    P --> M["Mesurer<br/>un score par trimestre"]
+    M --> D{"En retard ?"}
+    D -->|non| P
+    D -->|oui| A["Décider<br/>déplacer une équipe"]
+    A --> P
 ```
 
 ::: facile
-Chaque projet est bon tout seul.
-Pourtant, l'entreprise avance peu vers son but.
+Finir un projet ne suffit pas.
+Il faut aussi que le but avance.
 Un **objectif** dit où aller.
-Des **résultats clés** chiffrés disent si on y arrive.
+Un **résultat clé** prouve qu'on y est, avec un chiffre.
 :::
 
-## La cascade : l'année fixe le cap, le trimestre fixe la cible, le projet porte le résultat
+## Objectif, résultat clé, projet, indicateur
 
-Le dessin 1 montre la cascade complète du groupe, de haut en bas.
+Prenons l'objectif 1 du groupe :
 
-- **Stratégie.** Pièces détachées : de 22 % à 30 % du CA.
-- **Trois OKR annuels.** O1 « devenir la référence export » (engagement), O2 « rendre l'activité rentable et fiable » (engagement), O3 « faire du catalogue numérique l'outil de vente n° 1 » (aspiration).
-- **Cibles trimestrielles.** Chaque OKR porte deux KR chiffrés : le KR1.1 (part du CA) passe par 24 %, 26 %, 28 % puis 30 %.
-- **Six projets.** Les cinq hérités de l'arbitrage (A, B, C, D, E : 2 360 j-h) et G, le produit export (760 j-h).
+- **Objectif** : une phrase simple, sans chiffre, que tout le monde retient. « Devenir la référence à l'export. »
+- **Résultats clés** : deux à cinq chiffres qui prouvent la réussite, avec un départ, une cible et une date. « Passer de 22 à 30 % des ventes avant le 31 décembre. »
+- **Projets** : le travail qui fait bouger ces chiffres. « Lancer le produit G. »
+- **Indicateurs de suivi** ou KPI (*key performance indicators*) : des chiffres que l'on surveille pour qu'ils ne baissent pas. « Garder la machine de soudure disponible à 96 %. »
 
-L'alignement OKR fait sortir G du pipeline : sa contribution de +8 points sur le KR1.1 décide le comité à l'admettre. Son démarrage est différé jusqu'à ce qu'un gel libère de la capacité. La capacité de l'année passe à $7 \times 400 = 2\,800$ j-h.
-
-![Dessin 1 : cascade stratégique du groupe — stratégie (22 % du CA), 3 OKR annuels avec leurs KR, cibles trimestrielles du KR1.1 (24, 26, 28, 30 %), et les 6 projets avec leurs contributions (G +8,0 pts sur O1 ; A +5,0 et +6 ; C +2,0 et +40 ; B +4 ; D +2 ; E aucun OKR, candidat à l'arrêt)](img/okr-cascade.svg)
+![Trois mots à ne pas confondre : le résultat clé est un chiffre à faire changer, le projet un travail qui a une fin, l'indicateur un chiffre à maintenir](img/okr-kpi-projet.svg)
 
 **Sur le schéma.**
 
-- **Flèches.** Chaque flèche descendante porte un chiffre : la stratégie descend en cibles trimestrielles, et chaque projet s'engage sur les cibles qu'il porte.
-- **Projet E.** En bas à droite, il ne reçoit aucune flèche de contribution.
-- **Interprétation.** Ce silence est le premier signal du chapitre : un projet sans KR ne sert pas la stratégie de l'année.
-
-> **À retenir** : l'OKR relie la stratégie aux projets par des contributions chiffrées — un objectif qualitatif, trois à quatre résultats chiffrés, et chaque projet qui engage des points sur les résultats qu'il porte.
+- **Flèche.** Le projet agit sur le résultat clé.
+- **À droite.** L'indicateur de suivi ressemble à un résultat clé, mais on ne veut pas le changer.
+- **Interprétation.** « Projet terminé » n'est pas un résultat. Un produit lancé que personne n'achète laisse le chiffre à 22 %.
 
 ::: facile
-La stratégie donne des objectifs pour l'année.
-Chaque trimestre a des cibles chiffrées.
-Chaque projet aide à atteindre une cible.
+Le projet est le travail.
+Le résultat clé est l'effet de ce travail.
+L'indicateur est un chiffre à surveiller.
 :::
 
-## Ce que les OKR ne savent pas faire
+## Quand cette méthode aide, quand elle gêne
 
-Un OKR a des limites qu'il faut connaître.
-
-- **Il ne pilote pas l'exécution.** Le planning, les jalons et l'[EVM](evm.md) restent les outils du « comment » ; l'OKR dit seulement le « pourquoi », chiffré.
-- **Il ne note pas les personnes.** Dès qu'un KR sert de prime, il cesse d'être un instrument de vérité (piège classique).
-- **Il dépend de mesures fiables.** Sans les métriques que l'EVM et le portefeuille ont installées, l'OKR se réduit à de la littérature annuelle.
-
-Enfin, une aspiration se rate sans drame, et c'est même son rôle, à condition de l'avoir déclarée comme telle.
+| Situation | Les OKR… | Quoi faire |
+|---|---|---|
+| Plusieurs équipes, un même but | **aident** : chacun voit son effet | deux ou trois objectifs, pas plus |
+| Trop de projets en cours | **aident** : ils montrent ceux qui ne servent pas le but | relier chaque projet à un résultat clé |
+| Travail répété chaque jour, à l'identique | **gênent** : il n'y a rien à changer | des indicateurs de suivi suffisent |
+| Chiffre que l'on ne sait pas mesurer | **gênent** : le score sera inventé | commencer par mesurer pendant un mois |
+| Prime liée au score | **gênent** : chacun choisit une cible facile | séparer les objectifs et les primes |
 
 ::: facile
-Les objectifs disent quoi atteindre.
-Le planning dit comment faire.
-Il faut les 2.
+La méthode sert à changer quelque chose.
+Pour un travail toujours pareil, un suivi simple suffit.
+Il faut savoir mesurer avant de fixer une cible.
 :::
 
 # Les règles et les indicateurs
 
-## Règle 1 — Un OKR n'est ni un KPI ni un projet
+## Règle 1 : écrire un objectif simple et des résultats que l'on peut vérifier
 
-Cette règle prévient l'échec le plus banal du déploiement : tout devient « OKR ». Les trois objets se distinguent par leur rôle.
+Cette règle évite les phrases que personne ne peut contredire, comme « améliorer la qualité ». Un résultat clé contient quatre choses : **un chiffre, un départ, une cible, une date**.
 
-- **OKR.** Il veut faire sauter une métrique d'un niveau à un autre : passer de 22 % à 30 % du CA en un an est un KR, car il y a une rupture datée.
-- **KPI** (indicateur clé de performance). Une métrique de santé qu'on surveille pour vérifier que rien ne se dégrade : la disponibilité de la soudure à 96,2 % doit se maintenir.
-- **Projet.** Le moyen : budget, chef, jalons, charge. Il s'arrête, là où l'OKR continue d'année en année.
+Le groupe du fil se donne trois objectifs, avec deux résultats clés chacun :
 
-La distinction se teste en une question : *y a-t-il une rupture chiffrée, datée, qu'un échec rendrait visible ?* Si oui, c'est un KR ; si la réponse est « surtout ne pas baisser », c'est un KPI ; si c'est « un budget et une fin », c'est un projet.
+| Objectif | Résultat clé | Départ | Cible | Poids |
+|---|---|---|---|---|
+| 1. Devenir la référence à l'export | part des pièces détachées dans les ventes | 22 % | 30 % | 0,6 |
+| | délai de livraison à l'export | 21 jours | 10 jours | 0,4 |
+| 2. Être rentable et fiable | marge | 24 % | 28 % | 0,5 |
+| | taux de service (commandes livrées à l'heure) | 81 % | 93 % | 0,5 |
+| 3. Vendre avec le catalogue en ligne | pièces présentes en ligne | 41 % | 90 % | 0,6 |
+| | devis faits en ligne | 12 % | 35 % | 0,4 |
+
+![De la stratégie aux trois objectifs, puis aux six projets ; le projet E, palettisation, n'est relié à aucun objectif](img/okr-cascade.svg)
 
 **Sur le schéma.**
 
-- **Trois colonnes.** Les trois objets côte à côte, avec leurs attributs et un exemple du fil.
-- **Liens.** Le projet G contribue aux KR (des points de part de CA, des points de numérisation) ; le KPI surveille le même terrain sans objectif de rupture.
-- **Interprétation.** Un projet qui ne contribue à aucun KR, comme E au dessin 3, est un candidat à l'arrêt.
+- **De haut en bas.** La stratégie donne les objectifs, et chaque objectif cherche ses projets.
+- **Les traits.** Un projet peut servir deux objectifs : G aide l'export et le catalogue.
+- **Interprétation.** Le projet E n'a aucun trait. C'est la première chose que l'on cherche sur ce dessin.
 
-![Dessin 2 : trois colonnes — l'OKR (objectif qualitatif + 3 à 4 KR chiffrés, cadence trimestrielle), le KPI (métrique de santé à maintenir, sans rupture), le projet (le moyen, durée finie, rattaché aux KR) ; bandeau : un projet sans KR est un candidat à l'arrêt](img/okr-kpi-projet.svg)
+## Règle 2 : noter le chemin parcouru entre 0 et 1
 
-## Règle 2 — La cascade se chiffre : chaque KR est porté par des projets, avec une couverture
+Cette règle évite les débats du type « on a bien avancé ». Le **score** d'un résultat clé est la part du chemin déjà faite. On note $v_0$ la valeur de départ, $v_c$ la cible et $v$ la valeur du jour :
 
-Cette règle prévient la cascade déclarative, celle où « tout le monde contribue à tout ». Au cadrage, chaque projet s'engage sur les KR qu'il porte, **dans l'unité du KR** : des points de part de CA, de taux de service ou de numérisation.
+$$s = \frac{v - v_0}{v_c - v_0}$$
 
-Le KR1.1 doit gagner 8 points (22 % → 30 %). Trois projets le portent : G s'engage à +8,0 points, A à +5,0, C à +2,0. La **couverture** compare la somme des engagements au besoin :
+Si le résultat recule sous le départ, on écrit 0. S'il dépasse la cible, on écrit 1. Le score d'un objectif est la moyenne de ses résultats clés, avec leurs poids $w_i$ :
 
-$$\text{Couverture} = \frac{\sum_i c_i}{\text{besoin du KR}} = \frac{8 + 5 + 2}{8} = 1{,}88$$
+$$s_{\text{objectif}} = \sum_i w_i \times s_i$$
 
-Une couverture de 1,88 dépasse largement le besoin, et c'est voulu : tous les projets ne tiendront pas leur promesse.
+![Deux chemins : la part des ventes passe de 22 à 26,2 % pour une cible de 30, score 0,53 ; le délai passe de 21 à 16 jours pour une cible de 10, score 0,45](img/okr-score.svg)
 
 **Ce que cela représente.**
 
-- **Données.** 15 points engagés sur le KR1.1, un besoin de 8, et un rendement historique des engagements du groupe de 65 %.
-- **Méthode.** On contrôle sur l'espérance : $15 \times 0{,}65 = 9{,}75$ points rendus.
-- **Résultat.** $9{,}75 \geq 8$ : le KR1.1 est couvert en espérance.
-- **Interprétation.** Sous une couverture de 1,3, le KR repose sur trop peu d'épaules ; au-dessus de 2,0, les moyens sont probablement en double.
+- **Données.** Au mois 6, la part des ventes vaut 26,2 % (de 22 à 30) et le délai 16 jours (de 21 à 10). Les poids sont 0,6 et 0,4.
+- **Résultat.** $s_1 = 4{,}2/8 = 0{,}525$ et $s_2 = (-5)/(-11) \approx 0{,}455$, donc $s_{\text{objectif}} = 0{,}6 \times 0{,}525 + 0{,}4 \times 0{,}455 \approx 0{,}50$.
+- **Interprétation.** La moitié du chemin est faite. La même formule marche quand le chiffre doit baisser : les deux signes moins se simplifient.
 
-**Sur le graphe.**
+## Règle 3 : comparer le score au temps écoulé
 
-- **Tableau.** Six projets en lignes, trois OKR en colonnes, les engagements dans les cellules.
-- **Couvertures.** $15/8 \approx 1{,}88$ pour O1 ; $(6 + 4 + 2)/12 = 1{,}00$ pour O2 ; $(40 + 18)/49 \approx 1{,}18$ pour O3.
-- **Interprétation.** La ligne de E est en orange : trois tirets, aucun engagement.
+Cette règle évite de découvrir le retard en décembre. Après $t$ mois sur $T$, on s'attend à un score d'environ :
 
-![Dessin 3 : tableau de contribution — G engage 8,0 pts sur O1 et 18 sur O3 ; A 5,0 et 6 ; C 2,0 et 40 ; B 4 sur O2 ; D 2 sur O2 ; E rien du tout (ligne orange, candidat à l'arrêt) ; couvertures 1,88, 1,00 et 1,18](img/okr-contribution.svg)
+$$s_{\text{attendu}} = \frac{t}{T}$$
 
-## Règle 3 — Un projet qui ne porte aucun KR est un candidat à l'arrêt
+C'est un repère, pas une loi. Beaucoup de projets démarrent lentement, puis accélèrent.
 
-Cette règle prévient le projet éternel : bon au score du portefeuille, jamais en retard, et pourtant sans effet sur la stratégie de l'année.
-
-Le projet E (robotisation de la palettisation, 480 j-h) fait passer le coût de palettisation de 1,8 à 1,4 €/palette. C'est une belle performance, mais elle ne fait bouger **aucun** KR des trois OKR.
-
-Le bureau des projets (PMO) le classe donc candidat à l'arrêt, selon la logique du [portefeuille](portefeuille.md) : le coût passé ne décide pas, seuls les flux futurs comptent. Trois issues existent (dessin 4) :
-
-- **Geler** le projet et réallouer sa capacité aux porteurs d'un KR en retard (choix du fil : vers C et G, les porteurs de O3).
-- **Arrêter** et rendre la capacité au vivier, si aucun KR n'a besoin de capacité.
-- **Continuer**, seulement si la métrique de santé concernée devient un KR au prochain cadrage.
-
-**Sur le schéma.**
-
-- **Arbre.** La décision du PMO devant un projet à contribution nulle : une question, puis trois issues.
-- **Constante.** Dans les trois branches, la métrique de santé reste surveillée : on ne perd pas l'information, on change l'engagement.
-- **Interprétation.** Le score du portefeuille mesurait la valeur, l'OKR mesure l'alignement sur la stratégie de l'année. Un dossier peut avoir l'un sans l'autre, comme E ou G l'ont montré.
-
-![Dessin 4 : arbre de décision — E (480 j-h, contribution nulle) passe par la question « contribue à au moins un KR ? » ; non ouvre trois issues : geler avec réallocation vers C et G (choix retenu), arrêter vers le vivier, ou continuer si la métrique de santé devient un KR](img/okr-alignement.svg)
-
-## Règle 4 — Deux régimes d'objectif : engagement ou aspiration, et le sandbagging se détecte
-
-Cette règle prévient deux excès symétriques : des objectifs tous héroïques que personne n'atteint, ou des objectifs tous faciles que tout le monde atteint.
-
-- **Engagement** (ici O1 et O2). Il doit être tenu : un score de 0,9 à 1,0 est la zone attendue, et 0,7 est déjà un signal faible.
-- **Aspiration** (ici O3). Elle vise plus loin que le raisonnable : 0,7 est un excellent score, et l'échec partiel n'est pas un drame.
-
-Le danger des aspirations est le **sandbagging** : fixer des objectifs si faciles qu'on les réussit toujours, pour briller ou se protéger. La détection est chiffrée : si le taux de réussite moyen dépasse 0,90 pendant deux trimestres consécutifs, les cibles sont trop basses, et on les durcit au cadrage suivant.
-
-**Sur le schéma.**
-
-- **Jauge de l'engagement.** Zone verte en haut de l'échelle : $0{,}9 \leq s \leq 1{,}0$.
-- **Jauge de l'aspiration.** Zone verte autour de 0,7, et zone orange du soupçon au-dessus de 0,90.
-- **Interprétation.** À droite, la règle appliquée à deux trimestres à 0,94 puis 0,95 : deux trimestres consécutifs au-dessus du seuil, donc alerte.
-
-![Dessin 5 : deux jauges (engagement : zone attendue 0,9 → 1,0 ; aspiration : 0,7 réussi très bien, au-dessus de 0,90 trop facile) et la règle de détection : taux moyen supérieur à 0,90 pendant 2 trimestres consécutifs → cibles trop basses](img/okr-engagement-aspiration.svg)
-
-## Règle 5 — La roue du trimestre : revue hebdomadaire et scoring mensuel
-
-Cette règle prévient l'OKR de janvier relu en décembre. Le trimestre tourne en quatre temps (dessin 6) :
-
-- **Cadrage.** Il fixe les cibles des KR au jour 1.
-- **Revue hebdomadaire.** Trente minutes chaque lundi, quatre questions : où en est chaque KR, qu'est-ce qui bloque, de quoi a-t-on besoin, faut-il ajuster une cible ?
-- **Scoring mensuel.** Il note chaque KR de 0,0 à 1,0.
-- **Rétrospective du trimestre.** Elle demande si le trimestre a servi la stratégie, pas seulement s'il a été bien exécuté.
-
-Le score d'un KR se lit sur sa cible :
-
-$$s_{\text{KR}} = \min\left(1{,}0\ ;\ \max\left(0\ ;\ \frac{v - v_0}{v_{\text{cible}} - v_0}\right)\right)$$
-
-où $v_0$ est la valeur de départ et $v_{\text{cible}}$ la cible de l'année ; pour un KR « à la baisse » comme un délai, on inverse le sens :
-
-$$s_{\text{KR}} = \min\left(1{,}0\ ;\ \frac{v_0 - v}{v_0 - v_{\text{cible}}}\right)$$
-
-Le score d'un OKR est la moyenne pondérée de ses KR, avec des poids fixés au cadrage :
-
-$$s_{\text{OKR}} = \sum_i w_i \times s_{\text{KR}_i}, \qquad \sum_i w_i = 1$$
+![Scores au bout de six mois : 0,50 pour l'export, 0,43 pour la rentabilité, 0,35 pour le catalogue, face à un repère de 0,50](img/okr-mi-parcours.svg)
 
 **Ce que cela représente.**
 
-- **Données.** Au mois 6, KR1.1 réalisé à 26,2 % (22 % → 30 %) et KR1.2 à 16 jours (21 → 10 jours), poids 0,6 et 0,4.
-- **Méthode.** $s_{\text{KR1.1}} = (26{,}2 - 22)/(30 - 22) = 0{,}525$ et, à la baisse, $s_{\text{KR1.2}} = (21 - 16)/(21 - 10) \approx 0{,}455$.
-- **Résultat.** $s_{\text{O1}} = 0{,}6 \times 0{,}525 + 0{,}4 \times 0{,}455 \approx 0{,}497$.
-- **Interprétation.** O1 est presque exactement sur la cible linéaire de mi-parcours, 0,50.
+- **Données.** Trois objectifs notés après 6 mois sur 12.
+- **Résultat.** $s_{\text{attendu}} = 6/12 = 0{,}50$, contre 0,50, 0,43 et 0,35.
+- **Interprétation.** L'objectif 3 a le plus grand retard. C'est de lui que l'on parle en premier.
 
-**Sur le schéma.**
+Pour que cela serve, il faut un rythme :
 
-- **Roue.** Les quatre temps du trimestre : c'est le rythme qui tient la cascade vivante.
-- **Interprétation.** Le score se lit, il ne se discute pas : la revue porte sur les blocages et les besoins, jamais sur la note.
-
-![Dessin 6 : roue du trimestre en quatre segments — cadrage (jour 1), revue hebdomadaire (chaque lundi, 30 min, 4 questions), scoring mensuel (0,0 → 1,0 par KR, moyenne pondérée), rétro du trimestre (a-t-il servi la stratégie ?) ; panneau des 4 questions de la revue](img/okr-roue-scoring.svg)
-
-## Tableau des symboles et termes
-
-| Terme | Signification | Exemple de terrain |
+| Quand | Combien de temps | Quoi |
 |---|---|---|
-| OKR | Objectif qualitatif + 3 à 4 résultats chiffrés, trimestriel | O1 « la référence export » + KR1.1, KR1.2 |
-| KR (key result) | Résultat chiffré, borné, daté, avec valeur de départ | KR1.1 : part du CA 22 % → 30 % |
-| KPI | Métrique de santé surveillée, sans cible de rupture | Disponibilité soudure : 96,2 % |
-| Contribution $c_i$ | Engagement d'un projet sur un KR, dans l'unité du KR | G : +8,0 points de part de CA |
-| Couverture | $\sum_i c_i$ ÷ besoin du KR ; saine entre 1,3 et 2,0 | (8+5+2)/8 = 1,88 |
-| Engagement | OKR qu'on doit tenir ; score attendu 0,9 → 1,0 | O1, O2 |
-| Aspiration | OKR volontairement hors d'atteinte ; 0,7 est bien | O3 |
-| Sandbagging | Objectifs faciles ; détecté si taux moyen > 0,90 sur 2 trimestres | T1 0,94 puis T2 0,95 |
-| Score de KR | Taux d'atteinte de la cible, plafonné à 1,0 | KR1.1 au T2 : 0,525 |
-| Score d'OKR | Moyenne pondérée des scores de ses KR | O1 au T2 : 0,50 |
-| Indice de contribution | Somme des parts de besoin couvertes par un projet | G : 136,7 points |
+| Chaque semaine | 30 minutes | qu'est-ce qui bloque, de quoi a-t-on besoin ? |
+| Chaque mois | 1 heure | mesurer et calculer les scores |
+| Chaque trimestre | une demi-journée | décider : continuer, déplacer une équipe, changer une cible |
+
+## Règle 4 : faire dire à chaque projet combien il apporte
+
+Cette règle évite le tableau où « tout le monde contribue à tout ». Chaque projet promet un nombre de points $c_i$ sur un résultat clé. On compare la somme des promesses au besoin $b$. C'est la **couverture** :
+
+$$K = \frac{\sum_i c_i}{b}$$
+
+Les promesses ne sont jamais tenues en entier. On regarde donc les années passées : quelle part $\rho$ des points promis a vraiment été obtenue ? Dans ce groupe, $\rho = 0{,}65$.
+
+::: demonstration La couverture minimale
+
+**Données.** Des projets promettent $c_1, c_2, \ldots$ points. En moyenne, une part $\rho$ de chaque promesse est tenue, avec $0 < \rho \leq 1$. Le besoin est $b > 0$.
+
+**On cherche.** La couverture $K$ à partir de laquelle le besoin est atteint en moyenne.
+
+**Raisonnement.** Démonstration directe : on calcule les points attendus, puis on écrit qu'ils couvrent le besoin.
+
+:::: calcul Isoler la couverture
+
+- [3] Les points attendus sont la somme des moyennes :
+
+  $$\rho \times c_1 + \rho \times c_2 + \ldots = \rho \sum_i c_i$$
+
+- [4] Le besoin est atteint en moyenne si :
+
+  $$\rho \sum_i c_i \geq b$$
+
+- [1] On divise par $\rho \times b$, qui est positif :
+
+  $$K = \frac{\sum_i c_i}{b} \geq \frac{1}{\rho}$$
+
+::::
+
+**Conclusion.** Il faut une couverture d'au moins $1/\rho$, sans unité. Avec $\rho = 0{,}65$, cela donne environ 1,54.
+
+**Source.** [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014, linéarité de l'espérance](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf)
+
+:::
+
+![Points promis et points attendus, en pourcentage du besoin : 188 et 122 pour la part des ventes, 100 et 65 pour le taux de service, 118 et 77 pour les pièces en ligne](img/okr-contribution.svg)
+
+**Ce que cela représente.**
+
+- **Données.** La part des ventes doit gagner 8 points. Les projets G, A et C en promettent 8, 5 et 2.
+- **Résultat.** $K = 15/8 \approx 1{,}88$, au-dessus de 1,54.
+- **Interprétation.** Seul ce résultat est bien couvert. Les deux autres barres bleu foncé restent sous la ligne rouge : il faut d'autres projets, ou une cible plus basse.
+
+## Règle 5 : décider du sort d'un projet sans objectif
+
+Cette règle évite le projet que l'on garde par habitude. Le projet E, un robot de palettisation, baisse le coût d'une palette de 1,80 à 1,40 €. C'est utile, mais trop petit pour faire bouger la marge du groupe.
+
+![Trois issues pour le projet E : le suspendre et déplacer son équipe, l'arrêter, ou le continuer s'il est obligatoire ou presque fini](img/okr-alignement.svg)
+
+**Sur le schéma.**
+
+- **Suspendre.** Un objectif manque de monde : l'équipe va l'aider. Le projet pourra reprendre plus tard.
+- **Arrêter.** Le projet ne sert plus. On applique la [règle du portefeuille](portefeuille.md) : on regarde seulement les dépenses et les gains à venir.
+- **Interprétation.** « Aucun objectif » ne veut pas dire « inutile ». Un projet de sécurité obligatoire continue, même sans lien avec un objectif.
+
+## Règle 6 : dire d'avance si l'objectif doit être tenu
+
+Cette règle évite deux excès : promettre l'impossible, ou viser si bas que l'on réussit toujours. On annonce dès le départ le type d'objectif :
+
+- **engagement** : d'autres comptent dessus, il doit être tenu ;
+- **ambition** : on vise volontairement très haut, et on accepte de ne pas tout atteindre.
+
+![Le même score selon le type : un engagement est tenu à partir de 0,9 ; une ambition est réussie entre 0,6 et 0,8, et trop facile au-dessus](img/okr-engagement-aspiration.svg)
+
+**Sur le schéma.**
+
+- **Engagement.** Vert à partir de 0,9. Un score de 0,7 demande une explication.
+- **Ambition.** Vert autour de 0,7. Google donne la zone de 0,6 à 0,7 comme la bonne ; les limites à 0,4 et 0,8 sont celles choisies pour ce cours.
+- **Interprétation.** Une ambition toujours réussie était trop facile. On la relève l'année suivante.
+
+Dans le groupe, l'objectif 1 est une ambition. Les objectifs 2 et 3 sont des engagements.
+
+## Tableau des symboles et des termes
+
+| Symbole ou terme | Signification | Exemple du groupe |
+|---|---|---|
+| OKR | un objectif et ses résultats clés | l'export, avec deux chiffres |
+| Objectif | phrase simple, sans chiffre | « devenir la référence à l'export » |
+| Résultat clé (KR) | chiffre à faire changer avant une date | de 22 à 30 % des ventes |
+| Indicateur de suivi (KPI) | chiffre à surveiller | soudure disponible à 96 % |
+| $v_0$, $v$, $v_c$ | départ, valeur du jour, cible | 22, 26,2 et 30 % |
+| $s$ | score, entre 0 et 1 | 0,525 |
+| $w_i$ | poids d'un résultat clé ; leur somme vaut 1 | 0,6 et 0,4 |
+| $t$, $T$ | temps écoulé, durée totale | 6 et 12 mois |
+| $c_i$, $b$ | points promis par un projet, points nécessaires | 8, 5 et 2 ; 8 |
+| $K$ | couverture : promesses ÷ besoin | 1,88 |
+| $\rho$ | part des promesses tenues les années passées | 0,65 |
+| Engagement, ambition | objectif à tenir, objectif très haut | objectifs 2 et 3 ; objectif 1 |
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    EV["EVM<br/>preuves chiffrées<br/>d'un projet"] --> O["OKR<br/>objectifs stratégiques<br/>+ résultats chiffrés"]
-    P["Portefeuille<br/>choisir, arrêter,<br/>capacité"] --> O
-    H["Approches hybrides<br/>rythme d'exécution"] --> O
-    O --> V["Vivier du portefeuille<br/>projet non aligné<br/>candidat à l'arrêt"]
-    O --> B["Boucle fermée<br/>la stratégie redémarre<br/>le portefeuille"]
+    E["Valeur acquise<br/>un projet va-t-il bien ?"] --> P["Portefeuille<br/>fait-on les bons projets ?"]
+    H["Approches hybrides<br/>avec quelle méthode ?"] --> O
+    P --> O["OKR<br/>le but avance-t-il ?"]
+    O -->|nouvelle année| P
 ```
 
-Les OKR prolongent le [portefeuille](portefeuille.md) et les [approches hybrides](hybrides.md).
+Ce cours termine le fil. Chaque étape posait une question plus large :
 
-- **Le portefeuille** savait choisir, arrêter et agréger : l'OKR lui donne la boussole qui manquait, en chiffrant la stratégie de l'année.
-- **L'hybride** fournit le rythme : les revues hebdomadaires et les scorings mensuels s'insèrent dans les cadences des revues de sprint et des comités de pilotage.
-- **L'[EVM](evm.md)** fournit les preuves : un KR avance si les projets qui le portent acquièrent de la valeur, et le CPI d'un projet porteur est le premier signe d'un KR qui dérape.
+- **[Valeur acquise](evm.md).** Elle mesure un projet. Un projet qui porte un résultat clé et dont l'indice de coût baisse annonce un objectif en danger.
+- **[Portefeuille](portefeuille.md).** Il compare les projets. La note « stratégie » qu'il donne à chacun vient des objectifs de l'année.
+- **[Approches hybrides](hybrides.md).** Elles donnent le rythme des réunions, où l'on peut ajouter le point sur les scores.
 
-C'est ici que la boucle du fil 4 se ferme. Le fil avait commencé par mesurer l'avancement d'un projet ; il se termine par mesurer l'alignement de tous les projets sur la stratégie.
-
-La boucle tourne : la stratégie fixe les OKR, les OKR orientent l'arbitrage du portefeuille, le portefeuille finance les projets, l'exécution produit des chiffres, le scoring les remonte. La revue renvoie au vivier les projets sans alignement, prêts pour le prochain cadrage.
+Puis la boucle recommence : les scores de décembre préparent les objectifs et les projets de janvier.
 
 # Exemple travaillé
 
-**Le cas** : le groupe industriel du fil cadre son année OKR (porter les pièces détachées de 22 % à 30 % du CA en douze mois) et aligne ses six projets dessus.
+Le groupe suit ses trois objectifs pendant un an. Il a recruté une septième équipe depuis le cours [Portefeuille](portefeuille.md) : sa capacité est de 2 800 jours-homme. Les cinq projets en cours en utilisent 2 360, et le projet G attend.
 
-Capacité : $7 \times 400 = 2\,800$ j-h. Les cinq projets en cours pèsent 2 360 j-h ; G (760 j-h, en tête du pipeline depuis le dernier arbitrage) attend qu'un gel libère de la capacité.
+**Étape 1, vérifier la couverture.** Avec les promesses de la règle 4, deux résultats clés sont mal couverts : le taux de service (1,00) et les pièces en ligne (1,18). Le comité le sait dès janvier et les surveille de près.
 
-**Étape 1 — Poser les OKR de l'année.** Trois objectifs, deux KR chacun, poids fixés au cadrage :
+**Étape 2, mesurer.** Voici les valeurs relevées à la fin de chaque trimestre :
 
-| OKR | Régime | KR | Départ → cible | Poids |
-|---|---|---|---|---|
-| O1 · La référence export | engagement | KR1.1 part du CA | 22 % → 30 % | 0,6 |
-| O1 | engagement | KR1.2 délai export médian | 21 j → 10 j | 0,4 |
-| O2 · Rentable et fiable | engagement | KR2.1 marge brute | 24 % → 28 % | 0,5 |
-| O2 | engagement | KR2.2 taux de service | 81 % → 93 % | 0,5 |
-| O3 · Catalogue numérique | aspiration | KR3.1 catalogue numérisé | 41 % → 90 % | 0,6 |
-| O3 | aspiration | KR3.2 devis générés en ligne | 12 % → 35 % | 0,4 |
+| Résultat clé | Départ | T1 | T2 | T3 | T4 | Cible |
+|---|---|---|---|---|---|---|
+| Part des ventes (%) | 22 | 23,5 | 26,2 | 28,4 | 30,1 | 30 |
+| Délai (jours) | 21 | 19 | 16 | 12,5 | 10,5 | 10 |
+| Marge (%) | 24 | 24,6 | 25,6 | 26,8 | 27,4 | 28 |
+| Taux de service (%) | 81 | 82,5 | 86,5 | 89,4 | 92,2 | 93 |
+| Pièces en ligne (%) | 41 | 49 | 58 | 72 | 84 | 90 |
+| Devis en ligne (%) | 12 | 15 | 20 | 27 | 33 | 35 |
 
-**Étape 2 — Cascader et couvrir.** Chaque KR reçoit des cibles trimestrielles (KR1.1 : 24, 26, 28, 30 % ; KR2.2 : 84, 87, 90, 93 % ; KR3.1 : 53, 65, 78, 90 %) et une couverture (dessin 3) : 1,88 pour O1, 1,00 pour O2, 1,18 pour O3.
-
-Deux couvertures passent sous le plancher de 1,3 :
-
-- **O2** (1,00), sans aucune marge : à 65 % de rendement, 12 points engagés n'en rendent que $12 \times 0{,}65 = 7{,}8$.
-- **O3** (1,18) : les 58 points de numérisation engagés rendent $58 \times 0{,}65 = 37{,}7$ points pour un besoin de 49.
-
-Le PMO note O3 risque n° 1 de l'année, car son besoin est le plus gros : c'est le profil d'une aspiration, pas d'un engagement.
-
-**Étape 3 — Scorer le premier trimestre.** Au T1, les réalisations donnent :
-
-- KR1.1 à 23,5 % ($s \approx 0{,}19$) et KR1.2 à 19 j ($s \approx 0{,}18$) ;
-- KR2.1 à 24,6 % ($s = 0{,}15$) et KR2.2 à 82,5 % ($s \approx 0{,}13$) ;
-- KR3.1 à 49 % ($s \approx 0{,}16$) et KR3.2 à 15 % ($s \approx 0{,}13$).
-
-Les scores d'OKR valent 0,19, 0,14 et 0,15 : un démarrage lent mais normal, les projets montent en charge.
-
-**Étape 4 — La revue de mi-parcours.** Au T2, le scoring du mois 6 donne O1 à 0,50 (dans la cible), O2 à 0,43 (légèrement bas) et O3 à 0,35, nettement sous la cible de 0,50 (dessin 7).
-
-La décision s'applique : E (480 j-h, aucun KR) est gelé. Ses 480 j-h et la marge de 440 j-h financent le démarrage de G (760 j-h) et un renfort de 160 j-h pour C, les deux porteurs de O3. Vérification de capacité : $2\,360 - 480 + 760 + 160 = 2\,800 \leq 2\,800$ j-h.
-
-![Dessin 7 : revue de mi-parcours — barres des scores O1 0,50, O2 0,43, O3 0,35 contre la cible 0,50 ; décision : E gelé, 480 j-h réaffectés aux porteurs de O3, métrique de santé conservée](img/okr-mi-parcours.svg)
-
-**Étape 5 — Le bilan de l'année.** La réallocation accélère O3 : le KR3.1 gagne 14 points de numérisation au T3 (contre 9 au T2) et finit à 84 %. Les scores finaux : O1 à 0,98 (KR1.1 atteint à 30,1 %, score plafonné à 1,00), O2 à 0,89, O3 à 0,89. Le programme Python rejoue l'année :
+**Étape 3, calculer les scores.** Le programme applique la même formule partout. Remplacez les valeurs par les vôtres :
 
 ```python run
-# Scoring trimestriel des 3 OKR et classement des 6 projets par contribution
-
-okrs = {
-    "O1 (engagement)": {
-        "KR1.1": {"v0": 22.0, "cible": 30.0, "poids": 0.6,
-                  "realise": [23.5, 26.2, 28.4, 30.1]},
-        "KR1.2": {"v0": 21.0, "cible": 10.0, "sens": -1, "poids": 0.4,
-                  "realise": [19.0, 16.0, 12.5, 10.5]},
-    },
-    "O2 (engagement)": {
-        "KR2.1": {"v0": 24.0, "cible": 28.0, "poids": 0.5,
-                  "realise": [24.6, 25.6, 26.8, 27.4]},
-        "KR2.2": {"v0": 81.0, "cible": 93.0, "poids": 0.5,
-                  "realise": [82.5, 86.5, 89.4, 92.2]},
-    },
-    "O3 (aspiration)": {
-        "KR3.1": {"v0": 41.0, "cible": 90.0, "poids": 0.6,
-                  "realise": [49.0, 58.0, 72.0, 84.0]},
-        "KR3.2": {"v0": 12.0, "cible": 35.0, "poids": 0.4,
-                  "realise": [15.0, 20.0, 27.0, 33.0]},
-    },
+# objectif : [(poids, départ, cible, [valeurs par trimestre])]
+goals = {
+    "1 export": [(0.6, 22, 30, [23.5, 26.2, 28.4, 30.1]),
+                 (0.4, 21, 10, [19, 16, 12.5, 10.5])],
+    "2 rentable et fiable": [(0.5, 24, 28, [24.6, 25.6, 26.8, 27.4]),
+                             (0.5, 81, 93, [82.5, 86.5, 89.4, 92.2])],
+    "3 catalogue": [(0.6, 41, 90, [49, 58, 72, 84]),
+                    (0.4, 12, 35, [15, 20, 27, 33])],
 }
 
-def score_kr(kr, valeur):
-    v0, cible = kr["v0"], kr["cible"]
-    if kr.get("sens", 1) == -1:      # KR « à la baisse » : un délai, par ex.
-        s = (v0 - valeur) / (v0 - cible)
-    else:
-        s = (valeur - v0) / (cible - v0)
-    return max(0.0, min(1.0, s))
 
-print("Scoring trimestriel (0,0 -> 1,0 par OKR) :")
-for nom, krs in okrs.items():
-    scores = [0.0, 0.0, 0.0, 0.0]
-    for kr in krs.values():
-        for t, v in enumerate(kr["realise"]):
-            scores[t] += kr["poids"] * score_kr(kr, v)
-    print(f"  {nom} : " + "  ".join(f"T{t+1} {s:.2f}" for t, s in enumerate(scores)))
+def score(start, target, value):
+    return max(0, min(1, (value - start) / (target - start)))
 
-# Classement : part du besoin de chaque KR vedette couverte par le projet
-besoins = {"KR1.1": 8.0, "KR2.2": 12.0, "KR3.1": 49.0}
-projets = {
-    "G — produit export":  {"KR1.1": 8.0, "KR3.1": 18.0},
-    "A — conditionnement": {"KR1.1": 5.0, "KR2.2": 6.0},
-    "C — traçabilité":     {"KR1.1": 2.0, "KR3.1": 40.0},
-    "B — soudure":         {"KR2.2": 4.0},
-    "D — stockage":        {"KR2.2": 2.0},
-    "E — palettisation":   {},
-}
 
-classement = []
-for nom, contribs in projets.items():
-    indice = sum(c / besoins[kr] * 100 for kr, c in contribs.items())
-    classement.append((indice, nom))
-classement.sort(reverse=True)
-
-print("\nClassement des projets par contribution (part du besoin couverte) :")
-for indice, nom in classement:
-    print(f"  {indice:6.1f}   {nom}")
+for name, results in goals.items():
+    quarters = [sum(w * score(start, target, values[q])
+                    for w, start, target, values in results)
+                for q in range(4)]
+    print(f"objectif {name} : "
+          + "  ".join(f"{s:.2f}".replace(".", ",") for s in quarters))
 ```
 
-Le programme affiche des scores qui passent de 0,19 / 0,14 / 0,15 au T1 à 0,98 / 0,89 / 0,89 au T4. Il classe aussi les contributions : G 136,7 ; A 112,5 ; C 106,6 ; B 33,3 ; D 16,7 ; E 0,0, l'ordre qui a guidé la revue de mi-parcours.
+**Étape 4, décider à mi-année.** L'objectif 3 est à 0,35 au lieu de 0,50, et c'est un engagement. Le comité suspend le projet E. Il lance G et renforce C de 160 jours-homme : ce sont les deux projets qui mettent des pièces en ligne.
 
-Le graphe des trois KR vedettes (dessin 8) rejoue l'année en score :
+Vérification de la capacité : $2\,360 - 480 + 760 + 160 = 2\,800$ jours-homme. Tout juste.
 
-![Dessin 8 : scores trimestriels des trois KR vedettes contre la cible (diagonale 0,25 → 1,00) — KR1.1 bleu (0,19, 0,53, 0,80, 1,00 plafonné), KR2.2 orange (0,13, 0,46, 0,70, 0,93), KR3.1 violet (0,16, 0,35, 0,63, 0,88) ; ligne verticale au T2 : gel de E, 480 j-h vers C et G](img/okr-progression-krs.svg)
+**Étape 5, lire l'année.**
+
+![Scores des trois objectifs sur un an : l'export finit à 0,98, les deux autres à 0,89 ; après la réunion de mi-année, le catalogue rattrape une partie de son retard](img/okr-annee.svg)
 
 **Sur le graphe.**
 
-- **KR1.1 (bleu).** Il croise la diagonale de cible dès le T2 (0,525 contre 0,50) et finit plafonné à 1,00 : le réalisé de 30,1 % donnerait 1,01, que la règle plafonne.
-- **KR3.1 (violet).** Il reste sous la diagonale jusqu'au T2 (0,35 contre 0,50) : c'est ce retard qui a déclenché le gel de E.
-- **Pente.** Après la ligne verticale, elle se raidit : $+0{,}29$ de score au T3, contre $+0{,}18$ au T2. Il finit à $(84 - 41)/49 \approx 0{,}88$.
-- **Interprétation.** La moyenne annuelle des trois OKR, $(0{,}98 + 0{,}89 + 0{,}89)/3 \approx 0{,}92$, frôle le seuil de sandbagging de 0,90 : le comité durcit les cibles de l'année suivante.
+- **Ligne pointillée.** Le temps écoulé. Les trois objectifs commencent dessous.
+- **Courbe violette.** Elle monte plus vite après la réunion : 0,29 point au troisième trimestre, contre 0,20 au deuxième.
+- **Interprétation.** Les deux engagements finissent à 0,89, juste sous 0,9 : presque tenus, et il faut dire pourquoi. L'ambition finit à 0,98 : la cible était trop facile, on la relève l'année suivante.
 
 # Pièges classiques
 
-> **Piège classique** : rattacher les OKR à la prime individuelle. Dès qu'un KR décide d'une prime, il cesse d'être un instrument de vérité.
+> **Piège classique** : écrire un travail à la place d'un résultat.
 >
-> Contre-exemple chiffré : une équipe responsable du KR « satisfaction client » retire du sondage les questions gênantes. La note affichée bondit de 6,1 à 8,2 sur 10, pendant que le taux de réachat tombe de 34 % à 29 %.
+> **Copie fautive.** « Résultat clé : lancer le nouveau site avant juin. »
 >
-> Moyen de détection : croiser chaque KR avec une métrique de santé indépendante ; quand les deux divergent, c'est la mesure qui triche.
+> **Diagnostic.** C'est un projet. Le site peut être en ligne sans qu'aucun client l'utilise.
+>
+> **Correction.** « Passer de 12 à 35 % des devis faits en ligne avant décembre. » Le site est le moyen.
 
-> **Piège n°2** : trop d'OKR. Six objectifs à cinq KR chacun font trente KR à lire, noter et discuter chaque mois.
+> **Piège n°2** : lier la prime au score.
 >
-> À deux minutes par KR, cela fait une heure de revue mensuelle rien que pour lire les scores, et des poids qui tombent sous 5 % : plus rien ne compte.
+> **Copie fautive.** « Chaque équipe touche sa prime si son score dépasse 0,9. »
 >
-> Moyen de détection : si un KR pèse moins de 10 % de son OKR, ou si l'organisation dépasse trois OKR et douze KR, c'est un plan de charge déguisé en stratégie ; on découpe.
+> **Diagnostic.** Les équipes choisissent des cibles faciles, ou changent la façon de mesurer. Google sépare les OKR de l'évaluation des personnes.
+>
+> **Correction.** Le score sert à décider quoi faire ensemble. La prime dépend d'autre chose.
 
-> **Piège n°3** : confondre métrique de santé et OKR. Le projet E fait passer le coût de palettisation de 1,8 à 1,4 €/palette, soit −22 % : une vraie réussite, qui ne fait bouger aucun des six KR de l'année.
+> **Piège n°3** : avoir trop d'objectifs.
 >
-> La métrique reste suivie au tableau de bord (c'est un KPI), mais le projet est gelé et sa capacité réallouée.
+> **Copie fautive.** « Nous avons six objectifs et trente résultats clés. »
 >
-> Moyen de détection : pour chaque projet, exiger de nommer le KR qu'il fait bouger, et de combien ; « ça améliore l'atelier » n'est pas une réponse.
+> **Diagnostic.** Si tout est important, rien ne l'est. Personne ne retient trente chiffres.
+>
+> **Correction.** Trois objectifs au plus, avec deux à cinq résultats clés chacun.
+
+> **Piège n°4** : oublier le point de départ.
+>
+> **Copie fautive.** « Le taux de service est à 86,5 % pour une cible de 93 %. Le score est $86{,}5/93 = 0{,}93$. »
+>
+> **Diagnostic.** On partait de 81 %. Le jour du départ, ce calcul donnait déjà 0,87.
+>
+> **Correction.** $(86{,}5 - 81)/(93 - 81) \approx 0{,}46$. On compte le chemin fait, pas la position.
+
+> **Piège n°5** : croire que les promesses seront tenues en entier.
+>
+> **Copie fautive.** « Il faut 12 points, les projets en promettent 12 : c'est bon. »
+>
+> **Diagnostic.** Les années passées, 65 % des points promis ont été obtenus. On peut en attendre 7,8.
+>
+> **Correction.** On divise le besoin par 0,65 : il faut environ 18,5 points promis.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Noter le troisième trimestre de l'OKR O2
+## Exercice 1 — Calculer un score
 
-Au T3, le pointage donne : KR2.1 (marge brute, 24 % → 28 %) réalisé à 26,8 % ; KR2.2 (taux de service, 81 % → 93 %) réalisé à 89,4 %. Les poids valent 0,5 chacun.
+**Difficulté : 1/5**
 
-1. Calculez le score de chaque KR.
-2. Calculez le score de O2 au T3.
-3. Comparez-le à la cible linéaire du trimestre : vert, orange ou rouge ?
+Un service après-vente a un objectif : « répondre mieux et plus vite ». Deux résultats clés, de même poids :
 
-**Solution**
+- les clients satisfaits : de 60 à 80 %, aujourd'hui 75 % ;
+- le délai de réponse : de 20 à 8 jours, aujourd'hui 14 jours.
 
-1. Le KR2.1 a parcouru $26{,}8 - 24 = 2{,}8$ points sur les 4 attendus :
-
-$$s_{\text{KR2.1}} = \frac{26{,}8 - 24}{28 - 24} = \frac{2{,}8}{4} = 0{,}70$$
-
-Le KR2.2 a gagné $89{,}4 - 81 = 8{,}4$ points sur 12 :
-
-$$s_{\text{KR2.2}} = \frac{89{,}4 - 81}{93 - 81} = \frac{8{,}4}{12} = 0{,}70$$
-
-2. Les poids étant égaux :
-
-$$s_{\text{O2}} = 0{,}5 \times 0{,}70 + 0{,}5 \times 0{,}70 = 0{,}70$$
-
-3. La cible linéaire du T3 est 0,75 : le trimestre est orange, en dessous de la cible sans être rouge.
-
-::: demonstration
-
-**Données.** KR2.1 : $v_0 = 24$, $v_{\text{cible}} = 28$, $v = 26{,}8$. KR2.2 : $v_0 = 81$, $v_{\text{cible}} = 93$, $v = 89{,}4$. Poids $w_1 = w_2 = 0{,}5$.
-
-**On cherche.** Le score de O2 au T3 et son écart à la cible linéaire.
-
-**Raisonnement.** Démonstration directe : on applique la formule du score de KR, puis la moyenne pondérée.
-
-Pour le KR2.1, on divise le chemin parcouru par le chemin à parcourir :
-
-$$s_{\text{KR2.1}} = \frac{v - v_0}{v_{\text{cible}} - v_0} = \frac{26{,}8 - 24}{28 - 24} = 0{,}70$$
-
-On fait de même pour le KR2.2 :
-
-$$s_{\text{KR2.2}} = \frac{89{,}4 - 81}{93 - 81} = 0{,}70$$
-
-Le score de l'OKR est la moyenne pondérée des deux scores :
-
-$$s_{\text{O2}} = w_1 \times s_{\text{KR2.1}} + w_2 \times s_{\text{KR2.2}} = 0{,}70$$
-
-La cible linéaire après trois trimestres sur quatre vaut $3/4 = 0{,}75$, d'où l'écart :
-
-$$s_{\text{O2}} - 0{,}75 = -0{,}05$$
-
-**Conclusion.** $s_{\text{O2}} = 0{,}70$, soit 0,05 sous la cible du T3 : le trimestre est orange.
-
-:::
-
-```python run
-def kr_score(start, target, value):
-    return max(0.0, min(1.0, (value - start) / (target - start)))
-
-margin = kr_score(24.0, 28.0, 26.8)
-service = kr_score(81.0, 93.0, 89.4)
-okr = 0.5 * margin + 0.5 * service
-QUARTER, QUARTERS = 3, 4
-print(f"s(KR2.1) = {margin:.2f} ; s(KR2.2) = {service:.2f}")
-print(f"s(O2) = {okr:.2f} ; cible linéaire = {QUARTER / QUARTERS:.2f} ; écart = {okr - QUARTER / QUARTERS:+.2f}")
-```
-
-![Exercice 1 : barres du score de O2 par trimestre (0,14 ; 0,43 ; 0,70 ; 0,89) avec les cibles trimestrielles en losanges (0,25 ; 0,50 ; 0,75 ; 1,00) ; au T3, la barre 0,70 passe sous le losange 0,75 — trimestre orange](img/okr-ex1-graphe.svg)
-
-**Sur le graphe.**
-
-- **T3.** La barre (0,70) passe sous le losange de cible (0,75).
-- **Origine de l'écart.** La cible linéaire du T3 vaut 27,0 % de marge et 90,0 % de service : il manque $27{,}0 - 26{,}8 = 0{,}2$ point de marge et $90{,}0 - 89{,}4 = 0{,}6$ point de service.
-- **T4.** La barre (0,89) reste sous la cible 1,00.
-- **Interprétation.** La zone attendue d'un engagement commence à 0,9 : le bilan de O2 reste acceptable, mais pas exemplaire.
-
-## Exercice 2 — Détecter le sandbagging dans une autre division
-
-Le PMO d'une division sœur relève les taux de réussite moyens des OKR sur six trimestres : 0,87 ; 0,91 ; 0,93 ; 0,89 ; 0,94 ; 0,95. La règle de détection : alerte si le taux dépasse 0,90 pendant deux trimestres consécutifs.
-
-1. À quel trimestre la première alerte se déclenche-t-elle ?
-2. La baisse à 0,89 au T4 éteint-elle l'alerte pour de bon ?
-3. Que recommande le PMO au prochain cadrage ?
+1. Calculer le score de chaque résultat clé.
+2. Calculer le score de l'objectif.
+3. Il s'est écoulé 6 mois sur 12. Est-on en avance ou en retard ?
 
 **Solution**
 
-1. T1 est à 0,87 (sous le seuil), T2 à 0,91 (premier trimestre au-dessus), T3 à 0,93 (deuxième consécutif) : **l'alerte se déclenche au T3**.
+1. Satisfaction : $(75 - 60)/(80 - 60) = 15/20 = 0{,}75$. Délai : $(14 - 20)/(8 - 20) = (-6)/(-12) = 0{,}50$.
 
-2. Non. Le T4 retombe à 0,89 et le compteur de trimestres consécutifs repart à zéro. Puis T5 (0,94) et T6 (0,95) reconstituent deux trimestres consécutifs au-dessus du seuil : **nouvelle alerte au T6**.
+2. $0{,}5 \times 0{,}75 + 0{,}5 \times 0{,}50 = 0{,}625$.
 
-3. Durcir les cibles au prochain cadrage, typiquement de 15 à 20 % d'ambition en plus sur les KR. Puis surveiller le taux du T1 suivant : s'il reste au-dessus de 0,90 malgré des cibles durcies, le problème n'est plus le sandbagging, mais la mesure.
+3. On attend $6/12 = 0{,}50$. L'objectif est **en avance**, grâce à la satisfaction.
 
-::: demonstration
-
-**Données.** Taux $t_1, \ldots, t_6 = 0{,}87 ; 0{,}91 ; 0{,}93 ; 0{,}89 ; 0{,}94 ; 0{,}95$ et seuil $0{,}90$.
-
-**On cherche.** Les trimestres $k$ où l'alerte se déclenche.
-
-**Raisonnement.** Démonstration directe : l'alerte se déclenche au trimestre $k$ si et seulement si les deux derniers taux dépassent le seuil.
-
-La condition d'alerte s'écrit :
-
-$$t_{k-1} > 0{,}90 \quad \text{et} \quad t_k > 0{,}90$$
-
-Pour $k = 2$, la condition est fausse, car $t_1 = 0{,}87 \leq 0{,}90$.
-
-Pour $k = 3$, elle est vraie : $t_2 = 0{,}91 > 0{,}90$ et $t_3 = 0{,}93 > 0{,}90$.
-
-Pour $k = 4$ et $k = 5$, elle est fausse, car $t_4 = 0{,}89 \leq 0{,}90$ figure dans chaque paire.
-
-Pour $k = 6$, elle est vraie : $t_5 = 0{,}94 > 0{,}90$ et $t_6 = 0{,}95 > 0{,}90$.
-
-**Conclusion.** L'alerte se déclenche au T3, puis de nouveau au T6.
-
-:::
-
-```python run
-rates = [0.87, 0.91, 0.93, 0.89, 0.94, 0.95]
-THRESHOLD = 0.90
-for k in range(1, len(rates)):
-    if rates[k - 1] > THRESHOLD and rates[k] > THRESHOLD:
-        print(f"alerte au T{k + 1} ({rates[k - 1]:.2f} puis {rates[k]:.2f})")
-```
-
-![Exercice 2 : six barres trimestrielles (0,87 ; 0,91 ; 0,93 ; 0,89 ; 0,94 ; 0,95) contre la pointillée du seuil 0,90 ; les paires consécutives T2-T3 et T5-T6 au-dessus du seuil sont encadrées — alerte au T3, nouvelle alerte au T6](img/okr-ex2-graphe.svg)
+![Exercice 1 : la satisfaction a fait 75 % de son chemin, le délai 50 %](img/okr-ex-score.svg)
 
 **Sur le graphe.**
 
-- **Barres orange.** Seules les paires consécutives au-dessus de la pointillée (T2-T3 puis T5-T6) sont colorées : un trimestre isolé à 0,91 ne suffit pas.
-- **T4.** À 0,89, sous le seuil, il remet la détection à zéro : la barre redevient grise entre les deux zones d'alerte.
-- **Interprétation.** C'est l'enchaînement de deux trimestres qui fait la preuve d'objectifs trop faciles.
+- **Barre du bas.** Elle avance vers la droite, même si le nombre de jours diminue.
+- **Interprétation.** Un score permet de comparer des pourcentages et des jours : les deux deviennent une part de chemin.
 
-## Exercice 3 — La revue de mi-parcours : que faire du projet E ? (exercice pivot : décision)
+## Exercice 2 — Trier et réécrire
 
-Fin du T2. Le KR3.1 (catalogue numérisé, 41 % → 90 %) est à 58 %, soit un score de 0,35 : O3 est nettement sous la cible de 0,50. Le projet E (palettisation, 480 j-h, aucun KR) occupe encore sa capacité et améliore une métrique de santé (1,8 → 1,4 €/palette).
+**Difficulté : 2/5**
 
-Les porteurs de O3 sont C (300 j-h) et G (760 j-h). Trajectoires chiffrées du KR3.1 au moment de la décision :
+Voici cinq phrases :
 
-- sans réallocation : 66 % au T3 puis 76 % au T4 ;
-- avec gel de E et réallocation de sa capacité vers C et G : 72 % puis 84 %.
+- **a.** « Faire passer les rebuts de 4 à 2 % avant le 30 juin. »
+- **b.** « Installer une caméra de contrôle sur la ligne 2, pour 40 k€. »
+- **c.** « Garder zéro accident avec arrêt. »
+- **d.** « Améliorer la communication. »
+- **e.** « Former 30 opérateurs avant avril. »
 
-Le vivier du portefeuille peut aussi recevoir la capacité.
-
-1. Calculez l'indice de contribution des six projets (part du besoin couverte, en points, sur les KR vedettes : besoins de 8, 12 et 49).
-2. Chiffrez le score final prévu du KR3.1 dans les deux trajectoires.
-3. Décidez : continuer E, geler E avec réallocation, ou arrêter E vers le vivier ?
-
-![Exercice 3 : la décision du comité — situation fin T2 (O3 à 0,35, E à 480 j-h et 0 KR) et trois options : continuer (O3 prévu 0,71), geler et réallouer vers C et G (O3 prévu 0,88, choix retenu), arrêter vers le vivier (O3 prévu 0,71, l'équipe se disperse)](img/okr-pivot-decision.svg)
+1. Dire pour chacune : résultat clé, projet, indicateur de suivi, ou phrase inutilisable.
+2. Quel projet aide quel résultat clé ?
+3. Réécrire la phrase **d** pour en faire un résultat clé.
+4. La phrase **e** contient un chiffre et une date. Pourquoi n'est-ce pas un bon résultat clé ?
 
 **Solution**
 
-1. L'indice additionne, pour chaque KR vedette porté, la part du besoin couverte :
+1. **a** : résultat clé. **b** : projet. **c** : indicateur de suivi. **d** : inutilisable, rien n'est vérifiable. **e** : projet, malgré le chiffre.
 
-$$\text{Indice}_G = \frac{8}{8} \times 100 + \frac{18}{49} \times 100 \approx 136{,}7$$
+2. **b** peut aider **a** : la caméra repère les défauts plus tôt. **e** aussi, si la formation porte sur les réglages.
 
-$$\text{Indice}_A = 112{,}5 \qquad \text{Indice}_C \approx 106{,}6 \qquad \text{Indice}_B \approx 33{,}3 \qquad \text{Indice}_D \approx 16{,}7 \qquad \text{Indice}_E = 0$$
+3. Par exemple : « faire passer de 40 à 80 % les pannes signalées dans l'heure, avant décembre ».
 
-E ferme la marche avec 0 : c'est lui, le dossier à l'ordre du jour.
+4. Elle compte un travail fait, pas son effet. On peut former 30 personnes et garder 4 % de rebuts. Question à poser : « et après, qu'est-ce qui aura changé ? »
 
-2. On lit le score final de chaque trajectoire sur la cible de l'année :
+## Exercice 3 — Le troisième trimestre
 
-$$s_{\text{sans}} = \frac{76 - 41}{90 - 41} = \frac{35}{49} \approx 0{,}71 \qquad s_{\text{avec}} = \frac{84 - 41}{90 - 41} = \frac{43}{49} \approx 0{,}88$$
+**Difficulté : 3/5**
 
-Le gain de la décision vaut $0{,}88 - 0{,}71 = 0{,}17$ de score sur l'aspiration, pour 480 j-h déplacés, pas ajoutés.
+L'objectif 2 du groupe a deux résultats clés de poids 0,5. À la fin du troisième trimestre, la marge est à 26,8 % (de 24 à 28) et le taux de service à 89,4 % (de 81 à 93).
 
-3. **Décision : geler E.** Ses 480 j-h et la marge de 440 j-h financent le démarrage de G (760 j-h) et un renfort de 160 j-h pour C. La capacité est remplie juste : $2\,360 - 480 + 760 + 160 = 2\,800$ j-h.
+1. Calculer les deux scores, puis celui de l'objectif.
+2. Comparer au temps écoulé.
+3. C'est un engagement : on veut finir à 0,9 au moins sur chaque résultat. Quelles valeurs faut-il atteindre en décembre ?
+4. Au dernier trimestre, les résultats montent comme au précédent : $+1{,}2$ point de marge et $+2{,}9$ points de service. L'engagement sera-t-il tenu ?
 
-Trois arguments soutiennent ce choix :
+**Solution**
 
-- **Le chiffre.** Geler et réallouer est la seule option qui fasse monter O3 (0,88 contre 0,71) : une capacité envoyée au vivier ne sert pas les KR de l'année en cours.
-- **Le risque.** E n'est pas tué : l'équipe formée reste constituée, et le projet peut reprendre au prochain cadrage si sa métrique de santé devient un KR.
-- **La discipline.** La métrique de santé (1,4 €/palette) reste suivie au tableau de bord dans les trois options : aucun suivi n'est perdu.
+1. Marge : $2{,}8/4 = 0{,}70$. Service : $8{,}4/12 = 0{,}70$. Objectif : 0,70.
 
-Arrêter E vers le vivier resterait préférable si aucun KR n'avait besoin de capacité. Ce n'est pas le cas ici : O3 est le KR le plus juste de l'année.
+2. Le temps écoulé vaut $9/12 = 0{,}75$. L'objectif a un petit retard de 0,05.
 
-::: demonstration
+3. On part de la formule du score et on isole la valeur : $v = v_0 + 0{,}9\,(v_c - v_0)$. Marge : $24 + 3{,}6 = 27{,}6$ %. Service : $81 + 10{,}8 = 91{,}8$ %.
 
-**Données.** Besoins $b_{\text{KR1.1}} = 8$, $b_{\text{KR2.2}} = 12$, $b_{\text{KR3.1}} = 49$ ; contributions du tableau de la règle 2 ; trajectoires finales 76 % et 84 % ; charges 2 360 j-h en cours, 480 pour E, 760 pour G, capacité 2 800.
+4. Marge : $26{,}8 + 1{,}2 = 28$ %, tenue. Service : $89{,}4 + 2{,}9 = 92{,}3$ %, tenu aussi. Il ne faut surtout pas ralentir.
 
-**On cherche.** Les indices, les deux scores finaux et la tenue de la capacité.
-
-**Raisonnement.** Démonstration directe : on applique la définition de l'indice, la formule du score de KR, puis on fait le bilan de capacité.
-
-L'indice d'un projet additionne ses contributions rapportées aux besoins ; pour G :
-
-$$\text{Indice}_G = 100 \times \left(\frac{8}{8} + \frac{18}{49}\right) \approx 136{,}7$$
-
-Pour E, aucune contribution, donc une somme vide :
-
-$$\text{Indice}_E = 0$$
-
-Le score final sans réallocation se lit sur la cible de l'année :
-
-$$s_{\text{sans}} = \frac{76 - 41}{90 - 41} = \frac{35}{49} \approx 0{,}71$$
-
-Avec réallocation, seule la valeur finale change :
-
-$$s_{\text{avec}} = \frac{84 - 41}{90 - 41} = \frac{43}{49} \approx 0{,}88$$
-
-On fait enfin le bilan de capacité après le gel de E, le démarrage de G et le renfort de C :
-
-$$2\,360 - 480 + 760 + 160 = 2\,800 \leq 2\,800$$
-
-**Conclusion.** E a l'indice le plus faible (0) ; le gel fait passer le score final du KR3.1 de 0,71 à 0,88, et le plan tient exactement dans la capacité de 2 800 j-h.
-
-:::
-
-```python run
-needs = {"KR1.1": 8.0, "KR2.2": 12.0, "KR3.1": 49.0}
-contributions = {
-    "G": {"KR1.1": 8.0, "KR3.1": 18.0}, "A": {"KR1.1": 5.0, "KR2.2": 6.0},
-    "C": {"KR1.1": 2.0, "KR3.1": 40.0}, "B": {"KR2.2": 4.0},
-    "D": {"KR2.2": 2.0}, "E": {},
-}
-for name, contrib in contributions.items():
-    index = sum(value / needs[kr] * 100 for kr, value in contrib.items())
-    print(f"indice {name} = {index:.1f}")
-START, TARGET = 41.0, 90.0
-for label, final in (("sans réallocation", 76.0), ("avec réallocation", 84.0)):
-    print(f"score final {label} = {(final - START) / (TARGET - START):.2f}")
-CAPACITY, RUNNING, E_LOAD, G_LOAD, C_BOOST = 2800, 2360, 480, 760, 160
-print(f"charge après décision = {RUNNING - E_LOAD + G_LOAD + C_BOOST} j-h pour {CAPACITY}")
-```
-
-![Exercice 3 : deux trajectoires prévues du KR3.1 à partir de 58 % au T2 — sans réallocation (gris : 66 % puis 76 %, score final 0,71) et avec gel et réallocation (vert : 72 % puis 84 %, score final 0,88) contre la cible de 90 %](img/okr-ex3-graphe.svg)
+![Exercice 3 : scores de l'objectif 2 par trimestre, 0,14, 0,43, 0,70 et 0,89, toujours un peu sous le temps écoulé](img/okr-ex-trimestre.svg)
 
 **Sur le graphe.**
 
-- **Départ commun.** Les deux trajectoires partent du même point : 58 % au T2.
-- **T3.** Elles divergent de $72 - 66 = 6$ points de numérisation, grâce au renfort de C.
-- **T4.** L'écart se creuse à $84 - 76 = 8$ points, avec la montée en charge de G.
-- **Interprétation.** Les scores finaux lus, 0,71 et 0,88, retrouvent les quotients calculés. Leur distance, 0,17, est le prix d'une décision, payé par un déplacement de capacité et non par un budget supplémentaire.
+- **Barre orange.** Le troisième trimestre, 0,05 sous le repère.
+- **Dernière barre.** La réalité : 0,89. La marge a fini à 27,4 %, moins bien que prévu.
+- **Interprétation.** Prolonger une tendance donne une idée, pas une promesse. L'exercice 7 le fait avec plus de points.
+
+## Exercice 4 — Des ambitions trop faciles ?
+
+**Difficulté : 3/5**
+
+Une autre usine n'a que des ambitions. Voici leur score moyen sur six trimestres : 0,72, 0,83, 0,68, 0,85, 0,88 et 0,91. La règle de l'usine : deux trimestres de suite au-dessus de 0,8 déclenchent une alerte.
+
+1. À quels trimestres l'alerte se déclenche-t-elle ?
+2. Pourquoi attendre deux trimestres de suite ?
+3. Le directeur est fier de ces 0,91. Que lui répondre ?
+4. Un résultat clé allait de 100 à 120 pièces par heure, et l'équipe a atteint 119. Proposer la cible suivante pour qu'un progrès égal donne un score d'environ 0,7.
+
+**Solution**
+
+1. Au trimestre 2, 0,83 est isolé. Les trimestres 4 et 5 dépassent 0,8 tous les deux : **alerte au trimestre 5**, puis encore au trimestre 6.
+
+2. Un seul bon trimestre peut être un coup de chance.
+
+3. Pour un engagement, 0,91 serait très bien. Pour une ambition, cela montre que l'on vise ce que l'on sait déjà faire.
+
+4. L'équipe a gagné 19 pièces par heure. On cherche un chemin $d$ tel que $19/d = 0{,}7$, donc $d \approx 27$. En partant de 119, la cible est d'environ **146 pièces par heure**.
+
+![Exercice 4 : scores de six trimestres ; les trois derniers dépassent la limite de 0,8](img/okr-ex-facile.svg)
+
+**Sur le graphe.**
+
+- **Barres vertes.** Des ambitions bien choisies.
+- **Barres orange.** Elles dépassent la ligne. Seule la série compte : T4, T5, T6.
+- **Interprétation.** Le score monte parce que les cibles ne suivent plus les progrès de l'équipe.
+
+## Exercice 5 — Assez de promesses ?
+
+**Difficulté : 4/5**
+
+Le taux de service doit gagner 12 points. Trois projets promettent 6, 4 et 2 points. L'an dernier, les projets avaient promis 40 points et en ont obtenu 26.
+
+1. Calculer la part des promesses tenues, puis la couverture minimale.
+2. Calculer la couverture actuelle et les points attendus.
+3. Combien de points promis manque-t-il ?
+4. Il reste 400 jours-homme. Le projet X promet 5 points pour 200 jours-homme, le projet Y 8 points pour 400. Lequel choisir ?
+5. Si l'on ne pouvait lancer ni X ni Y, que faudrait-il dire à la direction ?
+
+**Solution**
+
+1. $\rho = 26/40 = 0{,}65$. Couverture minimale : $1/0{,}65 \approx 1{,}54$.
+
+2. $K = 12/12 = 1$. Points attendus : $0{,}65 \times 12 = 7{,}8$.
+
+3. Il faut $12/0{,}65 \approx 18{,}5$ points promis : il en manque 6,5.
+
+4. Avec X : $0{,}65 \times 17 \approx 11{,}1$ points, pas assez. Avec Y : $0{,}65 \times 20 = 13$ points. **Y**, même si X coûte moins cher par point.
+
+5. « Avec les moyens actuels, on peut attendre 7,8 points : le taux de service finirait vers 89 %, et non 93. » On baisse la cible, ou on ajoute des moyens. On ne garde pas une cible à laquelle personne ne croit.
+
+![Exercice 5 : points attendus de 7,8 aujourd'hui, 11,05 avec X et 13 avec Y, pour un besoin de 12](img/okr-ex-couverture.svg)
+
+**Sur le graphe.**
+
+- **Ligne rouge.** Le besoin. Seul le choix Y la dépasse.
+- **Interprétation.** X est plus efficace, mais insuffisant. Quand il y a un seuil à franchir, le meilleur rapport ne donne pas toujours le bon choix.
+
+## Exercice 6 — Suspendre le projet E ?
+
+**Difficulté : 4/5**
+
+À la fin du mois 6, les pièces en ligne sont à 58 % (de 41 à 90). L'objectif 3 est un engagement. Les équipes prévoient pour la fin de l'année :
+
+- si rien ne change : 76 % ;
+- si l'équipe de E (480 jours-homme) va aider C et G : 84 %.
+
+E n'aide aucun résultat clé. Il fait gagner 0,40 € par palette, sur 50 000 palettes par an.
+
+1. Calculer le score actuel et le comparer au temps écoulé.
+2. Calculer le score final prévu dans les deux cas.
+3. Calculer ce que rapporte E en un an.
+4. Suspendre E retarde ce gain de six mois. Quel est le prix de la décision ?
+5. Décider. La cible est-elle encore réaliste ?
+
+**Solution**
+
+1. $(58 - 41)/49 \approx 0{,}35$, pour un temps écoulé de 0,50 : net retard.
+
+2. Sans changement : $35/49 \approx 0{,}71$. Avec l'équipe de E : $43/49 \approx 0{,}88$.
+
+3. $0{,}40 \times 50\,000 = 20\,000$ € par an.
+
+4. La moitié, 10 000 €, pour 8 points de pièces en ligne en plus.
+
+5. **Suspendre E.** Le prix est faible, et 0,71 serait un échec pour un engagement. Mais même avec ce renfort, on reste à 0,88, sous 0,9. Il faut le dire dès maintenant à ceux qui comptent sur les 90 %.
+
+![Exercice 6 : à partir de 58 % au mois 6, 76 % en fin d'année si E continue, 84 % si son équipe est déplacée](img/okr-ex-prevision.svg)
+
+**Sur le graphe.**
+
+- **Courbe verte.** L'écart grandit avec le temps : 6 points au mois 9, 8 points au mois 12.
+- **Interprétation.** La même décision prise en septembre aurait moins d'effet. C'est l'intérêt de noter les scores tous les mois.
+
+## Exercice 7 — Où finira-t-on en décembre ? (exercice pivot : moindres carrés)
+
+**Difficulté : 5/5**
+
+Voici le pourcentage de pièces en ligne à la fin de chaque mois :
+
+| Mois $t$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Valeur $v$ | 41 | 43 | 46 | 49 | 51 | 55 | 58 | 62 | 67 | 72 |
+
+L'équipe de E a été déplacée à la fin du mois 6.
+
+1. Avec les mois 0 à 6, calculer la pente de la droite qui passe au mieux, puis la valeur prévue au mois 12.
+2. Quel score cela donne-t-il ? Quelle pente faudrait-il, à partir du mois 6, pour atteindre 90 % ?
+3. Refaire le calcul avec les mois 6 à 9. La décision a-t-elle eu un effet ?
+4. Pourquoi ne pas faire une seule droite avec les dix points ?
+
+**Rappel.** [Moindres carrés](../../mathematiques/fil-5-algorithmique/moindres-carres.md) : la droite passe par le point moyen $(\bar{t}\,;\,\bar{v})$ et sa pente vaut :
+
+$$a = \frac{\sum_i (t_i - \bar{t})(v_i - \bar{v})}{\sum_i (t_i - \bar{t})^2}$$
+
+**Solution**
+
+1. $\bar{t} = 3$ et $\bar{v} = 343/7 = 49$. La somme du haut vaut $24 + 12 + 3 + 0 + 2 + 12 + 27 = 80$, celle du bas 28 :
+
+$$a = \frac{80}{28} \approx 2{,}86 \text{ points par mois}$$
+
+   Au mois 12 : $49 + 2{,}86 \times 9 \approx 74{,}7$ %.
+
+2. Score : $(74{,}7 - 41)/49 \approx 0{,}69$. Pour atteindre 90 % : $(90 - 58)/6 \approx 5{,}3$ points par mois, presque deux fois plus vite.
+
+3. $\bar{t} = 7{,}5$ et $\bar{v} = 64{,}75$. La pente vaut $23{,}5/5 = 4{,}7$ points par mois. Au mois 12 : $64{,}75 + 4{,}7 \times 4{,}5 \approx 85{,}9$ %, donc un score de 0,92. La vitesse a augmenté de moitié juste après la décision.
+
+4. Elle mélangerait deux situations. Une droite résume bien des données qui suivent une seule tendance : ici, la pente change au mois 6.
+
+**Décision.** On garde l'équipe sur l'objectif 3 jusqu'en décembre. La prévision de 0,92 repose sur quatre points seulement : on la refait au mois 10.
+
+Le programme calcule les deux droites. Ajoutez un mois pour mettre la prévision à jour :
+
+```python run
+values = [41, 43, 46, 49, 51, 55, 58, 62, 67, 72]
+START, TARGET, END = 41, 90, 12
+
+
+def fr(x, digits):
+    return f"{x:.{digits}f}".replace(".", ",")
+
+
+def forecast(first, last):
+    """Pente et valeur prévue au dernier mois."""
+    months = range(first, last + 1)
+    n = len(months)
+    t_mean = sum(months) / n
+    v_mean = sum(values[t] for t in months) / n
+    slope = (sum((t - t_mean) * (values[t] - v_mean) for t in months)
+             / sum((t - t_mean) ** 2 for t in months))
+    return slope, v_mean + slope * (END - t_mean)
+
+
+for first, last in ((0, 6), (6, 9)):
+    slope, final = forecast(first, last)
+    score = (final - START) / (TARGET - START)
+    print(f"mois {first} à {last} : {fr(slope, 2)} points par mois, "
+          f"{fr(final, 1)} % en décembre, score {fr(score, 2)}")
+```
+
+![Exercice 7 : la tendance des six premiers mois mène à 74,7 % en décembre, celle des mois 6 à 9 à 85,9 %, pour une cible de 90 %](img/okr-ex-tendance.svg)
+
+**Sur le graphe.**
+
+- **Droite orange.** Ce qui serait arrivé sans rien changer.
+- **Droite verte.** La nouvelle vitesse, après le renfort.
+- **Interprétation.** L'écart en décembre, 11 points, mesure l'effet de la décision. La réalité a été de 84 % : un peu moins que la prévision, car les dernières pièces étaient les plus difficiles à mettre en ligne.
 
 # Ce qu'il faut retenir
 
-- Un OKR est un objectif qualitatif suivi de trois à quatre résultats chiffrés ; les projets sont les moyens, les KPI sont les métriques de santé.
+## Cinq questions pour vérifier
 
-  - $\boldsymbol{\text{OKR} = \text{objectif qualitatif} + 3\text{ à }4\ \text{KR chiffrés}}$
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- Le score d'un KR se lit sur sa cible, plafonné à 1,0 (sens inversé pour un KR à la baisse comme un délai).
+1. « Ouvrir un magasin à Lyon avant mars » : résultat clé ou projet ? Justifiez par une phrase.
+2. Un délai doit passer de 30 à 10 jours. Il est à 25 jours. Quel est le score ?
+3. On est à la fin du mois 3 sur 12. Un objectif a un score de 0,20. Est-il en avance ou en retard ?
+4. Il faut gagner 10 points. D'habitude, la moitié des promesses est tenue. Combien de points les projets doivent-ils promettre ?
+5. Un objectif finit l'année à 0,70. Est-ce un bon résultat ?
 
-  - $\boldsymbol{s_{\text{KR}} = \min\left(1{,}0\ ;\ \dfrac{v - v_0}{v_{\text{cible}} - v_0}\right)}$
+**Solution**
 
-- Le score d'un OKR est la moyenne pondérée de ses KR, poids fixés au cadrage.
+1. **Projet** : c'est un travail à faire, pas son effet sur les ventes. À revoir : [Objectif, résultat clé, projet, indicateur](#objectif-resultat-cle-projet-indicateur).
+2. **0,25.** $(25 - 30)/(10 - 30) = 5/20$. À revoir : [Règle 2](#regle-2-noter-le-chemin-parcouru-entre-0-et-1).
+3. **En retard, de peu** : on attend $3/12 = 0{,}25$. À revoir : [Règle 3](#regle-3-comparer-le-score-au-temps-ecoule).
+4. **20 points.** $10/0{,}5 = 20$. À revoir : [Règle 4](#regle-4-faire-dire-a-chaque-projet-combien-il-apporte).
+5. **Cela dépend du type** : bon pour une ambition, insuffisant pour un engagement. À revoir : [Règle 6](#regle-6-dire-d-avance-si-l-objectif-doit-etre-tenu).
 
-  - $\boldsymbol{s_{\text{OKR}} = \sum_i w_i \times s_{\text{KR}_i}}$
+## L'essentiel
 
-- La couverture dit si un KR est porté : saine entre 1,3 et 2,0, ici (8+5+2)/8.
-
-  - $\boldsymbol{\text{Couverture} = \dfrac{\sum_i c_i}{\text{besoin du KR}}}$
-
-- Deux régimes d'objectif : l'engagement se tient (0,9 → 1,0), l'aspiration réussit à 0,7.
-
-  - $\boldsymbol{\text{engagement : } 0{,}9\text{ → }1{,}0 \quad \text{aspiration : } 0{,}7\ \text{est bien}}$
-
-- Le sandbagging se détecte par le taux de réussite moyen.
-
-  - $\boldsymbol{\text{taux moyen} > 0{,}90\ \text{pendant 2 trimestres consécutifs} \Rightarrow \text{cibles trop basses}}$
-
-- Un projet qui ne contribue à aucun KR est un candidat à l'arrêt : gel avec réallocation, kill vers le vivier, ou continuation seulement si la métrique devient un KR.
-
-  - $\boldsymbol{\text{indice de contribution} = \sum_{\text{KR}} \dfrac{c_i}{\text{besoin}} \times 100 = 0 \Rightarrow \text{décision}}$
+- Un objectif est une phrase simple. Un résultat clé est un chiffre, avec un départ, une cible et une date.
+- Le score est la part du chemin parcouru, que le chiffre monte ou descende :
+  - $\boldsymbol{s = \dfrac{v - v_0}{v_c - v_0}}$
+- On compare ce score au temps écoulé :
+  - $\boldsymbol{s_{\text{attendu}} = t/T}$
+- Les projets promettent des points. Il en faut plus que le besoin, car tout ne sera pas tenu :
+  - $\boldsymbol{K \geq 1/\rho}$
+- Un projet sans objectif se suspend, s'arrête, ou se justifie.
+- Un engagement doit finir au-dessus de 0,9. Une ambition est réussie vers 0,7.
+- On ne lie jamais la prime au score.
+- Image mentale : le GPS. L'objectif est la destination, le résultat clé est la distance qui reste, le projet est la voiture.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Distinguer OKR, KPI et projet | Question de la rupture chiffrée et datée | Règle 1 |
-| Chiffrer la cascade | Contributions par projet, dans l'unité du KR | Règle 2 |
-| Vérifier qu'un KR est porté | Couverture $\sum_i c_i$ ÷ besoin, saine entre 1,3 et 2,0 | Règle 2 |
-| Traiter un projet sans OKR | Gel, kill ou re-scopage ; coût passé ne décide pas | Règle 3 |
-| Choisir le régime d'un objectif | Engagement (0,9 → 1,0) ou aspiration (0,7 bien) | Règle 4 |
-| Repérer des objectifs trop faciles | Taux moyen > 0,90 sur 2 trimestres consécutifs | Règle 4 |
-| Cadencer le pilotage | Cadrage, revue hebdo, scoring mensuel, rétro | Règle 5 |
-| Noter un trimestre | $s_{\text{KR}}$ plafonné à 1,0, puis moyenne pondérée | Règle 5 |
-| Décider en revue de mi-parcours | Scores vs cible 0,50, gel et réallocation | Exemple travaillé |
-| Classer les projets par alignement | Indice de contribution (G 136,7 … E 0,0) | Exercice 3 |
+| Écrire un résultat clé | chiffre + départ + cible + date | Règle 1 |
+| Savoir si c'est un projet déguisé | demander : « et après, qu'est-ce qui aura changé ? » | Exercice 2 |
+| Calculer un score | chemin fait ÷ chemin à faire, entre 0 et 1 | Règle 2 |
+| Noter un objectif | moyenne des scores avec leurs poids | Règle 2 |
+| Voir un retard | comparer le score au temps écoulé ÷ durée totale | Règle 3 |
+| Trouver la valeur à atteindre | départ + score voulu × (cible − départ) | Exercice 3 |
+| Savoir si les projets suffisent | points promis ÷ besoin, au moins 1 ÷ part tenue d'habitude | Règle 4 |
+| Traiter un projet sans objectif | suspendre, arrêter, ou continuer avec une raison écrite | Règle 5 |
+| Juger un score final | engagement : 0,9 ; ambition : autour de 0,7 | Règle 6 |
+| Prévoir la fin de l'année | droite des moindres carrés sur les derniers mois | Exercice 7 |
+| Vérifier l'effet d'une décision | comparer les pentes avant et après | Exercice 7 |
 
 # Ressources et liens
 
-- [Les OKR expliqués : objectifs et résultats clés](https://www.youtube.com/results?search_query=okr+objectifs+et+r%C3%A9sultats+cl%C3%A9s+expliqu%C3%A9)
-- [OKR vs KPI : la différence expliquée](https://www.youtube.com/results?search_query=okr+vs+kpi+diff%C3%A9rence)
-- [Cadrage trimestriel et scoring des OKR](https://www.youtube.com/results?search_query=okr+scoring+revue+trimestrielle+cadrage)
-- [Fixer des objectifs ambitieux et éviter le sandbagging](https://www.youtube.com/results?search_query=objectifs+ambitieux+okr+google+measure+what+matters)
+## Sources du cours
+
+- [Google, *Set goals with OKRs*, guide de 2016 (en anglais)](https://rework.withgoogle.com/en/guides/set-goals-with-okrs) : score entre 0 et 1, zone de 0,6 à 0,7, séparation avec l'évaluation des personnes.
+- [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014 (PDF)](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf) : linéarité de l'espérance, pour la couverture minimale.
+
+## Vidéos et liens
+
+- [Programme du BUT Génie mécanique et productique, annexe 10 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
+- [Vidéos : les OKR expliqués, objectifs et résultats clés (YouTube)](https://www.youtube.com/results?search_query=okr+objectifs+et+r%C3%A9sultats+cl%C3%A9s+expliqu%C3%A9)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

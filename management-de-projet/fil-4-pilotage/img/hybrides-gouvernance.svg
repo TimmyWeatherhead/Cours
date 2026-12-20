@@ -1,45 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="380" viewBox="0 0 920 380">
-  <title>La double gouvernance : comité de pilotage mensuel et sprint review bi-hebdomadaire</title>
-  <rect x="5" y="5" width="910" height="370" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Gouvernance en deux étages — qui décide quoi, et à quel rythme</text>
-
-  <!-- Étage 1 : COPIL -->
-  <rect x="120" y="60" width="680" height="110" rx="8" fill="#2563eb" opacity="0.10"/>
-  <rect x="120" y="60" width="680" height="110" rx="8" fill="none" stroke="#2563eb" stroke-width="2"/>
-  <text x="460" y="88" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#2563eb" text-anchor="middle">Comité de pilotage (COPIL) — mensuel, 1 h 30</text>
-  <text x="190" y="118" font-family="Arial, sans-serif" font-size="12" fill="#374151">· budget et jalons</text>
-  <text x="190" y="140" font-family="Arial, sans-serif" font-size="12" fill="#374151">· risques majeurs</text>
-  <text x="190" y="162" font-family="Arial, sans-serif" font-size="12" fill="#374151">· dérogations</text>
-  <text x="480" y="118" font-family="Arial, sans-serif" font-size="12" fill="#374151">· arbitrages inter-projets</text>
-  <text x="480" y="140" font-family="Arial, sans-serif" font-size="12" fill="#374151">· décisions contractuelles</text>
-  <text x="480" y="162" font-family="Arial, sans-serif" font-size="12" fill="#374151">· hors sujet : la liste des user stories</text>
-
-  <!-- Étage 2 : Sprint review -->
-  <rect x="120" y="220" width="680" height="110" rx="8" fill="#059669" opacity="0.10"/>
-  <rect x="120" y="220" width="680" height="110" rx="8" fill="none" stroke="#059669" stroke-width="2"/>
-  <text x="460" y="248" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#059669" text-anchor="middle">Sprint review — toutes les 4 semaines, 2 h</text>
-  <text x="190" y="278" font-family="Arial, sans-serif" font-size="12" fill="#374151">· backlog et priorités</text>
-  <text x="190" y="300" font-family="Arial, sans-serif" font-size="12" fill="#374151">· démonstration (V=40 pts/sprint, σ=5)</text>
-  <text x="190" y="322" font-family="Arial, sans-serif" font-size="12" fill="#374151">· re-négociation des user stories</text>
-  <text x="480" y="278" font-family="Arial, sans-serif" font-size="12" fill="#374151">· décisions techniques</text>
-  <text x="480" y="300" font-family="Arial, sans-serif" font-size="12" fill="#374151">· hors sujet : le budget global</text>
-  <text x="480" y="322" font-family="Arial, sans-serif" font-size="12" fill="#374151">(deux étages ne se mélangent pas)</text>
-
-  <!-- Séparation -->
-  <line x1="100" y1="190" x2="815" y2="190" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="8 6"/>
-  <text x="110" y="205" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">rien ne traverse cette ligne sans être traduit</text>
-
-  <!-- Sponsor pont -->
-  <line x1="800" y1="120" x2="826" y2="176" stroke="#7c3aed" stroke-width="2"/>
-  <line x1="800" y1="260" x2="826" y2="204" stroke="#7c3aed" stroke-width="2"/>
-  <circle cx="835" cy="190" r="16" fill="#7c3aed"/>
-  <text x="835" y="195" font-family="Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">S</text>
-  <text x="856" y="180" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed">sponsor,</text>
-  <text x="856" y="196" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed">présent</text>
-  <text x="856" y="212" font-family="Arial, sans-serif" font-size="12" fill="#7c3aed">aux deux</text>
-
-  <!-- Flèche vers le projet -->
-  <rect x="30" y="140" width="60" height="50" rx="8" fill="#ffffff" stroke="#374151" stroke-width="2"/>
-  <text x="60" y="162" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Valram</text>
-  <text x="60" y="178" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">14 mois</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" font-family="Arial, Helvetica, sans-serif">
+  <title>Deux réunions, deux sortes de décisions</title>
+  <rect x="4" y="4" width="912" height="372" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Deux réunions, deux sortes de décisions</text>
+  <rect x="60.0" y="70.0" width="360.0" height="170.0" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5" rx="8"/>
+  <text x="240.0" y="114.5" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">Comité de pilotage, chaque mois</text>
+  <text x="240.0" y="132.5" font-size="12.5" fill="#1f2937" text-anchor="middle">le budget</text>
+  <text x="240.0" y="150.5" font-size="12.5" fill="#1f2937" text-anchor="middle">les dates promises au client</text>
+  <text x="240.0" y="168.5" font-size="12.5" fill="#1f2937" text-anchor="middle">les gros risques</text>
+  <text x="240.0" y="186.5" font-size="12.5" fill="#1f2937" text-anchor="middle">les contrats</text>
+  <text x="240.0" y="204.5" font-size="12.5" fill="#1f2937" text-anchor="middle">ajouter une équipe</text>
+  <rect x="500.0" y="70.0" width="360.0" height="170.0" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" rx="8"/>
+  <text x="680.0" y="123.5" font-size="13.5" fill="#059669" text-anchor="middle" font-weight="bold">Revue de sprint, toutes les 4 semaines</text>
+  <text x="680.0" y="141.5" font-size="12.5" fill="#1f2937" text-anchor="middle">l’ordre des fonctions</text>
+  <text x="680.0" y="159.5" font-size="12.5" fill="#1f2937" text-anchor="middle">ce qui entre dans le prochain sprint</text>
+  <text x="680.0" y="177.5" font-size="12.5" fill="#1f2937" text-anchor="middle">ce que l’on retire</text>
+  <text x="680.0" y="195.5" font-size="12.5" fill="#1f2937" text-anchor="middle">les choix techniques</text>
+  <polyline points="426.0,125.0 486.8,125.0" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <polygon points="494.0,125.0 485.8,121.3 485.8,128.7" fill="#2563eb"/>
+  <polyline points="494.0,185.0 433.2,185.0" fill="none" stroke="#059669" stroke-width="2"/>
+  <polygon points="426.0,185.0 434.2,188.7 434.2,181.3" fill="#059669"/>
+  <text x="460.0" y="272.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">Le comité donne les dates et le budget.</text>
+  <text x="460.0" y="294.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">La revue répond : voici ce qui tiendra dans ces dates.</text>
+  <text x="460.0" y="340.0" font-size="13" fill="#6b7280" text-anchor="middle">Le responsable du produit participe aux deux et fait passer les messages.</text>
 </svg>

@@ -16,7 +16,7 @@
   <text x="230" y="151" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">6 sous-ensembles assemblés</text>
   <rect x="60" y="176" width="340" height="52" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
   <text x="230" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#1f2937">Banc d'essai FAT instrumenté</text>
-  <text x="230" y="217" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">cadence, endurance 400 h, sécurité</text>
+  <text x="230" y="217" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">cadence, changement d'outil, sécurité</text>
   <rect x="60" y="242" width="340" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
   <text x="230" y="264" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#1f2937">Sous-ensembles testés d'abord (essais unitaires)</text>
   <text x="230" y="283" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">préhension, convoyeur, automate, ensacheuse</text>

@@ -11,7 +11,7 @@
     </style>
   </defs>
   <rect x="4" y="4" width="912" height="522" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text class="tt h" x="40" y="36">Dessin 4 · Les huit scores pondérés face au seuil d'entrée de 3,00</text>
+  <text class="tt h" x="40" y="36">Les huit scores pondérés face au seuil d'entrée de 3,00</text>
 
   <!-- axe vertical -->
   <line x1="230" y1="60" x2="230" y2="460" stroke="#d1d5db" stroke-width="1.5"/>
@@ -26,21 +26,21 @@
   <rect x="230" y="368" width="354" height="28" fill="#9ca3af"/>
   <rect x="230" y="416" width="216" height="28" fill="#9ca3af"/>
 
-  <text class="t h" x="222" y="98" text-anchor="end">A — conditionnement</text>
+  <text class="t h" x="222" y="98" text-anchor="end">A, conditionnement</text>
   <text class="t h b" x="748" y="98">4,25</text>
-  <text class="t h" x="222" y="146" text-anchor="end">B — soudure</text>
+  <text class="t h" x="222" y="146" text-anchor="end">B, soudure</text>
   <text class="t h b" x="676" y="146">3,65</text>
-  <text class="t h" x="222" y="194" text-anchor="end">E — palettisation</text>
+  <text class="t h" x="222" y="194" text-anchor="end">E, palettisation</text>
   <text class="t h b" x="670" y="194">3,60</text>
-  <text class="t h" x="222" y="242" text-anchor="end">D — stockage</text>
+  <text class="t h" x="222" y="242" text-anchor="end">D, stockage</text>
   <text class="t h b" x="640" y="242">3,35</text>
-  <text class="t h" x="222" y="290" text-anchor="end">C — traçabilité</text>
+  <text class="t h" x="222" y="290" text-anchor="end">C, traçabilité</text>
   <text class="t h b" x="634" y="290">3,30</text>
-  <text class="t h" x="222" y="338" text-anchor="end">G — export</text>
+  <text class="t h" x="222" y="338" text-anchor="end">G, export</text>
   <text class="t h b" x="598" y="338">3,00</text>
-  <text class="t h" x="222" y="386" text-anchor="end">F — GMAO</text>
+  <text class="t h" x="222" y="386" text-anchor="end">F, GMAO</text>
   <text class="t h b" x="592" y="386">2,95</text>
-  <text class="t h" x="222" y="434" text-anchor="end">H — bureaux</text>
+  <text class="t h" x="222" y="434" text-anchor="end">H, bureaux</text>
   <text class="t h b" x="454" y="434">1,80</text>
 
   <!-- seuil -->
@@ -49,5 +49,5 @@
 
   <!-- légende -->
   <text class="s h" x="60" y="492">Bleu : admis au portefeuille · Gris : sous le seuil d'entrée (F, H)</text>
-  <text class="s h" x="60" y="510">Orange : G — passe le seuil, mais ne tient pas dans la capacité → pipeline (dessin 8)</text>
+  <text class="s h" x="60" y="510">Orange : G passe le seuil, mais ne tient pas dans la capacité</text>
 </svg>

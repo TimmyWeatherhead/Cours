@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="Arial, sans-serif">
-  <title>Dessin 1 — Matrice des 5 domaines de focalisation appliqués aux 4 phases du projet de modernisation d'usine</title>
+  <title>Matrice des 5 domaines de focalisation appliqués aux 4 phases du projet de modernisation d'usine</title>
   <rect x="4" y="4" width="912" height="552" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 1 — Les 5 domaines de focalisation, déroulés à chaque phase du projet</text>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Les 5 domaines de focalisation, déroulés à chaque phase du projet</text>
   <rect x="30" y="52" width="158" height="34" rx="6" fill="#f9fafb" stroke="#9ca3af"/>
   <text x="109" y="74" text-anchor="middle" font-size="12" font-weight="bold" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Domaine \ phase</text>
   <rect x="196" y="52" width="168" height="34" rx="6" fill="#e5e7eb" stroke="#6b7280"/>
@@ -55,7 +55,7 @@
   <text x="109" y="374" text-anchor="middle" font-size="13" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">et maîtrise</text>
   <rect x="196" y="324" width="168" height="70" rx="6" fill="#ffedd5" stroke="#ea580c"/>
   <text x="280" y="354" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Revue de lancement</text>
-  <text x="280" y="374" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">(gate G0)</text>
+  <text x="280" y="374" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">(porte G0)</text>
   <rect x="368" y="324" width="168" height="70" rx="6" fill="#ffedd5" stroke="#ea580c"/>
   <text x="452" y="354" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">Jalons d'études,</text>
   <text x="452" y="374" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">CPI / SPI</text>

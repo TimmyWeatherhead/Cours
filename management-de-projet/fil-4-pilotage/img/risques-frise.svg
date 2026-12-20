@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="370" viewBox="0 0 920 370">
   <title>Frise des dix mois : R3 évité (m2), R1 transféré (m3), nouveau risque (m4), R4 déclenché (m5, 12 k€), R2 clos (m6), R6 monte (m7), surcoût acier 18 k€ (m9), réception (m10)</title>
   <rect x="5" y="5" width="910" height="360" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Suivi — les dix mois du chantier, événement par événement</text>
+  <text x="460" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Les dix mois du chantier</text>
 
   <!-- Axe temporel : mois 1..10 -> x = 100 + (m-1)*80 -->
   <line x1="80" y1="190" x2="840" y2="190" stroke="#374151" stroke-width="2"/>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="340" viewBox="0 0 920 340">
   <title>Ratios historiques en j-h par point des 5 derniers projets, moyenne 1,0</title>
   <rect x="5" y="5" width="910" height="330" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="460.0" y="34.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">3. Estimation paramétrique : le ratio issu de 5 projets finis</text>
+  <text x="460.0" y="34.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Le ratio mesuré sur cinq projets finis</text>
   <text x="460.0" y="56.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Axe vertical tronqué à partir de 0,80 pour lire les écarts au ratio moyen</text>
   <line x1="100.0" y1="250.0" x2="860.0" y2="250.0" stroke="#e5e7eb" stroke-width="1"/>
   <text x="92.0" y="254.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">0,80</text>
@@ -11,7 +11,7 @@
   <text x="92.0" y="154.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">1,00</text>
   <line x1="100.0" y1="100.0" x2="860.0" y2="100.0" stroke="#e5e7eb" stroke-width="1"/>
   <text x="92.0" y="104.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">1,10</text>
-  <text x="40.0" y="150.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" transform="rotate(-90 40 150)">j-h / point de complexité</text>
+  <text x="40.0" y="150.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle" transform="rotate(-90 40 150)">j-h par point</text>
   <rect x="150.0" y="191.2" width="90.0" height="58.8" fill="#2563eb" opacity="0.85"/>
   <text x="195.0" y="209.2" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">0,92</text>
   <text x="195.0" y="270.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Paie A</text>
@@ -35,5 +35,5 @@
   <line x1="100.0" y1="150.5" x2="860.0" y2="150.5" stroke="#ea580c" stroke-width="2.5"/>
   <text x="860.0" y="142.5" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ea580c" text-anchor="end" stroke="#ffffff" stroke-width="4" paint-order="stroke">moyenne ≈ 1,0 j-h/point</text>
   <line x1="100.0" y1="250.0" x2="860.0" y2="250.0" stroke="#374151" stroke-width="2"/>
-  <text x="460.0" y="318.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Besoin estimé à 130 points → 130 × 1,0 = 130 j-h, à comparer aux 136 j-h du PERT : deux méthodes indépendantes convergent.</text>
+  <text x="460.0" y="318.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Besoin estimé à 130 points : 130 × 1,0 = 130 j-h, à comparer aux 136 j-h calculés lot par lot.</text>
 </svg>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="480" viewBox="0 0 920 480" font-family="Arial, sans-serif">
-  <title>Dessin 2 — La roue des 7 domaines de performance du PMBOK (8e édition) autour du projet</title>
+  <title>La roue des 7 domaines de performance du PMBOK (8e édition) autour du projet</title>
   <rect x="4" y="4" width="912" height="472" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Dessin 2 — Les 7 domaines de performance : ce que le chef de projet regarde</text>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Les 7 domaines de performance : ce que le chef de projet regarde</text>
   <line x1="460" y1="250" x2="460" y2="75" stroke="#94a3b8" stroke-width="2"/>
   <line x1="460" y1="250" x2="722" y2="141" stroke="#94a3b8" stroke-width="2"/>
   <line x1="460" y1="250" x2="787" y2="289" stroke="#94a3b8" stroke-width="2"/>

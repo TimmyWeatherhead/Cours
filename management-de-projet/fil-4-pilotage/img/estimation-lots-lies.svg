@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 5 : la même moyenne, deux plages (jours-homme)</title>
+  <rect x="4" y="4" width="912" height="352" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : la même moyenne, deux plages (jours-homme)</text>
+  <text x="230.0" y="320.0" font-size="12.5" fill="#6b7280" text-anchor="middle">60</text>
+  <text x="360.0" y="320.0" font-size="12.5" fill="#6b7280" text-anchor="middle">70</text>
+  <text x="490.0" y="320.0" font-size="12.5" fill="#6b7280" text-anchor="middle">80</text>
+  <text x="620.0" y="320.0" font-size="12.5" fill="#6b7280" text-anchor="middle">90</text>
+  <text x="750.0" y="320.0" font-size="12.5" fill="#6b7280" text-anchor="middle">100</text>
+  <text x="880.0" y="320.0" font-size="12.5" fill="#6b7280" text-anchor="middle">110</text>
+  <polyline points="230.0,74.0 230.0,300.0 880.0,300.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880.0" y="342.0" font-size="12.5" fill="#6b7280" text-anchor="end">jours-homme</text>
+  <text x="216.0" y="139.0" font-size="13.5" fill="#059669" text-anchor="end" font-weight="bold">lots indépendants</text>
+  <polyline points="390.2,135.0 589.8,135.0" fill="none" stroke="#059669" stroke-width="8"/>
+  <circle cx="490.0" cy="135.0" r="7" fill="#1f2937"/>
+  <text x="490.0" y="119.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">80</text>
+  <text x="601.8" y="140.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">87,7 : tenu 9 fois sur 10</text>
+  <text x="216.0" y="249.0" font-size="13.5" fill="#ea580c" text-anchor="end" font-weight="bold">même fournisseur</text>
+  <polyline points="290.3,245.0 689.7,245.0" fill="none" stroke="#ea580c" stroke-width="8"/>
+  <circle cx="490.0" cy="245.0" r="7" fill="#1f2937"/>
+  <text x="490.0" y="229.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">80</text>
+  <text x="701.7" y="250.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">95,4 : tenu 9 fois sur 10</text>
+</svg>

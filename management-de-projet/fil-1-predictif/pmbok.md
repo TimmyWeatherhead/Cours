@@ -6,926 +6,682 @@ classe: BAC+2
 filiere: [BUT]
 tags: [transversal, pmbok, referentiel]
 ordre: 6
-resume: Le PMBOK n'est pas une méthode mais le référentiel de connaissances du métier : 5 domaines de focalisation, 7 domaines de performance, réserves chiffrées et mesure EVM. Ce dernier maillon du fil prédictif assemble la boîte à outils complète et prépare le pilotage de portefeuille.
+resume: Le PMBOK est le livre de référence de la gestion de projet. Le cours montre comment s'en servir comme liste de contrôle, comment calculer une réserve d'argent pour les risques et comment lire un point d'avancement.
 ---
 
-> **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : PMBOK Guide (PMI)** · **Vient de** : [Cycle de vie](cycle-de-vie.md), [Cycle en V](cycle-en-v.md), [Waterfall et chemin critique](waterfall-chemin-critique.md), [PRINCE2](prince2.md), [Stage-Gate](stage-gate.md) · **Sert à** : le pilotage du portefeuille (fil 4), [Portefeuille de projets](../fil-4-pilotage/portefeuille.md)
+> **Fil rouge 1 (prédictif & gouvernance)** · **Vient de** : [Waterfall et chemin critique](waterfall-chemin-critique.md), [PRINCE2](prince2.md), [Stage-Gate](stage-gate.md) · **Sert à** : [Parties prenantes](parties-prenantes.md), [Valeur acquise](../fil-4-pilotage/evm.md), [Portefeuille de projets](../fil-4-pilotage/portefeuille.md)
 >
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » ; référentiel du métier : PMBOK Guide 8e édition (PMI, 2025) et ISO 21502:2020
 
+**À la fin de ce cours, vous saurez :**
+
+- dire si un projet est en retard ou trop cher avec trois nombres (exercice 1) ;
+- calculer une réserve pour les risques et dire qui peut la dépenser (exercice 2) ;
+- prévoir le coût final d'un projet et le comparer au budget (exercices 3 et 4) ;
+- remettre une réserve à jour et choisir quoi faire quand elle se vide (exercices 5 et 6) ;
+- calculer la probabilité qu'une réserve suffise (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la méthode représente
 
-## Un référentiel de connaissances, pas une méthode
+## Un livre de référence, pas une méthode
 
-Chaque maillon précédent du fil a apporté une pièce :
+Le **PMBOK Guide** est publié par le PMI (*Project Management Institute*), une association de chefs de projet. Son nom veut dire « corpus des connaissances en management de projet ».
 
-- le [cycle de vie](cycle-de-vie.md) et le [cycle en V](cycle-en-v.md) dessinent le squelette du projet ;
-- [Waterfall et le chemin critique](waterfall-chemin-critique.md) le séquencent ;
-- [PRINCE2](prince2.md) encadre les décisions par étapes et tolérances ;
-- [Stage-Gate](stage-gate.md) tranche sur la valeur aux portes.
+Il ressemble à un dictionnaire. On ne lit pas un dictionnaire de A à Z pour écrire une lettre : on y cherche le mot dont on a besoin. De la même façon, on ne « fait » pas du PMBOK. On y cherche un outil, un mot commun, une chose que l'on aurait oubliée.
 
-Il reste un problème : chaque cadre a son vocabulaire. Un chef de projet qui passe d'une usine à un chantier, puis à un projet informatique, réinvente ses outils à chaque fois.
-
-Le PMBOK (*Project Management Body of Knowledge*, publié par le PMI, *Project Management Institute*) répond à ce problème. C'est un **référentiel de connaissances**, pas une méthode.
-
-Il ne dit pas « faites ceci dans cet ordre », comme une méthode telle que PRINCE2, ni « tenez ces trois réunions », comme un cadre tel que Scrum. Il recense ce que le métier sait faire, avec un vocabulaire partagé, et laisse le chef de projet choisir.
-
-La distinction change tout sur le terrain :
-
-| | PMBOK | PRINCE2 | Scrum |
+| | PMBOK | [PRINCE2](prince2.md) | [Scrum](../fil-2-agilite/scrum.md) |
 |---|---|---|---|
-| Nature | référentiel de connaissances | méthode prescriptive | cadre minimal |
-| Ce qu'il dit | ce qui existe et à quoi cela sert | qui décide quoi, quand, sur quelles preuves | qui fait quoi dans le sprint |
-| Ce qu'il laisse libre | presque tout : on choisit | peu : principes et rôles obligatoires | les pratiques d'ingénierie |
-| Échec s'il est mal utilisé | bureaucratie (tout appliquer) | rigidité sur un projet exploratoire | désordre sans discipline technique |
+| Nature | livre de référence | méthode | cadre de travail |
+| Ce qu'il dit | ce qui existe, et à quoi cela sert | qui décide, quand, avec quelles preuves | comment une équipe avance par cycles courts |
+| Ce qu'il laisse libre | le choix des outils | l'adaptation à la taille du projet | la façon de fabriquer |
 
-Un référentiel se consulte comme un dictionnaire. On ne « fait » pas du PMBOK : on s'appuie sur lui pour structurer sa gouvernance, nommer les choses comme ses fournisseurs, et préparer la certification PMP, qui teste ces connaissances.
-
-La version en vigueur est la **8e édition** (PMI, novembre 2025). Elle pose six principes : adopter une vision globale, se concentrer sur la valeur, intégrer la qualité, être un responsable qui rend des comptes, intégrer la durabilité, bâtir une culture qui donne de l'autonomie.
+La version en vigueur est la **8e édition**, parue en novembre 2025. Elle sert aussi de base à un examen professionnel, la certification PMP.
 
 ::: facile
-Le PMBOK (guide de gestion de projet) est un livre de référence.
-C'est comme un **dictionnaire**.
-Il donne des mots et des bonnes pratiques communes.
-Il laisse le choix de la méthode.
+Un livre réunit les connaissances en gestion de projet (PMBOK).
+Il sert comme un **dictionnaire**.
+Il donne des mots communs et des outils.
+Il ne dit pas quoi faire chaque matin.
 :::
 
-## Les 5 domaines de focalisation, déroulés à chaque phase
+## Cinq groupes d'actions, à chaque phase
 
-Le PMBOK organise le travail du chef de projet en **5 domaines de focalisation** : démarrage, planification, exécution, surveillance et maîtrise, clôture. Jusqu'à la 7e édition, on les appelait **groupes de processus**.
+Le guide range le travail du chef de projet en cinq **domaines de focalisation** :
 
-L'erreur la plus répandue est de les confondre avec les **phases** du cycle de vie. Ils n'en sont pas : les cinq se déroulent **à chaque phase**.
+1. démarrer ;
+2. planifier ;
+3. exécuter ;
+4. surveiller ;
+5. clôturer.
 
-Sur le projet de modernisation d'usine des maillons précédents (phases de 0,15, 1,10, 1,40 et 1,09 M€), la phase « études » :
-
-- démarre : autorisation d'étape ;
-- planifie : planning et budget des études ;
-- s'exécute : études, choix des fournisseurs ;
-- se surveille : jalons, indices CPI et SPI ;
-- se clôt : études acceptées.
-
-La phase « travaux » qui suit refait exactement le même tour (dessin 1).
+Les anciennes éditions les appelaient « groupes de processus ». L'erreur courante est de les prendre pour les phases du projet. En fait, **on refait les cinq dans chaque phase**.
 
 ```mermaid
 flowchart TB
-    D["Démarrage<br/>charte, sponsor nommé"] --> P["Planification<br/>WBS, planning, réserves"]
-    P --> E["Exécution<br/>travaux, achats, équipe"]
-    E --> C["Surveillance et maîtrise<br/>CPI, SPI, jalons"]
-    C -->|écarts constatés| P
-    C --> CL["Clôture<br/>réception, bilan, leçons"]
-    PH["Chaque phase du cycle de vie<br/>études, travaux, mise en service…"] -.->|déroule les 5 domaines| D
+    D["Démarrer<br/>qui est responsable ?"] --> P["Planifier<br/>tâches, dates, budget"]
+    P --> E["Exécuter<br/>le travail de la phase"]
+    E --> C["Surveiller<br/>prévu contre réel"]
+    C -->|"écart"| P
+    C -->|"travail terminé"| CL["Clôturer<br/>accepter et faire le bilan"]
+    CL -->|"phase suivante"| D
 ```
 
-![Dessin 1 — Matrice des 5 domaines de focalisation (démarrage, planification, exécution, surveillance et maîtrise, clôture) croisés avec les 4 phases du projet d'usine : chaque colonne contient les cinq, de la charte du projet à la levée des réserves](img/pmbok-matrice.svg)
+![Les 5 domaines de focalisation (démarrage, planification, exécution, surveillance et maîtrise, clôture) croisés avec les 4 phases du projet d'usine : chaque colonne contient les cinq, de la charte du projet à la levée des réserves](img/pmbok-matrice.svg)
 
 **Sur le schéma.**
 
-- **Lignes.** Les cinq domaines de focalisation, les anciens groupes de processus.
-- **Colonnes.** Les quatre phases du projet d'usine, de l'initialisation à la mise en service.
-- **Interprétation.** La ligne « démarrage » est remplie dans chaque colonne : chaque phase reçoit sa propre **charte**, qui nomme le responsable, lui donne son autorité et fixe ses objectifs.
+- **Colonnes.** Les quatre phases de la modernisation d'usine du [cycle de vie](cycle-de-vie.md).
+- **Lignes.** Les cinq groupes d'actions.
+- **Interprétation.** La ligne « démarrage » est remplie quatre fois. Une phase qui commence sans responsable nommé ni budget est une phase sans démarrage.
 
-Sans charte, la phase « mise en service » démarre sur un courriel de plus, sans budget ni décideur identifié.
+La **charte** est le document du démarrage. Elle nomme le chef de projet, fixe l'objectif et dit ce qu'il a le droit de dépenser.
 
 ::: facile
 Le guide décrit 5 groupes d'actions.
-Démarrer, planifier, exécuter, contrôler, clôturer.
-On refait ces 5 groupes à chaque phase du projet.
+Démarrer, planifier, exécuter, surveiller, clôturer.
+On refait les 5 à chaque phase.
 :::
 
-## Les 7 domaines de performance
+## Sept choses à regarder tout le temps
 
-La 8e édition regroupe ses 40 processus en **7 domaines de performance** : sept angles sous lesquels on regarde un projet pour savoir s'il est sain. Chaque domaine pose une question, et un projet industriel bien gouverné répond à chacune par un chiffre (dessin 2).
+Le guide donne aussi sept **domaines de performance**. Ce sont sept questions à se poser pendant tout le projet :
 
-![Dessin 2 — Roue des 7 domaines de performance du PMBOK, 8e édition, autour du projet : gouvernance, périmètre, échéancier, finances, parties prenantes, ressources, risques, chacun avec sa question](img/pmbok-roue-domaines.svg)
+| Domaine | Question | Réponse dans l'usine du cours |
+|---|---|---|
+| Gouvernance | Qui décide ? | le chef de projet engage seul jusqu'à 20 k€ |
+| Périmètre | Que livre-t-on ? | 5 lots, et une liste de ce qui est exclu |
+| Échéancier | Quand, et avec quelle marge ? | chemin critique de 22 semaines |
+| Finances | Combien, et pour quel travail fait ? | coût et avancement mesurés chaque mois |
+| Parties prenantes | Qui peut aider ou bloquer ? | 14 acteurs, dont 3 à voir souvent |
+| Ressources | Qui et quoi faut-il ? | équipe, machines, achats |
+| Risques | Que peut-il arriver ? | 5 risques chiffrés et une réserve |
 
-| # | Domaine | Question posée | Exemple chiffré du projet d'usine |
-|---|---|---|---|
-| 1 | Gouvernance | Qui décide, sur quelles règles ? | Charte signée, comité mensuel ; le chef de projet engage seul jusqu'à 20 k€ |
-| 2 | Périmètre | Que livre-t-on, qu'exclut-on ? | WBS de 5 lots ; l'automate est accepté avec 206 cas d'essai réussis sur 210 (98 %, seuil 95 %) |
-| 3 | Échéancier | Quelle séquence, quelles marges ? | Chemin critique des travaux de 22 semaines ; le lot électricité n'a que 6 jours de marge |
-| 4 | Finances | Quel budget, quelle valeur acquise ? | Au mois 6 : CPI 0,92 et SPI 0,90 |
-| 5 | Parties prenantes | Qui gagne ou perd, qui peut bloquer ? | 14 parties prenantes, 3 à « gérer de près » ; la ligne arrêtée coûte 38 k€ par semaine |
-| 6 | Ressources | Quelles compétences, quels achats ? | Compagnonnage : 320 h d'assistance externe en moins, $320 \times 38 = 12\,160$ € ; 12 commandes de câbles regroupées, 8 k€ gagnés |
-| 7 | Risques | Quels aléas, quelles réserves ? | Réserve pour imprévus de 240 k€, réserve de gestion de 220 k€ (dessin 3) |
+![Les 7 domaines de performance du PMBOK, 8e édition, autour du projet : gouvernance, périmètre, échéancier, finances, parties prenantes, ressources, risques, chacun avec sa question](img/pmbok-roue-domaines.svg)
 
-Les domaines ne sont ni des étapes ni des tâches : ce sont des **points de vigilance permanents**. Un projet peut être vert sur les finances et rouge sur les parties prenantes ; c'est précisément pour cela qu'il y en a sept.
+**Sur le schéma.**
 
-Le choix de l'approche (prédictive, itérative ou hybride) n'est plus un domaine : la 8e édition le traite dans sa partie « standard ». Sur l'usine, le génie civil est mené en prédictif, l'intégration de l'automate en sprints de 2 semaines.
+- **Au centre.** Le projet.
+- **Autour.** Les sept domaines, sans ordre entre eux.
+- **Interprétation.** Un projet peut aller bien sur six domaines et échouer à cause du septième. C'est une liste de contrôle, comme celle d'un pilote avant le décollage.
+
+> **À retenir** : 5 groupes d'actions que l'on refait à chaque phase, 7 domaines que l'on surveille tout le temps.
 
 ::: facile
 Le guide regarde le projet sous 7 angles.
-Par exemple : les personnes, le calendrier, les risques.
-Ces angles sont des points à surveiller tout le temps.
+Par exemple : l'argent, les dates, les personnes, les risques.
+On vérifie les 7, même quand tout va bien.
 :::
 
-## Ce que le PMBOK apporte, et ce qui ne suffit pas
+## Quand le PMBOK aide, quand il gêne
 
-Le PMBOK sert à trois choses :
-
-- **parler la même langue** : un « jalon », une « réserve », une « charte » signifient la même chose chez le client, le fournisseur et le bureau des projets ;
-- **structurer la gouvernance** : les 7 domaines forment la liste de contrôle d'un audit de projet ;
-- **préparer la certification PMP**, qui valide ces connaissances.
-
-Il ne suffit pas à mener un projet. Il ne dit pas dans quel ordre décider (PRINCE2 le fait), ni quand arrêter un produit (Stage-Gate), ni comment organiser l'équipe au quotidien (Scrum, Kanban).
-
-Il ne remplace pas non plus le jugement : les domaines disent *quoi regarder*, pas *quoi décider*.
-
-> **À retenir** : le PMBOK est la boîte à outils du métier, avec 5 domaines de focalisation déroulés à chaque phase et 7 domaines de performance surveillés en continu ; ce n'est pas une méthode à appliquer de bout en bout.
+| Situation | Le PMBOK… | Quoi faire |
+|---|---|---|
+| Plusieurs entreprises travaillent ensemble | **aide** : tout le monde emploie les mêmes mots | fixer le vocabulaire au départ |
+| Contrôler un projet qui va mal | **aide** : les 7 domaines montrent l'oubli | une question par domaine |
+| Petit projet de quelques semaines | **gêne** si l'on remplit tous les documents | garder une charte d'une page et une liste de risques |
+| Savoir qui décide à la fin d'une étape | **ne suffit pas** | [PRINCE2](prince2.md) |
+| Organiser le travail de chaque jour | **ne suffit pas** | [Scrum](../fil-2-agilite/scrum.md) ou [Kanban](../fil-2-agilite/kanban.md) |
 
 ::: facile
-Le guide aide à parler la même langue.
-Il aide aussi à oublier peu de choses.
-Il dit peu comment faire concrètement.
+Le guide aide à ne rien oublier.
+Il aide à parler avec les mêmes mots.
+Il faut choisir les outils utiles.
+Un petit projet n'a pas besoin de tous les documents.
 :::
 
 # Les règles et les indicateurs
 
-## Domaine finances : PV, EV et AC, repris de la valeur acquise
+## Règle 1 : mesurer le travail fait, pas l'argent dépensé
 
-Le domaine « finances » prévient l'avancement estimé au jugé : sans mesure objective, le point mensuel raconte des impressions, et le comité découvre le dépassement trop tard.
+Cette règle évite la phrase « on a dépensé la moitié du budget, donc on en est à la moitié ». Pour chaque point d'avancement, on compare trois montants :
 
-Il reprend les trois mesures de la valeur acquise, détaillées dans le maillon [EVM du fil 4](../fil-4-pilotage/evm.md) :
+- **PV**, la valeur prévue : le budget du travail qui **devait** être fait à cette date ;
+- **EV**, la valeur acquise : le budget du travail **déjà** fait ;
+- **AC**, le coût réel : ce que ce travail a coûté.
 
-- PV (*planned value*) : la valeur du travail **prévu** à la date du point ;
-- EV (*earned value*) : la valeur du travail **réellement fait** ;
-- AC (*actual cost*) : ce que ce travail a **coûté**.
-
-Deux écarts et deux indices en dérivent :
-
-$$\text{CV} = \text{EV} - \text{AC} \qquad \text{SV} = \text{EV} - \text{PV}$$
+Deux divisions suffisent pour lire l'état du projet :
 
 $$\text{CPI} = \frac{\text{EV}}{\text{AC}} \qquad \text{SPI} = \frac{\text{EV}}{\text{PV}}$$
 
-Un CPI de 0,92 se lit : chaque euro dépensé ne produit que 0,92 € de valeur acquise. Si ce rendement se maintient, le coût à l'achèvement $\text{EAC}$ prolonge le budget à l'achèvement $\text{BAC}$ des travaux mesurés :
+Le **CPI** est l'indice de coût. Le **SPI** est l'indice de délai. En dessous de 1, cela va mal.
+
+Notons **BAC** le budget des travaux complets. Si le rendement reste le même jusqu'à la fin, le coût final estimé, noté **EAC**, est :
 
 $$\text{EAC} = \frac{\text{BAC}}{\text{CPI}}$$
 
 **Ce que cela représente.**
 
-- **Données.** Au mois 6 du projet d'usine : PV = 2 000 k€, EV = 1 800 k€, AC = 1 960 k€ ; les travaux mesurés valent BAC = 3 260 k€.
-- **Méthode.** $\text{SPI} = \dfrac{1\,800}{2\,000}$, $\text{CPI} = \dfrac{1\,800}{1\,960}$, puis $\text{EAC} = \dfrac{3\,260}{\text{CPI}}$.
-- **Résultat.** $\text{SPI} = 0{,}90$, $\text{CPI} \approx 0{,}92$ et $\text{EAC} \approx 3\,550$ k€.
-- **Interprétation.** Le projet est en retard et en surcoût. L'exemple travaillé montre ce que ce surcoût cache, et ce qu'en fait la réserve pour imprévus.
+- **Données.** On devait faire pour 50 k€ de travail. On en a fait pour 40 k€, et cela a coûté 50 k€. Le budget complet est de 200 k€.
+- **Résultat.** $\text{CPI} = 40/50 = 0{,}8$, $\text{SPI} = 40/50 = 0{,}8$ et $\text{EAC} = 200/0{,}8 = 250$ k€.
+- **Interprétation.** Chaque euro dépensé ne produit que 0,80 € de travail. Si rien ne change, le projet coûtera 50 k€ de trop.
 
-## Domaine risques : les risques identifiés et les deux réserves
+Le cours [Valeur acquise](../fil-4-pilotage/evm.md) détaille cette méthode.
 
-Ce domaine prévient le projet qui découvre ses aléas un par un, sans argent ni règle pour les absorber. Le PMBOK distingue deux niveaux.
+## Règle 2 : donner un prix à chaque risque
 
-D'abord les **risques identifiés**. Chacun est chiffré par sa valeur monétaire espérée (EMV, *expected monetary value*), produit de sa probabilité $p_i$ par son impact $I_i$ :
+Cette règle évite le projet qui découvre ses problèmes sans argent pour les régler. Pour chaque risque connu, on estime sa probabilité $p$ et son coût $I$ s'il arrive. Sa **valeur monétaire espérée**, ou EMV, est :
 
-$$\text{EMV}_i = p_i \times I_i$$
+$$\text{EMV} = p \times I$$
 
-La somme des EMV finance la **réserve pour imprévus**. Elle couvre les risques nommés, fait partie de la **ligne de base** des coûts, et le chef de projet la consomme sous le contrôle du comité.
+La **réserve pour imprévus** est la somme des EMV de tous les risques connus :
 
-Ensuite les **risques inconnus**, qu'aucun registre n'a prévus. Ils sont couverts par la **réserve de gestion** : hors ligne de base, elle appartient à la direction et ne s'ouvre que sur sa décision.
-
-$$\text{ligne de base} = \text{estimation} + \sum_i \text{EMV}_i$$
-
-$$\text{budget total} = \text{ligne de base} + \text{réserve de gestion}$$
-
-![Dessin 3 — Cascade du budget : estimation 3 260 k€ + réserve pour imprévus 240 k€ = ligne de base 3 500 k€, + réserve de gestion 220 k€ = budget total 3 720 k€ ; qui possède chaque couche et qui décide](img/pmbok-reserves.svg)
+$$R = p_1 \times I_1 + p_2 \times I_2 + \dots + p_n \times I_n$$
 
 **Ce que cela représente.**
 
-- **Données.** Estimation 3 260 k€, réserve pour imprévus 240 k€, réserve de gestion 220 k€.
-- **Méthode.** $\text{ligne de base} = 3\,260 + 240$, $\text{budget total} = 3\,500 + 220$, part de la réserve de gestion $\dfrac{220}{3\,500}$.
-- **Résultat.** Ligne de base 3 500 k€, budget total 3 720 k€, réserve de gestion $\approx 6{,}3\ \%$ de la ligne de base.
-- **Interprétation.** On consomme les couches dans l'ordre : travail estimé, puis risques nommés (chef de projet), enfin risques inconnus (direction). La réserve de gestion n'entre jamais dans le calcul du CPI.
+- **Données.** Un retard de livraison a une probabilité de 0,25 et coûterait 160 k€.
+- **Résultat.** $\text{EMV} = 0{,}25 \times 160 = 40$ k€.
+- **Interprétation.** Ce risque ne coûtera jamais 40 k€ : ce sera 0 ou 160. Les 40 k€ sont une moyenne, utile quand on additionne plusieurs risques.
 
-## Ce qui entoure le projet : actifs de processus et facteurs d'environnement
+## Règle 3 : séparer deux réserves
 
-Deux familles du référentiel décrivent le contexte du projet (dessin 4) :
+Cette règle évite de dépenser sans le dire l'argent de la direction. Le projet a deux réserves, avec deux propriétaires :
 
-- les **actifs de processus organisationnels** (APO), ce que l'entreprise **possède** : modèles de charte et de WBS, base des leçons apprises, procédures d'achat, référentiel d'estimation ;
-- les **facteurs d'environnement du projet** (FEP), ce que l'entreprise **subit** : culture interne, réglementation, prix du marché, systèmes d'information imposés.
+- **la réserve pour imprévus** paie les risques connus, écrits dans la liste. Le chef de projet la dépense ;
+- **la réserve de gestion** paie ce que personne n'avait prévu. Seule la direction l'ouvre.
 
-La différence est pratique : un APO se choisit et s'améliore, chaque projet y déposant ses leçons ; un FEP s'encadre. On ne change pas le taux horaire du marché, on réduit les heures qu'on y achète.
+Le budget se construit par étages. La **ligne de base** est le budget que le chef de projet doit tenir :
 
-![Dessin 4 — Les actifs de processus (gabarits, leçons, procédures, référentiel à 58 €/h) outillent le projet ; les facteurs d'environnement (culture, réglementation, taux externe 96 €/h) le contraignent](img/pmbok-apo-fep.svg)
+$$\text{ligne de base} = \text{estimation} + \text{réserve pour imprévus}$$
+
+$$\text{budget total} = \text{ligne de base} + \text{réserve de gestion}$$
+
+![Budget par étages : estimation 3 260 k€ plus réserve pour imprévus 240 k€ font la ligne de base de 3 500 k€, plus la réserve de gestion 220 k€ font le budget total de 3 720 k€ ; qui possède chaque couche et qui décide](img/pmbok-reserves.svg)
 
 **Sur le schéma.**
 
-- **À gauche, un APO.** Le référentiel d'estimation chiffre l'étude d'implantation avant de commencer : $640 \times 58 = 37\,120$ €.
-- **À droite, un FEP.** Une heure d'assistance externe coûte 96 € contre 58 € en interne : 40 heures coûtent $40 \times (96 - 58) = 1\,520$ € de plus que le même travail fait en interne.
-- **Interprétation.** On ne négocie pas le taux du marché ; on évite le retard qui oblige à acheter ces heures.
+- **Tirets orange.** La limite de ce que le chef de projet peut dépenser.
+- **À droite des tirets.** L'argent de la direction.
+- **Interprétation.** Un ajout demandé par le client n'est pas un risque. Il ne se paie avec aucune des deux réserves : on demande un budget de plus.
 
-| Terme | Signification | Exemple de terrain |
+Les mots changent selon les organismes. Le guide américain du GAO, par exemple, définit la réserve de gestion un peu autrement. On écrit donc la définition retenue dans la charte.
+
+## Règle 4 : distinguer ce que l'on choisit et ce que l'on subit
+
+Cette règle évite de discuter ce qui ne peut pas changer. Le guide sépare deux familles :
+
+- **ce que l'entreprise possède** : modèles de documents, bilans d'anciens projets, tarifs internes. On s'en sert et on les améliore ;
+- **ce qui s'impose au projet** : lois, prix du marché, habitudes de la maison. On s'organise autour.
+
+![À gauche, ce que l'entreprise possède (modèles, bilans, procédures, tarif interne de 58 €/h) aide le projet ; à droite, ce qui s'impose (habitudes, règlements, tarif externe de 96 €/h) le contraint](img/pmbok-apo-fep.svg)
+
+**Sur le schéma.**
+
+- **À gauche.** Les actifs de l'organisation (APO) : une heure interne coûte 58 €.
+- **À droite.** Les facteurs d'environnement (FEP) : une heure achetée coûte 96 €.
+- **Interprétation.** On ne change pas le prix de 96 €. On peut éviter le retard qui oblige à acheter ces heures.
+
+## Tableau des symboles et des termes
+
+| Symbole ou terme | Signification | Exemple |
 |---|---|---|
-| Référentiel de connaissances | Recensement du savoir-faire, à consulter | Le PMBOK, consulté comme un dictionnaire |
-| Domaine de focalisation | Démarrage, planification, exécution, surveillance et maîtrise, clôture | Déroulé à chaque phase, pas une seule fois |
-| Domaine de performance | Angle de vigilance permanent | Risques : réserves chiffrées et attribuées |
-| Charte | Document qui autorise et arme le chef de projet | Charte de phase avant les travaux |
-| EMV | Probabilité × impact d'un risque | 25 % × 160 k€ = 40 k€ |
-| Réserve pour imprévus | Somme des EMV, dans la ligne de base | 240 k€, consommée par le chef de projet |
-| Réserve de gestion | Enveloppe des risques inconnus, hors ligne de base | 220 k€, ouverte par la direction |
-| Ligne de base | Estimation + réserve pour imprévus | 3 500 k€ |
-| APO | Actifs de processus : ce que l'entreprise possède | Modèles, leçons, référentiel d'estimation |
-| FEP | Facteurs d'environnement : ce qu'elle subit | Taux externes, réglementation |
-| CPI, SPI | Indices de performance des coûts et des délais | 0,92 et 0,90 au mois 6 |
+| Charte | document qui nomme le chef de projet et fixe ses droits | une par projet, reprise à chaque phase |
+| PV | budget du travail prévu à la date du point | 2 000 k€ |
+| EV | budget du travail déjà fait | 1 800 k€ |
+| AC | coût réel du travail fait | 1 960 k€ |
+| CPI, SPI | indices de coût et de délai, sans unité | 0,92 et 0,90 |
+| BAC | budget des travaux complets | 3 260 k€ |
+| EAC | coût final estimé | 3 550 k€ |
+| EMV | probabilité × coût d'un risque, en k€ | 40 k€ |
+| $R$ | réserve pour imprévus : somme des EMV | 240 k€ |
+| Réserve de gestion | argent de la direction pour l'inconnu | 220 k€ |
+| Ligne de base | estimation + réserve pour imprévus | 3 500 k€ |
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    CY["Cycle de vie et cycle en V<br/>le squelette"] --> WF["Waterfall et chemin critique<br/>le séquencement"]
-    WF --> P2["PRINCE2<br/>la méthode de gouvernance"]
-    SG["Stage-Gate<br/>les portes produit"] --> PMB["PMBOK<br/>le référentiel :<br/>5 focalisations, 7 domaines"]
-    P2 --> PMB
-    PMB --> PORT["Fil 4 : portefeuille<br/>consolider et arbitrer"]
-    PMB --> HY["Approches hybrides<br/>prédictif + itératif"]
+    WF["Waterfall et chemin critique<br/>les dates"] --> PMB["PMBOK<br/>7 domaines à surveiller"]
+    P2["PRINCE2<br/>qui décide"] --> PMB
+    SG["Stage-Gate<br/>continuer ou arrêter"] --> PMB
+    PMB --> PP["Parties prenantes<br/>un domaine détaillé"]
+    PMB --> EV["Valeur acquise<br/>le suivi détaillé"]
+    PMB --> PO["Portefeuille<br/>comparer les projets"]
 ```
 
-**Vient des maillons précédents.** Le PMBOK range dans une boîte commune ce que chacun a apporté :
+Les cours précédents ont chacun donné un outil. Le PMBOK les range :
 
-- le cycle de vie et le cycle en V ont donné les phases, que les 5 domaines de focalisation parcourent une à une ;
-- Waterfall et le chemin critique forment le contenu du domaine « échéancier » ;
-- PRINCE2 donne la mécanique du domaine « gouvernance » : étapes, tolérances, business case rejoué à chaque porte ;
-- Stage-Gate donne des critères de passage, que le domaine « périmètre » reformule en critères d'acceptation par lot.
+- **[Waterfall et chemin critique](waterfall-chemin-critique.md).** C'est le domaine « échéancier ».
+- **[PRINCE2](prince2.md) et [Stage-Gate](stage-gate.md).** C'est le domaine « gouvernance ».
 
-**Sert au pilotage du portefeuille.** Une direction qui gouverne [un portefeuille de projets](../fil-4-pilotage/portefeuille.md) consolide des données qui n'ont de sens que si chaque projet les produit au même format : CPI, SPI, EAC, consommation des réserves. Un portefeuille où chaque projet définit « réserve » à sa façon ne s'arbitre pas.
+Trois cours reprennent un domaine en détail :
 
-Les approches hybrides, à la fin du fil 4, complètent le tableau : le référentiel assume le choix d'approche lot par lot, prédictif ici, itératif là.
+- **[Parties prenantes](parties-prenantes.md).** Qui peut aider ou bloquer.
+- **[Valeur acquise](../fil-4-pilotage/evm.md).** Le suivi des coûts et des délais.
+- **[Portefeuille de projets](../fil-4-pilotage/portefeuille.md).** On ne compare des projets que s'ils mesurent la même chose, de la même façon.
 
 # Exemple travaillé
 
-**Le cas** : la modernisation de la ligne d'assemblage des maillons précédents. Le chef de projet structure sa gouvernance sur les domaines du PMBOK. Les travaux sont estimés à 3 260 k€ sur 10 mois ; la direction a fixé l'enveloppe à 3,72 M€ dans le [business case PRINCE2](prince2.md).
+On modernise la ligne d'assemblage d'une usine. Les travaux sont estimés à 3 260 k€ sur 10 mois. La direction accorde 3 720 k€ en tout.
 
-**Étape 1 — Démarrer (domaines gouvernance et parties prenantes).** La charte nomme le chef de projet, fixe l'objectif de capacité (48 300 unités par an, +15 %) et l'autorise à engager les études.
+**Étape 1, chiffrer les risques.** L'équipe en trouve cinq :
 
-Il recense 14 parties prenantes, dont 3 à « gérer de près », parmi lesquelles le chef d'atelier : la ligne arrêtée coûte 38 k€ par semaine.
-
-**Étape 2 — Planifier les risques et les réserves (domaines risques et finances).** Le registre des risques identifiés est chiffré en EMV :
-
-| Risque identifié | Probabilité | Impact | EMV |
+| Risque | Probabilité | Coût (k€) | EMV (k€) |
 |---|---|---|---|
-| Retard de livraison des robots | 25 % | 160 k€ | 40 k€ |
-| Reprise du béton du socle | 10 % | 300 k€ | 30 k€ |
-| Incompatibilité automate / réseau de l'usine | 35 % | 200 k€ | 70 k€ |
-| Hausse du prix de l'acier | 40 % | 150 k€ | 60 k€ |
-| Formation dépassée, ligne arrêtée | 20 % | 200 k€ | 40 k€ |
+| Robots livrés en retard | 0,25 | 160 | 40 |
+| Béton à reprendre | 0,10 | 300 | 30 |
+| Automate incompatible avec le réseau | 0,35 | 200 | 70 |
+| Hausse du prix de l'acier | 0,40 | 150 | 60 |
+| Formation trop longue | 0,20 | 200 | 40 |
 
-:::: calcul Réserve, ligne de base et réserve de gestion
+La réserve pour imprévus vaut $40 + 30 + 70 + 60 + 40 = 240$ k€.
 
-- [4] Chaque EMV est le produit de la probabilité par l'impact, par exemple $0{,}35 \times 200 = 70$ k€ pour l'automate.
+**Étape 2, construire le budget.** La ligne de base vaut $3\,260 + 240 = 3\,500$ k€. La réserve de gestion est ce qui reste : $3\,720 - 3\,500 = 220$ k€.
 
-- [3] La réserve pour imprévus est la somme des EMV :
+**Étape 3, faire le point au mois 6.** On mesure PV = 2 000 k€, EV = 1 800 k€ et AC = 1 960 k€ :
 
-  $$\sum_i \text{EMV}_i = 40 + 30 + 70 + 60 + 40 = 240$$
+$$\text{CPI} = \frac{1\,800}{1\,960} \approx 0{,}92 \qquad \text{SPI} = \frac{1\,800}{2\,000} = 0{,}90$$
 
-- [3] La ligne de base ajoute cette réserve à l'estimation : $3\,260 + 240 = 3\,500$ k€.
+À ce rythme, le coût final serait de $3\,260 \times 1\,960/1\,800 \approx 3\,550$ k€, soit 50 k€ de plus que la ligne de base.
 
-- [4] La réserve de gestion comble l'écart avec l'enveloppe : $3\,720 - 3\,500 = 220$ k€.
+**Étape 4, chercher la cause.** Trois risques sont arrivés, moins graves que prévu : béton (30 k€), automate (70 k€) et acier (60 k€). Cela fait 160 k€, payés par la réserve.
 
-- [1] Résultat :
+Sans eux, le travail a coûté $1\,960 - 160 = 1\,800$ k€, exactement sa valeur. Le travail avance donc au bon prix. Le vrai problème est le retard : le comité demande un plan de rattrapage des délais, pas des économies.
 
-  $$3\,260 + 240 + 220 = 3\,720\ \text{k€}$$
+**Étape 5, finir.** Au mois 8, les robots arrivent en retard et coûtent 40 k€. La réserve a servi à payer $160 + 40 = 200$ k€. Il reste 40 k€, rendus à l'entreprise.
 
-::::
-
-On retrouve exactement l'enveloppe du business case.
-
-**Étape 3 — Mesurer au mois 6 (domaine finances).** Le point donne PV = 2 000 k€, EV = 1 800 k€ et AC = 1 960 k€, d'où SPI = 0,90, CPI ≈ 0,92 et EAC ≈ 3 550 k€.
-
-Mais les 1 960 k€ dépensés comprennent 160 k€ d'imprévus déjà payés sur la réserve : béton (30 k€ au mois 2), automate (70 k€ au mois 4), acier (60 k€ au mois 6). Ces aléas sont survenus sous une forme moins grave que le pire cas du registre.
-
-Sans eux, les travaux ont coûté $1\,960 - 160 = 1\,800$ k€ pour 1 800 k€ de valeur acquise : leur rendement est exactement de 1. Le surcoût est entièrement expliqué par des risques identifiés et financés ; le vrai problème est le **retard**, que le comité traite par un plan de rattrapage du délai.
-
-**Étape 4 — Consommer les réserves en gouvernance (domaine risques).** Au mois 8, le retard des robots coûte encore 40 k€. Chaque consommation correspond à une ligne du registre : le chef de projet la couvre sur la réserve pour imprévus, et la réserve de gestion n'est jamais ouverte.
-
-À la fin, le coût vaut $3\,260 + 200 = 3\,460$ k€, sous la ligne de base de 3 500 k€, et $240 - 200 = 40$ k€ de réserve sont rendus.
-
-```python run
-# Réserves, point de valeur acquise et consommation des imprévus du projet d'usine
-estimate, envelope = 3260, 3720
-risks = {"robots": (0.25, 160), "béton": (0.10, 300), "automate": (0.35, 200),
-         "acier": (0.40, 150), "formation": (0.20, 200)}
-contingency = round(sum(p * impact for p, impact in risks.values()))
-baseline = estimate + contingency
-print(f"réserve pour imprévus = {contingency} k€ ; ligne de base = {baseline} k€")
-print(f"réserve de gestion = {envelope - baseline} k€ ({(envelope - baseline) / baseline:.1%})")
-
-pv, ev, ac = 2000, 1800, 1960
-cpi, spi = ev / ac, ev / pv
-print(f"mois 6 : CPI = {cpi:.2f}, SPI = {spi:.2f}, EAC = {estimate / cpi:.0f} k€")
-
-consumed = {2: 30, 4: 70, 6: 60, 8: 40}
-by_month_6 = sum(v for m, v in consumed.items() if m <= 6)
-print(f"rendement des travaux seuls : {ev / (ac - by_month_6):.2f}")
-total = sum(consumed.values())
-print(f"coût final = {estimate + total} k€ ; réserve rendue = {contingency - total} k€")
-```
-
-![Dessin 5 — Graphe exact : la consommation cumulée de la réserve pour imprévus monte par paliers de 30, 100, 160 et 200 k€ aux mois 2, 4, 6 et 8, sous la ligne du budget de réserve 240 k€ et du plafond total 460 k€ ; 40 k€ rendus en fin de projet](img/pmbok-graphe-reserves.svg)
+![La consommation cumulée de la réserve pour imprévus monte par paliers de 30, 100, 160 et 200 k€ aux mois 2, 4, 6 et 8, sous la ligne du budget de réserve de 240 k€ et du plafond total de 460 k€ ; 40 k€ rendus en fin de projet](img/pmbok-graphe-reserves.svg)
 
 **Sur le graphe.**
 
-- **Escalier bleu.** Chaque marche est un risque identifié qui survient : +30, +70, +60 puis +40 k€, soit 30, 100, 160 et 200 k€ cumulés.
-- **Ligne orange.** Le budget de la réserve, 240 k€ ; l'écart final, $240 - 200 = 40$ k€, est rendu.
-- **Ligne violette.** Le plafond de toutes les réserves, $240 + 220 = 460$ k€, n'est jamais approché.
-- **Interprétation.** Au mois 6, les 160 k€ de la marche expliquent tout l'écart entre AC et EV : le CPI baisse sans que les travaux dérivent.
+- **Escalier bleu.** Chaque marche est un risque de la liste qui est arrivé.
+- **Tirets orange.** La réserve pour imprévus : l'escalier reste dessous.
+- **Interprétation.** Chaque marche porte un nom de la liste. Une marche sans nom serait un ajout caché ou un risque oublié.
 
 # Pièges classiques
 
-> **Piège classique** : appliquer le PMBOK comme une méthode, processus par processus. Un petit projet interne de 80 k€ reçoit toute la panoplie : charte, registres, plans dans chaque domaine, suivi de la valeur acquise.
+> **Piège classique** : remplir tous les documents du guide.
 >
-> Il passe 25 jours de gestion pour 400 jours de travail, soit $25 / (400 + 25) \approx 5{,}9\ \%$ du projet à se documenter, alors que son risque justifierait 2 à 3 %.
+> **Copie fautive.** Un projet de 400 jours de travail produit une charte, sept plans et quatre registres.
 >
-> Détection : le coût de la gestion, en jours, rapporté à la taille et au risque du projet.
+> **Diagnostic.** 25 jours sont passés en documents que personne n'a relus.
+>
+> **Correction.** On garde un document s'il sert à prendre une décision. Pour un petit projet : une charte d'une page et une liste de risques.
 
-> **Piège n°2** : payer des changements de périmètre avec la réserve pour imprévus. La réserve finance des **risques identifiés**, pas des ajouts.
+> **Piège n°2** : payer les demandes du client avec la réserve.
 >
-> Sur un projet qui a absorbé trois demandes du client « sur la réserve », celle-ci est passée de 240 à 60 k€ au mois 5, alors que les risques réellement survenus ne valaient que 60 k€. Le vrai aléa suivant, l'automate à 70 k€, n'a plus trouvé que 60 k€.
+> **Copie fautive.** « Le client veut un convoyeur de plus : on prend sur les imprévus. »
 >
-> Détection : rapprocher chaque consommation de réserve d'une ligne du registre des risques ; une consommation sans risque associé est un changement de périmètre déguisé.
+> **Diagnostic.** Quand le vrai risque arrive, la réserve est vide.
+>
+> **Correction.** À chaque dépense, on écrit quel risque de la liste elle paie. Sans risque, c'est une demande de budget.
 
-> **Piège n°3** : ne piloter que les finances (CPI, SPI) et oublier les six autres domaines. Un projet à CPI 1,02 et SPI 0,98 paraît impeccable.
+> **Piège n°3** : ne regarder que les coûts et les délais.
 >
-> Puis les exploitants, jamais consultés (domaine « parties prenantes »), refusent la mise en service et bloquent la ligne trois semaines : $3 \times 38 = 114$ k€ de perte que les indices ne voyaient pas.
+> **Copie fautive.** « CPI 1,02 et SPI 0,98 : tout va bien. »
 >
-> Détection : un tableau de bord de comité qui ne contient que coût et délai ; chacun des 7 domaines doit y avoir au moins une ligne.
+> **Diagnostic.** Les futurs utilisateurs n'ont jamais été consultés. Ils refusent la ligne, qui s'arrête 3 semaines à 38 k€ : 114 k€ perdus.
+>
+> **Correction.** Le tableau du comité contient une ligne pour chacun des 7 domaines.
+
+> **Piège n°4** : prendre les cinq groupes d'actions pour des phases.
+>
+> **Copie fautive.** « Phase 1 : démarrage. Phase 2 : planification. Phase 3 : exécution. »
+>
+> **Diagnostic.** On ne planifie qu'une fois, avant de connaître les détails. Les phases suivantes n'ont ni plan ni bilan.
+>
+> **Correction.** Les phases portent le nom de leur travail : études, travaux, mise en service. On fait les cinq actions dans chacune.
+
+> **Piège n°5** : lire un SPI de 1 comme une bonne nouvelle en fin de projet.
+>
+> **Copie fautive.** « SPI = 1, donc nous avons fini à l'heure. »
+>
+> **Diagnostic.** À la fin, tout le travail est fait : EV et PV sont égaux, même avec trois mois de retard.
+>
+> **Correction.** En fin de projet, on compare les dates du chemin critique.
 
 # Exercices corrigés
 
 Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
-## Exercice 1 — Lire un point de valeur acquise
+## Exercice 1 — Lire un point d'avancement
 
 **Difficulté : 1/5**
 
-Au point du mois 3 d'un sous-projet de rénovation d'un pont roulant, on relève : PV = 120 k€, EV = 100 k€, AC = 125 k€.
+Au mois 3 de la rénovation d'un pont roulant, on relève PV = 120 k€, EV = 100 k€ et AC = 125 k€.
 
-1. Calculer les écarts CV et SV.
-2. Calculer le CPI et le SPI.
-3. Rédiger en une phrase l'état du projet pour le comité.
+1. Pour combien de k€ de travail prévu n'est pas encore fait ?
+2. De combien le travail fait a-t-il dépassé son budget ?
+3. Calculer le CPI et le SPI.
+4. Écrire une phrase pour le comité.
 
 **Solution**
 
-1. **Écarts.** $\text{CV} = 100 - 125 = -25$ k€ ; $\text{SV} = 100 - 120 = -20$ k€.
+1. $120 - 100 = 20$ k€ de travail en retard.
 
-2. **Indices.** $\text{CPI} = 100/125 = 0{,}80$ ; $\text{SPI} = 100/120 \approx 0{,}83$.
+2. $125 - 100 = 25$ k€ de trop.
 
-3. **Message.** Le projet est en retard et en surcoût : il a produit 20 k€ de travail de moins que prévu, et chaque euro dépensé n'a rapporté que 0,80 € de valeur.
+3. $\text{CPI} = 100/125 = 0{,}80$ et $\text{SPI} = 100/120 \approx 0{,}83$.
 
-::: demonstration
-
-**Données.** PV = 120 k€ ; EV = 100 k€ ; AC = 125 k€.
-
-**On cherche.** CV, SV, CPI et SPI.
-
-**Raisonnement.** Démonstration directe : on applique les définitions du domaine finances.
-
-Les deux écarts, en k€ :
-
-$$\text{CV} = \text{EV} - \text{AC} = -25 \qquad \text{SV} = \text{EV} - \text{PV} = -20$$
-
-Les deux indices :
-
-$$\text{CPI} = \frac{100}{125} = 0{,}80 \qquad \text{SPI} = \frac{100}{120} \approx 0{,}83$$
-
-**Conclusion.** CV = −25 k€ et SV = −20 k€ ; CPI = 0,80 et SPI ≈ 0,83 : le projet est en surcoût et en retard.
-
-:::
-
-```python run
-PV, EV, AC = 120.0, 100.0, 125.0    # k€
-
-
-def fr(value, digits):
-    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
-
-
-print(f"CV = {fr(EV - AC, 0)} k€, SV = {fr(EV - PV, 0)} k€")
-print(f"CPI = {fr(EV / AC, 2)}, SPI = {fr(EV / PV, 2)}")
-```
+4. « Le projet est en retard et trop cher : chaque euro dépensé ne produit que 0,80 € de travail. »
 
 ![Exercice 1, barres exactes du point du mois 3, en k€ : PV 120 en gris, EV 100 en bleu, AC 125 en orange ; écart SV = −20 entre PV et EV, écart CV = −25 entre EV et AC ; CPI = 0,80 et SPI ≈ 0,83](img/pmbok-point-mois-3.svg)
 
 **Sur le graphe.**
 
-- **Barre bleue.** EV, la valeur du travail fait, est la plus basse : tout se mesure par rapport à elle.
-- **Écart SV.** 20 k€ de travail prévu ne sont pas faits : retard.
-- **Écart CV.** Le travail fait a coûté 25 k€ de plus que sa valeur : surcoût.
-- **Interprétation.** Deux indices sous 1 : le comité doit voir les deux, car rattraper le retard coûtera encore plus cher.
+- **Barre bleue.** La valeur acquise : on compare toujours les deux autres à elle.
+- **Flèches rouges.** Les écarts de délai (SV) et de coût (CV), tous deux négatifs.
+- **Interprétation.** Les deux problèmes se gênent : rattraper le retard demande souvent des heures en plus, donc de l'argent.
 
-## Exercice 2 — Chiffrer les réserves d'un atelier d'usinage
+## Exercice 2 — Calculer les réserves
 
 **Difficulté : 2/5**
 
-Un sous-projet d'atelier a une estimation de 2 300 k€. Quatre risques sont identifiés :
+Un atelier d'usinage est estimé à 2 300 k€. Quatre risques sont connus :
 
-- grève des transports : 20 %, 150 k€ ;
-- capteurs défectueux : 30 %, 150 k€ ;
-- retard de l'autorisation d'exploiter : 15 %, 400 k€ ;
-- surcoût de l'énergie : 25 %, 260 k€.
+| Risque | Probabilité | Coût (k€) |
+|---|---|---|
+| Grève des transports | 0,20 | 150 |
+| Capteurs défectueux | 0,30 | 150 |
+| Autorisation d'exploiter en retard | 0,15 | 400 |
+| Hausse du prix de l'énergie | 0,25 | 260 |
 
-La règle de l'entreprise fixe la réserve de gestion à 5 % de la ligne de base.
+La réserve de gestion est fixée à 5 % de la ligne de base.
 
-1. Calculer l'EMV de chaque risque et la réserve pour imprévus.
-2. Calculer la ligne de base, puis le budget total.
-3. Qui décide de quoi, et sur quelle couche ?
+1. Calculer l'EMV de chaque risque, puis la réserve pour imprévus.
+2. Calculer la ligne de base.
+3. Calculer la réserve de gestion et le budget total.
+4. Un capteur défectueux arrête le chantier. Qui paie, et avec quelle réserve ?
 
 **Solution**
 
-1. Les EMV valent 30, 45, 60 et 65 k€ ; la réserve pour imprévus vaut 200 k€.
+1. Les EMV valent $0{,}20 \times 150 = 30$, $0{,}30 \times 150 = 45$, $0{,}15 \times 400 = 60$ et $0{,}25 \times 260 = 65$ k€. La réserve vaut $30 + 45 + 60 + 65 = 200$ k€.
 
-2. La ligne de base vaut 2 500 k€, la réserve de gestion 125 k€, le budget total 2 625 k€.
+2. $2\,300 + 200 = 2\,500$ k€.
 
-3. La réserve pour imprévus (200 k€) est dans la ligne de base : le chef de projet la consomme sur les risques identifiés, sous le contrôle du comité. La réserve de gestion (125 k€) est hors ligne de base : seule la direction l'ouvre, pour un risque inconnu.
+3. $0{,}05 \times 2\,500 = 125$ k€ de réserve de gestion, et $2\,500 + 125 = 2\,625$ k€ en tout.
 
-::: demonstration
+4. Le risque est dans la liste : le chef de projet paie avec la réserve pour imprévus, sans demander à la direction.
 
-**Données.** Estimation 2 300 k€ ; probabilités $p = (0{,}20\,;\,0{,}30\,;\,0{,}15\,;\,0{,}25)$ ; impacts $I = (150\,;\,150\,;\,400\,;\,260)$ k€ ; réserve de gestion égale à 5 % de la ligne de base.
-
-**On cherche.** La réserve pour imprévus, la ligne de base et le budget total.
-
-**Raisonnement.** Démonstration directe : on applique la définition de l'EMV, puis la cascade du budget.
-
-Chaque EMV est le produit de la probabilité par l'impact :
-
-$$0{,}20 \times 150 = 30 \qquad 0{,}30 \times 150 = 45 \qquad 0{,}15 \times 400 = 60 \qquad 0{,}25 \times 260 = 65$$
-
-La réserve pour imprévus est leur somme :
-
-$$30 + 45 + 60 + 65 = 200$$
-
-La ligne de base ajoute la réserve à l'estimation :
-
-$$2\,300 + 200 = 2\,500$$
-
-La réserve de gestion vaut 5 % de la ligne de base :
-
-$$2\,500 \times 0{,}05 = 125$$
-
-Le budget total ajoute la réserve de gestion :
-
-$$2\,500 + 125 = 2\,625$$
-
-**Conclusion.** La réserve pour imprévus vaut 200 k€, la ligne de base 2 500 k€ et le budget total 2 625 k€.
-
-:::
-
-```python run
-estimate, management_rate = 2300, 0.05
-risks = [(0.20, 150), (0.30, 150), (0.15, 400), (0.25, 260)]
-emv = [round(p * impact) for p, impact in risks]
-contingency = sum(emv)
-baseline = estimate + contingency
-management = round(baseline * management_rate)
-print(f"EMV : {emv} ; réserve pour imprévus = {contingency} k€")
-print(f"ligne de base = {baseline} k€ ; réserve de gestion = {management} k€")
-print(f"budget total = {baseline + management} k€")
-```
-
-![Graphe — Exercice 2 : les quatre EMV (30, 45, 60, 65 k€) s'additionnent en une réserve de 200 k€, empilée au-dessus de l'estimation 2 300 k€ et de la réserve de gestion 125 k€, budget total 2 625 k€](img/pmbok-exo1-graphe.svg)
+![Exercice 2 : les quatre EMV (30, 45, 60, 65 k€) s'additionnent en une réserve de 200 k€, empilée au-dessus de l'estimation de 2 300 k€ et sous la réserve de gestion de 125 k€, budget total 2 625 k€](img/pmbok-exo1-graphe.svg)
 
 **Sur le graphe.**
 
-- **Panneau 1.** Les quatre barres d'EMV (30, 45, 60, 65 k€) sont à la même échelle que leur somme, 200 k€.
-- **Panneau 2.** Les couches de réserve paraissent minces face à l'estimation.
-- **Interprétation.** L'aléa nommé pèse $200 / 2\,625 \approx 7{,}6\ \%$ du budget total, l'inconnu $125 / 2\,625 \approx 4{,}8\ \%$.
+- **À gauche.** Les quatre EMV, puis leur somme à la même échelle.
+- **À droite.** Les deux réserves, posées sur l'estimation.
+- **Interprétation.** Les réserves sont petites à côté du budget. C'est pour cela que l'on suit de près ce qui en sort.
 
-## Exercice 3 — Valeur acquise et réserves : le point qui déborde
+## Exercice 3 — Les réserves suffiront-elles ?
 
 **Difficulté : 3/5**
 
-Les travaux d'un sous-projet sont estimés à 900 k€ : c'est le BAC sur lequel on mesure la valeur acquise. S'y ajoutent une réserve pour imprévus de 60 k€ et une réserve de gestion de 45 k€. Au point : PV = 400 k€, EV = 360 k€, AC = 405 k€.
+Des travaux ont un budget (BAC) de 900 k€. S'y ajoutent une réserve pour imprévus de 60 k€ et une réserve de gestion de 45 k€. Au dernier point : PV = 400 k€, EV = 360 k€ et AC = 405 k€.
 
 1. Calculer le CPI et le SPI.
-2. Calculer l'EAC, à CPI constant.
-3. L'EAC tient-il dans le budget total ?
+2. Calculer le coût final estimé si le rendement ne change pas.
+3. Calculer le budget total, puis le comparer à ce coût.
+4. Quelles décisions le comité peut-il prendre ?
 
 **Solution**
 
-1. $\text{CPI} \approx 0{,}89$ et $\text{SPI} = 0{,}90$.
+1. $\text{CPI} = 360/405 \approx 0{,}889$ et $\text{SPI} = 360/400 = 0{,}90$.
 
-2. $\text{EAC} = 1\,012{,}5$ k€.
+2. On garde la fraction pour ne pas arrondir : $\text{EAC} = 900 \times 405/360 = 1\,012{,}5$ k€.
 
-3. Non. Le budget total vaut $900 + 60 + 45 = 1\,005$ k€ : l'EAC le dépasse de 7,5 k€. Les deux réserves réunies (105 k€) ne couvrent pas la dérive prévue de 112,5 k€.
+3. $900 + 60 + 45 = 1\,005$ k€. Le projet dépasserait le budget total de 7,5 k€.
 
-Le comité doit décider d'un plan de rattrapage sur les causes ou d'une réduction du périmètre, pas seulement « puiser dans les réserves ».
+4. Même avec toutes les réserves, l'argent manque. Le comité peut traiter la cause du mauvais rendement, livrer moins, ou ajouter du budget.
 
-::: demonstration
-
-**Données.** $\text{BAC} = 900$, $\text{PV} = 400$, $\text{EV} = 360$, $\text{AC} = 405$ (k€) ; réserves 60 et 45 k€.
-
-**On cherche.** Le CPI, le SPI, l'EAC, et sa position par rapport au budget total.
-
-**Raisonnement.** Démonstration directe : on applique les définitions des indices, puis la prévision à rendement constant.
-
-L'indice de performance des coûts vaut :
-
-$$\text{CPI} = \frac{360}{405} = \frac{8}{9} \approx 0{,}89$$
-
-L'indice de performance des délais vaut :
-
-$$\text{SPI} = \frac{360}{400} = 0{,}90$$
-
-On garde la fraction exacte du CPI pour la prévision :
-
-$$\text{EAC} = \frac{900}{8/9} = \frac{900 \times 9}{8} = 1\,012{,}5$$
-
-Le budget total vaut :
-
-$$900 + 60 + 45 = 1\,005$$
-
-On compare la prévision au budget total :
-
-$$1\,012{,}5 - 1\,005 = 7{,}5 > 0$$
-
-**Conclusion.** Avec $\text{CPI} \approx 0{,}89$ et $\text{SPI} = 0{,}90$, l'EAC vaut 1 012,5 k€ et dépasse le budget total de 1 005 k€ de 7,5 k€ : aucune réserve ne couvre ce reste.
-
-:::
-
-```python run
-bac, contingency, management = 900, 60, 45
-pv, ev, ac = 400, 360, 405
-cpi, spi = ev / ac, ev / pv
-eac = bac / cpi
-total = bac + contingency + management
-print(f"CPI = {cpi:.2f} ; SPI = {spi:.2f}")
-print(f"EAC = {eac:.1f} k€ ; budget total = {total} k€ ; dépassement = {eac - total:.1f} k€")
-```
-
-![Graphe — Exercice 3 : barres PV 400, EV 360 et AC 405 k€ au pointage, et jauge des seuils où l'EAC de 1 012,5 k€ franchit le budget total de 1 005 k€ de 7,5 k€](img/pmbok-exo2-graphe.svg)
+![Exercice 3 : barres PV 400, EV 360 et AC 405 k€ au point d'avancement, et jauge des seuils où l'EAC de 1 012,5 k€ dépasse le budget total de 1 005 k€ de 7,5 k€](img/pmbok-exo2-graphe.svg)
 
 **Sur le graphe.**
 
-- **Panneau 1.** La barre EV (360) est 40 k€ sous PV (SV = −40) et 45 k€ sous AC (CV = −45) : le surcoût domine légèrement le retard.
-- **Panneau 2.** La zone rouge, entre 1 005 et 1 012,5 k€, mesure les 7,5 k€ qu'aucune réserve ne couvre.
-- **Interprétation.** C'est la seule part de la dérive qui exige une décision de périmètre ou de rendement.
+- **À gauche.** Le travail fait (vert) est plus bas que le prévu et que le coût.
+- **À droite.** La zone rouge : 7,5 k€ que rien ne paie.
+- **Interprétation.** 7,5 k€ paraissent peu. Mais ils supposent que les deux réserves sont déjà vides, à moins de la moitié du travail.
 
-## Exercice 4 — Deux EAC et l'effort pour revenir au budget
+## Exercice 4 — Deux prévisions, et un objectif réaliste
 
 **Difficulté : 3/5**
 
-Le sous-projet d'un poste de peinture a un BAC de 600 k€. Au point : PV = 270 k€, EV = 240 k€, AC = 300 k€.
+Un poste de peinture a un budget de 600 k€. Au point : EV = 240 k€ et AC = 300 k€. Une panne de compresseur a fait monter le coût. Le chef de projet affirme qu'elle ne se reproduira pas.
 
-Le dépassement vient d'une panne de compresseur, réparée et qui ne se reproduira pas, selon le chef de projet.
-
-1. Calculer le CPI, puis l'EAC si le rendement actuel se maintient.
-2. Calculer l'EAC si l'écart est accidentel : le reste du travail coûte son budget, $\text{EAC} = \text{AC} + (\text{BAC} - \text{EV})$.
-3. On appelle TCPI le rendement nécessaire sur le travail restant pour finir au BAC : $\text{TCPI} = (\text{BAC} - \text{EV})/(\text{BAC} - \text{AC})$. Le calculer et conclure.
+1. Calculer le CPI, puis le coût final si le rendement ne change pas.
+2. Calculer le coût final si le travail restant coûte exactement son budget : $\text{EAC} = \text{AC} + (\text{BAC} - \text{EV})$.
+3. Pour finir à 600 k€ malgré tout, il faudrait un nouveau rendement sur le travail restant, noté TCPI. C'est le travail restant divisé par l'argent restant. Le calculer.
+4. Le chef de projet promet de finir à 600 k€. Est-ce crédible ?
 
 **Solution**
 
-1. **Rendement constant.** $\text{CPI} = 240/300 = 0{,}80$ ; $\text{EAC} = 600/0{,}80 = 750$ k€.
+1. $\text{CPI} = 240/300 = 0{,}80$ et $\text{EAC} = 600/0{,}80 = 750$ k€.
 
-2. **Écart accidentel.** $\text{EAC} = 300 + (600 - 240) = 660$ k€.
+2. $\text{EAC} = 300 + (600 - 240) = 660$ k€.
 
-3. **TCPI.** $(600 - 240)/(600 - 300) = 360/300 = 1{,}20$ : il faudrait produire 1,20 € de valeur par euro dépensé jusqu'à la fin, alors que l'équipe en produit 0,80. Le BAC de 600 k€ n'est plus tenable ; l'EAC à annoncer est entre 660 et 750 k€, selon que la panne est vraiment isolée.
+3. Il reste 360 k€ de travail et 300 k€ d'argent : $\text{TCPI} = 360/300 = 1{,}20$.
 
-::: demonstration
-
-**Données.** BAC = 600 k€ ; PV = 270 k€ ; EV = 240 k€ ; AC = 300 k€.
-
-**On cherche.** Le CPI, deux EAC et le TCPI.
-
-**Raisonnement.** Démonstration directe : on applique chaque formule ; les deux EAC diffèrent par l'hypothèse sur le travail restant, $\text{BAC} - \text{EV}$.
-
-Indice de coût et EAC à rendement constant :
-
-$$\text{CPI} = \frac{240}{300} = 0{,}80 \qquad \text{EAC}_1 = \frac{600}{0{,}80} = 750$$
-
-Si le reste coûte son budget, on ajoute le travail restant au coût déjà engagé :
-
-$$\text{EAC}_2 = 300 + (600 - 240) = 660$$
-
-Le TCPI rapporte le travail restant au budget restant :
-
-$$\text{TCPI} = \frac{600 - 240}{600 - 300} = 1{,}20$$
-
-**Conclusion.** L'EAC vaut 750 k€ si le rendement reste à 0,80, et 660 k€ si la panne était accidentelle ; tenir le BAC demanderait un rendement de 1,20, une fois et demie l'actuel.
-
-:::
-
-```python run
-BAC, PV, EV, AC = 600.0, 270.0, 240.0, 300.0    # k€
-
-
-def fr(value, digits):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-cpi = EV / AC
-print(f"CPI = {fr(cpi, 2)}")
-print(f"EAC à rendement constant = {fr(BAC / cpi, 0)} k€")
-print(f"EAC si l'écart est accidentel = {fr(AC + (BAC - EV), 0)} k€")
-tcpi = (BAC - EV) / (BAC - AC)
-print(f"TCPI = {fr(tcpi, 2)}, soit {fr(tcpi / cpi, 2)} fois le rendement actuel")
-```
+4. Non. L'équipe produit 0,80 € de travail par euro et devrait passer à 1,20 €. Le guide du GAO considère une promesse comme trop optimiste dès que le TCPI dépasse le CPI de 0,05. On annonce un coût entre 660 et 750 k€.
 
 ![Exercice 4, graphe exact du coût cumulé AC en k€ en fonction de la valeur acquise EV en k€, de 0 à 600 : point actuel EV 240, AC 300 ; droite orange de pente 1 / CPI = 1,25 jusqu'à l'EAC de 750 k€ ; droite violette de pente 1 jusqu'à 660 k€ ; droite verte vers le BAC de 600 k€, pente 1 / TCPI ≈ 0,83 ; diagonale grise AC = EV](img/pmbok-eac-tcpi.svg)
 
 **Sur le graphe.**
 
-- **Droite orange.** Si chaque euro de valeur continue de coûter 1,25 €, on finit à 750 k€.
-- **Droite violette.** Si le reste coûte son budget, on finit à 660 k€.
-- **Droite verte.** Revenir à 600 k€ demande une pente de 0,83 : faire mieux que le budget sur tout le reste du projet.
-- **Interprétation.** Un TCPI au-dessus de 1,1 signale en pratique un BAC à réviser, pas un effort à demander à l'équipe.
+- **Droite orange.** Chaque euro de travail continue de coûter 1,25 €.
+- **Droite violette.** La panne était unique : le reste coûte son prix.
+- **Droite verte.** Elle monte moins vite que tout ce que l'équipe a montré jusqu'ici.
+- **Interprétation.** Le choix entre 660 et 750 k€ dépend d'une question à vérifier sur place : le compresseur est-il vraiment réparé ?
 
-## Exercice 5 — Quand un risque se produit : remettre la réserve à jour
+## Exercice 5 — Un risque est arrivé : que vaut encore la réserve ?
 
 **Difficulté : 4/5**
 
-On reprend l'atelier d'usinage de l'exercice 2 : estimation 2 300 k€, réserve pour imprévus de 200 k€ (EMV des quatre risques), réserve de gestion de 5 % de la ligne de base.
+On reprend l'atelier de l'exercice 2 : réserve pour imprévus de 200 k€, réserve de gestion de 125 k€. À mi-projet :
 
-À mi-projet :
+- la grève a eu lieu et a coûté 150 k€ ;
+- les capteurs reçus sont conformes : ce risque a disparu ;
+- les deux autres risques n'ont pas changé.
 
-- la grève des transports (20 %, 150 k€) s'est produite et a coûté 150 k€ ;
-- le risque des capteurs défectueux (30 %, 150 k€) est clos : le lot reçu est conforme ;
-- les deux autres risques sont inchangés : autorisation d'exploiter (15 %, 400 k€) et énergie (25 %, 260 k€).
-
-1. Calculer la réserve pour imprévus restante.
-2. Calculer l'EMV des risques encore ouverts et le déficit de couverture.
-3. Qui doit combler ce déficit, et avec quelle réserve ? Que reste-t-il ensuite en réserve de gestion ?
+1. Calculer ce qui reste dans la réserve pour imprévus.
+2. Calculer la somme des EMV des risques encore possibles.
+3. Combien manque-t-il ?
+4. Qui peut combler ce manque ? Que reste-t-il alors à la direction ?
+5. La réserve de départ était-elle mal calculée ?
 
 **Solution**
 
-1. **Réserve restante.** $200 - 150 = 50$ k€ : la grève a consommé cinq fois son EMV de 30 k€.
+1. $200 - 150 = 50$ k€.
 
-2. **Risques ouverts.** $0{,}15 \times 400 + 0{,}25 \times 260 = 60 + 65 = 125$ k€. Déficit : $125 - 50 = 75$ k€. Les 45 k€ du risque capteurs, clos, ne reviennent pas : ils ont servi à payer la grève.
+2. $60 + 65 = 125$ k€.
 
-3. **Gouvernance.** La réserve de gestion vaut $5 \% \times 2\,500 = 125$ k€. Le chef de projet ne peut pas l'ouvrir : il présente le déficit au comité, et la direction décide d'y prendre 75 k€, ce qui lui laisse 50 k€ pour les risques inconnus.
+3. $125 - 50 = 75$ k€.
 
-::: demonstration
+4. La direction, avec la réserve de gestion : il lui reste $125 - 75 = 50$ k€.
 
-**Données.** Réserve pour imprévus 200 k€ ; grève survenue, 150 k€ ; risques ouverts (0,15 ; 400) et (0,25 ; 260) ; ligne de base $2\,300 + 200 = 2\,500$ k€ ; réserve de gestion 5 %.
+5. Non. L'EMV de la grève était de 30 k€, mais une grève coûte 0 ou 150 k€. Une réserve calculée avec des moyennes ne suffit pas à tous les coups. L'exercice 7 calcule sa probabilité de suffire.
 
-**On cherche.** La réserve restante, l'EMV ouvert, le déficit et la réserve de gestion restante.
-
-**Raisonnement.** Démonstration directe : la réserve pour imprévus est un pot commun ; on y retire le coût réel des risques survenus, et on la compare à l'EMV des risques encore ouverts.
-
-Réserve restante, puis EMV des risques ouverts :
-
-$$200 - 150 = 50 \qquad 0{,}15 \times 400 + 0{,}25 \times 260 = 125$$
-
-Déficit à couvrir et réserve de gestion :
-
-$$125 - 50 = 75 \qquad 0{,}05 \times 2\,500 = 125$$
-
-Après l'ouverture de 75 k€ par la direction, il reste $125 - 75 = 50$ k€ en réserve de gestion.
-
-**Conclusion.** Il reste 50 k€ pour 125 k€ de risques ouverts : la direction doit ouvrir 75 k€ de la réserve de gestion, qui tombe à 50 k€.
-
-:::
-
-```python run
-INITIAL_RESERVE = 200.0      # k€, somme des quatre EMV
-STRIKE_COST = 150.0          # k€, risque survenu
-OPEN_RISKS = [(0.15, 400.0), (0.25, 260.0)]
-ESTIMATE = 2300.0            # k€
-MANAGEMENT_RATE = 0.05
-
-
-def fr(value, digits):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-left = INITIAL_RESERVE - STRIKE_COST
-open_emv = sum(p * impact for p, impact in OPEN_RISKS)
-gap = open_emv - left
-management = MANAGEMENT_RATE * (ESTIMATE + INITIAL_RESERVE)
-print(f"réserve pour imprévus restante : {fr(left, 0)} k€")
-print(f"EMV des risques ouverts : {fr(open_emv, 0)} k€, déficit : {fr(gap, 0)} k€")
-print(f"réserve de gestion : {fr(management, 0)} k€, "
-      f"reste après ouverture : {fr(management - gap, 0)} k€")
-```
-
-![Exercice 5, barres exactes en k€ : au départ, réserve pour imprévus 200 = 30 + 45 + 60 + 65 ; à mi-projet, 150 consommés par la grève, 50 restants contre 125 d'EMV ouvert (60 + 65), déficit de 75 en rouge ; réserve de gestion 125, dont 75 ouverts par la direction et 50 restants](img/pmbok-reserve-mi-projet.svg)
+![Exercice 5, barres exactes en k€ : au départ, réserve pour imprévus 200 = 30 + 45 + 60 + 65 ; à mi-projet, 150 consommés par la grève, 50 restants contre 125 d'EMV ouverte (60 + 65), déficit de 75 en rouge ; réserve de gestion 125, dont 75 ouverts par la direction et 50 restants](img/pmbok-reserve-mi-projet.svg)
 
 **Sur le graphe.**
 
-- **Première barre.** Les quatre EMV empilés font les 200 k€ de départ.
-- **Deuxième barre.** La grève en a pris 150 : il ne reste que 50 k€ face à 125 k€ de risques ouverts.
-- **Troisième barre.** La réserve de gestion comble les 75 k€ manquants, sur décision de la direction.
-- **Interprétation.** Une réserve calculée par EMV n'est juste qu'en moyenne : un seul risque survenu peut la vider.
+- **Barre du milieu.** La grève a pris les trois quarts de la réserve.
+- **Barre de droite.** Les risques encore possibles dépassent ce qui reste.
+- **Interprétation.** On refait ce calcul à chaque risque qui arrive ou qui disparaît. Attendre, c'est demander l'argent trop tard.
 
-## Exercice 6 — La réserve presque vide à trois mois de la fin
+## Exercice 6 — Trois mois avant la fin, la réserve est presque vide
 
 **Difficulté : 4/5**
 
-Un sous-projet d'intégration est à 3 mois de la fin. Sa réserve pour imprévus ne vaut plus que 60 k€. Deux risques restent : le retard du robot de soudage (35 %, 200 k€) et la requalification des essais (15 %, 100 k€). La réserve de gestion reste disponible, mais son ouverture relève de la direction.
+Il reste 60 k€ de réserve pour imprévus et deux risques :
 
-Trois options :
+- le robot de soudage en retard : probabilité 0,35, coût 200 k€ ;
+- des essais à refaire : probabilité 0,15, coût 100 k€.
 
-- **A**, ne rien faire ;
-- **B**, acheter le robot à l'avance avec une pénalité de retard au contrat : 45 k€ payés sur la réserve pour imprévus, qui font passer la probabilité du retard de 35 % à 5 % ;
-- **C**, reporter la cellule de soudage 2 : 180 k€ de périmètre en moins, plus de risque robot, et une capacité de 46 600 unités par an au lieu de 48 300.
+Trois options sont possibles :
 
-1. Calculer l'EMV des risques restants et le déficit de couverture sans action.
-2. Calculer la dépense attendue de chaque option.
-3. Quelle option retenir, et qui doit la décider ?
+- **A.** Ne rien faire.
+- **B.** Commander le robot tout de suite, avec une pénalité de retard au contrat. Cela coûte 45 k€ et fait passer la probabilité du retard à 0,05.
+- **C.** Ne pas installer la deuxième cellule de soudage. Le risque du robot disparaît, mais l'usine produira 46 600 unités par an au lieu de 48 300.
 
-![Dessin — Exercice 6 : réserve restante 60 k€, risques résiduels 70 + 15 = 85 k€, et les trois options A (85 k€ attendus), B (70 k€ attendus, décision retenue) et C (15 k€ mais −180 k€ de périmètre)](img/pmbok-exo3-decision.svg)
+1. Calculer la dépense moyenne attendue de chaque option.
+2. Pour A et B, calculer la somme des EMV restantes et la comparer à la réserve qui reste.
+3. Quelle option choisir ?
+4. Le client accepterait l'option C contre une baisse de prix de 40 k€. Faut-il changer d'avis ?
+
+![Exercice 6 : réserve restante 60 k€, risques restants 70 + 15 = 85 k€, et les trois options A (85 k€ attendus), B (70 k€ attendus, décision retenue) et C (15 k€ mais moins de production)](img/pmbok-exo3-decision.svg)
 
 **Solution**
 
-1. Les risques restants valent 85 k€ d'EMV, pour 60 k€ de réserve : il manque 25 k€, qu'il faudrait demander sur la réserve de gestion.
+1. On ajoute la dépense certaine et les EMV, en k€ :
 
-2. A : 85 k€ attendus. B : 70 k€ attendus, dont 10 k€ seulement au-delà de la réserve. C : 15 k€ attendus, mais 180 k€ de périmètre en moins et une capacité ramenée de +15 % à environ +11 %.
+| Option | Dépense certaine | EMV du robot | EMV des essais | Total |
+|---|---|---|---|---|
+| A | 0 | $0{,}35 \times 200 = 70$ | $0{,}15 \times 100 = 15$ | 85 |
+| B | 45 | $0{,}05 \times 200 = 10$ | 15 | 70 |
+| C | 0 | 0 | 15 | 15 |
 
-3. **Option B**, que le chef de projet fait valider au comité dès maintenant. C'est la seule qui réduit la dépense attendue **et** le recours à la réserve de gestion, sans toucher au périmètre.
+2. Pour A : 85 k€ de risques pour 60 k€ de réserve, il manque 25 k€. Pour B : $10 + 15 = 25$ k€ de risques pour $60 - 45 = 15$ k€ de réserve, il manque 10 k€.
 
-C paraît la moins chère, mais elle détruit de la valeur livrée. A n'est pas une option : elle renvoie la décision à la direction, en fin de projet, sous pression.
+3. **B.** Elle coûte moins que A en moyenne et garde ce qui a été promis. C paraît la moins chère parce que l'on n'a pas compté ce que le client perd.
 
-::: demonstration
-
-**Données.** Réserve restante 60 k€ ; risque robot $p = 0{,}35$, $I = 200$ k€ ; risque essais $p = 0{,}15$, $I = 100$ k€ ; option B : coût 45 k€, probabilité du retard ramenée à 0,05.
-
-**On cherche.** La dépense attendue de A et de B, et la part qui dépasse la réserve.
-
-**Raisonnement.** Raisonnement par disjonction de cas : on calcule la dépense attendue pour chaque option.
-
-Option A : la dépense attendue est la somme des EMV.
-
-$$0{,}35 \times 200 + 0{,}15 \times 100 = 70 + 15 = 85$$
-
-Le déficit de A par rapport à la réserve vaut :
-
-$$85 - 60 = 25$$
-
-Option B : le risque robot devient $0{,}05 \times 200 = 10$, et l'on ajoute le coût de l'atténuation.
-
-$$45 + 10 + 15 = 70$$
-
-Après l'atténuation, il reste $60 - 45 = 15$ k€ de réserve, face à 25 k€ d'EMV :
-
-$$25 - 15 = 10$$
-
-**Conclusion.** B coûte 70 k€ attendus contre 85 k€ pour A, et ne laisse que 10 k€ à demander à la direction contre 25 k€ : B est meilleure que A sur les deux critères.
-
-:::
-
-```python run
-reserve = 60
-robot, tests = (0.35, 200), (0.15, 100)
-emv_a = robot[0] * robot[1] + tests[0] * tests[1]
-emv_b = 0.05 * robot[1] + tests[0] * tests[1]
-spend_b = 45 + emv_b
-print(f"A : dépense attendue {emv_a:.0f} k€, au-delà de la réserve {emv_a - reserve:.0f} k€")
-print(f"B : dépense attendue {spend_b:.0f} k€, au-delà de la réserve {emv_b - (reserve - 45):.0f} k€")
-print(f"C : dépense attendue {tests[0] * tests[1]:.0f} k€, capacité {46600 / 42000 - 1:.0%} au lieu de 15 %")
-```
+4. C coûterait alors $15 + 40 = 55$ k€, contre 70 pour B. Oui, C devient la meilleure, si le client signe cette baisse de prix et accepte la production réduite.
 
 **Sur le schéma.**
 
-- **Carte A.** 85 k€ attendus, dont 25 k€ à demander en fin de projet.
-- **Carte B.** $45 + 25 = 70$ k€ attendus, avec le badge de décision.
-- **Carte C.** Le chiffre le plus bas, 15 k€, mais 46 600 unités par an au lieu de 48 300.
-- **Interprétation.** La décision se lit sur deux axes à la fois, dépense attendue et périmètre livré, jamais sur un seul chiffre.
+- **Carte C.** Le plus petit nombre, avec une ligne de plus : ce qui n'est pas livré.
+- **Carte B.** Elle dépense 45 k€ certains pour éviter 60 k€ de risque moyen.
+- **Interprétation.** Comparer des coûts n'a de sens que si les options livrent la même chose, ou si l'on chiffre la différence.
 
-## Exercice 7 — La réserve de 200 k€ nous couvre-t-elle ? (exercice pivot : loi du coût des risques)
+## Exercice 7 — Quelle chance a-t-on de ne pas dépasser la réserve ? (exercice pivot : probabilités)
 
 **Difficulté : 5/5**
 
-On reprend les quatre risques de l'atelier d'usinage de l'exercice 2, supposés indépendants : grève (20 %, 150 k€), capteurs (30 %, 150 k€), autorisation d'exploiter (15 %, 400 k€), énergie (25 %, 260 k€). La réserve pour imprévus vaut la somme des EMV, 200 k€ ; la réserve de gestion, 125 k€.
+On reprend les quatre risques de l'exercice 2. Chacun arrive ou non, sans influence des autres. La réserve pour imprévus vaut 200 k€ et la réserve de gestion 125 k€.
 
-Le directeur demande : « Avec ces deux réserves, quelle est la probabilité de ne pas les dépasser ? »
+1. Calculer la probabilité qu'aucun risque n'arrive.
+2. Trouver les combinaisons de risques qui coûtent au plus 200 k€, puis calculer la probabilité de ne pas dépasser la première réserve.
+3. Même question avec les deux réserves réunies, 325 k€.
+4. Une étude de sol coûte 20 k€, pris sur la réserve de gestion. Elle ramène la probabilité du risque d'autorisation de 0,15 à 0,05. Refaire le calcul de la question 3.
+5. Faut-il payer cette étude ?
 
-1. Calculer la probabilité qu'aucun risque ne survienne, puis celle que le coût total des risques soit d'au plus 200 k€.
-2. Calculer la probabilité que le coût total tienne dans les deux réserves, 325 k€.
-3. Une étude de sol anticipée, à 20 k€ payés sur la réserve de gestion, ramène la probabilité du risque d'autorisation de 15 % à 5 %. Calculer la nouvelle probabilité de tenir dans les réserves, et conclure.
+![Exercice 7 : les quatre risques de l'atelier, barres de leur coût en k€ (150, 150, 400, 260) avec leur probabilité (20 %, 30 %, 15 %, 25 %) et leur EMV (30, 45, 60, 65) ; réserve pour imprévus 200 k€, réserve de gestion 125 k€ ; le risque d'autorisation, 400 k€, dépasse à lui seul les deux réserves](img/pmbok-registre-risques.svg)
 
-![Exercice 7 : registre des quatre risques de l'atelier, barres de leur impact en k€ (150, 150, 400, 260) avec leur probabilité (20 %, 30 %, 15 %, 25 %) et leur EMV (30, 45, 60, 65) ; réserve pour imprévus 200 k€, réserve de gestion 125 k€ ; le risque d'autorisation, 400 k€, dépasse à lui seul les deux réserves](img/pmbok-registre-risques.svg)
-
-**Rappel.** [Probabilités conditionnelles et loi binomiale](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : si des événements sont indépendants, la probabilité qu'ils se produisent tous est le produit de leurs probabilités, et l'événement contraire de $A$ a la probabilité $1 - P(A)$.
-
-**Rappel.** [Cycle de vie](cycle-de-vie.md) : le coût espéré d'une option est son coût certain plus la probabilité de l'aléa multipliée par son coût ; c'est une moyenne, pas une garantie.
+**Rappel.** [Probabilités conditionnelles et loi binomiale](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : quand des événements n'ont pas d'influence entre eux, la probabilité qu'ils arrivent tous est le produit de leurs probabilités. Un risque de probabilité $p$ n'arrive pas avec la probabilité $1 - p$.
 
 **Solution**
 
-1. **Au plus 200 k€.** Aucun risque : $0{,}8 \times 0{,}7 \times 0{,}85 \times 0{,}75 \approx 0{,}357$. Grève seule : $0{,}2 \times 0{,}7 \times 0{,}85 \times 0{,}75 \approx 0{,}089$. Capteurs seuls : $0{,}8 \times 0{,}3 \times 0{,}85 \times 0{,}75 = 0{,}153$. Toute autre combinaison dépasse 200 k€ : $P(\text{coût} \leq 200) \approx 0{,}599$.
+1. $0{,}8 \times 0{,}7 \times 0{,}85 \times 0{,}75 = 0{,}357$.
 
-2. **Au plus 325 k€.** On ajoute l'énergie seule, 260 k€ (probabilité 0,119), et la grève avec les capteurs, 300 k€ (0,038) : $P(\text{coût} \leq 325) \approx 0{,}7565$.
+2. et 3. On écrit les combinaisons dans l'ordre de leur coût. Pour chacune, on multiplie $p$ si le risque arrive, $1 - p$ sinon :
 
-3. **Étude de sol.** Avec 5 %, les mêmes combinaisons pèsent davantage : $P(\text{coût} \leq 305) \approx 0{,}8455$, avec une réserve de gestion ramenée à 105 k€. L'étude coûte 20 k€ et fait gagner 9 points de couverture.
+| Ce qui arrive | Coût (k€) | Calcul | Probabilité |
+|---|---|---|---|
+| rien | 0 | $0{,}8 \times 0{,}7 \times 0{,}85 \times 0{,}75$ | 0,357 |
+| la grève | 150 | $0{,}2 \times 0{,}7 \times 0{,}85 \times 0{,}75$ | 0,089 |
+| les capteurs | 150 | $0{,}8 \times 0{,}3 \times 0{,}85 \times 0{,}75$ | 0,153 |
+| l'énergie | 260 | $0{,}8 \times 0{,}7 \times 0{,}85 \times 0{,}25$ | 0,119 |
+| la grève et les capteurs | 300 | $0{,}2 \times 0{,}3 \times 0{,}85 \times 0{,}75$ | 0,038 |
 
-**Décision : les deux réserves ne couvrent les risques que 3 fois sur 4, car le risque d'autorisation les dépasse à lui seul. On finance l'étude de sol sur la réserve de gestion (couverture 85 %), plutôt que de porter la réserve pour imprévus aux 410 k€ d'une couverture à 90 %.**
+   Toutes les autres combinaisons dépassent 325 k€.
 
-::: demonstration
+   - Avec 200 k€ : les trois premières lignes, soit environ **0,599**.
+   - Avec 325 k€ : les cinq lignes, soit environ **0,757**.
 
-**Données.** Quatre risques indépendants $(p_i, I_i)$ : (0,2 ; 150), (0,3 ; 150), (0,15 ; 400), (0,25 ; 260) ; réserves 200 et 125 k€ ; étude de sol 20 k€, $p_3$ ramené à 0,05.
+4. Les deux réserves ne valent plus que $325 - 20 = 305$ k€. Les cinq combinaisons tiennent encore. Dans chacune, 0,85 devient 0,95. La probabilité est donc multipliée par $0{,}95/0{,}85$ et vaut environ **0,846**.
 
-**On cherche.** $P(\text{coût} \leq 200)$, $P(\text{coût} \leq 325)$, puis $P(\text{coût} \leq 305)$ après l'étude.
+5. **Oui.** L'étude coûte 20 k€. Elle réduit l'EMV du risque de $0{,}15 \times 400 = 60$ à $0{,}05 \times 400 = 20$ k€, soit 40 k€ de gagnés en moyenne. La probabilité de tenir passe de 76 à 85 %.
 
-**Raisonnement.** Démonstration directe : on énumère les combinaisons de risques dont le coût reste sous le seuil ; chacune a pour probabilité le produit des $p_i$ des risques survenus et des $1 - p_i$ des autres, par indépendance ; on additionne ces combinaisons, qui sont incompatibles.
-
-Combinaisons d'au plus 200 k€ : aucun risque, la grève seule ou les capteurs seuls.
-
-$$P(\text{coût} \leq 200) = 0{,}357 + 0{,}089\,25 + 0{,}153 = 0{,}599\,25$$
-
-Entre 200 et 325 k€, deux combinaisons s'ajoutent : l'énergie seule (260 k€) et la grève avec les capteurs (300 k€).
-
-$$0{,}8 \times 0{,}7 \times 0{,}85 \times 0{,}25 = 0{,}119 \qquad 0{,}2 \times 0{,}3 \times 0{,}85 \times 0{,}75 = 0{,}038\,25$$
-
-D'où $P(\text{coût} \leq 325) = 0{,}599\,25 + 0{,}119 + 0{,}038\,25 = 0{,}756\,5$. Avec $p_3 = 0{,}05$, le facteur 0,85 devient 0,95 dans les cinq combinaisons, qui sont les seules sous 305 k€ :
-
-$$P(\text{coût} \leq 305) = 0{,}756\,5 \times \frac{0{,}95}{0{,}85} \approx 0{,}845\,5$$
-
-**Conclusion.** Les deux réserves couvrent le coût des risques avec une probabilité de 0,7565 ; l'étude de sol la porte à 0,8455, pour 20 k€.
-
-:::
+Avec plus de risques, il y a trop de combinaisons pour un tableau. Ce programme les essaie toutes. Changez les risques, ou cherchez la réserve qui suffit 9 fois sur 10 :
 
 ```python run
 from itertools import product
 
-RISKS = [(0.20, 150), (0.30, 150), (0.15, 400), (0.25, 260)]   # (p, k€)
-CONTINGENCY, MANAGEMENT = 200, 125     # k€
-STUDY_COST, MITIGATED_P = 20, 0.05
-RESERVE_90 = 410                       # k€, plus petit montant couvert à 90 %
+risks = [(0.20, 150), (0.30, 150), (0.15, 400), (0.25, 260)]
 
 
-def fr(value, digits):
-    return f"{value:.{digits}f}".replace(".", ",")
-
-
-def coverage(risks, budget):
-    """Probability that the total cost of independent risks stays within budget."""
-    total = 0.0
-    for outcome in product([False, True], repeat=len(risks)):
-        probability, cost = 1.0, 0
-        for (p, impact), happens in zip(risks, outcome):
-            probability *= p if happens else 1 - p
+def chance(risks, reserve):
+    total = 0
+    for events in product([True, False], repeat=len(risks)):
+        weight, cost = 1, 0
+        for (p, impact), happens in zip(risks, events):
+            weight *= p if happens else 1 - p
             cost += impact if happens else 0
-        total += probability if cost <= budget else 0.0
+        if cost <= reserve:
+            total += weight
     return total
 
 
-print(f"EMV totale : {fr(sum(p * i for p, i in RISKS), 0)} k€")
-print(f"P(coût <= {CONTINGENCY}) = {fr(coverage(RISKS, CONTINGENCY), 4)}")
-both = CONTINGENCY + MANAGEMENT
-print(f"P(coût <= {both}) = {fr(round(coverage(RISKS, both), 6), 4)}")
-mitigated = [RISKS[0], RISKS[1], (MITIGATED_P, RISKS[2][1]), RISKS[3]]
-budget = both - STUDY_COST
-print(f"avec l'étude : P(coût <= {budget}) = {fr(round(coverage(mitigated, budget), 6), 4)}")
-print(f"réserve pour couvrir 90 % sans étude : {RESERVE_90} k€, "
-      f"P = {fr(coverage(RISKS, RESERVE_90), 3)}")
+for reserve in (200, 325):
+    print(f"{reserve} k€ : {100 * chance(risks, reserve):.0f} %")
+risks[2] = (0.05, 400)                 # après l'étude de sol
+print(f"305 k€ avec l'étude : {100 * chance(risks, 305):.0f} %")
 ```
 
 ![Exercice 7, graphe exact en escalier de la probabilité que le coût total des risques reste sous un montant donné, de 0 à 1 000 k€ : sans étude en bleu, 0,357 à 0, 0,599 à 150, 0,718 à 260, 0,757 à 300, 0,900 à 410 ; avec l'étude en vert, 0,670 à 150 et 0,846 à 300 ; tirets orange à 200 k€ (réserve pour imprévus) et à 325 k€ (deux réserves)](img/pmbok-couverture-reserves.svg)
 
 **Sur le graphe.**
 
-- **Escalier bleu.** À 200 k€, la courbe est à 0,599 ; à 325 k€, à 0,757 : la réserve calculée par EMV couvre à peine plus d'une fois sur deux.
-- **Marche à 400 k€.** Le risque d'autorisation fait monter la courbe tard : c'est lui qui retient la couverture.
-- **Escalier vert.** Avec l'étude de sol, la courbe passe à 0,846 dès 300 k€.
-- **Interprétation.** L'EMV dimensionne une réserve en moyenne ; pour savoir si elle protège, il faut la loi du coût total, et elle désigne le risque à traiter en premier.
+- **Escalier bleu, à 200 k€.** La réserve calculée avec les EMV suffit 6 fois sur 10.
+- **Escalier bleu, à 410 k€.** Il faudrait plus du double pour suffire 9 fois sur 10.
+- **Escalier vert.** Avec l'étude de sol, il est plus haut partout.
+- **Interprétation.** Réduire le plus gros risque coûte moins cher que grossir la réserve.
 
 # Ce qu'il faut retenir
 
-- Le PMBOK est un référentiel de connaissances, pas une méthode : on y pioche, on ne l'applique pas de bout en bout.
+## Cinq questions pour vérifier
 
-  - $\boldsymbol{\text{PMBOK} \ne \text{méthode} : \text{vocabulaire, domaines, outils}}$
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- Les 5 domaines de focalisation (anciens groupes de processus) se déroulent à chaque phase du cycle de vie ; ils ne sont pas les phases elles-mêmes.
+1. « Les cinq domaines de focalisation du PMBOK sont les cinq phases d'un projet. » Vrai ou faux ? Justifiez par une phrase.
+2. Citez au moins cinq des sept domaines de performance.
+3. EV = 90 k€, AC = 100 k€ et PV = 80 k€. Le projet est-il trop cher ? Est-il en retard ?
+4. Un risque a une probabilité de 0,2 et coûterait 50 k€. Un autre a une probabilité de 0,1 et coûterait 300 k€. Calculez la réserve pour imprévus.
+5. Le client demande une machine de plus. Le chef de projet peut-il la payer avec la réserve pour imprévus ?
 
-  - $\boldsymbol{5 \text{ focalisations} \times \text{chaque phase}}$
+**Solution**
 
-- Chaque risque identifié est chiffré par sa valeur monétaire espérée, et leur somme finance la réserve pour imprévus.
+1. **Faux : on refait les cinq dans chaque phase.** À revoir : [Cinq groupes d'actions](#cinq-groupes-d-actions-a-chaque-phase).
+2. **Gouvernance, périmètre, échéancier, finances, parties prenantes, ressources, risques.** À revoir : [Sept choses à regarder](#sept-choses-a-regarder-tout-le-temps).
+3. **Trop cher, mais en avance.** $\text{CPI} = 90/100 = 0{,}9$ est sous 1, et $\text{SPI} = 90/80 = 1{,}125$ est au-dessus. À revoir : [Règle 1](#regle-1-mesurer-le-travail-fait-pas-l-argent-depense).
+4. **40 k€.** $0{,}2 \times 50 + 0{,}1 \times 300 = 10 + 30 = 40$. À revoir : [Règle 2](#regle-2-donner-un-prix-a-chaque-risque).
+5. **Non.** Une machine de plus est un ajout : il faut un nouveau budget. À revoir : [Règle 3](#regle-3-separer-deux-reserves).
 
-  - $\boldsymbol{\text{EMV}_i = p_i \times I_i}$
-- La cascade du budget sépare ce que le chef de projet consomme (ligne de base) de ce que la direction ouvre (réserve de gestion).
+## L'essentiel
 
-  - $\boldsymbol{\text{ligne de base} = \text{estimation} + \sum \text{EMV}_i}$
-
-  - $\boldsymbol{\text{budget total} = \text{ligne de base} + \text{réserve de gestion}}$
-
-- Le domaine finances reprend les trois courbes de la valeur acquise : PV, EV, AC, et les indices qui en dérivent.
-
-  - $\boldsymbol{\text{CPI} = \text{EV} / \text{AC}} \qquad \boldsymbol{\text{SPI} = \text{EV} / \text{PV}}$
-
-- Un CPI sain ne garantit rien sur les six autres domaines : la gouvernance regarde les sept (PMBOK, 8e édition).
-
-  - $\boldsymbol{7 \text{ domaines} : \text{gouvernance} \to \text{risques}}$
-
-- Actifs de processus et facteurs d'environnement distinguent ce que l'entreprise possède de ce qu'elle subit.
-
-  - $\boldsymbol{\text{APO} : \text{on les choisit} \quad \text{FEP} : \text{on les encadre}}$
+- Le PMBOK est un livre de référence : on y choisit des outils.
+- On refait les cinq groupes d'actions à chaque phase, et on surveille les sept domaines tout le temps.
+- Le travail fait se compare au coût et au prévu :
+  - $\boldsymbol{\text{CPI} = \dfrac{\text{EV}}{\text{AC}}}$
+  - $\boldsymbol{\text{SPI} = \dfrac{\text{EV}}{\text{PV}}}$
+- Si le rendement ne change pas, le coût final est :
+  - $\boldsymbol{\text{EAC} = \dfrac{\text{BAC}}{\text{CPI}}}$
+- Un risque connu a un prix moyen :
+  - $\boldsymbol{\text{EMV} = p \times I}$
+- La réserve pour imprévus paie les risques de la liste. La réserve de gestion appartient à la direction.
+- Une réserve faite de moyennes ne suffit pas à tous les coups.
+- Image mentale : la trousse de secours d'une voiture. On ne l'utilise pas à chaque trajet, mais on vérifie qu'elle est complète avant de partir.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Situer PMBOK, PRINCE2 et Scrum | Référentiel / méthode / cadre | Ce que la méthode représente |
-| Organiser le travail d'une phase | 5 domaines de focalisation déroulés à chaque phase | Les 5 domaines de focalisation |
-| Auditer la santé d'un projet | Les 7 domaines de performance, un chiffre chacun | Les 7 domaines de performance |
-| Mesurer l'avancement objectivement | PV, EV, AC ; CPI = EV/AC, SPI = EV/PV | Domaine finances |
-| Chiffrer un risque | EMV = probabilité × impact | Domaine risques |
-| Bâtir le budget en cascade | Base = estimation + Σ EMV ; total = base + réserve de gestion | Domaine risques |
-| Savoir qui peut dépenser quoi | Imprévus : chef de projet ; gestion : direction | Dessin 3 |
-| Distinguer possédé et subi | APO (gabarits, leçons) vs FEP (taux, réglementation) | APO et FEP |
-| Préparer la consolidation portefeuille | CPI, SPI, EAC, réserves au format commun | Le lien dans le fil rouge |
-| Décider quand la réserve s'épuise | Dépense attendue par option, EMV résiduel, gouvernance | Exercice 6 |
-| Lire un point de valeur acquise | CV = EV − AC, SV = EV − PV, CPI, SPI | Exercice 1 |
-| Choisir l'EAC à annoncer | BAC/CPI si le rendement dure, AC + (BAC − EV) si l'écart est accidentel ; TCPI | Exercice 4 |
-| Remettre la réserve à jour après un risque survenu | réserve restante face à l'EMV des risques ouverts ; déficit à la direction | Exercice 5 |
-| Savoir si les réserves protègent | loi du coût total des risques indépendants, P(coût ≤ réserve) | Exercice 7 |
+| Vérifier que rien n'est oublié | une question pour chacun des 7 domaines | Sept choses à regarder |
+| Bien commencer une phase | charte : responsable, objectif, droit de dépenser | Cinq groupes d'actions |
+| Savoir si le projet est trop cher | CPI = travail fait ÷ coût réel ; sous 1, trop cher | Règle 1 |
+| Savoir s'il est en retard | SPI = travail fait ÷ travail prévu ; sous 1, en retard ; inutile en fin de projet | Règle 1 |
+| Prévoir le coût final | budget ÷ CPI si rien ne change ; coût réel + travail restant si le problème est réglé | Exercice 4 |
+| Juger une promesse de rattrapage | TCPI = travail restant ÷ argent restant, comparé au CPI | Exercice 4 |
+| Calculer la réserve pour imprévus | additionner probabilité × coût de chaque risque connu | Règle 2 |
+| Construire le budget | estimation + imprévus = ligne de base ; + réserve de gestion = total | Règle 3 |
+| Savoir qui paie | risque de la liste : chef de projet ; inconnu : direction ; ajout : nouveau budget | Règle 3 |
+| Mettre la réserve à jour | réserve restante − EMV des risques encore possibles | Exercice 5 |
+| Comparer des options | dépense certaine + EMV restantes, à livraison égale | Exercice 6 |
+| Savoir si la réserve suffira | additionner les probabilités des combinaisons qui tiennent dedans | Exercice 7 |
 
 # Ressources et liens
 
-- [Rechercher : PMBOK 8e édition, domaines de performance](https://www.youtube.com/results?search_query=pmbok+8th+edition+performance+domains+explained)
-- [Rechercher : PMBOK 8e édition, domaines de performance et charte de projet](https://www.youtube.com/results?search_query=pmbok+8+domaines+de+performance+charte+projet)
-- [Rechercher : réserve pour imprévus et réserve de gestion](https://www.youtube.com/results?search_query=contingency+reserve+management+reserve+PMP)
-- [Rechercher : certification PMP préparation domaines](https://www.youtube.com/results?search_query=PMP+certification+preparation+performance+domains)
+## Sources du cours
+
+- [PMI, *PMBOK Guide*, 8e édition (page officielle, en anglais)](https://www.pmi.org/standards/pmbok) : les sept domaines de performance.
+- [GAO, *Cost Estimating and Assessment Guide*, GAO-20-195G, 2020 (PDF en anglais)](https://www.energy.gov/sites/default/files/2024-08/gao-20-195g.pdf) : CPI, SPI, TCPI et réserves, chapitres 18 et 19.
+
+## Vidéos et liens
+
+- [Programme du BUT Génie mécanique et productique, annexe 10 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
+- [Vidéos : les domaines du PMBOK, 8e édition (YouTube)](https://www.youtube.com/results?search_query=pmbok+8+domaines+de+performance)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

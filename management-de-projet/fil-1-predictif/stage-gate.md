@@ -6,226 +6,300 @@ classe: BAC+2
 filiere: [BUT]
 tags: [industrie, stage-gate, innovation, portefeuille]
 ordre: 5
-resume: Le processus Stage-Gate découpe le développement d'un nouveau produit en stages séparés par des portes de décision. On apprend à chiffrer les critères de passage, à lire l'entonnoir du portefeuille et à arbitrer entre projets concurrents à budget fixé.
+resume: Stage-Gate découpe le développement d'un produit en étapes de travail séparées par des portes de décision. Le cours apprend à fixer des critères chiffrés, à mesurer ce que le filtre laisse passer et à choisir entre continuer, compléter le dossier ou arrêter.
 ---
 
-> **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : Stage-Gate (R. G. Cooper)** · **Vient de** : [Cycle en V](cycle-en-v.md), [PRINCE2](prince2.md) · **Sert à** : [Lean Six Sigma](../fil-3-qualite-lean/lean-six-sigma.md), [Portefeuille de projets](../fil-4-pilotage/portefeuille.md)
+> **Fil rouge 1 (prédictif & gouvernance)** · **Vient de** : [Cycle en V](cycle-en-v.md), [PRINCE2](prince2.md) · **Sert à** : [Portefeuille de projets](../fil-4-pilotage/portefeuille.md), [Lean Six Sigma](../fil-3-qualite-lean/lean-six-sigma.md)
 >
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » (développement de produit, revues de projet) ; référentiel du métier : Stage-Gate (R. G. Cooper), pratique d'entreprise sans norme officielle
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources R3.08 et R4.07 « Organisation et pilotage industriel » ; méthode du métier : Stage-Gate, de Robert G. Cooper, marque déposée et pratique d'entreprise, sans norme officielle
+
+**À la fin de ce cours, vous saurez :**
+
+- calculer ce qu'un portefeuille de projets laisse passer à chaque porte (exercice 1) ;
+- dire combien coûte un arrêt tardif, et où être le plus exigeant (exercices 2 et 4) ;
+- noter un dossier avec un score pondéré et le comparer à un seuil (exercice 3) ;
+- choisir entre go et kill sans compter l'argent déjà dépensé (exercice 5) ;
+- répartir un budget entre plusieurs projets, et chiffrer l'intérêt d'un test (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
 
-## Deux mondes séparés : faire (stage) et décider (gate)
+## Travailler, puis décider
 
-Le cycle en V décrit comment un produit se construit : besoins, conception, essais. PRINCE2 décrit comment un projet se gouverne : comités, étapes, tolérances.
+Une entreprise a trente idées de produits et de l'argent pour en développer trois. Le [cycle en V](cycle-en-v.md) dit comment construire un produit. Il ne dit pas lesquels abandonner, ni quand.
 
-Il reste un trou entre les deux. Quand un portefeuille contient trente idées de produits et qu'on ne peut financer que trois développements, qui décide d'arrêter quoi, et quand ?
+La méthode **Stage-Gate** de Robert G. Cooper découpe le développement en deux sortes de moments :
 
-Le cycle en V et PRINCE2 supposent que le projet est déjà choisi. Ils n'offrent pas de mécanisme pour arrêter un projet mal parti tant qu'il coûte encore peu.
+- **le stage** (étape) : l'équipe travaille et produit un dossier ;
+- **la gate** (porte) : la direction lit ce dossier et décide.
 
-La méthode Stage-Gate (Robert G. Cooper) comble ce trou. Le développement d'un nouveau produit est découpé :
+À chaque porte, trois décisions sont possibles :
 
-- en **stages** : des périodes de travail où l'équipe produit des livrables ;
-- séparés par des **gates** : des portes de décision tenues par la direction produit, le marketing et la production.
+- **go** : le projet continue, et on paie l'étape suivante ;
+- **recycle** : il manque quelque chose, le dossier revient à une date fixée ;
+- **kill** : le projet s'arrête, et l'argent sert à un autre.
 
-À la porte, les décideurs ne regardent pas l'avancement mais la **valeur** : continue-t-on (*go*), arrête-t-on (*kill*), ou renvoie-t-on le dossier pour le compléter (*recycle*) ?
-
-Un jalon du cycle en V vérifie que le travail prévu est fait. Une porte vérifie autre chose : **que cela vaut encore la peine de continuer**.
-
-La différence change tout : un projet peut être parfaitement dans les temps et mériter d'être arrêté, parce que le marché a bougé ou qu'un concurrent est passé devant.
+Un jalon ordinaire demande : « le travail prévu est-il fait ? » Une porte demande aussi : « **cela vaut-il encore la peine de continuer ?** » Un projet à l'heure peut être arrêté, parce qu'un concurrent est passé devant.
 
 ::: facile
-La méthode Stage-Gate sépare 2 choses.
-Le **stage** : une étape où l'équipe travaille.
-La **gate** : une porte où la direction décide.
-À chaque porte, on demande : le produit vaut-il encore le coup ?
+Le **stage** est une étape où l'équipe travaille.
+La **gate** est une porte où la direction décide.
+**Go** : on continue.
+**Recycle** : on complète le dossier.
+**Kill** : on arrête.
 :::
 
-## Un filtre en entonnoir, pas un couloir
+## Un entonnoir
 
-Vue d'en haut, l'organisation devient un entonnoir : beaucoup d'idées entrent, peu de produits sortent, et chaque porte écarte une partie des dossiers.
+Beaucoup d'idées entrent, peu de produits sortent. C'est voulu : les premières étapes coûtent peu, donc on peut étudier beaucoup d'idées, puis garder les meilleures avant les grosses dépenses.
 
-Ce filtre fait la valeur de la méthode. Les premiers stages coûtent peu ; arrêter tôt une mauvaise idée évite de payer son industrialisation (dessin 1).
-
-![Dessin 1 : entonnoir Stage-Gate, 60 idées en stage de découverte, 24 projets en sélection, 12 en développement, 6 en tests, 3 lancements ; les gates G1 à G4 éliminent 36, 12, 6 puis 3 dossiers](img/stage-gate-entonnoir.svg)
-
-Le **taux de survie** d'une porte est le nombre de dossiers qui passent divisé par le nombre de dossiers présentés :
-
-$$S = \frac{\text{dossiers qui passent}}{\text{dossiers présentés}}$$
-
-**Ce que cela représente.**
-
-- **Données.** 60 idées se présentent à G1, 24 passent ; puis 12 sur 24, 6 sur 12, 3 sur 6.
-- **Méthode.** À G1, $S_1 = \dfrac{24}{60}$ ; aux portes suivantes, $S = \dfrac{12}{24} = \dfrac{6}{12} = \dfrac{3}{6}$.
-- **Résultat.** $S_1 = 0{,}40$, puis $S = 0{,}50$ à chaque porte : $60 - 24 = 36$ dossiers sortent dès G1.
-- **Interprétation.** Trois lancements seulement sortent de l'entonnoir : ceux qui ont survécu à quatre revues chiffrées.
+Voici l'entonnoir qui sert dans le cours, pour un an :
 
 ```mermaid
 flowchart TB
-    S0["Stage 0<br/>Découverte<br/>60 idées"] --> G1{"G1<br/>Idée retenue ?"}
-    G1 -->|"kill / recycle"| X1["36 sortent"]
-    G1 -->|"go"| S1["Stage 1<br/>Sélection<br/>24 projets"]
-    S1 --> G2{"G2<br/>Business case ?"}
-    G2 -->|"kill / recycle"| X2["12 sortent"]
-    G2 -->|"go"| S2["Stage 2<br/>Développement<br/>12 projets"]
-    S2 --> G3{"G3<br/>Revue de<br/>lancement"}
-    G3 -->|"kill / recycle"| X3["6 sortent"]
-    G3 -->|"go"| S3["Stage 3<br/>Tests et validation<br/>6 projets"]
-    S3 --> G4{"G4<br/>Validation<br/>commerciale ?"}
-    G4 -->|"kill / recycle"| X4["3 sortent"]
-    G4 -->|"go"| S4["Stage 4<br/>Lancement<br/>3 projets"]
-    S4 --> G5["G5<br/>Revue post-lancement"]
+    S0["Stage 0 · Découverte<br/>60 idées"] --> G1{"Porte G1<br/>idée retenue ?"}
+    G1 -->|"go : 24"| S1["Stage 1 · Sélection<br/>24 projets"]
+    S1 --> G2{"Porte G2<br/>dossier rentable ?"}
+    G2 -->|"go : 12"| S2["Stage 2 · Développement<br/>12 projets"]
+    S2 --> G3{"Porte G3<br/>prêt à fabriquer ?"}
+    G3 -->|"go : 6"| S3["Stage 3 · Tests et industrialisation<br/>6 projets"]
+    S3 --> G4{"Porte G4<br/>prêt à vendre ?"}
+    G4 -->|"go : 3"| S4["Stage 4 · Lancement<br/>3 projets"]
+    S4 --> G5["Porte G5<br/>bilan après lancement"]
 ```
 
-> **À retenir** : une porte ne mesure pas l'avancement, elle tranche sur la valeur : go, kill ou recycle, sur des critères chiffrés, avant que la note ne grimpe.
+![L'entonnoir Stage-Gate : 60 idées en découverte, 24 projets en sélection, 12 en développement, 6 en tests, 3 lancements ; les portes G1 à G4 arrêtent 36, 12, 6 puis 3 dossiers](img/stage-gate-entonnoir.svg)
+
+**Sur le schéma.**
+
+- **Bandes.** Leur largeur diminue avec le nombre de projets.
+- **À droite.** Les dossiers arrêtés ou renvoyés à chaque porte.
+- **Interprétation.** Arrêter un projet n'est pas un échec de la méthode : c'est son travail.
+
+La version de Robert G. Cooper compte une étape de plus, entre la sélection et le développement. Chaque entreprise adapte le nombre d'étapes, pas le principe.
+
+> **À retenir** : une porte ne mesure pas l'avancement, elle décide si le projet mérite encore de l'argent.
+>
+> La réponse est go, recycle ou kill, avec des critères écrits à l'avance.
 
 ::: facile
 Beaucoup d'idées entrent au début.
-Chaque porte arrête une partie des idées.
+Chaque porte en arrête une partie.
 Peu de produits arrivent au bout.
 Le dessin a la forme d'un **entonnoir**.
 :::
 
+## Quand Stage-Gate aide, quand il gêne
+
+| Situation | Stage-Gate… | Quoi faire |
+|---|---|---|
+| Plusieurs produits en même temps, argent limité | **aide** : on compare les dossiers avec les mêmes critères | appliquer les portes |
+| Fabriquer coûte beaucoup plus cher qu'étudier (moules, lignes) | **aide** : on arrête avant la grosse dépense | porte sévère juste avant |
+| Un seul projet, déjà commandé par un client | **gêne** : il n'y a rien à choisir | des jalons suffisent, avec [PRINCE2](prince2.md) |
+| Produit numérique, facile à modifier | **gêne** : on attend la porte au lieu d'apprendre du client | livrer une première version avec [le MVP](../fil-2-agilite/mvp-poc.md) |
+| Idée très nouvelle, marché inconnu | **gêne** : aucun chiffre n'est fiable au début | payer un petit test avant de décider (exercice 7) |
+
+::: facile
+Stage-Gate sert quand on a plusieurs projets.
+Il sert quand fabriquer coûte très cher.
+Il sert moins quand on n'a qu'un seul projet.
+Il faut des chiffres pour décider.
+:::
+
 # Les règles et les indicateurs
 
-## Règle 1 — Des critères d'entrée et de sortie chiffrés
+## Règle 1 : les critères sont écrits avant la réunion
 
-Une porte sans critères chiffrés devient un rituel : chacun présente son projet, personne ne veut être celui qui arrête, et tout le monde passe.
+Cette règle évite la porte où tout le monde passe. Sans critère chiffré, chacun présente son projet, personne ne veut être celui qui arrête, et la réponse est toujours go.
 
-La règle prévient ce **consensus mou** : dix décideurs qui disent « oui, ça a l'air bien » sans qu'aucun chiffre ne les oblige à trancher. Les critères sont de deux sortes :
+On écrit deux listes :
 
-- les **critères d'entrée** : le dossier est complet, les livrables du stage précédent sont là, les décideurs sont prévenus ;
-- les **critères de sortie** : les seuils chiffrés qui donnent le droit de dire go.
+- **les critères d'entrée** : ce qu'il faut pour se présenter, par exemple un prototype et une étude de marché ;
+- **les critères de sortie** : les seuils à atteindre pour obtenir le go.
 
-![Dessin 2 : porte G3 avec critères d'entrée à gauche, critères de sortie chiffrés en bas (coût cumulé ≤ 240 k€, score ≥ 3,5, marge ≥ 35 %) et trois issues à droite : go, recycle, kill](img/stage-gate-porte.svg)
+![La porte G3 : critères d'entrée à gauche, critères de sortie chiffrés en bas (coût cumulé ≤ 240 k€, score ≥ 3,5, marge ≥ 35 %) et trois issues à droite : go, recycle, kill](img/stage-gate-porte.svg)
 
 **Sur le schéma.**
 
-- **À gauche.** Ce qu'il faut avoir pour se présenter à la porte G3.
-- **En bas.** Ce qu'il faut avoir atteint pour passer : coût cumulé d'au plus 240 k€, score pondéré d'au moins 3,5 sur 5, marge prévue d'au moins 35 %.
-- **Interprétation.** Une porte bien tenue tient sur une feuille : trois seuils, trois cases à cocher, une décision parmi trois issues.
+- **À gauche.** Sans ces documents, la réunion n'a pas lieu.
+- **En bas.** Trois seuils, connus de l'équipe dès le début de l'étape.
+- **Interprétation.** La réunion est courte : on compare des nombres à des seuils, puis on choisit une des trois issues.
 
-## Règle 2 — Les coûts croissent : plus on avance, plus arrêter coûte cher
+## Règle 2 : la porte la plus sévère vient avant l'étape la plus chère
 
-Le coût des stages croît très vite : quelques enquêtes de marché au début, puis des moules, des lignes de production et des campagnes de lancement à la fin (dessin 3).
+Cette règle évite le projet « trop avancé pour être arrêté ». Le coût des étapes augmente vite : quelques enquêtes au début, des moules et des lignes de fabrication à la fin.
 
-La règle fixe le calendrier de la décision : **les portes les plus sévères se placent avant les stages les plus chers**. Elle prévient le projet « trop investi pour être arrêté », que l'on poursuit seulement parce qu'on a déjà dépensé. Or l'argent déjà dépensé ne se récupère pas, quelle que soit la décision.
+Notons $c_i$ le coût de l'étape $i$ et $B$ le budget total. À la porte qui ferme l'étape $k$, le coût cumulé vaut :
 
-![Dessin 3 : coût par stage en k€, barres de 20, 40, 180, 450 et 310 k€ ; cumulés 20, 60, 240, 690 et 1 000 k€ ; la barre du développement vaut neuf fois celle de la découverte](img/stage-gate-couts.svg)
+$$C_k = c_0 + c_1 + \dots + c_k$$
+
+La part du budget déjà dépensée est :
+
+$$p_k = \frac{C_k}{B}$$
+
+![Coût par étape en k€ : découverte 20, sélection 40, développement 180, industrialisation 450, lancement 310 ; cumuls 20, 60, 240, 690 et 1 000 k€ ; le développement vaut neuf fois la découverte](img/stage-gate-couts.svg)
 
 **Ce que cela représente.**
 
-- **Données.** Coûts des stages : 20, 40, 180, 450 et 310 k€, pour un budget total de 1 000 k€.
-- **Méthode.** On compare le développement à la découverte, $r = \dfrac{180}{20}$, puis la part dépensée à G3, $p = \dfrac{20 + 40 + 180}{1\,000}$.
-- **Résultat.** Le développement coûte $\dfrac{180}{20} = 9$ fois la découverte ; à G3, la part dépensée vaut $\dfrac{240}{1\,000} = 24\ \%$.
-- **Interprétation.** Jusqu'à G3, arrêter ne coûte qu'un quart du budget ; à G4, après l'industrialisation, 69 %.
+- **Données.** Les cinq étapes coûtent 20, 40, 180, 450 et 310 k€, soit $B = 1\,000$ k€.
+- **Résultat.** À G3, on a dépensé $20 + 40 + 180 = 240$ k€, soit 24 % du budget. À G4, $240 + 450 = 690$ k€, soit 69 %.
+- **Interprétation.** Entre G3 et G4, la dépense presque triple. G3 est donc la dernière porte où arrêter coûte encore peu.
 
-## Règle 3 — Le taux de survie, signature du portefeuille
+## Règle 3 : le taux de survie montre si les portes filtrent
 
-Le taux de survie transforme l'entonnoir en indicateur pilotable :
+Cette règle évite de croire que l'on choisit alors que l'on accepte tout. Notons $N_e$ le nombre de dossiers présentés à une porte et $N_s$ le nombre de ceux qui obtiennent un go. Le **taux de survie** de la porte est :
 
-- si toutes les portes laissent passer 100 % des dossiers, le portefeuille ne filtre rien ;
-- si G1 arrête 90 % des idées, l'entreprise a peut-être un problème de génération d'idées.
+$$S = \frac{N_s}{N_e}$$
 
-Le tableau fixe le vocabulaire commun à tout le fil.
+**Ce que cela représente.**
 
-| Terme | Signification | Exemple de terrain |
+- **Données.** Dans l'entonnoir du cours, 60 idées se présentent à G1 et 24 passent.
+- **Résultat.** $S = 24/60 = 0{,}4$. C'est une proportion, sans unité.
+- **Interprétation.** Un taux de 1 pendant un an veut dire que la porte ne sert à rien. Un taux proche de 0 veut dire que l'on présente des dossiers mal préparés.
+
+La part des idées qui arrivent au bout est le produit des taux : $0{,}4 \times 0{,}5 \times 0{,}5 \times 0{,}5 = 0{,}05$, soit 3 idées sur 60.
+
+## Règle 4 : le score pondéré compare des dossiers différents
+
+Cette règle évite de choisir le projet de celui qui parle le mieux. On note chaque critère de 1 à 5, et on donne à chacun un **poids** qui dit son importance. La somme des poids vaut 1. Avec $w_i$ le poids du critère $i$ et $n_i$ sa note :
+
+$$s = \sum_i w_i \times n_i$$
+
+**Ce que cela représente.**
+
+- **Données.** Le marché pèse 0,6 et reçoit 4. La technique pèse 0,4 et reçoit 3.
+- **Résultat.** $s = 0{,}6 \times 4 + 0{,}4 \times 3 = 3{,}6$ sur 5.
+- **Interprétation.** Le score est une moyenne où les critères importants comptent plus. Il se compare à un seuil fixé avant la réunion.
+
+Un bon score peut cacher une note éliminatoire. Si un critère touche à la sécurité, on fixe aussi une note minimale.
+
+## Règle 5 : seul l'argent à venir compte
+
+Cette règle évite de continuer un projet « parce qu'on a déjà tant dépensé ». L'argent déjà dépensé est perdu dans les deux cas, go ou kill : c'est un **coût irrécupérable**. Il ne doit pas entrer dans la comparaison.
+
+On calcule la **valeur espérée du go**, à partir de maintenant. Notons $I$ la dépense de l'étape suivante, $p$ la probabilité de succès, $V$ ce que rapporte un succès et $L$ le coût du lancement. On ne lance que si l'étape réussit :
+
+$$E = -I + p\,(V - L)$$
+
+**Ce que cela représente.**
+
+- **Données.** On doit payer $I = 100$ k€ d'essais. Avec une chance sur deux, on lance pour $L = 50$ k€ et on gagne $V = 350$ k€.
+- **Résultat.** $E = -100 + 0{,}5 \times (350 - 50) = 50$ k€.
+- **Interprétation.** Arrêter vaut 0 à partir de maintenant. Le go vaut 50 k€ en moyenne : on continue.
+
+Pour comparer plusieurs projets, on regarde aussi ce que rapporte chaque euro. Le **ratio valeur sur coût** divise la valeur attendue $V$ par le coût de l'étape $c$ :
+
+$$R = \frac{V}{c}$$
+
+## Tableau des symboles et des termes
+
+| Symbole ou terme | Signification | Exemple |
 |---|---|---|
-| Stage | Période de travail entre deux portes | Stage 2 : développement du prototype |
-| Gate (porte) | Réunion de décision go, kill ou recycle | G3 : revue de lancement, 3 décideurs |
-| Business case | Dossier chiffré : marché, coûts, marge, risques | Présenté à G2, 12 pages au plus |
-| Go | Le projet passe au stage suivant | Budget du stage 2 engagé |
-| Kill | Le projet est arrêté, l'argent est libéré | Étude de marché classée, 20 k€ perdus |
-| Recycle | Le dossier revient avec des manques chiffrés | « Refaire l'étude de prix, retour à G2 » |
-| Go conditionnel | Go assorti d'un engagement chiffré | « Dépassement de 11 %, plan de rattrapage » |
-| Taux de survie | Dossiers qui passent / dossiers présentés | $24 / 60 = 0{,}40$ à G1 |
+| Stage | étape de travail entre deux portes | stage 2 : développement du prototype |
+| Gate, ou porte | réunion où l'on décide go, recycle ou kill | G3, avant l'industrialisation |
+| Industrialisation | préparation de la fabrication en série | moules, lignes, réglages |
+| Go conditionnel | go avec une condition écrite et datée | « refroidissement mesuré avant G4 » |
+| Coût irrécupérable | argent dépensé que l'arrêt ne rend pas | 267 k€ à G3 |
+| $c_i$, $C_k$ | coût d'une étape, coût cumulé, en k€ | $C_2 = 240$ k€ à G3 |
+| $p_k$ | part du budget déjà dépensée, sans unité | 0,24 à G3 |
+| $S$ | taux de survie d'une porte, sans unité | 0,4 à G1 |
+| $s$ | score pondéré, sur 5 | 3,8 |
+| $E$ | valeur espérée du go, en k€ | exercice 5 |
+| $R$ | valeur attendue ÷ coût de l'étape, sans unité | exercice 6 |
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    V["Cycle en V<br/>besoins → essais"] --> SG["Stage-Gate<br/>portes go / kill / recycle"]
-    P["PRINCE2<br/>comités et jalons"] --> SG
-    SG --> LSS["Lean Six Sigma<br/>DMAIC après lancement"]
-    SG --> PORT["Fil 4 : arbitrage<br/>de portefeuille"]
+    V["Cycle en V<br/>des preuves par niveau"] --> SG["Stage-Gate<br/>go, recycle ou kill"]
+    P["PRINCE2<br/>autoriser chaque étape"] --> SG
+    SG --> PORT["Portefeuille<br/>choisir entre projets"]
+    SG --> LSS["Lean Six Sigma<br/>améliorer après le lancement"]
 ```
 
-Stage-Gate prolonge [le cycle en V](cycle-en-v.md) : le contenu des stages suit la même descente des besoins puis remontée des essais. Il ajoute ce que le V ne dit pas : le droit d'arrêter le projet en chemin.
+Stage-Gate réunit deux maillons du fil :
 
-Il emprunte à [PRINCE2](prince2.md) la gouvernance par étapes, avec des décideurs nommés et des dossiers préparés. Une porte Stage-Gate est une porte PRINCE2 dont l'issue par défaut n'est pas « continuer », mais « justifier de continuer ».
+- **[Cycle en V](cycle-en-v.md).** Il fournit les preuves que l'on apporte à la porte.
+- **[PRINCE2](prince2.md).** Il fournit l'idée d'autoriser une étape à la fois, avec des décideurs nommés.
 
-En aval, la porte G5 (revue après lancement) ouvre sur [Lean Six Sigma](../fil-3-qualite-lean/lean-six-sigma.md) : un produit lancé dont les rendements en usine déçoivent devient un projet DMAIC. Le même esprit de décision chiffrée revient dans le fil 4, pour l'arbitrage de tout le [portefeuille](../fil-4-pilotage/portefeuille.md).
+Il prépare ensuite deux cours :
+
+- **[Portefeuille de projets](../fil-4-pilotage/portefeuille.md).** Le choix entre plusieurs projets devient un calcul complet.
+- **[Lean Six Sigma](../fil-3-qualite-lean/lean-six-sigma.md).** Si le bilan de G5 montre trop de défauts, il donne la méthode pour les réduire.
 
 # Exemple travaillé
 
-**Le cas** : une PME industrielle développe un chargeur rapide modulaire pour machines mobiles. Le développement complet est budgété à 1 000 k€ sur les cinq stages du dessin 3 ; le lancement est prévu dans 14 mois.
+Une entreprise inventée développe un chargeur rapide pour machines mobiles. Le plan est celui de la règle 2 : 1 000 k€ en cinq étapes. Voici ses trois premières portes.
 
-**Étape 1 — Poser le plan de coûts par porte.** Les budgets des stages sont 20, 40, 180, 450 et 310 k€, soit des cumuls de 20, 60, 240, 690 et 1 000 k€ aux portes G1 à G5.
+**Étape 1, poser les coûts de référence.** Les cumuls prévus sont 20 k€ à G1, 60 à G2, 240 à G3, 690 à G4 et 1 000 à G5. À chaque porte, on leur compare la dépense réelle.
 
-Ces cumuls servent de référence : à chaque porte, on compare le coût réel au cumul prévu, comme l'indice de performance des coûts (CPI) le fera dans le fil 4.
+**Étape 2, passer G2.** Le dossier annonce une marge de 38 % et un score de 3,8. Les seuils sont 30 % et 3,5. La dépense réelle est de 62 k€ au lieu de 60, soit $2/60 \approx 3{,}3$ % de trop. Le comité dit go.
 
-**Étape 2 — Passer G2 avec un business case chiffré.** Le dossier annonce un marché de 8 M€ par an, une marge prévue de 38 % et un score pondéré de 3,8 sur 5. Les critères de sortie de G2 (coût cumulé ≤ 60 k€, score ≥ 3,5, marge ≥ 30 %) sont presque tous atteints.
+**Étape 3, mesurer l'écart à G3.** Le développement a coûté 205 k€ au lieu de 180. Le cumul réel vaut $62 + 205 = 267$ k€. L'écart relatif compare le dépassement au cumul prévu :
 
-Seul le coût réel, 62 k€, dépasse le cumul prévu de 2 k€, soit $2 / 60 \approx 3{,}3\ \%$ : le comité le juge acceptable et prononce go.
+$$e = \frac{267 - 240}{240} = \frac{27}{240} \approx 0{,}113$$
 
-**Étape 3 — Mesurer la dérive à G3.** Le stage de développement s'achève à 205 k€ au lieu de 180. Le cumul réel vaut donc $62 + 205 = 267$ k€, contre 240 k€ prévus.
+Le projet a dépensé 11,3 % de plus que prévu, à cause de deux campagnes d'essais sur le refroidissement. La marge attendue passe de 38 à 36 %, pour un seuil de 35 %. Le score reste à 3,8.
 
-:::: calcul L'écart relatif à G3
+**Étape 4, décider.** Un critère sur trois n'est pas tenu : le coût. Les deux autres le sont. Le comité prononce un **go conditionnel** :
 
-- [3] L'écart relatif compare le dépassement au cumul prévu :
+- les 27 k€ sont pris sur la réserve de l'étape suivante ;
+- une mesure du refroidissement devient un critère de sortie de G4.
 
-  $$e = \frac{C_{\text{réel}} - C_{\text{prévu}}}{C_{\text{prévu}}}$$
-
-- [4] Le cumul réel additionne la sélection et le développement : $62 + 205 = 267$ k€.
-
-- [4] Le dépassement vaut $267 - 240 = 27$ k€.
-
-- [2] On remplace :
-
-  $$e = \frac{27}{240}$$
-
-- [1] Résultat :
-
-  $$e = 0{,}1125 \approx 11{,}3\ \%$$
-
-::::
-
-La cause est identifiée : deux campagnes d'essais supplémentaires sur le refroidissement. La marge prévue est réestimée à 36 %, au-dessus du seuil de 35 % de G3, et le score reste à 3,8.
-
-**Étape 4 — Décider.** Le coût cumulé dépasse le critère ($267 > 240$), mais la cause est comprise et la marge tient. La porte prononce un **go conditionnel** :
-
-- les 27 k€ de dépassement sont pris sur la provision du stage suivant ;
-- un point chiffré sur le refroidissement est ajouté aux critères de G4.
-
-Arrêter ici aurait jeté 267 k€ pour un produit encore rentable ; ne rien décider aurait laissé la dérive s'installer.
-
-![Dessin 4 : coûts cumulés prévu (bleu) et réalisé (orange) aux portes G1 à G4, courbes de 20 à 690 k€ prévus et zoom sur G3 montrant 240 k€ prévus contre 267 k€ réels, écart 27 k€ soit 11,3 %](img/stage-gate-exemple-couts.svg)
+![Coûts cumulés prévus (bleu) et réalisés (orange) aux portes G1 à G4, de 20 à 690 k€ prévus, et zoom sur G3 montrant 240 k€ prévus contre 267 k€ réels, écart de 27 k€ soit 11,3 %](img/stage-gate-exemple-couts.svg)
 
 **Sur le graphe.**
 
-- **Courbes.** Prévu et réalisé se confondent jusqu'à G2 (60 et 62 k€) puis s'écartent à G3.
-- **Zoom.** Les barres de 240 et 267 k€ rendent visible l'écart de 27 k€, soit $27 / 240 \approx 11{,}3\ \%$.
-- **Interprétation.** La courbe réalisée s'arrête à G3 : la décision est prise avant le mur de l'industrialisation, à 690 k€.
+- **Courbes.** Le prévu et le réel se suivent jusqu'à G2, puis s'écartent.
+- **Zoom.** À G3, 267 k€ contre 240.
+- **Interprétation.** Juste après G3, la courbe prévue monte de 450 k€. C'est pour cela que l'on discute 27 k€ ici, et pas plus tard.
 
 # Pièges classiques
 
-> **Piège classique** : la porte tampon. Tous les dossiers passent, la porte n'est qu'une formalité.
+> **Piège classique** : laisser passer tout le monde.
 >
-> Contre-exemple : sur 30 projets présentés en un an, 30 go, puis 12 arrêtés à G3 après avoir coûté 240 k€ chacun. Les arrêter à G2, quand leurs signaux étaient déjà là, aurait coûté 60 k€ chacun : $12 \times (240 - 60) = 2\,160$ k€ dépensés pour rien.
+> **Copie fautive.** « 30 projets présentés à G2 cette année, 30 go. »
 >
-> Détection : un taux de survie de 100 % sur une année.
+> **Diagnostic.** 12 d'entre eux sont arrêtés à G3, après un développement à 180 k€ chacun. On a dépensé $12 \times 180 = 2\,160$ k€ pour apprendre ce que G2 pouvait voir.
+>
+> **Correction.** On calcule le taux de survie chaque année. S'il vaut 1, on relève les seuils.
 
-> **Piège n°2** : des critères qualitatifs (« marché porteur », « bonne équipe »). Deux projets notés 4 sur 5 pour leur « marché porteur » : l'un vise un marché de 2 M€, l'autre de 40 M€.
+> **Piège n°2** : noter avec des mots vagues.
 >
-> La même note pour des potentiels qui varient d'un facteur 20 prouve que le critère ne mesure rien.
+> **Copie fautive.** « Marché porteur : 4 sur 5 » pour un marché de 2 M€, et la même note pour un marché de 40 M€.
 >
-> Détection : un critère auquel deux décideurs peuvent donner la même note pour des situations très différentes.
+> **Diagnostic.** Le critère donne la même réponse à deux situations vingt fois différentes : il ne mesure rien.
+>
+> **Correction.** On écrit l'échelle à l'avance : 3 pour plus de 5 M€, 4 pour plus de 15 M€, 5 pour plus de 30 M€.
 
-> **Piège n°3** : supprimer le recycle et trancher en go ou kill. À G2, une étude de marché de 40 k€ est jugée trop optimiste. En binaire, on arrête un projet qui valait 950 k€ de valeur attendue, puis on en relance un équivalent six mois plus tard, avec une nouvelle étude.
+> **Piège n°3** : oublier le recycle.
 >
-> Le recycle ne fait payer que la mise à jour de l'étude, environ 15 % de son coût, soit 6 k€, au lieu de 40 k€ et six mois perdus.
+> **Copie fautive.** « L'étude de marché est trop optimiste : kill. »
 >
-> Détection : des comptes rendus de portes qui ne contiennent que des go et des kill, jamais de dossier représenté.
+> **Diagnostic.** Refaire l'étude coûte 6 k€. Arrêter fait perdre un projet qui valait peut-être 950 k€.
+>
+> **Correction.** On renvoie le dossier avec une liste de manques et une date. Un second recycle sur le même manque devient un kill.
+
+> **Piège n°4** : continuer parce que l'on a déjà payé.
+>
+> **Copie fautive.** « Nous avons dépensé 267 k€, nous ne pouvons pas arrêter maintenant. »
+>
+> **Diagnostic.** Les 267 k€ sont perdus dans les deux cas. Ils ne disent rien de ce que le projet rapportera.
+>
+> **Correction.** On calcule la valeur espérée à partir d'aujourd'hui, et on la compare à 0.
+
+> **Piège n°5** : croire que le meilleur score suffit.
+>
+> **Copie fautive.** « Score de 4,1 : go », alors que la note de sécurité est de 1.
+>
+> **Diagnostic.** Une moyenne laisse une bonne note cacher une mauvaise.
+>
+> **Correction.** On fixe une note minimale pour les critères que l'on ne peut pas compenser.
 
 # Exercices corrigés
 
@@ -235,563 +309,396 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Difficulté : 1/5**
 
-Sur un an, le portefeuille d'un équipementier compte 80 idées présentées à G1. 28 passent G1, 14 passent G2, 9 passent G3 et 6 passent G4 pour être lancées.
+En un an, un équipementier présente 80 idées à la porte G1. 28 passent G1, 14 passent G2, 9 passent G3 et 6 passent G4, puis sont lancées.
 
 1. Calculer le taux de survie de chaque porte.
 2. Quelle porte filtre le plus ?
-3. Calculer la part des idées de départ qui arrivent au lancement.
+3. Calculer la part des idées de départ qui sont lancées, en pourcentage.
 
 **Solution**
 
-1. **Taux.** $S_1 = 28/80 = 0{,}35$ ; $S_2 = 14/28 = 0{,}50$ ; $S_3 = 9/14 \approx 0{,}64$ ; $S_4 = 6/9 \approx 0{,}67$.
+1. On divise à chaque porte les dossiers qui passent par les dossiers présentés :
 
-2. **Porte la plus sévère.** G1, avec le plus petit taux : 52 idées sur 80 y sont arrêtées.
+| Porte | G1 | G2 | G3 | G4 |
+|---|---|---|---|---|
+| Présentés | 80 | 28 | 14 | 9 |
+| Passés | 28 | 14 | 9 | 6 |
+| Taux de survie | 0,35 | 0,50 | 0,64 | 0,67 |
 
-3. **Bout de l'entonnoir.** $6/80 = 0{,}075$ : 7,5 % des idées deviennent des produits.
+2. G1 : son taux est le plus petit. Elle arrête $80 - 28 = 52$ idées.
 
-::: demonstration
-
-**Données.** Dossiers présentés aux portes G1 à G4 : 80, 28, 14 et 9 ; lancés : 6.
-
-**On cherche.** Les taux $S_1$ à $S_4$ et la part des idées lancées.
-
-**Raisonnement.** Démonstration directe : on applique la définition du taux de survie à chaque porte, puis on rapporte les lancements aux idées de départ.
-
-Les deux premiers taux valent :
-
-$$S_1 = \frac{28}{80} = 0{,}35 \qquad S_2 = \frac{14}{28} = 0{,}50$$
-
-Les deux suivants valent :
-
-$$S_3 = \frac{9}{14} \approx 0{,}64 \qquad S_4 = \frac{6}{9} \approx 0{,}67$$
-
-La part des idées lancées vaut :
-
-$$\frac{6}{80} = 0{,}075$$
-
-**Conclusion.** G1 filtre le plus ($S_1 = 0{,}35$) ; 7,5 % des idées arrivent au lancement.
-
-:::
-
-```python run
-PRESENTED = {"G1": 80, "G2": 28, "G3": 14, "G4": 9}
-LAUNCHED = 6
-
-passed = list(PRESENTED.values())[1:] + [LAUNCHED]
-for (gate, n_in), n_out in zip(PRESENTED.items(), passed):
-    print(f"{gate} : {n_out} / {n_in} = {n_out / n_in:.2f}".replace(".", ","))
-print(f"part des idées lancées : {100 * LAUNCHED / PRESENTED['G1']:.1f} %".replace(".", ","))
-```
+3. $6/80 = 0{,}075$, soit 7,5 %.
 
 ![Exercice 1, barres exactes de l'entonnoir de l'équipementier : 80 idées présentées à G1, 28 à G2, 14 à G3, 9 à G4 et 6 lancements ; taux de survie 0,35, 0,50, 0,64 et 0,67 ; 7,5 % des idées lancées](img/stage-gate-taux-survie.svg)
 
 **Sur le graphe.**
 
-- **Barres.** Elles fondent de 80 à 6 dossiers ; la plus forte chute est à G1, de 80 à 28.
-- **Taux.** Ils croissent de porte en porte, de 0,35 à 0,67 : les dossiers qui restent sont de mieux en mieux préparés.
-- **Interprétation.** Un entonnoir sain filtre fort au début, quand l'arrêt est bon marché, et laisse passer davantage ensuite.
+- **Barres.** La plus grande chute est entre G1 et G2.
+- **Taux.** Ils augmentent de porte en porte.
+- **Interprétation.** C'est la forme attendue : on filtre fort au début, quand un dossier coûte peu, et les dossiers qui restent sont meilleurs.
 
 ## Exercice 2 — Le prix d'un arrêt tardif
 
 **Difficulté : 2/5**
 
-Un portefeuille suit le plan de coûts du dessin 3 : stages de 20, 40, 180, 450 et 310 k€, cumuls de 20, 60, 240, 690 et 1 000 k€. Un projet montre dès G1 des signaux faibles : son marché est deux fois plus petit que prévu.
+Un projet suit le plan de la règle 2 : des étapes de 20, 40, 180, 450 et 310 k€. Dès G1, l'étude montre un marché deux fois plus petit que prévu. Le projet est pourtant arrêté à G4 seulement.
 
-1. Calculer la part du budget total déjà dépensée à chaque porte.
-2. Le projet est finalement arrêté à G4. Combien aurait coûté son arrêt à G1, et quelle économie a-t-on manquée ?
-3. Où l'effort de rigueur doit-il porter en priorité ?
+1. Calculer le coût cumulé à chacune des portes G1 à G5.
+2. Calculer la part du budget dépensée à chaque porte, en pourcentage.
+3. Combien aurait-on économisé en arrêtant le projet à G1 ?
+4. Quelle étape a coûté le plus cher dans cette somme perdue ?
 
 **Solution**
 
-1. Chaque part est le cumul divisé par le budget total : 2 % à G1, 6 % à G2, 24 % à G3, 69 % à G4 et 100 % à G5.
+1. et 2. On ajoute une étape à chaque porte, puis on divise par 1 000 k€ :
 
-2. Arrêté à G4, le projet a coûté 690 k€ ; arrêté à G1, il aurait coûté 20 k€. L'économie manquée vaut 670 k€.
+| Porte | G1 | G2 | G3 | G4 | G5 |
+|---|---|---|---|---|---|
+| Coût cumulé (k€) | 20 | 60 | 240 | 690 | 1 000 |
+| Part du budget | 2 % | 6 % | 24 % | 69 % | 100 % |
 
-3. Avant G3 : jusque-là, un arrêt coûte au plus 24 % du budget. Laisser passer G3 à un dossier condamné ajoute d'un coup les 450 k€ de l'industrialisation.
+3. $690 - 20 = 670$ k€.
 
-::: demonstration
+4. L'industrialisation, avec 450 k€ : les deux tiers de la perte viennent de la porte G3, qui a laissé passer le projet.
 
-**Données.** Cumuls aux portes $C = (20\,;\,60\,;\,240\,;\,690\,;\,1\,000)$ k€, budget total 1 000 k€.
-
-**On cherche.** La part dépensée à chaque porte et l'économie manquée entre un arrêt à G1 et un arrêt à G4.
-
-**Raisonnement.** Démonstration directe : on divise chaque cumul par le budget, puis on compare les cumuls des deux portes.
-
-La part dépensée à G3 vaut :
-
-$$\frac{240}{1\,000} = 0{,}24$$
-
-La part dépensée à G4 vaut :
-
-$$\frac{690}{1\,000} = 0{,}69$$
-
-L'économie manquée est la différence des cumuls de G4 et de G1 :
-
-$$690 - 20 = 670$$
-
-Le saut entre G3 et G4 est le coût de l'industrialisation :
-
-$$690 - 240 = 450$$
-
-**Conclusion.** Un arrêt à G1 aurait économisé 670 k€ ; le saut de 450 k€ entre G3 et G4 montre que la rigueur doit porter sur les portes G1 à G3.
-
-:::
-
-```python run
-cumulative = {"G1": 20, "G2": 60, "G3": 240, "G4": 690, "G5": 1000}
-total = cumulative["G5"]
-for gate, spent in cumulative.items():
-    print(f"{gate} : {spent / total:.0%} du budget dépensé")
-print(f"économie manquée (arrêt à G4 plutôt qu'à G1) : {cumulative['G4'] - cumulative['G1']} k€")
-print(f"saut entre G3 et G4 : {cumulative['G4'] - cumulative['G3']} k€")
-```
-
-![Dessin 7 : part du budget déjà dépensée à chaque porte, 2 %, 6 %, 24 %, 69 % et 100 %, avec la zone de kill bon marché jusqu'à G3](img/stage-gate-kill-couts.svg)
+![Part du budget déjà dépensée à chaque porte, 2 %, 6 %, 24 %, 69 % et 100 %, avec en vert la zone où arrêter coûte peu, jusqu'à G3](img/stage-gate-kill-couts.svg)
 
 **Sur le graphe.**
 
-- **Barres.** 2 %, 6 %, 24 %, 69 % et 100 % aux portes G1 à G5.
-- **Saut de G3 à G4.** La barre passe de 24 % à 69 % : ce sont les 450 k€ de l'industrialisation.
-- **Interprétation.** La zone verte marque la règle : décider durement tant que c'est encore bon marché.
+- **Zone verte.** Jusqu'à G3, un arrêt coûte au plus 24 % du budget.
+- **Saut de G3 à G4.** De 24 à 69 % en une seule étape.
+- **Interprétation.** Un signal faible vu à G1 doit devenir un critère écrit de G2. Sinon, il revient quand il n'est plus temps.
 
 ## Exercice 3 — Le score pondéré de la porte G2
 
 **Difficulté : 3/5**
 
-La porte G2 s'appuie sur cinq critères pondérés : adéquation au marché (30 %), avantage technique (25 %), synergie avec la production (15 %), risque (15 %) et rentabilité (15 %). Chaque critère est noté de 1 à 5. Un projet obtient 4, 3, 4, 2 et 3 ; le seuil du go est 3,50.
+À la porte G2, un projet est noté de 1 à 5 sur cinq critères. Le go demande un score d'au moins 3,50.
+
+| Critère | Poids | Note |
+|---|---|---|
+| Marché | 0,30 | 4 |
+| Avantage technique | 0,25 | 3 |
+| Fabrication avec les machines existantes | 0,15 | 4 |
+| Risque | 0,15 | 2 |
+| Rentabilité | 0,15 | 3 |
 
 1. Calculer le score pondéré.
-2. Le projet passe-t-il ?
-3. L'équipe peut améliorer un seul critère d'un point avant la revue. Lesquels suffisent, et lequel choisir ?
+2. Le projet obtient-il le go ?
+3. L'équipe peut gagner un point sur un seul critère. Lesquels suffisent pour atteindre 3,50 ?
+4. Quelle décision prononcer, et avec quelle condition ?
 
 **Solution**
 
-1. On multiplie chaque note par son poids, puis on additionne : le score vaut 3,30.
+1. On multiplie chaque note par son poids, puis on additionne :
 
-2. Non : $3{,}30 < 3{,}50$. La porte prononce un **recycle**, avec un manque chiffré de 0,20 point.
+$$s = 1{,}20 + 0{,}75 + 0{,}60 + 0{,}30 + 0{,}45 = 3{,}30$$
 
-3. Un point de plus rapporte le poids du critère. Seuls les deux critères les plus lourds suffisent : le marché ($+0{,}30$, score 3,60) et l'avantage technique ($+0{,}25$, score 3,55). Les critères à 15 % ne rapportent que 0,15 point. On choisit le marché, qui laisse la plus grande marge au-dessus du seuil.
+2. Non : il manque $3{,}50 - 3{,}30 = 0{,}20$ point.
 
-::: demonstration
+3. Un point de plus sur un critère ajoute son poids au score. Il faut donc un poids d'au moins 0,20 : le marché, qui donne $3{,}30 + 0{,}30 = 3{,}60$, ou l'avantage technique, qui donne 3,55. Les trois autres n'ajoutent que 0,15.
 
-**Données.** Poids $w = (0{,}30\,;\,0{,}25\,;\,0{,}15\,;\,0{,}15\,;\,0{,}15)$, notes $n = (4\,;\,3\,;\,4\,;\,2\,;\,3)$, seuil 3,50.
+4. **Recycle.** L'équipe revient à une date fixée avec une étude de marché plus précise, ou avec un essai qui prouve l'avantage technique.
 
-**On cherche.** Le score $S = \sum w_i n_i$, et les critères dont l'amélioration d'un point suffit à atteindre le seuil.
-
-**Raisonnement.** Raisonnement par disjonction de cas : on calcule le score, puis on examine l'amélioration de chaque critère.
-
-Le score vaut :
-
-$$S = 4 \times 0{,}30 + 3 \times 0{,}25 + 4 \times 0{,}15 + 2 \times 0{,}15 + 3 \times 0{,}15$$
-
-On effectue les produits, puis la somme :
-
-$$S = 1{,}20 + 0{,}75 + 0{,}60 + 0{,}30 + 0{,}45 = 3{,}30$$
-
-Un point de plus sur le critère $i$ ajoute $w_i$ au score. Il manque :
-
-$$3{,}50 - 3{,}30 = 0{,}20$$
-
-Cas d'un critère de poids 0,30 ou 0,25 : le gain dépasse le manque.
-
-$$0{,}30 \ge 0{,}20 \qquad 0{,}25 \ge 0{,}20$$
-
-Cas d'un critère de poids 0,15 : le gain reste trop faible.
-
-$$0{,}15 < 0{,}20$$
-
-**Conclusion.** Le score vaut 3,30 : recycle. Améliorer le marché (3,60) ou l'avantage technique (3,55) suffit ; aucun critère de poids 0,15 ne suffit seul.
-
-:::
-
-```python run
-weights = {"marché": 0.30, "technique": 0.25, "production": 0.15, "risque": 0.15, "rentabilité": 0.15}
-marks = {"marché": 4, "technique": 3, "production": 4, "risque": 2, "rentabilité": 3}
-threshold = 3.50
-score = sum(weights[c] * marks[c] for c in weights)
-print(f"score pondéré : {score:.2f}")
-for criterion, weight in weights.items():
-    improved = score + weight
-    print(f"+1 sur {criterion} : {improved:.2f} -> {'go' if improved >= threshold else 'insuffisant'}")
-```
-
-![Dessin 8 : barre empilée des contributions 1,20, 0,75, 0,60, 0,30 et 0,45 donnant un total de 3,30, sous la ligne de seuil go à 3,50, avec l'action recycle qui mène à 3,60](img/stage-gate-score-poids.svg)
+![Barre empilée des contributions 1,20, 0,75, 0,60, 0,30 et 0,45 donnant un total de 3,30, sous la ligne de seuil go à 3,50, avec l'action recycle qui mène à 3,60](img/stage-gate-score-poids.svg)
 
 **Sur le graphe.**
 
-- **Barre empilée.** Les contributions 1,20, 0,75, 0,60, 0,30 et 0,45 montent jusqu'à 3,30.
-- **Seuil.** La ligne pointillée à 3,50 reste 0,20 point au-dessus.
-- **Interprétation.** La tranche du marché, la plus lourde, gagne 0,30 point par cran : un seul cran fait franchir la ligne.
+- **Barre empilée.** Chaque couleur est la contribution d'un critère.
+- **Ligne orange.** Le seuil de 3,50, juste au-dessus de la barre.
+- **Interprétation.** Le poids dit où travailler. Améliorer le risque, la plus mauvaise note, ne suffirait pas.
 
 ## Exercice 4 — Le vrai coût d'un produit lancé
 
 **Difficulté : 3/5**
 
-Le portefeuille du dessin 1 fait entrer 60 idées au stage 1, 24 projets au stage 2, 12 au stage 3, 6 au stage 4 et 3 au stage 5, qui aboutissent à 3 lancements. Chaque projet coûte, dans chaque stage, le budget du dessin 3 : 20, 40, 180, 450 et 310 k€.
+Le portefeuille du cours fait entrer 60 idées au stage 0, puis 24, 12, 6 et 3 projets aux stages 1 à 4. Les trois derniers sont lancés. Chaque projet coûte 20, 40, 180, 450 et 310 k€ dans ces cinq étapes.
 
-1. Calculer la dépense du portefeuille stage par stage, puis au total.
-2. Calculer le coût du portefeuille par produit lancé, et le comparer au coût d'un seul projet mené à son terme.
-3. Le comité rend G3 plus sévère : 4 projets seulement entrent au stage 4, et les 3 lancements sont conservés. Quel est le nouveau coût par produit lancé ?
+1. Calculer la dépense de chaque étape pour tout le portefeuille, en k€.
+2. Calculer la dépense totale.
+3. Calculer la dépense totale par produit lancé, et la comparer aux 1 000 k€ d'un projet mené jusqu'au bout.
+4. Avec une porte G3 plus sévère, 4 projets au lieu de 6 entrent au stage 3, et on garde les trois lancements. Que devient la dépense par produit lancé ?
 
 **Solution**
 
-1. **Dépense par stage.** $60 \times 20 = 1\,200$ ; $24 \times 40 = 960$ ; $12 \times 180 = 2\,160$ ; $6 \times 450 = 2\,700$ ; $3 \times 310 = 930$ k€. Total : 7 950 k€.
+1. On multiplie le nombre de projets par le coût unitaire :
 
-2. **Par produit lancé.** $7\,950 / 3 = 2\,650$ k€, soit 2,65 fois les 1 000 k€ d'un projet seul : chaque lancement porte aussi les projets arrêtés.
+| Étape | Projets | Coût unitaire (k€) | Dépense (k€) |
+|---|---|---|---|
+| 0, découverte | 60 | 20 | 1 200 |
+| 1, sélection | 24 | 40 | 960 |
+| 2, développement | 12 | 180 | 2 160 |
+| 3, industrialisation | 6 | 450 | 2 700 |
+| 4, lancement | 3 | 310 | 930 |
 
-3. **G3 plus sévère.** Deux projets de moins au stage 4 économisent $2 \times 450 = 900$ k€ : $7\,050 / 3 = 2\,350$ k€ par produit lancé, 300 k€ de moins.
+2. $1\,200 + 960 + 2\,160 + 2\,700 + 930 = 7\,950$ k€.
 
-::: demonstration
+3. $7\,950/3 = 2\,650$ k€ par produit lancé. C'est 2,65 fois plus que 1 000 k€ : chaque produit lancé doit aussi payer les projets arrêtés.
 
-**Données.** Projets par stage $n = (60\,;\,24\,;\,12\,;\,6\,;\,3)$ ; coûts unitaires $c = (20\,;\,40\,;\,180\,;\,450\,;\,310)$ k€ ; 3 lancements.
+4. On évite $2 \times 450 = 900$ k€ : $(7\,950 - 900)/3 = 2\,350$ k€, soit 300 k€ de moins par produit.
 
-**On cherche.** La dépense totale $D = \sum n_k c_k$, le coût par lancement $D/3$, puis sa valeur quand $n_4$ passe de 6 à 4.
-
-**Raisonnement.** Démonstration directe : on additionne les dépenses des stages, on divise par le nombre de lancements, puis on recalcule avec la nouvelle valeur de $n_4$.
-
-La dépense totale vaut :
-
-$$D = 1\,200 + 960 + 2\,160 + 2\,700 + 930 = 7\,950$$
-
-Rapportée aux 3 lancements, elle donne :
-
-$$\frac{D}{3} = \frac{7\,950}{3} = 2\,650$$
-
-Avec 4 projets au stage 4, la dépense baisse de $2 \times 450 = 900$ :
-
-$$\frac{7\,950 - 900}{3} = \frac{7\,050}{3} = 2\,350$$
-
-**Conclusion.** Le portefeuille dépense 7 950 k€, soit 2 650 k€ par produit lancé ; une porte G3 plus sévère ramène ce coût à 2 350 k€.
-
-:::
-
-```python run
-PROJECTS = [60, 24, 12, 6, 3]          # projets par stage
-UNIT_COST = [20, 40, 180, 450, 310]    # k€ par projet et par stage
-LAUNCHES = 3
-STRICTER_STAGE_4 = 4
-
-
-def fr(value):
-    return f"{value:,.0f}".replace(",", " ")
-
-
-spend = [n * c for n, c in zip(PROJECTS, UNIT_COST)]
-total = sum(spend)
-print("dépense par stage :", " ; ".join(fr(s) for s in spend), "k€")
-print(f"total : {fr(total)} k€ ; par lancement : {fr(total / LAUNCHES)} k€")
-print(f"un projet seul : {fr(sum(UNIT_COST))} k€")
-stricter = total - (PROJECTS[3] - STRICTER_STAGE_4) * UNIT_COST[3]
-print(f"G3 plus sévère : {fr(stricter)} k€, soit {fr(stricter / LAUNCHES)} k€ par lancement")
-```
-
-![Exercice 4, barres exactes de la dépense du portefeuille par stage, en k€ : 1 200, 960, 2 160, 2 700 et 930, total 7 950 k€ pour 3 lancements, soit 2 650 k€ par produit lancé ; avec une porte G3 plus sévère, le stage 4 passe de 2 700 à 1 800 k€ et le coût par lancement à 2 350 k€](img/stage-gate-cout-portefeuille.svg)
+![Exercice 4, barres exactes de la dépense du portefeuille par étape, en k€ : 1 200, 960, 2 160, 2 700 et 930, total 7 950 k€ pour 3 lancements, soit 2 650 k€ par produit lancé ; avec une porte G3 plus sévère, l'étape 3 passe de 2 700 à 1 800 k€ et le coût par lancement à 2 350 k€](img/stage-gate-cout-portefeuille.svg)
 
 **Sur le graphe.**
 
-- **Barres.** Le stage 4 pèse le plus, 2 700 k€, bien qu'il ne reçoive que 6 projets.
-- **Partie hachurée.** Avec une porte G3 plus sévère, 900 k€ de cette barre disparaissent.
-- **Interprétation.** Le coût d'un produit lancé se joue à la porte qui précède le stage le plus cher : c'est là qu'un projet de trop coûte le plus.
+- **Étape 3.** La plus haute barre, avec seulement 6 projets.
+- **Partie hachurée.** Les 900 k€ évités par une porte G3 plus sévère.
+- **Interprétation.** Le prix de vente doit couvrir 2 650 k€ par produit, et non 1 000. L'oublier fait croire qu'un produit est rentable.
 
-## Exercice 5 — Go ou kill : oublier l'argent déjà dépensé
+## Exercice 5 — Oublier l'argent déjà dépensé
 
 **Difficulté : 4/5**
 
-À la porte G3 du chargeur rapide, 267 k€ ont déjà été dépensés. Si le comité dit go, l'industrialisation coûte 450 k€. À G4, le marché est connu : avec la probabilité $p = 0{,}6$, il est au rendez-vous, on lance (310 k€) et la valeur actualisée des marges vaut 2 000 k€ ; sinon, on arrête à G4 sans rien récupérer.
+À la porte G3, le chargeur rapide a déjà coûté 267 k€. Si le comité dit go, l'industrialisation coûte 450 k€. À G4, on saura si le marché est là :
 
-La valeur espérée d'une option est la somme de ses gains et pertes, chacun pondéré par sa probabilité.
+- avec la probabilité $p = 0{,}6$, il est là : on lance pour 310 k€ et le produit rapporte 2 000 k€ ;
+- sinon, on arrête, sans rien récupérer.
 
-1. Calculer la valeur espérée du go, comptée à partir de G3. Faut-il dire go ?
-2. Un membre du comité veut retrancher les 267 k€ déjà dépensés. Cela change-t-il la décision ?
-3. À partir de quelle probabilité $p$ le go cesse-t-il d'être intéressant ?
+1. Calculer la valeur espérée du go à partir de G3. Faut-il dire go ?
+2. Un membre du comité retire les 267 k€ de la valeur du go et conclut : « il ne reste que 297 k€ ». A-t-il raison de les retirer ? Justifier en comparant go et kill.
+3. À partir de quelle probabilité de succès le go vaut-il mieux que le kill ?
 
 **Solution**
 
-1. **Valeur du go.** $E = -450 + 0{,}6 \times (2\,000 - 310) = -450 + 1\,014 = 564$ k€. Le kill vaut 0 : on dit go.
+1. $E = -450 + 0{,}6 \times (2\,000 - 310) = -450 + 1\,014 = 564$ k€. Le kill vaut 0 : on dit **go**.
 
-2. **Coût irrécupérable.** Non. Les 267 k€ sont dépensés quelle que soit la décision : ils diminuent le go et le kill de la même somme (297 contre −267 k€), et l'écart entre les deux reste 564 k€.
+2. Non, car il les retire d'un seul côté. Avec un kill, les 267 k€ sont perdus aussi : le kill vaudrait $-267$ k€. L'écart entre les deux ne change pas : $297 - (-267) = 564$ k€.
 
-3. **Seuil.** Le go vaut 0 quand $1\,690\,p = 450$, soit $p \approx 0{,}27$. En dessous, le comité doit prononcer kill.
-
-::: demonstration
-
-**Données.** Industrialisation $I = 450$ k€ ; lancement $L = 310$ k€ ; valeur en cas de succès $V = 2\,000$ k€ ; $p = 0{,}6$ ; dépense passée 267 k€.
-
-**On cherche.** La valeur espérée $E$ du go comptée depuis G3, l'effet des 267 k€, et la valeur de $p$ qui annule $E$.
-
-**Raisonnement.** Démonstration directe : le go coûte $I$ à coup sûr ; avec la probabilité $p$, il rapporte $V - L$, sinon 0. On en déduit $E$, qui dépend de $p$, puis on résout $E = 0$.
-
-La valeur espérée du go s'écrit :
-
-$$E = -I + p\,(V - L) = -450 + 1\,690\,p$$
-
-Pour $p = 0{,}6$, elle vaut :
-
-$$E = -450 + 1\,690 \times 0{,}6 = -450 + 1\,014 = 564$$
-
-Si l'on retranche les 267 k€ des deux options, l'écart ne change pas :
-
-$$(564 - 267) - (0 - 267) = 564$$
-
-Le seuil vient de l'équation $E = 0$ : on ajoute 450 aux deux membres, puis on divise par 1 690.
-
-$$p = \frac{450}{1\,690} \approx 0{,}27$$
-
-**Conclusion.** Le go vaut 564 k€ de plus que le kill, quels que soient les 267 k€ déjà dépensés ; il reste préférable tant que $p > 0{,}27$.
-
-:::
-
-```python run
-INDUSTRIALISATION = 450   # k€
-LAUNCH = 310              # k€
-SUCCESS_VALUE = 2000      # k€, valeur actualisée des marges
-P_SUCCESS = 0.6
-SUNK = 267                # k€ déjà dépensés
-
-
-def expected_go(p):
-    return -INDUSTRIALISATION + p * (SUCCESS_VALUE - LAUNCH)
-
-
-go, kill = expected_go(P_SUCCESS), 0
-print(f"go : {go:.0f} k€ ; kill : {kill} k€ -> {'go' if go > kill else 'kill'}")
-gap = (go - SUNK) - (kill - SUNK)
-line = f"en retranchant le passé : go {go - SUNK:.0f} k€, kill {kill - SUNK} k€, écart {gap:.0f} k€"
-print(line.replace("-", "−"))
-threshold = INDUSTRIALISATION / (SUCCESS_VALUE - LAUNCH)
-print(f"seuil de probabilité : {threshold:.2f}".replace(".", ","))
-```
+3. On cherche $p$ tel que $-450 + 1\,690\,p = 0$. On ajoute 450 aux deux membres, puis on divise par 1 690 : $p = 450/1\,690 \approx 0{,}27$. Au-dessus, on dit go.
 
 ![Exercice 5, graphe exact de la valeur espérée du go à G3 en fonction de la probabilité de succès p, droite −450 + 1 690 p de 0 à 1 : elle coupe l'axe à p ≈ 0,27 et vaut 564 k€ pour p = 0,6 ; la valeur du kill est 0](img/stage-gate-go-kill.svg)
 
 **Sur le graphe.**
 
-- **Droite bleue.** La valeur du go part de −450 k€ (succès impossible) et monte de 1 690 k€ quand $p$ va de 0 à 1.
-- **Point bleu.** Pour $p = 0{,}6$, le go vaut 564 k€, au-dessus du kill à 0.
-- **Interprétation.** La décision ne dépend que de l'avenir : les 267 k€ déjà dépensés n'apparaissent nulle part sur le graphe, et seul le seuil de 0,27 compte.
+- **Droite bleue.** La valeur du go monte de 1 690 k€ quand $p$ passe de 0 à 1.
+- **Point rouge.** À $p \approx 0{,}27$, go et kill se valent.
+- **Interprétation.** L'estimation de 0,6 est loin du seuil : même très optimiste, elle mènerait à la même décision. Le comité peut donc décider sans attendre.
 
-## Exercice 6 — Arbitrer trois projets à la porte
+## Exercice 6 — Répartir 500 k€ entre trois projets
 
 **Difficulté : 4/5**
 
-À la porte G2, qui ouvre le développement, un comité répartit un budget de 500 k€ entre trois dossiers. Chaque dossier peut recevoir go, recycle ou kill.
+À la porte G2, trois projets demandent de l'argent pour leur développement. Le comité dispose de 500 k€.
 
-| Projet | Coût du stage | Valeur actualisée attendue | Score pondéré |
+| Projet | Coût de l'étape (k€) | Valeur attendue (k€) | Score |
 |---|---|---|---|
-| A — étanchéité nouvelle génération | 180 k€ | 950 k€ | 4,1 |
-| B — variante export | 180 k€ | 400 k€ | 3,2 |
-| C — plateforme modulaire | 240 k€ | 1 400 k€ | 4,6 |
+| A, joint d'étanchéité | 180 | 950 | 4,1 |
+| B, variante pour l'export | 180 | 400 | 3,2 |
+| C, plateforme modulaire | 240 | 1 400 | 4,6 |
 
-1. Calculer le ratio valeur sur coût $R$ de chaque projet.
-2. Énumérer les combinaisons finançables avec 500 k€ et comparer leur valeur totale.
-3. Prononcer une décision par projet et la justifier.
+Le seuil du score est 3,5. Le projet C a un risque technique élevé.
 
-![Dessin 5 : trois cartes de projets A, B et C devant la porte G2 avec coûts 180, 180 et 240 k€, valeurs 950, 400 et 1 400 k€, scores 4,1, 3,2 et 4,6, sous un budget de 500 k€](img/stage-gate-portefeuille.svg)
+1. Calculer le ratio valeur sur coût de chaque projet.
+2. Les trois projets tiennent-ils dans le budget ?
+3. Pour chaque paire de projets, calculer le coût et la valeur. Quelle paire a la plus grande valeur ?
+4. Prononcer une décision pour chaque projet.
+
+![Trois cartes de projets A, B et C devant la porte G2 avec des coûts de 180, 180 et 240 k€, des valeurs de 950, 400 et 1 400 k€, des scores de 4,1, 3,2 et 4,6, sous un budget de 500 k€](img/stage-gate-portefeuille.svg)
 
 **Solution**
 
-1. Les ratios valent $R_A \approx 5{,}28$, $R_B \approx 2{,}22$ et $R_C \approx 5{,}83$.
+1. $R_A = 950/180 \approx 5{,}28$, $R_B = 400/180 \approx 2{,}22$ et $R_C = 1\,400/240 \approx 5{,}83$.
 
-2. Les trois projets ensemble coûtent 600 k€, au-delà de l'enveloppe. Parmi les paires, A + C engage 420 k€ pour 2 350 k€ de valeur ; B + C engage 420 k€ pour 1 800 k€ ; A + B engage 360 k€ pour 1 350 k€. La meilleure combinaison est A + C.
+2. Non : $180 + 180 + 240 = 600$ k€.
 
-3. Les décisions :
+3. Les trois paires tiennent dans le budget :
 
-- **A : go.** Ratio 5,28 et score 4,1, au-dessus du seuil de 3,5.
-- **C : go conditionnel.** Le meilleur ratio, 5,83, mais un risque technique élevé : un essai chiffré est ajouté aux critères de G3.
-- **B : kill**, ou recycle avec une nouvelle étude du marché export. Son score, 3,2, est sous le seuil, et chaque euro engagé ne rapporte que 2,2 €.
+| Paire | Coût (k€) | Valeur (k€) |
+|---|---|---|
+| A et B | 360 | 1 350 |
+| A et C | 420 | 2 350 |
+| B et C | 420 | 1 800 |
 
-::: demonstration
+   A et C ont la plus grande valeur.
 
-**Données.** Coûts $c = (180\,;\,180\,;\,240)$ k€, valeurs $v = (950\,;\,400\,;\,1\,400)$ k€ pour A, B, C ; budget 500 k€.
+4. Les décisions :
 
-**On cherche.** La combinaison de projets de valeur totale maximale dont le coût ne dépasse pas 500 k€.
+   - **A : go.** Son score dépasse le seuil et chaque euro en rapporte 5,28.
+   - **C : go conditionnel.** C'est le meilleur dossier, mais le risque technique doit être levé par un essai avant G3.
+   - **B : kill.** Son score est sous le seuil et il n'y a plus assez d'argent. Il reste $500 - 420 = 80$ k€ de réserve.
 
-**Raisonnement.** Raisonnement par disjonction de cas : on examine toutes les combinaisons, on écarte celles qui dépassent le budget, puis on compare les valeurs.
-
-Les trois projets ensemble dépassent le budget :
-
-$$180 + 180 + 240 = 600 > 500$$
-
-Toute paire tient dans le budget, et vaut plus que chacun de ses projets seul. La paire A + C vaut :
-
-$$950 + 1\,400 = 2\,350$$
-
-La paire B + C vaut :
-
-$$400 + 1\,400 = 1\,800$$
-
-La paire A + B vaut :
-
-$$950 + 400 = 1\,350$$
-
-Le ratio du portefeuille retenu est :
-
-$$R_{A+C} = \frac{2\,350}{180 + 240} = \frac{2\,350}{420} \approx 5{,}60$$
-
-**Conclusion.** La combinaison A + C engage 420 k€ pour 2 350 k€ de valeur attendue, avec un ratio de 5,60 : c'est le meilleur choix dans l'enveloppe de 500 k€.
-
-:::
+Avec plus de projets, les combinaisons deviennent longues à écrire. Ce programme les essaie toutes : ajoutez un projet dans la liste.
 
 ```python run
 from itertools import combinations
 
-budget = 500
+BUDGET = 500                       # k€
 projects = {"A": (180, 950), "B": (180, 400), "C": (240, 1400)}
-for name, (cost, value) in projects.items():
-    print(f"{name} : R = {value / cost:.2f}")
-for size in (1, 2, 3):
-    for combo in combinations(projects, size):
-        cost = sum(projects[p][0] for p in combo)
-        value = sum(projects[p][1] for p in combo)
-        status = "dans le budget" if cost <= budget else "hors budget"
-        print(f"{' + '.join(combo):<9} coût {cost:>3} k€, valeur {value:>4} k€, R = {value / cost:.2f} ({status})")
+
+best_value, best_group = 0, ()
+for size in range(1, len(projects) + 1):
+    for group in combinations(projects, size):
+        cost = sum(projects[name][0] for name in group)
+        value = sum(projects[name][1] for name in group)
+        if cost <= BUDGET and value > best_value:
+            best_value, best_group = value, group
+print(f"choix : {' et '.join(best_group)}, valeur {best_value} k€")
 ```
 
-![Dessin 6 : barres de coût (bleu) et de valeur (vert) par projet, ratios 5,28, 2,22 et 5,83, et la combinaison retenue A + C à 420 k€ pour 2 350 k€](img/stage-gate-arbitrage.svg)
+![Barres de coût (bleu) et de valeur (vert) par projet, ratios 5,28, 2,22 et 5,83, et la combinaison retenue A et C à 420 k€ pour 2 350 k€](img/stage-gate-arbitrage.svg)
 
 **Sur le graphe.**
 
-- **Projet B.** La barre de valeur (400) dépasse à peine la barre de coût (180) : $R_B \approx 2{,}22$.
-- **Projets A et C.** La valeur domine largement le coût : $950 / 180$ et $1\,400 / 240$.
-- **Interprétation.** $2\,350 / 420 \approx 5{,}60$ : la combinaison retenue garde presque le ratio de ses deux meilleurs projets.
+- **Projets A et C.** La barre verte fait plus de cinq fois la barre bleue.
+- **Projet B.** Elle ne fait que 2,2 fois la bleue.
+- **Interprétation.** Le ratio classe bien les projets ici. Quand les coûts sont très différents, il peut laisser de l'argent inutilisé : on vérifie alors toutes les combinaisons.
 
-## Exercice 7 — Payer un test de marché avant la porte (exercice pivot : valeur de l'information)
+## Exercice 7 — Payer un test avant la porte (exercice pivot : probabilités)
 
 **Difficulté : 5/5**
 
-À la porte G3, le comité examine un accessoire de recharge pour chariots. S'il dit go, l'industrialisation et le lancement coûtent 760 k€ ; en cas de succès commercial, la valeur actualisée des marges vaut 2 000 k€, sinon 0. Les études donnent une probabilité de succès $P(S) = 0{,}5$.
+À la porte G3, le comité étudie un accessoire de recharge. Le go coûte $C = 760$ k€, industrialisation et lancement compris. Un succès rapporte $V = 2\,000$ k€, un échec rien. La probabilité de succès est estimée à 0,5.
 
-Plutôt que de trancher tout de suite, le comité peut prononcer **recycle** et commander un test de marché à 30 k€. Ce test n'est pas parfait : il est positif dans 80 % des cas quand le produit réussira, et dans 30 % des cas quand il échouera.
+Le comité peut aussi prononcer un recycle et payer un test de marché à 30 k€. Ce test se trompe parfois :
 
-1. Calculer la valeur espérée d'un go immédiat, sans test.
-2. Calculer la probabilité d'un test positif, puis la probabilité de succès sachant le test positif et sachant le test négatif. Quelle décision prendre dans chaque cas ?
-3. Calculer la valeur espérée de la stratégie « test, puis go seulement si positif ». Jusqu'à quel prix le test vaut-il la peine ?
+- si le produit doit réussir, le test est positif dans 80 % des cas ;
+- si le produit doit échouer, il est quand même positif dans 30 % des cas.
+
+1. Calculer la valeur espérée d'un go immédiat.
+2. Calculer la probabilité que le test soit positif.
+3. Calculer la probabilité de succès sachant que le test est positif, puis sachant qu'il est négatif.
+4. Quelle décision prendre après un test positif ? Après un test négatif ?
+5. Calculer la valeur espérée de la stratégie avec test, une fois le test payé.
+6. Jusqu'à quel prix le test vaut-il la peine ?
 
 ![Exercice 7 : arbre pondéré du test de marché ; succès S (0,5) puis test positif (0,8) ou négatif (0,2), échec (0,5) puis test positif (0,3) ou négatif (0,7) ; feuilles 0,40, 0,10, 0,15 et 0,35 ; test positif 0,55, test négatif 0,45](img/stage-gate-arbre-test.svg)
 
-**Rappel.** [Probabilités conditionnelles et loi binomiale](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : sur un arbre pondéré, la probabilité d'un chemin est le produit des probabilités de ses branches, $P(T) = P(S \cap T) + P(\overline{S} \cap T)$ (probabilités totales) et $P_T(S) = P(S \cap T) / P(T)$.
+**Rappel.** [Probabilités conditionnelles et loi binomiale](../../mathematiques/fil-4-statistiques/probabilites-conditionnelles-binomiale.md) : on multiplie les probabilités le long d'une branche de l'arbre. La probabilité du test positif est la somme des branches qui y mènent. Notons $S$ le succès et $T$ le test positif. La probabilité de $S$ sachant $T$ vaut :
 
-**Rappel.** [PMBOK](pmbok.md) : la valeur monétaire espérée (EMV) d'une option est la somme de ses issues pondérées par leurs probabilités ; on compare les options sur cette valeur.
+$$P_T(S) = \frac{P(S \cap T)}{P(T)}$$
 
 **Solution**
 
-1. **Sans test.** $E_0 = 0{,}5 \times 2\,000 - 760 = 240$ k€ : un go immédiat vaut mieux qu'un kill.
+1. $E_0 = 0{,}5 \times 2\,000 - 760 = 240$ k€.
 
-2. **Ce que dit le test.** $P(T) = 0{,}5 \times 0{,}8 + 0{,}5 \times 0{,}3 = 0{,}55$. Sachant le test positif, $P_T(S) = 0{,}40 / 0{,}55 \approx 0{,}73$ et le go vaut $0{,}73 \times 2\,000 - 760 \approx 695$ k€ : go. Sachant le test négatif, $P_{\overline{T}}(S) = 0{,}10 / 0{,}45 \approx 0{,}22$ et le go vaut environ −316 k€ : kill.
+2. Deux branches mènent à un test positif : $0{,}5 \times 0{,}8 = 0{,}40$ et $0{,}5 \times 0{,}3 = 0{,}15$. Donc $P(T) = 0{,}55$.
 
-3. **Valeur du test.** La stratégie rapporte $0{,}40 \times 2\,000 - 0{,}55 \times 760 = 382$ k€ avant le prix du test, soit $382 - 30 = 352$ k€. Le test fait gagner $382 - 240 = 142$ k€ : il vaut la peine jusqu'à 142 k€.
+3. Sachant le test positif : $0{,}40/0{,}55 \approx 0{,}727$. Sachant le test négatif : $0{,}10/0{,}45 \approx 0{,}222$.
 
-**Décision : le comité prononce recycle, paie le test de marché à 30 k€, puis dit go si le test est positif et kill s'il est négatif ; cette stratégie vaut 352 k€, contre 240 k€ pour un go immédiat.**
+4. Après un test positif, le go vaut $0{,}727 \times 2\,000 - 760 \approx 695$ k€ : **go**. Après un test négatif, il vaut $0{,}222 \times 2\,000 - 760 \approx -316$ k€ : **kill**.
+
+5. On ne paie les 760 k€ que si le test est positif. La stratégie vaut $0{,}40 \times 2\,000 - 0{,}55 \times 760 = 800 - 418 = 382$ k€, puis $382 - 30 = 352$ k€ une fois le test payé.
+
+6. Le test fait gagner $382 - 240 = 142$ k€. Il vaut la peine tant qu'il coûte moins de 142 k€.
+
+**Décision.** Le comité prononce un recycle et paie le test. La stratégie vaut 352 k€, contre 240 k€ pour un go immédiat.
 
 ::: demonstration
 
-**Données.** $P(S) = 0{,}5$ ; $P_S(T) = 0{,}8$ ; $P_{\overline{S}}(T) = 0{,}3$ ; coût du go $C = 760$ k€ ; valeur du succès $V = 2\,000$ k€ ; prix du test 30 k€.
+**Données.** Le go coûte $C$, un succès rapporte $V$. On note $S$ le succès, $\overline{S}$ l'échec, $T$ le test positif, $\overline{T}$ le test négatif. Avec le test, on dit go seulement s'il est positif.
 
-**On cherche.** $E_0$, $P(T)$, $P_T(S)$, $P_{\overline{T}}(S)$, la valeur de la stratégie avec test et le prix maximal du test.
+**On cherche.** Le gain $G$ apporté par le test, avant de le payer.
 
-**Raisonnement.** Démonstration directe : on lit les chemins de l'arbre pondéré, on applique les probabilités totales puis la définition d'une probabilité conditionnelle, et l'on compare les valeurs espérées.
+**Raisonnement.** Démonstration directe. On écrit la valeur des deux stratégies, puis leur différence.
 
-Sans test, la valeur espérée du go vaut :
+**Étape 1, la valeur avec le test.** On gagne $V$ quand le succès et le test positif arrivent ensemble, et on paie $C$ à chaque test positif :
 
-$$E_0 = P(S)\,V - C = 0{,}5 \times 2\,000 - 760 = 240$$
+$$E_T = P(S \cap T)\,V - P(T)\,C$$
 
-Par les probabilités totales, le test est positif avec la probabilité :
+**Étape 2, la valeur sans test.** On gagne $V$ à chaque succès, et on paie toujours $C$ :
 
-$$P(T) = 0{,}5 \times 0{,}8 + 0{,}5 \times 0{,}3 = 0{,}40 + 0{,}15 = 0{,}55$$
+$$E_0 = P(S)\,V - C$$
 
-Les probabilités de succès sachant le résultat du test valent :
+**Étape 3, la différence.** Le succès se partage en deux branches : $P(S) = P(S \cap T) + P(S \cap \overline{T})$. De plus, $1 - P(T) = P(\overline{T})$. On soustrait :
 
-$$P_T(S) = \frac{0{,}40}{0{,}55} \approx 0{,}727 \qquad P_{\overline{T}}(S) = \frac{0{,}10}{0{,}45} \approx 0{,}222$$
+$$G = E_T - E_0 = P(\overline{T})\,C - P(S \cap \overline{T})\,V$$
 
-Le go vaut donc environ $0{,}727 \times 2\,000 - 760 \approx 695$ après un test positif, et $0{,}222 \times 2\,000 - 760 \approx -316$ après un test négatif. On ne dit go qu'après un test positif ; la stratégie vaut alors :
+**Étape 4, séparer les tests négatifs.** Un test négatif arrive avec un succès ou avec un échec : $P(\overline{T}) = P(\overline{S} \cap \overline{T}) + P(S \cap \overline{T})$. On remplace et on regroupe :
 
-$$P(T) \times \left(P_T(S)\,V - C\right) = P(S \cap T)\,V - P(T)\,C = 800 - 418 = 382$$
+$$G = P(\overline{S} \cap \overline{T})\,C - P(S \cap \overline{T})\,(V - C)$$
 
-Le test rapporte $382 - 240 = 142$ k€ de plus que le go immédiat, avant son prix.
+**Étape 5, remplacer par les valeurs.** Ici, $P(\overline{S} \cap \overline{T}) = 0{,}35$ et $P(S \cap \overline{T}) = 0{,}10$ :
 
-**Conclusion.** Sans test, le go vaut 240 k€ ; avec le test à 30 k€ et un go seulement si le test est positif, la stratégie vaut 352 k€. Le test reste rentable jusqu'à 142 k€.
+$$G = 0{,}35 \times 760 - 0{,}10 \times 1\,240 = 266 - 124 = 142$$
+
+**Conclusion.** Le test vaut 142 k€ : les échecs qu'il évite (266 k€), moins les succès qu'il fait manquer (124 k€).
 
 :::
 
+Ce programme refait le calcul. Essayez un test moins bon, positif dans 60 % des succès :
+
 ```python run
 P_SUCCESS = 0.5
-P_POS_IF_SUCCESS = 0.8
-P_POS_IF_FAILURE = 0.3
-GO_COST = 760          # k€, industrialisation + lancement
-SUCCESS_VALUE = 2000   # k€
-TEST_PRICE = 30        # k€
+POSITIVE_IF_SUCCESS, POSITIVE_IF_FAILURE = 0.8, 0.3
+COST, VALUE, TEST_PRICE = 760, 2000, 30        # k€
 
-
-def fr(value, digits):
-    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
-
-
-no_test = P_SUCCESS * SUCCESS_VALUE - GO_COST
-p_pos = P_SUCCESS * P_POS_IF_SUCCESS + (1 - P_SUCCESS) * P_POS_IF_FAILURE
-p_success_pos = P_SUCCESS * P_POS_IF_SUCCESS / p_pos
-p_success_neg = P_SUCCESS * (1 - P_POS_IF_SUCCESS) / (1 - p_pos)
-go_pos = p_success_pos * SUCCESS_VALUE - GO_COST
-go_neg = p_success_neg * SUCCESS_VALUE - GO_COST
-with_test = p_pos * max(go_pos, 0) + (1 - p_pos) * max(go_neg, 0)
-print(f"go immédiat : {fr(no_test, 0)} k€")
-print(f"P(test positif) = {fr(p_pos, 2)} ; P(succès | +) = {fr(p_success_pos, 3)} ; "
-      f"P(succès | −) = {fr(p_success_neg, 3)}")
-print(f"go après test positif : {fr(go_pos, 0)} k€ ; après test négatif : {fr(go_neg, 0)} k€")
-print(f"stratégie avec test : {fr(with_test, 0)} k€, soit {fr(with_test - TEST_PRICE, 0)} k€ net")
-print(f"prix maximal du test : {fr(with_test - no_test, 0)} k€")
+no_test = P_SUCCESS * VALUE - COST
+both = P_SUCCESS * POSITIVE_IF_SUCCESS         # succès et test positif
+positive = both + (1 - P_SUCCESS) * POSITIVE_IF_FAILURE
+with_test = both * VALUE - positive * COST
+print(f"go immédiat : {no_test:.0f} k€")
+print(f"test puis décision : {with_test - TEST_PRICE:.0f} k€")
+print(f"prix maximal du test : {with_test - no_test:.0f} k€")
 ```
 
 ![Exercice 7, barres exactes des valeurs espérées des trois stratégies à la porte G3, en k€ : kill 0, go immédiat 240, test puis décision 382 avant le prix du test et 352 après ; l'écart de 142 k€ est le prix maximal du test](img/stage-gate-valeur-test.svg)
 
 **Sur le graphe.**
 
-- **Barre grise.** Le kill vaut 0 : c'est la référence.
-- **Barre orange.** Le go immédiat vaut 240 k€ : il paie l'industrialisation aussi dans les cas d'échec.
-- **Barre verte.** Avec le test, la valeur monte à 382 k€, puis 352 k€ une fois les 30 k€ payés.
-- **Interprétation.** Le recycle n'est pas une indécision : il achète de l'information, qui vaut 142 k€ ici parce qu'elle évite la plupart des industrialisations vouées à l'échec.
+- **Barre orange.** Le go immédiat : 240 k€.
+- **Barre verte.** La stratégie avec test : 382 k€, puis 352 k€ une fois le test payé.
+- **Interprétation.** Le recycle n'est pas une hésitation. Il achète une information, et cette information a un prix maximal que l'on sait calculer.
 
 # Ce qu'il faut retenir
 
-- Une porte tranche sur la valeur, elle ne mesure pas l'avancement.
+## Cinq questions pour vérifier
 
-  - $\boldsymbol{\text{décision} \in \{\text{go},\ \text{recycle},\ \text{kill}\}}$
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- Le coût cumulé aux portes est la ligne de base de la décision : arrêter tard coûte cher.
+1. « Le projet est à l'heure et dans son budget, donc la porte doit dire go. » Vrai ou faux ? Justifiez par une phrase.
+2. Une porte reçoit 25 dossiers et 10 passent. Calculez son taux de survie.
+3. Un projet a deux critères : le marché, de poids 0,7 et noté 3, et la technique, de poids 0,3 et notée 5. Calculez son score pondéré.
+4. Une étape coûte 200 k€. Avec une probabilité de 0,5, on lance ensuite pour 100 k€ et on gagne 700 k€. On a déjà dépensé 150 k€. Calculez la valeur espérée du go à partir de maintenant.
+5. Entre la porte G2 et la porte G3, laquelle doit être la plus sévère si l'étape qui suit G3 coûte dix fois plus que les autres ?
 
-  - $\boldsymbol{C_{\text{cum},n} = C_0 + C_1 + \cdots + C_n}$
-- Le taux de survie d'une porte révèle si le portefeuille filtre vraiment.
+**Solution**
 
-  - $\boldsymbol{S_k = \dfrac{N_{\text{passés}}}{N_{\text{présentés}}}}$
+1. **Faux : une porte juge si le projet vaut encore la peine.** Un projet à l'heure peut avoir perdu son marché. À revoir : [Travailler, puis décider](#travailler-puis-decider).
+2. **0,4.** $10/25 = 0{,}4$, soit 40 %. À revoir : [Règle 3](#regle-3-le-taux-de-survie-montre-si-les-portes-filtrent).
+3. **3,6.** $0{,}7 \times 3 + 0{,}3 \times 5 = 2{,}1 + 1{,}5 = 3{,}6$. À revoir : [Règle 4](#regle-4-le-score-pondere-compare-des-dossiers-differents).
+4. **100 k€.** $-200 + 0{,}5 \times (700 - 100) = 100$. Les 150 k€ déjà dépensés ne comptent pas. À revoir : [Règle 5](#regle-5-seul-l-argent-a-venir-compte).
+5. **G3.** C'est la dernière porte avant la grosse dépense. À revoir : [Règle 2](#regle-2-la-porte-la-plus-severe-vient-avant-l-etape-la-plus-chere).
 
-- Un dossier se compare par sa valeur rapportée à ce qu'il coûte encore.
+## L'essentiel
 
-  - $\boldsymbol{R = \dfrac{V}{C}}$
-
-- Un score de porte pondère chaque critère avant de sommer : les poids décident.
-
-  - $\boldsymbol{S = \sum_i w_i \times n_i}$
+- Une étape produit un dossier, une porte décide : go, recycle ou kill.
+- Les critères sont chiffrés et écrits avant la réunion.
+- On est le plus sévère juste avant l'étape la plus chère. La part déjà dépensée le montre :
+  - $\boldsymbol{p_k = \dfrac{C_k}{B}}$
+- Le taux de survie dit si une porte filtre vraiment :
+  - $\boldsymbol{S = \dfrac{N_s}{N_e}}$
+- Le score pondéré compare des dossiers différents avec les mêmes poids :
+  - $\boldsymbol{s = \sum_i w_i \times n_i}$
+- On décide avec l'argent à venir, jamais avec l'argent déjà dépensé :
+  - $\boldsymbol{E = -I + p\,(V - L)}$
+- Un produit lancé doit aussi payer les projets arrêtés.
+- Image mentale : au poker, on ne reste pas dans la partie à cause de ce qu'on a déjà misé. On regarde ce que la suite coûte et ce qu'elle peut rapporter.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Savoir qui décide et quand | Stages séparés par des gates go / kill / recycle | Ce que la méthode représente |
-| Éviter la porte tampon | Critères de sortie chiffrés : coût, score, marge | Règle 1 |
-| Choisir où concentrer la sévérité | Coûts croissants par stage, cumul à chaque porte | Règle 2 |
-| Diagnostiquer mon portefeuille | Taux de survie $S_k = N_{\text{passés}} / N_{\text{présentés}}$ | Règle 3 |
-| Noter un dossier à une porte | Score pondéré $S = \sum w_i n_i$, seuil go | Exercice 3 |
-| Arbitrer un budget entre projets | Ratio $R = V/C$ par projet et par combinaison | Exercice 6 |
-| Lire l'entonnoir | Taux de survie par porte, ex. 28 / 80 = 0,35 ; part lancée 6 / 80 = 7,5 % | Exercice 1 |
-| Chiffrer un produit lancé | Dépense du portefeuille $\sum n_k c_k$ divisée par les lancements, ex. 2 650 k€ | Exercice 4 |
-| Décider go ou kill | Valeur espérée de l'avenir seul, $E = -I + p\,(V - L)$ ; ignorer l'argent déjà dépensé | Exercice 5 |
-| Décider s'il faut un test avant la porte | Arbre pondéré, $P_T(S) = P(S \cap T) / P(T)$ ; valeur du test = gain de valeur espérée | Exercice 7 |
-| Réagir à un dépassement modéré | Go conditionnel avec plan de rattrapage chiffré | Exemple travaillé |
-| Ne pas jeter un dossier réparable | Recycle : manques chiffrés + délai de retour | Piège n°3 |
+| Préparer une porte | critères d'entrée (documents) et critères de sortie (seuils), écrits avant | Règle 1 |
+| Choisir la porte la plus sévère | celle qui précède l'étape la plus chère | Règle 2 |
+| Savoir si les portes filtrent | dossiers passés ÷ dossiers présentés, porte par porte | Règle 3 |
+| Noter un dossier | additionner poids × note, puis comparer au seuil ; note minimale pour la sécurité | Règle 4 |
+| Savoir quel critère améliorer | un point de plus ajoute le poids du critère : choisir un poids au moins égal au manque | Exercice 3 |
+| Chiffrer un produit lancé | dépense de tous les projets, arrêtés compris ÷ nombre de lancements | Exercice 4 |
+| Décider go ou kill | − dépense à venir + probabilité × (gain − lancement), comparé à 0 | Règle 5 |
+| Tester une estimation | chercher la probabilité qui annule la valeur du go | Exercice 5 |
+| Répartir un budget | comparer la valeur totale de chaque combinaison qui tient dans le budget | Exercice 6 |
+| Connaître le prix maximal d'un test | valeur avec le test − valeur sans le test | Exercice 7 |
 
 # Ressources et liens
 
-- [Stage-Gate expliqué (Cooper) — recherche YouTube](https://www.youtube.com/results?search_query=stage+gate+process+cooper+explained)
-- [Stage-Gate et développement de nouveau produit — recherche YouTube](https://www.youtube.com/results?search_query=stage+gate+new+product+development+francais)
-- [Arbitrage de portefeuille go kill — recherche YouTube](https://www.youtube.com/results?search_query=project+portfolio+gate+review+go+kill)
+## Sources du cours
+
+- [Robert G. Cooper, *The Stage-Gate Model: An Overview*, Stage-Gate International (en anglais)](https://www.stage-gate.com/blog/the-stage-gate-model-an-overview/) : description de la méthode par son auteur.
+- [Laurent Tournier, *Probabilités et statistiques*, université Paris 13, 2013-2014](https://www.math.univ-paris13.fr/~tournier/fichiers/ccs/poly_et_TD.pdf) : probabilités conditionnelles et probabilités totales de l'exercice 7.
+
+## Vidéos et liens
+
+- [Programme du BUT Génie mécanique et productique, annexe 10 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
+- [Vidéos : la méthode Stage-Gate et le développement de produit (YouTube)](https://www.youtube.com/results?search_query=stage+gate+new+product+development+francais)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

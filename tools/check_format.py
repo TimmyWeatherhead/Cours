@@ -1920,12 +1920,20 @@ def check_agent_order(name: str, entry: dict, entries: list[dict], report: Repor
             report.error('agents', name, 1, f'les passes de l\'{entry["name"]} doivent venir après celles de l\'{agent(previous)["name"]}')
 
 
+def is_older_series(current: dict, entry: dict, entries: list[dict]) -> bool:
+    """True when the agent made a whole series of passes after this one: the older series no longer counts (same rule as in check_agent_order)."""
+    own = [e for e in entries if e.get('agent') == entry['id']]
+    return len(own) - entry['passes'] > next(i for i, e in enumerate(own) if e is current)
+
+
 def check_kept_meaning(name: str, entry: dict, entries: list[dict], report: Report) -> None:
     """Each pass of an agent that must keep the meaning (« keeps_invariants ») left the invariants of the course as the pass before it found them."""
     for index, current in enumerate(entries):
         if current.get('agent') != entry['id']:
             continue
         before = next((e['invariants'] for e in reversed(entries[:index]) if e.get('invariants')), None)
+        if index == 0 and is_older_series(current, entry, entries):
+            continue
         if not current.get('invariants') or before is None:
             report.error('sens-modifie', name, 1, f'passe {current.get("pass")} de l\'{entry["name"]} : empreinte des invariants absente, avant ou après la passe (tools/agent_pass.py)')
         elif current['invariants'] != before:

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
-  <title>Exercice 3 : option A (P90 = 144) dépasse l'enveloppe de 140 j-h de 4 j-h, option B (P90 = 136) tient</title>
+  <title>Exercice 6 : option A (P90 = 144) dépasse l'enveloppe de 140 j-h de 4 j-h, option B (P90 = 136) tient</title>
   <rect x="5" y="5" width="910" height="410" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="460.0" y="34.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 3 — engager (A) ou re-scoper (B) sous l'enveloppe de 140 j-h</text>
+  <text x="460.0" y="34.0" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1f2937" text-anchor="middle">Exercice 6 : garder (A) ou réduire (B) le contenu, pour 140 j-h</text>
   <text x="460.0" y="56.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">Axe vertical à partir de 110 j-h ; chaque barre va du P50 (trait plein) au P90 (haut de la barre)</text>
   <line x1="120.0" y1="330.0" x2="820.0" y2="330.0" stroke="#e5e7eb" stroke-width="1"/>
   <text x="110.0" y="334.0" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="end">110</text>
@@ -24,7 +24,7 @@
   <rect x="560.0" y="230.1" width="160.0" height="99.9" fill="#059669" opacity="0.85"/>
   <line x1="560.0" y1="230.1" x2="720.0" y2="230.1" stroke="#059669" stroke-width="3"/>
   <text x="640.0" y="250.1" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">P50 = 128,17</text>
-  <text x="640.0" y="352.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="middle">B : re-scopé</text>
+  <text x="640.0" y="352.0" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#059669" text-anchor="middle">B : contenu réduit</text>
   <text x="640.0" y="370.0" font-family="Arial, sans-serif" font-size="12" fill="#374151" text-anchor="middle">L8 sur 3 ans, L12 sorti</text>
   <rect x="220" y="140.8" width="160" height="24.2" fill="#dc2626" opacity="0.35"/>
   <line x1="120.0" y1="165.0" x2="820.0" y2="165.0" stroke="#dc2626" stroke-width="2.5"/>

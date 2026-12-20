@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" font-family="Arial, Helvetica, sans-serif">
+  <title>Quelle méthode pour quelle partie ?</title>
+  <rect x="4" y="4" width="912" height="432" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Quelle méthode pour quelle partie ?</text>
+  <rect x="150.0" y="70.0" width="350.0" height="150.0" fill="#eff6ff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="325.0" y="100.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">Plan fixe</text>
+  <rect x="500.0" y="70.0" width="350.0" height="150.0" fill="#fff7ed" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="675.0" y="100.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">Essayer d’abord, figer ensuite</text>
+  <rect x="150.0" y="220.0" width="350.0" height="150.0" fill="#f9fafb" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="325.0" y="250.0" font-size="15" fill="#6b7280" text-anchor="middle" font-weight="bold">Au plus simple</text>
+  <rect x="500.0" y="220.0" width="350.0" height="150.0" fill="#ecfdf5" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="675.0" y="250.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">Agile</text>
+  <circle cx="234.0" cy="154.0" r="7" fill="#2563eb"/>
+  <text x="248.0" y="159.0" font-size="13" fill="#1f2937" text-anchor="start">moule du capot</text>
+  <circle cx="318.0" cy="196.0" r="7" fill="#2563eb"/>
+  <text x="332.0" y="201.0" font-size="13" fill="#1f2937" text-anchor="start">dossier réglementaire</text>
+  <circle cx="584.0" cy="160.0" r="7" fill="#ea580c"/>
+  <text x="598.0" y="165.0" font-size="13" fill="#1f2937" text-anchor="start">logiciel du monnayeur</text>
+  <circle cx="248.0" cy="304.0" r="7" fill="#6b7280"/>
+  <text x="262.0" y="309.0" font-size="13" fill="#1f2937" text-anchor="start">étiquettes</text>
+  <circle cx="710.0" cy="298.0" r="7" fill="#059669"/>
+  <text x="724.0" y="303.0" font-size="13" fill="#1f2937" text-anchor="start">application mobile</text>
+  <circle cx="584.0" cy="340.0" r="7" fill="#059669"/>
+  <text x="598.0" y="345.0" font-size="13" fill="#1f2937" text-anchor="start">lien de paiement</text>
+  <text x="136.0" y="140.0" font-size="13" fill="#1f2937" text-anchor="end">changer tard</text>
+  <text x="136.0" y="158.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">coûte cher</text>
+  <text x="136.0" y="290.0" font-size="13" fill="#1f2937" text-anchor="end">changer tard</text>
+  <text x="136.0" y="308.0" font-size="13" fill="#1f2937" text-anchor="end" font-weight="bold">coûte peu</text>
+  <text x="325.0" y="396.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">besoin bien connu</text>
+  <text x="675.0" y="396.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">besoin encore flou</text>
+</svg>

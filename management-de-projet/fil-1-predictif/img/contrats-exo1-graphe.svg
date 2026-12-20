@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" font-family="Arial, sans-serif">
-  <title>Graphe — Exercice 2 : le prix forfait de 250 k€ décomposé</title>
+  <title>Exercice 2 : le prix forfait de 250 k€ décomposé</title>
   <rect x="4" y="4" width="912" height="292" rx="12" fill="#fff" stroke="#e5e7eb"/>
-  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Graphe — Exercice 2 : le prix forfait de 250 k€, décomposé</text>
+  <text x="460" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1f2937" stroke="#fff" stroke-width="5" paint-order="stroke">Exercice 2 : le prix forfait de 250 k€, décomposé</text>
   <text x="460" y="54" text-anchor="middle" font-size="12" fill="#374151" stroke="#fff" stroke-width="5" paint-order="stroke">210 + 12 + 19 + 9 = 250 k€ — la prime de risque (19 k€) est l'EMV des risques transférés : 10 + 9</text>
   <rect x="110" y="100" width="588" height="60" fill="#2563eb"/>
   <rect x="698" y="100" width="34" height="60" fill="#059669"/>

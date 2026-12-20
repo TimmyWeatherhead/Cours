@@ -11,7 +11,7 @@
     </style>
   </defs>
   <rect x="4" y="4" width="912" height="442" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text class="tt h" x="40" y="36">Exercice 1 · Le score de T avec deux jeux de poids</text>
+  <text class="tt h" x="40" y="36">Exercice 1 : le score de T avec deux jeux de poids</text>
 
   <!-- ligne de base et seuil -->
   <line x1="200" y1="340" x2="790" y2="340" stroke="#9ca3af" stroke-width="1.5"/>
@@ -46,5 +46,5 @@
   <text class="t h" x="632" y="144" text-anchor="end">0,50</text>
   <text class="t h" x="632" y="116" text-anchor="end">0,50</text>
 
-  <text class="t h" x="460" y="420" text-anchor="middle">Mêmes notes, poids différents : le score passe de 3,55 à 3,25. Les poids sont un choix de gouvernance, voté et figé.</text>
+  <text class="t h" x="460" y="420" text-anchor="middle">Mêmes notes, poids différents : le score passe de 3,55 à 3,25. Les poids sont un choix, voté en début d’année.</text>
 </svg>

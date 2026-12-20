@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 6 : couper la livraison 3 en deux</title>
+  <rect x="4" y="4" width="912" height="352" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 6 : couper la livraison 3 en deux</text>
+  <text x="170.0" y="310.0" font-size="12.5" fill="#6b7280" text-anchor="middle">8</text>
+  <text x="258.8" y="310.0" font-size="12.5" fill="#6b7280" text-anchor="middle">9</text>
+  <text x="347.5" y="310.0" font-size="12.5" fill="#6b7280" text-anchor="middle">10</text>
+  <text x="436.2" y="310.0" font-size="12.5" fill="#6b7280" text-anchor="middle">11</text>
+  <text x="525.0" y="310.0" font-size="12.5" fill="#6b7280" text-anchor="middle">12</text>
+  <text x="613.8" y="310.0" font-size="12.5" fill="#6b7280" text-anchor="middle">13</text>
+  <text x="702.5" y="310.0" font-size="12.5" fill="#6b7280" text-anchor="middle">14</text>
+  <text x="791.2" y="310.0" font-size="12.5" fill="#6b7280" text-anchor="middle">15</text>
+  <text x="880.0" y="310.0" font-size="12.5" fill="#6b7280" text-anchor="middle">16</text>
+  <polyline points="170.0,54.0 170.0,290.0 880.0,290.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880.0" y="332.0" font-size="12.5" fill="#6b7280" text-anchor="end">sprint</text>
+  <text x="150.0" y="108.0" font-size="13.5" fill="#1f2937" text-anchor="end" font-weight="bold">application</text>
+  <rect x="170.0" y="85.0" width="266.2" height="36.0" fill="#a7f3d0" rx="4"/>
+  <text x="303.1" y="108.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">120 points sans la machine</text>
+  <rect x="436.2" y="85.0" width="88.8" height="36.0" fill="#059669" rx="4"/>
+  <text x="480.6" y="108.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">3a</text>
+  <text x="150.0" y="188.0" font-size="13.5" fill="#1f2937" text-anchor="end" font-weight="bold">machine</text>
+  <rect x="170.0" y="165.0" width="355.0" height="36.0" fill="#bfdbfe" rx="4"/>
+  <text x="347.5" y="188.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">pièces prévues</text>
+  <rect x="525.0" y="165.0" width="266.2" height="36.0" fill="#ea580c" rx="4"/>
+  <text x="658.1" y="188.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">retard : 3 sprints</text>
+  <text x="150.0" y="248.0" font-size="13.5" fill="#1f2937" text-anchor="end" font-weight="bold">essais finaux</text>
+  <rect x="720.2" y="225.0" width="71.0" height="36.0" fill="#2563eb" rx="4"/>
+  <text x="755.8" y="248.0" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">3b</text>
+  <polyline points="525.0,70.0 525.0,290.0" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="533.0" y="76.0" font-size="12.5" fill="#dc2626" text-anchor="start" font-weight="bold">date promise</text>
+</svg>

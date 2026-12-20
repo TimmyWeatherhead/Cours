@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 5, graphe exact du coût espéré du forfait plafonné en fonction du plafond L, de 280 à 480 k€ : il monte par segments jusqu&#x27;à 343,35 k€, croise le coût espéré de la régie, 327 k€ en tirets orange, à L = 360,75 k€ ; au plafond proposé de 340 k€ il vaut 318,7 k€</title>
+<title id="t">Exercice 5, graphe exact du coût moyen du forfait plafonné en fonction du plafond L, de 280 à 480 k€ : il monte par segments jusqu&#x27;à 343,35 k€, croise le coût moyen de la régie, 327 k€ en tirets orange, à L = 360,75 k€ ; au plafond proposé de 340 k€ il vaut 318,7 k€</title>
 <rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
 <line x1="110.0" y1="370.0" x2="720.0" y2="370.0" stroke="#e5e7eb" stroke-width="1"/>
@@ -63,5 +63,5 @@
 <circle cx="356.3" cy="182.0" r="6" fill="#dc2626"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="346.3" y="170.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">360,75</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="689.5" y="108.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">343,35</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : coût espéré du forfait plafonné selon le plafond</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="40.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 5 : coût moyen du forfait plafonné selon le plafond</text>
 </svg>

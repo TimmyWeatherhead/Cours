@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 7 : les plans possibles et le meilleur</title>
+  <rect x="4" y="4" width="912" height="452" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : les plans possibles et le meilleur</text>
+  <polyline points="80.0,400.0 620.0,400.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="404.0" font-size="12.5" fill="#6b7280" text-anchor="end">0</text>
+  <polyline points="80.0,352.9 620.0,352.9" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="356.9" font-size="12.5" fill="#6b7280" text-anchor="end">2</text>
+  <polyline points="80.0,305.7 620.0,305.7" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="309.7" font-size="12.5" fill="#6b7280" text-anchor="end">4</text>
+  <polyline points="80.0,258.6 620.0,258.6" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="262.6" font-size="12.5" fill="#6b7280" text-anchor="end">6</text>
+  <polyline points="80.0,211.4 620.0,211.4" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="215.4" font-size="12.5" fill="#6b7280" text-anchor="end">8</text>
+  <polyline points="80.0,164.3 620.0,164.3" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="168.3" font-size="12.5" fill="#6b7280" text-anchor="end">10</text>
+  <polyline points="80.0,117.1 620.0,117.1" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="121.1" font-size="12.5" fill="#6b7280" text-anchor="end">12</text>
+  <polyline points="80.0,70.0 620.0,70.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="70.0" y="74.0" font-size="12.5" fill="#6b7280" text-anchor="end">14</text>
+  <text x="80.0" y="420.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0</text>
+  <text x="157.1" y="420.0" font-size="12.5" fill="#6b7280" text-anchor="middle">2</text>
+  <text x="234.3" y="420.0" font-size="12.5" fill="#6b7280" text-anchor="middle">4</text>
+  <text x="311.4" y="420.0" font-size="12.5" fill="#6b7280" text-anchor="middle">6</text>
+  <text x="388.6" y="420.0" font-size="12.5" fill="#6b7280" text-anchor="middle">8</text>
+  <text x="465.7" y="420.0" font-size="12.5" fill="#6b7280" text-anchor="middle">10</text>
+  <text x="542.9" y="420.0" font-size="12.5" fill="#6b7280" text-anchor="middle">12</text>
+  <text x="620.0" y="420.0" font-size="12.5" fill="#6b7280" text-anchor="middle">14</text>
+  <polyline points="80.0,64.0 80.0,400.0 620.0,400.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="620.0" y="442.0" font-size="12.5" fill="#6b7280" text-anchor="end">machines standard (x)</text>
+  <text x="76.0" y="56.0" font-size="12.5" fill="#6b7280" text-anchor="start">machines spéciales (y)</text>
+  <polygon points="80.0,400.0 542.9,400.0 234.3,211.4 80.0,164.3" fill="#059669" fill-opacity="0.18"/>
+  <polyline points="80.0,164.3 620.0,329.3" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polyline points="80.0,117.1 542.9,400.0" fill="none" stroke="#ea580c" stroke-width="2.5"/>
+  <polyline points="157.1,180.0 620.0,368.6" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="7 5"/>
+  <circle cx="80.0" cy="400.0" r="5" fill="#1f2937"/>
+  <text x="96.0" y="392.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">0</text>
+  <circle cx="542.9" cy="400.0" r="5" fill="#1f2937"/>
+  <text x="564.9" y="390.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">240</text>
+  <circle cx="80.0" cy="164.3" r="5" fill="#1f2937"/>
+  <text x="108.0" y="156.3" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">300</text>
+  <circle cx="234.3" cy="211.4" r="7" fill="#dc2626"/>
+  <text x="258.3" y="201.4" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">320</text>
+  <polyline points="650.0,110.0 684.0,110.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <text x="692.0" y="114.0" font-size="13.5" fill="#2563eb" text-anchor="start" font-weight="bold">études : x + 2y = 20</text>
+  <polyline points="650.0,140.0 684.0,140.0" fill="none" stroke="#ea580c" stroke-width="3"/>
+  <text x="692.0" y="144.0" font-size="13.5" fill="#ea580c" text-anchor="start" font-weight="bold">atelier : x + y = 12</text>
+  <polyline points="650.0,170.0 684.0,170.0" fill="none" stroke="#7c3aed" stroke-width="3" stroke-dasharray="7 5"/>
+  <text x="692.0" y="174.0" font-size="13.5" fill="#7c3aed" text-anchor="start" font-weight="bold">marge de 320 k€</text>
+  <text x="650.0" y="215.0" font-size="13" fill="#1f2937" text-anchor="start">Le nombre à côté de</text>
+  <text x="650.0" y="234.0" font-size="13" fill="#1f2937" text-anchor="start">chaque sommet est sa</text>
+  <text x="650.0" y="253.0" font-size="13" fill="#1f2937" text-anchor="start">marge en k€.</text>
+  <text x="650.0" y="300.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">Meilleur plan :</text>
+  <text x="650.0" y="322.0" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">4 standard, 8 spéciales</text>
+</svg>

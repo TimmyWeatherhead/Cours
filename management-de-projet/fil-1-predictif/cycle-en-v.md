@@ -6,232 +6,376 @@ classe: BAC+1
 filiere: [BUT]
 tags: [industrie, cycle-en-v, validation]
 ordre: 2
-resume: Le cycle en V relie chaque niveau d'exigences à son niveau d'essais : la descente décompose les besoins du client, la remontée prouve qu'ils sont satisfaits. C'est le squelette des projets industriels prédictifs, de la machine spéciale au système embarqué.
+resume: Le cycle en V relie chaque document de conception à l'essai qui le prouve. Le cours apprend à écrire une exigence que l'on peut tester, à suivre une campagne d'essais avec deux indicateurs, et à décider ce que l'on signe à la réception d'une machine.
 ---
 
-> **Fil rouge 1 (prédictif & gouvernance)** · **Référentiel : ISO/IEC/IEEE 15288 (ingénierie système)** · **Vient de** : [Cycle de vie d'un projet](cycle-de-vie.md) · **Sert à** : [Waterfall et chemin critique](waterfall-chemin-critique.md), [PRINCE2](prince2.md), [Stage-Gate](stage-gate.md)
+> **Fil rouge 1 (prédictif & gouvernance)** · **Vient de** : [Cycle de vie d'un projet](cycle-de-vie.md) · **Sert à** : [Waterfall et chemin critique](waterfall-chemin-critique.md), [PRINCE2](prince2.md), [Stage-Gate](stage-gate.md)
 >
-> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.09 « Organisation et pilotage industriel » (conduite de projet) et ressources de conception (vérification et validation) ; référentiel du métier : ISO/IEC/IEEE 15288
+> **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.09 « Organisation et pilotage industriel », partie gestion de projet ; référentiel du métier : norme ISO/IEC/IEEE 15288:2023 sur les processus du cycle de vie des systèmes
+
+**À la fin de ce cours, vous saurez :**
+
+- associer chaque document de conception à l'essai qui le prouve (exercice 1) ;
+- mesurer la couverture d'un plan d'essais et repérer ce qui manque (exercice 2) ;
+- suivre une campagne d'essais et prévoir sa date de fin (exercices 3 et 4) ;
+- chiffrer un renfort et le comparer aux pénalités de retard (exercices 4 et 5) ;
+- décider quand figer la conception et quand signer un essai (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la méthode représente](#ce-que-la-methode-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les règles et les indicateurs](#les-regles-et-les-indicateurs), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges).
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la méthode représente
 
 ## Le problème que le V résout
 
-Le cycle de vie d'un projet décrit des phases : on exprime le besoin, on conçoit, on réalise, on essaie, on réceptionne. Le modèle Waterfall les aligne en cascade : chaque phase se termine avant que la suivante ne commence.
+Un atelier livre une machine à son client. Elle tourne, mais elle ne fait pas ce que le client attendait. Personne ne sait dire quelle phrase du cahier des charges n'est pas respectée, ni quand l'erreur est entrée dans les plans.
 
-Sur le terrain industriel, cette cascade a un défaut coûteux : elle ne dit pas **qui prouve quoi, et quand**. Un intégrateur de machines spéciales le découvre à la réception : la machine fonctionne, mais ne fait pas ce que le client attendait.
+Le [cycle de vie d'un projet](cycle-de-vie.md) donne l'ordre des phases : besoin, conception, réalisation, essais, réception. Il ne dit pas **qui prouve quoi, et quand**.
 
-Personne ne sait dire quelle phrase du cahier des charges est violée, ni quand le malentendu s'est glissé dans les plans.
+Le **cycle en V** répond par une règle : **chaque document de conception a son essai**. Dès que l'on écrit un document, on prévoit l'essai qui le vérifiera.
 
-Le cycle en V est né de l'ingénierie système, pour les systèmes embarqués (défense, puis automobile et machines spéciales). Il répond par une règle simple : **chaque niveau de description a son niveau de preuve**. On ne descend dans le détail qu'à condition de savoir comment on remontera.
+::: facile
+Le **cycle en V** sert à prouver qu'un produit est conforme.
+On écrit d'abord ce que le produit doit faire.
+On prévoit tout de suite l'essai qui le prouvera.
+À la fin, on fait les essais un par un.
+Chaque document a son essai.
+:::
 
-Le V n'est donc pas une cascade redevenue à la mode : c'est un contrat de preuve entre deux branches, celle des exigences à gauche et celle des essais à droite.
+## La descente : du besoin au détail
 
-## La descente : décomposer sans perdre le besoin
+La branche gauche du V va du général au particulier, en quatre documents :
 
-La branche gauche du V décompose, du général au particulier :
+- **les besoins du client** : ce qu'il veut pouvoir faire ;
+- **les exigences** : ces besoins traduits en valeurs mesurables, réunies dans le **dossier de spécification** ;
+- **l'architecture** : les sous-ensembles de la machine, et la façon dont ils se raccordent ;
+- **la conception détaillée** : les plans de pièces et les programmes.
 
-- les **besoins du client** ;
-- les **exigences chiffrées**, réunies dans le dossier de spécification ;
-- l'**architecture** du système : quels sous-ensembles, quelles interfaces ;
-- la **conception détaillée** : plans de pièces, programmes d'automatisme.
+À chaque niveau, on se demande : *que faut-il pour satisfaire le niveau au-dessus ?*
 
-À chaque niveau, la même question : *que faut-il pour satisfaire le niveau au-dessus ?* Une exigence du haut qu'on ne retrouve nulle part en bas sera oubliée ; un détail du bas qui ne remonte à rien est une spéculation coûteuse.
+Une exigence du haut que l'on ne retrouve pas en bas sera oubliée. Un détail du bas qui ne sert aucune exigence coûte de l'argent pour rien.
 
-## La remontée : prouver, pas expliquer
+::: facile
+On part du besoin du client.
+On le transforme en nombres à respecter.
+On découpe la machine en morceaux.
+On dessine chaque morceau.
+C'est la **descente** du V.
+:::
 
-La branche droite remonte les preuves dans l'ordre inverse :
+## La remontée : prouver, du détail au besoin
 
-- les **essais unitaires** vérifient la conception détaillée ;
-- les **essais d'intégration** vérifient l'architecture ;
-- les **essais de qualification** chez le fournisseur (FAT, *Factory Acceptance Test*) valident la spécification ;
-- l'**acceptation** sur le site du client (SAT, *Site Acceptance Test*) valide les besoins initiaux.
+La branche droite fait les essais dans l'ordre inverse, du plus petit morceau à la machine entière :
 
-Un défaut détecté en bas n'est pas seulement réparé : il interroge le document d'en face. Chaque flèche horizontale dit « cet essai vérifie ce document signé » : c'est ce qui distingue le V d'un simple planning d'essais.
+- **les essais unitaires** : un sous-ensemble seul, comparé à ses plans ;
+- **les essais d'intégration** : les sous-ensembles assemblés, comparés à l'architecture ;
+- **la recette en usine** (FAT, de l'anglais *factory acceptance test*) : la machine complète, chez le fournisseur, comparée au dossier de spécification ;
+- **la recette sur site** (SAT, *site acceptance test*) : la machine installée chez le client, comparée à ses besoins.
+
+Chaque essai se termine par un **procès-verbal** (PV) : un compte rendu signé, avec la valeur mesurée. Si un essai échoue, on répare la pièce, et on relit aussi le document d'en face : l'erreur vient peut-être de lui.
 
 ```mermaid
 flowchart TB
-    B["Besoins du client<br/>valeurs mesurables"] --> E["Exigences<br/>dossier de spécification"]
+    B["Besoins du client"] --> E["Exigences<br/>dossier de spécification"]
     E --> A["Architecture<br/>du système"]
     A --> D["Conception détaillée<br/>des sous-ensembles"]
-    D --> F["Réalisation<br/>fabrication"]
+    D --> F["Réalisation"]
     F --> U["Essais unitaires<br/>vérifient la conception"]
     U --> I["Essais d'intégration<br/>vérifient l'architecture"]
-    I --> Q["FAT<br/>valide la spécification"]
-    Q --> S["SAT / acceptation<br/>valide les besoins"]
+    I --> Q["FAT<br/>vérifie la spécification"]
+    Q --> S["SAT<br/>valide les besoins"]
 ```
 
-![Le cycle en V : à gauche la descente des besoins vers la conception détaillée, à droite la remontée des essais unitaires vers l'acceptation, avec quatre flèches en miroir qui relient chaque document à l'essai qui le valide](img/cycle-en-v-schema.svg)
+![Le cycle en V : à gauche la descente des besoins du client vers la conception détaillée, à droite la remontée des essais unitaires vers l'acceptation (SAT), avec quatre flèches vertes en miroir qui relient chaque document à son essai](img/cycle-en-v-schema.svg)
 
-> **À retenir** : le cycle en V n'est pas un planning, c'est un contrat de preuve. Chaque flèche horizontale dit « cet essai vérifie ce document ».
+**Sur le schéma.**
+
+- **Flèches bleues.** La descente : chaque document détaille celui du dessus.
+- **Flèches orange.** La remontée : chaque essai porte sur un ensemble plus grand que le précédent.
+- **Flèches vertes.** Le miroir : elles relient un document à l'essai qui le prouve.
+- **Interprétation.** Plus un document est en haut, plus son essai arrive tard. Une erreur dans les besoins se voit donc à la toute fin, quand elle coûte le plus cher.
+
+::: facile
+On teste d'abord les petits morceaux.
+On teste ensuite les morceaux assemblés.
+Puis on teste la machine entière chez le fabricant.
+C'est la recette en usine (FAT).
+Enfin, on la teste chez le client.
+C'est la recette sur site (SAT).
+Chaque essai donne un papier signé, le procès-verbal (PV).
+:::
+
+## Vérifier ou valider
+
+Les deux mots se ressemblent, mais ils ne posent pas la même question. Le guide d'ingénierie système de la NASA les distingue ainsi :
+
+| | Question | On compare la machine à… | Exemple |
+|---|---|---|---|
+| **Vérifier** | l'a-t-on bien construite ? | un document : plan, architecture, spécification | la cadence mesurée atteint les 60 sachets par minute écrits |
+| **Valider** | a-t-on construit la bonne machine ? | l'usage réel du client | l'opérateur emballe sa production du lundi sans s'arrêter |
+
+Dans le V, les trois premiers essais **vérifient** et le dernier **valide**. Une machine peut être vérifiée et ne pas être validée : elle respecte tout ce qui est écrit, mais le document avait oublié un besoin.
+
+> **À retenir** : le cycle en V n'est pas un planning, c'est une suite de preuves.
 >
-> Si la paire n'existe pas, le niveau n'est pas maîtrisé, et la réception devient un examen de rattrapage.
+> Chaque document de la descente a son essai dans la remontée.
+
+::: facile
+**Vérifier**, c'est comparer la machine au document.
+**Valider**, c'est comparer la machine au besoin du client.
+On peut avoir bien suivi un mauvais document.
+La machine est alors vérifiée, mais pas validée.
+:::
+
+## Quand le V aide, quand il gêne
+
+| Situation | Le cycle en V… | Quoi faire |
+|---|---|---|
+| Machine, véhicule, appareil de sécurité : il faut des preuves | **aide** : chaque exigence a son essai | l'appliquer en entier |
+| Technique connue, besoin stable | **aide** : on peut tout écrire avant de construire | figer les exigences tôt |
+| Une partie de la machine n'a jamais été essayée | **gêne** : on découvre à la fin que le principe ne marche pas | essayer cette partie avant de figer (exercice 6) |
+| Logiciel dont le besoin change chaque mois | **gêne** : les documents sont faux avant d'être finis | livrer par petits morceaux avec [Scrum](../fil-2-agilite/scrum.md) |
+| Machine connue avec un logiciel nouveau | **aide** pour la machine seulement | une [approche hybride](../fil-4-pilotage/hybrides.md) |
+
+Revenir en arrière n'est pas interdit. Le V demande seulement que le retour soit écrit, chiffré et accepté.
+
+::: facile
+Le V marche bien quand on sait déjà comment construire.
+Il marche bien quand la sécurité compte.
+Il marche mal quand l'idée est toute nouvelle.
+Dans ce cas, on fait d'abord un petit essai.
+:::
 
 # Les règles et les indicateurs
 
-## Règle 1 — Une exigence qui ne se teste pas n'est pas une exigence
+## Règle 1 : une exigence se teste, sinon c'est un souhait
 
-Cette règle prévient l'échec le plus coûteux du V : le litige de réception. « La machine doit être fiable » ne peut être ni satisfait ni violé : rien ne permet de trancher, et la discussion reviendra au moment exact où le projet doit se clore.
+Cette règle évite le litige de réception. « La machine doit être rapide » ne peut être ni prouvé ni contredit : le client et le fournisseur auront chacun leur avis, au moment où il faut payer.
 
-La règle impose donc de réécrire chaque besoin en phrase **impérative, chiffrée et conditionnée**, puis de la numéroter : c'est le passage du cahier des charges au dossier de spécification.
+On réécrit donc chaque besoin en une phrase qui contient quatre éléments :
 
-La numérotation (EX-001, EX-002…) paraît bureaucratique. Elle permet pourtant de parler d'une exigence en réunion sans la réécrire, et de la retrouver dans tous les documents.
+- **un verbe** qui oblige : « la machine emballe », « l'arrêt coupe » ;
+- **une valeur** avec son unité et son sens : au moins 60 sachets par minute ;
+- **une condition** de mesure : sur des sachets de 500 g ;
+- **un numéro** : EX-014, pour « exigence 14 », que l'on cite ensuite partout.
 
-![Panorama en deux panneaux : à gauche la demande floue du client avec trois questions ouvertes, à droite les exigences numérotées EX-014, EX-015, EX-016 du dossier de spécification, chacune reliée à son essai](img/cycle-en-v-exigences.svg)
-
-**Sur le schéma.**
-
-- **Traduction.** « Rapide » devient « cadence ≥ 60 sachets/min » et gagne un essai dédié.
-- **Règle de lecture.** Une exigence sans essai possible est un souhait ; un essai sans exigence en face est un coût sans objet.
-- **Interprétation.** Le dossier de spécification se lit comme une liste de choses mesurables, pas comme une liste d'intentions.
-
-## Règle 2 — Valider en miroir, niveau par niveau
-
-Cette règle prévient l'empilement de défauts. Si l'on saute un niveau de preuve, par exemple des sous-ensembles jamais essayés seuls et assemblés directement pour la FAT, chaque défaut se cache derrière les autres : le diagnostic à la FAT prend des semaines.
-
-La règle impose donc le miroir : on ne remonte un niveau que lorsque le niveau du dessous est prouvé, par un procès-verbal (PV) d'essai signé. Le miroir se lit dans les deux sens : un essai qui échoue rouvre le document d'en face, pas seulement la pièce.
-
-![Quatre lignes en miroir : besoins du client vers SAT, dossier de spécification vers FAT, architecture vers essais d'intégration, conception détaillée vers essais unitaires, chaque flèche marquée valide ou vérifie](img/cycle-en-v-miroir.svg)
+![Panorama en deux panneaux : à gauche la demande floue du client avec trois questions ouvertes, à droite les exigences numérotées EX-014, EX-015 et EX-016 du dossier de spécification, chacune reliée à son essai](img/cycle-en-v-exigences.svg)
 
 **Sur le schéma.**
 
-- **Lecture.** Un plan de campagne : la remontée est l'image inversée de la descente, au niveau près.
-- **Cases de droite.** Elles contiennent des PV signés, pas des impressions.
-- **Interprétation.** C'est la différence entre *prouver* et *expliquer*.
+- **À gauche.** Les mots du client, et la question que chacun laisse ouverte.
+- **À droite.** « Rapide » devient « cadence ≥ 60 sachets/min », avec un essai : FAT-07, le septième essai de la recette en usine.
+- **Interprétation.** Une exigence sans essai possible est un souhait. Un essai sans exigence coûte du temps sans rien prouver.
 
-## Règle 3 — Spécification et plan de vérification naissent ensemble
+## Règle 2 : on ne monte d'un niveau que si celui du dessous est prouvé
 
-Cette règle prévient le V dessiné après coup pour remplir un dossier. Le dossier de spécification et le plan de vérification s'écrivent **en même temps** et se relisent en revue croisée : l'ingénieur essais lit les exigences et demande, pour chacune, « comment veux-tu que je la mesure ? ».
+Cette règle évite les pannes cachées. Supposons que l'on assemble des sous-ensembles jamais essayés seuls, puis que la machine s'arrête à la FAT. La cause peut être partout, et la recherche prend des semaines.
 
-Les deux documents sont gelés ensemble au même jalon. Après le gel, toute évolution passe par une demande de modification chiffrée (délai, coût, essais), ou par une dérogation écrite acceptée par le client ; jamais par un accord verbal.
+On ne passe donc au niveau suivant qu'avec les PV du niveau précédent. Si un écart est acceptable, le client l'accepte par écrit : c'est une **dérogation**.
+
+![Quatre lignes en miroir : besoins du client et SAT (valide), dossier de spécification et FAT, architecture et essais d'intégration, conception détaillée et essais unitaires (vérifie pour les trois)](img/cycle-en-v-miroir.svg)
+
+**Sur le schéma.**
+
+- **Lecture.** Chaque ligne est une paire : un document à gauche, son essai à droite.
+- **Ordre.** On descend la colonne de gauche, puis on remonte celle de droite.
+- **Interprétation.** S'il manque une case à droite, le document en face n'est prouvé par rien.
+
+## Règle 3 : la spécification et le plan d'essais s'écrivent ensemble
+
+Cette règle évite les essais inventés après coup, qui confirment ce que l'on a déjà fabriqué. Le **plan de vérification** décrit les essais, leurs moyens et leurs critères. Il s'écrit en même temps que la spécification.
+
+Au moment de la relecture, la personne chargée des essais demande pour chaque exigence : « comment vais-je la mesurer ? » Une exigence sans réponse est réécrite tout de suite.
+
+Les deux documents sont ensuite figés à la même date : c'est le **jalon de gel**. Après lui, tout changement passe par une demande écrite, avec son coût, son délai et les essais à refaire.
 
 ![Le dossier de spécification et le plan de vérification en vis-à-vis, reliés par un jalon de gel en losange, avec en dessous la matrice de traçabilité qui relie chaque exigence à ses essais](img/cycle-en-v-spec-essais.svg)
 
 **Sur le schéma.**
 
-- **Couple inséparable.** La gauche et la droite du V se préparent avant de se parcourir.
-- **Matrice de traçabilité.** En bas, chaque ligne relie une exigence EX-xxx aux essais qui la vérifient.
-- **Interprétation.** Une ligne vide signale un trou avant qu'il ne coûte des semaines.
+- **En haut.** Les deux documents, figés ensemble au losange violet.
+- **En bas.** La **matrice de traçabilité** : un tableau avec une ligne par exigence et la liste de ses essais. UNI, INT et FAT sont les essais unitaires, d'intégration et de recette en usine.
+- **Interprétation.** Une ligne vide montre un oubli, au moment où il ne coûte encore presque rien.
 
-## Indicateurs : couverture, écart et ratio de campagne
+## Indicateur 1 : la couverture
 
-Trois chiffres suffisent pour piloter un V. Le **taux de couverture** mesure si le filet est complet : la proportion d'exigences reliées à au moins un essai.
+La **couverture** dit si le plan d'essais est complet. Notons $N$ le nombre d'exigences et $N_c$ le nombre de celles qui ont au moins un essai prévu :
 
-$$\text{Couverture} = \frac{\text{exigences couvertes par un essai}}{\text{exigences totales}}$$
-
-La **campagne d'essais** se suit comme un petit projet, avec son plan cumulé et son réalisé cumulé, semaine par semaine :
-
-$$\text{Écart} = \text{Plan cumulé} - \text{Réalisé cumulé}$$
-
-$$\text{Ratio d'avancement} = \frac{\text{Réalisé cumulé}}{\text{Plan cumulé}}$$
-
-Un ratio inférieur à 1 signifie que la campagne traîne : chaque semaine d'écart se paye au niveau suivant (installation, mise en production), car le planning du client est calé sur la fin de la FAT.
-
-```python run
-plan = [8, 20, 36, 56, 80, 104, 124, 140, 150, 156, 160, 160]
-real = [6, 16, 30, 48, 70, 92, 118, 138, 150, 157, 160, 160]
-for week, (p, r) in enumerate(zip(plan, real), 1):
-    print(f"S{week:02d}  plan {p:3d}  réalisé {r:3d}  écart {p - r:3d}  ratio {r / p:.2f}")
-```
+$$C = \frac{N_c}{N}$$
 
 **Ce que cela représente.**
 
-- **Données.** Plan et réalisé cumulés de la campagne FAT, sur 12 semaines.
-- **Méthode.** On calcule chaque semaine $\text{écart} = \text{plan} - \text{réalisé}$ et $\text{ratio} = \text{réalisé} / \text{plan}$.
-- **Résultat.** Ratio minimal $6/8 = 0{,}75$ en S1, écart maximal $104 - 92 = 12$ en S6, équilibre en S9 ($150 = 150$).
-- **Interprétation.** En S1, le banc d'essai n'est prêt qu'en milieu de semaine ; en S10, la campagne a une exigence d'avance.
+- **Données.** Par exemple, 50 exigences, dont 45 ont un essai.
+- **Résultat.** $C = 45/50 = 0{,}9$, soit 90 %. C'est une proportion, sans unité.
+- **Interprétation.** Cinq exigences ne seront jamais prouvées si l'on ne fait rien. On vise 100 % au jalon de gel, et on regarde d'abord les exigences de sécurité.
 
-## Tableau des symboles et termes
+La couverture parle d'essais **prévus**. Elle ne dit pas s'ils sont faits, ni s'ils sont réussis.
 
-| Terme | Signification | Exemple de terrain |
+## Indicateurs 2 et 3 : l'écart et le ratio d'avancement
+
+Pendant les essais, on compte les exigences **closes**, celles dont le PV est signé. On compare deux cumuls à la fin de la semaine $t$ : $P_t$, le nombre prévu par le plan, et $R_t$, le nombre réel. L'**écart** est une différence :
+
+$$e_t = P_t - R_t$$
+
+Le **ratio d'avancement** est un quotient :
+
+$$r_t = \frac{R_t}{P_t}$$
+
+**Ce que cela représente.**
+
+- **Données.** À la fin de la semaine 2, le plan prévoit 20 exigences closes, et 16 le sont.
+- **Résultat.** $e_2 = 20 - 16 = 4$ exigences et $r_2 = 16/20 = 0{,}8$.
+- **Interprétation.** L'écart dit combien d'exigences il faut rattraper. Le ratio dit à quelle vitesse on avance par rapport au plan : 80 %.
+
+Le ratio sert aussi à prévoir. Si le plan est régulier et que la cadence ne change pas, une campagne prévue en $T$ semaines se terminera en :
+
+$$D = \frac{T}{r}$$
+
+Avec un ratio de 0,8, une campagne de 12 semaines en prendra $12/0{,}8 = 15$. L'exercice 4 démontre cette formule.
+
+Dès que le ratio passe sous 1, on cherche la cause et on choisit : ajouter des moyens, ou prévenir le client de la nouvelle date.
+
+## Tableau des symboles et des termes
+
+| Symbole ou terme | Signification | Exemple |
 |---|---|---|
-| Exigence | besoin traduit en valeur mesurable et numérotée | EX-014 : cadence ≥ 60 sachets/min |
-| Dossier de spécification | document qui liste et chiffre les exigences | 240 exigences de la machine d'ensachage |
-| Plan de vérification | document qui décrit essais, moyens, critères | 168 essais sur banc FAT instrumenté |
-| Matrice de traçabilité | tableau exigence ↔ essai | EX-016 → INT-03 |
-| FAT | essais de qualification chez le fournisseur | machine complète sur banc, 12 semaines |
-| SAT | essais d'acceptation chez le client | 2 semaines de production témoin |
-| PV d'essais | preuve signée d'un essai | PV FAT-07 : 61,4 sachets/min relevés |
-| Jalon de gel | date où le dossier de spécification est figé | M3 : spécifications gelées |
-| Dérogation | écart accepté par écrit au dossier gelé | tolérance de soudure élargie, signée client |
+| Exigence | besoin traduit en valeur mesurable et numéroté | EX-014 : au moins 60 sachets par minute |
+| Dossier de spécification | document qui réunit les exigences | 240 exigences pour la machine d'ensachage |
+| Plan de vérification | document qui décrit les essais et leurs critères | 168 essais |
+| Matrice de traçabilité | tableau qui relie chaque exigence à ses essais | EX-016 → INT-03 |
+| PV | procès-verbal, compte rendu signé d'un essai | PV FAT-07 : 61,4 sachets par minute |
+| FAT | recette en usine, chez le fournisseur | machine complète, 12 semaines |
+| SAT | recette sur site, chez le client | 2 semaines de production |
+| Jalon de gel | date où les deux documents sont figés | troisième mois du projet, noté M3 |
+| Dérogation | écart accepté par écrit | tolérance élargie, signée du client |
+| $C$ | couverture, sans unité | $240/240 = 1$ |
+| $P_t$, $R_t$ | exigences closes, prévues et réelles, en fin de semaine $t$ | 104 et 92 en semaine 6 |
+| $e_t$, $r_t$ | écart (en exigences) et ratio (sans unité) | 12 et 0,88 en semaine 6 |
+| $T$, $D$ | durée prévue et durée estimée, en semaines | exercice 4 |
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    C["Cycle de vie<br/>et Waterfall"] --> V["Cycle en V<br/>décomposer, valider en miroir"]
-    V --> P["PRINCE2<br/>gouvernance par jalons"]
-    V --> SG["Stage-Gate<br/>portes de décision"]
-    V --> H["Approches hybrides<br/>V par sous-ensembles"]
+    C["Cycle de vie<br/>phases et jalons"] --> V["Cycle en V<br/>une preuve par document"]
+    V --> W["Waterfall et chemin critique<br/>mettre les tâches en ordre"]
+    V --> P["PRINCE2<br/>autoriser chaque étape"]
+    V --> SG["Stage-Gate<br/>décider à chaque porte"]
+    V --> H["Approches hybrides<br/>V pour une partie"]
 ```
 
-Le cycle en V est le deuxième maillon du fil prédictif : le [cycle de vie](cycle-de-vie.md) donne les phases, le V leur donne leur **règle de preuve**. Le Waterfall aligne les phases, mais laisse chaque équipe décider seule de ce qui mérite vérification ; le V verrouille cette question niveau par niveau.
+Le [cycle de vie](cycle-de-vie.md) donne les phases et les jalons. Le V ajoute la preuve : on franchit un jalon avec des PV, pas avec des promesses. Les maillons suivants s'en servent :
 
-Le V fournit aussi le squelette technique des méthodes suivantes :
-
-- **[PRINCE2](prince2.md)** l'habille de gouvernance : les jalons de gel et de qualification deviennent les points où le comité de pilotage autorise, ou non, la suite.
-- **[Stage-Gate](stage-gate.md)** le transpose au développement de produit : les portes de décision s'appuient sur les niveaux de preuve pour investir ou arrêter.
-
-Dans les deux cas, la règle tient : on ne franchit une porte qu'avec des PV, pas avec des promesses.
+- **[Waterfall et chemin critique](waterfall-chemin-critique.md).** Les essais deviennent des tâches du planning, avec leurs durées.
+- **[PRINCE2](prince2.md).** Le comité autorise l'étape suivante en s'appuyant sur les PV.
+- **[Stage-Gate](stage-gate.md).** Chaque porte demande un niveau de preuve avant d'investir davantage.
 
 # Exemple travaillé
 
-Une PME de machines spéciales doit livrer une machine d'ensachage pour la ligne de conditionnement d'un client agroalimentaire. Contrat : 900 k€, livraison à M14, pénalité de retard de 8 k€ par semaine calendaire.
+Un constructeur de machines, entreprise inventée, doit livrer une machine d'ensachage à une usine agroalimentaire. Le contrat prévoit 900 k€, une livraison au mois M14 et une pénalité de 8 k€ par semaine de retard.
 
 ![Le terrain du projet : à gauche l'atelier du fournisseur avec la machine complète et le banc FAT, à droite le site du client avec la ligne de conditionnement et les essais SAT](img/cycle-en-v-machine.svg)
 
-**Étape 1 — Écrire le dossier de spécification.** Le cahier des charges du client compte 22 pages de souhaits. Avec le bureau d'études, le chef de projet les traduit en 240 exigences numérotées :
+**Étape 1, écrire les exigences.** Le cahier des charges du client contient 22 pages de souhaits. Le bureau d'études les traduit en exigences numérotées : 62 viennent du client, 28 de la réglementation des machines et 150 du fournisseur lui-même (fabrication, entretien).
 
-$$62 \text{ (client)} + 28 \text{ (réglementaires)} + 150 \text{ (internes)} = 240$$
+$$N = 62 + 28 + 150 = 240$$
 
-Les exigences réglementaires couvrent la sécurité des machines et le marquage CE ; les internes, la fabricabilité et la maintenance. Chacune est impérative, chiffrée et conditionnée : EX-014 « cadence ≥ 60 sachets/min sur sachets de 500 g », et non « machine rapide ». Le client signe le dossier à M2.
+Le client signe le dossier au mois M2.
 
-**Étape 2 — Décomposer jusqu'à la conception détaillée.** L'architecture retient 6 sous-ensembles : préhension, convoyeur d'alimentation, tête d'ensachage, table de sortie, automate, pupitre. Chaque exigence système est déclinée en exigences de sous-ensemble.
+**Étape 2, descendre jusqu'aux plans.** L'architecture retient six sous-ensembles : préhension, convoyeur, tête d'ensachage, table de sortie, automate et pupitre. Chaque exigence de la machine est répartie entre eux.
 
-La conception détaillée produit plans et programmes. Le gel technique intervient à M3, après la revue de conception où l'ingénieur essais a déjà lu les 240 exigences.
+**Étape 3, préparer les preuves.** Le plan de vérification prévoit 168 essais. Un essai peut prouver plusieurs exigences, et chacune des 240 en a au moins un :
 
-**Étape 3 — Préparer la preuve.** Le plan de vérification naît avec la spécification : 168 essais, chacun relié à ses exigences dans la matrice de traçabilité. La couverture vaut $240/240 = 100\,\%$ : aucune exigence sans essai.
+$$C = \frac{240}{240} = 1$$
 
-La campagne FAT porte sur les 160 exigences de niveau système, planifiées sur 12 semaines ; les 80 autres sont prouvées aux niveaux unitaire et intégration.
+La couverture est de 100 % : les deux documents sont figés au mois M3.
 
-**Étape 4 — Fabriquer et remonter le V.** Les essais unitaires couvrent 32 exigences, les essais d'intégration 48 et la FAT 160 :
+**Étape 4, remonter.** Les essais unitaires closent 32 exigences, les essais d'intégration 48 et la FAT 160 :
 
 $$32 + 48 + 160 = 240$$
 
-Chaque niveau est clos par des PV signés avant de remonter au suivant. Deux dérogations écrites sont accordées en cours de route (tolérance d'usinage et peinture), chacune chiffrée et signée par le client.
+Le client accepte deux dérogations écrites, sur une tolérance d'usinage et sur la peinture.
 
-**Étape 5 — Suivre la campagne FAT.** Le plan prévoit 160 exigences clôturées en 12 semaines, avec un pic de charge au milieu. Le réalisé démarre lentement (banc hydraulique prêt en milieu de S1) et l'écart se creuse jusqu'en S6.
+**Étape 5, suivre la FAT.** Le plan prévoit 160 exigences closes en 12 semaines. Voici les cumuls relevés :
 
-Le chef de projet installe alors un second poste d'essais la nuit, et la campagne finit à la date prévue.
+| Semaine | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Plan $P_t$ | 8 | 20 | 36 | 56 | 80 | 104 | 124 | 140 | 150 | 156 | 160 | 160 |
+| Réel $R_t$ | 6 | 16 | 30 | 48 | 70 | 92 | 118 | 138 | 150 | 157 | 160 | 160 |
+
+À la fin de la semaine 6, l'écart est le plus grand :
+
+$$e_6 = 104 - 92 = 12$$
+
+Le ratio vaut alors :
+
+$$r_6 = \frac{92}{104} \approx 0{,}88$$
+
+Le chef de projet ouvre un second poste d'essais la nuit. Ce programme calcule l'écart et le ratio de chaque semaine. Remplacez les deux listes par celles d'une autre campagne :
+
+```python run
+plan = [8, 20, 36, 56, 80, 104, 124, 140, 150, 156, 160, 160]
+real = [6, 16, 30, 48, 70, 92, 118, 138, 150, 157, 160, 160]
+
+for week in range(len(plan)):
+    gap = plan[week] - real[week]
+    ratio = f"{real[week] / plan[week]:.2f}".replace(".", ",")
+    print(f"semaine {week + 1} : écart {gap}, ratio {ratio}")
+```
 
 ![Graphe exact de la campagne FAT : cumul du plan contre celui du réalisé sur 12 semaines, écart maximal de 12 exigences en S6 marqué par un crochet et une flèche d'appel](img/cycle-en-v-campagne.svg)
 
 **Sur le graphe.**
 
-- **S6.** Le plan prévoit 104 exigences, le réalisé en compte 92 : l'écart vaut $104 - 92 = 12$, soit $12/160 = 7{,}5\,\%$ du total, et le ratio $92/104 \approx 0{,}88$.
-- **S7.** Le rattrapage : $+26$ exigences en une semaine contre $+20$ prévues, grâce au second poste.
-- **S10.** Le réalisé (157) dépasse le plan (156).
-- **Interprétation.** Les 12 semaines tiennent : la pénalité de 8 k€ par semaine est évitée.
+- **Semaine 6.** L'écart de 12 exigences représente $12/160 = 7{,}5$ % de la campagne.
+- **Semaine 7.** Avec le second poste, on clôt $118 - 92 = 26$ exigences, contre $124 - 104 = 20$ prévues.
+- **Semaine 10.** Le réel (157) dépasse le plan (156).
+- **Interprétation.** La campagne finit à l'heure parce que l'on a agi à la moitié, quand il restait du temps pour rattraper.
 
 # Pièges classiques
 
-> **Piège classique** : écrire des exigences incontestables mais invérifiables. « La machine doit être fiable » ne peut être ni prouvé ni violé.
+> **Piège classique** : écrire une exigence que personne ne peut mesurer.
 >
-> Sur les 240 exigences du dossier, 38 (soit $38/240 \approx 16\,\%$) arrivent sans valeur ni condition de mesure. À la FAT, aucun PV ne peut les clôturer : le client conteste la réception, et la pénalité court.
+> **Copie fautive.** « EX-031 : la machine doit être fiable. »
 >
-> Moyen de détection : balayer la matrice de traçabilité au jalon de gel ; toute exigence sans essai bloque le gel, ou devient explicitement un « souhait non contractuel ».
+> **Diagnostic.** Aucun essai ne peut la clore. Si 38 exigences sur 240 sont écrites ainsi, $38/240 \approx 16$ % du dossier se discutera à la réception.
+>
+> **Correction.** « Sur 40 h de production, la machine s'arrête au plus deux fois. » On a une valeur, une condition et un essai.
 
-> **Piège n°2** : dessiner le V après coup. La conception avance, puis on rédige le dossier de spécification « pour compléter le dossier », et l'on invente des essais qui collent aux plans déjà usinés.
+> **Piège n°2** : dessiner le V après coup.
 >
-> La traçabilité devient une fiction : aucune exigence n'est liée à un essai avant le premier plan d'usinage.
+> **Copie fautive.** Les plans partent à l'atelier en mars, la spécification est signée en mai.
 >
-> Moyen de détection : comparer la date de signature du dossier de spécification à celle des premiers plans ; si le dossier suit la conception, la FAT devient un examen de rattrapage.
+> **Diagnostic.** On écrit alors les essais que la machine réussit déjà. Ils ne prouvent plus rien sur le besoin.
+>
+> **Correction.** On compare les dates de signature : la spécification et le plan de vérification passent avant le premier plan de pièce.
 
-> **Piège n°3** : figer la cascade, c'est-à-dire interdire tout retour. Un V dirigé en cascade pure refuse de rouvrir une exigence quand les essais la contredisent.
+> **Piège n°3** : interdire tout retour en arrière.
 >
-> Une impossibilité d'architecture découverte à l'intégration, déjà usinée partout, coûte alors 6 semaines de reprise au lieu de 6 jours en conception.
+> **Copie fautive.** « L'exigence est figée, on ne la rouvre pas », alors que les essais d'intégration montrent qu'elle est impossible à tenir.
 >
-> Moyen de détection : un jalon de gel sans revue de faisabilité en amont. Le V n'interdit pas le retour : il le rend traçable et chiffré.
+> **Diagnostic.** L'erreur continue vers la FAT, où la corriger demande de démonter la machine.
+>
+> **Correction.** On écrit une demande de modification avec son coût, son délai et les essais à refaire, puis le client décide.
+
+> **Piège n°4** : lire une couverture de 100 % comme une machine prouvée.
+>
+> **Copie fautive.** « La couverture est de 100 %, donc la machine est conforme. »
+>
+> **Diagnostic.** La couverture compte les essais prévus. Au premier jour de la FAT, elle vaut 100 % et aucun PV de la FAT n'est signé.
+>
+> **Correction.** On donne les deux nombres : la couverture pour le plan, les exigences closes pour les preuves.
+
+> **Piège n°5** : confondre vérifier et valider.
+>
+> **Copie fautive.** « Tous les essais de la FAT sont réussis : la SAT est inutile. »
+>
+> **Diagnostic.** La FAT compare la machine au dossier. Si le dossier oublie la poussière de l'usine, la FAT ne peut pas le voir.
+>
+> **Correction.** On garde une SAT avec les vrais produits, les vrais opérateurs et le vrai atelier.
 
 # Exercices corrigés
 
@@ -241,494 +385,378 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Difficulté : 1/5**
 
-Le dossier de spécification de la machine d'ensachage compte 240 exigences : 62 du client, 28 réglementaires et 150 internes. Le plan de vérification les prouve à trois niveaux du V : 32 aux essais unitaires, 48 aux essais d'intégration et 160 à la FAT.
+Le dossier de la machine d'ensachage compte 240 exigences : 62 du client, 28 de la réglementation et 150 du fournisseur. Elles sont prouvées à trois niveaux : 32 aux essais unitaires, 48 aux essais d'intégration et 160 à la FAT.
 
-1. Vérifier que les deux répartitions totalisent bien 240 exigences.
+1. Vérifier que les deux répartitions donnent bien le même total.
 2. Calculer la part de chaque niveau d'essai, en pourcentage.
-3. Quelle part des exigences le client ne verra-t-il jamais prouvée sous ses yeux à la FAT ?
+3. Quel document de la descente les essais d'intégration vérifient-ils ?
+4. Quelle part des exigences est prouvée avant la FAT, en pourcentage ?
 
 **Solution**
 
-1. **Totaux.** $62 + 28 + 150 = 240$ et $32 + 48 + 160 = 240$ : les deux comptes sont justes.
+1. $62 + 28 + 150 = 240$ et $32 + 48 + 160 = 240$ : les deux comptes sont justes.
 
-2. **Parts.** Unitaires $32/240 \approx 13{,}3$ % ; intégration $48/240 = 20$ % ; FAT $160/240 \approx 66{,}7$ %.
+2. Une part est un effectif divisé par le total : $32/240 \approx 13{,}3$ % pour les essais unitaires, $48/240 = 20$ % pour l'intégration et $160/240 \approx 66{,}7$ % pour la FAT.
 
-3. **Hors FAT.** $32 + 48 = 80$ exigences, soit un tiers, sont prouvées en interne : le client ne les voit que par leurs PV signés. C'est pourquoi chaque niveau se clôt par des PV avant de remonter le V.
+3. Ils vérifient l'architecture : on assemble les sous-ensembles et on contrôle qu'ils fonctionnent ensemble.
 
-::: demonstration
-
-**Données.** Origines 62, 28, 150 ; niveaux d'essai 32, 48, 160 ; total annoncé 240.
-
-**On cherche.** Les deux totaux et la part de chaque niveau.
-
-**Raisonnement.** Démonstration directe : on additionne chaque répartition, puis on divise chaque effectif par le total.
-
-Les deux sommes donnent le même total :
-
-$$62 + 28 + 150 = 240 \qquad 32 + 48 + 160 = 240$$
-
-La part d'un niveau est son effectif divisé par 240 :
-
-$$\frac{32}{240} \approx 0{,}133 \qquad \frac{48}{240} = 0{,}2 \qquad \frac{160}{240} \approx 0{,}667$$
-
-**Conclusion.** Les essais unitaires prouvent 13,3 % des exigences, l'intégration 20 % et la FAT 66,7 % ; un tiers des exigences n'est prouvé que par des PV internes.
-
-:::
-
-```python run
-ORIGINS = {"client": 62, "réglementaires": 28, "internes": 150}
-LEVELS = {"unitaires": 32, "intégration": 48, "FAT": 160}
-
-total = sum(ORIGINS.values())
-print(f"total par origine : {total}, par niveau : {sum(LEVELS.values())}")
-for level, count in LEVELS.items():
-    print(f"{level} : {count} exigences, {100 * count / total:.1f} %".replace(".", ","))
-```
+4. $32 + 48 = 80$ exigences, soit $80/240 \approx 33{,}3$ %.
 
 ![Exercice 1, barre empilée exacte des 240 exigences par niveau d'essai : unitaires 32 (13,3 %) en bleu, intégration 48 (20 %) en violet, FAT 160 (66,7 %) en orange ; au-dessus, la même barre par origine : client 62, réglementaires 28, internes 150](img/cycle-en-v-repartition.svg)
 
 **Sur le graphe.**
 
 - **Barre du haut.** Les trois origines remplissent les 240 exigences.
-- **Barre du bas.** Les trois niveaux d'essai remplissent la même longueur : rien n'est oublié.
-- **Interprétation.** Deux tiers des preuves se font devant le client à la FAT ; le tiers restant repose sur la discipline des PV internes.
+- **Barre du bas.** Les trois niveaux d'essai remplissent la même longueur : aucune exigence n'est oubliée.
+- **Interprétation.** Un tiers des preuves se fait avant l'arrivée du client. Il ne les voit que par les PV : ils doivent donc être lisibles et signés.
 
-## Exercice 2 — Couvrir les exigences d'essais
+## Exercice 2 — Trouver ce que le plan d'essais oublie
 
 **Difficulté : 2/5**
 
-Le plan de vérification d'une machine de palettisation retient 120 exigences pour la campagne FAT, en trois domaines : mécanique 60, automatisme 40, sécurité 20. Les essais planifiés couvrent 54 exigences mécaniques, 34 d'automatisme et 8 de sécurité.
+Le plan de vérification d'une machine de palettisation retient 120 exigences pour la FAT. On a compté celles qui ont un essai prévu :
 
-1. Calculer le taux de couverture global de la campagne.
-2. Calculer le taux de couverture de chaque domaine.
-3. Quel domaine traiter en priorité avant le jalon FAT, et pourquoi ?
+| Domaine | Exigences | Avec un essai prévu |
+|---|---|---|
+| Mécanique | 60 | 54 |
+| Automatisme | 40 | 34 |
+| Sécurité | 20 | 8 |
+
+1. Calculer la couverture globale, en pourcentage.
+2. Calculer la couverture de chaque domaine, en pourcentage.
+3. Quel domaine traiter en premier avant le jalon de gel ? Justifier par un nombre et par une conséquence.
 
 **Solution**
 
-1. La couverture globale compte les exigences couvertes, $54 + 34 + 8 = 96$, sur 120 :
+1. $N_c = 54 + 34 + 8 = 96$ exigences couvertes sur $N = 120$ :
 
-$$\text{Couverture} = \frac{96}{120} = 0{,}80$$
+$$C = \frac{96}{120} = 0{,}8$$
 
-2. Par domaine : mécanique $54/60 = 0{,}90$ ; automatisme $34/40 = 0{,}85$ ; sécurité $8/20 = 0{,}40$.
+   La couverture globale est de 80 %.
 
-3. La priorité va à la sécurité : 40 % de couverture, soit 12 exigences de sécurité sans preuve prévue. Une non-conformité de sécurité bloque la mise en service et peut interdire la déclaration de conformité CE.
+2. Mécanique : $54/60 = 90$ %. Automatisme : $34/40 = 85$ %. Sécurité : $8/20 = 40$ %.
 
-On ajoute donc des essais de sécurité (verrouillages, arrêts d'urgence) avant le gel du plan de vérification, quitte à reporter des essais de confort.
-
-::: demonstration
-
-**Données.** Exigences par domaine $n = (60\,;\,40\,;\,20)$, exigences couvertes $c = (54\,;\,34\,;\,8)$.
-
-**On cherche.** La couverture globale et celle de chaque domaine.
-
-**Raisonnement.** Démonstration directe : on applique la définition de la couverture, globalement puis domaine par domaine.
-
-On additionne les exigences couvertes :
-
-$$\sum c_i = 54 + 34 + 8 = 96$$
-
-On additionne les exigences totales :
-
-$$\sum n_i = 60 + 40 + 20 = 120$$
-
-La couverture globale est leur quotient :
-
-$$\frac{96}{120} = 0{,}80$$
-
-Pour la sécurité, on applique la même définition :
-
-$$\frac{8}{20} = 0{,}40$$
-
-Le nombre d'exigences de sécurité sans essai vaut :
-
-$$20 - 8 = 12$$
-
-**Conclusion.** La couverture globale vaut 80 %, celle de la sécurité 40 % seulement, avec 12 exigences sans preuve : c'est le domaine prioritaire.
-
-:::
-
-```python run
-domains = {"mécanique": (60, 54), "automatisme": (40, 34), "sécurité": (20, 8)}
-total = sum(n for n, _ in domains.values())
-covered = sum(c for _, c in domains.values())
-print(f"couverture globale = {covered}/{total} = {covered / total:.2f}")
-for name, (n, c) in domains.items():
-    print(f"{name} : {c}/{n} = {c / n:.2f} ; sans essai : {n - c}")
-```
+3. La sécurité : $20 - 8 = 12$ exigences n'ont aucun essai prévu. Si un arrêt d'urgence n'est pas prouvé, la machine ne peut pas être mise en service.
 
 ![Graphe exact de l'exercice 2 : pour chaque domaine, exigences couvertes en bleu et sans essai en orange, avec l'alerte sécurité à 40 % de couverture](img/cycle-en-v-ex1-couverture.svg)
 
 **Sur le graphe.**
 
-- **Barres bleues.** Les exigences couvertes : 54, 34 et 8, soit 96 sur 120.
-- **Barre orange de la sécurité.** 12 exigences sans essai : la plus grande de toutes.
-- **Interprétation.** C'est le trou dans le filet que l'on doit voir avant la FAT, pas après.
+- **Barres bleues.** Les exigences couvertes : 54, 34 et 8.
+- **Barres orange.** Celles qui n'ont pas d'essai : 6, 6 et 12.
+- **Interprétation.** La moyenne de 80 % cachait le plus petit domaine, qui est aussi le plus grave. On regarde toujours la couverture domaine par domaine.
 
-## Exercice 3 — Suivre la campagne d'essais
+## Exercice 3 — Lire une campagne à la semaine 4
 
 **Difficulté : 3/5**
 
-La campagne FAT d'un projet frère suit ce plan cumulé sur 8 semaines (120 exigences) : 10, 25, 45, 70, 90, 108, 118, 120. À la fin de S4, le réalisé cumulé vaut 8, 20, 36 puis 58 exigences.
+Une campagne d'essais doit clore 120 exigences en 8 semaines. Voici les cumuls en fin de semaine :
 
-1. Calculer l'écart plan-réalisé en S4, en exigences puis en pourcentage du total.
-2. Calculer le ratio d'avancement de la campagne.
-3. Quelle cadence faudrait-il en S5 pour tenir le plan (90 exigences) ? Est-ce plausible sans action ?
+| Semaine | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Plan | 10 | 25 | 45 | 70 | 90 | 108 | 118 | 120 |
+| Réel | 8 | 20 | 36 | 58 | | | | |
+
+1. Calculer l'écart à la fin de la semaine 4, en exigences.
+2. Calculer le ratio d'avancement à la même date.
+3. Combien d'exigences faudrait-il clore pendant la semaine 5 pour revenir sur le plan ?
+4. Est-ce réaliste sans moyen supplémentaire ? Justifier par une comparaison avec les semaines passées.
 
 **Solution**
 
-1. L'écart en S4 vaut $70 - 58 = 12$ exigences, soit $12/120 = 10\,\%$ du total.
+1. $e_4 = 70 - 58 = 12$ exigences, soit $12/120 = 10$ % du total.
 
-2. Le ratio d'avancement vaut :
+2. Le ratio compare les mêmes cumuls :
 
-$$\text{Ratio} = \frac{58}{70} \approx 0{,}83$$
+$$r_4 = \frac{58}{70} \approx 0{,}83$$
 
-La campagne tourne à 83 % de sa cadence prévue.
+3. Le plan prévoit 90 exigences closes à la fin de la semaine 5. Il en faudrait $90 - 58 = 32$ pendant cette semaine.
 
-3. Tenir le plan exige $90 - 58 = 32$ exigences en S5. Or la meilleure semaine réalisée, S4, a donné $+22$, et le plan lui-même ne demande jamais plus de $+25$.
+4. Non. Les semaines passées ont clos 8, puis $20 - 8 = 12$, puis $36 - 20 = 16$, puis $58 - 36 = 22$ exigences. Passer à 32 demande 45 % de plus que la meilleure semaine.
 
-Une semaine à $+32$ sans moyen supplémentaire est irréaliste : il faut une action (second poste d'essais, banc supplémentaire) ou une renégociation de la fin de campagne, avant que l'écart ne se propage à l'installation chez le client.
-
-::: demonstration
-
-**Données.** Plan cumulé $P = (10, 25, 45, 70, 90, \dots)$, réalisé cumulé $R = (8, 20, 36, 58)$, total 120.
-
-**On cherche.** L'écart et le ratio en S4, puis la cadence nécessaire en S5.
-
-**Raisonnement.** Démonstration directe : on applique les définitions, puis on compare la cadence nécessaire aux cadences observées.
-
-L'écart en S4 est la différence des cumuls :
-
-$$P_4 - R_4 = 70 - 58 = 12$$
-
-Le ratio est leur quotient :
-
-$$\frac{R_4}{P_4} = \frac{58}{70} \approx 0{,}83$$
-
-La cadence nécessaire en S5 est l'écart entre le plan de S5 et le réalisé de S4 :
-
-$$P_5 - R_4 = 90 - 58 = 32$$
-
-La meilleure cadence réalisée est celle de S4 :
-
-$$R_4 - R_3 = 58 - 36 = 22 < 32$$
-
-**Conclusion.** L'écart vaut 12 exigences (10 %), le ratio 0,83 ; il faudrait 32 exigences en S5, bien au-dessus des 22 de la meilleure semaine : une action est nécessaire.
-
-:::
-
-```python run
-plan = [10, 25, 45, 70, 90, 108, 118, 120]
-real = [8, 20, 36, 58]
-TOTAL = 120
-gap = plan[3] - real[3]
-print(f"écart S4 = {gap} exigences ({gap / TOTAL:.0%}) ; ratio = {real[3] / plan[3]:.2f}")
-best = max(b - a for a, b in zip([0] + real, real))
-print(f"cadence nécessaire en S5 = {plan[4] - real[3]} ; meilleure semaine réalisée = {best}")
-```
+   Il faut donc ajouter un poste d'essais, ou annoncer une nouvelle date.
 
 ![Graphe exact de l'exercice 3 : plan cumulé sur 8 semaines en bleu, réalisé sur 4 semaines en orange, écart de 12 exigences en S4 marqué par un crochet](img/cycle-en-v-ex2-plan-realise.svg)
 
 **Sur le graphe.**
 
-- **S4.** Le plan atteint 70, le réalisé 58 : l'écart de 12 exigences vaut 10 % du total.
-- **Ratio.** $58/70 \approx 0{,}83$ se lit comme l'épaisseur entre les deux courbes, rapportée au plan.
-- **Interprétation.** Chaque semaine d'écart non traitée se reporte sur la date de fin, calée sur S8.
+- **Crochet.** L'écart de la semaine 4 : 12 exigences.
+- **Deux courbes.** L'écart grandit chaque semaine : 2, 5, 9, puis 12.
+- **Interprétation.** La cadence augmente, mais moins vite que le plan. Attendre ne suffira pas.
 
 ## Exercice 4 — Un poste de nuit contre les pénalités
 
 **Difficulté : 3/5**
 
-Une campagne FAT doit clôturer 200 exigences en 10 semaines, soit 20 par semaine. La pénalité de retard du contrat vaut 8 k€ par semaine entamée. À la fin de S4, seules 60 exigences sont clôturées : la cadence réelle est de 15 par semaine.
+Une FAT doit clore 200 exigences en 10 semaines, au rythme régulier de 20 par semaine. Chaque semaine de retard entamée coûte 8 k€. À la fin de la semaine 4, 60 exigences sont closes, soit 15 par semaine.
 
-Le chef de projet peut ouvrir, dès S5, un poste de nuit qui ajoute 6 exigences par semaine, pour 3 k€ par semaine entamée.
+On peut ouvrir un poste de nuit dès la semaine 5. Il clôt 6 exigences de plus par semaine et coûte 3 k€ par semaine entamée.
 
-1. Calculer le ratio d'avancement en S4 et la date de fin si la cadence reste à 15 par semaine.
-2. Calculer la date de fin avec le poste de nuit.
-3. Comparer les deux coûts, pénalités comprises, et conclure.
+1. Calculer le ratio d'avancement à la fin de la semaine 4.
+2. Sans poste de nuit, en combien de semaines la campagne finira-t-elle ? En déduire le montant des pénalités.
+3. Avec le poste de nuit, en combien de semaines finira-t-elle ?
+4. Calculer le coût total avec le poste de nuit, pénalités comprises, et choisir.
 
 **Solution**
 
-1. **Sans action.** Le plan prévoit 80 exigences en S4 : ratio $60/80 = 0{,}75$. À 15 par semaine, la campagne finit après $200/15 \approx 13{,}33$ semaines : 3,33 semaines de retard, donc 4 semaines entamées et 32 k€ de pénalités.
+1. Le plan prévoyait $4 \times 20 = 80$ exigences : $r_4 = 60/80 = 0{,}75$.
 
-2. **Avec le poste de nuit.** Il reste 140 exigences à 21 par semaine : $140/21 \approx 6{,}67$ semaines, fin à $4 + 6{,}67 = 10{,}67$ semaines. Le retard tombe à 0,67 semaine : une semaine entamée, 8 k€.
+2. $200/15 \approx 13{,}33$ semaines. Le retard est de 3,33 semaines, donc 4 semaines entamées : $4 \times 8 = 32$ k€.
 
-3. **Coûts.** Le poste de nuit dure 7 semaines entamées, $7 \times 3 = 21$ k€ ; total $21 + 8 = 29$ k€, contre 32 k€ sans action. L'écart est faible, mais le poste de nuit livre aussi presque trois semaines plus tôt au client : on l'ouvre.
+   La formule du cours donne la même durée : $10/0{,}75 \approx 13{,}33$.
 
-::: demonstration
+3. Il reste $200 - 60 = 140$ exigences, à $15 + 6 = 21$ par semaine : $140/21 \approx 6{,}67$ semaines. La campagne finit à $4 + 6{,}67 = 10{,}67$ semaines.
 
-**Données.** 200 exigences ; plan 20 par semaine ; réalisé 60 en S4 ; cadence 15 par semaine ; poste de nuit +6 par semaine pour 3 k€ ; pénalité 8 k€ par semaine entamée.
+4. Le poste de nuit dure 7 semaines entamées : $7 \times 3 = 21$ k€. Il reste une semaine de retard entamée : 8 k€. Le total vaut $21 + 8 = 29$ k€.
 
-**On cherche.** Le ratio, les dates de fin et les coûts des deux options.
+   On ouvre le poste de nuit : il coûte 3 k€ de moins et livre 2,67 semaines plus tôt.
 
-**Raisonnement.** Démonstration directe : durée = exigences restantes / cadence ; une semaine entamée compte pour une semaine entière.
+::: demonstration La durée estimée d'une campagne
 
-Ratio en S4, puis fin sans action :
+**Données.** Une campagne de $N$ exigences, prévue en $T$ semaines à cadence régulière. On a travaillé $t$ semaines à la cadence réelle constante $v$, avec $v$ et $t$ non nuls.
 
-$$\frac{60}{4 \times 20} = 0{,}75 \qquad \frac{200}{15} \approx 13{,}33 \text{ semaines}$$
+**On cherche.** La durée réelle $D$ de la campagne, en fonction de $T$ et du ratio $r$.
 
-Avec le poste de nuit, il reste $200 - 60 = 140$ exigences à $15 + 6 = 21$ par semaine :
+**Raisonnement.** Démonstration directe. On écrit le ratio avec les cadences, puis on remplace.
 
-$$4 + \frac{140}{21} \approx 10{,}67 \text{ semaines}$$
+**Étape 1, écrire les deux cumuls.** Le plan clôt $N/T$ exigences par semaine, donc $P_t = t \times N/T$. Le réel vaut $R_t = t \times v$.
 
-Les retards, 3,33 et 0,67 semaine, entament 4 et 1 semaines. Coûts totaux :
+**Étape 2, calculer.** On cherche d'abord la cadence, puis la durée :
 
-$$4 \times 8 = 32 \text{ k€} \qquad 7 \times 3 + 1 \times 8 = 29 \text{ k€}$$
+:::: calcul La durée en fonction du ratio
 
-**Conclusion.** Sans action, la campagne finit à 13,33 semaines pour 32 k€ de pénalités ; avec le poste de nuit, à 10,67 semaines pour 29 k€ au total.
+- [2] Le ratio est le réel divisé par le plan :
+
+  $$r = \frac{t \times v}{t \times N/T}$$
+
+- [4] On simplifie par $t$ :
+
+  $$r = \frac{v}{N/T}$$
+
+- [3] On multiplie les deux membres par $N/T$ pour isoler la cadence :
+
+  $$v = r \times \frac{N}{T}$$
+
+- [3] Clore $N$ exigences à la cadence $v$ demande $D = N/v$ semaines. On remplace $v$ :
+
+  $$D = \frac{N}{r \times N/T}$$
+
+- [4] On simplifie par $N$ :
+
+  $$D = \frac{1}{r/T}$$
+
+- [1] Résultat :
+
+  $$D = \frac{T}{r}$$
+
+::::
+
+**Conclusion.** La durée estimée est la durée prévue divisée par le ratio. Ici, $10/0{,}75 \approx 13{,}33$ semaines. La formule ne vaut que si le plan est régulier et si la cadence ne change plus.
 
 :::
+
+Ce programme permet d'essayer un autre renfort :
 
 ```python run
 import math
 
-REQUIREMENTS = 200
-PLANNED_WEEKS = 10
-DONE_WEEK_4 = 60
-RATE = 15            # exigences par semaine
-NIGHT_RATE = 6       # exigences par semaine en plus
-NIGHT_COST = 3.0     # k€ par semaine entamée
-PENALTY = 8.0        # k€ par semaine entamée
+TOTAL, PLANNED = 200, 10       # exigences, semaines
+DONE, WEEK = 60, 4             # situation en fin de semaine 4
+EXTRA, NIGHT_COST = 6, 3       # exigences et k€ par semaine de nuit
+PENALTY = 8                    # k€ par semaine entamée
 
 
-def fr(value, digits):
-    return f"{value:.{digits}f}".replace(".", ",")
+def fr(value):
+    return f"{value:.2f}".replace(".", ",")
 
 
-ratio = DONE_WEEK_4 / (4 * REQUIREMENTS / PLANNED_WEEKS)
-end_as_is = REQUIREMENTS / RATE
-end_night = 4 + (REQUIREMENTS - DONE_WEEK_4) / (RATE + NIGHT_RATE)
-cost_as_is = math.ceil(end_as_is - PLANNED_WEEKS) * PENALTY
-cost_night = (math.ceil(end_night - 4) * NIGHT_COST
-              + math.ceil(end_night - PLANNED_WEEKS) * PENALTY)
-print(f"ratio en S4 : {fr(ratio, 2)}")
-print(f"sans action : fin à {fr(end_as_is, 2)} semaines, {fr(cost_as_is, 0)} k€")
-print(f"poste de nuit : fin à {fr(end_night, 2)} semaines, {fr(cost_night, 0)} k€")
+rate = DONE / WEEK
+end_alone = TOTAL / rate
+end_night = WEEK + (TOTAL - DONE) / (rate + EXTRA)
+cost_alone = math.ceil(end_alone - PLANNED) * PENALTY
+night = math.ceil(end_night - WEEK) * NIGHT_COST
+cost_night = night + math.ceil(end_night - PLANNED) * PENALTY
+print(f"sans renfort : {fr(end_alone)} semaines, {cost_alone} k€")
+print(f"avec renfort : {fr(end_night)} semaines, {cost_night} k€")
 ```
 
 ![Exercice 4, graphe exact du réalisé cumulé en exigences en fonction de la semaine, de S0 à S14 : plan en tirets gris, 20 par semaine jusqu'à 200 en S10 ; réalisé bleu, 60 en S4 ; prolongement à 15 par semaine en tirets orange jusqu'à 200 en S13,33 ; poste de nuit violet à 21 par semaine jusqu'à 200 en S10,67 ; ligne rouge verticale à S10, date contractuelle](img/cycle-en-v-poste-nuit.svg)
 
 **Sur le graphe.**
 
-- **Tirets gris.** Le plan atteint 200 exigences en S10.
-- **Tirets orange.** À 15 par semaine, la campagne ne finit qu'en S13,33 : 4 semaines de pénalités.
-- **Droite violette.** Le poste de nuit raidit la pente à 21 par semaine et ramène la fin à S10,67.
-- **Interprétation.** Un ratio de 0,75 en S4 annonce un retard d'un tiers de la durée : c'est le bon moment pour agir, pas en S9.
+- **Tirets gris.** Le plan atteint 200 exigences à la semaine 10.
+- **Tirets orange.** À 15 par semaine, on n'y arrive qu'à 13,33 semaines.
+- **Droite violette.** Le poste de nuit ramène la fin à 10,67 semaines.
+- **Interprétation.** Plus on ouvre tôt, plus la droite violette part de bas et plus elle a de temps pour rejoindre le plan. À la semaine 9, il serait trop tard.
 
-## Exercice 5 — Dimensionner le banc de la FAT
+## Exercice 5 — Dimensionner le banc d'essai de la FAT
 
 **Difficulté : 4/5**
 
-La FAT de la machine d'ensachage doit prouver 160 exigences en 12 semaines. Un essai occupe le banc 3 h en moyenne par exigence, PV compris. Le banc est disponible 35 h par semaine en journée.
+La FAT de la machine d'ensachage doit prouver 160 exigences en 12 semaines. Chacune occupe le banc 3 h en moyenne, PV compris. Le banc est disponible 35 h par semaine en journée.
 
-Un poste de nuit peut ajouter 25 h de banc par semaine, pour 70 € de l'heure. La pénalité de retard vaut 8 k€ par semaine entamée.
+Un poste de nuit ajoute 25 h de banc par semaine, à 70 € de l'heure. Chaque semaine de retard entamée coûte 8 000 €.
 
-1. Calculer la charge de la campagne en heures et sa durée avec le seul poste de jour. Quelle pénalité ?
-2. Combien de semaines de poste de nuit faut-il au minimum pour finir en 12 semaines ? Au plus tard, quand faut-il l'ouvrir ?
-3. Comparer le coût du poste de nuit à la pénalité évitée, puis dire pourquoi on l'ouvre plus tôt en pratique.
+1. Calculer la charge de la campagne, en heures de banc.
+2. Combien de semaines dure-t-elle en journée seulement ? Quelle pénalité paie-t-on ?
+3. Combien de semaines de nuit faut-il au minimum pour finir en 12 semaines ?
+4. Comparer le coût de ces nuits à la pénalité, en euros.
+5. Au plus tard, le poste de nuit ouvre à la semaine 10. Donner une raison de l'ouvrir avant.
 
 **Solution**
 
-1. **Charge.** $160 \times 3 = 480$ h. De jour seul : $480/35 \approx 13{,}71$ semaines, soit 1,71 semaine de retard, 2 semaines entamées et 16 k€ de pénalités.
+1. $160 \times 3 = 480$ h.
 
-2. **Poste de nuit.** Le jour offre $35 \times 12 = 420$ h ; il manque 60 h. À 25 h par semaine, il faut $60/25 = 2{,}4$, donc 3 semaines de nuit : au plus tard de S10 à S12.
+2. $480/35 \approx 13{,}71$ semaines. Le retard est de 1,71 semaine, donc 2 semaines entamées : $2 \times 8\,000 = 16\,000$ €.
 
-3. **Coûts.** $3 \times 25 \times 70 = 5\,250$ € contre 16 000 € de pénalités : le poste de nuit est trois fois moins cher. Ouvert en S10, il ne laisse aucune marge pour refaire un essai raté ; on l'ouvre donc plus tôt, dès que le ratio d'avancement passe sous 1.
+3. En 12 semaines, la journée offre $35 \times 12 = 420$ h. Il manque $480 - 420 = 60$ h, soit $60/25 = 2{,}4$ semaines de nuit. On arrondit au-dessus : 3 semaines.
 
-::: demonstration
+4. $3 \times 25 \times 70 = 5\,250$ €, contre 16 000 € : le poste de nuit coûte environ trois fois moins cher.
 
-**Données.** 160 exigences ; 3 h par exigence ; 35 h de jour par semaine ; 12 semaines ; poste de nuit 25 h par semaine à 70 € l'heure ; pénalité 8 k€ par semaine entamée.
-
-**On cherche.** La durée de jour seul, le nombre minimal de semaines de nuit et la comparaison des coûts.
-
-**Raisonnement.** Démonstration directe : charge = nombre d'exigences × durée d'essai ; durée = charge / capacité ; un nombre de semaines se compte par excès.
-
-Charge, puis durée avec le seul poste de jour :
-
-$$160 \times 3 = 480 \text{ h} \qquad \frac{480}{35} \approx 13{,}71 \text{ semaines}$$
-
-Heures manquantes en 12 semaines, puis semaines de nuit nécessaires :
-
-$$480 - 35 \times 12 = 60 \text{ h} \qquad \frac{60}{25} = 2{,}4$$
-
-On arrondit par excès à 3 semaines. Le coût du poste de nuit est $3 \times 25 \times 70 = 5\,250$ €.
-
-**Conclusion.** De jour seul, la FAT dure 13,71 semaines et coûte 16 k€ de pénalités ; trois semaines de nuit, au plus tard de S10 à S12, la ramènent à 12 semaines pour 5 250 €.
-
-:::
-
-```python run
-import math
-
-REQUIREMENTS = 160
-HOURS_PER_REQUIREMENT = 3
-DAY_HOURS = 35          # h par semaine
-WEEKS = 12
-NIGHT_HOURS = 25        # h par semaine
-NIGHT_RATE = 70         # € par heure
-PENALTY = 8000          # € par semaine entamée
-
-
-def fr(value, digits):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
-
-
-load = REQUIREMENTS * HOURS_PER_REQUIREMENT
-day_only = load / DAY_HOURS
-penalty = math.ceil(day_only - WEEKS) * PENALTY
-missing = load - DAY_HOURS * WEEKS
-night_weeks = math.ceil(missing / NIGHT_HOURS)
-print(f"charge : {load} h, jour seul : {fr(day_only, 2)} semaines, pénalité {fr(penalty, 0)} €")
-print(f"heures manquantes : {missing} h, semaines de nuit : {night_weeks}")
-print(f"ouvrir au plus tard en S{WEEKS - night_weeks + 1}")
-print(f"coût du poste de nuit : {fr(night_weeks * NIGHT_HOURS * NIGHT_RATE, 0)} €")
-```
+5. À la semaine 10, il ne reste presque pas de temps pour refaire un essai raté : les trois nuits apportent 75 h, pour 60 h nécessaires. La marge n'est que de 15 h, soit cinq exigences à reprendre.
 
 ![Exercice 5, graphe exact des heures de banc cumulées en fonction de la semaine, de S0 à S14 : charge de 480 h en tirets rouges ; jour seul en bleu, 35 h par semaine, qui atteint 480 h en S13,71 ; avec trois semaines de nuit de S10 à S12, en violet, pente de 60 h par semaine, 480 h atteintes en S11,75, avant S12 ; ligne verte à S12, date contractuelle](img/cycle-en-v-banc-fat.svg)
 
 **Sur le graphe.**
 
-- **Droite bleue.** Le seul poste de jour atteint 480 h en S13,71 : trop tard.
-- **Ligne violette.** À partir de S10, la pente passe de 35 à 60 h par semaine et touche 480 h en S11,75, juste avant S12.
-- **Interprétation.** Ouvrir le poste de nuit au dernier moment ne laisse aucune réserve : le calcul donne la date limite, pas la bonne date.
+- **Droite bleue.** En journée seulement, les 480 h sont atteintes à 13,71 semaines.
+- **Droite violette.** À partir de la fin de la semaine 9, la pente passe de 35 à $35 + 25 = 60$ h par semaine. On finit à 11,75 semaines.
+- **Interprétation.** Le calcul donne la date limite, pas la bonne date. On ouvre le poste de nuit dès que le ratio d'avancement reste sous 1.
 
-## Exercice 6 — Choisir la bonne forme de V
+## Exercice 6 — Figer tout de suite, ou essayer d'abord ?
 
 **Difficulté : 4/5**
 
-Votre bureau d'études doit équiper un client d'une machine d'assemblage à préhension innovante : budget 900 k€, livraison visée à M14. Deux options sont chiffrées.
+Votre bureau d'études conçoit une machine d'assemblage. Le système qui saisit les pièces n'a jamais été essayé : vous estimez à 0,4 la probabilité qu'il ne fonctionne pas. Le budget est de 900 k€ et la livraison est prévue au mois M14. Deux options sont possibles.
 
 ![Situation de décision de l'exercice 6 : option A, V complet avec exigences gelées à M0 et risque de refonte à la FAT ; option B, prototype de préhension avant le gel, puis V par sous-ensembles](img/cycle-en-v-ex3-decision.svg)
 
-- **Option A — V complet.** Exigences gelées à M0, FAT à M10, réception à M14. Si la préhension ne tient pas (probabilité estimée à 40 %), l'impossibilité est découverte à la FAT : refonte de 270 k€ (30 % du budget) et 5 mois de retard.
-- **Option B — prototype d'abord.** Essai de principe de la préhension (60 k€, 2 mois), puis V par sous-ensembles ; FAT à M12, livraison à M14. Si le prototype échoue (même probabilité), on redéfinit la préhension : 40 k€ et 2 mois de plus, sans machine à démonter.
+- **Option A, figer tout de suite.** Si la saisie ne marche pas, on le découvre à la FAT : 270 k€ et 5 mois de plus.
+- **Option B, essayer d'abord.** Un prototype de la saisie coûte 60 k€ et tient dans le délai. S'il échoue, on change de principe avant de construire : 40 k€ et 2 mois de plus.
 
-1. Calculer le surcoût espéré et le retard espéré de l'option A.
-2. Calculer le surcoût espéré et le retard espéré de l'option B.
-3. Recommander une option au comité de pilotage et préciser quelles parties du V restent non négociables dans les deux cas.
+1. Calculer le surcoût espéré de chaque option, en k€.
+2. Calculer le retard espéré de chaque option, en mois.
+3. Pour quelle probabilité d'échec les deux surcoûts espérés sont-ils égaux ?
+4. Quelle option proposer, et quelles exigences figer dès le départ dans tous les cas ?
 
 **Solution**
 
-1. Pour A, le surcoût espéré est la probabilité d'échec multipliée par son coût :
+1. Le [coût espéré](cycle-de-vie.md#regle-5-comparer-des-options-avec-leur-cout-espere) est le coût certain plus la probabilité multipliée par le coût de l'échec :
 
-$$\text{Surcoût espéré A} = 0{,}40 \times 270 = 108\ \text{k€} \qquad \text{Retard espéré A} = 0{,}40 \times 5 = 2{,}0\ \text{mois}$$
+$$E_A = 0{,}4 \times 270 = 108 \text{ k€}$$
 
-2. Pour B, les 60 k€ du prototype sont dépensés quoi qu'il arrive ; l'échec ajoute 40 k€ avec la même probabilité :
+   L'option B paie toujours le prototype :
 
-$$\text{Surcoût espéré B} = 60 + 0{,}40 \times 40 = 76\ \text{k€} \qquad \text{Retard espéré B} = 0{,}40 \times 2 = 0{,}8\ \text{mois}$$
+$$E_B = 60 + 0{,}4 \times 40 = 76 \text{ k€}$$
 
-3. Recommandation : **l'option B**. Elle économise $108 - 76 = 32$ k€ de surcoût espéré et $2{,}0 - 0{,}8 = 1{,}2$ mois de retard espéré, pour la même livraison visée. Surtout, elle borne le risque à 40 k€ et 2 mois, au lieu du pire cas de A (270 k€ et 5 mois, plus 8 k€ de pénalité par semaine).
+2. $0{,}4 \times 5 = 2$ mois pour A et $0{,}4 \times 2 = 0{,}8$ mois pour B.
 
-Mais la recommandation n'est pas « moins de V » :
+3. On cherche $p$ tel que $270\,p = 60 + 40\,p$. On retire $40\,p$ des deux côtés : $230\,p = 60$, donc $p = 60/230 \approx 0{,}26$.
 
-- les exigences de sécurité et réglementaires restent gelées dès M0 dans les deux options ;
-- le V reste appliqué intégralement aux cinq autres sous-ensembles.
+4. **L'option B.** Elle coûte 32 k€ de moins en moyenne, et son pire cas est de 100 k€ au lieu de 270. Les exigences de sécurité sont figées dès le départ, et les autres sous-ensembles suivent un V complet.
 
-On ne relâche le gel que sur le seul sous-ensemble techniquement incertain, testé avant le gel. Le V complet est le bon outil quand la technologie est maîtrisée ; il devient une caricature quand on l'impose à une partie qui demande d'apprendre avant de figer.
-
-::: demonstration
-
-**Données.** Probabilité d'échec $p = 0{,}40$ ; A : impact 270 k€ et 5 mois ; B : coût certain 60 k€, impact 40 k€ et 2 mois.
-
-**On cherche.** Les surcoûts et retards espérés des deux options.
-
-**Raisonnement.** Démonstration directe : le surcoût d'une option est son coût certain plus l'espérance de son coût aléatoire, $p \times I$.
-
-Pour A, il n'y a pas de coût certain :
-
-$$E_A = p \times 270 = 0{,}40 \times 270 = 108$$
-
-Pour B, on ajoute le coût du prototype :
-
-$$E_B = 60 + p \times 40 = 60 + 16 = 76$$
-
-On compare les deux surcoûts espérés :
-
-$$E_B = 76 < E_A = 108$$
-
-Les retards espérés se calculent de la même façon :
-
-$$p \times 5 = 2{,}0 \qquad p \times 2 = 0{,}8$$
-
-Enfin, A redeviendrait préférable si $p \times 270 < 60 + p \times 40$, c'est-à-dire si :
-
-$$p < \frac{60}{230} \approx 0{,}26$$
-
-**Conclusion.** Avec $p = 0{,}40$, l'option B coûte 32 k€ et 1,2 mois de moins en espérance ; le V complet ne redeviendrait préférable que pour une probabilité d'échec inférieure à 26 % environ.
-
-:::
+Changez la probabilité pour voir quand l'option A redevient intéressante :
 
 ```python run
-p = 0.40
-cost_a, delay_a = p * 270, p * 5
-cost_b, delay_b = 60 + p * 40, p * 2
-print(f"A : surcoût espéré {cost_a:.0f} k€, retard espéré {delay_a:.1f} mois")
-print(f"B : surcoût espéré {cost_b:.0f} k€, retard espéré {delay_b:.1f} mois")
-print(f"seuil de probabilité où A redevient préférable : {60 / (270 - 40):.2f}")
+P = 0.4                        # essayez 0,15
+cost_a = P * 270
+cost_b = 60 + P * 40
+print(f"A : {cost_a:.1f} k€ et {P * 5:.1f} mois".replace(".", ","))
+print(f"B : {cost_b:.1f} k€ et {P * 2:.1f} mois".replace(".", ","))
+print(f"égalité pour p = {60 / (270 - 40):.2f}".replace(".", ","))
 ```
 
 ![Graphe exact de la correction : surcoût espéré de 108 k€ pour l'option A contre 76 k€ pour la B, retard espéré de 2,0 mois contre 0,8 mois](img/cycle-en-v-ex3-couts.svg)
 
 **Sur le graphe.**
 
-- **Barres orange (A).** $0{,}40 \times 270 = 108$ k€ et $0{,}40 \times 5 = 2{,}0$ mois.
-- **Barres vertes (B).** $60 + 0{,}40 \times 40 = 76$ k€ et $0{,}40 \times 2 = 0{,}8$ mois.
-- **Sensibilité.** Avec une probabilité d'échec de 15 %, A ne coûterait que $0{,}15 \times 270 \approx 41$ k€, contre $60 + 6 = 66$ k€ pour B.
-- **Interprétation.** C'est le chiffre, pas le principe, qui tranche : la décision dépend entièrement de la probabilité d'échec estimée.
+- **À gauche.** Le surcoût espéré : 108 k€ pour A, 76 k€ pour B.
+- **À droite.** Le retard espéré : 2 mois pour A, 0,8 mois pour B.
+- **Interprétation.** Si l'équipe avait déjà monté ce système dix fois, la probabilité serait proche de zéro et le prototype serait une dépense inutile. C'est l'incertitude qui justifie l'essai.
 
-## Exercice 7 — Signer ou non les PV de deux exigences à la FAT (exercice pivot : preuve statistique)
+## Exercice 7 — Signer ou non deux PV à la FAT (exercice pivot : preuve statistique)
 
 **Difficulté : 5/5**
 
-À la FAT de la machine d'ensachage, le client doit signer les PV de deux exigences :
+À la FAT de la machine d'ensachage, le client doit signer deux PV :
 
-- **EX-014.** Cadence d'au moins 60 sachets par minute. On a mesuré 36 lots d'une minute : moyenne $\bar{x} = 61{,}4$ sachets par minute, écart type $s = 1{,}8$.
-- **EX-021.** Taux de rebut d'au plus 1 %. Sur 1 200 sachets, 9 sont rebutés.
+- **EX-014, cadence d'au moins 60 sachets par minute.** On a mesuré 36 périodes d'une minute : la moyenne est $\bar{x} = 61{,}4$ et l'écart type $s = 1{,}8$ sachet par minute.
+- **EX-021, au plus 1 % de sachets rebutés.** Sur 1 200 sachets, 9 sont rebutés.
 
-Le client accepte une exigence si l'intervalle de confiance à 95 % de la grandeur mesurée est entièrement du bon côté du seuil.
+Un essai ne montre qu'un échantillon. Le client signe donc seulement si l'**intervalle de confiance à 95 %** est tout entier du bon côté du seuil.
 
-1. EX-014 est-elle prouvée ?
-2. EX-021 est-elle prouvée ?
-3. Si la fréquence de rebut reste à 0,75 %, combien de sachets faut-il pour prouver EX-021, et combien de temps d'essai en plus à 60 sachets par minute ?
+1. Calculer l'intervalle de confiance de la cadence. Le client signe-t-il EX-014 ?
+2. Calculer l'intervalle de confiance du taux de rebut. Le client signe-t-il EX-021 ?
+3. Si le taux mesuré reste à 0,75 %, combien de sachets faut-il essayer pour prouver EX-021 ?
+4. Combien de minutes d'essai faut-il ajouter, à 60 sachets par minute ?
 
 ![Exercice 7 : la machine d'ensachage sur le banc FAT et les deux PV à signer : EX-014, cadence ≥ 60 sachets/min, 36 lots d'une minute, moyenne 61,4, écart type 1,8 ; EX-021, rebut ≤ 1 %, 9 rebuts sur 1 200 sachets](img/cycle-en-v-pv-fat.svg)
 
-**Rappel.** [Estimation et tests d'hypothèse](../../mathematiques/fil-4-statistiques/estimation-tests-hypothese.md) : à 95 %, une moyenne est encadrée par $\bar{x} \pm 1{,}96\,s/\sqrt{n}$ pour $n \geq 30$, et une fréquence $f$ par $f \pm 1{,}96\sqrt{f(1-f)/n}$.
+**Rappel.** [Estimation et tests d'hypothèse](../../mathematiques/fil-4-statistiques/estimation-tests-hypothese.md) : avec $n$ mesures, $n$ assez grand, les intervalles de confiance à 95 % sont les suivants. Pour une moyenne :
 
-**Rappel.** [Loi normale et échantillonnage](../../mathematiques/fil-4-statistiques/loi-normale-echantillonnage.md) : la moyenne de $n$ mesures fluctue $\sqrt{n}$ fois moins qu'une mesure seule ; pour diviser la demi-largeur d'un intervalle par 2, il faut 4 fois plus de mesures.
+$$\bar{x} \pm 1{,}96 \times \frac{s}{\sqrt{n}}$$
+
+Pour une fréquence $f$ :
+
+$$f \pm 1{,}96 \times \sqrt{\frac{f(1-f)}{n}}$$
 
 **Solution**
 
-1. **EX-014.** Demi-largeur $1{,}96 \times 1{,}8/6 \approx 0{,}59$ : l'intervalle va de 60,81 à 61,99 sachets par minute, entièrement au-dessus de 60. L'exigence est prouvée.
+1. **EX-014.** La demi-largeur vaut $1{,}96 \times 1{,}8/\sqrt{36} = 1{,}96 \times 0{,}3 \approx 0{,}59$. L'intervalle va de 60,81 à 61,99 sachets par minute. Il est tout entier au-dessus de 60 : le client signe.
 
-2. **EX-021.** $f = 9/1\,200 = 0{,}75$ % ; demi-largeur $1{,}96\sqrt{0{,}0075 \times 0{,}9925/1\,200} \approx 0{,}49$ %. La borne haute vaut 1,24 % : au-dessus de 1 %. Le taux mesuré est bon, mais il n'est pas prouvé.
+2. **EX-021.** La fréquence mesurée vaut $f = 9/1\,200 = 0{,}0075$, soit 0,75 %. La demi-largeur vaut :
 
-3. **Essai prolongé.** Il faut une demi-largeur d'au plus $1 - 0{,}75 = 0{,}25$ % : $n \geq (1{,}96/0{,}0025)^2 \times 0{,}0075 \times 0{,}9925 \approx 4\,575{,}3$, soit 4 576 sachets. Il en manque 3 376, environ 56 minutes à 60 sachets par minute.
+$$1{,}96 \times \sqrt{\frac{0{,}0075 \times 0{,}9925}{1\,200}} \approx 0{,}0049$$
 
-**Décision : on signe le PV d'EX-014. Pour EX-021, on ne refuse pas la machine et on ne signe pas sur une impression : on prolonge l'essai d'une heure, jusqu'à 4 576 sachets, et le PV se signera si la borne haute passe sous 1 %.**
+   L'intervalle va de 0,26 % à 1,24 %. Il dépasse 1 % : le client ne signe pas encore.
+
+3. **Essai plus long.** La demi-largeur doit descendre à $1 - 0{,}75 = 0{,}25$ %. La démonstration donne l'effectif nécessaire : 4 576 sachets.
+
+4. **Durée.** Il manque $4\,576 - 1\,200 = 3\,376$ sachets, soit $3\,376/60 \approx 56$ minutes.
+
+**Décision.** On signe EX-014. Pour EX-021, on ne refuse pas la machine et on ne signe pas non plus : on prolonge l'essai d'une heure, puis on refait le calcul avec le nouveau taux.
 
 ::: demonstration
 
-**Données.** EX-014 : $n = 36$, $\bar{x} = 61{,}4$, $s = 1{,}8$, seuil 60. EX-021 : $n = 1\,200$, 9 rebuts, seuil 1 %. Coefficient 1,96 ; cadence d'essai 60 sachets par minute.
+**Données.** Une fréquence mesurée $f$, un seuil $s_0$ plus grand que $f$, le coefficient $z = 1{,}96$ de l'intervalle à 95 %.
 
-**On cherche.** Les deux intervalles de confiance et l'effectif qui prouverait EX-021.
+**On cherche.** Le nombre $n$ de mesures à partir duquel l'intervalle est tout entier sous le seuil.
 
-**Raisonnement.** Démonstration directe : on calcule chaque intervalle et on le compare au seuil ; pour l'effectif, on impose que la demi-largeur ne dépasse pas l'écart entre la fréquence et le seuil, puis on isole $n$.
+**Raisonnement.** Démonstration directe. On écrit que la borne haute ne dépasse pas le seuil, puis on isole $n$.
 
-Intervalle de la cadence, avec $\sqrt{36} = 6$ :
+:::: calcul Le nombre de mesures nécessaire
 
-$$61{,}4 - 1{,}96 \times \frac{1{,}8}{6} \approx 60{,}81 \geq 60$$
+- [2] La borne haute ne dépasse pas le seuil :
 
-Intervalle du rebut, avec $f = 0{,}0075$ :
+  $$f + z\sqrt{\frac{f(1-f)}{n}} \leq s_0$$
 
-$$0{,}0075 + 1{,}96\sqrt{\frac{0{,}0075 \times 0{,}9925}{1\,200}} \approx 0{,}0124 > 0{,}01$$
+- [3] On retire $f$ aux deux membres :
 
-On veut $1{,}96\sqrt{f(1-f)/n} \leq 0{,}0025$. Les deux membres sont positifs : on élève au carré, puis on isole $n$ :
+  $$z\sqrt{\frac{f(1-f)}{n}} \leq s_0 - f$$
 
-$$n \geq \left(\frac{1{,}96}{0{,}0025}\right)^2 \times 0{,}0075 \times 0{,}9925 \approx 4\,575{,}3$$
+- [3] Les deux membres sont positifs : on les élève au carré sans changer le sens de l'inégalité.
 
-Il manque $4\,576 - 1\,200 = 3\,376$ sachets, soit $3\,376/60 \approx 56$ minutes.
+  $$z^2 \times \frac{f(1-f)}{n} \leq (s_0 - f)^2$$
 
-**Conclusion.** EX-014 est prouvée (borne basse 60,81 sachets par minute) ; EX-021 ne l'est pas encore (borne haute 1,24 %) et demande 4 576 sachets, environ 56 minutes d'essai en plus.
+- [4] On multiplie les deux membres par $n$, qui est positif :
+
+  $$z^2 f(1-f) \leq n\,(s_0 - f)^2$$
+
+- [4] On divise les deux membres par $(s_0 - f)^2$, qui est positif :
+
+  $$\frac{z^2 f(1-f)}{(s_0 - f)^2} \leq n$$
+
+- [1] Résultat :
+
+  $$n \geq \frac{z^2 f(1-f)}{(s_0 - f)^2}$$
+
+::::
+
+**Application.** Avec $f = 0{,}0075$ et $s_0 = 0{,}01$ :
+
+$$\frac{1{,}96^2 \times 0{,}0075 \times 0{,}9925}{0{,}0025^2} \approx 4\,575{,}3$$
+
+**Conclusion.** Il faut au moins 4 576 sachets. Plus la fréquence mesurée est proche du seuil, plus l'essai est long : l'écart $s_0 - f$ est au dénominateur, et au carré.
 
 :::
 
@@ -736,85 +764,93 @@ Il manque $4\,576 - 1\,200 = 3\,376$ sachets, soit $3\,376/60 \approx 56$ minute
 import math
 
 Z = 1.96
-RATE_LOTS, RATE_MEAN, RATE_STD, RATE_MIN = 36, 61.4, 1.8, 60.0
-BAGS, REJECTS, REJECT_MAX = 1200, 9, 0.01
-TEST_SPEED = 60          # sachets par minute
+BAGS, REJECTS, LIMIT = 1200, 9, 0.01   # essayez 6 rebuts
 
 
-def fr(value, digits):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+def fr(value, digits=2):
+    return f"{value:.{digits}f}".replace(".", ",")
 
 
-def yes_no(flag):
-    return "oui" if flag else "non"
-
-
-low = RATE_MEAN - Z * RATE_STD / math.sqrt(RATE_LOTS)
-print(f"EX-014 : borne basse {fr(low, 2)} sachets/min, prouvée : {yes_no(low >= RATE_MIN)}")
 f = REJECTS / BAGS
-high = f + Z * math.sqrt(f * (1 - f) / BAGS)
-print(f"EX-021 : f = {fr(100 * f, 2)} %, borne haute {fr(100 * high, 2)} %, "
-      f"prouvée : {yes_no(high <= REJECT_MAX)}")
-needed = math.ceil((Z / (REJECT_MAX - f)) ** 2 * f * (1 - f))
-print(f"sachets nécessaires : {fr(needed, 0)}, "
-      f"temps en plus : {fr((needed - BAGS) / TEST_SPEED, 0)} min")
+half = Z * math.sqrt(f * (1 - f) / BAGS)
+needed = math.ceil(Z**2 * f * (1 - f) / (LIMIT - f) ** 2)
+print(f"taux mesuré : {fr(100 * f)} %")
+print(f"intervalle : {fr(100 * (f - half))} % à {fr(100 * (f + half))} %")
+print(f"sachets nécessaires : {needed}")
 ```
 
 ![Exercice 7, graphe exact de la borne haute à 95 % du taux de rebut en % en fonction du nombre de sachets essayés, de 500 à 6 000, pour une fréquence de 0,75 % : courbe bleue décroissante ; 1,24 % à 1 200 sachets (point orange) ; seuil de 1 % en tirets rouges, atteint à 4 576 sachets (point vert) ; fréquence 0,75 % en tirets gris](img/cycle-en-v-borne-rebut.svg)
 
 **Sur le graphe.**
 
-- **Courbe bleue.** La borne haute descend vers 0,75 % quand le nombre de sachets grandit, comme $1/\sqrt{n}$.
-- **Point orange.** À 1 200 sachets, elle vaut encore 1,24 % : le PV ne peut pas être signé.
-- **Point vert.** Elle passe sous 1 % à 4 576 sachets, environ une heure d'essai de plus.
-- **Interprétation.** À la remontée du V, une exigence n'est prouvée que si l'essai est assez long pour que le hasard ne puisse plus expliquer le résultat.
+- **Courbe bleue.** La borne haute descend vers 0,75 % quand l'essai s'allonge, de moins en moins vite.
+- **Point orange.** À 1 200 sachets, elle vaut 1,24 % : au-dessus du seuil.
+- **Point vert.** À 4 576 sachets, elle passe sous 1 %.
+- **Interprétation.** Un bon résultat sur un essai court peut être dû au hasard. C'est pourquoi le plan de vérification fixe la durée de chaque essai avant de commencer.
 
 # Ce qu'il faut retenir
 
-- Le cycle en V relie chaque niveau de description à son niveau de preuve : la descente décompose, la remontée prouve.
+## Cinq questions pour vérifier
 
-  - **$\boldsymbol{\text{une flèche du V} = \text{un essai qui vérifie un document signé}}$**
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
-- Une exigence ne vaut que si un essai peut la clore ; sinon c'est un souhait, et la réception en fera un litige.
+1. Un chef de projet annonce : « La couverture est de 100 %, donc la machine est conforme. » Vrai ou faux ? Justifiez par une phrase.
+2. Quel essai du cycle en V vérifie le dossier de spécification ? Dites où il se déroule.
+3. Réécrivez « la porte doit se fermer vite » en une exigence que l'on peut tester.
+4. Un plan prévoit 50 exigences closes à la fin de la semaine 5, et 40 le sont. Calculez le ratio d'avancement.
+5. Avec ce ratio de la question 4, combien de semaines durera une campagne prévue en 16 semaines, si le plan est régulier et que la cadence ne change pas ?
 
-  - **$\boldsymbol{\text{Couverture} = \dfrac{\text{exigences couvertes par un essai}}{\text{exigences totales}}}$**
+**Solution**
 
-- La campagne d'essais se pilote comme un petit projet : plan cumulé, réalisé cumulé, écart, ratio.
+1. **Faux : la couverture compte des essais prévus.** La conformité se prouve avec des essais faits et des PV signés. À revoir : [Indicateur 1](#indicateur-1-la-couverture).
+2. **La FAT, chez le fournisseur.** La SAT, chez le client, valide les besoins. À revoir : [La remontée](#la-remontee-prouver-du-detail-au-besoin).
+3. **Par exemple : « La porte se ferme en 3 s au plus, sur dix fermetures de suite. »** Il faut une valeur, une unité et une condition de mesure. À revoir : [Règle 1](#regle-1-une-exigence-se-teste-sinon-c-est-un-souhait).
+4. **0,8.** $40/50 = 0{,}8$ : on avance à 80 % de la vitesse prévue. À revoir : [Indicateurs 2 et 3](#indicateurs-2-et-3-l-ecart-et-le-ratio-d-avancement).
+5. **20 semaines.** $16/0{,}8 = 20$. À revoir : [Indicateurs 2 et 3](#indicateurs-2-et-3-l-ecart-et-le-ratio-d-avancement).
 
-  - **$\boldsymbol{\text{Écart} = \text{Plan cumulé} - \text{Réalisé cumulé}}$**
+## L'essentiel
 
-  - **$\boldsymbol{\text{Ratio d'avancement} = \dfrac{\text{Réalisé cumulé}}{\text{Plan cumulé}}}$**
-
-- Spécification et plan de vérification naissent ensemble et se gèlent ensemble ; après le gel, tout écart passe par une modification ou une dérogation écrite.
-
-  - **$\boldsymbol{\text{ligne vide de traçabilité} = \text{gel refusé}}$**
-
-- Le V brille quand la technologie est maîtrisée ; il devient une caricature quand on le fige uniformément sur une partie du système qui demande d'apprendre d'abord.
-
-  - **$\boldsymbol{\text{Surcoût espéré} = p_{\text{échec}} \times \text{coût de refonte}}$**
+- Chaque document de la descente a son essai dans la remontée : plans et essais unitaires, architecture et intégration, spécification et FAT, besoins et SAT.
+- Vérifier, c'est comparer à un document. Valider, c'est comparer au besoin réel du client.
+- Une exigence contient un verbe, une valeur, une condition et un numéro. Sinon, c'est un souhait.
+- La spécification et le plan de vérification s'écrivent et se figent ensemble. Après, tout changement est écrit et chiffré.
+- La couverture dit si le plan d'essais est complet :
+  - $\boldsymbol{C = \dfrac{N_c}{N}}$
+- L'écart et le ratio disent si la campagne tient son rythme :
+  - $\boldsymbol{e_t = P_t - R_t}$
+  - $\boldsymbol{r_t = \dfrac{R_t}{P_t}}$
+- Avec un plan régulier et une cadence constante, le ratio donne la durée estimée :
+  - $\boldsymbol{D = \dfrac{T}{r}}$
+- Si une partie de la machine est nouvelle, on l'essaie avant de figer.
+- Image mentale : le V est une fermeture éclair. Chaque dent de gauche a sa dent à droite, et une dent qui manque ouvre tout.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / règle / formule | Section |
 |---|---|---|
-| Traduire un besoin flou en exigence pilotable | phrase impérative, chiffrée, numérotée (EX-xxx) | Règle 1 |
-| S'assurer que rien ne sera oublié à la réception | matrice de traçabilité exigence ↔ essai | Règle 3 |
-| Savoir si le filet de preuve est complet | Couverture = exigences couvertes / exigences totales | Indicateurs |
-| Décider quand geler la spécification | jalon de gel, revue croisée spécification/plan d'essais | Règle 3 |
-| Remonter le V sans empiler les défauts | miroir : unitaires → intégration → FAT → SAT, PV signés | Règle 2 |
-| Suivre une campagne d'essais | Écart = plan − réalisé ; Ratio = réalisé/plan | Indicateurs |
-| Choisir entre V complet et V assoupli | surcoût espéré = p(échec) × coût de refonte | Exercice 6 |
-| Vérifier la répartition des preuves | part d'un niveau = exigences prouvées à ce niveau / exigences totales | Exercice 1 |
-| Rattraper une campagne en retard | fin = exigences restantes / cadence ; coût = renfort + pénalités | Exercice 4 |
-| Dimensionner un banc d'essai | charge = exigences × durée d'essai ; semaines de renfort arrondies par excès | Exercice 5 |
-| Prouver une exigence chiffrée | intervalle de confiance à 95 % entièrement du bon côté du seuil | Exercice 7 |
-| Détecter un V rétrofité ou une cascade figée | dates de signature, revue de conception, pièges | Pièges |
+| Savoir quel essai prouve quel document | plans : unitaire ; architecture : intégration ; spécification : FAT ; besoins : SAT | La remontée |
+| Écrire une exigence | verbe + valeur et unité + condition de mesure + numéro | Règle 1 |
+| Vérifier que rien n'est oublié | matrice de traçabilité : aucune ligne sans essai | Règle 3 |
+| Savoir quand figer | spécification et plan de vérification relus ensemble, couverture complète | Règle 3 |
+| Mesurer la couverture | exigences avec un essai prévu ÷ exigences totales, domaine par domaine | Indicateur 1 |
+| Suivre une campagne | écart = prévu − réel ; ratio = réel ÷ prévu, en cumuls | Indicateurs 2 et 3 |
+| Prévoir la fin à cadence constante | durée prévue ÷ ratio, ou exigences restantes ÷ cadence | Exercice 4 |
+| Comparer un renfort aux pénalités | (semaines de renfort × coût) + (semaines de retard × pénalité), chaque semaine entamée compte | Exercice 4 |
+| Dimensionner un banc | charge = exigences × durée d'un essai ; heures qui manquent ÷ heures d'un renfort, arrondi au-dessus | Exercice 5 |
+| Choisir entre figer et essayer d'abord | comparer les coûts espérés, puis chercher la probabilité qui les rend égaux | Exercice 6 |
+| Signer une exigence mesurée | intervalle de confiance tout entier du bon côté du seuil | Exercice 7 |
 
 # Ressources et liens
 
-- [Vidéos : le cycle en V en ingénierie système](https://www.youtube.com/results?search_query=cycle+en+V+ing%C3%A9nierie+syst%C3%A8me)
-- [Vidéos : vérification et validation, la différence](https://www.youtube.com/results?search_query=v%C3%A9rification+validation+cycle+en+V)
-- [Vidéos : essais FAT et SAT de machines industrielles](https://www.youtube.com/results?search_query=FAT+SAT+essais+machine+industrielle)
-- [Vidéos : matrice de traçabilité des exigences](https://www.youtube.com/results?search_query=matrice+de+tra%C3%A7abilit%C3%A9+exigences)
+## Sources du cours
+
+- [NASA, *Systems Engineering Handbook*, partie « Product Validation » (en anglais)](https://www.nasa.gov/reference/5-4-product-validation) : différence entre vérifier et valider.
+- [Commission électrotechnique internationale, norme IEC 62381:2024 (présentation)](https://webstore.iec.ch/en/publication/67572) : essais de recette en usine (FAT) et sur site (SAT) des systèmes d'automatisation.
+
+## Vidéos et liens
+
+- [Programme du BUT Génie mécanique et productique, annexe 10 : la ressource R2.09 est page 100 (PDF)](https://cache.media.education.gouv.fr/file/SP4-MESRI-26-5-2022/13/4/spe617_annexe10_1426134.pdf)
+- [Vidéos : le cycle en V en ingénierie système (YouTube)](https://www.youtube.com/results?search_query=cycle+en+V+ing%C3%A9nierie+syst%C3%A8me)
+- [Vidéos : essais FAT et SAT de machines industrielles (YouTube)](https://www.youtube.com/results?search_query=FAT+SAT+essais+machine+industrielle)
 
 [Annuaire des ressources management de projet (guides, certifications, études de cas)](../parcours/ressources.md)

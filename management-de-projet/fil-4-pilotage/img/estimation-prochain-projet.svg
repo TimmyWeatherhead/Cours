@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 7 : la moyenne est bien connue, le prochain projet beaucoup moins</title>
+  <rect x="4" y="4" width="912" height="392" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : la moyenne est bien connue, le prochain projet beaucoup moins</text>
+  <text x="230.0" y="360.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,7</text>
+  <text x="338.3" y="360.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,8</text>
+  <text x="446.7" y="360.0" font-size="12.5" fill="#6b7280" text-anchor="middle">0,9</text>
+  <text x="555.0" y="360.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1,0</text>
+  <text x="663.3" y="360.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1,1</text>
+  <text x="771.7" y="360.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1,2</text>
+  <text x="880.0" y="360.0" font-size="12.5" fill="#6b7280" text-anchor="middle">1,3</text>
+  <polyline points="230.0,74.0 230.0,340.0 880.0,340.0" fill="none" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="880.0" y="382.0" font-size="12.5" fill="#6b7280" text-anchor="end">jours-homme par point</text>
+  <polyline points="552.8,80.0 552.8,340.0" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="216.0" y="127.3" font-size="13.5" fill="#ea580c" text-anchor="end" font-weight="bold">cinq projets finis</text>
+  <circle cx="468.3" cy="123.3" r="7" fill="#ea580c"/>
+  <circle cx="598.3" cy="123.3" r="7" fill="#ea580c"/>
+  <circle cx="533.3" cy="123.3" r="7" fill="#ea580c"/>
+  <circle cx="663.3" cy="123.3" r="7" fill="#ea580c"/>
+  <circle cx="500.8" cy="123.3" r="7" fill="#ea580c"/>
+  <text x="216.0" y="214.0" font-size="13.5" fill="#2563eb" text-anchor="end" font-weight="bold">ratio moyen</text>
+  <polyline points="455.3,210.0 650.3,210.0" fill="none" stroke="#2563eb" stroke-width="8"/>
+  <text x="455.3" y="196.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">0,91</text>
+  <text x="650.3" y="196.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">1,09</text>
+  <text x="216.0" y="300.7" font-size="13.5" fill="#7c3aed" text-anchor="end" font-weight="bold">prochain projet</text>
+  <polyline points="314.5,296.7 791.2,296.7" fill="none" stroke="#7c3aed" stroke-width="8"/>
+  <text x="314.5" y="282.7" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">0,78</text>
+  <text x="791.2" y="282.7" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold" stroke="#fff" stroke-width="5" paint-order="stroke">1,22</text>
+</svg>
