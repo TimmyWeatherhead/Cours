@@ -51292,6 +51292,160 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (« Solution. » devient « Solution » seul sur sa ligne) : comparaison automatique, les 5 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "93fdca8b1a41",
         "invariants": "cb0497a4a908"
+      },
+      {
+        "agent": "prof",
+        "pass": 12,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Cours refondu : objectifs, parcours, 6 règles, 5 pièges, 7 exercices de difficulté 1 à 5 et 5 questions finales. Valeurs du fil AeroRive inchangées.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-20",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Le test « remplacer le produit par une personne » est remplacé : on cherche deux technologies très différentes qui respectent la phrase.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-20",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Exercice 4 : la limite de 8,2 % dépassait le seuil (0,5985 sous 0,60) ; corrigée en 8,1 %. Contexte DDD réduit à quelques phrases.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "sources",
+        "pass": 7,
+        "date": "2026-12-20",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Lus : guide d'analyse fonctionnelle de l'académie de Versailles (trois questions), INRS ED 6161 (classes de tonnage), Tournier, Paris 13 (événements indépendants). Programme du BUT GMP conforme.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 17,
+        "date": "2026-12-20",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Outil humanizer : 0 erreur ; deux avertissements de rythme gardés.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 18,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Solution du départ « il nous faut un robot » gardée comme fil de la leçon et de l'exemple.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 19,
+        "date": "2026-12-20",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Interprétations relues : chacune dit une décision, pas une répétition du calcul.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 17,
+        "date": "2026-12-20",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Contrôle du français : 0 erreur ; le sigle ED est la référence de la brochure de l'INRS.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 18,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Sigles APTE, INRS et DDD expliqués à leur première apparition.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 19,
+        "date": "2026-12-20",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Virgules décimales et unités relues dans les tableaux et les solutions.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-20",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "10 dessins regardés : 6 nouveaux (vissage, charge, ébavurage, nouveau format, deux causes, achat ou location). Étiquette 0,66 déplacée hors du seuil.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9",
+        "drawings": "e8775af5b4b4"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 21,
+        "date": "2026-12-20",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Cadence et charge refaites par comptage : 30 palettes/h, 14 400 kg/h, 7,2 t/h, puis 24 palettes/h et 5,76 t/h.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 22,
+        "date": "2026-12-20",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Limites trouvées par essais successifs : 8,1 % sur 6 ans, 4,9 % sur 7 ans, 4 ans au plus avec 10 %.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 23,
+        "date": "2026-12-20",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Exercice 7 refait avec la loi de la durée de vie du besoin : 248,55 et 181,18 k€, égalité vers 9,78 %.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 20,
+        "date": "2026-12-20",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Validation de l'exemple : 0,751, 0,698, 0,648 et 0,321, comme dans le texte.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 21,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Exercice 7 : sorties 248,6 k€, 181,2 k€ et 9,8 %, identiques à la solution.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 22,
+        "date": "2026-12-20",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Les deux programmes utilisent seulement la bibliothèque standard et des lignes courtes.",
+        "fingerprint": "4a83595d366c",
+        "invariants": "c1eef2298ae9"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md": [
