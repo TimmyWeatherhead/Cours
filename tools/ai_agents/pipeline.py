@@ -49,8 +49,10 @@ changes que le cours rangé, ses images, l'`index.md` de son chapitre et les jou
    Si le cours met à jour un cours existant (même sujet, même titre), fusionne-le dans ce cours et garde son
    chemin. Sinon, déplace-le avec `git mv` dans le dossier de sa matière et de son chapitre, avec un nom de
    fichier en minuscules sans accents, et ses images à côté (dossier `img/` du chapitre). Complète l'en-tête
-   (titre, niveau, étiquettes, résumé) selon `tools/format-rules.json`. Il ne doit plus rien rester dans
-   `{inbox}/` à part {", ".join(settings.kept_in_inbox)}.{specialists_step(profiles, settings)}
+   (titre, niveau, étiquettes, résumé) selon `tools/format-rules.json`. Ajoute-lui `metiers: [Nom, Nom]` :
+   les secteurs, fonctions ou postes de `metiers.md` où ce cours sert vraiment au travail, 1 à 4 en général, avec
+   leur nom exact. Si le déposant a déjà rempli ce champ, garde ses choix. Le site ajoute alors le cours à ces
+   métiers : ne modifie pas `metiers.md`. Il ne doit plus rien rester dans `{inbox}/` à part {", ".join(settings.kept_in_inbox)}.{specialists_step(profiles, settings)}
 2. Passe ensuite les agents, dans cet ordre, chacun avec toutes ses passes sur chaque cours rangé :
 
 {agents}

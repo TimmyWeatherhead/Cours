@@ -85,6 +85,7 @@ titre: Nom de la notion (F311) : ce qu'elle permet de faire
 niveau: debutant | intermediaire | avance | expert
 classe: 3ème | Seconde | Première | Terminale | BAC+1 | BAC+2 | BAC+3 | BAC+4 | BAC+5
 filiere: [collège] | [lycée] | [BUT] | [prépa] | [licence] | [master] | [ingénieur]
+metiers: [Nom, Nom]
 tags: [classe, notion 1, notion 2, …]
 ordre: N
 resume: Une ou deux phrases qui disent ce que couvre le cours et à quoi il sert.
@@ -94,6 +95,7 @@ resume: Une ou deux phrases qui disent ce que couvre le cours et à quoi il sert
 - `niveau` : `debutant` pour la 3ème et la 2nde, `intermediaire` pour la 1ère et la Terminale, `avance` pour le BUT et la licence, `expert` pour le master et l'école d'ingénieur.
 - La **première étiquette** est la classe : `3eme`, `seconde`, `premiere`, `terminale`, `but-gmp`, `licence`, `master` ou `ingenieur`. Pour le BUT, la deuxième est le code de la fiche (`F212`).
 - `classe` : l'année où le cours se lit, prise dans la liste `classes` de `index.md` (de la 3ème au BAC+5). Elle suit l'étiquette : `but-gmp` → BAC+1 (S1, S2) ou BAC+2 (S3, S4). Elle sert au **niveau de lecture** du site.
+- `metiers` : les secteurs, fonctions ou postes de `metiers.md` où le cours sert vraiment au travail (1 à 4 en général), avec leur nom exact. Le site ajoute seul le cours à ces métiers.
 - `ordre` : la place du cours dans son fil rouge (1 = premier maillon).
 - **Niveau de lecture** : une sous-partie plus poussée que le cœur du cours s'intitule `## Approfondissement : <titre>` ; elle est repliée pour un lecteur d'une classe plus simple. Les mots techniques du cours ont leur entrée dans `glossaire.md` (à la racine), avec une définition par classe.
 - **Pas de niveau dans le titre** (il est déjà affiché sous le titre). Pas de `# Titre` en tête du texte : le site affiche `titre`.

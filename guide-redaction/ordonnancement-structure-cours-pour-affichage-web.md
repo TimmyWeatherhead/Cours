@@ -16,7 +16,7 @@ Il complète le [guide de rédaction](README.md), qui dit **comment écrire** (t
 | `<matière>/<chapitre>/<cours>.md` | **un cours** : en-tête puis texte | une page de cours (adresse `/cours/<matière>/<chapitre>/<cours>`) |
 | `<chapitre>/img/*.svg` | les dessins du cours | copiés avec le site, affichés en image (§ 7.9) |
 | `glossaire.md` | les mots expliqués selon la classe | mots colorés dans tous les cours (§ 8) |
-| `metiers.md` | les profils métier et leurs cours, dont les cours `à venir` | page « ~/Métiers » ; la liste [cours-a-venir.md](cours-a-venir.md) |
+| `metiers.md` | les profils métier et leurs cours, dont les cours `à venir` | page « ~/Métiers », avec les cours qui déclarent un métier dans leur en-tête (`metiers`) ; la liste [cours-a-venir.md](cours-a-venir.md) |
 
 Les fichiers `index.md`, `README.md`, `glossaire.md`, `metiers.md`, `prompts.md` ne sont pas des cours (`skipped_files`), ni les dossiers `tools`, `tests`, `guide-redaction`, `a-valider` (`skipped_folders`). Un cours de mathématiques, de physique ou de résistance des matériaux vit dans un chapitre dont le dossier commence par `fil-` (un fil rouge).
 
@@ -287,6 +287,7 @@ Entre deux lignes `---`, en tête du fichier (code `en-tete-absent` s'il manque)
 | `niveau` | oui | `debutant`, `intermediaire`, `avance` ou `expert` (en maths, imposé par la classe, code `maths-niveau`) | pastille de niveau ; tri des cours d'un chapitre |
 | `classe` | oui pour les cours réécrits | une classe de l'échelle `classes` de `index.md` (3ème … BAC+5), code `maths-classe-lecture` | classe affichée, choix par défaut de « Lire au niveau », plage des variantes `::: niveau` |
 | `filiere` | oui dans `tracks.required_folders` (code `filiere-absente`) | liste des filières : collège, lycée, BUT, prépa, licence, master, ingénieur | pages de progression par filière |
+| `metiers` | conseillé (avertissement `metier-absent` si aucun métier ne mène au cours) | liste de secteurs, fonctions ou postes de `metiers.md`, avec leur nom exact (code `metier-inconnu`) : seulement ceux où le cours sert au travail ; hors de l'empreinte des agents | le cours entre seul dans la feuille de route de ces métiers |
 | `tags` | oui | étiquettes ; en maths, la **première** est la classe (code `maths-classe`) et, si le titre cite une fiche du PPN (F111…), la **deuxième** est cette fiche (code `maths-fiche`) | étiquettes cliquables (`#étiquette`) qui filtrent la recherche |
 | `ordre` | oui | un nombre : la place du cours dans son chapitre | ordre du menu et de la page du chapitre |
 | `resume` | oui | deux phrases qui disent ce que le cours apporte | sous le titre, sur la carte du cours, dans les métadonnées de partage |

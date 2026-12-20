@@ -30,6 +30,7 @@ import hashlib
 import textwrap
 import json
 import os
+import posixpath
 import re
 import sys
 import unicodedata
@@ -48,6 +49,7 @@ from source_quality import repository as source_quality
 from source_quality.domain import proof_findings
 from prompt_library import expected_prompts, load_rules as load_prompt_rules, read_library, repository_files, review as review_prompts
 from tracks import CourseCard, load_catalog, progression_by_track, render_progression
+import career_membership
 import course_ids
 import course_revision
 import course_size
@@ -230,6 +232,7 @@ GLOSSARY_LIST_LINE = re.compile(r'^[-*][ \t]')
 CAREERS = RULES['careers']
 CAREERS_FILE = CAREERS['file']
 CAREER_KINDS = CAREERS['kinds']
+CAREER_MEMBERSHIP = career_membership.load_rules(CAREERS)
 CAREER_KEYS = CAREERS['keys']
 CAREER_KEYS_BY_KIND = CAREERS['keys_by_kind']
 CAREER_REQUIRED = CAREERS['required_by_kind']
@@ -239,6 +242,9 @@ CAREER_TITLE = re.compile(r'^##[ \t]+([^:]+?)[ \t]*:[ \t]*(.+?)[ \t]*$')
 
 ERROR = 'error'
 WARNING = 'warning'
+
+#: The courses to read before this one: the links between « Vient de » and « Sert à ».
+PREREQUISITES = re.compile(r'\*\*Vient de\*\*(.*?)(?:\*\*Sert|$)')
 
 #: A Markdown link that is not an image: [text](target).
 TEXT_LINK = re.compile(r'(?<!!)\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)')
@@ -1331,6 +1337,43 @@ def check_careers(root: Path, grades: set[str], report: Report) -> None:
     close()
 
 
+def career_entries(root: Path) -> tuple[set[str], set[str]]:
+    """The names of the careers of metiers.md, and the courses its lines name."""
+    names: set[str] = set()
+    courses: set[str] = set()
+    for raw in (root / CAREERS_FILE).read_text(encoding='utf-8').split('\n'):
+        if title := CAREER_TITLE.match(raw):
+            names.add(title.group(2))
+        elif (keyed := GLOSSARY_KEY_LINE.match(raw)) and strip_accents(keyed.group(1)) == strip_accents(CAREER_KEYS['course']):
+            courses |= {target for _text, target in TEXT_LINK.findall(keyed.group(2))}
+    return names, courses
+
+
+def prerequisite_pages(course: Course, root: Path) -> tuple[str, ...]:
+    """The pages the « Vient de » line of the course links to, written from the root."""
+    line = next((m.group(1) for _n, text in course.text if (m := PREREQUISITES.search(text))), '')
+    folder = course.path.parent.relative_to(root).as_posix()
+    return tuple(posixpath.normpath(posixpath.join(folder, target.split('#')[0]))
+                 for _text, target in TEXT_LINK.findall(line) if not EXTERNAL_TARGET.match(target))
+
+
+def check_course_careers(root: Path, report: Report) -> None:
+    """Every course serves a career of metiers.md, and declares only known ones (asked by Timmy, 2026-12-20)."""
+    if not (root / CAREERS_FILE).is_file():
+        return
+    names, named = career_entries(root)
+    pages = []
+    for path in sorted(root.rglob('*.md')):
+        relative = path.relative_to(root)
+        course = read_course(path, root) if is_course_file(relative) else None
+        if course is not None:
+            declared = tuple(yaml_list(course.header.get(CAREER_MEMBERSHIP.field, '')))
+            pages.append(career_membership.CourseCareers(relative.as_posix(), declared, prerequisite_pages(course, root)))
+    for finding in career_membership.review(pages, named, names, CAREER_MEMBERSHIP, strip_accents):
+        add = report.error if finding.blocking else report.warning
+        add(finding.code, finding.file, 1, finding.message)
+
+
 # --- Writing guide (courses rewritten to the official curricula) ----------------
 
 
@@ -2011,6 +2054,7 @@ def check(root: Path) -> Report:
         check_svg(drawing, str(drawing.relative_to(root.resolve())), report)
     check_sources_registry(report)
     check_course_ids(root, report)
+    check_course_careers(root, report)
     check_track_progressions(root, report)
     check_agents(root, courses, report)
     return report

@@ -99,6 +99,12 @@ class TestPromptAndArguments(unittest.TestCase):
         self.assertLess(text.index('« sources »'), text.index('« humaniseur »'))
         self.assertIn('python3 tools/check_format.py .', text)
 
+    def test_prompt_asks_for_the_careers(self):
+        """la consigne fait remplir le champ « metiers » du cours rangé, sans toucher metiers.md."""
+        text = ap.prompt(['a-valider/x.md'], chain(REGISTRY), CONFIG, 'abc123')
+        self.assertIn('metiers: [', text)
+        self.assertIn('ne modifie pas `metiers.md`', text)
+
     def test_prompt_treats_files_as_data(self):
         """la consigne dit que le texte du cours est une donnée, pas un ordre."""
         self.assertIn('donnée', ap.prompt(['a-valider/x.md'], chain(REGISTRY), CONFIG, 'abc123'))
