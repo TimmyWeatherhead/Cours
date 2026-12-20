@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 376" width="920" height="376" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
+<title id="t">Coût de correction d&#x27;une erreur de besoin selon la phase, étude de la NASA de 2004</title>
+<rect x="1" y="1" width="918" height="374" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<text x="460.0" y="34.0" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Coût pour corriger une erreur de besoin, selon la phase où on la trouve</text>
+<line x1="230.0" y1="60.0" x2="230.0" y2="310.0" stroke="#d1d5db" stroke-width="1"/>
+<text x="230.0" y="330.0" font-size="13" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">1</text>
+<line x1="390.0" y1="60.0" x2="390.0" y2="310.0" stroke="#d1d5db" stroke-width="1"/>
+<text x="390.0" y="330.0" font-size="13" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">10</text>
+<line x1="550.0" y1="60.0" x2="550.0" y2="310.0" stroke="#d1d5db" stroke-width="1"/>
+<text x="550.0" y="330.0" font-size="13" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">100</text>
+<line x1="710.0" y1="60.0" x2="710.0" y2="310.0" stroke="#d1d5db" stroke-width="1"/>
+<text x="710.0" y="330.0" font-size="13" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">1 000</text>
+<text x="212.0" y="91.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Définition du besoin</text>
+<circle cx="230.0" cy="86" r="7" fill="#ea580c"/>
+<text x="244.0" y="91.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">1</text>
+<text x="212.0" y="139.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Conception</text>
+<rect x="306.3" y="120" width="68.2" height="28" rx="4" fill="#ea580c"/>
+<text x="384.5" y="139.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">3 à 8</text>
+<text x="212.0" y="187.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Fabrication</text>
+<rect x="365.2" y="168" width="57.4" height="28" rx="4" fill="#ea580c"/>
+<text x="432.7" y="187.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">7 à 16</text>
+<text x="212.0" y="235.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Essais</text>
+<rect x="441.6" y="216" width="91.2" height="28" rx="4" fill="#ea580c"/>
+<text x="542.7" y="235.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">21 à 78</text>
+<text x="212.0" y="283.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Exploitation</text>
+<rect x="464.0" y="264" width="274.2" height="28" rx="4" fill="#ea580c"/>
+<text x="748.2" y="283.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">29 à plus de 1 500</text>
+<line x1="230.0" y1="310.0" x2="760.0" y2="310.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="495.0" y="356.0" font-size="12.5" fill="#374151" text-anchor="middle" stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">coût par rapport à une correction dès la définition du besoin (chaque graduation vaut 10 fois la précédente)</text>
+</svg>

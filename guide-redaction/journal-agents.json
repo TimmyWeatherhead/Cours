@@ -40805,6 +40805,160 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (« Solution. » devient « Solution » seul sur sa ligne) : comparaison automatique, les 10 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "3bc2fc972c23",
         "invariants": "6e654c53134a"
+      },
+      {
+        "agent": "prof",
+        "pass": 13,
+        "date": "2026-12-20",
+        "focus": "Passe 1, réécriture : programme officiel de la classe, ton, vocabulaire et définitions, démonstrations pas à pas, détail des calculs en blocs « :::: calcul » (guide § 4 ter), toute démonstration sur une fonction détaillée pas à pas dans un calcul aux étapes [3] et [4], dans le cours comme dans les exercices ; démonstration ou programme d'exercice gardé seulement s'il aide à comprendre (guide § 4) ; accueil du lecteur et cinq questions finales (guide § 6).",
+        "findings": "Cours repris au modèle du 19 décembre : objectifs, parcours, cinq questions, cinq pièges en trois temps, partie sur les cas où le découpage en phases gêne.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "prof",
+        "pass": 14,
+        "date": "2026-12-20",
+        "focus": "Passe 2, exactitude : chaque calcul refait (blocs Python exécutés), chaque dessin confronté au texte et aux valeurs.",
+        "findings": "Corrigé : le travail courant a aussi un budget ; un projet n'est pas toujours dans un programme ; l'erreur de stock est trouvée en phase 1, comme le coût final l'exige.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "prof",
+        "pass": 15,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture de l'élève : notions hors programme repérées, phrases et étapes relues au niveau de la classe, liens entre cours.",
+        "findings": "Le coût espéré, utilisé dans trois exercices, a maintenant sa règle et sa preuve dans le cours. Démonstrations des exercices 1, 2, 3, 5 et 6 retirées : elles recopiaient la solution.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "sources",
+        "pass": 6,
+        "date": "2026-12-20",
+        "focus": "Passe 1, sources officielles : programme et textes cités confrontés au registre, sur le site de l'autorité qui les publie (Légifrance, BO, EUR-Lex, ONU) ; texte en vigueur aujourd'hui, version consolidée, remplaçant éventuel ; liens vers les sites officiels seulement.",
+        "findings": "Ressource R2.09 lue dans l'annexe 10 du BO : planification, charge et capacité, indicateurs ; ni phases ni jalons, la ligne du programme est corrigée. Étude NASA de 2004 lue : plages 3-8, 7-16, 21-78, 29 à plus de 1 500. Pages du PMI et de l'ISO fermées à la lecture : non relues.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Outil humanizer : une phrase de 34 mots coupée dans la règle 5.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 2,
+        "date": "2026-12-20",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Anglicismes remplacés : supply chain par logistique, planners par planificateurs ; WMS et GO / NO-GO expliqués.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 3,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Dernière lecture des solutions : phrases courtes, rien à couper.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 13,
+        "date": "2026-12-20",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Contrôle du français : 0 erreur, avertissements de sigles seulement, tous expliqués dans le texte ou connus.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 14,
+        "date": "2026-12-20",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Virgules décimales et unités relues dans les tableaux et les sorties des programmes.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 15,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Blocs faciles relus : phrases de 15 mots au plus.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "schemas",
+        "pass": 1,
+        "date": "2026-12-20",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "15 dessins regardés : deux refaits (plages de la NASA, seuil de la revue), contrôleur de gestion ajouté à la phase 1, étiquette 135 k€ dégagée de la courbe.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20",
+        "drawings": "add64de2c91c"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 15,
+        "date": "2026-12-20",
+        "focus": "Passe 3, contre-calcul : chaque calcul littéral refait une troisième fois par un autre chemin (autre méthode, ordre de grandeur, cas particulier, homogénéité des symboles), et relecture comme un correcteur.",
+        "findings": "Charge 79 personnes-mois par trimestres puis somme directe ; parts du budget 15,6, 28,1, 93,8 et 100 % refaites.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 16,
+        "date": "2026-12-20",
+        "focus": "Passe 1, calcul littéral : chaque calcul écrit d'abord avec ses symboles (formule littérale, transformations, expression du résultat), puis l'application numérique ; chaque valeur recalculée (Python, calcul exact quand c'est possible), unités, arrondis, cohérence entre l'énoncé, la démonstration, le bloc Python et les dessins.",
+        "findings": "Exercice 4 refait par arbre d'issues en fractions : 90 et 24,72 k€, seuil de 28 k€ retrouvé par recherche pas à pas.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "verificateur",
+        "pass": 17,
+        "date": "2026-12-20",
+        "focus": "Passe 2, démonstrations : type de raisonnement nommé (page Acadomia), hypothèses posées, chaque étape justifiée par une définition, une propriété ou un théorème, connecteurs logiques, conclusion qui répond à la question, formule du cours reliée à sa démonstration dépliable, tirée d'une source officielle ou universitaire qui est citée (tools/source-quality.json) ; demonstrations-mathematiques.com et bibmath.net seulement en complément.",
+        "findings": "Exercices 5, 6 et 7 refaits par un second calcul : 355, 495 et 40 k€ ; 40,5 et 29,5 k€ ; bascule M11, M10, M10, seuil 0,4.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 15,
+        "date": "2026-12-20",
+        "focus": "Passe 3, lecture du code : noms clairs, PEP 8, une étape du calcul par ligne dans l'ordre de la démonstration, constantes nommées, pas de numpy, cas limites (division par zéro, racine d'un négatif, boucle qui ne s'arrête pas).",
+        "findings": "Quatre programmes lancés : sorties identiques au texte.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 16,
+        "date": "2026-12-20",
+        "focus": "Passe 1, exécution : chaque bloc exécuté par tools/check_python.py (isolé, deux fois, avertissements = erreurs), puis sur le site (Pyodide) ; erreurs corrigées.",
+        "findings": "Programme de la règle 2 relancé avec un facteur à changer : 0,625 puis 6,25, 62,5 et 625 %.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
+      },
+      {
+        "agent": "verificateur-python",
+        "pass": 17,
+        "date": "2026-12-20",
+        "focus": "Passe 2, concordance : chaque valeur affichée comparée au texte, à la démonstration littérale et aux dessins, arrondie comme le texte, avec son unité.",
+        "findings": "Programmes des exercices 1, 2, 5 et 6 retirés : ils refaisaient la solution sans rien ajouter.",
+        "fingerprint": "7ae94ecf081c",
+        "invariants": "edb98bbe7d20"
       }
     ],
     "management-de-projet/fil-1-predictif/cycle-en-v.md": [

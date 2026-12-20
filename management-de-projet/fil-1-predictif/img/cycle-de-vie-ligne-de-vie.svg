@@ -6,7 +6,7 @@
     </marker>
   </defs>
   <rect x="10" y="10" width="900" height="330" rx="14" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
-  <text x="460" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">1. Ligne de vie de l'équipe : qui entre, qui sort, phase par phase</text>
+  <text x="460" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#1f2937">Ligne de vie de l'équipe : qui entre, qui sort, phase par phase</text>
 
   <!-- phase 1 -->
   <rect x="40" y="70" width="195" height="225" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
@@ -17,8 +17,9 @@
   <text x="60" y="152" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">direction (sponsor)</text>
   <text x="60" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">chef de projet</text>
   <text x="60" y="184" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">ingénieur méthodes</text>
-  <text x="60" y="210" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#ea580c">Sortent :</text>
-  <text x="60" y="226" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">— (personne ne sort)</text>
+  <text x="60" y="200" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">contrôleur de gestion</text>
+  <text x="60" y="226" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#ea580c">Sortent :</text>
+  <text x="60" y="242" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">personne</text>
 
   <!-- phase 2 -->
   <rect x="255" y="70" width="195" height="225" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
@@ -26,12 +27,12 @@
   <text x="352" y="109" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">définition / planification</text>
   <line x1="270" y1="118" x2="435" y2="118" stroke="#dbeafe" stroke-width="2"/>
   <text x="275" y="136" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#059669">Entrent :</text>
-  <text x="275" y="152" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">planners</text>
+  <text x="275" y="152" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">planificateurs</text>
   <text x="275" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">acheteurs</text>
   <text x="275" y="184" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">bureau d'études</text>
   <text x="275" y="200" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">prestataire WMS</text>
   <text x="275" y="226" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#ea580c">Sortent :</text>
-  <text x="275" y="242" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">— (personne ne sort)</text>
+  <text x="275" y="242" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#374151">personne</text>
 
   <!-- phase 3 -->
   <rect x="470" y="70" width="195" height="225" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
