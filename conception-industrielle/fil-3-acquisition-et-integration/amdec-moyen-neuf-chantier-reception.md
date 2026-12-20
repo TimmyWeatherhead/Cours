@@ -562,7 +562,7 @@ $$\cos\beta \geq \frac{m\,g}{2\,T_{\max}} = \frac{11\,772}{19\,620} = 0{,}6$$
 
 6. $h = 3{,}00 - 1{,}90 - 0{,}10 = 1{,}00$ m. Alors $\tan\beta = 0{,}8$, $\beta \approx 38{,}7$° et $T \approx 7\,540$ N. **Oui**, les élingues suffisent.
 
-7. $h = 0{,}40$ m : $\beta \approx 63{,}4$° et $T \approx 13\,160$ N, bien trop. On ajoute une poutre de levage, appelée **palonnier** : les élingues du bas redeviennent verticales, et chacune porte la moitié du poids, 5 886 N.
+7. $h = 0{,}40$ m : $\beta \approx 63{,}4$° et $T \approx 13\,160$ N, bien trop. L'Institut national de recherche et de sécurité (INRS) interdit d'ailleurs tout angle supérieur à 60°. On ajoute une poutre de levage, appelée **palonnier** : les élingues du bas redeviennent verticales, et chacune porte la moitié du poids, 5 886 N.
 
 **Décision.** On lève au premier endroit. Le plan de levage reste écrit par une personne compétente, qui compte aussi les secousses et l'état des élingues.
 
@@ -646,7 +646,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 - [Règlement (UE) 2023/1230 sur les machines (EUR-Lex)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) : obligations du fabricant, modification importante, date d'application.
 - [NF EN IEC 60812, octobre 2018, analyse des modes de défaillance et de leurs effets (AFNOR)](https://www.boutique.afnor.org/en-gb/standard/nf-en-iec-60812/failure-modes-and-effects-analysis-fmea-and-fmeca/fa190819/82106) : mots de la méthode.
-- [Mémento de l'élingueur, ED 6178 (INRS)](https://www.inrs.fr/media.html?refINRS=ED%206178) : levage avec des élingues.
+- [Mémento de l'élingueur, ED 6178 (Institut national de recherche et de sécurité, INRS)](https://www.inrs.fr/media.html?refINRS=ED%206178) : angle des élingues avec la verticale, 60° au plus.
 
 ## Vidéos et liens
 
