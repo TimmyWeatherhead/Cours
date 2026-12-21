@@ -210,7 +210,7 @@ L'indice $e$ désigne la roue d'entrée (menante), $s$ la roue de sortie (menée
 
 **Conclusion.** Le rapport de réduction est le quotient des nombres de dents, roue menée sur roue menante. C'est un nombre sans unité.
 
-**Source.** [*Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais), « The Gear Train », équations 14 à 16](https://stuff.mit.edu/afs/athena/course/2/2.151/www/Handouts/TwoPorts.pdf)
+**Source.** [*Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais), « The Gear Train », équations 14 à 16](https://web.archive.org/web/20230630162829/https://stuff.mit.edu/afs/athena/course/2/2.151/www/Handouts/TwoPorts.pdf)
 
 :::
 
@@ -279,7 +279,7 @@ Un étage de plus ajoute un quotient de plus au produit.
 
 **Conclusion.** Les rapports d'un train se multiplient. Le couple de sortie, en newtons-mètres, est le couple d'entrée multiplié par le rapport et par le rendement.
 
-**Source.** [*Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais), « The Gear Train », équations 17 et 18, sans pertes](https://stuff.mit.edu/afs/athena/course/2/2.151/www/Handouts/TwoPorts.pdf)
+**Source.** [*Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais), « The Gear Train », équations 17 et 18, sans pertes](https://web.archive.org/web/20230630162829/https://stuff.mit.edu/afs/athena/course/2/2.151/www/Handouts/TwoPorts.pdf)
 
 :::
 
@@ -1307,7 +1307,7 @@ print(f"raideur maximale ≈ {fr(k_max, 0)} N/m")
 
 ## Sources du cours
 
-- [*Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais)](https://stuff.mit.edu/afs/athena/course/2/2.151/www/Handouts/TwoPorts.pdf) : preuves « Le rapport des vitesses et le nombre de dents », « Rapports multipliés, couple augmenté ».
+- [*Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais)](https://web.archive.org/web/20230630162829/https://stuff.mit.edu/afs/athena/course/2/2.151/www/Handouts/TwoPorts.pdf) : preuves « Le rapport des vitesses et le nombre de dents », « Rapports multipliés, couple augmenté ».
 - [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7](https://exo7.emath.fr/cours/ch_complexes.pdf) : preuve « De la rotation à la sinusoïde et aux fréquences ».
 - [Daniel Perrin, *Les courbes de Bézier*, université Paris-Saclay](https://www.imo.universite-paris-saclay.fr/~perrin/CAPES/geometrie/BezierDP.pdf) : preuve « Les extrémités et les tangentes de la courbe ».
 

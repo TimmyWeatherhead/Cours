@@ -226,7 +226,7 @@ Pour $n = 20$, elle garantit un écart d'au plus 15 ; la somme calculée fait bi
 
 **Conclusion.** Pour $f$ continue, positive et croissante, $S_n$ tend vers $I$. Pour une fonction décroissante, on échange les deux rectangles. Pour une fonction seulement continue, la preuve utilise la continuité uniforme (théorème de Heine) : c'est un résultat d'université.
 
-**Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, proposition 1.3.2, proposition 2.2.2 et théorème 2.1.1](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, calcul intégral et méthode des rectangles](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
+**Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, proposition 1.3.2, proposition 2.2.2 et théorème 2.1.1](https://web.archive.org/web/20240107010316/https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, calcul intégral et méthode des rectangles](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
 
 :::
 
@@ -307,7 +307,7 @@ $$A'(x) = f(x)$$
 - **Fonction continue et positive.** Le programme de terminale admet que $A$ est une primitive de $f$ ; l'étape 6 conclut de la même façon.
 - **Fonction continue de signe quelconque.** Le programme admet qu'elle a des primitives et **définit** l'intégrale par $F(b) - F(a)$.
 
-**Source.** [Programme de spécialité mathématiques de terminale, Éduscol, calcul intégral, démonstration « fonction positive croissante »](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf) · [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, corollaire 2.3.1, proposition 2.3.3 et théorème 2.3.1](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf)
+**Source.** [Programme de spécialité mathématiques de terminale, Éduscol, calcul intégral, démonstration « fonction positive croissante »](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf) · [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, corollaire 2.3.1, proposition 2.3.3 et théorème 2.3.1](https://web.archive.org/web/20240107010316/https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf)
 
 :::
 
@@ -379,7 +379,7 @@ $$\int_a^b f = \int_a^c f + \int_c^b f$$
 
 **Conclusion.** Chaque fonction $F$ du tableau vérifie $F' = f$ : c'est une primitive de $f$. Toute autre primitive s'en déduit en ajoutant une constante.
 
-**Source.** [Programme de spécialité mathématiques de terminale, Éduscol, primitives des fonctions de référence](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf) · [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, définition 2.3.1 et proposition 2.3.3](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf)
+**Source.** [Programme de spécialité mathématiques de terminale, Éduscol, primitives des fonctions de référence](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf) · [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, définition 2.3.1 et proposition 2.3.3](https://web.archive.org/web/20240107010316/https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf)
 
 :::
 
@@ -423,7 +423,7 @@ $$\int_a^b f = \int_a^c f + \int_c^b f$$
 
 **Conclusion.** L'intégrale est linéaire, et elle se découpe en tout point $c$ : ce sont deux conséquences directes du théorème fondamental.
 
-**Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, propositions 2.2.3 et 2.2.4](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, linéarité et relation de Chasles](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
+**Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, propositions 2.2.3 et 2.2.4](https://web.archive.org/web/20240107010316/https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, linéarité et relation de Chasles](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
 
 :::
 
@@ -480,7 +480,7 @@ Quand $f$ est positive, $\mu$ l'est aussi : à gauche, on lit l'aire du rectangl
 
 **Conclusion.** La valeur moyenne est la hauteur du rectangle de même aire ; elle est comprise entre le minimum et le maximum, et la fonction l'atteint au moins une fois.
 
-**Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, définition 2.2.1, corollaire 2.2.1 et proposition 2.2.9](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, positivité et intégration des inégalités, valeur moyenne d'une fonction](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
+**Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, définition 2.2.1, corollaire 2.2.1 et proposition 2.2.9](https://web.archive.org/web/20240107010316/https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, positivité et intégration des inégalités, valeur moyenne d'une fonction](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
 
 :::
 
@@ -526,7 +526,7 @@ $$\int_a^b \big(-f(x)\big)\,\mathrm{d}x = \mathcal{A}$$
 
 **Conclusion.** Là où $f$ est négative, l'intégrale vaut l'opposé de l'aire ; pour une vitesse, elle donne le déplacement, et la distance demande d'intégrer $\lvert v \rvert$.
 
-**Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, propositions 2.2.3 et 2.2.4](https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, intégrale d'une fonction continue de signe quelconque](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
+**Source.** [J.-C. Breton, *Intégrale de Riemann*, cours de L3, université de Rennes 1, 2009, propositions 2.2.3 et 2.2.4](https://web.archive.org/web/20240107010316/https://perso.univ-rennes1.fr/jean-christophe.breton/Fichiers/Integrale_Riemann.pdf) · [Programme de spécialité mathématiques de terminale, Éduscol, intégrale d'une fonction continue de signe quelconque](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf)
 
 :::
 

@@ -1035,5 +1035,5 @@ for d in CANDIDATES:
 
 - [YouTube — flexion et torsion combinées d'un arbre, cours de RDM](https://www.youtube.com/results?search_query=flexion+torsion+arbre+moment+id%C3%A9al+rdm)
 - [YouTube — dimensionnement d'un arbre de transmission, Tresca et von Mises](https://www.youtube.com/results?search_query=dimensionnement+arbre+flexion+torsion+tresca+von+mises)
-- [Bibm@th — racines et puissances](https://www.bibmath.net/index.php)
+- [Bibm@th — racines et puissances](https://web.archive.org/web/20260809003037/https://www.bibmath.net/index.php)
 - [Annuaire des sites de résistance des matériaux (cours, exercices, formulaires)](../parcours/ressources.md)

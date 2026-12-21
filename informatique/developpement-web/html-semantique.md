@@ -132,7 +132,7 @@ Toute page commence par le même squelette, et chaque ligne y sert à quelque ch
 4. **`viewport`.** Il dit à la tablette d'afficher la page à sa largeur réelle, 800 px, au lieu de simuler un écran d'ordinateur.
 5. **`<title>`.** Il nomme l'onglet ; c'est aussi la première phrase lue par un lecteur d'écran.
 
-Une page est **valide** quand elle respecte la norme : éléments bien imbriqués, attributs permis, identifiants uniques. Le **validateur du W3C** ([validator.w3.org](https://validator.w3.org/)) lit la page et liste chaque erreur avec sa ligne. On le lance avant chaque livraison.
+Une page est **valide** quand elle respecte la norme : éléments bien imbriqués, attributs permis, identifiants uniques. Le **validateur du W3C** ([validator.w3.org](https://web.archive.org/web/20261217130939/https://validator.w3.org/)) lit la page et liste chaque erreur avec sa ligne. On le lance avant chaque livraison.
 
 ## Règle 2 — Des titres hiérarchisés, sans saut de niveau
 
@@ -761,7 +761,7 @@ print(f"{len(TESTS)} tests réussis")
 - [WHATWG, *HTML Living Standard* : les éléments de section](https://html.spec.whatwg.org/multipage/sections.html)
 - [Mozilla Developer Network (MDN) : HTML, référence des éléments (en français)](https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Elements)
 - [MDN : l'élément `label`](https://developer.mozilla.org/fr/docs/Web/HTML/Reference/Elements/label)
-- [W3C, service de validation du HTML (Markup Validation Service)](https://validator.w3.org/)
+- [W3C, service de validation du HTML (Markup Validation Service)](https://web.archive.org/web/20261217130939/https://validator.w3.org/)
 - [Open Worldwide Application Security Project (OWASP), *Cross Site Scripting Prevention Cheat Sheet*](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)
 - [Documentation Python : `html`, dont `html.escape`](https://docs.python.org/fr/3/library/html.html)
 - [Documentation Python : `html.parser`, analyseur HTML](https://docs.python.org/fr/3/library/html.parser.html)

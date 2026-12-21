@@ -179,7 +179,7 @@ print((3**2 + 4**2) ** 0.5)
   - **Démonstration par l'absurde** : « Supposons que … », conséquences, contradiction (« cela contredit … »), donc la supposition est fausse ;
   - **Raisonnement par disjonction de cas** : on traite séparément des cas qui couvrent toutes les possibilités.
 - Connecteurs logiques de la page Acadomia : « or », « donc », « ainsi », « alors », « supposons que », « cela contredit ».
-- Quand le cours énonce une formule démontrée ailleurs, un lien mène à sa démonstration, tirée d'une source officielle ou universitaire (§ 4 quinquies) ; [demonstrations-mathematiques.com](https://www.demonstrations-mathematiques.com/) et [bibmath.net](https://www.bibmath.net/index.php) ne viennent qu'en complément.
+- Quand le cours énonce une formule démontrée ailleurs, un lien mène à sa démonstration, tirée d'une source officielle ou universitaire (§ 4 quinquies) ; [demonstrations-mathematiques.com](https://www.demonstrations-mathematiques.com/) et [bibmath.net](https://web.archive.org/web/20260809003037/https://www.bibmath.net/index.php) ne viennent qu'en complément.
 - Une égalité par ligne, chaque formule `$$…$$` entourée de lignes vides, même dans la démonstration.
 - **Étapes justifiées** (Timmy, 6 décembre 2026 : « bien plus de détail pour ce genre de simplification ») : chaque transformation algébrique est **montrée** sur sa propre ligne et **annoncée par une courte phrase** (« on ajoute $P$ aux deux membres », « on divise par $2f$, qui est positif : le sens de l'inégalité ne change pas », « application numérique »). Aucune étape sautée, aucune flèche ⟹ qui condense plusieurs transformations en une.
 - Chaque étape nomme la propriété ou le théorème utilisé, avec les mots de la classe.
@@ -412,7 +412,7 @@ Demande de Timmy (6 décembre 2026) : un agent spécialisé dans les **sources o
 |---|---|---|
 | État français | lois, décrets, arrêtés (version consolidée, en vigueur à une date) | [Légifrance](https://www.legifrance.gouv.fr/), [Journal officiel](https://www.journal-officiel.gouv.fr/) |
 | État français | programmes scolaires et universitaires | [BO de l'Éducation nationale](https://www.education.gouv.fr/bulletin-officiel), [BO de l'Enseignement supérieur](https://www.enseignementsup-recherche.gouv.fr/fr/bulletin-officiel), [Éduscol](https://eduscol.education.gouv.fr/) |
-| État français | certifications professionnelles | [France compétences, RNCP](https://www.francecompetences.fr/recherche_certificationprofessionnelle/) |
+| État français | certifications professionnelles | [France compétences, RNCP](https://web.archive.org/web/20240306114148/https://www.francecompetences.fr/recherche_certificationprofessionnelle/) |
 | Union européenne, zone euro | règlements, directives, décisions ; textes de la Banque centrale européenne | [EUR-Lex](https://eur-lex.europa.eu/), [BCE, l'euro](https://www.ecb.europa.eu/euro/) |
 | ONU et institutions | traités, conventions, recommandations | [Collection des traités](https://treaties.un.org/), [ONU](https://www.un.org/fr/), [Unesco](https://www.unesco.org/fr), [OIT](https://www.ilo.org/fr) |
 

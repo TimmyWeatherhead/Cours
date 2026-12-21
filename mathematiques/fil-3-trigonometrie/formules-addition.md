@@ -333,7 +333,7 @@ $$\cos^2 a = \frac{1 + \cos 2a}{2}$$
 
 **Conclusion.** Les formules de duplication et de linéarisation sont vraies pour tout réel $a$ ; elles relient des nombres sans unité.
 
-**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, proposition 1, formules d'addition](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf)
+**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, proposition 1, formules d'addition](https://web.archive.org/web/20240804192551/https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi:algebre_trigonometrie.pdf)
 
 :::
 
@@ -415,7 +415,7 @@ En Terminale, ces formules sont au programme de l'option **mathématiques expert
 
 **Conclusion.** La somme est une sinusoïde de même pulsation, d'amplitude $R = \sqrt{A^2 + B^2}$. L'amplitude a l'unité de $A$ et de $B$, par exemple le micromètre ; $\varphi$ est un angle.
 
-**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, proposition 1 et théorème 2](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf)
+**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, proposition 1 et théorème 2](https://web.archive.org/web/20240804192551/https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi:algebre_trigonometrie.pdf)
 
 :::
 
@@ -1243,7 +1243,7 @@ print(f"règlement respecté : {'oui' if POWER_FACTOR >= RULE else 'non'}")
 ## Sources du cours
 
 - [Préparation au CAPES, *Leçon 9, Trigonométrie : applications, démonstrations*, université Lyon 1](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L9_DEMO_Trigo_Applications.pdf) : preuves « Les formules d'addition par le produit scalaire », « Les formules de soustraction ».
-- [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf) : preuves « De l'addition à la duplication, puis à la linéarisation », « Une seule sinusoïde pour en remplacer deux ».
+- [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011](https://web.archive.org/web/20240804192551/https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi:algebre_trigonometrie.pdf) : preuves « De l'addition à la duplication, puis à la linéarisation », « Une seule sinusoïde pour en remplacer deux ».
 
 ## Vidéos et liens
 

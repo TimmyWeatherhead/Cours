@@ -1068,5 +1068,5 @@ print(f"clavette 12 × 8 × {key_length} : τ = {fr(key_force / (KEY_WIDTH * key
 - [YouTube — torsion des arbres circulaires, cours de RDM](https://www.youtube.com/results?search_query=torsion+arbre+circulaire+rdm+cours)
 - [YouTube — dimensionnement d'un arbre en torsion, résistance et rigidité](https://www.youtube.com/results?search_query=dimensionnement+arbre+torsion+condition+rigidit%C3%A9)
 - [YouTube — moment quadratique polaire d'un cercle](https://www.youtube.com/results?search_query=moment+quadratique+polaire+cercle+d%C3%A9monstration)
-- [Bibm@th — calcul intégral](https://www.bibmath.net/index.php)
+- [Bibm@th — calcul intégral](https://web.archive.org/web/20260809003037/https://www.bibmath.net/index.php)
 - [Annuaire des sites de résistance des matériaux (cours, exercices, formulaires)](../parcours/ressources.md)

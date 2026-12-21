@@ -1239,7 +1239,7 @@ print(f"dilatation libre = {fr(thermal * MICRO, 0)} µm/m ; von Mises = {fr(von_
 - [YouTube — loi de Hooke généralisée, élasticité linéaire](https://www.youtube.com/results?search_query=loi+de+hooke+g%C3%A9n%C3%A9ralis%C3%A9e+%C3%A9lasticit%C3%A9+lin%C3%A9aire)
 - [YouTube — rosette de jauges de déformation, dépouillement](https://www.youtube.com/results?search_query=rosette+jauges+de+d%C3%A9formation+extensom%C3%A9trie)
 - [YouTube — tenseur des déformations, petites perturbations](https://www.youtube.com/results?search_query=tenseur+des+d%C3%A9formations+petites+perturbations)
-- [Murray Steel Products — tubes carrés finis à chaud EN 10210 (150 × 150 × 8 : S = 44,8 cm², I = 1 490 cm⁴, Wt = 291 cm³)](https://www.murraysteelproducts.com/offers/structural/hot-finished-square-hollow-sections)
+- [Murray Steel Products — tubes carrés finis à chaud EN 10210 (150 × 150 × 8 : S = 44,8 cm², I = 1 490 cm⁴, Wt = 291 cm³)](https://web.archive.org/web/20250711043538/https://www.murraysteelproducts.com/offers/structural/hot-finished-square-hollow-sections)
 - [France compétences — fiche RNCP38682, master Mécanique](https://www.francecompetences.fr/recherche/rncp/38682/)
 - [code_aster — documentation de référence (EDF)](https://code-aster.org/)
 - [Annuaire des sites de résistance des matériaux (cours, exercices, formulaires)](../parcours/ressources.md)

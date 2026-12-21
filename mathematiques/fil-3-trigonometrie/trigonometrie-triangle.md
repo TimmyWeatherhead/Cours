@@ -269,7 +269,7 @@ Quelques valeurs approchées à reconnaître :
 
 **Conclusion.** À chaque nombre positif $q$ correspond un seul angle aigu : c'est lui que donne la touche Arctan, en degrés.
 
-**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, § 1.0.6, proposition 3](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf)
+**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, § 1.0.6, proposition 3](https://web.archive.org/web/20240804192551/https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi:algebre_trigonometrie.pdf)
 
 :::
 
@@ -1146,7 +1146,7 @@ print(f"perçage à {round(drill * 1000)} mm du bord bas, le long de la tôle")
 
 - [Daniel Perrin, *Autour du théorème de Thalès*, université Paris-Saclay](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/Conferences/ThalesDP.pdf) : preuves « Le cosinus ne dépend que de l'angle », « Le sinus ne dépend que de l'angle ».
 - [Préparation au CAPES, *Leçon 9, Trigonométrie : applications, démonstrations*, université Lyon 1](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L9_DEMO_Trigo_Applications.pdf) : preuves « La tangente est le quotient du sinus par le cosinus », « La somme des carrés du cosinus et du sinus ».
-- [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf) : preuve « Une tangente donnée correspond à un seul angle aigu ».
+- [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011](https://web.archive.org/web/20240804192551/https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi:algebre_trigonometrie.pdf) : preuve « Une tangente donnée correspond à un seul angle aigu ».
 
 ## Vidéos et liens
 
