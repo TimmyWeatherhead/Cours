@@ -36,7 +36,7 @@
       "domains": [
         "bibmath.net", "demonstrations-mathematiques.com", "acadomia.fr", "mathformulas.in", "mathreference.org",
         "maths-et-tiques.fr", "jaicompris.com", "khanacademy.org",
-        "youtube.com", "freecodecamp.org", "w3schools.com", "openclassrooms.com", "roadmap.sh", "leetcode.com", "codewars.com", "zestedesavoir.com", "fun-mooc.fr", "arxiv.org"
+        "youtube.com", "freecodecamp.org", "w3schools.com", "openclassrooms.com", "roadmap.sh", "leetcode.com", "codewars.com", "zestedesavoir.com", "fun-mooc.fr", "arxiv.org", "publimath.fr"
       ],
       "sufficient": false
     },
@@ -244,6 +244,12 @@
         {"name": "N2YO", "url": "https://www.n2yo.com", "note": "suivi satellites"},
         {"name": "Spaceflight101", "url": "https://spaceflight101.com"},
         {"name": "arXiv", "url": "https://arxiv.org"}
+        ]
+      },
+      {
+        "field": "Mathématiques et enseignement",
+        "sites": [
+          {"name": "PUBLIMATH", "url": "https://publimath.fr", "note": "catalogue ADIREM-APMEP des publications sur l'enseignement des mathématiques, brochures IREM et articles ; trouver un document, puis citer le document lui-même"}
         ]
       },
       {

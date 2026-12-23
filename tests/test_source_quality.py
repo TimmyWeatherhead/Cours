@@ -163,6 +163,16 @@ class TestRepository(unittest.TestCase):
         self.assertEqual(real.code_quality.duplicates(), [])
         self.assertTrue(real.tier_of('https://en.bem.info/methodology/css/').web_reading)
 
+    def test_real_publimath_is_a_complement_for_mathematics(self):
+        """annuaire : PUBLIMATH (catalogue ADIREM-APMEP) est dans le domaine « Mathématiques et enseignement », comme complément seulement."""
+        real = repository.load_policy(ROOT)
+        section = next(s for s in real.directory.sections if s.field == 'Mathématiques et enseignement')
+        self.assertIn('https://publimath.fr', [site.url for site in section.sites])
+        for url in ('https://publimath.fr/x', 'https://bibnum.publimath.fr/AAA/AAA18001.pdf'):
+            tier = real.tier_of(url)
+            self.assertEqual(tier.identifier, COMPLEMENT, url)
+            self.assertFalse(tier.sufficient)
+
     def test_real_forums_are_refused(self):
         """annuaire : les forums et sites de questions-réponses de l'annuaire (Reddit, Stack Overflow…) sont exclus."""
         real = repository.load_policy(ROOT)
