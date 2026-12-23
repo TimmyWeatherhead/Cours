@@ -71,7 +71,7 @@ def tearDownModule() -> None:
 
 # --- Fake contents -----------------------------------------------------------
 
-MODEL_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300">
+MODEL_SVG = """<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300">
 <title>Dessin modèle</title>
 <rect x="1" y="1" width="918" height="298" rx="12" fill="#fff" stroke="#d1d5db"/>
 <text x="20" y="40" font-size="16" fill="#1f2937">1. Panneau<tspan baseline-shift="sub" font-size="11">i</tspan></text>
@@ -875,6 +875,16 @@ class TestDrawings(BaseTest):
     def test_svg_without_white_background(self):
         """SVG sans fond blanc."""
         self.assertOnly(self.check(svg=MODEL_SVG.replace('fill="#fff" stroke', 'fill="#111827" stroke')), 'svg-fond')
+
+    def test_svg_without_size(self):
+        """SVG sans taille (width et height) : minuscule sur le site."""
+        self.assertOnly(self.check(svg=MODEL_SVG.replace(' width="920" height="300"', '', 1)), 'svg-taille')
+
+    def test_svg_size_other_than_its_frame(self):
+        """SVG dont la taille n'est pas celle du viewBox, ou est en pour cent."""
+        for size in ('width="92" height="30"', 'width="100%" height="300"', 'width="920"'):
+            with self.subTest(size=size):
+                self.assertOnly(self.check(svg=MODEL_SVG.replace('width="920" height="300"', size, 1)), 'svg-taille')
 
     def test_svg_with_external_link(self):
         """SVG avec lien externe."""

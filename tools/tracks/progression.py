@@ -8,7 +8,7 @@ generated section is rewritten.
 
 from __future__ import annotations
 
-import os
+import posixpath
 from dataclasses import dataclass
 
 from .domain import Track, TrackCatalog
@@ -42,12 +42,12 @@ def _rank(track: Track, grade: str) -> int:
 def render_progression(catalog: TrackCatalog, groups: list[tuple[str, list[CourseCard]]], page: str, columns: tuple[str, str, str]) -> str:
     """The generated section: one part per track, one table row per course (grade, link, other tracks)."""
     labels = {track.identifier: track.label for track in catalog.tracks}
-    folder = os.path.dirname(page)
+    folder = posixpath.dirname(page)
     parts = []
     for identifier, cards in groups:
         rows = [f'## {labels.get(identifier, identifier)}', '', f'| {columns[0]} | {columns[1]} | {columns[2]} |', '|---|---|---|']
         for card in cards:
-            link = os.path.relpath(card.path, folder)
+            link = posixpath.relpath(card.path, folder)
             others = ', '.join(track for track in card.tracks if track != identifier) or '—'
             rows.append(f'| {card.grade} | [{card.title}]({link}) | {others} |')
         parts.append('\n'.join(rows))

@@ -2,11 +2,11 @@
 
 Ce fichier liste tous les tests automatiques du projet, ce que chacun vérifie, et ce qu'il simule (les « mocks »). Il se trouve dans `tests/README.md` du dépôt Cours et dans `TESTS.md` du dépôt site-cours. Il est écrit à la main en tête de section et généré pour les listes de tests ; on le régénère quand on ajoute des tests.
 
-**En tout : 1953 tests**, tous verts le 2026-12-17 (les 8 tests des pièges et les 28 tests de la reprise : le 2026-12-18 ; les 6 tests des types de documents et les 9 tests des métiers d'un cours : le 2026-12-20). Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
+**En tout : 1955 tests**, tous verts le 2026-12-17 (les 8 tests des pièges et les 28 tests de la reprise : le 2026-12-18 ; les 6 tests des types de documents et les 9 tests des métiers d'un cours : le 2026-12-20). Règle du projet : toute nouvelle règle de rédaction arrive avec son contrôle dans `check_format.py` et son test. Chaque test Python porte une phrase en français (sa docstring) : c'est elle qui est reprise ici.
 
 | Dépôt      | Suite                                                                                                                                   | Tests                                                                                                                                                                                                                                        | Lancer                                                                                         | En CI                                                                                                                                                       |
 | ---------- | --------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Cours      | vérificateur de mise en forme `tests/test_check_format.py`                                                                              | 276                                                                                                                                                                                                                                          | `python3 -m unittest discover -s tests -v`                                                     | `check-format.yml`, à chaque PR et push sur main                                                                                                            |
+| Cours      | vérificateur de mise en forme `tests/test_check_format.py`                                                                              | 278                                                                                                                                                                                                                                          | `python3 -m unittest discover -s tests -v`                                                     | `check-format.yml`, à chaque PR et push sur main                                                                                                            |
 | Cours      | outils du humaniseur `tests/test_humanizer.py`                                                                                          | 23                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
 | Cours      | outils de l'agent texte français `tests/test_french_text.py`                                                                            | 32                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
 | Cours      | lecture des dessins par l'agent schémas `tests/test_figure_reading.py`                                                                  | 17                                                                                                                                                                                                                                           | même commande                                                                                  | `check-format.yml`                                                                                                                                          |
@@ -199,20 +199,22 @@ Puis le test **abîme un seul point** du modèle (enlève une section, met une f
 | Ligne d'étiquette trop longue est un avertissement | `mermaid-ligne-longue` |
 | Parcours aussi de haut en bas                      | `mermaid-sens`         |
 
-### Dessins SVG (10)
+### Dessins SVG (12)
 
-| Test                                 | Code vérifié      |
-| ------------------------------------ | ----------------- |
-| Dessin introuvable                   | `svg-absent`      |
-| SVG mal formé                        | `svg-invalide`    |
-| SVG sans titre                       | `svg-titre`       |
-| SVG sans fond blanc                  | `svg-fond`        |
-| SVG avec lien externe                | `svg-externe`     |
-| Texte trop petit                     | `svg-texte-petit` |
-| Indice plus petit permis             | —                 |
-| Texte trop clair                     | `svg-texte-clair` |
-| Couleur héritée d'un groupe          | `svg-texte-clair` |
-| Texte blanc sur forme colorée permis | —                 |
+| Test                                                               | Code vérifié      |
+| ------------------------------------------------------------------ | ----------------- |
+| Dessin introuvable                                                 | `svg-absent`      |
+| SVG mal formé                                                      | `svg-invalide`    |
+| SVG sans titre                                                     | `svg-titre`       |
+| SVG sans fond blanc                                                | `svg-fond`        |
+| SVG sans taille (width et height) : minuscule sur le site          | `svg-taille`      |
+| SVG dont la taille n'est pas celle du viewBox, ou est en pour cent | `svg-taille`      |
+| SVG avec lien externe                                              | `svg-externe`     |
+| Texte trop petit                                                   | `svg-texte-petit` |
+| Indice plus petit permis                                           | —                 |
+| Texte trop clair                                                   | `svg-texte-clair` |
+| Couleur héritée d'un groupe                                        | `svg-texte-clair` |
+| Texte blanc sur forme colorée permis                               | —                 |
 
 ### Niveaux de lecture : classe des cours, glossaire, approfondissements (14)
 
