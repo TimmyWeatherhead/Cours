@@ -5,6 +5,7 @@ niveau: intermediaire
 classe: Première
 filiere: [lycée]
 tags: [premiere, dérivation, tangente, vitesse, accélération, profil de mouvement]
+metiers: [Méthodes, Automatisme, Conception mécanique et calcul]
 ordre: 4
 resume: Le nombre dérivé est la pente de la tangente, limite des pentes des sécantes. Il donne la vitesse instantanée, le sens de variation et les extremums ; appliqué deux fois, il vérifie qu'un axe de machine respecte ses limites de vitesse et d'accélération.
 ---
@@ -13,11 +14,27 @@ resume: Le nombre dérivé est la pente de la tangente, limite des pentes des s�
 
 > **Programme officiel** · Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) · dérivation : taux de variation, sécante, nombre dérivé, tangente, approximation affine, fonction dérivée, dérivées des fonctions usuelles, opérations, sens de variation et extremums · la dérivée seconde est utilisée ici comme en physique ; elle est étudiée en terminale
 
+**À la fin de ce cours, vous saurez :**
+
+- calculer un nombre dérivé avec un taux de variation (exercice 3) ;
+- dériver une somme, une puissance et un produit (exercices 1, 4 et 5) ;
+- écrire l'équation d'une tangente et s'en servir pour estimer une valeur (exercices 2 et 3) ;
+- trouver un maximum ou un minimum avec le signe de la dérivée (exercices 1, 4, 5 et 7) ;
+- passer de la position à la vitesse, puis à l'accélération (exercice 6).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## La vitesse moyenne est la pente d'une sécante
 
-Un chariot avance sur un rail. Sa position, en mètres, est donnée à chaque instant $t$ (en secondes) par $x(t) = 3t^2 - t$. À $t = 2$ s il est à $x(2) = 10$ m ; à $t = 3$ s, à $x(3) = 24$ m. Il a parcouru 14 m en 1 s : sa **vitesse moyenne** entre ces deux instants est de 14 m/s.
+Vous parcourez 100 km en 1 h : votre vitesse moyenne est de 100 km/h. Pourtant, le compteur a affiché 50 km/h en ville et 130 km/h sur l'autoroute. Le trajet donne une moyenne, le compteur donne la vitesse **à l'instant**. La dérivation calcule ce que lit le compteur.
+
+Prenons un chariot qui avance sur un rail. Sa position, en mètres, est donnée à chaque instant $t$ (en secondes) par $x(t) = 3t^2 - t$. À $t = 2$ s il est à $x(2) = 10$ m ; à $t = 3$ s, à $x(3) = 24$ m. Il a parcouru 14 m en 1 s : sa **vitesse moyenne** entre ces deux instants est de 14 m/s.
 
 <!-- zone-niveau vitesse-moyenne-secante : 3ème → Première -->
 ::: niveau 3ème
@@ -40,7 +57,7 @@ Cette droite, qui coupe la courbe en deux points, s'appelle une **sécante**. So
 :::
 
 ::: niveau Première
-Sur la courbe représentative de la position, ce calcul a un sens très simple : c'est le **coefficient directeur** (la **pente**) **de la droite qui joint les deux points** $(2 \,; 10)$ et $(3 \,; 24)$.
+Sur la courbe de la position, on trace la droite qui joint les points $(2 \,; 10)$ et $(3 \,; 24)$. Le calcul précédent est son **coefficient directeur**, c'est-à-dire sa **pente**.
 
 - **Sécante.** Une telle droite, qui coupe la courbe en deux points, s'appelle une **sécante**.
 - **Taux de variation.** Le quotient est le **taux de variation** de $x$ entre 2 et 3.
@@ -150,6 +167,42 @@ Le nombre dérivé est sa limite quand $h$ tend vers 0 :
 
 $$f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}$$
 
+- $a$ : l'abscisse du point étudié ;
+- $h$ : l'écart entre les deux points, différent de 0 ;
+- $f'(a)$, qui se lit « $f$ prime de $a$ » : le nombre dérivé de $f$ en $a$ ;
+- $\lim\limits_{h \to 0}$ : la valeur dont on s'approche autant qu'on veut quand $h$ devient très petit.
+
+Par exemple, pour $f(x) = x^2$ en $a = 3$, le taux de variation vaut $6 + h$, donc $f'(3) = 6$.
+
+::: demonstration Le nombre dérivé d'une fonction du second degré
+
+**Données.** $f(x) = p\,x^2 + q\,x + r$, où $p$, $q$, $r$ sont des réels, et un point d'abscisse $a$.
+
+**On cherche.** Le nombre dérivé $f'(a)$.
+
+**Raisonnement.** Démonstration directe : on simplifie le taux de variation, puis on fait tendre $h$ vers 0.
+
+:::: calcul Du taux de variation à la limite
+- [3] On développe $(a + h)^2 = a^2 + 2ah + h^2$. Les termes sans $h$ se compensent :
+
+  $$f(a + h) - f(a) = 2p\,a\,h + p\,h^2 + q\,h$$
+
+- [4] On divise par $h$, qui n'est pas nul :
+
+  $$\frac{f(a+h) - f(a)}{h} = 2p\,a + q + p\,h$$
+
+- [1] Quand $h$ tend vers 0, $p\,h$ tend vers 0 :
+
+  $$f'(a) = 2p\,a + q$$
+
+::::
+
+**Conclusion.** La fonction $f$ est dérivable en $a$ et $f'(a) = 2p\,a + q$. Pour le chariot, $p = 3$, $q = -1$ et $a = 2$ : la vitesse est $x'(2) = 11$ m/s.
+
+**Source.** [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021, partie « Dérivation », même calcul sur une fonction du second degré](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** La courbe $x(t) = 3t^2 - t$ et trois sécantes issues du point $(2 \,; 10)$, pour $h = 1$, $0{,}5$ et $0{,}1$.
@@ -157,22 +210,64 @@ $$f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}$$
 
   $$\frac{x(2{,}5) - x(2)}{0{,}5} = \frac{16{,}25 - 10}{0{,}5} = 12{,}5$$
 
-  On calcule toutes les pentes d'un coup, en développant $3(2 + h)^2 = 12 + 12h + 3h^2$ :
+  Toutes les pentes se calculent d'un coup :
 
-  $$\frac{x(2+h) - x(2)}{h} = \frac{3(2+h)^2 - (2+h) - 10}{h} = \frac{11h + 3h^2}{h} = 11 + 3h$$
+  $$\frac{x(2+h) - x(2)}{h} = \frac{11h + 3h^2}{h} = 11 + 3h$$
 
-- **Résultat.** Pentes $11 + 3 \times 1 = 14$, $11 + 3 \times 0{,}5 = 12{,}5$ et $11 + 3 \times 0{,}1 = 11{,}3$ ; quand $h \to 0$, il reste $x'(2) = 11$.
+- **Résultat.** Les pentes valent 14, 12,5 et 11,3. Quand $h$ tend vers 0, il reste $x'(2) = 11$.
 - **Interprétation.** Les sécantes pivotent vers la tangente, en rouge orangé sur le dessin, de pente 11.
 
 ![La courbe x(t) = 3t² − t et trois sécantes issues du point (2 ; 10) : h = 1 (pente 14), h = 0,5 (pente 12,5), h = 0,1 (pente 11,3) ; elles pivotent vers la tangente de pente 11](img/deriv-secantes.svg)
 
 ## L'équation de la tangente
 
-La tangente au point d'abscisse $a$ passe par $(a \,; f(a))$ et a pour pente $f'(a)$ :
+La tangente au point d'abscisse $a$ a pour équation :
 
 $$y = f'(a)\,(x - a) + f(a)$$
 
-Pour le chariot en $t = 2$ : $y = 11(t - 2) + 10 = 11t - 12$. Près de $t = 2$, cette droite et la courbe sont presque confondues : **la tangente est la meilleure approximation affine** de la fonction autour du point. C'est l'idée qu'on retrouvera au BUT avec les [différentielles](derivees-differentielles.md).
+- $f'(a)$ : la pente de la tangente ;
+- $(a \,; f(a))$ : le point où elle touche la courbe.
+
+Par exemple, pour $f(x) = x^2$ en $a = 1$ : $f(1) = 1$ et $f'(1) = 2$, donc $y = 2(x - 1) + 1 = 2x - 1$.
+
+::: demonstration D'où vient l'équation de la tangente
+
+**Données.** Une fonction $f$ dérivable en $a$. Sa tangente en $a$ est la droite de pente $f'(a)$ qui passe par $(a \,; f(a))$.
+
+**On cherche.** L'équation de cette droite.
+
+**Raisonnement.** Démonstration directe : une droite de pente $m$ a pour équation $y = m\,x + p$ ; le point donne $p$.
+
+:::: calcul Trouver l'ordonnée à l'origine
+- [3] La pente est $m = f'(a)$. Le point $(a \,; f(a))$ est sur la droite :
+
+  $$f(a) = f'(a)\,a + p$$
+
+- [4] On isole $p$ :
+
+  $$p = f(a) - f'(a)\,a$$
+
+- [1] On remplace $p$ dans $y = f'(a)\,x + p$ et on met $f'(a)$ en facteur :
+
+  $$y = f'(a)\,(x - a) + f(a)$$
+
+::::
+
+**Conclusion.** La tangente en $a$ a pour équation $y = f'(a)\,(x - a) + f(a)$.
+
+**Source.** [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021, partie « Dérivation »](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf)
+
+:::
+
+**Ce que cela représente.**
+
+- **Données.** Le chariot en $t = 2$ : $x(2) = 10$ et $x'(2) = 11$.
+- **Méthode.** On remplace dans la formule :
+
+  $$y = 11(t - 2) + 10 = 11t - 12$$
+
+- **Résultat.** En $t = 2{,}1$, la tangente donne 11,1 m. La vraie position est $x(2{,}1) = 13{,}23 - 2{,}1 = 11{,}13$ m.
+- **Interprétation.** Près du point, la droite et la courbe sont presque confondues. La tangente est la **meilleure approximation affine** de la fonction. Le BUT reprendra cette idée avec les [différentielles](derivees-differentielles.md).
 
 ## Les dérivées à connaître
 
@@ -187,11 +282,94 @@ Pour le chariot en $t = 2$ : $y = 11(t - 2) + 10 = 11t - 12$. Près de $t = 2$, 
 
 Et les règles de calcul, pour deux fonctions $u$ et $v$ et un nombre $k$ :
 
-$$(k\,u)' = k\,u'$$
+$$(k\,u)' = k\,u' \qquad (u + v)' = u' + v' \qquad (u\,v)' = u'\,v + u\,v'$$
 
-$$(u + v)' = u' + v'$$
+Par exemple, $(5x^3 + 2x)' = 15x^2 + 2$.
 
-$$(u\,v)' = u'\,v + u\,v'$$
+::: demonstration Les dérivées de l'inverse et de la racine carrée
+
+**Données.** L'inverse en $a \neq 0$, puis la racine carrée en $a > 0$. On prend $h$ non nul et assez petit pour que les expressions existent.
+
+**On cherche.** Les nombres dérivés en $a$.
+
+**Raisonnement.** Démonstration directe : on simplifie par $h$ dans le taux de variation, puis on fait tendre $h$ vers 0.
+
+**Étape 1, l'inverse.** On réduit au même dénominateur :
+
+:::: calcul Le taux de variation de l'inverse
+- [3] La différence vaut :
+
+  $$\frac{1}{a+h} - \frac{1}{a} = \frac{a - (a + h)}{a(a+h)} = -\frac{h}{a(a+h)}$$
+
+- [4] On divise par $h$ :
+
+  $$\frac{1}{h}\left(\frac{1}{a+h} - \frac{1}{a}\right) = -\frac{1}{a(a+h)}$$
+
+- [1] Quand $h$ tend vers 0, $a + h$ tend vers $a$. Le nombre dérivé est :
+
+  $$-\frac{1}{a^2}$$
+
+::::
+
+**Étape 2, la racine carrée.** On multiplie en haut et en bas par $\sqrt{a+h} + \sqrt{a}$ :
+
+:::: calcul Le taux de variation de la racine carrée
+- [3] On utilise $(A - B)(A + B) = A^2 - B^2$ :
+
+  $$\sqrt{a+h} - \sqrt{a} = \frac{(a + h) - a}{\sqrt{a+h} + \sqrt{a}} = \frac{h}{\sqrt{a+h} + \sqrt{a}}$$
+
+- [4] On divise par $h$ :
+
+  $$\frac{\sqrt{a+h} - \sqrt{a}}{h} = \frac{1}{\sqrt{a+h} + \sqrt{a}}$$
+
+- [1] Quand $h$ tend vers 0, le nombre dérivé est :
+
+  $$\frac{1}{2\sqrt{a}}$$
+
+::::
+
+**Conclusion.** Pour $a \neq 0$, la dérivée de l'inverse est $-\dfrac{1}{a^2}$. Pour $a > 0$, celle de la racine carrée est $\dfrac{1}{2\sqrt{a}}$.
+
+**Source.** [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021, partie « Dérivation »](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf)
+
+:::
+
+::: demonstration La dérivée d'un produit, puis celle d'une puissance
+
+**Données.** Deux fonctions $u$ et $v$ dérivables en $a$, et un entier $n \ge 1$.
+
+**On cherche.** La dérivée de $u\,v$, puis celle de $x \mapsto x^n$.
+
+**Raisonnement.** Démonstration directe : on fait apparaître les taux de variation de $u$ et de $v$. On admet que $v(a+h)$ tend vers $v(a)$.
+
+**Étape 1, le produit.** On ajoute et on retire le même terme $u(a)\,v(a+h)$ :
+
+:::: calcul Le taux de variation de u v
+- [3] La différence se coupe en deux :
+
+  $$u(a+h)\,v(a+h) - u(a)\,v(a) = \big[u(a+h) - u(a)\big]\,v(a+h) + u(a)\,\big[v(a+h) - v(a)\big]$$
+
+- [4] On divise par $h$ :
+
+  $$\frac{u(a+h) - u(a)}{h}\,v(a+h) + u(a)\,\frac{v(a+h) - v(a)}{h}$$
+
+- [1] Quand $h$ tend vers 0, on obtient :
+
+  $$(u\,v)'(a) = u'(a)\,v(a) + u(a)\,v'(a)$$
+
+::::
+
+**Étape 2, les puissances de proche en proche.** La dérivée de $x$ est 1. On suppose que celle de $x^n$ est $n\,x^{n-1}$, et on écrit $x^{n+1} = x \times x^n$ :
+
+$$(x^{n+1})' = 1 \times x^n + x \times n\,x^{n-1} = (n + 1)\,x^n$$
+
+La formule passe donc de $n$ à $n + 1$. Vraie pour 1, elle est vraie pour 2, puis pour 3, et ainsi de suite.
+
+**Conclusion.** $(u\,v)' = u'\,v + u\,v'$, et $(x^n)' = n\,x^{n-1}$ pour tout entier $n \ge 1$.
+
+**Source.** [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021, partie « Dérivation »](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -208,34 +386,110 @@ $$(u\,v)' = u'\,v + u\,v'$$
 
 ## Signe de la dérivée et variations
 
-Sur un intervalle :
+Sur un intervalle, le signe de $f'(x)$ donne le sens de variation de $f$ :
 
-$$f'(x) > 0 \;\Longrightarrow\; f \text{ croissante}$$
+| Signe de $f'(x)$ | Sens de variation de $f$ |
+|---|---|
+| $f'(x) > 0$ | $f$ est croissante |
+| $f'(x) < 0$ | $f$ est décroissante |
+| $f'(x) = 0$ sur tout l'intervalle | $f$ est constante |
 
-$$f'(x) < 0 \;\Longrightarrow\; f \text{ décroissante}$$
+Si $f'$ s'annule en $c$ **en changeant de signe**, $f$ a un extremum en $c$. C'est un maximum si $f'$ passe de + à −, un minimum si elle passe de − à +.
 
-Si $f'$ s'annule en $c$ **en changeant de signe**, $f$ a un extremum en $c$ : un maximum si $f'$ passe de + à −, un minimum si elle passe de − à +.
+Par exemple, $f(x) = x^2$ a pour dérivée $2x$, négative avant 0 et positive après : elle a un minimum en 0.
+
+::: demonstration Pourquoi la pente donne le sens de variation
+
+**Données.** Une fonction $f$ dérivable sur un intervalle, et deux nombres $u < v$ de cet intervalle.
+
+**On cherche.** L'ordre de $f(u)$ et $f(v)$ selon le signe de $f'$.
+
+**Raisonnement.** Démonstration directe : on utilise le théorème des accroissements finis, **admis** en Première. Il dit qu'une tangente, entre $u$ et $v$, est parallèle à la sécante.
+
+:::: calcul De la pente à l'ordre des images
+- [3] Le théorème donne un nombre $c$ entre $u$ et $v$ avec :
+
+  $$\frac{f(v) - f(u)}{v - u} = f'(c)$$
+
+- [4] On multiplie par $v - u$, qui est positif :
+
+  $$f(v) - f(u) = f'(c)\,(v - u)$$
+
+- [1] La différence $f(v) - f(u)$ a donc le signe de $f'(c)$.
+
+::::
+
+Si $f'$ est positive partout, alors $f(v) > f(u)$. Si $f'$ est négative partout, alors $f(v) < f(u)$.
+
+**Conclusion.** Une dérivée positive donne une fonction croissante, une dérivée négative une fonction décroissante.
+
+**Source.** [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021, partie « Variations et courbes représentatives des fonctions »](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf)
+
+:::
+
+**Ce que cela représente.**
+
+- **Données.** Le chariot, de position $x(t) = 3t^2 - t$ et de vitesse $x'(t) = 6t - 1$.
+- **Méthode.** On cherche où la vitesse s'annule :
+
+  $$6t - 1 = 0 \qquad \text{donc} \qquad t = \frac{1}{6} \approx 0{,}17 \text{ s}$$
+
+- **Résultat.** Pour $t < \dfrac{1}{6}$, on a $x'(t) < 0$ ; pour $t > \dfrac{1}{6}$, on a $x'(t) > 0$.
+- **Interprétation.** Le chariot recule un très court instant, s'arrête, puis avance. Sa position est minimale à $t = \dfrac{1}{6}$ s.
 
 ## Position, vitesse, accélération
 
-En mécanique, on dérive deux fois : la vitesse est la dérivée de la position, l'accélération la dérivée de la vitesse. La dérivée de la dérivée s'appelle la **dérivée seconde** ; elle sera étudiée en terminale (convexité), mais la physique l'utilise dès la première.
+En mécanique, on dérive deux fois. La dérivée de la dérivée s'appelle la **dérivée seconde**. Elle sera étudiée en terminale, mais la physique l'utilise dès la première.
 
-$$v(t) = x'(t)$$
+$$v(t) = x'(t) \qquad a(t) = v'(t) = x''(t)$$
 
-$$a(t) = v'(t) = x''(t)$$
+- $x(t)$ : la position, en mètres ;
+- $v(t)$ : la vitesse, en mètres par seconde ;
+- $a(t)$ : l'accélération, en mètres par seconde au carré.
+
+Par exemple, si $x(t) = 5t^2$, alors $v(t) = 10t$ et $a(t) = 10$ m/s².
+
+::: demonstration De la vitesse moyenne à la vitesse instantanée
+
+**Données.** Un mobile sur un axe, de position $x(t)$, et une durée $h$ non nulle.
+
+**On cherche.** Le lien entre sa vitesse, son accélération et les dérivées.
+
+**Raisonnement.** Démonstration directe : on écrit une moyenne sur la durée $h$, puis on raccourcit cette durée.
+
+:::: calcul Raccourcir la durée de mesure
+- [3] La vitesse moyenne entre $t$ et $t + h$ est une distance divisée par une durée :
+
+  $$v_{\text{moy}} = \frac{x(t+h) - x(t)}{h}$$
+
+- [4] C'est le taux de variation de $x$. Quand $h$ tend vers 0, sa limite est le nombre dérivé :
+
+  $$v(t) = \lim_{h \to 0} \frac{x(t+h) - x(t)}{h} = x'(t)$$
+
+- [1] L'accélération est de même la limite de la variation de vitesse par seconde :
+
+  $$a(t) = \lim_{h \to 0} \frac{v(t+h) - v(t)}{h} = v'(t)$$
+
+::::
+
+**Conclusion.** $v(t) = x'(t)$, en m/s, et $a(t) = v'(t) = x''(t)$, en m/s².
+
+**Source.** [Arnaud Bodin, Niels Borne et Laura Desideri, *Dérivée d'une fonction*, Exo7, partie « Dérivée »](https://exo7.emath.fr/cours/ch_derivee.pdf)
+
+:::
 
 **Ce que cela représente.**
 
 - **Données.** Les trois courbes de l'exercice 6 : position $x$, vitesse $v = x'$, accélération $a = v' = x''$.
-- **Méthode.** On les lit l'une sur l'autre, à la même abscisse, avec $v = x'$ et $a = v'$.
-- **Résultat.** Là où $v$ est maximale, $a = v' = 0$ et la position a sa pente la plus forte ; là où $v = 0$, la position a une tangente horizontale.
+- **Méthode.** On les lit l'une sous l'autre, à la même date, avec $v = x'$ et $a = v'$.
+- **Résultat.** Là où $v$ est maximale, $a = 0$ et la position a sa pente la plus forte. Là où $v = 0$, la position a une tangente horizontale.
 - **Interprétation.** Chaque courbe est la pente de la précédente.
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $h$ | petite durée (ou petit écart) de mesure | 0,01 s entre deux lectures de règle |
 | $\frac{f(a+h)-f(a)}{h}$ | pente de la sécante, taux moyen | vitesse moyenne sur un trajet |
-| $f'(a)$ | pente de la tangente, taux instantané | vitesse lue par le codeur à un instant |
+| $f'(a)$ | pente de la tangente, taux instantané | vitesse lue par le capteur à un instant |
 | $x''(t)$ | dérivée de la dérivée | accélération d'un axe, en mm/s² |
 
 # Le lien dans le fil rouge
@@ -250,9 +504,12 @@ flowchart TB
     D --> Q["Équations<br/>différentielles (BUT)"]
 ```
 
-Pour une fonction affine, la pente est la même partout : c'est $a$. Pour une courbe, la pente change d'un point à l'autre ; la dérivée donne **la pente en chaque point**. Le sommet d'une parabole, qu'on trouvait au chapitre [second degré](fonctions-reference-second-degre.md) avec $-\frac{b}{2a}$, est simplement l'endroit où la dérivée s'annule.
+Pour une fonction affine, la pente est la même partout : c'est $a$. Pour une courbe, la pente change d'un point à l'autre ; la dérivée donne **la pente en chaque point**. Le sommet d'une parabole, qu'on trouvait au chapitre [second degré](polynomes-second-degre.md) avec $-\frac{b}{2a}$, est simplement l'endroit où la dérivée s'annule.
 
-Ensuite, les [intégrales](integrales.md) font le chemin inverse (de la vitesse à la position), l'[exponentielle](exponentielle-logarithme.md) est la fonction égale à sa propre dérivée, et au BUT les [différentielles](derivees-differentielles.md) et les [équations différentielles](equations-differentielles.md) généralisent tout cela aux fonctions de plusieurs variables et aux lois du mouvement.
+Les chapitres suivants repartent tous de la dérivée :
+
+- **Terminale.** Les [intégrales](integrales.md) font le chemin inverse, de la vitesse à la position. L'[exponentielle](exponentielle-logarithme.md) est égale à sa propre dérivée.
+- **BUT.** Les [différentielles](derivees-differentielles.md) étudient plusieurs variables à la fois. Les [équations différentielles](equations-differentielles.md) décrivent les mouvements.
 
 # Exemple travaillé
 
@@ -270,10 +527,9 @@ $$\frac{x(3) - x(2)}{3 - 2} = \frac{14}{1} = 14 \text{ m/s}$$
 def x(t):
     return 3 * t**2 - t
 
-
 for h in [1, 0.5, 0.1, 0.01, 0.001]:
     slope = (x(2 + h) - x(2)) / h
-    print(f"h = {h:<6} vitesse moyenne = {slope:.4f} m/s")
+    print(f"h = {h:<6} vitesse moyenne = {slope:.4f} m/s".replace(".", ","))
 ```
 
 Les vitesses moyennes descendent vers 11 m/s.
@@ -301,11 +557,35 @@ $$x'(2) = 6 \times 2 - 1 = 11 \text{ m/s}$$
 
 # Pièges classiques
 
-> **Piège classique** : confondre vitesse moyenne et vitesse instantanée. $\frac{x(b) - x(a)}{b - a}$ est une moyenne sur $[a \,; b]$ ; la vitesse à l'instant $t$ exige la dérivée $x'(t)$. Ici, 14 m/s de moyenne contre 11 m/s à $t = 2$.
+> **Piège classique** : confondre vitesse moyenne et vitesse instantanée.
+>
+> - **Copie fautive.** « Le chariot fait 14 m entre 2 s et 3 s, donc il roule à 14 m/s à $t = 2$ s. »
+> - **Diagnostic.** 14 m/s est une moyenne sur une seconde.
+> - **Correction.** La vitesse à l'instant 2 s est $x'(2) = 6 \times 2 - 1 = 11$ m/s.
 
-> **Piège n°2** : remplacer avant de dériver. $x(2) = 10$ est un nombre, et la dérivée d'un nombre est 0. On calcule d'abord la **fonction** $x'(t) = 6t - 1$, puis on remplace $t$ par 2.
+> **Piège n°2** : remplacer avant de dériver.
+>
+> - **Copie fautive.** « $x(2) = 10$, donc $x'(2) = 0$. »
+> - **Diagnostic.** On a dérivé le nombre 10, pas la fonction.
+> - **Correction.** On dérive d'abord : $x'(t) = 6t - 1$. On remplace ensuite : $x'(2) = 11$.
 
-> **Piège n°3** : mal dériver $k\,x^n$. $(3t^2)' = 6t$, pas $3t$ ni $6t^2$ : on multiplie par l'exposant, puis on retire 1 à l'exposant. Et $(u\,v)' \neq u'\,v'$ : pour $t \times t$, on trouverait 1 au lieu de $2t$.
+> **Piège n°3** : dériver un produit facteur par facteur.
+>
+> - **Copie fautive.** « $(x \times x)' = 1 \times 1 = 1$. »
+> - **Diagnostic.** $x \times x = x^2$, dont la dérivée est $2x$, pas 1.
+> - **Correction.** $(u\,v)' = u'\,v + u\,v'$, donc $1 \times x + x \times 1 = 2x$.
+
+> **Piège n°4** : croire que $f'(c) = 0$ suffit pour un extremum.
+>
+> - **Copie fautive.** « $f(x) = x^3$ et $f'(0) = 0$, donc $f$ a un extremum en 0. »
+> - **Diagnostic.** $f'(x) = 3x^2$ est positive des deux côtés de 0.
+> - **Correction.** La dérivée doit changer de signe. Ici, la courbe monte avant et après 0.
+
+> **Piège n°5** : confondre $f(a)$ et $f'(a)$ dans la tangente.
+>
+> - **Copie fautive.** « $f(1) = 0$ et $f'(1) = -2$, donc $y = 0 \times (x - 1) - 2$. »
+> - **Diagnostic.** La pente et la hauteur du point sont échangées.
+> - **Correction.** La pente est $f'(1)$ : $y = -2(x - 1) + 0$.
 
 # Exercices corrigés
 
@@ -340,57 +620,67 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 ::: demonstration
 
-**Données.** $f(x) = 5x^3$, $g(t) = 4t - 7t^2$, $h(x) = 3 - \dfrac{x^4}{2}$.
+**Données.** $f(x) = 5x^3$, $g(t) = b\,t - c\,t^2$ avec $b = 4$ et $c = 7$, $h(x) = 3 - \dfrac{x^4}{2}$.
 
 **On cherche.** Les fonctions dérivées, puis le maximum de $g$.
 
-**Raisonnement.** Démonstration directe : les règles de dérivation, puis le signe de $g'$ donne les variations et le maximum.
+**Raisonnement.** Démonstration directe : les règles donnent les dérivées, puis le signe de $g'$ donne le maximum.
 
-**Étape 1.** Par $(x^n)' = n\,x^{n-1}$, $(k\,u)' = k\,u'$ et $(u + v)' = u' + v'$ :
+**Étape 1, le maximum en lettres.** On travaille avec $b$ et $c$ positifs :
 
-$$f'(x) = 5 \times 3x^2 = 15x^2 \qquad g'(t) = 4 - 7 \times 2t = 4 - 14t \qquad h'(x) = 0 - \frac{4x^3}{2} = -2x^3$$
+:::: calcul Dériver g, puis trouver son sommet
+- [3] On dérive terme à terme :
 
-**Étape 2.** $g'(t) = 4 - 14t$ est une fonction affine de coefficient directeur $-14 < 0$ qui s'annule pour
+  $$g'(t) = b - 2c\,t$$
 
-$$t = \frac{4}{14} = \frac{2}{7}$$
+- [4] La dérivée s'annule pour :
 
-donc $g'(t) > 0$ si $t < \dfrac{2}{7}$ et $g'(t) < 0$ si $t > \dfrac{2}{7}$.
+  $$t_0 = \frac{b}{2c}$$
 
-**Étape 3.** $g$ est croissante puis décroissante : elle admet un maximum en $\dfrac{2}{7}$, égal à
+- [1] On remplace $t$ par $t_0$ dans $g$ :
 
-$$g\left(\frac{2}{7}\right) = \frac{8}{7} - 7 \times \frac{4}{49} = \frac{8}{7} - \frac{4}{7} = \frac{4}{7}$$
+  $$g(t_0) = \frac{b^2}{2c} - \frac{b^2}{4c} = \frac{b^2}{4c}$$
 
-**Conclusion.** $f'(x) = 15x^2$, $g'(t) = 4 - 14t$, $h'(x) = -2x^3$ ; $g$ atteint son maximum $\frac{4}{7}$, environ 0,571, pour $t = \frac{2}{7}$, environ 0,286.
+::::
+
+Comme $c$ est positif, $g'$ est positive avant $t_0$ et négative après : $g(t_0)$ est un maximum.
+
+**Étape 2, les deux autres dérivées.** On applique $(x^n)' = n\,x^{n-1}$ :
+
+$$f'(x) = 5 \times 3x^2 = 15x^2 \qquad h'(x) = 0 - \frac{4x^3}{2} = -2x^3$$
+
+**Étape 3, les nombres.** On remplace $b$ et $c$ :
+
+$$t_0 = \frac{4}{14} = \frac{2}{7} \qquad g(t_0) = \frac{16}{28} = \frac{4}{7}$$
+
+**Conclusion.** $f'(x) = 15x^2$, $g'(t) = 4 - 14t$ et $h'(x) = -2x^3$. Le maximum de $g$ est $\dfrac{4}{7}$, environ 0,571, atteint pour $t = \dfrac{2}{7}$, environ 0,286.
 
 :::
 
 ```python run
 from fractions import Fraction
 
-
 def f(x):
     return 5 * x**3
-
 
 def g(t):
     return 4 * t - 7 * t**2
 
-
 def h(x):
     return 3 - x**4 / 2
-
 
 STEP = 1e-6   # pas du taux de variation
 POINT = 1.5
 
 t_max = Fraction(4, 14)
 g_max = g(t_max)
-print(f"t = {t_max} ≈ {float(t_max):.3f}")
-print(f"g(t) = {g_max} ≈ {float(g_max):.3f}")
+print(f"t = {t_max} ≈ {float(t_max):.3f}".replace(".", ","))
+print(f"g(t) = {g_max} ≈ {float(g_max):.3f}".replace(".", ","))
 checks = [("f", f, 15 * POINT**2), ("h", h, -2 * POINT**3)]
 for name, function, formula in checks:
     rate = (function(POINT + STEP) - function(POINT)) / STEP
-    print(f"{name}'(1,5) : taux de variation {rate:.3f}, formule {formula}")
+    texte = f"{name}'(1,5) : taux de variation {rate:.3f}, formule {formula}"
+    print(texte.replace(".", ","))
 ```
 
 ![1. La parabole g(t) = 4t − 7t² avec son sommet (2/7 ; 4/7) ≈ (0,286 ; 0,571) et sa tangente horizontale. 2. La droite g′(t) = 4 − 14t, positive avant 0,286, nulle en 0,286, négative après](img/deriv-graphe-ex1.svg)
@@ -400,7 +690,7 @@ for name, function, formula in checks:
 - **Panneau 1.** La parabole $g$ monte jusqu'au sommet, où la tangente est horizontale, puis redescend.
 - **Panneau 2.** La dérivée $g'(t) = 4 - 14t$ coupe l'axe sous le sommet : $4 - 14t = 0$ pour $t = 2/7 \approx 0{,}286$.
 - **Signe.** $g' > 0$ : $g$ monte ; $g' < 0$ : $g$ descend.
-- **Interprétation.** On retrouve l'abscisse du sommet $-b/(2a) = -4/(2 \times (-7)) = 2/7$ du chapitre [second degré](fonctions-reference-second-degre.md).
+- **Interprétation.** On retrouve l'abscisse du sommet $-b/(2a) = -4/(2 \times (-7)) = 2/7$ du chapitre [second degré](polynomes-second-degre.md).
 
 ## Exercice 2 — Tangente et variations
 
@@ -421,7 +711,7 @@ Pour $f(x) = x^2 - 4x + 3$ :
 
    $$y = -2(x - 1) + 0 = -2x + 2$$
 
-2. **Signe de la dérivée.** $2x - 4 > 0 \iff x > 2$. Donc $f$ est décroissante sur $]-\infty \,; 2]$ et croissante sur $[2 \,; +\infty[$. Son minimum vaut
+2. **Signe de la dérivée.** $2x - 4 > 0$ quand $x > 2$. Donc $f$ est décroissante sur $]-\infty \,; 2]$ et croissante sur $[2 \,; +\infty[$. Son minimum vaut
 
    $$f(2) = 4 - 8 + 3 = -1$$
 
@@ -432,23 +722,38 @@ Pour $f(x) = x^2 - 4x + 3$ :
 
 ::: demonstration
 
-**Données.** $f(x) = x^2 - 4x + 3$ sur $\mathbb{R}$.
+**Données.** $f(x) = x^2 + b\,x + c$, avec $b = -4$ et $c = 3$, et le point d'abscisse $a = 1$.
 
 **On cherche.** $f'(x)$, la tangente au point d'abscisse 1, les variations de $f$.
 
 **Raisonnement.** Démonstration directe : la dérivée donne la pente de la tangente, puis son signe donne les variations.
 
-**Étape 1.** Par les dérivées usuelles, $f'(x) = 2x - 4$.
+**Étape 1, les formules.** On dérive et on écrit la tangente :
 
-**Étape 2.** $f(1) = 1 - 4 + 3 = 0$ et $f'(1) = 2 - 4 = -2$. La tangente a pour équation $y = f'(1)(x - 1) + f(1)$, soit :
+:::: calcul Dérivée, tangente et minimum
+- [3] La dérivée est :
 
-$$y = -2(x - 1) = -2x + 2$$
+  $$f'(x) = 2x + b$$
 
-**Étape 3.** $f'(x) = 2x - 4 < 0$ pour $x < 2$ et $f'(x) > 0$ pour $x > 2$ : $f$ est décroissante sur $]-\infty \,; 2]$ et croissante sur $[2 \,; +\infty[$.
+- [4] La tangente en $a$ est :
 
-**Étape 4.** La dérivée s'annule en 2 en passant de − à + : $f$ admet un minimum en 2, égal à $f(2) = 4 - 8 + 3 = -1$.
+  $$y = f'(a)(x - a) + f(a)$$
 
-**Conclusion.** $f'(x) = 2x - 4$ ; la tangente au point d'abscisse 1 est $y = -2x + 2$ ; $f$ décroît jusqu'à son minimum $-1$ atteint en 2, puis croît.
+- [1] La dérivée s'annule pour :
+
+  $$x_0 = -\frac{b}{2}$$
+
+::::
+
+La fonction $f'$ est affine et croissante : elle est négative avant $x_0$ et positive après. Donc $f$ décroît, puis croît, et $f(x_0)$ est son minimum.
+
+**Étape 2, les nombres.** On remplace : $f'(x) = 2x - 4$, $f(1) = 0$ et $f'(1) = -2$.
+
+$$y = -2(x - 1) + 0 = -2x + 2$$
+
+De même, $x_0 = 2$ et $f(2) = 4 - 8 + 3 = -1$.
+
+**Conclusion.** La tangente au point d'abscisse 1 est $y = -2x + 2$. La fonction décroît jusqu'à son minimum $-1$, atteint en 2, puis croît.
 
 :::
 
@@ -456,21 +761,17 @@ $$y = -2(x - 1) = -2x + 2$$
 def f(x):
     return x**2 - 4 * x + 3
 
-
 STEP = 1e-6   # pas du taux de variation
 POINT = 1     # abscisse du point de tangence
-
 
 def derivative(x):
     """Taux de variation de f entre x et x + STEP, arrondi à l'entier."""
     return round((f(x + STEP) - f(x)) / STEP)
 
-
 def affine(a, b):
     """Écrit ax + b avec le bon signe : « -2x + 2 »."""
     sign = "+" if b >= 0 else "-"
     return f"{a}x {sign} {abs(b)}"
-
 
 constant = derivative(0)
 coefficient = derivative(1) - derivative(0)
@@ -495,7 +796,7 @@ print(f"minimum sur la grille : f({x_min:g}) = {f(x_min):g}")
 
 **Difficulté : 3/5**
 
-La vitesse de rotation d'une broche vaut $N(D) = \dfrac{30\,000}{D}$ (en tr/min, $D$ diamètre de l'outil en mm).
+La broche est l'axe tournant d'une machine : elle entraîne l'outil. Sa vitesse de rotation vaut $N(D) = \dfrac{30\,000}{D}$ , en tours par minute (tr/min), où $D$ est le diamètre de l'outil en mm.
 
 1. Pour $h \neq 0$, montrer que le taux de variation de $N$ entre 50 et $50 + h$ vaut $-\dfrac{600}{50 + h}$.
 2. En déduire le nombre dérivé $N'(50)$. Que signifie-t-il pour l'atelier ?
@@ -522,29 +823,36 @@ La vitesse de rotation d'une broche vaut $N(D) = \dfrac{30\,000}{D}$ (en tr/min,
 
 ::: demonstration
 
-**Données.** $N(D) = \dfrac{30\,000}{D}$ pour $D > 0$.
+**Données.** $N(D) = \dfrac{c}{D}$ pour $D > 0$, avec $c = 30\,000$, et le diamètre $D_0 = 50$ mm.
 
-**On cherche.** Le taux de variation entre 50 et $50 + h$, le nombre dérivé en 50, la tangente et deux estimations.
+**On cherche.** Le taux de variation entre $D_0$ et $D_0 + h$, le nombre dérivé, la tangente et deux estimations.
 
-**Raisonnement.** Démonstration directe : on calcule le taux de variation, puis sa limite quand $h$ tend vers 0, qui est le nombre dérivé par définition.
+**Raisonnement.** Démonstration directe : on calcule le taux de variation, puis sa limite quand $h$ tend vers 0.
 
-**Étape 1.** $N(50) = 600$. Pour $h \neq 0$ et $50 + h > 0$ :
+**Étape 1, les formules.** On prend $h \neq 0$ avec $D_0 + h > 0$ :
 
-$$N(50 + h) - N(50) = \frac{30\,000 - 600\,(50 + h)}{50 + h} = \frac{-600\,h}{50 + h}$$
+:::: calcul Du taux de variation au nombre dérivé
+- [3] On réduit au même dénominateur :
 
-**Étape 2.** On divise par $h \neq 0$ :
+  $$N(D_0 + h) - N(D_0) = \frac{c}{D_0 + h} - \frac{c}{D_0} = -\frac{c\,h}{D_0(D_0 + h)}$$
 
-$$\frac{N(50 + h) - N(50)}{h} = -\frac{600}{50 + h}$$
+- [4] On divise par $h$ :
 
-**Étape 3.** Quand $h$ tend vers 0, ce quotient tend vers
+  $$\frac{N(D_0 + h) - N(D_0)}{h} = -\frac{c}{D_0(D_0 + h)}$$
 
-$$-\frac{600}{50} = -12$$
+- [1] Quand $h$ tend vers 0, $D_0 + h$ tend vers $D_0$ :
 
-donc $N$ est dérivable en 50 et $N'(50) = -12$.
+  $$N'(D_0) = -\frac{c}{D_0^2}$$
 
-**Étape 4.** La tangente en 50 a pour équation $y = N'(50)(D - 50) + N(50)$, soit $y = -12(D - 50) + 600$. Elle donne 588 pour $D = 51$ et 624 pour $D = 48$.
+::::
 
-**Conclusion.** Le taux de variation vaut $-\dfrac{600}{50 + h}$, $N'(50) = -12$ tr/min par mm, et la tangente $y = -12(D - 50) + 600$ estime $N(51) \approx 588$ et $N(48) \approx 624$, pour des valeurs exactes de 588,2 et 625.
+**Étape 2, les nombres.** $\dfrac{c}{D_0} = 600$, donc le taux vaut $-\dfrac{600}{50 + h}$ et :
+
+$$N'(50) = -\frac{30\,000}{2\,500} = -12$$
+
+**Étape 3, la tangente.** $y = -12(D - 50) + 600$. Elle donne 588 pour $D = 51$ et 624 pour $D = 48$.
+
+**Conclusion.** $N'(50) = -12$ tr/min par millimètre. La tangente estime $N(51)$ à 588 et $N(48)$ à 624, pour des valeurs exactes de 588,2 et 625 tr/min.
 
 :::
 
@@ -552,12 +860,13 @@ donc $N$ est dérivable en 50 et $N'(50) = -12$.
 def vitesse(d):
     return 30_000 / d
 
-
 for h in (1, 0.1, 0.01, 0.001):
     taux = (vitesse(50 + h) - vitesse(50)) / h
-    print(f"h = {h} : taux de variation {taux:.4f}")
+    print(f"h = {h} : taux de variation {taux:.4f}".replace(".", ","))
 for d in (51, 48):
-    print(f"D = {d} : tangente {-12 * (d - 50) + 600}, valeur exacte {vitesse(d):.1f}")
+    texte = (f"D = {d} : tangente {-12 * (d - 50) + 600}, valeur "
+             f"exacte {vitesse(d):.1f}")
+    print(texte.replace(".", ","))
 ```
 
 ![La courbe N(D) = 30 000 / D pour D de 30 à 70 mm et sa tangente en (50 ; 600), de pente −12 ; le point (48 ; 625) de la courbe est presque sur la tangente](img/deriv-broche.svg)
@@ -595,21 +904,34 @@ Un générateur de chantier fournit une tension $U(I) = 12 - 0{,}5\,I$ (en V) qu
 
 ::: demonstration
 
-**Données.** $U(I) = 12 - 0{,}5\,I$ et $P(I) = U(I) \times I$ pour $0 \le I \le 24$.
+**Données.** $U(I) = E - r\,I$, avec $E = 12$ V et $r = 0{,}5$ V/A, et $P(I) = U(I) \times I$ pour $0 \le I \le 24$.
 
 **On cherche.** $P'(I)$, les variations de $P$ et son maximum.
 
 **Raisonnement.** Démonstration directe : la dérivée d'un produit donne $P'$ ; son signe donne les variations et le maximum.
 
-**Étape 1.** $P = u\,v$ avec $u(I) = 12 - 0{,}5\,I$ et $v(I) = I$, dérivables sur $[0 \,; 24]$. D'après la formule $(u\,v)' = u'\,v + u\,v'$ :
+**Étape 1, les formules.** On pose $u(I) = E - r\,I$ et $v(I) = I$ :
 
-$$P'(I) = -0{,}5 \times I + (12 - 0{,}5\,I) \times 1 = 12 - I$$
+:::: calcul Dérivée et maximum de la puissance
+- [3] On a $u'(I) = -r$ et $v'(I) = 1$. D'après $(u\,v)' = u'\,v + u\,v'$ :
 
-**Étape 2.** $P'(I) > 0$ sur $[0 \,; 12[$, $P'(12) = 0$ et $P'(I) < 0$ sur $]12 \,; 24]$ : $P$ est croissante puis décroissante.
+  $$P'(I) = -r\,I + (E - r\,I) = E - 2r\,I$$
 
-**Étape 3.** La dérivée s'annule en 12 en changeant de signe, du positif au négatif : $P$ admet un maximum en 12, qui vaut $P(12) = (12 - 6) \times 12 = 72$.
+- [4] La dérivée s'annule pour :
 
-**Conclusion.** $P'(I) = 12 - I$ ; $P$ croît sur $[0 \,; 12]$ et décroît sur $[12 \,; 24]$ ; la puissance maximale est 72 W, pour 12 A sous 6 V.
+  $$I_0 = \frac{E}{2r}$$
+
+- [1] On remplace $I$ par $I_0$. La tension vaut alors $\dfrac{E}{2}$ :
+
+  $$P(I_0) = \frac{E}{2} \times \frac{E}{2r} = \frac{E^2}{4r}$$
+
+::::
+
+Avant $I_0$, $P'$ est positive ; après, elle est négative. Donc $P(I_0)$ est un maximum.
+
+**Étape 2, les nombres.** $P'(I) = 12 - I$, $I_0 = 12$ A et $P(12) = \dfrac{144}{2} = 72$ W.
+
+**Conclusion.** $P$ croît sur $[0 \,; 12]$ et décroît sur $[12 \,; 24]$. La puissance maximale est 72 W, pour 12 A sous 6 V.
 
 :::
 
@@ -617,11 +939,14 @@ $$P'(I) = -0{,}5 \times I + (12 - 0{,}5\,I) \times 1 = 12 - I$$
 def puissance(i):
     return (12 - 0.5 * i) * i
 
-
 courants = [k / 10 for k in range(0, 241)]
 meilleur = max(courants, key=puissance)
-print(f"maximum : P({meilleur:.1f}) = {puissance(meilleur):.1f} W, sous {12 - 0.5 * meilleur:.1f} V")
-print(f"dérivée approchée en 12 : {(puissance(12.001) - puissance(11.999)) / 0.002:.3f}")
+texte = (f"maximum : P({meilleur:.1f}) = {puissance(meilleur):.1f} "
+         f"W, sous {12 - 0.5 * meilleur:.1f} V")
+print(texte.replace(".", ","))
+texte = (f"dérivée approchée en 12 : "
+         f"{(puissance(12.001) - puissance(11.999)) / 0.002:.3f}")
+print(texte.replace(".", ","))
 ```
 
 ![La parabole P(I) = 12 I − 0,5 I² pour I de 0 à 24 A, de sommet (12 ; 72) où la tangente est horizontale](img/deriv-generateur.svg)
@@ -665,17 +990,30 @@ $$B(q) = -q^3 + 12\,q^2 + 60\,q - 200$$
 
 **On cherche.** $B'(q)$, les variations de $B$ et son maximum.
 
-**Raisonnement.** Démonstration directe : on dérive, on factorise la dérivée, on étudie son signe, puis on lit le maximum.
+**Raisonnement.** Démonstration directe : on dérive, on factorise la dérivée, puis on étudie son signe.
 
-**Étape 1.** Par les formules des puissances et la somme, $B'(q) = -3\,q^2 + 24\,q + 60$.
+**Étape 1, la dérivée et sa factorisation.** On développe la forme proposée pour la vérifier :
 
-**Étape 2.** En développant, $-3(q - 10)(q + 2) = -3q^2 + 24q + 60 = B'(q)$.
+:::: calcul Dériver, puis factoriser
+- [3] On dérive chaque terme avec $(q^n)' = n\,q^{n-1}$ :
 
-**Étape 3.** Pour $0 \le q \le 15$, $q + 2 > 0$. Donc $B'(q) > 0$ si $q < 10$, $B'(10) = 0$, et $B'(q) < 0$ si $q > 10$.
+  $$B'(q) = -3\,q^2 + 24\,q + 60$$
 
-**Étape 4.** $B$ est croissante sur $[0 \,; 10]$ et décroissante sur $[10 \,; 15]$ : son maximum est $B(10) = 600$.
+- [4] On développe le produit des deux parenthèses :
 
-**Conclusion.** $B'(q) = -3(q - 10)(q + 2)$ ; $B$ croît jusqu'à $q = 10$ puis décroît ; le bénéfice maximal est de 600 centaines d'euros, soit 60 000 €, pour 1 000 pièces par mois.
+  $$(q - 10)(q + 2) = q^2 - 8\,q - 20$$
+
+- [1] On multiplie par $-3$ :
+
+  $$-3(q - 10)(q + 2) = -3\,q^2 + 24\,q + 60 = B'(q)$$
+
+::::
+
+**Étape 2, le signe.** Pour $0 \le q \le 15$, $q + 2$ est positif. Donc $B'(q)$ est positive si $q < 10$, nulle en 10 et négative si $q > 10$.
+
+**Étape 3, le maximum.** $B$ est croissante sur $[0 \,; 10]$ et décroissante sur $[10 \,; 15]$ : son maximum est $B(10) = 600$.
+
+**Conclusion.** Le bénéfice maximal est de 600 centaines d'euros, soit 60 000 €, pour 1 000 pièces par mois.
 
 :::
 
@@ -683,10 +1021,11 @@ $$B(q) = -q^3 + 12\,q^2 + 60\,q - 200$$
 def benefice(q):
     return -q ** 3 + 12 * q ** 2 + 60 * q - 200
 
-
 quantites = [k / 100 for k in range(0, 1501)]
 meilleure = max(quantites, key=benefice)
-print(f"maximum en q = {meilleure:.2f} : B = {benefice(meilleure):.0f} centaines d'euros")
+texte = (f"maximum en q = {meilleure:.2f} : B = "
+         f"{benefice(meilleure):.0f} centaines d'euros")
+print(texte.replace(".", ","))
 print(f"B(0) = {benefice(0)}, B(15) = {benefice(15)}")
 ```
 
@@ -703,7 +1042,7 @@ print(f"B(0) = {benefice(0)}, B(15) = {benefice(15)}")
 
 **Difficulté : 4/5**
 
-**Énoncé.** L'axe X d'une machine de transfert doit déplacer une pièce de 100 mm en $T = 2$ s, en partant et en arrivant à l'arrêt. Le programme suit la loi de position (mm, s) :
+Une machine de transfert fait passer les pièces d'un poste au suivant. Son axe X doit déplacer une pièce de 100 mm en $T = 2$ s, en partant et en arrivant à l'arrêt. Le programme suit la loi de position (mm, s) :
 
 $$x(t) = 75\,t^2 - 25\,t^3 \qquad t \in [0 \,; 2]$$
 
@@ -714,7 +1053,7 @@ Le constructeur limite la vitesse de l'axe à 5 m/min et son accélération à 0
 1. Vérifier que l'axe arrive bien à 100 mm, et calculer la vitesse $v(t)$ et l'accélération $a(t)$.
 2. Vérifier que l'axe part et arrive à vitesse nulle.
 3. Calculer la vitesse maximale et l'accélération maximale. Le profil respecte-t-il les limites ?
-4. Le méthodiste veut gagner du temps. Pour une durée $T$ quelconque, la même forme de profil donne une vitesse maximale de $\frac{150}{T}$ mm/s et une accélération maximale de $\frac{600}{T^2}$ mm/s². Peut-on passer à $T = 1{,}5$ s ? Quelle est la durée la plus courte possible ?
+4. Le technicien méthodes, qui organise la production, veut gagner du temps. Pour une durée $T$ quelconque, la même forme de profil donne une vitesse maximale de $\frac{150}{T}$ mm/s et une accélération maximale de $\frac{600}{T^2}$ mm/s². Peut-on passer à $T = 1{,}5$ s ? Quelle est la durée la plus courte possible ?
 
 **Solution**
 
@@ -750,9 +1089,8 @@ Le constructeur limite la vitesse de l'axe à 5 m/min et son accélération à 0
 
    La vitesse dépasse la limite : **refusé** (l'accélération aussi : $\frac{600}{1{,}5^2} \approx 266{,}7 > 200$ mm/s²). **Durée la plus courte** : il faut les deux conditions.
 
-   $$\frac{150}{T} \le \frac{250}{3} \;\Longrightarrow\; T \ge \frac{3 \times 150}{250} = 1{,}8 \text{ s}$$
-
-   $$\frac{600}{T^2} \le 200 \;\Longrightarrow\; T \ge \sqrt{3} \approx 1{,}73 \text{ s}$$
+   - **Vitesse.** $\dfrac{150}{T} \le \dfrac{250}{3}$ donne $T \ge \dfrac{3 \times 150}{250} = 1{,}8$ s.
+   - **Accélération.** $\dfrac{600}{T^2} \le 200$ donne $T^2 \ge 3$, donc $T \ge \sqrt{3} \approx 1{,}73$ s.
 
    La plus exigeante est la vitesse : $T_{\min} = 1{,}8$ s. À cette durée, $v_{\max} = 83{,}3$ mm/s (pile la limite) et
 
@@ -769,79 +1107,67 @@ for duration in [2, 1.8, 1.5]:
     compliant = (max_speed <= SPEED_LIMIT + TOLERANCE
                  and max_acceleration <= ACCELERATION_LIMIT)
     verdict = "conforme" if compliant else "refusé"
-    print(f"T = {duration} s : vmax = {max_speed:.1f} mm/s, "
-          f"amax = {max_acceleration:.1f} mm/s² -> {verdict}")
+    line = (f"T = {duration} s : vmax = {max_speed:.1f} mm/s, "
+            f"amax = {max_acceleration:.1f} mm/s² -> {verdict}")
+    print(line.replace(".", ","))
 ```
 
 ::: demonstration
 
-**Données.** $x(t) = 75t^2 - 25t^3$ (mm, s) pour $t \in [0 \,; 2]$ ; limites 5 m/min et 0,2 m/s².
+**Données.** Une course $L = 100$ mm parcourue en une durée $T$, avec la loi $x(t) = L\left[3\left(\dfrac{t}{T}\right)^2 - 2\left(\dfrac{t}{T}\right)^3\right]$. Limites : $v_{\lim} = 5$ m/min et $a_{\lim} = 0{,}2$ m/s².
 
-**On cherche.** $v$, $a$, les vitesses aux bornes, les maximums et la durée $T$ la plus courte.
+**On cherche.** La vitesse et l'accélération maximales, puis la durée $T$ la plus courte.
 
-**Raisonnement.** Démonstration directe : on dérive deux fois, on étudie les maximums, puis on résout les deux inéquations en $T$.
+**Raisonnement.** Démonstration directe : on dérive deux fois, on cherche les maximums, puis on résout les deux inéquations en $T$.
 
-**Étape 1.** $x(2) = 300 - 200 = 100$. En dérivant deux fois :
+**Étape 1, dériver.** On travaille avec $L$ et $T$ :
 
-$$v(t) = 150t - 75t^2 \qquad a(t) = 150 - 150t$$
+:::: calcul Vitesse et accélération
+- [3] On dérive la position une première fois :
 
-**Étape 2.** $v(0) = 0$ et $v(2) = 300 - 300 = 0$.
+  $$v(t) = \frac{6L\,t}{T^2} - \frac{6L\,t^2}{T^3} = \frac{6L}{T^3}\,t\,(T - t)$$
 
-**Étape 3.** $v'(t) = a(t)$ est positive sur $[0 \,; 1[$, nulle en 1, négative sur $]1 \,; 2]$ : $v$ est maximale en 1, $v(1) = 75$ mm/s. La fonction affine $a$ est décroissante, donc $|a(t)| \le \max(|a(0)|, |a(2)|) = 150$ mm/s².
+- [4] On dérive une seconde fois :
 
-**Étape 4.** La limite d'accélération vaut 200 mm/s² et celle de vitesse :
+  $$a(t) = \frac{6L}{T^2} - \frac{12L\,t}{T^3} = \frac{6L}{T^3}\,(T - 2t)$$
 
-$$\frac{5000}{60} = \frac{250}{3} \approx 83{,}3 \text{ mm/s}$$
+- [1] L'accélération s'annule au milieu du trajet :
 
-Pour une durée $T$, le même profil s'écrit $x(t) = 100\left[3\left(\frac{t}{T}\right)^2 - 2\left(\frac{t}{T}\right)^3\right]$ ; pour $T = 2$, on retrouve $75t^2 - 25t^3$. En dérivant comme aux étapes 1 et 3 :
+  $$t = \frac{T}{2}$$
 
-$$v(t) = \frac{600\,t}{T^2} - \frac{600\,t^2}{T^3} \qquad a(t) = \frac{600}{T^2} - \frac{1200\,t}{T^3}$$
+::::
 
-$a$ est affine décroissante et s'annule en $t = \frac{T}{2}$ : $v$ est maximale au milieu, $v\left(\frac{T}{2}\right) = \frac{300}{T} - \frac{150}{T}$, et $|a|$ est maximale aux extrémités, $a(0) = \frac{600}{T^2}$ et $a(T) = -\frac{600}{T^2}$ :
+La forme factorisée montre que $v(0) = 0$ et $v(T) = 0$ : l'axe part et arrive à l'arrêt.
 
-$$v_{\max} = \frac{150}{T} \qquad a_{\max} = \frac{600}{T^2}$$
+**Étape 2, les maximums.** L'accélération est positive avant $\dfrac{T}{2}$ et négative après : la vitesse y est maximale. L'accélération est affine et décroissante : sa plus grande valeur absolue est aux extrémités.
 
-Pour $T = 2$, on retrouve 75 mm/s et 150 mm/s². Condition sur la vitesse :
+$$v_{\max} = v\left(\frac{T}{2}\right) = \frac{3L}{2T} \qquad a_{\max} = a(0) = \frac{6L}{T^2}$$
 
-$$\frac{150}{T} \le \frac{250}{3}$$
+**Étape 3, les conditions sur $T$.** On veut $v_{\max} \le v_{\lim}$ et $a_{\max} \le a_{\lim}$. Tous les nombres sont positifs, donc :
 
-On multiplie les deux membres par $\frac{3T}{250}$, qui est positif : le sens de l'inégalité ne change pas.
+$$T \ge \frac{3L}{2\,v_{\lim}} \qquad T \ge \sqrt{\frac{6L}{a_{\lim}}}$$
 
-$$T \ge \frac{3 \times 150}{250} = 1{,}8$$
+**Étape 4, les nombres.** $v_{\lim} = \dfrac{5\,000}{60} \approx 83{,}3$ mm/s et $a_{\lim} = 200$ mm/s². Pour $T = 2$ s :
 
-Condition sur l'accélération :
+$$x(t) = 75\,t^2 - 25\,t^3 \qquad v_{\max} = \frac{300}{4} = 75 \text{ mm/s} \qquad a_{\max} = \frac{600}{4} = 150 \text{ mm/s²}$$
 
-$$\frac{600}{T^2} \le 200$$
+Les deux conditions donnent $T \ge 1{,}8$ s et $T \ge \sqrt{3}$ s, environ 1,73 s. La première est la plus exigeante.
 
-On multiplie les deux membres par $\frac{T^2}{200}$, positif :
-
-$$T^2 \ge \frac{600}{200} = 3$$
-
-$T$ est positif, on prend la racine carrée, fonction croissante :
-
-$$T \ge \sqrt{3} \approx 1{,}73$$
-
-Comme $\sqrt{3} \approx 1{,}73 < 1{,}8$, la condition sur la vitesse est la plus forte.
-
-**Conclusion.** Le profil de 2 s est conforme (75 mm/s et 150 mm/s²) ; $T = 1{,}5$ s est refusé (100 mm/s) ; la durée la plus courte est $T = 1{,}8$ s.
+**Conclusion.** Le profil de 2 s est conforme : 75 mm/s et 150 mm/s². Avec $T = 1{,}5$ s, la vitesse atteindrait 100 mm/s : refusé. La durée la plus courte est 1,8 s.
 
 :::
 
 ```python run
 import math
 
-
 def position(t):
     return 75 * t**2 - 25 * t**3
-
 
 def speed(t):
     return 150 * t - 75 * t**2
 
-
 def acceleration(t):
     return 150 - 150 * t
-
 
 DURATION = 2                 # s
 SPEED_LIMIT = 5000 / 60      # mm/s (5 m/min)
@@ -852,11 +1178,11 @@ print(f"x(2) = {position(DURATION)} mm")
 print(f"v(0) = {speed(0)}, v(2) = {speed(DURATION)}")
 max_speed = max(speed(t) for t in times)
 max_acceleration = max(abs(acceleration(t)) for t in times)
-print(f"vmax = {max_speed} mm/s, |a|max = {max_acceleration} mm/s²")
+print(f"vmax = {max_speed:.0f} mm/s, |a|max = {max_acceleration:.0f} mm/s²")
 t_min_speed = 150 / SPEED_LIMIT
 t_min_acceleration = math.sqrt(600 / ACCELERATION_LIMIT)
-print(f"Tmin vitesse = {t_min_speed:.3g} s")
-print(f"Tmin accélération = {t_min_acceleration:.3f} s")
+print(f"Tmin vitesse = {t_min_speed:.1f} s".replace(".", ","))
+print(f"Tmin accélération = {t_min_acceleration:.3f} s".replace(".", ","))
 ```
 
 ![Trois graphes pour T = 2 s (trait plein) et T = 1,8 s (pointillés) : 1. la position monte de 0 à 100 mm ; 2. la vitesse, maximale à 75 mm/s (T = 2) et 83,3 mm/s (T = 1,8), sous la limite de 83,3 mm/s ; 3. l'accélération, droite de 150 à −150 mm/s² (T = 2) et de 185 à −185 (T = 1,8), entre les limites ±200](img/deriv-graphe-ex3.svg)
@@ -883,7 +1209,7 @@ Pour ranger la visserie, l'atelier plie des bacs ouverts dans des carrés de tô
 3. Quelle découpe donne le bac le plus grand ? Quel est son volume ?
 4. Le dessinateur propose $x = 4$ cm, puis $x = 6$ cm. Combien de volume perd-on ?
 
-**Rappel.** Un polynôme du second degré $ax^2 + bx + c$ de discriminant $\Delta > 0$ et de racines $x_1 < x_2$ est du signe de $a$ à l'extérieur des racines, et du signe opposé entre elles (voir le cours [Polynômes du second degré](polynomes-second-degre.md)).
+**Rappel.** Un polynôme du second degré qui a deux racines a le signe de $a$ à l'extérieur des racines, et le signe opposé entre elles. Voir le cours [Polynômes du second degré](polynomes-second-degre.md).
 
 **Solution**
 
@@ -913,29 +1239,38 @@ Pour ranger la visserie, l'atelier plie des bacs ouverts dans des carrés de tô
 
 ::: demonstration
 
-**Données.** Tôle carrée de 30 cm ; carrés de côté $x$ découpés aux coins ; bac ouvert de fond $(30 - 2x)^2$ et de hauteur $x$.
+**Données.** Une tôle carrée de côté $c = 30$ cm. On découpe un carré de côté $x$ dans chaque coin, puis on plie.
 
-**On cherche.** $V(x)$ et son domaine, le signe de $V'(x)$, le maximum de $V$, puis $V(4)$ et $V(6)$.
+**On cherche.** Le volume $V(x)$, le signe de $V'(x)$, le maximum de $V$, puis $V(4)$ et $V(6)$.
 
-**Raisonnement.** Démonstration directe : on dérive le volume, on étudie le signe de la dérivée grâce au signe d'un trinôme du second degré, puis on lit le maximum.
+**Raisonnement.** Démonstration directe : on dérive le volume, on factorise la dérivée, puis on étudie son signe.
 
-**Étape 1.** Le volume d'un pavé est l'aire du fond fois la hauteur :
+**Étape 1, le volume et sa dérivée.** Le fond a pour côté $c - 2x$ et la hauteur est $x$, avec $0 < x < \dfrac{c}{2}$ :
 
-$$V(x) = (30 - 2x)^2 \times x = 4x^3 - 120x^2 + 900x$$
+:::: calcul Du volume à la dérivée factorisée
+- [3] On multiplie l'aire du fond par la hauteur, puis on développe :
 
-avec $x > 0$ et $30 - 2x > 0$, soit $0 < x < 15$.
+  $$V(x) = x(c - 2x)^2 = 4x^3 - 4c\,x^2 + c^2\,x$$
 
-**Étape 2.** On dérive terme à terme :
+- [4] On dérive terme à terme :
 
-$$V'(x) = 12x^2 - 240x + 900 = 12(x^2 - 20x + 75)$$
+  $$V'(x) = 12x^2 - 8c\,x + c^2$$
 
-**Étape 3.** Le trinôme $x^2 - 20x + 75$ a pour discriminant $\Delta = 100 > 0$ et pour racines 5 et 15. Son coefficient $a = 1$ est positif : il est négatif entre 5 et 15, positif en dehors. Donc $V'(x) > 0$ sur $]0 \,; 5[$ et $V'(x) < 0$ sur $]5 \,; 15[$.
+- [1] On vérifie la factorisation en la développant :
 
-**Étape 4.** $V'$ s'annule en 5 en passant du positif au négatif : $V$ admet un maximum en 5, égal à $V(5) = 5 \times 20^2 = 2\,000$.
+  $$V'(x) = (c - 2x)(c - 6x)$$
 
-**Étape 5.** $V(4) = 4 \times 22^2 = 1\,936$ et $V(6) = 6 \times 18^2 = 1\,944$.
+::::
 
-**Conclusion.** $V(x) = 4x^3 - 120x^2 + 900x$ pour $0 < x < 15$ ; $V$ croît sur $]0 \,; 5]$ et décroît sur $[5 \,; 15[$ ; le bac le plus grand s'obtient avec des carrés de 5 cm et contient 2 000 cm³ ; à 4 cm ou 6 cm, il contient encore 1 936 ou 1 944 cm³.
+**Étape 2, le signe.** Pour $x < \dfrac{c}{2}$, $c - 2x$ est positif. Donc $V'(x)$ a le signe de $c - 6x$ : positif avant $\dfrac{c}{6}$, négatif après.
+
+**Étape 3, le maximum.** Il est atteint pour $x_0 = \dfrac{c}{6}$ :
+
+$$V(x_0) = \frac{c}{6}\left(\frac{2c}{3}\right)^2 = \frac{2c^3}{27}$$
+
+**Étape 4, les nombres.** Avec $c = 30$ : $x_0 = 5$ cm et $V(5) = 5 \times 20^2 = 2\,000$ cm³. De même, $V(4) = 4 \times 22^2 = 1\,936$ cm³ et $V(6) = 6 \times 18^2 = 1\,944$ cm³.
+
+**Conclusion.** Le bac le plus grand s'obtient avec des carrés de 5 cm et contient 2 000 cm³, soit 2 litres. À 4 cm ou 6 cm, il contient encore 1 936 ou 1 944 cm³.
 
 :::
 
@@ -943,12 +1278,14 @@ $$V'(x) = 12x^2 - 240x + 900 = 12(x^2 - 20x + 75)$$
 def volume(x):
     return x * (30 - 2 * x) ** 2
 
-
 cotes = [k / 100 for k in range(1, 1500)]
 meilleure = max(cotes, key=volume)
-print(f"découpe optimale : x = {meilleure:.2f} cm, volume {volume(meilleure):.0f} cm³")
+texte = (f"découpe optimale : x = {meilleure:.2f} cm, volume "
+         f"{volume(meilleure):.0f} cm³")
+print(texte.replace(".", ","))
 for x in (4, 6):
-    print(f"x = {x} cm : {volume(x):.0f} cm³, perte {volume(5) - volume(x):.0f} cm³")
+    loss = volume(5) - volume(x)
+    print(f"x = {x} cm : {volume(x):.0f} cm³, perte {loss:.0f} cm³")
 ```
 
 ![La courbe V(x) = x (30 − 2x)² pour x de 0 à 15 cm, de maximum (5 ; 2 000), avec les points (4 ; 1 936) et (6 ; 1 944) presque à la même hauteur](img/deriv-boite-graphe.svg)
@@ -964,18 +1301,42 @@ for x in (4, 6):
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Karim affirme : « Si $f'(2) = 0$, alors $f$ a forcément un maximum ou un minimum en 2. » Vrai ou faux ? Justifiez.
+2. Dérivez $f(x) = 4x^3 - 5x + 7$, puis calculez $f'(1)$.
+3. Une fonction vérifie $f(3) = 2$ et $f'(3) = 4$. Donnez l'équation de la tangente au point d'abscisse 3, puis une estimation de $f(3{,}1)$.
+4. La position d'un drone est $x(t) = 2t^2 + 3t$, en mètres.
+   - **Question a.** Quelle est sa vitesse à $t = 5$ s ?
+   - **Question b.** Quelle est son accélération ?
+5. Cette question vient du cours sur le second degré. Quel est le signe de $x^2 - 4x + 3$ entre ses racines 1 et 3 ?
+
+**Solution**
+
+1. **Faux.** La dérivée doit aussi changer de signe. Par exemple, $f(x) = (x - 2)^3$ a une dérivée nulle en 2, mais elle monte avant et après. À revoir : [Signe de la dérivée et variations](#signe-de-la-derivee-et-variations).
+2. **$f'(x) = 12x^2 - 5$ et $f'(1) = 7$.** La constante 7 disparaît. À revoir : [Les dérivées à connaître](#les-derivees-a-connaitre).
+3. **$y = 4(x - 3) + 2$, et $f(3{,}1) \approx 2{,}4$.** On avance de 0,1 sur une pente de 4. À revoir : [L'équation de la tangente](#l-equation-de-la-tangente).
+4. **On dérive une fois, puis deux.** À revoir : [Position, vitesse, accélération](#position-vitesse-acceleration).
+   - **Réponse a.** $v(t) = 4t + 3$, donc $v(5) = 23$ m/s.
+   - **Réponse b.** $a(t) = 4$ m/s², la même à chaque instant.
+5. **Négatif.** Le coefficient de $x^2$ vaut 1, positif : le signe est contraire entre les racines. À revoir : [polynômes du second degré](polynomes-second-degre.md).
+
+## L'essentiel
+
 - Le nombre dérivé est la pente de la tangente, limite des pentes des sécantes :
   - $\boldsymbol{f'(a) = \lim\limits_{h \to 0} \dfrac{f(a+h) - f(a)}{h}}$
 - La tangente est la meilleure approximation affine près du point :
   - $\boldsymbol{y = f'(a)(x - a) + f(a)}$
-- Dériver une puissance : abaisser l'exposant, puis lui retirer 1 :
+- Les règles pour dériver :
   - $\boldsymbol{(x^n)' = n\,x^{n-1}}$
   - $\boldsymbol{(u\,v)' = u'\,v + u\,v'}$
-- Le signe de $f'$ donne les variations ; $f'$ nulle en changeant de signe donne un extremum.
+- Le signe de $f'$ donne les variations ; $f'$ nulle en changeant de signe donne un extremum
 - En mécanique, on dérive deux fois :
   - $\boldsymbol{v(t) = x'(t)}$
   - $\boldsymbol{a(t) = x''(t)}$
-- Image mentale : la sécante qui pivote autour du point jusqu'à frôler la courbe.
+- Image mentale : le compteur de la voiture. Il ne donne pas la moyenne du trajet, mais la pente de la courbe à l'instant où vous le regardez.
 
 # Récapitulatif / antisèche
 
@@ -991,10 +1352,16 @@ for x in (4, 6):
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf) : preuves des dérivées, de la tangente et du lien entre dérivée et variations.
+- [Arnaud Bodin, Niels Borne et Laura Desideri, *Dérivée d'une fonction*, Exo7](https://exo7.emath.fr/cours/ch_derivee.pdf) : preuve « De la vitesse moyenne à la vitesse instantanée ».
+
+## Vidéos et liens
+
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Dérivation : tout le cours en vidéo](https://youtu.be/uMSNllPBFhQ)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer graphiquement le nombre dérivé](https://youtu.be/f7AuwNAagAQ)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer l'équation d'une tangente](https://youtu.be/fKEGoo50Xmo)
-- [YouTube — nombre dérivé et tangente, 1ère](https://www.youtube.com/results?search_query=nombre+d%C3%A9riv%C3%A9+tangente+premi%C3%A8re)
 - [YouTube — dérivées des fonctions usuelles](https://www.youtube.com/results?search_query=d%C3%A9riv%C3%A9es+fonctions+usuelles+premi%C3%A8re)
 - [YouTube — dérivée et variations d'une fonction](https://www.youtube.com/results?search_query=d%C3%A9riv%C3%A9e+sens+de+variation+premi%C3%A8re)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

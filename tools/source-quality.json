@@ -18,7 +18,7 @@
         "ens-paris-saclay.fr", "polytechnique.edu", "polytechnique.fr", "centralesupelec.fr", "numdam.org",
         "persee.fr", "openedition.org", "exo7.emath.fr", "epfl.ch", "ethz.ch", "uclouvain.be", "ulb.ac.be", "ulb.be",
         "ams.org", "smf.emath.fr", "springer.com", "cambridge.org", "sciencedirect.com",
-        "cea.fr", "cea-tech.fr", "ipht.fr", "ihes.fr", "ihp.fr", "onera.fr", "home.cern", "gallica.bnf.fr", "enac.fr", "isae-supaero.fr", "artsetmetiers.fr", "lecnam.net", "ifpenergiesnouvelles.fr", "aiaa.org"
+        "cea.fr", "cea-tech.fr", "ipht.fr", "ihes.fr", "ihp.fr", "labri.fr", "onera.fr", "home.cern", "gallica.bnf.fr", "enac.fr", "isae-supaero.fr", "artsetmetiers.fr", "lecnam.net", "ifpenergiesnouvelles.fr", "aiaa.org"
       ],
       "host_patterns": [
         "(^|\\.)univ-[a-z0-9-]+\\.fr$",

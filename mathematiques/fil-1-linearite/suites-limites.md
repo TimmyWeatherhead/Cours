@@ -5,6 +5,7 @@ niveau: intermediaire
 classe: Terminale
 filiere: [lycée]
 tags: [terminale, suites, arithmétique, géométrique, limites, convergence, algorithme de seuil]
+metiers: [Méthodes, Maintenance, Approvisionnement et logistique]
 ordre: 5
 resume: Ajouter toujours la même quantité ou multiplier toujours par le même nombre : deux escaliers qui décrivent cadences, amortissements et niveaux de cuve. La limite dit si un processus s'envole ou se stabilise, et à quel niveau.
 ---
@@ -13,15 +14,31 @@ resume: Ajouter toujours la même quantité ou multiplier toujours par le même 
 
 > **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · suites : raisonnement par récurrence, limite finie ou infinie, suite convergente, divergente, limite de qⁿ, opérations et comparaison, algorithme de seuil · les suites arithmétiques et géométriques et leurs sommes sont au programme de spécialité de première (BO n° 14 du 2 avril 2026)
 
+**À la fin de ce cours, vous saurez :**
+
+- choisir entre suite arithmétique et suite géométrique (exercices 1, 2 et 3) ;
+- calculer une somme de termes (exercices 1 et 2) ;
+- trouver la limite d'une suite (exercices 3, 4, 6 et 7) ;
+- faire une démonstration par récurrence (exercice 5) ;
+- trouver la première étape où un seuil est franchi (exercices 3, 4, 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Une suite, c'est une fonction des entiers
 
-Beaucoup de grandeurs d'atelier ne changent pas en continu, mais **d'une étape à la suivante** : la cadence de l'heure $n$, la valeur d'une machine l'année $n$, le niveau d'une cuve la semaine $n$.
+Vous placez 100 € sur un livret à 3 % par an. Au bout d'un an, vous avez 103 €. Au bout de deux ans, 106,09 €. La somme ne change pas en continu : elle change **d'une étape à la suivante**.
+
+À l'atelier, beaucoup de grandeurs font de même : la cadence de chaque heure, la valeur d'une machine chaque année, le niveau d'une cuve chaque semaine.
 
 <!-- zone-niveau definition-suite : Seconde → Terminale -->
 ::: niveau Seconde
-Une **suite** est une liste de nombres rangés dans l'ordre et numérotés $u_0, u_1, u_2, \dots$ C'est comme une fonction $n \mapsto u_n$ qui n'accepte que les entiers $0, 1, 2, \dots$ Son graphique n'est pas une courbe, mais des **points séparés**, d'abscisses $0, 1, 2, \dots$
+Une **suite** est une liste de nombres rangés dans l'ordre. On les numérote : $u_0$, $u_1$, $u_2$, etc. C'est comme une fonction $n \mapsto u_n$ qui n'accepte que les entiers $0, 1, 2, \dots$ Son graphique n'est pas une courbe, mais des **points séparés**, d'abscisses $0, 1, 2, \dots$
 
 Souvent, une même règle fait passer d'un terme au suivant, à partir de $u_0$ :
 
@@ -161,11 +178,37 @@ On dit que la suite **diverge**.
 
 ## Suite arithmétique
 
-La règle de passage, puis la formule directe (on a ajouté $r$ exactement $n$ fois depuis $u_0$) :
+On ajoute le même nombre à chaque étape. La règle de passage, puis la formule directe :
 
-$$u_{n+1} = u_n + r$$
+$$u_{n+1} = u_n + r \qquad u_n = u_0 + n\,r$$
 
-$$u_n = u_0 + n\,r$$
+- $u_0$ : le premier terme ;
+- $r$ : la raison, le nombre ajouté à chaque étape ;
+- $n$ : le nombre d'étapes depuis le départ.
+
+Par exemple, si $u_0 = 10$ et $r = 3$, alors $u_4 = 10 + 4 \times 3 = 22$.
+
+::: demonstration Le terme général d'une suite arithmétique
+
+**Données.** Une suite de premier terme $u_0$, avec $u_{n+1} = u_n + r$ pour tout entier $n$.
+
+**On cherche.** L'expression de $u_n$ avec $u_0$, $r$ et $n$.
+
+**Raisonnement.** Démonstration par récurrence : on vérifie la formule au rang 0, puis on montre qu'elle passe d'un rang au suivant.
+
+**Étape 1, initialisation.** Au rang 0, la formule donne $u_0 + 0 \times r = u_0$ : elle est vraie.
+
+**Étape 2, hérédité.** On suppose que $u_n = u_0 + n\,r$ pour un entier $n$ :
+
+$$u_{n+1} = u_n + r = u_0 + n\,r + r = u_0 + (n + 1)\,r$$
+
+La formule est donc vraie au rang $n + 1$.
+
+**Conclusion.** Pour tout entier $n$, $u_n = u_0 + n\,r$.
+
+**Source.** [Ministère de l'Éducation nationale, *Programme de spécialité mathématiques de première générale*, 2019, démonstration au programme : « Calcul du terme général d'une suite arithmétique, d'une suite géométrique »](https://eduscol.education.gouv.fr/sites/default/files/document/spe632annexe1063168pdf-84156.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -178,28 +221,110 @@ $$u_n = u_0 + n\,r$$
 
 ## Suite géométrique
 
-$$u_{n+1} = q \times u_n$$
+On multiplie par le même nombre à chaque étape :
 
-$$u_n = u_0 \times q^n$$
+$$u_{n+1} = q \times u_n \qquad u_n = u_0 \times q^n$$
+
+- $u_0$ : le premier terme ;
+- $q$ : la raison, le nombre par lequel on multiplie.
+
+Par exemple, si $u_0 = 5$ et $q = 2$, alors $u_3 = 5 \times 2^3 = 40$.
+
+::: demonstration Le terme général d'une suite géométrique
+
+**Données.** Une suite de premier terme $u_0$, avec $u_{n+1} = q \times u_n$ pour tout entier $n$.
+
+**On cherche.** L'expression de $u_n$ avec $u_0$, $q$ et $n$.
+
+**Raisonnement.** Démonstration par récurrence : on vérifie la formule au rang 0, puis on montre qu'elle passe d'un rang au suivant.
+
+**Étape 1, initialisation.** Au rang 0, la formule donne $u_0 \times q^0 = u_0$ : elle est vraie.
+
+**Étape 2, hérédité.** On suppose que $u_n = u_0 \times q^n$ pour un entier $n$ :
+
+$$u_{n+1} = q \times u_n = u_0 \times q^n \times q = u_0 \times q^{n+1}$$
+
+La formule est donc vraie au rang $n + 1$.
+
+**Conclusion.** Pour tout entier $n$, $u_n = u_0 \times q^n$.
+
+**Source.** [Ministère de l'Éducation nationale, *Programme de spécialité mathématiques de première générale*, 2019, démonstration au programme : « Calcul du terme général d'une suite arithmétique, d'une suite géométrique »](https://eduscol.education.gouv.fr/sites/default/files/document/spe632annexe1063168pdf-84156.pdf)
+
+:::
 
 **Ce que cela représente.**
 
 - **Données.** Panneau 1 : $u_n = 120 \times 1{,}08^n$. Panneau 2 : $V_n = 100\,000 \times 0{,}88^n$.
 - **Méthode.** Chaque marche vaut $u_{n+1} - u_n = (q - 1)\,u_n$ : une part fixe de la hauteur atteinte.
-- **Résultat.** Panneau 1 : $u_1 - u_0 = 0{,}08 \times 120 = 9{,}6$, puis $u_5 - u_4 \approx 13{,}1$. Panneau 2 : $V_1 - V_0 = -0{,}12 \times 100\,000 = -12\,000$, puis $V_{10} - V_9 \approx -3\,800$.
+- **Résultat.** Voici la première et la dernière marche de chaque panneau :
+  - Panneau 1 : $u_1 - u_0 = 9{,}6$ et $u_8 - u_7 \approx 16{,}5$.
+  - Panneau 2 : $V_1 - V_0 = -12\,000$ et $V_{10} - V_9 \approx -3\,800$.
 - **Interprétation.** Les marches grandissent quand $q > 1$ et rapetissent quand $0 < q < 1$.
 
 ![1. u(n) = 120 × 1,08ⁿ pour n de 0 à 8 : marches de plus en plus hautes. 2. V(n) = 100 000 × 0,88ⁿ pour n de 0 à 10 : marches de plus en plus petites, la valeur s'écrase vers 0](img/suites-geom.svg)
 
 ## Sommes de termes
 
-Somme des $n$ premiers termes d'une suite arithmétique : le nombre de termes, fois la moyenne du premier et du dernier.
+Pour une suite arithmétique, la somme des $n$ premiers termes est le nombre de termes, fois la moyenne du premier et du dernier :
 
 $$u_0 + u_1 + \dots + u_{n-1} = \frac{n\,(u_0 + u_{n-1})}{2}$$
 
-Somme des $n$ premiers termes d'une suite géométrique ($q \neq 1$) :
+Pour une suite géométrique de raison $q \neq 1$ :
 
 $$u_0 + u_1 + \dots + u_{n-1} = u_0 \times \frac{1 - q^n}{1 - q}$$
+
+- $n$ : le nombre de termes additionnés ;
+- $u_0$ et $u_{n-1}$ : le premier et le dernier terme de la somme.
+
+Par exemple, $1 + 2 + 4 + 8 = 1 \times \dfrac{1 - 2^4}{1 - 2} = 15$.
+
+::: demonstration Les deux sommes
+
+**Données.** Une suite arithmétique de raison $r$, puis une suite géométrique de raison $q \neq 1$. On note $S$ la somme des $n$ premiers termes.
+
+**On cherche.** Une formule pour $S$ dans chaque cas.
+
+**Raisonnement.** Démonstration directe : on ajoute $S$ à elle-même, écrite à l'envers, puis on soustrait $q\,S$ de $S$.
+
+**Étape 1, la somme arithmétique.** Le terme de rang $k$ et son symétrique, de rang $n - 1 - k$, s'additionnent :
+
+:::: calcul La somme écrite dans les deux sens
+- [3] On remplace chaque terme par sa formule :
+
+  $$u_k + u_{n-1-k} = 2u_0 + (n - 1)\,r = u_0 + u_{n-1}$$
+
+- [4] Cette valeur ne dépend pas de $k$. Il y a $n$ colonnes, donc :
+
+  $$2S = n\,(u_0 + u_{n-1})$$
+
+- [1] On divise par 2 :
+
+  $$S = \frac{n\,(u_0 + u_{n-1})}{2}$$
+
+::::
+
+**Étape 2, la somme géométrique.** On écrit $S$, puis $q\,S$ :
+
+:::: calcul La somme qui se simplifie
+- [3] Multiplier par $q$ décale tous les termes d'un rang :
+
+  $$S - q\,S = (u_0 + u_0 q + \dots + u_0 q^{n-1}) - (u_0 q + \dots + u_0 q^n)$$
+
+- [4] Tous les termes du milieu se compensent :
+
+  $$S\,(1 - q) = u_0 - u_0 q^n = u_0\,(1 - q^n)$$
+
+- [1] On divise par $1 - q$, qui n'est pas nul :
+
+  $$S = u_0 \times \frac{1 - q^n}{1 - q}$$
+
+::::
+
+**Conclusion.** La somme arithmétique vaut $\dfrac{n\,(u_0 + u_{n-1})}{2}$, la somme géométrique vaut $u_0 \times \dfrac{1 - q^n}{1 - q}$.
+
+**Source.** [Ministère de l'Éducation nationale, *Programme de spécialité mathématiques de première générale*, 2019, démonstrations au programme : « Calcul de 1 + 2 + … + n » et « Calcul de 1 + q + … + qⁿ »](https://eduscol.education.gouv.fr/sites/default/files/document/spe632annexe1063168pdf-84156.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -215,23 +340,92 @@ $$u_0 + u_1 + \dots + u_{n-1} = u_0 \times \frac{1 - q^n}{1 - q}$$
 
 ## Limites
 
-Pour une suite géométrique $q^n$ :
+Pour une suite géométrique, la limite de $q^n$ dépend de la raison :
 
-$$-1 < q < 1 \;\Longrightarrow\; q^n \to 0$$
+| Raison | Limite de $q^n$ | Exemple |
+|---|---|---|
+| $q > 1$ | $+\infty$ | $1{,}08^n$ |
+| $q = 1$ | 1 | $1^n = 1$ |
+| $-1 < q < 1$ | 0 | $0{,}88^n$ |
+| $q \le -1$ | aucune | $(-1)^n$ vaut 1, puis $-1$, puis 1, etc. |
 
-$$q > 1 \;\Longrightarrow\; q^n \to +\infty$$
+::: demonstration La limite de qⁿ
 
-Une suite qui mélange les deux gestes, $u_{n+1} = q\,u_n + b$ avec $0 < q < 1$ (on dit **arithmético-géométrique**), ne tend pas vers 0 : elle se stabilise au niveau $\ell$ où ce qu'on perd compense ce qu'on ajoute. Ce niveau est le seul nombre qui vérifie :
+**Données.** Un réel $q$, d'abord avec $q > 1$, puis avec $0 < q < 1$.
 
-$$\ell = q\,\ell + b$$
+**On cherche.** La limite de $q^n$ quand $n$ tend vers $+\infty$.
 
-$$\ell = \frac{b}{1 - q}$$
+**Raisonnement.** Démonstration par récurrence pour une inégalité, puis démonstration directe par comparaison.
 
-Pour le prouver, on étudie la **suite auxiliaire** $v_n = u_n - \ell$ : elle vérifie $v_{n+1} = q\,v_n$, donc elle est géométrique et $v_n = v_0\,q^n \to 0$. Ainsi $u_n = \ell + (u_0 - \ell)\,q^n$ tend vers $\ell$ (démonstration de l'exercice 6).
+**Étape 1, l'inégalité de Bernoulli.** Pour $b > 0$, on montre que $(1 + b)^n \ge 1 + n\,b$. Au rang 0, les deux membres valent 1. On passe ensuite du rang $n$ au rang $n + 1$ :
+
+:::: calcul L'hérédité
+- [3] On multiplie l'inégalité du rang $n$ par $1 + b$, positif :
+
+  $$(1 + b)^{n+1} \ge (1 + n\,b)(1 + b)$$
+
+- [4] On développe :
+
+  $$(1 + n\,b)(1 + b) = 1 + (n + 1)\,b + n\,b^2$$
+
+- [1] Le terme $n\,b^2$ est positif ou nul, donc :
+
+  $$(1 + b)^{n+1} \ge 1 + (n + 1)\,b$$
+
+::::
+
+**Étape 2, cas $q > 1$.** On pose $q = 1 + b$ avec $b > 0$. Alors $q^n \ge 1 + n\,b$, et $1 + n\,b$ dépasse n'importe quel nombre. Donc $q^n$ tend vers $+\infty$.
+
+**Étape 3, cas $0 < q < 1$.** L'inverse $\dfrac{1}{q}$ est plus grand que 1, donc $\dfrac{1}{q^n}$ tend vers $+\infty$. Son inverse, $q^n$, tend vers 0.
+
+**Conclusion.** $q^n$ tend vers $+\infty$ si $q > 1$, et vers 0 si $0 < q < 1$.
+
+**Source.** [Arnaud Bodin, Niels Borne et Laura Desideri, *Les suites*, Exo7, partie « Suite géométrique »](https://exo7.emath.fr/cours/ch_suites.pdf)
+
+:::
+
+Une cuve perd 4 % de son liquide chaque semaine, et on ajoute 15 L. La suite mélange les deux gestes : on multiplie, puis on ajoute. On la dit **arithmético-géométrique** :
+
+$$u_{n+1} = q\,u_n + b \qquad \ell = \frac{b}{1 - q}$$
+
+- $q$ : la part conservée à chaque étape, avec $0 < q < 1$ ;
+- $b$ : la quantité ajoutée à chaque étape ;
+- $\ell$ : la limite, le niveau où ce qu'on perd compense ce qu'on ajoute.
+
+::: demonstration Le niveau d'équilibre
+
+**Données.** Une suite de premier terme $u_0$, avec $u_{n+1} = q\,u_n + b$ et $0 < q < 1$.
+
+**On cherche.** La limite de $u_n$.
+
+**Raisonnement.** Démonstration directe : on étudie l'écart au niveau qui ne bouge plus.
+
+:::: calcul L'écart à l'équilibre
+- [3] Le niveau d'équilibre $\ell$ vérifie $\ell = q\,\ell + b$, donc :
+
+  $$\ell = \frac{b}{1 - q}$$
+
+- [4] On pose $v_n = u_n - \ell$. On soustrait $\ell = q\,\ell + b$ de la règle :
+
+  $$v_{n+1} = (q\,u_n + b) - (q\,\ell + b) = q\,(u_n - \ell) = q\,v_n$$
+
+- [1] La suite $(v_n)$ est géométrique de raison $q$ :
+
+  $$u_n = \ell + (u_0 - \ell)\,q^n$$
+
+::::
+
+Comme $0 < q < 1$, $q^n$ tend vers 0 : l'écart à $\ell$ disparaît.
+
+**Conclusion.** La suite converge vers $\ell = \dfrac{b}{1 - q}$, quel que soit le premier terme.
+
+**Source.** [Arnaud Bodin, Niels Borne et Laura Desideri, *Les suites*, Exo7, parties « Suite géométrique » et « Suite récurrente définie par une fonction »](https://exo7.emath.fr/cours/ch_suites.pdf)
+
+:::
 
 **Ce que cela représente.**
 
-- **Données.** Trois suites : $120 \times 1{,}08^n$ ; $100 \times 0{,}88^n$ ; le niveau d'une cuve qui perd 4 % par semaine et reçoit 15 L, $u_{n+1} = 0{,}96\,u_n + 15$.
+- **Données.** Trois suites : $120 \times 1{,}08^n$ ; $100 \times 0{,}88^n$ ; le niveau de la cuve, $u_{n+1} = 0{,}96\,u_n + 15$.
 - **Méthode.** On applique les limites de $q^n$ et, pour la cuve, $\ell = \dfrac{b}{1 - q}$ avec $b = 15$ et $q = 0{,}96$.
 - **Résultat.** La première tend vers $+\infty$, la deuxième vers 0, et la cuve vers :
 
@@ -241,7 +435,7 @@ Pour le prouver, on étudie la **suite auxiliaire** $v_n = u_n - \ell$ : elle v�
 
 ![Trois comportements : 1. 120 × 1,08ⁿ diverge vers +∞ ; 2. 100 × 0,88ⁿ converge vers 0 ; 3. u(n+1) = 0,96 u(n) + 15 converge vers 375, en partant de 500 comme de 200](img/suites-limites.svg)
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $u_0$ | premier terme | cadence de la première heure |
 | $r$ | raison arithmétique : ce qu'on ajoute | +15 pièces/h chaque heure |
@@ -289,7 +483,7 @@ HOURS = 5
 rate = FIRST_RATE
 total = 0
 for hour in range(HOURS):
-    print(f"heure {hour + 1} : u{hour} = {rate:.1f} pièces")
+    print(f"heure {hour + 1} : u{hour} = {rate:.1f} pièces".replace(".", ","))
     total += rate
     rate *= GROWTH_FACTOR
 flat_total = HOURS * FIRST_RATE
@@ -308,11 +502,35 @@ print(f"total sur {HOURS} h : {total:.0f} pièces "
 
 # Pièges classiques
 
-> **Piège classique** : confondre raison ajoutée et raison multipliée. « +8 pièces par heure » est arithmétique ($r = 8$) ; « +8 % par heure » est géométrique ($q = 1{,}08$). Le verbe décide : « ajoute » → arithmétique, « multiplie » ou « augmente de x % » → géométrique.
+> **Piège classique** : confondre « + 8 » et « + 8 % ».
+>
+> - **Copie fautive.** « La cadence augmente de 8 % par heure, donc $u_n = 120 + 8n$. »
+> - **Diagnostic.** 8 % de 120 valent 9,6, et 8 % de 129,6 valent davantage : on n'ajoute pas toujours le même nombre.
+> - **Correction.** On multiplie par 1,08 : $u_n = 120 \times 1{,}08^n$.
 
-> **Piège n°2** : se tromper d'indice. Si l'on part de $u_0$, la 6ᵉ heure est $u_5 = u_0 \times q^5$, pas $q^6$. Écrire $u_0$, puis compter les multiplications.
+> **Piège n°2** : se tromper d'indice.
+>
+> - **Copie fautive.** « On part de $u_0$, donc la 6ᵉ heure est $u_6$. »
+> - **Diagnostic.** La 1re heure est $u_0$, la 2e est $u_1$ : il y a un décalage d'un rang.
+> - **Correction.** La 6ᵉ heure est $u_5 = u_0 \times q^5$ : on a multiplié cinq fois.
 
-> **Piège n°3** : confondre « converge » et « atteint ». $100\,000 \times 0{,}88^n$ tend vers 0, mais ne vaut jamais 0 : après 12 ans il reste encore 21 567 €. La limite dit **où** l'on va, pas **quand** on y arrive.
+> **Piège n°3** : confondre « converge vers » et « atteint ».
+>
+> - **Copie fautive.** « $100\,000 \times 0{,}88^n$ tend vers 0, donc la machine finit par valoir 0 €. »
+> - **Diagnostic.** Un produit de nombres positifs n'est jamais nul.
+> - **Correction.** Après 12 ans, il reste encore 21 567 €. La limite dit où l'on va, pas qu'on y arrive.
+
+> **Piège n°4** : compter un terme de trop dans une somme.
+>
+> - **Copie fautive.** « De $u_0$ à $u_5$, il y a 5 termes. »
+> - **Diagnostic.** On compte $u_0$, $u_1$, $u_2$, $u_3$, $u_4$ et $u_5$.
+> - **Correction.** Il y a 6 termes : $5 - 0 + 1 = 6$. La formule utilise donc $q^6$, ou un facteur 6.
+
+> **Piège n°5** : garder le sens de l'inégalité en divisant par $\ln q$.
+>
+> - **Copie fautive.** « $n \ln(0{,}88) < \ln(0{,}01)$, donc $n < 36{,}02$. »
+> - **Diagnostic.** $\ln(0{,}88)$ est négatif, car $0{,}88 < 1$.
+> - **Correction.** Diviser par un nombre négatif change le sens : $n > 36{,}02$, donc $n = 37$.
 
 # Exercices corrigés
 
@@ -341,21 +559,19 @@ Une ligne démarre à 300 pièces/h et gagne 15 pièces/h chaque heure, pendant 
 
 ::: demonstration
 
-**Données.** $u_0 = 300$ pièces/h, gain de 15 pièces/h chaque heure, 6 heures.
+**Données.** Une suite de premier terme $u_0 = 300$ pièces/h, un gain de $r = 15$ pièces/h chaque heure, 6 heures.
 
-**On cherche.** $u_5$ et la somme $u_0 + \dots + u_5$.
+**On cherche.** $u_5$ et la somme $S = u_0 + \dots + u_5$.
 
-**Raisonnement.** Démonstration directe : on reconnaît une suite arithmétique, puis on applique la formule de la somme de termes consécutifs.
+**Raisonnement.** Démonstration directe : on reconnaît une suite arithmétique, puis on applique les formules.
 
-**Étape 1.** On passe d'une heure à la suivante en ajoutant 15 : $u_{n+1} = u_n + 15$, donc $(u_n)$ est arithmétique de raison $r = 15$ et $u_n = 300 + 15n$.
+**Étape 1, les formules.** On ajoute $r$ à chaque heure, donc $u_n = u_0 + n\,r$. La somme de $n$ termes est :
 
-**Étape 2.** La 6ᵉ heure correspond à $n = 5$ :
+$$S = \frac{n\,(u_0 + u_{n-1})}{2}$$
 
-$$u_5 = 300 + 15 \times 5 = 375$$
+**Étape 2, les nombres.** La 6ᵉ heure correspond à $u_5$, et la somme contient 6 termes :
 
-**Étape 3.** La somme de termes consécutifs d'une suite arithmétique vaut le nombre de termes fois la moyenne du premier et du dernier :
-
-$$u_0 + \dots + u_5 = 6 \times \frac{300 + 375}{2} = 3 \times 675 = 2\,025$$
+$$u_5 = 300 + 5 \times 15 = 375 \qquad S = \frac{6 \times (300 + 375)}{2} = 2\,025$$
 
 **Conclusion.** La cadence de la 6ᵉ heure est 375 pièces/h et la ligne produit 2 025 pièces en 6 heures.
 
@@ -433,10 +649,10 @@ $$S = 2\,000 \times \frac{1 - 1{,}05^{12}}{1 - 1{,}05} \approx 31\,834{,}25$$
 
 ```python run
 production = [2000 * 1.05 ** (n - 1) for n in range(1, 13)]
-print(f"12e mois : {production[-1]:.2f} pièces")
-print(f"total sur 12 mois : {sum(production):.2f} pièces")
+print(f"12e mois : {production[-1]:.2f} pièces".replace(".", ","))
+print(f"total sur 12 mois : {sum(production):.2f} pièces".replace(".", ","))
 formule = 2000 * (1 - 1.05 ** 12) / (1 - 1.05)
-print(f"formule de la somme : {formule:.2f} pièces")
+print(f"formule de la somme : {formule:.2f} pièces".replace(".", ","))
 ```
 
 ![Douze barres de production, de 2 000 pièces le premier mois à 3 421 pièces le 12ᵉ mois, chaque barre valant 1,05 fois la précédente](img/suites-production.svg)
@@ -486,37 +702,38 @@ print(f"n = {years} ans : V = {value:.0f} €")
 
 ::: demonstration
 
-**Données.** $V_0 = 100\,000$ €, perte de 12 % par an.
+**Données.** Une valeur de départ $V_0 = 100\,000$ €, une part conservée $q = 0{,}88$ par an, un seuil $s = 1\,000$ €.
 
-**On cherche.** $V_5$, $V_{10}$, la limite de $(V_n)$ et le premier $n$ tel que $V_n < 1\,000$.
+**On cherche.** $V_5$, $V_{10}$, la limite de $(V_n)$ et le premier $n$ tel que $V_n < s$.
 
-**Raisonnement.** Démonstration directe : on reconnaît une suite géométrique de raison comprise entre −1 et 1, puis le logarithme résout l'inéquation.
+**Raisonnement.** Démonstration directe : la suite est géométrique, puis le logarithme résout l'inéquation.
 
-**Étape 1.** Perdre 12 %, c'est multiplier par $1 - 0{,}12 = 0{,}88$ : $V_{n+1} = 0{,}88\,V_n$, donc $(V_n)$ est géométrique de raison $0{,}88$ et $V_n = 100\,000 \times 0{,}88^n$. La calculatrice donne $0{,}88^5 \approx 0{,}52773$ et $0{,}88^{10} \approx 0{,}27850$, d'où $V_5 \approx 52\,773$ et $V_{10} \approx 27\,850$.
+**Étape 1, l'inéquation en lettres.** On a $V_n = V_0\,q^n$ avec $0 < q < 1$ :
 
-**Étape 2.** Comme $-1 < 0{,}88 < 1$, $\lim\limits_{n \to +\infty} 0{,}88^n = 0$, et par produit par $100\,000$ :
+:::: calcul Du seuil au rang
+- [3] On divise $V_0\,q^n < s$ par $V_0$, qui est positif :
 
-$$\lim_{n \to +\infty} V_n = 0$$
+  $$q^n < \frac{s}{V_0}$$
 
-**Étape 3.** On cherche $n$ tel que :
+- [4] La fonction $\ln$ est croissante et $\ln(q^n) = n \ln q$ :
 
-$$100\,000 \times 0{,}88^n < 1\,000$$
+  $$n \ln q < \ln\frac{s}{V_0}$$
 
-On divise les deux membres par $100\,000$, positif :
+- [1] On divise par $\ln q$, qui est **négatif** : le sens change.
 
-$$0{,}88^n < 0{,}01$$
+  $$n > \frac{\ln(s / V_0)}{\ln q}$$
 
-La fonction $\ln$ est strictement croissante sur $]0 \,; +\infty[$ : elle conserve l'ordre. Avec $\ln(q^n) = n \ln q$ :
+::::
 
-$$n\,\ln(0{,}88) < \ln(0{,}01)$$
+**Étape 2, la limite.** Comme $0 < q < 1$, $q^n$ tend vers 0, donc $V_n$ tend vers 0.
 
-On divise par $\ln(0{,}88)$, qui est **négatif** : le sens de l'inégalité change.
+**Étape 3, les nombres.** La calculatrice donne $V_5 \approx 52\,773$, $V_{10} \approx 27\,850$ et :
 
 $$n > \frac{\ln(0{,}01)}{\ln(0{,}88)} \approx 36{,}02$$
 
-$n$ est un entier, donc le premier qui convient est $n = 37$.
+Le premier entier qui convient est 37.
 
-**Conclusion.** $V_5 \approx 52\,773$ €, $V_{10} \approx 27\,850$ € ; la valeur tend vers 0 sans l'atteindre ($V_{12} \approx 21\,567$ €) et passe sous 1 000 € à partir de $n = 37$ ans.
+**Conclusion.** L'équipement vaut environ 52 773 € après 5 ans et 27 850 € après 10 ans. Sa valeur tend vers 0 sans l'atteindre. Elle passe sous 1 000 € au bout de 37 ans.
 
 :::
 
@@ -527,19 +744,17 @@ INITIAL_VALUE = 100_000  # euros
 KEPT_FRACTION = 0.88     # -12 % per year
 THRESHOLD_RATIO = 0.01   # 1 % of the purchase value
 
-
 def value(years):
     """Resale value in euros after the given number of years."""
     return INITIAL_VALUE * KEPT_FRACTION**years
-
 
 bound = log(THRESHOLD_RATIO) / log(KEPT_FRACTION)
 first_year = floor(bound) + 1
 print("V5 =", round(value(5)), " V10 =", round(value(10)),
       " V12 =", round(value(12)))
 year_before = first_year - 1
-print(f"seuil : {bound:.2f} → n = {first_year} ; "
-      f"V{year_before} = {value(year_before):.0f}  "
+print(f"seuil : {bound:.2f}".replace(".", ","), f"→ n = {first_year}")
+print(f"V{year_before} = {value(year_before):.0f}, "
       f"V{first_year} = {value(first_year):.0f}")
 ```
 
@@ -575,7 +790,7 @@ $$T_n = \frac{120 + 2n}{n} = 2 + \frac{120}{n} \qquad (n \ge 1)$$
 
    La suite est décroissante : plus le lot est grand, plus le temps par pièce baisse.
 
-3. **Limite.** $\dfrac{120}{n}$ tend vers 0 quand $n$ tend vers $+\infty$, donc $T_n$ tend vers **2 min** : le réglage se répartit sur de plus en plus de pièces, mais on ne descend jamais sous le temps d'usinage d'une pièce.
+3. **Limite.** $\dfrac{120}{n}$ tend vers 0 quand $n$ tend vers $+\infty$, donc $T_n$ tend vers **2 min**. Le réglage se répartit sur de plus en plus de pièces, mais il reste toujours le temps de fabrication d'une pièce.
 
 4. **Seuil.** $T_n \le 2{,}5$ équivaut à $\dfrac{120}{n} \le 0{,}5$, c'est-à-dire $n \ge 240$ : il faut des lots d'au moins **240 pièces**.
 
@@ -611,13 +826,15 @@ puis on multiplie par $n > 0$ et on divise par $0{,}5$ : $n \ge 240$.
 def temps_moyen(n):
     return 2 + 120 / n
 
-
-print(f"T(10) = {temps_moyen(10):.1f} min, T(60) = {temps_moyen(60):.1f} min")
-print("décroissante sur 1..1000 :", all(temps_moyen(n + 1) < temps_moyen(n) for n in range(1, 1000)))
+texte = f"T(10) = {temps_moyen(10):.1f} min, T(60) = {temps_moyen(60):.1f} min"
+print(texte.replace(".", ","))
+baisses = [temps_moyen(n + 1) < temps_moyen(n) for n in range(1, 1000)]
+print("décroissante de 1 à 1000 :", all(baisses))
 n = 1
 while temps_moyen(n) > 2.5:
     n += 1
-print(f"premier lot à 2,5 min ou moins : {n} pièces ; T(100 000) = {temps_moyen(100_000):.4f} min")
+print(f"premier lot à 2,5 min ou moins : {n} pièces")
+print(f"T(100 000) = {temps_moyen(100_000):.4f} min".replace(".", ","))
 ```
 
 ![Les points (n ; T(n)) pour des lots de 10 à 300 pièces : de 14 min pour 10 pièces à 4 min pour 60 pièces, puis 2,5 min pour 240 pièces ; ils descendent vers la droite de la limite, 2 min](img/suites-lot.svg)
@@ -651,25 +868,38 @@ On définit la suite $(u_n)$ par $u_0 = 1$ et, pour tout entier naturel $n$, $u_
 
 **Données.** $u_0 = 1$ et $u_{n+1} = f(u_n)$ avec $f(x) = \sqrt{2x + 3}$ pour $x \ge 0$.
 
-**On cherche.** $u_1$ et $u_2$, l'encadrement $1 \le u_n \le u_{n+1} \le 3$, puis la limite de la suite.
+**On cherche.** L'encadrement $1 \le u_n \le u_{n+1} \le 3$, puis la limite de la suite.
 
-**Raisonnement.** Démonstration par récurrence pour l'encadrement, puis démonstration directe : une suite croissante et majorée converge, et sa limite est un point fixe de $f$ continue.
+**Raisonnement.** Démonstration par récurrence pour l'encadrement, puis démonstration directe pour la limite.
 
-**Étape 1.** $u_1 = \sqrt{5} \approx 2{,}236$ et $u_2 = \sqrt{2\sqrt{5} + 3} \approx 2{,}734$.
+**Étape 1, initialisation.** $u_0 = 1$ et $u_1 = \sqrt{5}$, environ 2,236. Donc $1 \le u_0 \le u_1 \le 3$.
 
-**Étape 2 (initialisation).** Pour $n = 0$ : $u_0 = 1$ et $u_1 = \sqrt{5} \approx 2{,}236$, donc $1 \le u_0 \le u_1 \le 3$.
-
-**Étape 3 (hérédité).** On suppose $1 \le u_n \le u_{n+1} \le 3$ pour un entier $n$. La fonction $f$ est croissante sur $[0 \,; +\infty[$, comme composée de $x \mapsto 2x + 3$ et de la racine carrée, toutes deux croissantes. Elle conserve donc l'ordre :
+**Étape 2, hérédité.** On suppose l'encadrement vrai pour un entier $n$. La fonction $f$ est croissante, comme composée de deux fonctions croissantes : elle garde l'ordre.
 
 $$f(1) \le f(u_n) \le f(u_{n+1}) \le f(3)$$
 
-soit $\sqrt{5} \le u_{n+1} \le u_{n+2} \le 3$ ; comme $\sqrt{5} \ge 1$, la propriété est vraie au rang $n + 1$.
+Or $f(1) = \sqrt{5}$, qui est supérieur à 1, et $f(3) = 3$. Donc $1 \le u_{n+1} \le u_{n+2} \le 3$.
 
-**Étape 4.** La suite est croissante et majorée par 3 : d'après le théorème de la limite monotone, elle converge vers un réel $\ell$ avec $1 \le \ell \le 3$.
+**Étape 3, la convergence.** La suite est croissante et majorée par 3 : elle converge vers un réel $\ell$, avec $1 \le \ell \le 3$.
 
-**Étape 5.** La fonction $f$ est continue en $\ell$ ; en passant à la limite dans $u_{n+1} = f(u_n)$, on obtient $\ell = \sqrt{2\ell + 3}$, donc $\ell^2 = 2\ell + 3$, soit $(\ell - 3)(\ell + 1) = 0$. Comme $\ell \ge 1$, $\ell = 3$.
+**Étape 4, la limite.** La fonction $f$ est continue, donc $\ell = f(\ell)$ :
 
-**Conclusion.** $u_1 \approx 2{,}236$ et $u_2 \approx 2{,}734$ ; pour tout $n$, $1 \le u_n \le u_{n+1} \le 3$ ; la suite converge vers 3.
+:::: calcul L'équation de la limite
+- [3] On élève au carré les deux membres, positifs, de $\ell = \sqrt{2\ell + 3}$ :
+
+  $$\ell^2 = 2\ell + 3$$
+
+- [4] On passe tout à gauche et on factorise :
+
+  $$\ell^2 - 2\ell - 3 = (\ell - 3)(\ell + 1) = 0$$
+
+- [1] La limite est positive, donc :
+
+  $$\ell = 3$$
+
+::::
+
+**Conclusion.** Pour tout $n$, $1 \le u_n \le u_{n+1} \le 3$, et la suite converge vers 3.
 
 :::
 
@@ -677,9 +907,9 @@ soit $\sqrt{5} \le u_{n+1} \le u_{n+2} \le 3$ ; comme $\sqrt{5} \ge 1$, la propr
 from math import sqrt
 u = 1.0
 for n in range(9):
-    print(f"u({n}) = {u:.3f}")
+    print(f"u({n}) = {u:.3f}".replace(".", ","))
     u = sqrt(2 * u + 3)
-print(f"écart à 3 après 30 termes : {3 - u:.2e}")
+print(f"écart à 3 au rang 9 : {3 - u:.5f}".replace(".", ","))
 ```
 
 ![Les termes u(0) = 1, u(1) ≈ 2,236, u(2) ≈ 2,734, puis les suivants, montent de moins en moins sous la droite y = 3, majorant et limite](img/suites-racine.svg)
@@ -695,7 +925,9 @@ print(f"écart à 3 après 30 termes : {3 - u:.2e}")
 
 **Difficulté : 4/5**
 
-**Énoncé.** La cuve centrale de fluide de coupe d'un îlot d'usinage contient 500 L. Chaque semaine, elle perd 4 % de son volume (évaporation et entraînement sur les copeaux), puis le technicien ajoute 15 L de fluide neuf. La pompe a besoin d'**au moins 400 L** pour ne pas aspirer d'air.
+Le fluide de coupe refroidit l'outil pendant qu'il taille le métal. La cuve d'un groupe de machines en contient 500 L. Chaque semaine, elle perd 4 % de son volume : une partie s'évapore, une autre part avec les copeaux. Puis le technicien ajoute 15 L de fluide neuf.
+
+La pompe a besoin d'**au moins 400 L** pour ne pas aspirer d'air.
 
 ![Cuve de fluide de coupe : 500 L au départ, perte de 4 % par semaine (évaporation, copeaux), apport de 15 L par semaine ; niveau minimal de la pompe 400 L](img/suites-cuve.svg)
 
@@ -734,7 +966,7 @@ volume, week = INITIAL_VOLUME, 0
 while volume >= PUMP_MINIMUM:  # ends: the limit 375 L is below 400 L
     volume = KEPT_FRACTION * volume + WEEKLY_TOP_UP
     week += 1
-print(f"semaine {week} : u = {volume:.1f} L")
+print(f"semaine {week} : u = {volume:.1f} L".replace(".", ","))
 ```
 
    Le volume passe sous 400 L à la **semaine 40** ($u_{40} \approx 399{,}4$ L). On peut le vérifier : l'écart au niveau d'équilibre est multiplié par 0,96 chaque semaine, donc $u_n = 375 + 125 \times 0{,}96^n$.
@@ -751,29 +983,40 @@ print(f"semaine {week} : u = {volume:.1f} L")
 
 ::: demonstration
 
-**Données.** $u_0 = 500$ L, $u_{n+1} = 0{,}96\,u_n + 15$ ; seuil de la pompe 400 L.
+**Données.** $u_0 = 500$ L et $u_{n+1} = q\,u_n + b$, avec $q = 0{,}96$ et $b = 15$ L ; seuil de la pompe $s = 400$ L.
 
 **On cherche.** La limite de $(u_n)$, la première semaine sous 400 L et l'apport minimal $b$.
 
-**Raisonnement.** Démonstration directe : une suite auxiliaire géométrique donne la forme explicite, puis une disjonction de cas sur le niveau d'équilibre donne l'apport minimal.
+**Raisonnement.** Démonstration directe : l'écart au niveau d'équilibre est géométrique, ce qui donne $u_n$, sa limite et le seuil.
 
-**Étape 1.** On pose $v_n = u_n - 375$. Alors :
+**Étape 1, la forme explicite.** On pose $\ell = \dfrac{b}{1 - q}$ et $v_n = u_n - \ell$ :
 
-$$v_{n+1} = 0{,}96\,u_n + 15 - 375 = 0{,}96\,(u_n - 375) = 0{,}96\,v_n$$
+:::: calcul De la récurrence au seuil
+- [3] Comme $\ell = q\,\ell + b$, l'écart est multiplié par $q$ :
 
-$(v_n)$ est géométrique de raison 0,96 et de premier terme $v_0 = 125$, donc $u_n = 375 + 125 \times 0{,}96^n$.
+  $$v_{n+1} = q\,u_n + b - (q\,\ell + b) = q\,v_n$$
 
-**Étape 2.** Comme $0 < 0{,}96 < 1$, $0{,}96^n \to 0$, donc $\lim\limits_{n \to +\infty} u_n = 375$.
+- [4] La suite $(v_n)$ est géométrique, donc :
 
-**Étape 3.** $u_n < 400$ équivaut à $125 \times 0{,}96^n < 25$, donc à $0{,}96^n < 0{,}2$, et comme $\ln(0{,}96) < 0$ :
+  $$u_n = \ell + (u_0 - \ell)\,q^n$$
 
-$$n > \frac{\ln(0{,}2)}{\ln(0{,}96)} \approx 39{,}4$$
+- [4] Si $\ell < s < u_0$, l'inégalité $u_n < s$ devient :
 
-$n$ est un entier, donc le premier qui convient est $n = 40$.
+  $$q^n < \frac{s - \ell}{u_0 - \ell}$$
 
-**Étape 4.** Avec un apport $b$, le niveau d'équilibre vaut $\ell = \dfrac{b}{0{,}04}$ et, comme à l'étape 1, $u_n = \ell + (500 - \ell)\,0{,}96^n$. Si $\ell > 500$ (soit $b > 20$), alors $(500 - \ell)\,0{,}96^n \ge 500 - \ell$, donc $u_n \ge 500 > 400$ pour tout $n$. Si $\ell \le 500$, alors $u_n \ge \ell$ pour tout $n$ ; il suffit donc que $\ell \ge 400$, soit $b \ge 16$. Si $b < 16$, $u_n$ tend vers $\ell < 400$ et finit par passer sous le seuil.
+- [1] On applique $\ln$, puis on divise par $\ln q$, négatif :
 
-**Conclusion.** Le volume tend vers 375 L et passe sous 400 L à la semaine 40 ; il faut un apport d'au moins 16 L par semaine, et 18 L le stabilisent à 450 L avec 50 L de marge.
+  $$n > \frac{1}{\ln q}\,\ln\frac{s - \ell}{u_0 - \ell}$$
+
+::::
+
+**Étape 2, l'apport minimal.** Si $\ell \le u_0$, la suite descend vers $\ell$ et reste au-dessus. Si $\ell > u_0$, elle monte à partir de $u_0$. Le volume reste donc au moins égal à $s$ quand $\ell \ge s$, c'est-à-dire $b \ge s\,(1 - q)$.
+
+**Étape 3, les nombres.** $\ell = \dfrac{15}{0{,}04} = 375$ L, donc $u_n = 375 + 125 \times 0{,}96^n$ et :
+
+$$n > \frac{\ln(25 / 125)}{\ln(0{,}96)} \approx 39{,}4 \qquad b \ge 400 \times 0{,}04 = 16$$
+
+**Conclusion.** Le volume tend vers 375 L et passe sous 400 L à la semaine 40. Il faut un apport d'au moins 16 L par semaine. Avec 18 L, la cuve se stabilise à 450 L.
 
 :::
 
@@ -786,26 +1029,24 @@ LOSS_RATE = 0.04       # 1 - KEPT_FRACTION
 PUMP_MINIMUM = 400     # litres
 WEEKS_SIMULATED = 500
 
-
 def equilibrium(top_up):
     """Level where the weekly loss equals the top-up, in litres."""
     return top_up / LOSS_RATE
-
 
 def volume(week, top_up=15):
     """Volume in litres after the given number of weeks."""
     level = equilibrium(top_up)
     return level + (INITIAL_VOLUME - level) * KEPT_FRACTION**week
 
-
 ratio = (PUMP_MINIMUM - equilibrium(15)) / (INITIAL_VOLUME - equilibrium(15))
-print("u1 =", round(volume(1), 1), " u2 =", round(volume(2), 1),
-      " u39 =", round(volume(39), 1), " u40 =", round(volume(40), 1))
-print("seuil :", round(log(ratio) / log(KEPT_FRACTION), 2))
+for week in (1, 2, 39, 40):
+    print(f"u{week} = {volume(week):.1f} L".replace(".", ","))
+bound = log(ratio) / log(KEPT_FRACTION)
+print(f"seuil : {bound:.2f}".replace(".", ","))
 for top_up in (15, 16, 18):
     lowest = min(volume(week, top_up) for week in range(WEEKS_SIMULATED))
     print(f"apport {top_up} L : minimum sur {WEEKS_SIMULATED} semaines"
-          f" = {lowest:.1f} L, limite {equilibrium(top_up):.0f} L")
+          f" = {lowest:.0f} L, limite {equilibrium(top_up):.0f} L")
 ```
 
 ![Volume de la cuve semaine par semaine, de 0 à 80, en partant de 500 L : apport 15 L, il tend vers 375 L et passe sous 400 L à la semaine 40 ; apport 16 L, il tend vers 400 L ; apport 18 L, il tend vers 450 L ; ligne rouge à 400 L, minimum de la pompe](img/suites-graphe-ex3.svg)
@@ -817,13 +1058,13 @@ for top_up in (15, 16, 18):
 - **18 L (vert).** Limite $18/0{,}04 = 450$ L : 50 L de marge.
 - **Interprétation.** La panne arrive si lentement qu'on ne la voit pas venir : seule la limite permet de la prévoir.
 
-**Décision : on programme un apport de 18 L par semaine, qui stabilise la cuve à 450 L, au lieu des 15 L actuels qui la mèneraient sous le seuil de la pompe en 40 semaines.**
+**Décision : on programme un apport de 18 L par semaine, qui stabilise la cuve à 450 L. Avec 15 L, la pompe aspirerait de l'air au bout de 40 semaines.**
 
 ## Exercice 7 — Rinçage d'un bac de dégraissage (exercice pivot : traitement de surface)
 
 **Difficulté : 5/5**
 
-Avant peinture, les pièces passent dans un bac de rinçage de 200 L. Au départ, l'eau du bac contient 5 g/L de dégraissant.
+Avant la peinture, on retire la graisse des pièces avec un produit, le dégraissant, puis on les rince dans un bac de 200 L. Au départ, l'eau du bac contient 5 g/L de dégraissant.
 
 À chaque cycle, on vidange 40 L du mélange, puis on remplit avec 40 L d'eau de rinçage qui contient elle-même 0,1 g/L de dégraissant. Le bac est jugé propre sous **0,5 g/L**. On note $c_n$ la concentration après $n$ cycles, avec $c_0 = 5$.
 
@@ -858,31 +1099,40 @@ Avant peinture, les pièces passent dans un bac de rinçage de 200 L. Au départ
 
 ::: demonstration
 
-**Données.** Bac de 200 L ; $c_0 = 5$ g/L ; à chaque cycle, vidange de 40 L puis apport de 40 L à 0,1 g/L ; seuil de propreté 0,5 g/L.
+**Données.** Un bac de volume $V = 200$ L et de concentration $c_0 = 5$ g/L. À chaque cycle, on remplace $w = 40$ L par de l'eau à $e = 0{,}1$ g/L. Le seuil est $s = 0{,}5$ g/L.
 
-**On cherche.** La relation de récurrence, l'expression de $c_n$, sa limite, puis le plus petit $n$ tel que $c_n < 0{,}5$.
+**On cherche.** La relation de récurrence, l'expression de $c_n$, sa limite, puis le plus petit $n$ tel que $c_n < s$.
 
-**Raisonnement.** Démonstration directe : un bilan de masse donne la relation ; la suite auxiliaire $v_n = c_n - 0{,}1$ est géométrique ; le logarithme résout l'inéquation de seuil.
+**Raisonnement.** Démonstration directe : un bilan de masse donne la relation, l'écart à $e$ est géométrique, le logarithme résout l'inéquation.
 
-**Étape 1.** Après la vidange, le bac contient 160 L à la concentration $c_n$, soit $160\,c_n$ grammes ; l'apport ajoute $40 \times 0{,}1 = 4$ grammes, et le volume revient à 200 L. Donc :
+**Étape 1, les formules.** On note $q = 1 - \dfrac{w}{V}$ la part d'eau conservée :
 
-$$c_{n+1} = \frac{160\,c_n + 4}{200} = 0{,}8\,c_n + 0{,}02$$
+:::: calcul Du bilan de masse au nombre de cycles
+- [3] Après la vidange, il reste $(V - w)\,c_n$ grammes ; l'apport ajoute $w\,e$ grammes. On divise par $V$ :
 
-**Étape 2.** Pour tout $n$, on remplace $c_{n+1}$ :
+  $$c_{n+1} = q\,c_n + (1 - q)\,e$$
 
-$$v_{n+1} = 0{,}8\,c_n + 0{,}02 - 0{,}1 = 0{,}8\,(c_n - 0{,}1) = 0{,}8\,v_n$$
+- [4] On pose $v_n = c_n - e$ :
 
-$(v_n)$ est géométrique de raison $0{,}8$ et de premier terme $v_0 = 5 - 0{,}1 = 4{,}9$, donc $c_n = v_n + 0{,}1 = 0{,}1 + 4{,}9 \times 0{,}8^n$.
+  $$v_{n+1} = q\,c_n - q\,e = q\,v_n$$
 
-**Étape 3.** Comme $-1 < 0{,}8 < 1$, $0{,}8^n$ tend vers 0, donc $c_n$ tend vers $0{,}1$ ; et $4{,}9 \times 0{,}8^n > 0$ donne $c_n > 0{,}1$ pour tout $n$.
+- [4] La suite $(v_n)$ est géométrique, donc :
 
-**Étape 4.** $c_n < 0{,}5$ équivaut à $4{,}9 \times 0{,}8^n < 0{,}4$, soit $0{,}8^n < \dfrac{4}{49}$. La fonction $\ln$ est strictement croissante, donc l'inégalité équivaut à $n \ln 0{,}8 < \ln \dfrac{4}{49}$. Comme $\ln 0{,}8 < 0$, on divise en changeant le sens :
+  $$c_n = e + (c_0 - e)\,q^n$$
 
-$$n > \frac{\ln(4/49)}{\ln 0{,}8} \approx 11{,}23$$
+- [1] On résout $c_n < s$ ; $\ln q$ est négatif, donc le sens change :
 
-Le plus petit entier qui convient est $n = 12$.
+  $$n > \frac{1}{\ln q}\,\ln\frac{s - e}{c_0 - e}$$
 
-**Conclusion.** $c_{n+1} = 0{,}8\,c_n + 0{,}02$ et $c_n = 0{,}1 + 4{,}9 \times 0{,}8^n$ ; la concentration tend vers 0,1 g/L sans l'atteindre ; le bac est propre après 12 cycles, qui consomment 480 L d'eau de rinçage.
+::::
+
+**Étape 2, la limite.** Comme $0 < q < 1$, $q^n$ tend vers 0, donc $c_n$ tend vers $e$. Et $(c_0 - e)\,q^n$ est positif : $c_n$ reste au-dessus de $e$.
+
+**Étape 3, les nombres.** $q = 1 - \dfrac{40}{200} = 0{,}8$, donc $c_{n+1} = 0{,}8\,c_n + 0{,}02$ et :
+
+$$c_n = 0{,}1 + 4{,}9 \times 0{,}8^n \qquad n > \frac{\ln(0{,}4 / 4{,}9)}{\ln(0{,}8)} \approx 11{,}23$$
+
+**Conclusion.** La concentration tend vers 0,1 g/L sans l'atteindre. Le bac est propre après 12 cycles, qui consomment 480 L d'eau de rinçage.
 
 :::
 
@@ -893,9 +1143,12 @@ n = 0
 while c >= 0.5:
     c = 0.8 * c + 0.02
     n += 1
-print(f"propre après {n} cycles : c = {c:.3f} g/L, eau utilisée {40 * n} L")
-print(f"seuil par le logarithme : n > {log(0.4 / 4.9) / log(0.8):.2f}")
-print(f"formule au cycle 12 : {0.1 + 4.9 * 0.8 ** 12:.3f} g/L")
+texte = f"propre après {n} cycles : c = {c:.3f} g/L, eau utilisée {40 * n} L"
+print(texte.replace(".", ","))
+texte = f"seuil par le logarithme : n > {log(0.4 / 4.9) / log(0.8):.2f}"
+print(texte.replace(".", ","))
+texte = f"formule au cycle 12 : {0.1 + 4.9 * 0.8 ** 12:.3f} g/L"
+print(texte.replace(".", ","))
 ```
 
 ![Les concentrations c(n) de 0 à 14 cycles : 5 g/L au départ, puis une baisse rapide ; c(12) ≈ 0,44 g/L est le premier point sous la ligne du seuil de 0,5 g/L ; les points s'approchent de la limite de 0,1 g/L](img/suites-rincage-graphe.svg)
@@ -911,18 +1164,42 @@ print(f"formule au cycle 12 : {0.1 + 4.9 * 0.8 ** 12:.3f} g/L")
 
 # Ce qu'il faut retenir
 
-- Suite arithmétique : on ajoute $r$ à chaque étape :
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Inès affirme : « Une baisse de 10 % par an, répétée dix ans, fait tomber la valeur à zéro. » Vrai ou faux ? Calculez ce qu'il reste.
+2. Une suite arithmétique vérifie $u_0 = 7$ et $r = 4$. Calculez $u_{10}$, puis la somme $u_0 + \dots + u_{10}$.
+3. Donnez la limite de $5 \times 0{,}3^n$ et celle de $2 \times 1{,}5^n$.
+4. Une réserve perd 20 % par jour et reçoit 30 L par jour.
+   - **Question a.** Écrivez la relation entre $u_{n+1}$ et $u_n$.
+   - **Question b.** Vers quel niveau tend-elle ?
+5. Cette question vient du cours sur la dérivation. Quelle est la dérivée de $f(x) = 3x^2 + 5$ ?
+
+**Solution**
+
+1. **Faux : il reste environ 35 %.** On multiplie dix fois par 0,9, et $0{,}9^{10} \approx 0{,}349$. À revoir : [Multiplier toujours par le même nombre](#multiplier-toujours-par-le-meme-nombre-la-suite-geometrique).
+2. **$u_{10} = 47$ et la somme vaut 297.** Il y a 11 termes : $\frac{11 \times (7 + 47)}{2} = 297$. À revoir : [Sommes de termes](#sommes-de-termes).
+3. **0 et $+\infty$.** On compare la raison à 1. À revoir : [Limites](#limites).
+4. **La réserve se stabilise.** À revoir : [Limites](#limites).
+   - **Réponse a.** $u_{n+1} = 0{,}8\,u_n + 30$.
+   - **Réponse b.** $\ell = \frac{30}{1 - 0{,}8} = 150$ L.
+5. **$f'(x) = 6x$.** La constante 5 disparaît. À revoir : [dérivation](derivation-vitesse.md).
+
+## L'essentiel
+
+- Suite arithmétique, on ajoute $r$ à chaque étape :
   - $\boldsymbol{u_n = u_0 + n\,r}$
-  - $\boldsymbol{S = \dfrac{n\,(u_0 + u_{n-1})}{2}}$
-- Suite géométrique : on multiplie par $q$ à chaque étape :
+  - $\boldsymbol{S = \dfrac{n\,(u_0 + u_{n-1})}{2}}$ pour $n$ termes
+- Suite géométrique, on multiplie par $q$ à chaque étape :
   - $\boldsymbol{u_n = u_0 \times q^n}$
-  - $\boldsymbol{S = u_0 \times \dfrac{1 - q^n}{1 - q}}$
-- Limites d'une suite géométrique :
-  - $\boldsymbol{q^n \to 0 \text{ si } -1 < q < 1}$
-  - $\boldsymbol{q^n \to +\infty \text{ si } q > 1}$
-- Perte en pourcentage plus apport fixe : niveau d'équilibre
+  - $\boldsymbol{S = u_0 \times \dfrac{1 - q^n}{1 - q}}$ pour $n$ termes
+- La limite de $q^n$ dépend de $q$ :
+  - 0 si $\boldsymbol{-1 < q < 1}$
+  - $+\infty$ si $\boldsymbol{q > 1}$
+- Perte en pourcentage et apport fixe, le niveau d'équilibre :
   - $\boldsymbol{\ell = \dfrac{b}{1 - q}}$
-- Image mentale : l'escalier aux marches égales, et l'escalier aux marches proportionnelles à la hauteur.
+- Image mentale : l'escalier. Marches égales, on ajoute ; marches qui grandissent ou rapetissent avec la hauteur, on multiplie.
 
 # Récapitulatif / antisèche
 
@@ -940,9 +1217,15 @@ print(f"formule au cycle 12 : {0.1 + 4.9 * 0.8 ** 12:.3f} g/L")
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Programme de spécialité mathématiques de première générale*, 2019](https://eduscol.education.gouv.fr/sites/default/files/document/spe632annexe1063168pdf-84156.pdf) : démonstrations au programme sur le terme général et les sommes.
+- [Arnaud Bodin, Niels Borne et Laura Desideri, *Les suites*, Exo7](https://exo7.emath.fr/cours/ch_suites.pdf) : preuves « La limite de qⁿ » et « Le niveau d'équilibre ».
+
+## Vidéos et liens
+
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer la limite d'une suite avec les opérations](https://youtu.be/v7hD6s3thp8)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer une limite par encadrement](https://youtu.be/OdzYjz_vQbw)
 - [YouTube — suites arithmétiques et géométriques](https://www.youtube.com/results?search_query=suites+arithm%C3%A9tiques+g%C3%A9om%C3%A9triques+cours)
-- [YouTube — limites de suites, terminale](https://www.youtube.com/results?search_query=limites+de+suites+terminale+cours)
 - [YouTube — algorithme de seuil, suites](https://www.youtube.com/results?search_query=algorithme+de+seuil+suite+python)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

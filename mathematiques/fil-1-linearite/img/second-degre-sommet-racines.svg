@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">1. f(x) = x² − 4x + 3 = (x − 2)² − 1 : sommet S(2 ; −1) sur l'axe de symétrie x = 2, racines 1 et 3 placées symétriquement. 2. Trois paraboles de même forme : x² − 4x + 3 (Δ = 4, deux racines 1 et 3), x² − 4x + 4 (Δ = 0, une racine 2), x² − 4x + 5 (Δ = −4, aucune racine)</title>
+<title id="t">1. f(x) = x² − 4x + 3 = (x − 2)² − 1 : sommet S(2 ; −1) sur l'axe de symétrie x = 2, racines 1 et 3 placées symétriquement. 2. Trois paraboles de même forme : x² − 4x + 3 (deux racines, 1 et 3), x² − 4x + 4 (une racine 2), x² − 4x + 5 (aucune racine)</title>
 <rect x="1" y="1" width="918" height="458" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/></marker><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="av" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker><marker id="ag2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#6b7280" stroke-width="2"/></pattern></defs>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">1. Le sommet, au milieu des racines</text>
@@ -34,9 +34,9 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="152.0" y="286.6666666666667" font-size="13" fill="#059669" text-anchor="end" font-weight="bold">x₁ = 1</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="308.0" y="286.6666666666667" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">x₂ = 3</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230.0" y="82.0" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="bold">axe x = 2</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="400" font-size="14" fill="#374151" text-anchor="middle">α = −b/(2a) = 4/2 = 2 ; β = f(2) = −1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="400" font-size="14" fill="#374151" text-anchor="middle">(x − 2)² ≥ 0 : le minimum −1 est atteint en 2.</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="418" font-size="14" fill="#374151" text-anchor="middle">f(0) = f(4) = 3 : la courbe est symétrique.</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Le discriminant, vu sur la courbe</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="34" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">2. Deux points sur l'axe, un seul ou aucun</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="54" font-size="14" fill="#374151" text-anchor="middle">même forme, monté de 1 à chaque fois</text>
 <line x1="516.0" y1="266.7" x2="874.0" y2="266.7" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="554.0" y1="364.0" x2="554.0" y2="68.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
@@ -63,9 +63,9 @@
 <circle cx="758.0" cy="266.7" r="5" fill="#2563eb"/>
 <circle cx="690.0" cy="266.7" r="6" fill="#7c3aed"/>
 <circle cx="690.0" cy="220.0" r="5" fill="#ea580c"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="857.2" y="60.533333333333246" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">Δ = 4</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="834.0" y="84.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">Δ = 0</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="208.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">Δ = −4</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="400" font-size="14" fill="#374151" text-anchor="middle">Δ > 0 : deux points sur l'axe ; Δ = 0 : le sommet</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="418" font-size="14" fill="#374151" text-anchor="middle">touche l'axe ; Δ &lt; 0 : la courbe reste au-dessus.</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="857.2" y="60.533333333333246" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">2 points</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="834.0" y="84.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">1 point</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690.0" y="208.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">0 point</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="400" font-size="14" fill="#374151" text-anchor="middle">Selon sa hauteur, la même parabole coupe l'axe,</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="418" font-size="14" fill="#374151" text-anchor="middle">le touche en son sommet, ou reste au-dessus.</text>
 </svg>

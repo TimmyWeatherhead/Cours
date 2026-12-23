@@ -5,17 +5,34 @@ niveau: intermediaire
 classe: Première
 filiere: [lycée]
 tags: [premiere, second degré, forme canonique, forme factorisée, discriminant, somme et produit des racines, signe, inéquation, profil parabolique]
+metiers: [Méthodes, Conception mécanique et calcul]
 ordre: 3
 resume: Une fonction polynôme du second degré s'écrit sous forme développée, canonique ou factorisée ; chaque écriture répond à une question. Le discriminant donne les racines, leur somme et leur produit les contrôlent, le signe résout les inéquations, jusqu'au profil parabolique d'un carter découpé au laser.
 ---
 
-> **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [Fonctions de référence et second degré](fonctions-reference-second-degre.md) · **Sert à** : [La dérivation](derivation-vitesse.md), [Polynômes et racines complexes](../fil-3-trigonometrie/polynomes-racines-complexes.md) (terminale, maths expertes), [Polynômes d'interpolation et d'ajustement](../fil-5-algorithmique/polynomes-interpolation-ajustement.md) (BAC+1)
+> **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [Fonctions de référence et second degré](fonctions-reference-second-degre.md) · **Sert à** : [La dérivation](derivation-vitesse.md), [Polynômes et racines complexes](../fil-3-trigonometrie/polynomes-racines-complexes.md) (Terminale, mathématiques expertes), [Polynômes d'interpolation et d'ajustement](../fil-5-algorithmique/polynomes-interpolation-ajustement.md) (BAC+1)
 
 > **Programme officiel** · Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) · Algèbre, « Équations, fonctions polynômes du second degré » : « Fonction polynôme du second degré donnée sous forme factorisée. Racines, signe, expression de la somme et du produit des racines. Forme canonique d'une fonction polynôme du second degré. Discriminant. Factorisation éventuelle. Résolution d'une équation du second degré. Signe. » ; capacités attendues : étudier le signe d'une forme factorisée, déterminer les fonctions polynômes du second degré s'annulant en deux nombres réels distincts, factoriser « en diversifiant les stratégies », choisir une forme adaptée « (développée réduite, canonique, factorisée) » ; démonstration : « Résolution de l'équation du second degré » · le signe de ax + b est un rappel de seconde ; deux nombres de somme s et de produit p sont un approfondissement possible
+
+**À la fin de ce cours, vous saurez :**
+
+- choisir l'écriture qui répond à la question : développée, canonique ou factorisée (exercices 4 et 6) ;
+- résoudre une équation du second degré avec le discriminant (exercices 2, 3 et 5) ;
+- contrôler des racines avec leur somme et leur produit (exercices 1, 2 et 3) ;
+- résoudre une inéquation avec le signe (exercices 1, 4 et 6) ;
+- trouver un maximum dans une situation réelle (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
 ## Le premier degré : une racine, un changement de signe
+
+Un ballon monte, s'arrête un instant, puis redescend. À quelle hauteur monte-t-il ? Où retombe-t-il ? Passe-t-il au-dessus du filet ? Sa trajectoire est une parabole, et une seule fonction du second degré répond à ces trois questions. Il faut seulement l'écrire de la bonne façon.
 
 Avant le second degré, on reprend le premier. Une fonction affine $g(x) = ax + b$, avec $a \neq 0$, a pour courbe une droite. Elle s'annule en un seul nombre, sa **racine** :
 
@@ -127,14 +144,36 @@ Avec la forme factorisée, on fait un tableau de signes.
 
 ## La forme canonique
 
-On part de la forme développée $f(x) = ax^2 + bx + c$ et on fait apparaître un carré, comme dans l'identité remarquable $(x + k)^2 = x^2 + 2kx + k^2$.
+La forme canonique fait apparaître un seul carré :
+
+$$f(x) = a(x - \alpha)^2 + \beta$$
+
+- $a$ : le coefficient de $x^2$ dans la forme développée $ax^2 + bx + c$, avec $a \neq 0$ ;
+- $\alpha$ (« alpha ») : l'abscisse du sommet ;
+- $\beta$ (« bêta ») : l'ordonnée du sommet.
+
+Ces deux nombres se calculent avec $a$, $b$ et $c$ :
+
+$$\alpha = -\frac{b}{2a} \qquad \beta = f(\alpha)$$
+
+Par exemple, pour $f(x) = x^2 - 6x + 11$, on a $\alpha = 3$ et $\beta = f(3) = 2$, donc $f(x) = (x - 3)^2 + 2$.
+
+::: demonstration De la forme développée à la forme canonique
+
+**Données.** Trois réels $a$, $b$, $c$ avec $a \neq 0$, et $f(x) = ax^2 + bx + c$.
+
+**On cherche.** L'écriture $a(x - \alpha)^2 + \beta$ et la valeur extrême de $f$.
+
+**Raisonnement.** Démonstration directe : on fait apparaître le début de l'identité remarquable $(x + k)^2 = x^2 + 2kx + k^2$.
+
+**Étape 1, faire apparaître un carré.** On choisit $k = \dfrac{b}{2a}$ :
 
 :::: calcul De la forme développée à la forme canonique
 - [3] On met $a$ en facteur dans les deux premiers termes, ce qui est possible car $a \neq 0$ :
 
   $$f(x) = a\left(x^2 + \frac{b}{a}\,x\right) + c$$
 
-- [4] L'identité remarquable avec $k = \dfrac{b}{2a}$ donne le début du carré :
+- [4] L'identité remarquable donne le début du carré :
 
   $$\left(x + \frac{b}{2a}\right)^2 = x^2 + \frac{b}{a}\,x + \frac{b^2}{4a^2}$$
 
@@ -146,23 +185,21 @@ On part de la forme développée $f(x) = ax^2 + bx + c$ et on fait apparaître u
 
   $$f(x) = a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2}{4a} + c$$
 
-- [4] On réduit au même dénominateur $4a$ :
-
-  $$-\frac{b^2}{4a} + c = -\frac{b^2 - 4ac}{4a}$$
-
-- [1] Forme canonique :
+- [1] On réduit au même dénominateur $4a$ :
 
   $$f(x) = a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2 - 4ac}{4a}$$
 
 ::::
 
-On l'écrit $f(x) = a(x - \alpha)^2 + \beta$, avec les coordonnées du sommet :
+**Étape 2, lire le sommet.** On reconnaît $\alpha = -\dfrac{b}{2a}$ et $\beta = -\dfrac{b^2 - 4ac}{4a}$. En $x = \alpha$, le carré est nul, donc $f(\alpha) = \beta$.
 
-$$\alpha = -\frac{b}{2a}$$
+**Étape 3, la valeur extrême.** Un carré est positif ou nul. Si $a > 0$, alors $f(x) \ge \beta$ : $\beta$ est le minimum. Si $a < 0$, alors $f(x) \le \beta$ : $\beta$ est le maximum.
 
-$$\beta = f(\alpha)$$
+**Conclusion.** Toute fonction polynôme du second degré s'écrit $a(x - \alpha)^2 + \beta$, avec $\alpha = -\dfrac{b}{2a}$ et $\beta = f(\alpha)$.
 
-Si $a > 0$, le carré $(x - \alpha)^2 \ge 0$ donne $f(x) \ge \beta$ : $\beta$ est le **minimum**. Si $a < 0$, c'est le **maximum**. La droite $x = \alpha$ est l'axe de symétrie.
+**Source.** [Tatiana Labopin-Richard, *Rappels sur les trinômes*, université de Toulouse, 2014, partie « Étude des racines de P »](https://perso.math.univ-toulouse.fr/tlabopin/files/2014/01/Trin%C3%B4me2.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -172,7 +209,7 @@ Si $a > 0$, le carré $(x - \alpha)^2 \ge 0$ donne $f(x) \ge \beta$ : $\beta$ es
   $$\alpha = -\frac{-2}{2 \times 1} = 1 \qquad \beta = f(1) = 1 - 2 - 3 = -4$$
 
 - **Résultat.** $f(x) = (x - 1)^2 - 4$ : sommet $S(1 \,;\, -4)$, minimum car $a = 1 > 0$.
-- **Interprétation.** La parabole $y = x^2$ est décalée de 1 vers la droite et de 4 vers le bas : c'est le point violet du dessin.
+- **Interprétation.** La parabole $y = x^2$ est décalée de 1 vers la droite et de 4 vers le bas : c'est le point violet du premier dessin.
 
 ## Le discriminant et les racines
 
@@ -180,9 +217,16 @@ Le nombre $b^2 - 4ac$ est apparu tout seul dans la forme canonique. On l'appelle
 
 $$\Delta = b^2 - 4ac$$
 
-Avec lui, $\beta = -\dfrac{\Delta}{4a}$ et l'équation $f(x) = 0$ se résout dans tous les cas. C'est la démonstration demandée par le programme.
+Avec lui, $\beta = -\dfrac{\Delta}{4a}$ et l'équation $f(x) = 0$ se résout dans tous les cas. Si $\Delta > 0$, elle a deux solutions :
 
-::: demonstration
+$$x_1 = \frac{-b - \sqrt{\Delta}}{2a} \qquad x_2 = \frac{-b + \sqrt{\Delta}}{2a}$$
+
+- $\Delta$ (« delta ») : le discriminant, qui compte les racines ;
+- $x_1$, $x_2$ : les racines, là où la parabole coupe l'axe.
+
+Si $\Delta = 0$, il y a une seule solution, $-\dfrac{b}{2a}$. Si $\Delta < 0$, il n'y en a aucune. C'est la démonstration demandée par le programme.
+
+::: demonstration Résoudre l'équation du second degré
 
 **Données.** Trois réels $a$, $b$, $c$ avec $a \neq 0$, la fonction $f(x) = ax^2 + bx + c$ et $\Delta = b^2 - 4ac$.
 
@@ -227,11 +271,12 @@ $$x = \frac{-b + \sqrt{\Delta}}{2a} \quad \text{ou} \quad x = \frac{-b - \sqrt{\
 
 **Conclusion.** Si $\Delta < 0$, l'équation $ax^2 + bx + c = 0$ n'a pas de solution réelle ; si $\Delta = 0$, elle a une solution $x_0 = -\dfrac{b}{2a}$ ; si $\Delta > 0$, elle a deux solutions $x_1 = \dfrac{-b - \sqrt{\Delta}}{2a}$ et $x_2 = \dfrac{-b + \sqrt{\Delta}}{2a}$.
 
+**Source.** [Tatiana Labopin-Richard, *Rappels sur les trinômes*, université de Toulouse, 2014, partie « Étude des racines de P »](https://perso.math.univ-toulouse.fr/tlabopin/files/2014/01/Trin%C3%B4me2.pdf)
+
 :::
 
 ```python run
 import math
-
 
 def solve(a, b, c):
     delta = b**2 - 4 * a * c
@@ -242,10 +287,8 @@ def solve(a, b, c):
     root = math.sqrt(delta)
     return delta, [(-b - root) / (2 * a), (-b + root) / (2 * a)]
 
-
 def fr(value):
     return f"{round(value, 3):g}".replace(".", ",")
-
 
 for a, b, c in [(1, -2, -3), (1, -2, 1), (1, -2, 2)]:
     delta, roots = solve(a, b, c)
@@ -273,35 +316,67 @@ Le programme affiche $\Delta = 16$ et les racines $-1$ et $3$, puis $\Delta = 0$
 
 ## La forme factorisée, la somme et le produit des racines
 
-Si $\Delta > 0$, la démonstration donne aussi la **forme factorisée** :
+Si $\Delta > 0$, $f(x)$ s'écrit comme un produit :
 
 $$f(x) = a(x - x_1)(x - x_2)$$
 
-Si $\Delta = 0$, $f(x) = a(x - x_0)^2$. Si $\Delta < 0$, $f(x)$ ne se factorise pas en facteurs du premier degré. Inversement, les fonctions polynômes du second degré qui s'annulent en deux réels distincts $x_1$ et $x_2$ sont exactement les fonctions $x \mapsto a(x - x_1)(x - x_2)$, avec $a \neq 0$.
+Les racines $x_1$ et $x_2$ sont liées aux coefficients $a$, $b$, $c$ :
 
-En développant la forme factorisée, on lit la **somme** et le **produit** des racines sur les coefficients.
+$$x_1 + x_2 = -\frac{b}{a} \qquad x_1 x_2 = \frac{c}{a}$$
+
+Par exemple, $2x^2 - 10x + 12$ a pour racines 2 et 3 : leur somme vaut $\dfrac{10}{2} = 5$, leur produit $\dfrac{12}{2} = 6$.
+
+Si $\Delta = 0$, $f(x) = a(x - x_0)^2$. Si $\Delta < 0$, $f(x)$ ne se factorise pas en facteurs du premier degré.
+
+::: demonstration La factorisation, puis la somme et le produit
+
+**Données.** $f(x) = ax^2 + bx + c$, avec $a \neq 0$ et $\Delta > 0$. Ses racines sont $x_1$ et $x_2$.
+
+**On cherche.** La forme factorisée de $f$, puis la somme et le produit des racines.
+
+**Raisonnement.** Démonstration directe : on développe le produit $a(x - x_1)(x - x_2)$ et on compare les coefficients.
+
+**Étape 1, la somme et le produit.** On utilise les formules des racines :
 
 :::: calcul Somme et produit des racines
-- [3] On développe le produit des deux facteurs :
+- [3] Dans la somme, les deux racines carrées se compensent :
 
-  $$(x - x_1)(x - x_2) = x^2 - x_2\,x - x_1\,x + x_1 x_2$$
+  $$x_1 + x_2 = \frac{-b - \sqrt{\Delta} - b + \sqrt{\Delta}}{2a} = -\frac{b}{a}$$
 
-- [4] On regroupe les deux termes en $x$ :
+- [4] Dans le produit, on reconnaît $(A - B)(A + B) = A^2 - B^2$ :
 
-  $$(x - x_1)(x - x_2) = x^2 - (x_1 + x_2)\,x + x_1 x_2$$
+  $$x_1 x_2 = \frac{(-b - \sqrt{\Delta})(-b + \sqrt{\Delta})}{4a^2} = \frac{b^2 - \Delta}{4a^2}$$
 
-- [3] On multiplie par $a$ et on compare à $ax^2 + bx + c$, coefficient par coefficient :
+- [1] On remplace $\Delta$ par $b^2 - 4ac$ :
 
-  $$b = -a(x_1 + x_2) \qquad c = a\,x_1 x_2$$
-
-- [4] On divise chaque égalité par $a$, qui n'est pas nul.
-- [1] Somme et produit des racines :
-
-  $$x_1 + x_2 = -\frac{b}{a} \qquad x_1 x_2 = \frac{c}{a}$$
+  $$x_1 x_2 = \frac{4ac}{4a^2} = \frac{c}{a}$$
 
 ::::
 
-Ces deux formules servent à **factoriser vite** : si l'on repère une racine évidente $x_1$, le produit donne l'autre, $x_2 = \dfrac{c}{a\,x_1}$ quand $x_1 \neq 0$. Elles servent aussi à **contrôler** des racines calculées avec $\Delta$.
+**Étape 2, la forme factorisée.** On développe le produit et on remplace la somme et le produit :
+
+:::: calcul Retour à la forme développée
+- [3] On regroupe les termes en $x$ :
+
+  $$(x - x_1)(x - x_2) = x^2 - (x_1 + x_2)\,x + x_1 x_2$$
+
+- [4] On remplace la somme et le produit :
+
+  $$(x - x_1)(x - x_2) = x^2 + \frac{b}{a}\,x + \frac{c}{a}$$
+
+- [1] On multiplie par $a$ :
+
+  $$a(x - x_1)(x - x_2) = ax^2 + bx + c = f(x)$$
+
+::::
+
+**Conclusion.** Si $\Delta > 0$, $f(x) = a(x - x_1)(x - x_2)$, avec $x_1 + x_2 = -\dfrac{b}{a}$ et $x_1 x_2 = \dfrac{c}{a}$.
+
+**Source.** [Hervé Hocquard, *Polynômes du second degré*, université de Bordeaux, 2015, partie « Liens entre coefficients et racines »](https://www.labri.fr/perso/hocquard/Files/CoursL1/seconddegre1516.pdf)
+
+:::
+
+Ces deux formules servent à **factoriser vite**. Si l'on repère une racine évidente $x_1$, le produit donne l'autre : $x_2 = \dfrac{c}{a\,x_1}$ quand $x_1 \neq 0$. Elles servent aussi à **contrôler** des racines calculées avec $\Delta$.
 
 **Ce que cela représente.**
 
@@ -317,7 +392,45 @@ Ces deux formules servent à **factoriser vite** : si l'on repère une racine é
 
 ## Approfondissement : deux nombres de somme s et de produit p
 
-Le calcul précédent dit aussi : deux nombres $u$ et $v$ de somme $s$ et de produit $p$ sont les racines de $x^2 - sx + p$, car $(x - u)(x - v) = x^2 - sx + p$.
+Deux nombres $u$ et $v$ ont pour somme $s$ et pour produit $p$. Ce sont les solutions de l'équation :
+
+$$x^2 - s\,x + p = 0$$
+
+- $s$ : la somme $u + v$ ;
+- $p$ : le produit $u\,v$.
+
+Par exemple, deux nombres de somme 9 et de produit 20 sont les solutions de $x^2 - 9x + 20 = 0$ : ce sont 4 et 5.
+
+::: demonstration De la somme et du produit à l'équation
+
+**Données.** Deux réels $u$ et $v$, avec $u + v = s$ et $u\,v = p$.
+
+**On cherche.** Une équation dont $u$ et $v$ sont les seules solutions.
+
+**Raisonnement.** Démonstration directe : on construit le produit qui s'annule en $u$ et en $v$.
+
+:::: calcul Développer (x − u)(x − v)
+- [3] On développe par double distributivité :
+
+  $$(x - u)(x - v) = x^2 - v\,x - u\,x + u\,v$$
+
+- [4] On regroupe les termes en $x$ :
+
+  $$(x - u)(x - v) = x^2 - (u + v)\,x + u\,v$$
+
+- [1] On remplace la somme et le produit :
+
+  $$(x - u)(x - v) = x^2 - s\,x + p$$
+
+::::
+
+Un produit est nul si et seulement si un de ses facteurs est nul : le membre de gauche s'annule pour $x = u$ ou $x = v$, et seulement là.
+
+**Conclusion.** Les nombres $u$ et $v$ sont les solutions de $x^2 - s\,x + p = 0$.
+
+**Source.** [Hervé Hocquard, *Polynômes du second degré*, université de Bordeaux, 2015, partie « Liens entre coefficients et racines »](https://www.labri.fr/perso/hocquard/Files/CoursL1/seconddegre1516.pdf)
+
+:::
 
 **Ce que cela représente.**
 
@@ -334,13 +447,46 @@ Le calcul précédent dit aussi : deux nombres $u$ et $v$ de somme $s$ et de pro
 
 ## Le signe d'une fonction polynôme du second degré
 
-La forme canonique donne le signe dans les trois cas. On écrit $f(x) = a\left[(x - \alpha)^2 - \dfrac{\Delta}{4a^2}\right]$ :
+**La règle.** $f(x)$ a le signe de $a$, sauf entre les racines quand il y en a deux.
 
-- **Si $\Delta < 0$.** Le crochet est une somme de deux nombres, l'un positif ou nul, l'autre strictement positif : il est strictement positif, et $f(x)$ a le signe de $a$ pour tout $x$.
-- **Si $\Delta = 0$.** $f(x) = a(x - x_0)^2$ a le signe de $a$ et s'annule seulement en $x_0$.
-- **Si $\Delta > 0$.** $f(x) = a(x - x_1)(x - x_2)$ : le tableau de signes des deux facteurs du premier degré donne le signe de $a$ à l'extérieur des racines et le signe contraire entre elles.
+Par exemple, $x^2 - 4$ a pour racines $-2$ et $2$ : il est négatif entre $-2$ et $2$, positif ailleurs.
 
-On retient : **$f(x)$ a le signe de $a$, sauf entre les racines.**
+::: demonstration Le signe dans les trois cas
+
+**Données.** $f(x) = ax^2 + bx + c$, avec $a \neq 0$, de discriminant $\Delta$.
+
+**On cherche.** Le signe de $f(x)$ selon $x$.
+
+**Raisonnement.** Raisonnement par disjonction de cas : $\Delta < 0$, $\Delta = 0$ et $\Delta > 0$ couvrent tous les cas.
+
+**Étape 1, mettre $a$ en facteur.** On part de la forme canonique :
+
+:::: calcul La forme canonique, avec a en facteur
+- [3] On écrit $\beta$ avec le discriminant :
+
+  $$f(x) = a(x - \alpha)^2 - \frac{\Delta}{4a}$$
+
+- [4] On met $a$ en facteur dans le second terme :
+
+  $$\frac{\Delta}{4a} = a \times \frac{\Delta}{4a^2}$$
+
+- [1] On obtient :
+
+  $$f(x) = a\left[(x - \alpha)^2 - \frac{\Delta}{4a^2}\right]$$
+
+::::
+
+**Étape 2, cas $\Delta < 0$.** Le nombre $-\dfrac{\Delta}{4a^2}$ est strictement positif. Le crochet l'est donc aussi, et $f(x)$ a le signe de $a$ pour tout $x$.
+
+**Étape 3, cas $\Delta = 0$.** $f(x) = a(x - \alpha)^2$ a le signe de $a$ et s'annule seulement en $\alpha$.
+
+**Étape 4, cas $\Delta > 0$.** $f(x) = a(x - x_1)(x - x_2)$. À l'extérieur des racines, les deux facteurs ont le même signe : leur produit est positif. Entre les racines, ils sont de signes contraires : leur produit est négatif.
+
+**Conclusion.** $f(x)$ a le signe de $a$, sauf entre les racines, quand il y en a deux, où il a le signe contraire.
+
+**Source.** [Tatiana Labopin-Richard, *Rappels sur les trinômes*, université de Toulouse, 2014, partie « Étude du signe de P »](https://perso.math.univ-toulouse.fr/tlabopin/files/2014/01/Trin%C3%B4me2.pdf)
+
+:::
 
 | $x$ | $-\infty$ | | $x_1$ | | $x_2$ | | $+\infty$ |
 |---|---|---|---|---|---|---|---|
@@ -353,7 +499,7 @@ On retient : **$f(x)$ a le signe de $a$, sauf entre les racines.**
 - **Résultat.** $x^2 - 2x - 3 < 0$ pour $-1 < x < 3$ et $x^2 - 2x - 3 > 0$ hors de $[-1 \,;\, 3]$ ; pour $-x^2 + 2x + 3$, c'est l'inverse.
 - **Interprétation.** La partie orange, sous l'axe, est toujours entre les racines quand $a > 0$, et à l'extérieur quand $a < 0$.
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $a$, $b$, $c$ | coefficients de la forme développée, $a \neq 0$ | $-0{,}02$, $1{,}6$ et $0$ pour le profil du carter (exercice 6) |
 | $\alpha$, $\beta$ | coordonnées du sommet, $\alpha = -\frac{b}{2a}$, $\beta = f(\alpha)$ | flèche de 32 mm de l'arche, en $x = 40$ mm |
@@ -372,7 +518,7 @@ flowchart TB
     N --> B["BUT : équation<br/>caractéristique"]
 ```
 
-En seconde, le chapitre [Fonctions de référence et second degré](fonctions-reference-second-degre.md) a montré l'allure de la parabole, son sommet et le rôle de $\Delta$, en vérifiant des formes données par développement. Ce cours démontre ces formes : il les **construit** à partir de la forme développée, et y ajoute la somme et le produit des racines et le signe.
+En seconde, le chapitre [Fonctions de référence et second degré](fonctions-reference-second-degre.md) a montré l'allure de la parabole, son sommet et ses racines, en vérifiant des formes données par développement. Ce cours démontre ces formes : il les **construit** à partir de la forme développée, et y ajoute la somme et le produit des racines et le signe.
 
 Le chapitre suivant, [La dérivation](derivation-vitesse.md), retrouve le sommet comme le point où la pente s'annule, $f'(\alpha) = 0$, pour toutes les courbes. En terminale, la factorisation par $(x - x_1)$ s'étend aux polynômes de degré quelconque. Au BUT, les [équations différentielles](equations-differentielles.md) d'un système masse-ressort passent par une équation du second degré, dont $\Delta$ décide si la pièce oscille.
 
@@ -436,11 +582,35 @@ Deux nombres de somme 8 et de produit 12 : 2 et 6. Donc $x^2 - 8x + 12 = (x - 2)
 
 # Pièges classiques
 
-> **Piège classique** : se tromper de signe dans la forme canonique. Avec $\alpha = 1$, on écrit $(x - 1)^2$, pas $(x + 1)^2$. Contre-exemple en $x = 2$ : $f(2) = 4 - 4 - 3 = -3$ et $(2 - 1)^2 - 4 = -3$, mais $(2 + 1)^2 - 4 = 5$. Toujours contrôler la forme trouvée en remplaçant $x$ par une valeur.
+> **Piège classique** : se tromper de signe dans la forme canonique.
+>
+> - **Copie fautive.** « $\alpha = 1$, donc $f(x) = (x + 1)^2 - 4$. »
+> - **Diagnostic.** En $x = 2$, $x^2 - 2x - 3$ vaut $-3$, mais $(2 + 1)^2 - 4 = 5$.
+> - **Correction.** On écrit $(x - \alpha)^2$, donc $(x - 1)^2 - 4$. En $x = 2$, on trouve bien $-3$.
 
-> **Piège n°2** : oublier le coefficient $a$ dans la forme factorisée. $2x^2 - 12x + 10$ a pour racines 1 et 5, mais vaut $2(x - 1)(x - 5)$, pas $(x - 1)(x - 5)$. En $x = 0$, le premier vaut 10 et le second 5. Contrôle : le coefficient de $x^2$ doit être le même dans les deux écritures.
+> **Piège n°2** : oublier le coefficient $a$ dans la forme factorisée.
+>
+> - **Copie fautive.** « $2x^2 - 12x + 10$ a pour racines 1 et 5, donc il vaut $(x - 1)(x - 5)$. »
+> - **Diagnostic.** En $x = 0$, le premier vaut 10 et le second 5.
+> - **Correction.** $2(x - 1)(x - 5)$ : le coefficient de $x^2$ est le même dans les deux écritures.
 
-> **Piège n°3** : appliquer « positif entre les racines » sans regarder le signe de $a$. Pour $-x^2 + 4x - 3$, de racines 1 et 3, on a $a = -1 < 0$ : le polynôme est **positif** entre les racines. Contrôle en $x = 2$ : $-4 + 8 - 3 = 1 > 0$. Et multiplier une inéquation par un nombre négatif en change le sens.
+> **Piège n°3** : dire « négatif entre les racines » sans regarder $a$.
+>
+> - **Copie fautive.** « $-x^2 + 4x - 3$ a pour racines 1 et 3, donc il est négatif entre 1 et 3. »
+> - **Diagnostic.** En $x = 2$, il vaut $-4 + 8 - 3 = 1$, positif.
+> - **Correction.** Entre les racines, le signe est le contraire de celui de $a$. Ici $a = -1$ : le signe est positif.
+
+> **Piège n°4** : perdre un signe dans le discriminant.
+>
+> - **Copie fautive.** « Pour $x^2 - 2x - 3$, $\Delta = -2^2 - 4 \times 3 = -16$. »
+> - **Diagnostic.** Le carré porte sur $b = -2$ en entier, et $c = -3$ est négatif.
+> - **Correction.** $\Delta = (-2)^2 - 4 \times 1 \times (-3) = 4 + 12 = 16$.
+
+> **Piège n°5** : garder le sens d'une inégalité multipliée par un nombre négatif.
+>
+> - **Copie fautive.** « $-x^2 + 4 \ge 0$, donc $x^2 - 4 \ge 0$. »
+> - **Diagnostic.** En $x = 3$, la seconde est vraie, car $5 \ge 0$, et la première est fausse, car $-5 < 0$.
+> - **Correction.** Multiplier par $-1$ change le sens : $x^2 - 4 \le 0$, donc $-2 \le x \le 2$.
 
 # Exercices corrigés
 
@@ -524,21 +694,19 @@ Soit $f(x) = (2x - 6)(4 - x)$ pour tout réel $x$.
 def f(x):
     return (2 * x - 6) * (4 - x)
 
-
 def developed(x):
     return -2 * x**2 + 14 * x - 24
 
-
 def fr(value):
     return f"{round(value, 3):g}".replace(".", ",")
-
 
 grid = [k / 100 for k in range(100, 601)]
 same = all(abs(f(x) - developed(x)) < 1e-9 for x in grid)
 positive = [x for x in grid if f(x) > 0]
 best = max(grid, key=f)
 print("formes égales :", same)
-print("f(x) > 0 sur la grille de pas 0,01 : de", fr(min(positive)), "à", fr(max(positive)))
+print("grille de pas 0,01 : f(x) > 0")
+print("de", fr(min(positive)), "à", fr(max(positive)))
 print("maximum : f(" + fr(best) + ") =", fr(f(best)))
 print("somme des racines :", fr(-14 / -2), "; produit :", fr(-24 / -2))
 ```
@@ -584,84 +752,59 @@ Soit $g(x) = 2x^2 - 7x + 5$ et $h(x) = x^2 - 2x + 3$.
 
 **Données.** $g(x) = 2x^2 - 7x + 5$ et $h(x) = x^2 - 2x + 3$ pour tout réel $x$.
 
-**On cherche.** La forme factorisée de $g$, les solutions de $g(x) \le 0$, la forme canonique de $h$ et les solutions de $h(x) \le 0$.
+**On cherche.** La forme factorisée de $g$, les solutions de $g(x) \le 0$, puis la forme canonique de $h$ et les solutions de $h(x) \le 0$.
 
-**Raisonnement.** Démonstration directe : la racine évidente et le produit des racines donnent la factorisation de $g$, puis la règle du signe ; la forme canonique minore $h$.
+**Raisonnement.** Démonstration directe : une racine évidente et le produit des racines donnent la factorisation de $g$, la forme canonique donne le minimum de $h$.
 
-**Étape 1, factoriser $g$.**
+**Étape 1, les formules.** On les écrit pour une fonction $ax^2 + bx + c$ quelconque :
 
-:::: calcul Racines et forme factorisée de g
-- [3] On teste $x = 1$ dans $g$ :
+:::: calcul Seconde racine et sommet
+- [3] Le produit des racines vaut $x_1 x_2 = \dfrac{c}{a}$. Si $x_1$ est connue et non nulle :
 
-  $$g(1) = 2 \times 1^2 - 7 \times 1 + 5 = 0$$
+  $$x_2 = \frac{c}{a\,x_1}$$
 
-- [3] Le produit des racines vaut $\dfrac{c}{a}$ ; avec $x_1 = 1$ :
+- [4] La fonction se factorise alors :
 
-  $$1 \times x_2 = \frac{5}{2}$$
+  $$ax^2 + bx + c = a(x - x_1)(x - x_2)$$
 
-- [4] On en déduit $x_2 = 2{,}5$ ; contrôle par la somme :
+- [1] Son sommet a pour abscisse :
 
-  $$1 + 2{,}5 = 3{,}5 = -\frac{-7}{2}$$
-
-- [4] On écrit la forme factorisée avec $a = 2$, puis on fait entrer 2 dans le second facteur :
-
-  $$g(x) = 2(x - 1)(x - 2{,}5) = (x - 1)(2x - 5)$$
-
-- [1] Forme factorisée :
-
-  $$g(x) = (x - 1)(2x - 5)$$
+  $$\alpha = -\frac{b}{2a}$$
 
 ::::
 
-**Étape 2, signe de $g$.** Le coefficient $a = 2$ est positif et $g$ a deux racines 1 et 2,5 : $g(x)$ a le signe de $a$ à l'extérieur des racines et le signe contraire entre elles. Donc $g(x) \le 0$ exactement pour $1 \le x \le 2{,}5$.
+**Étape 2, la fonction $g$.** On calcule $g(1) = 2 - 7 + 5 = 0$, donc $x_1 = 1$. La formule donne $x_2 = \dfrac{5}{2} = 2{,}5$ :
 
-**Étape 3, forme canonique de $h$.**
+$$g(x) = 2(x - 1)(x - 2{,}5) = (x - 1)(2x - 5)$$
 
-:::: calcul Forme canonique de h
-- [3] On reconnaît le début de l'identité remarquable $(x - 1)^2 = x^2 - 2x + 1$.
-- [4] On retire le 1 en trop :
+Le coefficient 2 est positif : $g(x) \le 0$ entre les racines, donc pour $1 \le x \le 2{,}5$.
 
-  $$x^2 - 2x = (x - 1)^2 - 1$$
+**Étape 3, la fonction $h$.** On a $\alpha = \dfrac{2}{2} = 1$ et $h(1) = 1 - 2 + 3 = 2$ :
 
-- [4] On remplace dans $h(x)$ :
+$$h(x) = (x - 1)^2 + 2$$
 
-  $$h(x) = (x - 1)^2 - 1 + 3$$
+Un carré est positif ou nul, donc $h(x) \ge 2$ pour tout $x$.
 
-- [1] Forme canonique :
-
-  $$h(x) = (x - 1)^2 + 2$$
-
-::::
-
-**Étape 4, signe de $h$.** Pour tout réel $x$, $(x - 1)^2 \ge 0$. On ajoute 2 aux deux membres :
-
-$$h(x) \ge 2$$
-
-Donc $h(x) > 0$ pour tout $x$.
-
-**Conclusion.** $g(x) = (x - 1)(2x - 5)$ et $g(x) \le 0$ sur $[1 \,;\, 2{,}5]$ ; $h(x) = (x - 1)^2 + 2$, donc $h(x) \le 0$ n'a aucune solution.
+**Conclusion.** $g(x) = (x - 1)(2x - 5)$ et $g(x) \le 0$ sur $[1 \,;\, 2{,}5]$. $h(x) = (x - 1)^2 + 2$, donc $h(x) \le 0$ n'a aucune solution.
 
 :::
 
 ```python run
 from fractions import Fraction
 
-
 def g(x):
     return 2 * x**2 - 7 * x + 5
-
 
 def h(x):
     return x**2 - 2 * x + 3
 
-
 def fr(value):
     return f"{round(float(value), 3):g}".replace(".", ",")
 
-
 other_root = Fraction(5, 2) / 1
 print("g(1) =", g(1), "; autre racine :", fr(other_root))
-print("delta de g :", (-7)**2 - 4 * 2 * 5, "; delta de h :", (-2)**2 - 4 * 1 * 3)
+print("delta de g :", (-7)**2 - 4 * 2 * 5)
+print("delta de h :", (-2)**2 - 4 * 1 * 3)
 grid = [Fraction(k, 100) for k in range(-200, 501)]
 negative = [x for x in grid if g(x) <= 0]
 print("g(x) ≤ 0 de", fr(min(negative)), "à", fr(max(negative)))
@@ -691,7 +834,7 @@ Une plaque rectangulaire de tôle a un périmètre de 50 cm et une aire de 150 c
 
 1. **Mettre en équation.** Le demi-périmètre vaut 25 cm, donc l'autre côté mesure $25 - x$ et l'aire vaut $x(25 - x) = 150$ :
 
-   $$25x - x^2 = 150 \iff x^2 - 25x + 150 = 0$$
+   $$25x - x^2 = 150 \qquad \text{donc} \qquad x^2 - 25x + 150 = 0$$
 
 2. **Discriminant.**
 
@@ -709,27 +852,40 @@ Une plaque rectangulaire de tôle a un périmètre de 50 cm et une aire de 150 c
 
 ::: demonstration
 
-**Données.** Rectangle de périmètre 50 cm et d'aire 150 cm² ; $x$ est la longueur d'un côté.
+**Données.** Un rectangle de demi-périmètre $s$ et d'aire $p$. Ici $s = 25$ cm, et $p = 150$ cm², puis $p = 160$ cm².
 
-**On cherche.** Les dimensions du rectangle, puis s'il existe un rectangle de périmètre 50 cm et d'aire 160 cm².
+**On cherche.** Les dimensions du rectangle, s'il existe.
 
 **Raisonnement.** Démonstration directe : on écrit une équation du second degré et on discute selon le signe de son discriminant.
 
-**Étape 1.** Le périmètre vaut $2(x + y) = 50$, donc l'autre côté est $y = 25 - x$, et l'aire donne :
+**Étape 1, l'équation.** Un côté mesure $x$, l'autre mesure $s - x$ :
 
-$$x(25 - x) = 150$$
+:::: calcul De l'aire au discriminant
+- [3] L'aire est le produit des deux côtés :
 
-On développe, puis on passe tous les termes à droite :
+  $$x(s - x) = p$$
 
-$$x^2 - 25x + 150 = 0$$
+- [4] On développe, puis on passe tous les termes du même côté :
 
-**Étape 2.** $\Delta = 625 - 600 = 25 > 0$ et $\sqrt{\Delta} = 5$ : deux racines, 10 et 15. Si $x = 10$, alors $y = 15$ ; si $x = 15$, alors $y = 10$.
+  $$x^2 - s\,x + p = 0$$
 
-**Étape 3.** Pour une aire de 160 cm², l'équation devient $x^2 - 25x + 160 = 0$, de discriminant $625 - 640 = -15 < 0$ : elle n'a pas de solution réelle.
+- [1] Le discriminant de cette équation est :
 
-**Étape 4.** On écrit $x(25 - x) = -(x - 12{,}5)^2 + 156{,}25$ : l'aire ne dépasse jamais 156,25 cm², atteints pour $x = 12{,}5$.
+  $$\Delta = s^2 - 4p$$
 
-**Conclusion.** La plaque mesure 10 cm sur 15 cm ; aucune plaque de périmètre 50 cm n'a une aire de 160 cm², car l'aire maximale est 156,25 cm².
+::::
+
+**Étape 2, aire de 150 cm².** On remplace $s$ et $p$ :
+
+$$\Delta = 625 - 600 = 25 \qquad x = \frac{25 \pm 5}{2}$$
+
+Les solutions sont 10 et 15. Si un côté mesure 10 cm, l'autre mesure 15 cm.
+
+**Étape 3, aire de 160 cm².** $\Delta = 625 - 640 = -15$ est négatif : l'équation n'a pas de solution réelle.
+
+**Étape 4, la plus grande aire.** Il existe un rectangle quand $\Delta \ge 0$, donc quand $p \le \dfrac{s^2}{4}$. Ici, $\dfrac{625}{4} = 156{,}25$.
+
+**Conclusion.** La plaque mesure 10 cm sur 15 cm. Aucune plaque de périmètre 50 cm n'a une aire de 160 cm², car l'aire maximale est 156,25 cm².
 
 :::
 
@@ -737,9 +893,10 @@ $$x^2 - 25x + 150 = 0$$
 from math import sqrt
 delta = 25 ** 2 - 4 * 150
 x1, x2 = (25 - sqrt(delta)) / 2, (25 + sqrt(delta)) / 2
-print(f"Δ = {delta}, racines {x1:.0f} et {x2:.0f}, somme {x1 + x2:.0f}, produit {x1 * x2:.0f}")
+print(f"Δ = {delta}, racines {x1:.0f} et {x2:.0f}")
+print(f"somme {x1 + x2:.0f}, produit {x1 * x2:.0f}")
 print(f"aire 160 : Δ = {25 ** 2 - 4 * 160}")
-print(f"aire maximale : {12.5 * (25 - 12.5)} cm²")
+print(f"aire maximale : {12.5 * (25 - 12.5):.2f} cm²".replace(".", ","))
 ```
 
 ![La parabole g(x) = x² − 25 x + 150 pour x de 0 à 25 cm, qui coupe l'axe des abscisses en 10 et 15, de sommet (12,5 ; −6,25)](img/poly2-plaque.svg)
@@ -779,27 +936,38 @@ On cherche la fonction polynôme du second degré $f$ qui s'annule en $-2$ et en
 
 ::: demonstration
 
-**Données.** $f$ polynôme du second degré, $f(-2) = f(6) = 0$ et $f(0) = 6$.
+**Données.** $f$ est une fonction polynôme du second degré, de racines $x_1 = -2$ et $x_2 = 6$, et $f(0) = 6$.
 
-**On cherche.** $f(x)$ sous ses trois formes, son maximum et l'ensemble des $x$ tels que $f(x) > 0$.
+**On cherche.** $f(x)$ sous ses trois formes, son maximum et les $x$ tels que $f(x) > 0$.
 
-**Raisonnement.** Démonstration directe : une fonction polynôme du second degré qui s'annule en deux réels distincts s'écrit $a(x - x_1)(x - x_2)$ ; un point de la courbe donne $a$.
+**Raisonnement.** Démonstration directe : les racines donnent la forme factorisée, un point de la courbe donne $a$.
 
-**Étape 1.** Puisque $f$ s'annule en $-2$ et $6$, $f(x) = a(x + 2)(x - 6)$. On remplace $x$ par 0 :
+**Étape 1, les formules.** On part de la forme factorisée :
 
-$$f(0) = a \times 2 \times (-6) = -12\,a = 6 \qquad \text{donc} \qquad a = -0{,}5$$
+:::: calcul Le coefficient a et le sommet
+- [3] La fonction s'annule en $x_1$ et $x_2$ :
 
-**Étape 2.** On développe : $-0{,}5(x^2 - 4x - 12) = -0{,}5\,x^2 + 2x + 6$.
+  $$f(x) = a(x - x_1)(x - x_2)$$
 
-**Étape 3.** On développe la forme proposée $-0{,}5(x - 2)^2 + 8$ :
+- [4] En $x = 0$, on obtient $f(0) = a\,x_1 x_2$. Le produit $x_1 x_2$ n'est pas nul :
 
-$$-0{,}5(x^2 - 4x + 4) + 8 = -0{,}5\,x^2 + 2x + 6 = f(x)$$
+  $$a = \frac{f(0)}{x_1 x_2}$$
 
-Comme $-0{,}5(x - 2)^2 \le 0$, on a $f(x) \le 8$, avec égalité pour $x = 2$.
+- [1] Le sommet est au milieu des racines :
 
-**Étape 4.** Pour $-2 < x < 6$, $x + 2 > 0$ et $x - 6 < 0$, donc $(x + 2)(x - 6) < 0$ et $f(x) = -0{,}5(x + 2)(x - 6) > 0$ ; hors de $[-2 \,;\, 6]$, les deux facteurs ont le même signe et $f(x) < 0$.
+  $$\alpha = \frac{x_1 + x_2}{2} \qquad \beta = f(\alpha)$$
 
-**Conclusion.** $f(x) = -0{,}5(x + 2)(x - 6) = -0{,}5\,x^2 + 2x + 6 = -0{,}5(x - 2)^2 + 8$ ; son maximum vaut 8, atteint en 2 ; $f(x) > 0$ sur $]-2 \,;\, 6[$.
+::::
+
+**Étape 2, les nombres.** On remplace :
+
+$$a = \frac{6}{-12} = -0{,}5 \qquad \alpha = \frac{-2 + 6}{2} = 2 \qquad \beta = -0{,}5 \times 4 \times (-4) = 8$$
+
+En développant $-0{,}5(x + 2)(x - 6)$, on trouve $-0{,}5\,x^2 + 2x + 6$.
+
+**Étape 3, le signe.** Le coefficient $a$ est négatif : $f(x)$ est positif entre les racines et négatif à l'extérieur.
+
+**Conclusion.** $f(x) = -0{,}5(x + 2)(x - 6) = -0{,}5\,x^2 + 2x + 6 = -0{,}5(x - 2)^2 + 8$. Son maximum vaut 8, atteint en 2, et $f(x) > 0$ sur $]-2 \,;\, 6[$.
 
 :::
 
@@ -807,12 +975,14 @@ Comme $-0{,}5(x - 2)^2 \le 0$, on a $f(x) \le 8$, avec égalité pour $x = 2$.
 def f(x):
     return -0.5 * (x + 2) * (x - 6)
 
-
-print(f"f(-2) = {f(-2):.0f}, f(6) = {abs(f(6)):.0f}, f(0) = {f(0):.0f}, f(2) = {f(2):.0f}")
+print(f"f(-2) = {f(-2):.0f}, f(6) = {abs(f(6)):.0f}")
+print(f"f(0) = {f(0):.0f}, f(2) = {f(2):.0f}")
 xs = [k / 10 for k in range(-40, 81)]
 positifs = [x for x in xs if f(x) > 0]
-print(f"f(x) > 0 de {min(positifs)} à {max(positifs)} (bornes exclues : -2 et 6)")
-print("formes égales :", all(abs(f(x) - (-0.5 * x ** 2 + 2 * x + 6)) < 1e-9 for x in xs))
+print("f(x) > 0 sur la grille de pas 0,1")
+print(f"de {min(positifs):.1f} à {max(positifs):.1f}".replace(".", ","))
+ecarts = [abs(f(x) - (-0.5 * x**2 + 2 * x + 6)) for x in xs]
+print("formes égales :", max(ecarts) < 1e-9)
 ```
 
 ![La parabole f(x) = −0,5 (x + 2)(x − 6) pour x de −3 à 7 : racines −2 et 6, point (0 ; 6), sommet (2 ; 8)](img/poly2-racines.svg)
@@ -880,7 +1050,9 @@ for m in (-8, -6, 0, 6, 10):
     delta = m ** 2 - 36
     if delta > 0:
         r = sqrt(delta)
-        print(f"m = {m} : Δ = {delta}, deux solutions {(-m - r) / 2:.2f} et {(-m + r) / 2:.2f}")
+        texte = (f"m = {m} : Δ = {delta}, deux solutions "
+                 f"{(-m - r) / 2:.2f} et {(-m + r) / 2:.2f}")
+        print(texte.replace(".", ","))
     elif delta == 0:
         print(f"m = {m} : Δ = 0, une solution {-m / 2:.0f}")
     else:
@@ -900,7 +1072,9 @@ for m in (-8, -6, 0, 6, 10):
 
 **Difficulté : 4/5**
 
-**Énoncé.** Un carter de protection est découpé au laser dans une tôle. Il enjambe un convoyeur par une arche à **profil parabolique** : ouverture de 80 mm au pied, flèche (hauteur au milieu) de 32 mm. Pour programmer la découpe, on place l'origine O au pied gauche de l'arche, l'axe des abscisses sur le convoyeur, en millimètres.
+Un carter de protection est une tôle qui empêche de toucher une machine. Celui-ci est découpé au laser. Il enjambe un convoyeur, un tapis qui transporte les pièces, par une arche à **profil parabolique** : ouverture de 80 mm au pied, flèche (hauteur au milieu) de 32 mm.
+
+Pour programmer la découpe, on place l'origine O au pied gauche de l'arche, l'axe des abscisses sur le convoyeur, en millimètres.
 
 ![1. Le carter en tôle vu de face : une arche à profil parabolique de 80 mm d'ouverture et de 32 mm de flèche, origine O au pied gauche. 2. Une pièce transportée de 36 mm × 24 mm passe sous l'arche : à 24 mm de haut, l'arche va de x = 20 à x = 60 mm, soit 40 mm de large](img/poly2-arche.svg)
 
@@ -1021,15 +1195,15 @@ $$f(17{,}5) = -0{,}02 \times (-22{,}5)^2 + 32 = -10{,}125 + 32 = 21{,}875$$
 def profile(x):
     return -0.02 * x * (x - 80)
 
-
 def fr(value):
     return f"{round(value, 3):g}".replace(".", ",")
 
-
-print("f(40) =", fr(profile(40)), "mm ; f(10) =", fr(profile(10)), "mm ; f(70) =", fr(profile(70)), "mm")
+for x in (40, 10, 70):
+    print(f"f({x}) =", fr(profile(x)), "mm")
 grid = [k / 10 for k in range(0, 801)]
 above = [x for x in grid if profile(x) >= 24 - 1e-9]
-print("f(x) ≥ 24 de", fr(min(above)), "à", fr(max(above)), "mm, largeur", fr(max(above) - min(above)), "mm")
+print("f(x) ≥ 24 de", fr(min(above)), "à", fr(max(above)), "mm")
+print("largeur :", fr(max(above) - min(above)), "mm")
 left, right = 40 - 45 / 2, 40 + 45 / 2
 lowest = min(profile(x) for x in grid if left <= x <= right)
 print("pièce de 45 mm : hauteur au plus", fr(lowest), "mm")
@@ -1062,11 +1236,11 @@ On néglige l'air, on prend $g \approx 10$ m/s², et on oriente l'axe $z$ vers l
 3. La pièce touche-t-elle le carter ? Si oui, à quel instant ?
 4. Jusqu'à quelle vitesse d'éjection $v_0$ la pièce ne touche-t-elle jamais le carter ?
 
-**Rappel.** En chute libre, la seule action est le poids : sur un axe vertical orienté vers le haut, l'accélération vaut $a = -g$, et la position d'un mouvement rectiligne uniformément accéléré est $z = z_0 + v_0\,t + \dfrac{1}{2}\,a\,t^2$ (voir le cours [Mouvement rectiligne uniformément accéléré et chute libre](../../physique/fil-2-mouvement/mrua-chute-libre.md), physique de première).
+**Rappel.** En chute libre, la seule action est le poids. Sur un axe vertical orienté vers le haut, l'altitude vaut $z = z_0 + v_0\,t - \dfrac{1}{2}\,g\,t^2$. Voir le cours [Mouvement rectiligne uniformément accéléré et chute libre](../../physique/fil-2-mouvement/mrua-chute-libre.md), physique de première.
 
 **Solution**
 
-1. **Mettre en équation.** $z_0 = 1$, $v_0 = 4$ et $a = -g \approx -10$ :
+1. **Mettre en équation.** On remplace $z_0$ par 1, $v_0$ par 4 et $g$ par 10 :
 
    $$z(t) = 1 + 4t + \frac{1}{2} \times (-10)\,t^2 = 1 + 4t - 5t^2$$
 
@@ -1074,7 +1248,7 @@ On néglige l'air, on prend $g \approx 10$ m/s², et on oriente l'axe $z$ vers l
 
    $$t = -\frac{4}{2 \times (-5)} = 0{,}4 \text{ s} \qquad z(0{,}4) = 1 + 1{,}6 - 0{,}8 = 1{,}8 \text{ m}$$
 
-   Retour au sol : $z(t) = 0 \iff 5t^2 - 4t - 1 = 0$, de discriminant $16 + 20 = 36$ :
+   Au retour au sol, $z(t) = 0$, donc $5t^2 - 4t - 1 = 0$, de discriminant $16 + 20 = 36$ :
 
    $$t = \frac{4 + 6}{10} = 1 \text{ s}$$
 
@@ -1082,8 +1256,9 @@ On néglige l'air, on prend $g \approx 10$ m/s², et on oriente l'axe $z$ vers l
 
 3. **Le carter est à 1,6 m.** La hauteur maximale, 1,8 m, dépasse 1,6 m : **la pièce touche le carter**. On résout $z(t) = 1{,}6$ :
 
-   $$1 + 4t - 5t^2 = 1{,}6 \iff 5t^2 - 4t + 0{,}6 = 0$$
+   $$1 + 4t - 5t^2 = 1{,}6 \qquad \text{donc} \qquad 5t^2 - 4t + 0{,}6 = 0$$
 
+   On calcule le discriminant, puis les deux dates :
    $$\Delta = 16 - 12 = 4 \qquad t_1 = \frac{4 - 2}{10} = 0{,}2 \qquad t_2 = \frac{4 + 2}{10} = 0{,}6$$
 
    La pièce atteint le carter au premier instant, **$t = 0{,}2$ s**, puis s'y arrête.
@@ -1098,56 +1273,67 @@ On néglige l'air, on prend $g \approx 10$ m/s², et on oriente l'axe $z$ vers l
 
 ::: demonstration
 
-**Données.** Départ à $z_0 = 1$ m avec $v_0 = 4$ m/s vers le haut ; chute libre, $g \approx 10$ m/s² ; dessous du carter à 1,6 m.
+**Données.** Départ à l'altitude $z_0 = 1$ m, vitesse $v_0 = 4$ m/s vers le haut, $g \approx 10$ m/s², dessous du carter à $H = 1{,}6$ m.
 
-**On cherche.** $z(t)$, la hauteur maximale et la date de retour au sol sans carter, la date du contact avec le carter, et la plus grande vitesse d'éjection sans contact.
+**On cherche.** $z(t)$, la hauteur maximale et la date de retour au sol sans carter, la date du contact, puis la plus grande vitesse sans contact.
 
-**Raisonnement.** Démonstration directe : la loi du mouvement donne un polynôme du second degré en $t$ ; son sommet donne la hauteur maximale ; ses racines donnent les instants où il atteint une altitude donnée.
+**Raisonnement.** Démonstration directe : la loi du mouvement donne un second degré en $t$. Son sommet donne la hauteur maximale, ses racines donnent les dates.
 
-**Étape 1.** Le mouvement est rectiligne uniformément accéléré d'accélération $a = -g \approx -10$ :
+**Étape 1, les formules.** On écrit la loi, puis son sommet :
 
-$$z(t) = z_0 + v_0\,t + \frac{1}{2}\,a\,t^2 = 1 + 4t - 5t^2$$
+:::: calcul Sommet de la trajectoire
+- [3] En chute libre, l'altitude est :
 
-**Étape 2.** On développe la forme canonique proposée :
+  $$z(t) = -\frac{g}{2}\,t^2 + v_0\,t + z_0$$
 
-$$-5(t - 0{,}4)^2 + 1{,}8 = -5t^2 + 4t - 0{,}8 + 1{,}8 = z(t)$$
+- [4] Ici $a = -\dfrac{g}{2}$ et $b = v_0$. Le sommet est atteint à la date :
 
-donc $z(t) \le 1{,}8$, avec égalité pour $t = 0{,}4$. L'équation $z(t) = 0$ s'écrit, en changeant les signes :
+  $$t_S = -\frac{b}{2a} = \frac{v_0}{g}$$
 
-$$5t^2 - 4t - 1 = 0$$
+- [4] On remplace $t$ par $t_S$ :
 
-Or $5(t - 1)(t + 0{,}2) = 5t^2 - 4t - 1$ : les racines sont 1 et $-0{,}2$ ; comme $t \ge 0$, $t = 1$.
+  $$z(t_S) = -\frac{v_0^2}{2g} + \frac{v_0^2}{g} + z_0$$
 
-**Étape 3.** On retranche 1,6 aux deux membres de $z(t) = 1{,}6$ et on change les signes :
+- [1] La hauteur maximale est :
 
-$$5t^2 - 4t + 0{,}6 = 0$$
+  $$z_{\max} = z_0 + \frac{v_0^2}{2g}$$
 
-Or $5(t - 0{,}2)(t - 0{,}6) = 5t^2 - 4t + 0{,}6$ : les racines sont 0,2 et 0,6. La fonction $z$ est croissante sur $[0 \,;\, 0{,}4]$ : la première date où la pièce atteint 1,6 m est $t = 0{,}2$ s.
+::::
 
-**Étape 4.** Pour une vitesse $v_0 > 0$ quelconque, on écrit la forme canonique :
+La pièce ne touche pas le carter quand $z_{\max} < H$, donc quand $v_0^2 < 2g(H - z_0)$. Comme $v_0$ est positive :
 
-$$1 + v_0\,t - 5t^2 = -5\left(t - \frac{v_0}{10}\right)^2 + 1 + \frac{v_0^2}{20}$$
+$$v_0 < \sqrt{2g(H - z_0)}$$
 
-La hauteur maximale vaut $1 + \dfrac{v_0^2}{20}$ ; elle reste sous 1,6 m si et seulement si $v_0^2 < 12$, c'est-à-dire $v_0 < \sqrt{12}$ car $v_0 > 0$.
+**Étape 2, le sommet.** On remplace : $t_S = \dfrac{4}{10} = 0{,}4$ s et $z_{\max} = 1 + \dfrac{16}{20} = 1{,}8$ m.
 
-**Conclusion.** $z(t) = 1 + 4t - 5t^2$ ; sans carter, la pièce monterait à 1,8 m en 0,4 s et retomberait au sol en 1 s ; elle touche donc le carter, à $t = 0{,}2$ s ; elle ne le toucherait jamais pour une vitesse d'éjection inférieure à $\sqrt{12} \approx 3{,}46$ m/s.
+**Étape 3, les dates.** Avec les nombres, $z(t) = -5t^2 + 4t + 1$. On vérifie deux factorisations en les développant :
+
+$$z(t) = -5(t - 1)(t + 0{,}2) \qquad z(t) - 1{,}6 = -5(t - 0{,}2)(t - 0{,}6)$$
+
+La première donne le retour au sol, à $t = 1$ s, car $t \ge 0$. La seconde donne le premier passage à 1,6 m, à $t = 0{,}2$ s.
+
+**Étape 4, la vitesse limite.** $\sqrt{2 \times 10 \times 0{,}6} = \sqrt{12} \approx 3{,}46$ m/s.
+
+**Conclusion.** Sans carter, la pièce monterait à 1,8 m en 0,4 s et retomberait au sol en 1 s. Elle touche donc le carter, à $t = 0{,}2$ s. Elle ne le toucherait pas pour une vitesse inférieure à 3,46 m/s environ.
 
 :::
 
 ```python run
 from math import sqrt
 
-
 def altitude(t, v0=4):
     return 1 + v0 * t - 5 * t ** 2
 
-
-print(f"sommet : z(0,4) = {altitude(0.4):.2f} m ; retour au sol : z(1) = {altitude(1):.2f} m")
+texte = (f"sommet : z(0,4) = {altitude(0.4):.2f} m ; retour au sol : "
+         f"z(1) = {altitude(1):.2f} m")
+print(texte.replace(".", ","))
 dates = [k / 1000 for k in range(0, 1001)]
 contact = next(t for t in dates if altitude(t) >= 1.6 - 1e-9)
-print(f"première date à 1,6 m : t = {contact:.3f} s")
+print(f"première date à 1,6 m : t = {contact:.3f} s".replace(".", ","))
 v_limite = sqrt(12)
-print(f"vitesse limite : {v_limite:.2f} m/s, hauteur atteinte {1 + v_limite ** 2 / 20:.2f} m")
+texte = (f"vitesse limite : {v_limite:.2f} m/s, hauteur atteinte "
+         f"{1 + v_limite ** 2 / 20:.2f} m")
+print(texte.replace(".", ","))
 ```
 
 ![La parabole z(t) = 1 + 4 t − 5 t² de la trajectoire sans carter : départ (0 ; 1), sommet (0,4 ; 1,8), ligne du carter à 1,6 m coupée en t = 0,2 et t = 0,6 s, retour au sol (1 ; 0)](img/poly2-ejection-graphe.svg)
@@ -1163,24 +1349,45 @@ print(f"vitesse limite : {v_limite:.2f} m/s, hauteur atteinte {1 + v_limite ** 2
 
 # Ce qu'il faut retenir
 
-- Le premier degré a une racine et change de signe en elle :
-  - $\boldsymbol{ax + b = 0 \iff x = -\dfrac{b}{a}}$
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Sarah affirme : « Si le discriminant est négatif, la fonction est toujours négative. » Vrai ou faux ? Donnez un exemple.
+2. Une balle suit la courbe $h(x) = -x^2 + 6x + 1$, en mètres. Quelle est sa hauteur maximale ?
+3. Résolvez $x^2 - 5x + 4 = 0$ sans calculer de discriminant.
+4. On donne $f(x) = -2(x - 1)(x - 7)$.
+   - **Question a.** Pour quelles valeurs de $x$ a-t-on $f(x) > 0$ ?
+   - **Question b.** Quelle est l'abscisse du sommet ?
+5. Cette question vient du cours sur les fonctions de référence. Sans calculatrice, comparez $\frac{1}{2{,}1}$ et $\frac{1}{2{,}2}$.
+
+**Solution**
+
+1. **Faux : elle garde le signe de $a$.** Par exemple, $x^2 + 1$ a pour discriminant $-4$ et il est toujours positif. À revoir : [Le signe d'une fonction polynôme du second degré](#le-signe-d-une-fonction-polynome-du-second-degre).
+2. **10 m.** Le sommet est en $\alpha = -\frac{6}{-2} = 3$, et $h(3) = -9 + 18 + 1 = 10$. À revoir : [La forme canonique](#la-forme-canonique).
+3. **Les solutions sont 1 et 4.** On voit que $1 - 5 + 4 = 0$. Le produit des racines vaut 4, donc l'autre est 4. À revoir : [La forme factorisée, la somme et le produit des racines](#la-forme-factorisee-la-somme-et-le-produit-des-racines).
+4. **Positif entre les racines, sommet au milieu.** À revoir : [Choisir la bonne écriture](#choisir-la-bonne-ecriture).
+   - **Réponse a.** $a = -2$ est négatif, donc $f(x) > 0$ sur $]1 \,;\, 7[$.
+   - **Réponse b.** $\frac{1 + 7}{2} = 4$.
+5. **$\frac{1}{2{,}1} > \frac{1}{2{,}2}$.** L'inverse est décroissante pour les nombres positifs : elle change l'ordre. À revoir : [Fonctions de référence et second degré](fonctions-reference-second-degre.md).
+
+## L'essentiel
+
 - Trois écritures d'une même fonction polynôme du second degré :
-  - $\boldsymbol{f(x) = ax^2 + bx + c}$
-  - $\boldsymbol{f(x) = a(x - \alpha)^2 + \beta}$
-  - $\boldsymbol{f(x) = a(x - x_1)(x - x_2)}$
-- Le sommet est donné par la forme canonique :
+  - $\boldsymbol{f(x) = ax^2 + bx + c}$ : l'image de 0
+  - $\boldsymbol{f(x) = a(x - \alpha)^2 + \beta}$ : le sommet
+  - $\boldsymbol{f(x) = a(x - x_1)(x - x_2)}$ : les racines et le signe
+- Le sommet se calcule avec les coefficients :
   - $\boldsymbol{\alpha = -\dfrac{b}{2a}}$
   - $\boldsymbol{\beta = f(\alpha)}$
-- Le discriminant donne le nombre de racines et leurs valeurs :
+- Le discriminant compte les racines et les donne :
   - $\boldsymbol{\Delta = b^2 - 4ac}$
-  - $\boldsymbol{x_{1,2} = \dfrac{-b \pm \sqrt{\Delta}}{2a}}$
-- La somme et le produit des racines se lisent sur les coefficients :
+  - $\boldsymbol{x_{1,2} = \dfrac{-b \pm \sqrt{\Delta}}{2a}}$ si $\Delta > 0$
+- La somme et le produit contrôlent les racines :
   - $\boldsymbol{x_1 + x_2 = -\dfrac{b}{a}}$
   - $\boldsymbol{x_1 x_2 = \dfrac{c}{a}}$
-- Le signe : celui de $a$, sauf entre les racines.
-- Image mentale : une seule parabole, trois étiquettes ; la bonne écriture est celle qui répond à la question.
-- En GMP : trajectoire d'un jet, profil parabolique d'une pièce, cote de contrôle, plage de passage.
+- Le signe : celui de $a$, sauf entre les racines
+- Image mentale : le ballon au-dessus du filet. Une seule parabole, trois questions : d'où part-il, jusqu'où monte-t-il, où retombe-t-il ?
 
 # Récapitulatif / antisèche
 
@@ -1199,11 +1406,16 @@ print(f"vitesse limite : {v_limite:.2f} m/s, hauteur atteinte {1 + v_limite ** 2
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Tatiana Labopin-Richard, *Rappels sur les trinômes*, université de Toulouse, 2014](https://perso.math.univ-toulouse.fr/tlabopin/files/2014/01/Trin%C3%B4me2.pdf) : preuves « De la forme développée à la forme canonique », « Résoudre l'équation du second degré » et « Le signe dans les trois cas ».
+- [Hervé Hocquard, *Polynômes du second degré*, université de Bordeaux, 2015](https://www.labri.fr/perso/hocquard/Files/CoursL1/seconddegre1516.pdf) : preuves « La factorisation, puis la somme et le produit » et « De la somme et du produit à l'équation ».
+
+## Vidéos et liens
+
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer la forme canonique d'un polynôme de degré 2](https://youtu.be/OQHf-hX9JhM)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Représenter graphiquement un polynôme de degré 2](https://youtu.be/KK76UohzUW4)
-- [YouTube — forme canonique d'un polynôme du second degré, première](https://www.youtube.com/results?search_query=forme+canonique+second+degr%C3%A9+premi%C3%A8re)
 - [YouTube — discriminant et racines, première](https://www.youtube.com/results?search_query=discriminant+racines+second+degr%C3%A9+premi%C3%A8re)
-- [YouTube — somme et produit des racines](https://www.youtube.com/results?search_query=somme+et+produit+des+racines+second+degr%C3%A9)
 - [YouTube — signe d'un trinôme et inéquations](https://www.youtube.com/results?search_query=signe+trin%C3%B4me+in%C3%A9quation+second+degr%C3%A9)
 - [Bibm@th — cours et démonstrations de lycée](https://www.bibmath.net/index.php)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

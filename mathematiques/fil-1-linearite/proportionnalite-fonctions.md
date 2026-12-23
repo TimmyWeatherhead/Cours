@@ -5,35 +5,54 @@ niveau: debutant
 classe: 3ème
 filiere: [collège]
 tags: [3eme, proportionnalité, fonction affine, pourcentages, échelles, coût de série]
+metiers: [Méthodes, Achats industriels]
 ordre: 1
-resume: Le coefficient de proportionnalité est la première machine mathématique ; la fonction affine ajoute un coût fixe. Échelles de plans, évolutions successives en pourcentage, coûts de série et choix d'un procédé se lisent sur une droite.
+resume: Deux grandeurs sont proportionnelles quand on passe de l'une à l'autre en multipliant toujours par le même nombre ; la fonction affine ajoute une part fixe. Échelles de plans, pourcentages d'évolution, coûts de série et choix d'un fournisseur se lisent alors sur une droite.
 ---
 
-> **Fil rouge 1 (linéarité & modélisation)** · **Point de départ du fil** · **Sert à** : [fonctions de référence et second degré](fonctions-reference-second-degre.md) → [dérivation](derivation-vitesse.md) → [suites](suites-limites.md), [équations](../fil-5-algorithmique/equations-calcul-litteral.md) (fil 5), [moindres carrés](../fil-5-algorithmique/moindres-carres.md) (fil 5), lecture de plans, chiffrage
+> **Fil rouge 1 (linéarité & modélisation)** · **Point de départ du fil** · **Sert à** : [fonctions de référence et second degré](fonctions-reference-second-degre.md) → [dérivation](derivation-vitesse.md) → [suites](suites-limites.md), [équations](../fil-5-algorithmique/equations-calcul-litteral.md) (fil 5), [moindres carrés](../fil-5-algorithmique/moindres-carres.md) (fil 5), lecture de plans, calcul d'un prix
 
 > **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · proportionnalité et fonctions : coefficient de proportionnalité, pourcentages, échelles, fonctions linéaires et affines (coefficient directeur, ordonnée à l'origine), résolution graphique d'équations
+
+**À la fin de ce cours, vous saurez :**
+
+- reconnaître une situation de proportionnalité et utiliser une échelle (exercices 1, 3 et 7) ;
+- calculer une évolution en pourcentage, et revenir au prix de départ (exercices 2 et 5) ;
+- trouver une fonction affine à partir de deux points (exercice 4) ;
+- comparer deux tarifs par le calcul et sur un graphique (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
 ## Une grandeur qui en suit une autre
 
-Sur un plan à l'échelle 1:2,5, chaque longueur réelle est **divisée par 2,5**, c'est-à-dire multipliée par 0,4. Une pièce de 100 mm mesure 40 mm sur le plan, une pièce de 200 mm en mesure 80. Quand la longueur réelle double, la longueur sur le plan double aussi : les deux grandeurs sont **proportionnelles**.
+Vous achetez 3 places de cinéma à 7 € : vous payez 21 €. Pour 6 places, vous payez 42 €. Deux fois plus de places coûtent deux fois plus cher : le prix et le nombre de places sont **proportionnels**.
 
-Le nombre par lequel on multiplie, ici 0,4, est le **coefficient de proportionnalité** $k$. Il suffit de le connaître pour passer de l'une à l'autre dans les deux sens : du réel au plan, on multiplie par $k$ ; du plan au réel, on divise par $k$.
+Un plan d'atelier marche de la même façon. C'est le dessin d'une pièce, avec ses mesures. À l'**échelle** 1:2,5 (« 1 pour 2,5 »), chaque longueur réelle est divisée par 2,5, donc multipliée par 0,4. Une pièce de 100 mm mesure 40 mm sur le plan, une pièce de 200 mm en mesure 80.
+
+Le nombre par lequel on multiplie est le **coefficient de proportionnalité**, noté $k$. Il vaut 7 pour les places de cinéma et 0,4 pour le plan. Il sert dans les deux sens :
+
+- **Du réel au plan.** On multiplie par $k$.
+- **Du plan au réel.** On divise par $k$.
 
 ::: facile
-Sur un plan, on dessine une pièce plus petite.
-On multiplie chaque longueur par le même nombre : 0,4.
-La pièce réelle double : la pièce du plan double aussi.
-On dit que les 2 longueurs sont **proportionnelles**.
-Le nombre 0,4 est le **coefficient de proportionnalité**.
+Une place de cinéma coûte 7 €.
+2 fois plus de places : on paie 2 fois plus.
+On dit que le prix et le nombre de places sont **proportionnels**.
+Sur un plan, on multiplie chaque longueur par le même nombre.
+Ce nombre est le **coefficient de proportionnalité**.
 :::
 
 ## Une situation de proportionnalité se représente par une droite qui passe par l'origine
 
-Si on place les points (longueur réelle ; longueur sur le plan) dans un repère, tous les points sont **alignés sur une droite qui passe par l'origine du repère** : une pièce de longueur nulle a une longueur nulle sur le plan.
+Dans un repère, plaçons les points (longueur réelle ; longueur sur le plan). Ils sont tous **alignés sur une droite qui passe par l'origine**. C'est logique : une longueur nulle reste nulle sur le plan.
 
-On reconnaît la **représentation graphique d'une fonction linéaire** $f : x \mapsto 0{,}4\,x$. Le coefficient $k$ se lit sur la droite : quand on avance de 1 mm réel, on monte de 0,4 mm sur le plan.
+La règle « je multiplie par 0,4 » s'appelle une **fonction linéaire**. On la note $f : x \mapsto 0{,}4\,x$, et on lit « à $x$, la fonction $f$ associe $0{,}4\,x$ ». Le nombre 0,4 se voit sur la droite : quand on avance de 1 mm réel, on monte de 0,4 mm sur le plan.
 
 ![1. Le tableau de proportionnalité à l'échelle 1:2,5 : 100, 200, 240 mm réels donnent 40, 80, 96 mm sur le plan. 2. Les points sont alignés sur la droite y = 0,4 x qui passe par l'origine ; la pente se lit sur un triangle : avancer de 100, monter de 40](img/prop-droite.svg)
 
@@ -46,13 +65,18 @@ C'est la courbe d'une **fonction linéaire**.
 
 ## Une fonction, c'est une machine plus générale
 
-Tout n'est pas proportionnel. Produire un lot de pièces coûte une somme **fixe** (régler la machine, monter l'outillage), plus une somme **par pièce** (matière, temps machine). Pour $n$ pièces à 8 € l'unité, avec 1500 € de réglage :
+Tout n'est pas proportionnel. En taxi, on paie une prise en charge avant même de rouler, puis un prix par kilomètre. Deux fois plus de kilomètres ne coûtent pas deux fois plus cher.
+
+À l'atelier, c'est pareil pour un **lot**, un groupe de pièces fabriquées ensemble. On paie d'abord le réglage de la machine, ici 1500 €, puis 8 € par pièce. Pour $n$ pièces, le coût en euros est :
 
 $$C(n) = 8n + 1500$$
 
-Doubler le nombre de pièces ne double pas le coût, à cause des 1500 € fixes : ce n'est plus une situation de proportionnalité.
+À chaque nombre $n$, on associe **un seul** nombre, le coût. C'est une **fonction**, et $C(n)$ se lit « $C$ de $n$ ». Deux mots servent souvent :
 
-C'est encore un procédé qui, à chaque nombre $n$, associe **un seul** nombre, le coût : c'est une **fonction**, et $C(n)$ est l'**image** de $n$. Cette fonction est **affine** : sa représentation graphique est encore une droite, mais elle ne passe plus par l'origine.
+- **Image.** $C(100) = 2300$ : l'image de 100 est 2300.
+- **Antécédent.** 100 est un antécédent de 2300.
+
+Cette fonction est **affine** : on multiplie, puis on ajoute. Son graphique est encore une droite, mais elle ne passe plus par l'origine.
 
 ![1. La droite C(n) = 8n + 1500 coupe l'axe vertical à 1500 € (le coût fixe) ; sa pente se lit sur un triangle : 100 pièces de plus coûtent 800 € de plus. 2. La droite 8n, parallèle, passe par l'origine : c'est la partie proportionnelle](img/prop-affine.svg)
 
@@ -67,11 +91,13 @@ Sa courbe est une droite qui passe à côté de l'origine.
 
 ## Les pourcentages sont des multiplications
 
-Augmenter un prix de 8 %, c'est le multiplier par
+Un vélo coûte 200 € et son prix augmente de 8 %. On garde les 200 €, et on ajoute 8 centièmes de 200 €. En tout, on a multiplié 200 par
 
 $$1 + \frac{8}{100} = 1{,}08$$
 
-Le baisser de 10 %, c'est le multiplier par 0,9. Ce nombre est le **coefficient multiplicateur** de l'évolution : appliquer un pourcentage, c'est appliquer une proportionnalité. Deux hausses successives se **multiplient** : $1{,}08 \times 1{,}08 = 1{,}1664$, soit +16,64 % et non +16 %.
+Ce nombre est le **coefficient multiplicateur**. Pour une baisse de 10 %, on enlève 10 centièmes : le coefficient vaut 0,9.
+
+Deux hausses de suite se **multiplient**, car la seconde porte sur un prix déjà augmenté. Deux hausses de 8 % donnent $1{,}08 \times 1{,}08 = 1{,}1664$, soit une hausse de 16,64 % et non de 16 %.
 
 ```mermaid
 flowchart TB
@@ -84,9 +110,9 @@ flowchart TB
 
 > **À retenir** :
 >
-> - **Proportionnalité.** On multiplie toujours par le même nombre $k$ : droite **qui passe par l'origine**.
-> - **Fonction affine.** On ajoute un terme fixe $b$ : droite **qui coupe l'axe des ordonnées en $b$**.
-> - **Dans les deux cas.** Le coefficient directeur dit ce que coûte une unité de plus.
+> - **Proportionnalité.** On multiplie toujours par le même nombre $k$ : la droite passe par l'origine.
+> - **Fonction affine.** On ajoute un nombre fixe $b$ : la droite coupe l'axe vertical en $b$.
+> - **Dans les deux cas.** Le nombre qui multiplie dit ce que coûte une unité de plus.
 
 ::: facile
 Un prix monte de 8 %.
@@ -101,61 +127,190 @@ Ce nombre est le **coefficient multiplicateur**.
 
 ## La proportionnalité
 
+Pour passer de $x$ à $y$, on multiplie toujours par le même nombre :
+
 $$y = k\,x$$
 
-On trouve $k$ en divisant une valeur de $y$ par la valeur de $x$ correspondante : $k = \frac{y}{x}$. Ce quotient est le même pour toutes les colonnes d'un tableau de proportionnalité.
+- $x$ : la première grandeur, par exemple la longueur réelle ;
+- $y$ : la seconde grandeur, par exemple la longueur sur le plan ;
+- $k$ : le coefficient de proportionnalité, qu'on trouve par $k = \dfrac{y}{x}$.
+
+Par exemple, 3 places à 7 € coûtent $7 \times 3 = 21$ €.
+
+Dans un tableau de proportionnalité, le quotient $\dfrac{y}{x}$ est le même dans toutes les colonnes. C'est le test à faire en classe.
+
+::: demonstration Pourquoi les points sont alignés avec l'origine
+
+**Données.** Une fonction linéaire $f(x) = k\,x$ avec $k > 0$, et un nombre $x > 0$. On place les points $O(0\,;\,0)$, $H(1\,;\,0)$, $A(1\,;\,k)$, $K(x\,;\,0)$ et $M(x\,;\,k\,x)$.
+
+**On cherche.** À montrer que $M$ est sur la droite $(OA)$.
+
+**Raisonnement.** Démonstration directe : on prend le point de la droite $(OA)$ qui a la même abscisse que $M$, et on calcule sa hauteur avec le théorème de Thalès.
+
+**Étape 1, la figure de Thalès.** Soit $N$ le point de la droite $(OA)$ d'abscisse $x$. Les droites $(HA)$ et $(KN)$ sont verticales, donc parallèles.
+
+**Étape 2, la hauteur de $N$.** On applique le théorème de Thalès, puis on remplace $OH$ par 1, $OK$ par $x$ et $HA$ par $k$ :
+
+:::: calcul La longueur KN
+- [3] Les trois quotients de Thalès sont égaux ; on en garde deux :
+
+  $$\frac{KN}{HA} = \frac{OK}{OH}$$
+
+- [4] On remplace les longueurs connues :
+
+  $$\frac{KN}{k} = \frac{x}{1}$$
+
+- [1] On multiplie par $k$ :
+
+  $$KN = k\,x$$
+
+::::
+
+**Étape 3, comparer $M$ et $N$.** Les deux points ont la même abscisse $x$ et la même ordonnée $k\,x$ : c'est le même point.
+
+**Conclusion.** Tous les points du graphique sont sur la droite $(OA)$, qui passe par l'origine.
+
+**Source.** [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021, partie « Fonctions linéaires »](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf)
+
+:::
 
 **Ce que cela représente.**
 
-- **Données.** Panneau 1 du premier dessin : le tableau des longueurs réelles et des longueurs sur le plan.
-- **Méthode.** On calcule le quotient $k = \dfrac{y}{x}$ dans chaque colonne.
+- **Données.** Le tableau des longueurs réelles et des longueurs sur le plan (premier dessin du cours, partie 1).
+- **Méthode.** On calcule $k = \dfrac{y}{x}$ dans chaque colonne.
 - **Résultat.** Le quotient est le même partout :
 
   $$\frac{40}{100} = \frac{80}{200} = \frac{96}{240} = 0{,}4$$
 
-- **Interprétation.** Panneau 2 : les points sont alignés sur une droite issue de l'origine ; le triangle de pente montre qu'avancer de 100 mm fait monter de $0{,}4 \times 100 = 40$ mm.
+- **Interprétation.** Le tableau est de proportionnalité. Sur la droite (partie 2 du dessin), avancer de 100 mm fait monter de $0{,}4 \times 100 = 40$ mm.
 
 ## La fonction affine
 
+On multiplie par un nombre $a$, puis on ajoute un nombre $b$ :
+
 $$f(x) = a\,x + b$$
 
-$a$ est le **coefficient directeur** de la droite, $b$ son **ordonnée à l'origine** (l'image de 0 : $f(0) = b$). Si $b = 0$, on retrouve une situation de proportionnalité : la fonction $x \mapsto ax$ est une fonction **linéaire**. Les accroissements de $f(x)$ sont proportionnels aux accroissements de $x$ ; on calcule donc le coefficient directeur à partir de deux points de la droite :
+- $a$ : le **coefficient directeur**, ce que gagne $f(x)$ quand $x$ augmente de 1 ;
+- $b$ : l'**ordonnée à l'origine**, l'image de 0, là où la droite coupe l'axe vertical.
+
+Par exemple, avec 3 € de prise en charge et 2 € par kilomètre, un trajet de 5 km coûte $2 \times 5 + 3 = 13$ €.
+
+Si $b = 0$, la fonction est linéaire : c'est la proportionnalité. Si on connaît deux points de la droite, d'abscisses $x_1$ et $x_2$ différentes, on retrouve $a$ :
 
 $$a = \frac{f(x_2) - f(x_1)}{x_2 - x_1}$$
+
+En mots : « de combien on monte », divisé par « de combien on avance ».
+
+::: demonstration Le coefficient directeur à partir de deux points
+
+**Données.** Une fonction affine $f(x) = a\,x + b$ et deux nombres différents $x_1$ et $x_2$.
+
+**On cherche.** À retrouver $a$ avec les images $f(x_1)$ et $f(x_2)$.
+
+**Raisonnement.** Démonstration directe : on soustrait les deux images. Le nombre $b$, présent dans les deux, disparaît.
+
+**Étape 1, la différence des images.** On remplace, puis on réduit :
+
+:::: calcul La part fixe disparaît
+- [3] On écrit les deux images, la seconde entre parenthèses :
+
+  $$f(x_2) - f(x_1) = (a\,x_2 + b) - (a\,x_1 + b)$$
+
+- [4] On supprime les parenthèses, donc $-b$ annule $b$ :
+
+  $$f(x_2) - f(x_1) = a\,x_2 - a\,x_1$$
+
+- [1] On met $a$ en facteur :
+
+  $$f(x_2) - f(x_1) = a\,(x_2 - x_1)$$
+
+::::
+
+**Étape 2, isoler $a$.** Les nombres $x_1$ et $x_2$ sont différents, donc $x_2 - x_1$ n'est pas nul. On divise par ce nombre :
+
+$$a = \frac{f(x_2) - f(x_1)}{x_2 - x_1}$$
+
+**Conclusion.** Deux points suffisent pour trouver $a$. On trouve ensuite $b$ avec $b = f(x_1) - a\,x_1$.
+
+**Source.** [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021, partie « Fonctions affines »](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf)
+
+:::
 
 **Ce que cela représente.**
 
 - **Données.** Le dessin du coût $C(n) = 8n + 1500$.
-- **Méthode.** On lit $b = C(0)$ sur l'axe des ordonnées et $a = \dfrac{\Delta C}{\Delta n}$ sur le triangle de pente.
-- **Résultat.** $b = C(0) = 1500$ €, ce qu'on paie avant la première pièce ; 100 pièces de plus coûtent $8 \times 100 = 800$ € de plus, donc $a = 800 / 100 = 8$ €/pièce.
-- **Interprétation.** La droite $8n$ du panneau 2 a la même pente mais passe par l'origine : c'est la seule partie proportionnelle du coût.
+- **Méthode.** On lit $b = C(0)$ sur l'axe vertical. Sur le triangle orange, on lit $a = \dfrac{800}{100}$.
+- **Résultat.** $b = 1500$ € et $a = 8$ € par pièce.
+- **Interprétation.** On paie 1500 € avant la première pièce, puis 8 € pour chaque pièce. La droite en pointillés, $8n$, monte aussi vite, mais elle part de 0.
 
 ## Pourcentages et coefficients multiplicateurs
 
-Une évolution de $t\,\%$ revient à multiplier par
+Augmenter ou baisser de $t\,\%$, c'est multiplier par
 
 $$c = 1 + \frac{t}{100}$$
 
-avec $t$ négatif pour une baisse. Des évolutions successives se composent en **multipliant** les coefficients :
+- $t$ : le pourcentage, positif pour une hausse et négatif pour une baisse ;
+- $c$ : le coefficient multiplicateur.
 
-$$c_{\text{total}} = c_1 \times c_2 \times c_3$$
+Par exemple, une hausse de 15 % donne $c = 1{,}15$ et une baisse de 15 % donne $c = 0{,}85$.
+
+Quand deux évolutions se suivent, on multiplie leurs coefficients :
+
+$$c_{\text{total}} = c_1 \times c_2$$
+
+::: demonstration D'où vient le coefficient multiplicateur
+
+**Données.** Un prix $p$, qui augmente de $t\,\%$.
+
+**On cherche.** Le nouveau prix, puis le prix après une seconde évolution de coefficient $c_2$.
+
+**Raisonnement.** Démonstration directe : prendre $t\,\%$ d'un nombre, c'est le multiplier par $\dfrac{t}{100}$ ; on ajoute ensuite cette hausse au prix.
+
+**Étape 1, une évolution.** On ajoute la hausse au prix de départ :
+
+:::: calcul Mettre le prix en facteur
+- [3] Le nouveau prix est l'ancien, plus la hausse :
+
+  $$p + \frac{t}{100} \times p$$
+
+- [4] On écrit $p$ comme $1 \times p$ :
+
+  $$1 \times p + \frac{t}{100} \times p$$
+
+- [1] On met $p$ en facteur :
+
+  $$\left(1 + \frac{t}{100}\right) \times p$$
+
+::::
+
+Pour une baisse, on enlève au lieu d'ajouter : cela revient à prendre $t$ négatif.
+
+**Étape 2, deux évolutions.** La seconde s'applique au prix déjà changé, $c_1 \times p$ :
+
+$$c_2 \times (c_1 \times p) = (c_1 \times c_2) \times p$$
+
+**Conclusion.** Une évolution de $t\,\%$ multiplie le prix par $1 + \dfrac{t}{100}$, et deux évolutions le multiplient par $c_1 \times c_2$.
+
+**Source.** [Ministère de l'Éducation nationale, *Exemples pour la mise en œuvre des programmes, cycle 4, mathématiques*, 2026, classe de 3e, « Traduire une augmentation ou une diminution en pourcentages »](https://eduscol.education.gouv.fr/sites/default/files/document/exemple-mise-en-oeuvre-c4-mathematiques0pdf-126080.pdf)
+
+:::
 
 **Ce que cela représente.**
 
-- **Données.** Un prix de 100 et deux hausses successives de 8 %, de coefficient $c = 1{,}08$.
-- **Méthode.** On multiplie deux fois par $c = 1{,}08$, soit par $c^2 = 1{,}1664$ ; en additionnant les pourcentages, on ferait $100 \times 1{,}16$.
-- **Résultat.** $100 \times 1{,}08 = 108$, puis $108 \times 1{,}08 = 116{,}64$, soit $116{,}64 - 116 = 0{,}64$ de plus que l'addition (dessin).
-- **Interprétation.** La deuxième hausse s'applique sur un prix **déjà augmenté** : chaque marche est proportionnelle à la hauteur où l'on est déjà.
+- **Données.** Un prix de 100 € et deux hausses de 8 % l'une après l'autre.
+- **Méthode.** On multiplie deux fois par $c = 1{,}08$.
+- **Résultat.** $100 \times 1{,}08 = 108$, puis $108 \times 1{,}08 = 116{,}64$ €.
+- **Interprétation.** La seconde hausse vaut 8 % de 108, donc 8,64 € et non 8 €. C'est ce qui donne 0,64 € de plus que l'addition des pourcentages.
 
 ![Deux hausses de 8 % à partir de 100 : 108 puis 116,64, comparées à l'addition fautive 108 puis 116 ; l'écart de 0,64 vient de ce que la deuxième hausse porte sur 108](img/prop-pourcentages.svg)
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $k$ | coefficient de proportionnalité | échelle 1:2,5, $k = 0{,}4$ |
 | $a$ | coefficient directeur : ce que coûte une unité de plus | 8 € par pièce |
 | $b$ | ordonnée à l'origine : la part fixe | 1500 € de réglage |
 | $c = 1 + \frac{t}{100}$ | coefficient multiplicateur | +8 % : $c = 1{,}08$ |
-| $\frac{C(n)}{n}$ | coût moyen par pièce | prix de revient unitaire |
+| $\frac{C(n)}{n}$ | coût moyen d'une pièce | 23 € pour un lot de 100 |
 
 # Le lien dans le fil rouge
 
@@ -167,13 +322,13 @@ flowchart TB
     P --> E["Équations<br/>(fil 5)"]
 ```
 
-C'est le **premier maillon du fil 1**. Toute la suite suppose qu'on sait écrire une grandeur **en fonction** d'une autre. Les [fonctions de référence](fonctions-reference-second-degre.md) ajoutent des courbes qui ne sont plus des droites ; la [dérivation](derivation-vitesse.md) généralise le coefficient directeur $a$ à ces courbes, en mesurant une pente **locale** ; les pourcentages composés mènent aux [suites géométriques](suites-limites.md).
+C'est le **premier maillon du fil 1**. Toute la suite suppose qu'on sait écrire une grandeur **en fonction** d'une autre. Les [fonctions de référence](fonctions-reference-second-degre.md) ajoutent des courbes qui ne sont plus des droites. La [dérivation](derivation-vitesse.md) mesure la pente de ces courbes, point par point. Les pourcentages qui se suivent mènent aux [suites géométriques](suites-limites.md).
 
 Le fil 5 part du même endroit : retrouver $n$ à partir d'un coût, c'est [remonter une formule](../fil-5-algorithmique/equations-calcul-litteral.md), et ajuster une droite à des mesures, ce sont les [moindres carrés](../fil-5-algorithmique/moindres-carres.md).
 
 # Exemple travaillé
 
-**Le coût d'un lot de pièces.** Le coût de production de $n$ pièces est $C(n) = 8n + 1500$, en euros.
+**Le coût d'un lot de pièces.** Un atelier règle sa machine pour 1500 €, puis chaque pièce coûte 8 €. Le coût de $n$ pièces, en euros, est $C(n) = 8n + 1500$.
 
 **Étape 1, reconnaître la fonction.** C'est une fonction affine, avec $a = 8$ (coût par pièce, en €/pièce) et $b = 1500$ (coût fixe de réglage, en €).
 
@@ -191,7 +346,7 @@ $$n = \frac{7900 - 1500}{8} = 800 \text{ pièces}$$
 
 $$p(n) = \frac{C(n)}{n} = 8 + \frac{1500}{n}$$
 
-Pour 100 pièces, $p(100) = 8 + 15 = 23$ € ; pour 800 pièces, $p(800) = 8 + 1{,}875 = 9{,}875$ €.
+Pour 100 pièces, $p(100) = 8 + 15 = 23$ €. Pour 800 pièces, $p(800) = 8 + 1{,}875 = 9{,}875$ €, soit environ 9,88 €.
 
 ![1. La droite C(n) = 8n + 1500 pour n de 0 à 1000, avec les points (100 ; 2300) et (800 ; 7900). 2. Le coût moyen p(n) = 8 + 1500/n, qui descend de 23 € (n = 100) à 9,875 € (n = 800) et se rapproche de 8 €](img/prop-graphe-ex.svg)
 
@@ -201,15 +356,39 @@ Pour 100 pièces, $p(100) = 8 + 15 = 23$ € ; pour 800 pièces, $p(800) = 8 + 1
 - **Panneau 2.** Le coût moyen $C(n)/n$ n'est **pas** une droite : il descend vite, puis de plus en plus lentement, vers 8 €.
 - **Interprétation.** Les 1500 € fixes sont partagés entre de plus en plus de pièces : c'est l'**effet de série**.
 
-**Étape 5, interpréter.** Produire par petits lots coûte cher à la pièce. Au-delà de quelques centaines de pièces, le coût moyen est presque le coût de la matière : c'est là qu'il faut chercher à gagner.
+**Étape 5, interpréter.** Produire par petits lots coûte cher à la pièce. Dans un grand lot, le réglage ne pèse presque plus : le coût moyen se rapproche des 8 € de chaque pièce.
 
 # Pièges classiques
 
-> **Piège classique** : confondre fonction linéaire et fonction affine. $C(n) = 8n$ est proportionnel ; $C(n) = 8n + 1500$ ne l'est pas. Dire « deux fois plus de pièces, deux fois plus cher » est faux : 200 pièces coûtent 3100 €, pas $2 \times 2300 = 4600$ €. Le test : la droite passe-t-elle par l'origine du repère ?
+> **Piège classique** : croire que tout ce qui monte est proportionnel.
+>
+> - **Copie fautive.** « 100 pièces coûtent 2300 €, donc 200 pièces coûtent 4600 €. »
+> - **Diagnostic.** Le réglage de 1500 € n'est payé qu'une fois : $C(n) = 8n + 1500$ est affine, pas linéaire.
+> - **Correction.** $C(200) = 8 \times 200 + 1500 = 3100$ €. Le test : la droite passe-t-elle par l'origine ?
 
-> **Piège n°2** : appliquer une échelle dans le mauvais sens. À l'échelle 1:10, le plan est 10 fois **plus petit** que la réalité. Un trou de 6 mm sur le plan mesure $6 \times 10 = 60$ mm en vrai, et non $0{,}6$ mm.
+> **Piège n°2** : utiliser l'échelle dans le mauvais sens.
+>
+> - **Copie fautive.** « À l'échelle 1:10, un trou de 6 mm sur le plan mesure 0,6 mm en vrai. »
+> - **Diagnostic.** À l'échelle 1:10, le plan est plus petit que la pièce, pas l'inverse.
+> - **Correction.** Le trou mesure $6 \times 10 = 60$ mm en vrai.
 
-> **Piège n°3** : additionner des pourcentages. +8 % puis +8 % font +16,64 %, pas +16 %. Et +8 %, +8 %, puis −10 % ne font pas +6 %, mais $1{,}08 \times 1{,}08 \times 0{,}9 \approx 1{,}0498$, soit +4,98 %. On multiplie toujours les coefficients.
+> **Piège n°3** : additionner des pourcentages.
+>
+> - **Copie fautive.** « +8 %, puis +8 %, cela fait +16 %. »
+> - **Diagnostic.** La seconde hausse porte sur un prix déjà augmenté.
+> - **Correction.** On multiplie : $1{,}08 \times 1{,}08 = 1{,}1664$, soit +16,64 %.
+
+> **Piège n°4** : revenir en arrière avec le même pourcentage.
+>
+> - **Copie fautive.** « Après 20 % de remise, l'article coûte 80 €. Avant, il coûtait 80 € plus 20 %, donc 96 €. »
+> - **Diagnostic.** Les 20 % ont été calculés sur le prix de départ, pas sur 80 €.
+> - **Correction.** On divise par le coefficient : $80 \div 0{,}8 = 100$ €.
+
+> **Piège n°5** : confondre image et antécédent.
+>
+> - **Copie fautive.** « $C(n) = 8n + 1500$. L'antécédent de 2300 est $8 \times 2300 + 1500 = 19\,900$. »
+> - **Diagnostic.** Ce calcul donne l'image de 2300.
+> - **Correction.** L'antécédent est le nombre $n$ de départ : on résout $8n + 1500 = 2300$, et $n = 100$.
 
 # Exercices corrigés
 
@@ -266,9 +445,10 @@ $$\frac{6}{0{,}1} = 60$$
 reel = 240
 for e in (2.5, 5):
     k = 1 / e
-    print(f"échelle 1:{e} : k = {k:.1f}, plan = {reel * k:.0f} mm")
+    texte = f"échelle 1:{e} : k = {k:.1f}, plan = {reel * k:.0f} mm"
+    print(texte.replace(".", ","))
 k10 = 1 / 10
-print(f"échelle 1:10 : trou réel = {6 / k10:.0f} mm, vérification {6 / k10 * k10:.0f} mm sur le plan")
+print(f"échelle 1:10 : trou réel = {6 / k10:.0f} mm")
 ```
 
 ![Les droites plan = k × réel pour les échelles 1:2,5 (k = 0,4), 1:5 (k = 0,2) et 1:10 (k = 0,1), avec les points (240 ; 96), (240 ; 48) et (60 ; 6)](img/prop-graphe-ex1.svg)
@@ -331,9 +511,10 @@ Il correspond à une évolution de $(1{,}04976 - 1) \times 100 \approx 4{,}98\,\
 prix = 1.20
 for t in (8, 8, -10):
     prix *= 1 + t / 100
-    print(f"évolution {t:+d} % : {prix:.4f} €/kg")
+    print(f"évolution {t:+d} % : {prix:.4f} €/kg".replace(".", ","))
 c = 1.08 * 1.08 * 0.9
-print(f"coefficient global {c:.5f}, soit {100 * (c - 1):+.2f} %")
+texte = f"coefficient global {c:.5f}, soit {100 * (c - 1):+.2f} %"
+print(texte.replace(".", ","))
 ```
 
 ![Le prix de l'acier année par année : 1,20 ; 1,296 ; 1,400 ; 1,260 €/kg, comparé au calcul fautif par addition des pourcentages qui donnerait 1,272 €/kg](img/prop-graphe-ex2.svg)
@@ -357,7 +538,7 @@ Le magasin de l'atelier pèse des barres plates d'acier de même section :
 
 1. Montrer que la masse est proportionnelle à la longueur et donner le coefficient de proportionnalité.
 2. Quelle est la masse d'une barre de 4,5 m ?
-3. Le palan du poste de sciage soulève au plus 50 kg. Quelle longueur de barre peut-il soulever au maximum ?
+3. Le palan, l'appareil de levage de l'atelier, soulève au plus 50 kg. Quelle longueur de barre peut-il soulever au maximum ?
 
 **Solution**
 
@@ -399,7 +580,7 @@ $$m = 6{,}2 \times 4{,}5 = 27{,}9$$
 
 $$L \leqslant \frac{50}{6{,}2} \approx 8{,}06$$
 
-**Conclusion.** La masse est proportionnelle à la longueur, de coefficient 6,2 kg/m ; une barre de 4,5 m pèse 27,9 kg ; le palan soulève une barre d'au plus 8,06 m environ.
+**Conclusion.** La masse est proportionnelle à la longueur, de coefficient 6,2 kg/m. Une barre de 4,5 m pèse 27,9 kg. Le palan soulève une barre d'au plus 8,06 m environ.
 
 :::
 
@@ -407,10 +588,10 @@ $$L \leqslant \frac{50}{6{,}2} \approx 8{,}06$$
 longueurs = [0.5, 1.2, 2, 3]
 masses = [3.1, 7.44, 12.4, 18.6]
 quotients = [round(m / L, 3) for L, m in zip(longueurs, masses)]
-print("quotients m / L :", quotients)
+print("quotients m / L :", *quotients)
 k = quotients[0]
-print(f"barre de 4,5 m : {k * 4.5:.1f} kg")
-print(f"longueur maximale pour 50 kg : {50 / k:.2f} m")
+print(f"barre de 4,5 m : {k * 4.5:.1f} kg".replace(".", ","))
+print(f"longueur maximale pour 50 kg : {50 / k:.2f} m".replace(".", ","))
 ```
 
 ![La droite m = 6,2 × L passe par l'origine et par les quatre points du tableau ; le point (4,5 ; 27,9) ; la limite de 50 kg du palan est atteinte pour L ≈ 8,06 m](img/prop-graphe-ex3.svg)
@@ -426,7 +607,7 @@ print(f"longueur maximale pour 50 kg : {50 / k:.2f} m")
 
 **Difficulté : 3/5**
 
-Un sous-traitant usine des brides. Il a facturé 650 € pour une commande de 50 brides, puis 1 210 € pour 120 brides. Son prix suit une fonction affine $C(n) = a\,n + b$ du nombre $n$ de brides.
+Une bride est une pièce plate qui sert à fixer un tuyau. Un sous-traitant en fabrique. Il a facturé 650 € pour une commande de 50 brides, puis 1 210 € pour 120 brides. Son prix suit une fonction affine $C(n) = a\,n + b$ du nombre $n$ de brides.
 
 1. Calculer le coefficient directeur $a$. Que représente-t-il ?
 2. Calculer l'ordonnée à l'origine $b$. Que représente-t-elle ?
@@ -458,29 +639,42 @@ Un sous-traitant usine des brides. Il a facturé 650 € pour une commande de 50
 
 ::: demonstration
 
-**Données.** $C(50) = 650$ et $C(120) = 1\,210$, avec $C(n) = a\,n + b$.
+**Données.** $C(n_1) = C_1$ et $C(n_2) = C_2$, avec $C(n) = a\,n + b$. Ici $n_1 = 50$, $C_1 = 650$, $n_2 = 120$ et $C_2 = 1\,210$.
 
 **On cherche.** Les nombres $a$ et $b$, puis $C(200)$ et le prix d'une bride.
 
-**Raisonnement.** Démonstration directe : on soustrait les deux égalités pour éliminer $b$, puis on remplace $a$ dans l'une d'elles.
+**Raisonnement.** Démonstration directe : on soustrait les deux égalités pour faire disparaître $b$, puis on remplace $a$ dans la première.
 
-**Étape 1.** On écrit les deux commandes :
+**Étape 1, les formules.** On écrit les deux commandes, puis on les soustrait :
 
-$$50\,a + b = 650 \qquad 120\,a + b = 1\,210$$
+:::: calcul Trouver a et b
+- [3] Les deux commandes donnent $C_1 = a\,n_1 + b$ et $C_2 = a\,n_2 + b$. On soustrait la première de la seconde :
 
-**Étape 2.** On soustrait la première égalité de la seconde ; $b$ disparaît :
+  $$C_2 - C_1 = a\,(n_2 - n_1)$$
 
-$$70\,a = 560 \qquad \text{donc} \qquad a = 8$$
+- [4] On divise par $n_2 - n_1$, qui n'est pas nul :
 
-**Étape 3.** On remplace $a$ par 8 dans la première égalité :
+  $$a = \frac{C_2 - C_1}{n_2 - n_1}$$
 
-$$400 + b = 650 \qquad \text{donc} \qquad b = 250$$
+- [1] La première commande donne ensuite $b$ :
 
-**Étape 4.** On calcule $C(200) = 8 \times 200 + 250 = 1\,850$, puis le prix d'une bride :
+  $$b = C_1 - a\,n_1$$
+
+::::
+
+**Étape 2, les nombres.** On remplace, d'abord dans $a$, puis dans $b$ :
+
+$$a = \frac{1\,210 - 650}{120 - 50} = \frac{560}{70} = 8 \qquad b = 650 - 8 \times 50 = 250$$
+
+**Étape 3, les 200 brides.** On calcule l'image de 200 :
+
+$$C(200) = 8 \times 200 + 250 = 1\,850$$
+
+On partage entre les 200 brides :
 
 $$\frac{1\,850}{200} = 9{,}25$$
 
-**Conclusion.** $C(n) = 8\,n + 250$ : 8 € par bride et 250 € de frais fixes ; 200 brides coûtent 1 850 €, soit 9,25 € par bride.
+**Conclusion.** $C(n) = 8\,n + 250$ : 8 € par bride et 250 € de frais fixes. Les 200 brides coûtent 1 850 €, soit 9,25 € par bride.
 
 :::
 
@@ -492,7 +686,8 @@ b = c1 - a * n1
 print(f"a = {a:.0f} € par bride, b = {b:.0f} € de frais fixes")
 print(f"vérification : C(120) = {a * 120 + b:.0f} €")
 c200 = a * 200 + b
-print(f"C(200) = {c200:.0f} €, soit {c200 / 200:.2f} € par bride")
+texte = f"C(200) = {c200:.0f} €, soit {c200 / 200:.2f} € par bride"
+print(texte.replace(".", ","))
 ```
 
 ![La droite C(n) = 8 n + 250 passe par (50 ; 650) et (120 ; 1 210), coupe l'axe vertical en 250 € et passe par (200 ; 1 850)](img/prop-graphe-ex4.svg)
@@ -508,10 +703,10 @@ print(f"C(200) = {c200:.0f} €, soit {c200 / 200:.2f} € par bride")
 
 **Difficulté : 3/5**
 
-Un fournisseur d'outils accorde une remise de 15 % sur son prix catalogue hors taxe. Après remise, une fraise carbure coûte 51 € hors taxe.
+Un fournisseur accorde une remise de 15 % sur son prix catalogue hors taxe. Après remise, une fraise, l'outil tournant qui taille le métal, coûte 51 € hors taxe.
 
 1. Quel était le prix catalogue de la fraise ?
-2. On ajoute ensuite la TVA de 20 %. Quel est le prix payé toutes taxes comprises ?
+2. On ajoute ensuite la TVA (taxe sur la valeur ajoutée) de 20 %. Quel est le prix payé toutes taxes comprises ?
 3. Un collègue affirme : « −15 % puis +20 %, cela fait +5 % sur le prix catalogue. » A-t-il raison ?
 
 **Solution**
@@ -534,27 +729,29 @@ Un fournisseur d'outils accorde une remise de 15 % sur son prix catalogue hors t
 
 ::: demonstration
 
-**Données.** Remise de 15 %, prix après remise 51 €, TVA de 20 %.
+**Données.** Une remise de 15 %, un prix après remise $r = 51$ €, une TVA (taxe sur la valeur ajoutée) de 20 %.
 
-**On cherche.** Le prix catalogue, le prix toutes taxes comprises et l'évolution totale.
+**On cherche.** Le prix catalogue $x$, le prix toutes taxes comprises et l'évolution totale.
 
-**Raisonnement.** Démonstration directe : une évolution de $t\,\%$ multiplie par $1 + \dfrac{t}{100}$ ; on divise par ce coefficient pour revenir en arrière, et les coefficients successifs se multiplient.
+**Raisonnement.** Démonstration directe : chaque évolution multiplie le prix par son coefficient. Pour revenir en arrière, on divise.
 
-**Étape 1.** Le coefficient de la remise est $1 - 0{,}15 = 0{,}85$. Si $x$ est le prix catalogue :
+**Étape 1, les formules.** Soit $c_1$ le coefficient de la remise et $c_2$ celui de la TVA. Le prix après remise est $r = c_1 \times x$, donc
 
-$$0{,}85\,x = 51 \qquad \text{donc} \qquad x = \frac{51}{0{,}85} = 60$$
+$$x = \frac{r}{c_1}$$
 
-**Étape 2.** Le coefficient de la TVA est $1 + 0{,}20 = 1{,}2$ :
+Le prix payé est $c_2 \times r$, et le coefficient total est $c_1 \times c_2$.
 
-$$51 \times 1{,}2 = 61{,}2$$
+**Étape 2, les deux prix.** On a $c_1 = 1 - 0{,}15 = 0{,}85$ et $c_2 = 1 + 0{,}20 = 1{,}2$. Donc :
 
-**Étape 3.** Le coefficient global est le produit des deux coefficients :
+$$x = \frac{51}{0{,}85} = 60 \qquad 1{,}2 \times 51 = 61{,}2$$
+
+**Étape 3, l'évolution totale.** On multiplie les deux coefficients :
 
 $$0{,}85 \times 1{,}2 = 1{,}02$$
 
-il correspond à une hausse de $(1{,}02 - 1) \times 100 = 2\,\%$.
+Il correspond à une hausse de $(1{,}02 - 1) \times 100 = 2\,\%$.
 
-**Conclusion.** Le prix catalogue était de 60 € ; le prix payé est de 61,20 € ; l'évolution totale est de +2 %, le collègue se trompe.
+**Conclusion.** Le prix catalogue était de 60 € et le prix payé est de 61,20 €. L'évolution totale est de +2 % : le collègue se trompe.
 
 :::
 
@@ -562,10 +759,11 @@ il correspond à une hausse de $(1{,}02 - 1) \times 100 = 2\,\%$.
 apres_remise = 51
 catalogue = apres_remise / 0.85
 ttc = apres_remise * 1.2
-print(f"prix catalogue : {catalogue:.2f} €")
-print(f"prix TTC : {ttc:.2f} €")
+print(f"prix catalogue : {catalogue:.2f} €".replace(".", ","))
+print(f"prix avec la taxe : {ttc:.2f} €".replace(".", ","))
 c = 0.85 * 1.2
-print(f"coefficient global {c:.2f}, soit {100 * (c - 1):+.0f} %")
+texte = f"coefficient global {c:.2f}, soit {100 * (c - 1):+.0f} %"
+print(texte.replace(".", ","))
 ```
 
 ![Les droites y = 0,85 x (après remise) et y = 1,02 x (prix TTC) comparées à y = x ; pour un prix catalogue de 60 €, on lit 51 € après remise et 61,20 € TTC](img/prop-graphe-ex5.svg)
@@ -581,7 +779,7 @@ print(f"coefficient global {c:.2f}, soit {100 * (c - 1):+.0f} %")
 
 **Difficulté : 4/5**
 
-**Énoncé.** Une pièce plastique doit être injectée. Deux fournisseurs répondent :
+Une pièce en plastique est fabriquée dans un moule, où l'on injecte le plastique chaud. Deux fournisseurs répondent :
 
 - fournisseur A : moule à 12 000 €, puis 2,40 € par pièce ;
 - fournisseur B : moule plus simple à 4 000 €, puis 3,10 € par pièce (cycle plus long).
@@ -620,43 +818,57 @@ print(f"coefficient global {c:.2f}, soit {100 * (c - 1):+.0f} %")
 
 ::: demonstration
 
-**Données.** A : 12 000 € fixes et 2,40 € par pièce ; B : 4 000 € fixes et 3,10 € par pièce.
+**Données.** Chez A, 12 000 € de moule et 2,40 € par pièce. Chez B, 4 000 € de moule et 3,10 € par pièce.
 
 **On cherche.** Les deux fonctions de coût, le choix pour 5000 pièces, la quantité d'égalité et le choix pour 20 000 pièces.
 
-**Raisonnement.** Démonstration directe : on écrit les deux fonctions affines, puis on résout l'équation d'égalité et on compare les coefficients directeurs.
+**Raisonnement.** Démonstration directe : on écrit chaque coût sous la forme $a\,n + b$, puis on cherche quand les deux coûts sont égaux.
 
-**Étape 1.** Chaque coût est une part fixe plus une part proportionnelle au nombre $n$ de pièces :
+**Étape 1, l'égalité.** On note $a$ le prix d'une pièce et $b$ le prix du moule chez A, $a'$ et $b'$ chez B :
 
-$$C_A(n) = 2{,}4\,n + 12\,000 \qquad C_B(n) = 3{,}1\,n + 4\,000$$
+:::: calcul La quantité d'égalité
+- [3] On écrit que les deux coûts sont égaux :
 
-**Étape 2.** Pour $n = 5000$ :
+  $$a\,n + b = a'\,n + b'$$
 
-$$C_A(5000) = 12\,000 + 12\,000 = 24\,000 \qquad C_B(5000) = 15\,500 + 4\,000 = 19\,500$$
+- [4] On soustrait $a\,n$ et $b'$ des deux côtés :
 
-et le prix de revient chez B vaut $19\,500 \div 5000 = 3{,}90$ €.
+  $$b - b' = (a' - a)\,n$$
 
-**Étape 3.** On résout $C_A(n) = C_B(n)$. On soustrait $2{,}4\,n$ et $4\,000$ aux deux membres :
+- [1] On divise par $a' - a$, qui n'est pas nul :
 
-$$8\,000 = 0{,}7\,n \qquad \text{donc} \qquad n = \frac{8\,000}{0{,}7} \approx 11\,428{,}6$$
+  $$n = \frac{b - b'}{a' - a}$$
 
-**Étape 4.** Le coefficient directeur de A (2,4) est plus petit que celui de B (3,1) : au-delà du point d'égalité, la droite de A est en dessous. Pour $n = 20\,000$ :
+::::
+
+**Étape 2, les nombres.** Ici $C_A(n) = 2{,}4\,n + 12\,000$ et $C_B(n) = 3{,}1\,n + 4\,000$. On remplace :
+
+$$n = \frac{12\,000 - 4\,000}{3{,}1 - 2{,}4} = \frac{8\,000}{0{,}7} \approx 11\,428{,}6$$
+
+**Étape 3, les 5000 pièces.** On calcule les deux images de 5000 :
+
+$$C_A(5000) = 24\,000 \qquad C_B(5000) = 19\,500$$
+
+Une pièce coûte alors $19\,500 \div 5000 = 3{,}90$ € chez B.
+
+**Étape 4, les 20 000 pièces.** Le coefficient directeur de A est le plus petit : après le point d'égalité, la droite de A est en dessous. On le vérifie :
 
 $$C_A(20\,000) = 60\,000 \qquad C_B(20\,000) = 66\,000$$
 
-**Conclusion.** Pour 5000 pièces, on choisit B (19 500 €, soit 3,90 € par pièce) ; A devient moins cher à partir de 11 429 pièces, et pour 20 000 pièces on choisit A, qui fait économiser 6 000 €.
+**Conclusion.** Pour 5000 pièces, on choisit B (19 500 €, soit 3,90 € par pièce). A devient moins cher à partir de 11 429 pièces. Pour 20 000 pièces, on choisit A et on économise 6 000 €.
 
 :::
 
 ```python run
 def CA(n): return 2.4 * n + 12_000
 def CB(n): return 3.1 * n + 4_000
-print("5000 pièces :", CA(5000), "€ (A) contre", CB(5000), "€ (B) ; prix de revient B :", CB(5000) / 5000, "€")
+print(f"5000 pièces : {CA(5000):.0f} € (A) contre {CB(5000):.0f} € (B)")
+print(f"une pièce chez B : {CB(5000) / 5000:.2f} €".replace(".", ","))
 n0 = 8_000 / 0.7
-print(f"égalité pour n = {n0:.1f}")
+print(f"égalité pour n = {n0:.1f}".replace(".", ","))
 premier = next(n for n in range(1, 30_000) if CA(n) < CB(n))
 print("A moins cher à partir de", premier, "pièces")
-print("20 000 pièces :", CA(20_000), "€ (A) contre", CB(20_000), "€ (B)")
+print(f"20 000 pièces : {CA(20_000):.0f} € (A) contre {CB(20_000):.0f} € (B)")
 ```
 
 ![Les deux droites de coût CA(n) = 2,4 n + 12 000 et CB(n) = 3,1 n + 4 000 pour n de 0 à 22 000 : elles se croisent en n ≈ 11 429 ; à 5000 pièces, B est en dessous (19 500 contre 24 000 €) ; à 20 000, A est en dessous (60 000 contre 66 000 €)](img/prop-graphe-ex6.svg)
@@ -683,7 +895,7 @@ Un gousset est un renfort en forme de triangle rectangle, soudé dans l'angle d'
 3. Écrire le coût $L(n)$ de la découpe laser d'une série de $n$ goussets, puis le coût $S(n)$ chez le sous-traitant.
 4. À partir de combien de goussets la découpe laser est-elle la moins chère ? Que choisir pour une série de 100 goussets ?
 
-**Rappel.** Dans un triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés : dans le triangle $ABC$ rectangle en $A$, $BC^2 = AB^2 + AC^2$ (théorème de Pythagore, voir le cours [Pythagore et contrôle d'équerre](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md)).
+**Rappel.** Le triangle $ABC$ est rectangle en $A$, donc $BC^2 = AB^2 + AC^2$. C'est le théorème de Pythagore : voir le cours [Pythagore et contrôle d'équerre](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md).
 
 **Solution**
 
@@ -717,37 +929,46 @@ Un gousset est un renfort en forme de triangle rectangle, soudé dans l'angle d'
 
 ::: demonstration
 
-**Données.** Plan à l'échelle 1:5 ; $AB = 60$ mm et $AC = 80$ mm sur le plan ; triangle rectangle en $A$ ; laser à 15 € par série et 0,90 € par mètre ; sous-traitant à 1,50 € par gousset.
+**Données.** Plan à l'échelle 1:5, donc $k = 0{,}2$. Sur le plan, $AB = 60$ mm et $AC = 80$ mm, avec un angle droit en $A$. Laser : $m = 15$ € par série et $q = 0{,}90$ € par mètre. Sous-traitant : $s = 1{,}50$ € par gousset.
 
-**On cherche.** Les côtés réels, la longueur de découpe, les fonctions de coût et la quantité à partir de laquelle le laser est le moins cher.
+**On cherche.** Les côtés réels, la longueur de découpe, les deux coûts et la quantité à partir de laquelle le laser est le moins cher.
 
-**Raisonnement.** Démonstration directe en trois temps : l'échelle donne les côtés réels, le théorème de Pythagore donne l'hypoténuse, puis on compare une fonction affine et une fonction linéaire en résolvant une inéquation.
+**Raisonnement.** Démonstration directe : l'échelle donne les côtés, Pythagore donne l'hypoténuse, puis on compare une fonction affine et une fonction linéaire.
 
-**Étape 1.** À l'échelle 1:5, le coefficient vaut $k = 0{,}2$ ; du plan au réel on divise par $k$ :
+**Étape 1, les deux coûts en lettres.** On note $\ell$ la longueur de découpe d'un gousset, en mètres. Le laser coûte $L(n) = q\,\ell\,n + m$ et le sous-traitant $S(n) = s\,n$. On résout $L(n) < S(n)$ :
+
+:::: calcul À partir de quand le laser est moins cher
+- [3] On écrit l'inégalité :
+
+  $$q\,\ell\,n + m < s\,n$$
+
+- [4] On soustrait $q\,\ell\,n$ des deux côtés :
+
+  $$m < (s - q\,\ell)\,n$$
+
+- [1] On divise par $s - q\,\ell$. Ce nombre doit être positif, pour que l'inégalité garde son sens :
+
+  $$n > \frac{m}{s - q\,\ell}$$
+
+::::
+
+**Étape 2, la longueur de découpe en lettres.** Le triangle est rectangle en $A$. D'après le théorème de Pythagore, $BC^2 = AB^2 + AC^2$, et la découpe fait le tour :
+
+$$\ell = AB + AC + BC$$
+
+**Étape 3, les longueurs.** On divise d'abord les longueurs du plan par $k$ :
 
 $$AB = \frac{60}{0{,}2} = 300 \qquad AC = \frac{80}{0{,}2} = 400$$
 
-**Étape 2.** Le triangle est rectangle en $A$, donc d'après le théorème de Pythagore :
+Ensuite, le carré de l'hypoténuse vaut $90\,000 + 160\,000 = 250\,000$. $BC$ est une longueur, donc un nombre positif : $BC = 500$ mm. Le contour mesure $300 + 400 + 500 = 1\,200$ mm, soit $\ell = 1{,}2$ m.
 
-$$BC^2 = AB^2 + AC^2 = 90\,000 + 160\,000 = 250\,000$$
+**Étape 4, les nombres.** On a $q\,\ell = 0{,}90 \times 1{,}2 = 1{,}08$, donc $L(n) = 1{,}08\,n + 15$ et $S(n) = 1{,}5\,n$. Comme $1{,}5 - 1{,}08 = 0{,}42$ est positif :
 
-$BC$ est une longueur, donc positive : $BC = 500$ mm. Le contour mesure $300 + 400 + 500 = 1\,200$ mm, soit 1,2 m.
+$$n > \frac{15}{0{,}42} \approx 35{,}7$$
 
-**Étape 3.** Un gousset coûte $0{,}90 \times 1{,}2 = 1{,}08$ € de découpe, et la série 15 € de mise en route :
+Le nombre $n$ est entier : le laser est moins cher dès $n = 36$. Pour 100 goussets, $L(100) = 123$ et $S(100) = 150$.
 
-$$L(n) = 1{,}08\,n + 15 \qquad S(n) = 1{,}5\,n$$
-
-**Étape 4.** On résout $L(n) < S(n)$. On soustrait $1{,}08\,n$ aux deux membres, puis on divise par $0{,}42$, qui est positif, donc le sens de l'inégalité ne change pas :
-
-$$15 < 0{,}42\,n \qquad \text{donc} \qquad n > \frac{15}{0{,}42} \approx 35{,}7$$
-
-$n$ est un nombre entier, donc le laser est moins cher dès $n = 36$.
-
-**Étape 5.** Pour $n = 100$ :
-
-$$L(100) = 108 + 15 = 123 \qquad S(100) = 150$$
-
-**Conclusion.** Un gousset réel mesure 300 mm sur 400 mm, avec une hypoténuse de 500 mm et 1,2 m de découpe ; le laser coûte $L(n) = 1{,}08\,n + 15$ et devient moins cher que le sous-traitant à partir de 36 goussets ; pour 100 goussets, on choisit le laser (123 € contre 150 €).
+**Conclusion.** Le gousset réel mesure 300 mm sur 400 mm, avec une hypoténuse de 500 mm et 1,2 m de découpe. Le laser est moins cher à partir de 36 goussets. Pour 100 goussets, il coûte 123 € au lieu de 150 €.
 
 :::
 
@@ -757,18 +978,21 @@ k = 1 / 5
 ab, ac = 60 / k, 80 / k
 bc = math.sqrt(ab ** 2 + ac ** 2)
 contour = (ab + ac + bc) / 1000
-print(f"AB = {ab:.0f} mm, AC = {ac:.0f} mm, BC = {bc:.0f} mm, contour = {contour:.1f} m")
+print(f"AB = {ab:.0f} mm, AC = {ac:.0f} mm, BC = {bc:.0f} mm")
+print(f"contour = {contour:.1f} m".replace(".", ","))
+
 def laser(n):
     return 0.90 * contour * n + 15
-
 
 def sous_traitant(n):
     return 1.5 * n
 
-
 premier = next(n for n in range(1, 200) if laser(n) < sous_traitant(n))
-print(f"égalité pour n = {15 / (1.5 - 0.90 * contour):.1f} ; laser moins cher dès {premier} goussets")
-print(f"100 goussets : laser {laser(100):.0f} €, sous-traitant {sous_traitant(100):.0f} €")
+n0 = 15 / (1.5 - 0.90 * contour)
+print(f"égalité pour n = {n0:.1f}".replace(".", ","))
+print(f"laser moins cher dès {premier} goussets")
+print(f"100 goussets : laser {laser(100):.0f} €")
+print(f"100 goussets : sous-traitant {sous_traitant(100):.0f} €")
 ```
 
 ![Les droites L(n) = 1,08 n + 15 (laser) et S(n) = 1,5 n (sous-traitant) se croisent en n ≈ 35,7 ; à 100 goussets, le laser coûte 123 € et le sous-traitant 150 €](img/prop-graphe-ex7.svg)
@@ -784,15 +1008,39 @@ print(f"100 goussets : laser {laser(100):.0f} €, sous-traitant {sous_traitant(
 
 # Ce qu'il faut retenir
 
-- Une situation de proportionnalité multiplie toujours par le même nombre ; sa représentation graphique passe par l'origine :
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Un abonnement coûte 12 € par mois, plus 3 € par séance. Inès affirme : « Avec deux fois plus de séances, je paierai deux fois plus. » Vrai ou faux ? Justifiez avec 4 et 8 séances.
+2. Sur une carte à l'échelle 1:25 000, deux villages sont à 6 cm l'un de l'autre. Quelle est la distance réelle, en kilomètres ?
+3. Une veste coûte 63 € après une remise de 30 %. Quel était son prix avant la remise ?
+4. Une droite passe par les points (2 ; 11) et (6 ; 23).
+   - **Question a.** Calculez son coefficient directeur.
+   - **Question b.** Calculez son ordonnée à l'origine.
+5. Cette question vient du cours sur les statistiques. Le prix d'un même article dans cinq magasins est de 12, 15, 11, 14 et 13 €. Calculez le prix moyen.
+
+**Solution**
+
+1. **Faux : 4 séances coûtent 24 € et 8 séances coûtent 36 €.** Le double de 24 serait 48. Les 12 € fixes ne doublent pas. À revoir : [Une fonction, c'est une machine plus générale](#une-fonction-c-est-une-machine-plus-generale).
+2. **1,5 km.** On multiplie 6 cm par 25 000 : cela fait 150 000 cm, soit 1 500 m. À revoir : le piège n°2 dans [Pièges classiques](#pieges-classiques).
+3. **90 €.** Le coefficient de la remise est 0,7, et 63 divisé par 0,7 donne 90. À revoir : [Pourcentages et coefficients multiplicateurs](#pourcentages-et-coefficients-multiplicateurs).
+4. **La fonction est $f(x) = 3x + 5$.** À revoir : [La fonction affine](#la-fonction-affine).
+   - **Réponse a.** On monte de 12 quand on avance de 4 : le coefficient directeur est 3.
+   - **Réponse b.** 11 moins 3 fois 2 donne 5.
+5. **13 €.** La somme vaut 65, et 65 divisé par 5 donne 13. À revoir : [statistiques descriptives](../fil-4-statistiques/statistiques-descriptives.md).
+
+## L'essentiel
+
+- Proportionnalité : on multiplie toujours par le même nombre, et la droite passe par l'origine :
   - $\boldsymbol{y = k\,x}$
-- Une fonction affine ajoute une part fixe ; sa droite coupe l'axe des ordonnées en $b$ :
+- Fonction affine : on ajoute une part fixe, et la droite coupe l'axe vertical en $b$ :
   - $\boldsymbol{f(x) = a\,x + b}$
   - $\boldsymbol{a = \dfrac{f(x_2) - f(x_1)}{x_2 - x_1}}$
-- Des évolutions successives se composent en multipliant les coefficients multiplicateurs :
+- Pourcentages : on multiplie par le coefficient, et on divise pour revenir en arrière :
   - $\boldsymbol{c = 1 + \dfrac{t}{100}}$
-- Image mentale : la droite, son coefficient directeur (ce que coûte une unité de plus) et son ordonnée à l'origine (la part fixe).
-- En GMP : échelles de plans, chiffrage, prix de revient, choix d'un procédé selon la taille de série.
+- À quoi cela sert : lire un plan, calculer un prix, choisir entre deux tarifs.
+- Image mentale : un taxi. Le compteur part de $b$, puis monte de $a$ à chaque kilomètre.
 
 # Récapitulatif / antisèche
 
@@ -801,14 +1049,21 @@ print(f"100 goussets : laser {laser(100):.0f} €, sous-traitant {sous_traitant(
 | Passer du réel au plan, et retour | $y = kx$ et $x = \frac{y}{k}$ | Exercice 1 |
 | Écrire un coût de série | $C(n) = an + b$ | Exemple travaillé |
 | Retrouver une quantité pour un coût | résoudre $an + b = c$ | Exemple travaillé |
-| Calculer un prix de revient | $\frac{C(n)}{n}$ | Exemple travaillé, exercices 4 et 6 |
+| Calculer le coût moyen d'une pièce | $\frac{C(n)}{n}$ | Exemple travaillé, exercices 4 et 6 |
 | Composer des pourcentages | multiplier les coefficients $1 + \frac{t}{100}$ | Exercice 2 |
 | Reconnaître la proportionnalité | quotients $\frac{y}{x}$ tous égaux | Exercice 3 |
 | Retrouver une fonction affine | $a = \frac{y_2 - y_1}{x_2 - x_1}$, puis $b = y_1 - a\,x_1$ | Exercice 4 |
 | Revenir avant une remise | diviser par le coefficient $1 - \frac{t}{100}$ | Exercice 5 |
-| Comparer deux procédés | résoudre $C_A(n) = C_B(n)$, lire le graphique | Exercices 6 et 7 |
+| Comparer deux tarifs | résoudre $C_A(n) = C_B(n)$, lire le graphique | Exercices 6 et 7 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf) : preuves « Pourquoi les points sont alignés avec l'origine » et « Le coefficient directeur à partir de deux points ».
+- [Ministère de l'Éducation nationale, *Exemples pour la mise en œuvre des programmes, cycle 4, mathématiques*, 2026](https://eduscol.education.gouv.fr/sites/default/files/document/exemple-mise-en-oeuvre-c4-mathematiques0pdf-126080.pdf) : coefficient multiplicateur, fonctions linéaires et affines en 3e.
+
+## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Reconnaître une situation de proportionnalité](https://youtu.be/dz5hBWSaWPc)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Appliquer une situation de proportionnalité](https://youtu.be/FhqOfIHSs-8)

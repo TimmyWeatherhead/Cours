@@ -1,31 +1,45 @@
 ---
 id: Timmy-MAT-LIN-FREF-001
 titre: Fonctions de référence et second degré : carré, inverse, racine, parabole
-niveau: debutant-intermediaire
+niveau: debutant
 classe: Seconde
 filiere: [lycée]
-tags: [seconde, premiere, fonctions de référence, second degré, parabole, discriminant, optimisation]
+tags: [seconde, fonctions de référence, variations, extremum, parabole, inéquation, optimisation]
+metiers: [Réglage machine, Conception mécanique et calcul]
 ordre: 2
-resume: Les quatre courbes à reconnaître (x², 1/x, √x, x³), puis la parabole du second degré : sommet, racines et discriminant, appliqués au meilleur pliage d'une tôle.
+resume: Cinq courbes à reconnaître, celles du carré, de l'inverse, de la racine carrée, du cube et de la valeur absolue, avec leur sens de variation. Puis la parabole, quand son écriture est donnée : le sommet se lit sur un carré, les racines et le signe sur un produit, jusqu'au meilleur pliage d'une tôle.
 ---
 
 > **Fil rouge 1 (linéarité & modélisation)** · **Vient de** : [proportionnalité et fonctions](proportionnalite-fonctions.md) (3ème) · **Sert à** : [polynômes du second degré (1ère)](polynomes-second-degre.md) → [dérivation (1ère)](derivation-vitesse.md) → [exponentielle et logarithme](exponentielle-logarithme.md) → équations différentielles (BUT) · et, quand une équation ne se résout plus à la main, la [dichotomie](../fil-5-algorithmique/dichotomie.md) (fil 5)
 
-> **Programme officiel** · Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026) · fonctions : courbe représentative, variations, tableau de variations, extremums ; fonctions de référence carré, inverse, racine carrée, cube, valeur absolue · la forme canonique, le discriminant et le signe du second degré sont au programme de spécialité de première (approfondissement)
+> **Programme officiel** · Programme de mathématiques de seconde générale et technologique (BO n° 14 du 2 avril 2026) · fonctions : courbe représentative, variations, tableau de variations, extremums ; fonctions de référence carré, inverse, racine carrée, cube, valeur absolue · la forme canonique, le discriminant et le signe du second degré sont au programme de spécialité de première : ici, les formes utiles sont données, et on les vérifie en développant
+
+**À la fin de ce cours, vous saurez :**
+
+- comparer deux nombres avec le sens de variation d'une fonction de référence (exercices 1, 2 et 3) ;
+- vérifier une forme donnée en la développant (exercices 4 à 7) ;
+- lire un maximum ou un minimum sur une écriture avec un carré (exercices 4, 6 et 7) ;
+- résoudre une inéquation avec un tableau de signes (exercices 4 à 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter en première lecture.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
 ## Toutes les dépendances ne sont pas droites
 
-La fonction affine a pour courbe représentative une droite : quand $x$ augmente de 1, $y$ augmente toujours de la même quantité, le coefficient directeur. C'est vrai pour le prix d'une barre au mètre ou pour l'allongement d'un ressort. Mais beaucoup de grandeurs de la mécanique ne se comportent pas ainsi.
+Votre scooter roule à 25 km/h, puis à 50 km/h. L'énergie à dissiper au freinage n'est pas doublée : elle est multipliée par 4. Une droite ne peut pas décrire cela.
 
-Toutes les dépendances ne sont pas des droites :
+Avec une fonction affine, quand $x$ augmente de 1, $y$ augmente toujours de la même quantité. Beaucoup de grandeurs se comportent autrement :
 
-- **Énergie.** Quand une voiture roule deux fois plus vite, son énergie est multipliée par 4, pas par 2.
-- **Fraise.** Quand on double le diamètre d'une fraise, sa vitesse de rotation doit être **divisée** par 2.
-- **Masse.** Quand on double la taille d'une pièce, sa masse est multipliée par 8.
+- **Vitesse et énergie.** Deux fois plus vite, quatre fois plus d'énergie.
+- **Diamètre d'un outil.** Une fraise est un outil qui taille le métal en tournant. Si son diamètre double, elle doit tourner deux fois moins vite.
+- **Taille d'une pièce.** Toutes les dimensions doublent : la masse est multipliée par 8.
 
-Ces dépendances dessinent des **courbes**, et reconnaître la forme de la courbe dit déjà comment la grandeur réagit.
+Ces dépendances dessinent des **courbes**. La forme de la courbe dit déjà comment la grandeur réagit.
 
 ::: facile
 Certaines grandeurs suivent une droite.
@@ -37,21 +51,22 @@ La forme de la courbe montre comment la grandeur change.
 
 ## Quatre courbes à reconnaître
 
-Chaque fonction de référence répond à une question simple : **que se passe-t-il si on double $x$ ?**
+Posez toujours la même question : **que se passe-t-il si on double $x$ ?**
 
 ```mermaid
 flowchart TB
     X["x"] --> C["x² · carré<br/>courbe en U<br/>ex. énergie ½mv²"]
     X --> I["1/x · inverse<br/>descend toujours<br/>ex. pression F / S"]
-    X --> R["√x · racine<br/>monte de moins en moins<br/>ex. v = √(2gh)"]
+    X --> R["√x · racine<br/>monte de moins en moins<br/>ex. côté d'un carré"]
     X --> K["x³ · cube<br/>monte très vite<br/>ex. volume a³"]
 ```
 
-- Le **carré** $x^2$ : doubler $x$ multiplie le résultat par $2^2 = 4$. C'est l'énergie cinétique $\tfrac{1}{2}mv^2$ ou la section d'un rond $\pi d^2/4$ : un arbre deux fois plus gros a une section quatre fois plus grande. La courbe a la forme d'un **U**, car $(-3)^2 = 3^2$ : elle est symétrique par rapport à l'axe vertical.
-- L'**inverse** $1/x$ : doubler $x$ **divise** le résultat par 2. C'est la vitesse de rotation $N = \dfrac{1000\,V_c}{\pi D}$ à vitesse de coupe fixée, ou la pression $p = F/S$ à force fixée. La courbe descend toujours et ne touche jamais les axes : on ne divise pas par 0.
-- La **racine** $\sqrt{x}$ : il faut multiplier $x$ par 4 pour doubler le résultat. Une pièce qui tombe de 4 fois plus haut n'arrive que 2 fois plus vite, car $v = \sqrt{2gh}$. La courbe monte, mais de moins en moins.
-- Le **cube** $x^3$ : doubler $x$ multiplie le résultat par $2^3 = 8$. Une maquette à l'échelle 1/2 pèse 8 fois moins que la vraie pièce. La courbe monte de plus en plus vite.
-- La **valeur absolue** $|x|$, cinquième fonction de référence de seconde, donne la distance de $x$ à 0 : $|-3| = |3| = 3$. Sa courbe a la forme d'un **V**. En atelier, $|d - 25|$ est l'écart d'un diamètre mesuré $d$ à la cote nominale 25 mm, qu'il soit trop grand ou trop petit.
+- **Le carré** $x^2$ est multiplié par 4. Un arbre deux fois plus gros a une section quatre fois plus grande. La courbe est un **U**, symétrique, car $(-3)^2 = 3^2$.
+- **L'inverse** $\dfrac{1}{x}$ est divisé par 2. Une même force sur une surface double donne une pression moitié. La courbe ne touche jamais les axes : on ne divise pas par 0.
+- **La racine carrée** $\sqrt{x}$ n'est multipliée que par 1,41. Il faut multiplier $x$ par 4 pour la doubler. La courbe monte de moins en moins vite.
+- **Le cube** $x^3$ est multiplié par 8. Une maquette à l'échelle 1/2 pèse 8 fois moins que la pièce. La courbe monte de plus en plus vite.
+
+Une cinquième fonction complète la liste : la **valeur absolue** $|x|$. Elle donne la distance de $x$ à 0, donc $|-3| = |3| = 3$. Sa courbe est un **V**. À l'atelier, $|d - 25|$ mesure l'écart d'un diamètre $d$ à la cote de 25 mm demandée par le plan.
 
 ::: facile
 On double $x$.
@@ -68,13 +83,13 @@ On double $x$.
 ::: niveau 3ème
 Une fonction affine $x \mapsto ax + b$ a pour représentation graphique une droite. Quand la formule contient un carré, comme $f(x) = ax^2 + bx + c$ avec un nombre $a$ différent de 0, la représentation graphique n'est plus une droite : c'est une courbe en U, appelée **parabole**. C'est la même courbe que celle de $x \mapsto x^2$, mais déplacée, étirée et parfois retournée.
 
-Le nombre $a$, qui multiplie $x^2$, décide de l'allure : si $a$ est positif, le U s'ouvre vers le haut et la courbe a un **point le plus bas** ; si $a$ est négatif, le U est retourné et la courbe a un **point le plus haut**. Plus $a$ est éloigné de 0, plus le U est étroit.
+Le nombre $a$, qui multiplie $x^2$, décide de l'allure. Si $a$ est positif, le U s'ouvre vers le haut et la courbe a un **point le plus bas**. Si $a$ est négatif, le U est retourné et la courbe a un **point le plus haut**. Plus $a$ est éloigné de 0, plus le U est étroit.
 :::
 
 ::: niveau Seconde
 Le **second degré** (étudié en détail en classe de première) généralise le carré : toute fonction $f(x) = ax^2 + bx + c$ (avec $a \ne 0$) dessine une **parabole**. C'est la même courbe en U que $x^2$, mais déplacée, étirée et parfois retournée.
 
-Le nombre $a$ décide de l'allure : si $a > 0$, le U s'ouvre vers le haut et la courbe a un **point le plus bas** ; si $a < 0$, le U est retourné et la courbe a un **point le plus haut**. Plus $|a|$ est grand, plus le U est étroit.
+Le nombre $a$ décide de l'allure. Si $a > 0$, le U s'ouvre vers le haut et la courbe a un **point le plus bas**. Si $a < 0$, le U est retourné et la courbe a un **point le plus haut**. Plus $|a|$ est grand, plus le U est étroit.
 :::
 
 ::: facile
@@ -90,7 +105,7 @@ Si $a$ est négatif, le U s'ouvre vers le bas.
 ::: niveau 3ème
 Le point le plus bas (ou le plus haut) de la courbe s'appelle le **sommet**. En conception, c'est souvent la réponse cherchée : la section la plus grande, le coût le plus faible, la hauteur maximale d'un jet.
 
-Si on plie la feuille le long de la droite verticale qui passe par le sommet, les deux moitiés de la parabole se superposent : la courbe est **symétrique** par rapport à cette droite. Deux nombres placés à la même distance du sommet, l'un à gauche et l'autre à droite, ont donc la même image.
+Plions la feuille le long de la droite verticale qui passe par le sommet. Les deux moitiés de la parabole se superposent : la courbe est **symétrique** par rapport à cette droite. Deux nombres placés à la même distance du sommet, l'un à gauche et l'autre à droite, ont donc la même image.
 :::
 
 ::: niveau Seconde
@@ -112,218 +127,312 @@ Près du sommet, la courbe est presque plate.
 
 <!-- zone-niveau racines-axe : 3ème → Seconde -->
 ::: niveau 3ème
-Résoudre l'équation $ax^2 + bx + c = 0$, c'est chercher les antécédents de 0 par la fonction, c'est-à-dire les points où la parabole **coupe l'axe des abscisses** (l'axe horizontal). Ces nombres s'appellent les **racines**.
+Où la courbe **coupe-t-elle l'axe horizontal** ? Là où $f(x) = 0$. Ces nombres s'appellent les **racines** : ce sont les antécédents de 0.
 
-Selon la position de la courbe, il y a deux points, un seul (le sommet touche l'axe) ou aucun (la parabole passe entièrement au-dessus ou au-dessous de l'axe).
-
-Un nombre calculé à partir de $a$, $b$ et $c$, le **discriminant** $\Delta$, dit lequel des trois cas on a, avant même de résoudre.
+La parabole peut couper l'axe en deux points, le toucher en un seul, son sommet, ou ne jamais le rencontrer.
 :::
 
 ::: niveau Seconde
-Résoudre $ax^2 + bx + c = 0$, c'est chercher où la parabole **coupe l'axe des abscisses**. Selon sa position, il y a deux points, un seul (le sommet touche l'axe) ou aucun (la parabole passe entièrement au-dessus ou au-dessous). Le **discriminant** $\Delta$ dit lequel des trois cas on a, avant même de calculer.
+Résoudre $f(x) = 0$, c'est chercher où la parabole **coupe l'axe des abscisses**. Il y a deux points, un seul (le sommet touche l'axe) ou aucun. Quand $f(x)$ est écrit comme un produit, on lit les racines : un produit est nul si et seulement si un de ses facteurs est nul.
 :::
+
+En Première, un calcul donnera les racines à partir de $a$, $b$ et $c$ : voir les [polynômes du second degré](polynomes-second-degre.md). En Seconde, l'écriture utile est donnée.
 
 ```mermaid
 flowchart TB
-    F["f(x) = ax² + bx + c"] --> S["Signe de a<br/>a > 0 : minimum<br/>a < 0 : maximum"]
-    F --> T["Sommet<br/>x = −b / (2a)<br/>le meilleur point"]
-    F --> D["Discriminant<br/>Δ = b² − 4ac<br/>0, 1 ou 2 racines"]
+    F["Une même parabole,<br/>deux écritures"] --> S["Avec un carré<br/>a(x − α)² + β"]
+    F --> D["Avec un produit<br/>a(x − x₁)(x − x₂)"]
+    S --> T["Sommet :<br/>le meilleur point"]
+    D --> R["Racines<br/>et signe"]
 ```
 
-> **À retenir** : reconnaître la **forme** d'une dépendance (droite, U, hyperbole, racine, cube) dit déjà l'essentiel : où elle monte, où elle descend, où se trouve son meilleur point.
+> **À retenir** : la forme d'une courbe dit où elle monte, où elle descend et où se trouve son meilleur point.
 
 ::: facile
 Les **racines** sont les points où la courbe coupe l'axe horizontal.
 Il peut y avoir 2 points, 1 point ou 0 point.
-Le **discriminant** $\Delta$ dit combien il y a de points.
+Un produit vaut 0 quand un de ses facteurs vaut 0.
 :::
 
 # Les formules
 
 ## Les fonctions de référence
 
-| Fonction | Définie pour | Variations | Exemple GMP |
+Une fonction est **croissante** quand elle garde l'ordre, et **décroissante** quand elle l'inverse. Les intervalles se notent avec des crochets : $[0 \,; +\infty[$ contient tous les nombres positifs, 0 compris.
+
+| Fonction | Définie pour | Variations | Exemple à l'atelier |
 |---|---|---|---|
-| $x \mapsto x^2$ | tout $x$ | décroissante sur $]-\infty \,; 0]$, croissante sur $[0 \,; +\infty[$ | énergie cinétique $\tfrac{1}{2}mv^2$, section $\pi d^2/4$ |
-| $x \mapsto \dfrac{1}{x}$ | $x \ne 0$ | décroissante sur $]-\infty \,; 0[$ **et** sur $]0 \,; +\infty[$ | $N = \dfrac{1000\,V_c}{\pi D}$, pression $p = F/S$ |
-| $x \mapsto \sqrt{x}$ | $x \ge 0$ | croissante | vitesse de chute $v = \sqrt{2gh}$ |
-| $x \mapsto x^3$ | tout $x$ | croissante | volume $a^3$, masse à l'échelle $k^3$ |
+| $x \mapsto x^2$ | tout $x$ | décroissante sur $]-\infty \,; 0]$, croissante sur $[0 \,; +\infty[$ | section d'un rond, énergie de mouvement |
+| $x \mapsto \dfrac{1}{x}$ | $x \ne 0$ | décroissante sur $]-\infty \,; 0[$ **et** sur $]0 \,; +\infty[$ | vitesse de rotation d'un outil |
+| $x \mapsto \sqrt{x}$ | $x \ge 0$ | croissante | côté d'une plaque carrée |
+| $x \mapsto x^3$ | tout $x$ | croissante | volume et masse d'une pièce |
 | $x \mapsto \lvert x \rvert$ | tout $x$ | décroissante sur $]-\infty \,; 0]$, croissante sur $[0 \,; +\infty[$ | écart à la cote $\lvert d - 25 \rvert$ |
 
-Le sens de variation sert à **comparer** sans calculer : si une fonction est croissante sur un intervalle, elle range les images dans le même ordre que les nombres de cet intervalle ; si elle est décroissante, elle inverse l'ordre.
+Par exemple, $1{,}5 < 1{,}6$ et le carré est croissant pour les nombres positifs, donc $1{,}5^2 < 1{,}6^2$, sans aucun calcul.
+
+::: demonstration Le sens de variation du carré, de la racine et de l'inverse
+
+**Données.** Deux nombres $u$ et $v$ avec $0 < u < v$.
+
+**On cherche.** L'ordre de $u^2$ et $v^2$, de $\sqrt{u}$ et $\sqrt{v}$, puis de $\dfrac{1}{u}$ et $\dfrac{1}{v}$.
+
+**Raisonnement.** Démonstration directe : pour comparer deux nombres, on étudie le signe de leur différence.
+
+**Étape 1, les trois différences.** On les transforme pour lire leur signe :
+
+:::: calcul Le signe des différences
+- [3] Pour le carré, on reconnaît une identité remarquable :
+
+  $$v^2 - u^2 = (v - u)(v + u)$$
+
+- [4] Pour la racine, la même identité avec $\sqrt{u}$ et $\sqrt{v}$ donne $v - u = (\sqrt{v} - \sqrt{u})(\sqrt{v} + \sqrt{u})$, donc :
+
+  $$\sqrt{v} - \sqrt{u} = \frac{v - u}{\sqrt{v} + \sqrt{u}}$$
+
+- [1] Pour l'inverse, on réduit au même dénominateur :
+
+  $$\frac{1}{v} - \frac{1}{u} = \frac{u - v}{u\,v}$$
+
+::::
+
+**Étape 2, les signes.** On sait que $u < v$, donc $v - u$ est positif et $u - v$ est négatif. Or $v + u$, $\sqrt{v} + \sqrt{u}$ et $u\,v$ sont positifs.
+
+Les deux premières différences sont donc positives : $u^2 < v^2$ et $\sqrt{u} < \sqrt{v}$. La troisième est négative : $\dfrac{1}{v} < \dfrac{1}{u}$.
+
+**Conclusion.** Pour les nombres positifs, le carré et la racine carrée gardent l'ordre : ils sont croissants. L'inverse change l'ordre : il est décroissant.
+
+**Source.** [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021, partie « Variations et extrema »](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf)
+
+:::
 
 **Ce que cela représente.**
 
-- **Données.** Les quatre courbes $x^2$, $\dfrac{1}{x}$, $\sqrt{x}$ et $x^3$ sur les mêmes axes.
-- **Méthode.** On remplace $x$ par 1 : $1^2 = 1$, $1/1 = 1$, $\sqrt{1} = 1$ et $1^3 = 1$.
-- **Résultat.** Les quatre courbes passent par $(1 \,; 1)$ ; pour $x > 1$, $\dfrac{1}{x} < \sqrt{x} < x^2 < x^3$.
-- **Interprétation.** Une courbe qui monte garde l'ordre, une courbe qui descend l'inverse. La parabole descend jusqu'en 0 puis remonte ; l'hyperbole a deux branches, car $x = 0$ est interdit.
+- **Données.** Les courbes de $x^2$, $\dfrac{1}{x}$, $\sqrt{x}$ et $x^3$ sur les mêmes axes.
+- **Méthode.** On prend $x = 4$ et on compare les images.
+- **Résultat.** Pour $x > 1$, l'ordre est toujours le même :
+
+  $$\frac{1}{4} < \sqrt{4} < 4^2 < 4^3$$
+
+- **Interprétation.** Les quatre courbes se croisent en $(1 \,; 1)$. Après ce point, le cube monte le plus vite et l'inverse descend.
 
 ![Les quatre fonctions de référence sur les mêmes axes : x² (bleu) descend puis monte, 1/x (orange) en deux branches qui descendent, √x (violet) et x³ (vert) montent ; toutes passent par (1 ; 1)](img/second-degre-reference.svg)
 
-## Approfondissement : la forme canonique et le sommet (classe de première)
+## Le sommet, lu sur un carré
 
-On part de $f(x) = ax^2 + bx + c$ et on fait apparaître un carré. On met $a$ en facteur dans les deux premiers termes :
-
-$$f(x) = a\left(x^2 + \frac{b}{a}\,x\right) + c$$
-
-On reconnaît le début de $\left(x + \dfrac{b}{2a}\right)^2 = x^2 + \dfrac{b}{a}\,x + \dfrac{b^2}{4a^2}$. Il suffit donc de retirer le terme en trop :
-
-$$f(x) = a\left(x + \frac{b}{2a}\right)^2 - \frac{b^2 - 4ac}{4a}$$
-
-C'est la **forme canonique**, qu'on écrit
+Une fonction du second degré peut s'écrire avec un seul carré :
 
 $$f(x) = a\,(x - \alpha)^2 + \beta$$
 
-$$\alpha = -\frac{b}{2a} \qquad \beta = f(\alpha)$$
+- $a$ : le nombre qui multiplie le carré ; il est différent de 0 ;
+- $\alpha$ (« alpha ») : l'abscisse du sommet ;
+- $\beta$ (« bêta ») : l'ordonnée du sommet.
 
-Pourquoi le sommet est-il en $\alpha$ ? Le carré $(x - \alpha)^2$ est toujours positif ou nul, et il vaut 0 seulement pour $x = \alpha$. Si $a > 0$, $f(x)$ vaut donc au moins $\beta$, et l'atteint en $\alpha$ : c'est le minimum. Si $a < 0$, c'est le maximum. Le sommet est le point $S(\alpha \,; \beta)$.
+Par exemple, $f(x) = (x - 5)^2 + 2$ a pour minimum 2, atteint pour $x = 5$.
 
-**Ce que cela représente.**
+Si $a > 0$, $\beta$ est le **minimum** de $f$. Si $a < 0$, c'est son **maximum**.
 
-- **Données.** Panneau 1 du dessin : la parabole $f(x) = x^2 - 4x + 3$, avec $a = 1$, $b = -4$, $c = 3$.
-- **Méthode.** On calcule l'abscisse du sommet :
+::: demonstration Pourquoi le sommet se lit sur le carré
 
-  $$\alpha = -\frac{b}{2a} = -\frac{-4}{2 \times 1} = 2$$
+**Données.** La fonction $f(x) = a\,(x - \alpha)^2 + \beta$, avec $a \ne 0$.
 
-  puis son ordonnée, en remplaçant $x$ par 2 :
+**On cherche.** La plus petite ou la plus grande valeur de $f(x)$.
 
-  $$\beta = f(2) = 2^2 - 4 \times 2 + 3 = 4 - 8 + 3 = -1$$
+**Raisonnement.** Démonstration directe : un carré n'est jamais négatif, et il est nul seulement quand le nombre est nul.
 
-- **Résultat.** $f(x) = (x - 2)^2 - 1$ et le sommet est $S(2 \,; -1)$ ; par symétrie, $f(0) = 3$ et $f(4) = 16 - 16 + 3 = 3$ (points bleus).
-- **Interprétation.** La courbe est la parabole $x^2$ décalée de 2 vers la droite et de 1 vers le bas ; la droite $x = 2$ est son **axe de symétrie**.
+**Étape 1, comparer à $\beta$.** On calcule l'écart entre $f(x)$ et $\beta$ :
 
-![1. f(x) = x² − 4x + 3 = (x − 2)² − 1 : sommet S(2 ; −1) sur l'axe x = 2, racines 1 et 3 symétriques, f(0) = f(4) = 3. 2. x² − 4x + 3 (Δ = 4, deux racines), x² − 4x + 4 (Δ = 0, une racine 2), x² − 4x + 5 (Δ = −4, aucune racine)](img/second-degre-sommet-racines.svg)
+:::: calcul L'écart au sommet
+- [3] On calcule l'image de $\alpha$ :
 
-## Approfondissement : le discriminant (classe de première)
+  $$f(\alpha) = a\,(\alpha - \alpha)^2 + \beta = \beta$$
 
-Dans la forme canonique, le nombre $b^2 - 4ac$ est apparu tout seul. On l'appelle **discriminant** :
+- [4] On soustrait $\beta$ :
 
-$$\Delta = b^2 - 4ac$$
+  $$f(x) - \beta = a\,(x - \alpha)^2$$
 
-Résoudre $f(x) = 0$ revient alors à résoudre
+- [1] Le carré est positif ou nul, donc l'écart a le signe de $a$, ou bien il est nul :
 
-$$\left(x + \frac{b}{2a}\right)^2 = \frac{\Delta}{4a^2}$$
+  $$(x - \alpha)^2 \ge 0$$
 
-Le membre de gauche est un carré, donc positif. Trois cas :
+::::
 
-- **$\Delta > 0$** : on prend les deux racines carrées, positive et négative, et on obtient deux solutions :
+**Étape 2, conclure selon le signe de $a$.** Si $a > 0$, alors $f(x) \ge \beta$ pour tout $x$. Si $a < 0$, alors $f(x) \le \beta$ pour tout $x$. Dans les deux cas, la valeur $\beta$ est atteinte pour $x = \alpha$.
 
-  $$x_1 = \frac{-b - \sqrt{\Delta}}{2a} \qquad x_2 = \frac{-b + \sqrt{\Delta}}{2a}$$
+**Conclusion.** Le nombre $\beta$ est le minimum de $f$ si $a > 0$, et son maximum si $a < 0$. Le sommet est le point $S(\alpha \,; \beta)$.
 
-- **$\Delta = 0$** : une seule solution, le sommet touche l'axe :
+**Source.** [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021, partie « Variations et extrema », même raisonnement sur « La piscine de Saint-Malo »](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf)
 
-  $$x_0 = -\frac{b}{2a}$$
-
-- **$\Delta < 0$** : un carré ne peut pas être négatif, il n'y a **aucune racine réelle**. La parabole ne coupe pas l'axe.
-
-Quand il y a deux racines, la **forme factorisée** est $f(x) = a\,(x - x_1)(x - x_2)$, et le sommet est exactement **au milieu** des deux racines, par symétrie.
+:::
 
 **Ce que cela représente.**
 
-- **Données.** Panneau 2 du dessin : trois paraboles de même forme, montées de 1 à chaque fois.
-- **Méthode.** On calcule $\Delta = b^2 - 4ac$ pour chacune.
-- **Résultat.** Bleu, $x^2 - 4x + 3$ : $\Delta = 16 - 12 = 4 > 0$, deux racines, de milieu $x = 2$ :
+- **Données.** La parabole $f(x) = x^2 - 4x + 3$ (partie 1 du dessin). On donne l'écriture $(x - 2)^2 - 1$.
+- **Méthode.** On vérifie l'écriture donnée en la développant :
 
-  $$x_1 = \frac{4 - 2}{2} = 1 \qquad x_2 = \frac{4 + 2}{2} = 3$$
+  $$(x - 2)^2 - 1 = x^2 - 4x + 4 - 1 = x^2 - 4x + 3$$
 
-  Violet, $x^2 - 4x + 4 = (x - 2)^2$ : $\Delta = 16 - 16 = 0$, le sommet $(2 \,; 0)$ touche l'axe. Orange, $x^2 - 4x + 5$ : $\Delta = 16 - 20 = -4 < 0$, le sommet $(2 \,; 1)$ reste au-dessus.
-- **Interprétation.** Le signe de $\Delta$ dit si la parabole **coupe** l'axe des abscisses : 2, 1 ou 0 points.
+- **Résultat.** On lit $\alpha = 2$ et $\beta = -1$ : le sommet est $S(2 \,; -1)$.
+- **Interprétation.** C'est la courbe de $x^2$, décalée de 2 vers la droite et de 1 vers le bas. La droite $x = 2$ est son axe de symétrie.
 
-| Symbole | Signification | Lecture graphique |
+![1. f(x) = x² − 4x + 3 = (x − 2)² − 1 : sommet S(2 ; −1) sur l'axe x = 2, racines 1 et 3 symétriques, f(0) = f(4) = 3. 2. La même parabole à trois hauteurs : x² − 4x + 3 coupe l'axe en deux points, x² − 4x + 4 le touche en un point, x² − 4x + 5 reste au-dessus](img/second-degre-sommet-racines.svg)
+
+## Les racines et le signe, lus sur un produit
+
+Quand la parabole coupe l'axe en deux points, $f(x)$ s'écrit comme un produit :
+
+$$f(x) = a\,(x - x_1)(x - x_2)$$
+
+- $a$ : le même nombre que devant $x^2$ ;
+- $x_1$ et $x_2$ : les deux racines, avec $x_1 < x_2$.
+
+Par exemple, $2(x - 1)(x - 5)$ s'annule pour $x = 1$ et pour $x = 5$.
+
+**La règle.** $f(x)$ a le signe de $a$, sauf entre les racines.
+
+| $x$ | $-\infty$ | | $x_1$ | | $x_2$ | | $+\infty$ |
+|---|---|---|---|---|---|---|---|
+| $x - x_1$ | | $-$ | 0 | $+$ | | $+$ | |
+| $x - x_2$ | | $-$ | | $-$ | 0 | $+$ | |
+| $(x - x_1)(x - x_2)$ | | $+$ | 0 | $-$ | 0 | $+$ | |
+
+::: demonstration Le signe d'un produit de deux facteurs
+
+**Données.** La fonction $f(x) = a\,(x - x_1)(x - x_2)$, avec $a \ne 0$ et $x_1 < x_2$.
+
+**On cherche.** Les racines et le signe de $f(x)$.
+
+**Raisonnement.** Démonstration directe : on étudie le signe de chaque facteur, puis on applique la règle des signes.
+
+**Étape 1, les racines.** Un produit est nul si et seulement si un de ses facteurs est nul. Comme $a \ne 0$, $f(x) = 0$ pour $x = x_1$ ou $x = x_2$, et seulement là.
+
+**Étape 2, les signes.** On place $x$ par rapport aux deux racines :
+
+:::: calcul Trois positions pour x
+- [3] Si $x < x_1$, les deux facteurs sont négatifs, donc le produit est positif :
+
+  $$(x - x_1)(x - x_2) > 0$$
+
+- [4] Si $x_1 < x < x_2$, le premier facteur est positif et le second est négatif :
+
+  $$(x - x_1)(x - x_2) < 0$$
+
+- [1] Si $x > x_2$, les deux facteurs sont positifs :
+
+  $$(x - x_1)(x - x_2) > 0$$
+
+::::
+
+**Étape 3, multiplier par $a$.** Un nombre $a$ positif garde ces signes ; un nombre $a$ négatif les change tous.
+
+**Conclusion.** $f(x)$ a le signe de $a$ à l'extérieur des racines, et le signe contraire entre les racines.
+
+**Source.** [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021, partie « Fonctions de référence », tableau de signes de $x(x - 1)$](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf)
+
+:::
+
+**Ce que cela représente.**
+
+- **Données.** La même parabole, $f(x) = x^2 - 4x + 3$. On donne l'écriture $(x - 1)(x - 3)$.
+- **Méthode.** On développe pour vérifier :
+
+  $$(x - 1)(x - 3) = x^2 - 3x - x + 3 = x^2 - 4x + 3$$
+
+- **Résultat.** Les racines sont 1 et 3, et $f(x) < 0$ pour $1 < x < 3$.
+- **Interprétation.** Entre 1 et 3, la courbe passe sous l'axe. Le sommet est au milieu, en $x = 2$. Montée de 1, elle ne touche plus l'axe qu'en un point ; montée encore, elle ne le touche plus (partie 2 du dessin).
+
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
-| $a$ | ouverture et sens du U | $a > 0$ : minimum ; $a < 0$ : maximum |
-| $\alpha$, $\beta$ | coordonnées du sommet | le meilleur (ou le pire) point |
-| $\Delta$ | nombre de racines | 0, 1 ou 2 points sur l'axe des abscisses |
-| $x_1$, $x_2$ | racines | là où $f(x) = 0$ |
-
-## Approfondissement : le signe d'un second degré (classe de première)
-
-Pour résoudre une inéquation comme $f(x) \ge 0$, on regarde la courbe. Une parabole en U ($a > 0$) est **sous l'axe entre ses racines** et au-dessus à l'extérieur. Retournée ($a < 0$), c'est l'inverse. Retenir : **« signe de $a$ à l'extérieur des racines »**.
-
-En classe : les fonctions de référence, leurs variations et le signe d'un produit de facteurs affines se voient en **seconde** ; la forme canonique, le discriminant et le signe du second degré en **première** (spécialité). En seconde, on vérifie une forme canonique ou factorisée donnée en la **développant**, comme dans les démonstrations des exercices.
+| $a$ | sens du U : $a > 0$ vers le haut, $a < 0$ vers le bas | $-2$ pour l'aire de la gouttière |
+| $\alpha$, $\beta$ | coordonnées du sommet | pli de 7,5 cm, section de 112,5 cm² |
+| $x_1$, $x_2$ | racines, là où $f(x) = 0$ | plis de 0 et de 15 cm : aucune section |
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    P["Droite (3ème)<br/>linéaire, affine"] --> N["Courbes<br/>(2nde, 1ère)<br/>référence<br/>second degré"]
-    N --> E1["Dérivation (1ère)<br/>sommet : f′(x) = 0"]
-    N --> E2["Exponentielle<br/>une 5e courbe"]
-    N --> E3["Dichotomie (fil 5)<br/>si Δ ne suffit pas"]
-    E1 --> E4["Optimisation<br/>EDO (BUT)"]
+    P["Droite (3ème)<br/>linéaire, affine"] --> N["Courbes (2nde)<br/>de référence,<br/>parabole"]
+    N --> E0["Second degré (1ère)<br/>trouver les formes"]
+    N --> E1["Dérivation (1ère)<br/>la pente au sommet"]
+    N --> E3["Dichotomie (fil 5)<br/>équations sans<br/>formule"]
 ```
 
-La droite avait un coefficient directeur constant ; la parabole a une pente qui **change**, et son sommet est le point où cette pente vaut zéro (la courbe y est horizontale). La dérivation (1ère) dira exactement cela : $f'(\alpha) = 0$ au sommet, et elle permettra de trouver le meilleur point de **n'importe quelle** courbe, pas seulement des paraboles.
+La droite montait toujours à la même allure. La parabole a une pente qui **change**, et elle est horizontale à son sommet. La [dérivation](derivation-vitesse.md) utilisera cette idée pour trouver le meilleur point de n'importe quelle courbe.
 
-Le second degré est aussi le dernier degré qu'on résout toujours avec une formule simple. Dès le degré 3, les formules deviennent impraticables et on passe aux méthodes numériques du fil 5, comme la dichotomie.
-
-On retrouvera le second degré là où on ne l'attend pas : en BUT, les valeurs propres d'une matrice $2 \times 2$ (algèbre linéaire) et l'équation caractéristique d'un système masse-ressort (équations différentielles) sont des équations du second degré, et le signe de $\Delta$ y dira si la pièce vibre ou non.
+Les [polynômes du second degré](polynomes-second-degre.md) apprennent à trouver soi-même les écritures données ici. Pour les équations qu'aucune formule simple ne résout, on cherche la solution par encadrement, avec la [dichotomie](../fil-5-algorithmique/dichotomie.md).
 
 # Exemple travaillé
 
-**Distance d'arrêt d'un pont roulant.** Un pont roulant déplace des charges dans un atelier. Quand l'opérateur freine à la vitesse $v$ (en m/min), le chariot roule encore sur une distance $d(v) = 0{,}01\,v^2 + 0{,}2\,v$ (en cm) avant de s'arrêter.
+**Distance d'arrêt d'un pont roulant.** Un pont roulant est une grue qui se déplace sous le toit de l'atelier. Quand l'opérateur freine à la vitesse $v$, en m/min, le chariot roule encore sur une distance $d(v)$, en cm :
 
-- **Terme $0{,}2\,v$.** Il vient du temps de réaction du frein : on roule à vitesse constante pendant ce temps.
-- **Terme $0{,}01\,v^2$.** Il vient du freinage lui-même : l'énergie à dissiper grandit comme $v^2$.
+$$d(v) = 0{,}01\,v^2 + 0{,}2\,v$$
 
-À quelle vitesse maximale peut-on rouler pour s'arrêter en moins de 3 cm ? (Cet exemple utilise le discriminant, vu en première.)
+- **Terme $0{,}2\,v$.** C'est la distance parcourue avant que le frein ne serre.
+- **Terme $0{,}01\,v^2$.** C'est le freinage lui-même.
+
+À quelle vitesse peut-on rouler pour s'arrêter en 3 cm au plus ? On donne l'écriture $0{,}01\,(v - 10)(v + 30)$ de $d(v) - 3$.
 
 ![1. Le pont roulant : le chariot avance à la vitesse v puis s'arrête après la distance d(v). 2. La courbe d(v) monte de plus en plus vite ; elle croise 3 cm pour v = 10 m/min, et vaut 8 cm à 20 m/min](img/second-degre-pont-roulant.svg)
 
-**Étape 1, écrire l'équation.** On cherche la vitesse pour laquelle la distance vaut exactement 3 cm, puis on passe tout du même côté pour avoir la forme $ax^2 + bx + c = 0$ :
+**Étape 1, écrire l'inéquation.** On veut $d(v) \le 3$, donc $d(v) - 3 \le 0$ :
 
-$$0{,}01\,v^2 + 0{,}2\,v = 3 \iff 0{,}01\,v^2 + 0{,}2\,v - 3 = 0$$
+$$0{,}01\,v^2 + 0{,}2\,v - 3 \le 0$$
 
-On lit $a = 0{,}01$, $b = 0{,}2$ et $c = -3$.
+**Étape 2, vérifier l'écriture donnée.** On la développe :
 
-**Étape 2, calculer le discriminant.** Il dit combien de solutions on doit attendre :
+$$0{,}01\,(v^2 + 30\,v - 10\,v - 300) = 0{,}01\,v^2 + 0{,}2\,v - 3$$
 
-$$\Delta = 0{,}2^2 - 4 \times 0{,}01 \times (-3) = 0{,}04 + 0{,}12 = 0{,}16$$
+**Étape 3, lire les racines.** Le produit $0{,}01\,(v - 10)(v + 30)$ est nul pour $v = 10$ et pour $v = -30$.
 
-$\Delta > 0$ : deux racines, et $\sqrt{\Delta} = 0{,}4$.
+**Étape 4, lire le signe.** Le nombre 0,01 est positif : le produit est négatif **entre** les racines, donc pour $-30 \le v \le 10$.
 
-**Étape 3, calculer les racines.**
-
-$$v_1 = \frac{-0{,}2 + 0{,}4}{0{,}02} = 10$$
-
-$$v_2 = \frac{-0{,}2 - 0{,}4}{0{,}02} = -30$$
-
-**Étape 4, revenir au problème.** Une vitesse est positive : la racine $-30$ est une solution du calcul, pas du problème, on l'écarte. Pour $v \ge 0$, les deux termes de $d(v)$ augmentent avec $v$, donc $d$ est croissante : la distance reste sous 3 cm tant que $v \le 10$ m/min.
+**Étape 5, revenir au problème.** Une vitesse est positive. Il reste $0 \le v \le 10$ : on peut rouler jusqu'à **10 m/min**.
 
 ![Parabole 0,01v² + 0,2v − 3 tracée de v = −40 à v = 20 : partie pointillée pour les vitesses négatives, racines −30 et 10, sommet (−10 ; −4), zone verte entre 0 et 10 où l'arrêt tient en 3 cm](img/second-degre-graphe-ex.svg)
 
 **Sur le graphe.**
 
-- **Courbe.** La fonction de l'équation, $p(v) = d(v) - 3 = 0{,}01\,v^2 + 0{,}2\,v - 3$, tracée même pour $v < 0$ ; elle coupe l'axe en $-30$ et $10$.
-- **Sommet.** Au milieu des racines :
+- **Racines.** La courbe de $d(v) - 3$ coupe l'axe en $-30$ et en $10$.
+- **Sommet.** Il est au milieu des racines, en $v = -10$, à la hauteur $1 - 2 - 3 = -4$.
+- **Partie grise.** Les vitesses négatives n'ont pas de sens ici.
+- **Interprétation.** La zone verte montre les vitesses acceptées, de 0 à 10 m/min.
 
-  $$v = -\frac{b}{2a} = -\frac{0{,}2}{2 \times 0{,}01} = -10$$
+**Étape 6, vérifier.** On remplace $v$ par 10, puis par 20 :
 
-  On remplace $v$ par $-10$ :
+$$d(10) = 1 + 2 = 3 \text{ cm} \qquad d(20) = 4 + 4 = 8 \text{ cm}$$
 
-  $$p(-10) = 0{,}01 \times 100 - 2 - 3 = -4$$
-
-- **En $v = 0$.** $p(0) = -3$ : à l'arrêt, la distance est nulle, 3 cm sous la limite.
-- **Interprétation.** $p(v) < 0$, donc $d(v) < 3$, entre $-30$ et $10$ ; la partie grise n'a pas de sens physique. Il reste la zone verte, $0 \le v \le 10$, comme par le calcul.
-
-**Étape 5, vérifier.**
-
-$$d(10) = 0{,}01 \times 100 + 0{,}2 \times 10 = 1 + 2 = 3 \text{ cm} \;✓$$
-
-Le terme en $v^2$ domine aux grandes vitesses : doubler la vitesse fait bien plus que doubler la distance, $d(20) = 4 + 4 = 8$ cm, et non 6. C'est la même raison qui impose de rouler lentement près d'un poste de travail.
+Deux fois plus vite, le chariot a besoin de 8 cm, et non de 6 : c'est l'effet du carré.
 
 # Pièges classiques
 
-> **Piège classique** : développer $(a + b)^2$ en $a^2 + b^2$. Il manque le double produit : $(a + b)^2 = a^2 + 2ab + b^2$. De même, $\sqrt{a + b} \ne \sqrt{a} + \sqrt{b}$ : $\sqrt{9 + 16} = 5$, pas $3 + 4 = 7$.
-
-> **Piège n°2** : dire que $1/x$ est décroissante sur $\mathbb{R}^*$. Elle l'est sur chaque morceau, mais pas d'un morceau à l'autre : $-1 < 1$ et pourtant
+> **Piège classique** : oublier le double produit.
 >
-> $$\frac{1}{-1} = -1 < \frac{1}{1} = 1$$
->
-> On compare deux inverses seulement quand les nombres ont le **même signe**.
+> - **Copie fautive.** « $(x + 3)^2 = x^2 + 9$. »
+> - **Diagnostic.** Pour $x = 1$, le premier vaut 16 et le second 10.
+> - **Correction.** $(x + 3)^2 = x^2 + 6x + 9$.
 
-> **Piège n°3** : garder une racine qui n'a pas de sens physique. L'équation donne deux solutions, le problème parfois une seule (vitesse, longueur, durée positives). Toujours relire la question avant de conclure, comme pour $v_2 = -30$ dans l'exemple.
+> **Piège n°2** : comparer des inverses de signes contraires.
+>
+> - **Copie fautive.** « L'inverse est décroissante, et $-1 < 1$, donc $\frac{1}{-1} > \frac{1}{1}$. »
+> - **Diagnostic.** L'inverse est décroissante sur chaque morceau, pas d'un morceau à l'autre.
+> - **Correction.** $\frac{1}{-1} = -1$ et $\frac{1}{1} = 1$, donc $\frac{1}{-1} < \frac{1}{1}$. La règle demande deux nombres de même signe.
+
+> **Piège n°3** : additionner des racines carrées.
+>
+> - **Copie fautive.** « $\sqrt{9 + 16} = 3 + 4 = 7$. »
+> - **Diagnostic.** La racine d'une somme n'est pas la somme des racines.
+> - **Correction.** $\sqrt{9 + 16} = \sqrt{25} = 5$.
+
+> **Piège n°4** : oublier la solution négative de $x^2 = k$.
+>
+> - **Copie fautive.** « $x^2 = 25$, donc $x = 5$. »
+> - **Diagnostic.** La courbe en U atteint la hauteur 25 deux fois.
+> - **Correction.** $x = 5$ ou $x = -5$. Pour une longueur, on ne garde que 5.
+
+> **Piège n°5** : se tromper de signe en lisant le sommet.
+>
+> - **Copie fautive.** « $f(x) = (x + 3)^2 - 1$, donc le sommet est en $x = 3$. »
+> - **Diagnostic.** L'écriture est $(x - \alpha)^2$, et $x + 3 = x - (-3)$.
+> - **Correction.** Le carré est nul pour $x = -3$ : le sommet est $S(-3 \,; -1)$.
 
 # Exercices corrigés
 
@@ -341,7 +450,7 @@ Comparer, en utilisant seulement le sens de variation des fonctions de référen
 
 **Solution**
 
-La méthode est la même à chaque fois : on repère la fonction, on vérifie que les deux nombres sont dans un intervalle où elle a un sens de variation connu, puis on conclut.
+La méthode est la même à chaque fois. On repère la fonction, puis on cherche un intervalle qui contient les deux nombres et où son sens de variation est connu.
 
 1. Les deux nombres sont des carrés de nombres positifs : $0 \le 2{,}3 < 2{,}4$. Le carré est croissant sur $[0 \,; +\infty[$, il garde l'ordre : $2{,}3^2 < 2{,}4^2$.
 2. Les deux nombres sont des inverses de nombres positifs : $0 < 0{,}8 < 0{,}9$. L'inverse est décroissante sur $]0 \,; +\infty[$, elle inverse l'ordre : $\frac{1}{0{,}8} > \frac{1}{0{,}9}$. Logique : diviser par un nombre plus petit donne un résultat plus grand.
@@ -349,23 +458,30 @@ La méthode est la même à chaque fois : on repère la fonction, on vérifie qu
 
 ::: demonstration
 
-**Données.** Les fonctions carré, inverse et racine carrée et leurs sens de variation.
+**Données.** Les fonctions carré, inverse et racine carrée, et deux nombres $u$ et $v$ avec $0 < u < v$.
 
-**On cherche.** L'ordre de $2{,}3^2$ et $2{,}4^2$, de $\dfrac{1}{0{,}8}$ et $\dfrac{1}{0{,}9}$, de $\sqrt{50}$ et $7$.
+**On cherche.** L'ordre des images, puis les trois comparaisons demandées.
 
-**Raisonnement.** Démonstration directe : le sens de variation de chaque fonction de référence conserve ou inverse l'ordre.
+**Raisonnement.** Démonstration directe : une fonction croissante garde l'ordre, une fonction décroissante l'inverse.
 
-**Étape 1.** La fonction carré est strictement croissante sur $[0 \,; +\infty[$ ; or $2{,}3$ et $2{,}4$ appartiennent à cet intervalle et $2{,}3 < 2{,}4$, donc :
+**Étape 1, l'ordre des images.** On applique les sens de variation des fonctions de référence :
 
-$$2{,}3^2 < 2{,}4^2$$
+:::: calcul L'ordre des images
+- [3] Le carré est croissant sur $[0 \,; +\infty[$ :
 
-**Étape 2.** La fonction inverse est strictement décroissante sur $]0 \,; +\infty[$ ; or $0 < 0{,}8 < 0{,}9$, donc l'ordre est inversé :
+  $$u^2 < v^2$$
 
-$$\frac{1}{0{,}8} > \frac{1}{0{,}9}$$
+- [4] L'inverse est décroissante sur $]0 \,; +\infty[$ :
 
-**Étape 3.** On écrit $7 = \sqrt{49}$. La fonction racine carrée est strictement croissante sur $[0 \,; +\infty[$ et $49 < 50$, donc :
+  $$\frac{1}{u} > \frac{1}{v}$$
 
-$$\sqrt{49} < \sqrt{50}$$
+- [1] La racine carrée est croissante sur $[0 \,; +\infty[$ :
+
+  $$\sqrt{u} < \sqrt{v}$$
+
+::::
+
+**Étape 2, les nombres.** On prend 2,3 et 2,4 pour le carré, 0,8 et 0,9 pour l'inverse, 49 et 50 pour la racine, car $7 = \sqrt{49}$.
 
 **Conclusion.** $2{,}3^2 < 2{,}4^2$, $\dfrac{1}{0{,}8} > \dfrac{1}{0{,}9}$ et $\sqrt{50} > 7$.
 
@@ -373,9 +489,9 @@ $$\sqrt{49} < \sqrt{50}$$
 
 ```python run
 from math import sqrt
-print("2,3² =", round(2.3**2, 2), "< 2,4² =", round(2.4**2, 2), ":", 2.3**2 < 2.4**2)
-print("1/0,8 =", 1 / 0.8, "> 1/0,9 =", round(1 / 0.9, 3), ":", 1 / 0.8 > 1 / 0.9)
-print("√50 =", round(sqrt(50), 3), "> 7 :", sqrt(50) > 7)
+print(f"2,3² = {2.3**2:.2f} et 2,4² = {2.4**2:.2f}".replace(".", ","))
+print(f"1/0,8 = {1 / 0.8:.2f} et 1/0,9 = {1 / 0.9:.2f}".replace(".", ","))
+print(f"√50 = {sqrt(50):.3f}".replace(".", ","))
 ```
 
 ![Trois zooms : sur la courbe de x², 2,3 donne 5,29 et 2,4 donne 5,76 ; sur la courbe de 1/x, 0,8 donne 1,25 et 0,9 donne 1,11 ; sur la courbe de √x, 49 donne 7 et 50 donne 7,07](img/second-degre-graphe-ex1.svg)
@@ -392,13 +508,13 @@ print("√50 =", round(sqrt(50), 3), "> 7 :", sqrt(50) > 7)
 
 **Difficulté : 2/5**
 
-Pour usiner un acier à la bonne vitesse de coupe, la vitesse de rotation de la broche $N$ (en tr/min) dépend du diamètre $D$ de l'outil (en mm) selon
+La broche est l'axe tournant d'une machine : elle entraîne l'outil. Pour bien couper un acier, sa vitesse de rotation $N$, en tr/min (tours par minute), dépend du diamètre $D$ de l'outil, en mm :
 
 $$N(D) = \frac{30\,000}{D}$$
 
 1. Calculer $N(20)$ et $N(50)$.
 2. Comment varie $N$ quand $D$ augmente ? Que se passe-t-il quand le diamètre double ?
-3. La broche d'une vieille fraiseuse ne dépasse pas 500 tr/min. Quel diamètre d'outil faut-il au minimum ?
+3. Une vieille machine, une fraiseuse, ne dépasse pas 500 tr/min. Quel diamètre d'outil faut-il au minimum ?
 
 **Solution**
 
@@ -412,33 +528,44 @@ $$N(D) = \frac{30\,000}{D}$$
 
 3. **On cherche les $D$ tels que $N(D) \le 500$.**
 
-   $$\frac{30\,000}{D} \le 500 \iff 30\,000 \le 500\,D \iff D \ge 60$$
+   On multiplie par $D$, qui est positif, donc l'ordre ne change pas :
 
-   (on multiplie par $D > 0$, l'ordre ne change pas). Il faut un outil d'au moins **60 mm** de diamètre.
+   $$30\,000 \le 500\,D \qquad \text{donc} \qquad D \ge \frac{30\,000}{500} = 60$$
+
+   Il faut un outil d'au moins **60 mm** de diamètre.
 
 ::: demonstration
 
-**Données.** $N(D) = \dfrac{30\,000}{D}$ pour $D > 0$ ; vitesse maximale de 500 tr/min.
+**Données.** $N(D) = \dfrac{c}{D}$ pour $D > 0$, avec $c = 30\,000$. La vitesse maximale est $N_{\max} = 500$ tr/min.
 
-**On cherche.** $N(20)$, $N(50)$, le sens de variation de $N$ et le plus petit diamètre possible.
+**On cherche.** Le sens de variation de $N$, l'effet d'un diamètre double et le plus petit diamètre possible.
 
-**Raisonnement.** Démonstration directe : on utilise le sens de variation de la fonction inverse, puis on résout une inéquation en multipliant par un nombre positif.
+**Raisonnement.** Démonstration directe : on utilise le sens de variation de l'inverse, puis on isole $D$ dans l'inéquation.
 
-**Étape 1.** On calcule les deux images :
+**Étape 1, le sens de variation.** Si $0 < D_1 < D_2$, alors $\dfrac{1}{D_1} > \dfrac{1}{D_2}$, car l'inverse est décroissante pour les nombres positifs. On multiplie par $c > 0$ : $N(D_1) > N(D_2)$. Donc $N$ est décroissante.
 
-$$N(20) = \frac{30\,000}{20} = 1\,500 \qquad N(50) = \frac{30\,000}{50} = 600$$
+**Étape 2, les formules.** On remplace $D$ par $2D$, puis on résout $N(D) \le N_{\max}$ :
 
-**Étape 2.** Si $0 < D_1 < D_2$, la fonction inverse étant décroissante sur $]0 \,; +\infty[$ :
+:::: calcul Diamètre double et diamètre minimal
+- [3] Avec un diamètre double :
 
-$$\frac{1}{D_1} > \frac{1}{D_2} \qquad \text{donc} \qquad \frac{30\,000}{D_1} > \frac{30\,000}{D_2}$$
+  $$N(2D) = \frac{c}{2D} = \frac{N(D)}{2}$$
 
-car on multiplie par $30\,000 > 0$ : $N$ est décroissante.
+- [4] On multiplie l'inéquation $\dfrac{c}{D} \le N_{\max}$ par $D$, qui est positif :
 
-**Étape 3.** Pour $D > 0$, on multiplie les deux membres de $\dfrac{30\,000}{D} \le 500$ par $D$, positif :
+  $$c \le N_{\max}\,D$$
 
-$$30\,000 \le 500\,D \qquad \text{donc} \qquad D \ge \frac{30\,000}{500} = 60$$
+- [1] On divise par $N_{\max}$, qui est positif :
 
-**Conclusion.** $N(20) = 1\,500$ tr/min et $N(50) = 600$ tr/min ; $N$ diminue quand $D$ augmente et est divisée par 2 quand $D$ double ; la vieille fraiseuse demande un outil d'au moins 60 mm.
+  $$D \ge \frac{c}{N_{\max}}$$
+
+::::
+
+**Étape 3, les nombres.** On remplace $c$ et $N_{\max}$ :
+
+$$D \ge \frac{30\,000}{500} = 60$$
+
+**Conclusion.** $N$ diminue quand $D$ augmente, et elle est divisée par 2 quand $D$ double. La vieille fraiseuse demande un outil d'au moins 60 mm.
 
 :::
 
@@ -446,9 +573,8 @@ $$30\,000 \le 500\,D \qquad \text{donc} \qquad D \ge \frac{30\,000}{500} = 60$$
 def vitesse(d):
     return 30_000 / d
 
-
 print(f"N(20) = {vitesse(20):.0f} tr/min, N(50) = {vitesse(50):.0f} tr/min")
-print(f"N(40) / N(20) = {vitesse(40) / vitesse(20):.2f}")
+print(f"N(40) / N(20) = {vitesse(40) / vitesse(20):.2f}".replace(".", ","))
 plus_petit = next(d for d in range(1, 200) if vitesse(d) <= 500)
 print(f"diamètre minimal : {plus_petit} mm")
 ```
@@ -488,29 +614,41 @@ Le magasin stocke des plaques de tôle carrées d'aire $A = 0{,}25$ m², $0{,}5$
 
 ::: demonstration
 
-**Données.** Des plaques carrées d'aire $A$ ; $A = 0{,}25$, $0{,}5$ et $1$ m².
+**Données.** Des plaques carrées d'aire $A > 0$ et de côté $c$.
 
 **On cherche.** Le côté $c$ en fonction de $A$, les trois côtés et le rapport des côtés quand l'aire double.
 
-**Raisonnement.** Démonstration directe : le côté est le nombre positif dont le carré vaut l'aire, c'est-à-dire la racine carrée de l'aire.
+**Raisonnement.** Démonstration directe : le côté est le nombre positif dont le carré vaut l'aire.
 
-**Étape 1.** Pour un carré de côté $c > 0$, $A = c^2$. Le seul nombre positif de carré $A$ est $\sqrt{A}$, donc $c = \sqrt{A}$.
+**Étape 1, les formules.** On cherche $c$, puis le rapport des côtés :
 
-**Étape 2.** $\sqrt{0{,}25} = 0{,}5$ car $0{,}5^2 = 0{,}25$ ; $\sqrt{1} = 1$ ; $\sqrt{0{,}5} \approx 0{,}707$ car $0{,}707^2 \approx 0{,}4998$.
+:::: calcul Du carré à la racine
+- [3] L'aire d'un carré est le carré de son côté :
 
-**Étape 3.** Pour $A > 0$, $\sqrt{2A} = \sqrt{2} \times \sqrt{A}$, donc :
+  $$A = c^2$$
 
-$$\frac{\sqrt{2A}}{\sqrt{A}} = \sqrt{2} \approx 1{,}41$$
+- [4] Un seul nombre positif a pour carré $A$ :
 
-**Conclusion.** $c = \sqrt{A}$ ; les côtés valent 0,5 m, environ 0,707 m et 1 m ; une plaque d'aire double a un côté environ 1,41 fois plus grand, et non 2 fois.
+  $$c = \sqrt{A}$$
+
+- [1] La racine d'un produit est le produit des racines, donc :
+
+  $$\frac{\sqrt{2A}}{\sqrt{A}} = \frac{\sqrt{2} \times \sqrt{A}}{\sqrt{A}} = \sqrt{2}$$
+
+::::
+
+**Étape 2, les nombres.** $\sqrt{0{,}25} = 0{,}5$, car $0{,}5^2 = 0{,}25$. De même $\sqrt{1} = 1$. La calculatrice donne $\sqrt{0{,}5} \approx 0{,}707$ et $\sqrt{2} \approx 1{,}41$.
+
+**Conclusion.** On a $c = \sqrt{A}$, et les côtés valent 0,5 m, environ 0,707 m et 1 m. Une plaque d'aire double a un côté environ 1,41 fois plus grand, et non 2 fois.
 
 :::
 
 ```python run
 from math import sqrt
 for aire in (0.25, 0.5, 1):
-    print(f"A = {aire} m² : côté {sqrt(aire):.3f} m")
-print(f"rapport des côtés quand l'aire double : {sqrt(1) / sqrt(0.5):.2f}")
+    print(f"A = {aire} m² : côté {sqrt(aire):.3f} m".replace(".", ","))
+texte = f"rapport des côtés quand l'aire double : {sqrt(1) / sqrt(0.5):.2f}"
+print(texte.replace(".", ","))
 ```
 
 ![La courbe c = √A avec les points (0,25 ; 0,5), (0,5 ; 0,707) et (1 ; 1)](img/second-degre-plaques.svg)
@@ -522,85 +660,86 @@ print(f"rapport des côtés quand l'aire double : {sqrt(1) / sqrt(0.5):.2f}")
 - **Comparaison.** De 0,5 à 1 m², l'aire double, mais le côté passe seulement de 0,707 à 1 m.
 - **Interprétation.** La racine « écrase » les grandes valeurs : c'est la réciproque du carré.
 
-## Exercice 4 — Forme canonique et racines
+## Exercice 4 — Sommet et racines d'une parabole
 
 **Difficulté : 3/5**
 
-Soit $f(x) = 2x^2 - 12x + 10$. (En seconde, on vérifie les formes données par développement ; en première, on les trouve avec le discriminant.)
+Soit $f(x) = 2x^2 - 12x + 10$. On donne deux autres écritures : $2(x - 3)^2 - 8$ et $2(x - 1)(x - 5)$.
 
-1. Donner le sommet de la parabole et la forme canonique.
-2. Calculer les racines et la forme factorisée.
-3. Sur quel intervalle a-t-on $f(x) \le 0$ ?
+1. Vérifier les deux écritures en les développant.
+2. Donner le sommet de la parabole. Est-ce un minimum ou un maximum ?
+3. Résoudre $f(x) = 0$, puis $f(x) \le 0$.
 
 **Solution**
 
-On lit d'abord les coefficients : $a = 2$, $b = -12$, $c = 10$.
+1. **On développe chaque écriture.**
 
-1. **Sommet.** L'abscisse du sommet se calcule avec $b$ et $a$, puis on remplace dans $f$ pour l'ordonnée :
+   $$2(x^2 - 6x + 9) - 8 = 2x^2 - 12x + 10$$
 
-   $$\alpha = -\frac{-12}{2 \times 2} = 3$$
+   De même pour le produit :
 
-   $$\beta = f(3) = 2 \times 9 - 12 \times 3 + 10 = -8$$
+   $$2(x^2 - 5x - x + 5) = 2x^2 - 12x + 10$$
 
-   Forme canonique : $f(x) = 2(x - 3)^2 - 8$. Sommet $S(3 \,; -8)$. C'est un **minimum** car $a = 2 > 0$ : le U s'ouvre vers le haut.
+2. **Le sommet se lit sur le carré.** Il vaut $S(3 \,; -8)$. Le nombre 2, devant le carré, est positif : c'est un **minimum**.
 
-2. **Racines.** Le discriminant :
-
-   $$\Delta = (-12)^2 - 4 \times 2 \times 10 = 144 - 80 = 64$$
-
-   $\Delta > 0$, donc deux racines, et $\sqrt{\Delta} = 8$ :
-
-   $$x_1 = \frac{12 - 8}{4} = 1$$
-
-   $$x_2 = \frac{12 + 8}{4} = 5$$
-
-   Forme factorisée : $f(x) = 2(x - 1)(x - 5)$. Contrôle par la symétrie : le sommet ($x = 3$) est bien au milieu de 1 et 5.
-
-3. **Signe.** La parabole est en U ($a > 0$) : elle descend sous l'axe entre ses racines et remonte au-dessus à l'extérieur. Donc $f(x) \le 0$ sur $[1 \,; 5]$. Les bornes sont incluses, car $f$ y vaut 0.
+3. **Les racines et le signe se lisent sur le produit.**
+   - **Équation.** $f(x) = 0$ pour $x = 1$ ou $x = 5$.
+   - **Inéquation.** $f(x)$ est négatif entre les racines, donc $f(x) \le 0$ sur $[1 \,; 5]$. Les bornes sont comprises, car $f$ y vaut 0.
+   - **Contrôle.** Le sommet, en 3, est bien au milieu de 1 et 5.
 
 ::: demonstration
 
-**Données.** $f(x) = 2x^2 - 12x + 10$ pour tout réel $x$.
+**Données.** $f(x) = 2x^2 - 12x + 10$, et les écritures $2(x - 3)^2 - 8$ et $2(x - 1)(x - 5)$.
 
-**On cherche.** La forme canonique, le sommet, la forme factorisée et l'ensemble des $x$ tels que $f(x) \le 0$.
+**On cherche.** Le minimum de $f$ et les $x$ tels que $f(x) \le 0$.
 
-**Raisonnement.** Démonstration directe : on vérifie chaque forme en la développant, puis on lit le minimum et le signe du produit.
+**Raisonnement.** Démonstration directe : on vérifie les écritures, puis on utilise le signe d'un carré et la règle des signes.
 
-**Étape 1.** On développe la forme proposée $2(x - 3)^2 - 8$ :
+**Étape 1, développer.** On développe chaque écriture, terme par terme :
 
-$$2(x^2 - 6x + 9) - 8 = 2x^2 - 12x + 18 - 8 = 2x^2 - 12x + 10 = f(x)$$
+:::: calcul Les deux écritures
+- [3] Avec l'identité $(x - 3)^2 = x^2 - 6x + 9$ :
 
-**Étape 2.** Pour tout $x$, $(x - 3)^2 \ge 0$, donc $f(x) \ge -8$, avec égalité seulement pour $x = 3$ : $f$ admet un minimum $-8$ atteint en 3, et le sommet est $S(3 \,; -8)$.
+  $$2(x - 3)^2 - 8 = 2x^2 - 12x + 18 - 8 = f(x)$$
 
-**Étape 3.** On développe la forme proposée $2(x - 1)(x - 5)$ :
+- [4] Avec la double distributivité, $(x - 1)(x - 5) = x^2 - 6x + 5$ :
 
-$$2(x^2 - 5x - x + 5) = 2x^2 - 12x + 10 = f(x)$$
+  $$2(x - 1)(x - 5) = 2x^2 - 12x + 10 = f(x)$$
 
-Un produit est nul si et seulement si l'un de ses facteurs est nul : les racines sont 1 et 5.
+- [1] Les trois écritures sont donc égales pour tout $x$ :
 
-**Étape 4.** Signe du produit : $x - 1$ et $x - 5$ sont tous deux positifs si $x > 5$, tous deux négatifs si $x < 1$, de signes contraires entre 1 et 5. Avec le facteur $2 > 0$, $f(x) \le 0$ exactement pour $1 \le x \le 5$.
+  $$f(x) = 2(x - 3)^2 - 8 = 2(x - 1)(x - 5)$$
 
-**Conclusion.** $f(x) = 2(x - 3)^2 - 8 = 2(x - 1)(x - 5)$ ; le sommet est $S(3 \,; -8)$, les racines sont 1 et 5, et $f(x) \le 0$ sur $[1 \,; 5]$.
+::::
+
+**Étape 2, le minimum.** Pour tout $x$, $(x - 3)^2 \ge 0$, donc $f(x) \ge -8$. L'égalité a lieu pour $x = 3$.
+
+**Étape 3, le signe.** Entre 1 et 5, $x - 1$ est positif et $x - 5$ est négatif : le produit est négatif. À l'extérieur, les deux facteurs ont le même signe : le produit est positif.
+
+**Conclusion.** Le minimum de $f$ est $-8$, atteint en $x = 3$. Les racines sont 1 et 5, et $f(x) \le 0$ sur $[1 \,; 5]$.
 
 :::
 
 ```python run
-f = lambda x: 2 * x**2 - 12 * x + 10
-canonique = lambda x: 2 * (x - 3)**2 - 8
-factorisee = lambda x: 2 * (x - 1) * (x - 5)
-xs = [k / 10 for k in range(-20, 81)]
-print("formes égales :", all(abs(f(x) - canonique(x)) < 1e-9 and abs(f(x) - factorisee(x)) < 1e-9 for x in xs))
-print("minimum sur la grille :", min(f(x) for x in xs), "en x =", min(xs, key=f))
-negatifs = [x for x in xs if f(x) <= 0]
-print("f(x) ≤ 0 de", min(negatifs), "à", max(negatifs))
+def f(x):
+    return 2 * x**2 - 12 * x + 10
+
+def avec_carre(x):
+    return 2 * (x - 3)**2 - 8
+
+def en_produit(x):
+    return 2 * (x - 1) * (x - 5)
+
+for x in range(0, 7):
+    print(f"x = {x} : {f(x)}, {avec_carre(x)}, {en_produit(x)}")
 ```
 
 ![Parabole f(x) = 2x² − 12x + 10 : sommet S(3 ; −8), racines 1 et 5, axe de symétrie x = 3, f(0) = f(6) = 10, zone orange sous l'axe entre 1 et 5](img/second-degre-graphe-ex2.svg)
 
 **Sur le graphe.**
 
-- **Forme canonique.** $f(x) = 2(x - 3)^2 - 8$ donne le sommet $S(3 \,; -8)$, le point le plus bas.
-- **Forme factorisée.** $f(x) = 2(x - 1)(x - 5)$ donne les points sur l'axe des abscisses, 1 et 5.
+- **Écriture avec un carré.** $f(x) = 2(x - 3)^2 - 8$ donne le sommet $S(3 \,; -8)$, le point le plus bas.
+- **Écriture en produit.** $f(x) = 2(x - 1)(x - 5)$ donne les points sur l'axe des abscisses, 1 et 5.
 - **Forme développée.** $f(0) = 10$ donne le point sur l'axe des ordonnées ; par symétrie d'axe $x = 3$, $f(6) = 2 \times 36 - 72 + 10 = 10$.
 - **Interprétation.** La zone orange, sous l'axe, est exactement l'intervalle $[1 \,; 5]$ où $f(x) \le 0$.
 
@@ -608,14 +747,15 @@ print("f(x) ≤ 0 de", min(negatifs), "à", max(negatifs))
 
 **Difficulté : 4/5**
 
-Dans un atelier, la distance de freinage d'un chariot élévateur, en mètres, est modélisée par
+Un chariot élévateur transporte des palettes. Sa distance de freinage, en mètres, vaut
 
 $$d(v) = 0{,}01\,v^2 + 0{,}2\,v$$
 
 où $v$ est la vitesse en km/h.
 
 1. Calculer $d(10)$ et $d(20)$. Quand la vitesse double, la distance double-t-elle ?
-2. Dans une allée, le cariste doit pouvoir s'arrêter en 8 m au plus. Quelle vitesse ne doit-il pas dépasser ?
+2. Vérifier que $d(v) - 8 = 0{,}01\,(v - 20)(v + 40)$.
+3. Dans une allée, le conducteur doit pouvoir s'arrêter en 8 m au plus. Quelle vitesse ne doit-il pas dépasser ?
 
 **Solution**
 
@@ -631,39 +771,40 @@ où $v$ est la vitesse en km/h.
 
    soit plus que doublée, à cause du terme en $v^2$.
 
-2. **On résout $d(v) \le 8$.** On multiplie par 100, positif, pour n'avoir que des entiers :
+2. **On développe.**
 
-   $$0{,}01\,v^2 + 0{,}2\,v \le 8 \iff v^2 + 20\,v - 800 \le 0$$
+   $$0{,}01\,(v^2 + 40\,v - 20\,v - 800) = 0{,}01\,v^2 + 0{,}2\,v - 8$$
 
-   Le discriminant :
-
-   $$\Delta = 20^2 - 4 \times 1 \times (-800) = 400 + 3\,200 = 3\,600$$
-
-   $$v_1 = \frac{-20 - 60}{2} = -40 \qquad v_2 = \frac{-20 + 60}{2} = 20$$
-
-   La parabole $v^2 + 20v - 800$ est en U, donc négative entre ses racines : $-40 \le v \le 20$. Une vitesse est positive : le cariste ne doit pas dépasser **20 km/h**.
+3. **On résout $d(v) - 8 \le 0$.** Les racines sont $-40$ et $20$. Le nombre 0,01 est positif, donc le produit est négatif entre les racines : $-40 \le v \le 20$. Une vitesse est positive : le conducteur ne doit pas dépasser **20 km/h**.
 
 ::: demonstration
 
-**Données.** $d(v) = 0{,}01\,v^2 + 0{,}2\,v$ pour $v \ge 0$ ; distance d'arrêt maximale 8 m.
+**Données.** $d(v) = 0{,}01\,v^2 + 0{,}2\,v$ pour $v \ge 0$, et une distance maximale de 8 m.
 
-**On cherche.** $d(10)$, $d(20)$ et l'ensemble des vitesses telles que $d(v) \le 8$.
+**On cherche.** Les vitesses telles que $d(v) \le 8$.
 
-**Raisonnement.** Démonstration directe : on se ramène à un trinôme du second degré, on le factorise grâce à ses racines, puis on étudie le signe du produit.
+**Raisonnement.** Démonstration directe : on écrit $d(v) - 8$ comme un produit, puis on étudie le signe de chaque facteur.
 
-**Étape 1.** On calcule $d(10) = 1 + 2 = 3$ et $d(20) = 4 + 4 = 8$.
+**Étape 1, le produit.** On développe l'écriture donnée :
 
-**Étape 2.** On multiplie l'inéquation $d(v) \le 8$ par 100, nombre positif : l'ordre est conservé.
+:::: calcul Vérifier le produit
+- [3] On développe les deux parenthèses :
 
-$$v^2 + 20\,v - 800 \le 0$$
+  $$(v - 20)(v + 40) = v^2 + 40\,v - 20\,v - 800$$
 
-**Étape 3.** On développe la forme proposée $(v + 40)(v - 20)$ :
+- [4] On regroupe les termes en $v$ :
 
-$$v^2 - 20\,v + 40\,v - 800 = v^2 + 20\,v - 800$$
+  $$(v - 20)(v + 40) = v^2 + 20\,v - 800$$
 
-**Étape 4.** Pour $v \ge 0$, le facteur $v + 40$ est strictement positif ; le produit est donc négatif ou nul exactement quand $v - 20 \le 0$, c'est-à-dire $v \le 20$.
+- [1] On multiplie par 0,01 :
 
-**Conclusion.** $d(10) = 3$ m et $d(20) = 8$ m, soit plus du double ; la distance de freinage reste inférieure ou égale à 8 m pour $0 \le v \le 20$ km/h.
+  $$0{,}01\,(v - 20)(v + 40) = d(v) - 8$$
+
+::::
+
+**Étape 2, le signe.** Pour $v \ge 0$, le facteur $v + 40$ est positif. Le produit a donc le signe de $v - 20$ : il est négatif ou nul quand $v \le 20$.
+
+**Conclusion.** La distance de freinage reste inférieure ou égale à 8 m pour $0 \le v \le 20$ km/h.
 
 :::
 
@@ -671,11 +812,12 @@ $$v^2 - 20\,v + 40\,v - 800 = v^2 + 20\,v - 800$$
 def distance(v):
     return 0.01 * v ** 2 + 0.2 * v
 
-
-print(f"d(10) = {distance(10):.1f} m, d(20) = {distance(20):.1f} m, rapport {distance(20) / distance(10):.2f}")
+texte = f"d(10) = {distance(10):.1f} m, d(20) = {distance(20):.1f} m"
+print(texte.replace(".", ","))
+print(f"rapport : {distance(20) / distance(10):.2f}".replace(".", ","))
 vitesses = [k / 10 for k in range(0, 401)]
 admises = [v for v in vitesses if distance(v) <= 8 + 1e-9]
-print(f"d(v) ≤ 8 m pour v de {min(admises)} à {max(admises)} km/h")
+print(f"d(v) ≤ 8 m pour v de {min(admises):.0f} à {max(admises):.0f} km/h")
 ```
 
 ![La courbe d(v) = 0,01 v² + 0,2 v pour v de 0 à 30 km/h, la ligne des 8 m, les points (10 ; 3) et (20 ; 8) ; zone verte des vitesses de 0 à 20 km/h](img/second-degre-freinage.svg)
@@ -691,13 +833,13 @@ print(f"d(v) ≤ 8 m pour v de {min(admises)} à {max(admises)} km/h")
 
 **Difficulté : 4/5**
 
-**Énoncé.** Une bande de tôle de 30 cm de large est pliée à angle droit sur ses deux bords, de $x$ cm chacun, pour former une gouttière à section rectangulaire. Plus la section est grande, plus la gouttière évacue d'eau.
+Une bande de tôle de 30 cm de large est pliée à angle droit sur ses deux bords, de $x$ cm chacun, pour former une gouttière à section rectangulaire. Plus la section est grande, plus la gouttière évacue d'eau.
 
 ![1. La bande à plat de 30 cm, avec deux plis à x cm de chaque bord ; il reste 30 − 2x cm pour le fond. 2. La gouttière pliée vue en coupe : un rectangle de hauteur x et de largeur 30 − 2x. 3. La courbe de l'aire S(x), une parabole tournée vers le bas, maximale en x = 7,5 cm (112,5 cm²), et au-dessus de 100 cm² pour x entre 5 et 10 cm](img/second-degre-gouttiere.svg)
 
 1. Exprimer la largeur du fond, puis l'aire $S(x)$ de la section. Pour quelles valeurs de $x$ le pliage a-t-il un sens ?
-2. Quelle hauteur de pli donne la section la plus grande ? Quelle est cette section ?
-3. Le bureau d'études impose au moins 100 cm² de section. Entre quelles hauteurs de pli doit-on rester ?
+2. Vérifier que $S(x) = -2(x - 7{,}5)^2 + 112{,}5$. Quelle hauteur de pli donne la section la plus grande ?
+3. Le bureau d'études, qui conçoit la gouttière, impose au moins 100 cm² de section. Vérifier que $S(x) - 100 = -2(x - 5)(x - 10)$, puis donner les hauteurs de pli possibles.
 
 **Solution**
 
@@ -709,25 +851,17 @@ print(f"d(v) ≤ 8 m pour v de {min(admises)} à {max(admises)} km/h")
 
    On voit déjà le compromis : des bords trop bas donnent une gouttière plate, des bords trop hauts ne laissent plus de fond. Entre les deux, il y a un meilleur pli.
 
-2. **Maximum.** $S$ est un second degré avec $a = -2 < 0$ : la parabole est retournée, elle a un **maximum** au sommet (dessin 3).
+2. **Maximum.** On développe l'écriture donnée :
 
-   $$\alpha = -\frac{30}{2 \times (-2)} = 7{,}5 \text{ cm}$$
+   $$-2(x^2 - 15x + 56{,}25) + 112{,}5 = -2x^2 + 30x$$
 
-   $$S(7{,}5) = 7{,}5 \times (30 - 15) = 7{,}5 \times 15 = 112{,}5 \text{ cm}^2$$
+   Devant le carré, $-2$ est négatif : le sommet est un **maximum** (dessin 3). La meilleure section est de **112,5 cm²**, pour des plis de **7,5 cm** et un fond de 15 cm.
 
-   Plis de 7,5 cm et fond de 15 cm : la section idéale est deux fois plus large que haute. On peut le retrouver par symétrie : $S$ s'annule en $x = 0$ et $x = 15$, et le sommet est au milieu, en 7,5.
+3. **Contrainte.** On développe de même :
 
-3. **Contrainte.** On veut $S(x) \ge 100$. On passe tout du même côté, puis on divise par $-2$ pour avoir des nombres plus simples. Diviser par un nombre négatif **inverse** le sens de l'inégalité :
+   $$-2(x^2 - 15x + 50) = -2x^2 + 30x - 100$$
 
-   $$-2x^2 + 30x \ge 100 \iff -2x^2 + 30x - 100 \ge 0 \iff x^2 - 15x + 50 \le 0$$
-
-   Le discriminant :
-
-   $$\Delta = 15^2 - 4 \times 50 = 225 - 200 = 25$$
-
-   $$x_1 = \frac{15 - 5}{2} = 5 \qquad x_2 = \frac{15 + 5}{2} = 10$$
-
-   La parabole $x^2 - 15x + 50$ est en U, donc négative entre ses racines : **$5 \le x \le 10$ cm**. C'est la zone verte du dessin 3.
+   On veut $S(x) - 100 \ge 0$. Le nombre $-2$ est négatif, donc le produit est positif **entre** les racines : **$5 \le x \le 10$ cm**. C'est la zone verte du dessin 3.
 
    C'est une **tolérance de fabrication** : la plieuse peut s'écarter de ±2,5 cm de l'idéal sans sortir du cahier des charges.
 
@@ -742,31 +876,40 @@ print(f"d(v) ≤ 8 m pour v de {min(admises)} à {max(admises)} km/h")
 
 ::: demonstration
 
-**Données.** Bande de 30 cm, deux plis de hauteur $x$ cm, section rectangulaire.
+**Données.** Une bande de largeur $\ell = 30$ cm, deux plis de hauteur $x$ cm, une section rectangulaire.
 
-**On cherche.** $S(x)$ et son domaine, le pli qui donne la plus grande section, les plis qui donnent au moins 100 cm².
+**On cherche.** L'aire $S(x)$, le pli qui la rend la plus grande et les plis qui donnent au moins 100 cm².
 
-**Raisonnement.** Démonstration directe : la forme canonique donne le maximum, la forme factorisée de $S(x) - 100$ donne l'intervalle.
+**Raisonnement.** Démonstration directe : l'écriture avec un carré donne le maximum, l'écriture en produit donne l'intervalle.
 
-**Étape 1.** Le fond mesure $30 - 2x$ et la hauteur $x$, donc :
+**Étape 1, l'aire.** Le fond mesure $\ell - 2x$, donc $S(x) = x(\ell - 2x)$. Pour $\ell = 30$ :
 
-$$S(x) = x(30 - 2x) = -2x^2 + 30x$$
+$$S(x) = -2x^2 + 30x$$
 
-avec $x > 0$ et $30 - 2x > 0$, soit $0 < x < 15$.
+Il faut $x > 0$ et $30 - 2x > 0$, donc $0 < x < 15$.
 
-**Étape 2.** On développe la forme $-2(x - 7{,}5)^2 + 112{,}5$ :
+**Étape 2, les deux écritures.** On les développe pour les vérifier :
 
-$$-2(x^2 - 15x + 56{,}25) + 112{,}5 = -2x^2 + 30x = S(x)$$
+:::: calcul Vérifier les écritures données
+- [3] Le carré est $(x - 7{,}5)^2 = x^2 - 15x + 56{,}25$, donc :
 
-Comme $-2(x - 7{,}5)^2 \le 0$, on a $S(x) \le 112{,}5$ pour tout $x$, avec égalité pour $x = 7{,}5$.
+  $$-2(x - 7{,}5)^2 + 112{,}5 = -2x^2 + 30x = S(x)$$
 
-**Étape 3.** On développe $-2(x - 5)(x - 10)$ :
+- [4] Le produit est $(x - 5)(x - 10) = x^2 - 15x + 50$, donc :
 
-$$-2(x^2 - 15x + 50) = -2x^2 + 30x - 100 = S(x) - 100$$
+  $$-2(x - 5)(x - 10) = -2x^2 + 30x - 100$$
 
-**Étape 4.** $S(x) \ge 100$ équivaut à $-2(x - 5)(x - 10) \ge 0$, c'est-à-dire $(x - 5)(x - 10) \le 0$ : les deux facteurs doivent être de signes contraires, donc $5 \le x \le 10$.
+- [1] On reconnaît :
 
-**Conclusion.** $S(x) = -2x^2 + 30x$ pour $0 < x < 15$ ; la section maximale est 112,5 cm², obtenue pour des plis de 7,5 cm ; la section atteint au moins 100 cm² pour des plis compris entre 5 et 10 cm.
+  $$-2(x - 5)(x - 10) = S(x) - 100$$
+
+::::
+
+**Étape 3, le maximum.** Un carré multiplié par $-2$ est négatif ou nul : $S(x) \le 112{,}5$, avec égalité pour $x = 7{,}5$.
+
+**Étape 4, la contrainte.** Entre 5 et 10, les facteurs $x - 5$ et $x - 10$ sont de signes contraires. Leur produit est négatif, et multiplié par $-2$ il devient positif.
+
+**Conclusion.** La plus grande section est 112,5 cm², pour des plis de 7,5 cm. La section atteint au moins 100 cm² pour des plis de 5 à 10 cm.
 
 :::
 
@@ -774,10 +917,10 @@ $$-2(x^2 - 15x + 50) = -2x^2 + 30x - 100 = S(x) - 100$$
 S = lambda x: x * (30 - 2 * x)
 xs = [k / 100 for k in range(1, 1500)]
 meilleur = max(xs, key=S)
-print("pli optimal", meilleur, "cm, section", S(meilleur), "cm²")
+print(f"meilleur pli : {meilleur:.1f} cm".replace(".", ","))
+print(f"section : {S(meilleur):.1f} cm²".replace(".", ","))
 ok = [x for x in xs if S(x) >= 100]
-print("S(x) ≥ 100 pour x de", min(ok), "à", max(ok), "cm")
-print("S(5) =", S(5), " S(10) =", S(10))
+print(f"S(x) ≥ 100 pour x de {min(ok):.0f} à {max(ok):.0f} cm")
 ```
 
 ## Exercice 7 — Le plus grand rectangle dans une chute de tôle (exercice pivot : optimisation de la matière)
@@ -789,10 +932,10 @@ Il reste une chute de tôle en forme de triangle $AOB$ rectangle en $O$, avec $O
 ![Une chute de tôle en triangle rectangle en O, OA = 60 cm horizontal, OB = 40 cm vertical ; le rectangle OPMQ de largeur OP = x et de hauteur h, avec le sommet M sur l'hypoténuse AB et (PM) parallèle à (OB)](img/second-degre-chute.svg)
 
 1. Montrer que $h = 40 - \dfrac{2}{3}\,x$, puis que l'aire du rectangle vaut $A(x) = -\dfrac{2}{3}\,x^2 + 40\,x$. Pour quelles valeurs de $x$ le rectangle existe-t-il ?
-2. Quelles dimensions donnent le plus grand rectangle ? Quelle part de la chute utilise-t-il ?
-3. Le rectangle doit servir de semelle d'au moins 450 cm². Entre quelles valeurs de $x$ faut-il rester ?
+2. Vérifier que $A(x) = -\dfrac{2}{3}(x - 30)^2 + 600$. Quelles dimensions donnent le plus grand rectangle ? Quelle part de la chute utilise-t-il ?
+3. Le rectangle doit mesurer au moins 450 cm². Vérifier que $A(x) - 450 = -\dfrac{2}{3}(x - 15)(x - 45)$. Entre quelles valeurs de $x$ faut-il rester ?
 
-**Rappel.** Si deux droites $(OB)$ et $(PM)$ sont parallèles, avec $P$ sur $[AO]$ et $M$ sur $[AB]$, alors les longueurs des triangles $APM$ et $AOB$ sont proportionnelles : $\dfrac{AP}{AO} = \dfrac{AM}{AB} = \dfrac{PM}{OB}$ (théorème de Thalès, voir le cours [Thalès et mise à l'échelle](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md)).
+**Rappel.** Les droites $(OB)$ et $(PM)$ sont parallèles. D'après le théorème de Thalès, $\dfrac{AP}{AO} = \dfrac{AM}{AB} = \dfrac{PM}{OB}$ : voir le cours [Thalès et mise à l'échelle](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md).
 
 **Solution**
 
@@ -808,55 +951,58 @@ Il reste une chute de tôle en forme de triangle $AOB$ rectangle en $O$, avec $O
 
    Le rectangle existe si $x > 0$ et $h > 0$, soit $0 < x < 60$.
 
-2. **Maximum.** $a = -\dfrac{2}{3} < 0$ : la parabole est tournée vers le bas, son sommet est un maximum.
+2. **Maximum.** On développe l'écriture donnée :
 
-   $$\alpha = -\frac{40}{2 \times \left(-\frac{2}{3}\right)} = 30$$
+   $$-\frac{2}{3}\left(x^2 - 60\,x + 900\right) + 600 = -\frac{2}{3}\,x^2 + 40\,x$$
 
-   $$A(30) = 30 \times (40 - 20) = 600 \text{ cm}^2$$
-
-   Le meilleur rectangle mesure **30 cm sur 20 cm**. La chute a une aire de
+   Devant le carré, $-\dfrac{2}{3}$ est négatif : 600 est le maximum, atteint pour $x = 30$. Alors $h = 40 - 20 = 20$ : le meilleur rectangle mesure **30 cm sur 20 cm**. La chute a une aire de
 
    $$\frac{60 \times 40}{2} = 1\,200 \text{ cm}^2$$
 
    et le rectangle en utilise exactement **la moitié**.
 
-3. **Contrainte.** On résout $A(x) \ge 450$. On passe tout à gauche, puis on multiplie par $-\dfrac{3}{2}$, négatif, ce qui **inverse** l'inégalité :
+3. **Contrainte.** On développe de même :
 
-   $$-\frac{2}{3}\,x^2 + 40\,x - 450 \ge 0 \iff x^2 - 60\,x + 675 \le 0$$
+   $$-\frac{2}{3}\left(x^2 - 60\,x + 675\right) = -\frac{2}{3}\,x^2 + 40\,x - 450$$
 
-   $$\Delta = 60^2 - 4 \times 675 = 3\,600 - 2\,700 = 900$$
-
-   $$x_1 = \frac{60 - 30}{2} = 15 \qquad x_2 = \frac{60 + 30}{2} = 45$$
-
-   La parabole $x^2 - 60x + 675$ est en U, négative entre ses racines : il faut **$15 \le x \le 45$ cm**.
+   On veut $A(x) - 450 \ge 0$. Le nombre $-\dfrac{2}{3}$ est négatif, donc le produit est positif entre les racines : il faut **$15 \le x \le 45$ cm**.
 
 ::: demonstration
 
-**Données.** Triangle $AOB$ rectangle en $O$, $OA = 60$, $OB = 40$ ; $P$ sur $[OA]$ avec $OP = x$, $M$ sur $[AB]$, $(PM)$ parallèle à $(OB)$, $h = PM$.
+**Données.** Le triangle $AOB$ est rectangle en $O$, avec $OA = 60$ et $OB = 40$. $P$ est sur $[OA]$ avec $OP = x$, $M$ est sur $[AB]$, et $(PM)$ est parallèle à $(OB)$. On note $h = PM$.
 
 **On cherche.** $h$ et $A(x)$, le maximum de $A$, puis les $x$ tels que $A(x) \ge 450$.
 
-**Raisonnement.** Démonstration directe : le théorème de Thalès donne $h$ ; la forme canonique donne le maximum ; la forme factorisée de $A(x) - 450$ donne l'intervalle.
+**Raisonnement.** Démonstration directe : Thalès donne $h$, l'écriture avec un carré donne le maximum, l'écriture en produit donne l'intervalle.
 
-**Étape 1.** Les points $A$, $P$, $O$ d'une part et $A$, $M$, $B$ d'autre part sont alignés dans le même ordre, et $(PM)$ est parallèle à $(OB)$. D'après le théorème de Thalès :
+**Étape 1, la hauteur et l'aire.** On sait que $AP = OA - x$ :
 
-$$\frac{PM}{OB} = \frac{AP}{AO} \qquad \text{soit} \qquad \frac{h}{40} = \frac{60 - x}{60}$$
+:::: calcul De Thalès à l'aire
+- [3] Les droites $(PM)$ et $(OB)$ sont parallèles, donc :
 
-donc $h = 40 - \dfrac{2}{3}\,x$ et $A(x) = x\,h = -\dfrac{2}{3}\,x^2 + 40\,x$, pour $0 < x < 60$.
+  $$\frac{h}{OB} = \frac{OA - x}{OA}$$
 
-**Étape 2.** On développe la forme $-\dfrac{2}{3}(x - 30)^2 + 600$ :
+- [4] On multiplie par $OB$ :
 
-$$-\frac{2}{3}\left(x^2 - 60\,x + 900\right) + 600 = -\frac{2}{3}\,x^2 + 40\,x - 600 + 600 = A(x)$$
+  $$h = OB - \frac{OB}{OA}\,x$$
 
-Comme $-\dfrac{2}{3}(x - 30)^2 \le 0$, $A(x) \le 600$, avec égalité pour $x = 30$ ; alors $h = 40 - 20 = 20$.
+- [1] L'aire est la largeur $x$ multipliée par $h$ :
 
-**Étape 3.** On développe $-\dfrac{2}{3}(x - 15)(x - 45)$ :
+  $$A(x) = OB\,x - \frac{OB}{OA}\,x^2$$
 
-$$-\frac{2}{3}\left(x^2 - 60\,x + 675\right) = -\frac{2}{3}\,x^2 + 40\,x - 450 = A(x) - 450$$
+::::
 
-**Étape 4.** $A(x) \ge 450$ équivaut à $-\dfrac{2}{3}(x - 15)(x - 45) \ge 0$, c'est-à-dire $(x - 15)(x - 45) \le 0$ : les deux facteurs sont de signes contraires, donc $15 \le x \le 45$.
+**Étape 2, les nombres.** Avec $OB = 40$ et $OA = 60$, le quotient vaut $\dfrac{2}{3}$ :
 
-**Conclusion.** $h = 40 - \dfrac{2}{3}\,x$ et $A(x) = -\dfrac{2}{3}\,x^2 + 40\,x$ pour $0 < x < 60$ ; le plus grand rectangle mesure 30 cm sur 20 cm, soit 600 cm², la moitié de la chute ; l'aire atteint au moins 450 cm² pour $15 \le x \le 45$.
+$$h = 40 - \frac{2}{3}\,x \qquad A(x) = -\frac{2}{3}\,x^2 + 40\,x$$
+
+Le rectangle existe si $x > 0$ et $h > 0$, donc $0 < x < 60$.
+
+**Étape 3, le maximum.** On développe $-\dfrac{2}{3}(x - 30)^2 + 600$ : on retrouve $A(x)$. Le carré est multiplié par un nombre négatif, donc $A(x) \le 600$, avec égalité pour $x = 30$ et $h = 20$.
+
+**Étape 4, la contrainte.** On développe $-\dfrac{2}{3}(x - 15)(x - 45)$ : on retrouve $A(x) - 450$. Entre 15 et 45, les deux facteurs sont de signes contraires, donc $A(x) - 450$ est positif.
+
+**Conclusion.** Le plus grand rectangle mesure 30 cm sur 20 cm, soit 600 cm², la moitié de la chute. L'aire atteint au moins 450 cm² pour $15 \le x \le 45$ cm.
 
 :::
 
@@ -864,17 +1010,17 @@ $$-\frac{2}{3}\left(x^2 - 60\,x + 675\right) = -\frac{2}{3}\,x^2 + 40\,x - 450 =
 def hauteur(x):
     return 40 - 2 * x / 3
 
-
 def aire(x):
     return x * hauteur(x)
 
-
 xs = [k / 10 for k in range(1, 600)]
 meilleur = max(xs, key=aire)
-print(f"meilleur x = {meilleur:.1f} cm, h = {hauteur(meilleur):.1f} cm, aire = {aire(meilleur):.1f} cm²")
-print(f"part de la chute : {aire(meilleur) / (60 * 40 / 2):.2f}")
+print(f"meilleur x = {meilleur:.0f} cm, h = {hauteur(meilleur):.0f} cm")
+print(f"aire = {aire(meilleur):.0f} cm²")
+texte = f"part de la chute : {aire(meilleur) / (60 * 40 / 2):.2f}"
+print(texte.replace(".", ","))
 admis = [x for x in xs if aire(x) >= 450 - 1e-9]
-print(f"aire ≥ 450 cm² pour x de {min(admis):.1f} à {max(admis):.1f} cm")
+print(f"aire ≥ 450 cm² pour x de {min(admis):.0f} à {max(admis):.0f} cm")
 ```
 
 ![La parabole A(x) = −(2/3) x² + 40 x pour x de 0 à 60 cm, sommet (30 ; 600), ligne des 450 cm² coupée en x = 15 et x = 45, zone verte entre les deux](img/second-degre-chute-graphe.svg)
@@ -886,23 +1032,46 @@ print(f"aire ≥ 450 cm² pour x de {min(admis):.1f} à {max(admis):.1f} cm")
 - **Ligne violette.** Les 450 cm² coupent la parabole en $x = 15$ et $x = 45$, symétriques par rapport à 30.
 - **Interprétation.** La zone verte, de 15 à 45 cm, donne toutes les largeurs acceptables : une large tolérance, car la parabole est plate près de son sommet.
 
-**Optimiser une découpe, c'est enchaîner deux outils : Thalès pour relier les cotes, le second degré pour trouver le meilleur pli ou la meilleure largeur.**
-
+**Optimiser une découpe, c'est enchaîner deux outils : Thalès pour relier les longueurs, la parabole pour trouver la meilleure largeur.**
 
 # Ce qu'il faut retenir
 
-- Quatre formes à reconnaître :
-  - $\boldsymbol{x^2}$ : courbe en U
-  - $\boldsymbol{1/x}$ : hyperbole, descend toujours
-  - $\boldsymbol{\sqrt{x}}$ : monte de moins en moins
-  - $\boldsymbol{x^3}$ : monte vite
-- Second degré $\boldsymbol{f(x) = ax^2 + bx + c}$ :
-  - sommet en $\boldsymbol{\alpha = -\dfrac{b}{2a}}$
-  - racines par $\boldsymbol{\Delta = b^2 - 4ac}$
-  - le signe de $\boldsymbol{a}$ donne le sens du U
-- Une parabole est plate près de son sommet : un optimum tolère de petits écarts.
-- Image mentale : la gouttière qu'on plie, trop basse ou trop haute, et le bon pli au milieu.
-- En GMP : énergies et sections (carré), vitesses de rotation (inverse), pliage et optimisation (second degré).
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Yanis affirme : « Une pizza de 40 cm de diamètre contient deux fois plus de pizza que celle de 20 cm. » Vrai ou faux ? Justifiez avec une fonction de référence.
+2. Sans calculatrice, rangez dans l'ordre croissant : $\frac{1}{7}$, $\frac{1}{5}$ et $\frac{1}{9}$.
+3. Une balle suit la courbe $h(x) = -(x - 3)^2 + 10$, en mètres. Quelle est sa hauteur maximale ? Pour quelle valeur de $x$ ?
+4. On donne $f(x) = (x - 2)(x - 8)$.
+   - **Question a.** Pour quelles valeurs de $x$ a-t-on $f(x) = 0$ ?
+   - **Question b.** Sur quel intervalle a-t-on $f(x) < 0$ ?
+5. Cette question vient du cours sur la proportionnalité. Un taxi prend 4 € de prise en charge, puis 2 € par kilomètre. Écrivez le prix $p(x)$ pour $x$ kilomètres. Cette fonction est-elle linéaire ou affine ?
+
+**Solution**
+
+1. **Faux : elle en contient quatre fois plus.** L'aire d'un disque dépend du carré du diamètre, et $2^2 = 4$. À revoir : [Quatre courbes à reconnaître](#quatre-courbes-a-reconnaitre).
+2. **$\frac{1}{9} < \frac{1}{7} < \frac{1}{5}$.** Pour les nombres positifs, l'inverse change l'ordre. À revoir : [Les fonctions de référence](#les-fonctions-de-reference).
+3. **10 m, pour $x = 3$.** Le carré est précédé d'un signe moins : il ne peut que faire baisser la hauteur. À revoir : [Le sommet, lu sur un carré](#le-sommet-lu-sur-un-carre).
+4. **Racines 2 et 8, négatif entre les deux.** À revoir : [Les racines et le signe, lus sur un produit](#les-racines-et-le-signe-lus-sur-un-produit).
+   - **Réponse a.** Un des facteurs doit être nul : 2 ou 8.
+   - **Réponse b.** Sur $]2 \,; 8[$. Les bornes sont exclues, car $f$ y vaut 0.
+5. **$p(x) = 2x + 4$, une fonction affine.** Les 4 € fixes l'empêchent d'être linéaire. À revoir : [proportionnalité et fonctions](proportionnalite-fonctions.md).
+
+## L'essentiel
+
+- Les courbes à reconnaître :
+  - $\boldsymbol{x^2}$ : un U ; doubler $x$ multiplie par 4
+  - $\boldsymbol{\dfrac{1}{x}}$ : descend sur chaque morceau ; doubler $x$ divise par 2
+  - $\boldsymbol{\sqrt{x}}$ : monte de moins en moins vite
+  - $\boldsymbol{x^3}$ : monte de plus en plus vite ; doubler $x$ multiplie par 8
+  - $\boldsymbol{|x|}$ : un V, la distance à 0
+- Une fonction croissante garde l'ordre, une fonction décroissante l'inverse
+- La parabole, selon son écriture :
+  - $\boldsymbol{a(x - \alpha)^2 + \beta}$ : le sommet est $S(\alpha \,; \beta)$
+  - $\boldsymbol{a(x - x_1)(x - x_2)}$ : les racines sont $x_1$ et $x_2$
+  - signe de $\boldsymbol{a}$, sauf entre les racines
+- Image mentale : la gouttière qu'on plie. Trop basse ou trop haute, elle contient peu d'eau ; le meilleur pli est au milieu.
 
 # Récapitulatif / antisèche
 
@@ -910,16 +1079,21 @@ print(f"aire ≥ 450 cm² pour x de {min(admis):.1f} à {max(admis):.1f} cm")
 |---|---|---|
 | Comparer deux nombres | sens de variation de la fonction de référence | Exercices 1 et 2 |
 | Retrouver un côté depuis une aire | $c = \sqrt{A}$ | Exercice 3 |
-| Trouver le meilleur point | sommet $\alpha = -\frac{b}{2a}$, $\beta = f(\alpha)$ | Les formules |
-| Résoudre $ax^2 + bx + c = 0$ | $\Delta = b^2 - 4ac$, $x = \frac{-b \pm \sqrt{\Delta}}{2a}$ | Exemple travaillé |
-| Factoriser | $a(x - x_1)(x - x_2)$ | Exercice 4 |
-| Résoudre une inéquation | signe de $a$ + position des racines | Exercices 5, 6 et 7 |
+| Vérifier une écriture donnée | la développer | Exercice 4 |
+| Trouver le meilleur point | $a(x - \alpha)^2 + \beta$ : sommet $(\alpha \,; \beta)$ | Exercices 4, 6 et 7 |
+| Résoudre $f(x) = 0$ | $a(x - x_1)(x - x_2)$ : racines $x_1$ et $x_2$ | Exemple travaillé |
+| Résoudre une inéquation | signe de $a$, sauf entre les racines | Exercices 5, 6 et 7 |
+| Trouver les écritures soi-même | cours de Première | [Second degré](polynomes-second-degre.md) |
 
 # Ressources et liens
 
+## Sources du cours
+
+- [Amaury Freslon, *Les fonctions dans l'enseignement secondaire*, université Paris-Saclay, 2020-2021](https://imo.universite-paris-saclay.fr/~amaury.freslon/Documents/MEEF/Fonctions_MEEF.pdf) : preuves « Le sens de variation du carré, de la racine et de l'inverse », « Pourquoi le sommet se lit sur le carré » et « Le signe d'un produit de deux facteurs ».
+
+## Vidéos et liens
+
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Étudier le sens de variation d'une fonction](https://youtu.be/TWbjEeiZXnw)
-- [Vidéo — Yvan Monka (« maths-et-tiques ») : Déterminer la forme canonique d'un polynôme de degré 2](https://youtu.be/OQHf-hX9JhM)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Représenter graphiquement un polynôme de degré 2](https://youtu.be/KK76UohzUW4)
 - [Yvan Monka — Fonctions de référence (2nde)](https://www.youtube.com/results?search_query=yvan+monka+fonctions+de+r%C3%A9f%C3%A9rence+seconde)
-- [Yvan Monka — Second degré, discriminant (1ère)](https://www.youtube.com/results?search_query=yvan+monka+second+degr%C3%A9+discriminant)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
