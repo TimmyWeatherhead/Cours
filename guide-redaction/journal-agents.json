@@ -84792,11 +84792,38 @@
         "drawings": "f235bc9ff0cb"
       },
       {
+        "agent": "redacteur",
+        "pass": 1,
+        "date": "2026-12-23",
+        "focus": "Passe 1, rédaction au modèle du chapitre (mathematiques/parcours/modele-chapitre.md).",
+        "findings": "Ajout, dans « Vidéos et liens », d'une phrase et de trois liens vers les exercices pieuvre, FAST et SADT des cours de BUT (demande de Timmy).",
+        "fingerprint": "edb5c5cfdd77",
+        "invariants": "039e0df34fbc"
+      },
+      {
         "agent": "humaniseur",
         "pass": 7,
         "date": "2026-12-23",
         "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
-        "findings": "Ajout de trois liens vers les exercices pieuvre, FAST et SADT, avec une phrase qui conseille de commencer par les deux premiers. Seul ce passage a été relu : phrases courtes, sans tournure automatique.",
+        "findings": "Passage ajouté seulement : aucune formule creuse ni récapitulatif.",
+        "fingerprint": "edb5c5cfdd77",
+        "invariants": "039e0df34fbc"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 8,
+        "date": "2026-12-23",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passage ajouté seulement : une phrase longue de 23 mots, une courte, puis trois exemples concrets d'exercices.",
+        "fingerprint": "edb5c5cfdd77",
+        "invariants": "039e0df34fbc"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 9,
+        "date": "2026-12-23",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passage ajouté seulement : lu à voix haute ; il dit à l'élève par quels exercices commencer.",
         "fingerprint": "edb5c5cfdd77",
         "invariants": "039e0df34fbc"
       },
@@ -84805,7 +84832,25 @@
         "pass": 7,
         "date": "2026-12-23",
         "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
-        "findings": "Relecture du passage ajouté dans « Vidéos et liens » : accords et ponctuation justes, titres d'exercices vérifiés dans les trois cours. Le reste du cours n'a pas changé.",
+        "findings": "Passage ajouté seulement : accords et orthographe justes.",
+        "fingerprint": "edb5c5cfdd77",
+        "invariants": "039e0df34fbc"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 8,
+        "date": "2026-12-23",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passage ajouté seulement : espaces devant les deux-points ; FAST et SADT déjà expliqués plus haut dans le cours.",
+        "fingerprint": "edb5c5cfdd77",
+        "invariants": "039e0df34fbc"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 9,
+        "date": "2026-12-23",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passage ajouté seulement : titres des exercices comparés à ceux des trois cours, identiques au sens ; niveau BUT annoncé à l'élève.",
         "fingerprint": "edb5c5cfdd77",
         "invariants": "039e0df34fbc"
       }
