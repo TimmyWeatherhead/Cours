@@ -1060,6 +1060,8 @@ def check_svg(path: Path, name: str, report: Report) -> None:
 
     if not any(tag_name(e) == 'title' for e in root):
         report.error('svg-titre', name, 1, 'le dessin doit avoir un <title> qui le décrit')
+    if not figure_reading.DisplayedSize(root.get('width'), root.get('height'), root.get('viewBox')).fits_frame():
+        report.error('svg-taille', name, 1, 'la balise <svg> doit porter width et height, égales aux dimensions du viewBox (width="920" height="330" viewBox="0 0 920 330") : sans elles, le dessin est minuscule sur le site')
     if re.search(r'(xlink:)?href="https?://', source) or '@import' in source:
         report.error('svg-externe', name, 1, 'le dessin doit être autonome (aucun lien externe)')
     first_rect = next((e for e in root.iter() if tag_name(e) == 'rect'), None)

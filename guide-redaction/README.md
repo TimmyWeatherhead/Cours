@@ -475,6 +475,8 @@ Il passe sur chaque cours **qui a des dessins** dans les dossiers de `figures.fo
 | `schema-valeur` | avertissement : une valeur décimale que le texte de l'image annonce et qu'on ne lit pas sur le dessin ; l'agent vérifie qu'elle se lit autrement (graduation, aire) ou l'ajoute |
 | `agents` | la passe de l'agent schémas sur chaque cours à dessins, faite sur le cours et les dessins actuels |
 
+Une règle vaut pour les dessins de **tous** les cours, quel que soit l'agent qui les écrit : la balise `<svg>` porte `width` et `height`, égales aux dimensions du `viewBox` (`<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330">`). Sans elles, le dessin s'affiche en minuscule sur le site. Contrôle : `svg-taille`, erreur bloquante.
+
 ### Code
 
 Conception par le domaine (DDD), dans [`tools/figure_reading/`](../tools/figure_reading/) : `domain.py` (`Label`, `Drawing`, `FigureRules`, `Finding`), `drawing.py` (lecture d'un SVG : étiquettes, taille, gras et ancrage hérités des groupes), `repository.py` (règles de `format-rules.json` et métriques de police), `review.py` (relecture automatique), `sheet.py` (planche). Tests : `tests/test_figure_reading.py` et la classe `TestFigureAgent` de `tests/test_check_format.py`.
