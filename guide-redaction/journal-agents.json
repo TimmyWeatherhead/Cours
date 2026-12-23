@@ -46752,6 +46752,16 @@
         "findings": "Programmes gardés : le lecteur change la limite ou le tirage.",
         "fingerprint": "b08b80f49c1a",
         "invariants": "cb35a1de5cb9"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "b08b80f49c1a",
+        "invariants": "cb35a1de5cb9",
+        "drawings": "9f97cf315741"
       }
     ],
     "management-de-projet/fil-2-agilite/mvp-poc.md": [
@@ -47043,6 +47053,16 @@
         "findings": "Programmes gardés : le lecteur y met ses coûts et ses risques.",
         "fingerprint": "e4167a823b68",
         "invariants": "4ce0979ecb3b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "e4167a823b68",
+        "invariants": "4ce0979ecb3b",
+        "drawings": "c11e29c99532"
       }
     ],
     "management-de-projet/fil-2-agilite/safe.md": [
@@ -47334,6 +47354,16 @@
         "findings": "Programmes gardés : le lecteur y met ses équipes.",
         "fingerprint": "619663a9358c",
         "invariants": "0a338b3a0e74"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "619663a9358c",
+        "invariants": "0a338b3a0e74",
+        "drawings": "c6fc81b8410d"
       }
     ],
     "management-de-projet/fil-2-agilite/scrum.md": [
@@ -47643,6 +47673,16 @@
         "findings": "Programmes gardés : le lecteur y met ses sprints.",
         "fingerprint": "05d8aa3b6fa5",
         "invariants": "1ba46351eca6"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "05d8aa3b6fa5",
+        "invariants": "1ba46351eca6",
+        "drawings": "61e45c9bd4f1"
       }
     ],
     "management-de-projet/fil-2-agilite/scrumban.md": [
@@ -47934,6 +47974,16 @@
         "findings": "Programmes gardés : le lecteur y met ses urgences.",
         "fingerprint": "bcd9ca5f3b75",
         "invariants": "83530fac9517"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "bcd9ca5f3b75",
+        "invariants": "83530fac9517",
+        "drawings": "cc4c8f6fadf4"
       }
     ],
     "management-de-projet/fil-3-qualite-lean/cmmi.md": [
@@ -48225,6 +48275,16 @@
         "findings": "Programmes gardés : le lecteur y met ses fournisseurs.",
         "fingerprint": "56300dd47a1e",
         "invariants": "7dfc6a46112a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "56300dd47a1e",
+        "invariants": "7dfc6a46112a",
+        "drawings": "c6645604cfd4"
       }
     ],
     "management-de-projet/fil-3-qualite-lean/kaizen.md": [
@@ -48516,6 +48576,16 @@
         "findings": "Programmes gardés : le lecteur y met ses mesures.",
         "fingerprint": "a3e6e1ac2660",
         "invariants": "93a1ccf08bd6"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "a3e6e1ac2660",
+        "invariants": "93a1ccf08bd6",
+        "drawings": "71626863fc7d"
       }
     ],
     "management-de-projet/fil-3-qualite-lean/lean-six-sigma.md": [
@@ -48807,6 +48877,16 @@
         "findings": "Programmes gardés : le lecteur y met ses cotes.",
         "fingerprint": "9c0a89b2a27c",
         "invariants": "ba7e250f3514"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "9c0a89b2a27c",
+        "invariants": "ba7e250f3514",
+        "drawings": "3a9a218ec79f"
       }
     ],
     "management-de-projet/fil-3-qualite-lean/lean.md": [
@@ -49098,6 +49178,16 @@
         "findings": "Programmes gardés : le lecteur y met ses postes et ses stocks.",
         "fingerprint": "69dbda6c9d68",
         "invariants": "1b03939c9d4a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "69dbda6c9d68",
+        "invariants": "1b03939c9d4a",
+        "drawings": "6273c07d84b0"
       }
     ],
     "management-de-projet/fil-4-pilotage/estimation.md": [
@@ -49623,6 +49713,16 @@
         "findings": "Graine fixée : le premier programme donne le même résultat à chaque lancement.",
         "fingerprint": "065c5a10d41a",
         "invariants": "d13885d5f537"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "065c5a10d41a",
+        "invariants": "d13885d5f537",
+        "drawings": "3ef7824f4daa"
       }
     ],
     "management-de-projet/fil-4-pilotage/evm.md": [
@@ -50148,6 +50248,16 @@
         "findings": "Deux programmes gardés : chacun se réutilise avec les chiffres d'un autre projet.",
         "fingerprint": "2438be84a5d9",
         "invariants": "554a9654d979"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "2438be84a5d9",
+        "invariants": "554a9654d979",
+        "drawings": "bdc1aad81fa5"
       }
     ],
     "management-de-projet/fil-4-pilotage/hybrides.md": [
@@ -50673,6 +50783,16 @@
         "findings": "Nombre de tirages porté de 20 000 à 100 000 pour stabiliser le résultat.",
         "fingerprint": "37dbf44bb296",
         "invariants": "a4877f9109fe"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "37dbf44bb296",
+        "invariants": "a4877f9109fe",
+        "drawings": "672f0d40ddce"
       }
     ],
     "management-de-projet/fil-4-pilotage/okr.md": [
@@ -51108,6 +51228,16 @@
         "findings": "Deux programmes gardés ; le lecteur y met ses propres mesures.",
         "fingerprint": "23870b5e68e5",
         "invariants": "431d4a71769e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "23870b5e68e5",
+        "invariants": "431d4a71769e",
+        "drawings": "3e60acab6d05"
       }
     ],
     "management-de-projet/fil-4-pilotage/portefeuille.md": [
@@ -51633,6 +51763,16 @@
         "findings": "Deux programmes gardés ; chacun parcourt plus de cas que l'on ne peut en faire à la main.",
         "fingerprint": "e6e0732d9b3c",
         "invariants": "1f0cc117f039"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "e6e0732d9b3c",
+        "invariants": "1f0cc117f039",
+        "drawings": "7ae66f8bb994"
       }
     ],
     "management-de-projet/fil-4-pilotage/risques.md": [
@@ -52158,6 +52298,16 @@
         "findings": "Deux programmes gardés ; ils remplacent un calcul trop long à la main.",
         "fingerprint": "5071ea1946f5",
         "invariants": "a949ac38c172"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "5071ea1946f5",
+        "invariants": "a949ac38c172",
+        "drawings": "9eab03833ebd"
       }
     ],
     "informatique/bases-de-donnees/bases-orientees-graphe.md": [
@@ -53950,6 +54100,16 @@
         "findings": "Deux programmes gardés : le second cherche des boucles qu'on ne voit pas à la main.",
         "fingerprint": "31b2d7b7e9d1",
         "invariants": "49229f7c214d"
+      },
+      {
+        "agent": "schemas",
+        "pass": 10,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "31b2d7b7e9d1",
+        "invariants": "49229f7c214d",
+        "drawings": "395e0bbebcfa"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/milieu-exterieur-pieuvre.md": [
@@ -55042,6 +55202,16 @@
         "findings": "Deux programmes gardés : chacun se réutilise avec une autre machine.",
         "fingerprint": "c57b17a49b1f",
         "invariants": "332a273608be"
+      },
+      {
+        "agent": "schemas",
+        "pass": 11,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "c57b17a49b1f",
+        "invariants": "332a273608be",
+        "drawings": "3918d0c267cb"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/criteres-niveaux-flexibilite.md": [
@@ -55808,6 +55978,16 @@
         "findings": "Deux programmes gardés : le lecteur y met ses critères ou ses niveaux sonores.",
         "fingerprint": "596c310f5be2",
         "invariants": "860dc169a6a7"
+      },
+      {
+        "agent": "schemas",
+        "pass": 9,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "596c310f5be2",
+        "invariants": "860dc169a6a7",
+        "drawings": "b9f09e8c3cc7"
       }
     ],
     "conception-industrielle/fil-1-analyse-besoin/besoin-bete-a-cornes.md": [
@@ -58046,6 +58226,16 @@
         "findings": "Deux programmes gardés : utiles pour toute comparaison d'offres.",
         "fingerprint": "b2297c25547d",
         "invariants": "9e7f1118a652"
+      },
+      {
+        "agent": "schemas",
+        "pass": 11,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "b2297c25547d",
+        "invariants": "9e7f1118a652",
+        "drawings": "53aeb33894d7"
       }
     ],
     "conception-industrielle/fil-2-analyse-technique/analyse-fonctionnelle-interne.md": [
@@ -58682,6 +58872,16 @@
         "findings": "Deux programmes gardés : chacun sert pour une autre cellule.",
         "fingerprint": "a87393a5e684",
         "invariants": "e2d421e5a39a"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "a87393a5e684",
+        "invariants": "e2d421e5a39a",
+        "drawings": "9516a4ad8299"
       }
     ],
     "conception-industrielle/fil-2-analyse-technique/diagramme-de-blocs.md": [
@@ -59346,6 +59546,16 @@
         "findings": "Deux programmes gardés : le lecteur change la cadence ou la longueur du tuyau.",
         "fingerprint": "c4a2c311da08",
         "invariants": "6531b1e6e28b"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "c4a2c311da08",
+        "invariants": "6531b1e6e28b",
+        "drawings": "51a053e4078a"
       }
     ],
     "conception-industrielle/fil-2-analyse-technique/diagramme-fast.md": [
@@ -59973,6 +60183,16 @@
         "findings": "Deux programmes gardés : le lecteur change la masse ou le diamètre.",
         "fingerprint": "d21160eb6bb1",
         "invariants": "261b2037cd1e"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "d21160eb6bb1",
+        "invariants": "261b2037cd1e",
+        "drawings": "0fbbdeff8632"
       }
     ],
     "conception-industrielle/fil-2-analyse-technique/sadt-idef0.md": [
@@ -60600,6 +60820,16 @@
         "findings": "Deux programmes gardés : chacun vérifie un autre diagramme.",
         "fingerprint": "7300cafe250f",
         "invariants": "826062e90304"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "7300cafe250f",
+        "invariants": "826062e90304",
+        "drawings": "3aa0a416f0df"
       }
     ],
     "conception-industrielle/fil-2-analyse-technique/vers-amdec.md": [
@@ -61571,6 +61801,16 @@
         "findings": "Deux programmes gardés : notes, taux et limite se remplacent.",
         "fingerprint": "f8d95907666a",
         "invariants": "55e271f90272"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "f8d95907666a",
+        "invariants": "55e271f90272",
+        "drawings": "38775e97a47f"
       }
     ],
     "resistance-des-materiaux/fil-1-bases/hypotheses-modele-poutre.md": [
@@ -82946,6 +83186,16 @@
         "findings": "Deux programmes gardés : le second cherche le minimum sans dériver, ce qui vérifie le calcul.",
         "fingerprint": "eded7664eb4a",
         "invariants": "f6adf370ad76"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "eded7664eb4a",
+        "invariants": "f6adf370ad76",
+        "drawings": "34f964b807e1"
       }
     ],
     "conception-industrielle/fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md": [
@@ -83555,6 +83805,16 @@
         "findings": "Deux programmes gardés : charge, limite et hauteur se remplacent.",
         "fingerprint": "4597975fa648",
         "invariants": "8d10cc4d2dc3"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "4597975fa648",
+        "invariants": "8d10cc4d2dc3",
+        "drawings": "1a021d35c739"
       }
     ],
     "informatique/bases-de-donnees/jointures-sql.md": [
@@ -84170,6 +84430,16 @@
         "findings": "Programme gardé : l'élève y met sa palette.",
         "fingerprint": "f0af5f9061bd",
         "invariants": "f66b8e2d2cce"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "f0af5f9061bd",
+        "invariants": "f66b8e2d2cce",
+        "drawings": "f07be42b73a4"
       }
     ],
     "college/technologie-3eme/04-representation-fonctionnelle.md": [
@@ -84480,6 +84750,16 @@
         "findings": "Programme gardé : l'élève y met son devis.",
         "fingerprint": "72193928e5b6",
         "invariants": "0af81677b8df"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "72193928e5b6",
+        "invariants": "0af81677b8df",
+        "drawings": "f235bc9ff0cb"
       }
     ],
     "college/technologie-3eme/10-projet-technique-cdcf-maquettage.md": [
@@ -84636,6 +84916,16 @@
         "findings": "Programme gardé : l'élève y met ses tâches.",
         "fingerprint": "d8a4ff3dd3da",
         "invariants": "e59caa84be99"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "d8a4ff3dd3da",
+        "invariants": "e59caa84be99",
+        "drawings": "06a0dcbca215"
       }
     ],
     "conception-industrielle/fil-3-acquisition-et-integration/reception-demande-moyen.md": [
@@ -84792,6 +85082,16 @@
         "findings": "Programme gardé : le lecteur y met ses propres notes ; les programmes qui affichaient seulement des calculs ont été retirés.",
         "fingerprint": "8c06831b42c8",
         "invariants": "d8e9b6f12fe2"
+      },
+      {
+        "agent": "schemas",
+        "pass": 2,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "8c06831b42c8",
+        "invariants": "d8e9b6f12fe2",
+        "drawings": "26e6e7d99da2"
       }
     ],
     "conception-industrielle/fil-3-acquisition-et-integration/exigences-consultation-fournisseurs.md": [
@@ -85102,6 +85402,16 @@
         "findings": "Deux programmes gardés : le lecteur y met ses offres.",
         "fingerprint": "10c817516cb3",
         "invariants": "01724281fa3f"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "10c817516cb3",
+        "invariants": "01724281fa3f",
+        "drawings": "1c7e1ae64373"
       }
     ],
     "lycee/technologie-premiere/01-besoin-exigences-ingenierie-systeme.md": [
@@ -85412,6 +85722,16 @@
         "findings": "Programmes gardés : le lecteur y change ses durées et sa cadence.",
         "fingerprint": "88f15c522d2f",
         "invariants": "5cdc7dfc65a0"
+      },
+      {
+        "agent": "schemas",
+        "pass": 3,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Largeur et hauteur ajoutées à l'en-tête des dessins, qui s'affichaient trop petits sur le site. Dessins comparés pixel par pixel avant et après : identiques. Pas de nouvelle relecture du contenu, celle de la passe précédente reste valable.",
+        "fingerprint": "88f15c522d2f",
+        "invariants": "5cdc7dfc65a0",
+        "drawings": "6e6e784ac974"
       }
     ]
   }
