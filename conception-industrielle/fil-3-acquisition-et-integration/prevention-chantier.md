@@ -18,7 +18,7 @@ resume: Installer une machine fait entrer d'autres entreprises dans un atelier q
 
 - choisir le bon document pour chaque situation (exercice 1) ;
 - dire si un plan de prévention doit être écrit, et le rédiger (exercices 2 et 3) ;
-- placer l'avis du comité social et économique dans un planning (exercice 4) ;
+- placer l'avis du comité social et économique (CSE) dans un planning (exercice 4) ;
 - contrôler les titres des intervenants (exercice 5) ;
 - préparer une consignation et une veille après soudage (exercices 6 et 7).
 
@@ -567,7 +567,7 @@ $$E = \frac{1}{2} \times 10^{-3} \times 560^2 \approx 157 \text{ J}$$
 
 5. Quand le travail est fini, les protections remontées, les personnes sorties, et l'attestation rendue au chargé de consignation.
 
-**À retenir.** Le sectionneur ne retient pas une masse. Le danger le plus fort de cette machine est mécanique.
+**À retenir.** Le sectionneur n'arrête que l'électricité. La masse suspendue et l'air sous pression demandent chacun leur geste.
 
 ## Exercice 7 — La veille après la soudure (exercice pivot : exponentielle)
 

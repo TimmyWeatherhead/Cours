@@ -36,7 +36,7 @@ resume: Une machine de 200 000 € fait gagner 60 000 € par an. Faut-il l'ache
 
 Vous isolez votre maison pour 6 000 €. Votre facture baisse de 1 000 € par an. Au bout de 6 ans, vous avez récupéré votre mise. Après, vous gagnez.
 
-Un **investissement** est cela : une grosse dépense aujourd'hui, contre des économies ou des recettes pendant des années. La question n'est pas « est-ce cher ? », mais « ce qui rentre dépasse-t-il ce qui sort, et assez vite ? ».
+Un **investissement** est cela : une grosse dépense aujourd'hui, contre des économies ou des recettes pendant des années. Une seule question compte : « ce qui rentre dépasse-t-il ce qui sort, et assez vite ? »
 
 Valmétal, notre usine fictive, étudie une machine à 200 k€. Elle ferait économiser 60 k€ par an pendant 5 ans, puis se revendrait 20 k€.
 
@@ -68,7 +68,7 @@ L'entreprise pense de même. Elle fixe un **taux d'actualisation**, par exemple 
 
 - **Chaque barre.** Ce que valent **aujourd'hui** 100 € reçus plus tard.
 - **La dernière.** Celui qui place 68,1 € à 8 % retrouve 100 € dans 5 ans.
-- **Interprétation.** Ce n'est pas l'inflation que l'on compte ici. C'est ce que l'argent aurait pu faire ailleurs.
+- **Interprétation.** On compte ici ce que l'argent aurait pu faire ailleurs. L'inflation est un autre sujet.
 
 ::: facile
 100 € aujourd'hui valent plus que 100 € dans 5 ans.
@@ -159,7 +159,7 @@ Quand le flux annuel $F$ est constant, la somme est celle d'une suite géométri
 $$a_n = \frac{1 - (1 + i)^{-n}}{i}$$
 
 - $n$ : le nombre d'années ;
-- $a_n$ : ce que valent aujourd'hui 1 € reçus chaque année pendant $n$ ans.
+- $a_n$ : ce que vaut aujourd'hui 1 € reçu chaque année pendant $n$ ans.
 
 **Ce que cela représente.**
 
@@ -318,7 +318,7 @@ La mise vaut $I = 200$ k€ et le flux annuel $F = 88 - 28 = 60$ k€.
 - **Résultat.** $\text{VAN} \approx 53$ k€, positive.
 - **Interprétation.** Le projet est bon, à condition que les économies existent. L'essai coûte peu et porte sur le seul nombre qui peut tout renverser.
 
-Ce programme calcule les trois indicateurs. Changez les flux :
+Ce programme refait l'échéancier, puis calcule le TRI. Changez les flux :
 
 ```python run
 def npv(rate, flows):
@@ -496,7 +496,7 @@ Un collègue présente ce dossier, en k€, pour une machine utilisée 6 ans. Le
 
 Deux compresseurs rendent le même service. Le taux est de 8 %, avec $a_4 \approx 3{,}312$ et $a_8 \approx 5{,}747$.
 
-| | Achat | Dépenses par an | Durée |
+| Compresseur | Achat | Dépenses par an | Durée |
 |---|---|---|---|
 | P | 30 k€ | 12 k€ | 4 ans |
 | Q | 50 k€ | 8 k€ | 8 ans |
@@ -564,7 +564,7 @@ On reprend la machine de Valmétal : $I = 200$ k€, une revente $R = 20$ k€ a
 
 **Solution**
 
-1. C'est la somme de $n$ termes d'une suite géométrique, de premier terme et de raison $q = \dfrac{1}{1 + i}$ :
+1. C'est la somme de $n$ termes d'une suite géométrique, de premier terme et de raison $q = \dfrac{1}{1 + i}$. Comme $i > 0$, on a bien $q \neq 1$ :
 
 $$q\,\frac{1 - q^n}{1 - q}$$
 

@@ -176,7 +176,7 @@ La déclaration accompagne la machine, ou se lit à une adresse internet indiqu�
 | Procédure suivie, organisme notifié s'il y en a un | utile si la machine est listée dans l'annexe I |
 | Date, lieu, nom, fonction, signature | une personne qui peut engager l'entreprise |
 
-**Le cas de la quasi-machine.** Le règlement appelle un robot nu une **quasi-machine** : un ensemble destiné à être incorporé dans une machine. Il arrive avec une déclaration d'**incorporation** et une notice d'assemblage, sans marquage CE au titre des machines. C'est la cellule finie, avec son préhenseur et sa clôture, qui reçoit la déclaration de conformité.
+**Le cas de la quasi-machine.** Un robot nu est une **quasi-machine** : un ensemble destiné à être incorporé dans une machine. Il arrive avec une déclaration d'**incorporation** et une notice d'assemblage, sans marquage CE au titre des machines. C'est la cellule finie, avec son préhenseur et sa clôture, qui reçoit la déclaration de conformité.
 
 ## Règle 5 : relire la notice comme un utilisateur
 
@@ -226,6 +226,8 @@ La brochure [ED 6122 de l'INRS](https://www.inrs.fr/media.html?refINRS=ED%206122
 | qui détecte le corps, à quelques faisceaux | 1 600 mm/s | 850 mm | |
 | qui détecte la main, capacité $d$ de 40 mm au plus | 2 000 mm/s | $8\,(d - 14)$ | $S$ d'au moins 100 mm |
 | la même, si le résultat dépasse 500 mm | 1 600 mm/s | $8\,(d - 14)$ | $S$ d'au moins 500 mm |
+
+L'édition 2024 de la norme garde ce principe, avec d'autres symboles et des marges en plus. Pour un vrai poste, on demande au fabricant de la barrière un calcul fait avec l'édition en vigueur.
 
 ## Règle 7 : mettre en service, puis rester conforme
 
@@ -349,7 +351,7 @@ print(f"main  : {hand_distance(0.02, 0.18, 30):.0f} mm")
 >
 > **Diagnostic.** L'ordre est inversé. Informer vient en dernier.
 >
-> **Correction.** On supprime le besoin d'entrer, puis on ferme l'accès. La pancarte complète.
+> **Correction.** On supprime le besoin d'entrer, puis on ferme l'accès. La pancarte vient en complément.
 
 > **Piège n°4** : exiger le dossier technique du fabricant.
 >
@@ -456,7 +458,7 @@ Un convoyeur a un point de pincement entre la bande et un rouleau. Quatre idées
 
 2. Le rouleau escamotable. S'il ne convient pas, le carter.
 
-3. La bande peut attraper le tissu et entraîner la main, que la peau nue aurait peut-être laissé glisser.
+3. La bande peut attraper le tissu du gant et entraîner la main. Une main nue aurait peut-être glissé.
 
 4. « Aucun point de pincement atteignable depuis le sol, convoyeur en marche. Preuve : contrôle de chaque rouleau à la réception, noté sur la grille. »
 
@@ -518,7 +520,7 @@ Un an après la réception, quatre changements sont demandés sur la cellule :
 
 **Difficulté : 5/5**
 
-Une barrière à quelques faisceaux est placée à $S = 1\,250$ mm d'un robot, et un poteau empêche de la reculer. Son temps de réponse est $t_1 = 0{,}05$ s. À l'arrêt, le robot freine avec une décélération constante $a = 8$ m/s². On prend $K = 1\,600$ mm/s et $C = 850$ mm.
+Une barrière à quelques faisceaux est placée à $S = 1\,250$ mm d'un robot, et un poteau empêche de la reculer. Son temps de réponse est $t_1 = 0{,}05$ s. Quand on l'arrête, le robot freine avec une décélération constante $a = 8$ m/s². On prend $K = 1\,600$ mm/s et $C = 850$ mm.
 
 **Rappel.** Avec une décélération constante $a$, un mobile lancé à la vitesse $v$ s'arrête en $t = v/a$ et parcourt $d = v^2/(2a)$. Voir le cours [Mouvement uniformément accéléré et chute libre](../../physique/fil-2-mouvement/mrua-chute-libre.md).
 
@@ -534,7 +536,7 @@ Une barrière à quelques faisceaux est placée à $S = 1\,250$ mm d'un robot, e
 
 - **Droite bleue.** La distance nécessaire augmente avec la vitesse.
 - **Trait orange.** La place dont on dispose.
-- **Interprétation.** À gauche du point vert, la barrière convient. À droite, la main arrive avant l'arrêt.
+- **Interprétation.** À gauche du point vert, la barrière convient. À droite, une personne peut arriver avant l'arrêt.
 
 **Solution**
 

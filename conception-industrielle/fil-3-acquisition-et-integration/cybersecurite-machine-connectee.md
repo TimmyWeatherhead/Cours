@@ -34,7 +34,7 @@ resume: Une machine neuve arrive avec un câble réseau, un accès pour le fourn
 
 ## Une machine qui parle a des portes
 
-Autrefois, une machine n'avait que deux câbles : l'électricité et l'air. Aujourd'hui, elle envoie ses compteurs au bureau. Le fournisseur se connecte de chez lui. Le robot a un écran, une adresse, un mot de passe.
+Autrefois, une machine n'avait que deux arrivées : l'électricité et l'air. Aujourd'hui, elle envoie ses compteurs au bureau. Le fournisseur se connecte de chez lui. Le robot a un écran, une adresse, un mot de passe.
 
 C'est pratique. C'est aussi une maison où l'on a percé quatre portes, sans toujours savoir qui a les clés.
 
@@ -175,7 +175,7 @@ Un logiciel a des défauts que l'on découvre après la vente : ce sont des **vu
 
 Une mise à jour s'essaie d'abord, puis se pose machine arrêtée, avec une sauvegarde sous la main. Si elle touche une fonction de sécurité, on refait les essais de sécurité.
 
-Le règlement européen sur la **cyberrésilience** (2024/2847) impose bientôt ces réponses aux fabricants de produits numériques :
+Le règlement européen sur la **cyberrésilience** (2024/2847) impose ces réponses aux fabricants de produits numériques, en deux temps :
 
 | Date | Ce qui s'applique |
 |---|---|
@@ -304,7 +304,7 @@ La cellule d'AeroRive arrive dans trois mois. Mécapont écrit : « Notre boîti
 
 - **Données.** Quatre flux proposés, six essais.
 - **Résultat.** $1\,200 / 21\,000 \approx 6\ \%$ : la clé coûte une petite part d'un seul arrêt évité.
-- **Interprétation.** On n'a pas refusé l'aide à distance. On a changé celui qui ouvre la porte.
+- **Interprétation.** L'aide à distance reste possible. Seule change la personne qui ouvre la porte.
 
 Ce programme relit une matrice de flux et signale ce qui manque :
 
@@ -334,7 +334,7 @@ for source, target, reason, opening in flows:
 >
 > **Diagnostic.** Un rançongiciel ne choisit pas toujours sa cible. Il prend les postes qu'il trouve.
 >
-> **Correction.** On ne se demande pas « qui nous en veut ? », mais « combien coûte un arrêt ? ».
+> **Correction.** On part d'une autre question : « combien coûte un arrêt ? »
 
 > **Piège n°2** : une sauvegarde jamais rechargée.
 >
@@ -460,7 +460,7 @@ Un cahier des charges contient ces phrases :
 
 2.
 
-| | Exigence | Essai |
+| Phrase | Exigence | Essai |
 |---|---|---|
 | a | seuls les flux de la liste passent ; les ports inutilisés sont coupés | brancher un appareil d'essai : refusé |
 | b | 12 caractères au moins, aucun mot de passe d'usine actif | essayer ceux de la notice : refusés |
@@ -496,7 +496,7 @@ Voici la matrice de flux d'une ligne :
 
    - **Bureaux vers écran.** Supprimer. Les bureaux lisent le serveur, qui a déjà les compteurs.
    - **Fournisseur du robot.** À la demande, durée limitée, compte à son nom.
-   - **Caméra vers internet.** Couper, après avoir demandé au fournisseur à quoi il sert.
+   - **Caméra vers internet.** Couper, après avoir demandé au fournisseur à quoi ce flux sert.
    - **Ordinateur de maintenance.** Ouvrir pendant les interventions seulement, depuis un poste réservé.
 
 3. Le téléphone consulte le serveur de production, dans la zone des bureaux. La machine ne voit jamais le téléphone.
@@ -507,7 +507,7 @@ Voici la matrice de flux d'une ligne :
 
 **Difficulté : 4/5**
 
-Lundi à 6 h, l'écran de la ligne affiche une demande de rançon. L'usine a une sauvegarde sur le serveur, faite dimanche, et un disque débranché, vieux de 9 jours. Depuis, on a modifié deux recettes, notées dans le cahier. Un arrêt coûte 500 € par heure, sur 14 h par jour.
+Lundi à 6 h, l'écran de la ligne affiche une demande de rançon. L'usine a une sauvegarde sur le serveur, faite dimanche, et une copie de 9 jours sur un disque débranché. Depuis cette copie, on a modifié deux recettes, notées dans le cahier. Un arrêt coûte 500 € par heure, sur 14 h par jour.
 
 1. Un opérateur veut éteindre l'ordinateur. Que lui dire ?
 2. Quelle sauvegarde utiliser, et pourquoi ?

@@ -34,7 +34,7 @@ resume: Une machine se répare avec des schémas, des pièces et des gens formé
 
 Votre voiture neuve s'arrête au bord de la route. Dans la boîte à gants, vous trouvez le carnet, la taille des pneus, le numéro du garage. Quelqu'un y a pensé pour vous.
 
-Pour une machine d'atelier, personne n'y pense si le client ne le demande pas. Le jour de la réception, tout marche et tout le monde est content. Six mois plus tard, à 22 h, un technicien ouvre l'armoire et cherche un schéma.
+Pour une machine d'atelier, personne n'y pense si le client ne le demande pas. Le jour de la réception, tout marche et tout le monde est content. Six mois plus tard, un dimanche à 22 h, un technicien ouvre l'armoire et cherche un schéma.
 
 Il se pose toujours les quatre mêmes questions :
 
@@ -92,7 +92,7 @@ On prépare peu pour un petit outil.
 L'effort suit le coût de la panne.
 :::
 
-> **À retenir** : une machine n'est vraiment livrée que lorsque vos équipes peuvent la réparer sans appeler celui qui l'a conçue pour chaque question.
+> **À retenir** : une machine n'est vraiment livrée que lorsque vos équipes peuvent la réparer sans rappeler son constructeur à chaque question.
 
 # Les règles et les outils
 
@@ -126,7 +126,7 @@ On découpe la machine en arbre, et l'on s'arrête à la pièce que l'on command
 - **Bleu.** La machine, avec le code peint aussi sur sa plaque.
 - **Violet.** Les ensembles : c'est là que l'on range les pannes.
 - **Orange.** L'article que l'on remplace.
-- **Interprétation.** Un arbre trop fin décourage : personne ne cherche la bonne vis parmi 900. Trop gros, il ne dit plus ce qui casse.
+- **Interprétation.** Un arbre trop fin décourage : personne ne cherche la bonne vis parmi 900. Trop grossier, il ne dit plus ce qui casse.
 
 La fiche contient au moins :
 
@@ -229,7 +229,7 @@ Une **immobilisation corporelle** est un bien physique que l'entreprise garde et
 | formation par un organisme extérieur, nécessaire à la mise en service | **au choix** de l'entreprise |
 | contrat d'entretien annuel | non, c'est une charge |
 
-L'amortissement commence en général à la **mise en service**. Le plus simple répartit le coût également :
+L'amortissement commence en général à la **mise en service**. La méthode la plus simple répartit le coût à parts égales :
 
 $$A_n = \frac{V}{D_u}$$
 
@@ -606,10 +606,10 @@ $$\frac{R(11\,820)}{R(10\,000)} = e^{-(11\,820 - 10\,000)/20\,000} = e^{-0{,}091
 Répondez par écrit, sans relire le cours, puis ouvrez les réponses.
 
 1. Nora affirme : « Changer toutes les pièces chaque année évite les pannes. » Vrai ou faux ? Justifiez.
-2. Citez deux façons de vérifier un schéma électrique et une sauvegarde pendant la réception.
+2. Comment vérifie-t-on un schéma électrique et une sauvegarde pendant la réception ?
 3. Une pièce tient 840 000 cycles. La machine en fait 1 000 par heure, 14 h par jour. Après combien de jours la changer ?
 4. L'installation d'une machine entre-t-elle dans son coût d'acquisition ?
-5. Cette question vient du cours de fiabilité. Une machine a une MTBF de 95 h et un temps moyen de réparation de 5 h. Quelle est sa disponibilité ?
+5. Cette question vient du cours de fiabilité. Une machine a une MTBF de 95 h et un MTTR de 5 h. Quelle est sa disponibilité ?
 
 **Solution**
 

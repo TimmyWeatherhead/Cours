@@ -58,7 +58,7 @@ On additionne tout avant de choisir.
 
 On imagine deux personnes qui tirent sur une corde : ce que l'une gagne, l'autre le perd. Sur le prix seul, c'est vrai.
 
-Mais une offre contient beaucoup d'autres choses : un délai, une formation, une garantie, un calendrier de paiement. Et ces choses n'ont pas la même valeur pour les deux. Former deux techniciens de plus coûte 1 k€ au vendeur, qui est déjà sur place. À l'acheteur, cela peut éviter 4 k€ de pannes mal réparées.
+Mais une offre contient beaucoup d'autres choses : un délai, une formation, une garantie, un calendrier de paiement. Leur valeur change selon le côté de la table. Former deux techniciens de plus coûte 1 k€ au vendeur, déjà sur place, et peut éviter à l'acheteur 4 k€ de pannes mal réparées.
 
 Bien négocier, c'est trouver ces écarts. On donne ce qui nous coûte peu et vaut beaucoup pour l'autre. On demande l'inverse.
 
@@ -150,10 +150,10 @@ $$C = P + M + n\,(E + F) + S - R$$
 
 Les deux offres, en k€ :
 
-| | $P$ | $M$ | $E$ | $F$ | $S$ | $R$ |
+| Offre | $P$ | $M$ | $E$ | $F$ | $S$ | $R$ |
 |---|---|---|---|---|---|---|
-| Offre A | 120 | 10 | 14 | 6 | 4 | 0 |
-| Offre B | 150 | 8 | 9 | 4 | 4 | 10 |
+| A | 120 | 10 | 14 | 6 | 4 | 0 |
+| B | 150 | 8 | 9 | 4 | 4 | 10 |
 
 **Ce que cela représente.**
 
@@ -203,10 +203,10 @@ La remise ne crée rien : elle déplace 5 k€. Les trois autres lignes créent 
 
 **Le calendrier de paiement** est une monnaie d'échange. Payer plus tôt aide le vendeur. Son prix se calcule :
 
-$$I = P \times i \times \frac{j}{365}$$
+$$I = V \times i \times \frac{j}{365}$$
 
 - $I$ : l'intérêt gagné ou perdu, en € ;
-- $P$ : la somme payée ;
+- $V$ : la somme versée ;
 - $i$ : le taux annuel ;
 - $j$ : le nombre de jours de décalage.
 
@@ -248,7 +248,7 @@ Elle ne contient ni le prix du gagnant, ni une promesse pour la prochaine fois.
 | $P$, $M$, $S$, $R$ | achat, mise en place, sortie, revente | 150, 8, 4, 10 k€ |
 | $E$, $F$, $n$ | énergie et entretien par an, nombre d'années | 9 k€, 4 k€, 8 ans |
 | $P_{\max}$ | prix où l'autre offre devient aussi bonne | 188 k€ |
-| $I$, $i$, $j$ | intérêt, taux annuel, jours de décalage | 493 €, 6 %, 30 jours |
+| $I$, $V$, $i$, $j$ | intérêt, somme versée, taux annuel, jours de décalage | 493 €, 100 000 €, 6 %, 30 jours |
 | Accord de confidentialité | contrat qui limite l'usage des informations reçues | signé avant l'envoi |
 | Solution de repli | ce que l'on fait si l'on ne signe pas | prendre l'offre A |
 | Zone d'accord | prix que les deux acceptent | de 138 à 155 k€ |
@@ -528,12 +528,12 @@ Trois candidats ont répondu. Le meilleur est choisi, mais son contrat n'est pas
 
 Une usine achète une pièce à un seul fournisseur. S'il s'arrête de livrer dans l'année, l'usine perd $L_1 = 120$ k€. Avec deux fournisseurs, elle paie $s = 10$ k€ de plus par an, et l'arrêt du premier ne lui coûte plus que $L_2 = 20$ k€. On note $p$ la probabilité d'un arrêt dans l'année.
 
-**Rappel.** Le coût moyen d'un risque est sa probabilité multipliée par son coût. C'est l'EMV du cours [PMBOK](pmbok.md).
+**Rappel.** Le coût moyen d'un risque est sa probabilité multipliée par son coût. C'est la valeur monétaire espérée (EMV) du cours [PMBOK](pmbok.md).
 
 1. Exprimer le coût moyen annuel avec un fournisseur, puis avec deux.
 2. Trouver la probabilité $p^*$ à partir de laquelle il vaut mieux en avoir deux.
 3. Les acheteurs estiment $p$ à 0,15. Que décider, et combien gagne-t-on en moyenne ?
-4. Un directeur objecte : « Il n'a jamais eu de panne en 10 ans, donc $p = 0$. » Répondre.
+4. Un directeur objecte : « Il n'a jamais eu d'arrêt en 10 ans, donc $p = 0$. » Répondre.
 5. L'usine ne peut pas survivre à une perte de 100 k€. La décision change-t-elle si $p = 0{,}05$ ?
 
 ![Exercice 7 : le coût moyen avec un fournisseur monte de 0 à 36 k€ quand p va de 0 à 0,3 ; avec deux, il monte de 10 à 16 k€ ; les droites se croisent à p = 0,10](img/nego-ex-deux-sources.svg)
