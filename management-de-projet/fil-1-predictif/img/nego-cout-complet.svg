@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="390" viewBox="0 0 920 390" font-family="Arial, Helvetica, sans-serif">
+  <title>Deux laveuses sur 8 ans : la moins chère à l&#x27;achat coûte le plus</title>
+  <rect x="4.0" y="4.0" width="912.0" height="382.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Deux laveuses sur 8 ans : la moins chère à l&#x27;achat coûte le plus</text>
+  <text x="190.0" y="123.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">Offre A</text>
+  <rect x="210.0" y="85.0" width="240.0" height="60.0" rx="2" fill="#e8effc" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="330.0" y="120.0" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">achat 120</text>
+  <rect x="450.0" y="85.0" width="20.0" height="60.0" rx="2" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+  <rect x="470.0" y="85.0" width="224.0" height="60.0" rx="2" fill="#fdeee5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="582.0" y="120.0" font-size="13.5" fill="#ea580c" text-anchor="middle" font-weight="bold">énergie 112</text>
+  <rect x="694.0" y="85.0" width="96.0" height="60.0" rx="2" fill="#f1ebfc" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="742.0" y="112.0" font-size="12.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">entretien</text>
+  <text x="742.0" y="130.0" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">48</text>
+  <rect x="790.0" y="85.0" width="8.0" height="60.0" rx="2" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+  <text x="808.0" y="121.0" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">294 k€</text>
+  <text x="190.0" y="238.0" font-size="16" fill="#1f2937" text-anchor="end" font-weight="bold">Offre B</text>
+  <rect x="210.0" y="200.0" width="300.0" height="60.0" rx="2" fill="#e8effc" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="360.0" y="235.0" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">achat 150</text>
+  <rect x="510.0" y="200.0" width="16.0" height="60.0" rx="2" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+  <rect x="526.0" y="200.0" width="144.0" height="60.0" rx="2" fill="#fdeee5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="598.0" y="235.0" font-size="13.5" fill="#ea580c" text-anchor="middle" font-weight="bold">énergie 72</text>
+  <rect x="670.0" y="200.0" width="64.0" height="60.0" rx="2" fill="#f1ebfc" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="702.0" y="227.0" font-size="12.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">entretien</text>
+  <text x="702.0" y="245.0" font-size="13.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">32</text>
+  <rect x="734.0" y="200.0" width="8.0" height="60.0" rx="2" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+  <text x="752.0" y="227.0" font-size="13.5" fill="#1f2937" text-anchor="start">266 k€, puis</text>
+  <text x="752.0" y="247.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">revente 10 : 256 k€</text>
+  <rect x="210.0" y="290.0" width="16.0" height="14.0" rx="2" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+  <text x="234.0" y="302.0" font-size="13.5" fill="#1f2937" text-anchor="start">gris : installation au début, démontage à la fin</text>
+  <text x="460.0" y="352.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">B coûte 30 k€ de plus à l&#x27;achat et 38 k€ de moins au total.</text>
+</svg>

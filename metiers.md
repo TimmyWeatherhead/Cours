@@ -76,14 +76,18 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Décision de conformité](mathematiques/fil-7-dimensionnel/decision-conformite-capabilite-mesure.md)
 - cours : [Le besoin et sa validation](conception-industrielle/fil-1-analyse-besoin/besoin-bete-a-cornes.md)
 - cours : [Le cahier des charges fonctionnel](conception-industrielle/fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md)
-- à venir : Sécurité des machines et marquage CE
+- cours : [Sécurité des machines et marquage CE](conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md)
 - cours : [AMDEC procédé](conception-industrielle/fil-2-analyse-technique/amdec-processus-fabrication.md)
-- à venir : Rentabilité d'un investissement (coût global, temps de retour, VAN)
+- cours : [Rentabilité d'un investissement](management-de-projet/fil-4-pilotage/rentabilite-investissement.md)
 - cours : [AMDEC du moyen neuf, chantier et réception](conception-industrielle/fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md)
 - cours : [Le milieu extérieur et la pieuvre](conception-industrielle/fil-1-analyse-besoin/milieu-exterieur-pieuvre.md)
 - cours : [Fonctions de service](conception-industrielle/fil-1-analyse-besoin/fonctions-de-service.md)
 - cours : [Critères, niveaux et flexibilité](conception-industrielle/fil-1-analyse-besoin/criteres-niveaux-flexibilite.md)
 - cours : [Cycle de vie d'un projet](management-de-projet/fil-1-predictif/cycle-de-vie.md)
+- cours : [Prévention d'un chantier](conception-industrielle/fil-3-acquisition-et-integration/prevention-chantier.md)
+- cours : [Préparer la maintenance d'un moyen neuf](conception-industrielle/fil-3-acquisition-et-integration/maintenance-moyen-neuf.md)
+- cours : [Cybersécurité d'une machine connectée](conception-industrielle/fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md)
+- cours : [Négociation et coût complet d'achat](management-de-projet/fil-1-predictif/negociation-cout-complet.md)
 
 ## Fonction : Achats industriels
 
@@ -95,8 +99,10 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Estimation](management-de-projet/fil-4-pilotage/estimation.md)
 - cours : [Risques](management-de-projet/fil-4-pilotage/risques.md)
 - cours : [Statistiques descriptives](mathematiques/fil-4-statistiques/statistiques-descriptives.md)
-- à venir : Négociation et coût complet d'achat
+- cours : [Négociation et coût complet d'achat](management-de-projet/fil-1-predictif/negociation-cout-complet.md)
 - cours : [Le cahier des charges fonctionnel](conception-industrielle/fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md)
+- cours : [Sécurité des machines et marquage CE](conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md)
+- cours : [Rentabilité d'un investissement](management-de-projet/fil-4-pilotage/rentabilite-investissement.md)
 
 ## Fonction : Approvisionnement et logistique
 
@@ -172,6 +178,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Tolérancement ISO 1101](mathematiques/fil-7-dimensionnel/tolerancement-geometrique-iso-1101.md)
 - cours : [État de surface](mathematiques/fil-7-dimensionnel/etat-surface-rugosite.md)
 - cours : [AMDEC procédé](conception-industrielle/fil-2-analyse-technique/amdec-processus-fabrication.md)
+- cours : [Prévention d'un chantier](conception-industrielle/fil-3-acquisition-et-integration/prevention-chantier.md)
+- cours : [Préparer la maintenance d'un moyen neuf](conception-industrielle/fil-3-acquisition-et-integration/maintenance-moyen-neuf.md)
+- cours : [Sécurité des machines et marquage CE](conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md)
 
 ## Fonction : Maintenance
 
@@ -189,6 +198,10 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Puissance hydraulique et vérins](physique/fil-7-fluides/puissance-hydraulique-verins.md)
 - cours : [Des fonctions techniques à l'AMDEC](conception-industrielle/fil-2-analyse-technique/vers-amdec.md)
 - cours : [Fatigue et courbe de Wöhler](resistance-des-materiaux/fil-5-fatigue/fatigue-wohler.md)
+- cours : [Prévention d'un chantier](conception-industrielle/fil-3-acquisition-et-integration/prevention-chantier.md)
+- cours : [Préparer la maintenance d'un moyen neuf](conception-industrielle/fil-3-acquisition-et-integration/maintenance-moyen-neuf.md)
+- cours : [Cybersécurité d'une machine connectée](conception-industrielle/fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md)
+- cours : [Sécurité des machines et marquage CE](conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md)
 
 ## Fonction : Outillage
 
@@ -241,6 +254,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Capteurs et mesure](physique/fil-5-electricite-signaux/capteurs-mesure.md)
 - cours : [Moteurs électriques](physique/fil-5-electricite-signaux/electromecanique-moteurs.md)
 - cours : [Asservissements](physique/fil-5-electricite-signaux/asservissements.md)
+- cours : [Préparer la maintenance d'un moyen neuf](conception-industrielle/fil-3-acquisition-et-integration/maintenance-moyen-neuf.md)
+- cours : [Cybersécurité d'une machine connectée](conception-industrielle/fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md)
+- cours : [Sécurité des machines et marquage CE](conception-industrielle/fil-3-acquisition-et-integration/securite-machine-marquage-ce.md)
 
 ## Fonction : Électricité
 
@@ -351,6 +367,9 @@ Le vérificateur (`tools/check_format.py`) contrôle ce format et que chaque lie
 - cours : [Analyse du besoin](informatique/analyse-du-besoin/diagramme-cas-utilisation-scenario.md)
 - cours : [Cycle de vie d'un projet](management-de-projet/fil-1-predictif/cycle-de-vie.md)
 - cours : [PMBOK](management-de-projet/fil-1-predictif/pmbok.md)
+- cours : [Prévention d'un chantier](conception-industrielle/fil-3-acquisition-et-integration/prevention-chantier.md)
+- cours : [Négociation et coût complet d'achat](management-de-projet/fil-1-predictif/negociation-cout-complet.md)
+- cours : [Rentabilité d'un investissement](management-de-projet/fil-4-pilotage/rentabilite-investissement.md)
 
 ## Poste : PMO
 

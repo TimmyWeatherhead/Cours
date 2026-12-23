@@ -24,6 +24,7 @@ Le Lean et le Kaizen s'appuient aussi sur « Production - Méthodes » (R3.06), 
 | 6 | [PMBOK](../fil-1-predictif/pmbok.md) | BAC+2 | R3.08, R4.07 |
 | 7 | [Parties prenantes](../fil-1-predictif/parties-prenantes.md) | BAC+2 | R3.08, R4.07 |
 | 8 | [Contrats et achats](../fil-1-predictif/contrats-achats.md) | BAC+2 | R3.08, R4.07 |
+| 9 | [Négociation et coût complet d'achat](../fil-1-predictif/negociation-cout-complet.md) | BAC+2 | R3.08, R4.07 |
 
 ## Fil 2 — Agilité
 
@@ -54,6 +55,7 @@ Le Lean et le Kaizen s'appuient aussi sur « Production - Méthodes » (R3.06), 
 | 4 | [Portefeuille de projets](../fil-4-pilotage/portefeuille.md) | BAC+2 | R4.07, R4.MPI.12 |
 | 5 | [Approches hybrides](../fil-4-pilotage/hybrides.md) | BAC+3 | R5.08, R5.MPI.13, R6.05 |
 | 6 | [OKR](../fil-4-pilotage/okr.md) | BAC+3 | R5.08, R5.MPI.13, R6.05 |
+| 7 | [Rentabilité d'un investissement](../fil-4-pilotage/rentabilite-investissement.md) | BAC+2 | R3.08, R4.07 |
 
 # Par année du BUT
 
@@ -70,6 +72,7 @@ Le Lean et le Kaizen s'appuient aussi sur « Production - Méthodes » (R3.06), 
 - [PMBOK](../fil-1-predictif/pmbok.md) (fil 1, R3.08, R4.07)
 - [Parties prenantes](../fil-1-predictif/parties-prenantes.md) (fil 1, R3.08, R4.07)
 - [Contrats et achats](../fil-1-predictif/contrats-achats.md) (fil 1, R3.08, R4.07)
+- [Négociation et coût complet d'achat](../fil-1-predictif/negociation-cout-complet.md) (fil 1, R3.08, R4.07)
 - [MVP et PoC](../fil-2-agilite/mvp-poc.md) (fil 2, R3.08, R4.07)
 - [Scrum](../fil-2-agilite/scrum.md) (fil 2, R3.08, R4.07)
 - [Kanban](../fil-2-agilite/kanban.md) (fil 2, R3.08, R4.07)
@@ -81,6 +84,7 @@ Le Lean et le Kaizen s'appuient aussi sur « Production - Méthodes » (R3.06), 
 - [Estimation](../fil-4-pilotage/estimation.md) (fil 4, R3.08, R4.07)
 - [Risques et incertitudes](../fil-4-pilotage/risques.md) (fil 4, R3.08, R4.07)
 - [Portefeuille de projets](../fil-4-pilotage/portefeuille.md) (fil 4, R4.07, R4.MPI.12)
+- [Rentabilité d'un investissement](../fil-4-pilotage/rentabilite-investissement.md) (fil 4, R3.08, R4.07)
 
 ## 3e année (BAC+3) : semestres 5 et 6
 

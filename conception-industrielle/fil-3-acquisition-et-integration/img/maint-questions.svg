@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" font-family="Arial, Helvetica, sans-serif">
+  <title>Quatre questions de l&#x27;équipe de maintenance, quatre réponses à recevoir</title>
+  <rect x="4.0" y="4.0" width="912.0" height="292.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Quatre questions de l&#x27;équipe de maintenance, quatre réponses à recevoir</text>
+  <rect x="30.0" y="75.0" width="200.0" height="110.0" rx="6" fill="#e8effc" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="130.0" y="117.0" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">comment est-elle faite ?</text>
+  <text x="130.0" y="137.0" font-size="13.5" fill="#1f2937" text-anchor="middle">schémas, plans,</text>
+  <text x="130.0" y="155.0" font-size="13.5" fill="#1f2937" text-anchor="middle">programmes sources</text>
+  <polyline points="130.0,188.0 130.0,213.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="130.0,222.0 126.0,213.0 134.0,213.0" fill="#1f2937"/>
+  <rect x="250.0" y="75.0" width="200.0" height="110.0" rx="6" fill="#f1ebfc" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="350.0" y="117.0" font-size="14.5" fill="#7c3aed" text-anchor="middle" font-weight="bold">quand agir ?</text>
+  <text x="350.0" y="137.0" font-size="13.5" fill="#1f2937" text-anchor="middle">plan préventif,</text>
+  <text x="350.0" y="155.0" font-size="13.5" fill="#1f2937" text-anchor="middle">temps et outils</text>
+  <polyline points="350.0,188.0 350.0,213.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="350.0,222.0 346.0,213.0 354.0,213.0" fill="#1f2937"/>
+  <rect x="470.0" y="75.0" width="200.0" height="110.0" rx="6" fill="#fdeee5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="570.0" y="117.0" font-size="14.5" fill="#ea580c" text-anchor="middle" font-weight="bold">avec quoi ?</text>
+  <text x="570.0" y="137.0" font-size="13.5" fill="#1f2937" text-anchor="middle">pièces de rechange,</text>
+  <text x="570.0" y="155.0" font-size="13.5" fill="#1f2937" text-anchor="middle">références, délais</text>
+  <polyline points="570.0,188.0 570.0,213.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="570.0,222.0 566.0,213.0 574.0,213.0" fill="#1f2937"/>
+  <rect x="690.0" y="75.0" width="200.0" height="110.0" rx="6" fill="#e6f5f0" stroke="#059669" stroke-width="1.5"/>
+  <text x="790.0" y="117.0" font-size="14.5" fill="#059669" text-anchor="middle" font-weight="bold">qui sait faire ?</text>
+  <text x="790.0" y="137.0" font-size="13.5" fill="#1f2937" text-anchor="middle">formation essayée</text>
+  <text x="790.0" y="155.0" font-size="13.5" fill="#1f2937" text-anchor="middle">sur la machine</text>
+  <polyline points="790.0,188.0 790.0,213.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="790.0,222.0 786.0,213.0 794.0,213.0" fill="#1f2937"/>
+  <rect x="30.0" y="225.0" width="860.0" height="46.0" rx="6" fill="#f3f4f6" stroke="#374151" stroke-width="1.5"/>
+  <text x="460.0" y="253.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">fiche de la machine dans la GMAO : une seule adresse pour tout retrouver</text>
+</svg>

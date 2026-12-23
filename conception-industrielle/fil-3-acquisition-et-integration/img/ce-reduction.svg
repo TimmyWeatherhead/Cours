@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="320" viewBox="0 0 920 320" font-family="Arial, Helvetica, sans-serif">
+  <title>Réduire un risque : on monte une marche seulement si la précédente ne suffit pas</title>
+  <rect x="4.0" y="4.0" width="912.0" height="312.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Réduire un risque : on monte une marche seulement si la précédente ne suffit pas</text>
+  <rect x="40.0" y="190.0" width="265.0" height="95.0" rx="6" fill="#e6f5f0" stroke="#059669" stroke-width="1.5"/>
+  <text x="172.5" y="224.5" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">1. supprimer le danger</text>
+  <text x="172.5" y="244.5" font-size="13.5" fill="#1f2937" text-anchor="middle">changer la conception :</text>
+  <text x="172.5" y="262.5" font-size="13.5" fill="#1f2937" text-anchor="middle">plus de point de pincement</text>
+  <polyline points="265.0,186.0 312.7,165.5" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="321.0,162.0 314.3,169.2 311.2,161.9" fill="#1f2937"/>
+  <rect x="325.0" y="135.0" width="265.0" height="95.0" rx="6" fill="#e8effc" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="457.5" y="169.5" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">2. protéger</text>
+  <text x="457.5" y="189.5" font-size="13.5" fill="#1f2937" text-anchor="middle">clôture, porte surveillée,</text>
+  <text x="457.5" y="207.5" font-size="13.5" fill="#1f2937" text-anchor="middle">barrière lumineuse</text>
+  <polyline points="550.0,131.0 597.7,110.5" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="606.0,107.0 599.3,114.2 596.2,106.9" fill="#1f2937"/>
+  <rect x="610.0" y="80.0" width="265.0" height="95.0" rx="6" fill="#fdeee5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="742.5" y="114.5" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">3. informer</text>
+  <text x="742.5" y="134.5" font-size="13.5" fill="#1f2937" text-anchor="middle">notice, pancarte, formation,</text>
+  <text x="742.5" y="152.5" font-size="13.5" fill="#1f2937" text-anchor="middle">équipement de protection</text>
+  <text x="300.0" y="82.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="bold">du plus sûr au plus fragile</text>
+  <polyline points="410.0,77.0 551.0,77.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="560.0,77.0 551.0,81.0 551.0,73.0" fill="#1f2937"/>
+</svg>

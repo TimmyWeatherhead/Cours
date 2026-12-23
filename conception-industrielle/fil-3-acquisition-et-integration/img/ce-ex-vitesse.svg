@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400" font-family="Arial, Helvetica, sans-serif">
+  <title>Exercice 7 : plus le robot va vite, plus la barrière recule</title>
+  <rect x="4.0" y="4.0" width="912.0" height="392.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Exercice 7 : plus le robot va vite, plus la barrière recule</text>
+  <polyline points="213.3,80.0 213.3,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="213.3" y="348.0" font-size="12.5" fill="#1f2937" text-anchor="middle">0,5</text>
+  <polyline points="326.7,80.0 326.7,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="326.7" y="348.0" font-size="12.5" fill="#1f2937" text-anchor="middle">1</text>
+  <polyline points="440.0,80.0 440.0,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="440.0" y="348.0" font-size="12.5" fill="#1f2937" text-anchor="middle">1,5</text>
+  <polyline points="553.3,80.0 553.3,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="553.3" y="348.0" font-size="12.5" fill="#1f2937" text-anchor="middle">2</text>
+  <polyline points="666.7,80.0 666.7,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="666.7" y="348.0" font-size="12.5" fill="#1f2937" text-anchor="middle">2,5</text>
+  <polyline points="780.0,80.0 780.0,330.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="780.0" y="348.0" font-size="12.5" fill="#1f2937" text-anchor="middle">3</text>
+  <polyline points="100.0,267.5 780.0,267.5" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="92.0" y="271.5" font-size="12.5" fill="#1f2937" text-anchor="end">400</text>
+  <polyline points="100.0,205.0 780.0,205.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="92.0" y="209.0" font-size="12.5" fill="#1f2937" text-anchor="end">800</text>
+  <polyline points="100.0,142.5 780.0,142.5" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="92.0" y="146.5" font-size="12.5" fill="#1f2937" text-anchor="end">1 200</text>
+  <polyline points="100.0,80.0 780.0,80.0" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="92.0" y="84.0" font-size="12.5" fill="#1f2937" text-anchor="end">1 600</text>
+  <polyline points="100.0,330.0 789.0,330.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="798.0,330.0 789.0,334.0 789.0,326.0" fill="#1f2937"/>
+  <polyline points="100.0,330.0 100.0,73.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="100.0,64.0 104.0,73.0 96.0,73.0" fill="#1f2937"/>
+  <text x="802.0" y="335.0" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="bold">v (m/s)</text>
+  <text x="108.0" y="70.0" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="bold">distance S (mm)</text>
+  <polyline points="100.0,184.7 105.7,183.9 111.3,183.1 117.0,182.3 122.7,181.6 128.3,180.8 134.0,180.0 139.7,179.2 145.3,178.4 151.0,177.7 156.7,176.9 162.3,176.1 168.0,175.3 173.7,174.5 179.3,173.8 185.0,173.0 190.7,172.2 196.3,171.4 202.0,170.6 207.7,169.8 213.3,169.1 219.0,168.3 224.7,167.5 230.3,166.7 236.0,165.9 241.7,165.2 247.3,164.4 253.0,163.6 258.7,162.8 264.3,162.0 270.0,161.2 275.7,160.5 281.3,159.7 287.0,158.9 292.7,158.1 298.3,157.3 304.0,156.6 309.7,155.8 315.3,155.0 321.0,154.2 326.7,153.4 332.3,152.7 338.0,151.9 343.7,151.1 349.3,150.3 355.0,149.5 360.7,148.8 366.3,148.0 372.0,147.2 377.7,146.4 383.3,145.6 389.0,144.8 394.7,144.1 400.3,143.3 406.0,142.5 411.7,141.7 417.3,140.9 423.0,140.2 428.7,139.4 434.3,138.6 440.0,137.8 445.7,137.0 451.3,136.2 457.0,135.5 462.7,134.7 468.3,133.9 474.0,133.1 479.7,132.3 485.3,131.6 491.0,130.8 496.7,130.0 502.3,129.2 508.0,128.4 513.7,127.7 519.3,126.9 525.0,126.1 530.7,125.3 536.3,124.5 542.0,123.8 547.7,123.0 553.3,122.2 559.0,121.4 564.7,120.6 570.3,119.8 576.0,119.1 581.7,118.3 587.3,117.5 593.0,116.7 598.7,115.9 604.3,115.2 610.0,114.4 615.7,113.6 621.3,112.8 627.0,112.0 632.7,111.2 638.3,110.5 644.0,109.7 649.7,108.9 655.3,108.1 661.0,107.3 666.7,106.6 672.3,105.8 678.0,105.0 683.7,104.2 689.3,103.4 695.0,102.7 700.7,101.9 706.3,101.1 712.0,100.3 717.7,99.5 723.3,98.8 729.0,98.0 734.7,97.2 740.3,96.4 746.0,95.6 751.7,94.8 757.3,94.1 763.0,93.3 768.7,92.5 774.3,91.7 780.0,90.9" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polyline points="100.0,134.7 780.0,134.7" fill="none" stroke="#ea580c" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="118.1" y="126.7" font-size="13.5" fill="#ea580c" text-anchor="start" font-weight="bold">place disponible : 1 250 mm</text>
+  <circle cx="462.7" cy="134.7" r="6" fill="#059669"/>
+  <text x="472.7" y="158.7" font-size="13.5" fill="#059669" text-anchor="start" font-weight="bold">1,6 m/s : juste</text>
+  <circle cx="644.0" cy="109.7" r="6" fill="#dc2626"/>
+  <text x="636.0" y="95.7" font-size="13.5" fill="#dc2626" text-anchor="end" font-weight="bold">2,4 m/s : 1 410 mm, refusé</text>
+  <text x="460.0" y="382.0" font-size="13.5" fill="#1f2937" text-anchor="middle">À l&#x27;arrêt, il faudrait déjà 930 mm : la réaction de la barrière et le supplément C.</text>
+</svg>

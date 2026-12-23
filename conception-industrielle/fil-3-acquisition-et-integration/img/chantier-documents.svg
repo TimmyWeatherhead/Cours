@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" font-family="Arial, Helvetica, sans-serif">
+  <title>Quatre moments, quatre paquets de documents</title>
+  <rect x="4.0" y="4.0" width="912.0" height="292.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Quatre moments, quatre paquets de documents</text>
+  <rect x="30.0" y="80.0" width="196.0" height="140.0" rx="6" fill="#e8effc" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="128.0" y="128.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">avant de décider</text>
+  <text x="128.0" y="148.0" font-size="13.5" fill="#1f2937" text-anchor="middle">avis du CSE</text>
+  <text x="128.0" y="166.0" font-size="13.5" fill="#1f2937" text-anchor="middle">risques du poste</text>
+  <text x="128.0" y="184.0" font-size="13.5" fill="#1f2937" text-anchor="middle">budget et délais</text>
+  <polyline points="229.0,150.0 238.0,150.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="247.0,150.0 238.0,154.0 238.0,146.0" fill="#1f2937"/>
+  <rect x="250.0" y="80.0" width="196.0" height="140.0" rx="6" fill="#f1ebfc" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="348.0" y="128.0" font-size="15" fill="#7c3aed" text-anchor="middle" font-weight="bold">avant d&#x27;entrer</text>
+  <text x="348.0" y="148.0" font-size="13.5" fill="#1f2937" text-anchor="middle">visite commune</text>
+  <text x="348.0" y="166.0" font-size="13.5" fill="#1f2937" text-anchor="middle">plan de prévention</text>
+  <text x="348.0" y="184.0" font-size="13.5" fill="#1f2937" text-anchor="middle">titres et accès</text>
+  <polyline points="449.0,150.0 458.0,150.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="467.0,150.0 458.0,154.0 458.0,146.0" fill="#1f2937"/>
+  <rect x="470.0" y="80.0" width="196.0" height="140.0" rx="6" fill="#fdeee5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="568.0" y="128.0" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">pendant les travaux</text>
+  <text x="568.0" y="148.0" font-size="13.5" fill="#1f2937" text-anchor="middle">consignation</text>
+  <text x="568.0" y="166.0" font-size="13.5" fill="#1f2937" text-anchor="middle">permis de feu</text>
+  <text x="568.0" y="184.0" font-size="13.5" fill="#1f2937" text-anchor="middle">plan tenu à jour</text>
+  <polyline points="669.0,150.0 678.0,150.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="687.0,150.0 678.0,154.0 678.0,146.0" fill="#1f2937"/>
+  <rect x="690.0" y="80.0" width="196.0" height="140.0" rx="6" fill="#e6f5f0" stroke="#059669" stroke-width="1.5"/>
+  <text x="788.0" y="128.0" font-size="15" fill="#059669" text-anchor="middle" font-weight="bold">avant de produire</text>
+  <text x="788.0" y="148.0" font-size="13.5" fill="#1f2937" text-anchor="middle">déchets suivis</text>
+  <text x="788.0" y="166.0" font-size="13.5" fill="#1f2937" text-anchor="middle">document unique</text>
+  <text x="788.0" y="184.0" font-size="13.5" fill="#1f2937" text-anchor="middle">fiche de poste</text>
+  <text x="460.0" y="262.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="bold">Un document ouvre une étape. Rempli après coup, il ne protège plus personne.</text>
+</svg>

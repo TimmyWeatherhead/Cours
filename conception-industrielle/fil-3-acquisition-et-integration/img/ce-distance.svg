@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330" font-family="Arial, Helvetica, sans-serif">
+  <title>La barrière se place assez loin pour que la machine ait le temps de s&#x27;arrêter</title>
+  <rect x="4.0" y="4.0" width="912.0" height="322.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">La barrière se place assez loin pour que la machine ait le temps de s&#x27;arrêter</text>
+  <rect x="620.0" y="90.0" width="240.0" height="170.0" rx="6" fill="#fce8e8" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="740.0" y="165.0" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">zone dangereuse</text>
+  <text x="740.0" y="188.0" font-size="13.5" fill="#1f2937" text-anchor="middle">le robot bouge encore</text>
+  <polyline points="270.0,80.0 270.0,262.0" fill="none" stroke="#ea580c" stroke-width="4"/>
+  <text x="270.0" y="72.0" font-size="14.5" fill="#ea580c" text-anchor="middle" font-weight="bold">barrière lumineuse</text>
+  <circle cx="130" cy="125" r="17" fill="#e8effc" stroke="#2563eb" stroke-width="2.5"/>
+  <polyline points="130.0,142.0 130.0,205.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <polyline points="130.0,205.0 108.0,255.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <polyline points="130.0,205.0 152.0,255.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <polyline points="130.0,160.0 175.0,175.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <polyline points="185.0,165.0 246.0,165.0" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="255.0,165.0 246.0,169.0 246.0,161.0" fill="#2563eb"/>
+  <text x="215.0" y="150.0" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">K</text>
+  <polyline points="445.0,215.0 283.0,215.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="274.0,215.0 283.0,211.0 283.0,219.0" fill="#1f2937"/>
+  <polyline points="445.0,215.0 607.0,215.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="616.0,215.0 607.0,219.0 607.0,211.0" fill="#1f2937"/>
+  <text x="445.0" y="204.0" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="bold">distance S</text>
+  <polyline points="40.0,262.0 880.0,262.0" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <text x="460.0" y="300.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">S = vitesse d&#x27;approche K × temps d&#x27;arrêt total + supplément C</text>
+</svg>

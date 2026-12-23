@@ -3,7 +3,7 @@ titre: Progression en conception industrielle, du besoin à la mise en service
 niveau: avance
 tags: [parcours, progression, conception, industrie]
 ordre: 1
-resume: Les 14 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
+resume: Les 18 cours de conception industrielle dans l'ordre de lecture, fil par fil, avec ce que chacun apprend à faire et par où commencer selon votre question.
 ---
 
 > Une histoire principale relie les cours : l'entreprise fictive **AeroRive** veut une **cellule robotisée de palettisation**. On part de son besoin, on choisit et on décrit une solution, puis on l'installe dans l'atelier.
@@ -50,6 +50,10 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | 1 | [Réceptionner une demande de moyen industriel](../fil-3-acquisition-et-integration/reception-demande-moyen.md) | BAC+3 | Trier une demande, vérifier sa cause et décider de lancer ou non |
 | 2 | [Consulter les fournisseurs avec des exigences vérifiables](../fil-3-acquisition-et-integration/exigences-consultation-fournisseurs.md) | BAC+3 | Écrire des exigences qu'un essai tranche et comparer les offres loyalement |
 | 3 | [AMDEC du moyen neuf, chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md) | BAC+3 | Préparer le chantier, conduire les essais et prononcer la réception |
+| 4 | [Sécurité des machines et marquage CE](../fil-3-acquisition-et-integration/securite-machine-marquage-ce.md) | BAC+3 | Relire l'analyse des risques, la déclaration et la notice, puis contrôler la machine |
+| 5 | [Prévention d'un chantier en entreprise](../fil-3-acquisition-et-integration/prevention-chantier.md) | BAC+3 | Préparer l'intervention d'une entreprise extérieure et consigner les énergies |
+| 6 | [Préparer la maintenance d'un moyen neuf](../fil-3-acquisition-et-integration/maintenance-moyen-neuf.md) | BAC+3 | Obtenir le dossier technique, le plan préventif, les pièces et la formation |
+| 7 | [Cybersécurité d'une machine connectée](../fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md) | BAC+3 | Demander et vérifier le réseau, les comptes, les mises à jour et les sauvegardes |
 
 # Par où commencer
 
@@ -60,10 +64,14 @@ Une demande arrive : on la vérifie, on consulte les fournisseurs, puis on prép
 | Je dois consulter des fournisseurs | [Le cahier des charges fonctionnel](../fil-1-analyse-besoin/cahier-des-charges-fonctionnel.md), puis [Consulter les fournisseurs](../fil-3-acquisition-et-integration/exigences-consultation-fournisseurs.md) |
 | Je dois expliquer comment marche une machine | [Le diagramme FAST](../fil-2-analyse-technique/diagramme-fast.md) |
 | Je dois réduire les risques d'une fabrication | [L'AMDEC procédé](../fil-2-analyse-technique/amdec-processus-fabrication.md) |
-| Je réceptionne une machine neuve | [Chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md) |
+| Je réceptionne une machine neuve | [Chantier et réception](../fil-3-acquisition-et-integration/amdec-moyen-neuf-chantier-reception.md), puis [Sécurité et marquage CE](../fil-3-acquisition-et-integration/securite-machine-marquage-ce.md) |
+| Une entreprise extérieure vient travailler chez nous | [Prévention d'un chantier](../fil-3-acquisition-et-integration/prevention-chantier.md) |
+| Je veux que nos équipes sachent réparer la machine | [Préparer la maintenance](../fil-3-acquisition-et-integration/maintenance-moyen-neuf.md) |
+| La machine sera reliée au réseau | [Cybersécurité d'une machine connectée](../fil-3-acquisition-et-integration/cybersecurite-machine-connectee.md) |
 
 # Les liens avec les autres matières
 
+- **Chiffrer et acheter** : [négociation et coût complet](../../management-de-projet/fil-1-predictif/negociation-cout-complet.md), [rentabilité d'un investissement](../../management-de-projet/fil-4-pilotage/rentabilite-investissement.md).
 - **Piloter le projet** : [contrats et achats](../../management-de-projet/fil-1-predictif/contrats-achats.md), [cycle en V](../../management-de-projet/fil-1-predictif/cycle-en-v.md), [risques](../../management-de-projet/fil-4-pilotage/risques.md).
 - **Dimensionner les pièces** : [progression en résistance des matériaux](../../resistance-des-materiaux/parcours/progression.md).
 - **Coter et contrôler** : [cotes limites et tolérances](../../mathematiques/fil-7-dimensionnel/tolerances-cotes-limites.md), premier cours du fil 7 de mathématiques.

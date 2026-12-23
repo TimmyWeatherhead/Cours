@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="400" viewBox="0 0 920 400" font-family="Arial, Helvetica, sans-serif">
+  <title>Quelle stratégie pour quel achat ?</title>
+  <rect x="4.0" y="4.0" width="912.0" height="392.0" rx="12" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="460.0" y="34.0" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">Quelle stratégie pour quel achat ?</text>
+  <rect x="150.0" y="65.0" width="335.0" height="125.0" rx="6" fill="#fdeee5" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="317.5" y="114.5" font-size="16" fill="#ea580c" text-anchor="middle" font-weight="bold">sécuriser</text>
+  <text x="317.5" y="134.5" font-size="13.5" fill="#1f2937" text-anchor="middle">peu cher, mais irremplaçable</text>
+  <text x="317.5" y="152.5" font-size="13.5" fill="#1f2937" text-anchor="middle">stock, second fournisseur</text>
+  <rect x="500.0" y="65.0" width="335.0" height="125.0" rx="6" fill="#fce8e8" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="667.5" y="114.5" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">construire à deux</text>
+  <text x="667.5" y="134.5" font-size="13.5" fill="#1f2937" text-anchor="middle">cher et irremplaçable</text>
+  <text x="667.5" y="152.5" font-size="13.5" fill="#1f2937" text-anchor="middle">contrat long, suivi proche</text>
+  <rect x="150.0" y="205.0" width="335.0" height="125.0" rx="6" fill="#e6f5f0" stroke="#059669" stroke-width="1.5"/>
+  <text x="317.5" y="254.5" font-size="16" fill="#059669" text-anchor="middle" font-weight="bold">simplifier</text>
+  <text x="317.5" y="274.5" font-size="13.5" fill="#1f2937" text-anchor="middle">peu cher, facile à trouver</text>
+  <text x="317.5" y="292.5" font-size="13.5" fill="#1f2937" text-anchor="middle">commande automatique</text>
+  <rect x="500.0" y="205.0" width="335.0" height="125.0" rx="6" fill="#e8effc" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="667.5" y="254.5" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">mettre en concurrence</text>
+  <text x="667.5" y="274.5" font-size="13.5" fill="#1f2937" text-anchor="middle">cher, facile à trouver</text>
+  <text x="667.5" y="292.5" font-size="13.5" fill="#1f2937" text-anchor="middle">plusieurs offres comparées</text>
+  <polyline points="135.0,335.0 135.0,74.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="135.0,65.0 139.0,74.0 131.0,74.0" fill="#1f2937"/>
+  <polyline points="135.0,342.0 841.0,342.0" fill="none" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="850.0,342.0 841.0,346.0 841.0,338.0" fill="#1f2937"/>
+  <text x="490.0" y="368.0" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="bold">enjeu : ce que l&#x27;achat pèse dans les dépenses</text>
+  <text x="28.0" y="185.0" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="bold">risque :</text>
+  <text x="28.0" y="205.0" font-size="13.5" fill="#1f2937" text-anchor="start">difficulté à</text>
+  <text x="28.0" y="223.0" font-size="13.5" fill="#1f2937" text-anchor="start">se passer de</text>
+  <text x="28.0" y="241.0" font-size="13.5" fill="#1f2937" text-anchor="start">ce fournisseur</text>
+</svg>
