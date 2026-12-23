@@ -76860,6 +76860,16 @@
         "fingerprint": "272b07eb2e1a",
         "invariants": "8626c5e2d18f",
         "drawings": "07629f4e2b61"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "13 dessins rendus et regardés après la réécriture : valeurs identiques au texte (2 MPa sur 100 mm², 5,24 MPa au patin de 15 mm, 0,78 MPa au patin de 80 mm). Aucun dessin modifié.",
+        "fingerprint": "308134c3c8a5",
+        "invariants": "425332aee052",
+        "drawings": "3bd40275b203"
       }
     ],
     "physique/fil-4-matiere-contrainte/pression-fluides.md": [
@@ -77138,6 +77148,16 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "d01d90128e02",
         "invariants": "6532720f0743"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "15 dessins rendus et regardés après la réécriture : valeurs identiques au texte (1 178 N en sortie, 990 N en rentrée, 301,6 N pour la ventouse, 58,1 mm). Aucun dessin modifié.",
+        "fingerprint": "3b09b10d88b9",
+        "invariants": "414019f6dd03",
+        "drawings": "7381bc32be48"
       }
     ],
     "physique/fil-4-matiere-contrainte/hooke-traction.md": [
@@ -77406,6 +77426,16 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "45c554451edf",
         "invariants": "e3d2c4b938f8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "14 dessins rendus et regardés après la réécriture : valeurs identiques au texte (152,8 MPa, raideurs 1,2 et 5 N/mm, tensions 2 832 et 4 905 N). Aucun dessin modifié.",
+        "fingerprint": "3808b321c98d",
+        "invariants": "50238f947625",
+        "drawings": "7d791db73a03"
       }
     ],
     "physique/fil-5-electricite-signaux/circuits-electriques-simples.md": [
@@ -84760,6 +84790,24 @@
         "fingerprint": "72193928e5b6",
         "invariants": "0af81677b8df",
         "drawings": "f235bc9ff0cb"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Ajout de trois liens vers les exercices pieuvre, FAST et SADT, avec une phrase qui conseille de commencer par les deux premiers. Seul ce passage a été relu : phrases courtes, sans tournure automatique.",
+        "fingerprint": "edb5c5cfdd77",
+        "invariants": "039e0df34fbc"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Relecture du passage ajouté dans « Vidéos et liens » : accords et ponctuation justes, titres d'exercices vérifiés dans les trois cours. Le reste du cours n'a pas changé.",
+        "fingerprint": "edb5c5cfdd77",
+        "invariants": "039e0df34fbc"
       }
     ],
     "college/technologie-3eme/10-projet-technique-cdcf-maquettage.md": [
