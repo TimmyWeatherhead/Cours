@@ -83540,6 +83540,16 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "0ed49e6de789",
         "invariants": "99a1393e4bc5"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Cours repris au nouveau modèle : les 15 dessins relus sur planche, valeurs et légendes concordantes avec le texte réécrit, aucun dessin modifié",
+        "fingerprint": "a096bcbaeb08",
+        "invariants": "b86994e86ac8",
+        "drawings": "64df0bd692ce"
       }
     ],
     "physique/fil-8-mecanique-fluides/bernoulli-fluide-parfait.md": [
@@ -83827,6 +83837,16 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "f4722d6d0753",
         "invariants": "3c3ec89dab1f"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Cours repris au nouveau modèle : les 15 dessins relus sur planche, valeurs et légendes concordantes avec le texte réécrit, aucun dessin modifié",
+        "fingerprint": "7a083f95aa8c",
+        "invariants": "829adcd0bd52",
+        "drawings": "15a456cea96e"
       }
     ],
     "physique/fil-8-mecanique-fluides/pertes-de-charge-fluides-reels.md": [
@@ -84105,6 +84125,16 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "0fb35f68f1ba",
         "invariants": "3c198d247b63"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Cours repris au nouveau modèle : les 15 dessins relus sur planche, valeurs et légendes concordantes avec le texte réécrit, aucun dessin modifié",
+        "fingerprint": "b71bd6b8d37a",
+        "invariants": "0a6a1cd66d67",
+        "drawings": "a925c27cbba4"
       }
     ],
     "informatique/python/boucles-python.md": [
@@ -84639,6 +84669,16 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "5b036a9c14f6",
         "invariants": "e6794b5ea9d5"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Cours repris au nouveau modèle : les 15 dessins relus sur planche, valeurs et légendes concordantes avec le texte réécrit, aucun dessin modifié",
+        "fingerprint": "d6d7bfb94bc5",
+        "invariants": "397dc39cbed5",
+        "drawings": "407beb7a76f4"
       }
     ],
     "physique/fil-8-mecanique-fluides/navier-stokes-poiseuille-couche-limite.md": [
@@ -84898,6 +84938,16 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "5422fca0aa56",
         "invariants": "9468912e21e8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Cours repris au nouveau modèle : les 15 dessins relus sur planche, valeurs et légendes concordantes avec le texte réécrit, aucun dessin modifié",
+        "fingerprint": "c9d446e80b5d",
+        "invariants": "96ff749c7902",
+        "drawings": "c54abd19ce40"
       }
     ],
     "conception-industrielle/fil-2-analyse-technique/amdec-processus-fabrication.md": [
