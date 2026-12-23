@@ -93,7 +93,7 @@ def backfill_invariants(root: Path, course: str, passes: list[dict]) -> None:
     shown = subprocess.run(['git', 'show', f'HEAD:{course}'], cwd=root, capture_output=True, check=False)
     if shown.returncode == 0:
         texts.append(shown.stdout)
-    known = {cf.content_fingerprint(text): text.decode('utf-8') for text in texts}
+    known = {cf.content_fingerprint(text): cf.same_line_ends(text).decode('utf-8') for text in texts}
     for p in passes:
         if 'invariants' not in p and p.get('fingerprint') in known:
             p['invariants'] = humanizer.invariants_fingerprint(known[p['fingerprint']])

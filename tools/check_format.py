@@ -356,7 +356,7 @@ def read_course(path: Path, root: Path) -> Course | None:
             current.lines.append(line)
     if current is not None:
         blocks.append(current)
-    return Course(path, str(path.relative_to(root)), header, header_end, lines, text, blocks)
+    return Course(path, path.relative_to(root).as_posix(), header, header_end, lines, text, blocks)
 
 
 def yaml_list(value: str) -> list[str]:
@@ -1757,9 +1757,17 @@ def content_fingerprint(content: bytes) -> str:
     return hashlib.sha256(without_ignored_fields(content)).hexdigest()[:FINGERPRINT_LENGTH]
 
 
+def same_line_ends(content: bytes) -> bytes:
+    """The content with the line ends git records (« \\n »), whatever the system wrote."""
+    return content.replace(b'\r\n', b'\n')
+
+
 def without_ignored_fields(content: bytes) -> bytes:
-    """The course without the header lines of FINGERPRINT_IGNORED_FIELDS and the lines of FINGERPRINT_IGNORED_LINES (a course without them is unchanged)."""
-    lines = content.split(b'\n')
+    """The course without the header lines of FINGERPRINT_IGNORED_FIELDS and the lines of FINGERPRINT_IGNORED_LINES (a course without them is unchanged).
+
+    The line ends count as « \\n » on every system, so a pass made on Windows is found again elsewhere.
+    """
+    lines = same_line_ends(content).split(b'\n')
     has_header = bool(lines) and lines[0].strip() == b'---'
     end = next((i for i, line in enumerate(lines[1:], 1) if line.strip() == b'---'), 0) if has_header else 0
     prefixes = tuple(f'{field}:'.encode() for field in FINGERPRINT_IGNORED_FIELDS)
@@ -1788,7 +1796,7 @@ def drawings_fingerprint(root: Path, name: str) -> str:
     """
     digest = hashlib.sha256(without_ignored_fields((root / name).read_bytes()))
     for drawing in sorted({path for _, path in course_drawings(root, name)}, key=lambda path: path.parts):
-        digest.update(drawing.read_bytes())
+        digest.update(same_line_ends(drawing.read_bytes()))
     return digest.hexdigest()[:FINGERPRINT_LENGTH]
 
 
@@ -1814,7 +1822,7 @@ def check_figures(root: Path, name: str, report: Report, read: set[Path]) -> Non
             figure = figure_reading.read_drawing(drawing)
         except ValueError:
             continue  # reported by check_svg (svg-invalide)
-        label = str(drawing.relative_to(root.resolve()))
+        label = drawing.relative_to(root.resolve()).as_posix()
         for finding in figure_reading.review(figure, alt, FIGURE_RULES, drawing_typos):
             if finding.severity == figure_reading.ERROR:
                 report.error(finding.code, label, 1, finding.message)
@@ -2061,7 +2069,7 @@ def check(root: Path) -> Report:
                 if drawing.is_file():
                     drawings.add(drawing)
     for drawing in sorted(drawings):
-        check_svg(drawing, str(drawing.relative_to(root.resolve())), report)
+        check_svg(drawing, drawing.relative_to(root.resolve()).as_posix(), report)
     check_sources_registry(report)
     check_course_ids(root, report)
     check_course_careers(root, report)
