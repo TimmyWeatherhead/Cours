@@ -576,5 +576,10 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
 
 ## Vidéos et liens
 
+Pour vous entraîner sur la pieuvre, le FAST et le SADT, chaque cours de BUT a sept exercices corrigés, du plus simple au plus difficile. Commencez par les deux premiers.
+
+- [Exercices sur la pieuvre](../../conception-industrielle/fil-1-analyse-besoin/milieu-exterieur-pieuvre.md#exercices-corriges) : la machine à café, puis le poste de vissage
+- [Exercices sur le FAST](../../conception-industrielle/fil-2-analyse-technique/diagramme-fast.md#exercices-corriges) : fonction ou solution, puis la case mal placée
+- [Exercices sur le SADT](../../conception-industrielle/fil-2-analyse-technique/sadt-idef0.md#exercices-corriges) : le lave-linge, puis les cartons perdus
 - [Programme de technologie du cycle 4 (éduscol)](https://eduscol.education.gouv.fr/4362/enseigner-au-cycle-4)
 - [Annuaire des ressources du niveau 3e](../../mathematiques/parcours/ressources.md)

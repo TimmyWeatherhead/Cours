@@ -76860,6 +76860,16 @@
         "fingerprint": "272b07eb2e1a",
         "invariants": "8626c5e2d18f",
         "drawings": "07629f4e2b61"
+      },
+      {
+        "agent": "schemas",
+        "pass": 5,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "13 dessins rendus et regardés après la réécriture : valeurs identiques au texte (2 MPa sur 100 mm², 5,24 MPa au patin de 15 mm, 0,78 MPa au patin de 80 mm). Aucun dessin modifié.",
+        "fingerprint": "308134c3c8a5",
+        "invariants": "425332aee052",
+        "drawings": "3bd40275b203"
       }
     ],
     "physique/fil-4-matiere-contrainte/pression-fluides.md": [
@@ -77138,6 +77148,16 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "d01d90128e02",
         "invariants": "6532720f0743"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "15 dessins rendus et regardés après la réécriture : valeurs identiques au texte (1 178 N en sortie, 990 N en rentrée, 301,6 N pour la ventouse, 58,1 mm). Aucun dessin modifié.",
+        "fingerprint": "3b09b10d88b9",
+        "invariants": "414019f6dd03",
+        "drawings": "7381bc32be48"
       }
     ],
     "physique/fil-4-matiere-contrainte/hooke-traction.md": [
@@ -77406,6 +77426,16 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "45c554451edf",
         "invariants": "e3d2c4b938f8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "14 dessins rendus et regardés après la réécriture : valeurs identiques au texte (152,8 MPa, raideurs 1,2 et 5 N/mm, tensions 2 832 et 4 905 N). Aucun dessin modifié.",
+        "fingerprint": "3808b321c98d",
+        "invariants": "50238f947625",
+        "drawings": "7d791db73a03"
       }
     ],
     "physique/fil-5-electricite-signaux/circuits-electriques-simples.md": [
@@ -81210,6 +81240,16 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "0ed49e6de789",
         "invariants": "99a1393e4bc5"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Cours repris au nouveau modèle : les 15 dessins relus sur planche, valeurs et légendes concordantes avec le texte réécrit, aucun dessin modifié",
+        "fingerprint": "a096bcbaeb08",
+        "invariants": "b86994e86ac8",
+        "drawings": "64df0bd692ce"
       }
     ],
     "physique/fil-8-mecanique-fluides/bernoulli-fluide-parfait.md": [
@@ -81497,6 +81537,16 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "f4722d6d0753",
         "invariants": "3c3ec89dab1f"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Cours repris au nouveau modèle : les 15 dessins relus sur planche, valeurs et légendes concordantes avec le texte réécrit, aucun dessin modifié",
+        "fingerprint": "7a083f95aa8c",
+        "invariants": "829adcd0bd52",
+        "drawings": "15a456cea96e"
       }
     ],
     "physique/fil-8-mecanique-fluides/pertes-de-charge-fluides-reels.md": [
@@ -81775,6 +81825,16 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "0fb35f68f1ba",
         "invariants": "3c198d247b63"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Cours repris au nouveau modèle : les 15 dessins relus sur planche, valeurs et légendes concordantes avec le texte réécrit, aucun dessin modifié",
+        "fingerprint": "b71bd6b8d37a",
+        "invariants": "0a6a1cd66d67",
+        "drawings": "a925c27cbba4"
       }
     ],
     "informatique/python/boucles-python.md": [
@@ -82309,6 +82369,16 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "5b036a9c14f6",
         "invariants": "e6794b5ea9d5"
+      },
+      {
+        "agent": "schemas",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Cours repris au nouveau modèle : les 15 dessins relus sur planche, valeurs et légendes concordantes avec le texte réécrit, aucun dessin modifié",
+        "fingerprint": "d6d7bfb94bc5",
+        "invariants": "397dc39cbed5",
+        "drawings": "407beb7a76f4"
       }
     ],
     "physique/fil-8-mecanique-fluides/navier-stokes-poiseuille-couche-limite.md": [
@@ -82568,6 +82638,16 @@
         "findings": "Passe limitée au changement du 18 décembre 2026 (ligne « Programme officiel » ajoutée, partie du programme lue dans le texte officiel ou, à défaut, reprise du cours) : comparaison automatique, les 9 blocs de code sont identiques ; blocs exécutés par check_format.py, sans erreur.",
         "fingerprint": "5422fca0aa56",
         "invariants": "9468912e21e8"
+      },
+      {
+        "agent": "schemas",
+        "pass": 6,
+        "date": "2026-12-23",
+        "focus": "Passe 1, lecture par image : planche du cours rendue en PNG et lue dessin par dessin ; valeurs, étiquettes, angles et échelles (même échelle sur x et y pour une figure géométrique), flèches de lecture à l'abscisse exacte, couleurs et légendes comparés au texte et aux calculs ; coquilles et chevauchements corrigés.",
+        "findings": "Cours repris au nouveau modèle : les 15 dessins relus sur planche, valeurs et légendes concordantes avec le texte réécrit, aucun dessin modifié",
+        "fingerprint": "c9d446e80b5d",
+        "invariants": "96ff749c7902",
+        "drawings": "c54abd19ce40"
       }
     ],
     "conception-industrielle/fil-2-analyse-technique/amdec-processus-fabrication.md": [
@@ -84760,6 +84840,69 @@
         "fingerprint": "72193928e5b6",
         "invariants": "0af81677b8df",
         "drawings": "f235bc9ff0cb"
+      },
+      {
+        "agent": "redacteur",
+        "pass": 1,
+        "date": "2026-12-23",
+        "focus": "Passe 1, rédaction au modèle du chapitre (mathematiques/parcours/modele-chapitre.md).",
+        "findings": "Ajout, dans « Vidéos et liens », d'une phrase et de trois liens vers les exercices pieuvre, FAST et SADT des cours de BUT (demande de Timmy).",
+        "fingerprint": "edb5c5cfdd77",
+        "invariants": "039e0df34fbc"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, tics : formules creuses, emphase, antithèses dramatiques, échauffements, récapitulatifs et traces de robot retirés (python3 tools/humanizer.py), sans les remplacer par d'autres.",
+        "findings": "Passage ajouté seulement : aucune formule creuse ni récapitulatif.",
+        "fingerprint": "edb5c5cfdd77",
+        "invariants": "039e0df34fbc"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 8,
+        "date": "2026-12-23",
+        "focus": "Passe 2, rythme : phrases de plus de 30 mots coupées, longueurs alternées, symétries cassées (listes de trois, paragraphes de même taille), transitions naturelles, un exemple concret à la place de chaque abstraction.",
+        "findings": "Passage ajouté seulement : une phrase longue de 23 mots, une courte, puis trois exemples concrets d'exercices.",
+        "fingerprint": "edb5c5cfdd77",
+        "invariants": "039e0df34fbc"
+      },
+      {
+        "agent": "humaniseur",
+        "pass": 9,
+        "date": "2026-12-23",
+        "focus": "Passe 3, lecture à voix haute et fidélité : texte relu comme le professeur le dirait en classe, au niveau de l'élève ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passage ajouté seulement : lu à voix haute ; il dit à l'élève par quels exercices commencer.",
+        "fingerprint": "edb5c5cfdd77",
+        "invariants": "039e0df34fbc"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 7,
+        "date": "2026-12-23",
+        "focus": "Passe 1, orthographe et usage : chaque mot douteux vérifié dans le TLFi (CNRTL), Le Robert ou Larousse ; fautes d'usage, accords, anglicismes et registre familier corrigés (python3 tools/check_french.py).",
+        "findings": "Passage ajouté seulement : accords et orthographe justes.",
+        "fingerprint": "edb5c5cfdd77",
+        "invariants": "039e0df34fbc"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 8,
+        "date": "2026-12-23",
+        "focus": "Passe 2, typographie et sigles : espaces avant « : ; ! ? », guillemets « », capitales accentuées, ligatures, points de suspension ; chaque sigle développé à sa première apparition.",
+        "findings": "Passage ajouté seulement : espaces devant les deux-points ; FAST et SADT déjà expliqués plus haut dans le cours.",
+        "fingerprint": "edb5c5cfdd77",
+        "invariants": "039e0df34fbc"
+      },
+      {
+        "agent": "texte-fr",
+        "pass": 9,
+        "date": "2026-12-23",
+        "focus": "Passe 3, lecteur : texte relu pour son lecteur ; texte facile à lire contrôlé au profil accessible (python3 tools/check_french.py --profil accessible) ; formules, nombres, code, liens et titres identiques (python3 tools/humanizer.py --compare).",
+        "findings": "Passage ajouté seulement : titres des exercices comparés à ceux des trois cours, identiques au sens ; niveau BUT annoncé à l'élève.",
+        "fingerprint": "edb5c5cfdd77",
+        "invariants": "039e0df34fbc"
       }
     ],
     "college/technologie-3eme/10-projet-technique-cdcf-maquettage.md": [
