@@ -30,7 +30,7 @@ resume: Sur une paroi plane, la pression d'un liquide au repos donne une force F
 
 # Ce que la notion représente
 
-Une trappe de vidange fuit toujours par le bas, et les cuves sont renforcées près du fond. La raison est la même : l'eau pousse plus fort en bas qu'en haut.
+Une trappe de vidange fuit souvent par le bas, et les cuves sont renforcées près du fond. La raison est la même : l'eau pousse plus fort en bas qu'en haut.
 
 **Place dans les programmes.** Le lycée calcule la force $F = P \times S$ quand la pression est la même partout. Ici, la pression change avec la profondeur : il faut une intégrale, vue en mathématiques de Terminale.
 
@@ -289,7 +289,7 @@ Sur une paroi courbe, les petites forces n'ont pas toutes la même direction. On
 
 $$F_H = \rho \, g \, h_G \, S_{\text{projetée}}$$
 
-La composante verticale est le **poids du liquide** situé au-dessus de la paroi, jusqu'à la surface libre :
+Quand le liquide est au-dessus de la paroi, la composante verticale est le **poids du liquide** situé entre elle et la surface libre :
 
 $$F_V = \rho \, g \, V_{\text{au-dessus}}$$
 
@@ -456,7 +456,7 @@ Un bac de rinçage ouvert, de 1,2 m de long et 0,8 m de large, contient 0,6 m d'
 
 - **Le rectangle orange.** Sous le fond, la pression est la même partout : 5 886 Pa.
 - **Le triangle orange.** Sur la paroi, elle croît de 0 en surface à 5 886 Pa au fond.
-- **Interprétation.** La force sur la paroi s'applique au centre de gravité du triangle, à 0,4 m de profondeur, plus bas que le milieu de la paroi.
+- **Interprétation.** La force sur la paroi passe par le centre de gravité du triangle, à 0,4 m de profondeur, plus bas que le milieu de la paroi.
 
 ## Exercice 2 — Le hublot d'une cuve de lavage
 
@@ -552,7 +552,7 @@ Une cuve de dégraissage de 1,5 m de large contient 1,6 m d'eau. Pour faciliter 
 
 2. **Volume.** Vue de côté, l'eau au-dessus de l'arrondi forme un rectangle de 0,6 m sur 1,0 m, plus un quart de disque. L'aire vaut $0{,}6 + \pi \times 0{,}6^2 / 4 \approx 0{,}8827$ m². Le volume vaut $0{,}8827 \times 1{,}5 \approx 1{,}324$ m³.
 
-3. **Verticale.** C'est le poids de cette eau, vers le bas :
+3. **Verticale.** C'est le poids de cette eau, vers le bas, calculé avec le volume non arrondi :
 
    $$F_V = \rho \, g \, V = 9\,810 \times 1{,}324 \approx 12\,990 \text{ N}$$
 
@@ -568,7 +568,7 @@ Une cuve de dégraissage de 1,5 m de large contient 1,6 m d'eau. Pour faciliter 
 
 **Sur le schéma.**
 
-- **La zone bleue hachurée.** C'est l'eau au-dessus de l'arrondi : son poids donne $F_V \approx 12\,990$ N.
+- **La zone bleu foncé.** C'est l'eau au-dessus de l'arrondi : son poids donne $F_V \approx 12\,990$ N.
 - **Le trait vertical orange.** C'est la projection verticale de l'arrondi, qui reçoit $F_H \approx 11\,478$ N.
 - **Interprétation.** La résultante, ≈ 17 334 N, passe par l'axe du cylindre : les forces de pression, toutes normales à l'arrondi, ne le font pas tourner autour de cet axe.
 
@@ -707,7 +707,7 @@ for level in [1.7, 2.0, 2.5]:
 
 **Difficulté : 5/5**
 
-Un bassin de décantation se vide par un clapet rectangulaire vertical, de 1 m de haut et 0,8 m de large, dont le bord bas est au fond. Le clapet tourne autour d'un axe horizontal placé à la hauteur $a$ au-dessus du fond. Une **butée**, une cale fixe, retient son bord bas côté sec.
+Un bassin de décantation se vide par un clapet rectangulaire vertical, de 1 m de haut et de largeur $b = 0{,}8$ m, dont le bord bas est au fond. Le clapet tourne autour d'un axe horizontal placé à la hauteur $a$ au-dessus du fond. Une **butée**, une cale fixe, retient son bord bas côté sec.
 
 Tant que le centre de poussée est sous l'axe, l'eau plaque le clapet sur sa butée. Dès qu'il passe au-dessus, le clapet bascule et vide le bassin.
 
@@ -816,7 +816,7 @@ Le niveau normal est de 1,2 m et le bassin déborde à 1,6 m. Le support de l'ax
 Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit. Pour l'eau, le produit de la masse volumique par la pesanteur vaut 9 810 N/m³.
 
 1. Une plaque verticale de 0,5 m² a son centre à 3 m sous la surface de l'eau. Calculez la force de l'eau.
-2. On double la hauteur d'eau contre une paroi de cuve. Par combien la force est-elle multipliée ?
+2. On double la hauteur d'eau contre la paroi rectangulaire verticale d'une cuve. Par combien la force est-elle multipliée ?
 3. Lina affirme : « Le centre de poussée se rapproche du centre de gravité quand la plaque descend. » Vrai ou faux ? Justifiez par une phrase.
 4. Une paroi courbe a 0,2 m³ d'eau au-dessus d'elle. Calculez la composante verticale de la force.
 5. Cette question vient du cours sur la pression dans les liquides. Calculez la pression relative à 4 m de profondeur dans l'eau, en kPa.
@@ -835,7 +835,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
   - $\boldsymbol{F = \rho \, g \, h_G \, S}$
 - Elle s'applique au centre de poussée, plus bas que le centre de gravité.
   - $\boldsymbol{h_P = h_G + \dfrac{I_G}{h_G \, S}}$
-- Sur une paroi rectangulaire verticale qui affleure la surface, la force passe au tiers de la hauteur.
+- Sur une paroi rectangulaire verticale qui affleure la surface, la force passe au tiers de la hauteur, en partant du fond.
   - $\boldsymbol{F = \dfrac{\rho \, g \, b \, H^2}{2}}$
 - Sur une paroi courbe, on calcule les deux composantes.
   - $\boldsymbol{F_H = \rho \, g \, h_G \, S_{\text{projetée}}}$
@@ -846,7 +846,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Force sur une paroi de cuve | $F = \rho g b H^2 / 2$, au tiers de la hauteur | Exemple travaillé |
+| Force sur une paroi de cuve | $F = \rho g b H^2 / 2$, au tiers de la hauteur en partant du fond | Exemple travaillé |
 | Force sur un fond horizontal | $F = \rho g H S$, pression uniforme | Exercice 1 |
 | Force sur un hublot ou une plaque | $F = \rho g h_G S$ | Exercice 2 |
 | Placer la force | $h_P = h_G + I_G / (h_G S)$ | Exercice 6 |
@@ -860,7 +860,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
 
 ## Sources du cours
 
-- [Christophe Ancey, *Mécanique des fluides*, chapitre 3 « Statique des fluides », École polytechnique fédérale de Lausanne](https://lhe.epfl.ch/cours/bachelor/slides/chapitre3.pdf) : preuves « Force et centre de poussée sur une paroi plane verticale », « Force et centre de poussée sur une paroi inclinée » et « Les deux composantes sur une paroi courbe ».
+- [Christophe Ancey, *Mécanique des fluides*, chapitre 3 « Statique des fluides », École polytechnique fédérale de Lausanne](https://lhe.epfl.ch/cours/bachelor/slides/chapitre3.pdf) : méthode reprise dans les preuves « Force et centre de poussée sur une paroi plane verticale », « Force et centre de poussée sur une paroi inclinée » et « Les deux composantes sur une paroi courbe ».
 
 ## Vidéos et liens
 

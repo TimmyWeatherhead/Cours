@@ -7,7 +7,7 @@ filiere: [BUT]
 tags: [but-gmp, mécanique des fluides, Bernoulli, fluide parfait, charge, Torricelli, Venturi, tube de Pitot, pompe]
 metiers: [Conception mécanique et calcul, Maintenance]
 ordre: 2
-resume: Pour un fluide parfait et incompressible en écoulement permanent, la quantité p + ρ v² / 2 + ρ g z se conserve le long d'une ligne de courant ; divisée par ρ g, c'est la charge H, en mètres. Une section étroite accélère le fluide et fait baisser sa pression. Le théorème donne la vitesse d'un jet, v = √(2 g h), le débit d'un Venturi, la vitesse mesurée par un tube de Pitot, et la hauteur qu'une pompe doit fournir, P = ρ g Q H_m.
+resume: Pour un fluide parfait et incompressible en écoulement permanent, la quantité p + ρ v² / 2 + ρ g z se conserve le long d'une ligne de courant ; divisée par ρ g, c'est la charge H, en mètres. Une section étroite accélère le fluide et fait baisser sa pression. Le théorème donne la vitesse d'un jet, v = √(2 g h), le débit d'un Venturi, la vitesse mesurée par un tube de Pitot, la hauteur H_m qu'une pompe doit fournir et sa puissance hydraulique, P = ρ g Q H_m.
 ---
 
 > **Fil rouge 8 (mécanique des fluides)** · **Vient de** : [forces de pression sur les parois](forces-pression-parois.md) (BUT), [débit et continuité](../fil-7-fluides/debit-continuite.md) (Tle), [énergie mécanique](../fil-3-energie-puissance/energie-cinetique-potentielle.md) (1ère) · outil mathématique : [racine carrée et fonctions de référence](../../mathematiques/fil-1-linearite/fonctions-reference-second-degre.md) · **Sert à** : [les fluides réels et les pertes de charge](pertes-de-charge-fluides-reels.md) (BUT), le choix d'une pompe
@@ -800,7 +800,7 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
 | Vitesse d'un jet de vidange | $v = \sqrt{2 g h}$, puis $C_d$ | Exercice 2 |
 | Mesurer un débit | Venturi : $Q = S_2 \sqrt{2 \Delta p / (\rho (1 - (S_2 / S_1)^2))}$ | Exercice 3 |
 | Mesurer une vitesse | Pitot : $v = \sqrt{2 \Delta p / \rho}$ | Exercice 4 |
-| Vérifier un siphon | pression au point haut $p_{\text{atm}} - \rho g (z_h - z_s)$, à garder au-dessus de $p_v$ | Exercice 5 |
+| Vérifier un siphon | pression absolue au point haut, $p_{\text{atm}} - \rho g \, \Delta z$ avec $\Delta z$ du point haut à la sortie ; à garder au-dessus de la pression de vaporisation | Exercice 5 |
 | Choisir une pompe | $H_m$, puis $P = \rho g Q H_m / \eta$ | Exercice 6 |
 | Durée de vidange d'une cuve | $T = (A / (C_d s)) \sqrt{2 h_0 / g}$ | Exercice 7 |
 

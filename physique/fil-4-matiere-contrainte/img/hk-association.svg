@@ -54,7 +54,7 @@
 <circle cx="551.7" cy="137.5" r="6" fill="#059669"/>
 <line x1="110.0" y1="137.5" x2="640.0" y2="137.5" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="646.0" y="141.5" font-size="12" fill="#6b7280" text-anchor="start" font-weight="bold">30 N</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.3" y="83.5" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">côte à côte : 5 N/mm, 6 mm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.3" y="62.0" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">côte à côte : 5 N/mm, 6 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="342.1" y="98.8" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">k₂ : 10 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="451.7" y="83.5" font-size="12" fill="#2563eb" text-anchor="start" font-weight="bold">k₁ : 15 mm</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="622.3" y="259.0" font-size="12" fill="#059669" text-anchor="end" font-weight="bold">série : 1,2 N/mm, 25 mm</text>

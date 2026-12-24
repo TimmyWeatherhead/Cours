@@ -32,7 +32,7 @@ resume: Un gaz sous pression pousse sur toutes les parois qu'il touche, perpendi
 
 Quand vous gonflez un pneu de vélo, l'air pousse partout à l'intérieur, et le pneu durcit. À l'atelier, le même air comprimé serre des pièces, ouvre des portes et soulève des charges.
 
-**Place dans les programmes.** La pression d'un gaz et la relation $F = P \times S$ sont au programme de la spécialité physique-chimie de Première générale. Ce cours les emploie en avance, pour l'air comprimé de l'atelier.
+**Place dans les programmes.** La pression d'un gaz et la relation $F = p \times S$ sont au programme de la spécialité physique-chimie de Première générale. Ce cours les emploie en avance, pour l'air comprimé de l'atelier.
 
 ## Un gaz pousse sur toutes les parois
 
@@ -356,7 +356,7 @@ Un vérin pneumatique de diamètre 40 mm est alimenté à 5 bar sur sa face plei
 
 - **Les flèches bleues.** L'air pousse perpendiculairement à la face pleine du piston.
 - **La flèche violette.** La tige transmet la force de sortie, ≈ 628,3 N.
-- **Interprétation.** Une pression de 0,5 N par mm² suffit à soulever 64 kg, parce qu'elle agit sur plus de 1 200 mm².
+- **Interprétation.** Une pression de 0,5 N par mm² suffit à équilibrer le poids de 64 kg, parce qu'elle agit sur plus de 1 200 mm².
 
 ## Exercice 2 — Le couvercle du réservoir
 
@@ -367,7 +367,7 @@ Un réservoir d'air comprimé est fermé par un couvercle circulaire de diamètr
 1. Donner la pression absolue de l'air dans le réservoir.
 2. Calculer la surface du couvercle.
 3. Calculer la force nette que l'air exerce sur le couvercle.
-4. À quelle masse ce poids correspond-il ? Pourquoi le couvercle est-il fixé par de nombreuses vis ?
+4. Quelle masse a un poids égal à cette force ? Pourquoi le couvercle est-il fixé par de nombreuses vis ?
 
 **Solution**
 
@@ -515,7 +515,7 @@ Une ventouse soulève une tôle de 15 kg. Son diamètre vaut 80 mm. L'appareil q
 
 Un cylindre fermé par un piston de diamètre 50 mm contient 400 cm³ d'air à la pression atmosphérique, 1 bar absolu. On pousse le piston lentement jusqu'à 100 cm³. La température reste constante.
 
-**Loi donnée.** D'après la **loi de Mariotte**, étudiée en Première, le produit $p \times V$ de la pression absolue par le volume ne change pas. Elle vient de l'expérience et vaut pour les pressions faibles, au-dessous d'une dizaine de bars.
+**Loi donnée.** La quantité d'air et la température ne changent pas. D'après la **loi de Mariotte**, étudiée en Première, le produit $p \times V$ de la pression absolue par le volume ne change pas non plus. Cette loi vient de l'expérience et vaut pour les pressions faibles, au-dessous d'une dizaine de bars.
 
 1. Calculer la pression absolue finale.
 2. Quelle pression lit-on alors au manomètre ?

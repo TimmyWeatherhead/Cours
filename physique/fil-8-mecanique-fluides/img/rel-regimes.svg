@@ -188,6 +188,6 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="184" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">Re = v D / ν</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="224" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">v : vitesse moyenne (m/s)</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="248" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">D : diamètre (m)</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="272" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">ν : viscosité cinématique</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="272" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">ν (nu) : viscosité cinématique</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="755" y="294" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">(m²/s)</text>
 </svg>

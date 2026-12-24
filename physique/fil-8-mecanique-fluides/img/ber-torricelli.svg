@@ -18,7 +18,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="272" y="205.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">h = 2 m</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="108" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">point A : surface</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140" y="128" font-size="13" fill="#374151" text-anchor="start" font-weight="bold">p = p_atm, v ≈ 0</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="418" y="330" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">point B : jet, p = p_atm</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="436" y="327" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">point B : jet, p = p_atm</text>
 <rect x="650" y="90" width="240" height="210" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="124" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">Torricelli :</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="770" y="158" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">v = √(2 g h)</text>

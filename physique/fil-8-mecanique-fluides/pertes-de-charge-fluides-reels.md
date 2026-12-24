@@ -44,19 +44,19 @@ La relation de Bernoulli de Terminale décrit un fluide qui ne frotte pas. Un fl
 
 Cette résistance au glissement s'appelle la **viscosité**. On la chiffre par la **viscosité cinématique** $\nu$ (la lettre grecque « nu »), en m²/s.
 
-L'eau à 20 °C a $\nu = 1{,}0 \times 10^{-6}$ m²/s. Une huile hydraulique ISO VG (classe de viscosité) 46 à 40 °C a $\nu = 46 \times 10^{-6}$ m²/s, 46 fois plus. À 10 °C, la même huile monte à environ $400 \times 10^{-6}$ m²/s.
+L'eau à 20 °C a $\nu = 1{,}0 \times 10^{-6}$ m²/s. Une huile hydraulique ISO VG (classe de viscosité) 46 à 40 °C a $\nu = 46 \times 10^{-6}$ m²/s, 46 fois plus. À 5 °C, la même huile monte à environ $400 \times 10^{-6}$ m²/s.
 :::
 
 ::: niveau BAC+1
 Un fluide réel a une **viscosité** : ses couches frottent les unes sur les autres, et celle qui touche la paroi y reste collée, avec une vitesse nulle. Le cours de [puissance hydraulique](../fil-7-fluides/puissance-hydraulique-verins.md) en montre un effet : une huile trop chaude devient trop fluide.
 
-On mesure ce frottement par la **viscosité cinématique** $\nu$, en m²/s : $1{,}0 \times 10^{-6}$ pour l'eau à 20 °C, $46 \times 10^{-6}$ pour une huile ISO VG 46 à 40 °C. La même huile à 10 °C atteint environ $400 \times 10^{-6}$ m²/s.
+On mesure ce frottement par la **viscosité cinématique** $\nu$, en m²/s : $1{,}0 \times 10^{-6}$ pour l'eau à 20 °C, $46 \times 10^{-6}$ pour une huile ISO VG 46 à 40 °C. La même huile à 5 °C atteint environ $400 \times 10^{-6}$ m²/s.
 :::
 
 ::: niveau BAC+2
 Un fluide réel a une **viscosité** : ses couches glissent les unes sur les autres en frottant, et la couche au contact de la paroi y reste collée. Sa vitesse y est nulle.
 
-On mesure ce frottement interne par la **viscosité cinématique** $\nu$, en m²/s. L'eau à 20 °C a $\nu = 1{,}0 \times 10^{-6}$ m²/s. Une huile hydraulique ISO VG 46 à 40 °C a $\nu = 46 \times 10^{-6}$ m²/s. Une huile froide est bien plus visqueuse : environ $400 \times 10^{-6}$ m²/s à 10 °C.
+On mesure ce frottement interne par la **viscosité cinématique** $\nu$, en m²/s. L'eau à 20 °C a $\nu = 1{,}0 \times 10^{-6}$ m²/s. Une huile hydraulique ISO VG 46 à 40 °C a $\nu = 46 \times 10^{-6}$ m²/s. Une huile froide est bien plus visqueuse : environ $400 \times 10^{-6}$ m²/s à 5 °C.
 :::
 
 <!-- zone-niveau vitesse-moyenne : Terminale → BAC+2 -->
@@ -235,7 +235,7 @@ Par exemple, pour $Re = 1\,000$, $\lambda = 64 / 1\,000 = 0{,}064$.
 - **Données.** L'eau de l'exemple précédent, $Re = 10\,000$, parcourt 10 m de tube lisse de Ø 20 mm à 0,5 m/s.
 - **Méthode.** On lit $\lambda$ sur la courbe « lisse », puis on applique $\Delta h_r = \lambda \, (L / D) \, v^2 / (2 g)$.
 - **Résultat.** $\lambda \approx 0{,}0309$ et $\Delta h_r = 0{,}0309 \times 500 \times 0{,}25 / 19{,}62 \approx 0{,}197$ m, soit 1,93 kPa.
-- **Interprétation.** En turbulent, la perte croît presque comme le carré de la vitesse : doubler le débit la multiplie par 4 environ.
+- **Interprétation.** Dans ce tube lisse, doubler le débit multiplie la perte par 3,4 environ, car $\lambda$ baisse. Dans un tube très rugueux, ce serait par 4.
 
 ![Diagramme de Moody : coefficient de perte de charge λ en fonction du nombre de Reynolds, en échelles logarithmiques ; en laminaire, λ = 64 / Re ; en turbulent, λ dépend de Re et de la rugosité relative ε / D : pour un tube lisse, ≈ 0,0309 à Re = 10⁴ et ≈ 0,0116 à 10⁶ ; pour ε / D = 0,001, ≈ 0,0233 à Re ≈ 63 200 ; pour ε / D = 0,01, λ tend vers ≈ 0,038](img/rel-moody.svg)
 
@@ -290,7 +290,7 @@ Par exemple, une vanne ouverte traversée à 1 m/s fait perdre $2 \times 1 / 19{
 
 ::: demonstration Pourquoi une sortie dans un réservoir a K = 1
 
-**Données.** Une conduite de section constante débouche à la vitesse $v$ dans un grand réservoir. À la sortie, la pression du jet est celle du liquide voisin, à la même altitude.
+**Données.** Une conduite de section constante débouche à la vitesse $v$ dans un grand réservoir. Le régime est turbulent : on prend la même vitesse $v$ dans toute la section. À la sortie, la pression du jet est celle du liquide voisin, à la même altitude.
 
 **On cherche.** La perte de charge entre la sortie du tube et le réservoir.
 
@@ -387,15 +387,15 @@ Le cours suivant calcule l'effort du fluide sur un coude ou sur une paroi frapp�
 
 **La conduite d'huile qui démarre à froid.** Une conduite hydraulique de Ø 16 mm et de 5 m de long transporte de l'huile ISO VG 46, de masse volumique 870 kg/m³, à 4 m/s.
 
-À 40 °C, sa viscosité vaut $46 \times 10^{-6}$ m²/s ; le matin, à 10 °C, elle monte à $400 \times 10^{-6}$ m²/s. On compare la perte de pression dans les deux cas.
+À 40 °C, sa viscosité vaut $46 \times 10^{-6}$ m²/s ; le matin, à 5 °C, elle monte à $400 \times 10^{-6}$ m²/s. On compare la perte de pression dans les deux cas.
 
 **Étape 1, le régime.**
 
-$$Re_{40} = \frac{4 \times 0{,}016}{46 \times 10^{-6}} \approx 1\,391 \qquad Re_{10} = \frac{4 \times 0{,}016}{400 \times 10^{-6}} = 160$$
+$$Re_{40} = \frac{4 \times 0{,}016}{46 \times 10^{-6}} \approx 1\,391 \qquad Re_{5} = \frac{4 \times 0{,}016}{400 \times 10^{-6}} = 160$$
 
 Les deux écoulements sont laminaires.
 
-**Étape 2, le coefficient de perte de charge.** En laminaire, $\lambda = 64 / Re$. Comme $Re_{40} = 64\,000 / 46$ exactement, $\lambda_{40} = 64 \times 46 / 64\,000 = 0{,}046$ ; et $\lambda_{10} = 64 / 160 = 0{,}40$.
+**Étape 2, le coefficient de perte de charge.** En laminaire, $\lambda = 64 / Re$. Comme $Re_{40} = 64\,000 / 46$ exactement, $\lambda_{40} = 64 \times 46 / 64\,000 = 0{,}046$ ; et $\lambda_{5} = 64 / 160 = 0{,}40$.
 
 **Étape 3, la perte de pression.** On multiplie la formule de Darcy-Weisbach par $\rho g$ :
 
@@ -405,11 +405,11 @@ Application numérique, avec $L / D = 5 / 0{,}016 = 312{,}5$ et $\rho v^2 / 2 = 
 
 $$\Delta p_{40} = 0{,}046 \times 312{,}5 \times 6\,960 \approx 1{,}00 \times 10^5 \text{ Pa}$$
 
-Soit ≈ 1,00 bar à 40 °C, et $\Delta p_{10} = 0{,}40 \times 312{,}5 \times 6\,960 = 8{,}7 \times 10^5$ Pa, soit 8,7 bar à 10 °C.
+Soit ≈ 1,00 bar à 40 °C, et $\Delta p_{5} = 0{,}40 \times 312{,}5 \times 6\,960 = 8{,}7 \times 10^5$ Pa, soit 8,7 bar à 5 °C.
 
 **Étape 4, contrôler.** En laminaire, $\lambda v^2 = 64 \nu v / D$ : la perte est proportionnelle à la viscosité. L'huile froide est $400 / 46 \approx 8{,}7$ fois plus visqueuse, et $8{,}7 / 1{,}00 = 8{,}7$ : les deux résultats s'accordent.
 
-![Perte de charge dans la conduite d'huile ISO VG 46 de Ø 16 mm et 5 m de long, à 4 m/s : à 40 °C, ν = 46 mm²/s, Re ≈ 1 391, régime laminaire, λ = 0,046 et Δp ≈ 1,00 bar ; à 10 °C, l'huile froide a ν = 400 mm²/s, Re = 160, λ = 0,40 et Δp = 8,7 bar, presque 9 fois plus](img/rel-graphe-ex.svg)
+![Perte de charge dans la conduite d'huile ISO VG 46 de Ø 16 mm et 5 m de long, à 4 m/s : à 40 °C, ν = 46 mm²/s, Re ≈ 1 391, régime laminaire, λ = 0,046 et Δp ≈ 1,00 bar ; à 5 °C, l'huile froide a ν = 400 mm²/s, Re = 160, λ = 0,40 et Δp = 8,7 bar, presque 9 fois plus](img/rel-graphe-ex.svg)
 
 **Sur le graphe.**
 
@@ -556,7 +556,7 @@ Elle débite aujourd'hui 72,4 L/min, à 2,457 m/s, et perd 3,67 m de charge. On 
 
 4. **Rapport.** $14{,}34 / 3{,}67 \approx 3{,}9$. La règle du carré donnerait 4. Elle surestime un peu, car $\lambda$ baisse quand $Re$ augmente.
 
-![Exercice 4 : pertes de charge de la conduite d'arrosage de Ø 25 mm en fonction du débit ; ≈ 3,67 m à ≈ 72,4 L/min, ≈ 14,34 m à ≈ 144,7 L/min ; la courbe reste un peu sous la parabole de la règle du carré, car λ baisse de 0,0260 à 0,0248 ; rapport ≈ 3,90 au lieu de 4](img/rel-debit-double.svg)
+![Exercice 4 : pertes de charge de la conduite d'arrosage de Ø 25 mm en fonction du débit ; ≈ 3,67 m à ≈ 72,4 L/min, ≈ 14,34 m à ≈ 144,8 L/min ; la courbe reste un peu sous la parabole de la règle du carré, car λ baisse de 0,0260 à 0,0248 ; rapport ≈ 3,90 au lieu de 4](img/rel-debit-double.svg)
 
 **Sur le graphe.**
 

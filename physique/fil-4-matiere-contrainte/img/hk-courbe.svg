@@ -39,8 +39,8 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="412.0" y="68.0" font-size="13" fill="#ea580c" text-anchor="middle" font-weight="bold">Rm = 360 MPa</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106.93333333333334" y="246.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">zone</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="106.93333333333334" y="264.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">élastique</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="256.0" y="124.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">plasticité</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="498.6666666666667" y="99.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">striction</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="268.0" y="130.0" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">plasticité</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="510.7" y="99.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">striction</text>
 <rect x="680" y="90" width="220" height="200" rx="10" fill="#f9fafb" stroke="#6b7280" stroke-width="1.5"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="124" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Acier S235</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="790" y="160" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">E = 210 000 MPa</text>

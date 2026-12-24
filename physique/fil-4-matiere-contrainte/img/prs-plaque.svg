@@ -10,7 +10,7 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="320.0" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">pied nu : 706,9 mm²</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="250.0" y="344.0" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">p ≈ 1,41 MPa &gt; 0,5</text>
 <rect x="500.0" y="270.0" width="340.0" height="26.0" fill="#6b7280" fill-opacity="0.35" stroke="#6b7280" stroke-width="2"/>
-<rect x="595.0" y="254.0" width="150.0" height="16.0" fill="#1f2937" fill-opacity="0.5" stroke="#1f2937" stroke-width="2"/>
+<rect x="633.3" y="254.0" width="73.4" height="16.0" fill="#1f2937" fill-opacity="0.5" stroke="#1f2937" stroke-width="2"/>
 <rect x="648.0" y="160.0" width="44.0" height="94.0" fill="#2563eb" fill-opacity="0.35" stroke="#2563eb" stroke-width="2"/>
 <line x1="670.0" y1="70.0" x2="670.0" y2="150.0" stroke="#7c3aed" stroke-width="3" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="682.0" y="100.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">1000 N</text>

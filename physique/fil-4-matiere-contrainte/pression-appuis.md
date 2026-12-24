@@ -124,7 +124,7 @@ On vérifie : 2 N sur chaque mm², pour 100 mm², redonnent bien 200 N.
 
 ::: demonstration Surface divisée par k, pression multipliée par k
 
-**Données.** Une force pressante $F$ appuie sur une surface d'aire $S$. La pression vaut $p = F / S$ : c'est sa définition. On garde la même force, mais on divise l'aire par un nombre $k$ positif.
+**Données.** Une force pressante $F$ appuie sur une surface d'aire $S$. La pression vaut $p = F / S$ : c'est sa définition. On garde la même force, mais on divise l'aire par un nombre $k$ strictement positif.
 
 **On cherche.** La nouvelle pression, notée $p'$.
 
@@ -261,7 +261,7 @@ $$p_2 = \frac{P}{S_2} = \frac{196{,}2}{5\,000} \approx 0{,}039 \text{ MPa}$$
 
 > **Piège classique** : diviser une masse par une surface. **Copie fautive :** « 5 kg sur 100 mm², donc $p = 5 / 100 = 0{,}05$ MPa ». **Diagnostic :** les kilogrammes ne sont pas des newtons. **Correction :** on calcule d'abord le poids, $5 \times 9{,}81 = 49{,}05$ N, puis $49{,}05 / 100 \approx 0{,}49$ MPa.
 
-> **Piège n°2** : convertir les mm² comme des mm. **Copie fautive :** « 5 000 mm² = 5 m² ». **Diagnostic :** 5 m², c'est la surface d'une petite chambre. **Correction :** 1 m² vaut 1 000 000 mm², donc 5 000 mm² = 0,005 m². Le plus sûr : garder les mm² et lire le résultat en MPa.
+> **Piège n°2** : convertir les mm² comme des mm. **Copie fautive :** « 5 000 mm² = 5 m² ». **Diagnostic :** 5 m², c'est la surface d'une salle de bains. **Correction :** 1 m² vaut 1 000 000 mm², donc 5 000 mm² = 0,005 m². Le plus sûr : garder les mm² et lire le résultat en MPa.
 
 > **Piège n°3** : croire que la même force donne toujours la même pression. **Copie fautive :** « le carter pèse 196,2 N dans les deux cas, donc il appuie pareil ». **Diagnostic :** on a oublié la surface. **Correction :** on calcule $F / S$ dans chaque position ; sur la petite face, la pression est 4 fois plus grande.
 
@@ -554,7 +554,7 @@ Pendant un usinage, une bride serre une pièce en aluminium avec une force de 20
 
 ::: demonstration
 
-**Données.** Un contact rond de rayon $r$ reçoit la force $F$. On garde la force et on divise le rayon par un nombre $k$ positif.
+**Données.** Un contact rond de rayon $r$ reçoit la force $F$. On garde la force et on divise le rayon par un nombre $k$ strictement positif.
 
 **On cherche.** Le nombre par lequel la pression est multipliée.
 
@@ -579,7 +579,7 @@ $$p' = k^2 \times p$$
 **Sur le schéma.**
 
 - **La barre verte.** Avec la pastille, la pression de 2,55 MPa reste sous la ligne orange de 5 MPa.
-- **La barre rouge.** Avec le bout pointu, la pression de 63,7 MPa crève le haut du graphique : elle est coupée par le zigzag.
+- **La barre rouge.** Avec le bout pointu, la pression de 63,7 MPa dépasse très largement cette ligne. Les deux barres sont à la même échelle.
 - **Le cadre de droite.** Il donne la force maximale admissible avec la pastille : 392,7 N.
 - **Interprétation.** Pour serrer fort sans marquer, on ne change pas la force : on agrandit la surface de contact.
 

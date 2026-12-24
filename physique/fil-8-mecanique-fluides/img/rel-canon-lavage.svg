@@ -23,5 +23,5 @@
 <line x1="820.0" y1="330.0" x2="820.0" y2="90.0" stroke="#6b7280" stroke-width="1.5" marker-start="url(#ak)" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="812.0" y="210.0" font-size="13" fill="#6b7280" text-anchor="end" font-weight="bold">6 m</text>
 <line x1="345.0" y1="330.0" x2="830.0" y2="330.0" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 4"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="700.0" y="125.0" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">besoin : 80 L/min au moins</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="808.0" y="125.0" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">besoin : 80 L/min au moins</text>
 </svg>

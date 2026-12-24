@@ -332,7 +332,7 @@ Par exemple, sous 1 000 Pa, un tube de 1 m et de rayon 10 mm subit $\tau_p = 1\,
 
 **Conclusion.** Le débit, en m³/s, varie comme la puissance 4 du rayon. La vitesse moyenne, $Q / (\pi R^2)$, vaut la moitié de la vitesse sur l'axe.
 
-**Source.** [Christophe Ancey, *Mécanique des fluides*, chapitre 7 « Écoulements en charge », École polytechnique fédérale de Lausanne, « Bilan d'énergie » et « Coefficient de frottement f »](https://lhe.epfl.ch/cours/bachelor/slides/chapitre7.pdf)
+**Source.** [Alexandre Klein, « Notion de viscosité d'un fluide. Écoulements visqueux », École normale supérieure de Lyon, « Écoulement de Poiseuille cylindrique »](https://perso.ens-lyon.fr/alexandre.klein/LP/LP08-Notion%20de%20viscosite%20d%27un%20fluide,%20ecoulement%20visqueux/LP08_2018.pdf)
 
 :::
 
@@ -444,7 +444,7 @@ Par exemple, à $Re_x = 10\,000$, $\delta = 5 \, x / 100$ : la couche mesure un 
 
 **Conclusion.** L'épaisseur, en mètres, croît comme la racine de $x$. Les constantes 5 et 1,328 viennent d'un calcul numérique, pas d'une formule exacte.
 
-**Source.** [Christophe Ancey, *Mécanique des fluides*, chapitre 6 « Écoulements laminaires et turbulents », École polytechnique fédérale de Lausanne, « Couche limite : équations du mouvement » et « Couche limite : équation de Blasius »](https://lhe.epfl.ch/cours/bachelor/slides/chapitre6.pdf)
+**Source.** [Christophe Ancey, *Mécanique des fluides*, chapitre 6 « Écoulements laminaires et turbulents », École polytechnique fédérale de Lausanne, « Couche limite : estimation de l'épaisseur » et « Couche limite : équation de Blasius »](https://lhe.epfl.ch/cours/bachelor/slides/chapitre6.pdf). [Kévin Doria, « Viscosité : Introduction aux couches limites laminaires », École normale supérieure Paris-Saclay et Éduscol, pour les constantes 5 et 0,332](https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/14389/14389-viscosite-introduction-aux-couches-limites-laminaires-ensps.pdf)
 
 :::
 
@@ -686,22 +686,24 @@ Une charge enfonce maintenant le piston, à la vitesse $U$, vers la chambre sous
 **Sur le graphe.**
 
 - **La parabole grise.** C'est la fuite de Poiseuille, piston immobile.
-- **La courbe bleue.** Le piston, qui remonte à 0,1 m/s, entraîne l'huile proche de lui vers la chambre haute : la vitesse devient négative près du piston.
+- **La courbe bleue.** Le piston, qui s'enfonce à 0,1 m/s, entraîne l'huile proche de lui vers la chambre sous pression. La vitesse devient négative près du piston.
 - **Interprétation.** Les deux écoulements s'additionnent, car l'équation est linéaire : le mouvement du piston peut freiner la fuite, jusqu'à l'annuler vers 0,667 m/s.
 
 ## Exercice 6 — La dérive de la presse
 
 **Difficulté : 4/5**
 
-Une presse hydraulique a un vérin de Ø 100 mm sous 120 bar. Vanne fermée, l'huile de la chambre haute fuit vers la chambre basse, à pression presque nulle, par le jeu radial du piston : $h = 20$ µm sur 30 mm de guidage. L'huile VG 46 est à 40 °C, $\mu = 0{,}040$ Pa·s et $\nu = 46 \times 10^{-6}$ m²/s.
+Le plateau d'une presse repose sur un vérin de Ø 100 mm. La charge met la chambre basse sous 120 bar. Vanne fermée, l'huile de cette chambre fuit vers la chambre haute, à pression presque nulle. Elle passe par le jeu radial du piston : $h = 20$ µm sur 30 mm de guidage.
 
-![La presse hydraulique : vérin de Ø 100 mm sous 120 bar, qui tient ≈ 94,2 kN ; vanne fermée, l'huile fuit de la chambre haute vers la chambre basse par le jeu radial entre piston et cylindre, de 20 µm, sur une longueur de guidage de 30 mm ; huile de viscosité 0,040 Pa·s à 40 °C ; la presse descend lentement : c'est la dérive](img/nvs-montage.svg)
+L'huile VG 46 est à 40 °C, $\mu = 0{,}040$ Pa·s et $\nu = 46 \times 10^{-6}$ m²/s.
+
+![La presse hydraulique : vérin de Ø 100 mm sous 120 bar, qui porte une charge de ≈ 94,2 kN ; vanne fermée, l'huile fuit de la chambre basse, sous pression, vers la chambre haute par le jeu radial entre piston et cylindre, de 20 µm, sur une longueur de guidage de 30 mm ; huile de viscosité 0,040 Pa·s à 40 °C ; la presse descend lentement : c'est la dérive](img/nvs-montage.svg)
 
 1. Calculer le débit de fuite.
 2. Vérifier que l'écoulement dans le jeu est laminaire, avec $Re = v_j \times 2 h / \nu$.
 3. Calculer la vitesse de descente de la presse, en mm/min, et la puissance perdue.
 4. Le cahier des charges impose une dérive inférieure à 5 mm/min. Quel jeu maximal faut-il prescrire ?
-5. Que devient la dérive au démarrage, avec l'huile à 10 °C, 8,7 fois plus visqueuse ?
+5. Que devient la dérive au démarrage, avec l'huile à 5 °C, 8,7 fois plus visqueuse ?
 
 **Solution**
 
@@ -723,7 +725,7 @@ Une presse hydraulique a un vérin de Ø 100 mm sous 120 bar. Vanne fermée, l'h
 
 5. **À froid.** La fuite est divisée par 8,7 : $16 / 8{,}7 \approx 1{,}84$ mm/min. L'huile froide masque le défaut.
 
-![Dérive de la presse en fonction du jeu radial, à 120 bar et 40 °C : la fuite, Q = π D h³ Δp / (12 μ L), varie comme le cube du jeu ; à 20 µm, elle vaut ≈ 0,126 L/min et la presse descend de 16,0 mm/min, en dissipant ≈ 25 W ; pour rester sous 5 mm/min, il faut un jeu de 13,5 µm au plus (la limite coupe la courbe à ≈ 13,57 µm) ; à 10 °C, l'huile 8,7 fois plus visqueuse ramène la dérive à ≈ 1,84 mm/min](img/nvs-graphe-ex3.svg)
+![Dérive de la presse en fonction du jeu radial, à 120 bar et 40 °C : la fuite, Q = π D h³ Δp / (12 μ L), varie comme le cube du jeu ; à 20 µm, elle vaut ≈ 0,126 L/min et la presse descend de 16,0 mm/min, en dissipant ≈ 25 W ; pour rester sous 5 mm/min, il faut un jeu de 13,5 µm au plus (la limite coupe la courbe à ≈ 13,57 µm) ; à 5 °C, l'huile 8,7 fois plus visqueuse ramène la dérive à ≈ 1,84 mm/min](img/nvs-graphe-ex3.svg)
 
 **Sur le graphe.**
 
@@ -869,7 +871,9 @@ Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calcu
 ## Sources du cours
 
 - [Christophe Ancey, *Mécanique des fluides*, chapitre 6 « Écoulements laminaires et turbulents », École polytechnique fédérale de Lausanne](https://lhe.epfl.ch/cours/bachelor/slides/chapitre6.pdf) : preuves « Le profil de vitesse de Couette », « L'équation de Navier-Stokes dans un écoulement parallèle » et « L'épaisseur et le frottement de la couche limite ».
-- [Christophe Ancey, *Mécanique des fluides*, chapitre 7 « Écoulements en charge », École polytechnique fédérale de Lausanne](https://lhe.epfl.ch/cours/bachelor/slides/chapitre7.pdf) : preuves « Le profil et le débit de Poiseuille » et « Le débit de fuite ».
+- [Christophe Ancey, *Mécanique des fluides*, chapitre 7 « Écoulements en charge », École polytechnique fédérale de Lausanne](https://lhe.epfl.ch/cours/bachelor/slides/chapitre7.pdf) : preuve « Le débit de fuite », et la formule $\lambda = 64 / Re$ en régime laminaire.
+- [Alexandre Klein, « Notion de viscosité d'un fluide. Écoulements visqueux », École normale supérieure de Lyon, « Écoulement de Poiseuille cylindrique »](https://perso.ens-lyon.fr/alexandre.klein/LP/LP08-Notion%20de%20viscosite%20d%27un%20fluide,%20ecoulement%20visqueux/LP08_2018.pdf) : preuve « Le profil et le débit de Poiseuille ».
+- [Kévin Doria, « Viscosité : Introduction aux couches limites laminaires », École normale supérieure Paris-Saclay et Éduscol](https://sti.eduscol.education.fr/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/14389/14389-viscosite-introduction-aux-couches-limites-laminaires-ensps.pdf) : constantes de la preuve « L'épaisseur et le frottement de la couche limite ».
 
 ## Vidéos et liens
 

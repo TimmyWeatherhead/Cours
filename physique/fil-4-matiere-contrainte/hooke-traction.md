@@ -734,7 +734,7 @@ for diameter in [8, 10, 12, 14]:
 
 Un bac de 500 kg est suspendu à une poutre par deux tirants symétriques en acier S235 ($R_e = 235$ MPa, $E = 210\,000$ MPa), de longueur 800 mm. Chaque tirant fait un angle $\alpha$ avec la verticale.
 
-Le bureau d'études hésite entre $\alpha = 30°$ et $\alpha = 60°$, qui demande moins de hauteur. Il impose $\sigma \leq R_e / 3$. Les ronds disponibles ont un diamètre de 8, 10 ou 12 mm. On prend $g = 9{,}81$ N/kg.
+Le bureau d'études hésite entre $\alpha = 30°$ et $\alpha = 60°$, qui demande moins de hauteur. Il impose $\sigma \leq R_e / 3$. Les ronds disponibles ont un diamètre de 8, 10 ou 12 mm. On néglige le poids des tirants. On prend $g = 9{,}81$ N/kg.
 
 ![Exercice 7 : bac de 500 kg suspendu par deux tirants symétriques faisant l'angle α avec la verticale ; chaque tirant tire avec la tension T ; poids P = 4905 N](img/hk-tirants.svg)
 

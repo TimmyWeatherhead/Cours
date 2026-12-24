@@ -17,8 +17,8 @@
 <rect x="474.0" y="130.0" width="180.0" height="180.0" fill="#2563eb" fill-opacity="0.2" stroke="#2563eb" stroke-width="2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="564.0" y="332.0" font-size="12" fill="#2563eb" text-anchor="middle" font-weight="bold">30 000 Pa</text>
 <polygon points="654.0,130.0 683.4,130.0 718.7,310.0 654.0,310.0" fill="#ea580c" fill-opacity="0.3" stroke="#ea580c" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="689.4" y="134.0" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">4 905 Pa</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="724.7" y="314.0" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">10 791 Pa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="689.4" y="134.0" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">+ 4 905 Pa</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="724.7" y="314.0" font-size="12" fill="#ea580c" text-anchor="start" font-weight="bold">+ 10 791 Pa</text>
 <line x1="440.0" y1="220.0" x2="480.0" y2="220.0" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4 3"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="434.0" y="224.0" font-size="13" fill="#6b7280" text-anchor="end" font-weight="bold">G</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="590.0" y="365.0" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">F ≈ 11 354 N</text>

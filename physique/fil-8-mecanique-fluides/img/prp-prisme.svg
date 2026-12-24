@@ -17,7 +17,7 @@
 <line x1="159.4" y1="273.1" x2="297.0" y2="273.1" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
 <line x1="131.2" y1="313.8" x2="297.0" y2="313.8" stroke="#2563eb" stroke-width="2" marker-end="url(#ab)"/>
 <line x1="320.0" y1="243.3" x2="410.0" y2="243.3" stroke="#dc2626" stroke-width="4" marker-end="url(#ar)"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="366" y="231.33333333333334" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">F = 19 620 N</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="366" y="224" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">F = 19 620 N</text>
 <line x1="430.0" y1="243.3" x2="430.0" y2="330.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="430.0" y="278.6666666666667" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold"></text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="440" y="291.6666666666667" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">H / 3 ≈ 0,67 m</text>

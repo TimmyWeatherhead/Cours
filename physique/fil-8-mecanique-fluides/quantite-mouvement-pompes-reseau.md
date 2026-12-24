@@ -317,9 +317,9 @@ Par exemple, pour $H = 10 - 0{,}01 \, Q^2$ et $H = 2 + 0{,}01 \, Q^2$, on trouve
 
 **Ce que cela représente.**
 
-- **Données.** Une pompe $H = 20 - 0{,}0010 \, Q^2$ sur le réseau d'arrosage $H = 2{,}5 + 0{,}0021 \, Q^2$, $Q$ en L/min, $H$ en m.
+- **Données.** Une pompe $H = 20 - 0{,}0010 \, Q^2$ sur le réseau d'arrosage $H = 2{,}5 + k \, Q^2$, avec $k \approx 0{,}002102$, arrondi à 0,0021 sur les dessins ; $Q$ en L/min, $H$ en m.
 - **Méthode.** On applique $Q_F = \sqrt{(H_0 - H_g) / (a + k)}$, puis $H_F = H_0 - a \, Q_F^2$.
-- **Résultat.** $Q_F = \sqrt{17{,}5 / 0{,}0031} \approx 75{,}1$ L/min et $H_F \approx 14{,}36$ m.
+- **Résultat.** $Q_F = \sqrt{17{,}5 / 0{,}003102} \approx 75{,}1$ L/min et $H_F \approx 14{,}36$ m.
 - **Interprétation.** La pompe ne donne ni son débit maximal ni sa hauteur maximale : le réseau fixe le point.
 
 ![Point de fonctionnement d'une pompe centrifuge : la courbe de la pompe, H = 20 − 0,0010 Q², descend quand le débit augmente ; la courbe du réseau, H = 2,5 + 0,0021 Q², part de la hauteur géométrique 2,5 m et monte comme le carré du débit, à cause des pertes et de la vitesse des jets ; la pompe travaille à leur intersection : ≈ 75,1 L/min sous ≈ 14,36 m](img/qdm-courbes.svg)
@@ -342,7 +342,7 @@ Par exemple, pour $H = 10 - 0{,}01 \, Q^2$ et $H = 2 + 0{,}01 \, Q^2$, on trouve
 
 ::::
 
-**Conclusion.** Le débit $Q_F$, en L/min, est unique. Il augmente si la pompe est plus haute ou si le réseau résiste moins.
+**Conclusion.** Le débit $Q_F$, en L/min, est unique. Il augmente si la pompe donne plus de hauteur à débit nul ou si le réseau résiste moins.
 
 **Source.** [Christophe Ancey, *Mécanique des fluides*, chapitre 7 « Écoulements en charge », École polytechnique fédérale de Lausanne, « Pompe » et « Exemple traité : remplissage du réservoir »](https://lhe.epfl.ch/cours/bachelor/slides/chapitre7.pdf)
 
@@ -653,7 +653,7 @@ On prend un rendement de 0,55 et des moteurs de 0,25 ou 0,37 kW.
 
 **Solution**
 
-1. **Réseau.** La courbe passe par le point demandé : $k = (13{,}52 - 2{,}5) / 72{,}4^2 \approx 0{,}0021$ m/(L/min)².
+1. **Réseau.** La courbe passe par le point demandé : $k = (13{,}52 - 2{,}5) / 72{,}4^2 \approx 0{,}002102$ m/(L/min)², arrondi à 0,0021 sur les dessins.
 
 2. **Débits.** On applique $Q_F = \sqrt{(H_0 - H_g) / (a + k)}$. La vitesse des jets est proportionnelle au débit.
 
@@ -708,11 +708,11 @@ print(f"variateur : {ratio * 2900:.0f} tr/min, {power(FLOW, HEAD):.0f} W")
 - **Le point B.** La pompe B la dépasse un peu : les jets sortent à ≈ 12,45 m/s.
 - **Interprétation.** La courbe pointillée de B à 2 809 tr/min passe juste par le point demandé : le variateur ajuste la pompe au besoin, sans vanne qui gaspille de la charge.
 
-## Exercice 7 — Le coude réducteur de la station de pompage (exercice pivot : choisir le massif d'ancrage)
+## Exercice 7 — Le coude réducteur de la station de pompage (exercice pivot : choisir le collier d'ancrage)
 
 **Difficulté : 5/5**
 
-Dans la station de pompage, une conduite d'eau horizontale de Ø 80 mm passe par un coude réducteur, qui la dévie de 60° et la réduit à Ø 50 mm. Le débit vaut 15 L/s et la pression relative à l'entrée 2,5 bar. On néglige le poids de l'eau et la perte de charge du coude.
+Dans la station de pompage, une conduite d'eau horizontale de Ø 80 mm passe par un coude réducteur. Il la dévie de 60°, dans le plan horizontal, et la réduit à Ø 50 mm. Le débit vaut 15 L/s et la pression relative à l'entrée 2,5 bar. On néglige le poids de l'eau et la perte de charge du coude.
 
 Un collier d'ancrage tient le coude. On dispose de colliers de 1 kN et de 1,6 kN, avec un coefficient de sécurité de 1,25.
 
@@ -744,11 +744,11 @@ Un collier d'ancrage tient le coude. On dispose de colliers de 1 kN et de 1,6 kN
 
    $$F_x = A - B \cos 60° \approx 1\,022{,}9 \text{ N} \qquad F_y = -B \sin 60° \approx -482{,}3 \text{ N}$$
 
-   $F = \sqrt{F_x^2 + F_y^2} \approx 1\,130{,}9$ N, à $\arctan(482{,}3 / 1\,022{,}9) \approx 25{,}2°$ sous l'axe d'entrée.
+   $F = \sqrt{F_x^2 + F_y^2} \approx 1\,130{,}9$ N, à $\arctan(482{,}3 / 1\,022{,}9) \approx 25{,}2°$ sous l'axe d'entrée sur le dessin, vu de dessus.
 
 5. **Collier.** Avec la sécurité, il faut $1{,}25 \times 1\,130{,}9 \approx 1\,413{,}7$ N. Le collier de 1 kN ne suffit pas.
 
-**Décision : collier de 1,6 kN.** On l'oriente à 25,2° sous l'axe d'entrée, vers l'extérieur du coude.
+**Décision : collier de 1,6 kN.** On l'oriente à 25,2° de l'axe d'entrée, du côté opposé à la sortie, vers l'extérieur du coude.
 
 ![Exercice 7 : effort de l'eau sur le coude réducteur, construit comme A u₁ − B u₂ ; A ≈ 1 301,4 N sur l'axe d'entrée, B ≈ 556,9 N sur la direction de sortie à 60° ; résultante F ≈ 1 130,9 N, de coordonnées ≈ 1 022,9 N et ≈ −482,3 N, à ≈ 25,2° sous l'axe d'entrée ; ≈ 1 413,7 N avec la sécurité de 1,25](img/qdm-coude-graphe.svg)
 
