@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t">
-<title id="t">Exercice 5 : avancée au sol nécessaire, 2,5 / tan α, pour monter des pièces de 2,5 m, quand l&#x27;angle α du convoyeur va de 10° à 30° ; la place disponible est de 7 m (ligne verte) ; à l&#x27;angle maximal de 18°, il faut 7,69 m ; avec 7 m, l&#x27;angle serait de 19,7°</title>
+<title id="t">Exercice 5 : avancée au sol nécessaire, 2,5 / tan α, pour monter des cartons à 2,5 m de haut, quand l&#x27;angle α du convoyeur va de 10° à 30° ; la place disponible est de 7 m (ligne verte) ; à l&#x27;angle maximal de 18°, il faut 7,69 m ; avec 7 m, l&#x27;angle serait de 19,7°</title>
 <rect x="1" y="1" width="818" height="438" rx="14" fill="#ffffff" stroke="#d1d5db"/>
 <defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
 <line x1="110.0" y1="328.7" x2="660.0" y2="328.7" stroke="#e5e7eb" stroke-width="1"/>
@@ -31,7 +31,7 @@
 <circle cx="330.0" cy="211.0" r="6" fill="#ea580c"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="342.0" y="201.0" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">18° : 7,69 m</text>
 <circle cx="375.5" cy="225.3" r="6" fill="#dc2626"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="365.5" y="259.3" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">19,7° : 7 m</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="342.0" y="259.3" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">19,7° : 7 m</text>
 <line x1="106.0" y1="370.0" x2="674.0" y2="370.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <line x1="110.0" y1="374.0" x2="110.0" y2="48.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#ak)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="676.0" y="375.0" font-size="14" fill="#374151" text-anchor="start" font-weight="bold">α (°)</text>

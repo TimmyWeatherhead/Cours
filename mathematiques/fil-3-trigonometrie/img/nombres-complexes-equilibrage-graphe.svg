@@ -30,13 +30,13 @@
 <line x1="340.0" y1="290.0" x2="448.0" y2="146.0" stroke="#2563eb" stroke-width="3.2" marker-end="url(#mblue)"/>
 <line x1="340.0" y1="290.0" x2="304.0" y2="74.0" stroke="#ea580c" stroke-width="3.2" marker-end="url(#morange)"/>
 <line x1="448.0" y1="146.0" x2="304.0" y2="74.0" stroke="#7c3aed" stroke-width="2.6" stroke-dasharray="8 5" marker-end="url(#mviolet)"/>
-<line x1="448.0" y1="146.0" x2="340.0" y2="290.0" stroke="#059669" stroke-width="2.6" marker-end="url(#mgreen)"/>
+<line x1="456.0" y1="152.0" x2="348.0" y2="296.0" stroke="#059669" stroke-width="2.6" marker-end="url(#mgreen)"/>
 <circle cx="448.0" cy="146.0" r="6" fill="#2563eb"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="458.0" y="150.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">V₀ = 3 + 4i</text>
 <circle cx="304.0" cy="74.0" r="6" fill="#ea580c"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="294.0" y="78.0" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">V₁ = −1 + 6i</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="383.2" y="88.4" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="bold">V₁ − V₀ = −4 + 2i</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="408.4" y="236.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">−V₀</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="416.4" y="242.0" font-size="13" fill="#059669" text-anchor="start" font-weight="bold">−V₀</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.8" y="383.6" font-size="12" fill="#1f2937" text-anchor="start" font-weight="bold">α = (V₁ − V₀) / 10 = −0,4 + 0,2i</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.8" y="412.4" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">correction : −V₀ / α = 2 + 11i</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="170.8" y="441.2" font-size="12" fill="#059669" text-anchor="start" font-weight="bold">11,18 g à 79,7°</text>

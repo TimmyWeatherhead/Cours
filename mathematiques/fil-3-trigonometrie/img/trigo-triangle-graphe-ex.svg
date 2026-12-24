@@ -44,7 +44,7 @@
 <line x1="410.0" y1="350.0" x2="410.0" y2="152.8" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
 <circle cx="410.0" cy="152.8" r="6" fill="#7c3aed"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410.0" y="136.82599370759732" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">354 N</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="616.6666666666667" y="270.5410098808619" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">500 cos θ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="630.0" y="258.0" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">500 cos θ</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="616.6666666666667" y="103.4367686345779" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">500 sin θ</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="402" font-size="14" fill="#374151" text-anchor="middle">En 45°, les deux parts sont égales : 500 × √2/2 ≈ 354 N.</text>
 </svg>

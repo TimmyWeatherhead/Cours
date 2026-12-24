@@ -46,8 +46,8 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="616" y="326" font-size="13" fill="#ea580c" text-anchor="end" font-weight="bold">z₂</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="812" y="330" font-size="13" fill="#7c3aed" text-anchor="end" font-weight="bold">z₁z₂ = 11 − 2i</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="576" y="220" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">z₁/z₂ = −1 + 2i</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="420" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">z₁z₂ : longueur 5 × √5 = 5√5, angle ≈ 53,1° − 63,4° ≈ −10,3°</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="440" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">z₁/z₂ : longueur 5 / √5 = √5, angle ≈ 53,1° + 63,4° ≈ 116,6°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="420" font-size="13" fill="#7c3aed" text-anchor="middle" font-weight="bold">z₁z₂ : longueur 5 × √5 = 5√5, angle ≈ 53,13° − 63,43° ≈ −10,3°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="690" y="440" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">z₁/z₂ : longueur 5 / √5 = √5, angle ≈ 53,13° + 63,43° ≈ 116,6°</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="420" font-size="14" fill="#374151" text-anchor="middle">z₁ + z₂ est la diagonale du parallélogramme :</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="230" y="438" font-size="14" fill="#374151" text-anchor="middle">on additionne les coordonnées.</text>
 </svg>

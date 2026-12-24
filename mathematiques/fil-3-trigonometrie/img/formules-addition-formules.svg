@@ -45,7 +45,7 @@
 <line x1="327.0" y1="110.0" x2="333.0" y2="110.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="324.0" y="114.0" font-size="12" fill="#374151" text-anchor="end">1</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460.0" y="100.0" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">cos² a</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="395.0" y="202.0" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">moyenne ½</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="395.0" y="196.0" font-size="12" fill="#059669" text-anchor="middle" font-weight="bold">moyenne ½</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="372" font-size="14" fill="#374151" text-anchor="middle">cos² a = (1 + cos 2a) / 2 :</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="390" font-size="14" fill="#374151" text-anchor="middle">deux fois plus rapide, centrée sur ½</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="34" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">3. Fresnel : 3 cos + 4 sin</text>
@@ -61,10 +61,10 @@
 <line x1="795.5" y1="306.4" x2="795.5" y2="117.3" stroke="#7c3aed" stroke-width="3" marker-end="url(#av)"/>
 <line x1="653.6" y1="306.4" x2="795.5" y2="117.3" stroke="#ea580c" stroke-width="3.5" marker-end="url(#ao)"/>
 <path d="M710.4,306.4 A 56.7 56.7 0 0 0 687.7,261.0" fill="none" stroke="#059669" stroke-width="2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="724.5454545454545" y="298.3636363636364" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">A = 3</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="724.5" y="325" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">A = 3</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="803.4545454545455" y="211.8181818181818" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">B = 4</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="707.0909090909091" y="202.36363636363635" font-size="14" fill="#ea580c" text-anchor="end" font-weight="bold">R = 5</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="722.1818181818182" y="285.0909090909091" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">φ</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="724" y="282" font-size="13" fill="#059669" text-anchor="middle" font-weight="bold">φ</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="372" font-size="14" fill="#374151" text-anchor="middle">R = √(9 + 16) = 5 ; cos φ = 0,6,</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="760" y="390" font-size="14" fill="#374151" text-anchor="middle">sin φ = 0,8 : φ ≈ 53,1°</text>
 </svg>

@@ -17,7 +17,7 @@
 <line x1="60.0" y1="270.0" x2="428.0" y2="270.0" stroke="#1f2937" stroke-width="1.4" marker-end="url(#mk)"/>
 <line x1="168.0" y1="370.0" x2="168.0" y2="62.0" stroke="#1f2937" stroke-width="1.4" marker-end="url(#mk)"/>
 <line x1="96.0" y1="267.0" x2="96.0" y2="273.0" stroke="#1f2937" stroke-width="1"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="96.0" y="286.0" font-size="12" fill="#374151" text-anchor="middle">−1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="108" y="286.0" font-size="12" fill="#374151" text-anchor="middle">−1</text>
 <line x1="240.0" y1="267.0" x2="240.0" y2="273.0" stroke="#1f2937" stroke-width="1"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="240.0" y="286.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
 <line x1="312.0" y1="267.0" x2="312.0" y2="273.0" stroke="#1f2937" stroke-width="1"/>
@@ -64,7 +64,7 @@
 <line x1="733.6" y1="222.0" x2="733.6" y2="228.0" stroke="#1f2937" stroke-width="1"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="733.6" y="241.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
 <line x1="795.6" y1="222.0" x2="795.6" y2="228.0" stroke="#1f2937" stroke-width="1"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="795.6" y="241.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="785" y="241.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
 <line x1="857.6" y1="222.0" x2="857.6" y2="228.0" stroke="#1f2937" stroke-width="1"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="857.6" y="241.0" font-size="12" fill="#374151" text-anchor="middle">3</text>
 <line x1="668.6" y1="349.0" x2="674.6" y2="349.0" stroke="#1f2937" stroke-width="1"/>

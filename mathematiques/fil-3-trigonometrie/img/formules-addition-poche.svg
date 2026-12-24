@@ -25,7 +25,7 @@
 <line x1="200.0" y1="280.0" x2="440.0" y2="340.0" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5 4"/>
 <line x1="200.0" y1="280.0" x2="437.8" y2="212.0" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="5 4"/>
 <polyline points="316.4,250.9 316.2,249.9 315.9,248.9 315.6,247.9 315.3,246.9 315.0,245.8 314.7,244.8 314.4,243.8 314.1,242.8 313.8,241.9 313.4,240.9 313.1,239.9 312.7,238.9 312.4,237.9 312.0,236.9 311.6,235.9 311.2,235.0 310.8,234.0 310.4,233.0 310.0,232.1 309.6,231.1 309.2,230.2 308.7,229.2 308.3,228.3 307.8,227.3 307.4,226.4 306.9,225.5 306.4,224.5 305.9,223.6 305.4,222.7 304.9,221.8 304.4,220.8 303.9,219.9 303.4,219.0 302.8,218.1 302.3,217.2 301.7,216.3 301.2,215.5 300.6,214.6 300.0,213.7 299.4,212.8 298.9,212.0 298.3,211.1 297.6,210.3 297.0,209.4 296.4,208.6 295.8,207.7 295.2,206.9 294.5,206.1 293.9,205.2 293.2,204.4 292.5,203.6 291.9,202.8 291.2,202.0 290.5,201.2 289.8,200.4 289.1,199.6 288.4,198.9 287.7,198.1 287.0,197.3 286.3,196.6" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="290.0" y="202.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">30°</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="310.0" y="212.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">30°</text>
 <circle cx="440.0" cy="220.0" r="6" fill="#2563eb"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="224.0" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">A(40 ; 10)</text>
 <circle cx="440.0" cy="340.0" r="6" fill="#2563eb"/>

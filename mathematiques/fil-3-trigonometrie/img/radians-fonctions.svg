@@ -22,11 +22,11 @@
 <line x1="406.7" y1="207.0" x2="406.7" y2="213.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="406.66666666666663" y="228.0" font-size="12" fill="#374151" text-anchor="middle">π/3</text>
 <line x1="450.0" y1="207.0" x2="450.0" y2="213.0" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="450.0" y="228.0" font-size="12" fill="#374151" text-anchor="middle">π/2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="438.0" y="228.0" font-size="12" fill="#374151" text-anchor="middle">π/2</text>
 <line x1="580.0" y1="207.0" x2="580.0" y2="213.0" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="580.0" y="228.0" font-size="12" fill="#374151" text-anchor="middle">π</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="572.0" y="228.0" font-size="12" fill="#374151" text-anchor="middle">π</text>
 <line x1="710.0" y1="207.0" x2="710.0" y2="213.0" stroke="#1f2937" stroke-width="1.2"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710.0" y="228.0" font-size="12" fill="#374151" text-anchor="middle">3π/2</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="726.0" y="228.0" font-size="12" fill="#374151" text-anchor="middle">3π/2</text>
 <line x1="840.0" y1="207.0" x2="840.0" y2="213.0" stroke="#1f2937" stroke-width="1.2"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="840.0" y="228.0" font-size="12" fill="#374151" text-anchor="middle">2π</text>
 <line x1="317.0" y1="110.0" x2="323.0" y2="110.0" stroke="#1f2937" stroke-width="1.2"/>
@@ -35,8 +35,8 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="314.0" y="314.0" font-size="12" fill="#374151" text-anchor="end">−1</text>
 <circle cx="406.7" cy="123.4" r="6" fill="#ea580c"/>
 <circle cx="406.7" cy="160.0" r="6" fill="#2563eb"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="414.66666666666663" y="113.39745962155615" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">sin ≈ 0,87</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="398.66666666666663" y="178.0" font-size="13" fill="#2563eb" text-anchor="end" font-weight="bold">cos = 0,5</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="414.66666666666663" y="99" font-size="13" fill="#ea580c" text-anchor="start" font-weight="bold">sin ≈ 0,87</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420" y="160" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">cos = 0,5</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="710.0" y="334.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">sin θ</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="834.0" y="100.0" font-size="14" fill="#2563eb" text-anchor="end" font-weight="bold">cos θ</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="460" y="384" font-size="13" fill="#374151" text-anchor="middle">La hauteur du point M se reporte sur la courbe de sin ; la courbe se répète à chaque tour (période 2π).</text>

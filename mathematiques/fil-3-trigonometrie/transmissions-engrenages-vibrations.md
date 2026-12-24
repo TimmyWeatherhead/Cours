@@ -5,21 +5,38 @@ niveau: avance
 classe: BAC+2
 filiere: [BUT]
 tags: [but-gmp, engrenages, rapport de réduction, train d'engrenages, vibrations, analyse vibratoire, Bézier]
+metiers: [Maintenance, Conception mécanique et calcul, Électricité]
 ordre: 6
-resume: Rapports de réduction, trains d'engrenages, fréquences de vibration et courbes de Bézier. Le radian et la trigonométrie deviennent des outils de conception et de maintenance des machines.
+resume: Un engrenage change la vitesse et la force de rotation d'un moteur. Ce cours apprend à calculer ce changement, à trouver quelle pièce fait vibrer une machine et à dessiner une courbe lisse avec quelques points.
 ---
 
-> **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [radians et cercle trigonométrique](radians-cercle-trigo.md) (l'exercice des poulies) · [nombres complexes](nombres-complexes.md) · [polynômes et racines complexes](polynomes-racines-complexes.md) · [courbes paramétrées](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2) · **Sert à** : [torseurs et statique](../fil-2-geometrie-vecteurs/torseurs-statique.md) (fil 2), [fiabilité](../fil-4-statistiques/fiabilite.md) (fil 4), conception des transmissions, maintenance vibratoire, CAO
+> **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [radians et cercle trigonométrique](radians-cercle-trigo.md) (l'exercice des poulies) · [nombres complexes](nombres-complexes.md) · [polynômes et racines complexes](polynomes-racines-complexes.md) · [courbes paramétrées](../fil-2-geometrie-vecteurs/courbes-parametrees.md) (fil 2) · **Sert à** : [torseurs et statique](../fil-2-geometrie-vecteurs/torseurs-statique.md) (fil 2), [fiabilité](../fil-4-statistiques/fiabilite.md) (fil 4), conception des transmissions, maintenance vibratoire, conception assistée par ordinateur (CAO)
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressources « Mécanique » et « Mathématiques appliquées et outils scientifiques » ; repère : fiches F321 (transmissions de puissance, engrenages), F314 (énergétique, vibrations) et F411 (courbes) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021
+
+**À la fin de ce cours, vous saurez :**
+
+- calculer la vitesse et le couple à la sortie d'un réducteur (exercices 1, 2 et 4) ;
+- placer un point sur une courbe de Bézier (exercice 3) ;
+- expliquer un bruit qui gonfle puis s'éteint (exercice 5) ;
+- trouver quelle pièce produit une vibration (exercices 2 et 6) ;
+- choisir des plots qui empêchent une machine de faire trembler le sol (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
 ## Un engrenage, c'est une poulie dentée
 
+Sur un vélo, le plateau et le pignon n'ont pas le même nombre de dents. Avec 48 dents devant et 16 derrière, un tour de pédales fait faire 3 tours à la roue. Les dents décident de la vitesse. Une machine utilise la même idée, mais les roues dentées s'y touchent directement, sans chaîne.
+
 <!-- zone-niveau engrenage-poulie-dentee : Terminale → BAC+2 -->
 ::: niveau Terminale
-Avec deux poulies et une courroie, un point de la courroie a la même vitesse sur les deux poulies. Un point du bord d'une roue de rayon $R$ qui tourne à la vitesse angulaire $\omega$ va à la vitesse $v = R\,\omega$ : la petite poulie tourne donc plus vite que la grande. Le défaut, c'est que la courroie peut **glisser**.
+Avec deux poulies et une courroie, un point de la courroie a la même vitesse sur les deux poulies. Quand une roue de rayon $R$ tourne à la vitesse angulaire $\omega$, un point de son bord va à la vitesse $v = R\,\omega$. La petite poulie tourne donc plus vite que la grande. Le défaut, c'est que la courroie peut **glisser**.
 
 Un engrenage remplace la courroie par des **dents** qui s'emboîtent : plus de glissement possible. Chaque roue dentée se comporte comme une poulie de diamètre $d$, son **diamètre primitif**. Au point de contact, les deux roues ont la même vitesse $v$.
 
@@ -155,7 +172,12 @@ flowchart TB
     C --> B["Bézier<br/>points de contrôle"]
 ```
 
-> **À retenir** : un engrenage est une poulie qui ne glisse pas, et la roue qui a **le plus de dents tourne le plus lentement**. Une vibration est l'ombre d'un point qui tourne : sa fréquence trahit la pièce qui la produit.
+> **À retenir** :
+>
+> - **Un engrenage.** C'est une poulie qui ne glisse pas. La roue qui a **le plus de dents tourne le plus lentement**.
+> - **Un train d'engrenages.** Les rapports des étages se multiplient.
+> - **Une vibration.** C'est l'ombre d'un point qui tourne. Sa fréquence aide à trouver la pièce qui la produit.
+> - **Une courbe de Bézier.** Quelques points de contrôle l'attirent.
 
 # Les formules
 
@@ -170,6 +192,12 @@ Le diamètre primitif vaut $d = m\,Z$, où $m$ est le **module** (la taille des 
 $$i = \frac{N_e}{N_s} = \frac{Z_s}{Z_e}$$
 
 L'indice $e$ désigne la roue d'entrée (menante), $s$ la roue de sortie (menée). Si $i > 1$, la sortie tourne moins vite : c'est un **réducteur**. Le rapport de transmission $r = \frac{N_s}{N_e}$, vu avec les poulies, est l'inverse : $r = \frac{1}{i}$.
+
+- $N_e$ et $N_s$ : les fréquences de rotation, en tours par minute (tr/min) ;
+- $\omega_e$ et $\omega_s$ : les vitesses angulaires, en radians par seconde (rad/s) ;
+- $r_e$ et $r_s$ : les rayons des cercles primitifs.
+
+Deux roues à denture extérieure tournent en sens contraires. Ici, $i$ compare seulement les vitesses, sans donner le sens.
 
 **Ce que cela représente.**
 
@@ -210,7 +238,7 @@ L'indice $e$ désigne la roue d'entrée (menante), $s$ la roue de sortie (menée
 
 **Conclusion.** Le rapport de réduction est le quotient des nombres de dents, roue menée sur roue menante. C'est un nombre sans unité.
 
-**Source.** [*Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais), « The Gear Train », équations 14 à 16](https://stuff.mit.edu/afs/athena/course/2/2.151/www/Handouts/TwoPorts.pdf)
+**Source.** [D. Rowell, *Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais), « The Gear Train », équations 14 à 16](https://web.mit.edu/2.151/www/Handouts/TwoPorts.pdf)
 
 :::
 
@@ -225,6 +253,10 @@ Ce qu'on perd en vitesse, on le gagne en **couple**. Sans pertes, la puissance $
 $$P_s = \eta\,P_e$$
 
 $$C_s = \eta \times i \times C_e$$
+
+- $C$ : le couple, l'effort de rotation, en newtons-mètres (N·m) ;
+- $P$ : la puissance, en watts (W), avec $\omega$ en rad/s ;
+- $\eta$ (lettre grecque « êta ») : le **rendement**, la part de la puissance qui sort.
 
 **Ce que cela représente.**
 
@@ -279,7 +311,7 @@ Un étage de plus ajoute un quotient de plus au produit.
 
 **Conclusion.** Les rapports d'un train se multiplient. Le couple de sortie, en newtons-mètres, est le couple d'entrée multiplié par le rapport et par le rendement.
 
-**Source.** [*Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais), « The Gear Train », équations 17 et 18, sans pertes](https://stuff.mit.edu/afs/athena/course/2/2.151/www/Handouts/TwoPorts.pdf)
+**Source.** [D. Rowell, *Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais), « The Gear Train », équations 17 et 18, sans pertes](https://web.mit.edu/2.151/www/Handouts/TwoPorts.pdf)
 
 :::
 
@@ -306,7 +338,7 @@ $$f_{\text{eng}} = \frac{N \times Z}{60}$$
   $$T = \frac{1}{100} = 0{,}01 \text{ s} = 10 \text{ ms}$$
 
   La sinusoïde se répète toutes les 10 ms ; son point le plus haut est à la hauteur $A$.
-- **Interprétation.** Une vibration de 100 Hz « est » un défaut qui revient une fois par tour d'un arbre tournant à $100 \times 60 = 6000$ tr/min.
+- **Interprétation.** Un défaut qui revient une fois par tour, sur un arbre à $100 \times 60 = 6000$ tr/min, donne une vibration de 100 Hz.
 
 ::: demonstration De la rotation à la sinusoïde et aux fréquences
 
@@ -344,7 +376,7 @@ $$f_{\text{eng}} = \frac{N \times Z}{60}$$
 
 ::::
 
-**Conclusion.** Un défaut qui revient à chaque tour donne une sinusoïde d'amplitude $A$. Les fréquences de rotation et d'engrènement sont en hertz.
+**Conclusion.** La hauteur d'un point qui tourne à vitesse constante est une sinusoïde d'amplitude $A$. Les fréquences de rotation et d'engrènement sont en hertz.
 
 **Source.** [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7, troisième partie, argument : point du cercle à l'angle θ](https://exo7.emath.fr/cours/ch_complexes.pdf)
 
@@ -408,7 +440,7 @@ Les quatre poids sont positifs et leur somme vaut toujours 1, car c'est le déve
 
 :::
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $Z$ | nombre de dents | pignon de 20 dents |
 | $m$ | module : $d = mZ$ | module 2 mm |
@@ -481,19 +513,35 @@ $$P_e = 5 \times 100{,}5 \approx 503 \text{ W} \qquad P_s = 45 \times 11{,}17 \a
 
 # Pièges classiques
 
-> **Piège classique** : inverser le rapport. Pour un réducteur,
+> **Piège classique** : inverser le rapport de réduction.
 >
-> $$i = \frac{Z_s}{Z_e} = \frac{60}{20} = 3$$
+> - **Copie fautive.** « Un pignon de 20 dents mène une roue de 60 dents, donc $i = 20/60$. »
+> - **Diagnostic.** La sortie tournerait 3 fois plus vite que l'entrée. C'est l'inverse de la réalité.
+> - **Correction.** $i = Z_s / Z_e = 60 / 20 = 3$. La roue qui a **le plus de dents tourne le plus lentement**.
+
+> **Piège n°2** : additionner les rapports d'un train.
 >
-> Écrire $\frac{20}{60}$ ferait croire que la sortie tourne 3 fois plus vite et que le couple est divisé par 3 : l'inverse de la réalité. Réflexe : la roue qui a **le plus de dents tourne le plus lentement**.
+> - **Copie fautive.** « Deux étages de rapport 3 donnent $3 + 3 = 6$. »
+> - **Diagnostic.** À 960 tr/min en entrée, on annoncerait 160 tr/min au lieu d'environ 106,7 tr/min.
+> - **Correction.** Chaque étage divise la vitesse qu'il reçoit : $i = 3 \times 3 = 9$.
 
-> **Piège n°2** : additionner les rapports d'un train. Deux étages de rapport 3 donnent $3 \times 3 = 9$, pas $3 + 3 = 6$. Avec 6, on annoncerait une sortie à 160 tr/min au lieu de ≈ 106,7 tr/min.
+> **Piège n°3** : confondre hertz et radians par seconde.
+>
+> - **Copie fautive.** « À 6000 tr/min, $f = 100$ Hz, donc $x(t) = A\sin(100\,t)$. »
+> - **Diagnostic.** La période serait $2\pi \approx 6{,}28$ fois trop longue.
+> - **Correction.** Dans le sinus, on met $\omega = 2\pi f \approx 628$ rad/s.
 
-> **Piège n°3** : confondre hertz et radians par seconde. Une broche à 6000 tr/min tourne à $f = 100$ Hz, mais à $\omega = 2\pi \times 100 \approx 628$ rad/s. Dans $\sin(\omega t)$, il faut $\omega$ en rad/s ; sinon la sinusoïde tracée a une période $2\pi \approx 6{,}28$ fois trop longue.
+> **Piège n°4** : oublier le rendement d'un étage.
+>
+> - **Copie fautive.** « Deux étages à 0,97 ont un rendement total de 0,97. »
+> - **Diagnostic.** Le couple de sortie annoncé serait trop grand d'environ 3 %.
+> - **Correction.** Les rendements se multiplient, comme les rapports : $0{,}97^2 \approx 0{,}94$.
 
-> **Piège n°4** : oublier le rendement de chaque étage. Deux étages à 0,97 donnent $0{,}97^2 \approx 0{,}94$, pas 0,97. Le couple de sortie annoncé serait trop grand d'environ 3 %. Les rendements se multiplient, comme les rapports.
-
-> **Piège n°5** : croire que la courbe de Bézier passe par tous ses points de contrôle. Elle passe par $P_0$ et $P_3$ seulement ; $P_1$ et $P_2$ l'attirent et donnent la direction des tangentes. Pour imposer un point de passage, on raccorde deux courbes en ce point.
+> **Piège n°5** : croire que la courbe de Bézier passe par tous ses points de contrôle.
+>
+> - **Copie fautive.** « La courbe passe par $P_0$, $P_1$, $P_2$ et $P_3$. »
+> - **Diagnostic.** En général, elle ne passe ni par $P_1$ ni par $P_2$ : ils l'attirent et donnent la direction des tangentes.
+> - **Correction.** Elle passe par $P_0$ et $P_3$. Pour imposer un autre point de passage, on raccorde deux courbes en ce point.
 
 # Exercices corrigés
 
@@ -588,7 +636,7 @@ Un moteur tourne à 1450 tr/min avec un couple de 4 N·m. Il entraîne un réduc
 1. Calculer le rapport de réduction et la vitesse de sortie.
 2. Calculer le couple de sortie, et vérifier par la puissance.
 3. Calculer la vitesse du tapis.
-4. Quelles fréquences un capteur de vibration posé sur le réducteur doit-il s'attendre à voir ?
+4. Quelles fréquences doit-on retrouver dans les mesures d'un capteur de vibration posé sur le réducteur ?
 
 **Solution**
 
@@ -674,23 +722,36 @@ La fréquence d'engrènement :
 
 $$\frac{1450 \times 17}{60} \approx 410{,}8 \text{ Hz}$$
 
-**Conclusion.** $i = 4$, $N_s = 362{,}5$ tr/min, $C_s = 15{,}2$ N·m, $v \approx 3{,}80$ m/s ; le spectre doit montrer des raies à ≈ 6,04 Hz, ≈ 24,2 Hz et ≈ 410,8 Hz.
+**Conclusion.** $i = 4$, $N_s = 362{,}5$ tr/min, $C_s = 15{,}2$ N·m et $v \approx 3{,}80$ m/s. Le spectre doit montrer des raies à ≈ 6,04 Hz, ≈ 24,2 Hz et ≈ 410,8 Hz.
 
 :::
 
 ```python run
 from math import pi
 
-N_e, C_e, Z_e, Z_s, eta, d = 1450, 4, 17, 68, 0.95, 0.200
-i = Z_s / Z_e
-N_s = N_e / i
-C_s = eta * i * C_e
-P_e = C_e * 2 * pi * N_e / 60
-P_s = C_s * 2 * pi * N_s / 60
-v = pi * d * N_s / 60
-print(f"i = {i:.0f} ; Ns = {N_s} tr/min ; Cs = {C_s:.1f} N·m".replace(".", ","))
-print(f"Pe = {P_e:.0f} W ; Ps = {P_s:.0f} W ; tapis : {v:.2f} m/s".replace(".", ","))
-print(f"fréquences : {N_s / 60:.2f} Hz, {N_e / 60:.1f} Hz, engrènement {N_e / 60 * Z_e:.1f} Hz".replace(".", ","))
+SPEED_IN = 1450         # rpm
+TORQUE_IN = 4           # N·m
+TEETH_PINION, TEETH_WHEEL = 17, 68
+EFFICIENCY = 0.95
+DRUM_DIAMETER = 0.200   # m
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+ratio = TEETH_WHEEL / TEETH_PINION
+speed_out = SPEED_IN / ratio
+torque_out = EFFICIENCY * ratio * TORQUE_IN
+power_in = TORQUE_IN * 2 * pi * SPEED_IN / 60
+power_out = torque_out * 2 * pi * speed_out / 60
+belt_speed = pi * DRUM_DIAMETER * speed_out / 60
+f_in, f_out = SPEED_IN / 60, speed_out / 60
+print(f"i = {fr(ratio, 0)} ; Ns = {fr(speed_out)} tr/min")
+print(f"Cs = {fr(torque_out)} N·m ; tapis : {fr(belt_speed, 2)} m/s")
+print(f"Pe = {fr(power_in, 0)} W ; Ps = {fr(power_out, 0)} W")
+print(f"rotation : {fr(f_out, 2)} Hz et {fr(f_in)} Hz")
+print(f"engrènement : {fr(f_in * TEETH_PINION)} Hz")
 ```
 
 ![Le spectre attendu du réducteur : trois raies, à ≈ 6,04 Hz (arbre de sortie), ≈ 24,2 Hz (arbre moteur) et ≈ 410,8 Hz (engrènement)](img/transmissions-graphe-ex1.svg)
@@ -706,7 +767,7 @@ print(f"fréquences : {N_s / 60:.2f} Hz, {N_e / 60:.1f} Hz, engrènement {N_e / 
 
 **Difficulté : 3/5**
 
-Le profil d'une poignée est une courbe de Bézier cubique de points de contrôle $P_0(0;0)$, $P_1(20;0)$, $P_2(20;30)$ et $P_3(50;30)$, en mm.
+Le profil d'une poignée est une courbe de Bézier cubique de points de contrôle $P_0(0 \,; 0)$, $P_1(20 \,; 0)$, $P_2(20 \,; 30)$ et $P_3(50 \,; 30)$, en mm.
 
 1. Calculer le point de la courbe pour $t = 0{,}5$.
 2. Calculer le point pour $t = 0{,}25$.
@@ -720,7 +781,7 @@ Le profil d'une poignée est une courbe de Bézier cubique de points de contrôl
 
    $$y = \tfrac{3}{8} \times 30 + \tfrac{1}{8} \times 30 = 11{,}25 + 3{,}75 = 15$$
 
-   Le point est $(21{,}25 ; 15)$.
+   Le point est $(21{,}25 \,; 15)$.
 
 2. **En $t = 0{,}25$.** Les poids valent $0{,}75^3 = \frac{27}{64}$, $3 \times 0{,}75^2 \times 0{,}25 = \frac{27}{64}$, $3 \times 0{,}75 \times 0{,}25^2 = \frac{9}{64}$ et $0{,}25^3 = \frac{1}{64}$ :
 
@@ -732,7 +793,7 @@ Le profil d'une poignée est une courbe de Bézier cubique de points de contrôl
 
    $$\frac{27 + 27 + 9 + 1}{64} = 1 \;✓$$
 
-3. **Directions de départ et d'arrivée.** La courbe part de $P_0$ en direction de $P_1$, donc **horizontalement** (vers la droite), et arrive en $P_3$ en venant de $P_2$, donc horizontalement aussi. Les points $P_1$ et $P_2$ fixent les tangentes aux extrémités : c'est ainsi qu'on raccorde deux morceaux de profil sans cassure en CAO.
+3. **Directions de départ et d'arrivée.** La courbe part de $P_0$ vers $P_1$, donc **horizontalement**, vers la droite. Elle arrive en $P_3$ en venant de $P_2$, donc horizontalement aussi. Les points $P_1$ et $P_2$ fixent les tangentes aux extrémités : c'est ainsi qu'on raccorde deux morceaux de profil sans cassure en CAO.
 
 ::: demonstration
 
@@ -798,7 +859,7 @@ for t in (0.5, 0.25):
 
 **Sur le graphe.**
 
-- **Courbe.** Tracée à partir de $B(t)$, pour $0 \leq t \leq 1$ : elle reste dans l'enveloppe convexe des quatre points de contrôle, ne passe ni par $P_1$ ni par $P_2$, mais est tirée vers eux.
+- **Courbe.** Elle est tracée à partir de $B(t)$, pour $0 \leq t \leq 1$. Elle est tirée vers $P_1$ et $P_2$, sans passer par eux.
 - **Points calculés.** $B(0{,}25) \approx (12{,}03 \,; 4{,}69)$ et $B(0{,}5) = (21{,}25 \,; 15)$ sont sur la courbe.
 - **Interprétation.** Les tangentes en $P_0$ et en $P_3$ sont horizontales, comme le prévoient $B'(0) = 3\,\overrightarrow{P_0P_1}$ et $B'(1) = 3\,\overrightarrow{P_2P_3}$.
 
@@ -844,7 +905,7 @@ $$P_e = 10 \times \frac{2\pi \times 1\,440}{60} \approx 1\,508 \text{ W} \qquad 
 
 Contrôle : $0{,}97^2 = 0{,}9409$ et $0{,}9409 \times 1\,508 \approx 1\,419$ W. La perte vaut $1\,508 - 1\,419 = 89$ W.
 
-**Conclusion.** $i = 12$ ; l'arbre intermédiaire tourne à 360 tr/min avec 38,8 N·m, la sortie à 120 tr/min avec environ 112,9 N·m ; le réducteur perd environ 89 W.
+**Conclusion.** $i = 12$. L'arbre intermédiaire tourne à 360 tr/min avec 38,8 N·m, la sortie à 120 tr/min avec environ 112,9 N·m. Le réducteur perd environ 89 W.
 
 :::
 
@@ -870,10 +931,12 @@ for pinion, wheel in STAGES:
     total_ratio *= ratio
     speed = speed / ratio
     torque = EFFICIENCY * ratio * torque
-    print(f"étage {pinion} → {wheel} : i = {fr(ratio, 0)}, {fr(speed, 0)} tr/min, {fr(torque)} N·m")
+    print(f"étage {pinion} → {wheel} : i = {fr(ratio, 0)}")
+    print(f"  arbre : {fr(speed, 0)} tr/min, {fr(torque)} N·m")
 p_in = power(TORQUE_IN, SPEED_IN)
 p_out = power(torque, speed)
-print(f"i = {fr(total_ratio, 0)} ; Pe ≈ {fr(p_in, 0)} W ; Ps ≈ {fr(p_out, 0)} W ; perte ≈ {fr(p_in - p_out, 0)} W")
+print(f"i = {fr(total_ratio, 0)} ; perte ≈ {fr(p_in - p_out, 0)} W")
+print(f"Pe ≈ {fr(p_in, 0)} W ; Ps ≈ {fr(p_out, 0)} W")
 ```
 
 ![Exercice 4 : réducteur à deux étages (schéma) ; moteur 1 440 tr/min et 10 N·m ; étage 1 : 17 dents → 68 dents (i₁ = 68 / 17 = 4), arbre intermédiaire à 360 tr/min et ≈ 38,8 N·m ; étage 2 : 20 dents → 60 dents (i₂ = 60 / 20 = 3) ; sortie à 120 tr/min et ≈ 112,9 N·m ; η = 0,97² = 0,9409 ; Pe ≈ 1 508 W, Ps ≈ 1 419 W](img/transmissions-train-12.svg)
@@ -890,13 +953,13 @@ print(f"i = {fr(total_ratio, 0)} ; Pe ≈ {fr(p_in, 0)} W ; Ps ≈ {fr(p_out, 0)
 
 **Énoncé.** Deux moteurs voisins sont fixés sur le même bâti. L'un tourne à 1 480 tr/min, l'autre à 1 500 tr/min. Chacun fait vibrer le bâti avec une amplitude de 1 µm, à sa fréquence de rotation.
 
-Le technicien entend un bruit qui gonfle puis s'éteint, régulièrement. On modélise la vibration du bâti, en µm, par $x(t) = \sin(2\pi f_1 t) + \sin(2\pi f_2 t)$. On rappelle la formule d'addition :
+Le technicien entend un bruit qui gonfle puis s'éteint, régulièrement. On modélise la vibration du bâti, en µm, par $x(t) = \sin(2\pi f_1 t) + \sin(2\pi f_2 t)$. On rappelle la formule qui change une somme de deux sinus en produit :
 
 $$\sin p + \sin q = 2 \sin\left(\frac{p + q}{2}\right) \cos\left(\frac{p - q}{2}\right)$$
 
 1. Calculer les fréquences $f_1$ et $f_2$ des deux moteurs, en hertz.
 2. Avec cette formule, écrire $x(t)$ sous forme d'un produit.
-3. En déduire l'amplitude maximale de la vibration et la durée entre deux silences.
+3. En déduire l'amplitude maximale de la vibration et la durée entre deux silences, les instants où la vibration s'éteint.
 4. Ce bruit signale-t-il un défaut ?
 
 **Solution**
@@ -974,11 +1037,13 @@ def fr(value, digits=2):
 f_1, f_2 = SPEED_1 / 60, SPEED_2 / 60
 beat = f_2 - f_1
 print(f"f1 ≈ {fr(f_1)} Hz ; f2 = {fr(f_2)} Hz ; battement ≈ {fr(beat, 3)} Hz")
-print(f"silence toutes les {fr(1 / beat, 1)} s ; amplitude maximale {fr(2 * AMPLITUDE, 0)} µm")
+print(f"silence toutes les {fr(1 / beat, 1)} s")
+print(f"amplitude maximale : {fr(2 * AMPLITUDE, 0)} µm")
 t = 0.37  # s, any instant
 total = AMPLITUDE * (sin(2 * pi * f_1 * t) + sin(2 * pi * f_2 * t))
 product = 2 * AMPLITUDE * cos(pi * beat * t) * sin(pi * (f_1 + f_2) * t)
-print(f"somme et produit égaux à t = {fr(t)} s : {'oui' if abs(total - product) < 1e-12 else 'non'}")
+verdict = "oui" if abs(total - product) < 1e-12 else "non"
+print(f"somme et produit égaux à t = {fr(t)} s : {verdict}")
 ```
 
 ![Exercice 5 : vibration x(t) du bâti, en µm, sur 6 s ; l'enveloppe orange monte à 2 µm puis s'annule à t = 1,5 s et 4,5 s ; 3 s entre deux silences : c'est un battement](img/transmissions-battement.svg)
@@ -1029,9 +1094,9 @@ print(f"somme et produit égaux à t = {fr(t)} s : {'oui' if abs(total - product
 
    Ce qu'il faut surveiller :
 
-   - **Amplitude du pic.** S'il grandit à conditions de coupe égales, une dent s'use ou s'ébrèche, ou la fraise a du faux-rond.
+   - **Amplitude du pic.** S'il grandit à conditions de coupe égales, une dent s'use ou s'ébrèche, ou la fraise a du faux-rond (elle tourne un peu décentrée).
    - **Broche à vide.** Si le pic reste sans usinage, il ne vient pas de la coupe : chercher un défaut répété 5 fois sur l'arbre.
-   - **Comparaison.** Un balourd donne surtout une raie à $1 \times f_{\text{rot}} = 100$ Hz, un désalignement à $2 \times f_{\text{rot}} = 200$ Hz.
+   - **Comparaison.** Un balourd, une masse mal répartie autour de l'axe, donne surtout une raie à $1 \times f_{\text{rot}} = 100$ Hz, un désalignement à $2 \times f_{\text{rot}} = 200$ Hz.
 
    Pour voir l'effet sur le signal, on prend un modèle simple, en unités arbitraires : une vibration de rotation d'amplitude 1 et une vibration de passage des dents d'amplitude 0,4,
 
@@ -1077,32 +1142,38 @@ $$90 \times \frac{100}{3} = 3000 \text{ Hz}$$
 
 $$5 \times 100 = 500 \text{ Hz}$$
 
-**Étape 5, la comparaison.** Le pic mesuré, 500 Hz, est la fréquence de passage des dents de la fraise. Il est loin de 3 000 Hz, la fréquence d'engrènement.
+**Étape 5, la comparaison.** Le pic mesuré, 500 Hz, est la fréquence de passage des dents de la fraise. Il est loin de 3000 Hz, la fréquence d'engrènement.
 
-**Conclusion.** Le pic à 500 Hz est la fréquence de passage des dents de la fraise : il est normal pendant la coupe, et c'est son amplitude qu'il faut suivre dans le temps.
+**Conclusion.** Le pic à 500 Hz est la fréquence de passage des dents de la fraise. Il est normal pendant la coupe. C'est son amplitude qu'il faut suivre dans le temps.
 
 :::
 
 ```python run
-N, Z_p, Z_r, z = 6000, 30, 90, 5
-f_pic = 500  # measured peak, in Hz
-f_rot = N / 60
-f_eng = Z_p * f_rot
-f_roue = f_rot * Z_p / Z_r
-f_dents = z * f_rot
-print(f"rotation {f_rot:.0f} Hz ; engrènement {f_eng:.0f} Hz (côté roue : {Z_r * f_roue:.0f} Hz)")
-print(f"passage des dents : {f_dents:.0f} Hz ; le pic de {f_pic} Hz vaut {f_pic / f_rot:.0f} × la rotation")
+SPEED = 6000        # rpm
+TEETH_PINION, TEETH_WHEEL = 30, 90
+CUTTER_TEETH = 5
+PEAK = 500          # measured, in Hz
+
+f_rotation = SPEED / 60
+f_wheel = f_rotation * TEETH_PINION / TEETH_WHEEL
+f_mesh = TEETH_PINION * f_rotation
+f_cutter = CUTTER_TEETH * f_rotation
+print(f"rotation : {f_rotation:.0f} Hz")
+print(f"engrènement, côté pignon : {f_mesh:.0f} Hz")
+print(f"engrènement, côté roue : {TEETH_WHEEL * f_wheel:.0f} Hz")
+print(f"passage des dents de la fraise : {f_cutter:.0f} Hz")
+print(f"pic / rotation = {PEAK / f_rotation:.0f}")
 ```
 
 ![1. Le signal x(t) = sin(2π·100 t) + 0,4 sin(2π·500 t) sur 20 ms, soit deux tours de broche : une grande ondulation par tour, avec 5 petites bosses par tour. 2. Le spectre : une raie à 100 Hz (hauteur 1), une raie à 500 Hz (hauteur 0,4), et la position de l'engrènement à 3000 Hz, sans raie](img/transmissions-graphe-ex3.svg)
 
 **Sur le graphe.**
 
-- **Panneau 1.** Le signal tracé à partir de sa formule : la grande ondulation dure $T = 1/100 = 10$ ms, un tour de broche ; par-dessus, **5 petites bosses par tour**, la composante à $5 \times 100 = 500$ Hz, une bosse par dent.
+- **Panneau 1.** La grande ondulation dure un tour de broche, $T = 1/100$ s, soit 10 ms. Par-dessus, on compte **5 petites bosses par tour**, une par dent : c'est la vibration à 500 Hz.
 - **Panneau 2.** Le spectre décompose le signal en deux sinusoïdes : une raie de hauteur 1 à 100 Hz et une de hauteur 0,4 à 500 Hz.
 - **Interprétation.** Sur un signal réel, l'œil ne sépare pas les bosses ; le spectre les range proprement, d'où son usage en maintenance.
 
-**En maintenance, on ne lit pas un pic de vibration seul : on le divise par la fréquence de rotation, et le multiple obtenu désigne la pièce qui vibre.**
+**Décision : on continue l'usinage et on suit la hauteur du pic. En maintenance, on divise un pic par la fréquence de rotation ; le nombre obtenu aide à trouver la pièce qui vibre.**
 
 ## Exercice 7 — Isoler un ventilateur qui fait trembler l'atelier (exercice pivot : maintenance)
 
@@ -1112,7 +1183,7 @@ print(f"passage des dents : {f_dents:.0f} Hz ; le pic de {f_pic} Hz vaut {f_pic 
 
 L'ensemble pèse 120 kg et repose sur quatre plots élastiques, de raideur totale $k = 1{,}2 \times 10^6$ N/m.
 
-Depuis le changement de ventilateur, le sol de l'atelier tremble. Le balourd du ventilateur secoue le châssis à la fréquence de rotation du ventilateur. On modélise le châssis par une masse $m$ sur un ressort $k$, sans amortissement. La part de la secousse transmise au sol est le **facteur d'amplification** :
+Depuis le changement de ventilateur, le sol de l'atelier tremble. Le balourd du ventilateur secoue le châssis à la fréquence de rotation du ventilateur. On modélise le châssis par une masse $m$ sur un ressort $k$, sans amortissement. La force transmise au sol est celle de la secousse multipliée par le **facteur d'amplification**, qu'on admet :
 
 $$T = \frac{1}{|1 - r^2|} \qquad \text{avec } r = \frac{f}{f_0}$$
 
@@ -1120,9 +1191,9 @@ Ici $f$ est la fréquence de la secousse et $f_0$ la fréquence propre du châss
 
 ![Exercice 7, le groupe moto-ventilateur (schéma) : moteur à 1 450 tr/min, poulie motrice Ø 100, courroie, poulie du ventilateur Ø 160, soit 906,25 tr/min et ≈ 15,10 Hz ; châssis : 120 kg, posé sur quatre plots élastiques (plots : raideur totale k)](img/transmissions-ventilateur.svg)
 
-**Rappel.** Les [équations différentielles](../fil-1-linearite/equations-differentielles.md) du second ordre : pour $a\,y'' + c\,y = 0$, on cherche $y = e^{rt}$, et $r$ doit vérifier l'équation caractéristique $a\,r^2 + c = 0$.
+**Rappel.** Les [équations différentielles](../fil-1-linearite/equations-differentielles.md) du second ordre : pour $a\,y'' + c\,y = 0$, on cherche $y = e^{st}$, et $s$ doit vérifier l'équation caractéristique $a\,s^2 + c = 0$.
 
-**Rappel.** Les [polynômes à racines complexes](polynomes-racines-complexes.md) : $r^2 = -\omega^2$, avec $\omega > 0$, a deux racines complexes conjuguées, $r = \pm i\omega$ ; les solutions réelles s'écrivent alors $A\cos(\omega t) + B\sin(\omega t)$.
+**Rappel.** Les [polynômes à racines complexes](polynomes-racines-complexes.md) : $s^2 = -\omega^2$, avec $\omega > 0$, a deux racines complexes conjuguées, $s = \pm i\omega$ ; les solutions réelles s'écrivent alors $A\cos(\omega t) + B\sin(\omega t)$.
 
 1. Calculer la vitesse du ventilateur, puis les fréquences de rotation du moteur et du ventilateur, en hertz.
 2. Le mouvement libre du châssis vérifie $m\,x'' + k\,x = 0$. Résoudre l'équation caractéristique et en déduire la pulsation propre $\omega_0$ et la fréquence propre $f_0$.
@@ -1133,7 +1204,7 @@ Ici $f$ est la fréquence de la secousse et $f_0$ la fréquence propre du châss
 **Solution**
 
 1. **Fréquences.** Le ventilateur tourne à $1\,450 \times 100 / 160 = 906{,}25$ tr/min. Le moteur tourne à $1\,450 / 60 \approx 24{,}17$ Hz, le ventilateur à $906{,}25 / 60 \approx 15{,}10$ Hz.
-2. **Fréquence propre.** $m\,r^2 + k = 0$ donne $r = \pm i\,\omega_0$, avec $\omega_0 = \sqrt{k / m} = 100$ rad/s, d'où $f_0 \approx 15{,}92$ Hz.
+2. **Fréquence propre.** $m\,s^2 + k = 0$ donne $s = \pm i\,\omega_0$, avec $\omega_0 = \sqrt{k / m} = 100$ rad/s, d'où $f_0 \approx 15{,}92$ Hz.
 3. **Amplification.** Pour le ventilateur, $r \approx 0{,}949$ et $T \approx 10{,}06$ : la secousse arrive au sol multipliée par 10, car le ventilateur tourne presque à la fréquence propre. Pour le moteur, $r \approx 1{,}518$ et $T \approx 0{,}77$.
 4. **Raideur maximale.** La fréquence la plus basse, celle du ventilateur, impose $f_0 \leq 15{,}10 / \sqrt{2} \approx 10{,}68$ Hz, soit $k \leq 540\,387$ N/m, environ 540 kN/m.
 5. **Plots proposés.** Quatre plots de 125 000 N/m donnent $k = 500\,000$ N/m, sous la limite. Alors $f_0 \approx 10{,}27$ Hz ; pour le ventilateur, $r \approx 1{,}470$ et $T \approx 0{,}86$ ; pour le moteur, $r \approx 2{,}352$ et $T \approx 0{,}22$.
@@ -1179,7 +1250,7 @@ $$f_m = \frac{N_m}{60} \qquad f_v = \frac{N_v}{60}$$
 **Étape 3, la raideur maximale.**
 
 :::: calcul La condition d'isolation
-- [3] On isole une machine quand $T < 1$, donc quand $r^2 - 1 > 1$ :
+- [3] On isole une machine quand $T < 1$, donc quand $|1 - r^2| > 1$. Comme $1 - r^2$ ne dépasse jamais 1, il faut $r^2 - 1 > 1$ :
 
   $$r > \sqrt{2}$$
 
@@ -1214,9 +1285,9 @@ $$\frac{1}{|1 - 0{,}949^2|} \approx 10{,}06$$
 
 Pour le moteur, le quotient vaut environ 1,518 et le facteur 0,77. Le ventilateur excite le châssis presque à sa fréquence propre : c'est une quasi-résonance.
 
-**Étape 6, la raideur en nombres.** La fréquence propre doit rester sous $15{,}10 / \sqrt{2} \approx 10{,}68$ Hz :
+**Étape 6, la raideur en nombres.** La fréquence propre doit rester sous $15{,}10 / \sqrt{2} \approx 10{,}68$ Hz. Pour éviter les erreurs d'arrondi, on garde $f_v = 906{,}25 / 60$ :
 
-$$120 \times (2\pi \times 10{,}68)^2 \approx 540\,387 \text{ N/m}$$
+$$120 \times \left(\frac{2\pi \times 906{,}25}{60\sqrt{2}}\right)^2 \approx 540\,387 \text{ N/m}$$
 
 Quatre plots en parallèle additionnent leurs raideurs : $4 \times 125\,000 = 500\,000$ N/m, sous la limite. La nouvelle pulsation propre :
 
@@ -1251,12 +1322,16 @@ def amplification(f, f_0):
 
 speed_fan = SPEED_MOTOR * PULLEY_MOTOR / PULLEY_FAN
 f_motor, f_fan = SPEED_MOTOR / 60, speed_fan / 60
-print(f"ventilateur : {fr(speed_fan)} tr/min ; moteur {fr(f_motor)} Hz, ventilateur {fr(f_fan)} Hz")
-for name, k in (("plots actuels", STIFFNESS_NOW), ("plots proposés", STIFFNESS_NEW)):
+print(f"ventilateur : {fr(speed_fan)} tr/min, {fr(f_fan)} Hz")
+print(f"moteur : {fr(f_motor)} Hz")
+mounts = {"plots actuels": STIFFNESS_NOW, "plots proposés": STIFFNESS_NEW}
+for name, k in mounts.items():
     f_0 = natural_frequency(k)
-    t_fan, t_motor = amplification(f_fan, f_0), amplification(f_motor, f_0)
-    isolated = t_fan < 1 and t_motor < 1
-    print(f"{name} : f0 ≈ {fr(f_0)} Hz ; T ventilateur ≈ {fr(t_fan)} ; T moteur ≈ {fr(t_motor)} ; isolation : {'oui' if isolated else 'non'}")
+    t_fan = amplification(f_fan, f_0)
+    t_motor = amplification(f_motor, f_0)
+    verdict = "oui" if t_fan < 1 and t_motor < 1 else "non"
+    print(f"{name} : f0 ≈ {fr(f_0)} Hz ; isolation : {verdict}")
+    print(f"  T ventilateur ≈ {fr(t_fan)} ; T moteur ≈ {fr(t_motor)}")
 k_max = MASS * (2 * pi * f_fan / sqrt(2)) ** 2
 print(f"raideur maximale ≈ {fr(k_max, 0)} N/m")
 ```
@@ -1268,11 +1343,32 @@ print(f"raideur maximale ≈ {fr(k_max, 0)} N/m")
 - **Courbe bleue.** Le facteur $T$, tracé à partir de sa formule : il vaut 1 au repos, explose à la résonance $r = 1$, puis passe sous 1 après $r = \sqrt{2}$.
 - **Point rouge.** Les plots actuels : le ventilateur est à $r \approx 0{,}949$, sur le flanc de la résonance, avec $T \approx 10{,}06$.
 - **Points verts.** Les plots proposés : le ventilateur ($T \approx 0{,}86$) et le moteur ($T \approx 0{,}22$) sont dans la zone verte.
+- **Limite.** Au démarrage, le ventilateur passe un court instant par la nouvelle résonance, à 10,27 Hz. Le modèle, sans amortissement, ne calcule pas cette secousse.
 - **Interprétation.** Des plots plus souples font baisser la fréquence propre loin sous les fréquences des machines : le châssis ne suit plus la secousse.
 
-**Décision : on remplace les plots par quatre plots de 125 000 N/m, soit 500 kN/m au total, sous la limite de 540 kN/m ; la secousse du ventilateur transmise au sol passe d'environ 10 fois à 0,86 fois sa valeur.**
+**Décision : on pose quatre plots de 125 000 N/m, soit 500 kN/m au total, sous la limite de 540 kN/m. Le sol reçoit alors 0,86 fois la secousse du ventilateur, au lieu d'environ 10 fois.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Un pignon de 20 dents mène une roue de 50 dents. Quel est le rapport de réduction ?
+2. Deux étages divisent la vitesse par 2, puis par 5. Le moteur tourne à 1500 tr/min. À quelle vitesse tourne la sortie ?
+3. Un arbre tourne à 3000 tr/min et porte un pignon de 20 dents. Quelle est la fréquence d'engrènement ?
+4. Une courbe de Bézier a quatre points de contrôle, $P_0$, $P_1$, $P_2$ et $P_3$. Par lesquels passe-t-elle à coup sûr ?
+5. Cette question vient du cours sur les radians. Un point situé à 10 cm de l'axe tourne à 20 rad/s. Quelle est sa vitesse, en m/s ?
+
+**Solution**
+
+1. **2,5.** On divise 50 par 20 : la roue menée sur la roue menante. À revoir : [Rapport de réduction d'un engrenage](#rapport-de-reduction-d-un-engrenage).
+2. **150 tr/min.** Les rapports se multiplient : 2 fois 5 donne 10. À revoir : [Train d'engrenages, couple et puissance](#train-d-engrenages-couple-et-puissance).
+3. **1000 Hz.** L'arbre fait 50 tours par seconde, avec 20 dents par tour. À revoir : [Vibration d'un élément tournant](#vibration-d-un-element-tournant).
+4. **Le premier et le dernier.** Les deux autres attirent la courbe. À revoir : [Courbe de Bézier cubique](#courbe-de-bezier-cubique).
+5. **2 m/s.** On multiplie le rayon, 0,1 m, par 20 rad/s. À revoir : [Radians et cercle trigonométrique](radians-cercle-trigo.md).
+
+## L'essentiel
 
 - Un engrenage est une poulie qui ne glisse pas ; on compte les dents :
   - $\boldsymbol{i = \dfrac{N_e}{N_s} = \dfrac{Z_s}{Z_e}}$
@@ -1285,34 +1381,37 @@ print(f"raideur maximale ≈ {fr(k_max, 0)} N/m")
   - $\boldsymbol{f_{\text{eng}} = \dfrac{N \times Z}{60}}$
 - Une courbe de Bézier est une moyenne pondérée de ses points de contrôle :
   - $\boldsymbol{B(t) = (1-t)^3 P_0 + 3(1-t)^2 t\,P_1 + 3(1-t)\,t^2 P_2 + t^3 P_3}$
-- Image mentale : la roue qui a le plus de dents tourne le plus lentement ; un pic de vibration divisé par la fréquence de rotation désigne la pièce qui vibre.
-- En GMP : réducteurs, motoréducteurs de convoyeurs, maintenance vibratoire, profils en CAO.
+- À quoi cela sert : choisir un réducteur, surveiller une machine, dessiner une forme lisse.
+- Image mentale : la grande roue d'un engrenage tourne lentement ; chaque dent qui passe donne une petite secousse.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer un rapport de réduction | $i = Z_s / Z_e$ | Exemple travaillé, exercice 1 |
-| Calculer un entraxe | $a = (d_e + d_s)/2$, avec $d = m\,Z$ | Exercice 1 |
-| Calculer un train d'engrenages | $i = i_1 \times i_2$ | Exemple travaillé, exercice 4 |
-| Calculer un couple de sortie | $C_s = \eta \, i \, C_e$, vérifier par $P = C\omega$ | Exemple travaillé, exercices 2 et 4 |
-| Vitesse d'un tapis sur tambour | $v = \pi d N / 60$ | Exercice 2 |
-| Prévoir les raies d'un spectre | $f_{\text{rot}} = N/60$, $f_{\text{eng}} = NZ/60$ | Exercices 2 et 6 |
-| Identifier l'origine d'un pic | pic / $f_{\text{rot}}$ = nombre d'événements par tour | Exercice 6 |
-| Reconnaître un battement | $\sin p + \sin q$ en produit, silence toutes les $1/(f_2 - f_1)$ | Exercice 5 |
-| Isoler une machine sur plots | $f_0 = \sqrt{k/m}/(2\pi)$, isolation si $f/f_0 > \sqrt{2}$ | Exercice 7 |
+| Calculer un rapport de réduction | dents de la roue menée / dents de la roue menante | Exemple travaillé, exercice 1 |
+| Calculer un entraxe | demi-somme des diamètres primitifs, avec diamètre = module × nombre de dents | Exercice 1 |
+| Calculer un train d'engrenages | multiplier les rapports, multiplier aussi les rendements | Exemple travaillé, exercice 4 |
+| Calculer un couple de sortie | couple d'entrée × rapport × rendement ; vérifier avec la puissance $P = C\,\omega$ | Exemple travaillé, exercices 2 et 4 |
+| Vitesse d'un tapis sur tambour | $v = \pi d N / 60$, diamètre $d$ en m, $N$ en tr/min | Exercice 2 |
+| Prévoir les raies d'un spectre | tours par seconde : $N/60$ ; dents par seconde : $NZ/60$ | Exercices 2 et 6 |
+| Identifier l'origine d'un pic | fréquence du pic / fréquence de rotation = nombre d'événements par tour | Exercice 6 |
+| Reconnaître un battement | deux fréquences proches ; un silence toutes les $1/(f_2 - f_1)$ secondes | Exercice 5 |
+| Isoler une machine sur plots | fréquence propre $f_0 = \sqrt{k/m}/(2\pi)$ ; isolation si la secousse a une fréquence supérieure à $\sqrt{2}\,f_0$ | Exercice 7 |
 | Calculer un point d'une courbe de Bézier | poids $(1-t)^3$, $3(1-t)^2t$, $3(1-t)t^2$, $t^3$ | Exercice 3 |
 
 # Ressources et liens
 
 ## Sources du cours
 
-- [*Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais)](https://stuff.mit.edu/afs/athena/course/2/2.151/www/Handouts/TwoPorts.pdf) : preuves « Le rapport des vitesses et le nombre de dents », « Rapports multipliés, couple augmenté ».
+- [D. Rowell, *Linear Graph Modeling: Two-Port Energy Transducing Elements*, département de génie mécanique, MIT (en anglais)](https://web.mit.edu/2.151/www/Handouts/TwoPorts.pdf) : preuves « Le rapport des vitesses et le nombre de dents », « Rapports multipliés, couple augmenté ».
 - [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7](https://exo7.emath.fr/cours/ch_complexes.pdf) : preuve « De la rotation à la sinusoïde et aux fréquences ».
 - [Daniel Perrin, *Les courbes de Bézier*, université Paris-Saclay](https://www.imo.universite-paris-saclay.fr/~perrin/CAPES/geometrie/BezierDP.pdf) : preuve « Les extrémités et les tangentes de la courbe ».
 
 ## Vidéos et liens
 
+- [Vidéo — Exo7 (MathGame) : Courbes de Bézier](https://www.youtube.com/watch?v=d9JvCZ_PFfM) ; le [cours écrit](https://exo7math.github.io/mathgame-exo7/approx/approx.pdf) refait la preuve des tangentes.
+- [Vidéo — Yvan Monka : Déterminer l'expression de fonctions t ↦ A cos(ωt + φ) et t ↦ A sin(ωt + φ)](https://www.youtube.com/watch?v=I0Gp7zTPj14)
+- [Vidéo — MIT OpenCourseWare (en anglais) : Vibration Isolation](https://www.youtube.com/watch?v=f1pxiNDTyHc), pour prolonger l'exercice 7.
 - [YouTube — engrenages et rapport de réduction, cours et exemples](https://www.youtube.com/results?search_query=engrenage+rapport+de+r%C3%A9duction+train+d%27engrenages)
 - [YouTube — analyse vibratoire, spectre et défauts des machines tournantes](https://www.youtube.com/results?search_query=analyse+vibratoire+spectre+machines+tournantes)
 - [YouTube — courbes de Bézier, construction de de Casteljau](https://www.youtube.com/results?search_query=courbe+de+b%C3%A9zier+de+casteljau)

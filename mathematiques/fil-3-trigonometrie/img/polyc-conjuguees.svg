@@ -19,7 +19,7 @@
 <line x1="175.0" y1="227.0" x2="175.0" y2="233.0" stroke="#1f2937" stroke-width="1"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="175.0" y="246.0" font-size="12" fill="#374151" text-anchor="middle">−1</text>
 <line x1="275.0" y1="227.0" x2="275.0" y2="233.0" stroke="#1f2937" stroke-width="1"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="275.0" y="246.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="265" y="246.0" font-size="12" fill="#374151" text-anchor="middle">1</text>
 <line x1="325.0" y1="227.0" x2="325.0" y2="233.0" stroke="#1f2937" stroke-width="1"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="325.0" y="246.0" font-size="12" fill="#374151" text-anchor="middle">2</text>
 <line x1="222.0" y1="330.0" x2="228.0" y2="330.0" stroke="#1f2937" stroke-width="1"/>

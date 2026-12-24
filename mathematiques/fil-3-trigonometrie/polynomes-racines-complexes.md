@@ -5,17 +5,34 @@ niveau: intermediaire
 classe: Terminale
 filiere: [lycée]
 tags: [terminale, polynômes, racines complexes, factorisation par z − a, racines conjuguées, racines n-ièmes de l'unité, vibrations]
+metiers: [Conception mécanique et calcul, Automatisme]
 ordre: 5
-resume: Un polynôme qui s'annule en a se factorise par z − a ; il a au plus autant de racines que son degré ; à coefficients réels, ses racines non réelles vont par paires conjuguées. On résout les équations de degré 3 et zⁿ = 1, jusqu'aux racines de l'équation caractéristique d'une pompe sur plots élastiques.
+resume: Une équation de degré 3 ou plus se résout quand on connaît une de ses solutions : on factorise, et il reste une équation plus simple. Avec les nombres complexes, on trouve aussi les solutions qui ne se voient pas sur une courbe. Elles servent à placer des trous sur un cercle et à savoir si une vibration s'éteint.
 ---
 
 > **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [Nombres complexes](nombres-complexes.md) · [Polynômes du second degré](../fil-1-linearite/polynomes-second-degre.md) (fil 1) · **Sert à** : [Transmissions, engrenages et vibrations](transmissions-engrenages-vibrations.md) (BUT)
 
-> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · Nombres complexes, « Équations polynomiales » : « Solutions complexes d'une équation du second degré à coefficients réels. Factorisation de zⁿ − aⁿ par z − a. Si P est un polynôme et P(a) = 0, factorisation de P par z − a. Un polynôme de degré n admet au plus n racines. » ; capacités attendues : « Résoudre une équation polynomiale de degré 2 à coefficients réels. Résoudre une équation de degré 3 à coefficients réels dont une racine est connue. Factoriser un polynôme dont une racine est connue. » ; démonstrations : « Factorisation de zⁿ − aⁿ par z − a. Factorisation de P(z) par z − a si P(a) = 0. » et « Le nombre de solutions d'une équation polynomiale est inférieur ou égal à son degré. » ; « Nombres complexes : point de vue algébrique » : « Conjugaison. Propriétés algébriques. », démonstration « Conjugué d'un produit, d'un inverse, d'une puissance entière. » ; « Utilisation des nombres complexes en géométrie » : « Racines n-ièmes de l'unité. Description de l'ensemble 𝕌n des racines n-ièmes de l'unité. Représentation géométrique. Cas particuliers : n = 2, 3, 4. » · les formules de Viète, « problème possible » du programme, sont un approfondissement
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · Nombres complexes, « Équations polynomiales » : « Solutions complexes d'une équation du second degré à coefficients réels. Factorisation de zⁿ − aⁿ par z − a. Si P est un polynôme et P(a) = 0, factorisation de P par z − a. Un polynôme de degré n admet au plus n racines. » ; capacités attendues : « Résoudre une équation polynomiale de degré 2 à coefficients réels. Résoudre une équation de degré 3 à coefficients réels dont une racine est connue. Factoriser un polynôme dont une racine est connue. » ; démonstrations : « Factorisation de zⁿ − aⁿ par z − a. Factorisation de P(z) par z − a si P(a) = 0. » et « Le nombre de solutions d'une équation polynomiale est inférieur ou égal à son degré. » ; « Nombres complexes : point de vue algébrique » : « Conjugaison. Propriétés algébriques. », démonstration « Conjugué d'un produit, d'un inverse, d'une puissance entière. » ; « Utilisation des nombres complexes en géométrie » : « Racines n-ièmes de l'unité. Description de l'ensemble 𝕌n des racines n-ièmes de l'unité. Représentation géométrique. Cas particuliers : n = 2, 3, 4. », démonstration « Détermination de l'ensemble 𝕌n. » · les formules de Viète, « problème possible » du programme, sont un approfondissement
+
+**À la fin de ce cours, vous saurez :**
+
+- vérifier qu'un nombre est racine d'un polynôme, puis factoriser (exercices 1 et 2) ;
+- trouver une deuxième racine avec le conjugué (exercices 1, 3 et 5) ;
+- résoudre une équation de degré 3 dont une racine est connue (exercices 3 et 7) ;
+- placer sur un cercle les solutions d'une équation comme $z^3 = 8$ (exercices 2 et 4) ;
+- dire si une vibration s'éteint, en lisant les racines (exercices 5 et 6).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
 ## Le second degré, revu dans ℂ
+
+On plie une plaque de tôle pour en faire un bac de 8 litres. La hauteur $x$ du bac, en centimètres, vérifie une équation avec $x^3$. Un essai montre que 10 convient. Y a-t-il d'autres hauteurs possibles ? Ce cours donne la méthode, et l'exercice 7 la réponse.
 
 <!-- zone-niveau second-degre-dans-c : Seconde → Terminale -->
 ::: niveau Seconde
@@ -40,7 +57,7 @@ Quand $\Delta < 0$, il n'y avait pas de racine réelle. Le cours [Nombres comple
 En première, une racine donne un facteur.
 Par exemple, $-1$ et $3$ donnent $(x + 1)(x - 3)$.
 Quand $\Delta < 0$, il n'y a pas de racine réelle.
-Dans $\mathbb{C}$, il y a 2 racines complexes.
+Dans $\mathbb{C}$, il y a alors 2 racines conjuguées.
 Ce cours va plus loin que le degré 2.
 :::
 
@@ -134,14 +151,18 @@ Une dernière propriété se voit sur tous les dessins de ce cours. Quand les co
 Une dernière propriété se voit sur tous les dessins de ce cours. Quand les coefficients sont **réels**, les racines non réelles vont **par paires conjuguées**, symétriques par rapport à l'axe réel : $1 + i$ et $1 - i$, par exemple.
 :::
 
-> **À retenir** : une racine $a$ donne un facteur $z - a$. Un polynôme de degré $n$ a au plus $n$ racines. À coefficients réels, ses racines non réelles sont conjuguées deux à deux.
+> **À retenir** :
+>
+> - **Une racine, un facteur.** Si $a$ est racine, on peut factoriser par $z - a$.
+> - **Le nombre de racines.** Un polynôme de degré $n$ a au plus $n$ racines.
+> - **Les paires.** Si les coefficients sont réels, les racines non réelles sont conjuguées deux à deux.
 
 ::: facile
 Chaque racine donne un facteur.
 Chaque facteur enlève 1 au degré.
 Donc un polynôme de degré $n$ a au plus $n$ racines.
-Si les coefficients sont réels, les racines complexes vont par 2.
-Chaque racine a sa jumelle de l'autre côté de l'axe horizontal.
+Si les coefficients sont réels, les racines non réelles vont par 2.
+Chacune a sa jumelle de l'autre côté de l'axe horizontal.
 :::
 
 # Les formules
@@ -152,7 +173,11 @@ Vous connaissez déjà $z^2 - a^2 = (z - a)(z + a)$. La même factorisation exis
 
 $$z^n - a^n = (z - a)\left(z^{n-1} + a\,z^{n-2} + a^2 z^{n-3} + \dots + a^{n-2} z + a^{n-1}\right)$$
 
-Le second facteur est une somme de $n$ termes $a^k z^{n-1-k}$, pour $k$ de 0 à $n - 1$. Dans chaque terme, les exposants de $a$ et de $z$ ont pour somme $n - 1$. C'est la première démonstration exigée par le programme.
+- $n$ : l'exposant, un entier au moins égal à 1 ;
+- $z$ et $a$ : deux nombres complexes ;
+- le second facteur : une somme de $n$ termes $a^k z^{n-1-k}$, pour $k$ de 0 à $n - 1$.
+
+Dans chaque terme, les exposants de $a$ et de $z$ ont pour somme $n - 1$. Le programme demande de savoir démontrer cette formule.
 
 ::: demonstration La factorisation de zⁿ − aⁿ
 
@@ -201,10 +226,11 @@ def second_factor(z, a, n):
 tests = [(2 + 1j, 1 - 3j, 3), (0.5 - 2j, 2, 5), (3j, -1 + 1j, 8)]
 for z, a, n in tests:
     gap = abs((z - a) * second_factor(z, a, n) - (z**n - a**n))
-    print(f"n = {n} : écart entre les deux membres = {gap:.0f}")
+    shown = f"{gap:.3f}".replace(".", ",")
+    print(f"n = {n} : écart entre les deux membres = {shown}")
 ```
 
-Le programme affiche un écart nul pour trois choix de $z$, $a$ et $n$ : les deux membres sont égaux.
+Le programme affiche un écart nul, au millième près, pour trois choix de $z$, $a$ et $n$. C'est un contrôle sur trois exemples : la preuve est la démonstration.
 
 **Ce que cela représente.**
 
@@ -223,7 +249,14 @@ Le programme affiche un écart nul pour trois choix de $z$, $a$ et $n$ : les deu
 
 ## La factorisation par z − a d'un polynôme qui s'annule en a
 
-L'identité précédente donne la propriété centrale du cours. Soit $P$ un polynôme de degré $n \ge 1$. **Si $P(a) = 0$, il existe un polynôme $Q$ de degré $n - 1$ tel que $P(z) = (z - a)\,Q(z)$ pour tout complexe $z$.** C'est la seconde démonstration exigée.
+L'identité précédente donne la propriété centrale du cours. Soit $P$ un polynôme de degré $n \ge 1$. **Si $P(a) = 0$, il existe un polynôme $Q$ de degré $n - 1$ tel que, pour tout complexe $z$ :**
+
+$$P(z) = (z - a)\,Q(z)$$
+
+- $a$ : une racine de $P$ ;
+- $Q$ : le **quotient**, qui a le même coefficient dominant que $P$.
+
+Par exemple, $z^3 - 1$ s'annule en 1, et $z^3 - 1 = (z - 1)(z^2 + z + 1)$. Le programme demande aussi de savoir démontrer cette propriété.
 
 ::: demonstration Une racine donne un facteur
 
@@ -258,7 +291,7 @@ L'identité précédente donne la propriété centrale du cours. Soit $P$ un pol
 
 **Étape 2, le degré de $Q$.** Dans $Q(z)$, seul le terme $a_n S_n(z)$ contient $z^{n-1}$, avec le coefficient $a_n$. Les autres termes sont de degré au plus $n - 2$. Or $a_n \neq 0$, donc $Q$ est de degré $n - 1$, de coefficient dominant $a_n$.
 
-**Conclusion.** Si $P$ est de degré $n \ge 1$ et $P(a) = 0$, alors $P(z) = (z - a)\,Q(z)$ pour tout complexe $z$, où $Q$ est un polynôme de degré $n - 1$ qui a le même coefficient dominant que $P$.
+**Conclusion.** Si $P$ est de degré $n \ge 1$ et $P(a) = 0$, alors $P(z) = (z - a)\,Q(z)$ pour tout complexe $z$. Le polynôme $Q$ est de degré $n - 1$ et a le même coefficient dominant que $P$.
 
 **Source.** [Arnaud Bodin, *Polynômes*, Exo7, troisième partie, proposition 7](https://exo7.emath.fr/cours/ch_polynomes.pdf)
 
@@ -277,12 +310,13 @@ q = [1, -2, 2]         # z² − 2z + 2
 print("P(1) =", evaluate(p, 1))
 points = [0, 2, 1j, 3 - 2j]
 gap = max(abs(evaluate(p, z) - (z - 1) * evaluate(q, z)) for z in points)
-print(f"plus grand écart entre P(z) et (z − 1) Q(z) : {gap:.0f}")
+shown = f"{gap:.3f}".replace(".", ",")
+print(f"plus grand écart entre P(z) et (z − 1) Q(z) : {shown}")
 ```
 
-Le programme affiche $P(1) = 0$ et un écart nul : $P(z) = (z - 1)(z^2 - 2z + 2)$ en quatre points.
+Le programme affiche $P(1) = 0$ et un écart nul : les deux écritures de $P$ donnent la même valeur en quatre points.
 
-En pratique, on ne refait pas la démonstration : on trouve $Q$ par **identification des coefficients**. On écrit $Q(z) = z^2 + bz + c$, on développe $(z - a)\,Q(z)$, puis on égale les coefficients à ceux de $P$. Deux polynômes égaux pour tout $z$ ont les mêmes coefficients ; on l'admet ici.
+En pratique, on ne refait pas la démonstration : on trouve $Q$ par **identification des coefficients**. On écrit $Q(z) = z^2 + bz + c$, on développe $(z - a)\,Q(z)$, puis on égale les coefficients à ceux de $P$. Deux polynômes égaux pour tout $z$ ont les mêmes coefficients : le programme l'admet.
 
 **Ce que cela représente.**
 
@@ -337,7 +371,7 @@ Les racines de $P$ sont donc $a$ et les racines de $Q$. Or $Q$ a au plus $k$ rac
 
 **Conclusion.** Par récurrence, pour tout entier $n \ge 1$, un polynôme de degré $n$ a au plus $n$ racines : l'équation $P(z) = 0$ a au plus $n$ solutions.
 
-**Source.** [Programme de mathématiques expertes de terminale générale, Éduscol, 2019, équations polynomiales, seconde démonstration](https://eduscol.education.gouv.fr/sites/default/files/document/spe264annexe1158825pdf-84165.pdf)
+**Source.** [Programme de mathématiques expertes de terminale générale, Éduscol, 2019, équations polynomiales, démonstration sur le nombre de solutions](https://eduscol.education.gouv.fr/sites/default/files/document/spe264annexe1158825pdf-84165.pdf)
 
 :::
 
@@ -356,7 +390,8 @@ cubic = [1, 0, -3, 2]   # z³ − 3z + 2 = (z − 1)²(z + 2)
 print("P(1) =", evaluate(cubic, 1), "; P(−2) =", evaluate(cubic, -2))
 roots_of_8 = [2 * cmath.exp(2j * cmath.pi * k / 3) for k in range(3)]
 worst = max(abs(z**3 - 8) for z in roots_of_8)
-print(f"z³ = 8 pour les 3 racines : plus grand écart {worst:.0f}")
+shown = f"{worst:.3f}".replace(".", ",")
+print(f"z³ = 8 pour les 3 racines : plus grand écart {shown}")
 ```
 
 Le programme vérifie que $1$ et $-2$ annulent $z^3 - 3z + 2$, et que les trois racines du dessin de l'identité vérifient $z^3 = 8$.
@@ -377,7 +412,9 @@ C'est un rappel du cours [Nombres complexes](nombres-complexes.md). Pour $az^2 +
 
 $$z_1 = \frac{-b + i\sqrt{-\Delta}}{2a} \qquad z_2 = \frac{-b - i\sqrt{-\Delta}}{2a}$$
 
-Leur somme et leur produit sont réels, comme en première : $z_1 + z_2 = -\dfrac{b}{a}$ et $z_1 z_2 = |z_1|^2 = \dfrac{c}{a}$.
+Leur somme et leur produit sont réels, et ce sont les mêmes formules qu'en première :
+
+$$z_1 + z_2 = -\frac{b}{a} \qquad z_1 z_2 = |z_1|^2 = \frac{c}{a}$$
 
 **Ce que cela représente.**
 
@@ -387,7 +424,7 @@ Leur somme et leur produit sont réels, comme en première : $z_1 + z_2 = -\dfra
 
   $$z_{1,2} = \frac{2 \pm 2i}{2} = 1 \pm i$$
 
-- **Interprétation.** Leur produit vaut $(1 + i)(1 - i) = 1 + 1 = 2 = \dfrac{c}{a}$ : c'est le carré du module, $|1 + i|^2 = 2$.
+- **Interprétation.** Leur produit vaut $(1 + i)(1 - i) = 1 + 1 = 2$. C'est bien $c / a = 2 / 1$, et c'est le carré du module : $|1 + i|^2 = 2$.
 
 ::: demonstration Les deux racines, leur somme et leur produit
 
@@ -409,7 +446,7 @@ Leur somme et leur produit sont réels, comme en première : $z_1 + z_2 = -\dfra
 
   $$z + \frac{b}{2a} = \pm\frac{i\sqrt{-\Delta}}{2a}$$
 
-- [1] On retire $\dfrac{b}{2a}$ aux deux membres :
+- [1] On retire $b / (2a)$ aux deux membres :
 
   $$z_1 = \frac{-b + i\sqrt{-\Delta}}{2a} \qquad z_2 = \frac{-b - i\sqrt{-\Delta}}{2a}$$
 
@@ -432,7 +469,7 @@ Leur somme et leur produit sont réels, comme en première : $z_1 + z_2 = -\dfra
 
 ::::
 
-**Conclusion.** Les deux racines sont conjuguées ; leur somme vaut $-\dfrac{b}{a}$ et leur produit $\dfrac{c}{a}$, deux réels sans unité.
+**Conclusion.** Les deux racines sont conjuguées ; leur somme vaut $-b / a$ et leur produit $c / a$, deux réels sans unité.
 
 **Source.** [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7, deuxième partie, proposition 4 et corollaire 1](https://exo7.emath.fr/cours/ch_complexes.pdf)
 
@@ -440,7 +477,9 @@ Leur somme et leur produit sont réels, comme en première : $z_1 + z_2 = -\dfra
 
 ## Polynôme à coefficients réels : les racines non réelles sont conjuguées
 
-Le programme de point de vue algébrique démontre que le conjugué d'une somme est la somme des conjugués, et de même pour un produit et une puissance entière. Appliquées à un polynôme, ces règles donnent : **si $P$ est à coefficients réels et si $P(z_0) = 0$, alors $P(\overline{z_0}) = 0$.**
+Le conjugué d'une somme est la somme des conjugués. La même règle vaut pour un produit et pour une puissance entière. Par exemple, $i(1 + i) = -1 + i$ a pour conjugué $-1 - i$, et $-i(1 - i) = -1 - i$ aussi.
+
+Appliquées à un polynôme, ces règles donnent : **si $P$ est à coefficients réels et si $P(z_0) = 0$, alors $P(\overline{z_0}) = 0$.**
 
 ::: demonstration Le conjugué d'une racine est racine
 
@@ -496,8 +535,10 @@ real_p = [1, -2, 6, -2, 5]      # z⁴ − 2z³ + 6z² − 2z + 5
 complex_p = [1, -3j, -2]        # z² − 3iz − 2
 for z in (1j, 1 + 2j):
     image, mirror = evaluate(real_p, z), evaluate(real_p, z.conjugate())
-    print(f"P({fr(z)}) = {abs(image):.0f} ; P({fr(z.conjugate())}) = {abs(mirror):.0f}")
-print(f"z² − 3iz − 2 en i : {fr(evaluate(complex_p, 1j))} ; en −i : {fr(evaluate(complex_p, -1j))}")
+    print(f"P({fr(z)}) = {abs(image):.0f}")
+    print(f"P({fr(z.conjugate())}) = {abs(mirror):.0f}")
+print("z² − 3iz − 2 en i :", fr(evaluate(complex_p, 1j)))
+print("z² − 3iz − 2 en −i :", fr(evaluate(complex_p, -1j)))
 ```
 
 Le programme trouve $0$ en $i$, $-i$, $1 + 2i$ et $1 - 2i$. Pour le polynôme à coefficients non réels, il trouve $0$ en $i$ mais $-6$ en $-i$.
@@ -519,6 +560,10 @@ Le programme trouve $0$ en $i$, $-i$, $1 + 2i$ et $1 - 2i$. Pour le polynôme à
 Les **racines $n$-ièmes de l'unité** sont les solutions de $z^n = 1$ ; leur ensemble se note $\mathbb{U}_n$. Le polynôme $z^n - 1$ est de degré $n$ : il a au plus $n$ racines. La forme exponentielle permet d'en trouver exactement $n$.
 
 $$\mathbb{U}_n = \left\{ e^{\frac{2ik\pi}{n}} \ ;\ k = 0, 1, \dots, n - 1 \right\}$$
+
+- $n$ : le nombre de racines ;
+- $k$ : le numéro de la racine, de 0 à $n - 1$ ;
+- $2k\pi / n$ : l'argument de la racine numéro $k$, en radians.
 
 ::: demonstration Les n solutions de zⁿ = 1
 
@@ -545,7 +590,7 @@ $$\mathbb{U}_n = \left\{ e^{\frac{2ik\pi}{n}} \ ;\ k = 0, 1, \dots, n - 1 \right
 
 ::::
 
-**Étape 2, compter les solutions.** Pour $k = 0, 1, \dots, n - 1$, les arguments $\dfrac{2k\pi}{n}$ sont dans $[0 \,;\, 2\pi[$ et distincts : on obtient $n$ points distincts du cercle. Or $z^n - 1$ a au plus $n$ racines. Il n'y en a donc pas d'autre : changer $k$ de $n$ fait un tour complet.
+**Étape 2, compter les solutions.** Pour $k = 0, 1, \dots, n - 1$, les arguments $2k\pi / n$ sont dans $[0 \,;\, 2\pi[$ et distincts : on obtient $n$ points distincts du cercle. Or $z^n - 1$ a au plus $n$ racines. Il n'y en a donc pas d'autre : changer $k$ de $n$ fait un tour complet.
 
 **Conclusion.** $\mathbb{U}_n$ compte exactement $n$ éléments, les nombres $e^{\frac{2ik\pi}{n}}$ pour $k = 0, 1, \dots, n - 1$, tous de module 1.
 
@@ -568,10 +613,12 @@ def fr_complex(z):
 
 for n in (2, 3, 4):
     roots = [cmath.exp(2j * cmath.pi * k / n) for k in range(n)]
-    shown = " ; ".join(fr_complex(z) for z in roots)
     worst = max(abs(z**n - 1) for z in roots)
-    print(f"n = {n} : {shown} ; écart à 1 : {worst:.0f}")
+    print(f"n = {n} :", " ; ".join(fr_complex(z) for z in roots))
+    print(f"  plus grand écart entre zⁿ et 1 : {fr(worst)}")
 ```
+
+Le programme retrouve les racines du dessin, arrondies au millième : $\sqrt{3} / 2 \approx 0{,}866$.
 
 **Ce que cela représente.**
 
@@ -581,13 +628,13 @@ for n in (2, 3, 4):
   $$e^{\frac{2i\pi}{3}} = \cos\frac{2\pi}{3} + i\sin\frac{2\pi}{3} = -\frac{1}{2} + i\frac{\sqrt{3}}{2}$$
 
 - **Résultat.** $\mathbb{U}_2 = \{1 \,;\, -1\}$, $\mathbb{U}_3 = \left\{1 \,;\, -\frac{1}{2} + i\frac{\sqrt{3}}{2} \,;\, -\frac{1}{2} - i\frac{\sqrt{3}}{2}\right\}$ et $\mathbb{U}_4 = \{1 \,;\, i \,;\, -1 \,;\, -i\}$.
-- **Interprétation.** Les racines sont régulièrement espacées sur le cercle de rayon 1, tous les $\frac{360°}{n}$ : un segment, un triangle équilatéral, un carré.
+- **Interprétation.** Les racines sont régulièrement espacées sur le cercle de rayon 1, tous les $360° / n$ : un segment, un triangle équilatéral, un carré.
 
 ![Les racines n-ièmes de l'unité sur le cercle de rayon 1. 1. n = 2 : 1 et −1. 2. n = 3 : 1, −1/2 + i√3/2 et −1/2 − i√3/2, aux angles 0°, 120° et 240°, triangle équilatéral. 3. n = 4 : 1, i, −1 et −i, carré](img/polyc-unite.svg)
 
 ## Approfondissement : les formules de Viète en degré 3
 
-Le programme les cite comme « problème possible ». Si $P(z) = az^3 + bz^2 + cz + d$ a pour racines $z_1$, $z_2$, $z_3$, une racine double étant écrite deux fois, alors $P(z) = a(z - z_1)(z - z_2)(z - z_3)$. En développant et en identifiant :
+Le programme les cite comme « problème possible ». Si $P(z) = az^3 + bz^2 + cz + d$ a pour racines $z_1$, $z_2$ et $z_3$, alors $P(z) = a(z - z_1)(z - z_2)(z - z_3)$. Une racine double est écrite deux fois. En développant et en identifiant :
 
 $$z_1 + z_2 + z_3 = -\frac{b}{a} \qquad z_1 z_2 z_3 = -\frac{d}{a}$$
 
@@ -596,14 +643,14 @@ $$z_1 + z_2 + z_3 = -\frac{b}{a} \qquad z_1 z_2 z_3 = -\frac{d}{a}$$
 - **Données.** $P(z) = z^3 - 3z^2 + 4z - 2$, de racines $1$, $1 + i$, $1 - i$.
 - **Méthode.** Somme et produit des racines :
 
-  $$1 + (1 + i) + (1 - i) = 3 = -\frac{-3}{1}$$
+  $$1 + (1 + i) + (1 - i) = 3 \qquad 1 \times (1 + i)(1 - i) = 2$$
 
-- **Résultat.** Le produit vaut $1 \times (1 + i)(1 - i) = 2 = -\dfrac{-2}{1}$.
+- **Résultat.** Avec les coefficients, $-b / a = 3 / 1 = 3$ et $-d / a = 2 / 1 = 2$ : on retrouve les mêmes nombres.
 - **Interprétation.** Comme en première, la somme et le produit des racines servent à **contrôler** une résolution.
 
 ::: demonstration La somme et le produit des trois racines
 
-**Données.** $P(z) = az^3 + bz^2 + cz + d$, avec $a \neq 0$, de racines $z_1$, $z_2$, $z_3$.
+**Données.** $P(z) = az^3 + bz^2 + cz + d$, avec $a \neq 0$, de racines $z_1$, $z_2$ et $z_3$, une racine double étant écrite deux fois.
 
 **On cherche.** La somme et le produit des racines, avec les coefficients de $P$.
 
@@ -612,7 +659,7 @@ $$z_1 + z_2 + z_3 = -\frac{b}{a} \qquad z_1 z_2 z_3 = -\frac{d}{a}$$
 **Étape unique, développer et identifier.**
 
 :::: calcul De la forme factorisée aux coefficients
-- [3] On part de la forme factorisée :
+- [3] On part de la forme factorisée : chaque racine donne un facteur, et le coefficient dominant reste $a$ :
 
   $$P(z) = a(z - z_1)(z - z_2)(z - z_3)$$
 
@@ -637,7 +684,7 @@ $$z_1 + z_2 + z_3 = -\frac{b}{a} \qquad z_1 z_2 z_3 = -\frac{d}{a}$$
 
 :::
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $P(z)$ | polynôme de la variable complexe $z$ | équation caractéristique $20r^2 + 560r + 50\,000$ d'une pompe |
 | $n$ | degré, plus grande puissance de $z$ | 2 pour un système masse-ressort, 4 pour deux masses couplées |
@@ -657,7 +704,7 @@ flowchart TB
     N --> B["BUT : équations<br/>différentielles"]
 ```
 
-Le cours de première [Polynômes du second degré](../fil-1-linearite/polynomes-second-degre.md) écrivait $f(x) = a(x - x_1)(x - x_2)$ quand $\Delta > 0$. Le cours [Nombres complexes](nombres-complexes.md) a donné deux racines conjuguées quand $\Delta < 0$. Ce cours généralise : une racine $a$ donne un facteur $z - a$, quel que soit le degré.
+Le cours de première [Polynômes du second degré](../fil-1-linearite/polynomes-second-degre.md) écrivait $f(x) = a(x - x_1)(x - x_2)$ quand $\Delta > 0$. Le cours [Nombres complexes](nombres-complexes.md) a donné deux racines conjuguées quand $\Delta < 0$. Ce cours étend la règle à tous les degrés : une racine $a$ donne un facteur $z - a$.
 
 Au BUT, le cours [Transmissions, engrenages et vibrations](transmissions-engrenages-vibrations.md) étudie les vibrations des machines. Une pièce sur un support élastique obéit à une équation différentielle. Chercher ses solutions sous la forme $e^{rt}$ mène à une équation polynomiale en $r$ : l'**équation caractéristique**. Ses racines complexes conjuguées donnent l'amortissement et la pulsation de la vibration (exercice 6).
 
@@ -667,7 +714,7 @@ Au BUT, le cours [Transmissions, engrenages et vibrations](transmissions-engrena
 
 $$P(z) = z^3 - 4z^2 + 9z - 10$$
 
-**Étape 1, chercher une racine évidente.** On essaie les petits entiers qui divisent le terme constant $-10$. $P(1) = 1 - 4 + 9 - 10 = -4$, ce n'est pas 0. On essaie 2 :
+**Étape 1, chercher une racine évidente.** Les coefficients sont entiers : on essaie les petits entiers qui divisent le terme constant $-10$. $P(1) = 1 - 4 + 9 - 10 = -4$, ce n'est pas 0. On essaie 2 :
 
 $$P(2) = 8 - 16 + 18 - 10 = 0$$
 
@@ -679,7 +726,7 @@ $$(z - 2)(z^2 + bz + c) = z^3 + (b - 2)z^2 + (c - 2b)z - 2c$$
 
 On égale les coefficients à ceux de $P$. En $z^2$ : $b - 2 = -4$, donc $b = -2$. En $1$ : $-2c = -10$, donc $c = 5$. Contrôle en $z$ :
 
-$$c - 2b = 5 + 4 = 9 \;✓$$
+$$c - 2b = 5 + 4 = 9$$
 
 Ainsi $P(z) = (z - 2)(z^2 - 2z + 5)$.
 
@@ -695,9 +742,9 @@ $$z = \frac{2 \pm 4i}{2} = 1 \pm 2i$$
 
 **Étape 5, vérifier.** Avec les formules de Viète, la somme et le produit des racines :
 
-$$2 + (1 + 2i) + (1 - 2i) = 4 = -\frac{-4}{1} \;✓$$
+$$2 + (1 + 2i) + (1 - 2i) = 4 \qquad 2 \times (1 + 2i)(1 - 2i) = 2 \times 5 = 10$$
 
-$$2 \times (1 + 2i)(1 - 2i) = 2 \times 5 = 10 = -\frac{-10}{1} \;✓$$
+Les coefficients donnent bien les mêmes nombres : $-b / a = 4$ et $-d / a = 10$.
 
 ![1. Sur les réels, la courbe de P(x) = x³ − 4x² + 9x − 10 coupe l'axe des abscisses seulement en 2 ; P(0) = −10 ; la parabole Q(x) = x² − 2x + 5, de minimum Q(1) = 4, reste au-dessus de l'axe. 2. Dans le plan complexe, les trois racines 2, 1 + 2i et 1 − 2i](img/polyc-graphe-ex.svg)
 
@@ -712,15 +759,35 @@ $$2 \times (1 + 2i)(1 - 2i) = 2 \times 5 = 10 = -\frac{-10}{1} \;✓$$
 
 # Pièges classiques
 
-> **Piège classique** : croire que le conjugué d'une racine est toujours racine. Ce n'est vrai que si les coefficients sont **réels**. Contre-exemple : $z^2 - 3iz - 2 = (z - i)(z - 2i)$ s'annule en $i$, mais vaut $-1 - 3 - 2 = -6$ en $-i$. Vérifiez d'abord que tous les coefficients sont réels.
+> **Piège classique** : croire que le conjugué d'une racine est toujours racine.
+>
+> - **Copie fautive.** « $z^2 - 3iz - 2$ s'annule en $i$, donc aussi en $-i$. »
+> - **Diagnostic.** En $-i$, on trouve $-1 - 3 - 2 = -6$, pas 0. Le coefficient $-3i$ n'est pas réel.
+> - **Correction.** On vérifie d'abord que tous les coefficients sont réels. Ici, les racines sont $i$ et $2i$.
 
-> **Piège n°2** : oublier le coefficient dominant dans le quotient. $2z^3 - 16$ s'annule en 2, mais $2z^3 - 16 = (z - 2)(2z^2 + 4z + 8)$, et non $(z - 2)(z^2 + 2z + 4)$. Contrôle en $z = 0$ : le premier membre vaut $-16$, la seconde écriture $-8$. Le coefficient dominant de $Q$ est toujours celui de $P$.
+> **Piège n°2** : oublier le coefficient dominant dans le quotient.
+>
+> - **Copie fautive.** « $2z^3 - 16 = (z - 2)(z^2 + 2z + 4)$. »
+> - **Diagnostic.** En $z = 0$, le premier membre vaut $-16$ et le second $-8$. Il manque le facteur 2.
+> - **Correction.** Le quotient garde le coefficient dominant de $P$ : $2z^3 - 16 = (z - 2)(2z^2 + 4z + 8)$.
 
-> **Piège n°3** : affirmer qu'un polynôme de degré $n$ a exactement $n$ racines distinctes. Le théorème dit « au plus » : $z^3 - 3z + 2 = (z - 1)^2(z + 2)$ n'a que deux racines, 1 et $-2$. Et pour une racine $-2$, le facteur est $z + 2$, pas $z - 2$.
+> **Piège n°3** : croire qu'un polynôme de degré $n$ a toujours $n$ racines différentes.
+>
+> - **Copie fautive.** « $z^3 - 3z + 2$ est de degré 3, donc il a trois racines différentes. »
+> - **Diagnostic.** Ce polynôme vaut $(z - 1)^2(z + 2)$ : la racine 1 compte deux fois.
+> - **Correction.** Le théorème dit « au plus » $n$ racines. Ici, il y en a deux : 1 et $-2$.
 
-> **Piège n°4** : perdre des solutions en prenant une racine. De $z^4 = 16$, on ne tire pas seulement $z = 2$ : dans $\mathbb{C}$, il y a aussi $-2$, $2i$ et $-2i$. Comptez les solutions trouvées et comparez avec le degré avant de conclure.
+> **Piège n°4** : perdre des solutions en prenant une racine.
+>
+> - **Copie fautive.** « $z^4 = 16$, donc $z = 2$. »
+> - **Diagnostic.** Une seule solution pour un degré 4 : il en manque peut-être.
+> - **Correction.** On factorise $z^4 - 16$. Dans $\mathbb{C}$, il y a quatre solutions : $2$, $-2$, $2i$ et $-2i$.
 
-> **Piège n°5** : diviser par un facteur qui peut être nul. Dans $z(z - 3) = 2z$, diviser par $z$ fait disparaître la solution $z = 0$. On ramène tout dans un membre et on factorise : $z(z - 5) = 0$, donc $z = 0$ ou $z = 5$.
+> **Piège n°5** : diviser par un facteur qui peut être nul.
+>
+> - **Copie fautive.** « $z(z - 3) = 2z$ ; je divise par $z$, donc $z - 3 = 2$ et $z = 5$. »
+> - **Diagnostic.** On ne divise pas par zéro : le cas $z = 0$ a disparu, et c'est une solution.
+> - **Correction.** On met tout dans un membre et on factorise : $z(z - 5) = 0$, donc $z = 0$ ou $z = 5$.
 
 # Exercices corrigés
 
@@ -810,7 +877,7 @@ for name, z in (("i", 1j), ("−i", -1j), ("−1", -1)):
 - **Point bleu.** La racine donnée, $i$.
 - **Point orange.** Sa conjuguée $-i$, symétrique par rapport à l'axe réel (tirets violets).
 - **Point vert.** La racine réelle $-1$, seule sur l'axe réel.
-- **Interprétation.** Un polynôme réel de degré impair a toujours au moins une racine réelle : les racines non réelles vont par paires.
+- **Interprétation.** Il y a trois racines, et les racines non réelles vont par paires : la troisième est forcément réelle.
 
 ## Exercice 2 — Les quatre solutions de z⁴ = 16
 
@@ -999,14 +1066,14 @@ print(f"somme des racines : {sum(roots.values()).real:.0f} ; −b/a = 3")
 
 - **Panneau 1.** La courbe passe par $(0 \,;\, 5)$ et coupe l'axe en $-1$ seulement : $P(-1) = -1 - 3 - 1 + 5 = 0$.
 - **Panneau 2.** La racine donnée $2 + i$ et sa conjuguée $2 - i$ sont symétriques par rapport à l'axe réel.
-- **Contrôle.** La somme des racines vaut $-1 + 4 = 3 = -\dfrac{-3}{1}$ : c'est la formule de Viète.
+- **Contrôle.** La somme des racines vaut $-1 + 4 = 3$. C'est bien $-b / a$, avec $b = -3$ et $a = 1$ (formule de Viète).
 - **Interprétation.** Connaître une racine non réelle d'un polynôme réel de degré 3, c'est en connaître deux : il ne reste qu'un facteur du premier degré à trouver.
 
 ## Exercice 4 — Trois trous à 120°
 
 **Difficulté : 3/5**
 
-Un flasque porte trois trous dont les centres, repérés en centimètres dans le plan complexe, sont les solutions de l'équation $z^3 = 8$.
+Un flasque est une plaque ronde qui ferme ou soutient une machine. Celui-ci porte trois trous. Leurs centres, repérés en centimètres dans le plan complexe, sont les solutions de l'équation $z^3 = 8$.
 
 1. Factoriser $z^3 - 8$ par $z - 2$ à l'aide de l'identité $z^n - a^n$.
 2. Résoudre $z^3 = 8$ dans $\mathbb{C}$.
@@ -1020,7 +1087,7 @@ Un flasque porte trois trous dont les centres, repérés en centimètres dans le
    $$z = \frac{-2 \pm i\sqrt{12}}{2} = -1 \pm i\sqrt{3}$$
 
    Les solutions sont $2$, $-1 + i\sqrt{3}$ et $-1 - i\sqrt{3}$.
-3. **Cercle et distance.** $\lvert -1 \pm i\sqrt{3} \rvert = \sqrt{1 + 3} = 2$ : les trois trous sont à 2 cm du centre. La distance entre $2$ et $-1 + i\sqrt{3}$ vaut $\lvert -3 + i\sqrt{3} \rvert = \sqrt{12} = 2\sqrt{3} \approx 3{,}46$ cm.
+3. **Cercle et distance.** $\lvert -1 \pm i\sqrt{3} \rvert = \sqrt{1 + 3} = 2$ : les trois trous sont à 2 cm du centre. La distance entre $2$ et $-1 + i\sqrt{3}$ vaut $\lvert -3 + i\sqrt{3} \rvert = \sqrt{12} = 2\sqrt{3} \approx 3{,}46$ cm. Les deux autres distances sont égales à celle-ci.
 
 ::: demonstration
 
@@ -1046,7 +1113,9 @@ Or $\sqrt{12} = 2\sqrt{3}$, donc $z = -1 \pm i\sqrt{3}$.
 
 $$\lvert (-1 + i\sqrt{3}) - 2 \rvert = \lvert -3 + i\sqrt{3} \rvert = \sqrt{9 + 3} = 2\sqrt{3} \approx 3{,}46$$
 
-Par symétrie, les deux autres distances sont égales : le triangle est équilatéral.
+Le point $-1 - i\sqrt{3}$ est le symétrique de $-1 + i\sqrt{3}$ par rapport à l'axe réel : il est à la même distance de 2. Ces deux points ont la même partie réelle : ils sont distants de $2\sqrt{3}$, le double de $\sqrt{3}$.
+
+Les trois distances sont égales : le triangle est équilatéral.
 
 **Conclusion.** Les solutions de $z^3 = 8$ sont $2$ et $-1 \pm i\sqrt{3}$ ; les trous sont sur un cercle de rayon 2 cm, à $2\sqrt{3} \approx 3{,}46$ cm les uns des autres.
 
@@ -1085,11 +1154,11 @@ print(f"distance entre deux trous : {fr(abs(roots[1] - roots[0]))} cm")
 
 **Difficulté : 4/5**
 
-Le réglage d'un axe de machine-outil conduit au polynôme caractéristique :
+Sur une machine-outil, un axe **asservi** est déplacé par un moteur qui corrige sans cesse sa position. S'il est mal réglé, il vibre. Au BUT, on associe à ce réglage un polynôme, dit **caractéristique**. Ici, c'est :
 
 $$P(z) = z^4 + 4z^3 + 9z^2 + 16z + 20$$
 
-Chaque racine $-\lambda + i\omega$ correspond à un mouvement en $e^{-\lambda t}\cos(\omega t)$. L'axe est **stable** si toutes les racines ont une partie réelle strictement négative : alors toutes les oscillations s'éteignent.
+On admet que chaque racine $-\lambda + i\omega$ correspond à un mouvement en $e^{-\lambda t}\cos(\omega t)$, où $t$ est le temps en secondes. L'axe est **stable** si toutes les racines ont une partie réelle strictement négative : alors toutes les oscillations s'éteignent.
 
 1. Vérifier que $2i$ est racine de $P$. En déduire une deuxième racine.
 2. En déduire que $P(z) = (z^2 + 4)(z^2 + 4z + 5)$, puis toutes les racines de $P$.
@@ -1173,9 +1242,13 @@ def show(z):
     return f"{z.real:g} {sign} {imaginary}".replace("-", "−")
 
 for z in ROOTS:
-    print(f"racine {show(z)} : |P| = {abs(evaluate(COEFFICIENTS, z)):g} ; partie réelle {'< 0' if z.real < 0 else '= 0'}")
+    sign = "< 0" if z.real < 0 else "= 0"
+    size = abs(evaluate(COEFFICIENTS, z))
+    print(f"racine {show(z)} : |P| = {size:g} ; partie réelle {sign}")
 stable = all(z.real < 0 for z in ROOTS)
-print(f"axe stable : {'oui' if stable else 'non'} ; période de l'oscillation entretenue : {2 * pi / 2:.2f} s".replace(".", ","))
+period = 2 * pi / 2   # s, the undamped roots are ±2i
+print("axe stable :", "oui" if stable else "non")
+print(f"période du mouvement qui reste : {period:.2f} s".replace(".", ","))
 ```
 
 ![Exercice 5 : les quatre racines de P(z) = z⁴ + 4z³ + 9z² + 16z + 20 = (z² + 4)(z² + 4z + 5) dans le plan complexe, à la même échelle ; −2 + i et −2 − i dans le demi-plan Re < 0 (vert : la vibration s'éteint) ; 2i et −2i sur l'axe imaginaire, en bordure (la vibration ne s'éteint pas)](img/polyc-asservissement.svg)
@@ -1191,7 +1264,7 @@ print(f"axe stable : {'oui' if stable else 'non'} ; période de l'oscillation en
 
 **Difficulté : 4/5**
 
-**Énoncé.** Une pompe de masse $m = 20$ kg est posée sur des plots en élastomère. Ils se comportent comme un ressort de raideur $k = 50\,000$ N/m et un amortisseur de coefficient $c = 560$ N·s/m. Après un choc, la pompe vibre verticalement.
+**Énoncé.** Une pompe de masse $m = 20$ kg est posée sur des plots en caoutchouc. Ils se comportent comme un ressort de raideur $k = 50\,000$ N/m et un amortisseur de coefficient $c = 560$ N·s/m. Après un choc, la pompe vibre verticalement.
 
 Au BUT, on montre que les solutions de la forme $x(t) = e^{rt}$ conviennent quand $r$ est racine de l'**équation caractéristique** :
 
@@ -1202,7 +1275,7 @@ Si les racines sont $r = -\lambda \pm i\omega$, la pompe **vibre** à la pulsati
 ![1. La pompe de 20 kg sur ses plots : un ressort de raideur k = 50 000 N/m et un amortisseur c = 560 N·s/m, entre la pompe et le bâti. 2. Les racines de 20r² + cr + 50 000 = 0 pour c = 0, 560, 1 200 et 2 000 N·s/m : ±50i, −14 ± 48i, −30 ± 40i et −50 (double), toutes sur le cercle de rayon √(k/m) = 50](img/polyc-pompe.svg)
 
 1. Résoudre dans $\mathbb{C}$ l'équation $20r^2 + 560r + 50\,000 = 0$.
-2. Donner l'amortissement $\lambda$, la pulsation $\omega$ et la période $T = \dfrac{2\pi}{\omega}$. Calculer le module des racines et le comparer à $\sqrt{k/m}$.
+2. Donner l'amortissement $\lambda$, la pulsation $\omega$ et la période $T = 2\pi / \omega$. Calculer le module des racines et le comparer à $\sqrt{k/m}$.
 3. Pour quelles valeurs de $c$ la pompe revient-elle en place **sans osciller**, c'est-à-dire avec des racines réelles ? Des plots de $c = 1\,200$ N·s/m suffiraient-ils ?
 
 **Solution**
@@ -1210,6 +1283,8 @@ Si les racines sont $r = -\lambda \pm i\omega$, la pompe **vibre** à la pulsati
 1. **Racines.** On divise par 20 : $r^2 + 28r + 2\,500 = 0$. Puis :
 
    $$\Delta = 28^2 - 4 \times 2\,500 = 784 - 10\,000 = -9\,216 = -96^2$$
+
+   Les racines sont donc :
 
    $$r = \frac{-28 \pm 96i}{2} = -14 \pm 48i$$
 
@@ -1227,7 +1302,7 @@ Si les racines sont $r = -\lambda \pm i\omega$, la pompe **vibre** à la pulsati
 
 **On cherche.** Les racines, $\lambda$, $\omega$, $T$ et $|r|$ ; puis les valeurs de $c$ qui donnent des racines réelles.
 
-**Raisonnement.** Démonstration directe : on résout l'équation du second degré avec les symboles, on lit les parties réelle et imaginaire, on étudie le signe du discriminant, puis on remplace.
+**Raisonnement.** Démonstration directe : on résout l'équation du second degré avec les symboles et on lit les parties réelle et imaginaire. On étudie ensuite le signe du discriminant, puis on remplace.
 
 **Étape 1, les racines avec les symboles.**
 
@@ -1272,7 +1347,7 @@ Si les racines sont $r = -\lambda \pm i\omega$, la pompe **vibre** à la pulsati
   $$c^2 \ge 4mk$$
 
 - [4] $c$ est positif et la fonction racine carrée est croissante sur $[0 \,;\, +\infty[$.
-- [1] La condition sur l'amortissement :
+- [1] La condition sur le coefficient $c$ de l'amortisseur :
 
   $$c \ge 2\sqrt{mk}$$
 
@@ -1310,10 +1385,13 @@ m, k = 20, 50_000
 for c in (560, 1200, 2000):
     delta = c**2 - 4 * m * k
     r1 = (-c + cmath.sqrt(delta)) / (2 * m)
-    print(f"c = {c} : Δ = {delta} ; r = {r1.real:.0f} ± {abs(r1.imag):.0f}i ; |r| = {abs(r1):.0f}")
+    root = f"{r1.real:.0f} ± {abs(r1.imag):.0f}i"
+    line = f"c = {c} : Δ = {delta:,} ; r = {root} ; |r| = {abs(r1):.0f}"
+    print(line.replace(",", " ").replace("-", "−"))
 period = 2 * math.pi / 48
 factor = math.exp(-14 * period)
-print(f"T = {period:.3f} s ; amplitude multipliée par {factor:.3f} à chaque période".replace(".", ","))
+print(f"T = {period:.3f} s".replace(".", ","))
+print(f"amplitude multipliée par {factor:.3f}".replace(".", ","))
 ```
 
 Le programme retrouve $-14 \pm 48i$, $-30 \pm 40i$ et la racine double $-50$, toutes de module 50. Il donne $T \approx 0{,}131$ s et un facteur $e^{-14T} \approx 0{,}160$ par période.
@@ -1324,7 +1402,7 @@ Le programme retrouve $-14 \pm 48i$, $-30 \pm 40i$ et la racine double $-50$, to
 
 - **Panneau 1.** Les racines sont à la distance 50 de l'origine. La partie réelle $-14$ mesure l'amortissement, la partie imaginaire $\pm 48$ la pulsation.
 - **Panneau 2.** On trace la vibration $x(t) = 2e^{-14t}\cos(48t)$, une solution possible après un choc qui écarte la pompe de 2 mm.
-- **Période.** La courbe repasse par un maximum après une période, $T \approx 0{,}131$ s.
+- **Période.** Deux sommets successifs de la courbe sont séparés par une période, $T \approx 0{,}131$ s. Au bout de ce temps, la courbe touche de nouveau l'enveloppe.
 - **Amplitude.** À chaque période, elle est multipliée par $e^{-14T} \approx 0{,}160$, d'où $x(T) \approx 2 \times 0{,}160 = 0{,}32$ mm.
 - **Interprétation.** Plus la racine est loin à gauche, plus la vibration s'éteint vite. Elle ne cesse d'osciller que si les racines arrivent sur l'axe réel, pour $c \ge 2\,000$ N·s/m.
 
@@ -1358,7 +1436,7 @@ Le bac doit contenir **exactement 8 litres** ($8\,000$ cm³), et l'atelier deman
 
 ::: demonstration
 
-**Données.** Tôle de longueur $L = 60$ cm et de largeur $\ell = 40$ cm ; carrés de côté $x$ aux coins, avec $0 < x < 20$ ; volume voulu $V_0 = 8\,000$ cm³ ; hauteur d'au moins 8 cm.
+**Données.** La tôle a pour longueur $L = 60$ cm et pour largeur $\ell = 40$ cm. Les carrés ont pour côté $x$, avec $0 < x < 20$. Le volume voulu est $8\,000$ cm³ et la hauteur vaut au moins 8 cm.
 
 **On cherche.** L'équation du problème, ses solutions, le volume maximal, puis la découpe à choisir.
 
@@ -1438,10 +1516,13 @@ delta = 40 ** 2 - 4 * 200
 candidates = [10, (40 - sqrt(delta)) / 2, (40 + sqrt(delta)) / 2]
 valid = [x for x in candidates if 0 < x < WIDTH / 2]
 for x in valid:
-    print(f"x = {fr(x)} cm : V = {fr(volume(x), 0)} cm³ ; hauteur suffisante : {'oui' if x >= MIN_HEIGHT else 'non'}")
+    answer = "oui" if x >= MIN_HEIGHT else "non"
+    print(f"x = {fr(x)} cm : V = {fr(volume(x), 0)} cm³")
+    print(f"  hauteur suffisante : {answer}")
 x_max = (100 - sqrt(100 ** 2 - 4 * 3 * 600)) / 6
-print(f"maximum : V ≈ {fr(volume(x_max), 0)} cm³ pour x ≈ {fr(x_max)} cm")
-print(f"bac retenu : {fr(LENGTH - 20, 0)} × {fr(WIDTH - 20, 0)} × 10 cm")
+print(f"maximum : V ≈ {fr(volume(x_max), 0)} cm³")
+print(f"  pour x ≈ {fr(x_max)} cm")
+print(f"bac retenu : {LENGTH - 20} × {WIDTH - 20} × 10 cm")
 ```
 
 ![Exercice 7 : volume V(x) = x(60 − 2x)(40 − 2x) du bac, en cm³, pour x de 0 à 20 cm ; la droite V = 8 000 cm³ coupe la courbe en x = 20 − 10√2 ≈ 5,86 cm et en x = 10 cm ; le volume est maximal, ≈ 8 450 cm³, pour x ≈ 7,85 cm ; la zone verte est celle des hauteurs d'au moins 8 cm](img/polyc-bac-graphe.svg)
@@ -1453,9 +1534,29 @@ print(f"bac retenu : {fr(LENGTH - 20, 0)} × {fr(WIDTH - 20, 0)} × 10 cm")
 - **Zone verte.** Les hauteurs d'au moins 8 cm : seule la solution 10 cm y tombe.
 - **Interprétation.** Le maximum est à peine au-dessus des 8 litres : une tôle de 60 × 40 cm suffit tout juste.
 
-**Décision : on découpe des carrés de 10 cm aux quatre coins de la tôle de 60 × 40 cm, et l'on plie : le bac mesure 40 × 20 × 10 cm et contient exactement 8 litres.**
+**Décision : on découpe un carré de 10 cm à chaque coin de la tôle, puis on plie. Le bac mesure 40 × 20 × 10 cm et contient exactement 8 litres.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Le polynôme $z^3 - 7z + 6$ s'annule en 2. Par quel facteur peut-on le factoriser, et quel est le degré du quotient ?
+2. Un polynôme de degré 5 peut-il avoir 6 racines différentes ?
+3. Un polynôme à coefficients réels a pour racine $3 - 2i$. Donnez une autre racine.
+4. Combien l'équation $\boldsymbol{z^6 = 1}$ a-t-elle de solutions dans $\mathbb{C}$ ? Quel angle sépare deux solutions voisines sur le cercle ?
+5. Cette question vient du cours sur les nombres complexes. Quel est le module de $3 - 4i$ ?
+
+**Solution**
+
+1. **Par z − 2, et le quotient est de degré 2.** Une racine 2 donne le facteur z − 2, et le degré baisse de 1. À revoir : [Une racine, un facteur](#une-racine-un-facteur).
+2. **Non.** Un polynôme de degré 5 a au plus 5 racines. À revoir : [Pas plus de racines que le degré](#pas-plus-de-racines-que-le-degre).
+3. **3 + 2i.** Les coefficients sont réels, donc le conjugué est aussi racine. À revoir : [les racines non réelles sont conjuguées](#polynome-a-coefficients-reels-les-racines-non-reelles-sont-conjuguees).
+4. **6 solutions, séparées de 60°.** On partage le tour complet, 360°, en 6 parts égales. À revoir : [Les racines n-ièmes de l'unité](#les-racines-n-iemes-de-l-unite).
+5. **5.** 9 plus 16 font 25, qui est le carré de 5. À revoir : [Nombres complexes](nombres-complexes.md).
+
+## L'essentiel
 
 - L'identité des puissances, démontrée en développant :
   - $\boldsymbol{z^n - a^n = (z - a)\left(z^{n-1} + a\,z^{n-2} + \dots + a^{n-1}\right)}$
@@ -1470,8 +1571,8 @@ print(f"bac retenu : {fr(LENGTH - 20, 0)} × {fr(WIDTH - 20, 0)} × 10 cm")
 - Les racines $n$-ièmes de l'unité, régulièrement réparties sur le cercle de rayon 1 :
   - $\boldsymbol{z^n = 1}$
   - $\boldsymbol{z = e^{\frac{2ik\pi}{n}}, \ k = 0, \dots, n - 1}$
-- Image mentale : chaque racine est un point du plan complexe ; à coefficients réels, le nuage des racines est symétrique par rapport à l'axe réel.
-- En GMP : l'équation caractéristique d'une vibration, dont les racines $-\lambda \pm i\omega$ donnent l'amortissement et la pulsation.
+- À quoi cela sert : trouver toutes les solutions d'une équation, répartir des trous sur un cercle, savoir si une vibration s'éteint.
+- Image mentale : chaque racine est un point du plan complexe. À coefficients réels, l'axe réel est un miroir entre les racines.
 
 # Récapitulatif / antisèche
 
@@ -1484,6 +1585,7 @@ print(f"bac retenu : {fr(LENGTH - 20, 0)} × {fr(WIDTH - 20, 0)} × 10 cm")
 | Utiliser une racine non réelle d'un polynôme réel | sa conjuguée est racine ; produit $z^2 - 2\,\mathrm{Re}(z_0)\,z + \lvert z_0 \rvert^2$ | Exercices 1, 3 et 5 |
 | Dire qu'on a toutes les solutions | au plus $n$ racines pour le degré $n$ | Exercice 2 |
 | Résoudre $z^n = 1$ | $e^{\frac{2ik\pi}{n}}$, $k = 0, \dots, n - 1$ | Les formules |
+| Contrôler les trois racines d'un degré 3 | somme $-b / a$, produit $-d / a$ | Exemple travaillé, étape 5 |
 | Juger la stabilité d'un système | toutes les racines avec $\mathrm{Re} < 0$ | Exercice 5 |
 | Lire une vibration | racines $-\lambda \pm i\omega$ ; $T = \frac{2\pi}{\omega}$ | Exercice 6 |
 
@@ -1491,17 +1593,17 @@ print(f"bac retenu : {fr(LENGTH - 20, 0)} × {fr(WIDTH - 20, 0)} × 10 cm")
 
 ## Sources du cours
 
-- [Programme de mathématiques expertes de terminale générale, Éduscol, 2019](https://eduscol.education.gouv.fr/sites/default/files/document/spe264annexe1158825pdf-84165.pdf) : preuves « La factorisation de zⁿ − aⁿ », « Le nombre de racines ne dépasse pas le degré ».
-- [Arnaud Bodin, *Polynômes*, Exo7](https://exo7.emath.fr/cours/ch_polynomes.pdf) : preuves « Une racine donne un facteur », « La somme et le produit des trois racines ».
-- [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7](https://exo7.emath.fr/cours/ch_complexes.pdf) : preuves « Les deux racines, leur somme et leur produit », « Le conjugué d'une racine est racine », « Les n solutions de zⁿ = 1 ».
+- [Programme de mathématiques expertes de terminale générale, Éduscol, 2019](https://eduscol.education.gouv.fr/sites/default/files/document/spe264annexe1158825pdf-84165.pdf) : démonstrations de la factorisation de zⁿ − aⁿ et du nombre de racines.
+- [Arnaud Bodin, *Polynômes*, Exo7](https://exo7.emath.fr/cours/ch_polynomes.pdf) : démonstrations de la factorisation par z − a et des formules de Viète.
+- [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7](https://exo7.emath.fr/cours/ch_complexes.pdf) : démonstrations sur le second degré, le conjugué et les racines de l'unité.
 
 ## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Résoudre une équation du second degré dans ℂ](https://youtu.be/KCnorHy5FE4)
-- [Vidéo — Yvan Monka (« maths-et-tiques ») : Factoriser un polynôme dont une racine est connue](https://youtu.be/1Y-JtI6nNXU)
-- [Vidéo — Yvan Monka (« maths-et-tiques ») : Résoudre une équation de degré 3 dont une racine est connue](https://youtu.be/KqghKmQ9gOk)
-- [YouTube — factorisation de zⁿ − aⁿ, maths expertes](https://www.youtube.com/results?search_query=factorisation+z%5En+-+a%5En+maths+expertes)
-- [YouTube — polynômes et racines complexes, terminale maths expertes](https://www.youtube.com/results?search_query=polyn%C3%B4mes+racines+complexes+terminale+maths+expertes)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Factoriser un polynôme de degré 3 avec une racine connue](https://youtu.be/1Y-JtI6nNXU)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Résoudre une équation de degré 3 avec une racine connue](https://youtu.be/KqghKmQ9gOk)
+- [YouTube — factorisation de zⁿ − aⁿ, mathématiques expertes](https://www.youtube.com/results?search_query=factorisation+z%5En+-+a%5En+maths+expertes)
+- [YouTube — polynômes et racines complexes, terminale, mathématiques expertes](https://www.youtube.com/results?search_query=polyn%C3%B4mes+racines+complexes+terminale+maths+expertes)
 - [YouTube — équation de degré 3 avec une racine connue](https://www.youtube.com/results?search_query=%C3%A9quation+degr%C3%A9+3+racine+%C3%A9vidente+complexe+terminale)
 - [YouTube — racines n-ièmes de l'unité](https://www.youtube.com/results?search_query=racines+n-i%C3%A8mes+de+l%27unit%C3%A9+maths+expertes)
 - [YouTube — équation caractéristique d'un système masse-ressort amorti](https://www.youtube.com/results?search_query=%C3%A9quation+caract%C3%A9ristique+masse+ressort+amortisseur)

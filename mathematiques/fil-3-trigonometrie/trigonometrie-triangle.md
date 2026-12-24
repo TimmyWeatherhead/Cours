@@ -5,13 +5,27 @@ niveau: debutant
 classe: 3ème
 filiere: [collège]
 tags: [3eme, cosinus, sinus, tangente, angle, triangle rectangle, force inclinée]
+metiers: [Méthodes, Réglage machine, Outillage]
 ordre: 1
-resume: Dans un triangle rectangle, le cosinus, le sinus et la tangente d'un angle aigu relient cet angle aux longueurs des côtés. On s'en sert pour calculer une longueur, retrouver un angle à la calculatrice et partager une force inclinée en deux parts.
+resume: Dans un triangle rectangle, le cosinus, le sinus et la tangente relient un angle aigu aux longueurs des côtés. On s'en sert pour calculer une hauteur sans grimper, trouver l'angle d'une rampe ou savoir quelle part d'une force inclinée est utile.
 ---
 
 > **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [Pythagore](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md) (fil 2) · **Sert à** : [radians et cercle trigonométrique](radians-cercle-trigo.md) → [formules d'addition](formules-addition.md) → [nombres complexes](nombres-complexes.md) → [transmissions et vibrations](transmissions-engrenages-vibrations.md) · sert aussi au [produit scalaire](../fil-2-geometrie-vecteurs/produit-scalaire.md) (fil 2)
 
 > **Programme officiel** · Programme de mathématiques du cycle 4, classe de 3e (BO n° 31 du 30 juillet 2020) · lignes trigonométriques (cosinus, sinus, tangente) dans le triangle rectangle
+
+**À la fin de ce cours, vous saurez :**
+
+- calculer une longueur avec un angle et un côté (exercices 1, 2 et 4) ;
+- retrouver un angle avec deux longueurs (exercices 3, 5 et 7) ;
+- partager une force inclinée en deux parts (exemple travaillé et exercice 6) ;
+- décider si une installation respecte un angle limite (exercices 3, 5, 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -21,7 +35,7 @@ Quand on tire une caisse par une poignée inclinée, une partie de la force la f
 
 À l'atelier, on rencontre cette situation partout : un vérin monté de biais, une charge posée sur une rampe, un outil qui attaque la pièce en biais. Les techniciens appellent ces forces des « efforts ».
 
-Pour savoir quelle part de la force va dans chaque direction, on la partage en deux parts perpendiculaires. La flèche de la force et ses deux parts forment un **triangle rectangle** : la force en est le plus grand côté, les deux parts sont les deux autres côtés.
+Pour savoir quelle part de la force va dans chaque direction, on la partage en deux parts perpendiculaires. La flèche de la force et ses deux parts forment un **triangle rectangle**. La force en est le plus grand côté ; les deux parts sont les deux autres côtés.
 
 ![Une force F de 500 N inclinée de 30° sur l'horizontale, partagée en une part horizontale de 433 N qui fait avancer et une part verticale de 250 N qui soulève ; les trois flèches forment un triangle rectangle](img/trigo-triangle-decomposition.svg)
 
@@ -45,18 +59,17 @@ Si l'on étudie l'autre angle aigu, $\widehat{BCA}$, les deux noms s'**échangen
 ![1. Le triangle ABC rectangle en B, vu depuis l'angle A : hypoténuse AC, côté adjacent AB, côté opposé BC. 2. Le même triangle vu depuis l'angle C : l'hypoténuse ne change pas, mais adjacent et opposé s'échangent](img/trigo-triangle-cotes.svg)
 
 ::: facile
-Un triangle rectangle a un angle droit.
 Le côté en face de l'angle droit est le plus long.
-Ce côté s'appelle l'**hypoténuse**.
+Il s'appelle l'**hypoténuse**.
 On regarde un autre angle, l'angle A.
-Le **côté adjacent** touche l'angle A.
+On voit 2 côtés qui partent de A : l'hypoténuse et le **côté adjacent**.
 Le **côté opposé** est en face de l'angle A.
 Attention : avec l'autre angle, ces 2 noms changent de place.
 :::
 
 ## Des quotients qui ne dépendent que de l'angle
 
-Agrandir un triangle rectangle sans changer ses angles multiplie toutes ses longueurs par le même nombre : c'est la propriété de [Thalès](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md).
+Agrandir un triangle rectangle sans changer ses angles multiplie toutes ses longueurs par le même nombre : c'est le théorème de [Thalès](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md).
 
 Le **quotient** de deux de ses longueurs, lui, ne change pas : il ne dépend **que de l'angle**. Ces quotients sont le cosinus, le sinus et la tangente de l'angle ; le programme les appelle les **lignes trigonométriques**.
 
@@ -72,7 +85,12 @@ flowchart TB
     O --> TG["tan A =<br/>opposé / adjacent"]
 ```
 
-> **À retenir** : dans un triangle rectangle, le **cosinus** d'un angle aigu est le quotient du côté adjacent par l'hypoténuse, le **sinus** celui du côté opposé par l'hypoténuse, la **tangente** celui du côté opposé par le côté adjacent. Pour une force inclinée de 30°, la part qui fait avancer vaut environ 87 % de la force, car $\cos 30° \approx 0{,}87$.
+> **À retenir** : dans un triangle rectangle, pour un angle aigu :
+>
+> - **Cosinus.** Le côté adjacent divisé par l'hypoténuse.
+> - **Sinus.** Le côté opposé divisé par l'hypoténuse.
+> - **Tangente.** Le côté opposé divisé par le côté adjacent.
+> - **Exemple.** Pour une force inclinée de 30°, la part qui fait avancer vaut environ 87 % de la force, car $\cos 30° \approx 0{,}87$.
 
 ::: facile
 On prend 2 côtés du triangle.
@@ -96,11 +114,13 @@ Le cosinus est un nombre **sans unité**, compris entre 0 et 1 pour un angle aig
 
 $$AB = AC \times \cos \widehat{BAC}$$
 
-Pour une force de valeur $F$ inclinée d'un angle $\theta$ sur la direction voulue, la part utile vaut donc $F \times \cos\theta$.
+Par exemple, une hypoténuse de 10 cm et un angle de 60° donnent un côté adjacent de $10 \times \cos 60° = 10 \times 0{,}5 = 5$ cm.
+
+On note souvent un angle par une lettre grecque : $\theta$ (thêta), $\alpha$ (alpha) ou $\beta$ (bêta). Pour une force de valeur $F$ inclinée d'un angle $\theta$ sur la direction voulue, la part utile vaut $F \times \cos\theta$.
 
 ::: demonstration Le cosinus ne dépend que de l'angle
 
-**Données.** $ABC$ et $AB'C'$, deux triangles rectangles en $B$ et en $B'$, qui ont le même angle aigu $\widehat{A}$ ; $B'$ est sur $[AB)$ et $C'$ sur $[AC)$.
+**Données.** $ABC$ et $AB'C'$, deux triangles rectangles en $B$ et en $B'$, avec le même angle aigu $\widehat{A}$. On les pose l'un sur l'autre : $B'$ est sur $[AB)$ et $C'$ sur $[AC)$.
 
 **On cherche.** À montrer que le quotient du côté adjacent par l'hypoténuse est le même dans les deux triangles.
 
@@ -127,7 +147,7 @@ Pour une force de valeur $F$ inclinée d'un angle $\theta$ sur la direction voul
 
 **Conclusion.** Le quotient ne change pas quand on agrandit le triangle : il ne dépend que de l'angle. On peut donc lui donner un nom, $\cos \widehat{A}$ ; c'est un nombre sans unité.
 
-**Source.** [Daniel Perrin, *Autour du théorème de Thalès*, université Paris-Saclay, première partie, théorème-définition du cosinus](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/Conferences/ThalesDP.pdf)
+**Source.** [Daniel Perrin, *Autour du théorème de Thalès*, université Paris-Saclay, première partie, théorème-définition du cosinus](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/Conferences/ThalesDP.pdf). L'égalité de l'étape 2 est le théorème 13 de la [leçon 18 de préparation au CAPES, *Proportionnalité et géométrie*, université Lyon 1](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L18_proportionalite_geometrie.pdf)
 
 :::
 
@@ -140,7 +160,7 @@ De même, $BC = AC \times \sin \widehat{BAC}$, et la part perpendiculaire d'une 
 **Ce que cela représente.**
 
 - **Données.** Un triangle rectangle d'hypoténuse $AC = 1$ et d'angle $\widehat{A}$.
-- **Méthode.** On remplace l'hypoténuse par 1 dans les quotients : $\cos \widehat{A} = \dfrac{AB}{1} = AB$ et $\sin \widehat{A} = \dfrac{BC}{1} = BC$.
+- **Méthode.** On remplace l'hypoténuse par 1 dans les quotients : $\cos \widehat{A} = AB / 1 = AB$ et $\sin \widehat{A} = BC / 1 = BC$.
 - **Résultat.** Pour $\widehat{A} = 30°$ : $AB = \cos 30° \approx 0{,}87$ et $BC = \sin 30° = 0{,}5$ (dessin 1).
 - **Interprétation.** Le cosinus et le sinus **sont** des longueurs : quand l'angle augmente, le côté adjacent raccourcit et le côté opposé s'allonge (dessin 2).
 
@@ -173,7 +193,7 @@ De même, $BC = AC \times \sin \widehat{BAC}$, et la part perpendiculaire d'une 
 
 **Conclusion.** Le quotient du côté opposé par l'hypoténuse ne dépend que de l'angle : c'est $\sin \widehat{A}$, un nombre sans unité.
 
-**Source.** [Daniel Perrin, *Autour du théorème de Thalès*, université Paris-Saclay, première partie, rapport d'homothétie](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/Conferences/ThalesDP.pdf)
+**Source.** [Préparation au CAPES, *Leçon 18, Proportionnalité et géométrie*, université Lyon 1, théorème 13, « Théorème de Thalès, forme usuelle »](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L18_proportionalite_geometrie.pdf) pour l'égalité des trois quotients.
 
 :::
 
@@ -186,7 +206,7 @@ La tangente compare les deux côtés de l'angle droit : c'est une **pente**, la 
 **Ce que cela représente.**
 
 - **Données.** Une rampe : on avance de 1 à l'horizontale et on monte de $\tan \widehat{A}$.
-- **Méthode.** $\tan \widehat{A} = \dfrac{\text{montée}}{\text{avancée}}$, la pente de la rampe.
+- **Méthode.** $\tan \widehat{A} = \text{montée} / \text{avancée}$, la pente de la rampe.
 - **Résultat.** $\tan 45° = 1$ : on monte autant qu'on avance. Une pente de 10 % donne $\tan \widehat{A} = 0{,}1$, soit $\widehat{A} \approx 5{,}7°$.
 - **Interprétation.** Plus l'angle se rapproche de 90°, plus la rampe est raide et plus la tangente est grande (dessin).
 
@@ -225,7 +245,7 @@ La tangente compare les deux côtés de l'angle droit : c'est une **pente**, la 
 
 ## Retrouver un angle à la calculatrice
 
-Si l'on connaît deux côtés, on calcule d'abord le quotient, puis on retrouve l'angle avec la touche Arccos, Arcsin ou Arctan de la calculatrice, **réglée en degrés**. Sur une copie, on écrit :
+Si l'on connaît deux côtés d'un triangle rectangle, on calcule d'abord le quotient, puis on retrouve l'angle avec la touche Arccos, Arcsin ou Arctan de la calculatrice, **réglée en degrés**. Sur une copie, on écrit :
 
 $$\tan \widehat{A} = 0{,}3 \quad \text{donc, à la calculatrice,} \quad \widehat{A} \approx 16{,}7°$$
 
@@ -269,13 +289,13 @@ Quelques valeurs approchées à reconnaître :
 
 **Conclusion.** À chaque nombre positif $q$ correspond un seul angle aigu : c'est lui que donne la touche Arctan, en degrés.
 
-**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, § 1.0.6, proposition 3](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf)
+**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, § 1.0.6, proposition 3](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf) pour l'énoncé, démontré là avec les outils de la licence.
 
 :::
 
 ## Approfondissement : cos² + sin² = 1 et les valeurs exactes
 
-Dans le triangle d'hypoténuse 1, les côtés de l'angle droit mesurent $\cos \widehat{A}$ et $\sin \widehat{A}$. Le théorème de Pythagore ([sa démonstration](https://www.demonstrations-mathematiques.com/theoreme-de-pythagore/)) donne donc une égalité vraie pour tout angle aigu :
+Dans le triangle d'hypoténuse 1, les côtés de l'angle droit mesurent $\cos \widehat{A}$ et $\sin \widehat{A}$. Le [théorème de Pythagore](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md#le-theoreme) donne donc une égalité vraie pour tout angle aigu. On écrit $\cos^2 \widehat{A}$ pour le carré de $\cos \widehat{A}$ :
 
 $$\cos^2 \widehat{A} + \sin^2 \widehat{A} = 1$$
 
@@ -283,7 +303,7 @@ Par exemple, avec $\cos 30° \approx 0{,}866$ et $\sin 30° = 0{,}5$ :
 
 $$0{,}866^2 + 0{,}5^2 \approx 0{,}75 + 0{,}25 = 1$$
 
-Les valeurs exactes $\cos 30° = \dfrac{\sqrt{3}}{2}$ et $\cos 45° = \dfrac{\sqrt{2}}{2}$ s'obtiennent avec le triangle équilatéral et le carré ; elles seront utilisées en Première, avec le cercle trigonométrique.
+Les valeurs exactes $\cos 30° = \sqrt{3} / 2$ et $\cos 45° = \sqrt{2} / 2$ s'obtiennent avec le triangle équilatéral et le carré ; elles seront utilisées en Première, avec le cercle trigonométrique.
 
 ::: demonstration La somme des carrés du cosinus et du sinus
 
@@ -331,9 +351,9 @@ flowchart TB
     R --> V["Complexes,<br/>vibrations"]
 ```
 
-Le théorème de [Pythagore](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md) relie les trois **longueurs** d'un triangle rectangle ; la propriété de [Thalès](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md) dit que les quotients de longueurs ne changent pas quand on agrandit la figure. La trigonométrie ajoute l'**angle** : avec un côté et un angle aigu, on retrouve tout le triangle.
+Le théorème de [Pythagore](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md) relie les trois **longueurs** d'un triangle rectangle. Le théorème de [Thalès](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md) dit que les quotients de longueurs ne changent pas quand on agrandit la figure. La trigonométrie ajoute l'**angle** : avec un côté et un angle aigu, on retrouve tout le triangle.
 
-La suite du fil prolonge cette idée. Le [cercle trigonométrique](radians-cercle-trigo.md) fait tourner l'hypoténuse de longueur 1 au-delà de 90° ; le [produit scalaire](../fil-2-geometrie-vecteurs/produit-scalaire.md) (fil 2) généralise $F \times \cos\theta$ à deux vecteurs quelconques ; les [nombres complexes](nombres-complexes.md) et les [vibrations](transmissions-engrenages-vibrations.md) font varier l'angle avec le temps.
+La suite du fil prolonge cette idée. Le [cercle trigonométrique](radians-cercle-trigo.md) fait tourner l'hypoténuse de longueur 1 au-delà de 90°. Le [produit scalaire](../fil-2-geometrie-vecteurs/produit-scalaire.md) (fil 2) étend $F \times \cos\theta$ à deux vecteurs quelconques. Les [nombres complexes](nombres-complexes.md) et les [vibrations](transmissions-engrenages-vibrations.md) font varier l'angle avec le temps.
 
 # Exemple travaillé
 
@@ -361,7 +381,7 @@ On retrouve bien la valeur de la force.
 
 **Sur le graphe.**
 
-- **À 0°.** La poignée est horizontale : $500 \times \cos 0° = 500$ N font avancer, rien ne soulève. À 90°, c'est l'inverse.
+- **À 0°.** La poignée est horizontale et le triangle est aplati. La calculatrice donne $\cos 0° = 1$ : les 500 N font avancer, rien ne soulève. À 90°, c'est l'inverse.
 - **En 30°.** On lit les valeurs calculées, 433 N (bleu) et 250 N (orange).
 - **En 45°.** Les deux courbes se croisent, les deux parts sont égales :
 
@@ -371,15 +391,35 @@ On retrouve bien la valeur de la force.
 
 # Pièges classiques
 
-> **Piège classique** : confondre côté adjacent et côté opposé. Tout dépend de l'angle étudié : le côté adjacent à $\widehat{BAC}$ est le côté opposé à $\widehat{BCA}$ (dessin des côtés). Avant d'écrire un quotient, nommez les trois côtés **pour l'angle choisi**.
+> **Piège classique** : confondre le côté adjacent et le côté opposé.
+>
+> - **Copie fautive.** « Le triangle $ABC$ est rectangle en $B$, donc $\cos \widehat{BCA} = AB / AC$. »
+> - **Diagnostic.** $AB$ est le côté adjacent à $\widehat{BAC}$. Pour l'angle $\widehat{BCA}$, c'est le côté **opposé**.
+> - **Correction.** $\cos \widehat{BCA} = BC / AC$. Avant d'écrire un quotient, nommez les trois côtés pour l'angle choisi.
 
-> **Piège n°2** : prendre un cosinus pour un angle. $\cos 30° \approx 0{,}87$ est un **nombre sans unité**, pas un angle de 0,87°. Pour revenir à l'angle, on utilise la touche Arccos de la calculatrice : si $\cos \widehat{A} = 0{,}87$, alors $\widehat{A} \approx 30°$.
+> **Piège n°2** : prendre un cosinus pour un angle.
+>
+> - **Copie fautive.** « $\cos \widehat{A} = 0{,}5$, donc l'angle mesure 0,5°. »
+> - **Diagnostic.** 0,5 est un quotient de longueurs, un nombre sans unité.
+> - **Correction.** On utilise la touche Arccos de la calculatrice : elle donne $\widehat{A} = 60°$.
 
-> **Piège n°3** : calculer avec une calculatrice réglée en radians. En mode radians, $\cos 30$ donne $0{,}154$ au lieu de $0{,}866$. Contrôle rapide : en degrés, $\cos 60$ doit donner exactement $0{,}5$.
+> **Piège n°3** : calculer avec une calculatrice réglée en radians.
+>
+> - **Copie fautive.** « $500 \times \cos 30° \approx 77$ N. »
+> - **Diagnostic.** En radians, une autre unité d'angle, la calculatrice affiche $\cos 30 \approx 0{,}154$ au lieu de $0{,}866$.
+> - **Correction.** On passe en degrés : $500 \times 0{,}866 \approx 433$ N. Le test : en degrés, $\cos 60$ donne exactement $0{,}5$.
 
-> **Piège n°4** : utiliser le cosinus, le sinus ou la tangente dans un triangle qui n'est pas rectangle. Ces quotients n'ont de sens qu'avec un angle droit. Sans angle droit, tracez d'abord une hauteur : elle coupe le triangle en deux triangles rectangles.
+> **Piège n°4** : utiliser le cosinus, le sinus ou la tangente dans un triangle qui n'est pas rectangle.
+>
+> - **Copie fautive.** « Un triangle a un angle de 50° et un grand côté de 8 cm, donc un côté mesure $8 \times \cos 50°$. »
+> - **Diagnostic.** Rien ne dit que le triangle a un angle droit. Sans lui, il n'y a pas d'hypoténuse.
+> - **Correction.** On trace d'abord une hauteur, pour travailler dans un triangle rectangle.
 
-> **Piège n°5** : croire qu'un angle deux fois plus grand donne une pente deux fois plus grande. $\tan 30° \approx 0{,}58$, mais $\tan 60° \approx 1{,}73$, soit trois fois plus. La hauteur et l'angle ne sont pas proportionnels : il faut refaire le calcul.
+> **Piège n°5** : croire qu'un angle deux fois plus grand donne une pente deux fois plus grande.
+>
+> - **Copie fautive.** « $\tan 30° \approx 0{,}58$, donc $\tan 60° \approx 1{,}16$. »
+> - **Diagnostic.** La pente et l'angle ne sont pas proportionnels.
+> - **Correction.** On refait le calcul : $\tan 60° \approx 1{,}73$, soit trois fois plus que $\tan 30°$.
 
 # Exercices corrigés
 
@@ -454,6 +494,7 @@ ANGLE = 70     # degrees, angle with the floor
 def fr(value):
     return f"{value:.2f}".replace(".", ",")
 
+
 height = LADDER * sin(radians(ANGLE))
 distance = LADDER * cos(radians(ANGLE))
 print(f"hauteur atteinte : {fr(height)} m")
@@ -467,17 +508,17 @@ print(f"distance du pied au mur : {fr(distance)} m")
 - **Hypoténuse.** L'échelle (bleu), en face de l'angle droit marqué au pied du mur.
 - **Côté opposé.** La hauteur sur le mur (orange), 2,82 m.
 - **Côté adjacent.** La distance au sol (vert), 1,03 m : elle touche l'angle de 70°.
-- **Interprétation.** Plus l'échelle est droite, plus elle monte haut, mais plus elle risque de basculer : l'angle de 70° est un compromis courant.
+- **Interprétation.** Plus l'échelle est droite, plus elle monte haut, mais plus elle risque de basculer en arrière. Trop penchée, elle risque de glisser.
 
 ## Exercice 2 — Largeur d'une fraisure
 
 **Difficulté : 2/5**
 
-Une fraisure est le logement conique d'une vis à tête fraisée. Son demi-angle mesure 45° et sa profondeur 3 mm. De combien s'élargit-elle de chaque côté, à la surface ? Même question avec un demi-angle de 30°.
+Une fraisure est le logement conique d'une vis à tête fraisée. Son demi-angle est l'angle entre l'axe de la vis et le flanc du cône. Il mesure 45°, et la profondeur est de 3 mm. De combien s'élargit-elle de chaque côté, à la surface ? Même question avec un demi-angle de 30°.
 
 **Solution**
 
-1. **Repérer le triangle rectangle.** Dans la coupe, le flanc de la fraisure forme un triangle rectangle : la profondeur (3 mm) est le côté **adjacent** au demi-angle $\alpha$, l'élargissement est le côté **opposé**. Leur quotient est la tangente de $\alpha$ :
+1. **Repérer le triangle rectangle.** On le voit dans la coupe, le long du flanc de la fraisure. La profondeur (3 mm) est le côté **adjacent** au demi-angle $\alpha$ ; l'élargissement est le côté **opposé**. Leur quotient est la tangente de $\alpha$ :
 
    $$\tan\alpha = \frac{\text{élargissement}}{\text{profondeur}} \qquad \text{donc} \qquad \text{élargissement} = 3 \times \tan\alpha$$
 
@@ -531,10 +572,12 @@ $$e \approx 3 \times 0{,}577 \approx 1{,}73 \text{ mm}$$
 ```python run
 from math import tan, radians
 
-p = 3  # profondeur, en mm
-for alpha in (45, 30):
-    e = p * tan(radians(alpha))  # Python calcule en radians
-    print(f"demi-angle {alpha}° : élargissement {e:.2f} mm".replace(".", ","))
+DEPTH = 3  # mm, depth of the countersink
+
+for half_angle in (45, 30):
+    widening = DEPTH * tan(radians(half_angle))  # Python uses radians
+    text = f"{widening:.2f}".replace(".", ",")
+    print(f"demi-angle {half_angle}° : élargissement {text} mm")
 ```
 
 ![1. Coupe d'une fraisure de profondeur 3 mm et de demi-angle α : l'élargissement est le côté opposé. 2. La courbe de l'élargissement 3 tan α pour α de 0° à 60° : 1,73 mm à 30°, 3 mm à 45°, 5,2 mm à 60°](img/trigo-triangle-graphe-ex1.svg)
@@ -618,11 +661,19 @@ $$L = \sqrt{4^2 + 1{,}2^2} = \sqrt{17{,}44} \approx 4{,}18 \text{ m}$$
 ```python run
 from math import atan, degrees, sqrt
 
-h, d = 1.2, 4  # hauteur et avancée, en m
-alpha = degrees(atan(h / d))
-L = sqrt(d**2 + h**2)
-verdict = "oui" if alpha < 20 else "non"
-print(f"angle : {alpha:.1f}° ; longueur : {L:.2f} m".replace(".", ",") + f" ; convient : {verdict}")
+HEIGHT = 1.2    # m, height of the platform
+ADVANCE = 4     # m, horizontal length
+MAX_ANGLE = 20  # degrees, limit of the carts
+
+
+def fr(value, digits):
+    return f"{value:.{digits}f}".replace(".", ",")
+
+
+angle = degrees(atan(HEIGHT / ADVANCE))
+ramp = sqrt(ADVANCE**2 + HEIGHT**2)
+print(f"angle : {fr(angle, 1)}° ; longueur : {fr(ramp, 2)} m")
+print("la rampe convient" if angle <= MAX_ANGLE else "trop raide")
 ```
 
 ![La courbe de la pente tan α pour α de 0° à 30° : la pente 0,3 correspond à 16,7°, et l'angle limite 20° à une pente de 0,36](img/trigo-triangle-graphe-ex2.svg)
@@ -645,7 +696,7 @@ Pour vérifier la hauteur d'un silo, un technicien se place à 25 m de sa paroi,
 
 **Solution**
 
-1. **Hauteur.** Le triangle rectangle part de l'œil : le côté adjacent à l'angle de 38° est la distance horizontale, 25 m ; le côté opposé est la partie du silo au-dessus de l'œil. On utilise la tangente :
+1. **Hauteur.** Le triangle rectangle part de l'œil. Le côté adjacent à l'angle de 38° est la distance horizontale, 25 m. Le côté opposé est la partie du silo au-dessus de l'œil. On utilise la tangente :
 
    $$25 \times \tan 38° \approx 25 \times 0{,}7813 \approx 19{,}53 \text{ m}$$
 
@@ -718,10 +769,12 @@ FAR_DISTANCE = 40    # m, second position
 def fr(value, digits=2):
     return f"{value:.{digits}f}".replace(".", ",")
 
+
 above_eye = DISTANCE * tan(radians(SIGHT_ANGLE))
 height = EYE + above_eye
 far_angle = degrees(atan(above_eye / FAR_DISTANCE))
-print(f"partie au-dessus de l'œil : {fr(above_eye)} m ; hauteur du silo : {fr(height)} m")
+print(f"partie au-dessus de l'œil : {fr(above_eye)} m")
+print(f"hauteur du silo : {fr(height)} m")
 print(f"angle à lire à {FAR_DISTANCE} m : {fr(far_angle, 1)}°")
 ```
 
@@ -732,6 +785,7 @@ print(f"angle à lire à {FAR_DISTANCE} m : {fr(far_angle, 1)}°")
 - **Triangle de visée.** Il part de l'œil, à 1,6 m du sol ; son angle droit est sur la paroi du silo.
 - **Côté adjacent.** L'horizontale de 25 m (tirets verts).
 - **Côté opposé.** La partie du silo au-dessus de l'œil (orange), 19,53 m.
+- **Précision.** Avec 39° au lieu de 38°, on trouverait environ 0,71 m de plus. Le résultat au centimètre est un arrondi de calcul, pas la précision de la mesure.
 - **Interprétation.** L'oubli le plus courant est la hauteur de l'œil : sans elle, on trouverait 19,53 m au lieu de 21,13 m.
 
 ## Exercice 5 — Installer un convoyeur incliné
@@ -762,7 +816,7 @@ Un convoyeur à bande droit doit monter des cartons du sol jusqu'à une mezzanin
 
 3. **Hauteur maximale.** Avec 7 m et 18° : $7 \times \tan 18° \approx 7 \times 0{,}3249 \approx 2{,}27$ m, moins que les 2,5 m demandés.
 
-   Il faut donc libérer environ 0,69 m de place au sol, ou bien monter en deux tronçons.
+   Il manque environ 0,7 m de place au sol. Sur le chantier, on arrondit l'avancée au-dessus : avec 7,70 m, l'angle reste sous 18°. Sinon, on monte en deux tronçons, avec un virage entre les deux.
 
 ::: demonstration
 
@@ -832,8 +886,10 @@ MAX_ANGLE = 18     # degrees, beyond it the boxes slide
 def fr(value, digits=2):
     return f"{value:.{digits}f}".replace(".", ",")
 
+
 angle_7m = degrees(atan(HEIGHT / FLOOR))
-print(f"angle avec {FLOOR} m : {fr(angle_7m, 1)}° ; convient : {'oui' if angle_7m <= MAX_ANGLE else 'non'}")
+verdict = "oui" if angle_7m <= MAX_ANGLE else "non"
+print(f"angle avec {FLOOR} m : {fr(angle_7m, 1)}° ; convient : {verdict}")
 floor_needed = HEIGHT / tan(radians(MAX_ANGLE))
 belt = HEIGHT / sin(radians(MAX_ANGLE))
 print(f"à {MAX_ANGLE}° : avancée {fr(floor_needed)} m ; bande {fr(belt)} m")
@@ -841,7 +897,7 @@ max_height = FLOOR * tan(radians(MAX_ANGLE))
 print(f"hauteur maximale avec {FLOOR} m : {fr(max_height)} m")
 ```
 
-![Exercice 5 : avancée au sol nécessaire, 2,5 / tan α, pour monter des pièces de 2,5 m, quand l'angle α du convoyeur va de 10° à 30° ; la place disponible est de 7 m (ligne verte) ; à l'angle maximal de 18°, il faut 7,69 m ; avec 7 m, l'angle serait de 19,7°](img/trigo-triangle-convoyeur.svg)
+![Exercice 5 : avancée au sol nécessaire, 2,5 / tan α, pour monter des cartons à 2,5 m de haut, quand l'angle α du convoyeur va de 10° à 30° ; la place disponible est de 7 m (ligne verte) ; à l'angle maximal de 18°, il faut 7,69 m ; avec 7 m, l'angle serait de 19,7°](img/trigo-triangle-convoyeur.svg)
 
 **Sur le graphe.**
 
@@ -855,7 +911,7 @@ print(f"hauteur maximale avec {FLOOR} m : {fr(max_height)} m")
 
 **Difficulté : 4/5**
 
-**Énoncé.** Un banc d'essai est incliné de 20° sur l'horizontale. Un chariot de poids 200 N (force verticale) y est retenu par un vérin **parallèle au plan incliné**. Les roulements du chariot reprennent la part du poids perpendiculaire au plan.
+Un banc d'essai est incliné de 20° sur l'horizontale. Un chariot de poids 200 N (force verticale) y est retenu par un vérin **parallèle au plan incliné**. Les roulements du chariot reprennent la part du poids perpendiculaire au plan. On ne tient pas compte des frottements.
 
 ![Le banc incliné de 20° : le chariot, son poids P = 200 N vertical, partagé en une part le long du plan, P sin 20° ≈ 68 N, retenue par le vérin, et une part perpendiculaire au plan, P cos 20° ≈ 188 N, reprise par les roulements ; l'angle de 20° se retrouve entre le poids et la perpendiculaire au plan](img/trigo-triangle-banc.svg)
 
@@ -877,9 +933,13 @@ print(f"hauteur maximale avec {FLOOR} m : {fr(max_height)} m")
 
 3. **Le vérin.** À 20°, $68{,}4 \text{ N} < 100$ N : le vérin retient le chariot. L'angle limite est celui pour lequel la part le long du plan atteint 100 N :
 
-   $$200 \times \sin\alpha = 100 \iff \sin\alpha = 0{,}5 \iff \alpha = 30°$$
+   $$200 \times \sin\alpha = 100$$
 
-   À 30°, le vérin travaille à sa limite, **sans aucune marge**. En pratique, on choisit un vérin 1,5 à 2 fois plus fort que la force calculée : pour un banc réglable jusqu'à 30°, il faut un vérin de 150 à 200 N.
+   On divise les deux membres par 200 :
+
+   $$\sin\alpha = \frac{100}{200} = 0{,}5$$
+
+   La touche Arcsin donne $\alpha = 30°$. À cet angle, le vérin travaille à sa limite, **sans aucune marge**. On garde donc une réserve : un vérin 1,5 fois plus fort, soit 150 N, laisserait de la marge à 30°.
 
 ::: demonstration
 
@@ -948,12 +1008,20 @@ $$\sin\alpha_{\lim} = \frac{100}{200} = 0{,}5$$
 ```python run
 from math import sin, cos, asin, radians, degrees
 
-P = 200  # poids du chariot, en N
-F_verin = P * sin(radians(20))
-F_roulements = P * cos(radians(20))
-alpha_limite = degrees(asin(100 / P))
-print(f"vérin : {F_verin:.1f} N ; roulements : {F_roulements:.1f} N".replace(".", ","))
-print(f"angle limite pour un vérin de 100 N : {alpha_limite:.0f}°")
+WEIGHT = 200    # N, weight of the cart
+SLOPE = 20      # degrees, angle of the bench
+CYLINDER = 100  # N, maximal force of the cylinder
+
+
+def fr(value):
+    return f"{value:.1f}".replace(".", ",")
+
+
+along = WEIGHT * sin(radians(SLOPE))
+across = WEIGHT * cos(radians(SLOPE))
+max_angle = degrees(asin(CYLINDER / WEIGHT))
+print(f"vérin : {fr(along)} N ; roulements : {fr(across)} N")
+print(f"angle limite pour un vérin de {CYLINDER} N : {max_angle:.0f}°")
 ```
 
 ![Les courbes de la part retenue par le vérin, 200 sin α (orange), et de la part sur les roulements, 200 cos α (bleu), pour α de 0° à 60° ; en 20°, 68,4 N et 187,9 N ; la ligne des 100 N du vérin coupe la courbe orange en 30°](img/trigo-triangle-graphe-ex3.svg)
@@ -971,7 +1039,7 @@ print(f"angle limite pour un vérin de 100 N : {alpha_limite:.0f}°")
 
 **Difficulté : 5/5**
 
-**Énoncé.** Une trémie distribue des granulés de plastique à une presse à injecter. Elle est faite de deux parois en tôle inclinées, fermées par deux flasques verticaux : sa coupe est un trapèze isocèle. L'ouverture du haut mesure 1,2 m, la sortie du bas 0,3 m, et la hauteur 0,9 m.
+Une trémie distribue des granulés de plastique à une presse à injecter. Elle est faite de deux parois en tôle inclinées, fermées par deux flasques verticaux : sa coupe est un trapèze isocèle. L'ouverture du haut mesure 1,2 m, la sortie du bas 0,3 m, et la hauteur 0,9 m.
 
 Les granulés ne s'écoulent bien que si chaque paroi fait **au moins 60°** avec l'horizontale. Un capteur de niveau bas $C$ doit être percé dans une paroi, à l'endroit où la largeur intérieure de la trémie vaut 0,6 m.
 
@@ -979,7 +1047,7 @@ Les granulés ne s'écoulent bien que si chaque paroi fait **au moins 60°** ave
 
 **Rappel.** Le [théorème de Pythagore](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md) : dans un triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des deux autres côtés.
 
-**Rappel.** Le [théorème de Thalès](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md) : deux droites parallèles qui coupent les côtés d'un triangle découpent un triangle réduit, dont les côtés sont proportionnels à ceux du grand triangle.
+**Rappel.** Le [théorème de Thalès](../fil-2-geometrie-vecteurs/thales-mise-a-lechelle.md) : si deux droites parallèles coupent les côtés d'un triangle, elles forment un triangle réduit. Ses côtés sont proportionnels à ceux du grand triangle.
 
 1. Calculer l'angle $\alpha$ d'une paroi avec l'horizontale. Les granulés s'écoulent-ils ?
 2. Calculer la longueur d'une paroi, du bord bas au bord haut, pour la découpe de la tôle.
@@ -990,16 +1058,22 @@ Les granulés ne s'écoulent bien que si chaque paroi fait **au moins 60°** ave
 
 1. **Angle.** Chaque paroi avance de $(1{,}2 - 0{,}3) / 2 = 0{,}45$ m pour une hauteur de 0,9 m. Dans le triangle rectangle sous la paroi, $\tan\alpha = 0{,}9 / 0{,}45 = 2$, d'où $\alpha \approx 63{,}4°$. C'est plus que 60° : les granulés s'écoulent.
 2. **Longueur de paroi.** D'après le théorème de Pythagore, $\sqrt{0{,}9^2 + 0{,}45^2} = \sqrt{1{,}0125} \approx 1{,}006$ m, soit 1 006 mm.
-3. **Point $S$ et capteur.** Les largeurs horizontales sont parallèles. Le théorème de Thalès dans le triangle de sommet $S$ donne $s / (s + 0{,}9) = 0{,}3 / 1{,}2$, d'où $s = 0{,}3$ m. La largeur 0,6 m est la moitié de 1,2 m : elle se trouve à mi-distance de $S$, soit à 0,6 m de $S$, donc 0,3 m au-dessus de la sortie.
+3. **Point $S$ et capteur.** Les largeurs sont horizontales, donc parallèles. On note $s$ la distance de $S$ à la sortie. Le théorème de Thalès donne :
+
+   $$\frac{s}{s + 0{,}9} = \frac{0{,}3}{1{,}2}$$
+
+   Le produit en croix donne $1{,}2\,s = 0{,}3\,s + 0{,}27$, puis $0{,}9\,s = 0{,}27$ et $s = 0{,}3$ m. L'ouverture est donc à 1,2 m de $S$.
+
+   La largeur 0,6 m est la moitié de l'ouverture. Elle est donc à la moitié de cette distance, 0,6 m de $S$ : le capteur est 0,3 m au-dessus de la sortie.
 4. **Perçage.** Le long de la tôle, la hauteur 0,3 m correspond à $0{,}3 / \sin\alpha \approx 0{,}335$ m : on perce à 335 mm du bord bas.
 
 ::: demonstration
 
 **Données.** Ouverture $B = 1{,}2$ m ; sortie $b = 0{,}3$ m ; hauteur $H = 0{,}9$ m ; angle minimal 60° ; largeur au capteur $\ell = 0{,}6$ m.
 
-**On cherche.** L'angle $\alpha$, la longueur $p$ de la paroi, la distance $s$ de $S$ à la sortie, la hauteur $h_C$ du capteur et la distance $c$ du perçage le long de la tôle.
+**On cherche.** L'angle $\alpha$ et la longueur $p$ de la paroi. Puis la distance $s$ de $S$ à la sortie, la hauteur $h_C$ du capteur et la distance $c$ du perçage le long de la tôle.
 
-**Raisonnement.** Démonstration directe : la tangente donne l'angle, le théorème de Pythagore la longueur de paroi, le théorème de Thalès la position du capteur, le sinus le report sur la tôle.
+**Raisonnement.** Démonstration directe : la tangente donne l'angle et le théorème de Pythagore la longueur de paroi. Le théorème de Thalès place le capteur, puis le sinus donne le report sur la tôle.
 
 **Étape 1, l'angle et la longueur de paroi.**
 
@@ -1072,7 +1146,7 @@ $$c \approx \frac{0{,}3}{0{,}894} \approx 0{,}335 \text{ m}$$
 
 Contrôle avec le théorème de Thalès le long de la paroi : $1{,}006 \times 0{,}3 / 0{,}9 \approx 0{,}335$ m.
 
-**Conclusion.** Les parois font environ 63,4° avec l'horizontale : les granulés s'écoulent. Chaque paroi mesure 1 006 mm ; le point $S$ est 0,3 m sous la sortie, et le trou du capteur se perce à 335 mm du bord bas, le long de la tôle.
+**Conclusion.** Les parois font environ 63,4° avec l'horizontale : les granulés s'écoulent. Chaque paroi mesure 1 006 mm. Le point $S$ est 0,3 m sous la sortie. Le trou du capteur se perce à 335 mm du bord bas, le long de la tôle.
 
 :::
 
@@ -1089,14 +1163,18 @@ SENSOR_WIDTH = 0.6  # m, inner width at the sensor
 def fr(value, digits=3):
     return f"{value:.{digits}f}".replace(".", ",")
 
+
 offset = (TOP - OUTLET) / 2
 angle = atan(HEIGHT / offset)
-print(f"avancée : {fr(offset, 2)} m ; angle : {fr(degrees(angle), 1)}° ; écoulement : {'oui' if degrees(angle) >= MIN_ANGLE else 'non'}")
+flows = "oui" if degrees(angle) >= MIN_ANGLE else "non"
+print(f"avancée : {fr(offset, 2)} m ; angle : {fr(degrees(angle), 1)}°")
+print(f"écoulement : {flows}")
 wall = sqrt(HEIGHT ** 2 + offset ** 2)
-print(f"paroi : {fr(wall)} m, soit {round(wall * 1000)} mm")
+print(f"longueur de paroi : {fr(wall)} m")
 apex = OUTLET * HEIGHT / (TOP - OUTLET)
 sensor_height = SENSOR_WIDTH / TOP * (apex + HEIGHT) - apex
-print(f"S est à {fr(apex, 1)} m sous la sortie ; capteur à {fr(sensor_height, 1)} m au-dessus")
+print(f"S est à {fr(apex, 1)} m sous la sortie")
+print(f"capteur à {fr(sensor_height, 1)} m au-dessus de la sortie")
 drill = sensor_height / sin(angle)
 print(f"perçage à {round(drill * 1000)} mm du bord bas, le long de la tôle")
 ```
@@ -1109,42 +1187,67 @@ print(f"perçage à {round(drill * 1000)} mm du bord bas, le long de la tôle")
 - **Zone rouge.** Sous 60°, les granulés restent collés aux parois.
 - **Point violet.** La limite est atteinte pour une sortie d'environ 0,16 m.
 - **Point orange.** La trémie prévue, avec sa sortie de 0,3 m, a des parois à 63,4°.
-- **Interprétation.** La marge est de 3,4° : réduire la sortie sous 0,16 m bloquerait l'écoulement.
+- **Interprétation.** La marge est de 3,4°. À 0,16 m, l'angle vaut 59,98°, juste sous la limite : on garde au moins 0,17 m, où l'angle vaut 60,2°.
 
-**Décision : on découpe deux parois de 1 006 mm, inclinées à 63,4°, et on perce le trou du capteur de niveau bas à 335 mm du bord bas de la tôle ; la sortie de 0,3 m ne doit pas être réduite sous 0,16 m.**
+**Décision : on découpe deux parois de 1 006 mm, inclinées à 63,4°. On perce le trou du capteur à 335 mm du bord bas de la tôle. La sortie de 0,3 m peut être réduite, mais jamais sous 0,17 m.**
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Il faut une calculatrice réglée en degrés.
+
+1. Un triangle $DEF$ est rectangle en $E$. Pour l'angle $\widehat{EDF}$, quel côté est l'hypoténuse, lequel est le côté adjacent, lequel est le côté opposé ?
+2. On tire un chariot avec une force de 200 N, inclinée de 60° sur l'horizontale.
+   - **Question a.** Quelle part de la force fait avancer le chariot ?
+   - **Question b.** Quelle part le soulève ?
+3. Une rampe monte de 1 m pour une avancée horizontale de 5 m. Quel est son angle avec le sol, au dixième de degré ?
+4. Léa tape $\cos 60$ sur sa calculatrice et lit environ $-0{,}95$. Que s'est-il passé, et quel nombre doit-elle trouver ?
+5. Cette question vient du cours sur le théorème de Pythagore. Un triangle rectangle a une hypoténuse de 13 cm et un côté de 12 cm. Combien mesure le troisième côté ?
+
+**Solution**
+
+1. **L'hypoténuse est $\boldsymbol{DF}$, le côté adjacent $\boldsymbol{DE}$, le côté opposé $\boldsymbol{EF}$.** L'hypoténuse est en face de l'angle droit, et le côté adjacent part du sommet $D$. À revoir : [Les trois côtés d'un triangle rectangle](#les-trois-cotes-d-un-triangle-rectangle).
+2. **100 N, et environ 173 N.** La force est l'hypoténuse. À revoir : [Exemple travaillé](#exemple-travaille).
+   - **Réponse a.** On multiplie 200 par le cosinus de 60°, qui vaut 0,5.
+   - **Réponse b.** On multiplie 200 par le sinus de 60°, environ 0,866.
+3. **Environ 11,3°.** La tangente vaut 1 divisé par 5, soit 0,2, et la touche Arctan donne l'angle. À revoir : [Retrouver un angle à la calculatrice](#retrouver-un-angle-a-la-calculatrice).
+4. **La calculatrice est réglée en radians ; en degrés, elle affiche 0,5.** Le cosinus d'un angle aigu est toujours entre 0 et 1. À revoir : le piège n°3 dans [Pièges classiques](#pieges-classiques).
+5. **5 cm.** 169 moins 144 donne 25, et la racine carrée de 25 est 5. À revoir : [Le théorème de Pythagore](../fil-2-geometrie-vecteurs/pythagore-controle-equerre.md).
+
+## L'essentiel
+
 - Les côtés se nomment pour l'angle étudié : hypoténuse, côté adjacent, côté opposé.
-- Trois quotients qui ne dépendent que de l'angle :
+- Trois quotients qui ne dépendent que de l'angle, dans un triangle rectangle :
   - $\boldsymbol{\cos \widehat{A} = \dfrac{\text{adjacent}}{\text{hypoténuse}}}$
   - $\boldsymbol{\sin \widehat{A} = \dfrac{\text{opposé}}{\text{hypoténuse}}}$
   - $\boldsymbol{\tan \widehat{A} = \dfrac{\text{opposé}}{\text{adjacent}}}$
-- Partager une force $F$ inclinée de $\theta$ : la part dans la direction voulue, puis la part perpendiculaire :
-  - $\boldsymbol{F_{\parallel} = F \times \cos\theta}$
-  - $\boldsymbol{F_{\perp} = F \times \sin\theta}$
+- Partager une force $F$ inclinée de $\theta$ sur l'horizontale : la part horizontale, puis la part verticale :
+  - $\boldsymbol{F_h = F \times \cos\theta}$
+  - $\boldsymbol{F_v = F \times \sin\theta}$
 - Retrouver un angle : touches Arccos, Arcsin, Arctan de la calculatrice, réglée en degrés.
+- À quoi cela sert : mesurer une hauteur sans grimper, régler une rampe, choisir un vérin, tracer une tôle inclinée.
 - Image mentale : le triangle d'hypoténuse 1, dont les côtés de l'angle droit mesurent le cosinus et le sinus.
-- À l'atelier : forces inclinées, rampes, chanfreins et fraisures, angles d'outils.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
 | Partager une force inclinée | $F \times \cos\theta$ et $F \times \sin\theta$ | Exemple travaillé |
-| Calculer un côté à partir de l'hypoténuse | $h = L \sin\alpha$, $d = L \cos\alpha$ | Exercice 1 |
-| Calculer une largeur à partir d'une profondeur | $\tan\alpha = \frac{\text{opposé}}{\text{adjacent}}$ | Exercice 2 |
+| Calculer un côté à partir de l'hypoténuse | opposé : hypoténuse $\times \sin\alpha$ ; adjacent : hypoténuse $\times \cos\alpha$ | Exercice 1 |
+| Calculer une largeur à partir d'une profondeur | largeur = profondeur $\times \tan\alpha$, avec $\alpha$ le demi-angle | Exercice 2 |
 | Retrouver un angle | touche Arctan, Arccos ou Arcsin, en degrés | Exercice 3 |
 | Mesurer une hauteur inaccessible | distance $\times \tan$ (angle de visée), plus la hauteur de l'œil | Exercice 4 |
-| Respecter un angle maximal avec une place limitée | $d = h / \tan\alpha$, $L = h / \sin\alpha$ | Exercice 5 |
-| Dimensionner un vérin | part le long du mouvement, puis marge | Exercice 6 |
-| Tracer une pièce en tôle inclinée | tangente, Pythagore, Thalès, report $h / \sin\alpha$ | Exercice 7 |
+| Respecter un angle maximal avec une place limitée | avancée = hauteur $/ \tan\alpha$ ; longueur = hauteur $/ \sin\alpha$ | Exercice 5 |
+| Dimensionner un vérin | poids $\times \sin\alpha$ le long du plan incliné, puis une marge | Exercice 6 |
+| Tracer une pièce en tôle inclinée | angle par la tangente, longueur par Pythagore ; report sur la tôle : hauteur $/ \sin\alpha$ | Exercice 7 |
 
 # Ressources et liens
 
 ## Sources du cours
 
-- [Daniel Perrin, *Autour du théorème de Thalès*, université Paris-Saclay](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/Conferences/ThalesDP.pdf) : preuves « Le cosinus ne dépend que de l'angle », « Le sinus ne dépend que de l'angle ».
+- [Daniel Perrin, *Autour du théorème de Thalès*, université Paris-Saclay](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/Conferences/ThalesDP.pdf) : preuve « Le cosinus ne dépend que de l'angle ».
+- [Préparation au CAPES, *Leçon 18, Proportionnalité et géométrie*, université Lyon 1](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L18_proportionalite_geometrie.pdf) : théorème de Thalès, dans les preuves « Le cosinus ne dépend que de l'angle » et « Le sinus ne dépend que de l'angle ».
 - [Préparation au CAPES, *Leçon 9, Trigonométrie : applications, démonstrations*, université Lyon 1](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L9_DEMO_Trigo_Applications.pdf) : preuves « La tangente est le quotient du sinus par le cosinus », « La somme des carrés du cosinus et du sinus ».
 - [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf) : preuve « Une tangente donnée correspond à un seul angle aigu ».
 
@@ -1155,5 +1258,5 @@ print(f"perçage à {round(drill * 1000)} mm du bord bas, le long de la tôle")
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer une longueur avec cosinus, sinus ou tangente](https://youtu.be/BscM5Iti3zI)
 - [Yvan Monka — Cosinus, sinus, tangente (3ème)](https://www.youtube.com/results?search_query=yvan+monka+cosinus+sinus+tangente+3%C3%A8me)
 - [YouTube — décomposer une force sur un plan incliné](https://www.youtube.com/results?search_query=d%C3%A9composer+une+force+plan+inclin%C3%A9)
-- [Ilemaths — exercices de trigonométrie](https://www.ilemaths.net/)
+- [Ilemaths — exercices de mathématiques par classe](https://www.ilemaths.net/)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

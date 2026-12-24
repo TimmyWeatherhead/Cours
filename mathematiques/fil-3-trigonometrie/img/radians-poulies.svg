@@ -14,8 +14,8 @@
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110.0" y="394.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 80</text>
 <line x1="226.0" y1="402.0" x2="514.0" y2="402.0" stroke="#6b7280" stroke-width="1.5" marker-end="url(#ag2)" marker-start="url(#ag2)"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370.0" y="394.0" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">Ø 200</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="309.6" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">moteur</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="110" y="327.6" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">1450 tr/min</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100" y="316" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">moteur</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="100" y="334" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">1450 tr/min</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370" y="260" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">broche</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="370" y="280" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">≈ 580 tr/min</text>
 <line x1="178.2" y1="128.9" x2="234.8" y2="109.0" stroke="#ea580c" stroke-width="3" marker-end="url(#ao)"/>

@@ -43,7 +43,7 @@
 <circle cx="410.0" cy="215.1" r="6" fill="#7c3aed"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="420.0" y="235.11627906976744" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">30° : limite</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="140.0" y="205.11627906976744" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">vérin : 100 N</text>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="153.01944851738827" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">200 sin α</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="660.0" y="168.0" font-size="14" fill="#ea580c" text-anchor="middle" font-weight="bold">200 sin α</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="470.0" y="117.75355500582813" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">200 cos α</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="402" font-size="14" fill="#374151" text-anchor="middle">Tant que la courbe orange reste sous 100 N, le vérin tient.</text>
 </svg>

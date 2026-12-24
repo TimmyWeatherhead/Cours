@@ -5,17 +5,34 @@ niveau: intermediaire
 classe: Terminale
 filiere: [lycée]
 tags: [terminale, complexes, forme algébrique, module, argument, forme exponentielle, vibrations]
+metiers: [Électricité, Maintenance, Conception mécanique et calcul]
 ordre: 4
-resume: La forme algébrique a + ib, le module et l'argument, la forme exponentielle reiθ, puis les complexes comme outil des vibrations : une sinusoïde devient une flèche.
+resume: Un nombre complexe est un point du plan, ou une flèche avec une longueur et un angle. Multiplier deux complexes, c'est multiplier les longueurs et additionner les angles. On s'en sert pour faire tourner une figure, résoudre des équations sans solution réelle et additionner des vibrations.
 ---
 
 > **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [formules d'addition](formules-addition.md) · [radians et cercle trigonométrique](radians-cercle-trigo.md) · [second degré](../fil-1-linearite/polynomes-second-degre.md) (fil 1) · **Sert à** : [polynômes et racines complexes](polynomes-racines-complexes.md) · [changement de base : multiplier par eⁱᶿ](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) (fil 2) → [transmissions et vibrations](transmissions-engrenages-vibrations.md) (BUT)
 
-> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · nombres complexes : point de vue algébrique (forme algébrique, conjugué), point de vue géométrique (module, argument, forme trigonométrique), nombres complexes et trigonométrie (forme exponentielle) ; équations polynomiales (équation du second degré à coefficients réels) ; aussi en STI2D (forme algébrique dès la première, forme exponentielle en terminale)
+> **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · nombres complexes : point de vue algébrique (forme algébrique, conjugué), point de vue géométrique (module, argument, forme trigonométrique), nombres complexes et trigonométrie (forme exponentielle) ; équations polynomiales (équation du second degré à coefficients réels) ; utilisation en géométrie (module et argument d'un quotient, racines n-ièmes de l'unité) ; aussi en STI2D (forme algébrique dès la première, forme exponentielle en terminale)
+
+**À la fin de ce cours, vous saurez :**
+
+- calculer une somme, un produit et un quotient de nombres complexes (exercices 1 et 4) ;
+- résoudre une équation du second degré qui n'a pas de solution réelle (exercice 2) ;
+- écrire un nombre complexe sous forme exponentielle et calculer une puissance (exercice 3) ;
+- contrôler un angle droit et répartir des trous sur un cercle (exercices 4 et 5) ;
+- additionner deux vibrations et équilibrer un rotor (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
 ## Un nombre qui est aussi un point
+
+Vous cherchez un ami dans un parc. Il vous dit : « avance de 3 pas, puis fais 4 pas à gauche ». Il peut aussi dire : « tourne-toi vers le grand arbre et fais 5 pas ». Un nombre complexe contient ces deux façons de situer un point.
 
 <!-- zone-niveau nombre-point-plan : Seconde → Terminale -->
 ::: niveau Seconde
@@ -89,10 +106,16 @@ Donc $i \times i = -1$.
 Le vecteur $\overrightarrow{OM}$ peut aussi se décrire par sa **longueur** et sa **direction** :
 
 - **Module.** La longueur $OM$, notée $|z|$ ou $r$ : l'hypoténuse d'un triangle rectangle de côtés $|a|$ et $|b|$.
-- **Argument.** Une mesure de l'angle orienté entre l'axe des réels et $\overrightarrow{OM}$, notée $\arg z$ ou $\theta$, définie à un multiple de $2\pi$ près.
+- **Argument.** Si $z$ n'est pas nul, une mesure de l'angle orienté entre l'axe des réels et $\overrightarrow{OM}$, notée $\arg z$ ou $\theta$, définie à un multiple de $2\pi$ près.
 - **Passage.** Par la trigonométrie : $a = r\cos\theta$ et $b = r\sin\theta$.
 
 ![1. Le point z = a + ib dans le plan, avec ses coordonnées a et b, sa longueur r et son angle θ. 2. Multiplier par i fait tourner d'un quart de tour : 1, i, −1, −i, puis retour à 1. 3. Le produit de z₁ (longueur 2, angle 15°) et z₂ (longueur 1,5, angle 40°) est une flèche de longueur 3 et d'angle 55°](img/nombres-complexes-plan.svg)
+
+::: facile
+La flèche part du point $O$ et va au point $M$.
+On mesure sa longueur : c'est le **module**.
+On mesure son angle avec l'axe horizontal : c'est l'**argument**.
+:::
 
 ## Multiplier, c'est allonger et tourner
 
@@ -113,7 +136,7 @@ Multiplier par $i$ (longueur 1, angle $\frac{\pi}{2}$) ne change pas la longueur
 Voici la propriété centrale : pour multiplier deux complexes, on **multiplie leurs longueurs** et on **additionne leurs angles** (dessin 3). Multiplier par $i$ (longueur 1, angle 90°) ne change pas la longueur et ajoute 90° : c'est bien le quart de tour.
 :::
 
-Pour écrire cela simplement, on note $e^{i\theta}$ la flèche de longueur 1 et d'angle $\theta$. La règle « les angles s'additionnent quand on multiplie » devient $e^{ia} \cdot e^{ib} = e^{i(a + b)}$, la même règle que pour les puissances ordinaires. Tout complexe s'écrit alors $z = r\,e^{i\theta}$ : une longueur $r$ fois une direction $e^{i\theta}$.
+Pour écrire cela simplement, on note $e^{i\theta}$ la flèche de longueur 1 et d'angle $\theta$. La règle « les angles s'additionnent quand on multiplie » devient $e^{i\theta} \cdot e^{i\theta'} = e^{i(\theta + \theta')}$, la même règle que pour les puissances ordinaires. Tout complexe non nul s'écrit alors $z = r\,e^{i\theta}$ : une longueur $r$ fois une direction $e^{i\theta}$.
 
 ```mermaid
 flowchart TB
@@ -137,7 +160,7 @@ Multiplier par $i$ ajoute 90° : c'est 1 quart de tour.
 ::: niveau Seconde
 Tout ce qui tourne ou vibre se décrit par une longueur et un angle : un bras de robot, une manivelle, une vibration.
 
-Deux vibrations de 3 µm et 4 µm, décalées d'un quart de tour, s'ajoutent comme deux vecteurs perpendiculaires. L'amplitude totale est donc l'hypoténuse : $\sqrt{3^2 + 4^2} = 5$ µm, et non 7 µm. Les complexes de Terminale ramènent ces calculs à de l'algèbre.
+Deux vibrations de 3 µm et 4 µm (le micromètre, µm, est un millième de millimètre), décalées d'un quart de tour, s'ajoutent comme deux vecteurs perpendiculaires. L'amplitude totale est donc l'hypoténuse : $\sqrt{3^2 + 4^2} = 5$ µm, et non 7 µm. Les complexes de Terminale ramènent ces calculs à de l'algèbre.
 :::
 
 ::: niveau Première
@@ -150,7 +173,17 @@ Deux vibrations de même fréquence, d'amplitudes 3 µm et 4 µm et décalées d
 Tout ce qui tourne ou vibre se décrit par une longueur et un angle : un bras de robot, une manivelle, une vibration (amplitude et phase). Avec les complexes, faire tourner devient multiplier, et additionner deux vibrations devient additionner deux flèches. Les calculs de trigonométrie, longs et pleins de pièges, se réduisent à de l'algèbre.
 :::
 
-> **À retenir** : un complexe a deux écritures. La forme **algébrique** $a + ib$ sert à additionner ; la forme **exponentielle** $r e^{i\theta}$ sert à multiplier et à tourner.
+> **À retenir** : un complexe a deux écritures.
+>
+> - **Forme algébrique.** $a + ib$ sert à additionner.
+> - **Forme exponentielle.** $r e^{i\theta}$ sert à multiplier et à tourner.
+
+::: facile
+Une machine vibre.
+On dessine la vibration avec 1 flèche.
+Une longue flèche veut dire une forte vibration.
+Pour ajouter 2 vibrations, on met les 2 flèches bout à bout.
+:::
 
 # Les formules
 
@@ -165,6 +198,11 @@ $$(a + ib) + (c + id) = (a + c) + i(b + d)$$
 Pour le produit, on développe, puis $i \cdot i = -1$ fait passer le terme $bd$ dans la partie réelle :
 
 $$(a + ib)(c + id) = ac + iad + ibc + i^2 bd = (ac - bd) + i(ad + bc)$$
+
+- $a$ et $c$ : les parties réelles des deux nombres ;
+- $b$ et $d$ : leurs parties imaginaires, qui sont aussi des réels.
+
+Par exemple, $(1 + 2i) + (3 - i) = 4 + i$ et $(1 + 2i)(3 - i) = 3 - i + 6i - 2i^2 = 5 + 5i$.
 
 ::: demonstration Multiplier deux complexes
 
@@ -218,6 +256,14 @@ $$z\,\bar{z} = (a + ib)(a - ib) = a^2 - i^2 b^2 = a^2 + b^2$$
 Pour diviser, on multiplie en haut et en bas par le conjugué du dénominateur. Le bas devient réel, et on sait diviser par un réel :
 
 $$\frac{z_1}{z_2} = \frac{z_1\,\bar{z_2}}{z_2\,\bar{z_2}} = \frac{z_1\,\bar{z_2}}{|z_2|^2}$$
+
+- $z_2$ : un nombre complexe non nul ;
+- $\bar{z_2}$ : son conjugué ;
+- $|z_2|$ : son module, c'est-à-dire la longueur de sa flèche.
+
+Par exemple, divisons $4 + 2i$ par $1 - i$. Le conjugué du dénominateur est $1 + i$, et $1^2 + 1^2 = 2$ :
+
+$$\frac{4 + 2i}{1 - i} = \frac{(4 + 2i)(1 + i)}{2} = \frac{2 + 6i}{2} = 1 + 3i$$
 
 ::: demonstration Diviser avec le conjugué
 
@@ -274,9 +320,13 @@ $$\cos\theta = \frac{a}{r} \qquad \sin\theta = \frac{b}{r}$$
 
 - **Interprétation.** $\cos\theta > 0$ et $\sin\theta > 0$ : la flèche est bien dans le premier quart du plan.
 
-La forme exponentielle rassemble les deux, et la relation d'Euler fait le lien avec la forme algébrique :
+La forme exponentielle rassemble les deux, et la définition de $e^{i\theta}$ fait le lien avec la forme algébrique :
 
 $$z = r\,e^{i\theta} = r(\cos\theta + i\sin\theta)$$
+
+- $r$ : le module de $z$, un réel positif ;
+- $\theta$ : un argument de $z$, en radians ;
+- $e^{i\theta}$ : le nombre $\cos\theta + i\sin\theta$, de module 1.
 
 ::: demonstration La forme exponentielle
 
@@ -319,11 +369,16 @@ En forme exponentielle, le produit se lit directement : longueurs multipliées, 
 
 $$r_1 e^{i\theta_1} \cdot r_2 e^{i\theta_2} = r_1 r_2\, e^{i(\theta_1 + \theta_2)}$$
 
-Pourquoi est-ce vrai ? En développant $(\cos a + i\sin a)(\cos b + i\sin b)$, la partie réelle vaut $\cos a\cos b - \sin a\sin b$ et la partie imaginaire $\sin a\cos b + \cos a\sin b$ : ce sont exactement les [formules d'addition](formules-addition.md), soit $\cos(a + b)$ et $\sin(a + b)$.
+- $r_1$ et $r_2$ : les modules des deux nombres ;
+- $\theta_1$ et $\theta_2$ : leurs arguments.
 
-Une puissance $n$, c'est $n$ fois le même produit : la longueur est élevée à la puissance $n$, l'angle est multiplié par $n$ (formule de Moivre).
+Pourquoi est-ce vrai ? On développe le produit $(\cos\theta_1 + i\sin\theta_1)(\cos\theta_2 + i\sin\theta_2)$. Les [formules d'addition](formules-addition.md) font apparaître $\cos(\theta_1 + \theta_2)$ dans la partie réelle et $\sin(\theta_1 + \theta_2)$ dans la partie imaginaire.
+
+Une puissance $n$ est un produit de $n$ facteurs égaux : la longueur est élevée à la puissance $n$, l'angle est multiplié par $n$ (formule de Moivre).
 
 $$\left(r e^{i\theta}\right)^n = r^n e^{in\theta}$$
+
+Par exemple, $1 + i$ a pour module $\sqrt{2}$ et pour argument $\frac{\pi}{4}$. Donc $(1 + i)^4 = (\sqrt{2})^4\,e^{i\pi} = 4 \times (-1) = -4$.
 
 ::: demonstration La formule de Moivre
 
@@ -370,11 +425,64 @@ $$\left(r e^{i\theta}\right)^n = r^n e^{in\theta}$$
 
 :::
 
+## Diviser et mesurer un angle
+
+En forme exponentielle, la division fait l'inverse de la multiplication : longueurs divisées, angles soustraits.
+
+$$\frac{r_1 e^{i\theta_1}}{r_2 e^{i\theta_2}} = \frac{r_1}{r_2}\,e^{i(\theta_1 - \theta_2)}$$
+
+- $r_1$ et $r_2$ : les modules, avec $r_2 > 0$ ;
+- $\theta_1$ et $\theta_2$ : les arguments.
+
+Par exemple, une flèche de longueur 6 et d'angle 70°, divisée par une flèche de longueur 2 et d'angle 20°, donne une flèche de longueur 3 et d'angle 50°.
+
+Cela sert à mesurer un angle entre trois points. Le vecteur $\overrightarrow{BA}$ a pour affixe $z_A - z_B$, « arrivée moins départ ». Si $A$ et $C$ sont différents de $B$, alors :
+
+$$\left\lvert \frac{z_C - z_B}{z_A - z_B} \right\rvert = \frac{BC}{BA} \qquad \arg\frac{z_C - z_B}{z_A - z_B} = (\overrightarrow{BA}, \overrightarrow{BC})$$
+
+- $z_A$, $z_B$ et $z_C$ : les affixes des points $A$, $B$ et $C$ ;
+- $(\overrightarrow{BA}, \overrightarrow{BC})$ : l'angle orienté qui va de $\overrightarrow{BA}$ à $\overrightarrow{BC}$, à un multiple de $2\pi$ près.
+
+::: demonstration Le quotient, un rapport et un angle
+
+**Données.** $z_1 = r_1 e^{i\theta_1}$ et $z_2 = r_2 e^{i\theta_2}$, avec $r_2 > 0$ ; trois points $A$, $B$, $C$, avec $A$ et $C$ différents de $B$.
+
+**On cherche.** Le quotient de $z_1$ par $z_2$, puis le module et un argument du quotient des affixes de $\overrightarrow{BC}$ et $\overrightarrow{BA}$.
+
+**Raisonnement.** Démonstration directe : on vérifie le quotient par une multiplication, puis on l'applique à deux vecteurs.
+
+**Étape 1, le quotient.**
+
+:::: calcul Vérifier par le produit
+- [3] On multiplie le résultat annoncé par $z_2$. Les modules se multiplient et les angles s'additionnent :
+
+  $$\frac{r_1}{r_2}\,e^{i(\theta_1 - \theta_2)} \times r_2\,e^{i\theta_2} = \frac{r_1 r_2}{r_2}\,e^{i(\theta_1 - \theta_2 + \theta_2)}$$
+
+- [4] On simplifie par $r_2$, et les angles $-\theta_2$ et $\theta_2$ s'annulent. On retrouve $r_1 e^{i\theta_1}$, c'est-à-dire $z_1$.
+- [1] Le nombre qui, multiplié par $z_2$, donne $z_1$ est donc :
+
+  $$\frac{z_1}{z_2} = \frac{r_1}{r_2}\,e^{i(\theta_1 - \theta_2)}$$
+
+::::
+
+**Étape 2, les deux vecteurs.** On prend $z_1 = z_C - z_B$, affixe de $\overrightarrow{BC}$, et $z_2 = z_A - z_B$, affixe de $\overrightarrow{BA}$. Leurs modules sont les longueurs $BC$ et $BA$ : le module du quotient est leur rapport.
+
+**Étape 3, l'angle.** $\theta_1$ et $\theta_2$ sont les angles de $\overrightarrow{BC}$ et de $\overrightarrow{BA}$, mesurés depuis l'axe réel. Leur différence $\theta_1 - \theta_2$ est l'angle qui va de $\overrightarrow{BA}$ à $\overrightarrow{BC}$.
+
+**Conclusion.** Le module du quotient, sans unité, est le rapport des longueurs $BC$ et $BA$. Son argument, en radians, est l'angle orienté de $\overrightarrow{BA}$ à $\overrightarrow{BC}$.
+
+**Source.** [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7, troisième partie, proposition 5 et notation exponentielle](https://exo7.emath.fr/cours/ch_complexes.pdf) pour l'argument d'un produit et d'un inverse.
+
+:::
+
 ## Le second degré quand Δ < 0
 
 Dans les réels, $\Delta < 0$ voulait dire « pas de solution », parce qu'on ne savait pas prendre la racine d'un nombre négatif. Avec $i^2 = -1$, on le sait : $\Delta = i^2 \times (-\Delta)$, donc $\Delta$ est le carré de $i\sqrt{-\Delta}$. La formule habituelle donne deux racines **conjuguées** :
 
 $$z_{1,2} = \frac{-b \pm i\sqrt{-\Delta}}{2a}$$
+
+- $a$, $b$, $c$ : les coefficients réels de l'équation $az^2 + bz + c = 0$, avec $a \neq 0$ ;
+- $\Delta = b^2 - 4ac$ : le discriminant, ici négatif, donc $-\Delta$ est positif.
 
 **Ce que cela représente.**
 
@@ -386,14 +494,14 @@ $$z_{1,2} = \frac{-b \pm i\sqrt{-\Delta}}{2a}$$
 
 - **Interprétation.** La parabole grise $x^2 - 2x + 5 = (x - 1)^2 + 4$, de sommet $(1 \,; 4)$, ne coupe jamais l'axe. Les racines (points violets) sont à la verticale du sommet, à la hauteur $\pm 2 = \pm\sqrt{4}$.
 
-| Notion | Signification | Exemple GMP |
+| Notion | Signification | Exemple à l'atelier |
 |---|---|---|
 | $a + ib$ | coordonnées du point | position dans le plan d'une pièce |
 | $\lvert z \rvert$ | longueur de la flèche | amplitude d'une vibration |
 | $\arg z = \theta$ | angle de la flèche | phase d'une vibration, angle d'un bras |
 | $e^{i\theta}$ | rotation de $\theta$ | changement de repère, rotation d'une pièce |
 
-En classe : les complexes sont au programme de l'enseignement optionnel **mathématiques expertes** de terminale, puis du BUT (électricité, vibrations, repères).
+En classe : les complexes sont au programme de l'option **mathématiques expertes** de terminale générale et de la série STI2D. On les retrouve au BUT (électricité, vibrations, repères).
 
 ::: demonstration Les racines conjuguées
 
@@ -431,7 +539,7 @@ En classe : les complexes sont au programme de l'enseignement optionnel **mathé
 
 :::
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $i$ | nombre dont le carré vaut $-1$ | un quart de tour dans le plan |
 | $z = a + ib$ | nombre complexe, de parties réelle $a$ et imaginaire $b$ | un trou aux coordonnées $X = a$ et $Y = b$, en mm |
@@ -450,15 +558,15 @@ flowchart TB
     N --> E2["Vibrations (BUT)<br/>une sinusoïde<br/>= une flèche"]
 ```
 
-Les formules d'addition étaient longues ; avec les complexes elles tiennent en une ligne : $e^{ia} \cdot e^{ib} = e^{i(a + b)}$. Développer les deux côtés redonne exactement $\cos(a + b)$ et $\sin(a + b)$.
+Les formules d'addition étaient longues ; avec les complexes elles tiennent en une ligne : $e^{i\theta} \cdot e^{i\theta'} = e^{i(\theta + \theta')}$. Développer les deux côtés redonne exactement $\cos(\theta + \theta')$ et $\sin(\theta + \theta')$.
 
-Le second degré gagne aussi : quand $\Delta < 0$, l'équation a quand même deux solutions, complexes. Cela sert dès le BUT. L'équation d'un système masse-ressort-amortisseur est un second degré. Des racines complexes y signifient que la pièce **vibre**, et leur partie imaginaire donne la fréquence des oscillations.
+Le second degré gagne aussi : quand $\Delta < 0$, l'équation a quand même deux solutions, complexes. Cela sert dès le BUT. L'équation d'un système masse-ressort-amortisseur est un second degré. Des racines complexes y signifient que la pièce **vibre**, et leur partie imaginaire donne la vitesse angulaire des oscillations, en radians par seconde. On la divise par $2\pi$ pour avoir la fréquence.
 
 Dans le fil 2, multiplier par $e^{i\theta}$ servira à [changer de repère](../fil-2-geometrie-vecteurs/changement-de-base-complexes.md) : tourner les axes revient à tourner les points dans l'autre sens.
 
 # Exemple travaillé
 
-Soit $z_1 = 3 + 4i$ et $z_2 = 1 - 2i$. Calculer la somme, le produit, le quotient et les modules.
+**Les quatre calculs de base.** On pose $z_1 = 3 + 4i$ et $z_2 = 1 - 2i$. Calculer leur somme, leur produit, leur quotient $z_1 / z_2$ et leurs modules.
 
 **Étape 1, somme.** On additionne parties réelles et parties imaginaires séparément :
 
@@ -467,6 +575,8 @@ $$z_1 + z_2 = (3 + 1) + i(4 - 2) = 4 + 2i$$
 **Étape 2, produit.** On développe les quatre termes, puis on remplace $i^2$ par $-1$ :
 
 $$z_1 z_2 = 3 - 6i + 4i - 8i^2$$
+
+Comme $-8i^2 = +8$ :
 
 $$z_1 z_2 = 3 + 8 - 2i = 11 - 2i$$
 
@@ -495,27 +605,47 @@ Les modules se sont bien multipliés, comme les longueurs des flèches.
 - **Panneau 1.** On met la flèche $z_2$ au bout de $z_1$ (pointillés) : la flèche verte $z_1 + z_2 = 4 + 2i$ est la diagonale du parallélogramme.
 - **Arguments.** La calculatrice donne, à partir du cosinus et du sinus :
 
-  $$\cos(\arg z_1) = \frac{3}{5} \text{ et } \sin(\arg z_1) = \frac{4}{5} \quad \text{donc} \quad \arg z_1 \approx 53{,}1°$$
+  $$\cos(\arg z_1) = \frac{3}{5} \text{ et } \sin(\arg z_1) = \frac{4}{5} \quad \text{donc} \quad \arg z_1 \approx 53{,}13°$$
 
   De même pour $z_2$ :
 
-  $$\cos(\arg z_2) = \frac{1}{\sqrt{5}} \text{ et } \sin(\arg z_2) = \frac{-2}{\sqrt{5}} \quad \text{donc} \quad \arg z_2 \approx -63{,}4°$$
+  $$\cos(\arg z_2) = \frac{1}{\sqrt{5}} \text{ et } \sin(\arg z_2) = \frac{-2}{\sqrt{5}} \quad \text{donc} \quad \arg z_2 \approx -63{,}43°$$
 
-- **Produit.** Angle $53{,}1° + (-63{,}4°) \approx -10{,}3°$, longueur $5 \times \sqrt{5} \approx 11{,}2$ : la flèche de $11 - 2i$ pointe un peu sous l'axe.
-- **Quotient.** Angle $53{,}1° - (-63{,}4°) \approx 116{,}6°$, longueur $5/\sqrt{5} = \sqrt{5} \approx 2{,}2$ : la flèche de $-1 + 2i$ est en haut à gauche.
+- **Produit.** Angle $53{,}13° + (-63{,}43°) \approx -10{,}3°$, longueur $5 \times \sqrt{5} \approx 11{,}2$ : la flèche de $11 - 2i$ pointe un peu sous l'axe.
+- **Quotient.** Angle $53{,}13° - (-63{,}43°) \approx 116{,}6°$, longueur $5/\sqrt{5} = \sqrt{5} \approx 2{,}2$ : la flèche de $-1 + 2i$ est en haut à gauche.
 - **Interprétation.** Le panneau 2, à une échelle deux fois plus petite, montre que multiplier ajoute les angles et diviser les soustrait.
 
 # Pièges classiques
 
-> **Piège classique** : oublier que $i^2 = -1$. Dans $(3 + 4i)(1 - 2i)$, le terme $4i \times (-2i) = -8i^2 = +8$ change de signe. C'est l'erreur la plus fréquente des calculs de produits.
+> **Piège classique** : oublier que $i^2 = -1$.
+>
+> - **Copie fautive.** « $(3 + 4i)(1 - 2i) = 3 - 6i + 4i - 8 = -5 - 2i$. »
+> - **Diagnostic.** Le dernier terme est $4i \times (-2i) = -8i^2$, et $-8i^2 = +8$ : le signe change.
+> - **Correction.** Le produit vaut $3 + 8 - 2i = 11 - 2i$. C'est l'erreur la plus fréquente dans les produits.
 
-> **Piège n°2** : calculer l'argument avec la seule tangente $\frac{b}{a}$ quand $a < 0$. Pour $z = -2 + 2i$, le quotient $b / a$ vaut $-1$ et la touche Arctan donne $-45°$, alors que le vecteur pointe en haut à gauche : un argument est $135°$. On lit l'angle avec $\cos\theta = a/r$ **et** $\sin\theta = b/r$, et on vérifie le quadrant sur un dessin.
+> **Piège n°2** : calculer l'argument avec la seule tangente $b / a$ quand $a < 0$.
+>
+> - **Copie fautive.** « Pour $z = -2 + 2i$, $b / a = -1$, et la touche Arctan donne $-45°$. »
+> - **Diagnostic.** La flèche de $z$ pointe en haut à gauche, alors que l'angle $-45°$ pointe en bas à droite.
+> - **Correction.** Un argument est $135°$. On utilise $\cos\theta = a / r$ **et** $\sin\theta = b / r$, puis on vérifie sur un dessin.
 
-> **Piège n°3** : écrire $|a + ib| = a + b$. Le module est une longueur (théorème de Pythagore) : $|3 + 4i| = 5$, pas 7.
+> **Piège n°3** : écrire $|a + ib| = a + b$.
+>
+> - **Copie fautive.** « $|3 + 4i| = 3 + 4 = 7$. »
+> - **Diagnostic.** Le module est la longueur de la flèche, l'hypoténuse d'un triangle rectangle de côtés 3 et 4.
+> - **Correction.** D'après le théorème de Pythagore, $|3 + 4i| = \sqrt{9 + 16} = 5$.
 
-> **Piège n°4** : prendre $ib$ pour la partie imaginaire. La partie imaginaire de $3 + 4i$ est le **réel** 4, pas $4i$. Avec $4i$, le module deviendrait $\sqrt{3^2 + (4i)^2} = \sqrt{9 - 16}$, la racine d'un nombre négatif. Une longueur se calcule avec des réels.
+> **Piège n°4** : prendre $ib$ pour la partie imaginaire.
+>
+> - **Copie fautive.** « La partie imaginaire de $3 + 4i$ est $4i$, donc $|3 + 4i| = \sqrt{3^2 + (4i)^2} = \sqrt{9 - 16}$. »
+> - **Diagnostic.** On arrive à la racine carrée d'un nombre négatif, ce qui est impossible pour une longueur.
+> - **Correction.** La partie imaginaire est le **réel** 4. Une longueur se calcule avec des réels.
 
-> **Piège n°5** : additionner des nombres complexes en forme exponentielle. Ni les angles ni les modules ne s'ajoutent. Par exemple, $3 + 4e^{i\pi/2}$ est le nombre $3 + 4i$, dont le module vaut 5, pas 7. Pour **additionner**, passez en forme algébrique ; pour **multiplier**, gardez la forme exponentielle.
+> **Piège n°5** : additionner les modules ou les angles de deux nombres en forme exponentielle.
+>
+> - **Copie fautive.** « $3 + 4e^{i\pi/2}$ a pour module $3 + 4 = 7$. »
+> - **Diagnostic.** Ce nombre est $3 + 4i$ : son module vaut 5.
+> - **Correction.** Pour **additionner**, passez en forme algébrique. Pour **multiplier**, gardez la forme exponentielle.
 
 # Exercices corrigés
 
@@ -663,12 +793,23 @@ Les parties réelles donnent $-3 - 2 + 5 = 0$ et les parties imaginaires $-4 + 4
 ```python run
 import cmath
 
-a, b, c = 1, 2, 5
-delta = b**2 - 4 * a * c
-z1 = (-b + cmath.sqrt(delta)) / (2 * a)
-z2 = (-b - cmath.sqrt(delta)) / (2 * a)
-print(f"Δ = {delta} ; z1 = {z1} ; z2 = {z2}")
-print(f"contrôle : z1² + 2 z1 + 5 = {z1**2 + 2 * z1 + 5}")
+A, B, C = 1, 2, 5   # z² + 2z + 5 = 0
+
+
+def show(z):
+    """Write a complex number a + bi, with the letter i."""
+    sign = "+" if z.imag >= 0 else "−"
+    return f"{z.real:g} {sign} {abs(z.imag):g}i".replace("-", "−")
+
+
+delta = B**2 - 4 * A * C
+root = cmath.sqrt(delta)
+z1 = (-B + root) / (2 * A)
+z2 = (-B - root) / (2 * A)
+check = A * z1**2 + B * z1 + C
+print(f"Δ = {delta}".replace("-", "−"))
+print(f"z1 = {show(z1)} ; z2 = {show(z2)}")
+print(f"contrôle : z1² + 2 z1 + 5 = {abs(check):g}")
 ```
 
 ![1. La parabole y = x² + 2x + 5, de sommet (−1 ; 4), reste au-dessus de l'axe. 2. Dans le plan complexe, les deux racines −1 + 2i et −1 − 2i, symétriques par rapport à l'axe réel](img/nombres-complexes-graphe-ex1.svg)
@@ -711,6 +852,8 @@ Soit $z = -2 + 2i$.
    **Calcul direct** pour vérifier :
 
    $$z^2 = (-2 + 2i)^2 = 4 - 8i + 4i^2 = -8i$$
+
+   On multiplie encore par $z$ :
 
    $$z^3 = -8i(-2 + 2i) = 16i - 16i^2 = 16 + 16i \;✓$$
 
@@ -765,8 +908,10 @@ from math import degrees
 
 z = complex(-2, 2)
 r, theta = cmath.polar(z)
-print(f"|z| = {r:.4f} (2√2 = {2 * 2 ** 0.5:.4f}) ; arg z = {degrees(theta):.0f}°".replace(".", ","))
-print(f"z³ = {z**3}")
+cube = z**3
+print(f"|z| = {r:.2f}".replace(".", ","))
+print(f"arg z = {degrees(theta):.0f}°")
+print(f"z³ = {cube.real:g} + {cube.imag:g}i")
 ```
 
 ![Dans le plan complexe, à la même échelle : z = −2 + 2i à 135°, z² = −8i à 270°, z³ = 16 + 16i à 45°](img/nombres-complexes-graphe-ex2.svg)
@@ -784,7 +929,7 @@ print(f"z³ = {z**3}")
 
 **Difficulté : 3/5**
 
-Un gabarit de perçage porte trois trous $A(1 ; 2)$, $B(4 ; 3)$ et $C(3 ; 6)$, en centimètres. Le plan demande que l'angle $\widehat{ABC}$ soit droit et que $BA = BC$. On associe à chaque point son affixe : $z_A = 1 + 2i$, $z_B = 4 + 3i$, $z_C = 3 + 6i$.
+Un gabarit de perçage est une plaque percée qui guide le foret. Celui-ci porte trois trous $A(1 \,; 2)$, $B(4 \,; 3)$ et $C(3 \,; 6)$, en centimètres. Le plan demande que l'angle $\widehat{ABC}$ soit droit et que $BA = BC$. On associe à chaque point son affixe : $z_A = 1 + 2i$, $z_B = 4 + 3i$, $z_C = 3 + 6i$.
 
 1. Calculer le quotient $q = \dfrac{z_C - z_B}{z_A - z_B}$ sous forme algébrique.
 2. En déduire son module et un argument. Le gabarit est-il conforme ?
@@ -795,7 +940,7 @@ Un gabarit de perçage porte trois trous $A(1 ; 2)$, $B(4 ; 3)$ et $C(3 ; 6)$, e
 
    $$q = \frac{(-1 + 3i)(-3 + i)}{(-3)^2 + 1^2} = \frac{3 - i - 9i + 3i^2}{10} = \frac{-10i}{10} = -i$$
 
-2. **Interprétation.** $\lvert q \rvert = 1$ et $\arg q = -\pi / 2$ : on passe de $\overrightarrow{BA}$ à $\overrightarrow{BC}$ par un quart de tour, sans changer la longueur. L'angle en $B$ est droit et $BA = BC = \sqrt{10} \approx 3{,}16$ cm : le gabarit est conforme.
+2. **Interprétation.** $\lvert q \rvert = 1$ et $\arg q = -\pi / 2$ : on passe de $\overrightarrow{BA}$ à $\overrightarrow{BC}$ par un quart de tour dans le sens des aiguilles d'une montre, sans changer la longueur. L'angle en $B$ est droit et $BA = BC = \sqrt{10} \approx 3{,}16$ cm : le gabarit est conforme.
 
 ::: demonstration
 
@@ -803,7 +948,7 @@ Un gabarit de perçage porte trois trous $A(1 ; 2)$, $B(4 ; 3)$ et $C(3 ; 6)$, e
 
 **On cherche.** Le quotient $q$, son module, un argument, puis la conformité.
 
-**Raisonnement.** Démonstration directe : division par le conjugué, puis lecture géométrique du module et de l'argument d'un quotient.
+**Raisonnement.** Démonstration directe : division par le conjugué, puis lecture géométrique du module et de l'argument d'un quotient ([Diviser et mesurer un angle](#diviser-et-mesurer-un-angle)).
 
 **Étape 1, les deux différences.** On soustrait parties réelles et parties imaginaires :
 
@@ -833,14 +978,23 @@ $$BA = \lvert -3 - i \rvert = \sqrt{9 + 1} = \sqrt{10} \approx 3{,}16 \text{ cm}
 from cmath import phase
 from math import degrees
 
-Z_A = complex(1, 2)
+Z_A = complex(1, 2)   # cm
 Z_B = complex(4, 3)
 Z_C = complex(3, 6)
 
+
+def fr(value, digits=0):
+    """Format a number with a French decimal comma."""
+    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
+
 quotient = (Z_C - Z_B) / (Z_A - Z_B)
-print(f"q : partie réelle {abs(quotient.real):g}, partie imaginaire {quotient.imag:g}".replace("-", "−"))
-print(f"module {abs(quotient):g} ; argument {degrees(phase(quotient)):g}°".replace("-", "−"))
-print(f"BA = {abs(Z_A - Z_B):.2f} cm ; BC = {abs(Z_C - Z_B):.2f} cm".replace(".", ","))
+print(f"partie réelle de q : {fr(abs(quotient.real))}")
+print(f"partie imaginaire de q : {fr(quotient.imag)}")
+print(f"module {fr(abs(quotient))}")
+print(f"argument {fr(degrees(phase(quotient)))}°")
+print(f"BA = {fr(abs(Z_A - Z_B), 2)} cm")
+print(f"BC = {fr(abs(Z_C - Z_B), 2)} cm")
 ```
 
 ![Exercice 4 : gabarit à trois trous A(1 ; 2), B(4 ; 3) et C(3 ; 6), en cm, à l'échelle ; (zC − zB) / (zA − zB) = −i : l'angle en B est droit et les deux côtés issus de B mesurent √10 ≈ 3,16 cm](img/nombres-complexes-gabarit.svg)
@@ -848,7 +1002,7 @@ print(f"BA = {abs(Z_A - Z_B):.2f} cm ; BC = {abs(Z_C - Z_B):.2f} cm".replace("."
 **Sur le graphe.**
 
 - **Flèche orange.** $\overrightarrow{BA}$, d'affixe $-3 - i$.
-- **Flèche violette.** $\overrightarrow{BC}$, d'affixe $-1 + 3i$ : c'est la flèche orange tournée d'un quart de tour.
+- **Flèche violette.** $\overrightarrow{BC}$, d'affixe $-1 + 3i$ : c'est la flèche orange tournée d'un quart de tour, dans le sens des aiguilles d'une montre.
 - **Angle droit.** Il est marqué en $B$ ; les deux flèches ont la même longueur, $\sqrt{10} \approx 3{,}16$ cm.
 - **Interprétation.** Un seul quotient donne les deux contrôles, l'angle (par l'argument) et les longueurs (par le module).
 
@@ -856,7 +1010,7 @@ print(f"BA = {abs(Z_A - Z_B):.2f} cm ; BC = {abs(Z_C - Z_B):.2f} cm".replace("."
 
 **Difficulté : 4/5**
 
-Une bride tournante porte six trous identiques, régulièrement répartis sur un cercle de rayon 40 mm. Le premier trou est à $\frac{\pi}{12}$ rad (15°) de l'axe des abscisses. On note $z_0 = 40\,e^{i\pi/12}$ son affixe et $w = e^{i\pi/3}$.
+Une bride est un disque percé, qui sert à fixer deux pièces l'une à l'autre. Celle-ci tourne avec un arbre. Elle porte six trous identiques, régulièrement répartis sur un cercle de rayon 40 mm, dont le centre est l'origine. Le premier trou est à $\frac{\pi}{12}$ rad (15°) de l'axe des abscisses. On note $z_0 = 40\,e^{i\pi/12}$ son affixe et $w = e^{i\pi/3}$.
 
 1. Écrire $z_0$ sous forme algébrique, au centième près.
 2. Justifier que le trou $k$ a pour affixe $z_k = z_0\,w^k$, pour $k$ de 0 à 5, et que $w^6 = 1$.
@@ -866,11 +1020,11 @@ Une bride tournante porte six trous identiques, régulièrement répartis sur un
 
 1. **Forme algébrique.** $z_0 = 40\cos 15° + 40i\sin 15° \approx 38{,}64 + 10{,}35i$.
 2. **Les trous.** Deux trous voisins sont séparés de $2\pi / 6 = \pi / 3$ : multiplier par $w$ fait tourner de $\pi / 3$ sans changer la distance. Six rotations de $\pi / 3$ font un tour : $w^6 = e^{2i\pi} = 1$.
-3. **Somme nulle.** $S = z_0(1 + w + \dots + w^5)$. C'est une somme de termes d'une suite géométrique de raison $w \neq 1$ :
+3. **Somme nulle.** $S = z_0(1 + w + \dots + w^5)$. La formule de la somme des termes d'une suite géométrique, vue en première, reste vraie avec une raison complexe $w \neq 1$ :
 
    $$1 + w + \dots + w^5 = \frac{1 - w^6}{1 - w} = 0$$
 
-   Donc $S = 0$ : le centre de gravité des six trous est au centre de la bride, qui reste équilibrée en tournant.
+   Donc $S = 0$ : le centre de gravité des six trous est au centre de la bride. Les trous ne la déséquilibrent pas quand elle tourne.
 
 ::: demonstration
 
@@ -891,7 +1045,7 @@ Une bride tournante porte six trous identiques, régulièrement répartis sur un
 
   $$z_k = R\,e^{i(\theta_0 + 2k\pi/n)}$$
 
-- [4] On sépare le produit avec $e^{ia}e^{ib} = e^{i(a + b)}$, puis on reconnaît la puissance $k$ de $w$.
+- [4] L'exponentielle d'une somme est un produit : on sépare $e^{i\theta_0}$ et $e^{2ik\pi/n}$. D'après la formule de Moivre, le second facteur est $w^k$.
 - [1] On obtient :
 
   $$z_k = z_0\,w^k$$
@@ -905,7 +1059,11 @@ Une bride tournante porte six trous identiques, régulièrement répartis sur un
 
   $$S = z_0\,(1 + w + \dots + w^{n-1})$$
 
-- [3] Comme $w \neq 1$, la somme des termes de la suite géométrique de raison $w$ vaut :
+- [4] On multiplie la parenthèse par $1 - w$. Les termes $w$, $w^2$, …, $w^{n-1}$ apparaissent une fois avec le signe plus et une fois avec le signe moins :
+
+  $$(1 - w)(1 + w + \dots + w^{n-1}) = 1 - w^n$$
+
+- [3] Comme $w \neq 1$, on a $1 - w \neq 0$, et la somme géométrique de raison $w$ vaut :
 
   $$1 + w + \dots + w^{n-1} = \frac{1 - w^n}{1 - w}$$
 
@@ -916,7 +1074,7 @@ Une bride tournante porte six trous identiques, régulièrement répartis sur un
 
 ::::
 
-**Étape 3, l'équilibrage.** Les trous ont la même masse enlevée. Leur centre de gravité a pour affixe $S / n$, donc 0 : c'est le centre de la bride.
+**Étape 3, l'équilibrage.** On a enlevé la même masse à chaque trou. Le centre de gravité des trous a donc pour affixe la moyenne des six affixes, $S / n = 0$ : c'est le centre de la bride.
 
 **Étape 4, le premier trou en nombres.** L'angle $\frac{\pi}{12}$ mesure 15°, de cosinus 0,9659 et de sinus 0,2588. Les parties réelle et imaginaire :
 
@@ -935,11 +1093,11 @@ FIRST_ANGLE = pi / 12
 
 z0 = RADIUS * exp(1j * FIRST_ANGLE)
 w = exp(2j * pi / HOLES)
-holes = [z0 * w ** k for k in range(HOLES)]
+holes = [z0 * w**k for k in range(HOLES)]
 total = sum(holes)
 print(f"z0 ≈ {z0.real:.2f} + {z0.imag:.2f}i".replace(".", ","))
-print(f"module de w⁶ : {abs(w ** HOLES):.6f}".replace(".", ","))
-print(f"somme des six affixes nulle : {'oui' if abs(total) < 1e-9 else 'non'}")
+print("w⁶ = 1 :", "oui" if abs(w**HOLES - 1) < 1e-9 else "non")
+print("somme des six affixes nulle :", "oui" if abs(total) < 1e-9 else "non")
 ```
 
 ![Exercice 5 : six trous sur un cercle de rayon 40 mm, à l'échelle ; z₀ = 40 e^(iπ/12) ≈ 38,64 + 10,35i, puis chaque trou s'obtient en multipliant le précédent par e^(iπ/3) ; à droite, les six vecteurs mis bout à bout forment un hexagone fermé : leur somme est nulle](img/nombres-complexes-six-trous.svg)
@@ -955,7 +1113,7 @@ print(f"somme des six affixes nulle : {'oui' if abs(total) < 1e-9 else 'non'}")
 
 **Difficulté : 4/5**
 
-**Énoncé.** On reprend les deux vibrations de l'exercice 6 des [formules d'addition](formules-addition.md) : sur le bâti d'une machine, un balourd donne $x_1(t) = 3\cos(\omega t)$ et un moteur voisin $x_2(t) = 4\sin(\omega t)$ (µm).
+**Énoncé.** On reprend les deux vibrations de l'exercice 6 des [formules d'addition](formules-addition.md) : sur le bâti d'une machine, un balourd (une masse mal répartie sur un rotor) donne $x_1(t) = 3\cos(\omega t)$. Un moteur voisin donne $x_2(t) = 4\sin(\omega t)$. Les deux sont en micromètres (µm).
 
 Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'une flèche de longueur $R$ qui tourne à la vitesse $\omega$ (dessin 1). Comme toutes les flèches tournent ensemble, on peut les figer à l'instant $t = 0$ : on représente la vibration par la flèche complexe $R\,e^{i\varphi}$, son **amplitude complexe**.
 
@@ -989,7 +1147,7 @@ Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'un
 
 3. **Ce qu'on gagne.**
 
-   - **Méthode.** Le même résultat, avec une simple addition de deux flèches au lieu d'une formule à développer ; avec trois, quatre ou dix sources, on additionne encore les flèches.
+   - **Méthode.** Le même résultat, avec une simple addition de deux flèches au lieu d'une formule à développer. Avec dix sources de même fréquence, on additionne encore les flèches.
    - **Usage.** **C'est pour cela qu'en électricité et en vibrations on travaille en complexes.** Une somme de sinusoïdes de même fréquence devient une somme de points du plan. La phase se lit directement : c'est un angle.
 
 ::: demonstration
@@ -1000,7 +1158,7 @@ Une vibration $R\cos(\omega t + \varphi)$ est la projection sur l'axe réel d'un
 
 **Raisonnement.** Démonstration directe : on associe à chaque vibration son amplitude complexe, on les additionne, puis le module et l'argument donnent $R$ et $\varphi$.
 
-**Étape 1, les amplitudes complexes.** À une vibration $R\cos(\omega t + \varphi)$, on associe le complexe $R\,e^{i\varphi}$.
+**Étape 1, les amplitudes complexes.** À une vibration $R\cos(\omega t + \varphi)$, on associe le complexe $R\,e^{i\varphi}$. On le note avec une lettre soulignée : $\underline{X_1}$ pour $x_1$, $\underline{X_2}$ pour $x_2$.
 
 :::: calcul Les deux flèches
 - [3] La première vibration a une phase nulle :
@@ -1053,15 +1211,23 @@ Le cosinus de la phase vaut $3 / 5$ et son sinus $-4 / 5$. La calculatrice donne
 import cmath
 from math import degrees, pi
 
-AMPLITUDE_1 = 3  # µm, balourd : 3 cos(ωt)
-AMPLITUDE_2 = 4  # µm, moteur : 4 sin(ωt)
+AMPLITUDE_1 = 3    # µm : 3 cos(ωt)
+AMPLITUDE_2 = 4    # µm : 4 sin(ωt)
 PHASE_2 = -pi / 2  # sin(ωt) = cos(ωt − π/2)
 
-arrow_1 = AMPLITUDE_1 * cmath.exp(0j)
-arrow_2 = AMPLITUDE_2 * cmath.exp(1j * PHASE_2)
+
+def fr(value, digits=1):
+    """Format a number with a French decimal comma."""
+    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
+
+arrow_1 = cmath.rect(AMPLITUDE_1, 0)
+arrow_2 = cmath.rect(AMPLITUDE_2, PHASE_2)
 total = arrow_1 + arrow_2
 amplitude, phase = cmath.polar(total)
-print(f"X = {total.real:.3f} {total.imag:+.3f} i ; R = {amplitude:.2f} µm ; φ ≈ {degrees(phase):.1f}°".replace(".", ","))
+print(f"partie réelle {fr(total.real, 0)}")
+print(f"partie imaginaire {fr(total.imag, 0)}")
+print(f"amplitude {fr(amplitude, 0)} µm ; phase ≈ {fr(degrees(phase))}°")
 ```
 
 ![Les vibrations x₁ = 3 cos ωt (bleu), x₂ = 4 sin ωt (orange) et leur somme x ≈ 5 cos(ωt − 53,1°) (vert), qui vaut 3 en ωt = 0 et culmine à 5 en ωt ≈ 53,1°](img/nombres-complexes-graphe-ex3.svg)
@@ -1078,12 +1244,14 @@ print(f"X = {total.real:.3f} {total.imag:+.3f} i ; R = {amplitude:.2f} µm ; φ 
 
 **Difficulté : 5/5**
 
-**Énoncé.** Un ventilateur d'atelier vibre trop. Le technicien de maintenance mesure la vibration du palier avec un capteur et un repère de phase collé sur le rotor : il l'écrit comme une amplitude complexe, en micromètres (µm).
+**Énoncé.** Un ventilateur d'atelier vibre trop. Le technicien de maintenance mesure la vibration avec un capteur, posé sur le palier (la pièce qui porte l'arbre). Un repère collé sur le rotor donne la phase. Le technicien écrit la vibration comme une amplitude complexe, en micromètres (µm).
 
 - Sans masse ajoutée : $V_0 = 3 + 4i$.
 - Avec une **masse d'essai** de 10 g vissée sur le repère (angle 0) : $V_1 = -1 + 6i$.
 
-Le rotor est linéaire. Une masse $m$ posée à l'angle $\theta$ est représentée par le complexe $M = m\,e^{i\theta}$ ; elle ajoute $\alpha M$ à la vibration. Le nombre complexe fixe $\alpha$ est le **coefficient d'influence**. On cherche la masse de correction $M_c$ qui annule la vibration, une fois la masse d'essai retirée. Le constructeur demande moins de 0,5 µm après équilibrage.
+Les angles sont comptés à partir du repère, dans le sens de rotation. Une masse $m$, en grammes, posée à l'angle $\theta$ est représentée par le complexe $M = m\,e^{i\theta}$. On admet qu'elle ajoute $\alpha M$ à la vibration : c'est le modèle linéaire. Le nombre complexe $\alpha$, fixe tant que la vitesse ne change pas, est le **coefficient d'influence**.
+
+On cherche la masse de correction $M_c$ qui annule la vibration, une fois la masse d'essai retirée. Le constructeur demande moins de 0,5 µm après équilibrage. Le dessin montre déjà la correction : vos calculs doivent retrouver sa masse, son angle et sa position.
 
 ![Exercice 7, le rotor vu de face (schéma) : rayon 120 mm, repère de phase à 0° ; la masse d'essai de 10 g est posée sur le repère ; la masse de correction de 11,18 g est posée à 79,7° du repère dans le sens de rotation, soit à 166,9 mm le long de la jante](img/nombres-complexes-equilibrage.svg)
 
@@ -1103,7 +1271,7 @@ Le rotor est linéaire. Une masse $m$ posée à l'angle $\theta$ est représent�
 
    Sa masse vaut $\sqrt{4 + 121} = \sqrt{125} \approx 11{,}18$ g, à l'angle $\theta$ tel que $\tan\theta = 11 / 2$, avec $\theta$ aigu : $\theta \approx 79{,}7°$.
 3. **Sur la jante.** $79{,}7° \approx 1{,}391$ rad, et $\ell = 120 \times 1{,}391 \approx 166{,}9$ mm.
-4. **Avec 11 g à 80°.** La vibration restante vaut $V_0 + \alpha \times 11e^{i80°} \approx 0{,}07 + 0{,}05i$, de module $\approx 0{,}08$ µm : moins de 0,5 µm, le constructeur est satisfait.
+4. **Avec 11 g à 80°.** La vibration restante vaut $V_0 + \alpha \times 11e^{i80°} \approx 0{,}07 + 0{,}05i$, de module $\approx 0{,}08$ µm : moins de 0,5 µm, le constructeur est satisfait. À 80°, soit environ 1,3963 rad, la masse se pose à $120 \times 1{,}3963 \approx 167{,}6$ mm du repère.
 
 ::: demonstration
 
@@ -1166,34 +1334,47 @@ $$(-0{,}4 + 0{,}2i)(1{,}910 + 10{,}833i) \approx -2{,}931 - 3{,}951i$$
 
 On ajoute $3 + 4i$ : il reste environ $0{,}069 + 0{,}049i$, de module $\sqrt{0{,}069^2 + 0{,}049^2} \approx 0{,}08$ µm.
 
-**Conclusion.** $\alpha = -0{,}4 + 0{,}2i$ ; $M_c = 2 + 11i$, soit 11,18 g à 79,7°, à 166,9 mm du repère le long de la jante. Avec 11 g à 80°, il reste environ 0,08 µm, sous les 0,5 µm demandés.
+La position de cette masse sur la jante se calcule comme à l'étape 4, avec 80° :
+
+$$120 \times 80 \times \frac{\pi}{180} \approx 167{,}6 \text{ mm}$$
+
+**Conclusion.** $\alpha = -0{,}4 + 0{,}2i$ ; $M_c = 2 + 11i$, soit 11,18 g à 79,7°, à 166,9 mm du repère le long de la jante. Avec 11 g à 80°, soit à 167,6 mm du repère, il reste environ 0,08 µm, sous les 0,5 µm demandés.
 
 :::
 
 ```python run
 from cmath import exp, phase
-from math import pi, radians, degrees
+from math import degrees, radians
 
 V0 = complex(3, 4)        # µm, without added mass
 V1 = complex(-1, 6)       # µm, with the trial mass
 TRIAL_MASS = 10           # g, at angle 0
 RIM_RADIUS = 120          # mm
 LIMIT = 0.5               # µm, required by the maker
-ROUND_MASS, ROUND_ANGLE = 11, 80   # g and degrees, available in stock
+STOCK_MASS = 11           # g, available in stock
+STOCK_ANGLE = 80          # degrees
 
 
 def fr(value, digits=2):
+    """Format a number with a French decimal comma."""
     return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
 
 alpha = (V1 - V0) / TRIAL_MASS
 print(f"α = {fr(alpha.real, 1)} + {fr(alpha.imag, 1)}i µm/g")
 correction = -V0 / alpha
 angle = phase(correction)
-print(f"Mc = {fr(correction.real, 0)} + {fr(correction.imag, 0)}i : {fr(abs(correction))} g à {fr(degrees(angle), 1)}°")
+print(f"Mc = {fr(correction.real, 0)} + {fr(correction.imag, 0)}i")
+print(f"soit {fr(abs(correction))} g à {fr(degrees(angle), 1)}°")
 print(f"le long de la jante : {fr(RIM_RADIUS * angle, 1)} mm")
-residual = V0 + alpha * ROUND_MASS * exp(1j * radians(ROUND_ANGLE))
-print(f"reste avec {ROUND_MASS} g à {ROUND_ANGLE}° : {fr(residual.real, 3)} + {fr(residual.imag, 3)}i, module {fr(abs(residual))} µm")
-print(f"sous {fr(LIMIT, 1)} µm : {'oui' if abs(residual) < LIMIT else 'non'}")
+
+stock_angle = radians(STOCK_ANGLE)
+residual = V0 + alpha * STOCK_MASS * exp(1j * stock_angle)
+print(f"avec {STOCK_MASS} g à {STOCK_ANGLE}°, posés à "
+      f"{fr(RIM_RADIUS * stock_angle, 1)} mm :")
+print(f"reste {fr(residual.real, 3)} + {fr(residual.imag, 3)}i")
+print(f"module {fr(abs(residual))} µm")
+print(f"sous {fr(LIMIT, 1)} µm :", "oui" if abs(residual) < LIMIT else "non")
 ```
 
 ![Exercice 7 : plan des vibrations en µm, à la même échelle sur les deux axes ; V₀ = 3 + 4i (bleu, sans masse), V₁ = −1 + 6i (orange, avec la masse d'essai) ; l'effet de la masse d'essai V₁ − V₀ = −4 + 2i (tirets violets) ; la masse de correction doit produire exactement −V₀ = −3 − 4i (vert) pour ramener la vibration à 0](img/nombres-complexes-equilibrage-graphe.svg)
@@ -1202,12 +1383,32 @@ print(f"sous {fr(LIMIT, 1)} µm : {'oui' if abs(residual) < LIMIT else 'non'}")
 
 - **Flèche bleue.** La vibration de départ, $V_0$, d'amplitude 5 µm.
 - **Tirets violets.** L'effet des 10 g d'essai : la vibration passe de $V_0$ à $V_1$.
-- **Flèche verte.** L'effet que doit produire la correction : $-V_0$, pour revenir à l'origine.
+- **Flèche verte.** L'effet que doit produire la correction : $-V_0$, pour revenir à l'origine. Elle est dessinée un peu à côté de la flèche bleue, pour qu'on voie les deux.
 - **Interprétation.** La flèche verte est la flèche violette allongée et tournée. Le quotient de ces deux flèches vaut $M_c / M_e$ : il donne la masse (rapport des longueurs) et l'angle (écart des directions).
 
-**Décision : on retire la masse d'essai et on fixe 11 g à 80° du repère, dans le sens de rotation, à environ 167 mm le long de la jante. La vibration calculée tombe de 5 µm à 0,08 µm, sous les 0,5 µm du constructeur.**
+**Décision : on retire la masse d'essai. On fixe 11 g à 80° du repère, dans le sens de rotation, soit à environ 168 mm le long de la jante. La vibration calculée tombe de 5 µm à 0,08 µm, sous les 0,5 µm du constructeur. On mesure de nouveau pour le confirmer.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Calculez le produit $(1 + 2i)(1 - 2i)$.
+2. Donnez le module et un argument de $-3i$.
+3. On multiplie un nombre de module 2 et d'argument 30° par un nombre de module 5 et d'argument 90°. Quels sont le module et un argument du produit ?
+4. Résolvez l'équation $\boldsymbol{z^2 + 9 = 0}$ avec des nombres complexes.
+5. Cette question vient du cours sur les radians. Combien de radians font 135° ?
+
+**Solution**
+
+1. **5.** Un nombre multiplié par son conjugué donne le carré du module : 1 plus 4. À revoir : [Le conjugué, pour diviser](#le-conjugue-pour-diviser).
+2. **Module 3, argument −90°.** La flèche a pour longueur 3 et pointe vers le bas. 270° convient aussi. À revoir : [Module, argument, forme exponentielle](#module-argument-forme-exponentielle).
+3. **Module 10, argument 120°.** On multiplie les modules et on additionne les arguments. À revoir : [Multiplier, c'est allonger et tourner](#multiplier-c-est-allonger-et-tourner).
+4. **3i et −3i.** Le carré de chacun de ces deux nombres vaut −9. À revoir : les racines conjuguées, à la fin de la section [Les formules](#les-formules).
+5. **3π/4, soit environ 2,36 rad.** On multiplie 135 par π, puis on divise par 180. À revoir : [Radians et cercle trigonométrique](radians-cercle-trigo.md).
+
+## L'essentiel
 
 - Un point du plan qu'on sait multiplier :
   - $\boldsymbol{z = a + ib}$
@@ -1215,38 +1416,44 @@ print(f"sous {fr(LIMIT, 1)} µm : {'oui' if abs(residual) < LIMIT else 'non'}")
 - Module (longueur), argument (angle), forme exponentielle :
   - $\boldsymbol{|z| = \sqrt{a^2 + b^2}}$
   - $\boldsymbol{z = r\,e^{i\theta}}$
-- Multiplier : modules multipliés, arguments additionnés. Diviser : multiplier par le conjugué.
+- Multiplier : modules multipliés, arguments additionnés.
   - $\boldsymbol{r_1 e^{i\theta_1} \cdot r_2 e^{i\theta_2} = r_1 r_2\, e^{i(\theta_1 + \theta_2)}}$
+  - $\boldsymbol{\left(r e^{i\theta}\right)^n = r^n e^{in\theta}}$
+- Diviser : multiplier en haut et en bas par le conjugué du dénominateur.
+  - $\boldsymbol{z\,\bar{z} = a^2 + b^2}$
 - Si le discriminant est négatif, $\boldsymbol{\Delta < 0}$, deux racines complexes conjuguées :
   - $\boldsymbol{z_{1,2} = \dfrac{-b \pm i\sqrt{-\Delta}}{2a}}$
-- Image mentale : la flèche qui s'allonge et tourne.
-- En GMP : vibrations et phases, électricité, rotations et changements de repère.
+- À quoi cela sert : faire tourner un point, contrôler un angle, additionner des vibrations ou des courants alternatifs.
+- Image mentale : une flèche qui s'allonge et qui tourne.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Calculer en forme algébrique | développer avec $i^2 = -1$ ; conjugué $a - ib$ ; module $\sqrt{a^2 + b^2}$ | Exercice 1 |
-| Multiplier ou diviser | développer avec $i^2 = -1$ ; conjugué au dénominateur | Exemple travaillé, exercice 4 |
-| Contrôler un angle droit et deux longueurs | quotient $\frac{z_C - z_B}{z_A - z_B}$ : module et argument | Exercice 4 |
-| Passer en forme exponentielle | $r = \sqrt{a^2 + b^2}$, $\theta$ par $\cos\theta$ et $\sin\theta$ | Exercice 3 |
-| Calculer une puissance | Moivre : $r^n e^{in\theta}$ | Exercice 3 |
-| Répartir des trous et vérifier l'équilibre | $z_k = z_0\,w^k$, somme géométrique nulle | Exercice 5 |
+| Calculer en forme algébrique | développer avec $i^2 = -1$ ; module $\sqrt{a^2 + b^2}$ | Exercice 1 |
+| Diviser | multiplier en haut et en bas par le conjugué $a - ib$ du dénominateur | Exemple travaillé, exercice 4 |
 | Résoudre avec $\Delta < 0$ | $\frac{-b \pm i\sqrt{-\Delta}}{2a}$ | Exercice 2 |
-| Additionner des vibrations | additionner les amplitudes complexes | Exercice 6 |
-| Équilibrer un rotor | $\alpha = \frac{V_1 - V_0}{M_e}$, $M_c = -\frac{V_0}{\alpha}$ | Exercice 7 |
+| Passer en forme exponentielle | $r = \sqrt{a^2 + b^2}$, puis $\theta$ avec $\cos\theta = a / r$ et $\sin\theta = b / r$ | Exercice 3 |
+| Calculer une puissance | Moivre : $r^n e^{in\theta}$ | Exercice 3 |
+| Contrôler un angle et deux longueurs en $B$ | quotient $\frac{z_C - z_B}{z_A - z_B}$ : argument et module | Exercice 4 |
+| Répartir $n$ trous sur un cercle | multiplier le premier par $e^{2i\pi/n}$, autant de fois que nécessaire ; la somme est nulle si $n \geq 2$ | Exercice 5 |
+| Additionner des vibrations de même fréquence | additionner les amplitudes complexes $R\,e^{i\varphi}$ | Exercice 6 |
+| Équilibrer un rotor | coefficient : (vibration avec l'essai − vibration de départ) / masse d'essai ; correction : − vibration de départ / coefficient | Exercice 7 |
 
 # Ressources et liens
 
 ## Sources du cours
 
-- [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7](https://exo7.emath.fr/cours/ch_complexes.pdf) : preuves « Multiplier deux complexes », « Diviser avec le conjugué », « La forme exponentielle », « La formule de Moivre », « Les racines conjuguées ».
+- [Arnaud Bodin, Benjamin Boutin et Pascal Romon, *Nombres complexes*, Exo7](https://exo7.emath.fr/cours/ch_complexes.pdf) : les six démonstrations de la partie « Les formules ».
+- [Ministère de l'Éducation nationale, *Programme de mathématiques expertes de terminale générale*](https://eduscol.education.gouv.fr/sites/default/files/document/spe264annexe1158825pdf-84165.pdf) : ce qui est attendu en terminale, dont le module et l'argument d'un quotient.
 
 ## Vidéos et liens
 
-- [Vidéo — Yvan Monka (« maths-et-tiques ») : Nombres complexes et géométrie : tout le cours en vidéo](https://youtu.be/ABo2m52oEYw)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Les nombres complexes, le cours](https://youtu.be/ABo2m52oEYw)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer le module d'un nombre complexe](https://youtu.be/Hu0jjS5O2u4)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Passer de la forme trigonométrique à la forme algébrique](https://youtu.be/kmb3-hNiBq8)
-- [Yvan Monka — Nombres complexes, forme algébrique](https://www.youtube.com/results?search_query=yvan+monka+nombres+complexes+forme+alg%C3%A9brique)
-- [Yvan Monka — Forme exponentielle d'un nombre complexe](https://www.youtube.com/results?search_query=yvan+monka+forme+exponentielle+complexe)
+- [Vidéo — Exo7Math : Nombres complexes, partie 1, définitions et opérations](https://youtu.be/utABzdEXLuE)
+- [Vidéo — Exo7Math : Nombres complexes, partie 3, argument et trigonométrie](https://youtu.be/k9eqlVv535o)
+- [YouTube — nombres complexes, forme algébrique](https://www.youtube.com/results?search_query=yvan+monka+nombres+complexes+forme+alg%C3%A9brique)
+- [YouTube — forme exponentielle d'un nombre complexe](https://www.youtube.com/results?search_query=yvan+monka+forme+exponentielle+complexe)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

@@ -42,7 +42,7 @@
 <line x1="510.0" y1="325.0" x2="510.0" y2="164.2" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 3"/>
 <line x1="110.0" y1="164.2" x2="510.0" y2="164.2" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="5 3"/>
 <circle cx="510.0" cy="164.2" r="6" fill="#7c3aed"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="520.0" y="156.24647986576062" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">limite 20° : pente 0,36</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="522.0" y="184.0" font-size="13" fill="#7c3aed" text-anchor="start" font-weight="bold">limite 20° : pente 0,36</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="650.0" y="125.95959313996062" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">tan α</text>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="410" y="402" font-size="14" fill="#374151" text-anchor="middle">Lire la courbe à l'envers (pente → angle), c'est faire arctan.</text>
 </svg>

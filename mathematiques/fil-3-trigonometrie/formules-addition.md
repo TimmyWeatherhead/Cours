@@ -5,17 +5,34 @@ niveau: intermediaire
 classe: Terminale
 filiere: [lycée]
 tags: [terminale, formules d'addition, duplication, trigonométrie, vibrations, déphasage]
+metiers: [Maintenance, Électricité, Programmation machine-outil]
 ordre: 3
-resume: cos(a + b) et sin(a + b) vus comme deux rotations enchaînées, les formules de duplication, puis la somme de deux vibrations déphasées en une seule sinusoïde.
+resume: On connaît le cosinus et le sinus de deux angles. Les formules d'addition donnent ceux de leur somme, sans calculatrice. Elles servent à faire tourner un point, à passer d'un angle à son double et à remplacer deux vibrations de même rythme par une seule.
 ---
 
 > **Fil rouge 3 (trigonométrie & angles)** · **Vient de** : [radians et cercle trigonométrique](radians-cercle-trigo.md) · **Sert à** : [nombres complexes](nombres-complexes.md) (Tle), où ces formules deviennent $e^{ia} \cdot e^{ib} = e^{i(a+b)}$ → [transmissions et vibrations](transmissions-engrenages-vibrations.md) (BUT)
 
 > **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · nombres complexes et trigonométrie : formules d'addition et de duplication à partir du produit scalaire (aussi en terminale STI2D ; fiche F111 du BUT)
 
+**À la fin de ce cours, vous saurez :**
+
+- calculer le cosinus et le sinus d'une somme d'angles (exercices 1 et 2) ;
+- passer d'un angle à son double (exercices 3 et 4) ;
+- faire tourner un point autour de l'origine (exercice 5) ;
+- remplacer deux vibrations par une seule et trouver son amplitude (exercice 6) ;
+- calculer la puissance moyenne d'un moteur (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Un point qui tourne deux fois
+
+Sur une grande roue, une nacelle tourne d'un certain angle, s'arrête, puis tourne encore. On sait où chaque mouvement la mènerait s'il était seul. Peut-on en déduire où elle arrive après les deux ?
 
 <!-- zone-niveau point-tourne-deux-fois : Seconde → Terminale -->
 ::: niveau Seconde
@@ -35,7 +52,7 @@ La question des formules d'addition, étudiées en Terminale, est simple : **peu
 :::
 
 ::: niveau Terminale
-Sur le cercle trigonométrique (rayon 1), un point qui a tourné d'un angle $a$ depuis $(1 \,; 0)$ se trouve en $(\cos a \,; \sin a)$ : le cosinus est sa projection sur l'axe horizontal, le sinus sa projection sur l'axe vertical.
+Sur le cercle trigonométrique (rayon 1), un point part de $(1 \,; 0)$ et tourne d'un angle $a$. Il arrive en $(\cos a \,; \sin a)$. Le cosinus est sa projection sur l'axe horizontal, le sinus sa projection sur l'axe vertical.
 
 Faisons-le tourner une deuxième fois, d'un angle $b$. Il arrive au même endroit qu'après une seule rotation de $a + b$, donc en $(\cos(a + b) \,; \sin(a + b))$.
 
@@ -63,19 +80,19 @@ On veut les calculer avec les cosinus et les sinus de $a$ et de $b$.
 ::: niveau Seconde
 Le réflexe naturel serait d'écrire $\cos(a + b) = \cos a + \cos b$. C'est faux : dans un triangle rectangle, le côté adjacent est plus court que l'hypoténuse, donc un cosinus reste inférieur à 1. Or $\cos 30° \approx 0{,}866$ donne $\cos 30° + \cos 30° \approx 1{,}732$, alors que la calculatrice donne $\cos 60° = 0{,}5$.
 
-Tourner deux fois ne fait pas « avancer deux fois » sur l'axe horizontal : le point remonte le long du cercle, son abscisse **diminue** pendant que son ordonnée augmente. Le cosinus du résultat dépend donc **aussi** des sinus.
+Tourner deux fois ne fait pas « avancer deux fois » sur l'axe horizontal. Entre 0° et 90°, le point monte le long du cercle : son abscisse **diminue** pendant que son ordonnée augmente. Le cosinus du résultat dépend donc **aussi** des sinus.
 :::
 
 ::: niveau Première
 Le réflexe naturel serait d'écrire $\cos(a + b) = \cos a + \cos b$. C'est faux : le cosinus d'un réel est l'abscisse d'un point du cercle trigonométrique, il reste entre $-1$ et 1. Or $\cos 0 = 1$, donc $\cos 0 + \cos 0 = 2$, alors que $\cos(0 + 0) = 1$.
 
-Tourner deux fois ne fait pas « avancer deux fois » sur l'axe horizontal : le point remonte le long du cercle, son abscisse **diminue** pendant que son ordonnée augmente. Le cosinus du résultat dépend donc **aussi** des sinus.
+Tourner deux fois ne fait pas « avancer deux fois » sur l'axe horizontal. Entre 0° et 90°, le point monte le long du cercle : son abscisse **diminue** pendant que son ordonnée augmente. Le cosinus du résultat dépend donc **aussi** des sinus.
 :::
 
 ::: niveau Terminale
 Le réflexe naturel serait d'écrire $\cos(a + b) = \cos a + \cos b$. C'est faux : un cosinus ne dépasse jamais 1, alors que $\cos 0 + \cos 0 = 2$.
 
-Tourner deux fois ne fait pas « avancer deux fois » sur l'axe horizontal : le point remonte le long du cercle, sa projection horizontale **diminue** pendant que sa projection verticale augmente. Le cosinus du résultat dépend donc **aussi** des sinus.
+Tourner deux fois ne fait pas « avancer deux fois » sur l'axe horizontal. Entre 0° et 90°, le point monte le long du cercle : sa projection horizontale **diminue** pendant que sa projection verticale augmente. Le cosinus du résultat dépend donc **aussi** des sinus.
 :::
 
 ::: facile
@@ -109,13 +126,13 @@ C'est comme ça qu'on trouve la formule.
 
 <!-- zone-niveau deux-vibrations-une-seule : Seconde → Terminale -->
 ::: niveau Seconde
-La deuxième utilité des formules est moins visible et plus importante en mécanique. Une vibration régulière ressemble à l'ombre d'un point qui tourne à vitesse constante sur un cercle de rayon $A$ : sur l'axe horizontal, l'ombre fait des allers-retours entre $-A$ et $A$. Le nombre $A$ est l'**amplitude** de la vibration.
+La deuxième utilité des formules est moins visible et plus importante en mécanique. Une vibration régulière ressemble à l'ombre d'un point qui tourne à vitesse constante sur un cercle de rayon $A$. Sur l'axe horizontal, l'ombre fait des allers-retours entre $-A$ et $A$. Le nombre $A$ est l'**amplitude** de la vibration.
 
-Quand **deux** sources vibrent au même rythme sur la même machine, le capteur mesure leur somme : **encore une seule** vibration régulière, décalée dans le temps (le **déphasage**). Son amplitude n'est pas la somme des deux : 3 µm et 4 µm décalés d'un quart de tour donnent 5 µm, l'hypoténuse du triangle rectangle de côtés 3 et 4.
+Quand **deux** sources vibrent au même rythme, le capteur mesure leur somme : **encore une seule** vibration régulière, décalée dans le temps (le **déphasage**). Son amplitude n'est pas toujours la somme des deux. Par exemple, 3 µm et 4 µm décalés d'un quart de tour donnent 5 µm, l'hypoténuse du triangle rectangle de côtés 3 et 4.
 :::
 
 ::: niveau Première
-La deuxième utilité des formules est moins visible et plus importante en mécanique. Dans une vibration régulière, le déplacement à l'instant $t$ vaut $A\cos(\omega t)$ : c'est l'abscisse d'un point qui tourne sur un cercle de rayon $A$, à la vitesse angulaire $\omega$ (la **pulsation**, en rad/s). Le nombre $A$ est l'**amplitude**.
+La deuxième utilité des formules est moins visible et plus importante en mécanique. Dans une vibration régulière, le déplacement à l'instant $t$ vaut par exemple $A\cos(\omega t)$. C'est l'abscisse d'un point qui tourne sur un cercle de rayon $A$, à la vitesse angulaire $\omega$ (la **pulsation**, en rad/s). Le nombre $A$ est l'**amplitude**.
 
 Quand **deux** sources vibrent à la même pulsation sur la même machine, le capteur mesure leur somme, par exemple $3\cos(\omega t) + 4\sin(\omega t)$ en µm. Les formules d'addition montrent que c'est **encore une seule** vibration, avec une nouvelle amplitude et un décalage dans le temps, le **déphasage**. Ici l'amplitude vaut 5 µm, pas 7.
 :::
@@ -123,7 +140,7 @@ Quand **deux** sources vibrent à la même pulsation sur la même machine, le ca
 ::: niveau Terminale
 La deuxième utilité des formules est moins visible et plus importante en mécanique. Une vibration régulière s'écrit $A\cos(\omega t)$ ou $B\sin(\omega t)$ : une sinusoïde d'amplitude $A$ ou $B$ et de pulsation $\omega$.
 
-Quand **deux** sources vibrent à la même fréquence sur la même machine, le capteur mesure leur somme. Les formules d'addition montrent que cette somme est **encore une seule sinusoïde**, avec une nouvelle amplitude et un décalage dans le temps, le **déphasage**. Et la nouvelle amplitude n'est pas la somme des deux.
+Quand **deux** sources vibrent à la même fréquence sur la même machine, le capteur mesure leur somme. Les formules d'addition montrent que cette somme est **encore une seule sinusoïde**, avec une nouvelle amplitude et un décalage dans le temps, le **déphasage**. Et la nouvelle amplitude n'est pas, en général, la somme des deux.
 :::
 
 > **À retenir** : $\cos(a + b)$ n'est **pas** $\cos a + \cos b$. Les angles s'additionnent, les cosinus non : il faut la formule, qui mélange les cos et les sin des deux angles.
@@ -145,11 +162,18 @@ On applique la rotation d'angle $b$ au vecteur $\cos a\,\vec{\imath} + \sin a\,\
 
 $$\cos a \begin{pmatrix} \cos b \\ \sin b \end{pmatrix} + \sin a \begin{pmatrix} -\sin b \\ \cos b \end{pmatrix} = \begin{pmatrix} \cos a \cos b - \sin a \sin b \\ \cos a \sin b + \sin a \cos b \end{pmatrix}$$
 
-Ce point est aussi $(\cos(a + b) \,; \sin(a + b))$. On lit les deux coordonnées :
+Ce point est aussi $(\cos(a + b) \,; \sin(a + b))$. On lit la première coordonnée :
 
 $$\cos(a + b) = \cos a \cos b - \sin a \sin b$$
 
+La deuxième coordonnée donne le sinus :
+
 $$\sin(a + b) = \sin a \cos b + \cos a \sin b$$
+
+- $a$ et $b$ : deux angles quelconques, en radians ou en degrés ;
+- $\cos a$ et $\sin a$ : l'abscisse et l'ordonnée du point qui a tourné de $a$.
+
+Par exemple, $120° = 90° + 30°$. Comme $\cos 90° = 0$ et $\sin 90° = 1$, on trouve $\cos 120° = 0 - \sin 30° = -0{,}5$.
 
 Le signe **moins** dans le cosinus vient du vecteur $(-\sin b \,; \cos b)$ : en tournant, le vecteur $\vec{\jmath}$ part vers la gauche.
 
@@ -157,7 +181,7 @@ Le signe **moins** dans le cosinus vient du vecteur $(-\sin b \,; \cos b)$ : en 
 
 **Ce que cela représente.**
 
-- **Données.** Panneau 1 du dessin : sur le cercle de rayon 1, la flèche bleue fait l'angle $a = 30°$, puis on tourne encore de $b = 45°$ (arc violet) ; la flèche orange arrive à $75°$.
+- **Données.** Panneau 1 du dessin, cercle de rayon 1. La flèche bleue fait l'angle $a = 30°$. On tourne encore de $b = 45°$ (arc violet) : la flèche orange arrive à $75°$.
 - **Méthode.** $75° = 30° + 45°$ : le cosinus de $75°$, abscisse du pied de la flèche orange, se calcule par la formule d'addition, sans rapporteur.
 - **Résultat.** On obtient :
 
@@ -221,7 +245,11 @@ Tourner de $-b$, c'est tourner de $b$ dans l'autre sens. Comme $\cos(-b) = \cos 
 
 $$\cos(a - b) = \cos a \cos b + \sin a \sin b$$
 
+Le sinus de la différence change de la même façon :
+
 $$\sin(a - b) = \sin a \cos b - \cos a \sin b$$
+
+Par exemple, avec $a = 90°$, on retrouve deux résultats connus : $\cos(90° - b) = \sin b$ et $\sin(90° - b) = \cos b$.
 
 ::: demonstration Les formules de soustraction
 
@@ -264,7 +292,11 @@ Avec $b = a$, on tourne deux fois du même angle. Les formules d'addition donnen
 
 $$\sin 2a = 2 \sin a \cos a$$
 
+Et pour le cosinus :
+
 $$\cos 2a = \cos^2 a - \sin^2 a$$
+
+Par exemple, avec $a = 30°$ : $\cos 60° = 0{,}75 - 0{,}25 = 0{,}5$.
 
 Comme $\cos^2 a + \sin^2 a = 1$ (relation vue en Première sur le cercle trigonométrique), on peut remplacer l'un des deux carrés par l'autre, ce qui donne deux autres écritures utiles :
 
@@ -333,7 +365,7 @@ $$\cos^2 a = \frac{1 + \cos 2a}{2}$$
 
 **Conclusion.** Les formules de duplication et de linéarisation sont vraies pour tout réel $a$ ; elles relient des nombres sans unité.
 
-**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, proposition 1, formules d'addition](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf)
+**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, proposition 1, formules d'addition](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf) pour les formules de départ. [Programme de physique-chimie et mathématiques de terminale STI2D, Éduscol, 2019, partie « Nombres complexes »](https://eduscol.education.gouv.fr/sites/default/files/document/spe261annexe1158935pdf-84513.pdf) pour l'énoncé de la duplication et de la linéarisation.
 
 :::
 
@@ -351,6 +383,8 @@ Ce sont les coordonnées d'un point à la distance $R$ de l'origine, dans la dir
 
 $$R = \sqrt{A^2 + B^2}$$
 
+Le nombre $R$ est l'**amplitude** de la somme. L'angle $\varphi$, son **déphasage**, se trouve avec son cosinus et son sinus :
+
 $$\cos\varphi = \frac{A}{R} \qquad \sin\varphi = \frac{B}{R}$$
 
 Image à garder : chaque vibration est une **flèche** (longueur = amplitude, direction = phase), et la somme des vibrations est la somme des flèches. On appelle cela la représentation de **Fresnel**.
@@ -365,10 +399,10 @@ Image à garder : chaque vibration est une **flèche** (longueur = amplitude, di
 
 - **Interprétation.** Deux vibrations d'amplitude 3 et 4 ne font pas 7, mais 5 : elles ne culminent pas au même instant.
 
-| Formule | Ce qu'elle fait | Exemple GMP |
+| Formule | Ce qu'elle fait | Exemple à l'atelier |
 |---|---|---|
-| addition | valeurs exactes d'angles composés (15°, 75°…) | angles de cotation, pentes |
-| duplication | passer de l'angle $a$ à $2a$ | bielle-manivelle, efforts sur une came |
+| addition | valeurs exactes d'angles composés (15°, 75°…) | tourner une pièce ou un perçage |
+| duplication | passer de l'angle $a$ à $2a$ | levée d'une came |
 | linéarisation | supprimer un carré | puissance moyenne d'un signal |
 | somme de sinusoïdes | deux vibrations → une seule | amplitude réelle d'une machine |
 
@@ -415,11 +449,11 @@ En Terminale, ces formules sont au programme de l'option **mathématiques expert
 
 **Conclusion.** La somme est une sinusoïde de même pulsation, d'amplitude $R = \sqrt{A^2 + B^2}$. L'amplitude a l'unité de $A$ et de $B$, par exemple le micromètre ; $\varphi$ est un angle.
 
-**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, proposition 1 et théorème 2](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf)
+**Source.** [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011, proposition 1 et théorème 2](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf) pour les deux résultats utilisés. [Programme de physique-chimie et mathématiques de terminale STI2D, Éduscol, 2019, partie « Nombres complexes »](https://eduscol.education.gouv.fr/sites/default/files/document/spe261annexe1158935pdf-84513.pdf), qui demande cette transformation.
 
 :::
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $a$, $b$ | deux angles, en radians ou en degrés | l'angle de départ d'un trou et l'angle dont on tourne la pièce |
 | $\omega$ | pulsation, en rad/s | $\omega = 2\pi N / 60$ pour une broche à $N$ tr/min |
@@ -437,9 +471,9 @@ flowchart TB
     E1 --> E3["Rotations (fil 2)<br/>matrices R(a)"]
 ```
 
-Le cercle trigonométrique donnait la position d'**un** point tournant. Les formules d'addition enchaînent **deux** rotations. La démonstration ci-dessus n'est rien d'autre que le produit de deux matrices de rotation, $R(a)\,R(b) = R(a + b)$ ([matrices et rotations](../fil-2-geometrie-vecteurs/matrices-rotations.md), fil 2), lu case par case.
+Le cercle trigonométrique donnait la position d'**un** point tournant. Les formules d'addition enchaînent **deux** rotations. Le calcul par la rotation, au début des formules, n'est rien d'autre que le produit de deux matrices de rotation, $R(a)\,R(b) = R(a + b)$ ([matrices et rotations](../fil-2-geometrie-vecteurs/matrices-rotations.md), fil 2), lu case par case.
 
-Le maillon suivant, les [nombres complexes](nombres-complexes.md), fait encore mieux : il code un point tournant par un seul nombre $e^{ia}$, et enchaîner deux rotations devient une simple multiplication, $e^{ia} \cdot e^{ib} = e^{i(a + b)}$. Les formules d'addition y sont cachées, et on n'a plus besoin de les retenir.
+Le maillon suivant, les [nombres complexes](nombres-complexes.md), fait encore mieux. Il code un point tournant par un seul nombre $e^{ia}$ : enchaîner deux rotations devient une simple multiplication, $e^{ia} \cdot e^{ib} = e^{i(a + b)}$. Les formules d'addition y sont cachées : on peut les retrouver en une ligne de calcul.
 
 # Exemple travaillé
 
@@ -453,6 +487,8 @@ Le maillon suivant, les [nombres complexes](nombres-complexes.md), fait encore m
 
 $$\cos 15° = \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} + \frac{\sqrt{2}}{2} \cdot \frac{1}{2}$$
 
+On multiplie les fractions, puis on les ajoute :
+
 $$\cos 15° = \frac{\sqrt{6}}{4} + \frac{\sqrt{2}}{4} = \frac{\sqrt{6} + \sqrt{2}}{4}$$
 
 **Étape 4, vérifier** à la calculatrice (en degrés) :
@@ -465,7 +501,7 @@ et $\cos 15° \approx 0{,}9659$ ✓. Contrôle de bon sens : 15° est un petit a
 
 **Sur le graphe.**
 
-- **Panneau 1.** Le rayon vert à $15° = 45° - 30°$ est l'écart entre le rayon bleu (45°) et le rayon orange (30°) ; son point est presque sur l'axe horizontal, $\cos 15° \approx 0{,}966$.
+- **Panneau 1.** Le rayon vert fait un angle de 15°. C'est l'écart, marqué en violet, entre le rayon bleu (45°) et le rayon orange (30°). Son point est presque sur l'axe horizontal : $\cos 15° \approx 0{,}966$.
 - **Panneau 2.** La courbe exacte de $\cos$ entre 0 et 90° donne les trois valeurs :
 
   $$\cos 15° \approx 0{,}966 \qquad \cos 30° = \frac{\sqrt{3}}{2} \approx 0{,}866 \qquad \cos 45° = \frac{\sqrt{2}}{2} \approx 0{,}707$$
@@ -474,19 +510,39 @@ et $\cos 15° \approx 0{,}9659$ ✓. Contrôle de bon sens : 15° est un petit a
 
   $$\cos 45° - \cos 30° \approx 0{,}707 - 0{,}866 \approx -0{,}159$$
 
-- **Interprétation.** Ce nombre est **négatif**, alors que la courbe est au-dessus de l'axe sur tout l'intervalle : on ne soustrait pas les cosinus, il faut la formule complète.
+- **Interprétation.** Ce nombre est **négatif**, alors que la courbe reste au-dessus de l'axe avant 90°. On ne soustrait pas les cosinus : il faut la formule complète.
 
 # Pièges classiques
 
-> **Piège classique** : écrire $\cos(a + b) = \cos a + \cos b$. Test immédiat avec $a = b = 0$ : $\cos 0 = 1$, mais $\cos 0 + \cos 0 = 2$. Une formule qui échoue sur un cas simple est fausse.
+> **Piège classique** : ajouter les cosinus.
+>
+> - **Copie fautive.** « $\cos(a + b) = \cos a + \cos b$. »
+> - **Diagnostic.** On teste avec $a = b = 0$ : $\cos 0 = 1$, mais $\cos 0 + \cos 0 = 2$. Une formule qui échoue sur un cas simple est fausse.
+> - **Correction.** On écrit $\cos(a + b) = \cos a \cos b - \sin a \sin b$.
 
-> **Piège n°2** : se tromper de signe. Dans $\cos(a + b)$ le signe du milieu est **moins** ; dans $\sin(a + b)$ il est **plus**. Moyen de contrôle : avec $a = b = 45°$, $\cos 90° = 0 = \frac{1}{2} - \frac{1}{2}$ ✓.
+> **Piège n°2** : se tromper de signe.
+>
+> - **Copie fautive.** « $\cos(a + b) = \cos a \cos b + \sin a \sin b$. »
+> - **Diagnostic.** Avec $a = b = 45°$, cette copie donne $\cos 90° = 0{,}5 + 0{,}5 = 1$. Or $\cos 90° = 0$.
+> - **Correction.** Le signe est **moins** dans $\cos(a + b)$ et **plus** dans $\sin(a + b)$.
 
-> **Piège n°3** : croire que $\sin 2a = 2 \sin a$. Le sinus double seulement pour de tout petits angles : $\sin 60° \approx 0{,}87$, alors que $2 \sin 30° = 1$. La vraie formule est $\sin 2a = 2 \sin a \cos a$.
+> **Piège n°3** : doubler le sinus en doublant l'angle.
+>
+> - **Copie fautive.** « $\sin 60° = 2 \sin 30° = 1$. »
+> - **Diagnostic.** Seul $\sin 90°$ vaut 1 entre 0° et 90°, et $\sin 60° \approx 0{,}87$. Le sinus ne double à peu près que pour de tout petits angles.
+> - **Correction.** On écrit $\sin 2a = 2 \sin a \cos a$ : ici, $2 \times 0{,}5 \times 0{,}866 \approx 0{,}87$.
 
-> **Piège n°4** : additionner les amplitudes de deux vibrations. $3\cos(\omega t) + 4\sin(\omega t)$ a pour amplitude 5, pas 7. Les amplitudes s'ajoutent seulement quand les deux vibrations sont en phase. Réflexe : dessiner les deux flèches bout à bout et mesurer la résultante.
+> **Piège n°4** : additionner les amplitudes de deux vibrations.
+>
+> - **Copie fautive.** « $3\cos(\omega t) + 4\sin(\omega t)$ a pour amplitude 7. »
+> - **Diagnostic.** Les deux vibrations ne sont pas maximales au même instant. Les amplitudes s'ajoutent seulement quand elles sont en phase.
+> - **Correction.** On dessine les deux flèches bout à bout : l'amplitude vaut $\sqrt{3^2 + 4^2} = 5$.
 
-> **Piège n°5** : réduire deux sinusoïdes de pulsations différentes en une seule. La formule $R\cos(\omega t - \varphi)$ demande la **même** pulsation $\omega$ dans les deux termes. Avec deux moteurs qui ne tournent pas à la même vitesse, les flèches ne tournent plus ensemble : on observe un battement.
+> **Piège n°5** : réunir deux vibrations de pulsations différentes.
+>
+> - **Copie fautive.** « $3\cos(100t) + 4\sin(110t)$ a pour amplitude 5. »
+> - **Diagnostic.** Les deux flèches ne tournent pas à la même vitesse. L'angle entre elles change sans cesse, et l'amplitude aussi : c'est un battement.
+> - **Correction.** La formule $R\cos(\omega t - \varphi)$ demande la **même** pulsation $\omega$ dans les deux termes.
 
 # Exercices corrigés
 
@@ -570,8 +626,10 @@ def fr(value):
 
 cos_sum = COS_A * COS_B - SIN_A * SIN_B
 sin_sum = SIN_A * COS_B + COS_A * SIN_B
-print(f"cos(a + b) = {fr(round(cos_sum, 10))} ; sin(a + b) = {fr(round(sin_sum, 10))}")
-print(f"a + b = {degrees(acos(COS_A)) + degrees(acos(COS_B)):.0f}°")
+angle_sum = degrees(acos(COS_A)) + degrees(acos(COS_B))
+print(f"cos(a + b) = {fr(round(cos_sum, 10))}")
+print(f"sin(a + b) = {fr(round(sin_sum, 10))}")
+print(f"a + b = {angle_sum:.0f}°")
 ```
 
 ![Exercice 1 : cercle trigonométrique ; le point M de l'angle a, avec cos a = 0,6 et sin a = 0,8 (a ≈ 53,1°) ; en tournant encore de b, avec cos b = 0,8 et sin b = 0,6 (b ≈ 36,9°), on arrive au point (0 ; 1) : cos(a + b) = 0 et sin(a + b) = 1, donc a + b = 90°](img/formules-addition-equerre.svg)
@@ -597,13 +655,15 @@ On décompose : $75° = 45° + 30°$, une somme, donc on prend les formules d'ad
 
    $$\sin 75° = \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} + \frac{\sqrt{2}}{2} \cdot \frac{1}{2}$$
 
+   On multiplie les fractions : elles ont le même dénominateur, 4.
+
    $$\sin 75° = \frac{\sqrt{6} + \sqrt{2}}{4} \approx 0{,}966$$
 
 2. **Cosinus.** On applique $\cos(a + b) = \cos a \cos b - \sin a \sin b$ :
 
    $$\cos 75° = \frac{\sqrt{2}}{2} \cdot \frac{\sqrt{3}}{2} - \frac{\sqrt{2}}{2} \cdot \frac{1}{2}$$
 
-   On multiplie les fractions, puis on met au même dénominateur :
+   Les produits sont les mêmes, avec un signe moins entre les deux :
 
    $$\cos 75° = \frac{\sqrt{6} - \sqrt{2}}{4} \approx 0{,}259$$
 
@@ -665,8 +725,17 @@ $$\cos 75° = \frac{\sqrt{6} - \sqrt{2}}{4} \approx 0{,}259$$
 ```python run
 from math import sin, cos, sqrt, radians
 
-print(f"sin 75° = {sin(radians(75)):.4f} ; (√6 + √2)/4 = {(sqrt(6) + sqrt(2)) / 4:.4f}".replace(".", ","))
-print(f"cos 75° = {cos(radians(75)):.4f} ; (√6 − √2)/4 = {(sqrt(6) - sqrt(2)) / 4:.4f}".replace(".", ","))
+ANGLE = radians(75)
+
+
+def fr(value):
+    return f"{value:.4f}".replace(".", ",")
+
+
+exact_sine = (sqrt(6) + sqrt(2)) / 4
+exact_cosine = (sqrt(6) - sqrt(2)) / 4
+print(f"sin 75° = {fr(sin(ANGLE))} ; (√6 + √2)/4 = {fr(exact_sine)}")
+print(f"cos 75° = {fr(cos(ANGLE))} ; (√6 − √2)/4 = {fr(exact_cosine)}")
 ```
 
 On retrouve $\sin 75° = \cos 15°$ : deux angles **complémentaires** (leur somme fait 90°) échangent sinus et cosinus, car tourner de 90° échange les deux axes.
@@ -677,7 +746,7 @@ On retrouve $\sin 75° = \cos 15°$ : deux angles **complémentaires** (leur som
 
 - **Point orange.** À 75° : $(\cos 75° \,;\, \sin 75°) \approx (0{,}259 \,;\, 0{,}966)$.
 - **Point bleu.** À 15° : $(\cos 15° \,;\, \sin 15°) \approx (0{,}966 \,;\, 0{,}259)$, les mêmes nombres échangés.
-- **Diagonale.** La droite $y = x$ fait 45° : $75 - 45 = 30°$ au-dessus, $45 - 15 = 30°$ en dessous.
+- **Diagonale.** La droite $y = x$ est à 45°. Le point orange est 30° au-dessus ($75° - 45°$), le point bleu 30° en dessous ($45° - 15°$).
 - **Interprétation.** Les deux points sont symétriques par rapport à la diagonale, qui échange abscisse et ordonnée, donc cosinus et sinus.
 
 ## Exercice 3 — Duplication
@@ -756,8 +825,10 @@ $$0{,}64 - 0{,}36 = 0{,}28$$
 ```python run
 from math import acos, sin, cos
 
-a = acos(0.8)  # l'angle aigu dont le cosinus vaut 0,8 (en radians)
-print(f"sin a = {sin(a):.2f} ; sin 2a = {sin(2 * a):.2f} ; cos 2a = {cos(2 * a):.2f}".replace(".", ","))
+angle = acos(0.8)  # radians, the acute angle whose cosine is 0.8
+print(f"sin a = {sin(angle):.2f}".replace(".", ","))
+print(f"sin 2a = {sin(2 * angle):.2f}".replace(".", ","))
+print(f"cos 2a = {cos(2 * angle):.2f}".replace(".", ","))
 ```
 
 ![Sur le cercle trigonométrique, l'angle a d'environ 36,9° a pour point (0,8 ; 0,6) ; l'angle 2a d'environ 73,7° a pour point (0,28 ; 0,96)](img/formules-addition-graphe-ex2.svg)
@@ -767,13 +838,13 @@ print(f"sin a = {sin(a):.2f} ; sin 2a = {sin(2 * a):.2f} ; cos 2a = {cos(2 * a):
 - **Angle $a$.** La calculatrice donne, à partir de $\cos a = 0{,}8$ : $a \approx 36{,}9°$, donc $2a \approx 73{,}7°$.
 - **Point bleu.** À l'angle $a$ : $(0{,}8 \,;\, 0{,}6)$.
 - **Point orange.** À l'angle $2a$ : $(0{,}28 \,;\, 0{,}96)$, les valeurs calculées.
-- **Interprétation.** En doublant l'angle, le point monte le long du cercle, mais son ordonnée reste $\leq 1$ : elle passe de 0,6 à 0,96, pas à $2 \times 0{,}6 = 1{,}2$. Le sinus ne double pas.
+- **Interprétation.** Quand l'angle double, le point monte le long du cercle, mais son ordonnée ne dépasse jamais 1. Elle passe de 0,6 à 0,96, et non à $2 \times 0{,}6 = 1{,}2$.
 
 ## Exercice 4 — Levée d'une came excentrique
 
 **Difficulté : 3/5**
 
-Une came excentrique (un disque monté hors de son centre) soulève un poussoir. Quand l'arbre tourne de $\theta$, la levée du poussoir vaut, en millimètres :
+Une came excentrique (un disque monté hors de son centre) soulève un poussoir. Le poussoir est à plat sur la came. Quand l'arbre tourne de $\theta$, sa levée (la hauteur dont il monte) vaut, en millimètres :
 
 $$h(\theta) = 10\,(1 - \cos\theta)$$
 
@@ -857,9 +928,12 @@ def lift(theta_deg):
 def fr(value):
     return f"{value:.2f}".replace(".", ",")
 
-print(f"h(60°) = {fr(lift(60))} mm ; 20 sin²(30°) = {fr(20 * sin(radians(30)) ** 2)} mm")
-half_angle = degrees(asin(sqrt(TARGET / (2 * ECCENTRICITY))))
-print(f"levée de {TARGET} mm pour θ = {2 * half_angle:.0f}° ; contrôle h = {fr(lift(2 * half_angle))} mm")
+with_square = 2 * ECCENTRICITY * sin(radians(30)) ** 2
+print(f"h(60°) = {fr(lift(60))} mm")
+print(f"20 sin²(30°) = {fr(with_square)} mm")
+theta = 2 * degrees(asin(sqrt(TARGET / (2 * ECCENTRICITY))))
+print(f"levée de {TARGET} mm pour θ = {theta:.0f}°")
+print(f"contrôle : h = {fr(lift(theta))} mm")
 ```
 
 ![Exercice 4 : levée h(θ) = 10(1 − cos θ) = 20 sin²(θ/2) d'une came excentrique d'excentricité 10 mm, en mm, pour θ de 0° à 360° ; 5 mm à 60°, 15 mm à 120°, 20 mm au maximum à 180°](img/formules-addition-came.svg)
@@ -879,13 +953,13 @@ Une rainure droite va de $A(40 ; 10)$ à $B(40 ; -10)$, en millimètres, dans le
 
 1. Un point $M$ est repéré par $OM = \rho$ et par l'angle $\alpha$ : $X = \rho\cos\alpha$ et $Y = \rho\sin\alpha$. Avec les formules d'addition, montrer que son image après une rotation d'angle $\beta$ a pour coordonnées $X' = X\cos\beta - Y\sin\beta$ et $Y' = X\sin\beta + Y\cos\beta$.
 2. Calculer les coordonnées de $A'$ et $B'$, arrondies au centième.
-3. Le bord de la pièce est à $X = 40$ mm. L'axe de la rainure tournée reste-t-il dans la pièce ?
+3. Sur cette nouvelle version, le bord de la pièce est la droite $X = 40$ mm. L'axe de la rainure tournée reste-t-il dans la pièce ?
 
 **Solution**
 
 1. **Formules de rotation.** L'image $M'$ est à la même distance $\rho$, avec l'angle $\alpha + \beta$. La formule d'addition du cosinus donne $X' = \rho\cos\alpha\cos\beta - \rho\sin\alpha\sin\beta = X\cos\beta - Y\sin\beta$ ; celle du sinus donne $Y' = X\sin\beta + Y\cos\beta$.
 2. **Images.** Avec $\cos 30° \approx 0{,}866$ et $\sin 30° = 0{,}5$ : $A'(29{,}64 ; 28{,}66)$ et $B'(39{,}64 ; 11{,}34)$.
-3. **Bord de la pièce.** Le plus grand $X$ est celui de $B'$, 39,64 mm, moins que 40 mm : l'axe de la rainure reste dans la pièce, à 0,36 mm du bord.
+3. **Bord de la pièce.** Le plus grand $X$ est celui de $B'$ : 39,64 mm, moins que 40 mm. L'axe de la rainure reste dans la pièce, à 0,36 mm du bord.
 
 ::: demonstration
 
@@ -956,9 +1030,12 @@ def rotate(x, y, beta):
 beta = radians(ANGLE)
 images = {name: rotate(x, y, beta) for name, (x, y) in POINTS.items()}
 for name, (x, y) in images.items():
-    print(f"{name}' ({fr(x)} ; {fr(y)}) ; distance à O : {fr(hypot(x, y))} mm")
+    print(f"{name}' ({fr(x)} ; {fr(y)})")
+    print(f"distance à O : {fr(hypot(x, y))} mm")
 largest_x = max(x for x, _ in images.values())
-print(f"plus grand X : {fr(largest_x)} mm ; axe dans la pièce : {'oui' if largest_x < EDGE_X else 'non'} ; marge {fr(EDGE_X - largest_x)} mm")
+print(f"plus grand X : {fr(largest_x)} mm")
+print("axe dans la pièce :", "oui" if largest_x < EDGE_X else "non")
+print(f"marge : {fr(EDGE_X - largest_x)} mm")
 ```
 
 ![Exercice 5 : rainure AB d'extrémités A(40 ; 10) et B(40 ; −10), à l'échelle ; tournée de 30° autour de l'origine, elle devient A'B', avec A'(29,64 ; 28,66) et B'(39,64 ; 11,34) ; les distances à l'origine sont conservées (√1 700 ≈ 41,23 mm)](img/formules-addition-poche.svg)
@@ -968,13 +1045,13 @@ print(f"plus grand X : {fr(largest_x)} mm ; axe dans la pièce : {'oui' if large
 - **Rainure bleue.** La rainure d'origine, verticale, de $A$ à $B$.
 - **Rainure orange.** Son image, tournée de 30° : elle penche vers la gauche.
 - **Arc gris.** $A$, $B$, $A'$ et $B'$ sont sur le même cercle de centre $O$ et de rayon 41,23 mm : la rotation conserve les distances.
-- **Interprétation.** $B'$ frôle la verticale $X = 40$ : l'axe passe à 0,36 mm du bord, donc une rainure de plus de 0,72 mm de large déborderait. Il faut vérifier la largeur de la rainure avant de valider.
+- **Interprétation.** $B'$ est à 0,36 mm de la droite $X = 40$. Le bout arrondi d'une rainure a pour rayon la moitié de sa largeur : au-delà de 0,72 mm de large, elle déborde. Il faut donc la déplacer.
 
 ## Exercice 6 — Deux vibrations sur une machine
 
 **Difficulté : 4/5**
 
-**Énoncé.** Sur le bâti d'une machine, deux sources vibrent à la même fréquence : un balourd (une masse mal répartie sur un rotor) donne $x_1(t) = 3\cos(\omega t)$ et un moteur voisin $x_2(t) = 4\sin(\omega t)$, en µm. Un capteur posé sur le bâti mesure la vibration totale.
+Sur le bâti d'une machine, deux sources vibrent à la même fréquence. Un balourd (une masse mal répartie sur un rotor) donne $x_1(t) = 3\cos(\omega t)$, en µm. Un moteur voisin donne $x_2(t) = 4\sin(\omega t)$, en µm. Un capteur posé sur le bâti mesure la vibration totale.
 
 ![1. Le bâti porte un rotor avec un balourd (x₁ = 3 cos ωt) et un moteur voisin (x₂ = 4 sin ωt) ; un capteur mesure la somme. 2. Les deux vibrations dans le temps, de 3 et 4 µm, et leur somme qui culmine à 5 µm. 3. Le triangle des amplitudes : 3 à l'horizontale, 4 à la verticale, 5 en hypoténuse, avec un angle φ ≈ 53,1°](img/formules-addition-vibrations.svg)
 
@@ -1000,6 +1077,8 @@ print(f"plus grand X : {fr(largest_x)} mm ; axe dans la pièce : {'oui' if large
 
    $$5\cos(\omega t - \varphi) = 5\cos\varphi\cos(\omega t) + 5\sin\varphi\sin(\omega t)$$
 
+   On remplace $\cos\varphi$ par 0,6 et $\sin\varphi$ par 0,8 :
+
    $$5\cos(\omega t - \varphi) = 3\cos(\omega t) + 4\sin(\omega t) \;✓$$
 
 2. **Amplitude : 5 µm.**
@@ -1013,7 +1092,7 @@ print(f"plus grand X : {fr(largest_x)} mm ; axe dans la pièce : {'oui' if large
 
    L'amplitude vaut **7 µm**. À l'inverse, en opposition de phase ($x_2 = -4\cos(\omega t)$), il ne resterait que 1 µm.
 
-   **Le déphasage décide si deux défauts s'ajoutent ou se compensent en partie.** C'est pourquoi l'analyse vibratoire mesure les phases, pas seulement les amplitudes, et pourquoi on équilibre un rotor en ajoutant une masse placée **à l'opposé** du balourd.
+   **Le déphasage décide si deux défauts s'ajoutent ou se compensent en partie.** On mesure donc les phases, pas seulement les amplitudes. C'est aussi pourquoi on équilibre un rotor avec une masse placée **à l'opposé** du balourd.
 
 ::: demonstration
 
@@ -1030,7 +1109,7 @@ print(f"plus grand X : {fr(largest_x)} mm ; axe dans la pièce : {'oui' if large
 
   $$R\cos(\omega t - \varphi) = R\cos\varphi\,\cos(\omega t) + R\sin\varphi\,\sin(\omega t)$$
 
-- [3] L'égalité doit être vraie pour tout $t$, donc les coefficients sont égaux :
+- [3] L'égalité doit être vraie à chaque instant. Quand $\omega t = 0$, le sinus est nul ; quand $\omega t = \pi / 2$, c'est le cosinus. Les coefficients sont donc égaux :
 
   $$R\cos\varphi = A \qquad R\sin\varphi = B$$
 
@@ -1057,14 +1136,25 @@ $$\sqrt{3^2 + 4^2} = \sqrt{25} = 5 \text{ µm}$$
 ```python run
 from math import cos, sin, atan2, sqrt, degrees, radians
 
-R = sqrt(3**2 + 4**2)
-phi = degrees(atan2(4, 3))
-print(f"R = {R:.1f} µm ; φ = {phi:.1f}°".replace(".", ","))
-# contrôle en quelques instants (ωt en degrés)
-for wt in (0, 53.1, 90, 200):
-    somme = 3 * cos(radians(wt)) + 4 * sin(radians(wt))
-    forme = R * cos(radians(wt - phi))
-    print(f"ωt = {wt:5.1f}° : somme = {somme:6.3f} ; 5 cos(ωt − φ) = {forme:6.3f}".replace(".", ","))
+COSINE_PART = 3   # µm, amplitude of the unbalance
+SINE_PART = 4     # µm, amplitude of the other motor
+
+amplitude = sqrt(COSINE_PART**2 + SINE_PART**2)
+phase = degrees(atan2(SINE_PART, COSINE_PART))
+
+
+def fr(value, digits=1):
+    return f"{value:.{digits}f}".replace(".", ",").replace("-", "−")
+
+
+print(f"R = {fr(amplitude)} µm ; φ = {fr(phase)}°")
+# check at a few instants (ωt in degrees)
+for turn in (0, 53.1, 90, 200):
+    angle = radians(turn)
+    total = COSINE_PART * cos(angle) + SINE_PART * sin(angle)
+    single = amplitude * cos(radians(turn - phase))
+    print(f"ωt = {fr(turn)}° : somme = {fr(total, 3)}", end=" ; ")
+    print(f"5 cos(ωt − φ) = {fr(single, 3)}")
 ```
 
 ![Trois courbes dans le temps : en phase, 7 cos ωt (amplitude 7) ; en quadrature, 3 cos ωt + 4 sin ωt (amplitude 5, maximum en ωt ≈ 53,1°) ; en opposition, −cos ωt (amplitude 1)](img/formules-addition-graphe-ex3.svg)
@@ -1073,7 +1163,7 @@ for wt in (0, 53.1, 90, 200):
 
 - **Tracé.** Les trois courbes viennent de leurs formules, pour $\omega t$ de 0 à 400°.
 - **En phase (orange).** $3\cos\omega t + 4\cos\omega t = 7\cos\omega t$ : maximum 7, en $\omega t = 0$.
-- **En quadrature (bleu).** $3\cos\omega t + 4\sin\omega t \approx 5\cos(\omega t - 53{,}1°)$ : maximum 5, 53,1° plus tard.
+- **Décalées d'un quart de période, ou « en quadrature » (bleu).** $3\cos\omega t + 4\sin\omega t \approx 5\cos(\omega t - 53{,}1°)$ : maximum 5, 53,1° plus tard.
 - **En opposition (vert).** $3\cos\omega t - 4\cos\omega t = -\cos\omega t$ : amplitude 1, maximum en 180°.
 - **Interprétation.** Les deux sources sont les mêmes ; seul le déphasage change le résultat.
 
@@ -1081,18 +1171,20 @@ for wt in (0, 53.1, 90, 200):
 
 **Difficulté : 5/5**
 
-**Énoncé.** Un moteur d'atelier est branché sur le réseau à 50 Hz ($\omega = 100\pi$ rad/s). La tension à ses bornes et le courant qu'il absorbe valent, en volts et en ampères :
+Un moteur d'atelier est branché sur le réseau à 50 Hz ($\omega = 100\pi$ rad/s). La tension à ses bornes et le courant qu'il absorbe valent, en volts et en ampères :
 
 $$u(t) = 230\sqrt{2}\cos(\omega t) \qquad i(t) = 10\sqrt{2}\cos(\omega t - \varphi)$$
 
-Le courant est en retard sur la tension, avec $\cos\varphi = 0{,}8$. La puissance reçue à chaque instant est $p(t) = u(t) \times i(t)$, en watts. Le règlement intérieur de l'usine demande un facteur de puissance $\cos\varphi$ d'au moins 0,93 ; en dessous, on installe une compensation (des condensateurs).
+Les nombres 230 V et 10 A sont les **valeurs efficaces**, celles qu'affiche un multimètre. Le courant est en retard sur la tension, avec $\cos\varphi = 0{,}8$. La puissance reçue à chaque instant est $p(t) = u(t) \times i(t)$, en watts.
+
+Le nombre $\cos\varphi$ s'appelle le **facteur de puissance**. Pour cet exercice, le règlement de l'usine demande au moins 0,93. En dessous, on ajoute des condensateurs, qui réduisent le retard du courant : c'est une **compensation**.
 
 ![Exercice 7 : sur une période de 20 ms, la tension u(t) = 230√2 cos(ωt), d'amplitude ≈ 325 V (bleu, échelle de gauche), et le courant i(t) = 10√2 cos(ωt − φ), d'amplitude ≈ 14,1 A (orange, échelle de droite), en retard de φ ≈ 36,9° (≈ 2,05 ms), avec cos φ = 0,8](img/formules-addition-puissance.svg)
 
-**Rappel.** La [valeur moyenne d'une fonction](../fil-1-linearite/integrales.md) $f$ sur $[a ; b]$ est l'intégrale de $f$ sur $[a ; b]$, divisée par la longueur $b - a$ : c'est la hauteur du rectangle qui a la même aire que la courbe.
+**Rappel.** La [valeur moyenne d'une fonction](../fil-1-linearite/integrales.md#la-valeur-moyenne) $f$ sur $[a ; b]$ est l'intégrale de $f$ sur cet intervalle, divisée par $b - a$. C'est la hauteur du rectangle qui a la même aire que la courbe.
 
 1. Avec les formules d'addition, montrer que $2\cos A \cos B = \cos(A + B) + \cos(A - B)$, puis que $p(t) = 2\,300\left[\cos\varphi + \cos(2\omega t - \varphi)\right]$.
-2. Calculer la valeur moyenne de $p$ sur une période $T = 0{,}02$ s. C'est la puissance $P$ que facture le compteur.
+2. Calculer la valeur moyenne de $p$ sur une période $T = 0{,}02$ s. On la note $P$ : c'est elle qui compte pour l'énergie consommée.
 3. Entre quelles valeurs $p(t)$ varie-t-elle ? Pendant quelle part du temps est-elle négative ?
 4. Le moteur respecte-t-il le règlement de l'usine ?
 
@@ -1163,7 +1255,7 @@ $$\frac{0{,}6435}{\pi} \approx 0{,}205$$
 
 **Étape 6, le règlement.** Le facteur de puissance, 0,8, est inférieur à 0,93.
 
-**Conclusion.** $p(t) = 2\,300[0{,}8 + \cos(2\omega t - \varphi)]$ ; le compteur facture 1 840 W ; la puissance varie de −460 W à 4 140 W et elle est négative environ 20,5 % du temps. Avec un facteur de puissance de 0,8, le moteur ne respecte pas le règlement.
+**Conclusion.** $p(t) = 2\,300[0{,}8 + \cos(2\omega t - \varphi)]$ ; la puissance moyenne vaut 1 840 W. La puissance varie de −460 W à 4 140 W et elle est négative environ 20,5 % du temps. Avec un facteur de puissance de 0,8, le moteur ne respecte pas le règlement.
 
 :::
 
@@ -1179,7 +1271,8 @@ SAMPLES = 100_000
 
 
 def fr(value, digits=0):
-    return f"{value:,.{digits}f}".replace(",", " ").replace(".", ",").replace("-", "−")
+    text = f"{value:,.{digits}f}".replace(",", " ").replace(".", ",")
+    return text.replace("-", "−")
 
 omega = 2 * pi * FREQUENCY
 period = 1 / FREQUENCY
@@ -1193,11 +1286,13 @@ def power(t):
     return u * i
 
 values = [power(period * k / SAMPLES) for k in range(SAMPLES)]
-print(f"moyenne de p sur une période ≈ {fr(sum(values) / SAMPLES)} W ; 2 300 × 0,8 = {fr(apparent * POWER_FACTOR)} W")
+print(f"moyenne de p sur une période ≈ {fr(sum(values) / SAMPLES)} W")
+print(f"2 300 × 0,8 = {fr(apparent * POWER_FACTOR)} W")
 print(f"p varie de {fr(min(values))} W à {fr(max(values))} W")
 negative = sum(1 for v in values if v < 0) / SAMPLES
-print(f"p < 0 pendant {fr(100 * negative, 1)} % du temps ; théorie : {fr(100 * 2 * acos(POWER_FACTOR) / (2 * pi), 1)} %")
-print(f"règlement respecté : {'oui' if POWER_FACTOR >= RULE else 'non'}")
+print(f"p < 0 pendant {fr(100 * negative, 1)} % du temps")
+print(f"théorie : {fr(100 * phi / pi, 1)} %")
+print("règlement respecté :", "oui" if POWER_FACTOR >= RULE else "non")
 ```
 
 ![Exercice 7 : puissance instantanée p(t) = 2 300 (0,8 + cos(2ωt − φ)) en W, sur une période de 20 ms ; elle oscille deux fois par période entre −460 W et 4 140 W ; sa valeur moyenne vaut 2 300 × 0,8 = 1 840 W ; elle est négative environ 20,5 % du temps (zones rouges)](img/formules-addition-puissance-graphe.svg)
@@ -1207,11 +1302,31 @@ print(f"règlement respecté : {'oui' if POWER_FACTOR >= RULE else 'non'}")
 - **Courbe bleue.** La puissance oscille deux fois plus vite que la tension : deux bosses par période de 20 ms.
 - **Ligne verte.** La moyenne, 1 840 W : les aires au-dessus et en dessous de cette ligne se compensent.
 - **Zones rouges.** La puissance est négative : le moteur renvoie de l'énergie au réseau, environ 20,5 % du temps.
-- **Interprétation.** Plus $\varphi$ est grand, plus la ligne verte descend et plus les zones rouges grossissent : le réseau transporte du courant pour rien.
+- **Interprétation.** À tension et courant égaux, plus $\varphi$ est grand, plus la ligne verte descend et plus les zones rouges grossissent. Le réseau transporte autant de courant pour moins de puissance utile.
 
-**Décision : le facteur de puissance du moteur (0,8) est inférieur aux 0,93 du règlement ; on installe une compensation par condensateurs, sans changer le moteur, qui fournit bien 1 840 W en moyenne.**
+**Décision : le facteur de puissance, 0,8, est inférieur aux 0,93 demandés. On ajoute des condensateurs. On garde le moteur, qui reçoit toujours 1 840 W en moyenne.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Un élève pense que le cosinus de 90° est la somme du cosinus de 60° et de celui de 30°. Comment voir vite qu'il a tort ?
+2. Quelle est la valeur exacte de $\sin 15°$ ? Partez de 45° et de 30°.
+3. Un angle $a$ a pour sinus un tiers. Combien vaut $\cos 2a$ ?
+4. Quelle est l'amplitude de la vibration $5\cos(\omega t) + 12\sin(\omega t)$, en µm ?
+5. Cette question vient du cours sur les radians. Quelles sont les coordonnées du point du cercle trigonométrique placé à l'angle $2\pi / 3$ ?
+
+**Solution**
+
+1. **La somme dépasse 1.** Elle vaut environ 1,37, alors que le cosinus de 90° est nul. À revoir : [Les angles s'additionnent, les cosinus non](#les-angles-s-additionnent-les-cosinus-non).
+2. **(√6 − √2) / 4**, soit environ 0,259. On prend le sinus de la différence entre 45° et 30°. À revoir : [Soustraction](#soustraction).
+3. **7/9.** On retire de 1 le double du carré du sinus, soit 2/9. À revoir : [Duplication](#duplication).
+4. **13 µm.** 25 plus 144 font 169, qui est le carré de 13. À revoir : [Somme de deux sinusoïdes de même pulsation](#somme-de-deux-sinusoides-de-meme-pulsation).
+5. **(−1/2 ; √3/2).** L'angle vaut 120° : le point est à gauche de l'axe vertical et au-dessus de l'axe horizontal. À revoir : [Radians et cercle trigonométrique](radians-cercle-trigo.md).
+
+## L'essentiel
 
 - Deux rotations enchaînées :
   - $\boldsymbol{\cos(a + b) = \cos a \cos b - \sin a \sin b}$
@@ -1219,22 +1334,25 @@ print(f"règlement respecté : {'oui' if POWER_FACTOR >= RULE else 'non'}")
 - Duplication :
   - $\boldsymbol{\sin 2a = 2\sin a\cos a}$
   - $\boldsymbol{\cos 2a = \cos^2 a - \sin^2 a}$
+- Remplacer un carré par un cosinus simple :
+  - $\boldsymbol{\cos^2 a = \dfrac{1 + \cos 2a}{2}}$
 - Deux sinusoïdes de même fréquence font une seule sinusoïde :
   - $\boldsymbol{A\cos(\omega t) + B\sin(\omega t) = R\cos(\omega t - \varphi)}$
   - $\boldsymbol{R = \sqrt{A^2 + B^2}}$
-- Image mentale : le point qui tourne de $a$, puis de $b$.
-- En GMP : valeurs exactes d'angles, bielle-manivelle, amplitude et phase des vibrations.
+- À quoi cela sert : faire tourner une pièce dans un programme, prévoir l'amplitude de deux vibrations, calculer une puissance moyenne.
+- Image mentale : un point qui tourne de $a$, puis de $b$.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Valeur exacte d'un angle composé | décomposer (15° = 45° − 30°), formule d'addition | Exemple travaillé, exercice 2 |
+| Valeur exacte d'un angle composé | décomposer (15° = 45° − 30°), formule d'addition | Exemple travaillé, Exercice 2 |
 | Cosinus et sinus d'une somme connue par ses termes | $\cos(a + b)$, $\sin(a + b)$ | Exercice 1 |
 | Passer de $a$ à $2a$ | duplication | Exercice 3 |
+| Remplacer un carré de cosinus | $\cos^2 a = (1 + \cos 2a) / 2$ | Les formules |
 | Remplacer $1 - \cos\theta$ par un carré | $1 - \cos\theta = 2\sin^2(\theta / 2)$ | Exercice 4 |
 | Faire tourner un point | $X' = X\cos\beta - Y\sin\beta$, $Y' = X\sin\beta + Y\cos\beta$ | Exercice 5 |
-| Additionner deux vibrations | $R = \sqrt{A^2 + B^2}$, $\varphi$ par $\cos\varphi = A/R$ | Exercice 6 |
+| Additionner deux vibrations | $R = \sqrt{A^2 + B^2}$, $\cos\varphi = A / R$ et $\sin\varphi = B / R$ | Exercice 6 |
 | Calculer une puissance moyenne | $2\cos A\cos B = \cos(A + B) + \cos(A - B)$, puis moyenne | Exercice 7 |
 | Contrôler une formule | tester $a = b = 0$ ou $a = b = 45°$ | Pièges classiques |
 
@@ -1244,10 +1362,11 @@ print(f"règlement respecté : {'oui' if POWER_FACTOR >= RULE else 'non'}")
 
 - [Préparation au CAPES, *Leçon 9, Trigonométrie : applications, démonstrations*, université Lyon 1](http://math.univ-lyon1.fr/homes-www/borrelli/Espace_etudiant/Pdf_Capes/L9_DEMO_Trigo_Applications.pdf) : preuves « Les formules d'addition par le produit scalaire », « Les formules de soustraction ».
 - [Jérôme Germoni, *Fonctions trigonométriques*, université Lyon 1, 2011](https://licence-math.univ-lyon1.fr/lib/exe/fetch.php?media=pmi%3Aalgebre_trigonometrie.pdf) : preuves « De l'addition à la duplication, puis à la linéarisation », « Une seule sinusoïde pour en remplacer deux ».
+- [Programme de physique-chimie et mathématiques de terminale STI2D, Éduscol, 2019](https://eduscol.education.gouv.fr/sites/default/files/document/spe261annexe1158935pdf-84513.pdf) : énoncés de la duplication, de la linéarisation et de la transformation de deux sinusoïdes en une seule.
 
 ## Vidéos et liens
 
-- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer des valeurs de cos et sin avec les formules d'addition](https://youtu.be/WcTWAazcXds)
-- [Vidéo — Yvan Monka (« maths-et-tiques ») : Calculer des valeurs de cos et sin avec les formules de duplication](https://youtu.be/RPtAUl3oLco)
-- [Yvan Monka — Formules d'addition et de duplication](https://www.youtube.com/results?search_query=yvan+monka+formules+addition+duplication+trigonom%C3%A9trie)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Appliquer les formules d'addition](https://youtu.be/WcTWAazcXds)
+- [Vidéo — Yvan Monka (« maths-et-tiques ») : Appliquer les formules de duplication](https://youtu.be/RPtAUl3oLco)
+- [YouTube — formules d'addition et de duplication](https://www.youtube.com/results?search_query=yvan+monka+formules+addition+duplication+trigonom%C3%A9trie)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)
