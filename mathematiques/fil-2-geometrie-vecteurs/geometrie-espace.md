@@ -5,17 +5,34 @@ niveau: intermediaire
 classe: Terminale
 filiere: [lycée]
 tags: [terminale, espace, plan, vecteur normal, équation de plan, distance, 3D]
+metiers: [Outillage, Conception mécanique et calcul, Méthodes]
 ordre: 5
-resume: Dans l'espace, chaque point a trois cotes (x ; y ; z), comme sur une machine-outil. Un plan entier se décrit par un point et une seule flèche perpendiculaire, le vecteur normal n, et son équation ax + by + cz + d = 0 sert à tester un point, mesurer une distance ou décomposer un effort sur un appui.
+resume: Dans l'espace, chaque point a trois coordonnées (x ; y ; z). Un plan se décrit avec un point et une flèche perpendiculaire, le vecteur normal. Son équation permet de savoir si un point est sur une face, à quelle distance il se trouve, et comment une force appuie sur cette face.
 ---
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [produit scalaire](produit-scalaire.md) · [repères et vecteurs](reperes-vecteurs.md) · [Pythagore](pythagore-controle-equerre.md) · **Sert à** : [matrices et rotations](matrices-rotations.md), [changement de base](changement-de-base-complexes.md), [torseurs et statique](torseurs-statique.md), [algèbre linéaire](algebre-lineaire.md)
 
 > **Programme officiel** · Programme de spécialité mathématiques de terminale générale (BO spécial n° 8 du 25 juillet 2019) · géométrie dans l'espace : vecteurs, droites et plans ; produit scalaire dans l'espace et orthogonalité ; vecteur normal à un plan, équation cartésienne d'un plan, projeté orthogonal d'un point sur un plan et distance
 
+**À la fin de ce cours, vous saurez :**
+
+- calculer une longueur et un milieu dans l'espace (exercice 1) ;
+- écrire l'équation d'un plan (exercices 2 et 3) ;
+- trouver où une droite traverse un plan (exercices 4 et 7) ;
+- calculer la distance d'un point à un plan (exercices 2 et 5) ;
+- partager une force entre ce qui appuie et ce qui glisse (exercice 6).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
-## Une troisième cote
+## Une troisième coordonnée
+
+Sur un plan d'étage, deux nombres suffisent pour situer une lampe : la distance à un mur, puis à l'autre. Pour l'accrocher, il en faut un troisième : la hauteur.
 
 <!-- zone-niveau troisieme-cote : Seconde → Terminale -->
 ::: niveau Seconde
@@ -39,7 +56,7 @@ $$\vec{n} \cdot \vec{AB} = 2 \times 2 + (-1) \times 0 + 1 \times (-1) = 3$$
 ::: niveau Terminale
 Une fraiseuse trois axes déplace son outil en X, en Y, et monte ou descend en Z. Chaque position est donc repérée par **trois** nombres $(x \,; y \,; z)$.
 
-Tout ce qui a été vu dans le plan continue de marcher : un vecteur a trois coordonnées (arrivée moins départ), on additionne composante par composante, et le produit scalaire gagne un troisième terme : $x\,x' + y\,y' + z\,z'$.
+Les règles du plan continuent de marcher. Un vecteur a trois coordonnées (arrivée moins départ), et on additionne les coordonnées de même rang. Le produit scalaire gagne un troisième terme : $x\,x' + y\,y' + z\,z'$.
 :::
 
 ::: facile
@@ -97,7 +114,7 @@ En Terminale, la même condition $\vec{n} \cdot \vec{AM} = 0$ décrit, dans l'es
 :::
 
 ::: niveau Terminale
-Une surface d'appui, une face usinée, un plan de joint : ce sont des **plans**. Pour en décrire un, il suffit d'un point $A$ du plan et d'une flèche $\vec{n}$ perpendiculaire au plan, le **vecteur normal**.
+Une table, un mur, la face plate d'une pièce : ce sont des **plans**. Pour en décrire un, il suffit d'un point $A$ du plan et d'une flèche $\vec{n}$ perpendiculaire au plan, le **vecteur normal**.
 
 Un point $M$ est dans le plan exactement quand le déplacement $\vec{AM}$ reste « à plat », c'est-à-dire orthogonal à $\vec{n}$ : $\vec{n} \cdot \vec{AM} = 0$. Une seule équation décrit toute la surface.
 :::
@@ -113,9 +130,9 @@ Cette flèche s'appelle le **vecteur normal**.
 
 <!-- zone-niveau distance-point-plan : Seconde → Terminale -->
 ::: niveau Seconde
-Dans le plan, le point $H$ d'une droite le plus proche d'un point $M$ est le pied de la perpendiculaire à la droite passant par $M$ ; la distance de $M$ à la droite est $MH$. Ce point $H$ prendra en Première le nom de **projeté orthogonal** de $M$ sur la droite.
+Dans le plan, on cherche le point d'une droite le plus proche d'un point $M$. C'est le pied $H$ de la perpendiculaire à la droite passant par $M$. La distance de $M$ à la droite est $MH$. Ce point $H$ prendra en Première le nom de **projeté orthogonal** de $M$ sur la droite.
 
-Dans l'espace, c'est pareil avec un plan. Pour l'appui de l'exemple travaillé, le pied de la perpendiculaire au plan passant par le point $B(3 \,; 0 \,; 2)$ est $H(2 \,; 0{,}5 \,; 1{,}5)$, et un comparateur mesure $BH \approx 1{,}22$ cm. Ce calcul se fait en Terminale.
+Dans l'espace, c'est pareil avec un plan. Pour l'appui de l'exemple travaillé, le pied de la perpendiculaire au plan passant par le point $B(3 \,; 0 \,; 2)$ est $H(2 \,; 0{,}5 \,; 1{,}5)$, et $BH \approx 1{,}22$ cm. Ce calcul se fait en Terminale.
 :::
 
 ::: niveau Première
@@ -128,12 +145,12 @@ $$d(B, P) = \frac{3}{\sqrt{6}} \approx 1{,}22 \text{ cm}$$
 :::
 
 ::: niveau Terminale
-Si $M$ n'est pas dans le plan, $\vec{n} \cdot \vec{AM}$ n'est plus nul : il mesure de combien $M$ dépasse du plan, dans la direction de $\vec{n}$. Pris en valeur absolue et divisé par la longueur de $\vec{n}$, c'est la **distance** de $M$ au plan, celle qu'un comparateur mesurerait perpendiculairement à la surface.
+Si $M$ n'est pas dans le plan, $\vec{n} \cdot \vec{AM}$ n'est plus nul : il mesure de combien $M$ dépasse du plan, dans la direction de $\vec{n}$. Pris en valeur absolue et divisé par la longueur de $\vec{n}$, c'est la **distance** de $M$ au plan. On la mesurerait en posant une règle perpendiculaire à la surface.
 :::
 
 ```mermaid
 flowchart TB
-    E["Espace : 3 cotes<br/>(x ; y ; z)"] --> D["Distance :<br/>Pythagore à 3 carrés"]
+    E["Espace : 3 nombres<br/>(x ; y ; z)"] --> D["Distance :<br/>Pythagore à 3 carrés"]
     E --> P["Plan : point A<br/>+ vecteur normal n"]
     P --> Q["Équation :<br/>ax + by + cz + d = 0"]
     Q --> T["Tester un point"]
@@ -141,13 +158,16 @@ flowchart TB
     Q --> F["Décomposer<br/>un effort"]
 ```
 
-> **À retenir** : un point et une flèche perpendiculaire **définissent tout le plan**. Les coefficients $a$, $b$, $c$ de l'équation **sont** les coordonnées du vecteur normal.
+> **À retenir** :
+>
+> - **Un plan.** Un point et une flèche perpendiculaire suffisent pour le décrire.
+> - **Son équation.** Les nombres $a$, $b$ et $c$ sont les coordonnées du vecteur normal.
 
 ::: facile
 Un point est en dehors du plan.
 On calcule sa distance au plan.
 On utilise le vecteur normal et le produit scalaire.
-Un comparateur mesure cette distance.
+C'est la plus courte distance entre le point et le plan.
 :::
 
 # Les formules
@@ -155,6 +175,37 @@ Un comparateur mesure cette distance.
 ## Distance entre deux points de l'espace
 
 $$AB = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}$$
+
+- $(x_A \,; y_A \,; z_A)$ : les coordonnées de $A$ dans un repère orthonormé ;
+- $(x_B \,; y_B \,; z_B)$ : celles de $B$.
+
+Par exemple, de $(1 \,; 1 \,; 1)$ à $(2 \,; 3 \,; 3)$, les écarts sont 1, 2 et 2. La distance vaut $\sqrt{1 + 4 + 4} = 3$.
+
+::: demonstration La formule à trois carrés
+
+**Données.** Deux points $A$ et $B$ dans un repère orthonormé de l'espace.
+
+**On cherche.** La distance $AB$.
+
+**Raisonnement.** Démonstration directe : on applique le théorème de Pythagore deux fois, dans un triangle horizontal, puis dans un triangle vertical.
+
+**Étape 1, à la hauteur de $A$.** On note $C$ le point qui est à la hauteur de $A$ et à la verticale de $B$ : $C(x_B \,; y_B \,; z_A)$. Les points $A$ et $C$ sont dans un même plan horizontal. La formule de la distance dans le plan donne :
+
+$$AC^2 = (x_B - x_A)^2 + (y_B - y_A)^2$$
+
+**Étape 2, à la verticale.** La droite $(CB)$ est verticale, donc perpendiculaire à la droite horizontale $(AC)$. Le triangle $ACB$ est rectangle en $C$ :
+
+$$AB^2 = AC^2 + CB^2$$
+
+La longueur $CB$ est l'écart de hauteur, donc $CB^2 = (z_B - z_A)^2$. On remplace $AC^2$ et $CB^2$ :
+
+$$AB^2 = (x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2$$
+
+**Conclusion.** La distance $AB$ est la racine carrée de cette somme, dans l'unité du repère.
+
+**Source.** [Jean-Philippe Préaux, *Géométrie du plan et de l'espace*, cours de classe préparatoire, site d'Aix-Marseille Université, partie « Norme et distance »](https://www.i2m.univ-amu.fr/perso/jean-philippe.preaux/PDFbcpst/Beamer_Geometrie_VS.pdf) pour l'énoncé.
+
+:::
 
 **Ce que cela représente.**
 
@@ -175,7 +226,45 @@ En développant, on obtient une équation de la forme
 
 $$a\,x + b\,y + c\,z + d = 0$$
 
-où $d$ se calcule en écrivant que $A$ vérifie l'équation.
+- $a$, $b$, $c$ : les coordonnées du vecteur normal ;
+- $d$ : un nombre que l'on trouve en remplaçant $x$, $y$ et $z$ par les coordonnées de $A$.
+
+Par exemple, avec $\vec{n}(1 \,; 2 \,; 3)$, l'équation commence par $x + 2y + 3z$. Si le plan passe par $A(1 \,; 1 \,; 1)$, alors $1 + 2 + 3 + d = 0$, donc $d = -6$.
+
+::: demonstration L'équation du plan
+
+**Données.** Un plan passant par $A(x_A \,; y_A \,; z_A)$, de vecteur normal $\vec{n}(a \,; b \,; c)$ non nul, dans un repère orthonormé.
+
+**On cherche.** La condition sur $x$, $y$ et $z$ pour que $M(x \,; y \,; z)$ soit dans le plan.
+
+**Raisonnement.** Démonstration directe : on traduit « être dans le plan » par un produit scalaire nul, puis on développe.
+
+**Étape 1, la condition.** Le plan est l'ensemble des points $M$ tels que $\vec{AM}$ est orthogonal à $\vec{n}$. Le produit scalaire des deux vecteurs est donc nul.
+
+**Étape 2, les coordonnées.** Le vecteur $\vec{AM}$ a pour coordonnées $(x - x_A \,;\, y - y_A \,;\, z - z_A)$.
+
+:::: calcul Du produit scalaire à l'équation
+- [3] On écrit le produit scalaire avec les coordonnées :
+
+  $$a\,(x - x_A) + b\,(y - y_A) + c\,(z - z_A) = 0$$
+
+- [4] On développe et on regroupe les nombres qui ne dépendent pas de $M$ :
+
+  $$a\,x + b\,y + c\,z - (a\,x_A + b\,y_A + c\,z_A) = 0$$
+
+- [1] On pose $d = -(a\,x_A + b\,y_A + c\,z_A)$ :
+
+  $$a\,x + b\,y + c\,z + d = 0$$
+
+::::
+
+Chaque ligne équivaut à la précédente : un point qui vérifie l'équation est bien dans le plan.
+
+**Conclusion.** Le plan a pour équation $a\,x + b\,y + c\,z + d = 0$, et ses trois premiers nombres sont les coordonnées de $\vec{n}$.
+
+**Source.** [Ministère de l'Éducation nationale, *Programme de spécialité de mathématiques de terminale générale*](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf), qui demande cette démonstration.
+
+:::
 
 **Ce que cela représente.**
 
@@ -190,21 +279,66 @@ où $d$ se calcule en écrivant que $A$ vérifie l'équation.
 
 $$d(M, P) = \frac{\lvert \vec{n} \cdot \vec{AM} \rvert}{\lVert \vec{n} \rVert} = \frac{\lvert a\,x_M + b\,y_M + c\,z_M + d \rvert}{\sqrt{a^2 + b^2 + c^2}}$$
 
+- $d(M, P)$ : la distance du point $M$ au plan $P$ ;
+- les deux barres simples : la valeur absolue, c'est-à-dire le nombre sans son signe ;
+- $a$, $b$, $c$ et $d$ : les nombres de l'équation du plan.
+
+Par exemple, pour le plan $2x + y + 2z - 3 = 0$ et le point $(3 \,; 1 \,; 1)$, on trouve $\lvert 6 + 1 + 2 - 3 \rvert \div \sqrt{4 + 1 + 4} = 6 \div 3 = 2$.
+
+::: demonstration La plus courte distance
+
+**Données.** Un plan $P$ passant par $A$, de vecteur normal $\vec{n}$, et un point $M$ hors du plan. $H$ est le point du plan tel que $\vec{HM}$ a la direction de $\vec{n}$.
+
+**On cherche.** À montrer que $H$ est le point du plan le plus proche de $M$, puis à calculer $MH$.
+
+**Raisonnement.** Démonstration directe : on compare $MH$ à la distance de $M$ à un autre point du plan, avec le théorème de Pythagore, puis on calcule un produit scalaire de deux façons.
+
+**Étape 1, le plus proche.** Soit $K$ un autre point du plan. Le vecteur $\vec{HK}$ est dans le plan, donc orthogonal à $\vec{HM}$. Le triangle $MHK$ est rectangle en $H$ :
+
+$$MK^2 = MH^2 + HK^2$$
+
+$HK^2$ est positif, donc $MK$ est plus grand que $MH$.
+
+**Étape 2, la longueur $MH$.** On part de $\vec{n} \cdot \vec{AM}$ :
+
+:::: calcul Isoler la distance
+- [3] La relation de Chasles donne $\vec{AM} = \vec{AH} + \vec{HM}$ :
+
+  $$\vec{n} \cdot \vec{AM} = \vec{n} \cdot \vec{AH} + \vec{n} \cdot \vec{HM}$$
+
+- [4] $\vec{AH}$ est dans le plan : son produit scalaire avec $\vec{n}$ est nul. $\vec{HM}$ a la direction de $\vec{n}$ : le cosinus vaut 1 ou $-1$.
+
+  $$\lvert \vec{n} \cdot \vec{AM} \rvert = \lVert \vec{n} \rVert \times MH$$
+
+- [1] On divise par la longueur de $\vec{n}$ :
+
+  $$MH = \frac{\lvert \vec{n} \cdot \vec{AM} \rvert}{\lVert \vec{n} \rVert}$$
+
+::::
+
+**Étape 3, avec l'équation.** En développant $\vec{n} \cdot \vec{AM}$ comme dans la preuve précédente, on trouve $a\,x_M + b\,y_M + c\,z_M + d$.
+
+**Conclusion.** La distance de $M$ au plan est $MH$, donnée par les deux écritures de la formule, dans l'unité du repère.
+
+**Source.** [Ministère de l'Éducation nationale, *Programme de spécialité de mathématiques de terminale générale*](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf), qui demande de démontrer que le projeté orthogonal est le point du plan le plus proche.
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Un point $M$ hors du plan ; $H$ est son **projeté orthogonal** sur le plan.
 - **Méthode.** On projette $\vec{AM}$ sur la direction de $\vec{n}$ : l'ombre obtenue est le segment $[MH]$, perpendiculaire au plan, et $MH = \lvert \vec{n} \cdot \vec{AM} \rvert / \lVert \vec{n} \rVert$.
 - **Résultat.** Pour l'exemple travaillé, $d = 3/\sqrt{6} \approx 1{,}22$.
-- **Interprétation.** La distance au plan est la longueur $MH$, celle que mesure un comparateur.
+- **Interprétation.** La distance au plan est la longueur $MH$, mesurée à angle droit.
 
 ![Le point M au-dessus du plan, le pied H de la perpendiculaire, et la distance MH, ombre de AM sur la direction de n](img/esp-distance-plan.svg)
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
-| $(x \,; y \,; z)$ | coordonnées dans l'espace | cotes X, Y, Z de la commande numérique |
-| $\vec{n}(a \,; b \,; c)$ | vecteur normal au plan | direction de broche perpendiculaire à une face |
-| $a\,x + b\,y + c\,z + d$ | nul dans le plan, signé hors du plan | test d'un point palpé |
-| $\frac{\lvert \cdots \rvert}{\lVert \vec{n} \rVert}$ | distance au plan | écart de planéité, surépaisseur |
+| $(x \,; y \,; z)$ | coordonnées dans l'espace | position d'un outil |
+| $\vec{n}(a \,; b \,; c)$ | vecteur normal au plan | foret perpendiculaire à une face |
+| $a\,x + b\,y + c\,z + d$ | nul dans le plan, signé hors du plan | savoir si un point est sur une face |
+| $\frac{\lvert \cdots \rvert}{\lVert \vec{n} \rVert}$ | distance au plan | hauteur d'un point au-dessus d'une face |
 
 # Le lien dans le fil rouge
 
@@ -213,16 +347,16 @@ flowchart TB
     S["Produit scalaire :<br/>projeter"] --> N["Espace : plans,<br/>normales, distances"]
     N --> M["Matrices :<br/>tourner les objets"]
     N --> C["Changement de base"]
-    M --> T["Torseurs, statique 3D,<br/>FAO 5 axes (BUT)"]
+    M --> T["Torseurs, équilibre<br/>en 3D (BUT)"]
 ```
 
-Le [produit scalaire](produit-scalaire.md) savait dire « perpendiculaire » dans le plan ; l'espace en fait **l'outil qui décrit les surfaces**. Toute face plane d'une pièce est un plan de la géométrie : surface d'appui, plan d'usinage, plan de joint.
+En première, le [produit scalaire](produit-scalaire.md) sert à reconnaître un angle droit. En terminale, il sert à décrire un plan entier : toutes les flèches du plan sont perpendiculaires au vecteur normal.
 
-La distance à un plan est la cote que mesure un comparateur, et la décomposition d'un effort sur un appui est le premier calcul de mise en position. Les [matrices](matrices-rotations.md) apprendront ensuite à **tourner** ces plans, et les [torseurs](torseurs-statique.md) à écrire l'équilibre d'une pièce en 3D.
+Au BUT, les [matrices](matrices-rotations.md) font **tourner** les vecteurs et les plans. Les [torseurs](torseurs-statique.md) servent à étudier l'équilibre d'une pièce en trois dimensions.
 
 # Exemple travaillé
 
-**La surface d'appui d'une pièce a pour équation $2x - y + z - 5 = 0$ (cotes en cm). Le point $A(1 \,; 0 \,; 3)$ est-il sur l'appui ? À quelle distance de l'appui se trouve le point $B(3 \,; 0 \,; 2)$ ?**
+**Un point est-il sur la face ?** Une pièce repose sur une face plate, son appui. Cet appui a pour équation $2x - y + z - 5 = 0$, en centimètres. Le point $A(1 \,; 0 \,; 3)$ est-il sur l'appui ? À quelle distance de l'appui se trouve le point $B(3 \,; 0 \,; 2)$ ?
 
 **Étape 1, lire le vecteur normal.** Les coefficients de $x$, $y$, $z$ donnent $\vec{n}(2 \,; -1 \,; 1)$, de longueur
 
@@ -240,13 +374,9 @@ $$2 \times 3 - 0 + 2 - 5 = 3$$
 
 $$d(B, P) = \frac{\lvert 3 \rvert}{\sqrt{6}} \approx 1{,}22 \text{ cm}$$
 
-**Étape 4, le pied de la perpendiculaire.** On recule de $B$ dans la direction de $\vec{n}$ de
+**Étape 4, le pied de la perpendiculaire.** Pour aller de $B$ au plan, on recule le long de $\vec{n}$. Reculer d'une fois $\vec{n}$ retire $4 + 1 + 1 = 6$ au résultat de l'équation. On veut passer de 3 à 0 : on recule de $3 \div 6 = 0{,}5$ fois $\vec{n}$.
 
-$$\frac{3}{6} = 0{,}5$$
-
-fois $\vec{n}$ :
-
-$$H = B - 0{,}5\,\vec{n} = (3 - 1 \,; 0 + 0{,}5 \,; 2 - 0{,}5) = (2 \,; 0{,}5 \,; 1{,}5)$$
+$$H = (3 - 0{,}5 \times 2 \,;\, 0 + 0{,}5 \times 1 \,;\, 2 - 0{,}5 \times 1) = (2 \,; 0{,}5 \,; 1{,}5)$$
 
 Vérification : $2 \times 2 - 0{,}5 + 1{,}5 - 5 = 0$, $H$ est bien sur l'appui.
 
@@ -260,11 +390,35 @@ Vérification : $2 \times 2 - 0{,}5 + 1{,}5 - 5 = 0$, $H$ est bien sur l'appui.
 
 # Pièges classiques
 
-> **Piège classique** : chercher « le » vecteur normal. Tous les multiples $k\,\vec{n}$ (avec $k \neq 0$) sont des normales valables : le plan $2x - y + z - 5 = 0$ a pour normales $(2 \,; -1 \,; 1)$, $(4 \,; -2 \,; 2)$, $(-2 \,; 1 \,; -1)$… On en choisit un et on reste cohérent.
+> **Piège classique** : croire qu'un plan n'a qu'un seul vecteur normal.
+>
+> - **Copie fautive.** « Je trouve $\vec{n}(4 \,; -2 \,; 2)$, le corrigé donne $(2 \,; -1 \,; 1)$ : j'ai faux. »
+> - **Diagnostic.** Les deux flèches ont la même direction : $(4 \,; -2 \,; 2)$ est le double de $(2 \,; -1 \,; 1)$.
+> - **Correction.** Les deux réponses sont justes. On garde la même normale jusqu'à la fin du calcul.
 
-> **Piège n°2** : confondre un vecteur **du** plan et le vecteur **normal**. Un vecteur couché dans le plan vérifie $\vec{u} \cdot \vec{n} = 0$ : il est perpendiculaire à $\vec{n}$, il ne lui est pas égal.
+> **Piège n°2** : prendre un vecteur du plan pour le vecteur normal.
+>
+> - **Copie fautive.** « $A$ et $B$ sont dans le plan, donc $\vec{AB}$ est normal au plan. »
+> - **Diagnostic.** $\vec{AB}$ est couché dans le plan. Il est perpendiculaire au vecteur normal.
+> - **Correction.** On écrit $\vec{n} \cdot \vec{AB} = 0$ pour trouver $\vec{n}$, comme dans l'exercice 3.
 
-> **Piège n°3** : oublier la valeur absolue ou la division par $\lVert \vec{n} \rVert$ dans la distance. Le nombre $a\,x + b\,y + c\,z + d$ est signé (il dit de quel côté du plan on est) et dépend de la longueur de $\vec{n}$ ; la distance, elle, est positive et ne dépend pas du choix de $\vec{n}$.
+> **Piège n°3** : oublier de diviser par la longueur du vecteur normal.
+>
+> - **Copie fautive.** « Dans l'équation $2x - y + z - 5 = 0$, le point $B(3 \,; 0 \,; 2)$ donne 3, donc il est à 3 cm du plan. »
+> - **Diagnostic.** Avec $4x - 2y + 2z - 10 = 0$, le même plan, on trouverait 6.
+> - **Correction.** On divise par $\sqrt{6}$ : la distance vaut environ 1,22 cm.
+
+> **Piège n°4** : garder une distance négative.
+>
+> - **Copie fautive.** « Le point donne $-4$, donc la distance vaut $-4 / \lVert \vec{n} \rVert$. »
+> - **Diagnostic.** Le signe dit seulement de quel côté du plan se trouve le point.
+> - **Correction.** On prend la valeur absolue : la distance vaut $4 / \lVert \vec{n} \rVert$.
+
+> **Piège n°5** : oublier une coordonnée nulle.
+>
+> - **Copie fautive.** « Le plan $x + 3z - 1 = 0$ a pour vecteur normal $(1 \,; 3)$. »
+> - **Diagnostic.** Il manque le $y$. Il n'apparaît pas dans l'équation parce que son coefficient vaut 0.
+> - **Correction.** Le vecteur normal est $(1 \,; 0 \,; 3)$.
 
 # Exercices corrigés
 
@@ -274,7 +428,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Difficulté : 1/5**
 
-Sur la maquette d'une charpente métallique, deux nœuds ont pour coordonnées $A(0 \,; 0 \,; 0)$ et $B(2 \,; 3 \,; 6)$, en mètres. On veut couper la barre $[AB]$ et repérer son milieu pour y souder un gousset.
+Une barre de charpente relie les points $A(0 \,; 0 \,; 0)$ et $B(2 \,; 3 \,; 6)$, en mètres. On veut la couper à la bonne longueur et marquer son milieu, pour y souder un renfort.
 
 1. Calculer les coordonnées du vecteur $\vec{AB}$.
 2. Calculer la longueur de la barre.
@@ -284,7 +438,7 @@ Sur la maquette d'une charpente métallique, deux nœuds ont pour coordonnées $
 
 1. **Vecteur.** Arrivée moins départ : $\vec{AB} = (2 - 0 \,; 3 - 0 \,; 6 - 0) = (2 \,; 3 \,; 6)$.
 2. **Longueur.** $AB = \sqrt{2^2 + 3^2 + 6^2} = \sqrt{49} = 7$ m.
-3. **Milieu.** On fait la moyenne de chaque cote : $I(1 \,; 1{,}5 \,; 3)$.
+3. **Milieu.** On fait la moyenne de chaque coordonnée : $I(1 \,; 1{,}5 \,; 3)$.
 
 ::: demonstration
 
@@ -294,13 +448,17 @@ Sur la maquette d'une charpente métallique, deux nœuds ont pour coordonnées $
 
 **Raisonnement.** Démonstration directe : on applique la formule de la distance dans l'espace, puis celle du milieu.
 
-**Étape 1.** Les coordonnées de $\vec{AB}$ sont les différences des cotes : $(2 \,; 3 \,; 6)$.
+**Étape 1.** Les coordonnées de $\vec{AB}$ sont les différences des coordonnées : $(2 \,; 3 \,; 6)$.
 
-**Étape 2.** La longueur est la racine de la somme des carrés :
+**Étape 2.** La longueur est la racine de la somme des carrés des trois écarts :
+
+$$AB = \sqrt{\Delta x^2 + \Delta y^2 + \Delta z^2}$$
+
+On remplace :
 
 $$AB = \sqrt{2^2 + 3^2 + 6^2} = \sqrt{4 + 9 + 36} = \sqrt{49} = 7$$
 
-**Étape 3.** Le milieu a pour cotes les moyennes de celles de $A$ et de $B$ : $x_I = 1$, $y_I = 1{,}5$ et $z_I = 3$.
+**Étape 3.** Le milieu a pour coordonnées les moyennes de celles de $A$ et de $B$ : $x_I = 1$, $y_I = 1{,}5$ et $z_I = 3$.
 
 **Conclusion.** La barre mesure exactement 7 m et son milieu est $I(1 \,; 1{,}5 \,; 3)$.
 
@@ -338,10 +496,10 @@ print("milieu I =", " ; ".join(fr(c) for c in middle))
 
 **Difficulté : 2/5**
 
-Un plan d'usinage passe par $A(1 \,; 2 \,; 0)$ et a pour vecteur normal $\vec{n}(1 \,; 0 \,; 3)$.
+La face inclinée d'une pièce passe par $A(1 \,; 2 \,; 0)$ et a pour vecteur normal $\vec{n}(1 \,; 0 \,; 3)$. Les coordonnées sont en centimètres.
 
 1. Donner son équation.
-2. Le point $B(4 \,; 5 \,; 1)$ est-il dans le plan ? Sinon, à quelle distance ?
+2. Le point $B(4 \,; 5 \,; 1)$ est-il dans le plan de cette face ? Sinon, à quelle distance ?
 
 **Solution**
 
@@ -357,7 +515,7 @@ Un plan d'usinage passe par $A(1 \,; 2 \,; 0)$ et a pour vecteur normal $\vec{n}
 
    $B$ n'est pas dans le plan. Sa distance :
 
-   $$d = \frac{6}{\sqrt{1 + 0 + 9}} = \frac{6}{\sqrt{10}} \approx 1{,}90$$
+   $$\frac{6}{\sqrt{1 + 0 + 9}} = \frac{6}{\sqrt{10}} \approx 1{,}90 \text{ cm}$$
 
    Le nombre 6 est positif : $B$ est du côté vers lequel pointe $\vec{n}$. Son projeté est $H = B - 0{,}6\,\vec{n} = (3{,}4 \,; 5 \,; -0{,}8)$.
 
@@ -365,9 +523,15 @@ Un plan d'usinage passe par $A(1 \,; 2 \,; 0)$ et a pour vecteur normal $\vec{n}
 
 **Données.** $A(1 \,; 2 \,; 0)$, $\vec{n}(1 \,; 0 \,; 3)$, $B(4 \,; 5 \,; 1)$.
 
+**On cherche.** L'équation du plan, puis la distance de $B$ au plan et son projeté $H$.
+
 **Raisonnement.** Démonstration directe : le vecteur normal donne l'équation du plan, puis la distance et le projeté du point.
 
-Un point $M(x \,; y \,; z)$ est dans le plan si $\vec{n} \cdot \vec{AM} = 0$, avec $\vec{AM} = (x - 1 \,; y - 2 \,; z)$ :
+On utilise l'équation d'un plan et la distance d'un point $M$ à ce plan :
+
+$$\vec{n} \cdot \vec{AM} = 0 \qquad MH = \frac{\lvert a\,x_M + b\,y_M + c\,z_M + d \rvert}{\sqrt{a^2 + b^2 + c^2}}$$
+
+Ici, $\vec{AM} = (x - 1 \,; y - 2 \,; z)$. On remplace :
 
 $$1 \times (x - 1) + 0 \times (y - 2) + 3 \times z = 0$$
 
@@ -381,13 +545,13 @@ $$4 + 3 \times 1 - 1 = 6$$
 
 Le résultat n'est pas nul : $B$ n'est pas dans le plan. On divise sa valeur absolue par la norme de $\vec{n}$ :
 
-$$d = \frac{6}{\sqrt{1^2 + 0^2 + 3^2}} = \frac{6}{\sqrt{10}} \approx 1{,}90$$
+$$BH = \frac{6}{\sqrt{1^2 + 0^2 + 3^2}} = \frac{6}{\sqrt{10}} \approx 1{,}90$$
 
-Le projeté s'obtient en reculant de $B$ de $\frac{6}{10}$ fois $\vec{n}$ :
+Reculer d'une fois $\vec{n}$ retire $1 + 0 + 9 = 10$ au résultat. Pour passer de 6 à 0, on recule de $\frac{6}{10}$ fois $\vec{n}$ :
 
 $$H = (4 - 0{,}6 \,; 5 \,; 1 - 1{,}8) = (3{,}4 \,; 5 \,; -0{,}8)$$
 
-**Conclusion.** Le plan a pour équation $x + 3z - 1 = 0$ ; $B$ n'y est pas, il est à $\approx 1{,}90$ du plan, de projeté $H(3{,}4 \,; 5 \,; -0{,}8)$.
+**Conclusion.** Le plan a pour équation $x + 3z - 1 = 0$. Le point $B$ n'y est pas : il est à environ 1,90 cm du plan, et son projeté est $H(3{,}4 \,; 5 \,; -0{,}8)$.
 
 :::
 
@@ -412,7 +576,8 @@ step = value_at_b / normal_squared
 foot = [b_i - step * n_i for b_i, n_i in zip(POINT_B, NORMAL)]
 foot_text = " ; ".join(f"{h_i:g}" for h_i in foot)
 print(f"d = {offset} ; B donne {value_at_b}".replace(".", ","))
-print(f"distance = {distance:.2f} ; H = ({foot_text})".replace(".", ","))
+print(f"distance = {distance:.2f} cm".replace(".", ","))
+print(f"H = ({foot_text})".replace(".", ","))
 ```
 
 ![Le plan x + 3z − 1 = 0 en perspective (parallèle à l'axe des y), le point A, le point B(4 ; 5 ; 1) et son projeté H(3,4 ; 5 ; −0,8) ; BH ≈ 1,90](img/esp-graphe-ex1.svg)
@@ -420,18 +585,18 @@ print(f"distance = {distance:.2f} ; H = ({foot_text})".replace(".", ","))
 **Sur le graphe.**
 
 - **Plan.** L'équation ne contient pas $y$ : le plan est « debout » le long de l'axe des $y$, comme une tôle inclinée.
-- **Segment.** $[BH]$ est parallèle au vecteur normal et mesure $\approx 1{,}90$.
-- **Interprétation.** $B$ est à $\approx 1{,}90$ du plan, du côté où pointe $\vec{n}$.
+- **Segment.** $[BH]$ est parallèle au vecteur normal et mesure environ 1,90 cm.
+- **Interprétation.** $B$ est du côté du plan où pointe $\vec{n}$.
 
-## Exercice 3 — Quatre points palpés sont-ils dans un même plan ?
+## Exercice 3 — Quatre points sont-ils dans un même plan ?
 
 **Difficulté : 3/5**
 
-Un palpeur mesure le dessus d'une plaque en quatre points (cotes en mm) : $A(0 \,; 0 \,; 10)$, $B(100 \,; 0 \,; 10{,}05)$, $C(0 \,; 80 \,; 10{,}04)$ et $D(100 \,; 80 \,; 10{,}09)$.
+Un palpeur est un instrument qui touche une pièce pour relever la position d'un point. Il mesure le dessus d'une plaque en quatre points, en mm : $A(0 \,; 0 \,; 10)$, $B(100 \,; 0 \,; 10{,}05)$, $C(0 \,; 80 \,; 10{,}04)$ et $D(100 \,; 80 \,; 10{,}09)$.
 
 1. Trouver un vecteur normal $\vec{n}(a \,; b \,; c)$ au plan $(ABC)$ en écrivant $\vec{n} \cdot \vec{AB} = 0$ et $\vec{n} \cdot \vec{AC} = 0$.
 2. Écrire l'équation du plan $(ABC)$. Le point $D$ est-il dans ce plan ?
-3. La plaque est-elle parallèle à la table ($z = 10$) ? Quel est l'écart maximal ?
+3. Le dessus de la plaque devrait être le plan horizontal $z = 10$. L'est-il ? Quel est le plus grand écart ?
 
 **Solution**
 
@@ -449,23 +614,29 @@ Un palpeur mesure le dessus d'une plaque en quatre points (cotes en mm) : $A(0 \
 
    $$-100 - 80 + 2\,000 \times 10{,}09 - 20\,000 = -180 + 20\,180 - 20\,000 = 0$$
 
-   $D$ est dans le plan : les quatre points sont **coplanaires**, la face est plane (aux erreurs de mesure près).
+   $D$ est dans le plan : les quatre points sont **coplanaires**, c'est-à-dire dans un même plan.
 
-3. **Parallélisme.** Le plan n'est pas horizontal : sa normale n'est pas verticale, car $a$ et $b$ ne sont pas nuls.
+3. **Horizontal ou non.** Le plan n'est pas horizontal : sa normale n'est pas verticale, car $a$ et $b$ ne sont pas nuls.
 
-   Il monte de 0,05 mm sur 100 mm en X et de 0,04 mm sur 80 mm en Y. L'écart maximal avec $z = 10$ est au coin $D$ : **0,09 mm**.
+   Il monte de 0,05 mm sur 100 mm en X et de 0,04 mm sur 80 mm en Y. Le plus grand écart avec $z = 10$ est au coin $D$ : **0,09 mm**.
 
 ::: demonstration
 
 **Données.** $A(0 \,; 0 \,; 10)$, $B(100 \,; 0 \,; 10{,}05)$, $C(0 \,; 80 \,; 10{,}04)$, $D(100 \,; 80 \,; 10{,}09)$, en mm.
 
+**On cherche.** Un vecteur normal $\vec{n}(a \,; b \,; c)$ au plan $(ABC)$, son équation, puis si $D$ est dans ce plan.
+
 **Raisonnement.** Démonstration directe : deux produits scalaires nuls donnent un vecteur normal, puis on teste le quatrième point dans l'équation du plan.
 
-On calcule deux vecteurs du plan :
+Le vecteur normal est orthogonal à deux vecteurs du plan :
 
-$$\vec{AB} = (100 \,; 0 \,; 0{,}05) \qquad \vec{AC} = (0 \,; 80 \,; 0{,}04)$$
+$$\vec{n} \cdot \vec{AB} = 0 \qquad \vec{n} \cdot \vec{AC} = 0$$
 
-Le vecteur normal est orthogonal à chacun ; on écrit les deux produits scalaires nuls :
+Pour un vecteur $\vec{v}(x \,; y \,; z)$, ce produit s'écrit :
+
+$$\vec{n} \cdot \vec{v} = a\,x + b\,y + c\,z$$
+
+On calcule les deux vecteurs : $\vec{AB} = (100 \,; 0 \,; 0{,}05)$ et $\vec{AC} = (0 \,; 80 \,; 0{,}04)$. On remplace :
 
 $$100\,a + 0{,}05\,c = 0 \qquad 80\,b + 0{,}04\,c = 0$$
 
@@ -503,16 +674,17 @@ offset = -sum(n_i * p_i for n_i, p_i in zip(normal, POINT_A))
 value_at_d = sum(n_i * p_i for n_i, p_i in zip(normal, POINT_D)) + offset
 max_gap = POINT_D[2] - POINT_A[2]
 print(f"n = ({a:.0f} ; {b:.0f} ; {C_CHOSEN}) ; d = {offset:.0f}")
-print(f"D donne {abs(value_at_d):.0f} ; écart maxi : {max_gap:.2f} mm".replace(".", ","))
+print(f"D donne {abs(value_at_d):.0f}")
+print(f"écart maxi : {max_gap:.2f} mm".replace(".", ","))
 ```
 
-![Les quatre points palpés et le plan qui les contient, avec les hauteurs exagérées 1 000 fois : le plan monte de 0,05 mm en X et de 0,04 mm en Y ; écart de 0,09 mm au coin D](img/esp-graphe-ex2.svg)
+![Les quatre points palpés et le plan qui les contient, avec les hauteurs exagérées 1 000 fois : z vaut 10,00 en A, 10,05 en B, 10,04 en C et 10,09 en D ; écart de 0,09 mm au coin D](img/esp-graphe-ex2.svg)
 
 **Sur le graphe.**
 
 - **Échelle.** Les hauteurs sont exagérées 1 000 fois pour rendre l'inclinaison visible.
 - **Points.** Les quatre points tombent exactement sur la même plaque inclinée.
-- **Interprétation.** La face est plane mais pas parallèle à la table ; le plus grand écart, 0,09 mm, est au coin $D$.
+- **Interprétation.** La face est plane mais un peu penchée. Le plus grand écart, 0,09 mm, est au coin $D$.
 
 ## Exercice 4 — Où le foret touche-t-il la face ?
 
@@ -536,17 +708,28 @@ Un foret part du point $P(0 \,; 0 \,; 10)$, en cm, et avance selon le vecteur di
 
 **On cherche.** Le point $I$ commun à l'axe et à la face, puis la position de l'axe par rapport à la normale.
 
-**Raisonnement.** Démonstration directe : on injecte la représentation paramétrique dans l'équation du plan, puis on teste la colinéarité de deux vecteurs.
+**Raisonnement.** Démonstration directe : on remplace les coordonnées du point $M(t)$ dans l'équation du plan, puis on teste la colinéarité de deux vecteurs.
 
 **Étape 1.** Un point de l'axe vérifie $\vec{PM} = t\,\vec{u}$, d'où $x = t$, $y = t$ et $z = 10 - 4t$.
 
-**Étape 2.** Ce point est sur la face quand ses cotes vérifient l'équation :
+**Étape 2.** Ce point est sur la face quand ses coordonnées vérifient l'équation.
 
-$$t + t + 2\,(10 - 4t) - 8 = 12 - 6t = 0$$
+:::: calcul Trouver le point I
+- [3] On remplace $x$, $y$ et $z$ dans l'équation de la face :
 
-On trouve $t = 2$, puis $I(2 \,; 2 \,; 2)$. On vérifie : $2 + 2 + 4 - 8 = 0$.
+  $$t + t + 2\,(10 - 4t) - 8 = 0$$
 
-**Étape 3.** Si $\vec{u}$ était colinéaire à $\vec{n}(1 \,; 1 \,; 2)$, il existerait $k$ avec $\vec{u} = k\,\vec{n}$. La première cote donne $k = 1$, la troisième $k = -2$ : c'est impossible.
+- [4] On développe, puis on regroupe :
+
+  $$2t + 20 - 8t - 8 = 12 - 6t = 0$$
+
+- [1] On trouve $t = 2$, puis $I(2 \,; 2 \,; 10 - 8) = (2 \,; 2 \,; 2)$.
+
+::::
+
+On vérifie que $I$ est sur la face : $2 + 2 + 4 - 8 = 0$.
+
+**Étape 3.** Si $\vec{u}$ était colinéaire à $\vec{n}(1 \,; 1 \,; 2)$, il existerait $k$ avec $\vec{u} = k\,\vec{n}$. La première coordonnée donne $k = 1$, la troisième $k = -2$ : c'est impossible.
 
 **Conclusion.** Le foret perce la face en $I(2 \,; 2 \,; 2)$, et il l'attaque en biais.
 
@@ -588,7 +771,7 @@ print("u colinéaire à n :", "oui" if len(ratios) == 1 else "non")
 
 Un capteur laser placé en $M(5 \,; 4 \,; 5)$, en cm, mesure la distance à une face d'équation $2x + y + 2z - 6 = 0$. Il vise à angle droit : son rayon suit le vecteur normal $\vec{n}(2 \,; 1 \,; 2)$ et touche la face en $H$, projeté orthogonal de $M$.
 
-On veut connaître la distance mesurée, le point visé et le symétrique de $M$ par rapport à la face, utile pour placer un miroir de renvoi.
+On veut connaître la distance mesurée et le point visé. On cherche aussi le symétrique de $M$ par rapport à la face : c'est là qu'on verrait l'image du capteur si la face était un miroir.
 
 1. Calculer la distance de $M$ à la face.
 2. Écrire la droite $M + t\,\vec{n}$ et calculer le point $H$.
@@ -610,9 +793,13 @@ On veut connaître la distance mesurée, le point visé et le symétrique de $M$
 
 **Raisonnement.** Démonstration directe : formule de la distance, puis intersection de la droite normale avec le plan, puis milieu d'un segment.
 
-**Étape 1.** La formule de la distance d'un point à un plan donne :
+**Étape 1.** La formule de la distance d'un point à un plan est :
 
-$$d = \frac{\lvert 2 \times 5 + 4 + 2 \times 5 - 6 \rvert}{\sqrt{2^2 + 1^2 + 2^2}} = \frac{18}{3} = 6$$
+$$MH = \frac{\lvert a\,x_M + b\,y_M + c\,z_M + d \rvert}{\sqrt{a^2 + b^2 + c^2}}$$
+
+On remplace :
+
+$$MH = \frac{\lvert 2 \times 5 + 4 + 2 \times 5 - 6 \rvert}{\sqrt{2^2 + 1^2 + 2^2}} = \frac{18}{3} = 6$$
 
 **Étape 2.** On cherche $t$ tel que le point $(5 + 2t \,; 4 + t \,; 5 + 2t)$ soit sur la face.
 
@@ -659,19 +846,21 @@ print("M' =", " ; ".join(f"{c:g}" for c in mirror))
 
 - **Rayon.** Le trait rouge plein va du capteur $M$ au point visé $H$ sur la face bleue.
 - **Symétrique.** Les pointillés prolongent le rayon de la même longueur, jusqu'à $M'$.
-- **Interprétation.** $H$ est le milieu de $[MM']$ : un miroir posé sur la face renverrait l'image de $M$ en $M'$.
+- **Interprétation.** $H$ est le milieu de $[MM']$ : dans un miroir posé sur la face, on verrait l'image de $M$ en $M'$.
 
-## Exercice 6 — Effort d'usinage sur un appui plan incliné
+## Exercice 6 — Une pièce va-t-elle glisser sur son appui ?
 
 **Difficulté : 4/5**
 
-**Énoncé.** Une pièce repose sur un appui plan d'équation $x + 2y + 2z - 6 = 0$ (cotes en dm). Le vecteur normal $\vec{n}(1 \,; 2 \,; 2)$ est orienté vers l'appui : une composante selon $+\vec{n}$ plaque la pièce contre lui. L'effort d'usinage vaut $\vec{F}(300 \,; 600 \,; 0)$ N.
+Une pièce est posée contre un appui plat, d'équation $x + 2y + 2z - 6 = 0$ (en dm). Le vecteur normal $\vec{n}(1 \,; 2 \,; 2)$ pointe vers l'appui : une force dans ce sens plaque la pièce contre lui.
+
+L'outil qui taille la pièce la pousse avec la force $\vec{F}(300 \,; 600 \,; 0)$, en newtons. On ne tient pas compte du poids.
 
 ![Une pièce posée sur un appui plan incliné, le vecteur normal n orienté vers l'appui, et l'effort d'usinage F appliqué sur la pièce](img/esp-appui.svg)
 
 1. Calculer $\lVert \vec{n} \rVert$ et $\lVert \vec{F} \rVert$.
-2. Calculer la composante de $\vec{F}$ perpendiculaire à l'appui, puis la composante qui glisse dans le plan de l'appui.
-3. Le frottement pièce/appui a un coefficient $f = 0{,}15$ : l'effort tangentiel retenu par frottement vaut au plus $f$ fois l'effort normal total. Quel effort de bridage normal faut-il ajouter pour que la pièce ne glisse pas ?
+2. Calculer la partie de $\vec{F}$ perpendiculaire à l'appui (la **composante normale** $F_\perp$). Calculer ensuite la partie qui fait glisser la pièce le long de l'appui (la **composante tangentielle** $F_\parallel$).
+3. Le frottement peut retenir au plus 0,15 fois la force qui plaque la pièce. On serre la pièce avec une bride, qui appuie avec la force $F_b$, perpendiculaire à l'appui. Quelle force $F_b$ faut-il pour que la pièce ne glisse pas ?
 
 **Solution**
 
@@ -693,7 +882,7 @@ print("M' =", " ; ".join(f"{c:g}" for c in mirror))
 
    $$F_\parallel = \sqrt{450\,000 - 500^2} = \sqrt{200\,000} \approx 447 \text{ N}$$
 
-3. **Non-glissement.** Avec un bridage normal $F_b$, il faut
+3. **Sans glissement.** La force qui plaque la pièce vaut $500 + F_b$. Il faut
 
    $$F_\parallel \leq 0{,}15 \times (500 + F_b) \quad \text{donc} \quad F_b \geq \frac{\sqrt{200\,000}}{0{,}15} - 500 \approx 2\,481 \text{ N}$$
 
@@ -701,29 +890,31 @@ print("M' =", " ; ".join(f"{c:g}" for c in mirror))
 
 **Données.** Appui $x + 2y + 2z - 6 = 0$, $\vec{n}(1 \,; 2 \,; 2)$ ; $\vec{F}(300 \,; 600 \,; 0)$ N ; $f = 0{,}15$.
 
-**Raisonnement.** Démonstration directe : le produit scalaire avec le vecteur normal donne la composante normale, Pythagore la tangentielle, puis l'inéquation du frottement donne le bridage.
+**On cherche.** Les deux composantes de la force, puis la force $F_b$ de la bride.
+
+**Raisonnement.** Démonstration directe : le produit scalaire avec le vecteur normal donne la composante normale, Pythagore la tangentielle, puis l'inéquation du frottement donne la force de la bride.
+
+On écrit les deux composantes et la condition de frottement :
+
+$$F_\perp = \frac{\vec{F} \cdot \vec{n}}{\lVert \vec{n} \rVert} \qquad F_\parallel^2 = \lVert \vec{F} \rVert^2 - F_\perp^2 \qquad F_\parallel \leq f\,(F_\perp + F_b)$$
 
 On calcule les normes :
 
 $$\lVert \vec{n} \rVert = \sqrt{1 + 4 + 4} = 3 \qquad \lVert \vec{F} \rVert^2 = 300^2 + 600^2 = 450\,000$$
 
-La composante normale est le produit scalaire divisé par la norme de $\vec{n}$ :
+On remplace dans la première égalité :
 
 $$F_\perp = \frac{300 \times 1 + 600 \times 2 + 0 \times 2}{3} = \frac{1\,500}{3} = 500$$
 
-La composante tangentielle complète le triangle rectangle :
+On remplace dans la deuxième :
 
 $$F_\parallel = \sqrt{450\,000 - 500^2} = \sqrt{200\,000} \approx 447$$
 
-La pièce ne glisse pas si le frottement retient l'effort tangentiel :
-
-$$F_\parallel \leq 0{,}15 \times (500 + F_b)$$
-
-On divise par 0,15, puis on retire 500 :
+Dans la condition de frottement, on divise par 0,15, puis on retire 500 :
 
 $$F_b \geq \frac{\sqrt{200\,000}}{0{,}15} - 500 \approx 2\,481$$
 
-**Conclusion.** Composante normale 500 N, tangentielle $\approx 447$ N ; il faut un bridage normal d'au moins $\approx 2\,481$ N, soit environ 2,5 kN.
+**Conclusion.** La force plaque la pièce avec 500 N et la fait glisser avec environ 447 N. La bride doit serrer avec au moins 2 481 N environ, soit 2,5 kN.
 
 :::
 
@@ -746,7 +937,7 @@ normal_part = dot(FORCE, NORMAL) / normal_norm
 tangential_part = sqrt(force_squared - normal_part**2)
 clamping = tangential_part / FRICTION_COEFFICIENT - normal_part
 print(f"normale : {normal_part:.0f} N ; tangentielle : {tangential_part:.0f} N")
-print(f"bridage mini (f = 0,15) : {clamping:.0f} N")
+print(f"serrage minimal (f = 0,15) : {clamping:.0f} N")
 ```
 
 ![L'effort F = (300 ; 600 ; 0) décomposé en perspective au point (2 ; 1 ; 1) de l'appui : composante normale de 500 N le long de n, composante tangentielle de ≈ 447 N couchée dans le plan](img/esp-graphe-ex3.svg)
@@ -757,15 +948,15 @@ print(f"bridage mini (f = 0,15) : {clamping:.0f} N")
 - **Pythagore.** $500^2 + 447^2 \approx 450\,000 = \lVert \vec{F} \rVert^2$.
 - **Interprétation.** La composante qui fait glisser est presque aussi grande que celle qui plaque la pièce.
 
-**Décision : l'appui seul ne tient pas la pièce ($\approx 447$ N de glissement contre 75 N de frottement possible) ; on prévoit un bridage normal d'au moins 2,5 kN, ou mieux une butée qui reprend directement l'effort tangentiel.**
+**Décision : sans bride, la pièce glisse, car le frottement ne retient que 75 N. On la serre avec au moins 2,5 kN, ou bien on ajoute une butée qui l'arrête directement.**
 
 ## Exercice 7 — Un perçage incliné à travers un bloc (exercice pivot : gamme d'usinage)
 
 **Difficulté : 5/5**
 
-**Énoncé.** Un bloc d'acier, coté en mm, est limité par le dessus $z = 40$, le fond $z = 0$ et une face inclinée d'équation $2x + z - 100 = 0$. Un trou de graissage entre par le dessus en $E(20 \,; 30 \,; 40)$ et suit le vecteur directeur $\vec{u}(1 \,; 0 \,; -1)$ jusqu'à la face inclinée.
+Un bloc d'acier est limité par le dessus $z = 40$, le fond $z = 0$ et une face inclinée d'équation $2x + z - 100 = 0$, en mm. Un trou entre par le dessus en $E(20 \,; 30 \,; 40)$. Il suit le vecteur directeur $\vec{u}(1 \,; 0 \,; -1)$ jusqu'à la face inclinée.
 
-Le bureau des méthodes impose une règle : un foret ne doit ni attaquer ni quitter une face sous un angle inférieur à 60°, sinon il dérape. Il faut alors usiner d'abord un lamage, petite surface plane perpendiculaire à l'axe.
+Pour cet exercice, l'atelier impose une règle. L'angle entre le foret et une face doit être d'au moins 60°, à l'entrée comme à la sortie, sinon le foret dérape. Si l'angle est trop petit, on taille d'abord un **lamage**, une petite surface plate perpendiculaire au trou.
 
 ![Exercice 7, le perçage incliné (coupe du bloc par le plan y = 30, à l'échelle, en mm) : face supérieure z = 40, face inclinée 2x + z − 100 = 0, fond z = 0 ; le foret entre en E(20 ; 30 ; 40) et suit le vecteur u = (1 ; 0 ; −1) jusqu'à la face inclinée](img/esp-percage-incline.svg)
 
@@ -804,9 +995,9 @@ Le bureau des méthodes impose une règle : un foret ne doit ni attaquer ni quit
 
 ::::
 
-**Étape 3, l'angle d'entrée.** Le côté opposé est $\lvert \vec{u} \cdot \vec{n} \rvert / \lVert \vec{n} \rVert$ et l'hypoténuse $\lVert \vec{u} \rVert$. Avec la normale $(0 \,; 0 \,; 1)$ du dessus, $\vec{u} \cdot \vec{n} = -1$ :
+**Étape 3, l'angle d'entrée.** D'après le rappel, le côté opposé est $\lvert \vec{u} \cdot \vec{n} \rvert / \lVert \vec{n} \rVert$ et l'hypoténuse est $\lVert \vec{u} \rVert$. Le sinus vaut donc $\lvert \vec{u} \cdot \vec{n} \rvert / (\lVert \vec{u} \rVert \, \lVert \vec{n} \rVert)$. Avec la normale $(0 \,; 0 \,; 1)$ du dessus, $\vec{u} \cdot \vec{n} = -1$ :
 
-$$\sin \alpha = \frac{\lvert \vec{u} \cdot \vec{n} \rvert}{\lVert \vec{u} \rVert \, \lVert \vec{n} \rVert} = \frac{1}{\sqrt{2}}$$
+$$\sin \alpha = \frac{1}{\sqrt{2} \times 1} = \frac{1}{\sqrt{2}}$$
 
 On en déduit $\alpha = 45°$.
 
@@ -827,7 +1018,7 @@ ENTRY = (20, 30, 40)            # mm, point E
 DIRECTION = (1, 0, -1)          # vector u
 TOP_NORMAL = (0, 0, 1)          # face z = 40
 SLOPE_PLANE = (2, 0, 1, -100)   # a, b, c, d of the inclined face
-MIN_ANGLE = 60                  # degrees, workshop rule
+MIN_ANGLE = 60                  # degrees, rule of the exercise
 
 
 def dot(u, v):
@@ -837,8 +1028,8 @@ def dot(u, v):
 
 def angle_with_face(direction, normal):
     """Angle in degrees between a line and a plane, from the normal."""
-    ratio = abs(dot(direction, normal)) / sqrt(dot(direction, direction) * dot(normal, normal))
-    return degrees(asin(ratio))
+    lengths = sqrt(dot(direction, direction) * dot(normal, normal))
+    return degrees(asin(abs(dot(direction, normal)) / lengths))
 
 
 def fr(value, digits=1):
@@ -847,14 +1038,16 @@ def fr(value, digits=1):
 
 
 slope_normal = SLOPE_PLANE[:3]
-t = -(dot(slope_normal, ENTRY) + SLOPE_PLANE[3]) / dot(slope_normal, DIRECTION)
+value = dot(slope_normal, ENTRY) + SLOPE_PLANE[3]
+t = -value / dot(slope_normal, DIRECTION)
 exit_point = tuple(e + t * u for e, u in zip(ENTRY, DIRECTION))
 length = t * sqrt(dot(DIRECTION, DIRECTION))
 entry_angle = angle_with_face(DIRECTION, TOP_NORMAL)
 exit_angle = angle_with_face(DIRECTION, slope_normal)
 print(f"t = {t:g} ; S =", " ; ".join(f"{c:g}" for c in exit_point))
 print(f"longueur percée ES = {fr(length)} mm")
-print(f"angle d'entrée : {fr(entry_angle)}° ; angle de sortie : {fr(exit_angle)}°")
+print(f"angle d'entrée : {fr(entry_angle)}°")
+print(f"angle de sortie : {fr(exit_angle)}°")
 for name, angle in (("entrée", entry_angle), ("sortie", exit_angle)):
     print(f"lamage en {name} :", "oui" if angle < MIN_ANGLE else "non")
 ```
@@ -867,23 +1060,43 @@ for name, angle in (("entrée", entry_angle), ("sortie", exit_angle)):
 - **Angles.** L'arc vert mesure 45° à l'entrée ; l'arc rouge, environ 18,4° à la sortie, où le foret arrive presque à plat.
 - **Interprétation.** À la sortie, le foret glisserait le long de la pente : c'est là que le lamage est le plus nécessaire.
 
-**Décision : on prévoit dans la gamme deux lamages perpendiculaires à l'axe, l'un en E sur le dessus, l'autre en S sur la face inclinée, avant de percer le trou de 28,3 mm.**
+**Décision : avant de percer, on taille deux lamages perpendiculaires au trou, l'un en E sur le dessus, l'autre en S sur la face inclinée.**
 
 # Ce qu'il faut retenir
 
-- Dans l'espace, on ajoute une troisième cote :
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Une boîte mesure 2 dm sur 6 dm au fond et 9 dm de haut. Quelle est la plus longue baguette droite qui y entre ?
+2. Donnez un vecteur normal au plan $\boldsymbol{3x - z + 7 = 0}$.
+3. Écrivez l'équation du plan qui passe par $A(0 \,; 1 \,; 2)$ et qui a pour vecteur normal $(1 \,; 1 \,; 1)$.
+4. À quelle distance du plan $\boldsymbol{x + 2y + 2z - 3 = 0}$ se trouve l'origine ?
+5. Cette question vient du cours sur le produit scalaire. Quel est l'angle entre les vecteurs $(1 \,; 0)$ et $(1 \,; 1)$ ?
+
+**Solution**
+
+1. **11 dm.** 4 plus 36 plus 81 font 121, qui est le carré de 11. À revoir : [La distance : Pythagore deux fois](#la-distance-pythagore-deux-fois).
+2. **(3 ; 0 ; −1).** Le y n'apparaît pas : son coefficient est 0. À revoir : le piège n°5 dans [Pièges classiques](#pieges-classiques).
+3. **x + y + z − 3 = 0.** Avec les coordonnées de $A$, 0 plus 1 plus 2 font 3, donc le dernier nombre est −3. À revoir : [Équation d'un plan](#equation-d-un-plan).
+4. **1.** L'origine donne −3, soit 3 sans le signe, et la longueur du vecteur normal vaut 3. À revoir : [Distance d'un point à un plan](#distance-d-un-point-a-un-plan).
+5. **45°.** Le produit scalaire vaut 1 et les longueurs valent 1 et √2 : le cosinus est 1 divisé par √2. À revoir : [Produit scalaire](produit-scalaire.md).
+
+## L'essentiel
+
+- Dans l'espace, on ajoute une troisième coordonnée :
   - $\boldsymbol{AB = \sqrt{\Delta x^2 + \Delta y^2 + \Delta z^2}}$
   - $\boldsymbol{\vec{u} \cdot \vec{v} = x\,x' + y\,y' + z\,z'}$
-- Un plan = un point $A$ + un vecteur normal $\vec{n}(a \,; b \,; c)$ :
+- Un plan se décrit avec un point $A$ et un vecteur normal $\vec{n}(a \,; b \,; c)$ :
   - $\boldsymbol{\vec{n} \cdot \vec{AM} = 0}$
   - $\boldsymbol{a\,x + b\,y + c\,z + d = 0}$
 - Distance d'un point au plan :
   - $\boldsymbol{d = \dfrac{\lvert a\,x_M + b\,y_M + c\,z_M + d \rvert}{\sqrt{a^2 + b^2 + c^2}}}$
-- Décomposer un effort sur un appui :
+- Partager une force entre ce qui appuie et ce qui glisse :
   - $\boldsymbol{F_\perp = \dfrac{\vec{F} \cdot \vec{n}}{\lVert \vec{n} \rVert}}$
   - $\boldsymbol{F_\parallel = \sqrt{\lVert \vec{F} \rVert^2 - F_\perp^2}}$
+- À quoi cela sert : vérifier qu'un point est sur une face, mesurer une distance, orienter un perçage.
 - Image mentale : une plaque traversée à angle droit par une flèche.
-- En GMP : surfaces d'appui, palpage et planéité, mise en position, direction d'outil.
 
 # Récapitulatif / antisèche
 
@@ -896,10 +1109,17 @@ for name, angle in (("entrée", entry_angle), ("sortie", exit_angle)):
 | Plan passant par trois points | $\vec{n} \cdot \vec{AB} = 0$ et $\vec{n} \cdot \vec{AC} = 0$ | Exercice 3 |
 | Point où une droite perce un plan | $M(t)$ remplacé dans l'équation | Exercice 4 |
 | Projeté orthogonal et symétrique | droite $M + t\,\vec{n}$, puis milieu | Exercice 5 |
-| Décomposer un effort sur un appui | projection sur $\vec{n}$, puis Pythagore | Exercice 6 |
+| Partager une force sur un appui | projection sur $\vec{n}$, puis Pythagore | Exercice 6 |
 | Angle entre une droite et un plan | $\sin \theta = \lvert \vec{u} \cdot \vec{n} \rvert / (\lVert \vec{u} \rVert \lVert \vec{n} \rVert)$ | Exercice 7 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Ministère de l'Éducation nationale, *Programme de spécialité de mathématiques de terminale générale*](https://eduscol.education.gouv.fr/sites/default/files/document/spe246annexe1158907pdf-84159.pdf) : démonstrations de l'équation d'un plan et du projeté orthogonal.
+- [Jean-Philippe Préaux, *Géométrie du plan et de l'espace*, cours de classe préparatoire, site d'Aix-Marseille Université](https://www.i2m.univ-amu.fr/perso/jean-philippe.preaux/PDFbcpst/Beamer_Geometrie_VS.pdf) : distance entre deux points de l'espace.
+
+## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Vecteurs, droites et plans de l'espace : le cours en vidéo](https://youtu.be/EoT48VtnUJ4)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Reconnaître une base de l'espace](https://youtu.be/5a9pE6XQna4)

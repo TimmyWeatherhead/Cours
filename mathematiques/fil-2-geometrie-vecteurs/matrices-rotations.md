@@ -5,17 +5,34 @@ niveau: intermediaire
 classe: Terminale
 filiere: [lycée]
 tags: [terminale, matrices, rotation, transformation, produit matriciel, déterminant, 3D]
+metiers: [Programmation machine-outil, Automatisme]
 ordre: 6
-resume: Une matrice est une machine qui transforme les vecteurs ; ses colonnes sont les images des vecteurs de base. La matrice de rotation R(θ) tourne sans déformer, enchaîner deux transformations revient à multiplier leurs matrices, et l'ordre compte : c'est le cœur des changements de repère en commande numérique et en robotique.
+resume: Une matrice est un tableau de nombres qui transforme un vecteur en un autre. Certaines matrices font tourner les vecteurs sans les déformer. Pour enchaîner deux transformations, on multiplie leurs matrices, et l'ordre compte. Les robots s'en servent pour savoir où est leur pince.
 ---
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [repères et vecteurs](reperes-vecteurs.md) · [géométrie dans l'espace](geometrie-espace.md) · [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md) (fil 3) · **Sert à** : [changement de base](changement-de-base-complexes.md), [algèbre linéaire](algebre-lineaire.md) (F212), [torseurs et statique](torseurs-statique.md)
 
 > **Programme officiel** · Programme de mathématiques expertes de terminale générale (BO spécial n° 8 du 25 juillet 2019) · partie « Graphes et matrices » : calcul matriciel (produit, inverse et puissances de matrices carrées d'ordre 2 ou 3), représentation matricielle de transformations géométriques du plan (rotations et symétries en exemples) ; le déterminant d'une matrice 2 × 2, absent de ce programme, sert ici d'approfondissement
 
+**À la fin de ce cours, vous saurez :**
+
+- faire tourner un vecteur avec une matrice (exercices 1 et 2) ;
+- reconnaître une rotation, un miroir ou une déformation (exercice 3) ;
+- répéter une rotation (exercice 4) ;
+- revenir en arrière avec la matrice inverse (exercice 5) ;
+- enchaîner une rotation et une translation dans le bon ordre (exercices 6 et 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
+
 # Ce que la notion représente
 
 ## Une machine à transformer les flèches
+
+Quand vous tournez une photo sur un téléphone, chaque point de l'image change de place. L'appareil calcule toutes ces nouvelles places avec la même règle : quatre nombres rangés dans un tableau.
 
 <!-- zone-niveau machine-matrice : Seconde → Terminale -->
 ::: niveau Seconde
@@ -35,7 +52,7 @@ Selon ses nombres, la machine peut tourner le vecteur sans changer sa norme, l'a
 ::: niveau Terminale
 Une **matrice** est un tableau de nombres qui agit comme une machine : on lui donne un vecteur, elle rend un autre vecteur. Selon ses nombres, elle peut tourner le vecteur, l'allonger, l'écraser ou le renvoyer dans un miroir.
 
-En commande numérique, c'est ainsi qu'on passe des cotes du dessin de la pièce aux cotes de la machine quand la pièce est posée de travers.
+Une machine pilotée par ordinateur s'en sert aussi. Quand une pièce est posée de travers, une matrice traduit les positions lues sur le dessin en positions pour la machine.
 :::
 
 ::: facile
@@ -113,7 +130,9 @@ Elle garde aussi les angles.
 
 ## Enchaîner : multiplier, et l'ordre compte
 
-Appliquer une transformation $A$, puis une transformation $B$, revient à appliquer la seule matrice $B \times A$. Ce produit se lit **de droite à gauche** : c'est $A$ qui agit en premier. Et en général $B \times A \neq A \times B$ : tourner puis renverser n'est pas renverser puis tourner.
+Appliquer une transformation $A$, puis une transformation $B$, revient à appliquer la seule matrice $B \times A$. Ce produit se lit **de droite à gauche** : c'est $A$ qui agit en premier.
+
+En général, $B \times A \neq A \times B$ : tourner puis passer dans un miroir n'est pas la même chose que passer dans le miroir puis tourner.
 
 ```mermaid
 flowchart TB
@@ -124,7 +143,11 @@ flowchart TB
     D["det A :<br/>facteur des aires"] --> A
 ```
 
-> **À retenir** : **appliquer une matrice, c'est multiplier**. Ses colonnes sont les images des vecteurs de base. Enchaîner deux transformations, c'est multiplier les matrices, **dans l'ordre inverse de leur application**.
+> **À retenir** :
+>
+> - **Appliquer une matrice.** On multiplie la matrice par le vecteur.
+> - **Lire une matrice.** Ses colonnes sont les images des vecteurs de base.
+> - **Enchaîner.** On multiplie les matrices ; la première transformation s'écrit à droite.
 
 ::: facile
 On fait une transformation $A$, puis une transformation $B$.
@@ -142,6 +165,51 @@ $$\begin{pmatrix} a & b \\ c & d \end{pmatrix} \begin{pmatrix} x \\ y \end{pmatr
 Le déterminant mesure le facteur de changement des aires :
 
 $$\det \begin{pmatrix} a & b \\ c & d \end{pmatrix} = a\,d - b\,c$$
+
+- $a$, $b$, $c$, $d$ : les quatre nombres de la matrice ;
+- $x$ et $y$ : les coordonnées du vecteur de départ ;
+- $(a \,; c)$ et $(b \,; d)$ : les deux colonnes de la matrice.
+
+Par exemple, pour $a = 1$, $b = 2$, $c = 3$, $d = 4$, le vecteur $(5 \,; 1)$ devient $(5 + 2 \,;\, 15 + 4) = (7 \,; 19)$.
+
+::: demonstration Les colonnes et l'aire
+
+**Données.** Une transformation qui envoie $\vec{e}_1$ sur $(a \,; c)$ et $\vec{e}_2$ sur $(b \,; d)$. Elle respecte les additions de vecteurs et les multiplications par un nombre.
+
+**On cherche.** L'image de $(x \,; y)$, puis l'aire du parallélogramme construit sur les deux colonnes.
+
+**Raisonnement.** Démonstration directe : on écrit le vecteur avec $\vec{e}_1$ et $\vec{e}_2$, puis on calcule l'aire avec le [produit scalaire](produit-scalaire.md).
+
+**Étape 1, l'image.** Le vecteur $(x \,; y)$ vaut $x\,\vec{e}_1 + y\,\vec{e}_2$. Son image est donc $x$ fois la première colonne plus $y$ fois la seconde :
+
+$$x \begin{pmatrix} a \\ c \end{pmatrix} + y \begin{pmatrix} b \\ d \end{pmatrix} = \begin{pmatrix} a\,x + b\,y \\ c\,x + d\,y \end{pmatrix}$$
+
+**Étape 2, l'aire.** On note $\vec{u}$ et $\vec{v}$ les deux colonnes, $\alpha$ l'angle entre elles et $\mathcal{A}$ l'aire du parallélogramme. Sa base est $\lVert \vec{u} \rVert$ et sa hauteur $\lVert \vec{v} \rVert \sin\alpha$.
+
+:::: calcul L'aire et le déterminant
+- [3] On met l'aire au carré, puis on remplace $\sin^2\alpha$ par $1 - \cos^2\alpha$ :
+
+  $$\mathcal{A}^2 = \lVert \vec{u} \rVert^2\,\lVert \vec{v} \rVert^2 - (\vec{u} \cdot \vec{v})^2$$
+
+- [4] On écrit chaque terme avec les coordonnées :
+
+  $$\mathcal{A}^2 = (a^2 + c^2)(b^2 + d^2) - (a\,b + c\,d)^2$$
+
+- [4] On développe ; les termes $a^2b^2$ et $c^2d^2$ se simplifient :
+
+  $$\mathcal{A}^2 = a^2d^2 + b^2c^2 - 2\,a\,b\,c\,d$$
+
+- [1] On reconnaît un carré :
+
+  $$\mathcal{A}^2 = (a\,d - b\,c)^2$$
+
+::::
+
+**Conclusion.** Les colonnes donnent la règle du produit. Le carré de côté 1 devient un parallélogramme dont l'aire est la valeur absolue du déterminant.
+
+**Source.** [*Déterminants*, Exo7, d'après des cours de Sophie Chemla et d'Eva Bayer-Fluckiger, réécrits par Arnaud Bodin et Niels Borne, partie « Déterminant en dimension 2 et 3 »](https://exo7.emath.fr/cours/ch_determinants.pdf) pour le lien entre l'aire et le déterminant.
+
+:::
 
 **Ce que cela représente.**
 
@@ -165,7 +233,47 @@ $$R_z(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta & 0 \\ \sin\theta & \co
 
 Les rotations s'additionnent, et tourner de $-\theta$ défait la rotation :
 
-$$R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2) \qquad R(-\theta) = R(\theta)^{-1} \qquad \det R(\theta) = \cos^2\theta + \sin^2\theta = 1$$
+$$R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2) \qquad R(-\theta) = R(\theta)^{-1}$$
+
+- $\theta$ (lettre grecque « thêta ») : l'angle de la rotation, positif dans le sens inverse des aiguilles d'une montre ;
+- $R(\theta)^{-1}$ : la matrice **inverse**, celle qui ramène chaque vecteur à son départ.
+
+Par exemple, un quart de tour suivi d'un demi-tour est une rotation de $90° + 180° = 270°$.
+
+::: demonstration Les colonnes de la matrice de rotation
+
+**Données.** La rotation d'angle $\theta$ autour de l'origine, dans une base orthonormée $(\vec{e}_1, \vec{e}_2)$.
+
+**On cherche.** Sa matrice, son déterminant et sa matrice inverse.
+
+**Raisonnement.** Démonstration directe : on cherche où vont $\vec{e}_1$ et $\vec{e}_2$, car ce sont les colonnes de la matrice.
+
+**Étape 1, les colonnes.** Une rotation transforme un parallélogramme en un parallélogramme superposable. Elle respecte donc les additions de vecteurs, et ses colonnes suffisent.
+
+:::: calcul Les images des vecteurs de base
+- [3] $\vec{e}_1$ est à l'angle 0 sur le cercle de rayon 1. Après la rotation, il est à l'angle $\theta$ :
+
+  $$\vec{e}_1 \text{ devient } (\cos\theta \,;\, \sin\theta)$$
+
+- [4] $\vec{e}_2$ est à l'angle 90°. Il arrive à l'angle $\theta + 90°$ :
+
+  $$\cos(\theta + 90°) = -\sin\theta \qquad \sin(\theta + 90°) = \cos\theta$$
+
+- [1] La seconde colonne est donc $(-\sin\theta \,;\, \cos\theta)$.
+
+::::
+
+**Étape 2, le déterminant.** On applique la formule $a\,d - b\,c$ :
+
+$$\det R(\theta) = \cos^2\theta + \sin^2\theta = 1$$
+
+**Étape 3, enchaîner et revenir.** Tourner de $\theta_2$, puis de $\theta_1$, c'est tourner de $\theta_1 + \theta_2$. Tourner de $\theta$, puis de $-\theta$, ramène au départ : $R(-\theta)$ est l'inverse de $R(\theta)$.
+
+**Conclusion.** Les deux colonnes donnent la matrice $R(\theta)$. Son déterminant vaut 1 : la rotation ne change pas les aires.
+
+**Source.** [*Matrices et applications linéaires*, Exo7, d'après un cours de Sophie Chemla, réécrit par Arnaud Bodin, partie « Matrice d'une application linéaire »](https://exo7.emath.fr/cours/ch_matlin.pdf) pour la matrice de rotation.
+
+:::
 
 **Ce que cela représente.**
 
@@ -185,6 +293,45 @@ Appliquer $A$ puis $B$ :
 
 $$B\,(A\,\vec{v}) = (B \times A)\,\vec{v}$$
 
+- $A$ : la première transformation, écrite à droite ;
+- $B$ : la seconde, écrite à gauche ;
+- $B \times A$ : le produit des deux matrices.
+
+Pour calculer un nombre du produit, on prend une ligne de $B$ et une colonne de $A$. On multiplie les nombres deux par deux, puis on additionne. Par exemple, la ligne $(1 \; 2)$ et la colonne $(3 \,; 4)$ donnent $1 \times 3 + 2 \times 4 = 11$.
+
+::: demonstration Pourquoi on multiplie ligne par colonne
+
+**Données.** Deux matrices et un vecteur :
+
+$$A = \begin{pmatrix} a & b \\ c & d \end{pmatrix} \qquad B = \begin{pmatrix} p & q \\ r & s \end{pmatrix} \qquad \vec{v} = \begin{pmatrix} x \\ y \end{pmatrix}$$
+
+**On cherche.** La matrice qui fait $A$, puis $B$, en une seule fois.
+
+**Raisonnement.** Démonstration directe : on applique $A$, puis $B$, et on regroupe les termes en $x$ et en $y$.
+
+:::: calcul La première coordonnée
+- [3] $A\,\vec{v}$ a pour coordonnées $a\,x + b\,y$ et $c\,x + d\,y$. On applique la première ligne de $B$ :
+
+  $$p\,(a\,x + b\,y) + q\,(c\,x + d\,y)$$
+
+- [4] On développe et on regroupe :
+
+  $$(p\,a + q\,c)\,x + (p\,b + q\,d)\,y$$
+
+- [1] La première ligne de la matrice cherchée est donc :
+
+  $$(p\,a + q\,c \quad p\,b + q\,d)$$
+
+::::
+
+La seconde ligne se calcule de la même façon, avec $r$ et $s$ à la place de $p$ et $q$.
+
+**Conclusion.** Chaque nombre de $B \times A$ s'obtient avec une ligne de $B$ et une colonne de $A$ : c'est la règle du produit de matrices.
+
+**Source.** [*Matrices et applications linéaires*, Exo7, d'après un cours de Sophie Chemla, réécrit par Arnaud Bodin, proposition 9](https://exo7.emath.fr/cours/ch_matlin.pdf)
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Sur le dessin, $R = R(90°)$ et le miroir $S = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$, appliqués à $\vec{v} = (2 \,; 1)$.
@@ -194,32 +341,35 @@ $$B\,(A\,\vec{v}) = (B \times A)\,\vec{v}$$
 
 ![Le vecteur v = (2 ; 1). Chemin 1 : rotation de 90° vers (−1 ; 2), puis miroir vers (−1 ; −2). Chemin 2 : miroir vers (2 ; −1), puis rotation vers (1 ; 2). Les deux résultats diffèrent](img/mat-ordre.svg)
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
-| $A\,\vec{v}$ | image du vecteur $\vec{v}$ par la machine $A$ | cote machine d'un point coté sur la pièce |
+| $A\,\vec{v}$ | image du vecteur $\vec{v}$ par la matrice $A$ | position d'un trou après une rotation |
 | colonnes de $A$ | images de $\vec{e}_1$ et $\vec{e}_2$ | axes de la pièce vus depuis la machine |
-| $R(\theta)$ | rotation d'angle $\theta$ | pièce posée de travers, axe rotatif C |
-| $B \times A$ | $A$ d'abord, $B$ ensuite | enchaînement de deux axes d'un robot |
-| $\det A$ | facteur des aires ; signe : miroir ou non | $\det = 1$ : déplacement sans déformation |
+| $R(\theta)$ | rotation d'angle $\theta$ | plateau tournant, pièce posée de travers |
+| $B \times A$ | $A$ d'abord, $B$ ensuite | les deux articulations d'un robot |
+| $\det A$ | facteur des aires ; négatif s'il y a un miroir | rotation : le déterminant vaut 1 |
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    V["Vecteurs :<br/>déplacements"] --> E["Espace : 3 cotes"]
+    V["Vecteurs :<br/>déplacements"] --> E["Espace :<br/>3 coordonnées"]
     E --> M["Matrices :<br/>tourner, enchaîner"]
     T["Cercle trigo<br/>(fil 3)"] --> M
     M --> C["Changement de base :<br/>eⁱᶿ = la rotation"]
     M --> A["Algèbre linéaire,<br/>torseurs (BUT)"]
 ```
 
-Jusqu'ici, les vecteurs étaient **décrits** ; les matrices les **transforment**. Les colonnes de $R(\theta)$ viennent du [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md). En Terminale, les matrices font partie de l'option **mathématiques expertes**.
+Les cours précédents décrivent des vecteurs. Avec les matrices, on les **transforme**. Les colonnes de $R(\theta)$ viennent du [cercle trigonométrique](../fil-3-trigonometrie/radians-cercle-trigo.md). En terminale, les matrices font partie de l'option **mathématiques expertes**.
 
-Le chapitre [changement de base](changement-de-base-complexes.md) montrera que la rotation 2D est exactement la multiplication par $e^{i\theta}$. L'[algèbre linéaire](algebre-lineaire.md) du BUT généralise tout cela aux matrices $3 \times 3$ et aux systèmes d'équations.
+La suite reprend la même idée avec d'autres outils :
+
+- **Nombres complexes.** Le cours sur le [changement de base](changement-de-base-complexes.md) fait tourner un point avec une seule multiplication.
+- **Algèbre linéaire.** Au BUT, l'[algèbre linéaire](algebre-lineaire.md) utilise des matrices $3 \times 3$ pour résoudre des systèmes d'équations.
 
 # Exemple travaillé
 
-**Une pièce est posée sur la table tournée de 90° : ses axes sont ceux de la machine tournés de 90°. Un trou est coté $(50 \,; 10)$ dans le repère de la pièce. Quelles sont ses cotes dans le repère de la machine ?**
+**Lire la même position dans deux repères.** Une pièce est posée sur la table d'une machine, tournée de 90°. Sur le dessin de la pièce, un trou est en $(50 \,; 10)$, en mm. Quelle est sa position pour la machine ?
 
 **Étape 1, écrire la matrice.** Avec $\cos 90° = 0$ et $\sin 90° = 1$ :
 
@@ -231,7 +381,7 @@ Ses colonnes sont les axes de la pièce vus depuis la machine : l'axe $x$ de la 
 
 $$R(90°)\begin{pmatrix} 50 \\ 10 \end{pmatrix} = \begin{pmatrix} 0 \times 50 - 1 \times 10 \\ 1 \times 50 + 0 \times 10 \end{pmatrix} = \begin{pmatrix} -10 \\ 50 \end{pmatrix}$$
 
-**Étape 3, interpréter.** Le trou est aux cotes machine $(-10 \,; 50)$. Il n'a pas bougé : on l'a seulement relu dans un autre repère.
+**Étape 3, interpréter.** Pour la machine, le trou est en $(-10 \,; 50)$. Il n'a pas bougé : on l'a seulement relu dans un autre repère.
 
 On vérifie la distance à l'origine : $\sqrt{50^2 + 10^2} = \sqrt{(-10)^2 + 50^2} \approx 51{,}0$ mm dans les deux repères.
 
@@ -242,15 +392,39 @@ On vérifie la distance à l'origine : $\sqrt{50^2 + 10^2} = \sqrt{(-10)^2 + 50^
 - **Trou.** Le point violet est au même endroit dans les deux lectures.
 - **Axes de la pièce (orange).** On avance de 50 sur $x$ (vers le haut), puis de 10 sur $y$ (vers la gauche).
 - **Axes de la machine (gris).** On lit $-10$ en X et $50$ en Y.
-- **Interprétation.** Un changement de repère change les cotes, pas le point.
+- **Interprétation.** Un changement de repère change les coordonnées, pas le point.
 
 # Pièges classiques
 
-> **Piège classique** : inverser l'ordre du produit. $(B \times A)\,\vec{v}$ applique **d'abord** $A$, **ensuite** $B$ : on lit de droite à gauche. En général $A \times B \neq B \times A$, et c'est la première source d'erreurs en robotique.
+> **Piège classique** : écrire le produit dans le mauvais ordre.
+>
+> - **Copie fautive.** « On fait $A$, puis $B$. La matrice est donc $A \times B$. »
+> - **Diagnostic.** Le vecteur est à droite. La matrice qui agit en premier doit être à côté de lui.
+> - **Correction.** On écrit $B \times A$, et on lit de droite à gauche.
 
-> **Piège n°2** : croire que toute matrice de déterminant 1 est une rotation. $\begin{pmatrix} 2 & 0 \\ 0 & 0{,}5 \end{pmatrix}$ a un déterminant égal à 1 mais étire et écrase. Une rotation a des colonnes **de longueur 1 et perpendiculaires**, et un déterminant égal à 1. Un déterminant égal à $-1$ trahit un **miroir**.
+> **Piège n°2** : croire que tout déterminant égal à 1 annonce une rotation.
+>
+> - **Copie fautive.** « $\det \begin{pmatrix} 2 & 0 \\ 0 & 0{,}5 \end{pmatrix} = 1$, donc c'est une rotation. »
+> - **Diagnostic.** L'aire est gardée, mais les colonnes mesurent 2 et 0,5 : la matrice étire et écrase.
+> - **Correction.** On vérifie aussi que les colonnes ont une longueur de 1 et qu'elles sont perpendiculaires.
 
-> **Piège n°3** : mélanger les repères dans un calcul. La formule « cotes machine $= R \times$ cotes pièce $+$ translation » exige un vecteur exprimé **dans le repère pièce**. Mélanger les cotes de deux repères donne des résultats plausibles et faux.
+> **Piège n°3** : placer le signe moins au mauvais endroit.
+>
+> - **Copie fautive.** « $R(90°) = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$. »
+> - **Diagnostic.** Avec cette matrice, $(1 \,; 0)$ va en $(0 \,; -1)$ : on a tourné dans l'autre sens.
+> - **Correction.** Le signe moins est en haut à droite. On le vérifie avec la première colonne, $(\cos\theta \,; \sin\theta)$.
+
+> **Piège n°4** : multiplier les matrices case par case.
+>
+> - **Copie fautive.** « En haut à gauche de $B \times A$, je mets $p \times a$. »
+> - **Diagnostic.** On prend une ligne entière de $B$ et une colonne entière de $A$.
+> - **Correction.** En haut à gauche, on écrit $p\,a + q\,c$.
+
+> **Piège n°5** : mélanger deux repères dans un même calcul.
+>
+> - **Copie fautive.** « Le trou est en $(-10 \,; 50)$ pour la machine. J'applique $R(90°)$ pour avoir sa position sur la pièce. »
+> - **Diagnostic.** $R(90°)$ va de la pièce vers la machine. Ici, on veut le chemin inverse.
+> - **Correction.** On applique $R(-90°)$ et on retrouve $(50 \,; 10)$.
 
 # Exercices corrigés
 
@@ -260,7 +434,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Difficulté : 1/5**
 
-Un plateau de fraiseuse tourne de 180° autour de son centre $O$, origine du repère. Avant le demi-tour, un trou est en $T(40 \,; 25)$, en mm.
+Le plateau d'une machine tourne de 180° autour de son centre $O$, origine du repère. Avant le demi-tour, un trou est en $T(40 \,; 25)$, en mm.
 
 1. Écrire la matrice $R(180°)$.
 2. Calculer la position $T'$ du trou après le demi-tour.
@@ -280,15 +454,24 @@ Un plateau de fraiseuse tourne de 180° autour de son centre $O$, origine du rep
 
 **Raisonnement.** Démonstration directe : on remplace l'angle dans la matrice de rotation, puis on fait le produit matrice × vecteur.
 
-**Étape 1.** On remplace $\theta$ par 180° dans $R(\theta)$ :
+**Étape 1, la matrice et l'image.**
 
-$$R(180°) = \begin{pmatrix} \cos 180° & -\sin 180° \\ \sin 180° & \cos 180° \end{pmatrix} = \begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}$$
+:::: calcul Appliquer la rotation
+- [3] On écrit la matrice et le produit avec les symboles :
 
-**Étape 2.** On multiplie ligne par colonne :
+  $$\begin{pmatrix} x' \\ y' \end{pmatrix} = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix}$$
 
-$$\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}\begin{pmatrix} 40 \\ 25 \end{pmatrix} = \begin{pmatrix} -1 \times 40 + 0 \times 25 \\ 0 \times 40 - 1 \times 25 \end{pmatrix} = \begin{pmatrix} -40 \\ -25 \end{pmatrix}$$
+- [4] On remplace $\theta$ par 180° :
 
-**Étape 3.** Les deux distances valent $\sqrt{40^2 + 25^2} = \sqrt{2\,225} \approx 47{,}2$, car changer les signes ne change pas les carrés.
+  $$R(180°) = \begin{pmatrix} \cos 180° & -\sin 180° \\ \sin 180° & \cos 180° \end{pmatrix} = \begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}$$
+
+- [1] On multiplie ligne par colonne :
+
+  $$\begin{pmatrix} -1 & 0 \\ 0 & -1 \end{pmatrix}\begin{pmatrix} 40 \\ 25 \end{pmatrix} = \begin{pmatrix} -1 \times 40 + 0 \times 25 \\ 0 \times 40 - 1 \times 25 \end{pmatrix} = \begin{pmatrix} -40 \\ -25 \end{pmatrix}$$
+
+::::
+
+**Étape 2, les distances.** Les deux distances valent $\sqrt{40^2 + 25^2} = \sqrt{2\,225} \approx 47{,}2$, car changer les signes ne change pas les carrés.
 
 **Conclusion.** Après le demi-tour, le trou est en $T'(-40 \,; -25)$, toujours à 47,2 mm du centre.
 
@@ -319,7 +502,7 @@ print(f"OT = {hypot(*HOLE):.1f} mm ; OT' = {hypot(*image):.1f} mm".replace(".", 
 
 - **Demi-tour.** L'arc orange fait tourner le plateau d'un demi-tour autour de $O$.
 - **Alignement.** $T$, $O$ et $T'$ sont alignés, et $O$ est le milieu de $[TT']$.
-- **Interprétation.** Un demi-tour change les signes des deux cotes : c'est la symétrie de centre $O$.
+- **Interprétation.** Un demi-tour change les signes des deux coordonnées : c'est la symétrie de centre $O$.
 
 ## Exercice 2 — Rotations successives
 
@@ -343,15 +526,26 @@ Appliquer $R(90°)$ puis $R(180°)$ au vecteur $(3 \,; 1)$, d'abord pas à pas, 
 
 **Données.** $\vec{v} = (3 \,; 1)$ ; $R(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}$.
 
+**On cherche.** L'image de $\vec{v}$ après les deux rotations, de deux façons.
+
 **Raisonnement.** Démonstration directe : on applique les deux rotations l'une après l'autre, puis leur produit, et on compare les deux résultats.
 
-Avec $\cos 90° = 0$ et $\sin 90° = 1$, on applique $R(90°)$ :
+On veut vérifier cette égalité :
 
-$$R(90°)\begin{pmatrix} 3 \\ 1 \end{pmatrix} = \begin{pmatrix} 0 \times 3 - 1 \times 1 \\ 1 \times 3 + 0 \times 1 \end{pmatrix} = \begin{pmatrix} -1 \\ 3 \end{pmatrix}$$
+$$R(\theta_1)\,\big(R(\theta_2)\,\vec{v}\big) = \big(R(\theta_1) \times R(\theta_2)\big)\,\vec{v}$$
 
-Avec $\cos 180° = -1$ et $\sin 180° = 0$, on applique $R(180°)$ au résultat :
+:::: calcul Une rotation après l'autre
+- [3] Avec $\cos 90° = 0$ et $\sin 90° = 1$, on applique $R(90°)$ :
 
-$$R(180°)\begin{pmatrix} -1 \\ 3 \end{pmatrix} = \begin{pmatrix} (-1) \times (-1) - 0 \times 3 \\ 0 \times (-1) + (-1) \times 3 \end{pmatrix} = \begin{pmatrix} 1 \\ -3 \end{pmatrix}$$
+  $$R(90°)\begin{pmatrix} 3 \\ 1 \end{pmatrix} = \begin{pmatrix} 0 \times 3 - 1 \times 1 \\ 1 \times 3 + 0 \times 1 \end{pmatrix} = \begin{pmatrix} -1 \\ 3 \end{pmatrix}$$
+
+- [4] Avec $\cos 180° = -1$ et $\sin 180° = 0$, on applique $R(180°)$ au résultat :
+
+  $$R(180°)\begin{pmatrix} -1 \\ 3 \end{pmatrix} = \begin{pmatrix} (-1) \times (-1) - 0 \times 3 \\ 0 \times (-1) + (-1) \times 3 \end{pmatrix}$$
+
+- [1] On obtient le vecteur $(1 \,; -3)$.
+
+::::
 
 On calcule le produit des deux matrices, $R(90°)$ agissant en premier :
 
@@ -428,9 +622,15 @@ $$A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \qquad B = \begin{pmatrix} 1
 
 **Données.** $A = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$, $B = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$, $C = \begin{pmatrix} 2 & 0 \\ 0 & 0{,}5 \end{pmatrix}$.
 
+**On cherche.** La nature de chaque transformation.
+
 **Raisonnement.** Raisonnement par disjonction de cas : pour chaque matrice, on calcule le déterminant et les longueurs des colonnes.
 
-On calcule les déterminants, $a\,d - b\,c$ :
+Une rotation a des colonnes de longueur 1, perpendiculaires, et un déterminant égal à 1. Avec les symboles, on calcule :
+
+$$\det M = a\,d - b\,c \qquad \lVert \vec{u} \rVert = \sqrt{a^2 + c^2} \qquad \lVert \vec{v} \rVert = \sqrt{b^2 + d^2}$$
+
+On remplace dans le déterminant :
 
 $$\det A = 0 \times 0 - (-1) \times 1 = 1 \qquad \det B = 1 \times (-1) - 0 \times 0 = -1 \qquad \det C = 2 \times 0{,}5 - 0 \times 0 = 1$$
 
@@ -472,7 +672,8 @@ matrices = {
 for name, matrix in matrices.items():
     first_length, second_length = column_lengths(matrix)
     print(f"{name} : det = {determinant(matrix):g} ; "
-          f"colonnes de longueur {first_length:g} et {second_length:g}")
+          f"colonnes de longueur {first_length:g} et {second_length:g}"
+          .replace(".", ","))
 ```
 
 ![Le carré unité marqué d'un drapeau, et ses images par A (tourné d'un quart de tour), par B (retourné en miroir, le drapeau change de sens) et par C (étiré en rectangle 2 × 0,5, de même aire)](img/mat-graphe-ex2.svg)
@@ -488,19 +689,19 @@ for name, matrix in matrices.items():
 
 **Difficulté : 3/5**
 
-Un plateau diviseur tourne de 60° à chaque indexage, autour de l'origine. Un trou part de $P_0(40 \,; 0)$, en mm.
+Un plateau diviseur est un plateau qui tourne toujours du même angle, pour percer des trous à intervalles réguliers. Celui-ci tourne de 60° à chaque pas, autour de l'origine. Un trou part de $P_0(40 \,; 0)$, en mm.
 
 1. Écrire la matrice $R = R(60°)$ avec des valeurs exactes.
-2. Calculer la position $P_1$ du trou après un indexage.
-3. Calculer $R^2$, puis montrer que $R^3 = -I$, où $I$ est la matrice identité.
-4. Après combien d'indexages le trou revient-il en $P_0$ ?
+2. Calculer la position $P_1$ du trou après un pas.
+3. Calculer $R^2$, puis montrer que $R^3 = -I$. La lettre $I$ désigne la **matrice identité**, celle qui ne change rien : $\begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$.
+4. Après combien de pas le trou revient-il en $P_0$ ?
 
 **Solution**
 
 1. **Matrice.** Avec $\cos 60° = 0{,}5$ et $\sin 60° = \sqrt{3}/2$, $R = \begin{pmatrix} 0{,}5 & -\sqrt{3}/2 \\ \sqrt{3}/2 & 0{,}5 \end{pmatrix}$.
-2. **Un indexage.** $R\,(40 \,; 0) = (20 \,; 20\sqrt{3}) \approx (20 \,; 34{,}64)$.
+2. **Un pas.** $R\,(40 \,; 0) = (20 \,; 20\sqrt{3}) \approx (20 \,; 34{,}64)$.
 3. **Puissances.** $R^2 = \begin{pmatrix} -0{,}5 & -\sqrt{3}/2 \\ \sqrt{3}/2 & -0{,}5 \end{pmatrix} = R(120°)$, puis $R^3 = R^2 \times R = -I$, la rotation de 180°.
-4. **Retour.** $R^6 = (-I)^2 = I$ : le trou revient en $P_0$ après 6 indexages, en passant par six positions régulières.
+4. **Retour.** $R^6 = (-I)^2 = I$ : le trou revient en $P_0$ après 6 pas, en passant par six positions régulières.
 
 ::: demonstration
 
@@ -526,7 +727,7 @@ Un plateau diviseur tourne de 60° à chaque indexage, autour de l'origine. Un t
 
 **Étape 3.** On en déduit $R^6 = R^3 \times R^3 = (-I) \times (-I) = I$. Pour $n$ de 1 à 5, $R^n$ est la rotation de $60n$ degrés, qui n'est pas un tour complet : 6 est le plus petit exposant.
 
-**Conclusion.** Le trou passe par $P_1(20 \,; 34{,}64)$, puis quatre autres positions, et revient en $P_0$ au sixième indexage.
+**Conclusion.** Le trou passe par $P_1(20 \,; 34{,}64)$, puis quatre autres positions, et revient en $P_0$ au sixième pas.
 
 :::
 
@@ -545,7 +746,9 @@ def rotation(angle_degrees):
 
 def multiply(m, n):
     """Product of two 2 x 2 matrices."""
-    return tuple(tuple(sum(m[i][k] * n[k][j] for k in range(2)) for j in range(2)) for i in range(2))
+    (a, b), (c, d) = m
+    (p, q), (r, s) = n
+    return ((a * p + b * r, a * q + b * s), (c * p + d * r, c * q + d * s))
 
 
 def shown(values):
@@ -559,9 +762,9 @@ for n in range(2, 7):
     power = multiply(power, step)
     print(f"R^{n} = ({shown(power[0])} / {shown(power[1])})")
 for k in range(6):
-    m = rotation(STEP_DEGREES * k)
-    point = (m[0][0] * START[0] + m[0][1] * START[1], m[1][0] * START[0] + m[1][1] * START[1])
-    print(f"P{k} = ({shown(point)})")
+    (a, b), (c, d) = rotation(STEP_DEGREES * k)
+    x, y = START
+    print(f"P{k} = ({shown((a * x + b * y, c * x + d * y))})")
 ```
 
 ![Exercice 4 : plateau diviseur qui tourne de 60° à chaque indexage ; le trou part de P0(40 ; 0) et passe par P1(20 ; 34,64), P2(−20 ; 34,64), P3(−40 ; 0), P4, P5 : six positions sur le cercle de rayon 40 mm ; R(60°)³ = R(180°) = −I et R(60°)⁶ = I](img/mat-diviseur.svg)
@@ -569,18 +772,18 @@ for k in range(6):
 **Sur le graphe.**
 
 - **Hexagone.** Les six positions forment un hexagone régulier inscrit dans le cercle de rayon 40 mm.
-- **Demi-tour.** $P_3$ est l'opposé de $P_0$ : trois indexages font $R^3 = -I$.
+- **Demi-tour.** $P_3$ est l'opposé de $P_0$ : trois pas font $R^3 = -I$.
 - **Interprétation.** Le plateau divise le tour en six parts égales, comme il faut pour percer six trous régulièrement espacés.
 
 ## Exercice 5 — Commander une table à deux vérins
 
 **Difficulté : 4/5**
 
-Une petite table de positionnement est poussée par deux vérins de courses $a$ et $b$, comprises entre 0 et 5 mm. À cause de leur montage en biais, le déplacement de la table vaut $A\begin{pmatrix} a \\ b \end{pmatrix}$ avec $A = \begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$.
+Une petite table est poussée par deux vérins, des cylindres qui avancent de 0 à 5 mm. On note $a$ et $b$ leurs avances, que l'on appelle des **courses**. Les vérins sont montés en biais : le déplacement de la table vaut $A\begin{pmatrix} a \\ b \end{pmatrix}$ avec $A = \begin{pmatrix} 3 & 1 \\ 1 & 2 \end{pmatrix}$.
 
-L'automate reçoit une cible et doit calculer les courses. On veut savoir si deux cibles sont accessibles.
+L'ordinateur de la machine reçoit une cible et doit calculer les courses. On veut savoir si deux cibles sont accessibles.
 
-1. Calculer $\det A$ et la matrice inverse $A^{-1}$.
+1. Calculer $\det A$ et la **matrice inverse** $A^{-1}$, celle qui donne les courses à partir de la cible.
 2. Quelles courses faut-il pour atteindre la cible $(10 \,; 10)$ ?
 3. Même question pour la cible $(7 \,; -1)$. Est-elle accessible ?
 4. Quelle est l'aire de la zone que la table peut atteindre ?
@@ -600,7 +803,11 @@ L'automate reçoit une cible et doit calculer les courses. On veut savoir si deu
 
 **Raisonnement.** Démonstration directe : formule de l'inverse d'une matrice 2 × 2, produit matrice × vecteur, puis le déterminant comme facteur des aires.
 
-**Étape 1.** Pour $\begin{pmatrix} p & q \\ r & s \end{pmatrix}$ de déterminant non nul, l'inverse échange $p$ et $s$, change le signe de $q$ et $r$, et divise par le déterminant :
+**Étape 1.** Quand le déterminant n'est pas nul, l'inverse échange $p$ et $s$, change le signe de $q$ et $r$, et divise par le déterminant :
+
+$$\begin{pmatrix} p & q \\ r & s \end{pmatrix}^{-1} = \frac{1}{p\,s - q\,r}\begin{pmatrix} s & -q \\ -r & p \end{pmatrix}$$
+
+On remplace :
 
 $$A^{-1} = \frac{1}{5}\begin{pmatrix} 2 & -1 \\ -1 & 3 \end{pmatrix}$$
 
@@ -620,7 +827,7 @@ On vérifie que $A \times A^{-1} = I$ : le coefficient en haut à gauche vaut $(
 
 **Étape 3.** Le déterminant est le facteur des aires : le carré des courses, de côté 5 mm, devient un parallélogramme d'aire $5 \times 5^2 = 125$ mm².
 
-**Conclusion.** La cible $(10 \,; 10)$ s'atteint avec les courses $(2 \,; 4)$ ; la cible $(7 \,; -1)$ est inaccessible ; la table couvre une zone de 125 mm².
+**Conclusion.** La cible $(10 \,; 10)$ s'atteint avec des courses de 2 mm et 4 mm. La cible $(7 \,; -1)$ est inaccessible. La table couvre une zone de 125 mm².
 
 :::
 
@@ -637,7 +844,8 @@ for target in TARGETS:
     a = inverse[0][0] * target[0] + inverse[0][1] * target[1]
     b = inverse[1][0] * target[0] + inverse[1][1] * target[1]
     reachable = 0 <= a <= STROKE_MAX and 0 <= b <= STROKE_MAX
-    print(f"cible ({target[0]} ; {target[1]}) : a = {a:g}, b = {b:g} ->", "accessible" if reachable else "inaccessible")
+    verdict = "accessible" if reachable else "inaccessible"
+    print(f"cible {target} : a = {a:g}, b = {b:g} -> {verdict}")
 print(f"aire atteinte : {abs(det) * STROKE_MAX**2} mm²")
 ```
 
@@ -653,13 +861,13 @@ print(f"aire atteinte : {abs(det) * STROKE_MAX**2} mm²")
 
 **Difficulté : 4/5**
 
-**Énoncé.** La pince d'un robot subit, dans l'ordre, une rotation de 30° autour de l'axe Z, puis une translation $\vec{t} = (100 \,; 0 \,; 0)$ mm. La pointe de l'outil est en $\vec{p} = (20 \,; 0 \,; 0)$ mm dans le repère de la pince.
+La pince d'un robot tourne de 30° autour de l'axe Z, puis glisse de $\vec{t} = (100 \,; 0 \,; 0)$, en mm. Au départ, la pointe de l'outil est en $\vec{p} = (20 \,; 0 \,; 0)$, en mm.
 
 ![Vue de dessus du robot : le bras pivote de 30° autour de l'axe Z, puis se translate de 100 mm selon X ; la pointe de l'outil est à 20 mm du centre de la pince](img/mat-robot.svg)
 
 1. Calculer la position finale de la pointe : $\vec{p}\,' = R_z(30°)\,\vec{p} + \vec{t}$.
-2. Un programmeur écrit $\vec{p}\,' = R_z(30°)\,(\vec{p} + \vec{t})$. Quel résultat obtient-il ? Quel est l'écart avec le bon résultat ?
-3. Un capteur relève la pointe en $\vec{p}\,' = (117{,}32 \,; 10 \,; 0)$. Retrouver $\vec{p}$ en défaisant les transformations dans l'ordre inverse.
+2. Quelqu'un écrit $\vec{p}\,' = R_z(30°)\,(\vec{p} + \vec{t})$ dans le programme. Quel résultat obtient-on ? Quel est l'écart avec le bon résultat ?
+3. Un capteur mesure la pointe en $\vec{p}\,' = (117{,}32 \,; 10 \,; 0)$. Retrouver $\vec{p}$ en défaisant les transformations dans l'ordre inverse.
 
 **Solution**
 
@@ -675,7 +883,7 @@ print(f"aire atteinte : {abs(det) * STROKE_MAX**2} mm²")
 
    $$\sqrt{(117{,}32 - 103{,}92)^2 + (10 - 60)^2} = \sqrt{13{,}40^2 + 50^2} \approx 51{,}8 \text{ mm}$$
 
-   La translation a été tournée avec le point : erreur de plus de 5 cm.
+   La translation a tourné avec le point : l'erreur dépasse 5 cm.
 
 3. **Défaire dans l'ordre inverse.** On retire d'abord la translation, puis on tourne de $-30°$ :
 
@@ -685,19 +893,28 @@ print(f"aire atteinte : {abs(det) * STROKE_MAX**2} mm²")
 
 **Données.** $\vec{p} = (20 \,; 0 \,; 0)$ mm ; rotation $R_z(30°)$ puis translation $\vec{t} = (100 \,; 0 \,; 0)$ mm ; $\cos 30° \approx 0{,}866$, $\sin 30° = 0{,}5$.
 
-**Raisonnement.** Démonstration directe : on compose la rotation et la translation dans les deux ordres, puis on vérifie la transformation inverse.
+**On cherche.** La position finale dans le bon ordre, puis dans le mauvais, l'écart, et le chemin de retour.
 
-On tourne la pointe de 30° autour de Z :
+**Raisonnement.** Démonstration directe : on enchaîne la rotation et la translation dans les deux ordres, puis on défait les transformations.
 
-$$R_z(30°)\,\vec{p} \approx (20 \times 0{,}866 \,; 20 \times 0{,}5 \,; 0) = (17{,}32 \,; 10 \,; 0)$$
+:::: calcul Les deux ordres
+- [3] On développe le mauvais ordre : la translation tourne, elle aussi.
 
-On ajoute la translation :
+  $$R_z(\theta)\,(\vec{p} + \vec{t}) = R_z(\theta)\,\vec{p} + R_z(\theta)\,\vec{t}$$
 
-$$\vec{p}\,' \approx (17{,}32 + 100 \,; 10 \,; 0) = (117{,}32 \,; 10 \,; 0)$$
+- [4] Dans le bon ordre, on tourne la pointe, puis on ajoute la translation :
 
-Dans le mauvais ordre, on translate d'abord, puis on tourne le point $(120 \,; 0 \,; 0)$ :
+  $$R_z(30°)\,\vec{p} \approx (20 \times 0{,}866 \,; 20 \times 0{,}5 \,; 0) = (17{,}32 \,; 10 \,; 0)$$
 
-$$R_z(30°)\,(\vec{p} + \vec{t}) \approx (120 \times 0{,}866 \,; 120 \times 0{,}5 \,; 0) = (103{,}92 \,; 60 \,; 0)$$
+  La translation ajoute 100 à la première coordonnée :
+
+  $$\vec{p}\,' \approx (17{,}32 + 100 \,; 10 \,; 0) = (117{,}32 \,; 10 \,; 0)$$
+
+- [1] Dans le mauvais ordre, on tourne le point $(120 \,; 0 \,; 0)$ :
+
+  $$R_z(30°)\,(\vec{p} + \vec{t}) \approx (120 \times 0{,}866 \,; 120 \times 0{,}5 \,; 0) = (103{,}92 \,; 60 \,; 0)$$
+
+::::
 
 L'écart entre les deux points est la norme de leur différence :
 
@@ -707,7 +924,7 @@ Pour défaire, on retire la translation, puis on tourne de $-30°$ :
 
 $$R_z(-30°)\,(17{,}32 \,; 10 \,; 0) \approx (17{,}32 \times 0{,}866 + 10 \times 0{,}5 \,; -17{,}32 \times 0{,}5 + 10 \times 0{,}866 \,; 0) \approx (20 \,; 0 \,; 0)$$
 
-**Conclusion.** $\vec{p}\,' \approx (117{,}32 \,; 10 \,; 0)$ ; le mauvais ordre donne $\approx (103{,}92 \,; 60 \,; 0)$, à $\approx 51{,}8$ mm ; on retrouve bien $\vec{p} = (20 \,; 0 \,; 0)$.
+**Conclusion.** La pointe arrive en $(117{,}32 \,; 10 \,; 0)$ environ. Le mauvais ordre donne $(103{,}92 \,; 60 \,; 0)$, à 51,8 mm de là. En défaisant les transformations, on retrouve bien $(20 \,; 0 \,; 0)$.
 
 :::
 
@@ -738,16 +955,17 @@ def subtract(u, v):
 
 def shown(point):
     """Coordinates rounded to 0.01 mm (adding 0.0 turns -0.0 into 0.0)."""
-    return " ; ".join(f"{round(c, 2) + 0.0:g}" for c in point)
+    text = " ; ".join(f"{round(c, 2) + 0.0:g}" for c in point)
+    return text.replace(".", ",")
 
 
 right_order = add(rotate_z(ANGLE_DEGREES, TIP), TRANSLATION)
 wrong_order = rotate_z(ANGLE_DEGREES, add(TIP, TRANSLATION))
-gap = hypot(right_order[0] - wrong_order[0], right_order[1] - wrong_order[1])
+gap = hypot(*subtract(right_order, wrong_order))
 recovered = rotate_z(-ANGLE_DEGREES, subtract(right_order, TRANSLATION))
 print(f"bon ordre : ({shown(right_order)}) mm")
 print(f"mauvais ordre : ({shown(wrong_order)}) mm")
-print(f"écart : {gap:.1f} mm")
+print(f"écart : {gap:.1f} mm".replace(".", ","))
 print(f"retour : ({shown(recovered)}) mm")
 ```
 
@@ -759,15 +977,20 @@ print(f"retour : ({shown(recovered)}) mm")
 - **Mauvais ordre (rouge).** La pointe glisse d'abord jusqu'à 120 mm, puis tourne de 30° sur un grand arc de rayon 120 : elle monte jusqu'à $y = 60$.
 - **Interprétation.** L'écart entre les deux points d'arrivée mesure $\approx 51{,}8$ mm.
 
-**Décision : on code la transformation dans l'ordre rotation puis translation, $\vec{p}\,' = R_z(30°)\,\vec{p} + \vec{t}$, et on la valide sur un point test avant de lancer le robot : une inversion de l'ordre décale la pince de $\approx 52$ mm, assez pour une collision.**
+**Décision : on programme la rotation, puis la translation. Avant de lancer le robot, on essaie le programme sur un point connu : l'ordre inverse décale la pince d'environ 52 mm, assez pour cogner quelque chose.**
 
-## Exercice 7 — Piloter un robot SCARA vers une cible (exercice pivot : robotique)
+## Exercice 7 — Envoyer un bras de robot vers une cible (exercice pivot : robotique)
 
 **Difficulté : 5/5**
 
-**Énoncé.** Un robot SCARA, vu de dessus, a un bras de 300 mm qui tourne de $\theta_1$ autour de l'origine $O$, puis un avant-bras de 200 mm qui tourne de $\theta_2$ au coude, angle mesuré depuis le bras. La pince est donc en $R(\theta_1)\begin{pmatrix} 300 \\ 0 \end{pmatrix} + R(\theta_1)\,R(\theta_2)\begin{pmatrix} 200 \\ 0 \end{pmatrix}$.
+Un robot, vu de dessus, a deux segments articulés, comme un bras humain :
 
-Un convoyeur occupe la zone $y < 0$ : le coude ne doit jamais y entrer. Le robot doit saisir une pièce en $C(400 \,; 100)$, en mm.
+- **Le bras.** Il mesure 300 mm et tourne de $\theta_1$ autour de l'origine $O$.
+- **L'avant-bras.** Il mesure 200 mm et tourne de $\theta_2$ autour du coude. Cet angle est mesuré depuis le bras.
+
+La pince est donc en $R(\theta_1)\begin{pmatrix} 300 \\ 0 \end{pmatrix} + R(\theta_1)\,R(\theta_2)\begin{pmatrix} 200 \\ 0 \end{pmatrix}$. Ce type de robot s'appelle un robot SCARA.
+
+Un convoyeur, un tapis qui transporte les pièces, occupe la zone $y < 0$ : le coude ne doit jamais y entrer. Le robot doit saisir une pièce en $C(400 \,; 100)$, en mm.
 
 ![Exercice 7, le robot SCARA vu de dessus (schéma à l'échelle, mm) : bras 1 de 300 mm autour de O, bras 2 de 200 mm au coude ; position d'essai θ1 = 30°, θ2 = 60° : pince en (259,8 ; 350) ; cible C(400 ; 100) ; anneau atteignable entre 100 et 500 mm ; le convoyeur occupe y < 0](img/mat-scara.svg)
 
@@ -776,14 +999,14 @@ Un convoyeur occupe la zone $y < 0$ : le coude ne doit jamais y entrer. Le robot
 1. Montrer avec les formules d'addition que $R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2)$.
 2. Position d'essai : calculer la pince pour $\theta_1 = 30°$ et $\theta_2 = 60°$.
 3. Pour atteindre $C$, calculer $OC$, puis $\cos \theta_2$ avec Al-Kashi dans le triangle formé par $O$, le coude et $C$.
-4. Les deux valeurs de $\theta_2$ donnent $\theta_1 \approx -13{,}2°$ ou $\theta_1 \approx 41{,}3°$. Calculer le coude dans chaque cas et choisir la bonne configuration.
+4. Les deux valeurs de $\theta_2$ donnent $\theta_1 \approx -13{,}2°$ ou $\theta_1 \approx 41{,}3°$. Calculer la position du coude dans chaque cas et choisir la bonne solution.
 
 **Solution**
 
 1. **Produit.** Le coefficient en haut à gauche de $R(\theta_1)\,R(\theta_2)$ vaut $\cos\theta_1\cos\theta_2 - \sin\theta_1\sin\theta_2 = \cos(\theta_1 + \theta_2)$ ; les trois autres donnent de même $R(\theta_1 + \theta_2)$.
 2. **Essai.** $R(30°)(300 \,; 0) \approx (259{,}8 \,; 150)$ et $R(90°)(200 \,; 0) = (0 \,; 200)$ : la pince est en $(259{,}8 \,; 350)$.
 3. **Angle du coude.** $OC^2 = 400^2 + 100^2 = 170\,000$, donc $OC \approx 412{,}3$ mm. Al-Kashi donne $\cos\theta_2 = 1/3$, d'où $\theta_2 \approx \pm 70{,}5°$.
-4. **Choix.** Avec $\theta_1 \approx -13{,}2°$, le coude est en $(292{,}1 \,; -68{,}4)$, dans le convoyeur. Avec $\theta_1 \approx 41{,}3°$ et $\theta_2 \approx -70{,}5°$, il est en $(225{,}5 \,; 197{,}8)$ : c'est la configuration à retenir.
+4. **Choix.** Avec $\theta_1 \approx -13{,}2°$, le coude est en $(292{,}1 \,; -68{,}4)$, dans le convoyeur. Avec $\theta_1 \approx 41{,}3°$ et $\theta_2 \approx -70{,}5°$, il est en $(225{,}5 \,; 197{,}8)$ : c'est la solution à garder.
 
 ::: demonstration
 
@@ -806,7 +1029,7 @@ Un convoyeur occupe la zone $y < 0$ : le coude ne doit jamais y entrer. Le robot
 
 **Étape 2, la position d'essai.** Avec $\theta_1 = 30°$, le bras finit en $(300\cos 30° \,; 300\sin 30°) \approx (259{,}8 \,; 150)$. L'avant-bras pointe à $30° + 60° = 90°$, soit $(0 \,; 200)$. La pince est en $(259{,}8 \,; 350)$.
 
-**Étape 3, l'angle du coude.** Dans le triangle $O$, coude, $C$, l'angle au coude vaut $180° - \theta_2$, et $\cos(180° - \theta_2) = -\cos\theta_2$. Al-Kashi donne :
+**Étape 3, l'angle du coude.** Dans le triangle $O$, coude, $C$, l'angle au coude vaut $180° - \theta_2$, et $\cos(180° - \theta_2) = -\cos\theta_2$. Le signe du dernier terme d'Al-Kashi change donc :
 
 $$OC^2 = 300^2 + 200^2 + 2 \times 300 \times 200 \cos\theta_2$$
 
@@ -816,9 +1039,9 @@ $$\cos\theta_2 = \frac{170\,000 - 90\,000 - 40\,000}{120\,000} = \frac{1}{3}$$
 
 D'où $\theta_2 \approx 70{,}5°$ ou $\theta_2 \approx -70{,}5°$ : coude d'un côté ou de l'autre de la droite $(OC)$.
 
-**Étape 4, le coude.** Le coude est en $R(\theta_1)(300 \,; 0) = (300\cos\theta_1 \,; 300\sin\theta_1)$. Pour $\theta_1 \approx -13{,}2°$, sa cote $y = 300\sin(-13{,}2°) \approx -68{,}4$ est négative. Pour $\theta_1 \approx 41{,}3°$, on trouve $(225{,}5 \,; 197{,}8)$, avec $y > 0$.
+**Étape 4, le coude.** Le coude est en $R(\theta_1)(300 \,; 0) = (300\cos\theta_1 \,; 300\sin\theta_1)$. Pour $\theta_1 \approx -13{,}2°$, son ordonnée $y = 300\sin(-13{,}2°)$ est négative, environ $-68{,}4$ avec l'angle non arrondi. Pour $\theta_1 \approx 41{,}3°$, on trouve $(225{,}5 \,; 197{,}8)$, avec $y > 0$.
 
-**Conclusion.** Deux configurations amènent la pince en $C$ ; seule celle avec $\theta_1 \approx 41{,}3°$ et $\theta_2 \approx -70{,}5°$ garde le coude hors du convoyeur.
+**Conclusion.** Deux positions du bras amènent la pince en $C$. Seule celle avec $\theta_1 \approx 41{,}3°$ et $\theta_2 \approx -70{,}5°$ garde le coude hors du convoyeur.
 
 :::
 
@@ -833,7 +1056,8 @@ TARGET = (400, 100)
 def rotate(angle_degrees, point):
     """Image of a point by the rotation of given angle around the origin."""
     a = radians(angle_degrees)
-    return (cos(a) * point[0] - sin(a) * point[1], sin(a) * point[0] + cos(a) * point[1])
+    x, y = point
+    return (cos(a) * x - sin(a) * y, sin(a) * x + cos(a) * y)
 
 
 def tip(theta_1, theta_2):
@@ -859,11 +1083,12 @@ cos_elbow = (distance**2 - ARM**2 - FOREARM**2) / (2 * ARM * FOREARM)
 elbow_angle = degrees(acos(cos_elbow))
 direction = degrees(atan2(TARGET[1], TARGET[0]))
 for theta_2 in (elbow_angle, -elbow_angle):
-    offset = degrees(atan2(FOREARM * sin(radians(theta_2)), ARM + FOREARM * cos(radians(theta_2))))
-    theta_1 = direction - offset
+    along, across = rotate(theta_2, (FOREARM, 0))
+    theta_1 = direction - degrees(atan2(across, ARM + along))
     elbow, gripper = tip(theta_1, theta_2)
-    verdict = "convoyeur touché" if elbow[1] < 0 else "retenue"
-    print(f"θ1 = {num(theta_1)}°, θ2 = {num(theta_2)}° : coude ({fr(elbow)}), pince ({fr(gripper)}) -> {verdict}")
+    verdict = "convoyeur touché" if elbow[1] < 0 else "à garder"
+    print(f"θ1 = {num(theta_1)}°, θ2 = {num(theta_2)}° : {verdict}")
+    print(f"  coude ({fr(elbow)}), pince ({fr(gripper)})")
 ```
 
 ![Exercice 7, résultats à l'échelle : OC ≈ 412,3 mm, cos θ2 = 1/3 donc θ2 ≈ ± 70,5° ; coude en (292,1 ; −68,4) pour θ1 ≈ −13,2° (dans le convoyeur, rejeté) ou en (225,5 ; 197,8) pour θ1 ≈ 41,3°, θ2 ≈ −70,5° (retenu)](img/mat-scara-graphe.svg)
@@ -872,25 +1097,45 @@ for theta_2 in (elbow_angle, -elbow_angle):
 
 - **Deux coudes.** Les deux bras brisés atteignent la même cible $C$, symétriques par rapport à la droite $(OC)$ en pointillés.
 - **Convoyeur.** Le coude rouge plonge dans la zone orange ; le coude vert reste au-dessus.
-- **Interprétation.** Le calcul donne toujours deux solutions : c'est l'atelier, ici le convoyeur, qui choisit.
+- **Interprétation.** Le calcul donne deux solutions. C'est le convoyeur qui décide laquelle garder.
 
-**Décision : on programme la configuration θ1 ≈ 41,3° et θ2 ≈ −70,5°, coude en (225,5 ; 197,8), et on bloque par logiciel toute position du coude sous y = 0.**
+**Décision : on programme θ1 ≈ 41,3° et θ2 ≈ −70,5°, et on interdit dans le programme toute position du coude au-dessus du convoyeur.**
 
 # Ce qu'il faut retenir
 
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Une matrice a pour première colonne $(2 \,; 1)$ et pour seconde colonne $(0 \,; 3)$. Quelle est l'image du vecteur $(4 \,; 1)$ ?
+2. Où arrive le point $(3 \,; 2)$ après une rotation de 90° autour de l'origine ?
+3. Une matrice a pour colonnes $(0{,}6 \,; 0{,}8)$ et $(0{,}8 \,; -0{,}6)$. Est-ce une rotation ou un miroir ?
+4. On passe un vecteur dans un miroir $S$, puis on le tourne avec $R$. Quel produit écrit-on, $R \times S$ ou $S \times R$ ?
+5. Cette question vient du cours sur la géométrie dans l'espace. Quelle est la distance entre $A(1 \,; 0 \,; 2)$ et $B(3 \,; 3 \,; 8)$ ?
+
+**Solution**
+
+1. **(8 ; 7).** 4 fois la première colonne donne (8 ; 4), et on ajoute (0 ; 3). À revoir : [Lire une matrice dans ses colonnes](#lire-une-matrice-dans-ses-colonnes).
+2. **(−2 ; 3).** Le cosinus de 90° est nul et le sinus vaut 1. À revoir : [La matrice de rotation](#la-matrice-de-rotation).
+3. **Un miroir.** Les colonnes ont une longueur de 1 et sont perpendiculaires, mais le déterminant vaut −0,36 moins 0,64, soit −1. À revoir : [Exercice 3](#exercice-3-rotation-miroir-ou-deformation).
+4. **R × S.** Le miroir agit en premier, il s'écrit donc à droite. À revoir : [Enchaîner deux transformations](#enchainer-deux-transformations).
+5. **7.** Les écarts sont 2, 3 et 6 : 4 plus 9 plus 36 font 49. À revoir : [Géométrie dans l'espace](geometrie-espace.md).
+
+## L'essentiel
+
 - Appliquer une matrice, c'est multiplier ; ses colonnes sont les images de $\vec{e}_1$ et $\vec{e}_2$ :
   - $\boldsymbol{\begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} a\,x + b\,y \\ c\,x + d\,y \end{pmatrix}}$
-  - $\boldsymbol{\det = a\,d - b\,c}$ (facteur des aires)
+- Le déterminant donne le facteur des aires :
+  - $\boldsymbol{\det = a\,d - b\,c}$
 - La rotation tourne sans déformer :
   - $\boldsymbol{R(\theta) = \begin{pmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{pmatrix}}$
   - $\boldsymbol{R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2)}$
 - Enchaîner, c'est multiplier, de droite à gauche :
-  - $\boldsymbol{B\,(A\,\vec{v}) = (B \times A)\,\vec{v}}$, et $\boldsymbol{A \times B \neq B \times A}$
-- Rotation : colonnes de longueur 1 et perpendiculaires ; un miroir change le signe du déterminant :
-  - $\boldsymbol{\det R = 1 \text{ (rotation)}}$
-  - $\boldsymbol{\det M = -1 \text{ (miroir)}}$
+  - $\boldsymbol{B\,(A\,\vec{v}) = (B \times A)\,\vec{v}}$
+- En général, l'ordre compte : $A \times B$ et $B \times A$ ne sont pas la même matrice.
+- Une rotation et un miroir ont des colonnes de longueur 1 et perpendiculaires. Le déterminant les distingue : 1 pour une rotation, −1 pour un miroir.
+- À quoi cela sert : tourner une image, lire un point dans un autre repère, piloter un robot.
 - Image mentale : les flèches $\vec{e}_1$, $\vec{e}_2$ et leurs images.
-- En GMP : repère pièce et repère machine, axes rotatifs, chaînes de robots.
 
 # Récapitulatif / antisèche
 
@@ -899,7 +1144,7 @@ for theta_2 in (elbow_angle, -elbow_angle):
 | Appliquer une transformation | produit matrice × vecteur | Les formules |
 | Savoir ce que fait une matrice | lire ses colonnes, calculer $\det$ | Exercice 3 |
 | Tourner un vecteur | $R(\theta)$ | Les formules, Exercice 1 |
-| Passer du repère pièce au repère machine | cotes machine $= R \times$ cotes pièce | Exemple travaillé |
+| Passer du repère de la pièce à celui de la machine | multiplier par $R$ | Exemple travaillé |
 | Enchaîner des rotations | $R(\theta_1)\,R(\theta_2) = R(\theta_1 + \theta_2)$ | Exercice 2 |
 | Répéter une rotation | puissances $R(\theta)^n = R(n\theta)$ | Exercice 4 |
 | Retrouver la commande d'une cible | $A^{-1}$, si $\det A \neq 0$ | Exercice 5 |
@@ -909,6 +1154,14 @@ for theta_2 in (elbow_angle, -elbow_angle):
 
 # Ressources et liens
 
+## Sources du cours
+
+- [*Matrices et applications linéaires*, Exo7, d'après un cours de Sophie Chemla, réécrit par Arnaud Bodin](https://exo7.emath.fr/cours/ch_matlin.pdf) : matrice de rotation, produit de matrices.
+- [*Déterminants*, Exo7, d'après des cours de Sophie Chemla et d'Eva Bayer-Fluckiger, réécrits par Arnaud Bodin et Niels Borne](https://exo7.emath.fr/cours/ch_determinants.pdf) : lien entre l'aire et le déterminant. Exo7 est un site de cours écrits par des professeurs d'université.
+
+## Vidéos et liens
+
+- [Vidéo — Exo7 : Matrices et applications linéaires, partie 3, matrice d'une application linéaire](https://www.youtube.com/watch?v=QpwkRmrMWgc)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Résoudre un système à l'aide des matrices](https://youtu.be/vhmGn_x7UZ4)
 - [YouTube — matrices, terminale maths expertes](https://www.youtube.com/results?search_query=matrices+terminale+maths+expertes+cours)
 - [YouTube — matrice de rotation](https://www.youtube.com/results?search_query=matrice+de+rotation+2D+cours)

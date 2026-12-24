@@ -5,13 +5,28 @@ niveau: intermediaire
 classe: Première
 filiere: [lycée]
 tags: [premiere, produit scalaire, projection, orthogonalité, Al-Kashi, travail, effort]
+metiers: [Conception mécanique et calcul, Automatisme, Méthodes]
 ordre: 4
-resume: Le produit scalaire mesure combien d'un vecteur agit dans la direction d'un autre. Il donne la composante utile d'un effort, le travail d'une force, l'angle entre deux directions, le test de perpendicularité, et la loi d'Al-Kashi qui généralise Pythagore.
+resume: Quand on pousse un objet de biais, une partie seulement de la poussée le fait avancer. Le produit scalaire calcule cette partie. Il sert aussi à trouver un angle, à vérifier un angle droit et à étendre le théorème de Pythagore à tous les triangles.
 ---
 
 > **Fil rouge 2 (géométrie & vecteurs)** · **Vient de** : [repères et vecteurs](reperes-vecteurs.md) · [Pythagore](pythagore-controle-equerre.md) · [trigonométrie du triangle rectangle](../fil-3-trigonometrie/trigonometrie-triangle.md) (fil 3) · **Sert à** : [géométrie dans l'espace](geometrie-espace.md) (plans, vecteurs normaux), [matrices et rotations](matrices-rotations.md), [torseurs et statique](torseurs-statique.md)
 
 > **Programme officiel** · Programme de spécialité mathématiques de première générale (BO n° 14 du 2 avril 2026) · géométrie : produit scalaire (définition par le projeté orthogonal, expression avec le cosinus, expression dans une base orthonormée), orthogonalité, formule d'Al-Kashi, applications au calcul d'angles et de longueurs
+
+**À la fin de ce cours, vous saurez :**
+
+- calculer un produit scalaire et le travail d'une force (exercice 1) ;
+- trouver un angle, vérifier un angle droit (exercices 2 et 7) ;
+- utiliser la loi d'Al-Kashi dans n'importe quel triangle (exercices 3 et 4) ;
+- calculer la distance d'un point à une droite (exercice 5) ;
+- séparer une force en deux parties perpendiculaires (exercice 6).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
@@ -120,7 +135,7 @@ En Première, on démontre la réciproque : un produit scalaire nul entre vecteu
 :::
 
 ::: niveau Première
-Si $\vec{u}$ et $\vec{v}$ sont perpendiculaires, l'ombre est nulle : $\vec{u} \cdot \vec{v} = 0$. Réciproquement, un produit scalaire nul (entre vecteurs non nuls) prouve un angle droit. C'est le test d'orthogonalité le plus rapide qui soit : deux multiplications et une addition.
+Si $\vec{u}$ et $\vec{v}$ sont perpendiculaires, l'ombre est nulle : $\vec{u} \cdot \vec{v} = 0$. Réciproquement, un produit scalaire nul (entre vecteurs non nuls) prouve un angle droit. Pour vérifier un angle droit, il suffit donc de deux multiplications et d'une addition.
 :::
 
 ::: facile
@@ -146,7 +161,7 @@ Dans un triangle quelconque, le carré du troisième côté n'est plus égal à 
 
 $$BC^2 - (AB^2 + AC^2) = 100 - 85 = 15$$
 
-La **loi d'Al-Kashi**, vue en Première, donne cet écart pour tous les triangles à partir des longueurs $AB$, $AC$ et de l'angle en $A$ ; il est positif ici car l'angle en $A$ est obtus. Quand l'angle est droit, l'écart est nul : on retrouve [Pythagore](pythagore-controle-equerre.md).
+La **loi d'Al-Kashi**, vue en Première, calcule cet écart avec les longueurs $AB$, $AC$ et l'angle en $A$. Il est positif ici, car l'angle en $A$ est obtus. Quand l'angle est droit, l'écart est nul : on retrouve [Pythagore](pythagore-controle-equerre.md).
 :::
 
 ::: niveau Première
@@ -163,7 +178,10 @@ flowchart TB
     P --> K["Al-Kashi :<br/>Pythagore corrigé"]
 ```
 
-> **À retenir** : le produit scalaire est un **nombre** qui mesure l'effet de $\vec{u}$ dans la direction de $\vec{v}$. Perpendiculaire, effet nul : $\vec{u} \cdot \vec{v} = 0$.
+> **À retenir** :
+>
+> - **Produit scalaire.** C'est un **nombre** : l'ombre de $\vec{u}$ sur $\vec{v}$, multipliée par la longueur de $\vec{v}$.
+> - **Vecteurs perpendiculaires.** L'ombre est nulle, donc $\vec{u} \cdot \vec{v} = 0$.
 
 ::: facile
 Pythagore marche avec un angle droit.
@@ -184,6 +202,58 @@ On en tire l'angle :
 
 $$\cos\theta = \frac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert \, \lVert\vec{v}\rVert}$$
 
+- $\lVert\vec{u}\rVert$ et $\lVert\vec{v}\rVert$ : les longueurs des deux vecteurs ;
+- $\theta$ (lettre grecque « thêta ») : l'angle entre eux, de 0° à 180° ;
+- $(x \,; y)$ et $(x' \,; y')$ : leurs coordonnées dans un repère orthonormé.
+
+Par exemple, pour $(2 \,; 1)$ et $(4 \,; 3)$, le produit scalaire vaut $2 \times 4 + 1 \times 3 = 11$.
+
+::: demonstration Les deux calculs donnent le même nombre
+
+**Données.** Deux vecteurs non nuls $\vec{u}(x \,; y)$ et $\vec{v}(x' \,; y')$ dans un repère orthonormé, séparés d'un angle $\theta$.
+
+**On cherche.** À montrer que $x\,x' + y\,y' = \lVert\vec{u}\rVert \, \lVert\vec{v}\rVert \cos\theta$.
+
+**Raisonnement.** Démonstration directe : on dessine les deux vecteurs à partir d'un même point $A$, avec $\vec{u} = \vec{AB}$ et $\vec{v} = \vec{AC}$, puis on calcule $BC^2$ de deux façons.
+
+**Étape 1, avec l'angle.** La hauteur issue de $B$ coupe la droite $(AC)$ en $H$. Le cours sur [Pythagore](pythagore-controle-equerre.md) a démontré, dans la preuve de la réciproque :
+
+- pour un angle aigu en $A$, $BC^2 = AB^2 + AC^2 - 2 \times AC \times AH$ ;
+- pour un angle obtus en $A$, $BC^2 = AB^2 + AC^2 + 2 \times AC \times AH$.
+
+Dans le triangle rectangle $AHB$, $AH = AB\cos\theta$ si l'angle est aigu, et $AH = -AB\cos\theta$ s'il est obtus, car le cosinus est alors négatif. Les deux cas donnent la même formule :
+
+$$BC^2 = AB^2 + AC^2 - 2 \times AB \times AC \cos\theta$$
+
+Elle reste vraie pour un angle droit : le cosinus est nul, et c'est le théorème de Pythagore. Elle l'est aussi à 0° et à 180°, où les trois points sont alignés.
+
+**Étape 2, avec les coordonnées.** Le vecteur $\vec{BC}$ a pour coordonnées $(x' - x \,;\, y' - y)$.
+
+:::: calcul Développer le carré de la longueur
+- [3] On applique la formule de la longueur :
+
+  $$BC^2 = (x' - x)^2 + (y' - y)^2$$
+
+- [4] On développe les deux carrés et on regroupe :
+
+  $$BC^2 = (x^2 + y^2) + (x'^2 + y'^2) - 2\,(x\,x' + y\,y')$$
+
+- [1] On reconnaît les carrés des deux longueurs :
+
+  $$BC^2 = AB^2 + AC^2 - 2\,(x\,x' + y\,y')$$
+
+::::
+
+**Étape 3, comparer.** Les deux expressions de $BC^2$ ne diffèrent que par leur dernier terme. Ces derniers termes sont donc égaux :
+
+$$x\,x' + y\,y' = AB \times AC \cos\theta$$
+
+**Conclusion.** Comme $AB = \lVert\vec{u}\rVert$ et $AC = \lVert\vec{v}\rVert$, les deux calculs donnent le même nombre.
+
+**Source.** [Jean-Philippe Préaux, *Géométrie du plan et de l'espace*, cours de classe préparatoire, site d'Aix-Marseille Université, partie « Produit scalaire »](https://www.i2m.univ-amu.fr/perso/jean-philippe.preaux/PDFbcpst/Beamer_Geometrie_VS.pdf) pour les deux expressions.
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Sur le dessin, $\vec{u} = (3 \,; 4)$ et $\vec{v} = (5 \,; 0)$.
@@ -198,7 +268,37 @@ $$\cos\theta = \frac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert \, \lVert\vec{v}
 
 ## Le signe du produit scalaire
 
-$$\vec{u} \perp \vec{v} \iff \vec{u} \cdot \vec{v} = 0$$
+Pour deux vecteurs non nuls, le signe du produit scalaire donne la sorte d'angle :
+
+- si $\vec{u} \cdot \vec{v} > 0$, l'angle est **aigu** ;
+- si $\vec{u} \cdot \vec{v} = 0$, l'angle est **droit** : les vecteurs sont **orthogonaux**, ce que l'on note $\vec{u} \perp \vec{v}$ ;
+- si $\vec{u} \cdot \vec{v} < 0$, l'angle est **obtus**.
+
+Par exemple, $(1 \,; 4)$ et $(8 \,; -2)$ sont orthogonaux, car $1 \times 8 + 4 \times (-2) = 0$.
+
+::: demonstration Le signe et l'angle
+
+**Données.** Deux vecteurs non nuls $\vec{u}$ et $\vec{v}$, séparés d'un angle $\theta$ compris entre 0° et 180°.
+
+**On cherche.** Le lien entre le signe de $\vec{u} \cdot \vec{v}$ et l'angle.
+
+**Raisonnement.** Raisonnement par disjonction de cas : on regarde le signe de chaque facteur du produit.
+
+:::: calcul Le signe de chaque facteur
+- [3] On écrit le produit scalaire avec l'angle :
+
+  $$\vec{u} \cdot \vec{v} = \lVert\vec{u}\rVert \, \lVert\vec{v}\rVert \cos\theta$$
+
+- [4] Les deux longueurs sont strictement positives. Le produit scalaire a donc le signe du cosinus.
+- [1] Entre 0° et 180°, le cosinus est positif pour un angle aigu, nul pour un angle droit et négatif pour un angle obtus.
+
+::::
+
+**Conclusion.** Le produit scalaire est positif, nul ou négatif selon que l'angle est aigu, droit ou obtus. En particulier, un produit scalaire nul prouve un angle droit.
+
+**Source.** [Jean-Philippe Préaux, *Géométrie du plan et de l'espace*, cours de classe préparatoire, site d'Aix-Marseille Université, partie « Produit scalaire »](https://www.i2m.univ-amu.fr/perso/jean-philippe.preaux/PDFbcpst/Beamer_Geometrie_VS.pdf) pour le cas orthogonal.
+
+:::
 
 **Ce que cela représente.**
 
@@ -215,6 +315,44 @@ Dans un triangle $ABC$, avec l'angle $\widehat{A}$ :
 
 $$BC^2 = AB^2 + AC^2 - 2\,AB \times AC \cos\widehat{A}$$
 
+- $AB$ et $AC$ : les deux côtés qui partent de $A$ ;
+- $BC$ : le côté en face de l'angle $\widehat{A}$.
+
+Par exemple, avec $AB = 5$, $AC = 8$ et $\widehat{A} = 60°$, $BC^2 = 25 + 64 - 40 = 49$, donc $BC = 7$.
+
+::: demonstration La loi d'Al-Kashi avec le produit scalaire
+
+**Données.** Un triangle $ABC$.
+
+**On cherche.** À exprimer $BC$ avec $AB$, $AC$ et l'angle $\widehat{A}$.
+
+**Raisonnement.** Démonstration directe : on écrit $\vec{BC}$ avec la relation de Chasles, puis on calcule le produit scalaire de ce vecteur par lui-même.
+
+**Étape 1, une longueur au carré.** Un vecteur fait un angle nul avec lui-même. Son produit scalaire par lui-même est donc le carré de sa longueur : $\vec{BC} \cdot \vec{BC} = BC^2$.
+
+**Étape 2, développer.** La relation de Chasles donne $\vec{BC} = \vec{AC} - \vec{AB}$. Avec les coordonnées, on vérifie que le produit scalaire se développe comme un produit de nombres.
+
+:::: calcul Développer le produit scalaire
+- [3] On remplace $\vec{BC}$ :
+
+  $$BC^2 = (\vec{AC} - \vec{AB}) \cdot (\vec{AC} - \vec{AB})$$
+
+- [4] On développe :
+
+  $$BC^2 = AC^2 + AB^2 - 2\,\vec{AB} \cdot \vec{AC}$$
+
+- [1] On écrit le produit scalaire avec l'angle :
+
+  $$BC^2 = AB^2 + AC^2 - 2\,AB \times AC \cos\widehat{A}$$
+
+::::
+
+**Conclusion.** C'est la loi d'Al-Kashi. Si l'angle en $A$ est droit, le dernier terme est nul et on retrouve le théorème de Pythagore.
+
+**Source.** [Ministère de l'Éducation nationale, *Programme de spécialité de mathématiques de première générale*](https://eduscol.education.gouv.fr/sites/default/files/document/spe632annexe1063168pdf-84156.pdf), qui demande cette démonstration.
+
+:::
+
 **Ce que cela représente.**
 
 - **Données.** Sur le dessin, $AB = 6$, $AC = 7$ et $BC = 10$.
@@ -223,44 +361,46 @@ $$BC^2 = AB^2 + AC^2 - 2\,AB \times AC \cos\widehat{A}$$
 
   $$\cos\widehat{A} = -\frac{15}{84} \approx -0{,}179$$
 
-- **Interprétation.** Le cosinus est négatif : l'angle est obtus. C'est l'angle annoncé dans le chapitre [Pythagore](pythagore-controle-equerre.md) pour le triangle 6-7-10.
+- **Interprétation.** Le cosinus est négatif : l'angle est obtus. C'est l'angle annoncé dans le cours sur [Pythagore](pythagore-controle-equerre.md) pour le triangle 6-7-10.
 
 ![Le triangle 6-7-10 : angle en A ≈ 100,3° ; à côté, les aires 36 + 49 = 85 et le carré de 100 ; l'écart de 15 est le terme de correction d'Al-Kashi](img/ps-alkashi.svg)
 
-| Symbole | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
 | $\vec{u} \cdot \vec{v}$ | effet de $\vec{u}$ dans la direction de $\vec{v}$ | travail d'une force : $W = \vec{F} \cdot \vec{d}$ |
-| $\cos\theta$ | facteur d'utilité (1 = tout, 0 = rien, négatif = contre) | inclinaison d'un vérin par rapport au rail |
+| $\cos\theta$ | part utile (1 = tout, 0 = rien, négatif = contre) | inclinaison d'un vérin par rapport au rail |
 | $x\,x' + y\,y'$ | calcul en coordonnées | calcul direct au tableur |
-| $\vec{u} \cdot \vec{v} = 0$ | test d'orthogonalité | vérifier un plan d'appui, une perpendicularité |
+| $\vec{u} \cdot \vec{v} = 0$ | vecteurs perpendiculaires | contrôler un angle droit |
 | $-2\,AB \times AC\cos\widehat{A}$ | correction d'Al-Kashi | angle d'un triangle connu par ses trois côtés |
 
 # Le lien dans le fil rouge
 
 ```mermaid
 flowchart TB
-    V["Vecteurs :<br/>ajouter des flèches"] --> P["Produit scalaire :<br/>mesurer leur interaction"]
+    V["Vecteurs :<br/>ajouter des flèches"] --> P["Produit scalaire :<br/>les comparer"]
     T["Trigonométrie<br/>(fil 3) : cos θ"] --> P
     P --> E["Espace : plans,<br/>vecteurs normaux"]
     P --> W["Travail W = F · d<br/>(énergie, fil 1)"]
-    E --> R["Torseurs, RDM<br/>(BUT)"]
+    E --> R["Torseurs<br/>(BUT)"]
 ```
 
-Le chapitre [repères et vecteurs](reperes-vecteurs.md) savait **additionner** des flèches ; le produit scalaire sait **mesurer** leur interaction. C'est le premier produit qui transforme deux vecteurs en un nombre. Il relie le fil 2 au fil 3 (le $\cos\theta$ vient du triangle rectangle) et au fil 1 (le travail d'une force est une énergie).
+En seconde, avec les [repères et vecteurs](reperes-vecteurs.md), on **additionne** des flèches. En première, on les **multiplie**, et le résultat est un nombre.
 
-Dans l'[espace](geometrie-espace.md), il donne les équations de plans par leur vecteur normal ; dans les [torseurs](torseurs-statique.md), il sert à projeter les efforts sur les axes.
+Ce produit relie plusieurs fils. Le cosinus vient du [triangle rectangle](../fil-3-trigonometrie/trigonometrie-triangle.md), au fil 3. Le travail d'une force est une énergie, comme dans le fil 1.
+
+La [géométrie dans l'espace](geometrie-espace.md) s'en sert pour écrire l'équation d'un plan. Les [torseurs](torseurs-statique.md) s'en servent pour trouver la partie d'une force qui suit un axe.
 
 # Exemple travaillé
 
-**Un vérin pousse un plateau avec la force $\vec{F} = (400 \,; 300)$ N. Le plateau glisse sur un rail horizontal et se déplace de $\vec{d} = (1{,}5 \,; 0)$ m. Quel est le travail de la force ?**
+**Pousser un plateau de biais.** Un vérin, un cylindre qui pousse, exerce la force $\vec{F} = (400 \,; 300)$, en newtons. Le plateau glisse sur un rail horizontal et se déplace de $\vec{d} = (1{,}5 \,; 0)$, en mètres. Quel est le **travail** de la force, c'est-à-dire l'énergie qu'elle apporte, en joules (J) ?
 
 **Étape 1, le produit scalaire en coordonnées.**
 
 $$W = \vec{F} \cdot \vec{d} = 400 \times 1{,}5 + 300 \times 0 = 600 \text{ J}$$
 
-**Étape 2, lire le résultat.** Seule la composante horizontale de $\vec{F}$ (400 N) travaille. La composante verticale (300 N) est perpendiculaire au déplacement : elle ne produit aucun travail, elle plaque seulement le plateau sur son rail.
+**Étape 2, lire le résultat.** Seule la partie horizontale de $\vec{F}$ (400 N) travaille. La partie verticale (300 N) est perpendiculaire au déplacement : elle n'apporte aucune énergie.
 
-**Étape 3, l'angle et le rendement de la poussée.** La force mesure $\lVert\vec{F}\rVert = \sqrt{400^2 + 300^2} = 500$ N.
+**Étape 3, l'angle et la part utile.** La force mesure $\lVert\vec{F}\rVert = \sqrt{400^2 + 300^2} = 500$ N.
 
 $$\cos\theta = \frac{600}{500 \times 1{,}5} = 0{,}8 \qquad \theta \approx 36{,}9°$$
 
@@ -276,11 +416,35 @@ Le vérin n'utilise que 80 % de sa poussée pour faire avancer le plateau.
 
 # Pièges classiques
 
-> **Piège classique** : oublier le $\cos\theta$. Le produit $\lVert\vec{u}\rVert \times \lVert\vec{v}\rVert$ n'est pas le produit scalaire, c'est sa valeur **maximale**, atteinte seulement si les vecteurs sont dans le même sens. Le facteur $\cos\theta$ est tout l'intérêt physique de l'outil.
+> **Piège classique** : oublier le cosinus.
+>
+> - **Copie fautive.** « La force vaut 500 N et le déplacement 1,5 m, donc $W = 500 \times 1{,}5 = 750$ J. »
+> - **Diagnostic.** Ce calcul n'est juste que si la force suit exactement le déplacement.
+> - **Correction.** Avec un angle dont le cosinus vaut 0,8 : $W = 500 \times 1{,}5 \times 0{,}8 = 600$ J.
 
-> **Piège n°2** : croire que le produit scalaire est un vecteur. C'est un **nombre**, positif, nul ou négatif. Négatif veut dire angle obtus : une force qui freine un mouvement a un travail négatif.
+> **Piège n°2** : donner un vecteur comme résultat.
+>
+> - **Copie fautive.** « $(3 \,; 4) \cdot (5 \,; 2) = (15 \,; 8)$. »
+> - **Diagnostic.** Le produit scalaire est un nombre. Il manque l'addition.
+> - **Correction.** $3 \times 5 + 4 \times 2 = 23$.
 
-> **Piège n°3** : appliquer Pythagore à un triangle qui n'est pas rectangle. Dans un triangle quelconque, il faut le terme de correction d'Al-Kashi, $-2\,AB \times AC\cos\widehat{A}$. Il n'est nul que si l'angle est droit.
+> **Piège n°3** : appliquer Pythagore à un triangle qui n'est pas rectangle.
+>
+> - **Copie fautive.** « $AB = 5$, $AC = 8$ et $\widehat{A} = 60°$, donc $BC^2 = 25 + 64 = 89$. »
+> - **Diagnostic.** L'angle en $A$ n'est pas droit : il manque le dernier terme d'Al-Kashi.
+> - **Correction.** $BC^2 = 89 - 2 \times 5 \times 8 \times 0{,}5 = 49$, donc $BC = 7$.
+
+> **Piège n°4** : confondre les deux tests en coordonnées.
+>
+> - **Copie fautive.** « $2 \times 6 - 4 \times 3 = 0$, donc $(2 \,; 4)$ et $(3 \,; 6)$ sont perpendiculaires. »
+> - **Diagnostic.** C'est le déterminant $x\,y' - y\,x'$, qui teste si les vecteurs ont la même direction.
+> - **Correction.** Pour l'angle droit, on calcule $x\,x' + y\,y'$. Ici, $2 \times 3 + 4 \times 6 = 30$ : ils ne sont pas perpendiculaires.
+
+> **Piège n°5** : effacer le signe moins du cosinus.
+>
+> - **Copie fautive.** « $\cos\widehat{A} = -0{,}5$. Un angle est positif, donc je prends 0,5 et $\widehat{A} = 60°$. »
+> - **Diagnostic.** Un cosinus négatif est normal : il annonce un angle obtus.
+> - **Correction.** On garde $-0{,}5$ : la calculatrice donne $\widehat{A} = 120°$.
 
 # Exercices corrigés
 
@@ -290,10 +454,10 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Difficulté : 1/5**
 
-Un opérateur pousse un chariot avec la force $\vec{F} = (120 \,; -50)$, en newtons, dirigée un peu vers le bas. Le chariot avance de $\vec{d} = (4 \,; 0)$, en mètres.
+Vous poussez un chariot avec la force $\vec{F} = (120 \,; -50)$, en newtons, dirigée un peu vers le bas. Le chariot avance de $\vec{d} = (4 \,; 0)$, en mètres.
 
-1. Calculer le travail $W = \vec{F} \cdot \vec{d}$.
-2. La composante verticale de la force travaille-t-elle ?
+1. Calculer le travail $W = \vec{F} \cdot \vec{d}$, en joules.
+2. La partie verticale de la force, sa **composante verticale**, travaille-t-elle ?
 
 **Solution**
 
@@ -308,9 +472,13 @@ Un opérateur pousse un chariot avec la force $\vec{F} = (120 \,; -50)$, en newt
 
 **Raisonnement.** Démonstration directe : on applique l'expression du produit scalaire en coordonnées.
 
-**Étape 1.** Le travail est le produit scalaire de la force et du déplacement :
+**Étape 1.** Le travail est le produit scalaire de la force $(F_x \,; F_y)$ et du déplacement $(d_x \,; d_y)$ :
 
-$$W = \vec{F} \cdot \vec{d} = 120 \times 4 + (-50) \times 0 = 480$$
+$$W = \vec{F} \cdot \vec{d} = F_x\,d_x + F_y\,d_y$$
+
+On remplace :
+
+$$W = 120 \times 4 + (-50) \times 0 = 480$$
 
 **Étape 2.** La composante verticale est $(0 \,; -50)$. Son produit scalaire avec $\vec{d}$ vaut $0 \times 4 + (-50) \times 0 = 0$ : elle est orthogonale au déplacement.
 
@@ -365,29 +533,32 @@ print(f"travail de la composante verticale : {vertical_work} J")
 
 **Données.** $\vec{u}(1 \,; 2)$, $\vec{v}(3 \,; 1)$, $\vec{a}(2 \,; 5)$, $\vec{b}(5 \,; -2)$ dans une base orthonormée.
 
-**Raisonnement.** Démonstration directe : le produit scalaire en coordonnées et les normes donnent le cosinus de l'angle ; un produit scalaire nul prouve l'orthogonalité.
+**On cherche.** L'angle entre $\vec{u}$ et $\vec{v}$, puis si $\vec{a}$ et $\vec{b}$ sont perpendiculaires.
 
-On calcule le produit scalaire avec les coordonnées :
+**Raisonnement.** Démonstration directe : le produit scalaire en coordonnées et les normes donnent le cosinus de l'angle ; un produit scalaire nul prouve l'angle droit.
 
-$$\vec{u} \cdot \vec{v} = 1 \times 3 + 2 \times 1 = 5$$
+:::: calcul L'angle entre les deux vecteurs
+- [3] Le cosinus est le produit scalaire divisé par le produit des longueurs :
 
-On calcule les normes :
+  $$\cos\theta = \frac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert \, \lVert\vec{v}\rVert} = \frac{x\,x' + y\,y'}{\sqrt{x^2 + y^2}\,\sqrt{x'^2 + y'^2}}$$
 
-$$\lVert\vec{u}\rVert = \sqrt{1^2 + 2^2} = \sqrt{5} \qquad \lVert\vec{v}\rVert = \sqrt{3^2 + 1^2} = \sqrt{10}$$
+- [4] On remplace par les coordonnées :
 
-On divise le produit scalaire par le produit des normes :
+  $$\cos\theta = \frac{1 \times 3 + 2 \times 1}{\sqrt{1 + 4}\,\sqrt{9 + 1}} = \frac{5}{\sqrt{5}\,\sqrt{10}}$$
 
-$$\cos\theta = \frac{5}{\sqrt{5}\,\sqrt{10}} = \frac{5}{\sqrt{50}}$$
+- [4] Comme $\sqrt{5} \times \sqrt{10} = \sqrt{50} = 5\sqrt{2}$, on simplifie par 5 :
 
-Comme $\sqrt{50} = 5\sqrt{2}$, on simplifie par 5 :
+  $$\cos\theta = \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2}$$
 
-$$\cos\theta = \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2}$$
+- [1] C'est le cosinus de 45°, donc $\theta = 45°$.
+
+::::
 
 Pour $\vec{a}$ et $\vec{b}$, on calcule le produit scalaire :
 
 $$\vec{a} \cdot \vec{b} = 2 \times 5 + 5 \times (-2) = 10 - 10 = 0$$
 
-**Conclusion.** $\cos\theta = \frac{\sqrt{2}}{2}$, donc $\theta = 45°$ ; $\vec{a} \cdot \vec{b} = 0$, donc $\vec{a} \perp \vec{b}$.
+**Conclusion.** L'angle entre $\vec{u}$ et $\vec{v}$ vaut 45°. Les vecteurs $\vec{a}$ et $\vec{b}$ sont perpendiculaires, car leur produit scalaire est nul.
 
 :::
 
@@ -409,7 +580,8 @@ norm_v = sqrt(dot(v, v))
 cos_theta = dot_uv / (norm_u * norm_v)
 theta_degrees = degrees(acos(cos_theta))
 
-print(f"cos θ = {cos_theta:.3f} ; θ = {theta_degrees:.0f}° ; a · b = {dot(a, b)}")
+print(f"cos θ = {cos_theta:.3f} ; θ = {theta_degrees:.0f}°".replace(".", ","))
+print(f"a · b = {dot(a, b)}")
 ```
 
 ![1. Les vecteurs u = (1 ; 2) et v = (3 ; 1), séparés de 45°. 2. Les vecteurs a = (2 ; 5) et b = (5 ; −2), à angle droit](img/ps-graphe-ex1.svg)
@@ -418,13 +590,13 @@ print(f"cos θ = {cos_theta:.3f} ; θ = {theta_degrees:.0f}° ; a · b = {dot(a,
 
 - **Panneau 1.** $\vec{u}$ fait $\approx 63{,}4°$ avec l'horizontale, $\vec{v}$ $\approx 18{,}4°$ : l'écart vaut bien 45°.
 - **Panneau 2.** $\vec{b}$ est $\vec{a}$ tourné d'un quart de tour : on échange les coordonnées et on change un signe.
-- **Interprétation.** D'où l'angle droit, et le produit scalaire nul.
+- **Interprétation.** Un quart de tour donne un angle droit : le produit scalaire est nul.
 
 ## Exercice 3 — Angle d'une articulation connue par trois longueurs
 
 **Difficulté : 3/5**
 
-Deux barres de 6 dm et 7 dm sont articulées en $A$. L'écartement entre leurs extrémités libres $B$ et $C$ mesure 10 dm.
+Deux barres de 6 dm et 7 dm pivotent autour d'un même axe, en $A$, comme les branches d'un compas. L'écartement entre leurs extrémités libres $B$ et $C$ mesure 10 dm.
 
 1. Calculer l'angle $\widehat{A}$ de l'articulation.
 2. Quel écartement $BC$ faudrait-il pour que l'angle soit droit ?
@@ -437,7 +609,7 @@ Deux barres de 6 dm et 7 dm sont articulées en $A$. L'écartement entre leurs e
 
    La calculatrice donne $\widehat{A} \approx 100{,}3°$.
 
-   Le cosinus est négatif : l'angle est obtus, comme l'annonçait la comparaison $100 > 85$ du chapitre Pythagore.
+   Le cosinus est négatif : l'angle est obtus. Le cours sur Pythagore l'annonçait en comparant 100 et 85.
 
 2. **Angle droit.** Le terme de correction s'annule :
 
@@ -449,23 +621,26 @@ Deux barres de 6 dm et 7 dm sont articulées en $A$. L'écartement entre leurs e
 
 **Raisonnement.** Démonstration directe : la formule d'Al-Kashi, résolue pour $\cos\widehat{A}$, puis son cas particulier, le théorème de Pythagore.
 
-On écrit la formule d'Al-Kashi dans le triangle $ABC$ :
+:::: calcul L'angle à partir des trois longueurs
+- [3] On écrit la loi d'Al-Kashi dans le triangle $ABC$ :
 
-$$BC^2 = AB^2 + AC^2 - 2\,AB \times AC \cos\widehat{A}$$
+  $$BC^2 = AB^2 + AC^2 - 2\,AB \times AC \cos\widehat{A}$$
 
-On isole le terme en $\cos\widehat{A}$ :
+- [4] On isole le terme qui contient le cosinus :
 
-$$2\,AB \times AC \cos\widehat{A} = AB^2 + AC^2 - BC^2$$
+  $$2\,AB \times AC \cos\widehat{A} = AB^2 + AC^2 - BC^2$$
 
-On divise par $2\,AB \times AC$ :
+- [4] On divise par $2\,AB \times AC$ :
 
-$$\cos\widehat{A} = \frac{AB^2 + AC^2 - BC^2}{2\,AB \times AC}$$
+  $$\cos\widehat{A} = \frac{AB^2 + AC^2 - BC^2}{2\,AB \times AC}$$
 
-On remplace par les longueurs :
+- [1] On remplace par les longueurs :
 
-$$\cos\widehat{A} = \frac{36 + 49 - 100}{2 \times 6 \times 7} = -\frac{15}{84} \approx -0{,}179$$
+  $$\cos\widehat{A} = \frac{36 + 49 - 100}{2 \times 6 \times 7} = -\frac{15}{84} \approx -0{,}179$$
 
-Pour un angle droit, $\cos\widehat{A} = 0$ et la formule devient celle de Pythagore :
+::::
+
+Pour un angle droit, le cosinus est nul et la formule devient celle de Pythagore. On remplace :
 
 $$BC = \sqrt{36 + 49} = \sqrt{85} \approx 9{,}22$$
 
@@ -482,8 +657,8 @@ cos_a = (side_ab**2 + side_ac**2 - side_bc**2) / (2 * side_ab * side_ac)
 angle_a = degrees(acos(cos_a))
 right_angle_bc = sqrt(side_ab**2 + side_ac**2)
 
-print(f"cos A = {cos_a:.3f} ; A = {angle_a:.1f}°")
-print(f"BC pour 90° : {right_angle_bc:.2f} dm")
+print(f"cos A = {cos_a:.3f} ; A = {angle_a:.1f}°".replace(".", ","))
+print(f"BC pour 90° : {right_angle_bc:.2f} dm".replace(".", ","))
 ```
 
 ![L'écartement BC en fonction de l'angle A de l'articulation, de 0° à 180° : BC = √(85 − 84 cos A) ; à 90°, BC ≈ 9,22 dm ; BC = 10 dm correspond à A ≈ 100,3°](img/ps-graphe-ex2.svg)
@@ -498,7 +673,7 @@ print(f"BC pour 90° : {right_angle_bc:.2f} dm")
 
 **Difficulté : 3/5**
 
-Un bras de manipulation a deux segments : le bras $OA = 50$ cm, de l'épaule $O$ au coude $A$, et l'avant-bras $AB = 40$ cm, du coude à la pince $B$.
+Un robot attrape des pièces avec un bras en deux parties. Le bras va de l'épaule $O$ au coude $A$, avec $OA = 50$ cm. L'avant-bras va du coude à la pince $B$, avec $AB = 40$ cm.
 
 1. Le coude est ouvert à $\widehat{OAB} = 120°$. Calculer la distance $OB$ entre l'épaule et la pince.
 2. Quel angle de coude faut-il pour atteindre une cible à 85 cm de l'épaule ?
@@ -516,19 +691,36 @@ Un bras de manipulation a deux segments : le bras $OA = 50$ cm, de l'épaule $O$
 
 **Raisonnement.** Démonstration directe : on applique la loi d'Al-Kashi dans le triangle $OAB$, d'abord pour une longueur, puis pour un angle.
 
-**Étape 1, la distance.** La loi d'Al-Kashi donne, avec $\cos 120° = -0{,}5$ :
+**Étape 1, les formules.** La loi d'Al-Kashi donne la longueur, puis le cosinus :
+
+:::: calcul Isoler le cosinus
+- [3] Dans le triangle $OAB$ :
+
+  $$OB^2 = OA^2 + AB^2 - 2\,OA \times AB \cos\widehat{A}$$
+
+- [4] On passe le terme du cosinus à gauche et $OB^2$ à droite :
+
+  $$2\,OA \times AB \cos\widehat{A} = OA^2 + AB^2 - OB^2$$
+
+- [1] On divise par $2\,OA \times AB$ :
+
+  $$\cos\widehat{A} = \frac{OA^2 + AB^2 - OB^2}{2\,OA \times AB}$$
+
+::::
+
+**Étape 2, la distance.** Le cosinus de 120° vaut $-0{,}5$ :
 
 $$OB^2 = 50^2 + 40^2 - 2 \times 50 \times 40 \times (-0{,}5) = 4\,100 + 2\,000 = 6\,100$$
 
 On en déduit $OB = \sqrt{6\,100} \approx 78{,}1$ cm.
 
-**Étape 2, l'angle.** On isole le cosinus dans la même loi, avec $OB = 85$ :
+**Étape 3, l'angle.** Pour une cible à 85 cm :
 
 $$\cos\widehat{A} = \frac{50^2 + 40^2 - 85^2}{2 \times 50 \times 40} = \frac{4\,100 - 7\,225}{4\,000} = -0{,}781\,25$$
 
-La calculatrice donne $\widehat{A} \approx 141{,}4°$. Le cosinus est bien compris entre $-1$ et $1$ : la cible est atteignable, car $85 < 50 + 40$.
+La calculatrice donne $\widehat{A} \approx 141{,}4°$. Le bras peut atteindre la cible, car 85 cm est plus petit que $50 + 40 = 90$ cm.
 
-**Conclusion.** Coude à 120°, la pince est à environ 78,1 cm de l'épaule ; pour atteindre 85 cm, il faut ouvrir le coude à environ 141,4°.
+**Conclusion.** Avec un coude à 120°, la pince est à environ 78,1 cm de l'épaule. Pour atteindre 85 cm, il faut ouvrir le coude à environ 141,4°.
 
 :::
 
@@ -540,10 +732,13 @@ FOREARM = 40.0       # cm, AB
 ELBOW = 120.0        # degrees
 TARGET = 85.0        # cm
 
-reach = sqrt(ARM ** 2 + FOREARM ** 2 - 2 * ARM * FOREARM * cos(radians(ELBOW)))
+squares = ARM ** 2 + FOREARM ** 2
+double = 2 * ARM * FOREARM
+reach = sqrt(squares - double * cos(radians(ELBOW)))
 print(f"OB = {reach:.1f} cm".replace(".", ","))
-cosine = (ARM ** 2 + FOREARM ** 2 - TARGET ** 2) / (2 * ARM * FOREARM)
-print(f"cos A = {cosine:.5f} ; A = {degrees(acos(cosine)):.1f}°".replace(".", ","))
+cosine = (squares - TARGET ** 2) / double
+print(f"cos A = {cosine:.5f}".replace(".", ","))
+print(f"A = {degrees(acos(cosine)):.1f}°".replace(".", ","))
 ```
 
 ![Exercice 4 : bras à deux segments, épaule O, bras OA = 50 cm, avant-bras AB = 40 cm ; coude à 120° : OB = √6 100 ≈ 78,1 cm ; pour atteindre une cible à 85 cm, le coude s'ouvre à ≈ 141,4° ; portée maximale 90 cm (cercle gris)](img/ps-bras-robot.svg)
@@ -559,9 +754,9 @@ print(f"cos A = {cosine:.5f} ; A = {degrees(acos(cosine)):.1f}°".replace(".", "
 
 **Difficulté : 4/5**
 
-Sur une pièce, une arête rectiligne passe par l'origine $O$ et suit le vecteur unitaire $\vec{e} = (0{,}6 \,; 0{,}8)$. Un trou est centré en $P(50 \,; 20)$, en mm. Le plan impose au moins 25 mm entre le centre du trou et l'arête.
+Le bord d'une pièce, son **arête**, est une droite. Elle passe par l'origine $O$ et suit le vecteur $\vec{e} = (0{,}6 \,; 0{,}8)$. Un trou est centré en $P(50 \,; 20)$, en mm. Le plan impose au moins 25 mm entre le centre du trou et l'arête.
 
-1. Vérifier que $\vec{e}$ est unitaire. Calculer $\vec{OP} \cdot \vec{e}$ : que représente ce nombre ?
+1. Vérifier que $\vec{e}$ est **unitaire**, c'est-à-dire de longueur 1. Calculer $\vec{OP} \cdot \vec{e}$ : que représente ce nombre ?
 2. En déduire le point $H$, projeté orthogonal de $P$ sur l'arête.
 3. Calculer la distance $PH$ de deux façons : par le théorème de Pythagore, puis avec le vecteur $\vec{n} = (0{,}8 \,; -0{,}6)$.
 4. Le trou respecte-t-il le plan ?
@@ -581,15 +776,19 @@ Sur une pièce, une arête rectiligne passe par l'origine $O$ et suit le vecteur
 
 **Raisonnement.** Démonstration directe : produit scalaire avec un vecteur unitaire, puis théorème de Pythagore dans le triangle $OHP$, rectangle en $H$ ; le calcul avec $\vec{n}$ sert de contrôle.
 
-**Étape 1, la projection.** Comme $\lVert\vec{e}\rVert = 1$, le produit scalaire $\vec{OP} \cdot \vec{e}$ est la mesure algébrique du projeté de $\vec{OP}$ sur la droite :
+**Étape 1, la projection.** La longueur de $\vec{e}$ vaut 1, donc le produit scalaire est la longueur de l'ombre de $\vec{OP}$ sur la droite. Le théorème de Pythagore dans $OHP$ donne la distance :
+
+$$OH = \vec{OP} \cdot \vec{e} \qquad PH^2 = OP^2 - OH^2$$
+
+On remplace dans la première égalité :
 
 $$\vec{OP} \cdot \vec{e} = 50 \times 0{,}6 + 20 \times 0{,}8 = 30 + 16 = 46$$
 
 **Étape 2, le pied.** On reporte cette longueur sur l'arête : $\vec{OH} = 46\,\vec{e} = (46 \times 0{,}6 \,;\, 46 \times 0{,}8) = (27{,}6 \,;\, 36{,}8)$.
 
-**Étape 3, la distance.** Le triangle $OHP$ est rectangle en $H$. Avec $OP^2 = 50^2 + 20^2 = 2\,900$, le théorème de Pythagore donne :
+**Étape 3, la distance.** On calcule $OP^2 = 50^2 + 20^2 = 2\,900$, puis on remplace dans la seconde égalité :
 
-$$PH^2 = OP^2 - OH^2 = 2\,900 - 46^2 = 2\,900 - 2\,116 = 784$$
+$$PH^2 = 2\,900 - 46^2 = 2\,900 - 2\,116 = 784$$
 
 Donc $PH = \sqrt{784} = 28$. Contrôle : $\vec{n} \cdot \vec{e} = 0{,}48 - 0{,}48 = 0$ et $\lVert\vec{n}\rVert = 1$, donc $\vec{OP} \cdot \vec{n}$ mesure l'écart à l'arête : $50 \times 0{,}8 + 20 \times (-0{,}6) = 28$.
 
@@ -630,18 +829,20 @@ print("plan respecté" if gap >= MIN_GAP else "plan non respecté")
 - **Tirets orange.** $[PH]$ est perpendiculaire à l'arête : c'est la plus courte distance, 28 mm.
 - **Interprétation.** Un produit scalaire avec un vecteur unitaire mesure une longueur le long de ce vecteur.
 
-## Exercice 6 — Effort d'avance et effort d'écartement en contournage
+## Exercice 6 — Les forces d'une fraise sur une pièce
 
 **Difficulté : 4/5**
 
-**Énoncé.** En contournage, la fraise avance selon la direction $\vec{e} = (0{,}8 \,; 0{,}6)$, un vecteur de longueur 1 (inclinaison $\approx 36{,}9°$). La pièce subit l'effort de coupe $\vec{F} = (300 \,; -100)$ N.
+Une fraise est un outil tournant qui coupe le métal. Elle avance ici selon la direction $\vec{e} = (0{,}8 \,; 0{,}6)$, un vecteur de longueur 1, incliné d'environ 36,9°. En coupant, elle pousse la pièce avec la force $\vec{F} = (300 \,; -100)$, en newtons.
+
+La pièce est tenue par des brides, qui la serrent sur la table.
 
 ![Une pièce bridée, la fraise qui avance selon la direction e inclinée de ≈ 36,9°, et l'effort de coupe F sur la pièce](img/ps-usinage.svg)
 
-1. Calculer la composante de $\vec{F}$ dans la direction de l'avance.
-2. Calculer la composante perpendiculaire à l'avance. Que représente-t-elle ?
-3. Le moteur d'avance doit vaincre la composante d'avance plus 120 N de frottements, à 0,2 m/s. Quelle puissance absorbe-t-il ? Il est donné pour 80 W : suffit-il ?
-4. Le bridage doit reprendre l'effort perpendiculaire avec un coefficient de sécurité de 2. Quelle force de bridage prévoir ?
+1. Calculer la partie de $\vec{F}$ qui suit la direction de l'avance.
+2. Calculer la partie perpendiculaire à l'avance. Que fait-elle ?
+3. Le moteur qui fait avancer la fraise doit vaincre la partie du 1, plus 120 N de frottements, à la vitesse de 0,2 m/s. Quelle puissance fournit-il ? Il est donné pour 80 W : suffit-il ?
+4. Les brides doivent retenir le double de la force du 2, par sécurité. Quelle force faut-il prévoir ?
 
 **Solution**
 
@@ -655,33 +856,37 @@ print("plan respecté" if gap >= MIN_GAP else "plan non respecté")
 
    $$F_p = \sqrt{100\,000 - 180^2} = \sqrt{67\,600} = 260 \text{ N}$$
 
-   C'est l'**effort d'écartement**. Il ne consomme pas de puissance, car il est perpendiculaire au mouvement, mais il pousse la pièce hors de son bridage.
+   C'est l'**effort d'écartement**. Il est perpendiculaire au mouvement, donc il ne demande aucune puissance. Mais il pousse la pièce hors de ses brides.
 
-3. **Puissance d'avance.** Puissance = force dans la direction du mouvement × vitesse :
+3. **Puissance.** On multiplie la force dans la direction du mouvement par la vitesse :
 
    $$P = (180 + 120) \times 0{,}2 = 60 \text{ W}$$
 
-   60 W < 80 W : le moteur suffit, avec 25 % de marge.
+   60 W est plus petit que 80 W : le moteur suffit.
 
-4. **Bridage.**
-
-   $$2 \times 260 = 520 \text{ N}$$
+4. **Brides.** Il faut prévoir $2 \times 260 = 520$ N.
 
 ::: demonstration
 
 **Données.** $\vec{F} = (300 \,; -100)$ N ; $\vec{e} = (0{,}8 \,; 0{,}6)$, de norme 1 ; frottements 120 N ; vitesse 0,2 m/s ; moteur de 80 W ; sécurité 2.
 
-**Raisonnement.** Démonstration directe : le produit scalaire avec un vecteur unitaire donne la composante d'avance, puis Pythagore la composante perpendiculaire.
+**On cherche.** Les deux parties de la force, la puissance du moteur et la force des brides.
 
-Comme $\lVert\vec{e}\rVert = 1$, la composante d'avance est le produit scalaire :
+**Raisonnement.** Démonstration directe : le produit scalaire avec un vecteur unitaire donne la partie qui suit l'avance, puis Pythagore donne la partie perpendiculaire.
 
-$$F_a = \vec{F} \cdot \vec{e} = 300 \times 0{,}8 + (-100) \times 0{,}6 = 180$$
+On note $F_a$ la partie qui suit l'avance et $F_p$ la partie perpendiculaire. La longueur de $\vec{e}$ vaut 1, et la force est l'hypoténuse d'un triangle rectangle :
+
+$$F_a = \vec{F} \cdot \vec{e} \qquad F_p^2 = \lVert\vec{F}\rVert^2 - F_a^2$$
+
+On remplace dans la première égalité :
+
+$$F_a = 300 \times 0{,}8 + (-100) \times 0{,}6 = 180$$
 
 On calcule le carré de la norme de l'effort :
 
 $$\lVert\vec{F}\rVert^2 = 300^2 + 100^2 = 100\,000$$
 
-La composante perpendiculaire complète le triangle rectangle (Pythagore) :
+On remplace dans la seconde égalité :
 
 $$F_p = \sqrt{100\,000 - 180^2} = \sqrt{67\,600} = 260$$
 
@@ -689,11 +894,9 @@ La puissance est la force dans la direction du mouvement fois la vitesse :
 
 $$P = (180 + 120) \times 0{,}2 = 60$$
 
-Le bridage reprend l'effort d'écartement avec le coefficient de sécurité :
+Les brides doivent retenir le double de $F_p$, soit $2 \times 260 = 520$ N.
 
-$$F_b = 2 \times 260 = 520$$
-
-**Conclusion.** Composante d'avance 180 N, écartement 260 N ; le moteur absorbe 60 W < 80 W ; bridage de 520 N.
+**Conclusion.** La force se partage en 180 N dans le sens de l'avance et 260 N sur le côté. Le moteur fournit 60 W, moins que ses 80 W. Les brides doivent retenir 520 N.
 
 :::
 
@@ -712,25 +915,28 @@ side_force = sqrt(force_norm_squared - feed_force**2)
 feed_power = (feed_force + FRICTION) * FEED_SPEED
 clamping_force = SAFETY_FACTOR * side_force
 
-print(f"composante d'avance : {feed_force:.0f} N ; écartement : {side_force:.0f} N")
-print(f"puissance d'avance : {feed_power:.0f} W ; bridage : {clamping_force:.0f} N")
+print(f"dans le sens de l'avance : {feed_force:.0f} N")
+print(f"sur le côté : {side_force:.0f} N")
+print(f"puissance : {feed_power:.0f} W ; brides : {clamping_force:.0f} N")
 ```
 
 ![L'effort F = (300 ; −100) N décomposé selon la direction d'avance e : composante d'avance 180 N, composante d'écartement 260 N, à angle droit](img/ps-graphe-ex3.svg)
 
 **Sur le graphe.**
 
-- **Rectangle.** L'effort (bleu) en est la diagonale ; ses côtés sont la composante d'avance (verte, 180 N, le long de $\vec{e}$) et l'écartement (orange, 260 N).
+- **Rectangle.** La force (bleu) en est la diagonale. Ses côtés sont la partie qui suit l'avance (verte, 180 N) et l'effort d'écartement (orange, 260 N).
 - **Pythagore.** $180^2 + 260^2 = 100\,000 = \lVert\vec{F}\rVert^2$.
-- **Interprétation.** L'écartement est la plus grande composante : c'est lui qui dimensionne le bridage.
+- **Interprétation.** L'effort d'écartement est le plus grand des deux : c'est lui qui fixe la force des brides.
 
-**Décision : le moteur d'avance de 80 W convient (60 W absorbés) ; le bridage est dimensionné pour 520 N, car l'effort d'écartement (260 N), qui ne coûte aucune puissance, est plus grand que l'effort d'avance.**
+**Décision : le moteur de 80 W convient. On choisit des brides capables de retenir 520 N, car la pièce est surtout poussée sur le côté.**
 
 ## Exercice 7 — Une buse de lubrification passe devant un capteur (exercice pivot : automatisme)
 
 **Difficulté : 5/5**
 
-**Énoncé.** Sur une ligne d'assemblage, une buse de lubrification glisse sur un rail rectiligne. Sa position à l'instant $t$, en secondes, est $M(t) = (10 + 40t \,;\, 5 + 30t)$ en cm, pour $0 \leq t \leq 2$. Un capteur fixe en $C(60 \,; 10)$ détecte la buse quand elle est à moins de 30 cm. L'automate doit voir la buse pendant au moins 0,5 s pour valider le graissage.
+Une buse est un petit tube qui dépose de la graisse. Celle-ci glisse sur un rail droit. Sa position à l'instant $t$, en secondes, est $M(t) = (10 + 40t \,;\, 5 + 30t)$ en cm, pour $0 \leq t \leq 2$.
+
+Un capteur fixe en $C(60 \,; 10)$ détecte la buse quand elle est à 30 cm ou moins. L'automate, l'ordinateur qui pilote la machine, doit la voir pendant au moins 0,5 s pour valider le graissage.
 
 ![Exercice 7, la buse de lubrification (schéma) : rail rectiligne de M(0) = (10 ; 5) à M(2) = (90 ; 65) en cm, parcouru à la vitesse u = (40 ; 30) cm/s ; capteur fixe en C(60 ; 10), qui détecte la buse à moins de 30 cm (disque vert)](img/ps-buse.svg)
 
@@ -767,7 +973,7 @@ print(f"puissance d'avance : {feed_power:.0f} W ; bridage : {clamping_force:.0f}
 
 ::::
 
-**Étape 2, le minimum.** Le coefficient de $t^2$ est positif : $f$ est minimale au sommet de la parabole.
+**Étape 2, le minimum.** Le coefficient de $t^2$ est positif : $f$ est minimale au sommet de la parabole. On remplace dans la formule du rappel :
 
 $$t_0 = \frac{4\,300}{2 \times 2\,500} = 0{,}86$$
 
@@ -834,21 +1040,43 @@ print("graissage validé" if duration >= MIN_TIME else "graissage non validé")
 - **Bande verte.** Sous la droite $CM^2 = 900$, la buse est dans la portée, de 0,56 s à 1,16 s.
 - **Interprétation.** La durée de détection est l'écart entre les racines : 0,60 s, juste au-dessus des 0,5 s exigées.
 
-**Décision : le capteur placé en C(60 ; 10) valide le graissage (0,60 s de détection pour 0,5 s exigées). La marge n'est que de 0,1 s : si l'on accélère la buse de plus de 20 %, il faudra rapprocher le capteur du rail.**
+**Décision : on garde le capteur en C(60 ; 10), qui voit la buse pendant 0,60 s. La marge n'est que de 0,1 s : si on accélère la buse de 20 % ou plus, il faudra rapprocher le capteur du rail.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Calculez le produit scalaire de $(2 \,; -3)$ et $(5 \,; 4)$. L'angle entre ces vecteurs est-il aigu, droit ou obtus ?
+2. Une force de 100 N tire une luge sur 20 m. Elle fait un angle de 60° avec le sol horizontal. Quel est son travail ?
+3. Les vecteurs $(6 \,; 4)$ et $(-2 \,; 3)$ sont-ils perpendiculaires ?
+4. Un triangle $ABC$ a pour côtés $\boldsymbol{AB = 3}$ et $\boldsymbol{AC = 5}$, avec un angle de 120° en $A$. Calculez $BC$.
+5. Cette question vient du cours sur les repères et les vecteurs. Les points $A(1 \,; 1)$, $B(3 \,; 4)$ et $C(7 \,; 10)$ sont-ils alignés ?
+
+**Solution**
+
+1. **−2, donc l'angle est obtus.** 2 fois 5 font 10, −3 fois 4 font −12, et la somme vaut −2. À revoir : [Le signe du produit scalaire](#le-signe-du-produit-scalaire).
+2. **1 000 J.** Le cosinus de 60° vaut 0,5 : 100 fois 20 fois 0,5 donne 1 000. À revoir : [Avec l'angle, avec les coordonnées](#avec-l-angle-avec-les-coordonnees).
+3. **Oui.** 6 fois −2 font −12, et 4 fois 3 font 12 : la somme est nulle. À revoir : [Perpendiculaires : produit nul](#perpendiculaires-produit-nul).
+4. **7.** Le cosinus de 120° vaut −0,5 : 9 plus 25 plus 15 font 49, qui est le carré de 7. À revoir : [La loi d'Al-Kashi](#la-loi-d-al-kashi).
+5. **Oui.** Les vecteurs sont (2 ; 3) et (6 ; 9) : le second est le triple du premier. À revoir : [Repères et vecteurs](reperes-vecteurs.md).
+
+## L'essentiel
 
 - Le produit scalaire est un nombre, l'effet de $\vec{u}$ dans la direction de $\vec{v}$ :
   - $\boldsymbol{\vec{u} \cdot \vec{v} = \lVert\vec{u}\rVert\,\lVert\vec{v}\rVert\cos\theta}$
   - $\boldsymbol{\vec{u} \cdot \vec{v} = x\,x' + y\,y'}$
-- Angle et orthogonalité :
+- Angle entre deux vecteurs :
   - $\boldsymbol{\cos\theta = \dfrac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert\,\lVert\vec{v}\rVert}}$
-  - $\boldsymbol{\vec{u} \perp \vec{v} \iff \vec{u} \cdot \vec{v} = 0}$
+- Vecteurs perpendiculaires :
+  - $\boldsymbol{\vec{u} \cdot \vec{v} = 0}$
 - Al-Kashi, Pythagore pour tous les triangles :
   - $\boldsymbol{BC^2 = AB^2 + AC^2 - 2\,AB \times AC\cos\widehat{A}}$
-- Travail d'une force : $\boldsymbol{W = \vec{F} \cdot \vec{d}}$ ; perpendiculaire, travail nul.
+- Travail d'une force, en joules, nul si elle est perpendiculaire au déplacement :
+  - $\boldsymbol{W = \vec{F} \cdot \vec{d}}$
+- À quoi cela sert : trouver un angle, vérifier un angle droit, calculer la partie utile d'une force.
 - Image mentale : l'ombre d'une flèche sur une autre.
-- En GMP : composantes utiles, travail et puissance, efforts d'écartement, tests d'angle droit.
 
 # Récapitulatif / antisèche
 
@@ -864,6 +1092,13 @@ print("graissage validé" if duration >= MIN_TIME else "graissage non validé")
 | Trouver le passage au plus près | minimum de $CM^2$, polynôme du second degré | Exercice 7 |
 
 # Ressources et liens
+
+## Sources du cours
+
+- [Jean-Philippe Préaux, *Géométrie du plan et de l'espace*, cours de classe préparatoire, site d'Aix-Marseille Université](https://www.i2m.univ-amu.fr/perso/jean-philippe.preaux/PDFbcpst/Beamer_Geometrie_VS.pdf) : les deux expressions du produit scalaire et les vecteurs orthogonaux.
+- [Ministère de l'Éducation nationale, *Programme de spécialité de mathématiques de première générale*](https://eduscol.education.gouv.fr/sites/default/files/document/spe632annexe1063168pdf-84156.pdf) : démonstration de la loi d'Al-Kashi avec le produit scalaire.
+
+## Vidéos et liens
 
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Produit scalaire et longueurs : AB·AC = ½(AB² + AC² − BC²)](https://youtu.be/GHPvfaHnysg)
 - [Vidéo — Yvan Monka (« maths-et-tiques ») : Produit scalaire dans un repère orthonormé](https://youtu.be/aOLRbG0IibY)

@@ -5,17 +5,34 @@ niveau: avance
 classe: BAC+1
 filiere: [BUT, prépa, licence]
 tags: [but-gmp, F212, matrices, systèmes linéaires, déterminant, inverse, diagonalisation, RDM]
+metiers: [Développement avec l'IA, Conception mécanique et calcul, Qualité]
 ordre: 9
-resume: Une matrice transforme des vecteurs. Résoudre l'équilibre d'une plaque sur trois appuis, savoir quand un système a une seule solution (déterminant), puis diagonaliser pour trouver les contraintes principales dans un arbre en flexion et torsion.
+resume: Plusieurs équations à plusieurs inconnues peuvent se ranger dans un tableau, la matrice. Ce cours apprend à résoudre un tel système, à savoir s'il a une seule solution, et à trouver les directions où une matrice ne fait qu'allonger. On s'en sert pour répartir une charge, prévoir des pannes ou régler un capteur.
 ---
 
-> **Fil rouge 2 (géométrie & vecteurs)** · **Fiche PPN : F212 (S2)** · **Vient de** : [matrices et rotations](matrices-rotations.md) · [changement de base](changement-de-base-complexes.md) · [géométrie de l'espace](geometrie-espace.md) · second degré (fil 1) · **Sert à** : [torseurs et statique](torseurs-statique.md), fonctions de plusieurs variables (F311), courbes (F411), RDM
+> **Fil rouge 2 (géométrie & vecteurs)** · **Fiche PPN : F212 (S2)** · **Vient de** : [matrices et rotations](matrices-rotations.md) · [changement de base](changement-de-base-complexes.md) · [géométrie de l'espace](geometrie-espace.md) · second degré (fil 1) · **Sert à** : [torseurs et statique](torseurs-statique.md), [courbes paramétrées](courbes-parametrees.md) (F411), résistance des matériaux (RDM)
 
 > **Programme officiel** · Programme national du BUT Génie mécanique et productique (BO spécial n° 4 du 26 mai 2022) · ressource R2.04 « Mathématiques appliquées et outils scientifiques » (calcul matriciel, systèmes linéaires) ; repère : fiche F212 (algèbre linéaire : matrices, déterminants, systèmes linéaires, valeurs et vecteurs propres, diagonalisation) du PPN du DUT Génie mécanique et productique (2010), remplacé par le BUT en 2021 ; Programmes de mathématiques des classes préparatoires scientifiques de première année (BO spécial n° 1 du 11 février 2021) · MPSI et MP2I, chapitres « Calcul matriciel et systèmes linéaires », « Espaces vectoriels et applications linéaires », « Matrices » et « Groupe symétrique et déterminants » ; Licence Mathématiques, fiche nationale RNCP40113 (France compétences) · bloc BC06 « Manipuler les concepts fondamentaux des mathématiques »
+
+**À la fin de ce cours, vous saurez :**
+
+- écrire un système d'équations avec une matrice et le résoudre (exercices 1, 2 et 4) ;
+- dire s'il a une seule solution (exercices 1 et 2) ;
+- trouver les directions qu'une matrice ne fait qu'allonger (exercices 3 et 6) ;
+- prévoir un comportement à long terme (exercice 5) ;
+- ajuster une droite à des mesures (exercice 7).
+
+**Par où passer :**
+
+- **Vous découvrez.** Lisez [Ce que la notion représente](#ce-que-la-notion-represente) et ouvrez les blocs « facile à lire ».
+- **Vous apprenez.** Continuez avec [Les formules](#les-formules), l'[exemple travaillé](#exemple-travaille), puis les [exercices](#exercices-corriges). Les démonstrations sont repliées : vous pouvez les sauter, les exercices se font sans elles.
+- **Vous révisez.** Répondez d'abord aux [cinq questions](#cinq-questions-pour-verifier). Pour chaque question ratée, relisez la partie du cours indiquée dans la réponse. Finissez par [L'essentiel](#l-essentiel).
 
 # Ce que la notion représente
 
 ## Une matrice est une machine à transformer les vecteurs
+
+Un café et deux croissants coûtent 4 €, deux cafés et un croissant coûtent 5 €. Quel est le prix de chacun ? Vous avez deux équations et deux inconnues. L'algèbre linéaire range ces nombres dans un tableau, puis trouve la réponse, même avec des milliers d'inconnues.
 
 <!-- zone-niveau matrice-lineaire : Première → BAC+1 -->
 ::: niveau Première
@@ -36,9 +53,9 @@ Cette transformation respecte les combinaisons linéaires : l'image de $(1 \,; 1
 :::
 
 ::: niveau BAC+1
-Une **matrice** est un tableau de nombres. Ce tableau n'est pas là pour être joli : il décrit une **transformation**. On lui donne un vecteur, elle en rend un autre. La matrice de rotation du cours précédent faisait tourner les flèches ; d'autres matrices les étirent, les écrasent, les penchent.
+Une **matrice** est un tableau de nombres qui décrit une **transformation**. On lui donne un vecteur, elle en rend un autre. Une matrice de rotation fait tourner les flèches ; d'autres matrices les étirent, les écrasent ou les penchent.
 
-Ces transformations sont dites **linéaires** : doubler l'entrée double la sortie, et la sortie d'une somme est la somme des sorties. C'est exactement le comportement de la plupart des lois de la mécanique tant qu'on reste dans le domaine élastique : deux fois plus de charge, deux fois plus de réaction, deux fois plus de contrainte.
+Ces transformations sont dites **linéaires** : doubler l'entrée double la sortie, et la sortie d'une somme est la somme des sorties. Beaucoup de lois de la mécanique se comportent ainsi quand les pièces se déforment peu : deux fois plus de charge donne deux fois plus de réaction.
 :::
 
 
@@ -106,20 +123,20 @@ Pour $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, $ad - bc = 2 \times 2 -
 ::: niveau BAC+1
 Une machine qui **écrase** une direction perd de l'information : deux vecteurs différents peuvent donner le même résultat, et on ne sait plus lequel était au départ.
 
-Le **déterminant** mesure ce que la matrice fait aux surfaces (en 2D) ou aux volumes (en 3D) : il les multiplie par $\det A$.
+Le **déterminant** mesure ce que la matrice fait aux surfaces (en 2D) ou aux volumes (en 3D) : ils sont multipliés par la valeur absolue de $\det A$.
 
 - Si $\det A = 0$, tout est aplati : on ne peut pas revenir en arrière.
 - Si $\det A \ne 0$, la machine est **inversible** et le système a **une seule** solution.
 
-En mécanique, un déterminant nul n'est jamais un hasard : il signale un système **hyperstatique** (trop d'appuis pour les équations disponibles) ou une liaison mal modélisée.
+En mécanique, un déterminant nul signale des appuis mal placés : par exemple trois appuis alignés sous une plaque, qui peut alors basculer.
 :::
 
 
 ::: facile
 Le **déterminant** est un nombre calculé avec la matrice.
 Il mesure comment la matrice change les surfaces.
-Si le déterminant vaut 0, la matrice écrase tout.
-Alors on peut perdre la solution du système.
+Si le déterminant vaut 0, la matrice écrase une direction.
+Alors le retour en arrière est impossible.
 :::
 
 ## Diagonaliser, c'est trouver le bon repère
@@ -152,7 +169,11 @@ flowchart TB
     Q3 --> D["Diagonaliser<br/>A = P·D·P⁻¹"]
 ```
 
-> **À retenir** : $\det A \ne 0$ veut dire « la machine n'écrase rien », donc on peut l'inverser et le système a **une seule** solution. Diagonaliser, c'est trouver **le repère où la matrice ne fait qu'allonger**.
+> **À retenir** :
+>
+> - **Déterminant non nul.** La matrice n'écrase rien : le système a une seule solution.
+> - **Déterminant nul.** On ne peut pas revenir en arrière.
+> - **Diagonaliser.** On cherche un repère où la matrice ne fait qu'allonger.
 
 ::: facile
 Certaines flèches gardent leur direction.
@@ -164,49 +185,237 @@ Avec ces flèches, la matrice devient simple.
 
 # Les formules
 
-**Produit d'une matrice par un vecteur.** Chaque ligne de la matrice se combine avec le vecteur : on multiplie terme à terme et on additionne.
+## Multiplier une matrice
+
+**Par un vecteur.** Chaque ligne de la matrice se combine avec le vecteur : on multiplie terme à terme et on additionne.
 
 $$\begin{pmatrix} a & b \\ c & d \end{pmatrix}\begin{pmatrix} x \\ y \end{pmatrix} = \begin{pmatrix} ax + by \\ cx + dy \end{pmatrix}$$
 
-**Produit de deux matrices.** C'est enchaîner deux transformations : $AB$ applique d'abord $B$, puis $A$. La case $(i, j)$ du résultat combine la ligne $i$ de $A$ avec la colonne $j$ de $B$ :
+**Par une autre matrice.** $AB$ applique d'abord $B$, puis $A$. La case $(i, j)$ du résultat combine la ligne $i$ de $A$ avec la colonne $j$ de $B$ :
 
 $$(AB)_{ij} = \sum_k a_{ik}\,b_{kj}$$
 
-**Déterminant et inverse d'une matrice $2 \times 2$.** On divise par le déterminant, ce qui explique pourquoi il ne doit pas être nul :
+- $a_{ik}$ : le nombre de $A$ à la ligne $i$ et à la colonne $k$ ;
+- $b_{kj}$ : le nombre de $B$ à la ligne $k$ et à la colonne $j$ ;
+- $\sum_k$ : on additionne pour toutes les valeurs de $k$.
 
-$$\det\begin{pmatrix} a & b \\ c & d \end{pmatrix} = ad - bc \qquad \begin{pmatrix} a & b \\ c & d \end{pmatrix}^{-1} = \frac{1}{ad - bc}\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$$
+Par exemple, la ligne $(1 \,; 2)$ et la colonne $(5 \,; 3)$ donnent $1 \times 5 + 2 \times 3 = 11$.
 
-**Déterminant $3 \times 3$**, en développant selon la première ligne (signes alternés $+, -, +$) :
+::: demonstration La règle du produit de deux matrices
 
-$$\det A = a_{11}\begin{vmatrix} a_{22} & a_{23} \\ a_{32} & a_{33} \end{vmatrix} - a_{12}\begin{vmatrix} a_{21} & a_{23} \\ a_{31} & a_{33} \end{vmatrix} + a_{13}\begin{vmatrix} a_{21} & a_{22} \\ a_{31} & a_{32} \end{vmatrix}$$
+**Données.** Deux matrices $A$ et $B$ dont les tailles conviennent, et un vecteur $\vec{x}$ de coordonnées $x_j$.
 
-**Système linéaire.** Si $\det A \ne 0$ :
+**On cherche.** La matrice qui applique $B$, puis $A$.
 
-$$A\,\vec{x} = \vec{b} \iff \vec{x} = A^{-1}\,\vec{b}$$
+**Raisonnement.** Démonstration directe : on calcule la coordonnée $i$ de $A\,(B\,\vec{x})$, puis on lit le nombre qui multiplie $x_j$.
 
-En $3 \times 3$ et au-delà, calculer $A^{-1}$ est long. On résout plutôt par le **pivot de Gauss** : on combine les lignes pour faire apparaître des zéros sous la diagonale, puis on remonte en trouvant une inconnue à la fois. Les combinaisons de lignes ne changent pas les solutions, parce qu'on ajoute des équations vraies à des équations vraies.
+:::: calcul La coordonnée i du résultat
+- [3] La coordonnée $k$ de $B\,\vec{x}$ est une somme sur $j$ :
 
-**Valeurs et vecteurs propres.** On cherche $\vec{v} \ne \vec{0}$ tel que $A\,\vec{v} = \lambda\,\vec{v}$. Cela revient à dire que $A - \lambda I$ écrase la direction de $\vec{v}$, donc :
+  $$(B\,\vec{x})_k = \sum_j b_{kj}\,x_j$$
 
-$$\det(A - \lambda I) = 0 \qquad A = P\,D\,P^{-1} \qquad A^n = P\,D^n\,P^{-1}$$
+- [4] On applique $A$, ce qui ajoute une somme sur $k$ :
 
-$D$ est diagonale (les $\lambda$), et les colonnes de $P$ sont les vecteurs propres. Pour une matrice $2 \times 2$, l'équation $\det(A - \lambda I) = 0$ est un **second degré**.
+  $$\big(A\,(B\,\vec{x})\big)_i = \sum_k a_{ik} \sum_j b_{kj}\,x_j$$
+
+- [1] On regroupe les termes qui contiennent $x_j$ :
+
+  $$\big(A\,(B\,\vec{x})\big)_i = \sum_j \Big(\sum_k a_{ik}\,b_{kj}\Big)\,x_j$$
+
+::::
+
+**Conclusion.** Le nombre qui multiplie $x_j$ est la case $(i, j)$ du produit : c'est la formule annoncée.
+
+**Source.** [*Matrices et applications linéaires*, Exo7, d'après un cours de Sophie Chemla, réécrit par Arnaud Bodin, proposition 9](https://exo7.emath.fr/cours/ch_matlin.pdf)
+
+:::
 
 **Ce que cela représente.**
 
-- **Données.** Le dessin suit une seule matrice, $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$, à travers les trois formules.
-- **Méthode.** Produit (panneau 1) : $A\,\vec{e}_1 = (2 \,; 1)$ et $A\,\vec{e}_2 = (1 \,; 2)$, les colonnes. Déterminant (panneau 2) : $\det A = 2 \times 2 - 1 \times 1 = 3$. Valeurs propres (panneau 3) : $(2 - \lambda)^2 - 1 = 0$.
-- **Résultat.** $\lambda = 3$ pour $\vec{v}_1 = (1 \,; 1)$, car $A\,\vec{v}_1 = (3 \,; 3)$ ; $\lambda = 1$ pour $\vec{v}_2 = (1 \,; -1)$, car $A\,\vec{v}_2 = \vec{v}_2$ ; et $3 \times 1 = 3 = \det A$.
-- **Interprétation.** Les colonnes sont les images des flèches de base ; le carré unité devient un parallélogramme d'aire 3 ; seules les deux diagonales gardent leur direction.
+- **Données.** Sur le dessin placé à la fin des formules, panneau 1, $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$.
+- **Méthode.** On applique $x' = ax + by$ et $y' = cx + dy$ à $\vec{e}_1$ et à $\vec{e}_2$.
+- **Résultat.** $A\,\vec{e}_1 = (2 \,; 1)$ et $A\,\vec{e}_2 = (1 \,; 2)$.
+- **Interprétation.** Les colonnes de $A$ sont les images des deux flèches de base.
+
+## Le déterminant et la matrice inverse
+
+La matrice inverse $A^{-1}$ défait ce que fait $A$. Pour une matrice $2 \times 2$ :
+
+$$\det\begin{pmatrix} a & b \\ c & d \end{pmatrix} = ad - bc \qquad \begin{pmatrix} a & b \\ c & d \end{pmatrix}^{-1} = \frac{1}{ad - bc}\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$$
+
+La seconde formule demande un déterminant non nul, car on divise par lui.
+
+Pour une matrice $3 \times 3$, on développe selon la première ligne, avec les signes $+$, $-$, $+$ :
+
+$$\det A = a_{11}\begin{vmatrix} a_{22} & a_{23} \\ a_{32} & a_{33} \end{vmatrix} - a_{12}\begin{vmatrix} a_{21} & a_{23} \\ a_{31} & a_{33} \end{vmatrix} + a_{13}\begin{vmatrix} a_{21} & a_{22} \\ a_{31} & a_{32} \end{vmatrix}$$
+
+- $a$, $b$, $c$, $d$ : les nombres de la matrice, ligne par ligne ;
+- les barres verticales : un déterminant $2 \times 2$ ;
+- $I$ : la **matrice identité**, qui ne change rien, avec des 1 sur la diagonale et des 0 ailleurs.
+
+Par exemple, $\begin{pmatrix} 5 & 2 \\ 2 & 1 \end{pmatrix}$ a pour déterminant $5 \times 1 - 2 \times 2 = 1$ et pour inverse $\begin{pmatrix} 1 & -2 \\ -2 & 5 \end{pmatrix}$.
+
+::: demonstration L'inverse d'une matrice 2 × 2
+
+**Données.** $A = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$ et $C = \begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$.
+
+**On cherche.** À quelle condition $A$ a une inverse, et sa formule.
+
+**Raisonnement.** Raisonnement par disjonction de cas : le déterminant est nul, ou il ne l'est pas.
+
+:::: calcul Le produit de A par C
+- [3] On multiplie ligne par colonne :
+
+  $$A\,C = \begin{pmatrix} ad - bc & -ab + ba \\ cd - dc & -cb + da \end{pmatrix}$$
+
+- [4] Les deux termes hors de la diagonale sont nuls :
+
+  $$A\,C = (ad - bc)\,I$$
+
+- [1] Le calcul de $C\,A$ donne le même résultat :
+
+  $$C\,A = (ad - bc)\,I$$
+
+::::
+
+**Cas 1, le déterminant n'est pas nul.** On divise par $ad - bc$ : la matrice $C / (ad - bc)$ défait $A$ dans les deux sens. C'est son inverse.
+
+**Cas 2, le déterminant est nul.** Alors $A\,C$ est la matrice nulle. Si $A$ avait une inverse, on multiplierait à gauche par $A^{-1}$ et on trouverait $C = 0$. Tous les nombres de $A$ seraient nuls, et $A$ ne pourrait pas avoir d'inverse. C'est impossible.
+
+**Conclusion.** $A$ a une inverse seulement si $ad - bc$ n'est pas nul, et elle est donnée par la formule.
+
+**Source.** [*Matrices*, Exo7, d'après des cours d'Eva Bayer-Fluckiger et de Sophie Chemla, révisés par Arnaud Bodin, partie « Inverse d'une matrice : calcul »](https://exo7.emath.fr/cours/ch_matrices.pdf)
+
+:::
+
+**Ce que cela représente.**
+
+- **Données.** Au panneau 2 du dessin, le carré de côté 1 et son image par $A$.
+- **Méthode.** On applique $\det A = ad - bc$.
+- **Résultat.** $\det A = 2 \times 2 - 1 \times 1 = 3$ : le carré devient un parallélogramme d'aire 3.
+- **Interprétation.** L'aire n'est pas écrasée : on peut revenir en arrière.
+
+## Résoudre un système
+
+Si $\det A \ne 0$, le système a une seule solution :
+
+$$A\,\vec{x} = \vec{b} \quad \text{donne} \quad \vec{x} = A^{-1}\,\vec{b}$$
+
+- $A$ : les coefficients, connus ;
+- $\vec{x}$ : les inconnues ;
+- $\vec{b}$ : les résultats, connus.
+
+À partir de trois inconnues, calculer $A^{-1}$ est long. On utilise le **pivot de Gauss** : on combine les lignes pour faire apparaître des zéros, puis on trouve les inconnues une par une, en remontant.
+
+Par exemple, $x + y = 5$ et $x - y = 1$ : on retire la première ligne à la seconde, ce qui donne $-2y = -4$. Donc $y = 2$, puis $x = 3$.
+
+::: demonstration Une seule solution, et des lignes que l'on peut combiner
+
+**Données.** Un système $A\,\vec{x} = \vec{b}$, avec autant d'équations que d'inconnues.
+
+**On cherche.** La solution quand $A$ a une inverse, et la preuve que le pivot de Gauss ne change pas les solutions.
+
+**Raisonnement.** Démonstration directe : on multiplie par $A^{-1}$, puis on montre qu'une combinaison de lignes peut être défaite.
+
+:::: calcul Multiplier par l'inverse
+- [3] Si $\vec{x}$ est une solution, on multiplie à gauche par $A^{-1}$ :
+
+  $$A^{-1}A\,\vec{x} = A^{-1}\,\vec{b}$$
+
+- [4] Comme $A^{-1}A = I$, la seule solution possible est :
+
+  $$\vec{x} = A^{-1}\,\vec{b}$$
+
+- [1] Elle convient, car :
+
+  $$A\,(A^{-1}\,\vec{b}) = \vec{b}$$
+
+::::
+
+**Le pivot de Gauss.** On remplace une ligne $L_2$ par $L_2 - m\,L_1$. Toute solution du premier système vérifie le nouveau. À l'inverse, on retrouve $L_2$ en ajoutant $m\,L_1$ : toute solution du nouveau système vérifie l'ancien.
+
+**Conclusion.** La solution est unique quand $A$ a une inverse, et le pivot de Gauss garde les mêmes solutions.
+
+**Source.** [*Systèmes linéaires*, Exo7, d'après des cours d'Eva Bayer-Fluckiger et de Sophie Chemla, révisés par Arnaud Bodin, partie « Résolution par la méthode du pivot de Gauss »](https://exo7.emath.fr/cours/ch_syslin.pdf)
+
+:::
+
+**Ce que cela représente.**
+
+- **Données.** Le système $2x + y = 3$ et $x + 2y = 3$.
+- **Méthode.** On calcule $\vec{x} = A^{-1}\,\vec{b}$, avec $\det A = 3$ : $x = (2 \times 3 - 3)/3$ et $y = (-3 + 2 \times 3)/3$.
+- **Résultat.** $x = 1$ et $y = 1$.
+- **Interprétation.** $(1 \,; 1)$ est le seul vecteur que $A$ transforme en $(3 \,; 3)$.
+
+## Les valeurs propres et les vecteurs propres
+
+Un **vecteur propre** $\vec{v}$, non nul, garde sa direction : $A\,\vec{v} = \lambda\,\vec{v}$. Les **valeurs propres** $\lambda$ sont les solutions de :
+
+$$\det(A - \lambda I) = 0$$
+
+Si les vecteurs propres forment une base, on peut **diagonaliser** $A$ :
+
+$$A = P\,D\,P^{-1} \qquad A^n = P\,D^n\,P^{-1}$$
+
+- $\lambda$ (lettre grecque « lambda ») : le nombre qui multiplie le vecteur propre ;
+- $D$ : la matrice diagonale des valeurs propres ;
+- $P$ : la matrice dont les colonnes sont les vecteurs propres, dans le même ordre.
+
+Pour une matrice $2 \times 2$, la première équation est du **second degré**. Par exemple, $\begin{pmatrix} 4 & 0 \\ 0 & 5 \end{pmatrix}$ a pour valeurs propres 4 et 5.
+
+Toutes les matrices ne se diagonalisent pas. Une rotation de 90° du plan ne garde aucune direction : elle n'a pas de valeur propre réelle.
+
+::: demonstration L'équation des valeurs propres et la diagonalisation
+
+**Données.** Une matrice $A$ de taille $2 \times 2$ et un nombre $\lambda$. On note $M = A - \lambda I = \begin{pmatrix} p & q \\ r & s \end{pmatrix}$.
+
+**On cherche.** Quand il existe un vecteur $\vec{v}$ non nul tel que $A\,\vec{v} = \lambda\,\vec{v}$, c'est-à-dire $M\,\vec{v} = \vec{0}$.
+
+**Raisonnement.** Raisonnement par disjonction de cas sur le déterminant de $M$.
+
+**Cas 1, $\det M$ n'est pas nul.** Alors $M$ a une inverse. La seule solution de $M\,\vec{v} = \vec{0}$ est le vecteur nul : $\lambda$ n'est pas une valeur propre.
+
+**Cas 2, $\det M$ est nul.** Les vecteurs $(q \,; -p)$ et $(s \,; -r)$ sont envoyés sur $\vec{0}$, car $ps - qr = 0$. L'un des deux n'est pas nul, sauf si $M = 0$ ; dans ce dernier cas, tout vecteur convient. Donc $\lambda$ est une valeur propre.
+
+**La diagonalisation.** On suppose que $\vec{v}_1$ et $\vec{v}_2$ sont deux vecteurs propres non colinéaires. Ce sont les colonnes de $P$, qui a donc une inverse.
+
+:::: calcul De AP = PD à la puissance
+- [3] Les colonnes de $A\,P$ sont $A\,\vec{v}_1 = \lambda_1\vec{v}_1$ et $A\,\vec{v}_2 = \lambda_2\vec{v}_2$. Ce sont aussi celles de $P\,D$ :
+
+  $$A\,P = P\,D$$
+
+- [4] On multiplie à droite par $P^{-1}$ :
+
+  $$A = P\,D\,P^{-1}$$
+
+- [1] Dans $A^n$, chaque produit $P^{-1}P$ se simplifie en $I$ :
+
+  $$A^n = P\,D\,P^{-1}\,P\,D\,P^{-1} \cdots P\,D\,P^{-1} = P\,D^n\,P^{-1}$$
+
+::::
+
+**Conclusion.** Les valeurs propres annulent $\det(A - \lambda I)$. Avec une base de vecteurs propres, une puissance de $A$ se calcule avec les puissances de deux nombres.
+
+**Source.** [*Diagonalisation*, Exo7, d'après des cours de Sandra Delaunay et d'Alexis Tchoudjem, revus par Arnaud Bodin](https://exo7.emath.fr/cours/ch_diagon.pdf)
+
+:::
+
+**Ce que cela représente.**
+
+- **Données.** Au panneau 3 du dessin, les deux diagonales du carré et leurs images par $A$.
+- **Méthode.** On résout $\det(A - \lambda I) = 0$, c'est-à-dire $(2 - \lambda)^2 - 1 = 0$.
+- **Résultat.** $\lambda = 3$ pour $\vec{v}_1 = (1 \,; 1)$ et $\lambda = 1$ pour $\vec{v}_2 = (1 \,; -1)$.
+- **Interprétation.** La première diagonale devient 3 fois plus longue, la seconde ne change pas. Le vecteur $\vec{e}_1$, lui, change de direction.
 
 ![Matrice A = (2 1 ; 1 2). 1. Les colonnes sont les images de e₁ et e₂ : (2 ; 1) et (1 ; 2). 2. Le carré unité devient un parallélogramme d'aire det A = 3. 3. Directions propres : (1 ; 1) allongé ×3, (1 ; −1) inchangé, e₁ tourne](img/algebre-lineaire-formules.svg)
 
-| Notion | Signification | Exemple GMP |
+| Symbole | Signification | Exemple à l'atelier |
 |---|---|---|
-| $A\vec{x} = \vec{b}$ | inconnues liées par des équations | réactions d'appui (PFS) |
-| $\det A = 0$ | la machine écrase une direction | système hyperstatique ou mal posé |
-| base | flèches pour repérer tout vecteur | repère pièce, repère machine |
-| vecteur propre | direction seulement allongée | directions principales des contraintes |
+| $A\vec{x} = \vec{b}$ | inconnues liées par des équations | charge portée par chaque appui |
+| $\det A$ | nul si la matrice écrase une direction | trois appuis alignés : la plaque bascule |
+| $A^{-1}$ | matrice qui défait $A$ | retrouver les causes à partir des mesures |
+| $\lambda$ | valeur propre, facteur d'allongement | plus grande traction dans une pièce |
+| $\vec{v}$ | vecteur propre, direction gardée | direction de cette traction |
 
 # Le lien dans le fil rouge
 
@@ -220,25 +429,27 @@ flowchart TB
     A --> F["F311, F411<br/>plusieurs variables"]
 ```
 
-Le cours sur les rotations faisait tourner des vecteurs avec une matrice. Ici, on se sert des matrices dans les deux autres sens : **retrouver les inconnues** d'un équilibre, et **choisir le repère** où le calcul devient simple. Le second degré revient même : pour une matrice $2 \times 2$, l'équation des valeurs propres est un trinôme, avec son discriminant.
+Le cours sur les [rotations](matrices-rotations.md) fait tourner des vecteurs avec une matrice. Ici, les matrices servent à deux autres choses : **trouver des inconnues** et **choisir un repère** où le calcul devient simple.
+
+Le second degré revient aussi : pour une matrice $2 \times 2$, l'équation des valeurs propres est un trinôme, avec son discriminant.
 
 # Exemple travaillé
 
-**Une plaque posée sur trois appuis.** Une plaque horizontale repose sur trois appuis ponctuels A, B et C. Une charge de 900 N (machine, poids propre) s'exerce au point G. On cherche ce que chaque appui doit supporter, pour le choisir et pour vérifier que la plaque ne bascule pas.
+**Une plaque posée sur trois appuis.** Une plaque horizontale repose sur trois appuis ponctuels A, B et C. Une charge de 900 N s'exerce au point G ; on néglige le poids de la plaque. On cherche ce que chaque appui doit supporter, puis on vérifie que la plaque ne bascule pas.
 
 ![Vue de dessus de la plaque : appuis A (0 ; 0), B (3 ; 1) et C (1 ; 2), charge F = 900 N au point G (1,4 ; 1)](img/algebre-lineaire-plaque.svg)
 
-Chaque appui exerce une force verticale vers le haut, $R_A$, $R_B$ et $R_C$. Le principe fondamental de la statique (PFS) donne trois équations :
+Chaque appui exerce une force verticale vers le haut, $R_A$, $R_B$ et $R_C$, appelée réaction. Le principe fondamental de la statique (PFS) dit qu'à l'équilibre, les forces se compensent et leurs effets de rotation aussi. Il donne trois équations :
 
 1. **Forces verticales** : les appuis portent toute la charge.
 
    $$R_A + R_B + R_C = 900$$
 
-2. **Moments autour de l'axe $y$** : chaque force tourne avec un bras de levier égal à son abscisse $x$. Les moments des réactions équilibrent celui de la charge.
+2. **Rotation autour de l'axe $y$** : l'effet d'une force, son **moment**, est la force multipliée par sa distance à l'axe, ici $x$.
 
    $$0 \cdot R_A + 3\,R_B + 1 \cdot R_C = 1{,}4 \times 900 = 1\,260$$
 
-3. **Moments autour de l'axe $x$** : cette fois, le bras de levier est l'ordonnée $y$.
+3. **Rotation autour de l'axe $x$** : cette fois, la distance à l'axe est $y$.
 
    $$0 \cdot R_A + 1 \cdot R_B + 2\,R_C = 1 \times 900 = 900$$
 
@@ -250,11 +461,13 @@ $$\underbrace{\begin{pmatrix} 1 & 1 & 1 \\ 0 & 3 & 1 \\ 0 & 1 & 2 \end{pmatrix}}
 
 $$\det A = 1 \times (3 \times 2 - 1 \times 1) = 5 \ne 0$$
 
-Le système a une seule solution : trois appuis non alignés suffisent pour une plaque, la statique la détermine entièrement (elle est **isostatique**).
+Le système a une seule solution : avec trois appuis non alignés, on peut calculer ce que porte chaque appui.
 
 **Étape 2, le pivot.** La première colonne a déjà des zéros sous la diagonale. Il reste à éliminer $R_B$ de la troisième ligne : $L_3 \leftarrow 3L_3 - L_2$.
 
-$$3 \times (R_B + 2R_C) - (3R_B + R_C) = 3 \times 900 - 1\,260 \iff 5\,R_C = 1\,440$$
+$$3 \times (R_B + 2R_C) - (3R_B + R_C) = 3 \times 900 - 1\,260$$
+
+Il reste $5\,R_C = 1\,440$.
 
 **Étape 3, remonter** une inconnue à la fois :
 
@@ -262,7 +475,7 @@ $$R_C = 288 \text{ N} \qquad R_B = \frac{1\,260 - 288}{3} = 324 \text{ N} \qquad
 
 **Étape 4, vérifier et interpréter.** $3 \times 324 + 288 = 1\,260$ ✓ et $324 + 2 \times 288 = 900$ ✓. Les trois réactions sont **positives** : chaque appui pousse vers le haut, la plaque est stable.
 
-Ce n'est pas un hasard : G est **à l'intérieur** du triangle ABC (en pointillés). Hors du triangle, une réaction deviendrait négative : l'appui devrait **tirer** la plaque vers le bas, ce qu'un simple appui ne sait pas faire, et la plaque basculerait.
+En effet, G est **à l'intérieur** du triangle ABC (en pointillés). Hors du triangle, une réaction deviendrait négative : l'appui devrait **tirer** la plaque vers le bas. Un simple appui ne le peut pas : la plaque basculerait.
 
 **Le graphe des réactions.** Pour voir exactement où se trouve la limite, on garde la charge sur la droite $y = 1$ et on la fait glisser : son abscisse $x$ devient une variable. Seul le second membre change, $(900 \,;\, 900\,x \,;\, 900)$. On refait le pivot avec $x$ à la place de 1,4 :
 
@@ -284,11 +497,35 @@ Les trois réactions sont des **fonctions affines** de $x$ : on les trace.
 
 # Pièges classiques
 
-> **Piège classique** : croire que $AB = BA$. Le produit de matrices ne commute pas : enchaîner deux transformations dépend de l'ordre. Tourner une pièce de 90° autour de $x$ puis de $y$ ne donne pas la même position que l'inverse, il suffit d'essayer avec une gomme. Garder l'ordre des facteurs, toujours.
+> **Piège classique** : changer l'ordre d'un produit.
+>
+> - **Copie fautive.** « $AB = BA$. »
+> - **Diagnostic.** L'ordre des transformations compte. Faites l'essai avec une gomme : tournez-la de 90° autour de deux axes différents, dans un ordre puis dans l'autre.
+> - **Correction.** On garde l'ordre des matrices à chaque ligne du calcul.
 
-> **Piège n°2** : diviser par une matrice. $A\vec{x} = \vec{b}$ ne donne pas $\vec{x} = \vec{b} / A$, mais $\vec{x} = A^{-1}\vec{b}$, et seulement si $\det A \ne 0$. Avec $\det A = 0$, il y a zéro ou une infinité de solutions : en mécanique, c'est le signe d'un système **hyperstatique** ou d'une liaison mal modélisée, et il faut d'autres équations (déformations) pour conclure.
+> **Piège n°2** : diviser par une matrice.
+>
+> - **Copie fautive.** « $A\vec{x} = \vec{b}$, donc $\vec{x} = \vec{b} / A$. »
+> - **Diagnostic.** La division par une matrice n'existe pas.
+> - **Correction.** On vérifie $\det A \ne 0$, puis on écrit $\vec{x} = A^{-1}\vec{b}$, avec $A^{-1}$ à gauche.
 
-> **Piège n°3** : oublier qu'un vecteur propre est une **direction**. $(3 \,; 1)$ et $(6 \,; 2)$ sont le même vecteur propre. On en choisit un, souvent le plus simple, ou de longueur 1.
+> **Piège n°3** : croire qu'un déterminant nul veut dire « aucune solution ».
+>
+> - **Copie fautive.** « $x + y = 2$ et $2x + 2y = 4$ : le déterminant est nul, donc pas de solution. »
+> - **Diagnostic.** Les deux équations disent la même chose : il y a une infinité de solutions.
+> - **Correction.** Si le déterminant est nul, il y a zéro solution ou une infinité. On regarde les équations pour le savoir.
+
+> **Piège n°4** : chercher un seul vecteur propre.
+>
+> - **Copie fautive.** « J'ai trouvé $(6 \,; 2)$ et le corrigé dit $(3 \,; 1)$ : j'ai faux. »
+> - **Diagnostic.** Les deux vecteurs ont la même direction.
+> - **Correction.** Un vecteur propre peut être multiplié par n'importe quel nombre non nul. On choisit souvent le plus simple.
+
+> **Piège n°5** : se tromper de signe dans un déterminant $3 \times 3$.
+>
+> - **Copie fautive.** « J'additionne les trois termes de la première ligne. »
+> - **Diagnostic.** Les signes alternent : plus, moins, plus.
+> - **Correction.** On écrit les trois signes au-dessus de la ligne avant de calculer.
 
 # Exercices corrigés
 
@@ -298,7 +535,7 @@ Mettez en pratique. Essayez chaque exercice avant de regarder la solution.
 
 **Difficulté : 1/5**
 
-Une poutre de 2 m repose sur deux appuis : $A$ en $x = 0$ et $B$ en $x = 2$ m. Une charge de 600 N s'exerce en $x = 1{,}5$ m. L'équilibre des forces et celui des moments autour de $A$ donnent le système :
+Une poutre de 2 m repose sur deux appuis : $A$ en $x = 0$ et $B$ en $x = 2$ m. Une charge de 600 N s'exerce en $x = 1{,}5$ m. Pour que la poutre ne bouge pas et ne tourne pas autour de $A$, il faut :
 
 $$\begin{cases} R_A + R_B = 600 \\ 2\,R_B = 900 \end{cases}$$
 
@@ -318,11 +555,20 @@ $$\begin{cases} R_A + R_B = 600 \\ 2\,R_B = 900 \end{cases}$$
 
 **Raisonnement.** Démonstration directe : le déterminant non nul garantit une solution unique ; le système triangulaire se résout en remontant.
 
-**Étape 1.** Le déterminant d'une matrice $2 \times 2$ est le produit de la diagonale moins celui de l'autre diagonale : $1 \times 2 - 1 \times 0 = 2$.
+On note $F$ la charge, $d$ sa distance à $A$ et $\ell$ la longueur de la poutre.
 
-**Étape 2.** La matrice est triangulaire : la dernière équation ne contient que $R_B$, d'où $R_B = 900 / 2 = 450$.
+:::: calcul Résoudre en remontant
+- [3] La seconde équation ne contient que $R_B$ :
 
-**Étape 3.** On remonte dans la première équation : $R_A = 600 - 450 = 150$.
+  $$\ell\,R_B = d\,F \quad \text{donne} \quad R_B = \frac{d\,F}{\ell}$$
+
+- [4] La première donne ensuite $R_A = F - R_B$. Le déterminant vaut $1 \times \ell - 1 \times 0 = \ell$, non nul : la solution est unique.
+
+- [1] On remplace :
+
+  $$R_B = \frac{900}{2} = 450 \qquad R_A = 600 - 450 = 150$$
+
+::::
 
 **Conclusion.** L'appui $A$ porte 150 N et l'appui $B$ porte 450 N : l'appui le plus proche de la charge en porte le plus.
 
@@ -330,7 +576,7 @@ $$\begin{cases} R_A + R_B = 600 \\ 2\,R_B = 900 \end{cases}$$
 
 ```python run
 LOAD = 600          # N
-LOAD_POSITION = 1.5 # m
+LOAD_POSITION = 1.5  # m
 SPAN = 2            # m
 
 matrix = ((1, 1), (0, SPAN))
@@ -376,19 +622,26 @@ Résoudre $\begin{cases} 3x + y = 10 \\ 2x + y = 7 \end{cases}$ avec la matrice 
 
 **Données.** Le système $3x + y = 10$ et $2x + y = 7$.
 
-**Raisonnement.** Démonstration directe : le déterminant non nul prouve que la matrice est inversible, puis la matrice inverse donne l'unique solution.
+**On cherche.** Les nombres $x$ et $y$.
 
-On range les coefficients dans la matrice $A$ et on calcule son déterminant :
+**Raisonnement.** Démonstration directe : le déterminant non nul prouve que la matrice a une inverse, puis la matrice inverse donne l'unique solution.
 
-$$\det A = 3 \times 1 - 1 \times 2 = 1$$
+On note le système $ax + by = e$ et $cx + dy = f$. La matrice inverse donne :
 
-Le déterminant n'est pas nul : $A$ est inversible. On échange les termes de la diagonale, on change le signe des autres et on divise par $\det A$ :
+$$x = \frac{d\,e - b\,f}{ad - bc} \qquad y = \frac{-c\,e + a\,f}{ad - bc}$$
 
-$$A^{-1} = \begin{pmatrix} 1 & -1 \\ -2 & 3 \end{pmatrix}$$
+:::: calcul Résoudre avec l'inverse
+- [3] On calcule le déterminant :
 
-On multiplie $A^{-1}$ par le second membre, ligne par ligne :
+  $$\det A = 3 \times 1 - 1 \times 2 = 1$$
 
-$$x = 1 \times 10 + (-1) \times 7 = 3 \qquad y = (-2) \times 10 + 3 \times 7 = 1$$
+- [4] Il n'est pas nul. On remplace $e = 10$ et $f = 7$ :
+
+  $$x = \frac{1 \times 10 - 1 \times 7}{1} \qquad y = \frac{-2 \times 10 + 3 \times 7}{1}$$
+
+- [1] On trouve $x = 3$ et $y = 1$.
+
+::::
 
 On vérifie dans les équations de départ :
 
@@ -399,12 +652,16 @@ $$3 \times 3 + 1 = 10 \qquad 2 \times 3 + 1 = 7$$
 :::
 
 ```python run
-A, b = [[3, 1], [2, 1]], [10, 7]
-det = A[0][0] * A[1][1] - A[0][1] * A[1][0]
-inv = [[A[1][1] / det, -A[0][1] / det], [-A[1][0] / det, A[0][0] / det]]
-x = inv[0][0] * b[0] + inv[0][1] * b[1]
-y = inv[1][0] * b[0] + inv[1][1] * b[1]
-print(f"det = {det} ; x = {x:.0f} ; y = {y:.0f}")
+MATRIX = ((3, 1), (2, 1))
+RESULTS = (10, 7)
+
+(a, b), (c, d) = MATRIX
+e, f = RESULTS
+det = a * d - b * c
+x = (d * e - b * f) / det
+y = (-c * e + a * f) / det
+print(f"det = {det} ; x = {x:g} ; y = {y:g}")
+print("vérification :", a * x + b * y == e and c * x + d * y == f)
 ```
 
 ![Les deux droites 3x + y = 10 (bleue) et 2x + y = 7 (orange) se coupent au point (3 ; 1)](img/algebre-lineaire-graphe-ex1.svg)
@@ -425,7 +682,7 @@ Calculer $A^5$ directement demande quatre produits de matrices. Dans le repère 
 
 **Solution**
 
-1. **Valeurs propres** : on cherche les $\lambda$ qui rendent $A - \lambda I$ « écrasante ».
+1. **Valeurs propres** : on cherche les $\lambda$ qui annulent $\det(A - \lambda I)$.
 
    $$\det(A - \lambda I) = (2 - \lambda)^2 - 1 = \lambda^2 - 4\lambda + 3 = 0 \qquad \lambda = 3 \ \text{ou} \ \lambda = 1$$
 
@@ -445,19 +702,26 @@ Calculer $A^5$ directement demande quatre produits de matrices. Dans le repère 
 
 **Données.** $A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$.
 
-**Raisonnement.** Démonstration directe : les valeurs propres donnent la diagonalisation, puis $A^5 = P\,D^5\,P^{-1}$.
+**On cherche.** Les valeurs propres, les vecteurs propres, puis $A^5$.
 
-On écrit l'équation des valeurs propres :
+**Raisonnement.** Démonstration directe : les valeurs propres donnent la diagonalisation, puis on élève $D$ à la puissance 5.
 
-$$\det(A - \lambda I) = (2 - \lambda)^2 - 1 = 0$$
+On utilise ces deux formules :
 
-On développe le carré :
+$$\det(A - \lambda I) = 0 \qquad A^n = P\,D^n\,P^{-1}$$
 
-$$\lambda^2 - 4\lambda + 3 = 0$$
+:::: calcul Les valeurs propres
+- [3] On calcule le déterminant et on développe le carré :
 
-Le discriminant vaut $16 - 12 = 4$ ; les racines sont :
+  $$(2 - \lambda)^2 - 1 = \lambda^2 - 4\lambda + 3 = 0$$
 
-$$\lambda = \frac{4 \pm 2}{2} \qquad \lambda_1 = 3 \qquad \lambda_2 = 1$$
+- [4] Le discriminant vaut $16 - 12 = 4$ ; les racines sont :
+
+  $$\lambda = \frac{4 \pm 2}{2}$$
+
+- [1] On trouve $\lambda_1 = 3$ et $\lambda_2 = 1$.
+
+::::
 
 On range les vecteurs propres $(1 \,; 1)$ et $(1 \,; -1)$ dans $P$, et on élève $D$ à la puissance 5 case par case :
 
@@ -472,13 +736,22 @@ $$A^5 = \frac{1}{2}\begin{pmatrix} 243 + 1 & 243 - 1 \\ 243 - 1 & 243 + 1 \end{p
 :::
 
 ```python run
-def mul(X, Y):
-    return [[sum(X[i][k] * Y[k][j] for k in range(2)) for j in range(2)] for i in range(2)]
-A = [[2, 1], [1, 2]]
-P = A
-for _ in range(4):
-    P = mul(P, A)
-print("A⁵ =", P)
+MATRIX = [[2, 1], [1, 2]]
+EXPONENT = 5
+
+
+def multiply(left, right):
+    """Product of two 2 x 2 matrices."""
+    return [[sum(left[row][k] * right[k][column] for k in range(2))
+             for column in range(2)]
+            for row in range(2)]
+
+
+power = MATRIX
+for _ in range(EXPONENT - 1):
+    power = multiply(power, MATRIX)
+print("A⁵ =", power)
+print("avec les valeurs propres :", (3**5 + 1) // 2, "et", (3**5 - 1) // 2)
 ```
 
 ![1. Le cercle unité et son image par A, une ellipse ; le vecteur (1 ; 0) devient (2 ; 1). 2. Sur la diagonale (1 ; 1), A multiplie par 3 ; sur la diagonale (1 ; −1), A ne change rien](img/algebre-lineaire-graphe-ex2.svg)
@@ -494,7 +767,7 @@ print("A⁵ =", P)
 
 **Difficulté : 3/5**
 
-Un atelier fabrique trois pièces $P_1$, $P_2$ et $P_3$, en quantités $a$, $b$ et $c$. Chaque pièce passe sur un tour, une fraiseuse et une perceuse, avec les durées suivantes, en heures :
+Un atelier fabrique trois pièces $P_1$, $P_2$ et $P_3$, en quantités $a$, $b$ et $c$. Chaque pièce passe sur trois machines : un tour, une fraiseuse et une perceuse. Voici les durées, en heures :
 
 | Machine | $P_1$ | $P_2$ | $P_3$ | Heures disponibles |
 |---|---|---|---|---|
@@ -522,7 +795,11 @@ On veut occuper les trois machines à plein, sans heure perdue.
 
 **Raisonnement.** Démonstration directe : développement du déterminant selon la première ligne, puis pivot de Gauss et remontée.
 
-**Étape 1.** On développe selon la première ligne :
+**Étape 1.** On développe selon la première ligne. Le deuxième terme est retiré :
+
+$$\det A = a_{11}(a_{22}a_{33} - a_{23}a_{32}) - a_{12}(a_{21}a_{33} - a_{23}a_{31}) + a_{13}(a_{21}a_{32} - a_{22}a_{31})$$
+
+On remplace par les durées du tableau :
 
 $$\det A = 2\,(3 \times 2 - 1 \times 1) - 1\,(1 \times 2 - 1 \times 1) + 1\,(1 \times 1 - 3 \times 1) = 10 - 1 - 2 = 7$$
 
@@ -567,7 +844,8 @@ def gauss(m, b):
             rows[r] = [x - factor * y for x, y in zip(rows[r], rows[col])]
     x = [0.0] * n
     for r in reversed(range(n)):
-        x[r] = (rows[r][n] - sum(rows[r][k] * x[k] for k in range(r + 1, n))) / rows[r][r]
+        known = sum(rows[r][k] * x[k] for k in range(r + 1, n))
+        x[r] = (rows[r][n] - known) / rows[r][r]
     return x
 
 
@@ -584,7 +862,7 @@ for name, row in zip(MACHINES, TIMES):
 
 - **Barres.** Chaque barre empile les heures prises par les trois pièces sur une machine.
 - **Sommets.** Les hauteurs atteignent exactement 40 h, 50 h et 40 h, les heures disponibles.
-- **Interprétation.** Le déterminant non nul garantit que ce plan de charge est le seul qui remplit les trois machines.
+- **Interprétation.** Le déterminant non nul garantit que ces quantités sont les seules qui remplissent les trois machines.
 
 ## Exercice 5 — La disponibilité d'une machine à long terme
 
@@ -599,7 +877,7 @@ Le jour 0, la presse sort de révision : $p_0 = 1$ et $q_0 = 0$.
 1. Calculer les valeurs propres de $M$.
 2. Trouver un vecteur propre pour chacune.
 3. Décomposer $(1 \,; 0)$ sur ces vecteurs propres et en déduire $p_n$.
-4. Quelle est la disponibilité de la presse à long terme ?
+4. À long terme, quelle est la probabilité que la presse marche un jour donné ? On l'appelle sa **disponibilité**.
 
 **Solution**
 
@@ -614,9 +892,9 @@ Le jour 0, la presse sort de révision : $p_0 = 1$ et $q_0 = 0$.
 
 **On cherche.** Les éléments propres de $M$, puis l'expression de $p_n$ et sa limite.
 
-**Raisonnement.** Démonstration directe : polynôme caractéristique, vecteurs propres, puis décomposition du vecteur initial sur la base propre.
+**Raisonnement.** Démonstration directe : on calcule les valeurs propres et les vecteurs propres, puis on écrit le vecteur de départ avec eux.
 
-**Étape 1.** Le polynôme caractéristique d'une matrice $2 \times 2$ vaut $\lambda^2 - (\text{trace})\,\lambda + \det$. Ici la trace vaut 1,4 et le déterminant $0{,}45 - 0{,}05 = 0{,}4$ :
+**Étape 1.** Pour une matrice $2 \times 2$, $\det(M - \lambda I)$ vaut $\lambda^2 - t\,\lambda + \det M$. Le nombre $t$ est la **trace**, la somme de la diagonale. Ici, $t = 1{,}4$ et $\det M = 0{,}45 - 0{,}05 = 0{,}4$ :
 
 $$\lambda^2 - 1{,}4\,\lambda + 0{,}4 = (\lambda - 1)(\lambda - 0{,}4)$$
 
@@ -625,9 +903,9 @@ $$\lambda^2 - 1{,}4\,\lambda + 0{,}4 = (\lambda - 1)(\lambda - 0{,}4)$$
 **Étape 3.**
 
 :::: calcul Décomposer puis itérer
-- [3] On cherche $\alpha$ et $\beta$ avec $\alpha\,(5 \,; 1) + \beta\,(1 \,; -1) = (1 \,; 0)$ : la seconde cote donne $\alpha = \beta$, la première $6\alpha = 1$.
+- [3] On cherche $\alpha$ et $\beta$ avec $\alpha\,(5 \,; 1) + \beta\,(1 \,; -1) = (1 \,; 0)$ : la seconde coordonnée donne $\alpha = \beta$, la première $6\alpha = 1$.
 - [4] Donc $\alpha = \beta = 1/6$. Appliquer $M$ multiplie $\vec{v}_1$ par 1 et $\vec{v}_2$ par 0,4 : après $n$ jours, $(p_n \,; q_n) = \tfrac{1}{6}\,\vec{v}_1 + \tfrac{1}{6} \times 0{,}4^n\,\vec{v}_2$.
-- [1] La première cote donne :
+- [1] La première coordonnée donne :
 
   $$p_n = \frac{5}{6} + \frac{1}{6} \times 0{,}4^n$$
 
@@ -661,20 +939,20 @@ print(f"limite 5/6 = {5 / 6:.3f}".replace(".", ","))
 
 - **Points bleus.** La probabilité de marche part de 1 et descend jour après jour.
 - **Pointillés verts.** Elle se rapproche de 5/6 sans jamais passer dessous.
-- **Interprétation.** La valeur propre 1 fixe la limite ; la valeur propre 0,4 fixe la vitesse : en une semaine, l'écart est devenu négligeable.
+- **Interprétation.** La valeur propre 1 donne la limite, la valeur propre 0,4 la vitesse. En une semaine, l'écart devient négligeable.
 
 ## Exercice 6 — Contraintes principales dans un arbre
 
 **Difficulté : 4/5**
 
-**Énoncé.** Un arbre de transmission est encastré à gauche. À son extrémité droite, une force $F$ le fait fléchir et un couple $C$ le tord. Au point M, à la surface de l'arbre près de l'encastrement, la RDM donne :
+Un arbre est une barre ronde qui transmet une rotation. Celui-ci est fixé à gauche. À droite, une force $F$ le plie et un couple $C$ le tord. Dans la matière, une **contrainte** est une force par unité de surface, en mégapascals (MPa). Au point M, à la surface, le calcul donne :
 
-- une contrainte normale de **80 MPa** selon l'axe de l'arbre, due à la flexion (la fibre du dessus est tirée) ;
-- une contrainte de cisaillement de **30 MPa**, due à la torsion (les sections glissent les unes sur les autres).
+- une traction de **80 MPa** selon l'axe de l'arbre, car la force $F$ étire le dessus ;
+- un cisaillement de **30 MPa**, car la torsion fait glisser les sections les unes sur les autres.
 
 ![1. Arbre encastré, chargé par une force F (flexion) et un couple C (torsion), avec le point M à la surface. 2. Élément de matière en M : traction de 80 MPa selon x et cisaillement de 30 MPa. 3. Le même élément tourné d'environ 18,4° : traction de 90 MPa et compression de 10 MPa](img/algebre-lineaire-contraintes.svg)
 
-Dans le repère du dessin, l'état de contraintes en M s'écrit avec une matrice, le **tenseur des contraintes** (MPa) :
+Dans le repère du dessin, on range ces contraintes dans une matrice, le **tenseur des contraintes** (en MPa) :
 
 $$\sigma = \begin{pmatrix} 80 & 30 \\ 30 & 0 \end{pmatrix}$$
 
@@ -682,7 +960,7 @@ Sur la diagonale, les tractions selon $x$ et $y$ ; hors diagonale, le cisailleme
 
 1. Trouver les **contraintes principales**, c'est-à-dire les valeurs propres de $\sigma$.
 2. Trouver la direction de la plus grande, et l'angle qu'elle fait avec l'axe de l'arbre.
-3. Le matériau admet 120 MPa en traction. La pièce tient-elle en ce point ? Que se serait-il passé si on avait regardé seulement le 80 MPa ?
+3. Le matériau supporte 120 MPa en traction. La pièce tient-elle en ce point ? Quelle erreur ferait-on en regardant seulement les 80 MPa ?
 
 **Solution**
 
@@ -708,7 +986,7 @@ Sur la diagonale, les tractions selon $x$ et $y$ ; hors diagonale, le cisailleme
 
    $$-10\,x + 30\,y = 0 \qquad \text{donc} \qquad y = \frac{10}{30}\,x = \frac{x}{3}$$
 
-   La deuxième ligne, $30\,x - 90\,y = 0$, donne la même chose (elle vaut $-3$ fois la première) : c'est normal, puisque 90 est une valeur propre, le système a une infinité de solutions, toutes sur la même droite. On en choisit une simple : $x = 3$, d'où $y = 1$, et le vecteur $\vec{v} = (3 \,; 1)$.
+   La deuxième ligne, $30\,x - 90\,y = 0$, vaut $-3$ fois la première : elle donne la même chose. Les solutions sont donc toutes sur une même droite. On en choisit une simple : $x = 3$, d'où $y = 1$, et le vecteur $\vec{v} = (3 \,; 1)$.
 
    **Passer du vecteur à l'angle.** Le vecteur $(3 \,; 1)$ avance de 3 selon l'axe de l'arbre et monte de 1. Dans le triangle rectangle qu'il forme avec l'axe $x$, la tangente de l'angle vaut côté opposé sur côté adjacent :
 
@@ -718,33 +996,44 @@ Sur la diagonale, les tractions selon $x$ et $y$ ; hors diagonale, le cisailleme
 
    La deuxième direction principale, celle de $\sigma_2 = -10$, est **perpendiculaire** à la première, car la matrice est symétrique : c'est le vecteur $(-1 \,; 3)$, à $18{,}4° + 90° = 108{,}4°$ de l'axe.
 
-   **Contrôle avec la formule de RDM.** En résistance des matériaux, on trouve cet angle directement par
+   **Contrôle avec une autre formule.** En résistance des matériaux (RDM), on trouve cet angle directement par
 
    $$\tan 2\theta = \frac{2\,\tau}{\sigma_x - \sigma_y} = \frac{2 \times 30}{80 - 0} = 0{,}75$$
 
    $$2\theta \approx 36{,}9° \qquad \theta \approx 18{,}4° \;✓$$
 
-   Les deux méthodes donnent le même angle : la formule de RDM n'est que le calcul du vecteur propre, fait une fois pour toutes.
+   Les deux méthodes donnent le même angle.
 
-   C'est le dessin 3 : dans un repère tourné d'environ 18,4°, la matrice devient diagonale. Le cisaillement a disparu ; la matière est seulement **tirée** à 90 MPa dans une direction et **comprimée** à 10 MPa dans la direction perpendiculaire.
+   C'est le dessin 3 : dans un repère tourné d'environ 18,4°, la matrice devient diagonale. Le cisaillement disparaît ; la matière est seulement **tirée** à 90 MPa dans une direction et **comprimée** à 10 MPa dans la direction perpendiculaire.
+
+3. **Vérification de la pièce** : la plus grande traction vaut 90 MPa, sous les 120 MPa que le matériau supporte. La pièce tient, avec un coefficient de sécurité de $120 / 90 \approx 1{,}3$.
+
+   Avec les 80 MPa seuls, on oublierait 10 MPa, soit environ 11 % de la contrainte réelle. La torsion augmente la traction dans la direction inclinée.
 
 ::: demonstration
 
 **Données.** $\sigma = \begin{pmatrix} 80 & 30 \\ 30 & 0 \end{pmatrix}$ (MPa) ; résistance admise 120 MPa.
 
-**Raisonnement.** Démonstration directe : l'équation caractéristique donne les contraintes principales, puis un vecteur propre donne leur direction.
+**On cherche.** Les contraintes principales, la direction de la plus grande et le coefficient de sécurité.
 
-On écrit l'équation caractéristique :
+**Raisonnement.** Démonstration directe : les valeurs propres donnent les contraintes principales, puis un vecteur propre donne leur direction.
 
-$$\det(\sigma - \lambda I) = (80 - \lambda)(0 - \lambda) - 30^2 = 0$$
+On note $\sigma_x$ la traction et $\tau$ le cisaillement ; la traction selon $y$ est nulle. L'équation des valeurs propres s'écrit :
 
-On développe :
+$$\lambda^2 - \sigma_x\,\lambda - \tau^2 = 0 \qquad \lambda = \frac{\sigma_x \pm \sqrt{\sigma_x^2 + 4\,\tau^2}}{2}$$
 
-$$\lambda^2 - 80\lambda - 900 = 0$$
+:::: calcul Les contraintes principales
+- [3] On remplace $\sigma_x = 80$ et $\tau = 30$ :
 
-Le discriminant vaut $6\,400 + 3\,600 = 10\,000$, de racine 100 ; les racines sont :
+  $$\lambda^2 - 80\lambda - 900 = 0$$
 
-$$\sigma_1 = \frac{80 + 100}{2} = 90 \qquad \sigma_2 = \frac{80 - 100}{2} = -10$$
+- [4] Le discriminant vaut $6\,400 + 3\,600 = 10\,000$, de racine 100 :
+
+  $$\lambda = \frac{80 \pm 100}{2}$$
+
+- [1] On trouve $\sigma_1 = 90$ et $\sigma_2 = -10$.
+
+::::
 
 Pour la direction de $\sigma_1$, on résout la première ligne de $(\sigma - 90\,I)\,\vec{v} = \vec{0}$ :
 
@@ -763,11 +1052,19 @@ $$\frac{120}{90} \approx 1{,}3$$
 :::
 
 ```python run
-from math import sqrt, atan, degrees
-sx, sy, t = 80, 0, 30
-centre, rayon = (sx + sy) / 2, sqrt(((sx - sy) / 2) ** 2 + t**2)
-s1, s2 = centre + rayon, centre - rayon
-print(f"σ1 = {s1:.0f} MPa ; σ2 = {s2:.0f} MPa ; θ = {degrees(atan(1 / 3)):.1f}° ; sécurité = {120 / s1:.1f}")
+from math import atan2, degrees, hypot
+
+TENSION = 80    # MPa, along the shaft
+SHEAR = 30      # MPa
+STRENGTH = 120  # MPa
+
+centre = TENSION / 2
+radius = hypot(TENSION / 2, SHEAR)
+largest, smallest = centre + radius, centre - radius
+angle = degrees(atan2(largest - TENSION, SHEAR))
+safety = STRENGTH / largest
+print(f"σ1 = {largest:.0f} MPa ; σ2 = {smallest:.0f} MPa")
+print(f"θ = {angle:.1f}° ; sécurité = {safety:.1f}".replace(".", ","))
 ```
 
 ![1. Parabole p(λ) = λ² − 80λ − 900, qui coupe l'axe en −10 et 90, avec son sommet en λ = 40. 2. Cercle de Mohr de centre 40 et de rayon 50, qui passe par (80 ; 30) et (0 ; −30) et coupe l'axe en −10 et 90 ; angle 2θ ≈ 36,9° au centre](img/algebre-lineaire-graphe-ex3.svg)
@@ -775,44 +1072,40 @@ print(f"σ1 = {s1:.0f} MPa ; σ2 = {s2:.0f} MPa ; θ = {degrees(atan(1 / 3)):.1f
 **Sur le graphe.**
 
 - **Parabole.** À gauche, $p(\lambda) = \lambda^2 - 80\lambda - 900$ coupe l'axe aux deux contraintes principales, $-10$ et $90$ ; son sommet est en $\lambda = 40$, la moitié de la trace.
-- **Cercle de Mohr.** À droite, son centre est en $(80 + 0)/2 = 40$ ; il passe par $(80 \,; 30)$, donc son rayon vaut $R = \sqrt{40^2 + 30^2} = 50$.
+- **Cercle de Mohr.** À droite, ce cercle est un dessin qui donne les contraintes dans toutes les directions. Son centre est en $(80 + 0)/2 = 40$ ; il passe par $(80 \,; 30)$, donc son rayon vaut $R = \sqrt{40^2 + 30^2} = 50$.
 - **Intersections.** Il coupe l'axe en $40 + 50 = 90$ et $40 - 50 = -10$ : les deux valeurs propres.
 - **Angle.** Au centre, $\tan 2\theta = 30/40 = 0{,}75$, soit $2\theta \approx 36{,}9°$, le double de $\theta \approx 18{,}4°$.
-- **Interprétation.** Sur le cercle de Mohr, les angles sont doublés : c'est pour cela que la formule de RDM donne $2\theta$.
+- **Interprétation.** Sur le cercle de Mohr, les angles sont doublés : la formule de RDM donne donc $2\theta$.
 
-3. **Vérification de la pièce** : la plus grande traction vaut 90 MPa, sous les 120 MPa admis. La pièce tient, avec un coefficient de sécurité de $120 / 90 \approx 1{,}3$.
-
-   Regarder seulement le 80 MPa de la flexion aurait **sous-estimé** la contrainte réelle de 10 MPa, soit environ 11 %. La torsion, qui semblait « à part », s'ajoute à la flexion dans la direction inclinée.
-
-   C'est la raison d'être des contraintes principales : les critères de résistance de la RDM (Tresca, von Mises) se calculent à partir de $\sigma_1$ et $\sigma_2$, jamais à partir des valeurs lues dans le repère du dessin.
+**Décision : l'arbre tient en ce point pour la traction. Avant de le fabriquer, on vérifie aussi le cisaillement, avec les critères du cours de résistance des matériaux.**
 
 ## Exercice 7 — Étalonner un capteur de force (exercice pivot : métrologie)
 
 **Difficulté : 5/5**
 
-**Énoncé.** On étalonne un capteur de force en lui appliquant quatre charges connues $F$ et en relevant sa tension $U$ :
+Un capteur de force donne une tension électrique. Pour savoir traduire cette tension en force, on applique quatre forces connues $F$ et on note la tension $U$. Cette opération s'appelle un **étalonnage** :
 
 | $F$ (kN) | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|
 | $U$ (mV) | 0,1 | 2,0 | 4,1 | 5,8 |
 
-On cherche un modèle $U = a\,F + b$. Le cahier des charges exige qu'aucune mesure ne s'écarte de plus de 0,15 mV de la droite d'étalonnage.
+On cherche une droite $U = a\,F + b$. Aucune mesure ne doit s'écarter de cette droite de plus de 0,15 mV.
 
 ![Exercice 7, les mesures d'étalonnage du capteur de force (schéma) : charges F = 0, 1, 2, 3 kN, tensions mesurées U = 0,1 ; 2,0 ; 4,1 ; 5,8 mV ; les quatre points ne sont pas exactement alignés : le système de 4 équations à 2 inconnues a, b n'a pas de solution exacte](img/algebre-lineaire-etalonnage.svg)
 
-**Rappel.** La [droite des moindres carrés](../fil-5-algorithmique/moindres-carres.md) est celle qui rend la plus petite possible la somme des carrés des résidus ; elle passe par le point moyen. La [moyenne](../fil-4-statistiques/statistiques-descriptives.md) d'une série est la somme des valeurs divisée par leur nombre.
+**Rappel.** Un résidu est l'écart entre une mesure et la droite. La [droite des moindres carrés](../fil-5-algorithmique/moindres-carres.md) rend la somme des carrés des résidus la plus petite possible ; elle passe par le point moyen. La [moyenne](../fil-4-statistiques/statistiques-descriptives.md) d'une série est la somme des valeurs divisée par leur nombre.
 
 1. Écrire les quatre équations $a\,F_i + b = U_i$ sous la forme $A\,\vec{x} = \vec{b}$, avec $A$ de taille $4 \times 2$. Pourquoi ce système n'a-t-il pas de solution exacte ?
-2. Les moindres carrés reviennent à résoudre $A^{\mathsf{T}}A\,\vec{x} = A^{\mathsf{T}}\vec{b}$. Calculer $A^{\mathsf{T}}A$ et $A^{\mathsf{T}}\vec{b}$.
+2. Les moindres carrés reviennent à résoudre $A^{\mathsf{T}}A\,\vec{x} = A^{\mathsf{T}}\vec{b}$, où $A^{\mathsf{T}}$ est la **transposée** de $A$ : ses lignes sont les colonnes de $A$. Calculer $A^{\mathsf{T}}A$ et $A^{\mathsf{T}}\vec{b}$.
 3. Résoudre ce système $2 \times 2$ et vérifier que la droite passe par le point moyen.
-4. Calculer les résidus. Le capteur est-il conforme ? Quelle force correspond à une mesure de 3,0 mV ?
+4. Calculer les résidus. Le capteur est-il accepté ? Quelle force correspond à une mesure de 3,0 mV ?
 
 **Solution**
 
 1. **Système.** $A = \begin{pmatrix} 0 & 1 \\ 1 & 1 \\ 2 & 1 \\ 3 & 1 \end{pmatrix}$, $\vec{x} = (a \,; b)$, $\vec{b} = (0{,}1 \,; 2{,}0 \,; 4{,}1 \,; 5{,}8)$. Les deux premières équations imposent $b = 0{,}1$ et $a = 1{,}9$, ce qui donne $3{,}9$ au lieu de $4{,}1$ pour la troisième : pas de solution exacte.
 2. **Équations normales.** $A^{\mathsf{T}}A = \begin{pmatrix} 14 & 6 \\ 6 & 4 \end{pmatrix}$ et $A^{\mathsf{T}}\vec{b} = (27{,}6 \,; 12)$.
 3. **Droite.** Le déterminant vaut 20 ; on trouve $a = 1{,}92$ mV/kN et $b = 0{,}12$ mV. Au point moyen $(1{,}5 \,; 3)$ : $1{,}92 \times 1{,}5 + 0{,}12 = 3$.
-4. **Conformité.** Les résidus valent $-0{,}02$ ; $-0{,}04$ ; $+0{,}14$ ; $-0{,}08$ mV : le plus grand, 0,14 mV, reste sous 0,15 mV. Une mesure de 3,0 mV correspond à $F = (3{,}0 - 0{,}12) / 1{,}92 = 1{,}5$ kN.
+4. **Résidus.** Les écarts valent $-0{,}02$ ; $-0{,}04$ ; $+0{,}14$ ; $-0{,}08$ mV : le plus grand, 0,14 mV, reste sous 0,15 mV. Une mesure de 3,0 mV correspond à $F = (3{,}0 - 0{,}12) / 1{,}92 = 1{,}5$ kN.
 
 ::: demonstration
 
@@ -840,7 +1133,7 @@ On cherche un modèle $U = a\,F + b$. Le cahier des charges exige qu'aucune mesu
 
 **Étape 4, les résidus.** On calcule $U_i - (1{,}92\,F_i + 0{,}12)$ : $0{,}1 - 0{,}12 = -0{,}02$, $2{,}0 - 2{,}04 = -0{,}04$, $4{,}1 - 3{,}96 = 0{,}14$ et $5{,}8 - 5{,}88 = -0{,}08$. Leur somme est nulle, comme toujours avec les moindres carrés.
 
-**Conclusion.** La droite $U = 1{,}92\,F + 0{,}12$ s'écarte d'au plus 0,14 mV des mesures : le capteur est conforme, et 3,0 mV correspondent à 1,5 kN.
+**Conclusion.** La droite $U = 1{,}92\,F + 0{,}12$ s'écarte d'au plus 0,14 mV des mesures : le capteur est accepté. Une tension de 3,0 mV correspond à 1,5 kN.
 
 :::
 
@@ -866,10 +1159,12 @@ slope = (n * s_fu - s_f * s_u) / det
 offset = (s_ff * s_u - s_f * s_fu) / det
 residuals = [u - (slope * f + offset) for f, u in zip(FORCES, VOLTAGES)]
 worst = max(abs(r) for r in residuals)
-print(f"AᵀA = ({s_ff} {s_f} ; {s_f} {n}) ; Aᵀb = ({fr(s_fu, 1)} ; {fr(s_u, 1)}) ; det = {det}")
+verdict = "accepté" if worst <= MAX_RESIDUAL else "refusé"
+print(f"AᵀA = ({s_ff} {s_f} ; {s_f} {n}) ; det = {det}")
+print(f"Aᵀb = ({fr(s_fu, 1)} ; {fr(s_u, 1)})")
 print(f"U = {fr(slope)} F + {fr(offset)}")
 print("résidus :", " ; ".join(fr(r) for r in residuals), "mV")
-print(f"plus grand résidu {fr(worst)} mV ->", "conforme" if worst <= MAX_RESIDUAL else "non conforme")
+print(f"plus grand résidu {fr(worst)} mV -> {verdict}")
 print(f"{fr(READING, 1)} mV -> F = {fr((READING - offset) / slope)} kN")
 ```
 
@@ -879,11 +1174,31 @@ print(f"{fr(READING, 1)} mV -> F = {fr((READING - offset) / slope)} kN")
 
 - **Droite.** La droite violette passe au milieu des quatre points, par le point moyen vert.
 - **Résidus.** Les écarts verticaux sont si petits qu'on les distingue à peine ; le plus grand, +0,14 mV, est au point $F = 2$ kN.
-- **Interprétation.** Le capteur est presque parfaitement linéaire : la droite suffit pour convertir une tension en force.
+- **Interprétation.** Les points sont presque alignés : la droite suffit pour traduire une tension en force.
 
-**Décision : on accepte le capteur et on programme la conversion F = (U − 0,12) / 1,92 dans l'automate, avec un contrôle d'étalonnage à refaire si un résidu dépasse 0,15 mV.**
+**Décision : on accepte le capteur et on programme la conversion F = (U − 0,12) / 1,92.**
 
 # Ce qu'il faut retenir
+
+## Cinq questions pour vérifier
+
+Répondez par écrit, sans relire le cours, puis ouvrez les réponses. Une calculatrice suffit.
+
+1. Calculez le déterminant de la matrice de lignes $(4 \,; 3)$ et $(2 \,; 5)$.
+2. Le système $\boldsymbol{x + 2y = 3}$ et $\boldsymbol{2x + 4y = 7}$ a-t-il une solution ?
+3. Résolvez le système $\boldsymbol{x + 2y = 4}$ et $\boldsymbol{2x + y = 5}$.
+4. Une matrice transforme $(2 \,; 1)$ en $(8 \,; 4)$. Quelle valeur propre avez-vous trouvée ?
+5. Cette question vient du cours sur le changement de base et les nombres complexes. Où va le point $(2 \,; 3)$ quand on multiplie son affixe par $i$ ?
+
+**Solution**
+
+1. **14.** On calcule 20 moins 6. À revoir : [Le déterminant et la matrice inverse](#le-determinant-et-la-matrice-inverse).
+2. **Non.** Le double de la première équation donne 6, pas 7. À revoir : [Le déterminant dit si on peut revenir en arrière](#le-determinant-dit-si-on-peut-revenir-en-arriere).
+3. **x = 2 et y = 1.** Ce sont les prix du café et du croissant du début du cours. À revoir : [Résoudre un système](#resoudre-un-systeme).
+4. **4.** Le vecteur garde sa direction et devient 4 fois plus long. À revoir : [Les valeurs propres et les vecteurs propres](#les-valeurs-propres-et-les-vecteurs-propres).
+5. **(−3 ; 2).** Multiplier par $i$ fait un quart de tour. À revoir : [Changement de base](changement-de-base-complexes.md).
+
+## L'essentiel
 
 - Une matrice transforme des vecteurs ; un système d'équations s'écrit :
   - $\boldsymbol{A\,\vec{x} = \vec{b}}$
@@ -895,14 +1210,14 @@ print(f"{fr(READING, 1)} mV -> F = {fr((READING - offset) / slope)} kN")
 - Diagonaliser, c'est trouver les directions seulement allongées :
   - $\boldsymbol{\det(A - \lambda I) = 0}$
   - $\boldsymbol{A = P\,D\,P^{-1}}$
-- Image mentale : la machine qui transforme les flèches, et le repère où elle ne fait qu'étirer.
-- En GMP : réactions d'appui (PFS), stabilité d'un appui, changements de repère, contraintes principales en RDM.
+- À quoi cela sert : répartir une charge, planifier des machines, prévoir des pannes, régler un capteur.
+- Image mentale : une machine qui transforme les flèches, et les directions où elle ne fait qu'étirer.
 
 # Récapitulatif / antisèche
 
 | Ce que je veux faire | Outil / formule | Section |
 |---|---|---|
-| Mettre un équilibre en équations | PFS : forces, puis moments autour de chaque axe | Exemple travaillé |
+| Mettre un équilibre en équations | forces, puis moments autour de chaque axe | Exemple travaillé |
 | Savoir si un système a une solution unique | $\det A \ne 0$ | Exemple travaillé, Exercice 1 |
 | Résoudre un système 3 × 3 | pivot de Gauss, puis remonter | Exemple travaillé, Exercice 4 |
 | Résoudre un système 2 × 2 | $\vec{x} = A^{-1}\vec{b}$ | Exercice 2 |
@@ -913,9 +1228,20 @@ print(f"{fr(READING, 1)} mV -> F = {fr((READING - offset) / slope)} kN")
 
 # Ressources et liens
 
+## Sources du cours
+
+Exo7 est un site de cours écrits par des professeurs d'université.
+
+- [*Matrices et applications linéaires*, Exo7, d'après un cours de Sophie Chemla, réécrit par Arnaud Bodin](https://exo7.emath.fr/cours/ch_matlin.pdf) : produit de deux matrices.
+- [*Matrices*, Exo7, d'après des cours d'Eva Bayer-Fluckiger et de Sophie Chemla, révisés par Arnaud Bodin](https://exo7.emath.fr/cours/ch_matrices.pdf) : matrice inverse.
+- [*Systèmes linéaires*, Exo7, d'après des cours d'Eva Bayer-Fluckiger et de Sophie Chemla, révisés par Arnaud Bodin](https://exo7.emath.fr/cours/ch_syslin.pdf) : pivot de Gauss.
+- [*Diagonalisation*, Exo7, d'après des cours de Sandra Delaunay et d'Alexis Tchoudjem, revus par Arnaud Bodin](https://exo7.emath.fr/cours/ch_diagon.pdf) : valeurs propres et diagonalisation.
+
+## Vidéos et liens
+
 - [Vidéo — Exo7 (Université de Lille) : Matrices, partie 5 : inverse d'une matrice, systèmes linéaires](https://pod.univ-lille.fr/exo7/video/1672-matrices-partie-5-inverse-dune-matrice-systemes-lineaires-et-matrices-elementaires/)
 - [Vidéo — Exo7 (Université de Lille) : Matrices et applications linéaires, partie 3 : matrice d'une application linéaire](https://pod.univ-lille.fr/exo7/video/2757-matrices-et-applications-lineaires-partie-3-matrice-dune-application-lineaire/)
-- [Yvan Monka — Matrices et systèmes (maths expertes)](https://www.youtube.com/results?search_query=yvan+monka+matrices+syst%C3%A8mes)
+- [Yvan Monka — Matrices et systèmes (mathématiques expertes)](https://www.youtube.com/results?search_query=yvan+monka+matrices+syst%C3%A8mes)
 - [YouTube — diagonalisation d'une matrice, cours](https://www.youtube.com/results?search_query=diagonalisation+matrice+cours+valeurs+propres)
 - [YouTube — contraintes principales, cercle de Mohr](https://www.youtube.com/results?search_query=contraintes+principales+cercle+de+mohr+cours)
 - [Annuaire des sites de maths (cours, exercices, annales)](../parcours/ressources.md)

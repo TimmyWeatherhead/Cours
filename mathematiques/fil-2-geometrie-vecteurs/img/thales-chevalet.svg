@@ -43,7 +43,7 @@
 <line x1="300.0" y1="80.0" x2="425.0" y2="380.0" stroke="#2563eb" stroke-width="6"/>
 <line x1="250.0" y1="200.0" x2="350.0" y2="200.0" stroke="#059669" stroke-width="5"/>
 <circle cx="300.0" cy="80.0" r="4" fill="#1f2937"/>
-<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="68.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">S</text>
+<text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="300.0" y="60.0" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">S</text>
 <circle cx="175.0" cy="380.0" r="4" fill="#1f2937"/>
 <text stroke="#ffffff" stroke-width="5" stroke-linejoin="round" paint-order="stroke" x="167.0" y="400.0" font-size="14" fill="#1f2937" text-anchor="end" font-weight="bold">A</text>
 <circle cx="425.0" cy="380.0" r="4" fill="#1f2937"/>
